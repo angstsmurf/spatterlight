@@ -1,0 +1,59 @@
+
+
+
+get candles
+get dagger
+n
+attack ogre with dagger
+get dagger
+get silver key
+s
+e
+drink river
+s
+s
+e
+s
+attack ogre with dagger
+get dagger
+s
+turn silver key
+attack ogre with dagger
+get dagger
+e
+s
+eat food
+e
+drink basin
+n
+e
+e
+get golden key
+w
+w
+s
+e
+n
+w
+turn silver key
+n
+n
+w
+n
+u
+turn golden key
+get breath
+n
+get platinum key
+s
+turn golden key
+d
+n
+w
+n
+n
+turn platinum key
+shoot grindor with breath
+turn platinum key
+get crown
+q

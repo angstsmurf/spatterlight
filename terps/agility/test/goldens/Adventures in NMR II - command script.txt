@@ -1,0 +1,54 @@
+
+
+turn dial right
+31
+turn dial left
+41
+turn dial right
+59
+open safe
+get gun
+get stuff
+open pocket
+get badge
+wear badge
+n
+w
+w
+shoot alien with gun
+drop gun
+n
+n
+pour stuff on secretary
+e
+s
+e
+n
+s
+s
+get slip
+n
+w
+w
+e
+s
+e
+s
+s
+w
+s
+give slip to clerk
+get tube
+open tube
+pour stuff into tube
+n
+n
+s
+e
+e
+e
+e
+put tube in spectrometer
+turn on spectrometer
+measure spectrum
+q

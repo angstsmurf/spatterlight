@@ -1,0 +1,219 @@
+
+Loading game...
+
+             ╔════════════════════════════════════════════════╗
+             ║             ░░▒▓██ The Rift ██▓▒░░             ║
+             ║                                                ║
+             ║           A Text-Based Adventure Game          ║
+             ║                                                ║
+             ║                     v.1.0                      ║
+             ║                  Compiled On:                  ║
+             ║               November 29, 1993                ║
+             ║          By:  Michael A. Buonaccorsi           ║
+             ║          PlayTester:  Michael Oliver           ║
+             ║  UNREGISTERED      Registration fee: $15.00!   ║
+             ╚════════════════════════════════════════════════╝
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+It is the year 2020, you are a cargo transport pilot for the Interstellar Space Trading Corps (ISTC) and you are taking a long needed vacation from your job.  You're heading back home, to Earth.  It'll take 2 days to get there on your own personal shuttle.  It's not much of a ship, but it'll get you places faster than the colonial transport cruisers will. You are on your ship all alone, and you left from your last assigned docking station yesterday.
+
+While on route to Earth, your sensors detect an anomoly of space in a nearby star system.  After looking at the readouts, you decide to check it out.  So, you drop out of hyperspace and change your course for the disruption.  As you approach it, you can see the anomaly as a small green cloud floating in space about 200,000km in front of you.  A bright light eminates from the center of the cloud, almost like a nebula would look, as the hue of the green clouds around it constantly change in brightness.
+
+Your ship's sensors cannot come up with any kind of explanation as to what that thing is.  As you move your ship in closer to get a better scan, the rift suddenly emits a bright flash of light.  All of your controls and instruments go haywire and the engine system is damaged.  Your small ship is thrown out of control and is being pulled into the gravity well of a nearby planet.  You try to recover stability but it's useless.  There's nothing you can do but wait until you impact on the surface.  You soon enter the atmosphere of the planet and brace yourself for an impact.
+
+It was only a matter of minutes until your ship slammed into the ground.  But the impact wasn't all that intense.  You didn't even get any cuts.  As you peer out your window, you can see a vast valley of snow. You check your sensors to determine what planet you are on.  Damaged by the impact, this task takes forever.  Finally, after a few minutes, the computer tells you that you are on the planet Arguillius VI (six), the 6th planet in the Alterian system.  You think to yourself for a minute, this planet hasn't been inhabited by any life since 2017, due to the decreasing temperatures that fell apon the atmosphere after a nearby star exploded. The colonists that lived here had to evacutate and the planet was turned to a big ball of snow and ice.  You've heard rumors through the ISTC that some colonists stayed on Arguillius VI.  But you never believed them. Suddenly, you start to hope that they are true.....
+
+[Press any key...]
+
+[ Crash Site                                              Score: 1  Moves: 0 ]
+As you open the hatch to your once glorious ship, it falls and burries itself into the snow below on the ground.  You step out onto the ground and find that the snow is only about 7 or 8 inches deep.  You look up into the sky at the purple clouds of Arguillius VI and wonder if you'll find a way off of this baron planet. You look around and see that you were lucky enough to crash in the middle of a small crater in a mountain range. From what you can see, the mountains go on for miles in each direction. You search your ship for supplies or anything that you can take with you, but all of them were either damaged or burnt in the crash.  Well, it looks like you've got your work cut out for you.  As you look around a bit more, you notice that there is a small hole in the crater wall to the north.
+
+   Your shuttle is burried here in the snow.
+
+> x shuttle
+[x -> examine]
+[ Crash Site                                              Score: 1  Moves: 1 ]
+Your ship looks pretty bad.  It went nose first into the snow and must have hit the rocks below.  The engines are out of service for good you're not getting off this planet in this thing. There is some green slime all over the engines.  Must be what caused the engine malfunction in space. You look into the shuttle for anything you can use, all you can find is a nuclear flashlight.
+
+> get flashlight
+[ Crash Site                                              Score: 1  Moves: 2 ]
+You get the flashlight
+
+> turn flashlight
+[ Crash Site                                              Score: 0  Moves: 3 ]
+You turn on the flashlight, it is now shining brightly.
+
+> n
+[ Cave                                                    Score: 1  Moves: 4 ]
+This a small cave that must be part of an intricate system of caves throughout the mountain.  This must be where the colonists lived before the storm settled on the planet.  The walls here are jagged and are a shade of grey.  There doesn't appear to be anything in this room of value. There is a bright light coming from a hole on the wall to the south, and there's another hole on the wall to the north.
+
+> n
+[ Deep Cave Room                                          Score: 1  Moves: 5 ]
+This is a small cave room that appears to have been made larger by some human means of excavating.  The walls here seem smoother than they should for a cave room.  To the south is an exit to another cave room, and there are two other exits from this room to the east and the west.
+
+> w
+[ Storage Room                                            Score: 2  Moves: 6 ]
+This appears to be a storage room of some kind, but if there was anything
+stored here, it's either been all used up or was removed completely.
+There's nothing here of interrest except the dark grey walls you've been
+seeing.
+       This sure is a dull cave.
+   There is a paper clip here
+
+> get clip
+[ Storage Room                                            Score: 2  Moves: 7 ]
+You get the clip
+
+> e
+[ Deep Cave Room                                          Score: 2  Moves: 8 ]
+This is a small cave room that appears to have been made larger by some human means of excavating.  The walls here seem smoother than they should for a cave room.  To the south is an exit to another cave room, and there are two other exits from this room to the east and the west.
+
+> e
+[ Stair Room                                              Score: 3  Moves: 9 ]
+This is a stair room, you must be at the highest level of the caves in this mountain since the stairs in front of you go down.  You can't see what is below since it is so dark in the next room.
+
+> d
+[ Stair Room (2nd Floor)                                 Score: 4  Moves: 10 ]
+This is the bottom of the stair room.  There's nothing in here of interrest, just a door to the east.  And the stairs that lead up to the top floor.
+
+> e
+[ North Hall                                             Score: 4  Moves: 11 ]
+This appears to be the north end of a medium size hallway.  The walls here seem to be very smooth and look like they were made with a laser torch. Amazingly, there is nothing around of interrest, just empty caves.  The south end of the hall is to your south, and there is an exit to the west also.
+
+> s
+[ South Hall                                             Score: 4  Moves: 12 ]
+This is the south end of a medium sized hall.  There is nothing here except that there are three doors out of this baron room.  One to the north, east, and west.
+
+> w
+[ Storage Room                                           Score: 6  Moves: 13 ]
+This appears to be another storage room.  There are holes in the wall that
+appear to have held up shelves at one time, but they are almost filled
+with cobwebs and dust.  There is a door to the east, the exit to this
+room.
+   There is a small screwdriver here on the floor.
+   There are a few small holes in the wall here.
+
+> get screwdriver
+[ Storage Room                                           Score: 6  Moves: 14 ]
+You get the screwdriver
+
+> e
+[ South Hall                                             Score: 6  Moves: 15 ]
+This is the south end of a medium sized hall.  There is nothing here except that there are three doors out of this baron room.  One to the north, east, and west.
+
+> e
+[ Cave Room                                              Score: 7  Moves: 16 ]
+The walls have partially caved in here in this room.  It's almost like
+something has slammed into each of them and made them collapse.  There are
+large rocks lying on the floor from the debris.  Also, on the walls and
+on some of the rocks is a greenish sludge.  It looks like some sort of
+waste product.
+   There is a crowbar here.
+   There are alot of large rocks here.
+   There is some green slime here on the rocks.
+
+> get crowbar
+[ Cave Room                                              Score: 7  Moves: 17 ]
+You get the crowbar
+
+> s
+[ Hallway                                                Score: 7  Moves: 18 ]
+This is a small hallway, the walls are narrow and the ceiling is low, so low that you have to duck down a bit.  There is an exit to the east and north.  It's pretty cold in here, it'll probably get colder as you continue down in the caves.
+
+> e
+[ Top Stair Room (2nd Floor)                             Score: 7  Moves: 19 ]
+You've found youself in another stair room, this is the top of this one as
+the stairs go down.  You're on the 2nd floor, the 3rd floor is down the
+stairs and you can see a faint light at the bottom of the stairs.  There
+is also a lamp haning on the wall here that gives this room some light.
+Stairs go down, and there is an exit to your west.
+   There is a lamp on the wall.
+
+> d
+[ Bottom Stair Room (3rd Floor)                          Score: 9  Moves: 20 ]
+This is the bottom of a small stairwell from the 3rd floor.  There are
+stairs that lead upward.  You can see a light eminating from the room at
+the top of the stairs.  There is a door to the east.
+   There is a small lantern here.
+
+> get lantern
+[ Bottom Stair Room (3rd Floor)                          Score: 9  Moves: 21 ]
+You get the lantern
+
+> e
+[ Elevator Room                                         Score: 10  Moves: 22 ]
+You've stepped into an elevator!  This must be how the colonists moved
+heavy equipment from certain floors during their time here.  The elevator
+seems to be rusty, and there is a small light that is flickering on and
+off on the ceiling.  There is a panel here, and two buttons marked "UP"
+and "DOWN" are on the panel.  The floor makes small cracking sounds as you
+move around in the cabin of the elevator.
+   There is a button here labeled "UP".
+   There is a button here labeled "DOWN"
+
+> press up button
+[ West Section of Large Opening                         Score: 11  Moves: 23 ]
+You press the UP button and the door in front of you closes and you can feel the elevator car being lifted.  Shortly, the elevator stops and the door opens.  Just as it does so, there is a cold breeze that comes through.  You step out of the elevator into the next room.
+
+This is a HUGE opening in the mountains.  There is a layer of snow here
+about a foot deep.  It's even colder out here than inside, probably
+because you're outside now.  The wind is blowing pretty moderatly and the
+purple clouds are visible above you in the sky.  This is the west section
+of the opening, to the north is the north section, to the south is the
+south section and to the east is the eastern section.  To the west is a
+locked elevator door.
+   The locked elevator door is behind you.
+
+> n
+[ North Section of Opening                              Score: 11  Moves: 24 ]
+This is the north section of the large opening, it's still very cold here.
+You might want to get back inside soon, you might freeze to death.
+There is also a large crate up against the wall here.  To the south is the
+southern section of the opening, to the east is the eastern section, and
+to the west is the western section.
+   There is a large crate here.
+
+> open crate
+[ North Section of Opening                              Score: 12  Moves: 25 ]
+You have opened the crate.
+Inside, you see the following:
+   There is a waste bottle here.
+
+> get bottle
+[ North Section of Opening                              Score: 12  Moves: 26 ]
+You get the bottle
+
+> s
+[ South Section of Large Opening                        Score: 12  Moves: 27 ]
+This is the southern section of this large opening.  There is an exit to
+the south.  As you look around, there is a skeleton of a man lying
+partially in the snow and against the wall.  It is very decomposed and
+there is no flesh left, just bones.  It's very disgusting.  It's the first
+sign that there were some cololist left here for a while.
+   There is a brown wallet here.
+   There is a skeleton of a very dead man lying in the snow here.
+
+> s
+[ Hallway                                               Score: 12  Moves: 28 ]
+This appears to be a hallway of some sort.  There's nothing much to see here, just it's bare walls.  There's a door to the east, and to the south is a small hole in the wall.  To the north is a larger hole, but pretty much the same.
+
+> quit
+
+==============================================================================
+  IF YOU WISH TO CONTINUE PLAYING THIS GAME, PLEASE REGISTER IT WITH THE
+  GAME AUTHOR.  THIS IS A SHAREWARE PROGRAM AND YOU HAVE REACHED THE
+  FARTHEST POINT ALLOWED ON THE TRIAL VERSION.  REGISTER YOUR COPY OF
+  THE RIFT ADVENTURE GAME FOR THE FULL VERSION AND THE ENDING.
+==============================================================================
+THIS GAME NEEDS TO BE REGISTERED
+
+Your score is 12 (out of 39 possible).
+You have visited 18 locations (out of 37 in the game)

@@ -1,0 +1,189 @@
+
+
+# Ship: escape the cabin with the keg
+open window
+get key
+unlock door with key
+open door
+get keg
+open keg
+empty keg
+e
+n
+get dagger
+s
+u
+e
+w
+n
+n
+w
+se
+s
+w
+sw
+get twigs
+ne
+e
+nw
+l
+l
+l
+l
+l
+l
+l
+l
+tell girl
+tell girl
+get sword
+se
+e
+se
+attack serpent with sword
+w
+put twigs in fire
+get twigs
+se
+s
+cut vines with sword
+get vines
+extinguish twigs
+nw
+ne
+nw
+drop sword
+# Keg + plank + vines bridge the quicksand
+tie keg to plank
+se
+e
+se
+w
+se
+s
+sw
+put contraption in quicksand
+s
+tell figure
+u
+get gloves
+wear gloves
+d
+e
+ne
+e
+u
+e
+e
+examine door
+push head
+e
+open drawer
+get leaden key
+get globe
+# Cell: leaden key, globe; lab gives golden key, fizzy object, tiny key
+pull tapestry
+n
+turn on burner
+open retort
+put leaden key in retort
+get golden key
+unlock bottom drawer with golden key
+open bottom drawer
+get object
+open top drawer
+get vial
+open vial
+empty vial
+get tiny key
+open middle drawer
+s
+unlock book with tiny key
+
+# Inside the book: kill the apparition, wander until Chap. 5, then up
+read book
+n
+n
+n
+attack apparition with object
+z
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+u
+# Table of contents: Chap. 9 is DENW
+read letters
+d
+e
+n
+w
+get object
+s
+u
+u
+w
+d
+n
+n
+e
+# Enchant the flowers on the plateau
+throw object at flowers
+get flowers
+s
+w
+sw
+n
+w
+n
+ne
+nw
+# Wait at West Stream for Miranda
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+give flowers to girl
+quit

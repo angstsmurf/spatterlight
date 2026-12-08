@@ -1,0 +1,45 @@
+
+e
+e
+e
+s
+get game
+n
+w
+w
+examine computer
+turn switch
+examine computer
+s
+give game to varzella
+sw
+dive
+get bottle
+open bottle
+get note
+u
+ne
+e
+jump
+w
+give note to salar
+get wrench
+se
+get book
+open door
+w
+get zorba
+e
+nw
+e
+e
+give book to dizzy
+nw
+w
+w
+n
+n
+n
+look
+e
+q

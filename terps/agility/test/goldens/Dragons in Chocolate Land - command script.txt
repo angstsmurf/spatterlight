@@ -1,0 +1,168 @@
+# --- Dragons in Chocolate Land: part 1 (cave, cove, ocean, dark passage)
+x
+get glowstone
+e
+break egg
+e
+e
+get scale
+get star
+bounce
+s
+get water
+dig
+n
+w
+w
+throw water at dragonet
+kiss dragonet
+e
+e
+s
+e
+get fish
+w
+s
+w
+w
+w
+blow whistle
+give fish to dolphin
+e
+e
+e
+n
+give dewifish to dragonet
+s
+s
+s
+s
+w
+drop glowstone
+drop whistle
+get stick
+n
+d
+d
+n
+get bubble
+e
+e
+move rock
+stick
+n
+n
+n
+n
+n
+n
+n
+n
+n
+get tank
+get storybook
+s
+e
+d
+e
+e
+e
+n
+n
+n
+climb cliff
+e
+n
+break licorice with stick
+n
+get large marshroom
+s
+ride marshroom
+get kokoleka
+sleep
+n
+u
+tell eclipse
+ask eclipse about dragonet
+ask eclipse about scale
+ask eclipse about kokoleka
+ask eclipse about council
+yes
+d
+s
+drop stick
+s
+s
+s
+s
+s
+s
+s
+s
+get vine
+n
+n
+n
+n
+n
+n
+n
+n
+n
+u
+ride eclipse
+inventory
+n
+e
+get water
+e
+n
+put bubble on plant
+w
+w
+n
+e
+n
+nw
+put kokoleka on altar
+se
+n
+ne
+give storybook to bookwyrm
+sw
+s
+s
+w
+s
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+give vine to dragonet
+climb vine
+throw water at nest
+look
+get pendant
+n
+e
+n
+nw
+put pendant on altar
+ask eclipse about council

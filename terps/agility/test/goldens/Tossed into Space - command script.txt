@@ -1,0 +1,73 @@
+
+
+start projector
+sw
+sw
+get pack
+x scope
+use scope
+turn knob
+x panel
+nw
+get pistol
+se
+d
+s
+get key
+n
+se
+get lettuce
+eat lettuce
+nw
+ne
+get bottle
+sw
+nw
+get rock
+se
+w
+unlock trunk with key
+open trunk
+drop leisure clothes
+get spacesuit
+wear spacesuit
+e
+d
+get jetpack
+wear jetpack
+u
+u
+ne
+ne
+stop projector
+use jetpack
+look
+put bottle in hole
+push button
+get bottle
+use jetpack
+start projector
+sw
+sw
+d
+sw
+d
+get book
+read book
+pour fuel
+u
+ne
+u
+set course
+ne
+ne
+stop projector
+sw
+sw
+push button
+pull button
+pull switch
+enter tube
+push button
+
+

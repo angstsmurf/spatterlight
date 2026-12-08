@@ -1,0 +1,120 @@
+# The Unborn One: spider route through the cave to the Citadel; 100/100
+
+
+s
+examine brook
+get coin
+e
+examine hedgerow
+get vial
+s
+e
+n
+examine tree
+examine roots
+get arrow
+s
+w
+w
+w
+n
+examine cutting
+get ankh
+n
+give arrow to archer
+wear shirt
+w
+examine fire
+examine fire
+get glove
+wear glove
+get iron piton
+get metal piton
+examine floor
+get stone
+examine rafters
+throw stone
+get sack
+put mallet in sack
+e
+s
+s
+e
+e
+e
+n
+e
+speak shroud
+w
+s
+w
+w
+s
+w
+give shirt to balmazar
+wear helmet
+e
+n
+w
+cut stump
+get woodcut
+make woodcut
+wear shinguards
+examine hollow
+get powder
+e
+s
+w
+w
+w
+throw powder
+examine ashes
+get keycode
+e
+e
+e
+s
+get mallet
+hit iron piton
+hit metal piton
+up
+
+s
+w
+w
+examine causeway
+get earplugs
+e
+e
+up
+
+e
+examine dust
+get flybox
+insert keycode
+type 10
+s
+examine cave
+examine cave
+get spinner
+examine roof
+get web
+throw flybox
+s
+
+w
+use spinner
+s
+
+examine wall
+get adhesive
+sing song
+up entrance
+
+fix web
+break vial
+e
+throw vial
+show ankh
+
+quit

@@ -1,0 +1,1512 @@
+
+Loading game...
+
+           _____________________________________________________
+           _____________________________________________________
+
+           Q U E S T    F O R    T H E    B L A C K    P E A R L
+           _____________________________________________________
+
+                                          Version 1.5           
+                               An All-Text Adventure Game       
+               Game and Text Copyright 1992 by Ralph W. Varble  
+           _____________________________________________________
+           _____________________________________________________
+
+                                dummy line
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gameg
+
+     The telegram was mysterious and compelling:
+
+        FOUND ISLAND OF NAECO TRIBE-STOP-ACTIVE VOLCANO THREATENS
+        EXPEDITION-STOP-NATIVES LEAVING ISLAND-STOP-NEED YOUR HELP
+        TO FIND FABLED BLACK PEARL-STOP-WILL MEET YOU IN LARGE
+        CLEARING IN CENTER OF ISLAND TUESDAY-STOP-DIRECTIONS FOLLOW-
+        STOP-STOP
+                                                -ROWLAND
+
+Of course, you knew Professor Rowland had left the university on sabbatical to search for the fabled black pearl of the South Seas, but you (nor anyone else) had really expected him to find it, or even the island on which it was located.  Twelve years as Rowland's assistant wasn't wasted, though, and you knew the old man was on to something with the telegram, so you arranged to have your classes and research covered at the university for a few weeks to aid the professor.
+
+Now, sitting in the helicopter approaching the island, doubts begin to crowd your head.  "What if he's just crazy, after all?"  "What would a failure do to my reputation at the university?"  "On the other hand, fame and fortune could be ours if he's right!"
+
+Your sudden feelings of hope are dashed as you make the final approach to the island.  The volcano referred to as active in the telegram has obviously erupted.  The island is difficult to see through the clouds of black ash.  Lava flows have already covered approximately one-third of the small island.  Jeffries, your pilot, tells you he's ready to set down in the clearing.  It is apparent you are not going to have time for a long visit.  As the helicopter sets down, you look at your watch and tell Jeffries to return to the clearing in exactly 12 hours.  Much more time than that, and there won't be a safe place for a pick-up.
+
+    As you watch the helicopter rise above the tropical growth, you wonder
+about the professor--since he wasn't here to meet you, maybe he's already
+left the island.  From the sounds of the volcano in the distance, you begin
+to also wonder if 12 hours was too much time...
+          --- HIT ANY KEY ---
+
+e
+
+[ Clearing in the Jungle                                  Score: 0  Moves: 0 ]
+You are standing in a large clearing in the midst of a tropical jungle.
+The undergrowth is very thick, and no trails are obvious.  While you
+would expect the jungle to be noisy, it is eerily quiet, except for a soft
+roaring sound coming from the south.
+   There is a faded sign off to the right.
+   There is a yellow tube here.
+
+> get tube
+[ Clearing in the Jungle                                  Score: 0  Moves: 1 ]
+You pick up the yellow tube.
+
+> read watch
+[ Clearing in the Jungle                                  Score: 0  Moves: 2 ]
+The time is currently 8:09 a.m.
+
+> n
+[ Jungle                                                  Score: 0  Moves: 3 ]
+You are lost in the thick growth of tropical plants near the clearing. Plants are all around you--there are no obvious pathways or trails leading anywhere!
+
+> sw
+[ Rocky Beach                                             Score: 0  Moves: 4 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing on a beach composed of small rocks.  The ocean stretches out in front of you to the west, and the jungle stands behind you to the northeast.  Just south of here an enormous sand castle rises up from the beach with towers, buttresses, windows, and an opening that's big enough to enter!
+
+> s
+[ Sand Castle                                             Score: 0  Moves: 5 ]
+You are standing inside the largest sand castle you have ever seen.  The
+small area in which you are standing has been hollowed out, but most of the
+castle is solid sand.  This is truly an amazing piece of work!
+   There is a brightly colored plastic pail here.
+
+> get pail
+[ Sand Castle                                             Score: 0  Moves: 6 ]
+You pick up the plastic pail.
+
+> n
+[ Rocky Beach                                             Score: 0  Moves: 7 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing on a beach composed of small rocks.  The ocean stretches out in front of you to the west, and the jungle stands behind you to the northeast.  Just south of here an enormous sand castle rises up from the beach with towers, buttresses, windows, and an opening that's big enough to enter!
+
+> ne
+[ Jungle                                                  Score: 0  Moves: 8 ]
+You are lost in the thick growth of tropical plants near the clearing. Plants are all around you--there are no obvious pathways or trails leading anywhere!
+
+> ne
+[ Ruined Village                                          Score: 5  Moves: 9 ]
+You are standing at the edge of a ruined village.  There once were several thatch huts here, and you can see an area in the center of the village that contains a large fire circle.  Most of the buildings are burning, as molten lava has spread from the far side of the village towards the area where you are standing.  The only escape is into the jungle to your southwest.
+
+> sw
+[ Jungle                                                 Score: 5  Moves: 10 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are lost in the thick growth of tropical plants near the clearing. Plants are all around you--there are no obvious pathways or trails leading anywhere!
+
+> w
+[ Clearing in the Jungle                                 Score: 5  Moves: 11 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a large clearing in the midst of a tropical jungle.
+The undergrowth is very thick, and no trails are obvious.  While you
+would expect the jungle to be noisy, it is eerily quiet, except for a soft
+roaring sound coming from the south.
+   There is a faded sign off to the right.
+
+> s
+[ Rock Outcroppings                                      Score: 5  Moves: 12 ]
+You are moving through the jungle growth.  Outcroppings of rock have
+appeared on either side of you.  To the south, the growth gives way to more
+rocks in what appears to be a small grotto.  The jungle leads back to the
+north.
+   There is a colorful parrot sitting up here, watching you.
+
+> s
+[ Grotto                                                 Score: 5  Moves: 13 ]
+Squaaak!  Find the Pearl!  Find the Pearl!  Squaaak!
+
+You are standing in a small grotto.  The air here is damp, but full of
+exotic jungle scents.  To the east, a waterfall pours over a rock formation
+and into a pool directly in front of you.  The pool is surrounded by rock
+formations and lovely flowers.  The rocks are too sharp to walk on except
+for the flat area where you are standing.  There is a barely visible trail
+through the rocks to the north.
+   There is a colorful parrot sitting up here, watching you.
+
+> listen to parrot
+I don't understand 'listen' as a verb.
+
+> enter pool
+[ Pool of Water                                         Score: 15  Moves: 14 ]
+Squaaak!  You're a fool, Rowland, you always were.  The pearl is mine!!
+
+You execute a beautiful swan dive into the pool.  As your body cuts into the water, you swear the orchids near the waterfall are holding up little cards with tiny numbers on them.
+
+You are swimming on the surface of a small pool of water.  Rocks surround
+the pool on all sides, but you could probably climb out on the northern
+edge.  To the east, a waterfall cascades over a rock outcropping into the
+pool.  The water in the pool is clear, and does not seem too deep.  The
+turbulence created by the waterfall makes it difficult to see the sandy
+bottom of the pool while swimming on the surface.
+   There is a colorful parrot sitting up here, watching you.
+
+> d
+[ Underwater                                            Score: 30  Moves: 15 ]
+The parrot gets bored with your company and flies away.
+
+You are swimming underwater in a small pool.  Strange ferns sway in the
+moving water, and a few brightly colored fish swim by.  The bottom of the
+pool is covered with a fine, pink sand.
+   There is a large shiny steel key here. (  in the sand )
+
+> get key
+[ Underwater                                            Score: 30  Moves: 16 ]
+You pick up the shiny key.
+
+> u
+[ Pool of Water                                         Score: 30  Moves: 17 ]
+You are swimming on the surface of a small pool of water.  Rocks surround the pool on all sides, but you could probably climb out on the northern edge.  To the east, a waterfall cascades over a rock outcropping into the pool.  The water in the pool is clear, and does not seem too deep.  The turbulence created by the waterfall makes it difficult to see the sandy bottom of the pool while swimming on the surface.
+
+> e
+[ Behind Waterfall                                      Score: 40  Moves: 18 ]
+You are standing on a small shelf of rock behind a waterfall, which pours
+over an outcropping of rock a few feet above your head.  Below you and to
+the west is the pool.
+   Before you, a large wooden door is set into the rock.
+
+> unlock door with key
+[ Glowing Cave                                          Score: 60  Moves: 19 ]
+The door swings open, and you step through.  Suddenly, the door slams behind you, and you hear a loud CLICK.
+
+You are standing in a cave filled with glowing light.  The walls are
+covered with brightly colored mosses and lichens which glow warmly.  To the
+west is a doorway, and there is a room to the east that is not as brightly
+lit as this one.
+   Before you, a large wooden door is set into the rock.
+
+> e
+[ Dimly Lit Room                                        Score: 60  Moves: 20 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room dimly lit from the west.  You can see entrances
+to other rooms to the north and south.  The room to the north has a funny
+smell.  To the east is an elaborate archway.
+   A Brass Lamp is lying nearby.
+
+> get lamp
+[ Dimly Lit Room                                        Score: 60  Moves: 21 ]
+You pick up the brass lamp.
+
+> light lamp
+[ Dimly Lit Room                                        Score: 70  Moves: 22 ]
+Your lamp is now lit and shining brightly!
+
+> e
+[ Maze Entrance                                         Score: 70  Moves: 23 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of polished black granite, with exits in several
+different directions.  To the southwest is an elaborate archway.
+   There is a polished brass plaque mounted on the wall.
+
+> s
+[ Obligatory Maze                                       Score: 70  Moves: 24 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of polished black granite, with several exits in different directions.
+
+> e
+[ Obligatory Maze                                       Score: 70  Moves: 25 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of black polished granite, with several exits in different directions.
+
+> n
+[ Obligatory Maze                                       Score: 70  Moves: 26 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of black polished granite, with exits in several different directions.
+
+> e
+[ Obligatory Maze                                       Score: 70  Moves: 27 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of polished (black) granite, with several exits in different directions.
+
+> e
+[ Obligatory Maze                                       Score: 70  Moves: 28 ]
+You are standing in a room of polished (black) granite, with exits in several different directions.
+
+> s
+[ Obligatory Maze                                       Score: 70  Moves: 29 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of (black) polished granite, with several exits in different directions.
+
+> w
+[ Obligatory Maze                                       Score: 70  Moves: 30 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of (black) polished granite, with exits in several different directions.
+
+> s
+[ Obligatory Maze (Stairs)                              Score: 70  Moves: 31 ]
+You are standing in a room of polished black granite.  Exits lead off in several different directions, and there is a staircase leading down to the southwest.
+
+> d
+[ Granite Chamber                                       Score: 80  Moves: 32 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of rough black granite, with steps leading up at
+one end.
+   Off to the side lies a rusty old gas powered stone polisher.
+   A dusty skeleton lies in the corner near the stone polisher.
+   There is a tattered piece of paper lying here. (  in the skeleton's ha)
+
+> read paper
+[ Granite Chamber                                       Score: 80  Moves: 33 ]
+How I got here:
+EAST - EAST - NORTH - EAST - EAST - SOUTH - WEST - SOUTH - DOWN
+The Pearl is... (the rest of the paper is too worn to read)
+
+> x polisher
+[x -> examine]
+[ Granite Chamber                                       Score: 80  Moves: 34 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. This is a very large machine that resembles, more than anything, a lawnmower with a buffer pad where the blade should be, and grips on either side of the engine instead of a handle.  A cord hangs partway out of the engine casing.  The machine is badly rusted, and would probably not be worth even trying to start.  It looks too heavy to carry. The engine casing has something written on it.
+
+> u
+[ Obligatory Maze (Stairs)                              Score: 80  Moves: 35 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of polished black granite.  Exits lead off in several different directions, and there is a staircase leading down to the southwest.
+
+> n
+[ Obligatory Maze                                       Score: 80  Moves: 36 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of (black) polished granite, with exits in several different directions.
+
+> e
+[ Obligatory Maze                                       Score: 80  Moves: 37 ]
+You are standing in a room of (black) polished granite, with several exits in different directions.
+
+> n
+[ Obligatory Maze                                       Score: 80  Moves: 38 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of polished (black) granite, with exits in several different directions.
+
+> w
+[ Obligatory Maze                                       Score: 80  Moves: 39 ]
+You are standing in a room of polished (black) granite, with several exits in different directions.
+
+> w
+[ Obligatory Maze                                       Score: 80  Moves: 40 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of black polished granite, with exits in several different directions.
+
+> s
+[ Obligatory Maze                                       Score: 80  Moves: 41 ]
+You are standing in a room of black polished granite, with several exits in different directions.
+
+> w
+[ Obligatory Maze                                       Score: 80  Moves: 42 ]
+You are standing in a room of polished black granite, with several exits in different directions.
+
+> w
+[ Maze Entrance                                         Score: 80  Moves: 43 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room of polished black granite, with exits in several
+different directions.  To the southwest is an elaborate archway.
+   There is a polished brass plaque mounted on the wall.
+
+> sw
+[ Dimly Lit Room                                        Score: 80  Moves: 44 ]
+You are standing in a room dimly lit from the west.  You can see entrances to other rooms to the north and south.  The room to the north has a funny smell.  To the east is an elaborate archway.
+
+> n
+[ Locker Room                                           Score: 80  Moves: 45 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are in a large room that smells like old tennis shoes.  Rows and rows
+of lockers sit open and empty before you.
+   One of the lockers in the room is closed and locked, and has a name on it.
+   The locker is fitted with a combination lock.
+
+> turn dial
+Without warning, the ground underneath your feet jerks violently, and a
+rumbling sound can be heard in the distance.
+    WHICH DIRECTION (LEFT OR RIGHT)?
+
+left
+
+Enter a number from 1 to 70: 9
+[ Locker Room                                           Score: 80  Moves: 46 ]
+Click.
+
+> turn dial
+Without warning, the ground underneath your feet jerks violently, and a
+rumbling sound can be heard in the distance.
+    WHICH DIRECTION (LEFT OR RIGHT)?
+
+right
+
+Enter a number from 1 to 70: 13
+[ Locker Room                                           Score: 80  Moves: 47 ]
+Click.
+
+> turn dial
+Without warning, the ground underneath your feet jerks violently, and a
+rumbling sound can be heard in the distance.
+    WHICH DIRECTION (LEFT OR RIGHT)?
+
+left
+
+Enter a number from 1 to 70: 60
+[ Locker Room                                           Score: 90  Moves: 48 ]
+After turning the dial to the last number, you pull up on the handle.
+There is a small puff of blue smoke, and the locker door swings open.
+   There are some heavily padded gloves here.
+
+> get gloves
+[ Locker Room                                           Score: 90  Moves: 49 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You pick up the heavy gloves.
+
+> s
+[ Dimly Lit Room                                        Score: 90  Moves: 50 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room dimly lit from the west.  You can see entrances to other rooms to the north and south.  The room to the north has a funny smell.  To the east is an elaborate archway.
+
+> s
+[ Damp Passage                                          Score: 90  Moves: 51 ]
+You are in a damp passage which runs north and south here.  The walls are covered with beaded moisture which reflects thousands of points of light back at you.  You pause for a moment, feeling vaguely Presidential.
+
+> s
+[ Sloping Curve                                         Score: 90  Moves: 52 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are in a sloping passage which seems to be curving to the west, and there is a dark opening to the north.
+
+> w
+[ East Side of Bridge                                   Score: 90  Moves: 53 ]
+You are standing at the eastern end of a very old rope and plank bridge
+which stretches out over a misty chasm.  There is no way to see through the
+mists to the bottom of the chasm (assuming it HAS a bottom).
+   There is a large sign here in front of the bridge.
+
+> go bridge
+[ Western End of Bridge                                Score: 100  Moves: 54 ]
+As you step on the bridge, it begins to sway back and forth.  You notice the quality of the knots is very poor, and the wood is extremely weak in several places.  It looks like this bridge has fallen apart and been put back together many times.  Fortuntely for you, you make it safely across.
+
+You are standing at a branch in a corridor.  To the east, an old rope
+bridge is swaying over a misty chasm.  Warm air blows out of the western
+passage, and there is an opening to the south.
+   There is a large sign here in front of the bridge.
+
+> w
+[ Warm Passage                                         Score: 100  Moves: 55 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are walking through a warm passageway that rises to the west, and gets warmer in that direction.  To the east is a cooler passageway.
+
+> w
+[ Warm Junction                                        Score: 100  Moves: 56 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a warm junction.  Passages lead off to the north, south, east, and west.  The passage to the west is still rising.  There is a loud noise coming from the room to the north, and the room to the south seems even hotter than this one!
+
+> s
+[ Hot Room                                             Score: 100  Moves: 57 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+Wow!  This room is so hot you can barely stand it!  The air shimmers in the
+heat.  The walls and floor are too hot to touch.  You can't stay in here
+much longer.  The only way out is to the North.
+   An iron box with a sturdy lock sits nearby.
+
+> wear gloves
+[ Hot Room                                             Score: 100  Moves: 58 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You put on the gloves.
+
+> get box
+[ Hot Room                                             Score: 100  Moves: 59 ]
+You pick up the box with your gloved hands.  The box feels very warm, even through the gloves.
+
+> n
+[ Warm Junction                                        Score: 100  Moves: 60 ]
+You are standing in a warm junction.  Passages lead off to the north, south, east, and west.  The passage to the west is still rising.  There is a loud noise coming from the room to the north, and the room to the south seems even hotter than this one!
+
+> n
+[ Noisy Room                                           Score: 100  Moves: 61 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+This is a very noisy room.  You can hear running water, but it is overshadowed by a loud roar that sounds like something pounding continuously on the ceiling.  The walls here are damp, and there is a small trickle of water running down the far wall, which has formed a small puddle of cool water several inches deep.
+
+> drop box in water
+[ Noisy Room                                           Score: 135  Moves: 62 ]
+As the box hits the water there is a hissing noise as most of the water is
+turned to steam, followed by a shrieking sound from the box.  Apparently,
+the temperature change was too much for the metal to take, and the box has
+shattered (although it is now much cooler).
+   There is a beautiful amulet here, of great age.
+
+> get amulet
+[ Noisy Room                                           Score: 135  Moves: 63 ]
+You pick up the ancient amulet.
+
+> remove gloves
+[ Noisy Room                                           Score: 135  Moves: 64 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You take off the gloves.
+
+> drop gloves
+[ Noisy Room                                           Score: 135  Moves: 65 ]
+You don't have that.
+
+> s
+[ Warm Junction                                        Score: 135  Moves: 66 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a warm junction.  Passages lead off to the north, south, east, and west.  The passage to the west is still rising.  There is a loud noise coming from the room to the north, and the room to the south seems even hotter than this one!
+
+> w
+[ Brightly Lit Passage                                 Score: 135  Moves: 67 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+Bright light streams in from the western entrance to this room, almost too bright for you to gaze upon.  The floor of this room slopes down to an eastern opening.
+
+> z
+[z -> wait]
+[ Brightly Lit Passage                                 Score: 135  Moves: 68 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Brightly Lit Passage                                 Score: 135  Moves: 69 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Brightly Lit Passage                                 Score: 135  Moves: 70 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. Time passes...
+
+> w
+[ Volcano Ledge                                        Score: 135  Moves: 71 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing on a ledge only about two feet wide.  Above you, the sun shines brightly on walls that refract the light into a myriad of colors. Far below you, a swirling cauldron of molten lava boils and bubbles.  The smell of sulfur is overwhelming.  A fine coat of ash covers everything at this level, but the ledge appears to spiral up around the inside of the crater to the rim.  Waves of heat fill the air around you, as you stand in awe, staring at the spectacle mother nature has provided.  There is a dimly lit opening to the south.
+
+> u
+[ Midway                                               Score: 135  Moves: 72 ]
+You are about midway between the top of the volcano and the opening on the
+ledge where you entered.  There is a small recess in the rock, which has
+collected a lot of ash during the recent eruptions.  There appears to be
+some type of carving on the back wall of the recess.
+   Some black ash lies here.
+
+> u
+[ Volcano Rim                                          Score: 140  Moves: 73 ]
+You are standing at the top of the crater of the volcano.  You can see the entire island from here, including the remains of a small village on the northern edge of the island which has been devastated by the lava flow. You can also see the small grotto and waterfall where you first entered the caves, and beyond them, the clearing.  Most of the rest of the island is covered with a mixture of jungle growth and molten lava.  There is a black speck in the clouds off to the east, but it is too far away to make out clearly.  The ledge you were standing on spirals down into the volcano.
+
+> d
+Without warning, the ground underneath your feet jerks violently, and there is a loud rumbling sound coming from directly below you.  You stand in awe as huge geysers of molten lava spew upwards towards the top of the crater. Naturally, some of the lava covers your body and you are instantly incinerated. Your score is 140 (out of 400 possible). You have visited 35 locations (out of 82 in the game)
+
+Your score gives you the rank of teaching assistant, and a free No. 2 pencil!
+
+***** You have died! *****
+
+Hmmm.... so you've gotten yourself killed. Would you like me to try a resurrection?
+
+?  y
+[ Clearing in the Jungle                               Score: 140  Moves: 73 ]
+You emerge coughing from a cloud of dark green smoke.
+
+You are standing in a large clearing in the midst of a tropical jungle.
+The undergrowth is very thick, and no trails are obvious.  While you
+would expect the jungle to be noisy, it is eerily quiet, except for a soft
+roaring sound coming from the south.
+   There is a faded sign off to the right.
+
+> s
+[ Rock Outcroppings                                    Score: 140  Moves: 74 ]
+You are moving through the jungle growth.  Outcroppings of rock have
+appeared on either side of you.  To the south, the growth gives way to more
+rocks in what appears to be a small grotto.  The jungle leads back to the
+north.
+   There is a colorful parrot sitting up here, watching you.
+
+> s
+[ Grotto                                               Score: 140  Moves: 75 ]
+Squaaak!  You're a fool, Rowland, you always were.  The pearl is mine!!
+
+You are standing in a small grotto.  The air here is damp, but full of
+exotic jungle scents.  To the east, a waterfall pours over a rock formation
+and into a pool directly in front of you.  The pool is surrounded by rock
+formations and lovely flowers.  The rocks are too sharp to walk on except
+for the flat area where you are standing.  There is a barely visible trail
+through the rocks to the north.
+   There is a colorful parrot sitting up here, watching you.
+
+> enter pool
+[ Pool of Water                                        Score: 140  Moves: 76 ]
+Squaaak!  Feed it!  Feed It!   Squaaak!
+
+You execute a beautiful swan dive into the pool.  As your body cuts into the water, you swear the orchids near the waterfall are holding up little cards with tiny numbers on them.
+
+You are swimming on the surface of a small pool of water.  Rocks surround
+the pool on all sides, but you could probably climb out on the northern
+edge.  To the east, a waterfall cascades over a rock outcropping into the
+pool.  The water in the pool is clear, and does not seem too deep.  The
+turbulence created by the waterfall makes it difficult to see the sandy
+bottom of the pool while swimming on the surface.
+   There is a colorful parrot sitting up here, watching you.
+
+> e
+[ Behind Waterfall                                     Score: 140  Moves: 77 ]
+The parrot gets bored with your company and flies away.
+
+You are standing on a small shelf of rock behind a waterfall, which pours over an outcropping of rock a few feet above your head.  Below you and to the west is the pool.
+
+> unlock door with key
+[ Glowing Cave                                         Score: 140  Moves: 78 ]
+The door swings open, and you step through.  Suddenly, the door slams behind you, and you hear a loud CLICK.
+
+You are standing in a cave filled with glowing light.  The walls are
+covered with brightly colored mosses and lichens which glow warmly.  To the
+west is a doorway, and there is a room to the east that is not as brightly
+lit as this one.
+   Before you, a large wooden door is set into the rock.
+
+> e
+[ Dimly Lit Room                                       Score: 140  Moves: 79 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room dimly lit from the west.  You can see entrances to other rooms to the north and south.  The room to the north has a funny smell.  To the east is an elaborate archway.
+
+> s
+[ Damp Passage                                         Score: 140  Moves: 80 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are in a damp passage which runs north and south here.  The walls are covered with beaded moisture which reflects thousands of points of light back at you.  You pause for a moment, feeling vaguely Presidential.
+
+> s
+[ Sloping Curve                                        Score: 140  Moves: 81 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are in a sloping passage which seems to be curving to the west, and there is a dark opening to the north.
+
+> w
+[ East Side of Bridge                                  Score: 140  Moves: 82 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing at the eastern end of a very old rope and plank bridge which stretches out over a misty chasm.  There is no way to see through the mists to the bottom of the chasm (assuming it HAS a bottom).
+
+> go bridge
+[ Western End of Bridge                                Score: 140  Moves: 83 ]
+As you step on the bridge, it begins to sway back and forth.  You notice the quality of the knots is very poor, and the wood is extremely weak in several places.  It looks like this bridge has fallen apart and been put back together many times.  Fortuntely for you, you make it safely across.
+
+You are standing at a branch in a corridor.  To the east, an old rope
+bridge is swaying over a misty chasm.  Warm air blows out of the western
+passage, and there is an opening to the south.
+   There is a large sign here in front of the bridge.
+
+> w
+[ Warm Passage                                         Score: 140  Moves: 84 ]
+You are walking through a warm passageway that rises to the west, and gets warmer in that direction.  To the east is a cooler passageway.
+
+> w
+[ Warm Junction                                        Score: 140  Moves: 85 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a warm junction.  Passages lead off to the north, south, east, and west.  The passage to the west is still rising.  There is a loud noise coming from the room to the north, and the room to the south seems even hotter than this one!
+
+> w
+[ Brightly Lit Passage                                 Score: 140  Moves: 86 ]
+Bright light streams in from the western entrance to this room, almost too bright for you to gaze upon.  The floor of this room slopes down to an eastern opening.
+
+> z
+[z -> wait]
+[ Brightly Lit Passage                                 Score: 140  Moves: 87 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Brightly Lit Passage                                 Score: 140  Moves: 88 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. Time passes...
+
+> z
+[z -> wait]
+[ Brightly Lit Passage                                 Score: 140  Moves: 89 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Brightly Lit Passage                                 Score: 140  Moves: 90 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. Time passes...
+
+> z
+[z -> wait]
+[ Brightly Lit Passage                                 Score: 140  Moves: 91 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Brightly Lit Passage                                 Score: 140  Moves: 92 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. Time passes...
+
+> w
+[ Volcano Ledge                                        Score: 140  Moves: 93 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing on a ledge only about two feet wide.  Above you, the sun shines brightly on walls that refract the light into a myriad of colors. Far below you, a swirling cauldron of molten lava boils and bubbles.  The smell of sulfur is overwhelming.  A fine coat of ash covers everything at this level, but the ledge appears to spiral up around the inside of the crater to the rim.  Waves of heat fill the air around you, as you stand in awe, staring at the spectacle mother nature has provided.  There is a dimly lit opening to the south.
+
+> u
+[ Midway                                               Score: 140  Moves: 94 ]
+You are about midway between the top of the volcano and the opening on the
+ledge where you entered.  There is a small recess in the rock, which has
+collected a lot of ash during the recent eruptions.  There appears to be
+some type of carving on the back wall of the recess.
+   Some black ash lies here.
+
+> get ash
+[ Midway                                               Score: 140  Moves: 95 ]
+You have put the ash in the pail.
+
+> d
+Without warning, the ground underneath your feet jerks violently, and there is a loud rumbling sound coming from directly below you.  You stand in awe as huge geysers of molten lava spew upwards towards the top of the crater. Naturally, some of the lava covers your body and you are instantly incinerated. Your score is 140 (out of 400 possible). You have visited 35 locations (out of 82 in the game)
+
+Your score gives you the rank of teaching assistant, and a free No. 2 pencil!
+
+***** You have died! *****
+
+<Sigh>  You've died *again*. Would you like me to try another resurrection?
+
+?  y
+[ Clearing in the Jungle                               Score: 140  Moves: 95 ]
+You emerge coughing from a cloud of dark green smoke.
+
+You are standing in a large clearing in the midst of a tropical jungle.
+The undergrowth is very thick, and no trails are obvious.  While you
+would expect the jungle to be noisy, it is eerily quiet, except for a soft
+roaring sound coming from the south.
+   There is a faded sign off to the right.
+
+> s
+[ Rock Outcroppings                                    Score: 140  Moves: 96 ]
+You are moving through the jungle growth.  Outcroppings of rock have
+appeared on either side of you.  To the south, the growth gives way to more
+rocks in what appears to be a small grotto.  The jungle leads back to the
+north.
+   There is a colorful parrot sitting up here, watching you.
+
+> s
+[ Grotto                                               Score: 140  Moves: 97 ]
+Squaaak!  Volcano erupting!  Volcano erupting!  Squaaak!
+
+You are standing in a small grotto.  The air here is damp, but full of
+exotic jungle scents.  To the east, a waterfall pours over a rock formation
+and into a pool directly in front of you.  The pool is surrounded by rock
+formations and lovely flowers.  The rocks are too sharp to walk on except
+for the flat area where you are standing.  There is a barely visible trail
+through the rocks to the north.
+   There is a colorful parrot sitting up here, watching you.
+
+> enter pool
+[ Pool of Water                                        Score: 140  Moves: 98 ]
+Squaaak!  Feed it!  Feed It!   Squaaak!
+
+You execute a beautiful swan dive into the pool.  As your body cuts into the water, you swear the orchids near the waterfall are holding up little cards with tiny numbers on them.
+
+You are swimming on the surface of a small pool of water.  Rocks surround
+the pool on all sides, but you could probably climb out on the northern
+edge.  To the east, a waterfall cascades over a rock outcropping into the
+pool.  The water in the pool is clear, and does not seem too deep.  The
+turbulence created by the waterfall makes it difficult to see the sandy
+bottom of the pool while swimming on the surface.
+   There is a colorful parrot sitting up here, watching you.
+
+> e
+[ Behind Waterfall                                     Score: 140  Moves: 99 ]
+The parrot gets bored with your company and flies away.
+
+You are standing on a small shelf of rock behind a waterfall, which pours over an outcropping of rock a few feet above your head.  Below you and to the west is the pool.
+
+> unlock door with key
+[ Glowing Cave                                        Score: 140  Moves: 100 ]
+The door swings open, and you step through.  Suddenly, the door slams behind you, and you hear a loud CLICK.
+
+You are standing in a cave filled with glowing light.  The walls are
+covered with brightly colored mosses and lichens which glow warmly.  To the
+west is a doorway, and there is a room to the east that is not as brightly
+lit as this one.
+   Before you, a large wooden door is set into the rock.
+
+> e
+[ Dimly Lit Room                                      Score: 140  Moves: 101 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a room dimly lit from the west.  You can see entrances to other rooms to the north and south.  The room to the north has a funny smell.  To the east is an elaborate archway.
+
+> s
+[ Damp Passage                                        Score: 140  Moves: 102 ]
+You are in a damp passage which runs north and south here.  The walls are covered with beaded moisture which reflects thousands of points of light back at you.  You pause for a moment, feeling vaguely Presidential.
+
+> s
+[ Sloping Curve                                       Score: 140  Moves: 103 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are in a sloping passage which seems to be curving to the west, and there is a dark opening to the north.
+
+> w
+[ East Side of Bridge                                 Score: 140  Moves: 104 ]
+You are standing at the eastern end of a very old rope and plank bridge which stretches out over a misty chasm.  There is no way to see through the mists to the bottom of the chasm (assuming it HAS a bottom).
+
+> go bridge
+[ Western End of Bridge                               Score: 140  Moves: 105 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. As you step on the bridge, it begins to sway back and forth.  You notice the quality of the knots is very poor, and the wood is extremely weak in several places.  It looks like this bridge has fallen apart and been put back together many times.  Fortuntely for you, you make it safely across.
+
+You are standing at a branch in a corridor.  To the east, an old rope
+bridge is swaying over a misty chasm.  Warm air blows out of the western
+passage, and there is an opening to the south.
+   There is a large sign here in front of the bridge.
+
+> s
+[ Warm Sand                                           Score: 140  Moves: 106 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are walking through ankle-deep warm sand.  Rocks rise steeply to the
+west, and the sand gives way to a misty chasm to the east.  The rocks curve
+around this sandy area.  There is an obvious entrance through the rocks to
+the north, and you might be able to climb through the rocks to the
+southwest.
+   There is some white sand here.
+
+> sw
+[ Craggy Place                                        Score: 140  Moves: 107 ]
+You are climbing through some rock outcroppings.  While most of the rock here is rough, there is one odd-looking formation to the southwest that appears to be polished smooth.  It's too hard to tell from here, but it might be an opening.  Below, you can see a cleft in the rocks, and you could probably climb through the rocks to the north.
+
+> sw
+[ Fork                                                Score: 140  Moves: 108 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+The passageway forks here to the northwest and southwest.  A polished rock formation leads to the northeast.
+
+> sw
+[ Shadowy Passageway                                  Score: 140  Moves: 109 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+The light from your lamp creates huge shadows on the walls due to the extent the walls protrude into the chamber.  There are exits visible to the west and northeast.
+
+> w
+[ Broken Passage                                      Score: 140  Moves: 110 ]
+This room has been broken apart, possibly from the tremors caused by the eruptions.  Between the broken rocks you can make out an exit to the west. There is another exit to the east, and you might be able to squeeze through a crack in the rocks to the southwest.
+
+> w
+[ Stalactite Room                                     Score: 140  Moves: 111 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+This is a large room with a very high ceiling.  There is a hole in the floor about five feet wide, and an exit to the east.  Passing down through the hole is the largest stalactite you have ever seen!  Starting at the roof, it is probably about 5 feet in diameter, but by the time it gets to the hole in the floor, it is about 5 inches.
+
+> slide down stalactite
+[ Stalagmite Room                                     Score: 150  Moves: 112 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. Throwing caution to the wind, you grasp the stalactite and slide down it to the room below.  Wheeeeeeeeeeee!
+
+You are standing in a high-ceilinged room with exits to the northeast and southwest.  An enormous stalagmite rises up to the ceiling, and passes through a hole about five feet wide.  The stalagmite is about three feet around at its base, but is only a few inches in diameter as is passes through the hole in the ceiling.
+
+> sw
+[ In Front of the "Greasy Spoon"                      Score: 150  Moves: 113 ]
+You are standing just outside a building that resembles the roadside diner you pass on your way to the university.  It has several windows in the front, and a large neon sign over the front door that says "Greasy Spoon." The letters flash on and off, and then individually in sequence. The door to the building is standing open.  There is another exit to your northeast.
+
+> s
+[ East End of Dining Room                             Score: 150  Moves: 114 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing at the eastern end of the Greasy Spoon's dining area. From here, you can exit the building to the north, or walk over to the counter area at the western end of the room.  The tables and chairs here are made of metal and plastic.  Each table has a napkin dispenser and salt and pepper shakers on it.  From the looks of things, the people here left in a hurry.
+
+> w
+[ Counter Area                                        Score: 150  Moves: 115 ]
+You are standing by the counter area of the dining room, which extends to the east.  Again, the evidence is that people here left in a big hurry. There is a doorway to the northwest behind the counter marked "KITCHEN."
+
+> nw
+[ Kitchen                                             Score: 165  Moves: 116 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+This looks like a typical restaurant kitchen:  big stove, lots of pots and
+pans and dishes, refrigerator, etc.  A sign on the wall reads "Theft of
+DINER items protected by WRESTO spell!"  I guess that means you can't take
+any pans or the refrigerator.  There are exits to the northeast and
+southeast from this room.
+   A beautiful silver chalice is here.
+
+> get chalice
+[ Kitchen                                             Score: 165  Moves: 117 ]
+You pick up the silver chalice.
+
+> ne
+[ Pantry                                              Score: 165  Moves: 118 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+This is the food storage area for the diner.  It consists of a small room
+with several shelves built into the walls.  The shelves are virtually
+empty.
+   There is a box of cereal here.
+
+> open box
+[ Pantry                                              Score: 175  Moves: 119 ]
+There are some WIZARD BITS scattered here. There is a magic book here.
+
+> get book
+[ Pantry                                              Score: 175  Moves: 120 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You pick up the magic book.
+
+> read book
+[ Pantry                                              Score: 175  Moves: 121 ]
+The book only has four pages.  Page 1 has the word WRESTO at the top in large letters, and in smaller letters, "Protects your valuables from being moved when you're not at home!"  Page 2 has the word XANORD at the top, and says, "Transportation spell--works only in certain locations."  Page 3 has the word ZIVKKY at the top, and says, "Causes weapons to vanish!"  Page 4 has a picture of the cartoon wizard above the logo of the manufacturer, General Amalgamated Industrial Food Enterprises, Inc.  Underneath the logo are the words, "Buy More Cereal!"
+
+> sw
+[ Kitchen                                             Score: 175  Moves: 122 ]
+This looks like a typical restaurant kitchen:  big stove, lots of pots and pans and dishes, refrigerator, etc.  A sign on the wall reads "Theft of DINER items protected by WRESTO spell!"  I guess that means you can't take any pans or the refrigerator.  There are exits to the northeast and southeast from this room.
+
+> se
+[ Counter Area                                        Score: 175  Moves: 123 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing by the counter area of the dining room, which extends to the east.  Again, the evidence is that people here left in a big hurry. There is a doorway to the northwest behind the counter marked "KITCHEN."
+
+> e
+[ East End of Dining Room                             Score: 175  Moves: 124 ]
+You are standing at the eastern end of the Greasy Spoon's dining area. From here, you can exit the building to the north, or walk over to the counter area at the western end of the room.  The tables and chairs here are made of metal and plastic.  Each table has a napkin dispenser and salt and pepper shakers on it.  From the looks of things, the people here left in a hurry.
+
+> n
+[ In Front of the "Greasy Spoon"                      Score: 175  Moves: 125 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing just outside a building that resembles the roadside diner you pass on your way to the university.  It has several windows in the front, and a large neon sign over the front door that says "Greasy Spoon." The letters flash on and off, and then individually in sequence. The door to the building is standing open.  There is another exit to your northeast.
+
+> ne
+[ Stalagmite Room                                     Score: 175  Moves: 126 ]
+You are standing in a high-ceilinged room with exits to the northeast and southwest.  An enormous stalagmite rises up to the ceiling, and passes through a hole about five feet wide.  The stalagmite is about three feet around at its base, but is only a few inches in diameter as is passes through the hole in the ceiling.
+
+> ne
+[ Broken Passage                                      Score: 175  Moves: 127 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+This room has been broken apart, possibly from the tremors caused by the eruptions.  Between the broken rocks you can make out an exit to the west. There is another exit to the east, and you might be able to squeeze through a crack in the rocks to the southwest.
+
+> e
+[ Shadowy Passageway                                  Score: 175  Moves: 128 ]
+The light from your lamp creates huge shadows on the walls due to the extent the walls protrude into the chamber.  There are exits visible to the west and northeast.
+
+> ne
+[ Fork                                                Score: 175  Moves: 129 ]
+The passageway forks here to the northwest and southwest.  A polished rock formation leads to the northeast.
+
+> nw
+[ East End of Long Hall                               Score: 175  Moves: 130 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing at the eastern end of a long hallway that stretches out of sight to the west.  The stone of the walls here is smoother and looks more like concrete, really, than stone.  There is another exit to the southeast. Someone has spray painted on the wall the words,
+
+                    "Say it backwards
+                     to prevent,
+                     undesired consequences
+                     or accident.
+                     Otherwise, you'll
+                     get tense,
+                     using hands for
+                     self-defense."
+
+> w
+[ West End of Long Hall                               Score: 175  Moves: 131 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing at the western end of a long hall that stretches eastward as far as you can see.  This room originally made a T intersection with a north/south passage, but the southern passage is choked with debris.
+
+> n
+[ Slanting Passageway                                 Score: 175  Moves: 132 ]
+This passageway runs straight in from the south, and then slants to the northwest.  There are openings at both ends.
+
+> nw
+[ Space For Lease                                     Score: 175  Moves: 133 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+This is a large open space with exits to the southeast and southwest.  The
+entire northern wall of the room is composed of large sheets of plywood--it
+reminds you of the front of a vacant building that's been boarded up.  One
+piece of plywood seems to jut out from the rest a little bit.  A sign
+stapled to the plywood wall reads:
+                                   SPACE FOR LEASE
+                                  Reasonable Terms!
+                                Contact the Game Office
+                              Equal Opportunity Landlord,
+                              Elves and Dwarves Welcome!!
+   There is a plastic card lying nearby.
+
+> get card
+[ Space For Lease                                     Score: 175  Moves: 134 ]
+You pick up the access card.
+
+> pull plywood
+[ Prop Room                                           Score: 195  Moves: 135 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You grab the protruding corner of the plywood and pull.  With a groan, the wood gives just enough for you to squeeze through into the room beyond...
+
+You are standing in a room full of dusty adventure game props.  In the
+nearest corner sits a variety of science fiction props: spacesuits, ray
+guns, and some really neat model spaceships.  Across from that sits a great
+deal of medieval props:  suits of armor, a wizard's cap, swords, lances,
+shields, and a wide variety of ladies-in-waiting apparel.  The back part of
+the room is full of furniture from various eras, as well as larger pieces
+like building facades.  The southern wall is plywood nailed to a wooden
+frame.  One piece of plywood seems to bend into the wall slightly.  Behind
+all the props to the north, you can just barely make out an opening in the
+wall.  However, there is no way to move any of the props--the room is
+crammed full except where you're standing.  There is a green glowing sign
+on the wall just to your left.
+   There is a memo pinned to the wall nearby.
+
+> read memo
+[ Prop Room                                           Score: 195  Moves: 136 ]
+Without warning, the ground underneath your feet jerks violently, and a
+rumbling sound can be heard in the distance.
+           Q U E S T    F O R    T H E    B L A C K    P E A R L
+
+                          INTERDEPARTMENTAL MEMO
+
+TO:  Prop Department
+                                            RE:  Prop Storage FROM:  Programming Office We are in the process of final negotiations to lease the unused space in the game.  Therefore, it is necessary to inventory and catalogue the existing props prior to relocating them to the new storage facility. Please advise the Game Office as soon as the inventory as complete, as we would like to make transportation arrangements as soon as possible.  Once the props have been relocated, the current storage room will be turned over to maintenance for cleaning, after the technical department has disconnected the *ZAP* mechanism.
+
+Should you have any further questions, please do not hesitate to contact the Game Office.
+
+> read sign
+[ Prop Room                                           Score: 195  Moves: 137 ]
+Without warning, the ground underneath your feet jerks violently, and a
+rumbling sound can be heard in the distance.
+The sign reads, "UNAUTHORIZED ACCESS DETECTED!!
+                  TOUCHING OR HANDLING PROPS
+                  WITHOUT PERMISSION OF GAME
+                OFFICE IS EXPRESSLY PROHIBITED!
+                   VIOLATORS WILL BE ZAPPED!!!
+
+> push plywood
+[ Space For Lease                                     Score: 195  Moves: 138 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You push on the piece of plywood, and it gives just enough for you to squeeze through into the room beyond...
+
+This is a large open space with exits to the southeast and southwest.  The
+entire northern wall of the room is composed of large sheets of plywood--it
+reminds you of the front of a vacant building that's been boarded up.  One
+piece of plywood seems to jut out from the rest a little bit.  A sign
+stapled to the plywood wall reads:
+                                   SPACE FOR LEASE
+                                  Reasonable Terms!
+                                Contact the Game Office
+                              Equal Opportunity Landlord,
+                              Elves and Dwarves Welcome!!
+
+> sw
+[ Slanted Passageway                                  Score: 195  Moves: 139 ]
+This passage runs straight in from the south, and slants to the northeast. There are openings at both ends.
+
+> s
+[ Turning Passage                                     Score: 195  Moves: 140 ]
+This passage turns from the north to the west (or is it the other way around?).  The walls here definitely seem to be made of concrete and not natural stone.
+
+> w
+[ Twisting Passage                                    Score: 195  Moves: 141 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are in a twisty passage, which zigzags back and forth several times. The exits seem to be to the north and east.
+
+> n
+[ Top of Winding Staircase                            Score: 195  Moves: 142 ]
+You are at the top of a metal staircase that winds down through a hole in the floor.  It is too dark to see down the hole unless you go down the stairs.  The only exit is to the south.
+
+> d
+[ Bottom of Stairs                                    Score: 195  Moves: 143 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing at the bottom of a circular staircase that ascends upward
+through a dark hole in the ceiling.  Most of the western wall is
+transparent, and the room on the other side is lit with fluorescent
+lighting.  It looks like an office lobby of some kind.  In the center of
+the wall is a metal door painted red, and next to it is a small slot built
+into the door's framework.  The slot is red also.
+   There is a red slot beside the door.
+
+> put card in slot
+[ Game Office                                         Score: 205  Moves: 144 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You insert the card in the slot, and a small light above the slot glows green.  The door slides open, and you step through into the next room, taking the card with you.
+
+You are standing in a nicely furnished office waiting area.  There is a
+large reception area here, and a few desks in the area behind it.  Most of
+the eastern wall is transparent, and through it you can see a metal
+staircase ascending out of the room beyond.  The door through that wall is
+painted red and is also equipped with a slot.  There are three doorways
+leading out of the reception area: One to the north, is marked "STAFF," one
+to the west, marked "PRIVATE," and one to the south, marked "CONTROL ROOM."
+   There is a red slot beside the door.
+   A magazine is lying here.
+
+> read magazine
+[ Game Office                                         Score: 210  Moves: 145 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. In addition to the fashion article (khaki is NEVER out of style, according to Mr. Blackwell), there are articles on:  Making your own jerky from fresh troll meat, 50 good uses for a WRESTO spell, and a medical report on dungeon-induced diseases.
+
+> n
+[ Staff Room                                          Score: 210  Moves: 146 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+This room is devoid of furnishings--just four blank walls.
+   A wooden staff rests against the wall.
+
+> get staff
+[ Staff Room                                          Score: 210  Moves: 147 ]
+You pick up the wooden staff.
+
+> s
+[ Game Office                                         Score: 210  Moves: 148 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a nicely furnished office waiting area.  There is a
+large reception area here, and a few desks in the area behind it.  Most of
+the eastern wall is transparent, and through it you can see a metal
+staircase ascending out of the room beyond.  The door through that wall is
+painted red and is also equipped with a slot.  There are three doorways
+leading out of the reception area: One to the north, is marked "STAFF," one
+to the west, marked "PRIVATE," and one to the south, marked "CONTROL ROOM."
+   There is a red slot beside the door.
+   A magazine is lying here.
+
+> w
+[ Programmer's Office                                 Score: 210  Moves: 149 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+This is a very nice office.  There is a large oak roll-top desk on the
+northern wall, and a matching credenza on the western wall.  The southern
+wall has a leather sofa.  The desk and credenza appear to be locked.
+   A Personal Computer sits atop the credenza.
+
+> turn computer
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+              WELCOME TO RALPH'S COMPUTER SYSTEM!
+
+>>NO VIRUSES DETECTED
+FILE LAST ACCESSED>>PEARL
+FILE HAS BEEN RELOADED
+
+                    MENU CHOICES FOR: PEARL
+
+               1.  HOW THIS PROGRAM WAS WRITTEN
+
+               2.  COMPLETE WALKTHROUGH SOLUTION
+
+               3.  CLOSE MENU FUNCTION AND FILE
+
+Enter a number from 1 to 3: 3
+
+[ Programmer's Office                                 Score: 220  Moves: 150 ]
+
+CLOSING FILES AND MENU SYSTEM PER COMMAND...
+
+...ALL FILES CLOSED AND SAVED.  YOU MAY NOW TURN THE
+COMPUTER OFF SAFELY.
+
+> e
+[ Game Office                                         Score: 220  Moves: 151 ]
+You are standing in a nicely furnished office waiting area.  There is a
+large reception area here, and a few desks in the area behind it.  Most of
+the eastern wall is transparent, and through it you can see a metal
+staircase ascending out of the room beyond.  The door through that wall is
+painted red and is also equipped with a slot.  There are three doorways
+leading out of the reception area: One to the north, is marked "STAFF," one
+to the west, marked "PRIVATE," and one to the south, marked "CONTROL ROOM."
+   There is a red slot beside the door.
+   A magazine is lying here.
+
+> put card in slot
+[ Bottom of Stairs                                    Score: 220  Moves: 152 ]
+You insert the card in the slot, and a small light above the slot glows green.  The door slides open, and you step through into the next room, taking the card with you.
+
+You are standing at the bottom of a circular staircase that ascends upward
+through a dark hole in the ceiling.  Most of the western wall is
+transparent, and the room on the other side is lit with fluorescent
+lighting.  It looks like an office lobby of some kind.  In the center of
+the wall is a metal door painted red, and next to it is a small slot built
+into the door's framework.  The slot is red also.
+   There is a red slot beside the door.
+
+> u
+[ Top of Winding Staircase                            Score: 220  Moves: 153 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are at the top of a metal staircase that winds down through a hole in the floor.  It is too dark to see down the hole unless you go down the stairs.  The only exit is to the south.
+
+> s
+[ Twisting Passage                                    Score: 220  Moves: 154 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are in a twisty passage, which zigzags back and forth several times. The exits seem to be to the north and east.
+
+> e
+[ Turning Passage                                     Score: 220  Moves: 155 ]
+This passage turns from the north to the west (or is it the other way around?).  The walls here definitely seem to be made of concrete and not natural stone.
+
+> n
+[ Slanted Passageway                                  Score: 220  Moves: 156 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+This passage runs straight in from the south, and slants to the northeast. There are openings at both ends.
+
+> ne
+[ Space For Lease                                     Score: 220  Moves: 157 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+This is a large open space with exits to the southeast and southwest.  The
+entire northern wall of the room is composed of large sheets of plywood--it
+reminds you of the front of a vacant building that's been boarded up.  One
+piece of plywood seems to jut out from the rest a little bit.  A sign
+stapled to the plywood wall reads:
+                                   SPACE FOR LEASE
+                                  Reasonable Terms!
+                                Contact the Game Office
+                              Equal Opportunity Landlord,
+                              Elves and Dwarves Welcome!!
+
+> se
+[ Slanting Passageway                                 Score: 220  Moves: 158 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+This passageway runs straight in from the south, and then slants to the northwest.  There are openings at both ends.
+
+> s
+[ West End of Long Hall                               Score: 220  Moves: 159 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing at the western end of a long hall that stretches eastward as far as you can see.  This room originally made a T intersection with a north/south passage, but the southern passage is choked with debris.
+
+> e
+[ East End of Long Hall                               Score: 220  Moves: 160 ]
+You are standing at the eastern end of a long hallway that stretches out of sight to the west.  The stone of the walls here is smoother and looks more like concrete, really, than stone.  There is another exit to the southeast. Someone has spray painted on the wall the words,
+
+                    "Say it backwards
+                     to prevent,
+                     undesired consequences
+                     or accident.
+                     Otherwise, you'll
+                     get tense,
+                     using hands for
+                     self-defense."
+
+> se
+[ Fork                                                Score: 220  Moves: 161 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+The passageway forks here to the northwest and southwest.  A polished rock formation leads to the northeast.
+
+> ne
+[ Craggy Place                                        Score: 220  Moves: 162 ]
+You are climbing through some rock outcroppings.  While most of the rock here is rough, there is one odd-looking formation to the southwest that appears to be polished smooth.  It's too hard to tell from here, but it might be an opening.  Below, you can see a cleft in the rocks, and you could probably climb through the rocks to the north.
+
+> d
+[ Cleft in Rocks                                      Score: 220  Moves: 163 ]
+You are standing by a large gap between two huge rock formations.  From here, it looks like some kind of gateway, although you would have to climb up to go through it.  At this point, the cave opens up tremendously, and you feel as though you were back outside.  The ceiling of this chamber is lost in darkness.  South of here, the pathway descends towards some type of building or structure that is elaborately decorated.
+
+> s
+[ Gathering Place                                     Score: 220  Moves: 164 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+Judging by the runes carved in the dirt here, and the remnants of what must have been a huge bonfire, this was some type of gathering place, perhaps a worship site.  Just east of here is the entrance to an elaborately decorated building, possibly a temple.  To the west rises an enormous blank wall of stone.  There is some kind of tiny decoration on the wall, but you can't see it clearly from here.
+
+> e
+[ Inside Temple                                       Score: 220  Moves: 165 ]
+The interior of this building is stark compared to the outside.  Most of
+the building is empty.    There are no extra floors--it is just one large
+room with a very high ceiling.  There are several rows of slight
+depressions in the floor that run parallel to the far wall, which is
+dominated by a large altar overlaid with mother-of-pearl.
+
+> open altar
+[ Inside Temple                                       Score: 220  Moves: 166 ]
+Without warning, the ground underneath your feet jerks violently, and a
+rumbling sound can be heard in the distance.
+   A sharp, nasty-looking knife lies here. (Inside mother-of-pearl altar)
+
+> get knife
+[ Inside Temple                                       Score: 220  Moves: 167 ]
+You pick up the sharp knife.
+
+> out
+[ Gathering Place                                     Score: 220  Moves: 168 ]
+Judging by the runes carved in the dirt here, and the remnants of what must have been a huge bonfire, this was some type of gathering place, perhaps a worship site.  Just east of here is the entrance to an elaborately decorated building, possibly a temple.  To the west rises an enormous blank wall of stone.  There is some kind of tiny decoration on the wall, but you can't see it clearly from here.
+
+> w
+[ Blank Wall (Almost)                                 Score: 220  Moves: 169 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in front of a totally blank wall.  Well, almost totally blank.  At your eye level is a small relief cut into the wall.
+
+> put amulet in plaque
+[ Blank Wall (Almost)                                 Score: 220  Moves: 170 ]
+You place the amulet in the relief outline, and the cave begins to tremble. Suddenly, large pieces of stone fall away from the wall, revealing an opening to the west.
+
+> w
+[ Entrance to Strange Room                            Score: 220  Moves: 171 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in the eastern entrance to a strange room.  There is a visible seam between the walls and the floor all around the room.  In addition, there is a small hole a few inches in diameter in both the north and south walls about five feet off the floor.  The holes are directly across from one another.  There is an opening at the west end of the room.
+
+> put staff in holes
+[ Entrance to Strange Room                            Score: 240  Moves: 172 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. Carefully, without entering the room, you place first one end, then the other, of the staff in the holes.  When you've finished, the staff is resting in the holes, stretched out across the width of the room.
+
+You are standing in the entrance to a strange room.  There is a visible seam between the walls and the floor all around the room.  In addition, there is a small hole or recess in both side walls about five feet off the floor.  A wooden staff stretches across the room, nested in the holes. There is an opening at the west end of the room.
+
+> open tube
+[ Entrance to Strange Room                            Score: 255  Moves: 173 ]
+   creamy sunscreen
+
+> wear sunscreen
+[ Entrance to Strange Room                            Score: 255  Moves: 174 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You put on the sunscreen.
+
+> w
+[ Strange Room                                        Score: 285  Moves: 175 ]
+You are standing in a strange room, whose floor seems to give somewhat. There is a staff wedged in between the two side walls, resting in twin holes about five feet off the floor.  There are exits to the east and west from this room.
+
+> w
+[ Oyster Bedroom                                      Score: 285  Moves: 176 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are walking between square shallow pools of water that appear to be filled with oysters.  From the general look of things, you can see how pearls were cultivated here from tiny grains of sand.  Each small oyster remains open a tiny bit, and is apparently "fed" sand occasionally to improve the size of the pearl.  While there are a lot of oysters here, you have neither the time nor the means to collect (much less try to open) them.  There is an opening to the east, and to the south there is an archway with a carving over it. The carving looks like a sideways U sitting on top of a plant.
+
+> s
+[ Basin Room                                          Score: 285  Moves: 177 ]
+This is it!  The far wall of this room is dominated by a huge stone basin
+that seems to hold only one very large oyster and some seaweed.
+   A giant oyster rests in the basin, atop some seaweed!
+
+> put ash in chalice
+[ Basin Room                                          Score: 285  Moves: 178 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You have poured the ash into the chalice.
+
+> drop pail
+[ Basin Room                                          Score: 285  Moves: 179 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You drop the pail.
+
+> feed oyster
+The chalice glows lavender for a brief instant, and a voice booms out,
+"What substance has been offered in the sacred chalice to the Oyster God?"
+    (SAND OR ASH)
+
+ash
+[ Basin Room                                          Score: 350  Moves: 180 ]
+Accustomed to this type of feeding, the oyster opens up all the way to
+accept more ash, revealing a beautiful black pearl about the size of a
+grapefruit.
+   There is a huge black pearl lying here.
+
+> get pearl
+[ Basin Room                                          Score: 350  Moves: 181 ]
+You pick up the black pearl.
+
+> n
+[ Oyster Bedroom                                      Score: 350  Moves: 182 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are walking between square shallow pools of water that appear to be filled with oysters.  From the general look of things, you can see how pearls were cultivated here from tiny grains of sand.  Each small oyster remains open a tiny bit, and is apparently "fed" sand occasionally to improve the size of the pearl.  While there are a lot of oysters here, you have neither the time nor the means to collect (much less try to open) them.  There is an opening to the east, and to the south there is an archway with a carving over it. The carving looks like a sideways U sitting on top of a plant.
+
+> e
+[ Oyster Bedroom                                      Score: 350  Moves: 183 ]
+Out from the shadows steps Dr. Tennyson Smythe, Professor Rowland's archrival and bitter enemy.  Dr. Smythe has a reputation for acquiring rare objects for his personal collection, which is why he was fired from the university several years back.  Dr. Smythe looks at you, eyes glinting, and starts waving a gun in your face.  "I knew you'd come.  Rowland wasn't making enough progress in his search.  He discovered I was on the island, so I killed him.  I found the outline for the telegram in his pocket, and thought it would be nice for someone else to take the risks while I collect the reward, so I sent for you."  Glancing down at the pearl, Dr. Smythe smiles and looks back in your eyes, aiming his pistol directly between them.  "I'd appreciate you setting the pearl down before I kill you--I'd hate for it to be damaged!"  You feel your blood turn cold...
+
+> throw knife at doctor
+[ Oyster Bedroom                                      Score: 350  Moves: 184 ]
+You kill the doctor; he vanishes in a cloud of red smoke.
+
+> e
+[ Strange Room                                        Score: 350  Moves: 185 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a strange room, whose floor seems to give somewhat. There is a staff wedged in between the two side walls, resting in twin holes about five feet off the floor.  There are exits to the east and west from this room.
+
+> e
+[ Entrance to Strange Room                            Score: 350  Moves: 186 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in the entrance to a strange room.  There is a visible seam between the walls and the floor all around the room.  In addition, there is a small hole or recess in both side walls about five feet off the floor.  A wooden staff stretches across the room, nested in the holes. There is an opening at the west end of the room.
+
+> e
+[ Blank Wall (Almost)                                 Score: 350  Moves: 187 ]
+You are standing in front of a totally blank wall.  Well, almost totally blank.  Stones have fallen away from the wall to reveal an opening to the west.
+
+> e
+[ Gathering Place                                     Score: 350  Moves: 188 ]
+Judging by the runes carved in the dirt here, and the remnants of what must have been a huge bonfire, this was some type of gathering place, perhaps a worship site.  Just east of here is the entrance to an elaborately decorated building, possibly a temple.  To the west rises an enormous blank wall of stone.  There is some kind of tiny decoration on the wall, but you can't see it clearly from here.
+
+> n
+[ Cleft in Rocks                                      Score: 350  Moves: 189 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing by a large gap between two huge rock formations.  From here, it looks like some kind of gateway, although you would have to climb up to go through it.  At this point, the cave opens up tremendously, and you feel as though you were back outside.  The ceiling of this chamber is lost in darkness.  South of here, the pathway descends towards some type of building or structure that is elaborately decorated.
+
+> u
+[ Craggy Place                                        Score: 350  Moves: 190 ]
+You are climbing through some rock outcroppings.  While most of the rock here is rough, there is one odd-looking formation to the southwest that appears to be polished smooth.  It's too hard to tell from here, but it might be an opening.  Below, you can see a cleft in the rocks, and you could probably climb through the rocks to the north.
+
+> n
+[ Warm Sand                                           Score: 350  Moves: 191 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are walking through ankle-deep warm sand.  Rocks rise steeply to the
+west, and the sand gives way to a misty chasm to the east.  The rocks curve
+around this sandy area.  There is an obvious entrance through the rocks to
+the north, and you might be able to climb through the rocks to the
+southwest.
+   There is some white sand here.
+
+> n
+[ Western End of Bridge                               Score: 350  Moves: 192 ]
+You are standing at a branch in a corridor.  To the east, an old rope
+bridge is swaying over a misty chasm.  Warm air blows out of the western
+passage, and there is an opening to the south.
+   There is a large sign here in front of the bridge.
+
+> drop pearl
+[ Western End of Bridge                               Score: 350  Moves: 193 ]
+You drop the pearl.
+
+> go bridge
+[ East Side of Bridge                                 Score: 300  Moves: 194 ]
+Your watch alarm just beeped, reminding you that the helicopter will be in the clearing in one hour. Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. As you step on the bridge, it begins to sway back and forth.  You notice the quality of the knots is very poor, and the wood is extremely weak in several places.  It looks like this bridge has fallen apart and been put back together many times.  Fortuntely for you, you make it safely across.
+
+You are standing at the eastern end of a very old rope and plank bridge
+which stretches out over a misty chasm.  There is no way to see through the
+mists to the bottom of the chasm (assuming it HAS a bottom).
+   There is a large sign here in front of the bridge.
+
+> drop all
+[ East Side of Bridge                                 Score: 300  Moves: 195 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You drop the tube. You drop the key. You drop the lamp. You drop the amulet. You drop the card. You drop the chalice. You drop the book.
+
+> get lamp
+[ East Side of Bridge                                 Score: 300  Moves: 196 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You pick up the brass lamp.
+
+> go bridge
+[ Western End of Bridge                               Score: 310  Moves: 197 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. As you step on the bridge, it begins to sway back and forth.  You notice the quality of the knots is very poor, and the wood is extremely weak in several places.  It looks like this bridge has fallen apart and been put back together many times.  Fortuntely for you, you make it safely across.
+
+You are standing at a branch in a corridor.  To the east, an old rope
+bridge is swaying over a misty chasm.  Warm air blows out of the western
+passage, and there is an opening to the south.
+   There is a large sign here in front of the bridge.
+   There is a huge black pearl lying here.
+
+> get pearl
+[ Western End of Bridge                               Score: 310  Moves: 198 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You pick up the black pearl.
+
+> go bridge
+[ East Side of Bridge                                 Score: 350  Moves: 199 ]
+As you step on the bridge, it begins to sway back and forth.  You notice the quality of the knots is very poor, and the wood is extremely weak in several places.  It looks like this bridge has fallen apart and been put back together many times.  Fortuntely for you, you make it safely across.
+
+You are standing at the eastern end of a very old rope and plank bridge
+which stretches out over a misty chasm.  There is no way to see through the
+mists to the bottom of the chasm (assuming it HAS a bottom).
+   There is a yellow tube here.
+   There is a large shiny steel key here.
+   There is a beautiful amulet here, of great age.
+   There is a large sign here in front of the bridge.
+   There is a plastic card lying nearby.
+   A beautiful silver chalice is here.
+   There is a magic book here.
+
+> get all
+[ East Side of Bridge                                 Score: 350  Moves: 200 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You pick up the yellow tube. You pick up the shiny key. You pick up the ancient amulet. You pick up the access card. You pick up the silver chalice. You pick up the magic book.
+
+> e
+[ Sloping Curve                                       Score: 350  Moves: 201 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are in a sloping passage which seems to be curving to the west, and there is a dark opening to the north.
+
+> n
+[ Damp Passage                                        Score: 350  Moves: 202 ]
+You are in a damp passage which runs north and south here.  The walls are covered with beaded moisture which reflects thousands of points of light back at you.  You pause for a moment, feeling vaguely Presidential.
+
+> n
+[ Dimly Lit Room                                      Score: 350  Moves: 203 ]
+You are standing in a room dimly lit from the west.  You can see entrances to other rooms to the north and south.  The room to the north has a funny smell.  To the east is an elaborate archway.
+
+> w
+[ Glowing Cave                                        Score: 350  Moves: 204 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
+
+You are standing in a cave filled with glowing light.  The walls are
+covered with brightly colored mosses and lichens which glow warmly.  To the
+west is a doorway, and there is a room to the east that is not as brightly
+lit as this one.
+   Before you, a large wooden door is set into the rock.
+
+> unlock door with key
+[ Behind Waterfall                                    Score: 350  Moves: 205 ]
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. The door swings open, and you step through.  Suddenly, the door slams behind you, and you hear a loud CLICK.
+
+You are standing on a small shelf of rock behind a waterfall, which pours
+over an outcropping of rock a few feet above your head.  Below you and to
+the west is the pool.
+   Before you, a large wooden door is set into the rock.
+
+> enter pool
+[ Pool of Water                                       Score: 350  Moves: 206 ]
+You execute a beautiful swan dive into the pool.  As your body cuts into the water, you swear the orchids near the waterfall are holding up little cards with tiny numbers on them.
+
+You are swimming on the surface of a small pool of water.  Rocks surround the pool on all sides, but you could probably climb out on the northern edge.  To the east, a waterfall cascades over a rock outcropping into the pool.  The water in the pool is clear, and does not seem too deep.  The turbulence created by the waterfall makes it difficult to see the sandy bottom of the pool while swimming on the surface.
+
+> n
+[ Grotto                                              Score: 350  Moves: 207 ]
+You are standing in a small grotto.  The air here is damp, but full of exotic jungle scents.  To the east, a waterfall pours over a rock formation and into a pool directly in front of you.  The pool is surrounded by rock formations and lovely flowers.  The rocks are too sharp to walk on except for the flat area where you are standing.  There is a barely visible trail through the rocks to the north.
+
+> n
+[ Rock Outcroppings                                   Score: 350  Moves: 208 ]
+You are moving through the jungle growth.  Outcroppings of rock have
+appeared on either side of you.  To the south, the growth gives way to more
+rocks in what appears to be a small grotto.  The jungle leads back to the
+north.
+   There is a colorful parrot sitting up here, watching you.
+
+> n
+[ Clearing in the Jungle                              Score: 350  Moves: 209 ]
+Squaaak!  Evacuate!  Evacuate!  I've lost my damn card!  Evacuate!
+
+You are standing in a large clearing in the midst of a tropical jungle.
+The undergrowth is very thick, and no trails are obvious.  While you
+would expect the jungle to be noisy, it is eerily quiet, except for a soft
+roaring sound coming from the south.
+   There is a faded sign off to the right.
+   There is a colorful parrot sitting up here, watching you.
+
+> read watch
+[ Clearing in the Jungle                              Score: 350  Moves: 210 ]
+The plants start thrashing under a sudden gust of air, which is coming from the backwash of a descending helicopter.  The helicopter sets down in the clearing in front of you, and Jeffries leans out, yelling, "I've been doing fly-bys for the last 30 minutes hoping you'd be early.  The lava is almost here!  Get in!!
+
+> enter helicopter
+[ Inside Helicopter                                   Score: 380  Moves: 210 ]
+Squaaak!  Evacuate!  Evacuate!  I've lost my damn card!  Evacuate!
+
+Exhausted from your ordeal, you manage to climb into the helicopter and close the door behind you.  Jeffries nods his head (his eyebrows rising as he sees the pearl you're holding) and the helicopter lifts out of the clearing.  As you rise, you get a better view of the island below, catching a glimpse of a small grotto being filled with molten lava.  You fall back into your seat with a sigh, look at the pearl, and a smile comes to your lips.  "You know, Jeffries, it WAS worth it, after all."
+
+Your score gives you the rank of Full Professor, and a seat on the Faculty Council!
+
+You fly away into the clouds...
+   There is a colorful parrot sitting up here, watching you.
+
+***** You have won! *****
+
+Your score is 380 (out of 400 possible). You have visited 71 locations (out of 82 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

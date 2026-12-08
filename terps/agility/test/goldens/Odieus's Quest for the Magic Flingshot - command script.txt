@@ -1,0 +1,89 @@
+# two blank lines: intro menu and key prompt; colour words answer disambiguation
+
+
+e
+get silverware
+get plate
+get cup
+w
+s
+get reed
+get banana
+e
+give silverware to dwarf
+get axe
+chop oak
+get key
+w
+n
+e
+unlock cabinet
+open cabinet
+put plate in contraption
+pull lever
+get plate
+w
+w
+w
+w
+w
+get all
+e
+e
+e
+s
+plant beans
+green
+e
+e
+plant beans
+blue
+fill cup
+w
+w
+water plant
+climb beanstalk
+get leaf
+climb beanstalk
+get banana
+golden
+d
+d
+roll leaf
+n
+n
+n
+give banana to gorilla
+golden
+n
+get object
+light stick
+w
+get bird
+e
+e
+get handle
+w
+n
+make whip
+w
+tame lions
+n
+s
+e
+e
+put reed in horn
+blow horn
+n
+screw object
+s
+w
+twist ring
+n
+push button
+n
+wake bird
+d
+put banana
+d
+quit

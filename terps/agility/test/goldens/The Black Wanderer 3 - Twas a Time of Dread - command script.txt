@@ -1,0 +1,169 @@
+# Black Wanderer 3: full 100-point route; the game ends by killing the hero after Legion falls
+
+
+e
+e
+up tree
+get branch
+push log
+get coin
+w
+w
+w
+s
+throw coin
+get mufflers
+wear mufflers
+n
+e
+e
+n
+n
+push boulder
+get horn
+s
+e
+n
+examine cupboard
+get potion
+s
+s
+push floorboard
+get receiver
+wear receiver
+n
+e
+open fridge
+examine fridge
+cut carcass
+get meat
+poison meat
+w
+w
+s
+s
+swim
+
+z
+z
+z
+z
+z
+z
+
+drop branch
+n
+e
+s
+s
+up
+up
+s
+examine ashes
+get medallion
+push crucifix
+
+n
+n
+w
+w
+s
+s
+s
+s
+s
+s
+blow horn
+throw meat
+z
+z
+z
+z
+z
+mount sebac
+w
+examine shrubbery
+get snorkel
+e
+mount sebac
+n
+n
+n
+n
+e
+e
+s
+wear snorkel
+s
+s
+remove snorkel
+s
+hold medallion
+dig earth
+d
+dig earth
+get die
+z
+z
+z
+z
+up
+s
+w
+throw die
+throw die
+throw die
+throw die
+throw die
+throw die
+throw die
+throw die
+throw die
+throw die
+throw die
+throw die
+throw die
+throw die
+throw die
+
+n
+examine bars
+get birdseed
+s
+e
+e
+e
+n
+feed bird
+s
+s
+get key
+n
+n
+unlock door
+unbolt door
+open door
+n
+push curtain
+up steps
+cross walkway
+examine slime
+get flute
+w
+play flute
+push handle
+e
+e
+make wish
+
+fix bug
+
+s
+eat lake
+s
+s
+in
+speak begone
+
+n
+quit

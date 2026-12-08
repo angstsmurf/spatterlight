@@ -1,0 +1,275 @@
+
+
+search rack
+get magazine
+read magazine
+search area
+get pen
+get pad
+fill pad
+s
+open boxes
+attack spider
+search boxes
+get yale key
+get change
+sign pad
+unlock back door with yale key
+open back door
+go door
+n
+read advertisement
+n
+w
+w
+w
+w
+w
+w
+push entrance
+buy sherry
+ask cathy about advertisement
+get six's key
+sign pad
+sign pad
+push entrance
+e
+e
+e
+knock on door
+tell arthur about bill
+sign pad
+e
+e
+e
+unlock door with six's key
+open door
+go door
+e
+look under couch
+get unit key
+w
+n
+unlock cabinet with unit key
+open cabinet
+search cabinet
+get rattle
+get small key
+s
+u
+e
+sign pad
+shake rattle
+z
+z
+search cot
+get six's key
+w
+d
+unlock door with six's key
+open door
+go door
+w
+w
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+search pan
+knock on door
+e
+search fireplace
+get ones key
+w
+n
+unlock cabinet with small key
+open cabinet
+search cabinet
+get can opener
+s
+u
+s
+look under bed
+get vechical key
+n
+knock on bathroom door
+search waterboard
+get spanner
+z
+sign pad
+unlock van with vechical key
+open van
+search van
+get overall
+ask pan about medal
+get cap
+get cross
+wear overall
+wear cap
+e
+e
+e
+n
+u
+s
+nw
+turn sink with spanner
+get dog food
+s
+n
+d
+s
+sign pad
+s
+w
+w
+knock on door
+give cross to diane
+sign pad
+dial telephone
+1050
+z
+unlock dog food with can opener
+open dog food
+go door
+z
+z
+z
+z
+z
+sign pad
+sw
+knock on door
+go door
+search les
+get newspaper
+ask les about newspaper
+go door
+n
+w
+w
+knock on door
+tell arthur about change
+get ten note
+e
+e
+sw
+knock on door
+go door
+ask les about newspaper
+get newspaper
+sign pad
+go door
+n
+w
+w
+knock on door
+give newspaper to arthur
+sign pad
+w
+w
+knock on door
+sign pad
+sign pad
+z
+z
+unlock door with ones key
+open door
+go door
+u
+w
+look under bed
+get pink envelope
+e
+d
+go one door
+w
+push entrance
+sign pad
+ask beth about pad
+open flap
+z
+z
+z
+z
+z
+z
+z
+z
+go flap
+n
+w
+ask beth about nicky
+ask beth about medal
+e
+unlock box with brass key
+open box
+search box
+get war medal
+u
+knock on door
+go door
+sign pad
+sign pad
+go door
+w
+look under bed
+get ten coin
+e
+d
+w
+sign pad
+e
+s
+go flap
+push entrance
+se
+s
+s
+s
+s
+search clothes
+get metal key
+buy metal key
+sign pad
+n
+ne
+e
+e
+e
+e
+e
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+sign pad
+e
+n
+give pad to gary
+q

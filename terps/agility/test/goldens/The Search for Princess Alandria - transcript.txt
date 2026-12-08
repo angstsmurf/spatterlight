@@ -1,0 +1,231 @@
+
+Loading game...
+
+                     THE SEARCH FOR PRINCESS ALANDRIA
+
+        T H E  S E A R C H  F O R  P R I N C E S S  A L A N D R I A
+
+                               VERSION 1.0
+
+                             BY JASON BILLARD
+
+                     (C) Copyright Jason Billard, 1999
+                            ALL RIGHTS RESERVED
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Many thoughts run through your head, after receiving the summons from the king.  Entering the king's throne room, he motions for you to sit down.  Following the king's bidding you take a seat and wait with anticipation for the king to begin.  The king says "Last night a dire consequence happened in the kingdom of Doroxx."  The king continues, "some time last night the princess Alandria was adducted from her private chambers, and was carried away unknown to the palace guards."  "It is your mission" the king continues, "to find the princess and bring her back to the palace and to safety."  "As you know" the king says, "she is to be your wife."  "The adventure that you are about to begin is one of great challenge and tribulations."  "The obstacles you face will be many, and you must use your talents as a prince to see you through."  "Many trials await for you, many that could even be fatal."  "You must use your skills as a prince to persevere against all odds, if you are to be successful in rescuing the fair and pretty princess Alandria."  With that the king motions you to stand and be on your way.  As you leave the presents of the king, you vow to rescue the princess Alandria, or die in the attempt.
+
+                THE SEARCH FOR PRINCESS ALANDRIA
+                (C) COPYRIGHT JASON BILLARD 1999
+          --- HIT ANY KEY ---
+
+[ forest                                                  Score: 0  Moves: 0 ]
+You are standing in a forest, tall trees are all around you.  To
+the east is a path through the forest. To the south can be seen a
+hole in the ground of some kind.  To the north and west of you
+are huge mountains that can not be climb.  The ground all around
+you is covered by a thick layer of leaves and other forest
+litter.  You can here song birds singing all around you.  In
+the middle of the clearing is a large oak tree.
+   This is an oak tree.
+
+> 
+
+> e
+[ forest path                                             Score: 0  Moves: 1 ]
+You are standing on a rocky path that runs through the forest
+south of here.  To the west is the clearing
+you just left.  The trees are more close together here, and their
+canopies do a good job of blotting the
+sky from your view.
+   a grey stone is laying here on the ground.
+
+> get stone
+[ forest path                                             Score: 0  Moves: 2 ]
+You pick up the grey stone.
+
+> s
+[ forest path south                                       Score: 0  Moves: 3 ]
+You are at the south end of the forest path.  The path ends here
+at an impenetrable undergrowth.  The few trees that are here, are
+widely space, and let in a great deal of the suns rays.  A song
+bird sings in one of the near by trees.  A robin darts from tree
+to tree.
+   a rattle snake is ready to strike at you.
+
+> attack snake
+[ forest path south                                      Score: 10  Moves: 4 ]
+You bring the stone crashing down upon the snake's head with out warning.  There is a sickening crunch, as the stone shatters the snakes skull.
+
+> get snake
+[ forest path south                                      Score: 10  Moves: 5 ]
+You pick up the dead snake.
+
+> n
+[ forest path                                            Score: 10  Moves: 6 ]
+You are standing on a rocky path that runs through the forest south of here.  To the west is the clearing you just left.  The trees are more close together here, and their canopies do a good job of blotting the sky from your view.
+
+> n
+[ forest path north                                      Score: 10  Moves: 7 ]
+You are standing on the northern part of the forest path.  The
+path winds away through the trees to the south of you.  To the
+north the path stops at a shear cliff face.  Examining the face
+of the cliff you can barely make out the out line of a door.  On
+the door there are three circles.  The trees are a little thinner
+here allowing in some of the sun's rays.
+   a huge stone door is imbedded into the face of the cliff
+   a red circle is on the door.
+   a green triangle is on the door.
+   a blue square is on the door.
+   a yellow rectangle is on the door.
+   a purple oval is on the door.
+
+> touch circle
+[ forest path north                                      Score: 20  Moves: 8 ]
+as you reach out your hand and touch the red circle a voice booms out great work continue.
+
+> touch square
+[ gloomy passage                                         Score: 30  Moves: 9 ]
+As you touch the blue square you here a low rumble which quickly turns to a very loud rumble.  As you watch a crack appears between the door and the cliff face.  Slowly the crack widens until the door is open.  Smiling at your victory over the door you walk north into the gloomy tunnel that lies beyond.
+
+You are standing just inside the stone door, that you manage to open.  A low passage leads away to the north, and you can return to the forest path by going south.  The air feels cold and damp here, as if this room hasn't been opened in a long time.
+
+> n
+[ misty cave                                            Score: 30  Moves: 10 ]
+This is a long low cave, filled with mist.  The mist is very thick, and it is hard to see.  The cave is very, very warm, almost two warm you think, as you wipe your face with your hand. Looking around the cave, you can see that the walls are blacken, almost as if they had been exposed to a great deal of heat. Painted along the west wall is a painting of what appears to be a jagged lightning bolt.  Passages lead north, east, and down.
+
+> d
+[ lower cave                                            Score: 30  Moves: 11 ]
+The reason for all the mist suddenly becomes very apparent.  In
+the middle of this room is a large hot spring, that is issuing
+forth a great amount of steam and mist.  The mist is so thick
+here that you are quickly covered with water vapour.  The hot
+spring enters through the north wall and exits through the south
+wall.  The cave is very, very, hot.  All around you, you can here
+a low rumbling, as if the very ground itself was vibrating.
+   This is a hammer.
+
+> get hammer
+[ lower cave                                            Score: 30  Moves: 12 ]
+You pick up the iron hammer.
+
+> u
+[ misty cave                                            Score: 30  Moves: 13 ]
+This is a long low cave, filled with mist.  The mist is very thick, and it is hard to see.  The cave is very, very warm, almost two warm you think, as you wipe your face with your hand. Looking around the cave, you can see that the walls are blacken, almost as if they had been exposed to a great deal of heat. Painted along the west wall is a painting of what appears to be a jagged lightning bolt.  Passages lead north, east, and down.
+
+> w
+[ misty chamber                                         Score: 30  Moves: 14 ]
+This is a small chamber to the west of the misty cave.  There is
+a strange unnatural light that lights everything here.  The light
+emanates from the walls floor and sealing, lighting the cave well
+enough for you to see.  You can feel the presents of the all
+mighty lord Jesus Christ here.  Taking a look around you, you
+feel that you should wait here for a while.
+   a low altar spands one side of the room
+
+> wait
+[ misty chamber                                         Score: 30  Moves: 15 ]
+A very wise old pastor walks into the room.
+
+> wait
+[ misty chamber                                         Score: 30  Moves: 16 ]
+Time passes...
+
+> wait
+[ misty chamber                                         Score: 30  Moves: 17 ]
+Time passes...
+
+> wait
+[ misty chamber                                         Score: 30  Moves: 18 ]
+Time passes...
+
+> tell pastor
+[ misty chamber                                         Score: 40  Moves: 19 ]
+The Pastor says to you.  A few weeks ago I saw your Mission in a vision.  The lord Jesus Christ in his great mercy, showed me one night while i was praising him and giving glory to his name.  The quest that you have begun is one of great challenge and tribulations.  The obstacles you face will be many, and you must use your talents as a prince to see you through.  Many trials await for you, many that could even be fatal.  You must use your skills as a prince to persevere against all odds, if you are to be successful in rescuing the fair and pretty princess Alandria.  Lastly never forget to pray about what you do here, for satan would only love to destroy your soul, and your life. As my gift to you the pastor continues, I want you to have this torch made out of a very fine alloy.  I hope that it will help you to successfully finish your quest.  With that you take the torch, thanking the pastor for all his help.  Before you go says the pastor, let us take communion together.  You are more then happy to oblige with the pastor's request.  The pastor seeing that you are willing, takes a small piece of bread and a cup of wine and passes them to you.  The pastor takes the bible out of his pocket and turns to luke chapter twenty-two.  He begins to read.  And he took bread, and gave thanks, and brake it, and gave unto them, saying, This is my body which is given for you: this do in remembrance of me.  The pastor says, "let us pertake."  You eat the bread in your hand.  The pastor continues to read.  Likewise also the cup after supper, saying, This cup is the new testament in my blood, which is shed for you.  For as often as you eat this bread, and drink this cup, you proclaim the lord's death until he cometh.  You and the pastor pertake. Feeling a great presents of the lord, you drink the cup in your hand.  You begin to worship the lord with all your heart, and the holy spirit falls on you.  Praising the lord at the top of your lungs you say,  holy, holy, holy, is the lord God all mighty. Wisdom, thanks, glory, and honour be unto his name for ever, amen.
+
+> e
+[ misty cave                                            Score: 40  Moves: 20 ]
+This is a long low cave, filled with mist.  The mist is very thick, and it is hard to see.  The cave is very, very warm, almost two warm you think, as you wipe your face with your hand. Looking around the cave, you can see that the walls are blacken, almost as if they had been exposed to a great deal of heat. Painted along the west wall is a painting of what appears to be a jagged lightning bolt.  Passages lead north, east, and down.
+
+> e
+[ sandy passage                                         Score: 40  Moves: 21 ]
+You are in a sandy passage that runs west and east.  Back to the west is the misty cave you just left.  To the east you can here what sounds like water lapping on a shore line.  To spite the great deal of mist in the misty cave the sand here is rather dry.
+
+> e
+[ beach middle                                          Score: 40  Moves: 22 ]
+You are standing on a wide sandy beach, on the shore of a wide
+clear lake.  The beach continues north and south of you.  The
+water in the lake is extremely clear, and you can clearly see
+your reflection in the surface of the lake.  As you gaze across
+the lake, you see the distant shore line on the other side of the
+lake.
+   the water of the lake laps at the shore.
+
+> n
+[ beach north                                           Score: 40  Moves: 23 ]
+You are standing on the north part of the sandy beach.  All
+around you there are shear cliffs that extend up.  The only clear
+exit is south back to the beach.
+   a dirty shovel is here.
+
+> get shovel
+[ beach north                                           Score: 40  Moves: 24 ]
+You pick up the dirty shovel.
+
+> s
+[ beach middle                                          Score: 40  Moves: 25 ]
+You are standing on a wide sandy beach, on the shore of a wide
+clear lake.  The beach continues north and south of you.  The
+water in the lake is extremely clear, and you can clearly see
+your reflection in the surface of the lake.  As you gaze across
+the lake, you see the distant shore line on the other side of the
+lake.
+   the water of the lake laps at the shore.
+
+> s
+[ beach south                                           Score: 40  Moves: 26 ]
+This is the south part of a long beach that runs north from here.
+
+On the west and east sides of you are shear cliffs that extend
+up.  On the east rushing into a hole in the cliff face is a fast
+flowing river.
+   a set of wooden oars is here.
+
+> drop stone
+[ beach south                                           Score: 40  Moves: 27 ]
+You drop the stone.
+
+> n
+[ beach middle                                          Score: 40  Moves: 28 ]
+You are standing on a wide sandy beach, on the shore of a wide
+clear lake.  The beach continues north and south of you.  The
+water in the lake is extremely clear, and you can clearly see
+your reflection in the surface of the lake.  As you gaze across
+the lake, you see the distant shore line on the other side of the
+lake.
+   the water of the lake laps at the shore.
+
+> w
+[ sandy passage                                         Score: 40  Moves: 29 ]
+You are in a sandy passage that runs west and east.  Back to the west is the misty cave you just left.  To the east you can here what sounds like water lapping on a shore line.  To spite the great deal of mist in the misty cave the sand here is rather dry.
+
+> w
+[ misty cave                                            Score: 40  Moves: 30 ]
+This is a long low cave, filled with mist.  The mist is very thick, and it is hard to see.  The cave is very, very warm, almost two warm you think, as you wipe your face with your hand. Looking around the cave, you can see that the walls are blacken, almost as if they had been exposed to a great deal of heat. Painted along the west wall is a painting of what appears to be a jagged lightning bolt.  Passages lead north, east, and down.
+
+> w
+I am very sorry but this is a shareware copy of this game, and it will only let you play for thirty turns.  Registration is only ten dollars.  Please send your registration to Jason Billard P.O. Box 288 Burgeo Nf. Canada A0M 1A0.  Please include your name and address and the name of the game when registering, for I have more then one game written.  Please see the file register.txt for more information.
+
+Your score is 40 (out of 200 possible).
+You have visited 12 locations (out of 35 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

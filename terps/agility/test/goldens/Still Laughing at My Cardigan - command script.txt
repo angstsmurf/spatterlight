@@ -1,0 +1,322 @@
+
+
+look under bushes
+get glove
+wear glove
+nw
+tell policeman
+n
+n
+n
+ne
+n
+tell granny
+tell granny
+tell granny
+tell granny
+tell grandpa
+w
+get rug
+move bed
+look under bed
+get chesspiece
+e
+e
+open fridge
+get beer
+w
+s
+sw
+s
+s
+e
+give beer to tramp
+e
+get key
+w
+w
+w
+give chesspiece to chessplayer
+look under bench
+shake tree
+get device
+e
+n
+n
+ne
+n
+w
+open wardrobe
+get bag
+get wood
+e
+give leaflet to granny
+s
+sw
+s
+s
+s
+w
+give wood to saleswoman
+give needles
+e
+s
+sw
+buy teabag
+ne
+se
+give bag to hiker
+pick wildflowers
+search wildflowers
+get brooch
+nw
+n
+sw
+give brooch to hiker
+get spectacles
+ne
+n
+n
+e
+give coin to owner
+get book
+e
+e
+examine design
+get cake
+n
+turn bins
+get newspaper
+read newspaper
+search rubbish
+s
+w
+w
+w
+n
+ne
+n
+give needles to granny
+give cake to granny
+give bunch to granny
+give spectacles to grandpa
+give puzzle to grandpa
+give pen to grandpa
+look
+get money
+e
+open cabinets
+make teabag
+get tea
+w
+give tea to granny
+s
+sw
+s
+s
+s
+w
+buy wool
+e
+e
+e
+buy bun
+w
+give bun to neville
+e
+teabreak
+s
+give walkman to perfect
+n
+w
+w
+n
+n
+n
+ne
+n
+give wool to granny
+look
+w
+sleep
+e
+tell granny
+get cardigan
+wear cardigan
+s
+s
+sw
+s
+s
+s
+ask policeman about bag
+se
+use device
+
+d
+n
+n
+n
+e
+n
+w
+search shelves
+search shelves
+get overalls
+get crowbar
+e
+s
+s
+e
+e
+e
+n
+n
+e
+tell cook
+s
+get scroll
+get iron key
+n
+open door
+e
+get card
+get flour
+w
+give flour to cook
+give scroll to cook
+w
+move embroidery
+ne
+shake rack
+get all
+sw
+s
+s
+w
+w
+w
+w
+s
+w
+tell barman
+e
+n
+e
+e
+n
+tell frenchwoman
+s
+w
+w
+s
+w
+give note to barman
+borrow corkscrew
+open wine
+drug wine
+e
+n
+e
+e
+n
+n
+ne
+tell frenchwoman
+give corkscrew to barman
+se
+e
+lever rock
+w
+nw
+sw
+s
+s
+e
+e
+n
+n
+e
+give fruit to cook
+w
+w
+give wine to guard
+get coat
+search coat
+wear coat
+give rug to princess
+give bag to princess
+e
+e
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+w
+w
+give loaf to princess
+look
+s
+chop iceblock
+get finger
+drop battleaxe
+remove coat
+e
+s
+w
+w
+w
+w
+s
+s
+wear card
+wear overalls
+e
+
+replace fuses
+w
+remove card
+get card
+w
+tell traveller
+give card to traveller
+e
+u
+put disk in slot
+d
+n
+n
+e
+e
+n
+n
+ne
+se
+e
+d
+
+get cardigan
+wear cardigan
+get finger
+put finger on pad
+
+s
+w
+flick switch
+nw
+n
+n
+w
+w
+look
+look

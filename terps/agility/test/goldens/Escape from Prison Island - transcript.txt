@@ -1,0 +1,651 @@
+
+Loading game...
+
+                              The Escape From
+
+                               Prison Island
+
+                            A Literary Adventure
+
+                                     By
+
+                             Christian Andersen
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                     THE ESCAPE FROM PRISON ISLAND
+
+You wake in your cell. Today is the day when you will receive your sentence. Your solicitor has been rather pessimistic about your chances because your crime is one of the worst society has ever seen. You have, however, pled not guilty during the trial, which in fact is the truth, but the circumstantial evidence against you will probably be enough to sentence you guilty.
+
+Now the door opens and two warders grip you by the shoulders, handcuff you and lead you into the court room. The jury have come back from their room. "Have you reached a verdict?" the judge asks. "We have Your Honour, we find the defendant guilty of all charges" says the chairman of the jury. "Very well", says the judge and looks at you. "I hereby sentence you to be placed on Prison Island for the rest of you life. Should you succeed in finding the exit and escaping from the island, however, you are a free man. To find this exit you must use all you literary skills and if you find you favourite book on the island you will learn how to find the final exit. Court ajourned."
+
+Paralyzed, you sit back. Prison Island! That horrible place. No one has as far as you know ever succeeded in escaping from it and you seriously doubt that there is an exit at all. Roumors have it that you had only two possibilities; either you went mad, or you committed suicide, probably after you have gone mad.
+
+Prison Island is lying far out in the ocean. It is impossible to get there by boat because of the heavy surf, which even has smashed boats made of iron to pieces. Should you survive the surf you would have to swimm 5 kilometres. However, you would not get very far because of the sharks. The reason for the madness on the island is that there is a vulcano on the southern part of the island which constantly sprays out poisonous vapours. Furthermore, the island is very old and roumor has it that there are strange things going on on the island. How many prisoners there are left is unknown, but 20 prisoners of both sexes have so far been sent there.
+
+Before you can do anything you are put in a chopper and you are flown out to the island. After 2 hours flight at 200 k/h you see the island. At low height you are thrown off the chopper. "Good luck" says the pilot and gives you a grin. Then he turns around and flies back.
+
+You are left alone with nothing but your clothes.
+
+                         ┌───────────────────┐
+                         │YOU ARE IN TROUBLE!│
+                         └───────────────────┘
+          --- HIT ANY KEY ---
+
+[ Top of cliff                                            Score: 0  Moves: 0 ]
+You are where the chopper left you. You are on a high cliff. if you look down you can see the ocean far below you. I would assume that you are at least 3000 metres above the surface. On the other hand, the view from here is fantastic! Apart from the volcano, which you can see to the south, this must be the highest peek on the island. You can see some kind of forest between you and the volcano. You can only go east and southeast from here. Strangely enough you can see some people scattered around on the island!
+
+> se
+[ Big bay.                                                Score: 0  Moves: 1 ]
+You are in the western part of a big bay. The water is calm here. If you could arrive by boat this would be the natural spot to place a harbour. To the north you have the cliff and to the south is the forest. The bay continues to the east.
+
+> sw
+[ Outskirts of the forest.                                Score: 0  Moves: 2 ]
+You are an the area between the shore and the forest. The vegetation is scarce and low. You can go in any direction. The shore is the ocean is to the west and the forest is to the southeast.
+
+> sw
+[ Western part of the island.                             Score: 0  Moves: 3 ]
+You are at the western part of the island. You are at the ocean. The
+beach is full of sharp stones, which makes it very unpleasant to walk
+here, even with shoes on. The beach continues north and south. To the
+east is the forest.
+   One of the stones is quite big.
+   There is a mad man here.
+
+> roll stone
+[ Western part of the island.                             Score: 0  Moves: 4 ]
+You roll the large stone and although it is big it is quite easy to roll because of it's roundness. It begins to roll by itself and it continues out into the water where is disappears. Where the stone was you now see a shovel and a map!
+
+> get shovel
+[ Western part of the island.                             Score: 0  Moves: 5 ]
+You pick up the new shovel.
+
+> get map
+[ Western part of the island.                             Score: 0  Moves: 6 ]
+You pick up the old map.
+
+> e
+[ Western part of the forest.                             Score: 0  Moves: 7 ]
+You are in the western part of the forest. The trees are standing quite
+close here and the forest becomes quite dense further east. The beach is
+to the west and you can see the volcano to the southeast. You can go in
+any direction.
+   There is a mad woman here.
+
+> se
+[ Between the forest and the vol                          Score: 0  Moves: 8 ]
+You are between the forest and the volcano. It is like a desert here, there is no vegetation at all and the ground has a very strange colour. You can go in any direction here.
+
+> e
+[ North of the volcano.                                   Score: 0  Moves: 9 ]
+You are at the foot of the volcano. It is very hard to breathe here. The volcano is towering to the south and the forest is to the northwest. The plain is to the northeast. You can move in any direction here.
+
+> ne
+[ End of the plain.                                      Score: 0  Moves: 10 ]
+You are at the end of the plain, which stretches to the north. There is
+a lake here. You can see the volcano to the southwest. It is quite
+close and you find it hard to breathe here because of the poisonous
+vapours. The forest is to the west and you can see the ocean to the east.
+You can move in any direction.
+   The lake is not very deep.
+      There are some fish here.
+   The water in the lake is calm.
+
+> get fish
+[ End of the plain.                                      Score: 0  Moves: 11 ]
+You pick up the blue fish.
+
+> e
+[ End of the plain.                                      Score: 0  Moves: 12 ]
+You are at the end of the plain and you can see the ocean to the east. There is a small cliff to the east. The wind is quite hard and you lungs are filled with the fresh sea smell. You can see the volcano to the southwest. You can move in any direction except to the southeast.
+
+> dig
+[ End of the plain.                                      Score: 5  Moves: 13 ]
+You dig and find a book!
+
+> get book
+[ End of the plain.                                      Score: 5  Moves: 14 ]
+You pick up the old book.
+
+> n
+[ Middle of plain.                                       Score: 5  Moves: 15 ]
+You are in the middle of the plain. The grass is quite high here and the
+only other vegetation you can see are some pines and spruces. You can go
+in any direction here. The plain continues north and south. To the east
+is the ocean.
+   There is a mad man here.
+
+> give book to man
+Are you sure?
+
+Yes or no?  y
+[ Middle of plain.                                      Score: 15  Moves: 16 ]
+You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back. He says, "As a reward for this I'll give you these pieces of information: The next book is buried northwest of the volcano, and to enter the secret entrance in the volcano you must use a password. The first letter in this password is P." Then he dissappears before your very eyes and you do not see him again.
+
+Congratulations! You literary knowledge earned you 10 points.
+
+> sw
+[ End of the plain.                                     Score: 15  Moves: 17 ]
+You are at the end of the plain, which stretches to the north. There is
+a lake here. You can see the volcano to the southwest. It is quite
+close and you find it hard to breathe here because of the poisonous
+vapours. The forest is to the west and you can see the ocean to the east.
+You can move in any direction.
+   The lake is not very deep.
+   The water in the lake is calm.
+
+> w
+[ Eastern part of the forest.                           Score: 15  Moves: 18 ]
+You are in the eastern part of the forest. The trees are standing quite close here, but not as dense as to the west. You can see the volcano to the south. It is quite close and you find it hard to breathe here because of the poisonous vapours. The plain is to the east. You can move in any direction
+
+> sw
+[ Between the forest and the vol                        Score: 15  Moves: 19 ]
+You are between the forest and the volcano. It is like a desert here, there is no vegetation at all and the ground has a very strange colour. You can go in any direction here.
+
+> w
+[ South of forest.                                      Score: 15  Moves: 20 ]
+You are just south of the forest. The vegetation here is very strange, possibly because of the vapours from the volcano. The trees are crumbled and the grass is blue! You find it hard to breathe here. The volcano is to the southeast and the beach is to the west. You can move in any direction.
+
+> dig
+[ South of forest.                                      Score: 20  Moves: 21 ]
+You dig and find a book!
+
+> get book
+[ South of forest.                                      Score: 20  Moves: 22 ]
+You pick up the old book.
+
+> n
+[ Western part of the forest.                           Score: 20  Moves: 23 ]
+You are in the western part of the forest. The trees are standing quite
+close here and the forest becomes quite dense further east. The beach is
+to the west and you can see the volcano to the southeast. You can go in
+any direction.
+   There is a mad woman here.
+
+> give book to woman
+Are you sure?
+
+Yes or no?  y
+[ Western part of the forest.                           Score: 30  Moves: 24 ]
+You hand over the book to the mad woman. Surprised she looks at you, then she starts to dance happily around. She thanks you for giving her her favourite book back. She says, "As a reward for this I'll give you these pieces of information: The next book is buried south of the little grove, and the second letter in the password is H." Then she dissappears before your very eyes and you do not see her again.
+
+Congratulations! You literary knowledge earned you 10 points.
+
+> ne
+[ Northern part of the forest.                          Score: 30  Moves: 25 ]
+You are in the northern part of the forest. It is not very dense here, but if you go south you will get in the very dense part of it. The trees are mostly larch, birch and oak. You can go in any direction here. To the north is the bay. The plain is to the east, while the ocean is to the west.
+
+> e
+[ North eastern part of the fore                        Score: 30  Moves: 26 ]
+You are in the north eastern part of the forest. It is not very dense here, but if you go southwest you will get in the very dense part of it. The trees are mostly larch, birch and oak. You can go in any direction here. To the north is the bay and the plain is to the east.
+
+> ne
+[ Northern part of plain.                               Score: 30  Moves: 27 ]
+You are at the north eastern part of the bay. The plain is beginning here and stretching to the east and south. To the northeast is the little grove. The grass is beginning to get quite long here and is occacionally abrupted by lone trees. The bay continues to the west and the north.
+
+> e
+[ Middle of plain.                                      Score: 30  Moves: 28 ]
+You are in the middle of the plain. The grass reaches high here, almost up to you stomach. You can see some lone trees around, mostly spruce, but also some pines raise from the grass. You can go in all directions. To the north is the hill with the little grove. The plain stretches further south and west. You can see the ocean to the east.
+
+> dig
+[ Middle of plain.                                      Score: 35  Moves: 29 ]
+You dig and find a book!
+
+> get book
+[ Middle of plain.                                      Score: 35  Moves: 30 ]
+You pick up the old book.
+
+> n
+[ Little grove.                                         Score: 35  Moves: 31 ]
+You are standing in a cozy little grove. There are small trees and low
+shrubbery everywhere. To the west you can see the little bay. To the
+east and southeast is the shore, while the hill flatens out to the south
+and southwest.
+   There is an oak tree here.
+      There is a borrower's ticket here.
+   There is a mad man here.
+   There is a blue cat here.
+
+> give book to man
+Are you sure?
+
+Yes or no?  y
+[ Little grove.                                         Score: 45  Moves: 32 ]
+You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back. He says, "As a reward for this I'll give you these pieces of information: The next book is buried southwest of the forest, and the third letter in the password is I." Then he dissappears before your very eyes and you do not see him again.
+
+Congratulations! You literary knowledge earned you 10 points.
+
+> feed cat
+[ Little grove.                                         Score: 55  Moves: 33 ]
+You give the cat the fish. As soon as it sees it the cat starts to purr and eats the fish in one bite. As a reward it jumps up the tree, grabs the borrower's ticket and lets it fall on the ground. The cat will follow you for ever now.
+
+Congratulations! Your cleverness earned you 10 points.
+
+> get ticket
+[ Little grove.                                         Score: 55  Moves: 34 ]
+You pick up the borrower's ticket.
+
+> get cat
+[ Little grove.                                         Score: 55  Moves: 35 ]
+You reach for the cat. It looks surprised at you, but lets you take it.
+
+> sw
+[ Northern part of plain.                               Score: 55  Moves: 36 ]
+You are at the north eastern part of the bay. The plain is beginning here and stretching to the east and south. To the northeast is the little grove. The grass is beginning to get quite long here and is occacionally abrupted by lone trees. The bay continues to the west and the north.
+
+> w
+[ Centre of the bay.                                    Score: 55  Moves: 37 ]
+You are at the centre of the bay. There is a peaceful atmosphere here. The sand is perfect for building sand castles and other leisure activities. The water is crystal clear. The bay continues west and east. To the south you can see the forest and a plain is to the southeast.
+
+> sw
+[ Northern part of the forest.                          Score: 55  Moves: 38 ]
+You are in the northern part of the forest. It is not very dense here, but if you go south you will get in the very dense part of it. The trees are mostly larch, birch and oak. You can go in any direction here. To the north is the bay. The plain is to the east, while the ocean is to the west.
+
+> sw
+[ Western part of the forest.                           Score: 55  Moves: 39 ]
+You are in the western part of the forest. The trees are standing quite close here and the forest becomes quite dense further east. The beach is to the west and you can see the volcano to the southeast. You can go in any direction.
+
+> sw
+[ Western part of the island.                           Score: 55  Moves: 40 ]
+You are at the ocean. The beach continues north and south. The forest is to the northeast. It is hard to breathe here because of the volcano, which lies to the southeast.
+
+> dig
+[ Western part of the island.                           Score: 60  Moves: 41 ]
+You dig and find a book!
+
+> get book
+[ Western part of the island.                           Score: 60  Moves: 42 ]
+You pick up the old book.
+
+> n
+[ Western part of the island.                           Score: 60  Moves: 43 ]
+You are at the western part of the island. You are at the ocean. The
+beach is full of sharp stones, which makes it very unpleasant to walk
+here, even with shoes on. The beach continues north and south. To the
+east is the forest.
+   There is a mad man here.
+
+> give book to man
+Are you sure?
+
+Yes or no?  y
+[ Western part of the island.                           Score: 70  Moves: 44 ]
+You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back. He says, "As a reward for this I'll give you these pieces of information: The next book is buried on the southwestern point of the island, and the fourth letter in the password is L." Then he dissappears before your very eyes and you do not see him again.
+
+Congratulations! You literary knowledge earned you 10 points.
+
+> s
+[ Western part of the island.                           Score: 70  Moves: 45 ]
+You are at the ocean. The beach continues north and south. The forest is to the northeast. It is hard to breathe here because of the volcano, which lies to the southeast.
+
+> se
+[ West of the volcano.                                  Score: 70  Moves: 46 ]
+You are on the beach and west of the volcano, which rises very steeply to the east. It is very hard to breathe here. It is possible to climb the volcano from this side, but it will take some time. The beach continues west and south. You can see the forest to the north.
+
+> s
+[ Southern part of the beach.                           Score: 70  Moves: 47 ]
+You are on the southern part of the beach. To the northeast the volcano is towering. The beach continues to the north and east.
+
+> e
+[ South of the volcano.                                 Score: 70  Moves: 48 ]
+You are just south of the volcano. Because of the wind from the
+north/northeast most of the vapours from the volcano are blown this way
+and consequently it is very difficult to breathe here. You can see the
+ocean to the south and west.
+   There is a mad woman here.
+
+> s
+[ Southern part of the island.                          Score: 70  Moves: 49 ]
+You are on the beach south of the volcano. It is hard to breathe here. The beach continues north and east.
+
+> dig
+[ Southern part of the island.                          Score: 75  Moves: 50 ]
+You dig and find a book!
+
+> get book
+[ Southern part of the island.                          Score: 75  Moves: 51 ]
+You pick up the old book.
+
+> n
+[ South of the volcano.                                 Score: 75  Moves: 52 ]
+You are just south of the volcano. Because of the wind from the
+north/northeast most of the vapours from the volcano are blown this way
+and consequently it is very difficult to breathe here. You can see the
+ocean to the south and west.
+   There is a mad woman here.
+
+> give book to woman
+Are you sure?
+
+Yes or no?  y
+[ South of the volcano.                                 Score: 85  Moves: 53 ]
+You hand over the book to the mad woman. Surprised she looks at you, then she starts to dance happily around. She thanks you for giving her her favourite book back. She says, "As a reward for this I'll give you these pieces of information: The next book is buried north of the forest, and the fifth letter in the password is I." Then she dissappears before your very eyes and you do not see her again.
+
+Congratulations! You literary knowledge earned you 10 points.
+
+> n
+[ Western side of the volcano.                          Score: 85  Moves: 54 ]
+You are halfway up the volcano. The smell here is terrible and you have great difficulties in breathing. The ground is warm and there is lava blocks everywhere. You can see the vapours coming from the crater. You can see most of the island from here: the forest to the north, further north the high cliff and to the northeast the big plain. You can move in any direction here.
+
+> n
+[ Between the forest and the vol                        Score: 85  Moves: 55 ]
+You are between the forest and the volcano. It is like a desert here, there is no vegetation at all and the ground has a very strange colour. You can go in any direction here.
+
+> n
+[ Middle of the forest.                                 Score: 85  Moves: 56 ]
+You are in the middle of the forest. The tree are standing very close
+here and you can only move with difficulty. You cannot see the sky and
+the forest is in any direction, but your way is not blocked in any
+direction.
+   There is a wooden stick here.
+
+> get stick
+[ Middle of the forest.                                 Score: 85  Moves: 57 ]
+You pick up the wooden stick.
+
+> n
+[ Northern part of the forest.                          Score: 85  Moves: 58 ]
+You are in the northern part of the forest. It is not very dense here, but if you go south you will get in the very dense part of it. The trees are mostly larch, birch and oak. You can go in any direction here. To the north is the bay. The plain is to the east, while the ocean is to the west.
+
+> n
+[ Big bay.                                              Score: 85  Moves: 59 ]
+You are in the western part of a big bay. The water is calm here. If you could arrive by boat this would be the natural spot to place a harbour. To the north you have the cliff and to the south is the forest. The bay continues to the east.
+
+> dig
+[ Big bay.                                              Score: 90  Moves: 60 ]
+You dig and find a book!
+
+> get book
+[ Big bay.                                              Score: 90  Moves: 61 ]
+You pick up the old book.
+
+> n
+[ Middle of cliff.                                      Score: 90  Moves: 62 ]
+You are half way down the cliff. The top is to the west while you can
+see a little bay to the east. There is a lot of chalk here.
+   There is a mad man here.
+
+> give book to man
+Are you sure?
+
+Yes or no?  y
+[ Middle of cliff.                                     Score: 100  Moves: 63 ]
+You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back. He says, "As a reward for this I'll give you these pieces of information: The last book is buried east of the volcano, and the sixth letter in the password is P." Then he dissappears before your very eyes and you do not see him again.
+
+Congratulations! You literary knowledge earned you 10 points.
+
+> s
+[ Big bay.                                             Score: 100  Moves: 64 ]
+You are in the western part of a big bay. The water is calm here. If you could arrive by boat this would be the natural spot to place a harbour. To the north you have the cliff and to the south is the forest. The bay continues to the east.
+
+> se
+[ North eastern part of the fore                       Score: 100  Moves: 65 ]
+You are in the north eastern part of the forest. It is not very dense here, but if you go southwest you will get in the very dense part of it. The trees are mostly larch, birch and oak. You can go in any direction here. To the north is the bay and the plain is to the east.
+
+> se
+[ End of the plain.                                    Score: 100  Moves: 66 ]
+You are at the end of the plain, which stretches to the north. There is
+a lake here. You can see the volcano to the southwest. It is quite
+close and you find it hard to breathe here because of the poisonous
+vapours. The forest is to the west and you can see the ocean to the east.
+You can move in any direction.
+   The lake is not very deep.
+   The water in the lake is calm.
+
+> se
+[ At the ocean.                                        Score: 100  Moves: 67 ]
+You are standing on a little cliff overlooking the ocean. You are
+approximately 50 metres above the sea here. Because of the wind it is
+not hard to breathe here. The beach continues north and south, while
+the plain is to the northwest. The volcano is to the southwest.
+   There is a mad woman here.
+
+> s
+[ Eastern part of the island.                          Score: 100  Moves: 68 ]
+You are at the eastern part of the island. There is not much wind here, however, there is enough wind to blow the poisonous vapours away from the air, so it is quite comfortably here. The beach continues to the north and west. The plain is to the northwest.
+
+> dig
+[ Eastern part of the island.                          Score: 105  Moves: 69 ]
+You dig and find a book!
+
+> get book
+[ Eastern part of the island.                          Score: 105  Moves: 70 ]
+You pick up the old book.
+
+> n
+[ At the ocean.                                        Score: 105  Moves: 71 ]
+You are standing on a little cliff overlooking the ocean. You are
+approximately 50 metres above the sea here. Because of the wind it is
+not hard to breathe here. The beach continues north and south, while
+the plain is to the northwest. The volcano is to the southwest.
+   There is a mad woman here.
+
+> give book to woman
+Are you sure?
+
+Yes or no?  y
+[ At the ocean.                                        Score: 115  Moves: 72 ]
+You hand over the book to the mad woman. Surprised she looks at you, then she starts to dance happily around. She thanks you for giving her her favourite book back. She says, "As a reward for this I'll give you this piece of information: Find the librarian. He is in need of something. Give him that and he will reward you." Then she dissappears before your very eyes and you do not see her again.
+
+Congratulations! You literary knowledge earned you 10 points.
+
+> sw
+[ East of the volcano.                                 Score: 115  Moves: 73 ]
+You are on the eastern side of the volcano. It looks as if it is quite easy to climb the volcano from this side as it is not very steep here. There are many lava blocks and the ground is quite warm here. You can see an tounge of land to the south. The beach continues to the east, while the plain is to the north.
+
+> w
+[ Crater of the volcano.                               Score: 115  Moves: 74 ]
+You are standing on top of the volcano. You are almost knocked over by the vapours from the crater. You are at the highest point of the island and have a fantastic view of the various locations: The forest, the plain, the shape of the island, which is almost like a painter's pallette. You can move in any direction here.
+
+> philip
+[ Crater of the volcano.                               Score: 115  Moves: 75 ]
+As soon as you have said the word Philip the volcano starts to rumble and you seriously are beginning to doubt if you have been fooled by the map. When suddenly! you see an opening down in the volcano! But before you can do anything a tall man crawls out of the opening and he will not let you go down.
+
+> give ticket to man
+Are you sure?
+
+Yes or no?  y
+[ Crater of the volcano.                               Score: 125  Moves: 76 ]
+You hand over the borrower's ticket to the librarian. Then he says, "Thank you. Your favourite book is somewhere down under the island. In it is the secret of escaping the island." From now on he ignors you completely. You are now free to enter the volcano.
+
+Congratulations! Your cleverness earned you 10 points.
+
+> d
+[ Hall under volcano.                                  Score: 125  Moves: 77 ]
+You are standing in a magnificant room underneath the volcano. There is a bright light shining through the hole from above. There is a pleasant atmosphere here. It is almost as if you were standing in a cathedral. You can see an opening to the south. You can also crawl up through the hole.
+
+> s
+[ Great hall                                           Score: 125  Moves: 78 ]
+You have entered a great hall. There is a fireplace in the middle of the
+room. You can go north, east, south and west.
+   The fireplace is warm and cozy.
+
+> light stick
+[ Great hall                                           Score: 125  Moves: 79 ]
+You put the stick into the fireplace and light it.
+
+> e
+[ Little passage.                                      Score: 125  Moves: 80 ]
+You are in a little passage which leads east and west.
+
+> e
+[ Passage                                              Score: 125  Moves: 81 ]
+You are in a passage. You can go west and south.
+
+> s
+[ Living room                                          Score: 125  Moves: 82 ]
+You are standing the librarian's living room. There are various chairs, a table, a closet and - of course -  many books of various subjects. There is light coming down through some little holes in the ceiling. You can go north, east and south.
+
+> s
+[ Passage.                                             Score: 125  Moves: 83 ]
+You are in a passage. You can go north and south.
+
+> s
+[ Passage.                                             Score: 125  Moves: 84 ]
+You are in a passage. You can go north, east and west.
+
+> e
+[ Passage.                                             Score: 125  Moves: 85 ]
+You are in a passage. You can go east and west.
+
+> e
+[ Passage                                              Score: 125  Moves: 86 ]
+You are in a passage. You can go south, east and west.
+
+> e
+[ Passage.                                             Score: 125  Moves: 87 ]
+You are in a passage. You can go east and west.
+
+> e
+[ Passage.                                             Score: 125  Moves: 88 ]
+You are in a passage. You can go east and west.
+
+> e
+[ End of passage.                                      Score: 125  Moves: 89 ]
+You are at the end of the passage.
+   There is a heavy door in front of you.
+
+> read door
+
+   WHAT IS THE COMPUTER'S NAME IN "2001: A SPACE ODYSSEY"?
+
+hal
+[ End of passage.                                      Score: 135  Moves: 90 ]
+Very good! The answer is correct. You can now enter the room.
+
+Congratulations! Your literary knowledge earned you 10 points.
+
+> e
+[ Secret room.                                         Score: 135  Moves: 91 ]
+You are in a little room. There are some shelves. The room continues south.
+
+> s
+[ Secret room.                                         Score: 135  Moves: 92 ]
+You are in a little room. There are some shelves. The room continues
+north.
+   Watership Down, your favourite book is lying on the floor.
+   There is a book shelf here.
+
+> get favourite book
+[ Secret room.                                         Score: 135  Moves: 93 ]
+You pick up the favourite book.
+
+> open book
+[ Secret room.                                         Score: 135  Moves: 94 ]
+You open the book and find a note!
+
+> read note
+[ Secret room.                                         Score: 135  Moves: 95 ]
+"To escape the island, place a book on the shelf. This will cause a secret room to open and a rocket will appear. Take this rocket to the lake and fill it. Now you can fly away."
+
+> put book on shelf
+[ Secret room.                                         Score: 145  Moves: 96 ]
+You place Watership Down on the shelf. There is just room for it. The extra weight causes the shelf to go down a little. Suddenly you hear a click and a metal tank the size of a torpedo fall down on the floor.
+
+Congratulations! Your cleverness earned you 10 points.
+
+> get rocket
+[ Secret room.                                         Score: 145  Moves: 97 ]
+You pick up the empty rocket.
+
+> n
+[ Secret room.                                         Score: 145  Moves: 98 ]
+You are in a little room. There are some shelves. The room continues south.
+
+> w
+[ End of passage.                                      Score: 145  Moves: 99 ]
+You are at the end of the passage.
+
+> w
+[ Passage.                                            Score: 145  Moves: 100 ]
+You are in a passage. You can go east and west.
+
+> w
+[ Passage.                                            Score: 145  Moves: 101 ]
+You are in a passage. You can go east and west.
+
+> w
+[ Passage                                             Score: 145  Moves: 102 ]
+You are in a passage. You can go south, east and west.
+
+> w
+[ Passage.                                            Score: 145  Moves: 103 ]
+You are in a passage. You can go east and west.
+
+> w
+[ Passage.                                            Score: 145  Moves: 104 ]
+You are in a passage. You can go north, east and west.
+
+> n
+[ Passage.                                            Score: 145  Moves: 105 ]
+You are in a passage. You can go north and south.
+
+> n
+[ Living room                                         Score: 145  Moves: 106 ]
+You are standing the librarian's living room. There are various chairs, a table, a closet and - of course -  many books of various subjects. There is light coming down through some little holes in the ceiling. You can go north, east and south.
+
+> n
+[ Passage                                             Score: 145  Moves: 107 ]
+You are in a passage. You can go west and south.
+
+> w
+[ Little passage.                                     Score: 145  Moves: 108 ]
+You are in a little passage which leads east and west.
+
+> w
+[ Great hall                                          Score: 145  Moves: 109 ]
+You have entered a great hall. There is a fireplace in the middle of the
+room. You can go north, east, south and west.
+   The fireplace is warm and cozy.
+
+> n
+[ Hall under volcano.                                 Score: 145  Moves: 110 ]
+You are standing in a magnificant room underneath the volcano. There is a bright light shining through the hole from above. There is a pleasant atmosphere here. It is almost as if you were standing in a cathedral. You can see an opening to the south. You can also crawl up through the hole.
+
+> u
+[ Crater of the volcano.                              Score: 145  Moves: 111 ]
+You are standing on top of the volcano. You are almost knocked over by
+the vapours from the crater. You are at the highest point of the island
+and have a fantastic view of the various locations: The forest, the
+plain, the shape of the island, which is almost like a painter's
+pallette. You can move in any direction here.
+   A tall man is sitting here.
+
+> n
+[ North of the volcano.                               Score: 145  Moves: 112 ]
+You are at the foot of the volcano. It is very hard to breathe here. The volcano is towering to the south and the forest is to the northwest. The plain is to the northeast. You can move in any direction here.
+
+> ne
+[ End of the plain.                                   Score: 145  Moves: 113 ]
+You are at the end of the plain, which stretches to the north. There is
+a lake here. You can see the volcano to the southwest. It is quite
+close and you find it hard to breathe here because of the poisonous
+vapours. The forest is to the west and you can see the ocean to the east.
+You can move in any direction.
+   The lake is not very deep.
+   The water in the lake is calm.
+
+> fill rocket
+[ End of the plain.                                   Score: 145  Moves: 114 ]
+You put the rocket in the water and fill it.
+
+> wear rocket
+[ End of the plain.                                   Score: 145  Moves: 115 ]
+You put on the rocket.
+
+> start rocket
+You start the rocket and you fly away from Prison Island.
+
+***** You have won! *****
+
+Your score is 145 (out of 145 possible). You have visited 44 locations (out of 68 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

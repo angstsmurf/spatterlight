@@ -1,0 +1,24 @@
+# x posters is a spare turn: shifts the per-turn bladder-explosion roll
+
+x posters
+get sandwich
+w
+get flashlight
+e
+get sammy
+open door
+e
+n
+n
+turn on flashlight
+drop sandwich
+get key
+s
+s
+w
+s
+unlock toilet with key
+get picture
+piss
+rip picture
+flush toilet

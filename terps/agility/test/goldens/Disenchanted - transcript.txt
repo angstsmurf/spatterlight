@@ -1,0 +1,1746 @@
+
+Loading game...
+
+                                DISENCHANTED
+                            by Joseph S. Licari
+                             18 Ursuline Court
+                         Oyster Bay Cove, NY 11771
+            Copyright (C) 1990 LicariSoft -- All rights reserved
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+Without warning you feel a terrible wrenching from your insides. Its as if you
+were being pulled, only its not in any real direction; at least none you've
+ever encountered before. Then, just as you are striken by horrible nausea,
+everything fades to white and you pass out. When you finally awaken, you find
+yourself in the center of a large inscribed circle surrounded by about a dozen
+old men joining hands. All of them are looking at you with shocked expressions
+on their faces. Finally, after a long pause, the oldest looking one speaks.
+"There appears to have been an error." he says. "How could this have happened"
+inquires another member of the circle. The eldest replies "I do not know.
+Perhaps it is due to the loss of the very object we seek to have returned to
+us. But that is unimportant at the moment. For better or worse we must make due
+with what we have.". As he says that last sentence he looks at you rather
+disapprovingly. Then he begins to speak to you. "You see, the object that was
+stolen was perhaps the most powerful of artifacts ever to exist. We of the
+Circle were to guard the Artifact from ever being misused. We do not even know
+its full power since such knowledge could easily corrupt even the best of men.
+Then the Artifact was stolen from us by the evil wizard Vartok. He was once a
+trusted member of the Circle but he betrayed us and took the Object for his own
+foul purposes. In a very short time he will unlock all of its secrets and the
+world will fall into Darkness. We had hoped to summon a Hero, a man of
+legendary deeds and valour; a Champion of the Ages. Unfortunately, there was a
+mistake (sigh) and we summoned you. Believe me when I say that if we could
+return you and try our summoning again we would, but we have neither the power
+nor the time. Like it or not, you are our only hope. You must return the
+Artifact to us. If you succeed we will gladly return you home. If you fail
+however, there will be no one left who can return you home.". There is a surge
+of power; you are Sent.
+          --- HIT ANY KEY ---
+
+[ Crossroads                                              Score: 0  Moves: 0 ]
+You are standing at the intersection of a north-south road and an east-west road in a peaceful wooded area. The roads stretch out and wind out of sight. Far to the north, however, you can just about make out some sort of building on top of a high mountain.
+
+> n
+[ Village Square                                          Score: 0  Moves: 1 ]
+You travel along a road for a while, and eventually come to...
+
+You are standing in the center of a small medieval looking village. A road leads through the village going north and south. In all other directions are entrances to various buildings. To the north, on top of a high mountain you see what appears to be a castle.
+
+> se
+[ Traveller's Inn                                         Score: 0  Moves: 2 ]
+As you enter the Inn, you bump into a man who is on his way out. You hear something metal hit the ground just as you both say "Excuse me" to each other.
+
+This is an inn where weary travellers may spend the night. The room your in is
+just the lobby; the bedrooms are apparently upstairs. A clerk stands behind the
+front desk. You can reenter the village square to the west.
+   There is a copper coin here.
+
+> get copper coin
+[ Traveller's Inn                                         Score: 0  Moves: 3 ]
+You pick up the copper coin.
+
+> w
+[ Village Square                                          Score: 0  Moves: 4 ]
+You are standing in the center of a small medieval looking village. A road leads through the village going north and south. In all other directions are entrances to various buildings. To the north, on top of a high mountain you see what appears to be a castle.
+
+> ne
+[ Bakery                                                  Score: 0  Moves: 5 ]
+From the smell alone you can tell you are in a bakery. All sorts of delicious looking (and obviously fattening) pastries and cakes line the store. On the counter is a small sign. The baker seems to be baking. You can exit to the west.
+
+> buy corn muffin
+[ Bakery                                                  Score: 0  Moves: 6 ]
+The baker takes your money and hands you a corn muffin.
+
+> w
+[ Village Square                                          Score: 0  Moves: 7 ]
+You are standing in the center of a small medieval looking village. A road leads through the village going north and south. In all other directions are entrances to various buildings. To the north, on top of a high mountain you see what appears to be a castle.
+
+> n
+[ Base of Mountain                                        Score: 0  Moves: 8 ]
+You are at the base of a high mountain. From where you are standing you can't
+see the top because of the steep incline. A path heads off the the northwest
+that looks as if it winds up and around the mountain. To the east is a dark
+cave.
+   There is an oak tree here.
+      There is a bird's nest here.
+         There is a gold coin here.
+         There is a vicious looking bird here.
+
+> look tree
+[ Base of Mountain                                        Score: 0  Moves: 9 ]
+You are at the base of a high mountain. From where you are standing you can't
+see the top because of the steep incline. A path heads off the the northwest
+that looks as if it winds up and around the mountain. To the east is a dark
+cave.
+   There is an oak tree here.
+      There is a bird's nest here.
+         There is a gold coin here.
+         There is a vicious looking bird here.
+
+> look nest
+[ Base of Mountain                                       Score: 0  Moves: 10 ]
+You are at the base of a high mountain. From where you are standing you can't
+see the top because of the steep incline. A path heads off the the northwest
+that looks as if it winds up and around the mountain. To the east is a dark
+cave.
+   There is an oak tree here.
+      There is a bird's nest here.
+         There is a gold coin here.
+         There is a vicious looking bird here.
+
+> give muffin to bird
+[ Base of Mountain                                       Score: 2  Moves: 11 ]
+The bird practically rips your hand off as it grabs the corn muffin. It quickly devours it and then settles down again. It still looks vicious, but it's probably less apt to bother you now.
+
+> get gold coin
+[ Base of Mountain                                       Score: 2  Moves: 12 ]
+You pick up the gold coin.
+
+> s
+[ Village Square                                         Score: 2  Moves: 13 ]
+You are standing in the center of a small medieval looking village. A road leads through the village going north and south. In all other directions are entrances to various buildings. To the north, on top of a high mountain you see what appears to be a castle.
+
+> e
+[ Magick Shoppe                                          Score: 2  Moves: 14 ]
+You seem to have entered a magic shop. Not the kind that sells novelty items, cheap gags, and simple tricks like you're used to, but a store that sells REAL MAGIC. The place abounds with potions, rings, wands, scrolls, and a host of other magic items. On the wall behind the counter is a large sign painted in colorful letters. A merchant stands behind the counter eager to sell his wares. The exit is to the west.
+
+> buy light rock
+[ Magick Shoppe                                          Score: 2  Moves: 15 ]
+The merchant takes your money and hands you a light rock.
+
+> turn on rock
+[ Magick Shoppe                                          Score: 2  Moves: 16 ]
+Explain to me how you can turn off a rock?
+
+> w
+[ Village Square                                         Score: 2  Moves: 17 ]
+You are standing in the center of a small medieval looking village. A road leads through the village going north and south. In all other directions are entrances to various buildings. To the north, on top of a high mountain you see what appears to be a castle.
+
+> s
+[ Crossroads                                             Score: 2  Moves: 18 ]
+You travel along a road for a while, and eventually come to...
+
+You are standing at the intersection of a north-south road and an east-west road in a peaceful wooded area. The roads stretch out and wind out of sight. Far to the north, however, you can just about make out some sort of building on top of a high mountain.
+
+> w
+[ Forest                                                 Score: 2  Moves: 19 ]
+You travel along a road for a while, and eventually come to...
+
+You are in a very pleasant forest. The best paths through this area would seem to be north, south, east, or west.
+
+> n
+[ Outside Temple                                         Score: 2  Moves: 20 ]
+You are standing outside of what appears to be a temple of some sort. The entrance to the temple is to the north. There are also paths leading to the northeast and northwest around the temple. South of you is a forest.
+
+> n
+[ Temple of Athena                                       Score: 2  Moves: 21 ]
+"You!" calls the elder cleric. "You must be the One. The One who has been summoned to save us from the Evil One.". He walks over to you and holds out a vial. "Here, it is not much, but it is all we can offer. It is Holy Water. It can be very useful against the Undead. Take it and fair well.". You take the vial from the cleric.
+
+You have entered what is quite obviously a temple dedicated to the goddess
+Athena. All around you are statues, mosaics, wall paintings, and tapestries
+depicting Athena in various scenes where she is conquering evil in its many
+forms. The front entrance is to the south, and to the north is a smaller
+exit to the temple grounds.
+   There is an elder cleric here.
+
+> n
+[ Temple Garden                                          Score: 2  Moves: 22 ]
+This is the very pleasant garden of the temple. The scent of fresh flowers drifts across the air. In the center of the garden is a beautiful fountain. You can enter the temple to the south, or walk around the temple to the southeast or southwest.
+
+> examine fountain
+[ Temple Garden                                          Score: 4  Moves: 23 ]
+It is exquisitly crafted fountain with a statue of Athena in the center. The
+water shoots up high above her and falls like a water umbrella over her.
+Which contains:
+   There is a electrum coin here. (Inside beautiful fountain)
+
+> get electrum coin
+[ Temple Garden                                          Score: 4  Moves: 24 ]
+You pick up the electrum coin.
+
+> s
+[ Temple of Athena                                       Score: 4  Moves: 25 ]
+You have entered what is quite obviously a temple dedicated to the goddess
+Athena. All around you are statues, mosaics, wall paintings, and tapestries
+depicting Athena in various scenes where she is conquering evil in its many
+forms. The front entrance is to the south, and to the north is a smaller
+exit to the temple grounds.
+   There is an elder cleric here.
+
+> s
+[ Outside Temple                                         Score: 4  Moves: 26 ]
+You are standing outside of what appears to be a temple of some sort. The entrance to the temple is to the north. There are also paths leading to the northeast and northwest around the temple. South of you is a forest.
+
+> s
+[ Forest                                                 Score: 4  Moves: 27 ]
+You are in a very pleasant forest. The best paths through this area would seem to be north, south, east, or west.
+
+> e
+[ Crossroads                                             Score: 4  Moves: 28 ]
+You travel along a road for a while, and eventually come to...
+
+You are standing at the intersection of a north-south road and an east-west road in a peaceful wooded area. The roads stretch out and wind out of sight. Far to the north, however, you can just about make out some sort of building on top of a high mountain.
+
+> n
+[ Village Square                                         Score: 4  Moves: 29 ]
+You travel along a road for a while, and eventually come to...
+
+You are standing in the center of a small medieval looking village. A road leads through the village going north and south. In all other directions are entrances to various buildings. To the north, on top of a high mountain you see what appears to be a castle.
+
+> w
+[ Weapons Shoppe                                         Score: 4  Moves: 30 ]
+You are in a weapons shop, as is evident by the swords, maces, flails, and other nasty instruments so common in the middle ages. Over one corner of the place is a sign. The weaponer is busy working over his anvil. The only exit is to the east.
+
+> buy small dagger
+[ Weapons Shoppe                                         Score: 4  Moves: 31 ]
+The weaponer takes your money and hands you a small dagger.
+
+> e
+[ Village Square                                         Score: 4  Moves: 32 ]
+You are standing in the center of a small medieval looking village. A road leads through the village going north and south. In all other directions are entrances to various buildings. To the north, on top of a high mountain you see what appears to be a castle.
+
+> n
+[ Base of Mountain                                       Score: 4  Moves: 33 ]
+You are at the base of a high mountain. From where you are standing you can't
+see the top because of the steep incline. A path heads off the the northwest
+that looks as if it winds up and around the mountain. To the east is a dark
+cave.
+   There is an oak tree here.
+      There is a bird's nest here.
+         There is a vicious looking bird here.
+
+> nw
+[ Mountain Path                                          Score: 4  Moves: 34 ]
+You are on a path that leads up and around a large mountain. The path goes up to the northeast and down to the southeast.
+
+> u
+[ Mountain Path                                          Score: 4  Moves: 35 ]
+You are on a path that leads up and around a large mountain. The path goes up to the southeast and down to the southwest.
+
+> u
+[ Mountain Path                                          Score: 4  Moves: 36 ]
+You are on a path that leads up and around a large mountain. The path goes up to the southwest and down to the northwest.
+
+> u
+[ Mountain Path                                          Score: 4  Moves: 37 ]
+You are on a path that leads up and around a large mountain. The path goes up to the northwest and down to the northeast.
+
+> u
+[ Mountain Path                                          Score: 4  Moves: 38 ]
+You are on a path that leads up and around a large mountain. The path goes up to the north and down to the southeast.
+
+> n
+[ Mountain Top                                           Score: 4  Moves: 39 ]
+You have reached the top of a high mountain. The top of this mountain, however, is large and flat. Directly to the north is the entrance to what looks to be a very old and deserted castle. South of you is a mountain path that leads down and around the mountain.
+
+> n
+[ Outside Castle Gate                                    Score: 4  Moves: 40 ]
+This is the outside of what must have once been an impressive castle, and in front of you is what must have been an impressive castle gate. The gate is closed, but so badly rusted that many of the bars have fallen off making passage easy. The walls of the castle are crumbling and covered with ivy and moss. You can enter the castle proper to the north. To the south is the rest of the top of a high mountain.
+
+> n
+[ Inside Castle Gate                                     Score: 4  Moves: 41 ]
+You are standing just inside the gate of an abandoned castle. A small footpath leads east and west into the castle. To the north is a large courtyard. You can exit the castle grounds to the south.
+
+> w
+[ West Hall                                              Score: 4  Moves: 42 ]
+This is the southern end of the west hall of the castle. The hallway continues to the north and to the west you can enter the base of the southwest tower. A small path leads east along the south wall of the castle and passes in front of the main gate. You can enter the courtyard to the northeast.
+
+> n
+[ West Hall                                              Score: 4  Moves: 43 ]
+You are in the middle of the west hall of the castle. The hallway continues both to the north and south. You can enter a room to the west and the courtyard to the east.
+
+> n
+[ West Hall                                              Score: 4  Moves: 44 ]
+This is the north end of the west hall. The hallway continues to the south and you can enter a very large room to the east or a smaller room to the north. You can also enter one of the castle towers to the northwest, or exit to the courtyard to the southeast.
+
+> n
+[ Library                                                Score: 4  Moves: 45 ]
+This is obviously the castle library. In its day it must have been magnificent but now it is in ruins. The large bookshelves that lined the walls have fallen into disrepair and some have even toppled over. Any of the books that have not completely disintegrated are moldy and crumbling. There are two exits to this room, one to the south and one to the east.
+
+> e
+[ Study                                                  Score: 4  Moves: 46 ]
+This was once a small, cozy study but now lays in shambles. The table and
+chair are broken and moldy, the small fireplace has collapsed making it
+useless, and the room, like much of the rest of the castle, has been thoroughly
+ransacked leaving nothing of value. The only exit is to the west.
+   There is a vellum scroll here.
+
+> get scroll
+[ Study                                                  Score: 4  Moves: 47 ]
+You pick up the vellum scroll.
+
+> w
+[ Library                                                Score: 4  Moves: 48 ]
+This is obviously the castle library. In its day it must have been magnificent but now it is in ruins. The large bookshelves that lined the walls have fallen into disrepair and some have even toppled over. Any of the books that have not completely disintegrated are moldy and crumbling. There are two exits to this room, one to the south and one to the east.
+
+> s
+[ West Hall                                              Score: 4  Moves: 49 ]
+This is the north end of the west hall. The hallway continues to the south and you can enter a very large room to the east or a smaller room to the north. You can also enter one of the castle towers to the northwest, or exit to the courtyard to the southeast.
+
+> s
+[ West Hall                                              Score: 4  Moves: 50 ]
+You are in the middle of the west hall of the castle. The hallway continues both to the north and south. You can enter a room to the west and the courtyard to the east.
+
+> s
+[ West Hall                                              Score: 4  Moves: 51 ]
+This is the southern end of the west hall of the castle. The hallway continues to the north and to the west you can enter the base of the southwest tower. A small path leads east along the south wall of the castle and passes in front of the main gate. You can enter the courtyard to the northeast.
+
+> w
+[ Tower Base                                             Score: 4  Moves: 52 ]
+This is the base of the southwest tower of the castle. A large spiral staircase built into the wall goes up into darkness. You can reenter the castle to the east.
+
+> u
+[ Guard's Quarters                                       Score: 4  Moves: 53 ]
+This room appears to be the guard's quarters for the southwest tower. A rotting cot and footlocker, both of which are totally useless, lie in one corner. A large spiral staircase built into the wall goes both up and down.
+
+> u
+[ Top of Tower                                           Score: 4  Moves: 54 ]
+You are standing on the top of the southwest tower of the castle. From this vantage you have a very impressive view of the surrounding countryside. Not to far to the south is a small village, and further south of that is another mountain range. A staircase leads back down into the tower. You can also travel east or north along the top of the castle wall.
+
+> n
+[ Top of Tower                                           Score: 4  Moves: 55 ]
+You are standing on the top of the northwest tower of the castle. From this vantage you have a very impressive view of the surrounding countryside. Not to far to the south is a small village, and further south of that is another mountain range. The staircase that lead back down into the tower has crumbled, although you could climb down. You wouldn't be able to come back up though. You can also travel east or south along the top of the castle wall.
+
+> e
+[ Top of Tower                                           Score: 4  Moves: 56 ]
+You are standing on the top of the northeast tower of the castle. From this vantage you have a very impressive view of the surrounding countryside. Not to far to the south is a small village, and further south of that is another mountain range. A staircase leads back down into the tower. You can also travel west along the top of the castle wall, but a section of the wall to the south has crumbled making it impossible to walk that way.
+
+> d
+[ Guard's Quarters                                       Score: 4  Moves: 57 ]
+This room appears to be the guard's quarters for the northeast tower. A rotting
+cot and footlocker, both of which are totally useless, lie in one corner.
+A large spiral staircase built into the wall goes up, but the part that went
+down has fallen apart. You could probably climb down, but I doubt you could get
+back up again.
+   There is a silver coin here.
+
+> get silver coin
+[ Guard's Quarters                                       Score: 4  Moves: 58 ]
+You pick up the silver coin.
+
+> d
+[ Tower Base                                             Score: 4  Moves: 59 ]
+This is the base of the northeast tower of the castle. A large spiral staircase was once built into the wall but has completely crumbled, making it impossible to go up. You can reenter the castle to the southwest.
+
+> sw
+[ East Hall                                              Score: 4  Moves: 60 ]
+This is the north end of the east hall. The hallway continues to the south and you can enter a very large room to the west or a smaller room to the north. You can also enter one of the the castle towers to the northeast, or exit to the courtyard to the southwest.
+
+> s
+[ East Hall                                              Score: 4  Moves: 61 ]
+You are in the middle section of the east hall of the castle. The hallway continues to the north and south. You can enter a room to the east and go out to the courtyard to the west.
+
+> e
+[ Lord's Bedroom                                         Score: 4  Moves: 62 ]
+Just a quick look around tells you that this must have been the bedroom of the castle Lord. Most everything in the room, however, has completely deteriorated. The once grand bed has nearly disintegrated and the tapestries that covered the walls are now rags. The only piece of furniture that is in good condition is a large oak cabinet. You can enter the hallway to the west.
+
+> push cabinet
+[ Lord's Bedroom                                         Score: 6  Moves: 63 ]
+AAAARRRRGGGGHHHHH!!! You push the cabinet with all your might and it begins
+to move. After you stop, you notice a secret niche in the wall behind the
+cabinet. It seems that the niche contains the following:
+   There is a green vial here.
+   There is a red vial here.
+   There is a blue vial here.
+
+> look
+[ Lord's Bedroom                                         Score: 6  Moves: 64 ]
+Just a quick look around tells you that this must have been the bedroom of the
+castle Lord. Most everything in the room, however, has completely deteriorated.
+The once grand bed has nearly disintegrated and the tapestries that covered the
+walls are now rags. The only piece of furniture that is in good condition is a
+large oak cabinet. You can enter the hallway to the west.
+   There is a secret niche here.
+      There is a green vial here.
+      There is a red vial here.
+      There is a blue vial here.
+
+> get all
+[ Lord's Bedroom                                         Score: 6  Moves: 65 ]
+You pick up the green vial.
+You pick up the red vial.
+You pick up the blue vial.
+
+> drop box
+[ Lord's Bedroom                                         Score: 6  Moves: 66 ]
+You don't see any box here.
+
+> w
+[ East Hall                                              Score: 6  Moves: 67 ]
+You are in the middle section of the east hall of the castle. The hallway continues to the north and south. You can enter a room to the east and go out to the courtyard to the west.
+
+> w
+[ Courtyard                                              Score: 6  Moves: 68 ]
+This is the large and once grand courtyard of the castle that now lays in ruins. The whole area is covered with weeds and the walls have ivy and moss all over them. Apparently the gardener hasn't been doing his job. To the south is the castle gate. In all other directions you can enter the castle.
+
+> n
+[ Throne Room                                            Score: 6  Moves: 69 ]
+When you enter this room you are overwhelmed by its size and granduer. Here is where the Lord and Lady of the castle held audience. Its a very large open room with a 25 to 30 foot ceiling. At the north end of the room is a large golden throne and next to it on the right is a smaller throne. You can still make out the remains of a red carpet running from the south of the room to the throne pedestal. The most impressive thing about this room, however, is the huge tapestry that covers the entire north wall. You find it amazing that the massive thing is still in one piece. It seems to depict the life of one knight, who you would guess was the Lord of the castle. You can leave the throne room to the west or the the east, and you can enter the courtyard to the south.
+
+> push tapestry
+[ Throne Room                                            Score: 8  Moves: 70 ]
+You move aside the tapestry, and find a passage leading into darkness!
+
+> n
+[ Secret Staircase                                       Score: 8  Moves: 71 ]
+You seem to have discovered a secret staircase behind the tapestry. A long spiral staircase winds down into the darkness. You can also leave to the south.
+
+> d
+[ Basement Hall                                          Score: 8  Moves: 72 ]
+You have entered a damp and musty hallway. Moss grows in small sickly patches on the wet, rough-hewn walls. A spiral staircase leads up, and rooms lie to both the north and south.
+
+> n
+[ Dungeon                                                Score: 8  Moves: 73 ]
+The manacles on the wall and the iron maiden in the corner give you the impression that this was the dungeon. There are cells to the west, north, and east but the cell doors have long since rusted away. You can leave the dungeon to the south.
+
+> w
+[ Cell                                                   Score: 8  Moves: 74 ]
+You are in the west cell of the dungeon. It is completely empty except for a
+stone bench along the west wall. You can enter the dungeon to the east.
+   There is a stone bench here, built into the wall.
+
+> push bench
+[ Cell                                                  Score: 10  Moves: 75 ]
+You try to move the stone bench, and to your surprise, it moves. What's even more surprising is that a secret door in the south wall opens!
+
+> s
+[ Secret Workshop                                       Score: 10  Moves: 76 ]
+You have entered a workshop of some sort. A large worktable sits in the center
+of the room and on it lies all sorts of strange devices including glass vials,
+tubes, and a small cauldron, all of which are broken. The only exit is to the
+north.
+   There is a rectangular box here. (  on the worktable )
+   There is a lead brick here. (  on the worktable )
+   There is a large worktable here.
+
+> look
+[ Secret Workshop                                       Score: 10  Moves: 77 ]
+You have entered a workshop of some sort. A large worktable sits in the center
+of the room and on it lies all sorts of strange devices including glass vials,
+tubes, and a small cauldron, all of which are broken. The only exit is to the
+north.
+   There is a rectangular box here. (  on the worktable )
+   There is a lead brick here. (  on the worktable )
+   There is a large worktable here.
+
+> open box
+[ Secret Workshop                                       Score: 10  Moves: 78 ]
+You have opened the box.
+Inside, you see the following:
+   There is a magic wand here.
+
+> get wand
+[ Secret Workshop                                       Score: 10  Moves: 79 ]
+You pick up the magic wand.
+
+> inventory
+[ Secret Workshop                                       Score: 10  Moves: 80 ]
+You're carrying:
+   silver coin
+   small dagger
+   light rock (Providing light)
+   holy water
+   vellum scroll
+   green vial
+   red vial
+   blue vial
+   magic wand
+
+> n
+[ Cell                                                  Score: 10  Moves: 81 ]
+You are in the west cell of the dungeon. It is completely empty except for a
+stone bench along the west wall. You can enter the dungeon to the east.
+   There is a stone bench here, built into the wall.
+
+> e
+[ Dungeon                                               Score: 10  Moves: 82 ]
+The manacles on the wall and the iron maiden in the corner give you the impression that this was the dungeon. There are cells to the west, north, and east but the cell doors have long since rusted away. You can leave the dungeon to the south.
+
+> s
+[ Basement Hall                                         Score: 10  Moves: 83 ]
+You have entered a damp and musty hallway. Moss grows in small sickly patches on the wet, rough-hewn walls. A spiral staircase leads up, and rooms lie to both the north and south.
+
+> u
+[ Secret Staircase                                      Score: 10  Moves: 84 ]
+You seem to have discovered a secret staircase behind the tapestry. A long spiral staircase winds down into the darkness. You can also leave to the south.
+
+> s
+[ Throne Room                                           Score: 10  Moves: 85 ]
+When you enter this room you are overwhelmed by its size and granduer. Here is where the Lord and Lady of the castle held audience. Its a very large open room with a 25 to 30 foot ceiling. At the north end of the room is a large golden throne and next to it on the right is a smaller throne. You can still make out the remains of a red carpet running from the south of the room to the throne pedestal. The most impressive thing about this room, however, is the huge tapestry that covers the entire north wall. You find it amazing that the massive thing is still in one piece. It seems to depict the life of one knight, who you would guess was the Lord of the castle. You can leave the throne room to the west or the the east, and you can enter the courtyard to the south.
+
+> s
+[ Courtyard                                             Score: 10  Moves: 86 ]
+This is the large and once grand courtyard of the castle that now lays in ruins. The whole area is covered with weeds and the walls have ivy and moss all over them. Apparently the gardener hasn't been doing his job. To the south is the castle gate. In all other directions you can enter the castle.
+
+> s
+[ Inside Castle Gate                                    Score: 10  Moves: 87 ]
+You are standing just inside the gate of an abandoned castle. A small footpath leads east and west into the castle. To the north is a large courtyard. You can exit the castle grounds to the south.
+
+> s
+[ Outside Castle Gate                                   Score: 10  Moves: 88 ]
+This is the outside of what must have once been an impressive castle, and in front of you is what must have been an impressive castle gate. The gate is closed, but so badly rusted that many of the bars have fallen off making passage easy. The walls of the castle are crumbling and covered with ivy and moss. You can enter the castle proper to the north. To the south is the rest of the top of a high mountain.
+
+> s
+[ Mountain Top                                          Score: 10  Moves: 89 ]
+You have reached the top of a high mountain. The top of this mountain, however, is large and flat. Directly to the north is the entrance to what looks to be a very old and deserted castle. South of you is a mountain path that leads down and around the mountain.
+
+> d
+[ Mountain Path                                         Score: 10  Moves: 90 ]
+You are on a path that leads up and around a large mountain. The path goes up to the north and down to the southeast.
+
+> d
+[ Mountain Path                                         Score: 10  Moves: 91 ]
+You are on a path that leads up and around a large mountain. The path goes up to the northwest and down to the northeast.
+
+> d
+[ Mountain Path                                         Score: 10  Moves: 92 ]
+You are on a path that leads up and around a large mountain. The path goes up to the southwest and down to the northwest.
+
+> d
+[ Mountain Path                                         Score: 10  Moves: 93 ]
+You are on a path that leads up and around a large mountain. The path goes up to the southeast and down to the southwest.
+
+> d
+[ Mountain Path                                         Score: 10  Moves: 94 ]
+You are on a path that leads up and around a large mountain. The path goes up to the northeast and down to the southeast.
+
+> d
+[ Base of Mountain                                      Score: 10  Moves: 95 ]
+You are at the base of a high mountain. From where you are standing you can't
+see the top because of the steep incline. A path heads off the the northwest
+that looks as if it winds up and around the mountain. To the east is a dark
+cave.
+   There is an oak tree here.
+      There is a bird's nest here.
+         There is a vicious looking bird here.
+
+> s
+[ Village Square                                        Score: 10  Moves: 96 ]
+You are standing in the center of a small medieval looking village. A road leads through the village going north and south. In all other directions are entrances to various buildings. To the north, on top of a high mountain you see what appears to be a castle.
+
+> sw
+[ Tavern                                                Score: 10  Moves: 97 ]
+What can you say about a medieval tavern? This is no different from any others
+you may have imagined. The place is filled, but not crowded. Most of the
+occupants seem to be your typical adventurer type. The bartender is standing
+behind the bar cleaning out mugs with a dirty rag, and there is a small sign
+on the wall above him. The exit is to the east.
+   There is a gristly fighter here.
+   There is a pious cleric here.
+   There is a bizzare wizard here.
+
+> buy chalice
+[ Tavern                                                Score: 10  Moves: 98 ]
+The bartender takes your money and hands you a chalice of wine.
+
+> give chalice to fighter
+[ Tavern                                                Score: 11  Moves: 99 ]
+You offer the chalice to the fighter. "Thanks", you hear echoing though the armour as he takes the chalice from you. He stares at it for a moment and then comes to a decision: he removes his helmet. The man behind the iron mask looks to be in his mid twenties, yet his face shows that he has been through many lifetimes of experiences. He downs the drink in one gulp and puts the chalice back on the bar. "Say," he begins, "since you were nice enough to buy me a drink, I figure I'll hang around with you and help you out until we get some treasure. Fair enough?". Since you need all the help you can get you decide it wise to accept his offer. You notice that before he puts his helmet back on he checks under his breast plate for something, but you're not sure why. "By the way," he says, "name's Chrome."
+
+> give water to cleric
+[ Tavern                                               Score: 12  Moves: 100 ]
+You hold the vial of holy water out for the cleric. "Thank you, kind sir." he says graciously. "This is most generous of you. I feel that the least I can do is travel with you for a time and offer my services until the debt is paid." He seems like a nice enough fellow, so you accept the offer. "Excellent." he says, "Allow me to introduce myself. Tyree Radielle, at your service."
+
+> give scroll to wizard
+[ Tavern                                               Score: 13  Moves: 101 ]
+You give the scroll to the wizard, who greedily accepts it. "Wow! A Gondar spell! I don't have that one yet!" he exclaims. "Hey, I'm gonna follow you. If you found this, maybe you'll find more. Besides, I won't get a chance to use this spell here." he says to you. It looks as if you have a new travelling companion whether you want it or not. "Oh, I'm Issak" he adds.
+
+> look
+[ Tavern                                               Score: 13  Moves: 102 ]
+What can you say about a medieval tavern? This is no different from any others
+you may have imagined. The place is filled, but not crowded. Most of the
+occupants seem to be your typical adventurer type. The bartender is standing
+behind the bar cleaning out mugs with a dirty rag, and there is a small sign
+on the wall above him. The exit is to the east.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> e
+[ Village Square                                       Score: 13  Moves: 103 ]
+You are standing in the center of a small medieval looking village. A road
+leads through the village going north and south. In all other directions are
+entrances to various buildings. To the north, on top of a high mountain you see
+what appears to be a castle.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> s
+[ Crossroads                                           Score: 13  Moves: 104 ]
+You travel along a road for a while, and eventually come to...
+
+You are standing at the intersection of a north-south road and an east-west
+road in a peaceful wooded area. The roads stretch out and wind out of sight.
+Far to the north, however, you can just about make out some sort of building
+on top of a high mountain.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> e
+[ Dense Forest                                         Score: 13  Moves: 105 ]
+You travel along a road for a while, and eventually come to...
+
+You are in a very dark and sinister section of forest. You find that you are
+very disoriented.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> ne
+[ Dense Forest                                         Score: 13  Moves: 106 ]
+You are in a very dark and sinister section of forest. You find that you are
+very disoriented.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> n
+[ Dense Forest                                         Score: 13  Moves: 107 ]
+You are in a very dark and sinister section of forest. You find that you are
+very disoriented.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> s
+[ Clearing                                             Score: 13  Moves: 108 ]
+This is a clearing in the middle of a very dense forest. Only to the north does
+the forest become clear enough to reenter. South of you is an old, decrepid
+shack.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> s
+[ Abandoned Shack                                      Score: 13  Moves: 109 ]
+You are in the interior of an old and dusty one room shack. The place looks
+like it hasn't seen any inhabitants (other then various insects and small
+forest creatures) in a very long time. All of the furniture in the room has
+broken into splinters. All, that is, except for a small table that only broke
+into a few pieces. Two of its legs have broken off leaving it on its side.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> examine table
+[ Abandoned Shack                                      Score: 15  Moves: 110 ]
+You start to search around the table, and in the debris under it you find a small case.
+
+> open case
+[ Abandoned Shack                                      Score: 15  Moves: 111 ]
+You have opened the case.
+Inside, you see the following:
+   There is a pair of strange glasses here.
+
+> get glasses
+[ Abandoned Shack                                      Score: 15  Moves: 112 ]
+You pick up the strange glasses.
+
+> wear glasses
+[ Abandoned Shack                                      Score: 15  Moves: 113 ]
+You put on the glasses.
+
+> read wand
+[ Abandoned Shack                                      Score: 15  Moves: 114 ]
+"b SORGUMb "
+
+> read green vial
+[ Abandoned Shack                                      Score: 15  Moves: 115 ]
+"Strength"
+
+> read red vial
+[ Abandoned Shack                                      Score: 15  Moves: 116 ]
+
+"XXX POISON XXX"
+
+> read blue vial
+[ Abandoned Shack                                      Score: 15  Moves: 117 ]
+"Flying"
+
+> n
+[ Clearing                                             Score: 15  Moves: 118 ]
+This is a clearing in the middle of a very dense forest. Only to the north does
+the forest become clear enough to reenter. South of you is an old, decrepid
+shack.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> n
+[ Dense Forest                                         Score: 15  Moves: 119 ]
+You are in a very dark and sinister section of forest. You find that you are
+very disoriented.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> w
+[ Dense Forest                                         Score: 15  Moves: 120 ]
+You are in a very dark and sinister section of forest. You find that you are
+very disoriented.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> se
+[ Dense Forest                                         Score: 15  Moves: 121 ]
+You are in a very dark and sinister section of forest. You find that you are
+very disoriented.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> se
+[ Crossroads                                           Score: 15  Moves: 122 ]
+You travel along a road for a while, and eventually come to...
+
+You are standing at the intersection of a north-south road and an east-west
+road in a peaceful wooded area. The roads stretch out and wind out of sight.
+Far to the north, however, you can just about make out some sort of building
+on top of a high mountain.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> w
+[ Forest                                               Score: 15  Moves: 123 ]
+You travel along a road for a while, and eventually come to...
+
+You are in a very pleasant forest. The best paths through this area would seem
+to be north, south, east, or west.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> w
+[ Forest                                               Score: 15  Moves: 124 ]
+As you enter this section of the forest, you hear a woman's scream comming from the south.
+
+The area that your in is part of a nice forest. The only ways through are east
+and south.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> s
+[ Forest                                               Score: 15  Moves: 125 ]
+You are in part of a very large forest. The forest appears to become more dense
+everywhere but to the north.
+   There are five skeevy bandits here.
+   There is a beautiful damsel here.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> attack bandits with dagger
+[ Forest                                               Score: 17  Moves: 126 ]
+You attack! Your companions follow suit and join in. You rush at the bandit in front of you, weapon ready. He also charges at you and you are soon engaged in melee. You exchange blows, and to your surprise you are holding your own. Then, as it seems that you're about to lose, you thrust your weapon forward and score the fatal blow. At this time you notice your friends have also made quick work of thier opponents. The other bandit, seeing what the four of you did to his friends, decides it's best to let go of the woman and leave quickly.
+
+The damsel picks up a small purse that was lying on the ground and walks towards you. "Thank you so much. I hate to think what those ruffians would have done to me if you hadn't come along. Normally, I would have been able to get away but they caught me by surprise and I dropped my purse.". At this point she opens her purse and takes out a small red gem. "You see," she continues "my father, the king, had these special gems made for me. All you do is go to a safe place, like home or something and say the magic word 'ZARDOZ'. Then, when you find yourself in trouble, say the word again and you'll be instantly transported back there. Here, why don't you take this one, I haven't set it yet.". She hands you the gem, which you accept. "Only use it when you really need it since the gem disappears after one use. Well, bye. Thanks again!". She then takes another gem from here purse, say the magic word, and disappears.
+
+> look
+[ Forest                                               Score: 17  Moves: 127 ]
+You are in part of a very large forest. The forest appears to become more dense
+everywhere but to the north.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> n
+[ Forest                                               Score: 17  Moves: 128 ]
+The area that your in is part of a nice forest. The only ways through are east
+and south.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> e
+[ Forest                                               Score: 17  Moves: 129 ]
+You are in a very pleasant forest. The best paths through this area would seem
+to be north, south, east, or west.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> s
+[ Forest                                               Score: 17  Moves: 130 ]
+You are in part of a large forest. The only ways you can go are north or south.
+   There are four angry wolves here.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> attack wolves with dagger
+[ Forest                                               Score: 17  Moves: 131 ]
+You attack the wolf in front of you with your dagger, and you companions engage theirs. Your wolf quickly reacts and leaps forward for your jugular. Fortunately, you are able to dodge out of the way and score a hit on the wolf. The wolf, however, didn't completely miss. Although it did miss your throat, it scored a nasty bite to your midsection. You howl in pain, as does the wolf, and fall to the ground clutching your wound. The wolf, contemplating its own wound, decides it's best to go elsewhere. It seems that you've driven off the wolf, and you notice your companions have done the same. However, you are bleeding very badly and if you don't do something you will bleed to death in a very short amount of time.
+
+> look
+[ Forest                                               Score: 18  Moves: 132 ]
+You are bleeding very badly. If you don't do something soon you'll bleed to death.
+
+Tyree, noticing your wound, walks over to you. "You are badly wounded, my friend. Here, let me help you.". He puts his hands over your wound and mumbles some sort of chant. Suddenly, his hands begin to glow, as does your wound! The pain is gone, replaced by a strange, tingling sensation. The next thing you know, the wound is completely gone, as if it were never there! You thank him, and he simply nods an acknowledgement. Good thing you brought him along.
+
+You are in part of a large forest. The only ways you can go are north or south.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> s
+[ Forest Path                                          Score: 18  Moves: 133 ]
+You seem to have found your way to a dirt path through the forest. The path
+originates here and continues south. To the north is a less dense section of
+forest. Everywhere else is impassable.
+   There is a wall of fire here.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> look
+[ Forest Path                                          Score: 19  Moves: 134 ]
+Suddenly, Issak notices the wall of fire blocking the road. "Hey," Issak says, "I just thought of something. I can use that Gondar spell you gave me on this wall. Just what I've been waiting for!". At this point he begins gesturing wildly and saying strange incantations. Suddenly, a torrent of water gushes forth from Issak's hands toward the wall of fire. As they collide, you are washed in hot steam and you can't see anything. When the steam dissapates, there is no sign of either wall or water. "Wow!" Issak adds.
+
+You seem to have found your way to a dirt path through the forest. The path
+originates here and continues south. To the north is a less dense section of
+forest. Everywhere else is impassable.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> s
+[ Outside Stronghold                                   Score: 19  Moves: 135 ]
+You are standing outside of a small circular stronghold of some sort, probably
+intended to hold something for someone. A small dirt path leads north into the
+forest while the entrance to the stronghold lies to the south. A high stone
+wall circles the building everywhere else making it impossible to go any other
+direction.
+   There is a dragonne here.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> look
+[ Outside Stronghold                                   Score: 19  Moves: 136 ]
+You are standing outside of a small circular stronghold of some sort, probably
+intended to hold something for someone. A small dirt path leads north into the
+forest while the entrance to the stronghold lies to the south. A high stone
+wall circles the building everywhere else making it impossible to go any other
+direction.
+   There is a dragonne here.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> look
+[ Outside Stronghold                                   Score: 20  Moves: 137 ]
+The dragonne roars a literally deafening roar. You, Tyree, and Issak fall to the ground covering your ears, but Chrome seems unaffected. You, however, are too stunned to do anything.
+
+Well, that's it. Chrome has just about had enough! He marches up to the monster and engages it in melee. Even as a crumpled heap on the ground you can see the battle. It looks like the dragonne is pretty tough, but so is Chrome! Seeing Chrome in action shows that he is a man to be reckoned with and is a truly extraordinary fighter. In the end, the dragonne didn't really stand a chance. By the time Chrome finished cleaning off his sword, you've recovered from your stun.
+
+You are standing outside of a small circular stronghold of some sort, probably
+intended to hold something for someone. A small dirt path leads north into the
+forest while the entrance to the stronghold lies to the south. A high stone
+wall circles the building everywhere else making it impossible to go any other
+direction.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> look
+[ Outside Stronghold                                   Score: 20  Moves: 138 ]
+You are standing outside of a small circular stronghold of some sort, probably
+intended to hold something for someone. A small dirt path leads north into the
+forest while the entrance to the stronghold lies to the south. A high stone
+wall circles the building everywhere else making it impossible to go any other
+direction.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> look
+[ Outside Stronghold                                   Score: 20  Moves: 139 ]
+You are standing outside of a small circular stronghold of some sort, probably
+intended to hold something for someone. A small dirt path leads north into the
+forest while the entrance to the stronghold lies to the south. A high stone
+wall circles the building everywhere else making it impossible to go any other
+direction.
+   Chrome is here, ready to kill something.
+   Tyree is here, looking alert.
+   Issak is here, looking bored.
+
+> s
+[ Inside Stronghold                                    Score: 21  Moves: 140 ]
+As soon as you enter the stronghold, you see a horrible wraith guarding the interior.  Tyree immediately steps forward and pulls out his holy symbol. "Away, begone, foul creature of evil! Obey in the name of Lorin!" Tyree says in a commanding voice. The wraith screams in agony as it is forced to obey the command of the cleric. The wraith vanishes, probably back to wherever it came from.
+
+Your companions begin searching the room looking for treasure. After a while, they take their treasure and start to leave. Issak turns to you and says "We left your share of the treasure in there. We decided it's time we were on our way. Hey, its been real.". You suddenly find yourself alone again. You sure will miss them.
+
+This is the inside of a small circular stone building. The only exit is to the
+north.
+   There is a platinum coin here.
+   There is a huge diamond here.
+   There is a gold statuette here.
+
+> look
+[ Inside Stronghold                                    Score: 21  Moves: 141 ]
+This is the inside of a small circular stone building. The only exit is to the
+north.
+   There is a platinum coin here.
+   There is a huge diamond here.
+   There is a gold statuette here.
+
+> get all
+[ Inside Stronghold                                    Score: 21  Moves: 142 ]
+You pick up the platinum coin.
+You pick up the huge diamond.
+You pick up the gold statuette.
+
+> drop box
+[ Inside Stronghold                                    Score: 21  Moves: 143 ]
+You don't see any box here.
+
+> n
+[ Outside Stronghold                                   Score: 21  Moves: 144 ]
+You are standing outside of a small circular stronghold of some sort, probably intended to hold something for someone. A small dirt path leads north into the forest while the entrance to the stronghold lies to the south. A high stone wall circles the building everywhere else making it impossible to go any other direction.
+
+> n
+[ Forest Path                                          Score: 21  Moves: 145 ]
+You seem to have found your way to a dirt path through the forest. The path originates here and continues south. To the north is a less dense section of forest. Everywhere else is impassable.
+
+> n
+[ Forest                                               Score: 21  Moves: 146 ]
+You are in part of a large forest. The only ways you can go are north or south.
+
+> n
+[ Forest                                               Score: 21  Moves: 147 ]
+You are in a very pleasant forest. The best paths through this area would seem to be north, south, east, or west.
+
+> e
+[ Crossroads                                           Score: 21  Moves: 148 ]
+You travel along a road for a while, and eventually come to...
+
+You are standing at the intersection of a north-south road and an east-west road in a peaceful wooded area. The roads stretch out and wind out of sight. Far to the north, however, you can just about make out some sort of building on top of a high mountain.
+
+> n
+[ Village Square                                       Score: 21  Moves: 149 ]
+You travel along a road for a while, and eventually come to...
+
+You are standing in the center of a small medieval looking village. A road leads through the village going north and south. In all other directions are entrances to various buildings. To the north, on top of a high mountain you see what appears to be a castle.
+
+> e
+[ Magick Shoppe                                        Score: 21  Moves: 150 ]
+You seem to have entered a magic shop. Not the kind that sells novelty items, cheap gags, and simple tricks like you're used to, but a store that sells REAL MAGIC. The place abounds with potions, rings, wands, scrolls, and a host of other magic items. On the wall behind the counter is a large sign painted in colorful letters. A merchant stands behind the counter eager to sell his wares. The exit is to the west.
+
+> buy holding bag
+[ Magick Shoppe                                        Score: 21  Moves: 151 ]
+The merchant takes your money and hands you a holding bag.
+
+> w
+[ Village Square                                       Score: 21  Moves: 152 ]
+You are standing in the center of a small medieval looking village. A road leads through the village going north and south. In all other directions are entrances to various buildings. To the north, on top of a high mountain you see what appears to be a castle.
+
+> n
+[ Base of Mountain                                     Score: 21  Moves: 153 ]
+You are at the base of a high mountain. From where you are standing you can't
+see the top because of the steep incline. A path heads off the the northwest
+that looks as if it winds up and around the mountain. To the east is a dark
+cave.
+   There is an oak tree here.
+      There is a bird's nest here.
+         There is a vicious looking bird here.
+
+> e
+[ Warlock's Cave                                       Score: 21  Moves: 154 ]
+As you enter the cave, an old warlock sitting at a table greets you. "Come in, come in. What can I do for you? Perhaps you wish to go on a quest for one of my Talismans?" he says, gesturing to the corner of the room. He looks you over, then continues "No, I don't suppose so. I know, you're from a far off land and want me to open a warp gate!". He looks at you again. "No, not that either. I have it. A spell! What you need is a spell. And I'd be happy to give you one, for a price...."
+
+You are in the interior of a dimly lit cave filled with all sorts of bizzare looking devices. The many tables and shelves are cluttered with potions, scrolls, and other types of magical objects. Over in the furthest corner of the cave is a very large pile of identical charms or talismans or something. The owner of the cave, the warlock, is sitting at one of the tables.
+
+> look
+[ Warlock's Cave                                       Score: 21  Moves: 155 ]
+You are in the interior of a dimly lit cave filled with all sorts of bizzare looking devices. The many tables and shelves are cluttered with potions, scrolls, and other types of magical objects. Over in the furthest corner of the cave is a very large pile of identical charms or talismans or something. The owner of the cave, the warlock, is sitting at one of the tables.
+
+> give statuette to warlock
+[ Base of Mountain                                     Score: 21  Moves: 156 ]
+"Ah, excellent!". He takes the gold statuette and puts it away. "Now, let's see. What spell can I give you? Do you have any magical training? No, I didn't think so. Well, there really isn't much -- I have it! A 'b MALLICb ' spell. I isn't very powerful, but you should be able to handle it. Generally, its only good as a party gag, but in certain situations it can be useful. What the spell does is this: any object in your line of sight will instantly be brought to you. To use it simply MALLIC the object in question. But be careful, because you will only have one use.". He begins to gesture and suddenly you mind is filled with the magical words and gestures of the MALLIC spell. "Of course, of course!" you think, "A child could do it!". "Its been a pleasure doing business with you." the warlock says as he escorts you out of the cave.
+
+You are at the base of a high mountain. From where you are standing you can't
+see the top because of the steep incline. A path heads off the the northwest
+that looks as if it winds up and around the mountain. To the east is a dark
+cave.
+   There is an oak tree here.
+      There is a bird's nest here.
+         There is a vicious looking bird here.
+
+> look
+[ Base of Mountain                                     Score: 21  Moves: 157 ]
+You are at the base of a high mountain. From where you are standing you can't
+see the top because of the steep incline. A path heads off the the northwest
+that looks as if it winds up and around the mountain. To the east is a dark
+cave.
+   There is an oak tree here.
+      There is a bird's nest here.
+         There is a vicious looking bird here.
+
+> nw
+[ Mountain Path                                        Score: 21  Moves: 158 ]
+You are on a path that leads up and around a large mountain. The path goes up to the northeast and down to the southeast.
+
+> u
+[ Mountain Path                                        Score: 21  Moves: 159 ]
+You are on a path that leads up and around a large mountain. The path goes up to the southeast and down to the southwest.
+
+> u
+[ Mountain Path                                        Score: 21  Moves: 160 ]
+You are on a path that leads up and around a large mountain. The path goes up to the southwest and down to the northwest.
+
+> u
+[ Mountain Path                                        Score: 21  Moves: 161 ]
+You are on a path that leads up and around a large mountain. The path goes up to the northwest and down to the northeast.
+
+> u
+[ Mountain Path                                        Score: 21  Moves: 162 ]
+You are on a path that leads up and around a large mountain. The path goes up to the north and down to the southeast.
+
+> n
+[ Mountain Top                                         Score: 21  Moves: 163 ]
+You have reached the top of a high mountain. The top of this mountain, however, is large and flat. Directly to the north is the entrance to what looks to be a very old and deserted castle. South of you is a mountain path that leads down and around the mountain.
+
+> n
+[ Outside Castle Gate                                  Score: 21  Moves: 164 ]
+This is the outside of what must have once been an impressive castle, and in front of you is what must have been an impressive castle gate. The gate is closed, but so badly rusted that many of the bars have fallen off making passage easy. The walls of the castle are crumbling and covered with ivy and moss. You can enter the castle proper to the north. To the south is the rest of the top of a high mountain.
+
+> n
+[ Inside Castle Gate                                   Score: 21  Moves: 165 ]
+You are standing just inside the gate of an abandoned castle. A small footpath leads east and west into the castle. To the north is a large courtyard. You can exit the castle grounds to the south.
+
+> n
+[ Courtyard                                            Score: 21  Moves: 166 ]
+This is the large and once grand courtyard of the castle that now lays in ruins. The whole area is covered with weeds and the walls have ivy and moss all over them. Apparently the gardener hasn't been doing his job. To the south is the castle gate. In all other directions you can enter the castle.
+
+> n
+[ Throne Room                                          Score: 21  Moves: 167 ]
+When you enter this room you are overwhelmed by its size and granduer. Here is where the Lord and Lady of the castle held audience. Its a very large open room with a 25 to 30 foot ceiling. At the north end of the room is a large golden throne and next to it on the right is a smaller throne. You can still make out the remains of a red carpet running from the south of the room to the throne pedestal. The most impressive thing about this room, however, is the huge tapestry that covers the entire north wall. You find it amazing that the massive thing is still in one piece. It seems to depict the life of one knight, who you would guess was the Lord of the castle. You can leave the throne room to the west or the the east, and you can enter the courtyard to the south.
+
+> n
+[ Secret Staircase                                     Score: 21  Moves: 168 ]
+You seem to have discovered a secret staircase behind the tapestry. A long spiral staircase winds down into the darkness. You can also leave to the south.
+
+> d
+[ Basement Hall                                        Score: 21  Moves: 169 ]
+You have entered a damp and musty hallway. Moss grows in small sickly patches on the wet, rough-hewn walls. A spiral staircase leads up, and rooms lie to both the north and south.
+
+> n
+[ Dungeon                                              Score: 21  Moves: 170 ]
+The manacles on the wall and the iron maiden in the corner give you the impression that this was the dungeon. There are cells to the west, north, and east but the cell doors have long since rusted away. You can leave the dungeon to the south.
+
+> w
+[ Cell                                                 Score: 21  Moves: 171 ]
+You are in the west cell of the dungeon. It is completely empty except for a
+stone bench along the west wall. You can enter the dungeon to the east.
+   There is a stone bench here, built into the wall.
+
+> s
+[ Secret Workshop                                      Score: 21  Moves: 172 ]
+You have entered a workshop of some sort. A large worktable sits in the center
+of the room and on it lies all sorts of strange devices including glass vials,
+tubes, and a small cauldron, all of which are broken. The only exit is to the
+north.
+   There is a rectangular box here. (  on the worktable )
+   There is a lead brick here. (  on the worktable )
+   There is a large worktable here.
+
+> drop all
+[ Secret Workshop                                      Score: 21  Moves: 173 ]
+You drop the dagger.
+You drop the rock.
+You drop the bag.
+You drop the diamond.
+You drop the vial.
+You drop the gem.
+You drop the vial.
+You drop the vial.
+You drop the wand.
+
+> open bag
+[ Secret Workshop                                      Score: 21  Moves: 174 ]
+You have opened the bag.
+
+> get lead brick
+[ Secret Workshop                                      Score: 21  Moves: 175 ]
+You pick up the lead brick.
+
+> put lead brick in bag
+[ Secret Workshop                                      Score: 21  Moves: 176 ]
+You put the lead brick in the bag, where it is lost to your sight.
+
+> get all
+[ Secret Workshop                                      Score: 21  Moves: 177 ]
+You pick up the small dagger.
+You pick up the light rock.
+You pick up the holding bag.
+You pick up the huge diamond.
+You pick up the green vial.
+You pick up the magic gem.
+You pick up the red vial.
+You pick up the blue vial.
+You pick up the rectangular box.
+You pick up the magic wand.
+
+> drop box
+[ Secret Workshop                                      Score: 21  Moves: 178 ]
+You drop the box.
+
+> n
+[ Cell                                                 Score: 21  Moves: 179 ]
+You are in the west cell of the dungeon. It is completely empty except for a
+stone bench along the west wall. You can enter the dungeon to the east.
+   There is a stone bench here, built into the wall.
+
+> e
+[ Dungeon                                              Score: 21  Moves: 180 ]
+The manacles on the wall and the iron maiden in the corner give you the impression that this was the dungeon. There are cells to the west, north, and east but the cell doors have long since rusted away. You can leave the dungeon to the south.
+
+> s
+[ Basement Hall                                        Score: 21  Moves: 181 ]
+You have entered a damp and musty hallway. Moss grows in small sickly patches on the wet, rough-hewn walls. A spiral staircase leads up, and rooms lie to both the north and south.
+
+> u
+[ Secret Staircase                                     Score: 21  Moves: 182 ]
+You seem to have discovered a secret staircase behind the tapestry. A long spiral staircase winds down into the darkness. You can also leave to the south.
+
+> s
+[ Throne Room                                          Score: 21  Moves: 183 ]
+When you enter this room you are overwhelmed by its size and granduer. Here is where the Lord and Lady of the castle held audience. Its a very large open room with a 25 to 30 foot ceiling. At the north end of the room is a large golden throne and next to it on the right is a smaller throne. You can still make out the remains of a red carpet running from the south of the room to the throne pedestal. The most impressive thing about this room, however, is the huge tapestry that covers the entire north wall. You find it amazing that the massive thing is still in one piece. It seems to depict the life of one knight, who you would guess was the Lord of the castle. You can leave the throne room to the west or the the east, and you can enter the courtyard to the south.
+
+> s
+[ Courtyard                                            Score: 21  Moves: 184 ]
+This is the large and once grand courtyard of the castle that now lays in ruins. The whole area is covered with weeds and the walls have ivy and moss all over them. Apparently the gardener hasn't been doing his job. To the south is the castle gate. In all other directions you can enter the castle.
+
+> s
+[ Inside Castle Gate                                   Score: 21  Moves: 185 ]
+You are standing just inside the gate of an abandoned castle. A small footpath leads east and west into the castle. To the north is a large courtyard. You can exit the castle grounds to the south.
+
+> s
+[ Outside Castle Gate                                  Score: 21  Moves: 186 ]
+This is the outside of what must have once been an impressive castle, and in front of you is what must have been an impressive castle gate. The gate is closed, but so badly rusted that many of the bars have fallen off making passage easy. The walls of the castle are crumbling and covered with ivy and moss. You can enter the castle proper to the north. To the south is the rest of the top of a high mountain.
+
+> s
+[ Mountain Top                                         Score: 21  Moves: 187 ]
+You have reached the top of a high mountain. The top of this mountain, however, is large and flat. Directly to the north is the entrance to what looks to be a very old and deserted castle. South of you is a mountain path that leads down and around the mountain.
+
+> d
+[ Mountain Path                                        Score: 21  Moves: 188 ]
+You are on a path that leads up and around a large mountain. The path goes up to the north and down to the southeast.
+
+> d
+[ Mountain Path                                        Score: 21  Moves: 189 ]
+You are on a path that leads up and around a large mountain. The path goes up to the northwest and down to the northeast.
+
+> d
+[ Mountain Path                                        Score: 21  Moves: 190 ]
+You are on a path that leads up and around a large mountain. The path goes up to the southwest and down to the northwest.
+
+> d
+[ Mountain Path                                        Score: 21  Moves: 191 ]
+You are on a path that leads up and around a large mountain. The path goes up to the southeast and down to the southwest.
+
+> d
+[ Mountain Path                                        Score: 21  Moves: 192 ]
+You are on a path that leads up and around a large mountain. The path goes up to the northeast and down to the southeast.
+
+> d
+[ Base of Mountain                                     Score: 21  Moves: 193 ]
+You are at the base of a high mountain. From where you are standing you can't
+see the top because of the steep incline. A path heads off the the northwest
+that looks as if it winds up and around the mountain. To the east is a dark
+cave.
+   There is an oak tree here.
+      There is a bird's nest here.
+         There is a vicious looking bird here.
+
+> s
+[ Village Square                                       Score: 21  Moves: 194 ]
+You are standing in the center of a small medieval looking village. A road leads through the village going north and south. In all other directions are entrances to various buildings. To the north, on top of a high mountain you see what appears to be a castle.
+
+> s
+[ Crossroads                                           Score: 21  Moves: 195 ]
+You travel along a road for a while, and eventually come to...
+
+You are standing at the intersection of a north-south road and an east-west road in a peaceful wooded area. The roads stretch out and wind out of sight. Far to the north, however, you can just about make out some sort of building on top of a high mountain.
+
+> s
+[ Cave Entrance                                        Score: 21  Moves: 196 ]
+You travel along a road for a while, and eventually come to...
+
+You are standing at the entrace of a very large cave which lies to the south. The opening is perhaps 40 feet high and 30 feet wide and streaches far back into the darkness. You can also go north from here.
+
+> drop wand
+[ Cave Entrance                                        Score: 21  Moves: 197 ]
+You drop the wand.
+
+> s
+[ Dragon's Lair                                        Score: 21  Moves: 198 ]
+You have entered a grand cavern, the ceiling of which is beyond sight. One of the first things that catch your eye is the huge mound of gold and gems and other priceless treasures that lie in the center of the cavern. The other thing to catch your eye is the huge, very old, very mean looking red dragon that is on top of the mound. As you stand there gaping, the dragon glances in your direction and then goes back to what he was doing. Apparently you're not worth the effort. There are exits to the north and east.
+
+> give diamond to dragon
+[ Dragon's Lair                                        Score: 21  Moves: 199 ]
+You notice that the dragon is eyeing the huge diamond.
+
+The dragon accepts the huge diamond and tosses it in his pile of treasure where it instantly becomes lost. Then he gestures in the direction of the tunnel. I guess that means he'll let you go that way now.
+
+> n
+[ Cave Entrance                                        Score: 21  Moves: 200 ]
+You are standing at the entrace of a very large cave which lies to the south.
+The opening is perhaps 40 feet high and 30 feet wide and streaches far back
+into the darkness. You can also go north from here.
+   There is a magic wand here.
+
+> get wand
+[ Cave Entrance                                        Score: 21  Moves: 201 ]
+You pick up the magic wand.
+
+> s
+[ Dragon's Lair                                        Score: 21  Moves: 202 ]
+You have entered a grand cavern, the ceiling of which is beyond sight. One of the first things that catch your eye is the huge mound of gold and gems and other priceless treasures that lie in the center of the cavern. The other thing to catch your eye is the huge, very old, very mean looking red dragon that is on top of the mound. As you stand there gaping, the dragon glances in your direction and then goes back to what he was doing. Apparently you're not worth the effort. There are exits to the north and east.
+
+> e
+[ Tunnel                                               Score: 23  Moves: 203 ]
+You are in small, dark, muddy, east-west tunnel.
+
+> e
+[ Tunnel                                               Score: 23  Moves: 204 ]
+You are in small, dark, muddy, east-west tunnel.
+
+> e
+[ Ruins                                                Score: 23  Moves: 205 ]
+You are in the ruins (draw 2 adventure cards) of a small city. Most of the buildings have completely crumbled and rubble lies everywhere. The only building that seems to have withstood the test of time lies to the south. A small path leads southeast out of the dead town, and you can enter a small tunnel to the west.
+
+> zardoz
+[ Ruins                                                Score: 23  Moves: 206 ]
+The gem begins to glow very brightly, so bright that you can't look at it. Then The glow fades and the gem returns to normal.
+
+> s
+[ Bank                                                 Score: 23  Moves: 207 ]
+You are in a small room that, from what's left of the decor, you would guess was once a bank. To the south is a huge iron door, which is closed. You guess that the bank vault is behind it. You can leave the bank to the north.
+
+> fire wand at door
+You extend your arm, carefully aim the wand at the door, and you say...
+   ==>
+
+sorgum
+[ Bank                                                 Score: 23  Moves: 208 ]
+Suddenly, a huge red flame comes shooting forth from the tip of the wand right towards the iron door! The flames engulf it and do serious damage to it, but it's still standing.
+
+> fire wand at door
+You extend your arm, carefully aim the wand at the door, and you say...
+   ==>
+
+sorgum
+[ Bank                                                 Score: 23  Moves: 209 ]
+Suddenly, a huge red flame comes shooting forth from the tip of the wand right towards the iron door! The door couldn't take another blast like that and gave in, collapsing into ruins.
+
+You are in a small room that, from what's left of the decor, you would guess was once a bank. To the south are the blasted remains of the iron door, which now grant easy access into the vault. You can leave the bank to the north.
+
+> s
+[ Vault                                                Score: 25  Moves: 210 ]
+As you cross the threshold into the vault, you hear the ceiling begin to creak. Then, just as you enter the vault, the doorway comes crashing down, bringing along with it rubble from the floors above. When the smoke clears you realize that you are trapped in here tighter than a drum. If you don't get out soon, you'll surely run out of air...
+
+Steel walls and safety deposit boxes tell you that this was once a bank vault.
+A quick glance tells you that everything of value was taken out of here long
+ago. Unfortunately, the vault door has collapsed leaving you trapped in here.
+   There is a magic amulet here.
+
+> get amulet
+[ Vault                                                Score: 25  Moves: 211 ]
+Its becoming increasingly difficult to breath. You'd better find a way out of here very soon...
+
+You pick up the magic amulet.
+
+> wear amulet
+[ Vault                                                Score: 25  Moves: 212 ]
+Its becoming increasingly difficult to breath. You'd better find a way out of here very soon...
+
+You put on the amulet.
+
+> zardoz
+[ Ruins                                                Score: 25  Moves: 213 ]
+Its becoming increasingly difficult to breath. You'd better find a way out of here very soon...
+
+You say the magic word and quickly feel very disoriented and nauseous. You are blinded by a bright light that comes from the gem and in an instant you are no longer where you were, but you are now at the place where you first said the magic word! You also notice that the gem has disappeared.
+
+You are in the ruins (draw 2 adventure cards) of a small city. Most of the buildings have completely crumbled and rubble lies everywhere. The only building that seems to have withstood the test of time lies to the south. A small path leads southeast out of the dead town, and you can enter a small tunnel to the west.
+
+> se
+[ Chasm's Brink                                        Score: 25  Moves: 214 ]
+You are standing at the edge of a wide chasm. The rift runs east-west as far as you can see and is perhaps 300 feet wide and 500 feet deep. Directly across from you on the other side of the chasm you can make out a ledge. Further to the west on the other side you can see a waterfall cascading down the cliff. A small path leads northwest from here into the ruins of a city.
+
+> open blue vial
+[ Chasm's Brink                                        Score: 25  Moves: 215 ]
+You have opened the vial.
+Inside, you see the following:
+   blue potion
+
+> drink blue potion
+[ Chasm's Brink                                        Score: 25  Moves: 216 ]
+You gulp down the potion. Actually, it doesn't taste too bad.
+
+All of a sudden you begin to feel very light headed, and light bodied for that matter! The next thing you know, you're floating above the ground!
+
+> s
+[ Midair                                               Score: 25  Moves: 217 ]
+You muster up as much courage as you can, throw caution to the wind (along with yourself) and dive into the chasm...
+
+You are floating in the middle of the air over a wide chasm. The ground is about 500 feet below you which, needless to say, gives you a rather uneasy feeling. To the north is the chasm's brink and to the south is a small ledge.
+
+> s
+[ Midair                                               Score: 25  Moves: 218 ]
+You are floating in the middle of the air over a wide chasm. The ground is about 500 feet below you which, needless to say, gives you a rather uneasy feeling. To the north is the chasm's brink and to the south is a small ledge.
+
+> s
+[ Midair                                               Score: 25  Moves: 219 ]
+You are floating in the middle of the air over a wide chasm. The ground is about 500 feet below you which, needless to say, gives you a rather uneasy feeling. To the north is the chasm's brink and to the south is a small ledge.
+
+> s
+[ Ledge                                                Score: 25  Moves: 220 ]
+You are on a small ledge that overlooks the chasm to the north. The only way to go from here is up the inclined cliff face to the south.
+
+> s
+[ Road                                                 Score: 25  Moves: 221 ]
+You feel yourself becoming heavier. Its seems that the potion has worn off and you begin to drift towards the ground...
+
+You are on a section of an east-west road that runs along the south side of a wide chasm. You can also go down a small incline to the north.
+
+> e
+[ Road                                                 Score: 25  Moves: 222 ]
+You are on the eastern most section of an east-west road. To the south is an old hut, which is open.
+
+> s
+[ Alchemist's Hut                                      Score: 25  Moves: 223 ]
+Every last space of this tiny hut is filled with all sorts of strange devices
+and objects. As you look around you see jars filled with birds' eyes,
+grasshopper legs, and other assorted strange animal parts. Tubes and vials
+filled with odd looking and smelling liquids can be found all over the place.
+The most noticeable thing in the room, however, is a large vat filled with a
+bubbling liquid. The only exit is to the north.
+   There is a large vat here.
+      There is a bubbling liquid here.
+
+> remove glasses
+[ Alchemist's Hut                                      Score: 25  Moves: 224 ]
+You take off the glasses.
+
+> remove amulet
+[ Alchemist's Hut                                      Score: 25  Moves: 225 ]
+You take off the amulet.
+
+> drop all
+[ Alchemist's Hut                                      Score: 25  Moves: 226 ]
+You drop the dagger.
+You drop the rock.
+You drop the bag.
+You drop the vial.
+You drop the vial.
+You drop the vial.
+You drop the wand.
+
+> get lead brick
+[ Alchemist's Hut                                      Score: 25  Moves: 227 ]
+You fish around in the bag for a while, but eventually you get the brick.
+
+> put lead brick in vat
+[ Alchemist's Hut                                      Score: 25  Moves: 228 ]
+You put the lead brick into the vat, where it is quickly lost into the bubbling liquid. Then, all of a sudden, the thick potion begins to boil rapidly and a choking black smoke pours out of the vat. After the smoke clears and you stop coughing your head off, you notice that the bubbling liquid is gone, and a solid gold brick is sitting in the vat!
+
+Every last space of this tiny hut is filled with all sorts of strange devices
+and objects. As you look around you see jars filled with birds' eyes,
+grasshopper legs, and other assorted strange animal parts. Tubes and vials
+filled with odd looking and smelling liquids can be found all over the place.
+The most noticeable thing in the room, however, is a large vat. The only exit
+is to the north.
+   There is a small dagger here.
+   There is a light rock here. (Providing light)
+   There is a bag of holding here.
+   There is a green vial here.
+   There is a red vial here.
+   There is a blue vial here.
+   There is a magic wand here.
+   There is a pair of strange glasses here.
+   There is a magic amulet here.
+   There is a large vat here.
+      There is a gold brick here.
+
+> get gold brick
+[ Alchemist's Hut                                      Score: 25  Moves: 229 ]
+You pick up the gold brick.
+
+> put gold brick in bag
+[ Alchemist's Hut                                      Score: 25  Moves: 230 ]
+You put the gold brick in the bag, where it is lost to your sight.
+
+> get all
+[ Alchemist's Hut                                      Score: 25  Moves: 231 ]
+You pick up the small dagger.
+You pick up the light rock.
+You pick up the holding bag.
+You pick up the green vial.
+You pick up the red vial.
+You pick up the blue vial.
+You pick up the magic wand.
+You pick up the strange glasses.
+You pick up the magic amulet.
+
+> wear amulet
+[ Alchemist's Hut                                      Score: 25  Moves: 232 ]
+You put on the amulet.
+
+> drop glasses
+[ Alchemist's Hut                                      Score: 25  Moves: 233 ]
+You drop the glasses.
+
+> drop blue vial
+[ Alchemist's Hut                                      Score: 25  Moves: 234 ]
+You drop the vial.
+
+> n
+[ Road                                                 Score: 25  Moves: 235 ]
+You are on the eastern most section of an east-west road. To the south is an old hut, which is open.
+
+> w
+[ Road                                                 Score: 25  Moves: 236 ]
+You are on a section of an east-west road that runs along the south side of a wide chasm. You can also go down a small incline to the north.
+
+> w
+[ Road                                                 Score: 25  Moves: 237 ]
+You are on a section of an east-west road that runs along the south side of a wide chasm.
+
+> w
+[ Road                                                 Score: 25  Moves: 238 ]
+You are on a section of an east-west road that runs along the south side of a wide chasm.
+
+> w
+[ Bridge                                               Score: 25  Moves: 239 ]
+As you come to the bridge, it's hard not to notice the giant cyclops standing across it. "You want go west, pay gold that's best!" the cyclops shouts. Looks like this is a toll bridge.
+
+You have come to a bridge that spans a wide river. The river is flowing from
+the south to the north, and just north of you it cascades over the cliff in a
+truely magnificent waterfall. A road goes east from here, and just past the
+bridge to the west, the road makes a sharp turn to the south. The only
+complication is the giant cyclops in front of you that looks as if he means
+buisness.
+   There is a giant cyclops here, guarding the bridge.
+
+> look
+[ Bridge                                               Score: 25  Moves: 240 ]
+You have come to a bridge that spans a wide river. The river is flowing from
+the south to the north, and just north of you it cascades over the cliff in a
+truely magnificent waterfall. A road goes east from here, and just past the
+bridge to the west, the road makes a sharp turn to the south. The only
+complication is the giant cyclops in front of you that looks as if he means
+buisness.
+   There is a giant cyclops here, guarding the bridge.
+
+> remove amulet
+[ Bridge                                               Score: 25  Moves: 241 ]
+You take off the amulet.
+
+> drop all
+[ Bridge                                               Score: 25  Moves: 242 ]
+You drop the dagger.
+You drop the rock.
+You drop the bag.
+You drop the vial.
+You drop the vial.
+You drop the wand.
+
+> get gold brick
+[ Bridge                                               Score: 25  Moves: 243 ]
+You fish around in the bag for a while, but eventually you get the brick.
+
+> give gold brick to cyclops
+[ Bridge                                               Score: 25  Moves: 244 ]
+"The bridge is sold, me got my gold!" the cyclops says as he greedily takes the gold brick. I guess you can pass as you please now.
+
+> get all
+[ Bridge                                               Score: 25  Moves: 245 ]
+You pick up the small dagger.
+You pick up the light rock.
+You pick up the holding bag.
+You pick up the green vial.
+You pick up the red vial.
+You pick up the magic wand.
+You pick up the magic amulet.
+
+> wear amulet
+[ Bridge                                               Score: 25  Moves: 246 ]
+You put on the amulet.
+
+> w
+[ Dam                                                  Score: 27  Moves: 247 ]
+You are at the dam that is holding back the river coming from the south. With the dam here the river flows at a good rate. Without it, I'd hate to think what would happen. The only way to go from here is north down the road, which turns sharply to the east into a bridge.
+
+> examine dam
+[ Dam                                                  Score: 27  Moves: 248 ]
+It's a large dam made out of bricks, and it's holding back a large river from flooding this entire area. Now that you're looking closely at it, you notice that the central brick in the dam looks kind of loose.
+
+> open green vial
+[ Dam                                                  Score: 27  Moves: 249 ]
+You have opened the vial.
+Inside, you see the following:
+   green potion
+
+> drink green potion
+[ Dam                                                  Score: 27  Moves: 250 ]
+You gulp down the potion. Actually, it doesn't taste too bad.
+
+You start to feel good, very good. You can feel power surging through your veins. You feel strong, VERY strong. Strong enough to move a mountain.
+
+> get central brick
+[ Dam                                                  Score: 27  Moves: 251 ]
+You grab the brick and pull with all your might. Even with your increased strength it's a little difficult. Finally, the brick comes out and you fall on you back, losing your grip on the brick. It sails through the air into the river where it is lost forever. You look back at the dam and notice that water is starting to pour from the hole at an increasing rate. Looks like the whole dam is about to come down.
+
+> drop bag
+[ Dam                                                  Score: 27  Moves: 252 ]
+You see that water is coming out faster, and the dam is beginning to break...
+
+You drop the bag.
+
+> enter bag
+[ Inside the Bag                                       Score: 27  Moves: 253 ]
+You begin to feel run down. Its looks like your super strength has gone away.
+
+You see that water is coming out faster, and the dam is beginning to break...
+
+You step into the bag....
+
+Well, what do you know? There is enough room for you in here. Actually, it's quite comfortable in here. It's very strange in here, though. The outside world seems somewhat muted and muffled.
+
+> close bag
+[ Inside the Bag                                       Score: 27  Moves: 254 ]
+You close the bag, closing off the outside world as well...
+
+Now that the bag is closed, everything is even more subdued. You can't feel or hear anything from the outside world; its almost as if you're not connected to it anymore, or at least not in any solid way.
+
+> look
+[ Inside the Bag                                       Score: 27  Moves: 255 ]
+Now that the bag is closed, everything is even more subdued. You can't feel or hear anything from the outside world; its almost as if you're not connected to it anymore, or at least not in any solid way.
+
+> look
+[ Inside the Bag                                       Score: 27  Moves: 256 ]
+Now that the bag is closed, everything is even more subdued. You can't feel or hear anything from the outside world; its almost as if you're not connected to it anymore, or at least not in any solid way.
+
+> look
+[ Inside the Bag                                       Score: 27  Moves: 257 ]
+All is calm. Then you feel a slight rocking sensation, which would probably mean that the bag is taking quite a beating on the outside. At this time you notice a few drops of water entering the bag from the tightly closed opening. After the rocking stops you feel like you're falling, only not very fast, almost like floating down. Then, all is calm again.
+
+Now that the bag is closed, everything is even more subdued. You can't feel or hear anything from the outside world; its almost as if you're not connected to it anymore, or at least not in any solid way.
+
+> open bag
+[ Inside the Bag                                       Score: 27  Moves: 258 ]
+You open the bag and let more of the outside world in...
+
+Well, what do you know? There is enough room for you in here. Actually, it's quite comfortable in here. It's very strange in here, though. The outside world seems somewhat muted and muffled.
+
+> exit bag
+[ Chasm Bottom                                         Score: 30  Moves: 259 ]
+You leave the bag to enter the outside world...
+
+You have reached the bottom of the chasm (well done!). There is a very dead
+cyclops here as well. The chasm bottom is very wide, and high cliff walls keep
+you in the shadows wherever you go. The waterfall hits bottom here, and the
+river that it forms turns sharply to the west, making it impossible to go that
+way. You can explore more of the chasm floor to the east.
+   There is a bag of holding here.
+
+> e
+[ Chasm Bottom                                         Score: 30  Moves: 260 ]
+The chasm here is very much like it is to the west; just bare, rocky ground always caught in the shadows. There is more unexplored chasm to the east.
+
+> e
+[ Chasm Bottom                                         Score: 30  Moves: 261 ]
+This is as far east as you can go because the chasm floor becomes much too rocky and jagged further on. Other then that there isn't much more to tell you.
+
+> w
+[ Chasm Bottom                                         Score: 30  Moves: 262 ]
+You're not sure what, but something caught your eye on the south wall.
+
+The chasm here is very much like it is to the west; just bare, rocky ground always caught in the shadows. There is more unexplored chasm to the east.
+
+> examine south wall
+[ Chasm Bottom                                         Score: 30  Moves: 263 ]
+Although the south wall is covered in shadow, you do detect a slight outline of a door in the cliff wall.
+
+> open cliff door
+[ Chasm Bottom                                         Score: 30  Moves: 264 ]
+You have opened the door.
+
+> s
+[ Guard Room                                           Score: 30  Moves: 265 ]
+The moment you enter the hallway you are seized by two guards who drag you down the hall to the east, then south into the guard room. One of the guards leave, and the other stays to hand you to a fat jailor who is sitting on a stool drinking beer from a stein. "Whadda we got here? An intruda?" he says. "Yea," says the guard, "he came right through the front door like it was nothin'. Lock'im up and let Vartok deal wit'im.". "Shees!" exclaims the jailor, "I don't have da key! I tink Frank's got it! I better go get it. You wait here.". The jailor leaves the room and then the guard says to you "I'll be waitin' right outside dis door so don't ya try notin'." and he walks out. Remarkably, they have left you in here alone. I guess good help is hard to find.
+
+This is a small dimly lit guard room with a small table and stool in the
+corner. There is a small cell to the east, and through a doorway to the north
+is the hallway.
+   There is a beer stein here. (  on the table )
+      There is some beer here.
+   There is a small table here.
+   There is a small stool here.
+
+> open red vial
+[ Guard Room                                           Score: 30  Moves: 266 ]
+You have opened the vial.
+Inside, you see the following:
+   red potion
+
+> put red potion in beer
+[ Guard Room                                           Score: 30  Moves: 267 ]
+You pour the potion into the beer.
+
+> look
+[ Guard Room                                           Score: 30  Moves: 268 ]
+This is a small dimly lit guard room with a small table and stool in the
+corner. There is a small cell to the east, and through a doorway to the north
+is the hallway.
+   There is a beer stein here. (  on the table )
+      There is some beer here.
+   There is a small table here.
+   There is a small stool here.
+
+> look
+[ Cell                                                 Score: 30  Moves: 269 ]
+Before you have a chance to do anything, the jailor returns with the key. "Tanks, Fred" he says to the guard who was waiting outside the door. "Come here and help me wit dis guy." Fred comes in and they both remove enerything you were carrying and through it in the corner of the room. Then they take you and throw you in the cell. Fred says "I'm gonna go back to guard da front door wit Frank. See ya later." and he leaves. "Just wait'll Vartok gets a holda you!" the jailor laughs.
+
+You are in a small cell. Through the bars to the west is the guard room.
+
+> look
+[ Cell                                                 Score: 30  Moves: 270 ]
+The jailor walks up to you, holding the key just out of reach. "I'd betcha like ta have dis, wouldn't ya." he laughes as a takes a gulp of beer. He belches and says "I can't wait ta see what Vartok's gonna do to you!"
+
+Suddenly, a look of horrendeous pain comes over the jailors face. He drops the beer stein and the key, and grabs at his stomach, doubled over in pain. Then, he drops to the floor and dies. Well what do you know, it worked.
+
+You are in a small cell. Through the bars to the west is the guard room.
+
+> look
+[ Cell                                                 Score: 30  Moves: 271 ]
+You are in a small cell. Through the bars to the west is the guard room.
+
+> look
+[ Cell                                                 Score: 30  Moves: 272 ]
+You are in a small cell. Through the bars to the west is the guard room.
+
+> look
+[ Cell                                                 Score: 30  Moves: 273 ]
+You are in a small cell. Through the bars to the west is the guard room.
+
+> mallic key
+[ Cell                                                 Score: 30  Moves: 274 ]
+Suddenly, the key comes flying through the air right into your hand!
+
+> unlock cell door with key
+[ Cell                                                 Score: 35  Moves: 275 ]
+You unlock the door with the key.
+
+> open cell door
+[ Cell                                                 Score: 35  Moves: 276 ]
+You have opened the door.
+
+> w
+[ Guard Room                                           Score: 35  Moves: 277 ]
+This is a small dimly lit guard room with a small table and stool in the
+corner. There is a small cell to the east, and through a doorway to the north
+is the hallway.
+   There is a small dagger here.
+   There is a light rock here. (Providing light)
+   There is a green vial here.
+   There is a red vial here.
+   There is a magic wand here.
+   There is a magic amulet here.
+   There is a dead jailor here.
+   There is a beer stein here.
+   There is a small table here.
+   There is a small stool here.
+
+> get all
+[ Guard Room                                           Score: 35  Moves: 278 ]
+You pick up the small dagger.
+You pick up the light rock.
+You pick up the green vial.
+You pick up the red vial.
+You pick up the magic wand.
+You pick up the magic amulet.
+You pick up the beer stein.
+
+> wear amulet
+[ Guard Room                                           Score: 35  Moves: 279 ]
+You put on the amulet.
+
+> open room door
+[ Guard Room                                           Score: 35  Moves: 280 ]
+You have opened the door.
+
+> n
+[ Hallway                                              Score: 35  Moves: 281 ]
+You are in the middle of a narrow, torch-lit east-west hallway. There is also a doorway to the south.
+
+> e
+[ Hallway                                              Score: 35  Moves: 282 ]
+You are in the east end of a narrow, torch-lit hallway. You can follow the hallway to the west, or enter the room to the east.
+
+> e
+[ Vartok's Lair                                        Score: 35  Moves: 283 ]
+You have found Vartok's inner sanctum. It is from this large and gloomy room
+Vartok plans his evil. In the center of the room bathed in light is a large
+pedistal, and on it is what you would guess is the Artifact.
+   Vartok is here, and he doesn't look pleased.
+
+> look
+[ Vartok's Lair                                        Score: 37  Moves: 284 ]
+Vartok looks at you with disgust. "I'm surprised you were able to make it all this way. A pity that you must die now." Vartok says casually, and he points his finger at you. Suddenly, your amulet begins to glow brightly. "No!" shouts Vartok, "It can't be, it's impossible!". He fires again, but it is absorbed by your amulet. "So," he begins, "you are not quite the dullard I had originally thought. No matter. You may have proof against magic, but you don't appear to be protected against the physical.". With that he draws a long sword and pulls a chain hanging near him. "In a moment my guards will be here. I doubt you are any match for all of us.". As he moves to stand between you and the Artifact, he says "I could probably dispatch you myself, but why take chances?"
+
+You have found Vartok's inner sanctum. It is from this large and gloomy room
+Vartok plans his evil. In the center of the room bathed in light is a large
+pedistal, and on it is what you would guess is the Artifact.
+   Vartok is here, and he doesn't look pleased.
+
+> attack vartok with dagger
+[ Vartok's Lair                                        Score: 37  Moves: 285 ]
+You rush towards Vartok, dagger ready. Vartok is taken aback, he hadn't expected such bravery! He easily fends you off, but has been taken off balance enough so that you can now get at the Artifact.
+
+> put glowing amulet in depression
+[ Vartok's Lair                                        Score: 42  Moves: 285 ]
+You run up to the Artifact and slam the glowing amulet into the depression on its top. Suddenly, the Artifact begins to glow and hum. It gets brighter and starts to look new. You notice that your amulet has stopped glowing, its stored magic transferred to the Artifact. You back off from the Artifact, not sure what will happen next. At this point the guards, Fred and Frank, rush into the room. "Look, he's escaped!" shouts Frank. "Gee, we're sorry boss. I dunno how dat cudda happened.". "Enough, fools!" Vartok yells, "don't mind about him, look at the Artifact!". As Vartok regains his footing, he turns to you and says "You seem to have done me a service. I have been trying to revive the Artifact for some time but have had no success. I have been able to draw some power from it, but now that power will be limitless, and I owe it all to you. As your reward I promise to kill you quickly and painlessly, but first things first.". He walks to the Artifact, puts his hands on it, and begins chanting. Vartok begins to glow as power from the artifact is given to him. He continues to glow brighter and brighter and then, in a sudden flash or power, he is consumed along with the Artifact. Fred and Frank, upon seeing this, quickly do a one-eighty and flee. You stand there for a while, taking this all in, when the old man from the Circle appears before you. "You have done well. You have destroyed the evil Vartok and also destroyed the Artifact, which is just as well since its power can only corrupt. You have saved this world, now and forever from the terrible power of the Artifact. We are eternally, in your debt. We will now send you home.". You feel that terrible wrenching and nausea, but at least this time your going home.
+
+***** You have won! *****
+
+Your score is 42 (out of 42 possible).
+You have visited 85 locations (out of 101 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

@@ -1,0 +1,1019 @@
+
+Loading game...
+
+              ┌─────────────────────────────────────────────────┐
+              │                                     __________  │
+              │     _______  ______  __  ________  /\_________\ │
+              │    /\______\/\_____\/\_\/\_______\/ /  _______/ │
+              │   / /  ____/ / __  / / \ / ______/ /  /____     │
+              │  / /  /___\ / /_/ / / O \ /     / /  /_____\    │
+              │  \/____   // ____/ /  _  \     / /   ______/    │
+              │ /\_____/ // /   / /  //\  \   / /   /____\      │
+              │ \/______// /   / /  // /\  \__\/_________/      │
+              │          \/    \/__//____\__\_\                 │
+              │                                                 │
+              │                  ┌──────────┐                   │
+              │                  │  ALIENS  │                   │
+              │                  │  LAUGHED │                   │
+              │                  │    at    │                   │
+              │                  │    my    │                   │
+              │                  │ CARDIGAN │                   │
+              └──────────────────┴──────────┴───────────────────┘
+
+                                   programed
+                               by Andre M. Boyle
+
+Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001 Robert Masenten
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You were sitting there in the garden on the swinging seat, it was your birthday today and as usual it was dead boaring.
+
+          You received lots of presents from your relatives, most of
+         which made you feel as excited as a crab who just received a
+                        book on how to cook shell-fish.
+            You feel, to say the least, surprised when a space-ship
+         lands in your back garden and two small blue beings walk out
+
+          of an open bay-door. They start to point at you and making
+           odd noises, you ask then what you want, they look at each
+           other quite puzzled. Within minutes one of then says, "Is
+          that a totally bogus cardigan or what!" With that the other
+         pulls out a small gun and points it at you. A beam of purple
+            light comes out of the barrel of the gun and hits your
+          cardigan, within seconds it has faded away, nothing remains
+          of your cardigan. You wouldn't mind but it was your mother
+          that bought you it and you know that you're in deep trouble
+                        if you don't get a replacement.
+           You explain to the aliens, with some difficulty, that you
+           need a replacement cardigan or your mother will instigate
+                     some serious mutilation on your body.
+          A bright beam of light comes out of the space-ship and you
+           are blinded temporarily, you rub your eyes and, being the
+       perceptive kid that you are see that you are in some sort of dark
+                                    vault.
+                             What can you do now?
+                         Why not try it and find out.
+
+[Press any key...]
+
+[ Village Centre.                                         Score: 0  Moves: 0 ]
+This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
+
+There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+
+> s
+[ Fork In Road.                                           Score: 0  Moves: 1 ]
+There is a small crossroads here. The three paths forming the cross-roads lead north to the village centre, southeast to some sort of shop and southwest to another type of shop.
+
+A small twisting gravel path leads south to an old house. The sun is beating down quite heavily now. You feel uneasy as you think what your mother will do when she finds-out about the events leading up to the destruction of your cardigan.
+
+> sw
+[ Outside General Store.                                  Score: 0  Moves: 2 ]
+You are standing outside a small shop. Above the shop a sign swings in the light breeze.
+
+It reads:
+
+                                 General Store
+                             the best buys around!
+
+The door to the store lies to the south and the fork in the road is to the northeast.
+
+> s
+[ General Store.                                        Score: 189  Moves: 3 ]
+The store makes you a feel as though you have just been slapped on the jaw by a time stick, not only this but you feel as though that same stock saent you back through a time-warp of about fifty years. There are different pieces of memorabillia hung about the walls above the shelves and behind the counter.
+
+There are three exits, the door from which you entered, the northern one and two to the south. The two southern doors for some reason are right beside each other.
+
+   There is a sponge cake here.
+   There is a plank of wood here. There is an old man waiting to serve you.
+
+> get cake
+[ General Store.                                        Score: 189  Moves: 4 ]
+You pick up the sponge cake.
+
+> get wood
+[ General Store.                                        Score: 189  Moves: 5 ]
+You pick up the plank-of wood.
+
+> n
+[ Outside General Store.                                Score: 189  Moves: 6 ]
+You are standing outside a small shop. Above the shop a sign swings in the light breeze.
+
+It reads:
+
+                                 General Store
+                             the best buys around!
+
+The door to the store lies to the south and the fork in the road is to the northeast.
+
+> ne
+[ Fork In Road.                                         Score: 189  Moves: 7 ]
+There is a small crossroads here. The three paths forming the cross-roads lead north to the village centre, southeast to some sort of shop and southwest to another type of shop.
+
+A small twisting gravel path leads south to an old house. The sun is beating down quite heavily now. You feel uneasy as you think what your mother will do when she finds-out about the events leading up to the destruction of your cardigan.
+
+> n
+[ Village Centre.                                       Score: 189  Moves: 8 ]
+This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
+
+There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+
+> e
+[ Cafè entrance.                                        Score: 189  Moves: 9 ]
+The entrance to the cafè is quite drab and uninteresting, the walls are white and the ceiling is a horrid shade a pea-green, you feel like adding a little colour to the walls in a way that you are sure the manager would not like.
+
+A counter filled to capacity lies to the north, at the right-hand side of the counter is a till and a woman operating it. You try to communicate with her but she just sits in her comfy little seat and presses keys on the till.
+
+   There is a man called HUGH JEATER here.
+
+> n
+[ Counter.                                             Score: 189  Moves: 10 ]
+The woman is blocking the way to a small door behind her. "May I go into that room miss?," you inquire. "Only the manager and high-up personnel are allowed, now push-off unless you want to buy something." She glares at you with intense hate, either that or she has a problem with her eye.
+
+   There are some cream buns here.
+   The woman working the till is here.
+
+> get buns
+[ Counter.                                             Score: 189  Moves: 11 ]
+You pick up the cream buns.
+
+> s
+[ Cafè entrance.                                       Score: 189  Moves: 12 ]
+The entrance to the cafè is quite drab and uninteresting, the walls are white and the ceiling is a horrid shade a pea-green, you feel like adding a little colour to the walls in a way that you are sure the manager would not like.
+
+A counter filled to capacity lies to the north, at the right-hand side of the counter is a till and a woman operating it. You try to communicate with her but she just sits in her comfy little seat and presses keys on the till.
+
+   There is a man called HUGH JEATER here.
+
+> give buns to jeater
+[ Cafè entrance.                                       Score: 757  Moves: 13 ]
+You hand the buns to Hugh.
+"Hey man, thanks for the nosh. I'll tell you what, I'll give you a little information to help you in this mega hard and slick game. You know that girl at the till? She only leaves it when she hears the word TEABREAK. Handy little bit of info, eh what old chap? Toddle pip, what what."
+
+With that Hugh trundled off out of the cafe with the buns half in his hands and half in his mouth.
+
+> w
+[ Village Centre.                                      Score: 757  Moves: 14 ]
+This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
+
+There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+
+> n
+[ Small Crossroads.                                    Score: 757  Moves: 15 ]
+The crossroads here leads off in the four main cardinal points. To the north you can see another crossroad and to the south the village centre. To the east and west lie two more shops.
+
+> w
+[ Run-down House.                                      Score: 824  Moves: 16 ]
+The building is plain and drab, pieces of plaster hang from the ceiling and bits of ripped wallpaper barely manage to hang onto the wall. A wave of emotion sweeps over you, first it feels like sadness, then it turns to despair and horror. Perhaps you should have seen the doctor when your mother told you to.
+
+   There a single unused tea-bag here.
+   There is a broken lampshade at the other side of the room. There is a chess grandmaster sitting here (you feel privileged).
+
+> get tea-bag
+[ Run-down House.                                      Score: 824  Moves: 17 ]
+You pick up the unused tea-bag.
+
+> e
+[ Small Crossroads.                                    Score: 824  Moves: 18 ]
+The crossroads here leads off in the four main cardinal points. To the north you can see another crossroad and to the south the village centre. To the east and west lie two more shops.
+
+> n
+[ CrossRoads.                                          Score: 824  Moves: 19 ]
+The crossroad leads off to the north, south, east and west. (Not Necessarily in that order. Please see footnote1.)
+
+> n
+[ Bend In Road.                                        Score: 824  Moves: 20 ]
+The bend in the road leads to the south and to the northeast. You eyes follow the path to the northeast and see that it reaches a small thatched cottage.
+
+> ne
+[ Outside Small Thatched Cottage                       Score: 824  Moves: 21 ]
+You are standing outside a small thatched cottage, WOOOOOOOO, the door to the cottage, which is to the north, is lying wide open. A small path leads from the door to the southwest where is joins a bend in the road.
+
+> n
+[ Inside Living-Room.                                  Score: 884  Moves: 22 ]
+The living is quite cosy and warm. The walls are papered with nice flowered wallpaper (Please see FOOTNOTE4.) and the carpet is made of fine 100% man-made fibres. A door leads off eastwards to what seems to be a kitchen.
+
+Even though it is daylight outside all the lights is the living-room are switched on.
+
+There is a television in the corner of the room. There is an arm-chair in the centre of the room. A large fern plant takes-up the left most corner of the room. Your granny is sitting in the armchair here. Your Granda is here.
+
+> e
+[ Kitchen                                              Score: 824  Moves: 23 ]
+The kitchen is much like any other kitchen that you've seen in that it has a light on the ceiling and quite a large bench on one wall for making food on, there is a mediocre table in the centre of the kitchen, small chips of wood have been chipped out of the side of it with what seems to have been a knife (Please see FOOTNOTE5.)
+
+   The fridge is beside the large bench.
+   There is a kettle sitting on the bench. There is an electric light hanging from the ceiling.
+
+> open fridge
+[ Kitchen                                             Score: 1008  Moves: 24 ]
+The FRIDGE is now open.
+
+> get beer
+[ Kitchen                                             Score: 1008  Moves: 25 ]
+You pick up the sly beer.
+
+> w
+[ Inside Living-Room.                                 Score: 1068  Moves: 26 ]
+The living is quite cosy and warm. The walls are papered with nice flowered wallpaper (Please see FOOTNOTE4.) and the carpet is made of fine 100% man-made fibres. A door leads off eastwards to what seems to be a kitchen.
+
+Even though it is daylight outside all the lights is the living-room are switched on.
+
+There is a television in the corner of the room. There is an arm-chair in the centre of the room. A large fern plant takes-up the left most corner of the room. Your granny is sitting in the armchair here. Your Granda is here.
+
+> s
+[ Outside Small Thatched Cottage                      Score: 1008  Moves: 27 ]
+You are standing outside a small thatched cottage, WOOOOOOOO, the door to the cottage, which is to the north, is lying wide open. A small path leads from the door to the southwest where is joins a bend in the road.
+
+> sw
+[ Bend In Road.                                       Score: 1008  Moves: 28 ]
+The bend in the road leads to the south and to the northeast. You eyes follow the path to the northeast and see that it reaches a small thatched cottage.
+
+> s
+[ CrossRoads.                                         Score: 1008  Moves: 29 ]
+The crossroad leads off to the north, south, east and west. (Not Necessarily in that order. Please see footnote1.)
+
+> s
+[ Small Crossroads.                                   Score: 1008  Moves: 30 ]
+The crossroads here leads off in the four main cardinal points. To the north you can see another crossroad and to the south the village centre. To the east and west lie two more shops.
+
+> e
+[ Dilapidated Building.                               Score: 1064  Moves: 31 ]
+The building inside seems as deteriorated on the inside as it was on the outside if not worse.
+
+   There is a bronze key here.
+   There is a medium sized oak cabinet here. There is a male tramp squatted on the ground here.
+
+> give beer to tramp
+[ Dilapidated Building.                               Score: 2625  Moves: 32 ]
+To display his gratitude the tramp gives you his most favoured possession, his personal stereo which he nicked back in '87. He wanders off out of the building before you can thank him, you look out of the window but cannot see where he went to.
+
+> get stereo
+[ Dilapidated Building.                               Score: 2625  Moves: 33 ]
+You already have the stereo.
+
+> w
+[ Small Crossroads.                                   Score: 2569  Moves: 34 ]
+The crossroads here leads off in the four main cardinal points. To the north you can see another crossroad and to the south the village centre. To the east and west lie two more shops.
+
+> s
+[ Village Centre.                                     Score: 2569  Moves: 35 ]
+This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
+
+There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+
+> e
+[ Cafè entrance.                                      Score: 2569  Moves: 36 ]
+The entrance to the cafè is quite drab and uninteresting, the walls are white and the ceiling is a horrid shade a pea-green, you feel like adding a little colour to the walls in a way that you are sure the manager would not like.
+
+A counter filled to capacity lies to the north, at the right-hand side of the counter is a till and a woman operating it. You try to communicate with her but she just sits in her comfy little seat and presses keys on the till.
+
+> n
+[ Counter.                                            Score: 2569  Moves: 37 ]
+The woman is blocking the way to a small door behind her. "May I go into that room miss?," you inquire. "Only the manager and high-up personnel are allowed, now push-off unless you want to buy something." She glares at you with intense hate, either that or she has a problem with her eye.
+
+   The woman working the till is here.
+
+> teabreak
+[ Alleyway.                                           Score: 2569  Moves: 38 ]
+The woman instantly rushes off, grabs a bun and makes herself a cup of tea. Nothing, it seems, could possibly make her move now. You sneak past into the now open door which was once blocking your way.
+
+Even though it is daylight the alley for some reason or other is as dark as the darkest night you have ever experienced. You look around and see that there are only two exits from here, the door to the south and a flight of steps which have been retracted. The steps have been pulled up, you try to jump up to them but miss. You can see a gleaming object on the roof of the building which the steps lead upwards alongside. You feel quite annoyed that you cannot reach the object or the steps.
+
+From one of the windows above you can hear two people screaming at each other, the next thing that can be heard is the smashing of objects against apparently quite sturdy and solid walls.
+
+   There is a sionide pill here.
+   Ford Prefect is here.
+   Arthur Dent is also here.
+
+> give stereo to prefect
+[ Alleyway.                                           Score: 3133  Moves: 39 ]
+Ford takes the personal stereo and displays his gratitude by reaching into Arthurs pocket and giving you some batteries. They start to argue a bit about how Ford hadn't the right to give away Arthurs possessions. A beam shots out of the sky and hits them, they say goodbye and float off, it seemed to have been a tractor beam. (You know this because at the other end of the beam you could faintly make-out a tractor.)
+
+> get batteries
+[ Alleyway.                                           Score: 3133  Moves: 40 ]
+You already have the batteries.
+
+> s
+[ Counter.                                            Score: 3133  Moves: 41 ]
+The woman is blocking the way to a small door behind her. "May I go into that room miss?," you inquire. "Only the manager and high-up personnel are allowed, now push-off unless you want to buy something." She glares at you with intense hate, either that or she has a problem with her eye.
+
+   The woman working the till is here.
+
+> s
+[ Cafè entrance.                                      Score: 3133  Moves: 42 ]
+The entrance to the cafè is quite drab and uninteresting, the walls are white and the ceiling is a horrid shade a pea-green, you feel like adding a little colour to the walls in a way that you are sure the manager would not like.
+
+A counter filled to capacity lies to the north, at the right-hand side of the counter is a till and a woman operating it. You try to communicate with her but she just sits in her comfy little seat and presses keys on the till.
+
+> w
+[ Village Centre.                                     Score: 3133  Moves: 43 ]
+This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
+
+There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+
+> s
+[ Fork In Road.                                       Score: 3133  Moves: 44 ]
+There is a small crossroads here. The three paths forming the cross-roads lead north to the village centre, southeast to some sort of shop and southwest to another type of shop.
+
+A small twisting gravel path leads south to an old house. The sun is beating down quite heavily now. You feel uneasy as you think what your mother will do when she finds-out about the events leading up to the destruction of your cardigan.
+
+> se
+[ Outside Building.                                   Score: 3133  Moves: 45 ]
+You are standing outside a small abandoned building, the door lies to the south. The building has bits of rotten wood hanging from the window ledges and tiles which have fallen off the roof are strewn about the ground around your feet. Windows which were once new and spanking clean are now grubby and broken, pieces of glass lie underneath the windows and make it treacherous to walk about that area.
+
+> s
+[ Inside Abandoned Building.                          Score: 3178  Moves: 46 ]
+The floorboards are rotten and have holes in them. A large black and seemingly endless hole lies before you, you soon see that it is almost impossible to walk anywhere in the building without putting yourself at risk of falling through the floorboards.
+
+The wind breezes through the door and whisks past you, fluffing your jacket as it does so. It moves slowly around the room, small swirls of dust follow it as it circles round you. It toys with a few specks of dust which were caught by the beams of light streaming through the window. After a while it becomes bored with its' new toys and leaves through a broken window.
+
+   There is a viscious dog here.
+   There is a female tramp here.
+
+> give cake to tramp
+[ Inside Abandoned Building.                          Score: 5212  Moves: 47 ]
+The tramp says that she is grateful but has just eaten and refuses to take the cake, she places a ball of blue wool in your hand and tell you to take it. As you go to leave she flicks a coin at you, you grab it.
+
+> kill dog with wood
+[ Inside Abandoned Building.                          Score: 5167  Moves: 48 ]
+You kill the dog; it vanishes in a cloud of red smoke.
+
+> get wood
+[ Inside Abandoned Building.                          Score: 5167  Moves: 49 ]
+You pick up the plank-of wood.
+
+> n
+[ Outside Building.                                   Score: 5167  Moves: 50 ]
+You are standing outside a small abandoned building, the door lies to the south. The building has bits of rotten wood hanging from the window ledges and tiles which have fallen off the roof are strewn about the ground around your feet. Windows which were once new and spanking clean are now grubby and broken, pieces of glass lie underneath the windows and make it treacherous to walk about that area.
+
+> nw
+[ Fork In Road.                                       Score: 5167  Moves: 51 ]
+There is a small crossroads here. The three paths forming the cross-roads lead north to the village centre, southeast to some sort of shop and southwest to another type of shop.
+
+A small twisting gravel path leads south to an old house. The sun is beating down quite heavily now. You feel uneasy as you think what your mother will do when she finds-out about the events leading up to the destruction of your cardigan.
+
+> n
+[ Village Centre.                                     Score: 5167  Moves: 52 ]
+This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
+
+There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+
+> w
+[ Handicraft Shop.                                    Score: 5167  Moves: 53 ]
+The shop has a quaint old English feel to it. This feeling is re-inforced when you read the sign hanging from the roof. The small sign reads:
+
+                        GENUINE QUAINT OLD ENGLISH SHOP
+                                  BUILT 1834.
+
+Large wooden shelves line three of the four walls in the building. An antiquated oil lamp swings from the corner of one of the shelves it creaks as it swings to and fro in the wind.
+
+   There is a sales person here.
+   There is a girl talking to the sales person.
+
+> give wood to person
+[ Handicraft Shop.                                    Score: 6810  Moves: 54 ]
+The woman snatches the wood and walks into the back room, after a few moments she comes out and gives you a pair of knitting needles, she walks away into the back again.
+
+> e
+[ Village Centre.                                     Score: 6810  Moves: 55 ]
+This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
+
+There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+
+> n
+[ Small Crossroads.                                   Score: 6810  Moves: 56 ]
+The crossroads here leads off in the four main cardinal points. To the north you can see another crossroad and to the south the village centre. To the east and west lie two more shops.
+
+> n
+[ CrossRoads.                                         Score: 6810  Moves: 57 ]
+The crossroad leads off to the north, south, east and west. (Not Necessarily in that order. Please see footnote1.)
+
+> n
+[ Bend In Road.                                       Score: 6810  Moves: 58 ]
+The bend in the road leads to the south and to the northeast. You eyes follow the path to the northeast and see that it reaches a small thatched cottage.
+
+> ne
+[ Outside Small Thatched Cottage                      Score: 6810  Moves: 59 ]
+You are standing outside a small thatched cottage, WOOOOOOOO, the door to the cottage, which is to the north, is lying wide open. A small path leads from the door to the southwest where is joins a bend in the road.
+
+> n
+[ Inside Living-Room.                                 Score: 6870  Moves: 60 ]
+The living is quite cosy and warm. The walls are papered with nice flowered wallpaper (Please see FOOTNOTE4.) and the carpet is made of fine 100% man-made fibres. A door leads off eastwards to what seems to be a kitchen.
+
+Even though it is daylight outside all the lights is the living-room are switched on.
+
+There is a television in the corner of the room. There is an arm-chair in the centre of the room. A large fern plant takes-up the left most corner of the room. Your granny is sitting in the armchair here. Your Granda is here.
+
+> drop cake
+[ Inside Living-Room.                                 Score: 6870  Moves: 61 ]
+You drop the CAKE onto the ground.
+
+> drop wool
+[ Inside Living-Room.                                 Score: 6870  Moves: 62 ]
+You drop the WOOL onto the ground.
+
+> drop needles
+[ Inside Living-Room.                                 Score: 6870  Moves: 63 ]
+You drop the NEEDLES onto the ground.
+
+> drop tea-bag
+[ Inside Living-Room.                                 Score: 6870  Moves: 64 ]
+You drop the TEA-BAG onto the ground.
+
+> s
+[ Outside Small Thatched Cottage                      Score: 5000  Moves: 65 ]
+You are standing outside a small thatched cottage, WOOOOOOOO, the door to the cottage, which is to the north, is lying wide open. A small path leads from the door to the southwest where is joins a bend in the road.
+
+> sw
+[ Bend In Road.                                       Score: 5000  Moves: 66 ]
+The bend in the road leads to the south and to the northeast. You eyes follow the path to the northeast and see that it reaches a small thatched cottage.
+
+> s
+[ CrossRoads.                                         Score: 5000  Moves: 67 ]
+The crossroad leads off to the north, south, east and west. (Not Necessarily in that order. Please see footnote1.)
+
+> e
+[ Electrical Shop.                                    Score: 6049  Moves: 68 ]
+The shop is quite large and has shelves screwed to all four walls of the room. Chandeliers and lampshades hang from the roof, the light from each of which merge on the walls to form beautiful patterns, you could sit here all day but you must carry-on with your quest at hand. To the east you can see a counter and beyond that a door.
+
+There is small device of some sort here. The shop owner is standing behind the counter.
+
+> get device
+[ Electrical Shop.                                    Score: 6049  Moves: 69 ]
+You pick up the wonderlific device.
+
+> place batteries in device
+[ Electrical Shop.                                    Score: 6029  Moves: 70 ]
+You place the batteries into the machine.
+
+> place coin in device
+[ Electrical Shop.                                    Score: 6039  Moves: 71 ]
+You now have a fully operational signalling device.
+
+> give device to owner
+[ Alley.                                              Score: 6757  Moves: 72 ]
+The man lets you past and you find yourself in an alley.
+
+The alley is well lit and doesn't seem at all what you would expect an alley to look like, well for example, would you expect an alley to have wallpapered walls and pictures of Elvis and Charlie Brown holding hands with snoopy and woodstock on them. The most odd thing about it is that in then centre, did I forget to mention that there was a carpet, well, there's a carpet here. As I was saying, there's a large burn mark in the centre of the carpet and along the walls. (Please see FOOTNOTE2.)
+
+   There is a dirty cardigan pattern here.
+   A small pussy cat is wandering about your feet here.
+
+> get pattern
+[ Alley.                                              Score: 6757  Moves: 73 ]
+You pick up the cardigan pattern.
+
+> w
+[ Behind Counter.                                     Score: 6757  Moves: 74 ]
+You are standing behind the large oak counter on the east-most wall of the building, an open door lies to the east. All the switches which control the lights in the main 'showroom' are underneath the counter, you try to flick them but nothing happens.
+
+   A small pussy cat is wandering about your feet here.
+
+> w
+[ Electrical Shop.                                    Score: 6807  Moves: 75 ]
+The shop is quite large and has shelves screwed to all four walls of the room. Chandeliers and lampshades hang from the roof, the light from each of which merge on the walls to form beautiful patterns, you could sit here all day but you must carry-on with your quest at hand. To the east you can see a counter and beyond that a door.
+
+The shop owner is standing behind the counter. A small pussy cat is wandering about your feet here.
+
+> w
+[ CrossRoads.                                         Score: 6757  Moves: 76 ]
+The crossroad leads off to the north, south, east and west. (Not Necessarily in that order. Please see footnote1.)
+
+   A small pussy cat is wandering about your feet here.
+
+> n
+[ Bend In Road.                                       Score: 6757  Moves: 77 ]
+The bend in the road leads to the south and to the northeast. You eyes follow the path to the northeast and see that it reaches a small thatched cottage.
+
+   A small pussy cat is wandering about your feet here.
+
+> ne
+[ Outside Small Thatched Cottage                      Score: 6757  Moves: 78 ]
+You are standing outside a small thatched cottage, WOOOOOOOO, the door to the cottage, which is to the north, is lying wide open. A small path leads from the door to the southwest where is joins a bend in the road.
+
+   A small pussy cat is wandering about your feet here.
+
+> n
+[ Inside Living-Room.                                 Score: 8627  Moves: 79 ]
+The living is quite cosy and warm. The walls are papered with nice flowered wallpaper (Please see FOOTNOTE4.) and the carpet is made of fine 100% man-made fibres. A door leads off eastwards to what seems to be a kitchen.
+
+Even though it is daylight outside all the lights is the living-room are switched on.
+
+There is a television in the corner of the room. There is an arm-chair in the centre of the room. A large fern plant takes-up the left most corner of the room. There a single unused tea-bag here. There are some knitting needles here. There is a sponge cake here. There is a ball of blue wool here. Your granny is sitting in the armchair here. Your Granda is here. A small pussy cat is wandering about your feet here.
+
+> look
+[ Inside Living-Room.                                 Score: 7853  Moves: 80 ]
+Your gran seems interested in you all of a sudden. "Ah, I see you've brought me a cake and a tea-bag, that's just what I need for a nice bit of tea. I see you've got some other stuff. I could make you a cardigan if you wanted, would you like that?" "Yes please," you reply. "Very well, go and put on a cup of tea and I'll get started." You scamper out into the kitchen and make some tea and cut the cake, you come into the living-room again and see that your gran has made a cardigan that looks exactly like your old one. (Your gran won the national speed knitting competition last year.)
+
+You thank her very much and tell her that you must go now.
+
+The living is quite cosy and warm. The walls are papered with nice flowered wallpaper (Please see FOOTNOTE4.) and the carpet is made of fine 100% man-made fibres. A door leads off eastwards to what seems to be a kitchen.
+
+Even though it is daylight outside all the lights is the living-room are switched on.
+
+There is a television in the corner of the room. There is an arm-chair in the centre of the room. A large fern plant takes-up the left most corner of the room. Your granny is sitting in the armchair here. Your Granda is here. A small pussy cat is wandering about your feet here.
+
+> s
+[ Outside Small Thatched Cottage                      Score: 7793  Moves: 81 ]
+You are standing outside a small thatched cottage, WOOOOOOOO, the door to the cottage, which is to the north, is lying wide open. A small path leads from the door to the southwest where is joins a bend in the road.
+
+   A small pussy cat is wandering about your feet here.
+
+> sw
+[ Bend In Road.                                       Score: 7793  Moves: 82 ]
+The bend in the road leads to the south and to the northeast. You eyes follow the path to the northeast and see that it reaches a small thatched cottage.
+
+   A small pussy cat is wandering about your feet here.
+
+> s
+[ CrossRoads.                                         Score: 7793  Moves: 83 ]
+The crossroad leads off to the north, south, east and west. (Not Necessarily in that order. Please see footnote1.)
+
+   A small pussy cat is wandering about your feet here.
+
+> s
+[ Small Crossroads.                                   Score: 7793  Moves: 84 ]
+The crossroads here leads off in the four main cardinal points. To the north you can see another crossroad and to the south the village centre. To the east and west lie two more shops.
+
+   A small pussy cat is wandering about your feet here.
+
+> s
+[ Village Centre.                                     Score: 7793  Moves: 85 ]
+This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
+
+A small pussy cat is wandering about your feet here. There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+
+> look
+[ Dark Room.                                          Score: 7215  Moves: 86 ]
+The aliens space-ship has suddenly appeared over your head, a beam lifts you
+up into the ship, you are wizzed off into space, the aliens come to greet
+you.........
+"Welcome back, we've decided to let you go....... if you can pass our little
+test!!!!"
+With that they leave the room, the room grows dark.
+
+Once again you find yourself in a dark room (It is a commonly known fact that dark rooms are so-called because they tend to lack.) A strange grinding noise can be heard to the north, you can hear the dead silence of space behind you. (This is quite an accomplishment as silence tends to have no sounds connected to it.)
+
+   A small pussy cat is wandering about your feet here.
+
+> n
+[ Gangway.                                            Score: 7215  Moves: 87 ]
+The gangway on which you're standing extends to the east and west for quite some way. There is an open door to you north, a small sign is attached to the door, it reads:
+
+                                  HOLODECK 1
+               ENTER AT YOUR OWN RISK, REALITY IS NO-MORE REAL.
+
+   A small pussy cat is wandering about your feet here.
+
+> e
+[ East-End of Gangway.                                Score: 7215  Moves: 88 ]
+You have arrived at a dead_end, there is one door, it is to your east and is made of strong metal. One door is to your north and the other to your east. Signs on each of the doors inform you that they are both holodecks. (Holodecks will be a virtual heaven for those of you who don't go on holidays much, it will be possible to enter one room, it will seem like a full planet in size, you will be able to fry on Mars, suffocate on Mercury or even die in deep space.)
+
+   There is a small pass card here.
+   A small pussy cat is wandering about your feet here.
+
+> get card
+[ East-End of Gangway.                                Score: 7215  Moves: 89 ]
+You pick up the pass card.
+
+> wear card
+[ East-End of Gangway.                                Score: 7215  Moves: 90 ]
+You put on the card.
+
+> e
+[ Castle Steps.                                       Score: 7215  Moves: 91 ]
+You find yourself standing at the steps to a large a beautiful house, large bushes line the path northwards to the great entrance hall. To your left you see a door which leads back to the spaceship.
+
+   A small pussy cat is wandering about your feet here.
+
+> n
+[ Grand Hall.                                         Score: 7215  Moves: 92 ]
+You are standing in an immensly large hall, large suits of armour which have been heavily laden with weapons line the walls to the north, west and east, the only breaks in this continuous chain of armour are to permit people to enter the doors, one of the doors is to the north, another to the south and two to the east and west.
+
+   A small pussy cat is wandering about your feet here.
+
+> e
+[ Study.                                              Score: 7215  Moves: 93 ]
+The study is a small dark room for which the only light supply is a small paraffin lamp in the corner, an oak desk takes-up most of the little room. Shelves of books line the other walls, behind the desk you can see a large leather chair. The main hall is to the west and the kitchen is to the north.
+
+There is a large cookery book on the middle shelf. A small pussy cat is wandering about your feet here.
+
+> pull book
+[ Study.                                              Score: 7215  Moves: 94 ]
+As you pull the book a key pops out from behind it. You pick-up the key and place it in your pocket.
+
+> n
+[ Kitchen.                                            Score: 7215  Moves: 95 ]
+The kitchen is simply a white-washed room with a bench nailed to one of the walls, on the bench is a hole into which a basin has been placed, this must be what is being used for a sink, three doors lead off from here, one to the south, one to the west and one to the east.
+
+   There is a door to the east of you.
+   A small pussy cat is wandering about your feet here. A large fat chef is making a meal at the bench.
+
+> open door
+[ Kitchen.                                            Score: 7215  Moves: 96 ]
+The DOOR is now open.
+
+> e
+[ Store.                                              Score: 7215  Moves: 97 ]
+The store is almost bare, the view which you saw through the door window was in fact a picture which was stuck on this side of the window, what a rotten trick to play on anyone. A small candle burns in the corner, this is the only source of light for this dismal place, shelves line the walls, most of them are empty unfortunately.
+
+   There is a bag-of flour nearby.
+   There is a security suit lying on the ground. A small pussy cat is wandering about your feet here.
+
+> get flour
+[ Store.                                              Score: 7215  Moves: 98 ]
+You pick up the bag-of flour.
+
+> get suit
+[ Store.                                              Score: 7215  Moves: 99 ]
+You pick up the security suit.
+
+> wear suit
+[ Store.                                             Score: 7215  Moves: 100 ]
+You put on the suit.
+
+> w
+[ Kitchen.                                           Score: 7215  Moves: 101 ]
+The kitchen is simply a white-washed room with a bench nailed to one of the walls, on the bench is a hole into which a basin has been placed, this must be what is being used for a sink, three doors lead off from here, one to the south, one to the west and one to the east.
+
+   There is a door to the east of you.
+   A small pussy cat is wandering about your feet here. A large fat chef is making a meal at the bench.
+
+> give flour to chef
+[ Kitchen.                                           Score: 7215  Moves: 102 ]
+The cook is so pleased that while cooking himself a cake with the flour you gave him he bakes you a sponge as well.
+
+> w
+[ Dining Room.                                       Score: 7215  Moves: 103 ]
+A large table runs along the length of the whole room. Every so often a candle has been strategically placed to create the right mood. A window in the ceiling lets in enough light during the day for meals and other events which would take place in this room. At this precise moment a ray of light is shining through the stained glass window onto a single candle in the middle of the room. A door leads off to the south as well as two others, one to the west and one to the east.
+
+   There is a wine bottle here.
+   A small pussy cat is wandering about your feet here.
+
+> get bottle
+[ Dining Room.                                       Score: 7215  Moves: 104 ]
+You pick up the wine bottle.
+
+> w
+[ Gold Enticed Bedroom.                              Score: 7215  Moves: 105 ]
+This bedroom is heavily decorated with gold and silver trimmings, the one thing which seems to be out of place in this room is the bed in the centre of it. The bed, unlike all the other furniture, is plain and un-decorated. Other than this the room is gorgeous, there is a door to the east and one to the south also.
+
+A small pussy cat is wandering about your feet here. A large mean guard is standing right in front of you, he won't let you pass. There is a princess Lying on the bed.
+
+> give bottle to guard
+[ Gold Enticed Bedroom.                              Score: 7215  Moves: 106 ]
+The guard snatches the bottle from your hands, he starts to gulp down the wine, it is no time at all until he is literally on his side, he hobbles off out of the room leaving you to do as you please.
+
+> give cake to princess
+[ Gold Enticed Bedroom.                              Score: 7215  Moves: 107 ]
+The princess thanks you and gobbles down the cake with great ferocity, in the midst of all her chewing she manages to thank you by reaching up for a candle and handing it to you, you thank her and bow.
+
+> s
+[ Bedroom.                                           Score: 7215  Moves: 108 ]
+A large four-postered bed leans against the south-most wall, a large valance bedecks the bed while swaying as you walk past it. AS you sit on the bed you sink down, it is quite exquisite. A bantam cabinet resides beside the bed. A large crystal chandelier hangs from the ceiling, its' splendour is altogether amazing. There are only two doors in this room, one is to the north and the other to the east.
+
+There is an ice block in the corner or the room. A small pussy cat is wandering about your feet here.
+
+> drop candle
+[ Bedroom.                                           Score: 7784  Moves: 109 ]
+You place the candle on the ground near the block of ice, the ice soon begins to melt, when all of the ice has melted a beautiful woman steps out of the puddle at her feet, she tanks you, kisses you and then hands you a strange coin. She turns round and walks out of the room.
+
+> get coin
+[ Bedroom.                                           Score: 7784  Moves: 110 ]
+You pick up the strange coin.
+
+> e
+[ Grand Hall.                                        Score: 7784  Moves: 111 ]
+You are standing in an immensly large hall, large suits of armour which have been heavily laden with weapons line the walls to the north, west and east, the only breaks in this continuous chain of armour are to permit people to enter the doors, one of the doors is to the north, another to the south and two to the east and west.
+
+   A small pussy cat is wandering about your feet here.
+
+> s
+[ Castle Steps.                                      Score: 7784  Moves: 112 ]
+You find yourself standing at the steps to a large a beautiful house, large bushes line the path northwards to the great entrance hall. To your left you see a door which leads back to the spaceship.
+
+   A small pussy cat is wandering about your feet here.
+
+> w
+[ East-End of Gangway.                               Score: 7784  Moves: 113 ]
+You have arrived at a dead_end, there is one door, it is to your east and is made of strong metal. One door is to your north and the other to your east. Signs on each of the doors inform you that they are both holodecks. (Holodecks will be a virtual heaven for those of you who don't go on holidays much, it will be possible to enter one room, it will seem like a full planet in size, you will be able to fry on Mars, suffocate on Mercury or even die in deep space.)
+
+   A small pussy cat is wandering about your feet here.
+
+> w
+[ Gangway.                                           Score: 7784  Moves: 114 ]
+The gangway on which you're standing extends to the east and west for quite some way. There is an open door to you north, a small sign is attached to the door, it reads:
+
+                                  HOLODECK 1
+               ENTER AT YOUR OWN RISK, REALITY IS NO-MORE REAL.
+
+   A small pussy cat is wandering about your feet here.
+
+> w
+[ West-End of Gangway.                               Score: 7784  Moves: 115 ]
+You are standing at the west end of a large gangway, when you over to the east you see where you started from, you also notice that it looks farther away than it actually is. There are two doors here, one to the north and the other to the west.
+
+   A small pussy cat is wandering about your feet here.
+
+> w
+[ Dark Corridor.                                     Score: 7784  Moves: 116 ]
+You find yourself standing at the start of a long dark corridor, the door which you enter this place from is to your east, the corridor extends to the south where it seems to branch off. A small light above you barely manages to show-up the walls around you, the light is almost absorbed into the darkness as though it had some physical presence where you are.
+
+   A small pussy cat is wandering about your feet here.
+
+> s
+[ Middle Of Corridor.                                Score: 7784  Moves: 117 ]
+The corridor appears to be getting better lit the further down you travel, when you look around you can barely manage to see the door which you came from at your north, the south however is clearly visible, this is quite strange as from further north it was almost impossible to see the south end of the corridor, no-matter, it probably doesn't matter, or does it? There is a single door to your west, it is lying wide open.
+
+   A small pussy cat is wandering about your feet here.
+
+> w
+[ Holodeck.                                          Score: 7784  Moves: 118 ]
+You have arrived in s small holodeck, the scene is a French Café, there are numerous people here, all sitting at their tables sipping coffee. They are of course all talking in French, the odd person however is talking in English. There is a large bar directly in front of you. The smell of spring is in the air, flowers are scattered all over the floor, it is a beautiful day outside, the sun is shining with an intense heat, its rays stream through the thin glass in the window.
+
+A small pussy cat is wandering about your feet here. A tall barman is standing behind the bar. There is a strange looking woman sitting at one of the tables.
+
+> ask woman about barman
+[ Holodeck.                                          Score: 7784  Moves: 119 ]
+The woman turns round and looks at you sharply.... "Ahhhh, you know that gorgeous man do you?" "Well, I......" "Here....." With that she hands you a small piece of white paper with some writing on it.
+
+> give note to barman
+[ Holodeck.                                          Score: 7784  Moves: 120 ]
+"Thanks Mate," came the reply from the barman when you reached him the note. "Here's something for your bother, I don't know if it'll be any use to you but it's all that I've got." With that he turns away from you and starts to read the note, he starts to smile.
+
+> e
+[ Middle Of Corridor.                                Score: 7784  Moves: 121 ]
+The corridor appears to be getting better lit the further down you travel, when you look around you can barely manage to see the door which you came from at your north, the south however is clearly visible, this is quite strange as from further north it was almost impossible to see the south end of the corridor, no-matter, it probably doesn't matter, or does it? There is a single door to your west, it is lying wide open.
+
+   A small pussy cat is wandering about your feet here.
+
+> s
+[ Junction In Corridor.                              Score: 7784  Moves: 122 ]
+You have arrived at a junction, there are four possibilities which you could take, one is north, two is east, three is west and the fourth is up. A small rickety ladder attenuates from the floor to a hole in the roof, a bright set of flashing lights can be seen in the hole.
+
+   A small pussy cat is wandering about your feet here.
+
+> e
+[ Store.                                             Score: 7784  Moves: 123 ]
+The room in which you are is the ship storage hold service room, this is where all of the fuses and the like are kept. This room is immensly tidy compared to the rest of the ship, not saying that the ship is tidy that is. A fluorescent light conducts all the light for this room.
+
+   On the east wall is a fuse box.
+   A small pussy cat is wandering about your feet here.
+
+> open box
+[ Store.                                             Score: 7784  Moves: 124 ]
+The BOX is now open.
+
+> place fuse in box
+[ Store.                                             Score: 7784  Moves: 125 ]
+You place the fuse into its place in the box.
+
+> w
+[ Junction In Corridor.                              Score: 7784  Moves: 126 ]
+You have arrived at a junction, there are four possibilities which you could take, one is north, two is east, three is west and the fourth is up. A small rickety ladder attenuates from the floor to a hole in the roof, a bright set of flashing lights can be seen in the hole.
+
+   A small pussy cat is wandering about your feet here.
+
+> w
+[ Hold.                                              Score: 7784  Moves: 127 ]
+This is the ships hold, it is a large storage hall, food, weapons, machines and all other types of paraphernalia can be found here. In the centre of all of the stock is a pile of boxs, they're shaped like a giant chair structure. Scattered about the floor in front of them are about thirty or so boxs which have been ripped open, their contents spilled out and half opened. The only exit from the dismal place is the door from which you entered, eastwards.
+
+A small pussy cat is wandering about your feet here. A male traveller is sitting on the pile of boxs.
+
+> remove card
+[ Hold.                                              Score: 7784  Moves: 128 ]
+You remove the CARD.
+
+> give card to traveller
+[ Hold.                                              Score: 7784  Moves: 129 ]
+"Thanks mate, I appreciate it, here's a guidance card that I nicked."
+
+> e
+[ Junction In Corridor.                              Score: 7784  Moves: 130 ]
+You have arrived at a junction, there are four possibilities which you could take, one is north, two is east, three is west and the fourth is up. A small rickety ladder attenuates from the floor to a hole in the roof, a bright set of flashing lights can be seen in the hole.
+
+   A small pussy cat is wandering about your feet here.
+
+> u
+[ Control Room.                                      Score: 7784  Moves: 131 ]
+This is the heart of the ship, the control room, all the ships operations are undertaken here, there are panels with flashing lights all around you, even on the roof, no, that's a mistake, those are disco lights. Small green aliens are operating all of the panels, they don't seem to be taking any notice of you, even when you try to communicate to them. Upon closer inspection you see that they can't hear you because they're wearing headphones and are listening to what seems to be Stock Aitken and Waterman's music, it is obvious that someone is trying to brain-wash them. There is one panel which sticks out like a sore thumb (I reason I describe it as sticking out like a sore thumb is because for some reason or another it has a bandage on it.), the control panel.
+
+ON the large panel you can see a large hole. A small pussy cat is wandering about your feet here.
+
+> open hole
+[ Control Room.                                      Score: 7784  Moves: 132 ]
+The HOLE is now open.
+
+> place card in hole
+[ Control Room.                                      Score: 7784  Moves: 133 ]
+You place the card into the slot, a low hum can be heard.
+
+> d
+[ Junction In Corridor.                              Score: 7784  Moves: 134 ]
+You have arrived at a junction, there are four possibilities which you could take, one is north, two is east, three is west and the fourth is up. A small rickety ladder attenuates from the floor to a hole in the roof, a bright set of flashing lights can be seen in the hole.
+
+   A small pussy cat is wandering about your feet here.
+
+> n
+[ Middle Of Corridor.                                Score: 7784  Moves: 135 ]
+The corridor appears to be getting better lit the further down you travel, when you look around you can barely manage to see the door which you came from at your north, the south however is clearly visible, this is quite strange as from further north it was almost impossible to see the south end of the corridor, no-matter, it probably doesn't matter, or does it? There is a single door to your west, it is lying wide open.
+
+   A small pussy cat is wandering about your feet here.
+
+> n
+[ Dark Corridor.                                     Score: 7784  Moves: 136 ]
+You find yourself standing at the start of a long dark corridor, the door which you enter this place from is to your east, the corridor extends to the south where it seems to branch off. A small light above you barely manages to show-up the walls around you, the light is almost absorbed into the darkness as though it had some physical presence where you are.
+
+   A small pussy cat is wandering about your feet here.
+
+> e
+[ West-End of Gangway.                               Score: 7784  Moves: 137 ]
+You are standing at the west end of a large gangway, when you over to the east you see where you started from, you also notice that it looks farther away than it actually is. There are two doors here, one to the north and the other to the west.
+
+   A small pussy cat is wandering about your feet here.
+
+> n
+[ Start Of Gangways.                                 Score: 7784  Moves: 138 ]
+The door from which you entered this location is to your south, the gangways lead west and east.
+
+   A small pussy cat is wandering about your feet here.
+
+> e
+[ Middle of Gangway..                                Score: 7784  Moves: 139 ]
+The gangway extends south, north and west to the entrance from here.
+
+   A small pussy cat is wandering about your feet here.
+
+> s
+[ South end of Gangway.                              Score: 7784  Moves: 140 ]
+It is tremendously dark in this are of the ship, you can just make out the gangway to the north and west.
+
+   A small pussy cat is wandering about your feet here.
+
+> w
+[ Junction.                                          Score: 7784  Moves: 141 ]
+There is a junction at this particular point in the gangway. It goes south, east or west. To the west you a can see light to the east is darkness.
+
+   A small pussy cat is wandering about your feet here.
+
+> s
+[ West end of Gap.                                   Score: 7784  Moves: 142 ]
+There is a large gap in the gangway here, the gangway leads north, you can see a small ladder leading down from here.
+
+   A small pussy cat is wandering about your feet here.
+
+> d
+[ Beneath Ladder.                                    Score: 7784  Moves: 143 ]
+The ladder leads up and an extension of the gangway leads east.
+
+   A small pussy cat is wandering about your feet here.
+
+> e
+[ East end of extension.                             Score: 7784  Moves: 144 ]
+The extension leads west and the ladder leads up, when you look down you notice that you cannot even see the bottom, perhaps it's because it's so dark, perhaps the bottom is too far down to see.
+
+   A small pussy cat is wandering about your feet here.
+
+> u
+[ East end of Gap.                                   Score: 7784  Moves: 145 ]
+You are standing at the east end of the gap, the ladder leads down and the gangway leads off to a dead end to your east.
+
+   A small pussy cat is wandering about your feet here.
+
+> e
+[ Dead End.                                          Score: 7784  Moves: 146 ]
+This area seems to be some type of miniature alter, a small shrine like object is directly in front of you, on the shrine is a golden cushion. The gangway goes off to the west.
+
+   There is a strange key on the ground.
+   A small pussy cat is wandering about your feet here.
+
+> get strange key
+[ Dead End.                                          Score: 7784  Moves: 147 ]
+You pick up the strange key.
+
+> w
+[ East end of Gap.                                   Score: 7784  Moves: 148 ]
+You are standing at the east end of the gap, the ladder leads down and the gangway leads off to a dead end to your east.
+
+   A small pussy cat is wandering about your feet here.
+
+> d
+[ East end of extension.                             Score: 7784  Moves: 149 ]
+The extension leads west and the ladder leads up, when you look down you notice that you cannot even see the bottom, perhaps it's because it's so dark, perhaps the bottom is too far down to see.
+
+   A small pussy cat is wandering about your feet here.
+
+> w
+[ Beneath Ladder.                                    Score: 7784  Moves: 150 ]
+The ladder leads up and an extension of the gangway leads east.
+
+   A small pussy cat is wandering about your feet here.
+
+> u
+[ West end of Gap.                                   Score: 7784  Moves: 151 ]
+There is a large gap in the gangway here, the gangway leads north, you can see a small ladder leading down from here.
+
+   A small pussy cat is wandering about your feet here.
+
+> n
+[ Junction.                                          Score: 7784  Moves: 152 ]
+There is a junction at this particular point in the gangway. It goes south, east or west. To the west you a can see light to the east is darkness.
+
+   A small pussy cat is wandering about your feet here.
+
+> e
+[ South end of Gangway.                              Score: 7784  Moves: 153 ]
+It is tremendously dark in this are of the ship, you can just make out the gangway to the north and west.
+
+   A small pussy cat is wandering about your feet here.
+
+> n
+[ Middle of Gangway..                                Score: 7784  Moves: 154 ]
+The gangway extends south, north and west to the entrance from here.
+
+   A small pussy cat is wandering about your feet here.
+
+> w
+[ Start Of Gangways.                                 Score: 7784  Moves: 155 ]
+The door from which you entered this location is to your south, the gangways lead west and east.
+
+   A small pussy cat is wandering about your feet here.
+
+> s
+[ West-End of Gangway.                               Score: 7784  Moves: 156 ]
+You are standing at the west end of a large gangway, when you over to the east you see where you started from, you also notice that it looks farther away than it actually is. There are two doors here, one to the north and the other to the west.
+
+   A small pussy cat is wandering about your feet here.
+
+> e
+[ Gangway.                                           Score: 7784  Moves: 157 ]
+The gangway on which you're standing extends to the east and west for quite some way. There is an open door to you north, a small sign is attached to the door, it reads:
+
+                                  HOLODECK 1
+               ENTER AT YOUR OWN RISK, REALITY IS NO-MORE REAL.
+
+   A small pussy cat is wandering about your feet here.
+
+> n
+[ Entrance to Forest Trail.                          Score: 7784  Moves: 158 ]
+You find yourself at the start of a forest trail, the small trodden grass path leads off to the east, to your south is the door through which you came into this world. All around you trees loom like sky-scrapers, their shadows fall on you making you feel obscelete and miniature in size.
+
+   A small pussy cat is wandering about your feet here.
+
+> d
+[ Outside Tower.                                     Score: 7784  Moves: 159 ]
+You go into the hole, you slide down a small tunnel for quite some time, you exit the tunnel at the edge of a cliff like place, you fall and arrive at a new location.......
+
+You are standing outside a large tower, to your west is an open door, it's just sitting there doing nothing. The tower is immensly large.
+
+   There is a coin slot beside the door.
+   There is a large door here. A small pussy cat is wandering about your feet here.
+
+> place coin in slot
+[ Outside Tower.                                     Score: 7784  Moves: 160 ]
+
+> open door
+[ Outside Tower.                                     Score: 7784  Moves: 161 ]
+The DOOR is now open.
+
+> e
+[ Pod.                                               Score: 6179  Moves: 162 ]
+You walk through the door and into a pod.
+
+The small pod has a seat in the centre and a small control panel beside it, the panel flashes wildly with small L.E.D.s. The pod door is to your west, when look through it you see that you can see the space ship and not the forest which you saw before.
+
+On the control panel you can see a blue switch. A small pussy cat is wandering about your feet here.
+
+> w
+[ Ship Main Deck.                                    Score: 6179  Moves: 163 ]
+You find yourself in the ships main control deck, the aliens who were once
+working at their controls and listening to music are now staring straight at
+you. One of the aliens advance to you and starts to talk........
+"You must now choose one of the pods, one of them takes you home, the others
+will eject you into deep space. We all hope you choose the correct one."
+The other aliens laugh and snigger for a while.
+"The choices you have are:
+POD1 --- EAST
+POD2 --- NORTHEAST
+POD3 --- NORTH
+POD4 --- WEST
+POD5 --- SOUTH
+
+I hope you like our little teeser!, by the way, each pod is identical."
+
+   A small pussy cat is wandering about your feet here.
+
+> w
+[ Pod4.                                              Score: 6179  Moves: 164 ]
+The small pod has a seat in the centre and a small control panel beside it, the panel flashes wildly with small L.E.D.s. The pod door is to your east.
+
+On the control panel you can see a red switch. A small pussy cat is wandering about your feet here.
+
+> flick switch
+You flick the switch, the supports which hold the pod in the ship release, the pod floats free of the ship, in about three hours you arrive on earth, amazingly you arrive just before your mother, isn't that a coincidence, you are saved, you played well.
+
+Your score is 6179 (out of 10000 possible). You have visited 54 locations (out of 77 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

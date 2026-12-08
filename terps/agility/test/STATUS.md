@@ -1,0 +1,111 @@
+# Walkthrough status
+
+Where each corpus game stands.  `harness/games.sh` carries the same status
+in a comment on each row.  WON rows end in the game's own win; PARTIAL rows
+stop at the furthest point reached and use an end-state marker (the final
+status line) instead of a win marker, so they still guard everything up to
+there; NOWIN games have no reachable win.
+
+## Not won yet
+
+| game | status | score | why |
+| --- | --- | --- | --- |
+| The Search for Princess Alandria | NOWIN | 40/200 | shareware build: CMD 12 forces EndGame at turn 30 (TurnsEquals 30); win (love alandria at forest, room 36) needs far more turns. Script plays 30 useful turns (snake, door symbols, hammer, pastor/torch, shovel) to the shareware end |
+| Grassy Knoll | PARTIAL | 610/715 | No WinGame; best ending (theater + jail with Dana). Hankerchief/Jackie hospital branch (+150) and "ask name" (+50, metacommand noun unparseable) not combined with this route. |
+| The World's Hardest Adventure | NOWIN | 80/450 | Annoyware joke game with no WinGame; every route dead-ends (tiger pit or dig/fog area, trapdoor in Small Low Room has no key). Best 80 = rug, key, painting, cane, rain-on-cups, dig, Hell bell; ends with quit. Random 1%/turn deaths after turn 30 dodged with 3 opening looks |
+| Klaustrophobia 2 | NOWIN | 0 | The game starts in the Restoration Room, which has no exits and no commands; the only way in is RESTORE START2. START2 was made from part 1's DONE1 save by INTER1.EXE, which is not in the corpus, and AGiliTy cannot load another game's save. Not playable on its own. The script just shows the Restoration Room. |
+| Klaustrophobia 3 | NOWIN | 0 | Same as part 2: it starts in the Restoration Room and needs START3, which INTER2.EXE made from part 2's DONE2 save. Not playable on its own. The script just shows the Restoration Room. |
+| Whatever We Decide to Call This Game | PARTIAL | 37/50 | No solution file; derived from dump. Win needs 50 points, but the Shrine (pot plant -> dried leaves -> toilet guard -> brass key -> car-park door/Volvo/sticker, 13 pts) is unreachable: all 8 "chop bushes" ChangePassageway commands have destination room 0 in the game data, so the passage is closed instead of opened. Looks like a game-data (or AGT 1.35 encoding) issue, not verified in the original RUN.EXE |
+| The Rift | NOWIN | 12/39 | Shareware trial: CMD 24 EndGame on entering room 21 (Hallway), which is the only way to the shuttle (WinGame CMD 49 unreachable) |
+| Dragons in Chocolate Land | PARTIAL | 241/? | work stopped mid-route |
+
+## Suspected AGiliTy bugs found along the way
+
+Notes written down while each route was derived. All were checked against the original runtimes; the verdicts and fixes are under "Bug confirmation" below. Hotel Notell, Hurry and PORK II now win, so their entries are gone.
+
+- **Creative Cooking 1.5**: max score; "talk to ynola" (bundled walkthrough) is ambiguous in AGiliTy (creature vs invisible stall noun with syn ynola; answering "ynola" re-asks), used "talk to woman"
+- **A Dudley Dilemma 3.0**: Full score. Party-animal token comes via AskQuestion so the 1.2 actor-command bug does not bite. RNG-tuned waits (round room, admin, master office, subway, tracks).
+- **The Elf's Christmas Adventure**: Suspected AGiliTy deviation: 'enter mirror' at the ice door (room 27) re-fires CMD17 (?Present mirror) because in_scope() counts flag nouns whose room flag is set, so CMD18 (return to bunkhouse) is unreachable; script drowns once (room 36) and resurrects to get back. Avoid cooler-warm and snowflake-melt penalties by dropping cooler in barn and winning within 10 turns of the flake.
+- **Elf Quest**: crown-room win (not the magic-word cheat ending); score is dynamic (counts things present/carried) so 2795 is not reachable; suspected bug: exec.c:1151 make_parserec(..,tmpcreat) result discarded -> creature name blank in "The  seems to be getting angrier."/"suddenly attacks" msgs
+- **Highe**: One blank line for HIT ANY KEY. Bills leave on the first command in the hallway while carrying Zorba Null. Blank creature names in "The  seems to be getting angrier" (AGiliTy bug)
+- **Klaustrophobia 2**: The game starts in the Restoration Room, which has no exits and no commands; the only way in is RESTORE START2. START2 was made from part 1's DONE1 save by INTER1.EXE, which is not in the corpus, and AGiliTy cannot load another game's save. Not playable on its own. The script just shows the Restoration Room.
+- **The Lost Stone Mansion 1.1**: WinGame via vault pyramid; leopard respawns randomly, shoot with "fire crossbow to leopard" (SHOOT x AT y is rewritten to built-in kill, no CMD 59 points); ducats too heavy (Wt 50) so skipped; blank creature names (exec.c make_parserec NULL bug)
+- **Mop and Murder**: Max Score 0 (no scoring). After Katz answers, his arrival scene and question repeat every turn while Cnt1 is on; only a wrong answer (CMD 2) turns Cnt1 off, so the script answers "harvey" once (sets Flg8) then a wrong answer. Looks like a game-logic quirk, not an engine bug
+- **Adventures in NMR II**: max score; BUG: hostile-creature messages print an empty name ("The  seems to be getting angrier.") - exec.c increment_turn() calls make_parserec(i+first_creat,tmpcreat) with tmpcreat==NULL and discards the result, so curr_creat_rec stays NULL (regressed in a1b8d6f02 "Update AGiliTy"); bundled SOLUTION.2 has the safe directions reversed (right 31, left 41, right 59 works)
+- **The Adventures of Peter Patzer**: max score; (side note: exec.c:1151 make_parserec(...,tmpcreat) discards result so hostile "angrier" msg prints empty creature name: "The  seems to be getting angrier." -- not in route)
+- **Quest for the Black Pearl**: Magic words (ykkviz/xanord/wresto/zivkky) never fire their CMDs in AGiliTy (all on DUMMY_VERB4 = MAGIC_WORD synonym list; only CMD 126 answers), so the gun cannot vanish and Smythe is killed by the built-in throw-knife path (-20). Two planned volcano deaths (rim, ash).
+- **Pastoral Pitfalls**: Win = QUIT in End of the Day after the 8 PM council. Score exceeds max because CMD 236 re-awards 10 for every second "tell kowalski" (game design). All other tasks done incl. Joe Patterson (needs >350 turns; idle in office) and homeless person (5%/turn on sidewalk). Driving needs "go to the X" (CMD headers carry X as both noun and object; bare "go X" gives sysmsg 185 - game data, not an interpreter bug).
+
+## No walkthrough yet
+
+- Querido (`querido`): crashes on load (NULL object in `get_adj` from `look_room` during `setup_game`); its description pointers read as garbage, so this looks like the format being misdetected ("AGT Version 1.2 (BIG)").  Also crashes after agt2agx.
+- CosmoServe (`cosmosrv/COSMOS.D$$`)
+- CosmoServe 1997 (`cosmos97/COSMOS.D$$`)
+- Shades of Gray (`soggy/SOGGY.D$$`)
+- Apprentice (`apprenti/APPRENTI.D$$`)
+- Adventure in Humongous Cave (`hugecave/HUGECAVE.D$$`)
+- Colossal Cave - The First Adventure (`firstadv/FIRSTADV.D$$`)
+- The Multi-Dimensional Thief (`mdthief1/THIEF.D$$`)
+- MST3K - Detective (`mst1agt/MST3K1.D$$`)
+- MST3K - A Fable (`mst3k2/MST3K2.D$$`)
+- A Fable (`fable/FABLE.D$$`)
+- Detective (`detect13/DETECT.D$$`)
+- The Jeweled Arena (`tja/TJA.D$$`)
+- Son of Stagefright (`sos/SOS.D$$`)
+- Sanity Clause (`clause/CLAUSE.D$$`)
+- Library (`library/LIBRARY.D$$`)
+- Adventures in Sherwood (`sherwood/SHERWOOD.D$$`)
+- Toho Academy (`toho/TOHO.D$$`)
+- TimeSquared (`tsquared/TSQUARED.D$$`)
+- Castle of the Alchemists (`alchemist/ALCHEMST.D$$`)
+- Sir Arthur (`arthur/ART.D$$`)
+- Cercla (`cercla/CERCLA.D$$`)
+- House 2 House (`hou2hou/HOU2HOU.D$$`)
+- Jack of Hartz (`joh/JOH.D$$`)
+- The Deadly Labyrinth (`labyrint/LAB.D$$`)
+- The Pyramids of Mars (`mars/MARS.D$$`)
+- Space Mule (`mule/MULE.D$$`)
+- Oceana (`oceana/OCEANA.D$$`)
+- Shape Shifter Adventure (`shifter/!SHIFTER.D$$`)
+- Sir Guy Gallant and the Deadly Warning (`sirguy/GALLANT.AGX`)
+- Storms I (`storms/STORMS.D$$`)
+- Tamoret (`tamoret/TAMORET.D$$`)
+- Escape from Tarabithia (`tarab_sw/TARABITH.D$$`)
+- The Adventure of Tark Simmons (`tark/TARK.D$$`)
+- Witchfinder (`witch/WFINDER.D$$`)
+- Wraith Blaster (`wraith/WB.D$$`)
+
+## Bug confirmation (2026-12-07, original DOS runtimes in DOSBox)
+
+Checked against the original runtimes: AGT 1.35 RUN.EXE with a purpose-built test game (TESTA.*), the games' own RUN.EXE or MRUN.EXE, and the AGT 1.7 Pascal source. The test game needed more than 300 characters of description text. With less, agtread.c's encryption sniffer takes it for AGT12 and garbles it.
+
+| Suspect | Original | AGiliTy | Verdict and cause |
+| --- | --- | --- | --- |
+| Together, noun inside an open container | YES | NO | Confirmed: token.c case 29 |
+| FIRE SLINGSHOT AT BALLOON metacommand | Matched as written | Matched the swapped "FIRE BALLOON WITH SLINGSHOT" | Confirmed: parser.c SHOOT/FIRE rewrite (Hurry, Lost Stone) |
+| SendAllToRoom with a worn hat | Hat stays worn | Hat moved to the room | Confirmed: token.c case 1051 (Hotel) |
+| "CHARLEY, YELL" with one actor command | Matched | "The charley doesn't want to." | Confirmed: scan_for_actor off-by-one in metacommand.c (Dudley 1.2) |
+| TURN ANY -> ReDirectTo PUT ROCK IN $NOUN$ | Expanded | "You don't have that." | Confirmed: metacommand.c expand_redirect `aver<AGT15` gate. Without the gate, PORK II gets past the escalator (score 25 -> 35) |
+| Creature name blank in messages | - | - | Confirmed regression: exec.c passes a NULL parse_rec to make_parserec (Gargoyle has `&tmpcreat`) |
+| Elf's Christmas: "enter mirror" at the ice door | Back to the Bunkhouse (CMD18) | Re-fires CMD17 and stays at the ice door | Confirmed (MRUN.EXE): object.c in_scope counts the bureau mirror (noun 300, flag 9) as present because room 27 has flag 9 set, so `?Present 300` passes. AGT 1.7 Present is Is_Visible(location only) |
+| Squynchia: "climb up the tree", "climb down tree" | "You climb up the tree." / "...make it to the ground safely." | "What up?" / "What drawbridge?" | Confirmed (squyn15 RUN.EXE). AGT 1.7 parse.pa4 tries word 2 as a real noun and otherwise treats a preposition there as VERB PREP NOUN. AGiliTy's parse_noun takes "up" as a direction noun (D_INTERN) and "down" as the drawbridge's adjective, so the pre-Magx VERB PREP NOUN conversion (lnoun empty) never fires |
+| Black Pearl magic words | - | - | Refuted: game data |
+| the-game ChangePassageway 0 | - | - | Refuted: game data (loc 0 closes the passage, as in AGT 1.7) |
+| Creative Cooking "ynola" | - | - | Refuted: the 1.5 data made "ynola" a synonym of the stall (noun 332). AGX has no other runtime |
+| Header-only noun (Grassy Knoll "ASK NAME" at Pergolas) | Matched: "His name is Abraham Zapruder..." (the game's own MRUN.EXE 1.56) | "I don't understand the word 'name' as a noun." | Confirmed: parser.c parse_noun now accepts a word as a noun when it appears in a COMMAND header and names nothing else. The 1.35 compiler rejects such games, so it can't build a test game for this |
+
+All confirmed bugs are fixed (2026-12-08), and the affected goldens are re-blessed:
+- metacommand.c: scan_for_actor bounds; expand_redirect without the pre-1.5 gate.
+- token.c: Together resolves through open containers; SendAllToRoom leaves worn items; Present uses scope without the flag nouns (in_scope_noflag, object.c).
+- exec.c: the creature-anger message uses a real parse_rec.
+- parser.c: the SHOOT/FIRE AT swap is gone; pre-Magx `<verb> <word> <noun>` is tried with the word as a preposition; header-only nouns.
+- os_glk.c: short indented list lines keep their line breaks (Eli).
+
+Results:
+- Hurry wins 430/450.
+- Hotel Notell wins 200/200.
+- Dudley 1.2 wins 200/200.
+- Spatent wins at 217/254, the game's ceiling.
+- Cliff Diver 1 wins 450/450.
+- PORK II wins 100/100.
+- Pilot's script takes the candy out of the worn pocket.

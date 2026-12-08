@@ -1,0 +1,64 @@
+
+
+get key
+unlock mailbox with key
+open mailbox
+get gun
+n
+get horseshoe
+d
+n
+get poison
+s
+s
+attack beast with horseshoe
+n
+w
+get crowbar
+n
+get flashlight
+s
+s
+w
+w
+get paper
+w
+get salt
+u
+attack slug with salt
+unlock chest with crowbar
+open chest
+get dirt
+n
+attack rat with poison
+d
+n
+attack butler with dirt
+e
+w
+w
+n
+get juice
+e
+get pan
+w
+n
+attack artist with pan
+n
+s
+n
+ne
+attack bug with juice
+w
+n
+u
+s
+ne
+s
+s
+attack burglar with crowbar
+s
+s
+attack barbarith with gun
+e
+q

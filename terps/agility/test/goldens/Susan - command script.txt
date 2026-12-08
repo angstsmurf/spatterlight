@@ -1,0 +1,65 @@
+
+
+s
+s
+s
+s
+u
+s
+open dresser
+get flashlight
+light flashlight
+n
+d
+n
+open refrigerator
+get cola
+s
+w
+n
+n
+e
+open dumpster
+get crowbar
+w
+s
+s
+s
+e
+e
+s
+se
+w
+lift timber
+d
+get $20 bill
+u
+ne
+n
+s
+e
+buy condom
+w
+n
+w
+nw
+nw
+d
+d
+push bell
+buy third locket
+w
+u
+n
+u
+w
+w
+n
+n
+n
+e
+give cola
+kiss susan
+give third locket
+wear condom
+kiss susan

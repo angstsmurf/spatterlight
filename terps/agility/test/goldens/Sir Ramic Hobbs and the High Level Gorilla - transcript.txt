@@ -1,0 +1,1506 @@
+
+Loading game...
+
+               ╔════════════════════════════════════════════╗
+               ║                                            ║
+               ║ Sir Ramic Hobbs and the High Level Gorilla ║
+               ║                                            ║
+               ║            by Gil Williamson               ║
+               ║                                            ║
+               ║            1st December 1989               ║
+               ║                                            ║
+               ╚════════════════════════════════════════════╝
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+                     .........Hello!  Are you awake?
+
+Thank goodness for that.   I thought you were a goner this time. Just in case you've forgotten,  you are Sir Ramic Hobbs,  Knight Errant.  It really WAS an error to come out on this Quest.
+
+I am your guide.  My name is Prang,  Wizard Prang.  I'll try  to keep you up-to-date with what's going on by means of disembodied voice, a technique I learned from the Flying Sorceror, Ufo Snafu. I once had a body, just like yours... well, not JUST like yours.. until I offended Sir Kewler Stairs, who disembodied me with  one blow of his handy mace.  Still, I make myself useful.
+
+[Press any key...]
+
+[ Smelly Cave                                             Score: 0  Moves: 0 ]
+  You are in an extremely smelly cave.   The floor slopes  steeply
+  from West down to East. There is a faint glow from below, whence
+  the smell appears to be emanating, and a rather  brighter  light
+  from above.  The floor is slippery.
+     There is an ornate sword here.
+     There is a round peg here.
+     There's a signed agreement here.
+     There is a curious flute here.
+     There's a grubby manual here.
+     There is a rather untidy owl here.
+     ============
+
+> look
+[ Smelly Cave                                             Score: 0  Moves: 1 ]
+  You are in an extremely smelly cave.   The floor slopes  steeply
+  from West down to East. There is a faint glow from below, whence
+  the smell appears to be emanating, and a rather  brighter  light
+  from above.  The floor is slippery.
+     There is an ornate sword here.
+     There is a round peg here.
+     There's a signed agreement here.
+     There is a curious flute here.
+     There's a grubby manual here.
+     There is a rather untidy owl here.
+     ============
+
+> w
+[ Precipitous Ledge                                       Score: 0  Moves: 2 ]
+  You are standing on a precipitous ledge above what is called 'an
+  aching void'.  You're not quite sure whether the void aches more
+  than your head.   A long way below,  to the West,  you can see a
+  castle  on the shore of the Sunless Sea, which stretches off  to
+  the South.   Round to your left,  far below,  at the foot of the
+  Midden, the River Alf steams (yes, steams) into the sea.  Behind
+  you, to the East, is a cave.   A path sneaks North, through some
+  bushes.
+     There's a wooden fence in front of you.
+     ============
+
+> get fence
+[ Precipitous Ledge                                       Score: 0  Moves: 3 ]
+You pick up the wooden fence.
+
+> n
+[ Vantage Point                                           Score: 0  Moves: 4 ]
+  From this high and windy vantage point, you can see miles to the North
+  and  West.   To the North,  the Khan's pleasure dome  is  occasionally
+  visible  through squalls of rain,  beyond forests ancient as the hills
+  (it says here).
+  Far below and to one side, you can see a ledge with a grove of bamboo.
+  To the West, Baron Doar's castle guards the only road to the  pleasure
+  dome.
+  What a pity you're going to have to walk all that distance, Sir Ramic..
+  .. if you ever get down from this rock, that is.
+  A narrow path goes South, through some bushes.   There are some  steps
+  leading upwards.
+     ============
+
+> u
+[ Tunnel Entrance                                         Score: 0  Moves: 5 ]
+  You are at the entrance to what has once been a mine. Rails lead
+  East  into the tunnel.   The only other way is back down to  the
+  vantage point.
+     ============
+
+> e
+[ Tunnel                                                  Score: 0  Moves: 6 ]
+  You are in the tunnel. There is a light at the end of the tunnel.
+  With your luck,  it's an oncoming train!   Just East of you here,
+  there  is a gap in the tunnel floor,  though the  rails  continue
+  across  the gap.   Water cascades from the ceiling into this gap,
+  and disappears with a loud roar.
+  The gap is too wide to jump across, and the rails look slippery.
+     There is a strange-looking bat here.
+     ============
+
+> get bat
+[ Tunnel                                                  Score: 0  Moves: 7 ]
+You pick up the strange-looking bat.
+
+> drop fence
+[ Workshop                                                Score: 1  Moves: 8 ]
+  The fence falls neatly into the gap, spanning the rails.
+
+  Big Deal.
+
+What Now? EAST
+
+OH NO! Don't do it! Good God, man.  You're in no condition to walk across that gap.
+
+Well... you made it, but I wouldn't advise going back, as the fence has fallen down into the torrent.
+
+  You are in a well-lit workshop.   I know this is going to seem  a
+  little anachronistic to you,  Sir Ramic,  but there is an ancient
+  Chinese steam locomotive parked at the East end of the workshop.
+  To the West, out in the tunnel, you can hear water cascading into
+  the gap in the tunnel floor.
+     There's a set of blue denim overalls hanging here,
+        and a patch pocket
+     ============
+
+> open pocket
+[ Workshop                                                Score: 1  Moves: 9 ]
+You have opened the pocket.
+Inside, you see the following:
+     There's a length of wire here.
+     There's a piece of chalk
+
+> get wire
+[ Workshop                                               Score: 1  Moves: 10 ]
+You pick up the stiff wire.
+
+> get chalk
+[ Workshop                                               Score: 1  Moves: 11 ]
+You pick up the white chalk.
+
+> e
+[ Locomotive                                             Score: 1  Moves: 12 ]
+  You are in the cab of an Ancient Chinese Steam Locomotive.
+     There is a square peg here.
+     There's a lever in the shape of a dragon,
+     a stick with a horse's head handle,
+     and a golden knob.
+     There's also a plaque containing written instructions.
+     ============
+
+> get peg
+[ Locomotive                                             Score: 1  Moves: 13 ]
+You pick up the square peg.
+
+> turn knob
+[ Locomotive                                             Score: 1  Moves: 14 ]
+  H I S S ! ..... C R E A K ! .... The locomotive rocks gently.
+
+> push stick
+[ Locomotive                                             Score: 1  Moves: 15 ]
+There is a satisfactory clank from under your feet. The stick returns to its start position.  Everything loose rattles.
+
+> pull lever
+[ Tunnel Entrance                                        Score: 1  Moves: 16 ]
+The locomotive jerks into immediate motion, and you fall down in the cab. A liberal dousing from the cascade of water as you pass through  it  revives you in time to see the end  of  the  tunnel approaching with alarming rapidity.
+
+What Now? JUMP!
+
+A wise plan.  The locomotive stops abruptly, depositing you on the ground, and recedes back up the tunnel.
+
+  You are at the entrance to what has once been a mine. Rails lead
+  East  into the tunnel.   The only other way is back down to  the
+  vantage point.
+     ============
+
+> d
+[ Vantage Point                                          Score: 1  Moves: 17 ]
+  From this high and windy vantage point, you can see miles to the North
+  and  West.   To the North,  the Khan's pleasure dome  is  occasionally
+  visible  through squalls of rain,  beyond forests ancient as the hills
+  (it says here).
+  Far below and to one side, you can see a ledge with a grove of bamboo.
+  To the West, Baron Doar's castle guards the only road to the  pleasure
+  dome.
+  What a pity you're going to have to walk all that distance, Sir Ramic..
+  .. if you ever get down from this rock, that is.
+  A narrow path goes South, through some bushes.   There are some  steps
+  leading upwards.
+     ============
+
+> s
+[ Precipitous Ledge                                      Score: 1  Moves: 18 ]
+  You are standing on a precipitous ledge above what is called 'an
+  aching void'.  You're not quite sure whether the void aches more
+  than your head.   A long way below,  to the West,  you can see a
+  castle  on the shore of the Sunless Sea, which stretches off  to
+  the South.   Round to your left,  far below,  at the foot of the
+  Midden, the River Alf steams (yes, steams) into the sea.  Behind
+  you, to the East, is a cave.   A path sneaks North, through some
+  bushes.
+     ============
+
+> e
+[ Smelly Cave                                            Score: 1  Moves: 19 ]
+  You are in an extremely smelly cave.   The floor slopes  steeply
+  from West down to East. There is a faint glow from below, whence
+  the smell appears to be emanating, and a rather  brighter  light
+  from above.  The floor is slippery.
+     There is an ornate sword here.
+     There is a round peg here.
+     There's a signed agreement here.
+     There is a curious flute here.
+     There's a grubby manual here.
+     There is a rather untidy owl here.
+     ============
+
+> get all
+[ Smelly Cave                                            Score: 1  Moves: 20 ]
+You pick up the ornate sword.
+You pick up the round peg.
+You pick up the signed agreement.
+You pick up the curious flute.
+You pick up the grubby manual.
+
+> i
+[i -> inventory]
+[ Smelly Cave                                            Score: 1  Moves: 21 ]
+You're carrying:
+   ornate sword
+   square peg
+   round peg
+   stiff wire
+   white chalk
+   signed agreement
+   strange-looking bat
+   curious flute
+   grubby manual
+You're wearing:
+   steel helmet
+   suit of armour
+
+> e
+[ Bear Lair (West)                                       Score: 1  Moves: 22 ]
+  This is where the smell was coming from,  all right.   There are
+  piles of it on the floor.   The inhabitant of this cave  doesn't
+  do it in the woods.   The cave where you woke up is to the West.
+  The main part of the Bear Lair is East of here.
+     There is a round hole in the wall at shoulder height.
+     ============
+
+> put square peg in hole
+[ Bear Lair (West)                                       Score: 1  Moves: 23 ]
+You place the peg in the hole.
+
+> turn square peg
+[ Bear Lair (West)                                       Score: 1  Moves: 24 ]
+  There seems to be a bear moving around in the bear lair.
+
+  As you turn the peg in the round hole, the lights go out.
+
+  After a short pause, you hear a terrified bellow from the cave below.
+
+  ...EXIT BEAR, PURSUED BY GRUE....
+
+You feel the rough fur of the bear brush past you as he makes for the light above.
+
+  .....
+  A few seconds later, the light goes on again.
+
+> turn square peg
+[ Bear Lair (West)                                       Score: 1  Moves: 25 ]
+  As you turn the peg in the round hole, the lights go out.
+
+  .....
+  A few seconds later, the light goes on again.
+
+> e
+[ Bear Lair (East)                                       Score: 2  Moves: 26 ]
+  To the West, the cave continues upwards. A flight of ill-carved
+  stone steps leads downwards to the South. To the East, a golden
+  light and the sound of running water emanate from a cave-mouth.
+     ============
+
+> e
+[ Golden Pond (w)                                        Score: 2  Moves: 27 ]
+  You are standing on the Western shore of a beautiful subterranean
+  lake.   A vaguely familiar cascade of water pours from the  domed
+  ceiling into the centre of the pond.
+  There is a whirlpool in the centre of the pond, where the falling
+  water throws up splashes of gold.
+  There is no path round the edge of the pond.
+  Behind you, to the West, is the bear lair.
+     Some kind of vessel is drifting far out of reach on the pond.
+     There's a can of paint here.
+     ============
+
+> get paint
+[ Golden Pond (w)                                        Score: 2  Moves: 28 ]
+You pick up the can of paint.
+
+> w
+[ Bear Lair (East)                                       Score: 2  Moves: 29 ]
+  To the West, the cave continues upwards. A flight of ill-carved
+  stone steps leads downwards to the South. To the East, a golden
+  light and the sound of running water emanate from a cave-mouth.
+     ============
+
+> s
+[ Stepped Cave                                           Score: 2  Moves: 30 ]
+  You  are standing at a strange angle,  because these steps  are
+  uneven.  This is a picturesque stairway. It comes down from the
+  North,  and continues South,  curving round to the left in  the
+  middle distance.
+  A corridor leads East from here.  It appears clear and  smooth,
+  but it curves and dips.
+     ============
+
+> e
+[ Corridor                                               Score: 2  Moves: 31 ]
+  You are in a long, twisting,  largely East-West corridor.   To the
+  East, you can hear running water.   To the West,  you can just see
+  a flight of steps crossing the end of the corridor.
+     ============
+
+> e
+[ Golden Pond (n)                                        Score: 2  Moves: 32 ]
+  You are standing on the Northern shore of a beautiful subterranean
+  lake. A cascade of water pours from the ceiling into the centre of
+  the pond.
+  There is a whirlpool in the centre of the pond, where the falling
+  water throws up splashes of gold.
+  There is no path round the edge of the pond.
+  Behind you, to the North, is a corridor.
+     A rowing boat has drifted up against some rocks nearby.
+     ============
+
+> embark
+[ Pond (n)- in boat                                      Score: 2  Moves: 33 ]
+  You are drifting in the boat next to the North shore of Golden Pond.
+  To the South, you can see a menacing whirlpool.   On the Eastern and
+  Western shores of Golden Pond are cave entrances.
+  Because of the whirlpool,  the boat tends to drift in a circle round
+  the pond.  This isn't helping your head, I know.
+  You could probably disembark if necessary.
+     ============
+
+> use bat
+[ Pond (e)- in boat                                      Score: 3  Moves: 34 ]
+What a good idea! I KNEW that bat was going to come in useful! Using it as a paddle is perfect.
+
+  You are in the boat, close to the Eastern shore of Golden Pond.
+     ============
+
+> disembark
+[ Golden Pond (e)                                        Score: 3  Moves: 35 ]
+  You are on the Eastern shore of Golden Pond.  Behind you, to the East,
+  is a strange little room.
+  The boat is nearby, lodged against some rocks.  Having no alternative,
+  the whirlpool whirls.
+  There is no way round the perimeter of the Pond.
+     A rowing boat has drifted up against some rocks nearby.
+     ============
+
+> e
+[ Small Cell                                             Score: 3  Moves: 36 ]
+  You are in a small cell with a corridor opening to the West.
+     There is a square hole in the wall at shoulder height.
+     You are standing on an iron grating.
+     ============
+
+> put round peg in hole
+[ Small Cell                                             Score: 3  Moves: 37 ]
+You place the peg in the hole.
+
+> turn round peg
+[ Small Cell                                             Score: 4  Moves: 38 ]
+Something really wierd happens...  The little cell shakes a little, then the floor of the tunnel to the West starts to rise, and closes the West entrance with a metal plate. Simultaneously, a gap appears at  the base of the East wall,  which gradually enlarges to show  a tunnel leading East.   At the base of the West wall,  a catflap has appeared.  There's probably an easier way to describe it, actually.
+
+  You are in a small cell with a corridor opening to the East.
+     There is a tiny catflap in the West wall of the elevator.
+     There is a rectangular hole in the wall at shoulder height.
+     You are standing on an iron grating.
+     ============
+
+> open catflap with wire
+[ Small Cell                                             Score: 4  Moves: 39 ]
+You have opened the catflap with the wire.
+Inside, you see the following:
+     There is a rusty key here.
+
+> get key
+[ Small Cell                                             Score: 4  Moves: 40 ]
+You pick up the rusty key.
+
+> put round peg in hole
+[ Small Cell                                             Score: 4  Moves: 41 ]
+  Snap!
+  The  catflap has closed suddenly,  and the fright has loosened  your grip. The little bent wire has fallen through the bars in the floor.
+  BUTTERFINGERS!
+
+You place the peg in the hole.
+
+> turn round peg
+[ Small Cell                                             Score: 4  Moves: 42 ]
+I  think you're ready for the easy explanation now.   The  elevator rises.  The Eastern exit is closed, the Western is revealed.
+
+  Going up..
+
+  You are in a small cell with a corridor opening to the West.
+     There is a square hole in the wall at shoulder height.
+     You are standing on an iron grating.
+     ============
+
+> w
+[ Golden Pond (e)                                        Score: 4  Moves: 43 ]
+  You are on the Eastern shore of Golden Pond.  Behind you, to the East,
+  is a strange little room.
+  The boat is nearby, lodged against some rocks.  Having no alternative,
+  the whirlpool whirls.
+  There is no way round the perimeter of the Pond.
+     A rowing boat has drifted up against some rocks nearby.
+     There is a rather untidy owl here.
+     ============
+
+> embark
+[ Pond (e)- in boat                                      Score: 4  Moves: 44 ]
+  You are in the boat, close to the Eastern shore of Golden Pond.
+     ============
+
+> use bat
+[ Pond (n)- in boat                                      Score: 4  Moves: 45 ]
+  Using the bat, you have now paddled round to the North again.
+
+  You are drifting in the boat next to the North shore of Golden Pond.
+  To the South, you can see a menacing whirlpool.   On the Eastern and
+  Western shores of Golden Pond are cave entrances.
+  Because of the whirlpool,  the boat tends to drift in a circle round
+  the pond.  This isn't helping your head, I know.
+  You could probably disembark if necessary.
+     ============
+
+> disembark
+[ Golden Pond (n)                                        Score: 4  Moves: 46 ]
+  You are standing on the Northern shore of a beautiful subterranean
+  lake. A cascade of water pours from the ceiling into the centre of
+  the pond.
+  There is a whirlpool in the centre of the pond, where the falling
+  water throws up splashes of gold.
+  There is no path round the edge of the pond.
+  Behind you, to the North, is a corridor.
+     A rowing boat has drifted up against some rocks nearby.
+     ============
+
+> n
+[ Corridor                                               Score: 4  Moves: 47 ]
+  You are in a long, twisting,  largely East-West corridor.   To the
+  East, you can hear running water.   To the West,  you can just see
+  a flight of steps crossing the end of the corridor.
+     ============
+
+> w
+[ Stepped Cave                                           Score: 4  Moves: 48 ]
+  You  are standing at a strange angle,  because these steps  are
+  uneven.  This is a picturesque stairway. It comes down from the
+  North,  and continues South,  curving round to the left in  the
+  middle distance.
+  A corridor leads East from here.  It appears clear and  smooth,
+  but it curves and dips.
+     ============
+
+> d
+[ The 539 Steps                                          Score: 4  Moves: 49 ]
+  You are at the foot of the 539 steps.  The steps stretch up to the West.
+     There is an iron gate here.  It leads to another room to the East.
+     ============
+
+> open gate with key
+[ The 539 Steps                                          Score: 4  Moves: 50 ]
+You have opened the gate with the key.
+
+> e
+[ Waiting Room                                           Score: 4  Moves: 51 ]
+  This is the waiting room of a veterinary surgeon.  Behind you, to
+  the West, are the 539 steps.
+     There is a doormat here.
+     There is a wicker basket here.
+     There's a magazine rack on the floor.
+        There's a dog-eared magazine here.
+     There is a faded yellow notice on the wall.
+     There is a catflap in the East wall.
+     There is a featureless door on the South wall.
+     Sir Fritz Tenshun is here.
+     ============
+
+> drop key
+[ Waiting Room                                           Score: 4  Moves: 52 ]
+You drop the key.
+
+> slide door
+[ Waiting Room                                           Score: 4  Moves: 53 ]
+  The door slides easily across.
+
+> get basket
+[ Waiting Room                                           Score: 4  Moves: 54 ]
+You pick up the wicker basket.
+
+> use mat
+[ Waiting Room                                           Score: 4  Moves: 55 ]
+  Sir Fritz:  I'm so worried about the basket!
+
+  You are now on the mat.  Thank you for wiping your feet.
+
+> play flute
+[ Rocky Shore                                            Score: 5  Moves: 56 ]
+  Pipe down, for pity's sake.
+
+The scenery becomes a blur (well, MORE of a blur, really) as the mat transports you at top speed.
+
+  You are among some incredibly sharp rocks,  next to the Sunless Sea.
+  The waves are crashing up here, and water is running off everything.
+  Far above, up the cliffs, is a bamboo grove.
+  The rocks stretch monotonously off to the West.
+     There is a doormat here.
+     Sir Fritz Tenshun is here.
+     ============
+
+> use paint
+[ Rocky Shore                                            Score: 5  Moves: 57 ]
+  Yes, I see.  You are daubing a nearby rock.
+
+> u
+[ Bamboo Grove                                           Score: 5  Moves: 58 ]
+  You can't do that from the mat, I'm afraid.
+
+  OK.  Now you're no longer on the mat.
+
+  This is a pleasant spot, if a little windy.  The grove is on a ledge
+  part way up the Northern cliffs of the Midden.
+  The only way back to the beach is by a winding path to the West.  All
+  other directions are suicide.
+     There is a lot of tall bamboo growing here.
+     There is cut bamboo lying here.
+     Sir Fritz Tenshun is here.
+     ============
+
+> get cut bamboo
+[ Bamboo Grove                                           Score: 5  Moves: 59 ]
+You pick up the cut bamboo.
+
+> w
+[ Rocky Shore                                            Score: 5  Moves: 60 ]
+  You are among some incredibly sharp rocks,  next to the Sunless Sea.
+  The waves are crashing up here,  and you are getting thoroughly  wet
+  to no purpose.
+  Sharp rocks stretch off to East and West.
+     Sir Fritz Tenshun is here.
+     ============
+
+> e
+[ Rocky Shore                                            Score: 5  Moves: 61 ]
+  You are among some incredibly sharp rocks,  next to the Sunless Sea.
+  The waves are crashing up here, and water is running off everything.
+  Far above, up the cliffs, is a bamboo grove.
+  The rocks stretch monotonously off to the West.
+     There is a doormat here.
+     There is a slowly fading paint stain on a rock near the mat.
+     Sir Fritz Tenshun is here.
+     ============
+
+> use mat
+[ Rocky Shore                                            Score: 5  Moves: 62 ]
+  You are now on the mat.  Thank you for wiping your feet.
+
+> play flute
+[ Mountain Top                                           Score: 5  Moves: 63 ]
+  Final Score:- Bach 22 : Sir Ramic Hobbs 0.
+
+The scenery becomes a blur (well, MORE of a blur, really) as the mat transports you at top speed.
+
+  ZZZZZAAAAAAPPPPP!  Wow! Your poor aching head!
+
+  You seem to have become short of breath.
+
+  This  is the top of a mountain whose height I estimate at some 22000
+  feet. It is probably V1, the highest of the Royal Vanadium Mountains
+  and it is cold. The ground is covered in ice.  The wind is powerful,
+  and contains particles of hail.  You are having even more difficulty
+  than usual in breathing.
+  The view from here itself would be breathtaking, were it not for the
+  cloud which streams past in the wind.
+     There is a doormat here.
+     Sir Fritz Tenshun is here.
+     There is an abdominal snowman here.
+     There is a trussed-up sherpa lying on the snow.
+     ============
+
+> open basket
+[ Mountain Top                                         Score: 105  Moves: 64 ]
+Will you NEVER learn?  A huge snake has sprung out of the basket. It seems rather hostile.
+
+However,  at the sight of the snake, the Abdominal Snowman turns a pale shade of green, makes high-pitched gibbering noises, and runs in an undignified fashion into the mist.   The snake follows  with every appearance of enthusiasm, while Sir Fritz,  after a glare at you,  pulls  a portable snow suit from his  pocket,  dons it,  and stalks off in pursuit.
+
+You have opened the basket.
+Inside, you see the following:
+   pair of trousers
+   irish trouser ferret
+
+> untie sherpa
+[ Mountain Top                                         Score: 105  Moves: 65 ]
+  You can't do that from the mat, I'm afraid.
+
+  OK.  Now you're no longer on the mat.
+
+You untie the sherpa.  He seems deeply grateful, and bounds off over the ice, leaving the string in a ball on the snow.
+
+> get string
+[ Mountain Top                                         Score: 105  Moves: 66 ]
+You pick up the ball of string.
+
+> use mat
+[ Mountain Top                                         Score: 105  Moves: 67 ]
+  You are now on the mat.  Thank you for wiping your feet.
+
+> play flute
+[ High Level Gorilla's place.                          Score: 105  Moves: 68 ]
+  Final Score:- Bach 22 : Sir Ramic Hobbs 0.
+
+The scenery becomes a blur (well, MORE of a blur, really) as the mat transports you at top speed.
+
+  ZZZZZAAAAAAPPPPP!  Wow! Your poor aching head!
+
+  You seem to have become short of breath.
+
+  This is a most luxurious place, perfumed delicately and carpeted
+  with soft silk rugs and cushions. The huge windows show majestic
+  views in all directions.
+     There is a doormat here.
+     There's a note here.
+     There's an empty bottle here.
+     The High Level Gorilla is lying full length across the cushions.
+     ============
+
+> play flute
+[ Broom Cupboard                                       Score: 106  Moves: 69 ]
+  Final Score:- Bach 22 : Sir Ramic Hobbs 0.
+
+The scenery becomes a blur (well, MORE of a blur, really) as the mat transports you at top speed.
+
+  ZZZZZAAAAAAPPPPP!  Wow! Your poor aching head!
+
+  You seem to have become short of breath.
+
+  This seems to be a broom cupboard, though there are no brooms in
+  residence right now.
+     There is a doormat here.
+     There is a cobweb-encrusted light on the ceiling.
+     ============
+
+> leave
+[ Waiting Room                                         Score: 106  Moves: 70 ]
+  You can't do that from the mat, I'm afraid.
+
+  OK.  Now you're no longer on the mat.
+
+  This is the waiting room of a veterinary surgeon.  Behind you, to
+  the West, are the 539 steps.
+     There's a magazine rack on the floor.
+        There's a dog-eared magazine here.
+     There is a faded yellow notice on the wall.
+     There is a catflap in the East wall.
+     There is a rusty key here.
+     There is a featureless door on the South wall.
+     ============
+
+> get ferret
+[ Waiting Room                                         Score: 106  Moves: 71 ]
+You pick up the irish trouser ferret.
+
+> get magazine
+[ Waiting Room                                         Score: 106  Moves: 72 ]
+You pick up the dog-eared magazine.
+
+> drop basket
+[ Waiting Room                                         Score: 106  Moves: 73 ]
+You drop the basket.
+
+> w
+[ The 539 Steps                                        Score: 106  Moves: 74 ]
+  You are at the foot of the 539 steps.  The steps stretch up to the West.
+     There is an iron gate here.  It leads to another room to the East.
+     ============
+
+> u
+[ Stepped Cave                                         Score: 106  Moves: 75 ]
+  You  are standing at a strange angle,  because these steps  are
+  uneven.  This is a picturesque stairway. It comes down from the
+  North,  and continues South,  curving round to the left in  the
+  middle distance.
+  A corridor leads East from here.  It appears clear and  smooth,
+  but it curves and dips.
+     ============
+
+> e
+[ Corridor                                             Score: 106  Moves: 76 ]
+  There seems to be a bear moving around in the bear lair.
+
+  You are in a long, twisting,  largely East-West corridor.   To the
+  East, you can hear running water.   To the West,  you can just see
+  a flight of steps crossing the end of the corridor.
+     ============
+
+> e
+[ Golden Pond (n)                                      Score: 106  Moves: 77 ]
+  You are standing on the Northern shore of a beautiful subterranean
+  lake. A cascade of water pours from the ceiling into the centre of
+  the pond.
+  There is a whirlpool in the centre of the pond, where the falling
+  water throws up splashes of gold.
+  There is no path round the edge of the pond.
+  Behind you, to the North, is a corridor.
+     A rowing boat has drifted up against some rocks nearby.
+     ============
+
+> embark
+[ Pond (n)- in boat                                    Score: 106  Moves: 78 ]
+  You are drifting in the boat next to the North shore of Golden Pond.
+  To the South, you can see a menacing whirlpool.   On the Eastern and
+  Western shores of Golden Pond are cave entrances.
+  Because of the whirlpool,  the boat tends to drift in a circle round
+  the pond.  This isn't helping your head, I know.
+  You could probably disembark if necessary.
+     ============
+
+> use bat
+[ Pond (e)- in boat                                    Score: 106  Moves: 79 ]
+What a good idea! I KNEW that bat was going to come in useful! Using it as a paddle is perfect.
+
+  You are in the boat, close to the Eastern shore of Golden Pond.
+     There is a rather untidy owl here.
+     ============
+
+> disembark
+[ Golden Pond (e)                                      Score: 106  Moves: 80 ]
+  You are on the Eastern shore of Golden Pond.  Behind you, to the East,
+  is a strange little room.
+  The boat is nearby, lodged against some rocks.  Having no alternative,
+  the whirlpool whirls.
+  There is no way round the perimeter of the Pond.
+     A rowing boat has drifted up against some rocks nearby.
+     ============
+
+> e
+[ Small Cell                                           Score: 106  Moves: 81 ]
+  You are in a small cell with a corridor opening to the West.
+     There is a square hole in the wall at shoulder height.
+     You are standing on an iron grating.
+     ============
+
+> put round peg in hole
+[ Small Cell                                           Score: 106  Moves: 82 ]
+You place the peg in the hole.
+
+> turn round peg
+[ Small Cell                                           Score: 106  Moves: 83 ]
+  Going down...
+
+  You are in a small cell with a corridor opening to the East.
+     There is a tiny catflap in the West wall of the elevator.
+     There is a rectangular hole in the wall at shoulder height.
+     You are standing on an iron grating.
+     ============
+
+> e
+[ Draughty Corridor                                    Score: 106  Moves: 84 ]
+  This is a cold corridor with light and a stiff breeze coming from
+  the East.  There is a small cell to the West.
+     ============
+
+> e
+[ Draughty Ledge                                       Score: 106  Moves: 85 ]
+  You are on a ledge on the largely unexplored East face of the Midden.
+  From here,  you have an uninterrupted view of the Sunless Sea to  the
+  South,  and the craggy Royal Vanadium Mountains to the North.   Eight
+  hundred feet below is a narrow strip of beach.   Halfway down, and to
+  one side you can just see a ledge rather similar to this one. Why not
+  jump?  It'd be simpler for us all.
+     There is an iron ring fixed to the rock.
+     There is a strong rope tied to the iron ring.
+     ============
+
+> d
+[ Lower Ledge                                          Score: 106  Moves: 86 ]
+  You  are on another ledge on the largely unexplored East face of  the
+  Midden. From here, you have a similar view of the Sunless Sea and the
+  Royal Vanadium Mountains.   Over four hundred feet below is a  narrow
+  strip of beach.
+  Behind you, to the West, is a corridor.
+     There is a metal ring fixed to the rock.
+     There is a rope tied to the metal ring.
+     ============
+
+> w
+[ Ladder Corridor                                      Score: 107  Moves: 87 ]
+  You are in a corridor. To the East is a ledge on the East face of the
+  Midden. To the West, there is a blank wall.
+     There is a pneumatic ladder here, stretching up into the darkness.
+     ============
+
+> u
+[ Top of Ladder                                        Score: 107  Moves: 88 ]
+  You are at the top of the pneumatic ladder.  It's a little bouncy
+  up here.
+     There is a quick release toggle on the ladder.
+     Above you is a steel trapdoor.
+     There's a combination lock ( on the trapdoor )
+     ============
+
+> press 2
+[ Top of Ladder                                        Score: 107  Moves: 89 ]
+  Click..
+
+> press 2
+[ Top of Ladder                                        Score: 108  Moves: 90 ]
+  Click..
+
+You pressed too hard! The whole trapdoor swings wide, comes off its hinges, and delivers a sound blow to your helmet,  as it crashes to the floor of the cave below.  Suddenly, it has become very dark.
+
+> open visor
+[ Top of Ladder                                        Score: 108  Moves: 91 ]
+You really ought to get some holes punched in that visor.  It would help with ventilation, too.
+
+You have opened the visor.
+
+> u
+[ Draughty Corridor                                    Score: 108  Moves: 92 ]
+  This is a cold corridor with light and a stiff breeze coming from
+  the East.  There is a small cell to the West.
+     There's a dangerous-looking hole in the floor.
+     ============
+
+> e
+[ Draughty Ledge                                       Score: 108  Moves: 93 ]
+  You are on a ledge on the largely unexplored East face of the Midden.
+  From here,  you have an uninterrupted view of the Sunless Sea to  the
+  South,  and the craggy Royal Vanadium Mountains to the North.   Eight
+  hundred feet below is a narrow strip of beach.   Halfway down, and to
+  one side you can just see a ledge rather similar to this one. Why not
+  jump?  It'd be simpler for us all.
+     There is an iron ring fixed to the rock.
+     There is a strong rope tied to the iron ring.
+     ============
+
+> untie rope
+[ Draughty Ledge                                       Score: 108  Moves: 94 ]
+Just as you fumble the last turn of the knot, the rope slithers off the ring, and falls away.  BUTTERFINGERS, thou art well named!
+
+> w
+[ Draughty Corridor                                    Score: 108  Moves: 95 ]
+  This is a cold corridor with light and a stiff breeze coming from
+  the East.  There is a small cell to the West.
+     There's a dangerous-looking hole in the floor.
+     ============
+
+> d
+[ Top of Ladder                                        Score: 108  Moves: 96 ]
+  You are at the top of the pneumatic ladder.  It's a little bouncy
+  up here.
+     There is a quick release toggle on the ladder.
+     There's a hole in the roof.
+     There is a rather untidy owl here.
+     ============
+
+> pull toggle
+[ Ladder Corridor                                      Score: 108  Moves: 97 ]
+
+  HI
+    S
+    S
+      SS
+      S
+      S
+    S
+    S
+  The ladder deflates with you on it.
+
+  You are in a corridor. To the East is a ledge on the East face of the
+  Midden. To the West, there is a blank wall.
+     There's a broken trapdoor lying on the floor.
+     There is a collapsed inflatable ladder here.
+        There's a cartridge slot
+     ============
+
+> get ladder
+[ Ladder Corridor                                      Score: 108  Moves: 98 ]
+You pick up the inflatable ladder.
+
+> e
+[ Lower Ledge                                          Score: 108  Moves: 99 ]
+  You  are on another ledge on the largely unexplored East face of  the
+  Midden. From here, you have a similar view of the Sunless Sea and the
+  Royal Vanadium Mountains.   Over four hundred feet below is a  narrow
+  strip of beach.
+  Behind you, to the West, is a corridor.
+     There is a metal ring fixed to the rock.
+     There is a rope hanging from the metal ring.
+     There is a rather untidy owl here.
+     ============
+
+> d
+[ On the Beach                                        Score: 108  Moves: 100 ]
+With a rather undignified abseiling action, you seem to have reached the end of the rope. Since you seem reluctant to let go, I'll just untie it at the top. ... that's done it.
+
+  You are on the beach below the unscalable East face of the Midden.
+  To the East and South is the unswimmable Sunless Sea.
+  To the West the undrinkable River Alf cascades from the cliff.
+  To the North, a jumble of rocks leads steeply upwards into a
+  canyon.
+     There's a coil of rope here.
+     There is a rather untidy owl here.
+     ============
+
+> get rope
+[ On the Beach                                        Score: 108  Moves: 101 ]
+You pick up the coil of rope.
+
+> w
+[ Under the waterfall                                 Score: 108  Moves: 102 ]
+  You are under the warm waterfall.  It is, needless to say, very
+  damp here.   Water is cascading into your suit, and leaking out
+  of the joints.
+  To the North is a cleft in the rock.  To the South is the beach.
+     ============
+
+> n
+[ Guardroom                                           Score: 108  Moves: 103 ]
+  This is some sort of guardroom cut into the living rock.
+  There is an arch to the North, while to the South, you can hear
+  the roar of the waterfall through a cleft.
+     There is a guard standing here with his hands behind his back.
+     ============
+
+> give sword to guard
+[ Guardroom                                           Score: 108  Moves: 104 ]
+The guard is delighted.  He grabs the sword, does a few experimental flourishes with it, and dashes off.
+
+> n
+[ Silk Store                                          Score: 109  Moves: 105 ]
+  You are in a room with many shelves full of bolts of fine silk,
+  probably used to make banners, drapes, and slinky gear.
+  To the South is the guardroom, to the West, a library.  An arch
+  to the North looms forbiddingly.
+     There's a very fine bolt of silk within easy reach.
+     ============
+
+> get silk
+[ Silk Store                                          Score: 109  Moves: 106 ]
+You pick up the bolt of silk.
+
+> n
+[ Torture Chamber                                     Score: 109  Moves: 107 ]
+  This is the torture chamber.  It's a featureless room, though
+  the acoustics are pretty good.
+  There are featureless exits in all four major directions.
+   HELP!!!  There is a ghetto blaster playing LOUDLY.
+     ============
+
+> turn off blaster
+[ Torture Chamber                                     Score: 109  Moves: 108 ]
+  Peace, Perfect Peace
+  -
+  -
+
+> e
+[ Kennel.                                             Score: 110  Moves: 109 ]
+  This is a huge kennel.  At one time, it has obviously housed
+  hundreds of dogs.  It is malodourous in a doggy sort of way.
+  There is a dark opening to the South.   The torture  chamber
+  is West from here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> throw bone
+[ Kennel.                                             Score: 110  Moves: 110 ]
+Harvey drools with anticipation.  It appears he likes people like you, especially for his lunch.
+
+  You've made Harvey's day.  He'll fetch the bone every time you throw it.
+
+> drop ladder
+[ Kennel.                                             Score: 110  Moves: 111 ]
+You drop the ladder.
+
+> open slot
+[ Kennel.                                             Score: 110  Moves: 112 ]
+You have opened the slot.
+Inside, you see the following:
+     There's a used inflation cartridge here.
+
+> get cartridge
+[ Kennel.                                             Score: 110  Moves: 113 ]
+You pick up the used cartridge.
+
+> w
+[ Torture Chamber                                     Score: 110  Moves: 114 ]
+  This is the torture chamber.  It's a featureless room, though
+  the acoustics are pretty good.
+  There are featureless exits in all four major directions.
+     There is a silent ghetto blaster here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> s
+[ Silk Store                                          Score: 110  Moves: 115 ]
+  You are in a room with many shelves full of bolts of fine silk,
+  probably used to make banners, drapes, and slinky gear.
+  To the South is the guardroom, to the West, a library.  An arch
+  to the North looms forbiddingly.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> w
+[ Library                                             Score: 110  Moves: 116 ]
+  You are in the library.  There are many volumes in here, but I fear that
+  only books with pictures in them will be of any use to you.
+  The roof of this cavern is hidden in darkness, but there's an arch to the
+  West,  there's a room to the East,  and there's a glow from a hall to the
+  South.
+     There are a few picture books here.
+     There are thousands of ordinary books in here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> get picture books
+[ Library                                             Score: 110  Moves: 117 ]
+You pick up the picture books.
+
+> w
+[ Bridge (e)                                          Score: 110  Moves: 118 ]
+  You are standing at the East end of a bridge across the Underground
+  River Alf.
+  The bridge stretches west, across the hot cataract.   To the East is
+  the library.
+  Over the parapet to the North you can see the Grand Central Cavern.
+  Over the South parapet,  you can see a pleasant area,  suitable for
+  fishing.
+  The roof of the Measureless Caverns is hidden in darkness above.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> w
+[ Bridge (W)                                          Score: 110  Moves: 119 ]
+  This is the Western end of a bridge over the River Alf.  The Grand
+  Central Cavern opens up to the North.  There's a door to the West,
+  set into the icy wall.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     There is a large tabby cat guarding this end of the bridge.
+     ============
+The cat seems to be getting angrier.
+
+> z
+[z -> wait]
+[ Bridge (W)                                          Score: 110  Moves: 120 ]
+  The cat eyes Harvey carefully, and crouches, ready to spring.
+
+Time passes...
+The cat seems to be getting angrier.
+
+> z
+[z -> wait]
+[ Bridge (W)                                          Score: 110  Moves: 121 ]
+The cat decides that discretion is the better part of valour and hurtles off.  Harvey pursues, but soon forgets what he is doing, and returns, looking pleased with himself.
+
+Time passes...
+
+> w
+[ Dining Room                                         Score: 110  Moves: 122 ]
+  This is the dining room.  Precious little dining has been done in
+  here lately.  The room is utterly unsuited to its avowed purpose.
+  Much like yourself, really, Sir Ramic.
+  It's damned cold in here. There's a door to the North, and another
+  to the East.
+     There is a wooden cabinet in here.
+     There is a wide drawer in the cabinet.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> open drawer
+[ Dining Room                                         Score: 110  Moves: 123 ]
+You've stood still so long that the leg joints of your armour have frozen stiff.
+
+> open drawer
+[ Dining Room                                         Score: 110  Moves: 124 ]
+  Why not ask BO about the coathanger while you're stuck here?
+
+You have opened the drawer.
+Inside, you see the following:
+     There is a wire coathanger here.
+
+> get coathanger
+[ Dining Room                                         Score: 110  Moves: 125 ]
+If you are frozen here much longer, you are going to have to ask for help.  Again and again.
+
+You pick up the wire coathanger.
+
+> help
+[ Dining Room                                         Score: 110  Moves: 126 ]
+  Why not ask BO about the coathanger while you're stuck here?
+
+Are you still standing there?..... Here, let me just warm you up by showing you these pretty pictures in the book... There, now, that's better, isn't it?
+
+[Try 'glk help' for help on special interpreter commands]
+> e
+[ Bridge (W)                                          Score: 110  Moves: 127 ]
+  This is the Western end of a bridge over the River Alf.  The Grand
+  Central Cavern opens up to the North.  There's a door to the West,
+  set into the icy wall.
+     There is a rather untidy owl here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> drop books
+[ Bridge (W)                                          Score: 110  Moves: 128 ]
+You drop the books.
+
+> n
+[ Grand Central Cavern (w)                            Score: 110  Moves: 129 ]
+  This is the Grand Central Cavern again.  The (sacred) River Alf
+  flows  down the centre of the cavern,  separating it into this,
+  the Western half, and the other, Eastern half.
+  There is a bridge over the Alf to the South, and a doorway to
+  the West.
+     There are a few wooden crates here.
+     There is a rather untidy owl here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     There is a storeman standing here, leaning on one of the crates.
+     ============
+
+> give cartridge to storeman
+[ Grand Central Cavern (w)                            Score: 110  Moves: 130 ]
+"Now you're talking, Sir.  Here's a new one to replace it." The storeman gives you a full cartridge and pops the used one in a nearby crate.
+
+> w
+[ Workshop                                            Score: 110  Moves: 131 ]
+  This is a fully equipped workshop.  There are so many tools here
+  that  it's impossible to describe them.   You should be able  to
+  construct anything in here, provided you have the parts you need.
+  There are doors to the South and East.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> make glider
+[ Workshop                                            Score: 110  Moves: 132 ]
+  Insert tab A in slot B.
+  Bend along line CD.
+  Cut along dotted line.
+  Hmm...
+  .
+  .
+  Time passes...
+  .
+  .
+  .. and pull tab Z!
+  Wow!  A Hang Glider!
+
+* There's a footnote in the magazine that says you ought to drop
+  any bat, chalk, flute, paint, peg or magazine you may have.
+
+> drop paint
+[ Workshop                                            Score: 110  Moves: 133 ]
+You drop the paint.
+
+> drop peg
+[ Workshop                                            Score: 110  Moves: 134 ]
+You drop the peg.
+
+> drop chalk
+[ Workshop                                            Score: 110  Moves: 135 ]
+You drop the chalk.
+
+> drop bat
+[ Workshop                                            Score: 110  Moves: 136 ]
+You drop the bat.
+
+> drop flute
+[ Workshop                                            Score: 110  Moves: 137 ]
+You drop the flute.
+
+> drop magazine
+[ Workshop                                            Score: 110  Moves: 138 ]
+You drop the magazine.
+
+> get glider
+[ Workshop                                            Score: 110  Moves: 139 ]
+You pick up the hang glider.
+
+> e
+[ Grand Central Cavern (w)                            Score: 110  Moves: 140 ]
+  This is the Grand Central Cavern again.  The (sacred) River Alf
+  flows  down the centre of the cavern,  separating it into this,
+  the Western half, and the other, Eastern half.
+  There is a bridge over the Alf to the South, and a doorway to
+  the West.
+     There are a few wooden crates here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     There is a storeman standing here, leaning on one of the crates.
+     ============
+
+> s
+[ Bridge (W)                                          Score: 110  Moves: 141 ]
+  This is the Western end of a bridge over the River Alf.  The Grand
+  Central Cavern opens up to the North.  There's a door to the West,
+  set into the icy wall.
+     There are a few picture books here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> e
+[ Bridge (e)                                          Score: 110  Moves: 142 ]
+  You are standing at the East end of a bridge across the Underground
+  River Alf.
+  The bridge stretches west, across the hot cataract.   To the East is
+  the library.
+  Over the parapet to the North you can see the Grand Central Cavern.
+  Over the South parapet,  you can see a pleasant area,  suitable for
+  fishing.
+  The roof of the Measureless Caverns is hidden in darkness above.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> e
+[ Library                                             Score: 110  Moves: 143 ]
+  You are in the library.  There are many volumes in here, but I fear that
+  only books with pictures in them will be of any use to you.
+  The roof of this cavern is hidden in darkness, but there's an arch to the
+  West,  there's a room to the East,  and there's a glow from a hall to the
+  South.
+     There are thousands of ordinary books in here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> s
+[ Hall of Remembrance                                 Score: 110  Moves: 144 ]
+  This solemn place is called the Hall of Remembrance.  I'm damned
+  if I can recall why.
+  To the North is the library.
+     There is a closed door here, on the West wall.
+     The eternal flame flickers brightly on its torch.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> get flame
+[ Hall of Remembrance                                 Score: 110  Moves: 145 ]
+You pick up the eternal flame.
+
+> n
+[ Library                                             Score: 110  Moves: 146 ]
+  You are in the library.  There are many volumes in here, but I fear that
+  only books with pictures in them will be of any use to you.
+  The roof of this cavern is hidden in darkness, but there's an arch to the
+  West,  there's a room to the East,  and there's a glow from a hall to the
+  South.
+     There are thousands of ordinary books in here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> e
+[ Silk Store                                          Score: 110  Moves: 147 ]
+  You are in a room with many shelves full of bolts of fine silk,
+  probably used to make banners, drapes, and slinky gear.
+  To the South is the guardroom, to the West, a library.  An arch
+  to the North looms forbiddingly.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> n
+[ Torture Chamber                                     Score: 110  Moves: 148 ]
+  This is the torture chamber.  It's a featureless room, though
+  the acoustics are pretty good.
+  There are featureless exits in all four major directions.
+     There is a silent ghetto blaster here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> e
+[ Kennel.                                             Score: 110  Moves: 149 ]
+  This is a huge kennel.  At one time, it has obviously housed
+  hundreds of dogs.  It is malodourous in a doggy sort of way.
+  There is a dark opening to the South.   The torture  chamber
+  is West from here.
+     There is a collapsed inflatable ladder here.
+        There's a cartridge slot
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> s
+[ Dark Room                                           Score: 111  Moves: 150 ]
+  This is a featureless little room, with an arch to the North from
+  which the exudation known as Dogbreath issues.
+  High above, you can dimly see a gallery.
+     There is a rather untidy owl here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> drop glider
+[ Dark Room                                           Score: 111  Moves: 151 ]
+You drop the glider.
+
+> n
+[ Kennel.                                             Score: 111  Moves: 152 ]
+  This is a huge kennel.  At one time, it has obviously housed
+  hundreds of dogs.  It is malodourous in a doggy sort of way.
+  There is a dark opening to the South.   The torture  chamber
+  is West from here.
+     There is a collapsed inflatable ladder here.
+        There's a cartridge slot
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> get ladder
+[ Kennel.                                             Score: 111  Moves: 153 ]
+You pick up the inflatable ladder.
+
+> s
+[ Dark Room                                           Score: 111  Moves: 154 ]
+  This is a featureless little room, with an arch to the North from
+  which the exudation known as Dogbreath issues.
+  High above, you can dimly see a gallery.
+     There is a rather ramshackle hang glider here.
+     There is a rather untidy owl here.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> drop ladder
+[ Dark Room                                           Score: 111  Moves: 155 ]
+You drop the ladder.
+
+> put cartridge in slot
+[ Dark Room                                           Score: 111  Moves: 156 ]
+You place the cartridge in the slot.
+
+> close slot
+[ Dark Room                                           Score: 111  Moves: 157 ]
+
+  W
+    H
+    O
+    O
+    S
+  H
+    H
+
+    The ladder inflates. It now stretches upwards.
+
+> get glider
+[ Dark Room                                           Score: 111  Moves: 158 ]
+You pick up the hang glider.
+
+> u
+[ Top of ladder below gallery                         Score: 112  Moves: 159 ]
+  Well, here we are at the top of the ladder.  There is a gallery just
+  above you here.
+     There is a quick release toggle on the ladder.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> u
+[ Gallery                                             Score: 112  Moves: 160 ]
+  You are on a gallery above the measureless caverns.  From here you can
+  see down into many caverns of ice, water, stone, and steel.   Some are
+  large, some small, many contain dimly perceived items.
+  The cave immediately below here is in utter darkness.
+  You can see daylight to the North.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> n
+[ The clifftop                                        Score: 112  Moves: 161 ]
+  You are on a clifftop at the highest point of a rocky canyon.
+  From here, you have an unrivalled view of the River Alf (five
+  miles meandering with a mazy motion from the Mountains to the
+  Midden).
+  Much further to the North, beyond miles of wood and dale, you
+  can  discern the stately pleasure dome which is your eventual
+  destination.
+  To the West, a long way down a tricky cliff path, is the bank
+  of the river Alf.
+  The canyon doesn't exactly beckon to the South East.
+  There is a dark cave in the wall of the Midden to the South.
+     Infrequent eagles glide past.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> drop flame
+[ The clifftop                                        Score: 112  Moves: 162 ]
+The eternal flame goes out without warning.  Isn't that just the kind of thing you'd expect?  This quest is a bummer, I tell you.
+
+You don't see any flame here.
+
+> fly glider
+[ On the Road                                         Score: 113  Moves: 163 ]
+It is remarkable that someone of your decrepitude can lumber into motion in this fashion, but off you go, limpimg towards the cliff edge.... and over.
+
+  Wheee!! This is more fun than the magic doormat!
+
+Far below,  Harvey,  clutching his bone,  gallops down the  steep cliff path, swims across the River Alf, and stands panting on the road, waiting for you.
+
+You arrival is less than elegant,  and very unkind to an innocent dog you have chosen as the target for your forced landing.
+
+  This road comes out of the woods and mountains to the North East, and
+  disappears to the West.  A side road goes North.
+  The River Alf is East of here. The great mass of the Midden obscures
+  most of the sky to the South.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> dismantle glider
+[ On the Road                                         Score: 113  Moves: 164 ]
+  You have disassembled the glider into its component parts.
+
+> get string
+[ On the Road                                         Score: 113  Moves: 165 ]
+You pick up the ball of string.
+
+> w
+[ At the Castle                                       Score: 113  Moves: 166 ]
+  You are beside the moat of Baron Doar's castle.   This moat is no
+  walkover. It's a tributary of the Alf.  Across the moat tower the
+  grey, forbidding ramparts of stone, pierced by arrow-slits.
+  Something's going on in there, as you can hear screams, see smoke
+  rising and smell burning flesh.
+  The road to the pleasure dome lies on the other side of this fort.
+  The road you came along stretches to the East.
+     The drawbridge has been raised.
+     There is a sign bearing a cunningly-worded suggestion.
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+> tie string to bone
+[ At the Castle                                       Score: 113  Moves: 167 ]
+  Done.  The string is tied to the bone.  This is interesting.
+
+> tie string to rope
+[ At the Castle                                       Score: 113  Moves: 168 ]
+  Done.  The string is tied to the rope.  Are you pursuing some idea?
+
+> throw bone
+[ At the Castle                                       Score: 113  Moves: 169 ]
+  You've made Harvey's day.  He'll fetch the bone every time you throw it.
+
+You cracked it at last.  The bone, in its flight,  passed over  the drawbridge latch, pulling the string.  Harvey's retrieve has pulled the rope over too, and you now have both ends of the rope.
+
+> pull rope
+[ At the Castle                                       Score: 113  Moves: 170 ]
+There is an ominous click, then the rope recoils back towards you. With a ponderous determination, the drawbridge lowers itself. The castle gate now lies open to the North.
+
+> n
+[ The Wedding                                         Score: 163  Moves: 170 ]
+As you stride manfully across the drawbridge, Baron Doar rushes out, red in the face, and roaring: "So you got here at last,  you old reprobate!  Have a drink and join the wedding!  Drink my health and that of my new wife, the Princess Anne de Pey."  He hands over a deep mug. "Oh, and, by the way, if you happen to have Sir Fritz's  ferret about your person, he's offered 100 gold pieces as a reward!" You  drain  the mug of mead, and enter the Great Hall.   Harvey mingles with the hounds scavenging under the groaning tables. There  are  hundreds of people here, including  the  Khan,  who presses  50 gold pieces into your hand.   You are surprised  to see Sir Fritz Tenshun, the Abdominal Snowman and the High Level Gorilla  sharing a huge ham with Sir Fritz's pet python.   Earl Iburd tells you the Khan sent a flight of Royal Eagles to bring them.  Duke Enjohn Peel is telling jokes to Lord Savers,  while Baron Dance and Lady Bewair tango with abandon. Squire Practice, Squire Stalls,  Squire Master and Squire Boyes have  formed  an impromptu Barber Shop Quartet.
+
+  The great Game Creator (miserly swine)  awards you 1 gold piece
+  for each hurdle surmounted.  (Weeell, he's got expenses..)  and
+  mead and food are available aplenty.
+  I wonder where you'll wake up tomorrow ..............
+     Harvey is here.
+     There is a rubber bone lying near your feet.
+     ============
+
+***** You have won! *****
+
+Your score is 163 (out of 163 possible). You have visited 51 locations (out of 69 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

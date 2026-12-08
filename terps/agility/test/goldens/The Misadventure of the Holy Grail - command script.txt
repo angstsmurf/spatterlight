@@ -1,0 +1,107 @@
+
+
+look
+
+
+
+
+
+
+
+
+
+say male
+n
+attack knight
+attack knight
+attack knight
+attack knight
+w
+w
+w
+s
+say bomber
+get stick
+n
+e
+n
+n
+e
+e
+z
+z
+z
+z
+z
+get seed
+n
+n
+n
+n
+n
+attack knight
+attack knight
+get chest
+s
+s
+s
+s
+s
+w
+w
+w
+w
+buy pottery
+e
+e
+n
+n
+n
+n
+say boo
+say boo
+w
+n
+n
+e
+n
+n
+e
+n
+drop seed
+n
+w
+n
+count to four
+throw stick at armadillo
+d
+e
+n
+w
+say dostoevski
+n
+w
+n
+u
+e
+say yes
+delbert
+say yes
+grail
+say yes
+green
+n
+d
+z
+z
+z
+enter boat
+e
+n
+n
+attack knight
+attack knight
+attack knight
+get grail
+s
+q

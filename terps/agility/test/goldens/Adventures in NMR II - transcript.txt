@@ -1,0 +1,318 @@
+
+Loading game...
+
+                            Adventures in NMR II
+                          The Adventure Continues
+
+                                     by
+
+                              Douglas P. Burum
+
+                          Bruker Instruments, Inc.
+
+                                     .
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+The year is 2001.  You are a research chemist working at a topsecret government laboratory high in the mountains.
+
+The earth has been invaded by powerful creatures from another galaxy.  They have the power to transform their appearance at will, which makes them very hard to recognize.  This has made security the primary key to the defense of the planet.  Despite many heroic efforts, the war is not going well at all.
+
+It has recently been learned that the secret of the alien transformation power lies in a special substance manufactured by the alien body that acts as a catalyst.  Through unimaginable hardship, a small amount of this substance has been brought to your laboratory for analysis.
+
+As you sit in your office and gaze at the small tube of alien catalyst, you realize that the future of the world may well lie in your hands.  The government can only hold out for a short time, but if you could learn the secret of the transformation process, the tide of the war could be turned almost immediately.
+
+Your intuition tells you at once that the alien substance is a prime candidate for NMR analysis.
+
+So don't just sit there, the whole world is depending on you.  GET
+GOING!
+
+Good luck.
+
+[Press any key...]
+
+[ Office                                                  Score: 0  Moves: 0 ]
+This is your office.  There is a desk against the east wall with a single drawer.  There is a chalk board above the desk and a bookshelf full of tattered chemistry texts and old copies of the Journal of Magnetic Resonance behind you.  To the south is a window and to the north is the door to the corridor.
+
+There is a vial full of alien stuff here ( on the desk ) There is a large safe on the floor ( next to the desk ) There is a lab coat here ( on the door )
+
+   There a drawer in the desk
+
+> turn dial right
+
+Enter a number from 10 to 99: 31
+[ Office                                                  Score: 0  Moves: 1 ]
+
+OK
+
+> turn dial left
+
+Enter a number from 10 to 99: 41
+[ Office                                                  Score: 0  Moves: 2 ]
+
+OK
+
+> turn dial right
+
+Enter a number from 10 to 99: 59
+[ Office                                                 Score: 75  Moves: 3 ]
+Congratulations, the safe is now unlocked!
+
+> open safe
+[ Office                                                 Score: 75  Moves: 4 ]
+You have opened the safe.
+Inside, you see the following:
+   There is a strange looking gun here!
+
+> get gun
+[ Office                                                 Score: 75  Moves: 5 ]
+You pick up the ray gun.
+
+> get stuff
+[ Office                                                 Score: 75  Moves: 6 ]
+You pick up the alien stuff.
+
+> open pocket
+[ Office                                                 Score: 75  Moves: 7 ]
+You have opened the pocket.
+Inside, you see the following:
+   There is a security badge here
+
+> get badge
+[ Office                                                 Score: 75  Moves: 8 ]
+You pick up the security badge.
+
+> wear badge
+[ Office                                                 Score: 75  Moves: 9 ]
+You put on the badge.
+
+> n
+[ East Corridor                                         Score: 75  Moves: 10 ]
+You are in the east end of the corridor outside of your office. The door to your office is to the south.  There are also doors to the north and east.  The corridor continues to the west.
+
+> w
+[ Middle Corridor                                       Score: 75  Moves: 11 ]
+You are in the middle of the corridor.  Stairs lead upward to the north.
+
+> w
+[ Middle Corridor                                      Score: 100  Moves: 12 ]
+Suddenly, an ugly, green alien enters the room.  You have never even seen a picture of an alien before, but there is no doubt in your mind that this is one!
+
+The alien blocks your way.
+The alien seems to be getting angrier.
+
+> shoot alien with gun
+[ Middle Corridor                                      Score: 125  Moves: 13 ]
+You shoot the alien; it vanishes in a cloud of red smoke.
+
+> drop gun
+[ Middle Corridor                                      Score: 125  Moves: 14 ]
+You drop the gun.
+
+> n
+[ Stairs                                               Score: 125  Moves: 15 ]
+You are on the stairs leading up from the corridor.  There is a door at the top of the stairs.
+
+> n
+[ Purchasing Secretary's Office                        Score: 125  Moves: 16 ]
+This is the outer office of the purchasing division for the laboratory.  The stairs enter from the south, and the door leading to the rest of the purchasing department is to the east.
+
+   There is a rather mean looking secretary here.
+
+> pour stuff on secretary
+[ Purchasing Secretary's Office                        Score: 175  Moves: 17 ]
+As the first drop of alien mutagen touches the secretary, an amazing transformation takes place.  She seems to shrink in upon herself and change in amazing ways.  You have a general impression of black feathers and flapping wings.  After a few moments the transformation is complete.  There is nothing left of the secretary but a large, black crow.  The crow is crowing very loudly and is very annoying, but it no longer seems able to threaten you.
+
+> e
+[ Bureaucratic Maze                                    Score: 175  Moves: 18 ]
+You are in a in a bureaucratic maze of endless paperwork.  It is not clear that you will ever be able to find your way out.
+
+> s
+[ Bureaucratic Maze                                    Score: 175  Moves: 19 ]
+You are in a in a bureaucratic maze of endless paperwork.  It is not clear that you will ever be able to find your way out.
+
+> e
+[ Bureaucratic Maze                                    Score: 175  Moves: 20 ]
+You are in a in a bureaucratic maze of endless paperwork.  It is not clear that you will ever be able to find your way out.
+
+> n
+[ Bureaucratic Maze                                    Score: 175  Moves: 21 ]
+You are in a in a bureaucratic maze of endless paperwork.  It is not clear that you will ever be able to find your way out.
+
+> s
+[ Bureaucratic Maze                                    Score: 175  Moves: 22 ]
+You are in a in a bureaucratic maze of endless paperwork.  It is not clear that you will ever be able to find your way out.
+
+> s
+[ Bureaucratic Maze                                    Score: 250  Moves: 23 ]
+You have finally reached the office of someone who can actually make a decision.  You hand him your requisition and purchase justification, which by this time consists of 19 volumes of 500 pages each.  Without even looking at your requisition, the purchasing agent agrees to your request for one 5mm NMR tube.  He writes an authorization on a small, yellow slip of paper.
+
+You are in the office of the Laboratory purchasing agent.  The office has only one door, to the north.
+
+   There is a yellow requisition slip here
+   There is a purchasing agent in the room.
+
+> get slip
+[ Bureaucratic Maze                                    Score: 250  Moves: 24 ]
+You pick up the requisition slip.
+
+> n
+[ Bureaucratic Maze                                    Score: 250  Moves: 25 ]
+You are in a in a bureaucratic maze of endless paperwork.  It is not clear that you will ever be able to find your way out.
+
+> w
+[ Bureaucratic Maze                                    Score: 250  Moves: 26 ]
+You are in a in a bureaucratic maze of endless paperwork.  It is not clear that you will ever be able to find your way out.
+
+> w
+[ Bureaucratic Maze                                    Score: 250  Moves: 27 ]
+You are in a in a bureaucratic maze of endless paperwork.  It is not clear that you will ever be able to find your way out.
+
+> e
+[ Bureaucratic Maze                                    Score: 250  Moves: 28 ]
+You are in a in a bureaucratic maze of endless paperwork.  It is not clear that you will ever be able to find your way out.
+
+> s
+[ Bureaucratic Maze                                    Score: 250  Moves: 29 ]
+You are in a in a bureaucratic maze of endless paperwork.  It is not clear that you will ever be able to find your way out.
+
+> e
+[ Purchasing Secretary's Office                        Score: 250  Moves: 30 ]
+This is the outer office of the purchasing division for the laboratory.  The stairs enter from the south, and the door leading to the rest of the purchasing department is to the east.
+
+   There is a large, black crow here
+
+> s
+[ Stairs                                               Score: 250  Moves: 31 ]
+You are on the stairs leading up from the corridor.  There is a door at the top of the stairs.
+
+> s
+[ Middle Corridor                                      Score: 250  Moves: 32 ]
+You are in the middle of the corridor.  Stairs lead upward to the north.
+
+   There is a strange looking gun here!
+
+> w
+[ West Corridor                                        Score: 250  Moves: 33 ]
+This is the west end of the corridor.  There are doors to the north and south.
+
+> s
+[ Stock Room                                           Score: 250  Moves: 34 ]
+This is a small stock room.  A large number of shelves reach from floor to ceiling, and contain a jumble of all sorts of items.  At the top of one of the shelves in the rear there appears to be a box of NMR sample tubes, but you can't be sure from this distance.  One look at the clerk in charge of the room convinces you not to try to get anything for yourself.
+
+   There is a clerk here in charge of the stockroom
+
+> give slip to clerk
+[ Stock Room                                           Score: 255  Moves: 35 ]
+The clerk unfolds the requisition slip and looks it over carefully, and with some sadness.  Finally, he turns to his shelves and slowly brings out an NMR tube.  He lays the tube on the desk without a sound, but you can see from the look of sadness and pain in his eyes that he feels you have somehow stolen something from him of great value.
+
+> get tube
+[ Stock Room                                           Score: 255  Moves: 36 ]
+You pick up the nmr tube.
+
+> open tube
+[ Stock Room                                           Score: 255  Moves: 37 ]
+You have opened the tube.
+
+> pour stuff into tube
+[ Stock Room                                           Score: 280  Moves: 38 ]
+You carefully pour some of the alien mutagen into the NMR sample tube, and then put the cap back on.  The NMR sample tube now contains about two inches of alien stuff.
+
+> n
+[ West Corridor                                        Score: 280  Moves: 39 ]
+This is the west end of the corridor.  There are doors to the north and south.
+
+> n
+[ Lunch Room                                           Score: 280  Moves: 40 ]
+You are in the laboratory lunch room.  The room is more or less clean, but very antisceptic and institutional in character.
+
+   There is an NMR salesman here
+
+> s
+[ West Corridor                                        Score: 280  Moves: 41 ]
+The NMR salesman continues to talk without ceasing.  It seems impossible to shut him up!  You try to listen, but it is impossible to concentrate on what he is saying.  It is also impossible to concentrate on anything else.  You think if he doesn't stop soon you may be bored to death!
+
+This is the west end of the corridor.  There are doors to the north and south.
+
+   There is an NMR salesman here
+
+> e
+[ Middle Corridor                                      Score: 280  Moves: 42 ]
+The NMR salesman continues to talk without ceasing.  It seems impossible to shut him up!  You try to listen, but it is impossible to concentrate on what he is saying.  It is also impossible to concentrate on anything else.  You think if he doesn't stop soon you may be bored to death!
+
+You are in the middle of the corridor.  Stairs lead upward to the north.
+
+   There is a strange looking gun here!
+   There is an NMR salesman here
+
+> e
+[ East Corridor                                        Score: 280  Moves: 43 ]
+The NMR salesman continues to talk without ceasing.  It seems impossible to shut him up!  You try to listen, but it is impossible to concentrate on what he is saying.  It is also impossible to concentrate on anything else.  You think if he doesn't stop soon you may be bored to death!
+
+You are in the east end of the corridor outside of your office. The door to your office is to the south.  There are also doors to the north and east.  The corridor continues to the west.
+
+   There is an NMR salesman here
+
+> e
+[ NMR Room                                             Score: 280  Moves: 44 ]
+The NMR salesman continues to talk without ceasing.  It seems impossible to shut him up!  You try to listen, but it is impossible to concentrate on what he is saying.  It is also impossible to concentrate on anything else.  You think if he doesn't stop soon you may be bored to death!
+
+This is a large laboratory.  The walls are all white, and the ceiling is abnormally high.  There are doors to the east and to the west.
+
+   There is an NMR spectrometer here
+   There is an NMR salesman here
+
+> e
+[ Small NMR Room                                       Score: 280  Moves: 45 ]
+The NMR salesman continues to talk without ceasing.  It seems impossible to shut him up!  You try to listen, but it is impossible to concentrate on what he is saying.  It is also impossible to concentrate on anything else.  You think if he doesn't stop soon you may be bored to death!
+
+Suddenly, an ugly, green alien enters the room.  This alien is even uglier (and greener) than the first one!  You look around for a way to escape, or even to hide, but you seem to be out of luck.
+
+This is another laboratory, somewhat smaller than the first.  Once again, the walls are white, and the ceiling is high.  There is only one exit, to the west.
+
+   There is an NMR spectrometer here
+   There is an NMR salesman here There is a horrible looking alien in the room with you! The alien seems to be getting angrier.
+
+> put tube in spectrometer
+[ Small NMR Room                                       Score: 385  Moves: 46 ]
+The NMR salesman continues to talk without ceasing.  It seems impossible to shut him up!  You try to listen, but it is impossible to concentrate on what he is saying.  It is also impossible to concentrate on anything else.  You think if he doesn't stop soon you may be bored to death!
+
+Suddenly, the NMR salesman notices the hostile alien in the room. He forgets about you, and begins to talk to the alien.  They talk for several minutes, during which the alien appears to become more and more frustrated.  The salesman, on the other hand, doesn't seem to notice anything unusual about the alien.
+
+Finally, the alien cannot contain his frustration any longer.  He lunges at the salesman in a ferocious attack and devours him whole.
+
+Unfortunately for the alien, the NMR salesman is quite poisonous to him.  The alien clutches his throat, writhes to the floor in an agony of death, and dissolves in a putrid cloud of green smoke.
+
+You place the tube in the spectrometer.
+
+> turn on spectrometer
+[ Small NMR Room                                       Score: 390  Moves: 47 ]
+The computer screen immediately flashes to life, and a faint humming sound can be heard.
+
+> measure spectrum
+[ Small NMR Room                                       Score: 400  Moves: 47 ]
+You watch with amazement as a beautiful FID appears slowly on the spectrometer display screen.  The FID seems to last for seconds, and is obviously rich with spectroscopic details.
+
+You transform the spectrum, and stare with wonder as the answer to the alien menace becomes immediately apparent.  The mutagen can be neutralized by a very commonly occurring substance.  As you think about it, you realize that it should have been obvious to everyone from the start.  This substance has been known to man for centuries, and has always been known to have mystical properties.
+
+You quickly call the laboratory director and announce that the earth can be saved by a powerful new weapon -- ROOT BEER!
+
+That's right, a little root beer will completely neutralize the alien substance and render the aliens virtually helpless.
+
+Quickly, the news spreads, and in a short time the alien invaders are destroyed.  You become an international hero.  The national root beer bottlers association votes you man of the year and awards you an annual stipend of $1 million and all the root beer you can drink for the rest of your life.
+
+The remainder of your life is filled with pleasure, fame and fortune -- and quite a bit of tooth decay!
+
+***** You have won! *****
+
+Your score is 400 (out of 400 possible). You have visited 16 locations (out of 26 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

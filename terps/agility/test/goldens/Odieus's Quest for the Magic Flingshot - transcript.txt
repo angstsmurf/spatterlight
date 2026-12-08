@@ -1,0 +1,496 @@
+
+Loading game...
+
+                   Odieus's Quest for the Magic Flingshot
+
+                               Author Unknown
+
+                A LADS adventure downloaded from CompuServe,
+            converted to AGT and "embellished" by David Malmberg
+
+                                   -o0o-
+                                   -o0o-
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You are Odieus son of Odielle of the ancient Winwood family.  Coming from a long line of sorcerors and enchantresses, you naturally undertook the presevation of your ancestric traditions.  In Oxvord you majored in casting spells and you received you Phd in Effective Cursing and Spell Flinging.
+
+Just two zifs ago, your bitter archenemy Blackwing son of Blackfeather has deviously contrived to seperate you from the most important instrument of your field - your magic flingshot.  Being an expert Filcher, he has succesfully executed his evil designs.  But you don't panic, you keep calm.  Only after scrambling through the village yelling at the top of your lungs and frantically searching through every nook and cranny for a clue, do you finally decide to consult your friend and fellow Flinger, Zinness son of Zinnesess.
+
+Having reclined liesurely on his plush velvet sofa and chatted comfortably for about half a zif, he advises you to pursue Blackwing and obtain eternal vengeance.  You bravely undertake the mission and declare your absolute confidence, but oddly you can't stand up since your knees are shaking too much. When you recover, Zinness takes you into his flingroom and transports you somewhere near Blackwing's abode; that is, the Pit.
+
+[Press any key...]
+
+[ Area Flung                                              Score: 0  Moves: 0 ]
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
+near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
+dismal cottage lies to the east.
+   You see a crumpled-up piece of paper with writing on it.
+
+> e
+[ Dismal Cottage                                          Score: 0  Moves: 1 ]
+The cottage's interior is rather nice, actually.  A heavy marble table sits
+among ruby tiles, gold trimming lines ornate pillars, and the sapphire studded
+ceiling is garnished with a crystal chandelier.
+   There is a setting of beautiful silverware here.
+   There is a dusty plate here.
+   There is a big cup here.
+   A wooden cabinet is fixed to the wall.
+
+> get silverware
+[ Dismal Cottage                                          Score: 0  Moves: 2 ]
+You pick up the beautiful silverware.
+
+> get plate
+[ Dismal Cottage                                          Score: 0  Moves: 3 ]
+You pick up the dusty plate.
+
+> get cup
+[ Dismal Cottage                                          Score: 0  Moves: 4 ]
+You pick up the big cup.
+
+> w
+[ Area Flung                                              Score: 0  Moves: 5 ]
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
+near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
+dismal cottage lies to the east.
+   You see a crumpled-up piece of paper with writing on it.
+
+> s
+[ Greenhouse                                              Score: 0  Moves: 6 ]
+The greenhouse contains a variety of exotic plants, tropical greenery, and two
+exits.  In the middle of some purple-black shrubs sits the only empty plot,
+beside which is growing a banana tree.
+   There is a thin flat reed here.
+
+> get reed
+[ Greenhouse                                              Score: 0  Moves: 7 ]
+You pick up the flat reed.
+
+> get banana
+[ Greenhouse                                              Score: 0  Moves: 8 ]
+You now have the banana.
+
+> e
+[ Pleasant Meadow                                         Score: 0  Moves: 9 ]
+This is the beginning of a pleasant meadow.  Tall grass is swept with soft
+zephyrs, whistling through the elegant yews which surround you.  There is a
+particularly large oak on your right.  A glass structure glints in the sun to
+the west.
+   Sitting on a nearby tree stump is a gruff-looking dwarf.
+
+> give silverware to dwarf
+[ Pleasant Meadow                                        Score: 5  Moves: 10 ]
+Giving the silverware to the dwarf must have caught his attention, since he tosses you his axe in return and walks jubiliantly away.  You hear him mumble something about the ingenious financial abilities of magicians.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> get axe
+[ Pleasant Meadow                                        Score: 5  Moves: 11 ]
+You pick up the sharp axe.
+
+> chop oak
+[ Pleasant Meadow                                        Score: 5  Moves: 12 ]
+The tremendous oak sways, hovers dangerously, then topples to the ground with a loud CRASH.
+
+> get key
+[ Pleasant Meadow                                       Score: 10  Moves: 13 ]
+You now have the key.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> w
+[ Greenhouse                                            Score: 10  Moves: 14 ]
+The greenhouse contains a variety of exotic plants, tropical greenery, and two exits.  In the middle of some purple-black shrubs sits the only empty plot, beside which is growing a banana tree.
+
+> n
+[ Area Flung                                            Score: 10  Moves: 15 ]
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
+near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
+dismal cottage lies to the east.
+   You see a crumpled-up piece of paper with writing on it.
+
+> e
+[ Dismal Cottage                                        Score: 10  Moves: 16 ]
+The cottage's interior is rather nice, actually.  A heavy marble table sits
+among ruby tiles, gold trimming lines ornate pillars, and the sapphire studded
+ceiling is garnished with a crystal chandelier.
+   A wooden cabinet is fixed to the wall.
+
+> unlock cabinet
+[ Dismal Cottage                                        Score: 10  Moves: 17 ]
+It is now unlocked.
+
+> open cabinet
+[ Dismal Cottage                                        Score: 15  Moves: 18 ]
+It is now open.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> put plate in contraption
+[ Dismal Cottage                                        Score: 15  Moves: 19 ]
+Done.
+
+> pull lever
+[ Dismal Cottage                                        Score: 20  Moves: 20 ]
+That started the machine humming.  A few moments later it quiets down.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> get plate
+[ Dismal Cottage                                        Score: 20  Moves: 21 ]
+You pick up the polished plate.
+
+> w
+[ Area Flung                                            Score: 20  Moves: 22 ]
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
+near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
+dismal cottage lies to the east.
+   You see a crumpled-up piece of paper with writing on it.
+
+> w
+[ Statue Room                                           Score: 20  Moves: 23 ]
+This grey area is filled with stone sculptures of all types of creatures.  Upon
+closer examination you note they are extraordinarily well carved.  A strange
+feeling you usually don't get in museums comes over you.
+   A label is taped over the west exit.
+
+> w
+[ Sphinx Room                                           Score: 20  Moves: 24 ]
+The room you've just entered is totally bare of all furniture.  It is colored
+grey, and it is filled with dust.
+   Facing you is a deadly stone guardian sphinx.
+
+> w
+[ Sphinx Room                                           Score: 25  Moves: 25 ]
+You walk in holding the polished plate over your face.  The sphinx catches sight of it's own face reflected in the mirror-like surface of the plate and turns to dust.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> w
+[ Guarded Cell                                          Score: 25  Moves: 26 ]
+This is a small cell whose walls are composed of a massive inter-twining of
+trailing vines which convene above you in a big tangle of leaves and ivy.
+   There are a few white beans here.
+   There are a few green beans here.
+   There are a few blue beans here.
+
+> get all
+[ Guarded Cell                                          Score: 25  Moves: 27 ]
+Done.
+
+> e
+[ Sphinx Room                                           Score: 25  Moves: 28 ]
+The room you've just entered is totally bare of all furniture.  It is colored grey, and it is filled with dust.
+
+> e
+[ Statue Room                                           Score: 25  Moves: 29 ]
+This grey area is filled with stone sculptures of all types of creatures.  Upon
+closer examination you note they are extraordinarily well carved.  A strange
+feeling you usually don't get in museums comes over you.
+   A label is taped over the west exit.
+
+> e
+[ Area Flung                                            Score: 25  Moves: 30 ]
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
+near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
+dismal cottage lies to the east.
+   You see a crumpled-up piece of paper with writing on it.
+
+> s
+[ Greenhouse                                            Score: 25  Moves: 31 ]
+The greenhouse contains a variety of exotic plants, tropical greenery, and two exits.  In the middle of some purple-black shrubs sits the only empty plot, beside which is growing a banana tree.
+
+> plant beans
+Do you mean the white beans, the green beans, or the blue beans?
+
+> green
+[ Greenhouse                                            Score: 35  Moves: 32 ]
+A few seconds after planting the beans, a greenish plant emerges and struggles to a height of about four feet.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> e
+[ Pleasant Meadow                                       Score: 35  Moves: 33 ]
+This is the beginning of a pleasant meadow.  Tall grass is swept with soft
+zephyrs, whistling through the elegant yews which surround you.  There is a
+particularly large oak on your right.  A glass structure glints in the sun to
+the west.
+   Lying on it's side amidst the tall grass is a huge oak.
+
+> e
+[ End of Meadow                                         Score: 35  Moves: 34 ]
+You have reached the end of the pleasant meadow.  The grass over here is
+curiously singed at the bottom.  There is a large wooden sign here.
+   There is a hot springs here.  It is bubbling violently and giving off steam.
+
+> plant beans
+Do you mean the white beans or the blue beans?
+
+> blue
+[ End of Meadow                                         Score: 45  Moves: 35 ]
+The beans sinks slowly to the bottom of the hot springs.  The bubbling recedes and at length ceases.  After a while, the steam from the hot springs disappears.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> fill cup
+[ End of Meadow                                         Score: 45  Moves: 36 ]
+The cup is now filled with water.
+
+> w
+[ Pleasant Meadow                                       Score: 45  Moves: 37 ]
+This is the beginning of a pleasant meadow.  Tall grass is swept with soft
+zephyrs, whistling through the elegant yews which surround you.  There is a
+particularly large oak on your right.  A glass structure glints in the sun to
+the west.
+   Lying on it's side amidst the tall grass is a huge oak.
+
+> w
+[ Greenhouse                                            Score: 45  Moves: 38 ]
+The greenhouse contains a variety of exotic plants, tropical greenery, and two
+exits.  In the middle of some purple-black shrubs sits the only empty plot,
+beside which is growing a banana tree.
+   There is a four-foot-high plant occupying the plot.
+
+> water plant
+[ Greenhouse                                            Score: 45  Moves: 39 ]
+The plant shudders visibly, then all of a sudden shoots up in a long, green streak of leaves and zips through the ceiling. You cannot see where it ends.
+
+> climb beanstalk
+[ Above the Greenhouse                                  Score: 45  Moves: 40 ]
+You are about one quarter up the tall beanstalk, and 200 feet above the
+greenhouse.
+   There is a large leaf here which looks quite takeable.
+
+> get leaf
+[ Above the Greenhouse                                  Score: 45  Moves: 41 ]
+You pick up the large leaf.
+
+> climb beanstalk
+[ On Cloud                                              Score: 45  Moves: 42 ]
+This is where the tall beanstalk thins out and vanishes altogether.  You are
+resting on a fluffy white cloud.  It is rather silent up here.
+   There is a golden banana here, glistening in the light.
+
+> get banana
+Do you mean the green banana or the golden banana?
+
+> golden
+[ On Cloud                                              Score: 45  Moves: 43 ]
+You now have the banana.
+
+> d
+[ Above the Greenhouse                                  Score: 45  Moves: 44 ]
+You are about one quarter up the tall beanstalk, and 200 feet above the greenhouse.
+
+> d
+[ Greenhouse                                            Score: 45  Moves: 45 ]
+The greenhouse contains a variety of exotic plants, tropical greenery, and two
+exits.  In the middle of some purple-black shrubs sits the only empty plot,
+beside which is growing a banana tree.
+   A tall, healthy, and bright green beanstalk stretches high into the heavens.
+
+> roll leaf
+[ Greenhouse                                            Score: 50  Moves: 46 ]
+You now have a tough green stick in your hands.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> n
+[ Area Flung                                            Score: 50  Moves: 47 ]
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
+near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
+dismal cottage lies to the east.
+   You see a crumpled-up piece of paper with writing on it.
+
+> n
+[ Front of Pit                                          Score: 50  Moves: 48 ]
+Before you, spiralling downward, lies the great black maw of Blackwing's Pit.
+
+> n
+[ Front of Pit                                          Score: 50  Moves: 49 ]
+A portly gorilla emerges from the Pit's depths and bars your way. "Comin' to see the old boy, eh?" the gorilla chuckles, " Jolly good!  Er - there is the small matter of a tiny fee, of course. Purely for entry purposes, you understand..." He beams good-naturedly.
+
+> give banana to gorilla
+Do you mean the green banana or the golden banana?
+
+> golden
+[ Front of Pit                                          Score: 55  Moves: 50 ]
+The gorilla's nostrils open wide.  "Umm...er...that'll do nicely," he manages, relieving you of your fee.  He stumbles over to the side and stares at it, drooling in admiration.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> n
+[ Grand Hallway                                         Score: 55  Moves: 51 ]
+You are standing in the grand hallway of the Pit.  Faint light comes from an
+opening above you.  Large open doorways beckon from three sides.  A fireplace
+burns behind you.
+   There is a peculiarly shaped threaded object here.
+
+> get object
+[ Grand Hallway                                         Score: 55  Moves: 52 ]
+You pick up the threaded object.
+
+> light stick
+[ Grand Hallway                                         Score: 60  Moves: 53 ]
+It catches flame and starts burning steadily.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> w
+[ Taxedermist Shop                                      Score: 60  Moves: 54 ]
+This appears to be a taxedermist display area.  Stuffed creatures abound
+everywhere with plaques marking them below.  The flourescent bulbs above you
+are shattered.
+   Oddly enough, there is a bird here who is very much alive.  It is sleeping.
+
+> get bird
+[ Taxedermist Shop                                      Score: 60  Moves: 55 ]
+You pick up the sleeping bird.
+
+> e
+[ Grand Hallway                                         Score: 60  Moves: 56 ]
+You are standing in the grand hallway of the Pit.  Faint light comes from an opening above you.  Large open doorways beckon from three sides.  A fireplace burns behind you.
+
+> e
+[ Hex Room                                              Score: 60  Moves: 57 ]
+This room is shaped like a hexagon.  It is colored red, the overhead lights are
+shattered, and the floor has a colorful mosiac.
+   There is a long piece of wood here. It looks like a handle of some sort.
+
+> get handle
+[ Hex Room                                              Score: 60  Moves: 58 ]
+You pick up the long handle.
+
+> w
+[ Grand Hallway                                         Score: 60  Moves: 59 ]
+You are standing in the grand hallway of the Pit.  Faint light comes from an opening above you.  Large open doorways beckon from three sides.  A fireplace burns behind you.
+
+> n
+[ Dining Room                                           Score: 60  Moves: 60 ]
+An oval table and satin seats mark this room as the dining room.  The exits to
+the east and west are labeled, respectively, living room and den.  A closed
+doorway to the north is also present.  A brass ring is attached to the wall.
+   There is a ball of string here.  The string has an almost leathery feel to
+it.
+
+> make whip
+[ Dining Room                                           Score: 65  Moves: 61 ]
+Several strips of the leather are now firmly attached to the handle.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> w
+[ Den (of Lions)                                        Score: 65  Moves: 62 ]
+This is obviously the den.  I say obvious because the family of ferociouslooking lions who are glaring at you for disturbing them are presently occupying the room.  Behind them to the north is an open doorway.
+
+> tame lions
+[ Den (of Lions)                                        Score: 70  Moves: 63 ]
+They back off in fright, leaving you clear passage to the doorway.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> n
+[ Behind Den (of Lions)                                 Score: 80  Moves: 64 ]
+You are behind the den of lions.  Whatever they were placed there to guard must have already been removed, as there doesn't seem to be anything of value about.
+
+> s
+[ Den (of Lions)                                        Score: 80  Moves: 65 ]
+This is obviously the den.  I say obvious because the family of ferocious-
+looking lions who are glaring at you for disturbing them are presently
+occupying the room.  Behind them to the north is an open doorway.
+   A pack of lions are flattened against the wall, staring at you with much
+fear.
+
+> e
+[ Dining Room                                           Score: 80  Moves: 66 ]
+An oval table and satin seats mark this room as the dining room.  The exits to the east and west are labeled, respectively, living room and den.  A closed doorway to the north is also present.  A brass ring is attached to the wall.
+
+> e
+[ Living Room                                           Score: 80  Moves: 67 ]
+This is the living room.  It is rather strange, since everything here seems to
+be alive.  The chairs are singing, the lamp fixture is sweeping the carpet, and
+the air conditioner is coughing from your torch's smoke.  There is a door to
+the north.
+   On the floor there is a magic horn.
+
+> put reed in horn
+[ Living Room                                           Score: 80  Moves: 68 ]
+Done.
+
+> blow horn
+[ Living Room                                           Score: 90  Moves: 69 ]
+The door's black mood is suddenly replaced by a cheerful one.  "Trying to get through?" it observes, "my pleasure."  It opens wide.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> n
+[ Power Room                                            Score: 90  Moves: 70 ]
+This area appears to be the power source for the entire Pit complex.  Pipes and wires are strewn about, and there is a series of holes on the far end, all occupied save one.
+
+> screw object
+[ Power Room                                            Score: 90  Moves: 71 ]
+Done.
+
+> s
+[ Living Room                                           Score: 90  Moves: 72 ]
+This is the living room.  It is rather strange, since everything here seems to
+be alive.  The chairs are singing, the lamp fixture is sweeping the carpet, and
+the air conditioner is coughing from your torch's smoke.  There is a door to
+the north.
+   On the floor there is a magic horn.
+   There is a door here.
+
+> w
+[ Dining Room                                           Score: 90  Moves: 73 ]
+An oval table and satin seats mark this room as the dining room.  The exits to the east and west are labeled, respectively, living room and den.  A closed doorway to the north is also present.  A brass ring is attached to the wall.
+
+> twist ring
+[ Dining Room                                           Score: 90  Moves: 74 ]
+A section of the wall slides smoothly open.  There is now a closet there.
+
+> n
+[ Elevator                                              Score: 90  Moves: 75 ]
+You are in a tight closet, presumably the elevator. A red button is on the wall.
+
+> push button
+[ Downstairs in Elevator                                Score: 90  Moves: 76 ]
+You are in a tight closet, presumably  the elevator.  There is a red button on the wall.  It smells extremely bad here.
+
+> n
+[ Large Cavern                                          Score: 90  Moves: 77 ]
+This is a tremendous cavern.  There is a stifling stench in the air.
+   A 20 foot tall, wide and deep giant is snoring gratingly over here.
+
+> wake bird
+[ Large Cavern                                         Score: 100  Moves: 78 ]
+With a deafening SKRAKIT, the bird spreads its wings and flies away. The eyes of the giant open wide.  Then, upon catching sight of you, they open wider.  Wildy and speechlessly gesticulating in horror, it bounds to its feet and scrambles bellowing out of the room.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> d
+[ Staircase                                            Score: 100  Moves: 79 ]
+This is the bottom of the rickety staircase.  Before you stands a wooden wall, studded with many large keyholes.  The keyholes run from bottom to top, and are extraordinarily big.
+
+> put banana
+[ Staircase                                            Score: 110  Moves: 80 ]
+The bananas are now in the holes.  I know this is difficult to believe, but the bananas acted as a key and caused a secret passageway to open revealing a staircase leading downward.
+
+Congratulations!  Your cleverness has been rewarded with some more points.
+
+> d
+[ Safehold                                             Score: 150  Moves: 80 ]
+This is Blackwing's safe.  Buried among his various treasures is your precious flingshot.  You grab the flingshot ( and a fair helping to some spoils ) and win the game .
+
+***** You have won! *****
+
+Your score is 150 (out of 150 possible). You have visited 24 locations (out of 24 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

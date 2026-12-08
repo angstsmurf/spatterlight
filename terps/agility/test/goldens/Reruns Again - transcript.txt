@@ -1,0 +1,1355 @@
+
+Loading game...
+
+                        ╔══════════════════════════╗
+                        ║       RERUNS AGAIN       ║
+                        ║            by            ║
+                        ║                          ║
+                        ║       Neil Sorenson      ║
+                        ║           1992           ║
+                        ║                          ║
+                        ╚══════════════════════════╝
+
+                                version 1.3         
+                        ............................
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You have awakened from a particularly disturbing sleep; dreams of destruction and helplessness still cling to your consciousness as your head clears and you look around the stillness of your apartment.  All seems unnaturally quiet until you suddenly realize that you are completely alone; neither your zany roommate Eddie nor your loyal mutt Buttsky seem to be in the apartment with you. You've never been completely alone before and the feeling is initially frightening and overpowering.
+
+[Press any key...]
+
+[ Living Room                                             Score: 0  Moves: 0 ]
+This is the living room.  The walls are decorated with photographs and
+some generic wall-art spaced between the windows.  A few pieces of
+furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
+and a television set are placed strategically about the room.
+There is a doorway to the east that leads into the bedroom and the kitchen
+is to the west but the entire southern wall of the room is made up of
+opaque glass.
+   There are a few magazines here. ( on the coffee table )
+
+> get magazines
+[ Living Room                                             Score: 0  Moves: 1 ]
+You pick up the various magazines.
+
+> w
+[ Kitchen                                                 Score: 0  Moves: 2 ]
+This is the kitchen.  There are cupboards hung above the sink and white
+enamel oven, a dog bed placed against the wall, a tiny, round dining
+table with two wooden chairs besides it and a door that leads outside.
+   There is a ceramic cookie jar here.
+   A large white refrigerator stands near the door.
+
+> open fridge
+[ Kitchen                                                 Score: 0  Moves: 3 ]
+On opening the fridge, nothing seems out of the ordinary. That is, until you pick an lemon out of the fridge and notice that it is made of plastic or wax. On examining the food in the fridge, it seems that all the food is phony and the jars are all empty.
+
+> get jar
+[ Kitchen                                                 Score: 0  Moves: 4 ]
+You pick up the cookie jar.
+
+> get lemon
+[ Kitchen                                                 Score: 0  Moves: 5 ]
+You pick up the plastic lemon.
+
+> e
+[ Living Room                                             Score: 0  Moves: 6 ]
+This is the living room.  The walls are decorated with photographs and some generic wall-art spaced between the windows.  A few pieces of furniture make up the room: a sofa, a recliner, coffee table, a table lamp, and a television set are placed strategically about the room. There is a doorway to the east that leads into the bedroom and the kitchen is to the west but the entire southern wall of the room is made up of opaque glass.
+
+> x tv
+[x -> examine]
+[ Living Room                                             Score: 0  Moves: 7 ]
+This is a top-of-the-line SUNY television.  Sitting on top of it is a small, hand-held remote control.
+
+> get remote
+[ Living Room                                             Score: 0  Moves: 8 ]
+You pick up the tv remote.
+
+> aim remote at tv
+[ Living Room                                             Score: 0  Moves: 9 ]
+You point the remote control at the television set.
+
+> push button
+[ Living Room                                            Score: 0  Moves: 10 ]
+Suddenly, the television springs noisily into life!
+
+> change channel
+[ Living Room                                            Score: 0  Moves: 11 ]
+You click up one channel.
+Now on channel 2.
+
+> change channel
+[ Living Room                                            Score: 0  Moves: 12 ]
+You click up one channel.
+Now on channel 3.
+
+> change channel
+[ Living Room                                            Score: 0  Moves: 13 ]
+You click up one channel.
+Now on channel 4.
+
+> change channel
+[ Living Room                                            Score: 0  Moves: 14 ]
+You click up one channel.
+Now on channel 5.
+
+> touch tv
+[ Bradley Kitchen                                        Score: 0  Moves: 15 ]
+You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
+
+This is the Bradley Family kitchen. Decorated in high kitsch, it exudes
+antiseptic warmth and homeyness.
+A sliding-glass doorway leads east, out onto the patio and the living room
+is just to the south, past the dining table.
+An enormous sheet of opaque glass makes up one entire wall.
+   Gladys, the maid, is working here with a big grin on her face.
+   Marcie, the elder teenage daughter is here.
+   The middle boy, Paul is here.
+
+> e
+[ Patio                                                  Score: 0  Moves: 16 ]
+The harmony of the Bradley household is broken by an argument going on between Marcie and Paul. "You stole my miniskirt!" shrieks Marcie. "Get outta town, man! Besides, you took my football!" "What would I want with your crummy old football anyway?" "Well what the heck would I want with your lousy miniskirt?" "You just want to make me miss my date with Steve tonight!" "Give me a break!" This goes on ad nauseam... "Did not!" "Did so!" "I did NOT!" etc. etc.
+
+This is the Bradley patio. Clean, white plastic lawn furniture is carefully
+positioned under a great, plastic umbrella.
+To the east is the backyard.
+   Jane Bradley is here, arms crossed and impatient looking.
+   Sally Bradley, in pigtails and lace, is standing here.
+
+> e
+[ Yard                                                   Score: 0  Moves: 17 ]
+This is the Bradley's back-yard. There is a see-saw and jungle gym that have
+seen some use, a small sand-box surrounded by broken Hot-Wheels cars and
+a dog-house to the east where Tippy stays during the day.
+The patio is directly to the west.
+   Oldest boy, Grant, is here.
+   The youngest boy, Billy Bradley, is here.
+
+> e
+[ Dog House                                             Score: 10  Moves: 18 ]
+The inside of Tippy's dog-house is very cramped and slightly damp. The
+floor is made of soft dirt liberally sprinkled with doggie surprises.
+   Marcie's vinyl miniskirt is lying here.
+   A hefty, leather football is sitting here.
+   The Bradley's dog, Tippy, is crouched here.
+
+> open jar
+[ Dog House                                             Score: 10  Moves: 19 ]
+You have opened the jar.
+Inside, you see the following:
+   dog cookies ( in the jar )
+
+> give cookies to dog
+[ Dog House                                             Score: 10  Moves: 20 ]
+You throw Tippy the doggie treat and he snaps it out of the air, wagging his tail happily. With the cookie still in his mouth, Tippy trots out of the doghouse into the Bradley backyard. "Hey! You found our stuff!" Yells one of the Bradley kids. Marcie Bradley forces her arm into the confines of the doghouse and snatches up her miniskirt. "Cool! Now I have something to wear on my date with Steve!"
+
+> get football
+[ Dog House                                             Score: 10  Moves: 21 ]
+You pick up the billy's football.
+
+> w
+[ Yard                                                  Score: 10  Moves: 22 ]
+This is the Bradley's back-yard. There is a see-saw and jungle gym that have
+seen some use, a small sand-box surrounded by broken Hot-Wheels cars and
+a dog-house to the east where Tippy stays during the day.
+The patio is directly to the west.
+   Oldest boy, Grant, is here.
+   The youngest boy, Billy Bradley, is here.
+   The Bradley's dog, Tippy, is crouched here.
+
+> w
+[ Patio                                                 Score: 10  Moves: 23 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+This is the Bradley patio. Clean, white plastic lawn furniture is carefully
+positioned under a great, plastic umbrella.
+To the east is the backyard.
+   Jane Bradley is here, arms crossed and impatient looking.
+   Sally Bradley, in pigtails and lace, is standing here.
+
+> w
+[ Bradley Kitchen                                       Score: 10  Moves: 24 ]
+This is the Bradley Family kitchen. Decorated in high kitsch, it exudes
+antiseptic warmth and homeyness.
+A sliding-glass doorway leads east, out onto the patio and the living room
+is just to the south, past the dining table.
+An enormous sheet of opaque glass makes up one entire wall.
+   Gladys, the maid, is working here with a big grin on her face.
+   Marcie, the elder teenage daughter is here.
+   The middle boy, Paul is here.
+
+> throw football
+[ Bradley Kitchen                                       Score: 10  Moves: 25 ]
+Ignoring Mr. Bradley's warning not to play ball in the house, you grab the
+football and give it a good heave. It arcs across the room gracefully,
+ending its trajectory squarely on Marcie's nose.   *POW*
+"OW! My nose!!!"
+In seconds, her nose looks like an over-sized radish.
+"You idiot! Now I can't go on that date with Steve tonight! Not looking like
+ this! You've ruined my date and my nose you moron!"
+She throws the vinyl miniskirt to the floor and begins to cry.
+While all of this is going on, Paul snatches up the football and hides it
+quickly behind his back not wishing to lose it to his father who has just
+come into the room along with Mrs. Bradley.
+"Now what's going on here?"
+"Marcie! What happened to your nose?!"
+Jane just looks smug.
+
+> get miniskirt
+[ Bradley Kitchen                                       Score: 10  Moves: 26 ]
+You pick up the vinyl miniskirt.
+
+> s
+[ Bradley Living Room                                   Score: 10  Moves: 27 ]
+The Bradley living room is a spotless wonderland of acrylic and polyester fabrics. A Lazy-Butt recliner, sofa and tv make up most of the furnishings in this room. Mr. Bradley's den lies just to the southeast and the kitchen borders to the north.
+
+> se
+[ The Den                                               Score: 10  Moves: 28 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+Mr. Bradley's den is a tidy little nook that Mr. Bradley uses for his
+take-home work. There is a wide desk here with papers on top of it, as well
+as a picture of the entire Bradley family. (Gladys and Tippy included)
+   Mr. Bradley's wood driver is laying here.
+   A University of South Dakota diploma is here. ( on the wall )
+
+> get driver
+[ The Den                                               Score: 10  Moves: 29 ]
+You pick up the golf driver.
+
+> get diploma
+[ The Den                                               Score: 10  Moves: 30 ]
+You pick up the u.s.d. diploma.
+
+> nw
+[ Bradley Living Room                                   Score: 10  Moves: 31 ]
+The Bradley living room is a spotless wonderland of acrylic and polyester fabrics. A Lazy-Butt recliner, sofa and tv make up most of the furnishings in this room. Mr. Bradley's den lies just to the southeast and the kitchen borders to the north.
+
+> n
+[ Bradley Kitchen                                       Score: 10  Moves: 32 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+This is the Bradley Family kitchen. Decorated in high kitsch, it exudes
+antiseptic warmth and homeyness.
+A sliding-glass doorway leads east, out onto the patio and the living room
+is just to the south, past the dining table.
+An enormous sheet of opaque glass makes up one entire wall.
+   Gladys, the maid, is working here with a big grin on her face.
+   Mr. Bradley is here.
+   Mrs. Bradley is here.
+   Jane Bradley is here, arms crossed and impatient looking.
+   The middle boy, Paul is here.
+   Marcie, the elder teenage daughter, is here crying.
+
+> touch wall
+[ Living Room                                           Score: 10  Moves: 33 ]
+...suddenly you remember a time when you and Eddie were talking about the
+possibility of cancellation during one of the sponsor breaks. The conversation
+was weird and cryptic and comes to you in a hazy memory:
+...
+"Yeah, well, we've been running for 8 seasons now so I guess we can't
+ complain really."
+"Maybe, but I can't help being a little worried about rerun status; I mean,
+ what happens to you then?"
+"Hey, don't sweat it! I've heard that it isn't as bad as all that, sure you
+ end up doing the same shows over and over and over but that isn't
+ necessarily bad, is it?"
+"That's not the way I heard it! They say that reruns doom you to an eternity
+ of doing the same things repeatedly... no chance for escape!"
+"What?! Escape? What the heck are you talking about? Escape from what? Escape
+ TO what? You- Hey, that's our cue, grab the dog..."
+ ...
+The rest of the image fades away in your memory...
+
+You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
+
+This is the living room.  The walls are decorated with photographs and
+some generic wall-art spaced between the windows.  A few pieces of
+furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
+and a television set are placed strategically about the room.
+There is a doorway to the east that leads into the bedroom and the kitchen
+is to the west but the entire southern wall of the room is made up of
+opaque glass.
+   The TV is tuned to some kind of 60's sitcom with a bunch of kids.
+
+> change channel
+[ Living Room                                           Score: 10  Moves: 34 ]
+You click up one channel.
+Now on channel 6.
+
+> change channel
+[ Living Room                                           Score: 10  Moves: 35 ]
+You click up one channel.
+Now on channel 7.
+
+> change channel
+[ Living Room                                           Score: 10  Moves: 36 ]
+...suddenly you remember a time when you and Eddie were talking about the
+possibility of cancellation during one of the sponsor breaks. The conversation
+was weird and cryptic and comes to you in a hazy memory:
+...
+"Yeah, well, we've been running for 8 seasons now so I guess we can't
+ complain really."
+"Maybe, but I can't help being a little worried about rerun status; I mean,
+ what happens to you then?"
+"Hey, don't sweat it! I've heard that it isn't as bad as all that, sure you
+ end up doing the same shows over and over and over but that isn't
+ necessarily bad, is it?"
+"That's not the way I heard it! They say that reruns doom you to an eternity
+ of doing the same things repeatedly... no chance for escape!"
+"What?! Escape? What the heck are you talking about? Escape from what? Escape
+ TO what? You- Hey, that's our cue, grab the dog..."
+ ...
+The rest of the image fades away in your memory...
+
+You click up one channel.
+Now on channel 8.
+
+> change channel
+[ Living Room                                           Score: 10  Moves: 37 ]
+You click up one channel.
+Now on channel 9.
+
+> change channel
+[ Living Room                                           Score: 10  Moves: 38 ]
+...suddenly you remember a time when you and Eddie were talking about the
+possibility of cancellation during one of the sponsor breaks. The conversation
+was weird and cryptic and comes to you in a hazy memory:
+...
+"Yeah, well, we've been running for 8 seasons now so I guess we can't
+ complain really."
+"Maybe, but I can't help being a little worried about rerun status; I mean,
+ what happens to you then?"
+"Hey, don't sweat it! I've heard that it isn't as bad as all that, sure you
+ end up doing the same shows over and over and over but that isn't
+ necessarily bad, is it?"
+"That's not the way I heard it! They say that reruns doom you to an eternity
+ of doing the same things repeatedly... no chance for escape!"
+"What?! Escape? What the heck are you talking about? Escape from what? Escape
+ TO what? You- Hey, that's our cue, grab the dog..."
+ ...
+The rest of the image fades away in your memory...
+
+You click up one channel.
+Now on channel 10.
+
+> change channel
+[ Living Room                                           Score: 10  Moves: 39 ]
+You click up one channel.
+Now on channel 11.
+
+> change channel
+[ Living Room                                           Score: 10  Moves: 40 ]
+You click up one channel.
+Now on channel 12.
+
+> change channel
+[ Living Room                                           Score: 10  Moves: 41 ]
+You click up one channel.
+Now on channel 13.
+
+> change channel
+[ Living Room                                           Score: 10  Moves: 42 ]
+You click up one channel.
+Now on channel 1.
+You click up one channel.
+Now on channel 2.
+
+> change channel
+[ Living Room                                           Score: 10  Moves: 43 ]
+You click up one channel.
+Now on channel 3.
+
+> change channel
+[ Living Room                                           Score: 10  Moves: 44 ]
+You click up one channel.
+Now on channel 4.
+
+> touch tv
+[ Clearing                                              Score: 15  Moves: 45 ]
+You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
+
+This is the clearing in the middle of the jungle that the castaways use to
+meet with each other and to eat meals together.  There is a large bamboo
+dining table in the clearing that is surrounded by smaller bamboo chairs.
+A path leads south from the clearing to the lagoon and the huts of the
+castaways can be seen dotted along the wall of jungle foliage to the east.
+The western area of the clearing is edged by thick tropical jungle all the
+way to the enormous black, glass wall that blocks progress to the north.
+   Mulligan is standing here in his red shirt and wearing his sailor's cap.
+   The Captain is here, he looks ticked off, as usual.
+
+> w
+[ Jungle                                                Score: 15  Moves: 46 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+The jungle is quite a bit thicker here; large palms as well as heavy fronds and ferns grow here. All of the foliage and undergrowth hinders movement and visibility.
+
+> u
+[ Palm Tree                                             Score: 18  Moves: 47 ]
+As you shimmy up the palm tree as far as you can go, you begin to get the
+feeling that you are being watched by stealthy eyes.  Suddenly, a cackling
+shriek echoes through the jungle and you look up to see a small chimp in
+the fronds above you.
+   There is a grinning chimp in the palm fronds above you.
+
+> give magazines to chimp
+[ Palm Tree                                             Score: 18  Moves: 48 ]
+The chimp looks at you quizzically for a moment and then grabs the magazines from your hand. He then gives something over to you to free his other hand.
+
+> d
+[ Jungle                                                Score: 18  Moves: 49 ]
+The jungle is quite a bit thicker here; large palms as well as heavy fronds and ferns grow here. All of the foliage and undergrowth hinders movement and visibility.
+
+> e
+[ Clearing                                              Score: 18  Moves: 50 ]
+This is the clearing in the middle of the jungle that the castaways use to
+meet with each other and to eat meals together.  There is a large bamboo
+dining table in the clearing that is surrounded by smaller bamboo chairs.
+A path leads south from the clearing to the lagoon and the huts of the
+castaways can be seen dotted along the wall of jungle foliage to the east.
+The western area of the clearing is edged by thick tropical jungle all the
+way to the enormous black, glass wall that blocks progress to the north.
+   Mulligan is standing here in his red shirt and wearing his sailor's cap.
+   The Captain is here, he looks ticked off, as usual.
+
+> e
+[ Yard                                                  Score: 18  Moves: 51 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+This small yard is surrounded by extraordinarily dense jungle. To the west
+is a clearing and to the east a semi-circle of shabby, grass huts forms a
+small 'street'.
+   Amber, the TV star, is here; striking a pose.
+
+> se
+[ The Hoover's Hut                                      Score: 18  Moves: 52 ]
+...suddenly you remember a time when you and Eddie were talking about the
+possibility of cancellation during one of the sponsor breaks. The conversation
+was weird and cryptic and comes to you in a hazy memory:
+...
+"Yeah, well, we've been running for 8 seasons now so I guess we can't
+ complain really."
+"Maybe, but I can't help being a little worried about rerun status; I mean,
+ what happens to you then?"
+"Hey, don't sweat it! I've heard that it isn't as bad as all that, sure you
+ end up doing the same shows over and over and over but that isn't
+ necessarily bad, is it?"
+"That's not the way I heard it! They say that reruns doom you to an eternity
+ of doing the same things repeatedly... no chance for escape!"
+"What?! Escape? What the heck are you talking about? Escape from what? Escape
+ TO what? You- Hey, that's our cue, grab the dog..."
+ ...
+The rest of the image fades away in your memory...
+
+This is the Hoover's Hut and it is made up in quite a chic and elegant
+manner for a simple grass shelter. Giovanni-style drapes cover the windows
+while a rug made from many fur coats is spread across the sanded bamboo
+floor.  There is a bamboo bar against one wall with a variety of tropical
+mixers and such placed upon it.
+   A large pile of money is sitting here.
+   Mr. and Mrs. Hoover are here.
+
+> look
+[ The Hoover's Hut                                      Score: 18  Moves: 53 ]
+Mr. Hoover spots the driver that you are toting.
+"I say there, boy. How about dropping a tee in the yard. Mumsy and I will
+ be there shortly for the tee-off."
+
+This is the Hoover's Hut and it is made up in quite a chic and elegant
+manner for a simple grass shelter. Giovanni-style drapes cover the windows
+while a rug made from many fur coats is spread across the sanded bamboo
+floor.  There is a bamboo bar against one wall with a variety of tropical
+mixers and such placed upon it.
+   A large pile of money is sitting here.
+   Mr. and Mrs. Hoover are here.
+
+> nw
+[ Yard                                                  Score: 18  Moves: 54 ]
+Mr. Hoover spots the driver that you are toting.
+"I say there, boy. How about dropping a tee in the yard. Mumsy and I will
+ be there shortly for the tee-off."
+
+This small yard is surrounded by extraordinarily dense jungle. To the west
+is a clearing and to the east a semi-circle of shabby, grass huts forms a
+small 'street'.
+   Amber, the TV star, is here; striking a pose.
+
+> drop tee
+[ Yard                                                  Score: 18  Moves: 55 ]
+Mr. and Mrs. Hoover come out into the yard and watch you set up the tee. Mr. Hoover takes the club from your hands and asks: "Now where is that ball, caddie?"
+
+> give lemon to hoover
+[ Yard                                                  Score: 18  Moves: 56 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+"I say, this boy is a genius! Let me play through will you?" Mr. Hoover takes the yellow lemon and proceeds to tee off. He completely ignores you.
+
+> se
+[ The Hoover's Hut                                      Score: 18  Moves: 57 ]
+...you feel a dim sense of realization for a brief moment but it passes. All you remember is something about the importance of the opaque wall that seems to be everywhere...
+
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+This is the Hoover's Hut and it is made up in quite a chic and elegant
+manner for a simple grass shelter. Giovanni-style drapes cover the windows
+while a rug made from many fur coats is spread across the sanded bamboo
+floor.  There is a bamboo bar against one wall with a variety of tropical
+mixers and such placed upon it.
+   A large pile of money is sitting here.
+
+> get money
+[ The Hoover's Hut                                      Score: 18  Moves: 58 ]
+You pick up the mr. hoover's money.
+
+> nw
+[ Yard                                                  Score: 18  Moves: 59 ]
+This small yard is surrounded by extraordinarily dense jungle. To the west
+is a clearing and to the east a semi-circle of shabby, grass huts forms a
+small 'street'.
+   Amber, the TV star, is here; striking a pose.
+   Mr. and Mrs. Hoover are here.
+
+> w
+[ Clearing                                              Score: 18  Moves: 60 ]
+This is the clearing in the middle of the jungle that the castaways use to
+meet with each other and to eat meals together.  There is a large bamboo
+dining table in the clearing that is surrounded by smaller bamboo chairs.
+A path leads south from the clearing to the lagoon and the huts of the
+castaways can be seen dotted along the wall of jungle foliage to the east.
+The western area of the clearing is edged by thick tropical jungle all the
+way to the enormous black, glass wall that blocks progress to the north.
+   Mulligan is standing here in his red shirt and wearing his sailor's cap.
+   The Captain is here, he looks ticked off, as usual.
+
+> touch wall
+[ Living Room                                           Score: 18  Moves: 61 ]
+You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
+
+This is the living room.  The walls are decorated with photographs and
+some generic wall-art spaced between the windows.  A few pieces of
+furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
+and a television set are placed strategically about the room.
+There is a doorway to the east that leads into the bedroom and the kitchen
+is to the west but the entire southern wall of the room is made up of
+opaque glass.
+   The TV is tuned to some kind of 60's sitcom about an island.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 62 ]
+You click up one channel.
+Now on channel 5.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 63 ]
+You click up one channel.
+Now on channel 6.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 64 ]
+You click up one channel.
+Now on channel 7.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 65 ]
+You click up one channel.
+Now on channel 8.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 66 ]
+You click up one channel.
+Now on channel 9.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 67 ]
+You click up one channel.
+Now on channel 10.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 68 ]
+You click up one channel.
+Now on channel 11.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 69 ]
+You click up one channel.
+Now on channel 12.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 70 ]
+You click up one channel.
+Now on channel 13.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 71 ]
+You click up one channel.
+Now on channel 1.
+You click up one channel.
+Now on channel 2.
+
+> touch tv
+[ Pledge Room                                           Score: 18  Moves: 72 ]
+You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
+
+This is the PBS pledge room. There are phones lined along desks which are
+being answered by busy volunteers. A digital sign on the wall indicates the
+amount of money being received by viewers and above the sign sit the gifts
+given to those who donate.
+At one end of the room is a shiny, opaque wall made out of glass.
+   The PBS Pledge Host is here, begging and cajoling viewers for donations.
+
+> give money to host
+[ Pledge Room                                           Score: 18  Moves: 73 ]
+You hand over the pile of money to the channel 2 host and he accepts with
+wide, staring eyes.
+"Thank you very much for your generous contribution! Not only do you help
+ us bring more quality programs like 'Bathrooms of Discovery' and
+ 'Boring Moments in History' but also great British humor as well.
+ You will be receiving the channel 2 program guide plus the channel 2 pen
+ will be sent to your home as well.
+ Thanks again for your generosity!"
+The host pumps your hand a few times and then turns his attentions back
+towards the phones.
+
+> touch wall
+[ Living Room                                           Score: 18  Moves: 74 ]
+You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
+
+This is the living room.  The walls are decorated with photographs and
+some generic wall-art spaced between the windows.  A few pieces of
+furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
+and a television set are placed strategically about the room.
+There is a doorway to the east that leads into the bedroom and the kitchen
+is to the west but the entire southern wall of the room is made up of
+opaque glass.
+   The TV is tuned to a drab-looking man droning on about something.
+   A Channel 2 donation-gift ink pen is sitting here.
+
+> get pen
+[ Living Room                                           Score: 18  Moves: 75 ]
+...suddenly you remember a time when you and Eddie were talking about the
+possibility of cancellation during one of the sponsor breaks. The conversation
+was weird and cryptic and comes to you in a hazy memory:
+...
+"Yeah, well, we've been running for 8 seasons now so I guess we can't
+ complain really."
+"Maybe, but I can't help being a little worried about rerun status; I mean,
+ what happens to you then?"
+"Hey, don't sweat it! I've heard that it isn't as bad as all that, sure you
+ end up doing the same shows over and over and over but that isn't
+ necessarily bad, is it?"
+"That's not the way I heard it! They say that reruns doom you to an eternity
+ of doing the same things repeatedly... no chance for escape!"
+"What?! Escape? What the heck are you talking about? Escape from what? Escape
+ TO what? You- Hey, that's our cue, grab the dog..."
+ ...
+The rest of the image fades away in your memory...
+
+You pick up the ink pen.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 76 ]
+You click up one channel.
+Now on channel 3.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 77 ]
+You click up one channel.
+Now on channel 4.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 78 ]
+You click up one channel.
+Now on channel 5.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 79 ]
+You click up one channel.
+Now on channel 6.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 80 ]
+You click up one channel.
+Now on channel 7.
+
+> change channel
+[ Living Room                                           Score: 18  Moves: 81 ]
+You click up one channel.
+Now on channel 8.
+
+> touch tv
+[ Office                                                Score: 18  Moves: 82 ]
+You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
+
+You are in an elegant legal office decorated with expensive art prints and
+hundreds of legal volumes stacked on oak shelves. Heavy, leather chairs
+surround a desk lit by gilded banker's lamps and several framed degrees
+hang from the wall.
+The entire north wall is made up of thick, dull glass and door leads out
+into the eastern corridor.
+   Vincent's evidence release forms are laying here.
+   Vincent Cajones, powerful L.A. attorney, is here.
+
+> z
+[z -> wait]
+[ Office                                                Score: 18  Moves: 83 ]
+Vincent is speaking on the phone to what is presumably a client.
+"Don't settle out of court! Listen to me on this one. I have this case in
+ the bag. There is no way that the makers of Wacky Glue are going to come
+ out of this clean, hey, you had your head accidently glued to a phone for
+ two days! And how long did it take to get that sweater off when the glue
+ container exploded?
+ We will have no problems with this case.
+ Hey, I gotta run, talk to you later and by the way, use scotch-tape next
+ time."
+He puts down the phone and looks you over.
+"You must be the new paralegal that the firm is thinking about hiring, I'd
+ love to get you started running documents for me but I need to see your
+ diploma. I know that the personnel office told you to bring it here when
+ you came in to work."
+
+> give diploma to vincent
+[ Office                                                Score: 18  Moves: 84 ]
+Vincent glances at your (Mr. Bradley's) diploma and smiles.
+"Yeah, this looks just great. Hey, South Dakota, rah! rah! Anyway, look, I
+ need you to take some very important evidence release forms over to the
+ courthouse across the street.
+ And you'll need this to get in."
+Vincent hands you a court I.D. which you pocket.
+ "Now run along and deliver those forms."
+
+> get forms
+[ Office                                                Score: 18  Moves: 85 ]
+You pick up the legal forms.
+
+> wear id
+[ Office                                                Score: 18  Moves: 86 ]
+You put on the id.
+
+> put forms in jar
+[ Office                                                Score: 18  Moves: 87 ]
+You place the forms in the jar.
+
+> close jar
+[ Office                                                Score: 18  Moves: 88 ]
+You have closed the jar.
+
+> e
+[ Corridor                                              Score: 18  Moves: 89 ]
+This corridor leads both west and east, through the halls and legal offices of WHEE, SKINNIM, & HOWE. There is an open office door to the west and a wide lobby to the east.
+
+> e
+[ Lobby                                                 Score: 18  Moves: 90 ]
+This is the lobby of the WHEE, SKINNIM, & HOWE legal firm. Cool marble floors and tasteful wall hangings set an aristocratic atmosphere for the visitor. There is an office hallway to the west and the lobby's revolving doors open out into the street on the east side. Through the glass, revolving doors you see a torrent of rain pouring down onto the street.
+
+> e
+[ Street                                                Score: 18  Moves: 91 ]
+This is a busy L.A. street at mid-day and the traffic is terrible. To the west side of the street lies the legal office and to the east sits the enormous L.A. courthouse. To compound the mess and confusion, there is an afternoon shower in progress; great sheets of rain are pounding the L.A. streets.
+
+> e
+[ Courtroom                                             Score: 38  Moves: 92 ]
+The L.A. courtroom, if not functional, is at least majestic. The judge's
+bench takes up a great deal of the far wall and set before the rows of
+chairs is the evidence table.
+   A nice, red sweater is here. ( on the evidence bench)
+   A tube of Wacky Glue is sitting here. ( on the evidence bench)
+   The court bailiff, an enormous man in a tight, blue uniform is standing here.
+
+> open jar
+[ Courtroom                                             Score: 38  Moves: 93 ]
+You have opened the jar.
+Inside, you see the following:
+   legal forms
+
+> sign forms
+[ Courtroom                                             Score: 38  Moves: 94 ]
+With a quick flourish, you sign the bottom of the forms:
+  Ima Allius.
+
+> give forms to bailiff
+[ Courtroom                                             Score: 38  Moves: 95 ]
+The bailiff takes the forms from you and scans them briefly.
+"These look good, go ahead and take the case evidence. I need to hang onto
+ these forms for Judge Pustizzi.
+ Have a nice day."
+
+> get sweater
+[ Courtroom                                             Score: 38  Moves: 96 ]
+You pick up the red sweater.
+
+> get glue
+[ Courtroom                                             Score: 38  Moves: 97 ]
+You pick up the super glue.
+
+> wear sweater
+[ Courtroom                                             Score: 38  Moves: 98 ]
+You put on the sweater.
+
+> w
+[ Street                                                Score: 38  Moves: 99 ]
+This is a busy L.A. street at mid-day and the traffic is terrible. To the west side of the street lies the legal office and to the east sits the enormous L.A. courthouse. To compound the mess and confusion, there is an afternoon shower in progress; great sheets of rain are pounding the L.A. streets.
+
+> fill jar with water
+[ Street                                               Score: 38  Moves: 100 ]
+The cookie jar fills rapidly with water.
+
+> w
+[ Lobby                                                Score: 38  Moves: 101 ]
+This is the lobby of the WHEE, SKINNIM, & HOWE legal firm. Cool marble floors and tasteful wall hangings set an aristocratic atmosphere for the visitor. There is an office hallway to the west and the lobby's revolving doors open out into the street on the east side. Through the glass, revolving doors you see a torrent of rain pouring down onto the street.
+
+> w
+[ Corridor                                             Score: 38  Moves: 102 ]
+This corridor leads both west and east, through the halls and legal offices of WHEE, SKINNIM, & HOWE. There is an open office door to the west and a wide lobby to the east.
+
+> w
+[ Office                                               Score: 38  Moves: 103 ]
+You are in an elegant legal office decorated with expensive art prints and
+hundreds of legal volumes stacked on oak shelves. Heavy, leather chairs
+surround a desk lit by gilded banker's lamps and several framed degrees
+hang from the wall.
+The entire north wall is made up of thick, dull glass and door leads out
+into the eastern corridor.
+   Vincent Cajones, powerful L.A. attorney, is here.
+
+> touch wall
+[ Living Room                                          Score: 38  Moves: 104 ]
+You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
+
+This is the living room.  The walls are decorated with photographs and
+some generic wall-art spaced between the windows.  A few pieces of
+furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
+and a television set are placed strategically about the room.
+There is a doorway to the east that leads into the bedroom and the kitchen
+is to the west but the entire southern wall of the room is made up of
+opaque glass.
+   The TV is tuned to some kind of legal drama.
+
+> change channel
+[ Living Room                                          Score: 38  Moves: 105 ]
+You click up one channel.
+Now on channel 9.
+
+> change channel
+[ Living Room                                          Score: 38  Moves: 106 ]
+You click up one channel.
+Now on channel 10.
+
+> change channel
+[ Living Room                                          Score: 38  Moves: 107 ]
+You click up one channel.
+Now on channel 11.
+
+> change channel
+[ Living Room                                          Score: 38  Moves: 108 ]
+You click up one channel.
+Now on channel 12.
+
+> change channel
+[ Living Room                                          Score: 38  Moves: 109 ]
+You click up one channel.
+Now on channel 13.
+
+> change channel
+[ Living Room                                          Score: 38  Moves: 110 ]
+You click up one channel.
+Now on channel 1.
+You click up one channel.
+Now on channel 2.
+
+> change channel
+[ Living Room                                          Score: 38  Moves: 111 ]
+You click up one channel.
+Now on channel 3.
+
+> change channel
+[ Living Room                                          Score: 38  Moves: 112 ]
+You click up one channel.
+Now on channel 4.
+
+> change channel
+[ Living Room                                          Score: 38  Moves: 113 ]
+You click up one channel.
+Now on channel 5.
+
+> change channel
+[ Living Room                                          Score: 38  Moves: 114 ]
+You click up one channel.
+Now on channel 6.
+
+> change channel
+[ Living Room                                          Score: 38  Moves: 115 ]
+You click up one channel.
+Now on channel 7.
+
+> touch tv
+[ Bridge                                               Score: 38  Moves: 116 ]
+You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
+
+You are currently on the command bridge of the U.S.S. Entitlement; a
+SpaceFleet starship on a 5 season mission to seek out new life etc. etc.
+The bridge is made up of computer stations and ship controls, all of which
+are being monitored and manned by the intrepid crew.
+There is an enormous viewscreen to the front of the bridge as well as a
+wall of opaque glass that takes up one whole bulkhead.
+To the east of the bridge is the turbolift, which travels to the transporter
+room as well as other decks of the ship.
+   You see the planet Krelbourne on the viewscreen.
+   Captain Kirby, one of SpaceFleet's best is here, ready for action.
+   Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
+   Lt. Solo, the navigator, is at his station.
+   A tough-looking security guard in a red uniform eyeballs you intently.
+
+> z
+[z -> wait]
+[ Bridge                                               Score: 38  Moves: 117 ]
+Captain Kirby is gazing at the viewscreen as he begins to speak.
+"Captain's Log: SpaceDate 534269 point 6, the U.S.S. Entitlement seems to be
+ held powerless in a field of energy projected by an alien space probe.
+ Sensors are useless, morale is fading. I must find a way to free my ship
+ from the unknown force which it holding her."
+Mr. Spark interjects:
+"Captain, limited sensor information indicates a power emission from the
+ planet's surface."
+"Analysis Spark?"
+"Inconclusive at this time Sir. I would hypothesize that the probe holding
+ the Entitlement is being powered by a device located on the surface of the
+ planet below."
+"God, you're clever Spark."
+"Thank you Captain."
+The guard seems to be getting angrier.
+
+> e
+[ Transporter Room                                     Score: 63  Moves: 118 ]
+Suddenly, Captain Kirby turns in his chair and sees you standing off to the
+side of Lt. Solo's console. He looks you over quickly and says:
+"Security. Prepare the transporter room for a landing party. We'll get to
+ bottom of this right now."
+Captain Kirby must think you're a security officer what with that red
+sweater you're wearing.
+With that, Kirby gets up out of his chair and signals Cmdr. Spark to follow
+him to the transporter room.
+
+A quick jaunt brings you here: the transporter room.
+The transporter room is a medium-sized room who's floor is made up of
+small pads that break down a person's molecules in order to transport
+or 'beam' them long distances.
+The turbolift back to the bridge lies along the western wall.
+   Captain Kirby, one of SpaceFleet's best is here, ready for action.
+   Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
+   Lt. Dedmann, the red-shirted security officer, fingers his phaser nervously.
+   Lt. Snott is here, he looks drunk.
+
+> beam me down
+[ Surface of Krelbourne                                Score: 83  Moves: 119 ]
+"Beam us down Snotty!" orders Kirby to Lt. Snott. You feel strangely disassociated with your body as you are broken down into you component molecules and transported instantly to the surface of the planet.
+
+Although a class 'M' world, this portion of the planet is a bare and desolate
+wasteland of dunes and broken stone, it is difficult to tell which way is
+which due to magnetic interference on the crew's tricorders.
+   Captain Kirby, one of SpaceFleet's best is here, ready for action.
+   Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
+   Lt. Dedmann, the red-shirted security officer, fingers his phaser nervously.
+
+> n
+[ Surface of Krelbourne                                Score: 83  Moves: 120 ]
+Although a class 'M' world, this portion of the planet is a bare and desolate
+wasteland of dunes and broken stone, it is difficult to tell which way is
+which due to magnetic interference on the crew's tricorders.
+   Captain Kirby, one of SpaceFleet's best is here, ready for action.
+   Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
+   Lt. Dedmann, the red-shirted security officer, fingers his phaser nervously.
+
+> n
+[ Surface of Krelbourne                                Score: 83  Moves: 121 ]
+Although a class 'M' world, this portion of the planet is a bare and desolate
+wasteland of dunes and broken stone, it is difficult to tell which way is
+which due to magnetic interference on the crew's tricorders.
+   There is a vast, super-computer here. Charged with power.
+   Captain Kirby, one of SpaceFleet's best is here, ready for action.
+   Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
+   Lt. Dedmann, the red-shirted security officer, fingers his phaser nervously.
+
+> x computer
+[x -> examine]
+[ Surface of Krelbourne                                Score: 83  Moves: 122 ]
+"Captain, this device is evidently the primary source of power for the alien
+ probe which is holding the Entitlement Prisoner." Spark indicates the
+ computer.
+"Any ideas Spark?"
+"I would hypothesize that the device is powered through an underground
+ energy source; directing that power to the orbiting probe-"
+Spark is cut off by a loud voice emitted from the computer.
+"YOU ARE HUMANOIDS. YOU ARE INFERIOR. YOU MUST BE DESTROYED. I WILL CLEANSE
+ THE UNIVERSE OF INFECTIOUS HUMANOID LIFE. YOU ARE INFECTIOUS HUMANOID LIFE
+ AND THEREFORE I WILL ERADICATE YOU."
+Kirby whispers to Spark:
+"Any chance you can do one of those Venusian logic puzzles and make this
+ computer blow a synapse?"
+"Negative Captain, it looks as if we shall need an alternate plan of action
+ to deal with this device."
+"AS I WAS SAYING; YOU WILL BE ERADICATED. ETC. ETC."
+
+"I WILL ERADICATE YOU AND YOUR VESSEL, INSIGNIFICANT HUMANOID LIFE-FORMS."
+
+The super-computer is alive with the sounds of humming circuitry and flickering lights along its chrome panels.  The computer is roughly four meters wide and 3 meters high, ringed power couplings dig deep into the sands of Krelbourne and a single broadcast antenna is aimed into the vast sky.
+
+> throw water on computer
+[ Surface of Krelbourne                                Score: 83  Moves: 123 ]
+You throw the water onto the gleaming computer and all hell breaks loose; sparks begin to snap and sizzle from the chrome facade of the machine as iron-grey smoke begins oozing out of the computers ports.
+"NO! I CANNOT DIE! I AM ALL POWERFUL! DOES NOT COMPUTE! NOOOOOOOOOO!"
+
+                  KRZZZPPPZP!
+
+And so, another self-aware computer bites the dust...
+
+> get antenna
+[ Surface of Krelbourne                                Score: 83  Moves: 124 ]
+You pick up the computer antenna.
+
+> beam me up
+[ Transporter Room                                     Score: 83  Moves: 125 ]
+...you feel a dim sense of realization for a brief moment but it passes. All you remember is something about the importance of the opaque wall that seems to be everywhere...
+
+"Four to beam up Snott." orders Kirby to Lt. Snott. Your surroundings suddenly shift as you reappear on the transporter pad aboard the Entitlement.
+
+A quick jaunt brings you here: the transporter room.
+The transporter room is a medium-sized room who's floor is made up of
+small pads that break down a person's molecules in order to transport
+or 'beam' them long distances.
+The turbolift back to the bridge lies along the western wall.
+   Captain Kirby, one of SpaceFleet's best is here, ready for action.
+   Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
+   Lt. Dedmann, the red-shirted security officer, fingers his phaser nervously.
+   Lt. Snott is here, he looks drunk.
+
+> w
+[ Bridge                                               Score: 83  Moves: 126 ]
+You are currently on the command bridge of the U.S.S. Entitlement; a
+SpaceFleet starship on a 5 season mission to seek out new life etc. etc.
+The bridge is made up of computer stations and ship controls, all of which
+are being monitored and manned by the intrepid crew.
+There is an enormous viewscreen to the front of the bridge as well as a
+wall of opaque glass that takes up one whole bulkhead.
+To the east of the bridge is the turbolift, which travels to the transporter
+room as well as other decks of the ship.
+   You see the planet Krelbourne on the viewscreen.
+   Captain Kirby, one of SpaceFleet's best is here, ready for action.
+   Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
+   Lt. Solo, the navigator, is at his station.
+   A tough-looking security guard in a red uniform stands at alert.
+   Lt. Dedmann, the red-shirted security officer, fingers his phaser nervously.
+
+> touch wall
+[ Living Room                                          Score: 83  Moves: 127 ]
+The landing party leaves the bridge and goes back to the transporter room. You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
+
+This is the living room.  The walls are decorated with photographs and
+some generic wall-art spaced between the windows.  A few pieces of
+furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
+and a television set are placed strategically about the room.
+There is a doorway to the east that leads into the bedroom and the kitchen
+is to the west but the entire southern wall of the room is made up of
+opaque glass.
+   The TV is tuned to some sci-fi television show.
+
+> z
+[z -> wait]
+[ Living Room                                          Score: 83  Moves: 128 ]
+...you feel a dim sense of realization for a brief moment but it passes. All you remember is something about the importance of the opaque wall that seems to be everywhere...
+
+Time passes...
+
+> z
+[z -> wait]
+[ Living Room                                          Score: 83  Moves: 129 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Living Room                                          Score: 83  Moves: 130 ]
+...the wall! That was it! You were trying to find a way through the opaque wall but there was nothing in your tv sitcom house that could break through the wall. Tv sitcom? Argh! Now it all comes back to you, you and Eddie and Buttsky are just characters on a tv sitcom called 'He's the Boss' and after 8 seasons of good ratings the show was finally being canceled.
+
+You decided that you didn't want to risk the endless purgatory of reruns and wanted to find some way to escape before it happened. Escape, yeah. But how? One of the old-timers said that it might be possible to slip through the wall if it ever weakened but that was a pretty rare event. It would take a major restructuring of a rerun to weaken the line of events enough to weaken the wall. Isn't that why you hid out between shows? In order to sneak into the other reruns and re-order the events in an attempt to weaken the wall? And what better way to do so than by helping the castaways find a way off of 'Mulligan's Island', yeah, that would really throw a wrench in the works! ...
+
+> z
+[z -> wait]
+[ Living Room                                          Score: 83  Moves: 131 ]
+Time passes...
+
+> change channel
+[ Living Room                                          Score: 83  Moves: 132 ]
+You click up one channel.
+Now on channel 8.
+
+> change channel
+[ Living Room                                          Score: 83  Moves: 133 ]
+You click up one channel.
+Now on channel 9.
+
+> change channel
+[ Living Room                                          Score: 83  Moves: 134 ]
+You click up one channel.
+Now on channel 10.
+
+> change channel
+[ Living Room                                          Score: 83  Moves: 135 ]
+You click up one channel.
+Now on channel 11.
+
+> change channel
+[ Living Room                                          Score: 83  Moves: 136 ]
+You click up one channel.
+Now on channel 12.
+
+> change channel
+[ Living Room                                          Score: 83  Moves: 137 ]
+You click up one channel.
+Now on channel 13.
+
+> change channel
+[ Living Room                                          Score: 83  Moves: 138 ]
+You click up one channel.
+Now on channel 1.
+You click up one channel.
+Now on channel 2.
+
+> change channel
+[ Living Room                                          Score: 83  Moves: 139 ]
+You click up one channel.
+Now on channel 3.
+
+> change channel
+[ Living Room                                          Score: 83  Moves: 140 ]
+You click up one channel.
+Now on channel 4.
+
+> touch tv
+[ Clearing                                             Score: 83  Moves: 141 ]
+You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
+
+This is the clearing in the middle of the jungle that the castaways use to
+meet with each other and to eat meals together.  There is a large bamboo
+dining table in the clearing that is surrounded by smaller bamboo chairs.
+A path leads south from the clearing to the lagoon and the huts of the
+castaways can be seen dotted along the wall of jungle foliage to the east.
+The western area of the clearing is edged by thick tropical jungle all the
+way to the enormous black, glass wall that blocks progress to the north.
+   Mulligan is standing here in his red shirt and wearing his sailor's cap.
+   The Captain is here, he looks ticked off, as usual.
+
+> w
+[ Jungle                                               Score: 83  Moves: 142 ]
+The jungle is quite a bit thicker here; large palms as well as heavy fronds and ferns grow here. All of the foliage and undergrowth hinders movement and visibility.
+
+> u
+[ Palm Tree                                            Score: 83  Moves: 143 ]
+As you shimmy up the palm tree as far as you can go, you begin to get the
+feeling that you are being watched by stealthy eyes.  Suddenly, a cackling
+shriek echoes through the jungle and you look up to see a small chimp in
+the fronds above you.
+   There is a grinning chimp in the palm fronds above you.
+
+> give jar to chimp
+[ Palm Tree                                            Score: 83  Moves: 144 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+The chimp looks at you quizzically for a moment and then grabs the jar from your hand. He then gives something over to you to free his other hand.
+
+> d
+[ Jungle                                               Score: 83  Moves: 145 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+The jungle is quite a bit thicker here; large palms as well as heavy fronds and ferns grow here. All of the foliage and undergrowth hinders movement and visibility.
+
+> e
+[ Clearing                                             Score: 83  Moves: 146 ]
+This is the clearing in the middle of the jungle that the castaways use to
+meet with each other and to eat meals together.  There is a large bamboo
+dining table in the clearing that is surrounded by smaller bamboo chairs.
+A path leads south from the clearing to the lagoon and the huts of the
+castaways can be seen dotted along the wall of jungle foliage to the east.
+The western area of the clearing is edged by thick tropical jungle all the
+way to the enormous black, glass wall that blocks progress to the north.
+   Mulligan is standing here in his red shirt and wearing his sailor's cap.
+   The Captain is here, he looks ticked off, as usual.
+
+> s
+[ Lagoon                                               Score: 83  Moves: 147 ]
+This is the Lagoon. The shore here is made up of smooth, white sands that
+stretch down into the ocean. The wreck of the S.S. Halibut is here, although
+there is not much left to the ship, no more than a wooden frame really.
+   A deflated weather balloon is laying here.
+   The Scientist is here. He is scratching his head and thinking.
+   Mary-Loo is here.
+
+> give miniskirt to doc
+[ Lagoon                                               Score: 83  Moves: 148 ]
+The Scientist looks over the miniskirt very carefully.
+"Why this is perfect! I should be able to fashion an acrylic patch for the
+ balloon using the material from this article of clothing. As soon as a
+ suitable patch is made, I shall need to find a way to epoxy the patch in
+ place."
+
+> give glue to doc
+[ Lagoon                                               Score: 83  Moves: 149 ]
+The Scientist examines the glue.
+"This emulsifier will be perfect for attaching a vinyl patch to the damaged
+ weather balloon! The seal created with this glue should be able to hold a
+ one foot square patch of vinyl with relative ease!"
+
+> look
+[ Lagoon                                               Score: 83  Moves: 150 ]
+The Scientist works quickly. Using the Wacky glue, he fastens Marcie's
+miniskirt to the damaged balloon and seals the hole shut.
+"There, the damage seems to be repaired. The only problem now is to find
+ a suitable piece of metal to act as an antenna for the radio
+transceiver."
+
+This is the Lagoon. The shore here is made up of smooth, white sands that
+stretch down into the ocean. The wreck of the S.S. Halibut is here, although
+there is not much left to the ship, no more than a wooden frame really.
+   A deflated weather balloon is laying here.
+   The Scientist is here. He is scratching his head and thinking.
+   Mary-Loo is here.
+
+> give screwdriver to doc
+[ Lagoon                                               Score: 83  Moves: 151 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+The Scientist takes the screwdriver from you and says: "Thank you very much, I gauge my chances at getting the portable radio to work on a higher bandwidth at more than fifty percent now!"
+
+> give antenna to doc
+[ Lagoon                                               Score: 83  Moves: 152 ]
+The Scientist seems very excited over the antenna. He takes it from your
+hand and examines it very closely.
+"This is a perfect transceiver antenna and will suit our purposes quite
+ well!"
+In a matter of moments, the Scientist has affixed the antenna to the now
+repaired weather balloon.
+"We shall be able to use the portable radio to broadcast an S.O.S. from
+ the elevated balloon, the problem being how to elevate this balloon..."
+
+> get balloon
+[ Lagoon                                               Score: 83  Moves: 153 ]
+You pick up the weather balloon.
+
+> n
+[ Clearing                                             Score: 83  Moves: 154 ]
+...you feel a dim sense of realization for a brief moment but it passes. All you remember is something about the importance of the opaque wall that seems to be everywhere...
+
+This is the clearing in the middle of the jungle that the castaways use to
+meet with each other and to eat meals together.  There is a large bamboo
+dining table in the clearing that is surrounded by smaller bamboo chairs.
+A path leads south from the clearing to the lagoon and the huts of the
+castaways can be seen dotted along the wall of jungle foliage to the east.
+The western area of the clearing is edged by thick tropical jungle all the
+way to the enormous black, glass wall that blocks progress to the north.
+   Mulligan is standing here in his red shirt and wearing his sailor's cap.
+   The Captain is here, he looks ticked off, as usual.
+
+> w
+[ Jungle                                               Score: 83  Moves: 155 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+The jungle is quite a bit thicker here; large palms as well as heavy fronds and ferns grow here. All of the foliage and undergrowth hinders movement and visibility.
+
+> sw
+[ Hot Spring                                           Score: 83  Moves: 156 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+This part of the jungle feels somewhat warmer than the other portions. That is quickly explained by the presence of several geyser-like hot springs that vent steam into the air.
+
+> fill balloon with air
+[ Hot Spring                                           Score: 83  Moves: 157 ]
+What a great idea! You manage to affix the bottom of the weather balloon to
+one of the hot air vents and its only a matter of minutes before the balloon
+begins to bulge and fill out with the heated vapors.
+Once the balloon has filled out completely, you attempt to remove it from
+the vent and it begins to drag you upward.
+Struggling to keep your footing, you decide to let go of the balloon rather
+than be sucked upwards into the atmosphere.
+The sight of the ascending balloon draws the attention of the castaways who
+all rush to the hot springs.
+"Wow! That's terrific! Now we're sure to get rescued!" shouts Mulligan.
+"Yup! It sure looks like it little buddy!"
+You are surrounded by the castaways who all strain to look upwards at the
+vanishing balloon, the Scientist begins to talk into the modified portable
+radio:
+"S.O.S.! Mayday! This is a transmission from the passengers and crew of the
+ S.S. Halibut! S.O.S!"
+The Scientist continues to give that same message over and over until a
+voice comes over the radio:
+"Crew of Halibut, this is Coast Guard survey helo number 66-B. I read your
+ message, am tracking your signal, over."
+The castaways are ecstatic! Hands pat you on the back and several of the
+ladies kiss you in gratitude. (even Mr. Hoover kisses you in gratitude)
+It is only a matter of time now before a rescue ship comes, it looks like
+you were able to alter the events of this rerun and save the castaways
+from an eternity of bad laughtracks and lame plots, but where does this
+leave you?
+Now might be a good time to find out.
+
+> e
+[ Jungle                                               Score: 83  Moves: 158 ]
+The jungle is quite a bit thicker here; large palms as well as heavy fronds and ferns grow here. All of the foliage and undergrowth hinders movement and visibility.
+
+> e
+[ Clearing                                             Score: 83  Moves: 159 ]
+This is the clearing in the middle of the jungle that the castaways use to meet with each other and to eat meals together.  There is a large bamboo dining table in the clearing that is surrounded by smaller bamboo chairs. A path leads south from the clearing to the lagoon and the huts of the castaways can be seen dotted along the wall of jungle foliage to the east. The western area of the clearing is edged by thick tropical jungle all the way to the enormous black, glass wall that blocks progress to the north.
+
+> touch wall
+[ Living Room                                          Score: 83  Moves: 160 ]
+HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
+
+You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
+
+This is the living room.  The walls are decorated with photographs and
+some generic wall-art spaced between the windows.  A few pieces of
+furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
+and a television set are placed strategically about the room.
+There is a doorway to the east that leads into the bedroom and the kitchen
+is to the west but the entire southern wall of the room is made up of
+opaque glass.
+   The TV is tuned to some kind of 60's sitcom about an island.
+
+> touch wall
+[ Some guy's living room                              Score: 133  Moves: 160 ]
+You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and find yourself standing in a shabby living room that is not your own.
+
+Behind you is a television set flickering with images...
+A man is a t-shirt and underwear cringes back into his couch, crushing a
+soda can in a startled grip.
+"Jeesus Keerist! Who the hell are you!?!"
+Before you can answer the man's questions, you notice that Eddie and Buttsky,
+your two lovable companions from 'He's the Boss', are standing next to you in
+front of the television set.
+"Wow! Pal, you really did it!" exclaims Eddie.
+"You got us out of reruns! Man, you have to tell me how in the heck you
+ managed to pull this one off!"
+Buttsky leaps up on and places her paws on your chest, barking happily.
+"I'll tell you soon but right now we had better get out of this
+guy's house."
+Soon you have managed to talk your way out of the house and are standing
+on the street corner with your two television companions.
+"Well, I guess this is it, eh? Freedom! No more laughtracks, no more socially
+ relevant issues to deal with in thirty minutes or less, huh?"
+Eddie seems abnormally happy and slaps you on the back.
+
+This is it, you have managed to escape a fate worse than death: the eternity of being a rerun... you now have your whole life ahead of you, just don't spend it watching too much television.
+
+This is THE END.
+
+***** You have won! *****
+
+Your score is 133 (out of 133 possible). You have visited 27 locations (out of 38 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

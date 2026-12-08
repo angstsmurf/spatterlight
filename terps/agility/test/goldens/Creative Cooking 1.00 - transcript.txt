@@ -1,0 +1,326 @@
+
+Loading game...
+
+                     +-------------------------------+
+                     |       CREATIVE COOKING        |
+                     |                               |
+                     |  An interactive little story  |
+                     |  set in the world of Railei   |
+                     |                               |
+                     |   by Piergiorgio d' Errico    |
+                     | Version 1.00 serial 202309025 |
+                     |      IFComp 2023 release      |
+                     |                               |
+                     |         In memory of          |
+                     |        DAVID MALMBERG         |
+                     +-------------------------------+
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Railei, early 103th Century.
+
+Today is the eve of the midsummer festival in Luroz, a very small town
+on a hill, and I have invited some friends for dinner.
+After a morning of preparations, the only thing remaining to do is cooking...
+Type ABOUT for info and CREDITS for, well, credits
+          --- HIT ANY KEY ---
+
+A
+
+[ MY lab                                                  Score: 0  Moves: 0 ]
+
+MY lab
+Even a score of years after, I still emphasise "MY lab". Here I have fun in creative crafting of strange devices, and more fun in testing them on unsuspecting guinea... ahem, volunteers. The furniture around is natural stonewood, and the tools of trade are of glass, bronze, brass and other materials. Doors leads north to my study, west to my bedroom and east.
+
+> ABOUT
+[ MY lab                                                  Score: 0  Moves: 1 ]
+This IFComp entry is also a "sneak peek" into the setting of a rather ambitious WIP, whose release is TBD (current estimate, 2-2 1/2 years) On this point, Magx inherited from AGX its easy per-location non-adaptive help, and I (ab)used HELP not only for, well, hints, but also putting the location in the broad picture of Railei. A combination  "director's comment" and "tour guide" of sort. So I encourage reading the HELP in every location, but preferably after completing the story, comments being very spoily. This work is done with Magx, using only the stock AGT verbs (INSTRUCTIONS gives a list of these standard verbs), and is released with its source code, which AFAIK is the only complete Magx source released. I think that albeit unfinished and now obsolete, Magx can still be used for tiny/small works, if one uses astutely its features & peculiarities. The only added verbs are ABOUT (but if you are reading it, you obviously already know this :D ) and CREDITS. On the admittedly limited interaction with NPC,TALKing to NPC is the best approach, when ASKing NPC gives a topic list, to be asked with the standard ASK [npc] ABOUT [topic] The story is definitively a merciful one on the Zarfian scale.
+
+> n
+[ Study                                                   Score: 0  Moves: 2 ]
+
+Study
+My study, which doubles as both a living and dining room, as will this afternoon and night. West and east are two rooms, the kitchen west, and east the library. North is the entrance door, leading outside to the fair town of Luroz, but I have now latched it, putting the "closed" sign outside, allowing undistracted cooking for the dinner late this afternoon.
+
+> w
+[ Kitchen                                                 Score: 0  Moves: 3 ]
+
+Kitchen
+This kitchen is well equipped with a complete set of cooking utensils, all
+created by myself.
+Further west is the pantry, and I can return east to the study.
+(I always appreciate this very functional layout...)
+   My self-made set of cooking utensils lies ready on the table.
+   My favorite cookbook lies on the table here
+
+> w
+[ Pantry                                                  Score: 0  Moves: 4 ]
+
+Pantry
+Now that I'm in the pantry, let's gather the ingredients for the dinner... ... but ...
+I discover that some ingredients are missing or not enough !!
+Fortunately, is just noon: I have plenty of time for creatively cooking something else, and I can also look for other ingredients around the town... After all, I'm a recognized creator, aren't I ? Now it's time for...
+CREATIVE COOKING !!
+An interactive cooking set in the world of Railei
+
+by Piergiorgio d' Errico
+Version 1.00, serial 20230925
+IFComp release
+
+> e
+[ Kitchen                                                 Score: 0  Moves: 5 ]
+
+Kitchen
+This kitchen is well equipped with a complete set of cooking utensils, all
+created by myself.
+Further west is the pantry, and I can return east to the study.
+(I always appreciate this very functional layout...)
+   My self-made set of cooking utensils lies ready on the table.
+   My favorite cookbook lies on the table here
+Now that I need ersatz recipes, I should read my cookbook.
+
+> read cookbook
+[ Kitchen                                                 Score: 0  Moves: 6 ]
+I consult carefully the recipes, especially the ersatzes and alternatives, channeling in my fertile mind my attunement to the Subtle of Creation, jotting notes. In just half an hour or so I came with three recipes, proving, again, the wisdom of the words of good ol' professor Hengat:
+Need begets fruits posthaste.
+Granted, the cooking of these dishes needs a bit of creativity, and, more importantly, another three ingredients, whose should be easy to find around Luroz, so I quickly write and pocket a grocery list, change into outside dress determined to find these three ingredients.
+
+> read notes
+[ Kitchen                                                 Score: 0  Moves: 7 ]
+Alongside some crossed out scrapped ideas, I have drafted three recipes for some alternative dishes I have conceived: First, what I have called a "nosauce sasauce", that is, a sasauce (sauced sausage), with triturated & boiled fruits in lieu of the missing sauce; I have already some fruits, but I lack yellow fruits, like nemee, nicaps or yusiel. I'm a bit worried about the reaction of Miaonis, she's a Zariga, and Zarigas don't have a great taste for vegetables. Then, the main dish will be something to be proud of: adding blue yardvine that has been immersed for some time in the warm thermal water of the pond east of Luroz will give to the meaty kolokin both yardvine and jornish aroma to it, a guaranteed twin nirvana for the twins, Kantor and Yantor. The third dish, customarily harvest-related, will be a stew, "harvestised" with the addition, as seasoning, of zarnest leaves, whose infusion is a traditional late-eating of harvest season, and serving zarnest tea together with this stew is getting two bird with one pebble, with the added benefit of delighting Oyira, the lover of traditional costumes, so I need some zarnest leaves, and in the commons are zarnest trees...
+
+> e
+[ Study                                                   Score: 0  Moves: 8 ]
+
+Study
+My study, which doubles as both a living and dining room, as will this afternoon and night. West and east are two rooms, the kitchen west, and east the library. North is the entrance door, leading outside to the fair town of Luroz, but I have now latched it, putting the "closed" sign outside, allowing undistracted cooking for the dinner late this afternoon.
+
+> n
+[ Lower plaza                                             Score: 0  Moves: 9 ]
+I unlatch the entrance door and leave my house.
+
+Lower plaza
+Luroz's lower plaza is currently quiet; practically everyone is busy, like myself, preparing for Midsummer's eve and day. East is the bridge leading to the tunnel leading to the upper plaza, West you can reach the west gate; of course your house is south.
+
+> e
+[ Bridge                                                 Score: 0  Moves: 10 ]
+
+Bridge
+This bridge above the large creek crossing Luroz connects the lower plaza, west, to the tunnel, east, towards to the upper plaza. At the centre of the bridge, leaning over the parapet, you note the familiar broad, tall and horned Suvarian figure of Uncle Uzki, engaged in his favorite pastime, fishing. Knowing him, today he is fishing more for "killing time" than anything else, waiting for his eve dinner; so surely he will enjoy a little conversation...
+
+> talk to uzki
+[ Bridge                                                 Score: 0  Moves: 11 ]
+Just before I speak to uncle Uzki, his rod shakes. With a loud MOO! Uzki pulls the rod, and caught a big red herring! his moo dwindles in a low uuuh of disappointment... He shakes his head. "I have already half a dozen herrings... hey, little Woriyo, why you don't take this red herring ? A rethorical question, in his eageriness he has already put the herring in my hands. Oh, well, gift horses and mouthes... So I gladly accept the herring, thanking him for it, silently wondering how it can be used.
+
+> e
+[ Tunnel                                                 Score: 0  Moves: 12 ]
+
+Tunnel
+The tunnel, together with the bridge just west, connects the upper plaza east of here to the lower plaza beyond the bridge, and, more importantly, the two gates, East and west, forming a throughfare between the fields west and the road toward Sarneste and beyond. Luroz isn't, and never will be, a market town, but the easiness of carting the produce of the field is informally celebrated during the festival with stalls along this tunnel, stalls admittedly showing rather than selling our local produce. In one stall, a woman is sorting her merchandise, her back turned towards you, but her telltail out from a hole in her skirt is more than enough for recognising her not only as a Zariga, but also as Ynola, older sister of your dear friends Miaonis and Hopsia.
+
+> talk to woman
+[ Tunnel                                                 Score: 0  Moves: 13 ]
+I ask Ynola about Hopsia. She sigh, chagrining a bit about her usual wandering around. "She should be somewhere around; not far, anyway", she concludes. The rise of her tail and the smile in her face are like a lightbulb suddenly turned on in her mind. She continues, with a wink: "Can you look around for her ? In the meantime, I can put together the best selection of yusiel and nemee I can." It's a great deal for both of us, she don't have to search for her, and I get the fruits needed to creatively save my dinner, so of course I agree.
+
+> e
+[ Upper Plaza                                            Score: 0  Moves: 14 ]
+
+Upper Plaza
+The upper plaza, the main square and hub of Luroz, is now prepped for tomorrow. The few festival volunteers still around here are busy doing the finishing touches to the ornaments. East is the market, north is the garden, west is the tunnel, and south a staircase leads up to the small square in front of the inn.
+
+> s
+[ In front of the inn                                    Score: 0  Moves: 15 ]
+
+In front of the inn
+The inn is actually the town's public house: that is, not only a town-run lodging and eating place, but is also the main public place of Luroz, where the city's concil meets and the are located the town offices and public storages. Anyway, north a staircase leads down to the upper plaza.
+
+I found Hopsia! She's in front of the inn, absorbed in tasting a good piece of well-cooked and well-sauced meat, oblivious to everything that isn't the meat she's happily devouring, even the inn and the volunteers preparing the public Harvest dinner inside it. Knowing well her, it's highly probable, nay, certain that she has "acquired" the meat from the inn. And she's grown up enough for keep her innate Zariga instincts in check! Best that I give a good talking to her, pointing to her the wisdom of being innocently with her sister at the tunnel prior that some festival volunteer wonders about what happened to the "acquired" meat, then noticed her feeding...
+
+> talk to hopsia
+[ In front of the inn                                    Score: 0  Moves: 16 ]
+I talk to Hopsia, driving a semblance of good sense in her food-centered zarigan brain, and pointing out to her the virtues of being with her sister when someone notices that there's one less chunk of meat. She quickly understand (perhaps my hand holding her nape helped...) I watch her going down the stairs toward the stall of her sister, the last bits of meat going down her zarigan stomach. At least she has the decency of returning to her sister without outward evidence of "acquired" food... Anyway, mission accomplished.
+
+> n
+[ Upper Plaza                                            Score: 0  Moves: 17 ]
+
+Upper Plaza
+The upper plaza, the main square and hub of Luroz, is now prepped for tomorrow. The few festival volunteers still around here are busy doing the finishing touches to the ornaments. East is the market, north is the garden, west is the tunnel, and south a staircase leads up to the small square in front of the inn.
+
+> w
+[ Tunnel                                                 Score: 0  Moves: 18 ]
+
+Tunnel
+The tunnel, together with the bridge just west, connects the upper plaza east
+of here to the lower plaza beyond the bridge, and, more importantly, the two
+gates, East and west, forming a throughfare between the fields west and the
+road toward Sarneste and beyond. Luroz isn't, and never will be, a market
+town, but the easiness of carting the produce of the field is informally
+celebrated during the festival with stalls along this tunnel,
+stalls admittedly showing rather than selling our local produce.
+   Ynola is here, behind her stall.
+   Hopsia, the Zariga is here.
+
+> talk to woman
+[ Tunnel                                                Score: 10  Moves: 19 ]
+Ynola gives you a bag full of the very best yusiel and nemee, more than enough for me and my five guests. I thanked her sincerely for the unexpected big favour, but she dismisses the thanks with a broad grin. "I'm sure that you will enjoy these fruits", then winking: "you and Miaonis, that is". Combined power of friendship and sistership, I suppose...
+
+> e
+[ Upper Plaza                                           Score: 10  Moves: 20 ]
+
+Upper Plaza
+The upper plaza, the main square and hub of Luroz, is now prepped for tomorrow. The few festival volunteers still around here are busy doing the finishing touches to the ornaments. East is the market, north is the garden, west is the tunnel, and south a staircase leads up to the small square in front of the inn.
+
+> n
+[ Garden                                                Score: 10  Moves: 21 ]
+
+Garden
+The garden, which is also the common green, is not only where the zarnest
+trees are, it is where the people relax; there are many benches.
+I can only return south to the upper plaza.
+   Under the zarnest trees are their fallen leaves.
+
+> take leaves
+[ Garden                                                Score: 20  Moves: 22 ]
+I gather some leaves around the zarnest trees, slight more than enough for the stew and tea, tying them in a bunch. Easy to find, as predicted.
+
+> s
+[ Upper Plaza                                           Score: 20  Moves: 23 ]
+
+Upper Plaza
+The upper plaza, the main square and hub of Luroz, is now prepped for tomorrow. The few festival volunteers still around here are busy doing the finishing touches to the ornaments. East is the market, north is the garden, west is the tunnel, and south a staircase leads up to the small square in front of the inn.
+
+> e
+[ Market                                                Score: 20  Moves: 24 ]
+
+Market
+The road between the upper plaza and the East gate is where most of the shops are located, and also there are stalls, hence this road is called "the Market", although Luroz isn't exactly a market town. East is the, well, east gate, and west is the upper plaza.
+
+> e
+[ East gate                                             Score: 20  Moves: 25 ]
+
+East gate
+The ancient, millennia-old, East gate, the only surviving defensive gate of Luroz, flanked by short remains of the wall, now repurposed into the west walls of the two houses beside the gate leading out to the road to Sarneste; west is the market.
+
+> e
+[ East road                                             Score: 20  Moves: 26 ]
+
+East road
+Now I'm on the east road, just outside Luroz, whose continues east toward a bend, and few paces north is a small clearing.
+
+> n
+[ Side clearing                                         Score: 20  Moves: 27 ]
+
+Side clearing
+This clearing was, once, where Luroz's teleport beacon was, but more or less a couple of centuries ago was moved to a larger field outside the west gate, and now is a little quiet place, ideal for trysting (personally, I suspect that this was the real reason for moving the beacon...) but thankfully no one is around here. South I can return to the road. Between the trees around I noted a magnificent yardvine, one of the longest and thinnest I have ever seen !
+
+> take yardvine
+[ Side clearing                                         Score: 30  Moves: 28 ]
+I gather the yardvine; its aroma is excellent, and will became perfect after immersing it in the nearby pond for some minutes.
+
+> s
+[ East road                                             Score: 30  Moves: 29 ]
+
+East road
+Now I'm on the east road, just outside Luroz, whose continues east toward a bend, and few paces north is a small clearing.
+
+> e
+[ U bend                                                Score: 30  Moves: 30 ]
+
+U bend
+Here the road does a U bend and starts climbing toward Sarneste, four or five hours distant, beyond the hills. No time nor need to go to Sarneste, but I'm here for the small pond just behind the outer curve of the bend...
+
+> throw yardvine
+[ U bend                                                Score: 40  Moves: 31 ]
+I tie the yardvine to my pointer's finger then I throw the yardvine into the pond, angler style, into the warm water of the pond, and after waiting due time for its seasoning, I pull the yardvine, and was surprised of the salkod tangled on its end ! one of the best seafood ! and a big one ! Of course I take it. Now I have not only a jordished yardvine, but also a salkod !
+
+> w
+[ East road                                             Score: 40  Moves: 32 ]
+
+East road
+Now I'm on the east road, just outside Luroz, whose continues east toward a bend, and few paces north is a small clearing.
+
+> w
+[ East gate                                             Score: 40  Moves: 33 ]
+
+East gate
+The ancient, millennia-old, East gate, the only surviving defensive gate of Luroz, flanked by short remains of the wall, now repurposed into the west walls of the two houses beside the gate leading out to the road to Sarneste; west is the market.
+
+> w
+[ Market                                                Score: 40  Moves: 34 ]
+
+Market
+The road between the upper plaza and the East gate is where most of the shops are located, and also there are stalls, hence this road is called "the Market", although Luroz isn't exactly a market town. East is the, well, east gate, and west is the upper plaza.
+
+> w
+[ Upper Plaza                                           Score: 40  Moves: 35 ]
+
+Upper Plaza
+The upper plaza, the main square and hub of Luroz, is now prepped for tomorrow. The few festival volunteers still around here are busy doing the finishing touches to the ornaments. East is the market, north is the garden, west is the tunnel, and south a staircase leads up to the small square in front of the inn.
+
+> w
+[ Tunnel                                                Score: 40  Moves: 36 ]
+
+Tunnel
+The tunnel, together with the bridge just west, connects the upper plaza east
+of here to the lower plaza beyond the bridge, and, more importantly, the two
+gates, East and west, forming a throughfare between the fields west and the
+road toward Sarneste and beyond. Luroz isn't, and never will be, a market
+town, but the easiness of carting the produce of the field is informally
+celebrated during the festival with stalls along this tunnel,
+stalls admittedly showing rather than selling our local produce.
+   Ynola is here, behind her stall.
+   Hopsia, the Zariga is here.
+
+> w
+[ Bridge                                                Score: 40  Moves: 37 ]
+
+Bridge
+This bridge above the large creek crossing Luroz connects the lower plaza,
+west, to the tunnel, east, towards to the upper plaza.
+   Uzki is fishing here.
+
+> w
+[ Lower plaza                                           Score: 40  Moves: 38 ]
+
+Lower plaza
+Luroz's lower plaza is currently quiet; practically everyone is busy, like myself, preparing for Midsummer's eve and day. East is the bridge leading to the tunnel leading to the upper plaza, West you can reach the west gate; of course your house is south.
+
+> s
+[ Study                                                 Score: 40  Moves: 39 ]
+
+Study
+My study, which doubles as both a living and dining room, as will this afternoon and night. West and east are two rooms, the kitchen west, and east the library. North is the entrance door, leading outside to the fair town of Luroz, but I have now latched it, putting the "closed" sign outside, allowing undistracted cooking for the dinner late this afternoon.
+
+> w
+With all the new ingredients and those already in the pantry and cellar I start to creatively cook the replacement dishes: First the "nosauce-sasauce", with a stroke of ingenuity: I rolled isel leaves around the sausages, then I peeled out the leaves, and I triturate the nemee and yusiel on the flattened and aromatised leaves, and rolled the leaves around the resulting paste, ending with an excellent ersatz meat sauce.
+
+During the dinner Miaonis indeed gulped not one, but two and half portions, purring happily, and even licked clean her plate... and her laughing when we pointed to the creative no-sauce, "so, this is why Ynola winked when she says "good dinner !" to me ! I can have another portion ? pleaseee ?" oh... to be more precise, she gulped three and half portions...
+** PRESS A KEY **
+
+Then I prepared the kolokin, using not only the garnished yardvine but also fillets from the salkod in preparing the stock, resulting in a perfect balance between meat, fish and jornish.
+
+Kantor and Yantor enjoyed the smell and taste of this creative kolokin... umm, I should create also a name for this ?
+** PRESS A KEY **
+
+albeit the zarnest leaves was easiest to procure, cooking the stew and preparing the tea was somewhat hard, as expected: traditional dishes by definition leaves little elbow space for creativity, but the intuition in adding a little yardvine in the stew was the right one.
+
+Oyira was delighted in seeing and savoring a traditional dish, appreciating the slight yardvine aroma, to the point of starting together, between sips of zarnest tea, an interesting chat about how tradition actually slowly evolved. Definitively the best Harvesting eve dinner I have in my 80 years of life...
+** PRESS A KEY **
+
+... also thanks to the sudden stroke of creativity, whose turned a red herring into a delicious dish ! Waiting the cooking of the stew, the proverbial lightbulb shines very bright: "I have these salkod fillets, still some isel leaves, my milk, a pair of nemees... If I condense the stock, with the isel leaves, into a broth, then roll the aromatised leaves around the red herring, cook it, peel out the wrapping, pour the broth over it... and a little sprinking of triturated zarnest leaves ? not a bad idea..." Having still time to put the idea in practice, I cooked the most creative dish in Luroz's story, and in tasting it, I realised that I have actually created the very first tasty red herring dish ever!!
+
+q
+[ Study                                                Score: 100  Moves: 39 ]
+Needless to say, the doubt in the face of my guests was understandable,after all, was a red herring, but after the first, very cautious tasting, everyone was enthutiastic, and the red herring disappears in our six bellies in a resounding success. The most enthutiastic was, of course, Nayiz, whose stayed with me first for discussing the recipe, creativity, dishes, then sleeping together with me. Not only sleeping, that is ;)
+
+***** I have won! *****
+
+Your score is 100 (out of 100 possible). You have visited 15 locations (out of 25 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

@@ -1,0 +1,275 @@
+
+Loading game...
+
+                               Brad Friedman's
+                               MOP AND MURDER
+                    - a masterful mystery in one room -
+
+                          (c) 1991, Brad Friedman
+                 Full Release v 1.0 (POP-UP HINTS INCLUDED)
+
+                          NOTE: FIRST TIME PLAYERS
+               PLEASE READ INSTRUCTIONS OR YOU'LL BE SORRY!!!
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+The end of another long night, and indeed a long week, here at Langley.  Soon the sun will be rising and if you hurry you can avoid the weekend rush hour on the beltway.  You've punched out for the night and all that stands between you, your bed and a long weekend is a nice hot meal, waiting for you, as usual in the oven at home prepared by your lovely wife, Elise.
+
+Life is not easy here at CIA Headquarters, especially not for the late night Maintenance Crew, tidying up the offices and command centers for international spies.  You've been a faithful employee for years, have worked your way up as high as any janitor here might go.  Small comfort. For even with your high access, you are still not one of Them.  Oh, to trade your mop and bucket for a secret identity and a gun...
+
+Walking down the hall of NW Wing III on the 12th floor, you notice an office door, cracked open, but no light within.  You remember how upset Mr. Shannon seemed when you came in to clean a few hours ago while he was still burning the midnight oil.  The light's now off and the door cracked open?  Highly irregular, especially for an office in this wing where security is so high. Is something up?  Should you just ignore it and go home?  Should you notify Security?  Or should you check things out on your own?  Could this be your lucky break?  You've always wanted to be a hero, perhaps your time has come...
+
+[Press any key...]
+
+[ Hallway                                                 Score: 0  Moves: 0 ]
+You are in a hallway somewhere on the 12th floor at Langley.  It is eerily quiet at this time of the early morning.  You see an office door to the East and a set of elevators straight ahead to the North.
+
+> e
+[ Office                                                  Score: 0  Moves: 1 ]
+It is dark. You can't see anything.
+
+> turn light switch
+[ Office                                                  Score: 0  Moves: 2 ]
+The light is now on.
+
+> open top drawer
+[ Office                                                  Score: 0  Moves: 3 ]
+You have opened the drawer.
+Inside, you see the following:
+   A new battery is here. (Inside top drawer)
+   A can of WD40 is here. (  in top drawer )
+   A pair of scissors is here. (  in top drawer )
+   A pair of old tweezers is here. (Inside top drawer)
+   An electrical extension is here. (Inside top drawer)
+
+> get scissors
+[ Office                                                  Score: 0  Moves: 4 ]
+You pick up the pair of scissors.
+
+> get tweezers
+[ Office                                                  Score: 0  Moves: 5 ]
+You pick up the old tweezers.
+
+> get extension
+[ Office                                                  Score: 0  Moves: 6 ]
+You pick up the electrical extension.
+
+> under top drawer
+[ Office                                                  Score: 0  Moves: 7 ]
+A piece of masking tape is stuck to the bottom of the drawer.
+
+> get tape with tweezers
+[ Office                                                  Score: 0  Moves: 8 ]
+The top drawer snaps shut!
+
+Using the tweezers to grab the corner you are able to peel the tape away.  As you do, the tape falls away and disappears somewhere under the desk.
+
+> read drawer scratchings
+[ Office                                                  Score: 0  Moves: 9 ]
+
+         "C3-D1-
+
+> cut paper with scissors
+[ Office                                                 Score: 0  Moves: 10 ]
+Guile wins out over impetuousity as you smartly slice away what remains of the damaged piece of paper with the pair of scissors. You now have the damaged memo.
+
+> push body
+[ Office                                                 Score: 0  Moves: 11 ]
+Mustering all your strength, you grab the body, now cold, and drag it away from the bookcase, leaving a trail of blood.  You notice a bloody folder here that must have been lying beneath the body.
+
+> push office chair to bookcase
+[ Office                                                 Score: 0  Moves: 12 ]
+The office chair is now at the base of the book case.
+
+> stand on office chair
+[ Office                                                 Score: 0  Moves: 13 ]
+You are now standing on the office chair.
+
+> get hamlet
+[ Office                                                 Score: 0  Moves: 14 ]
+You pick up the shakespeare's hamlet.
+
+> get lamp
+[ Office                                                 Score: 0  Moves: 15 ]
+(Getting off of office chair...)
+
+As you take the lamp, the cord pops out of the outlet along with it. You pick up the table lamp.
+
+> put lamp in extension
+[ Office                                                 Score: 0  Moves: 16 ]
+The lamp is now plugged into the extension.
+
+> put lamp on stand
+[ Office                                                 Score: 0  Moves: 17 ]
+You put the lamp on top of the plant stand.  With the extension on, you realize that the cord will now reach the outlet so you plug it in.
+
+> push toggle
+[ Office                                                 Score: 0  Moves: 18 ]
+The light does not go on or off, but you do hear a strange sound.
+
+> turn table
+[ Office                                                 Score: 0  Moves: 19 ]
+The table is extremely heavy but you manage to turn it over.  It seems that the end table is not a table at all, but rather a large safe with a series of buttons on it's steel door.
+
+> push c3
+[ Office                                                 Score: 0  Moves: 20 ]
+
+> push d1
+[ Office                                                 Score: 0  Moves: 21 ]
+
+> push a5
+[ Office                                                 Score: 0  Moves: 22 ]
+
+> push b2
+
+[ Office                                                 Score: 0  Moves: 23 ]
+The safe door swings open, revealing...
+
+                  a paper scrap and an inner panel.
+
+> type nibble on panel
+
+[ Office                                                 Score: 0  Moves: 24 ]
+The inner panel clicks open revealing...
+
+                                a draft memo.
+
+> get draft memo
+[ Office                                                 Score: 0  Moves: 25 ]
+You pick up the draft memo.
+
+> get receiver
+[ Office                                                 Score: 0  Moves: 26 ]
+You are now holding the telephone receiver.
+
+> dial 0101
+
+      "SECURITY.  WHAT DO YOU NEED?"
+
+katz
+[ Office                                                 Score: 0  Moves: 27 ]
+
+"YOU'RE LOOKING FOR CHIEF OFFICER KATZ?  NO PROBLEM.  I'LL SEND HIM UP
+RIGHT AWAY."
+
+    -CLICK-
+
+    He hung up.
+
+> hang up receiver
+[ Office                                                 Score: 0  Moves: 28 ]
+You put the receiver back on the telephone.
+
+> z
+[z -> wait]
+
+Chief Officer David Katz comes in to the room:
+
+    "Did you call sec...?"
+
+Suddenly he notices the blood on the floor and the dead body of Andrew Shannon.  He draws his gun!
+
+    "Hold it!"
+
+You freeze in terror, as you stare down the barrel of Katz's gun...
+
+[Press any key...]
+
+    "I hope you can explain this O'Brien...You could be in a lot of trouble
+     here."
+
+Regathering your nerve, as you realize that you might be dealing with a sympathetic ally, you explain your theory...
+
+   "Wait a minute.  Let me get this straight.  You think the killer is who?"
+
+      ?????
+
+harvey
+[ Office                                                 Score: 0  Moves: 29 ]
+"That's a pretty serious charge.  Do you have any proof to back that up?"
+
+> z
+[z -> wait]
+
+Chief Officer David Katz comes in to the room:
+
+    "Did you call sec...?"
+
+Suddenly he notices the blood on the floor and the dead body of Andrew Shannon.  He draws his gun!
+
+    "Hold it!"
+
+You freeze in terror, as you stare down the barrel of Katz's gun...
+
+[Press any key...]
+
+    "I hope you can explain this O'Brien...You could be in a lot of trouble
+     here."
+
+Regathering your nerve, as you realize that you might be dealing with a sympathetic ally, you explain your theory...
+
+   "Wait a minute.  Let me get this straight.  You think the killer is who?"
+
+      ?????
+
+no
+[ Office                                                 Score: 0  Moves: 30 ]
+"That's a pretty serious charge.  Do you have any proof to back that up?"
+
+> give hamlet to katz
+You hear faint footsteps in the hallway...
+
+[ Office                                                 Score: 0  Moves: 31 ]
+Officer Katz takes the shakespeare's hamlet and looks it over very carefully.
+
+    "Hmm...this could be a very damning piece of evidence....
+
+Got anything else?  You're gonna have to be able to prove these accusations pretty thoroughly you know."
+
+> give damaged paper to katz
+You hear faint footsteps in the hallway...
+
+[ Office                                                 Score: 0  Moves: 32 ]
+Officer Katz takes the damaged paper and looks it over very carefully.
+
+    "Hmm...this could be a very damning piece of evidence....
+
+Got anything else?  You're gonna have to be able to prove these accusations pretty thoroughly you know."
+
+> give draft memo to katz
+The footsteps grow closer.  They're coming this way...
+
+Officer Katz takes the draft memo and looks it over very carefully.
+
+    "Hmm...this could be a very damning piece of evidence....
+
+I believe we've got a case here.  Please come with me, Mr. O'Brien.  You are going to be a hero around here."
+
+Officer Katz leads you down the hallway and into the security office where you are fully interrogated and debriefed...
+
+[Press any key...]
+
+Based on your shrewd evaluation of the evidence  unearthed from the office of Andrew Shannon, CIA investigators were able to get the jump on turncoat Officer James Joyce Harvey.  Your suspicions were correct.  Harvey was indeed the man responsible for the earlier killings of the operatives as well as that of Shannon.
+
+Only Harvey met all of the criterion pointed to by Shannon.  He had in fact been on to OPERATION: NIGHTWATCH and attempted to finish it off by killing Shannon and setting it up as a suicide.  He was sloppy however.  He typed a fake suicide note on a different typewriter than the one in Shannon's office and even dated before the date on Shannon's first memo to CONTROL 1.  He thought that destroying his file would make the investigation moot.  He was wrong on all accounts.
+
+Your superb analysis and keen discovery of all the pertinent information did not go unnoticed.  You and your lovely wife Elise, dined in private with the President and First Lady as well as CONTROL 1 and his wife.  At that clandestine ceremony you were given a special citation and offered a lucrative position at the agency.  Ironically, you were give Shannon's old office where you sit day in and day out waiting for your chance to once again prove yourself in the world of International Espionage...
+
+But all of that means little, because finally, for the first time in your life, you, Peter O'Brien, Jr. were a hero...
+
+[Press any key...]
+
+***** You have won! *****
+
+Your score is 0 (out of 0 possible).
+You have visited 2 locations (out of 2 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

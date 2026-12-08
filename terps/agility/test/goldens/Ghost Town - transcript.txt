@@ -1,0 +1,624 @@
+
+Loading game...
+
+                        ===========================     
+                                GHOST TOWN              
+                        ===========================     
+
+                  a GAGS adventure game by E. L. Cheney
+                     offerred into the public domain
+                              December, 1985
+
+                                     *
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+                                  *
+You are a prospecter searching for gold and adventure. Another old
+prospector has told you a story of a fabulous mine and an even richer
+old ghost town near by the mine. While the town is supposedly deserted
+there have been rumors of strange noises, gun fights and terrifying
+screams coming from the place. One local rancher even mentioned that
+his daughter (visiting from Boston) had disappeared one night. Most
+folks suspected she had taken up with a traveling man, but who will
+ever know.  You have hiked long and hard for days only to find youself
+lost in a trackless prairie with nothing but your wits to save
+your life . . . . . . . . .
+                                  *
+                                  *
+          --- HIT ANY KEY ---
+
+[ PRAIRIE                                                 Score: 0  Moves: 0 ]
+You are in a Prairie, There is nothing but grass to be seen for miles around
+
+> nw
+[ Prairie                                                 Score: 0  Moves: 1 ]
+You are in a Prairie, There is nothing but grass to be seen for miles around
+
+> nw
+[ Foothills                                               Score: 0  Moves: 2 ]
+You are in the Foothills, The mountains to the North & West are unclimbable
+   And there is a stick here
+
+> get stick
+[ Foothills                                               Score: 0  Moves: 3 ]
+You pick up the wooden stick.
+
+> se
+[ Prairie                                                 Score: 0  Moves: 4 ]
+You are in a Prairie, There is nothing but grass to be seen for miles around
+
+> se
+[ PRAIRIE                                                 Score: 0  Moves: 5 ]
+You are in a Prairie, There is nothing but grass to be seen for miles around
+
+> s
+[ Foothills                                               Score: 0  Moves: 6 ]
+You are in the foothills, The Southern Mountains are unclimbable
+   There's a prickley cactus here
+
+> w
+[ Prairie                                                 Score: 0  Moves: 7 ]
+You are in a Prairie, There is nothing but grass to be seen for miles around
+
+> s
+[ Foothills                                               Score: 0  Moves: 8 ]
+Foothills
+
+> e
+[ Mountain Pass                                           Score: 0  Moves: 9 ]
+You are in a narrow East to West Mountain Pass. The Mountains Northward and Southward are unclimbable but there is an old trail Northwest that might still be OK. That is if there are no rock falls.
+
+> e
+[ Box Canyon                                             Score: 0  Moves: 10 ]
+You are in a very pretty box canyon. The surrounding mountains are covered in
+snow (sorry you can't climb them either). There is nothing but peace and
+quiet here. The only way out is the way you came.
+   You see a little rock
+
+> get rock
+[ Box Canyon                                             Score: 0  Moves: 11 ]
+You pick up the small rock.
+
+> w
+[ Mountain Pass                                          Score: 0  Moves: 12 ]
+You are in a narrow East to West Mountain Pass. The Mountains Northward and Southward are unclimbable but there is an old trail Northwest that might still be OK. That is if there are no rock falls.
+
+> nw
+[ Prairie                                                Score: 0  Moves: 13 ]
+You are in a Prairie, There is nothing but grass to be seen for miles around
+
+> ne
+[ PRAIRIE                                                Score: 0  Moves: 14 ]
+You are in a Prairie, There is nothing but grass to be seen for miles around
+
+> e
+[ Prairie                                                Score: 0  Moves: 15 ]
+You are in a Prairie, There is nothing but grass to be seen for miles around
+
+> e
+[ Foothills                                              Score: 0  Moves: 16 ]
+You are in the foothills, The Eastern Mountains are unclimbable
+
+> s
+[ Mountain Pass                                          Score: 0  Moves: 17 ]
+You are in a mountain pass. The pass generally travels North and south There foothills North and a craggy dropoff South
+
+> s
+[ Rocky cragg                                            Score: 0  Moves: 18 ]
+South you look back on the Prairie, Down below is a barely climbable
+ledge. Below that is nothing but a desert. The Cragg has a few niches
+and is very narrow. The foot path is only inches wide.
+   From a niche, a snake strikes at you as you try to pass
+
+> attack snake with rock
+[ Rocky cragg                                            Score: 0  Moves: 19 ]
+You kill the snake; it vanishes in a cloud of red smoke.
+
+> drop rock
+[ Rocky cragg                                            Score: 0  Moves: 20 ]
+You don't have that.
+
+> d
+[ Cliff                                                  Score: 0  Moves: 21 ]
+You are half way up ( or down ) a precipice. The rocks slide beneath your feet and you can barely maintain your footing. If you don't keep going, the whole mountain may fall, carrying you to your untimely demise.
+
+> d
+[ Desert                                                 Score: 0  Moves: 22 ]
+You are in the desert. To the East is a dense thicket of Sage brush. Above you you see a cliff. Northward is a deep canyon
+
+> w
+[ desert                                                 Score: 0  Moves: 23 ]
+You are in the desert. Northward is bounded by a deep canyon.
+
+> w
+[ Desert                                                 Score: 0  Moves: 24 ]
+You are in a desert. North and West are bounded buy a deep canyon.
+
+> s
+[ Desert                                                 Score: 0  Moves: 25 ]
+You are in the desert. Westward is a deep canyon.
+   An old Railroad lantern is here
+
+> get lantern
+[ Desert                                                 Score: 0  Moves: 26 ]
+You pick up the railroad lantern.
+
+> light lantern
+[ Desert                                                 Score: 0  Moves: 27 ]
+The lantern is now lit.
+
+> e
+[ Desert                                                 Score: 0  Moves: 28 ]
+Desert
+
+> s
+[ Desert                                                 Score: 0  Moves: 29 ]
+Desert
+
+> s
+[ Cave                                                   Score: 5  Moves: 30 ]
+You have stepped into the opening of a cave.  The Cave was hidden by Sage brush making it un-noticable.
+
+> w
+[ Cave                                                   Score: 5  Moves: 31 ]
+The cave undulates East and South. There are little sparkles in the walls but scraping at them reveals nothng.
+
+> s
+[ Cave                                                   Score: 5  Moves: 32 ]
+There are exits going East, West and North
+   There is a heavy iron chest partially buried in the rubble
+
+> e
+[ Mine                                                  Score: 75  Moves: 33 ]
+You have entered a mine shaft deep within the cave. Various tools used
+to dig in the mine are scattered about. So are a few fresh bones of
+other travelers. The walls sparkle with gold, but they also glint
+with the bright red color of drying blood!
+   There is a brass key here
+   There is a Long-handled shovel here
+   There is an Iron axe here
+   There is a burly old miner here
+
+> attack miner with stick
+[ Mine                                                  Score: 75  Moves: 34 ]
+You kill the miner; it vanishes in a cloud of red smoke.
+
+> drop stick
+[ Mine                                                  Score: 75  Moves: 35 ]
+You don't have that.
+
+> get key
+[ Mine                                                  Score: 75  Moves: 36 ]
+You pick up the brass key.
+
+> get shovel
+[ Mine                                                  Score: 75  Moves: 37 ]
+You pick up the long-handled shovel.
+
+> get axe
+[ Mine                                                  Score: 75  Moves: 38 ]
+You pick up the iron axe.
+
+> w
+[ Cave                                                  Score: 75  Moves: 39 ]
+There are exits going East, West and North
+   There is a heavy iron chest partially buried in the rubble
+
+> unlock chest with key
+[ Cave                                                  Score: 75  Moves: 40 ]
+You unlock the chest with the key.
+
+> open chest
+[ Cave                                                 Score: 100  Moves: 41 ]
+You have opened the chest.
+Inside, you see the following:
+   There is a Six Gun here
+   There is a bag of gold dust here
+
+> get gun
+[ Cave                                                 Score: 100  Moves: 42 ]
+You pick up the six gun.
+
+> get dust
+[ Cave                                                 Score: 100  Moves: 43 ]
+You pick up the gold dust.
+
+> w
+[ Cave                                                 Score: 105  Moves: 44 ]
+There is a bit of light coming from the West. Eastward the Cave is enveloped in darkness
+
+> w
+[ Clearing                                             Score: 105  Moves: 45 ]
+You are in a clearing in a Forest of Yucca Plants. East there is an opening in the face of a hill. Otherwise the Eastward side is unclimbable. A number of foot paths take off in all other directions. There is even one which works its way up a little mound North and West of you.
+
+> nw
+[ Mound of mine tailings                               Score: 110  Moves: 46 ]
+You stand on a mound of mine tailings. The worthless debris left over after the valuable minerals are removed. You look about you and realize you can now see above the Yucca cactus forest. Far to the South you see a whisp of smoke. Perhap a town or at least a cabin is in that direction. North East you see a mountain range in the distance but to get there you would have to penetrate the Yucca. Below is a clearing and the opening to a cave. West and north are limitless deserts.
+
+> se
+[ Clearing                                             Score: 110  Moves: 47 ]
+You are in a clearing in a Forest of Yucca Plants. East there is an opening in the face of a hill. Otherwise the Eastward side is unclimbable. A number of foot paths take off in all other directions. There is even one which works its way up a little mound North and West of you.
+
+> s
+[ Yucca forest                                         Score: 110  Moves: 48 ]
+You are in an unpenetrable Yucca forest. South and East are completely blocked while paths lead in a number of other directions.
+
+> w
+[ Yucca forest                                         Score: 110  Moves: 49 ]
+You are in an almost inpenetrable Yucca forest. Paths lead North, South and
+East.
+   A hungry looking -semi transparent- mountain lion springs at you
+
+> attack lion with axe
+[ Yucca forest                                         Score: 110  Moves: 50 ]
+You kill the lion; it vanishes in a cloud of red smoke.
+
+> get axe
+[ Yucca forest                                         Score: 110  Moves: 51 ]
+You pick up the iron axe.
+
+> s
+[ Dirt road                                            Score: 110  Moves: 52 ]
+You are on a dirt road that runs, roughly, North and South. The East and West borders of which are fenced with mean looking barbed wire strung in 4 layers on old Manzanita posts. South you see a town. It appears to be almost deserted except for a wisp of smoke coming from one of the buildings.
+
+> s
+[ Rutted street                                        Score: 110  Moves: 53 ]
+You are on a rutted street that goes North and South. On the East side of
+the street is an old Saloon. West is a Hotel. The buildings are faded and
+on the Gaudy paint is peeling from them.
+                THE ENTIRE TOWN HAS AN UNREAL FEEL ABOUT IT!
+           As if it might vanish in a puff of smoke on a hot day!
+
+> e
+[ Saloon                                               Score: 112  Moves: 54 ]
+You are in a Saloon. Dust and cobwebs lie everywhere. There are bullet
+holes in the Tables and Bar. There are stairs which lead to landing and
+West of you is the street.
+   There is a brass spitoon here
+   There is a bottle of whisky here
+   There is a long Oaken Bar here
+   The threatening ghost of Black Bart is here, he grabs at you!
+
+> attack bart with gun
+[ Saloon                                               Score: 112  Moves: 55 ]
+You kill the bart; it vanishes in a cloud of red smoke.
+
+> get gun
+[ Saloon                                               Score: 112  Moves: 56 ]
+You pick up the six gun.
+
+> open bar
+[ Saloon                                               Score: 122  Moves: 57 ]
+You have opened the bar.
+Inside, you see the following:
+   There is a 12-guage Shotgun here
+
+> get shotgun
+[ Saloon                                               Score: 122  Moves: 58 ]
+You pick up the 12-guage shotgun.
+
+> get whiskey
+[ Saloon                                               Score: 122  Moves: 59 ]
+You pick up the bottle of whiskey.
+
+> u
+[ Top of Stairs                                        Score: 126  Moves: 60 ]
+You are the top of the stairs looking down toward the Saloon. East, North and South of you are doors. Each is slightly ajar.
+
+> e
+[ Bedroom                                              Score: 126  Moves: 61 ]
+You are in a bedroom. A large 4 poster bed and a dresser are all the
+furnishings in this room. It appears the young women who used this
+room plied a brisk trade. The bed is sagging in the middle.
+   A brass, four-poster bed occupies most of the room
+   There is an old wooden dresser here.
+   There is a lumpy, stained mattress here
+
+> open dresser
+[ Bedroom                                              Score: 131  Moves: 62 ]
+You have opened the dresser.
+Inside, you see the following:
+   A gaily decorated Jewelry box is here
+
+> get jewelry box
+[ Bedroom                                              Score: 131  Moves: 63 ]
+You pick up the jewelry box.
+
+> w
+[ Top of Stairs                                        Score: 131  Moves: 64 ]
+You are the top of the stairs looking down toward the Saloon. East, North and South of you are doors. Each is slightly ajar.
+
+> d
+[ Saloon                                               Score: 132  Moves: 65 ]
+You are in a Saloon. Dust and cobwebs lie everywhere. There are bullet
+holes in the Tables and Bar. There are stairs which lead to landing and
+West of you is the street.
+   There is a brass spitoon here
+   There is a long Oaken Bar here
+
+> w
+[ Rutted street                                        Score: 131  Moves: 66 ]
+You are on a rutted street that goes North and South. On the East side of
+the street is an old Saloon. West is a Hotel. The buildings are faded and
+on the Gaudy paint is peeling from them.
+                THE ENTIRE TOWN HAS AN UNREAL FEEL ABOUT IT!
+           As if it might vanish in a puff of smoke on a hot day!
+
+> w
+[ Brimstone Hotel                                      Score: 131  Moves: 67 ]
+You are in the lobby of the old brimstone Hotel. The threadbare carpet
+attests to the traffic in this old building. East is the street. There
+are stairs leading to the rooms above.
+   There is a Hotel registration book bolted to the counter
+   There is an attractive Senorita Lounging about the lobby.
+
+> u
+[ Top of Stairs                                        Score: 131  Moves: 68 ]
+You are at the top of a winding staircase. There are three doors here labeled #1, #2 and #3. There are new scuff marks across the ancient carpeting that indicate someone, or something, had been forcibly dragged through here.
+
+> w
+[ Room #2                                              Score: 132  Moves: 69 ]
+You are in room #2. A window overlooks the street and you notice a
+wisp of smoke coming from a pipe on top of the beanery across the street
+The room is otherwise empty except for the scratches on the peeling
+wallpaper. The scratches seem fresh.
+   There is some crumpled bedding on the floor
+   There is a woman's dress here
+
+> get dress
+[ Room #2                                              Score: 132  Moves: 70 ]
+You pick up the woman's dress.
+
+> e
+[ Top of Stairs                                        Score: 132  Moves: 71 ]
+You are at the top of a winding staircase. There are three doors here labeled #1, #2 and #3. There are new scuff marks across the ancient carpeting that indicate someone, or something, had been forcibly dragged through here.
+
+> s
+[ Room #3                                              Score: 143  Moves: 72 ]
+You are in room #3. There are signs here that someone had been kept a
+prisoner for a while in this room.
+   There is a piece of rope here
+   There is a note here
+
+> get rope
+[ Room #3                                              Score: 143  Moves: 73 ]
+You pick up the hemp rope.
+
+> drop lantern
+[ Room #3                                              Score: 143  Moves: 74 ]
+You drop the lantern.
+
+> n
+[ Top of Stairs                                        Score: 143  Moves: 75 ]
+You are at the top of a winding staircase. There are three doors here labeled #1, #2 and #3. There are new scuff marks across the ancient carpeting that indicate someone, or something, had been forcibly dragged through here.
+
+> d
+[ Brimstone Hotel                                      Score: 143  Moves: 76 ]
+You are in the lobby of the old brimstone Hotel. The threadbare carpet
+attests to the traffic in this old building. East is the street. There
+are stairs leading to the rooms above.
+   There is a Hotel registration book bolted to the counter
+   There is an attractive Senorita Lounging about the lobby.
+
+> e
+[ Rutted street                                        Score: 143  Moves: 77 ]
+You are on a rutted street that goes North and South. On the East side of
+the street is an old Saloon. West is a Hotel. The buildings are faded and
+on the Gaudy paint is peeling from them.
+                THE ENTIRE TOWN HAS AN UNREAL FEEL ABOUT IT!
+           As if it might vanish in a puff of smoke on a hot day!
+
+> s
+[ Rutted street                                        Score: 143  Moves: 78 ]
+The street continues North and South. On the West side of the street is a Laundry. The door is bolted shut. On the East side is an old Stable.
+
+> s
+[ Rutted street                                        Score: 143  Moves: 79 ]
+The street continues North and South. On the east side of the street is and old beanery. There is a sign in the window. West is an adobe wall. You can see a window with heavy bars in that wall. You can feel eyes on the back of your neck! There seems to be a little wisp of smoke coming from behind the Beanery.
+
+> e
+[ Beanery                                              Score: 149  Moves: 80 ]
+You are in an old beanery. Scraps of food and food stains are all about.
+The tables and chairs are filthy and there is a kitchen to the East.
+   There is a greasy menu here
+   There is a dirty iron skillet here
+
+> get menu
+[ Beanery                                              Score: 149  Moves: 81 ]
+You pick up the greasy menu.
+
+> w
+[ Rutted street                                        Score: 144  Moves: 82 ]
+The street continues North and South. On the east side of the street is and old beanery. There is a sign in the window. West is an adobe wall. You can see a window with heavy bars in that wall. You can feel eyes on the back of your neck! There seems to be a little wisp of smoke coming from behind the Beanery.
+
+> s
+[ Rutted street                                        Score: 144  Moves: 83 ]
+The street continues North and South. But There is someone in the street south of you. On the east side of the street is an Undertaker's office and on the West side is the Sheriff's office.
+
+> w
+[ Sheriff's Office                                     Score: 149  Moves: 84 ]
+You are in the Sheriff's office. There are two cells. One North of you
+and the other West. The Door on the West cell is securely locked and
+you notice a table and bunk inside. The other cell door is open. It
+looks as if someone may heve been in there recently.
+   There is a wanted poster here
+
+> get poster
+[ Sheriff's Office                                     Score: 149  Moves: 85 ]
+You pick up the wanted poster.
+
+> e
+[ Rutted street                                        Score: 149  Moves: 86 ]
+The street continues North and South. But There is someone in the street south of you. On the east side of the street is an Undertaker's office and on the West side is the Sheriff's office.
+
+> s
+[ Rutted street                                        Score: 149  Moves: 87 ]
+The street continues North and South. A man is hanging around he front of the
+Post office watching the street. The Post office is on the East side while
+there is a Bank on the West side.
+   There is a gun man here with his guns drawn ready to shoot
+
+> attack man with gun
+[ Rutted street                                        Score: 149  Moves: 88 ]
+You kill the man; it vanishes in a cloud of red smoke.
+
+> get gun
+[ Rutted street                                        Score: 149  Moves: 89 ]
+You pick up the six gun.
+
+> w
+[ WILL'S FAR-TO-GO BANK                                Score: 149  Moves: 90 ]
+You are in the bank. West is a large, open Vault. East is the street.
+A sign on the wall says "Bank robbers will be hung, shot and otherwise
+                         punished severely!"
+
+> w
+[ Bank Vault                                           Score: 174  Moves: 91 ]
+You are inside the bank's vault. The Alarm goes off and you hear running
+feet. The only exit is back to the East
+   There are money bags here
+
+> get bags
+[ Bank Vault                                           Score: 174  Moves: 92 ]
+You pick up the money bags.
+
+> open bags
+[ Bank Vault                                           Score: 194  Moves: 93 ]
+You have opened the bags.
+Inside, you see the following:
+   gold coins
+
+> e
+[ WILL'S FAR-TO-GO BANK                                Score: 194  Moves: 94 ]
+You are in the bank. The vault behind you has closed. The Deputy sheriff
+holds a gun on you and proclaims you are a bank robber. He will escort you
+to Jail where you may not pass go or collect your $200.00. You see there
+is no point in arguing ... he has you point blank. He points you toward
+the Eastern door into the street and says,"Let's go pardner"
+   There is a deputy here
+
+> e
+[ Jail Cell                                            Score: 194  Moves: 95 ]
+You are in a jail cell. The door is closed and locked.
+   A heavy wooden table is in the corner of the cell
+   An iron bunk is bolted to the wall
+
+> push table
+[ Dirt road                                            Score: 194  Moves: 96 ]
+As you move the table, a trap door is revealed. You quickly climb down into the tunnel and close the door. After wandering several hours in the dark, wet and cramped tunnel you finallly see a light. You emerge from beneath a barbed wire fence to stand on a dirt road. The fence immediately snaps back to hide the exit to the tunnel.
+
+You are on a North South dirt road. East and West are fenced with mean looking barbed wire.
+
+> n
+[ Dirt road                                            Score: 194  Moves: 97 ]
+You are on an North South dirt road. East and West are fenced with mean looking barbed wire.
+
+> n
+[ Dirt road                                            Score: 194  Moves: 98 ]
+You are on a North South dirt road. East and west are fenced with Mean looking barbed wire on splintery, but sturdy looking posts. The wire is a little rusty but the barbs are long and sharp.
+
+> n
+[ Rutted street                                        Score: 194  Moves: 99 ]
+The street continues North and South. A man is hanging around he front of the Post office watching the street. The Post office is on the East side while there is a Bank on the West side.
+
+> n
+[ Rutted street                                       Score: 194  Moves: 100 ]
+The street continues North and South. But There is someone in the street south of you. On the east side of the street is an Undertaker's office and on the West side is the Sheriff's office.
+
+> n
+[ Rutted street                                       Score: 194  Moves: 101 ]
+The street continues North and South. On the east side of the street is and old beanery. There is a sign in the window. West is an adobe wall. You can see a window with heavy bars in that wall. You can feel eyes on the back of your neck! There seems to be a little wisp of smoke coming from behind the Beanery.
+
+> e
+[ Beanery                                             Score: 199  Moves: 102 ]
+You are in an old beanery. Scraps of food and food stains are all about.
+The tables and chairs are filthy and there is a kitchen to the East.
+   There is a dirty iron skillet here
+
+> e
+[ Kitchen                                             Score: 249  Moves: 103 ]
+You are in a kitchen where food has been recently prepared.
+   There is a hysterical girl here
+   There is an brutal looking Sheriff here
+
+> attack sheriff with shotgun
+[ Kitchen                                             Score: 249  Moves: 104 ]
+You kill the sheriff; it vanishes in a cloud of red smoke.
+
+> get shotgun
+[ Kitchen                                             Score: 249  Moves: 105 ]
+You pick up the 12-guage shotgun.
+
+> drop gun
+[ Kitchen                                             Score: 249  Moves: 106 ]
+You drop the gun.
+
+> get girl
+[ Kitchen                                             Score: 249  Moves: 107 ]
+You pick up the crying girl.
+
+> w
+[ Beanery                                             Score: 249  Moves: 108 ]
+You are in an old beanery. Scraps of food and food stains are all about.
+The tables and chairs are filthy and there is a kitchen to the East.
+   There is a dirty iron skillet here
+
+> w
+[ Rutted street                                       Score: 244  Moves: 109 ]
+The street continues North and South. On the east side of the street is and old beanery. There is a sign in the window. West is an adobe wall. You can see a window with heavy bars in that wall. You can feel eyes on the back of your neck! There seems to be a little wisp of smoke coming from behind the Beanery.
+
+> s
+[ Rutted street                                       Score: 244  Moves: 110 ]
+The street continues North and South. But There is someone in the street south of you. On the east side of the street is an Undertaker's office and on the West side is the Sheriff's office.
+
+> e
+[ Undertaker's office                                 Score: 244  Moves: 111 ]
+You have entered a dark and somber room. It is the Undertaker's office.
+The smell of Formaldahyde and other chemicals stings your nose. All is
+painted black here.
+   There is an appointment calander here
+
+> e
+[ workshop                                            Score: 244  Moves: 112 ]
+You are in the Undertaker's workshop. The smell is awful. The workbench
+is covered in stains but all the knives and things seem to be missing.
+   Brass handles decorate the coffin
+   A large pine coffin is here
+
+> turn handles
+[ inside of coffin                                    Score: 264  Moves: 113 ]
+As you turn the handle, the coffin opens wide. You look inside and note that two people might fit inside it. You think for a second, then climb inside the box. The lid slams shut!
+
+The coffin is lined in silk and very cramped. The lid refuses to open. There is a ruby jewel on the underside of the lid. It can't be moved.
+
+> turn girl
+[ Inside the coffin                                   Score: 264  Moves: 114 ]
+You suddenly feel the Casket begin to move. From the sounds and motion you figure out it is being loaded onto a hurst. The ride is long and bumpy and the girl bounces against you often. Maybe this isn't so bad! Suddenlythe Hurst stops and the casket is roughly dropped to the ground. You hear the sounds of digging nearby.
+
+Inside the coffin
+   There is a ruby jewel on the underside of the lid
+
+> pull jewel
+[ Safety                                              Score: 284  Moves: 115 ]
+You hear a click, the coffin opens and you stand up. You help the girl to her feet as well.
+
+You have reached the safety of the girl's Father's Ranch. The Undertaker
+was actually the girl's Father in diguise. She jumps for joy and embrasses
+you.  You have won this game
+                                *
+                               * *
+Enter "Q" to end the game.
+
+> q
+[q -> quit]
+
+Are you sure you want to quit?  y
+Your score is 284 (out of 296 possible). You have visited 56 locations (out of 88 in the game)

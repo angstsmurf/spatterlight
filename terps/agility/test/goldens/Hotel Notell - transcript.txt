@@ -1,0 +1,2392 @@
+
+Loading game...
+
+                  +--------------------------------------+
+                  |     ===========================      |
+                  |            *HOTEL NOTELL*            |
+                  |     ===========================      |
+                  |                                      |
+                  |  An adventure game by R. Baribault   |
+                  |              copyright               |
+                  | December, 1991 (All rights reserved) |
+                  +--------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Your head spins as you slide into consciousness from a fitful sleep.  You look around and notice that you are lying naked on a seedy looking mattress with a few dirty sheets wrapped around you.  A lamp sits on the nightstand and casts a dim light onto your windowless room.  On the wall is a mirror and the floor is bare. You think and think but cannot figure out how in the world you got here! The last thing you remember, you were in a bar with a few friends celebrating at a bachelor party.  You were drinking pretty heavily and seem to remember a busty blond sitting on your lap drinking your wine.  Nothing else!  How did you get here? Where are you?!
+
+As you come more and more to your senses, you realize that your head feels as if it were in a vise.  The pain is unbearable as it pounds and pounds from within your skull.  Where the hell are your clothes!  You struggle to your feet and sway back and forth in a fog.  You think you are about to be sick.
+
+What a way to start a day!
+
+[Press any key...]
+s
+
+[ HOTEL ROOM 501                                          Score: 0  Moves: 0 ]
+You are in a bedroom (not your bedroom). There is a bed here next to a
+nightstand under a mirror. A closet is to the southeast. A hallway is to the
+east.
+   There is an unmade bed here.
+   There is a mirror here.
+   There is a Nightstand here.
+   A watch is here. ( on nightstand )
+   There is a black telephone here. ( on nightstand )
+
+> se
+[ CLOSET                                                  Score: 5  Moves: 1 ]
+You are in a closet.  It is dark but you can make out the outline
+of hanging clothes.  A room is to the northwest.
+   Pants, an ugly hawaiian shirt and a pair of sneakers are here.
+
+> get clothes
+[ CLOSET                                                  Score: 5  Moves: 2 ]
+You are now carrying the man's clothes.
+
+> wear clothes
+[ CLOSET                                                  Score: 5  Moves: 3 ]
+You are now wearing the man's clothes.
+
+> nw
+[ CLOSET                                                  Score: 5  Moves: 4 ]
+
+> nw
+[ HOTEL ROOM 501                                          Score: 5  Moves: 5 ]
+You really feel sick.
+
+You are in a bedroom (not your bedroom). There is a bed here next to a
+nightstand under a mirror. A closet is to the southeast. A hallway is to the
+east.
+   There is an unmade bed here.
+   There is a Nightstand here.
+   A watch is here. ( on nightstand )
+   There is a mirror here.
+   There is a black telephone here. ( on nightstand )
+
+> open nightstand
+[ HOTEL ROOM 501                                          Score: 5  Moves: 6 ]
+The wooden nightstand is now open.
+Inside, you see the following:
+   There is a scrap of yellow paper here.
+
+> get note
+[ HOTEL ROOM 501                                          Score: 5  Moves: 7 ]
+You are now carrying the handwritten note.
+
+> get pills
+[ HOTEL ROOM 501                                         Score: 10  Moves: 8 ]
+In the nightstand drawer you discover two headache pills under the scrap of paper.
+
+You take the pills and in a short amount of time feel much better!
+
+> get watch
+[ HOTEL ROOM 501                                         Score: 10  Moves: 9 ]
+You are now carrying the pocket watch.
+
+> e
+[ 5TH FLOOR WEST HALLWAY                                Score: 10  Moves: 10 ]
+You are in a hallway. The hallway continues to the east. Even though the
+light is on, it is rather dim in here.  The locked door to Room 501 is
+to the west.
+   There is a Fire Alarm box here.
+
+> kick alarm
+[ 5TH FLOOR WEST HALLWAY                                Score: 15  Moves: 11 ]
+As you break the glass of the fire alarm, you hear an alarm bell ringing in another part of the hotel (probably the lobby).  You hope no one has seen you.
+
+> e
+[ 5TH FLOOR EAST HALLWAY                                Score: 15  Moves: 12 ]
+You are in a hallway. The hallway continues to the west. There is an elevator here and a locked door is at the east end of the hall.  A button is on the wall by the elevator.
+
+> push button
+[ ELEVATOR                                              Score: 15  Moves: 13 ]
+Shortly after you press the button, the elevator appears and you enter.
+
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+
+> push 1
+[ HOTEL LOBBY                                           Score: 15  Moves: 14 ]
+After a few moments you arrive at the first floor and exit.
+
+You are in the seedy lobby of the Hotel Notell.  There is an elevator
+here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
+   A room key is here.
+   There is a brown couch here.
+   There is a telephone here. ( in the corner )
+   A prostitute stands in a corner of the hotel lobby.
+
+> get key
+[ HOTEL LOBBY                                           Score: 20  Moves: 15 ]
+Noting the clerks absence, you quickly grab the key marked 501. You are now carrying the room key.
+
+> look under couch
+[ HOTEL LOBBY                                           Score: 25  Moves: 16 ]
+You notice some loose change lying under the couch.
+
+> get change
+[ HOTEL LOBBY                                           Score: 25  Moves: 17 ]
+You are now carrying the pocket change.
+
+> give note to prostitute
+[ HOTEL LOBBY                                           Score: 30  Moves: 18 ]
+You show the scrap of paper to the woman.  She looks at it and tells you that Bertha's new number is 555-6831.  You ask her about Bertha and she tells you to call and find out for yourself.
+
+> push button
+[ ELEVATOR                                              Score: 30  Moves: 19 ]
+Shortly after you press the button, the elevator appears and you enter.
+
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+
+> push 5
+[ 5TH FLOOR EAST HALLWAY                                Score: 30  Moves: 20 ]
+After a few moments your arrive at the fifth floor and exit.
+
+You are in a hallway. The hallway continues to the west. There is an elevator here and a locked door is at the east end of the hall.  A button is on the wall by the elevator.
+
+> w
+[ 5TH FLOOR WEST HALLWAY                                Score: 30  Moves: 21 ]
+You are in a hallway. The hallway continues to the east. Even though the
+light is on, it is rather dim in here.  The locked door to Room 501 is
+to the west.
+   There is a Fire Alarm box here.
+
+> unlock door
+[ HOTEL ROOM 501                                        Score: 30  Moves: 22 ]
+You unlock the door to Room 501 and walk in.
+
+You are in a bedroom (not your bedroom). There is a bed here next to a
+nightstand under a mirror. A closet is to the southeast. A hallway is to the
+east.
+   There is an unmade bed here.
+   There is a Nightstand here.
+   There is a mirror here.
+   There is a black telephone here. ( on nightstand )
+
+> use telephone
+
+NONE
+
+none
+[ HOTEL ROOM 501                                        Score: 35  Moves: 23 ]
+You hear a woman's voice recorded on a tape.  She says that she is sorry but she is out right now.  However, she is pleased to announce the grand opening of her "House of Pleasure for Refined Gentlemen," located at the Hotel Notell in Room 301.  Membership is required for admission.  The cost of a one year membership is currently $100.00.
+
+> e
+[ 5TH FLOOR WEST HALLWAY                                Score: 35  Moves: 24 ]
+You are in a hallway. The hallway continues to the east. Even though the
+light is on, it is rather dim in here.  The locked door to Room 501 is
+to the west.
+   There is a Fire Alarm box here.
+
+> e
+[ 5TH FLOOR EAST HALLWAY                                Score: 35  Moves: 25 ]
+You are in a hallway. The hallway continues to the west. There is an elevator here and a locked door is at the east end of the hall.  A button is on the wall by the elevator.
+
+> unlock door
+[ STAIRWELL                                             Score: 38  Moves: 26 ]
+Your room key opens the door and you walk in.
+
+You are standing on a stairwell of the hotel.  To the west is the fifth floor hallway.  There is a stairway leading up.
+
+> w
+[ 5TH FLOOR EAST HALLWAY                                Score: 38  Moves: 27 ]
+You are in a hallway. The hallway continues to the west. There is an elevator here and a locked door is at the east end of the hall.  A button is on the wall by the elevator.
+
+> push button
+[ ELEVATOR                                              Score: 38  Moves: 28 ]
+Shortly after you press the button, the elevator appears and you enter.
+
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+
+> push 1
+[ HOTEL LOBBY                                           Score: 38  Moves: 29 ]
+After a few moments you arrive at the first floor and exit.
+
+You are in the seedy lobby of the Hotel Notell.  There is an elevator
+here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
+   There is a brown couch here.
+   There is a telephone here. ( in the corner )
+   A prostitute stands in a corner of the hotel lobby.
+   The registration clerk sits behind the hotel counter.
+
+> s
+[ SIDEWALK                                              Score: 38  Moves: 30 ]
+You are standing on the sidewalk on the street outside of the Hotel Notell. To the north is the entrance to the hotel.  To the northwest is a dark alley. To the west is a tavern.  The sidewalk continues to the east.
+
+> w
+[ ROSCOE'S TAVERN                                       Score: 38  Moves: 31 ]
+Roscoe's Tavern is a dive.  Roscoe, who is standing behind the bar reading
+the latest race results, is the proprietor.  He is a very big man smoking
+a cigar.  He does not look too friendly.  The bar is stocked with the
+cheapest liquor you have ever seen.  On the wall you notice some sort of
+advertising poster.  A locked door lies to the north.
+The exit is to the east.
+   Fat Roscoe the bartender is here.
+
+> get bottle
+[ ROSCOE'S TAVERN                                       Score: 43  Moves: 32 ]
+Noticing that Roscoe is busy studying the racing sheet, you quietly grab a bottle of cheap wine from behind the bar.  You quickly hide it under your shirt.
+
+> e
+[ SIDEWALK                                              Score: 43  Moves: 33 ]
+You are standing on the sidewalk on the street outside of the Hotel Notell. To the north is the entrance to the hotel.  To the northwest is a dark alley. To the west is a tavern.  The sidewalk continues to the east.
+
+> e
+[ SIDEWALK                                              Score: 43  Moves: 34 ]
+You are standing on the sidewalk.  The sidewalk continues to the west and to the east.  A coffee shop lies to the north.
+
+> e
+[ SIDEWALK                                              Score: 43  Moves: 35 ]
+You are standing on the sidewalk.  The sidewalk continues to the west.  To the east is the City Park.
+
+> e
+[ WEST END OF PARK                                      Score: 43  Moves: 36 ]
+You are standing in a rundown park in this part of the city.  This place will
+not win any awards for civic pride.  You do not in any way want to be here at
+night (it is dangerous enough during the day.)  A sidewalk winds its way to
+the west.  A path goes through the park to the east.
+   A wooden bench is here.
+   A man sits on the bench.
+
+> give bottle to bum
+[ WEST END OF PARK                                      Score: 50  Moves: 37 ]
+The old man gleefully accepts your offer of the wine bottle.  He stands up and is about to walk away when he reaches in his pocket and pulls out a rusty pocketknife.  He hands you the knife and then walks off into the park.
+
+> e
+[ CENTER OF PARK                                        Score: 50  Moves: 38 ]
+You are standing in the center of the City Park.  A path continues to the east and to the west.  To the south is a public restroom.
+
+> s
+[ DIRTY BATHROOM                                        Score: 50  Moves: 39 ]
+This place is the pits! You have never seen anything like it. The floors are
+covered with some sort of slimy substance.  The walls are green (they are
+painted white under the green). The wall seems to be alive with small
+disgusting bugs! I wouldn't touch anything if I were you.  It looks like the
+park bums use this place to sleep.  The exit is to the north.
+   There is a greasy sink here.
+   There is an old toilet here.
+
+> look under sink
+[ DIRTY BATHROOM                                        Score: 57  Moves: 40 ]
+You bend over and look under the sink.  Stuck there is a crumpled Twenty Dollar bill.  You quickly take it while thinking to yourself that some bum is going to be really surprised when he finds his emergency wine money gone.
+
+> n
+[ CENTER OF PARK                                        Score: 57  Moves: 41 ]
+You are standing in the center of the City Park.  A path continues to the east and to the west.  To the south is a public restroom.
+
+> e
+[ EAST SIDE OF PARK                                     Score: 57  Moves: 42 ]
+You are standing on the east side of the City Park.  A statue of a man on a horse is here.  The figure is covered with pigeon droppings and graffiti. Dense shrubbery lies to the north of the statue.  A path continues through the park to the west and to the east.
+
+> read graffiti
+[ EAST SIDE OF PARK                                     Score: 62  Moves: 43 ]
+
+FOR A GOOD TIME CALL BERTHA AT 555-6831!"
+
+> w
+[ CENTER OF PARK                                        Score: 62  Moves: 44 ]
+You are standing in the center of the City Park.  A path continues to the east and to the west.  To the south is a public restroom.
+
+> w
+[ WEST END OF PARK                                      Score: 62  Moves: 45 ]
+You are standing in a rundown park in this part of the city.  This place will
+not win any awards for civic pride.  You do not in any way want to be here at
+night (it is dangerous enough during the day.)  A sidewalk winds its way to
+the west.  A path goes through the park to the east.
+   A wooden bench is here.
+
+> w
+[ SIDEWALK                                              Score: 62  Moves: 46 ]
+You are standing on the sidewalk.  The sidewalk continues to the west.  To the east is the City Park.
+
+> w
+[ SIDEWALK                                              Score: 62  Moves: 47 ]
+You are standing on the sidewalk.  The sidewalk continues to the west and to the east.  A coffee shop lies to the north.
+
+> w
+[ SIDEWALK                                              Score: 62  Moves: 48 ]
+You are standing on the sidewalk on the street outside of the Hotel Notell. To the north is the entrance to the hotel.  To the northwest is a dark alley. To the west is a tavern.  The sidewalk continues to the east.
+
+> n
+[ HOTEL LOBBY                                           Score: 62  Moves: 49 ]
+You are in the seedy lobby of the Hotel Notell.  There is an elevator
+here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
+   There is a brown couch here.
+   There is a telephone here. ( in the corner )
+   A prostitute stands in a corner of the hotel lobby.
+   The registration clerk sits behind the hotel counter.
+
+> give dollars to prostitute
+[ ROOF                                                  Score: 67  Moves: 50 ]
+The prostitute takes your money and then leads you to the roof and lies back on the tarred roof with her dress up (mercifully) over her head.  You close your eyes, hold your nose and  "do it".  When you finish, she pats you on the rear and quickly leaves the hotel. In her haste, she drops the key to the roof. You notice her throw something small off the roof down to the alley behind the hotel.
+
+You are standing on the roof at the rear of the hotel.  To the east is
+a stairwell.  Looking around you can see the city in all its glory(?)
+Looking around you can see its a long way down, so be careful not to fall.
+By the way, you've always been afraid of heights.
+   The roof key is here.
+
+> get key
+[ ROOF                                                  Score: 67  Moves: 51 ]
+You are now carrying the roof key.
+
+> look down
+[ ROOF                                                  Score: 67  Moves: 52 ]
+I don't think you should.  Remember, you ARE afraid of heights. You looked down once while standing on a high curb and almost lost your balance and killed yourself.
+
+> look down
+[ ROOF                                                  Score: 67  Moves: 53 ]
+Take my advice, I really don't think you should look down over the edge of a tall building like this.
+
+> look down
+[ ROOF                                                  Score: 77  Moves: 54 ]
+OK.  You look over the edge of the building and notice a rusty old fire escape winding down into the darkness.
+
+> d
+[ BACK ALLEY                                            Score: 77  Moves: 55 ]
+This is the alley behind the hotel.  A garbage can is here.   Stray
+cats wander around along with God knows what else.  It stinks here and
+you can barely see.  The fire escape to the hotel roof is above you.
+To the north and south are the tall walls of buildings. To the east is
+an impassable pile of trash.  To the southwest a parked garbage truck
+stands blocking your way through a dark alley to the street.  A door is
+on the wall of the building to the north.
+   There is a condom here.
+   A filthy garbage can is here.
+
+> open can
+[ BACK ALLEY                                            Score: 77  Moves: 56 ]
+The garbage can is now open.
+Inside, you see the following:
+   A flyer is here ( in the garbage)
+
+> get all
+[ BACK ALLEY                                            Score: 77  Moves: 57 ]
+You are now carrying the purple condom.
+
+> examine flyer
+[ BACK ALLEY                                            Score: 77  Moves: 58 ]
+A paper flyer is here.
+
+> u
+[ ROOF                                                  Score: 77  Moves: 59 ]
+You are standing on the roof at the rear of the hotel.  To the east is a stairwell.  Looking around you can see the city in all its glory(?) Looking around you can see its a long way down, so be careful not to fall. By the way, you've always been afraid of heights.
+
+> e
+[ STAIRWELL                                             Score: 77  Moves: 60 ]
+You are standing on a stairwell of the hotel.  To the west is the roof. There is a stairway leading down.  The door to the roof is locked.
+
+> d
+[ STAIRWELL                                             Score: 77  Moves: 61 ]
+You are standing on a stairwell of the hotel.  To the west is the fifth floor hallway.  There is a stairway leading up.
+
+> w
+[ 5TH FLOOR EAST HALLWAY                                Score: 77  Moves: 62 ]
+You are in a hallway. The hallway continues to the west. There is an elevator here and a locked door is at the east end of the hall.  A button is on the wall by the elevator.
+
+> push button
+[ ELEVATOR                                              Score: 77  Moves: 63 ]
+Shortly after you press the button, the elevator appears and you enter.
+
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+
+> push 1
+[ HOTEL LOBBY                                           Score: 77  Moves: 64 ]
+After a few moments you arrive at the first floor and exit.
+
+You are in the seedy lobby of the Hotel Notell.  There is an elevator
+here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
+   There is a brown couch here.
+   There is a telephone here. ( in the corner )
+   The registration clerk sits behind the hotel counter.
+
+> s
+[ SIDEWALK                                              Score: 77  Moves: 65 ]
+You are standing on the sidewalk on the street outside of the Hotel Notell. To the north is the entrance to the hotel.  To the northwest is a dark alley. To the west is a tavern.  The sidewalk continues to the east.
+
+> e
+[ SIDEWALK                                              Score: 77  Moves: 66 ]
+You are standing on the sidewalk.  The sidewalk continues to the west and to the east.  A coffee shop lies to the north.
+
+> e
+[ SIDEWALK                                              Score: 77  Moves: 67 ]
+You are standing on the sidewalk.  The sidewalk continues to the west.  To the east is the City Park.
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 68 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 69 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 70 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 71 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 72 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 73 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 74 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 75 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 76 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 77 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 78 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 79 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 80 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 81 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 82 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 83 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 84 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 85 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 86 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 87 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 88 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 89 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 90 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 91 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 92 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 93 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 94 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 95 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 96 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 97 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 98 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                              Score: 77  Moves: 99 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 100 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 101 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 102 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 103 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 104 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 105 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 106 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 107 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 108 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 109 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 110 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 111 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 112 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 113 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 114 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 115 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 116 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 117 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 118 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 119 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 120 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 121 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 122 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 123 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 124 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 125 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 126 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 127 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 128 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 129 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 130 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 131 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 132 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 133 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 134 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 135 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 136 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 137 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 138 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 139 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 140 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 141 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 142 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 143 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 144 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 145 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 146 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 147 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 148 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 149 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 150 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 151 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 152 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 153 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 154 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 155 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 156 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 157 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 158 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 159 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 160 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 161 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 162 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 163 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 164 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 165 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 166 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 167 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 168 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 169 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 170 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 171 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 172 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 173 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 174 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 175 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 176 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 177 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 178 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 179 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 180 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 181 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 182 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 183 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 184 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 185 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 186 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 187 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 188 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 189 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 190 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 191 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 192 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 193 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 194 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 195 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 196 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 197 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 198 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 77  Moves: 199 ]
+Time passes...
+
+> examine watch
+[ SIDEWALK                                             Score: 77  Moves: 200 ]
+
+IT IS THE AFTERNOON.
+
+> e
+[ WEST END OF PARK                                     Score: 77  Moves: 201 ]
+You are standing in a rundown park in this part of the city.  This place will
+not win any awards for civic pride.  You do not in any way want to be here at
+night (it is dangerous enough during the day.)  A sidewalk winds its way to
+the west.  A path goes through the park to the east.
+   A wooden bench is here.
+
+> e
+[ CENTER OF PARK                                       Score: 77  Moves: 202 ]
+You are standing in the center of the City Park.  A path continues to the east and to the west.  To the south is a public restroom.
+
+> e
+[ EAST SIDE OF PARK                                    Score: 77  Moves: 203 ]
+You are standing on the east side of the City Park.  A statue of a man on a
+horse is here.  The figure is covered with pigeon droppings and graffiti.
+Dense shrubbery lies to the north of the statue.  A path continues through
+the park to the west and to the east.
+   A protester is here.
+   Eve Miller is here.
+   A crying baby is here.
+
+> use condom
+[ EAST SIDE OF PARK                                    Score: 87  Moves: 204 ]
+You cleverly blow up the condom and twist it into the shape of an animal. (You learned that trick from watching Saturday morning childrens' shows on TV).
+
+You give the animal figure to the baby and he immediately quiets down and contently plays with his new toy.
+
+Jane takes the baby from Eve and tells her that she will babysit for the rest of the day.  She then walks out of the park. Your ears hurt from all that crying.  Quiet at last!
+
+You are alone at last in the park with Eve.  She says she can use a drink.
+
+> w
+[ CENTER OF PARK                                       Score: 87  Moves: 205 ]
+You are standing in the center of the City Park.  A path continues to the
+east and to the west.  To the south is a public restroom.
+   Eve Miller is here.
+
+> w
+[ WEST END OF PARK                                     Score: 87  Moves: 206 ]
+You are standing in a rundown park in this part of the city.  This place will
+not win any awards for civic pride.  You do not in any way want to be here at
+night (it is dangerous enough during the day.)  A sidewalk winds its way to
+the west.  A path goes through the park to the east.
+   A wooden bench is here.
+   Eve Miller is here.
+
+> w
+[ SIDEWALK                                             Score: 87  Moves: 207 ]
+You are standing on the sidewalk.  The sidewalk continues to the west.  To
+the east is the City Park.
+   Eve Miller is here.
+
+> w
+[ SIDEWALK                                             Score: 87  Moves: 208 ]
+You are standing on the sidewalk.  The sidewalk continues to the west and
+to the east.  A coffee shop lies to the north.
+   Eve Miller is here.
+
+> n
+[ COFFEE SHOP                                          Score: 87  Moves: 209 ]
+The coffee shop is small and drab.  No one is in sight.  You notice a
+empty table against the wall.
+   Eve Miller is here.
+
+> sit table
+[ TABLE IN COFFEE SHOP                                 Score: 87  Moves: 210 ]
+The waiter walks slowly to your table and tells your that today's menu is very simple:  they only have coffee (what did you expect in a Coffee Shop.)  It cost 60 cents (exact change only.)
+
+You turn to Eve and ask her what she will have.  She says "I've been simply dying for a cup of coffee."
+
+You sit at the empty table in the coffee shop.
+The exit to the street is to the south.
+   Eve Miller is here.
+   The waiter stands by your table.
+
+> buy coffee
+[ TABLE IN COFFEE SHOP                                 Score: 97  Moves: 211 ]
+The waiter takes 60 cents and brings Eve a cup of coffee.
+
+She drinks it and tells you a story about how she and some friends of hers have been working hard to clean up the city.  She suspects that the Mayor and the Chief of Police are in the hip pocket of Roscoe, who owns a bar near the hotel.  Because of this, crime and corruption are rampant and all the good people are moving out, with an undesirable element replacing them.
+
+She senses you are a good person (how perceptive) and asks if you will help.  You tell her you will, of course.
+
+She had been planning to get the goods on Roscoe by proving that he is running an illegal casino in the back room of his bar.  She has learned the secret password to gain access to the back room, but Roscoe knows her and so she needs a stranger to try and get in.  YOU are the perfect choice.  You nod understandingly.  She then tells you that the password is "SAGUARO."
+
+She then tells you that if you can get evidence that Police Chief Neal "looks the other way" when the criminals ply their trade, and also evidence that Mayor Frumplesteen has taken bribes from Roscoe and his pals, then she can go to the Attorney General and bypass the local police.  With good evidence against Roscoe, Neal and Frumplesteen, this City can be cleaned up and be a good place to live again.
+
+Eve then says that she will leave first and then you should leave a few minutes later.  With that, she gets up and hurries out.  You hope you will see her again soon.
+
+> s
+[ SIDEWALK                                             Score: 97  Moves: 212 ]
+You are standing on the sidewalk.  The sidewalk continues to the west and to the east.  A coffee shop lies to the north.
+
+> w
+[ SIDEWALK                                             Score: 97  Moves: 213 ]
+You are standing on the sidewalk on the street outside of the Hotel Notell. To the north is the entrance to the hotel.  To the northwest is a dark alley. To the west is a tavern.  The sidewalk continues to the east.
+
+> n
+[ HOTEL LOBBY                                          Score: 97  Moves: 214 ]
+You are in the seedy lobby of the Hotel Notell.  There is an elevator
+here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
+   There is a brown couch here.
+   There is a telephone here. ( in the corner )
+   The registration clerk sits behind the hotel counter.
+
+> push button
+[ ELEVATOR                                             Score: 97  Moves: 215 ]
+Shortly after you press the button, the elevator appears and you enter.
+
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+
+> push 5
+[ 5TH FLOOR EAST HALLWAY                               Score: 97  Moves: 216 ]
+After a few moments your arrive at the fifth floor and exit.
+
+You are in a hallway. The hallway continues to the west. There is an elevator here and a locked door is at the east end of the hall.  A button is on the wall by the elevator.
+
+> w
+[ 5TH FLOOR WEST HALLWAY                               Score: 97  Moves: 217 ]
+You are in a hallway. The hallway continues to the east. Even though the
+light is on, it is rather dim in here.  The locked door to Room 501 is
+to the west.
+   There is a Fire Alarm box here.
+
+> unlock door
+[ HOTEL ROOM 501                                       Score: 97  Moves: 218 ]
+You unlock the door to Room 501 and walk in.
+
+You are in a bedroom (not your bedroom). There is a bed here next to a
+nightstand under a mirror. A closet is to the southeast. A hallway is to the
+east.
+   There is an unmade bed here.
+   There is a Nightstand here.
+   There is a mirror here.
+   There is a black telephone here. ( on nightstand )
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 219 ]
+
+NO ANSWER!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 220 ]
+
+NO ANSWER!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 221 ]
+"This is a recording...the number you have dialed is temporarily out of service
+CLICK.
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 222 ]
+
+NO ANSWER!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 223 ]
+
+BUSY!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 224 ]
+
+NO ANSWER!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 225 ]
+"This is a recording...the number you have dialed is temporarily out of service
+CLICK.
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 226 ]
+"This is a recording...the number you have dialed is temporarily out of service
+CLICK.
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 227 ]
+
+NO ANSWER!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 228 ]
+"This is a recording...the number you have dialed is temporarily out of service
+CLICK.
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 229 ]
+"This is a recording...the number you have dialed is temporarily out of service
+CLICK.
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 230 ]
+"This is a recording...the number you have dialed is temporarily out of service
+CLICK.
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 231 ]
+
+BUSY!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 232 ]
+"This is a recording...the number you have dialed is temporarily out of service
+CLICK.
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 233 ]
+
+BUSY!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 234 ]
+
+BUSY!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 235 ]
+"This is a recording...the number you have dialed is temporarily out of service
+CLICK.
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 236 ]
+"This is a recording...the number you have dialed is temporarily out of service
+CLICK.
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 237 ]
+
+BUSY!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 238 ]
+"This is a recording...the number you have dialed is temporarily out of service
+CLICK.
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 239 ]
+
+BUSY!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 240 ]
+
+NO ANSWER!
+
+> use telephone
+
+NONE
+
+555-1234
+[ HOTEL ROOM 501                                       Score: 97  Moves: 241 ]
+"This is a recording...the number you have dialed is temporarily out of service
+CLICK.
+
+> e
+[ 5TH FLOOR WEST HALLWAY                               Score: 97  Moves: 242 ]
+You are in a hallway. The hallway continues to the east. Even though the
+light is on, it is rather dim in here.  The locked door to Room 501 is
+to the west.
+   There is a Fire Alarm box here.
+
+> e
+[ 5TH FLOOR EAST HALLWAY                               Score: 97  Moves: 243 ]
+You are in a hallway. The hallway continues to the west. There is an elevator here and a locked door is at the east end of the hall.  A button is on the wall by the elevator.
+
+> push button
+[ ELEVATOR                                             Score: 97  Moves: 244 ]
+Shortly after you press the button, the elevator appears and you enter.
+
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+
+> push 1
+[ HOTEL LOBBY                                          Score: 97  Moves: 245 ]
+After a few moments you arrive at the first floor and exit.
+
+You are in the seedy lobby of the Hotel Notell.  There is an elevator
+here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
+   There is a brown couch here.
+   There is a telephone here. ( in the corner )
+   The registration clerk sits behind the hotel counter.
+
+> s
+[ SIDEWALK                                             Score: 97  Moves: 246 ]
+You are standing on the sidewalk on the street outside of the Hotel Notell. To the north is the entrance to the hotel.  To the northwest is a dark alley. To the west is a tavern.  The sidewalk continues to the east.
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 247 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 248 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 249 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 250 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 251 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 252 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 253 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 254 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 255 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 256 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 257 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 258 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 259 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 260 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 261 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 262 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 263 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 264 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 265 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 266 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 267 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 268 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 269 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 270 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 271 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 272 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 273 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 274 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 275 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 276 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 277 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 278 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 279 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 280 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 281 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 282 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 283 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 284 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 285 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 286 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 287 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 288 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 289 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 290 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 291 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 292 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 293 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 294 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 295 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 296 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 297 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 298 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 299 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 300 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SIDEWALK                                             Score: 97  Moves: 301 ]
+Time passes...
+
+> examine watch
+[ SIDEWALK                                             Score: 97  Moves: 302 ]
+
+IT IS EVENING.
+
+> w
+[ ROSCOE'S TAVERN                                      Score: 97  Moves: 303 ]
+Roscoe's Tavern is a is really jumping tonight.  Roscoe the bartender is
+busy serving drinks to the patrons, who are filling every available space.
+Music is playing loudly and smoke fills the air.  You look around and
+conclude that this crowd comes here often, as they all seem to know each
+other.  The exit is to the east.  A locked door lies to the north.
+   Fat Roscoe the bartender is here.
+
+> knock on door
+
+NONE
+
+none
+[ BACK ROOM                                           Score: 102  Moves: 304 ]
+You hear the door unlock from the inside.  As it opens you walk into the back room of the bar.
+
+The back room to Roscoe's bar looks like it is often used for illegal
+gambling.  It's really hopping in here tonight.  Several Blackjack tables
+are filled with players.  So many people are around the Crap Tables that you
+could not possibly squeeze in to play.  Everyone seems to ignore you as they
+intently concentrate on gambling. A Casino Attendant stands by one of the
+tables.  The way people are dressed in here you feel that they must be well-
+to-do.  The noise of this busy casino fills the room.  The bar is to the
+south.  There is an exit to the east.
+Over against the wall a single slot machine sits with no one playing
+it.  You figure that THIS crowd is not interested in playing that lowly
+little slot machine.
+   A slot machine is here. ( against wall )
+   The casino attendant stands alertly by.
+
+> use machine
+You drop in a coin.
+
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+x                x          x                x          x                x
+x     v    v     x          x     v    v     x          x                x
+x      v  v      x          x      v  v      x          x                x
+x       vv       x          x       vv       x          x                x
+x      v  v      x          x      v  v      x          x                x
+x     v    v     x          x     v    v     x          x                x
+x                x          x                x          x                x
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+x                x          x                x          x                x
+x     v    v     x          x     v    v     x          x                x
+x      v  v      x          x      v  v      x          x                x
+x       vv       x          x       vv       x          x                x
+x      v  v      x          x      v  v      x          x                x
+x     v    v     x          x     v    v     x          x                x
+x                x          x                x          x     v    v     x
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+x                x          x                x          x                x
+x     v    v     x          x     v    v     x          x                x
+x      v  v      x          x      v  v      x          x                x
+x       vv       x          x       vv       x          x                x
+x      v  v      x          x      v  v      x          x                x
+x     v    v     x          x     v    v     x          x     v    v     x
+x                x          x                x          x      v  v      x
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+x                x          x                x          x                x
+x     v    v     x          x     v    v     x          x                x
+x      v  v      x          x      v  v      x          x                x
+x       vv       x          x       vv       x          x                x
+x      v  v      x          x      v  v      x          x     v    v     x
+x     v    v     x          x     v    v     x          x      v  v      x
+x                x          x                x          x       vv       x
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+
+[ BACK ROOM                                           Score: 107  Moves: 305 ]
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+x                x          x                x          x                x
+x     v    v     x          x     v    v     x          x     v    v     x
+x      v  v      x          x      v  v      x          x      v  v      x
+x       vv       x          x       vv       x          x       vv       x
+x      v  v      x          x      v  v      x          x      v  v      x
+x     v    v     x          x     v    v     x          x     v    v     x
+x                x          x                x          x                x
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+
+You win!  The casino attendant walks over and hands you a Fifty Dollar bill after confirming your good luck.  He also hands you a validated Casino Membership Card, with Roscoe's authentic signature.  Wow.
+
+> use machine
+You drop in a coin.
+
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+x                x          x                x          x                x
+x     v    v     x          x     v    v     x          x                x
+x      v  v      x          x      v  v      x          x                x
+x       vv       x          x       vv       x          x                x
+x      v  v      x          x      v  v      x          x                x
+x     v    v     x          x     v    v     x          x                x
+x                x          x                x          x                x
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+x                x          x                x          x                x
+x     v    v     x          x     v    v     x          x                x
+x      v  v      x          x      v  v      x          x                x
+x       vv       x          x       vv       x          x                x
+x      v  v      x          x      v  v      x          x                x
+x     v    v     x          x     v    v     x          x                x
+x                x          x                x          x     v    v     x
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+x                x          x                x          x                x
+x     v    v     x          x     v    v     x          x                x
+x      v  v      x          x      v  v      x          x                x
+x       vv       x          x       vv       x          x                x
+x      v  v      x          x      v  v      x          x                x
+x     v    v     x          x     v    v     x          x     v    v     x
+x                x          x                x          x      v  v      x
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+x                x          x                x          x                x
+x     v    v     x          x     v    v     x          x                x
+x      v  v      x          x      v  v      x          x                x
+x       vv       x          x       vv       x          x                x
+x      v  v      x          x      v  v      x          x     v    v     x
+x     v    v     x          x     v    v     x          x      v  v      x
+x                x          x                x          x       vv       x
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+
+[ BACK ROOM                                           Score: 114  Moves: 306 ]
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+x                x          x                x          x                x
+x     v    v     x          x     v    v     x          x     v    v     x
+x      v  v      x          x      v  v      x          x      v  v      x
+x       vv       x          x       vv       x          x       vv       x
+x      v  v      x          x      v  v      x          x      v  v      x
+x     v    v     x          x     v    v     x          x     v    v     x
+x                x          x                x          x                x
+xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx          xxxxxxxxxxxxxxxxxx
+
+You win again!  The casino attendant hurries over, exchanges your Fifty Dollar bill for a Hundred Dollar bill and puts an "OUT OF ORDER" sign on the slot machine (after pulling its plug).  You get the feeling they don't like winners here.
+
+> e
+[ DARK HALLWAY                                        Score: 114  Moves: 307 ]
+You are standing in a dark hallway of some building.  To the west is the closed and locked door to the back room of Roscoe's Tavern.  Through the door you can hear muffled sounds.  The hallway is starkly bare and continues to the east.
+
+> e
+[ DARK HALLWAY                                        Score: 114  Moves: 308 ]
+You are standing in a dark hallway of some building.  The hallway continues to the west.  There is an exit to the north.
+
+> n
+[ BUILDING VESTIBULE                                  Score: 114  Moves: 309 ]
+You are standing in the brightly lit vestibule of some sort of office building. There is an exit to the south.  The street lies to the north.  A building directory is on the wall.  An elevator is here.  An elevator button is on the wall by the elevator.
+
+> read directory
+[ BUILDING VESTIBULE                                  Score: 119  Moves: 310 ]
+You read the list of names and only one stands out, Mayor Frumplesteen. His office is listed without a room number.  It simply says after his name "MAYOR'S HOTLINE - 555-7373"
+
+> n
+[ SIDEWALK                                            Score: 119  Moves: 311 ]
+You are standing on the sidewalk.  To the west the sidewalk is blocked off, but it continues to the east.  To the south is the entrance to an office building.
+
+> e
+[ SIDEWALK                                            Score: 119  Moves: 312 ]
+You are standing on the sidewalk. It continues to the west and to the east. As you walk you notice that this part of the city doesn't look too bad.
+
+> e
+[ SIDEWALK                                            Score: 119  Moves: 313 ]
+You are standing on the sidewalk. It continues to the west and to the east. You look around and notice that the city work crews must really devote some time to keeping the street clean.
+
+> e
+[ SIDEWALK                                            Score: 119  Moves: 314 ]
+You are standing on the sidewalk. It continues to the west and to the east. The air is rather crisp and clean here.
+
+> e
+[ SIDEWALK                                            Score: 119  Moves: 315 ]
+You are standing on the sidewalk. It continues to the west and to the east. You notice that well trimmed shrubs line the south side of the street.
+
+> get berries
+[ SIDEWALK                                            Score: 119  Moves: 316 ]
+
+OK
+
+> s
+[ NORTH END OF PARK                                   Score: 125  Moves: 317 ]
+You push past the bushes and find yourself in the city park.
+
+You are standing on the north side of the park.  To the north, past some
+shrubs, lies the street.  To the south in the distance you notice the
+park statue.
+   A camera is here.
+
+> get camera
+[ NORTH END OF PARK                                   Score: 125  Moves: 318 ]
+You are now carrying the disposable camera.
+
+> s
+[ EAST SIDE OF PARK                                   Score: 125  Moves: 319 ]
+You are standing on the east side of the City Park.  A statue of a man on a horse is here.  The figure is covered with pigeon droppings and graffiti. Dense shrubbery lies to the north of the statue.  A path continues through the park to the west and to the east.
+
+> w
+[ CENTER OF PARK                                      Score: 125  Moves: 320 ]
+You are standing in the center of the City Park.  A path continues to the east and to the west.  To the south is a public restroom.
+
+> w
+[ WEST END OF PARK                                    Score: 125  Moves: 321 ]
+You are standing in a rundown park in this part of the city.  This place will
+not win any awards for civic pride.  You do not in any way want to be here at
+night (it is dangerous enough during the day.)  A sidewalk winds its way to
+the west.  A path goes through the park to the east.
+   A wooden bench is here.
+
+> w
+[ SIDEWALK                                            Score: 125  Moves: 322 ]
+You are standing on the sidewalk.  The sidewalk continues to the west.  To the east is the City Park.
+
+> w
+[ SIDEWALK                                            Score: 125  Moves: 323 ]
+You are standing on the sidewalk.  The sidewalk continues to the west and to the east.  A coffee shop lies to the north.
+
+> w
+[ SIDEWALK                                            Score: 125  Moves: 324 ]
+You are standing on the sidewalk on the street outside of the Hotel Notell. To the north is the entrance to the hotel.  To the northwest is a dark alley. To the west is a tavern.  The sidewalk continues to the east.
+
+> n
+[ HOTEL LOBBY                                         Score: 125  Moves: 325 ]
+You are in the seedy lobby of the Hotel Notell.  There is an elevator
+here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
+   There is a brown couch here.
+   There is a telephone here. ( in the corner )
+   The registration clerk sits behind the hotel counter.
+
+> push button
+[ ELEVATOR                                            Score: 125  Moves: 326 ]
+Shortly after you press the button, the elevator appears and you enter.
+
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+
+> push 3
+[ 3RD FLOOR EAST HALLWAY                              Score: 125  Moves: 327 ]
+After a few moments you arrive at the third floor and exit.
+
+You are in a hallway.  The hallway continues to the west.  There is an elevator here and a button next to the elevator door.
+
+> w
+[ 3RD FLOOR WEST HALLWAY                              Score: 125  Moves: 328 ]
+You are in a hallway.  The hallway continues to the east.  There is a locked door to the south.
+
+> knock on door
+[ ROOM 301                                            Score: 130  Moves: 329 ]
+Shortly after you knock on the door, it opens slightly and a man on the other side tells you it costs $100.00 for a membership.  The man takes your Hundred Dollar bill and escorts you into the room.
+
+Room 301 is filled with people talking and drinking.  If you had to guess from
+the way the men and women are attired, you would surmise that this is a very
+classy house of ill-repute catering to local businessmen.  An open doorway is
+to the east, leading you suppose to the bedrooms.  But with the size of this
+crowd, there is no way you can get to it.  The exit is to the north.
+   A madame is here
+
+> get picture
+[ JAIL CELL                                           Score: 130  Moves: 330 ]
+Chief Neal notices your clumsy attempt to take his photograph.  After you press the button, he jumps up and tackles you, taking your camera in the process.  You then find yourself handcuffed and searched.  A call to the police station brings several police officers who promptly take you away and throw you into a cell.
+
+You are in a very dreary and bare jail cell.  The only things here are a
+wooden bench and a toilet.  The cell door is to the north.
+   Your cellmate is here.
+
+> talk to cellmate
+[ JAIL CELL                                           Score: 130  Moves: 331 ]
+Your cellmate tells you that he was arrested for preaching without a license in the city.  He has been here a couple of days and says that he is eating better in jail than he has in the past two years.  As a matter of fact, he is afraid that the members of his sect will bail him out soon and then he will have to go back to begging on the streets.  He asks you to help convince the police to keep him in jail for the good of society.
+
+You think to yourself that there is no chance that you could convince the police of anything right now.  But maybe they can be tricked.  Hmmm....
+
+> get robe
+[ JAIL CELL                                           Score: 135  Moves: 332 ]
+Realizing it is the only way he can stay in jail, Bojingles agrees to let you have his robe.  you quickly put it on over your clothes and sit on the bench. You hope you don't have to wear this too long since he has apparently been sleeping in this thing for years without washing it.  Ugggh!
+
+> z
+[z -> wait]
+[ JAIL CELL                                           Score: 135  Moves: 333 ]
+Time passes...
+
+> z
+[z -> wait]
+[ JAIL CELL                                           Score: 135  Moves: 334 ]
+Time passes...
+
+> z
+[z -> wait]
+[ JAIL CELL                                           Score: 135  Moves: 335 ]
+Time passes...
+
+> z
+[z -> wait]
+[ POLICE STATION                                      Score: 135  Moves: 336 ]
+The cell door opens and the Sergeant, thinking you are Bojingles, escorts you out of the cell saying that your bail has just arrived and that you are free to leave.
+
+As you wait by the Sergeant's desk he tells you that he will be back in a few minutes after he finishes some paperwork.  He then disappears into a back room. On his desk you notice a large brown bag.
+
+The police station is decorated in early civil service motif: grey metal
+desk, green painted walls, wanted posters, etc.  A locked cell lies to
+the south. The street lies to the north.
+   There is a paper bag here.
+
+> get bag
+[ POLICE STATION                                      Score: 140  Moves: 337 ]
+You are now carrying the paper bag.
+
+> open bag
+[ POLICE STATION                                      Score: 140  Moves: 338 ]
+The paper bag is now open.
+Inside, you see the following:
+   pocket watch
+   handwritten note
+   room key
+   pocket change
+   roof key
+   red berries
+   casino card
+   disposable camera
+
+> get change
+[ POLICE STATION                                      Score: 140  Moves: 339 ]
+You are now carrying the pocket change.
+
+> z
+[z -> wait]
+[ POLICE STATION                                      Score: 140  Moves: 340 ]
+
+> n
+[ SIDEWALK                                            Score: 140  Moves: 341 ]
+You are standing on a sidewalk.  A police station is to your south.  The sidewalk continues to the east and the west.
+
+> w
+[ SIDEWALK                                            Score: 140  Moves: 342 ]
+You remove the hot and smelly robe (whewww.)
+
+You are standing on a sidewalk to the east of the park.  It continues to the east.  To the west a path runs through the park.
+
+> w
+[ EAST SIDE OF PARK                                   Score: 140  Moves: 343 ]
+You are standing on the east side of the City Park.  A statue of a man on a horse is here.  The figure is covered with pigeon droppings and graffiti. Dense shrubbery lies to the north of the statue.  A path continues through the park to the west and to the east.
+
+> w
+[ CENTER OF PARK                                      Score: 140  Moves: 344 ]
+You are standing in the center of the City Park.  A path continues to the east and to the west.  To the south is a public restroom.
+
+> w
+[ WEST END OF PARK                                    Score: 140  Moves: 345 ]
+You are standing in a rundown park in this part of the city.  This place will
+not win any awards for civic pride.  You do not in any way want to be here at
+night (it is dangerous enough during the day.)  A sidewalk winds its way to
+the west.  A path goes through the park to the east.
+   A wooden bench is here.
+
+> w
+[ SIDEWALK                                            Score: 140  Moves: 346 ]
+You are standing on the sidewalk.  The sidewalk continues to the west.  To the east is the City Park.
+
+> w
+[ SIDEWALK                                            Score: 140  Moves: 347 ]
+You are standing on the sidewalk.  The sidewalk continues to the west and to the east.  A coffee shop lies to the north.
+
+> w
+[ SIDEWALK                                            Score: 140  Moves: 348 ]
+You are standing on the sidewalk on the street outside of the Hotel Notell. To the north is the entrance to the hotel.  To the northwest is a dark alley. To the west is a tavern.  The sidewalk continues to the east.
+
+> n
+[ HOTEL LOBBY                                         Score: 140  Moves: 349 ]
+You are in the seedy lobby of the Hotel Notell.  There is an elevator
+here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
+   There is a brown couch here.
+   There is a telephone here. ( in the corner )
+   The registration clerk sits behind the hotel counter.
+
+> push button
+[ ELEVATOR                                            Score: 140  Moves: 350 ]
+Shortly after you press the button, the elevator appears and you enter.
+
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+
+> push 5
+[ 5TH FLOOR EAST HALLWAY                              Score: 140  Moves: 351 ]
+After a few moments your arrive at the fifth floor and exit.
+
+You are in a hallway. The hallway continues to the west. There is an elevator here and a locked door is at the east end of the hall.  A button is on the wall by the elevator.
+
+> w
+[ 5TH FLOOR WEST HALLWAY                              Score: 140  Moves: 352 ]
+You are in a hallway. The hallway continues to the east. Even though the
+light is on, it is rather dim in here.  The locked door to Room 501 is
+to the west.
+   There is a Fire Alarm box here.
+
+> unlock door
+[ HOTEL ROOM 501                                      Score: 140  Moves: 353 ]
+You unlock the door to Room 501 and walk in.
+
+You are in a bedroom (not your bedroom). There is a bed here next to a
+nightstand under a mirror. A closet is to the southeast. A hallway is to the
+east.
+   There is an unmade bed here.
+   There is a Nightstand here.
+   There is a mirror here.
+   There is a black telephone here. ( on nightstand )
+
+> use telephone
+
+NONE
+
+none
+[ HOTEL ROOM 501                                      Score: 145  Moves: 354 ]
+A voice on the other end of the line answers "Mayor's Hotline, how can I help you?"  You say you would like an appointment to see the Mayor about a personal problem.  She responds "Of course.  The Mayor can fit you in eight months from now." (Boy, you think to yourself, some Hotline!)  She tells you that at the time of your appointment an Aide with an elevator key will meet you in the Lobby of City Hall and bring you up to the Mayor's private third floor office.
+
+You decline to take the appointment.  Instead you decide to think of a way to get up to see the Mayor right away.  Maybe you can sneak up when someone else has an appointment, or maybe there is some other way...
+
+> get red berries
+[ HOTEL ROOM 501                                      Score: 145  Moves: 355 ]
+You are now carrying the red berries.
+
+> get casino card
+[ HOTEL ROOM 501                                      Score: 145  Moves: 356 ]
+You are now carrying the casino card.
+
+> e
+[ 5TH FLOOR WEST HALLWAY                              Score: 145  Moves: 357 ]
+You are in a hallway. The hallway continues to the east. Even though the
+light is on, it is rather dim in here.  The locked door to Room 501 is
+to the west.
+   There is a Fire Alarm box here.
+
+> e
+[ 5TH FLOOR EAST HALLWAY                              Score: 145  Moves: 358 ]
+You are in a hallway. The hallway continues to the west. There is an elevator here and a locked door is at the east end of the hall.  A button is on the wall by the elevator.
+
+> push button
+[ ELEVATOR                                            Score: 145  Moves: 359 ]
+Shortly after you press the button, the elevator appears and you enter.
+
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+
+> push 1
+[ HOTEL LOBBY                                         Score: 145  Moves: 360 ]
+After a few moments you arrive at the first floor and exit.
+
+You are in the seedy lobby of the Hotel Notell.  There is an elevator
+here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
+   There is a brown couch here.
+   There is a telephone here. ( in the corner )
+   The registration clerk sits behind the hotel counter.
+
+> s
+[ SIDEWALK                                            Score: 145  Moves: 361 ]
+You are standing on the sidewalk on the street outside of the Hotel Notell. To the north is the entrance to the hotel.  To the northwest is a dark alley. To the west is a tavern.  The sidewalk continues to the east.
+
+> w
+[ ROSCOE'S TAVERN                                     Score: 145  Moves: 362 ]
+Roscoe's Tavern is a is really jumping tonight.  Roscoe the bartender is
+busy serving drinks to the patrons, who are filling every available space.
+Music is playing loudly and smoke fills the air.  You look around and
+conclude that this crowd comes here often, as they all seem to know each
+other.  The exit is to the east.  A locked door lies to the north.
+   Fat Roscoe the bartender is here.
+
+> knock on door
+
+NONE
+
+none
+[ BACK ROOM                                           Score: 145  Moves: 363 ]
+You hear the door unlock from the inside.  As it opens you walk into the back room of the bar.
+
+The back room to Roscoe's bar looks like it is often used for illegal
+gambling.  It's really hopping in here tonight.  Several Blackjack tables
+are filled with players.  So many people are around the Crap Tables that you
+could not possibly squeeze in to play.  Everyone seems to ignore you as they
+intently concentrate on gambling. A Casino Attendant stands by one of the
+tables.  The way people are dressed in here you feel that they must be well-
+to-do.  The noise of this busy casino fills the room.  The bar is to the
+south.  There is an exit to the east.
+Over against the wall a single slot machine sits with no one playing
+it.  You figure that THIS crowd is not interested in playing that lowly
+little slot machine.
+   A slot machine is here.
+   The casino attendant stands alertly by.
+
+> e
+[ DARK HALLWAY                                        Score: 145  Moves: 364 ]
+You are standing in a dark hallway of some building.  To the west is the closed and locked door to the back room of Roscoe's Tavern.  Through the door you can hear muffled sounds.  The hallway is starkly bare and continues to the east.
+
+> e
+[ DARK HALLWAY                                        Score: 145  Moves: 365 ]
+You are standing in a dark hallway of some building.  The hallway continues to the west.  There is an exit to the north.
+
+> n
+[ BUILDING VESTIBULE                                  Score: 145  Moves: 366 ]
+You are standing in the brightly lit vestibule of some sort of office building. There is an exit to the south.  The street lies to the north.  A building directory is on the wall.  An elevator is here.  An elevator button is on the wall by the elevator.
+
+> push button
+[ ELEVATOR                                            Score: 145  Moves: 367 ]
+Shortly after you press the button, the elevator appears and you enter.
+
+You are standing in an elevator.  The elevator has a panel with two buttons marked 1 and 2.  In addition to the buttons it has a place to use a key.  Looking at the spot where the key goes in you realize that it is currently in the "off" position.
+
+> wear robe
+[ ELEVATOR                                            Score: 145  Moves: 368 ]
+You are now wearing the brown robe.
+
+> use pocketknife
+[ MAYOR'S WAITING ROOM                                Score: 155  Moves: 369 ]
+You insert the thin blade of the knife in the elevator panel and carefully turn it.  You discover that it is a good substitute for the required key. You turn it to the "on" position.  After a few moments the elevator doors open and you walk out into the Mayor's receptionist's area.
+
+The mayor's receptionist recognizes you as that nut who wanted to see the Mayor about the preaching license.  Reluctantly, she escorts you into the Mayor's outer office and tells you to wait.  She then leaves you alone.
+
+You are standing in the waiting room outside Mayor Frumplesteen's office. The room is tastefully decorated.  The receptionist's desk is here. The elevator button is on the wall by the elevator.  To the west is the mayor's private office.
+
+> w
+[ MAYOR'S OFFICE                                      Score: 155  Moves: 370 ]
+As you enter the room you see Mayor Frumplesteen pointing a gun at you!
+
+The Mayor's office is richly appointed.  There is a big desk here.  A coat
+rack is in the corner.  A big leather chair is next to the desk.  On the wall
+there is an ornamental sword and a beautiful painting.  The exit is to the
+east.  The mayor is standing behind his desk.
+   The Mayor's desk is here.
+   A coatrack is here.
+   There is an oil painting here. ( on the wall )
+   There is a leather chair here.
+   An sword is here. ( on the wall )
+   The Mayor is here.
+
+> squeeze berries
+[ MAYOR'S OFFICE                                      Score: 165  Moves: 371 ]
+You squeeze the berries on the robe.  Immediately a large red stain appears in the area of your chest.  You fall to the floor and lie there very still.
+
+The Mayor walks over, looks at you and kicks your leg.  Satisfied that you are dead, he walks out of the room to get some help to remove the body.
+
+After a few moments you stand up and drop the stained robe onto the floor. You look around and see that you are alone in the office.
+
+The Mayor's office is richly appointed.  There is a big desk here.  A coat
+rack is in the corner.  A big leather chair is next to the desk.  On the wall
+there is an ornamental sword and a beautiful painting.  The exit is to the
+east.
+   The Mayor's desk is here.
+   A coatrack is here.
+   There is an oil painting here.
+   There is a leather chair here.
+   An sword is here.
+   A hooded robe is here.
+
+> open desk
+[ MAYOR'S OFFICE                                      Score: 175  Moves: 372 ]
+The mayor's desk is now open.
+Inside, you see the following:
+   The Mayor's diary is here.
+
+> get diary
+[ MAYOR'S OFFICE                                      Score: 175  Moves: 373 ]
+You are now carrying the mayor's diary.
+
+> e
+[ MAYOR'S WAITING ROOM                                Score: 175  Moves: 374 ]
+You are standing in the waiting room outside Mayor Frumplesteen's office. The room is tastefully decorated.  The receptionist's desk is here. The elevator button is on the wall by the elevator.  To the west is the mayor's private office.
+
+> push button
+[ ELEVATOR                                            Score: 175  Moves: 375 ]
+Shortly after you press the button, the elevator appears and you enter.
+
+You are standing in an elevator.  The elevator has a panel with two buttons marked 1 and 2.  In addition to the buttons it has a place to use a key.  Looking at the spot where the key goes in you realize that it is currently in the "off" position.
+
+> push 1
+[ BUILDING VESTIBULE                                  Score: 175  Moves: 376 ]
+After a few moments you arrive at the first floor and exit.
+
+You are standing in the brightly lit vestibule of some sort of office building. There is an exit to the south.  The street lies to the north.  A building directory is on the wall.  An elevator is here.  An elevator button is on the wall by the elevator.
+
+> n
+[ SIDEWALK                                            Score: 175  Moves: 377 ]
+You are standing on the sidewalk.  To the west the sidewalk is blocked off, but it continues to the east.  To the south is the entrance to an office building.
+
+> e
+[ SIDEWALK                                            Score: 175  Moves: 378 ]
+You are standing on the sidewalk. It continues to the west and to the east. As you walk you notice that this part of the city doesn't look too bad.
+
+> e
+[ SIDEWALK                                            Score: 175  Moves: 379 ]
+You are standing on the sidewalk. It continues to the west and to the east. You look around and notice that the city work crews must really devote some time to keeping the street clean.
+
+> e
+[ SIDEWALK                                            Score: 175  Moves: 380 ]
+You are standing on the sidewalk. It continues to the west and to the east. The air is rather crisp and clean here.
+
+> e
+[ SIDEWALK                                            Score: 175  Moves: 381 ]
+You are standing on the sidewalk. It continues to the west and to the east. You notice that well trimmed shrubs line the south side of the street.
+
+> e
+[ SIDEWALK                                            Score: 175  Moves: 382 ]
+You are standing on the sidewalk. It continues to the west and to the east. Beautiful trees line both sides of the street.
+
+> e
+[ SIDEWALK                                            Score: 175  Moves: 383 ]
+You are standing on the sidewalk. It continues to the west and to the east. You have passed the tree-lined part of this beautiful street.
+
+> e
+[ SIDEWALK                                            Score: 175  Moves: 384 ]
+You are standing on the sidewalk. It continues to the west.  However, it is
+blocked off to the east.  You are standing at the eastern border of the City.
+   Tom Carey is here.
+   Eve Miller is here.
+
+> give card to eve
+[ SIDEWALK                                            Score: 180  Moves: 385 ]
+You give the Casino Card to Eve and Tom.  They tell you that this will put Roscoe away for a long time!
+
+"Well that takes care of the first piece of evidence."
+
+> give camera to eve
+[ SIDEWALK                                            Score: 185  Moves: 386 ]
+You give the camera to Eve and Tom, explaining that it contains photographic evidence against Chief Neal.
+
+"That's two.  Just one more piece of evidence."
+
+> give diary to eve
+[ SIDEWALK                                            Score: 200  Moves: 387 ]
+You give the Mayor's diary to Eve and Tom.  After telling them what it contains, they agree that it will be very damaging in Court to Mayor Frumplesteen!
+
+"Terrific!  You got the last piece of evidence."
+
+With all three pieces of evidence now safely in the hands of the man from the Attorney General's Office, it appears certain that you and Eve have saved this City from the crime and corruption which it was sinking into.
+
+After Roscoe, Neal and Frumplesteen are locked away, you wouldn't be surprised if YOU became Mayor.  But then that is another story.
+
+Eve gives you a kiss, and you join her and Tom (along with all the evidence you found) in a car on the way to Court.
+
+TO END THE GAME AND RETURN TO DOS, TYPE "END".
+
+> score
+*** Congratulations.  You have won the game. ***
+
+Your score is 200 (out of 200 possible). You have visited 45 locations (out of 57 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

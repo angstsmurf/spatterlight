@@ -1,0 +1,2795 @@
+
+Loading game...
+
+                              The Star Portal
+                      a Science Fiction Adventure Game
+       Suggested by the Damon Knight short story "Ticket to Anywhere"
+
+          Game and Text copyright 1988, 1989 by Michael Detlefsen
+                         Version 1.03 - March 1989
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You are trudging through the Martian desert, heading toward a destination that may be only rumor, as some have suggested.  Up until the sandstorm three days ago, you had a rough map showing an approximate location of the mysterious artifact you seek.  Now you are guided by your memory only.  You stop to rest and consider the change of events that brought you to this place.
+
+                             ***************
+
+The Earth of present time is recovering from a time of unrest.  Exploration of the solar system was halted, and resources were put into more pressing social needs.
+
+You were always of the adventuring type, going off to exotic places, searching for treasures.  You ran a little short of cash after the last failed trip, and had to take a job to build up your reserves again.  You worked as a sphinx valve inspector while doing the first draft on a book about your last journey.
+
+While having a drink in one of the local pubs, you got into a conversation with a fellow who had obviously been doing his share of drinking.  During the course of your rambling conversation with him, he made several references to a secret installation on Mars, and the ancient alien artifact within.
+
+During the next six months you spent most of your money and all of your time tracking down the truth to this rumor.  Finally, you located a crewperson of the Third Expedition, the one that found the Artifact.  Former Lieutenant Mariko Kosei was eighty-one years old and taught flower arranging in Old New Kyoto.
+
+After being convinced that you were just a loonier than usual adventurer, she took a liking to you and, after pledging you to secrecy, told you the story of the Third Expedition to Mars.
+
+The third expedition started off like the First and Second, rock-chipping and sand collecting.  Then they found the Artifact.  It was sitting in the middle of the desert, looking like new.  It looked like a large vid-phone booth, but it had a single lever protruding from one wall instead of the 'phone.  After a great deal of arguing, someone stepped inside the booth and moved the lever to find out what would happen.  There was a subdued snap and he disappeared.  Nobody said anything for a little while, then Sparks went back to the ship and fired off a message to Earth.  The Third Expedition was still there when the Fourth Expedition arrived.
+
+The Fourth was mostly research (as opposed to exploration) people.  After several weeks of general messing around with no results, they started putting all-wave transmitters into the thing and pressing the lever with a long pole. The first signal was picked up five years later, from the direction of Regulus. Two more were picked up after seven years, and four during the thirteenth year.  They were all from different directions.  There were eight that had not been heard from, at least when Lt. Kosei was in a position to hear about it.
+
+Ex-Lt. Kosei had looked at him sideways at this part of the story, and had said "You understand?  It has no selectivity.  It's completely random.  You could step through to another star, but it might take a thousand years to get back, IF you could.  It is a doorway to the stars, but who would use it?"  She had smiled gently at you, as if she knew the answer.
+
+Over the next three weeks, she helped you find two other people who had been with the project after she had left, and you pieced together the story.  The WorldGov had gotten a good scare thrown into them by the Artifact, and had suppressed the story.  A building had been constructed around the Artifact, a guard posted, and all space exploration had been stopped.  The solitary guard was supplied by automated supply ships with no provision for carrying living beings.
+
+There was no question but that you would go, of course.  Your final plan involved bribes, a highly illegal suspended animation drug with a computerized injector for revival under the appropriate circumstances, and smuggling yourself onto the next supply ship.  It went like clockwork.  The only problem was the transmitter that the ship homed in on was not located at the Artifact, and a sandstorm caused the loss of most of your equipment.  Having no other course of action, you set off on foot to find the Artifact, using the few landmarks that had been mentioned by the people back on Earth, and what little you can remember of the map.
+
+                             ****************
+
+You consider your situation, decide you may as well continue, and trudge off across the desert again.
+
+A lot of this desert seems to be in your boots, despite the fact that you are wearing an Envirosuit, a lightweight garment meant mostly for planetary work, although it can be used in a vacuum.  There is an oxygen extraction pack on the back that will get oxygen and the other gases you need by molecular sieve action.  It's not real efficient in a vacuum, what with one thing and another.
+
+[Press any key...]
+
+[ In the Desert                                           Score: 0  Moves: 0 ]
+You are in a vast desert, made up of reddish sand.
+
+> w
+[ In the Desert                                           Score: 0  Moves: 1 ]
+You are in the red desert.  To the west, you can see a faint spot that could be the place you seek.
+
+> w
+[ In the Desert                                           Score: 0  Moves: 2 ]
+You are in the red desert.  To the west, you see a small building rising out of the desert.  It looks very out of place here, not at all like the ruins commonly found on the planet.
+
+> s
+[ More Desert                                             Score: 0  Moves: 3 ]
+You are in a vast, red desert.  It's cold, too.
+
+> s
+[ More Desert                                             Score: 0  Moves: 4 ]
+You are in a vast, red desert.  It's cold, too.
+
+> w
+[ Desert                                                  Score: 0  Moves: 5 ]
+You see a lot of sand, some of it piled up in a drift.  This is the most prominent feature you have seen in days.
+
+   There is a raggedy Envirosuit here.
+
+> open raggedy suit
+[ Desert                                                  Score: 0  Moves: 6 ]
+You have opened the suit.
+Inside, you see the following:
+   There is a small key here.
+   There is a human skeleton here.
+   There is a contact lens here.
+
+> get lens
+[ Desert                                                  Score: 5  Moves: 7 ]
+You pick up the contact lens.
+
+> get key
+[ Desert                                                 Score: 10  Moves: 8 ]
+You pick up the molecular key.
+
+> n
+[ In the Desert                                          Score: 10  Moves: 9 ]
+This is just like the last place you stopped.  Very dry and windy.
+
+> n
+[ In the Desert                                         Score: 10  Moves: 10 ]
+You are in the red desert.  To the west, you can see a faint spot that could be the place you seek.
+
+> w
+[ In the Desert                                         Score: 10  Moves: 11 ]
+You are in the red desert.  To the west, you see a small building rising out of the desert.  It looks very out of place here, not at all like the ruins commonly found on the planet.
+
+> w
+[ Outside the Building                                  Score: 10  Moves: 12 ]
+You are outside and to the east of a building which stands alone on a flat desert plain.  You walk completely around the structure and see that it has no windows (because of the sandstorms). The sand around the building doesn't look like it has been disturbed recently.  There is a door to the west.
+
+   There is a small blue hole in the door.
+
+> put key in hole
+[ Outside the Building                                  Score: 10  Moves: 13 ]
+You place the key in the hole.
+
+> push key
+[ Entryway                                              Score: 20  Moves: 14 ]
+The door opens with a faint sigh, as if the building had been waiting for someone who had finally come.  A light comes on, showing a small chamber inside.  You hesitate for a moment, then step inside.  After all, this is what you came halfway across the solar system to find, isn't it?  The outside door closes, and you can feel your suit deflating slightly as the pressure in the air lock rises.
+
+The inside door (to the south) opens into a dimly lit area, and you suddenly realize that you have cleverly left the molecular key in the outside door lock. You don't see any way to open the outer door without it.  The lights in the room to the south brighten and then begin a steady glow.  Your air-tester light flashes green, meaning it is safe to remove your suit, which you do, leaving it and the ATD on the floor.
+
+This is the small entryway of the mysterious building.  You may go south through the inner door, or you can hang around here, waiting for a bus.  The outer door (locked) is to the east.
+
+> look
+[ Entryway                                              Score: 20  Moves: 15 ]
+This is the small entryway of the mysterious building.  You may go south through the inner door, or you can hang around here, waiting for a bus.  The outer door (locked) is to the east.
+
+   There is a blue Envirosuit here.
+   There is a small ATD (Air Testing Device) here.
+
+> inventory
+[ Entryway                                              Score: 20  Moves: 16 ]
+You're carrying:
+   contact lens
+
+> get suit
+[ Entryway                                              Score: 20  Moves: 17 ]
+You pick up the blue suit.
+
+> get atd
+[ Entryway                                              Score: 20  Moves: 18 ]
+You pick up the compact atd.
+
+> wear suit
+[ Entryway                                              Score: 20  Moves: 19 ]
+You don the Envirosuit and seal the helmet.
+
+> wear atd
+[ Entryway                                              Score: 20  Moves: 20 ]
+You put on the atd.
+
+> s
+[ North end of Large Room                               Score: 20  Moves: 21 ]
+You are in the north end of a large open space.  To the west is a doorway into a brightly lit area.  To the south, you see shadows.
+
+> w
+[ Living Area                                           Score: 20  Moves: 22 ]
+This is obviously the living quarters.  You see many books, tape spools, a sophisticated computer layout, and various entertainment devices.  There is a door to the north, and also to the south.
+
+   You see a computer here.
+   There is a desk against the west wall.
+
+> open desk
+[ Living Area                                           Score: 20  Moves: 23 ]
+You have opened the desk.
+Inside, you see the following:
+   There is a Perma-Charge flashlight here.
+   There is a PeaceMaker blaster here.
+
+> get flashlight
+[ Living Area                                           Score: 25  Moves: 24 ]
+You pick up the small flashlight.
+
+> get gun
+[ Living Area                                           Score: 30  Moves: 25 ]
+You pick up the deadly gun.
+
+> e
+[ North end of Large Room                               Score: 30  Moves: 26 ]
+You are in the north end of a large open space.  To the west is a doorway into a brightly lit area.  To the south, you see shadows.
+
+> s
+[ South end of Large Room                               Score: 30  Moves: 27 ]
+This is south end of the large room.  In the middle of the area is small cubicle, with a doorway facing you.  The room appears to have been built around the cubicle.
+
+> s
+[ Cubicle                                               Score: 30  Moves: 28 ]
+You are in the small cubicle, about two meters square and three in height. It seems to be made of a substance resembling brown glass.
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                                Score: 30  Moves: 29 ]
+The lever disappears from beneath your hand and is once again parallel to the
+floor.  Nothing seems to have happened.  You briefly consider the possibility
+that the portal is now non-functional, but discard that notion due to the
+ continued secrecy concerning the artifact.  Disappointed, you turn to exit the
+booth.
+
+You freeze!  The large room has disappeared, replaced with a grey blankness! Cautiously you move to the booth entrance and look out.  You still see nothing but the greyness until you look down and see the sheer cliff extending down to disappear into the haze.  It is clear that there is no way to get out of the doorway, for the cliff begins less than a centimeter from the edge of the exit.  And it doesn't look as though there is anywhere to go.
+
+You are in the Portal.  A grey blankness extends out from the doorway.
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                                Score: 30  Moves: 30 ]
+You are in the Portal.  You see an open area and some buildings outside.
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                                Score: 30  Moves: 31 ]
+You are in the Portal.  You see a broad avenue extending away from the door.
+
+   There is a lever in the south wall.
+
+> n
+[ Large Avenue                                          Score: 30  Moves: 32 ]
+You are standing in a broad avenue, with buildings on both sides.  The street extends to the north, and ends here at the entrance to the Portal.  There is a building with an open entrance to the east.
+
+> n
+[ North/South Avenue                                    Score: 30  Moves: 33 ]
+This is the middle of a broad north/south avenue.  All of the buildings to the west seem to be closed, with no visible way to gain entrance.  There is an open door to the east.
+
+> n
+[ T-intersection                                        Score: 30  Moves: 34 ]
+You are at the north end of the avenue.  The way north is blocked by sand. You can go to the east or the west.
+
+> e
+[ East/West Avenue                                      Score: 30  Moves: 35 ]
+You are on an east/west avenue.  You can go west, east, or into the building to the south.
+
+> e
+[ East End of Avenue                                    Score: 30  Moves: 36 ]
+You are at the east end of the avenue.  There are sand dunes off to the east. you can go to the west, or into the imposing building to the north.
+
+> w
+[ East/West Avenue                                      Score: 30  Moves: 37 ]
+You are on an east/west avenue.  You can go west, east, or into the building to the south.
+
+> e
+[ East End of Avenue                                    Score: 30  Moves: 38 ]
+You are at the east end of the avenue.  There are sand dunes off to the east. you can go to the west, or into the imposing building to the north.
+
+> w
+[ East/West Avenue                                      Score: 30  Moves: 39 ]
+You are on an east/west avenue.  You can go west, east, or into the building to the south.
+
+> e
+[ East End of Avenue                                    Score: 30  Moves: 40 ]
+You are at the east end of the avenue.  There are sand dunes off to the east. you can go to the west, or into the imposing building to the north.
+
+> w
+[ East/West Avenue                                      Score: 30  Moves: 41 ]
+You are on an east/west avenue.  You can go west, east, or into the building to the south.
+
+> e
+[ East End of Avenue                                    Score: 30  Moves: 42 ]
+You are at the east end of the avenue.  There are sand dunes off to the east. you can go to the west, or into the imposing building to the north.
+
+> w
+[ East/West Avenue                                      Score: 30  Moves: 43 ]
+You are on an east/west avenue.  You can go west, east, or into the building to the south.
+
+> e
+[ East End of Avenue                                    Score: 30  Moves: 44 ]
+You are at the east end of the avenue.  There are sand dunes off to the east. you can go to the west, or into the imposing building to the north.
+
+> w
+[ East/West Avenue                                      Score: 30  Moves: 45 ]
+You are on an east/west avenue.  You can go west, east, or into the building to the south.
+
+> e
+[ East End of Avenue                                    Score: 30  Moves: 46 ]
+You are at the east end of the avenue.  There are sand dunes off to the east. you can go to the west, or into the imposing building to the north.
+
+> w
+[ East/West Avenue                                      Score: 30  Moves: 47 ]
+You are on an east/west avenue.  You can go west, east, or into the building to the south.
+
+> e
+[ East End of Avenue                                    Score: 30  Moves: 48 ]
+You are at the east end of the avenue.  There are sand dunes off to the east. you can go to the west, or into the imposing building to the north.
+
+> w
+[ East/West Avenue                                      Score: 30  Moves: 49 ]
+You are on an east/west avenue.  You can go west, east, or into the building to the south.
+
+> e
+[ East End of Avenue                                    Score: 30  Moves: 50 ]
+You are at the east end of the avenue.  There are sand dunes off to the east. you can go to the west, or into the imposing building to the north.
+
+> w
+[ East/West Avenue                                      Score: 30  Moves: 51 ]
+You are on an east/west avenue.  You can go west, east, or into the building to the south.
+
+> e
+[ East End of Avenue                                    Score: 30  Moves: 52 ]
+You are at the east end of the avenue.  There are sand dunes off to the east. you can go to the west, or into the imposing building to the north.
+
+> w
+[ East/West Avenue                                      Score: 30  Moves: 53 ]
+You are on an east/west avenue.  You can go west, east, or into the building to the south.
+
+> e
+[ East/West Avenue                                      Score: 30  Moves: 54 ]
+You are surprised by a group of vaguely lizard-like beings, busily grabbing everything in sight and stuffing the things into large boxes.  They freeze for a moment and then make gobbling noises to each other.  Several of them start towards you.
+
+> e
+[ East End of Avenue                                    Score: 30  Moves: 55 ]
+Several of the aliens coming towards you start to unfold large nets.  Guess what they are for.
+
+You are at the east end of the avenue.  There are sand dunes off to the east. you can go to the west, or into the imposing building to the north.
+
+   You see some lizard creatures here.
+
+> n
+[ Mural Room                                            Score: 30  Moves: 56 ]
+Several of the aliens coming towards you start to unfold large nets.  Guess what they are for.
+
+You run though the doorway, with the lizards only a few paces behind you. A transparent door glides across the entrance, stopping the reptiles.  You watch nervously for a few minutes until you see that the door stays closed.
+
+You sit down to rest a few minutes.
+
+You are in a large room, with no exits save the one you entered.
+
+   There is a mural to the north.
+   There is a mural to the east.
+   There are some display cases here.
+
+> examine cases
+[ Mural Room                                            Score: 30  Moves: 57 ]
+You see the reptilian creatures milling around the door, unable to get in. They are probably still making gobbling noises, but the door is soundproof, and you hear nothing.  They are shaking their claws at you, and kicking the door.
+
+You look closely and see that the display cases do not seem to be containers, but appear to be solid transparent blocks, save for their contents.  There are several rows of them, and they seem to be grouped by subject matter, plant life, small animals, inanimate objects, etc.  The cases are solidly attached to the floor.
+
+> look
+[ Mural Room                                            Score: 30  Moves: 58 ]
+You see the reptilian creatures milling around the door, unable to get in. They are probably still making gobbling noises, but the door is soundproof, and you hear nothing.  They are shaking their claws at you, and kicking the door.
+
+You are in a large room, with no exits save the one you entered.
+
+   There is a mural to the north.
+   There is a mural to the east.
+   There are some display cases here.
+
+> look
+[ Mural Room                                            Score: 30  Moves: 59 ]
+You see the reptilian creatures milling around the door, unable to get in. They are probably still making gobbling noises, but the door is soundproof, and you hear nothing.  They are shaking their claws at you, and kicking the door.
+
+You are in a large room, with no exits save the one you entered.
+
+   There is a mural to the north.
+   There is a mural to the east.
+   There are some display cases here.
+
+> look
+[ Mural Room                                            Score: 30  Moves: 60 ]
+You see the reptilian creatures milling around the door, unable to get in. They are probably still making gobbling noises, but the door is soundproof, and you hear nothing.  They are shaking their claws at you, and kicking the door.
+
+You are in a large room, with no exits save the one you entered.
+
+   There is a mural to the north.
+   There is a mural to the east.
+   There are some display cases here.
+
+> look
+[ Mural Room                                            Score: 30  Moves: 61 ]
+You see the reptilian creatures milling around the door, unable to get in. They are probably still making gobbling noises, but the door is soundproof, and you hear nothing.  They are shaking their claws at you, and kicking the door.
+
+You are in a large room, with no exits save the one you entered.
+
+   There is a mural to the north.
+   There is a mural to the east.
+   There are some display cases here.
+
+> look
+[ Mural Room                                            Score: 30  Moves: 62 ]
+You see the reptilian creatures milling around the door, unable to get in. They are probably still making gobbling noises, but the door is soundproof, and you hear nothing.  They are shaking their claws at you, and kicking the door.
+
+You are in a large room, with no exits save the one you entered.
+
+   There is a mural to the north.
+   There is a mural to the east.
+   There are some display cases here.
+
+> look
+[ Mural Room                                            Score: 30  Moves: 63 ]
+Another lizard being runs up from down the street, and jabbers at the rest, amid much arm waving.  An argument seems to ensue for several minutes, then one of the creatures kicks the door a last time, and they all depart to the west.  You look through the door,  and down the block they are busily loading the last of a stack of cartons on a hovercraft.
+
+All the lizards pile on board the craft and it leaves violently enough to dislodge one of the cartons.  The craft doesn't return to retrieve it, but streaks off into the desert at a high rate of speed.
+
+You are in a large room, with no exits save the one you entered.
+
+   There is a mural to the north.
+   There is a mural to the east.
+   There are some display cases here.
+
+> look
+[ Mural Room                                            Score: 30  Moves: 64 ]
+You are in a large room, with no exits save the one you entered.
+
+   There is a mural to the north.
+   There is a mural to the east.
+   There are some display cases here.
+
+> look
+[ Mural Room                                            Score: 30  Moves: 65 ]
+You are in a large room, with no exits save the one you entered.
+
+   There is a mural to the north.
+   There is a mural to the east.
+   There are some display cases here.
+
+> s
+[ East End of Avenue                                    Score: 30  Moves: 66 ]
+You walk towards the transparent door, and it glides silently open.
+
+You are at the east end of the avenue.  There are sand dunes off to the east. you can go to the west, or into the imposing building to the north.
+
+> w
+[ East/West Avenue                                      Score: 30  Moves: 67 ]
+You are on an east/west avenue.  You can go west, east, or into the building to the south.
+
+   There is a half-open carton here.
+
+> open carton
+[ East/West Avenue                                      Score: 30  Moves: 68 ]
+You have opened the carton.
+Inside, you see the following:
+   There is a stone tablet here.
+   There is a shovel-like device here.
+
+> read tablet
+[ East/West Avenue                                      Score: 30  Moves: 69 ]
+You look at the writing.  It's in English!
+
+"To whomever finds this-
+
+I think that the doorways must suspend or retard aging.  I was 36 when I entered the transmitter on Mars, and seem hardly older now although I have been exploring from the booths for what my watch indicates to be 20 yrs. I stopped on a forest planet for two years, and found myself aging.  I have observed that the Milky Way looks approximately the same from all of the planets I have so far visited.  I do not think that this is coincidence.  I believe that travel in the transmitters is random only within concentric rings of stars, and that ultimately you will find a transmitter which will take you to the next ring.  I think that the ultimate destination is the location of the race of beings that constructed the transmitters. I shall continue my travels, and I hope to see you there.  Good luck.
+
+Henry Merrivale
+Terran"
+
+> get shovel
+[ East/West Avenue                                      Score: 40  Moves: 70 ]
+You pick up the alien shovel.
+
+> s
+[ Lower Floor                                           Score: 40  Moves: 71 ]
+You are in a moderate-sized room.  It is empty, except for a stairway leading up out of sight.  There are exits to the north, south, and west.
+
+> s
+[ Trash Room                                            Score: 40  Moves: 72 ]
+You are in a large room containing much trash.  It looks as though the creatures who built this place put all their junk in this room before they left.  Neat freaks.  You can leave to the north or the west.
+
+> get trash
+[ Trash Room                                            Score: 40  Moves: 73 ]
+You pick up the trash.  It might come in handy if you want to wanted to make your neighbors move (if you had any, that is).
+
+You pick up the random trash.
+
+> drop trash
+[ Trash Room                                            Score: 40  Moves: 74 ]
+You drop the trash.
+
+> get trash
+[ Trash Room                                            Score: 50  Moves: 75 ]
+You pick up the trash.  It might come in handy if you want to wanted to make your neighbors move (if you had any, that is).
+
+You pick up the random trash.
+
+> w
+[ Large Avenue                                          Score: 50  Moves: 76 ]
+You are standing in a broad avenue, with buildings on both sides.  The street extends to the north, and ends here at the entrance to the Portal.  There is a building with an open entrance to the east.
+
+> s
+[ Portal                                                Score: 50  Moves: 77 ]
+You hear a faint roaring sound from out in the desert.  You look out over the sand-locked buildings and see a trail of light ascending the sky.  You pause and give thought to what kind of being would prefer to avoid the challenge of the Portals, and confine themselves to crawling between the stars in a metal can, pawing through the discarded rubbish of another race.
+
+You turn and enter the Portal.
+
+You are in the Portal.  You see a broad avenue extending away from the door.
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                                Score: 50  Moves: 78 ]
+You are in the Portal.  You are bathed in a ferocious blast of light and heat! It feels as if you were falling into a star!
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                                Score: 50  Moves: 79 ]
+You are in the Portal.  The exit is to the north.  There must be some sort of atmosphere here, you can see the leaves(?) of the plants outside the door moving slightly.
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                                Score: 50  Moves: 80 ]
+You are in the Portal.  Outside the booth you see snow, but curiously there is no snow in the Portal itself.
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                                Score: 50  Moves: 81 ]
+You are in the Portal.  You see muck and swampy things out the doorway.
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                                Score: 50  Moves: 82 ]
+You are in the Portal.  You see an open area and some buildings outside.
+
+   There is a lever in the south wall.
+
+> n
+[ North of the Portal                                   Score: 50  Moves: 83 ]
+You are to the north of the Portal.  This is a wide street (or at least it's flat and straight), running north and south between the remains of some buildings.  To the east and west are some time-worn buildings.
+
+> n
+[ Middle of the N/S Street                              Score: 50  Moves: 84 ]
+You are standing roughly at the midpoint of the north-south street.  You see some delapidated structures to the east and west of you.
+
+> n
+[ North End of the Street                               Score: 50  Moves: 85 ]
+This is the north end of the street.  The absolute flatness of the street surface ends here with a definite change in the structure of the ground.  The material seems to be the same, but here it is flat and smooth, and to the north the planet seems to be mainly very large rocks.  Boulders, in fact.  There are ruins to the east and west.
+
+> n
+[ Among the Boulders                                    Score: 50  Moves: 86 ]
+You are among many large boulders, most of them taller than you.  The way west is blocked, but you may proceed to the north, or to the south.
+
+   You see a pebble here.
+
+> n
+[ Beside Large Boulder                                  Score: 50  Moves: 87 ]
+You are standing beside a boulder that is at least three times your height. It prevents travel to the east, although the way north, south, and west is open.  There are markings on the large boulder.
+
+> n
+[ T-intersection                                        Score: 50  Moves: 88 ]
+You have come to a T-intersection.  The way north is blocked by a REALLY large boulder, but you may go east, west or south.
+
+   You see a smallish pebble here.
+
+> get pebble
+[ T-intersection                                        Score: 50  Moves: 89 ]
+The pebble opens three little eyes, glares at you, and scuttles out of reach.
+
+> e
+[ Narrow Passage                                        Score: 50  Moves: 90 ]
+You startle a small lizard.  He sticks out his tongue at you, runs across the ground, and with a flurry of loose dirt disappears to the east between two of the larger examples of paperweights to be found in the area.
+
+This is a narrow passage amoung the boulders.  It runs north and south.  The sides of the passage are lined with assorted rocks, all very large.
+
+> look
+[ Narrow Passage                                        Score: 50  Moves: 91 ]
+This is a narrow passage amoung the boulders.  It runs north and south.  The sides of the passage are lined with assorted rocks, all very large.
+
+> dig
+[ Narrow Passage                                        Score: 50  Moves: 92 ]
+You begin to dig, attacking the soft ground with vigor.  The alien shovel has a nice balance to it, and you make rapid progress.  In no time at all, you have excavated a passage eastward between the two large rocks.
+
+> e
+[ Cul de Sac                                            Score: 80  Moves: 93 ]
+You are in a small enclosed area.  The surrounding walls are all very high. There is a small, low passage to the west.
+
+   There is a large rock here.
+
+> get rock
+[ Cul de Sac                                            Score: 80  Moves: 94 ]
+You hear a scratching noise and look up to see the lizard staring at you from the top of one of the boulders.  He sticks out his tongue, winks at you, and vanishes from sight.
+
+You pick up the large rock.
+
+> w
+[ Narrow Passage                                        Score: 80  Moves: 95 ]
+This is a narrow passage amoung the boulders.  It runs north and south.  The sides of the passage are lined with assorted rocks, all very large.
+
+   There is a low passage to the east.
+
+> n
+[ T-intersection                                        Score: 80  Moves: 96 ]
+You have come to a T-intersection.  The way north is blocked by a REALLY large boulder, but you may go east, west or south.
+
+   You see a smallish pebble here.
+
+> s
+[ Beside Large Boulder                                  Score: 80  Moves: 97 ]
+You are standing beside a boulder that is at least three times your height. It prevents travel to the east, although the way north, south, and west is open.  There are markings on the large boulder.
+
+> s
+[ Among the Boulders                                    Score: 80  Moves: 98 ]
+You are among many large boulders, most of them taller than you.  The way west is blocked, but you may proceed to the north, or to the south.
+
+   You see a pebble here.
+
+> s
+[ North End of the Street                               Score: 80  Moves: 99 ]
+This is the north end of the street.  The absolute flatness of the street surface ends here with a definite change in the structure of the ground.  The material seems to be the same, but here it is flat and smooth, and to the north the planet seems to be mainly very large rocks.  Boulders, in fact.  There are ruins to the east and west.
+
+> s
+[ Middle of the N/S Street                             Score: 80  Moves: 100 ]
+You are standing roughly at the midpoint of the north-south street.  You see some delapidated structures to the east and west of you.
+
+> s
+[ North of the Portal                                  Score: 80  Moves: 101 ]
+You are to the north of the Portal.  This is a wide street (or at least it's flat and straight), running north and south between the remains of some buildings.  To the east and west are some time-worn buildings.
+
+> s
+[ Portal                                               Score: 80  Moves: 102 ]
+You survey the area again, before you step into the booth.  You remember what this place reminds you of.  It resembles (although on a grander scale) all of those temporary camps from which exploratory probes were made on some of your expeditions on Earth.  You imagine they looked a lot like this after they were abandoned.
+
+You are in the Portal.  You see an open area and some buildings outside.
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                               Score: 80  Moves: 103 ]
+You are in the Portal.  Outside the booth you see snow, but curiously there is no snow in the Portal itself.
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                               Score: 80  Moves: 104 ]
+You are in the Portal.  The exit is to the north.  There must be some sort of atmosphere here, you can see the leaves(?) of the plants outside the door moving slightly.
+
+   There is a lever in the south wall.
+
+> n
+[ Outside the Portal                                   Score: 80  Moves: 105 ]
+You are outside the Portal. There is a narrow canyon extending to the north. The canyon walls are many meters in height, blocking you from any direction save north, or back into the portal.  There is a wind blowing softly, stirring up a fine dust.  The light from the local star is very dim and of a reddish nature.  This world feels, well, old.
+
+> n
+[ Narrow Canyon                                        Score: 80  Moves: 106 ]
+You are in a narrow canyon.  As best you can tell in the dim light, the way extends to northwest into a cavern, where things get very dark.
+
+> turn on flashlight
+[ Narrow Canyon                                        Score: 80  Moves: 107 ]
+The flashlight is now on.
+
+> nw
+[ Cavern                                               Score: 80  Moves: 108 ]
+You are in a cavern that is about 20 by 15 meters.  There is a large pool of clear liquid at one side of the room.
+
+   There is an alien skeleton here.
+
+> examine skeleton
+[ Cavern                                               Score: 80  Moves: 109 ]
+You see a large skeleton, obviously not from your own species (although this writer you once worked with...).  It resembles the exoskeleton of some Terran beetles, with the only thing marking it as probably from an intelligent race are the remnants of shoes and the goggles still remaining on what you decide was the head.  The goggles are riveted to the exoskeleton.  There are the torn remains of several straps dangling from other rivets.
+
+> enter pool
+[ In the Pool                                          Score: 80  Moves: 110 ]
+You enter the pool.  It's deep enough so that your light doesn't reach bottom. The rock has given you a more or less neutral bouyancy.  You could probably go down now.
+
+You are swimming (sort of) in the pool.  You can't see much farther down than you could before.
+
+> d
+[ Bottom of Pool                                      Score: 100  Moves: 111 ]
+You are at the bottom of the pool.  The floor is composed mostly of sand, with the odd rock sticking up here and there.  There is a dark passage off to the southeast.
+
+> se
+[ Underwater Passage                                  Score: 100  Moves: 112 ]
+You are underwater in gloomy passage.  There is darkness in both directions of travel, not penetrated much by your light source.  The walls of the passage seem to indicate that this is a natural tunnel.  There are little white things with lots of feelers walking about on the tunnel floor. You may go to the northwest or to the east.
+
+> e
+[ Fork in the Tunnel                                  Score: 100  Moves: 113 ]
+You are at a fork in the tunnel.  Passages go to the west, and off to the northeast and southeast.  There are medium-sized white things here.
+
+> ne
+[ Narrow Passage                                      Score: 100  Moves: 114 ]
+You are in a narrowing underwater passage.  It looks as though it might be wider out to the north.
+
+> n
+[ Underwater Room                                     Score: 100  Moves: 115 ]
+This is a large underwater room, with a sandy floor.  At least the parts of it you can see are sandy.  It's covered with white thing pieces.  There is an exit to the south.
+
+> u
+[ Cavern Pool                                         Score: 100  Moves: 116 ]
+This is a pool in the underground cavern.  To the south is a rocky shelf, only centimeters above the water line.
+
+> s
+[ Rocky Cavern                                        Score: 100  Moves: 117 ]
+You are in a rocky cavern, with a pool in the north end.  The remainder of the cavern is lost in the gloom to the south.
+
+> s
+[ South End of Cavern                                 Score: 100  Moves: 118 ]
+This end of the cavern looks pretty much like the other end, except for the remains of many white things strewn about, and a pile of rubble in the corner.  The only exit is to the north.
+
+   There is some moldy rubble here.
+   There is an extra-large white thing here.
+
+> kill thing with rock
+[ South End of Cavern                                 Score: 100  Moves: 119 ]
+The white thing advances nervously in your direction.
+
+You manage to heave the rock far enough to squish the white thing!  You take a look and shift your gaze to let your stomach settle down a bit.  There is white ick over quite bit of the surrounding area.
+
+> get rock
+[ South End of Cavern                                 Score: 100  Moves: 120 ]
+You pick up the large rock.
+
+> search rubble
+[ South End of Cavern                                 Score: 100  Moves: 121 ]
+You pick and browse among the items in the rubble, and come up with a crumbling pack.  The straps have torn ends, and match the similar ones on the alien skeleton.  You come to the not unreasonable conclusion that this pack belonged to the dead being.  The pack disintegrates as you lift it, and a rope falls out.
+
+> get rope
+[ South End of Cavern                                 Score: 125  Moves: 122 ]
+You pick up the monofilament rope.
+
+> n
+[ Rocky Cavern                                        Score: 125  Moves: 123 ]
+You are in a rocky cavern, with a pool in the north end.  The remainder of the cavern is lost in the gloom to the south.
+
+> n
+[ Cavern Pool                                         Score: 125  Moves: 124 ]
+You enter the pool.  It's deep enough so that your light doesn't reach bottom. The rock has given you a more or less neutral bouyancy.  You could probably go down now.
+
+This is a pool in the underground cavern.  To the south is a rocky shelf, only centimeters above the water line.
+
+> d
+[ Underwater Room                                     Score: 125  Moves: 125 ]
+This is a large underwater room, with a sandy floor.  At least the parts of it you can see are sandy.  It's covered with white thing pieces.  There is an exit to the south.
+
+> s
+[ Narrow Passage                                      Score: 125  Moves: 126 ]
+You are in a narrowing underwater passage.  It looks as though it might be wider out to the north.
+
+> sw
+[ Fork in the Tunnel                                  Score: 125  Moves: 127 ]
+You are at a fork in the tunnel.  Passages go to the west, and off to the northeast and southeast.  There are medium-sized white things here.
+
+> w
+[ Underwater Passage                                  Score: 125  Moves: 128 ]
+You are underwater in gloomy passage.  There is darkness in both directions of travel, not penetrated much by your light source.  The walls of the passage seem to indicate that this is a natural tunnel.  There are little white things with lots of feelers walking about on the tunnel floor. You may go to the northwest or to the east.
+
+> nw
+[ Bottom of Pool                                      Score: 125  Moves: 129 ]
+You are at the bottom of the pool.  The floor is composed mostly of sand, with the odd rock sticking up here and there.  There is a dark passage off to the southeast.
+
+> u
+[ In the Pool                                         Score: 125  Moves: 130 ]
+You are swimming (sort of) in the pool.  You can't see much farther down than you could before.
+
+> exit
+[ Cavern                                              Score: 125  Moves: 131 ]
+You are in a cavern that is about 20 by 15 meters.  There is a large pool of clear liquid at one side of the room.
+
+   There is an alien skeleton here.
+
+> move skeleton
+[ Cavern                                              Score: 135  Moves: 132 ]
+You take a good grip on several of the bones of the alien skeleton, and manage to shift it slightly.  It moves enough to bring an object into view.
+
+> get device
+[ Cavern                                              Score: 135  Moves: 133 ]
+You pick up the alien device.
+
+> se
+[ Narrow Canyon                                       Score: 135  Moves: 134 ]
+You are in a narrow canyon.  As best you can tell in the dim light, the way extends to northwest into a cavern, where things get very dark.
+
+> turn off flashlight
+[ Narrow Canyon                                       Score: 135  Moves: 135 ]
+The flashlight is now off.
+
+> s
+[ Outside the Portal                                  Score: 135  Moves: 136 ]
+You are outside the Portal. There is a narrow canyon extending to the north. The canyon walls are many meters in height, blocking you from any direction save north, or back into the portal.  There is a wind blowing softly, stirring up a fine dust.  The light from the local star is very dim and of a reddish nature.  This world feels, well, old.
+
+> s
+[ Portal                                              Score: 135  Moves: 137 ]
+You are in the Portal.  The exit is to the north.  There must be some sort of atmosphere here, you can see the leaves(?) of the plants outside the door moving slightly.
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                              Score: 135  Moves: 138 ]
+You are in the Portal.  You see a broad avenue extending away from the door.
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                              Score: 135  Moves: 139 ]
+You are in the Portal.  You are bathed in a ferocious blast of light and heat! It feels as if you were falling into a star!
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                              Score: 135  Moves: 140 ]
+You are in the Portal.  You are bathed in a ferocious blast of light and heat! It feels as if you were falling into a star!
+
+   There is a lever in the south wall.
+
+> push lever
+[ Portal                                              Score: 135  Moves: 141 ]
+You are in the Portal.  You see a forest outside.
+
+   There is a lever in the south wall.
+
+> n
+[ Outside Booth                                       Score: 135  Moves: 142 ]
+You are standing in front of a Portal.  You look outward and see a forest of tall trees, with the undergrowth being thick enough to prevent you from seeing more than few meters in any direction.  There are no branches on the trees for at least the first five meters.  They make up for it after that, though.  The way is clear to the northwest and northeast.
+
+> examine blaster
+[ Outside Booth                                       Score: 135  Moves: 143 ]
+You look closely and see one of the famous PeaceMaker blasters.  The charge indicator for the removable power source reads 15%, which leaves about 8 shots, if those guys who write for the Saturday morning cartoon shows know what they are talking about.
+
+> open blaster
+[ Outside Booth                                       Score: 135  Moves: 144 ]
+You have opened the blaster.
+Inside, you see the following:
+   powerpack battery
+
+> get battery
+[ Outside Booth                                       Score: 135  Moves: 145 ]
+You pick up the powerpack battery.
+
+> put battery in device
+[ Outside Booth                                       Score: 160  Moves: 146 ]
+You manage to force the battery into the almost too-small space.  The alien device vibrates for a moment in your hand, and then is still.
+
+> nw
+[ In the Forest                                       Score: 160  Moves: 147 ]
+The red-colored area on the alien device is pulsing at rate of once every four seconds or so.
+
+You are in a forest with dense undergrowth.  Travel is possible in many directions.
+
+> n
+[ In the Forest                                       Score: 160  Moves: 148 ]
+You are in a forest with dense undergrowth.  Travel is possible in many directions.
+
+> n
+[ In the Forest                                       Score: 160  Moves: 149 ]
+You are in a forest with dense undergrowth.  Travel is possible in many directions.
+
+> n
+[ In the Forest                                       Score: 160  Moves: 150 ]
+You are in a forest with dense undergrowth.  Exits are to the south and southeast.
+
+> se
+[ In the Forest                                       Score: 160  Moves: 151 ]
+You are in a forest with dense undergrowth.  There are exits in many directions.  There is some particularly dense shrubbery to the north.
+
+> n
+[ Inside the Shrubs                                   Score: 160  Moves: 152 ]
+The red-colored area on the alien device is blinking frantically.
+
+You start to move toward the north.  The device in your hand emits several loud chirps. You hear a faint humming sound replying from the thick, high shrubs to the north.  The shrubbery quivers a bit as the force field disappears.  You push your way through to the north.
+
+You are inside a particularly dense portion of the undergrowth. You would never know this place was here from the outside, unless you were above it.
+
+   There is a small craft here.
+   There is a circle next to the door.
+
+> touch device to circle
+[ Inside the Shrubs                                   Score: 160  Moves: 153 ]
+You jump back as a door silently opens.  Lights begin to glow within the craft, but you can't see any details from here.
+
+> enter craft
+[ Lifeboat                                            Score: 190  Moves: 154 ]
+You cautiously enter the small craft, through the double doors of the airlock, You turn quickly as the doors quietly close you in.
+
+This is an alien lifeboat.  You see evidence around you that it was not exactly designed for your type of life form.  There are a number of eyelets, rings, and other things around the room.  An insectoid might find them useful for hanging onto to keep from getting thrown about.  There is a blank area at one end of the room that might be a viewscreen of some sort.  There is a small circle to one side of the door.
+
+   There is a command panel here.
+
+> examine panel
+[ Lifeboat                                            Score: 190  Moves: 155 ]
+You see a command panel here.  It doesn't seem to have anything recognizable as a control.  It has plenty of interesting colored shapes on it, though.
+
+> touch shape
+[ Lifeboat                                            Score: 190  Moves: 156 ]
+You hear a voice coming from the panel.  It says "?".
+
+The panel speaks again. "??!"  It's a bit more insistent this time.
+
+A klaxon goes off in your ear, sending you a meter into the air, and making you drop everything you were carrying.  The whole ship shakes.
+
+After several seconds, you are forced to the floor by sudden acceleration. After a bit, the g forces slack off, but remain much higher than you are used to and you climb awkwardly to your feet.  You look out the now active viewscreen and see rapidly thinning atmosphere, which gradually turns to a starfield.  Your hearing begins to return.
+
+You are in an alien lifeboat.
+
+   There is a contact lens here.
+   There is a Perma-Charge flashlight here.
+   There is a PeaceMaker blaster here.
+   There is an alien device here.
+      There is a powerful battery here.
+   There is a large rock here.
+   There is a length of rope here.
+   There is a command panel here.
+   There is some trash here
+   There is a shovel-like device here.
+
+> examine panel
+[ Lifeboat                                            Score: 190  Moves: 157 ]
+You see a command panel here.  It doesn't seem to have anything recognizable as a control.  It has plenty of interesting colored shapes on it, though. One of the shapes is pulsing rapidly.
+
+> press shape
+[ Lifeboat                                            Score: 190  Moves: 158 ]
+You touch the shape and the panel says "!".   The starfield moves rapidly, and a spacecraft appears on the viewscreen.  It becomes larger, and then fills the screen entirely.  You hear a subdued clanging noise, and the pulsing shape dims and then disappears.  The double door of the airlock opens.
+
+> get all
+[ Lifeboat                                            Score: 190  Moves: 159 ]
+You pick up the contact lens.
+You pick up the small flashlight.
+You pick up the deadly blaster.
+You pick up the alien device.
+You pick up the large rock.
+You pick up the monofilament rope.
+You pick up the random trash.
+You pick up the alien shovel.
+
+> exit
+[ Airlock                                             Score: 210  Moves: 160 ]
+You see a large airlock, with a passage leading off to the west. The entrance to the landing craft is here.  The lighting is of a different hue than you are used to.  It's very quiet.
+
+> w
+[ East/West Corridor                                  Score: 210  Moves: 161 ]
+You are in a low, wide corridor that runs in an east-west direction.
+
+> w
+[ T-intersection                                      Score: 210  Moves: 162 ]
+You are in a low, wide north-south corridor.  There is a branch corridor off to the east.
+
+> n
+[ Middle of Corridor                                  Score: 210  Moves: 163 ]
+This is the middle of the north-south corridor.
+
+> n
+[ Corridor                                            Score: 210  Moves: 164 ]
+You are in a north-south corridor.  There is a window on the east wall, through which you can see a room with complex devices in it.
+
+> n
+[ North End of Corridor                               Score: 210  Moves: 165 ]
+You are in the north end of the corridor.  You see a doorway to the east, and a closed door to the west.
+
+> e
+[ Crowded Room                                        Score: 210  Moves: 166 ]
+You see a room longer than wide, and tightly packed with very exotic-looking equipment.  Most of the pieces of machinery(?) are interconnected, and appear to be functioning.
+
+   There is a box in the center of the room.
+
+> examine box
+[ Crowded Room                                        Score: 210  Moves: 167 ]
+There is a box here, in the center of the room.  All the equipment seems to focus on this particular item.  It is about two meters long, one meter high, and one meter wide.  There is a small panel on the box, with a flashing shape upon it.
+
+> touch shape
+[ Crowded Room                                        Score: 210  Moves: 168 ]
+You touch the flashing shape.  Nothing happens for several minutes, then the top of the box lifts up and folds away behind the box.  Within the box lies a creature that looks amazingly like a large squirrel.  It would mass about 35 kilograms.
+
+You jump back in alarm as a whisker twitches!  The eyelids snap open and the creature regards you with great interest.
+
+"You're back," it says.  Then with a closer look, "You aren't Merrivale, you're a new one!"
+
+It crawls out of the box, becoming more steady as it stretches.  It glances at a bank of lights, turns to you and says, "Where's the Pilot?".  At your puzzlement, the creature dashes from the room.  Through the doorway you can see him opening the door across the hall and disappearing into the other room.
+
+> w
+[ North End of Corridor                               Score: 210  Moves: 169 ]
+You are in the north end of the corridor.  You see an open door to the east, and another to the west.
+
+> w
+[ Control Room                                        Score: 220  Moves: 170 ]
+You find the newly-awakened being frantically studying the various instruments in the control room.  He is chattering to himself in what is apparently his native tongue.  He sounds upset.
+
+He turns to you and says, "We must get out now!  The orbit of this ship is so low that there isn't much time!  I've been in deep-sleep much longer than I should have, something must have happened to the Pilot."
+
+He runs past you and disappears down the passageway.
+
+You are in the control room of the spacecraft.  It's a lot like the cabin of the landing craft, but on a larger scale.
+
+> e
+[ North End of Corridor                               Score: 220  Moves: 171 ]
+You are in the north end of the corridor.  You see an open door to the east, and another to the west.
+
+> s
+[ Corridor                                            Score: 220  Moves: 172 ]
+You are in a north-south corridor.  There is a window on the east wall, through which you can see a room with complex devices in it.
+
+> s
+[ Middle of Corridor                                  Score: 220  Moves: 173 ]
+This is the middle of the north-south corridor.
+
+> s
+[ T-intersection                                      Score: 220  Moves: 174 ]
+You are in a low, wide north-south corridor.  There is a branch corridor off to the east.
+
+> e
+[ East/West Corridor                                  Score: 220  Moves: 175 ]
+You are in a low, wide corridor that runs in an east-west direction.
+
+> e
+[ Airlock                                             Score: 220  Moves: 176 ]
+You see a large airlock, with a passage leading off to the west. The entrance to the landing craft is here.  The lighting is of a different hue than you are used to.  It's very quiet.
+
+> enter craft
+[ Lifeboat                                            Score: 220  Moves: 177 ]
+You are in an alien lifeboat.
+
+   There is a command panel here.
+   Daar is here, gathering information.
+
+> ask squirrel about pilot
+[ Lifeboat                                            Score: 220  Moves: 178 ]
+The being is closely examining the command panel, mumbling to himself.  He looks up as you come in.
+
+"I don't suppose you know how to run one of these things, do you?"
+
+At your negative response, he looks back at the panel and shrugs, then stabs a digit at several of the shapes.  The small craft lurches, and through the viewport you see the larger craft shrinking rapidly and finally disappearing.
+
+The creature turns to you and says, "My name is Daar Thercek.  At least that is as close to my name as Merrivale could come; he never learned to speak *my* language.  Higher frequencies, you know.  We should know in a few moments if we will be able to slow down enough to avoid burning up in the atmosphere."
+
+He settles down to watch the panel.
+
+Daar considers.  "He was on the ship when I went into deep-sleep."
+
+> look
+[ Lifeboat                                            Score: 220  Moves: 179 ]
+You are in an alien lifeboat.
+
+   There is a command panel here.
+   Daar is here, gathering information.
+
+> look
+[ Lifeboat                                            Score: 220  Moves: 180 ]
+You are in an alien lifeboat.
+
+   There is a command panel here.
+   Daar is here, gathering information.
+
+> look
+[ Lifeboat                                            Score: 220  Moves: 181 ]
+You are in an alien lifeboat.
+
+   There is a command panel here.
+   Daar is here, gathering information.
+
+> look
+[ Lifeboat                                            Score: 220  Moves: 182 ]
+The command panel chirps several times, and Daar look anxiously at several of the indicators.
+
+"We made it!  We will be landing shortly at the last destination that was programmed by the Pilot.  I haven't the expertise to change any of the coordinates."
+
+Several minutes later you feel a slight jar as the craft grounds, and all the systems shut down.  Daar opens a panel in one wall and removes an environmental suit much like your own, and procedes to put it on.
+
+The double doors of the airlock open.
+
+You are in an alien lifeboat.
+
+   There is a command panel here.
+   Daar is here, gathering information.
+
+> exit
+[ Inside the Shrubs                                   Score: 220  Moves: 183 ]
+You are inside a particularly dense portion of the undergrowth. You would never know this place was here from the outside, unless you were above it.
+
+   There is a small craft here.
+   There is a circle next to the door.
+   Daar is here, gathering information.
+
+> s
+[ In the Forest                                       Score: 220  Moves: 184 ]
+You are in a forest with dense undergrowth.  There are exits in many directions.  There is some particularly dense shrubbery to the north.
+
+   Daar is here, gathering information.
+
+> nw
+[ In the Forest                                       Score: 220  Moves: 185 ]
+The red-colored area on the alien device is blinking frantically.
+
+You are in a forest with dense undergrowth.  Exits are to the south and southeast.
+
+   Daar is here, gathering information.
+
+> s
+[ In the Forest                                       Score: 220  Moves: 186 ]
+You are in a forest with dense undergrowth.  Travel is possible in many directions.
+
+   Daar is here, gathering information.
+
+> s
+[ In the Forest                                       Score: 220  Moves: 187 ]
+You are in a forest with dense undergrowth.  Travel is possible in many directions.
+
+   Daar is here, gathering information.
+
+> s
+[ In the Forest                                       Score: 220  Moves: 188 ]
+You are in a forest with dense undergrowth.  Travel is possible in many directions.
+
+   Daar is here, gathering information.
+
+> se
+[ Outside Booth                                       Score: 220  Moves: 189 ]
+You are standing in front of a Portal.  You look outward and see a forest of tall trees, with the undergrowth being thick enough to prevent you from seeing more than few meters in any direction.  There are no branches on the trees for at least the first five meters.  They make up for it after that, though.  The way is clear to the northwest and northeast.
+
+   Daar is here, gathering information.
+
+> s
+[ Portal                                              Score: 220  Moves: 190 ]
+The red-colored area on the alien device is pulsing at rate of once every four seconds or so.
+
+You are in the Portal.  You see a forest outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 191 ]
+You are in the Portal.  You see an open area and some buildings outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 192 ]
+You are in the Portal.  A grey blankness extends out from the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 193 ]
+You are in the Portal.  You see an open area and some buildings outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 194 ]
+You are in the Portal.  A grey blankness extends out from the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 195 ]
+You are in the Portal.  Outside the booth you see snow, but curiously there is no snow in the Portal itself.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 196 ]
+You are in the Portal.  Outside the booth you see snow, but curiously there is no snow in the Portal itself.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 197 ]
+You are in the Portal.  You see a broad avenue extending away from the door.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 198 ]
+You are in the Portal.  A grey blankness extends out from the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 199 ]
+You are in the Portal.  Through the exit you can see stars.  In fact, that is all you can see.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 200 ]
+You are in the Portal.  You see an open area and some buildings outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 201 ]
+You are in the Portal.  You see an open area and some buildings outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 220  Moves: 202 ]
+You are in the Portal.  You see muck and swampy things out the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> n
+[ Swamp                                               Score: 220  Moves: 203 ]
+You are outside the Portal, standing in alien ooze and muck. It bubbles.
+
+   Daar is here, gathering information.
+
+> n
+[ Swamp                                               Score: 220  Moves: 204 ]
+You are wandering around in an oozing swamp.  It's just like all the other oozing swamps you have been in.  You don't like it.  You can trudge to the north, northeast, northwest, or south.
+
+   Daar is here, gathering information.
+
+> n
+[ Swamp                                               Score: 220  Moves: 205 ]
+You are wandering around in an oozing swamp.  It's just like all the other oozing swamps you have been in.  You don't like it.  You can see a way clear to the north and the south.
+
+   Daar is here, gathering information.
+
+> n
+[ Swamp                                               Score: 220  Moves: 206 ]
+You are wandering around in an oozing swamp.  It's just like all the other oozing swamps you have been in.  You don't like it.  There are exits to the east, west, and south.
+
+   Daar is here, gathering information.
+
+> e
+[ Swamp                                               Score: 220  Moves: 207 ]
+You are wandering around in an oozing swamp.  It's just like all the other oozing swamps you have been in, except there are some skinny trees here with a lot of shrubbery stuff at the top.  They aren't big enough for you to climb. There is an exit to the west.  You don't like it here.
+
+There is an alligator-looking thing here. Daar is here, gathering information. The alligator seems to be getting angrier.
+
+> yell
+[ Swamp                                               Score: 230  Moves: 208 ]
+You take a deep breath and scream as loud as you can.
+
+"YOW.  AEIIEGH!  HIEEEEYAH!"
+
+The alligator-thing leaps about six centimeters straight up in the air (the best he can do), and disappears into the nether regions of the swamp. You can hear splashing noises of the retreat for quite a while.
+
+You jump back in surprise as a small creature falls out the tree that the alligator-thing was under.  It climbs to its feet in the muck, shakes itself violently several times, turns around twice, and comes over to you and licks your hand.
+
+> w
+[ Swamp                                               Score: 230  Moves: 209 ]
+You are wandering around in an oozing swamp.  It's just like all the other oozing swamps you have been in.  You don't like it.  There are ways to the south and east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> s
+[ Swamp                                               Score: 230  Moves: 210 ]
+You are wandering around in an oozing swamp.  It's just like all the other oozing swamps you have been in.  There is quicksand off to the west, and you can see a way north and south.  You can see something sparkling off to the west.  You don't like it here.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> drop rock
+[ Swamp                                               Score: 230  Moves: 211 ]
+You drop the rock.
+
+> drop shovel
+[ Swamp                                               Score: 230  Moves: 212 ]
+You drop the shovel.
+
+> give rope to daar
+[ Swamp                                               Score: 230  Moves: 213 ]
+Daar grabs one end of the rope, climbs up the thin tree, crosses to a larger one, ties the end securely to a large branch.  He then returns to the ground and watches you with interest.
+
+> swing on rope
+[ Far Side of Swamp                                   Score: 255  Moves: 214 ]
+You take a firm grip on the end of the rope, take a deep breath, and launch yourself across the quicksand.  After a dizzying swing, you reach the opposite side of the quicksand bog.
+
+You are on the far side of the swamp.  This is a damp grassy sort of place, surrounded by quicksand.  The only easy way to get to the quicksand is to the east.
+
+   There is an electronic unit here.
+
+> examine unit
+[ Far Side of Swamp                                   Score: 255  Moves: 215 ]
+It's a transmitter!  There is some text inscribed on one surface. The power meter reads dead as a doornail.  There are teethmarks all over the surface of the unit, and the antenna is sort of pretzel-shaped, and dangling by a thread, so to speak.  Since it didn't get here from the Portal under its own power, it was obviously dragged here by something that tried to eat it. Better keep a close watch over your shoulder.
+
+> read unit
+[ Far Side of Swamp                                   Score: 255  Moves: 216 ]
+ On the side it says:
+
+                     Acme Mono-Frequency Transmitter #14
+                            Mars Expedition #5
+                               Made on Earth
+
+> pull antenna
+[ Far Side of Swamp                                   Score: 255  Moves: 217 ]
+You pull on the broken antenna, and a small part of it comes away in your hand.
+
+> swing on rope
+[ Swamp                                               Score: 255  Moves: 218 ]
+You take a firm grip on the end of the rope, take a deep breath, and launch yourself across the quicksand.  After a dizzying swing, you reach the opposite side of the quicksand bog.
+
+Daar excitedly jumps up and down several times, then runs up the tree and reclaims the rope.  As he climbs down, he slips on one of the branches.  It breaks off and hits Odie smartly on the head as it falls to the ground.   Daar manages to keep himself from plummeting to certain injury, and returns to safety.
+
+Odie rubs his head.
+Daar gives Odie an apologetic grin.
+
+You are wandering around in an oozing swamp.  It's just like all the other oozing swamps you have been in.  There is quicksand off to the west, and you can see a way north and south.  You can see something sparkling off to the west.  You don't like it here.
+
+   There is a large rock here.
+   There is a small piece of a branch here. There is a shovel-like device here. Daar is here, gathering information. Odie is here, patiently waiting for something exciting to happen.
+
+> get branch
+[ Swamp                                               Score: 255  Moves: 219 ]
+You pick up the small branch.
+
+> s
+[ Swamp                                               Score: 255  Moves: 220 ]
+You are wandering around in an oozing swamp.  It's just like all the other oozing swamps you have been in.  You don't like it.  You can trudge to the north, northeast, northwest, or south.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> s
+[ Swamp                                               Score: 255  Moves: 221 ]
+You are outside the Portal, standing in alien ooze and muck. It bubbles.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> s
+[ Portal                                              Score: 255  Moves: 222 ]
+You are in the Portal.  You see muck and swampy things out the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 223 ]
+You are in the Portal.  You see a broad avenue extending away from the door.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 224 ]
+You are in the Portal.  Outside the booth you see snow, but curiously there is no snow in the Portal itself.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 225 ]
+You are in the Portal.  You see an open area and some buildings outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 226 ]
+You are in the Portal.  You see an open area and some buildings outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 227 ]
+You are in the Portal.  You see an open area and some buildings outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 228 ]
+You are in the Portal.  Through the exit you can see stars.  In fact, that is all you can see.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 229 ]
+Odie looks around, blinks several times, and a bluish spherical force field materializes around him.
+
+You are in the Portal.  Through the exit you can see stars.  In fact, that is all you can see.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 230 ]
+You are in the Portal.  You see muck and swampy things out the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 231 ]
+Odie hiccups several times, and the force field blinks out.
+
+You are in the Portal.  You see a broad avenue extending away from the door.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 232 ]
+You are in the Portal.  You see muck and swampy things out the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 233 ]
+You are in the Portal.  You are bathed in a ferocious blast of light and heat! It feels as if you were falling into a star!
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 234 ]
+Odie looks around, blinks several times, and a bluish spherical force field materializes around him.
+
+You are in the Portal.  You see an open area and some buildings outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 235 ]
+Odie hiccups several times, and the force field blinks out.
+
+You are in the Portal.  You see muck and swampy things out the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 236 ]
+You are in the Portal.  Outside the booth you see snow, but curiously there is no snow in the Portal itself.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 237 ]
+You are in the Portal.  You see muck and swampy things out the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 238 ]
+You are in the Portal.  Through the exit you can see stars.  In fact, that is all you can see.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 239 ]
+Odie looks around, blinks several times, and a bluish spherical force field materializes around him.
+
+You are in the Portal.  You see a forest outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 240 ]
+Odie hiccups several times, and the force field blinks out.
+
+You are in the Portal.  You see muck and swampy things out the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 241 ]
+You are in the Portal.  Through the exit you can see stars.  In fact, that is all you can see.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 242 ]
+Odie looks around, blinks several times, and a bluish spherical force field materializes around him.
+
+You are in the Portal.  You see muck and swampy things out the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 243 ]
+Odie hiccups several times, and the force field blinks out.
+
+You are in the Portal.  You see muck and swampy things out the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 244 ]
+You are in the Portal.  Outside the booth you see snow, but curiously there is no snow in the Portal itself.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 245 ]
+You are in the Portal.  The exit is to the north.  There must be some sort of atmosphere here, you can see the leaves(?) of the plants outside the door moving slightly.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 246 ]
+Odie looks around, blinks several times, and a bluish spherical force field materializes around him.
+
+You are in the Portal.  You see a forest outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 247 ]
+Odie hiccups several times, and the force field blinks out.
+
+You are in the Portal.  You see muck and swampy things out the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 248 ]
+You are in the Portal.  Through the exit you can see stars.  In fact, that is all you can see.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 249 ]
+Odie looks around, blinks several times, and a bluish spherical force field materializes around him.
+
+You are in the Portal.  You are bathed in a ferocious blast of light and heat! It feels as if you were falling into a star!
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 255  Moves: 250 ]
+You are in the Portal.  Outside, you see a footpath that ends at the door.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> n
+[ End of Path                                         Score: 255  Moves: 251 ]
+Odie hiccups several times, and the force field blinks out.
+
+This is the end of a footpath.  It does not look as though it is used very much, although it is clear of weeds and grass.  It continues off to the northeast, between some hedges.  A Portal is to the south.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> ne
+[ On the Path                                         Score: 255  Moves: 252 ]
+You are on a seldom-used footpath that goes in a northeast-southwest direction.  It is bordered by hedges that need a good trim job.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> ne
+[ Along the Path                                      Score: 255  Moves: 253 ]
+You are on a path.  To the southwest, the path winds its way among some hedges. To the east, you see a large windowless building.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ Wide Porch                                          Score: 255  Moves: 254 ]
+You are at the end of the footpath, at a wide, porch-like construction with flagstone flooring.  This is the front of a large, windowless building.  There is an open doorway to the east, and the path goes to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> examine porch
+[ Wide Porch                                          Score: 255  Moves: 255 ]
+You examine the porch closely and see that it has a short wall surrounding it, and two endposts at the northwest and southwest corners.  There are ornaments on the posts.
+
+> examine ornaments
+[ Wide Porch                                          Score: 255  Moves: 256 ]
+There are two ornaments.  One is at the nw corner, and is spherical, about eight centimeters in diameter, and has a rough finish.  The other is at the sw corner, but otherwise seems identical to the other.  They are mounted on corner posts about forty centimeters high.
+
+> turn nw ornament
+[ Wide Porch                                          Score: 255  Moves: 257 ]
+You turn the NW ornament.  There is a subdued click.
+
+> turn sw ornament
+[ Wide Porch                                          Score: 255  Moves: 258 ]
+You turn the SW ornament.  There is a subdued click.
+
+> e
+[ Entranceway                                         Score: 255  Moves: 259 ]
+You are in the entrance hall of the building.  The exit is to the west, and the hall continues to the east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ Outside Cubicle                                     Score: 255  Moves: 260 ]
+You are outside a small cubicle.  The hall is to the west, and a door is to the east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ Cubicle                                             Score: 255  Moves: 261 ]
+You are in a small room, perhaps 3 meters square.  It is featureless.  There is a door to the west, and a door to the south.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> s
+[ Cubicle                                             Score: 255  Moves: 262 ]
+This room is perhaps three meters square, with a door to the north.  There is an open door to the east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ Dim Hallway                                         Score: 255  Moves: 263 ]
+This is a dim east-west hallway that extends for some distance to the east The hallway is circular in cross section, except for the floor (which is flat). You can't see to the end.  There is a doorway to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ Long Hallway                                        Score: 255  Moves: 264 ]
+You are in a long, dim hallway that extends to the east and the west.  In the distance to the west you can see a doorway.  To the east it is dim.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ Long Hallway                                        Score: 255  Moves: 265 ]
+You are in a long, dim hallway running to the east and the west.  To the east you can see a doorway in the gloom.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ On the Stairs                                       Score: 255  Moves: 266 ]
+You are on the stairs.  They spiral both upward and downward from here.  There is a passage to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> d
+[ On the Stairs                                       Score: 255  Moves: 267 ]
+You are on the stairs.  They spiral both upward and downward from here.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> d
+[ On the Stairs                                       Score: 255  Moves: 268 ]
+You are on the stairs.  They spiral both upward and downward from here.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> d
+[ On the Stairs                                       Score: 255  Moves: 269 ]
+You are on the stairs.  They spiral both upward and downward from here.  There is a passage to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Dim Hallway                                         Score: 255  Moves: 270 ]
+You are in a long, dim hallway running to the east and the west.  To the east you can see a doorway in the gloom.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Long Hallway                                        Score: 255  Moves: 271 ]
+You are in a long, dim hallway that extends to the east and the west.  In the distance to the west you can see a doorway.  To the east it is dim.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Long Hallway                                        Score: 255  Moves: 272 ]
+This is a dim east-west hallway that extends for some distance to the east The hallway is circular in cross section, except for the floor (which is flat). You can't see to the end.  There is a doorway to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Cubicle                                             Score: 255  Moves: 273 ]
+This room is perhaps three meters square, with a door to the north.  There is an open door to the east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> n
+[ Cubicle                                             Score: 255  Moves: 274 ]
+This room is perhaps three meters square, with a door to the south.  There is an open door to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Short Hall                                          Score: 255  Moves: 275 ]
+You are outside and to the west of a small cubicle, in a short hall.  There is a door to the west, and a doorway to the east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push door
+[ Short Hall                                          Score: 255  Moves: 276 ]
+You push tentatively at the closed door.  There is a sudden feeling of static elctricity in the air, and you feel as if someone has hit your funny bone, but all over your body.  It feels as if someone is walking through your brain.
+
+A voice says "Wait."
+
+> wait
+[ Short Hall                                          Score: 255  Moves: 277 ]
+Time passes...
+
+> wait
+[ Short Hall                                          Score: 255  Moves: 278 ]
+You hear a throat being cleared and then: "OK, I think I've got it now.  Earth, bipeds, lots of water, right?"
+
+There follows several more seconds of coughs and throat clearing.  Then, in a loud booming voice:
+
+"I am the great and powerful OZ, and I am the guardian of the Sacred Mystic Sword of the Ancients.  Many have tried to solve the Three Riddles and gain entrance to the Sacred Shrine of Ar-Zuhlazni, but none have succeeded.  The penalty for not answering the riddles correctly is a slow and lingering death.  And I can do it, too."
+
+There is a significant pause.
+
+"Do you wish to......   Gosh, your dog has big feet!"
+
+There is a moment's embarrassed silence, then the voice speaks again.
+
+"Sorry.  Do you wish to try your luck?  (You may address me as OZ)"
+
+> oz, yes
+[ Short Hall                                          Score: 255  Moves: 279 ]
+"Huh?", says the presence, clearly startled. "Now, you don't want to be too hasty and do something you'll regret.  There are a lot of advantages to retaining bodily integrity, you know.  It won't count against you if you change your mind and decide not to foolishly match your wits with mine.  I'll give you another chance."
+
+"Do you wish to attempt the Three Riddles?"
+
+> oz, yes
+[ Short Hall                                          Score: 255  Moves: 280 ]
+There is a long pause.  Then OZ speaks in a dejected voice.
+
+"Hmmm.  This never happened before.  You are the first creature crazy enough to actually want to try.  Actually, uh, well, you see, I've forgotten the Three Riddles To Gain Entry to the Sacred Shrine.  I misplaced them five or six thousand years ago.  I'm only an apprentice Guardian, you know.  I never thought things would get this far."
+
+The voice brightens.  "Hold on, though!  It seems only fair to let you go in anyway!   Nobody will know.  I haven't seen the followers of Ar-Zuhlazni in twenty-three centuries.  If they were really interested in this place, they would have dropped by before now, right?  So, I'll disconnected the alarms, and make the door permeable to your type of matter!"
+
+Something in the vicinity of the door clicks, and the door itself flickers.
+
+> w
+[ Treasure Room                                       Score: 255  Moves: 281 ]
+You are in the Sacred Treasure Room.  There is a large altar in the north end of the room.  There is a door to the east.
+
+There is a Mystical Sword here (on the altar). There is a Sacred Altar here. Daar is here, gathering information. Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> get sword
+[ Treasure Room                                       Score: 255  Moves: 282 ]
+You pick up the Mystical Sword.  Hmmm.  It isn't nearly as impressive now that you see it up close.  In fact, it's rather plain and ordinary, as well as being a good deal smaller than you were lead to believe.  To tell the truth, it's only a knife.
+
+> move altar
+[ Treasure Room                                       Score: 255  Moves: 283 ]
+You try to move the altar, and can't quite manage it by yourself.  Daar comes over and lends a shoulder, and slowly the metal altar moves from its resting place.  You have uncovered a passage leading down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 284 ]
+You are standing at the top of a long, straight stairway that seems to go
+downward indefinitely.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
+
+> d
+[ Stairs                                              Score: 255  Moves: 285 ]
+You are on a long, straight stairway.  You can go either up or down from here.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
+
+> d
+[ Stairs                                              Score: 255  Moves: 286 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 287 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 288 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 289 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 290 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 291 ]
+The stairs really do appear to be infinitely long, you know.  Perhaps you should go back up.
+
+You are on a long, straight stairway.  You can go either up or down from here.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 292 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 293 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 294 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 295 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 296 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 297 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 298 ]
+This is getting you nowhere.  It is very evident that the stairs were not finished, and therefore do not lead anywhere.
+
+You are on a long, straight stairway.  You can go either up or down from here.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 299 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 300 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 301 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 302 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 303 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 304 ]
+I'm warning you!  This place would be littered with the bones of adventurers that had not turned back, save for the fact that you are the first to make it this far!  This thing has no end!!
+
+You are on a long, straight stairway.  You can go either up or down from here.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 305 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 306 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 307 ]
+That's it!  I wash my hands of the whole affair.  If you want to wander around down here for the rest of your life, that's your business!  I give up.
+
+You are on a long, straight stairway.  You can go either up or down from here.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 308 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 309 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ Stairs                                              Score: 255  Moves: 310 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> d
+[ End of Stairs                                       Score: 265  Moves: 311 ]
+Hmm.  That's strange.  I could have sworn that the stairs hadn't been finished.  That's one on me all right!  Tell you what: I'll give you 10 points extra just to show that I'm not going to hold a grudge.
+
+You are at a dead end.  Although the floor has been tastefully finished in native flagstone, the walls are of a semi-finished nature, or were purposefully decorated with chisel-marks.
+
+This is patently the end of the stairs.  The only way to go is back up.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
+
+> examine floor
+[ End of Stairs                                       Score: 265  Moves: 312 ]
+You see a floor of irregularly-shaped native flagstones.  They are fitted together with great skill, but not with a lot of color sense.
+
+There is a square flagstone on the floor. It is about a centimeter above the rest of the stones.
+
+> push flagstone
+[ End of Stairs                                       Score: 265  Moves: 313 ]
+You push the flagstone and it yields to your effort, sinking flush with the surface of the floor.  You wait apprehensively for several moments, but nothing happens.
+
+> u
+[ Stairs                                              Score: 265  Moves: 314 ]
+You are on a long, straight stairway.  You can go either up or down from here.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
+
+> u
+[ Stairs                                              Score: 265  Moves: 315 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 316 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 317 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 318 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 319 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 320 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 321 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 322 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 323 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 324 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 325 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 326 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 327 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 328 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 329 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 330 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 331 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 332 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 333 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 334 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 335 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 336 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 337 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 338 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 339 ]
+You are on a long, straight stairway.  You can go either up or down.
+
+> u
+[ Stairs                                              Score: 265  Moves: 340 ]
+You are standing at the top of a long, straight stairway that seems to go
+downward indefinitely.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
+
+> u
+[ Treasure Room                                       Score: 265  Moves: 341 ]
+You are in the Sacred Treasure Room.  There is a large altar in the north end of the room.  There is a door to the east.
+
+   There is a Sacred Altar here.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> e
+[ Treasure Room                                       Score: 265  Moves: 342 ]
+From the other side of the room comes the sound of throat clearing.
+
+OZ speaks:
+
+"There is one little detail I forgot to mention, come to think of it.  You also have to answer a riddle to get *out* of the Sacred Shrine."  You can almost feel the smirk. "And I haven't forgotten this one."
+
+OZ speaks, "Here is the riddle:"
+
+'What weeps tears without an eye, and makes everything visible and does not see its own garment?  At the time when it approaches its death that which cuts off its head revives it?'
+
+"OK, what's the answer?"
+
+> oz, a candle
+[ Treasure Room                                       Score: 290  Moves: 343 ]
+"Congratulations, you've done it!  I'm really happy about this.  I have, in the short time we have been associated, become rather fond of you.  You may pass through the door now."
+
+> e
+[ Short Hall                                          Score: 290  Moves: 344 ]
+You are outside and to the west of a small cubicle, in a short hall.  There is a door to the west, and a doorway to the east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> e
+[ Short Hall                                          Score: 290  Moves: 345 ]
+"Wait!"
+
+The invisible presence speaks as you start to leave the room.
+
+"May I come with you?  I've been here forever, or so it seems.  And it's very dull to hang around here waiting for what is generally a pretty low class of creature to come in and try to get the treasure.  Now that there is no reason to guard the Sacred Shrine, there is no reason for me to stay."
+
+"Please?"
+
+> oz, yes
+[ Short Hall                                          Score: 290  Moves: 346 ]
+"Thank you, thank you!", the presence babbles. "You won't regret this, I promise!"
+
+You sigh, remembering the last time someone told you that.
+
+> e
+[ Cubicle                                             Score: 290  Moves: 347 ]
+This room is perhaps three meters square, with a door to the south.  There is an open door to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> s
+[ Cubicle                                             Score: 290  Moves: 348 ]
+This room is perhaps three meters square, with a door to the north.  There is an open door to the east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> e
+[ Long Hallway                                        Score: 290  Moves: 349 ]
+This is a dim east-west hallway that extends for some distance to the east The hallway is circular in cross section, except for the floor (which is flat). You can't see to the end.  There is a doorway to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> e
+[ Long Hallway                                        Score: 290  Moves: 350 ]
+You are in a long, dim hallway that extends to the east and the west.  In the distance to the west you can see a doorway.  To the east it is dim.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> e
+[ Dim Hallway                                         Score: 290  Moves: 351 ]
+You are in a long, dim hallway running to the east and the west.  To the east you can see a doorway in the gloom.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> e
+[ On the Stairs                                       Score: 290  Moves: 352 ]
+You are on the stairs.  They spiral both upward and downward from here.  There is a passage to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> d
+[ On the Stairs                                       Score: 290  Moves: 353 ]
+You are on the stairs.  They spiral both upward and downward from here.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> d
+[ On the Stairs                                       Score: 290  Moves: 354 ]
+You are on the stairs.  They spiral both upward and downward from here.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> d
+[ On the Stairs                                       Score: 290  Moves: 355 ]
+Hmmm.   There is a door to the east.  You could swear it wasn't here when you passed this way earlier.  Unless you haven't been this way before.  In that case, you notice there is a door to the east.  Take your pick.
+
+> e
+[ Unfinished Room                                     Score: 290  Moves: 356 ]
+This a room that is roughly finished except for the east wall, which is *very* roughly finished, bearing marks of excavation.
+
+There is a small sign on the north wall. Daar is here, gathering information. Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> read sign
+[ Unfinished Room                                     Score: 290  Moves: 357 ]
+In neat Helvetica Bold lettering, it says:
+
+                 "sdjfiew kfnwefo8l we(*sdf jj- fd.@"
+
+> examine sign
+[ Unfinished Room                                     Score: 290  Moves: 358 ]
+You see a small brass-like plaque, perhaps 10 by 20 centimeters, screwed firmly to the wall.
+
+> open opener
+[ Unfinished Room                                     Score: 290  Moves: 359 ]
+You fold out the blade that opens bottles.  It has a flat on the end.
+
+> unscrew sign with knife
+[ Unfinished Room                                     Score: 290  Moves: 360 ]
+You unscrew the fasteners.  The panel, hinged at the bottom, folds outward.
+
+> examine handle
+[ Unfinished Room                                     Score: 290  Moves: 361 ]
+It is a small red t-handle.  It has the magic words "$#fj(8-" inscribed on it.
+
+> pull handle
+[ Unfinished Room                                     Score: 305  Moves: 362 ]
+You pull the handle.  There is a loud popping noise and a large panel in the wall beneath the recess opens.
+
+> look
+[ Unfinished Room                                     Score: 305  Moves: 363 ]
+This a room that is roughly finished except for the east wall, which is *very* roughly finished, bearing marks of excavation.
+
+   There is a small recess here.
+      There is a red t-handle here.
+   There is a storage compartment here.
+
+      There is a signal flare here.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> get flare
+[ Unfinished Room                                     Score: 305  Moves: 364 ]
+You pick up the signal flare.
+
+> w
+[ On the Stairs                                       Score: 305  Moves: 365 ]
+You are on the stairs.  They spiral both upward and downward from here.
+
+   There is an open door to the east.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> d
+[ On the Stairs                                       Score: 305  Moves: 366 ]
+You are on the stairs.  They spiral both upward and downward from here.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> d
+[ On the Stairs                                       Score: 305  Moves: 367 ]
+You are on the stairs.  They spiral both upward and downward from here.  There is a passage to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> w
+[ Long Hallway                                        Score: 305  Moves: 368 ]
+You are in a long, dim hallway running to the east and the west.  To the east you can see a doorway in the gloom.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> w
+[ Long Hallway                                        Score: 305  Moves: 369 ]
+You are in a long, dim hallway that extends to the east and the west.  In the distance to the west you can see a doorway.  To the east it is dim.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> w
+[ Dim Hallway                                         Score: 305  Moves: 370 ]
+This is a dim east-west hallway that extends for some distance to the east The hallway is circular in cross section, except for the floor (which is flat). You can't see to the end.  There is a doorway to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> w
+[ Cubicle                                             Score: 305  Moves: 371 ]
+This room is perhaps three meters square, with a door to the north.  There is an open door to the east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> n
+[ Cubicle                                             Score: 305  Moves: 372 ]
+You are in a small room, perhaps 3 meters square.  It is featureless.  There is a door to the west, and a door to the south.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> w
+[ Outside Cubicle                                     Score: 305  Moves: 373 ]
+You are outside a small cubicle.  The hall is to the west, and a door is to the east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> w
+[ Entranceway                                         Score: 305  Moves: 374 ]
+You are in the entrance hall of the building.  The exit is to the west, and the hall continues to the east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> w
+[ Wide Porch                                          Score: 305  Moves: 375 ]
+You are at the end of the footpath, at a wide, porch-like construction with flagstone flooring.  This is the front of a large, windowless building.  There is an open doorway to the east, and the path goes to the west.
+
+There is an ornament on the nw corner of the porch. There is an ornament on the sw corner of the porch. Daar is here, gathering information. Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> w
+[ Along the Path                                      Score: 305  Moves: 376 ]
+You are on a path.  To the southwest, the path winds its way among some hedges. To the east, you see a large windowless building.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> sw
+[ On the Path                                         Score: 305  Moves: 377 ]
+You are on a seldom-used footpath that goes in a northeast-southwest direction.  It is bordered by hedges that need a good trim job.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> sw
+[ End of Path                                         Score: 305  Moves: 378 ]
+This is the end of a footpath.  It does not look as though it is used very much, although it is clear of weeds and grass.  It continues off to the northeast, between some hedges.  A Portal is to the south.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> s
+[ Portal                                              Score: 305  Moves: 379 ]
+You are in the Portal.  Outside, you see a footpath that ends at the door.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+
+> push lever
+[ Portal                                              Score: 305  Moves: 380 ]
+You are in the Portal.  You see a forest outside.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 305  Moves: 381 ]
+You are in the Portal.  A grey blankness extends out from the doorway.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> push lever
+[ Portal                                              Score: 305  Moves: 382 ]
+Odie looks around, blinks several times, and a bluish spherical force field materializes around him.
+
+You are in the Portal.  Outside the booth you see snow, but curiously there is no snow in the Portal itself.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> n
+[ In Front of Portal                                  Score: 305  Moves: 383 ]
+Odie hiccups several times, and the force field blinks out.
+
+You are to the north of the Portal.  The way seems fairly clear to the north, which is the only direction you may go.  There are walls of ice on either side.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> n
+[ Icy Path                                            Score: 305  Moves: 384 ]
+There is a snowstorm in progress.  It doesn't prevent you from travel, but the light is not very bright, as the sun is obscured.
+
+You are on a snow-covered trail, of sorts.  It goes north and south.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> n
+[ Icy Path                                            Score: 305  Moves: 385 ]
+There is a snowstorm in progress.  It doesn't prevent you from travel, but the light is not very bright, as the sun is obscured.
+
+You are on an icy path.  You see a feature to the east.  It looks like a cave entrance.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ In Front of a Cave                                  Score: 305  Moves: 386 ]
+There is a snowstorm in progress.  It doesn't prevent you from travel, but the light is not very bright, as the sun is obscured.
+
+You are standing next to an opening that leads into the ice towards the east. It's dark in there.  To the west is a snow covered path.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ In the Cave                                         Score: 305  Moves: 387 ]
+There is a snowstorm in progress.  It doesn't prevent you from travel, but the light is not very bright, as the sun is obscured.
+
+You are in a small ice cave.  There are sheets of ice growing downward from the ceiling.  The lighting is very dim here.  You can barely see a small passage off to the southeast.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> turn on flashlight
+[ In the Cave                                         Score: 305  Moves: 388 ]
+The flashlight is now on.
+
+> se
+[ Narrow Passage                                      Score: 305  Moves: 389 ]
+This is a narrow passage running from the northwest to the southeast, where the way is blocked by a wall of ice.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> examine wall
+[ Narrow Passage                                      Score: 305  Moves: 390 ]
+A close look at the ice wall reveals a small opening near the bottom, where the ice has not quite closed the gap to the floor.
+
+> examine opening
+[ Narrow Passage                                      Score: 305  Moves: 391 ]
+You shine the light into the opening.  The wall doesn't seem to be extremely thick, but thick enough so that you couldn't kick it down.  There is what looks to be a room on the other side, and you see a vague hint of a shape in there, too far from the narrow opening to make out any details.
+
+> nw
+[ In the Cave                                         Score: 305  Moves: 392 ]
+You are in a small ice cave.  There are sheets of ice growing downward from the ceiling.  The lighting is very dim here.  You can barely see a small passage off to the southeast.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ In Front of a Cave                                  Score: 305  Moves: 393 ]
+You are standing next to an opening that leads into the ice towards the east. It's dark in there.  To the west is a snow covered path.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Icy Path                                            Score: 305  Moves: 394 ]
+There is a snowstorm in progress.  It doesn't prevent you from travel, but the light is not very bright, as the sun is obscured.
+
+You are on an icy path.  You see a feature to the east.  It looks like a cave entrance.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> turn off flashlight
+[ Icy Path                                            Score: 305  Moves: 395 ]
+There is a snowstorm in progress.  It doesn't prevent you from travel, but the light is not very bright, as the sun is obscured.
+
+The flashlight is now off.
+
+> wait
+[ Icy Path                                            Score: 305  Moves: 396 ]
+There is a snowstorm in progress.  It doesn't prevent you from travel, but the light is not very bright, as the sun is obscured.
+
+Time passes...
+
+> wait
+[ Icy Path                                            Score: 305  Moves: 397 ]
+There is a snowstorm in progress.  It doesn't prevent you from travel, but the light is not very bright, as the sun is obscured.
+
+Time passes...
+
+> wait
+[ Icy Path                                            Score: 305  Moves: 398 ]
+There is a snowstorm in progress.  It doesn't prevent you from travel, but the light is not very bright, as the sun is obscured.
+
+Time passes...
+
+> wait
+[ Icy Path                                            Score: 305  Moves: 399 ]
+There is a snowstorm in progress.  It doesn't prevent you from travel, but the light is not very bright, as the sun is obscured.
+
+Time passes...
+
+> wait
+[ Icy Path                                            Score: 305  Moves: 400 ]
+The snowstorm has stopped.  There are still some snowflakes falling, but the sun has come out.
+
+Time passes...
+
+> wait
+[ Icy Path                                            Score: 305  Moves: 401 ]
+Time passes...
+
+> light branch with lens
+[ Icy Path                                            Score: 305  Moves: 402 ]
+You focus the rays of the sun on the wood, and after a few moments you see a wisp of smoke, then it bursts into flame.
+
+> e
+[ In Front of a Cave                                  Score: 305  Moves: 403 ]
+You are standing next to an opening that leads into the ice towards the east. It's dark in there.  To the west is a snow covered path.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ In the Cave                                         Score: 305  Moves: 404 ]
+You are in a small ice cave.  There are sheets of ice growing downward from the ceiling.  The lighting is very dim here.  You can barely see a small passage off to the southeast.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> se
+[ Narrow Passage                                      Score: 305  Moves: 405 ]
+This is a narrow passage running from the northwest to the southeast, where the way is blocked by a wall of ice.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> drop trash
+[ Narrow Passage                                      Score: 305  Moves: 406 ]
+You drop the trash.
+
+> burn trash
+[ Narrow Passage                                      Score: 330  Moves: 407 ]
+The trash ignites and burns with a fierce heat, melting a part of the ice wall.  The fire consumes the trash and the branch, leaving only a few ashes on the floor.  There is now a much larger opening in the wall, big enough to crawl through.
+
+> turn on flashlight
+[ Narrow Passage                                      Score: 330  Moves: 408 ]
+The flashlight is now on.
+
+> enter opening
+[ Large Cavern                                        Score: 355  Moves: 409 ]
+You are in a large cavern.  There is a profusion of stalagtites and stalagmites of various colors in all directions.  There is a twisty little path heading off to the north from here.  It's very quiet here.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> n
+You have just wandered into a maze of twisty little passages, all alike, except for the ones that are different.  You'll never get out of here!  HA, HA, HA,
+HA, HA!
+
+Twist           Twist           Twist           Twist           Twist
+  Twist           Twist           Twist           Twist           Twist
+   Twist           Twist           Twist           Twist           Twist
+     Twist           Twist           Twist           Twist           Twist
+       Twist           Twist           Twist           Twist           Twist
+        Twist           Twist           Twist           Twist           Twist
+       Twist           Twist           Twist           Twist           Twist
+     Twist           Twist           Twist           Twist           Twist
+   Twist           Twist           Twist           Twist           Twist
+ Twist           Twist           Twist           Twist           Twist
+Twist           Twist           Twist           Twist           Twist
+  Twist           Twist           Twist           Twist           Twist
+   Twist           Twist           Twist           Twist           Twist
+     Twist           Twist           Twist           Twist           Twist
+
+
+[Press any key...]
+
+[ Twisty Little Trail                                 Score: 355  Moves: 410 ]
+Just kidding.  No mazes here in the caverns. [  A little Dungeon Master's joke  |-)  ]
+
+You are making your way through a breathtakingly beautiful room.  It has cave formations you have never seen before in colors that you wouldn't have believed possible.  The trail goes to the south and to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Open Area                                           Score: 355  Moves: 411 ]
+The cave formations end suddenly here.  You are at the edge of a great chasm. There is a bridge to the west.  There is a lot of dark out there; your light doesn't penetrate more than twenty or thirty meters in any direction.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ East End of Bridge                                  Score: 355  Moves: 412 ]
+This is the eastern-most side of a long, rope suspension bridge.  There are wooden planks to walk on, and a rope on either side at hand height.  The ropes attach to two large wooden posts about two meters high.  The bridge looks about a meter or less wide.  The structure sways gently from side to side as you move on it.  You see that the bridge fades into the gloom off to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ On the Bridge                                       Score: 355  Moves: 413 ]
+You are somewhere on the bridge.  It extends into darkness to the west and to the east.  It is swaying gently from side to side, and you can hear the ropes creaking softly.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Somewhere in the Darkness                           Score: 355  Moves: 414 ]
+This reminds you of one of those tours back on Earth (remember Earth  - where you started from?), where the tour guide says "Now, just to show you how dark it is in a cave, we're going to turn out all the lights."  Then all the idiots sit around going "Oooooh, it's dark!".  You wonder how long you would last here without your trusty Perma-Charge.
+
+You are somewhere on a rope bridge, going toward a location you cannot see, suspended over a chasm of unknown depth, and the bridge is swinging enough to make you nervous.  Isn't this fun?
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Farther Along the Bridge                            Score: 355  Moves: 415 ]
+The angle of the bridge is on the upward trend off to the west.  The bridge is swaying.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ West End of the Bridge                              Score: 355  Moves: 416 ]
+You are on the west end of the suspension bridge.  It looks very similar to the other side, what with the posts and all.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> turn off flashlight
+[ West End of the Bridge                              Score: 355  Moves: 417 ]
+The flashlight is now off.
+
+> wait
+[ West End of the Bridge                              Score: 355  Moves: 418 ]
+Time passes...
+
+> wait
+[ West End of the Bridge                              Score: 355  Moves: 419 ]
+You are in the dark.  You can't even see your hand in front of your face. Idly, you wonder how long it would take you to become acclimated to total darkness.
+
+Time passes...
+
+> wait
+[ West End of the Bridge                              Score: 355  Moves: 420 ]
+Time passes...
+
+> wait
+[ West End of the Bridge                              Score: 355  Moves: 421 ]
+You are standing on the bridge (it feels like the bridge, anyway).  It's dark. If there were any fireflies, you'd have seen them by now.  Idly, you whistle a tune.
+
+Time passes...
+
+> wait
+[ West End of the Bridge                              Score: 355  Moves: 422 ]
+Time passes...
+
+> wait
+[ West End of the Bridge                              Score: 355  Moves: 423 ]
+By golly, your eyes ARE becoming used to the darkness!  As you peer around in the almost total absence of light, you become aware of a faint glow far below you.
+
+Time passes...
+
+> examine glow
+[ West End of the Bridge                              Score: 355  Moves: 424 ]
+It's a very faint glow, so faint that you wait a while to make sure that it is really there.  After a while, you convince yourself that there *is* a very dim light source, quite some distance down.
+
+> tie rope to bridge
+[ West End of the Bridge                              Score: 355  Moves: 425 ]
+OK, the rope is now tied to the bridge.  The bridge can't get away now!
+
+> d
+[ At the End of Your Rope                             Score: 355  Moves: 426 ]
+You are at the end of the rope.  The bridge is so far above you that you can't see it.  It's a creepy feeling swinging on the rope suspended in darkness. You see a ledge a few centimeters away to the west.  You can easily get to it from here.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Narrow Ledge                                        Score: 355  Moves: 427 ]
+You are on a narrow (what else?) ledge.  It extends a few feet in either direction along the face of the chasm, and is a good forty centimeters wide. Through the opening to the west, you see a small natural chamber, emitting a soft glow through the opening.  There is the end of a rope slightly to the east, easily within reach.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ In the Chamber                                      Score: 375  Moves: 428 ]
+This is a small chamber, with a good-sized hole in the wall to the east.  You can comfortably stand up and walk around.  There is a soft glow coming from various patches of what you hope are non-hostile algae-looking things covering most of the walls, ceiling, and floor.  There is a passage to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Passageway                                          Score: 375  Moves: 429 ]
+You are in a passage that goes to the east and to the downwards to the northwest.  The northwestern passage is lower than to the east.  There are glowing patches covering most of the walls.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> nw
+[ Low Passage                                         Score: 375  Moves: 430 ]
+You are in a low northwest/southeast passage.  There is water on the floor here, to a depth of several centimeters.  Off to the northwest, the passage slopes upward.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> nw
+[ Upward passage                                      Score: 375  Moves: 431 ]
+The passage curves away upwards to the north, and downwards to the southeast here.  There are a few glowing patches on the wall here and there.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> n
+[ Tunnel intersection                                 Score: 375  Moves: 432 ]
+This is an intersection in the tunnel.  The light from the glowing patches is very dim here.  There are passages to the west, south, and northeast.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Sloping Passage                                     Score: 375  Moves: 433 ]
+This is a sloping passage, going upward to the east, and steeply downward to the west, where it is more like climbing than walking.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Another Sloping Passage                             Score: 375  Moves: 434 ]
+This is a steeply sloping passageway.  The exits are up to the east and down to the west.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> w
+[ Chamber                                             Score: 375  Moves: 435 ]
+You are in an oval-shaped room in the cave.  There is an exit up and to the east.  There is a large hole in the floor.  It looks as if you could climb down, albeit with some difficulty.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> d
+[ Vertical Passage                                    Score: 375  Moves: 436 ]
+You are in a vertical passage.  The walls are very rocky, but present many hand- and foot-holds.  You may go up or down from here.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> d
+[ Bottom of Shaft                                     Score: 375  Moves: 437 ]
+This is a circular room not much larger than the diameter of the vertical passageway that extends upward from here.  There is an opening that leads to the south.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> s
+[ West End of Large Cavern                            Score: 375  Moves: 438 ]
+You are in a large room in the cavern.  This room is typical of such rooms in that there are many large stalactites and stalagmites, as well as the formations called soda straws, bacon, etc.  There is an exit to the north, and the room continues into darkness to the east.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ EAst End of Large Cavern                            Score: 375  Moves: 439 ]
+This is a continuation of the large cavern.  It looks much the same as the other end, except for one feature: a large door set in the eastern wall. The only direction available is west.
+
+   There is a large, wooden door here.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> pick lock with wire
+[ EAst End of Large Cavern                            Score: 395  Moves: 440 ]
+You curse and mumble for four or five minutes, wishing you had paid a lot more attention at the Basic Lockpicking for Adventurers classes.  Finally you are rewarded by the snick of the lock tumblers.  You've done it!  The door creaks a bit as it swings slowly open.
+
+> e
+[ Well-lit Tunnel                                     Score: 395  Moves: 441 ]
+This is a short, brightly lit tunnel extending stright to the east.  At the end of tunnel, you see part of a large room.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ Large Cavern                                        Score: 395  Moves: 442 ]
+This is an impressively large cavern room.  There is no obvious light source, but there is plenty of light here.  While there are very few natural cave formations present, there is one item, to the east in the center of the room, that catches your attention immediately.   It's a Star Portal.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ In Front of Portal                                  Score: 395  Moves: 443 ]
+You are directly in front of the Portal. It stands alone in the center of the room.
+
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+
+> e
+[ In Front of Portal                                  Score: 395  Moves: 444 ]
+You start to enter the Star Portal, but are interrupted by a bright light from behind you.  You turn swiftly and are startled to find your companion, Odie, glowing with a cold clear bluish light.  His shape distorts and grows in several directions, becoming more indistinct as the seconds pass.  The figure finally stabilizes(?) as a wavering, oval distortion with a severe case of the sparklies.  You and Daar trade apprehensive looks.
+
+"My friends," a warm voice says from the distortion.  "You have comported yourselves with ingenuity and perseverance on this quest.  We have rarely found companions for the Game that were as pleasant as you."
+
+"You see the final Star Portal in this sequence before you.  It will take you to the next stage of the journey.  I wish you good fortune, and I hope you will remember your old friend Odie.  Perhaps we will meet again, someday."
+
+The shape changes color to a light orange, and rapidly shrinks to nothingness.
+
+There is silence for a while.
+
+Daar says, "I'll miss him.  He was good company."
+
+> e
+[ Portal                                              Score: 395  Moves: 445 ]
+You are in a Portal.  It seems to be a normal Portal, just like you find at home.
+
+   There is a lever in the south wall.
+   Daar is here, gathering information.
+
+> push lever
+[ Portal                                              Score: 420  Moves: 445 ]
+You and your companion set off to further explore the Universe, and to find the Builders of the Portals.  You may also find Henry Merrivale, the elusive star-adventurer who has preceeded you.  And maybe see Odie again!
+
+Good Luck!
+
+***** You have won! *****
+
+Your score is 420 (out of 400 possible). You have visited 137 locations (out of 177 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

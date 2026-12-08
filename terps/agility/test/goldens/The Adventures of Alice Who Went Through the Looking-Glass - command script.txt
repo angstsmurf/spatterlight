@@ -1,0 +1,65 @@
+# Alice: two blank lines for the intro key prompts
+
+
+e
+turn clock
+push mirror
+open umbrella
+get dagger
+get key
+s
+unlock case with key
+open case
+get sword
+w
+get umbrolly
+w
+kill bandersnatch with dagger
+get dagger
+e
+e
+e
+kill jabberwock with sword
+get sword
+s
+get jam
+w
+get scepter
+e
+e
+get spoon
+s
+get hammer
+s
+unlock shell with spoon
+open shell
+get pearl
+s
+kill ball with umbrolly
+get umbrolly
+get mallet
+w
+turn brooch
+get hat
+get bottle
+read note
+s
+get smile
+e
+n
+unlock pail with hammer
+open pail
+get book
+get ring
+s
+s
+get flower
+turn scepter
+get robe
+get crown
+s
+kill knave with bottle
+get bottle
+pull ring
+w
+quit

@@ -1,0 +1,331 @@
+
+Loading game...
+
+                            The Wizard's Castle
+
+                      An adventure by Edward McArdle.
+                   First written for the C64 and Apple II
+                       on the Quill Adventure Writer.
+                                    xxx
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+An adventure in the Grand Tradition!
+
+Everything depends on you, to save your people from having to live without the protection of the Ruby of Rashmik, the magic implement which makes the crops grow, the birds fly and your team win the interkingdom basketball.
+
+[Press any key...]
+
+[ Introduction.                                           Score: 0  Moves: 0 ]
+In this exciting adventure, you will be the star. Your father, King Daddy, has had the valuable Ruby of Rashmik stolen by the local wicked wizard. You have to get it back. Before we start, are you a BOY or a GIRL?
+
+> boy
+are you a BOY or a GIRL?
+
+[ On the Road.                                            Score: 0  Moves: 1 ]
+You are the handsome Prince Charming. Your father is King Daddy. (That's not his real name, that's what you call him.) The symbol of the realm, the Royal Ruby of Rashmik, has been stolen by the local evil wizard, and your daddy has sent you to ask for it back. You have dressed in your shiniest armour. As you walk along you realize that it might have been a good idea to bring your horse, and some sort of weapon. Being a Prince, you have never had to think before... or do anything! At least you did your morning push-up to keep fit in case of trouble, and had your valet comb your hair! The road is long, from north to south, and there is forest to the sides. Let's see, which way were you going?..
+
+This is the long, dusty road to the famous castle of the Weird Wizard. To the East are the terrible woods. To the West is a peasant's cottage.
+
+> w
+[ This is the garden of a peasan                          Score: 0  Moves: 2 ]
+In the garden are two struggling daisies, and a lot of rocks. The
+door of the hut is locked. To the North is a small path.
+   There is a long-handled shovel here.
+
+> get shovel
+[ This is the garden of a peasan                          Score: 0  Moves: 3 ]
+You pick up the long-handled shovel.
+
+> n
+[ In a paddock.                                           Score: 0  Moves: 4 ]
+This is a small paddock, dug from the forest by the peasant. The soil seems to have been freshly dug. To the North and West are dangerous woods, full of trolls and other unmentionables. South is the  small garden, and the road is East.
+
+> dig
+[ In a paddock.                                           Score: 0  Moves: 5 ]
+Hello, what's this!
+
+This is a small paddock, dug from the forest by the peasant. The
+soil seems to have been freshly dug. To the North and West are
+dangerous woods, full of trolls and other unmentionables. South is
+the  small garden, and the road is East.
+   A lovely ebony sword lies on the ground.
+
+> get sword
+[ In a paddock.                                           Score: 0  Moves: 6 ]
+You pick up the ebony sword.
+
+> s
+[ This is the garden of a peasan                          Score: 0  Moves: 7 ]
+In the garden are two struggling daisies, and a lot of rocks. The door of the hut is locked. To the North is a small path.
+
+> e
+[ On the Road.                                            Score: 0  Moves: 8 ]
+This is the long, dusty road to the famous castle of the Weird Wizard. To the East are the terrible woods. To the West is a peasant's cottage.
+
+> s
+[ On the Road.                                            Score: 0  Moves: 9 ]
+This is a long dusty road that never seems to end. High mountains pen you in, and hungry vultures hover above.
+
+> examine road
+[ On the Road.                                           Score: 0  Moves: 10 ]
+You notice something on the road.
+Someone has dropped a key on the road!
+
+> get key
+[ On the Road.                                           Score: 0  Moves: 11 ]
+You pick up the silver key.
+
+> n
+[ On the Road.                                           Score: 0  Moves: 12 ]
+This is the long, dusty road to the famous castle of the Weird Wizard. To the East are the terrible woods. To the West is a peasant's cottage.
+
+> e
+[ These are the frightening wood                         Score: 0  Moves: 13 ]
+There is a road West, and there is a small path North, but it is not
+safe to leave the beaten path in this area. In fact, it's not too safe
+ON the beaten path!
+   There is a shiny brass trumpet here.
+
+> get trumpet
+[ These are the frightening wood                         Score: 0  Moves: 14 ]
+You pick up the brass trumpet.
+
+> n
+[ A clearing.                                            Score: 0  Moves: 15 ]
+This is a small clearing in the forest. Grim sounds float
+occasionally from the trees. The only safe paths seem to be West
+and South.
+   A beautiful white horse is prancing about.
+
+> ride horse
+[ A clearing.                                            Score: 0  Moves: 16 ]
+You spring lightly to the saddle.
+
+> w
+[ The road.                                              Score: 0  Moves: 17 ]
+The road is long, and seems to go on forever. East is a small clearing, but West is dense forest.
+
+> n
+[ On the road.                                           Score: 0  Moves: 18 ]
+The road seems to wind forever among cliffs and crevasses. It's a long way to anywhere!
+
+> play trumpet
+[ Outside the castle.                                    Score: 0  Moves: 19 ]
+The drawbridge is lowered. Strangely, you see nobody about!
+
+To the North lies the castle, its many turrets poking towards the
+sky. Around it is a moat, filled with ... logs?
+   An open drawbridge invites you to ENTER the CASTLE.
+   Around the castle is a moat.
+
+> enter castle
+[ The castle foyer.                                      Score: 0  Moves: 20 ]
+This is the foyer of an imposing castle. South is an open drawbridge, North a corridor which goes off to the left. East is a small, comfortable-looking room.
+
+> e
+[ A magician's workroom.                                 Score: 0  Moves: 21 ]
+You leave your horse outside, being beautifully well-mannered.
+
+This is the workroom of a wizard or magician. There are locked
+cupboards around the walls, filled with wands, crystal balls and
+packs of cards. (He is a fiend for playing Patience).
+   There is a book of spells here.
+
+> unlock book with key
+[ A magician's workroom.                                 Score: 0  Moves: 22 ]
+You unlock the book with the key.
+
+> open book
+[ A magician's workroom.                                 Score: 0  Moves: 23 ]
+You have opened the book.
+
+> read book
+[ A magician's workroom.                                 Score: 0  Moves: 24 ]
+You have memorized every spell in the book! You can CAST a SPELL at whatever you like!
+
+> n
+[ A bedroom.                                             Score: 0  Moves: 25 ]
+This is the magician's bedroom. The bed is unmade, and the
+cupboards are all magically locked. There is a small table by the
+bed.
+   There is a can of Dragonicide here.
+
+> get can
+[ A bedroom.                                             Score: 0  Moves: 26 ]
+You pick up the spray can.
+
+> s
+[ A magician's workroom.                                 Score: 0  Moves: 27 ]
+This is the workroom of a wizard or magician. There are locked
+cupboards around the walls, filled with wands, crystal balls and
+packs of cards. (He is a fiend for playing Patience).
+   There is a book of spells here.
+
+> w
+[ The castle foyer.                                      Score: 0  Moves: 28 ]
+This is the foyer of an imposing castle. South is an open drawbridge, North a corridor which goes off to the left. East is a small, comfortable-looking room.
+
+> n
+[ The main corridor.                                     Score: 0  Moves: 29 ]
+This is the main corridor of this part of the castle. The North
+wall is solid stone, with carvings of strange creatures on it.
+   The Black Knight bars your way!
+
+> attack knight
+[ The main corridor.                                     Score: 0  Moves: 30 ]
+The Black Knight lunges back at you, and a flurry of blows are exchanged. You are briefly beaten backwards... You thrust forward again! The Knight defends with his shield, but staggers back and collapses, wounded to the floor. He yields to you and lowers his shield to the ground.
+
+> w
+[ The dragon cage.                                       Score: 0  Moves: 31 ]
+This is a room where the magician likes to keep his pets. It has a
+lot of scratch marks and burn marks on the walls, and the
+furniture is strangely chewed.
+   To the west is a locked door.
+   A large dragon is with you.
+
+> e
+[ The main corridor.                                     Score: 0  Moves: 32 ]
+This is the main corridor of this part of the castle. The North
+wall is solid stone, with carvings of strange creatures on it.
+   An eldrich sword lies discarded on the ground.
+   A large dragon is with you.
+
+> s
+[ The castle foyer.                                      Score: 0  Moves: 33 ]
+This is the foyer of an imposing castle. South is an open
+drawbridge, North a corridor which goes off to the left. East is a
+small, comfortable-looking room.
+   A large dragon is with you.
+
+> s
+[ Outside the castle.                                    Score: 0  Moves: 34 ]
+To the North lies the castle, its many turrets poking towards the
+sky. Around it is a moat, filled with ... logs?
+   A beautiful white horse is prancing about.
+   An open drawbridge invites you to ENTER the CASTLE.
+   Around the castle is a moat.
+   A large dragon is with you.
+
+> spray dragon
+[ Outside the castle.                                    Score: 0  Moves: 35 ]
+Well, so much for the ozone layer....
+The dragon buzzes frantically about the scenery, destroying a few trees, and finally disappears over the horizon.
+
+> n
+[ The castle foyer.                                      Score: 0  Moves: 36 ]
+This is the foyer of an imposing castle. South is an open drawbridge, North a corridor which goes off to the left. East is a small, comfortable-looking room.
+
+> n
+[ The main corridor.                                     Score: 0  Moves: 37 ]
+This is the main corridor of this part of the castle. The North
+wall is solid stone, with carvings of strange creatures on it.
+   An eldrich sword lies discarded on the ground.
+
+> w
+[ The dragon cage.                                       Score: 0  Moves: 38 ]
+This is a room where the magician likes to keep his pets. It has a
+lot of scratch marks and burn marks on the walls, and the
+furniture is strangely chewed.
+   To the west is a locked door.
+
+> s
+[ A dim room.                                            Score: 0  Moves: 39 ]
+This is a dimly-lit room, with an alcove East, and a door North.
+
+> e
+[ The art gallery.                                       Score: 0  Moves: 40 ]
+This must be the castle art gallery. The walls are covered in
+paintings of varying quality, probably because the artist has
+economically tried to use blood instead of red paint. One of the
+wall panels is a slightly different colour from the others,
+   and seems to have a lot of grubby handprints on it.
+   Pictures on the walls stare at you.
+
+> push panel
+[ A secret room.                                         Score: 0  Moves: 41 ]
+The panel swings back and you step through. Oh no! Not another locked box??
+
+This is a secret room. So secret that nobody has put any furniture
+in it. The only exit seems to be the panel you came in through to
+the west.
+   A battered mahogany box is here.
+
+> open box
+[ A secret room.                                         Score: 0  Moves: 42 ]
+You have opened the box.
+Inside, you see the following:
+   The Ruby of Rashmik is here!
+
+> get ruby
+[ A secret room.                                         Score: 0  Moves: 43 ]
+You pick up the beautiful ruby.
+
+> w
+[ The art gallery.                                       Score: 0  Moves: 44 ]
+This must be the castle art gallery. The walls are covered in
+paintings of varying quality, probably because the artist has
+economically tried to use blood instead of red paint. One of the
+wall panels is a slightly different colour from the others,
+   and seems to have a lot of grubby handprints on it.
+   Pictures on the walls stare at you.
+
+> w
+[ A dim room.                                            Score: 0  Moves: 45 ]
+This is a dimly-lit room, with an alcove East, and a door North.
+
+> n
+[ The dragon cage.                                       Score: 0  Moves: 46 ]
+This is a room where the magician likes to keep his pets. It has a
+lot of scratch marks and burn marks on the walls, and the
+furniture is strangely chewed.
+   To the west is a locked door.
+
+> e
+[ The main corridor.                                     Score: 0  Moves: 47 ]
+This is the main corridor of this part of the castle. The North
+wall is solid stone, with carvings of strange creatures on it.
+   An eldrich sword lies discarded on the ground.
+
+> s
+[ The castle foyer.                                      Score: 0  Moves: 48 ]
+This is the foyer of an imposing castle. South is an open drawbridge, North a corridor which goes off to the left. East is a small, comfortable-looking room.
+
+> s
+[ Outside the castle.                                    Score: 0  Moves: 49 ]
+To the North lies the castle, its many turrets poking towards the
+sky. Around it is a moat, filled with ... logs?
+   A beautiful white horse is prancing about.
+   An open drawbridge invites you to ENTER the CASTLE.
+   Around the castle is a moat.
+
+> s
+[ The road.                                              Score: 0  Moves: 50 ]
+The road is long, and seems to go on forever. East is a small clearing, but West is dense forest.
+
+> s
+[ On the Road.                                           Score: 0  Moves: 51 ]
+This is the long, dusty road to the famous castle of the Weird
+Wizard. To the East are the terrible woods. To the West is a
+peasant's cottage.
+   A vast skeleton army is in your way!
+
+> cast spell
+[ Home!                                                  Score: 0  Moves: 51 ]
+The army of skeletons is turned into a small coral reef! This will be a hazard to travelers and a puzzle to geologists! Was the nullarbor once a giant skeleton army??
+
+After defeating the skeleton army, you ride triumphantly home. King Daddy is so impressed that he abdicates immediately and allows you to rule the kingdom!
+
+***** You have won! *****
+
+Your score is 0 (out of 0 possible).
+You have visited 19 locations (out of 21 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

@@ -1,0 +1,140 @@
+# WON at 217/254, the most this game allows. Score is dynamic: noun points only count while the
+# item is in scope, and six point items must be used up on the way (ticket 207 -2, punched ticket
+# 208 -15, money -3, battery -10, soda -5 (heat death without it), fish -2 = 37).
+
+
+open mailbox
+get ticket
+get letter
+read ticket
+ne
+get lamp
+sw
+turn doorknob
+e
+get money
+w
+w
+dial phone
+give driver money
+show ticket
+n
+ne
+n
+e
+s
+e
+n
+n
+get puncher
+punch ticket
+n
+w
+insert ticket
+pull lever
+i
+e
+give attendant
+ne
+get battery
+z
+z
+z
+z
+fix robot
+look
+n
+z
+z
+z
+z
+z
+talk scientist
+s
+dig sand
+e
+climb tree
+w
+n
+e
+d
+get fish
+get knife
+u
+w
+move rock
+d
+light match
+drink soda
+n
+n
+e
+s
+s
+play flute
+drop fish
+kill metan with knife
+get knife
+ne
+talk man
+n
+w
+get gun
+e
+e
+n
+n
+get card
+read card
+magawyrdy
+talk droid
+magawyrdy
+s
+s
+w
+z
+z
+z
+z
+z
+z
+z
+z
+z
+push button
+e
+n
+sleep
+z
+z
+z
+z
+z
+e
+e
+kill dog with knife
+get knife
+e
+get keycard
+kill ghost with gun
+get gun
+w
+w
+n
+sign name
+# Underground Cavern: axe is in the Cliff Cavern (sw); chopping the wood in the White Cavern
+# opens the way to the Secret Cavern, which leads se to Dr. Lexter's Metal Cavern.
+sw
+get axe
+ne
+e
+chop wood
+se
+# the keycard from the Burial Grounds opens the metal door (Chapter 5)
+insert keycard
+s
+# win: CMD 25 (turn dial in the Spatent Room)
+turn dial
+# one blank line for HIT ANY KEY, then quit at the restart prompt
+
+q

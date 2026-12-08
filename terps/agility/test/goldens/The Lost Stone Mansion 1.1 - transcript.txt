@@ -1,0 +1,704 @@
+
+Loading game...
+
+                     ╔═══════════════════════════════╗ 
+                     ║                               ║ 
+                     ║     The Lost Stone Mansion    ║ 
+                     ║         (Version 1.1)         ║ 
+                     ║                               ║ 
+                     ║        by Paul Merkley        ║ 
+                     ║                               ║ 
+                     ║     Copyright 1991, 1992.     ║ 
+                     ║      All rights reserved.     ║ 
+                     ║                               ║ 
+                     ╚═══════════════════════════════╝ 
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                            THE LOST STONE MANSION
+
+You wandered into a deep valley while on a hiking expedition in the Tyrol of Germany.  The mountains became more formidable as you hiked, and soon the forest surrounded you.  As you meandered up a twisty trail toward what you hoped would be a way out of the imposing forest, you saw a flagstone path leading through a thick stand of cedars and cypresses.  Was there a dwelling nearby?
+
+Cautiously making your way along the stone path, you noticed a structure. A massive, dark stone mansion with prominent woodwork sat perched ahead of you. The strange inhabitance was surrounded by a circle of enormously tall cypresses extending vertically for hundreds of feet.  You gazed up at the dark verdant evergreens, then plodded up the monumental porch stairway and rapped on the huge iron knocker on the front door.
+
+No one answered, so you opened the door with a deafening creak!  Inside, you found a stone entryway, a bookcase, and a large ancient chair.  As you walked past the chair, you found yourself well into the entryway.  Suddenly, the great door slammed shut with a deep thud!  Whirling around, your eyes adjusting to the subdued light, you noticed a large single stone set into the wall of the entryway.  The stone seemed to be a narrow secret doorway, normally hidden by the bookcase now moved aside.  You then pushed upon the stony door.  Using your whole weight, you succeeded in opening it -- and passing through the strange doorway, you now stand in a long dark hallway.
+
+     The secret stone door just closed behind you with a soft thud.
+
+[Press any key...]
+
+[ Hallway                                                 Score: 0  Moves: 0 ]
+You are in a secret hallway of an ancient mansion.  Gossamer gently floats in the stale air, thick tufts of cobwebs clinging eerily to several old paintings.  There are five large portraits on each of the long walls.  The oil paintings all have large ornate gilded frames, a couple of them cracked and splintered.  All that's left of the images in the paintings are shadowy figures in showy outfits.  You can't even make out the features.
+
+To the north is a large, heavy door, slightly open.  A cool blue light shimmers from behind the door.  You hear a slow creaking sound.
+
+   You see a powerful-looking flashlight.
+   A small sign is located near a highly decayed painting. You see a stone door set into the wall.  It is closed.
+
+> get flashlight
+[ Hallway                                                 Score: 0  Moves: 1 ]
+You pick up the powerful flashlight.
+
+> turn on flashlight
+[ Hallway                                                 Score: 0  Moves: 2 ]
+The flashlight is now on.
+
+> read sign
+[ Hallway                                                 Score: 0  Moves: 3 ]
+Ah, bligger and sligger, my lost arrow figure, Venture forth you must, in this land of much dust, Pull forth with your might, all the land's offers bigger, And find, take the treasure, before you are crushed.
+
+Ah, shigger and fligger, my lost arrow fire. Come--venture you must, to a land of much dust, To a time immemorial, a place undecipherable, A very fine journey of fine, ornate treasure.
+
+> n
+[ Yarn-spinning room                                     Score: 20  Moves: 4 ]
+This tiny circular room has a ceiling that seems endless.  Looking up, you see more cobwebs lining the dark wooden walls.  The gossamer webs slowly waft in the warm stuffy air of the room.  The ceiling rises fifty feet to a tiny window in the center of a highly ornamented and sculpted wooden ceiling. Swirls of curving shape adorn the woodwork--an earmark of mansions from the romantic era.
+
+In a corner of the scuffed wooden floor of the room sits an ancient spinning wheel, having bits of fabric (probably cotton) attached.  At the other end of the crude machine, string-like cords are wrapped around a large spool. You try to imagine the finished product from such a wheel.
+
+To the north is an open doorway--only four feet high and narrow, as well. To the west is a larger doorway, open only a crack and revealing bright light.
+
+   You see clear water in a glass.
+   You notice a hard stick.
+   A quick, hairy bat emerges from the corner, fluttering and hovering near you.
+
+> get stick
+[ Yarn-spinning room                                     Score: 20  Moves: 5 ]
+You pick up the hard stick.
+
+> get water
+[ Yarn-spinning room                                     Score: 20  Moves: 6 ]
+You pick up the clear water.
+
+> kill bat with stick
+[ Yarn-spinning room                                     Score: 20  Moves: 7 ]
+You kill the bat; it vanishes in a cloud of red smoke.
+
+> n
+[ Tubroom                                               Score: 220  Moves: 8 ]
+You are in a giant tubroom, where a mock roman bath stands in front of you.  Marble and carved onyx, the tub is empty as you look in.  Amazingly, a wooden trapdoor is clearly visible on the bottom of the tub.
+
+To the north is a partially-open door.  To the east is a small door. Venture you must!
+
+A richly-hued brown mahogany jewelbox is visible to you. A short dagger is visible.  The S-shaped blade indicates great age. A rank, hairy beast scurried out of the room and disappeared.
+
+> get dagger
+[ Tubroom                                               Score: 220  Moves: 9 ]
+     Suddenly you hear a slow creaking sound ....
+
+You pick up the short dagger.
+
+> get jewelbox
+[ Tubroom                                              Score: 220  Moves: 10 ]
+You pick up the mahogany jewelbox.
+
+> open jewelbox
+[ Tubroom                                              Score: 270  Moves: 11 ]
+A piercing shriek echoes through the rooms of the mansion, reverberating through dark vaults underground.
+
+You have opened the jewelbox.
+Inside, you see the following:
+   sterling earrings
+
+> open trapdoor
+[ Tubroom                                              Score: 270  Moves: 12 ]
+You have opened the trapdoor.
+Inside, you see the following:
+   A metal slide descends from the bottom of the bathtub. (Inside wooden
+trapdoor)
+
+> look
+[ Tubroom                                              Score: 370  Moves: 13 ]
+You opened the trapdoor, getting a splinter from the rough wood, and looked down.  You see that a metal slide disappears into darkness.
+
+You are in a giant tubroom, where a mock roman bath stands in front of you.  Marble and carved onyx, the tub is empty as you look in.  Amazingly, a wooden trapdoor is clearly visible on the bottom of the tub.
+
+To the north is a partially-open door.  To the east is a small door. Venture you must!
+
+A metal slide descends from the bottom of the bathtub. (Inside wooden trapdoor) You see a marble. A rank, hairy beast scurried out of the room and disappeared.
+
+> get marble
+[ Tubroom                                              Score: 370  Moves: 14 ]
+You pick up the small marble.
+
+> n
+[ Moving room                                          Score: 360  Moves: 15 ]
+You've entered a room that blows your mind!  It turns, slowly but decidedly, to the east.  As you stepped onto the shiny, laminated wooden floor, you nearly fell, but quickly regained balance.  Now, you observe that the walls remain fixed while you begin to turn!  The moving room now speeds up.  Dizzily, you see a doorway, barely open, opposite the door you came in. You know that door is on the north wall, then.
+
+Now the room speeds more and begins to vibrate, as though it may tear itself apart.  You must do something fast!  You begin to feel disoriented and the walls begin to blur.
+
+> n
+[ Private library                                      Score: 410  Moves: 16 ]
+You've entered a small second library.  Shelves and shelves of dark books adorn the walls and extend to the ceiling.  A black, tiny ladder leans against the rails on the east wall.  Archaic hardcover books fill the bookshelves, and raised ornamentation protrudes from the leather spines on many of the books.
+
+     Doors lead to the north, to the east, to the southeast, and to the south.
+
+   You clearly see a large black key.
+
+> get key
+[ Private library                                      Score: 410  Moves: 17 ]
+Your heart races as you hear low heavy breathing somewhere nearby ....
+
+You pick up the black key.
+
+> n
+[ Wax room                                             Score: 510  Moves: 18 ]
+You've entered a large room filled with many curios and unusual Medieval mechanical devices.  Most notable, though, are the half dozen wax figures standing throughout the room.  The figures, clad in various colorful Renaissance clothing, seem somehow familiar....
+
+Now you see a monstrous looking glass with heavy wooden ornamentation. The looking glass draws you near.  As you gaze into the mirror, you feel strangely mesmerized....  Your face appears as wax--yes, wax--like the figures in the room.  You peer closer.  The light and colors in the room seem to change as you gaze into the mirror.  The glass seems to disappear, and you see yourself--a waxy image of yourself--in another world, floating and looking back at yourself.  You want to reach out, touch the image ....
+
+   The looking glass shimmers with eerie light from across the room.
+
+> touch mirror
+[ Cylindrical room                                     Score: 510  Moves: 19 ]
+You reach toward the glass to try to touch the strange image of yourself beyond.  Your hand moves right through the glass, touching nothing, entering that other world.  There is your reflection, and your hand touches it!  All at once the image loses its waxy look, and you see your own startled surprise. But your arm is drawn into the void, the other world.  You are pulled toward the image.  Your whole arm gets sucked inside, then your body!  You fall through the portal that seemed to be a looking glass but is actually some sort of doorway.
+
+Forward, tumbling you go, in slow motion into a place of complete stillness.  You fall through the looking glass, drifting, in a white opaque space, for seconds.  The image of yourself is falling, too, but not in the reverse image of you!  Instead, the image has become another body, twisting in a motion completely unlike yours!  Light flashes several times, and you think you hear something ....
+
+You arrived in a flash in a very tall, cylindrical room.  Looking up, you see that the room extends for dozens of feet to darkness.  Yet, the room is only six or seven feet across!  The walls are made of a slick, tightly laminated wood.  As you wonder how you arrived here with no visible entry, you notice many exits.  Spaced evenly around the cylinder are oval openings as tall as you, but very narrow.  You will have to squeeze through.
+
+   You see a sizable needle on the floor.
+
+> look
+[ Cylindrical room                                     Score: 510  Moves: 20 ]
+You arrived in a flash in a very tall, cylindrical room.  Looking up, you see that the room extends for dozens of feet to darkness.  Yet, the room is only six or seven feet across!  The walls are made of a slick, tightly laminated wood.  As you wonder how you arrived here with no visible entry, you notice many exits.  Spaced evenly around the cylinder are oval openings as tall as you, but very narrow.  You will have to squeeze through.
+
+   You see a sizable needle on the floor.
+
+> get needle
+[ Cylindrical room                                     Score: 510  Moves: 21 ]
+You pick up the ornate needle.
+
+> n
+[ Vortex                                               Score: 510  Moves: 22 ]
+Stumbling from a journey through dark blue light, you finally managed to pass through a short hallway, which abruptly became a corridor of wet rock!  The light grew dimmer.  You became dizzy.  You felt a rush of wind.
+
+You travelled for some time through a twisty, jagged stone passageway that kept cutting and bruising you as you bumped against protruding sharp stones from the ancient wet stone walls.  The corridor became darker and darker, and you now stand in a grotto lit by a single candle.  Drops of water keep hitting you on the head.  You smell a corpse but don't see it.
+
+Tiny tunnels seem to leave the grotto at eight points.  As you near the shafts, you hear a distinct humming sound emanating from the tunnels. As you look into one of them, you see that it lights up--a pale electric blue.  Could these small tunnels be time warps?  The humming intensifies.  As you crouch even closer to a tunnel, you see that it glows even brighter.  You feel a wind.  Dare you step through one of these phenomenal entrances?  You can see nothing in the tunnels but a misty blue.
+
+> n
+[ Art room                                             Score: 560  Moves: 23 ]
+     You notice a repugnant odor lingering in the air -- rotten eggs?
+
+You've entered a room filled with sculptures, paintings, and art of all types.  The sculptures portray clear erotic images--highly graphic images! You look around and notice the details.  A hundred Victorian, soft erotic paintings adorn all the walls.
+
+     Doors lead in some directions.
+
+On the near wall, seemingly-fresh, is a message crudely written in blood. A wall safe is visible from behind a cockeyed painting.
+
+> look
+[ Art room                                             Score: 560  Moves: 24 ]
+You've entered a room filled with sculptures, paintings, and art of all types.  The sculptures portray clear erotic images--highly graphic images! You look around and notice the details.  A hundred Victorian, soft erotic paintings adorn all the walls.
+
+     Doors lead in some directions.
+
+On the near wall, seemingly-fresh, is a message crudely written in blood. A wall safe is visible from behind a cockeyed painting.
+
+> read message
+[ Art room                                             Score: 560  Moves: 25 ]
+     Leopard is deadly -- I'm bleeding from neck -- ducats are in safe.
+                            --Gunther
+
+> unlock safe with black key
+[ Art room                                             Score: 560  Moves: 26 ]
+You hear a low hissing sound in the distance, like the sound of a very large cat ....
+
+You unlock the safe with the key.
+
+> open safe
+[ Art room                                             Score: 760  Moves: 27 ]
+You have opened the safe.
+Inside, you see the following:
+   There are gold ducats here.
+   A small Chinese treasure chest is visible.
+
+> look in safe
+[ Art room                                             Score: 760  Moves: 28 ]
+A large wall safe is clearly visible from behind a painting.  You place the huge painting on the floor to reveal the safe.  The safe is a black metal structure, having both a combination dial and a key slot.
+
+Which contains:
+   There are gold ducats here. A small Chinese treasure chest is visible.
+
+> unlock chest with needle
+[ Art room                                             Score: 760  Moves: 29 ]
+You unlock the chest with the needle.
+
+> open chest
+[ Art room                                            Score: 1660  Moves: 30 ]
+You have opened the chest.
+Inside, you see the following:
+   A long metal key is here.
+
+> search chest
+[ Art room                                            Score: 1660  Moves: 31 ]
+You see a small cylinder attached to the inside of the Oriental chest. It rises vertically from the corner of the inside floor of the chest.  The cylinder is clearly mounted to the floor of the chest.
+
+> put marble in cylinder
+[ Art room                                            Score: 4060  Moves: 32 ]
+A small panel suddenly slides open to the side of the Chinese chest. You hear a faint whirring sound.  The panel is on the outside of the chest, which puzzles you.  Before you can contemplate further, a shimmering golden tray slides out from the panel.  The tray clicks to a stop.
+
+> examine tray
+[ Art room                                            Score: 4060  Moves: 33 ]
+Three items sit on the golden tray:  a white-gold coin, a folded piece of paper, and a white-gold cylinder.  The cylinder is on its side.
+
+> get all
+[ Art room                                            Score: 4060  Moves: 34 ]
+You pick up the white-gold cylinder.
+You pick up the folded paper.
+You pick up the gleaming coin.
+
+> drop water
+[ Art room                                            Score: 4060  Moves: 35 ]
+You drop the water.
+
+> get long key
+[ Art room                                            Score: 4060  Moves: 36 ]
+You pick up the long key.
+
+> n
+[ Passage                                             Score: 3510  Moves: 37 ]
+You stand on the hard stone floor of an underground passageway.  By using your flashlight, you notice the walls are only seven feet high and the passage is only three feet wide--quite narrow.  Two dead sewer rats appear to the south.  To the north the passageway darkly extends.  You hear dripping sounds, probably water. The sounds echo in the underground corridor.  As you look around, you notice a small rivulet of dirty liquid running down the side of the clammy wall in front of you.
+
+You realize that the passageway extends north and south as you stand near the stairway.  You must either venture through the passage, or go back up the stairway--a long winding climb.
+
+   Not far from you is a small crossbow.
+   A lithe, rapidly-moving leopard appears from up the corridor.
+
+> get crossbow
+[ Passage                                             Score: 3510  Moves: 38 ]
+You pick up the pistol-size crossbow.
+
+> fire crossbow to leopard
+[ Passage                                             Score: 3610  Moves: 39 ]
+You fire the crossbow at the leopard.  You hear a quiet "thump" -- the sound of the small arrow as it pierces the body of the leopard.  Nothing happens for a moment, then the leopard shrieks in agony.  It moves in a few quick frenzied movements, then collapses.  You hear a final death rattle in the leopard's throat, then it dies and lies motionless!
+
+> n
+[ Bedroom                                             Score: 3620  Moves: 40 ]
+     As you entered the room, the opening by which you came slammed shut.
+
+You are standing in a rough-hewn bedroom, which is quite a shock to find in the underground area.  All the underground area smells like a clammy, moist cave on a coast near the ocean.  You seem to even smell saltwater.
+
+A rusted brass bed stands in the corner, straw coming out of the mattress.  An end table stands next to the bed; a candle burns on the end table
+
+     A door is open to the west.
+
+A single candle sits in a short brass candlestick on the end table. (Providing light)
+
+   You see a dark book.
+
+> get book
+[ Bedroom                                             Score: 3620  Moves: 41 ]
+You pick up the dark book.
+
+> w
+[ Pink room                                           Score: 3720  Moves: 42 ]
+You've stepped into a very strange room.  Roughly ten feet by ten feet, there are four doors--one in the center of each wall.  The whole room is lit by a light you cannot locate!  That is, the room just seems to emanate its own light, from nowhere in particular!  The room is all one color--shocking pink!
+
+     You see a couple of open doors.
+
+   A sturdy bow and a quiver of twelve arrows are visible.
+
+> get bow
+[ Pink room                                           Score: 3720  Moves: 43 ]
+For a fraction of a second after you entered the room, you caught a glimpse of someone quickly leaving through the north doorway!
+
+You pick up the sturdy bow.
+
+> n
+[ Ice room                                            Score: 3920  Moves: 44 ]
+For a fraction of a second after you entered the room, you caught a glimpse of someone quickly leaving through the north doorway!
+
+You've stepped into a room that has melting ice blocks all over the floor!  These blocks are about five feet square, but one is nine feet long, and four feet thick.  You can see the blurry image of a man inside!  All you can tell is that he's lying there, inside the ice block, with his head cut off!
+
+Pools of water cover most of the room's floor.  A plank is off the wall to the north.  You might be able to squeeze through it.  On the western wall, you notice a doorway five feet up the wall.  The door is closed, but you might be able to open it and jump up to it to get through.
+
+You can barely believe it, but you see a small gold brick. You discern a compact battle sword, with sheath and belt.
+
+> get sword
+[ Ice room                                            Score: 3920  Moves: 45 ]
+A thin, lithe leopard approaches rapidly, stalking you!  For a brief moment, it freezes in its tracks.  A look of recognition seems to flash across its face, and it almost appears friendly.
+
+Suddenly, the big cat comes toward you again, eyes flashing.  Perhaps the crossbow might kill it or wound it.  Now the big cat comes nearer, ready to break into a run and pounce on you!
+
+You pick up the battle sword.
+
+> get brick
+[ Ice room                                            Score: 3920  Moves: 46 ]
+You pick up the gold brick.
+
+> fire crossbow to leopard
+[ Ice room                                            Score: 4020  Moves: 47 ]
+You fire the crossbow at the leopard.  You hear a quiet "thump" -- the sound of the small arrow as it pierces the body of the leopard.  Nothing happens for a moment, then the leopard shrieks in agony.  It moves in a few quick frenzied movements, then collapses.  You hear a final death rattle in the leopard's throat, then it dies and lies motionless!
+
+> w
+[ Kitchen                                             Score: 4020  Moves: 48 ]
+You've entered a kitchen, full of rat-eaten bulk canvas bags of wheat, rice, oats and other grains.  There seems to be a bad smell--an omen?
+
+A rattlesnake rises from its slumber and shakes its rattles as it coils up! A foul-smelling, animated corpse appears, thrusting its arms toward you.
+
+> kill rattlesnake with sword
+[ Kitchen                                             Score: 4020  Moves: 49 ]
+You kill the rattlesnake; it vanishes in a cloud of red smoke.
+
+> fire bow to corpse
+[ Kitchen                                             Score: 4120  Moves: 50 ]
+You quickly aim the bow and fire at the corpse.  You hear a loud "thump" -- the sound of the large arrow as it pierces the corpse's body. The corpse stops in its tracks.  Its arms flail blindly at the air for a moment, then the smelly corpse collapses.  You hear a final death rattle in the corpse's throat, then it dies and lies utterly motionless!
+
+> n
+[ Pantry                                              Score: 4020  Moves: 51 ]
+You hear a low hissing sound in the distance, like the sound of a very large cat ....
+
+You moseyed north from the kitchen into a small storage room, where you noticed the grill to an air duct at your feet.  A cool breeze wafts from the duct across your arms and face.  The grill is definitely on hinges and is slightly open.
+
+Shelves of canned goods fill the room.  On the floor lie more bags of flour, sugar and the like.  In the corner, it appears as though someone violently opened several cans of food, leaving a heap of rotting, decaying food matter.
+
+A trail of blood seems to lead through the room and into the air duct, on the north wall.
+
+   You notice a sizable torch.
+   The grill is designed to be attached to the air duct.
+
+> open grill
+[ Pantry                                              Score: 4120  Moves: 52 ]
+You open the metal grill to the air duct.  It quietly creaks on its hinges -- then falls to the floor with a clang!  You look around, surprised at the great noise the grill made, wondering if anyone heard you.
+
+Now you look inside the air duct ....  A gentle subterranean draft emanates from the air shaft.  The dark tunnel looms in front of you, almost beckoning ....
+
+> n
+[ Crawlway                                            Score: 4120  Moves: 53 ]
+You are in a crawlway, and the grill to the air duct is nearby, to the south.  Crawling in near-darkness, you continue anyway....  A breeze wafts through the crawlway.  Pale light illuminates the shaft.  The duct continues to the north.  Undecipherable hieroglyphics adorn the wall in a few places.
+
+> n
+[ Winding crawlway                                    Score: 4120  Moves: 54 ]
+You continued crawling through the dark passageway.  As you now continue, the passage becomes more narrow, darker, and more breezy.  The way begins to curve and twist dramatically.
+
+   Scurrying down the crawlway, glancing into you, races a sizable sewer rat.
+
+> n
+[ Dangerous crawlway                                  Score: 4120  Moves: 55 ]
+You find yourself crawling through a low, winding passage.  You have been maneuvering in the darkness for quite awhile.  The crawlway, quite narrow, alternates between upward and downward slopes, also bending right and left in a furious pattern.  Suddenly appearing to your left in the dim light is a smaller passageway leading into darkness.  The main tunnel continues winding ahead.
+
+> n
+[ Tortuous crawlway                                   Score: 4170  Moves: 56 ]
+The crawlway is hard to navigate through at this point.  It meanders left and right and up and down.  Sometimes the slope is so steep you slide down on mossy slime, while ascending some slopes is nearly impossible.
+
+Suddenly, above you, you see a dark ladder ascending vertically.  You also notice a plastic bag over to one side of the crawlway.
+
+> get bag
+[ Tortuous crawlway                                   Score: 4170  Moves: 57 ]
+You pick up the plastic bag.
+
+> open bag
+[ Tortuous crawlway                                   Score: 4270  Moves: 58 ]
+You have opened the bag.
+Inside, you see the following:
+   surgical gauze
+
+> u
+[ Closet                                              Score: 4270  Moves: 59 ]
+You've entered a musty old closet.  You bump into several old heavy coats and other decaying clothes.
+
+> s
+[ Wax room                                            Score: 4320  Moves: 60 ]
+You've entered a large room filled with many curios and unusual Medieval mechanical devices.  Most notable, though, are the half dozen wax figures standing throughout the room.  The figures, clad in various colorful Renaissance clothing, seem somehow familiar....
+
+Now you see a monstrous looking glass with heavy wooden ornamentation. The looking glass draws you near.  As you gaze into the mirror, you feel strangely mesmerized....  Your face appears as wax--yes, wax--like the figures in the room.  You peer closer.  The light and colors in the room seem to change as you gaze into the mirror.  The glass seems to disappear, and you see yourself--a waxy image of yourself--in another world, floating and looking back at yourself.  You want to reach out, touch the image ....
+
+   The looking glass shimmers with eerie light from across the room.
+
+> w
+[ Ballroom                                            Score: 4270  Moves: 61 ]
+You walked through an archway into a magnificent ballroom!  The polished floors, the ceiling, the chandeliers--all tell of a glorious era in formal dancing.  As you walk through the monumental room, you take in the architectural wonders--the indoor columns, the domed ceilings.  Your feet click as you walk upon the polished marble.
+
+The archway by which you came is behind you, to the east.  A very wide archway extends also to the north into another room.  Columns support the arch.  A smaller archway (with only two columns) extends directly in front of you into yet another public room.
+
+> w
+[ Billiards room                                      Score: 4570  Moves: 62 ]
+My friend, you just wandered into the Billiards room.  Three tables are in place, but one stands out from the rest.  It is lavish, very ornate, and definitely impressive.
+
+This is a comfortable room, with side chairs and a wet bar.  The arch extends to the east, back into the Ballroom.  You notice a narrow hatchway in the south wall, flush with the wall.  This is a secret door, made visible only by the fact that someone pushed away a massive billiards cabinet.
+
+   You see an enormous diamond glittering here.
+
+> get diamond
+[ Billiards room                                      Score: 4570  Moves: 63 ]
+You pick up the enormous diamond.
+
+> s
+[ Private vault                                       Score: 4670  Moves: 64 ]
+You squeezed through the hatchway and you are now in some sort of private chamber.  As you look around, you realize that it is some form of vault.  The walls are slick, unadorned, and thick.  It appears to be both soundproof and blastproof.  Two oil lamps are fastened to each of two walls.  You notice a large wheel mounted on one wall.  The wall seems to be made of a very strong metallic alloy.
+
+A very small square doorway is at the lower end of one corner of a wall. You could possibly army crawl through it.
+
+   You see an Ace elastic bandage.
+
+> get bandage
+[ Private vault                                       Score: 4670  Moves: 65 ]
+You pick up the elastic bandage.
+
+> sw
+[ Cemetery                                            Score: 4670  Moves: 66 ]
+Passing through the small crawlway, you found yourself leaving the mansion.  You now stand up, brushing off your clothes.  You are standing in loose topsoil--dirt--as you gaze at the horrific sight before you.  Stretching for hundreds of feet in what seems like all directions, is an ancient cemetery.  Wrought-iron gratings and black iron pickets surround tombstones from a bygone era.  The air is damp.
+
+A large crypt stands not far from you.  You see in the dim light down the hill from you an open grave.  A pile of dirt remains heaped next to the open grave.
+
+> s
+[ Drop off                                            Score: 4670  Moves: 67 ]
+You dropped through the darkness, much to your surprise!  With a deafening "sploosh," you hit brisk water.  In your panic and the pain of dropping twenty feet to water, you floundered in the icy underground stream.  Finally, you surfaced and gasped for air.
+
+Candles flicker and illuminate a deep subterranean cavern.  These candles are set into the rock of the cave walls--roughly spaced about ten feet apart.  You see rough rock for a ceiling, and you notice a hole directly above you as you tread water.  Maybe you dropped through it.
+
+You look for a safe shore.  Finding an open area, you head directly toward it.  You pull yourself up on a low rock at the underground stream's shore.  Next to you in the shadows is a rowboat!  You move toward it, starting to get chilled.  In the bottom of the boat is a blanket.  You use it to warm yourself, then get in the boat.  Pushing out from shore, you use the oar. You may row upstream or down, because the current is slow.
+
+> n
+[ Underground river                                   Score: 4670  Moves: 68 ]
+You are floating in an underground river in a small boat.  The current is not harsh, but it definitely pulls you downstream.  Your craft gently rides the slow current.
+
+> s
+[ Rapids                                              Score: 4670  Moves: 69 ]
+You've headed down the underground river, and now rapids sound close! The rushing water grows louder, and the small boat moves swifter.  If you turn the craft around now, and paddle upstream, you might escape the rapids. There is no shore, only cliffs leading to the rock ceiling.  The river, the rocks, and the ceiling all narrow into a gorge.  The river is turning into an underground tunnel.  There is no telling which direction is upstream!
+
+> s
+[ Rushing rapids!                                     Score: 4670  Moves: 70 ]
+The rapids are nearer!  The water is rushing and the river is narrowing! Your small craft lurches forward toward the rapids.  You might try to paddle upstream now.  Hurry!
+
+> s
+[ Roaring rapids!                                     Score: 4670  Moves: 71 ]
+You hear a great roar downstream!  The rapids have coalesced into a furious movement of churning water.  You find yourself rocking and swaying in the center of the funneling water, and your small craft creaks as it sways. It may still be possible to paddle upstream with all your might.  Hurry!
+
+> sw
+[ Boulders!                                           Score: 4670  Moves: 72 ]
+With great effort, you managed to get your craft to lurch to the side of the rapids.  You heard a tremendous bumping noise as you smashed into a submerged boulder.  The boat spun around and rocked from side to side, taking on water.  After losing your balance, you almost went overboard, but you somehow recovered.  The small boat bumped against several other rocks and boulders as it lunged forward.
+
+You feel as if the current has subsided a little, and the rushing sound is slightly muffled.  You must be in a small cove to the side of the gorge.
+
+> sw
+[ Inlet                                               Score: 4770  Moves: 73 ]
+Clacking against rocks, you succeeded in pushing through a small watery opening into a protected inlet.  The sound of the rushing water is quieter now, and you notice that the boat is gently moving from side to side, rather than rocking violently and nearly capsizing.  It appears as though you first made your way to a cove next to the gorge (where the many submerged boulders were), then pushed through a narrow channel into this more protected inlet.
+
+As your craft taps against a flat boulder rising out of the water, you realize that you could moor the boat here awhile and dry off.  It looks as though more rocks rise in the distance.  Perhaps you could even walk out of here, or sleep for awhile.
+
+> bandage gunther
+[ Inlet                                               Score: 6470  Moves: 74 ]
+You quickly apply the surgical gauze to the man's wounds.  Blood seems to be everywhere you turn.  The man groans in pain.  The gauze apparently is stopping the bleeding.  With great dexterity, you finish applying the necessary gauze, then wrap the man's neck with the Ace bandage.  Although the procedure is less than ideal, the elastic bandage appears to be holding the gauze tightly enough so that the bleeding has now stopped.  You make sure not to wrap the poor fellow too tightly, so he won't suffocate.
+
+Time passes...
+
+The man whispers, "Thank you for saving my life."  He looks over at you and gives you a weak smile.
+
+> n
+[ Vortex                                              Score: 6470  Moves: 75 ]
+Stumbling from a journey through dark blue light, you finally managed to pass through a short hallway, which abruptly became a corridor of wet rock!  The light grew dimmer.  You became dizzy.  You felt a rush of wind.
+
+You travelled for some time through a twisty, jagged stone passageway that kept cutting and bruising you as you bumped against protruding sharp stones from the ancient wet stone walls.  The corridor became darker and darker, and you now stand in a grotto lit by a single candle.  Drops of water keep hitting you on the head.  You smell a corpse but don't see it.
+
+Tiny tunnels seem to leave the grotto at eight points.  As you near the shafts, you hear a distinct humming sound emanating from the tunnels. As you look into one of them, you see that it lights up--a pale electric blue.  Could these small tunnels be time warps?  The humming intensifies.  As you crouch even closer to a tunnel, you see that it glows even brighter.  You feel a wind.  Dare you step through one of these phenomenal entrances?  You can see nothing in the tunnels but a misty blue.
+
+   Gunther is with you.
+
+> ne
+[ Sandy beach                                         Score: 6480  Moves: 76 ]
+You plod along the sand of an underground shore, crunching with wet shoes now.  Candles are in the distance, as well as the water and the boat.  Now you see something to the north.  It's a grass hut with smoke rising from the top, through a vent.  You hear noises inside.
+
+   You see a small torch.
+   Gunther is with you.
+
+> get torch
+[ Sandy beach                                         Score: 6480  Moves: 77 ]
+You pick up the small torch.
+
+> s
+[ Sandy beach                                         Score: 6480  Moves: 78 ]
+A thin, lithe leopard approaches rapidly, stalking you!  For a brief moment, it freezes in its tracks.  A look of recognition seems to flash across its face, and it almost appears friendly.
+
+Suddenly, the big cat comes toward you again, eyes flashing.  Perhaps the crossbow might kill it or wound it.  Now the big cat comes nearer, ready to break into a run and pounce on you!
+
+The leopard blocks your way.
+
+> fire crossbow to leopard
+[ Sandy beach                                         Score: 6580  Moves: 79 ]
+You fire the crossbow at the leopard.  You hear a quiet "thump" -- the sound of the small arrow as it pierces the body of the leopard.  Nothing happens for a moment, then the leopard shrieks in agony.  It moves in a few quick frenzied movements, then collapses.  You hear a final death rattle in the leopard's throat, then it dies and lies motionless!
+
+> s
+[ Rowboat                                             Score: 6580  Moves: 80 ]
+You notice dark shadows across the way.  A sudden motion catches your eye as a large shape disappears from view ....
+
+Next to you in the shadows is a rowboat!  You move toward it, starting to get chilled.  In the bottom of the boat is a blanket.  You use it to warm yourself, then get in the boat.  Pushing out from shore, you use the oar.  You may row upstream or down, because the current is slow.
+
+   Gunther is with you.
+
+> n
+[ Underground river                                   Score: 6580  Moves: 81 ]
+You are floating in an underground river in a small boat.  The current is not harsh, but it definitely pulls you downstream.  Your craft gently rides the slow current.
+
+   Gunther is with you.
+
+> n
+[ Underground stream                                  Score: 6580  Moves: 82 ]
+You are floating in an underground river in a small boat.  The current is not harsh.  Your craft gently drifts along in the slow current.
+
+   Gunther is with you.
+
+> n
+[ Beach with hut                                      Score: 6680  Moves: 83 ]
+You moseyed up the river, which was north.  Entering a dimly lit clearing of water, you paddled toward shore.  You couldn't even see what was there, but now you do.
+
+You see a sandy beach and a dock.  You are on the western shore.  You tie the small boat to the dock and walk along the beach.  The cave wall is hundreds of feet away.  But to your left as you crunch through the wet sand is a structure--a hut.
+
+You near the grass hut.  Light is coming from inside.  You may open the door to your west--the grass door to the hut--or continue southwest on the beach, toward the cave wall.  Strange voices come from inside the hut.
+
+You see a single match in an open, ragged-looking matchbook. Gunther is with you.
+
+> get match
+[ Beach with hut                                      Score: 6680  Moves: 84 ]
+You pick up the ragged match.
+
+> light torch with match
+[ Beach with hut                                      Score: 6870  Moves: 85 ]
+The torch flares up for an instant, blinding you momentarily.  You hold the very flammable torch away from you, extending your arm.  Soon, the torch begins to burn less brightly and with less heat.  It illuminates the area quite well.
+
+> sw
+[ Cave                                                Score: 6870  Moves: 86 ]
+You found the cavern wall with the help of the flickering candles on the sides of the cavern wall.  (There are very few of them here.)  You noticed a strange shadow in the wall.  You moved toward it.
+
+The shadow is a cave!  You step inside, where you find there is one burning candle and the light is dim.  You continue exploring the cave.  At the far end, you see a dark passageway.  The passageway extends to the north.  Wait!  Now that you look more carefully, it appears as though two passageways lead to the north.
+
+A small shaft in the cave also extends above you.  It looks dark and difficult to climb the vertical tunnel.  The shaft is man-made.
+
+   You see a small candle.
+   A giant king cobra rises from its slumber and flashes its hood, hissing! Gunther is with you.
+
+> fire crossbow to cobra
+[ Cave                                                Score: 6870  Moves: 87 ]
+Fire doesn't take to as a preposition.
+
+> venture cave
+[ Dark cave                                           Score: 6880  Moves: 88 ]
+You ventured into the dark passage.  You had to stoop to get past a very low overhang of rock.  You moved past the rock overhang further into the cave.
+
+You are in a small cave with a low ceiling.  The walls are jagged, with several ledges and protruding rocks.  You see dirt and bones on the floor of the cave.  You can't see where some of the ledges lead.  They extend into darkness and shadow.
+
+You see a huge black panther crouch low and move toward you. Gunther is with you. The panther seems to be getting angrier.
+
+> fire bow to panther
+[ Dark cave                                           Score: 7080  Moves: 89 ]
+You fire the bow at the panther.  You hear a loud "thump" -- the sound of the large arrow as it pierces the panther's body.  The panther immediately shrieks in agony.  It moves in a few frenzied movements, hopelessly trying to pounce on you, then collapses.  You hear a final death rattle in the panther's throat, then it dies and lies utterly motionless!
+
+> n
+[ Concrete alcove                                     Score: 7180  Moves: 90 ]
+You are in a concrete alcove that extends north from a dark cave.  A small concrete archway leads south out of the alcove.  It is the archway that leads back into the dark cave.  The archway is quite narrow, made of solid concrete.  The alcove is a small rectangular room made of solid concrete.  The floor, ceiling, and walls are all concrete.  You see no windows.
+
+     A steel hatchway is visible on the concrete ceiling.
+
+You see a shiny steel ladder rising from the floor to the hatchway. Gunther is with you.
+
+> climb ladder
+[ Metal ladder                                        Score: 7280  Moves: 91 ]
+You climb the metal ladder.  Now you are perched at the top of the ladder, just below the metal hatchway.
+
+The ladder quickly vibrates like a taut wire as you hold the rungs and remain perched midair.
+
+   Gunther is with you.
+
+> unlock hatchway with long key
+[ Metal ladder                                        Score: 7280  Moves: 92 ]
+You unlock the hatchway with the key.
+
+> open hatchway
+[ Metal ladder                                        Score: 7480  Moves: 93 ]
+With great effort, you finally manage to get the heavy metal hatchway open.  It creaks on metal hinges as you open it.  You push on it.  It swings and crashes open, landing with a clang on the floor above.  There is now an opening directly above you.
+
+> enter hatchway
+[ Lost Stone Vault                                    Score: 8080  Moves: 94 ]
+You hoist yourself up through the hatchway.  It isn't easy, because the metal making up both the ladder and the hatch is damp and slick.
+
+You are in a vault with marble walls, a steel ceiling, and a concrete floor.  A steel hatch door is open on the floor at the south end of the room.  The vault is rectangular--roughly ten feet wide, fifteen feet long, and eight feet high.  There are no windows and no doors (other than the hatchway).  You see two straight-backed chairs against the far wall.
+
+   Gunther is with you.
+
+> search vault
+[ Lost Stone Vault                                    Score: 9580  Moves: 95 ]
+     You see a huge, shimmering gem nearby.
+     You see a glistening, dark pyramid over to the side.
+
+> get emerald
+[ Lost Stone Vault                                    Score: 9580  Moves: 96 ]
+You pick up the bright emerald.
+
+> put emerald in cylinder
+[ Lost Stone Vault                                    Score: 8780  Moves: 97 ]
+You find that the emerald slips perfectly into the golden cylinder and forms a tight fit.  There is no free play, but the gem is not jammed into the cylinder either.  It seems clear that the emerald was meant to go in the cylinder for some reason.
+
+> put cylinder in pyramid
+[ Entryway                                            Score: 7780  Moves: 98 ]
+You place the bright cylinder in the dark pyramid, being careful to slide it into the round opening located on the flat top.  The cylinder fits perfectly into the aperture, and you let it gently slide into the glossy dark pyramidal structure.  Before long, the cylinder slides deep into the pyramid and out of sight . . . .
+
+All of a sudden you hear a gentle humming sound.  The sound grows, and you notice a vibration filling the room, almost -- but not quite -- shaking the floor and walls.  The reverberation intensifies, and soon the dark pyramid begins to glow a deep ruby red.  The glow started at one tiny spot in the center of the structure, but soon spread throughout the pyramid.  Now the entire shape radiates a rich, mesmerizing crimson.  The beauty of the light and color knock you backward a step or two.
+
+The humming grows louder.  All at once a control panel lights up on the radiant pyramid.  You move toward it and crouch so you can see it.  The room fills with an intense red light and you shield your eyes.  It feels as though the vault were about to explode.
+
+In fear, you grope at the glowing indigo control panel on the pyramid. The ground begins to vibrate.  Hastily, you begin to punch at some of the strange buttons on the control panel.  You don't know what you're doing.  You simply try to stop the humming pyramid.  You touch a few more buttons.
+
+All at once, there is an almost silent roar of blinding crimson light and reverberation.  The flashing ruby light is etched on your eyes and brain.  You feel the light closing on you like several curling waves, then there is a jolt of what feels like electricity -- but there is no pain.  You feel a rush of cool, refreshing wind.  You feel as though you are falling, falling.  Then it is over.  Silence is all around you and within you.  Slowly, you open your eyes . . . .
+
+     Gunther is not here with you!  You don't know where he is!
+
+You find yourself quite surprised to be in a stone-lined entryway.  You see before you a heavy, large door at one end of the room.  You notice a bookcase pushed away from the wall and a single, ancient chair.  A large stone is set into one wall and would normally be hidden by the bookcase. The stone looks like a hidden doorway.
+
+> 
+
+> 
+
+> 
+
+> 
+
+> 
+
+> q
+[q -> quit]
+[ Entryway                                            Score: 9890  Moves: 98 ]
+     All is quiet -- almost too quiet . . . .
+
+Time passes...
+     All you know for sure is that ...
+
+You're carrying:
+   powerful flashlight (Providing light)
+   dark book
+   plastic bag
+   ornate needle
+   black key
+     Slowly turning around, your eyes adjusting to the subdued light, you
+notice a large single stone set into the wall of the entryway.  As you walk
+past the chair, you find yourself gazing at the single stone.
+
+Wait a minute!  You've been here before!  At the end of the entryway is a heavy, closed door -- the front door, of course!  You're back where you started from -- right inside the entryway to the Lost Stone Mansion!
+
+There is another flash of light and you whirl around to see the crystal pyramid beam into the corner!  Then Gunther beams into the room, blinking hard and looking around in a confused state.  The pyramid glows with a red color, but you notice that the color is rapidly fading.  A faint spot of red briefly glows in the center of the pyramid, but is soon gone.  Now the pyramid is back to its original crystalline black, like obsidian.
+
+You're carrying:
+   powerful flashlight (Providing light)
+   dark book
+   plastic bag
+   ornate needle
+   black key
+     You hear a soft whirring sound, and notice the white-gold cylinder rising
+out of the top of the pyramid!  It clicks to a stop.  You see the tip of the
+bright emerald inside the cylinder.  The emerald is the Lost Stone!  You have
+found the great secret of The Lost Stone Mansion!
+
+Gunther looks over at you with a big grin and howls with delight!  "You did it!" he shouts.  He gives you a bear hug.  "Hooray!"  Gunther yells. "You saved us!"  A broad grin slowly spreads across your face.
+
+***** You have won! *****
+
+Your score is 9890 (out of 12000 possible). You have visited 41 locations (out of 77 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

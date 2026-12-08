@@ -1,0 +1,1171 @@
+
+Loading game...
+
+                        The Theatre Of The Sensible
+                                 presents:
+                               A BLOODY LIFE
+
+                             A Day In The Life
+                        Of An Unfortunate Physician
+                                 Caught Up
+                              In A Soap Opera
+
+                      Written, Directed and Produced
+                                    by
+                     Quentin.D.Thompson and associates
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Life has been kind of strange these days....you can't
+really make out what the hell your hospital - sorry,
+Institute - is coming to. Reckless procedures, personal
+complications....even your own daughter is acting sort
+of fishy.
+Could it be that you, in fact, are the one to solve
+the mystery of this generalized unprofessional conduct?
+          --- HIT ANY KEY ---
+
+[ Entrance                                                Score: 0  Moves: 0 ]
+This is the entrance to the Richard Aloysius Thompson Honoris Institute of Oncology, Molecular Gastro-Enterology, Genetic Pathology, and a lot of other things strictly kept on paper. Incidentally, it's also where you work. The main gate leads north, and there is a sidewalk on either side of you.
+
+> n
+[ Lobby                                                   Score: 0  Moves: 1 ]
+This was pompously referred to by the Institute's (never call it
+a hospital, please) Managing Executive Director, Adolf.A.White,
+as "the central nervous system of this glorious building". Right
+now, however, it resembles the large intestine of a person with
+long-standing constipation. Rows and rows of boring people with
+extremely boring people hang around, looking more for attention
+than for carbamezapine. You can go any way you want.
+   Your office door leads off east into your own private haven.
+
+> unlock door
+[ Office                                                 Score: 15  Moves: 2 ]
+You slowly unlock the door and sidle into your office.
+
+You stare in horror at your office. Papers have been strewn all
+over the floor, disgusting Hero Coffee has been spilt all over the
+table - including the blotter that your cousin sent you from
+Namibia - and your favourite chair has capsized. You wonder what
+kind of sadistic jerk has done this.
+   Your favourite blotter, stained a bright blue, is lying here.
+
+> w
+[ Lobby                                                  Score: 15  Moves: 3 ]
+This was pompously referred to by the Institute's (never call it
+a hospital, please) Managing Executive Director, Adolf.A.White,
+as "the central nervous system of this glorious building". Right
+now, however, it resembles the large intestine of a person with
+long-standing constipation. Rows and rows of boring people with
+extremely boring people hang around, looking more for attention
+than for carbamezapine. You can go any way you want.
+   Your office door leads off east into your own private haven.
+
+> s
+[ Entrance                                               Score: 15  Moves: 4 ]
+This is the entrance to the Richard Aloysius Thompson Honoris Institute of Oncology, Molecular Gastro-Enterology, Genetic Pathology, and a lot of other things strictly kept on paper. Incidentally, it's also where you work. The main gate leads north, and there is a sidewalk on either side of you.
+
+> e
+[ East Sidewalk                                          Score: 15  Moves: 5 ]
+This part of the sidewalk encircling the Hospit....sorry,
+(500 expletives deleted) INSTITUTE continues further east,
+if you're interested. The view from here is magnificent ever
+since they cut down all those silly trees to make way
+for a huge office for the Director.
+   Look! Someone's dropped their thermostick here!
+
+> e
+[ End Of The Road                                        Score: 15  Moves: 6 ]
+End of the road. This is about as far as you're going to get on
+foot, though I suppose if you had a car you could drive on, far,
+far away, towards the big city lights. Northeast lies the
+Pharmacology Laboratory, if you're feeling suicidal. Otherwise,
+get back to where you came from
+   There is a red sign on a signpost here.
+
+> ne
+[ Institute of Pharmacology                              Score: 15  Moves: 7 ]
+This is the first part of the Pharmacology block, where medical
+representatives, visiting lecturers and hangers-on alike all
+wait for appointments, lectures or nothing in particular. It's
+currently empty - you wonder why - and there is a small table and chair
+where the receptionist (if (s)he were actually present) would
+probably sit. All around are benches; beyond a placard saying
+"TOXIC CHEMICALS - UNAUTHORIZED PERSONNEL PROHIBITED", there
+is a passage leading north into the rest of the block - but the
+building is closed for renovation, so don't try going north just
+to see what happens.
+   A small note is taped to the table.
+   There is a blue pill here. ( above the note )
+
+> get pill
+[ Institute of Pharmacology                              Score: 15  Moves: 8 ]
+You pick up the blue pill.
+
+> sw
+[ End Of The Road                                        Score: 15  Moves: 9 ]
+End of the road. This is about as far as you're going to get on
+foot, though I suppose if you had a car you could drive on, far,
+far away, towards the big city lights. Northeast lies the
+Pharmacology Laboratory, if you're feeling suicidal. Otherwise,
+get back to where you came from
+   There is a red sign on a signpost here.
+
+> w
+[ East Sidewalk                                         Score: 15  Moves: 10 ]
+This part of the sidewalk encircling the Hospit....sorry,
+(500 expletives deleted) INSTITUTE continues further east,
+if you're interested. The view from here is magnificent ever
+since they cut down all those silly trees to make way
+for a huge office for the Director.
+   Look! Someone's dropped their thermostick here!
+
+> w
+[ Entrance                                              Score: 15  Moves: 11 ]
+This is the entrance to the Richard Aloysius Thompson Honoris Institute of Oncology, Molecular Gastro-Enterology, Genetic Pathology, and a lot of other things strictly kept on paper. Incidentally, it's also where you work. The main gate leads north, and there is a sidewalk on either side of you.
+
+> n
+[ Lobby                                                 Score: 15  Moves: 12 ]
+This was pompously referred to by the Institute's (never call it
+a hospital, please) Managing Executive Director, Adolf.A.White,
+as "the central nervous system of this glorious building". Right
+now, however, it resembles the large intestine of a person with
+long-standing constipation. Rows and rows of boring people with
+extremely boring people hang around, looking more for attention
+than for carbamezapine. You can go any way you want.
+   Your office door leads off east into your own private haven.
+
+> n
+[ Main Corridor                                         Score: 15  Moves: 13 ]
+This is one of the principal arteries (ha, ha, nice medical pun there) of the Institute (whew, got it right this <expletive deleted> time), leading onto several units that aren't, for once, there for show. East is the Institute of Biochemical Obstetrics, West is the Centre for Robotic Bypass Surgery, and north is more of the same artery.
+
+> n
+[ Main Corridor (middle)                                Score: 15  Moves: 14 ]
+Still embolizing along the same artery, and looking for a place to impact,
+more buildings surround you; directly on either side of you are the
+Surgical Examination Hall (left) and Clinical Demonstration Auditorium
+(right); the Terminal Care and Neurology rooms lie to your northeast
+and northwest, and the doctors' lounge and the genetics department
+lie to your southeast and southwest. A staircase also leads up, but
+you're not exactly sure where.
+   Your daughter is sitting on one of the chairs, staring anxiously at you.
+
+> n
+[ Main Corridor (END)                                   Score: 15  Moves: 15 ]
+Yup, that's all there is to this corridor, Bill. Nothing interesting here except a plush carpet - and you hear a voice in the distance that, once again, chills your spine. The Cosmetic Surgery room lies northeast, and - ironically - the man who needs it the most, Director White, has HIS office directly opposite it. A staircase leads down.....hopefully, you think, into the dungeons of doom and not the Department of Hepatic Surgery.
+
+> d
+[ Basement                                              Score: 15  Moves: 16 ]
+The basement of the Institute (whew, got it right again!) is where the action is, like the basement in your house; you never know what you'll find there : trauma, myocardial infarction, obscure neurological lesions (Gimme! gimme!) or even the odd case of chicken pox. The wards lie to the south.
+
+> s
+[ Basement Corridor (north)                             Score: 15  Moves: 17 ]
+This segment of the corridor leads on to some of the less hallowed halls over here; the plain' ol' General Surgery ward east, the dispensary opposite, and even (heavens) a janitor's small cabinet southwest. The corridor continues further south, but it's barred off by a group of workmen installing a functional MRI apparatus in the Psychology unit.
+
+> e
+[ General Surgery                                       Score: 15  Moves: 18 ]
+When you say the word 'hospital ward', it immediately conjures up
+images, to the layman, of a gleaming-white, aseptic, and largely
+silent area, dedicated solely to scientific endeavours. But,
+what with visitors and nurses and what-not, the General Surgery
+ward looks more like an overcrowded community bedroom than anything
+else.
+   Amidst the rows of bandaged patients, an old lady catches your attention.
+
+> give pill to patient
+[ General Surgery                                       Score: 15  Moves: 19 ]
+You spend a few minutes talking to the patient and discover that she seems to be suffering from a rare neurological disorder.
+
+"And they said that parietal tractotomy, whatever that is, seems
+ to be the only cure, Doctor. It sounds rather nasty. What is it,
+ anyway?"
+
+You wonder which idiot has told her that, and remember that there are better cures....... Suddenly you remember the pill in your pocket.
+
+"Here, try this", you say.
+
+"What is it?", she asks, mildly.
+
+"An experimental remedy", you reply, tongue-in-cheek.
+
+"Goody! I've always wanted to be a guinea-pig", she says. "Down it goes!"
+
+Within a few minutes all her symptoms seem to be relieved; but not as relieved as you are.
+
+"You're a nice chap, Doctor", she says. "Unlike that nasty intern who came and shook me up this morning. Why, he doesn't even leave the place clean! He dropped this piece of paper right here, and didn't even bother to pick it up! It isn't even a proper letter, if you ask me."
+
+With an indignant look she takes out a folded piece of paper, smoothes it out, and puts it in front of you. You thank her.
+
+"Any time, Doc", she says cheerfully. "Any time. Just tell your boys to be a bit cleaner next time."
+
+> get message
+[ General Surgery                                       Score: 15  Moves: 20 ]
+You pick up the e-mail message.
+
+> w
+[ Basement Corridor (north)                             Score: 15  Moves: 21 ]
+This segment of the corridor leads on to some of the less hallowed halls over here; the plain' ol' General Surgery ward east, the dispensary opposite, and even (heavens) a janitor's small cabinet southwest. The corridor continues further south, but it's barred off by a group of workmen installing a functional MRI apparatus in the Psychology unit.
+
+> n
+[ Basement                                              Score: 15  Moves: 22 ]
+The basement of the Institute (whew, got it right again!) is where the action is, like the basement in your house; you never know what you'll find there : trauma, myocardial infarction, obscure neurological lesions (Gimme! gimme!) or even the odd case of chicken pox. The wards lie to the south.
+
+> u
+[ Main Corridor (END)                                   Score: 15  Moves: 23 ]
+Yup, that's all there is to this corridor, Bill. Nothing interesting here except a plush carpet - and you hear a voice in the distance that, once again, chills your spine. The Cosmetic Surgery room lies northeast, and - ironically - the man who needs it the most, Director White, has HIS office directly opposite it. A staircase leads down.....hopefully, you think, into the dungeons of doom and not the Department of Hepatic Surgery.
+
+> s
+[ Main Corridor (middle)                                Score: 15  Moves: 24 ]
+Still embolizing along the same artery, and looking for a place to impact,
+more buildings surround you; directly on either side of you are the
+Surgical Examination Hall (left) and Clinical Demonstration Auditorium
+(right); the Terminal Care and Neurology rooms lie to your northeast
+and northwest, and the doctors' lounge and the genetics department
+lie to your southeast and southwest. A staircase also leads up, but
+you're not exactly sure where.
+   Your daughter is sitting on one of the chairs, staring anxiously at you.
+
+> talk irons about bruce
+[ Main Corridor (middle)                                Score: 45  Moves: 25 ]
+"What on earth are you talking about, Dad?", she asks you, blushing. On a wild impulse you show her the note. The result is miraculous; she rushes away to you know not where, allowing you free access to almost any room.
+
+As she runs away, you notice something falling from the pocket of her coat.
+
+> get cupboard key
+[ Main Corridor (middle)                                Score: 45  Moves: 26 ]
+You pick up the cupboard key.
+
+> n
+[ Main Corridor (END)                                   Score: 45  Moves: 27 ]
+Yup, that's all there is to this corridor, Bill. Nothing interesting here except a plush carpet - and you hear a voice in the distance that, once again, chills your spine. The Cosmetic Surgery room lies northeast, and - ironically - the man who needs it the most, Director White, has HIS office directly opposite it. A staircase leads down.....hopefully, you think, into the dungeons of doom and not the Department of Hepatic Surgery.
+
+> d
+[ Basement                                              Score: 45  Moves: 28 ]
+The basement of the Institute (whew, got it right again!) is where the action is, like the basement in your house; you never know what you'll find there : trauma, myocardial infarction, obscure neurological lesions (Gimme! gimme!) or even the odd case of chicken pox. The wards lie to the south.
+
+> s
+[ Basement Corridor (north)                             Score: 45  Moves: 29 ]
+This segment of the corridor leads on to some of the less hallowed halls over here; the plain' ol' General Surgery ward east, the dispensary opposite, and even (heavens) a janitor's small cabinet southwest. The corridor continues further south, but it's barred off by a group of workmen installing a functional MRI apparatus in the Psychology unit.
+
+> sw
+[ Janitor's room                                        Score: 65  Moves: 30 ]
+At last, a non-medical place! Though there's a predominant smell
+of disinfectant, the only person you can see here is the janitor;
+perhaps this would make a good hiding place.
+   A disgruntled janitor prowls along the room.
+
+> give cupboard key to janitor
+[ Janitor's room                                       Score: 110  Moves: 31 ]
+You give the cupboard key to the janitor.
+
+"Hell, thanks a lot, Dr. Irons", the janitor says unflappably. "I was sorta lost without those keys."
+
+With these words he unlocks his cupboard. Words cannot describe what you see inside; every conceivable form of odd-and-end is present within. He rummages among the mess for some time before extracting a GamePad virtual reality kit. He then pulls out a game cartridge : "Final Combat 95: The Return".
+
+"Can't live too long without my daily game, Doc", he explains. "But you sure deserve a reward - Hold on, just a sec...."
+
+With these words he fumbles in his coat pocket and something falls out.
+
+"Bloody pockets!" he exclaims. "My <censored> launderers're too <censored> lazy to mend them!"
+
+After a little more cussing, he starts to assume the role of Wing Commander Muscle Belly against the voracious Vortex Villains, and pays you no attention at all. As he plays, he continues to pace around the room."
+
+> get batteries
+[ Janitor's room                                       Score: 110  Moves: 32 ]
+You pick up the long-life batteries.
+
+> change batteries
+[ Janitor's room                                       Score: 140  Moves: 33 ]
+You put the new batteries in the pager. It flickers to life for an instant, and words appear.
+
+DR IRONS - LECTURE IN WEST BLOC CANCELLED
+PLEASE REPLACE DR HAMMETT IN CLINICAL
+DEMO HALL
+                        STEVENSON
+
+The pager then goes dead.
+
+"<Expletive deleted> batteries", you grumble, and toss them blithely into the incinerator.
+
+> ne
+[ Basement Corridor (north)                            Score: 120  Moves: 34 ]
+This segment of the corridor leads on to some of the less hallowed halls over here; the plain' ol' General Surgery ward east, the dispensary opposite, and even (heavens) a janitor's small cabinet southwest. The corridor continues further south, but it's barred off by a group of workmen installing a functional MRI apparatus in the Psychology unit.
+
+> n
+[ Basement                                             Score: 120  Moves: 35 ]
+The basement of the Institute (whew, got it right again!) is where the action is, like the basement in your house; you never know what you'll find there : trauma, myocardial infarction, obscure neurological lesions (Gimme! gimme!) or even the odd case of chicken pox. The wards lie to the south.
+
+> u
+[ Main Corridor (END)                                  Score: 120  Moves: 36 ]
+Yup, that's all there is to this corridor, Bill. Nothing interesting here except a plush carpet - and you hear a voice in the distance that, once again, chills your spine. The Cosmetic Surgery room lies northeast, and - ironically - the man who needs it the most, Director White, has HIS office directly opposite it. A staircase leads down.....hopefully, you think, into the dungeons of doom and not the Department of Hepatic Surgery.
+
+> s
+[ Main Corridor (middle)                               Score: 120  Moves: 37 ]
+Still embolizing along the same artery, and looking for a place to impact, more buildings surround you; directly on either side of you are the Surgical Examination Hall (left) and Clinical Demonstration Auditorium (right); the Terminal Care and Neurology rooms lie to your northeast and northwest, and the doctors' lounge and the genetics department lie to your southeast and southwest. A staircase also leads up, but you're not exactly sure where.
+
+> w
+[ Physical Examination Hall                            Score: 120  Moves: 38 ]
+Minimalist. That's the only word to describe this room. But it sure does
+serve its purpose.
+   An elderly, jaundiced male is lying on the couch, looking eagerly around.
+
+> talk patient
+[ Physical Examination Hall                            Score: 120  Moves: 39 ]
+You interrogate the patient and find nothing to contradict the obvious diagnosis of jaundice. When you are done, he begins to speak slowly.
+
+"If you'll excuse me, Doc, would it be - uh - possible for me to get my treatment. Y'see, I was told to wait here for this here liver specialist - name of Rice - by some rather incompetent bloke named Bruce Something. Any idea when things get done in this place?" He looks at you expectantly.
+
+> talk patient about rice
+[ Physical Examination Hall                            Score: 170  Moves: 40 ]
+"Mr. Green", you tell the patient, solemnly, "Dr. Rice has been delayed -"
+
+"Ah, these doctors, all the damned same", he says disgustedly.
+
+"I'm awfully sorry, but you see", you say artfully, "there are - er - personal problems involved."
+
+Green rubs his hands together. "Shades of Chicago Hope, ain't it?" Both of you start laughing.
+
+Finally you agree to deal with him. "But - be warned - I'm not a specialist," you say
+
+"Fat lot of good specialists do, running around with their boyfriends and girlfriends", Green guffaws. "If you'll just attend to this here problem, I would be most obliged."
+
+"Well, then, could you do me a favour and wait in the Demonstration Room just opposite? Some of the students will have a look at you, and I'll be right along. Just lie on the couch there - which is a sight more comfortable than this one."
+
+"Anything", Green sighs, "would be better than this bag of rusty springs."
+
+He gets up and walks across to the auditorium.
+
+> e
+[ Main Corridor (middle)                               Score: 170  Moves: 41 ]
+Still embolizing along the same artery, and looking for a place to impact, more buildings surround you; directly on either side of you are the Surgical Examination Hall (left) and Clinical Demonstration Auditorium (right); the Terminal Care and Neurology rooms lie to your northeast and northwest, and the doctors' lounge and the genetics department lie to your southeast and southwest. A staircase also leads up, but you're not exactly sure where.
+
+> e
+[ Auditorium                                           Score: 170  Moves: 42 ]
+Rows and rows of bored students usually sit here, waiting eagerly for some
+professor to relieve their misery. You realize that this was probably
+old Dr. Hammett's lecture on physiology. He was probably the most
+crashing bore in the Institute until he started lecturing without
+referring to Hilton's Manual of Victorian Science.
+   A wireless microphone lies on a nearby chair.
+   An elderly, jaundiced male is lying on the couch, looking eagerly around.
+   The crowd of students waits impatiently for their lecture.
+
+> get microphone
+[ Auditorium                                           Score: 170  Moves: 43 ]
+You pick up the wireless microphone.
+
+> lecture students
+[ Auditorium                                           Score: 195  Moves: 44 ]
+You give the students a slap-up lecture on jaundice, demonstrating various features of liver disease, with the kind assistance of Mr. Stewart Green. When the lecture is done, Mr. Green thanks you and heads - with the prescription you gave him - out of the Institute for good.
+
+The students crowd around you as they file out of the hall. One of them, summoning up her courage, says.....
+
+"Excuse me, Dr. Irons, there's a case I'd like you to have a look at; a fairly straightforward surgical matter, but there seems to be a problem with XOXO the robot. D'you know how to fix it?"
+
+"Well, I could try", you tell her.
+
+"Thanks a bunch, Dr. Irons", she replies. "I'll have him brought to the Robotic Unit straight away."
+
+With these words she joins the rest of the crowd that is slowly emptying from the auditorium.
+
+> w
+[ Main Corridor (middle)                               Score: 195  Moves: 45 ]
+Still embolizing along the same artery, and looking for a place to impact, more buildings surround you; directly on either side of you are the Surgical Examination Hall (left) and Clinical Demonstration Auditorium (right); the Terminal Care and Neurology rooms lie to your northeast and northwest, and the doctors' lounge and the genetics department lie to your southeast and southwest. A staircase also leads up, but you're not exactly sure where.
+
+> se
+[ Doctors' Lounge                                      Score: 195  Moves: 46 ]
+In theory, this is a place where doctors can relax, unwind,
+swap gynaecologist jokes, have an orange juice or two, or
+basically be themselves.
+However, in medicine, theory and practice don't often coincide.
+It looks comfortable enough, though. But rather empty.
+   The only thing that looks bright over here is a disposable syringe.
+
+> get syringe
+[ Doctors' Lounge                                      Score: 195  Moves: 47 ]
+You pick up the disposable syringe.
+
+> nw
+[ Main Corridor (middle)                               Score: 195  Moves: 48 ]
+Still embolizing along the same artery, and looking for a place to impact, more buildings surround you; directly on either side of you are the Surgical Examination Hall (left) and Clinical Demonstration Auditorium (right); the Terminal Care and Neurology rooms lie to your northeast and northwest, and the doctors' lounge and the genetics department lie to your southeast and southwest. A staircase also leads up, but you're not exactly sure where.
+
+> s
+[ Main Corridor                                        Score: 195  Moves: 49 ]
+This is one of the principal arteries (ha, ha, nice medical pun there) of the Institute (whew, got it right this <expletive deleted> time), leading onto several units that aren't, for once, there for show. East is the Institute of Biochemical Obstetrics, West is the Centre for Robotic Bypass Surgery, and north is more of the same artery.
+
+> e
+[ Department of Biochemical Obst                       Score: 195  Moves: 50 ]
+In case you've ever wondered how biomolecules and babies could ever coexist in the same department, put away your worries. Using the latest equipment, scientists here synthesize endorphins, enkephalins, 5-HT-1A agonists, and everything else to relieve pain during what was famously referred to as "the birthing process" - not for the sake of the patients but to protect their failing eardrums. The rest of the block lies to the north.
+
+> n
+[ Accouchement Hall                                    Score: 195  Moves: 51 ]
+Frankly speaking, this department doesn't have the greatest reputation
+on earth. This is chiefly because while it is one thing to demonstrate
+that 5-methoxy d-thioseryl opioid derivatives cause total analgesia during
+rat parturition, proving it in practice is a risky business. No wonder
+all the expectant mothers of Anywhere have opted for the Community
+Hospital and good old epidural anaesthesia. There are five beds here,
+that - judging from the dust on them - were probably made 5 months ago.
+The whole effect is eerily reminescent of a ghost town. No instruments,
+no kidney trays, no doctors. (Until yourself, that is.)
+   The only item to escape the holocaust is a pair of latex gloves.
+
+> get gloves
+[ Accouchement Hall                                    Score: 195  Moves: 52 ]
+You pick up the surgical gloves.
+
+> s
+[ Department of Biochemical Obst                       Score: 195  Moves: 53 ]
+In case you've ever wondered how biomolecules and babies could ever coexist in the same department, put away your worries. Using the latest equipment, scientists here synthesize endorphins, enkephalins, 5-HT-1A agonists, and everything else to relieve pain during what was famously referred to as "the birthing process" - not for the sake of the patients but to protect their failing eardrums. The rest of the block lies to the north.
+
+> w
+[ Main Corridor                                        Score: 195  Moves: 54 ]
+This is one of the principal arteries (ha, ha, nice medical pun there) of the Institute (whew, got it right this <expletive deleted> time), leading onto several units that aren't, for once, there for show. East is the Institute of Biochemical Obstetrics, West is the Centre for Robotic Bypass Surgery, and north is more of the same artery.
+
+> s
+[ Lobby                                                Score: 195  Moves: 55 ]
+This was pompously referred to by the Institute's (never call it
+a hospital, please) Managing Executive Director, Adolf.A.White,
+as "the central nervous system of this glorious building". Right
+now, however, it resembles the large intestine of a person with
+long-standing constipation. Rows and rows of boring people with
+extremely boring people hang around, looking more for attention
+than for carbamezapine. You can go any way you want.
+   Your office door leads off east into your own private haven.
+
+> s
+[ Entrance                                             Score: 195  Moves: 56 ]
+This is the entrance to the Richard Aloysius Thompson Honoris Institute of Oncology, Molecular Gastro-Enterology, Genetic Pathology, and a lot of other things strictly kept on paper. Incidentally, it's also where you work. The main gate leads north, and there is a sidewalk on either side of you.
+
+> w
+[ West Sidewalk                                        Score: 195  Moves: 57 ]
+This totally nondescript corner of the sidewalk is noteworth only for the fact that it leads you on to three of the most important blocks in the Hosp...sorry, Institute. A stairway leads up to the Department of Radiology, ahead of you is a classroom you were supposed to be in (as professor), and south is the Magical Mystery Block....no one knows what goes on in here.
+
+> s
+[ Mystery Block                                        Score: 195  Moves: 58 ]
+Even while standing right inside it, you still can't fathom the
+purpose of this building. It resembles, since you're interested,
+a group of living-quarters more than anything else; the room you're
+in is brightly-lit and furnished like your average drawing-room,
+with tables, chairs and sofas of a rather high quality liberally
+organized, with not the slightest touch of dust on them. Strange,
+though, because the Institute has no residencies. A passage, lit
+with orange light, leads off to the west.
+A blazing fireplace - unusual in this environmentally conscious
+world - warms up the east corner of the room.
+   A copy of a romantic novel lies here. ( on a sofa. )
+
+> get novel
+[ Mystery Block                                        Score: 195  Moves: 59 ]
+You pick up the trashy novel.
+
+> w
+[ Dining-Room                                          Score: 195  Moves: 60 ]
+If this isn't the dining-room of a large, spacious, well-furnished
+family house, it sure is an excellent imitation. For God's sake,
+you didn't even know that such a place existed! You start to get
+the strange and unnatural suspicion that you are not in a hospital
+but a private residence, unrelated to medicine of any sort.....
+but that sign on the west wall contradicts your impression.
+South leads into another seemingly well-lit room; this room is
+illuminated by bright orange arc-lamps.
+   The sign on the west wall chills you to the bone.
+
+> s
+[ Bedroom                                              Score: 195  Moves: 61 ]
+Any doubts you might have had about this being a house are permanently
+banished by this room; indeed it seems to be not only a house but a
+definitely inhabited one. A large bed stands in the centre of the
+room (if you're curious, it does have four posters.)
+   A small bedside table lies beside the giant bed, dwarfed by it.
+   A bored, sleepy man is trying to play the violin to his wife.
+   A woman - probably Newton's wife - sits here comfortably, reading.
+
+> talk wife about irons
+[ Bedroom                                              Score: 245  Moves: 62 ]
+Well-primed by the training you got from the nauseous novel, you tell your ex-wife a terribly moving story about Candida and her 'boyfriend', Bruce, (whom you know nothing of), attributing to him all the characteristics of the hero you just read of. Unable to resist temptation, you add piles of tragic twists.
+
+"Poor dear", she says, wiping away about 59 tears. "No one for her to cry to - except you, Willie, and you're not much comfort."
+
+You look indignant but say nothing.
+
+"Well, I guess I'd better go and find her before she does something terrible....." she begins.
+
+"Such as what? Bomb the Institute?" you say, sarcastically.
+
+She grins, but George cringes. He looks dreadfully afraid of bombs, perhaps because his wife is fond of hurling them at him.
+
+"You wouldn't understand.......You and your philandering...."
+
+"Hey, wait a minute," George pleads. "Who's the husband around here?"
+
+"George, how unfeeling of you. My very own baby girl......"
+
+Stepping between George and his wife, you allow her to make her way out of the room, in search of Candida.
+
+George glares at you.
+
+> talk husband
+"<Expletive deleted> you", George grumbles. "Look what you've done to my wife."
+
+You begin to inch away from the door, explaining that - in your opinion - the Institute of Marital Psychoneurology, or whatever its goddamn name is, is sheer garbage. (Of course, since George looks like a sensitive man, you use gentler language than that.)
+
+George seems to get angrier......
+          --- HIT ANY KEY ---
+
+g
+[ Bedroom                                              Score: 265  Moves: 63 ]
+Then he stops and laughs.
+
+"Hell, maybe you're right.....Dr......What the hell's your name?"
+
+"Irons", you say.
+
+"Wait a minute - William Irons?" he asks.
+
+"Yes, why?" you reply suspiciously.
+
+"Well, roll me <2000 expletives deleted> over! My first wife kept on telling me how much better I was than you......until I got bored of hearing that, and split. And now it's happened again. I guess that makes us friends. Shake on it!"
+
+You shake hands. Like all violin players, George's grip is extremely tight, and you cast your mind back to the time you jammed your hand in the revolving door of the Obstetrics department, when you were a student in Seattle.
+
+"And now", he finishes dramatically, "I am out of here! I'm through with the violin! Long live the electric guitar....."
+
+Throwing his violin - an expensive Charivari model - almost on the tiled floor, he dashes off in search of adventure. You wish you could follow him, and stop being stuck in this text non-adventure.
+
+> get violin
+[ Bedroom                                              Score: 265  Moves: 64 ]
+You pick up the charivari violin.
+
+> n
+[ Dining-Room                                          Score: 265  Moves: 65 ]
+If this isn't the dining-room of a large, spacious, well-furnished
+family house, it sure is an excellent imitation. For God's sake,
+you didn't even know that such a place existed! You start to get
+the strange and unnatural suspicion that you are not in a hospital
+but a private residence, unrelated to medicine of any sort.....
+but that sign on the west wall contradicts your impression.
+South leads into another seemingly well-lit room; this room is
+illuminated by bright orange arc-lamps.
+   The sign on the west wall chills you to the bone.
+
+> e
+[ Mystery Block                                        Score: 265  Moves: 66 ]
+Even while standing right inside it, you still can't fathom the purpose of this building. It resembles, since you're interested, a group of living-quarters more than anything else; the room you're in is brightly-lit and furnished like your average drawing-room, with tables, chairs and sofas of a rather high quality liberally organized, with not the slightest touch of dust on them. Strange, though, because the Institute has no residencies. A passage, lit with orange light, leads off to the west. A blazing fireplace - unusual in this environmentally conscious world - warms up the east corner of the room.
+
+> n
+[ West Sidewalk                                        Score: 265  Moves: 67 ]
+This totally nondescript corner of the sidewalk is noteworth only for the fact that it leads you on to three of the most important blocks in the Hosp...sorry, Institute. A stairway leads up to the Department of Radiology, ahead of you is a classroom you were supposed to be in (as professor), and south is the Magical Mystery Block....no one knows what goes on in here.
+
+> u
+[ Radiology Block                                      Score: 265  Moves: 68 ]
+The only thing that's outdated about the Radiology Department is its name; besides X-rays, this department also deals with computerized tomography (off to the east) and magnetic resonance imaging (off to the west). Further ahead is the actual room where one's innards are photographed.....this is just a sort of cash counter.
+
+> e
+[ Computerized Tomography                              Score: 265  Moves: 69 ]
+This is a place where Wilhelm Roentgen meets Alan Turing every day,
+where the latest in computerized fractional analysis is used to
+build up cross-sectional images from X-ray deflections. You suddenly
+feel that XOXO the robot would be far, far more at home here than
+you are. A door marked, rather unrobotically, "TOILET" leads
+northeast.
+   You can see an anatomical CD-ROM here.
+
+> get cd-rom
+[ Computerized Tomography                              Score: 265  Moves: 70 ]
+You pick up the anatomy cd-rom.
+
+> ne
+[ Lavatory                                             Score: 265  Moves: 71 ]
+This looks just like every toilet in the world, except that its
+ceiling looks especially designed for midgets or children under
+five. Besides, it's also a bit cleaner.
+   A sprayed inscription (fancy talk for 'graffiti') decorates the wall.
+   Well, not surprisingly, there's a toilet - a spotless one - over here.
+
+> wear gloves
+[ Lavatory                                             Score: 265  Moves: 72 ]
+You put on the gloves.
+
+> search toilet
+[ Lavatory                                             Score: 365  Moves: 73 ]
+Wearing the gloves, you feel a warm glow of Dutch courage, and dig and dig around the toilet bowl. You yank hard, recalling memories of hydrocele and hernia operations done thirty years ago, and finally disloge a small object with a shock. It lies on the floor, apparently undamaged.
+
+> get timer
+[ Lavatory                                             Score: 365  Moves: 74 ]
+You pick up the waterproof timer.
+
+> sw
+[ Computerized Tomography                              Score: 365  Moves: 75 ]
+This is a place where Wilhelm Roentgen meets Alan Turing every day, where the latest in computerized fractional analysis is used to build up cross-sectional images from X-ray deflections. You suddenly feel that XOXO the robot would be far, far more at home here than you are. A door marked, rather unrobotically, "TOILET" leads northeast.
+
+> w
+[ Radiology Block                                      Score: 365  Moves: 76 ]
+The only thing that's outdated about the Radiology Department is its name; besides X-rays, this department also deals with computerized tomography (off to the east) and magnetic resonance imaging (off to the west). Further ahead is the actual room where one's innards are photographed.....this is just a sort of cash counter.
+
+> d
+[ West Sidewalk                                        Score: 365  Moves: 77 ]
+This totally nondescript corner of the sidewalk is noteworth only for the fact that it leads you on to three of the most important blocks in the Hosp...sorry, Institute. A stairway leads up to the Department of Radiology, ahead of you is a classroom you were supposed to be in (as professor), and south is the Magical Mystery Block....no one knows what goes on in here.
+
+> e
+[ Entrance                                             Score: 365  Moves: 78 ]
+This is the entrance to the Richard Aloysius Thompson Honoris Institute of Oncology, Molecular Gastro-Enterology, Genetic Pathology, and a lot of other things strictly kept on paper. Incidentally, it's also where you work. The main gate leads north, and there is a sidewalk on either side of you.
+
+> n
+[ Lobby                                                Score: 365  Moves: 79 ]
+This was pompously referred to by the Institute's (never call it
+a hospital, please) Managing Executive Director, Adolf.A.White,
+as "the central nervous system of this glorious building". Right
+now, however, it resembles the large intestine of a person with
+long-standing constipation. Rows and rows of boring people with
+extremely boring people hang around, looking more for attention
+than for carbamezapine. You can go any way you want.
+   Your office door leads off east into your own private haven.
+
+> n
+[ Main Corridor                                        Score: 365  Moves: 80 ]
+This is one of the principal arteries (ha, ha, nice medical pun there) of the Institute (whew, got it right this <expletive deleted> time), leading onto several units that aren't, for once, there for show. East is the Institute of Biochemical Obstetrics, West is the Centre for Robotic Bypass Surgery, and north is more of the same artery.
+
+> w
+[ Robotic Bypass Department                            Score: 365  Moves: 81 ]
+Move over, Theodore Billroth. XOXO-54, the world's first surgeon
+without a human brain (though many of your patients would argue
+that you were the first), can perform any operation without fumbling.
+The main theatre is over to the southwest - here, there are merely
+rows of CD-ROMS covering everything from enlarged prostates to
+quadruple bypasses, that XOXO uses to - er - steel himself.
+   The only non-mechanical thing here is a blank memorandum form.
+   Whatever you plan to do, hold on! A snarling pit bull inches closer to you.
+
+> play violin
+[ Robotic Bypass Department                            Score: 425  Moves: 82 ]
+You tune up, lay your bow across the violin and let rip...A horrible scratching sound comes out, and you can swear you see fault lines appearing on the ceiling.
+
+The pit-bull glares at you for a long, shocked second - and then collapses on the floor in a seizure. Howling and screaming, it runs out of the room, down the corridor......and out of the game.
+
+Well, looks like you've cracked the game's toughest puzzle...
+                it's all plain sailing from now.
+
+> sw
+[ Robotic O.T.                                         Score: 425  Moves: 83 ]
+This is the operating theatre where XOXO performs every '-ectomy'
+under the sun, guided by his CD-ROM instructions. It looks clean,
+aseptic - in brief, the Ideal Operating Environment. Shelves full
+of tincture, disinfectant, diazepam, ketamine.......trolleys
+stacked with neat instruments......a surgeon's dream come true.
+   XOXO the Robot - as impassive as ever - awaits instructions.
+   The surgery student you met in the Auditorium is waiting here.
+   An unconscious patient lies here, awaiting XOXO's intervention.
+
+> talk student about xoxo
+[ Robotic O.T.                                         Score: 440  Moves: 84 ]
+"Oh", she says, "I forgot you didn't know much about this guy. Don't worry, no one does. This might help."
+
+She hands you what looks suspiciously like a prayer-book and smiles. You anxiously wonder if she's a closet Pentecostal, but take the book anyhow.
+
+> talk student about patient
+[ Robotic O.T.                                         Score: 450  Moves: 85 ]
+"So what exactly is the matter with this fine specimen of humanity?", you ask her, trying to strike a flippant note.
+
+"First of all, a large moustache, and second of all, a tumour of the lip. Simple excision is all that is needed; but I've tried presenting this case to this dumb thing -" she points at XOXO with a grimace "- and all it does is say 'Anatomy Unknown', or some silly error message like that."
+
+"Hmm, sounds serious. So how does one teach the thing anatomy?"
+
+"All you have to do - so the books say - is to give it a disk or CD-ROM on the relevant subject. But where I'm expected to find one, don't ask me. All these ROMS here", she laughs, pointing to the next room, "deal with nothing but chopped liver - literally."
+
+"I know", you say, with feeling.
+
+> talk xoxo
+[ Robotic O.T.                                         Score: 450  Moves: 86 ]
+XOXO whirs into action.
+
+"Good morning, William. Good morning, Henrietta", it says, genially. "What is the case at hand?"
+
+> give cd-rom to xoxo
+[ Robotic O.T.                                         Score: 490  Moves: 87 ]
+XOXO's pincer reaches out, takes the CD, and stuffs it into its drive, giving a good imitation of Jughead Jones devouring a burger.
+
+"Loading anatomy. . .Please wait", XOXO says.
+
+After about five minutes it regurgitates the CD.
+
+"Anatomy of oral cavity stored in RAM......Please proceed...."
+
+> show patient to xoxo
+[ Robotic O.T.                                         Score: 540  Moves: 88 ]
+Well programmed, XOXO races through the operation in approximately 2 minutes and 34 seconds, completing it uneventfully.
+
+Both of you heave a collective sigh of relief as the patient wakes up. "Ah, excellent, Dr. Grahame", he says. "You've even left my moustache intact", he adds, patting it with pride.
+
+"Success!", the student says.
+You think of giving XOXO a high-five, but stop short.
+
+"Well, that's that", you say, as Moustaches walks out of the room.
+
+"Dr. Irons....", the student says, just as you think of following him.
+
+"What is it now, dear?" you ask, theatrically.
+
+"There's trouble brewing in the wards upstairs", she says.
+
+"What?"
+
+"It's those post-graduates; the ones majoring in liver surgery. They want to attempt a xenograft from a Rhesus monkey's liver onto a patient with terminal alcoholic cirrhosis."
+
+"Why not a human liver?" you ask her.
+
+"Because - oh, hell, because they feel it will revolutionize surgery. There are 35 human livers in perfusion, but they still want to use a monkey's. Dumb, isn't it?"
+
+You agree most enthusiastically. "But what can I do?"
+
+"Go and stop them!", she says, simply.
+
+"I'm not exactly Superman....", you begin to explain, but she cuts you off.
+
+"I could try and get there - but I don't know if I can stop them. Or can you think of something else?"
+
+"Wait", you ask. "What's your name?"
+
+"Henrietta Grahame", she replies.
+
+You wonder where you heard that name before.
+
+> talk student about graffiti
+[ Robotic O.T.                                         Score: 570  Moves: 89 ]
+"Henrietta Grahame", you say. "Not H.G., by any case?" You ask her about the inscription.
+
+"Oh, that one - that wasn't me. That was my brother Hugo."
+
+"Your brother Hugo? And what on earth was he talking about?"
+
+"Well, the surgical procedure they were planning......"
+
+"Yes, I got that all right. What was all the stuff about the bomb?"
+
+"The b....." She stares at you with nameless horror, until you wonder what the hell is wrong with your haircut. "Then he was right!"
+
+"Right about what?" you ask, totally at sea.
+
+"Dr. Irons", she gasps, "there's a group of subversives who want to bomb the Director's office!"
+
+"Now THAT is a tragedy", you say. "But what can I do? And who's behind it anyway?"
+
+"Let me get in touch with Hugo...Dr. Irons, you've got to save the hospital! I'll try and find him.......but hurry!"
+
+"Institute", you mechanically correct her, wondering why on earth you should be the only troubleshooter around here, as she rushes out of the room in search of Hugo Grahame.
+
+> ne
+[ Robotic Bypass Department                            Score: 570  Moves: 90 ]
+Move over, Theodore Billroth. XOXO-54, the world's first surgeon
+without a human brain (though many of your patients would argue
+that you were the first), can perform any operation without fumbling.
+The main theatre is over to the southwest - here, there are merely
+rows of CD-ROMS covering everything from enlarged prostates to
+quadruple bypasses, that XOXO uses to - er - steel himself.
+   The only non-mechanical thing here is a blank memorandum form.
+
+> e
+[ Main Corridor                                        Score: 570  Moves: 91 ]
+This is one of the principal arteries (ha, ha, nice medical pun there) of the Institute (whew, got it right this <expletive deleted> time), leading onto several units that aren't, for once, there for show. East is the Institute of Biochemical Obstetrics, West is the Centre for Robotic Bypass Surgery, and north is more of the same artery.
+
+> n
+[ Main Corridor (middle)                               Score: 570  Moves: 92 ]
+Still embolizing along the same artery, and looking for a place to impact, more buildings surround you; directly on either side of you are the Surgical Examination Hall (left) and Clinical Demonstration Auditorium (right); the Terminal Care and Neurology rooms lie to your northeast and northwest, and the doctors' lounge and the genetics department lie to your southeast and southwest. A staircase also leads up, but you're not exactly sure where.
+
+> u
+[ Hallway                                              Score: 570  Moves: 93 ]
+This long hallway, decorated by several rows of flowers,
+(dahlias featuring prominently) leads the way into the
+- er - 'dark side' of the Institute. It continues south.
+   A single red rose, lost among oceans of dahlias, catches your attention.
+   There's a perfumed scrap of paper here.
+
+> s
+[ Upstairs Corridor                                    Score: 570  Moves: 94 ]
+The corridor leading off the stairs has openings - dimly illuminated, and programmed to open on recognising any registered members of the Institute's Staff - east, west, and northeast. It continues further south into darkness. In the distance you can hear voices singing.
+
+> e
+[ Molecular Gastroenterology                           Score: 570  Moves: 95 ]
+One of the prime reasons for the Institute's fame, this is a squeaky-
+clean room full of electron microscopes where - by analysing the pattern
+of microvilli on an intestinal biopsy specimen - specialists can
+diagnose anything from Whipple's disease to tropical sprue.
+   Dr. Hugo Grahame, tugging away at his beard, glances at you.
+
+> talk grahame about rice
+[ Molecular Gastroenterology                           Score: 640  Moves: 96 ]
+You explain, at great length - first, that you care for Dr. Rice about as much as you do for fourth-degree haemorrhoids, and secondly, that you've just helped his sister sort out a little lost robot. He looks at you approvingly.
+
+"Shake on it, Irons", he says. "Any friend of my sister's is a friend of mine - as long as he isn't a boyfriend! Ha, ha, ha! But you're too old for that kind of stuff, aren't you? Well, I guess I can trust you. What do you want to know?"
+
+> show timer to grahame
+[ Molecular Gastroenterology                           Score: 690  Moves: 97 ]
+You show the device you found in the bathroom to Hugo. He stares at it for a few minutes.
+
+"Excellent!" he says. "Just what the doctor ordered! Could you let me have the damn' thing, please?"
+
+> give timer to grahame
+[ Molecular Gastroenterology                           Score: 740  Moves: 98 ]
+Hugo takes the device from you. He extracts a joke book , "1000 Electrician Jokes", from his pocket and sets to work on the device.
+
+"Waterproof", he says, "but not air-proof." He shoves a narrow-bore endoscopy tube down a small slit on one side of the machine and forces in large quantities of ethylene oxide from a nearby fumigator. The device explodes rather quietly, and emits a small cloud of black smoke.
+
+"Listen!" he says. "You've got to stop that operation first - that's the Hippocratic Oath. Punch them, kick them, do what the hell you want with them, but get rid of them. Especially their leader. He's a real poseur - he calls himself Secret Man 666 or some crap like that. I'll ask Henrietta to send up a typed liver in UW solution as soon as possible; but you might need a few instruments. I don't know where you'll find them, but here's a start. Gotta go now!"
+
+He rushes away, not before pressing a gleaming utensil into your hand.
+
+> w
+[ Upstairs Corridor                                    Score: 740  Moves: 99 ]
+The corridor leading off the stairs has openings - dimly illuminated, and programmed to open on recognising any registered members of the Institute's Staff - east, west, and northeast. It continues further south into darkness. In the distance you can hear voices singing.
+
+> n
+[ Hallway                                             Score: 740  Moves: 100 ]
+This long hallway, decorated by several rows of flowers,
+(dahlias featuring prominently) leads the way into the
+- er - 'dark side' of the Institute. It continues south.
+   A single red rose, lost among oceans of dahlias, catches your attention.
+   There's a perfumed scrap of paper here.
+
+> d
+[ Main Corridor (middle)                              Score: 740  Moves: 101 ]
+Still embolizing along the same artery, and looking for a place to impact, more buildings surround you; directly on either side of you are the Surgical Examination Hall (left) and Clinical Demonstration Auditorium (right); the Terminal Care and Neurology rooms lie to your northeast and northwest, and the doctors' lounge and the genetics department lie to your southeast and southwest. A staircase also leads up, but you're not exactly sure where.
+
+> n
+[ Main Corridor (END)                                 Score: 740  Moves: 102 ]
+Yup, that's all there is to this corridor, Bill. Nothing interesting here except a plush carpet - and you hear a voice in the distance that, once again, chills your spine. The Cosmetic Surgery room lies northeast, and - ironically - the man who needs it the most, Director White, has HIS office directly opposite it. A staircase leads down.....hopefully, you think, into the dungeons of doom and not the Department of Hepatic Surgery.
+
+> ne
+[ Plastic Surgery Dept.                               Score: 740  Moves: 103 ]
+Another clean-scrubbed, white-tiled building, where the
+third-degree burns case and the ageing magnate are treated
+alike to make them look as good as new (well, almost.) You
+can only go back the way you came. The operating table
+and instruments gleam at you, but don't think of using them;
+ever since the hospital (oops!) got bombed by a group
+of Witnesses last month, skin grafts haven't been too
+common.
+   A face mask lies discarded here.
+
+> get rubber mask
+[ Plastic Surgery Dept.                               Score: 740  Moves: 104 ]
+You pick up the rubber mask.
+
+> sw
+[ Main Corridor (END)                                 Score: 740  Moves: 105 ]
+Yup, that's all there is to this corridor, Bill. Nothing interesting here except a plush carpet - and you hear a voice in the distance that, once again, chills your spine. The Cosmetic Surgery room lies northeast, and - ironically - the man who needs it the most, Director White, has HIS office directly opposite it. A staircase leads down.....hopefully, you think, into the dungeons of doom and not the Department of Hepatic Surgery.
+
+> s
+[ Main Corridor (middle)                              Score: 740  Moves: 106 ]
+Still embolizing along the same artery, and looking for a place to impact, more buildings surround you; directly on either side of you are the Surgical Examination Hall (left) and Clinical Demonstration Auditorium (right); the Terminal Care and Neurology rooms lie to your northeast and northwest, and the doctors' lounge and the genetics department lie to your southeast and southwest. A staircase also leads up, but you're not exactly sure where.
+
+> nw
+[ Neurology                                           Score: 740  Moves: 107 ]
+This is the place where you belong - Neurology. Your favourite
+subject. Your lifelong passion. Your reason for living. In short,
+all the things Dr. Rice is NOT! This is just a sort of antechamber
+where you gaze at people's pupils, test their reflexes, and use
+milligram quantities of edrophonium to check for myasthenia
+gravis. The Neurology Operating Theatre is to the north.
+   Dr. Bruce Darby, carrying a pile of folders, looks sorrowfully away.
+
+> wear mask
+[ Neurology                                           Score: 740  Moves: 108 ]
+You put on the mask.
+
+> talk bruce
+[ Neurology                                           Score: 780  Moves: 109 ]
+Bruce looks at you....perhaps because his lacrimal glands seem to be working overtime, he seems to think you're a senior citizen - perhaps his own Grandpa Joe or Great-Uncle Don or whatever - and begins to cry on your shoulder.
+
+"It's like this, sir......have you ever managed to fall in love with two people at the same time.......how do I tell her....how do I tell her....."
+
+He goes on and on, but never satisfies your curiosity about who the two unfortunate women are.
+
+Finally he wipes his eyes on the sleeve of your coat.
+
+"Thanks a lot, sir - you've really helped! Well, it's time I got to work......"
+
+Bruce then slowly scurries out of the room, leaving his folder on the table as he does so.
+
+You heave a sigh of relief and remove the mask - and take the opportunity to change your coat, whose shoulder has been fairly well soaked by Bruce's lacrimal secretions.
+
+> get report
+[ Neurology                                           Score: 780  Moves: 110 ]
+You pick up the medical report.
+
+> se
+[ Main Corridor (middle)                              Score: 780  Moves: 111 ]
+Still embolizing along the same artery, and looking for a place to impact, more buildings surround you; directly on either side of you are the Surgical Examination Hall (left) and Clinical Demonstration Auditorium (right); the Terminal Care and Neurology rooms lie to your northeast and northwest, and the doctors' lounge and the genetics department lie to your southeast and southwest. A staircase also leads up, but you're not exactly sure where.
+
+> n
+[ Main Corridor (END)                                 Score: 780  Moves: 112 ]
+Yup, that's all there is to this corridor, Bill. Nothing interesting here except a plush carpet - and you hear a voice in the distance that, once again, chills your spine. The Cosmetic Surgery room lies northeast, and - ironically - the man who needs it the most, Director White, has HIS office directly opposite it. A staircase leads down.....hopefully, you think, into the dungeons of doom and not the Department of Hepatic Surgery.
+
+> nw
+[ Director's Office                                   Score: 785  Moves: 113 ]
+Well, after all the stories (ranging from the fact that it was
+an orgy palace to the rumour that it was the headquarters of
+the local K.K.K. chapter) you finally have got the nerve
+to walk into Director Adolf.A.White's office. And frankly,
+it's disappointing. No swastikas, no Satanic mottoes, no
+white hoods and bells (Of course, you think, he might have
+hidden them, but that's not likely). In fact, if Director
+White's office looks like one thing, it's an office.
+   The executive director, Mr.A.A.White, is standing here looking grave.
+
+> talk white about report
+[ Main Corridor (END)                                 Score: 800  Moves: 114 ]
+You tell Director White about the hepatology report that you found knocking around in the neurology department.
+
+"Normal?!" he exclaims. "What the hell were they....."
+
+"Wait a minute, Director", you ask, "Who's THEY?"
+
+"Give me a little time to think things out....Damn it, they almost succeeded!" He seems to be on the point of losing his temper, but cools down.
+
+"Would you mind.....",you begin.
+
+"Son", the Director says, tapping the report firmly, "just the other day, Dr. Rice told me you were suffering from hepatic encephalopathy."
+
+"Director", you say, angrily, "if that were so, I'd be in Intensive Care."
+
+"She claimed it was a new kind, that affected the levels of neuro...neuro...."
+
+Obviously someone has tried to play a rather vicious practical joke on you, and you tell the Director so.
+
+"Guess I should've read up more before taking this damned job up, Bill", he grumbles. "But for some reason, people around here want you out. I can protect you only this far.....but you'll have to work things out yourself."
+
+You thank Director White and leave the office, determined (more that ever) to get to the bottom of things.
+
+Yup, that's all there is to this corridor, Bill. Nothing interesting here except a plush carpet - and you hear a voice in the distance that, once again, chills your spine. The Cosmetic Surgery room lies northeast, and - ironically - the man who needs it the most, Director White, has HIS office directly opposite it. A staircase leads down.....hopefully, you think, into the dungeons of doom and not the Department of Hepatic Surgery.
+
+> s
+[ Main Corridor (middle)                              Score: 800  Moves: 115 ]
+Still embolizing along the same artery, and looking for a place to impact, more buildings surround you; directly on either side of you are the Surgical Examination Hall (left) and Clinical Demonstration Auditorium (right); the Terminal Care and Neurology rooms lie to your northeast and northwest, and the doctors' lounge and the genetics department lie to your southeast and southwest. A staircase also leads up, but you're not exactly sure where.
+
+> u
+[ Hallway                                             Score: 800  Moves: 116 ]
+This long hallway, decorated by several rows of flowers,
+(dahlias featuring prominently) leads the way into the
+- er - 'dark side' of the Institute. It continues south.
+   A single red rose, lost among oceans of dahlias, catches your attention.
+   There's a perfumed scrap of paper here.
+
+> get rose
+[ Hallway                                             Score: 800  Moves: 117 ]
+You pick up the red rose.
+
+> s
+[ Upstairs Corridor                                   Score: 800  Moves: 118 ]
+The corridor leading off the stairs has openings - dimly illuminated, and programmed to open on recognising any registered members of the Institute's Staff - east, west, and northeast. It continues further south into darkness. In the distance you can hear voices singing.
+
+> ne
+[ Storage Room                                        Score: 800  Moves: 119 ]
+Just your average storage room, where surgical supplies are kept, and
+where orderlies rule the roost. You don't really belong in here.
+   A small vial of 2% lignocaine, well past date, lies unobtrusively here.
+   A roll of sterile bandages, sealed in a pack of plastic, is here.
+   A tube of quick-drying glue awaits you here.
+
+> get vial
+[ Storage Room                                        Score: 800  Moves: 120 ]
+You pick up the lignocaine vial.
+
+> get bandages
+[ Storage Room                                        Score: 800  Moves: 121 ]
+You pick up the sterile bandages.
+
+> get glue
+[ Storage Room                                        Score: 800  Moves: 122 ]
+You pick up the quick-drying glue.
+
+> sw
+[ Upstairs Corridor                                   Score: 800  Moves: 123 ]
+The corridor leading off the stairs has openings - dimly illuminated, and programmed to open on recognising any registered members of the Institute's Staff - east, west, and northeast. It continues further south into darkness. In the distance you can hear voices singing.
+
+> w
+[ Clinical Hepatology Ward                            Score: 800  Moves: 124 ]
+You feel kind of queasy about entering the Clinical Hepatology wing,
+and your eyes dart around nervously like a WWII sniper searching for
+the whites of Dr. Rice's eyes - pity, you don't have a gun. Well, it
+has a nice enough colour scheme (pale pink) to go with the yellow
+complexion of most of the patients. The Operating Theatre lies off
+to the north.......are you sure you want to go in there?
+   A tray full of brand new instruments is here.
+
+> get tray
+[ Clinical Hepatology Ward                            Score: 800  Moves: 125 ]
+You pick up the instrument tray.
+
+> n
+[ Hepatological O.T.                                  Score: 800  Moves: 126 ]
+"Zero hour", you think, and mumble a few Pater Nosters under your breath.
+
+Yes, this is it. You're about to beard the enemy in its (actually,
+her) own den...Oh, yes, where was I? The room description. This looks
+like any other operating theatre, except that the only incisons used
+are either percutaneous or right paramedian. Surgeons and orderlies
+dash around, chopping livers up, resecting gall-bladders and
+falciform ligaments, suturing.....the entire activity goes on under
+a symbolically yellow light.
+   An oxygen mask, fitted out with pumping apparatus, is ready for use.
+   A steam autoclave, bubbling joyously, is on the wall facing you.
+   A teenager awaits medical intervention here.
+   The student leader, "Secret Man 666", is here, surrounded by a gang.
+
+> give rose to leader
+[ Hepatological O.T.                                  Score: 830  Moves: 127 ]
+Before you can do anything, the student leader stops you. "There is no way we're going to stop you from letting us make a difference", he says, and shoves you rudely away. Obviously he's willing to tolerate you, but not let you touch the patient.
+
+You give the rose to Secret Man 666, hoping he's a flower-power advocate. He spits in your direction, then turns to face his admiring audience.
+
+"You see", he yells, "That's the problem with morons like this Irons here. They have no sensitivity. They don't appreciate the finer things in life. They can't even appreciate something fine and natural, like this flower. Up yours, Irons."
+
+With these inspiring words he takes a deep whiff of the rose's scent..... and falls down in a permanent coma.
+
+His crowd, despairing, leads him out of the room. Looks like you're safe for the moment.....Now save that patient!
+
+> sterilize tray
+[ Hepatological O.T.                                  Score: 880  Moves: 128 ]
+You put the tray of instruments in the autoclave. It bubbles away, vacuums away, cools away - and then spits it out on a shelf, like a CD, ready for use. You wonder at the marvels of modern technology.
+
+> inject vial
+[ Hepatological O.T.                                  Score: 900  Moves: 129 ]
+With characteristic aplomb, you inject a large enough dose of lignocaine into the kid's spinal canal. He looks at you for a few seconds, then falls half-asleep.
+
+> put mask on teenager
+[ Hepatological O.T.                                  Score: 920  Moves: 130 ]
+You put the mask on the patient. Immediately the machine's lights flash into action:
+
+"Operative Procedure Setting : MEDIUM
+
+ SpO2 : 100 %
+
+ Pulse Rate : 89/min"
+
+Better get going fast! That O2 isn't going to last forever.
+
+> operate teenager
+[ Hepatological O.T.                                 Score: 1020  Moves: 131 ]
+The oxygenator bleeps away merrily.....
+
+"Effective oxygen duration left .... 29 minutes.."
+
+After suitable preparations, you make a clean incision around the hypochondriac region, dissect out the diseased liver, take a biopsy specimen to please your niece (a histopathologist in East Nairobi), remove the liver...
+
+"Hell!" you think. "Where's the <expletive deleted> transplant?"
+
+No fear! Hugo Grahame pops in, tosses a Perfuso-Container full of UW solution (complete with liver), and dashes off.
+
+You anastomose the arteries, veins and bile duct, generally fix the damn' thing in place, and close the wound.
+
+As a final touch, you apply an artistic figure-8 bandage.
+
+"Not bad", you say approvingly.
+
+Hugo shortly returns, bringing with him not only Dr. Hammett but Adolf White, and you have a mini-conference.
+
+"I must thank you most warmly, Bill", White says, shaking your clammy hand. "You've saved my life? You know that window that was broken? Secret Man 666 and his vile brood were responsible for that. They accused me - ME - of being racist! Well, I don't know what you did to him, but he and his gang have left the hospital, with their tails behind their legs! Bill, my boy, words can't express my gratitude!"
+
+You tell White that you suspect Dr. Rice of being at the bottom of it all.
+
+"You mean she arranged the whole rigmarole just to get her hooks into you! Incredible! Well, I've got to help you - but I'm rather bad at that kind of stuff. Frankly, Mrs. Mengele (I mean Dr. Rice) scares me."
+
+You look downcast. Is she going to get you after all?
+
+"Bill", Hammett says, "no fear. By the way, Secret Woman #777 was your daughter Candida. And I found this lying around. Is this of any help?"
+
+He hands you a torn message. It looks like the other part of the e-mail message. "But how do I stick it?", you ask, ever-practical.
+
+"There's some glue in the storeroom, Bill. If you don't have it, get it and use it."
+
+They walk away towards the cafeteria. "Go get 'er, Bill!" they shout.
+
+Well, it's all up to you now.
+
+> get fragment
+[ Hepatological O.T.                                 Score: 1020  Moves: 132 ]
+You already have the fragment.
+
+> stick message
+[ Hepatological O.T.                                 Score: 1020  Moves: 133 ]
+You stick the letter's pieces together. You now have a complete letter to read, if you're interested.
+
+> s
+[ Clinical Hepatology Ward                           Score: 1020  Moves: 134 ]
+You feel kind of queasy about entering the Clinical Hepatology wing, and your eyes dart around nervously like a WWII sniper searching for the whites of Dr. Rice's eyes - pity, you don't have a gun. Well, it has a nice enough colour scheme (pale pink) to go with the yellow complexion of most of the patients. The Operating Theatre lies off to the north.......are you sure you want to go in there?
+
+> e
+[ Upstairs Corridor                                  Score: 1020  Moves: 135 ]
+The corridor leading off the stairs has openings - dimly illuminated, and programmed to open on recognising any registered members of the Institute's Staff - east, west, and northeast. It continues further south into darkness. In the distance you can hear voices singing.
+
+> s
+[ End Of Corridor                                    Score: 1020  Moves: 136 ]
+This is the end of the short upstairs corridor. The sound of music seems to grow even louder, and you can hear the additional jarring sound of a television. There is a dark room further south, and a diverticulum of the corridor leads west.
+
+> s
+[ Lounge                                             Score: 1020  Moves: 137 ]
+Your pulse starts to veer wildly as you enter the darkened lounge...in
+one corner a television is playing reruns of "Picket Fences". Is it just
+your imagination, or is there really a shadowy figure in the sofa opposite
+the T.V.?
+   Horrors! Dr. Antoinetta Rice is here, smiling smugly.
+
+> talk rice about bruce
+Summoning up all your courage, your nerve, and your experience of trashy novels, you embroider the greatest story of your life, making Bruce's unrequited love for her sound like the life story of the great Keats himself.
+
+Obviously, you've done a good job.
+
+"William", she says, condescendingly, "I now see how unworthy you are of me.
+But I cannot trust you. I need proof, William, proof! Something to
+believe in!"
+          --- HIT ANY KEY ---
+
+You take the letter out of your pocket, smooth it out, and hand it unceremoniously to her. "Here", you say, in your best legal manner, "is the proof, Bertha." "Don't call me Bertha!" she says irritably, and reads the letter. As she reads every line, her face turns first blue, then green, then red, then brown, and finally red again, until you are forcibly reminded of Gmelin's test for bile salts. "Ah, Bruce....", she says, and collapses into the sofa.
+
+Almost immediately Bruce rushes into the room.....
+          --- HIT ANY KEY ---
+
+"I will not describe what happened next, for such moments are horrible
+to see, and even worse to describe...."
+                                (with apologies to Louisa.M.Alcott),
+...but anyway, the offshoot of it is that five days later you attend
+their wedding in the hospital chapel. ("What chapel?", you ask. Well,
+I was too lazy to put it in!). At the wedding, Secret Man 666 acts as
+best man, and Candida as maid of honour. Your finest hour comes at
+the reception when you wait till he's totally drunk on punch, and
+then give him the mother of all surprise lefts. Dr. Rice, of course, is
+too absorbed in Bruce to even bother about you - thank goodness! Hugo,
+ever present, asks you if you intend to follow in their footsteps with
+his sister. "Not an eighth time, Hugo", you reply wisely. "I have the
+deepest respect for anyone who understands XOXO the Robot as well as
+she does, but not for the eighth time, please."
+
+Well, you've done it, Bill! Saved the hospital, saved three patients,
+saved Adolf White.........and saved yourself.
+
+                        THE  END
+          --- HIT ANY KEY ---
+
+[ Lounge                                             Score: 1070  Moves: 137 ]
+"I want to thank all of you guys - it's been a lot of fun."
+                                        - Glenn Frey.
+
+"A Bloody Life" is absolutely free. Hack it, sack it, do anything you want with it, but please inform me if you DO manage to improve it.
+
+(Quentin.D.Thompson can be contacted at: philip@giasmda.vsnl.net.in)
+
+Copyright (C)1998, Gamma/PogeSoft International.
+
+***** You have won! *****
+
+Your score is 1070 (out of 1020 possible). You have visited 38 locations (out of 47 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

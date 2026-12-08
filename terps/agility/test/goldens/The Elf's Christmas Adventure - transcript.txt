@@ -1,0 +1,737 @@
+
+Loading game...
+
+                   +------------------------------------+
+                   |   The Elf's Christmas Adventure    |
+                   |  or GOD BLESS FROSTY THE SNOWMAN!  |
+                   |           (Version 2.0)            |
+                   |                                    |
+                   | by Bruce MacKay and Marlene Abriel |
+                   | Adapted for AGT by David Malmberg  |
+                   |                ****                |
+                   +------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+So this is what happens when Santa calls you out of retirement.  You had wondered what it felt like to be subjected to Baron Justus Von Liebig's teleportation methods.  Well, now you have experienced it first hand.  You remember when you were very young and the wisest oldest elf was summoned.  The mirror in the Great Christmas Hall is still cracked to this date.  Never had such an emergency required such drastic measures.
+
+Tonight history repeats itself.  You are now the eldest elf and have been magically summoned out of retirement.  The burden of responsibility rests heavily on YOUR shoulders.  Christmas has gone amuck and you must call on your years of wisdom and the recollections of your youth to set it right.
+
+[Press any key...]
+
+[ Octagonal Room                                          Score: 0  Moves: 0 ]
+
+Octagonal Room
+
+Remember that you can turn the sound on and off by giving the commands: SOUND ON and SOUND OFF respectively.
+
+You are in an octagonal room filled with hundreds of elves.  Each of the elves is identical and all seem to move in unison.  You stare at the elf directly in front of you.  He stares back.
+
+You feel an itching in your nose which builds and builds until.....  ACHHOOO!
+
+The entire room of elves sneezes simultaneously.
+
+> w
+[ Bunkhouse                                               Score: 0  Moves: 1 ]
+
+Bunkhouse
+From the looks of this room, you are in the elves' bunkhouse.  There is a
+closet to the south, a few sets of bunk beds, an oak bureau, and the door to
+the workshop to the west.
+   There is a shinny mirror on the wall, above the bureau.
+   The bunkbeds are very neatly made.
+   A large oak bureau sits against the wall.
+      The top drawer is the one above the middle one.
+      The middle drawer is the one in the middle.
+      The drawer at the bottom is closest to the floor.
+
+> open top drawer
+[ Bunkhouse                                               Score: 0  Moves: 2 ]
+The top drawer is now open.
+Inside, you see the following:
+   There is a brass lantern here.  It is off.
+
+> get lantern
+[ Bunkhouse                                               Score: 0  Moves: 3 ]
+You are now carrying the brass lantern.
+
+> light lantern
+[ Bunkhouse                                               Score: 0  Moves: 4 ]
+The lantern is now on.
+
+> s
+[ Elves' Closet                                           Score: 0  Moves: 5 ]
+
+Elves' Closet
+The closet is about 1 metre square.  Good thing you brought your nifty
+lantern.  There's no other light in here.
+   There is a closet door here.
+   Your nice heavy parka is here.
+      There is a pocket on the right side of the parka.
+      And, strangly enough, a pocket on the left side also.
+
+> get parka
+[ Elves' Closet                                           Score: 0  Moves: 6 ]
+You are now carrying the heavy parka.
+
+> wear parka
+[ Elves' Closet                                           Score: 0  Moves: 7 ]
+You are now wearing the heavy parka.
+
+> n
+[ Bunkhouse                                               Score: 0  Moves: 8 ]
+
+Bunkhouse
+From the looks of this room, you are in the elves' bunkhouse.  There is a
+closet to the south, a few sets of bunk beds, an oak bureau, and the door to
+the workshop to the west.
+   There is a shinny mirror on the wall, above the bureau.
+   The bunkbeds are very neatly made.
+   A large oak bureau sits against the wall.
+      The top drawer is the one above the middle one.
+      The middle drawer is the one in the middle.
+      The drawer at the bottom is closest to the floor.
+
+> extinguish lantern
+[ Bunkhouse                                               Score: 0  Moves: 9 ]
+The lantern is now turned off.
+
+> search right pocket
+[ Bunkhouse                                              Score: 0  Moves: 10 ]
+You open the right pocket.
+You search the right pocket, but find it empty.
+
+> get brass key
+[ Bunkhouse                                              Score: 0  Moves: 11 ]
+You are now carrying the brass key.
+
+> search left pocket
+[ Bunkhouse                                              Score: 0  Moves: 12 ]
+You open the left pocket.
+You search the left pocket, but find it empty.
+
+> get gold key
+[ Bunkhouse                                              Score: 0  Moves: 13 ]
+You are now carrying the gold key.
+
+> unlock bottom drawer with brass key
+[ Bunkhouse                                              Score: 0  Moves: 14 ]
+You unlock the drawer using the key.
+
+> open bottom drawer
+[ Bunkhouse                                              Score: 0  Moves: 15 ]
+The bottom drawer is now open.
+Inside, you see the following:
+   There is a pair of red longjohns here.
+   There is a nice warm pair of green mittens here.
+
+> get mittens
+[ Bunkhouse                                              Score: 0  Moves: 16 ]
+You are now carrying the green mittens.
+
+> untie mittens
+[ Bunkhouse                                             Score: 10  Moves: 17 ]
+After considerable fumbling, you manage to separate the two mittens from the connecting string.
+
+> enter mirror
+[ At the ice door                                       Score: 30  Moves: 18 ]
+You are temporarily stunned by a flash of blinding light.
+
+The hair at the back of your neck stands straight up on end.
+
+At the ice door
+You are standing at the foot of a small knoll at the edge of an enormous plain of ice.  The wind drives a constant wall of hail and snow at your back as you look down at an odd looking door which is built into the slope of the hill. There is a crystalline mirror to the left of the door.  The snow is blinding but you get glimpses of paths leading off in all directions.
+
+> d
+[ Outside near the door                                 Score: 30  Moves: 19 ]
+
+Outside near the door
+You are standing in a slight depression in the ice plain, near the door leading into the room under hillside.
+
+> enter door
+[ Inside, near the door                                 Score: 30  Moves: 20 ]
+You open the door and step into the small, cold room.
+
+Inside, near the door
+You are inside the room under hillside, near the door.  The room slopes down from where you are standing.
+
+> d
+[ In the hillside room                                  Score: 30  Moves: 21 ]
+
+In the hillside room
+Your first impression of this room in the hill is, that it is very boring. Why is it here?  Maybe it's a root cellar.  Then again it might be here to provide a shelter from the storm.  Who knows, anyway, you're here.
+
+> sw
+[ Shivering in a SW passage                             Score: 30  Moves: 22 ]
+
+Shivering in a SW passage
+It is outrageously cold in this passageway as it continues into darkness to the southwest.
+
+> sw
+[ Dead end                                              Score: 40  Moves: 23 ]
+For some reason, you can't see anything here.
+
+> light lantern
+[ Dead end                                              Score: 40  Moves: 24 ]
+The lantern is now on.
+
+> look
+[ Dead end                                              Score: 40  Moves: 25 ]
+Someone must have been here before you.  They have left a piece of lined note paper here.
+
+Dead end
+You stub your nose on the dead end.  You should be following the map that you were supposed to make.  All good adventurers know where they're going.
+
+Every game has to have a dead end.  You're now in the dead end of the ELF'S
+CHRISTMAS ADVENTURE.
+   There is a piece of lined note paper here.
+
+> extinguish lantern
+[ Dead end                                              Score: 40  Moves: 26 ]
+The lantern is now turned off.
+
+> ne
+[ Shivering in a SW passage                             Score: 40  Moves: 27 ]
+
+Shivering in a SW passage
+It is outrageously cold in this passageway as it continues into darkness to the southwest.
+
+> ne
+[ In the hillside room                                  Score: 40  Moves: 28 ]
+
+In the hillside room
+Your first impression of this room in the hill is, that it is very boring. Why is it here?  Maybe it's a root cellar.  Then again it might be here to provide a shelter from the storm.  Who knows, anyway, you're here.
+
+> u
+[ Inside, near the door                                 Score: 40  Moves: 29 ]
+
+Inside, near the door
+You are inside the room under hillside, near the door.  The room slopes down from where you are standing.
+
+> enter door
+[ Outside near the door                                 Score: 40  Moves: 30 ]
+You open the door and step out into the cold, cold antartica night air.
+
+Outside near the door
+You are standing in a slight depression in the ice plain, near the door leading into the room under hillside.
+
+> u
+[ At the ice door                                       Score: 40  Moves: 31 ]
+
+At the ice door
+You are standing at the foot of a small knoll at the edge of an enormous plain of ice.  The wind drives a constant wall of hail and snow at your back as you look down at an odd looking door which is built into the slope of the hill. There is a crystalline mirror to the left of the door.  The snow is blinding but you get glimpses of paths leading off in all directions.
+
+> n
+[ On an ice floe                                        Score: 40  Moves: 32 ]
+
+On an ice floe
+You've stepped out onto a mass of hexagonal ice floes, each identical to the other.  The edge of each floe looks very slippery and the water is a cold deep blue.  In fact, off hand, I'd say the water was down right frigid.  Watch your step out here, my little elf friend.  Some of the floes are close enough together that you might carefully walk from one to another, but the ice mass is breaking up and many of the well travelled paths are now gone.  Solid land lies due south.
+
+> n
+[ On an ice floe                                        Score: 40  Moves: 33 ]
+
+On an ice floe
+As you step to the next floe, the ice crumbles beneath your feet.  You barely
+are able to scramble across the widening gap.  The floe rocks unsteadily and
+creaks and moans under your weight.  You can't go back the way you came.  That
+last floe seems to have entirely broken up.  You make a mental note to lay off
+the figgy pudding next Christmas.
+   You see Percy Penguin.  He is all dressed up with no place to go.
+
+> se
+[ On an ice floe                                        Score: 40  Moves: 34 ]
+
+On an ice floe
+You are on an ice floe.
+   You see Percy Penguin.  He is all dressed up with no place to go.
+
+> se
+[ On an ice floe                                        Score: 40  Moves: 35 ]
+Percy Penguin kicked you in the shin.
+
+On an ice floe
+You are on an ice floe.
+   You see Percy Penguin.  He is all dressed up with no place to go.
+
+> ne
+[ On an ice floe                                        Score: 40  Moves: 36 ]
+Percy Penguin kicked you in the shin.
+
+Percy Penguin left, travelling east.
+
+On an ice floe
+You are on an ice floe.
+
+> n
+[ On an ice floe                                        Score: 40  Moves: 37 ]
+
+On an ice floe
+You are on an ice floe.
+
+> nw
+[ In the ice crystal garden                             Score: 50  Moves: 38 ]
+
+In the ice crystal garden
+In order to step onto this ice floe you have to duck under an archway of
+ice....... You have found yourself in a place that you have only seen in your
+imagination.  How many times have you dreamed of the Ice Caves?  The older
+elves used to sit around after a hard day of work and tell tales of these
+caves.  All that remains of a once perfect ice crystal flower garden is a
+single delicate poinsettia.  Some unknown force has destroyed all the other
+flowers, leaving a scattered array of broken stems and petals in it's wake.
+The lone poinsettia is encased in an orb of frost and jagged shards of ice.
+   There is an translucent orb here.
+
+> se
+[ On an ice floe                                        Score: 50  Moves: 39 ]
+
+On an ice floe
+You are on an ice floe.
+
+> se
+[ On an ice floe                                        Score: 50  Moves: 40 ]
+
+On an ice floe
+You are on an ice floe.
+
+> se
+[ On an ice floe                                        Score: 50  Moves: 41 ]
+
+On an ice floe
+You are on an ice floe.
+
+> se
+[ In the great ice hall                                 Score: 60  Moves: 42 ]
+
+In the great ice hall
+This ice floe has formed itself into a cave.  The front of the cavern emanates
+an eerie bluish glow which sparkles and glistens off the walls, gradually
+fading as your eyes look deeper and deeper into the furthest recesses.  You
+are in a great hall which was carved eons ago by the great Christmas elves.
+You sense great powers at work in the ice.  The source of all Christmas magic
+flows from within.
+   There is an old silk hat here.
+
+> get hat
+[ In the great ice hall                                 Score: 60  Moves: 43 ]
+You are now carrying the silk hat.
+
+> nw
+[ On an ice floe                                        Score: 60  Moves: 44 ]
+
+On an ice floe
+You are on an ice floe.
+
+> nw
+[ On an ice floe                                        Score: 60  Moves: 45 ]
+
+On an ice floe
+You are on an ice floe.
+
+> n
+[ On an ice floe                                        Score: 60  Moves: 46 ]
+
+On an ice floe
+You are on an ice floe.
+
+> ne
+[ On an ice floe                                        Score: 60  Moves: 47 ]
+
+On an ice floe
+You are on an ice floe.
+
+> ne
+[ On an ice floe                                        Score: 60  Moves: 48 ]
+
+On an ice floe
+You are on an ice floe.
+
+> n
+[ At the ice door                                       Score: 60  Moves: 49 ]
+
+At the ice door
+You are standing at the foot of a small knoll at the edge of an enormous plain of ice.  The wind drives a constant wall of hail and snow at your back as you look down at an odd looking door which is built into the slope of the hill. There is a crystalline mirror to the left of the door.  The snow is blinding but you get glimpses of paths leading off in all directions.
+
+> n
+[ On an ice floe                                        Score: 60  Moves: 50 ]
+
+On an ice floe
+You've stepped out onto a mass of hexagonal ice floes, each identical to the other.  The edge of each floe looks very slippery and the water is a cold deep blue.  In fact, off hand, I'd say the water was down right frigid.  Watch your step out here, my little elf friend.  Some of the floes are close enough together that you might carefully walk from one to another, but the ice mass is breaking up and many of the well travelled paths are now gone.  Solid land lies due south.
+
+> e
+[ You have drowned!                                     Score: 60  Moves: 50 ]
+
+You have drowned!
+Now you've done it!  You've slid off the floe into the frigid water.  Your life passes before your eyes.  They say drowning is not such a bad way to go, but whoever said that must have drowned in warm water.  Your frozen little body bobs to the surface for a second then flips upside down and you sink to the bottom of the ocean.  You're dead!  You blew it!  Millions of little kids aren't going to have Christmas this year because YOU WERE A DUMMY!  BAH!
+HUMBUG!
+
+*** You are dead. ***
+
+Oh dear, you seem to have gotten yourself killed.
+
+Would you like me to try to get you resurrected?
+
+?  y
+[ Octagonal Room                                        Score: 60  Moves: 50 ]
+I'll try...but don't blame me if something goes wr@#%&&
+
+                 ---- POOF----
+
+You are engulfed in a cloud of thick orange smoke, and you emerge coughing and gasping, and find that you must start all over ...
+
+Octagonal Room
+You are in an octagonal room filled with hundreds of elves.  Each of the elves is identical and all seem to move in unison.  You stare at the elf directly in front of you.  He stares back.
+
+> w
+[ Bunkhouse                                             Score: 60  Moves: 51 ]
+
+Bunkhouse
+From the looks of this room, you are in the elves' bunkhouse.  There is a
+closet to the south, a few sets of bunk beds, an oak bureau, and the door to
+the workshop to the west.
+   There is a shinny mirror on the wall, above the bureau.
+   The bunkbeds are very neatly made.
+   A large oak bureau sits against the wall.
+      The top drawer is the one above the middle one.
+      The middle drawer is the one in the middle.
+      The drawer at the bottom is closest to the floor.
+         There is a pair of red longjohns here.
+
+> w
+[ Santa's Workshop                                      Score: 60  Moves: 52 ]
+
+Santa's Workshop
+This is Santa's Workshop.  Not many people have laid their eyes on this room. All around you is a clutter of toys, in various stages of development and tools of all descriptions.  To the north there is a door.  Doors also lie to the south, east and west.  Work benches line all four walls.  Above each bench is a peg board full of hooks.  Tools hang from the hooks.  The tops of the benches are covered with an array of items, from scraps of building materials, the odd nail and screw, paint brushes, cans of paint some open and some closed to blueprints and plans of toys.  The floor is cluttered with toys.  These toys represent just about every stage of development possible.  In fact the clutter on the floor is so bad, that you have to kick a path in order to move about the room.
+
+> n
+[ Outside the workshop                                  Score: 60  Moves: 53 ]
+
+Outside the workshop
+You're outside of Santa's Workshop just north of the building.  There is a soapstone walkway which leads east and west around the workshop and a cement path leading north.  It's foggy and unseasonably warm out here.  Looks like we'll be needing Rudolph's nose tonight!
+
+> n
+[ On the cement path                                    Score: 60  Moves: 54 ]
+
+On the cement path
+The path continues north and goes back south to the cottage.  Funny, there's no snow to shovel today.  Something is definitely weird with the weather.
+
+> n
+[ On the cement path                                    Score: 60  Moves: 55 ]
+
+On the cement path
+You are on the cement path.  There is something ahead on the path further north.
+
+> n
+[ At the North Pole                                     Score: 70  Moves: 56 ]
+
+At the North Pole
+The path ends at the North Pole.  If you had a compass right now it would be pointing at your toenails.
+
+> s
+[ On the cement path                                    Score: 70  Moves: 57 ]
+
+On the cement path
+You are on the cement path.  There is something ahead on the path further north.
+
+> s
+[ On the cement path                                    Score: 70  Moves: 58 ]
+
+On the cement path
+The path continues north and goes back south to the cottage.  Funny, there's no snow to shovel today.  Something is definitely weird with the weather.
+
+> s
+[ Outside the workshop                                  Score: 70  Moves: 59 ]
+
+Outside the workshop
+You're outside of Santa's Workshop just north of the building.  There is a soapstone walkway which leads east and west around the workshop and a cement path leading north.  It's foggy and unseasonably warm out here.  Looks like we'll be needing Rudolph's nose tonight!
+
+> s
+[ Santa's Workshop                                      Score: 70  Moves: 60 ]
+
+Santa's Workshop
+This is Santa's Workshop.  Not many people have laid their eyes on this room. All around you is a clutter of toys, in various stages of development and tools of all descriptions.  To the north there is a door.  Doors also lie to the south, east and west.  Work benches line all four walls.  Above each bench is a peg board full of hooks.  Tools hang from the hooks.  The tops of the benches are covered with an array of items, from scraps of building materials, the odd nail and screw, paint brushes, cans of paint some open and some closed to blueprints and plans of toys.  The floor is cluttered with toys.  These toys represent just about every stage of development possible.  In fact the clutter on the floor is so bad, that you have to kick a path in order to move about the room.
+
+> w
+[ In the two-sled garage                                Score: 70  Moves: 61 ]
+
+In the two-sled garage
+This appears to be a two-sled garage.  To the west is the double garage door
+which is securely locked and bolted from the outside.  To the east is the door
+to the Workshop.
+   There is a square white box here.
+
+> get cooler
+[ In the two-sled garage                                Score: 70  Moves: 62 ]
+You are now carrying the styrofoam cooler.
+
+> e
+[ Santa's Workshop                                      Score: 70  Moves: 63 ]
+
+Santa's Workshop
+This is Santa's Workshop.  Not many people have laid their eyes on this room. All around you is a clutter of toys, in various stages of development and tools of all descriptions.  To the north there is a door.  Doors also lie to the south, east and west.  Work benches line all four walls.  Above each bench is a peg board full of hooks.  Tools hang from the hooks.  The tops of the benches are covered with an array of items, from scraps of building materials, the odd nail and screw, paint brushes, cans of paint some open and some closed to blueprints and plans of toys.  The floor is cluttered with toys.  These toys represent just about every stage of development possible.  In fact the clutter on the floor is so bad, that you have to kick a path in order to move about the room.
+
+> s
+[ Gift Wrapping Room                                    Score: 70  Moves: 64 ]
+
+Gift Wrapping Room
+Now this is a room that most people would give their eye teeth to own,
+especially during the Christmas Season.  It's a gift wrapping room.  Can you
+just imagine a never ending supply of scotch tape.  By the looks of the rolls
+of tape here, you would never run out.  The table here is laden with an
+assortment of paraphernalia used to wrap gifts.
+   There is a hugh table in the middle of the room.
+   There is a tacky plastic poinsettia here. ( on the table )
+   There are some Christmas cards and labels here.
+
+> get poinsettia
+[ Gift Wrapping Room                                    Score: 70  Moves: 65 ]
+You are now carrying the poinsettia.
+
+> s
+[ Santa's Private Office                                Score: 70  Moves: 66 ]
+
+Santa's Private Office
+You are in the private office of Mr. S. Claus.  There are doors to the north
+and south.  There are the usual office-type pieces of furniture:
+   Along the wall is a grey file cabinet.
+   Santa's large oak desk sits in the center of the floor.
+   There is a cushy swivel chair behind the desk.
+   There is a pile of mail here.
+   There is a Compaq 486 sitting on the desk (no office should be without one).
+
+> s
+[ On the Soapstone Path                                 Score: 70  Moves: 67 ]
+
+On the Soapstone Path
+You are outside, south of the Workshop, standing on a path made of soapstone.
+   The path continues south to a delicious looking gingerbread cottage.
+   There is a large sign here.
+
+> w
+[ Southwest of the workshop                             Score: 70  Moves: 68 ]
+
+Southwest of the workshop
+This part of the path leads around the workshop to the north and east.
+
+> n
+[ West of the workshop                                  Score: 70  Moves: 69 ]
+
+West of the workshop
+This part of the path leads around the workshop to the south and north. You are outside the garage with the reindeer runway to the west.
+
+> w
+[ On the runway                                         Score: 70  Moves: 70 ]
+
+On the runway
+The runway is normally a sheet of smooth ice, but these warm temperatures have turned it into a slushway.  There is no way that Santa could get the sleigh up to takeoff speed in this mess.  The runway continues to the west.  The garage is east and the reindeer barn is due north.
+
+> w
+[ On the runway                                         Score: 70  Moves: 71 ]
+
+On the runway
+You're about halfway down the very long runway.  Looking east and west makes you tired at just the thought of walking to either end.
+
+> w
+[ On the runway                                         Score: 70  Moves: 72 ]
+
+On the runway
+You're finally at the west end of the runway.  The east end has disappeared from sight as the fog keeps getting thicker and the temperature continues to gradually warm.  The snow is melting all around, but there might just be enough left to make a snowman.  Nobody's looking.  Go ahead!
+
+> make snowman
+[ On the runway                                         Score: 80  Moves: 73 ]
+Okay, you just built a snowman.
+
+> give hat to snowman
+[ On the runway                                        Score: 105  Moves: 74 ]
+There must have been some magic in that old silk hat you found 'cause when you placed it on his head he began to dance around.  Hey!  That's Frosty the Snowman!  Don't see any corn cob pipe, but who could forget that face?
+
+> give poinsettia to snowman
+[ On the runway                                        Score: 115  Moves: 75 ]
+Frosty accepts your gift graciously.
+
+Because Frosty is so grateful for the return of his old silk hat, he repays you by taking your tacky poinsettias and magically transforming them into beautiful real flowers.
+
+> e
+[ On the runway                                        Score: 115  Moves: 76 ]
+
+On the runway
+You're about halfway down the very long runway.  Looking east and west makes you tired at just the thought of walking to either end.
+
+> e
+[ On the runway                                        Score: 115  Moves: 77 ]
+
+On the runway
+The runway is normally a sheet of smooth ice, but these warm temperatures have turned it into a slushway.  There is no way that Santa could get the sleigh up to takeoff speed in this mess.  The runway continues to the west.  The garage is east and the reindeer barn is due north.
+
+> e
+[ West of the workshop                                 Score: 115  Moves: 78 ]
+
+West of the workshop
+This part of the path leads around the workshop to the south and north. You are outside the garage with the reindeer runway to the west.
+
+> s
+[ Southwest of the workshop                            Score: 115  Moves: 79 ]
+
+Southwest of the workshop
+This part of the path leads around the workshop to the north and east.
+
+> e
+[ On the Soapstone Path                                Score: 115  Moves: 80 ]
+
+On the Soapstone Path
+You are outside, south of the Workshop, standing on a path made of soapstone.
+   The path continues south to a delicious looking gingerbread cottage.
+   There is a large sign here.
+
+> s
+[ Outside Santa's cottage                              Score: 115  Moves: 81 ]
+
+Outside Santa's cottage
+The sight of the cottage warms your heart.  It looks positively, absolutely
+edible.  The door is delicately decorated with swirling patterns of icing and
+those little candies that look and taste like ball bearings.  Oddly, the front
+door is open.
+   The official North Pole weather thermometer is here.
+
+> get thermometer
+[ Outside Santa's cottage                              Score: 115  Moves: 82 ]
+You are now carrying the thermometer.
+
+> s
+[ In Santa's chaotic cottage                           Score: 115  Moves: 83 ]
+
+In Santa's chaotic cottage
+Wow, talk about chaos!  Santa Claus is here rushing around trying to get ready
+for the big trip tonight.  You would think that with a whole year to get ready
+and with all the practice he's had that he'd be leisurely sitting by the fire
+with his feet up, collecting his thoughts before he heads out.  Not so.
+Everything is in a state of uproar and the weather isn't helping any either.
+   Santa's blender is here.
+   Santa is trying to decide between his usual red suit or a rain slicker.
+
+> give string to santa
+[ In Santa's chaotic cottage                           Score: 125  Moves: 84 ]
+Gratefully, Santa takes the string and threads it through his belt loops. 'There!'  He looks at his waist and let's out a hearty 'HO! HO! HO!  The boys and girls would have a real laugh if they could see Santa this year.'  Now for the problem at hand.  'I've summoned you, my dear old friend, because Santa has a BIG problem.  Rudolph has not been eating properly all year and Santa fears his nose won't glow bright enough to get us out of this fog.'
+
+> put poinsettia in blender
+[ In Santa's chaotic cottage                           Score: 150  Moves: 85 ]
+You drop the poinsettia into the blender and puree it into a bright red juice.
+
+> get blender
+[ In Santa's chaotic cottage                           Score: 150  Moves: 86 ]
+You are now carrying the kitchen blender.
+
+> n
+[ Outside Santa's cottage                              Score: 150  Moves: 87 ]
+
+Outside Santa's cottage
+The sight of the cottage warms your heart.  It looks positively, absolutely edible.  The door is delicately decorated with swirling patterns of icing and those little candies that look and taste like ball bearings.  Oddly, the front door is open.
+
+> n
+[ On the Soapstone Path                                Score: 150  Moves: 88 ]
+
+On the Soapstone Path
+You are outside, south of the Workshop, standing on a path made of soapstone.
+   The path continues south to a delicious looking gingerbread cottage.
+   There is a large sign here.
+
+> w
+[ Southwest of the workshop                            Score: 150  Moves: 89 ]
+
+Southwest of the workshop
+This part of the path leads around the workshop to the north and east.
+
+> n
+[ West of the workshop                                 Score: 150  Moves: 90 ]
+
+West of the workshop
+This part of the path leads around the workshop to the south and north. You are outside the garage with the reindeer runway to the west.
+
+> w
+[ On the runway                                        Score: 150  Moves: 91 ]
+
+On the runway
+The runway is normally a sheet of smooth ice, but these warm temperatures have turned it into a slushway.  There is no way that Santa could get the sleigh up to takeoff speed in this mess.  The runway continues to the west.  The garage is east and the reindeer barn is due north.
+
+> n
+[ In the reindeer barn                                 Score: 150  Moves: 92 ]
+For some reason, you can't see anything here.
+
+> light lantern
+[ In the reindeer barn                                 Score: 150  Moves: 93 ]
+The lantern is now on.
+
+> open cooler
+[ In the reindeer barn                                 Score: 150  Moves: 94 ]
+The styrofoam cooler is now open.
+Inside, you see the following:
+   Cold beer
+
+> get beer
+[ In the reindeer barn                                 Score: 150  Moves: 95 ]
+You are now carrying the cold beer.
+
+> drink beer
+[ In the reindeer barn                                 Score: 160  Moves: 96 ]
+WOW!  C C C COLD!  C C C C Canadian BEER!!!  Twenty four of them.  Good thing they have those cheap twist off tops because you forgot your opener in your other tights.  You quaff the first 20 and begin to feel a mild glow so you slowly sip the last four and savour the flavour notice the Canadian spelling and the colour of the brew.
+
+> put thermometer in cooler
+[ In the reindeer barn                                 Score: 160  Moves: 97 ]
+You have put the thermometer in the cooler.
+
+> drop cooler
+[ In the reindeer barn                                 Score: 160  Moves: 98 ]
+You drop the styrofoam cooler.
+
+> ne
+[ In the reindeer corral                               Score: 165  Moves: 99 ]
+
+In the reindeer corral
+Whew!  If you thought it smelled bad in the barn...  By the smell of things,
+there's been a large herd of reindeer here recently.  Very recently!!!
+   Rudolph the red nosed reindeer is here.
+
+> z
+[z -> wait]
+[ In the reindeer corral                              Score: 175  Moves: 100 ]
+The mercury in the thermometer has fallen dramatically in the last few seconds since you put it in the icy cooler.  In fact the temperature EVERYWHERE seems to be dropping. A delicate snowflake forms in the air above you and falls to your feet.
+
+Time passes...
+
+> z
+[z -> wait]
+[ In the reindeer corral                              Score: 175  Moves: 101 ]
+Time passes...
+
+> get flake
+[ In the reindeer corral                              Score: 175  Moves: 102 ]
+It's starting to snow EVERYWHERE!  It's snowing in Santa's Office, it's snowing in the closet and it's snowing outside!!! It slowly flutters toward the ground and glistens and sparkles and almost seems to wink at you.  If there were millions of elves crowded around you now, they'd all be smiling.  Santa is going to be very pleased with you.  Looks like Christmas isn't going to be a washout this year after all.
+
+> put flake in blender
+[ In the reindeer corral                              Score: 200  Moves: 103 ]
+There is a blinding flash of light and a puff of greasy black smoke (no adventure would be complete without greasy black smoke).  The boring old poinsettia juice has been magically transformed into 'No Doze Noze Gloze'.
+
+> give juice to reindeer
+[ In the reindeer corral                              Score: 250  Moves: 103 ]
+Rudolph slowly sips at the drink.  After downing the last drop, he raises his head.  You notice that there is a twinkle in the end of his nose.  A shudder runs through his body.  His eyes begin to sparkle and a soft red glow illuminates his nose. You watch in awe as the light intensifies. Rudolph's appearance certainly has changed!  Now he looks like he should.  He let's out a reindeer yelp-of-glee.
+
+You hear a commotion and turn to see Santa running towards you.  He's out of breath, but manages to say, 'I was watching everything you were doing, while I was running around trying to get the last minute preparations completed.  I knew I could trust you to help me out.  Thanks to your wisdom Rudolph is able to guide my sleigh tonight.  Yes, I still need him.  You may have caused it to snow, but the drop in air temperature has only affected the North Pole.  All surrounding areas are still fogged in.'
+
+With those words the other reindeer arrive, with sleigh in tow, of course. Blitzen helps Rudolph into his harness.  Santa climbs into his seat and the last words you hear him exclaim as he drives out of sight are:
+
+    'Merry Christmas to all!!  HO! HO! HO!  On Comet, on Cupid, on........'
+
+Congratulations and thank you for playing the Elf's Adventure.
+
+*** Congratulations.  You have won the game. ***
+
+Your score is 250 (out of 250 possible). You have visited 41 locations (out of 60 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

@@ -1,0 +1,633 @@
+
+Loading game...
+
+                               Lost Property
+
+              The First Adventure attempted by Edward McArdle.
+
+                          First written on the C64
+                     with the Quill Adventure Writer).
+                                    xxx
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+You have to gather some "Lost Property", which is anything you find whose name is enclosed in *asterisks*, and return it to the Vice-Principal's office (where you DROP it).
+
+To find out how you are going at any time, you can type the command SCORE. This is a standard type of adventure, where you type in commands like GET THE DIAMOND or DROP THE ELECTRIC EEL or LOOK AT THE EGG.  To go from one place to another you could type NORTH, or just N, or ENTER THE CAVE.  It is a good idea to always EXAMINE things, or READ messages.  In most adventures you will not solve them in one go, so you should (a) draw a map of your travels and (b) save the game regularly with SAVE.
+
+To restart after loading the game again, type RESTORE.
+
+To repeat a command, type G (or AGAIN).
+
+If you QUIT you have to start the whole game again from scratch, so it
+is a good idea to SAVE the game early and often, and RESTORE when necessary.
+          --- HIT ANY KEY ---
+
+[ Start                                                   Score: 0  Moves: 0 ]
+While you are sitting in the computer room, and waiting for the teacher to come out of the back office (where he has gone for a quick nervous breakdown), there is an announcement from the Vice-Principal. "Attention all students! A number of items have been lost around the school and environs. If you find them, please return them to the Vice-Principal's office. You can identify them by the asterisks around them. Look out for *Treasures*, if you can get them." Before we can let you loose around the school, we must know, are you a GIRL or a BOY?
+
+> girl
+
+[ Computer Room                                          Score: 20  Moves: 1 ]
+This is the school computer room, which is only natural, since you are
+using a computer. It has a set of computers around the walls.
+The door is West. There is some writing on the board.
+   The room is lined with Macintosh computers.
+   The air is warm from the 30 computers.
+
+> w
+[ Corridor.                                              Score: 20  Moves: 2 ]
+This is a bend in the corridor. The maths area is South, the Home Economics area West. There are doors North and East.
+
+> w
+[ corridor                                               Score: 20  Moves: 3 ]
+This is a part of an East-West corridor. There are doors North and South.
+
+> s
+[ Girls' toilet                                          Score: 20  Moves: 4 ]
+This is the girls' toilet. Burnmarks on the ceiling must have been made in
+some mysterious past. A haze of smoke hangs over the room.
+   There is a purse here that someone has left behind.
+
+> open purse
+[ Girls' toilet                                          Score: 20  Moves: 5 ]
+You have opened the purse.
+Inside, you see the following:
+   There is a small key here.
+
+> get key
+[ Girls' toilet                                          Score: 20  Moves: 6 ]
+You pick up the small key.
+
+> n
+[ corridor                                               Score: 20  Moves: 7 ]
+This is a part of an East-West corridor. There are doors North and South.
+
+> w
+[ corridor                                               Score: 20  Moves: 8 ]
+This is the end of a corridor. There are doors leading outside to the West, and rooms North and South.
+
+> n
+[ Typing room.                                           Score: 20  Moves: 9 ]
+This is a typing room. There are typewriters on the central tables and
+computers around the walls.
+   The typewriters are rather beaten up.
+   Your best friend is here, with you.
+
+> s
+[ corridor                                              Score: 20  Moves: 10 ]
+This is the end of a corridor. There are doors leading outside to the West,
+and rooms North and South.
+   Your best friend is here, with you.
+
+> e
+[ corridor                                              Score: 20  Moves: 11 ]
+This is a part of an East-West corridor. There are doors North and South.
+   Your best friend is here, with you.
+
+> e
+[ Corridor.                                             Score: 20  Moves: 12 ]
+This is a bend in the corridor. The maths area is South, the Home Economics
+area West. There are doors North and East.
+   Your best friend is here, with you.
+
+> n
+[ Music Room                                            Score: 20  Moves: 13 ]
+This is a little office, with a lot of beaten-up musical instruments.
+It is used as a music room.
+   There is a shiny new trombone here.
+   There is a brass trumpet here.
+   There is a beaten-up flute here.
+   Your best friend is here, with you.
+
+> play flute
+[ Music Room                                            Score: 30  Moves: 14 ]
+Suddenly a creature appears - a man with cloven hooves! It is the god, Pan! He likes your playing so much that he gives you a present! Then he vanishes.
+
+> s
+[ Corridor.                                             Score: 30  Moves: 15 ]
+This is a bend in the corridor. The maths area is South, the Home Economics
+area West. There are doors North and East.
+   Your best friend is here, with you.
+
+> s
+[ corridor                                              Score: 30  Moves: 16 ]
+This is a corridor which runs North-South. There is a Year 12 Common
+Room to the East.
+   Your best friend is here, with you.
+
+> s
+[ A north-south corridor.                               Score: 30  Moves: 17 ]
+This is a north-south corridor. To the East is a maths classroom.
+To the west is a door out to the schoolyard.
+   Your best friend is here, with you.
+
+> e
+[ A Mathematics classroom.                              Score: 30  Moves: 18 ]
+This is a rather bare mathematics classroom, with tables, chairs and
+dilapidated posters on the back walls. There is some writing on the
+blackboard. Strangely, there is an open trapdoor in the floor.
+   The atmosphere is filled with dust and chalk particles.
+   The room is bare and rather uninteresting.
+   Your best friend is here, with you.
+
+> read writing
+[ A Mathematics classroom.                              Score: 30  Moves: 19 ]
+The magic word is ALGEBRA.
+
+> w
+[ A north-south corridor.                               Score: 30  Moves: 20 ]
+This is a north-south corridor. To the East is a maths classroom.
+To the west is a door out to the schoolyard.
+   Your best friend is here, with you.
+
+> s
+[ Corridor.                                             Score: 30  Moves: 21 ]
+The corridor runs north-south. There is a science room east.
+   Your best friend is here, with you.
+
+> e
+[ Science room.                                         Score: 30  Moves: 22 ]
+This is a well-lit science room, with science equipment all round.
+There are brightly-coloured posters on the walls, and science benches
+abound.
+   There is a beautiful snake in a glass case.
+   There is a glass drinking cup here.
+   There is a large fishtank here.
+   Many of the windows are blacked out by dark blinds.
+   Your best friend is here, with you.
+
+> turn tap
+[ Science room.                                         Score: 40  Moves: 23 ]
+Oh, no! It was a rare Saharan dust-swimmer, Mr Greenpiece's favourite pet! It turns to stone when it gets wet!
+
+> get fish
+[ Science room.                                         Score: 40  Moves: 24 ]
+You pick up the amethyst fish.
+
+> w
+[ Corridor.                                             Score: 40  Moves: 25 ]
+The corridor runs north-south. There is a science room east.
+   Your best friend is here, with you.
+
+> n
+[ A north-south corridor.                               Score: 40  Moves: 26 ]
+This is a north-south corridor. To the East is a maths classroom.
+To the west is a door out to the schoolyard.
+   Your best friend is here, with you.
+
+> w
+[ Schoolyard                                            Score: 40  Moves: 27 ]
+On the asphalt a group of children is playing cricket. They ignore you. You
+feel like playing. To the south is a glass door into the school, and there is a
+rather broken-looking door to the west.
+   There is a rubbish bin here, in case you are carrying some trash.
+   The cricket players are both girls and boys
+   Your best friend is here, with you.
+
+> open bin
+[ Schoolyard                                            Score: 50  Moves: 28 ]
+You have opened the bin.
+Inside, you see the following:
+   There is a *DIAMOND BRACELET* here!
+
+> get bracelet
+[ Schoolyard                                            Score: 50  Moves: 29 ]
+You pick up the diamond bracelet.
+
+> n
+[ An asphalted yard.                                    Score: 50  Moves: 30 ]
+The yard is asphalted, and children are running about, ignoring you. At one
+end are some seats under the one surviving, enormous tree, where students
+can eat lunch. To the west is the canteen, which appears to be open.
+   Scraps of rubbish make the place look untidy.
+   Your best friend is here, with you.
+
+> w
+[ Canteen.                                              Score: 50  Moves: 31 ]
+This is the canteen. It is not very crowded, as lunch is well over.
+The mothers who run it are gossiping at the back of the room.
+   There is a delicious-looking meat pie here.
+   Your best friend is here, with you.
+
+> buy pie
+[ Canteen.                                              Score: 50  Moves: 32 ]
+
+O.K.
+
+> e
+[ An asphalted yard.                                    Score: 50  Moves: 33 ]
+The yard is asphalted, and children are running about, ignoring you. At one
+end are some seats under the one surviving, enormous tree, where students
+can eat lunch. To the west is the canteen, which appears to be open.
+   Scraps of rubbish make the place look untidy.
+   Your best friend is here, with you.
+
+> climb tree
+
+[ You are in MAGIC FARAWAY LAND!                        Score: 50  Moves: 34 ]
+You are in MAGIC FARAWAY LAND! Who would have thought it was that tree! This is a land where the normal laws of direction may not apply, where the unexpected may be expected!
+
+> n
+[ The Forbidding Castle.                                Score: 50  Moves: 35 ]
+You are outside the front of a forbidding castle. The drawbridge is up, and
+the walls are featureless and black. There is no way in.
+   Black clouds loom ominously above.
+   The castle seems to be uninhabited.
+
+> s
+[ Gingerbread house.                                    Score: 50  Moves: 36 ]
+You are outside a pretty Gingerbread House. Through the window you can
+see a kindly old lady sweeping her floor. She smiles gently at you and goes
+on with her work. The door is open, and a soft light illuminates the lollies
+set into the wall.
+   The garden is like frosting, with chocolate lollies for flowers.
+
+> eat house
+Owww! You nearly broke your tooth!
+
+[ Gingerbread house.                                    Score: 60  Moves: 37 ]
+
+> get ring
+[ Gingerbread house.                                    Score: 60  Moves: 38 ]
+You pick up the sapphire ring.
+
+> s
+[ Poppy Field.                                          Score: 60  Moves: 39 ]
+You are in a giant field of poppies, which give off a sensuous aroma.
+There is a path made of yellow brick, but it is hard to see. In the distance
+there is a beautiful city, of a uniform emerald colour.
+The skies are blue.
+   There are hundreds of poppies fluttering in the wind.
+
+> examine poppies
+[ Poppy Field.                                          Score: 70  Moves: 40 ]
+Hey! I found something!
+
+> get diploma
+[ Poppy Field.                                          Score: 70  Moves: 41 ]
+You pick up the scarecrow's diploma.
+
+> algebra
+[ Inside a computer.                                    Score: 80  Moves: 42 ]
+You feel yourself... shrinking, and whizzed through the air. You find yourself on a plastic floor with strange metallic markings on it. As a computer whiz you recognize it as a circuit board. You are inside a computer!! You see something...
+
+You are inside a computer! You have been miniaturized somehow!
+Around you are miles (or perhaps millimetres?) of circuits.
+   There is a *SILVER TRANSISTOR* here.
+
+> get transistor
+[ Inside a computer.                                    Score: 80  Moves: 43 ]
+You pick up the silver transistor.
+
+> u
+[ Computer Room                                         Score: 80  Moves: 44 ]
+This is the school computer room, which is only natural, since you are
+using a computer. It has a set of computers around the walls.
+The door is West. There is some writing on the board.
+   The room is lined with Macintosh computers.
+   The air is warm from the 30 computers.
+
+> w
+[ Corridor.                                             Score: 80  Moves: 45 ]
+This is a bend in the corridor. The maths area is South, the Home Economics area West. There are doors North and East.
+
+> s
+[ corridor                                              Score: 80  Moves: 46 ]
+This is a corridor which runs North-South. There is a Year 12 Common Room to the East.
+
+> s
+[ A north-south corridor.                               Score: 80  Moves: 47 ]
+This is a north-south corridor. To the East is a maths classroom. To the west is a door out to the schoolyard.
+
+> w
+[ Schoolyard                                            Score: 80  Moves: 48 ]
+On the asphalt a group of children is playing cricket. They ignore you. You
+feel like playing. To the south is a glass door into the school, and there is a
+rather broken-looking door to the west.
+   There is a rubbish bin here, in case you are carrying some trash.
+   The cricket players are both girls and boys
+
+> s
+[ Corridor.                                             Score: 80  Moves: 49 ]
+This corridor runs east-west. To the north is a glass door out into the yard, and south is a grassy area. The whole corridor is glass encased, so that it is a comfortable place to be in cold weather.
+
+> e
+[ Foyer.                                                Score: 80  Moves: 50 ]
+This is the foyer. To the south is the Administration area. East is the front
+door, where you are not allowed to go during school hours.
+North and West are corridors.
+   A menacing lion is in the foyer.
+
+> feed pie to lion
+[ Foyer.                                                Score: 80  Moves: 51 ]
+The lion eats the pie
+and goes to sleep.
+
+> s
+[ Lobby.                                                Score: 80  Moves: 52 ]
+You are in the lobby. The sickbay is south, but is out of bounds. North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
+
+> w
+[ V.P.'s office.                                        Score: 80  Moves: 53 ]
+This is the Vice-Principal's office. It is tidy and clean. DROP your treasures here, and SCORE.
+
+> drop gold flute
+[ V.P.'s office.                                        Score: 80  Moves: 54 ]
+The vice-principal puts it away and pats you benignly on the head. You drop the flute.
+
+> drop fish
+[ V.P.'s office.                                        Score: 80  Moves: 55 ]
+The vice-principal puts it away and pats you benignly on the head. You drop the fish.
+
+> drop bracelet
+[ V.P.'s office.                                        Score: 80  Moves: 56 ]
+The vice-principal puts it away and pats you benignly on the head. You drop the bracelet.
+
+> drop ring
+[ V.P.'s office.                                        Score: 80  Moves: 57 ]
+The vice-principal puts it away and pats you benignly on the head. You drop the ring.
+
+> drop diploma
+[ V.P.'s office.                                        Score: 80  Moves: 58 ]
+The vice-principal puts it away and pats you benignly on the head. You drop the diploma.
+
+> drop transistor
+[ V.P.'s office.                                        Score: 80  Moves: 59 ]
+The vice-principal puts it away and pats you benignly on the head. You drop the transistor.
+
+> e
+[ Lobby.                                                Score: 80  Moves: 60 ]
+You are in the lobby. The sickbay is south, but is out of bounds. North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
+
+> n
+[ Foyer.                                                Score: 80  Moves: 61 ]
+This is the foyer. To the south is the Administration area. East is the front
+door, where you are not allowed to go during school hours.
+North and West are corridors.
+   There is a sleeping lion here.
+
+> w
+[ Corridor.                                             Score: 80  Moves: 62 ]
+This corridor runs east-west. To the north is a glass door out into the yard, and south is a grassy area. The whole corridor is glass encased, so that it is a comfortable place to be in cold weather.
+
+> w
+[ Corridor.                                             Score: 80  Moves: 63 ]
+The corridor continues west, and branches off south, but unfortunately Mad Murgatroyd, the science teacher, has been putting in his force-fields again, so you cannot go there. That man is annoying! North is the library, or Resource Centre.
+
+> n
+[ The Resource Centre.                                  Score: 80  Moves: 64 ]
+The Resource Centre is the showroom of the school. There are shelves of
+books, and some books lying around loose. You can go any direction from
+here (horizontally, that is!)
+   There are shelves of carefully sorted books.
+
+> examine shelves
+[ The Resource Centre.                                  Score: 90  Moves: 65 ]
+Hey! I found something!
+
+> get book
+[ The Resource Centre.                                  Score: 90  Moves: 66 ]
+You pick up the poetry book.
+
+> n
+[ Computer area.                                        Score: 90  Moves: 67 ]
+This is a small computer area where students can study Pascal and C and
+Zork, etc. The exit is South.
+   There is an IBM computer here.
+
+> examine computers
+[ Computer area.                                       Score: 100  Moves: 68 ]
+This is a small computer area where students can study Pascal and C and
+Zork, etc. The exit is South.
+   There is an IBM computer here.
+   There is a valuable *COMPUTER GAME* here.
+
+> examine computers
+[ Computer area.                                       Score: 110  Moves: 69 ]
+Hey! I found something!
+
+This is a small computer area where students can study Pascal and C and
+Zork, etc. The exit is South.
+   There is an IBM computer here.
+   There is a valuable *COMPUTER GAME* here.
+   You see an interesting *RARE PRIME NUMBER*!
+
+> get game
+[ Computer area.                                       Score: 110  Moves: 70 ]
+You pick up the computer game.
+
+> get number
+[ Computer area.                                       Score: 110  Moves: 71 ]
+You pick up the prime number.
+
+> s
+[ The Resource Centre.                                 Score: 110  Moves: 72 ]
+The Resource Centre is the showroom of the school. There are shelves of
+books, and some books lying around loose. You can go any direction from
+here (horizontally, that is!)
+   There are shelves of carefully sorted books.
+
+> w
+[ Video room.                                          Score: 110  Moves: 73 ]
+This is a darkened video room, with some empty seats. A class is dozing.
+The exit is east.
+   There is a mathematics video on the screen.
+
+> examine video
+There is a maths video showing. It is so boring you fall asleep...
+
+[ Dream                                                Score: 110  Moves: 74 ]
+You don't see any video here.
+
+You are in a dream. Vague images float about, triangles, squares, numbers.
+
+> s
+[ Sea.                                                 Score: 120  Moves: 75 ]
+You are floating in the sea. Savage octagons swim around you, waving their
+135í angles at you.
+   There is a *PLATINUM SURFBOARD* here. ( floating on the dream)
+
+> get surfboard
+[ Sea.                                                 Score: 120  Moves: 76 ]
+You pick up the platinum surfboard.
+
+> e
+[ Dream                                                Score: 120  Moves: 77 ]
+You are in a dream. Vague images float about, triangles, squares, numbers.
+
+> u
+[ Maximum and minimum area...                          Score: 120  Moves: 78 ]
+It is a beach... but it seems diminishing and increasing all the
+time. Most
+disorienting!
+   There is a bucket and spade here.
+
+> get spade
+[ Maximum and minimum area...                          Score: 120  Moves: 79 ]
+You pick up the metal spade.
+
+> u
+[ Baseball diamond.                                    Score: 120  Moves: 80 ]
+You are in the middle of a huge baseball diamond. The bases seem distant and vague. The ground is soft grass.
+
+> dig
+[ Baseball diamond.                                    Score: 130  Moves: 81 ]
+Hey! I found something!
+
+You are in the middle of a huge baseball diamond. The bases seem distant
+and vague. The ground is soft grass.
+   There is an *AUTOGRAPHED BASEBALL* here.
+
+> get baseball
+[ Baseball diamond.                                    Score: 130  Moves: 82 ]
+You pick up the autographed baseball.
+
+> e
+[ Dream                                                Score: 130  Moves: 83 ]
+You are in a dream. Vague images float about, triangles, squares, numbers.
+
+> d
+[ By the cylinder.                                     Score: 130  Moves: 84 ]
+There is a cylindrical pool here. The waters are clear and inviting.
+
+Light plays on the surface of the water. A *diamond necklace* shimmers under the water.
+
+> get necklace
+
+[ Video room.                                          Score: 130  Moves: 85 ]
+As your hand gets wet you realize you have dribbled in your sleep. You wake up and see that the video is just ending.
+
+This is a darkened video room, with some empty seats. A class is dozing.
+The exit is east.
+   There is a blank video screen here.
+
+> e
+[ The Resource Centre.                                 Score: 130  Moves: 86 ]
+The Resource Centre is the showroom of the school. There are shelves of
+books, and some books lying around loose. You can go any direction from
+here (horizontally, that is!)
+   There are shelves of carefully sorted books.
+
+> s
+[ Corridor.                                            Score: 130  Moves: 87 ]
+The corridor continues west, and branches off south, but unfortunately Mad Murgatroyd, the science teacher, has been putting in his force-fields again, so you cannot go there. That man is annoying! North is the library, or Resource Centre.
+
+> e
+[ Corridor.                                            Score: 130  Moves: 88 ]
+This corridor runs east-west. To the north is a glass door out into the yard, and south is a grassy area. The whole corridor is glass encased, so that it is a comfortable place to be in cold weather.
+
+> e
+[ Foyer.                                               Score: 130  Moves: 89 ]
+This is the foyer. To the south is the Administration area. East is the front
+door, where you are not allowed to go during school hours.
+North and West are corridors.
+   There is a sleeping lion here.
+
+> s
+[ Lobby.                                               Score: 130  Moves: 90 ]
+You are in the lobby. The sickbay is south, but is out of bounds. North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
+
+> w
+[ V.P.'s office.                                       Score: 130  Moves: 91 ]
+This is the Vice-Principal's office. It is tidy and clean.
+DROP your treasures here, and SCORE.
+   There is a *DIAMOND BRACELET* here!
+   There is an *AMETHYST FISH* here.
+   You have a *GOLD FLUTE*.
+   There is a *SILVER TRANSISTOR* here.
+   There is a *SAPPHIRE RING* here.
+   There is a rolled-up scroll here. It is a *DIPLOMA*!
+
+> drop book
+[ V.P.'s office.                                       Score: 130  Moves: 92 ]
+The vice-principal puts it away and pats you benignly on the head. You drop the book.
+
+> drop game
+[ V.P.'s office.                                       Score: 130  Moves: 93 ]
+The vice-principal puts it away and pats you benignly on the head. You drop the game.
+
+> drop number
+[ V.P.'s office.                                       Score: 130  Moves: 94 ]
+It sounds Aurible! (Latin joke).
+You drop the number.
+
+> drop surfboard
+[ V.P.'s office.                                       Score: 130  Moves: 95 ]
+The vice-principal puts it away and pats you benignly on the head. You drop the surfboard.
+
+> drop baseball
+[ V.P.'s office.                                       Score: 130  Moves: 96 ]
+The vice-principal puts it away and pats you benignly on the head. You drop the baseball.
+
+> e
+[ Lobby.                                               Score: 130  Moves: 97 ]
+You are in the lobby. The sickbay is south, but is out of bounds. North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
+
+> n
+[ Foyer.                                               Score: 130  Moves: 98 ]
+This is the foyer. To the south is the Administration area. East is the front
+door, where you are not allowed to go during school hours.
+North and West are corridors.
+   There is a sleeping lion here.
+
+> w
+[ Corridor.                                            Score: 130  Moves: 99 ]
+This corridor runs east-west. To the north is a glass door out into the yard, and south is a grassy area. The whole corridor is glass encased, so that it is a comfortable place to be in cold weather.
+
+> n
+[ Schoolyard                                          Score: 130  Moves: 100 ]
+On the asphalt a group of children is playing cricket. They ignore you. You
+feel like playing. To the south is a glass door into the school, and there is a
+rather broken-looking door to the west.
+   There is a rubbish bin here, in case you are carrying some trash.
+   The cricket players are both girls and boys
+
+> w
+You are in the boys' toilet!
+You are so embarrassed by the writing on the wall that you faint...
+
+[ The sickbay.                                        Score: 130  Moves: 101 ]
+The sickbay is a small, sterile room, with locked cabinets, and the bed you
+lie on. The door is north. Oddly enough, it is possible to go UP or DOWN from
+here...
+   There is a first-aid box here.
+
+> unlock box with key
+[ The sickbay.                                        Score: 130  Moves: 102 ]
+You unlock the box with the key.
+
+> open box
+[ The sickbay.                                        Score: 140  Moves: 103 ]
+You have opened the box.
+Inside, you see the following:
+   There is an *EMERALD BROOCH* here.
+
+> get brooch
+[ The sickbay.                                        Score: 140  Moves: 104 ]
+You pick up the emerald brooch.
+
+> u
+[ In HEAVEN!                                          Score: 150  Moves: 105 ]
+You are in Heaven! I didn't think you were that sick! Around you angels run
+around playing electric guitars, kicking footballs, playing golf and tennis,
+and relaxing at chess, or some more difficult variation like Vulcan chess.
+   There is a gleaming *HALO* here.
+
+> get halo
+[ WIN!                                                Score: 140  Moves: 105 ]
+You bring all your lost property to the Vice-Principal's office! He is so pleased that he allows you to leave school 4329 microseconds early!
+
+***** You have won! *****
+
+Your score is 140 (out of 150 possible). You have visited 37 locations (out of 62 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

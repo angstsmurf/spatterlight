@@ -1,0 +1,667 @@
+
+Loading game...
+
+                      +-----------------------------+
+                      |   The Squynchia Adventure   |
+                      |        (Version 1.5)        |
+                      |                             |
+                      |      By M. & T. Frank       |
+                      |                             |
+                      | Adapted for AGT Version 1.5 |
+                      |      By David Malmberg      |
+                      +-----------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                                  Squynchia!
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      You lay relaxing in the shade of a tree as you study dawn's pearly skies
+and recall last night's dream...
+
+T'was the queerest creature you've ever seen.  The head, a perfect sphere, bobbed atop an equally round body made up entirely of flab.  His rubbery body, reminding you much of a large rubber ball, was bereft of any arms or legs, save for a single arm suspended over its head, seeming to grow out of the nape of its neck.  Its skin was smooth and colorless and a large thin crown stood at a tilt on its head.  A pair of pince-nez hung where a nose should have been, and wrinkles, creased from laughter, were at both sides of his twinkling blue eyes.  Sideburns adorn the sides of his face, and he stands about as high as your waist.
+
+It came to you, swinging from branch to branch with its solitary arm, then dropping to the ground and bouncing up to another branch.  It finally drops in front of you, as you stare at the Squynch in bewilderment.  It gathers itself up dramatically, draws a deep breath and exhales it slowly and thoughtfully.
+
+"I, Squeeb II, Fifth of the Squynchian Lords, comes before you with a mission of bravery and cunning", it begins.  "The land of Squynchia lays in turmoil, attacked and plundered by hordes of ogres and orcs.  The Lords of the Squynchian empire had the only means of controlling these...these BEASTS!", it roars powerfully.  "But it has been stolen.  Stolen from the very crown on my head!", it wails, pointing to a gaping hole in his crown.  "It is the fabled and legendary Ruby of Ancient Franklore..."
+
+".....I implore you in the name of my people and country".  It ends with a long drawn gasp.  "You  will do  it of course.....?"   You begin to stammer your protests as a broad smile widens on its face.  "I knew you would!", it cries.  It disappears with a bright flash as you stare at empty space dazedly.
+
+You awaken.
+
+[Press any key...]
+c
+
+[ Clearing                                                Score: 0  Moves: 0 ]
+This is a pleasant clearing with exits in several directions.  From the south
+you hear voices quarreling childishly.
+   A large tree looms above you here.
+   You see an old, weathered piece of paper.
+
+> climb up the tree
+[ Top of Tree                                             Score: 0  Moves: 1 ]
+You climb up the tree.
+
+A breath-taking view of this part of Squynchia can be seen from up here.
+Encampments of ogres and orcs can be seen everywhere.  A splendid castle
+with flags bearing Squeeb's royal emblem can be seen to the east.
+   You are perched on the top-most branches very precariousily.
+   There is a large, gnarled staff here.
+
+> get staff
+[ Top of Tree                                             Score: 0  Moves: 2 ]
+You are now carrying the gnarled staff.
+
+> climb down tree
+[ Clearing                                                Score: 0  Moves: 3 ]
+You manage to make it to the ground safely.
+
+This is a pleasant clearing with exits in several directions.  From the south
+you hear voices quarreling childishly.
+   A large tree looms above you here.
+   You see an old, weathered piece of paper.
+
+> w
+[ Squynchian Home                                         Score: 0  Moves: 4 ]
+This is a sparsely furnished Squynchian home with exits to the north,west and
+east.  An elderly Squynch bounceswings through the entrance and drops down in
+front of you.  It mutters something about unexpected visitors and exits.
+   There is a wax candle here.
+   A worn-out doormat lies here.
+
+> get doormat and candle
+[ Squynchian Home                                         Score: 0  Moves: 6 ]
+Removing the doormat reveals a rusty key engulfed in the glop usually found under doormats. You are now carrying the wax candle.
+
+> get key
+[ Squynchian Home                                         Score: 0  Moves: 7 ]
+You are now carrying the rusty key.
+
+> w
+[ Bedroom                                                 Score: 0  Moves: 8 ]
+This is the bedroom of the Squynchian home.  An exit lies to the east.
+   There is a dark, metal pipe here.  It smells of smoke.
+   There is an exquisite Squynchian vase here.
+
+> get vase and pipe
+[ Bedroom                                                Score: 0  Moves: 10 ]
+You are now carrying the ornate vase.
+You are now carrying the metal pipe.
+
+> e
+[ Squynchian Home                                        Score: 0  Moves: 11 ]
+This is a sparsely furnished Squynchian home with exits to the north,west and east.  An elderly Squynch bounceswings through the entrance and drops down in front of you.  It mutters something about unexpected visitors and exits.
+
+> n
+[ Front of Well                                          Score: 0  Moves: 12 ]
+You are standing in front of an old well.  There are exits to the south, where
+a house can be seen, and downwards into the wells interior.
+   There is a crumbling well made of stone blocks here.
+
+> d
+[ Well                                                   Score: 0  Moves: 13 ]
+You are in the bottom of a well made of stone blocks.  The only apparent exit
+is upwards.
+   A thin layer of ice covers the entire bottom of the well.
+   An indistinguishable object is covered by the ice.
+   There is a loose block is off to one side.
+
+> light pipe
+[ Well                                                  Score: 25  Moves: 14 ]
+The pipe is now lit and it warms up a bit.
+
+> put pipe on ice
+[ Well                                                  Score: 55  Moves: 15 ]
+The ice starts sizzling, fizzling, and rapidly evaporating, as great billows of steamy vapor, billow out of the well.  The ice melts away to reveal an old, discarded carpet of Squynchian ancestry.
+
+> get carpet
+[ Well                                                  Score: 55  Moves: 16 ]
+Upon removing the carpet a trapdoor is revealed!.......How dull.
+
+> examine it
+[ Well                                                  Score: 55  Moves: 17 ]
+The carpet is woven of flaming, interwining, blue and red strands of wool, a perfect example of exquisite Squynchian tapestry.  The carpet is ornately decorated, and a label is attached to its side.  The carpet is presently rolled up.
+
+> read label
+[ Well                                                  Score: 55  Moves: 18 ]
+The label reads:
+
+      "To operate this carpet, just say rise..."
+
+The rest of the label is too worn to be legible.  The only other words you can make out, is a `Tumble dry' notice at the bottom.
+
+> open trapdoor
+[ Well                                                  Score: 55  Moves: 19 ]
+Opened.
+
+> enter trapdoor
+[ Small Room                                            Score: 55  Moves: 20 ]
+You're in a small dank room with a solitary exit up.
+   There is an old wooden pail here.
+
+> get pail
+[ Small Room                                            Score: 55  Moves: 21 ]
+You are now carrying the wooden pail.
+
+> u
+[ Well                                                  Score: 55  Moves: 22 ]
+You are in the bottom of a well made of stone blocks.  The only apparent exit
+is upwards.
+   There is a dark, metal pipe here.  It smells of smoke.
+   There is a loose block is off to one side.
+   An old, rotting trapdoor lies at the bottom of the well.
+
+> get block
+[ Well                                                  Score: 55  Moves: 23 ]
+As you pull out the block, an aged, and yellowed note flutters out and lands at your feet.
+
+> read note
+[ Well                                                  Score: 55  Moves: 24 ]
+The note reads:
+       "Sorry, there are no secret passages, glorious treasures, or gory
+        monsters, and don't think you're getting any points either.
+
+> get pipe
+[ Well                                                  Score: 55  Moves: 25 ]
+You are now carrying the metal pipe.
+
+> put block in pail
+[ Well                                                  Score: 55  Moves: 26 ]
+Done.
+
+> u
+[ Front of Well                                         Score: 55  Moves: 27 ]
+You are standing in front of an old well.  There are exits to the south, where
+a house can be seen, and downwards into the wells interior.
+   There is a crumbling well made of stone blocks here.
+
+> s
+[ Squynchian Home                                       Score: 55  Moves: 28 ]
+This is a sparsely furnished Squynchian home with exits to the north,west and east.  An elderly Squynch bounceswings through the entrance and drops down in front of you.  It mutters something about unexpected visitors and exits.
+
+> e
+[ Clearing                                              Score: 55  Moves: 29 ]
+This is a pleasant clearing with exits in several directions.  From the south
+you hear voices quarreling childishly.
+   A large tree looms above you here.
+   You see an old, weathered piece of paper.
+
+> n
+[ Boulder Room                                          Score: 55  Moves: 30 ]
+The trees thin out here to reveal a cove, shrouded in a fine mist.
+   There is a huge boulder barring your way into the cove.
+
+> unroll carpet
+[ Boulder Room                                          Score: 55  Moves: 31 ]
+Done.
+
+> put rug under boulder
+[ Boulder Room                                          Score: 55  Moves: 32 ]
+Done.
+
+> say rise
+[ Boulder Room                                          Score: 55  Moves: 33 ]
+A slow quiet rumble slowly crescendos to an ear-splitting roar of an avalanche of tremendous boulders! You leap backwards convulsively and watch in awe as the boulder slowly rises up into the air.  It rises higher and higher until it is but a speck in the sky.  Unfortunately, you didn't know the directions to call it back.
+
+> n
+[ Pirate Cove                                           Score: 55  Moves: 34 ]
+This is a strange cove, with swirling mists clinging to your ankles.  The
+ground is strewn with rubble.  A dark exit leads to the east, and there is an
+exit to the south.
+   An unusual silver coin lies here amidst the rubble.
+   There is a large flag flying the insignia of a skull and crossbones.
+
+> e
+[ Gloom                                                 Score: 55  Moves: 35 ]
+A heavy and thick gloom resides in this room, rendering your vision almost
+useless.  You grope aimlessly for the entrance, and manage to knock something
+over.
+   There is an ancient revolver here.
+
+> get gun
+[ Gloom                                                 Score: 55  Moves: 36 ]
+There is a bar of gold here, embedded in the center of an X.  Now what's a bar of gold doin' in middle of an X, in a Pirate's cove?
+
+You are now carrying the ancient gun.
+
+> get gold
+[ Gloom                                                 Score: 55  Moves: 37 ]
+There is a bar of gold here, embedded in the center of an X.  Now what's a bar of gold doin' in middle of an X, in a Pirate's cove?
+
+Taken.
+
+> w
+[ Pirate Cove                                           Score: 55  Moves: 38 ]
+This is a strange cove, with swirling mists clinging to your ankles.  The
+ground is strewn with rubble.  A dark exit leads to the east, and there is an
+exit to the south.
+   An unusual silver coin lies here amidst the rubble.
+   There is a large flag flying the insignia of a skull and crossbones.
+
+> s
+[ Boulder Room                                          Score: 55  Moves: 39 ]
+The trees thin out here to reveal a cove, shrouded in a fine mist.
+
+> s
+[ Clearing                                              Score: 55  Moves: 40 ]
+This is a pleasant clearing with exits in several directions.  From the south
+you hear voices quarreling childishly.
+   A large tree looms above you here.
+   You see an old, weathered piece of paper.
+
+> e
+[ Front of Castle                                       Score: 55  Moves: 41 ]
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
+making entrance impossible without a drawbridge.  A clearing can be seen to
+the west.
+   Fortunately, the drawbridge is presently down now.
+   A heavily muscled orc is scowling at you.  "What've y'got bud?", it grunts.
+
+> show gold to orc
+[ Front of Castle                                       Score: 55  Moves: 42 ]
+The orc's eyeballs widen, and his mouth hangs agape, as he watches your every move, slowly closing in on you.
+
+> n
+[ Front of Moat                                         Score: 55  Moves: 43 ]
+You are standing in front of a moat lying to the east.  The rear of a cove of some sort is apparent to the north, and two other exits lies south and west.
+
+> throw gold
+[ Front of Moat                                         Score: 85  Moves: 44 ]
+An orc followed you in, carefully scrutinizing your load.  Upon sighting the gold, his eyeballs bulge out revoltingly and he slowly closes in on you. With wild, and frenzied yowls of greed, the orc charges after it and takes a wild leap into the moat.  From the loud, splintering, crack of a smashing skull, and from the cease of air bubbles on the surface, you surmise he died.
+
+> s
+[ Front of Castle                                       Score: 85  Moves: 45 ]
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
+making entrance impossible without a drawbridge.  A clearing can be seen to
+the west.
+   Fortunately, the drawbridge is presently down now.
+
+> e
+[ Drawbridge                                            Score: 85  Moves: 46 ]
+You are now on the drawbridge in front of Squeeb's castle which lies to the
+east.  There is another exit to the west.
+   A moat, on either side of you, flows beneath the drawbridge.
+
+> e
+[ Waiting Room                                          Score: 85  Moves: 47 ]
+This appears to be the royal waiting room of the castle.  Benches line the
+wall with strange curvy partitions.  Hooks can be seen for hats, but none for
+any clothes.  Odd.  There is an exit to the north, west, and east.
+   In the corner, you see a crumpled candy wrapper with writing on it.
+   There is a small lunchbox here.
+
+> e
+[ West End of Hallway                                   Score: 85  Moves: 48 ]
+This is the west end of the royal hallway.  Polished marble floors stretch across the hallway continuing eastward.  There are exits to the south and west.
+
+> s
+[ Royal Laundry Room                                    Score: 85  Moves: 49 ]
+You are in middle of the Royal Laundry Room.  The only exit is to the north.
+   There is a solitary clothline stretching from wall to wall.
+   There is a wooden clothpin here. ( on clothline )
+   There is a large pile of dirty laundry here.
+
+> examine clothline
+[ Royal Laundry Room                                    Score: 85  Moves: 50 ]
+There is a clothpin attached to the clothline. The clothline is made of thin hemp and stretches from wall to wall.
+
+> get pin
+[ Royal Laundry Room                                    Score: 85  Moves: 51 ]
+There is a clothpin attached to the clothline. Taken.
+
+> n
+[ West End of Hallway                                   Score: 85  Moves: 52 ]
+There is a clothpin attached to the clothline.
+
+This is the west end of the royal hallway.  Polished marble floors stretch across the hallway continuing eastward.  There are exits to the south and west.
+
+> w
+[ Waiting Room                                          Score: 85  Moves: 53 ]
+This appears to be the royal waiting room of the castle.  Benches line the
+wall with strange curvy partitions.  Hooks can be seen for hats, but none for
+any clothes.  Odd.  There is an exit to the north, west, and east.
+   In the corner, you see a crumpled candy wrapper with writing on it.
+   There is a small lunchbox here.
+
+> w
+[ Drawbridge                                            Score: 85  Moves: 54 ]
+You are now on the drawbridge in front of Squeeb's castle which lies to the
+east.  There is another exit to the west.
+   A moat, on either side of you, flows beneath the drawbridge.
+
+> w
+[ Front of Castle                                       Score: 85  Moves: 55 ]
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
+making entrance impossible without a drawbridge.  A clearing can be seen to
+the west.
+   Fortunately, the drawbridge is presently down now.
+
+> n
+[ Front of Moat                                         Score: 85  Moves: 56 ]
+You are standing in front of a moat lying to the east.  The rear of a cove of some sort is apparent to the north, and two other exits lies south and west.
+
+> n
+[ On Top of Cove                                        Score: 85  Moves: 57 ]
+You are standing on top of a cove of some sort.  An incredibly horrid,
+mind-curdling stench hits you with a blast, as you search for its source.
+   There is a shiny vial here.  You detect some lettering inscribed on it.
+   A filthy, reeking, hermit resides here, shooing at you nastily.
+
+> pin nose with clothpin
+[ On Top of Cove                                        Score: 85  Moves: 58 ]
+The clothpin is now firmly pinned to your nose, successfully obstructing your nasal passage, entirely obliterating your sense of smell.
+
+> get vial
+[ On Top of Cove                                       Score: 100  Moves: 59 ]
+The clothpin just barely keeps out the lurid odor, as you bend down and snatch the vial from the ground.  The hermit haughtily declares how silly you look, as if there were some bad smell around here.
+
+> s
+[ Front of Moat                                        Score: 100  Moves: 60 ]
+You are standing in front of a moat lying to the east.  The rear of a cove of some sort is apparent to the north, and two other exits lies south and west.
+
+> s
+[ Front of Castle                                      Score: 100  Moves: 61 ]
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
+making entrance impossible without a drawbridge.  A clearing can be seen to
+the west.
+   Fortunately, the drawbridge is presently down now.
+
+> e
+[ Drawbridge                                           Score: 100  Moves: 62 ]
+You are now on the drawbridge in front of Squeeb's castle which lies to the
+east.  There is another exit to the west.
+   A moat, on either side of you, flows beneath the drawbridge.
+
+> fill pail
+[ Drawbridge                                           Score: 100  Moves: 63 ]
+Done.
+
+> e
+[ Waiting Room                                         Score: 100  Moves: 64 ]
+This appears to be the royal waiting room of the castle.  Benches line the
+wall with strange curvy partitions.  Hooks can be seen for hats, but none for
+any clothes.  Odd.  There is an exit to the north, west, and east.
+   In the corner, you see a crumpled candy wrapper with writing on it.
+   There is a small lunchbox here.
+
+> get wrapper and lunchbox
+[ Waiting Room                                         Score: 100  Moves: 66 ]
+You are now carrying the crumpled wrapper. You are now carrying the small lunchbox.
+
+> unlock box with key
+[ Waiting Room                                         Score: 100  Moves: 67 ]
+You unlock the lunchbox, and the lid flips open to reveal an old withered looking piece of meat which falls down at your feet.
+
+> get meat
+[ Waiting Room                                         Score: 100  Moves: 68 ]
+You are now carrying the dried meat.
+
+> n
+[ Front of Crown Room                                  Score: 100  Moves: 69 ]
+This is the front of the royal crown room.  There is an exit to the south.
+   A large scale is situated at the side of the door.
+   You see a readable plaque.
+   King Squeeb's royal emblem of a crown, is imprinted on top of the door.
+   There is a door to the east.
+
+> inventory
+[ Front of Crown Room                                  Score: 100  Moves: 70 ]
+You are carrying the following:
+   gnarled staff
+   wax candle
+   worn-out doormat
+   metal pipe
+   ornate vase
+   wooden pail
+   ancient revolver
+   crumpled wrapper
+   small lunchbox
+   shiny vial
+   wooden clothpin
+   rusty key
+   dried meat
+
+> put box, pipe, mat, gun, and pail on scale
+[ Front of Crown Room                                  Score: 100  Moves: 74 ]
+Fine.  The box now rests on the scale.
+Fine.  The pipe now rests on the scale.
+Fine.  The mat now rests on the scale.
+Fine.  The gun now rests on the scale.
+
+I don't understand 'and' as a verb.
+
+> s
+[ Waiting Room                                         Score: 100  Moves: 75 ]
+This appears to be the royal waiting room of the castle.  Benches line the wall with strange curvy partitions.  Hooks can be seen for hats, but none for any clothes.  Odd.  There is an exit to the north, west, and east.
+
+> w
+[ Drawbridge                                           Score: 100  Moves: 76 ]
+You are now on the drawbridge in front of Squeeb's castle which lies to the
+east.  There is another exit to the west.
+   A moat, on either side of you, flows beneath the drawbridge.
+
+> w
+[ Front of Castle                                      Score: 100  Moves: 77 ]
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
+making entrance impossible without a drawbridge.  A clearing can be seen to
+the west.
+   Fortunately, the drawbridge is presently down now.
+
+> w
+[ Clearing                                             Score: 100  Moves: 78 ]
+This is a pleasant clearing with exits in several directions.  From the south
+you hear voices quarreling childishly.
+   A large tree looms above you here.
+   You see an old, weathered piece of paper.
+
+> n
+[ Boulder Room                                         Score: 100  Moves: 79 ]
+The trees thin out here to reveal a cove, shrouded in a fine mist.
+
+> n
+[ Pirate Cove                                          Score: 100  Moves: 80 ]
+This is a strange cove, with swirling mists clinging to your ankles.  The
+ground is strewn with rubble.  A dark exit leads to the east, and there is an
+exit to the south.
+   An unusual silver coin lies here amidst the rubble.
+   There is a large flag flying the insignia of a skull and crossbones.
+
+> wrap coin
+[ Pirate Cove                                          Score: 100  Moves: 81 ]
+You wrap it neatly with the crumpled candy wrapper.
+
+> get coin
+[ Pirate Cove                                          Score: 100  Moves: 82 ]
+Taken.
+
+> s
+[ Boulder Room                                         Score: 100  Moves: 83 ]
+The trees thin out here to reveal a cove, shrouded in a fine mist.
+
+> s
+[ Clearing                                             Score: 100  Moves: 84 ]
+This is a pleasant clearing with exits in several directions.  From the south
+you hear voices quarreling childishly.
+   A large tree looms above you here.
+   You see an old, weathered piece of paper.
+
+> e
+[ Front of Castle                                      Score: 100  Moves: 85 ]
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
+making entrance impossible without a drawbridge.  A clearing can be seen to
+the west.
+   Fortunately, the drawbridge is presently down now.
+
+> e
+[ Drawbridge                                           Score: 100  Moves: 86 ]
+You are now on the drawbridge in front of Squeeb's castle which lies to the
+east.  There is another exit to the west.
+   A moat, on either side of you, flows beneath the drawbridge.
+
+> e
+[ Waiting Room                                         Score: 100  Moves: 87 ]
+This appears to be the royal waiting room of the castle.  Benches line the wall with strange curvy partitions.  Hooks can be seen for hats, but none for any clothes.  Odd.  There is an exit to the north, west, and east.
+
+> n
+[ Front of Crown Room                                  Score: 100  Moves: 88 ]
+This is the front of the royal crown room.  There is an exit to the south.
+   A large scale is situated at the side of the door.
+   You see a readable plaque.
+   King Squeeb's royal emblem of a crown, is imprinted on top of the door.
+   There is a door to the east.
+
+> put vase on scale
+[ Front of Crown Room                                  Score: 100  Moves: 89 ]
+Fine.  The vase now rests on the scale.
+
+> get plaque
+[ Front of Crown Room                                  Score: 100  Moves: 90 ]
+You are now carrying the readable plaque.
+
+> step on scale
+[ On the Scale                                         Score: 100  Moves: 91 ]
+You are now standing in the center of a large scale beside the door.
+   A worn-out doormat lies here.
+   There is a dark, metal pipe here.  It smells of smoke.
+   There is an exquisite Squynchian vase here.
+   There is an ancient revolver here.
+   There is a small lunchbox here.
+
+> look
+[ On the Scale                                         Score: 100  Moves: 92 ]
+A shrill mechanical voice exclaims, "OOF!! <gasp>  Please...only one at a time!"  The door opens with a click, and the emblem turns green.
+
+You are now standing in the center of a large scale beside the door.
+   A worn-out doormat lies here.
+   There is a dark, metal pipe here.  It smells of smoke.
+   There is an exquisite Squynchian vase here.
+   There is an ancient revolver here.
+   There is a small lunchbox here.
+
+> step off scale
+[ Front of Crown Room                                  Score: 100  Moves: 93 ]
+This is the front of the royal crown room.  There is an exit to the south.
+   A large scale is situated at the side of the door.
+   King Squeeb's royal emblem of a crown, is imprinted on top of the door.
+   There is a door to the east.
+
+> e
+[ Crown Room                                           Score: 100  Moves: 94 ]
+This is the royal crown room in Squeeb's palace.  It is splendidly furnished,
+and looks exactly like any other crown room you've seen before.  The only exit
+is to the west.
+   There is a tall, thin crown carved of pure diamond here.
+
+> get crown
+[ Crown Room                                           Score: 100  Moves: 95 ]
+You are now carrying the diamond crown.
+
+> w
+[ Front of Crown Room                                  Score: 100  Moves: 96 ]
+This is the front of the royal crown room.  There is an exit to the south.
+   A large scale is situated at the side of the door.
+   King Squeeb's royal emblem of a crown, is imprinted on top of the door.
+   There is a door to the east.
+
+> s
+[ Waiting Room                                         Score: 100  Moves: 97 ]
+This appears to be the royal waiting room of the castle.  Benches line the wall with strange curvy partitions.  Hooks can be seen for hats, but none for any clothes.  Odd.  There is an exit to the north, west, and east.
+
+> w
+[ Drawbridge                                           Score: 100  Moves: 98 ]
+You are now on the drawbridge in front of Squeeb's castle which lies to the
+east.  There is another exit to the west.
+   A moat, on either side of you, flows beneath the drawbridge.
+
+> w
+[ Front of Castle                                      Score: 100  Moves: 99 ]
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
+making entrance impossible without a drawbridge.  A clearing can be seen to
+the west.
+   Fortunately, the drawbridge is presently down now.
+
+> w
+[ Clearing                                            Score: 100  Moves: 100 ]
+This is a pleasant clearing with exits in several directions.  From the south
+you hear voices quarreling childishly.
+   A large tree looms above you here.
+   You see an old, weathered piece of paper.
+
+> s
+[ Front of Cave                                       Score: 100  Moves: 101 ]
+There is a large cave with two open gates in front of you, and you detect a
+flash of red from within.  There is a clearing to the north.
+   Two ogres are quarreling in the entrance of the cave.
+
+> give coin to ogres
+[ Front of Cave                                       Score: 100  Moves: 102 ]
+Greedily, and with yelps of delight and glee, B'gig and B'gog both quibble over who gets first peek, and B'gog settles it by defiantly poking B'gig in the eye.  Nevertheless, they both managed to hold onto the coin at the same time, thus paralizing themselves.  After the coin slips out of their fingers, they both look at each other in bewilderment and bend down again in synchronised timing, only to paralize themselves once more.  This ritual continues on and on.  You'd better hurry up before they catch on.
+
+> e
+[ Cave                                                Score: 100  Moves: 103 ]
+This is a large cave with two large gates on the western wall.  The only way
+out is through the gates.
+   A glass case encasing the Ruby is placed on a silver pedestal.
+   Two iron rings protrude from the center of each gate.
+   Two heavy gates stand at the western entrance of the cave.
+   There is a silver pedestal about two feet tall in the center of the room.
+   There is an iron cage near the rear wall.
+
+> close gates
+[ Cave                                                Score: 100  Moves: 104 ]
+It is now closed.
+
+> bolt gates with staff
+[ Cave                                                Score: 100  Moves: 105 ]
+The staff now bolts the door.
+
+> cut case with crown
+[ Cave                                                Score: 100  Moves: 106 ]
+You cut a square into the glass case.
+
+> get ruby
+[ Cave                                                Score: 100  Moves: 107 ]
+Suddenly, as you reach for the Ruby, the gates of the cage fly open, and the beast charges out, hungry, and snarling, salivitating at the sight of you. I'd do something quick if I were you.
+
+> feed beast
+[ Cave                                                Score: 100  Moves: 108 ]
+Greedily, the beast pounces on it, swallowing it in a single gulp.  Suddenly, the beast starts gagging, and as his face purples, he goes up in a cloud of acrid smoke.
+
+> get ruby
+[ Cave                                                Score: 200  Moves: 109 ]
+Taken.
+
+> put ruby in crown
+[ Cave                                                Score: 200  Moves: 110 ]
+As you place the Ruby in the crown, a resounding clap of thunder booms throughout the forestland, and dazzling bolts of lightning pierce the night's sky.
+
+The ogres, suddenly awoken from their stupor, sound the alarms all over the encampments, and both start hammering at the gates.  Fortunately, there is a staff bolting the door, oblivious to the ogre's frenzied battering.
+
+> wear crown
+[ Cave                                                Score: 250  Moves: 110 ]
+The iron gates fling open, as an earth shattering "KABOOOM!" rattles the entire cave.  A blinding beam of bright purple light slowly modulating to blue-white light, burst out of the Ruby through the entrance.  Thousands of creatures of every imagineable form conceivable, tries to force their way in, howling with rage.  Roars and ear splitting yowls, screeches of anguish and dismay fills the air, as the powerful beam of Franklore surround and engulf the multitudes of creatures.
+
+Slowly, the creatures start shrinking, amidst all the cries and yells of woe, as the beam of light starts to rise upward and diminish into the Ruby's depth, carrying with it the writhing mass of miniature creatures.  All was silent as you feel blackness wash over you, and your knees buckle beneath you.
+
+You collapse.
+
+You wake up blearily, only to find yourself in the royal Crownroom.  Squeeb bounces in and cheerfully begins ejaculating, "Good show! Good show!  I can't begin to thank you for your service to the land of Squynchia, although the price was great.  Well, I trust you'll have a good morning....."  He hesitates and then adds, "..Your Highness".  Patting his head in undisguised glee, and chuckling merrily, he bounces out the room.
+
+With growing alarm and suspicion, you slowly lower your head to observe your
+present state, and quickly snap it back up with a start.  The inevitable has
+happened, as you knew it must when putting on the crown....................
+
+                    You have been Squynched.
+
+*** Congratulations.  You have won the game. ***
+
+Your score is 250 (out of 250 possible). You have visited 22 locations (out of 28 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

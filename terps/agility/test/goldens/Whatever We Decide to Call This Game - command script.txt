@@ -1,0 +1,169 @@
+# PARTIAL: the Shrine cannot be reached (bush-chopping ChangePassageway has destination 0); max 37/50
+
+
+in
+n
+push wall
+get kit
+ne
+u
+w
+get tin
+e
+s
+sw
+get tube
+sw
+se
+sw
+e
+e
+u
+u
+u
+u
+get form
+u
+s
+push button
+enter machine
+n
+d
+d
+d
+d
+d
+w
+w
+ne
+nw
+ne
+ne
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+get machete
+sw
+sw
+chop bushes with machete
+ne
+n
+ne
+get all
+inventory
+sw
+s
+sw
+e
+e
+get waterpistol
+se
+e
+get glitter
+w
+nw
+w
+w
+se
+sw
+e
+e
+u
+u
+u
+u
+u
+u
+u
+u
+u
+fill halo with spak-filla
+paint halo with paintbrush
+put glitter on halo
+drop machete
+drop kit
+d
+d
+d
+d
+d
+d
+d
+d
+d
+w
+w
+ne
+nw
+n
+get brick
+n
+n
+wear mask
+in
+d
+get card
+u
+s
+s
+s
+e
+e
+e
+e
+put card in machine
+3214
+w
+ne
+n
+hit bartender with brick
+examine bar
+open trapdoor
+d
+get green bottle
+u
+s
+sw
+w
+w
+n
+nw
+u
+give bottle to registrar
+d
+nw
+give form to secretary
+give money to secretary
+se
+sw
+se
+s
+s
+se
+fire nerd with waterpistol
+get bit
+nw
+s
+s
+e
+se
+push button
+open hatch
+put bit in hatch
+close hatch
+push button
+nw
+e
+push button
+2
+push button
+6
+push button
+3

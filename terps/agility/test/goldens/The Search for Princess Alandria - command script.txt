@@ -1,0 +1,34 @@
+
+
+
+e
+get stone
+s
+attack snake
+get snake
+n
+n
+touch circle
+touch square
+n
+d
+get hammer
+u
+w
+wait
+wait
+wait
+wait
+tell pastor
+e
+e
+e
+n
+get shovel
+s
+s
+drop stone
+n
+w
+w
+w

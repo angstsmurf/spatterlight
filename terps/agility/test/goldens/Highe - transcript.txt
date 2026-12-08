@@ -1,0 +1,256 @@
+
+Loading game...
+
+                                   HIGHE
+                  The Adventures of Elizebeth (El) Highe
+                a Game Writer for Appalachia Networked Ltd.
+             All characters in this game are purely fictional
+             Any resemblance to actual persons, companies, or
+            software products is purely coincidental. I repeat,
+                      PURELY COINCIDENTAL! So there!
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Welcome to HIGHE, the adventures of Elizabeth ("El") Highe, a game programmer for Appalachia Networked, Ltd, the famous computer game company. In this game, you will portray El Highe as she races against time to write a computer game that is urgently needed to save the financial situation of Appalachia Networked. Not being the organized type, El Highe of course writes from the "inside out", quite literally getting into her work. You'll see what I mean. Of course, it should be understood that this game is pure fiction, as are all characters, companies, computer games, etc, mentioned in it.  Any resemblance to real persons, companies, computer games, etc, is purely a coincidence. This game is Copyright (c) 1988 by Bill Larkins, who may be reached at CompuServe ID 72457,741, or on the Gamers forum on CompuServe (GO GAMERS). For instructions, hit "Y" for Yes when asked if you need instructions in a moment. This game may be distributed freely by modem, on BBSes, or in electronic form, but please, no modifications.
+
+The game was written using Adventure Game Toolkit from Softworks.
+It must be run using RUN.EXE from version 1.18 of Adventure Game
+Toolkit, and is distributed under license from Softworks. If you
+enjoy the game, I highly recommend that you get a copy of AGT
+and try your hand at writing your own text games! It's fun!
+          --- HIT ANY KEY ---
+
+e
+
+[ Your Office                                             Score: 0  Moves: 0 ]
+This is your office in the world headquarters of Appalachia Networked,
+Ltd., the famous computer game company. Open doors lead North and East.
+There is a large and very messy desk here, with the computer on which
+you write game software for Appalachia Networked.
+   Your large and very messy desk is here.
+   Your battered old 100 MHz 80586 PC is here (on the table).
+
+> e
+[ Office                                                  Score: 0  Moves: 1 ]
+This is the office of your co-workers, Marie and Sheila, "The Two Girls From the Crab Nebula", who are foolishly trying to write a game called "Search for Elbow Room", despite your repeated warnings that games of this kind would not have the sort of sales that the owners of Appalachia Networked want. Your office is west of here. A large room can be seen to the east.
+
+> e
+[ Warehouse                                               Score: 0  Moves: 2 ]
+This is the warehouse of Appalachia Networked, where game disks are stored prior to shipment. Aisles extend off to the south as far as you can see between rows of shelves which are nearly empty due to the extreme success of Appalachia Networked games lately.  The door to the west leads to the programmers' offices.
+
+> s
+[ Between Shelves                                         Score: 5  Moves: 3 ]
+This is the shelf area of the Appalachia Networked warehouse. There
+are very few games on the shelves, due to extremely large sales
+lately.  The entrance to the warehouse is north of here.
+   There is a "Plaid-Shirt Patrick" Game here. ( on the shelf )
+
+> get game
+[ Between Shelves                                         Score: 5  Moves: 4 ]
+You pick up the patrick game.
+
+> n
+[ Warehouse                                               Score: 5  Moves: 5 ]
+This is the warehouse of Appalachia Networked, where game disks are stored prior to shipment. Aisles extend off to the south as far as you can see between rows of shelves which are nearly empty due to the extreme success of Appalachia Networked games lately.  The door to the west leads to the programmers' offices.
+
+> w
+[ Office                                                  Score: 5  Moves: 6 ]
+This is the office of your co-workers, Marie and Sheila, "The Two Girls From the Crab Nebula", who are foolishly trying to write a game called "Search for Elbow Room", despite your repeated warnings that games of this kind would not have the sort of sales that the owners of Appalachia Networked want. Your office is west of here. A large room can be seen to the east.
+
+> w
+[ Your Office                                             Score: 5  Moves: 7 ]
+This is your office in the world headquarters of Appalachia Networked,
+Ltd., the famous computer game company. Open doors lead North and East.
+There is a large and very messy desk here, with the computer on which
+you write game software for Appalachia Networked.
+   Your large and very messy desk is here.
+   Your battered old 100 MHz 80586 PC is here (on the table).
+
+> examine computer
+[ Your Office                                             Score: 5  Moves: 8 ]
+This battered old PC has served you well, even though it is an older, slower model, with only a 256 bit bus and a slow 100 MHz 80586 CPU. There is a large red switch on the PC.
+
+> turn switch
+[ Your Office                                             Score: 5  Moves: 9 ]
+
+> examine computer
+[ At the Computer                                       Score: 10  Moves: 10 ]
+As you look at the computer, you decide to get to work writing a game.
+
+As you sit down and start to work with the computer, the idea of a computer game begins to come to your head, almost as though the game already existed, and you were merely playing it..... You see, off to the south, a doorway, leading to adventure...
+
+> s
+[ Meadow                                                Score: 10  Moves: 11 ]
+You find yourself in a pleasant, rolling meadow, with paths leading off toward
+a pond to the southwest and toward the east. To the north, you see your
+computer.
+   You see Varzella the Bad, an irate game player, driving a herd of cattle.
+
+> give game to varzella
+[ Meadow                                                Score: 15  Moves: 12 ]
+As you hand the "Plaid Shirt Patrick" Game to Varzella, she grabs it from your hand and runs off to her computer with a look of pure joy in her eyes! Fortunately, the cows follow after her, which puts a look of pure joy in YOUR eyes!
+
+> sw
+[ In the Pond                                           Score: 15  Moves: 13 ]
+You are floating on the surface of a small pond. The meadow is to your NorthEast.
+
+> dive
+[ Bottom of the Pond                                    Score: 15  Moves: 14 ]
+You have reached the muddy bottom of the small pond. The only way to go
+from here is back up.
+   There is an old bottle (tightly stoppered).
+
+> get bottle
+[ Bottom of the Pond                                    Score: 15  Moves: 15 ]
+You pick up the old bottle.
+
+> open bottle
+[ Bottom of the Pond                                    Score: 20  Moves: 16 ]
+You have opened the bottle.
+Inside, you see the following:
+   distress note
+
+> get note
+[ Bottom of the Pond                                    Score: 20  Moves: 17 ]
+You pick up the distress note.
+
+> u
+[ In the Pond                                           Score: 20  Moves: 18 ]
+You are floating on the surface of a small pond. The meadow is to your NorthEast.
+
+> ne
+[ Meadow                                                Score: 20  Moves: 19 ]
+You find yourself in a pleasant, rolling meadow, with paths leading off toward a pond to the southwest and toward the east. To the north, you see your computer.
+
+> e
+[ East End of Meadow                                    Score: 20  Moves: 20 ]
+This is the east end of the meadow. A path continues into a dark forest to the east.  To the southeast is a ravine too wide to step across.
+
+> jump
+[ Across the Ravine                                     Score: 25  Moves: 21 ]
+You succeeded in jumping across the ravine. But the other side is uphill and too far to jump back. You can only continue, to the east or the west.
+
+> w
+[ Mortgage Serviceman's Shop                            Score: 25  Moves: 22 ]
+This is the shop of Salar Kobayashi, the Mortgage Serviceman. Racks are filled with odd-shaped tools for repairing broken or clogged mortgages. Unfortunately, since mortgages need fixing even less often than washing machines of a widely advertised brand, mortgage servicemen tend to lead dull, boring lives, and as a result, tend to be very nasty people. Be careful! Exits are to the east and the southeast.
+
+You see Salar Kobayashi, the mortgage serviceman. He is waving a large wrench!
+
+> give note to salar
+[ Mortgage Serviceman's Shop                            Score: 30  Moves: 23 ]
+As you hand the note to Salar Kobayashi, his eyes light up! At last, AT LONG LAST, he has a customer! He thanks you profusely, and, dropping his wrench in his hurry, rushes out to repair the clogged mortgage.
+
+This is a large mortgage wrench, used to remove the bolts that hold mortgages together so that they can be repaired.  The wrench is glowing softly, from the radioactive power supply it contains.
+
+> get wrench
+[ Mortgage Serviceman's Shop                            Score: 30  Moves: 24 ]
+You pick up the mortgage wrench.
+
+> se
+[ Outside the disk drive                                Score: 30  Moves: 25 ]
+Oddly, you find yourself standing outside a large disk drive. There is a path
+to the northwest.
+   You see a disk drive door here.
+   You see a hint book for "G-String Gertrude" here.
+
+> get book
+[ Outside the disk drive                                Score: 30  Moves: 26 ]
+You pick up the hint book.
+
+> open door
+[ Outside the disk drive                                Score: 30  Moves: 27 ]
+With the disk drive door open, you see a passageway west into the disk drive through the open door big enough for you to walk through.
+
+> w
+[ Inside the disk drive                                 Score: 60  Moves: 28 ]
+You are inside the largest disk drive you have ever seen! This drive would
+definitely *not* fit in a half-height drive bay!  The door to the drive is
+to the east.
+   There is a disk with a new computer game "Zorba Null", written for the ENIAC.
+
+> get zorba
+[ Inside the disk drive                                 Score: 60  Moves: 29 ]
+You pick up the new zorba.
+
+> e
+[ Outside the disk drive                                Score: 60  Moves: 30 ]
+Oddly, you find yourself standing outside a large disk drive. There is a path
+to the northwest.
+   You see a disk drive door here.
+
+> nw
+[ Mortgage Serviceman's Shop                            Score: 60  Moves: 31 ]
+This is the shop of Salar Kobayashi, the Mortgage Serviceman. Racks are filled with odd-shaped tools for repairing broken or clogged mortgages. Unfortunately, since mortgages need fixing even less often than washing machines of a widely advertised brand, mortgage servicemen tend to lead dull, boring lives, and as a result, tend to be very nasty people. Be careful! Exits are to the east and the southeast.
+
+> e
+[ Across the Ravine                                     Score: 60  Moves: 32 ]
+You succeeded in jumping across the ravine. But the other side is uphill and too far to jump back. You can only continue, to the east or the west.
+
+> e
+[ Dizzy's Den                                           Score: 60  Moves: 33 ]
+This cave is the lair of Mr. Dizzy, a large, brown-haired troll who
+loves to devour game writers. Be careful! Exits lead West and Northwest.
+   You see a large, brown-haired troll. The troll is drooling! Be careful!
+
+> give book to dizzy
+[ Dizzy's Den                                           Score: 70  Moves: 34 ]
+As you hand the hint book to the angry troll, Mr. Dizzy's eyes light up! At last, at long last, he will be able to continue playing "G-String Gertrude"! He rushes into the deep recesses of his cave, where the computer is located, leaving you free to go.
+
+> nw
+[ Forest Path                                           Score: 70  Moves: 35 ]
+This is a path through a dark forest. The path continues to the southeast. To the west is the meadow.
+
+> w
+[ East End of Meadow                                    Score: 70  Moves: 36 ]
+This is the east end of the meadow. A path continues into a dark forest to the east.  To the southeast is a ravine too wide to step across.
+
+> w
+[ Meadow                                                Score: 70  Moves: 37 ]
+You find yourself in a pleasant, rolling meadow, with paths leading off toward a pond to the southwest and toward the east. To the north, you see your computer.
+
+> n
+[ At the Computer                                       Score: 70  Moves: 38 ]
+As you sit down and start to work with the computer, the idea of a computer game begins to come to your head, almost as though the game already existed, and you were merely playing it..... You see, off to the south, a doorway, leading to adventure...
+
+> n
+[ Your Office                                           Score: 90  Moves: 39 ]
+As you return to your computer with the new game "Zorba Null" firmly in hand, the game world of the computer begins to fade, and you find yourself back in your office.
+
+This is your office in the world headquarters of Appalachia Networked,
+Ltd., the famous computer game company. Open doors lead North and East.
+There is a large and very messy desk here, with the computer on which
+you write game software for Appalachia Networked.
+   Your large and very messy desk is here.
+   Your battered old 100 MHz 80586 PC is here (on the table).
+   There is a large red switch
+
+> n
+[ Hallway                                               Score: 90  Moves: 40 ]
+This hallway extends from the door to your office to the south, toward
+the front entrance to Appalachia Networked, toward the east.
+   You see Robert Bills, the mean tempered co-owner of Appalachia Networked.
+   You see Kenia Bills, the (usually) friendly co-owner of Appalachia Networked.
+
+> look
+[ Hallway                                               Score: 90  Moves: 41 ]
+As you present the Bills with the "Zorba Null" game you have just created, which will insure that Appalachia Networked remains "non-profit" for the forseeable future, the grateful Bills give you a big bonus and the afternoon off. They disappear to celebrate.
+
+This hallway extends from the door to your office to the south, toward the front entrance to Appalachia Networked, toward the east.
+
+> e
+[ Outside Appalachia Networked                         Score: 110  Moves: 41 ]
+Congratulations! You managed to survive every evil creature in the game and win your way out of the office!
+
+***** You have won! *****
+
+Your score is 110 (out of 110 possible). You have visited 17 locations (out of 17 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

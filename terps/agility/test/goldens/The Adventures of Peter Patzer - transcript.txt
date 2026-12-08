@@ -1,0 +1,323 @@
+
+Loading game...
+
+         ┌────────────────────────────────────────────────────────────┐
+         │                                                            │
+         │                     THE ADVENTURES OF                      │
+         │                                                            │
+         │    ____       __             ____        __                │
+         │   / __ \___  / /____  _____ / __ \____ _/ /_____ ___  _____│
+         │  / /_/ / _ \/ __/ _ \/ ___// /_/ / __ `/ __/_  // _ \/ ___/│
+         │ / ____/  __/ /_/  __/ /   / ____/ /_/ / /_  / //  __/ /    │
+         │/_/    \___/\__/\___/_/   /_/    \__,_/\__/ /___|___/_/     │
+         │                                                            │
+         │                                                            │
+         │             WHO SOUGHT MASTERHOOD AND RETURNED             │
+         │                     NOT QUITE THE SAME                     │
+         │                         EPISODE I                          │
+         │                                                            │
+         │                                                            │
+         │                                                            │
+         │ Copyright (c) 2003 by John C. Knudsen, all rights reserved.│
+         │           email: knudsen@correspondencechess.com           │
+         │                                                            │
+         │  1001 Words Web Site: http://if.correspondencechess.com    │
+         │                                                            │
+         └────────────────────────────────────────────────────────────┘
+
+Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001 Robert Masenten
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                               ┌────────────────┐
+                               │  INTRODUCTION  │
+                               │ PETER PATZER I │
+                               └────────────────┘
+
+You are Peter Patzer, on a quest, seeking chess mastery. Patzer you are, in name and being. Many are the legends told of your rotten moves at the chessboard. You are so lousy that your good moves cause others at the chess club to snicker with laughter. Strong players run away from you, afraid of being peppered with silly questions. Well, you get the idea. You have resolved to finally do something about your appalling chess skills...
+
+Martindale is a medium-size city, somewhere in the middle of the United States. Like most cities, it has good and bad neighborhoods, and a business district. You live in one of the suburbs, Naughton.
+
+Driving downtown is always an interesting experience. Being a patzer, you previously only visited the club a couple of times a month. Now that you are on your quest, you will simply have to visit more often. The chess club has about sixty regular members, and fifty-eight of those members are stronger chess players than you. The reason for that is that someone died recently. Out of respect, he is still considered to be a regular member.
+
+You loathe having to visit the seedy side of town, but you know that it is the only way to get the knowledge that you need. Your mind wanders as you pull up to the parking lot, turn off the ignition, turn on your car alarm, exit the vehicle, make sure the doors are locked, and make your way to the club. Armed with a ten-dollar bill and your trusty knapsack, you are ready for adventure...
+
+                 ┌─────────────────────────────────────────────┐
+                 │ Some situations in this adventure have HELP │
+                 │ available. Just type HELP at the prompt and │
+                 │ perhaps you will get a hint.                │
+                 └─────────────────────────────────────────────┘
+
+[Press any key...]
+
+[ The Martindale Chess Club                                         Score: 0 ]
+
+The Martindale Chess Club
+This is the main playing hall. It smells like stale cigar smoke in here. The walls are disgusting and the floor is covered with a thin layer of dust and dirt. In one corner is a dusty cabinet with trophies from long-ago tournaments inside it. It seems awfully quiet around here...
+
+   You see a crumpled-up piece of paper on the floor with writing on it.
+
+> e
+[ Small room off the main hall                                     Score: 15 ]
+
+Small room off the main hall
+This is a small room adjacent to the main hall of the chess club. There is a metal table here, and also some folding chairs. You notice that there is a red book on the table, and that there is someone else in the room...
+
+   The janitor Johnnie is busy cleaning up a mess here.
+
+> w
+[ The Martindale Chess Club                                        Score: 15 ]
+
+The Martindale Chess Club
+This is the main playing hall. It smells like stale cigar smoke in here. The walls are disgusting and the floor is covered with a thin layer of dust and dirt. In one corner is a dusty cabinet with trophies from long-ago tournaments inside it. It seems awfully quiet around here...
+
+You see a crumpled-up piece of paper on the floor with writing on it. The janitor Johnnie is busy cleaning up a mess here.
+
+> n
+[ The Back Yard Outside                                            Score: 45 ]
+
+The Back Yard Outside
+The back yard outside of the chess club is nothing special. There are some old car parts strewn about and also a place where winos probably gather. There is a strange calm today, with leaves scattering to and fro on the ground...To the North, you can see some train tracks. Beyond the train tracks, you can just make out the train station in the distance. An eerie feeling comes over you, complete with goose bumps, as you discover...
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> s
+[ The Martindale Chess Club                                        Score: 45 ]
+
+The Martindale Chess Club
+This is the main playing hall. It smells like stale cigar smoke in here. The walls are disgusting and the floor is covered with a thin layer of dust and dirt. In one corner is a dusty cabinet with trophies from long-ago tournaments inside it. It seems awfully quiet around here...
+
+You see a crumpled-up piece of paper on the floor with writing on it. The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> s
+[ The Front Sidewalk                                               Score: 45 ]
+
+The Front Sidewalk
+The sidewalk is an ordinary sidewalk, which is located between the chess club, which is North, and the street. You hear loud music coming from the West. To the East and West is more sidewalk. To the South is an extremely busy street, with cars travelling at a high rate of speed in both directions.
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> e
+[ Sidewalk to the East                                             Score: 45 ]
+
+Sidewalk to the East
+The sidewalk is an ordinary sidewalk, which is located between the buildings and the street. To the South is an extremely busy street, with cars traveling at a high rate of speed in both directions. Maybe this would be a good time to talk to a companion, if someone is accompanying you as you walk...
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> talk to ghost
+
+HOW MANY PIECES ARE PRESENT AT THE START OF A GAME OF CHESS?
+
+16
+[ The Examination of Peter Patzer                                  Score: 55 ]
+Fantastic, you got the first one right!!
+
+The Examination of Peter Patzer
+
+If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> talk to ghost
+
+WHO WAS THE GREATEST WORLD CHAMPION OF THEM ALL?
+
+alekhine
+[ The Examination of Peter Patzer                                  Score: 60 ]
+Fantastic, you got the second one right!!
+
+The Examination of Peter Patzer
+
+If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> talk to ghost
+
+PAUL MORPHY'S INITIAL OPPONENT AT THE FIRST AMERICAN CHESS CONGRESS?
+
+thompson
+[ The Examination of Peter Patzer                                  Score: 75 ]
+Fantastic, you got the third one right!!
+
+The Examination of Peter Patzer
+
+If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> talk to ghost
+
+CAN A KING WITH ONE PAWN EVER BE MATED BY A KING AND ONE KNIGHT?
+
+yes
+[ The Examination of Peter Patzer                                  Score: 90 ]
+Fantastic, you got the fourth one right!!
+
+The Examination of Peter Patzer
+
+If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> talk to ghost
+
+SONG WHERE THE CHESSMEN "STAND UP AND TELL YOU WHERE TO GO"? WHITE...
+
+rabbit
+[ The Basement of The Chess Club                                  Score: 100 ]
+Fantastic, you got the fifth one right!!
+
+The Ghost of Alekhine picks you up and carries you through time and space...
+
+...to the Basement of The Chess Club!
+
+After you get over that shock, you take a look around.
+
+The Basement of The Chess Club
+There are many noisy chess players here, banging on their clocks, throwing pieces around, shouting insults at one another, and otherwise seemingly having a good time.
+
+No wonder you didn't see anyone upstairs before - they are all down here...
+
+You had heard that some poor soul had died upstairs a couple of weeks ago, perhaps the room had to be fumigated or something like that.
+
+Butch and Jim are busy playing blitz, as they do almost every day. You have never seen them playing a normal game of chess - just blitz.
+
+Michael Masters is busy giving a lesson to some kid who doesn't look older than six or seven.
+
+Frank and Horatio are arguing about who was better, Spielmann or Bogoljubov - you try to shut out this conversation today, because it is always the same - no one ever wins the argument.
+
+Marco is drinking coffee and kibitzing one of the blitz games, as is usual. The basement is cool and poorly lit.
+
+There is a beautiful, medium-sized blue book here. The hovering ghost of Alekhine is by your side. Slimy Hustler Harry is, unfortunately, standing beside you. The janitor Johnnie is busy cleaning up a mess here.
+
+> get book
+You pick up the blue book.
+
+> kill harry with book
+You kill Harry; he vanishes in a cloud of red smoke.
+
+> s
+[ The Small Lounge In Basement                                    Score: 100 ]
+
+The Small Lounge In Basement
+This is a small room where the players relax in between games. You could try talking to Alekhine again...
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> talk to ghost
+
+WHO SAID, "THE PAWNS ARE THE SOUL OF THE GAME"?
+
+philidor
+[ The Examination of Peter Patzer                                 Score: 110 ]
+Fantastic, you got the sixth one right!!
+
+The Examination of Peter Patzer
+
+If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> talk to ghost
+
+WHO SAID, "THE GOOD PLAYER IS ALWAYS LUCKY"?
+
+capablanca
+[ The Examination of Peter Patzer                                 Score: 120 ]
+Fantastic, you got the seventh one right!!
+
+The Examination of Peter Patzer
+
+If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> talk to ghost
+
+WHICH CHALLENGER LOST TWO WORLD CHAMPIONSHIP MATCHES TO KARPOV?
+
+korchnoi
+[ The Examination of Peter Patzer                                 Score: 125 ]
+Fantastic, you got the eighth one right!!
+
+The Examination of Peter Patzer
+
+If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> talk to ghost
+
+DOES A KING AND THREE KNIGHTS MATE AGAINST A KING?
+
+yes
+[ The Examination of Peter Patzer                                 Score: 135 ]
+Fantastic, you got the ninth one right!!
+
+The Examination of Peter Patzer
+
+If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> talk to ghost
+WHAT IS THE COLOR OF THE C3 (White's QB3) SQUARE, LIGHT OR DARK?
+
+dark
+[ The Funny Room                                                  Score: 140 ]
+Fantastic, you got the tenth one right!!
+
+The Ghost of Alekhine picks you up and carries you through time and space...
+
+...to The Funny Room !
+
+After you come back to your senses, you take a look around.
+
+The Funny Room
+What a strange place. White walls, and the only piece of furniture in the entire room is a mirror.
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> touch mirror
+[ The Engine Room                                                 Score: 140 ]
+You touch the mirror, and you are shaken when your fingers disappear through the surface. Before you can react, you feel yourself being pulled into the mirror. You try looking back but can see nothing except darkness...
+
+You are floating through a void now, ever so slowly. Time passes. You wonder if the Ghost of Alekhine is still with you. To your surprise, you land in a soft chair. As you rest there for awhile, your eyes adjust to this brightly lit room that you find yourself in...
+
+The Engine Room
+
+There is a plain table next to the soft chair which has a functioning computer on it. You notice that the computer is running a chess program called NARDOZ 5.3, by WeRuinedChess, Inc., the famous chess software company, on the screen.
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+> play nardoz
+[ The Endgame Room                                                Score: 215 ]
+"Well, if you are going to play it - just remember not to play blitz!" the helpful Ghost of Alekhine advises.
+
+You sit down and set the program for the lowest strength (1200 or so), and begin a game with a time control for 90 minutes for each side. You are playing
+NARDOZ!
+
+Surprisingly, your pieces seem to find the right squares instinctively. It isn't like before - you are actually enjoying this game, thriving on the challenges. You sit on your hands, when it is your turn to move, remembering the advice of an old friend. You are taking your time, and making some decent moves, for a patzer...
+
+The Endgame Room
+
+                             ┌───────────────────┐
+                             │YOU WON THE GAME !!│
+                             └───────────────────┘
+
+You defeated NARDOZ - the program resigned to you!
+
+At long last, you have reached the end of the game. You accomplished all of the tasks assigned to you, learned some more about chess, and survived many dangers.
+
+Your name is still Patzer (that will never change) but you have come a long way.
+
+Keep an eye out for Peter Patzer II - The Tournament 1001 Words Web Site: http://if.correspondencechess.com/
+
+The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+
+Your score is 215 (out of 215 possible).
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

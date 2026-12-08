@@ -1,0 +1,466 @@
+
+Loading game...
+
+                          The Adventures of Alice
+                                    Who
+                       Went Through the Looking-Glass
+                                    And
+                                 Came Back
+                          Though Not Much Changed
+                Based on characters created by Lewis Carroll
+                 Game and Text Copyright 1986 D.A. Asherman
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+     You've woken up to a fine, fine morning.  The sun shines, the birds sing,
+and you feel wonderful.  Your cat, Dinah, greets you at your bedroom door.
+You see that her kittens follow her lovingly, and you feel that nothing could
+be finer than to be greeted by Dinah in the morning.
+   There is, however, a spectre on the horizon.  Today is the day for your
+mathematics lesson.  Of course, you could plead illness, but that would ruin
+your opportunity to go out and enjoy the rest of the day.  You get dressed and
+go downstairs, ruminating on how you could possibly skip your mathematics
+lesson and still be able to enjoy the rest of the day.  "There must be some
+solution," you think, "some way to elude my tutor and go out to play."
+If you lived far in the future instead of in A.D. 1865, we would say that you
+suffered from a malady called "female math anxiety."  But as you are only a
+little girl, and as you DO live in 1865, we can only say that you haven't
+studied.
+  Ah, well . . . . perhaps there is some way to avoid your imminent academic
+embarrasment . . .perhaps.  Perhaps it's somewhere in the house.
+          --- HIT ANY KEY ---
+
+[ Drawing Room                                            Score: 0  Moves: 0 ]
+  You are standing on the west side of the fireplace in the drawing room of
+your house.  The chairs here are made of nicely polished wood, and the mantle
+over the hearth is very well kept up.  Everything, in fact, is exactly as it
+should be.  The sun is shining, birds are singing, and you feel that today of
+all days, nothing could possibly go wrong.
+       There is a ball of yarn lying on the floor here
+
+> e
+[ Drawing Room                                            Score: 0  Moves: 1 ]
+You are standing on the east side of the fireplace in the drawing room of your
+house.  The sun is shining in through all of the windows, even through the
+little stained-glass window in the southern door.  Once again, you feel that
+everything is as it should be.  You can't decide, however, whether to go out
+and play or to prepare for your Mathematics lessons.
+       There is a lovely Swiss clock on the mantelpiece
+
+> turn clock
+[ Drawing Room                                            Score: 0  Moves: 2 ]
+You turn the hands of the clock.....
+
+You are standing in front of the fireplace in the drawing room of your house.
+The sun is shining brightly, the birds are singing gaily, and all is right
+with the world.  "Could there possibly be" you think "a better day to go out
+and play and forget about Mathematics?"
+       There is a nicely framed mirror hanging above the fireplace
+
+> push mirror
+[ Drawing Room                                            Score: 0  Moves: 3 ]
+The mirror is sticky to the touch.
+
+You are sitting down in front of the fireplace in the drawing room of your
+house.  You feel as if you've fallen.  "But" you think "that is ridiculous.
+One must have been up somewhere to have fallen down, and as I've not been up I
+can't possibly have fallen down."  You think that this is good logic, but still
+make a mental note to ask you mathematics tutor, Mr. Dodgson, about it.
+Suddenly you notice that the southern door (the one with the lovely little
+stained-glass window in it) is open.
+       There is an old umbrella here
+
+> open umbrella
+[ Drawing Room                                           Score: 10  Moves: 4 ]
+You have opened the umbrella.
+Inside, you see the following:
+       There is a small dagger here.
+       There is a small silver key here.
+
+> get dagger
+[ Drawing Room                                           Score: 10  Moves: 5 ]
+You pick up the small dagger.
+
+> get key
+[ Drawing Room                                           Score: 10  Moves: 6 ]
+You pick up the silver key.
+
+> s
+[ Garden                                                 Score: 10  Moves: 7 ]
+You are in the garden.  The sunlight out here lends a radiance to all of the
+flowers and plants.  Even the forest on both sides of the garden is.....
+"Wait," you think. "There never used to be a forest on the east and west sides
+of the garden.  In fact I'm quite sure that the Finchley-Smythes lived to the
+east of us, and the Hatton-Carrolls to the west.  Hmmm..."  Stranger still is
+the fact that there is a wall to the south where you could've sworn there was
+a path down to the river.
+       There is a musical instrument case here.
+       There is an unclimbable wall at the south end of the garden
+
+> unlock case with key
+[ Garden                                                 Score: 10  Moves: 8 ]
+You unlock the case with the key.
+
+> open case
+[ Garden                                                 Score: 20  Moves: 9 ]
+You have opened the case.
+Inside, you see the following:
+       There is a vorpal sword here.
+
+> get sword
+[ Garden                                                Score: 20  Moves: 10 ]
+You pick up the vorpal sword.
+
+> w
+[ Dense Forest                                          Score: 30  Moves: 11 ]
+The forest is very dense here.  All of the small animal cries seem louder than
+normal.  To the west the forest seems to grow denser, and an ominous galumphing
+sound is emanating from there.
+       There is an extremely ancient umbrolly here.
+
+> get umbrolly
+[ Dense Forest                                          Score: 30  Moves: 12 ]
+You pick up the ancient umbrolly.
+
+> w
+[ Denser Forest                                         Score: 42  Moves: 13 ]
+The forest is even denser here.  You think perhaps you should turn around and
+go back to the garden.  Suddenly you realize the solution to a mathematics
+problem that has been eluding you for days.
+       There is a Froobious Bandersnatch here.
+
+> kill bandersnatch with dagger
+[ Denser Forest                                         Score: 42  Moves: 14 ]
+You kill the bandersnatch; it vanishes in a cloud of red smoke.
+
+> get dagger
+[ Denser Forest                                         Score: 42  Moves: 15 ]
+You pick up the small dagger.
+
+> e
+[ Dense Forest                                          Score: 42  Moves: 16 ]
+The forest is very dense here.  All of the small animal cries seem louder than normal.  To the west the forest seems to grow denser, and an ominous galumphing sound is emanating from there.
+
+> e
+[ Garden                                                Score: 42  Moves: 17 ]
+You are in the garden.  The sunlight out here lends a radiance to all of the
+flowers and plants.  Even the forest on both sides of the garden is.....
+"Wait," you think. "There never used to be a forest on the east and west sides
+of the garden.  In fact I'm quite sure that the Finchley-Smythes lived to the
+east of us, and the Hatton-Carrolls to the west.  Hmmm..."  Stranger still is
+the fact that there is a wall to the south where you could've sworn there was
+a path down to the river.
+       There is a musical instrument case here.
+       There is an unclimbable wall at the south end of the garden
+
+> e
+[ Thick Forest                                          Score: 42  Moves: 18 ]
+The forest is very thick here and doesn't look particularly inviting.  Perhaps
+you should go back to the house to study your mathematics texts and forget all
+about exploration.  To the south there seems to be a clearing.
+       There is a fearsome Jabberwock here.
+
+> kill jabberwock with sword
+[ Thick Forest                                          Score: 42  Moves: 19 ]
+You kill the jabberwock; it vanishes in a cloud of red smoke.
+
+> get sword
+[ Thick Forest                                          Score: 42  Moves: 20 ]
+You pick up the vorpal sword.
+
+> s
+[ Tea Party                                             Score: 47  Moves: 21 ]
+You seem to have blundered into a party of some sort.  Directly in front of you
+is a crazed-looking man wearing a ridiculously oversized hat (to which the
+price tag is still affixed).  To your left (that's east) there is a large
+rabbit drinking tea.  You know that rabbits don't usually drink tea, so you
+suspect that there might be something amiss here.  Between the two is a table
+filled with sweets and various other goodies.  Most of these goodies have
+small signs on them that say "Not For Local Consumption".  To the west you
+see six little brooks.
+       There is a cuppa tea on the table.
+       There is some raspberry jam on the table.
+       There is a small silver teapot on the table.
+       The Hatter is smiling at you.
+       A small field mouse is watching you.
+
+> get jam
+[ Tea Party                                             Score: 47  Moves: 22 ]
+You pick up the raspberry jam.
+
+> w
+[ Brook Crossing                                        Score: 77  Moves: 23 ]
+You seem to have stumbled upon a little brook in the forest.  Removing your
+shoes, you jump over the brook (being very careful not to get wet).  To the
+south is another clearing.
+       There is a Royal Scepter lying on the ground here.
+
+> get scepter
+[ Brook Crossing                                        Score: 77  Moves: 24 ]
+You pick up the royal scepter.
+
+> e
+[ Tea Party                                             Score: 77  Moves: 25 ]
+You seem to have blundered into a party of some sort.  Directly in front of you
+is a crazed-looking man wearing a ridiculously oversized hat (to which the
+price tag is still affixed).  To your left (that's east) there is a large
+rabbit drinking tea.  You know that rabbits don't usually drink tea, so you
+suspect that there might be something amiss here.  Between the two is a table
+filled with sweets and various other goodies.  Most of these goodies have
+small signs on them that say "Not For Local Consumption".  To the west you
+see six little brooks.
+       There is a cuppa tea on the table.
+       There is a small silver teapot on the table.
+       The Hatter is smiling at you.
+       A small field mouse is watching you.
+
+> e
+[ Tea Party                                            Score: 107  Moves: 26 ]
+Well, well.....I see you've decided to mingle at this party.  In front of you
+is one of your hosts, a large furry fellow who bears an unfortunate resemblance
+to a hare.  You decide to be the soul of tact and not mention this.  You look
+around you and see that there is another clearing to the south.
+       There is a silver spoon lying here.
+       There are some jam tarts on the table.
+
+> get spoon
+[ Tea Party                                            Score: 107  Moves: 27 ]
+You pick up the silver spoon.
+
+> s
+[ Beach                                                Score: 117  Moves: 28 ]
+You are now on a sandy beach that stretches to the south as far as your eye can
+see.  (Admittedly, you aren't very tall, and can't see much, but take my word
+for it; it stretches a long way).
+       There is a ball peen hammer lying on the ground.
+       A Walrus stands nearby and regards you with puzzlement.
+       There is a penguin here.
+
+> get hammer
+[ Beach                                                Score: 117  Moves: 29 ]
+You pick up the ball-peen hammer.
+
+> s
+[ Sandy Beach                                          Score: 117  Moves: 30 ]
+The beach seems to stretch on forever.  To the south you see a small building
+illuminated by the rays of the moon.  This is odd because it's the middle of
+the afternoon.
+       There is an oyster shell near the rock on which the carpenter is sitting.
+       There is a carpenter standing just a little to your left.
+
+> unlock shell with spoon
+[ Sandy Beach                                          Score: 117  Moves: 31 ]
+You unlock the shell with the spoon.
+
+> open shell
+[ Sandy Beach                                          Score: 147  Moves: 32 ]
+You have opened the shell.
+Inside, you see the following:
+       There is an upset oyster here.
+       Here is a pearl of great price (so to speak).
+
+> get pearl
+[ Sandy Beach                                          Score: 147  Moves: 33 ]
+You pick up the lustrous pearl.
+
+> s
+[ Croquet Game                                         Score: 157  Moves: 34 ]
+There is a croquet game in progress here.  The queen and king are taking turns
+hitting a ball (or is it a ball?) through the wickets.  Ah, croquet....the
+sport of kings (or is that the sport of archdukes?  Oh, well, no matter).
+It looks like fun...perhaps you may want to join in.  Perhaps....but perhaps
+you want to proceed west, where you see two people resting in a shady grove.
+       There is a croquet mallet nearby with your name on it.
+       There is a croquet ball here just waiting to be hit.
+
+> kill ball with umbrolly
+[ Croquet Game                                         Score: 157  Moves: 35 ]
+You kill the ball; it vanishes in a cloud of red smoke.
+
+> get umbrolly
+[ Croquet Game                                         Score: 157  Moves: 36 ]
+You pick up the ancient umbrolly.
+
+> get mallet
+[ Croquet Game                                         Score: 157  Moves: 37 ]
+You pick up the croquet mallet.
+
+> w
+[ Shady Grove                                          Score: 157  Moves: 38 ]
+The white queen is here, fussing over something.  She seems to have stuck
+herself on a pin, for she is crying out terribly.  It would be presumptuous of
+you to try and comfort a queen, but it would be rude of you not to.  Quite a
+dilemma for a well-bred person such as yourself.
+       The White Queen's brooch is lying on the ground.
+             The white queen seems upset about something.
+
+> turn brooch
+[ Jail                                                 Score: 177  Moves: 39 ]
+Don't you know what happens to people who take other people's brooches? Well, you're about to find out....
+
+My, my....what could this room be?  Why, there are bars on the windows and the
+doors!  It looks like a jail!  Of course both the north and the south doors are
+slightly ajar, so it surely can't be much of a jail...if that is, in fact, what
+it is.  You notice that the King's messenger is lying slumped in the corner.
+He notices you.  He gets up, and with a bow, proclaims "Well?  Are you going to
+stand there all day?  Hurry up, we'll be late for the Party!"  You notice that
+he is quite disheveled, and you are not at all sure that you would care to
+attend any party that he was at.  He smiles, then spins around three times and
+rushes out the northern door.
+       The Hatter's hat is lying in the corner.
+          There is a note here
+       There is a bottle sitting in the corner.
+
+> get hat
+[ Jail                                                 Score: 177  Moves: 40 ]
+You pick up the hatter's hat.
+
+> get bottle
+[ Jail                                                 Score: 177  Moves: 41 ]
+You pick up the puce bottle.
+
+> read note
+[ Jail                                                 Score: 177  Moves: 42 ]
+Why, it's a not from the White Queen to you!  It reads (actually, you read it,
+but why pick nits?):
+'My Dear,
+   I forgive you for taking the brooch, and I hope I wasn't too short with you.
+Sometimes when I do not stop and think, I can only see straight ahead, when
+what I want is actually behind me all of the time!
+  So, please think kindly of me, and remember: always let a smile be your
+umbrella.
+                                       Sincerely,
+                                       H.R.H. etc.,etc.'
+
+> s
+[ Forest Clearing                                      Score: 197  Moves: 43 ]
+You have entered a clearing in the forest.  You decide to sit down and rest
+when a voice startles you.  "Yoo-hoo, dearie," it says, "up here!  Yes, you!
+Look up!"  You look up in the tree expecting to see a penguin or something of
+that sort.  You are surprised to see a large Cheshire cat grinning down at you.
+Since you have never before spoken to a cat (at least not one who spoke back),
+all you can do is exchange meaningless banter with it.  Suddenly the cat begins
+to fade....and fade.....and fade...until there is nothing left of it but its
+moon-loony grin.
+       The Cheshire cat's smile is lying on the ground.
+
+> get smile
+[ Forest Clearing                                      Score: 197  Moves: 44 ]
+You pick up the cat's smile.
+
+> e
+[ Hall                                                 Score: 197  Moves: 45 ]
+You are standing in a long hallway.  There is a well-lit room to the south.
+
+> n
+[ Shady Grove                                          Score: 197  Moves: 46 ]
+The Red King is lying here taking his afternoon nap.  You remember that there
+was a question you wanted to ask, but feel it would be marvelously rude to
+wake him.  "And best not wake him," says the King's messenger (who bears an
+uncanny resemblance to the Hatter), "for he's dreaming."  "And what," you ask,
+"could he be dreaming about?"  "Why, my dear" says the messenger, ever the soul
+of politeness and grace "for all I know, he may be dreaming us.  So you see, if
+he were to wake up, his dream would be over, and so might we."  You think this
+is the most ridiculous thing you've ever heard, but choose not to contradict so
+gracious a gentleman.  The King's messenger then trots off to the South,
+leaving you utterly bewildered.
+       The Red King is snoozing here.
+       The Red King's Royal Lunch Pail is by his side.
+
+> unlock pail with hammer
+[ Shady Grove                                          Score: 197  Moves: 47 ]
+You unlock the pail with the hammer.
+
+> open pail
+[ Shady Grove                                          Score: 217  Moves: 48 ]
+You have opened the pail.
+Inside, you see the following:
+       There is a book here.
+       There is a brass ring here.
+
+> get book
+[ Shady Grove                                          Score: 217  Moves: 49 ]
+You pick up the text book.
+
+> get ring
+[ Shady Grove                                          Score: 217  Moves: 50 ]
+You pick up the brass ring.
+
+> s
+[ Hall                                                 Score: 217  Moves: 51 ]
+You are standing in a long hallway.  There is a well-lit room to the south.
+
+> s
+[ Entry Hall                                           Score: 222  Moves: 52 ]
+This is the entry hall.  To the south is the room that you are supposed to
+enter from this hall. That must be, I suppose, why they call it an entry
+hall.  The south door is closed.
+       There is a scarlet vase on a table here.
+          There is a red flower
+
+> get flower
+[ Entry Hall                                           Score: 222  Moves: 53 ]
+You pick up the red flower.
+
+> turn scepter
+[ Coronation Hall                                      Score: 272  Moves: 54 ]
+The scepter opens the door easily....
+
+The well-lit room turns out to be, of all things, a regal looking study. The
+Red Queen is here.  She turns to you and says "My Dear!  How very very nice to
+see you here!  You are just in time for your Coronation!  Come over here, my
+dear, and we'll dress you so that you'll be fit to be a Queen!"  Of course, she
+hasn't asked you whether or not you want to be a Queen, but it would be
+impolite to refuse since she seems to have her heart set on it.  Oh, and
+don't forget to turn to the south to acknowledge the White Queen, as she
+seems to wish you to notice her.
+       Your Robe of State is hanging from a hook.
+       Your Crown of State awaits you here.
+
+> get robe
+[ Coronation Hall                                      Score: 272  Moves: 55 ]
+You pick up the royal robe.
+
+> get crown
+[ Coronation Hall                                      Score: 272  Moves: 56 ]
+You pick up the royal crown.
+
+> s
+[ Coronation Hall                                      Score: 272  Moves: 57 ]
+The White Queen is also here to aid you in your Coronation.  You see that she
+has a new brooch, and this one is firmly pinned to her collar.  You curtsy to
+her.  She curtsies back and smiles at you.  Outside to the south (through a
+small stained-glass window in the door) you see a garden - just the thing
+for a post-Coronation stroll!
+       The knave of hearts is sitting in the corner, smirking.
+
+> kill knave with bottle
+[ Coronation Hall                                      Score: 272  Moves: 58 ]
+You kill the knave; it vanishes in a cloud of red smoke.
+
+> get bottle
+[ Coronation Hall                                      Score: 272  Moves: 59 ]
+You pick up the puce bottle.
+
+> pull ring
+[ Garden                                               Score: 272  Moves: 60 ]
+Pulling the ring also pulls the door open.....
+
+You have entered your garden.  "My," you think "soon I shall be home again. I only hope I haven't been missed."  You see your house to the east.
+
+> w
+[ Home                                                 Score: 272  Moves: 60 ]
+You are standing on the front steps of your house.  The door opens.  Mama and Papa step out of the house and almost fall over themselves in their eagerness to hug you.  You've been missed.
+
+***** You have won! *****
+
+Your score is 272 (out of 272 possible). You have visited 24 locations (out of 34 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

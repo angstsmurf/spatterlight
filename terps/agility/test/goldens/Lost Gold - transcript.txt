@@ -1,0 +1,331 @@
+
+Loading game...
+
+COLOR CYAN GREEN BLACK WHITE MAGENTA
+
+                               LOST GOLD v1.55
+                   THE SEARCH FOR THE LOST DUTCHMAN GOLD MINE
+                           Copyright (c) 1992-1993
+                   Ray Johnson P.O. Box 963 Tupelo, Ms. 38802
+                      A True To Life Interactive Adventure
+
+                         Registered To ( UNREGISTERED )
+                         Registration No.0000-0000-0000
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                                LOST GOLD v1.55
+                   The Search For The Lost Dutchman Gold Mine
+                    A User Interactive True To Life Adventure
+                              Copyright (c) 1992
+                    Ray Johnson P.O.Box 963 Tupelo, Ms. 38802
+
+Welcome  to  the  present  day world of dreams, where you will go on a quest for something that actually exists today. Something that you can literally  go out and search for yourself after trying to locate it on your computer.
+
+You have finally been on the job long  enough  to  be  entitled  to  a thirty  day  vacation.  You  will  now  have the time to go after that dream you've had for all these years. You pack up your motorhome  with the  camping  and  treasure hunting gear that you'll need to find "The Lost Dutchman Gold Mine", if it actually exists. You've read  hundreds of  stories  and  articles  and  looked at dozens of maps,  stating or showing what each author believes to be  the  correct  location.  But, yet  to  this  day  "The  Lost Dutchman Gold Mine" has not been found.
+
+After loading your motorhome you hook up  the  Jeep  to   the  trailer hitch  to  pull  behind  in  case  of  an emergency, so early the next morning   you  can leave for Phoenix and the campground at the foot of the Superstition Mountains that you will use as your jumping off point.
+
+After  several  days  of driving, you arrive at Happy Sams campground, where  you've  made  advanced  reservations   and   pull   into   your preassigned  parking spot. After having lunch you unhook the Jeep from behind the motorhome and then go  over  several  recent  articles  and maps  one  more  time in preparation for the next days adventure. This taking most of the rest of the day, you decide to  turn  in  and  load your gear and pick up your provisions from the campground store in the morning before you leave on your search for LOST GOLD.
+
+     (NOTE) To this day you can still go out in the real world  and  search
+     for  "The  Lost  Dutchman  Gold Mine", as it still exists. At least in
+     the minds of those who believe.  Although  this  is  a  Fantasy  Search
+     Adventure,  if  you do decide to look for this lost gold in real life,
+     be forewarned that the dangers of the search are quite real also.
+          --- HIT ANY KEY ---
+
+[ Inside Motor Home                                       Score: 0  Moves: 0 ]
+You  are  inside  your motor home going over the list of supplies  that  you
+will need to take with you on this Treasure Hunt.
+for treasure.
+   A list of supplies needed for the Hunt.
+   A small sheath type hunting knife.
+   A .22 caliber target pistol.
+   A 30.06 rifle that is used for hunting.
+
+> n
+[ Campgrounds                                             Score: 0  Moves: 1 ]
+You have a grubstake of $1,000.00 dollars to start with.
+
+                 You now have 999 dollars in your grubstake.
+
+You  are  in  the campground area looking  around  and  see  that  the  camp
+store  is  to  your  east  and  a  dirt trail leads to the north. There is a
+bulletin board with a notice posted on it next to the dirt trail.
+   An important notice is on the bulletin board.
+
+> e
+[ Camp Store                                              Score: 0  Moves: 2 ]
+                 You now have 998 dollars in your grubstake.
+
+You are standing in the campground store. There is a price list  behind  the
+counter and a notice tacked to the wall below it.
+   A price list is on the wall.
+   The Campground manager
+
+> n
+[ Nature Trail                                            Score: 0  Moves: 3 ]
+                 You now have 997 dollars in your grubstake.
+
+This is a narrow path that curves to the east and south.
+
+> e
+[ Misty Trail                                             Score: 0  Moves: 4 ]
+                 You now have 996 dollars in your grubstake.
+
+A very heavy mist has fallen over the path that leads north and west.
+
+> n
+[ Fairy Ring                                              Score: 0  Moves: 5 ]
+                 You now have 995 dollars in your grubstake.
+
+There is a faintly glowing Fairy Ring in front of you to the north.
+   The Adventure Fairy is here
+
+> in
+[ Apache Jct.                                             Score: 0  Moves: 6 ]
+                 You now have 994 dollars in your grubstake.
+
+You  are  standing  in  the center of town (Apache Jct.) in May of 1895. The main street runs north and south with a side street running east to  several buildings on either side.
+
+> n
+[ Main Street                                             Score: 0  Moves: 7 ]
+                 You now have 993 dollars in your grubstake.
+
+You are on Main Street standing in front of the Food Store.
+
+> n
+[ Main Street                                             Score: 0  Moves: 8 ]
+                 You now have 992 dollars in your grubstake.
+
+You are on Main Street standing in front of the General Store.
+
+> e
+[ General Store                                           Score: 0  Moves: 9 ]
+                 You now have 991 dollars in your grubstake.
+
+You are in the General Store looking over some of the tools and equipment
+needed for your adventure. Your not quite sure if you need everything on
+the price list or not.
+   A price list of tools
+   A sharp rock hammer.
+   A sharp pointed rock chisel.
+   A small hand shovel used for digging.
+   A small rock pick.
+   A single edged hand ax.
+   A lantern that is off.
+   Coaloil fuel for the lantern.
+   Dynamite sticks
+   Fuse for the dynamite
+   An 18 inch Goldpan
+   A 50 foot coil of rope.
+   The owner of the General Store
+
+> get pick
+[ General Store                                          Score: 0  Moves: 10 ]
+                 You now have 990 dollars in your grubstake.
+
+You now have 963 dollars in your grubstake. You pick up the rock pick.
+
+> w
+[ Main Street                                            Score: 0  Moves: 11 ]
+                 You now have 962 dollars in your grubstake.
+
+You are on Main Street standing in front of the General Store.
+
+> n
+[ Main Street                                            Score: 0  Moves: 12 ]
+                 You now have 961 dollars in your grubstake.
+
+You are standing on Main Street in front of the Town Gunsmiths Shop.
+
+> n
+[ Main Street                                            Score: 0  Moves: 13 ]
+                 You now have 960 dollars in your grubstake.
+
+You are standing at the end of Main Street in front of the Assay Office.
+
+> n
+[ Mountain trail                                         Score: 0  Moves: 14 ]
+                 You now have 959 dollars in your grubstake.
+
+There  is  a  trail  here  leading  into  the Superstition Mountains and the Dutchmans Lost gold Mine and also back into town.
+
+> n
+[ Dirt Trail                                             Score: 0  Moves: 15 ]
+                 You now have 958 dollars in your grubstake.
+
+You are standing on a dirt trail which forks up into the  mountains  to  the north  and  around the base of the mountain to the west with a stand of tall trees to the east.
+
+> w
+[ Hilltop                                                Score: 0  Moves: 16 ]
+                 You now have 957 dollars in your grubstake.
+
+You  are  on  a hilltop at a curve in the trail which leads to the south and to the east.
+
+> s
+[ Downhill                                               Score: 0  Moves: 17 ]
+                 You now have 956 dollars in your grubstake.
+
+You are walking on the trail as it leads down to  a  flowing  river  to  the south.
+
+> s
+[ River Bend                                             Score: 0  Moves: 18 ]
+                 You now have 955 dollars in your grubstake.
+
+The  trail  goes  along the river to the west as if to follow the river bank
+and uphill to the north.
+   The river is flowing with cool water
+
+> w
+[ River Trail                                            Score: 0  Moves: 19 ]
+                 You now have 954 dollars in your grubstake.
+
+You  are  following  the  trail  along the river bank and see a narrow trail leading off toward the mountains.
+
+> n
+[ Down to river                                          Score: 0  Moves: 20 ]
+                 You now have 953 dollars in your grubstake.
+
+As  you  look  down  the  trail  to  the  south you can see the river in the distance. There is a lot a pretty smooth trail leading off to the west and  a tree lined path going north.
+
+> n
+[ North South Trail                                      Score: 0  Moves: 21 ]
+                 You now have 952 dollars in your grubstake.
+
+You  continue  on  between  tall  forest trees that are impenetrable on each side of the trail and think to yourself that you are finally  on the  search that you've been dreaming of for so many years,
+
+> n
+[ In cabin                                               Score: 0  Moves: 22 ]
+                 You now have 951 dollars in your grubstake.
+
+It is dark. You can't see anything.
+
+> out
+[ Cabin                                                  Score: 0  Moves: 23 ]
+                 You now have 950 dollars in your grubstake.
+
+The trail leads right past an  old  run  down  cabin.  You  stop  and  peer through  a  window  but  can  hardly see anything in the dimly lit one room interior of the cabin. Could someone be living here or is it abandoned.
+
+> w
+[ Cabin trail                                            Score: 0  Moves: 24 ]
+                 You now have 949 dollars in your grubstake.
+
+The trail goes on with a cutoff heading north.
+
+> w
+[ Rock trail                                             Score: 0  Moves: 25 ]
+                 You now have 948 dollars in your grubstake.
+
+The trail is climbing sharply to the west and descending to the east.
+
+> w
+[ Shallow gorge                                          Score: 0  Moves: 26 ]
+                 You now have 947 dollars in your grubstake.
+
+A  north south shallow  gorge  with sheer perpendicular walls that would be impossible to cross were it not for a rope bridge with wooden  slats  that someone  has  built  across  it. There is a path running to the south along the edge of the gorge maybe to the end where you could get around  it.  But who  knows  how  far it might take you out of your way. Besides the bridge look strong enough to hold you.
+
+> w
+[ Steep path                                             Score: 0  Moves: 27 ]
+                 You now have 946 dollars in your grubstake.
+
+The trail rises very steeply to the  west  and  north.  It's  getting  more difficult to travel on with each step.
+
+> w
+[ Rock slide                                             Score: 0  Moves: 28 ]
+                 You now have 945 dollars in your grubstake.
+
+The  trail  is  completely cut off because of a recent rock slide which came
+down the mountain from the west. It blocks you from going in any  direction
+except the one from which you came.
+   A recent rock blocks you way.
+
+> push boulders
+[ Rock slide                                             Score: 0  Moves: 29 ]
+                 You now have 944 dollars in your grubstake.
+
+You start sweating as you dig around each boulder and push it over to  the side of the trail so you can get past.
+
+> n
+[ Clearing                                               Score: 0  Moves: 30 ]
+                 You now have 943 dollars in your grubstake.
+
+You come upon a  large  flat  clearing  amongst  the  rocky  crags  of  the
+mountain  and  look  around. To the east and west are tall unscalable walls
+of the mountain, and a small rise at the other end  of  the  clearing  that
+you  can  easily get over to continue your hunt in that direction. Then you
+see an old prospector camped at the northwest corner of  the  clearing.  He
+waves  his  arm,  calling  to  you to come over. As you approach him you see
+that his campfire is still smoldering and he has just put on  a  fresh  pot
+of  coffee.  He  tells you to come on and sit a spell as the coffee will be
+ready in a little bit. As you talk with him about your search, you  mention
+the  map  that  you  found  and  that  you  think that it leads to the Lost
+Dutchman Lost Gold Mine. He relates to you that he  has  been  looking  for
+Old Dutchies mine for since the Old Dutchman died.
+Then  he  tells  you a story about how he knew Old Dutchie and
+was given a map to his claim  by  a  negress  woman  who  was  Old  Dutchies
+housekeeper.  According  to  the  negress  Jacob Walz had told her that the
+mine consisted of a vein of rose quartz about 18 inches thick  and  heavily
+impregnated with gold nuggets. There was also a second  vein  of  hematite
+quartz  that  was  one-third pure gold. After he had worked these veins for
+many years he stated that they were no where near depletion.  He  estimated
+that  there  was about $100,000,000 yet to be taken out. According to Walz,
+there was a cave  in a very  secluded  spot  in  the  Superstition  Mountains
+where  he hid when it was necessary to elude any person that was trying to
+follow him to his claim. About a mile from the cave there was a  large  rock
+that  resembled a face to the east. To the south was Weavers Needle (A well
+known landmark associated with The mine). If you followed the right one  of
+two  canyons  past  the  needle  but not to far. The mine faced west and at
+certain times of the year, the setting sun shone its rays  through  a  pass
+between  two  high  ridges and fell directly on the covered entrance to The
+Lost Dutchman Gold Mine.
+When he buried his partner Jake up here in the  mountains  near
+a  cabin  they  used when they were up here looking for the mine. (You see,
+they never found it, even with the map they had). I've  only  got  half  of
+the  map  left and I believe that you might just have found the other half.
+How about we put the two halves to gether and see if they  match.  He  said
+that he had the bottom half that leads up to this here clearing that we are
+in, which is not much as the trail is pretty clear up to  here  because  of
+all the treasure hunters still looking for Old Dutchies mine.  We  put  the
+two  halves  of  the  map together and sure enough they matched. The half I
+had found was the top half that showed  the  way  to  the  mine  from  this
+clearing.  So the old prospector and you make an agreement to work together
+to find the lost mine.
+You bed down for the night so you can start out bright  and  early  in  the
+morning.
+   A knarly old prospector
+
+> n
+[ Last room shareware version                            Score: 0  Moves: 30 ]
+                 You now have 942 dollars in your grubstake.
+
+                                CONGRATULATIONS
+     You have found your way thru the Shareware Version of LOST GOLD v1.0.
+     If  you  have  enjoyed this adventure and would like to register, it's
+     quite easy. All you have to do is copy  the  ORDER.FRM  file  to  your
+     printer  and  nad  mail  it  in  to  the address below with $10.00 for
+     registration plus $2.00 for shipping and handling.  You  will  receive
+     that  latest  registered  version  with  your  name and registration
+     number encoded. You will also receive  a  specimen  from  one  of  the
+     mines  or  gem  locations in this adventure. plus other features which
+     this shareware version does not include. Please  read  the  README.DOC
+     file  included  with this adventure for further information on what is
+     included with the Registered Version and how to register.
+                                  Ray Johnson
+                                 P.O. Box  963
+                               Tupelo, Ms. 38802
+   A knarly old prospector
+
+Your score is 0 (out of 0 possible).
+You have visited 29 locations (out of 140 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

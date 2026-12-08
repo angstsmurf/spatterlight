@@ -1,0 +1,55 @@
+
+
+boy
+w
+get shovel
+n
+dig
+get sword
+s
+e
+s
+examine road
+get key
+n
+e
+get trumpet
+n
+ride horse
+w
+n
+play trumpet
+enter castle
+e
+unlock book with key
+open book
+read book
+n
+get can
+s
+w
+n
+attack knight
+w
+e
+s
+s
+spray dragon
+n
+n
+w
+s
+e
+push panel
+open box
+get ruby
+w
+w
+n
+e
+s
+s
+s
+s
+cast spell
+quit

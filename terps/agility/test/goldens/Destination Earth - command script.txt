@@ -1,0 +1,59 @@
+
+get flashlight
+n
+get gun
+s
+w
+s
+kill alien with gun
+get gun
+push button
+get wand
+n
+n
+e
+n
+push button
+get spray
+s
+kill spider with spray
+get spray
+s
+get bean
+pull wand
+get bag
+w
+n
+n
+u
+push button
+get key
+d
+unlock boxes with key
+open boxes
+get bazooka
+get glasses
+kill squid with bazooka
+get bazooka
+d
+u
+u
+push button
+wear glasses
+n
+w
+kill zombie with laser
+get laser
+e
+e
+get note
+w
+n
+n
+s
+e
+e
+kill alien with bean
+get bean
+s
+push button

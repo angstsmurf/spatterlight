@@ -1,0 +1,582 @@
+
+Loading game...
+
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 
+                           THE ADVENTURE WORKSHOP         
+
+                                  Presents
+
+                         T H E  U N B O R N  O N E
+
+                    written and designed by Clive Wilson
+
+                              Copyright : 1993
+
+                   Part Two of 'The Darkest Road' Trilogy 
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                             THE UNBORN ONE
+
+                         Shareware Version 1.0a
+
+              (C) 1993 Clive Wilson / The Adventure Workshop
+
+This game is distributed as "Shareware" it is copyright material and NOT free Public Domain. If you enjoy playing this game please register it. Registration costs £5.00 and will encourage the author and allow us to produce more games.
+
+See the file UNBORN.DOC for details of how to register.
+
+The twisted trees that lined the 'Darkest Road' had shed many a leaf in the years since you last walked this land and ventured beyond the Eagleshorn, beyond even the Pinnacle in your search for the Black Wanderer. However, there was something almost welcoming about their appearance and their very branches seemed to beckon you onwards in your quest for the new evil that is threatening the land.
+
+Once more, the Mysterious Stranger had appeared from out of nowhere and sought your assistance in putting right the problems besetting the land. For a vile plague had befallen the people... killing them in their thousands... and the Southlands were in dire need of some form of salvation. Unless this happened soon the Southlands would become no more than a barren wilderness, devoid of all life, save the warped beings that now stalked the night.
+
+This plague was brought about by the one known as 'The Unborn One'. An evil concocted by the Black Wanderer and hidden away until now, just waiting to heed his call. The Unborn One had risen and taken the Citadel of Gor as his nest and it was he who dispensed the plague in all its vile glory. The Citadel is protected by the Hosts, an evil breed of creature that only the legendary 'Silent Song' can destroy. But be warned, The Unborn One cannot be harmed by the 'Silent Song' ...
+
+It is a creature more deadly than the Black Wanderer and as such is immune to the powers of the Song.
+
+You must gain access to the Citadel and somehow stop The Unborn One from destroying the Southlands, whilst all the time avoiding the evil creatures that protect him.
+
+The Mysterious Stranger handed you an ancient book just prior to your
+departure and with his brow creased in worried concentration, had said,
+'Study this well, my friend, for these symbols contained within the pages
+may well assist you in your quest....' So with this knowledge and the book
+tucked safely about your person, you stepped forth upon the Darkest
+Road once more.... to destroy The Unborn One and save the land.
+          --- HIT ANY KEY ---
+
+[ THE SOUTHERN PASTURES                                   Score: 0  Moves: 0 ]
+The Southern Pastures stretch leisurely out before you in all directions. The area is filled with lush vegetation, sweet aromas and the sounds of birdcall. As your gaze turns southwards you can just make out the distant barrier of the Great Rift while to the east the dark Fearls Wood obscures your view. A single eaglet wings overhead, its cry being carried away by the freshening breeze that has risen in the west, far over the ancient hills of Arrnagor where it is rumoured that the ancient kings still live. A pathway wends south and east.
+
+> s
+[ BY THE BABBLING BROOK                                   Score: 0  Moves: 1 ]
+A cool southerly breeze billows up from the Mountains of Jura, carrying sweet aromas from the pasturelands to the north of the Rift. A babbling brook meanders lazily across your path only to disappear westwards over the rolling hills. The sound of the water lapping across the bed of the brook is almost hypnotic in its intensity and you gaze in wonder at the ripples that disturb it otherwise tranquil surface. Pathways turn north, south and east from here.
+
+> examine brook
+[ BY THE BABBLING BROOK                                   Score: 2  Moves: 2 ]
+Hidden beneath a stone, just below the surface, you can see a small gold coin glittering in the damp earth.
+
+> get coin
+[ BY THE BABBLING BROOK                                   Score: 2  Moves: 3 ]
+You pick up the gold coin.
+
+> e
+[ BY THE HEDGEROW                                         Score: 2  Moves: 4 ]
+A tall rambling hedgerow blocks the way east to where the dark Fearls Wood towers broodingly upon the horizon. A well-worn, winding path runs southwards through the green pastureland toward the Rift. Some signs of scuffling are evident in the dusty ground but you deduce that these marks are some few days old. Other paths wend north and west.
+
+> examine hedgerow
+[ BY THE HEDGEROW                                         Score: 4  Moves: 5 ]
+Within the hedgerow you find a small vial.
+
+> get vial
+[ BY THE HEDGEROW                                         Score: 4  Moves: 6 ]
+You pick up the small vial.
+
+> s
+[ THE PATHWAY TO FEARLS WOOD                              Score: 4  Moves: 7 ]
+The tall hedgerow breaks off here revealing a pathway that turns east into the brooding Fearls Wood and what lies beyond. The main path continues south and west although it is the wood that draws you. There is something intangible in its calling, as though it was calling for you and you alone. You shiver involuntarily at the thought.
+
+> e
+[ WITHIN FEARLS WOOD                                      Score: 4  Moves: 8 ]
+You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete. A path wends west from here.
+
+> n
+[ A CLEARING IN THE WOOD                                  Score: 4  Moves: 9 ]
+Here where the path turns east and south, a small silver tree seems to stand like a sentinel before you, its branches pointing east into the darkest part of the wood. The silver tree seems out of place here, its fine wisp-like branches contrasting sharply with the gnarled oaks. Here and there you spy the odd bird high in the leaves but no sound do they make.
+
+> examine tree
+[ A CLEARING IN THE WOOD                                 Score: 4  Moves: 10 ]
+This beautiful silver tree seems quite fragile. Its roots lie clear of the damp earth.
+
+> examine roots
+[ A CLEARING IN THE WOOD                                 Score: 6  Moves: 11 ]
+Concealed within the roots of the silver tree you discover a beautiful golden arrow.
+
+> get arrow
+[ A CLEARING IN THE WOOD                                 Score: 6  Moves: 12 ]
+You pick up the golden arrow.
+
+> s
+[ WITHIN FEARLS WOOD                                     Score: 6  Moves: 13 ]
+You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete. A path wends west from here.
+
+> w
+[ THE PATHWAY TO FEARLS WOOD                             Score: 6  Moves: 14 ]
+The tall hedgerow breaks off here revealing a pathway that turns east into the brooding Fearls Wood and what lies beyond. The main path continues south and west although it is the wood that draws you. There is something intangible in its calling, as though it was calling for you and you alone. You shiver involuntarily at the thought.
+
+> w
+[ THE SOUTHERN PASTURES                                  Score: 6  Moves: 15 ]
+The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead. Pathways lead in most directions.
+
+> w
+[ IN THE LOST FOREST                                     Score: 6  Moves: 16 ]
+This forest was once a mighty wood, guarded by Maelloc the Mystic. But that was long ago... The forest has been destroyed and all that remains is a solitary tree stump of what once was majesty. There is a deep sadness here that weighs heavily upon you, a sadness which creeps and sighs in the echoing of the wind. Ways lead north and east from here.
+
+> n
+[ ALONG THE DUSTY ROAD                                   Score: 6  Moves: 17 ]
+You are travelling along the dusty road from the Lost Forest to the tiny hamlet of Ingle Foot where strange things are said to happen of an evening. Better not tarry too long in this unusual place. Off to one side of the road a small cutting can just be seen. The dusty road meanders north to south from here.
+
+> examine cutting
+[ ALONG THE DUSTY ROAD                                   Score: 8  Moves: 18 ]
+Lodged within the cutting is a small ankh.
+
+> get ankh
+[ ALONG THE DUSTY ROAD                                   Score: 8  Moves: 19 ]
+You pick up the small ankh.
+
+> n
+[ THE HAMLET OF INGLE FOOT                               Score: 8  Moves: 20 ]
+Standing within the courtyard of the tiny hamlet of Ingle Foot, not much of
+interest can be seen. Heat radiates from the blacksmith's forge to the west
+while the only other dwelling is locked tight. Who can live there, you
+wonder? The only apparent way out of the hamlet is via the road to the
+south that brought you here in the first place.
+   The Archer of the Wood is here before you.
+
+> give arrow to archer
+[ THE HAMLET OF INGLE FOOT                              Score: 10  Moves: 21 ]
+The Archer smiles as you hand him his long-lost arrow. 'Take this,' he says, handing you his shirt. 'Perhaps you will find a use for it.' With that, he disappears round a corner leaving you alone once more.
+
+> wear shirt
+[ THE HAMLET OF INGLE FOOT                              Score: 10  Moves: 22 ]
+You put on the shirt.
+
+> w
+[ WITHIN THE SMITHY                                     Score: 10  Moves: 23 ]
+Within the blacksmith's forge you find that the heat is quite intense. It is
+emanating from the blazing fire, its flames licking higher and higher. It is
+rather dark and brooding within the otherwise empty forge. A smell of
+burning is in the air and you are careful not to draw too much of the
+cloying smoke into your lungs.
+The exit from the forge lies to the east.
+   The mallet lies before you.
+
+> examine fire
+[ WITHIN THE SMITHY                                     Score: 12  Moves: 24 ]
+Within the angry flames you discover a pair of pitons.
+
+> examine fire
+[ WITHIN THE SMITHY                                     Score: 14  Moves: 25 ]
+Tucked down behind the fire you discover an old glove that probably belonged to the blacksmith.
+
+> get glove
+[ WITHIN THE SMITHY                                     Score: 14  Moves: 26 ]
+You pick up the old glove.
+
+> wear glove
+[ WITHIN THE SMITHY                                     Score: 14  Moves: 27 ]
+You put on the glove.
+
+> get iron piton
+[ WITHIN THE SMITHY                                     Score: 14  Moves: 28 ]
+You pick up the iron piton.
+
+> get metal piton
+[ WITHIN THE SMITHY                                     Score: 14  Moves: 29 ]
+You pick up the metal piton.
+
+> examine floor
+[ WITHIN THE SMITHY                                     Score: 16  Moves: 30 ]
+You find a decent-sized stone lying on the floor. It doesn't look terribly interesting.
+
+> get stone
+[ WITHIN THE SMITHY                                     Score: 16  Moves: 31 ]
+You pick up the small stone.
+
+> examine rafters
+[ WITHIN THE SMITHY                                     Score: 18  Moves: 32 ]
+Hanging from the rafters, just out of reach, is an old sack.
+
+> throw stone
+[ WITHIN THE SMITHY                                     Score: 21  Moves: 33 ]
+As you throw the stone, it hits and dislodges the sack which tumbles down to your feet.
+
+> get sack
+[ WITHIN THE SMITHY                                     Score: 21  Moves: 34 ]
+You pick up the small sack.
+
+> put mallet in sack
+[ WITHIN THE SMITHY                                     Score: 21  Moves: 35 ]
+You put the mallet into the sack.
+
+> e
+[ THE HAMLET OF INGLE FOOT                              Score: 21  Moves: 36 ]
+Standing within the courtyard of the tiny hamlet of Ingle Foot, not much of interest can be seen. Heat radiates from the blacksmith's forge to the west while the only other dwelling is locked tight. Who can live there, you wonder? The only apparent way out of the hamlet is via the road to the south that brought you here in the first place.
+
+> s
+[ ALONG THE DUSTY ROAD                                  Score: 21  Moves: 37 ]
+You are travelling along the dusty road from the Lost Forest to the tiny hamlet of Ingle Foot where strange things are said to happen of an evening. Better not tarry too long in this unusual place. Off to one side of the road a small cutting can just be seen. The dusty road meanders north to south from here.
+
+> s
+[ IN THE LOST FOREST                                    Score: 21  Moves: 38 ]
+This forest was once a mighty wood, guarded by Maelloc the Mystic. But that was long ago... The forest has been destroyed and all that remains is a solitary tree stump of what once was majesty. There is a deep sadness here that weighs heavily upon you, a sadness which creeps and sighs in the echoing of the wind. Ways lead north and east from here.
+
+> e
+[ THE SOUTHERN PASTURES                                 Score: 21  Moves: 39 ]
+The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead. Pathways lead in most directions.
+
+> e
+[ THE PATHWAY TO FEARLS WOOD                            Score: 21  Moves: 40 ]
+The tall hedgerow breaks off here revealing a pathway that turns east into the brooding Fearls Wood and what lies beyond. The main path continues south and west although it is the wood that draws you. There is something intangible in its calling, as though it was calling for you and you alone. You shiver involuntarily at the thought.
+
+> e
+[ WITHIN FEARLS WOOD                                    Score: 21  Moves: 41 ]
+You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete. A path wends west from here.
+
+> n
+[ A CLEARING IN THE WOOD                                Score: 21  Moves: 42 ]
+Here where the path turns east and south, a small silver tree seems to stand like a sentinel before you, its branches pointing east into the darkest part of the wood. The silver tree seems out of place here, its fine wisp-like branches contrasting sharply with the gnarled oaks. Here and there you spy the odd bird high in the leaves but no sound do they make.
+
+> e
+[ IN THE MIDDLE OF THE WOOD                             Score: 21  Moves: 43 ]
+You stand in the very centre of the dark wood where the silence seems more
+oppressive than before. As you stare into the gloom, a figure before you
+seems to weave in and out of existence. He seems rather lacking in substance
+but you are still afraid. He is like nothing you have ever seen before. The
+safest course of action would be to take the path to the west and quickly
+leave this place.
+   The Oaken Shroud stands before you.
+
+> speak shroud
+[ IN THE MIDDLE OF THE WOOD                             Score: 23  Moves: 44 ]
+The Shroud smiles benignly down upon you as he hands you a beautiful medallion. He whispers to you: 'Three ways can you go, one through fog and water, another heroic way that I give thee this, yet another through silence. Mark thee well - some easier than the finest.'
+
+> w
+[ A CLEARING IN THE WOOD                                Score: 23  Moves: 45 ]
+Here where the path turns east and south, a small silver tree seems to stand like a sentinel before you, its branches pointing east into the darkest part of the wood. The silver tree seems out of place here, its fine wisp-like branches contrasting sharply with the gnarled oaks. Here and there you spy the odd bird high in the leaves but no sound do they make.
+
+> s
+[ WITHIN FEARLS WOOD                                    Score: 23  Moves: 46 ]
+You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete. A path wends west from here.
+
+> w
+[ THE PATHWAY TO FEARLS WOOD                            Score: 23  Moves: 47 ]
+The tall hedgerow breaks off here revealing a pathway that turns east into the brooding Fearls Wood and what lies beyond. The main path continues south and west although it is the wood that draws you. There is something intangible in its calling, as though it was calling for you and you alone. You shiver involuntarily at the thought.
+
+> w
+[ THE SOUTHERN PASTURES                                 Score: 23  Moves: 48 ]
+The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead. Pathways lead in most directions.
+
+> s
+[ ON THE MELEKI TRAIL                                   Score: 23  Moves: 49 ]
+The Meleki Trail runs from the east toward the Basin Hills in the west. This wide roadway was once the main trade route from the long-dead eastern cities to the westlands and beyond. The Basin Hills, though not overly high, still appear somewhat dark and menacing to your gaze. Paths lead off in all directions.
+
+> w
+[ ON THE MELEKI TRAIL                                   Score: 23  Moves: 50 ]
+The trail seems to lose its way here as it continues westward into the low,
+rolling hill country of the Basin. Long years have passed since this trail was
+used by the traders and travelling folk. The only way seems to be along
+this road which meanders in a generally east to west direction.
+   Balmazar the Wise is before you.
+
+> give shirt to balmazar
+[ ON THE MELEKI TRAIL                                   Score: 25  Moves: 51 ]
+Balmazar beams as you hand him the fine garment. In exchange he offers you items from his satchel. The sharp knife and rather ornate helmet seem to find their way into your possession.
+
+> wear helmet
+[ ON THE MELEKI TRAIL                                   Score: 25  Moves: 52 ]
+You put on the helmet.
+
+> e
+[ ON THE MELEKI TRAIL                                   Score: 25  Moves: 53 ]
+The Meleki Trail runs from the east toward the Basin Hills in the west. This wide roadway was once the main trade route from the long-dead eastern cities to the westlands and beyond. The Basin Hills, though not overly high, still appear somewhat dark and menacing to your gaze. Paths lead off in all directions.
+
+> n
+[ THE SOUTHERN PASTURES                                 Score: 25  Moves: 54 ]
+The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead. Pathways lead in most directions.
+
+> w
+[ IN THE LOST FOREST                                    Score: 25  Moves: 55 ]
+This forest was once a mighty wood, guarded by Maelloc the Mystic. But that was long ago... The forest has been destroyed and all that remains is a solitary tree stump of what once was majesty. There is a deep sadness here that weighs heavily upon you, a sadness which creeps and sighs in the echoing of the wind. Ways lead north and east from here.
+
+> cut stump
+[ IN THE LOST FOREST                                    Score: 27  Moves: 56 ]
+You slice away some woodcut from the stump. It comes away quite easily.
+
+> get woodcut
+[ IN THE LOST FOREST                                    Score: 27  Moves: 57 ]
+You pick up the old woodcut.
+
+> make woodcut
+[ IN THE LOST FOREST                                    Score: 32  Moves: 58 ]
+Your artistic ability allows you to fashion the wood into a crude pair of shinguards.
+
+> wear shinguards
+[ IN THE LOST FOREST                                    Score: 32  Moves: 59 ]
+You put on the shinguards.
+
+> examine hollow
+[ IN THE LOST FOREST                                    Score: 34  Moves: 60 ]
+Within the hollow of the tree stump you find some strange-looking powder.
+
+> get powder
+[ IN THE LOST FOREST                                    Score: 34  Moves: 61 ]
+You pick up the demon powder.
+
+> e
+[ THE SOUTHERN PASTURES                                 Score: 34  Moves: 62 ]
+The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead. Pathways lead in most directions.
+
+> s
+[ ON THE MELEKI TRAIL                                   Score: 34  Moves: 63 ]
+The Meleki Trail runs from the east toward the Basin Hills in the west. This wide roadway was once the main trade route from the long-dead eastern cities to the westlands and beyond. The Basin Hills, though not overly high, still appear somewhat dark and menacing to your gaze. Paths lead off in all directions.
+
+> w
+[ ON THE MELEKI TRAIL                                   Score: 34  Moves: 64 ]
+The trail seems to lose its way here as it continues westward into the low,
+rolling hill country of the Basin. Long years have passed since this trail was
+used by the traders and travelling folk. The only way seems to be along
+this road which meanders in a generally east to west direction.
+   Balmazar the Wise is before you.
+
+> w
+[ THE BASIN HILLS                                       Score: 34  Moves: 65 ]
+The Meleki runs out here as it cuts into the foothills but a pathway of sorts meanders west through grassy slopes to where a dark hollow can just be seen. Something about that hollow seems to draw you but you cannot understand what it is.
+
+> w
+[ THE HOLLOWS                                           Score: 34  Moves: 66 ]
+The Hollows is an eerie and silent place and nothing grows in the damp
+earth. It is as though God had forgotten about this place, so desolate is
+the countryside. As you attempt to see all there is to see in this place,
+you observe that the only path out of here lies to the east.
+   Corgalis the Demonseed stands menacingly before you.
+
+> throw powder
+[ THE HOLLOWS                                           Score: 39  Moves: 67 ]
+Corgalis viciously attacks but you manage to withstand his onslaught. As you throw the demon powder at Corgalis, he screams in agony. His flesh then burns away to nothing more than a pile of grey, smouldering ash.
+
+> examine ashes
+[ THE HOLLOWS                                           Score: 41  Moves: 68 ]
+As you poke around in the ashes, you discover a small keycode that Corgalis must have been carrying.
+
+> get keycode
+[ THE HOLLOWS                                           Score: 41  Moves: 69 ]
+You pick up the small keycode.
+
+> e
+[ THE BASIN HILLS                                       Score: 41  Moves: 70 ]
+The Meleki runs out here as it cuts into the foothills but a pathway of sorts meanders west through grassy slopes to where a dark hollow can just be seen. Something about that hollow seems to draw you but you cannot understand what it is.
+
+> e
+[ ON THE MELEKI TRAIL                                   Score: 41  Moves: 71 ]
+The trail seems to lose its way here as it continues westward into the low,
+rolling hill country of the Basin. Long years have passed since this trail was
+used by the traders and travelling folk. The only way seems to be along
+this road which meanders in a generally east to west direction.
+   Balmazar the Wise is before you.
+
+> e
+[ ON THE MELEKI TRAIL                                   Score: 41  Moves: 72 ]
+The Meleki Trail runs from the east toward the Basin Hills in the west. This wide roadway was once the main trade route from the long-dead eastern cities to the westlands and beyond. The Basin Hills, though not overly high, still appear somewhat dark and menacing to your gaze. Paths lead off in all directions.
+
+> s
+[ THE GREAT RIFT                                        Score: 41  Moves: 73 ]
+The Great Rift towers above you, a huge escarpment of the smoothest rock rising almost vertically to the heights above. There would appear to be no way to scale this impregnable barrier. The Rift stretches east and west as far as the eye can see and you know, somehow you know, that it would be pointless to travel in those directions. The only other way lies north.
+
+> get mallet
+[ THE GREAT RIFT                                        Score: 41  Moves: 74 ]
+You take the mallet out of the sack.
+
+> hit iron piton
+[ THE GREAT RIFT                                        Score: 41  Moves: 75 ]
+You hammer a piton into the cliff face. It appears to be quite secure.
+
+> hit metal piton
+[ THE GREAT RIFT                                        Score: 41  Moves: 76 ]
+You hammer a piton into the cliff face. It appears to be quite secure.
+
+> up
+You toil up the rock face, using the pitons as steps, until you reach the top
+of the Rift and as you haul yourself over the summit, the pitons slip from
+your grasp and tumble back down the cliff face.
+          --- HIT ANY KEY ---
+
+[ THE REACHES ATOP THE RIFT                             Score: 46  Moves: 77 ]
+You stand atop the mighty Rift with the Reaches stretching out interminably before you and heading south toward the mountain range of Jura; impressive peaks that tower upon the far horizon. Huge chasms crisscross the Reaches making your path somewhat perilous. The only obvious way from here lies south toward the mountains.
+
+> s
+[ AT THE FOOT OF THE JURA                               Score: 46  Moves: 78 ]
+The pathway comes to an abrupt end here at the foot of the towering Jura Range. A barely-used track leads east into a brooding, swirling mist. Nothing can be seen in that dark mist. Another track meanders westward through the foothills of the range.
+
+> w
+[ A HIGH PASS IN THE JURA                               Score: 46  Moves: 79 ]
+You are now travelling through a high pass in the middle of the mighty Jura mountains that lead eventually down onto the Causeway, a narrow rim of the Jura that stretches before you. A flight of birds is circling high overhead as though caught up in some private dance of joy. Paths turn east and west from here.
+
+> w
+[ UPON THE CAUSEWAY                                     Score: 46  Moves: 80 ]
+The rim of the Causeway ends somewhat abruptly in a huge wooden door inset into the rock face. Scratched in uneven lettering upon the door is the strange word 'ZEZ'. You ponder upon the word as you gaze at your surroundings, noticing that the paths turn east and south.
+
+> examine causeway
+[ UPON THE CAUSEWAY                                     Score: 47  Moves: 81 ]
+You find something......
+
+> get earplugs
+[ UPON THE CAUSEWAY                                     Score: 47  Moves: 82 ]
+You pick up the tiny earplugs.
+
+> e
+[ A HIGH PASS IN THE JURA                               Score: 47  Moves: 83 ]
+You are now travelling through a high pass in the middle of the mighty Jura mountains that lead eventually down onto the Causeway, a narrow rim of the Jura that stretches before you. A flight of birds is circling high overhead as though caught up in some private dance of joy. Paths turn east and west from here.
+
+> e
+[ AT THE FOOT OF THE JURA                               Score: 47  Moves: 84 ]
+The pathway comes to an abrupt end here at the foot of the towering Jura Range. A barely-used track leads east into a brooding, swirling mist. Nothing can be seen in that dark mist. Another track meanders westward through the foothills of the range.
+
+> up
+Boldly you scale the towering mountains but it would be unwise to attempt
+to climb down again.
+          --- HIT ANY KEY ---
+
+[ ATOP THE JURA RANGE                                   Score: 47  Moves: 85 ]
+You stand high atop the Jura Range looking out over the vast silent lands to the south. Gazing about, you see little of interest other than a small dark cave entrance off to one side. The air up here is much thinner and there is a crisp feel to it as it caresses your face. A solitary pathway leads east.
+
+> e
+[ IN THE CAVE                                           Score: 47  Moves: 86 ]
+In the south wall of this cave you can see a sturdy door blocking your passage. How strange to find a door in this seemingly empty cave. Little else can be seen apart from the dust of ages scattered about the floor. The dust seems disturbed only to the west and south where the obvious exits lie.
+
+> examine dust
+[ IN THE CAVE                                           Score: 49  Moves: 87 ]
+Within the dust of the cave you find a small flybox.
+
+> get flybox
+[ IN THE CAVE                                           Score: 49  Moves: 88 ]
+You pick up the small flybox.
+
+> insert keycode
+[ IN THE CAVE                                           Score: 51  Moves: 89 ]
+The keycode fits neatly into the slot. You hear a click as it locks into place.
+
+> type 10
+[ IN THE CAVE                                           Score: 53  Moves: 90 ]
+A buzzer sounds and the door swings wide.
+
+> s
+[ INSIDE THE CAVE                                       Score: 53  Moves: 91 ]
+This inside of this cave is dark and uninviting. From the tiny shafts of light entering from the roof of the cave you can see that the passage south is blocked by a huge spider who turns towards you as you move. You draw back from the monstrosity in terror.
+
+> examine cave
+[ INSIDE THE CAVE                                       Score: 53  Moves: 92 ]
+Your eyes are still unaccustomed to the gloom and little can be seen.
+
+> examine cave
+[ INSIDE THE CAVE                                       Score: 55  Moves: 93 ]
+As you become more attuned, so you discover a small spinner in one dark corner.
+
+> get spinner
+[ INSIDE THE CAVE                                       Score: 55  Moves: 94 ]
+You pick up the small spinner.
+
+> examine roof
+[ INSIDE THE CAVE                                       Score: 58  Moves: 95 ]
+Hanging from the roof you can see a spider's web.
+
+> get web
+[ INSIDE THE CAVE                                       Score: 58  Moves: 96 ]
+You pick up the spider's web.
+
+> throw flybox
+[ INSIDE THE CAVE                                       Score: 60  Moves: 97 ]
+As you throw the box at the spider, he crushes it with his mandibles and commences to enjoy a hearty meal on the delicious flies.
+
+> s
+As the spider continues to enjoy his unexpected meal, you manage to slip
+quietly past him.
+          --- HIT ANY KEY ---
+
+[ THE SILENT LANDS                                      Score: 63  Moves: 98 ]
+You stand just south of the cave entrance in the Silent Lands, an empty stretch of moorland that runs west towards the Citadel of Gor which towers ominously ahead of you. Paths turn west and north here but your attention is centred upon the dark Citadel.
+
+> w
+[ ON THE MOOR                                           Score: 63  Moves: 99 ]
+An eerie silence fills this strange moor. There appear to be pathways running off in all directions but it is difficult to be sure as you feel disoriented and unreal.
+
+> use spinner
+[ ON THE MOOR                                          Score: 66  Moves: 100 ]
+As you spin the spinner, it speaks to you. 'Go south quickly and thou art saved!'
+
+> s
+The spinner has shown you the safe way to go. At long last you are free of
+the strange moor.
+          --- HIT ANY KEY ---
+
+[ THE CITADEL OF GOR                                   Score: 66  Moves: 101 ]
+You stand at the entrance to the dark Citadel of Gor. Great magic fills
+this place and you are completely unaware of how you managed to
+arrive at the impressive portal that stands before you. Some strange
+force must have brought you here and that same force now prevents
+you from moving away again.
+   The Hosts of Gor bar your way.
+
+> examine wall
+[ THE CITADEL OF GOR                                   Score: 72  Moves: 102 ]
+Within a recess you find a small object.
+
+> get adhesive
+[ THE CITADEL OF GOR                                   Score: 72  Moves: 103 ]
+You pick up the thick adhesive.
+
+> sing song
+[ THE CITADEL OF GOR                                   Score: 77  Moves: 104 ]
+As you sing the Silent Song, the Hosts vanish into the stillness leaving you alone before the great portal.
+
+> up entrance
+You scramble over the portal and drop safely down to the courtyard below.
+          --- HIT ANY KEY ---
+
+[ WITHIN THE CITADEL                                   Score: 80  Moves: 105 ]
+You stand just inside the ancient Citadel of Gor, a dark and brooding place
+of great evil. Only one way leads off from here to the east to where you can
+sense great danger and a dread presence of great malevolence. A heady
+aroma seems to emanate from that direction causing a fuzzing of your very
+senses.
+   The Spider Army scurry about just ahead.
+
+> fix web
+[ WITHIN THE CITADEL                                   Score: 90  Moves: 106 ]
+As you fix the web to the wall, the Spider Army becomes entangled. The web breaks and the entire mass rolls away into the distance.
+
+> break vial
+[ WITHIN THE CITADEL                                   Score: 90  Moves: 107 ]
+The vial is now broken but the water is still safe inside.
+
+> e
+[ THE UNBORN ONE                                       Score: 90  Moves: 108 ]
+And so at last have you reached the nest of the Unborn One who appears before you as a manifestation of the greatest evil. As his blood-red eyes pierce into your mind, a terrible and paralysing fear grips you. You can feel yourself succumbing to his awesome power as he appears to grow in stature before your aching eyes.
+
+> throw vial
+[ THE UNBORN ONE                                       Score: 95  Moves: 109 ]
+The Holy Water splashes all over him. He cries out in agony!
+
+> show ankh
+
+As you lift the ankh, the Unborn One shatters into fragments! Oh brave adventurer, you have saved the land once again!
+
+And so, once more, the land is safe and all men can again set foot upon this holiest of soil, this mother earth that we call home. Free again...... Free again..... My God...... Free again!
+
+But all the time, watching from a dark corner, something stirs.............
+
+Something not yet ripe..... not yet mature...... not yet fully formed.......
+
+And as you turn to go, a whisper fails to reach your ears and is carried
+away upon a fetid breeze........
+
+....... The whisper cries...........
+
+............L.......E.......G.......I..................O..............N........
+
+                                        .........................
+          --- HIT ANY KEY ---
+
+[ THE UNBORN ONE                                      Score: 100  Moves: 109 ]
+***** You have won! *****
+
+Your score is 100 (out of 100 possible). You have visited 29 locations (out of 52 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

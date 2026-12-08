@@ -1,0 +1,57 @@
+
+
+e
+n
+w
+get ticket
+e
+n
+get moneyclip
+s
+s
+s
+w
+w
+get pass
+e
+e
+s
+e
+w
+s
+unlock train with pass
+open train
+push button
+u
+e
+n
+get card
+e
+get cablecar
+s
+get hot dog
+s
+get badge
+e
+u
+out
+s
+get disks
+n
+e
+d
+out
+s
+w
+w
+s
+get ship
+n
+e
+e
+s
+get postcard
+s
+se
+q
+y

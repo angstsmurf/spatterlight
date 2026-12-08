@@ -1,0 +1,133 @@
+
+
+open suit
+open pocket
+get candy
+get straps
+pull ring
+remove spectacles
+ne
+open case
+get latchkey
+get passkey
+get masterkey
+sw
+w
+get match
+e
+nw
+get caliper
+se
+se
+get flashlight
+nw
+sw
+put latchkey in handle
+put passkey in knob
+put masterkey in lever
+turn latchkey
+push button
+turn masterkey
+ne
+e
+tie rope to stalagmite
+drop caliper
+drop flashlight
+drop spectacles
+wear match
+d
+remove match
+strike match
+w
+look
+light torch with match
+get torch
+e
+look
+u
+drop match
+drop rope
+get caliper
+get flashlight
+w
+sw
+open door
+s
+u
+u
+u
+w
+w
+type 360
+get icepick
+get torch
+get caliper
+get flashlight
+look
+e
+d
+d
+d
+n
+ne
+n
+strike block with icepick
+strike block with icepick
+strike block with icepick
+strike block with icepick
+get key
+drop caliper
+drop icepick
+s
+sw
+s
+u
+u
+u
+n
+look
+unlock gate with key
+open gate
+n
+get flashlight
+remove candy from pocket
+n
+n
+n
+n
+n
+d
+w
+w
+u
+get stake
+get mallet
+d
+open casket
+feed candy to mummy
+get flashlight
+e
+e
+look
+e
+d
+open coffin
+drive stake into vampire
+look
+get flashlight
+move coffin
+get gun
+u
+w
+ne
+e
+n
+s
+fire phantom with gun
+get key
+w
+drop key
+turn key
+n
+n
+enter body

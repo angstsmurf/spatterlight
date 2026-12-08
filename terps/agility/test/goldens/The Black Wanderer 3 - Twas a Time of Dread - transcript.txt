@@ -1,0 +1,964 @@
+
+Loading game...
+
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  
+                           THE ADVENTURE WORKSHOP           
+
+                                 Presents
+
+               ' T W A S    A    T I M E    O F    D R E A D
+
+                   Written and Designed by Clive Wilson
+
+                              Copyright : 1993
+
+                  Part Three of 'The Darkest Road' Trilogy  
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                         TWAS A TIME OF DREAD
+
+                         Shareware Version 1.0
+
+              (C) 1993 Clive Wilson / The Adventure Workshop
+
+This game is distributed as "Shareware" it is copyright material and NOT free Public Domain. If you enjoy playing this game please register it. Registration costs £5.00 and will encourage the author and allow us to produce more games.
+
+Payment must be in UK pounds.
+Cheques/money orders made payable to P.M Reynolds
+
+Send to The Adventure Workshop
+        36 Grasmere Road
+        Royton
+        Oldham  OL2 6SR
+        Lancashire
+        England
+
+'Twas a time of dread! The land, once so fair, now ravaged by the greatest pestilence since the time of The Black Wanderer and The Unborn One. Three thousand years have passed, years in which the once beautiful land has been all but destroyed.
+
+For three thousand years nothing has been heard of The Mysterious Stranger but now on a dark, wet and windy night he returns. To you, a descendent of the 'Singer of the Song'. You, a mere child, still flush with the vigour of youth. To you he comes. You who have done nothing remotely heroic in all of your seventeen years.
+
+The Stranger tells you that when the Black Wanderer sowed the seed of The Unborn One, so too did he sow another seed..... the one which would lie dormant until the time was ripe for it to burst forth. As the seed lay dormant, however, it matured and then mutated. It divided and became many and called itself LEGION though it was more than just one being. It was many, it was Legion and through its numbers it would gather strength. The multi-faceted evil then spawned upon the land, but it spawned far to the east, far beyond the Eagleshorn, beyond Darklen Moor, beyond the borders of the realm, in the unknown reaches of the place known as the Saddest Lands.
+
+The Mysterious Stranger tells you that although the Silent Song has been lost, it too has mutated. It has mutated within YOU.... into something more than what it was. But he cannot tell you what. That is for you and you alone to discover. He leads you to the giant bird Sebac, who is to carry you over the Eagleshorn to the realm of Legion and there he bids you farewell. You must now set out upon the giant bird in the direction of Legion and there do what you will to stop the evil spreading to the west.......
+
+And so, Sebac sets you down upon the Plain of the Uninvited and with a
+last, lingering glance in your direction, soars into the blue sky and vanishes
+over the golden horizon...........
+          --- HIT ANY KEY ---
+
+[ THE UNINVITED PLAIN                                     Score: 0  Moves: 0 ]
+Oh woe is this land, ravaged and torn by long millennia of evil and madness. This Plain stretches south towards the Forgotten Hills and due east into the Saddest Lands. The Plain is devoid of life, even the most stubborn of weeds refuse to grow here. Truly a desolate and anguished place that owes much of of its desolation to that which has infested the land in ages past. The Black Wanderer and the madness of the Unborn One. A pathway winds west through the dust.
+
+> e
+[ THE SADDEST LANDS                                       Score: 0  Moves: 1 ]
+The pain of these lands is never more evident than in this forlorn wilderness. A great sadness hangs over this torn and ravaged place, the sadness beginning to creep over you as you trudge wearily through the desolate landscape. Something nags at your mind; something warns of impending doom. What can it be? Pathways turn in most directions from here.
+
+> e
+[ TELGARATH WOOD                                          Score: 0  Moves: 2 ]
+Here is a dark wood, a lost and desolate place of tree and log. Telgarath, once so proud and majestic, now rotting and festering like some discarded relic. Ah! What has happened to the land? What evils gnaw away at these trees, causing them to crumble and die? Take care, traveller, all is not well in this realm. Overgrown trails lead west and south through the wood.
+
+> up tree
+[ TELGARATH WOOD                                          Score: 2  Moves: 3 ]
+As you clamber up a tree, a thin branch snaps and you tumble down again! Foolish adventurer!
+
+> get branch
+[ TELGARATH WOOD                                          Score: 2  Moves: 4 ]
+You pick up the wooden branch.
+
+> push log
+[ TELGARATH WOOD                                          Score: 7  Moves: 5 ]
+As you move the log with the branch, a tarantula scurries out and disappears into the undergrowth. You can see a coin gleaming brightly beneath the log.
+
+Here is a dark wood, a lost and desolate place of tree and log. Telgarath,
+once so proud and majestic, now rotting and festering like some discarded
+relic. Ah! What has happened to the land? What evils gnaw away at these
+trees, causing them to crumble and die? Take care, traveller, all is not well
+in this realm. Overgrown trails lead west and south through the wood.
+   The coin is here.
+
+> get coin
+[ TELGARATH WOOD                                          Score: 7  Moves: 6 ]
+You pick up the small coin.
+
+> w
+[ THE SADDEST LANDS                                       Score: 7  Moves: 7 ]
+The pain of these lands is never more evident than in this forlorn wilderness. A great sadness hangs over this torn and ravaged place, the sadness beginning to creep over you as you trudge wearily through the desolate landscape. Something nags at your mind; something warns of impending doom. What can it be? Pathways turn in most directions from here.
+
+> w
+[ THE UNINVITED PLAIN                                     Score: 7  Moves: 8 ]
+Oh woe is this land, ravaged and torn by long millennia of evil and madness. This Plain stretches south towards the Forgotten Hills and due east into the Saddest Lands. The Plain is devoid of life, even the most stubborn of weeds refuse to grow here. Truly a desolate and anguished place that owes much of of its desolation to that which has infested the land in ages past. The Black Wanderer and the madness of the Unborn One. A pathway winds west through the dust.
+
+> w
+[ UPON THE PLAIN                                          Score: 7  Moves: 9 ]
+The Plain seems to even out towards the south where something can just be seen through the haze. These arid wastes stretch off into the west as far as the eye can see and some sixth sense warns you not to attempt that direction. It would be best to stay upon the path that runs east and south.
+
+> s
+[ THE WISHING WELL                                       Score: 7  Moves: 10 ]
+Here stands an ancient, stone wishing well, the brickwork crumbling to dust even as you stare at it. By the look of the well it has been standing here for thousands of years, perhaps even dating back to the halcyon years of the land's youth when all was fresh and fair and untarnished by the evil of men. From the well, the only way lies to the north.
+
+> throw coin
+[ THE WISHING WELL                                      Score: 12  Moves: 11 ]
+As you toss the coin into the well, a little hobgoblin appears, dancing about quite merrily. 'Ta, you are too kind,' he says. 'Here's three things to keep you warm. Take one only, the others are mine. But beware, soundly, I offer this advice!'
+
+Here stands an ancient, stone wishing well, the brickwork crumbling to
+dust even as you stare at it. By the look of the well it has been standing
+here for thousands of years, perhaps even dating back to the halcyon
+years of the land's youth when all was fresh and fair and untarnished by
+the evil of men. From the well, the only way lies to the north.
+   Some gloves are here.
+   The mufflers lie here.
+   An old coat is before you.
+   The little hobgoblin prances before you.
+
+> get mufflers
+[ THE WISHING WELL                                      Score: 12  Moves: 12 ]
+The little hobgoblin dashes off with the other things. Ah well, I hope your choice was a wise one.
+
+> wear mufflers
+[ THE WISHING WELL                                      Score: 12  Moves: 13 ]
+You put on the mufflers.
+
+> n
+[ UPON THE PLAIN                                        Score: 12  Moves: 14 ]
+The Plain seems to even out towards the south where something can just be seen through the haze. These arid wastes stretch off into the west as far as the eye can see and some sixth sense warns you not to attempt that direction. It would be best to stay upon the path that runs east and south.
+
+> e
+[ THE UNINVITED PLAIN                                   Score: 12  Moves: 15 ]
+Oh woe is this land, ravaged and torn by long millennia of evil and madness. This Plain stretches south towards the Forgotten Hills and due east into the Saddest Lands. The Plain is devoid of life, even the most stubborn of weeds refuse to grow here. Truly a desolate and anguished place that owes much of of its desolation to that which has infested the land in ages past. The Black Wanderer and the madness of the Unborn One. A pathway winds west through the dust.
+
+> e
+[ THE SADDEST LANDS                                     Score: 12  Moves: 16 ]
+The pain of these lands is never more evident than in this forlorn wilderness. A great sadness hangs over this torn and ravaged place, the sadness beginning to creep over you as you trudge wearily through the desolate landscape. Something nags at your mind; something warns of impending doom. What can it be? Pathways turn in most directions from here.
+
+> n
+[ THE MYSTIC PEAKS                                      Score: 12  Moves: 17 ]
+Rising majestically out of the Saddest Lands are these towering Mystic Peaks, so named by the ancients because it is rumoured that none who enter these mountains ever return. A pathway meanders east while a much less used route heads north, higher into these mighty peaks. The other trail heads due south.
+
+> n
+[ THE MYSTIC PEAKS                                      Score: 12  Moves: 18 ]
+No further passage can be found in these mountains but a strange dim light hovers overhead as you pick your way through screes and huge boulders. Nothing grows in this strangely silent place but the atmosphere seems laden with dread. You could cut it with a knife. The only path leads south again.
+
+> push boulder
+[ THE MYSTIC PEAKS                                      Score: 14  Moves: 19 ]
+As you push the boulder to one side, you discover an old, worn hunting horn lodged underneath it.
+
+No further passage can be found in these mountains but a strange dim light
+hovers overhead as you pick your way through screes and huge boulders.
+Nothing grows in this strangely silent place but the atmosphere seems laden
+with dread. You could cut it with a knife. The only path leads south again.
+   The horn is lying in front of you.
+
+> get horn
+[ THE MYSTIC PEAKS                                      Score: 14  Moves: 20 ]
+You pick up the hunting horn.
+
+> s
+[ THE MYSTIC PEAKS                                      Score: 14  Moves: 21 ]
+Rising majestically out of the Saddest Lands are these towering Mystic Peaks, so named by the ancients because it is rumoured that none who enter these mountains ever return. A pathway meanders east while a much less used route heads north, higher into these mighty peaks. The other trail heads due south.
+
+> e
+[ OLDGORN HAMLET                                        Score: 14  Moves: 22 ]
+This small hamlet appears strangely empty and silent. Doors stand open as though everyone who lived here had left in a hurry. You wonder what could have caused their sudden departure - could it be to do with the evil you seek? The apothecary lies north, a small house is south and a smelly, old shed lies to the east. Westwards leads the trail out of here.
+
+> n
+[ THE APOTHECARY                                        Score: 14  Moves: 23 ]
+The interior of the apothecary is dusty and unused. No medicines appear to remain on the dirty shelves and little else can be seen in the dingy room apart from a filthy, old cupboard lying in one corner. The way out lies to the south.
+
+> examine cupboard
+[ THE APOTHECARY                                        Score: 16  Moves: 24 ]
+Within the cupboard you find an old potion bottle.
+
+The interior of the apothecary is dusty and unused. No medicines appear
+to remain on the dirty shelves and little else can be seen in the dingy room
+apart from a filthy, old cupboard lying in one corner. The way out lies to the
+south.
+   The potion is here.
+
+> get potion
+[ THE APOTHECARY                                        Score: 16  Moves: 25 ]
+You pick up the small potion.
+
+> s
+[ OLDGORN HAMLET                                        Score: 16  Moves: 26 ]
+This small hamlet appears strangely empty and silent. Doors stand open as though everyone who lived here had left in a hurry. You wonder what could have caused their sudden departure - could it be to do with the evil you seek? The apothecary lies north, a small house is south and a smelly, old shed lies to the east. Westwards leads the trail out of here.
+
+> s
+[ WITHIN THE HOUSE                                      Score: 16  Moves: 27 ]
+This tiny one-roomed house seems as deserted as the rest of the hamlet. One grimy window allows only a sliver of light into the otherwise darkened room. There appears to be no furniture of any description, the bare floorboards telling their own sad story. The way out lies to the north.
+
+> push floorboard
+[ WITHIN THE HOUSE                                      Score: 18  Moves: 28 ]
+You manage to move the floorboard slightly and discover something lodged beneath it!
+
+This tiny one-roomed house seems as deserted as the rest of the hamlet. One
+grimy window allows only a sliver of light into the otherwise darkened room.
+There appears to be no furniture of any description, the bare floorboards
+telling their own sad story. The way out lies to the north.
+   The receiver is in front of you.
+
+> get receiver
+[ WITHIN THE HOUSE                                      Score: 18  Moves: 29 ]
+You pick up the wrist receiver.
+
+> wear receiver
+[ WITHIN THE HOUSE                                      Score: 18  Moves: 30 ]
+You put on the receiver.
+
+> n
+[ OLDGORN HAMLET                                        Score: 18  Moves: 31 ]
+This small hamlet appears strangely empty and silent. Doors stand open as though everyone who lived here had left in a hurry. You wonder what could have caused their sudden departure - could it be to do with the evil you seek? The apothecary lies north, a small house is south and a smelly, old shed lies to the east. Westwards leads the trail out of here.
+
+> e
+[ WITHIN THE OLD SHED                                   Score: 18  Moves: 32 ]
+This shed seems to have been used as a slaughterhouse at some time or another. Dark bloodstains mark the floor and walls while a battered, old fridge sits rather ungainly against one crumbling wall. The way out lies to the west.
+
+> open fridge
+[ WITHIN THE OLD SHED                                   Score: 18  Moves: 33 ]
+The fridge is now open.
+
+> examine fridge
+[ WITHIN THE OLD SHED                                   Score: 18  Moves: 34 ]
+Within the fridge you find a large carcass.
+
+This shed seems to have been used as a slaughterhouse at some time or
+another. Dark bloodstains mark the floor and walls while a battered, old
+fridge sits rather ungainly against one crumbling wall. The way out lies to
+the west.
+   An old carcass lies here.
+
+> cut carcass
+[ WITHIN THE OLD SHED                                   Score: 22  Moves: 35 ]
+The carcass is very tough but you manage to slice a piece of meat off it.
+
+This shed seems to have been used as a slaughterhouse at some time or
+another. Dark bloodstains mark the floor and walls while a battered, old
+fridge sits rather ungainly against one crumbling wall. The way out lies to
+the west.
+   Some meat is before you.
+   An old carcass lies here.
+
+> get meat
+[ WITHIN THE OLD SHED                                   Score: 22  Moves: 36 ]
+
+                       THE WORD THAT IS IN YOUR HEAD....
+
+You pick up the dry meat.
+
+> poison meat
+[ WITHIN THE OLD SHED                                   Score: 24  Moves: 37 ]
+You let some of the poison drip onto the piece of meat.
+
+> w
+[ OLDGORN HAMLET                                        Score: 24  Moves: 38 ]
+This small hamlet appears strangely empty and silent. Doors stand open as though everyone who lived here had left in a hurry. You wonder what could have caused their sudden departure - could it be to do with the evil you seek? The apothecary lies north, a small house is south and a smelly, old shed lies to the east. Westwards leads the trail out of here.
+
+> w
+[ THE MYSTIC PEAKS                                      Score: 24  Moves: 39 ]
+Rising majestically out of the Saddest Lands are these towering Mystic Peaks, so named by the ancients because it is rumoured that none who enter these mountains ever return. A pathway meanders east while a much less used route heads north, higher into these mighty peaks. The other trail heads due south.
+
+> s
+[ THE SADDEST LANDS                                     Score: 24  Moves: 40 ]
+The pain of these lands is never more evident than in this forlorn wilderness. A great sadness hangs over this torn and ravaged place, the sadness beginning to creep over you as you trudge wearily through the desolate landscape. Something nags at your mind; something warns of impending doom. What can it be? Pathways turn in most directions from here.
+
+> s
+[ THE WATERS OF RAMADALARA                              Score: 24  Moves: 41 ]
+You stand on the shores of a great lake, the Waters of Ramadalara. The lake appears serene and quiet, as though no danger could possibly lurk beneath its quiescent surface. But beware! Tales tell of suffering and death within these silent depths. The trail leads north from here.
+
+> swim
+
+                            TO LEGION IT MUST BE SAID....
+
+You plunge into the icy water.......
+          --- HIT ANY KEY ---
+
+[ THE WATERS OF RAMADALARA                              Score: 24  Moves: 42 ]
+You are deep in the Waters of Ramadalara and the depths seem to be calling to you but you can sense some unseen dangers lurking here. Strange eddies and currents seem to be pulling you in many different directions at once. Quickly now, make a decision before it is too late. Quickly..... quickly.....
+
+> z
+[z -> wait]
+[ THE WATERS OF RAMADALARA                              Score: 24  Moves: 43 ]
+You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+[ THE WATERS OF RAMADALARA                              Score: 24  Moves: 44 ]
+You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+[ THE WATERS OF RAMADALARA                              Score: 24  Moves: 45 ]
+You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+[ THE WATERS OF RAMADALARA                              Score: 24  Moves: 46 ]
+You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+[ THE WATERS OF RAMADALARA                              Score: 24  Moves: 47 ]
+You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+
+                          STARTING WITH PART OF A BED....
+
+You tarried for too long.... something tugs at your legs and you feel yourself
+being pulled beneath the surface......
+Strangely, you still live........
+The Mysterious Stranger appears before you, his long hair flowing in the
+water. 'How foolish but how brave,' he cries. 'I resurrect thee to do my
+bidding. Go now, the Souls shall not trouble thee!' He carries you safely
+to shore.
+          --- HIT ANY KEY ---
+
+[ THE WATERS OF RAMADALARA                              Score: 29  Moves: 48 ]
+You stand on the shores of a great lake, the Waters of Ramadalara. The lake appears serene and quiet, as though no danger could possibly lurk beneath its quiescent surface. But beware! Tales tell of suffering and death within these silent depths. The trail leads north from here.
+
+> drop branch
+[ THE WATERS OF RAMADALARA                              Score: 29  Moves: 49 ]
+You drop the branch.
+
+> n
+[ THE SADDEST LANDS                                     Score: 29  Moves: 50 ]
+The pain of these lands is never more evident than in this forlorn wilderness. A great sadness hangs over this torn and ravaged place, the sadness beginning to creep over you as you trudge wearily through the desolate landscape. Something nags at your mind; something warns of impending doom. What can it be? Pathways turn in most directions from here.
+
+> e
+[ TELGARATH WOOD                                        Score: 29  Moves: 51 ]
+Here is a dark wood, a lost and desolate place of tree and log. Telgarath, once so proud and majestic, now rotting and festering like some discarded relic. Ah! What has happened to the land? What evils gnaw away at these trees, causing them to crumble and die? Take care, traveller, all is not well in this realm. Overgrown trails lead west and south through the wood.
+
+> s
+[ UPON THE ROADWAY                                      Score: 29  Moves: 52 ]
+You are travelling wearily upon a broad north-south roadway which runs down towards the Great Wall Mountains, a range that cuts angrily across the land like jagged teeth. It is widely known that these mountains are unscalable without special climbing gear. Perhaps you should head north to relative safety again.
+
+> s
+[ THE GREAT WALL                                        Score: 29  Moves: 53 ]
+You stand at the foot of the Great Wall staring up at the completely sheer face of these heights. No hand or footholds can be found. Pitons and ropes are the only way up but you don't seem to be carrying them. It may be advisable to go and look for such items before venturing further here. The path runs north from the cliff face.
+
+> up
+[ THE GREAT WALL                                        Score: 29  Moves: 54 ]
+
+                        ENDING REMEMBERED, BUT DEAD....
+
+Haven't you already been told that you need climbing gear here!
+
+> up
+[ THE GREAT WALL                                        Score: 31  Moves: 55 ]
+Oh very well, you are quite persistent, aren't you? As you try to scramble up, Sebac arrives unannounced and carries you high into the peaks.
+
+You stand high amid the peaks of the Great Wall, a mist hovering thickly around you like a cloying smoke. It is dense and rather distasteful. You seem to be standing on a small ledge in front of a cave entrance. Be warned! Further climbing could be detrimental to your health. A track wends south.
+
+> s
+[ WITHIN THE CAVE                                       Score: 31  Moves: 56 ]
+Little can be seen within this dank, dark cave which appears to have lain undisturbed for long centuries past. The remains of an ancient fire lie upon the cave floor while the walls of the cave appear to be lined with scratch markings. The only pathway is to the north.
+
+> examine ashes
+[ WITHIN THE CAVE                                       Score: 33  Moves: 57 ]
+Within the ashes you discover an old medallion. What a silly place for anyone to put it!
+
+Little can be seen within this dank, dark cave which appears to have lain
+undisturbed for long centuries past. The remains of an ancient fire lie upon
+the cave floor while the walls of the cave appear to be lined with scratch
+markings. The only pathway is to the north.
+   The medallion is here.
+
+> get medallion
+[ WITHIN THE CAVE                                       Score: 33  Moves: 58 ]
+You pick up the old medallion.
+
+> push crucifix
+As you press the crucifix, a section of the wall moves away and you tumble down what appears to be a chute.... down.... down.... down....
+
+....to land bruised but safe at the foot of the Great Wall.
+          --- HIT ANY KEY ---
+
+[ THE GREAT WALL                                        Score: 38  Moves: 59 ]
+You stand at the foot of the Great Wall staring up at the completely sheer face of these heights. No hand or footholds can be found. Pitons and ropes are the only way up but you don't seem to be carrying them. It may be advisable to go and look for such items before venturing further here. The path runs north from the cliff face.
+
+> n
+[ UPON THE ROADWAY                                      Score: 38  Moves: 60 ]
+
+                       THE WORD THAT IS IN YOUR HEAD....
+
+You are travelling wearily upon a broad north-south roadway which runs down towards the Great Wall Mountains, a range that cuts angrily across the land like jagged teeth. It is widely known that these mountains are unscalable without special climbing gear. Perhaps you should head north to relative safety again.
+
+> n
+[ TELGARATH WOOD                                        Score: 38  Moves: 61 ]
+Here is a dark wood, a lost and desolate place of tree and log. Telgarath, once so proud and majestic, now rotting and festering like some discarded relic. Ah! What has happened to the land? What evils gnaw away at these trees, causing them to crumble and die? Take care, traveller, all is not well in this realm. Overgrown trails lead west and south through the wood.
+
+> w
+[ THE SADDEST LANDS                                     Score: 38  Moves: 62 ]
+The pain of these lands is never more evident than in this forlorn wilderness. A great sadness hangs over this torn and ravaged place, the sadness beginning to creep over you as you trudge wearily through the desolate landscape. Something nags at your mind; something warns of impending doom. What can it be? Pathways turn in most directions from here.
+
+> w
+[ THE UNINVITED PLAIN                                   Score: 38  Moves: 63 ]
+Oh woe is this land, ravaged and torn by long millennia of evil and madness. This Plain stretches south towards the Forgotten Hills and due east into the Saddest Lands. The Plain is devoid of life, even the most stubborn of weeds refuse to grow here. Truly a desolate and anguished place that owes much of of its desolation to that which has infested the land in ages past. The Black Wanderer and the madness of the Unborn One. A pathway winds west through the dust.
+
+> s
+[ SOME LOW FOOTHILLS                                    Score: 38  Moves: 64 ]
+Here the plain enters some low-lying foothills which roll gently into some higher hill country to the south. The aridity of the plain seems to lessen as the greenery becomes more obvious. Tall shadows lengthen across the rolling slopes. Tracks lead north and south.
+
+> s
+[ THE FORGOTTEN HILLS                                   Score: 38  Moves: 65 ]
+You are trudging wearily through the Forgotten Hills, the hill country of these southern parts. A well-trodden pathway winds east through a narrow valley while another heads south into a much darker and more mysterious realm. The only other way lies north.
+
+> s
+[ THE SHADOWLANDS                                       Score: 38  Moves: 66 ]
+
+                            TO LEGION IT MUST BE SAID....
+
+As though a demarcation line had been crossed, the Forgotten Hills end somewhat abruptly in these eerie Shadowlands, an area of mist, darkness and strange elusive sounds. You somehow get the feeling that many eyes are watching you and you walk quietly and with great care through these forgotten lands. Paths turn north and south here.
+
+> s
+[ MISTLANDS                                             Score: 38  Moves: 67 ]
+The mist and darkness here is truly oppressive and as you trudge wearily
+through these lands you can observe strange shadows flitting about here and
+there. A tiredness seems to be creeping over you as if these mists were
+sapping your very life energy...... Pathways lead north and south through the
+mist....
+   The Mysterious Shadows flit before you.
+
+> s
+[ THE GIANT'S PATHWAY                                   Score: 38  Moves: 68 ]
+You find yourself struggling on a narrow pathway that leads over a high gorge. The pathway is barely a foot wide and seems to meander gently down to the sea. The pathway here is very rocky and the slightest sound seems to echo around the gorge causing strange ripples of sound through the air. Paths turn north and south.
+
+> s
+[ THE RABID WASTES                                      Score: 38  Moves: 69 ]
+You stand on the edge of the Rabid Wastes, a desolate seashore that looks out over the sea towards a small island that lies many miles out in the damp mist. The waves pound mercilessly onto the ravaged shore, sending a stinging salt spray into your tired and weary eyes. A track leads off northward.
+
+> blow horn
+[ THE RABID WASTES                                      Score: 43  Moves: 70 ]
+In the distance a braying of hounds can be heard. As you blow the horn, a distant cry is heard out to sea but your attention is now drawn to a pack of rabid dogs that surround you, their mighty jaws slavering for your blood!
+
+You stand on the edge of the Rabid Wastes, a desolate seashore that looks
+out over the sea towards a small island that lies many miles out in the damp
+mist. The waves pound mercilessly onto the ravaged shore, sending a stinging
+salt spray into your tired and weary eyes. A track leads off northward.
+   The Rabid Dogs growl menacingly before you.
+
+> throw meat
+[ THE RABID WASTES                                      Score: 45  Moves: 71 ]
+As you throw the meat, the dogs tear after it and begin to consume it ravenously. The poison acts quickly..... they are all soon dead!
+
+> z
+[z -> wait]
+[ THE RABID WASTES                                      Score: 45  Moves: 72 ]
+
+                          STARTING WITH PART OF A BED....
+
+You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+[ THE RABID WASTES                                      Score: 45  Moves: 73 ]
+You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+[ THE RABID WASTES                                      Score: 45  Moves: 74 ]
+You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+[ THE RABID WASTES                                      Score: 45  Moves: 75 ]
+You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+[ THE RABID WASTES                                      Score: 45  Moves: 76 ]
+The giant bird Sebac arrives in answer to your call! You wait for an interminable time but nothing happens!
+
+> mount sebac
+
+[ THE ISLAND OF WAVES                                   Score: 50  Moves: 77 ]
+Sebac rises majestically into the blue sky and carries you over the sea to the Island of Waves.
+
+Here on this beautiful island you can rest awhile from the evils that beset the
+mainland. The horror has not yet penetrated to this fair place and some still
+attractive shrubbery grows here and there. A small pathway winds west.
+   The mighty Sebac spreads his wings.
+
+> w
+[ THE ISLAND SHRUBBERY                                  Score: 50  Moves: 78 ]
+
+                        ENDING REMEMBERED, BUT DEAD....
+
+The shrubbery would appear to be much thicker here and further passage seems impossible. This tiny island appears to contain more greenery than in all the rest of the land. A pathway wends east.
+
+> examine shrubbery
+[ THE ISLAND SHRUBBERY                                  Score: 52  Moves: 79 ]
+Within the shrubbery you find an old discarded snorkel.
+
+The shrubbery would appear to be much thicker here and further passage
+seems impossible. This tiny island appears to contain more greenery than
+in all the rest of the land. A pathway wends east.
+   A small snorkel is here.
+
+> get snorkel
+[ THE ISLAND SHRUBBERY                                  Score: 52  Moves: 80 ]
+You pick up the small snorkel.
+
+> e
+[ THE ISLAND OF WAVES                                   Score: 52  Moves: 81 ]
+Here on this beautiful island you can rest awhile from the evils that beset the
+mainland. The horror has not yet penetrated to this fair place and some still
+attractive shrubbery grows here and there. A small pathway winds west.
+   The mighty Sebac spreads his wings.
+
+> mount sebac
+
+[ THE RABID WASTES                                      Score: 52  Moves: 82 ]
+Sebac carries you back to the Rabid Wastes then wings off into the darkening sky.
+
+You stand on the edge of the Rabid Wastes, a desolate seashore that looks out over the sea towards a small island that lies many miles out in the damp mist. The waves pound mercilessly onto the ravaged shore, sending a stinging salt spray into your tired and weary eyes. A track leads off northward.
+
+> n
+[ THE GIANT'S PATHWAY                                   Score: 52  Moves: 83 ]
+You find yourself struggling on a narrow pathway that leads over a high gorge. The pathway is barely a foot wide and seems to meander gently down to the sea. The pathway here is very rocky and the slightest sound seems to echo around the gorge causing strange ripples of sound through the air. Paths turn north and south.
+
+> n
+[ MISTLANDS                                             Score: 52  Moves: 84 ]
+
+                       THE WORD THAT IS IN YOUR HEAD....
+
+The mist and darkness here is truly oppressive and as you trudge wearily
+through these lands you can observe strange shadows flitting about here and
+there. A tiredness seems to be creeping over you as if these mists were
+sapping your very life energy...... Pathways lead north and south through the
+mist....
+   The Mysterious Shadows flit before you.
+
+> n
+[ THE SHADOWLANDS                                       Score: 52  Moves: 85 ]
+As though a demarcation line had been crossed, the Forgotten Hills end somewhat abruptly in these eerie Shadowlands, an area of mist, darkness and strange elusive sounds. You somehow get the feeling that many eyes are watching you and you walk quietly and with great care through these forgotten lands. Paths turn north and south here.
+
+> n
+[ THE FORGOTTEN HILLS                                   Score: 52  Moves: 86 ]
+You are trudging wearily through the Forgotten Hills, the hill country of these southern parts. A well-trodden pathway winds east through a narrow valley while another heads south into a much darker and more mysterious realm. The only other way lies north.
+
+> e
+[ THE VALLEY                                            Score: 52  Moves: 87 ]
+The valley floor becomes soft and unsupporting here. The ground yields as though turning into a boggy marshland. The valley continues east and west although, to the east, the hills flatten somewhat as the valley runs into what appears to be a fen-land.
+
+> e
+[ DEEP IN THE HILLS                                     Score: 52  Moves: 88 ]
+The hills here run into dangerous swampland. As yet, it is not too bad but as your gaze turns south you can see that it becomes much worse. Your feet sink into the soaking ground as you struggle forward. The only obvious safe ground lies west and south.
+
+> s
+[ THE DEVIL'S SWAMP                                     Score: 52  Moves: 89 ]
+The swamp here is really dangerous. You sink even more into the mire and find it quite difficult to keep going. You can see that to the south, beyond th swamp, lies much drier land. Paths lie north and south.
+
+> wear snorkel
+[ THE DEVIL'S SWAMP                                     Score: 52  Moves: 90 ]
+
+                            TO LEGION IT MUST BE SAID....
+
+You put on the snorkel.
+
+> s
+[ THE LOST LAND                                         Score: 54  Moves: 91 ]
+The swamp pulls you down below the surface but luckily you can still breathe through the snorkel and you manage to struggle safely through.
+
+You stand now, as though naked, in the Lost Land, the very portal to the
+domain of Legion. Strange etheric mists swirl about, cold and clammy to
+the skin. The land itself is devoid of features or even life. As you gaze about
+you can see in front of you the Empty Souls, massing to protect their evil
+masters. The only way lies south.
+   The Empty Souls wander just in front of you.
+
+> s
+[ A CAVE IN HEIDAL'S HILL                               Score: 56  Moves: 92 ]
+As you pass, the Souls move apart. It is as though they believe you to be one of them. Perhaps because of your resurrection!
+
+You stand now before a dark cave entrance in Heidal's Hill - a burrowing of places, a region of intense evil and danger - the Lair of Legion! Be sure you really want to enter here - death awaits the unprepared! Woe to those souls who possess not the means to survive. Ways turn north and south here.
+
+> remove snorkel
+[ A CAVE IN HEIDAL'S HILL                               Score: 56  Moves: 93 ]
+You take off the snorkel.
+
+> s
+[ IN A STRANGE NETHER WORLD                             Score: 56  Moves: 94 ]
+As you step into the cave, you find yourself within a swirling mist and you are thrust through a vortex in the fabric of time and space......
+
+You stand now within a strange nether world where three suns burn down upon you and you stand upon hot ice in the middle of a cloud of dust that fills your mouth with moisture. All around is strangeness and disorientation. No matter which way you turn or move, you come ever back to the same place! Madness! Madness!
+
+> hold medallion
+
+[ SCREAMING MADNESS.........                            Score: 61  Moves: 95 ]
+As you hold the medallion high, a shaft of light attaches to it and you feel yourself being pulled forward in time and space......
+
+A cacophony of screaming sounds bombard your senses as you try desperately to find some way ahead. There appears to be a path to the south but the earth here is soft and cloying and you feel as if you are sinking ever down into darkness!
+
+> dig earth
+[ SCREAMING MADNESS.........                            Score: 63  Moves: 96 ]
+
+                          STARTING WITH PART OF A BED....
+
+All around you rages a violent fire, its heat searing into your flesh.... As you dig in the soft earth you find a smallish hole off to one side.
+
+> d
+[ WITHIN THE EARTH HOLE                                 Score: 63  Moves: 97 ]
+All around you rages a violent fire, its heat searing into your flesh....
+
+You crouch down within the small earth hole barely able to move a muscle. The earth is hot, moist and very unpleasant to the touch.
+
+> dig earth
+[ WITHIN THE EARTH HOLE                                 Score: 68  Moves: 98 ]
+Within the earth you find a small die. (You might say it is a good place to be buried!)
+
+You crouch down within the small earth hole barely able to move a muscle.
+The earth is hot, moist and very unpleasant to the touch.
+   A small die is here.
+
+> get die
+[ WITHIN THE EARTH HOLE                                 Score: 68  Moves: 99 ]
+You pick up the small die.
+
+> z
+[z -> wait]
+[ WITHIN THE EARTH HOLE                                Score: 68  Moves: 100 ]
+You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+[ WITHIN THE EARTH HOLE                                Score: 68  Moves: 101 ]
+You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+[ WITHIN THE EARTH HOLE                                Score: 68  Moves: 102 ]
+
+                        ENDING REMEMBERED, BUT DEAD....
+
+The heat becomes less intense and the fire appears to burn itself out in no time at all. You wait for an interminable time but nothing happens!
+
+> z
+[z -> wait]
+[ WITHIN THE EARTH HOLE                                Score: 68  Moves: 103 ]
+You wait for an interminable time but nothing happens!
+
+> up
+[ SCREAMING MADNESS.........                           Score: 68  Moves: 104 ]
+A cacophony of screaming sounds bombard your senses as you try desperately to find some way ahead. There appears to be a path to the south but the earth here is soft and cloying and you feel as if you are sinking ever down into darkness!
+
+> s
+[ A PARTING OF THE WAYS                                Score: 68  Moves: 105 ]
+Here is a parting of the ways. Within this strange world, paths turn west and east as if disappearing into the ether. A strange glimmering washes over this non-landscape, a haze of nothingness hangs immobile upon this alien vista as your mind reels from the unreality of this incredibly real yet really unreal kind of reality. A non-pathway runs north. Words within words... Worlds within worlds...
+
+> w
+[ A DEAD END                                           Score: 68  Moves: 106 ]
+You come upon what seems to be a dead end. A wall of some description stands before you, although it appears to be fading in and out of existence. Upon the wall are written several numbers. The only obvious way from here lies to the east.
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 107 ]
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 108 ]
+
+                       THE WORD THAT IS IN YOUR HEAD....
+
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 109 ]
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 110 ]
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 111 ]
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 112 ]
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 113 ]
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 114 ]
+
+                            TO LEGION IT MUST BE SAID....
+
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 115 ]
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 116 ]
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 117 ]
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 118 ]
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 119 ]
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+[ A DEAD END                                           Score: 68  Moves: 120 ]
+
+                          STARTING WITH PART OF A BED....
+
+You pick up the die and it shows a one. Strange die, this one!
+
+> throw die
+As you roll the die, it comes up a six and a voice booms, 'Lucky, Lucky.'
+The wall fades and you are pulled forward.....
+          --- HIT ANY KEY ---
+
+[ ELECTRIC AVENUE                                      Score: 70  Moves: 121 ]
+You find yourself within a tiny chamber that is barely large enough for you to fit into. To the north can be seen violent bolts of electricity zig-zagging across the pathway. Certain death lies in that direction! The only other way lies to the east.
+
+> n
+[ SURROUNDED BY BARS                                   Score: 70  Moves: 122 ]
+How clever of you! You manage to find a gap beneath the searing bolts!
+
+You are surrounded on all sides by narrow iron bars beyond which lie all the riches imaginable. A vast fortune lies just inches ahead of you but it might as well not be there. So near and yet so far. The only pathway lies south again.
+
+> examine bars
+[ SURROUNDED BY BARS                                   Score: 75  Moves: 123 ]
+Within the bars, you find some birdseed! Now ain't that weird!
+
+You are surrounded on all sides by narrow iron bars beyond which lie all the
+riches imaginable. A vast fortune lies just inches ahead of you but it might as
+well not be there. So near and yet so far. The only pathway lies south again.
+   Some birdseed can be seen here.
+
+> get birdseed
+[ SURROUNDED BY BARS                                   Score: 75  Moves: 124 ]
+You pick up the brown birdseed.
+
+> s
+[ ELECTRIC AVENUE                                      Score: 75  Moves: 125 ]
+You find yourself within a tiny chamber that is barely large enough for you to fit into. To the north can be seen violent bolts of electricity zig-zagging across the pathway. Certain death lies in that direction! The only other way lies to the east.
+
+> e
+[ A DEAD END                                           Score: 75  Moves: 126 ]
+
+                        ENDING REMEMBERED, BUT DEAD....
+
+You come upon what seems to be a dead end. A wall of some description stands before you, although it appears to be fading in and out of existence. Upon the wall are written several numbers. The only obvious way from here lies to the east.
+
+> e
+[ A PARTING OF THE WAYS                                Score: 75  Moves: 127 ]
+Here is a parting of the ways. Within this strange world, paths turn west and east as if disappearing into the ether. A strange glimmering washes over this non-landscape, a haze of nothingness hangs immobile upon this alien vista as your mind reels from the unreality of this incredibly real yet really unreal kind of reality. A non-pathway runs north. Words within words... Worlds within worlds...
+
+> e
+[ ......GLIMMERING......                               Score: 75  Moves: 128 ]
+Here the glimmering turns north and south as though the light was being cast through a prism, distorting the reality that seems to weigh so heavily upon your sanity. You experience an aroma of horror from the south while yet another way seems to lead to the west.
+
+> n
+[ THE SUSPENDED DOOR                                   Score: 75  Moves: 129 ]
+The way here comes to an abrupt halt. To the north, a door seems to be
+hanging suspended in the air as though unattached to anything significant.
+The door itself has no unusual markings upon it and you wonder if your
+very sanity is deserting you. The only other way lies to the south.
+   The tiny bird flies just out of reach.
+
+> feed bird
+[ THE SUSPENDED DOOR                                   Score: 80  Moves: 130 ]
+The bird begins to gobble up all the seed. That is one hungry bird!
+
+> s
+[ ......GLIMMERING......                               Score: 80  Moves: 131 ]
+Here the glimmering turns north and south as though the light was being cast through a prism, distorting the reality that seems to weigh so heavily upon your sanity. You experience an aroma of horror from the south while yet another way seems to lead to the west.
+
+> s
+[ THE HEART OF ALL EVIL                                Score: 80  Moves: 132 ]
+
+                       THE WORD THAT IS IN YOUR HEAD....
+
+The bird flies past you, zooms around the Valkyrie and off again. The Valkyrie takes flight in pursuit!
+
+Here in the heart of all evil you come to a sudden halt. All around is just a
+blank nothingness - a festering empty space filled with the malevolence of
+evil and horror. Only the bravest heart dare tread these rancid halls. A
+wicked way lies north from here.
+   A small key is here.
+
+> get key
+[ THE HEART OF ALL EVIL                                Score: 80  Moves: 133 ]
+You pick up the small key.
+
+> n
+[ ......GLIMMERING......                               Score: 80  Moves: 134 ]
+Here the glimmering turns north and south as though the light was being cast through a prism, distorting the reality that seems to weigh so heavily upon your sanity. You experience an aroma of horror from the south while yet another way seems to lead to the west.
+
+> n
+[ THE SUSPENDED DOOR                                   Score: 80  Moves: 135 ]
+The way here comes to an abrupt halt. To the north, a door seems to be hanging suspended in the air as though unattached to anything significant. The door itself has no unusual markings upon it and you wonder if your very sanity is deserting you. The only other way lies to the south.
+
+> unlock door
+[ THE SUSPENDED DOOR                                   Score: 80  Moves: 136 ]
+The door is now unlocked....
+
+> unbolt door
+[ THE SUSPENDED DOOR                                   Score: 80  Moves: 137 ]
+You draw the bolt.....
+
+> open door
+[ THE SUSPENDED DOOR                                   Score: 80  Moves: 138 ]
+
+                            TO LEGION IT MUST BE SAID....
+
+The door is now open.....
+
+> n
+[ AN EMPTY ROOM                                        Score: 80  Moves: 139 ]
+This small room appears to be empty and totally devoid of anything of note apart from an old tattered curtain hanging unceremoniously against one dirty wall. A feeling of foreboding seems to fill this room and one way appears to be to the south.
+
+> push curtain
+[ AN EMPTY ROOM                                        Score: 83  Moves: 140 ]
+You pull the curtain aside to reveal a flight of steps leading up.
+
+This small room appears to be empty and totally devoid of anything of note apart from an old tattered curtain hanging unceremoniously against one dirty wall. A feeling of foreboding seems to fill this room and one way appears to be to the south.
+
+> up steps
+[ ATOP THE TOWER                                       Score: 83  Moves: 141 ]
+You see a flight of steps leading upward.
+
+You stand atop a tower that looks over to another tower some twenty feet away. Looking down, you can see that it is a long drop although no real detail can be seen. It is but a haze. The only obvious way is down again.
+
+> cross walkway
+
+[ THE LAIR OF LEGION                                   Score: 83  Moves: 142 ]
+As you make it to the far side, the walkway cracks and tumbles lazily down into the haze.
+
+Before you is the evil lair of Legion! The smell in here is vile and noxious, causing you to retch and draw back in disgust. Evil slime drips obscenely from these walls that move off in many directions. Each way seems equally disgusting and dangerous.
+
+> examine slime
+[ THE LAIR OF LEGION                                   Score: 85  Moves: 143 ]
+Within some of the slime, you find a flute. Now who would put such a fine instrument there? This is surely a strange place.
+
+Before you is the evil lair of Legion! The smell in here is vile and noxious,
+causing you to retch and draw back in disgust. Evil slime drips obscenely
+from these walls that move off in many directions. Each way seems equally
+disgusting and dangerous.
+   A flute is here.
+
+> get flute
+[ THE LAIR OF LEGION                                   Score: 85  Moves: 144 ]
+
+                          STARTING WITH PART OF A BED....
+
+You pick up the musical flute.
+
+> w
+[ A DARKENED PLACE                                     Score: 85  Moves: 145 ]
+This place reeks of evil and malice but little can be seen in the dim light apart from a huge chest in one corner. Nothing else of any interest catches your eye. The only exit lies to the east.
+
+> play flute
+[ A DARKENED PLACE                                     Score: 88  Moves: 146 ]
+As you play the flute so sweetly, so the chest opens..... (You're such a charmer!)
+
+> push handle
+[ A DARKENED PLACE                                     Score: 91  Moves: 147 ]
+As you pull the handle, you hear a grating sound like a door opening. That's great, you think to yourself.
+
+> e
+[ THE LAIR OF LEGION                                   Score: 91  Moves: 148 ]
+Before you is the evil lair of Legion! The smell in here is vile and noxious, causing you to retch and draw back in disgust. Evil slime drips obscenely from these walls that move off in many directions. Each way seems equally disgusting and dangerous.
+
+> e
+[ A DARK SHAFT                                         Score: 91  Moves: 149 ]
+Perhaps your greatest mistake ever, adventurer! You seem to have tumbled headlong down a dark shaft but appear to be unhurt though somewhat bruised. One thing is for sure - you'll never manage to scale these smooth, wet walls. If this was a computer game and not reality I would advise you to reload a previously saved game from disk. Ah well!
+
+> make wish
+
+                        ENDING REMEMBERED, BUT DEAD....
+
+Well done - this seems to be the bottom of the wishing well and your wish
+is granted - the shaft vanishes and you are thrown forward.........
+          --- HIT ANY KEY ---
+
+[ .....INTO THE FIRE.....                              Score: 93  Moves: 150 ]
+From the frying pan into the fire. Sptyuhnb shggdfds vbb xa s ddd dfkkd ahhg .. somethings wrong in hereeee .. d s aassss ..is it a bug gggg or ... cvbb .. help .. help ... ssdfgh
+
+> fix bug
+
+You are an expert - you fixed that bug very quickly!
+          --- HIT ANY KEY ---
+
+[ A MIST AHEAD                                         Score: 95  Moves: 151 ]
+That was very clever! I feel much better now! Strange what can happen in this nether world! There is a path ahead to the north that seems to disappear into a dark mist.......
+
+> s
+[ A DANK TUNNEL                                        Score: 95  Moves: 152 ]
+Odder and odder...... the path was actually south.......
+
+You are wading ankle deep in filthy water that smells rather bad. You are in what appears to be a dank tunnel that winds southward. The light in here is dim and little else can be seen other than the northward way you have come.
+
+> eat lake
+[ A DANK TUNNEL                                        Score: 97  Moves: 153 ]
+It tastes vile and yet.......
+
+> s
+[ DANGER!                                              Score: 97  Moves: 154 ]
+All of a sudden, arrows fly from all sides! You manage to evade most of them but one embeds itself painfully in your shoulder. You feel strangely disorientated.
+
+> s
+[ A DOORWAY WITHOUT A DOOR                             Score: 97  Moves: 155 ]
+As you leave the tunnel, you can feel the water you have drunk doing you the world of good. Then you suddenly slide down a slope, landing rather painfully on your bottom! Owwww!
+
+Before you is a doorway without a door. Something calls quietly from within. A strange hush fills the air and you are suddenly aware of your quickening heartbeat. The doorway lies to the south.
+
+> in
+[ IN THE NEST                                          Score: 97  Moves: 156 ]
+
+                       THE WORD THAT IS IN YOUR HEAD....
+
+And so at last have you arrived in the yawning nest of hell! A thousand mad
+eyes stare at you as if from the spawning pits of Badraghan. There before
+you is the multitude called Legion, the perpetrators of the evil infesting the
+land - your reason for being here! With horrified eyes you realise that the
+doorway behind you has vanished!
+   The many of Legion are here.
+
+> speak begone
+
+As you utter the sacred mutated word, so the power of the Silent Song returns and the evil that is Legion screams as it begins to dissipate before your very eyes. In less than the blinking of one of those dying eyes, Legion is no more upon the face of the land.
+
+You have saved the land and as though he had been waiting, the Mysterious Stranger appears once more before you.
+
+'Well done!' he cries. 'Now all is safe. But the time has come for thee and I
+and the magic of the Song to fade from the land. We will be needed no
+more and so we must pass. Be not afraid. I am with you, always.........
+
+Come......
+    ............. it is time ...........
+          --- HIT ANY KEY ---
+
+[ IN THE NEST                                         Score: 100  Moves: 156 ]
+***** You have died! *****
+
+Hmmm.... so you've gotten yourself killed. Would you like me to try a resurrection?
+
+?  n
+As you wish...
+
+Your score is 100 (out of 100 possible). You have visited 51 locations (out of 54 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

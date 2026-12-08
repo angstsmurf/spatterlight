@@ -1,0 +1,132 @@
+
+
+
+w
+n
+n
+e
+u
+e
+d
+e
+e
+se
+d
+get pronunciation book
+get red book
+u
+sw
+get note
+nw
+get id card
+s
+d
+w
+u
+nw
+nw
+s
+e
+get secret paper
+get knife
+w
+n
+w
+n
+s
+w
+attack shark with knife
+w
+ne
+get earrings
+sw
+s
+s
+e
+u
+open backpack
+open box
+get brass key
+e
+get boots
+get journal
+w
+drop brass key
+d
+w
+n
+n
+nw
+d
+unlock tool box with paper
+open tool box
+drop paper
+get stick
+w
+attack woman with earrings
+e
+e
+attack tutor with pronunciation book
+w
+u
+se
+ne
+e
+get fan
+w
+sw
+nw
+d
+sw
+get official letter
+drop fan
+ne
+e
+n
+drop boots
+ne
+u
+s
+drop red book
+n
+d
+se
+e
+n
+get lamp
+s
+e
+s
+u
+attack teacher with note
+get umbrella
+s
+ne
+attack vampire with stick
+ne
+s
+w
+get small envelope
+open small envelope
+get invitation
+e
+n
+se
+n
+e
+get passport
+open passport
+get visa
+show visa
+s
+w
+get form
+s
+give form
+ne
+e
+s
+e
+open large envelope
+get certificate
+q

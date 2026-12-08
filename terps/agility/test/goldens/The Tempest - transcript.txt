@@ -1,0 +1,1191 @@
+
+Loading game...
+
+                              ┌─────────────┐
+                              │ THE TEMPEST │
+                              └─────────────┘
+
+                             An Adventure Game
+               Based on "The Tempest" by William Shakespeare
+
+                           Author: David R Grigg
+                          Compuserve [76264,2530]
+
+                        [This version 21 July 1992]
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+ ┌───────────────────────────────────────────────────────────────────────────┐
+ │ You are Ferdinand, son of Alfonso, the King of Naples.                    │
+ │                                                                           │
+ │ You are on a sea voyage with the King, his brother, and several other     │
+ │ counsellors, including in particular Antonio, the current Duke of Milan.  │
+ │                                                                           │
+ │ Funny thing about Antonio.  His brother, Prospero, formerly the Duke,     │
+ │ disappeared mysteriously about twelve years ago and has never been seen   │
+ │ of since.  His young daughter, Miranda, vanished with him.                │
+ │                                                                           │
+ │ Anyway, you've been having a great time on the voyage.  Terrific party    │
+ │ last night, despite the storm that started to blow up.  You got rather    │
+ │ drunk, though, before you came to bed.  You seem to remember doing        │
+ │ something rather silly with the key to your cabin, because your drinking  │
+ │ mates were threatening to steal it and lock you in for the duration.  But │
+ │ you can't remember quite what you did with it...                          │
+ └───────────────────────────────────────────────────────────────────────────┘
+
+[Press any key...]
+
+[ Ship's Cabin                                           Score: 15  Moves: 0 ]
+You are in a ship's cabin.  All the fittings are made of polished oak and
+polished brass.  However, you have little desire to appreciate your
+surrounds, as the whole room is swinging violently from side to side.
+The lantern on the ceiling is in danger of being smashed as it plummets
+back and forth.  Everything loose is skittering from one end of the room
+to the other.
+   You see a small wooden keg.
+   A heavy wooden door is to the east.
+   There is a window paned with glass.
+
+> open window
+[ Ship's Cabin                                           Score: 30  Moves: 1 ]
+You have opened the window.
+Inside, you see the following:
+   A brass key dangles on a piece of string. ( outside the window )
+
+> get key
+[ Ship's Cabin                                           Score: 30  Moves: 2 ]
+You pick up the brass key.
+
+> unlock door with key
+[ Ship's Cabin                                           Score: 30  Moves: 3 ]
+You unlock the door with the key.
+
+> open door
+[ Ship's Cabin                                           Score: 30  Moves: 4 ]
+You have opened the door.
+
+> get keg
+[ Ship's Cabin                                           Score: 30  Moves: 5 ]
+You pick up the wine keg.
+
+> open keg
+[ Ship's Cabin                                           Score: 30  Moves: 6 ]
+You have opened the keg.
+Inside, you see the following:
+   red wine
+
+> empty keg
+[ Ship's Cabin                                           Score: 50  Moves: 7 ]
+Red wine gurgles out of the keg until it is empty.
+
+> e
+[ Short corridor                                         Score: 50  Moves: 8 ]
+You are in a short corridor ending in some stairs leading upward. To the west is a wildly swinging door leading to a cabin. Another door is to the north.  From behind it comes a tremendous crashing noise, as of clanging pots and pans.
+
+It is hard to balance because of the violent movement of the ship.
+
+> n
+[ Armory                                                 Score: 90  Moves: 9 ]
+This appears to be the ship's armoury.  All kinds of weapons and
+armour have come off their shelves and are smashing about with the
+fierce movement of the ship.  There are a few items that you can reach
+safely.
+   There's a heavy jacket made of chain mail.
+   You see a long two-handed sword.
+   You see a rusty old dagger.
+
+> get dagger
+[ Armory                                                Score: 90  Moves: 10 ]
+You pick up the rusty dagger.
+
+> s
+[ Short corridor                                        Score: 60  Moves: 11 ]
+You are in a short corridor ending in some stairs leading upward. To the west is a wildly swinging door leading to a cabin. Another door is to the north.  From behind it comes a tremendous crashing noise, as of clanging pots and pans.
+
+It is hard to balance because of the violent movement of the ship.
+
+> u
+[ Ship's Deck                                           Score: 60  Moves: 12 ]
+You are on the heaving deck of the ship.  The ship is in the middle of one of the worst tempests you have ever imagined.  Walls of water plunge by the ship as the wind howls like a demon escaped from hell.  Every vestige of sail has been stripped from the rigging, and the main mast creaks and groans with every movement.  Sailors and passengers are desperately holding on to ropes and yelling.
+
+The deck pitches from side to side.
+
+There is a small hatchway leading down, and to the east is the foredeck, but in every other direction lies the sea.
+
+> e
+[ Foredeck                                              Score: 60  Moves: 13 ]
+You are at the prow of the ship, which seems to be crashing its own watery valley through mountain-like waves.  Huge swells of water dash over you and you can barely stand.
+
+To the west is the rear deck, but in every other direction is the sea.
+   The captain is dressed in oilskins, but is drenched to the skin.
+
+> w
+[ Ship's Deck                                           Score: 60  Moves: 14 ]
+You are on the heaving deck of the ship.  The ship is in the middle of one of the worst tempests you have ever imagined.  Walls of water plunge by the ship as the wind howls like a demon escaped from hell.  Every vestige of sail has been stripped from the rigging, and the main mast creaks and groans with every movement.  Sailors and passengers are desperately holding on to ropes and yelling.
+
+The deck pitches from side to side.
+
+There is a small hatchway leading down, and to the east is the foredeck, but in every other direction lies the sea.
+
+> n
+[ The Sea                                               Score: 60  Moves: 15 ]
+You are in the midst of a torment of sea, being smashed every moment with waves like the blows of a giant's fist.  You can barely snatch a lungful of air from moment to moment.
+
+> n
+[ Even More Sea                                         Score: 60  Moves: 16 ]
+You are in the midst of a nightmare of sea, tossed like a cork.
+
+> w
+[ Still More Sea                                        Score: 60  Moves: 17 ]
+You are in the midst of an agony of sea, battered and gasping for air.
+
+To the south east you occasionally catch a glimpse of land.
+
+> se
+[ Land                                                  Score: 60  Moves: 18 ]
+At last you find yourself lying, exhausted, on rough rocks near a narrow strip of sandy beach which appears to be part of a tropical island.
+
+Out at sea, you can see the ship breaking up and sinking... You are distraught, realising that your father, uncle and all your friends must have drowned in the wreck of the ship.
+
+You fall into an exhausted slumber.  When you awake, the storm has passed.
+
+The beach is to your south.
+
+> s
+[ Beach                                                 Score: 60  Moves: 19 ]
+You are on a sandy beach, which stretches to the west and east. To the north-west is a spit of sand which reaches out into the sea.
+
+To the south is what appears to be dense jungle.
+
+> w
+[ West of Beach                                         Score: 60  Moves: 20 ]
+This is the west end of the beach.
+
+The jungle is to your south, but it seems very dense.  Only to the south west and south east does it appear that you could get through.
+
+> sw
+[ Dying Trees                                           Score: 60  Moves: 21 ]
+Some raging fire seems to have swept through this part of the jungle, probably many months ago.  Most of the trees are burnt and dying.
+
+There is a path leading to the north-east.
+   There are a few dry and partly-burnt twigs here.
+
+> get twigs
+[ Dying Trees                                           Score: 60  Moves: 22 ]
+You pick up the unburnt twigs.
+
+> ne
+[ West of Beach                                         Score: 60  Moves: 23 ]
+This is the west end of the beach.
+
+The jungle is to your south, but it seems very dense.  Only to the south west and south east does it appear that you could get through.
+
+> e
+[ Beach                                                 Score: 60  Moves: 24 ]
+You are on a sandy beach, which stretches to the west and east. To the north-west is a spit of sand which reaches out into the sea.
+
+To the south is what appears to be dense jungle.
+
+> nw
+[ Spit of Sand                                          Score: 60  Moves: 25 ]
+This is a spit of sand which stretches out into the ocean a few hundred yards.  It is littered with flotsam and jetsam from the sea, which seems as though it is always caught here before reaching the beach to the south.
+
+> l
+[l -> look]
+[ Spit of Sand                                          Score: 60  Moves: 26 ]
+This is a spit of sand which stretches out into the ocean a few hundred yards.  It is littered with flotsam and jetsam from the sea, which seems as though it is always caught here before reaching the beach to the south.
+
+> l
+[l -> look]
+[ Spit of Sand                                          Score: 60  Moves: 27 ]
+This is a spit of sand which stretches out into the ocean a few hundred yards.  It is littered with flotsam and jetsam from the sea, which seems as though it is always caught here before reaching the beach to the south.
+
+> l
+[l -> look]
+[ Spit of Sand                                          Score: 60  Moves: 28 ]
+This is a spit of sand which stretches out into the ocean a few hundred yards.  It is littered with flotsam and jetsam from the sea, which seems as though it is always caught here before reaching the beach to the south.
+
+> l
+[l -> look]
+[ Spit of Sand                                          Score: 60  Moves: 29 ]
+This is a spit of sand which stretches out into the ocean a few hundred yards.  It is littered with flotsam and jetsam from the sea, which seems as though it is always caught here before reaching the beach to the south.
+
+> l
+[l -> look]
+[ Spit of Sand                                          Score: 60  Moves: 30 ]
+Out of the corner of your eye, you catch a sudden movement.
+
+This is a spit of sand which stretches out into the ocean a few hundred
+yards.  It is littered with flotsam and jetsam from the sea, which seems
+as though it is always caught here before reaching the beach to the south.
+   A beautiful girl is hiding here.  As she sees you, she dodges out of sight.
+
+> l
+[l -> look]
+[ Spit of Sand                                          Score: 60  Moves: 31 ]
+This is a spit of sand which stretches out into the ocean a few hundred
+yards.  It is littered with flotsam and jetsam from the sea, which seems
+as though it is always caught here before reaching the beach to the south.
+   A beautiful girl is hiding here.  As she sees you, she dodges out of sight.
+
+> l
+[l -> look]
+[ Spit of Sand                                          Score: 60  Moves: 32 ]
+This is a spit of sand which stretches out into the ocean a few hundred
+yards.  It is littered with flotsam and jetsam from the sea, which seems
+as though it is always caught here before reaching the beach to the south.
+   A beautiful girl is hiding here.  As she sees you, she dodges out of sight.
+
+> l
+[l -> look]
+[ Spit of Sand                                          Score: 60  Moves: 33 ]
+This is a spit of sand which stretches out into the ocean a few hundred
+yards.  It is littered with flotsam and jetsam from the sea, which seems
+as though it is always caught here before reaching the beach to the south.
+   A beautiful girl is hiding here.  As she sees you, she dodges out of sight.
+
+> tell girl
+[ Spit of Sand                                          Score: 60  Moves: 34 ]
+The girl peeks out from her hiding spot, but says nothing. After a moment, she dodges out of sight again.
+
+> tell girl
+[ Spit of Sand                                         Score: 100  Moves: 35 ]
+The girl peeks out from her hiding spot. After a moment, she whispers:
+
+   "O brave new world, that has such people in it!"
+
+Then she dodges out of sight again.
+
+> get sword
+[ Spit of Sand                                         Score: 100  Moves: 36 ]
+You pick up the battered sword.
+
+> se
+[ Beach                                                Score: 100  Moves: 37 ]
+You are on a sandy beach, which stretches to the west and east. To the north-west is a spit of sand which reaches out into the sea.
+
+To the south is what appears to be dense jungle.
+
+> e
+[ East of Beach                                        Score: 100  Moves: 38 ]
+This is the east end of the beach.
+
+The jungle is to your south, and seems to be thinning out here.
+What appears to be a path, or a trail made by animals, is to your
+south east.
+   There is the sound of strange music, and you half-glimpse a flying figure.
+
+> se
+[ Snake Pit                                            Score: 100  Moves: 39 ]
+You have fallen into a pit!  What's more, it seems to be full of hundreds of huge snakes!  Fortunately, most of them appear to be asleep... but who knows for how much longer?
+
+You perhaps could climb up, or there seems to be a slope to the west.
+
+There is the sound of strange music, and you half-glimpse a flying figure. One huge serpent is awake, and glaring at you!
+
+> attack serpent with sword
+[ Snake Pit                                            Score: 100  Moves: 40 ]
+You sweep the sword through the air, and with one mighty stroke, you chop off the serpent's head!  The serpent is dead!
+
+> w
+[ Open Clearing                                        Score: 100  Moves: 41 ]
+This is a clearing in the jungle.  There are trails to the east, south-east
+and to the north-west.
+   In the centre of the clearing are the remains of a recent campfire.
+      Burnt bones, which appear suspiciously human.
+   There is the sound of strange music, and you half-glimpse a flying figure.
+
+> put twigs in fire
+[ Open Clearing                                        Score: 110  Moves: 42 ]
+You put the end of the twigs in the fire.  After a few minutes, they burst into flame.
+
+> get twigs
+[ Open Clearing                                        Score: 110  Moves: 43 ]
+You pick up the burning twigs.
+
+> se
+[ East Stream                                          Score: 110  Moves: 44 ]
+Out of the corner of your eye, you catch a sudden movement.
+
+You are in a rapidly-running stream of water between steep banks. The stream continues to the west, but disappears into a narrow cleft to the east, and it doesn't look like you could squeeze through.
+
+The banks to the north-east and south appear climable.
+
+> s
+[ Tangle of Vines                                      Score: 110  Moves: 45 ]
+You are in the midst of a dense tangle of vines, looping backwards and forward across your vision in every direction.
+
+Although it is very difficult to move at all, it appears easier to the
+north west and south west.
+   There are vines everywhere!
+
+> cut vines with sword
+[ Tangle of Vines                                      Score: 120  Moves: 46 ]
+Out of the corner of your eye, you catch a sudden movement.
+
+With one sweep of your sword, you slash through the vines.
+
+> get vines
+[ Tangle of Vines                                      Score: 120  Moves: 47 ]
+You pick up the loose vines.
+
+> extinguish twigs
+[ Tangle of Vines                                      Score: 110  Moves: 48 ]
+You extinguish the twigs, burning your fingers slightly in the process.
+
+> nw
+[ West Stream                                          Score: 110  Moves: 49 ]
+You are in the midst of a stream of fresh water, with steep banks. It looks like you could wade to the east, but to the west is a steep waterfall.  You might be able to climb the banks to the north-east.
+
+> ne
+[ Beach                                                Score: 110  Moves: 50 ]
+You are on a sandy beach, which stretches to the west and east. To the north-west is a spit of sand which reaches out into the sea.
+
+To the south is what appears to be dense jungle.
+
+> nw
+[ Spit of Sand                                         Score: 110  Moves: 51 ]
+Out of the corner of your eye, you catch a sudden movement.
+
+This is a spit of sand which stretches out into the ocean a few hundred
+yards.  It is littered with flotsam and jetsam from the sea, which seems
+as though it is always caught here before reaching the beach to the south.
+   There is a thick, water-logged plank here.
+
+> drop sword
+[ Spit of Sand                                         Score: 110  Moves: 52 ]
+Out of the corner of your eye, you catch a sudden movement.
+
+You drop the sword.
+
+> tie keg to plank
+[ Spit of Sand                                          Score: 95  Moves: 53 ]
+You use the loose vines to tie the keg to the plank.  You are now holding a makeshift contraption.
+
+> se
+[ Beach                                                 Score: 95  Moves: 54 ]
+You are on a sandy beach, which stretches to the west and east. To the north-west is a spit of sand which reaches out into the sea.
+
+To the south is what appears to be dense jungle.
+
+> e
+[ East of Beach                                         Score: 95  Moves: 55 ]
+Out of the corner of your eye, you catch a sudden movement.
+
+This is the east end of the beach.
+
+The jungle is to your south, and seems to be thinning out here. What appears to be a path, or a trail made by animals, is to your south east.
+
+> se
+[ Snake Pit                                             Score: 95  Moves: 56 ]
+You have fallen into a pit!  What's more, it seems to be full of hundreds of huge snakes!  Fortunately, most of them appear to be asleep... but who knows for how much longer?
+
+You perhaps could climb up, or there seems to be a slope to the west.
+
+> w
+[ Open Clearing                                         Score: 95  Moves: 57 ]
+This is a clearing in the jungle.  There are trails to the east, south-east
+and to the north-west.
+   In the centre of the clearing are the remains of a recent campfire.
+      Burnt bones, which appear suspiciously human.
+
+> se
+[ East Stream                                           Score: 95  Moves: 58 ]
+You are in a rapidly-running stream of water between steep banks. The stream continues to the west, but disappears into a narrow cleft to the east, and it doesn't look like you could squeeze through.
+
+The banks to the north-east and south appear climable.
+
+> s
+[ Tangle of Vines                                       Score: 95  Moves: 59 ]
+You are in the midst of a dense tangle of vines, looping backwards and forward across your vision in every direction.
+
+Although it is very difficult to move at all, it appears easier to the north west and south west.
+
+> sw
+[ Small Green Clearing                                  Score: 95  Moves: 60 ]
+You are standing at the northern edge of what appears to be a small green
+clearing.  To your north-east is a trail through dense vines.
+   A wide patch of smooth green grass.
+
+> put contraption in quicksand
+[ Small Green Clearing                                  Score: 95  Moves: 61 ]
+Out of the corner of your eye, you catch a sudden movement.
+
+You place the contraption across the grass, which you now see to be hiding a deep patch of quicksand.  The plank just stretches across, and the keg is keeping it afloat.
+
+> s
+[ South of Quicksand                                   Score: 145  Moves: 62 ]
+You are standing at the south edge of a patch of quicksand.  Across the quicksand is a contraption of wood, which acts as a bridge across the muck.
+
+Near you is a steep cliff. In the cliff face, to your east, is a dark opening.
+
+> tell figure
+[ South of Quicksand                                   Score: 155  Moves: 63 ]
+The figure replies only with a song:
+
+           "Full fathom five thy father lies;
+              Of his bones are coral made;
+            Those are pearls that were his eyes;
+
+              Nothing of him that doth fade
+            But doth suffer a sea change
+
+              Into something rich and strange."
+
+> u
+[ Halfway up cliff                                     Score: 175  Moves: 64 ]
+You are half-way up a cliff-face.  However, it doesn't look like you
+can get any further up: the face is sheer, and there don't seem to be
+any handholds above here.  The only way out is to go down again.
+   You see a pair of black leather gloves. ( on a ledge )
+   There is the sound of strange music, and you half-glimpse a flying figure.
+
+> get gloves
+[ Halfway up cliff                                     Score: 175  Moves: 65 ]
+You pick up the black gloves.
+
+> wear gloves
+[ Halfway up cliff                                     Score: 175  Moves: 66 ]
+You put on the gloves.
+
+> d
+[ South of Quicksand                                   Score: 175  Moves: 67 ]
+You are standing at the south edge of a patch of quicksand.  Across the quicksand is a contraption of wood, which acts as a bridge across the muck.
+
+Near you is a steep cliff. In the cliff face, to your east, is a dark
+opening.
+   There is the sound of strange music, and you half-glimpse a flying figure.
+
+> e
+[ Caliban's Lair                                       Score: 180  Moves: 68 ]
+It is dark. You can't see anything.
+
+> ne
+[ Passage                                              Score: 180  Moves: 69 ]
+It is dark. You can't see anything.
+
+> e
+[ Passage                                              Score: 180  Moves: 70 ]
+It is dark. You can't see anything.
+
+> u
+[ Mountain Slope                                       Score: 175  Moves: 71 ]
+You are on a grassy slope which leads up to a mountain peak.  To the south-west is a dark opening in a rock.  To your south is the edge of a cliff.
+
+> e
+[ Upper Slope                                          Score: 175  Moves: 72 ]
+You are high on the mountain slope, where the air is thin, and your breath comes in gasps.  You can see far out to sea, which now seems calm and still.
+
+Up a narrow path to the east you can see what seems to be man-made steps cut into the rock.  To the north is a faint trail which might have been made by mountain goats.
+
+> e
+[ Ledge Outside Cell                                   Score: 175  Moves: 73 ]
+You are standing on a narrow ledge cut into the rock face.  Down below,
+the beach is a thin gleam of yellow against the blue of the sea.  You are
+so high you feel dizzy and confused as you labour to breathe.
+   There is a heavy wooden door here, set in the sheer rock.
+
+> examine door
+[ Ledge Outside Cell                                   Score: 175  Moves: 74 ]
+The door is made of solid planks of heavy wood. There appears to be no keyhole or visible lock.
+
+The door is decorated with the most fantastic carvings of daemons, faeries and monsters.  Right in the centre of the door is a huge dragon's head, with eyes made from bright red stones. So fierce is it, you are almost afraid to touch it, lest it bite off your hand.
+
+> push head
+[ Ledge Outside Cell                                   Score: 175  Moves: 75 ]
+You reach out and touch the dragon's head in the centre of the door. You feel a sudden shock, that travels all through your body, as if you have been struck by lightning. However, the gloves you are wearing seem to protect you from the worst of the shock.
+
+The dragon moves as though alive, and begins to speak in a deep, gravelly voice:
+
+"Enter the domain of Prospero... at your peril!"
+
+The door swings open...
+
+> e
+[ Prospero's Cell                                      Score: 175  Moves: 76 ]
+You are inside Prospero's Cell.  There is the very smell of magic in the
+air.  The walls are lined with exotic paintings, tapestries and bookshelves,
+on which are crammed hundreds of ancient books.
+   There is a large desk here, made from solid ebony, as black as pitch.
+   You see a tall lectern, suitable for holding large books.
+   There is a huge leather-bound book. ( on the lectern )
+
+> open drawer
+[ Prospero's Cell                                      Score: 180  Moves: 77 ]
+You open the desk drawer.
+The drawer does not appear to be locked.
+Which contains:
+   You see a small key, made of a dull grey metal. ( in the drawer )
+   You see a gently glowing globe made of purest crystal. ( in the drawer )
+
+> get leaden key
+[ Prospero's Cell                                      Score: 180  Moves: 78 ]
+You pick up the leaden key.
+
+> get globe
+[ Prospero's Cell                                      Score: 180  Moves: 79 ]
+You pick up the crystal globe.
+
+> pull tapestry
+[ Prospero's Cell                                      Score: 180  Moves: 80 ]
+As you lift the tapestry, you see that it hides a secret doorway to your north.  It looks dark in there.
+
+> n
+[ A Secret Room                                        Score: 200  Moves: 81 ]
+By the soft light of the crystal globe, you can see that this appears to be
+Prospero's alchemical laboratory.  There is a strange tangy, burnt smell in
+the air, and a feeling of closeness.
+   A stained table stands in the centre of the room.
+   A large glass retort is joined to other flasks and tubes. ( on the table )
+   You see a device for burning oil in a narrow flame. ( under the apparatus )
+   A wooden cabinet stands in the corner.
+
+> turn on burner
+[ A Secret Room                                        Score: 200  Moves: 82 ]
+The burner is now on.
+
+> open retort
+[ A Secret Room                                        Score: 200  Moves: 83 ]
+You have opened the retort.
+
+> put leaden key in retort
+[ A Secret Room                                        Score: 235  Moves: 84 ]
+You put the leaden key into the large retort.  After a few moments, the hot yellow liquid starts to emit silvery bubbles that cluster around the key, so that you cannot see it.  Gradually, the bubbles cease, and you see that the key has been transformed.
+
+> get golden key
+[ A Secret Room                                        Score: 235  Moves: 85 ]
+You pick up the golden key.
+
+> unlock bottom drawer with golden key
+[ A Secret Room                                        Score: 235  Moves: 86 ]
+You unlock the drawer with the key.
+
+> open bottom drawer
+[ A Secret Room                                        Score: 245  Moves: 87 ]
+You open the bottom drawer.
+   There is a sticky green fizzy object, casting off sparks. ( in the drawer )
+
+> get object
+[ A Secret Room                                        Score: 245  Moves: 88 ]
+You pick up the fizzy green object.
+
+> open top drawer
+[ A Secret Room                                        Score: 245  Moves: 89 ]
+You open the top drawer.
+   There is a small vial of blue-green glass here. ( in the drawer )
+
+> get vial
+[ A Secret Room                                        Score: 245  Moves: 90 ]
+You pick up the blue-green vial.
+
+> open vial
+[ A Secret Room                                        Score: 245  Moves: 91 ]
+You have opened the vial.
+Inside, you see the following:
+   purple fluid
+
+> empty vial
+[ A Secret Room                                        Score: 290  Moves: 92 ]
+You pour out the contents of the vial.  As the fluid hits the ground, a cloud of smoke appears and you see that it has burnt a hole.
+
+As you move the vial, you hear a very quiet rattling sound.
+
+> get tiny key
+[ A Secret Room                                        Score: 290  Moves: 93 ]
+You pick up the tiny key.
+
+> open middle drawer
+[ A Secret Room                                        Score: 290  Moves: 94 ]
+You open the middle drawer.
+   You see a small black notebook or diary. (Inside middle drawer)
+
+> s
+[ Prospero's Cell                                      Score: 290  Moves: 95 ]
+You are inside Prospero's Cell.  There is the very smell of magic in the
+air.  The walls are lined with exotic paintings, tapestries and bookshelves,
+on which are crammed hundreds of ancient books.
+   There is a large desk here, made from solid ebony, as black as pitch.
+   You see a tall lectern, suitable for holding large books.
+   There is a huge leather-bound book. ( on the lectern )
+
+> unlock book with tiny key
+[ Prospero's Cell                                      Score: 290  Moves: 96 ]
+You use the tiny silver key to unlock the book.  You remove the clasp, and open the pages at random.
+
+A riot of wierd and wonderful illustrations and illuminated text greets your eye, and a very strange feeling comes over you...
+
+> 
+
+> read book
+[ Chap. 1: To Raise Greate Tempe                       Score: 290  Moves: 97 ]
+You bend over the book to try to read the words, but they are in a language you do not know.  But as you try to spell out the sounds to yourself, your vision starts to dim, and you feel suddenly dizzy.
+
+Suddenly the book seems to become larger and larger, and you find yourself falling forward, and into the very book itself.
+
+You black out, and only come to your senses after an unknown period of time.
+
+You are being battered by terrific winds and lashed by drenching rain, but somehow you do not get wet.  You see that you are standing on a floor which seems to be patterned by huge cryptic words.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 2: To See Strange Vision                       Score: 290  Moves: 98 ]
+There is so much magic here, that your sense of direction is confused.
+
+You appear to be in the middle of a dream, or an hallucination.  Grotesque monsters loom up in your sight, to vanish instantly away.  You see distant cities as though through a clouded window.  Pageants of troops march into sight, and then are gone without a sound.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 1: To Raise Greate Tempe                       Score: 290  Moves: 99 ]
+There is so much magic here, that your sense of direction is confused.
+
+You are being battered by terrific winds and lashed by drenching rain, but somehow you do not get wet.  You see that you are standing on a floor which seems to be patterned by huge cryptic words.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 4: To Raise the Deade                         Score: 290  Moves: 100 ]
+There is so much magic here, that your sense of direction is confused.
+
+This is a dreadful, horrible place.  You appear to be in the midst of some misty graveyard.  There are rows upon rows of cracked tombstones. Worst of all, as you move about, there is a stirring and a movement underfoot, as though the dead were clamouring to be let out from their coffins...
+
+It appears that you could go in most directions from here.
+   There is a ghastly apparition here, a corpse which walks.
+
+> attack apparition with object
+[ Chap. 4: To Raise the Deade                         Score: 290  Moves: 101 ]
+You kill the apparition; it vanishes in a cloud of red smoke.
+
+> z
+[z -> wait]
+[ Chap. 4: To Raise the Deade                         Score: 290  Moves: 102 ]
+Time passes...
+
+> n
+[ Chap. 4: To Raise the Deade                         Score: 290  Moves: 103 ]
+There is so much magic here, that your sense of direction is confused.
+
+This is a dreadful, horrible place.  You appear to be in the midst of some misty graveyard.  There are rows upon rows of cracked tombstones. Worst of all, as you move about, there is a stirring and a movement underfoot, as though the dead were clamouring to be let out from their coffins...
+
+It appears that you could go in most directions from here.
+   There is a sticky green fizzy object, casting off sparks.
+
+> n
+[ Chap. 8: To Discovere Secrets                       Score: 280  Moves: 104 ]
+There is so much magic here, that your sense of direction is confused.
+
+Here there are vast quantities of treasure, and thousands of books, filled with mysteries.  But as you try to approach them, handle them or examine them, they shift and vanish from sight.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 2: To See Strange Vision                      Score: 280  Moves: 105 ]
+There is so much magic here, that your sense of direction is confused.
+
+You appear to be in the middle of a dream, or an hallucination.  Grotesque monsters loom up in your sight, to vanish instantly away.  You see distant cities as though through a clouded window.  Pageants of troops march into sight, and then are gone without a sound.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 7: To Binde Creatures Wi                      Score: 280  Moves: 106 ]
+There is so much magic here, that your sense of direction is confused.
+
+In this place there are a myriad of shimmering chains and ropes.  As you try to grasp them, they melt away.  From time to time you can hear terrible groans and screams, as of creatures or people bound fast and imprisoned, but you cannot see them.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 4: To Raise the Deade                         Score: 290  Moves: 107 ]
+There is so much magic here, that your sense of direction is confused.
+
+This is a dreadful, horrible place.  You appear to be in the midst of some misty graveyard.  There are rows upon rows of cracked tombstones. Worst of all, as you move about, there is a stirring and a movement underfoot, as though the dead were clamouring to be let out from their coffins...
+
+It appears that you could go in most directions from here.
+   There is a sticky green fizzy object, casting off sparks.
+
+> n
+[ Chap. 1: To Raise Greate Tempe                      Score: 280  Moves: 108 ]
+There is so much magic here, that your sense of direction is confused.
+
+You are being battered by terrific winds and lashed by drenching rain, but somehow you do not get wet.  You see that you are standing on a floor which seems to be patterned by huge cryptic words.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 7: To Binde Creatures Wi                      Score: 280  Moves: 109 ]
+There is so much magic here, that your sense of direction is confused.
+
+In this place there are a myriad of shimmering chains and ropes.  As you try to grasp them, they melt away.  From time to time you can hear terrible groans and screams, as of creatures or people bound fast and imprisoned, but you cannot see them.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 7: To Binde Creatures Wi                      Score: 280  Moves: 110 ]
+There is so much magic here, that your sense of direction is confused.
+
+In this place there are a myriad of shimmering chains and ropes.  As you try to grasp them, they melt away.  From time to time you can hear terrible groans and screams, as of creatures or people bound fast and imprisoned, but you cannot see them.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 2: To See Strange Vision                      Score: 280  Moves: 111 ]
+There is so much magic here, that your sense of direction is confused.
+
+You appear to be in the middle of a dream, or an hallucination.  Grotesque monsters loom up in your sight, to vanish instantly away.  You see distant cities as though through a clouded window.  Pageants of troops march into sight, and then are gone without a sound.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 8: To Discovere Secrets                       Score: 280  Moves: 112 ]
+There is so much magic here, that your sense of direction is confused.
+
+Here there are vast quantities of treasure, and thousands of books, filled with mysteries.  But as you try to approach them, handle them or examine them, they shift and vanish from sight.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 3: To Make Golde from Ba                      Score: 280  Moves: 113 ]
+There is so much magic here, that your sense of direction is confused.
+
+This place is stacked full of golden objects, and cauldrons brimming with molten gold.  Yet if you try to touch them, your hand passes right through. If only it were real, there is enough gold here to make you rich beyond any man's dreams.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 7: To Binde Creatures Wi                      Score: 280  Moves: 114 ]
+There is so much magic here, that your sense of direction is confused.
+
+In this place there are a myriad of shimmering chains and ropes.  As you try to grasp them, they melt away.  From time to time you can hear terrible groans and screams, as of creatures or people bound fast and imprisoned, but you cannot see them.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 6: To Call Spirits From                       Score: 280  Moves: 115 ]
+There is so much magic here, that your sense of direction is confused.
+
+This room is peopled by a shifting, changing crowd of creatures who come into sight for a second, and then vanish again, which is just as well, as they are uniformly horrible.  Many look like the souls of those drowned at sea, their eye-sockets hollow, and the flesh dropping from their bones.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 2: To See Strange Vision                      Score: 280  Moves: 116 ]
+There is so much magic here, that your sense of direction is confused.
+
+You appear to be in the middle of a dream, or an hallucination.  Grotesque monsters loom up in your sight, to vanish instantly away.  You see distant cities as though through a clouded window.  Pageants of troops march into sight, and then are gone without a sound.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 8: To Discovere Secrets                       Score: 280  Moves: 117 ]
+There is so much magic here, that your sense of direction is confused.
+
+Here there are vast quantities of treasure, and thousands of books, filled with mysteries.  But as you try to approach them, handle them or examine them, they shift and vanish from sight.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 1: To Raise Greate Tempe                      Score: 280  Moves: 118 ]
+There is so much magic here, that your sense of direction is confused.
+
+You are being battered by terrific winds and lashed by drenching rain, but somehow you do not get wet.  You see that you are standing on a floor which seems to be patterned by huge cryptic words.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 7: To Binde Creatures Wi                      Score: 280  Moves: 119 ]
+There is so much magic here, that your sense of direction is confused.
+
+In this place there are a myriad of shimmering chains and ropes.  As you try to grasp them, they melt away.  From time to time you can hear terrible groans and screams, as of creatures or people bound fast and imprisoned, but you cannot see them.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 1: To Raise Greate Tempe                      Score: 280  Moves: 120 ]
+There is so much magic here, that your sense of direction is confused.
+
+You are being battered by terrific winds and lashed by drenching rain, but somehow you do not get wet.  You see that you are standing on a floor which seems to be patterned by huge cryptic words.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 2: To See Strange Vision                      Score: 280  Moves: 121 ]
+There is so much magic here, that your sense of direction is confused.
+
+You appear to be in the middle of a dream, or an hallucination.  Grotesque monsters loom up in your sight, to vanish instantly away.  You see distant cities as though through a clouded window.  Pageants of troops march into sight, and then are gone without a sound.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 6: To Call Spirits From                       Score: 280  Moves: 122 ]
+There is so much magic here, that your sense of direction is confused.
+
+This room is peopled by a shifting, changing crowd of creatures who come into sight for a second, and then vanish again, which is just as well, as they are uniformly horrible.  Many look like the souls of those drowned at sea, their eye-sockets hollow, and the flesh dropping from their bones.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 6: To Call Spirits From                       Score: 280  Moves: 123 ]
+There is so much magic here, that your sense of direction is confused.
+
+This room is peopled by a shifting, changing crowd of creatures who come into sight for a second, and then vanish again, which is just as well, as they are uniformly horrible.  Many look like the souls of those drowned at sea, their eye-sockets hollow, and the flesh dropping from their bones.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 3: To Make Golde from Ba                      Score: 280  Moves: 124 ]
+There is so much magic here, that your sense of direction is confused.
+
+This place is stacked full of golden objects, and cauldrons brimming with molten gold.  Yet if you try to touch them, your hand passes right through. If only it were real, there is enough gold here to make you rich beyond any man's dreams.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 1: To Raise Greate Tempe                      Score: 280  Moves: 125 ]
+There is so much magic here, that your sense of direction is confused.
+
+You are being battered by terrific winds and lashed by drenching rain, but somehow you do not get wet.  You see that you are standing on a floor which seems to be patterned by huge cryptic words.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 6: To Call Spirits From                       Score: 280  Moves: 126 ]
+There is so much magic here, that your sense of direction is confused.
+
+This room is peopled by a shifting, changing crowd of creatures who come into sight for a second, and then vanish again, which is just as well, as they are uniformly horrible.  Many look like the souls of those drowned at sea, their eye-sockets hollow, and the flesh dropping from their bones.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 7: To Binde Creatures Wi                      Score: 280  Moves: 127 ]
+There is so much magic here, that your sense of direction is confused.
+
+In this place there are a myriad of shimmering chains and ropes.  As you try to grasp them, they melt away.  From time to time you can hear terrible groans and screams, as of creatures or people bound fast and imprisoned, but you cannot see them.
+
+It appears that you could go in most directions from here.
+
+> n
+[ Chap. 5: To Fly to Greate Heig                      Score: 280  Moves: 128 ]
+There is so much magic here, that your sense of direction is confused.
+
+You appear to be floating high above the ground.  Below you, you can see countryside spread out before you like a map.  Birds and creatures like angels whisk into your vision and then out again.
+
+It appears that you could go in most directions from here.
+
+> u
+[ Table of Contents                                   Score: 330  Moves: 129 ]
+You are in a dark, calm place, illuminated mainly by giant glowing letters that pave the floor.
+
+Up above your head, there is a small patch of light, with distorted colours running through it.
+
+> read letters
+[ Table of Contents                                   Score: 330  Moves: 130 ]
+The words are so huge, it takes you some time to work out what they say, but at last you make out the following:
+
+              TABLE OF CONTENTS
+
+        CHAP. 1: TO RAISE GREATE TEMPESTS.....................DSE
+        CHAP. 2: TO SEE STRANGE VISIONS.......................DWSE
+        CHAP. 3: TO MAKE GOLDE FROM BASE METTALS..............DSW
+        CHAP. 4: TO RAISE THE DEADE...........................DWW
+        CHAP. 5: TO FLY TO GREATE HEIGHTES....................D
+        CHAP. 6: TO CALL SPIRITS FROM THE DEEP................DEE
+        CHAP. 7: TO BINDE CREATURES WITH MAGICAL CHAINES......DEN
+        CHAP. 8: TO DISCOVERE SECRETS.........................DWN
+        CHAP. 9: TO INSTILL LOVE IN A MAIDEN..................DENW
+
+> d
+[ Chap. 5: To Fly to Greate Heig                      Score: 330  Moves: 131 ]
+You appear to be floating high above the ground.  Below you, you can see countryside spread out before you like a map.  Birds and creatures like angels whisk into your vision and then out again.
+
+It appears that you could go in most directions from here.
+
+> e
+[ Chap. 4: To Raise the Deade                         Score: 340  Moves: 132 ]
+This is a dreadful, horrible place.  You appear to be in the midst of some misty graveyard.  There are rows upon rows of cracked tombstones. Worst of all, as you move about, there is a stirring and a movement underfoot, as though the dead were clamouring to be let out from their coffins...
+
+It appears that you could go in most directions from here.
+   There is a sticky green fizzy object, casting off sparks.
+
+> n
+[ Chap. 7: To Binde Creatures Wi                      Score: 330  Moves: 133 ]
+In this place there are a myriad of shimmering chains and ropes.  As you try to grasp them, they melt away.  From time to time you can hear terrible groans and screams, as of creatures or people bound fast and imprisoned, but you cannot see them.
+
+It appears that you could go in most directions from here.
+
+> w
+[ Chap. 9: To Instill Love in a                       Score: 480  Moves: 134 ]
+Here you see a shifting crowd of the faces of women, many of staggering
+beauty.  You see Helen of Troy, Cleopatra, Nefertiti and many more, all
+merely for an instant.  Every face is full of ardent passion and longing.
+   There is a pulsating red object here.
+
+> get object
+[ Chap. 9: To Instill Love in a                       Score: 480  Moves: 135 ]
+You pick up the pulsating red object.
+
+> s
+[ Chap. 5: To Fly to Greate Heig                      Score: 480  Moves: 136 ]
+You appear to be floating high above the ground.  Below you, you can see countryside spread out before you like a map.  Birds and creatures like angels whisk into your vision and then out again.
+
+It appears that you could go in most directions from here.
+
+> u
+[ Table of Contents                                   Score: 480  Moves: 137 ]
+You are in a dark, calm place, illuminated mainly by giant glowing letters that pave the floor.
+
+Up above your head, there is a small patch of light, with distorted colours running through it.
+
+> u
+[ Prospero's Cell                                     Score: 480  Moves: 138 ]
+You are inside Prospero's Cell.  There is the very smell of magic in the
+air.  The walls are lined with exotic paintings, tapestries and bookshelves,
+on which are crammed hundreds of ancient books.
+   There is a large desk here, made from solid ebony, as black as pitch.
+   You see a tall lectern, suitable for holding large books.
+   There is a huge leather-bound book here.
+
+> w
+[ Ledge Outside Cell                                  Score: 480  Moves: 139 ]
+You are standing on a narrow ledge cut into the rock face.  Down below,
+the beach is a thin gleam of yellow against the blue of the sea.  You are
+so high you feel dizzy and confused as you labour to breathe.
+   There is a heavy wooden door here, set in the sheer rock.
+
+> d
+[ Upper Slope                                         Score: 480  Moves: 140 ]
+You are high on the mountain slope, where the air is thin, and your breath comes in gasps.  You can see far out to sea, which now seems calm and still.
+
+Up a narrow path to the east you can see what seems to be man-made steps cut into the rock.  To the north is a faint trail which might have been made by mountain goats.
+
+> n
+[ Goat Trail                                          Score: 480  Moves: 141 ]
+You are on a narrow goat trail which winds up a cliff face in a roughly north-south direction.  The goats up here must be pretty fit.  You are gasping desperately for air.
+
+> n
+[ Mountain Peak                                       Score: 480  Moves: 142 ]
+You are on the very peak of the mountain, wheezing and gasping for air. The view is spectacular, but it is hard to concentrate when you are having so much trouble breathing.  You should be careful how you move, there are sheer precipices all around.
+
+> e
+[ Field of Flowers                                    Score: 500  Moves: 143 ]
+You are on an alpine plateau, out of sight of the sea. The air is very thin and cold. Above you is the mountain peak. To the south a narrow scramble leads around the side of the mountain.
+
+The plateau is carpeted with a profusion of wild flowers whose colours range
+through every hue in the spectrum.
+   You see a bunch of striking dark-red blooms.
+
+> throw object at flowers
+[ Field of Flowers                                    Score: 480  Moves: 144 ]
+You cast the red spell over the red flowers, which are suddenly altered.
+
+> get flowers
+[ Field of Flowers                                    Score: 480  Moves: 145 ]
+You pick up the enchanted flowers.
+
+> s
+[ Upper Slope                                         Score: 480  Moves: 146 ]
+You are starting to feel dizzy and your vision is going blurry.  Either you're not getting enough air or you are totally out of condition...
+
+You are high on the mountain slope, where the air is thin, and your breath comes in gasps.  You can see far out to sea, which now seems calm and still.
+
+Up a narrow path to the east you can see what seems to be man-made steps cut into the rock.  To the north is a faint trail which might have been made by mountain goats.
+
+> w
+[ Mountain Slope                                      Score: 480  Moves: 147 ]
+You are starting to feel dizzy and your vision is going blurry.  Either you're not getting enough air or you are totally out of condition...
+
+You are on a grassy slope which leads up to a mountain peak.  To the south-west is a dark opening in a rock.  To your south is the edge of a cliff.
+
+> sw
+[ Passage                                             Score: 480  Moves: 148 ]
+You are in a passage in the rock which slopes steeply up to the north-west. Several openings lead off.
+
+> n
+[ Caliban's Lair                                      Score: 480  Moves: 149 ]
+This is a squalid cave, which looks as though it has been occupied by some beast.  Yet on the wall are crude marks of colour, which could be interpreted as being primitive drawings of people.  One in particular looks as if it is a rough drawing of a woman or a goddess.
+
+To the west and north-east are small openings in the cave wall.
+
+> w
+[ South of Quicksand                                  Score: 480  Moves: 150 ]
+You are standing at the south edge of a patch of quicksand.  Across the quicksand is a contraption of wood, which acts as a bridge across the muck.
+
+Near you is a steep cliff. In the cliff face, to your east, is a dark opening.
+
+> n
+[ Small Green Clearing                                Score: 480  Moves: 151 ]
+You are standing at the northern edge of what appears to be a small green
+clearing.  To your north-east is a trail through dense vines.
+   Beneath the grass is a bog of quicksand!
+      A makeshift contraption tied together with vines.
+   A beautiful girl is hiding here.  As she sees you, she dodges out of sight.
+
+> ne
+[ Tangle of Vines                                     Score: 480  Moves: 152 ]
+You are in the midst of a dense tangle of vines, looping backwards and forward across your vision in every direction.
+
+Although it is very difficult to move at all, it appears easier to the north west and south west.
+
+> nw
+[ West Stream                                         Score: 480  Moves: 153 ]
+You are in the midst of a stream of fresh water, with steep banks.
+It looks like you could wade to the east, but to the west is a steep
+waterfall.  You might be able to climb the banks to the north-east.
+   There is the sound of strange music, and you half-glimpse a flying figure.
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 154 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 155 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 156 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 157 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 158 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 159 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 160 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 161 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 162 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 163 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 164 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 165 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 166 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 167 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 168 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 169 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 170 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 171 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 172 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 173 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 174 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 175 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 176 ]
+Time passes...
+
+> z
+[z -> wait]
+[ West Stream                                         Score: 480  Moves: 177 ]
+Out of the corner of your eye, you catch a sudden movement.
+
+Time passes...
+
+> give flowers to girl
+[ West Stream                                         Score: 980  Moves: 177 ]
+The girl takes the flowers, and looks up with eyes suddenly full of love for you.  She tells you her name is Miranda.
+
+There follows a touching love scene, which Mr Shakespeare does much better than I can.  This is the critical bit:
+
+     MIRANDA: Do you love me?
+
+     FERDINAND (you!): O Heaven, O Earth, bear witness to this sound,
+        And crown what I profess with kind event
+        If I speak true!  ...I,
+        Beyond all limit of what else in the world,
+        Do love, prize, honor you.
+
+     MIRANDA: I am a fool, to weep at what I am glad of.
+
+See, I told you it was touching.
+
+Miranda takes you home to meet her dad, Prospero, who was deposed many years ago by his brother, the current Duke, and set adrift in a boat with his baby daughter.  Prospero is now a great magician, and caused the tempest which shipwrecked you on the island.
+
+After some time, you are re-united with your father, the King. The current Duke of Milan is disgraced and everyone returns home.  You marry Miranda, and everyone lives happily ever after.
+
+***** You have won! *****
+
+Your score is 980 (out of 930 possible). You have visited 43 locations (out of 54 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

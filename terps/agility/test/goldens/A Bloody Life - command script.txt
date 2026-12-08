@@ -1,0 +1,143 @@
+
+
+n
+unlock door
+w
+s
+e
+e
+ne
+get pill
+sw
+w
+w
+n
+n
+n
+n
+d
+s
+e
+give pill to patient
+get message
+w
+n
+u
+s
+talk irons about bruce
+get cupboard key
+n
+d
+s
+sw
+give cupboard key to janitor
+get batteries
+change batteries
+ne
+n
+u
+s
+w
+talk patient
+talk patient about rice
+e
+e
+get microphone
+lecture students
+w
+se
+get syringe
+nw
+s
+e
+n
+get gloves
+s
+w
+s
+s
+w
+s
+get novel
+w
+s
+talk wife about irons
+talk husband
+get violin
+n
+e
+n
+u
+e
+get cd-rom
+ne
+wear gloves
+search toilet
+get timer
+sw
+w
+d
+e
+n
+n
+w
+play violin
+sw
+talk student about xoxo
+talk student about patient
+talk xoxo
+give cd-rom to xoxo
+show patient to xoxo
+talk student about graffiti
+ne
+e
+n
+u
+s
+e
+talk grahame about rice
+show timer to grahame
+give timer to grahame
+w
+n
+d
+n
+ne
+get rubber mask
+sw
+s
+nw
+wear mask
+talk bruce
+get report
+se
+n
+nw
+talk white about report
+s
+u
+get rose
+s
+ne
+get vial
+get bandages
+get glue
+sw
+w
+get tray
+n
+give rose to leader
+sterilize tray
+inject vial
+put mask on teenager
+operate teenager
+get fragment
+stick message
+s
+e
+s
+s
+talk rice about bruce
+
+
+

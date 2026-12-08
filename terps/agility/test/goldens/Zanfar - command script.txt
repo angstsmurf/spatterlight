@@ -1,0 +1,403 @@
+
+
+se
+get rucksack
+wear rucksack
+e
+ne
+get axe
+sw
+e
+get wire
+e
+e
+e
+u
+u
+x nest
+get earthworm
+d
+d
+s
+e
+d
+n
+get ball
+s
+s
+in
+e
+open lunchbox
+get platypus
+ne
+u
+get zygal
+d
+sw
+w
+w
+n
+u
+w
+n
+w
+w
+w
+s
+w
+w
+unlock trunk with wire
+open trunk
+get key
+s
+s
+s
+e
+n
+unlock sideboard with wire
+open sideboard
+get ocelot
+drop wire
+s
+s
+unlock grimoire with zygal
+open grimoire
+get spellbook
+get jaguar
+get doorkey
+open spellbook
+drop zygal
+n
+w
+s
+w
+n
+in
+open jacket
+get chameleon
+e
+d
+d
+w
+w
+nw
+sw
+u
+unlock locker with doorkey
+open locker
+get bottle
+get lockpick
+get ibis
+drop doorkey
+e
+n
+w
+u
+u
+u
+open matchbox
+get beetle
+d
+d
+d
+n
+e
+in
+d
+ne
+se
+e
+e
+u
+u
+s
+e
+n
+e
+s
+e
+unlock desk with lockpick
+open desk
+get coin
+get torch
+get quagga
+get diary
+open diary
+get keycard
+w
+n
+n
+e
+e
+e
+s
+get lamp
+turn on lamp
+n
+w
+w
+push mirror
+unlock safe with keycard
+open safe
+get dinosaur
+push wall
+drop diary
+drop keycard
+w
+n
+n
+e
+e
+s
+s
+attack wizard with coin
+get extinguisher
+get keys
+u
+w
+unlock basket with keys
+open basket
+get disc
+get scorpion
+w
+get cat
+e
+e
+e
+e
+unlock crate with axe
+open crate
+get monkey
+drop axe
+w
+w
+d
+d
+n
+w
+w
+n
+e
+u
+u
+unlock teachest with keys
+open teachest
+get armadillo
+open rucksack
+put monkey in rucksack
+put spellbook in rucksack
+put scorpion in rucksack
+put ocelot in rucksack
+put quagga in rucksack
+put dinosaur in rucksack
+put armadillo in rucksack
+put jaguar in rucksack
+put earthworm in rucksack
+put cat in rucksack
+put ibis in rucksack
+put beetle in rucksack
+put platypus in rucksack
+d
+d
+w
+s
+s
+w
+s
+s
+s
+e
+in
+d
+unlock chest with gold key
+open chest
+get keyring
+get turtle
+get pebble
+u
+u
+u
+open coolbox
+get things
+d
+e
+e
+u
+open teapot
+get leopard
+d
+e
+e
+u
+open jar
+get crystals
+d
+e
+d
+d
+n
+unlock seachest with keys
+open seachest
+get aardvark
+drop keys
+s
+u
+u
+w
+w
+w
+w
+w
+w
+w
+n
+pull floorboard
+attack snail with crystals
+n
+get elephant
+s
+u
+e
+n
+n
+n
+n
+n
+e
+unlock cupboard with keyring
+open cupboard
+get reindeer
+e
+n
+w
+w
+w
+s
+w
+s
+unlock feedbin with keyring
+open feedbin
+get gorilla
+n
+e
+s
+s
+d
+open pouch
+get jackal
+u
+n
+n
+n
+e
+e
+e
+e
+e
+e
+s
+sw
+s
+unlock cabinet with keyring
+open cabinet
+get cheetah
+n
+e
+attack junkie with things
+d
+s
+open bottle
+get granules
+push lid
+attack vampire with granules
+get tiger
+u
+n
+u
+play organ
+drop bottle
+open shoebox
+get pellets
+u
+s
+s
+w
+d
+get antelope
+d
+n
+n
+e
+u
+u
+u
+attack bat with pellets
+w
+open vacuum
+get mouse
+e
+drop lamp
+d
+d
+d
+w
+s
+s
+w
+n
+n
+n
+e
+e
+n
+e
+e
+e
+s
+e
+d
+s
+w
+unlock musicbox with gold key
+open musicbox
+get octopus
+e
+in
+e
+ne
+se
+s
+attack dragon with extinguisher
+e
+play harmonium
+attack magician with disc
+unlock box with lockpick
+open box
+get box
+get housekey
+s
+se
+e
+e
+e
+e
+e
+s
+e
+d
+s
+in
+e
+ne
+se
+s
+e
+u
+unlock house with housekey
+open house
+get porpoise
+d
+play harmonium
+in
+turn carkeys
+quit

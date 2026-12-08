@@ -1,0 +1,164 @@
+
+Loading game...
+
+Warning: EOF while analyzing descriptions
+
+......assuming type 
+
+                      AROUND THE WORLD IN EIGHTY DAYS
+
+                                   by
+
+                              Lloyd Holliday
+
+                              copyright 1988
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+INTRODUCTION
+
+                 ╔═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╗
+                 ╠═╬═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╬═╣
+                 ╠═╣  AROUND THE WORLD IN EIGHTY DAYS  ╠═╣
+                 ╠═╣                                   ╠═╣
+                 ╠═╣                 by                ╠═╣
+                 ╠═╣                                   ╠═╣
+                 ╠═╣        (c) Lloyd Holliday         ╠═╣
+                 ╠═╣            version 1.1            ╠═╣
+                 ╠═╬═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╬═╣
+                 ╚═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╝
+
+Your friends and you have recently read Jules Verne's story, "Around the World in Eighty Days". You claim that nowadays it is possible to go around the world in much less time than Phineas Fogg and Passepartout took in the story because air travel was not available to them a hundred years ago. Your friends laugh at you and bet you a million dollars that if you left London immediately without making any travel arrangements in advance, you still would not be able to complete a journey around the world in eighty days.
+
+You accept the bet and set out from London immediately that very day. You intend to travel around the world in roughly an easterly direction.
+
+                  GOOD LUCK ON YOUR TRIP AROUND THE WORLD!
+                        ┌──┐
+                        └──┘ ┌──┐
+                             └─┬┴─┐
+                            ┌──┴──┴────┐
+                          ┌─┴──────────┴─┐
+                 ┌────────┴──────────────┴───────┐
+                 └┐   ┌┐ ┌┐ ┌┐ ┌┐ ┌┐ ┌┐ ┌┐     ┌─┘
+                  └┐  └┘ └┘ └┘ └┘ └┘ └┘ └┘   ┌─┘
+                   └─────────────────────────┘
+
+                                ┌───┐
+                   ┌───┐        │   │
+                   │   └────────┴───┴──────────────────┐
+                   │     o o o ┌────┐ o o o o o ┌─┐    └──┐
+                   └───────────┤    ├───────────┴─┴──┬─┬──┘
+                               │    │                └─┘
+                               │    │
+                               └────┘
+          --- HIT ANY KEY ---
+
+[ London                                                  Score: 0  Moves: 0 ]
+You are about to set out on your voyage around the world in eighty days. You are at Charing Cross Station in London.
+
+> s
+[ Paris                                                   Score: 1  Moves: 1 ]
+     You have arrived in Paris at the Gare du Nord railway station.
+     You see a sign_board at the entrance to the Metro.
+        You spot a sign_board at the entrance to the Metro.
+
+> ne
+[ Amsterdam                                               Score: 2  Moves: 2 ]
+You have arrived in Amsterdam. The cafes along the canals tempt you to stay in this beautiful city. You have to choose whether to take the train back to Paris because the weather reports are bad, or risk taking a flight either to Stockholm in the north or Frankfurt to the south.
+
+> s
+[ Frankfurt                                               Score: 3  Moves: 3 ]
+You are at Frankfurt International Airport. Flights are immediately available to Amsterdam, Berlin or Athens. All other flights are fully booked.
+
+> s
+[ Athens                                                  Score: 4  Moves: 4 ]
+You have arrived in Athens. You can see the Parthenon gleaming on top of the acropolis high above the city. You long to explore the ancient Greek temples. But on with the journey. Should you go east by plane since there is so much trouble in the Middle East with hijackers or are you just being silly? Or should you sail through the Suez by boat and take exactly the same route as in the original journey by Phineas Fogg?
+
+> e
+[ Karachi                                                 Score: 6  Moves: 5 ]
+     You have arrived at Karachi International Airport in the hope
+     of taking a connecting flight onwards. It is very hot in
+     Pakistan and you don't really want to stay over here longer
+     than is necessary.
+          In the airport terminal you see many beautiful Persian
+     carpets for sale. This reminds you of folk stories in which
+     one can travel by magic carpet and you wish this were true.
+     You wonder what will happen if you sit on one of the carpets.
+        A beautiful Persian carpet you hope is magical.
+
+> sit on carpet
+[ Beijing                                                 Score: 8  Moves: 6 ]
+You bravely sit down on the carpet and hope that it is magical. The edge of the carpet lifts up slightly and you feel it move under you. Your heart starts beating faster.
+
+Then the carpet rises up in the air and whizzes out of the airport terminal building. Suddenly you are high up above Karachi which looks like a toy town below you. The wind blows through your hair and you no longer feel frightened. Below you are the snow-capped Himalaya mountains. You are flying eastwards on your magic carpet. You fall asleep and dream about wonderful things.
+
+Then suddenly you wake up and realize the carpet is gradually descending. You are excited and wonder where you will find yourself.
+
+          You are in Tian An Men Square amidst crowds of hurrying
+     people. All around the edges of the square are huge monumental
+     buildings. You have arrived in Beijing, capital of The
+     People's Republic of China.
+           To the west a long railway line extends towards Russia.
+     South lies Hong Kong and to the northeast is Seoul. You are
+     tempted to fly to Seoul in order to catch a connecting flight
+     to Tokyo, but you are worried as to whether the recent riots
+     in the streets of Seoul will not have caused delays in air
+     traffic.
+
+> ne
+[ Seoul                                                   Score: 9  Moves: 7 ]
+There is no trouble in Seoul and all flights are operating normally to Beijing and Tokyo.
+
+> se
+[ Tokyo                                                  Score: 10  Moves: 8 ]
+At last you have arrived in Tokyo and now you are feeling confident that you will be able to complete your trip around the world in time to collect the money.
+
+> e
+[ Seattle                                                Score: 12  Moves: 9 ]
+You are in Seattle, North America, with only a couple of days left in which to get back to London within the prescribed limit of 80 days in order to win your bet. Unfortunately there are no means of travelling East from here.
+
+> n
+[ Vancouver                                             Score: 13  Moves: 10 ]
+You have arrived in Vancouver and wonder if you aren't too far north to fly towards London or whether going directly east across Canada is possible.
+
+> e
+[ Ottawa                                                Score: 14  Moves: 11 ]
+In Ottawa you have to decide whether to fly northeast via Iceland to London or whether to fly south to New York's John F. Kennedy Airport to catch a connecting flight to London. The first route is quicker but if the weather turns bad flights are apt to be delayed. On the other hand flights from JFK are usually heavily booked and you may have to wait for a seat to become available as you have not reserved a seat in advance.
+
+> s
+[ New York                                              Score: 15  Moves: 12 ]
+Finally you are in New York. There's not much time left to complete your trip around the world in 80 days.
+
+> e
+[ London                                                Score: 16  Moves: 12 ]
+                          /\  Congratulations! /\
+                        /   \     London     /    \       ┌─────┐
+                       ┌────┐                ┌────┐       │     │
+■─────┐                │    │                │    │   ┌───┤     │
+■┐    │                ├┬┬┬┬┼────────────────┼┬┬┬┬┤   │   │     │
+ │  ┌┬┴┬┐    ┌─────┐   │││││├────────────────┼┼┼┼┼┤ ┌─┴─┐ │     │
+ │  ││┌┴┴──┐ │     │   ││││││                ││││││ │   │ │     │
+ │  │││    │ │     └───┤│││││                ││││││ │   │ │     │
+ └──┴┴┘    │ │         ││││││     //   \\    │││││├─┘   └─┘     │
+           └─┘         ├┼┼┼┼┼   //      \\   ├┼┼┼┼┤             │
+                       ││││││ //          \\ ││││││             │
+                       ├┼┼┼┼┤//            \\├┼┼┼┼┤             ■
+                       ││││││                ││││││
+          ■────────────┴┴┴┴┴┘                └┴┴┴┴┴─────────────■
+     Your score is how many days it took you to complete the
+                              journey.
+
+***** You have won! *****
+
+Your score is 16 (out of 56 possible).
+You have visited 14 locations (out of 49 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

@@ -1,0 +1,104 @@
+
+
+look
+e
+e
+n
+examine bush
+get branch
+n
+n
+n
+sw
+examine stones
+ne
+s
+w
+w
+climb ladder
+read etching
+climb ladder
+ne
+e
+s
+e
+n
+e
+e
+e
+d
+s
+e
+turn handwheel
+w
+s
+turn valve
+turn valve
+u
+pull lever
+d
+n
+n
+u
+e
+clear drains with branch
+turn nymph
+turn nymph
+e
+examine shelves
+get dagger
+w
+n
+n
+e
+throw rock at pole
+get pole
+w
+n
+w
+n
+e
+examine log
+get caterpillar
+w
+sw
+cross lake in rowboat
+w
+open door
+put caterpillar in box
+close door
+push button
+get butterfly
+pull wings from butterfly
+e
+n
+examine orb through wings
+s
+cross lake in rowboat
+ne
+s
+e
+e
+n
+examine spirit
+attack cord with dagger
+n
+get wax wings
+s
+s
+w
+w
+n
+sw
+cross lake in rowboat
+n
+wear wings
+fly wings
+u
+u
+u
+responsibility
+
+look
+
+q

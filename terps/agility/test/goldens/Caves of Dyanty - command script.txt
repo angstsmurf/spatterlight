@@ -1,0 +1,134 @@
+
+
+
+n
+e
+get blaster
+open cabinet
+get remote
+w
+n
+push control
+n
+w
+w
+sw
+get map
+get book
+n
+get keycard
+s
+e
+get crowbar
+s
+unlock door with keycard
+e
+open box
+get cube
+w
+w
+get armor
+wear armor
+e
+sw
+get coin
+ne
+s
+open middle drawer
+get blue keycard
+n
+nw
+ne
+drop coin in fountain
+nw
+n
+push switch
+open box
+get yellow cube
+push switch
+n
+open chest
+get suit
+s
+s
+se
+e
+e
+se
+e
+se
+open drawer
+get magnet
+w
+unlock door with blue keycard
+ne
+open box
+get white cube
+sw
+e
+nw
+w
+nw
+ne
+ne
+get flashlight
+sw
+sw
+nw
+w
+pry grate
+get ladder
+d
+throw magnet at robot
+get gloves
+ne
+open box
+get green cube
+sw
+u
+e
+se
+e
+e
+fire creature
+n
+pull ladder
+u
+open box
+get black cube
+d
+s
+e
+get counter
+w
+w
+w
+ne
+ne
+n
+e
+get cable
+w
+wear gloves
+fix broken cable
+w
+wear suit
+s
+open box
+get blue cube
+n
+e
+s
+sw
+sw
+put red cube in pedestal
+put yellow cube in pedestal
+put white cube in pedestal
+put green cube in pedestal
+put black cube in pedestal
+put blue cube in pedestal
+look
+n
+get records
+n
+n

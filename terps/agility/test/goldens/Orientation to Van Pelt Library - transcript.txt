@@ -1,0 +1,152 @@
+
+Loading game...
+
+                      ╔══════════════════════════════╗
+                      ║                              ║
+                      ║        Orientation to        ║
+                      ║                              ║
+                      ║       Van Pelt Library       ║
+                      ║                              ║
+                      ║       by Richard Young       ║
+                      ║                              ║
+                      ╚══════════════════════════════╝
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+                      Orientation to Van Pelt Library
+
+The Van Pelt Library is the main library of the University of Pennsylvania. It houses the social sciences and humanities collections which make up approximately two thirds of the total library collections.  PennLIN--the online catalog--and the Van Pelt card catalogs list materials in the main library and in the thirteen departmental libraries.  In addition the library provides access, through a number of computer systems, to national databases of books, journals, and journal articles.
+
+This game is designed to orient you to the Van Pelt Library.  It is easier to play if you use the accompanying maps and printed materials.  Your assignment is to find a book about Atomic Energy.  The next screen will show you some information about this book from PennLIN.  Make a note of the book's call number.  If you want to refer to this information again when you get inside the library, you may search PennLIN yourself or ask a librarian to help you.
+
+JScheinman, Lawrence.
+     The International Atomic Energy Agency and world nuclear order / Lawrence Scheinman. -- Washington, D.C. : Resources for the Future ; Baltimore : Distributed by the Johns Hopkins University Press, c1987.
+
+     xvi, 320 p. : ill. ; 23 cm.
+     Includes bibliographies and index. SUBJECT HEADINGS (Library of Congress; use s= ): International Atomic Energy Agency. Nuclear energy--Government policy--United States. Nuclear nonproliferation.
+
+     LOCATION: Van Pelt
+     CALL NUMBER:  QC770.I4962 S34 1987
+
+[Press any key...]
+
+[ Main Entrance                                           Score: 0  Moves: 0 ]
+You are at the top of the steps which lead to the Main Entrance of the Van
+Pelt Library.  In front of you is a glass door.
+   There is a large notice on the door.
+
+> in
+[ Security                                               Score: 10  Moves: 1 ]
+You are in a small area between the Library Entrance and the Main Lobby.  You
+may exit the library through a glass door.  If you want to enter the Main
+Lobby you will have to show your ID to the security guard.
+   Your Penn ID is in your hip pocket.
+
+> get id
+[ Security                                               Score: 10  Moves: 2 ]
+You pick up the penn id.
+
+> push id
+[ Lobby                                                  Score: 20  Moves: 3 ]
+The security guard looks up at you and then looks at your ID.  He waves you through.
+
+You are in the Main Lobby of Van Pelt library.  An opening leads west to a
+lounge and the lobby continues to the east.  If you go north you will be
+standing outside the elevators.  You may exit the library through a door to
+the south.  A security guard is on duty at the door checking people's bags.
+   There is a leaflet here.
+   You are carrying a book bag containing pens and paper.
+
+> get leaflet
+[ Lobby                                                  Score: 20  Moves: 4 ]
+You pick up the no_adj leaflet.
+
+> n
+[ Waiting for Elevators                                  Score: 20  Moves: 5 ]
+You are standing outside the elevators.  The Main Lobby is to the south.
+
+> in
+[ Elevator at 1st Floor                                  Score: 20  Moves: 6 ]
+You are in the elevator standing at the first floor.
+
+> u
+[ Elevator at 2nd Floor                                  Score: 20  Moves: 7 ]
+You are in the elevator standing at the second floor.
+
+> u
+[ Elevator at 3rd Floor                                  Score: 20  Moves: 8 ]
+You are in the elevator standing at the third floor.
+
+> u
+[ Elevator at 4th Floor                                  Score: 20  Moves: 9 ]
+You are in the elevator standing at the fourth floor.
+
+> u
+[ Elevator at 5th Floor                                 Score: 20  Moves: 10 ]
+You are in the elevator standing at the fifth floor.
+
+> out
+[ 5th Floor Lobby                                       Score: 20  Moves: 11 ]
+You are in a small lobby on the 5th floor outside the elevators.  To the north is an aisle running east-west between book stacks and to the south there is a lounge with large tables.  A notice says:
+
+                            5TH FLOOR EAST
+
+Library of Congress call numbers       Dewey Decimal call numbers
+
+     C - CT                                       500 - 599
+     D - DX                                       600 - 699
+     E                                            700 - 799
+     F
+     G - GV
+     N - NX
+     Q - QR
+     R - RZ
+     S - SK
+     T - TX
+     U - UH
+     V - VM
+
+> n
+[ East Aisle                                            Score: 20  Moves: 12 ]
+This is an aisle running east-west through the stacks.  To the south is a small lobby and the elevators.
+
+> e
+[ 5th Floor E Stacks                                    Score: 20  Moves: 13 ]
+You are in the 5th floor East stacks.  You are surrounded by book stacks which disappear into the distance.  An aisle leads out of the stacks to the west and a sign points east to "Computer Resource Center."  To the south there is a narrow aisle between the stacks.
+
+> s
+[ Narrow Aisle                                          Score: 20  Moves: 13 ]
+The book you are looking for is on the shelf in front of you.  On the spine of the book you read:
+
+                    ┌──────────────────────────────────┐
+                    │                                  │
+                    │   INTERNATIONAL ATOMIC ENERGY    │
+                    │     AND WORLD NUCLEAR ORDER      │
+                    │                                  │
+                    │            SCHEINMAN             │
+                    │                                  │
+                    │                                  │
+                    │                                  │
+                    │              QC777               │
+                    │              I4962               │
+                    │               S34                │
+                    │              1987                │
+                    │                                  │
+                    └──────────────────────────────────┘
+
+You take the book from the shelf, return to the Circulation Desk on the 1st floor and check it out.  You show the book to the security guard as you exit Van Pelt library.  He smiles and waves you through. Outside the sun is shining and there is a warm breeze.  Students are relaxing on the grass outside the library talking, reading, sunbathing, or playing with frisbees.  The warm weather and the picture of carefree students make you smile as you walk back to your room.  On the way back, a couple of friends greet you. "Did you manage to find the book you were looking for?" they ask. "Sure," you reply. "It was easy."
+
+***** You have won! *****
+
+Your score is 20 (out of 100 possible).
+You have visited 13 locations (out of 74 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

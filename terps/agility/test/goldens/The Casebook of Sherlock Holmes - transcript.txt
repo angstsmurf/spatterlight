@@ -1,0 +1,2152 @@
+
+Loading game...
+
+              +---------------------------------------------+
+              |       The Casebook of Sherlock Holmes       |
+              |                                             |
+              |       By Michael W. Bayley (Mycroft)        |
+              |                                             |
+              | Based on the board game "221B Baker Street" |
+              |                                             |
+              |      Adapted for AGT by David Malmberg      |
+              |                    ****                     |
+              +---------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+        Welcome to the Casebook of Sherlock Holmes.
+
+You play the role of Sherlock Holmes, the famous English sleuth. You may select from a variety of cases.  Each case presents its own set of problems and its own method of solving.
+
+This adventure style game is a little bit different and we think you will enjoy it.
+
+[Press any key...]
+
+[ 221B Baker Street                                      Score: 0    1:00 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+1
+[ 221 B Baker Street                                     Score: 0    1:02 pm ]
+
+221 B Baker Street
+
+        The Adventure of the Dead Inventor              by Michael W. Bayley
+
+Yesterday morning Mr. Foster was found dead in his hotel room, stabbed in the chest.
+
+Scotland Yard has arrested Mrs. Foster and is holding her for the murder.
+
+Mr. & Mrs. Henry Foster of Yorkshire were part of a large group staying at the Dartmouth Hotel for an Inventors Convention. murder of her husband.
+
+According to Mrs. Foster, she and her husband had returned from a late showing at The Loire Art Gallery about midnight the night before.  They were tired and went right to bed.  She awoke in the morning and found her husband lying dead at the foot of his hotel room bureau, a knife stuck in his chest.  Among the items on the victim's bureau were a copy of the West London Tribune, a large bedspring and an open box of his favorite cigars.
+
+The windows and doors were all still locked from the inside; and Mrs. Foster is at a loss to explain what happened.  But she swears she is innocent.
+
+Among the persons routinely questioned by Inspector Lestrade were Damian Pimperton, the manager of the Dartmouth; Beatrice Melbourne, a maid at the hotel; Dubby Wallingford, the hotel doorman; and two other couples who were friends of the Fosters and were also staying at the Dartmouth for the Inventors Convention - Mr. & Mrs. T. Walton and Mr. & Mrs. H. R. Southerington.
+
+The Fosters' son, Robert, has come to Sherlock Holmes for help in proving his mother's innocence.  "Although my father was somewhat of a scoundrel," he says, "my mother would never have killed him."
+
+        To prove Mrs. Foster's innocence, Holmes must find out:
+
+                        a) Who killed Mr. Foster
+                        b) How he was killed
+                        c) The motive for the murder
+
+        The game is afoot!
+
+It is has just turned the hour of one as you walk out of your apartment on Baker Street.  You can still feel the weight of Mrs. Hudson's lunch as you walk down the steps.  The traffic is light for the time of day.  You are anxious to start the case.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                          Score: 0    2:34 pm ]
+
+Scotland Yard
+
+An autopsy reveals that the knife penetrated in a way that no human being could have done it.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                     Score: 0    2:54 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO KILLED HENRY FOSTER?
+
+walton
+
+ HOW WAS HE KILLED?
+
+catapult
+
+ WHAT WAS THE MOTIVE?
+
+jealousy
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                    Score: 100    2:54 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+2
+[ 221 B Baker Street                                   Score: 100    1:05 pm ]
+
+221 B Baker Street
+
+        The Adventure of the Missing Cuckoo             by Michael W. Bayley
+
+Early this morning Margot Smythe, a bar maid at the West Landing Pub, was found strangled in her room.  Clutched in the dead girl's hand was a gold sovereign; and an empty box, marked "Hillery's", from an expensive pair of French nylons was found in the girl's wastebasket.  Inspector Lestrade also noticed that the cuckoo clock in the room was broken, and the bird was missing.
+
+Maxwell Torchfield, the barkeep at the West Landing, says that a bearded man in a grey coat was seen entering Margot's room last night.  By accident, one of Lestrade's men found a grey coat and a false beard in the trash can behind the house of Sir Bertram Lampfelt of Park Lane.
+
+Sir Lampfelt's wife, Constance, claims the coat and beard weren't there last night when she carried the garbage out and took her poodle, Fifi, for a walk.
+
+One of Margot's boyfriend's, a merchant sailor named Lars McSwade, was found drunk this morning in the alley behind the pub.  Though he was wearing his dress uniform, McSwade had no necktie.  McSwade claims the last thing he remembers is tripping over a poodle that was running free behind the West Landing last night.
+
+        Scotland Yard wants to know:
+
+                        a) who killed Margot Smythe
+                        b) the weapon used
+                        c) the motive
+
+        The game is afoot!
+
+It is currently 1:00 PM and you are standing on the steps of 221B Baker Street.  The sun is shining and a light breeze is blowing in off the Thames.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                        Score: 100    2:36 pm ]
+
+Scotland Yard
+
+After an extensive talk with the coroner, he tells you that an in depth examination revealed several flea bites on the victim's neck.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                   Score: 100    2:56 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO KILLED MARGOT SMYTHE?
+
+constance
+
+ WHAT WEAPON WAS USED FOR THE MURDER?
+
+leash
+
+ WHAT WAS THE MOTIVE?
+
+adultery
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                    Score: 200    2:56 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+3
+[ 221 B Baker Street                                   Score: 200    1:03 pm ]
+
+221 B Baker Street
+
+        The Case of Murder in the Park.                 by Michael W. Bayley
+
+Early this morning Sir Rodney Whitsworth was found stabbed to death in the middle of Seymore Park.  The body was surrounded by several hundred stock certificates.
+
+Sir Rodney had worked for one of the more prestigious brokerage houses in London's financial district.  It is known that he and his partner, Mr. Lawrence Wilkes, have been not getting along lately.  Among Sir Rodney's more important clients were Mr. Gerald Petres, Lord Silverton, and Mr. Harold Smythe of York.
+
+Sir Rodney lived in the financial district near his offices with his wife Lady Emily Whitsworth, and their maid Clara Longfellow.  His wife is an attractive woman, but she has begun to show her age.  She has a great interest in art and buys only the best of fashions from Hillery's Boutique.
+
+Scotland Yard has determined that this was not a robbery since all the stock certificates were left at the scene of the crime. Lestrade wants to know:
+
+                a) Who killed Sir Rodney
+                b) What was the motive
+
+        The game is afoot...
+
+It is has just turned the hour of one as you walk out of your apartment on Baker Street.  You can still feel the weight of Mrs. Hudson's lunch as you walk down the steps.  The traffic is light for the time of day.  You are anxious to start the case.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                        Score: 200    2:36 pm ]
+
+Scotland Yard
+
+One of the sergeants shows you a coded clue that was turned in by an anonymous informer.  It reads:
+
+        Motive Clue (3 parts)
+
+        III. In early Puritan America people were punished
+             by locking them in ________ in the middle of
+             the town square.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                   Score: 200    2:56 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO KILLED SIR RODNEY?
+
+harold smythe
+
+ WHAT WAS THE MOTIVE?
+
+fraud
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                    Score: 300    2:56 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+4
+[ 221 B Baker Street                                   Score: 300    1:02 pm ]
+
+221 B Baker Street
+
+        The Adventure of the Vanishing Lady             by Michael W. Bayley
+
+While eating breakfast this morning you were interrupted by a Mr. Leonard Stalls, the associate director at the Loire Art Gallery.  "She's vanished Mr. Holmes", he tells you, "she has vanished".  After calming him down, you find out that the lady that has vanished is actually a mural sized painting that was being exhibited at the Loire.  The second painting in the set, titled "The Gentleman", which was on loan from Sir Richard Archer was also on display but was left untouched.
+
+Scotland Yard is truly baffled as to how the painting was removed from the gallery.  Even rolled up it would measure at least 12 feet in length.  There were no broken windows and the gallery was patrolled 24 hours a day during this exhibition.
+
+Inspector Lestrade has already questioned several people.  Mr. Douglas R. Williby a well known art dealer who is suspected of dealing in stolen merchandise, a Miss Emily Clautier who is a collector of fine paintings, and Mr. Theodore Richards who was the guard on duty the night before.
+
+"Well Mr. Holmes, you just have to help me.  If the painting is not recovered, Mr. Bellford will fire me for sure."  Mr. Bellford, the director of the Loire Art Gallery, is know to be a cranky old man and would easily fire his associate over this matter.
+
+        In order to save your clients job, you must find out:
+
+                    a) Who stole "The Lady"
+                    b) How was it removed from the gallery
+                    c) Where is it now
+
+        The game is afoot!
+
+It is has just turned the hour of one as you walk out of your apartment on Baker Street.  You can still feel the weight of Mrs. Hudson's lunch as you walk down the steps.  The traffic is light for the time of day.  You are anxious to start the case.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                        Score: 300    2:34 pm ]
+
+Scotland Yard
+
+Inspector Gregson confides in you that Lestrade has evidence that the theft was an inside job.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                   Score: 300    2:54 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO STOLE "THE LADY"?
+
+bellford
+
+ HOW WAS IT REMOVED FROM THE GALLERY?
+
+not
+
+ WHERE IS IT NOW?
+
+behind
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                    Score: 400    2:54 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+5
+[ 221 B Baker Street                                   Score: 400    1:02 pm ]
+
+221 B Baker Street
+
+        The Case of the Vicious Viper                   by Michael W. Bayley
+
+Last night at 9:00 PM Mr. Harry Wilcox came staggering into the Dartmouth Hotel and collapsed dead in the lobby.  Scotland Yard was summoned and found that Mr. Wilcox had two small puncture marks on his left ankle.  Gerry MacConley, the hotel desk clerk, told Lestrade that Mr. Wilcox had been staying at the hotel and had gone out for a stroll in Seymore Park after dinner.
+
+Routinely questioned by Scotland Yard were George Hampsted the bell captain, Martha Gibson the maid responsible for Mr. Wilcox room, Mary Queens a hotel guest staying in the room opposite Mr. Wilcox, and Prof. Stanford W. Griffin and his assistant Robert Simms who were staying down the hall.
+
+Inspector Lestrade is interested in how a poisonous snake got into Seymore park and feels that foul play must be involved.
+
+        Scotland yard wants to know:
+
+                a) Who killed Harry Wilcox
+                b) How was he killed
+                c) What was the motive
+
+        The game is afoot...
+
+It is currently 1:00 PM and you are standing on the steps of 221B Baker Street.  The sun is shining and a light breeze is blowing in off the Thames.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                        Score: 400    2:32 pm ]
+
+Scotland Yard
+
+Sgt. Samuals shows you a note that was delivered anonymously to The Yard that morning.  It reads:
+
+        Killer Clue (2 parts)
+
+        II. A tiny insect that build tunnels
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                   Score: 400    2:52 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO KILLED HARRY WILCOX?
+
+robert simms
+
+ HOW WAS HE KILLED?
+
+fork
+
+ WHAT WAS THE MOTIVE?
+
+revenge
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                    Score: 500    2:52 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+6
+[ 221 B Baker Street                                   Score: 500    1:02 pm ]
+
+221 B Baker Street
+
+        The Adventure of the Missing Knife              by Michael W. Bayley
+
+Early this morning Mr. Walter R. Billford, one of London's shipping magnates, was found dead in his house near West Landing.  His body was found with a stab wound in his chest.  The only things found in the room were several opened letters, his comb and brush and a crystal pitcher full of water with two glasses.
+
+Although an extensive search of the house and grounds were made Scotland Yard has failed to find the murder weapon.  Lestrade is very puzzled about this but does say that they know the knife was very thin due to the small wound found on the body.
+
+After questioning Gene Porter, the Billford butler, Inspector Lestrade has arrested Miss Sarah Miles, Billford girlfriend.
+
+Also questioned by Lestrade were Shirley and Janice Billford, Walter Billford two nieces, Richard Hartford, Shirley's fiance, and Shirley Johnson, the Billford maid.
+
+Sarah has sent a note to you asking for your help.  She insists that she had nothing to do with her boyfriends death.
+
+        In order to prove her innocence, Holmes must find out:
+
+                a) Who killed Walter Billford
+                b) What was the motive
+                c) Where is the missing knife
+
+        The game is afoot...
+
+The church clock on Hide Street chimes the hour of one as you exit your Baker Street abode.  The streets are all but empty as the rain continues to fall.  One look at Watson tells you that he will not enjoy this case.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                        Score: 500    2:35 pm ]
+
+Scotland Yard
+
+Sarah admits to you that she and Walter Billford were going to break up.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                   Score: 500    2:55 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO KILLED WALTER BILLFORD?
+
+shirley billford
+
+ WHAT WAS THE MOTIVE?
+
+inheritance
+
+ WHERE IS THE MISSING KNIFE?
+
+pitcher
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                    Score: 600    2:55 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+7
+[ 221 B Baker Street                                   Score: 600    1:03 pm ]
+
+221 B Baker Street
+
+        The Adventure of the Mysterious Message         by Michael W. Bayley
+
+Early this morning Mrs. Irene La Farge was found strangled to death in her house near Scotland Yard.  Inspector Lestrade has found out, by questioning Paul Richards her chauffeur, that seven people visited the La Farge house the night before.  These include Michael Thompson her lawyer, Frida Gospoten a friend, David White a friend of Thomas her husband, George Whipple who is one of Thomas business associates, Denise Whipple, George's wife, Mark Goddard her brother-in-law, and Harvey Smith a contractor who is building the La Farges a new home.
+
+Inspector Lestrade also found out that Irene was having an affair and has arrested Thomas believing that he discovered the affair and killed her.
+
+Thomas has contacted you to try and find the real killer.  He sent along a strange letter that he received the morning after the murder.  It reads:
+
+          Dear Mr. La Farge
+
+I cannot get involved and this note must not fall into the wrong hands.  A Mr. Sherlock Holmes will be able to help you.  Pass him this message:
+
+                         857=6f++7-=39=1742+7
+
+The letter was unsigned.  In order to save your client, you must determine:
+
+                a) Who killed Irene La Farge
+                b) What did the message say
+                c) Who sent the letter
+
+        The game is afoot...
+
+It is currently 1:00 PM and you are standing on the steps of 221B Baker Street.  The sun is shining and a light breeze is blowing in off the Thames.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                        Score: 600    2:35 pm ]
+
+Scotland Yard
+
+        You find a coded note.  It says:
+
+        Message Clue
+
+        6 --> K
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                   Score: 600    2:55 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO KILLED IRENE LA FARGE?
+
+denise whipple
+
+ WHAT DID THE MESSAGE SAY?
+
+female
+
+ WHO SENT THE LETTER?
+
+ruth jeffreys
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                    Score: 700    2:55 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+8
+[ 221 B Baker Street                                   Score: 700    1:02 pm ]
+
+221 B Baker Street
+
+        The Case of the Missing Rolls Royce             by Jim Vickonoff
+
+This time every year people travel from all over the globe to attend the "New Innovative Car Expo". This year everybody was looking forward to seeing John Royce's new "Rolls Royce Ultimate" edition which he had boasted about so much during the past year.
+
+On the morning of the show, Mr. Herbert Fanner arrived and upon opening the Expo Hall he discovered that the Rolls Royce was missing.
+
+None of the doors, windows or skylights appeared to be broken or tampered with. The building was equipped with a full perimeter alarm system even with pressure sensitive pads on the floor.
+
+Among the persons questioned by Inspector Lestrade were Robert Bentley, the owner of Bentley Automobiles; James Fillman, Pres. and CEO of Fillman Petroleum; William Peabody, the custodian; Rayban Gielgood, Pres. of Jaguar Motor Cars; Bob Albert, producer of "Airwolf" and of course Mrs. Royce.
+
+        Holmes, these are the things you must find out:
+
+                a) Who took the Rolls Royce?
+                b) How was it stolen?
+                c) What was the motive?
+
+        The game is afoot!
+
+The church clock on Hide Street chimes the hour of one as you exit your Baker Street abode.  The streets are all but empty as the rain continues to fall.  One look at Watson tells you that he will not enjoy this case.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                        Score: 700    2:35 pm ]
+
+Scotland Yard
+
+Nobody heard or saw anything suspicious around the Expo Hall.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                   Score: 700    2:55 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO TOOK THE ROLLS ROYCE?
+
+chuck wellington
+
+ HOW WAS IT STOLEN?
+
+helicopter
+
+ WHAT WAS THE MOTIVE?
+
+squash
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                    Score: 800    2:55 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+9
+[ 221 B Baker Street                                   Score: 800    1:03 pm ]
+
+221 B Baker Street
+
+        The Adventure of the Golden Coins               by Michael W. Bayley
+
+Early this morning, a Mr. George Shultz of Dover was found dead in back of the West Landing Pub.  The body had no wounds and did not show any signs of a fight.  In the hand of the dead man was a bag of 10 gold coins.
+
+Inspector Lestrade, after questioning several people, arrested Jocob Wilson a known thief who was seen at the pub last night. Lestrade has concluded that Wilson attempted to rob Mr. Shultz and then killed him.  He also speculates that someone must have come out of the pub and Wilson was forced to flee.  Lestrade is not sure how Shultz was killed, but he has vowed to prove that it was Wilson.
+
+Also questioned by Lestrade were Robin Jackson, who works at Hillery's Boutique and had been seeing Shultz; Robert Grant, a stock broker who Mr. Shultz had been seen visiting a few times; Donald Lee, a friend of Mr. Shultz.
+
+Jacob Wilson has sent you a note pleading for your help.  He insists that he had nothing to do with the entire matter and is just a victim of circumstance.
+
+        In order to prove your clients innocence, you must find out:
+
+                a) Who killed George Shultz
+                b) How was he killed
+                c) What was the motive
+
+        The game is afoot!
+
+It is currently 1:00 PM and you are standing on the steps of 221B Baker Street.  The sun is shining and a light breeze is blowing in off the Thames.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                        Score: 800    2:33 pm ]
+
+Scotland Yard
+
+Sgt. Percival shows you a coded message that was found behind the pub.  It reads:
+
+        Killer Clue (3 parts)
+
+        III. A famous american general.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                   Score: 800    2:53 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO KILLED GEORGE SHULTZ?
+
+robert grant
+
+ HOW WAS HE KILLED?
+
+poison
+
+ WHAT WAS THE MOTIVE?
+
+blackmail
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                    Score: 900    2:53 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+10
+[ 221 B Baker Street                                   Score: 900    1:04 pm ]
+
+221 B Baker Street
+
+        The Case of the Code Crossword                  by Michael W. Bayley
+
+Just an hour ago Inspector Gregson left your rooms on Baker St. He had come to solicit your help in proving a friends innocence.
+
+It appears that his friend Jeffrey Goldstone, who works for the British Admiralty, is accused of high treason.  Goldstone is accused of stealing contingency battle plans for the defense of Great Britain.  He and his partner, John Loxly, were in charge of storing the plans at their office in the financial district.
+
+Two days ago, his superiors found that the plans were missing and that Loxly had been murdered.  They believe that Goldstone took the plans and then murdered his partner when Loxly discovered what he was doing.
+
+Gregson shows you a note that Goldstone received the day he was arrested.  It reads:
+
+          Jeffrey,
+
+I have had to move the plans.  I think they are on to me. The plans can be found by solving the code.
+
+                                                        JL
+
+Accompanying the plans was a crossword from the October 13th copy of the West London Tribune.
+
+                +---+---+---+---+---+---+---+---+---+---+---+
+                |XXX|  1|XXX|  2|  3|XXX|XXX|  4|XXX|XXX|XXX|
+                +---+---+---+---+---+---+---+---+---+---+---+
+                |  5|   |  6|XXX|   |XXX|  7|   |  8|  9|XXX|
+                +---+---+---+---+---+---+---+---+---+---+---+
+                |XXX| 10|   | 11|   | 12|XXX| 13|   |   |   |
+                +---+---+---+---+---+---+---+---+---+---+---+
+                |XXX|   |XXX| 14|   |   |XXX|   |XXX|   |XXX|
+                +---+---+---+---+---+---+---+---+---+---+---+
+                |XXX|XXX|XXX|   |XXX| 15|   |   |XXX|XXX|XXX|
+                +---+---+---+---+---+---+---+---+---+---+---+
+
+        In order to prove Gregson's friends innocence, you must find out:
+
+                a) Where are the secret plans
+                b) Why did Loxly move them
+
+        The game is afoot...
+
+It is currently 1:00 PM and you are standing on the steps of 221B Baker Street.  The sun is shining and a light breeze is blowing in off the Thames.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                        Score: 900    2:34 pm ]
+
+Scotland Yard
+
+        There are no clues here.
+
+However, you do notice a crumpled piece of paper.  You pick up the paper and read --
+
+This game was created using the "Master's Edition" of the Adventure Game Toolkit (AGT).  The "Master's Edition" is the long-awaited and long-promised version 2.0 of AGT and represents the response to over five years of AGT user's requests for improvements and additional capabilities and features.
+
+The MASTER'S EDITION of ADVENTURE GAME TOOLKIT is designed to allow a game designer/writer to create and play his/her own high-quality text adventure games with optional graphic illustrations, sound effects and music.  Once created, these adventure games can be shared with and enjoyed by others -- even if they do not have a copy of the Adventure Game Toolkit themselves.
+
+FEATURES OF MASTER'S EDITION OF THE ADVENTURE GAME TOOLKIT
+
+The Master's Edition of AGT has a number of features that make it the most comprehensive text adventure game creation product currently available.  Some of these key features are:
+
+   *     Default "look-and-feel" of Infocom adventure games with similar
+         screen layout and standard vocabulary and routines.
+
+   *     Large standard vocabulary with potential to define many more words
+         unique to a specific adventure.  Typical games can have a vocabulary
+         of 1000 words or more.
+
+   *     Sophisticated parser that can understand (1) complex input commands
+         including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound
+         commands separated by AND or THEN or punctuation symbols, and (3)
+         commands addressed to characters within the game.  Here are a few
+         examples of commands AGT can handle with ease:
+
+              GET THE FLASH LIGHT AND THEN SWITCH IT ON
+              PUT ON THE CLOAK, THEN EXAMINE IT; READ ITS LABEL
+              PLACE THE GREEN ROCK AND THE SMALL PEBBLE BEHIND THE TREE
+              ENTER THE HOUSE; GET ALL; EXIT; SOUTH; SOUTH THEN DOWN
+              SULU, SET A COURSE FOR ALPHA 14
+              SCOTTY, BEAM DOWN A TRICORDER AND THE QWERTY MODULE
+              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH
+                   THE BRASS KEY AND THEN LEAVE
+
+   *     Function and cursor keys predefined to input frequently used commands
+         and move directions.  Function keys may also be redefined to input
+         frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE
+         TO BABY.
+
+   *     An OOPS feature that allows you to edit/correct your input commands.
+
+   *     SCRIPT and UNSCRIPT commands to echo game output to printer.
+
+   *     Optional graphic illustrations using PCX formatted pictures for
+         display on CGA, EGA or VGA screens.  The PCX format is the most
+         widely available of any picture format and is supported by most PAINT
+         and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is
+         available.
+
+   *     Optional animation using FLI files (produced by Autodesk Animator,
+         Animator Pro, 3D-Studio, PC-Animate, StrataVision 3D and other
+         animation packages) that can be displayed on VGA screens (only).  The
+         FLI format is the most widely used animation format.  Plus -- a great
+         deal of FLI animation "clip-art" is available.
+
+   *     Optional music and sound effects that can be played in the
+         "background" during the game.  These sound effects can either use the
+         PC's internal speaker or use an AdLib or SoundBlaster (or compatible)
+         "sound card" (if one is available).
+
+   *     Optional user-definable "look-and-feel" interface including a
+         menu-driven player input option that displays feasible commands for
+         the player to pick from.
+
+   *     Optional "pop-up" hints available when the <Alt> and <h> keys are
+         pressed at the same time.
+
+   *     Optional fonts (EGA and VGA monitors only) that can be changed to
+         suit the needs of the game.  The Master's Edition comes with over
+         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a
+         Font Editor is provided that allows you to create your own unique
+         fonts.
+
+   *     Totally "backward" compatible with all previous versions of AGT.
+
+WHAT THE REVIEWERS HAVE SAID ABOUT THE ADVENTURE GAME TOOLKIT
+
+"Using the Adventure Game Toolkit, anyone with an ounce of imagination can create a text adventure game ... similar in layout and sophistication to those made by Infocom and other commercial developers."
+
+        -- Donald B. Trivette in PC Magazine
+
+"The Adventure Game Toolkit (AGT) acts as a compiler which allows for creating remarkably complex and sophisticated games in a fairly simple way .... AGT's parser reminds me of Infocom's."
+
+        -- Scorpia in Computer Gaming World
+
+"If you have ever wondered what it is like to create your own adventure games, but didn't have the programming knowledge to do it, this product is for you .... The process is easy ... and you'll have hours of fun doing it."
+
+        -- Resul DeMaria in Public Domain Software & Shareware
+
+"The Adventure Game Toolkit from Softworks ... provides all the tools you need to build your own text based adventure games .... The Adventure Game Toolkit is an extremely powerful development package."
+
+        -- Bob Napp in "Big Blue Disk"
+
+The Adventure & Strategy Club (of England) recently awarded the Adventure Game Toolkit its Golden Chalice award.
+
+DIFFERENCES BETWEEN THE CLASSIC EDITION AND THE MASTER'S EDITION OF AGT
+
+The "Classic Edition" (i.e., the normal/old/regular version) of AGT is very simple to use and can be used by programming novices or even by non-programmer's to create very professional text adventures similar to those from firms like Infocom.  Versions of the "Classic Edition" are available for IBM, Macintosh, Atari ST and Amiga computers and games created on any of these computers can be re-compiled and played on any of the other computers.  The Classic Edition is still supported and available from Softworks as Shareware for only $20 (or $40 including a 223 page printed manual with lots and lots of detailed examples).
+
+The "Master's Edition" contains all the features and capabilities of the "Classic Edition" plus a whole lot more.  It is totally compatible with the Classic Edition and games originally developed for the Classic Edition can be easily converted to and used with the Master's Edition.  The Master's Edition is available only for IBM (or compatible) computers.  The Master's Edition is aimed at the more sophisticated and experienced programmer/game designer.  The Master's Edition allows you to create games that are approximately twice as large as those possible using the Classic Edition.  Plus, your games can have optional graphic illustrations, sound effects, music, "pop-up" hints, unique fonts (EGA or VGA screens only), and a customizeable "look-and-feel" user interface including a menu-driven player input option.
+
+The Master's Edition is available from Softworks for only $50.  This price includes the cost of six ZIPped disks with over 5 megabytes of goodies including complete documentation on disk, a bunch of game creation utilities, several brand new sample games including the complete AGT source code to:
+
+    *    HUMONGOUS CAVE (believed to be the largest text adventure game
+         available on any microcomputer).  Based on the "Colassal Cave"
+         adventure, but expanded to 1000 points, 300 locations, hundreds of
+         objects, elves and other creatures, treasures and puzzles.
+
+    *    HURRY! HURRY! HURRY! -- an illustrated, musical text adventure about
+         a mystery in a traveling circus with all of the game's related font,
+         music, sound effects and pictures files.
+
+    *    SHERLOCK HOLMES -- a very unusual, menu-driven adventure where you
+         play the famous detective and try to solve a total of 18 separate
+         cases.  This adventure illustrates the Master's Edition's vastly
+         improved capability to handle questions and answers -- making it a
+         great way to develop tutorials or other computer-aided instruction
+         applications or games.
+
+    *    BRAINSCAPE -- an adventure that takes place inside the brain similar
+         to the novels (and movie) by Isaac Asimov "Fantastic Voyage" and
+         "Fantastic Voyage II: Destination Brain".
+
+    *    SQUYNCH -- a classic adventure in-the-style-of-Infocom in which you
+         challenge the evils and mysteries of the Land of Squynch. Very clever!
+
+    *    PORK -- a parody of the Infocom ZORK series of adventures.  If
+         you were frustrated by ZORK, play PORK and enjoy the sweet fruits of
+         revenge.
+
+    *    ADVENTURELAND and PIRATE'S ADVENTURE -- two true classic games by
+         Scott Adams converted to AGT.  See how a real master of the genre
+         does his magic!
+
+WHICH VERSION IS RIGHT FOR YOU?
+
+If you are a "power" gamer/programmer and know that you can use (or need) the full power of the Master's Edition, then by all means -- get the Master's Edition.  If you have less experience with programming or game design, then you should probably start with the Classic Edition.  If you select the Classic Edition, you can always upgrade later when you need the full power of the Master's Edition -- for a special "registered AGT user" upgrade price of only $35.
+
+To order either the Classic Edition or the Master's Edition, just write or call:
+
+    Softworks
+    43064 Via Moraga
+    Mission San Jose, California  94539
+
+VISA or MasterCard accepted for telephone orders (510) 659-0533   6:00 PM to 9:00 PM -- PST only!
+
+To get a printed order form, just enter the COMMAND: PRINT FORM
+
+Softworks is a member of the Association of Shareware Professionals -- your guarantee of quality in shareware software.
+
+                            ┌─────────┐
+                      ┌─────┴───┐     │              (tm)
+                   ───│         │O    │───────────────────
+                      │   ┌─────┴╨──┐ │   Association of
+                      │   │         ├─┘   Shareware
+                      └───┤    O    │     Professionals
+                   ───────│    ║    │─────────────────────
+                          └────╨────┘     MEMBER
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                   Score: 900    2:54 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHERE ARE THE SECRET PLANS?
+
+ferry
+
+ WHY DID LOXLY MOVE THEM
+
+double agent
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                   Score: 1000    2:54 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+11
+[ 221 B Baker Street                                  Score: 1000    1:02 pm ]
+
+221 B Baker Street
+
+        The Case of the Crashed Cab                     by Jim Vickonoff
+
+The headline on the Tribune reads "Cabbie Killed in Crash". Late last night, a West London Cab Company Cab was found wrecked head-on into a giant oak tree. Found inside the cab was Herbie McFay, dead on the scene from massive head and internal injuries.
+
+It was reported that McFay was not a heavy drinker and no alcohol was found. Among the food wrappers and other garbage inside the cab was a schedule for the Yorkshire Ferry.
+
+Among the persons questioned by Inspector Lestrade were Harry Chuckman, the dispatcher of the West London Cab Company; Michael Spamming, the barkeep at the West Landing Pub; Olivia Newton, McFay's current girlfriend; Margeret Simms, one McFay's old girlfriends and some frequent visitors to the park.
+
+The Coroner has ruled the crash an accidental death due to driver error. But for some fishy feeling, you believe that foul play was involved.
+
+        Holmes, these are the things you must find out:
+
+                 a) Who killed Herbie McFay?
+                 b) How was he killed?
+                 c) What was the motive?
+
+        The game is afoot!
+
+It is currently 1:00 PM and you are standing on the steps of 221B Baker Street.  The sun is shining and a light breeze is blowing in off the Thames.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                       Score: 1000    2:32 pm ]
+
+Scotland Yard
+
+One of your connections tells you that the cab had an enormous amount of rear end damage for a head-on collision with a tree.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                  Score: 1000    2:52 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO KILLED HERBIE MCFAY?
+
+captain wienburger
+
+ HOW WAS HE KILLED?
+
+rammed
+
+ WHAT WAS THE MOTIVE?
+
+stealing fares
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                   Score: 1100    2:52 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+12
+[ 221 B Baker Street                                  Score: 1100    1:03 pm ]
+
+221 B Baker Street
+
+        The Silenced Maintenance Man                    by Jim Vickonoff
+
+Tom Duggan, for as long as everyone could remember, had been the maintenance man at the Dartmouth Hotel. He was well liked throughout the community, an outstanding citizen and was very patriotic. Early this morning he was found dead at the hotel.
+
+With an autopsy pending, the Coroner has yet to disclose the cause of death.
+
+According to William Bowers, the Dartmouth Hotel Manager, Tom had been working the past two days on the air ducts throughout the hotel. He had talked to Tom the night before and everything sounded fine. Tom said he was going to work late to get the job finished. When Hortense Whatley, the head housekeeper, arrived in the morning she found Tom Duggan's body stuffed into the dumb-waiter.
+
+Inspector Lestrade has already questioned some people which included Mary Duggan, Tom's wife; Hector Bosely, the Bellhop at the hotel; Mr. and Mrs. Wallington, a couple staying at the hotel; Roberta Simms and Michael Jefferson, good friends of the Duggans'.
+
+Knowing Tom for quite a while, you find yourself compelled to find out what really happened.
+
+        Holmes, these are the things you must find out:
+
+                        a) Who killed Tom Duggan?
+                        b) How was he killed?
+                        c) What was the motive?
+
+        The game is afoot!
+
+The church clock on Hide Street chimes the hour of one as you exit your Baker Street abode.  The streets are all but empty as the rain continues to fall.  One look at Watson tells you that he will not enjoy this case.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                       Score: 1100    2:34 pm ]
+
+Scotland Yard
+
+An inside source informs you that Fingers Malone, notorious safecracker, is staying on the top floor at the Dartmouth Hotel.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                  Score: 1100    2:54 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO KILLED TOM DUGGAN?
+
+fingers malone
+
+ HOW WAS HE KILLED?
+
+strangled
+
+ WHAT WAS THE MOTIVE?
+
+bank robbery
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                   Score: 1200    2:54 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+13
+[ 221 B Baker Street                                  Score: 1200    1:04 pm ]
+
+221 B Baker Street
+
+        The Case of the Jilted Jockey                   by Michael W. Bayley
+
+Jerry Stone, one of London's most noted jockeys, was found dead this morning behind the stables of the West London Cab Company. Only two days ago Jerry won the Devonshire Stakes race while riding Swift Wind.
+
+Police have been questioning Marie Letour, Jerry's hot tempered girlfriend, a Mr. Thomas Walling, Swift Winds owner, and Evin Brandon a friend of Jerry's.  So far Scotland Yard is baffled as to why Stone was murdered.
+
+Among Jerry's possessions was found a note on Bank of England stationary that read:
+
+                Important you meet me Friday at 11:00a.
+
+                                        ML
+
+The note was dated with last Thursdays date.  Also found were Jerry's boots and his favorite riding crop.  Scotland Yard is asking your help.  You must find out...
+
+                        a) Who killed Jerry Stone
+                        b) The motive
+                        c) How he was killed
+
+        The game is afoot...
+
+It is has just turned the hour of one as you walk out of your apartment on Baker Street.  You can still feel the weight of Mrs. Hudson's lunch as you walk down the steps.  The traffic is light for the time of day.  You are anxious to start the case.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                       Score: 1200    2:34 pm ]
+
+Scotland Yard
+
+The autopsy report showed no markings on the body other than a small scratch on Jerry's left hand.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                  Score: 1200    2:54 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO KILLED JERRY STONE?
+
+martin lindstrom
+
+ WHAT WAS THE MOTIVE?
+
+gambling debt
+
+ HOW WAS HE KILLED?
+
+poison needle
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                   Score: 1300    2:54 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+14
+[ 221 B Baker Street                                  Score: 1300    1:03 pm ]
+
+221 B Baker Street
+
+        The Case of the Northern Cross                  by Michael W. Bayley
+
+Yesterday morning Heratio Gibbons, the 1st mate of the Northern Cross, was found stabbed to death in his cabin.  The Northern Cross, a merchant ship owned by the Britannica Shipping Company, had just arrived in London the day before with a full load of silks and other goods from the far east.
+
+Scotland Yard is once again baffled and Inspector Gregson has asked you to look into the case to see what you could find. People routinely questioned by the Yard include Marie Letour, Gibbons fiancee, Mark Lattire, the foreman at the Britannica Shipping Company, Lester Freeman, a friend of Horatio's who works at the Loire Art Gallery and with whom he is often seen at the London Opera House, and Les Jackson, one of Gibbons shipmates. Also questioned by the Yard was Jack Coleman.  It is not known if Coleman is connected to the case, but he was found that same morning snooping around the Northern Cross.
+
+Upon examining the scene of the crime, the police found no sign of a struggle nor could they find the murder weapon.  They did however find a small amount of straw on the cabin floor and a half empty bottle of port wine and two glasses on the table.
+
+        In order to help out Gregson, you must find out:
+
+                        a) Who killed Horatio Gibbons
+                        b) What weapon was used
+                        c) The motive for the murder
+
+        The game is afoot!
+
+It is currently 1:00 PM and you are standing on the steps of 221B Baker Street.  The sun is shining and a light breeze is blowing in off the Thames.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                       Score: 1300    2:34 pm ]
+
+Scotland Yard
+
+        There are no clues here.
+
+However, you do notice a crumpled piece of paper.  You pick up the paper and read --
+
+This game was created using the "Master's Edition" of the Adventure Game Toolkit (AGT).  The "Master's Edition" is the long-awaited and long-promised version 2.0 of AGT and represents the response to over five years of AGT user's requests for improvements and additional capabilities and features.
+
+The MASTER'S EDITION of ADVENTURE GAME TOOLKIT is designed to allow a game designer/writer to create and play his/her own high-quality text adventure games with optional graphic illustrations, sound effects and music.  Once created, these adventure games can be shared with and enjoyed by others -- even if they do not have a copy of the Adventure Game Toolkit themselves.
+
+FEATURES OF MASTER'S EDITION OF THE ADVENTURE GAME TOOLKIT
+
+The Master's Edition of AGT has a number of features that make it the most comprehensive text adventure game creation product currently available.  Some of these key features are:
+
+   *     Default "look-and-feel" of Infocom adventure games with similar
+         screen layout and standard vocabulary and routines.
+
+   *     Large standard vocabulary with potential to define many more words
+         unique to a specific adventure.  Typical games can have a vocabulary
+         of 1000 words or more.
+
+   *     Sophisticated parser that can understand (1) complex input commands
+         including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound
+         commands separated by AND or THEN or punctuation symbols, and (3)
+         commands addressed to characters within the game.  Here are a few
+         examples of commands AGT can handle with ease:
+
+              GET THE FLASH LIGHT AND THEN SWITCH IT ON
+              PUT ON THE CLOAK, THEN EXAMINE IT; READ ITS LABEL
+              PLACE THE GREEN ROCK AND THE SMALL PEBBLE BEHIND THE TREE
+              ENTER THE HOUSE; GET ALL; EXIT; SOUTH; SOUTH THEN DOWN
+              SULU, SET A COURSE FOR ALPHA 14
+              SCOTTY, BEAM DOWN A TRICORDER AND THE QWERTY MODULE
+              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH
+                   THE BRASS KEY AND THEN LEAVE
+
+   *     Function and cursor keys predefined to input frequently used commands
+         and move directions.  Function keys may also be redefined to input
+         frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE
+         TO BABY.
+
+   *     An OOPS feature that allows you to edit/correct your input commands.
+
+   *     SCRIPT and UNSCRIPT commands to echo game output to printer.
+
+   *     Optional graphic illustrations using PCX formatted pictures for
+         display on CGA, EGA or VGA screens.  The PCX format is the most
+         widely available of any picture format and is supported by most PAINT
+         and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is
+         available.
+
+   *     Optional animation using FLI files (produced by Autodesk Animator,
+         Animator Pro, 3D-Studio, PC-Animate, StrataVision 3D and other
+         animation packages) that can be displayed on VGA screens (only).  The
+         FLI format is the most widely used animation format.  Plus -- a great
+         deal of FLI animation "clip-art" is available.
+
+   *     Optional music and sound effects that can be played in the
+         "background" during the game.  These sound effects can either use the
+         PC's internal speaker or use an AdLib or SoundBlaster (or compatible)
+         "sound card" (if one is available).
+
+   *     Optional user-definable "look-and-feel" interface including a
+         menu-driven player input option that displays feasible commands for
+         the player to pick from.
+
+   *     Optional "pop-up" hints available when the <Alt> and <h> keys are
+         pressed at the same time.
+
+   *     Optional fonts (EGA and VGA monitors only) that can be changed to
+         suit the needs of the game.  The Master's Edition comes with over
+         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a
+         Font Editor is provided that allows you to create your own unique
+         fonts.
+
+   *     Totally "backward" compatible with all previous versions of AGT.
+
+WHAT THE REVIEWERS HAVE SAID ABOUT THE ADVENTURE GAME TOOLKIT
+
+"Using the Adventure Game Toolkit, anyone with an ounce of imagination can create a text adventure game ... similar in layout and sophistication to those made by Infocom and other commercial developers."
+
+        -- Donald B. Trivette in PC Magazine
+
+"The Adventure Game Toolkit (AGT) acts as a compiler which allows for creating remarkably complex and sophisticated games in a fairly simple way .... AGT's parser reminds me of Infocom's."
+
+        -- Scorpia in Computer Gaming World
+
+"If you have ever wondered what it is like to create your own adventure games, but didn't have the programming knowledge to do it, this product is for you .... The process is easy ... and you'll have hours of fun doing it."
+
+        -- Resul DeMaria in Public Domain Software & Shareware
+
+"The Adventure Game Toolkit from Softworks ... provides all the tools you need to build your own text based adventure games .... The Adventure Game Toolkit is an extremely powerful development package."
+
+        -- Bob Napp in "Big Blue Disk"
+
+The Adventure & Strategy Club (of England) recently awarded the Adventure Game Toolkit its Golden Chalice award.
+
+DIFFERENCES BETWEEN THE CLASSIC EDITION AND THE MASTER'S EDITION OF AGT
+
+The "Classic Edition" (i.e., the normal/old/regular version) of AGT is very simple to use and can be used by programming novices or even by non-programmer's to create very professional text adventures similar to those from firms like Infocom.  Versions of the "Classic Edition" are available for IBM, Macintosh, Atari ST and Amiga computers and games created on any of these computers can be re-compiled and played on any of the other computers.  The Classic Edition is still supported and available from Softworks as Shareware for only $20 (or $40 including a 223 page printed manual with lots and lots of detailed examples).
+
+The "Master's Edition" contains all the features and capabilities of the "Classic Edition" plus a whole lot more.  It is totally compatible with the Classic Edition and games originally developed for the Classic Edition can be easily converted to and used with the Master's Edition.  The Master's Edition is available only for IBM (or compatible) computers.  The Master's Edition is aimed at the more sophisticated and experienced programmer/game designer.  The Master's Edition allows you to create games that are approximately twice as large as those possible using the Classic Edition.  Plus, your games can have optional graphic illustrations, sound effects, music, "pop-up" hints, unique fonts (EGA or VGA screens only), and a customizeable "look-and-feel" user interface including a menu-driven player input option.
+
+The Master's Edition is available from Softworks for only $50.  This price includes the cost of six ZIPped disks with over 5 megabytes of goodies including complete documentation on disk, a bunch of game creation utilities, several brand new sample games including the complete AGT source code to:
+
+    *    HUMONGOUS CAVE (believed to be the largest text adventure game
+         available on any microcomputer).  Based on the "Colassal Cave"
+         adventure, but expanded to 1000 points, 300 locations, hundreds of
+         objects, elves and other creatures, treasures and puzzles.
+
+    *    HURRY! HURRY! HURRY! -- an illustrated, musical text adventure about
+         a mystery in a traveling circus with all of the game's related font,
+         music, sound effects and pictures files.
+
+    *    SHERLOCK HOLMES -- a very unusual, menu-driven adventure where you
+         play the famous detective and try to solve a total of 18 separate
+         cases.  This adventure illustrates the Master's Edition's vastly
+         improved capability to handle questions and answers -- making it a
+         great way to develop tutorials or other computer-aided instruction
+         applications or games.
+
+    *    BRAINSCAPE -- an adventure that takes place inside the brain similar
+         to the novels (and movie) by Isaac Asimov "Fantastic Voyage" and
+         "Fantastic Voyage II: Destination Brain".
+
+    *    SQUYNCH -- a classic adventure in-the-style-of-Infocom in which you
+         challenge the evils and mysteries of the Land of Squynch. Very clever!
+
+    *    PORK -- a parody of the Infocom ZORK series of adventures.  If
+         you were frustrated by ZORK, play PORK and enjoy the sweet fruits of
+         revenge.
+
+    *    ADVENTURELAND and PIRATE'S ADVENTURE -- two true classic games by
+         Scott Adams converted to AGT.  See how a real master of the genre
+         does his magic!
+
+WHICH VERSION IS RIGHT FOR YOU?
+
+If you are a "power" gamer/programmer and know that you can use (or need) the full power of the Master's Edition, then by all means -- get the Master's Edition.  If you have less experience with programming or game design, then you should probably start with the Classic Edition.  If you select the Classic Edition, you can always upgrade later when you need the full power of the Master's Edition -- for a special "registered AGT user" upgrade price of only $35.
+
+To order either the Classic Edition or the Master's Edition, just write or call:
+
+    Softworks
+    43064 Via Moraga
+    Mission San Jose, California  94539
+
+VISA or MasterCard accepted for telephone orders (510) 659-0533   6:00 PM to 9:00 PM -- PST only!
+
+To get a printed order form, just enter the COMMAND: PRINT FORM
+
+Softworks is a member of the Association of Shareware Professionals -- your guarantee of quality in shareware software.
+
+                            ┌─────────┐
+                      ┌─────┴───┐     │              (tm)
+                   ───│         │O    │───────────────────
+                      │   ┌─────┴╨──┐ │   Association of
+                      │   │         ├─┘   Shareware
+                      └───┤    O    │     Professionals
+                   ───────│    ║    │─────────────────────
+                          └────╨────┘     MEMBER
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                  Score: 1300    2:54 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO KILLED HORATIO GIBBONS?
+
+lester freeman
+
+ WHAT WEAPON WAS USED?
+
+dagger
+
+ WHAT WAS THE MOTIVE?
+
+jade smuggling
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                   Score: 1400    2:54 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+15
+[ 221 B Baker Street                                  Score: 1400    1:02 pm ]
+
+221 B Baker Street
+
+        The Case of the Dead Letter Murders             by Michael W. Bayley
+
+Early this morning you were awaken by a pounding at the door. Mrs Hudson had been sorry that should could not stop the gentleman from coming up to your rooms and rousing you so early.
+
+As you let Mr. Antoine Gaubert into your rooms you were joined by a sleepy eyed Dr. Watson.  As you drank your morning tea, Mr. Gaubert had shown you the following note:
+
+          AVYWEORTUQSAGKRLOEAZSCEENENILTYWECANTICKEETMDFBTMSOIODINIRAE
+          REFRYOUTRANYANOVIUMORPOPPDAPORLITECIAUNESSTHEBANDIDIOITHNARG
+          TOMMIEOUTHROUGPARRISITESFROMIN
+
+Watson had been a little confused as to why the gentleman was making such a fuss over a garbled note.  You recounted to him that the identical note had been found on the bodies of 8 other gentlemen who had been found murdered in the last 3 weeks.
+
+Alas you had decided to take the case and assured Mr. Gaubert that you would do all in your power to keep him alive.  But that was early and now you sit in front of the fire without a clue or a name to start with other than the little note.
+
+        In order to save Mr. Gaubert, you must find out:
+
+                        a) Who is the serial murderer
+                        b) What is the motive
+                        c) What does the message say
+
+        The game is afoot!
+
+It is currently 1:00 PM and you are standing on the steps of 221B Baker Street.  The sun is shining and a light breeze is blowing in off the Thames.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                       Score: 1400    2:33 pm ]
+
+Scotland Yard
+
+Searching the records of Scotland Yard you find that 3 convicts had recently been paroled.  These included Morris Hartford, Jake Salisbury, and Warren Thomas.  It was noted that all three were currently staying at the Dartmouth.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                  Score: 1400    2:53 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO IS THE SERIAL MURDER?
+
+jake salisbury
+
+ WHAT IS THE MOTIVE?
+
+revenge
+
+ WHAT DOES THE MESSAGE SAY?
+
+you are sentenced to die for your part in sending me to prison
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                   Score: 1500    2:53 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+16
+[ 221 B Baker Street                                  Score: 1500    1:02 pm ]
+
+221 B Baker Street
+
+        The Adventure of West Landings Ghost            by Michael W. Bayley
+
+Your morning starts with a visit from Henry Washburn, the owner and proprietor of the West Landing Inn.  'You just have to help me Mr. Holmes', he begs.  'The ghost is scaring all my clients away and if this continues I will lose the business', he tells you.
+
+Scotland Yard as of yet refuses to investigate a ghost, but Gregson tells you that Lestrade is looking into a possibly related item.
+
+        To help Washburn, you must find out:
+
+                        a) Who is the West Landing Ghost
+                        b) What does the ghost want.
+
+        The game is afoot!
+
+It is has just turned the hour of one as you walk out of your apartment on Baker Street.  You can still feel the weight of Mrs. Hudson's lunch as you walk down the steps.  The traffic is light for the time of day.  You are anxious to start the case.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                       Score: 1500    2:34 pm ]
+
+Scotland Yard
+
+Gregson tells you that Lestrade must have discovered something as he had burst out just several hours ago saying 'This time I'll beat you Mr. Holmes!'.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                  Score: 1500    2:54 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO IS THE WEST LANDING GHOST?
+
+joshua worms
+
+ WHAT DOES THE GHOST WANT?
+
+buried treasure
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                   Score: 1600    2:54 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+17
+[ 221 B Baker Street                                  Score: 1600    1:03 pm ]
+
+221 B Baker Street
+
+        The Case of the Vanishing Silver                by Michael W. Bayley
+
+Along with your midday tea, Mrs. Hudson brings you an envelope addressed to you.  You open it and discover that it is a letter from Sir Garth Gregory, president of the Bank of London.  The letter reads as follows:
+
+        To: Mr. Sherlock Holmes
+            221b Baker Street, London
+
+        Dear Mr. Holmes,
+
+Although we have never met, I feel I must seek your help based on your reputation.  This morning, after arriving at the bank, I opened the safe to find a recent shipment of silver bullion had disappeared.  The safe shows no signs of breaking into.  When an Inspector Lestrade from Scotland Yard arrived to investigate, he came to the conclusion that I must be guilty and has placed me under arrest.  I swear to you that I am completely innocent of this entire affair.  You are my last hope Mr. Holmes.  Please help me.
+
+                                                     Sir Garth Gregory
+
+        In order to help Mr. Gregory, you must find out:
+
+                        a) Who is the thief
+                        b) How was the silver was stolen
+
+        The game is afoot!
+
+It is has just turned the hour of one as you walk out of your apartment on Baker Street.  You can still feel the weight of Mrs. Hudson's lunch as you walk down the steps.  The traffic is light for the time of day.  You are anxious to start the case.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                       Score: 1600    2:35 pm ]
+
+Scotland Yard
+
+Gregson lets you see a clue that Lestrade found when he went to investigate at the bank.  It is a torn piece of cloth with the following message on it:
+
+        Method Clue (Part 1 of 3)
+
+        TV's Alice's boss.
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                  Score: 1600    2:55 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO IS THE THIEF?
+
+mark johnson
+
+ HOW WAS THE SILVER STOLEN?
+
+melted
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+y
+[y -> yes]
+[ 221B Baker Street                                   Score: 1700    2:55 pm ]
+
+221B Baker Street
+
+You need to select one of the following cases to solve.
+
+    1 - The Adventure of the Dead Inventor              by Michael W. Bayley
+    2 - The Adventure of the Missing Cuckoo             by Michael W. Bayley
+    3 - The Case of Murder in the Park                  by Michael W. Bayley
+    4 - The Adventure of the Vanishing Lady             by Michael W. Bayley
+    5 - The Case of the Vicious Viper                   by Michael W. Bayley
+    6 - The Adventure of the Missing Knife              by Michael W. Bayley
+    7 - The Adventure of the Mysterious Message         by Michael W. Bayley
+    8 - The Case of the Missing Rolls Royce             by Jim Vickonoff
+    9 - The Adventure of the Golden Coins               by Michael W. Bayley
+   10 - The Case of the Code Crossword                  by Michael W. Bayley
+   11 - The Case of the Crashed Cab                     by Jim Vickonoff
+   12 - The Silenced Maintenance Man                    by Jim Vickonoff
+   13 - The Case of the Jilted Jockey                   by Michael W. Bayley
+   14 - The Case of the Northern Cross                  by Michael W. Bayley
+   15 - The Case of the Dead Letter Murders             by Michael W. Bayley
+   16 - The Adventure of West Landings Ghost            by Michael W. Bayley
+   17 - The Case of the Vanishing Silver                by Michael W. Bayley
+   18 - The Case of the Last Alibi                      by Michael W. Bayley
+Enter the number of the case you wish to solve (1 to 18)
+
+18
+[ 221 B Baker Street                                  Score: 1700    1:02 pm ]
+221 B Baker Street
+        The Case of the Last Alibi                      by Michael W. Bayley
+
+Just after breakfast you are summoned to Hillerys home back behind her boutique.  'Ah Mr. Holmes, thank you for coming', she says. She then proceeds to tell you that last night she and her sister Scarlet had given a party.  Although she had to leave early, she understands that the party went on late into the night.  This morning Hillery returned from Essex to find her sister dead on the floor.
+
+In the middle of her story, Inspector Lestrade showed up with a warrant for the arrest of Hillery.  Before she was carted away she managed to slip you a piece of paper.  It reads as follows:
+
+        Part List
+        ---------
+
+        Food:   Pate de foie gras
+                Roast pheasant
+                Baked Potatoes
+                Strawberry Pie
+
+        Guests: John VanHorne                   Rita Coolidge
+                Joseph Phillips                 Robert Hastings
+                Mary Cotton                     Joan Hastings
+                John Wright                     Martha Gilbert
+
+After talking to Gregson, you find that the coroner places the time of death at between 2 and 3am.  He also tells you that things look grimm for your client as Lestrade is building quite a case and motive.
+
+        In order to help Hillery you must find out:
+
+                        a) Who is the murderer
+                        b) What weapon was used
+                        c) What was the motive
+
+        The game is afoot!
+
+The church clock on Hide Street chimes the hour of one as you exit your Baker Street abode.  The streets are all but empty as the rain continues to fall.  One look at Watson tells you that he will not enjoy this case.
+
+What now, Sherlock? walk to scotland_yard
+[ Scotland Yard                                       Score: 1700    2:33 pm ]
+
+Scotland Yard
+
+        There are no clues here.
+
+However, you do notice a crumpled piece of paper.  You pick up the paper and read --
+
+This game was created using the "Master's Edition" of the Adventure Game Toolkit (AGT).  The "Master's Edition" is the long-awaited and long-promised version 2.0 of AGT and represents the response to over five years of AGT user's requests for improvements and additional capabilities and features.
+
+The MASTER'S EDITION of ADVENTURE GAME TOOLKIT is designed to allow a game designer/writer to create and play his/her own high-quality text adventure games with optional graphic illustrations, sound effects and music.  Once created, these adventure games can be shared with and enjoyed by others -- even if they do not have a copy of the Adventure Game Toolkit themselves.
+
+FEATURES OF MASTER'S EDITION OF THE ADVENTURE GAME TOOLKIT
+
+The Master's Edition of AGT has a number of features that make it the most comprehensive text adventure game creation product currently available.  Some of these key features are:
+
+   *     Default "look-and-feel" of Infocom adventure games with similar
+         screen layout and standard vocabulary and routines.
+
+   *     Large standard vocabulary with potential to define many more words
+         unique to a specific adventure.  Typical games can have a vocabulary
+         of 1000 words or more.
+
+   *     Sophisticated parser that can understand (1) complex input commands
+         including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound
+         commands separated by AND or THEN or punctuation symbols, and (3)
+         commands addressed to characters within the game.  Here are a few
+         examples of commands AGT can handle with ease:
+
+              GET THE FLASH LIGHT AND THEN SWITCH IT ON
+              PUT ON THE CLOAK, THEN EXAMINE IT; READ ITS LABEL
+              PLACE THE GREEN ROCK AND THE SMALL PEBBLE BEHIND THE TREE
+              ENTER THE HOUSE; GET ALL; EXIT; SOUTH; SOUTH THEN DOWN
+              SULU, SET A COURSE FOR ALPHA 14
+              SCOTTY, BEAM DOWN A TRICORDER AND THE QWERTY MODULE
+              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH
+                   THE BRASS KEY AND THEN LEAVE
+
+   *     Function and cursor keys predefined to input frequently used commands
+         and move directions.  Function keys may also be redefined to input
+         frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE
+         TO BABY.
+
+   *     An OOPS feature that allows you to edit/correct your input commands.
+
+   *     SCRIPT and UNSCRIPT commands to echo game output to printer.
+
+   *     Optional graphic illustrations using PCX formatted pictures for
+         display on CGA, EGA or VGA screens.  The PCX format is the most
+         widely available of any picture format and is supported by most PAINT
+         and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is
+         available.
+
+   *     Optional animation using FLI files (produced by Autodesk Animator,
+         Animator Pro, 3D-Studio, PC-Animate, StrataVision 3D and other
+         animation packages) that can be displayed on VGA screens (only).  The
+         FLI format is the most widely used animation format.  Plus -- a great
+         deal of FLI animation "clip-art" is available.
+
+   *     Optional music and sound effects that can be played in the
+         "background" during the game.  These sound effects can either use the
+         PC's internal speaker or use an AdLib or SoundBlaster (or compatible)
+         "sound card" (if one is available).
+
+   *     Optional user-definable "look-and-feel" interface including a
+         menu-driven player input option that displays feasible commands for
+         the player to pick from.
+
+   *     Optional "pop-up" hints available when the <Alt> and <h> keys are
+         pressed at the same time.
+
+   *     Optional fonts (EGA and VGA monitors only) that can be changed to
+         suit the needs of the game.  The Master's Edition comes with over
+         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a
+         Font Editor is provided that allows you to create your own unique
+         fonts.
+
+   *     Totally "backward" compatible with all previous versions of AGT.
+
+WHAT THE REVIEWERS HAVE SAID ABOUT THE ADVENTURE GAME TOOLKIT
+
+"Using the Adventure Game Toolkit, anyone with an ounce of imagination can create a text adventure game ... similar in layout and sophistication to those made by Infocom and other commercial developers."
+
+        -- Donald B. Trivette in PC Magazine
+
+"The Adventure Game Toolkit (AGT) acts as a compiler which allows for creating remarkably complex and sophisticated games in a fairly simple way .... AGT's parser reminds me of Infocom's."
+
+        -- Scorpia in Computer Gaming World
+
+"If you have ever wondered what it is like to create your own adventure games, but didn't have the programming knowledge to do it, this product is for you .... The process is easy ... and you'll have hours of fun doing it."
+
+        -- Resul DeMaria in Public Domain Software & Shareware
+
+"The Adventure Game Toolkit from Softworks ... provides all the tools you need to build your own text based adventure games .... The Adventure Game Toolkit is an extremely powerful development package."
+
+        -- Bob Napp in "Big Blue Disk"
+
+The Adventure & Strategy Club (of England) recently awarded the Adventure Game Toolkit its Golden Chalice award.
+
+DIFFERENCES BETWEEN THE CLASSIC EDITION AND THE MASTER'S EDITION OF AGT
+
+The "Classic Edition" (i.e., the normal/old/regular version) of AGT is very simple to use and can be used by programming novices or even by non-programmer's to create very professional text adventures similar to those from firms like Infocom.  Versions of the "Classic Edition" are available for IBM, Macintosh, Atari ST and Amiga computers and games created on any of these computers can be re-compiled and played on any of the other computers.  The Classic Edition is still supported and available from Softworks as Shareware for only $20 (or $40 including a 223 page printed manual with lots and lots of detailed examples).
+
+The "Master's Edition" contains all the features and capabilities of the "Classic Edition" plus a whole lot more.  It is totally compatible with the Classic Edition and games originally developed for the Classic Edition can be easily converted to and used with the Master's Edition.  The Master's Edition is available only for IBM (or compatible) computers.  The Master's Edition is aimed at the more sophisticated and experienced programmer/game designer.  The Master's Edition allows you to create games that are approximately twice as large as those possible using the Classic Edition.  Plus, your games can have optional graphic illustrations, sound effects, music, "pop-up" hints, unique fonts (EGA or VGA screens only), and a customizeable "look-and-feel" user interface including a menu-driven player input option.
+
+The Master's Edition is available from Softworks for only $50.  This price includes the cost of six ZIPped disks with over 5 megabytes of goodies including complete documentation on disk, a bunch of game creation utilities, several brand new sample games including the complete AGT source code to:
+
+    *    HUMONGOUS CAVE (believed to be the largest text adventure game
+         available on any microcomputer).  Based on the "Colassal Cave"
+         adventure, but expanded to 1000 points, 300 locations, hundreds of
+         objects, elves and other creatures, treasures and puzzles.
+
+    *    HURRY! HURRY! HURRY! -- an illustrated, musical text adventure about
+         a mystery in a traveling circus with all of the game's related font,
+         music, sound effects and pictures files.
+
+    *    SHERLOCK HOLMES -- a very unusual, menu-driven adventure where you
+         play the famous detective and try to solve a total of 18 separate
+         cases.  This adventure illustrates the Master's Edition's vastly
+         improved capability to handle questions and answers -- making it a
+         great way to develop tutorials or other computer-aided instruction
+         applications or games.
+
+    *    BRAINSCAPE -- an adventure that takes place inside the brain similar
+         to the novels (and movie) by Isaac Asimov "Fantastic Voyage" and
+         "Fantastic Voyage II: Destination Brain".
+
+    *    SQUYNCH -- a classic adventure in-the-style-of-Infocom in which you
+         challenge the evils and mysteries of the Land of Squynch. Very clever!
+
+    *    PORK -- a parody of the Infocom ZORK series of adventures.  If
+         you were frustrated by ZORK, play PORK and enjoy the sweet fruits of
+         revenge.
+
+    *    ADVENTURELAND and PIRATE'S ADVENTURE -- two true classic games by
+         Scott Adams converted to AGT.  See how a real master of the genre
+         does his magic!
+
+WHICH VERSION IS RIGHT FOR YOU?
+
+If you are a "power" gamer/programmer and know that you can use (or need) the full power of the Master's Edition, then by all means -- get the Master's Edition.  If you have less experience with programming or game design, then you should probably start with the Classic Edition.  If you select the Classic Edition, you can always upgrade later when you need the full power of the Master's Edition -- for a special "registered AGT user" upgrade price of only $35.
+
+To order either the Classic Edition or the Master's Edition, just write or call:
+
+    Softworks
+    43064 Via Moraga
+    Mission San Jose, California  94539
+
+VISA or MasterCard accepted for telephone orders (510) 659-0533   6:00 PM to 9:00 PM -- PST only!
+
+To get a printed order form, just enter the COMMAND: PRINT FORM
+
+Softworks is a member of the Association of Shareware Professionals -- your guarantee of quality in shareware software.
+
+                            ┌─────────┐
+                      ┌─────┴───┐     │              (tm)
+                   ───│         │O    │───────────────────
+                      │   ┌─────┴╨──┐ │   Association of
+                      │   │         ├─┘   Shareware
+                      └───┤    O    │     Professionals
+                   ───────│    ║    │─────────────────────
+                          └────╨────┘     MEMBER
+
+What now, Sherlock? walk to 221b
+[ 221 B Baker Street                                  Score: 1700    2:53 pm ]
+
+221 B Baker Street
+
+As you walk in to your apartments at 221B Baker St. Mrs. Hudson meets you at the door.  'Oh Mr. Holmes!  The Inspector from Scotland Yard arrived here just a few minutes ago.  He is waiting for you in your rooms'.
+
+After walking up the steps, you enter to find Lestrade sitting in one of your easy chair.  'Well Holmes', he says, 'so you think you've solved the case. Well then...
+ WHO IS THE MURDERER?
+
+john wright
+
+ WHAT WEAPON WAS USED?
+
+stole
+
+ WHAT IS THE MOTIVE?
+
+rejected proposal
+'By God!', exclaims Lestrade, 'Mr. Holmes I don't know how you continue to solve these crimes'.  He gets up and walks to the door.  Just as he is about to leave, you say 'Why Inspector, I thought you knew.  It's elementary my friend, it's elementary'.
+
+The Inspector leaves and you settle down by the open window and begin to play your violin.
+
+ WOULD YOU LIKE TO REVIEW THE SOLUTION OF THE CASE?
+
+n
+
+ WOULD YOU LIKE TO CRACK ANOTHER CASE?
+
+n
+[ 221 B Baker Street                                  Score: 1800    2:53 pm ]
+Your score is 1800 (out of 1800 possible). You have visited 4 locations.
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

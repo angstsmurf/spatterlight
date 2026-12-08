@@ -1,0 +1,427 @@
+
+i
+exam boots
+exam leggings
+n
+n
+nw
+exam giant
+get rope
+n
+exam armour
+get umbrella
+exam it
+e
+exam bed
+get blanket
+w
+n
+exam carpet
+exam tapestry
+u
+w
+n
+exam books
+s
+e
+s
+throw blanket over dog
+open wardrobe
+get cloak and book
+exam book
+exam cloak
+exam pocket
+get biscuits
+give biscuits to dog
+wear cloak
+n
+e
+exam table
+open drawer
+look
+get key
+w
+d
+e
+get torch
+w
+s
+s
+s
+s
+e
+e
+exam sign
+read it
+get hammer
+exam lake
+exam stones
+w
+w
+s
+exam tree
+exam branch
+tie rope to branch
+climb rope
+untie rope
+e
+n
+tie rope to stalagmite
+s
+w
+w
+exam boulders
+get rock
+e
+get branch
+e
+n
+climb rope
+n
+n
+s
+w
+s
+exam wall
+hit wall with hammer
+drop hammer
+w
+wait
+give branch to dragon
+drop branch
+get brown marble
+e
+n
+e
+e
+exam cave
+u
+n
+w
+exam boat
+enter it
+raise sail
+n
+w
+w
+lower sail
+w
+dig gravel
+get green marble
+e
+raise sail
+e
+e
+e
+n
+n
+lower sail
+n
+u
+exam carving
+exam carving
+d
+s
+raise sail
+s
+e
+e
+open umbrella
+again
+drop umbrella
+exam door
+unlock it
+drop key
+w
+exam sack
+pull it
+get ring
+exam it
+wear it
+u
+s
+s
+wait
+n
+w
+w
+wait
+exam flag
+s
+wait
+remove boots
+drop them
+drop torch
+swim
+exam dog
+exam grille
+exam room
+exam shield
+get it
+get box
+out
+get boots
+wear them
+get torch
+exam box
+exam depression
+put ring in depression
+s
+e
+e
+n
+n
+nw
+n
+e
+e
+exam wall
+scrape mortar
+get small box
+exam it
+open it
+get purple marble
+get paper
+exam it
+read it
+drop small box
+w
+w
+n
+wear hood
+w
+wait
+wait
+wait
+wait
+wait
+light torch
+e
+u
+n
+exam giant
+get axe
+exam it
+s
+d
+s
+w
+n
+exam door
+exam panel
+put red marble in hole
+put blue marble in hole
+put black marble in hole
+put brown marble in hole
+put purple marble in hole
+put green marble in hole
+drop box
+e
+exam armour
+get it
+w
+s
+e
+n
+e
+n
+get hourglass
+exam it
+s
+w
+w
+exam cupboard
+open it
+exam desk
+exam inkwell
+get pen
+exam it
+put pen in inkwell
+w
+d
+e
+get bottle
+w
+w
+w
+chop brambles with axe
+s
+s
+s
+get plank
+n
+w
+w
+wait
+wear armour
+wait
+nw
+y
+
+e
+e
+e
+exam bust
+push it
+w
+w
+s
+s
+exam harpsichord
+open it
+get cymbals
+drop them
+get trumpet
+drop it
+open harpsichord
+look
+get ornate key
+get harp
+n
+w
+w
+exam pictures
+w
+s
+s
+put plank over water
+s
+get gloves
+n
+get plank
+n
+e
+e
+remove armour
+drop it
+n
+exam books
+get scroll
+read it
+u
+put plank over gap
+n
+d
+n
+wait
+exam crystal
+play harp
+drop harp
+get whistle
+s
+read sign
+s
+blow whistle
+e
+exam statue
+cast flesh at statue
+exam woman
+w
+s
+s
+wait
+get armour
+nw
+u
+w
+turn hourglass
+get glass key
+wait
+e
+d
+se
+nw
+se
+nw
+w
+push sideboard
+s
+exam red light
+examine blue bottle
+drink potion
+s
+exam haze
+examine red vial
+drink liquid
+s
+s
+get shield
+open grille
+s
+s
+e
+e
+e
+e
+wait
+e
+unlock door
+drop ornate key
+n
+n
+n
+d
+n
+exam statue
+pull staff
+e
+wear gloves
+wear net
+get scroll
+exam scroll
+read it
+w
+w
+n
+exam picture
+get spike
+s
+e
+n
+n
+wedge door
+n
+drop axe
+drop rock
+i
+drop cymbals
+drop hourglass
+get plaque
+exam it
+s
+s
+s
+w
+exam table
+d
+jump
+cast nimbus
+
+w
+dip plaque
+u
+wait
+exam plaque
+read it
+e
+say oklib
+give ring to hand
+blow horn
+wait
+wait
+wait
+n
+wait
+wait
+wait
+wait
+reflect bolt
+unlock door
+give whistle to oklib
+get staff
+e
+wait
+wait
+touch mirror with staff
+
+q

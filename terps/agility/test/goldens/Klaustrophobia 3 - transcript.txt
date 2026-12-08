@@ -1,0 +1,37 @@
+
+Loading game...
+
+                         KLAUSTROPHOBIA - PART III
+                                     or
+                    It's that Ol' Deja Vu All Over Again
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+[ Restoration Room                                        Score: 0  Moves: 0 ]
+In order to resume your game where you stopped before Intermission, type
+                          RESTORE
+
+                Do not change Drive or Directory
+              Use the name START3 to restore the file
+
+To continue a saved game from Part III - RESTORE the desired file.
+
+> look
+[ Restoration Room                                        Score: 0  Moves: 1 ]
+In order to resume your game where you stopped before Intermission, type
+                          RESTORE
+
+                Do not change Drive or Directory
+              Use the name START3 to restore the file
+
+To continue a saved game from Part III - RESTORE the desired file.
+
+> 
+<end of input>

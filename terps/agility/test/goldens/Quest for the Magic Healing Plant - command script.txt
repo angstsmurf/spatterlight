@@ -1,0 +1,57 @@
+
+
+out
+se
+s
+w
+get knife
+e
+n
+nw
+n
+e
+e
+e
+kill orc with knife
+e
+w
+w
+w
+w
+w
+nw
+n
+n
+enter
+search
+get coin
+out
+w
+w
+w
+search fire
+get note
+read note
+se
+e
+e
+s
+e
+put coin in fountain
+get flute
+w
+w
+w
+w
+play flute
+enter
+get clover
+e
+e
+e
+e
+se
+se
+in
+feed clover to crystal
+q

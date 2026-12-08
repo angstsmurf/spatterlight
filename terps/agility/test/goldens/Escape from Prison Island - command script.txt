@@ -1,0 +1,128 @@
+
+
+se
+sw
+sw
+roll stone
+get shovel
+get map
+e
+se
+e
+ne
+get fish
+e
+dig
+get book
+n
+give book to man
+y
+sw
+w
+sw
+w
+dig
+get book
+n
+give book to woman
+y
+ne
+e
+ne
+e
+dig
+get book
+n
+give book to man
+y
+feed cat
+get ticket
+get cat
+sw
+w
+sw
+sw
+sw
+dig
+get book
+n
+give book to man
+y
+s
+se
+s
+e
+s
+dig
+get book
+n
+give book to woman
+y
+n
+n
+n
+get stick
+n
+n
+dig
+get book
+n
+give book to man
+y
+s
+se
+se
+se
+s
+dig
+get book
+n
+give book to woman
+y
+sw
+w
+philip
+give ticket to man
+y
+d
+s
+light stick
+e
+e
+s
+s
+s
+e
+e
+e
+e
+e
+read door
+hal
+e
+s
+get favourite book
+open book
+read note
+put book on shelf
+get rocket
+n
+w
+w
+w
+w
+w
+w
+n
+n
+n
+w
+w
+n
+u
+n
+ne
+fill rocket
+wear rocket
+start rocket
+q

@@ -1,0 +1,32 @@
+
+
+# Shareware release: entering the south Hallway (room 21) ends the game
+x shuttle
+get flashlight
+turn flashlight
+n
+n
+w
+get clip
+e
+e
+d
+e
+s
+w
+get screwdriver
+e
+e
+get crowbar
+s
+e
+d
+get lantern
+e
+press up button
+n
+open crate
+get bottle
+s
+s
+quit

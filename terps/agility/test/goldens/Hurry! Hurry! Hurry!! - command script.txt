@@ -1,0 +1,232 @@
+
+
+s
+s
+view sky
+e
+view sky
+e
+view sky
+n
+u
+view sky
+d
+n
+u
+view sky
+d
+e
+view sky
+s
+view sky
+s
+view sky
+e
+view rocks
+n
+view sky
+n
+e
+e
+s
+u
+view sky
+d
+n
+w
+n
+show pass
+open wallet
+view money
+e
+get slingshot
+w
+w
+examine cage
+get pole
+w
+e
+w
+e
+e
+n
+w
+push bell
+unlock door with card
+
+open right pocket
+get foot
+examine foot
+open left pocket
+get key
+unlock desk with iron key
+open desk
+get diary
+read diary
+read diary
+drop argot book
+get book
+get argot book
+drop hint book
+view rare book
+w
+open drawer
+get painting
+view painting
+s
+get bottle
+drink bottle
+n
+e
+e
+e
+e
+e
+n
+n
+give bear to tina
+get wooden chair
+s
+s
+s
+get sword
+n
+w
+w
+s
+s
+s
+cut tree with sword
+throw stick
+n
+show pass
+n
+n
+n
+n
+watch ring-master
+
+watch diver
+
+drop rare book
+drop foot
+drop iron key
+drop diary
+drop dali painting
+drop bottle
+drop teddy bear
+drop loose keys
+watch casper
+
+watch mindy
+
+e
+watch clown
+w
+examine walker
+
+
+crawl under bleachers
+get trash
+cut tent with sword
+s
+w
+w
+drop chair
+stand on chair
+climb ladder
+w
+w
+w
+w
+w
+w
+get tapestry
+e
+e
+e
+e
+e
+e
+drop pole
+d
+w
+w
+get bucket
+get bucket
+w
+crawl under bleachers
+cut tent with sword
+open trunk with brass key
+get renoir painting
+get suit
+wear suit
+n
+e
+e
+n
+n
+get meat
+s
+s
+e
+e
+e
+n
+examine trailer
+climb ladder
+examine sheets
+examine sheets
+climb ladder
+out
+s
+w
+w
+w
+w
+s
+s
+s
+s
+s
+s
+s
+w
+z
+open cage
+drop meat
+examine straw
+open cage
+w
+drop bucket
+e
+e
+n
+n
+show ticket
+e
+w
+show ticket
+get feather
+e
+s
+s
+w
+w
+climb tree
+examine giraffe
+look
+d
+e
+e
+s
+s
+w
+s
+s
+cut rocks with sword
+get pebbles
+view sky
+fire slingshot at balloon
+handcuff boffo
+

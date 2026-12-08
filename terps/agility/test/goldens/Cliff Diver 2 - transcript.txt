@@ -1,0 +1,1980 @@
+
+Loading game...
+
+                   +------------------------------------+
+                   | Cliff Diver: Investigator For Hire |
+                   |                                    |
+                   | ·∙·∙· Purchased Sight Unseen ·∙·∙· |
+                   |                                    |
+                   |  Adventure Data Copyright(c) 1992  |
+                   |  Adventure Author: Patrick Farley  |
+                   +------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+  Cliff Diver: 681 Market St.  Rm. 210  San Francisco, Calif.  Tue:  5/16/1989
+
+Contrary to popular belief, the life of a private investigator is not one of hot cars, flying bullets, and loose women. The notion that private I's spend their afternoons sitting behind a desk waiting for a case to saunter through their door is about as transparent as a hooker's nightgown. When I wasn't on the streets following a criminal lead, I'd be in some midtown office following a financial lead. Lately the advice I'd been getting hadn't exactly been granting me favorable returns, and I had to change my strategy from combined investments covering many fields to single investments offering predictable, albeit negligible (and, more often, near non-existant) financial returns.
+
+While dining at one of the city's popular downtown establishments, I learned that even a meager investment in art yields favorable returns. Investigating this tip, I found myself amid several dozen investors in a large gallery and auction house over in the Potrero District. Proceeds went to a local orphanage that needed, amoung other items, a new water heater. While browsing amid various works by various artists, I kept my private investigative ears open. Across a room loaded with art enthusiasts I caught the sounds of an argument that was beginning to heat up to a degree just this side of rapid boiling. The owner of the auction house was desperately trying to maintain a level of argumentative decorum while a woman in a light-blue skirt and hat was making her case known not only to him but to an entire gallery full of onlookers...
+
+"Madam, if you--  ...  if you will please--  ...  Madam, let me explain--" "Let you explain, or let Valeux explain through you?  Explain to me how my sister's final work was purchased by that Parisian parasite after I busted three pairs of shoes running around this city to get an injunction against him and his chain of cheap, cut-rate galleries!"
+
+"Madam, Monsieur Valeux was within his rights to purchase the pictures and claim the possession of Madam Cynthia's Certificates of Authenticity--" " --claim?!  Are we talking about Dennis Valeux, the man who's plans for a fourth gallery - fifty-third in a pile of sixty - were passed just seconds before the building deadline expired?  That Dennis Valeux?  Sir, you and I both know Valeux ordered his men to steal those Certificates so that he--"
+
+" HE!!  Monsieur Valeux claimed the Certificates as new owner of the work, and, as the owner, was free to do whatever he wished to do with the... the Certificates, as well as your sister's -- Madam Cynthia's... paintings." The woman was preparing her second round of verbal armament, but never fired a shot as the owner threw up his hands and hurried away to begin the already late auction. I took his timely departure as my cue to make my introduction. I suggested we depart to an atmosphere less artistic than the auction house. Sid Bergman's Coffee Shop was less than two blocks away and open 24-hours.
+
+A slice of Mrs. Bergman's chocolate chip pie was enough to effectively place the young lady's battle plans on standby for a moment. Two decafs calmed her down to a point where we could discuss problems. Beverly Skapes was the sister of Cynthia Skapes, a talented woman who had won exceptionally high award from the artistic society by producing incredible paintings despite the fact that she was blind. Drawing upon fleeting images she had saved before losing her sight, Cynthia produced artistic works that described the powerful ocean in breathtakingly beautiful and highly accurate detail.
+
+Cynthia worked daily at her studio until several years ago when Beverly discovered her at her easel; the long and tapered handle of a fine point paintbrush plunged deep into her back. Throughout the investigation and the court battles regarding Cynthia's will, Beverly pressed accusations toward Valeux, who's lawyers dodged her charges like a swordsman dealing with a green fencing student. I spoke in a slow, relaxed tone so as not to upset the woman...
+
+   "You suspect Valeux was somehow connected with, ah-  your sister's death?"
+
+Beverly looked up as her train of thought was shifted onto another track. As I quietly stirred my coffee she shifted gears and went on about Valeux...
+
+Valeux stepped into Cynthia's picture two years before her death, interested in her paintings and wanting to exhibit them. Poor Cynthia, confused, turned to her sister for answers. Beverly decided to manage Cynthia's interests. It didn't take her long to discover Dennis Valeux's artistic interests.
+
+Beverly explained how Cynthia had accepted an invitation to stay at Valeux's Richmond District mansion. Valeux told Cynthia about his world-wide dealings and that he only attended odd cocktail parties at the mansion before setting off on another world tour. He had an upstairs suite hastily converted into a studio for Cynthia. She could use the quiet tranquility to produce her work. Valeux saw to it that the atmosphere was very quiet and very tranquil. Cynthia was just beginning work on the final picture in her "Seasonal Shore" series when Dennis returned. Dennis was so taken with the first three paintings, he asked - more like begged - Cynthia to step up her work. This wasn't taken well by Cynthia, who placed a sobbing call to her sister. One evening, while Dennis was out, Beverly went to the mansion and removed her sister and her artwork. She drove Cynthia out of San Francisco to a small studio apartment in Davenport. Within a week Cynthia regained her composure and returned to her brush. Beverly returned to the Bay Area, confidant that Cynthia could take care of herself. A year later she made a holiday visit to Davenport and discovered that both Cynthia's life and her artwork had been taken from her.
+
+For the first time I took a sip of the coffee that had been sitting in front of me. As I reached for a lo-cal sweetener, I asked Beverly what I could do.
+
+Beverly explained that two months after the trial, an attorney contacted her regarding Cynthia's will. Cynthia had re-written her will a month before she was murdered, and in it she requested that Beverly look after her studio and paintings and that she contact the court to keep Valeux from ever purchasing or displaying her work, especially her final work, "A Year Of Coastlines"; a collective featuring four different coastlines during the different seasons.
+
+"All of Cynthia's files had been taken along with her paintings - the room looked like it had been hit by a twister. Whoever did this didn't find the note Cynthia left me. It was in a place only two sisters would know about. I was able to get it just seconds before the police arrived. Here it is."
+
+       ┌─────────────────────────────────────────────────────────────────┐
+       │                                                                 │
+       │ NUEN GLAND FIN IS HES SERI ES4 OCEAN SAR ENOWLABE LED SAFECOMBO │
+       │                                                                 │
+       │ PUNC HEDS OMY PUBLIC WILLREAD ITFINALDIGIT WILLBE READINPRIVATE │
+       │                                                                 │
+       │ YOUMU STREQUEST TIM EOF DAY FRO MAMILITARY OFFICE RLOVE CSKAPES │
+       │                                                                 │
+       └─────────────────────────────────────────────────────────────────┘
+
+"As far as I can guess, Cynthia completed the coastlines, recorded them on the Artists' Certificates, then labeled them. I don't know what safe combo means, but it must have something to do with the four paintings and Dennis Valeux. Cynthia must have stumbled onto something, never having the chance to tell me what she had found. You must help me, Mr. Diver. You must prove that Valeux has the paintings and the Certificates and discover the secret Cynthia learned. With your help I can hang Valeux out for public display."
+
+I created a small coffee stain masterpiece as I slammed my cup down onto the table. I rose up slightly as I attempted to regain my bearings...
+
+"Hold on a second, sister. You want me to go out there, waltz into four of the city's largest galleries and waltz back out with four paintings tucked under my arms?  Buying hot artwork isn't exactly something I do everyday!"
+
+"Don't be silly!  I don't want the paintings. I want proof that Valeux has them and is selling them without authorization. I want you to get a photograph of each of the Certificates. That, along with whatever you can uncover about Cynthia's murder, will be more than enough in a court of law."
+
+Beverly took hold of my hand and looked at me with those big eyes you see in paintings of homeless cats sitting in the rubble of a burned-out building. I turned away and looked out the window. I needed a moment to figure this out.
+
+  Okay ... that was long enough. I turned back and quietly nodded at Beverly.
+
+I chugged the last of my coffee and banana cream pie, slipping a five dollar bill and some loose change under the plate. We left Sid to clean-up and made our way over to my Market Street office. I had some things to pick up before I set out on this most "artistic" adventure. Beverly agreed to remain at the office, with the understanding that she wasn't to tidy anything up.
+
+I rushed downstairs, ran around the corner and boarded a bus. I had no idea what I was looking for, but I had a good idea where to start looking...
+
+[Press any key...]
+
+[ MARIPOSA      ═      MARIPOSA                           Score: 0  Moves: 0 ]
+
+MARIPOSA      ═      MARIPOSA
+
+I'm facing Mariposa. Alabama is to the west. Florida is off to the east. Dennis Valeux's Art Warehouse is north.
+
+Let me describe these sidewalk streetsigns...  In the middle of each sign is a symbol (╔ ═ ╗ ║ ╚ or ╝). At each end of the sign is a streetname (ex ALABAMA). If the symbol is a (═) or a (║) the streetname will be the same on both ends, since it's a single street. The other four symbols indicate intersections. Ok?
+
+   There's a Rt-104 bus (parked at the curb)
+
+Now what? north
+[ Warehouse            DISPATCH                           Score: 0  Moves: 1 ]
+
+Warehouse            DISPATCH
+
+Warehouse shipping orders are sent from Valeux, through the warehouse office, to this area. Here they're recorded and passed on to the crews who distribute the valuable artwork to Dennis' many galleries.
+
+(inside a building streetsigns don't apply, but I'll still try to describe the
+ layout of the building for you. Generally, the format will the name of build-
+ ing and the area you're in. This (█) means you're in an office or room. Ok?)
+
+There's what looks like a shipping notice The Shipping Foreman is standing over by the west wall
+
+Now what? northeast
+[ Warehouse                  SE                           Score: 0  Moves: 2 ]
+
+Warehouse                  SE
+
+I'm east of the dispatch area, with a doorway to the southeast. From here I can enter the dispatch area( southwest ) or cross it( west ). I can also step out into the center of the warehouse( northwest ).
+
+One other route( north ) crosses a storage area for a marble fountain and its grey stone and ceramic tile enclosure. The overhead lights have been turned off, making it darker here than it is out in the center of the warehouse.
+
+Now what? north
+[ Warehouse                  NE                           Score: 0  Moves: 3 ]
+
+Warehouse                  NE
+
+I'm east of an open storage area, with a doorway to the northeast. From here I can step into the open area( northwest ) or cut across it( west ). I can also step out into the center of the warehouse( southwest ).
+
+One other route( south ) crosses a storage area for a marble fountain and its grey stone and ceramic tile enclosure. The overhead lights have been turned off, making it darker here than it is out in the center of the warehouse.
+
+Now what? northeast
+[ Warehouse     █        Office                           Score: 0  Moves: 4 ]
+
+Warehouse     █        Office
+
+I'm inside the main office of Dennis Valeux's warehouse. Wow, what a pig sty.
+Four huge galleries displaying beautiful works of art, and his warehouse staff
+has to work in these conditions. I've seen pictures of prison farms that pro-
+vided better surroundings than this. I wouldn't sit down without a seat cover.
+   There's a brown desk (along that north wall)
+      The desk has a matching brown drawer
+   A Siberian Malamute looks up at me
+
+Now what? open the drawer
+[ Warehouse     █        Office                           Score: 0  Moves: 5 ]
+The brown drawer is now open.
+Inside, you see the following:
+   There's what appears to be a piece of yellow paper
+   There's what looks like a jar of gourmet caviar
+
+Now what? examine the drawer
+[ Warehouse     █        Office                           Score: 0  Moves: 6 ]
+I see nothing unusual about it.
+Which contains:
+   There's what appears to be a piece of yellow paper
+   There's what looks like a jar of gourmet caviar
+
+Now what? get the paper
+[ Warehouse     █        Office                           Score: 0  Moves: 7 ]
+Ok ... so I reach over and get the yellow paper (sigh...)
+
+Now what? get the caviar
+[ Warehouse     █        Office                           Score: 0  Moves: 8 ]
+Ok ... so I reach over and get the gourmet caviar (sigh...)
+
+Now what? close the drawer
+[ Warehouse     █        Office                           Score: 0  Moves: 9 ]
+The brown drawer is now closed.
+
+Now what? examine the malamute
+[ Warehouse     █        Office                         Score: 10  Moves: 10 ]
+Sonia (that's what it says on her collar) has high contrast markings in her facial fur (they highlight her cheekbones and the back edges of her muzzle). These dog's faces seem to form a natural kind of smile when they look up at you. She looks like she just came in from an exhusting Alaskan sled run.
+
+Now what? southwest
+[ Warehouse                  NE                         Score: 10  Moves: 11 ]
+
+Warehouse                  NE
+
+I'm east of an open storage area, with a doorway to the northeast. From here I can step into the open area( northwest ) or cut across it( west ). I can also step out into the center of the warehouse( southwest ).
+
+One other route( south ) crosses a storage area for a marble fountain and its
+grey stone and ceramic tile enclosure. The overhead lights have been turned
+off, making it darker here than it is out in the center of the warehouse.
+   Sonia walks over and sits down beside me
+
+Now what? southwest
+[ Warehouse            (Center)                         Score: 10  Moves: 12 ]
+
+Warehouse            (Center)
+
+I'm in the center of the warehouse, under a huge skylight. There's not a cloud
+in the sky this afternoon and the sun is directly overhead, shining down onto
+me and everything around me.
+   Sonia walks over and sits down beside me
+    The Foreman has moved around in front of me
+
+Now what? look
+The Shipping Foreman steps around in front of me, pointing down at Sonia...
+
+  "Hey you, where do think you're going with my dog?  Sonia, get over here!"
+
+Sonia looks over at him, then at me, then back at him, refusing to move. The Foreman's in a foul mood over something and doesn't appear to be willing to discuss things. I have to get going, but with him standing there, I can't get by. Barbera could take him, but I don't know how Sonia would handle it...
+
+ WELL, YES OR NO. SHOULD CLIFF FIRE?
+
+no
+The sight of Barbera is enough to make him back off and let Sonia and I leave, which is just what we do. I slip Barbera back into her holster and take off for the Mariposa Street entrance while Sonia, looking back, follows behind me.
+
+[Press any key...]
+
+[ Warehouse            DISPATCH                         Score: 60  Moves: 13 ]
+
+Warehouse            DISPATCH
+
+Warehouse shipping orders are sent from Valeux, through the warehouse office, to this area. Here they're recorded and passed on to the crews who distribute the valuable artwork to Dennis' many galleries.
+
+(inside a building streetsigns don't apply, but I'll still try to describe the
+ layout of the building for you. Generally, the format will the name of build-
+ ing and the area you're in. This (█) means you're in an office or room. Ok?)
+
+There's what looks like a shipping notice Sonia walks over and sits down beside me
+
+Now what? get the notice
+[ Warehouse            DISPATCH                         Score: 60  Moves: 14 ]
+Ok ... so I reach over and get the shipping notice (sigh...)
+
+Now what? south
+[ MARIPOSA      ═      MARIPOSA                         Score: 60  Moves: 15 ]
+
+MARIPOSA      ═      MARIPOSA
+
+I'm facing Mariposa. Alabama is to the west. Florida is off to the east. Dennis Valeux's Art Warehouse is north.
+
+Let me describe these sidewalk streetsigns...  In the middle of each sign is a symbol (╔ ═ ╗ ║ ╚ or ╝). At each end of the sign is a streetname (ex ALABAMA). If the symbol is a (═) or a (║) the streetname will be the same on both ends, since it's a single street. The other four symbols indicate intersections. Ok?
+
+There's a Rt-104 bus (parked at the curb) Sonia walks over and sits down beside me
+
+Now what? east
+[ MARIPOSA       ╝      FLORIDA                         Score: 60  Moves: 16 ]
+
+MARIPOSA       ╝      FLORIDA
+
+I'm at the corner of Mariposa( west ) and Florida( north ).
+
+Somebody forgot his copy of the Chronicle. Too late now, the wind has picked
+it up and blown it down the street. A Datebook article reported an accident
+involving Michelle Pfeiffer down in Monterey. The article reported that, "the
+area in which Miss Pfeiffer was injured is most scenic." Yeah ... I'll bet!
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ FLORIDA        ║      FLORIDA                         Score: 60  Moves: 17 ]
+
+FLORIDA        ║      FLORIDA
+
+I'm facing Florida. 17th is off to the north. Mariposa is to the south.
+   There's a Rt-97 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? board the bus
+
+Flashing my open wallet to the bus driver, I quickly head for an empty seat. The driver put his hand on my arm, clearing his throat...
+
+ "I bank at First San Francisco Security too, Diver. Now would you mind show-
+  ing me your Muni pass?"
+
+I flip the plastic sleeve to one side and show the driver my pass.
+          --- HIT ANY KEY ---
+
+s
+[ ANNIE        ║          ANNIE                         Score: 65  Moves: 18 ]
+Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
+
+ANNIE        ║          ANNIE
+
+I'm facing Annie. Stevenson is to the north. Market is off to the south.
+   There's a Rt-45 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ ANNIE        ╚         MARKET                         Score: 65  Moves: 19 ]
+
+ANNIE        ╚         MARKET
+
+I'm at the corner of Annie( north ) and Market( west ).
+
+That's Pearl Lu'Stre standing out in front of Macklen's bookstore across the
+street. Don't let those baby-blue eyes, her high coquettish giggle, or that
+skimpy high-school "rah-rah-rah" cheerleader's outfit fool you. Pearl (Joan
+Tillerman) is one tough operator. She takes major credit cards - literally!
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ MARKET        ═        MARKET                         Score: 65  Moves: 20 ]
+
+MARKET        ═        MARKET
+
+I'm facing Market. Annie is to the west. 3rd is off to the east.
+681 Market Street is north.
+ There was a bus stop here (the city removed it last week)
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ MARKET         ╝          3RD                         Score: 65  Moves: 21 ]
+
+MARKET         ╝          3RD
+
+I'm at the corner of Market( east ) and 3rd( north ).
+
+Giuseppe Garasamonde has been standing at that corner across the street - from
+11:00a to 4:00p every day (except when it rains) - for over 40 years; a third
+generation hurdy-gurdy. Every day he appears - on time - with his faded green
+jacket, Spumone XII (his monkey), and his authentic 1891 "Muzio Bros." Italian
+street organ (handed down to him from his great-great-grandfather, Andisio).
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ 3RD            ║          3RD                         Score: 65  Moves: 22 ]
+Sonia stops, listens, then barks at something she heard off in the distance.
+
+3RD            ║          3RD
+
+I'm facing 3rd. Stevenson is off to the north. Market is to the south.
+   There's a Rt-48 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? board the bus
+
+Flashing my Muni pass to the bus driver, I take a seat across from a group of
+first-graders on their way to the art museum. As the bus pulls out, a young
+boy slips me a note. He looks away as I read, "If you've any compassion, sir,
+we beg you to please hijack this bus and take Mrs. Gunther as your hostage."
+          --- HIT ANY KEY ---
+
+s
+[ MISSOURI     ║       MISSOURI                         Score: 70  Moves: 23 ]
+Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
+
+MISSOURI     ║       MISSOURI
+
+I'm facing Missouri. 17th is off to the north. Mariposa is to the south.
+   There's a Rt-77 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ MISSOURI     ╚       MARIPOSA                         Score: 70  Moves: 24 ]
+
+MISSOURI     ╚       MARIPOSA
+
+I'm at the corner of Missouri( north ) and Mariposa( east ).
+
+The Wilson triplets decided to pool their resources and invest in a sailboat;
+a tri-maran, or three-hull. They take turns taking it out every third weekend.
+They don't get along too well and I hope they don't develop sibling rivalry.
+I'd hate to be around when they start arguing over who receives which hull.
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ MARIPOSA·     ═     ·MARIPOSA                         Score: 70  Moves: 25 ]
+
+MARIPOSA·     ═     ·MARIPOSA
+
+I'm facing Mariposa. Missouri is off to the west. Texas is to the east.
+   There's a Rt-85 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ MARIPOSA       ╝        TEXAS                         Score: 70  Moves: 26 ]
+Sonia pauses to sniff the air in all directions. Something isn't right.
+
+MARIPOSA       ╝        TEXAS
+
+I'm at the corner of Mariposa( west ) and Texas( north ).
+
+Henry Rickall got his boat ready to sail through one of those LifeTime How-To
+series of informative books. He was doing great until LifeTime made a mistake
+and sent him a 2-hour video entitled "Disasters at Sea: Part 1, The Titanic".
+For two months you could find Henry scanning San Francisco Bay for icebergs.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ TEXAS          ║        TEXAS                         Score: 70  Moves: 27 ]
+
+TEXAS          ║        TEXAS
+
+I'm facing Texas. 17th is to the north. Mariposa is off to the south.
+Dennis Valeux's Eastside Gallery is to the west.
+   There's a Rt-80 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ Eastside                Lobby                         Score: 70  Moves: 28 ]
+Sonia stops to sit and yawn, then stands and shakes out her fur.
+
+Eastside                Lobby
+
+Artistic works are displayed here and in areas to the south and southwest.
+
+To the west, in a naturally illuminated rotunda, a large fountain commands
+attention from the center of the gallery floor. The white marble fountain,
+surrounded by a grey stone and ceramic tile enclosure, provides a form of
+natural air conditioning throughout the entire gallery.
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ Eastside                   SE                         Score: 70  Moves: 29 ]
+
+Eastside                   SE
+
+I'm in the gallery's southeast corner. There are areas to the north and west.
+
+The paintings displayed in this area are subtle in their presentation; hiding
+a message that appears only after repeated viewings. I read that in Artistic
+Appreciative; a magazine I fished out of a waste basket while waiting for the
+cablecar to show up in Union Square.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ Eastside                    S                         Score: 70  Moves: 30 ]
+
+Eastside                    S
+
+Areas to the east, west, northeast and northwest display the works of many
+outstanding artists from around the world as well as local artists living in
+San Francisco and the surrounding Bay area.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ Eastside                   SW                         Score: 70  Moves: 31 ]
+
+Eastside                   SW
+
+I'm in the gallery's southwest corner. There are areas to the north and east.
+
+I could never see myself taking up a brush, dipping it into some paint, and
+putting my thoughts down upon a blank canvas. I'd get started on some idea,
+make a mistake, dip the brush into the white paint and erase all my effort in
+a pointless attempt to start over. My best work would be "Blank Canvas".
+   There's a single ocean painting displayed in this area
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ Eastside                    W                         Score: 70  Moves: 32 ]
+
+Eastside                    W
+
+Areas to the north, south, northeast and southeast display many fine works.
+
+This gallery is alive with color and activity; not half as dead and stuffy as
+I first thought it would be. Just goes to show how art can influence a person.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ Eastside                   NW                         Score: 70  Moves: 33 ]
+Sonia stops, listens, then barks at something she heard off in the distance.
+
+Eastside                   NW
+
+I'm in the gallery's northwest corner. There are areas to the south and east.
+
+"Still Life", another name for "Picture of a bowl of fruit". My uncle went out
+for painting; tried his hand at "Still Life". Well, actually he had my sister
+and I sit in his "drawing room" and he kept telling us to "sit still" or he'd
+brain us. In less than a month he lost interest in painting. Took up stamps.
+   Sonia walks over and sits down beside me
+   A well-dressed gentleman acknowledges me by snapping to attention
+
+Now what? east
+[ Eastside                    N                         Score: 70  Moves: 34 ]
+
+Eastside                    N
+
+Artistic works are displayed here and in areas to the west and southwest.
+There's an open doorway to the east.
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ Eastside      █        Office                         Score: 70  Moves: 35 ]
+
+Eastside      █        Office
+
+This looks like the security office for the Eastside gallery( west ).
+   There's a grey desk (along that east wall)
+      The desk has a matching grey drawer
+   Sonia walks over and sits down beside me
+   A Russian Wolfhound looks up at me
+
+Now what? open the drawer
+[ Eastside      █        Office                         Score: 65  Moves: 36 ]
+As I step over to the desk and reach out to open the drawer the Wolfhound gets up and begins to growl, in what sounds like Russian. I've encountered enough dogs, both street-wild and domesticated, to recognize this as "Nyet, capitalist Human!".
+
+Someone once said, "To get a dog's mind off one object, drop something they'll hold in higher regard than the current one." This works, but you must be careful in your choice of replacement objects, since certain dogs possess almost human characteristics in terms of taste.
+
+Now what? drop the caviar
+[ Eastside      █        Office                         Score: 75  Moves: 37 ]
+The Wolfhound gives the jar a few sniffs, then looks up at me with wide eyes. Like a factory worker who just got paid, the dog takes the jar in his teeth and sets it over in a corner of the office. Before laying down with the jar, the Wolfhound walks over and pulls the desk drawer open, giving me a wink as he turns and walks away. Thank you, you soft-hearted boyar bolshevik, you.
+
+Now what? examine the drawer
+[ Eastside      █        Office                         Score: 75  Moves: 38 ]
+I see nothing unusual about it.
+Which contains:
+   There's what looks like an art certificate
+   There's what appears to be a sexy magazine
+
+Now what? get the magazine
+[ Eastside      █        Office                         Score: 75  Moves: 39 ]
+Ok ... so I reach over and get the sexy magazine (sigh...)
+
+Now what? photograph the certificate
+[ Eastside      █        Office                         Score: 85  Moves: 40 ]
+Ok, I quickly snap up an incriminating 8 by 10 of the certificate.
+
+Now what? close the drawer
+[ Eastside      █        Office                         Score: 85  Moves: 41 ]
+The grey drawer is now closed.
+
+Now what? west
+[ Eastside                    N                         Score: 85  Moves: 42 ]
+Sonia pauses to sniff the air in all directions. Something isn't right.
+
+Eastside                    N
+
+Artistic works are displayed here and in areas to the west and southwest.
+There's an open doorway to the east.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ Eastside                   NW                         Score: 85  Moves: 43 ]
+
+Eastside                   NW
+
+I'm in the gallery's northwest corner. There are areas to the south and east.
+
+"Still Life", another name for "Picture of a bowl of fruit". My uncle went out
+for painting; tried his hand at "Still Life". Well, actually he had my sister
+and I sit in his "drawing room" and he kept telling us to "sit still" or he'd
+brain us. In less than a month he lost interest in painting. Took up stamps.
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ Eastside                    W                         Score: 85  Moves: 44 ]
+
+Eastside                    W
+
+Areas to the north, south, northeast and southeast display many fine works.
+
+This gallery is alive with color and activity; not half as dead and stuffy as
+I first thought it would be. Just goes to show how art can influence a person.
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ Eastside                   SW                         Score: 85  Moves: 45 ]
+
+Eastside                   SW
+
+I'm in the gallery's southwest corner. There are areas to the north and east.
+
+I could never see myself taking up a brush, dipping it into some paint, and
+putting my thoughts down upon a blank canvas. I'd get started on some idea,
+make a mistake, dip the brush into the white paint and erase all my effort in
+a pointless attempt to start over. My best work would be "Blank Canvas".
+   There's a single ocean painting displayed in this area
+   Sonia walks over and sits down beside me
+
+Now what? examine the painting
+[ Eastside                   SW                         Score: 85  Moves: 46 ]
+The picture is entitled Oregon Spring; the first work in Cynthia Skapes' Year
+Of The Ocean series. From the top of a shear cliff the viewer follows a one-
+lane road leading down to an un-touched beach. A young couple, walking hand-
+in-hand, are taking their first steps along the shore of married life. Nice.
+ There's a weird label (attached to the frame)
+
+Now what? examine the label
+[ Eastside                   SW                         Score: 85  Moves: 47 ]
+It's made of clear plastic so the wooden frame can show through. Some label... three lines of raised dots punched up from behind. As to what it means or what it's suppose to say, your guess is as good as mine.
+
+Now what? read the label
+[ Eastside                   SW                         Score: 85  Moves: 48 ]
+  °   °   °   °   °   °       °   °   ° °     ° °
+  ° ° °   ° ° °   ° ° °       ° ° °   ° ° °   °
+° °     ° °     ° °     ° ° ° °     ° °     ° °
+
+Now what? east
+[ Eastside                    S                         Score: 85  Moves: 49 ]
+
+Eastside                    S
+
+Areas to the east, west, northeast and northwest display the works of many
+outstanding artists from around the world as well as local artists living in
+San Francisco and the surrounding Bay area.
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ Eastside                   SE                         Score: 85  Moves: 50 ]
+
+Eastside                   SE
+
+I'm in the gallery's southeast corner. There are areas to the north and west.
+
+The paintings displayed in this area are subtle in their presentation; hiding
+a message that appears only after repeated viewings. I read that in Artistic
+Appreciative; a magazine I fished out of a waste basket while waiting for the
+cablecar to show up in Union Square.
+   Sonia walks over and sits down beside me
+   A well-dressed gentleman acknowledges me by snapping to attention
+
+Now what? north
+[ Eastside                Lobby                         Score: 85  Moves: 51 ]
+
+Eastside                Lobby
+
+Artistic works are displayed here and in areas to the south and southwest.
+
+To the west, in a naturally illuminated rotunda, a large fountain commands
+attention from the center of the gallery floor. The white marble fountain,
+surrounded by a grey stone and ceramic tile enclosure, provides a form of
+natural air conditioning throughout the entire gallery.
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ TEXAS          ║        TEXAS                         Score: 85  Moves: 52 ]
+Sonia stops to give herself a healthy, "all-over, head-to-tail" shakedown.
+
+TEXAS          ║        TEXAS
+
+I'm facing Texas. 17th is to the north. Mariposa is off to the south.
+Dennis Valeux's Eastside Gallery is to the west.
+   There's a Rt-80 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? board the bus
+
+Flashing my Muni pass to the bus driver, I take a seat across from a group of
+insurance agents. I've faced death a dozen times, from a loaded 357 Magnum to
+a verticle drop down a sheer cliff. But never have I faced a busload of people
+looking me up and down, simultaneously saying, "tsk-tsk-tsk ... tsk-tsk-tsk".
+          --- HIT ANY KEY ---
+
+n
+[ FRANKLIN       ║     FRANKLIN                         Score: 90  Moves: 53 ]
+Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
+
+FRANKLIN       ║     FRANKLIN
+
+I'm facing Franklin. Greenwich is to the north. Filbert is off to the south.
+   There's a Rt-11 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ GREENWICH      ╗     FRANKLIN                         Score: 90  Moves: 54 ]
+
+GREENWICH      ╗     FRANKLIN
+
+I'm at the corner of Greenwich( west ) and Franklin( south ).
+
+Traffic along Van Ness Avenue, the next block over, seems to be moving right
+along. No four car tie-ups, fender-benders, shouting matches, or intersection
+gridlock to frazzle nerves and lengthen on-the-go power lunches and cellular
+business communications. How's today's busy CEO suppose to get any work done?
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ GREENWICH     ═     GREENWICH                         Score: 90  Moves: 55 ]
+
+GREENWICH     ═     GREENWICH
+
+I'm facing Greenwich. Gough is to the west. Franklin is off to the east.
+Dennis Valeux's Northside Gallery is south.
+   There's a Rt-3 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ Northside               Lobby                         Score: 90  Moves: 56 ]
+
+Northside               Lobby
+
+Artistic works are displayed here and in areas to the east and southeast.
+
+To the south, in a naturally illuminated rotunda, a large fountain commands
+attention from the center of the gallery floor. The white marble fountain,
+surrounded by a grey stone and ceramic tile enclosure, provides a form of
+natural air conditioning throughout the entire gallery.
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ Northside                  NE                         Score: 90  Moves: 57 ]
+
+Northside                  NE
+
+I'm in the gallery's northeast corner. There are areas to the west and south.
+
+The paintings displayed in this area are quiet in their presentation; their
+tone and texture are soft, their colors specifically blended to appeal to a
+less hurried individual. I read that in Artistic Appreciative; a magazine I
+thumbed through while riding the BART train under the bay over to Oakland.
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ Northside                   E                         Score: 90  Moves: 58 ]
+
+Northside                   E
+
+Areas to the north, south, northwest and southwest display the works of many
+outstanding artists from around the world as well as local artists living in
+San Francisco and the surrounding Bay area.
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ Northside                  SE                         Score: 90  Moves: 59 ]
+Sonia gives her tail a healthy shake, flipping a dead leaf out of her fur.
+
+Northside                  SE
+
+I'm in the gallery's southeast corner. There are areas to the north and west.
+
+It seems a shame. An artist spends the better part of his or her life working
+day and night on a project, only to have that work displayed in some gallery
+where people who don't know their Vermeers from their Manets waltz by saying,
+"Oh yes, very nice. Very, very ... very nice." What's this world coming to?
+   There's one oil painting displayed in this area
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ Northside                   S                         Score: 90  Moves: 60 ]
+
+Northside                   S
+
+Areas to the east, west, northeast and northwest display many artistic works.
+
+This gallery is alive with color and activity; not half as dead and stuffy as
+I first thought it would be. Just goes to show how art can influence a person.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ Northside                  SW                         Score: 90  Moves: 61 ]
+Sonia stops to give herself a healthy, "all-over, head-to-tail" shakedown.
+
+Northside                  SW
+
+I'm in the gallery's southwest corner. There are areas to the north and east.
+
+The artists in this area tend to be rather heavy-handed in their use of color
+and texture. They scream at their viewer through the bristles of the brush. I
+don't care for this type of painting and I couldn't possibly see one of these
+in my apartment (for one thing, I'd have to move to a bigger apartment).
+   Sonia walks over and sits down beside me
+   A young man acknowledges me with a nod
+
+Now what? north
+[ Northside                   W                         Score: 90  Moves: 62 ]
+Sonia pauses to sniff the air in all directions. Something isn't right.
+
+Northside                   W
+
+Artistic works are displayed here and in areas to the south and southeast.
+There's an open doorway to the north.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ Northside     █        Office                         Score: 90  Moves: 63 ]
+
+Northside     █        Office
+
+This looks like the security office for the Northside gallery( south ).
+   There's a metal desk (along the north wall)
+      The desk has a matching metal drawer
+   Sonia walks over and sits down beside me
+   A Pit Bull looks up at me
+
+Now what? drop the magazine
+[ Northside     █        Office                        Score: 100  Moves: 64 ]
+The Pit Bull gives the magazine a few sniffs, flips a few pages, then looks up at me with a wide grin. Like a man who just won the lottery, the dog takes the magazine and sets it over in a corner of the office. Before he lays down with it, however, the Pit Bull walks over and pulls the desk drawer open, giving me a wink as he turns and walks away. One photo's worth a thousand barks, eh?
+
+Now what? examine the drawer
+[ Northside     █        Office                        Score: 100  Moves: 65 ]
+I see nothing unusual about it.
+Which contains:
+   There's what looks like a printed certificate
+   There's what appears to be a box of beef jerky
+
+Now what? get the jerky
+[ Northside     █        Office                        Score: 100  Moves: 66 ]
+Ok ... so I reach over and get the beef jerky (sigh...)
+
+Now what? photograph the certificate
+[ Northside     █        Office                        Score: 110  Moves: 67 ]
+Ok, I quickly snap up an incriminating 8 by 10 of the certificate.
+
+Now what? close the drawer
+[ Northside     █        Office                        Score: 110  Moves: 68 ]
+The metal drawer is now closed.
+
+Now what? south
+[ Northside                   W                        Score: 110  Moves: 69 ]
+
+Northside                   W
+
+Artistic works are displayed here and in areas to the south and southeast.
+There's an open doorway to the north.
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ Northside                  SW                        Score: 110  Moves: 70 ]
+
+Northside                  SW
+
+I'm in the gallery's southwest corner. There are areas to the north and east.
+
+The artists in this area tend to be rather heavy-handed in their use of color
+and texture. They scream at their viewer through the bristles of the brush. I
+don't care for this type of painting and I couldn't possibly see one of these
+in my apartment (for one thing, I'd have to move to a bigger apartment).
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ Northside                   S                        Score: 110  Moves: 71 ]
+
+Northside                   S
+
+Areas to the east, west, northeast and northwest display many artistic works.
+
+This gallery is alive with color and activity; not half as dead and stuffy as
+I first thought it would be. Just goes to show how art can influence a person.
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ Northside                  SE                        Score: 110  Moves: 72 ]
+
+Northside                  SE
+
+I'm in the gallery's southeast corner. There are areas to the north and west.
+
+It seems a shame. An artist spends the better part of his or her life working
+day and night on a project, only to have that work displayed in some gallery
+where people who don't know their Vermeers from their Manets waltz by saying,
+"Oh yes, very nice. Very, very ... very nice." What's this world coming to?
+   There's one oil painting displayed in this area
+   Sonia walks over and sits down beside me
+
+Now what? examine the painting
+[ Northside                  SE                        Score: 110  Moves: 73 ]
+The picture is entitled California Summer; the second work in Cynthia Skapes'
+Year Of The Ocean series. It shows the powerful blue-green water providing an
+afternoon of challenging sport to a group of young surfers along California's
+Malibu beach. There's a large crowd lining the shore to watch the surfers.
+ There's an odd-looking label (attached to the frame)
+
+Now what? read the label
+[ Northside                  SE                        Score: 110  Moves: 74 ]
+  °   °   ° °     ° °         °   °   ° °     ° ° °
+  ° ° °   ° ° °   °           ° ° °   °       °   °
+° °     ° °     ° °     ° ° ° °     ° °     ° °
+
+Now what? north
+[ Northside                   E                        Score: 110  Moves: 75 ]
+Sonia stops to sit down, shake, and scratch at something on her shoulder.
+
+Northside                   E
+
+Areas to the north, south, northwest and southwest display the works of many
+outstanding artists from around the world as well as local artists living in
+San Francisco and the surrounding Bay area.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ Northside                  NE                        Score: 110  Moves: 76 ]
+
+Northside                  NE
+
+I'm in the gallery's northeast corner. There are areas to the west and south.
+
+The paintings displayed in this area are quiet in their presentation; their
+tone and texture are soft, their colors specifically blended to appeal to a
+less hurried individual. I read that in Artistic Appreciative; a magazine I
+thumbed through while riding the BART train under the bay over to Oakland.
+   Sonia walks over and sits down beside me
+   A young man acknowledges me with a nod
+
+Now what? west
+[ Northside               Lobby                        Score: 110  Moves: 77 ]
+
+Northside               Lobby
+
+Artistic works are displayed here and in areas to the east and southeast.
+
+To the south, in a naturally illuminated rotunda, a large fountain commands
+attention from the center of the gallery floor. The white marble fountain,
+surrounded by a grey stone and ceramic tile enclosure, provides a form of
+natural air conditioning throughout the entire gallery.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ GREENWICH     ═     GREENWICH                        Score: 110  Moves: 78 ]
+
+GREENWICH     ═     GREENWICH
+
+I'm facing Greenwich. Gough is to the west. Franklin is off to the east.
+Dennis Valeux's Northside Gallery is south.
+   There's a Rt-3 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ GOUGH        ╔      GREENWICH                        Score: 110  Moves: 79 ]
+
+GOUGH        ╔      GREENWICH
+
+I'm at the corner of Gough( south ) and Greenwich( east ).
+
+That's odd. Along this street, this day of the week and this hour of the day,
+traffic should be heavier; orderly, yet congested. There's far too much day-
+light between those bumpers. I know, some driver thought the city had one too
+many stoplights and knocked a few over to keep them from multiplying. Right...
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ GOUGH        ║          GOUGH                        Score: 110  Moves: 80 ]
+
+GOUGH        ║          GOUGH
+
+I'm facing Gough. Greenwich is off to the north. Filbert is to the south.
+   There's a Rt-8 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? board the bus
+
+Flashing my Muni pass to the bus driver, I take a seat across from a darling
+little old lady in a dark-blue dress. She points to a sign that says the front
+seats are reserved for the elderly. I point to a sign showing the 49'ers foot-
+ball schedule. While she looks away, I quietly move a couple seats down.
+          --- HIT ANY KEY ---
+
+s
+[ CHURCH         ║       CHURCH                        Score: 115  Moves: 81 ]
+Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
+
+CHURCH         ║       CHURCH
+
+I'm facing Church. 26th is to the north. Army is off to the south.
+   There's a Rt-115 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ ARMY           ╝       CHURCH                        Score: 115  Moves: 82 ]
+
+ARMY           ╝       CHURCH
+
+I'm at the corner of Army( west ) and Church( north ).
+
+When I was younger, traveling with my folks, I used to bring home sand from a
+far-away beach in a cardboard box. I have to laugh as I watch this 5-year old
+across the street holding a quart jar of "San Francisco Water" like it was a
+stamped commemorative gold coin from the depository gift shop at Fort Knox.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ ARMY          ═          ARMY                        Score: 115  Moves: 83 ]
+
+ARMY          ═          ARMY
+
+I'm facing Army. Sanchez is off to the west. Church is to the east.
+Dennis Valeux's Southside Gallery is north.
+   There's a Rt-120 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ Southside               Lobby                        Score: 115  Moves: 84 ]
+
+Southside               Lobby
+
+Artistic works are displayed here and in areas to the west and northwest.
+
+To the north, in a naturally illuminated rotunda, a large fountain commands
+attention from the center of the gallery floor. The white marble fountain,
+surrounded by a grey stone and ceramic tile enclosure, provides a form of
+natural air conditioning throughout the entire gallery.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ Southside                  SW                        Score: 115  Moves: 85 ]
+Sonia pauses to sniff at something on the ground. She sees it ... I can't.
+
+Southside                  SW
+
+I'm in the gallery's southwest corner. There are areas to the north and east.
+
+The paintings displayed in this area are noisy; attempting to say too much at
+one time to the unaware and, as is the case, unfortunate viewer. I read that
+in Artistic Appreciative; a magazine I thumbed-through in the duty-free shop
+out at San Francisco International Airport.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ Southside                   W                        Score: 115  Moves: 86 ]
+
+Southside                   W
+
+Areas to the north, south, southeast and northeast display the works of many
+outstanding artists from around the world as well as local artists living in
+San Francisco and the surrounding Bay area.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ Southside                  NW                        Score: 115  Moves: 87 ]
+
+Southside                  NW
+
+I'm in the gallery's northwest corner. There are areas to the south and east.
+
+Standing here, I can imagine Jacques-Louis David, James McNeill Whistler, Gil-
+bert Stuart, Giovanni Tiepolo, all the great masters - up in heaven - looking
+down at these galleries we've built and saying to themselves, "Look fellows,
+that tomato in the green skirt is admiring my picture." Yeah sure ... right!
+   There's one lone painting displayed in this area
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ Southside                   N                        Score: 115  Moves: 88 ]
+
+Southside                   N
+
+Areas to the east, west, southeast and southwest display many artistic works.
+
+This gallery is alive with color and activity; not half as dead and stuffy as
+I first thought it would be. Just goes to show how art can influence a person.
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ Southside                  NE                        Score: 115  Moves: 89 ]
+
+Southside                  NE
+
+I'm in the gallery's northeast corner. There are areas to the south and west.
+
+I got to hand it to these object artists. They'll work for months making some-
+thing like a tin can look so real on canvas it'll fool you. I saw one fellow
+stand twelve minutes in front of what he thought was a picture of a fire door.
+Blew his mind when a city fire inspector opened the door and walked inside.
+   Sonia walks over and sits down beside me
+   A simple-looking soul acknowledges me with a wholesome "Howdy!"
+
+Now what? south
+[ Southside                   E                        Score: 115  Moves: 90 ]
+Sonia stops to give herself a healthy, "all-over, head-to-tail" shakedown.
+
+Southside                   E
+
+Artistic works are displayed here and in areas to the north and northwest.
+There's an open doorway to the south.
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ Southside     █        Office                        Score: 115  Moves: 91 ]
+Sonia puts her head down between her paws and rubs the top of her muzzle.
+
+Southside     █        Office
+
+This looks like the security office for the Southside gallery( north ).
+   There's a black desk (along that south wall)
+      The desk has a matching black drawer
+   Sonia walks over and sits down beside me
+   An Old Bloodhound looks up at me
+
+Now what? drop the jerky
+[ Southside     █        Office                        Score: 125  Moves: 92 ]
+The Bloodhound gives the box a few sniffs, then looks up at me with wide eyes. Like a child with a Christmas present, the dog takes the box in his teeth and sets it over in a corner of the office. Before laying down with the box, the Bloodhound walks over and pulls the desk drawer open, giving me a wink as he turns and walks away. () Oh mah darlin' Oh mah darlin' Oh mah- oh never mind.
+
+Now what? examine the drawer
+[ Southside     █        Office                        Score: 125  Moves: 93 ]
+I see nothing unusual about it.
+Which contains:
+   There's what looks like a fancy certificate
+   There's what appears to be a tin of gourmet tea
+
+Now what? get the tea
+[ Southside     █        Office                        Score: 125  Moves: 94 ]
+Ok ... so I reach over and get the gourmet tea (sigh...)
+
+Now what? photograph the certificate
+[ Southside     █        Office                        Score: 135  Moves: 95 ]
+Ok, I quickly snap up an incriminating 8 by 10 of the certificate.
+
+Now what? close the drawer
+[ Southside     █        Office                        Score: 135  Moves: 96 ]
+The black drawer is now closed.
+
+Now what? north
+[ Southside                   E                        Score: 135  Moves: 97 ]
+
+Southside                   E
+
+Artistic works are displayed here and in areas to the north and northwest.
+There's an open doorway to the south.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ Southside                  NE                        Score: 135  Moves: 98 ]
+
+Southside                  NE
+
+I'm in the gallery's northeast corner. There are areas to the south and west.
+
+I got to hand it to these object artists. They'll work for months making some-
+thing like a tin can look so real on canvas it'll fool you. I saw one fellow
+stand twelve minutes in front of what he thought was a picture of a fire door.
+Blew his mind when a city fire inspector opened the door and walked inside.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ Southside                   N                        Score: 135  Moves: 99 ]
+
+Southside                   N
+
+Areas to the east, west, southeast and southwest display many artistic works.
+
+This gallery is alive with color and activity; not half as dead and stuffy as
+I first thought it would be. Just goes to show how art can influence a person.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ Southside                  NW                       Score: 135  Moves: 100 ]
+
+Southside                  NW
+
+I'm in the gallery's northwest corner. There are areas to the south and east.
+
+Standing here, I can imagine Jacques-Louis David, James McNeill Whistler, Gil-
+bert Stuart, Giovanni Tiepolo, all the great masters - up in heaven - looking
+down at these galleries we've built and saying to themselves, "Look fellows,
+that tomato in the green skirt is admiring my picture." Yeah sure ... right!
+   There's one lone painting displayed in this area
+   Sonia walks over and sits down beside me
+
+Now what? examine the painting
+[ Southside                  NW                       Score: 135  Moves: 101 ]
+The picture is entitled Georgia Autumn; the third work in Cynthia Skapes' Year
+Of The Ocean series. The Atlantic moves along like nothing's happening, but
+the trees along the shore are changing their colors and, like the few people
+who brave the weather, are gearing up for the winter that's not far away.
+ There's an odd-ball label (attached to the frame)
+
+Now what? read the label
+[ Southside                  NW                       Score: 135  Moves: 102 ]
+  °   °   ° °     ° ° °       ° °     °   °   °   °
+  ° ° °   °       °   °       °       ° ° °   ° °
+° °     ° °     ° °     ° ° ° °     ° °     ° °
+
+Now what? south
+[ Southside                   W                       Score: 135  Moves: 103 ]
+Sonia sits down, turning back to bite at something on her hip.
+
+Southside                   W
+
+Areas to the north, south, southeast and northeast display the works of many
+outstanding artists from around the world as well as local artists living in
+San Francisco and the surrounding Bay area.
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ Southside                  SW                       Score: 135  Moves: 104 ]
+
+Southside                  SW
+
+I'm in the gallery's southwest corner. There are areas to the north and east.
+
+The paintings displayed in this area are noisy; attempting to say too much at
+one time to the unaware and, as is the case, unfortunate viewer. I read that
+in Artistic Appreciative; a magazine I thumbed-through in the duty-free shop
+out at San Francisco International Airport.
+   Sonia walks over and sits down beside me
+   A simple-looking soul acknowledges me with a wholesome "Howdy!"
+
+Now what? east
+[ Southside               Lobby                       Score: 135  Moves: 105 ]
+
+Southside               Lobby
+
+Artistic works are displayed here and in areas to the west and northwest.
+
+To the north, in a naturally illuminated rotunda, a large fountain commands
+attention from the center of the gallery floor. The white marble fountain,
+surrounded by a grey stone and ceramic tile enclosure, provides a form of
+natural air conditioning throughout the entire gallery.
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ ARMY          ═          ARMY                       Score: 135  Moves: 106 ]
+
+ARMY          ═          ARMY
+
+I'm facing Army. Sanchez is off to the west. Church is to the east.
+Dennis Valeux's Southside Gallery is north.
+   There's a Rt-120 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ SANCHEZ      ╚           ARMY                       Score: 135  Moves: 107 ]
+
+SANCHEZ      ╚           ARMY
+
+I'm at the corner of Sanchez( north ) and Army( east ).
+
+Travelers will always be plagued with the question of what to bring back to
+those who couldn't travel with them. Watching this couple pack the car across
+the street, it's no question who'll get what. Grandma will enjoy that satin
+pillow from Alcatraz, and the nephews will go nuts over those cablecar shirts.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ SANCHEZ      ║        SANCHEZ                       Score: 135  Moves: 108 ]
+
+SANCHEZ      ║        SANCHEZ
+
+I'm facing Sanchez. 26th is off to the north. Army is to the south.
+   There's a Rt-112 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? board the bus
+
+Flashing my Muni pass to the bus driver, I take a seat across from a group of
+insurance agents. I've faced death a dozen times, from a loaded 357 Magnum to
+a verticle drop down a sheer cliff. But never have I faced a busload of people
+looking me up and down, simultaneously saying, "tsk-tsk-tsk ... tsk-tsk-tsk".
+          --- HIT ANY KEY ---
+
+e
+[ 44TH         ║           44TH                       Score: 140  Moves: 109 ]
+Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
+
+44TH         ║           44TH
+
+I'm facing 44th. Irving is off to the north. Judah is to the south.
+Dennis Valeux's Westside Gallery is east.
+   There's a Rt-61 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ Westside                Lobby                       Score: 140  Moves: 110 ]
+
+Westside                Lobby
+
+Artistic works are displayed here and in areas to the north and northeast.
+
+To the east, in a naturally illuminated rotunda, a large fountain commands
+attention from the center of the gallery floor. The white marble fountain,
+surrounded by a grey stone and ceramic tile enclosure, provides a form of
+natural air conditioning throughout the entire gallery.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ Westside                   NW                       Score: 140  Moves: 111 ]
+
+Westside                   NW
+
+I'm in the gallery's northwest corner. There are areas to the south and east.
+
+The paintings displayed in this area are abstract; borne to life from sponta-
+neity. Without waiting to remove excess paint from the brush, these thoughts
+are put to the waiting canvas. I read that in Artistic Appreciative; a maga-
+zine I "read" while I waited for a burger and fries at Ghirardelli Square.
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ Westside                    N                       Score: 140  Moves: 112 ]
+
+Westside                    N
+
+Areas to the east, west, southwest and southeast display the works of many
+outstanding artists from around the world as well as local artists living in
+San Francisco and the surrounding Bay area.
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ Westside                   NE                       Score: 140  Moves: 113 ]
+
+Westside                   NE
+
+I'm in the gallery's northeast corner. There are areas to the south and west.
+
+A gallery causes a person to dream. What a wonderful thought to be able to
+step into one of these works of art; to fish all day from the shore of that
+mirror-glass lake, to wander down that tree-lined road, to sit in that park
+and have some dyspeptic pigeon miss you by "just that much!". Ah yes...
+   There's one large painting displayed in this area
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ Westside                    E                       Score: 140  Moves: 114 ]
+
+Westside                    E
+
+Areas to the north, south, northwest and southwest display many fine works.
+
+This gallery is alive with color and activity; not half as dead and stuffy as
+I first thought it would be. Just goes to show how art can influence a person.
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ Westside                   SE                       Score: 140  Moves: 115 ]
+
+Westside                   SE
+
+I'm in the gallery's southeast corner. There are areas to the north and west.
+
+Who comes up with these miniature paintings!?!  What's the point of painting a
+picture so small you have to haul out a magnifying glass to see the subject?
+Check out the work of Carl Rubio. That man spent three years painting the Mona
+Lisa onto the head of an ordinary straight pin. Now that, my friend, is art!
+   Sonia walks over and sits down beside me
+   An elderly chap acknowledges me with a proper British salute
+
+Now what? west
+[ Westside                    S                       Score: 140  Moves: 116 ]
+
+Westside                    S
+
+Artistic works are displayed here and in areas to the east and northeast.
+There's an open doorway to the west.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ Westside      █        Office                       Score: 140  Moves: 117 ]
+
+Westside      █        Office
+
+This looks like the security office for the Westside gallery( east ).
+   There's a steel desk (along that west wall)
+      The desk has a matching steel drawer
+   Sonia walks over and sits down beside me
+   An English Sheepdog looks up at me
+
+Now what? drop the tea
+[ Westside      █        Office                       Score: 150  Moves: 118 ]
+The Sheepdog gives the tea a few sniffs, then looks up at me with wide eyes. Like a soldier receiving a package from home during the war, the old dog takes the tea in his teeth and sets it over in a corner of the office. Before laying down with the tea, the Sheepdog ambles over and pulls the drawer open, giving me a wink as he turns and walks away. Earl Grey beats a full house any day.
+
+Now what? examine the drawer
+[ Westside      █        Office                       Score: 150  Moves: 119 ]
+I see nothing unusual about it.
+Which contains:
+   There's what looks like an artist's certificate
+
+Now what? photograph the certificate
+[ Westside      █        Office                       Score: 160  Moves: 120 ]
+Ok, I quickly snap up an incriminating 8 by 10 of the certificate.
+
+Now what? close the drawer
+[ Westside      █        Office                       Score: 160  Moves: 121 ]
+The steel drawer is now closed.
+
+Now what? east
+[ Westside                    S                       Score: 160  Moves: 122 ]
+
+Westside                    S
+
+Artistic works are displayed here and in areas to the east and northeast.
+There's an open doorway to the west.
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ Westside                   SE                       Score: 160  Moves: 123 ]
+
+Westside                   SE
+
+I'm in the gallery's southeast corner. There are areas to the north and west.
+
+Who comes up with these miniature paintings!?!  What's the point of painting a
+picture so small you have to haul out a magnifying glass to see the subject?
+Check out the work of Carl Rubio. That man spent three years painting the Mona
+Lisa onto the head of an ordinary straight pin. Now that, my friend, is art!
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ Westside                    E                       Score: 160  Moves: 124 ]
+
+Westside                    E
+
+Areas to the north, south, northwest and southwest display many fine works.
+
+This gallery is alive with color and activity; not half as dead and stuffy as
+I first thought it would be. Just goes to show how art can influence a person.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ Westside                   NE                       Score: 160  Moves: 125 ]
+
+Westside                   NE
+
+I'm in the gallery's northeast corner. There are areas to the south and west.
+
+A gallery causes a person to dream. What a wonderful thought to be able to
+step into one of these works of art; to fish all day from the shore of that
+mirror-glass lake, to wander down that tree-lined road, to sit in that park
+and have some dyspeptic pigeon miss you by "just that much!". Ah yes...
+   There's one large painting displayed in this area
+   Sonia walks over and sits down beside me
+
+Now what? examine the painting
+[ Westside                   NE                       Score: 160  Moves: 126 ]
+The picture is entitled New England Winter; the final work in Cynthia Skapes'
+Year Of The Ocean series. The powerful ocean is fighting against the grip of
+an east-coast snow storm, and winning; its waves flying victorious above its
+near-frozen shoulders. (hmm) Did some joker lower the temperture in here?
+ There's an odd label (attached to the frame)
+
+Now what? read the label
+[ Westside                   NE                       Score: 160  Moves: 127 ]
+  ° °     °   °   °   °       °   °   ° ° °   °   °
+  °       ° ° °   ° °         ° ° °   ° °     ° ° °
+° °     ° °     ° °     ° ° ° °     ° °     ° °
+
+Now what? west
+[ Westside                    N                       Score: 160  Moves: 128 ]
+
+Westside                    N
+
+Areas to the east, west, southwest and southeast display the works of many
+outstanding artists from around the world as well as local artists living in
+San Francisco and the surrounding Bay area.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ Westside                   NW                       Score: 160  Moves: 129 ]
+
+Westside                   NW
+
+I'm in the gallery's northwest corner. There are areas to the south and east.
+
+The paintings displayed in this area are abstract; borne to life from sponta-
+neity. Without waiting to remove excess paint from the brush, these thoughts
+are put to the waiting canvas. I read that in Artistic Appreciative; a maga-
+zine I "read" while I waited for a burger and fries at Ghirardelli Square.
+   Sonia walks over and sits down beside me
+   An elderly chap acknowledges me with a proper British salute
+
+Now what? south
+[ Westside                Lobby                       Score: 160  Moves: 130 ]
+
+Westside                Lobby
+
+Artistic works are displayed here and in areas to the north and northeast.
+
+To the east, in a naturally illuminated rotunda, a large fountain commands
+attention from the center of the gallery floor. The white marble fountain,
+surrounded by a grey stone and ceramic tile enclosure, provides a form of
+natural air conditioning throughout the entire gallery.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ 44TH         ║           44TH                       Score: 160  Moves: 131 ]
+
+44TH         ║           44TH
+
+I'm facing 44th. Irving is off to the north. Judah is to the south.
+Dennis Valeux's Westside Gallery is east.
+   There's a Rt-61 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ 44TH         ╔         IRVING                       Score: 160  Moves: 132 ]
+Sonia stops to sit down, shake, and scratch at something on her shoulder.
+
+44TH         ╔         IRVING
+
+I'm at the corner of 44th( south ) and Irving( east ).
+
+Across the street, a family is preparing for a barbecue. Of course the reality
+of planning, assembling, and actually producing an outdoor dining event would
+never occur to these individuals. No, right now they're eagerly anticipatating
+the arrival of the caterers who'll supply the food, drinks, and mosquitoes.
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ IRVING        ═        IRVING                       Score: 160  Moves: 133 ]
+Sonia pauses to bring her paw up and wipe the corner of her eye.
+
+IRVING        ═        IRVING
+
+I'm facing Irving. 44th is to the west. 43rd is off to the east.
+   There's a Rt-56 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ IRVING         ╗         43RD                       Score: 160  Moves: 134 ]
+
+IRVING         ╗         43RD
+
+I'm at the corner of Irving( west ) and 43rd( south ).
+
+Loudmouth over there is trying to help his neighbor by insisting that he take
+over the cooking chores; letting the neighbor mingle with his guests. Watching
+him poke at the steaks while he stirs the dying embers, I can understand the
+consensus amoung the guests regarding what to throw on the grill next, hmmmm?
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ 43RD           ║         43RD                       Score: 160  Moves: 135 ]
+
+43RD           ║         43RD
+
+I'm facing 43rd. Irving is to the north. Judah is off to the south.
+   There's a Rt-64 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? board the bus
+
+Flashing my Muni pass to the bus driver, I take a seat across from a group of
+religious zealots heading for a convention across town. I'm nearly blinded by
+the intense brightness of their charismatic smiles as they greet me simultane-
+ously; each handing me a pamphlet describing a different level of thought.
+          --- HIT ANY KEY ---
+
+e
+[ CLEMENT       ═       CLEMENT                       Score: 165  Moves: 136 ]
+Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
+
+CLEMENT       ═       CLEMENT
+
+I'm facing Clement. 21st is to the west. 20th is off to the east.
+   There's a Rt-36 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? east
+[ CLEMENT        ╝         20TH                       Score: 165  Moves: 137 ]
+
+CLEMENT        ╝         20TH
+
+I'm at the corner of Clement( west ) and 20th( north ).
+
+A retired movie set designer for MGM, now an independent landscape contractor
+(gardener), puts the finishing touches on three very impressive topiary trees
+in the front yard of a townhouse across the street. You know, I've never seen
+J. Paul Getty, Nelson Rockefeller, and Donald Trump looking any better.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ 20TH           ║         20TH                       Score: 165  Moves: 138 ]
+
+20TH           ║         20TH
+
+I'm facing 20th. California is off to the north. Clement is to the south. 
+La-- <sigh...> La Chateau Valeux ... is west.                     <big deal> 
+   There's a Rt-29 bus (parked at the curb)
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ La Chateau   Service Entrance                       Score: 165  Moves: 139 ]
+
+La Chateau   Service Entrance
+
+What appears to be expensive Italian marble tile is in reality no-wax linoleum from New Jersey (You know, if I hadn't attended that Home Show over at the Cow Palace last September, I'd have never known the difference).
+
+The way west is blocked by a large fountain, but not entirely cut off. I can
+make my way around it to the northwest or southwest.
+   Sonia walks over and sits down beside me
+
+Now what? northwest
+[ La Chateau                 NE                       Score: 165  Moves: 140 ]
+
+La Chateau                 NE
+
+I'm between the hall and the 20th Avenue entrance, at the northeast corner of the fountain. I can see the service entrance to the southeast.
+
+From here, I can cross the hall( west ), take the long way( northwest ), or
+parallel the hall( south ). There's an open door to the northeast.
+   Sonia walks over and sits down beside me
+
+Now what? west
+[ La Chateau                 NW                       Score: 165  Moves: 141 ]
+
+La Chateau                 NW
+
+I'm between the hall and the 21st Avenue entrance, at the northwest corner of the fountain. The french doors leading to the foyer are closed.
+
+From here, I can cross the hall( east ), take the long way( northeast ), or
+parallel the hall( south ). There's an open door to the northwest.
+   Sonia walks over and sits down beside me
+
+Now what? south
+[ La Chateau                 SW                       Score: 165  Moves: 142 ]
+
+La Chateau                 SW
+
+I'm between the hall and the 21st Avenue entrance, at the southwest corner of the fountain. The french doors leading to the foyer are closed.
+
+From here, I can cross the hall( east ), take the long way( southeast ), or
+parallel the hall( north ). There's an open door to the southwest.
+   Sonia walks over and sits down beside me
+
+Now what? southwest
+[ La Chateau    █       Gallery                       Score: 165  Moves: 143 ]
+
+La Chateau    █       Gallery
+
+A dozen or so paintings grace the walls of this pint-sized gallery; four early
+Botticelli's, two rare Gericault's, three old Chabas', three even older look-
+ing Van Gogh's, and a Albertinelli that's made one or two trips to the restor-
+ation lab. These are too valuable. No, this must be Valeux's private gallery.
+   There's one illuminated painting (hanging on that south wall)
+   Sonia walks over and sits down beside me
+
+Now what? examine the painting
+[ La Chateau    █       Gallery                       Score: 165  Moves: 144 ]
+Night Maneuvers shows an Officer talking to a guard outside the entrance to a military base (there are several lighted buildings in the distance behind the two men). The Captain offers the soldier a cigarette, and the soldier returns the favor by offering the Captain his lighter. The small flame casts a soft yellow light on the faces of the two men and the face of the Captain's wristwatch. It reads eight o'clock. The artist signed the work W. LORENZMAN.
+
+Now what? northeast
+[ La Chateau                 SW                       Score: 165  Moves: 145 ]
+
+La Chateau                 SW
+
+I'm between the hall and the 21st Avenue entrance, at the southwest corner of the fountain. The french doors leading to the foyer are closed.
+
+From here, I can cross the hall( east ), take the long way( southeast ), or
+parallel the hall( north ). There's an open door to the southwest.
+   Sonia walks over and sits down beside me
+
+Now what? north
+[ La Chateau                 NW                       Score: 165  Moves: 146 ]
+
+La Chateau                 NW
+
+I'm between the hall and the 21st Avenue entrance, at the northwest corner of the fountain. The french doors leading to the foyer are closed.
+
+From here, I can cross the hall( east ), take the long way( northeast ), or
+parallel the hall( south ). There's an open door to the northwest.
+   Sonia walks over and sits down beside me
+
+Now what? northwest
+[ La Chateau    █         Study                       Score: 165  Moves: 147 ]
+
+La Chateau    █         Study
+
+Plush, deep-pile carpeting, imported mahogany bookcases loaded with volumes of
+classic American and European literature, an original portrait of a reclining
+semi-nude by Velazquez gracing the wall behind the huge solid oak desk. This
+just have be Dennis Valeux's private study. An open door leads southeast.
+   Sonia walks over and sits down beside me
+
+Now what? examine the painting
+[ La Chateau    █         Study                       Score: 165  Moves: 148 ]
+The name of the work is Venus and Cupid, by Diego Velazquez (1599-1660).
+
+The picture is not hung in the conventional gallery display style, but appears to be mounted to the wall in a heavy wooden frame. You can just see the joints of a piano hinge running along the length of the left side of the frame.
+
+Someone painted a picture of a framed portrait directly onto the wall behind the frame (amateur attempt at humor). It's faded away to less than a shadow.
+
+Now what? open the frame
+[ La Chateau    █         Study                       Score: 165  Moves: 149 ]
+The original frame is now open.
+Inside, you see the following:
+   There's a wall safe  (Inside original portrait)
+   There's a combination lock  (Inside original portrait)
+
+Now what? examine the painting
+[ La Chateau    █         Study                       Score: 165  Moves: 150 ]
+The name of the work is Venus and Cupid, by Diego Velazquez (1599-1660).
+
+The picture is not hung in the conventional gallery display style, but appears to be mounted to the wall in a heavy wooden frame. You can just see the joints of a piano hinge running along the length of the left side of the frame.
+
+Someone painted a picture of a framed portrait directly onto the wall behind
+the frame (amateur attempt at humor). It's faded away to less than a shadow.
+Which contains:
+   There's a wall safe  (Inside original portrait)
+   There's a combination lock  (Inside original portrait)
+
+Now what? examine the safe
+[ La Chateau    █         Study                       Score: 165  Moves: 151 ]
+Valeux uses an expensive but rather old-world gimmick to hide the location of an equally expensive and very hi-tech wall safe equipped with micro-circuitry (as evidenced by the LCD display in the door of the safe). The safe is secured by a combination lock (dial), of course (why doesn't that surprise me...).
+
+Now what? examine the lock
+[ La Chateau    █         Study                       Score: 165  Moves: 152 ]
+Numbers on the dial are in triple-digits and are stamped at every tenth number (000, 010, 020, 030, etc.). The last number is 110, so the highest number in the combination must be 119. You need a magnifying glass to read this thing.
+
+Now what? turn the lock
+
+I give the dial a spin, but instead of slowing down it speeds up. It turns by itself, slowing down and stopping at 000. The LCD display switches on...
+
+▌COMBINATION RESET 000 ▐           The display resets, then reads...
+ ▌ENTER 2ND NUMBER  000 ▐  
+
+081
+I hear a soft click from inside.   The display resets, then reads...
+
+ ▌ENTER 3RD NUMBER  000 ▐
+
+014
+I hear a soft click from inside.   The display resets, then reads...
+
+ ▌ENTER 4TH NUMBER  000 ▐
+
+109
+I hear a soft click from inside.   The display resets, then reads...
+
+ ▌ENTER 5TH NUMBER  000 ▐
+
+060
+I hear a soft click from inside.   The display resets, then reads...
+
+ ▌ENTER 6TH NUMBER  000 ▐
+
+020
+[ La Chateau    █         Study                       Score: 225  Moves: 153 ]
+I hear a loud click from inside, then a soft click as the display clears and the metal door swings open. Now I can- ... <oh-oh> Careful, I sense something has entered the room. Something that was not here when I came in...
+
+Now what? look
+[ La Chateau    █         Study                       Score: 225  Moves: 154 ]
+
+La Chateau    █         Study
+
+Plush, deep-pile carpeting, imported mahogany bookcases loaded with volumes of
+classic American and European literature, an original portrait of a reclining
+semi-nude by Velazquez gracing the wall behind the huge solid oak desk. This
+just have be Dennis Valeux's private study. An open door leads southeast.
+      There's a wall safe  (Inside original portrait)
+         There's what looks like someone's bank statement
+      There's a combination lock  (Inside original portrait)
+   Sonia walks over and sits down beside me
+   A Doberman Pincher walks over and sits down beside me
+
+Now what? drop sonia
+
+[ La Chateau    █         Study                       Score: 245  Moves: 155 ]
+The Malamute turns her head to one side, trying to make sense of my actions, while the Doberman Pincher walks over to her and lightly places his paw next to hers. As she turns back, the two make eye contact and she recognizes him. Turning back to me, she smiles in that way all huskies smile, then gives two soft barks as a form of thanks before heading off with the other dog for who knows where. Isn't that just like a woman. I was just getting use to having her around, and she goes off with the first good-looking set of fur-covered muscles she sets eyes on. I'm going to miss that four-legged woof-- HEY!
+
+COME ON! ... Get a hold of yourself, Diver. Sonia's just like any other dame ... ah, dog. You've got work to do here. Now let's <sniff...> get with it!
+
+Now what? look
+[ La Chateau    █         Study                       Score: 245  Moves: 156 ]
+
+La Chateau    █         Study
+
+Plush, deep-pile carpeting, imported mahogany bookcases loaded with volumes of
+classic American and European literature, an original portrait of a reclining
+semi-nude by Velazquez gracing the wall behind the huge solid oak desk. This
+just have be Dennis Valeux's private study. An open door leads southeast.
+      There's a wall safe  (Inside original portrait)
+         There's what looks like someone's bank statement
+      There's a combination lock  (Inside original portrait)
+
+Now what? examine the safe
+[ La Chateau    █         Study                       Score: 245  Moves: 157 ]
+Valeux uses an expensive but rather old-world gimmick to hide the location of
+an equally expensive and very hi-tech wall safe equipped with micro-circuitry
+(as evidenced by the LCD display in the door of the safe). The safe is secured
+by a combination lock (dial), of course (why doesn't that surprise me...).
+Which contains:
+   There's what looks like someone's bank statement
+
+Now what? examine the statement
+[ La Chateau    █         Study                       Score: 245  Moves: 158 ]
+Amoung other things, it describes deposits, withdrawals, bank investment records, as well as inter-bank and intra-bank transfers.
+
+Now what? read the statement
+[ La Chateau    █         Study                       Score: 245  Moves: 159 ]
+ TRANSFER FUNDS                                             $12,500.00
+ To Account: Wallace R. Lorenzman               # 1-ZDL-32157-017-0023
+             First Federal Bank of Chicago
+             Main Branch, 2125 South Charles Blvd., Chicago, IL
+
+(NOTE: A hand-written message across the bottom of the bank statement)
+
+  Leo: Add this to the $12,500.00 advance paid to Wally for the con-
+       tract and record the total under Payment for Services Rendered.
+       See that he gets to the airport for his flight to Chicago. He's
+       opening a one-man show at one of my galleries. (initialed) D.V.
+
+Now what? photograph the statement
+[ La Chateau    █         Study                       Score: 265  Moves: 160 ]
+Ok, I take a fast foto of the suspicious statement. Say "CHEESE", Dennis!
+
+Now what? close the safe
+[ La Chateau    █         Study                       Score: 265  Moves: 161 ]
+The wall safe is now closed.
+
+Now what? close the frame
+[ La Chateau    █         Study                       Score: 265  Moves: 162 ]
+The original frame is now closed.
+
+Now what? southeast
+[ La Chateau                 NW                       Score: 265  Moves: 163 ]
+
+La Chateau                 NW
+
+I'm between the hall and the 21st Avenue entrance, at the northwest corner of the fountain. The french doors leading to the foyer are closed.
+
+From here, I can cross the hall( east ), take the long way( northeast ), or parallel the hall( south ). There's an open door to the northwest.
+
+Now what? east
+[ La Chateau                 NE                       Score: 265  Moves: 164 ]
+
+La Chateau                 NE
+
+I'm between the hall and the 20th Avenue entrance, at the northeast corner of the fountain. I can see the service entrance to the southeast.
+
+From here, I can cross the hall( west ), take the long way( northwest ), or parallel the hall( south ). There's an open door to the northeast.
+
+Now what? southeast
+[ La Chateau   Service Entrance                       Score: 265  Moves: 165 ]
+
+La Chateau   Service Entrance
+
+What appears to be expensive Italian marble tile is in reality no-wax linoleum from New Jersey (You know, if I hadn't attended that Home Show over at the Cow Palace last September, I'd have never known the difference).
+
+The way west is blocked by a large fountain, but not entirely cut off. I can make my way around it to the northwest or southwest.
+
+Now what? east
+[ 20TH           ║         20TH                       Score: 265  Moves: 166 ]
+
+20TH           ║         20TH
+
+I'm facing 20th. California is off to the north. Clement is to the south. 
+La-- <sigh...> La Chateau Valeux ... is west.                     <big deal> 
+   There's a Rt-29 bus (parked at the curb)
+
+Now what? board the bus
+
+Flashing my open wallet to the bus driver, I quickly head for an empty seat. The driver put his hand on my arm, clearing his throat...
+
+ "I bank at First San Francisco Security too, Diver. Now would you mind show-
+  ing me your Muni pass?"
+
+I flip the plastic sleeve to one side and show the driver my pass.
+          --- HIT ANY KEY ---
+
+n
+[ ALABAMA      ║        ALABAMA                       Score: 270  Moves: 167 ]
+Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
+
+ALABAMA      ║        ALABAMA
+
+I'm facing Alabama. 17th is to the north. Mariposa is off to the south.
+   There's a Rt-95 bus (parked at the curb)
+
+Now what? north
+[ ALABAMA      ╔           17TH                       Score: 270  Moves: 168 ]
+
+ALABAMA      ╔           17TH
+
+I'm at the corner of Alabama( south ) and 17th( east ).
+
+Somebody forgot his copy of the Chronicle. Too late now, the wind has picked it up and blown it down the street. This Business section features an article about a local mattress factory who claims they have "played a major role in San Francisco's growth year after year." Yeah ... I'll bet they have!
+
+Now what? east
+[ 17TH          ═          17TH                       Score: 270  Moves: 169 ]
+
+17TH          ═          17TH
+
+I'm facing 17th. Alabama is off to the west. Florida is to the east.
+   There's a Rt-88 bus (parked at the curb)
+
+Now what? east
+[ 17TH           ╗      FLORIDA                       Score: 270  Moves: 170 ]
+
+17TH           ╗      FLORIDA
+
+I'm at the corner of 17th( west ) and Florida( south ).
+
+Somebody forgot his copy of the Chronicle. Too late now, the wind has picked it up and blown it down the street. This Community section reports the success of the Ladies Aid Society meeting and raffle. "Every member brought something they no longer needed. Many members brought their husbands." Yeah .. I'll bet!
+
+Now what? south
+[ FLORIDA        ║      FLORIDA                       Score: 270  Moves: 171 ]
+
+FLORIDA        ║      FLORIDA
+
+I'm facing Florida. 17th is off to the north. Mariposa is to the south.
+   There's a Rt-97 bus (parked at the curb)
+
+Now what? board the bus
+
+Flashing my open wallet to the bus driver, I quickly head for an empty seat. The driver put his hand on my arm, clearing his throat...
+
+ "I bank at First San Francisco Security too, Diver. Now would you mind show-
+  ing me your Muni pass?"
+
+I flip the plastic sleeve to one side and show the driver my pass.
+          --- HIT ANY KEY ---
+
+s
+[ ANNIE        ║          ANNIE                       Score: 275  Moves: 172 ]
+Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
+
+ANNIE        ║          ANNIE
+
+I'm facing Annie. Stevenson is to the north. Market is off to the south.
+   There's a Rt-45 bus (parked at the curb)
+
+Now what? south
+[ ANNIE        ╚         MARKET                       Score: 275  Moves: 173 ]
+
+ANNIE        ╚         MARKET
+
+I'm at the corner of Annie( north ) and Market( west ).
+
+That's Pearl Lu'Stre standing out in front of Macklen's bookstore across the street. Don't let those baby-blue eyes, her high coquettish giggle, or that skimpy high-school "rah-rah-rah" cheerleader's outfit fool you. Pearl (Joan Tillerman) is one tough operator. She takes major credit cards - literally!
+
+Now what? east
+[ MARKET        ═        MARKET                       Score: 275  Moves: 174 ]
+
+MARKET        ═        MARKET
+
+I'm facing Market. Annie is to the west. 3rd is off to the east.
+681 Market Street is north.
+ There was a bus stop here (the city removed it last week)
+
+Now what? north
+[ 681 MARKET STREET       Lobby                       Score: 275  Moves: 175 ]
+
+681 MARKET STREET       Lobby
+
+This building, the Monadnock Building, lays claim to an interesting history. Back in the 1930's it housed the offices of the Continental Detective Agency, a company that existed only on paper; built by the hand of Dashiell Hammett. Hammett gave the world Sam Spade who, with his partner Miles Archer, made San Francisco a better place to live and work. Is there any question why I chose to move here and work here.
+
+From the recently restored art deco lobby we can go up to the second floor. There's an open doorway just off to the west.
+
+Now what? west
+[ Buddy's   1-Hour   Photo Shop                       Score: 275  Moves: 176 ]
+
+Buddy's   1-Hour   Photo Shop
+
+Allen "Buddy" Richardson was a former photo-journalist for the Chronicle. His
+most prized possession is an autographed picture of Tony Bennett standing in
+front of a jukebox - his finger pressing B17, "New York, New York", by Frank
+Sinatra. Tony wrote, "Buddy, you print this and I'll break-a you face!  -TB".
+   Buddy looks up from behind the counter
+
+Now what? talk to buddy
+
+Buddy runs around the end of the counter, stopping me before I have a chance to say anything. He picks up the camera and takes a fast look at the film counter. Slapping me on the back, he pulls me over to a side counter...
+
+ "Way to go, buddy-boy. I knew you could do it. Never had the slightest doubt
+  about you Cliff. Here, let me take that into the back room. I'll have those
+  pictures printed up before you can say "mea culprit", or maybe it's "habeas
+  corpuscle". No, it's- ah for crying out loud ... you know what I mean!"
+
+Beverly steps out of the back room, grabs me by the lapels and plants a long wet one full-on-the-lips. When she finally comes up for air, she breathlessly tells me...
+
+ "Thank you, Mr. Diver. Thank you for everything you've done. I believe my
+  sister can rest easier now, knowing that Valeux has been taken care of."
+
+<phew...> I'm a little breathless myself ... but not from running around the
+city for most of the day. I leave the photo shop and head upstairs...
+          --- HIT ANY KEY ---
+
+[ 681 MARKET STREET      Office                       Score: 275  Moves: 176 ]
+681 MARKET STREET      Office
+  Cliff Diver: 681 Market St.  Rm. 210  San Francisco, Calif.  Tue:  8/14/1989
+
+  Three months later, the Chronicle covered the trial of Dennis Valeux...
+
+    ┌─────────────────────────────────────────────────────────────────
+    │ ENTREPRENEUR FOUND GUILTY IN MURDER TRIAL OF BLIND OCEAN ARTIST
+    │ │ A tremendous cheer erupted not only from local artist colonies, │ but from colonies large and small, around the nation as well as │ the world, as everyone learned the facts leading up to the mur│ der of oceanic artist Cynthia Madeline Skapes. The blind artist
+
+  I'm not going to read you the entire article, just the high points...
+
+Dennis Washako Valencia was a greedy and manipulative man who clawed his way up the side of the business ladder, getting what he desired with little care as to who got in his way. Even as a child, he always had things his own way. At the age of eleven, Dennis enlisted a group of neighborhood bullies to see to it that his clubhouse was the only one for seven blocks in any direction, including up. This idea carried over into his adult life, giving his new art galleries their "exclusive" territority. It also marked the debut of Dennis' business policy: Come up with a terrific idea and get someone else to do the dirty work for you; someone like William Lorenzman.
+
+Dennis met Lorenzman at a reception for the opening of his second gallery in Chicago's restored Old Town district. William was displaying his art over at another gallery seven blocks away. Dennis was impressed with the young man's talent and did some research on him. He learned that Lorenzman, a.k.a. Willy the Wrist, had a prison record for a string of forgeries in New York. Dennis brought this up to William, who said he had "dropped that and had turned his talents to painting". He had developed a reputation as an established artist in Chicago and Dennis held his previously secret prison record over him as a form of blackmail.
+
+Lorenzman testified that Dennis had arranged to have him flown him in to San Francisco to "look after" a client he had just secured, Miss Cynthia Skapes. He was familiar with Cynthia's work and after meeting her for the first time began fighting a daily battle with himself; one side of him wanting to learn with Cynthia, the other having to obey Dennis' orders.
+
+  ...a little further along...
+
+A handwriting analyst concluded that Cynthia's signature on each of the Certificates were forgeries produced by Lorenzman. Valeux provided Cynthia with the certificates, switching them with blank sheets when it came time for her to sign them. Dennis positioned guides on the sheets to give Cynthia a sense of area where she was signing. She thought she was signing the certificates. Dennis passed the sheets on to Lorenzman to study. A demonstration displayed a difference between a blind person writing his name using limit guides, and Lorenzmen's unlimited, un-guided style of writing.
+
+  ...and a little further along...
+
+Beverly provided testimony which, combined with other court evidence, placed Lorenzmen at Cynthia's studio the night of her murder. Beverly's lawyer presented Cynthia's painting supplies as exhibit, showing that Cynthia wouldn't have had any use for such a detailed brush as the one that Lorenzmen used to kill her. Beverly pointed out that Cynthia painted what her mind remembered, and that she would have never returned to her work to detail anything.
+
+  ...finally...
+
+After extensive questioning, Lorenzman further testified that Valeux ordered him to search for Cynthia after Beverly had taken her from the mansion. When he found her studio in Davenport, William confronted Cynthia at her easel by the window. Cynthia recognized the rough voice of the man she met and wasn't surprised that he had found her. She also knew why he had come and attempted to escape when he approached, but found herself in a blind corner. Lorenzmen grabbed Cynthia, who struggled as the huge man forced her down in her chair.
+
+As Cynthia fought, Lorenzman reached behind him and grabbed the detail brush from his back pocket. One stroke, and his final still-life was completed.
+
+Cynthia discovered the combination to Dennis' wall safe by sneaking into the study while Fromage discussed household affairs with his staff every Tuesday and Thursday. Her hearing and touch were as finely tuned as those of a safecracker. She cracked the combination inside of four weeks, punching the numbers into the Braille labels. When Lorenzman asked what the labels said, she told him that they contained the painting's title for the benefit of Dennis' "sensory impaired" visitors. There was little problem convincing Lorenzman.
+
+Valeux was found guilty on several charges of selling stolen artwork without authorization and on one or two odd homicide charges here and in Chicago. He showed little emotion as the judge's decisions were read. Typical of someone who cared so little about anyone else but himself. And this case my friends, as they say, was closed. Hey, I'm in luck... nobody's done today's crossword puzzle yet...
+
+Way to go, pal!  I'll see you around (Cliff turns, disappearing into the fog).
+
+Your score is 275 (out of 1000 possible). You have visited 81 locations (out of 128 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+
+Would you like to restart, restore, undo, or quit? 
+
+Would you like to restart, restore, undo, or quit? 
+
+Would you like to restart, restore, undo, or quit? 
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

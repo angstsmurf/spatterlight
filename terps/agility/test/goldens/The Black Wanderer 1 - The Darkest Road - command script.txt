@@ -1,0 +1,146 @@
+
+
+w
+# Homestead: paper, map half, orb, needle, book, other map half
+open desk
+examine desk
+get paper
+examine chair
+get map
+w
+examine table
+get orb
+e
+e
+e
+e
+examine haystack
+examine haystack
+get needle
+get book
+examine manger
+examine manger
+get torn map
+read torn map
+w
+w
+n
+w
+n
+n
+# Elven shoes silence the forest; the Shade gives the word MAJIK
+examine elf
+get shoes
+wear shoes
+s
+e
+n
+z
+s
+w
+n
+n
+n
+swim lake
+d
+# Kissing the mermaid lets the Guardian allow the cave
+kiss mermaid
+u
+swim lake
+s
+w
+s
+w
+s
+get mask
+wear mask
+n
+# Hide the mask to leave the forest; wear it again in the swamp
+hide mask
+e
+n
+e
+s
+s
+s
+e
+e
+e
+wear mask
+n
+n
+wait
+n
+move rock
+get key
+s
+s
+s
+w
+w
+w
+n
+n
+n
+n
+e
+e
+# Ruins: power the orb, climb to the outcrop, say the word
+put orb
+stand dais
+up window
+say majik
+say warning
+nw
+stand still
+e
+examine shrine
+pray shrine
+get goblet
+cut finger
+n
+give goblet
+examine demon
+get diamond
+move bones
+get sigil
+n
+bow
+nw
+w
+insert diamond
+e
+sw
+examine table
+get food
+n
+w
+examine room
+get stone
+get coin
+break stone
+examine room
+pull lever
+look changeling
+w
+rub statuette
+feed dog
+get cat
+s
+examine grasslands
+get rope
+blow fronds
+w
+examine floor
+get medal
+tie rope to cat
+unlock door
+open door
+n
+examine door
+listen
+# Coin, sigil and medal open the last door
+say evil
+e
+sing song
+quit

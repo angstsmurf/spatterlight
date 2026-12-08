@@ -1,0 +1,38 @@
+
+
+e
+get quarter
+w
+n
+n
+w
+n
+n
+ne
+sw
+s
+s
+e
+e
+get camera
+w
+w
+push camera
+sw
+sw
+ne
+ne
+ne
+get on bus
+se
+follow oswald
+n
+s
+e
+se
+ne
+se
+sw
+n
+z
+q

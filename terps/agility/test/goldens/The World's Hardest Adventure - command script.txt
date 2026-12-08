@@ -1,0 +1,95 @@
+
+
+look
+look
+look
+e
+n
+n
+w
+n
+u
+shake tree
+d
+get batteries
+n
+e
+e
+get rug
+get parka
+get lantern
+open left pocket
+get gold key
+score
+n
+get shovel
+get cups
+s
+put rain on cups
+put batteries in lantern
+score
+w
+w
+w
+sw
+open window
+enter window
+drop persian rug
+w
+get painting
+push rug
+open trapdoor
+d
+s
+n
+n
+d
+d
+d
+d
+d
+ring bell
+score
+u
+s
+s
+w
+u
+extinguish lantern
+e
+get persian rug
+exit
+e
+e
+s
+s
+dig
+dig
+dig
+dig
+dig
+light lantern
+d
+d
+n
+extinguish lantern
+look
+n
+n
+n
+n
+n
+n
+n
+n
+sw
+s
+light lantern
+get cane
+score
+e
+u
+score
+quit
+y
+q

@@ -1,0 +1,119 @@
+
+
+nw
+nw
+get stick
+se
+se
+s
+w
+s
+e
+e
+get rock
+w
+nw
+ne
+e
+e
+s
+s
+attack snake with rock
+drop rock
+d
+d
+w
+w
+s
+get lantern
+light lantern
+e
+s
+s
+w
+s
+e
+attack miner with stick
+drop stick
+get key
+get shovel
+get axe
+w
+unlock chest with key
+open chest
+get gun
+get dust
+w
+w
+nw
+se
+s
+w
+attack lion with axe
+get axe
+s
+s
+e
+attack bart with gun
+get gun
+open bar
+get shotgun
+get whiskey
+u
+e
+open dresser
+get jewelry box
+w
+d
+w
+w
+u
+w
+get dress
+e
+s
+get rope
+drop lantern
+n
+d
+e
+s
+s
+e
+get menu
+w
+s
+w
+get poster
+e
+s
+attack man with gun
+get gun
+w
+w
+get bags
+open bags
+e
+e
+push table
+n
+n
+n
+n
+n
+e
+e
+attack sheriff with shotgun
+get shotgun
+drop gun
+get girl
+w
+w
+s
+e
+e
+turn handles
+turn girl
+pull jewel
+q
+y

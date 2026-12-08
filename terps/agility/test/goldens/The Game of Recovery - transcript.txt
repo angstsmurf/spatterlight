@@ -1,0 +1,1188 @@
+
+Loading game...
+
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                           The Game of Recovery              
+                         An Allegorical Adventure            
+
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                COLORS MONO                  
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+THE GAME OF RECOVERY version 1.03  November, 1993
+
+An allegorical adventure
+Copyright (c) June, 1993 by Daniel J. Pallotta
+
+This game is intended for entertainment purposes only and is not intended to support, replace or otherwise supplement any group, program or philosophy. The author takes no responsibility for any damages resulting from use of this game or computer programs associated with it.
+
+The game is complex at times...this version has an expanded help message base. Use the HELP command to get hints when you're stuck.
+
+If you wish to contact the author --
+Cleveland FreeNet (216) 368-3888, mailbox # aa526. Compuserve: 73043,2422 Internet: 73043.2422@compuserve.com (or) aa526@cleveland.freenet.edu
+
+Have fun!
+
+THE BEGINNING
+
+You are lost in the darkness.  The wind drives icy drizzle against your skin as you stand here, shivering.  All you have is a load of battered and ugly things, and nothing but rags to wear.
+
+Desperation fills your soul.  Dim memories of a happier, warmer time haunt your mind, and even these are fading.  You can no longer tell if they were ever real.
+
+Seeking release, you prepare to take your first step into the unknown. Will you find freedom this time, or struggle in vain, only to arrive here again?
+
+[Press any key...]
+
+[ Darkness                                                Score: 0  Moves: 0 ]
+A howling wind blows sleet and rain against you.  All is dark here.
+   There is a sheet of paper here. (Providing light)
+
+> pray for help
+[ Shore of Misty Lake                                     Score: 0  Moves: 1 ]
+Someone's hand grips your arm and leads you through the darkness.
+
+The storm subsides to a light drizzle.
+A dim light grows in the clouds above you to illuminate the area.
+
+You are on the shore of a misty lake, on a small beach.
+
+   There is a rowboat here.
+      A rudder is attached to the back of the boat. There are two oars here. There is a misty lake here. There is a dark wall of fog to the south here. You see a silent stranger here.
+
+> ask stranger about help
+[ Shore of Misty Lake                                    Score: 10  Moves: 2 ]
+The stranger hands you a large burlap sack. "You now have everything you need to fulfill your tasks."
+
+You notice that a new line of words has appeared on the glowing paper.
+
+> ask stranger about rudder
+[ Shore of Misty Lake                                    Score: 10  Moves: 3 ]
+The stranger says nothing, but smiles at you and gets into the boat. The stranger takes hold of the rudder.
+
+You notice that a new line of words has appeared on the glowing paper.
+
+> enter boat
+[ Shore of Misty Lake                                    Score: 10  Moves: 4 ]
+The shackles on your legs force you to hobble painfully. You are now sitting in the boat.
+
+> drop all
+[ Shore of Misty Lake                                    Score: 10  Moves: 5 ]
+Everything you are carrying falls into the boat.
+
+> get oars
+[ Shore of Misty Lake                                    Score: 10  Moves: 6 ]
+You pick up the wooden oars.
+
+> launch boat
+[ Boat                                                   Score: 10  Moves: 7 ]
+You don't have that.
+
+The small boat you are in bobs up and down on the waves of the lake.
+
+   There is a rowboat here.
+      A rudder is attached to the back of the boat. There is a large burlap sack here. There is a set of lock picks here. There is an iron rod here. There is a bundle of weeds here. There is a rawhide whip here. There is a golden crown here. There is a wooden idol here. There is a lump of black, sticky tar here. There is a sheet of paper here. (Providing light) You see a silent stranger here. There is a misty lake here.
+
+> row boat
+[ Rough Water                                            Score: 10  Moves: 8 ]
+The wind blows fiercely across the lake at this point, and huge swells of water threaten to overturn your boat.
+
+   There is a misty lake here.
+      There is a rowboat here.
+         A rudder is attached to the back of the boat.
+         There is a large burlap sack here.
+         There is a set of lock picks here.
+         There is an iron rod here.
+         There is a bundle of weeds here.
+         There is a rawhide whip here.
+         There is a golden crown here.
+         There is a wooden idol here.
+         There is a lump of black, sticky tar here.
+         There is a sheet of paper here. (Providing light)
+         You see a silent stranger here.
+
+> row boat
+[ Island                                                 Score: 10  Moves: 9 ]
+Fear chills your heart as you pass by this place.  Rotting trees lean over the water.  Vines hang down from the branches, scratching you as your boat passes below them.  An unnameable stench irritates your nostrils.
+
+   There is a twisted old vine here.
+   There is a misty lake here.
+      There is a rowboat here.
+         A rudder is attached to the back of the boat.
+         There is a large burlap sack here.
+         There is a set of lock picks here.
+         There is an iron rod here.
+         There is a bundle of weeds here.
+         There is a rawhide whip here.
+         There is a golden crown here.
+         There is a wooden idol here.
+         There is a lump of black, sticky tar here.
+         There is a sheet of paper here. (Providing light)
+         You see a silent stranger here.
+
+> get vine
+[ Island                                                Score: 10  Moves: 10 ]
+You pick up the twisted vine.
+
+> row boat
+[ Whirlpool                                             Score: 10  Moves: 11 ]
+A sudden cross-current has pushed the boat into the outer edge of a fast-spinning whirlpool!  Deadly-looking spires of rock loom at the center.
+
+   There is a misty lake here.
+      There is a rowboat here.
+         A rudder is attached to the back of the boat.
+         There is a large burlap sack here.
+         There is a set of lock picks here.
+         There is an iron rod here.
+         There is a bundle of weeds here.
+         There is a rawhide whip here.
+         There is a golden crown here.
+         There is a wooden idol here.
+         There is a lump of black, sticky tar here.
+         There is a sheet of paper here. (Providing light)
+         You see a silent stranger here.
+   There is a violently-spinning whirlpool here!
+
+> row boat
+[ Dock                                                  Score: 10  Moves: 12 ]
+Your rowing has brought you to safe harbor.  The stranger steers the boat alongside a weatherbeaten old dock, and ties the boat to a post.
+
+An ancient boat landing slopes down to the lake at this place.
+A cobbled road leads west.  In the distance you can see a high mountain.
+   There is a misty lake here.
+      There is a rowboat here.
+         A rudder is attached to the back of the boat.
+         There is a large burlap sack here.
+         There is a set of lock picks here.
+         There is an iron rod here.
+         There is a bundle of weeds here.
+         There is a rawhide whip here.
+         There is a golden crown here.
+         There is a wooden idol here.
+         There is a lump of black, sticky tar here.
+         There is a sheet of paper here. (Providing light)
+         You see a silent stranger here.
+
+> drop oars
+[ Dock                                                  Score: 10  Moves: 13 ]
+The OARS falls into the boat.
+
+> get sack
+[ Dock                                                  Score: 10  Moves: 14 ]
+You pick up the burlap sack.
+
+> get picks
+[ Dock                                                  Score: 10  Moves: 15 ]
+You pick up the lock picks.
+
+> get rod
+[ Dock                                                  Score: 10  Moves: 16 ]
+You pick up the iron rod.
+
+> get weeds
+[ Dock                                                  Score: 10  Moves: 17 ]
+You pick up the bundle of weeds.
+
+> get whip
+[ Dock                                                  Score: 10  Moves: 18 ]
+You pick up the rawhide whip.
+
+> get crown
+[ Dock                                                  Score: 10  Moves: 19 ]
+You pick up the golden crown.
+
+> get idol
+[ Dock                                                  Score: 10  Moves: 20 ]
+You pick up the wooden idol.
+
+> get tar
+[ Dock                                                  Score: 10  Moves: 21 ]
+You pick up the sticky tar.
+
+> get paper
+[ Dock                                                  Score: 10  Moves: 22 ]
+You pick up the glowing paper.
+
+> exit boat
+[ Dock                                                  Score: 10  Moves: 23 ]
+You are now standing on dry land.
+
+> w
+[ Village                                               Score: 10  Moves: 24 ]
+The shackles on your legs force you to hobble painfully.
+
+A cobbled road leads both east and west here.
+   There is a rustic inn to the south.
+   There is a stone chapel on the north side of the road.
+
+> n
+[ Chapel                                                Score: 10  Moves: 25 ]
+The shackles on your legs force you to hobble painfully.
+
+You are in a small chapel built of white limestone.  The place is cold
+and dusty.  Cobwebs adorn the walls and cover the small windows.
+There is an archway to the north.
+   A little shrine is cut into the east wall.
+   Kneeling at the altar is a monk.
+
+> surrender
+[ Chapel                                                Score: 40  Moves: 26 ]
+The monk goes through a doorway to the north and returns with an iron key, which he gives to you. "I think this may solve one of your problems," he says.
+
+You notice that a new line of words has appeared on the glowing paper.
+
+> unlock irons with key
+[ Chapel                                                Score: 40  Moves: 27 ]
+You unlock the irons with the key.
+
+> remove irons
+[ Chapel                                                Score: 40  Moves: 28 ]
+Done.
+
+> open sack
+[ Chapel                                                Score: 60  Moves: 29 ]
+You have opened the sack.
+Inside, you see the following:
+   tin lantern
+
+> s
+[ Village                                               Score: 60  Moves: 30 ]
+A cobbled road leads both east and west here.
+   There is a rustic inn to the south.
+   There is a stone chapel on the north side of the road.
+   A dirty beggar is standing here.
+   A merchant is standing here, looking bored.
+
+> tell beggar about merchant
+[ Village                                               Score: 60  Moves: 31 ]
+"I can see you're down and out," says the beggar. "If you go over and rob that merchant, I'll split the take with you!"
+
+> no
+[ Village                                               Score: 60  Moves: 32 ]
+"Well, if you won't do that, then just stand here and look out for the constable.  I'll go see what I can steal, and we'll still split the take!" The beggar grins wickedly at you and wiggles his fingers.
+
+> no
+[ Inn and Tavern                                        Score: 60  Moves: 33 ]
+The beggar smiles at you.  "I'm really the deputy constable," he says. "I thought you were just another dirty bum, but you've proved me wrong. Let's get you a clean set of clothes and a bite to eat."
+
+With that, he takes you into the inn and gives some coins to the innkeeper. "Give this person a room for the night and a change of clothes," he says.
+
+"I'd advise you to get a job," growls the innkeeper.
+
+You notice that a new line of words has appeared on the glowing paper.
+
+This is the dark, shadowy main room of a typical country inn.
+The plaster walls are supported by beams of roughly-finished dark wood.
+The smell of ale pervades the place, and sawdust covers the floor.
+   There is a bar here.
+   Wooden stairs lead up in the corner of the room.
+   There is a large tankard here. ( on the bar )
+   A drunk is slumped against the bar, sound asleep.
+   A stout innkeeper is here.
+
+> get lantern
+[ Inn and Tavern                                        Score: 60  Moves: 34 ]
+The innkeeper wrinkles his nose as he stares at you.  "You'd better get a bath, stranger," he mutters.  "You smell like a goat!"
+
+You pick up the tin lantern.
+
+> light lantern
+[ Inn and Tavern                                        Score: 60  Moves: 35 ]
+The innkeeper wrinkles his nose as he stares at you.  "You'd better get a bath, stranger," he mutters.  "You smell like a goat!"
+
+The lantern begins to glow.
+
+> u
+[ Rented Room                                           Score: 60  Moves: 36 ]
+The innkeeper wrinkles his nose as he stares at you.  "You'd better get a bath, stranger," he mutters.  "You smell like a goat!"
+
+This is a little room at the inn.  The room is quite small, no more than
+15' square, with a wooden bed against the north wall.
+There is a doorway to the east.
+   There is a wooden bed against the north wall.
+   There is a straw mattress here. ( on the bed )
+   There is a patchwork quilt here. ( on the mattress )
+
+> e
+[ Bathroom                                              Score: 60  Moves: 37 ]
+This is a small bathroom at the inn.
+It is ten feet square, painted white, with green tiles covering the floor.
+A small door opens to the west.
+   There is a cake of soap here.
+   There is a large wooden washtub here.
+      There is soapy water here.
+
+> drop all
+[ Bathroom                                              Score: 60  Moves: 38 ]
+You drop the sack.
+You drop the picks.
+You drop the rod.
+You drop the weeds.
+You drop the whip.
+You drop the crown.
+You drop the idol.
+You drop the tar.
+You drop the vine.
+You drop the lantern.
+You drop the key.
+You drop the paper.
+
+> remove rags
+[ Bathroom                                              Score: 60  Moves: 39 ]
+You take off the rags.
+
+> get water
+[ Bathroom                                              Score: 60  Moves: 40 ]
+All the dirt and grime that has accumulated on you washes away, leaving you feeling squeaky-clean and happy. The innkeeper steps in and takes away your old, filthy clothes. "Got to burn these," he mutters on his way out.  "Gonna have to drain that tub right away, too.  Phew!"
+
+> get all
+[ Bathroom                                              Score: 60  Moves: 41 ]
+You pick up the burlap sack.
+You pick up the lock picks.
+You pick up the iron rod.
+You pick up the bundle of weeds.
+You pick up the rawhide whip.
+You pick up the golden crown.
+You pick up the wooden idol.
+You pick up the sticky tar.
+You pick up the twisted vine.
+You pick up the tin lantern.
+You pick up the iron key.
+You pick up the glowing paper.
+
+> w
+[ Rented Room                                          Score: 100  Moves: 42 ]
+This is a little room at the inn.  The room is quite small, no more than
+15' square, with a wooden bed against the north wall.
+There is a doorway to the east.
+   There is a set of new clothes here.
+   There is a pair of shoes here.
+   There is a gray cloak here.
+      There is a white gem here.
+   There is a wooden bed against the north wall.
+   There is a straw mattress here. ( on the bed )
+   There is a patchwork quilt here. ( on the mattress )
+
+> push mattress
+[ Rented Room                                          Score: 100  Moves: 43 ]
+Pushing on the mattress is a cute idea, but does nothing significant.
+
+> wear clothes
+[ Rented Room                                          Score: 100  Moves: 44 ]
+You put on the clothes.
+
+> wear shoes
+[ Rented Room                                          Score: 100  Moves: 45 ]
+You put on the shoes.
+
+> wear cloak
+[ Rented Room                                          Score: 100  Moves: 46 ]
+You put on the cloak.
+
+> d
+[ Inn and Tavern                                       Score: 100  Moves: 47 ]
+This is the dark, shadowy main room of a typical country inn.
+The plaster walls are supported by beams of roughly-finished dark wood.
+The smell of ale pervades the place, and sawdust covers the floor.
+   There is a bar here.
+   Wooden stairs lead up in the corner of the room.
+   There is a large tankard here. ( on the bar )
+   A drunk is slumped against the bar, sound asleep.
+   A stout innkeeper is here.
+
+> n
+[ Village                                              Score: 100  Moves: 48 ]
+A cobbled road leads both east and west here.
+   There is a rustic inn to the south.
+   There is a stone chapel on the north side of the road.
+
+> w
+[ Village                                              Score: 100  Moves: 49 ]
+A cobbled road leads both east and west here.
+   A dirty old shack is on the south side.
+   The village jail stands on the north side of the road.
+
+> w
+[ Village                                              Score: 100  Moves: 50 ]
+A cobbled road leads both east and west here.
+A narrow, grassy path leads south.
+   There is a trading post to the north.
+
+> n
+[ Trading Post                                         Score: 150  Moves: 51 ]
+Dry goods of all sorts are stacked on the shelves, which reach from
+floor to ceiling.  Jars of candy sit on the wooden counter.
+   There is a loaf of rye bread here.
+   There is a bar of soap here.
+   A large glass jar filled with candy sits on the counter.
+      There are two pounds of chocolate candy here.
+   There is a steel sword here.
+   The trader smiles at you from behind the counter.
+
+> show picks to trader
+[ Trading Post                                         Score: 150  Moves: 52 ]
+The shopkeeper looks closely at your PICKS.  "Hmm..." he says. "That looks interesting.  What else have you got?"
+
+> show weeds to trader
+[ Trading Post                                         Score: 150  Moves: 53 ]
+The shopkeeper looks closely at your WEEDS.  "Hmm..." he says. "That looks interesting.  What else have you got?"
+
+> show whip to trader
+[ Trading Post                                         Score: 150  Moves: 54 ]
+The shopkeeper looks closely at your WHIP.  "Hmm..." he says. "That looks interesting.  What else have you got?"
+
+> show idol to trader
+[ Trading Post                                         Score: 150  Moves: 55 ]
+The shopkeeper looks closely at your IDOL.  "Hmm..." he says. "That looks interesting.  What else have you got?"
+
+> show tar to trader
+[ Trading Post                                         Score: 150  Moves: 56 ]
+The shopkeeper looks closely at your TAR.  "Hmm..." he says. "That looks interesting.  What else have you got?"
+
+> show rod to trader
+[ Trading Post                                         Score: 150  Moves: 57 ]
+"I've seen all I need to see," says the trader.  "I'll take the lock picks." He reaches over and takes the lock picks from you. "You can take any two things from the shelf as payment," he says.
+
+You notice that a new line of words has appeared on the glowing paper.
+
+The trader turns around and nails a small sign to the wall.
+
+> ask trader about sign
+[ Trading Post                                         Score: 150  Moves: 58 ]
+"Well," he smiles, "I need someone to clean out the old shack down the road. It's a tough job, but I'll pay you six silver coins if you do it."
+
+> get sign
+[ Trading Post                                         Score: 150  Moves: 59 ]
+"Great!" says the trader.  "Clean out the old shack up the road. Come back when you're finished and I'll pay you."
+
+> get soap
+[ Trading Post                                         Score: 150  Moves: 60 ]
+You pick up the bar of soap.
+
+> get bread
+[ Trading Post                                         Score: 150  Moves: 61 ]
+You pick up the rye bread.
+
+> s
+[ Village                                              Score: 150  Moves: 62 ]
+A cobbled road leads both east and west here.
+A narrow, grassy path leads south.
+   There is a trading post to the north.
+
+> w
+[ Dark Forest                                          Score: 150  Moves: 63 ]
+All is silent in this gloomy place.
+Paths lead off in all directions through the tall pine trees and undergrowth.
+
+> ne
+[ Forest Glen                                          Score: 150  Moves: 64 ]
+This is a little round clearing in the dark forest.
+   There is an old well here.
+   A broken windlass is mounted to the framework. ( on the well )
+   There are two square posts here.
+
+> tie vine
+[ Forest Glen                                          Score: 150  Moves: 65 ]
+You TIE the VINE to the .
+One end of the vine falls into the well.
+
+> d
+[ Bottom of Well                                       Score: 150  Moves: 66 ]
+This small, round room is cut from the living rock.  It is dark and cold
+down here, not to mention wet.  Dim light from above allows you to see
+a large crack in the wall to the north, leading down.
+   A twisted vine hangs from above.
+
+> n
+[ Crevice                                              Score: 150  Moves: 67 ]
+In this narrow passage, the weight of the basalt bedrock seems to press against you from above and from the sides.  The darkness is unbearable.
+
+> n
+[ Abandoned Mine                                       Score: 150  Moves: 68 ]
+You are in a square room, obviously cut by human hands (with tools). This is the entrance to an abandoned mine.  Tunnels lead off everywhere.
+
+> ne
+[ Tunnel                                               Score: 150  Moves: 69 ]
+You are in a dark, dank tunnel.
+
+> se
+[ Underground Stream                                   Score: 150  Moves: 70 ]
+This passage is extremely narrow.
+An underground stream runs from south and enters a hole to the north here. There is a deep place at this point, and a small, rocky "beach."
+
+> s
+[ Underground Stream                                   Score: 150  Moves: 71 ]
+This passage is so narrow, you feel like thread in a needle. An underground stream runs from the south to the north here. The stream is shallow.
+
+> s
+[ Crevasse                                             Score: 150  Moves: 72 ]
+You are barely able to move, it is so narrow here.
+A waterfall cascades from the high reaches of this crevasse, and becomes an
+underground stream that runs to the north.
+   There is a warped wooden bucket here.
+
+> get bucket
+[ Crevasse                                             Score: 150  Moves: 73 ]
+You pick up the wooden bucket.
+
+> put tar in bucket
+[ Crevasse                                             Score: 150  Moves: 74 ]
+You PUT the TAR in the BUCKET.
+
+> n
+[ Underground Stream                                   Score: 150  Moves: 75 ]
+This passage is so narrow, you feel like thread in a needle. An underground stream runs from the south to the north here. The stream is shallow.
+
+> n
+[ Underground Stream                                   Score: 150  Moves: 76 ]
+This passage is extremely narrow.
+An underground stream runs from south and enters a hole to the north here. There is a deep place at this point, and a small, rocky "beach."
+
+> nw
+[ Tunnel                                               Score: 150  Moves: 77 ]
+You are in a dark, dank tunnel.
+
+> sw
+[ Abandoned Mine                                       Score: 150  Moves: 78 ]
+You are in a square room, obviously cut by human hands (with tools). This is the entrance to an abandoned mine.  Tunnels lead off everywhere.
+
+> u
+[ Crevice                                              Score: 150  Moves: 79 ]
+In this narrow passage, the weight of the basalt bedrock seems to press against you from above and from the sides.  The darkness is unbearable.
+
+> u
+[ Bottom of Well                                       Score: 150  Moves: 80 ]
+This small, round room is cut from the living rock.  It is dark and cold
+down here, not to mention wet.  Dim light from above allows you to see
+a large crack in the wall to the north, leading down.
+   A twisted vine hangs from above.
+
+> s
+[ Bottom of Well                                       Score: 150  Moves: 81 ]
+You can't go that way.
+
+> u
+[ Forest Glen                                          Score: 150  Moves: 82 ]
+This is a little round clearing in the dark forest.
+   There is an old well here.
+   There is a twisted old vine here.
+   A broken windlass is mounted to the framework. ( on the well )
+   There are two square posts here.
+
+> sw
+[ Dark Forest                                          Score: 150  Moves: 83 ]
+All is silent in this gloomy place.
+Paths lead off in all directions through the tall pine trees and undergrowth.
+
+> sw
+[ Pond                                                 Score: 150  Moves: 84 ]
+This is a little round clearing in the dark forest. You are standing at the edge of a small pond.  Lily pads cover the water.
+
+> fill bucket
+[ Pond                                                 Score: 150  Moves: 85 ]
+You have filled the bucket.
+
+> put soap in bucket
+[ Pond                                                 Score: 150  Moves: 86 ]
+The bar of soap sinks into the the water, which soon becomes soapy.
+
+> ne
+[ Dark Forest                                          Score: 150  Moves: 87 ]
+All is silent in this gloomy place.
+Paths lead off in all directions through the tall pine trees and undergrowth.
+
+> e
+[ Village                                              Score: 150  Moves: 88 ]
+A cobbled road leads both east and west here.
+A narrow, grassy path leads south.
+   There is a trading post to the north.
+
+> e
+[ Village                                              Score: 150  Moves: 89 ]
+A cobbled road leads both east and west here.
+   A dirty old shack is on the south side.
+   The village jail stands on the north side of the road.
+
+> s
+[ Shack                                                Score: 150  Moves: 90 ]
+This is an old, one-room shanty.
+It is a hodge-podge of scrap lumber, sheet metal and badly-cut logs.
+   The walls are smeared with filth.
+   Grease and grime cover the floor.
+   Garbage has overflowed the trash can and lies stinking on the floor.
+
+> clean shack
+[ Shack                                                Score: 150  Moves: 91 ]
+Using the bundle of weeds, you clean the shack.
+
+The wet, soapy weeds, combined with your elbow grease, prove to be more than a match for the dirt and grime, and you soon have the shack cleaned up.
+
+The weeds crumble away.
+
+You notice that a new line of words has appeared on the glowing paper.
+
+> n
+[ Village                                              Score: 150  Moves: 92 ]
+A cobbled road leads both east and west here.
+   The village jail stands on the north side of the road.
+
+> w
+[ Village                                              Score: 150  Moves: 93 ]
+A cobbled road leads both east and west here.
+A narrow, grassy path leads south.
+   There is a trading post to the north.
+
+> n
+[ Trading Post                                         Score: 150  Moves: 94 ]
+Dry goods of all sorts are stacked on the shelves, which reach from
+floor to ceiling.  Jars of candy sit on the wooden counter.
+   A large glass jar filled with candy sits on the counter.
+      There are two pounds of chocolate candy here.
+   There is a steel sword here.
+   The trader smiles at you from behind the counter.
+
+> ask trader about coins
+[ Trading Post                                         Score: 210  Moves: 95 ]
+The trader hands you six silver coins.
+"Thank you for doing such a good job," he says.
+
+> eat bread
+[ Trading Post                                         Score: 210  Moves: 96 ]
+You bite off a chunk of the bread -- it's delicious. There is enough left to feed 5 people.
+
+> s
+[ Village                                              Score: 210  Moves: 97 ]
+A cobbled road leads both east and west here.
+A narrow, grassy path leads south.
+   There is a trading post to the north.
+
+> e
+[ Village                                              Score: 210  Moves: 98 ]
+A cobbled road leads both east and west here.
+   The village jail stands on the north side of the road.
+
+> e
+[ Village                                              Score: 210  Moves: 99 ]
+A cobbled road leads both east and west here.
+   There is a rustic inn to the south.
+   There is a stone chapel on the north side of the road.
+
+> n
+[ Chapel                                              Score: 210  Moves: 100 ]
+You are in a small chapel built of white limestone.  The place is cold
+and dusty.  Cobwebs adorn the walls and cover the small windows.
+There is an archway to the north.
+   You see a set of leg irons.
+   A little shrine is cut into the east wall.
+   Kneeling at the altar is a monk.
+
+> kneel
+[ Chapel                                              Score: 210  Moves: 101 ]
+You are KNEELing.
+
+> give idol to monk
+[ Chapel                                              Score: 280  Moves: 102 ]
+The monk takes the idol from you.  "I can see you have no further need of this," he says.  He reaches into a fold of his robes.  "Take this amulet. It bears a symbol of my calling, and will serve to remind you."
+
+You notice that a new line of words has appeared on the glowing paper.
+
+> sleep
+[ Chapel                                              Score: 280  Moves: 103 ]
+Time passes...
+...and you awaken feeling refreshed.
+
+> sleep
+[ Chapel                                              Score: 280  Moves: 104 ]
+Time passes...
+...and you awaken feeling refreshed.
+
+> sleep
+[ Chapel                                              Score: 280  Moves: 105 ]
+Time passes...
+...and you awaken feeling refreshed.
+
+> sleep
+[ Chapel                                              Score: 280  Moves: 106 ]
+Time passes...
+...and you awaken feeling refreshed.
+
+> wait
+[ Chapel                                              Score: 280  Moves: 107 ]
+Time passes...
+
+> wait
+[ Chapel                                              Score: 280  Moves: 108 ]
+Time passes...
+
+> wait
+[ Chapel                                              Score: 280  Moves: 109 ]
+Time passes...
+
+> wait
+[ Chapel                                              Score: 280  Moves: 110 ]
+Time passes...
+
+> wait
+[ Chapel                                              Score: 280  Moves: 111 ]
+Time passes...
+
+> wait
+[ Chapel                                              Score: 280  Moves: 112 ]
+Time passes...
+
+> wait
+[ Chapel                                              Score: 280  Moves: 113 ]
+Suddenly, you see someone to whom you owe ten silver pieces, shaking his fist.  "Hey!" he shouts.  "I've been looking for you!  I've given you every chance in the world to pay me, and you're not getting away this time! I'll have you thrown in jail!"  The bill collector is very red in the face.
+
+All you have on you is 6 silver pieces, and you need those to buy food at the inn...
+
+> pay collector
+[ Jail Cell                                           Score: 360  Moves: 114 ]
+You notice that a new line of words has appeared on the glowing paper.
+
+The collector takes your 6 silver coins.  "This isn't enough!" he yells.  "You've caused me enough trouble!  I'm having you arrested! Constable!  Constable!"
+
+Suddenly, someone grabs your arm.  It's the constable! "You're under arrest for non-payment of debts," he says.  "Let's go."
+
+You are taken to the village jail.  The constable takes away your iron rod. "Can't let you keep this," he says.  "You'd break out in no time!"
+
+You are in a jail cell, roughly 10' square.  The walls are of thick stone.
+   There is an iron cot here.
+   There is a black iron door here.
+   There is a wooden stool here.
+   Iron bars separate the cell from the jailhouse.
+   There is a sleeping guard here.
+
+> get stool
+[ Jail Cell                                           Score: 360  Moves: 115 ]
+As you pull on the stool, one of the legs gives way.  The guard tips over and falls to the floor.  Startled, he wakes up and pulls his sword, waving it madly around the room.  Then he blinks at you.
+
+"Please, don't tell the constable I was asleep!" he says. "I'll do anything you ask!"
+
+> ask guard about collector
+[ Jail Cell                                           Score: 360  Moves: 116 ]
+"I'll be right back!" says the guard.
+Time passes...
+The guard returns with the bill collector, who is still red-faced. "Make it fast," growls the collector.  "I won't waste time with you!"
+
+> apologize to collector
+[ Jail Cell                                           Score: 450  Moves: 117 ]
+The bill collector's harsh expression softens. "Well, I suppose you did pay me something," he says.  "If you can make up the difference somehow, I'll get you out of here."
+
+You notice that a new line of words has appeared on the glowing paper.
+
+> give whip to collector
+[ Jail                                                Score: 450  Moves: 118 ]
+The collector takes the whip and examines it.  "Well, I might be able to sell this," he says.  "It really doesn't even the score, but since you've been so willing, I think I can forgive you."
+
+The collector smiles at you and departs.
+
+Later, the constable returns and unlocks your cell. "You're free to go," he says.  "Try to stay out of trouble."
+
+This jail is built of large rough fieldstones.
+The only opening is a narrow doorway to the south.
+   A wall of iron bars is to the north.
+   There is an iron door here.
+   A stern constable is standing here.
+
+> get gem
+[ Jail                                                Score: 450  Moves: 119 ]
+You pick up the white gem.
+
+> put gem in crown
+[ Jail                                                Score: 450  Moves: 120 ]
+You PUT the GEM in the CROWN.
+
+> s
+[ Village                                             Score: 450  Moves: 121 ]
+A cobbled road leads both east and west here.
+   The village jail stands on the north side of the road.
+
+> e
+[ Village                                             Score: 450  Moves: 122 ]
+A cobbled road leads both east and west here.
+   There is a rustic inn to the south.
+   There is a stone chapel on the north side of the road.
+
+> s
+[ Inn and Tavern                                      Score: 450  Moves: 123 ]
+This is the dark, shadowy main room of a typical country inn.
+The plaster walls are supported by beams of roughly-finished dark wood.
+The smell of ale pervades the place, and sawdust covers the floor.
+   There is a bar here.
+   Wooden stairs lead up in the corner of the room.
+   There is a large tankard here. ( on the bar )
+   An unhappy Prince is here.
+   A stout innkeeper is here.
+
+> give crown to prince
+[ Inn and Tavern                                      Score: 550  Moves: 124 ]
+The Prince places the crown on his head.  "Now I am ready to go and fight for my kingdom," he announces.  "For returning my royal jewels to me, I hereby make you my Knight."  He reaches into his pocket and gives you a medallion.
+
+"As long as you wear this medallion, you will be my personal guard, and will share in my fortunes.  You must never leave my side!"
+
+You notice that a new line of words has appeared on the glowing paper.
+
+> meditate
+[ Inn and Tavern                                      Score: 660  Moves: 125 ]
+"I am going to war for my lost kingdom," announces the prince.  "Now that you are my knight, I command you to follow me on this noble quest!"
+
+A quiet feeling steals over you.  The noise of the room seems to vanish. New strength of spirit grows within you.  An answer comes -- you must rid yourself of the prince, for someone else is in dire need of your help.
+
+You notice that a new line of words has appeared on the glowing paper.
+
+> give medallion to prince
+[ Inn and Tavern                                      Score: 660  Moves: 126 ]
+A faint cry for help echoes from across the lake. "Please," pleads the prince.  "You must come."
+
+"What!" cries the Prince.  "You would refuse to be my knight?  Away with you, then!  I'll rescue my kingdom myself!"  With that, he snatches the medallion away from you and strides off toward the west.
+
+> n
+[ Village                                             Score: 660  Moves: 127 ]
+A faint cry for help echoes from across the lake.
+
+A cobbled road leads both east and west here.
+   There is a rustic inn to the south.
+   There is a stone chapel on the north side of the road.
+
+> e
+[ Dock                                                Score: 660  Moves: 128 ]
+A faint cry for help echoes from across the lake.
+
+An ancient boat landing slopes down to the lake at this place.
+A cobbled road leads west.  In the distance you can see a high mountain.
+   There is a misty lake here.
+      There is a rowboat here.
+         There are two oars here.
+         A rudder is attached to the back of the boat.
+         You see a silent stranger here.
+
+> enter boat
+[ Boat                                                Score: 660  Moves: 129 ]
+A faint cry for help echoes from across the lake. You are now sitting in the boat.
+
+The small boat you are in bobs up and down on the waves of the lake.
+
+   There is a rowboat here.
+      There are two oars here. A rudder is attached to the back of the boat. You see a silent stranger here.
+
+> drop all
+[ Boat                                                Score: 660  Moves: 130 ]
+A faint cry for help echoes from across the lake. Everything you are carrying falls into the boat.
+
+> get oars
+[ Boat                                                Score: 660  Moves: 131 ]
+A faint cry for help echoes from across the lake. You pick up the wooden oars.
+
+> row boat
+[ Rough Water                                         Score: 660  Moves: 132 ]
+A faint cry for help echoes from across the lake.
+
+The wind blows fiercely across the lake at this point, and huge swells of water threaten to overturn your boat.
+
+   There is a misty lake here.
+      There is a rowboat here.
+         A rudder is attached to the back of the boat.
+         There is a large burlap sack here.
+         There is a loaf of rye bread here.
+         There is a warped wooden bucket here.
+            There is soapy water here.
+         You see a tin lantern here. (glowing) (Providing light)
+         There is an iron key here.
+         There is a sheet of paper here. (Providing light)
+         You see a silent stranger here.
+
+> row boat
+[ Island                                              Score: 660  Moves: 133 ]
+A faint cry for help echoes from across the lake.
+
+Fear chills your heart as you pass by this place.  Rotting trees lean over the water.  Vines hang down from the branches, scratching you as your boat passes below them.  An unnameable stench irritates your nostrils.
+
+   There is a misty lake here.
+      There is a rowboat here.
+         A rudder is attached to the back of the boat.
+         There is a large burlap sack here.
+         There is a loaf of rye bread here.
+         There is a warped wooden bucket here.
+            There is soapy water here.
+         You see a tin lantern here. (glowing) (Providing light)
+         There is an iron key here.
+         There is a sheet of paper here. (Providing light)
+         You see a silent stranger here.
+
+> row boat
+[ Whirlpool                                           Score: 660  Moves: 134 ]
+A faint cry for help echoes from across the lake.
+
+A sudden cross-current has pushed the boat into the outer edge of a fast-spinning whirlpool!  Deadly-looking spires of rock loom at the center.
+
+   There is a misty lake here.
+      There is a rowboat here.
+         A rudder is attached to the back of the boat.
+         There is a large burlap sack here.
+         There is a loaf of rye bread here.
+         There is a warped wooden bucket here.
+            There is soapy water here.
+         You see a tin lantern here. (glowing) (Providing light)
+         There is an iron key here.
+         There is a sheet of paper here. (Providing light)
+         You see a silent stranger here.
+   There is a violently-spinning whirlpool here!
+
+> row boat
+[ Shore of Misty Lake                                 Score: 660  Moves: 135 ]
+A faint cry for help echoes from across the lake.
+
+You are on the shore of a misty lake, on a small beach.
+
+   There is a rowboat here.
+      A rudder is attached to the back of the boat.
+      There is a large burlap sack here.
+      There is a loaf of rye bread here.
+      There is a warped wooden bucket here.
+         There is soapy water here.
+      You see a tin lantern here. (glowing) (Providing light)
+      There is an iron key here.
+      There is a sheet of paper here. (Providing light)
+      You see a silent stranger here.
+   There is a misty lake here.
+   There is a dark wall of fog to the south here.
+
+> get paper
+[ Shore of Misty Lake                                 Score: 660  Moves: 136 ]
+You hear a cry for help from within the wall of darkness to the south. You pick up the glowing paper.
+
+> exit boat
+[ Shore of Misty Lake                                 Score: 660  Moves: 137 ]
+You hear a cry for help from within the wall of darkness to the south. You are now standing on dry land.
+
+> s
+[ Darkness                                            Score: 550  Moves: 138 ]
+You hear a cry for help from within the wall of darkness to the south.
+
+A howling wind blows sleet and rain against you.  All is dark here.
+   A forlorn person sits weeping here.
+
+> look
+[ Darkness                                            Score: 550  Moves: 139 ]
+A howling wind blows sleet and rain against you.  All is dark here.
+   A forlorn person sits weeping here.
+
+> lead person
+[ Shore of Misty Lake                                 Score: 660  Moves: 140 ]
+The person stumbles along beside you.
+Soon, both of you arrive on the beach, where the boat is.
+
+You are on the shore of a misty lake, on a small beach.
+
+   There is a rowboat here.
+      A rudder is attached to the back of the boat.
+      There is a large burlap sack here.
+      There is a loaf of rye bread here.
+      There is a warped wooden bucket here.
+         There is soapy water here.
+      You see a tin lantern here. (glowing) (Providing light)
+      There is an iron key here.
+      You see a silent stranger here.
+   There is a misty lake here.
+   There is a dark wall of fog to the south here.
+   A forlorn person sits weeping here.
+
+> give oars to person
+[ Shore of Misty Lake                                 Score: 660  Moves: 141 ]
+The person takes the oars, examines them, puts them in the boat, then climbs into the boat and sits there squinting at you.  "I've never rowed a boat before -- will you help me?"
+
+You notice that a new line of words has appeared on the glowing paper.
+
+> enter boat
+[ Boat                                                Score: 660  Moves: 142 ]
+You are now sitting in the boat.
+
+The small boat you are in bobs up and down on the waves of the lake.
+
+   There is a rowboat here.
+      There are two oars here.
+      A rudder is attached to the back of the boat.
+      There is a large burlap sack here.
+      There is a loaf of rye bread here.
+      There is a warped wooden bucket here.
+         There is soapy water here.
+      You see a tin lantern here. (glowing) (Providing light)
+      There is an iron key here.
+      There is a forlorn person here.
+      You see a silent stranger here.
+
+> help person
+[ Island                                              Score: 660  Moves: 143 ]
+The person strains at the oars, constantly looking this way and that in a frightened manner.  The boat wobbles through the waves.
+
+Fear chills your heart as you pass by this place.  Rotting trees lean over the water.  Vines hang down from the branches, scratching you as your boat passes below them.  An unnameable stench irritates your nostrils.
+
+   There is a misty lake here.
+      There is a rowboat here.
+         There are two oars here.
+         A rudder is attached to the back of the boat.
+         There is a large burlap sack here.
+         There is a loaf of rye bread here.
+         There is a warped wooden bucket here.
+            There is soapy water here.
+         You see a tin lantern here. (glowing) (Providing light)
+         There is an iron key here.
+         There is a forlorn person here.
+         You see a silent stranger here.
+
+> help person
+[ Rough Water                                         Score: 660  Moves: 144 ]
+The person strains at the oars, constantly looking this way and that in a frightened manner.  The boat wobbles through the waves.
+
+The wind blows fiercely across the lake at this point, and huge swells of water threaten to overturn your boat.
+
+   There is a misty lake here.
+      There is a rowboat here.
+         There are two oars here.
+         A rudder is attached to the back of the boat.
+         There is a large burlap sack here.
+         There is a loaf of rye bread here.
+         There is a warped wooden bucket here.
+            There is soapy water here.
+         You see a tin lantern here. (glowing) (Providing light)
+         There is an iron key here.
+         There is a forlorn person here.
+         You see a silent stranger here.
+
+> help person
+[ Mass of Reeds                                       Score: 660  Moves: 145 ]
+The person strains at the oars, constantly looking this way and that in a frightened manner.  The boat wobbles through the waves.
+
+Thick growths of reeds surround you here, rising high above your head.
+
+   There is a rowboat here.
+      There are two oars here.
+      A rudder is attached to the back of the boat.
+      There is a large burlap sack here.
+      There is a loaf of rye bread here.
+      There is a warped wooden bucket here.
+         There is soapy water here.
+      You see a tin lantern here. (glowing) (Providing light)
+      There is an iron key here.
+      There is a forlorn person here.
+      You see a silent stranger here.
+
+> help person
+[ Whirlpool                                           Score: 660  Moves: 146 ]
+The person strains at the oars, constantly looking this way and that in a frightened manner.  The boat wobbles through the waves.
+
+A sudden cross-current has pushed the boat into the outer edge of a fast-spinning whirlpool!  Deadly-looking spires of rock loom at the center.
+
+   There is a misty lake here.
+      There is a rowboat here.
+         There are two oars here.
+         A rudder is attached to the back of the boat.
+         There is a large burlap sack here.
+         There is a loaf of rye bread here.
+         There is a warped wooden bucket here.
+            There is soapy water here.
+         You see a tin lantern here. (glowing) (Providing light)
+         There is an iron key here.
+         There is a forlorn person here.
+         You see a silent stranger here.
+   There is a violently-spinning whirlpool here!
+
+> help person
+[ Dock                                                Score: 660  Moves: 147 ]
+The person strains at the oars, constantly looking this way and that in a frightened manner.  The boat wobbles through the waves.
+
+Despite the wild rowing of the person holding the oars, you have arrived at safe harbor.
+
+The person smiles at you and says, "Thanks for your help," then takes the sack and some other things and trudges off into the village.
+
+You see a light shining on the mountain to the west.
+
+An ancient boat landing slopes down to the lake at this place.
+A cobbled road leads west.  In the distance you can see a high mountain.
+   There is a rowboat here.
+      There are two oars here.
+      A rudder is attached to the back of the boat.
+      There is a loaf of rye bread here.
+      There is a warped wooden bucket here.
+         There is soapy water here.
+      You see a tin lantern here. (glowing) (Providing light)
+      There is an iron key here.
+      You see a silent stranger here.
+
+> get all
+[ Dock                                                Score: 660  Moves: 148 ]
+You pick up the wooden rowboat.
+
+> exit boat
+[ Dock                                                Score: 660  Moves: 149 ]
+You are now standing on dry land.
+
+> w
+[ Village                                             Score: 660  Moves: 150 ]
+A cobbled road leads both east and west here.
+   There is a rustic inn to the south.
+   There is a stone chapel on the north side of the road.
+
+> w
+[ Village                                             Score: 660  Moves: 151 ]
+A cobbled road leads both east and west here.
+   The village jail stands on the north side of the road.
+
+> w
+[ Village                                             Score: 660  Moves: 152 ]
+A cobbled road leads both east and west here.
+A narrow, grassy path leads south.
+   There is a trading post to the north.
+
+> w
+[ Dark Forest                                         Score: 660  Moves: 153 ]
+All is silent in this gloomy place.
+Paths lead off in all directions through the tall pine trees and undergrowth.
+
+> w
+[ Mountain                                            Score: 660  Moves: 154 ]
+Rising before you is a tall and craggy mountain of granite.
+   There is a granite mountain here.
+
+> climb mountain
+[ Mountain                                            Score: 660  Moves: 155 ]
+The mountainside is steep and craggy.
+Small rocks tumble down the slope as you climb.
+
+> climb mountain
+[ Mountain                                            Score: 660  Moves: 156 ]
+The mountain gets steeper and rockier here, very treacherous footing.
+
+> climb mountain
+[ Mountain                                            Score: 660  Moves: 157 ]
+The mountain is nearly impossible to climb here. You could fall to your death at any moment.
+
+> climb mountain
+[ Top of Mountain                                     Score: 660  Moves: 158 ]
+Here, on the mountain peak, you would be able to see the entire countryside if not for the thick mist that surrounds you. Snow and ice cover the rocks here -- it is very slippery.
+
+> w
+[ Mountain Pass                                       Score: 780  Moves: 159 ]
+This is a narrow mountain pass, leading to a valley west of the mountain.
+It is very cold and windy here.
+   There is a golden mirror here.
+
+> w
+[ Road                                                Score: 660  Moves: 160 ]
+You are trudging along a dirt road that runs east and west.
+
+The road before you leads up into the green hills, where the sun shines on wildflowers.  Beyond the hills, you can see blue mountains.  White, fluffy clouds move across the bright blue sky, but there are also some rain clouds in the distance.  Birds sing in the nearby trees; butterflies skip through the sweet, warm air.  You see people from all walks of life on the road ahead of you, waving.
+
+A happy feeling swells inside you.  You are free.
+   There is a road sign here.
+
+> 
+<end of input>

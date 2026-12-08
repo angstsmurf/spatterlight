@@ -1,0 +1,169 @@
+
+
+read parchment
+get parchment
+s
+get clamshell
+n
+d
+n
+ne
+climb tree
+get bird
+d
+w
+w
+give feather to hermit
+e
+n
+n
+n
+w
+w
+push switch
+get cup
+e
+give cup to beggar
+examine fountain
+get cup
+e
+n
+s
+e
+get shield
+w
+w
+get brush
+get brush
+e
+n
+w
+n
+w
+u
+throw clamshell
+d
+e
+n
+e
+s
+u
+get step
+get shell
+drop step
+u
+w
+enter painting
+n
+get hammer
+get chalice
+out
+w
+n
+get bread
+s
+enter painting
+feed bread to girl
+out
+e
+n
+paint canvas
+s
+e
+e
+enter painting
+n
+read book
+# bookworm password (from the registration manual)
+imp
+w
+get dusty grail
+e
+s
+w
+d
+d
+n
+n
+z
+s
+e
+s
+e
+drop all
+get potion
+u
+pour potion on skeleton
+get chalice
+tell servant
+d
+get all
+w
+s
+w
+s
+s
+s
+get pearl
+e
+give pearl to alchemist
+w
+s
+e
+z
+yes
+w
+w
+give herbs to woman
+e
+s
+s
+w
+open cabinet
+get golden cup
+e
+# wait in the forest until the faerie is drawn to the ring
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+n
+n
+n
+n
+n
+n
+e
+n
+n
+w
+s
+u
+u
+e
+e
+enter painting
+z
+out
+w
+w
+d
+d
+n
+n
+z
+n
+attack field with sword
+get holy grail
+
+quit

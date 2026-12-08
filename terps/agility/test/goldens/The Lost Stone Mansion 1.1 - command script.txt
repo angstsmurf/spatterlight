@@ -1,0 +1,108 @@
+# The Lost Stone Mansion 1.1 -- derived from the game database (CMD 45-52, 17-22 win chain).
+# Leopards respawn at random: shoot with 'fire crossbow to leopard' (the 'at' form hits the built-in kill, no points).
+
+
+get flashlight
+turn on flashlight
+read sign
+n
+get stick
+get water
+kill bat with stick
+n
+get dagger
+get jewelbox
+open jewelbox
+open trapdoor
+look
+get marble
+n
+n
+get key
+n
+touch mirror
+look
+get needle
+n
+n
+look
+read message
+unlock safe with black key
+open safe
+look in safe
+unlock chest with needle
+open chest
+search chest
+put marble in cylinder
+examine tray
+get all
+drop water
+get long key
+n
+get crossbow
+fire crossbow to leopard
+n
+get book
+w
+get bow
+n
+get sword
+get brick
+fire crossbow to leopard
+w
+kill rattlesnake with sword
+fire bow to corpse
+n
+open grill
+n
+n
+n
+n
+get bag
+open bag
+u
+s
+w
+w
+get diamond
+s
+get bandage
+sw
+s
+n
+s
+s
+s
+sw
+sw
+bandage gunther
+n
+ne
+get torch
+s
+fire crossbow to leopard
+s
+n
+n
+n
+get match
+light torch with match
+sw
+fire crossbow to cobra
+venture cave
+fire bow to panther
+n
+climb ladder
+unlock hatchway with long key
+open hatchway
+enter hatchway
+search vault
+get emerald
+put emerald in cylinder
+put cylinder in pyramid
+
+
+
+
+
+q

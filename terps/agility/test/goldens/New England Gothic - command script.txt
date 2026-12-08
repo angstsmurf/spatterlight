@@ -1,0 +1,193 @@
+# Own route from the game data. 255/265: the chest's treasure never becomes reachable.
+
+open satchel
+get key
+get coins
+get matches
+get letter
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+open door
+go door
+e
+tell stationmaster
+e
+s
+pick lily
+n
+n
+se
+get shoe
+nw
+ne
+e
+knock on door
+tell woman
+drink tea
+pay woman
+w
+w
+sw
+s
+e
+se
+s
+push door
+get candle
+ne
+n
+se
+e
+give lily to ghost
+z
+z
+give lily to ghost
+w
+nw
+ne
+w
+ne
+n
+nw
+read sundial
+n
+read post
+e
+e
+n
+get shovel
+s
+e
+get lantern
+get oats
+feed horse
+w
+s
+w
+sw
+n
+unlock door
+go door
+e
+get vase
+feed cat
+pet cat
+z
+tiger lily
+get tiny key
+push door
+light candle
+d
+open box
+get newspaper
+u
+w
+w
+n
+ne
+n
+n
+n
+get spyglass
+s
+s
+u
+u
+e
+wear glasses
+open bible
+get map
+read map
+s
+w
+open drawer
+get diary
+unlock diary
+get diary
+examine mirror
+open vanity
+e
+e
+examine shelf
+get bankbook
+w
+n
+w
+u
+u
+l
+go door
+tell john
+s
+s
+sw
+se
+nw
+open door
+tell john
+s
+se
+dig earth
+open bag
+get gem
+ne
+w
+ne
+n
+n
+go door
+w
+n
+ne
+n
+sw
+d
+get unimpressive key
+u
+u
+u
+u
+u
+u
+open trunk
+open trunk
+get license
+d
+d
+e
+s
+d
+unlock portal
+open portal
+l
+e
+go door
+s
+s
+sw
+se
+se
+s
+find john
+ne
+enter
+light lantern
+n
+n
+n
+open chest
+s
+ne
+open locket
+sw
+s
+s
+w
+sw
+kiss john

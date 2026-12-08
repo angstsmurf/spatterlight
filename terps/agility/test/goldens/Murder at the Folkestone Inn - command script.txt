@@ -1,0 +1,38 @@
+
+
+read newspaper
+d
+s
+n
+n
+read book
+get pen
+e
+w
+u
+open bag
+get books
+read books
+w
+push door
+n
+x spittoon
+get envelope
+read envelope
+d
+e
+get knife
+get railing
+vault railing
+e
+die
+s
+get stick
+d
+s
+n
+give envelope
+x jacket
+w
+kiss violet
+quit

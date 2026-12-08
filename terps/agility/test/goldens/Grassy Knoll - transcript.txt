@@ -1,0 +1,429 @@
+
+Loading game...
+
+                +------------------------------------------+
+                |              GRASSY KNOLL:               |
+                |     The JFK Assassination Simulation     |
+                |                                          |
+                |          Beta Copy of Release 1          |
+                |               95% Complete               |
+                |           Not to be released.            |
+                |                                          |
+                | Game and Text Copyright 1995 by Tom Kidd |
+                |            Reptilian Software            |
+                +------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+It's been six years since you last saw Dana Wilkins, your old High School Sweetheart. Since then, you've graduated from Texas A&M, and you're starting to make a name for yourself in your field. However, true love still eludes you, and you hear that Dana is single. She called Wednesday. She wanted to meet you. She said that it was urgent.
+
+Well, it's at least worth a shot. She lives in Grand Prarie, Texas, and she works at the School Book Depository, which is somewhere on Elm Street in Dallas.
+
+On the upside, Dana was a real looker back in Texas High School, class of '57. On the downside, Dallas is a whole 3 hours away from Texarkana, Texas.
+
+        So, on November 22, 1963, you take off from work, and head for
+Big "D". When you get near the Dealy Plaza, around 10:00, it takes about an
+hour to find a parking space some three blocks away. Seems some parade is in
+town. Oh, yes, the President's in it. Great. You can't get to Dealy until
+12:00. You've got to meet Dana for lunch at noon. No doubt she'll also want
+to watch the parade as well. Great. She works on the second floor of the
+School Book Depository. Perfect. This promises to be an interesting weekend.
+          --- HIT ANY KEY ---
+
+[ Outside DCCCB                                          Score: 0   12:00 pm ]
+
+Outside DCCCB
+You are standing outside the Dallas County Criminal Courts Building, where all of the city's criminal trials are being held. These guys probably can't handle any more crime in this city. From here, a sidewalk leads north, while the building eneters to the east.
+
+  Illustrations:   scene
+
+> e
+[ The DCCCB                                              Score: 5   12:02 pm ]
+
+The DCCCB
+This is the Dallas County Criminal Courts Building. It is bustling with
+lawyers, judges, and tourists, most of which are seeking shelter from the
+Texas heat outside. There is an exit to the west.
+   There is a quarter on the ground here.
+
+  Illustrations:   scene
+
+> get quarter
+[ The DCCCB                                              Score: 5   12:04 pm ]
+You are now carrying the rusted quarter.
+
+> w
+[ Outside DCCCB                                          Score: 5   12:06 pm ]
+
+Outside DCCCB
+You are standing outside the Dallas County Criminal Courts Building, where all of the city's criminal trials are being held. These guys probably can't handle any more crime in this city. From here, a sidewalk leads north, while the building eneters to the east.
+
+  Illustrations:   scene
+
+> n
+[ Outside the DCRB                                       Score: 5   12:09 pm ]
+
+Outside the DCRB
+You're standing outside the Dallas County Records building. Your uncle was born in Dallas, and if your guess is correct, his birth certificate is in there somewhere. You can follow the sidewalk to the north or south, or you can beat the heat by entering the building to the east.
+
+  Illustrations:   scene
+
+> n
+[ Outside the Dal-Tex Building.                          Score: 5   12:10 pm ]
+
+Outside the Dal-Tex Building.
+You're standing outside the Dal-Tex Building. You don't have a clue what Dal-Tex makes (or even if it's a company), and the outside of this establisment doesn't help much. You can cross Houston Street to the west, or you can enter the building to the east.
+
+  Illustrations:   scene
+
+> w
+[ Outside the SBD                                        Score: 5   12:13 pm ]
+
+Outside the SBD
+Well, you've made it to the School Book Depository. There are people hanging
+around outside, some even sitting down on the grass outside, to watch the
+parade. There are also some people sitting at open windows, hoping to catch
+a glimpse of the parade. The enterance to the School Book Depository is to
+the north. Across the street to the east is the Dal-Tex Building. Across Elm
+street to the south is a large grassy field. And to the southwest is
+Pergolas.
+   There is a man here, among others, standing particularly close to Elm Street.
+
+  Illustrations:   scene
+
+> n
+[ The School Book Depository                             Score: 5   12:14 pm ]
+
+The School Book Depository
+This is the School Book Depository's Main Entrance. The building appears to be being refurbished, and there are lots of workers moving about. There are people working here, and there is a foyer to the north. There is also some stairs to the southeast.
+
+  Illustrations:   scene
+
+> n
+[ Foyer, first floor                                     Score: 5   12:17 pm ]
+
+Foyer, first floor
+This is a Foyer of sorts, whose exits lead north, northeast, and to the south. There are some workers in outfits here, all giving you that "you don't belong here" look.
+
+  Illustrations:   scene
+
+> ne
+[ Mr. Truly's Office                                     Score: 5   12:19 pm ]
+
+Mr. Truly's Office
+This appears to be the somewhat well-kept (and somewhat empty) office of a Mr.
+Roy S. Truly. The only exit is to the southwest.
+   There is a man sitting here, in a business suit.
+
+  Illustrations:   scene
+
+> sw
+[ Foyer, first floor                                     Score: 5   12:19 pm ]
+
+Foyer, first floor
+This is a Foyer of sorts, whose exits lead north, northeast, and to the south. There are some workers in outfits here, all giving you that "you don't belong here" look.
+
+  Illustrations:   scene
+
+> s
+[ The School Book Depository                             Score: 5   12:21 pm ]
+
+The School Book Depository
+This is the School Book Depository's Main Entrance. The building appears to be being refurbished, and there are lots of workers moving about. There are people working here, and there is a foyer to the north. There is also some stairs to the southeast.
+
+  Illustrations:   scene
+
+> s
+[ Outside the SBD                                        Score: 5   12:24 pm ]
+
+Outside the SBD
+Well, you've made it to the School Book Depository. There are people hanging
+around outside, some even sitting down on the grass outside, to watch the
+parade. There are also some people sitting at open windows, hoping to catch
+a glimpse of the parade. The enterance to the School Book Depository is to
+the north. Across the street to the east is the Dal-Tex Building. Across Elm
+street to the south is a large grassy field. And to the southwest is
+Pergolas.
+   There is a man here, among others, standing particularly close to Elm Street.
+
+  Illustrations:   scene
+
+> e
+[ Outside the Dal-Tex Building.                          Score: 5   12:24 pm ]
+You can see what appear to be Secret Service Men in the windows of the 6th floor of the School Book Depository
+
+Outside the Dal-Tex Building.
+You're standing outside the Dal-Tex Building. You don't have a clue what Dal-Tex makes (or even if it's a company), and the outside of this establisment doesn't help much. You can cross Houston Street to the west, or you can enter the building to the east.
+
+  Illustrations:   scene
+
+> e
+[ The Dal-Tex Building                                  Score: 10   12:24 pm ]
+
+The Dal-Tex Building
+This is the Dal-Tex Building, and the insides don't give much help as to
+exactly what in the hell the Dal-Tex Building is. There are some people here,
+and the place is at least air conditioned. There is an exit to the west.
+   There is a Camera here.
+
+  Illustrations:   scene
+
+> get camera
+[ The Dal-Tex Building                                  Score: 10   12:25 pm ]
+You are now carrying the expensive camera.
+
+> w
+[ Outside the Dal-Tex Building.                         Score: 10   12:25 pm ]
+
+Outside the Dal-Tex Building.
+You're standing outside the Dal-Tex Building. You don't have a clue what Dal-Tex makes (or even if it's a company), and the outside of this establisment doesn't help much. You can cross Houston Street to the west, or you can enter the building to the east.
+
+  Illustrations:   scene
+
+> w
+[ Outside the SBD                                       Score: 10   12:28 pm ]
+ The parade is passing by.
+And here's the president.
+Wait.
+He's been shot.
+More shots are ringing out.
+He's been shot in the head.
+The limo drives on.
+
+Outside the SBD
+Well, you've made it to the School Book Depository. There are people hanging
+around outside, some even sitting down on the grass outside, to watch the
+parade. There are also some people sitting at open windows, hoping to catch
+a glimpse of the parade. The enterance to the School Book Depository is to
+the north. Across the street to the east is the Dal-Tex Building. Across Elm
+street to the south is a large grassy field. And to the southwest is
+Pergolas.
+   There is a man here, among others, standing particularly close to Elm Street.
+
+  Illustrations:   scene
+
+> push camera
+[ Outside the SBD                                       Score: 60   12:29 pm ]
+ The parade is passing by.
+And here's the president. Wait. He's been shot. More shots are ringing out. He's been shot in the head. The limo drives on. As you push the button in this location, the man standing here says, "Hey! You found it! My Camera! Thanks a lot!" And you get a warm, fuzzy feeling inside.
+
+> sw
+[ Pergolas                                              Score: 60   12:30 pm ]
+ The parade is passing by.
+And here's the president.
+Wait.
+He's been shot.
+More shots are ringing out.
+He's been shot in the head.
+The limo drives on.
+
+Pergolas
+You're standing here outside some pergolas (structures consisting of parallel
+colonnades supporting an open roof of girders and cross rafters). Across Elm
+Street to the southeast is a large grassy field. To the northeast is the
+School Book Depository, and to the southwest, there is a grassy knoll.
+   There is a man here, standing on the Stairwell, holding an 8mm Movie Camera.
+
+  Illustrations:   scene
+
+> sw
+[ Grassy Knoll                                         Score: 110   12:32 pm ]
+
+Grassy Knoll
+This appears to be a grassy knoll. As with everything today, there are a lot
+of people here. There is a nice shade tree here, right up near a spiked
+wooden fence. To the northeast are some pergolas, and across the street to
+the east, there is a grassy field. To the south, there is a triple underpass
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> ne
+[ Pergolas                                             Score: 110   12:33 pm ]
+There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
+
+Pergolas
+You're standing here outside some pergolas (structures consisting of parallel
+colonnades supporting an open roof of girders and cross rafters). Across Elm
+Street to the southeast is a large grassy field. To the northeast is the
+School Book Depository, and to the southwest, there is a grassy knoll.
+   There is a woman here, staring at you.
+   There is a man here, standing on the Stairwell, holding an 8mm Movie Camera.
+
+  Illustrations:   scene
+
+> ne
+[ Outside the SBD                                      Score: 110   12:33 pm ]
+There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
+
+Outside the SBD
+Well, you've made it to the School Book Depository. There are people hanging
+around outside, some even sitting down on the grass outside, to watch the
+parade. There are also some people sitting at open windows, hoping to catch
+a glimpse of the parade. The enterance to the School Book Depository is to
+the north. Across the street to the east is the Dal-Tex Building. Across Elm
+street to the south is a large grassy field. And to the southwest is
+Pergolas.
+   There is a woman here, staring at you.
+   There is a man here, among others, standing particularly close to Elm Street.
+
+  Illustrations:   scene
+
+> ne
+[ Elm and Main Street                                  Score: 110   12:36 pm ]
+There is a man, with the name Oswald on his outfit, leaving the School Book Depository, despite all of the police and others surrounding the entrance. If you want, you can follow him to the northeast.
+
+There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
+
+ The parade is passing by.
+And here's the president.
+Wait.
+He's been shot.
+More shots are ringing out.
+He's been shot in the head.
+The limo drives on.
+
+Elm and Main Street
+ The man known as Oswald gets on a bus here at the intersection of Elm and
+Main Street. If you wish, you can board the bus and see where he goes, or
+you can go back to Dealy Plaza to the southeast.
+   There is a White Bus Here
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> get on bus
+[ Paydras and Lamar Street                             Score: 110   12:45 pm ]
+You get on the Bus, where the driver asks for a quarter. You give it to him, and then the bus goes to Paydras Street and Lamar Street. Then Oswald gets off the bus, as do you. Then Oswald goes to the southeast. You can also go to Dealy Plaza to the southwest.
+
+Paydras and Lamar Street
+ Here, Oswald goes southeast. You can follow him, or go to the southwest, back
+to Dealy Plaza.
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> se
+[ Commerce and Lamar Street.                           Score: 110   12:46 pm ]
+
+Commerce and Lamar Street.
+ Here, Oswald hails a cab. If you want, you can FOLLOW OSWALD.
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> follow oswald
+[ Beckley and Neely                                    Score: 110   12:54 pm ]
+
+Beckley and Neely
+ You grab the bottom of the cab, and get out from under it when it gets to
+the intersection of Berkley and Neely Streets. Oswald doesn't see you. Hey, it
+could happen! Oswald isn't here, but you could've swore he went north. Might
+as well go North and follow him.
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> n
+[ 1026 North Beckley Ave.                              Score: 110    1:04 pm ]
+
+1026 North Beckley Ave.
+ Here, at 1026 North Beckley Ave., is a rooming house. Oswald leaves here and
+goes south. Never even saw you.
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> s
+[ Davis and Beckley Street                             Score: 110    1:06 pm ]
+
+Davis and Beckley Street
+ This is the intersection of Davis and Beckley Street. Oswald went east from
+here.
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> e
+[ Davis and Commerce Street                            Score: 110    1:06 pm ]
+
+Davis and Commerce Street
+ This is the intersection of Davis and Crawford Street. Oswald went southeast
+from here.
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> se
+[ 10th and Commerce Street                             Score: 110    1:09 pm ]
+
+10th and Commerce Street
+ This is the intersection of 10th and Crawford Street. Oswald went northeast
+from here. From the northeast, you can hear gunshots. Great.
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> ne
+[ 10th St. and Patton Ave.                             Score: 110    1:16 pm ]
+
+10th St. and Patton Ave.
+ This is the intersection of 10th St. and Patton Ave. You can see Oswald going
+southeast.
+    There is a body here.
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> se
+[ Crawford St. and Jefferson Blv                       Score: 110    1:16 pm ]
+
+Crawford St. and Jefferson Blv
+ This is the intersection of Crawford St. and Jefferson Blvd. Oswald probably
+went southwest from here
+   There is a nondescript jacket lying on the ground here.
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> sw
+[ Texas Theater                                        Score: 610    1:51 pm ]
+
+Texas Theater
+ This is the Texas Theater, where you think you just saw Oswald go into.
+However, it is currently being swarmed by cops. You can enter the theater to
+the north, or start heading back to the south.
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> n
+[ Jail Cell                                            Score: 610    2:31 pm ]
+"Well, since you obviously saw the incident, we have to take you in for questioning," says Officer Bill Cook. And with that, you are taken to jail.
+
+Jail Cell
+ This is a jail cell in the Dallas Police Department, and you are alone. It
+is obvious that you will be here for a while.
+   There is a woman here, staring at you.
+
+  Illustrations:   scene
+
+> z
+[z -> wait]
+[ Game Over.                                           Score: 610    2:31 pm ]
+Well, since this is a dark day in the history of America, it will take some time to sort things out. In Addition, it will be a long time, if ever, to prove that the man that you followed killed Kennedy. But you've got a date next weekend with Dana, so things could be worse. Time passes...
+
+Game Over.
+   There is a woman here, staring at you.
+
+Your score is 610 (out of 715 possible). You have visited 24 locations (out of 48 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

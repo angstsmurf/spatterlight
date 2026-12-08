@@ -1,0 +1,834 @@
+
+Loading game...
+
+                            ESCAPE FROM THE ELI
+                       An Interactive Adventure Game
+                          For Learners of English
+                           by Lowell Riethmuller
+                          University of Delaware
+                                August 1992
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+You have heard stories since childhood about brave students from your country who have taken the trip across the ocean to the United States and enrolled in the English Language Institute of the University of Delaware.  And you heard rumors that most of these students disappeared and were never heard from again.
+
+Now you have finished your high school work and it's time to prepare for your future.  You have decided to pursue the goal that has eluded so many international students -- a certificate from the ELI of the University of Delaware.  Your parents and friends have warned you not to take the risk.  They want you to stay home and get a job.  But you are a determined person and can not resist a challenge.  Your application to the ELI has been accepted and you have received your F-1 visa.  You've bought your plane ticket and are ready to go.
+
+     Your study experience at the ELI will be filled with dangers.
+You will encounter many hostile forces.  But if you are clever and
+keep your mind on your work, you might possibly succeed.  Your
+mission, now that you've decided to accept it, is to show up at the
+ELI at the beginning of the September session, attend classes, do
+the required work, and receive the coveted ELI T-Shirt and
+certificate.  It won't be easy.  Good luck!
+          --- HIT ANY KEY ---
+
+[ Delaware Express Shuttle                                Score: 0  Moves: 0 ]
+You arrived at the Philadelphia International Airport a few hours ago, went through customs, and are now riding in the Delaware Express Shuttle.  You are coming down Main Street and are amazed at all the wonderful sights of this university town. Along the street you see Roy Rogers and the National Five and Ten.  To the west is the University of Delaware and the English Language Institute.  After months of preparation the big day has finally arrived.  You can't wait to get started and make new friends.
+
+At this point you have only one possible choice of commands. Type the word WEST when the computer asks you What Now?
+
+> 
+
+> w
+[ Front room of ELI office at 25                          Score: 0  Moves: 1 ]
+You are in the ELI office.  Chris Wolfe is sitting at his desk talking on the telephone. There are suitcases and packages piled almost to the ceiling.  People are coming in and out of the door. You don't know anyone.  Soon Chris tells you that he found an apartment for you at College Town.  You can move in today.  But first you have to go with the other students to the Opening Ceremonies in Kirkbride 206 where you'll meet your teachers and get your class schedule.
+
+You have several choices here.  Choose one of these commands:
+
+     -- examine the handbook
+     -- read the handbook and take it
+     -- North
+   There is an important ELI Student Handbook here
+
+> n
+[ Front porch of ELI                                      Score: 0  Moves: 2 ]
+You are standing on the front porch of the ELI wearing your backpack.  To the west is the visitors' parking lot.  To the east is the Kappa Alpha fraternity house where you can hear some shouting and screams.  Two students are sitting on the ELI porch talking in Spanish.  Some other students are walking north to attend the Opening Ceremonies for the first day of Session I.
+
+Your choices are:
+
+     -- examine the old paper
+     -- read the old paper and take it
+     -- North
+   You see an old piece of paper on the sidewalk
+
+> n
+[ Kirkbride 206                                           Score: 0  Moves: 3 ]
+You are in Kirkbride 206 to attend the opening ceremonies for Session I.  There are a lot of new students sitting in the rows of seats.  Some teachers are standing around a long table in the front of the room picking up their class rosters.  There is another table with coffee, tea, and doughnuts.  Dr. Stevens is writing the names of teachers and tutors on the board.  A veteran ELI student introduces himself to you and asks you a few questions.  Soon he will introduce you to the assembled group as his new friend.  After you've met your teacher and the ceremonies are finished you have to go to the bookstore.
+
+Your choices are:
+
+     -- examine the book list
+     -- examine the class schedule
+     -- read the book list and take it
+     -- read the class schedule and take it
+     -- East
+   Your class schedule is here
+   There is a book list here
+
+> e
+[ South College Avenue                                    Score: 0  Moves: 4 ]
+You have just left the Opening Ceremonies wearing your backpack and are standing on South College Avenue.  Next to you is Smith Hall.  Above you is the overpass leading to the mall and the UD bookstore.  You don't really understand where the bookstore is but you see other ELI students walking up the overpass.
+
+You have to decide what direction to go.  Type the question mark key [?] to get a list of possible directions.
+
+> u
+[ Overpass                                                Score: 0  Moves: 5 ]
+You are on the overpass and it continues to the east.  Below you can see the traffic on South College Avenue.  To the east is the university mall area.
+
+There is only one direction in which you can go from here.
+
+> e
+[ Overpass                                                Score: 0  Moves: 6 ]
+You are at the east end of the overpass.  Down the stairs is the university mall.
+
+> d
+[ Mall                                                    Score: 0  Moves: 7 ]
+You are now standing on the mall.  Behind you is the overpass.
+The mall sidewalk continues east.  North is Sharp Lab.
+   There is a baseball cap here
+
+> e
+[ Mall                                                    Score: 0  Moves: 8 ]
+You are continuing along the sidewalk.  The sidewalk now branches
+off into several directions.  South is Mitchell Hall.  North is
+Sharp Lab.  The other students seem to be going east.
+   There is a cook book here
+
+> e
+[ Mall                                                    Score: 0  Moves: 9 ]
+You are continuing on the Mall. Around you are Brown Lab, Hullihen Hall, and Memorial Hall.  The sidewalk goes off in different directions.  You can't go north or northeast because there is construction going on.
+
+> se
+[ UD bookstore                                           Score: 5  Moves: 10 ]
+You have arrived at the UD bookstore.  You see all kinds of
+clothing and souvenirs in the corner.  Downstairs is the ELI book
+section.  Northwest is the mall.
+   There is a Cool Dude standing here
+
+> d
+[ ELI book section                                       Score: 5  Moves: 11 ]
+Here you see a lot of ELI students and teachers crowding around a
+bookshelf that says ELI.  Here is where you buy your books for your
+classes.  Suddenly you feel sick.  Maybe it's from all the travel
+over the past few days. You haven't had much sleep. You think you'd
+better see a doctor.
+   There is a pronunciation book here.
+   There is a Longman's English dictionary here
+   There is a glittering bracelet here
+   There is a red book here
+
+> get pronunciation book
+[ ELI book section                                       Score: 5  Moves: 12 ]
+You pick up the pronunciation book.
+
+> get red book
+[ ELI book section                                       Score: 5  Moves: 13 ]
+You pick up the red book.
+
+> u
+[ Bookstore entrance                                     Score: 5  Moves: 14 ]
+You are back upstairs at the entrance to the bookstore.  You're still feeling sick.  If you've finished buying your books, it's time to move on.  To the southwest is the Health Center where you can see a doctor.  To the west is Hullihen Hall, where you get your ID card.
+
+> sw
+[ UD Health Center                                      Score: 10  Moves: 15 ]
+You are in Laurel Hall -- the UD Health Center.  You have seen a
+doctor.  He gave you some medicine and you feel better.  To the
+northeast is the UD bookstore.  To the northwest is Hullihen Hall.
+   You see a doctor's note here
+
+> get note
+[ UD Health Center                                      Score: 10  Moves: 16 ]
+You pick up the doctor's note.
+
+> nw
+[ Hullihen Hall                                         Score: 20  Moves: 17 ]
+You are in Hullihen Hall.  This building has all the important
+administrative offices, cashier, and ID office.  You need to go to
+the library after you do your business in Hullihen Hall.  The
+library is south.
+   Your student ID card is here
+
+> get id card
+[ Hullihen Hall                                         Score: 20  Moves: 18 ]
+You pick up the id card.
+
+> s
+[ Morris Library                                        Score: 20  Moves: 19 ]
+You are in the Morris Library.  All around you are DELCAT computers, card catalogs, and students coming in and out. To the northwest is South College Avenue.  You've decided to go downstairs to the Media Room to watch a movie on videotape.
+
+> d
+[ Media room                                            Score: 20  Moves: 20 ]
+You are in the media room.  You've shown your ID card and were given headphones and a video tape of "Back To The Future."  It's time to relax and enjoy the movie.  After the movie is finished you need to go west and return the film to the media desk.
+
+> w
+[ Media desk                                            Score: 20  Moves: 21 ]
+You are at the media desk.  You have returned the tape.  Now it's time to go back upstairs.
+
+> u
+[ Morris Library                                        Score: 20  Moves: 22 ]
+You have finished watching "Back To The Future" and are back on the main floor of the library.  To the northwest is South College Avenue.
+
+> nw
+[ South College Avenue                                  Score: 20  Moves: 23 ]
+You are standing on South College Avenue by the library entrance. Southeast is the library.  Northwest is Amstel Avenue and that's where you have to go now.
+
+> nw
+[ Amstel Ave                                            Score: 20  Moves: 24 ]
+You are now on Amstel Ave.  This street begins at South College Avenue and runs west to Elkton Road.  To the south is the student mailbox in the ELI office.  You haven't checked to see if you have any mail yet.
+
+> s
+[ Student Mailbox                                       Score: 20  Moves: 25 ]
+You are standing at the student mailbox in the front room of the
+ELI.  To the east is Chris Wolfe's desk.
+   There is a post card here for you
+
+> e
+[ Chris Wolfe's desk                                    Score: 20  Moves: 26 ]
+You are standing next to Chris' desk.  It seems to be the local
+center of activity.  He's on the phone trying to arrange a night
+for the annual hayride at Dempsey's Farm.  Students are sitting on
+the sofas and standing around the desk.  Papers and books are
+scattered on top of the desk.  South, in the next room, is Polly's
+desk.
+   A secret paper is here
+   There is a sharp knife here
+   A cheerful student is here
+
+> get secret paper
+[ Chris Wolfe's desk                                    Score: 20  Moves: 27 ]
+You pick up the secret paper.
+
+> get knife
+[ Chris Wolfe's desk                                    Score: 20  Moves: 28 ]
+You pick up the sharp knife.
+
+> w
+[ Student Mailbox                                       Score: 20  Moves: 29 ]
+You are standing at the student mailbox in the front room of the
+ELI.  To the east is Chris Wolfe's desk.
+   There is a post card here for you
+
+> n
+[ Amstel Ave                                            Score: 20  Moves: 30 ]
+You are back on Amstel Avenue after leaving the office.  This street begins at South College Avenue and runs west to Elkton Road.
+
+> w
+[ Amstel Avenue                                         Score: 20  Moves: 31 ]
+You are walking on Amstel Ave.  The street runs east and west.
+West is the way to Rodney where you have some of your classes.  To
+your right is Smith Hall, but the way is blocked because they are
+tearing up the ground to repair air conditioning pipes. To the
+south is the UD President's house.  To the north is an important
+orientation meeting with Dr. Lomis that you must attend.
+   There is a flashlight here.
+
+> n
+[ Orientation meeting                                   Score: 20  Moves: 32 ]
+You are attending an important meeting with Dr. Lomis, the
+International Student Advisor.  He welcomes you to the University
+of Delaware and explains some rules about study in the USA.  You
+are not allowed to work.  You are here to study.  You must keep
+your visa up to date.  If you leave the United States for a
+vacation, you must show your visa to the immigration officials upon
+your return in order to re-enter the country.
+   There is a valuable instruction manual here
+
+> s
+[ Amstel Avenue                                         Score: 20  Moves: 33 ]
+You are walking on Amstel Ave.  The street runs east and west.
+West is the way to Rodney where you have some of your classes.  To
+your right is Smith Hall, but the way is blocked because they are
+tearing up the ground to repair air conditioning pipes. To the
+south is the UD President's house.  To the north is an important
+orientation meeting with Dr. Lomis that you must attend.
+   There is a flashlight here.
+
+> w
+[ Amstel Ave                                            Score: 20  Moves: 34 ]
+You are continuing on Amstel Ave.  To the north you see the
+Schilling-Douglas Hair Styling School.  To the south is Amy Dupont
+Hall.
+   A land shark jumps out from behind a tree
+
+> attack shark with knife
+[ Amstel Ave                                            Score: 20  Moves: 35 ]
+You kill the shark; it vanishes in a cloud of red smoke.
+
+> w
+[ Elkton Road & Amstel Ave                              Score: 20  Moves: 36 ]
+You are standing at the intersection of Elkton Road and Amstel Ave. Elkton Road runs north and south.  Rodney is to the northwest. Northeast is the Crab Trap Restaurant.  It's a little messy walking along Amstel Avenue because there was a big rain storm last night. To get to your apartment you have to walk south on Elkton Road.
+
+> ne
+[ Crab Trap entrance                                    Score: 20  Moves: 37 ]
+You are in front of the Crab Trap Restaurant.  There are tables
+outside the door on the patio but the weather is bad and you don't
+want to sit outside.  In addition the traffic is very noisy.  The
+restaurant is east.
+   There is a pair of attractive earrings here
+
+> get earrings
+[ Crab Trap entrance                                    Score: 20  Moves: 38 ]
+You pick up the ear earrings.
+
+> sw
+[ Elkton Road & Amstel Ave                              Score: 20  Moves: 39 ]
+You are standing at the intersection of Elkton Road and Amstel Ave. Elkton Road runs north and south.  Rodney is to the northwest. Northeast is the Crab Trap Restaurant.  It's a little messy walking along Amstel Avenue because there was a big rain storm last night. To get to your apartment you have to walk south on Elkton Road.
+
+> s
+[ Elkton Road                                           Score: 20  Moves: 40 ]
+You are going along Elkton Road, which continues north and south. To the east you see Pizza Hut and a Conoco station.  West is Kinko's Copy Store.  To get to your apartment you need to go south.
+
+> s
+[ Elkton Road                                           Score: 20  Moves: 41 ]
+You are continuing south on Elkton Road.  In various directions are apartments, restaurants, and markets.  To your left is the College Town Apartments building where you live.
+
+> e
+[ College Town Building                                 Score: 20  Moves: 42 ]
+You are standing at the entrance of the College Town building. Your apartment is upstairs.
+
+> u
+[ Lobby of College Town                                 Score: 20  Moves: 43 ]
+You are in the lobby on the second floor of your building.  Your apartment is on the east.  The door to your apartment is locked.
+
+> open backpack
+[ Lobby of College Town                                 Score: 20  Moves: 44 ]
+You have opened the backpack.
+Inside, you see the following:
+   valid passport
+   pencil box
+   tape player
+
+> open box
+[ Lobby of College Town                                 Score: 20  Moves: 45 ]
+You have opened the box.
+Inside, you see the following:
+   brass key
+   fine-point pencil
+   felt-tip pen
+   click eraser
+
+> get brass key
+[ Lobby of College Town                                 Score: 20  Moves: 46 ]
+You pick up the brass key.
+
+> e
+[ College Town apartment                                Score: 25  Moves: 47 ]
+This is your very own apartment.  The first time you've lived away
+from your parents.  Your roommate is from Costa Rica.  The
+apartment has a long sofa.  Posters of Japan, Costa Rica, and Bon
+Jovi are on the wall.  You have a telephone but it's not hooked up
+yet.
+   You see a pair of rubber boots here
+   There is a large radio here
+   Your weekly journal is here
+
+> get boots
+[ College Town apartment                                Score: 25  Moves: 48 ]
+You pick up the rubber boots.
+
+> get journal
+[ College Town apartment                                Score: 25  Moves: 49 ]
+You pick up the weekly journal.
+
+> w
+[ Lobby of College Town                                 Score: 25  Moves: 50 ]
+You are in the lobby on the second floor of your building.  Your apartment is on the east.  The door to your apartment is locked.
+
+> drop brass key
+[ Lobby of College Town                                 Score: 25  Moves: 51 ]
+You drop the key.
+
+> d
+[ College Town Building                                 Score: 25  Moves: 52 ]
+You are standing at the entrance of the College Town building. Your apartment is upstairs.
+
+> w
+[ Elkton Road                                           Score: 25  Moves: 53 ]
+You are continuing south on Elkton Road.  In various directions are apartments, restaurants, and markets.  To your left is the College Town Apartments building where you live.
+
+> n
+[ Elkton Road                                           Score: 25  Moves: 54 ]
+You are going along Elkton Road, which continues north and south. To the east you see Pizza Hut and a Conoco station.  West is Kinko's Copy Store.  To get to your apartment you need to go south.
+
+> n
+[ Elkton Road & Amstel Ave                              Score: 25  Moves: 55 ]
+You are standing at the intersection of Elkton Road and Amstel Ave. Elkton Road runs north and south.  Rodney is to the northwest. Northeast is the Crab Trap Restaurant.  It's a little messy walking along Amstel Avenue because there was a big rain storm last night. To get to your apartment you have to walk south on Elkton Road.
+
+> nw
+[ Rodney entrance                                       Score: 25  Moves: 56 ]
+You are wading through the flooded entrance to Rodney.  But classes will be held anyway, as long as everyone is wearing their rubber boots.  Down the stairs is the Rodney lobby.
+
+> d
+[ Rodney lobby                                          Score: 25  Moves: 57 ]
+You are in the lobby of Rodney.  There are students sitting on the
+sofas talking in Japanese.  The walls are covered with maps, a
+giant crossword puzzle, tutoring schedules, a wanted poster, and
+announcements.  To the west is Rodney 022.  Southwest is Kathy
+Vodvarka's office.  Upstairs is the entrance to Rodney. To the east
+is 030 Rodney, Jack Anderson's pronunciation cluster room.
+   Chris Wolfe's tool box is here
+   There is a serious determined student here
+
+> unlock tool box with paper
+[ Rodney lobby                                          Score: 25  Moves: 58 ]
+You unlock the box with the paper.
+
+> open tool box
+[ Rodney lobby                                          Score: 25  Moves: 59 ]
+You have opened the box.
+Inside, you see the following:
+   There is a large hammer here
+   There is a yellow screwdriver here
+   There is a wooden stick here
+
+> drop paper
+[ Rodney lobby                                          Score: 25  Moves: 60 ]
+You drop the paper.
+
+> get stick
+[ Rodney lobby                                          Score: 25  Moves: 61 ]
+You pick up the wooden stick.
+
+> w
+[ Listening/ Speaking class - 02                        Score: 35  Moves: 62 ]
+You are in 022 Rodney.
+   Your 8" by 11" spiral notebook is here There is an important letter here for you Suddenly an attractive smiling woman appears
+
+> attack woman with earrings
+[ Listening/ Speaking class - 02                        Score: 25  Moves: 63 ]
+You kill the woman; she vanishes in a cloud of red smoke.
+
+> e
+[ Rodney lobby                                          Score: 25  Moves: 64 ]
+You are in the lobby of Rodney.  There are students sitting on the
+sofas talking in Japanese.  The walls are covered with maps, a
+giant crossword puzzle, tutoring schedules, a wanted poster, and
+announcements.  To the west is Rodney 022.  Southwest is Kathy
+Vodvarka's office.  Upstairs is the entrance to Rodney. To the east
+is 030 Rodney, Jack Anderson's pronunciation cluster room.
+   A secret paper is here
+   Chris Wolfe's tool box is here
+      There is a large hammer here
+      There is a yellow screwdriver here
+   There is a serious determined student here
+
+> e
+[ Pronunciation Cluster                                 Score: 25  Moves: 65 ]
+You are in Jack Anderson's pronunciation cluster now.  Jack is
+trying to help you distinguish the high front vowels from the mid
+front and mid central vowels.  You are having a difficult time with
+them.  North is 032 Rodney -- another tutoring room.  You have to
+go there for tutoring with Linda Bigler.  Jeanette wants you to go
+over your journal with Linda.
+   There is tall irascible tutor with a beard and long hair here
+
+> attack tutor with pronunciation book
+[ Pronunciation Cluster                                 Score: 25  Moves: 66 ]
+You kill the tutor; he vanishes in a cloud of red smoke.
+
+> w
+[ Rodney lobby                                          Score: 25  Moves: 67 ]
+You are in the lobby of Rodney.  There are students sitting on the
+sofas talking in Japanese.  The walls are covered with maps, a
+giant crossword puzzle, tutoring schedules, a wanted poster, and
+announcements.  To the west is Rodney 022.  Southwest is Kathy
+Vodvarka's office.  Upstairs is the entrance to Rodney. To the east
+is 030 Rodney, Jack Anderson's pronunciation cluster room.
+   A secret paper is here
+   Chris Wolfe's tool box is here
+      There is a large hammer here
+      There is a yellow screwdriver here
+   There is a serious determined student here
+
+> u
+[ Rodney entrance                                       Score: 25  Moves: 68 ]
+You are wading through the flooded entrance to Rodney.  But classes will be held anyway, as long as everyone is wearing their rubber boots.  Down the stairs is the Rodney lobby.
+
+> se
+[ Elkton Road & Amstel Ave                              Score: 25  Moves: 69 ]
+You are standing at the intersection of Elkton Road and Amstel Ave. Elkton Road runs north and south.  Rodney is to the northwest. Northeast is the Crab Trap Restaurant.  It's a little messy walking along Amstel Avenue because there was a big rain storm last night. To get to your apartment you have to walk south on Elkton Road.
+
+> ne
+[ Crab Trap entrance                                    Score: 25  Moves: 70 ]
+You are in front of the Crab Trap Restaurant.  There are tables outside the door on the patio but the weather is bad and you don't want to sit outside.  In addition the traffic is very noisy.  The restaurant is east.
+
+> e
+[ Crab Trap Restaurant                                  Score: 25  Moves: 71 ]
+You are inside the Crab Trap.  There are booths on both sides of
+the room.  At the back is a long bar in front of a large mirror.
+Above the bar the TV is showing a football game.
+   There is a bottle of beer here
+   There is a small portable fan here
+   There is a tasty, mouth-watering crab-cake sandwich here
+
+> get fan
+[ Crab Trap Restaurant                                  Score: 25  Moves: 72 ]
+You pick up the portable fan.
+
+> w
+[ Crab Trap entrance                                    Score: 25  Moves: 73 ]
+You are in front of the Crab Trap Restaurant.  There are tables outside the door on the patio but the weather is bad and you don't want to sit outside.  In addition the traffic is very noisy.  The restaurant is east.
+
+> sw
+[ Elkton Road & Amstel Ave                              Score: 25  Moves: 74 ]
+You are standing at the intersection of Elkton Road and Amstel Ave. Elkton Road runs north and south.  Rodney is to the northwest. Northeast is the Crab Trap Restaurant.  It's a little messy walking along Amstel Avenue because there was a big rain storm last night. To get to your apartment you have to walk south on Elkton Road.
+
+> nw
+[ Rodney entrance                                       Score: 25  Moves: 75 ]
+You are wading through the flooded entrance to Rodney.  But classes will be held anyway, as long as everyone is wearing their rubber boots.  Down the stairs is the Rodney lobby.
+
+> d
+[ Rodney lobby                                          Score: 25  Moves: 76 ]
+You are in the lobby of Rodney.  There are students sitting on the
+sofas talking in Japanese.  The walls are covered with maps, a
+giant crossword puzzle, tutoring schedules, a wanted poster, and
+announcements.  To the west is Rodney 022.  Southwest is Kathy
+Vodvarka's office.  Upstairs is the entrance to Rodney. To the east
+is 030 Rodney, Jack Anderson's pronunciation cluster room.
+   A secret paper is here
+   Chris Wolfe's tool box is here
+      There is a large hammer here
+      There is a yellow screwdriver here
+   There is a serious determined student here
+
+> sw
+[ Rodney 028                                            Score: 25  Moves: 77 ]
+You are in Kathy Vodvarka's office.  Now that the smoke has cleared
+away you can see better.  Jack Anderson is in here relaxing before
+his pronunciation cluster.  There is a computer in the corner and
+a blackboard on the wall.
+   There is an official letter here for you
+
+> get official letter
+[ Rodney 028                                            Score: 25  Moves: 78 ]
+You pick up the official letter.
+
+> drop fan
+[ Rodney 028                                            Score: 25  Moves: 79 ]
+You drop the fan.
+
+> ne
+[ Rodney lobby                                          Score: 25  Moves: 80 ]
+You are in the lobby of Rodney.  There are students sitting on the
+sofas talking in Japanese.  The walls are covered with maps, a
+giant crossword puzzle, tutoring schedules, a wanted poster, and
+announcements.  To the west is Rodney 022.  Southwest is Kathy
+Vodvarka's office.  Upstairs is the entrance to Rodney. To the east
+is 030 Rodney, Jack Anderson's pronunciation cluster room.
+   A secret paper is here
+   Chris Wolfe's tool box is here
+      There is a large hammer here
+      There is a yellow screwdriver here
+   There is a serious determined student here
+
+> e
+[ Pronunciation Cluster                                 Score: 25  Moves: 81 ]
+You are in Jack Anderson's pronunciation cluster now.  Jack is
+trying to help you distinguish the high front vowels from the mid
+front and mid central vowels.  You are having a difficult time with
+them.  North is 032 Rodney -- another tutoring room.  You have to
+go there for tutoring with Linda Bigler.  Jeanette wants you to go
+over your journal with Linda.
+   There is a pronunciation book here.
+
+> n
+[ Tutoring room                                         Score: 25  Moves: 82 ]
+You are in 032 Rodney.  Various tutoring sessions are being
+conducted now.  In the back of the room are the desks of Dick
+Badger and Jo Rayyan behind portable walls.  Joan Libera is
+tutoring the Cool Dude at her desk.  Linda Bigler is helping you
+with your journal.  It's really difficult to concentrate because
+somebody upstairs in the dormitory is practicing his bass guitar
+at Spectrum rock concert volume.  After your tutoring hour is over
+you have to go northeast to Smith Hall for listening lab.
+   There is a second important letter here for you
+
+> drop boots
+[ Tutoring room                                         Score: 25  Moves: 83 ]
+You drop the boots.
+
+> ne
+[ Smith Hall lobby                                      Score: 25  Moves: 84 ]
+You are in the lobby of Smith Hall.  There is a window next to you with a display about studying in Spain.  Nearby are coke and junk food machines.  UD students are sitting and lying on the steps, and it's hard to get past them.  Some ELI friends are sitting on benches talking in Japanese.  Upstairs is the listening lab.  You have to hurry.  You don't want to be late. After listening lab you want to go north -- to film lab in Kirkbride .
+
+> u
+[ Smith 211 Listening lab                               Score: 25  Moves: 85 ]
+You are in listening lab.  There are four rows of booths, each one with a pair of headphones.  On the bulletin board is a map of France.  There is VCR and TV in front of the room.  You have to sit in row one because you are using the red book.  Lowell is starting the lesson now.  You open up your red book to Chapter 2. The lesson is about a policeman talking to a group of neighbors about neighborhood security.  The Smith lobby is south.
+
+> s
+[ Smith Lobby                                           Score: 25  Moves: 86 ]
+You are back in the lobby of Smith.  To the north is the entrance of Kirkbride.  It's time to see the UDELI Movie Of The Week.
+
+> drop red book
+[ Smith Lobby                                           Score: 25  Moves: 87 ]
+You drop the book.
+
+> n
+[ Kirkbride entrance                                    Score: 25  Moves: 88 ]
+You are standing at the entrance to Kirkbride.  There is a large circular garden separating the various buildings.  Smith Hall is to the south.  You see some ELI students going down some stairs. They seem eager to see today's movie -- "Rainman" and a special cartoon that Chris Wolfe has rated with four stars.
+
+> d
+[ Kirkbride 005 -- film lab                             Score: 25  Moves: 89 ]
+You are sitting in KB 005.  Here is where you see your Friday UDELI movie. It is a lecture-style classroom with about 100 seats arranged in rows ascending from the front of the room.  The large blackboard has been pulled down revealing a green screen. Unfortunately, you have arrived too late to see the special cartoon about Bambi.  Everyone is discussing how wonderful it was. The feature movie is about to start after the Pepsi commercials and previews are finished.  The next place you have to go is the Carpenter computer site.  You have a reservation there after the film is over.  Carpenter is somewhere in an easterly direction.
+
+> se
+[ Carpenter Computer Site                               Score: 25  Moves: 90 ]
+You are in the Carpenter computing site.  To the east is Main
+Street.  To the south is the cooking cluster.
+   There is an IBM computer here
+
+> e
+[ Main Street                                           Score: 25  Moves: 91 ]
+You are on Main Street.  North you see the National Five and Ten.
+South is Roy Rogers.  Main Street continues east.
+   There is an airplane ticket here
+
+> n
+[ National Five & Ten                                   Score: 30  Moves: 92 ]
+You are in the National Five & Ten.  You see two rows of school
+supply products, household items, sweatshirts, and a lot of
+Halloween products.  You're excited about the upcoming ELI
+Halloween party and need to buy something to wear.
+   There is a desk lamp here
+   There is an ugly mask here
+   There is some theatrical makeup here
+   There is a rubber snake here
+
+> get lamp
+[ National Five & Ten                                   Score: 30  Moves: 93 ]
+You pick up the desk lamp.
+
+> s
+[ Main Street                                           Score: 30  Moves: 94 ]
+You are on Main Street.  North you see the National Five and Ten.
+South is Roy Rogers.  Main Street continues east.
+   There is an airplane ticket here
+
+> e
+[ Main Street                                           Score: 30  Moves: 95 ]
+You are on Main Street.  North is Wilmington Trust.  South is the church entrance.  Southeast is the Orlando Airport.
+
+> s
+[ Entrance to NUMC                                      Score: 30  Moves: 96 ]
+You are standing at the entrance to the Methodist Church.  Upstairs is room 210 where you have reading/writing class with Jeanette. After Jeanette's class is finished you will need to get ready for the Halloween party tonight.  Did you remember to go to National Five and Ten and buy things to make your costume?
+
+> u
+[ Writing Class - NUMC 210                              Score: 33  Moves: 97 ]
+You are in room 210 of the church building, in your reading/writing
+class. It's a good thing you brought your own desk lamp with you.
+The lighting in this room is terrible.  There is only one window.
+Outside there is a lot of noise from construction vehicles.  There
+are five long tables and various chairs.  The blackboard is 100
+years old.  On the wall are drawings made by young children.  After
+class it's time to prepare for tonight's Halloween party, located
+to the south.
+   There is an stylish umbrella here
+   Your reading writing teacher is angry with you.
+
+> attack teacher with note
+[ Writing Class - NUMC 210                              Score: 33  Moves: 98 ]
+You kill the teacher; she vanishes in a cloud of red smoke.
+
+> get umbrella
+[ Writing Class - NUMC 210                              Score: 33  Moves: 99 ]
+You pick up the stylish umbrella.
+
+> s
+[ Halloween party                                      Score: 28  Moves: 100 ]
+You are attending the annual ELI Halloween party.  Around you are
+all kinds of creatures  -- three pirates, the Joker and Queen of
+Spades, Tom Sawyer, the Statue of Liberty, a fisherman, two Indian
+maidens, and an ugly pregnant woman with bright lipstick. Some of
+your friends are standing around a table carving up pumpkins.  To
+the northeast is the parking lot.
+   There is a handgun here loaded with silver bullets
+   There are some fresh delicious apples here
+   There is a delicious pan pizza here
+
+> ne
+[ Parking lot                                          Score: 33  Moves: 101 ]
+You are in the parking lot of the church. Southwest is the
+Halloween party.  Northeast is a UD bus and the beginning of some
+exciting ELI trips.
+   A menacing vampire suddenly jumps in front of you.
+
+> attack vampire with stick
+[ Parking lot                                          Score: 28  Moves: 102 ]
+You kill the vampire; it vanishes in a cloud of red smoke.
+
+> ne
+[ UD bus                                               Score: 28  Moves: 103 ]
+You are now inside a UD blue bus. Southwest is the church parking lot.  It's time to relax and take some trips.  In various directions are a number of interesting places to go to.  South is Washington D.C.  North is New York City.   Southeast is the ELI Christmas party.  And west is a hayride at Dempsey's Farm.
+
+> s
+[ Washington DC                                        Score: 28  Moves: 104 ]
+You are in Washington D.C. at the Lincoln Memorial. The UD bus is north. To the east is the Natural History Museum.  To the West is the Meskerem Restaurant.  You heard that Linda Bigler, Chris Wolfe, and Lowell are going there for dinner this evening.  You want to go there too.
+
+> w
+[ Meskerem Restaurant                                  Score: 33  Moves: 105 ]
+You are in the Meskerem Restaurant.  It serves Ethiopian food.
+The hostess has seated you in the upstairs dining room.  There are
+no chairs.  You and 13 others are sitting on the floor with small
+pillows around you. Some new customers have also just arrived.  One
+of them thinks you are a waiter and asks for a drink.  Linda is
+explaining the restaurant food to you as you look at the menu.
+   A Meskerem menu is here
+   There is a small envelope here
+
+> get small envelope
+[ Meskerem Restaurant                                  Score: 33  Moves: 106 ]
+You pick up the small envelope.
+
+> open small envelope
+[ Meskerem Restaurant                                  Score: 33  Moves: 107 ]
+You have opened the envelope.
+Inside, you see the following:
+   party invitation
+
+> get invitation
+[ Meskerem Restaurant                                  Score: 33  Moves: 108 ]
+You pick up the party invitation.
+
+> e
+[ Washington DC                                        Score: 33  Moves: 109 ]
+You are in Washington D.C. at the Lincoln Memorial. The UD bus is north. To the east is the Natural History Museum.  To the West is the Meskerem Restaurant.  You heard that Linda Bigler, Chris Wolfe, and Lowell are going there for dinner this evening.  You want to go there too.
+
+> n
+[ UD bus                                               Score: 33  Moves: 110 ]
+You are now inside a UD blue bus. Southwest is the church parking lot.  It's time to relax and take some trips.  In various directions are a number of interesting places to go to.  South is Washington D.C.  North is New York City.   Southeast is the ELI Christmas party.  And west is a hayride at Dempsey's Farm.
+
+> se
+[ ELI Xmas party                                       Score: 43  Moves: 111 ]
+You have just presented your invitation at the door and you are now in the Christmas party room with all your ELI friends.  To the northwest is the bus.  You hear a thunderous applause as the faculty has just performed their famous "Twelve Days of Christmas" for the EIGHTH consecutive year.  You heard from previous students that this performance is always a highlight of the school year.
+
+Santa Claus is sitting on the stage handing out gifts to everyone.  You are happy that Session II is over and you wonder what you can do during the Christmas vacation.  Some ELI friends say Niagra Falls is very beautiful in the winter.  They are going there and have invited you to go along.  Since this is during the vacation you won't get in trouble with Mrs. Schneider for being absent from class.
+
+     You decide to go.  Niagra Falls, Ontario is to the north.
+
+> n
+[ Niagra Falls, Ontario                                Score: 43  Moves: 112 ]
+You are in Niagra Falls, Ontario.  To the south is the Christmas party you left a few days ago.  Now you are overlooking the Horseshoe Falls.  It's spectacular.  The trees along the street behind you are coated with ice, as the mist from the Falls freezes on the branches.  Across the street is the Skylon Tower.  You were up there earlier to see the panoramic view of the Falls.
+
+Now it's time to return to Newark for Session III.  To the east is the USA Immigration office on Rainbow Bridge.  This is the only way you can get back to Newark and continue your studies.
+
+> e
+[ US Immigration Office                                Score: 53  Moves: 113 ]
+You are sitting on a bench in the office of the US Immigration Service at the end of the Rainbow Bridge.  West is Niagra Falls, Ontario and the memories of a nice vacation in Canada.  East is Niagra Falls New York.  You have shown your passport to the immigration official, but he won't let you through to Niagra Falls, New York.  He has told you to sit on the bench and wait. Above you is an American Flag.
+
+> get passport
+[ US Immigration Office                                Score: 53  Moves: 114 ]
+You pick up the valid passport.
+
+> open passport
+[ US Immigration Office                                Score: 53  Moves: 115 ]
+You have opened the passport.
+Inside, you see the following:
+   f-1 visa
+
+> get visa
+[ US Immigration Office                                Score: 53  Moves: 116 ]
+You pick up the f-1 visa.
+
+> show visa
+[ Niagra Falls, NY.                                    Score: 68  Moves: 117 ]
+You show your F-1 visa to the official.  It is valid and everything is OK.  He thanks you and says you can leave.  You go outside to Niagra Falls, NY.  You are relieved.
+
+You are in Niagra Falls, New York.  West is the Immigration office.  South is Newark.
+
+> s
+[ ELI Student Council                                  Score: 68  Moves: 118 ]
+You are back in Newark now.  To the north is Niagra Falls, New York.  Six weeks have passed.  Session III will be over in two weeks.  You are sitting in a meeting of the ELI Student Council. Vania Hu, Chris Wolfe, and Dr. Stevens are explaining what needs to be done before you can graduate.  First, you must take the Michigan Test.  Second, you have to write your final essay in your writing class.  Third, you must fill out a departure form and give it to Diane Baker.  Finally, before you can graduate you have to have an official letter from Dr. Stevens stating that you have had at least 90% attendance during your time at the ELI.  To the west is the room for your final essay.
+
+> w
+[ Final Essay                                          Score: 68  Moves: 119 ]
+You are in your reading/writing class writing your final essay.
+Even though you "killed" Jeanette earlier in the game, her ghost
+has returned to give you the essay assignment.  The topic is "How
+to win adventure games."  You are able to write a lot about this
+topic because you are almost to the end of the ELI game and are
+about to win.  After your essay you must see Diane Baker in the
+ELI office and give her your departure form before you're permitted
+to take the Michigan Test.  Her desk is to the south.
+   An official ELI departure form is here.
+
+> get form
+[ Final Essay                                          Score: 68  Moves: 120 ]
+You pick up the departure form.
+
+> s
+[ Diane Baker's desk                                   Score: 68  Moves: 121 ]
+You're in the ELI office standing at Diane Baker's desk.  She's talking on the phone with a teacher.  You wait a minute or so. She hangs up and says to you, "Hi.  Can I help you?"
+
+> give form
+[ Michigan Test room                                   Score: 78  Moves: 122 ]
+You have given Diane Baker your departure form.  She checked it and looked at your file.  Everything is okay.  Now you're in the listening lab taking the Michigan Test.  It is a lot easier today than it was the first time you took it because you've learned a lot of English since then.
+
+You are almost finished with the Michigan Test. You're going to be very busy between now and graduation.  You have to go to the Christiana Mall to buy some souvenirs for your friends and family. You also have to buy some clothing.  In addition there's a party in Rodney F dormitory given by the Cool Dude.  You decide to go to the party next.  The party is to the northeast.
+
+> ne
+[ Cool Dude's party                                    Score: 78  Moves: 123 ]
+You are at a party in Rodney F dorm.  The Cool Dude and Tatsu are
+the hosts.  Everyone is laughing and having a good time.  You are
+a little sad because soon you will have to say goodbye to your
+friends.  Tomorrow you have to go to the Christiana Mall.  It's to
+the east.
+   There is a plate of tasty sushi here
+
+> e
+[ Christiana Mall                                      Score: 78  Moves: 124 ]
+You are in the Christiana Mall to do some shopping.  It's not
+nearly as crowded now as it was when you were here in December.
+You remember that your teacher Lowell warned you never to go to
+Christiana Mall in December.  After you finish your shopping you
+have to go back to your apartment at College Town to pack your
+clothes and things.  Your airplane leaves tomorrow night.
+Graduation is tomorrow morning.  You are confused and don't know
+how to get back to your apartment.  You have to experiment with
+different directions.
+   There is a tasty "pinata" colada here
+   There is a photography book here
+
+> s
+[ College Town apartment                               Score: 93  Moves: 125 ]
+You are back in your apartment now and have a lot of things to pack
+up.  Your Costa Rican roommate is sad to see you go.  There are a
+lot of memories of the ELI that you will take with you. You won't
+have a chance to get much sleep tonight.  Besides you are very
+excited about graduation tomorrow.  The graduation room will be in
+Kirkbride 204.
+   There is a friendly message here
+
+> e
+[ Kirkbride 204 - Graduation Roo                      Score: 113  Moves: 126 ]
+You finally made it.  You are in Kirkbride 204.  The graduation
+ceremony has started.  Ruth's class has just performed "Madam
+Butterfly."  Dr. Stevens is passing out the legendary ELI T-shirts
+to those who are graduating with honors.  Soon he announces your
+name as class valedictorian and hands you your certificate .  .
+.  .
+   There is a large blue envelope here
+   There is an ELI T-shirt here
+
+> open large envelope
+[ Kirkbride 204 - Graduation Roo                      Score: 113  Moves: 127 ]
+You have opened the envelope.
+Inside, you see the following:
+   Your ELI certificate is here
+
+> get certificate
+You pick up the eli certificate.
+
+***** You have won! *****
+
+Your score is 113 (out of 133 possible). You have visited 69 locations (out of 88 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

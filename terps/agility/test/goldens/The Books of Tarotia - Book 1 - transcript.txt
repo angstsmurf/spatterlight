@@ -1,0 +1,1054 @@
+
+Loading game...
+
+              ***********************************************
+              THE BOOKS OF TAROTIA BOOK 1: RESTORING THE CUPS
+              ***********************************************
+                    <-----CREATED BY SHAUN JENSEN----->      
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+INTRO
+
+                        PLEASE REGISTER WHAT YOU USE!!!
+
+                                ONLY $10.00
+
+                               SEND MONEY TO
+
+                               SHAUN JENSEN
+                              43 GRAPHIC BLVD.
+                              SPARTA, NJ 07871
+          --- HIT ANY KEY ---
+
+[ Plateau                                                 Score: 0  Moves: 0 ]
+This is the peak of a high plateau, overlooking the great land of Tarotia!
+Just below the edge of the cliff, a small forest can be seen. An occasional
+peep of a bird rings out. This is a truly breath taking view! The sun is
+directly overhead, and beating down on your neck. Behind you is the mighty
+ocean of Tarotia.
+   A crumbled piece of parchment lies at your feet.
+
+> read parchment
+[ Plateau                                                 Score: 0  Moves: 1 ]
+******************************************************************************
+             THE BOOKS OF TAROTIA: BOOK 1- RESTORING THE CUPS  version 1.00
+******************************************************************************
+
+COPYRIGHT(c) 1994 by JENSEN CORP.
+TAROTIA(c) is a registered trademark of JENSEN CORP. All rights reserved.
+
+You are playing the first book in a series of three called the Books of Tarotia. If you enjoy playing the game, and play it often, please keep the shareware concept alive by registering it. The cost is only $10.00, and with that you will recieve.
+
+*       The manual for the game, with codes nessacary for completing your
+        adventure.
+
+*       A detailed map deplicting the land of Tarotia.
+
+*       Disks containing the files for the game.
+
+*       Any upgraded version of the game.
+
+*       Notices of any new games created by Jensen Corp.
+
+*       And a hint file with hints for completing the game.
+
+Please send registartion money by mail to
+
+Shaun Jensen
+43 Graphic Blvd.
+Sparta, NJ 07871
+
+Cash or checks are accepted.
+
+Also include your address for mailing of the above items.
+
++++++++THANK YOU +++++++
+
+> get parchment
+[ Plateau                                                 Score: 0  Moves: 2 ]
+You pick up the crumbled parchment.
+
+> s
+[ Ocean Shore                                             Score: 0  Moves: 3 ]
+This is a sandy shore. The large ocean to the south runs against the endless
+shores to your west and east. A few small rocks lie on the ground, and an
+occasional piece of driftwood litters the beach.
+   A closed clamshell lies on the beach.
+
+> get clamshell
+[ Ocean Shore                                             Score: 0  Moves: 4 ]
+You pick up the closed clamshell.
+
+> n
+[ Plateau                                                 Score: 0  Moves: 5 ]
+This is the peak of a high plateau, overlooking the great land of Tarotia! Just below the edge of the cliff, a small forest can be seen. An occasional peep of a bird rings out. This is a truly breath taking view! The sun is directly overhead, and beating down on your neck. Behind you is the mighty ocean of Tarotia.
+
+> d
+[ Forest's edge                                           Score: 0  Moves: 6 ]
+This is the edge of a tiny forest. Just in front of you, to the north, the forest begins. Behind you there is a steep cliff leading up to a very high plateau.
+
+> n
+[ Forest                                                  Score: 0  Moves: 7 ]
+This is the center of the small forest. To the north, there seems to be a clearing.
+
+> ne
+[ Forest                                                  Score: 0  Moves: 8 ]
+This is the northeastern corner of the forest. There appears to be a small
+clearing to your west.
+   A mighty oak tree stands before you.
+
+> climb tree
+[ Tree top                                                Score: 0  Moves: 9 ]
+You wrap your arms around the sturdy tree, and climb up, branch by branch, until you finally reach the top.
+
+You are in the top of the massive tree. From here, you can see many things.
+To the north, is a large castle, with a tiny village in front of it. There are
+many peasants and merchants running around in the village streets. Just below
+you is a forest, and to the south there is a high plateau.
+   A small bird's next is snug between two branches.
+      A little red bird is sleeping. ( in the nest )
+
+> get bird
+[ Tree top                                               Score: 0  Moves: 10 ]
+Making sure you are balanced, you suddenly spring toward the small bird. It senses you coming, and flies away, leaving only its feather.
+
+> d
+[ Forest                                                 Score: 0  Moves: 11 ]
+This is the northeastern corner of the forest. There appears to be a small
+clearing to your west.
+   A mighty oak tree stands before you.
+
+> w
+[ Clearing                                               Score: 0  Moves: 12 ]
+This is a small clearing. To your north lies a village, and a small cave seems to be cut into the rock to your west.
+
+> w
+[ Cave                                                   Score: 0  Moves: 13 ]
+This is a small cave, and also the home of an old hermit. He has many items
+lying on the floor.
+   A heavy, iron cauldron is in the middle of the cave.
+      A foul-smelling brew is cooking. ( in the cauldron )
+   A tall, wooden cabinet is pushed against the far wall.
+   An old hermit paces around the cave.
+
+> give feather to hermit
+[ Cave                                                   Score: 5  Moves: 14 ]
+You hand the feather to the hermit, and he gratefully accepts it. He says, "I have been waiting for a pure, red quill for many years, and now I finally have one. Thank you. I'm sure you will be happy with your reward."
+
+He drops the feather into the brew, and it starts bubbling. He waits a few minutes, and finally takes a small vial from his pocket, and fills it with the new potion. Here, he exclaims, and hands it to you.
+
+> e
+[ Clearing                                               Score: 5  Moves: 15 ]
+This is a small clearing. To your north lies a village, and a small cave seems to be cut into the rock to your west.
+
+> n
+[ Dirt road                                              Score: 5  Moves: 16 ]
+Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away.
+
+You are walking along a small, dirt path, leading into a village.
+   An old sign has been placed on the side of the path.
+
+> n
+[ Town Common                                            Score: 5  Moves: 17 ]
+This is the town common of the tiny village. The path runs north into the heart of the village, near the castle. To the south is a forest. To the west, there seems to be an antique shoppe, although you can't tell what it is. A small blacksmith's shoppe stands to the east.
+
+> n
+[ Town Square                                            Score: 5  Moves: 18 ]
+This is the town square. A beautiful courtyard is to your west, while a small apothocary is to your east. You are also standing before a large castle, and its gate is to your north.
+
+> w
+[ Temple courtyard                                       Score: 5  Moves: 19 ]
+This is a beautiful courtyard. To the west is the temple. Many small hedges
+litter the beautifully cut grass, and a few small statues stand in corners of
+the lawn.
+   A large, marble fountain stands in the courtyard.
+   A dirty beggar is leaning against the fountain.
+
+> w
+[ Temple                                                 Score: 5  Moves: 20 ]
+This is the building of the temple. It is as beautiful inside as the courtyard
+was outside. Many pews are lined up, with many peasants sitting on them.
+   You see a small metal switch on the wall.
+   A silver cup is standing on an altar.
+   A solem priest is standing by the altar.
+
+> push switch
+[ Temple                                                 Score: 5  Moves: 21 ]
+You flick the switch, but nothing happens. It appears to be dead.
+
+> get cup
+[ Temple                                                 Score: 5  Moves: 22 ]
+You pick up the silver cup.
+
+> e
+[ Temple courtyard                                       Score: 5  Moves: 23 ]
+This is a beautiful courtyard. To the west is the temple. Many small hedges
+litter the beautifully cut grass, and a few small statues stand in corners of
+the lawn.
+   A large, marble fountain stands in the courtyard
+   A dirty beggar is leaning against the fountain.
+
+> give cup to beggar
+[ Temple courtyard                                       Score: 5  Moves: 24 ]
+The beggar's eye open widely at the sight of the valuable cup. He reaches his hands out and takes it from you. "Thank you, kind traveler." he says. "I will greatly repay you soon enough for your generousity."
+
+Those are his last words as he ducks away into an alley of darkness.
+
+> examine fountain
+[ Temple courtyard                                      Score: 15  Moves: 25 ]
+You look at the fountain, and it is empty! You look closer and notice a glass cup on the bottom of the fountain! It had been invisible due to the water!
+
+> get cup
+[ Temple courtyard                                      Score: 15  Moves: 26 ]
+You pick up the glass cup.
+
+> e
+[ Town Square                                           Score: 15  Moves: 27 ]
+This is the town square. A beautiful courtyard is to your west, while a small apothocary is to your east. You are also standing before a large castle, and its gate is to your north.
+
+> n
+[ Castle gates                                          Score: 15  Moves: 28 ]
+This is the mighty gate of the castle. A large wall, with guards posted every ten feet stands next to the gate. A small slot has been cut into the door, apparently so people could talk without having to open the doors to the public Many people are lingering around the castle gate, as well as some lobbyists. The mean faces on the guards remind you not to try and jump the wall.
+
+> s
+[ Castle Courtyard                                      Score: 15  Moves: 29 ]
+"Suddenly, you hear a gruff voice coming from behind the great door. I see you are carrying a sacred cup, you must be on a nobel quest. Please, step inside, I'm sure the queen wants to see you."
+
+This is the courtyard inside the castle walls. It is breath-taking. Many exotic plants cover the inside, along with some fountains and a few statues. To your north the castle keep doors are open, allowing an occasional breeze to enter. A small, gravel path leads west and east, to the other parts of the courtyard.
+
+> e
+[ Courtyard                                             Score: 15  Moves: 30 ]
+This is the eastern side of the large courtyard. A small gravle path leads
+through the many bushes, and some small fountains spray refreshing mist in
+your face.
+   A marble statue stands in the middle of the path.
+
+> get shield
+[ Courtyard                                             Score: 25  Moves: 31 ]
+You reach at the shield in the statue, and remarkably enough, it comes undone from the body, and you take it.
+
+> w
+[ Castle Courtyard                                      Score: 25  Moves: 32 ]
+This is the courtyard inside the castle walls. It is breath-taking. Many exotic plants cover the inside, along with some fountains and a few statues. To your north the castle keep doors are open, allowing an occasional breeze to enter. A small, gravel path leads west and east, to the other parts of the courtyard.
+
+> w
+[ Courtyard                                             Score: 25  Moves: 33 ]
+This is the western side of the castle courtyard. A small gravel path directs
+you through the many exotic plants, and the sound of the fountain water
+hitting the pool of the fountain is relaxing.
+   A marble statue stands in the middle of the path.
+
+> get brush
+[ Courtyard                                             Score: 35  Moves: 34 ]
+You pull at the brush in Lady Kristin's hand, and it surprisingly falls out of her hand and onto the ground.
+
+> get brush
+[ Courtyard                                             Score: 35  Moves: 35 ]
+You pick up the paint brush.
+
+> e
+[ Castle Courtyard                                      Score: 35  Moves: 36 ]
+This is the courtyard inside the castle walls. It is breath-taking. Many exotic plants cover the inside, along with some fountains and a few statues. To your north the castle keep doors are open, allowing an occasional breeze to enter. A small, gravel path leads west and east, to the other parts of the courtyard.
+
+> n
+[ Foyer                                                 Score: 35  Moves: 37 ]
+This is the castle foyer. The northern wall is a large mirror, and doorways lead to the west and east. Other than that, the room is bare.
+
+> w
+[ West Hall                                             Score: 35  Moves: 38 ]
+This is the southern end of the western corridor. It runs north, while a small doorway leads east.
+
+> n
+[ West Hall                                             Score: 35  Moves: 39 ]
+This is the middle of the western corridor. A small room is to your west, and the main hallway runs north and south.
+
+> w
+[ West Wing                                             Score: 35  Moves: 40 ]
+This is a small wing of the castle. A staircase leads up into the western tower. This room is very dusky, and mildew grows on the walls. You feel like the walls might collapse of you any minute.
+
+> u
+[ West Tower                                            Score: 35  Moves: 41 ]
+This is the western tower of the castle. It is about 25 feet above the ground, and there is a small window here. Outside the window you see a small courtyard with a fountain in it. A small village street is just below you.
+
+> throw clamshell
+[ West Tower                                            Score: 40  Moves: 42 ]
+You decide to drop the clamshell out of the high window. It falls, and then hits the concrete with a loud crack. It breaks into many pieces.
+
+> d
+[ West Wing                                             Score: 40  Moves: 43 ]
+This is a small wing of the castle. A staircase leads up into the western tower. This room is very dusky, and mildew grows on the walls. You feel like the walls might collapse of you any minute.
+
+> e
+[ West Hall                                             Score: 40  Moves: 44 ]
+This is the middle of the western corridor. A small room is to your west, and the main hallway runs north and south.
+
+> n
+[ West Hall                                             Score: 40  Moves: 45 ]
+This is the northern end of the western hallway. It runs into another hallway and goes east.
+
+> e
+[ Archway                                               Score: 40  Moves: 46 ]
+You are standing under a large archway. To the north is the royal throne room, and a large stairwell is to your south. Two small hallways are to your east and west.
+
+> s
+[ Bottom of Stairwell                                   Score: 40  Moves: 47 ]
+This is the bottom of a huge stairwell leading to the second floor of the castle. The steps are made of wood, and are very steep.
+
+> u
+[ stairwell                                             Score: 40  Moves: 48 ]
+You are currently standing on the middle of the stairwell. It continues up to
+the second floor, as well as down to the first floor.
+   The steps creak noisily as you walk upon them.
+
+> get step
+[ stairwell                                             Score: 45  Moves: 49 ]
+You lift the step, and peer under it. There is a small sea shell. How did that get there? You pick up the false step.
+
+> get shell
+[ stairwell                                             Score: 45  Moves: 50 ]
+You pick up the sea shell.
+
+> drop step
+[ stairwell                                             Score: 45  Moves: 51 ]
+You drop the step.
+
+> u
+[ Top of stairwell                                      Score: 45  Moves: 52 ]
+This is the top of the stairwell. It leads down to the first floor.
+
+> w
+[ Upstairs hall                                         Score: 45  Moves: 53 ]
+This is a long hall running east and west. A doorway leads north to another
+room.
+   A painting hangs on the wall.
+
+> enter painting
+[ Dragon's Lair                                         Score: 50  Moves: 54 ]
+The step into the painting and immediatly feel the heat of the fire against your skin, but soon forget about the heat when you see a large, red dragon in front of you, prepared to attack! It opens its mouth, and breathes a ball of fire directly at you. In despiration, you hold up the shield you got from the statue of shaun and the fireball desintigrates upon hitting it. When the mighty dragon sees that its strongest attack has no effect on you, it retreats into the darkness.
+
+This is an underground cavern, lit by many burning fires. An archway to the north leads to a treasure room.
+
+> n
+[ Treasure Room                                         Score: 55  Moves: 55 ]
+Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away.
+
+This is a treasure room. Hordes of gold coins, rings, jewels, necklaces, and
+other priceless items cover the room. Only two items catch your interest.
+   A golden hammer catches your eye.
+   A fancy chalice lies among the treasure.
+
+> get hammer
+[ Treasure Room                                         Score: 55  Moves: 56 ]
+You pick up the golden hammer.
+
+> get chalice
+[ Treasure Room                                         Score: 55  Moves: 57 ]
+You pick up the fancy chalice.
+
+> out
+[ Upstairs hall                                         Score: 55  Moves: 58 ]
+This is a long hall running east and west. A doorway leads north to another
+room.
+   A painting hangs on the wall.
+
+> w
+[ Upstairs hall                                         Score: 55  Moves: 59 ]
+This is the western end of the long, upstairs hall. Another doorway leads
+north to a kitchen.
+   A painting hangs on the wall.
+
+> n
+[ Kitchen                                               Score: 55  Moves: 60 ]
+This is the royal kitchen. It is very big, and has a large oven against the
+far wall. Many cabinets contain various cooking tools, but none strike your
+interest. A large, wooden table stands in the middle of the room, used by the
+cooks to prepare the various foods.
+   A loaf of bread is lying on the table.
+
+> get bread
+[ Kitchen                                               Score: 55  Moves: 61 ]
+You pick up the a loaf of bread.
+
+> s
+[ Upstairs hall                                         Score: 55  Moves: 62 ]
+This is the western end of the long, upstairs hall. Another doorway leads
+north to a kitchen.
+   A painting hangs on the wall.
+
+> enter painting
+[ Barren field                                          Score: 60  Moves: 63 ]
+You place your right foot into the painting, followed by your left. Then a vaccum sucks the rest of your body through, and the pressure is too great for you to stop.
+
+This is a large, barren field.  Tall weeds block off most of your view, but
+you can see your immediate area. The plains appear endless in all directions,
+but the weeds seem to be impassable.
+   A little girl is standing here, and appears lost.
+
+> feed bread to girl
+[ Barren field                                          Score: 65  Moves: 64 ]
+You hand the loaf of bread to the young girl, and she eagerly shoves it down her throat.  She then smiles at you.
+
+"Thank you, kind traveler." she says.
+
+> out
+[ Upstairs hall                                         Score: 65  Moves: 65 ]
+This is the western end of the long, upstairs hall. Another doorway leads
+north to a kitchen.
+   A painting hangs on the wall.
+   The little girl follows you into the room.
+
+> e
+[ Upstairs hall                                         Score: 65  Moves: 66 ]
+This is a long hall running east and west. A doorway leads north to another
+room.
+   A painting hangs on the wall.
+   The little girl follows you into the room.
+
+> n
+[ Gallery                                               Score: 65  Moves: 67 ]
+This is a private art gallery.  Many portraits hang on the wall, none that are
+worth looking at. A eisle stands in the center of the room, with a blank
+canvas.
+   A blank canvas is sitting on the eisle.
+   The little girl follows you into the room.
+
+> paint canvas
+[ Gallery                                               Score: 65  Moves: 68 ]
+You decide to paint something on the blank canvas. Because you are so focused on the nine cups, you draw a grail. Shortly after completing it, the grail seems to solify on the paper, because of the brush's magical attributes. You reach into the canvas, and pull the grail out of it.
+
+As soon as the portrait is complete, the brush vanishes!
+
+> s
+[ Upstairs hall                                         Score: 65  Moves: 69 ]
+This is a long hall running east and west. A doorway leads north to another
+room.
+   A painting hangs on the wall.
+   The little girl follows you into the room.
+
+> e
+[ Top of stairwell                                      Score: 65  Moves: 70 ]
+This is the top of the stairwell. It leads down to the first floor.
+   The little girl follows you into the room.
+
+> e
+[ Upstairs hall                                         Score: 65  Moves: 71 ]
+This is the long, upstairs hall. A passage leads north to a small study.
+   A painting hangs in the wall.
+   The little girl follows you into the room.
+
+> enter painting
+[ Upstairs hall                                         Score: 70  Moves: 72 ]
+You step into the portrait, and suddenly feel as light as a feather. You are floating in the air, drifting forward toward a tower. Below you is a young page, who is currently being crown a knight.  Further along, you see the same knight fighting monsters with an enchanted sword. Finally, as you approach the tower, you hear a sinister voice from below you.  You look, and see a demon. He stares at you with his evil grin, and raises his hand in the air, as if to began casting a spell.  A large bolt of lightning shoots towards you, but at the last second, you are returned to the castle hallway.
+
+The lightning bolt then hits the painting, shattering it.
+
+> n
+[ Study                                                 Score: 70  Moves: 73 ]
+This is a study.  There is a large table pushed against the eastern side of
+the room. On the western wall is a small bookcase, with a few books.
+   A leather-bound book catches your eye.
+   The little girl follows you into the room.
+
+> read book
+[ Study                                                 Score: 70  Moves: 74 ]
+You open the book, and feel a sting in your right thumb. A small, green bookworm crawls out from in between two pages. If that was not surprising enough, it looks at you and begins to speak.
+
+"You look like an interesting traveler, and I would like to be able to show you where all of the real information you seek is stored, but I cannot be sure you are not a fool. To prove your worthiness, answer the following question.
+
+What creature did the original hero convince to do the same thing you are trying to do?
+
+(The answer is in the registration manual.)
+
+> imp
+[ Study                                                 Score: 70  Moves: 75 ]
+You answer the bookworm, "It was an Imp." "Very impressive, traveler.", answers the bookworm, "I now trust myself that I am doing the correct thing by letting you enter the forgotten library, where all of the true, valuable knowledge of Tarotia can be found.
+
+Then suddenly the western wall splits in two and moves apart, forming a passage leading west.
+
+> w
+[ Forgotten Library                                     Score: 75  Moves: 76 ]
+This is a forgotten library.  Dust covers everything, and there are many
+cobwebbs hanging from the ceiling. The place give you an erie feeling.
+   A book of faerie lore lies here.
+   A dusty grail lies next to a book.
+   The little girl follows you into the room.
+
+> get dusty grail
+[ Forgotten Library                                     Score: 75  Moves: 77 ]
+You pick up the dusty grail.
+
+> e
+[ Study                                                 Score: 75  Moves: 78 ]
+This is a study.  There is a large table pushed against the eastern side of
+the room. On the western wall is a small bookcase, with a few books.
+   A leather-bound book catches your eye.
+   The little girl follows you into the room.
+
+> s
+[ Upstairs hall                                         Score: 75  Moves: 79 ]
+This is the long, upstairs hall. A passage leads north to a small study.
+   The little girl follows you into the room.
+
+> w
+[ Top of stairwell                                      Score: 75  Moves: 80 ]
+This is the top of the stairwell. It leads down to the first floor.
+   The little girl follows you into the room.
+
+> d
+[ stairwell                                             Score: 75  Moves: 81 ]
+You are currently standing on the middle of the stairwell. It continues up to
+the second floor, as well as down to the first floor.
+   The steps creak noisily as you walk upon them.
+   The little girl follows you into the room.
+
+> d
+[ Bottom of Stairwell                                   Score: 75  Moves: 82 ]
+This is the bottom of a huge stairwell leading to the second floor of the
+castle. The steps are made of wood, and are very steep.
+   The little girl follows you into the room.
+
+> n
+[ Archway                                               Score: 75  Moves: 83 ]
+You are standing under a large archway. To the north is the royal throne room,
+and a large stairwell is to your south. Two small hallways are to your east
+and west.
+   The little girl follows you into the room.
+
+> n
+[ Throne room                                           Score: 75  Moves: 84 ]
+This is the throne room for the King and Queen of Cups. The two marbel thrones
+are at the far end of the room, and the King and Queen sit at them. Many
+guards stand here, protecting their rulers. A royal jester is here, and also a
+servant. They all pace around the room, doing their duties. A large mural is
+painted on the wall, deplicting the family crest of the Royal family.
+   The King sits on his throne.
+   The Queen sits beside the king on her throne.
+   The little girl follows you into the room.
+
+> z
+[z -> wait]
+[ Throne room                                           Score: 80  Moves: 85 ]
+Suddenly the king notices that the girl that is traveling with you is his daughter, and he calls you over.
+
+"Where did you find my daughter?", he questions. "She was inside the painting upstairs." "Inside the painting? Well, I guess I have seen stranger things happen in Tarotia.  Thank you for returning my daughter." "Father, this traveler saved my life!", interrupts the princess. "Indeed, and the traveler will be rewarded. Here, take this cup, and he removes his crown to reveal a small, marble cup."
+
+He hands it to you, and you gratefully accept it.
+
+"Thank you again for helping our kingdom. Good luck in the rest of your travels, and I will be here if you ever need me again."
+
+The princess then takes a red ribbon out of her hair and hands it to you.
+
+"Take this as a token of my thanks."
+
+> s
+[ Archway                                               Score: 80  Moves: 86 ]
+You are standing under a large archway. To the north is the royal throne room, and a large stairwell is to your south. Two small hallways are to your east and west.
+
+> e
+[ East Hall                                             Score: 80  Moves: 87 ]
+This is the northern end of the eastern corridor. Here it joins with another hall running west.
+
+> s
+[ East Hall                                             Score: 80  Moves: 88 ]
+This is the middle of the eastern corridor. A doorway leads east, while the hall runs north and south.
+
+> e
+[ East Wing                                             Score: 80  Moves: 89 ]
+This is the eastern wing of the castle. It apparently hasn't been used for a
+while, and soot covers the walls. It appears like a fire took its toll on this
+room.
+   A warning sign has been posted on the wall.
+   An unsafe staircase leads up into darkness.
+
+> drop all
+[ East Wing                                             Score: 80  Moves: 90 ]
+You drop the parchment.
+You drop the potion.
+You drop the cup.
+You drop the shield.
+You drop the shell.
+You drop the hammer.
+You drop the chalice.
+You drop the cup.
+You drop the grail.
+You drop the grail.
+You drop the ribbon.
+
+> get potion
+[ East Wing                                             Score: 80  Moves: 91 ]
+You pick up the red potion.
+
+> u
+[ East Tower                                            Score: 85  Moves: 92 ]
+You decide to climb the unsteardy staircase, and it creaks all the way up. Finally, after many teedious steps, you arrive at the top of the tower.
+
+This is the ruined tower that was destroyed in the fire. It has a staircase
+leading back down, but it may not support the trip.
+   A skeleton lies on the ground.
+   A charred chalice is being held. (by the skeleton)
+
+> pour potion on skeleton
+[ East Tower                                            Score: 95  Moves: 93 ]
+You open the small vial, and pour the potion on the bones of the skeleton. Skin immediatly begins to grow on the bones, and before long, the skeleton has transformed into a person, and he drops the chalice on the ground.
+
+The person appears to be a servant, but his clothes are badly burned. He looks at you and thanks you.
+
+> get chalice
+[ East Tower                                            Score: 95  Moves: 94 ]
+You pick up the charred chalice.
+
+> tell servant
+[ East Tower                                            Score: 95  Moves: 95 ]
+The servant looks at you with a look of panic.
+
+"A fire has broken out in the eastern tower, you must flee immediately."
+
+> d
+[ East Wing                                             Score: 95  Moves: 96 ]
+This is the eastern wing of the castle. It apparently hasn't been used for a
+while, and soot covers the walls. It appears like a fire took its toll on this
+room.
+   A crumbled piece of parchment lies at your feet.
+   A small, glass cup is here.
+   A magical shield is here.
+   A warning sign has been posted on the wall.
+   An unsafe staircase leads up into darkness.
+   A sea shell is lying at your feet.
+   A golden hammer catches your eye.
+   A fancy chalice lies among the treasure.
+   This is the marble cup.
+   A black grail is here.
+   A dusty grail lies next to a book.
+   A silk ribbon lies on the ground.
+
+> get all
+[ East Wing                                             Score: 95  Moves: 97 ]
+You pick up the crumbled parchment.
+You pick up the glass cup.
+You pick up the magical shield.
+You pick up the sea shell.
+You pick up the golden hammer.
+You pick up the fancy chalice.
+You pick up the marble cup.
+You pick up the black grail.
+You pick up the dusty grail.
+You pick up the silk ribbon.
+
+> w
+[ East Hall                                             Score: 95  Moves: 98 ]
+This is the middle of the eastern corridor. A doorway leads east, while the hall runs north and south.
+
+> s
+[ East Hall                                             Score: 95  Moves: 99 ]
+This is the southern end of the eastern hallway. To the north the hall turns right, and also continues north.
+
+> w
+[ Foyer                                                Score: 95  Moves: 100 ]
+This is the castle foyer. The northern wall is a large mirror, and doorways lead to the west and east. Other than that, the room is bare.
+
+> s
+[ Castle Courtyard                                     Score: 95  Moves: 101 ]
+This is the courtyard inside the castle walls. It is breath-taking. Many exotic plants cover the inside, along with some fountains and a few statues. To your north the castle keep doors are open, allowing an occasional breeze to enter. A small, gravel path leads west and east, to the other parts of the courtyard.
+
+> s
+[ Castle gates                                         Score: 95  Moves: 102 ]
+This is the mighty gate of the castle. A large wall, with guards posted every ten feet stands next to the gate. A small slot has been cut into the door, apparently so people could talk without having to open the doors to the public Many people are lingering around the castle gate, as well as some lobbyists. The mean faces on the guards remind you not to try and jump the wall.
+
+> s
+[ Town Square                                          Score: 95  Moves: 103 ]
+This is the town square. A beautiful courtyard is to your west, while a small
+apothocary is to your east. You are also standing before a large castle, and
+its gate is to your north.
+   A broken clamshell is lying on the street.
+      A perfect pearl is shining in the sun. ( in the clamshell )
+
+> get pearl
+[ Town Square                                          Score: 95  Moves: 104 ]
+You pick up the perfect pearl.
+
+> e
+[ Apothocary                                           Score: 95  Moves: 105 ]
+This is the apothocary of the village. Many small vials, flasks, and jars hold
+various potions and herbs. On the tables near the rear of the shop are some
+experiments currently being conducted. The smell of acid is very strong, and
+burns your nostrils.
+   The alchemist's notebook sits on a table.
+   A mysterious alchemist studies his experiments.
+
+> give pearl to alchemist
+[ Apothocary                                           Score: 95  Moves: 106 ]
+"Ahh, yes. ", says the alchemist, "that pearl is very valuable to me for completing an experiment I am working on. Thank you."
+
+And with that he takes the pearl and hands you some magical herbs from behind the counter.
+
+> w
+[ Town Square                                          Score: 95  Moves: 107 ]
+This is the town square. A beautiful courtyard is to your west, while a small
+apothocary is to your east. You are also standing before a large castle, and
+its gate is to your north.
+   A broken clamshell is lying on the street.
+
+> s
+[ Town Common                                          Score: 95  Moves: 108 ]
+This is the town common of the tiny village. The path runs north into the heart of the village, near the castle. To the south is a forest. To the west, there seems to be an antique shoppe, although you can't tell what it is. A small blacksmith's shoppe stands to the east.
+
+> e
+[ Blacksmith's Shoppe                                  Score: 95  Moves: 109 ]
+This is a small blacksmith's shoppe. There is an anvil in the center of the
+room and many scraps of metal litter the floor. A large furnace stands against
+the far wall.
+   A glistening sword lies on display.
+   A small metal ring is lying in the corner of the shop.
+   A swarthy blacksmith is banging on the anvil.
+
+> z
+[z -> wait]
+[ Blacksmith's Shoppe                                  Score: 95  Moves: 110 ]
+The blacksmith suddenly sees your hammer. "Hello, will you make a deal?", he asks, "I will give you this beautiful sword for that hammer? How about it?"
+
+(Please type either YES or NO)
+
+> yes
+[ Blacksmith's Shoppe                                 Score: 105  Moves: 111 ]
+"It is a deal" you respond. And hand over the hammer.
+
+"The blacksmith picks up the sword and hands it to you."
+
+> w
+[ Town Common                                         Score: 105  Moves: 112 ]
+This is the town common of the tiny village. The path runs north into the heart of the village, near the castle. To the south is a forest. To the west, there seems to be an antique shoppe, although you can't tell what it is. A small blacksmith's shoppe stands to the east.
+
+> w
+[ Antique Shoppe                                      Score: 105  Moves: 113 ]
+This is a small shoppe put aside for old and valuable items. Many impressive
+things litter the counter, but nothing catches your eye.
+   An old woman hobbles around her shop.
+
+> give herbs to woman
+[ Antique Shoppe                                      Score: 105  Moves: 114 ]
+You hand the herbs to the old woman.
+
+"Good job, fine traveler. I will now construct the item you desire."
+
+She works for about 10 mintues with the materials, and finally hands you a glowing faerie ring.
+
+> e
+[ Town Common                                         Score: 105  Moves: 115 ]
+This is the town common of the tiny village. The path runs north into the heart of the village, near the castle. To the south is a forest. To the west, there seems to be an antique shoppe, although you can't tell what it is. A small blacksmith's shoppe stands to the east.
+
+> s
+[ Dirt road                                           Score: 105  Moves: 116 ]
+You are walking along a small, dirt path, leading into a village.
+   An old sign has been placed on the side of the path.
+
+> s
+[ Clearing                                            Score: 105  Moves: 117 ]
+This is a small clearing. To your north lies a village, and a small cave seems to be cut into the rock to your west.
+
+> w
+[ Cave                                                Score: 105  Moves: 118 ]
+This is a small cave, and also the home of an old hermit. He has many items
+lying on the floor.
+   A heavy, iron cauldron is in the middle of the cave.
+   A tall, wooden cabinet is pushed against the far wall.
+   A small note has been stuck against the wall of the cave.
+
+> open cabinet
+[ Cave                                                Score: 105  Moves: 119 ]
+Suddenly, you hear a whistle coming from behind you, and a carefree fool skips
+by. He stops and looks at you for a moment, then skips away.
+You have opened the cabinet.
+Inside, you see the following:
+   A small, golden cup is resting here. ( on the shelf )
+
+> get golden cup
+[ Cave                                                Score: 105  Moves: 120 ]
+You pick up the golden cup.
+
+> e
+[ Clearing                                            Score: 105  Moves: 121 ]
+This is a small clearing. To your north lies a village, and a small cave seems to be cut into the rock to your west.
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 122 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 123 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 124 ]
+Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away. Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 125 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 126 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 127 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 128 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 129 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 130 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 131 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 132 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 133 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 134 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 135 ]
+You suddenly see a soft, blue glow from behind a tree, and it comes closer. It must be a faerie! It seems intrigued by your ring, and hovers near it.
+
+> n
+[ Dirt road                                           Score: 105  Moves: 136 ]
+You are walking along a small, dirt path, leading into a village.
+   An old sign has been placed on the side of the path.
+   A small faerie hovers near the ring.
+
+> n
+[ Town Common                                         Score: 105  Moves: 137 ]
+This is the town common of the tiny village. The path runs north into the
+heart of the village, near the castle. To the south is a forest. To the west,
+there seems to be an antique shoppe, although you can't tell what it is. A
+small blacksmith's shoppe stands to the east.
+   A small faerie hovers near the ring.
+
+> n
+[ Town Square                                         Score: 105  Moves: 138 ]
+This is the town square. A beautiful courtyard is to your west, while a small
+apothocary is to your east. You are also standing before a large castle, and
+its gate is to your north.
+   A broken clamshell is lying on the street.
+   A small faerie hovers near the ring.
+
+> n
+[ Castle gates                                        Score: 105  Moves: 139 ]
+This is the mighty gate of the castle. A large wall, with guards posted every
+ten feet stands next to the gate. A small slot has been cut into the door,
+apparently so people could talk without having to open the doors to the public
+Many people are lingering around the castle gate, as well as some lobbyists.
+The mean faces on the guards remind you not to try and jump the wall.
+   A small faerie hovers near the ring.
+
+> n
+[ Castle Courtyard                                    Score: 105  Moves: 140 ]
+This is the courtyard inside the castle walls. It is breath-taking. Many
+exotic plants cover the inside, along with some fountains and a few statues.
+To your north the castle keep doors are open, allowing an occasional breeze to
+enter. A small, gravel path leads west and east, to the other parts of the
+courtyard.
+   A small faerie hovers near the ring.
+
+> n
+[ Foyer                                               Score: 105  Moves: 141 ]
+This is the castle foyer. The northern wall is a large mirror, and doorways
+lead to the west and east. Other than that, the room is bare.
+   A small faerie hovers near the ring.
+
+> e
+[ East Hall                                           Score: 105  Moves: 142 ]
+This is the southern end of the eastern hallway. To the north the hall turns
+right, and also continues north.
+   A small faerie hovers near the ring.
+
+> n
+[ East Hall                                           Score: 105  Moves: 143 ]
+This is the middle of the eastern corridor. A doorway leads east, while the
+hall runs north and south.
+   A small faerie hovers near the ring.
+
+> n
+[ East Hall                                           Score: 105  Moves: 144 ]
+This is the northern end of the eastern corridor. Here it joins with another
+hall running west.
+   A small faerie hovers near the ring.
+
+> w
+[ Archway                                             Score: 105  Moves: 145 ]
+You are standing under a large archway. To the north is the royal throne room,
+and a large stairwell is to your south. Two small hallways are to your east
+and west.
+   A small faerie hovers near the ring.
+
+> s
+[ Bottom of Stairwell                                 Score: 105  Moves: 146 ]
+This is the bottom of a huge stairwell leading to the second floor of the
+castle. The steps are made of wood, and are very steep.
+   A small faerie hovers near the ring.
+
+> u
+[ stairwell                                           Score: 105  Moves: 147 ]
+You are currently standing on the middle of the stairwell. It continues up to
+the second floor, as well as down to the first floor.
+   The steps creak noisily as you walk upon them.
+   A small faerie hovers near the ring.
+
+> u
+[ Top of stairwell                                    Score: 105  Moves: 148 ]
+This is the top of the stairwell. It leads down to the first floor.
+   A small faerie hovers near the ring.
+
+> e
+[ Upstairs hall                                       Score: 105  Moves: 149 ]
+This is the long, upstairs hall. A passage leads north to a small study.
+   A small faerie hovers near the ring.
+
+> e
+[ Upstairs hall                                       Score: 105  Moves: 150 ]
+This is the eastern end of the upstairs hallway. A doorway leads north to a
+dining room.
+   A painting hangs on the wall.
+   A small faerie hovers near the ring.
+
+> enter painting
+[ Ice room                                            Score: 135  Moves: 151 ]
+You enter the painting. Suddenly, the faerie flies away from the ring and looks at you. She begins to speak.
+
+"Thank you for returning me to my home amongst the other faeries of the land. In return for helping me, I will turn this ice cup into a grail made of crystal, so that it will not melt."
+
+She drops some dust onto the ice, and it transforms into pure crystal.
+
+The room is made entirely of ice. Many small, blue wisp-like creatures dart around the room, sometimes stopping to examine you.
+
+> z
+[z -> wait]
+[ Ice room                                            Score: 140  Moves: 152 ]
+You suddenly hear a wisper from behind you.
+
+"Hello again, fine traveler." you turn around and see the beggar. "I told you I would repay you for your good deed, and here is your reward."
+
+He hands you a small, brass chalice.
+
+> out
+[ Upstairs hall                                       Score: 140  Moves: 153 ]
+This is the eastern end of the upstairs hallway. A doorway leads north to a
+dining room.
+   A painting hangs on the wall.
+
+> w
+[ Upstairs hall                                       Score: 140  Moves: 154 ]
+This is the long, upstairs hall. A passage leads north to a small study.
+
+> w
+[ Top of stairwell                                    Score: 140  Moves: 155 ]
+This is the top of the stairwell. It leads down to the first floor.
+
+> d
+[ stairwell                                           Score: 140  Moves: 156 ]
+You are currently standing on the middle of the stairwell. It continues up to
+the second floor, as well as down to the first floor.
+   The steps creak noisily as you walk upon them.
+
+> d
+[ Bottom of Stairwell                                 Score: 140  Moves: 157 ]
+This is the bottom of a huge stairwell leading to the second floor of the castle. The steps are made of wood, and are very steep.
+
+> n
+[ Archway                                             Score: 140  Moves: 158 ]
+You are standing under a large archway. To the north is the royal throne room, and a large stairwell is to your south. Two small hallways are to your east and west.
+
+> n
+[ Throne room                                         Score: 140  Moves: 159 ]
+This is the throne room for the King and Queen of Cups. The two marbel thrones
+are at the far end of the room, and the King and Queen sit at them. Many
+guards stand here, protecting their rulers. A royal jester is here, and also a
+servant. They all pace around the room, doing their duties. A large mural is
+painted on the wall, deplicting the family crest of the Royal family.
+   The Queen sits beside the king on her throne.
+   The King sits on his throne.
+
+> z
+[z -> wait]
+[ Throne room                                         Score: 140  Moves: 160 ]
+You present the nine cups to the Queen.
+
+"Here you are, madam. I have brought you your nine cups.", you say. "It cannot be true", she claims, "but yes, it is. I can tell they are all real Thank you kind traveler."
+
+Suddenly, a vision of an angel appears above the ground.
+
+"Well done indeed, young traveler." The voice echos. "I am angel, and my name is Gabrielle. I will watch over you to make sure you don't get yourself in trouble. You have proved your mind's ability well, but your challenge is not over yet. Continue north, where you will find your reward, a holy grail."
+
+The vision fades, and the two thrones sepperate, revealing a small passage to the north.
+
+> n
+[ Holy grail chamber                                  Score: 140  Moves: 161 ]
+This room has a marbel floor, and is very polished. The roof is a high dome,
+perhaps 40 feet in the air. There is a feeling on magic in the room. A large,
+gold pedestal stands in the center of the room.
+   The holy grail stands on the pedestal.
+   A glowing force field surrounds the grail.
+
+> attack field with sword
+[ Holy grail chamber                                  Score: 160  Moves: 162 ]
+You strike the sword against the force field with all of your might. The light from the force field is blinding, and the sword glows. The force field shatters, and the sword stops glowing.
+
+> get holy grail
+You grasp the holy grail, and the vision of the angel once again materializes in front of you.
+
+"Well done, young page." he begins, "you have definetly proven your mind, but your next task will be to prove your skills in the field of battle. Come with me, for the kingdom of the Swords has fallen to the hands of the demon. Fighting has broken out nearly everywhere. Take only your sword and the grail, and I will take you to your next destination, your next test.
+
+The vision fades, along with your sight; you awaken in a meadow and see a centaur standing above you......
+
+The centaur speaks, "Welcome to the valley of the Sword. You have successfully completed your first test in the Village of the Cup, but now you face a new challenge, a test of your bravery and courage. Hold you sword high, for it is your only protection. I will visit you again later.
+
+The game continues in The Books of Tarotia: Book 2- The Forging of the Sword.
+          --- HIT ANY KEY ---
+
+Thank you for playing!!!
+
+-Shaun Jensen & Lady Kristinia (Kristin Pamperin)
+
+***** You have won! *****
+
+Your score is 160 (out of 30 possible).
+You have visited 49 locations (out of 54 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

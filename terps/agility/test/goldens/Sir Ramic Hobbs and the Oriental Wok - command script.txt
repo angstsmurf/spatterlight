@@ -1,0 +1,112 @@
+# Own route; wall order E S E W S read from the almanac.
+
+read agreement
+e
+x hat
+get corkscrew
+w
+throw soup on fire
+w
+u
+u
+e
+get key
+get handle
+w
+d
+pull brick
+throw bone
+follow harvey
+n
+w
+turn tapestry
+open visor
+open cupboard with key
+get flute
+get bogie
+e
+press button
+s
+u
+n
+
+open drawer
+slide panel
+turn lid
+get vial
+get plate
+turn bedknob
+get document
+unroll document
+s
+throw bone
+s
+get all
+n
+d
+n
+press button
+s
+d
+turn on switch
+u
+n
+sit
+play green sleaze
+drink vial
+say awk
+fly
+say logout
+sit
+play amazing grace
+get notice
+get wine
+sit
+play bogie
+e
+press button
+s
+u
+w
+put handle in press
+put plate in holder
+put notice in hopper
+open wine with corkscrew
+pour wine in reservoir
+turn handle
+get almanac
+e
+d
+n
+w
+sit
+play purple brain
+read almanac
+e
+read almanac
+s
+read almanac
+e
+read almanac
+w
+read almanac
+s
+drink vial
+say biff
+n
+say compress
+say compress
+n
+e
+n
+w
+s
+say vi
+drink vial
+n
+say grep
+talk to frogs
+say pwd
+get yearbook
+read deeds
+look

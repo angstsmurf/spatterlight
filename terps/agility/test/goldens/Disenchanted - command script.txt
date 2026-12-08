@@ -1,0 +1,299 @@
+
+
+# --- coins and supplies
+n
+se
+get copper coin
+w
+ne
+buy corn muffin
+w
+n
+look tree
+look nest
+give muffin to bird
+get gold coin
+s
+e
+buy light rock
+turn on rock
+w
+s
+w
+n
+n
+n
+examine fountain
+get electrum coin
+s
+s
+s
+e
+n
+w
+buy small dagger
+e
+# --- castle
+n
+nw
+u
+u
+u
+u
+n
+n
+n
+w
+n
+n
+n
+e
+get scroll
+w
+s
+s
+s
+w
+u
+u
+n
+e
+d
+get silver coin
+d
+sw
+s
+e
+push cabinet
+look
+get all
+drop box
+w
+w
+n
+push tapestry
+n
+d
+n
+w
+push bench
+s
+look
+open box
+get wand
+inventory
+n
+e
+s
+u
+s
+s
+s
+s
+s
+d
+d
+d
+d
+d
+d
+s
+# --- companions
+sw
+buy chalice
+give chalice to fighter
+give water to cleric
+give scroll to wizard
+look
+e
+s
+e
+ne
+n
+s
+s
+examine table
+open case
+get glasses
+wear glasses
+read wand
+read green vial
+read red vial
+read blue vial
+n
+n
+w
+se
+se
+w
+w
+s
+attack bandits with dagger
+look
+n
+e
+s
+attack wolves with dagger
+look
+s
+look
+s
+look
+look
+look
+look
+s
+look
+get all
+drop box
+# --- shopping and the warlock
+n
+n
+n
+n
+e
+n
+e
+buy holding bag
+w
+n
+e
+look
+give statuette to warlock
+look
+# --- lead brick
+nw
+u
+u
+u
+u
+n
+n
+n
+n
+n
+n
+d
+n
+w
+s
+drop all
+open bag
+get lead brick
+put lead brick in bag
+get all
+drop box
+# --- dragon, vault
+n
+e
+s
+u
+s
+s
+s
+s
+s
+d
+d
+d
+d
+d
+d
+s
+s
+s
+drop wand
+s
+give diamond to dragon
+n
+get wand
+s
+e
+e
+e
+zardoz
+s
+fire wand at door
+sorgum
+fire wand at door
+sorgum
+s
+get amulet
+wear amulet
+zardoz
+# --- across the chasm
+se
+open blue vial
+drink blue potion
+s
+s
+s
+s
+s
+e
+s
+remove glasses
+remove amulet
+drop all
+get lead brick
+put lead brick in vat
+get gold brick
+put gold brick in bag
+get all
+wear amulet
+drop glasses
+drop blue vial
+# --- bridge and dam
+n
+w
+w
+w
+w
+look
+remove amulet
+drop all
+get gold brick
+give gold brick to cyclops
+get all
+wear amulet
+w
+examine dam
+open green vial
+drink green potion
+get central brick
+drop bag
+enter bag
+close bag
+look
+look
+look
+open bag
+exit bag
+# --- captured
+e
+e
+w
+examine south wall
+open cliff door
+s
+open red vial
+put red potion in beer
+look
+look
+look
+look
+look
+look
+mallic key
+unlock cell door with key
+open cell door
+w
+get all
+wear amulet
+open room door
+n
+e
+e
+look
+attack vartok with dagger
+put glowing amulet in depression

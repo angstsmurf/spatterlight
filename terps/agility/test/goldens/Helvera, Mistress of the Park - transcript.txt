@@ -1,0 +1,1241 @@
+
+Loading game...
+
+                     ---------------------------------- 
+                    |  HELVERA - MISTRESS OF THE PARK  |
+                    |                                  |
+                    |     By Bob Adams (c) 1990/92     |
+                     ---------------------------------- 
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                        HELVERA - Mistress of the Park
+                                 Version 2.4
+
+                           By Bob Adams (c) 1990/92
+
+Converted from the original version on the Amstrad CPC and enlarged for the Amiga, Atari and PC range of computers
+
+             Read the Instructions for advice and the story-line
+
+[Press any key...]
+
+[ Helvera's Dungeon                                       Score: 0  Moves: 0 ]
+PLEASE NOTE: A previously saved position can be loaded at any time by typing RESTORE. It is a good idea to SAVE your position often.
+
+Your adventure begins...
+
+You are chained to a wall in Helvera's dungeon. Light is provided by a flaming torch fixed in a bracket on the wall. The walls are very damp and made of solid blocks of stone. The floor is covered sparsely with old straw and appears to be blood-stained. The only exit is framing a woman, dressed all in black.
+
+   It is HELVERA. Try eXamining her or SAYing something, to save your life?
+
+> say hello
+[ Helvera's Dungeon                                       Score: 0  Moves: 1 ]
+"Oh goody, you can still speak. I was afraid my little helpers had been over zealous and cut out your tongue. Now I suppose that there is just a chance, that you might be braver and more clever than you look. Would you like to perform a little task for me and try to earn your freedom, hmm?
+
+Just SAY'ing YES or NO will suffice."
+
+> say yes
+[ The Cell                                                Score: 0  Moves: 2 ]
+"Thought you might!" Helvera says with a smirk. "You'll fail of course, just like all the others have, to their ever lasting sorrow. For you to succeed, you'll need to explore this house very thoroughly."
+
+"Find the seven magical spheres and place them on the Golden Altar. I do not possess any more knowledge than this, except that it must be performed by a mortal and that it will lift this curse of darkness from myself and this house. I will then be able to live a normal life again. If you should succeed in this task, your reward will not only be your freedom but also my undying gratitude. Be warned though, many traps and dangers await you. This collar I am fitting to your neck, will prevent you escaping from here. It will not allow you to cross the park boundary and you must return here to me, to have it removed. Now sleep, as you will need all your strength and cunning for the morning."
+
+Helvera clicks her fingers and you fall into a deep sleep...
+
+You awake in a large, luxurious bed. Black silk sheets and pillows plus all the other trappings of luxury surround you. The ghastly memories of last night, now seem only a dream. The sun is streaming in through the east window so it must be early morning. Your peaceful reverie is shattered when a man enters the bedroom. He is dressed like a Park Keeper. "Oy, what you doing 'ere then?" he says and prods you painfully with his pointed litter collecting stick. "You're coming with me until I find out what's going on around here." You are allowed to dress and then he marches you downstairs to a cell-like room. Obviously you are still inside the Park Keeper's house. You think it's strange how the house seems so much larger from the inside. A guard, bearing a close resemblance to Cyclops, is posted outside the locked cell door.
+
+"Now don't you go giving him any of your funny food until I get back" says the Park keeper to the guard. The guard just grins at him in a maniacal sort of way. The Park Keeper walks off muttering "What's that crazy bat Helvera, up to this time..."
+
+From outside the cell the guard is grinning at you through a small grill in the cell door. "I'll be back soon with a nice tasty meal for you" he gurgles. He then walks away calling out "Just don't you go away now, ha ha ha..."
+
+You are in a dingy cell built from blocks of solid stone. The air feels damp and clammy and you have the impression that you are not the first person to have been imprisoned in here.
+
+Your intuition suggests that you should work out an escape plan before that lunatic guard returns.
+
+ Also visible:
+
+   an old bed.
+   an old smelly blanket.
+   an old mattress.
+   a movie camera/projector.
+   the cell door, which is closed.
+   a remote control unit.
+
+> lie on bed
+[ The Cell                                                Score: 0  Moves: 3 ]
+You lie on the bed.
+
+> push film
+[ The Cell                                                Score: 0  Moves: 4 ]
+The movie camera switches on and films you lying on the bed.
+
+> hide under bed
+[ The Cell                                                Score: 0  Moves: 5 ]
+You decide to hide from the guard by crawling under the bed.
+
+> push play
+[ The Cell                                                Score: 0  Moves: 6 ]
+You play the movie and the bed appears to show you lying on it. The guard enters with your food and leaves the door open. He is now talking to your 'image' on the bed.
+
+> exit
+[ Outside the Cell                                        Score: 0  Moves: 7 ]
+With the utmost care and caution, you crawl towards the open cell door, hoping that the poor sighted guard will not spot you.
+
+You are outside the cell. There are some stone steps leading up to where the light is coming from and the cell door is to the east.
+
+ Also visible:
+
+   the cell door, which is open.
+
+> close door
+[ Outside the Cell                                        Score: 0  Moves: 8 ]
+Cunningly you slam the cell door shut and hear a satisfying clunk as the lock shoots home. The guard is now safely trapped inside your ex-prison.
+
+> up
+[ The Kitchen                                            Score: 30  Moves: 9 ]
+You are standing in the kitchen. To the west you can see a garden and south is the dining room. There are also some stone steps leading down.
+
+ Also visible:
+
+   a flaming torch.
+   a small electric oven.
+
+> get torch
+[ The Kitchen                                           Score: 30  Moves: 10 ]
+You pick up the flaming torch.
+
+> open oven
+[ The Kitchen                                           Score: 30  Moves: 11 ]
+You have found a bun. I wonder if Helvera knew she had a bun in the oven?
+
+> w
+[ The Kitchen Garden                                    Score: 30  Moves: 12 ]
+This is the kitchen garden. A path leads east and west.
+
+ Also visible:
+
+   a lump of clay.
+
+> get clay
+[ The Kitchen Garden                                    Score: 30  Moves: 13 ]
+You pick up the lump of clay.
+
+> e
+[ The Kitchen                                           Score: 30  Moves: 14 ]
+You are standing in the kitchen. To the west you can see a garden and south is the dining room. There are also some stone steps leading down.
+
+ Also visible:
+
+   a small electric oven.
+
+> s
+[ The Dining Room                                       Score: 30  Moves: 15 ]
+You are standing in the dining room. Exits are north, east and south.
+
+ Also visible:
+
+   an old, weathered piece of paper.
+
+> e
+[ The Hallway                                           Score: 30  Moves: 16 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> e
+[ The Living Room                                       Score: 30  Moves: 17 ]
+You are standing in the living room. Exits are north, south and west.
+
+ Also visible:
+
+   an almost completed jigsaw puzzle.
+   an old potter's wheel.
+
+> mould clay
+[ The Living Room                                       Score: 30  Moves: 18 ]
+You've moulded a ball from the brown clay. It is still soft.
+
+> w
+[ The Hallway                                           Score: 30  Moves: 19 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> w
+[ The Dining Room                                       Score: 30  Moves: 20 ]
+You are standing in the dining room. Exits are north, east and south.
+
+ Also visible:
+
+   an old, weathered piece of paper.
+
+> n
+[ The Kitchen                                           Score: 30  Moves: 21 ]
+You are standing in the kitchen. To the west you can see a garden and south is the dining room. There are also some stone steps leading down.
+
+ Also visible:
+
+   a small electric oven.
+
+> cook clay
+[ The Kitchen                                           Score: 30  Moves: 22 ]
+You have modelled and baked the perfect brown ball.
+
+> s
+[ The Dining Room                                       Score: 30  Moves: 23 ]
+You are standing in the dining room. Exits are north, east and south.
+
+ Also visible:
+
+   an old, weathered piece of paper.
+
+> e
+[ The Hallway                                           Score: 30  Moves: 24 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> u
+[ The Stairs                                            Score: 30  Moves: 25 ]
+You are halfway up the stairs. Up above is the landing and below you is the hallway.
+
+ Also visible:
+
+   a large portrait hanging on the wall.
+
+> get chain
+[ The Stairs                                            Score: 30  Moves: 26 ]
+You remove the chain and leave the portrait leaning against the wall.
+
+> u
+[ The Landing                                           Score: 30  Moves: 27 ]
+You are on the landing at the top of the stairs. Rooms are to the east and west and there is a trap door in the ceiling high above your head.
+
+ Also visible:
+
+> e
+[ Helvera's Bedroom                                     Score: 30  Moves: 28 ]
+You are in Helvera's bedroom. Not many men have been in here - and lived! You seem to remember having been here before but the black silk sheets and all the other wonderful items have disappeared.
+
+ Also visible:
+
+   two pieces of string.
+
+> get string
+[ Helvera's Bedroom                                     Score: 30  Moves: 29 ]
+You pick up the pieces of string.
+
+> w
+[ The Landing                                           Score: 30  Moves: 30 ]
+You are on the landing at the top of the stairs. Rooms are to the east and west and there is a trap door in the ceiling high above your head.
+
+ Also visible:
+
+> w
+[ The Bathroom                                          Score: 30  Moves: 31 ]
+You are standing in the smallest room. The landing is to the east.
+
+ Also visible:
+
+   a bottle of toilet cleaner.
+
+> get cleaner
+[ The Bathroom                                          Score: 30  Moves: 32 ]
+You pick up the toilet cleaner.
+
+> e
+[ The Landing                                           Score: 30  Moves: 33 ]
+You are on the landing at the top of the stairs. Rooms are to the east and west and there is a trap door in the ceiling high above your head.
+
+ Also visible:
+
+> d
+[ The Stairs                                            Score: 30  Moves: 34 ]
+You are halfway up the stairs. Up above is the landing and below you is the hallway.
+
+ Also visible:
+
+   a large portrait leaning against the wall.
+
+> d
+[ The Hallway                                           Score: 30  Moves: 35 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> e
+[ The Living Room                                       Score: 30  Moves: 36 ]
+You are standing in the living room. Exits are north, south and west.
+
+ Also visible:
+
+   an almost completed jigsaw puzzle.
+   an old potter's wheel.
+
+> s
+[ The Library                                           Score: 30  Moves: 37 ]
+You are standing in the library. The only exit is north.
+
+ Also visible:
+
+   a large carpet.
+   a bulge in the carpet.
+
+> jump on bulge
+[ The Library                                           Score: 30  Moves: 38 ]
+You have just squashed dead a venomous scorpion. I wonder what it was doing under there?
+
+> push carpet
+[ The Library                                           Score: 30  Moves: 39 ]
+By moving the carpet, you have uncovered an opening in the floor.
+
+> d
+[ A hole in the floor                                   Score: 30  Moves: 40 ]
+You are standing in a hole in the floor that has a metal chute leading down. You can either go up or descend the chute.
+
+ Also visible:
+
+   a metal chute.
+   a large egg.
+
+> get egg
+[ A hole in the floor                                   Score: 30  Moves: 41 ]
+You pick up the large egg.
+
+> crack egg
+[ A hole in the floor                                   Score: 30  Moves: 42 ]
+By cracking open the egg, you have discovered a yellow ball inside.
+
+> u
+[ The Library                                           Score: 30  Moves: 43 ]
+You are standing in the library. The only exit is north.
+
+ Also visible:
+
+   a large carpet.
+
+> n
+[ The Living Room                                       Score: 30  Moves: 44 ]
+You are standing in the living room. Exits are north, south and west.
+
+ Also visible:
+
+   an almost completed jigsaw puzzle.
+   an old potter's wheel.
+
+> n
+[ The Billiard Room                                     Score: 30  Moves: 45 ]
+You are standing in the billiard room. The only exit is south. There is the usual billiards and snooker equipment in here.
+
+ Also visible:
+
+   an enormous snooker table.
+
+> drop yellow ball
+[ The Billiard Room                                     Score: 55  Moves: 46 ]
+You place the yellow snooker ball on the table.
+
+> drop brown ball
+[ The Billiard Room                                     Score: 80  Moves: 47 ]
+You place the brown snooker ball on the table.
+
+> s
+[ The Living Room                                       Score: 80  Moves: 48 ]
+You are standing in the living room. Exits are north, south and west.
+
+ Also visible:
+
+   an almost completed jigsaw puzzle.
+   an old potter's wheel.
+
+> w
+[ The Hallway                                           Score: 80  Moves: 49 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> s
+[ The Front Door                                        Score: 80  Moves: 50 ]
+You are standing by the open front door. A path goes south and the hallway is to the north.
+
+ Also visible:
+
+   is some mail.
+
+> s
+[ A Path                                                Score: 80  Moves: 51 ]
+You are on a path heading south but an invisible barrier prevents you going any further. A garden is to the west.
+
+ Also visible:
+
+   a pointed sign.
+
+> w
+[ A flower garden                                       Score: 80  Moves: 52 ]
+You are in a beautifully kept flower garden which is the Park Keeper's pride and joy. Obviously he is better with flowers than he is with people!
+
+ Also visible:
+
+   a rusty spade.
+
+> get spade
+[ A flower garden                                       Score: 80  Moves: 53 ]
+You pick up the rusty spade.
+
+> e
+[ A Path                                                Score: 80  Moves: 54 ]
+You are on a path heading south but an invisible barrier prevents you going any further. A garden is to the west.
+
+ Also visible:
+
+   a pointed sign.
+
+> n
+[ The Front Door                                        Score: 80  Moves: 55 ]
+You are standing by the open front door. A path goes south and the hallway is to the north.
+
+ Also visible:
+
+   is some mail.
+
+> n
+[ The Hallway                                           Score: 80  Moves: 56 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> w
+[ The Dining Room                                       Score: 80  Moves: 57 ]
+You are standing in the dining room. Exits are north, east and south.
+
+ Also visible:
+
+   an old, weathered piece of paper.
+
+> n
+[ The Kitchen                                           Score: 80  Moves: 58 ]
+You are standing in the kitchen. To the west you can see a garden and south is the dining room. There are also some stone steps leading down.
+
+ Also visible:
+
+   a small electric oven.
+
+> w
+[ The Kitchen Garden                                    Score: 80  Moves: 59 ]
+This is the kitchen garden. A path leads east and west.
+
+ Also visible:
+
+> w
+[ The Garden Shed                                       Score: 80  Moves: 60 ]
+You are in a typical garden shed with a floor consisting of packed earth. An exit lies to the east.
+
+ Also visible:
+
+   a tall step ladder.
+   a paint tin.
+   an earth covered floor.
+
+> get ladder
+[ The Garden Shed                                       Score: 80  Moves: 61 ]
+You pick up the step ladder.
+
+> open paint
+[ The Garden Shed                                       Score: 80  Moves: 62 ]
+As you pour the paint all over the floor, you can see a green ball amongst it.
+
+> get green ball
+[ The Garden Shed                                       Score: 80  Moves: 63 ]
+You pick up the green ball.
+
+> dig
+[ The Garden Shed                                      Score: 130  Moves: 64 ]
+As you dig into the earth floor, you discover a buried stairway.
+
+> e
+[ The Kitchen Garden                                   Score: 130  Moves: 65 ]
+This is the kitchen garden. A path leads east and west.
+
+ Also visible:
+
+> e
+[ The Kitchen                                          Score: 130  Moves: 66 ]
+You are standing in the kitchen. To the west you can see a garden and south is the dining room. There are also some stone steps leading down.
+
+ Also visible:
+
+   a small electric oven.
+
+> s
+[ The Dining Room                                      Score: 130  Moves: 67 ]
+You are standing in the dining room. Exits are north, east and south.
+
+ Also visible:
+
+   an old, weathered piece of paper.
+
+> e
+[ The Hallway                                          Score: 130  Moves: 68 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> u
+[ The Stairs                                           Score: 130  Moves: 69 ]
+You are halfway up the stairs. Up above is the landing and below you is the hallway.
+
+ Also visible:
+
+   a large portrait leaning against the wall.
+
+> u
+[ The Landing                                          Score: 130  Moves: 70 ]
+You are on the landing at the top of the stairs. Rooms are to the east and west and there is a trap door in the ceiling high above your head.
+
+ Also visible:
+
+> climb ladder
+[ The Attic                                            Score: 130  Moves: 71 ]
+You are in a neglected attic that is full of cobwebs and discarded junk.
+
+ Also visible:
+
+   a gas mask.
+
+> get mask
+[ The Attic                                            Score: 130  Moves: 72 ]
+You pick up the gas mask.
+
+> d
+[ The Landing                                          Score: 130  Moves: 73 ]
+You are on the landing at the top of the stairs. Rooms are to the east and west and there is a trap door in the ceiling high above your head.
+
+ Also visible:
+
+   a tall step ladder.
+
+> d
+[ The Stairs                                           Score: 130  Moves: 74 ]
+You are halfway up the stairs. Up above is the landing and below you is the hallway.
+
+ Also visible:
+
+   a large portrait leaning against the wall.
+
+> d
+[ The Hallway                                          Score: 130  Moves: 75 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> e
+[ The Living Room                                      Score: 130  Moves: 76 ]
+You are standing in the living room. Exits are north, south and west.
+
+ Also visible:
+
+   an almost completed jigsaw puzzle.
+   an old potter's wheel.
+
+> n
+[ The Billiard Room                                    Score: 130  Moves: 77 ]
+You are standing in the billiard room. The only exit is south. There is the usual billiards and snooker equipment in here.
+
+ Also visible:
+
+   a brown ball.
+   a yellow ball.
+   an enormous snooker table.
+
+> drop green ball
+[ The Billiard Room                                    Score: 155  Moves: 78 ]
+You place the green snooker ball on the table.
+
+> s
+[ The Living Room                                      Score: 155  Moves: 79 ]
+You are standing in the living room. Exits are north, south and west.
+
+ Also visible:
+
+   an almost completed jigsaw puzzle.
+   an old potter's wheel.
+
+> w
+[ The Hallway                                          Score: 155  Moves: 80 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> w
+[ The Dining Room                                      Score: 155  Moves: 81 ]
+You are standing in the dining room. Exits are north, east and south.
+
+ Also visible:
+
+   an old, weathered piece of paper.
+
+> n
+[ The Kitchen                                          Score: 155  Moves: 82 ]
+You are standing in the kitchen. To the west you can see a garden and south is the dining room. There are also some stone steps leading down.
+
+ Also visible:
+
+   a small electric oven.
+
+> w
+[ The Kitchen Garden                                   Score: 155  Moves: 83 ]
+This is the kitchen garden. A path leads east and west.
+
+ Also visible:
+
+> w
+[ The Garden Shed                                      Score: 155  Moves: 84 ]
+You are in a typical garden shed with a floor consisting of packed earth. An exit lies to the east.
+
+ Also visible:
+
+   a paint tin.
+   some wooden steps going down into... what?
+
+> d
+[ A long dank dark passage                             Score: 155  Moves: 85 ]
+The start of a long dank dark passage heading west with forks to the northwest and southwest. There are also some steps leading up.
+
+ Also visible:
+
+> w
+[ A long dank dark passage                             Score: 155  Moves: 86 ]
+You are in a long dank dark passage that continues east and west.
+
+ Also visible:
+
+   some knotty pine cladding along one wall.
+
+> examine pine
+[ A long dank dark passage                             Score: 155  Moves: 87 ]
+It's some knotty pine cladding that appears as though it may be a false wall. There is one particularly large knot.
+
+> push knot
+[ A long dank dark passage                             Score: 155  Moves: 88 ]
+As the knot is pushed inwards, it reveals a hole.
+
+> put chain in hole
+[ A long dank dark passage                             Score: 155  Moves: 89 ]
+By putting the chain through the hole, you have managed to hook and get the key.
+
+> e
+[ A long dank dark passage                             Score: 155  Moves: 90 ]
+The start of a long dank dark passage heading west with forks to the northwest and southwest. There are also some steps leading up.
+
+ Also visible:
+
+> nw
+[ A long dank dark passage                             Score: 155  Moves: 91 ]
+You are in a long dank dark passage leading north and with an exit to the west.
+
+ Also visible:
+
+   a small cabinet.
+
+> unlock cabinet
+[ A long dank dark passage                             Score: 155  Moves: 92 ]
+The cabinet door is now open and you can see a piece from a jigsaw.
+
+> get piece
+[ A long dank dark passage                             Score: 155  Moves: 93 ]
+You pick up the jigsaw piece.
+
+> n
+[ A long dank dark passage                             Score: 155  Moves: 94 ]
+You are in a long dank dark passage that is a dead end. The only exit is south.
+
+ Also visible:
+
+   a party balloon.
+
+> get balloon
+[ A long dank dark passage                             Score: 155  Moves: 95 ]
+You pick up the party balloon.
+
+> s
+[ A long dank dark passage                             Score: 155  Moves: 96 ]
+You are in a long dank dark passage leading north and with an exit to the west.
+
+ Also visible:
+
+   a small cabinet.
+
+> w
+[ A long dank, dark tunnel                             Score: 155  Moves: 97 ]
+A long dank dark tunnel leading from the east to the southwest.
+
+ Also visible:
+
+   a credit card
+
+> sw
+[ A long dank dark passage                             Score: 155  Moves: 98 ]
+You are in a long dank dark passage leading west and a fork to the northeast and east.
+
+ Also visible:
+
+   an electric fan.
+   a beam of light crossing your path at the west end of the passage. a grill covering a small ventilator shaft.
+
+> e
+[ A long dank dark passage                             Score: 155  Moves: 99 ]
+You are in a long dank dark passage leading east and west, plus a narrow passage leading south.
+
+ Also visible:
+
+   a large gas bottle.
+
+> fill balloon with gas
+[ A long dank dark passage                            Score: 155  Moves: 100 ]
+The balloon is now full of gas.
+
+> knot balloon
+[ A long dank dark passage                            Score: 155  Moves: 101 ]
+The neck of the balloon is now securely knotted.
+
+> w
+[ A long dank dark passage                            Score: 155  Moves: 102 ]
+You are in a long dank dark passage leading west and a fork to the northeast and east.
+
+ Also visible:
+
+   an electric fan.
+   a beam of light crossing your path at the west end of the passage. a grill covering a small ventilator shaft.
+
+> turn fan
+[ A long dank dark passage                            Score: 155  Moves: 103 ]
+Okay, you turn the fan.
+
+> close grill
+[ A long dank dark passage                            Score: 155  Moves: 104 ]
+The vent is now closed. The air starts to smell a bit stale.
+
+> drop balloon
+[ A long dank dark passage                            Score: 205  Moves: 105 ]
+The air quality is getting worse by the minute.
+
+You release the balloon and it rises upwards. The current from the fan blows it towards the beam of light.
+
+There is a tremendous flash as the laser fires but it only destroys the balloon. The way ahead now appears to be safe.
+
+However, your ears pick up the sound of clanking chains and of something heavy being dragged out of position, coming from the floor area just ahead.
+
+> open grill
+[ A long dank dark passage                            Score: 205  Moves: 106 ]
+The air quality is getting worse by the minute.
+
+The vent is now open again.
+
+> examine grill
+[ A long dank dark passage                            Score: 205  Moves: 107 ]
+The ventilation shaft is open. You can also see a blue ball that was hidden behind the shutter.
+
+> get blue ball
+[ A long dank dark passage                            Score: 205  Moves: 108 ]
+You pick up the blue ball.
+
+> wait
+[ A long dank dark passage                            Score: 205  Moves: 109 ]
+As you wait, you can see the floor returning and the noise stops. It is now safe to go west.
+
+> w
+[ A long dank dark passage                            Score: 205  Moves: 110 ]
+You are in a long dank dark passage leading south and east.
+
+ Also visible:
+
+   As you enter, a Ninja Wombat falls on your head!
+
+> s
+[ A long dank dark passage                            Score: 205  Moves: 111 ]
+You are in a long dank dark passage heading north and to the south you can see a narrow path skirting a pool.
+
+ Also visible:
+
+   a vending machine
+
+> s
+[ A path around the pool                              Score: 205  Moves: 112 ]
+You are on a path skirting the eastern edge of the pool, leading east and north.
+
+ Also visible:
+
+   a pool of liquid.
+   some creatures.
+
+> wear mask
+[ A path around the pool                              Score: 205  Moves: 113 ]
+Okay, you wear the mask.
+
+> empty cleaner
+[ A path around the pool                              Score: 255  Moves: 114 ]
+As you pour the toilet cleaner into the pool, the acids mix together and give off a toxic gas. The gas kills the creatures but you are safe behind the gas mask. You can now continue going east in safety.
+
+> e
+[ A long dank dark passage                            Score: 255  Moves: 115 ]
+You are in a long dank dark passage leading east and west.
+
+ Also visible:
+
+   some rats.
+
+> wear string
+[ A long dank dark passage                            Score: 255  Moves: 116 ]
+The mask is depriving you of sufficient air and you are forced to remove it.
+
+You have now tied the string, one piece around each trouser leg.
+
+A horde of, a gaggle of, a nest of, er a lot of rats. Vampire rats! At first they are frightened by the torch but their hunger makes them brave. They run towards you and try to climb up the insides of your trouser legs but as you have cleverly tied string around the bottoms of your trousers - they fail and run off looking for something else to eat.
+
+> e
+[ A long dank dark passage                            Score: 255  Moves: 117 ]
+You are in a long dank dark passage leading east and west. There is also a short tunnel to the south.
+
+ Also visible:
+
+> s
+[ A short tunnel                                      Score: 255  Moves: 118 ]
+You are in a short tunnel ending with a door at the southern end.
+
+ Also visible:
+
+   a large door.
+
+> open door
+[ A short tunnel                                      Score: 255  Moves: 119 ]
+The string is too uncomfortable to wear for long and so you remove it.
+
+A very indignant Nova lady rushes in. "About time too" she says, "and why doesn't your bell work? It totally ruins my entrance, having to go 'Knock knock, Nova calling' instead of 'Ding-dong'. Here, have a free sample".
+
+She then rushes out again, slamming the door shut behind her with such force, that you doubt it will ever open again.
+
+> n
+[ A short tunnel                                      Score: 255  Moves: 120 ]
+Strangely, you notice in the floor a manhole cover that you hadn't spotted before. Perhaps the Nova lady or the door disturbed some leaves or something that was covering it?
+
+> push cover
+[ A short tunnel                                      Score: 255  Moves: 121 ]
+Using all your strength you manage to lift and swing open the heavy and rusty manhole cover, revealing an iron rung ladder leading downwards.
+
+> d
+[ A long dank, dark tunnel                            Score: 255  Moves: 122 ]
+A long dank dark tunnel leading from the manhole above to the southwest.
+
+ Also visible:
+
+   a gold coin
+
+> drop spade
+[ A long dank, dark tunnel                            Score: 255  Moves: 123 ]
+You drop the spade.
+
+> drop chain
+[ A long dank, dark tunnel                            Score: 255  Moves: 124 ]
+You drop the chain.
+
+> drop key
+[ A long dank, dark tunnel                            Score: 255  Moves: 125 ]
+You drop the key.
+
+> drop cleaner
+[ A long dank, dark tunnel                            Score: 255  Moves: 126 ]
+You drop the cleaner.
+
+> drop bun
+[ A long dank, dark tunnel                            Score: 255  Moves: 127 ]
+You drop the bun.
+
+> sw
+[ A long dank, dark tunnel                            Score: 255  Moves: 128 ]
+A long dank dark tunnel curving from the northeast to the southeast.
+
+ Also visible:
+
+   a boomerang
+
+> get boomerang
+[ A long dank, dark tunnel                            Score: 255  Moves: 129 ]
+You pick up the wooden boomerang.
+
+> se
+[ A long dank, dark tunnel                            Score: 255  Moves: 130 ]
+A long dank dark tunnel leading from the northwest to the southeast.
+
+ Also visible:
+
+   a pair of sunglasses
+
+> get sunglasses
+[ A long dank, dark tunnel                            Score: 255  Moves: 131 ]
+You pick up the black sunglasses.
+
+> se
+[ A long dank, dark tunnel                            Score: 255  Moves: 132 ]
+A long dank dark curving tunnel leading from the northwest to the northeast.
+
+ Also visible:
+
+   a single roller-skate
+
+> get skate
+[ A long dank, dark tunnel                            Score: 255  Moves: 133 ]
+You pick up the roller skate.
+
+> ne
+[ A long dank, dark tunnel                            Score: 255  Moves: 134 ]
+A long dank dark curving tunnel leading from the southwest to the east. For some reason it looks much darker towards the east and you wonder if your torch will be capable of providing enough light...
+
+ Also visible:
+
+> wear skate
+[ A long dank, dark tunnel                            Score: 255  Moves: 135 ]
+You put on the skate.
+
+> e
+[ A long dank, dark tunnel                            Score: 300  Moves: 136 ]
+Having mastered balancing on the skate, you build up speed by scooting along with the other foot. At maximum speed you rush past the Grue's hiding place and are relieved when his claw just misses you. The Grue cries out in his surprise at missing you and you can hear him cursing in the background. The tunnel bends to the north east and as you enter the lighter part of the tunnel, the skate slows down and stops. You remove it.
+
+Anguished cries come from the dark area that you have just passed through and you stop to listen. "Sod it! First adventurer to pass here for two years and I missed the cunning blighter. Oh well, I might as well go home and do my night school homework. I wonder if there will be a kipper for tea?" The muttering disappears into the distance.
+
+A long dank dark tunnel leading from the southwest to the northeast.
+
+ Also visible:
+
+   a single roller-skate
+
+> sw
+[ A long dank, dark tunnel                            Score: 300  Moves: 137 ]
+A long dank and very dark curving tunnel leading from the west to the northeast. A narrow path disappears into the gloomy southwest.
+
+ Also visible:
+
+> sw
+[ A narrow tunnel                                     Score: 300  Moves: 138 ]
+A gloomy narrow curving tunnel leading upwards quite steeply from the northeast to the northwest. The tunnel is much lighter here and to the northwest it is very bright indeed.
+
+ Also visible:
+
+   a torch holder fixed to the wall
+
+> put torch in holder
+[ A narrow tunnel                                     Score: 300  Moves: 139 ]
+You gently place the flaming torch into the torch holder fixed to the wall. There is enough light coming from the northwest for you to leave it here.
+
+> nw
+[ A dazzling bright room                              Score: 300  Moves: 140 ]
+A hideous scream echoes around the walls of the passage.
+
+After climbing the steep path you arrive at a dazzlingly bright white room which is making your eyes hurt and seeing difficult after so much gloom.
+
+ Also visible:
+
+> wear sunglasses
+[ A dazzling bright room                              Score: 300  Moves: 141 ]
+Okay, you wear the sunglasses.
+
+> se
+[ A narrow tunnel                                     Score: 300  Moves: 142 ]
+A hideous scream echoes around the walls of the passage.
+
+Squinting against the bright light even wearing the dark shades, you eventually find the exit. Just as you pass through the door something catches your eye in the corner.
+
+A gloomy narrow curving tunnel leading upwards quite steeply from the northeast to the northwest. The tunnel is much lighter here and to the northwest it is very bright indeed.
+
+ Also visible:
+
+   a flaming torch.
+   a torch holder fixed to the wall
+
+> remove sunglasses
+[ A narrow tunnel                                     Score: 300  Moves: 143 ]
+Okay, you remove the sunglasses.
+
+> get sunglasses
+[ A narrow tunnel                                     Score: 300  Moves: 144 ]
+You pick up the black sunglasses.
+
+> nw
+[ A dazzling bright room                              Score: 300  Moves: 145 ]
+An unearthly laugh rebounds around the walls and unnerves you.
+
+After climbing the steep path you arrive at a dazzlingly bright white room which is making your eyes hurt and seeing difficult after so much gloom.
+
+ Also visible:
+
+   a white ball.
+
+> get white ball
+[ A dazzling bright room                              Score: 300  Moves: 146 ]
+You pick up the white ball.
+
+> wear sunglasses
+[ A dazzling bright room                              Score: 300  Moves: 147 ]
+Okay, you wear the sunglasses.
+
+> se
+[ A narrow tunnel                                     Score: 300  Moves: 148 ]
+An unearthly laugh rebounds around the walls and unnerves you.
+
+A gloomy narrow curving tunnel leading upwards quite steeply from the northeast to the northwest. The tunnel is much lighter here and to the northwest it is very bright indeed.
+
+ Also visible:
+
+   a flaming torch.
+   a torch holder fixed to the wall
+
+> remove sunglasses
+[ A narrow tunnel                                     Score: 300  Moves: 149 ]
+Okay, you remove the sunglasses.
+
+> get sunglasses
+[ A narrow tunnel                                     Score: 300  Moves: 150 ]
+You pick up the black sunglasses.
+
+> get torch
+[ A narrow tunnel                                     Score: 300  Moves: 151 ]
+You pick up the flaming torch.
+
+> ne
+[ A long dank, dark tunnel                            Score: 300  Moves: 152 ]
+A long dank and very dark curving tunnel leading from the west to the northeast. A narrow path disappears into the gloomy southwest.
+
+ Also visible:
+
+> ne
+[ A long dank, dark tunnel                            Score: 300  Moves: 153 ]
+A long dank dark tunnel leading from the southwest to the northeast.
+
+ Also visible:
+
+   a single roller-skate
+
+> ne
+[ A dank, dark dead end                               Score: 300  Moves: 154 ]
+The eerie drip, drip of water heightens your anxiety.
+
+A long dank dark tunnel leading from the southwest to a dead end.
+
+ Also visible:
+
+   a metal lever jutting out from high up on the wall
+
+> throw boomerang at lever
+[ A dank, dark dead end                               Score: 300  Moves: 155 ]
+You aim the boomerang at the lever and much to your surprise you hit it with your first attempt. You're just about to start chanting "Sun arise" in the approved Rolf Harris fashion, when you are cut short by the sight of light coming through a hole in the roof and falling on a ladder leading upwards.
+
+> u
+[ A Path                                              Score: 300  Moves: 156 ]
+A hideous scream echoes around the walls of the passage.
+
+You are on a path heading south but an invisible barrier prevents you going any further. A garden is to the west.
+
+ Also visible:
+
+   a pointed sign.
+   an open manhole
+
+> n
+[ The Front Door                                      Score: 300  Moves: 157 ]
+You are standing by the open front door. A path goes south and the hallway is to the north.
+
+ Also visible:
+
+   is some mail.
+
+> n
+[ The Hallway                                         Score: 300  Moves: 158 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> e
+[ The Living Room                                     Score: 300  Moves: 159 ]
+You are standing in the living room. Exits are north, south and west.
+
+ Also visible:
+
+   an almost completed jigsaw puzzle.
+   an old potter's wheel.
+
+> put piece in puzzle
+[ The Living Room                                     Score: 300  Moves: 160 ]
+The jigsaw puzzle is now complete.
+
+> s
+[ The Library                                         Score: 300  Moves: 161 ]
+You are standing in the library. The only exit is north.
+
+ Also visible:
+
+   a large carpet.
+
+> d
+[ A hole in the floor                                 Score: 300  Moves: 162 ]
+You are standing in a hole in the floor that has a metal chute leading down. You can either go up or descend the chute.
+
+ Also visible:
+
+   a metal chute.
+
+> empty polish-remover
+[ A hole in the floor                                 Score: 350  Moves: 163 ]
+The nail polish remover runs down the chute and strips the polish. The chute is now sticky as far as you can see and you should be able to go down it without sliding out of control.
+
+> d
+[ Halfway down the chute                              Score: 350  Moves: 164 ]
+You are halfway down the metal chute. To the east is an alcove.
+
+> e
+[ An alcove                                           Score: 350  Moves: 165 ]
+You are in an alcove carved from the brickwork. West is the metal chute.
+
+ Also visible:
+
+   a pink ball.
+
+> get pink ball
+[ An alcove                                           Score: 350  Moves: 166 ]
+You pick up the pink ball.
+
+> w
+[ Halfway down the chute                              Score: 350  Moves: 167 ]
+You are halfway down the metal chute. To the east is an alcove.
+
+> u
+[ A hole in the floor                                 Score: 350  Moves: 168 ]
+You are standing in a hole in the floor that has a metal chute leading down. You can either go up or descend the chute.
+
+ Also visible:
+
+   a metal chute.
+
+> u
+[ The Library                                         Score: 350  Moves: 169 ]
+You are standing in the library. The only exit is north.
+
+ Also visible:
+
+   a large carpet.
+
+> n
+[ The Living Room                                     Score: 350  Moves: 170 ]
+You are standing in the living room. Exits are north, south and west.
+
+ Also visible:
+
+   a completed jigsaw puzzle.
+   an old potter's wheel.
+
+> w
+[ The Hallway                                         Score: 350  Moves: 171 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> w
+[ The Dining Room                                     Score: 350  Moves: 172 ]
+You are standing in the dining room. Exits are north, east and south.
+
+ Also visible:
+
+   an old, weathered piece of paper.
+
+> s
+[ The Study                                           Score: 350  Moves: 173 ]
+You are standing in the study. The only exit is north to the dining room.
+
+ Also visible:
+
+   a small safe.
+
+> turn dial
+
+Enter a number: 4472
+[ The Study                                           Score: 350  Moves: 174 ]
+The safe is now open and you can see a black ball.
+
+> get black ball
+[ The Study                                           Score: 350  Moves: 175 ]
+You pick up the black ball.
+
+> n
+[ The Dining Room                                     Score: 350  Moves: 176 ]
+You are standing in the dining room. Exits are north, east and south.
+
+ Also visible:
+
+   an old, weathered piece of paper.
+
+> e
+[ The Hallway                                         Score: 350  Moves: 177 ]
+You are standing in the hallway leading south to the front door. Rooms are visible east and west. A staircase leads upwards.
+
+ Also visible:
+
+> e
+[ The Living Room                                     Score: 350  Moves: 178 ]
+You are standing in the living room. Exits are north, south and west.
+
+ Also visible:
+
+   a completed jigsaw puzzle.
+   an old potter's wheel.
+
+> n
+[ The Billiard Room                                   Score: 350  Moves: 179 ]
+You are standing in the billiard room. The only exit is south. There is the usual billiards and snooker equipment in here.
+
+ Also visible:
+
+   a brown ball.
+   a green ball.
+   a yellow ball.
+   an enormous snooker table.
+
+> drop blue ball
+[ The Billiard Room                                   Score: 375  Moves: 180 ]
+You place the blue snooker ball on the table.
+
+> drop white ball
+[ The Billiard Room                                   Score: 400  Moves: 181 ]
+You place the white snooker ball on the table.
+
+> drop pink ball
+[ The Billiard Room                                   Score: 425  Moves: 182 ]
+You place the pink snooker ball on the table.
+
+> drop black ball
+[ The Billiard Room                                   Score: 450  Moves: 183 ]
+You place the black snooker ball on the table.
+
+> score
+[ The Altar                                           Score: 500  Moves: 183 ]
+Something is happening to the snooker table. As you watch a transformation takes place, as it changes shape and turns from green to gold. It now looks more like an altar.
+
+With the placing of the last coloured sphere and the restoration of the altar, the curse of darkness is lifted from the park keeper's house. Helvera is delighted as she rushes into the room and hugs and kisses you. The black revealing gown has been replaced by a white dress, buttoned up to the neck. The heavy make-up has been replaced by a healthy English rose complexion. She is overjoyed at your success and starts rabbiting on about what a true champion you are, a once-in-a-life-time person, bla bla bla... You however, have one burning question of your own. Waiting for a break in her non-ending monologue and then eventually giving up, you interrupt her by grabbing her by the throat.
+
+"Okay, okay" you say, "I know you're pleased and all that Helvera, but what about this blasted collar? It's been driving me crazy ever since you put it on me and I'd be much obliged if you would now remove it."
+
+Helvera starts to go a little red, then a lot redder, then white and finally blue. You let go of her throat. She then speaks with a hoarse croak. "Ah, er, well, you see, er, we have a small problem there. When you lifted the curse, you also destroyed all my mystic powers. So that means that I cannot remove... still it's a very nice looking collar and could easily become the height of fashion, I'm sure that if you were to be seen wearing it in all the right places, pretty soon everybody would want one and after that... hey! Where are you going? Come back..."
+
+  You have now completed HELVERA and I hope you have enjoyed playing it.
+
+***** You have won! *****
+
+Your score is 500 (out of 500 possible). You have visited 47 locations (out of 98 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

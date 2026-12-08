@@ -1,0 +1,269 @@
+
+Loading game...
+
+                     ╔═══════════════════════════════╗ 
+                     ║                               ║ 
+                     ║     The Lost Stone Mansion    ║ 
+                     ║            (Demo 2)           ║ 
+                     ║                               ║ 
+                     ║        by Paul Merkley        ║ 
+                     ║                               ║ 
+                     ║     Copyright 1991, 1992.     ║ 
+                     ║      All rights reserved.     ║ 
+                     ║                               ║ 
+                     ╚═══════════════════════════════╝ 
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                            THE LOST STONE MANSION
+
+You wandered into a deep valley while on a hiking expedition in the Tyrol of Germany.  The mountains became more formidable as you hiked, and soon the forest surrounded you.  As you meandered up a twisty trail toward what you hoped would be a way out of the imposing forest, you saw a flagstone path leading through a thick stand of cedars and cypresses.  Was there a dwelling nearby?
+
+Cautiously making your way along the stone path, you noticed a structure. A massive, dark stone mansion with prominent woodwork sat perched ahead of you. The strange inhabitance was surrounded by a circle of enormously tall cypresses extending vertically for hundreds of feet.  You gazed up at the dark verdant evergreens, then plodded up the monumental porch stairway and rapped on the huge iron knocker on the front door.
+
+No one answered, so you opened the door with a deafening creak!  Inside, you found a stone entryway, a bookcase, and a large ancient chair.  As you walked past the chair, you found yourself well into the entryway.  Suddenly, the great door slammed shut with a deep thud!  Whirling around, your eyes adjusting to the subdued light, you noticed a large single stone set into the wall of the entryway.  The stone seemed to be a narrow secret doorway, normally hidden by the bookcase now moved aside.  You then pushed upon the stony door.  Using your whole weight, you succeeded in opening it -- and passing through the strange doorway, you now stand in a long dark hallway.
+
+     The secret stone door just closed behind you with a soft thud.
+
+[Press any key...]
+
+[ Hallway                                                 Score: 0  Moves: 0 ]
+You are in a secret hallway of an ancient mansion.  Gossamer gently floats in the stale air, thick tufts of cobwebs clinging eerily to several old paintings.  There are five large portraits on each of the long walls.  The oil paintings all have large ornate gilded frames, a couple of them cracked and splintered.  All that's left of the images in the paintings are shadowy figures in showy outfits.  You can't even make out the features.
+
+To the north is a large, heavy door, slightly open.  A cool blue light shimmers from behind the door.  You hear a slow creaking sound.
+
+There is a flashlight lying on the ground not far from you. A small sign is nailed to the wall near a decayed painting.
+
+> get flashlight
+[ Hallway                                                 Score: 0  Moves: 1 ]
+You pick up the powerful flashlight.
+
+> turn on flashlight
+[ Hallway                                                 Score: 0  Moves: 2 ]
+The flashlight is now on.
+
+> n
+[ Yarn-spinning room                                     Score: 20  Moves: 3 ]
+This tiny circular room has a ceiling that seems endless.  Looking up, you see more cobwebs lining the dark wooden walls.  The gossamer webs slowly waft in the warm stuffy air of the room.  The ceiling rises fifty feet to a tiny window in the center of a highly ornamented and sculpted wooden ceiling. Swirls of curving shape adorn the woodwork -- an earmark of mansions from the romantic era.
+
+In a corner of the scuffed wooden floor of the room sits an ancient spinning wheel, having bits of fabric (probably cotton) attached.  At the other end of the crude machine, stringlike cords are wrapped around a large spool. You try to imagine the finished product from such a wheel.
+
+To the north is an open doorway -- only four feet high and narrow, as well.  To the west is a larger doorway, open only a crack and revealing bright light.
+
+A short distance from you stands some clear water in a glass. You see a hard stick.
+
+> get stick
+[ Yarn-spinning room                                     Score: 20  Moves: 4 ]
+You pick up the hard stick.
+
+> get water
+[ Yarn-spinning room                                     Score: 20  Moves: 5 ]
+You pick up the clear water.
+
+> n
+[ Tubroom                                               Score: 140  Moves: 6 ]
+You are in a giant tubroom, where a mock roman bath stands in front of you.  Marble and carved onyx, the tub is empty as you look in.  Amazingly, a wooden trapdoor is visible on the bottom of the tub.
+
+To the north is a partially-open door.  To the east is a small door. Venture you must!
+
+A richly-hued brown mahogany jewelbox is visible to you. You see a short dagger.  The S-shaped blade indicates great age.
+
+> get dagger
+[ Tubroom                                               Score: 140  Moves: 7 ]
+You pick up the short dagger.
+
+> get jewelbox
+[ Tubroom                                               Score: 140  Moves: 8 ]
+You pick up the mahogany jewelbox.
+
+> open jewelbox
+[ Tubroom                                               Score: 190  Moves: 9 ]
+You have opened the jewelbox.
+Inside, you see the following:
+   sterling earrings
+
+> open trapdoor
+[ Tubroom                                              Score: 190  Moves: 10 ]
+You have opened the trapdoor.
+Inside, you see the following:
+   A metal slide descends from the bottom of the bathtub. (Inside wooden
+trapdoor)
+
+> n
+[ Moving room                                          Score: 180  Moves: 11 ]
+You've entered a room that blows your mind!  It turns, slowly but decidedly, to the east.  As you stepped onto the shiny, laminated wooden floor, you nearly fell, but quickly regained balance.  Now, you observe that the walls remain fixed while you begin to turn!  The moving room now speeds up.  Dizzily, you see a doorway, barely open, opposite the door you came in. You know that door is on the north wall, then.
+
+Now the room speeds more and begins to vibrate, as though it may tear itself apart.  You must do something fast!  You begin to feel disoriented and the walls begin to blur.
+
+> n
+[ Private library                                      Score: 230  Moves: 12 ]
+You've entered a small second library.  Shelves and shelves of dark books adorn the walls and extend to the ceiling.  A black, tiny ladder leans against the rails on the east wall.  Archaic hardcover books fill the bookshelves, and raised ornamentation protrudes from the leather spines on many of the books.
+
+     Doors lead to the north, to the east, to the southeast, and to the south.
+
+   You see a large black key.
+
+> get key
+[ Private library                                      Score: 230  Moves: 13 ]
+You pick up the black key.
+
+> n
+[ Wax room                                             Score: 330  Moves: 14 ]
+You've entered a large room filled with many curios and unusual Medieval mechanical devices.  Most notable, though, are the half dozen wax figures standing throughout the room.  The figures, clad in various colorful Renaissance clothing, seem somehow familiar....
+
+Now you see a monstrous looking glass with heavy wooden ornamentation. The looking glass draws you near.  As you gaze into the mirror, you feel strangely mesmerized....  Your face appears as wax--yes, wax--like the figures in the room.  You peer closer.  The light and colors in the room seem to change as you gaze into the mirror.  The glass seems to disappear, and you see yourself--a waxy image of yourself--in another world, floating and looking back at yourself.  You want to reach out, touch the image ....
+
+   The looking glass shimmers with eerie light from across the room.
+
+> touch mirror
+[ Cylindrical room                                     Score: 380  Moves: 15 ]
+You reach toward the glass to try to touch the strange image of yourself beyond.  Your hand moves right through the glass, touching nothing, entering that other world.  There is your reflection, and your hand touches it!  All at once the image loses its waxy look, and you see your own startled surprise. But your arm is drawn into the void, the other world.  You are pulled toward the image.  Your whole arm gets sucked inside, then your body!  You fall through the portal that seemed to be a looking glass but is actually some sort of doorway.
+
+Forward, tumbling you go, in slow motion into a place of complete stillness.  You fall through the looking glass, drifting, in a white opaque space, for seconds.  The image of yourself is falling, too, but not in the reverse image of you!  Instead, the image has become another body, twisting in a motion completely unlike yours!  Light flashes several times, and you think you hear something ....
+
+You arrived in a flash in a very tall, cylindrical room.  Looking up, you see that the room extends for dozens of feet to darkness.  Yet, the room is only six or seven feet across!  The walls are made of a slick, tightly laminated wood.  As you wonder how you arrived here with no visible entry, you notice many exits.  Spaced evenly around the cylinder are oval crackways as tall as you, but very narrow.  You will have to squeeze through.
+
+   A small gold brick glimmers with a bright light.
+
+> get brick
+[ Cylindrical room                                     Score: 380  Moves: 16 ]
+You pick up the gold brick.
+
+> s
+[ Hallway                                              Score: 380  Moves: 17 ]
+You are in a secret hallway of an ancient mansion.  Gossamer gently floats in the stale air, thick tufts of cobwebs clinging eerily to several old paintings.  There are five large portraits on each of the long walls.  The oil paintings all have large ornate gilded frames, a couple of them cracked and splintered.  All that's left of the images in the paintings are shadowy figures in showy outfits.  You can't even make out the features.
+
+To the north is a large, heavy door, slightly open.  A cool blue light shimmers from behind the door.  You hear a slow creaking sound.
+
+   A small sign is nailed to the wall near a decayed painting.
+
+> n
+[ Yarn-spinning room                                   Score: 380  Moves: 18 ]
+This tiny circular room has a ceiling that seems endless.  Looking up, you see more cobwebs lining the dark wooden walls.  The gossamer webs slowly waft in the warm stuffy air of the room.  The ceiling rises fifty feet to a tiny window in the center of a highly ornamented and sculpted wooden ceiling. Swirls of curving shape adorn the woodwork -- an earmark of mansions from the romantic era.
+
+In a corner of the scuffed wooden floor of the room sits an ancient spinning wheel, having bits of fabric (probably cotton) attached.  At the other end of the crude machine, stringlike cords are wrapped around a large spool. You try to imagine the finished product from such a wheel.
+
+To the north is an open doorway -- only four feet high and narrow, as well.  To the west is a larger doorway, open only a crack and revealing bright light.
+
+> w
+[ Dining room                                          Score: 480  Moves: 19 ]
+You are in a massive dining hall with a table extending fifty feet down the room's center.  The large table is set with empty china, and twenty lit candles span its length.  Above the table, a chandelier glitters with hundreds of candles set into crystal.  The chandelier softly sways.  You squint a little in the bright light.
+
+     To the north is an open doorway.
+
+A pile of golden coins gleam in the light. Near the far end of the long table, there appears to be a large opossum.
+
+> get coins
+[ Dining room                                          Score: 480  Moves: 20 ]
+You pick up the golden coins.
+
+> n
+[ Skeleton room                                        Score: 483  Moves: 21 ]
+You are in a sitting room with two overstuffed chairs.  Skeletons sit in the chairs, decked out in formal dancing attire.
+
+     A crawlway exits to the north.
+
+   A large stone is nearby.
+   At the far end of the room, moving toward you now, is a sizable lizard.
+
+> get stone
+[ Skeleton room                                        Score: 483  Moves: 22 ]
+one
+ You pick up the large stone.
+
+> kill lizard with stone
+[ Skeleton room                                        Score: 483  Moves: 23 ]
+You kill the lizard; it vanishes in a cloud of red smoke.
+
+> get stone
+[ Skeleton room                                        Score: 483  Moves: 24 ]
+You pick up the large stone.
+
+> n
+[ Library                                              Score: 483  Moves: 25 ]
+You've entered the main library.  Shelves and shelves of dark books line all four walls and extend to the ceiling.  An ornate wooden ladder leans against the rails on the west wall.  Archaic hardcover books fill the bookshelves, and raised ornamentation protrudes from the leather spines on most of the books.
+
+     A door leads to the north.
+
+   You see a delicious-looking sandwich in front of you!
+
+> get sandwich
+[ Library                                              Score: 483  Moves: 26 ]
+You pick up the submarine sandwich.
+
+> n
+[ Portal                                               Score: 488  Moves: 27 ]
+For a fraction of a second after you entered the room, you caught a glimpse of someone quickly leaving through the north doorway!
+
+You are in a tiny room the size of a small closet.  Though you can barely see, you notice a bit of a glint to the right, after bumping into all sides of the room.  It's hard to imagine why this room exists, having only three square feet of floor space.
+
+You reach for the glint, grabbing a metal knob.  Turning the knob, you discover a hidden door opens to the east.  The doorway was mysteriously part of the wall when you had bumped against it.  Except for the small knob, no one could know there was a door here.
+
+   A terrifying ghost floats nearby, glowing.
+
+> e
+[ Plummeting foyer                                     Score: 483  Moves: 28 ]
+You've entered another room, quite a bit larger than the last.  A sharp ray of light penetrates through the floating dust from a crack twenty feet above you.  You notice a plummeting metal stairway directly in front of you. It descends, in a sharp spiral direction, directly into darkness--and the unknown.
+
+   You weren't sure for a moment, but yes, a rat just scurried near you.
+
+> d
+[ Passage                                              Score: 693  Moves: 29 ]
+You travelled round and round for minutes, feeling only the chill of the cold steel rail on the spiral staircase as you descended in the breezy dark. Now you stand firmly on the hard stone floor of an underground passageway.  By using your flashlight, you notice the walls are only seven feet high and the passage is only three feet wide--quite narrow.  Two dead sewer rats appear to the south.  To the north the passageway darkly extends.  You hear dripping sounds, probably water. The sounds echo in the underground corridor.  As you look around, you notice a small rivulet of dirty liquid running down the side of the clammy wall in front of you.
+
+You realize that the passageway extends north and south as you stand near the stairway.  You must either venture through the passage, or go back up the stairway--a long winding climb.
+
+   You see a small crossbow.
+   A small, helpless, leopard cub appears from up the corridor.
+
+> get crossbow
+[ Passage                                              Score: 693  Moves: 30 ]
+You pick up the pistol-size crossbow.
+
+> n
+[ Bedroom                                              Score: 703  Moves: 31 ]
+For a fraction of a second after you entered the room, you caught a glimpse of someone quickly leaving through the north doorway!
+
+     As you entered the room, the opening by which you came slammed shut.
+
+You are standing in a rough-hewn bedroom, which is quite a shock to find in the underground area.  All the underground area smells like a clammy, moist cave on a coast near the ocean.  You seem to even smell saltwater.
+
+A rusted brass bed stands in the corner, straw coming out of the mattress.  An end table stands next to the bed; a candle burns on the end table
+
+     A door is open to the west.
+
+A single candle sits in a short brass candlestick on the end table. (Providing light)
+
+   You see a dark book.
+
+> get book
+[ Bedroom                                              Score: 703  Moves: 32 ]
+You pick up the dark book.
+
+> w
+[ End Mansion Demo                                     Score: 693  Moves: 32 ]
+
+         *** THANKS FOR PLAYING THE LOST STONE MANSION DEMO ***
+
+      *** IF YOU WOULD LIKE TO KNOW MORE ABOUT LOST STONE GAMES ***
+          *** (a division of InfoSource Software), WRITE TO: ***
+
+                           LOST STONE GAMES
+                           P.O. Box 161676
+                           Sacramento, CA  95816
+
+If you enjoyed THE LOST STONE MANSION demo, please send $18.00 to the above address (cash, check, or money order).  You will receive the standard game, which contains over 77 rooms (!) -- instead of only 22, as found in the demo ....
+
+***** You have won! *****
+
+Your score is 693 (out of 888 possible). You have visited 15 locations (out of 25 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

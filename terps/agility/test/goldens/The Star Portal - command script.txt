@@ -1,0 +1,449 @@
+
+
+w
+w
+s
+s
+w
+open raggedy suit
+get lens
+get key
+n
+n
+w
+w
+put key in hole
+push key
+look
+inventory
+get suit
+get atd
+wear suit
+wear atd
+s
+w
+open desk
+get flashlight
+get gun
+e
+s
+s
+push lever
+push lever
+push lever
+n
+n
+n
+e
+e
+w
+e
+w
+e
+w
+e
+w
+e
+w
+e
+w
+e
+w
+e
+w
+e
+w
+e
+e
+n
+examine cases
+look
+look
+look
+look
+look
+look
+look
+look
+s
+w
+open carton
+read tablet
+get shovel
+s
+s
+get trash
+drop trash
+get trash
+w
+s
+push lever
+push lever
+push lever
+push lever
+push lever
+n
+n
+n
+n
+n
+n
+get pebble
+e
+look
+dig
+e
+get rock
+w
+n
+s
+s
+s
+s
+s
+s
+push lever
+push lever
+n
+n
+turn on flashlight
+nw
+examine skeleton
+enter pool
+d
+se
+e
+ne
+n
+u
+s
+s
+kill thing with rock
+get rock
+search rubble
+get rope
+n
+n
+d
+s
+sw
+w
+nw
+u
+exit
+move skeleton
+get device
+se
+turn off flashlight
+s
+s
+push lever
+push lever
+push lever
+push lever
+n
+examine blaster
+open blaster
+get battery
+put battery in device
+nw
+n
+n
+n
+se
+n
+touch device to circle
+enter craft
+examine panel
+touch shape
+examine panel
+press shape
+get all
+exit
+w
+w
+n
+n
+n
+e
+examine box
+touch shape
+w
+w
+e
+s
+s
+s
+e
+e
+enter craft
+ask squirrel about pilot
+look
+look
+look
+look
+exit
+s
+nw
+s
+s
+s
+se
+s
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+n
+n
+n
+n
+e
+yell
+w
+s
+drop rock
+drop shovel
+give rope to daar
+swing on rope
+examine unit
+read unit
+pull antenna
+swing on rope
+get branch
+s
+s
+s
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+push lever
+n
+ne
+ne
+e
+examine porch
+examine ornaments
+turn nw ornament
+turn sw ornament
+e
+e
+e
+s
+e
+e
+e
+e
+d
+d
+d
+w
+w
+w
+w
+n
+w
+push door
+wait
+wait
+oz, yes
+oz, yes
+w
+get sword
+move altar
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+examine floor
+push flagstone
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+e
+oz, a candle
+e
+e
+oz, yes
+e
+s
+e
+e
+e
+e
+d
+d
+d
+e
+read sign
+examine sign
+open opener
+unscrew sign with knife
+examine handle
+pull handle
+look
+get flare
+w
+d
+d
+w
+w
+w
+w
+n
+w
+w
+w
+w
+sw
+sw
+s
+push lever
+push lever
+push lever
+n
+n
+n
+e
+e
+turn on flashlight
+se
+examine wall
+examine opening
+nw
+w
+w
+turn off flashlight
+wait
+wait
+wait
+wait
+wait
+wait
+light branch with lens
+e
+e
+se
+drop trash
+burn trash
+turn on flashlight
+enter opening
+n
+
+w
+w
+w
+w
+w
+w
+turn off flashlight
+wait
+wait
+wait
+wait
+wait
+wait
+examine glow
+tie rope to bridge
+d
+w
+w
+w
+nw
+nw
+n
+w
+w
+w
+d
+d
+s
+e
+pick lock with wire
+e
+e
+e
+e
+e
+push lever

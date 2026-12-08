@@ -1,0 +1,163 @@
+
+
+get magazines
+w
+open fridge
+get jar
+get lemon
+e
+x tv
+get remote
+aim remote at tv
+push button
+change channel
+change channel
+change channel
+change channel
+touch tv
+e
+e
+e
+open jar
+give cookies to dog
+get football
+w
+w
+w
+throw football
+get miniskirt
+s
+se
+get driver
+get diploma
+nw
+n
+touch wall
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+touch tv
+w
+u
+give magazines to chimp
+d
+e
+e
+se
+look
+nw
+drop tee
+give lemon to hoover
+se
+get money
+nw
+w
+touch wall
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+touch tv
+give money to host
+touch wall
+get pen
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+touch tv
+z
+give diploma to vincent
+get forms
+wear id
+put forms in jar
+close jar
+e
+e
+e
+e
+open jar
+sign forms
+give forms to bailiff
+get sweater
+get glue
+wear sweater
+w
+fill jar with water
+w
+w
+w
+touch wall
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+touch tv
+z
+e
+beam me down
+n
+n
+x computer
+throw water on computer
+get antenna
+beam me up
+w
+touch wall
+z
+z
+z
+z
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+change channel
+touch tv
+w
+u
+give jar to chimp
+d
+e
+s
+give miniskirt to doc
+give glue to doc
+look
+give screwdriver to doc
+give antenna to doc
+get balloon
+n
+w
+sw
+fill balloon with air
+e
+e
+touch wall
+touch wall

@@ -1,0 +1,173 @@
+
+
+look
+w
+get fence
+n
+u
+e
+get bat
+drop fence
+open pocket
+get wire
+get chalk
+e
+get peg
+turn knob
+push stick
+pull lever
+d
+s
+e
+get all
+i
+e
+put square peg in hole
+turn square peg
+turn square peg
+e
+e
+get paint
+w
+s
+e
+e
+embark
+use bat
+disembark
+e
+put round peg in hole
+turn round peg
+open catflap with wire
+get key
+put round peg in hole
+turn round peg
+w
+embark
+use bat
+disembark
+n
+w
+d
+open gate with key
+e
+drop key
+slide door
+get basket
+use mat
+play flute
+use paint
+u
+get cut bamboo
+w
+e
+use mat
+play flute
+open basket
+untie sherpa
+get string
+use mat
+play flute
+play flute
+leave
+get ferret
+get magazine
+drop basket
+w
+u
+e
+e
+embark
+use bat
+disembark
+e
+put round peg in hole
+turn round peg
+e
+e
+d
+w
+u
+press 2
+press 2
+open visor
+u
+e
+untie rope
+w
+d
+pull toggle
+get ladder
+e
+d
+get rope
+w
+n
+give sword to guard
+n
+get silk
+n
+turn off blaster
+e
+throw bone
+drop ladder
+open slot
+get cartridge
+w
+s
+w
+get picture books
+w
+w
+z
+z
+w
+open drawer
+open drawer
+get coathanger
+help
+e
+drop books
+n
+give cartridge to storeman
+w
+make glider
+drop paint
+drop peg
+drop chalk
+drop bat
+drop flute
+drop magazine
+get glider
+e
+s
+e
+e
+s
+get flame
+n
+e
+n
+e
+s
+drop glider
+n
+get ladder
+s
+drop ladder
+put cartridge in slot
+close slot
+get glider
+u
+u
+n
+drop flame
+fly glider
+dismantle glider
+get string
+w
+tie string to bone
+tie string to rope
+throw bone
+pull rope
+n

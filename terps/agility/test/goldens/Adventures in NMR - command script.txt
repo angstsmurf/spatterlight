@@ -1,0 +1,91 @@
+# --- part 1: buy a spectrometer ---
+
+
+open journal
+get slip
+read slip
+get journal
+w
+w
+n
+get toaster
+pour pot
+get cup
+get cup
+s
+e
+n
+show slip to secretary
+n
+wake dean
+s
+s
+e
+read rolodex
+call salesman
+z
+z
+z
+give cup to salesman
+z
+z
+z
+give oven to salesman
+z
+z
+z
+show journal to salesman
+show journal to salesman
+z
+z
+z
+show journal to salesman
+shake hand
+# --- part 2: measure a spectrum ---
+examine pocket
+get silver key
+w
+w
+n
+open refrigerator
+get sample
+close refrigerator
+s
+s
+d
+unlock door with silver key
+open door
+drop silver key
+e
+w
+u
+n
+e
+e
+read rolodex
+call company
+w
+w
+s
+s
+e
+e
+get dewar
+w
+open cupboard
+fill spectrometer
+open manual
+read manual
+turn on spectrometer
+put sample in spectrometer
+shim spectrometer
+measure spectrum
+get spectrum
+w
+u
+n
+e
+n
+n
+show spectrum to dean
+q

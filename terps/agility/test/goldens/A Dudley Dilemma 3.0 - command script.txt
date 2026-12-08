@@ -1,0 +1,659 @@
+
+Pat
+
+read slip
+west
+take decanter
+examine it
+open it
+examine radio
+examine calendar
+examine bookcase
+open bookcase
+examine white book
+read it
+examine black book
+read it
+north
+examine pigeon
+west
+west
+turn faucet
+east
+examine door
+open sesame
+north
+examine curtain
+touch it
+examine ghost
+examine light
+take light
+da
+south
+south
+east
+charge light
+north
+open dresser
+look
+take umbrella
+south
+west
+west
+up
+northeast
+northwest
+up
+take lotion
+examine it
+examine tutors
+down
+southeast
+southwest
+down
+east
+north
+east
+take knife
+open fridge
+look
+take soup
+examine it
+west
+turn off light
+west
+examine tub
+enter tub
+examine faucet
+open umbrella
+turn faucet
+look
+take brass key
+examine it
+east
+east
+north
+close umbrella
+turn on light
+east
+down
+west
+north
+turn off light
+west
+examine plant
+east
+east
+take glass
+fill glass
+west
+west
+water plant
+look
+take fragrant flower
+east
+east
+fill glass
+west
+south
+east
+turn on light
+down
+down
+examine silverfish
+feed soup to silverfish
+south
+southwest
+down
+southwest
+west
+examine nest
+examine album
+examine skeleton
+open hand with key
+look
+take map
+examine map
+read map
+north
+examine door
+push button
+turn off light
+push 2
+examine locker
+open it
+put all in locker
+take knife
+north
+examine statue
+read it
+touch it
+look
+south
+take feather
+take feather
+examine woman
+talk to woman
+ignore woman
+south
+examine statue
+west
+take key
+examine it
+north
+north
+north
+north
+north
+north
+north
+north
+east
+east
+east
+east
+east
+east
+east
+east
+east
+examine administrator
+talk to frank
+examine red tape
+cut red tape
+inventory
+north
+examine gate
+open gate with iron key
+northwest
+examine sundial
+turn dial
+8
+look
+take id card
+examine it
+southeast
+south
+east
+examine brother blue
+listen
+west
+south
+south
+east
+take zero
+examine it
+west
+down
+examine computer
+up
+north
+east
+take appointment slip
+examine it
+west
+west
+south
+get in line
+z
+z
+z
+z
+northeast
+northwest
+examine slot
+east
+north
+take flower
+take brass key
+take light
+north
+east
+show card to guard
+east
+examine alumnus
+listen
+give knife to alumnus
+examine steak
+west
+touch statue
+south
+push button
+push 3
+west
+examine piano
+play it
+east
+push button
+push 4
+west
+north
+give flower to tall woman
+examine steel key
+south
+southeast
+west
+examine librarian
+east
+examine door
+open door with steel key
+northwest
+examine machine
+southeast
+z
+southwest
+open desk with brass key
+look
+take coin
+examine it
+drop brass key
+northeast
+northwest
+put coin in machine
+take conundrum
+examine it
+read it
+southeast
+z
+give conundrum to paul
+east
+east
+examine red book
+read red book
+examine green book
+west
+push button
+push 2
+north
+touch statue
+down
+turn on light
+north
+charge light
+z
+z
+z
+z
+west
+up
+north
+examine party animal
+examine token
+take token
+z
+charley
+south
+east
+examine fence
+climb fence
+look
+turn off light
+east
+west
+north
+north
+drop steel key
+take lotion
+take umbrella
+take glass
+inventory
+south
+south
+east
+down
+z
+examine panhandler
+talk to panhandler
+give token to charley
+up
+north
+north
+examine punk
+kill punk with zero
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+look
+northwest
+push button
+examine doohickey
+take doohickey
+examine it
+wear lotion
+turn knob to 2
+north
+examine scarecrow
+talk to scarecrow
+give umbrella to scarecrow
+open umbrella
+give it to scarecrow
+examine scarecrow
+give glass to scarecrow
+examine scarecrow
+examine corn
+inventory
+turn knob to 3
+east
+examine workman
+turn knob to 1
+southeast
+east
+east
+east
+east
+east
+east
+down
+z
+z
+up
+west
+south
+east
+take appointment slip
+examine it
+turn knob to 1
+southeast
+east
+east
+east
+down
+z
+z
+up
+west
+north
+north
+north
+down
+turn on light
+north
+charge light
+west
+up
+east
+examine students
+give corn to students
+take tassel
+examine it
+take plug
+examine it
+wear plug
+west
+down
+west
+west
+up
+east
+climb fence
+turn off light
+drop all
+swim
+down
+take tracks
+take tracks
+take tracks
+take tracks
+take tracks
+take tracks
+take tracks
+take tracks
+take tracks
+up
+south
+take all
+examine tracks
+inventory
+east
+turn knob to 4
+north
+examine ram
+enter maze
+north
+northwest
+north
+southwest
+whistle
+west
+stomp
+north
+southwest
+whistle
+take mouse
+northeast
+south
+stomp
+whistle
+east
+northeast
+south
+southeast
+whistle
+stomp
+south
+east
+north
+whistle
+north
+northwest
+stomp
+west
+whistle
+southwest
+west
+northwest
+stomp
+whistle
+northwest
+northeast
+east
+east
+whistle
+stomp
+northeast
+north
+take sheepskin
+whistle
+south
+southwest
+stomp
+west
+whistle
+north
+west
+northeast
+stomp
+whistle
+east
+northwest
+exit
+examine mouse
+examine sheepskin
+inventory
+turn knob to 1
+southeast
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+down
+z
+z
+z
+z
+up
+west
+south
+south
+down
+insert mouse
+read notepad
+up
+north
+north
+north
+north
+put flashlight in locker
+push button
+push 4
+east
+take green book
+borrow green book
+west
+push button
+push 2
+south
+west
+put book in slot
+east
+north
+push button
+push 4
+west
+southeast
+examine john
+talk to john
+east
+push button
+push 2
+south
+south
+west
+north
+north
+north
+north
+examine administrator
+examine study card
+take study card
+give steak to administrator
+inventory
+look
+examine dean
+talk to dean
+give study card to dean
+z
+give tracks to dean
+south
+west
+south
+get in line
+z
+z
+z
+z
+northeast
+north
+north
+put mouse in locker
+put notepad in locker
+push button
+push 4
+west
+southeast
+show cad to john
+east
+push button
+push 2
+south
+south
+z
+show cad to dean
+north
+north
+push button
+push 4
+west
+southeast
+give study card to john
+give feather to john
+dip feather in ink
+give feather to john
+east
+push button
+push 2
+south
+south
+south
+west
+south
+get in line
+z
+z
+z
+z
+turn knob to 3
+east
+give tacks to workman
+inventory
+turn knob to 5
+south
+west
+examine manager
+talk to manager
+open table
+look
+take straw
+2
+take straw
+1
+take straw
+2
+inventory
+z
+z
+z
+examine tassel
+take it
+examine mortarboard
+take it
+open package
+examine it
+examine gown
+wear gown
+east
+clean mortarboard
+examine it
+hook tassel to mortarboard
+wear cap
+z
+examine hansons
+examine sheepskin
+take sheepskin
+read sheepskin
+

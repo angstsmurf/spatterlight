@@ -1,0 +1,900 @@
+
+Loading game...
+
+                 +---------------------------------------+
+                 |                                       |
+                 | Sir Ramic Hobbs and the Oriental Walk |
+                 |                                       |
+                 |             version 1.1s              |
+                 |                                       |
+                 |           by Gil Williamson           |
+                 |                                       |
+                 |   (C) Copyright Amazon Systems 1996   |
+                 +---------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+[ Banqueting Hall                                         Score: 0  Moves: 0 ]
+Banqueting Hall
+  _________________________________________________________________
+
+I am your guide on this quest.  Wizard Prang is my name, but I am simply a disembodied voice, so there's no point in looking around for me.
+
+I refer you to the Agreement you signed last night while you were in your cups (and in everyone else's if I remember correctly).  It seems you will never learn that mead has the most terrible effect on your faculties (if any).
+
+Feel free to ask me for HELP at any time.  Satisfaction is not guaranteed.
+
+You are currently in the banqueting hall of Baron Doar's castle, the morning after his wedding to Princess Anne de Pea.
+
+  Everyone else has gone hunting.
+  _________________________________________________________________
+
+  You can wake up now, Sir Ramic.
+
+The whole hall has been cleared of last night's terrible mess, present company excepted of course.
+
+You are in the banqueting hall.  There are tables and benches here. There is a door to the East.
+
+The room is lit by some high inaccessible windows, and a gallery runs round the hall, also totally inaccessible.
+
+There's a substantial fire in the fireplace on the West Wall. There's a tureen of Brown Windsor Soup here. There's a tapestry hanging on the wall.
+
+> read agreement
+[ Banqueting Hall                                         Score: 0  Moves: 1 ]
+I,  Wizard Prang,  read you this agreement, since you appear to have mislaid your reading spectacles.  The bits in capital letters are my comments:
+
+  "An agreement made in the Castle of Baron Doar on Septober the 43rd.
+
+"Being of sound mind  <THAT'S A LAUGH! AFTER ALL THAT MEAD!>  I, Sir Ramic Hobbs  <THAT'S YOU, REMEMBER>  agree to retrieve the Title Deeds to the castle recently spirited away by the magician formerly known as Quince, but now known simply as 'The Magician Formerly Known As Quince'.
+
+  "Signed,   Sir Ramic Hobbs" ...  <SIGNATURE'S A LITTLE SUSPECT, BUT
+  THAT'S TO BE EXPECTED.  AT ANY RATE, THERE WERE DOZENS OF WITNESSES,
+  SO YOU'RE COMMITTED> .
+
+> e
+[ The Anteroom                                            Score: 0  Moves: 2 ]
+
+The Anteroom
+  You are in a large anteroom to the banqueting hall, which is West of you here.  To the South, there is a dark alcove.
+
+     There is a comfy armchair here.
+     There is a button on the wall here.
+     There is a shiny Top Hat here
+
+> x hat
+[x -> examine]
+[ The Anteroom                                            Score: 0  Moves: 3 ]
+Just as you turn the hat to look at it, a white dove with a golden key in its beak flutters out of the hat.  You can't see where it's gone.
+
+> get corkscrew
+[ The Anteroom                                            Score: 0  Moves: 4 ]
+  OK.  You've got the Metal Corkscrew.
+
+> w
+[ Banqueting Hall                                         Score: 0  Moves: 5 ]
+You look up just in time to see the white dove with the golden key flying out through one of the high windows.
+
+Banqueting Hall
+  You are in the banqueting hall.  There are tables and benches here. There is a door to the East.
+
+The room is lit by some high inaccessible windows, and a gallery runs round the hall, also totally inaccessible.
+
+There's a substantial fire in the fireplace on the West Wall. There's a tureen of Brown Windsor Soup here. There's a tapestry hanging on the wall.
+
+> throw soup on fire
+[ Banqueting Hall                                         Score: 5  Moves: 6 ]
+  The fire goes out immediately, leaving only a faint aroma of burnt cat.
+
+> w
+[ In the Fireplace                                        Score: 5  Moves: 7 ]
+
+In the Fireplace
+  You are in the fireplace in the banqueting hall.  You can exit to the East.  You can see a glimmer of light above you, up the chimney.
+
+> u
+[ In the Chimney                                          Score: 5  Moves: 8 ]
+
+In the Chimney
+  You are on a ledge halfway up the chimney.  It is dark, dirty and unpleasant.  Up or Down, Sir?
+
+     There is a loose brick by your left elbow.
+
+> u
+[ On the Roof                                             Score: 5  Moves: 9 ]
+
+On the Roof
+  With some difficulty, you drag your portly form out of the narrowing chimney pot, to find yourself on the ridge of the roof.
+
+  The view is excellent.
+
+  There is a dovecote on the Eastern end of the roof ridge.
+
+> e
+[ At the Dovecote                                        Score: 5  Moves: 10 ]
+
+At the Dovecote
+  As you approach the dovecote, several white doves flutter into the air and fly away.
+
+The dovecote is broken and decayed, and the ladder that used to reach it from the courtyard is long gone.
+
+     There is a shiny golden key here.
+     There is a shiny brass crank handle here.
+
+> get key
+[ At the Dovecote                                        Score: 5  Moves: 11 ]
+  OK.  You've got the Golden Key.
+
+> get handle
+[ At the Dovecote                                        Score: 5  Moves: 12 ]
+  OK.  You've got the Brass Handle.
+
+> w
+[ On the Roof                                            Score: 5  Moves: 13 ]
+
+On the Roof
+  You are on the roof ridge.  There is a dovecote to the East. You can go back down the chimney, if you like.
+
+> d
+[ In the Chimney                                         Score: 5  Moves: 14 ]
+
+In the Chimney
+  You are on a ledge halfway up the chimney.  It is dark, dirty and unpleasant.  Up or Down, Sir?
+
+     There is a loose brick by your left elbow.
+
+> pull brick
+[ In the Cell                                            Score: 5  Moves: 15 ]
+
+In the Cell
+  You should know better than to fiddle around with loose bricks. Somehow or other, a section of wall swivels round, depositing you in a dimly-lit little cell, and leaving you without loose bricks with which to effect an exit.
+
+It was probably once a priest hole - the kind of place in which the Barons of Doar would be inclined to lock up the local parson if he started contrasting the Baron's behaviour with the Nine Commandments, for example.
+
+The cell appears to contain only a huge dog.  According to my information, the dog is called Harvey, and people avoid him. ... If they can.
+
+There is a rubber bone lying near your feet. Harvey is here.
+
+> throw bone
+[ In the Cell                                            Score: 5  Moves: 16 ]
+Harvey is delighted.  He rushes off in pursuit, and returns, panting, with the bone, which he drops at your feet.
+
+> follow harvey
+[ An Alcove                                              Score: 5  Moves: 17 ]
+You follow Harvey through a maze of tiny passages, stopping from time to time to savour the odours.  Well, Harvey does, at any rate, and you, perforce, do the same.  Unexpectedly, you find yourself in a dark alcove.
+
+An Alcove
+  You are in a dark Alcove off the anteroom. There is light to the North, but the rest of the room is in deep shadow.
+
+> n
+[ The Anteroom                                           Score: 5  Moves: 18 ]
+
+The Anteroom
+  You are in a large anteroom to the banqueting hall, which is West of you here.  To the South, there is a dark alcove.
+
+     There is a comfy armchair here.
+     There is a button on the wall here.
+     There is a shiny Top Hat here
+        There's a calling card here.
+
+> w
+[ Banqueting Hall                                        Score: 5  Moves: 19 ]
+
+Banqueting Hall
+  You are in the banqueting hall.  There are tables and benches here. There is a door to the East.
+
+The room is lit by some high inaccessible windows, and a gallery runs round the hall, also totally inaccessible.
+
+There's a substantial fireplace on the West Wall. There's a tapestry hanging on the wall. There's a soup tureen here.
+
+> turn tapestry
+[ Banqueting Hall                                       Score: 10  Moves: 20 ]
+  Harvey suddenly appears.
+
+As you turn the tapestry, you see that the other design is just a life-sized picture of a cupboard.  The material seems to stiffen somehow, and you lose your grip on it.  You reel around (this is not unusual, is it, Sir Ramic?) and strike your head against something hard.  Suddenly it seems quite dark and claustrophobic.
+
+> open visor
+[ Banqueting Hall                                       Score: 10  Moves: 21 ]
+It must be remembered that your uncle died in that helmet, so it's wise to keep it open all the time!
+
+  The Steel Visor is now open.
+
+> open cupboard with key
+[ Banqueting Hall                                       Score: 10  Moves: 22 ]
+  You have opened the Cupboard with the key.
+Inside, you see the following:
+     The sheet music for Colonel Bogie is here.
+     There is a silver flute here.
+
+> get flute
+[ Banqueting Hall                                       Score: 10  Moves: 23 ]
+  OK.  You've got the Silver Flute.
+
+> get bogie
+[ Banqueting Hall                                       Score: 10  Moves: 24 ]
+  OK.  You've got the Colonel Bogie.
+
+> e
+[ The Anteroom                                          Score: 10  Moves: 25 ]
+
+The Anteroom
+  You are in a large anteroom to the banqueting hall, which is West of you here.  To the South, there is a dark alcove.
+
+     There is a comfy armchair here.
+     There is a button on the wall here.
+     There is a shiny Top Hat here
+        There's a calling card here.
+
+> press button
+[ The Anteroom                                          Score: 10  Moves: 26 ]
+  'Buzz...'
+
+> s
+[ An Alcove                                             Score: 10  Moves: 27 ]
+
+An Alcove
+  You are in a well-lit Alcove off the anteroom. The anteroom is to the North, and there is a spiral staircase which goes both up and down.
+
+> u
+[ Gallery round Banqueting Hall                         Score: 15  Moves: 28 ]
+
+Gallery round Banqueting Hall
+  This magnificent gallery is high enough to make you dizzy when you look down on the banqueting hall.  Actually, I think you would get dizzy standing on a sheet of paper right now.
+
+There are doorways to North (a bedroom), South (the Library) and West (a study).  The staircase you just came up is to the East.
+
+There was a dove fluttering around when you first arrived, but it's gone now.
+
+> n
+  Now you've earned a few points, it's time to read the dedication.
+
+This adventure is dedicated to the memory of our wonderful guard dog, Harvey, a boxer, who was on duty all of his life.  Harvey was a friend to anyone to whom he had been formally introduced, and an implacable enemy of the criminal classes.  The criminal classes comprised anyone who entered our gate uninvited, and included all delivery personnel, political candidates and their apparatchiks, clergymen and insurance salesmen.
+
+Now he is gone, please do not imagine that one can enter our gate unmolested.  Harvey trained up two of his cousins, and what they lack in size (Harvey was unusually huge) they more than make up in numbers.
+
+  The copyright in this product belongs to Amazon Systems.
+
+This product is freeware.  You may play and distribute it freely. We will take action against anyone we find charging money for it or infringing copyright by reproducing it in whole or in part for gain.
+
+Finally, if you REALLY enjoyed the adventure, take the next opportunity to donate to an animal charity of your choice, otherwise we'll send Carrots and Ginger round to sort you out.
+
+  Gil & Beryl Williamson
+  Amazon Systems
+  Merlewood
+  Lodge Hill Road
+  Farnham
+  Surrey
+  UK GU10 3RD
+
+  +44 1252 716669
+  gil@cix.compulink.co.uk
+
+[Press any key...]
+
+[ Bedroom                                               Score: 15  Moves: 29 ]
+  Harvey appears and drops his bone at your feet.
+
+Bedroom
+  You are in a bedroom.  It's a cheerless room with plain furniture.  The exit is to the South.
+
+     There's a brass bedstead here.
+     There's a brass bedknob here ( on the bed )
+     There's a dressing table here....
+         .... with a large mirror
+          ... and a wide drawer
+
+> open drawer
+[ Bedroom                                               Score: 15  Moves: 30 ]
+  'Click..'
+
+  The Wide Drawer is now open.
+Inside, you see the following:
+     There is a Chinese Box here.
+     There's a thin copper plate here.
+
+> slide panel
+[ Bedroom                                               Score: 15  Moves: 31 ]
+  The panel slides smoothly to one side.
+
+> turn lid
+[ Bedroom                                               Score: 15  Moves: 32 ]
+  The lid pivots smoothly on one corner and turns aside.
+
+> get vial
+[ Bedroom                                               Score: 15  Moves: 33 ]
+  Harvey wanders in looking for you.
+
+  OK.  You've got the Glass Vial.
+
+> get plate
+[ Bedroom                                               Score: 15  Moves: 34 ]
+  OK.  You've got the Copper Plate.
+
+> turn bedknob
+[ Bedroom                                               Score: 15  Moves: 35 ]
+  OK.  You've got the Brass Bedknob.
+  Something falls out of the bedpost onto the floor.
+
+> get document
+[ Bedroom                                               Score: 15  Moves: 36 ]
+  OK.  You've got the Rolled-up Document.
+
+> unroll document
+[ Bedroom                                               Score: 15  Moves: 37 ]
+  ....rustle, rustle...
+  It turns out to be the music for Green Sleaze, not a document at all.
+
+> s
+[ Gallery round Banqueting Hall                         Score: 15  Moves: 38 ]
+
+Gallery round Banqueting Hall
+  The gallery surrounds the banqueting hall at a great height.
+
+  To the East is a spiral staircase leading down.
+
+There are doorways leading off to North (a bedroom), South (the Library) and West (a study).
+
+> throw bone
+[ Gallery round Banqueting Hall                         Score: 15  Moves: 39 ]
+  Harvey appears and drops his bone at your feet.
+
+The bone sails in through the Library door to the South.  Harvey pursues it.  The Librarian foolishly attempts to eject him, and the resulting struggle should reassure you that your decision not to become physical with Harvey was a good one.
+
+> s
+[ Library                                               Score: 15  Moves: 40 ]
+
+Library
+  Baron Doar's Library is a large semicircular room, with bookshelves from floor to distant ceiling.
+
+Unfortunately, half of Baron Doar's books are out on loan, but, luckily, both of the others are here.
+
+At one end of the room, the librarian appears to be instructing a large dog in the art of lying on one's back, screaming and begging.  The dog is a slow learner, and is holding the librarian down with one paw while chewing its rubber bone.
+
+     There's a red book here.
+     There's a blue book here. The sheet music for Amazing Grace is here.
+
+> get all
+[ Library                                               Score: 15  Moves: 41 ]
+  OK.  You've got the Red Book.
+  OK.  You've got the Blue Book.
+  OK.  You've got the Amazing Grace.
+
+> n
+[ Gallery round Banqueting Hall                         Score: 15  Moves: 42 ]
+
+Gallery round Banqueting Hall
+  The gallery surrounds the banqueting hall at a great height.
+
+  To the East is a spiral staircase leading down.
+
+There are doorways leading off to North (a bedroom), South (the Library) and West (a study).
+
+There is a rubber bone lying near your feet. Harvey is here.
+
+> d
+[ An Alcove                                             Score: 15  Moves: 43 ]
+
+An Alcove
+  You are in a dark Alcove off the anteroom. There is light to the North, but the rest of the room is in deep shadow.
+
+> n
+[ The Anteroom                                          Score: 15  Moves: 44 ]
+
+The Anteroom
+  You are in a large anteroom to the banqueting hall, which is West of you here.  To the South, there is a dark alcove.
+
+     There is a comfy armchair here.
+     There is a button on the wall here.
+     There is a shiny Top Hat here
+        There's a calling card here.
+
+> press button
+[ The Anteroom                                          Score: 15  Moves: 45 ]
+  'Buzz...'
+
+> s
+[ An Alcove                                             Score: 15  Moves: 46 ]
+
+An Alcove
+  You are in a well-lit Alcove off the anteroom. The anteroom is to the North, and there is a spiral staircase which goes both up and down.
+
+> d
+[ Foot of Cellar Stairs                                 Score: 15  Moves: 47 ]
+
+Foot of Cellar Stairs
+  You are at the foot of the cellar stairs. From here you can see the entrance to the wine cellar. It is to the East.
+
+     There's a switch on the wall here.  It's turned off.
+
+> turn on switch
+[ Foot of Cellar Stairs                                 Score: 15  Moves: 48 ]
+  The switch is off.  I'll turn it on.
+
+> u
+[ An Alcove                                             Score: 15  Moves: 49 ]
+  'Click..'
+
+An Alcove
+  You are in a dark Alcove off the anteroom. There is light to the North, but the rest of the room is in deep shadow.
+
+> n
+[ The Anteroom                                          Score: 15  Moves: 50 ]
+
+The Anteroom
+  You are in a large anteroom to the banqueting hall, which is West of you here.  To the South, there is a dark alcove.
+
+     There is a comfy armchair here.
+     There is a button on the wall here.
+     There is a shiny Top Hat here
+        There's a calling card here.
+
+> sit
+[ The Anteroom                                          Score: 15  Moves: 51 ]
+With some difficulty, you fold up at the knees and collapse into the chair.
+
+> play green sleaze
+[ Pinnacle                                              Score: 20  Moves: 52 ]
+I hope you plan to minimise the indignities you visit upon that innocent instrument.... and as for the composer, it is indeed fortunate that composers' coffins are fitted with spindles for easier turning in the grave.
+
+  There's nothing like a Sunday afternoon rest in a comfy armchair.
+  .................
+  And being propelled through space and solid objects at 200 leagues
+  a second is nothing like a Sunday afternoon rest in a comfy armchair.
+  However, it's soon over.  We're there.
+
+Pinnacle
+  You are on a flat-topped pinnacle, one of many rising out of a deep valley.  Your pinnacle is about 200 feet high, and there's no way down other than the suicide option, which I'm not allowing you to take.
+
+Most of the pinnacles are empty, but on a distant one, you can just see a man in a white robe.  He appears to be playing a flute, but you can barely hear it.
+
+     There is a comfy armchair here.
+
+> drink vial
+[ Pinnacle                                              Score: 25  Moves: 53 ]
+This is going to come as a disappointment to you, Sir Ramic, but there is no (ie 0 %) alcohol in this beverage.  It does, briefly, make you feel as though you have stepped into a vacant elevator shaft, but this is not a sensation you will be familiar with, so I shan't mention it.
+
+  You sip some of the liquid.  Your stomach heaves and your ears pop.
+
+> say awk
+[ Pinnacle                                              Score: 25  Moves: 54 ]
+You can't do that while you're sprawled in that comfy armchair, I'm afraid, so let's haul you to your feet......  OK.  You're now standing almost upright.
+
+Something seems to be keeping your arms behind your back, and your nose and mouth feel strange.
+
+> fly
+[ Pinnacle                                              Score: 30  Moves: 55 ]
+You take off and fly across to the distant pinnacle.  It's child's play to pluck the music from the man.
+
+The man stops for a moment, then pulls another sheet from his coat and starts to play "Little Red Cadet".
+
+  You return to your starting point with a piece called "Purple Brain".
+
+> say logout
+[ Pinnacle                                              Score: 30  Moves: 56 ]
+  You feel like yourself again, worse luck.
+
+> sit
+[ Pinnacle                                              Score: 30  Moves: 57 ]
+With some difficulty, you fold up at the knees and collapse into the chair.
+
+> play amazing grace
+[ In the Wine Cellar                                    Score: 35  Moves: 58 ]
+  Are you playing, or tuning up?
+
+Aaaaaagh ! You just sit there while something throws the scenery at you.  After a short interval, the sensation of motion ceases.  Bet that woke you up a little...
+
+In the Wine Cellar
+  You are in the Wine Cellar.  There's little, if any, wine in here, however.  The Baron must have known you were coming.
+
+  You can see a flight of stairs to the West.
+
+     There is a comfy armchair here.
+     There's a notice here.
+     There's a bottle of wine here.
+
+> get notice
+[ In the Wine Cellar                                    Score: 35  Moves: 59 ]
+You can't do that while you're sprawled in that comfy armchair, I'm afraid, so let's haul you to your feet......  OK.  You're now standing almost upright.
+
+  OK.  You've got the Printed Notice.
+
+> get wine
+[ In the Wine Cellar                                    Score: 35  Moves: 60 ]
+  OK.  You've got the Wine Bottle.
+
+> sit
+[ In the Wine Cellar                                    Score: 35  Moves: 61 ]
+With some difficulty, you fold up at the knees and collapse into the chair.
+
+> play bogie
+[ Banqueting Hall                                       Score: 35  Moves: 62 ]
+I hope you plan to minimise the indignities you visit upon that innocent instrument.... and as for the composer, it is indeed fortunate that composers' coffins are fitted with spindles for easier turning in the grave.
+
+Aaaaaagh ! You just sit there while something throws the scenery at you.  After a short interval, the sensation of motion ceases.  Bet that woke you up a little...
+
+Banqueting Hall
+  You are in the banqueting hall.  There are tables and benches here. There is a door to the East.
+
+The room is lit by some high inaccessible windows, and a gallery runs round the hall, also totally inaccessible.
+
+     There is a comfy armchair here.
+     There's a secret cupboard on the wall. There's a substantial fireplace on the West Wall. There's a soup tureen here.
+
+> e
+[ The Anteroom                                          Score: 35  Moves: 63 ]
+You can't do that while you're sprawled in that comfy armchair, I'm afraid, so let's haul you to your feet......  OK.  You're now standing almost upright.
+
+The Anteroom
+  You are in a large anteroom to the banqueting hall, which is West of you here.  To the South, there is a dark alcove.
+
+     There is a button on the wall here.
+     There is a shiny Top Hat here
+        There's a calling card here.
+
+> press button
+[ The Anteroom                                          Score: 35  Moves: 64 ]
+  'Buzz...'
+
+> s
+[ An Alcove                                             Score: 35  Moves: 65 ]
+The effects of the liquid have worn off.  Your eyeballs seem to have been assaulted with a sink plunger, your tongue feels like the floor of a rhinoceros pen, your brain hurts and your legs don't work properly.
+
+  So... much the same as most mornings, then.
+
+An Alcove
+  You are in a well-lit Alcove off the anteroom. The anteroom is to the North, and there is a spiral staircase which goes both up and down.
+
+> u
+[ Gallery round Banqueting Hall                         Score: 35  Moves: 66 ]
+
+Gallery round Banqueting Hall
+  The gallery surrounds the banqueting hall at a great height.
+
+  To the East is a spiral staircase leading down.
+
+There are doorways leading off to North (a bedroom), South (the Library) and West (a study).
+
+There is a rubber bone lying near your feet. Harvey is here.
+
+> w
+[ Study                                                 Score: 35  Moves: 67 ]
+
+Study
+  You are in a study.  It's a tiny room.  The gallery is to the East.
+
+     There's a printing press here.
+     .... with a plate holder .... an ink reservoir (abbreviation 'res', folks) .... and a paper hopper
+
+> put handle in press
+[ Study                                                 Score: 35  Moves: 68 ]
+  'Click..'
+
+  It clicks into place.  This is where it came from.
+
+> put plate in holder
+[ Study                                                 Score: 35  Moves: 69 ]
+  It slides neatly in place.
+
+> put notice in hopper
+[ Study                                                 Score: 35  Moves: 70 ]
+Well done!  You actually managed to turn it over so the blank side would be printed on.  I thought I might have had some difficulty with you there.
+
+> open wine with corkscrew
+[ Study                                                 Score: 35  Moves: 71 ]
+  Squeeeeek.... Pop!
+
+There now.  See how easy THAT was.  Remembering, however, what the Baron said on his notice, we have to hope it remains easy.
+
+> pour wine in reservoir
+[ Study                                                 Score: 35  Moves: 72 ]
+Well... It's a trifle unconventional, but it seems OK. It doesn't take much, actually.
+
+> turn handle
+[ Study                                                 Score: 40  Moves: 73 ]
+With the whirring of little gear wheels and sliding of well-oiled mechanical parts, the sheet of paper is drawn into the press and reappears.  It is no longer just a notice.  It's Old Moong's Almanac.
+
+> get almanac
+[ Study                                                 Score: 40  Moves: 74 ]
+  OK.  You've got the Old moong's Almanac.
+
+> e
+[ Gallery round Banqueting Hall                         Score: 40  Moves: 75 ]
+
+Gallery round Banqueting Hall
+  The gallery surrounds the banqueting hall at a great height.
+
+  To the East is a spiral staircase leading down.
+
+There are doorways leading off to North (a bedroom), South (the Library) and West (a study).
+
+There is a rubber bone lying near your feet. Harvey is here.
+
+> d
+[ An Alcove                                             Score: 40  Moves: 76 ]
+
+An Alcove
+  You are in a dark Alcove off the anteroom. There is light to the North, but the rest of the room is in deep shadow.
+
+> n
+[ The Anteroom                                          Score: 40  Moves: 77 ]
+
+The Anteroom
+  You are in a large anteroom to the banqueting hall, which is West of you here.  To the South, there is a dark alcove.
+
+     There is a button on the wall here.
+     There is a shiny Top Hat here
+        There's a calling card here.
+
+> w
+[ Banqueting Hall                                       Score: 40  Moves: 78 ]
+  Harvey suddenly appears.
+
+Banqueting Hall
+  You are in the banqueting hall.  There are tables and benches here. There is a door to the East.
+
+The room is lit by some high inaccessible windows, and a gallery runs round the hall, also totally inaccessible.
+
+     There is a comfy armchair here.
+     There's a secret cupboard on the wall. There's a substantial fireplace on the West Wall. There's a soup tureen here.
+
+> sit
+[ Banqueting Hall                                       Score: 40  Moves: 79 ]
+With some difficulty, you fold up at the knees and collapse into the chair.
+
+> play purple brain
+[ On the Wall                                           Score: 45  Moves: 80 ]
+I hope you plan to minimise the indignities you visit upon that innocent instrument.... and as for the composer, it is indeed fortunate that composers' coffins are fitted with spindles for easier turning in the grave.
+
+Aaaaaagh ! You just sit there while something throws the scenery at you.  After a short interval, the sensation of motion ceases.  Bet that woke you up a little...
+
+On the Wall
+  You are at a junction of the wall here.  A large letter I is carved on the pavement, and the wall stretches off in all four directions, snaking over valleys and up ridges till it disappears.
+
+  There's a cool breeze, but it's bright and sunny.
+
+     There is a comfy armchair here.
+
+> read almanac
+[ On the Wall                                           Score: 45  Moves: 81 ]
+Early in Chinese history, the philosopher Jiu La found and developed a form of electricity based on rubbing glass with silk.  This is known as static electricity.  His early experiments with crackling door handles were terminated when he was killed by a long circuit in a prototype hair-raiser.
+
+> e
+[ On the Wall                                           Score: 45  Moves: 82 ]
+You can't do that while you're sprawled in that comfy armchair, I'm afraid, so let's haul you to your feet......  OK.  You're now standing almost upright.
+
+On the Wall
+  You are at a junction of the wall here.  The symbol II is carved on the pavement, and the wall starts off in all four directions, soon disappearing into the light ground mist.  Further away, it appears through the mist, curving over the ridges.
+
+> read almanac
+[ On the Wall                                           Score: 45  Moves: 83 ]
+Some years before the Great Wall was started, a Government clerk set out to circumnavigate the Empire.  On his return twenty years later, as you might expect, he found that his chair in the Office of Tourism and Lost Property had been allocated to someone else.  He stood until his death at age seventy-one, but his chair was never vacated in his lifetime.
+
+> s
+[ On the Wall                                           Score: 45  Moves: 84 ]
+
+On the Wall
+  You are at a junction of the wall here.  The letters III are carved on the pavement, and the wall stretches off in all four directions.
+
+There is a light drizzle in the air, making it difficult to see very far, but somehow none of the drizzle falls on the wall.
+
+> read almanac
+[ On the Wall                                           Score: 45  Moves: 85 ]
+A wise hermit once lay down beside a sleeping pig. "Every man should have an idea of his value" he said.  But the pig, reacting as every sensible person would, rose up and moved away. "I'm so very particular over the company I keep", said the conceited pig, later.  Be likewise.
+
+> e
+[ On the Wall                                           Score: 45  Moves: 86 ]
+
+On the Wall
+  You are at a junction of the wall here.  The letters IV are carved on the pavement, and the wall stretches off in all four directions.
+
+It is cold, windy, and raining hard, but you are dry... or, at any rate, as dry as you ever become.
+
+> read almanac
+[ On the Wall                                           Score: 45  Moves: 87 ]
+During the vase shortage which prevailed during the latter decades of the Yuan dynasty, one potter was executed by the last Mongol Emperor, not because of low productivity, as one might have expected, but for using the big vase futures market to enrich himself.  Ware post-dated to the profitable Ming dynasty was found in his pottery!
+
+> w
+[ On the Wall                                           Score: 45  Moves: 88 ]
+
+On the Wall
+  A blizzard is making it nearly impossible to see, but no snow is falling on you.
+
+You seem to be at a junction of the wall here.  A large letter V is carved on the pavement, which is magically completely clear of snow.
+
+> read almanac
+[ On the Wall                                           Score: 45  Moves: 89 ]
+Some South China farmers used to cultivate edible carp in large ponds.  One of the hazards of this activity resulted from the prevalence of Blue Herons in the area, as they would often eat the carp.  Under an Imperial order, herons were protected and could not be killed out of hand.  The idea developed of keeping a few crocodiles in the ponds.  Herons and carp were largely unaffected by their presence, but the reptiles often turned out to be man-eaters, and, though based in the ponds, spent most of their time lurking in the neighbourhood to ambush any passing farmer.
+
+> s
+[ The Courtyard of ... you know.                        Score: 50  Moves: 90 ]
+
+The Courtyard of ... you know.
+  This is the Splendid Courtyard of the Magnificent Palace of the Magician formerly Known as Quince.
+
+Hmmmm.... It is, at any rate, a dirty, bare patch of reasonably flat ground, while, to the North, there is a filthy, flimsy one-roomed shack without a door, most of whose illumination is afforded by gaps in the roof where tiles are missing.
+
+However, such is the power of The Magician.... mumble ... Quince, that it probably appears to you to be a magnificent courtyard outside a palace.
+
+     There's a stout fence blocking your way to the Palace.
+
+> drink vial
+[ The Courtyard of ... you know.                        Score: 50  Moves: 91 ]
+  You sip some of the liquid.  Your stomach heaves and your ears pop.
+
+> say biff
+[ The Courtyard of ... you know.                        Score: 50  Moves: 92 ]
+Something has happened to your nose and teeth.  And that's the least of it.  Find a mirror - quick!
+
+> n
+[ The Courtyard of ... you know.                        Score: 50  Moves: 93 ]
+Oops!  Amazing what someone of your stature can do, isn't it?  The previously stout fence is now in ruins.
+
+  I think it's safe to say that you dealt with THAT obstacle, Sir Ramic.
+
+As soon he sees his fence has gone, however, there is a small flash and a tiny cloud of malodorous smoke as Quince turns into a mouse. At the same time, the palace door shrinks to the size of a mouse hole.
+
+> say compress
+[ The Courtyard of ... you know.                        Score: 50  Moves: 94 ]
+A chilling dread creeps over you as you realise there is a MOUSE around here somewhere!  Some ancestral memory (and elephants never forget) tells you that elephants are terrified of mice.... even more terrified than you are, Sir Ramic.
+
+  You are altering again...
+
+  You feel like yourself again, worse luck.
+
+> say compress
+[ Tall Cavern                                           Score: 50  Moves: 95 ]
+  You feel really strange.  And where's your armour gone?
+
+Tall Cavern
+  You are in a tall steel cavern.  Most of the light is filtering down from an aperture very high up, though some is filtering through cracks lower down.  It doesn't smell very good in here.  And it's cold.
+
+  There is a low cave to the North.
+
+> n
+[ Low Cavern                                            Score: 50  Moves: 96 ]
+
+Low Cavern
+  You are in a low steel cavern.  It becomes lower the further you go.  Quite near the Northern end, there's a jagged hole to the East. Most of the light is filtering in from this hole, but some is coming from the tall cavern to the South.  It doesn't smell any better in here. And it's still cold.
+
+> e
+[ The Courtyard of ... you know.                        Score: 50  Moves: 97 ]
+
+The Courtyard of ... you know.
+  You are in a magnificent courtyard.  To the North is a beautiful palace with a tiny mouse-sized door in the front.
+
+There's a flattened fence littering the Courtyard here.. There's something here that looks like a statue of an armoured man.  It is huge!  The foot is larger than you are.
+
+Yes!  You're right!  It's YOUR suit of armour, and you are so small that you've just walked out of a hole in the foot to the West of you here.
+
+     Quince is here in the form of a mouse
+
+> n
+[ The Courtyard of ... you know.                        Score: 50  Moves: 98 ]
+You are small enough to squeeze through the tiny hole into Quince's palace, but bigger than Quince when he's a mouse.  When he sees you, Quince turns into THE ELVIS, and reaches for his handy device..
+
+Oh no!  It's Mother Teresa's Patent Small Animal Suppressor - the pogo stick with a boot on it!  And it hasn't been scraped since the kitchen cat got in the way during a test flight!
+
+Luckily, when Quince stopped being a mouse, his door stopped being a mouse hole and you rush out into the courtyard with an ominous 'Doink, Squelch, Doink, Squelch..' noise following you.
+
+However, Quince soon tires of chasing you, parks his Suppressor somewhere indoors, and reverts to standard manic behaviour.
+
+> w
+[ Low Cavern                                            Score: 50  Moves: 99 ]
+
+Low Cavern
+  You are in a low steel cavern.  It becomes lower the further you go.  Quite near the Northern end, there's a jagged hole to the East. Most of the light is filtering in from this hole, but some is coming from the tall cavern to the South.  It doesn't smell any better in here. And it's still cold.
+
+> s
+[ Tall Cavern                                          Score: 50  Moves: 100 ]
+
+Tall Cavern
+  You are in a tall steel cavern.  Most of the light is filtering down from an aperture very high up, though some is filtering through cracks lower down.  It doesn't smell very good in here.  And it's cold.
+
+  There is a low cave to the North.
+
+> say vi
+[ The Courtyard of ... you know.                       Score: 50  Moves: 101 ]
+There is definitely something wrong, but you can't put your finger on it.... What are you wearing?
+
+The Courtyard of ... you know.
+  You are in a magnificent courtyard.  To the North is a beautiful palace with a large arched doorway, whose interior is lit by cunning skylights.
+
+There's a flattened fence littering the Courtyard here.. Quince is here in the form of a mouse
+
+> drink vial
+[ The Courtyard of ... you know.                       Score: 50  Moves: 102 ]
+  You sip some of the liquid.  Your stomach heaves and your ears pop.
+
+> n
+[ The Palace of ... old whatsit                        Score: 55  Moves: 103 ]
+  The Elvis suddenly appears.
+
+This is wonderful!  Being totally invisible, it's easy to enter the Palace without Quince seeing you.
+
+He does, however, seem to smell you... I'm not surprised, I can smell you myself!   In order to improve his sense of smell, he turns into a leopard.  This trick is accomplished with the very minimum of green smoke and odour.
+
+With a flick of his tail, Quince commands the door to close.  The door disappears altogether.
+
+You are imprisoned in the palace with no way out and with a leopard who doesn't like the way you smell.
+
+  By the way, don't forget you're here to retrieve Baron Doar's deeds.
+
+The Palace of ... old whatsit
+  You are in the Magnificent Palace of the Magician formerly Known as Quince.
+
+Really?  It looks to me like a one-roomed shack with no door, holes in the roof, and precious little else.
+
+However, such is the power of T M F K A Q, that it probably appears to you to be a magnificent palace.
+
+There's a copy of the Frog-Keeper's Yearbook here. The floor here is littered with frogs.
+
+> say grep
+[ The Palace of ... old whatsit                        Score: 55  Moves: 104 ]
+  You feel a little amphibian.
+
+> talk to frogs
+[ The Palace of ... old whatsit                        Score: 55  Moves: 105 ]
+  Now you are frog-sized, the leopard is going to lose interest in you.
+
+You can now see that all the frogs used to be human beings, just like yourself, if I may use a broad generalisation for human beings.  It is probably marginal to describe the following as human:
+
+Sir Ramic Hobbs (just joking, Sir Ramic) Double-glazing Salesmen Financial Advisers Real Estate Agents Politicians Street Theatre Players (especially mimes)
+
+One frog is very keen to talk about the deeds.  He insists he was once a lawyer (that's a person, Sir Ramic, who is skilled in circumventing the law) before he tried to prosecute Quince for Vexatious Performance.
+
+He says that if a person with a legal brain (even a borrowed one) looks at the yearbook, then he will be able to see that the yearbook is, in fact, the deeds.
+
+> say pwd
+[ The Palace of ... old whatsit                        Score: 55  Moves: 106 ]
+  You feel supremely confident, arrogant, and litigatious.
+
+> get yearbook
+[ The Palace of ... old whatsit                        Score: 55  Moves: 107 ]
+Now you are no longer a frog, the leopard is going to take an interest in you again, I'm afraid.
+
+  OK.  You've got the Frog-keeper's Yearbook.
+
+> read deeds
+[ The Palace of ... old whatsit                        Score: 55  Moves: 108 ]
+You suddenly realise that you are not holding a mouldy pre-war Yearbook from the Frog Husbandry Society, but a set of Deeds. How could you have been so foolish?  Don't ask..
+
+  It is clear from these deeds that Quince is, in fact, the elder
+  but illegitimate, son of the Dowager Baroness of Doar (now deceased),
+  and that she willed the castle to him, and not to the current Baron.
+  ____________________________________________________________________
+
+As soon as he realises you have read the deeds, Quince appears as himself, looking even more like the Baron's mother.  He rewards you by giving you a dispensation from hangovers for the next year, and together you return to Castle Doar by a process of translocation, or some other such mumbo-jumbo.
+
+As you appear in the Banqueting hall, everyone is here... the Baron, Princess Anne de Pea, Sir Fritz Tenshun, Sir Kewler Stairs and many more.  Harvey is here, too, eyeing the kitchen cat, who is now on his seventh life (going on ninth, if Harvey has his way), having survived Quince's Small Animal Suppressor, somehow.
+
+You explain the terms of the deeds to the Baron, whose reading level, as you will have gathered, is even less impressive than your own, and the rest, as they say, is history.
+
+Quince generously allows the Baron to retain the Castle in return for a bag of gold (the real stuff, not that fairy crap he makes himself), a subscription to Reader's Digest (whatever that is.. it sounds ideal for voracious readers) and a permit to cause malodorous explosions in the street (I didn't know you needed a permit for that, Sir Ramic - you seem to be doing it all the time).
+
+  And so, they all start to live happily ever after... until the
+  next time...
+  _____________________________________________________________________
+
+Your score is 55 (out of 55 possible).
+You have visited 24 locations (out of 31 in the game)
+
+> look
+
+The Palace of ... old whatsit
+  You are in a magnificent palace.  To the South, where the Great Doorway used to be, there's a blank wall.  Subtle light filters through cunning skylights with natural ventilation.
+
+     The floor here is littered with frogs.
+
+  *** Congratulations.  You have won the game. ***
+
+Your score is 55 (out of 55 possible).
+You have visited 24 locations (out of 31 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

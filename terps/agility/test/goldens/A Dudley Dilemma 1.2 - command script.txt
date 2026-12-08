@@ -1,0 +1,500 @@
+# WINS: 200/200. Party animal answered with "charley, speak" (CMD 262), panhandler given the pass on the Red Line,
+# doohickey trips (lotion worn), maze, HOLLIS/book return, study card chain, workman; score 160 triggers the graduation ending.
+# The trailing blank line answers the [Press any key...] after reading the sheepskin, so the win banner prints.
+
+
+west
+north
+examine door
+open sesame
+north
+examine curtain
+touch it
+examine ghost
+examine light
+take light
+da
+take light
+south
+south
+east
+north
+turn on light
+take slip
+read it
+open dresser
+look
+take umbrella
+south
+west
+take decanter
+open it
+examine it
+examine radio
+examine calendar
+examine pigeon
+examine fireplace
+west
+up
+northeast
+northwest
+up
+take bottle
+open it
+examine it
+examine tutors
+down
+southeast
+southwest
+down
+east
+north
+east
+take knife
+open fridge
+take soup
+examine it
+smell it
+west
+west
+examine tub
+enter tub
+examine faucet
+open umbrella
+turn faucet
+look
+take brass key
+examine it
+exit tub
+east
+north
+east
+down
+west
+north
+east
+take glass
+fill glass with water
+west
+west
+water plant
+look
+take fragrant flower
+east
+east
+fill glass with water
+west
+south
+east
+down
+down
+examine silverfish
+feed soup to silverfish
+south
+south
+southwest
+down
+southwest
+west
+examine nest
+examine skeleton
+open hand with key
+look
+take map
+examine map
+east
+down
+southwest
+northwest
+examine door
+push button
+turn off light
+push 2
+south
+examine woman
+talk to woman
+ignore woman
+south
+examine statue
+west
+take iron key
+examine it
+north
+north
+north
+examine administrator
+talk to administrator
+cut red tape
+north
+examine gate
+open gate with iron key
+northwest
+examine sundial
+turn gnomon to 8
+look
+drop slip
+drop iron key
+drop decanter
+take id card
+southeast
+take feather
+south
+south
+south
+east
+take zero
+examine it
+west
+down
+examine computer
+up
+north
+north
+north
+north
+west
+north
+east
+east
+show card to guard
+east
+examine alumnus
+listen
+give knife to alumnus
+inventory
+examine steak
+west
+examine statue
+read base
+touch statue
+south
+push button
+push 3
+examine art
+west
+examine piano
+play it
+east
+push button
+push 4
+west
+north
+give flower to mrs j
+south
+west
+east
+southeast
+northwest
+open door with steel key
+drop steel key
+drop map
+northwest
+examine machine
+southeast
+southwest
+examine desk
+open desk with brass key
+look
+take coin
+drop brass key
+northeast
+northwest
+put coin in slot
+read conundrum
+southeast
+east
+east
+look
+examine red book
+read red book
+examine green book
+examine computer
+west
+push button
+push 2
+north
+down
+turn on light
+north
+charge light
+west
+up
+east
+examine students
+west
+down
+z
+west
+west
+up
+north
+examine party animal
+examine pass
+take pass
+charley, speak
+take pass
+south
+east
+climb fence
+east
+down
+z
+give pass to charley
+up
+north
+north
+kill skinhead with zero
+north
+north
+northwest
+take pass
+push button
+take doohickey
+wear lotion
+turn knob to 2
+north
+examine scarecrow
+give umbrella to scarecrow
+give water to scarecrow
+turn knob to 1
+southeast
+east
+east
+down
+z
+up
+west
+north
+north
+north
+down
+north
+charge light
+z
+z
+west
+up
+east
+give corn to students
+take all
+wear plug
+west
+down
+west
+charge light
+west
+up
+east
+climb fence
+drop all
+swim
+down
+take tracks
+take tracks
+up
+south
+take all
+turn knob to 4
+north
+enter maze
+north
+northwest
+whistle
+stomp
+north
+southwest
+whistle
+stomp
+west
+north
+whistle
+stomp
+southwest
+take mouse
+northeast
+whistle
+stomp
+south
+east
+whistle
+stomp
+northeast
+south
+whistle
+stomp
+southeast
+south
+whistle
+stomp
+east
+north
+whistle
+stomp
+north
+northwest
+whistle
+stomp
+west
+southwest
+whistle
+stomp
+west
+northwest
+whistle
+stomp
+northwest
+northeast
+whistle
+stomp
+east
+east
+whistle
+stomp
+northeast
+north
+whistle
+stomp
+take sheepskin
+south
+southwest
+whistle
+stomp
+west
+north
+whistle
+stomp
+west
+northeast
+whistle
+stomp
+east
+northwest
+whistle
+stomp
+exit
+south
+turn knob to 1
+southeast
+east
+east
+east
+east
+east
+east
+east
+east
+down
+z
+z
+up
+west
+south
+south
+down
+insert mouse
+click mouse
+click mouse
+click mouse
+click mouse
+up
+north
+east
+take slip
+turn knob to 1
+southeast
+east
+east
+east
+down
+z
+up
+west
+north
+north
+push button
+push 4
+west
+southeast
+talk to tutor
+east
+push button
+push 2
+south
+south
+west
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+give steak to administrator
+look
+show study card to dean
+south
+z
+show cad to dean
+z
+z
+z
+z
+z
+show tracks to dean
+north
+north
+north
+push button
+push 4
+west
+southeast
+dip feather in ink
+give feather to tutor
+east
+east
+take red book
+borrow red book
+west
+push button
+push 2
+south
+west
+put book in slot
+southeast
+south
+west
+south
+enter line
+z
+z
+z
+z
+score
+turn knob to 3
+east
+examine workman
+give tacks to workman
+score
+z
+z
+z
+take tassel
+take mortarboard
+take gown
+examine mortarboard
+wear gown
+east
+clean mortarboard
+hook tassel to mortarboard
+wear mortarboard
+z
+take sheepskin
+read sheepskin
+

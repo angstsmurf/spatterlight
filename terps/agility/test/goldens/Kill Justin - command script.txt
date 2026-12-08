@@ -1,0 +1,10 @@
+
+
+w
+get radio
+get bathtub
+yamo
+get pistol
+n
+fire justin with pistol
+q

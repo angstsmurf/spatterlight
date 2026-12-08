@@ -1,0 +1,3623 @@
+
+Loading game...
+
+                          KLAUSTROPHOBIA - PART I
+                                     or
+                    Fear of Flying, Airplanes, Airports
+                                    and
+                                 Re-Booking
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+[ Heath Cliffs                                            Score: 0  Moves: 0 ]
+You are standing at the top of an ocean bluff.  Wind is whipping through your hair and blowing your voluminous black cape out behind you.  You can hear the hiss of the surf crashing far below you.  Out towards the horizon, a distant storm sends flickers of lightning across the darkening sky.  The last rays of the setting sun reflect red off the windows of the grey stone mansion to the East.  As you turn towards the house, you catch a glimpse of a haunting face in one of the windows.  That face, you will never forget that face......
+
+> e
+The surf and cliffs fade from sight............
+
+You awake to find yourself in your living room,lying on the couch.  Your cat, Klaus, is chewing and pulling on your hair.  Static is hissing from the TV, as the screen flickers on a station long off the air.  You look at your watch and realize that it is 3 AM.
+
+You must have fallen asleep on the couch right after you got home from work,
+and settled down to read the newspaper.
+          --- HIT ANY KEY ---
+
+[ Living Room                                             Score: 0  Moves: 1 ]
+You are in the living room of your apartment.  There is a couch here and
+several tables.  To the west is the Kitchen and your bedroom is to the South.
+The front door is to the North.  There is a letter slot on the front door.
+   There is a Leather Bag here
+   There is a bill here ( on the coffee table )
+   There is a statement here ( on the coffee table )
+   Your newspaper is here ( on the floor )
+   There is a TV here.
+   There is a remote control here. ( on the coffee table. )
+   Your cat, Klaus, is here.
+
+> stand
+[ Living Room                                             Score: 0  Moves: 2 ]
+You stand up, and trip over Klaus.
+
+> w
+[ Kitchen                                                 Score: 0  Moves: 3 ]
+You trip over Klaus and drop everything you are carrying. Klaus runs toward the kitchen and looks at you expectantly
+
+This is your kitchen.  The door to the living room is to the East.
+   There is a bulletin Board on the wall
+   There are cupboards lining the wall
+   There is an electric can opener here
+   There is an old white refrigerator here
+   There is a garlic smusher here ( on the counter )
+   Your cat, Klaus, is here.
+
+> open cupboard
+[ Kitchen                                                 Score: 0  Moves: 4 ]
+You have opened the cupboard.
+Inside, you see the following:
+   There is a can of cat food here
+
+> get can
+[ Kitchen                                                 Score: 0  Moves: 5 ]
+You pick up the cat food can.
+
+> open can with opener
+[ Kitchen                                                 Score: 0  Moves: 6 ]
+You open the can with the electric can opener.  Klaus starts climbing up your legs to get to the food...
+
+> examine can
+[ Kitchen                                                 Score: 0  Moves: 7 ]
+You don't see any can here.
+
+> feed sheena to cat
+[ Kitchen                                                 Score: 5  Moves: 8 ]
+You dump the food in Klaus dish.  He moves in like a shark in a feeding frenzy.
+
+> examine board
+[ Kitchen                                                 Score: 5  Moves: 9 ]
+There are some notes on the Bulletin Board, and a snapshot of Aunt Edna
+
+> read postit note
+[ Kitchen                                                Score: 5  Moves: 10 ]
+There is a number written on the note - 9142
+
+> read tacked note
+[ Kitchen                                                Score: 5  Moves: 11 ]
+There is a number written on the note - 4148
+
+> e
+[ Living Room                                            Score: 5  Moves: 12 ]
+You are in the living room of your apartment.  There is a couch here and
+several tables.  To the west is the Kitchen and your bedroom is to the South.
+The front door is to the North.  There is a letter slot on the front door.
+   There is a Leather Bag here
+   There is a wallet here
+   There is a bill here ( on the coffee table )
+   There is a statement here ( on the coffee table )
+   Your newspaper is here ( on the floor )
+   There is a TV here.
+   There is a remote control here. ( on the coffee table. )
+
+> get newspaper
+[ Living Room                                            Score: 5  Moves: 13 ]
+You pick up the shredded newspaper.
+
+> s
+[ Bedroom                                                Score: 5  Moves: 14 ]
+This is your bedroom.  There are doors to the North and West.
+There is an unmade bed here, and a desk
+   There is a letter here ( on the desk )
+   There is a closet on the East Wall
+   There mirror attached to the closet door
+   There is a wooden dresser here
+   Your personal computer sits on the desk
+
+> w
+[ Bathroom                                               Score: 5  Moves: 15 ]
+This is the bathroom.
+   There is a used kitty litter pan here.
+   There is a linen closet in the corner
+
+> open closet
+[ Bathroom                                               Score: 5  Moves: 16 ]
+You have opened the closet.
+Inside, you see the following:
+   There is a sack of Kitty Sitty Brand cat litter
+
+> examine pan
+[ Bathroom                                               Score: 5  Moves: 17 ]
+This is a Klaus' litter pan.  At the moment, it's pretty ripe !!!  You really should clean it.
+
+> clean pan
+[ Bathroom                                              Score: 10  Moves: 18 ]
+Klaus comes into the room.  He is licking his chops and has cat food on his whiskers Suppressing your gag reflex through sheer force of will, you pick up Klaus' well used litter box, and take it outside to the garbage can.  You empty the dirty litter in the garbage. wash out the box with the garden hose and come back inside to refill the box with clean litter.
+
+> examine closet
+[ Bathroom                                              Score: 10  Moves: 19 ]
+This is the closet where you keep your clean sheets and towels.
+Which contains:
+   There is a sack of Kitty Sitty Brand cat litter
+
+> examine sack
+[ Bathroom                                              Score: 10  Moves: 20 ]
+You are getting really sleepy.
+This is a sack of Kitty Sitty brand cat litter, Klaus' favorite.
+
+> put litter in pan
+[ Bathroom                                              Score: 10  Moves: 21 ]
+You put the litter $preposition$ the pan.
+
+> put newspaper in pan
+[ Bathroom                                              Score: 15  Moves: 22 ]
+You put the newspaper $preposition$ the pan.
+
+> e
+[ Bedroom                                               Score: 15  Moves: 23 ]
+This is your bedroom.  There are doors to the North and West.
+There is an unmade bed here, and a desk
+   There is a letter here ( on the desk )
+   There is a closet on the East Wall
+   There mirror attached to the closet door
+   There is a wooden dresser here
+   Your personal computer sits on the desk
+
+> open closet
+[ Bedroom                                               Score: 15  Moves: 24 ]
+You have opened the closet.
+Inside, you see the following:
+   There is a suitcase here
+   This is a pair of boots ( in the closet. )
+
+> examine closet
+[ Bedroom                                               Score: 15  Moves: 25 ]
+This is your clothes closet
+Which contains:
+   There is a suitcase here
+   This is a pair of boots ( in the closet. )
+
+> get boots
+[ Bedroom                                               Score: 15  Moves: 26 ]
+You pick up the wafer-stompers boots.
+
+> get suitcase
+[ Bedroom                                               Score: 15  Moves: 27 ]
+You pick up the new suitcase.
+
+> open suitcase
+[ Bedroom                                               Score: 15  Moves: 28 ]
+You have opened the suitcase.
+Inside, you see the following:
+   cleaning stub
+   secret pocket
+
+> examine suitcase
+[ Bedroom                                               Score: 15  Moves: 29 ]
+This is a new Louis Extravagant suitcase that you bought for your trip to LA.
+It has cute little LEs woven into the fabric.
+Which contains:
+   cleaning stub
+   secret pocket
+
+> get stub
+[ Bedroom                                               Score: 15  Moves: 30 ]
+You pick up the cleaning stub.
+
+> examine dresser
+[ Bedroom                                               Score: 15  Moves: 31 ]
+The top drawer is not closed all the way
+
+> open drawer
+[ Bedroom                                               Score: 15  Moves: 32 ]
+You have opened the drawer.
+Inside, you see the following:
+   There is a sealed envelope here
+   There are some clothes here ( in the drawer )
+
+> get clothes
+[ Bedroom                                               Score: 15  Moves: 33 ]
+You pick up the your clothes.
+
+> put clothes in suitcase
+[ Bedroom                                               Score: 15  Moves: 34 ]
+You place the clothes in the suitcase.
+
+> get envelope
+[ Bedroom                                               Score: 15  Moves: 35 ]
+You pick up the sealed envelope.
+
+> examine envelope
+[ Bedroom                                               Score: 15  Moves: 36 ]
+This is that letter you wrote to Aunt Edna last week.  You finally found her address, but you ran out of stamps and still haven't sent the letter.
+
+> read letter
+[ Bedroom                                               Score: 15  Moves: 37 ]
+                        ---------------------------------
+Dear Contestant,
+    Congratulations on passing our Schleopardy Qualification Tests.
+
+Please let us know when you will be available to come on the show. Once you have confirmed your appearance, a First-Class Ticket on Allied Airlines will be mailed to you.
+
+Please report to our Studios on Bob Hope Boulevard in Burbank as soon as you arrive in Los Angeles.  Your appearance schedule will be given to you at that time, along with your hotel reservation cards.  Please bring this letter with you when you report to the Studio
+
+Once again, congratulations on your qualification to become a contestant on our show.
+
+                          Sincerely,
+                               Marv
+
+PS. Please do not dress like a geek ! We are trying to change our image.
+
+                        ---------------------------------
+
+You got a phone call from the production office yesterday, telling you that your ticket is due to arrive within 24 hours.  You sure hope so, because you have been planning to leave for LA early so that you could go to DizzyLand..
+
+> get letter
+[ Bedroom                                               Score: 15  Moves: 38 ]
+You pick up the gameshow letter.
+
+> examine mirror
+[ Bedroom                                               Score: 15  Moves: 39 ]
+You look at yourself in the mirror.
+You are wearing your normal clothes and you really don't think you look
+like a geek - Well, maybe just a little geekish .....
+                        maybe more than just a little.......
+                              maybe kind of like a geek..........
+                                 maybe kind of a lot like a geek......
+
+> get boots
+[ Bedroom                                               Score: 15  Moves: 40 ]
+You are so sleepy that you decide to go to bed.  You have to get up early tomorrow to get ready to go to LA You lie down. Klaus jumps up and sits on your face. Boy, you must have been really tired, because even the Klaus purring up your nose didn't wake you.
+
+You wake up, yawn and stretch....
+
+As you come back to reality, you realize that today is the day you are supposed to leave for Los Angeles and you have so much to do....
+
+This is your bedroom.  There are doors to the North and West.
+There is an unmade bed here, and a desk
+   There is a sealed envelope here
+   There is a letter here
+   There is a closet on the East Wall
+   There is a suitcase here
+      There is a secret pocket in the suitcase
+      There are some clothes here
+   This is a claim stub from the cleaners
+   This is a pair of boots
+   There mirror attached to the closet door
+   There is a wooden dresser here
+   Your personal computer sits on the desk
+   Your cat, Klaus, is here.
+
+> wear boots
+[ Bedroom                                               Score: 15  Moves: 41 ]
+You put on the boots.
+
+> get stub
+[ Bedroom                                               Score: 15  Moves: 42 ]
+You pick up the cleaning stub.
+
+> get envelope
+[ Bedroom                                               Score: 15  Moves: 43 ]
+You pick up the sealed envelope.
+
+> get letter
+[ Bedroom                                               Score: 15  Moves: 44 ]
+You pick up the gameshow letter.
+
+> stand
+[ Bedroom                                               Score: 15  Moves: 45 ]
+You stand up, and trip over Klaus.
+
+> n
+[ Living Room                                           Score: 15  Moves: 46 ]
+Klaus runs toward the kitchen and looks at you expectantly
+
+You are in the living room of your apartment.  There is a couch here and
+several tables.  To the west is the Kitchen and your bedroom is to the South.
+The front door is to the North.  There is a letter slot on the front door.
+   There is a Leather Bag here
+   There is a wallet here
+   There is a bill here ( on the coffee table )
+   There is a statement here ( on the coffee table )
+   There is a TV here.
+   There is a remote control here. ( on the coffee table. )
+   Your cat, Klaus, is here.
+
+> w
+[ Kitchen                                               Score: 15  Moves: 47 ]
+Klaus runs toward the kitchen and looks at you expectantly
+
+This is your kitchen.  The door to the living room is to the East.
+   There is a Snapshot of Aunt Edna on the bulletin board.
+   There is a bulletin Board on the wall
+   There is a PostIt Note on the bulletin board.
+   There is a note tacked to the bulletin board.
+   There are cupboards lining the wall
+   There is an electric can opener here
+   There is an old white refrigerator here
+   There is a garlic smusher here ( on the counter )
+   Your cat, Klaus, is here.
+
+> open refrigerator
+[ Kitchen                                               Score: 15  Moves: 48 ]
+You have opened the refrigerator.
+Inside, you see the following:
+   There is an open can of tuna here
+
+> get tuna
+[ Kitchen                                               Score: 15  Moves: 49 ]
+You pick up the canned tuna.
+
+> feed tuna to cat
+[ Kitchen                                               Score: 20  Moves: 50 ]
+You dump the food in Klaus dish.  He moves in like a shark in a feeding frenzy.
+
+> read old note
+[ Kitchen                                               Score: 20  Moves: 51 ]
+The note says: Dear Phredd & Ethel
+                   The catfood is in the cupboard. Please feed Klaus twice a day while I'm gone.  Thanks-
+
+> get smusher
+[ Kitchen                                               Score: 20  Moves: 52 ]
+You pick up the garlic smusher.
+
+> e
+[ Living Room                                           Score: 20  Moves: 53 ]
+You are in the living room of your apartment.  There is a couch here and
+several tables.  To the west is the Kitchen and your bedroom is to the South.
+The front door is to the North.  There is a letter slot on the front door.
+   There is a Leather Bag here
+   There is a wallet here
+   There is a bill here ( on the coffee table )
+   There is a statement here ( on the coffee table )
+   There is a TV here.
+   There is a remote control here. ( on the coffee table. )
+
+> get wallet
+[ Living Room                                           Score: 20  Moves: 54 ]
+You pick up the your wallet.
+
+> change channel
+[ Living Room                                           Score: 20  Moves: 55 ]
+The channel changes to morning cartoons.  There are little blue people running around on the screen  ...
+
+> change channel
+[ Living Room                                           Score: 20  Moves: 56 ]
+The channel changes to a panel discussion... Hey, there's your friend, Dave Malmberg on the panel !!!  You wonder what they are talking about.  Maybe you should WATCH  ...
+
+> watch tv
+Dave is talking about shareware -
+
+          - For example, this game is a shareware game written by
+            Carol Hovick, using the Adventure Game Toolkit.  If
+            the users like the game, they can register it for $5.00
+            All they need to do is to send a check or money order to
+                                  Carol Hovick
+                                  1033 Benito Ave
+                                  Pacific Grove, Ca. 93950
+
+[Press any key...]
+
+The moderator says
+              - Tell us some more about the Adventure Game Toolkit, Dave
+
+                      (Oh no, it's an Infomercial !!)
+
+[Press any key...]
+
+Dave responds -
+
+The Adventure Game Toolkit is designed to allow you to create and play your own text adventure games.  Once created, your adventure games can be shared with and enjoyed by others -- even if they do not have a copy of the Adventure Game Toolkit themselves.
+
+The Adventure Game Toolkit (AGT) began life as a program by Mark Welch called
+the Generic Adventure Game System (GAGS).  Using GAGS it was possible for the
+non-programmer to develop complete adventure games using a fixed (but
+relatively large) vocabulary of action verbs.  David Malmberg took GAGS and
+made a number of enhancements including the ability to customize the
+vocabulary and to program complex conditional tests and a rich assortment of
+actions and messages using a special metalanguage (designed specifically for
+writing adventure games).  The current Adventure Game Toolkit combines the
+best features of both approaches to enable the user to create two distinct
+levels of adventure games:
+          --- HIT ANY KEY ---
+
+    (1)  Standard Level games that require no programming experience
+         (honestly!), only a fertile imagination.  These Standard Level games
+         follow the original GAGS format and only require that the user
+         generate the game using a word processor or text editor to describe
+         the various locations, objects and results of actions that
+         collectively make up the game.
+
+    (2)  Professional Level games that also make use of the special adventure
+         game metalanguage to create games as complex and rich as the game
+         designer's imagination and prose style will allow.  These games
+         should be technically comparable with the published text adventure
+         games from firms like Infocom.
+
+AGT has a number of features that make it a very comprehensive adventure product.  These features make AGT more powerful, more professional and easier to use than any previously available text adventure game development system.
+
+[Press any key...]
+
+Using AGT, it is possible to create games that do not require any programming knowledge or experience (honestly!).  The game designer just "fills in the blanks" as he/she describes the locations, objects and characters that collectively make up the game using his/her word processor or text editor.
+
+The Adventure Game Toolkit comes with a number of complete, ready-to-play adventure games including an AGT version of the "Colossal Cave" (sometimes called the "Original Adventure") by Woods and Crowther.  The AGT version of this classic game has over 140 locations, a vocabulary of about 500 words, and is comparable in quality and playability to professional games from firms like Infocom.  The complete source code for this classic game is included as part of the basic AGT package.  The AGT version of the "Colossal Cave" is a Professional Level game that makes use of AGT's unique English-like metalanguage -- developed especially for writing adventure games.
+
+[Press any key...]
+
+The Adventure Game Toolkit (AGT) is distributed as "Shareware".  Copies can be found on many electronic bulletin boards and time-sharing services including Genie, CompuServe, Source and BIX.  AGT is also available by mail directly from the authors at:
+
+             Softworks
+             43064 Via Moraga
+             Mission San Jose, California  94539
+
+You can also order by phone using your Mastercard or VISA to (415) 659-0533, 12:00 Noon to 9:00 PM, PST ONLY.
+
+The price list for various versions/options of AGT is as follows:
+
+[Press any key...]
+
+1.  AGT Registration ................................. @ $ 20.00 ea  $ ______
+    includes: (1) Notice of all future AGT upgrades, new AGT Adventures
+    and related AGT products.  (2) Latest version of the program, sample
+    Adventure game source files (CAVE, CRUSADE, UNDERGRD, ALICE and
+    others), and summary documentation on disk.  Over one megabyte of
+    program and data files -- ARCed on two disks.  Normally, these disks
+    will not be sent until the next AGT upgrade.  If you wish these disks
+    sent immediately, please indicate so in your letter or call.  (3)
+    Telephone support from 7:00 to 9:00 PST (M-F).  (4) A warm glow from
+    having supported at least one of the many Shareware products you probably
+    use.  (5) The AGT authors' eternal gratitude.
+
+2.  Above with printed AGT manual .................... @ $ 35.00 ea  $ ______
+    includes: Above items plus printed manual about 150 pages long with
+    numerous detailed examples on how to use the Adventure Game Toolkit to
+    create very professional and very clever Adventure games.  The printed AGT
+    manual has approximately 150% the amount of information as contained in
+    the summary disk documentation.
+
+[Press any key...]
+
+3.  Printed AGT manual (Only) ........................ @ $ 20.00 ea  $ ______
+
+4.  UPGRADE to the newest AGT version (Only) ......... @ $ 12.00 ea  $ ______
+    includes: Latest version of the program, sample Adventure game source
+    files (CAVE, CRUSADE, UNDERGRD, ALICE and others), and summary
+    documentation on disk.  Over one megabyte of program and data files --
+    ARCed on two disks.
+5.  AGT Turbo Pascal 4.0 source code ................. @ $ 50.00 ea  $ ______
+    includes: Turbo Pascal 4.0 source code for AGT's COMPILE and RUN
+    programs.  Over 10,000 lines of Turbo Pascal source code.  YOU MUST BE A
+    REGISTERED AGT USER TO ORDER THE SOURCE CODE!
+
+    Orders are normally shipped by US mail at no additional charge.
+
+[Press any key...]
+
+[ Living Room                                           Score: 25  Moves: 57 ]
+         To print out an order form, just type SCRIPT
+                                     then type ORDER AGT
+
+You are in the living room of your apartment.  There is a couch here and
+several tables.  To the west is the Kitchen and your bedroom is to the South.
+The front door is to the North.  There is a letter slot on the front door.
+   There is a Leather Bag here
+   There is a bill here ( on the coffee table )
+   There is a statement here ( on the coffee table )
+   There is a TV here.
+   There is a remote control here. ( on the coffee table. )
+
+> change channel
+[ Living Room                                           Score: 25  Moves: 58 ]
+The channel changes to 24 Hours News....
+
+> change channel
+[ Living Room                                           Score: 25  Moves: 59 ]
+The channel changes to a What a McGuyver rerun....It looks kind of interesting
+
+> watch tv
+Klaus comes into the room.  He is licking his chops and has cat food on his whiskers Mack is trapped in the cockpit of a commercial jet liner.  The captain and crew are stricken with a deadly tropical virus, and the autopilot is shorting out. The plane is losing altitude ....FAST !!
+
+[Press any key...]
+
+[ Living Room                                           Score: 30  Moves: 60 ]
+Glancing around the cockpit, our sharp eyed hero spots a wire coat hanger, two teaspoons, a used bag of airline peanuts and a few pinches of seat lint. He bends the hanger into the shape of a crowbar.  He then proceeds to pry the plastic grid off the air conditioning vent with the improvised crowbar. He puts the two teaspoons together to make a smusher and crushes the plastic in the smusher.  He adds salt from the peanut package to the plastic, spits in the mixture, and adds some seat lint to the mixture - Then, he steps on the mixture with his boot heel, making a small rippled wafer.
+
+He unscrews the screws on the autopilot panel, with the edge of a library card. Carefully opening the panel, he puts the wafer into the panel, sliding it between the red wires leading to the altitude controls and the green wires leading to the attitude controls.  After sticking the wafer in the panel with some duct tape, he closes the panel and screws it back into place.
+
+The autopilot kicks into action, steadying the plane so that McGuyver can go
+back to the galley and mix up an antidote to the tropical virus using leftover
+airline food.
+                          Wow - What a McGuy !!!
+
+> turn off tv
+[ Living Room                                           Score: 30  Moves: 61 ]
+You push a button on the remote and turn the TV off....
+
+> get bag
+[ Living Room                                           Score: 30  Moves: 62 ]
+You pick up the leather bag.
+
+> open bag
+[ Living Room                                           Score: 30  Moves: 63 ]
+You have opened the bag.
+Inside, you see the following:
+   empty checkbook ( in your bag )
+
+> examine bag
+[ Living Room                                           Score: 30  Moves: 64 ]
+The Leather bag could hold lots of things.
+Which contains:
+   empty checkbook ( in your bag )
+
+> open wallet
+[ Living Room                                           Score: 30  Moves: 65 ]
+You have opened the wallet.
+Inside, you see the following:
+   maxit card ( in your wallet )
+
+> get bill
+[ Living Room                                           Score: 30  Moves: 66 ]
+You pick up the megawatt bill.
+
+> read bill
+[ Living Room                                           Score: 30  Moves: 67 ]
+
+IF NOT PAID WITHIN 24 HOURS - YOU SERVICE WILL BE DISCONNECTED !!!!
+      Payments accepted at most Saveless Drug stores
+
+> get statement
+[ Living Room                                           Score: 30  Moves: 68 ]
+You pick up the maxit statement.
+
+> n
+[ Driveway                                              Score: 30  Moves: 69 ]
+You are in the Driveway in front of your garage apartment.  The street is to
+the north
+   Your Landlord is here.
+
+> talk to landlord
+[ Driveway                                              Score: 30  Moves: 70 ]
+So, when are you leaving on your vacation??  Ethel and I can hardly wait to see
+you on TV - You know we watch Schleopardy all the time .........
+What're you going to do about Klaus while you're gone ?
+
+> tell landlord about klaus
+[ Driveway                                              Score: 30  Moves: 71 ]
+Ethel and I will be glad to feed Klaus while you're gone.  Just be sure to get enough cat food to last.....
+
+> n
+[ Benito Street by your house                           Score: 30  Moves: 72 ]
+You are on an East/West street in front of your driveway.  A busy intersection blocks your way to the east.  Your apartment is to the South
+
+> w
+[ Benito Street & Icon Avenue                           Score: 30  Moves: 73 ]
+You are at the corner of Benito & Icon Avenue.  Icon Ave stretches Northward. There is a busy intersection to the west.
+
+> n
+[ Icon Avenue by the S & L                              Score: 30  Moves: 74 ]
+You are on Icon Avenue.  Icon Ave stretches Northward. There is a market to East and a Savings & Loan to the West. Benito Street is to the South
+
+> n
+[ Icon Avenue by the Drug Store                         Score: 30  Moves: 75 ]
+You are on Icon Avenue. Icon Ave stretches North and South. There is a market to East and a SaveLess Store to the West.
+
+> n
+[ Icon Avenue by Megawatt                               Score: 30  Moves: 76 ]
+You are on Icon Avenue. Icon Ave stretches North and South. There is a market to East and the Megawatt Office is to the West.
+
+> n
+[ Icon Avenue by the Cleaners                           Score: 30  Moves: 77 ]
+You are on Icon Avenue. Icon Ave stretches North and South. There is a cleaners to East and a Stationary Store to the West.
+
+> n
+[ Icon Avenue by the Post Office                        Score: 30  Moves: 78 ]
+Icon Ave stretches away Southwards. The ICON main entrance is North. There is a Post Office to the West.  There is Credit Union to the NorthEast
+
+> n
+[ ICON Main Entrance                                    Score: 30  Moves: 79 ]
+You at the Main Entrance to ICON, INC.  There is a high chain link fence which
+surrounds the ICON property.  There are guard towers at regular intervals along
+the fence.  Behind the first fence, there is an area patrolled by large, nasty
+dogs, then a few yards of coiled barbed wire, followed by the inner fence.
+It's always made you wonder whether you were going to work, or going to prison!
+   There is a Security Guard standing here.
+
+> examine guard
+[ ICON Main Entrance                                    Score: 30  Moves: 80 ]
+The Security Guard is wearing his official ICON Security uniform.  He has a name tag centered over his left breast pocket.  It says 624-203-495-RFT. You remember him from the last ICON picnic, when he won the 3-legged race all by himself!  His name is BUTCH. He has a walkie-talkie on his belt and a really big gun! He is playing with his gun and looks bored.
+
+> give badge to guard
+[ Underground Passage                                   Score: 30  Moves: 81 ]
+Butch examines your ID Badge, and pushes a small button on his walkie talkie. A trapdoor opens at your feet and he escorts you down the stairs.
+
+As he takes you along an underground passage, he tells you all about an article in the latest issue of the National Invader (his favorite tabloid). They are offering a $1000 reward for anyone who can prove they have had contact with hostile aliens.
+
+- The aliens have landed, ya know, - Butch tells you, - and they look just
+  like real people, ya know !  But, you can tell who they are, 'cause they
+  can't really talk, ya know , they just kinda wail, ya know, like a siren -
+
+He pauses and looks at you suspiciously.........
+
+You are in an underground passage at ICON.
+   There is a Security Guard standing here.
+
+> talk to guard
+[ Employees Entrance                                    Score: 35  Moves: 82 ]
+You talk to Butch, telling him about Klaus, your upcoming trip to LA, your Aunt Edna, in fact, you keep talking until you finally arrive at the employee's entrance in the basement.  Butch leaves you there and returns to the Main Gate
+
+This is the ICON employees entrance.  There are racks of time cards here for the hourly employees.  There is an elevator to the West and some stairs which lead down to an underground passage.  There is also a flight of stairs leading upwards.
+
+> w
+[ Elevator                                              Score: 35  Moves: 83 ]
+You are in a plain little elevator.  There are 3 buttons on the wall.
+
+> push 2
+[ R & D Reception Area                                  Score: 35  Moves: 84 ]
+The elevator creaks and groans..... and slowly moves to the floor you have chosen.
+
+You are in the reception area for the R & D Department.  There are comfortable chairs here, lovely deep pile carpeting, and modernist paintings on the wall. Everything is bathed in indirect halogen lighting and soft music plays in the background.  There is an elevator to the West and a double door to the East.
+
+> e
+[ R & D Sweatshop                                       Score: 35  Moves: 85 ]
+You are in the R & D Sweatshop.  The floors are linoleum. The lighting if
+stark white fluorescent and the only thing on the walls is the landlord-green
+paint.
+     (ICON doesn't spend money on interior decorators for employee areas)
+
+There are lots of cubicles here.
+The passages between the cubicles lead off in all directions.
+
+> e
+[ R & D Sweatshop                                       Score: 35  Moves: 86 ]
+You wander around the passages between the cubicles.
+
+You are in the R & D Sweatshop.  The floors are linoleum. The lighting if
+stark white fluorescent and the only thing on the walls is the landlord-green
+paint.
+     (ICON doesn't spend money on interior decorators for employee areas)
+
+There are lots of cubicles here.
+The passages between the cubicles lead off in all directions.
+
+> ne
+[ Your Cubicle                                          Score: 35  Moves: 87 ]
+You wander around the passages between the cubicles.
+
+You are in your very own little cubicle.  There is barely room for your office
+furniture in here. Your desk is crammed in a corner and is covered with papers.
+There is a sign on your desk.
+There is a calendar on the wall.
+   There is a pad of extra checks here. ( on the desk. )
+   There is a note pinned to the calendar.
+   There is a network terminal on your desk
+   There is a file cabinet here
+   There is a combination lock ( on the bottom drawer )
+
+> get checks
+[ Your Cubicle                                          Score: 35  Moves: 88 ]
+You put the extra checks in your checkbook.
+
+> read calendar
+[ Your Cubicle                                          Score: 35  Moves: 89 ]
+You can't read the calendar, so instead you just examine it.
+All the days for the next two weeks are marked ----- VACATION -----
+
+> read note
+[ Your Cubicle                                          Score: 35  Moves: 90 ]
+There is a number written on the note - 1881
+
+> examine terminal
+[ Your Cubicle                                          Score: 35  Moves: 91 ]
+There is a memo stuck to the front of the terminal.  It is dated yesterday.
+
+                          ----------------------------
+       TO: All ICON employees
+     FROM: Circumlocution Dept.
+       RE: Computer Use
+
+It has come to our attention that certain employees of the R & D Dept have been playing TEXT games on their ICON terminals.  This memo is to inform you that all TEXT games have been deleted from the computer as of 5:00 PM.  Any employee found trying to reload games into the main computer will be terminated !!
+
+        Graphics and icon driven game playing will, of course, still be
+        allowed.......
+                          ----------------------------
+
+                   OH NO !!!  ALL YOUR GAMES ARE GONE !!!!
+
+   And just when you had almost figured out how to get that fish to put in
+              your ear to be able to understand the aliens..........
+
+> turn lock to 4148
+[ Your Cubicle                                          Score: 45  Moves: 92 ]
+The lock pops open and the drawer slides out, revealing a soap box and an itty bitty crowbar.
+
+> examine bottom drawer
+[ Your Cubicle                                          Score: 45  Moves: 93 ]
+The third drawer is marked "Tax Files".  It has a lock on it.
+Which contains:
+   There is a soap box here ( in the drawer )
+   There is an Itty-bitty Crowbar here ( in the file cabinet. )
+
+> open soap box
+[ Your Cubicle                                          Score: 45  Moves: 94 ]
+You have opened the box.
+Inside, you see the following:
+   There is a prototype Z-Stamper here ( in your file cabinet )
+
+> get stamper
+[ Your Cubicle                                          Score: 45  Moves: 95 ]
+You pick up the z stamper.
+
+> get crowbar
+[ Your Cubicle                                          Score: 45  Moves: 96 ]
+You pick up the itty-bitty crowbar.
+
+> sw
+[ R & D Sweatshop                                       Score: 45  Moves: 97 ]
+You are in the R & D Sweatshop.  The floors are linoleum. The lighting if
+stark white fluorescent and the only thing on the walls is the landlord-green
+paint.
+     (ICON doesn't spend money on interior decorators for employee areas)
+
+There are lots of cubicles here.
+The passages between the cubicles lead off in all directions.
+
+> w
+[ R & D Reception Area                                  Score: 45  Moves: 98 ]
+You wander around the passages between the cubicles.
+
+You are in the reception area for the R & D Department.  There are comfortable chairs here, lovely deep pile carpeting, and modernist paintings on the wall. Everything is bathed in indirect halogen lighting and soft music plays in the background.  There is an elevator to the West and a double door to the East.
+
+> w
+[ Elevator                                              Score: 45  Moves: 99 ]
+You are in a plain little elevator.  There are 3 buttons on the wall.
+
+> push 1
+[ Elevator                                             Score: 45  Moves: 100 ]
+The elevator creaks and groans..... and slowly moves to the floor you have chosen. You have arrived at the ICON Circumlocution Department.  The exact function of this department has always been a mystery to you.
+
+You go in and are referred from one desk to another until you find yourself back where you started.
+
+Ah, you finally figured it out... it's the Corporate Management Division You return to the basement.
+
+> e
+[ Employees Entrance                                   Score: 45  Moves: 101 ]
+This is the ICON employees entrance.  There are racks of time cards here for the hourly employees.  There is an elevator to the West and some stairs which lead down to an underground passage.  There is also a flight of stairs leading upwards.
+
+> d
+[ ICON Main Entrance                                   Score: 45  Moves: 102 ]
+You at the Main Entrance to ICON, INC.  There is a high chain link fence which
+surrounds the ICON property.  There are guard towers at regular intervals along
+the fence.  Behind the first fence, there is an area patrolled by large, nasty
+dogs, then a few yards of coiled barbed wire, followed by the inner fence.
+It's always made you wonder whether you were going to work, or going to prison!
+   There is a Security Guard standing here.
+
+> s
+[ Icon Avenue by the Post Office                       Score: 45  Moves: 103 ]
+Icon Ave stretches away Southwards. The ICON main entrance is North. There is a Post Office to the West.  There is Credit Union to the NorthEast
+
+> w
+[ Post Office                                          Score: 45  Moves: 104 ]
+You are in Post Office Lobby.  The main office is closed.  There is a writing
+desk here.
+   There is a slot in the wall.
+   There is a trash basket here.
+   There are pens attached to the writing desk.
+
+> search basket
+[ Post Office                                          Score: 45  Moves: 105 ]
+You search through the junk mail in the waste basket and you find some stamps.
+
+> get stamps
+[ Post Office                                          Score: 45  Moves: 106 ]
+You already have the stamps.
+
+> e
+[ Icon Avenue by the Post Office                       Score: 45  Moves: 107 ]
+Icon Ave stretches away Southwards. The ICON main entrance is North. There is a Post Office to the West.  There is Credit Union to the NorthEast
+
+> ne
+[ ICON Credit Union                                    Score: 45  Moves: 108 ]
+You are in front of the ICON Credit Union.  The Credit Union is closed.
+   There is an ATM here
+
+> examine atm
+[ ICON Credit Union                                    Score: 45  Moves: 109 ]
+The ATM has a screen, some buttons, a keypad and a card slot
+
+> put badge in slot
+[ ICON Credit Union                                    Score: 45  Moves: 110 ]
+Your badge is sucked into the slot.  The ATM whirs and hums.
+
+A message flashes on the screen.
+
+             PLEASE TYPE or INPUT YOUR PIN NUMBER :
+
+> type 1881
+[ ICON Credit Union                                    Score: 50  Moves: 111 ]
+                 The Buttons on the ATM light up.......
+
+> push 1
+[ ICON Credit Union                                    Score: 60  Moves: 112 ]
+A message flashes on the screen.
+
+                   PROCESSING KWICK KASH REQUEST
+                     (Only 1 allowed per day)
+
+     A wad of nice crisp $20 bills comes rolling out of the slot ....
+
+> push 2
+[ ICON Credit Union                                    Score: 60  Moves: 113 ]
+A message flashes on the screen.
+
+           READY TO TRANSFER PAYMENT TO MAXIT CARD ACCOUNT
+                   AVAILABLE CREDIT - $20.00
+
+The ATM seems to be waiting for something.....
+
+> put card in slot
+[ ICON Credit Union                                    Score: 60  Moves: 114 ]
+A message flashes on the screen.
+
+             PLEASE TYPE or INPUT YOUR POSTING NUMBER :
+
+> type 9142
+[ ICON Credit Union                                    Score: 80  Moves: 115 ]
+A message flashes on the screen.
+
+                 MAXIT PAYMENT PROCESSED - THANK YOU
+                   AVAILABLE CREDIT - $1000.00
+
+A message flashes on the screen.
+
+                            CLOSED
+
+   Your Maxit card slides out of the slot
+   Your badge slides out of the slot
+
+> sw
+[ Icon Avenue by the Post Office                       Score: 80  Moves: 116 ]
+Icon Ave stretches away Southwards. The ICON main entrance is North. There is a Post Office to the West.  There is Credit Union to the NorthEast
+
+> s
+[ Icon Avenue by the Cleaners                          Score: 80  Moves: 117 ]
+You are on Icon Avenue. Icon Ave stretches North and South. There is a cleaners to East and a Stationary Store to the West.
+
+> e
+[ Instant Cleaners                                     Score: 80  Moves: 118 ]
+You are in the Instant Cleaners
+   There is an Instant Cleaners Employee behind the counter.
+
+> examine clerk
+[ Instant Cleaners                                     Score: 80  Moves: 119 ]
+The Employee is wearing jeans and a T-shirt.  There is an engraved bracelet on her wrist.  It says TANYA She is wearing a TalkMan, chewing gum and looks bored.
+
+> give stub to tanya
+[ Instant Cleaners                                     Score: 80  Moves: 120 ]
+Tanya finally seems to notice you.  She takes at the claim stub, goes to the back of the shop and comes back with your good suit, all cleaned and wrapped in a plastic bag.
+
+              - That'll be $15.00 - She tells you.
+
+> pay tanya
+[ Instant Cleaners                                     Score: 85  Moves: 121 ]
+Tanya takes your money and gives you your suit.
+
+> w
+[ Icon Avenue by the Cleaners                          Score: 85  Moves: 122 ]
+You are on Icon Avenue. Icon Ave stretches North and South. There is a cleaners to East and a Stationary Store to the West.
+
+> s
+[ Icon Avenue by Megawatt                              Score: 85  Moves: 123 ]
+You are on Icon Avenue. Icon Ave stretches North and South. There is a market to East and the Megawatt Office is to the West.
+
+> w
+[ MegaWatt Office                                      Score: 85  Moves: 124 ]
+You are in the MegaWatt Office.  There is a Customer Service Desk here.
+   This is an Application for new service from Megawatt ( on the desk. )
+   There is a Customer Service Representative sitting at the desk
+
+> get application
+[ MegaWatt Office                                      Score: 85  Moves: 125 ]
+She gives you a New Service Application to complete.  It is the Short Form, so is only 10 pages long.
+
+> e
+[ Icon Avenue by Megawatt                              Score: 85  Moves: 126 ]
+You are on Icon Avenue. Icon Ave stretches North and South. There is a market to East and the Megawatt Office is to the West.
+
+> e
+[ North Market Door                                    Score: 85  Moves: 127 ]
+You are outside by the north door of the GiantBuy Market.
+ There is a little rubber mat on the ground
+
+> step on mat
+[ Market Entrance                                      Score: 85  Moves: 128 ]
+You hear buzzing as you step on the rubber mat.... The door opens and you go in.
+
+You are inside the GiantBuy Market.  There are aisles to the East.  The exit is to the south
+
+> e
+[ Market Aisle                                         Score: 85  Moves: 129 ]
+You are in the Meat Section of the GiantBuy Market
+
+There are more aisles in all directions.
+
+> se
+[ Market Aisle                                         Score: 85  Moves: 130 ]
+You are in the Bakery Section of the GiantBuy Market
+
+> se
+[ Market Aisle                                         Score: 85  Moves: 131 ]
+You are in the Bakery Section of the GiantBuy Market
+
+> se
+[ Market Aisle                                         Score: 85  Moves: 132 ]
+You are in the Deli Section of the GiantBuy Market
+
+> se
+[ Market Aisle                                         Score: 85  Moves: 133 ]
+You are in the Deli Section of the GiantBuy Market
+
+> se
+[ Market Aisle                                         Score: 85  Moves: 134 ]
+You are in the Meat Section of the GiantBuy Market
+
+> se
+[ Market Aisle                                         Score: 85  Moves: 135 ]
+You are in the Cat Food Section of the GiantBuy Market.  There are more aisles
+in all directions.
+   There is a Case of Catfood here.
+
+> get case
+[ Market Aisle                                         Score: 85  Moves: 136 ]
+You pick up the sheena case.
+
+> sw
+[ Check Stand                                          Score: 85  Moves: 137 ]
+The clerk grabs the case of cat food from you and runs it over the bar code reader. - That'll be $42.28 - she tells you
+
+You are at a Check Stand in the GiantBuy Market.  There are aisles in almost
+all directions.  The exit door is to the West
+   There is a GiantBuy Clerk at the checkstand
+
+> examine clerk
+[ Check Stand                                          Score: 85  Moves: 138 ]
+The clerk is wearing her official GiantBuy uniform.  She has a name tag which says WILMA.  She has an apron on. There is a pen in her apron pocket.  She's a hefty one, too. Probably weighs in at around 250! She is chewing gum and looks bored.
+
+> ask wilma for pen
+[ Check Stand                                          Score: 85  Moves: 139 ]
+Wilma considers for a moment, then she says -
+                       Yeah, but be sure to give it back...
+She loans you her pen.
+
+> write check
+[ Check Stand                                          Score: 85  Moves: 140 ]
+The clerk takes your check and looks at it suspiciously. Wilma says - Ya gotta have picture ID an' a credit card to pay by check....
+
+> fill in application
+[ Check Stand                                          Score: 85  Moves: 141 ]
+You use Wilma's pen to fill out the application.  It takes so long that the other customers begin to grumble. Wilma puts the case of cat food under the counter and starts to wait on the next customer.
+
+> show badge to wilma
+[ Check Stand                                          Score: 85  Moves: 142 ]
+She takes your ID Badge and scrutinizes it very closely.  SHe squints at the picture and squints at your face and finally seems satisfied that you are yourself.  She gives your ID back to you.
+
+> show card to wilma
+[ Check Stand                                          Score: 95  Moves: 143 ]
+She takes your Maxit Card, and runs it through a card reader under the counter.  A message appears on the display of the reader.
+
+- Well, OK - I'll take your check this time, but only 'cause you have enough
+  available credit to cover it.  We don't usually take checks here...
+
+As she hands you your cat food, you wonder how GiantBuy stays in business when
+they don't take cash, checks or credit cards........
+
+> give pen to wilma
+[ Check Stand                                          Score: 95  Moves: 144 ]
+You give the pen back to Wilma.
+
+> w
+[ Market Exit                                          Score: 95  Moves: 145 ]
+You are outside by the center door of the GiantBuy Market.
+ There is a rubber mat on the other side of the door.
+
+> w
+[ Icon Avenue by the Drug Store                        Score: 95  Moves: 146 ]
+You are on Icon Avenue. Icon Ave stretches North and South. There is a market to East and a SaveLess Store to the West.
+
+> w
+[ SaveLess Drugs                                       Score: 95  Moves: 147 ]
+You are inside the SaveLess Drug Store.  The entire place smells like a mixture
+of cheap perfume and popcorn.  There is a counter at the back of the store.
+   There is a SaveLess Clerk behind the counter
+
+> examine clerk
+[ SaveLess Drugs                                       Score: 95  Moves: 148 ]
+The clerk is wearing her official SaveLess white pharmacy coat. She has her nam embroidered on the pocket.  It says IRMA She is popping pills, chewing gum and looks bored.
+
+> give bill to irma
+[ SaveLess Drugs                                       Score: 95  Moves: 149 ]
+Irma takes the bill, looks at you expectantly and pops a few more pills.
+
+> give money to irma
+[ Icon Avenue by the Drug Store                       Score: 100  Moves: 150 ]
+Irma takes your money and marks the bill paid with a Z-Stamper, and gives you a receipt.  She pops a few more pills into her mouth.
+
+            - You better be sure to take your receipt back to
+              Megawatt. so they don't turn off your service -  She remarks
+
+As you leave, you see a trap door open between the drug store and the Megawatt office.  Irma hands your paid bill through the trap door to Ms Wilson
+
+You are on Icon Avenue. Icon Ave stretches North and South. There is a market to East and a SaveLess Store to the West.
+
+> n
+[ Icon Avenue by Megawatt                             Score: 100  Moves: 151 ]
+You are on Icon Avenue. Icon Ave stretches North and South. There is a market to East and the Megawatt Office is to the West.
+
+> w
+[ MegaWatt Office                                     Score: 100  Moves: 152 ]
+You are in the MegaWatt Office.  There is a Customer Service Desk here.
+   There is a Customer Service Representative sitting at the desk
+
+> examine clerk
+[ MegaWatt Office                                     Score: 100  Moves: 153 ]
+The Customer Service Representative is wearing her official MegaWatt brown suit There is a name plate on her desk.  It says Ms. WILSON She is chewing gum and looks bored.
+
+> give receipt to wilson
+[ MegaWatt Office                                     Score: 105  Moves: 154 ]
+Ms Wilson takes the receipt, matches it with the Z-Stamped Bill and turns to her computer keyboard.  She punches in your receipt number and tells you that the shut-off has been cancelled.
+
+> give application to wilson
+[ MegaWatt Office                                     Score: 106  Moves: 155 ]
+Ms Wilson takes the New Service Application and turns to her computer keyboard. After punching in your name, account number, your mother's maiden name, your address, date of birth  and sexual preference, she looks at the screen and tells you that you can't apply for new service because you already have a current account which is scheduled to be turned off this afternoon.
+
+       (But you do get 1 point for being devious.......)
+
+> e
+[ Icon Avenue by Megawatt                             Score: 106  Moves: 156 ]
+You are on Icon Avenue. Icon Ave stretches North and South. There is a market to East and the Megawatt Office is to the West.
+
+> s
+[ Icon Avenue by the Drug Store                       Score: 106  Moves: 157 ]
+You are on Icon Avenue. Icon Ave stretches North and South. There is a market to East and a SaveLess Store to the West.
+
+> s
+[ Icon Avenue by the S & L                            Score: 106  Moves: 158 ]
+You are on Icon Avenue.  Icon Ave stretches Northward. There is a market to East and a Savings & Loan to the West. Benito Street is to the South
+
+> s
+[ Benito Street & Icon Avenue                         Score: 106  Moves: 159 ]
+You are at the corner of Benito & Icon Avenue.  Icon Ave stretches Northward. There is a busy intersection to the west.
+
+> e
+[ Benito Street by your house                         Score: 106  Moves: 160 ]
+You are on an East/West street in front of your driveway.  A busy intersection blocks your way to the east.  Your apartment is to the South
+
+> s
+[ Driveway                                            Score: 106  Moves: 161 ]
+You are in the Driveway in front of your garage apartment.  The street is to
+the north
+   Your Landlord is here.
+
+> talk to landlord
+[ Driveway                                            Score: 106  Moves: 162 ]
+Say, A messenger was up delivering something at your place a little while ago. Something for your vacation, eh?
+
+> s
+[ Living Room                                         Score: 106  Moves: 163 ]
+You are in the living room of your apartment.  There is a couch here and
+several tables.  To the west is the Kitchen and your bedroom is to the South.
+The front door is to the North.  There is a letter slot on the front door.
+   There is an airline ticket here
+   There is a TV here.
+   There is a remote control here. ( on the coffee table. )
+
+> w
+[ Kitchen                                             Score: 106  Moves: 164 ]
+This is your kitchen.  The door to the living room is to the East.
+   There is a Snapshot of Aunt Edna on the bulletin board.
+   There is a bulletin Board on the wall
+   There is a PostIt Note on the bulletin board.
+   There is a note tacked to the bulletin board.
+   There are cupboards lining the wall
+   There is an electric can opener here
+   There is an old white refrigerator here
+   Your cat, Klaus, is here.
+
+> open cupboard
+[ Kitchen                                             Score: 106  Moves: 165 ]
+The cupboard is already open.
+
+> put catfood in cupboard
+[ Kitchen                                             Score: 106  Moves: 166 ]
+You place the catfood in the cupboard.
+
+> e
+[ Living Room                                         Score: 106  Moves: 167 ]
+You are in the living room of your apartment.  There is a couch here and
+several tables.  To the west is the Kitchen and your bedroom is to the South.
+The front door is to the North.  There is a letter slot on the front door.
+   There is an airline ticket here
+   There is a TV here.
+   There is a remote control here. ( on the coffee table. )
+
+> get ticket
+[ Living Room                                         Score: 106  Moves: 168 ]
+You pick up the airline ticket.
+
+> s
+[ Bedroom                                             Score: 106  Moves: 169 ]
+This is your bedroom.  There are doors to the North and West.
+There is an unmade bed here, and a desk
+   There is a closet on the East Wall
+   There is a suitcase here
+      There is a secret pocket in the suitcase
+      There are some clothes here
+   There mirror attached to the closet door
+   There is a wooden dresser here
+   Your personal computer sits on the desk
+
+> open pocket
+[ Bedroom                                             Score: 106  Moves: 170 ]
+You have opened the pocket.
+
+> put stamper in pocket
+[ Bedroom                                             Score: 106  Moves: 171 ]
+You place the stamper in the pocket.
+
+> close pocket
+[ Bedroom                                             Score: 106  Moves: 172 ]
+You have closed the pocket.
+
+> wear suit
+[ Bedroom                                             Score: 106  Moves: 173 ]
+You drop everything you are carrying and try on the suit You put on the suit.
+
+> close suitcase
+[ Bedroom                                             Score: 106  Moves: 174 ]
+You have closed the suitcase.
+
+> get all
+[ Bedroom                                             Score: 106  Moves: 175 ]
+You pick up the leather bag.
+You pick up the your wallet.
+You pick up the maxit card.
+You pick up the icon badge.
+You pick up the sealed envelope.
+You pick up the maxit statement.
+You pick up the gameshow letter.
+You pick up the your money.
+You pick up the new suitcase.
+You pick up the garlic smusher.
+You pick up the itty-bitty crowbar.
+You pick up the rubbisher stamps.
+You pick up the airline ticket.
+
+> inventory
+[ Bedroom                                             Score: 106  Moves: 176 ]
+You're carrying:
+   leather bag
+      There is a checkbook here
+   your wallet
+   maxit card
+   icon badge
+   sealed envelope
+   maxit statement
+   gameshow letter
+   your money
+   new suitcase
+   garlic smusher
+   itty-bitty crowbar
+   rubbisher stamps
+   airline ticket
+You're wearing:
+   good suit
+   wafer-stompers boots
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 177 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 178 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 179 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 180 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 181 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 182 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 183 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 184 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 185 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 186 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 187 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 188 ]
+Time passes...
+
+> wait
+[ Bedroom                                             Score: 106  Moves: 189 ]
+You hear a car pull up in your driveway. Time passes...
+
+> n
+[ Living Room                                         Score: 106  Moves: 190 ]
+You are in the living room of your apartment.  There is a couch here and
+several tables.  To the west is the Kitchen and your bedroom is to the South.
+The front door is to the North.  There is a letter slot on the front door.
+   There is a TV here.
+   There is a remote control here. ( on the coffee table. )
+
+> n
+[ Driveway                                            Score: 106  Moves: 191 ]
+You are in the Driveway in front of your garage apartment.  The street is to
+the north
+   There is a limousine parked in the driveway
+   Your Landlord is here.
+   There is a chauffeur standing beside the limousine
+
+> enter limo
+The chauffeur helps you with your luggage and holds the door open.  Phredd and Ethel come out to say goodbye.  Ethel hugs you and gives you a big wet kiss. Phredd shakes your hand and wishes you good luck.
+
+You climb into the limo, lean back and enjoy the luxury........
+
+[Press any key...]
+
+[ Curbside at SJC                                     Score: 116  Moves: 192 ]
+Before you know it, you are pulling up in front of the airport.
+
+The chauffeur holds the door for you as your climb and out, puts your luggage down next to the SkyCAAp desk.  He tips his cap, winks and drives off
+
+You are outside the airport in San Jose.  Cars are driving up and dropping off
+passengers, while others pick up friends or relatives.  People are surging in
+and out of the doors to the West.
+   There is a suitcase here
+   There is a AAllied AAir Sky-CAAp standing by his desk
+   There is a homeless beggar here.
+
+> look
+[ Curbside at SJC                                     Score: 116  Moves: 193 ]
+You are outside the airport in San Jose.  Cars are driving up and dropping off
+passengers, while others pick up friends or relatives.  People are surging in
+and out of the doors to the West.
+   There is a suitcase here
+   There is a AAllied AAir Sky-CAAp standing by his desk
+   There is a homeless beggar here.
+
+> talk to beggar
+
+[ Curbside at SJC                                     Score: 121  Moves: 194 ]
+The beggar tells you how he used to be a high powered programmer in Silicon Valley, but when the bottom fell out of the micro-processor industry, he was laid off.
+
+To try to make ends meet, he decided to go into business for himself.  He got a program called AGT (and AGT BIG) and started to write Shareware Text games. He even won the Annual Adventure Game Writing Contest sponsored by Softworks (the makers of AGT and AGT BIG).
+
+BUT....
+
+Even though his games were really popular, and he only asked people to send him
+a small amount of money if they liked his games....
+                                    ......no one ever sent him the lousy $5.00!
+
+You feel so sorry for him that you put some money in his Disk Box and make a
+solemn promise to always send money for Shareware from now on !
+              (Like starting now - with this very game!!!)
+
+> give suitcase to skycaap
+[ Curbside at SJC                                     Score: 126  Moves: 195 ]
+You give your suitcase to the Sky-CAAp.  He looks at your ticket and attaches an LAX tag to your suitcase and a baggage claim stub to your ticket. He puts your suitcase down a chute
+
+- Your flight number is 2482-L - He tells you - Be sure to check the monitor for your gate assignment -
+
+You thank him and tip him $5.00
+
+> w
+[ Airport Lobby                                       Score: 126  Moves: 196 ]
+This is the entrance lobby to San Jose Airport.  There are Baggage Claim areas to the North and South.  An escalator leads up to the Departures Desks.
+
+> n
+[ North Baggage Claim                                 Score: 126  Moves: 197 ]
+This is Baggage Claim Area 1.  There are lots of people here, grouped around the baggage carousels.  There is an alcove to the Southwest.
+
+> sw
+[ Alcove                                              Score: 126  Moves: 198 ]
+This is a little alcove between the Baggage Claim areas.  It is remarkably
+quiet here.  There is an elevator here, with a sign on the door.
+   There is an AATM here.
+
+> examine aatm
+[ Alcove                                              Score: 126  Moves: 199 ]
+There is a message on the screen:
+
+             Welcome to AAlied AAirline Frequent Flyer ProgrAAm
+
+If you would like to enroll in the  AAlied  AAirline  Frequent Flyer ProgrAAm and fly your wAAy to free trips AAnd other benefits, simply insert a mAAjor credit cAArd in the slot and press Button 1.
+
+This is an AATM machine.  It looks at lot like an ATM. It has a screen, some buttons, and a card slot.
+
+> put card in slot
+[ Alcove                                              Score: 126  Moves: 200 ]
+     Your card slides into the slot
+
+> push 1
+[ Alcove                                              Score: 126  Moves: 201 ]
+Your Maxit card emerges from the slot, followed by your very own AAirPAAss
+
+A message flashes on the screen.
+
+             Welcome to AAlied AAirline Frequent Flyer ProgrAAm
+
+You AAre now AA member if the AAlied AAirline Frequent Flyer ProgrAAm AAnd your AAirPAAss AAccount hAAs been credited with AA 500 mile Bonus
+
+         Be sure to hAAve your AAirPAAss AActivAAted before your flight.
+
+      To record your AAirPAAss miles simply  put your AAirPAAss in the slot
+      of AAny AATM AAnd then insert your BoAArding PAAss Stub.
+                Push Button 2 to record your mileAAge
+
+      To clAAim AA free trAAvel certificAAte, simply insert your AAirpAAss
+                             AAnd Push Button 3
+
+> ne
+[ North Baggage Claim                                 Score: 126  Moves: 202 ]
+This is Baggage Claim Area 1.  There are lots of people here, grouped around the baggage carousels.  There is an alcove to the Southwest.
+
+> s
+[ Airport Lobby                                       Score: 126  Moves: 203 ]
+This is the entrance lobby to San Jose Airport.  There are Baggage Claim areas to the North and South.  An escalator leads up to the Departures Desks.
+
+> u
+[ Upper Lobby                                         Score: 126  Moves: 204 ]
+You have arrived in the upper lobby of the airport.  The Departure Desks are
+to the Southwest.  Security is to Northwest.  A hallway leads to the East
+An escalator leads down to the Lower Lobby.
+   There is a monitor here.
+
+> read monitor
+[ Upper Lobby                                         Score: 126  Moves: 205 ]
+              FLT     GATE      DEST             ETD        STATUS
+             -----    ----      -----------    -------      ------
+             8438G     A8       JFK             2:00 PM     DEPARTED
+             4244T     A1       ONT             2:10 PM     ON TIME
+             2482L     A4       LAX             2:45 PM     CANCELLED
+             9937Q     A3       ORD             3:00 PM     ON TIME
+             1212S     A9       YVR             3:05 PM     ON TIME
+
+> sw
+[ Departures Lobby                                    Score: 126  Moves: 206 ]
+You are in the AAlied AAirlines Departures Lobby.  There is a long counter here
+with lots of stations.
+   There are about a kazillion people here, waiting in line.
+   There is a uniformed Lobby AAttendAAnt here.
+
+> talk to stu
+[ Departures Lobby                                    Score: 126  Moves: 207 ]
+The AAttendAAnt asks to see your ticket.
+
+> show ticket to saandi
+[ Departures Lobby                                    Score: 126  Moves: 208 ]
+She takes your ticket and looks at it
+
+     - Oh, DeAAr, Your flight hAAs been cAAncelled.  You will hAAve to
+       rebook your ticket.  The Desk AAtendAAnt cAAn do thAAT for you AAt
+       the ticket desk. -
+
+She gives your ticket back and gestures towards the line of people.
+
+> join line
+[ Departures Lobby                                    Score: 126  Moves: 209 ]
+You join the line.  There are about a zillion people in line in front of you.
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 210 ]
+You wait in line.
+Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 211 ]
+You wait in line.
+Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 212 ]
+You wait in line.
+Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 213 ]
+You wait for what seems like hours, but finally there are only 10 people in front of you. Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 214 ]
+Station 10 closes.
+The line moves, but there are still 9 people in front of you. Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 215 ]
+Station 9 closes.
+The line moves, but there are still 8 people in front of you. Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 216 ]
+Station 8 closes.
+The line moves, but there are still 7 people in front of you. Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 217 ]
+Station 7 closes.
+The line moves, but there are still 6 people in front of you. Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 218 ]
+Station 6 closes.
+The line moves, but there are still 5 people in front of you. Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 219 ]
+Station 5 closes.
+The line moves, but there are still 4 people in front of you. Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 220 ]
+Station 4 closes.
+The line moves, but there are still 3 people in front of you. Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 221 ]
+Station 3 closes.
+The line moves, but there are still 2 people in front of you. Time passes...
+
+> wait
+[ Departures Lobby                                    Score: 126  Moves: 222 ]
+Station 2 closes.
+The line moves, there's only 1 person in front of you. Time passes...
+
+> wait
+[ Check-In Desks                                      Score: 126  Moves: 223 ]
+You are have finally gotten to the Check-In counter.
+
+You are standing by the Check-In Counter.
+   There is a uniformed Desk AAttendAAnt here.
+
+> talk to maandi
+[ Check-In Desks                                      Score: 126  Moves: 224 ]
+The AAttendAAnt asks to see your ticket.
+
+> show ticket to maandi
+She takes your ticket
+
+     - Oh, DeAAr, Your flight hAAs been cAAncelled.  We will hAAve to rebook
+       your ticket.
+
+She starts punching buttons on her desk terminal.
+   - No, ......
+
+           She punches more buttons.
+                   - No, ......
+
+                         She punches more buttons.
+                                - No, ......
+
+                                 She punches more buttons.
+                                         - Yes !!
+
+She punches one more button and a machine spits out a boarding pass.
+
+[Press any key...]
+
+[ Check-In Desks                                      Score: 136  Moves: 225 ]
+    - Here we go... We've rebooked you through SLC, with AA stopover
+      in PHX, AArriving in LAX AAt 9:00 PM tonight...  Your departure
+      gate is A6...
+
+UnfortunAAtely, I couldn't get you in first clAAss... so here's AA guest membership in the OAAsis Club, to mAAke up for it.
+
+She hands you a ticket and membership card.
+
+                       - AAnd thAAnk you for flying AAlied
+
+> ne
+[ Check-In Desks                                      Score: 136  Moves: 226 ]
+As you start to leave the desk, MAAndi asks you ..
+
+       - Would you like me to AActivAAte your AAirpAAss, todAAy ?
+
+> give paass to maandi
+[ Check-In Desks                                      Score: 146  Moves: 227 ]
+She takes your AAirpAAss and runs it through a card reader.
+
+       - There, now AAll you hAAve to do is put the AAirpAAss in AAny
+         AATM, deposit your boAArding stubs AAnd your mileAAge will be
+         credited to your AAccount.
+
+She returns the AAirpAAss to you.
+
+> ne
+[ Upper Lobby                                         Score: 146  Moves: 228 ]
+You have arrived in the upper lobby of the airport.  The Departure Desks are
+to the Southwest.  Security is to Northwest.  A hallway leads to the East
+An escalator leads down to the Lower Lobby.
+   There is a monitor here.
+
+> e
+[ Parking Lot                                         Score: 146  Moves: 229 ]
+This is the second level of the airport parking lot.  Cars are pulling up to
+the loading zone in front of you to drop off and pickup passengers. There is a
+door to the West.
+   There is an ashtray here.
+   This is a wad of crumpled paper ( in the ashtray )
+
+> examine paper
+[ Parking Lot                                         Score: 151  Moves: 230 ]
+This is a Diagram or a map of some kind.  It appears that someone was using it as scratch paper for some math calculations.
+
+                                 2
+IF A = 1 and B = 2 then        A^/B*29
+                               -------  = ?????
+                                  pi               is written in one corner.
+
+> read paper
+
+                                    C
+                                    O
+                                    |
+               D  20                O                 O   E          ORD
+                   \                |                /               ---
+                     19             O              O
+                      \             |             /
+                        O           O           O
+                         \          |          /
+                           O        O        O
+                             \    / | \    /
+                              \  O  |  O  /
+                               \/   |   \/               A = 1
+                               ()---O---()               B = 2
+                                \   |   /
+                                  \ | /
+               A  O-----O-----------O------------O-----O  B
+
+[Press any key...]
+
+[ Parking Lot                                         Score: 151  Moves: 231 ]
+This is the second level of the airport parking lot.  Cars are pulling up to
+the loading zone in front of you to drop off and pickup passengers. There is a
+door to the West.
+   There is an ashtray here.
+   This is a diagram or map of some kind.
+
+> get paper
+[ Parking Lot                                         Score: 151  Moves: 232 ]
+You pick up the wrinkled paper.
+
+> w
+[ Upper Lobby                                         Score: 151  Moves: 233 ]
+You have arrived in the upper lobby of the airport.  The Departure Desks are
+to the Southwest.  Security is to Northwest.  A hallway leads to the East
+An escalator leads down to the Lower Lobby.
+   There is a monitor here.
+
+> nw
+[ Security                                            Score: 151  Moves: 234 ]
+This is the security checkpoint.  Only ticketed passengers can proceed past the
+gate.  There is an X-ray machine here and a metal detector gate.  The upper
+lobby is to the Southeast and the check-in desk is to the South.
+   There is a security agent standing by the gate
+
+> show ticket to agent
+[ Main Concourse                                      Score: 151  Moves: 235 ]
+He checks your ticket and returns it. After inspecting your bag, he lets you through the gate
+
+You are in the main concourse of the airport.  Gate A6 is to the south and A7
+to the north.  The concourse is very crowded, with people hurrying back and
+forth to various gates.  Security is Southeast.
+   There is a door here.
+
+> examine door
+[ Main Concourse                                      Score: 151  Moves: 236 ]
+                     0
+                   --|--
+                    /_\
+                    | |
+
+> open door
+[ Main Concourse                                      Score: 151  Moves: 237 ]
+You have opened the door.
+
+> in
+[ Women's Restroom                                    Score: 151  Moves: 238 ]
+This is the women's room.  There are lots of women here, some putting on
+makeup, some combing their hair and some using the facilities.  While you
+are here, you do all of the above.
+   There is a nose hair puller here ( on one of the sinks. )
+
+> get puller
+[ Women's Restroom                                    Score: 151  Moves: 239 ]
+You pick up the nosehair puller.
+
+> out
+[ Main Concourse                                      Score: 151  Moves: 240 ]
+You are in the main concourse of the airport.  Gate A6 is to the south and A7
+to the north.  The concourse is very crowded, with people hurrying back and
+forth to various gates.  Security is Southeast.
+   There is a door here.
+
+> n
+[ Gate A7                                             Score: 151  Moves: 241 ]
+After pushing your way through the surging crowd, you finally arrive at the Gate.  Business men surround the Boarding desk trying to upgrade to first class The concourse extends North and South from here. There is a sign above the desk announcing the current flight.
+
+> n
+[ Gate A8                                             Score: 151  Moves: 242 ]
+After pushing your way through the surging crowd, you finally arrive at the Gate.  Business men surround the Boarding desk trying to upgrade to first class The concourse extends North and South from here. There is a sign above the desk announcing the current flight. There is a departure lounge to the west.
+
+> w
+[ Departure Lounge                                    Score: 151  Moves: 243 ]
+You sit down in the departure lounge and wait for your flight to be called.
+   There is a passenger sitting here, reading a book and laughing
+
+> examine passenger
+[ Departure Lounge                                    Score: 151  Moves: 244 ]
+The man is reading a collection of Douglas Adams stories.  He is laughing so hard that he is crying..
+
+He wipes his eyes and tells you -
+         - This guy is really funny !!  He says here that the best place
+           for an alien to hide on Earth is in New York, as a cabdriver...
+           Like nobody expects a cab driver in New York to know where he's
+           going or to speak English.... Heh.Heh.Hah..Hah...Hahhhh
+
+The man dissolves in another fit of hilarity.
+
+> wait
+[ Departure Lounge                                    Score: 151  Moves: 245 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 151  Moves: 246 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 151  Moves: 247 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 151  Moves: 248 ]
+Time passes...
+
+> wait
+Your flight is finally called.....
+
+You proceed down the jetway, board your flight and find your seAAt.
+
+[Press any key...]
+
+[ Your Seat in the plAAne                             Score: 151  Moves: 249 ]
+Your seAAt is located in the rear of the plane.  You put your bag under the seAAt in front of you and get settled.  The rest of the passengers slowly board the plane.. Soon everyone is seated and a Flight AAttendAAnt appears in the AAisle, ready to give her pre-flight safety lecture.
+
+   - AAll cAArry on luggAAge should be sAAfely stowed beneAAth the seAAt in
+     front of you or in AAn overheAAd compAArtment.  PleAAse be sure thAAt
+     your seAAt belt is securely fAAstened,  your trAAy tAAble is closed AAnd
+     locked AAnd thAAt your seAAt bAAck is in AAn upright position...
+
+       (You wonder if AAll of these girls leAArn how to tAAlk thAAt wAAy
+           in AAlied AAirlines school..)
+
+As she drones on about little yellow mAAsks, you drift off to sleep...zzzzzz Time passes... zzzzzzzzzzzzzzzzzzzzzz
+
+         VVvvvvvvvvvvvvRRRRRRRRRrrrrrMM
+         Shake, rattle, creak, rumble, groan.................
+
+The noise of the tAAke-off wakes you up -
+          (No, it's only the guy in the next seAAt snoring..)
+
+You are sitting in your seAAt in the plane.  A large man is asleep in the seAAt next to you.  His snoring is deafening.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+
+> open pocket
+[ Your Seat in the plAAne                             Score: 151  Moves: 250 ]
+You have opened the pocket.
+Inside, you see the following:
+   There is an AAirline mAAgAAzine here
+   There is a sicksAAck here
+   There is some seatback lint here. ( in the bottom of the )
+
+> examine pocket
+[ Your Seat in the plAAne                             Score: 151  Moves: 251 ]
+This is your usual seatback pocket, full of disgusting stuff.  The upholstery
+fabric has little AAs cunningly woven into it.
+Which contains:
+   There is an AAirline mAAgAAzine here
+   There is a sicksAAck here
+   There is some seatback lint here. ( in the bottom of the )
+
+> read maagaazine
+[ Your Seat in the plAAne                             Score: 151  Moves: 252 ]
+You start to read an article about the OAAsis Club, but it is so boring that your doze off.......
+
+All you remember is something about rebooking tickets there ....
+
+> get sicksaack
+[ Your Seat in the plAAne                             Score: 151  Moves: 253 ]
+You pick up the unused sicksaack.
+
+> get lint
+[ Your Seat in the plAAne                             Score: 151  Moves: 254 ]
+You pick up the seat lint.
+
+> read maagaazine
+[ Your Seat in the plAAne                             Score: 151  Moves: 255 ]
+You start to read an article about economy vacations in Lompoc, but it is so
+boring that you doze off...........
+
+All you remember is something about the Flower Seed Festival.......
+
+> read maagaazine
+[ Your Seat in the plAAne                             Score: 151  Moves: 256 ]
+You start to read an AArticle about travel tips, but it is so boring that you
+drop off to sleep.......................
+
+All you remember is something about taking the underground railroad in Atlanta or was that in Uncle Tom's Cabin.......
+
+Time passes...
+You wake up, yawn and stretch....
+
+Boy, you must have been really tired, because even the buzz saw in the seAAt next to you didn't wake you.  As you come back to reality, you realize that the captain is making an announcement....
+
+     - So, we should be landing in Dallas in about 20 minutes -
+
+       Dallas  ???  You were supposed to be going to Los Angeles !!!!
+
+> push 2
+[ Your Seat in the plAAne                             Score: 151  Moves: 257 ]
+A Flight AAttendAAnt appears by your seAAt.
+
+> talk to stu
+CAAndi explains to you that the plane couldn't land in Salt Lake City because
+a freak snow storm had blown in off the mountains, so you diverted to Fresno,
+but it was socked in with unseasonable tulle fog.  Then, the captain decided
+to go ahead with the stopover in Phoenix, but due to a mixup in scheduling,
+the Phoenix AAirport was being used for the Annual Iguana Races, so he was
+forced to try for Alburquerque, .............
+
+          - But, the Ground AAttendAAnt in DAAllAAs will be glAAd to
+            rebook your flight for you -
+
+                     REBOOK ??!!?? NOT AGAIN !!!
+
+She trots off down the aaisle to prepare for landing.
+
+[Press any key...]
+
+The CAAptain comes on the PAA to tell everyone to prepare for landing and then
+arrival.  Before you know it, the plane is parked at the gate and you are
+being carried along in a stream of passengers heading up the jetway....
+          --- HIT ANY KEY ---
+
+[ AArrival Lounge                                     Score: 151  Moves: 258 ]
+This is an AArrival Lounge at DFW.  There is a rebooking desk to the east
+
+> e
+[ Gate C35                                            Score: 151  Moves: 259 ]
+This is Gate C35 at DFW.  The concourse is to the south.
+There is a rebooking desk here.
+   There are about a kazillion people here, waiting in line.
+   A uniformed Ground AAttendAAnt is behind the desk
+
+> s
+[ East Concourse by Gate C35                          Score: 151  Moves: 260 ]
+This is the East Concourse in the AAlied AAirlines terminal at DFW. It stretches off to the east and west as far as the eye can see. The concourse is crowded.  People are hurrying back and forth to various gates. There is a Gate to the north.
+
+> e
+[ East Concourse                                      Score: 151  Moves: 261 ]
+This is the East Concourse in the AAlied AAirlines terminal at DFW. It stretches off to the west as far as the eye can see.  The concourse is very crowded.  People are hurrying back and forth to various gates. There are Gates to the north and east and an alcove to the south
+
+> s
+[ Alcove                                              Score: 151  Moves: 262 ]
+This is a quiet alcove off of the East Concourse at DFW. There are a few people
+here trying to sleep in little orange plastic chairs.
+   There is an AATM here.
+
+> put paass in slot
+[ Alcove                                              Score: 151  Moves: 263 ]
+     Your paass slides into the slot
+
+> put stub in slot
+[ Alcove                                              Score: 151  Moves: 264 ]
+     Your stub slides into the slot
+
+> push 2
+[ Alcove                                              Score: 151  Moves: 265 ]
+A message flashes on the screen.
+
+              You have a total of 2500 AAirPAAss miles.
+
+     Your AAirPAAss slides out of the slot
+
+> open bag
+[ Alcove                                              Score: 151  Moves: 266 ]
+You have opened the bag.
+Inside, you see the following:
+   your wallet
+   maxit card
+   full checkbook
+   icon badge
+   sealed envelope
+   maxit statement
+   gameshow letter
+   your money
+   wrinkled diagram
+   nosehair puller
+   garlic smusher
+   itty-bitty crowbar
+   rubbisher stamps
+   rebooked ticket
+   oaasis caard
+
+> n
+[ East Concourse                                      Score: 151  Moves: 267 ]
+This is the East Concourse in the AAlied AAirlines terminal at DFW. It stretches off to the west as far as the eye can see.  The concourse is very crowded.  People are hurrying back and forth to various gates. There are Gates to the north and east and an alcove to the south
+
+> w
+[ East Concourse by Gate C35                          Score: 151  Moves: 268 ]
+This is the East Concourse in the AAlied AAirlines terminal at DFW. It stretches off to the east and west as far as the eye can see. The concourse is crowded.  People are hurrying back and forth to various gates. There is a Gate to the north.
+
+> w
+[ East End of Moving sidewalk                         Score: 151  Moves: 269 ]
+This is the East Concourse in the AAlied AAirlines terminal at DFW. It stretches off to the east and west as far as the eye can see. The concourse is crowded.  People are hurrying back and forth to various gates. There is a moving sidewalk to the west.
+
+> w
+[ On the moving sidewalk                              Score: 151  Moves: 270 ]
+You are on a moving sidewalk going west.  There are sign which advise you to
+                           STAND RIGHT and WALK LEFT
+
+> walk left
+[ On the moving sidewalk                              Score: 151  Moves: 271 ]
+You are on a moving sidewalk going west.  There are sign which advise you to
+                           STAND RIGHT and WALK LEFT
+You are standing on the right side of the moving sidewalk.
+You slide by the passengers walking along the concourse
+You move to left and start walking.
+
+> walk left
+[ On the moving sidewalk                              Score: 151  Moves: 272 ]
+You are on a moving sidewalk going west.  There are sign which advise you to
+                           STAND RIGHT and WALK LEFT
+You are walking on the left side of the moving sidewalk.
+You whiz by the passengers walking along the concourse
+
+> walk left
+[ On the moving sidewalk                              Score: 151  Moves: 273 ]
+You are on a moving sidewalk going west.  There are sign which advise you to
+                           STAND RIGHT and WALK LEFT
+You are walking on the left side of the moving sidewalk.
+You whiz by the passengers walking along the concourse
+
+> walk left
+[ On the moving sidewalk                              Score: 151  Moves: 274 ]
+You are on a moving sidewalk going west.  There are sign which advise you to
+                           STAND RIGHT and WALK LEFT
+You are walking on the left side of the moving sidewalk.
+You whiz by the passengers walking along the concourse
+
+> walk left
+[ Intersection                                        Score: 151  Moves: 275 ]
+You are at an intersection between the two sections of the moving sidewalk. There are moving sidewalks to the east and west.
+
+> sw
+[ Beside the Moving Sidewalk                          Score: 151  Moves: 276 ]
+A moving sidewalk whirrs beside you.  The intersection is to the northeast. There is a door here, with a slot next to it.  The door has a pAAlm tree on it.
+
+> put caard in slot
+[ OAAsis Lobby                                        Score: 151  Moves: 277 ]
+     Your caard slides into the slot
+
+The door to the OAAsis club opens and you go in.  It isn't until the door closes behind you that you realize that your CAArd didn't come back to you.
+
+You are in the lobby of the OAAsis club.  Soft music is barely audible and
+the lighting is subdued.  The atmosphere here is very relaxed, especially
+in contrast to the hustle and bustle of the rest of the airport.  There
+are doorways leading east and southeast.  The exit door is to the north.
+There is a reception desk here
+   There is a monitor here.
+   A uniformed OAAsis AAttendAAnt is behind the desk
+
+> talk to stu
+[ OAAsis Lobby                                        Score: 151  Moves: 278 ]
+The AAttendAAnt asks to see your ticket.
+
+> show ticket to aandi
+She takes your ticket
+
+     - Oh, DeAAr, You've missed AAll your connections !!
+       We will hAAve to rebook your ticket.
+
+She starts punching buttons on her desk terminal.
+   - No, ......
+
+           She punches more buttons.
+                   - No, ......
+
+                         She punches more buttons.
+                                - No, ......
+
+                                 She punches more buttons.
+                                         - Yes !!
+
+She punches one more button and a machine spits out a boarding pass.
+
+[Press any key...]
+
+[ OAAsis Lobby                                        Score: 161  Moves: 279 ]
+    - Here we go... It wAAsn't eAAsy but, we've rebooked your ticket.
+
+You go from DFW to ATL, from ATL to ORD, from ORD to LGA, from LGA by tAAXi to EWR, and from EWR to LAX !!
+
+      You should AArrive AAt LAX sometime Monday morning ........
+
+      Your depAArture gAAte is C25..
+
+She hands you a ticket which is about the size of War and Peace
+
+                                    - AAnd thAAnk you for flying AAlied
+
+> e
+[ OAAsis Reading Room                                 Score: 161  Moves: 280 ]
+This is the Reading Room of the OAAsis club.  Soft music is barely audible
+and the lighting is subdued.  There are several groupings of easy chairs
+and tables here. The atmosphere here is very relaxed, especially in contrast
+to the hustle and bustle of the rest of the airport.  There are doorways
+leading west and south.
+   There is a group of happy passengers sitting here, playing a trivia game
+
+> s
+[ Cocktail Lounge                                     Score: 161  Moves: 281 ]
+This is the Cocktail Lounge of the OAAsis club.  Soft music is barely audible
+and the lighting is subdued.  There are several groupings of bar chairs and
+tables here. The atmosphere here is very relaxed, especially in contrast to
+the hustle and bustle of the rest of the airport.  There are doorways leading
+north and northwest.  There is a bar here.
+   There is a number of businessmen here, on the way to a trade show.
+   A uniformed OAAsis BAArtender is behind the bar.
+
+> order drink
+[ Cocktail Lounge                                     Score: 161  Moves: 282 ]
+You order a drink from MAAx.  He brings you an OAAsis Special.
+
+> drink cocktail
+[ Cocktail Lounge                                     Score: 166  Moves: 283 ]
+You toss off the cocktail in one gulp !!!     Thanks, you needed that !
+
+> n
+[ OAAsis Reading Room                                 Score: 166  Moves: 284 ]
+This is the Reading Room of the OAAsis club.  Soft music is barely audible
+and the lighting is subdued.  There are several groupings of easy chairs
+and tables here. The atmosphere here is very relaxed, especially in contrast
+to the hustle and bustle of the rest of the airport.  There are doorways
+leading west and south.
+   There is a little purple thing here.
+
+> w
+[ OAAsis Lobby                                        Score: 166  Moves: 285 ]
+You are in the lobby of the OAAsis club.  Soft music is barely audible and
+the lighting is subdued.  The atmosphere here is very relaxed, especially
+in contrast to the hustle and bustle of the rest of the airport.  There
+are doorways leading east and southeast.  The exit door is to the north.
+There is a reception desk here
+   There is a monitor here.
+   A uniformed OAAsis AAttendAAnt is behind the desk
+
+> e
+[ OAAsis Reading Room                                 Score: 166  Moves: 286 ]
+This is the Reading Room of the OAAsis club.  Soft music is barely audible
+and the lighting is subdued.  There are several groupings of easy chairs
+and tables here. The atmosphere here is very relaxed, especially in contrast
+to the hustle and bustle of the rest of the airport.  There are doorways
+leading west and south.
+   There is a little purple thing here.
+
+> get purple thing
+[ OAAsis Reading Room                                 Score: 166  Moves: 287 ]
+You pick up the purple thing.
+
+> examine thing
+[ OAAsis Reading Room                                 Score: 166  Moves: 288 ]
+This looks like a piece from a Trivia Chase game......but
+
+> examine thing
+[ OAAsis Reading Room                                 Score: 186  Moves: 289 ]
+This looks like a piece from a Trivia Chase game......but
+
+.......... the more you look at it the more it looks like a piece of 60's
+nostalgia.  You know ....
+                        Drop-out and Tune-in...
+                               Purple Haze .........
+                                     Jimi Hendrix.......
+                                             Timothy Leary.....
+
+                         YEAH - IT'S ACID !!!!
+
+                 (No wonder those passengers were so happy....)
+
+> w
+[ OAAsis Lobby                                        Score: 186  Moves: 290 ]
+You are in the lobby of the OAAsis club.  Soft music is barely audible and
+the lighting is subdued.  The atmosphere here is very relaxed, especially
+in contrast to the hustle and bustle of the rest of the airport.  There
+are doorways leading east and southeast.  The exit door is to the north.
+There is a reception desk here
+   There is a monitor here.
+   A uniformed OAAsis AAttendAAnt is behind the desk
+
+> n
+[ Beside the Moving Sidewalk                          Score: 186  Moves: 291 ]
+A moving sidewalk whirrs beside you.  The intersection is to the northeast. There is a door here, with a slot next to it.  The door has a pAAlm tree on it.
+
+> ne
+[ Intersection                                        Score: 186  Moves: 292 ]
+You are at an intersection between the two sections of the moving sidewalk. There are moving sidewalks to the east and west.
+
+> w
+[ On the moving sidewalk                              Score: 186  Moves: 293 ]
+You are on a moving sidewalk going west.  There are sign which advise you to
+                           STAND RIGHT and WALK LEFT
+
+> walk left
+[ On the moving sidewalk                              Score: 186  Moves: 294 ]
+You are on a moving sidewalk going west.  There are sign which advise you to
+                           STAND RIGHT and WALK LEFT
+You are standing on the right side of the moving sidewalk.
+You slide by the passengers walking along the concourse
+You move to left and start walking.
+
+> walk left
+[ On the moving sidewalk                              Score: 186  Moves: 295 ]
+You are on a moving sidewalk going west.  There are sign which advise you to
+                           STAND RIGHT and WALK LEFT
+You are walking on the left side of the moving sidewalk.
+You whiz by the passengers walking along the concourse
+
+> walk left
+[ On the moving sidewalk                              Score: 186  Moves: 296 ]
+You are on a moving sidewalk going west.  There are sign which advise you to
+                           STAND RIGHT and WALK LEFT
+You are walking on the left side of the moving sidewalk.
+You whiz by the passengers walking along the concourse
+You have just passed the OAAsis Club.
+
+> walk left
+[ On the moving sidewalk                              Score: 186  Moves: 297 ]
+You are on a moving sidewalk going west.  There are sign which advise you to
+                           STAND RIGHT and WALK LEFT
+You are walking on the left side of the moving sidewalk.
+You whiz by the passengers walking along the concourse
+
+> n
+[ South Concourse                                     Score: 186  Moves: 298 ]
+This is the South Concourse in the AAlied AAirlines terminal at DFW. It stretches off to the north and south as far as the eye can see. The concourse is crowded.  People are hurrying back and forth to various gates.
+
+> se
+[ Gate C25                                            Score: 186  Moves: 299 ]
+This is Gate C25 at DFW.  There is a Boarding desk here.  There are about a
+kazillion people here, waiting in line.  The concourse is to the northwest
+There is a departure lounge to the east.
+   There is an AABPM here.
+
+> put ticket in slot
+[ Departure Lounge                                    Score: 186  Moves: 300 ]
+You put ticket for your next flight in the slot on the AAPBM.  It is sucked down the slot and the little gate opens up. You walk through to the Departure Lounge.  As you pass the gate, your boarding stub pops out of the slot on the other end of the AAPBM.  You take the stub.
+
+You sit down in the departure lounge and wait for your flight to be called.
+   There is a group of happy passengers sitting here, playing a trivia game
+
+> wait
+[ Departure Lounge                                    Score: 186  Moves: 301 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 186  Moves: 302 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 186  Moves: 303 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 186  Moves: 304 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 186  Moves: 305 ]
+Time passes...
+
+> wait
+Your flight is finally called.....
+
+You proceed down the jetway, board your flight and find your seAAt.
+
+[Press any key...]
+
+[ Your Seat in the plAAne                             Score: 186  Moves: 306 ]
+You are flying on the Red Eye to Atlanta.  Your seAAt is located towards the rear of the plane.  Your bag is stowed under the seAAt in front of you.  Almost everyone is asleep, except the party crowd in front of you.  They look kind of like the Trivia players from DFW..... You know, the ones who were flying high without the plane !!!
+
+The little light above your seAAt forms a pool of light in an otherwise darkened plane.  The sounds of sleep are all around you.  Unfortunately, due to your prolonged nap on the flight to DFW, you are NOT sleepy.
+
+The flight AAtendAAnt comes by and gives you some peAAnuts and disappears down the AAisle to the back of the plAAne.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+
+> unbuckle seaatbelt
+[ AAisle of the plAAne                                Score: 186  Moves: 307 ]
+You unbuckle the seAAtbelt and stand up in the aisle
+
+Your are standing in the aaisle of the plane by your seat.  A rowdy party blocks your movement up the aaisle to the north.  The restrooms are to the south.
+
+> s
+[ AAisle of the plAAne                                Score: 186  Moves: 308 ]
+Your are standing in the aaisle of the plane. The restrooms are to the
+south.
+   There is a copy of GQ here
+
+> get gq
+[ AAisle of the plAAne                                Score: 186  Moves: 309 ]
+You pick up the geek gq.
+
+> n
+[ AAisle of the plAAne                                Score: 186  Moves: 310 ]
+Your are standing in the aaisle of the plane by your seat.  A rowdy party blocks your movement up the aaisle to the north.  The restrooms are to the south.
+
+> sit
+[ Your Seat in the plAAne                             Score: 186  Moves: 311 ]
+You sit down in your seAAt and buckle the seAAtbelt.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 312 ]
+You turn to the article on the Makeover Winners.  You can hardly believe that such total geeks could be made over into the BPs (Beautiful People) that were on the cover.  You are always on the lookout for easy ways to look better, without all that tiresome health stuff, so you start to read the article.
+
+The little light above your seAAt goes off.
+
+You think you are sitting in your seat in the plane, but it's too dark to see anything, but you can feel three buttons on the armrest.
+
+> push 1
+[ Your SeAAt in the dark                              Score: 186  Moves: 313 ]
+The flight AAttendAAnt appears by your seAAt, but when she sees that you are just fooling around with your seAAt buttons, she leaves. When you push the button, you hear a little - fzzzt - coming from the panel.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 314 ]
+It's too dark to read.
+
+> push 1
+[ Your SeAAt in the dark                              Score: 186  Moves: 315 ]
+The flight AAttendAAnt appears by your seAAt, but when she sees that you are just fooling around with your seAAt buttons, she leaves.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 316 ]
+It's too dark to read.
+
+> push 1
+[ Your SeAAt in the dark                              Score: 186  Moves: 317 ]
+The flight AAttendAAnt appears by your seAAt, but when she sees that you are just fooling around with your seAAt buttons, she leaves.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 318 ]
+It's too dark to read.
+
+> push 1
+[ Your Seat in the plAAne                             Score: 186  Moves: 319 ]
+The little light above your seAAt goes on.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 320 ]
+There must be something wrong with that little light....
+
+You find your place again, and continue reading...
+
+The first winner was John Deaux from Walla Walla, Wa.  His Before picture shows a guy who was just plain PLAIN.  I mean, he could have been anyone ! BUT, in the After picture, he looks just like Burt Reynolds. What a differ.
+
+The little light above your seAAt goes off.
+
+You think you are sitting in your seat in the plane, but it's too dark to see anything, but you can feel three buttons on the armrest.
+
+> push 1
+[ Your SeAAt in the dark                              Score: 186  Moves: 321 ]
+The flight AAttendAAnt appears by your seAAt, but when she sees that you are just fooling around with your seAAt buttons, she leaves.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 322 ]
+It's too dark to read.
+
+> push 1
+[ Your Seat in the plAAne                             Score: 186  Moves: 323 ]
+The little light above your seAAt goes on.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 324 ]
+You try to find your place, let's see John Deaux, no you read about him...
+
+Ah, Thelma Geech ..
+
+Well, judging from the Before, on a scale from 1 to 10, Thelma might score a mercy 2.  But, her After picture is just gorgeous!!  Blond hair, straight teeth, beautiful complexion, and her clothes are ab.
+
+The little light above your seAAt goes off.
+
+You think you are sitting in your seat in the plane, but it's too dark to see anything, but you can feel three buttons on the armrest.
+
+> push 1
+[ Your SeAAt in the dark                              Score: 186  Moves: 325 ]
+The flight AAttendAAnt appears by your seAAt, but when she sees that you are just fooling around with your seAAt buttons, she leaves.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 326 ]
+It's too dark to read.
+
+> push 1
+[ Your Seat in the plAAne                             Score: 186  Moves: 327 ]
+The little light above your seAAt goes on.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 328 ]
+You lost your place again... OK, John- done - Thelma - Done  Ah, here you are
+
+Hen3ry (the 3 is silent) Schwoob ....
+
+Luckily, Hen3ry's Before picture is really out of focus.  You have the feeling that if it wasn't you might turn to stone from looking at it ! It says that he used to be a college student majoring in Classical Obscurities, but after the makeover, he switched his major to medicine, and is planning to specialize in treating diseases of the rich.  He looks
+
+The little light above your seAAt goes off.
+
+You think you are sitting in your seat in the plane, but it's too dark to see anything, but you can feel three buttons on the armrest.
+
+> push 1
+[ Your Seat in the plAAne                             Score: 186  Moves: 329 ]
+The little light above your seAAt goes on.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 330 ]
+That short circuit in the light is getting really annoying.....
+
+Thelma,John,Hen3ry, Myrtle -
+
+Myrtle Mapels:
+         This one is flat UGLYyyyyyy !!! We are talking bag over the head !!! Bad !!!  Wheww !!!  It says she used to be an eminent actuary working for a large nationally known insurance company (in a back room where no one could see her), but after the make over she changed her name to Marla and moved to New York -
+
+         No, it couldn't be....
+
+You turn the page to check out the After picture...
+
+The little light above your seAAt goes off.
+
+You think you are sitting in your seat in the plane, but it's too dark to see anything, but you can feel three buttons on the armrest.
+
+> push 1
+[ Your Seat in the plAAne                             Score: 186  Moves: 331 ]
+The little light above your seAAt goes on.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 332 ]
+You are about ready to shoot that light ! (maybe that's why they won't let
+people carry guns on airplanes....)  It takes you a few minutes to find your
+place.........
+
+The little light above your seAAt goes off.
+
+You think you are sitting in your seat in the plane, but it's too dark to see anything, but you can feel three buttons on the armrest.
+
+> push 1
+[ Your SeAAt in the dark                              Score: 186  Moves: 333 ]
+Your seAAtback reclines and you find hear a muffled - Ooouuff - from the seAAt behind you. An unseen knee pokes you in the back.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 334 ]
+It's too dark to read.
+
+> push 1
+[ Your SeAAt in the dark                              Score: 186  Moves: 335 ]
+The flight AAttendAAnt appears by your seAAt, but when she sees that you are just fooling around with your seAAt buttons, she leaves.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 336 ]
+It's too dark to read.
+
+> push 1
+[ Your Seat in the plAAne                             Score: 186  Moves: 337 ]
+The little light above your seAAt goes on.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 338 ]
+Quick, before it goes out again..John,Myrtle, Thelma, Hen3ry---Andrew...
+
+Andrew "Dork" Hadcock:
+
+There is no Before picture of Andrew.  Camera makers used to use him for a stress test for new models.  But after the makeover......
+
+You turn the page really quickly in a mad attempt to fool the light.....
+
+The little light above your seAAt goes off.
+
+You think you are sitting in your seat in the plane, but it's too dark to see anything, but you can feel three buttons on the armrest.
+
+> push 1
+[ Your SeAAt in the dark                              Score: 186  Moves: 339 ]
+Your seAAtback flips upright, bouncing you off of the back of the seAAt in front of you.
+
+> read gq
+[ Your SeAAt in the dark                              Score: 186  Moves: 340 ]
+It's too dark to read.
+
+> push 1
+[ Your Seat in the plAAne                             Score: 186  Moves: 341 ]
+The little light above your seAAt goes on.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+
+> read gq
+@#$@%**#& LIGHT !!!! You've lost your place again !!!
+
+John, Hen3ry, Thelma, Myrtle, Andrew, Aandi..
+
+AANDI ??? (or is it CAANDI ?)  NO, it's AANDI ! It was Andrew, but now he (she?) is AANDI, the one from the OAAsis Club !!! The one in the bunny suit !!!  The one with the big...the Big... the BIG EARS !
+
+Boy, when these guys say makeover, they mean MAKEOVER ....
+
+The little light above your seAAt goes off.
+          --- HIT ANY KEY ---
+
+[ Your Seat in the plAAne                             Score: 186  Moves: 342 ]
+
+    THAT'S IT, YOU DUMB LIGHT !!! OF COURSE YOU KNOW---THIS MEANS WAR !!
+
+> get bag
+[ Your Seat in the plAAne                             Score: 186  Moves: 343 ]
+You get the bag.
+
+> open bag
+[ Your Seat in the plAAne                             Score: 186  Moves: 344 ]
+You have opened the bag.
+Inside, you see the following:
+   your wallet
+   maxit card
+   full checkbook
+   icon badge
+   sealed envelope
+   maxit statement
+   gameshow letter
+   your money
+   wrinkled diagram
+   purple wedgie
+   unused sicksaack
+   nosehair puller
+   garlic smusher
+   itty-bitty crowbar
+   rubbisher stamps
+   your aairpaass
+   boaarding stub
+   rerebooked ticket
+   seat lint
+
+> get crowbar
+[ Your Seat in the plAAne                             Score: 186  Moves: 345 ]
+You pick up the itty-bitty crowbar.
+
+> get smusher
+[ Your Seat in the plAAne                             Score: 186  Moves: 346 ]
+You pick up the garlic smusher.
+
+> get stamps
+[ Your Seat in the plAAne                             Score: 186  Moves: 347 ]
+You pick up the rubbisher stamps.
+
+> get lint
+[ Your Seat in the plAAne                             Score: 186  Moves: 348 ]
+You pick up the seat lint.
+
+> eat peanuts
+[ Your Seat in the plAAne                             Score: 186  Moves: 349 ]
+              Munch..Munch..Munch
+
+You eat the peAAnuts and are left with a bag of AAirline Saalt.
+
+> examine panel
+[ Your Seat in the plAAne                             Score: 186  Moves: 350 ]
+The panel is held closed by four little screws.  The slots in the screws are just about wide enough for a plastic card or pass.
+
+> pry grid with crowbar
+[ Your Seat in the plAAne                             Score: 186  Moves: 351 ]
+You pry the plastic grid off the light fixture with your itty-bitty crowbar
+
+> smash plastic with smusher
+[ Your Seat in the plAAne                             Score: 186  Moves: 352 ]
+You pulverize some of the pieces of the grid in the garlic smusher.
+
+> add salt to plastic
+[ Your Seat in the plAAne                             Score: 186  Moves: 353 ]
+You add the pulverized plastic to the salt from your peAAnuts.
+
+> spit on plastic
+[ Your Seat in the plAAne                             Score: 186  Moves: 354 ]
+You spit in the mixture.
+
+> add lint to plastic
+[ Your Seat in the plAAne                             Score: 186  Moves: 355 ]
+You add a few pinches of seAAt lint to the mixture.
+
+> step on plastic
+[ Your Seat in the plAAne                             Score: 186  Moves: 356 ]
+Placing the mixture under the heel of your wafer-stomper, you compress it into a small rippled wafer.
+
+> unscrew panel
+[ Your Seat in the plAAne                             Score: 186  Moves: 357 ]
+Using the edge of your Maxit Card, you loosen the screws on the button panel of the armrest.  Carefully opening the panel, you see a mass of wires inside.
+
+> put wafer in panel
+[ Your Seat in the plAAne                             Score: 186  Moves: 358 ]
+You insert the wafer in the panel, sliding it between the red wires leading to the seat back and the green wires leading to the call button.
+
+> secure wafer with stamp
+[ Your Seat in the plAAne                             Score: 186  Moves: 359 ]
+You secure the wafer in in place with a Rubbisher's Stamp.
+
+> screw panel
+You close the panel and screw it back into place.   The light comes on !
+
+And now, for an instant replay of that scene ....
+
+[Press any key...]
+
+[ Your Seat in the plAAne                             Score: 236  Moves: 360 ]
+
+    THAT'S IT, YOU DUMB LIGHT !!! OF COURSE YOU KNOW---THIS MEANS WAR !!
+
+You pry the plastic grid off the light fixture with your itty-bitty crowbar, and pulverize some of the pieces in the garlic smusher.  You add some salt from your peAAnuts, spit in the mixture and add a few pinches of seAAt lint. Placing the mixture under the heel of your wafer-stomper, you compress it into a small rippled wafer.
+
+Using the edge of your Maxit Card, you loosen the screws on the button panel of the armrest.  Carefully opening the panel, you insert the wafer between the red wires leading to the seat back and the green wires leading to the call button.  After securing the wafer in in place with a Rubbisher's Stamp, you close the panel and screw it back into place.   The light comes on !
+
+Gee, if you had some duct tape and a pair of shoe laces, you could probably have your own TV series...
+
+> push 1
+You push the button and nothing happens...........
+
+OK, LIGHT !! NO MORE MISTER NICE GUY.........
+
+This time you eschew the nicety of unscrewing the panel.  You simply rip the sucker open and yank the wires loose.  Sparks fly like fireworks and the Trivia players ooh and ahhh  (Cool man....like, can you see all the little whirls of color inside your eyeballs?)
+
+A few last puffs of smoke drift up the AAisle to First Class, and your seat back reclines slowly, never to rise again.  Except for an occasional spark from the disconnected wires, the area is finally dark enough for you to go to sleep.  You curl up and close your eyes.  Just as you drift off to the edge of slumber, ......
+
+The man in the seAAt next to you wakes up, stretches and opens the little windo
+shAAde.  Yes...It's dawn and the sun comes streaming in .........
+
+[Press any key...]
+
+[ Gate D2                                             Score: 236  Moves: 361 ]
+The cabin lights come on and the Flight AAtendAAnts come along the aisle to wake everyone up before your arrival in Atlanta.
+
+Before you know it, the plane arrives at the gate and you are being carried along in a stream of passengers heading up the jetway....
+
+This is Gate D2 at ATL.  The airport is pretty quiet this early in the morning.  The Concourse is to the north.
+
+> look
+[ Gate D2                                             Score: 236  Moves: 362 ]
+This is Gate D2 at ATL.  The airport is pretty quiet this early in the morning.  The Concourse is to the north.
+
+> n
+[ Concourse                                           Score: 236  Moves: 363 ]
+The concourse leads east and west as far as the eye can see.  A large window
+looks out over the field.  Off in the distance you can see the next concourse.
+There is a sign on the wall above some stairs leading down.
+   There is a monitor here.
+
+> e
+[ East Concourse                                      Score: 236  Moves: 364 ]
+You are walking east along the concourse.
+It leads east and west as far as the eye can see.
+   There is an AATM here.
+
+> put paass in slot
+[ East Concourse                                      Score: 236  Moves: 365 ]
+     Your paass slides into the slot
+
+> put stub in slot
+[ East Concourse                                      Score: 236  Moves: 366 ]
+     Your stub slides into the slot
+
+> push 2
+[ East Concourse                                      Score: 236  Moves: 367 ]
+A message flashes on the screen.
+
+              You have a total of 4000 AAirPAAss miles.
+
+     Your AAirPAAss slides out of the slot
+
+> w
+[ Concourse                                           Score: 236  Moves: 368 ]
+The concourse leads east and west as far as the eye can see.  A large window
+looks out over the field.  Off in the distance you can see the next concourse.
+There is a sign on the wall above some stairs leading down.
+   There is a monitor here.
+
+> d
+[ Boarding PLatform                                   Score: 236  Moves: 369 ]
+You are on a platform beside a set of trAAcks for the TrAAnsporter.  A Stair leads up to the Concourse.
+
+> wait
+[ Boarding PLatform                                   Score: 236  Moves: 370 ]
+The TrAAnsporter pulls alongside the platform.  You can ENTER it to the NORTH. Time passes...
+
+> n
+[ On the TrAAnsporter                                 Score: 236  Moves: 371 ]
+A recorded announcement is playing
+
+           - Welcome AAboAArd the TrAAnsporter.  The TrAAnsporter is
+             completely AAutomAAted AAnd stops AAt GAAtes AAnd BAAgAAge
+             ClAAim AAreAAs C & D .
+             PleAAse listen for your gAAte AAnnouncement AAnd EXIT AAt
+             your destinAAtion.
+
+You are on the TrAAnsporter.  It is almost empty.
+   A uniformed Offduty AAttendAAnt is riding on the TrAAnsporter
+
+> wait
+[ On the TrAAnsporter                                 Score: 236  Moves: 372 ]
+Time passes...
+
+> wait
+[ On the TrAAnsporter                                 Score: 236  Moves: 373 ]
+The TrAAnsporter announces - GAATE D1
+
+A lady with lots of luggage gets on the TrAAnsporter.
+
+The Offduty AAtendAAnt gets off the TrAAnsporter.  As she leaves, a small piece of paper drifts to the floor.
+
+Time passes...
+
+You are on the TrAAnsporter.  It is almost empty.
+   There is a postage stamp here.
+
+> get postage stamp
+[ On the TrAAnsporter                                 Score: 236  Moves: 374 ]
+The TrAAnsporter announces - BAAgAAge ClAAim AAreAA D
+
+A mother with a small baby gets on the TrAAnsporter.
+
+The lady with lots of luggage gets off the TrAAnsporter.
+
+You are on the TrAAnsporter.  It is almost empty.
+   There is a postage stamp here.
+You pick up the postage stamp.
+
+> put postage stamp on envelope
+[ On the TrAAnsporter                                 Score: 236  Moves: 375 ]
+The TrAAnsporter announces - BAAgAAge ClAAim AAreAA C
+
+The Trivia players get on the TrAAnsporter.
+
+The mother with a small baby gets off the TrAAnsporter.
+
+You are on the TrAAnsporter.  It is almost empty. You stick the postage stamp on the envelope
+
+> wait
+[ On the TrAAnsporter                                 Score: 236  Moves: 376 ]
+The TrAAnsporter announces - GAAte C1
+
+A mother with a small baby gets on the TrAAnsporter.
+
+The Trivia players get off the TrAAnsporter.
+
+You are on the TrAAnsporter.  It is almost empty. Time passes...
+
+> wait
+[ On the TrAAnsporter                                 Score: 236  Moves: 377 ]
+The TrAAnsporter announces - GAAte C2
+
+A Japanese tour group gets on the TrAAnsporter.
+
+The mother with a small baby gets off the TrAAnsporter.
+
+You are on the TrAAnsporter.  It is almost empty. Time passes...
+
+> wait
+[ On the TrAAnsporter                                 Score: 236  Moves: 378 ]
+The TrAAnsporter announces - GAAte C3
+
+A business man gets on the TrAAnsporter.
+
+The Japanese tour group gets off the TrAAnsporter.
+
+You are on the TrAAnsporter.  It is almost empty. Time passes...
+
+> exit
+[ Boarding Platform                                   Score: 236  Moves: 379 ]
+You are on a platform beside a set of trAAcks for the TrAAnsporter.  A Stair
+leads up to the Concourse.
+   There is an AABPM here.
+
+> put ticket in slot
+[ Departure Lounge                                    Score: 236  Moves: 380 ]
+You put ticket for your next flight in the slot on the AAPBM.  It is sucked down the slot and the little gate opens up. You walk through to the Departure Lounge.  As you pass the gate, your boarding stub pops out of the slot on the other end of the AAPBM.  You take the stub.
+
+You sit down in the departure lounge and wait for your flight to be called.
+   There is a number of businessmen here, on the way to a trade show.
+
+> wait
+[ Departure Lounge                                    Score: 236  Moves: 381 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 236  Moves: 382 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 236  Moves: 383 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 236  Moves: 384 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 236  Moves: 385 ]
+Time passes...
+
+> wait
+Your flight is finally called.....
+
+You proceed down the jetway, board your flight and find your seAAt.
+
+[Press any key...]
+
+[ Your Seat in the plAAne                             Score: 236  Moves: 386 ]
+You are flying from Atlanta to Chicago.  Your seAAt is located in the middle
+of the plane.  Your bag is stowed under the seAAt in front of you.  Most of
+the other passengers are either reading or napping, except the party crowd in
+front of you.
+                 (Why do you always end up sitting near these guys)
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+   There is an empty seat next to you.
+      There is a Fun With Duct Tape stamp (Inside button panel)
+      There are a bunch of wires inside the control panel. (Inside button panel)
+       There is a plastic wafer here. (Inside button panel)
+   A uniformed OAAsis AAttendAAnt is in the AAisle serving breakfast.
+
+> wait
+[ Your Seat in the plAAne                             Score: 236  Moves: 387 ]
+Time passes...
+
+> wait
+[ Your Seat in the plAAne                             Score: 236  Moves: 388 ]
+Time passes...
+
+> wait
+[Press any key...]
+
+The AAtendAAnt arrives at your seAAt.
+
+             - Good morning, would you cAAre for breAAkfAAst this morning ?
+
+Yes or no?  y
+             - Would you like pAAncAAkes ?
+
+Yes or no?  y
+             - Sorry, we're AAll out of pAAncAAkes ...
+
+             - Would you like bAAcon AAnd eggs, insteAAd ?
+
+Yes or no?  y
+             - Sorry, we're AAll out of bAAcon AAnd eggs ...
+
+        - How AAbout some Chef's Surprize left over from the lAAst flight ?
+
+Yes or no?  y
+[ Your Seat in the plAAne                             Score: 236  Moves: 389 ]
+The AAttendAAnt lowers your trAAy tAAble and puts a trAAy of food in front of you.  She goes on down the aisle to the next row...
+
+             - Good morning, would you cAAre for breAAkfAAst this morning ?
+
+> examine tray
+[ Your Seat in the plAAne                             Score: 236  Moves: 390 ]
+There are masses of various colors on the tray.  The green stuff looks like
+peas, the white stuff seems to be potatoes, and the stuff that moves must be
+that old airline favorite - Cream of Mystery Soup.
+Which contains:
+   There is a some Cream of Mystery Soup on the tray
+
+> examine soup
+[ Your Seat in the plAAne                             Score: 236  Moves: 391 ]
+There appears to be something floating (swimming ?) in your Cream of Mystery
+Soup.
+Which contains:
+   There is a cream coated fish here
+
+> examine fish
+[ Your Seat in the plAAne                             Score: 236  Moves: 392 ]
+The fish is covered with pinkish grey Cream of Mystery Soup Sauce.  It's kind of hard to tell what it looks like.
+
+> get tray
+[ Your Seat in the plAAne                             Score: 236  Moves: 393 ]
+You pick up the breakfaast tray.
+
+> put tray on seat
+[ Your Seat in the plAAne                             Score: 236  Moves: 394 ]
+You place the tray on the seat.
+
+> close table
+[ Your Seat in the plAAne                             Score: 236  Moves: 395 ]
+You have closed the table.
+
+> get bag
+[ Your Seat in the plAAne                             Score: 236  Moves: 396 ]
+You get the bag.
+
+> open bag
+[ Your Seat in the plAAne                             Score: 236  Moves: 397 ]
+You have opened the bag.
+Inside, you see the following:
+   your wallet
+   maxit card
+   full checkbook
+   icon badge
+   maxit statement
+   gameshow letter
+   your money
+   wrinkled diagram
+   purple wedgie
+   geek quarterly
+   unused sicksaack
+   nosehair puller
+   garlic smusher
+   itty-bitty crowbar
+   stamped envelope
+   rubbisher stamps
+   your aairpaass
+   boaarding stub
+   rerebooked ticket
+
+> get puller
+[ Your Seat in the plAAne                             Score: 236  Moves: 398 ]
+You pick up the nosehair puller.
+
+> get sicksaack
+[ Your Seat in the plAAne                             Score: 236  Moves: 399 ]
+You pick up the unused sicksaack.
+
+> put bag on seat
+[ Your Seat in the plAAne                             Score: 236  Moves: 400 ]
+You put the bag $preposition$ the seat.
+
+> open table
+[ Your Seat in the plAAne                             Score: 236  Moves: 401 ]
+You have opened the table.
+
+> get tray
+[ Your Seat in the plAAne                             Score: 236  Moves: 402 ]
+You pick up the breakfaast tray.
+
+> put tray on table
+[ Your Seat in the plAAne                             Score: 236  Moves: 403 ]
+You put the tray $preposition$ the table.
+
+> open sack
+[ Your Seat in the plAAne                             Score: 236  Moves: 404 ]
+You have opened the sack.
+
+> get fish with puller
+[ Your Seat in the plAAne                             Score: 236  Moves: 405 ]
+You get the fish $preposition$ the puller. The fish is only held by a scale in the nose hair puller. It could fall out any second now......
+
+If you just had something to put it in.....
+
+> put fish in sicksaack
+[ Your Seat in the plAAne                             Score: 246  Moves: 406 ]
+You place the fish in the sicksaack.
+
+> close sack
+[ Your Seat in the plAAne                             Score: 246  Moves: 407 ]
+The Flight AAtendAAnt comes by and takes your trAAy.
+
+> close table
+[ Your Seat in the plAAne                             Score: 246  Moves: 408 ]
+You have closed the table.
+
+> unbuckle seaatbelt
+[ AAisle of the plAAne                                Score: 246  Moves: 409 ]
+You unbuckle the seAAtbelt and stand up in the aisle
+
+Your are standing in the aaisle of the plane by your seat.  A rowdy party blocks your movement up the aaisle to the north.  The restrooms are to the south.
+
+> s
+[ AAisle of the plAAne                                Score: 246  Moves: 410 ]
+Your are standing in the aaisle of the plane. The restrooms are to the
+south.
+   There are about a kazillion people here, waiting in line.
+
+> join line
+[ AAisle of the plAAne                                Score: 246  Moves: 411 ]
+You join the line.  There are about a zillion people in line in front of you.
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 412 ]
+You wait in line.
+Time passes...
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 413 ]
+You wait in line.
+Time passes...
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 414 ]
+You wait in line.
+Time passes...
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 415 ]
+You wait for what seems like hours, but finally there are only 10 people in front of you. Time passes...
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 416 ]
+The line moves, but there are still 9 people in front of you. Time passes...
+
+> get fish
+[ AAisle of the plAAne                                Score: 246  Moves: 417 ]
+The line moves, but there are still 8 people in front of you. You pick up the creamed fish.
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 418 ]
+The line moves, but there are still 7 people in front of you. Time passes...
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 419 ]
+The line moves, but there are still 6 people in front of you. Time passes...
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 420 ]
+The line moves, but there are still 5 people in front of you. Time passes...
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 421 ]
+The line moves, but there are still 4 people in front of you. Time passes...
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 422 ]
+The line moves, but there are still 3 people in front of you. Time passes...
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 423 ]
+The line moves, but there are still 2 people in front of you. Time passes...
+
+> wait
+[ AAisle of the plAAne                                Score: 246  Moves: 424 ]
+The line moves, there's only 1 person in front of you. Time passes...
+
+> wait
+[ Restroom                                            Score: 246  Moves: 425 ]
+This is the coach class restroom.  It is about the size of a phone booth. There are the usual facilities, all operated by buttons Time passes...
+
+> wash fish
+[ Restroom                                            Score: 256  Moves: 426 ]
+You turn on the water and wash the cream sauce off of the fish.  When it is all clean, you put a little bit of water in the sickbag and put the fish in it's new aquarium.  Boy, that sure is a weird looking fish !!!
+
+> put fish in ear
+[ Your Seat in the plAAne                             Score: 256  Moves: 426 ]
+Just as you get the fish settled in the sickbag, the SeAAtbelt Sign comes on. You close the sickbag and return to your seat.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAt belt here
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+   There is an empty seat next to you.
+      There is a Fun With Duct Tape stamp (Inside button panel)
+      There are a bunch of wires inside the control panel. (Inside button panel)
+       There is a plastic wafer here. (Inside button panel)
+
+The CAAptain comes on the PAA to tell everyone to prepare for landing.
+The plAAne touches down and begins to taxi to the gate.
+          --- HIT ANY KEY ---
+
+The Flight AAtendAAnt begins to announce gate information for those making connections with other flights.
+
+          - We hAAve the following connecting gAAte informAAtion for those
+           continuing on to other destinAAtions.  If you don't heAAr your
+           flight AAnnounced, pleAAse check the monitor AAt the gAAte.
+
+She takes a deep breath -
+
+         - Acapulco Gate 49 Akron 21 Albany86 Antigua447Aruba79
+           Asherville38Atlanta116Auckland121Austin37Baltimore309
+           Bermuda6Bloomington245Boston111Buffalo63Cincinnati41
+           Columbus32Dallas236Detroit752Edmunton471Fairbanks16
+           Glasgow449Hartford643Kalamazoo58London625Madison486
+           Memphis292Moline1626Naples638NewOrelans153NewYork23
+           Omaha87Paris729Philadelphia2Pittsburgh506Rockford54
+           Santiago434Savannah801Springfield1Tampa706Tokyo455
+           Washington1776Waterloo92Willmington3 and Zurich507
+
+                                    - AAnd thAAnk you for flying AAlied
+
+The plane arrives at the gate and you are being carried along in a stream of
+passengers heading up the jetway....
+          --- HIT ANY KEY ---
+
+[ Arrival Gate                                        Score: 256  Moves: 427 ]
+You have arrived at Chicago's O'Hare Airport, said to be the busiest in the
+world.  Everywhere you look, there are passengers rushing back and forth to
+various gates.  Little airport trams whiz by loaded with people and luggage.
+The noise and bustle is overwhelming.  The Concourse is to your east.
+   There is a monitor here.
+
+> put fish in my ear
+[ Arrival Gate                                        Score: 266  Moves: 428 ]
+You put the fish in your ear.
+
+> limp
+[ Arrival Gate                                        Score: 266  Moves: 429 ]
+An airport tram appears out of the crowd.
+
+> limp
+[ On the Tram                                         Score: 291  Moves: 430 ]
+The tram screeches to a stop.
+
+The driver says - Here, let me help you. He takes your bag and clears a seat for you on the cart.
+
+You are sitting on a tram at O'Hare Airport
+
+The driver asks - What gate are you going to ?
+                      (Just answer GATE ...)
+
+> goto 23
+[ Gate 23                                             Score: 291  Moves: 431 ]
+The tram takes off down the concourse.  You smile graciously at all the passengers toiling along on foot.  After a brief stop at the rest rooms for those in need.  The tram delivers you to gate 23.
+
+The driver helps you off the tram, gives you your bag and drives away.
+
+The tram goes on down the concourse
+
+You are in a wave of busy little passengers all alike..
+   There is an AABPM here.
+
+> sw
+[ Gate 22                                             Score: 291  Moves: 432 ]
+You are in a wave of busy little passengers all alike..
+
+> sw
+[ Junction                                            Score: 291  Moves: 433 ]
+You are in a wave of busy little passengers all alike..
+
+> nw
+[ Little Hall                                         Score: 291  Moves: 434 ]
+You are in a little hall.
+   There is a door here.
+
+> open door
+[ Little Hall                                         Score: 291  Moves: 435 ]
+You have opened the door.
+
+> in
+[ Women's Restroom                                    Score: 291  Moves: 436 ]
+This is the women's room.  There are lots of women here, some putting on
+makeup, some combing their hair and some using the facilities.  While you
+are here, you do all of the above.
+   This is a rental car coupon
+
+> get coupon
+[ Women's Restroom                                    Score: 291  Moves: 437 ]
+You pick up the rental coupon.
+
+> out
+[ Little Hall                                         Score: 291  Moves: 438 ]
+You are in a little hall.
+   There is a door here.
+
+> se
+[ Junction                                            Score: 291  Moves: 439 ]
+You are in a wave of busy little passengers all alike..
+
+> ne
+[ Gate 22                                             Score: 291  Moves: 440 ]
+You are in a wave of busy little passengers all alike..
+
+> ne
+[ Gate 23                                             Score: 291  Moves: 441 ]
+You are in a wave of busy little passengers all alike..
+   There is an AABPM here.
+
+> put ticket in slot
+[ Departure Lounge                                    Score: 316  Moves: 442 ]
+You put ticket for your next flight in the slot on the AAPBM.  It is sucked down the slot and the little gate opens up. You walk through to the Departure Lounge.  As you pass the gate, your boarding stub pops out of the slot on the other end of the AAPBM.  You take the stub.
+
+You sit down in the departure lounge and wait for your flight to be called.
+   There is a group of SPWA members
+
+> wait
+[ Departure Lounge                                    Score: 316  Moves: 443 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 316  Moves: 444 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 316  Moves: 445 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 316  Moves: 446 ]
+Time passes...
+
+> wait
+[ Departure Lounge                                    Score: 316  Moves: 447 ]
+Time passes...
+
+> wait
+Your flight is finally called.....
+
+You proceed down the jetway, board your flight and find your seAAt.
+
+[Press any key...]
+
+[ Your Seat in the plAAne                             Score: 316  Moves: 448 ]
+You are flying from Chicago to New York.  Your seAAt is located near the front of the plane.  Your bag is stowed under the seAAt in front of you.  Most of the other passengers are either reading or napping, except the party crowd in front of you.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+      There is a Fun With Duct Tape stamp (Inside button panel)
+      There are a bunch of wires inside the control panel. (Inside button panel)
+       There is a plastic wafer here. (Inside button panel)
+
+> open pocket
+[ Your Seat in the plAAne                             Score: 316  Moves: 449 ]
+You have opened the pocket.
+Inside, you see the following:
+   There is an AAirline mAAgAAzine here
+   There is a sicksAAck here
+
+> read maagaazine
+[ Your Seat in the plAAne                             Score: 316  Moves: 450 ]
+You start to read an article in AAir-Lines, but you can't concentrate, so you put it back in the seAAt pocket
+
+> unbuckle seaatbelt
+[ AAisle of the plAAne                                Score: 316  Moves: 451 ]
+You unbuckle the seAAtbelt and stand up in the aisle
+
+Your are standing in the aaisle of the plane by your seat.  A rowdy party blocks your movement up the aaisle to the north.  The restrooms are to the south.
+
+> s
+The plane makes a sudden turn and you are thrown into the midst of the party crowd to the north.  They are the members of SPWA that you saw in the Boarding lounge.  They are all drinking and laughing at obscure jokes, but as they become aware of your presence, silence settles over the group. One of them grabs you and yells -
+
+       - Hey, look guys, it's a dumbo.  What're you doing here, dumbo?  Do you
+         think you're smart enough to be a member SPWA ??
+
+When you don't answer immediately, they all start chanting -
+
+      - A TEST.. A TEST.. LET'S GIVE THE DUMBO A TEST....
+
+Your captor says - OK, Dumbo, you want to take our test ???
+
+Yes or no?  y
+
+Your captor, who introduces himself as the Ralph, explains that during SPWA tours, the members all wear colored badges that indicate whether they are obligated to tell the truth, obligated to lie or whether they lie sometimes and tell the truth sometimes.  He introduces you to three SPWA members, each wearing a different colored badge.
+
+                Will is wearing a green badge.  Will tells you..
+                   I am not obligated to tell the truth
+                   Those wearing blue badges must tell the truth.
+
+                Bill is wearing a blue badge.  He tells you ..
+                   I am not obligated to lie
+                   Those wearing a green badge must tell lies.
+
+                Phill is wearing a red badge.  He tells you...
+                   I am not obligated to lie.
+                   Those wearing red badges must tell the truth
+
+  WHICH BADGE INDICATES THE MEMBERS OBLIGATED TO TELL THE TRUTH ?
+
+red
+Incredible - you got it right.  Of course, any idiot could have figured that
+out.....
+          --- HIT ANY KEY ---
+
+A disagreement breaks out further up the aisle.  As you and Ralph arrive on the scene, one of the SPWA members is accusing some of the others of having spilled his cocktail.  The accuser is wearing a red badge, but all five of the accused are wearing green badges.  The accused are named Fran, Stan, Ann, Dan and Nan.
+
+           - OK, smarty, you figure it out - Ralph says
+
+[Press any key...]
+s
+
+You question the suspects.  Each makes three statements, two of which are true, but one of which is a lie...
+
+              Fran says - I am innocent; I never touched his drink
+                               Dan did it !
+
+              Stan says - I am innocent; Nan is not my friend
+                               His drink was too near the edge of the tAAble
+
+              Ann says  - I am innocent; I never saw Nan before.
+                               Dan is the culprit !
+
+              Dan says  - I am innocent; Nan did it
+                               Fran lied when she said I did it !
+
+              Nan says  - I am innocent; Stan did it
+                               Ann and I are old friends !
+  WHO SPILLED THE DRINK ?
+
+stan
+Incredible - you got it right.  Of course, any idiot could have figured that
+out.....
+          --- HIT ANY KEY ---
+
+The flight AAtendAAnt comes by in teAArs.
+
+            - These people keep changing seAAts, and my drink order is AAll
+              messed up.
+
+She hands you her trAAy and runs down the AAisle to the restroom.  Ralph challenges you to straighten everything out.
+
+[Press any key...]
+f
+
+Four SPWAs, Fred, Jed, Ned and Ted, were sitting in the aisles seats of rows 21, 22, 23 & 24 and had ordered scotch, vodka, rum and beer (not necessarily in that order).  Each of them received one of the other drinks
+
+Given the following statements from the four (who are all wearing red badges)
+
+         1. Ned was not served the Scotch.
+         2. The guy in row 21, who ordered the Vodka, wasn't Ted 3. The Beer was not given to the Rum drinker. 4. The vodka was served to someone in a row in front of Fred's seat. 5. Jed was sitting somewhere behind the Beer drinker. 6. Fred didn't order scotch, and it wasn't served to him.
+
+  WHO ORDERED THE BEER ?
+
+fred
+Incredible - you got it right.  Of course, any idiot could have figured that
+out.....
+          --- HIT ANY KEY ---
+
+     - One last challenge - Ralph tells you - If you can straighten out
+       Bambi, we'll not only make you an honorary member, we'll give you
+       a prize.
+
+He explains to you that Bambi is not actually an SPWA, but she's really cute, so the Board of Directors let her join anyway......
+
+Bambi is standing in the middle of the AAisle, holding three sacks; a yellow sack marked SNARFEMS, a purple sack marked GOO DOODLES and an orange sack marked MUNCHY CRUNCHERS.
+
+       - I packed up all these snacks for the plane - she tells you
+       - But I was in such a hurry that I marked all of them wrong
+         and now I don't know what's in which bag.  Ralphie-Poo really
+         wanted some GOO DOODLES, but I opened the orange sack, and it
+         was the SNARFEMS..........
+
+ WHICH SACK CONTAINS THE GOO DOODLES ?
+
+yellow
+[ Arrival Gate                                        Score: 336  Moves: 452 ]
+Incredible - you got it right.  Of course, any idiot could have figured that out.....
+
+Congratulations, you've passed all the SPWA tests.  You are not only made an honorary member, but Ralphie-Poo gives you an official SPWA joy buzzer, complete with battery pack. The SPWA members are all so plastered at this point, that they don't really care whether you passed all the tests or not.  They break out the SNARFEMS and really begin to party hearty.  The rest of the flight passes in an alcoholic haze.   The next thing you remember is being handed your bag by Ralphie and stumbling off the plane surrounded by your new found friends.
+
+As you enter the arrival lounge, the AAttendAAnt stops you and asks to see your ticket.....
+
+You have arrived at New York's LaGuardia Airport.  The main concourse is to
+the south.
+   A uniformed GAAte AAttendAAnt is here
+
+> open buzzer
+[ Arrival Gate                                        Score: 336  Moves: 453 ]
+You have opened the buzzer.
+Inside, you see the following:
+   battery pack
+
+> get battery
+[ Arrival Gate                                        Score: 346  Moves: 454 ]
+You pick up the battery pack.
+
+> open bag
+[ Arrival Gate                                        Score: 346  Moves: 455 ]
+You have opened the bag.
+Inside, you see the following:
+   your wallet
+   maxit card
+   full checkbook
+   icon badge
+   maxit statement
+   gameshow letter
+   your money
+   rental coupon
+   wrinkled diagram
+   purple wedgie
+   geek quarterly
+   unused sicksaack
+   nosehair puller
+   garlic smusher
+   itty-bitty crowbar
+   stamped envelope
+   rubbisher stamps
+   your aairpaass
+   boaarding stub
+   rerebooked ticket
+
+> show ticket to aattendaant
+[ Arrival Gate                                        Score: 351  Moves: 456 ]
+RAAndi tells you
+
+           - You need to tAAke AA tAAxi cAAb from here to EWR to cAAtch
+             your next flight.  Here is your cAAb chit.  You cAAn find
+             AA cAAb in front of the terminAAl.
+             You don't hAAve very much time, so you better hurry !
+
+She gives you the chit.
+
+> s
+[ Concourse                                           Score: 351  Moves: 457 ]
+You are in the main concourse at LaGuardia Airport.  The exit door is to the
+west.
+   There is an AATM here.
+
+> w
+[ Curbside                                            Score: 351  Moves: 458 ]
+You are in front of LaGuardia Airport.
+   There is a slot in the wall. There is a taxi cab here. ( at the curb )
+
+> put envelope in slot
+[ Curbside                                            Score: 376  Moves: 459 ]
+You put the envelope in the mail slot........
+
+> in
+[ In a Taxi                                           Score: 376  Moves: 459 ]
+As you get in the cab, the back door slams shut behind you and the driver screeches away from the curb.
+
+You are in the backseat of a taxi cab, driving around Manhattan.  There are
+no handles on the insides of the back doors.  There is a glass partition
+between you and the driver.  There is a small slot in the partition so that
+you can pass your fare to the driver.
+   There is a cab driver driving the taxi cab
+The cabbie says
+                 -  WAYRTUMAK ?  .....
+... but through the magic of fishophonia you understand that he really said -
+
+                 - You don't happen to have a spare babel fish, do you ?
+          --- HIT ANY KEY ---
+
+[ In a Taxi                                           Score: 376  Moves: 460 ]
+
+> give fish to driver
+[ In a Taxi                                           Score: 391  Moves: 461 ]
+He takes the fish and puts it in his ear
+
+               - Thank you !!! You don't know how miserable I've been
+                 since I lost my fish... couldn't understand anything
+                 anybody said to me....couldn't talk to anyone.....
+                 I mean, I've been virtually incommunicado for months now...
+                 Not that there are all that many people here that one
+                 WANTS to talk to, but still.......
+
+He rattles on for some time, but finally ask you
+
+                 Now, where do you want to go ??
+
+> show chit to driver
+[ In front of EWR                                     Score: 396  Moves: 462 ]
+The driver takes the chit and reads it.  He nods knowingly...
+
+            - Ah, EWR
+
+With hair raising speed, he drives you to Newark ........
+The cab drops you off in front of the airport and speeds back to New York.
+
+You are in front of Newark Airport.  You sure hope this is where you want to be .... Cars are driving up and dropping off passengers, while others pick up friends or relatives.  People are surging in and out of the doors to the east
+
+> e
+[ Main Lobby at EWR                                   Score: 396  Moves: 463 ]
+This is the main lobby at EWR.  The gates are to the east, past security.
+   There is a monitor here.
+
+> read monitor
+[ Main Lobby at EWR                                   Score: 396  Moves: 464 ]
+              FLT     GATE      DEST             ETD        STATUS
+             -----    ----      -----------    -------      ------
+             8065      A5       LAX             5:10 PM     BOARDING
+             4237      B4       MKE             5:45 AM     ON TIME
+             1232      C2       SFO             6:05 AM     ON TIME
+             2942      A2       BUF             6:20 AM     ON TIME
+             7654      C1       BDL             6:35 PM     ON TIME
+
+> e
+[ Security at EWR                                     Score: 396  Moves: 465 ]
+This is the security checkpoint.  Only ticketed passengers can proceed past the
+gate.  There is an X-ray machine here and a metal detector gate.  The concourse
+is to the west and the gates are to the east.
+   There is a security agent standing by the gate
+
+> show ticket to agent
+[ Main Concourse                                      Score: 396  Moves: 466 ]
+He checks your ticket and returns it. After inspecting your bag, he lets you through the gate.
+
+         - You better hurry, your flight is boarding right now...
+
+This is the main concourse at EWR.  Gates A1-A9 are to the east.
+
+> hurry
+You take the security agent's advice and start running down the concourse to your gate.  As you round the corner to the boarding area, the GAAte AAttendAAnt is just beginning to shut the jetwAAy door.  You put on a final burst of speed, squeak through the door and sprint on to the plane.  The AAttendAAnt grabs your ticket as you fly by, leaving you with your boarding stub..
+
+[Press any key...]
+
+[ Your Seat in the plAAne                             Score: 396  Moves: 467 ]
+You are flying from Newark to Los Angeles.  You are sitting in a middle seAAt just behind the bulkhead row. Your bag is stowed under the seAAt in front of you.
+
+You are sitting in your seat in the plane.  There are three buttons on your
+armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
+   There is a seAAtbAAck pocket here.
+   There is a leather bag under the seat in front of you.
+      There is a Fun With Duct Tape stamp (Inside button panel)
+      There are a bunch of wires inside the control panel. (Inside button panel)
+       There is a plastic wafer here. (Inside button panel)
+   There is a mother with a small child sitting in the aisle seat.
+   There is a screaming baby sitting in his mother's lap.
+
+> get bag
+[ Your Seat in the plAAne                             Score: 396  Moves: 468 ]
+The baby's screams are getting louder and louder....... The rest of the passengers are all digging through their bags to try to find earplugs to block out the baby's screaming.
+
+You get the bag.
+
+> open bag
+[ Your Seat in the plAAne                             Score: 396  Moves: 469 ]
+The baby's screams are getting louder and louder....... The rest of the passengers are all digging through their bags to try to find earplugs to block out the baby's screaming.
+
+You have opened the bag.
+Inside, you see the following:
+   your wallet
+   maxit card
+   full checkbook
+   icon badge
+   maxit statement
+   gameshow letter
+   your money
+   rental coupon
+   wrinkled diagram
+   purple wedgie
+   geek quarterly
+   nosehair puller
+   garlic smusher
+   itty-bitty crowbar
+   joy buzzer
+   rubbisher stamps
+   your aairpaass
+   boaarding stub
+   rerebooked ticket
+   battery pack
+
+> give wedgie to baby
+[ Your Seat in the plAAne                             Score: 396  Moves: 470 ]
+The baby's screams are getting louder and louder....... The rest of the passengers are all digging through their bags to try to find earplugs to block out the baby's screaming.
+
+The baby takes the wedgie and looks at it suspiciously, then pops it in his
+mouth.....
+              Nothing happens.....
+
+> wait
+[ Your Seat in the plAAne                             Score: 396  Moves: 471 ]
+The baby's screams are getting louder and louder.......
+The passengers are dropping like flies, dying from sonic brain syndrome.
+    The baby's screams are destroying their very brain cells !!!!
+        ........ well, nothing happens right away, anyway....
+
+Time passes...
+
+> wait
+The baby's screams are getting louder and louder....... The rest of the passengers are all digging through their bags to try to find earplugs to block out the baby's screaming.
+
+In a matter of minutes, a beatific grin spreads over the baby's face.  He looks
+almost cherubic.  He starts to gurgle and coo and watch little things in the
+air that nobody else can see.........  A cheer goes up from the surviving
+passengers and, by popular acclaim, you are promoted to FIRST CLASS !!!
+          --- HIT ANY KEY ---
+
+[ In First Class                                      Score: 421  Moves: 472 ]
+This is the first class section of the plane.  The seats are upholstered in
+soft leather and are very comfortable.  The AAttendAAnt circulates with free
+drinks and hors d'oevers.  You think you could get used to this.....
+   There is a prosperous passenger here.
+
+> talk to passenger
+The man tells you how he used to be a high powered programmer in Silicon Valley, but when the bottom fell out of the micro-processor industry, he was laid off.
+
+To try to make ends meet, he decided to go into business for himself.  He got a program called AGT (and AGT BIG) and started to write Shareware Text games. He even won the Annual Adventure Game Writing Contest sponsored by Softworks (the makers of AGT and AGT BIG).
+
+AND....
+
+Lot's of people loved his games and they all sent money to him to help support his creative effort.  He invested the money wisely and kept writing games and now he can afford to travel First Class wherever he goes.
+
+   (You understand how just a little support from shareware users can really
+     change someone's life...
+    and you are very proud that you ALWAYS send your lousy five bucks ....)
+
+[Press any key...]
+
+But, just in case you forgot, just this once....
+
+              Send the lousy Five Bucks to:   Carol Hovick
+                                              1033 Benito Ave
+                                              Pacific Grove, Ca. 93950
+Keep those cards and letters coming .....
+          --- HIT ANY KEY ---
+
+You settle back into your cushy First Class seat and have a free First Class cocktail.  You get a soft First Class pillow and fall deep into a First Class sleep ....
+
+The Flight AAttendAAnt personally awakens you and tells you to prepare for arrival.  Before you know it, the plane is parked at the gate and everyone else on the plane has to wait while you and the rest of the First Class passengers head up the jetway....
+
+[Press any key...]
+
+[ Arrival Gate at LAX                                 Score: 431  Moves: 473 ]
+You are at your arrival gate at LAX (finally). There is a hallway to the
+southwest.
+   A uniformed Flight AAttendAAnt is standing here
+
+> sw
+[ Hallway in LAX                                      Score: 431  Moves: 474 ]
+You are in a drab hallway in LAX. The hallway turns west here.  The Gate is to the northeast.  There is a little hatch in the wall here.
+
+> w
+[ Hallway in LAX                                      Score: 431  Moves: 475 ]
+You are in an east/west hallway in LAX. There are some stairs going down.
+
+> d
+[ Hallway in LAX                                      Score: 431  Moves: 476 ]
+You are at the bottom of a drab stairway in LAX. There is a security gate to
+the west, past a long table.
+   There is an AATM here.
+
+> w
+[ California Customs                                  Score: 431  Moves: 477 ]
+You have arrived at California Customs.  There is a long table here.  The
+security gate to the west is closed.
+   There is a sign here
+   There is a customs agent standing behind the table.
+
+> read sign
+[ California Customs                                  Score: 431  Moves: 478 ]
+The custom's agent points to the sign on the wall and asks for your bag.
+
+> give bag to agent
+You put all your things on the table.  The agent begins to sort through your
+belongings.  He opens your bag and empties it on the table.  After searching
+the bag, he returns it to you.
+          --- HIT ANY KEY ---
+
+He opens your wallet, empties it, searches it and returns it to you.
+          --- HIT ANY KEY ---
+
+He looks at your Maxit Card, runs it through a hidden card reader, checks your
+available credit and returns the card to you.
+          --- HIT ANY KEY ---
+
+He looks in your checkbook, snickers at the balance and returns it to you.
+          --- HIT ANY KEY ---
+
+He reads the game show letter and returns it to you.
+          --- HIT ANY KEY ---
+
+He counts your money and returns it to you.
+          --- HIT ANY KEY ---
+
+He looks at the ticket and returns it to you.
+          --- HIT ANY KEY ---
+
+He examines your AAirpAAss and returns it to you.
+          --- HIT ANY KEY ---
+
+He looks at the rental coupon and returns it to you.
+          --- HIT ANY KEY ---
+
+He checks your ID badge and returns it to you.
+          --- HIT ANY KEY ---
+
+He looks at the battery pack and returns it to you.
+          --- HIT ANY KEY ---
+
+You have arrived at California Customs.  There is a long table here.  The
+security gate to the west is closed.
+   There is a statement here
+   This is a diagram or map of some kind.
+   There is a copy of GQ here
+   There is a nose hair puller here
+   There is a garlic smusher here
+   There is an Itty-bitty Crowbar here
+   There is an SPWA joy buzzer here.
+   There are some stamps
+   This is your BoAArding Stub
+   There is a sign here
+   There is a customs agent standing behind the table.
+He examines everything else on the table and tells you that it is illegal to
+bring any of these items into California.  You try to explain that most of the
+items came from California, namely San Jose via Dallas, Atlanta, Chicago, New
+YorK and Newark, but he doesn't listen to you.
+
+               - Just be glad you ain't the 5th one.  We strip search every
+                 fifth passenger, ya know -
+
+He gestures for you to proceed through the gate and you decide to go before he
+changes his mind and asks you to take off your clothes......
+          --- HIT ANY KEY ---
+
+[ Intermission                                        Score: 500  Moves: 479 ]
+Well, you finally made it to LA
+
+In order to continue with Part II, you need to SAVE your game at this point.
+
+Do not change Drive or Directory
+Use the name DONE1 to save the file
+
+When the save is completed, type QUIT.
+
+> 
+<end of input>

@@ -1,0 +1,37 @@
+# Lost Stone Mansion demo: north wing and mirror first, then the west wing; the Bedroom's west exit is the winning room.
+
+
+get flashlight
+turn on flashlight
+n
+get stick
+get water
+n
+get dagger
+get jewelbox
+open jewelbox
+open trapdoor
+n
+n
+get key
+n
+touch mirror
+get brick
+s
+n
+w
+get coins
+n
+get stone
+kill lizard with stone
+get stone
+n
+get sandwich
+n
+e
+d
+get crossbow
+n
+get book
+w
+q

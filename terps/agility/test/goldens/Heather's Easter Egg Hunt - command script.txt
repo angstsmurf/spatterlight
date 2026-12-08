@@ -1,0 +1,92 @@
+
+
+examine plant
+get red egg
+get brown key
+e
+e
+climb ladder
+get pink egg
+w
+w
+w
+examine tank
+get red key
+e
+e
+e
+n
+unlock door with red key
+open door
+get white egg
+get white egg
+s
+w
+w
+w
+w
+examine holder
+get purple egg
+examine mantle
+get yellow key
+e
+n
+unlock door with yellow key
+open door
+get green egg
+get green egg
+s
+w
+nw
+ne
+get purple key
+get orange key
+examine crates
+get black egg
+s
+unlock closet with brown key
+pray
+unlock closet with brown key
+open closet
+get striped egg
+get striped egg
+w
+open stall
+get indigo egg
+get indigo egg
+e
+e
+unlock cabinet with orange key
+open cabinet
+get brown egg
+get brown egg
+sw
+get pot
+w
+open sand box
+get blue toy
+get blue toy
+w
+push wagon
+get violet egg
+open box
+get red toy
+get red toy
+get purple toy
+e
+climb ladder
+slide
+get blue egg
+e
+e
+e
+n
+w
+unlock shower door with purple key
+open door
+get yellow egg
+fill pot
+e
+s
+w
+douse fire

@@ -1,0 +1,857 @@
+
+Loading game...
+
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   
+                           THE ADVENTURE WORKSHOP       
+
+                                  Presents
+
+                       T H E  D A R K E S T  R O A D
+
+                    written and designed by Clive Wilson
+
+                              Copyright : 1992
+
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                          THE DARKEST ROAD
+
+                        Shareware Version 1.0a
+
+             (C) 1993 Clive Wilson / The Adventure Workshop
+
+This game is distributed as "Shareware" it is copyright material and NOT free Public Domain. If you enjoy playing this game please register it. Registration costs £5.00 and will encourage the author and allow us to produce more games. See the file DARKEST.DOC for details of how to register.
+
+As the great sadness spread over the land and the darkness drew ever closer from the north, the whispers around the campfires were of some strange dark magic dispensed by the evil one known as the BLACK WANDERER. Far to the north, over the Darklen Moor and beyond the Eagleshorn, is where he is said to dwell, in a vast, grotesque fortress known as 'The Pinnacle'. From within its confines the 'Black One' deals out his awesome powers and covers the land in in the creeping darkness that threatens to envelop all who occupy it...even the beast of the field and the fowl of the air are not safe from this dark malignancy. Then one morn as the sky grew ever greyer and the sun ever weaker, a stranger entered the village...ragged and drawn he begged for sustenance and was grateful for the warm bread and cold milk that was offered him. In return he told of the darkness and of the BLACK WANDERER and his thirst for power. However, he also told of the means to prevent this happening and of the one person who could carry out this task. He told of the power of the SILENT SONG and of the bearer of this power. Of the person who could use this power...of YOU....for you possess the gift of SILENT SONG and YOU alone can drive the darkness from the land.
+
+SILENT SONG was a gift inherited from your father, an elf from beyond the
+Forest of Forgiveness and your mother, Sharra, a princess of the Winged Elves
+from the distant Far Shores. It was something that you had always sensed you
+possessed but knew not what it was for nor how to use it. For many hours the
+Stranger instructed you in its arts and how best to impart its power, then
+finally he turned wearily to you and said "I have done all I can, it is now
+in your hands. Go forth and defeat the evil one who is controlling this
+darkness and return the land to safety."
+With that he clasped your hand and smiled slowly...."Goodness will always
+triumph..." Then turning slowly he made his way towards the spreading gloom
+and the coldness of the north.
+You must now take the Darkest Road and seek out the BLACK WANDERER. Once you
+have located him use the magic of the SILENT SONG to send him back to the
+festering pit that spewed him forth.......
+          --- HIT ANY KEY ---
+
+[ Outside Homestead Farmhouse                             Score: 0  Moves: 0 ]
+You stand outside your little farmhouse which you can see has a small sign
+hanging a little lopsidedly from the eaves. To the east you can see a small
+barn while off to the north stretch the vast grasslands of the Western Reaches.
+The doorway to your house is badly in need of a fresh lick of paint and the
+rest of the house is just as bad. A sighing wind seems to curl down from the
+north causing you to shiver rather unceremoniously on the doorstep. As you
+sniff the air, you sense that winter is on the way.
+   The farmhouse is in front of you.
+   The sign hangs above the door.
+   The door looks solid.
+
+> w
+[ Inside Homestead Farmhouse                              Score: 0  Moves: 1 ]
+Well this is a homely sort of place. The walls appear to be lined with a kind
+of wood panelling that is badly in need of repair. An old wooden desk sits
+rather ornately in one corner while in another a small table stands pushed
+against the wall. A large chair, which has quite obviously seen much better
+days, sits rather forlornly in the centre of the otherwise empty room.
+The bedroom lies to the west and the way out is east.
+   Some wood panelling lines the walls.
+   A wooden desk is here.
+   A table is in the room.
+   The chair looks very comfy.
+
+> open desk
+[ Inside Homestead Farmhouse                              Score: 0  Moves: 2 ]
+The desk creaaaaaaaaaaaaks open... (Good sound effects, huh?)
+
+> examine desk
+[ Inside Homestead Farmhouse                              Score: 1  Moves: 3 ]
+A few hungry mice scurry out of the desk and away into a convenient hole. All that remains inside is a small piece of paper tucked away in one dark corner.
+
+> get paper
+[ Inside Homestead Farmhouse                              Score: 1  Moves: 4 ]
+You pick up the small paper.
+
+> examine chair
+[ Inside Homestead Farmhouse                              Score: 2  Moves: 5 ]
+You poke your hand down the side of the chair and are disgusted to discover old crumbs, the odd coin or two, something horribly gooey and .... something else!
+
+> get map
+[ Inside Homestead Farmhouse                              Score: 2  Moves: 6 ]
+You pick up the small map.
+
+> w
+[ The Bedroom at Homestead                                Score: 2  Moves: 7 ]
+The bedroom of your little farmhouse is somewhat sparsely furnished. The bed
+itself is a rather nondescript heap of less than clean mattress and bedclothes.
+A small bedside table wobbles rather unsteadily on the worn and tarnished
+carpet that just fails to reach to the walls of the room. The aforementioned
+walls are adorned with drab, peeling fawn paint that completely fails to
+capture the attention. Little else of interest can be seen in the bedroom
+although one small spider does scuttle merrily about the room studiously
+avoiding your grasp. An open doorway leads east to the lounge.
+   A tiny spider scurries about.
+   The ricketty table is here.
+   The bed is in a bit of a mess.
+   A mattress is on the bed.
+   The bedclothes lie crumpled on the bed.
+   The carpet looks rather dirty.
+
+> examine table
+[ The Bedroom at Homestead                                Score: 3  Moves: 8 ]
+On the table you find a small orb. I'll bet you make light work of things from now on.
+
+> get orb
+[ The Bedroom at Homestead                                Score: 3  Moves: 9 ]
+You pick up the small orb.
+
+> e
+[ Inside Homestead Farmhouse                             Score: 3  Moves: 10 ]
+Well this is a homely sort of place. The walls appear to be lined with a kind
+of wood panelling that is badly in need of repair. An old wooden desk sits
+rather ornately in one corner while in another a small table stands pushed
+against the wall. A large chair, which has quite obviously seen much better
+days, sits rather forlornly in the centre of the otherwise empty room.
+The bedroom lies to the west and the way out is east.
+   Some wood panelling lines the walls.
+   A wooden desk is here.
+   A table is in the room.
+   The chair looks very comfy.
+
+> e
+[ Outside Homestead Farmhouse                            Score: 3  Moves: 11 ]
+You stand outside your little farmhouse which you can see has a small sign
+hanging a little lopsidedly from the eaves. To the east you can see a small
+barn while off to the north stretch the vast grasslands of the Western Reaches.
+The doorway to your house is badly in need of a fresh lick of paint and the
+rest of the house is just as bad. A sighing wind seems to curl down from the
+north causing you to shiver rather unceremoniously on the doorstep. As you
+sniff the air, you sense that winter is on the way.
+   The farmhouse is in front of you.
+   The sign hangs above the door.
+   The door looks solid.
+
+> e
+[ The Barn at Homestead                                  Score: 3  Moves: 12 ]
+The old barn stands anciently before you like a ramshackle old shed badly in
+need of repair. The doors hang forlornly from the rusty hinges leaving scuff
+tracks in the damp earth. You feel a sudden chill in the autumn air as a cold
+wind from the north begins to creep down the land. The odd gull can be seen
+soaring overhead as it makes its weary way homeward through the azure sky.
+The sun smiles wanly down upon the farmhouse as if it too realizes that summer
+has finally gone. The entrance to the barn lies to the east.
+   An old barn lies ahead.
+   The hinges look very rusty.
+
+> e
+[ Inside the Barn                                        Score: 3  Moves: 13 ]
+Standing inside the old barn, you can just make out a pile of hay in one dark
+corner with what appears to be an old manger, dried out and unused, set off to
+one side of the hay. A strange, musty smell fills your senses, reminding you
+of the cattle you once owned in those halcyon days now gone. Sadness seems to
+well up in you as you remember what once was and what can never come again.
+Ah well, you muse, brushing the hair from your eyes, what must be, must be.
+The exit from the barn lies west.
+   The haystack is a bit smelly.
+   The manger sits within the barn.
+
+> examine haystack
+[ Inside the Barn                                        Score: 4  Moves: 14 ]
+Ouch! You have found the proverbial needle in a haystack. Aren't you a clevercloggs!
+
+> examine haystack
+[ Inside the Barn                                        Score: 5  Moves: 15 ]
+Rummaging much deeper into the haystack (risking life and limb), you discover a small book. (PROGRAMMER'S COMMENT: Pretty logical, eh?)
+
+> get needle
+[ Inside the Barn                                        Score: 5  Moves: 16 ]
+You pick up the thin needle.
+
+> get book
+[ Inside the Barn                                        Score: 5  Moves: 17 ]
+You pick up the ancient book.
+
+> examine manger
+[ Inside the Barn                                        Score: 5  Moves: 18 ]
+The manger is filthy and would appear to be empty. Good job old J.C. didn't frequent this barn!
+
+> examine manger
+[ Inside the Barn                                        Score: 6  Moves: 19 ]
+Well, would you believe it! (YES, I'D BELIEVE ANYTHING!) An old grimy map is lying in the bottom of the manger.
+
+> get torn map
+[ Inside the Barn                                        Score: 6  Moves: 20 ]
+You pick up the torn map.
+
+> read torn map
+[ Inside the Barn                                        Score: 6  Moves: 21 ]
+
+                           THE HIDDEN WAY OF ERINMOR
+
+This is the secret way through Death Swamp. Guard this map well! Without it you will surely perish.
+
+> w
+[ The Barn at Homestead                                  Score: 6  Moves: 22 ]
+The old barn stands anciently before you like a ramshackle old shed badly in
+need of repair. The doors hang forlornly from the rusty hinges leaving scuff
+tracks in the damp earth. You feel a sudden chill in the autumn air as a cold
+wind from the north begins to creep down the land. The odd gull can be seen
+soaring overhead as it makes its weary way homeward through the azure sky.
+The sun smiles wanly down upon the farmhouse as if it too realizes that summer
+has finally gone. The entrance to the barn lies to the east.
+   An old barn lies ahead.
+   The hinges look very rusty.
+
+> w
+[ Outside Homestead Farmhouse                            Score: 6  Moves: 23 ]
+You stand outside your little farmhouse which you can see has a small sign
+hanging a little lopsidedly from the eaves. To the east you can see a small
+barn while off to the north stretch the vast grasslands of the Western Reaches.
+The doorway to your house is badly in need of a fresh lick of paint and the
+rest of the house is just as bad. A sighing wind seems to curl down from the
+north causing you to shiver rather unceremoniously on the doorstep. As you
+sniff the air, you sense that winter is on the way.
+   The farmhouse is in front of you.
+   The sign hangs above the door.
+   The door looks solid.
+
+> n
+[ The Grasslands of the Reaches                          Score: 6  Moves: 24 ]
+You stand upon the lush grasslands of the Western Reaches. A dark forest lies ominously to the north while from the east a fetid, damp aroma assails your senses. The Reaches continue west towards a great rolling river and then turn northwards toward the ancient Dead Plains. The dark forest ahead of you seems almost to entice you into its clutches but some sixth sense warns you that all is not as calm and tranquil as would appear. The path to Homestead runs south from here.
+
+> w
+[ The Grasslands of the Reaches                          Score: 6  Moves: 25 ]
+The vast grasslands stretch off to the north and east and to the west the great Raddahalladran River surges dangerously past you on its long and arduous journey from the Western Sanctuaries to the sea. To the north a strange, almost surreal, darkness can be seen as if some great storm was approaching almost unseen and unheard. The sudden cry of a passing gull seems to drag you out of your reverie.
+
+> n
+[ The Western Reaches                                    Score: 6  Moves: 26 ]
+This narrow tract of land runs between the towering Harm's Ridge to the west and the eerie Forest of Silence to the east. Some way off to the northwest another dark forest can be seen. The Forest of Silence broods alongside your path as you trudge along and its darkness combined with the peaks of the Ridge casts long shadows across the track. A pathway wends east into the forest while the main track runs north and south.
+
+> n
+[ The Western Reaches                                    Score: 6  Moves: 27 ]
+The grasslands continue to the north and south through what looks like a
+tunnel created by the Ridge to the west and impenetrable shrubbery to the
+east. This strange avenue seems almost not of this world. The track through
+the grasslands wends north and south.
+   A dead elf lies on the ground before you.
+
+> examine elf
+[ The Western Reaches                                    Score: 7  Moves: 28 ]
+The poor elf has been dead for days. He is naked apart from his elven shoes.
+
+> get shoes
+[ The Western Reaches                                    Score: 7  Moves: 29 ]
+You pick up the elven shoes.
+
+> wear shoes
+[ The Western Reaches                                    Score: 7  Moves: 30 ]
+You put on the shoes.
+
+> s
+[ The Western Reaches                                    Score: 7  Moves: 31 ]
+This narrow tract of land runs between the towering Harm's Ridge to the west and the eerie Forest of Silence to the east. Some way off to the northwest another dark forest can be seen. The Forest of Silence broods alongside your path as you trudge along and its darkness combined with the peaks of the Ridge casts long shadows across the track. A pathway wends east into the forest while the main track runs north and south.
+
+> e
+[ The Forest of Silence                                  Score: 7  Moves: 32 ]
+All is fairly quiet within the dark and brooding forest. Autumnal leaves
+carpet the otherwise bare forest floor while immense old trees tower
+majestically into the azure sky, obscuring the fading warmth and light of the
+sun. As you stand in the silence, an occasional leaf tumbles lazily from the
+heights to dance fleetingly before your eyes. Well-worn tracks lead in all
+directions.
+   The leaves are dry and brittle here.
+
+> n
+[ The Clearing in the Forest                             Score: 7  Moves: 33 ]
+You find yourself in a small clearing in the forest. A strange ethereal light
+fills the clearing and standing tall before you, light filtering through his
+translucent body is the Shade of the Forest, his sightless eyes fixed intently
+upon you causing you to freeze momentarily with awe at this frightening sight.
+   The Shade of the Forest stands before you.
+
+> z
+[z -> wait]
+[ The Clearing in the Forest                            Score: 12  Moves: 34 ]
+The Shade of the Forest approaches and his gentle voice speaks: "For thy true silence I give thee this word - 'tween the peaks of the Jagged Edge and the ancient Eagleshorn there lies a secret way. To pass, my friend, thou must say the sacred word MAJIK at the appointed place." Time passes...
+
+> s
+[ The Forest of Silence                                 Score: 12  Moves: 35 ]
+All is fairly quiet within the dark and brooding forest. Autumnal leaves
+carpet the otherwise bare forest floor while immense old trees tower
+majestically into the azure sky, obscuring the fading warmth and light of the
+sun. As you stand in the silence, an occasional leaf tumbles lazily from the
+heights to dance fleetingly before your eyes. Well-worn tracks lead in all
+directions.
+   The leaves are dry and brittle here.
+
+> w
+[ The Western Reaches                                   Score: 12  Moves: 36 ]
+This narrow tract of land runs between the towering Harm's Ridge to the west and the eerie Forest of Silence to the east. Some way off to the northwest another dark forest can be seen. The Forest of Silence broods alongside your path as you trudge along and its darkness combined with the peaks of the Ridge casts long shadows across the track. A pathway wends east into the forest while the main track runs north and south.
+
+> n
+[ The Western Reaches                                   Score: 12  Moves: 37 ]
+The grasslands continue to the north and south through what looks like a
+tunnel created by the Ridge to the west and impenetrable shrubbery to the
+east. This strange avenue seems almost not of this world. The track through
+the grasslands wends north and south.
+   A dead elf lies on the ground before you.
+
+> n
+[ The Dead Plains                                       Score: 12  Moves: 38 ]
+The Reaches merge here into the region known as the Dead Plains - a sprawling, barren land that lies in the northern parts of the land up to the Jagged Edge Mountains. No signs of life can be seen in any direction apart from the occasional bird flying on its journey overhead. Wearily you hunch your tired shoulders against the freshening wind.
+
+> n
+[ The Dead Plains                                       Score: 12  Moves: 39 ]
+The Dead Plains stretch out before you and just to the north the towering peaks of the Jagged Edge loom menacingly before you. A large blue lake lies just to the west and to the east can be seen some old stonework. As you gaze around you, it becomes apparent that a great darkness is creeping down from the northlands blocking all light that emanates from there.
+
+> swim lake
+[ The Bottomless Lake                                   Score: 12  Moves: 40 ]
+You are swimming in the still waters of the beautiful Bottomless Lake. The water is crystal clear but as you look down you are unable to make anything out. The lake stretches out on all sides and the only shore that can be seen is the one you have just left. It lies off to the east.
+
+> d
+[ The Bottomless Lake                                   Score: 12  Moves: 41 ]
+The current here beneath the surface is not terribly strong and you are able
+to swim quite easily. The water is so blue that it quite takes your breath
+away. As you swim, you become aware of the quiet and solitude beneath the
+surface and you also come to realize that there are no fish to be seen
+anywhere.
+   The Mermaid floats within the peaceful lake.
+
+> kiss mermaid
+[ The Bottomless Lake                                   Score: 17  Moves: 42 ]
+She smiles a sad smile and whispers tenderly in your ear, "Thou art truly kind and lovely. That kiss has brushed away my tear. Now I must depart - FAREWELL."
+
+> u
+[ The Bottomless Lake                                   Score: 17  Moves: 43 ]
+You are swimming in the still waters of the beautiful Bottomless Lake. The water is crystal clear but as you look down you are unable to make anything out. The lake stretches out on all sides and the only shore that can be seen is the one you have just left. It lies off to the east.
+
+> swim lake
+[ The Dead Plains                                       Score: 17  Moves: 44 ]
+The Dead Plains stretch out before you and just to the north the towering peaks of the Jagged Edge loom menacingly before you. A large blue lake lies just to the west and to the east can be seen some old stonework. As you gaze around you, it becomes apparent that a great darkness is creeping down from the northlands blocking all light that emanates from there.
+
+> s
+[ The Dead Plains                                       Score: 17  Moves: 45 ]
+The Reaches merge here into the region known as the Dead Plains - a sprawling, barren land that lies in the northern parts of the land up to the Jagged Edge Mountains. No signs of life can be seen in any direction apart from the occasional bird flying on its journey overhead. Wearily you hunch your tired shoulders against the freshening wind.
+
+> w
+[ The Forest of Forgiveness                             Score: 17  Moves: 46 ]
+You are within the Forest of Forgiveness where the silence is not quite so overpowering. The trees stand tall but the sunlight filters down to you casting a hazy light through the twinkling trees. Some ways seem impassable but a well-worn track winds south.
+
+> s
+[ The Forest of Forgiveness                             Score: 17  Moves: 47 ]
+The mighty trees, though impenetrable to the east, thin out to the west. A strange presence seems to fill this place - almost as you are in close proximity to a God. The pathway winds westward and north around the base of the huge trees, the roots of which are gnarled and breaking the surface in their search for moisture. Here and there, high above, patches of blue sky manage to filter the light through to where you stand.
+
+> w
+[ The Forest of Forgiveness                             Score: 17  Moves: 48 ]
+At the western edge of the great forest you find yourself surrounded by a
+stillness that all but fills the air. An ancient man, white beard flowing
+almost to the forest floor, stands before you. "I am the Guardian of this
+Forest," he calls in a small, broken voice. "Only those of great Goodness may
+pass this way!"
+As you look at the ancient form, you are aware of the purity emanating from
+him. Behind him, to the south, you can see the entrance to a cave.
+   The Guardian stands before you.
+
+> s
+[ The Cavern Of Life                                    Score: 17  Moves: 49 ]
+You find yourself within the exquisite Cavern of Life, an ancient burial
+chamber from a bygone age. The very oxygen within this cavern is rich with
+life and you feel a sense almost of reverence in this silent place. A great
+feeling of well-being fills you to overflowing. From within, you can see the
+Guardian waiting outside the cavern entrance, protecting you from all possible
+evil. For just a moment you pause to take in this wonderful feeling, wishing
+that you could take it with you always. The exit from the cavern is to the
+north.
+   A beautiful mask is here.
+
+> get mask
+[ The Cavern Of Life                                    Score: 17  Moves: 50 ]
+You pick up the golden mask.
+
+> wear mask
+[ The Cavern Of Life                                    Score: 17  Moves: 51 ]
+You put on the mask.
+
+> n
+[ The Forest of Forgiveness                             Score: 17  Moves: 52 ]
+At the western edge of the great forest you find yourself surrounded by a
+stillness that all but fills the air. An ancient man, white beard flowing
+almost to the forest floor, stands before you. "I am the Guardian of this
+Forest," he calls in a small, broken voice. "Only those of great Goodness may
+pass this way!"
+As you look at the ancient form, you are aware of the purity emanating from
+him. Behind him, to the south, you can see the entrance to a cave.
+   The Guardian stands before you.
+
+> hide mask
+[ The Forest of Forgiveness                             Score: 17  Moves: 53 ]
+The Mask is now hidden about your person.
+
+> e
+[ The Forest of Forgiveness                             Score: 17  Moves: 54 ]
+The mighty trees, though impenetrable to the east, thin out to the west. A strange presence seems to fill this place - almost as you are in close proximity to a God. The pathway winds westward and north around the base of the huge trees, the roots of which are gnarled and breaking the surface in their search for moisture. Here and there, high above, patches of blue sky manage to filter the light through to where you stand.
+
+> n
+[ The Forest of Forgiveness                             Score: 17  Moves: 55 ]
+You are within the Forest of Forgiveness where the silence is not quite so overpowering. The trees stand tall but the sunlight filters down to you casting a hazy light through the twinkling trees. Some ways seem impassable but a well-worn track winds south.
+
+> e
+[ The Dead Plains                                       Score: 17  Moves: 56 ]
+The Reaches merge here into the region known as the Dead Plains - a sprawling, barren land that lies in the northern parts of the land up to the Jagged Edge Mountains. No signs of life can be seen in any direction apart from the occasional bird flying on its journey overhead. Wearily you hunch your tired shoulders against the freshening wind.
+
+> s
+[ The Western Reaches                                   Score: 17  Moves: 57 ]
+The grasslands continue to the north and south through what looks like a
+tunnel created by the Ridge to the west and impenetrable shrubbery to the
+east. This strange avenue seems almost not of this world. The track through
+the grasslands wends north and south.
+   A dead elf lies on the ground before you.
+
+> s
+[ The Western Reaches                                   Score: 17  Moves: 58 ]
+This narrow tract of land runs between the towering Harm's Ridge to the west and the eerie Forest of Silence to the east. Some way off to the northwest another dark forest can be seen. The Forest of Silence broods alongside your path as you trudge along and its darkness combined with the peaks of the Ridge casts long shadows across the track. A pathway wends east into the forest while the main track runs north and south.
+
+> s
+[ The Grasslands of the Reaches                         Score: 17  Moves: 59 ]
+The vast grasslands stretch off to the north and east and to the west the great Raddahalladran River surges dangerously past you on its long and arduous journey from the Western Sanctuaries to the sea. To the north a strange, almost surreal, darkness can be seen as if some great storm was approaching almost unseen and unheard. The sudden cry of a passing gull seems to drag you out of your reverie.
+
+> e
+[ The Grasslands of the Reaches                         Score: 17  Moves: 60 ]
+You stand upon the lush grasslands of the Western Reaches. A dark forest lies ominously to the north while from the east a fetid, damp aroma assails your senses. The Reaches continue west towards a great rolling river and then turn northwards toward the ancient Dead Plains. The dark forest ahead of you seems almost to entice you into its clutches but some sixth sense warns you that all is not as calm and tranquil as would appear. The path to Homestead runs south from here.
+
+> e
+[ The Grasslands of the Reaches                         Score: 17  Moves: 61 ]
+The grasslands appear less lush in this part of the land. A track meanders east
+into what appears to be a damp swamplike place. The grim forestland lies to the
+north but the passage south is blocked by thick, impenetrable bracken that
+causes all manner of discomfort as you prod and poke at it. The fetid aromas
+from the east seem much more pronounced here and your stomach churns as you try
+to block out the disgusting stench. The ground also seems a little less solid
+as you get closer to the swampland. A track wends west towards Homestead.
+   The bracken is thick and tangled here.
+
+> e
+[ Death Swamp                                           Score: 17  Moves: 62 ]
+You are floundering through the evil swamp, up to your waist in the disgusting water. However hard you try it becomes more and more difficult to keep on what appears to be the right path. The passage east is blocked by tangled weed and south by thick gorse. From the north a disgusting smell is carried down by the billowing wind causing you to put a hand over your nostrils to block out the aromas. The path appears to head north from here.
+
+> wear mask
+[ Death Swamp                                           Score: 17  Moves: 63 ]
+You put on the mask.
+
+> n
+[ Death Swamp                                           Score: 17  Moves: 64 ]
+Deeper still into the swamp, the pathway now becomes somewhat clearer and the atmosphere appears to have dried up a little but the marsh gases are swirling thickly about. To the north the swamp gives way to rather more solid moorland that seems almost enticing compared to this devilish swampland. There are no obvious ways apart from north and south. Certain death awaits if you were to stray from the clearly defined track.
+
+> n
+[ Darklen Moor                                          Score: 17  Moves: 65 ]
+Darklen Moor stretches darkly out before you, a dreary, forgotten place, a land that time forgot. A thin, damp mist hangs over the silent moor. The mist has probably come down off the Eagleshorn Mountains to the north. As the mist swirls about you you can just make out a few of the towering peaks of the ancient Eagleshorn, grey-hued in this light. Pathways lead north and south.
+
+> wait
+[ Darklen Moor                                          Score: 17  Moves: 66 ]
+As you wait, so a strong breeze clears away some of the marsh gases.
+
+> n
+[ Darklen Moor                                          Score: 17  Moves: 67 ]
+You wander aimlessly through the depressing moorland as the chill seems to
+penetrate right through to your very bones. Various bits of scrub lie around
+and a rock sits unceremoniously before you. The moorland is very open to the
+elements and a fine drizzle peppers down upon your upturned face as you gaze
+hopefully into the sky, looking for some signs of better weather. The track
+you are following wends north and south.
+   A large rock stands before you.
+
+> move rock
+[ Darklen Moor                                          Score: 22  Moves: 68 ]
+With great effort you manage to move the rock a fraction but enough to find something interesting underneath.
+
+> get key
+[ Darklen Moor                                          Score: 22  Moves: 69 ]
+You pick up the old key.
+
+> s
+[ Darklen Moor                                          Score: 22  Moves: 70 ]
+Darklen Moor stretches darkly out before you, a dreary, forgotten place, a land that time forgot. A thin, damp mist hangs over the silent moor. The mist has probably come down off the Eagleshorn Mountains to the north. As the mist swirls about you you can just make out a few of the towering peaks of the ancient Eagleshorn, grey-hued in this light. Pathways lead north and south.
+
+> s
+[ Death Swamp                                           Score: 22  Moves: 71 ]
+Deeper still into the swamp, the pathway now becomes somewhat clearer and the atmosphere appears to have dried up a little but the marsh gases are swirling thickly about. To the north the swamp gives way to rather more solid moorland that seems almost enticing compared to this devilish swampland. There are no obvious ways apart from north and south. Certain death awaits if you were to stray from the clearly defined track.
+
+> s
+[ Death Swamp                                           Score: 22  Moves: 72 ]
+You are floundering through the evil swamp, up to your waist in the disgusting water. However hard you try it becomes more and more difficult to keep on what appears to be the right path. The passage east is blocked by tangled weed and south by thick gorse. From the north a disgusting smell is carried down by the billowing wind causing you to put a hand over your nostrils to block out the aromas. The path appears to head north from here.
+
+> w
+[ The Grasslands of the Reaches                         Score: 22  Moves: 73 ]
+The grasslands appear less lush in this part of the land. A track meanders east
+into what appears to be a damp swamplike place. The grim forestland lies to the
+north but the passage south is blocked by thick, impenetrable bracken that
+causes all manner of discomfort as you prod and poke at it. The fetid aromas
+from the east seem much more pronounced here and your stomach churns as you try
+to block out the disgusting stench. The ground also seems a little less solid
+as you get closer to the swampland. A track wends west towards Homestead.
+   The bracken is thick and tangled here.
+
+> w
+[ The Grasslands of the Reaches                         Score: 22  Moves: 74 ]
+You stand upon the lush grasslands of the Western Reaches. A dark forest lies ominously to the north while from the east a fetid, damp aroma assails your senses. The Reaches continue west towards a great rolling river and then turn northwards toward the ancient Dead Plains. The dark forest ahead of you seems almost to entice you into its clutches but some sixth sense warns you that all is not as calm and tranquil as would appear. The path to Homestead runs south from here.
+
+> w
+[ The Grasslands of the Reaches                         Score: 22  Moves: 75 ]
+The vast grasslands stretch off to the north and east and to the west the great Raddahalladran River surges dangerously past you on its long and arduous journey from the Western Sanctuaries to the sea. To the north a strange, almost surreal, darkness can be seen as if some great storm was approaching almost unseen and unheard. The sudden cry of a passing gull seems to drag you out of your reverie.
+
+> n
+[ The Western Reaches                                   Score: 22  Moves: 76 ]
+This narrow tract of land runs between the towering Harm's Ridge to the west and the eerie Forest of Silence to the east. Some way off to the northwest another dark forest can be seen. The Forest of Silence broods alongside your path as you trudge along and its darkness combined with the peaks of the Ridge casts long shadows across the track. A pathway wends east into the forest while the main track runs north and south.
+
+> n
+[ The Western Reaches                                   Score: 22  Moves: 77 ]
+The grasslands continue to the north and south through what looks like a
+tunnel created by the Ridge to the west and impenetrable shrubbery to the
+east. This strange avenue seems almost not of this world. The track through
+the grasslands wends north and south.
+   A dead elf lies on the ground before you.
+
+> n
+[ The Dead Plains                                       Score: 22  Moves: 78 ]
+The Reaches merge here into the region known as the Dead Plains - a sprawling, barren land that lies in the northern parts of the land up to the Jagged Edge Mountains. No signs of life can be seen in any direction apart from the occasional bird flying on its journey overhead. Wearily you hunch your tired shoulders against the freshening wind.
+
+> n
+[ The Dead Plains                                       Score: 22  Moves: 79 ]
+The Dead Plains stretch out before you and just to the north the towering peaks of the Jagged Edge loom menacingly before you. A large blue lake lies just to the west and to the east can be seen some old stonework. As you gaze around you, it becomes apparent that a great darkness is creeping down from the northlands blocking all light that emanates from there.
+
+> e
+[ The Dead Plains                                       Score: 22  Moves: 80 ]
+You are crossing the barren and desolate Dead Plains some midway between the Bottomless Lake and the Eagleshorn. Off to the east some old ruins can be seen standing bleakly against the darkening sky. Your passage south and north seems to be blocked by impenetrable gorse which lies tangled and thick in both of those directions. Only the east-west roadway seems clear.
+
+> e
+[ The Ruins                                             Score: 22  Moves: 81 ]
+You stand within an ancient ruin which has lost most of its shape throughout
+the ages. To the north a small window looks out onto the mountain ranges while
+the only thing of interest within the ruin is a well-worn dais which appears
+to have a circular metal insert upon it. A fine mist crawls along the ground
+towards you and it seems to be emanating from the east in the direction of the
+oppressive Darklen Moor.
+   The window is high above.
+   The dais sits within the ruin.
+
+> put orb
+[ The Ruins                                             Score: 23  Moves: 82 ]
+As you place the orb upon the dais a strange light from the sky strikes both orb and dais! Quickly, you snatch the orb back again.
+
+> stand dais
+[ The Ruins                                             Score: 23  Moves: 83 ]
+You clamber up onto the dais.
+
+> up window
+[ The Eagleshorn                                        Score: 23  Moves: 84 ]
+You stand on a small outcrop 'tween the majestic peaks of the Jagged Edge and the Eagleshorn. An air of mystery surrounds you as you stare upwards at the unscalable heights. The only obvious exit from the outcrop is back through the ruin's window again.
+
+> say majik
+[ The Crypt of the Demon                                Score: 40  Moves: 85 ]
+As you whisper the word, a great sigh rises from the mountain and a portion of
+it seems to slide to one side. A strange, disembodied voice cries, "Behold!
+The Secret Way through the Eagleshorn. Study well thy sacred book, it contains
+many truths. Now come with me........."
+
+You stand within the Crypt of the Demon which lies deep within the Eagleshorn. From this point does The Darkest Road so begin and from here to the Pinnacle thy path be fraught with danger. Take heed now but be brave - faint hearts have no place within these crypts. This chamber is empty and there would appear to be no way out!
+
+> say warning
+[ The Crypt of the Demon                                Score: 45  Moves: 86 ]
+As you utter the word, a portion of the heavy wall swings free to reveal yet another chamber beyond. Boldly, you step through into what lies in wait.
+
+This cavern is much like the last. The walls are smooth to the touch and the floor is unmarked as though you are the first to pass this way for a long, long time. The cavern's only exit appears to be a small passageway leading off to the northwest.
+
+> nw
+[ The Crypt of the Demon                                Score: 45  Moves: 87 ]
+This chamber is chilling to the core and a sense of true evil fills the air.
+The passage turns back on itself, heading eastwards towards a much brighter
+cavern. With a sense of unease, you pause for a moment to allow your eyes to
+become a little more accustomed to the bright light emanating from the east.
+The only other way out of here is via the passage you entered which lies to
+the southeast.
+   The Wraiths hover menacingly before you.
+
+> stand still
+[ The Crypt of the Demon                                Score: 45  Moves: 88 ]
+As you remain perfectly still, the Wraiths seem to lose interest in you and they float away into the darkness.
+
+> e
+[ The Shrine of the Demon                               Score: 45  Moves: 89 ]
+Behold! The Shrine of the Demon! This unholy shrine glitters with all the
+falsity of evil. A deep sense of foreboding wells up inside you as you stare
+to the north. Coming from that direction is a terrible smell. You somehow know
+that your path lies that way but it would probably be safer and wiser to leave
+this evil place!
+   The shrine is very gaudy.
+
+> examine shrine
+[ The Shrine of the Demon                               Score: 45  Moves: 90 ]
+Upon the shrine you discover a shiny platter that attracts your attention by the dazzle that emanates from it.
+
+> pray shrine
+[ The Shrine of the Demon                               Score: 50  Moves: 91 ]
+Your prayers appear to have been answered.......a small, beautiful goblet materializes upon the shrine.
+
+> get goblet
+[ The Shrine of the Demon                               Score: 50  Moves: 92 ]
+You pick up the golden goblet.
+
+> cut finger
+[ The Shrine of the Demon                               Score: 50  Moves: 93 ]
+As you prick your finger with the needle, your precious blood drips slowly into the goblet.
+
+> n
+[ The Demon's Lair                                      Score: 50  Moves: 94 ]
+Here is the Demon's Lair and here is the Demon. He glowers at you with evil
+red eyes, his slavering jaws tinged with the blood of his victims. Coarse
+black hair covers his body and his talons are long and sharp. A pile of filthy
+ancient bones lies in a corner while behind the Demon you can see another dark
+passageway.
+   The bones appear to be very old.
+   The Demon towers over you.
+
+> give goblet
+[ The Demon's Lair                                      Score: 50  Moves: 95 ]
+The Demon clutches the goblet and lifts it eagerly to his mouth. Gleefully, he begins to drink your blood. Careful, he may develop a taste for it.
+
+> examine demon
+[ The Demon's Lair                                      Score: 55  Moves: 96 ]
+As the Demon quaffs from the goblet, he moves slightly to one side and you spy something sparkling on the ground at his feet.
+
+> get diamond
+[ The Demon's Lair                                      Score: 55  Moves: 97 ]
+You pick up the precious diamond.
+
+> move bones
+[ The Demon's Lair                                      Score: 60  Moves: 98 ]
+As they crumble into nothing you discover a small sigil lying within the dusty remains.
+
+> get sigil
+[ The Demon's Lair                                      Score: 60  Moves: 99 ]
+You pick up the tiny sigil.
+
+> n
+[ The Portal of the Gods                               Score: 60  Moves: 100 ]
+You have emerged from the crypts into a large, impressive hallway. Great statues line the hall, probably likenesses of the rulers of this land from long ages past.  As you gaze in awe at these huge figures, you suddenly realize that your way back into the caverns has been sealed! The Demon has the last laugh on you! The only other way out of this hall lies to the northwest.
+
+> bow
+[ The Portal of the Gods                               Score: 64  Moves: 101 ]
+Your humility becomes you. The Gods smile down upon you and bless you.
+
+> nw
+[ The Portal of the Gods                               Score: 64  Moves: 102 ]
+This grand corridor leads from the hallway and then branches, one way appears to continue west towards a brightly lit room while the other turns southwest down another passageway. Tapestries hang from the walls in this corridor and you wonder who could have created such an opulent place so deep within the Eagleshorn mountains.
+
+> w
+[ The Idol of the Gods                                 Score: 64  Moves: 103 ]
+You stand in a small, brightly-lit room, the centre point of which is is a
+huge one-eyed idol which appears to stand guard over this place. A strange
+doorway lies to the west, shimmering translucently as you gaze upon it. This
+small room is very quiet, hushed beyond reasoning and you begin to feel rather
+apprehensive.
+   The Idol towers in front of you.
+
+> insert diamond
+[ The Idol of the Gods                                 Score: 64  Moves: 104 ]
+You place the diamond into the Idol's eye and a beam of light deflects off it and strikes the door which appears mush less substantial now.
+
+> e
+[ The Portal of the Gods                               Score: 64  Moves: 105 ]
+This grand corridor leads from the hallway and then branches, one way appears to continue west towards a brightly lit room while the other turns southwest down another passageway. Tapestries hang from the walls in this corridor and you wonder who could have created such an opulent place so deep within the Eagleshorn mountains.
+
+> sw
+[ The Dining Room of the Portal                        Score: 64  Moves: 106 ]
+You seem to be walking through a dining room of sorts. A great ornate table
+seems to fill the room but strangely, no chairs can be seen. The walls of this
+room are tastefully decorated with murals depicting various scenes from the
+land's history.
+   The table fills the room.
+   The mural is very attractive.
+
+> examine table
+[ The Dining Room of the Portal                        Score: 65  Moves: 107 ]
+Upon the huge table you find some food.
+
+> get food
+[ The Dining Room of the Portal                        Score: 65  Moves: 108 ]
+You pick up the strange food.
+
+> n
+[ The Idol of the Gods                                 Score: 65  Moves: 109 ]
+You stand in a small, brightly-lit room, the centre point of which is is a
+huge one-eyed idol which appears to stand guard over this place. A strange
+doorway lies to the west, shimmering translucently as you gaze upon it. This
+small room is very quiet, hushed beyond reasoning and you begin to feel rather
+apprehensive.
+   The Idol towers in front of you.
+
+> w
+[ The Anteroom                                         Score: 65  Moves: 110 ]
+You stand within a small brightly-lit room. To your dismay, the small doorway you passed through has vanished. The Idol has tricked you - it would seem that you are trapped! The walls of this small room appear to be crumbling!
+
+> examine room
+[ The Anteroom                                         Score: 66  Moves: 111 ]
+You cleverly discover a loose stone in the wall!
+
+> get stone
+[ The Anteroom                                         Score: 67  Moves: 112 ]
+As you remove the stone, you discover a small coin lodged behind it. Hmmmnn! Why would anyone put a coin behind a stone?
+
+> get coin
+[ The Anteroom                                         Score: 67  Moves: 113 ]
+You pick up the tiny coin.
+
+> break stone
+[ The Anteroom                                         Score: 77  Moves: 114 ]
+That was clever! Inside the stone you discover a small statuette!
+
+> examine room
+[ The Anteroom                                         Score: 77  Moves: 115 ]
+In one dark corner of the room you spy a lever!
+
+> pull lever
+[ The Changeling                                       Score: 80  Moves: 116 ]
+As you pull the lever, a trapdoor opens at your feet sending you tumbling ever
+downwards...............
+
+You have tumbled safely down from the Portal of the Gods to find yourself in a
+green valley somewhere deep within the Eagleshorn. Towards the west you can
+see a tower reaching for the sky which must be the Pinnacle. As you stare in
+awe you become aware of a strange creature standing before you.
+   The Changeling is before you.
+
+> look changeling
+[ The Changeling                                       Score: 82  Moves: 117 ]
+As you stare into his eyes, he suddenly realizes that he is just like you. He stands back with a half-smile upon his face.
+
+> w
+[ The Changeling's Lair                                Score: 82  Moves: 118 ]
+Strange feelings try to overwhelm you as you manage to get past the Changeling and you are disorientated. As you stare upward at the changing sky is seems to spin madly before your very eyes. You know not which way to turn...hither and thither...you lose all sense of time and space.....
+
+> rub statuette
+[ The Green Valley                                     Score: 82  Moves: 119 ]
+As you rub the statuette, you find your senses returning. A strange vapour has been released from the statuette allowing you to function normally again. It was lucky you had the statuette.
+
+You now find yourself close to the edge of the valley where the grass is even
+greener than it was before. There is a great feeling of peace and tranquility
+about this valley that belies the fact that you are closer yet to the evil
+Pinnacle which rises darkly just beyond.
+   A dog prances merrily about.
+
+> feed dog
+[ The Green Valley                                     Score: 85  Moves: 120 ]
+The dog ravenously wolfs down the strange food. Suddenly, his eyes are upon you and as you blink, so the dog disappears and a cat stands in its place!
+
+> get cat
+[ The Green Valley                                     Score: 85  Moves: 121 ]
+You pick up the small cat.
+
+> s
+[ The Green Valley                                     Score: 85  Moves: 122 ]
+The green grass of the valley ends somewhat abruptly in what appears to be a
+cave entrance that seems to lead back into the Eagleshorn. Strange fronds hang
+about the entrance to the cave which seems to be the only way out of this
+valley. You sense danger ahead, yet what else can be done. You must press on
+to whatever fate has in store for you.
+   The fronds wave about in the breeze.
+
+> examine grasslands
+[ The Green Valley                                     Score: 86  Moves: 123 ]
+Within the long grass you discover a length of rope, somewhat old but quite useable nevertheless.
+
+> get rope
+[ The Green Valley                                     Score: 86  Moves: 124 ]
+You pick up the coiled rope.
+
+> blow fronds
+[ The Green Valley                                     Score: 88  Moves: 125 ]
+As you blow the fronds, they catch on the rock and because they are slimy, they stick there. The way into the cave is now clear.
+
+> w
+[ Within the Pinnacle                                  Score: 88  Moves: 126 ]
+The darkness here is absolute within the Pinnacle. Nothing at all can be seen apart from a tiny pinprick of white light to the north. The floor of this place is rough and rutted and many times you trip in the uneven ground. The exit from the cave lies to the east and the only other way would appear to lie to the north.
+
+> examine floor
+[ Within the Pinnacle                                  Score: 89  Moves: 127 ]
+You find something on the floor.
+
+> get medal
+[ Within the Pinnacle                                  Score: 89  Moves: 128 ]
+You pick up the shiny medal.
+
+> tie rope to cat
+[ Within the Pinnacle                                  Score: 91  Moves: 129 ]
+You tie the rope around the cat and at once he is off, leading you through a maze of tunnels before finally pulling the rope out of your hands and running off into the darkness leaving you to fend for yourself!
+
+You are standing warily before a huge oak doorway that seems to have been forced into the stonework. An oppressive silence hangs over this dank chamber causing you to tread cautiously to prevent the sound of your footfalls from reaching the ears of anyone or anything that may be awaiting you.
+
+> unlock door
+[ Within the Pinnacle                                  Score: 91  Moves: 130 ]
+It is now unlocked.......
+
+> open door
+[ Within the Pinnacle                                  Score: 91  Moves: 131 ]
+The door creaks open...........
+
+> n
+[ Within the Pinnacle                                  Score: 91  Moves: 132 ]
+Another doorway faces you in this chamber. Something, some sixth sense, warns you that some great evil lies beyond this door. As you carefully study the door, you can see that it has no handle and no keyhole. How to open it, you surmise? Perplexed you pause as the emanations from within grow stronger with every passing moment.
+
+> examine door
+[ Within the Pinnacle                                  Score: 92  Moves: 133 ]
+You see only good things..........
+
+> listen
+[ Within the Pinnacle                                  Score: 93  Moves: 134 ]
+You hear only good sounds.........
+
+> say evil
+[ Within the Pinnacle                                  Score: 94  Moves: 135 ]
+And so the door opens...........
+
+> e
+[ The Black Wanderer's Lair                            Score: 94  Moves: 136 ]
+Here, at last, stands the Ultimate of Evils, the Darkest of Magiks, the evil
+Oppressor of Souls, the End of Days, the Black Wanderer, he who shuns all life
+forms. And so, brave adventurer, here, at the end of the Darkest Road, lies
+your true destiny. Here, in this blackest heart of places, where sunlight
+cannot reach, where all hope may be lost, where human life is valued little,
+here is where you make your stand. Humankind's final hope, you, the redeemer,
+courage now, stand your ground. Can you triumph........
+   The Black Wanderer stands tall before you.
+
+> sing song
+
+[ The Black Wanderer's Lair                           Score: 100  Moves: 136 ]
+As thy Song shrills through the air, the Black Wanderer staggers back, total disbelief appearing upon his evil features. He who thought he was immortal, he who feasts upon the flesh of others, defeated by a song....... "NO!" he cries in anguish as he fades finally from the fair land.....
+
+And as he does, so is the land free once more. Thy task is complete, brave
+adventurer. The darkness that threatened the land lifts and fades in the
+freshening breeze and the birdsong is heard once more. A beautiful golden sun
+emerges from behind the darkness to cast its golden light upon the greenest
+hillsides of the land.
+The Mysterious Stranger steps from behind a curtain to greet you. "Brave
+Warrior!" he cries. "The land is saved.......all hail to thee........"
+
+And so a chapter ends but unseen by the Stranger's all-knowing eyes, a seed is
+sown, a seed that will grow and........................
+
+***** You have won! *****
+
+Your score is 100 (out of 100 possible). You have visited 45 locations (out of 51 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

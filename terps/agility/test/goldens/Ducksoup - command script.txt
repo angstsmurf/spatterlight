@@ -1,0 +1,176 @@
+x
+go car
+up
+unlock door with house key
+w
+open fridge
+get steak
+open door
+up
+open door
+e
+get scooper
+w
+open door
+up
+scoop dogie-doo
+get whistle
+down
+open door
+e
+open door
+tell miss flood
+read note
+blow whistle
+open door
+down
+go car
+open glove box
+turn knob
+turn dial
+turn dial
+go store
+look
+n
+look
+get duck
+go to checkout two
+look
+look
+look
+go to checkout three
+look
+look
+stay at checkout three
+read window
+go car
+go garage
+n
+e
+climb dumpster
+dig garbage
+get duck
+look
+climb dumpster
+w
+s
+go car
+go cottage
+look
+knock door
+look
+show duck to miss flood
+look
+go car
+go park
+look
+n
+examine tree
+examine hole
+look
+open gate
+look
+close drain
+look
+get glob
+look
+open gate
+s
+go car
+go store
+w
+look
+n
+look
+ask poplolly about ticket
+look
+mix glob with popcorn
+s
+look
+e
+go car
+go cottage
+knock door
+look
+show duck to miss flood
+look
+go car
+go park
+go creek
+look
+put duck in creek
+look
+cheer for duck
+look
+get duck
+go creek
+look
+w
+n
+blow whistle
+look
+s
+go car
+go cottage
+look
+go car
+go store
+w
+n
+show memo to poplolly
+look
+ask nedly about manual
+read manual
+s
+e
+go car
+go garage
+up
+unlock door with house key
+look
+train dog
+look
+open door
+down
+go car
+go park
+n
+open gate
+look
+jump dog
+get clump
+close drain
+look
+open gate
+s
+go car
+go cottage
+knock door
+look
+show clump to miss flood
+look
+go car
+go store
+e
+open dumpster
+go dumpster
+look
+w
+w
+n
+tell lollypop
+get bucket
+look
+s
+e
+go car
+go park
+go creek
+fill bucket
+look
+w
+go car
+go cottage
+look
+pour water on clump
+open door

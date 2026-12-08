@@ -1,0 +1,233 @@
+
+
+look
+examine skeletons
+get cross
+w
+get glass
+get water
+tark, make water
+n
+n
+tark, wear bathrobe
+s
+e
+s
+get shovel
+get drill
+get cord
+n
+w
+s
+e
+s
+w
+dig
+n
+flush toilet
+s
+e
+n
+w
+n
+e
+s
+s
+e
+e
+open car
+get pouch
+n
+n
+examine body
+get pistol
+get twinkie
+tark, conjure cold on me
+tark, conjure cold on tark
+n
+w
+n
+in
+you free
+out
+w
+examine rack
+get jurbura
+n
+examine paintings
+push stud
+lr
+s
+e
+e
+examine statues
+w
+n
+u
+e
+tark, enter
+open cabinet
+get cake
+w
+d
+n
+wait
+s
+e
+n
+wait
+wait
+wait
+e
+tark, kiss statue
+w
+n
+u
+w
+s
+nw
+nw
+get vial
+open vial
+se
+sw
+get spectacles
+wear spectacles
+ne
+n
+wait
+wait
+wait
+ne
+s
+n
+wait
+wait
+wait
+s
+w
+n
+n
+wait
+wait
+wait
+n
+get cheesecake
+drop cheesecake
+put cake on silver tray
+wait
+s
+u
+e
+open desk
+get key
+e
+w
+open desk
+get key
+e
+get sword
+w
+w
+w
+n
+e
+n
+e
+d
+s
+tark, conjure light
+tark, conjure charm
+s
+get snakes
+get box
+n
+n
+w
+tark, conjure light
+s
+put tears in vial
+n
+e
+u
+w
+u
+e
+s
+attack lord with sword
+disbelieve door
+s
+tark, away skeletons
+drop sword
+s
+drill lock
+s
+use key
+read scroll
+n
+n
+n
+get sword
+n
+attack lord with sword
+u
+u
+u
+enter
+enter
+shoot demigod with pistol
+get heart
+s
+d
+d
+d
+attack lord with sword
+get fragments
+open box
+put flesh in box
+close box
+n
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+w
+d
+s
+attack me with sword
+out
+get all
+get hair
+score
+inventory
+s
+s
+s
+s
+open car
+get pouch
+w
+w
+n
+n
+w
+s
+put heart in blender
+put hair in blender
+put tears in blender
+put jurbura in blender
+put twinkie in blender
+put holy water in blender
+open box
+put flesh in blender
+blend
+put pouch in mush
+plug cord into outlet
+put cord in mush
+get liquid
+e
+put liquid on notebook
+

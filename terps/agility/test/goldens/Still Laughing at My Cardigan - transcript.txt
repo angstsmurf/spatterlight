@@ -1,0 +1,1554 @@
+
+Loading game...
+
+                 COLORS LIGHTGRAY GREEN BLACK WHITE GREEN
+
+                       *****************************                      
+                       STILL LAUGHING AT MY CARDIGAN                      
+                       *****************************                      
+
+ (based on the original AGT game "Space Aliens Laughed At My Cardigan")...
+                           radically transformed
+
+                               by Bev Truter
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You were sitting in the garden on the swinging seat, on your birthday, reflecting on all the presents from your relatives when out of the blue (literally!) a spaceship landed in your back garden and two small green aliens emerged. They pointed towards you, and made odd snorting noises of mirth while slapping each other on the back with undisguised hilarity. Apparently your brand-new cardigan was the source of all this merriment; and one of the aliens finally pulled out a miniature laser gun, aimed it at the offending garment, and FIZZBRTZZZ; a beam of concentrated light caused the entire cardigan to fade away, leaving not a trace behind. Horror of horrors! How will you explain this to your mum?
+
+You don't personally mind the loss of the cardigan, but your mother bought it
+for you, and you foresee much anguish and wringing of hands ahead if you
+don't find a replacement for the vaporized cardigan. You explain this to the
+aliens, with some difficulty, adding that you need another cardigan, or incur
+your mum's everlasting wrath. They smile contritely and confer with each
+other in a whisper. A brilliant beam of light suddenly hurtles from the
+spaceship, dazzling you completely. When you rub your eyes a few seconds
+later and gaze around, you realize that you are somewhere else....
+          --- HIT ANY KEY ---
+
+[ EDGE OF VILLAGE                                         Score: 0  Moves: 0 ]
+A road from the northwest peters out here in a large circular patch of neglected bushes and grass. From this vantage point at the edge of Nether Puddleton you have a magnificent view of the adjacent village, nestling in a green valley between rolling hills and fields.
+
+> look under bushes
+[ EDGE OF VILLAGE                                         Score: 1  Moves: 1 ]
+Parting the foliage near the bushes, you search about on the ground, until you spot something hidden in the shadow of one of the larger bushes.
+
+> get glove
+[ EDGE OF VILLAGE                                         Score: 1  Moves: 2 ]
+You pick up the gardening glove.
+
+> wear glove
+[ EDGE OF VILLAGE                                         Score: 1  Moves: 3 ]
+You put on the glove.
+
+> nw
+[ VILLAGE CENTRE                                          Score: 1  Moves: 4 ]
+The central shopping area of Nether Puddleton, the village where your grandparents live. Roads branch off in four directions around a central roundabout while a small shop with a sign reading "Handicraft Heaven" lies to the west. The smell of freshly-baked bread drifts out from the bakery on the opposite side of the road, and a tubby policeman stands here, sniffing the air appreciatively while glancing up and down the street.
+
+> tell policeman
+[ VILLAGE CENTRE                                          Score: 1  Moves: 5 ]
+"Why hullo, Nigel! Nice to see you on holiday here in Nether Puddleton again. Your grandparents will enjoy having you visit them." He smiles benignly, then checks up and down the road for traffic. "By the way", he adds, "there's been some peculiar goings-on here lately...talk of UFOs and such-like. Keep your eyes and ears open, young Nigel", he admonishes you.
+
+> n
+[ SHADY STREET                                            Score: 1  Moves: 6 ]
+The street runs from north to south through the little village of Nether Puddleton. The village centre lies to the south, and the shady street meanders on to the north. A tiny cottage is to the east, while you spot an open, grassy area to the west.
+
+> n
+[ SUNNY ROAD                                              Score: 1  Moves: 7 ]
+The road continues north and south, and there is a shop selling antiques to the east. A long, dusty road runs west, disappearing into the distance towards the village where you live with your parents.
+
+> n
+[ NORTH OF VILLAGE                                        Score: 1  Moves: 8 ]
+The road continues in a northerly direction to the next village, but it's too far to walk there. Curving away to the northeast the road approaches a neat thatched cottage.
+
+> ne
+[ OUTSIDE THATCHED COTTAGE                                Score: 1  Moves: 9 ]
+The door to the cottage is open, and a tidy gravelled path runs from the front door to the southwest, where it joins a bend in the road.
+
+> n
+[ INSIDE COTTAGE                                         Score: 1  Moves: 10 ]
+The living-room is cosy and comfortable, with floral wallpaper, chintz
+cottagey furniture and thick wool carpets. A large tapestry holdall rests on
+the floor, close to one of two armchairs. You can go east to the kitchen, or
+south to the garden.
+   Your granny is sitting in the armchair.
+   Your grandpa wanders about the living-room.
+
+> tell granny
+[ INSIDE COTTAGE                                         Score: 1  Moves: 11 ]
+As you walk into the living room of the cottage your grandma looks up and greets you. "Hullo Nigel! Have you come to visit us for a few days? We hoped you might come for a holiday here, and I've made up your bed in the spare bedroom." Grandpa adds that you're welcome to stay as long as you like. Your gran gives a quick rendition of "Happy Birthday To You..." She is obviously pleased by your visit; and on discovering that your cardigan has been "lost", as you phrased it, she offers to knit you a replacement cardigan, if you can bring her the necessary items.
+
+> tell granny
+[ INSIDE COTTAGE                                         Score: 1  Moves: 12 ]
+"Let's see now - hmmmm - I'd need a pattern, knitting wool and needles for the new cardigan."
+
+> tell granny
+[ INSIDE COTTAGE                                         Score: 1  Moves: 13 ]
+Your gran mentions that something to eat and drink would be lovely, and that some flowers might brighten up the place a bit...
+
+> tell granny
+[ INSIDE COTTAGE                                         Score: 1  Moves: 14 ]
+"Run along now, dear, and see if you can find all the items I'll need to knit you a cardigan. Then I'll be able to make a start on it later on this afternoon."
+
+> tell grandpa
+[ INSIDE COTTAGE                                         Score: 1  Moves: 15 ]
+"Drat!! I wish I could find......" He stops in mid-sentence, looking about vaguely, and absent-mindedly rubs his forehead.
+
+> w
+[ SPARE BEDROOM                                          Score: 1  Moves: 16 ]
+This is the sparsely-furnished downstairs bedroom where you sometimes stay when you're on holiday with Gran and Gramps. The only items of furniture are a single bed and an old wardrobe.
+
+> get rug
+[ SPARE BEDROOM                                          Score: 2  Moves: 17 ]
+You pick up your favourite rug and touch it fondly.
+
+> move bed
+[ SPARE BEDROOM                                          Score: 2  Moves: 18 ]
+As you move the bed slightly away from the wall you hear a soft "clunk" as something falls to the floor and rolls under the bed.
+
+> look under bed
+[ SPARE BEDROOM                                          Score: 3  Moves: 19 ]
+Stretching out your arm you feel about under the bed. Your fingers come into contact with something, which you flick into the bedroom.
+
+> get chesspiece
+[ SPARE BEDROOM                                          Score: 3  Moves: 20 ]
+You pick up the white chesspiece.
+
+> e
+[ INSIDE COTTAGE                                         Score: 3  Moves: 21 ]
+The living-room is cosy and comfortable, with floral wallpaper, chintz
+cottagey furniture and thick wool carpets. A large tapestry holdall rests on
+the floor, close to one of two armchairs. You can go east to the kitchen, or
+south to the garden.
+   Your granny is sitting in the armchair.
+   Your grandpa wanders about the living-room.
+
+> e
+[ COTTAGE KITCHEN                                        Score: 3  Moves: 22 ]
+The kitchen is similar to most you've seen, with all the usual cupboards,
+counters, fixtures and fittings. A large white refrigerator stands below a
+row of cabinets attached to the wall at about eye-level.
+   There is a kettle sitting on the bench.
+   There is a china teapot here.
+
+> open fridge
+[ COTTAGE KITCHEN                                        Score: 3  Moves: 23 ]
+You have opened the fridge.
+Inside, you see the following:
+   There is a can of chilled beer here. (Inside white fridge)
+
+> get beer
+[ COTTAGE KITCHEN                                        Score: 3  Moves: 24 ]
+You pick up the cold beer.
+
+> w
+[ INSIDE COTTAGE                                         Score: 3  Moves: 25 ]
+The living-room is cosy and comfortable, with floral wallpaper, chintz
+cottagey furniture and thick wool carpets. A large tapestry holdall rests on
+the floor, close to one of two armchairs. You can go east to the kitchen, or
+south to the garden.
+   Your granny is sitting in the armchair.
+   Your grandpa wanders about the living-room.
+
+> s
+[ OUTSIDE THATCHED COTTAGE                               Score: 3  Moves: 26 ]
+The door to the cottage is open, and a tidy gravelled path runs from the front door to the southwest, where it joins a bend in the road.
+
+> sw
+[ NORTH OF VILLAGE                                       Score: 3  Moves: 27 ]
+The road continues in a northerly direction to the next village, but it's too far to walk there. Curving away to the northeast the road approaches a neat thatched cottage.
+
+> s
+[ SUNNY ROAD                                             Score: 3  Moves: 28 ]
+The road continues north and south, and there is a shop selling antiques to the east. A long, dusty road runs west, disappearing into the distance towards the village where you live with your parents.
+
+> s
+[ SHADY STREET                                           Score: 3  Moves: 29 ]
+The street runs from north to south through the little village of Nether Puddleton. The village centre lies to the south, and the shady street meanders on to the north. A tiny cottage is to the east, while you spot an open, grassy area to the west.
+
+> e
+[ RUINED COTTAGE                                         Score: 3  Moves: 30 ]
+The tiny cottage is in a shocking state of disrepair. You can hardly see
+anything in the gloom, but you are aware of a shadowy corner to the east.
+   You see a scruffy tramp sprawled on the ground.
+
+> give beer to tramp
+[ RUINED COTTAGE                                         Score: 4  Moves: 31 ]
+The tramp mutters a few words of gratitude and hands you something in return. He wanders out the building before you can thank him, and weaves his way unsteadily across the road.
+
+> e
+[ SHADOWY CORNER                                         Score: 4  Moves: 32 ]
+In a shadowy corner of the old building.
+   There is a small brass key here
+
+> get key
+[ SHADOWY CORNER                                         Score: 4  Moves: 33 ]
+You pick up the brass key.
+
+> w
+[ RUINED COTTAGE                                         Score: 4  Moves: 34 ]
+The tiny cottage is in a shocking state of disrepair. You can hardly see anything in the gloom, but you are aware of a shadowy corner to the east.
+
+> w
+[ SHADY STREET                                           Score: 4  Moves: 35 ]
+The street runs from north to south through the little village of Nether Puddleton. The village centre lies to the south, and the shady street meanders on to the north. A tiny cottage is to the east, while you spot an open, grassy area to the west.
+
+> w
+[ PRETTY PARK                                            Score: 4  Moves: 36 ]
+This small area of parkland off the central village street provides a restful
+haven for those wanting a bit of peace and quiet. A wide park bench has been
+placed beneath a shady tree.
+   A chessplayer sits in front of a chessboard.
+
+> give chesspiece to chessplayer
+[ PRETTY PARK                                            Score: 4  Moves: 37 ]
+The chessplayer is thrilled that you have found a replacement white knight for him. He whistles a tune as he packs up his board and chesspieces, gives you something from his pocket, and strolls slowly homewards.
+
+> look under bench
+[ PRETTY PARK                                            Score: 5  Moves: 38 ]
+You sit on the bench and search about beneath it. Ah, you find something, which you pick up.
+
+> shake tree
+
+[ PRETTY PARK                                            Score: 6  Moves: 39 ]
+Ducking under the drooping branches you grasp the trunk of the willow and shake it firmly a few times. There's a clattering noise as something is dislodged and tumbles through the branches to land near your feet.
+
+This small area of parkland off the central village street provides a restful
+haven for those wanting a bit of peace and quiet. A wide park bench has been
+placed beneath a shady tree.
+   There is a strange device here
+
+> get device
+[ PRETTY PARK                                            Score: 6  Moves: 40 ]
+You pick up the strange device.
+
+> e
+[ SHADY STREET                                           Score: 6  Moves: 41 ]
+The street runs from north to south through the little village of Nether Puddleton. The village centre lies to the south, and the shady street meanders on to the north. A tiny cottage is to the east, while you spot an open, grassy area to the west.
+
+> n
+[ SUNNY ROAD                                             Score: 6  Moves: 42 ]
+The road continues north and south, and there is a shop selling antiques to the east. A long, dusty road runs west, disappearing into the distance towards the village where you live with your parents.
+
+> n
+[ NORTH OF VILLAGE                                       Score: 6  Moves: 43 ]
+The road continues in a northerly direction to the next village, but it's too far to walk there. Curving away to the northeast the road approaches a neat thatched cottage.
+
+> ne
+[ OUTSIDE THATCHED COTTAGE                               Score: 6  Moves: 44 ]
+The door to the cottage is open, and a tidy gravelled path runs from the front door to the southwest, where it joins a bend in the road.
+
+> n
+[ INSIDE COTTAGE                                         Score: 6  Moves: 45 ]
+The living-room is cosy and comfortable, with floral wallpaper, chintz
+cottagey furniture and thick wool carpets. A large tapestry holdall rests on
+the floor, close to one of two armchairs. You can go east to the kitchen, or
+south to the garden.
+   Your granny is sitting in the armchair.
+   Your grandpa wanders about the living-room.
+
+> w
+[ SPARE BEDROOM                                          Score: 6  Moves: 46 ]
+This is the sparsely-furnished downstairs bedroom where you sometimes stay when you're on holiday with Gran and Gramps. The only items of furniture are a single bed and an old wardrobe.
+
+> open wardrobe
+[ SPARE BEDROOM                                          Score: 6  Moves: 47 ]
+Using the small brass key, you unlock the wardrobe and then open it.
+   Your old sleeping bag is here (Inside pine wardrobe)
+   There is a length of wood here (Inside pine wardrobe)
+
+> get bag
+[ SPARE BEDROOM                                          Score: 6  Moves: 48 ]
+You pick up the sleeping bag.
+
+> get wood
+[ SPARE BEDROOM                                          Score: 6  Moves: 49 ]
+You pick up the pale wood.
+
+> e
+[ INSIDE COTTAGE                                         Score: 6  Moves: 50 ]
+The living-room is cosy and comfortable, with floral wallpaper, chintz
+cottagey furniture and thick wool carpets. A large tapestry holdall rests on
+the floor, close to one of two armchairs. You can go east to the kitchen, or
+south to the garden.
+   Your granny is sitting in the armchair.
+   Your grandpa wanders about the living-room.
+
+> give leaflet to granny
+[ INSIDE COTTAGE                                         Score: 7  Moves: 51 ]
+She nods her head in approval, and tucks it away in the holdall.
+
+> s
+[ OUTSIDE THATCHED COTTAGE                               Score: 7  Moves: 52 ]
+The door to the cottage is open, and a tidy gravelled path runs from the front door to the southwest, where it joins a bend in the road.
+
+> sw
+[ NORTH OF VILLAGE                                       Score: 7  Moves: 53 ]
+The road continues in a northerly direction to the next village, but it's too far to walk there. Curving away to the northeast the road approaches a neat thatched cottage.
+
+> s
+[ SUNNY ROAD                                             Score: 7  Moves: 54 ]
+The road continues north and south, and there is a shop selling antiques to the east. A long, dusty road runs west, disappearing into the distance towards the village where you live with your parents.
+
+> s
+[ SHADY STREET                                           Score: 7  Moves: 55 ]
+The street runs from north to south through the little village of Nether Puddleton. The village centre lies to the south, and the shady street meanders on to the north. A tiny cottage is to the east, while you spot an open, grassy area to the west.
+
+> s
+[ VILLAGE CENTRE                                         Score: 7  Moves: 56 ]
+The central shopping area of Nether Puddleton, the village where your grandparents live. Roads branch off in four directions around a central roundabout while a small shop with a sign reading "Handicraft Heaven" lies to the west. The smell of freshly-baked bread drifts out from the bakery on the opposite side of the road, and a tubby policeman stands here, sniffing the air appreciatively while glancing up and down the street.
+
+> w
+[ CRAFT SHOP                                             Score: 7  Moves: 57 ]
+The shop has a quaint old-world atmosphere about it. A matronly saleswoman stands behind the glass-topped counter, surrounded by a clutter of assorted objects for sale. A small handwritten notice is propped on the counter, as are some packets of knitting wool.
+
+> give wood to saleswoman
+[ CRAFT SHOP                                             Score: 8  Moves: 58 ]
+The woman examines the length of wood, and says it will be ideal for her woodcarving classes. She says she just might have something useful for you at the back of the shop, and you wait impatiently for her to return. She soon reappears, waving something triumphantly in the air, which she gives to you.
+
+> give needles
+[ CRAFT SHOP                                             Score: 8  Moves: 59 ]
+Either: (1) The person you are addressing is not here; or
+        (2) You are not using the correct form of GIVE.
+Try using:  GIVE <something> TO <someone>.
+
+> e
+[ VILLAGE CENTRE                                         Score: 8  Moves: 60 ]
+The central shopping area of Nether Puddleton, the village where your grandparents live. Roads branch off in four directions around a central roundabout while a small shop with a sign reading "Handicraft Heaven" lies to the west. The smell of freshly-baked bread drifts out from the bakery on the opposite side of the road, and a tubby policeman stands here, sniffing the air appreciatively while glancing up and down the street.
+
+> s
+[ FORK IN THE ROAD                                       Score: 8  Moves: 61 ]
+The road continues in a north-south direction, while to the southwest you can see the cool verandah of an old-fashioned shop. A narrow grassy path wanders off to the southeast.
+
+> sw
+[ GENERAL STORE                                          Score: 8  Moves: 62 ]
+The small general store gives you a rush of nostalgia as you gaze about at stock that probably sold well about fifty years ago. Even the counter is old - a dark, heavy piece of furniture completely unfashionable now in the Age of Plastic. Sunlight slants across the polished floor from the open door to the northeast, the only exit from the shop. An elderly gentleman stands behind the counter, ready to serve customers.
+
+> buy teabag
+[ GENERAL STORE                                          Score: 8  Moves: 63 ]
+You hand over the 20p coin, and choose one of the largest teabags.
+
+> ne
+[ FORK IN THE ROAD                                       Score: 8  Moves: 64 ]
+The road continues in a north-south direction, while to the southwest you can see the cool verandah of an old-fashioned shop. A narrow grassy path wanders off to the southeast.
+
+> se
+[ GRASSY MEADOW                                          Score: 8  Moves: 65 ]
+Narrow paths lead west and northwest out of this small green meadow, ablaze
+with flowers at this time of the year.
+   There is a bad-tempered dog lying here.
+   A female hiker is sitting here on the grass.
+
+> give bag to hiker
+[ GRASSY MEADOW                                          Score: 9  Moves: 66 ]
+The hiker thanks you for the loan of the sleeping bag, and promises to return it the following morning. "I'm off to find somewhere to camp for tonight," she says. Then she whistles for her dog to follow, before adding "...here, take this, perhaps it might interest you." You deftly catch the object she tosses to you, and wave goodbye to her and the dog.
+
+> pick wildflowers
+[ GRASSY MEADOW                                         Score: 10  Moves: 67 ]
+You stoop down and pick a lovely bunch of daffodils.
+
+> search wildflowers
+[ GRASSY MEADOW                                         Score: 11  Moves: 68 ]
+You hunt through the flowers, close to where the hiker was sitting. As you gently part the stems and leaves you see something glitter on the ground...Aha! You've found something!
+
+> get brooch
+[ GRASSY MEADOW                                         Score: 11  Moves: 69 ]
+You pick up the daffodil brooch.
+
+> nw
+[ FORK IN THE ROAD                                      Score: 11  Moves: 70 ]
+The road continues in a north-south direction, while to the southwest you can see the cool verandah of an old-fashioned shop. A narrow grassy path wanders off to the southeast.
+
+> n
+[ VILLAGE CENTRE                                        Score: 11  Moves: 71 ]
+The central shopping area of Nether Puddleton, the village where your grandparents live. Roads branch off in four directions around a central roundabout while a small shop with a sign reading "Handicraft Heaven" lies to the west. The smell of freshly-baked bread drifts out from the bakery on the opposite side of the road, and a tubby policeman stands here, sniffing the air appreciatively while glancing up and down the street.
+
+> sw
+[ PICNIC AREA                                           Score: 11  Moves: 72 ]
+The road from the northeast ends here in the gravelled parking-lot of a
+sheltered picnic area, which spreads up both sides of a scenic little valley.
+This spot is much-favoured by the locals for picnic lunches and overnight
+camping. Wooden tables and benches are scattered about while several tall
+trees provide shade from the sun.
+   A female hiker is sitting here on the grass.
+
+> give brooch to hiker
+[ PICNIC AREA                                           Score: 12  Moves: 73 ]
+"Thanks," she says. "I've been hunting everywhere for that brooch. Do you think you could find the owner of these?" She smiles as she pushes something towards you.
+
+> get spectacles
+[ PICNIC AREA                                           Score: 12  Moves: 74 ]
+You pick up the brown spectacles.
+
+> ne
+[ VILLAGE CENTRE                                        Score: 12  Moves: 75 ]
+The central shopping area of Nether Puddleton, the village where your grandparents live. Roads branch off in four directions around a central roundabout while a small shop with a sign reading "Handicraft Heaven" lies to the west. The smell of freshly-baked bread drifts out from the bakery on the opposite side of the road, and a tubby policeman stands here, sniffing the air appreciatively while glancing up and down the street.
+
+> n
+[ SHADY STREET                                          Score: 12  Moves: 76 ]
+The street runs from north to south through the little village of Nether Puddleton. The village centre lies to the south, and the shady street meanders on to the north. A tiny cottage is to the east, while you spot an open, grassy area to the west.
+
+> n
+[ SUNNY ROAD                                            Score: 12  Moves: 77 ]
+The road continues north and south, and there is a shop selling antiques to the east. A long, dusty road runs west, disappearing into the distance towards the village where you live with your parents.
+
+> e
+[ ANTIQUE SHOP                                          Score: 12  Moves: 78 ]
+The shop is large and airy, with an assortment of antiques on display. There is an open door to the east behind the counter, where the owner of the shop stands ready to greet customers.
+
+> give coin to owner
+[ ANTIQUE SHOP                                          Score: 13  Moves: 79 ]
+The shop owner snatches the coin from you and examines it keenly. He turns his back to you, and excitedly rummages about in some drawers, looking for his book on "Coins And Currencies Of The World." As an afterthought, he pushes a dog-eared book across the counter towards you, saying that it might interest you.
+
+> get book
+[ ANTIQUE SHOP                                          Score: 13  Moves: 80 ]
+You pick up the tattered book.
+
+> e
+[ BACK OF SHOP                                          Score: 13  Moves: 81 ]
+You are standing behind the counter which runs along the east wall of the shop, with a breeze blowing through a door to your east.
+
+> e
+[ SURREAL ALLEY                                         Score: 13  Moves: 82 ]
+The narrow alley behind the antique shop seems rather odd, as a large carpet covers most of the ground, with a circular scorch mark in the centre - how very strange! In front of you is the shabby rear entryway to some flats.
+
+> examine design
+[ SURREAL ALLEY                                         Score: 14  Moves: 83 ]
+The circles are a pale lemon yellow, each one about the size of a round cake.
+
+Hang on a minute!! There IS a cake on one of the circles!
+
+> get cake
+[ SURREAL ALLEY                                         Score: 14  Moves: 84 ]
+You pick up the lemon cake.
+
+> n
+[ DINGY YARD                                            Score: 14  Moves: 85 ]
+This is the back yard at the rear of a block of flats. Huge metal rubbish bins are crammed to overflowing, and the whole area has a neglected air.
+
+> turn bins
+
+[ DINGY YARD                                            Score: 14  Moves: 86 ]
+Grasping one of the heavy bins by its edge, you swivel it around and tilt it sideways, until you manage to move it a few inches away from the other bins. Something which was wedged between the bins flops to the ground at your feet.
+
+This is the back yard at the rear of a block of flats. Huge metal rubbish
+bins are crammed to overflowing, and the whole area has a neglected air.
+   There is a newspaper here
+
+> get newspaper
+[ DINGY YARD                                            Score: 14  Moves: 87 ]
+You pick up the today's newspaper.
+
+> read newspaper
+[ DINGY YARD                                            Score: 15  Moves: 88 ]
+There's an article on sightings of UFOs in the district by various well-known people in the village. You finish reading it, then spot the weekly crossword puzzle on the opposite page; so you tear out the crossword and discard the newspaper in a handy rubbish bin.
+
+> search rubbish
+[ DINGY YARD                                            Score: 15  Moves: 89 ]
+After delving about through several layers of rubbish with your gloved hand, you unearth something quite mundane - but at least it's not broken.
+
+> s
+[ SURREAL ALLEY                                         Score: 15  Moves: 90 ]
+The narrow alley behind the antique shop seems rather odd, as a large carpet covers most of the ground, with a circular scorch mark in the centre - how very strange! In front of you is the shabby rear entryway to some flats.
+
+> w
+[ BACK OF SHOP                                          Score: 15  Moves: 91 ]
+You are standing behind the counter which runs along the east wall of the shop, with a breeze blowing through a door to your east.
+
+> w
+[ ANTIQUE SHOP                                          Score: 15  Moves: 92 ]
+The shop is large and airy, with an assortment of antiques on display. There is an open door to the east behind the counter, where the owner of the shop stands ready to greet customers.
+
+> w
+[ SUNNY ROAD                                            Score: 15  Moves: 93 ]
+The road continues north and south, and there is a shop selling antiques to the east. A long, dusty road runs west, disappearing into the distance towards the village where you live with your parents.
+
+> n
+[ NORTH OF VILLAGE                                      Score: 15  Moves: 94 ]
+The road continues in a northerly direction to the next village, but it's too far to walk there. Curving away to the northeast the road approaches a neat thatched cottage.
+
+> ne
+[ OUTSIDE THATCHED COTTAGE                              Score: 15  Moves: 95 ]
+The door to the cottage is open, and a tidy gravelled path runs from the front door to the southwest, where it joins a bend in the road.
+
+> n
+[ INSIDE COTTAGE                                        Score: 15  Moves: 96 ]
+The living-room is cosy and comfortable, with floral wallpaper, chintz
+cottagey furniture and thick wool carpets. A large tapestry holdall rests on
+the floor, close to one of two armchairs. You can go east to the kitchen, or
+south to the garden.
+      There is a tatty leaflet here. (Inside knitting holdall)
+   Your granny is sitting in the armchair.
+   Your grandpa wanders about the living-room.
+
+> give needles to granny
+[ INSIDE COTTAGE                                        Score: 16  Moves: 97 ]
+She nods her head in approval, and tucks it away in the holdall.
+
+> give cake to granny
+[ INSIDE COTTAGE                                        Score: 17  Moves: 98 ]
+"How very thoughtful of you, dear." Your gran goes to the kitchen and cuts the cake into several slices. She takes a large slice to your grandpa, selects a huge slice for herself, and gives you the rest. After a few minutes of steady eating you demolish your share completely - greedy pig!
+
+> give bunch to granny
+[ INSIDE COTTAGE                                        Score: 18  Moves: 99 ]
+Your gran smiles, rushes off to arrange the flowers in a vase of water in her bedroom, then returns to the comfortable armchair.
+
+> give spectacles to grandpa
+[ INSIDE COTTAGE                                       Score: 19  Moves: 100 ]
+"Thanks, Nigel. I've been hunting all over for my glasses. Must have left them somewhere while I was out walking yesterday."
+
+> give puzzle to grandpa
+[ INSIDE COTTAGE                                       Score: 20  Moves: 101 ]
+Grandpa thumps you enthusiastically on the back, obviously happy at the thought of having the Blurb's crossword puzzle to solve.
+
+> give pen to grandpa
+[ INSIDE COTTAGE                                       Score: 21  Moves: 102 ]
+Your Grandpa looks pleased. He tucks the pen away in his jacket pocket.
+
+> look
+[ INSIDE COTTAGE                                       Score: 21  Moves: 103 ]
+"Well done, lad!" Your grandad claps you on the shoulder, gruffly wishes you happy birthday, and passes you something which flutters to the floor. Then he retreats upstairs to his study to work out his crossword in peace and quiet.
+
+The living-room is cosy and comfortable, with floral wallpaper, chintz
+cottagey furniture and thick wool carpets. A large tapestry holdall rests on
+the floor, close to one of two armchairs. You can go east to the kitchen, or
+south to the garden.
+   There's a ten-pound note here
+      There is a tatty leaflet here. (Inside knitting holdall)
+      There is a pair of knitting needles here. (Inside knitting holdall)
+   Your granny is sitting in the armchair.
+
+> get money
+[ INSIDE COTTAGE                                       Score: 21  Moves: 104 ]
+You pick up the paper money.
+
+> e
+[ COTTAGE KITCHEN                                      Score: 21  Moves: 105 ]
+The kitchen is similar to most you've seen, with all the usual cupboards,
+counters, fixtures and fittings. A large white refrigerator stands below a
+row of cabinets attached to the wall at about eye-level.
+   There is a kettle sitting on the bench.
+   There is a china teapot here.
+
+> open cabinets
+[ COTTAGE KITCHEN                                      Score: 21  Moves: 106 ]
+You have opened the cabinets.
+Inside, you see the following:
+   There is a set of china cups here (Inside kitchen cabinets)
+
+> make teabag
+[ COTTAGE KITCHEN                                      Score: 22  Moves: 107 ]
+You fill the kettle with water, boil it on the stove, then make a pot of tea and pour it into one of your gran's favourite cups. Then you tidily dispose of the used teabag so your gran won't have to clean up any mess.
+
+> get tea
+[ COTTAGE KITCHEN                                      Score: 22  Moves: 108 ]
+You pick up the hot tea.
+
+> w
+[ INSIDE COTTAGE                                       Score: 22  Moves: 109 ]
+The living-room is cosy and comfortable, with floral wallpaper, chintz
+cottagey furniture and thick wool carpets. A large tapestry holdall rests on
+the floor, close to one of two armchairs. You can go east to the kitchen, or
+south to the garden.
+      There is a tatty leaflet here. (Inside knitting holdall)
+      There is a pair of knitting needles here. (Inside knitting holdall)
+   Your granny is sitting in the armchair.
+
+> give tea to granny
+[ INSIDE COTTAGE                                       Score: 23  Moves: 110 ]
+"Oooh, thanks Nigel, just the way I like it." She drinks the hot tea and returns the cup to the kitchen, before settling down again in her chair.
+
+> s
+[ OUTSIDE THATCHED COTTAGE                             Score: 23  Moves: 111 ]
+The door to the cottage is open, and a tidy gravelled path runs from the front door to the southwest, where it joins a bend in the road.
+
+> sw
+[ NORTH OF VILLAGE                                     Score: 23  Moves: 112 ]
+The road continues in a northerly direction to the next village, but it's too far to walk there. Curving away to the northeast the road approaches a neat thatched cottage.
+
+> s
+[ SUNNY ROAD                                           Score: 23  Moves: 113 ]
+The road continues north and south, and there is a shop selling antiques to the east. A long, dusty road runs west, disappearing into the distance towards the village where you live with your parents.
+
+> s
+[ SHADY STREET                                         Score: 23  Moves: 114 ]
+The street runs from north to south through the little village of Nether Puddleton. The village centre lies to the south, and the shady street meanders on to the north. A tiny cottage is to the east, while you spot an open, grassy area to the west.
+
+> s
+[ VILLAGE CENTRE                                       Score: 23  Moves: 115 ]
+The central shopping area of Nether Puddleton, the village where your grandparents live. Roads branch off in four directions around a central roundabout while a small shop with a sign reading "Handicraft Heaven" lies to the west. The smell of freshly-baked bread drifts out from the bakery on the opposite side of the road, and a tubby policeman stands here, sniffing the air appreciatively while glancing up and down the street.
+
+> w
+[ CRAFT SHOP                                           Score: 23  Moves: 116 ]
+The shop has a quaint old-world atmosphere about it. A matronly saleswoman stands behind the glass-topped counter, surrounded by a clutter of assorted objects for sale. A small handwritten notice is propped on the counter, as are some packets of knitting wool.
+
+> buy wool
+[ CRAFT SHOP                                           Score: 24  Moves: 117 ]
+She accepts your money with a smile, then gives you the packet of blue wool, plus some change.
+
+> e
+[ VILLAGE CENTRE                                       Score: 24  Moves: 118 ]
+The central shopping area of Nether Puddleton, the village where your grandparents live. Roads branch off in four directions around a central roundabout while a small shop with a sign reading "Handicraft Heaven" lies to the west. The smell of freshly-baked bread drifts out from the bakery on the opposite side of the road, and a tubby policeman stands here, sniffing the air appreciatively while glancing up and down the street.
+
+> e
+[ LOCAL BAKERY                                         Score: 24  Moves: 119 ]
+The bakery is a warm, cozy place, almost empty of people at this time of day.
+A glass-topped counter crammed with delicious goodies lies to the east, as
+does the cash register.
+   Young Neville is here.
+
+> e
+[ AT COUNTER                                           Score: 24  Moves: 120 ]
+You are standing at the counter, close to a small doorway which looks
+like the back entrance to the bakery. There's a plate of cream buns on
+display here.
+   A cashier stands behind the counter.
+
+> buy bun
+[ AT COUNTER                                           Score: 25  Moves: 121 ]
+The salesgirl grudgingly accepts your 10p coin and hands you a bun.
+
+> w
+[ LOCAL BAKERY                                         Score: 25  Moves: 122 ]
+The bakery is a warm, cozy place, almost empty of people at this time of day.
+A glass-topped counter crammed with delicious goodies lies to the east, as
+does the cash register.
+   Young Neville is here.
+
+> give bun to neville
+[ LOCAL BAKERY                                         Score: 26  Moves: 123 ]
+You hand the bun to Neville. His eyes widen with pleasure, and he thanks you profusely, then adds thoughtfully: "You know, that girl at the till only leaves it when she hears the word `TEABREAK'..... Handy little bit of information, eh Nigel?" With that Neville wanders off, chewing contentedly on the iced bun.
+
+> e
+[ AT COUNTER                                           Score: 26  Moves: 124 ]
+You are standing at the counter, close to a small doorway which looks
+like the back entrance to the bakery. There's a plate of cream buns on
+display here.
+   A cashier stands behind the counter.
+
+> teabreak
+[ AT COUNTER                                           Score: 27  Moves: 125 ]
+You shout "TEABREAK!!!!" The cashier looks up, slams the till shut, and saunters off to have a cup of tea and some cake.
+
+> s
+[ DINGY ALLEY                                          Score: 27  Moves: 126 ]
+The dingy alley at the rear of the bakery has only one exit - back through
+the emergency door. You can't help noticing a large, gleaming object hovering
+above the roof of the building opposite; apparently waiting for something...
+   Ford Perfect stands here, looking anxiously at the sky.
+   Arthur Dental-Floss is also here.
+
+> give walkman to perfect
+[ DINGY ALLEY                                          Score: 28  Moves: 127 ]
+Ford eagerly accepts the walkman and displays his gratitude by reaching into Arthur's pocket and hauling out something which he gives to you. They start to argue about how Ford hasn't the right to give away Arthur's possessions; until a beam of light shoots out of the sky and floats them gently away in the grip of a tractor beam.
+
+> n
+[ AT COUNTER                                           Score: 28  Moves: 128 ]
+You are standing at the counter, close to a small doorway which looks like the back entrance to the bakery. There's a plate of cream buns on display here.
+
+> w
+[ LOCAL BAKERY                                         Score: 28  Moves: 129 ]
+The bakery is a warm, cozy place, almost empty of people at this time of day. A glass-topped counter crammed with delicious goodies lies to the east, as does the cash register.
+
+> w
+[ VILLAGE CENTRE                                       Score: 28  Moves: 130 ]
+The central shopping area of Nether Puddleton, the village where your grandparents live. Roads branch off in four directions around a central roundabout while a small shop with a sign reading "Handicraft Heaven" lies to the west. The smell of freshly-baked bread drifts out from the bakery on the opposite side of the road, and a tubby policeman stands here, sniffing the air appreciatively while glancing up and down the street.
+
+> n
+[ SHADY STREET                                         Score: 28  Moves: 131 ]
+The street runs from north to south through the little village of Nether Puddleton. The village centre lies to the south, and the shady street meanders on to the north. A tiny cottage is to the east, while you spot an open, grassy area to the west.
+
+> n
+[ SUNNY ROAD                                           Score: 28  Moves: 132 ]
+The road continues north and south, and there is a shop selling antiques to the east. A long, dusty road runs west, disappearing into the distance towards the village where you live with your parents.
+
+> n
+[ NORTH OF VILLAGE                                     Score: 28  Moves: 133 ]
+The road continues in a northerly direction to the next village, but it's too far to walk there. Curving away to the northeast the road approaches a neat thatched cottage.
+
+> ne
+[ OUTSIDE THATCHED COTTAGE                             Score: 28  Moves: 134 ]
+The door to the cottage is open, and a tidy gravelled path runs from the front door to the southwest, where it joins a bend in the road.
+
+> n
+[ INSIDE COTTAGE                                       Score: 28  Moves: 135 ]
+The living-room is cosy and comfortable, with floral wallpaper, chintz
+cottagey furniture and thick wool carpets. A large tapestry holdall rests on
+the floor, close to one of two armchairs. You can go east to the kitchen, or
+south to the garden.
+      There is a tatty leaflet here. (Inside knitting holdall)
+      There is a pair of knitting needles here. (Inside knitting holdall)
+   Your granny is sitting in the armchair.
+
+> give wool to granny
+[ INSIDE COTTAGE                                       Score: 29  Moves: 136 ]
+She nods her head in approval, and tucks it away in the holdall.
+
+> look
+[ INSIDE COTTAGE                                       Score: 29  Moves: 137 ]
+"Ahhh! Thank you - it looks as though I have everything I need for a long, all-night knitting session. Settle down for the night, Nigel, and I'll see you in the morning." With that, your gran settles herself comfortably in the old armchair, and you faintly hear her muttering "one purl, one plain..."
+
+The living-room is cosy and comfortable, with floral wallpaper, chintz
+cottagey furniture and thick wool carpets. A large tapestry holdall rests on
+the floor, close to one of two armchairs. You can go east to the kitchen, or
+south to the garden.
+   Your granny is sitting in her favourite chair.
+
+> w
+[ SPARE BEDROOM                                        Score: 29  Moves: 138 ]
+This is the sparsely-furnished downstairs bedroom where you sometimes stay when you're on holiday with Gran and Gramps. The only items of furniture are a single bed and an old wardrobe.
+
+> sleep
+[ SPARE BEDROOM                                        Score: 30  Moves: 139 ]
+After foraging through the fridge for some supper, you brush your teeth, change into pyjamas, and settle down to sleep. You wake up the next morning bright-eyed and bushy-tailed, ready for another day full of excitement.
+
+> e
+[ INSIDE COTTAGE                                       Score: 30  Moves: 140 ]
+The living-room is cosy and comfortable, with floral wallpaper, chintz
+cottagey furniture and thick wool carpets. A large tapestry holdall rests on
+the floor, close to one of two armchairs. You can go east to the kitchen, or
+south to the garden.
+   Your granny is sitting in her favourite chair.
+
+> tell granny
+[ INSIDE COTTAGE                                       Score: 31  Moves: 141 ]
+"Good morning, Nigel! Hope you slept well?" Without giving you a chance to reply, your gran gives you a warm birthday hug, and presents you with the blue cardigan she has finished knitting. You thank her, and she tries to politely smother a huge yawn while announcing "I'm going upstairs to bed for a nap, see you later, dear."
+
+> get cardigan
+[ INSIDE COTTAGE                                       Score: 31  Moves: 142 ]
+You pick up the blue cardigan.
+
+> wear cardigan
+[ INSIDE COTTAGE                                       Score: 31  Moves: 143 ]
+You put on the cardigan.
+
+> s
+[ OUTSIDE THATCHED COTTAGE                             Score: 31  Moves: 144 ]
+The door to the cottage is open, and a tidy gravelled path runs from the front door to the southwest, where it joins a bend in the road.
+
+> s
+[ OUTSIDE THATCHED COTTAGE                             Score: 31  Moves: 145 ]
+You can't go that way.
+
+> sw
+[ NORTH OF VILLAGE                                     Score: 31  Moves: 146 ]
+The road continues in a northerly direction to the next village, but it's too far to walk there. Curving away to the northeast the road approaches a neat thatched cottage.
+
+> s
+[ SUNNY ROAD                                           Score: 31  Moves: 147 ]
+The road continues north and south, and there is a shop selling antiques to the east. A long, dusty road runs west, disappearing into the distance towards the village where you live with your parents.
+
+> s
+[ SHADY STREET                                         Score: 31  Moves: 148 ]
+The street runs from north to south through the little village of Nether Puddleton. The village centre lies to the south, and the shady street meanders on to the north. A tiny cottage is to the east, while you spot an open, grassy area to the west.
+
+> s
+[ VILLAGE CENTRE                                       Score: 31  Moves: 149 ]
+The central shopping area of Nether Puddleton, the village where your grandparents live. Roads branch off in four directions around a central roundabout while a small shop with a sign reading "Handicraft Heaven" lies to the west. The smell of freshly-baked bread drifts out from the bakery on the opposite side of the road, and a tubby policeman stands here, sniffing the air appreciatively while glancing up and down the street.
+
+> ask policeman about bag
+[ VILLAGE CENTRE                                       Score: 32  Moves: 150 ]
+"Ah, yes, of course...." The policeman telephones the police station, and quickly organizes a junior constable to drop off the sleeping bag. "Here you are, then, Nigel; your sleeping bag safe and sound, returned to the station this morning by that young lady." He hands the sleeping bag to you.
+
+> se
+[ EDGE OF VILLAGE                                      Score: 32  Moves: 151 ]
+A road from the northwest peters out here in a large circular patch of neglected bushes and grass. From this vantage point at the edge of Nether Puddleton you have a magnificent view of the adjacent village, nestling in a green valley between rolling hills and fields.
+
+> use device
+
+Grasping the device tightly, you wave it haphazardly back and forth,
+listening to the hum increase in pitch and frequency. Noiselessly and with no
+warning the alien space-ship appears overhead, whisking you aboard via a
+sophisticated beaming device that scrambles all your molecules and then
+reassembles them aboard the alien craft...
+          --- HIT ANY KEY ---
+
+[ CONTROL ROOM                                         Score: 33  Moves: 152 ]
+A group of aliens arrives to greet you, politely informing you that you are free to return home if you can find some transport. They reclaim their signalling device and depart, after stating that you are welcome to roam around the mothership and explore for a while.
+
+This is the heart of the mothership, where all the ship's operations are
+co-ordinated and supervised. Small green aliens in spiffy spacesuits scuttle
+about busily at the various controls. One control panel is much smaller
+than the rest, situated inconspicuously in a corner of the larger room. The
+only exit is down, to the level below.
+   There's a narrow slot on the control panel.
+
+> d
+[ CORRIDOR JUNCTION                                    Score: 33  Moves: 153 ]
+You have arrived at a four-way junction - north, east, west or up to the control room above. A sliding door bars entry to the east, protected by what you assume to be a security camera.
+
+> n
+[ MIDDLE CORRIDOR                                      Score: 33  Moves: 154 ]
+The corridor appears better lit the further along it you walk. As you glance about you see the corridor running into the gloom to the north, while the way south is clearly visible. A doorway with a sign above it is west of you.
+
+> n
+[ DARK CORRIDOR                                        Score: 33  Moves: 155 ]
+You find yourself standing at the start of a long, dark corridor curving away to the east. The corridor extends both south and north at this point, where it appears to bend eastwards.
+
+> n
+[ CURVING GANGWAY                                      Score: 33  Moves: 156 ]
+The bare metal gangway curves here, running from south to east.
+
+> e
+[ TWISTY GANGWAY                                       Score: 33  Moves: 157 ]
+A strange glimmering light illuminates the gangway, which runs west, while a narrower gangway heads north and south.
+
+> n
+[ BENDING GANGWAY                                      Score: 33  Moves: 158 ]
+The gangway bends here and curves away to the south. A light can be seen glimmering faintly from the west.
+
+> w
+[ FORGOTTEN STORAGE                                    Score: 33  Moves: 159 ]
+This small cramped chamber containing some depressingly empty shelves appears to be some kind of forgotten storage space for unwanted junk and leftovers. The only exit from here is where you entered.
+
+> search shelves
+[ FORGOTTEN STORAGE                                    Score: 33  Moves: 160 ]
+You search the shelves and find something!
+
+> search shelves
+[ FORGOTTEN STORAGE                                    Score: 34  Moves: 161 ]
+You search the shelves and find something!
+
+> get overalls
+[ FORGOTTEN STORAGE                                    Score: 34  Moves: 162 ]
+You pick up the khaki overalls.
+
+> get crowbar
+[ FORGOTTEN STORAGE                                    Score: 34  Moves: 163 ]
+You pick up the long crowbar.
+
+> e
+[ BENDING GANGWAY                                      Score: 34  Moves: 164 ]
+The gangway bends here and curves away to the south. A light can be seen glimmering faintly from the west.
+
+> s
+[ TWISTY GANGWAY                                       Score: 34  Moves: 165 ]
+A strange glimmering light illuminates the gangway, which runs west, while a narrower gangway heads north and south.
+
+> s
+[ CENTRAL GANGWAY                                      Score: 34  Moves: 166 ]
+This long, featureless gangway runs from east to west, with a much narrower exit to the north.
+
+> e
+[ LONG GANGWAY                                         Score: 34  Moves: 167 ]
+The gangway extends to the east and west, and is lit by an eerie blue glow which seems to follow you as you move. Northwards is a doorway with a sign above it, and to the south is a shimmering curtain of light.
+
+> e
+[ EAST END OF GANGWAY                                  Score: 34  Moves: 168 ]
+You have arrived at the far eastern end of the gangway. Another doorway gives access to the east, with yet another sign flashing above it.
+
+> e
+[ CASTLE STEPS                                         Score: 34  Moves: 169 ]
+You find yourself standing on the steps of a large and beautiful mediaeval castle. The steps lead northwards to a great entrance hall and to your left is the doorway leading back to the spaceship. A small silver plaque is embedded in the topmost step.
+
+> n
+[ GREAT HALL                                           Score: 34  Moves: 170 ]
+This is the vast entrance hall of the castle. Suits of armour are arranged against the walls while several doorways provide access to and from the Great Hall. A grand staircase sweeps upwards into the gloom above, while a blast of chilled air billows in from the west.
+
+> n
+[ BANQUET HALL                                         Score: 34  Moves: 171 ]
+This banquet hall must have once rung to the sounds of feasting, drinking and merriment; but it is bare of furniture now, except for a heavy oak table which is positioned along one wall and a silk tapestry hanging from another wall. Doorways lead off through the cool dimness in three directions.
+
+> e
+[ CASTLE KITCHEN                                       Score: 34  Moves: 172 ]
+The kitchen is simply a square stone room with a wooden bench against one of the walls. On the bench is a large wooden bowl, sunk into a hole in the bench. Exits from the kitchen lead west and south, and the pantry door is to your east. The castle cook bustles about here, busily preparing something.
+
+> tell cook
+[ CASTLE KITCHEN                                       Score: 34  Moves: 173 ]
+The cook tells you that she had intended baking some fruit loaves later on, but she is missing two essential ingredients, and has mislaid her recipe.
+
+> s
+[ SCRIPTORIUM                                          Score: 34  Moves: 174 ]
+The scriptorium resembles a mediaeval library, with shelves of vellum scrolls and parchments reaching from floor to ceiling on three of the walls. The smell of baking drifts in from the kitchen.
+
+> get scroll
+[ SCRIPTORIUM                                          Score: 35  Moves: 175 ]
+After unrolling and browsing through some lengthy scrolls you finally choose one that looks shorter and possibly more useful than the rest. As you do so a small object falls to the floor.
+
+> get iron key
+[ SCRIPTORIUM                                          Score: 35  Moves: 176 ]
+You pick up the iron key.
+
+> n
+[ CASTLE KITCHEN                                       Score: 35  Moves: 177 ]
+The kitchen is simply a square stone room with a wooden bench against one of the walls. On the bench is a large wooden bowl, sunk into a hole in the bench. Exits from the kitchen lead west and south, and the pantry door is to your east. The castle cook bustles about here, busily preparing something.
+
+> open door
+[ CASTLE KITCHEN                                       Score: 35  Moves: 178 ]
+In your haste to unlock and open the door the iron key twists, then snaps off and remains jammed in the lock; but you hear a definite "CLICK" as the door unlocks and slowly swings open towards you.
+
+> e
+[ PANTRY                                               Score: 35  Moves: 179 ]
+The pantry is almost bare, with empty shelves lining the stone walls.
+   There is a bag of flour nearby.
+   There is a small security card here
+
+> get card
+[ PANTRY                                               Score: 35  Moves: 180 ]
+You pick up the security card.
+
+> get flour
+[ PANTRY                                               Score: 35  Moves: 181 ]
+You pick up the wholemeal flour.
+
+> w
+[ CASTLE KITCHEN                                       Score: 35  Moves: 182 ]
+The kitchen is simply a square stone room with a wooden bench against one of the walls. On the bench is a large wooden bowl, sunk into a hole in the bench. Exits from the kitchen lead west and south, and the pantry door is to your east. The castle cook bustles about here, busily preparing something.
+
+> give flour to cook
+[ CASTLE KITCHEN                                       Score: 36  Moves: 183 ]
+She gives you a beaming smile, thanking you for the flour, and suggests that you pop in to see her again later on.
+
+> give scroll to cook
+[ CASTLE KITCHEN                                       Score: 37  Moves: 184 ]
+She gives you a beaming smile, thanking you for the scroll, and suggests that you pop in to see her again later on.
+
+> w
+[ BANQUET HALL                                         Score: 37  Moves: 185 ]
+This banquet hall must have once rung to the sounds of feasting, drinking and merriment; but it is bare of furniture now, except for a heavy oak table which is positioned along one wall and a silk tapestry hanging from another wall. Doorways lead off through the cool dimness in three directions.
+
+> move embroidery
+[ BANQUET HALL                                         Score: 37  Moves: 186 ]
+Grasping the lower edge of the tapestry you lift it up and peer behind it. You see a stone archway, leading northeast into a shadowy alcove...
+
+> ne
+[ HIDDEN ALCOVE                                        Score: 38  Moves: 187 ]
+The small alcove might have been used to store wine, ale and other drinks to accompany the meals eaten in the banquet hall. An ancient wine rack occupies most of the space in this tiny chamber.
+
+> shake rack
+[ HIDDEN ALCOVE                                        Score: 39  Moves: 188 ]
+In frustration you drop everything, grab the wine rack, and shake it as hard as you can. Hearing a rolling sound from overhead you glance upwards, just in time to fling out one hand and catch a grimy flagon of wine.
+
+> get all
+[ HIDDEN ALCOVE                                        Score: 39  Moves: 189 ]
+You pick up the sleeping bag.
+You pick up the long crowbar.
+You pick up the brass key.
+You pick up the small pills.
+You pick up the tattered book.
+You pick up the security card.
+You pick up the khaki overalls.
+You pick up the mohair rug.
+The rack is far too heavy to carry.
+
+> sw
+[ BANQUET HALL                                         Score: 39  Moves: 190 ]
+This banquet hall must have once rung to the sounds of feasting, drinking and merriment; but it is bare of furniture now, except for a heavy oak table which is positioned along one wall and a silk tapestry hanging from another wall. Doorways lead off through the cool dimness in three directions.
+
+> s
+[ GREAT HALL                                           Score: 39  Moves: 191 ]
+This is the vast entrance hall of the castle. Suits of armour are arranged against the walls while several doorways provide access to and from the Great Hall. A grand staircase sweeps upwards into the gloom above, while a blast of chilled air billows in from the west.
+
+> s
+[ CASTLE STEPS                                         Score: 39  Moves: 192 ]
+You find yourself standing on the steps of a large and beautiful mediaeval castle. The steps lead northwards to a great entrance hall and to your left is the doorway leading back to the spaceship. A small silver plaque is embedded in the topmost step.
+
+> w
+[ EAST END OF GANGWAY                                  Score: 39  Moves: 193 ]
+You have arrived at the far eastern end of the gangway. Another doorway gives access to the east, with yet another sign flashing above it.
+
+> w
+[ LONG GANGWAY                                         Score: 39  Moves: 194 ]
+The gangway extends to the east and west, and is lit by an eerie blue glow which seems to follow you as you move. Northwards is a doorway with a sign above it, and to the south is a shimmering curtain of light.
+
+> w
+[ CENTRAL GANGWAY                                      Score: 39  Moves: 195 ]
+This long, featureless gangway runs from east to west, with a much narrower exit to the north.
+
+> w
+[ DARK CORRIDOR                                        Score: 39  Moves: 196 ]
+You find yourself standing at the start of a long, dark corridor curving away to the east. The corridor extends both south and north at this point, where it appears to bend eastwards.
+
+> s
+[ MIDDLE CORRIDOR                                      Score: 39  Moves: 197 ]
+The corridor appears better lit the further along it you walk. As you glance about you see the corridor running into the gloom to the north, while the way south is clearly visible. A doorway with a sign above it is west of you.
+
+> w
+[ HOLODECK #2                                          Score: 39  Moves: 198 ]
+You have arrived in a holodeck, the current virtual scene is a French Cafe.
+There are numerous people sitting at tables sipping coffee and chattering
+away animatedly in French, with the odd smattering of an English accent here
+and there in the crowd. A smoothly-polished wine bar is on the far side.
+   You see a corkscrew here
+   A tall barman is standing behind the bar.
+
+> tell barman
+[ HOLODECK #2                                          Score: 39  Moves: 199 ]
+With a long sigh he starts telling you his problems. It seems he'd like to meet someone mature, sophisticated and intelligent - someone foreign, exotic, and exciting. You doubt somehow that you can help him; you haven't met anyone so far who fits that description.
+
+> e
+[ MIDDLE CORRIDOR                                      Score: 39  Moves: 200 ]
+The corridor appears better lit the further along it you walk. As you glance about you see the corridor running into the gloom to the north, while the way south is clearly visible. A doorway with a sign above it is west of you.
+
+> n
+[ DARK CORRIDOR                                        Score: 39  Moves: 201 ]
+You find yourself standing at the start of a long, dark corridor curving away to the east. The corridor extends both south and north at this point, where it appears to bend eastwards.
+
+> e
+[ CENTRAL GANGWAY                                      Score: 39  Moves: 202 ]
+This long, featureless gangway runs from east to west, with a much narrower exit to the north.
+
+> e
+[ LONG GANGWAY                                         Score: 39  Moves: 203 ]
+The gangway extends to the east and west, and is lit by an eerie blue glow which seems to follow you as you move. Northwards is a doorway with a sign above it, and to the south is a shimmering curtain of light.
+
+> n
+[ START OF FOREST TRAIL                                Score: 39  Moves: 204 ]
+You find yourself at the start of a forest trail, with a narrow grass path
+continuing northwards, while southwards is the door through which you entered
+this world. All around you trees loom overhead, their shadows falling in
+great patches across the sunlit path.
+   An elegant woman waits in the shadow of the trees.
+
+> tell frenchwoman
+[ START OF FOREST TRAIL                                Score: 39  Moves: 205 ]
+"Ahhh! Perhaps you could do me ze favour, nez pas?" she enquires. "Zat gorgeous man, ze one zat works at ze Bar, here is ze note for him..." So saying, she thrusts a perfumed note into your hand, and walks off quickly through the trees.
+
+> s
+[ LONG GANGWAY                                         Score: 39  Moves: 206 ]
+The gangway extends to the east and west, and is lit by an eerie blue glow which seems to follow you as you move. Northwards is a doorway with a sign above it, and to the south is a shimmering curtain of light.
+
+> w
+[ CENTRAL GANGWAY                                      Score: 39  Moves: 207 ]
+This long, featureless gangway runs from east to west, with a much narrower exit to the north.
+
+> w
+[ DARK CORRIDOR                                        Score: 39  Moves: 208 ]
+You find yourself standing at the start of a long, dark corridor curving away to the east. The corridor extends both south and north at this point, where it appears to bend eastwards.
+
+> s
+[ MIDDLE CORRIDOR                                      Score: 39  Moves: 209 ]
+The corridor appears better lit the further along it you walk. As you glance about you see the corridor running into the gloom to the north, while the way south is clearly visible. A doorway with a sign above it is west of you.
+
+> w
+[ HOLODECK #2                                          Score: 39  Moves: 210 ]
+You have arrived in a holodeck, the current virtual scene is a French Cafe.
+There are numerous people sitting at tables sipping coffee and chattering
+away animatedly in French, with the odd smattering of an English accent here
+and there in the crowd. A smoothly-polished wine bar is on the far side.
+   You see a corkscrew here
+   A tall barman is standing behind the bar.
+
+> give note to barman
+[ HOLODECK #2                                          Score: 40  Moves: 211 ]
+As he reads the note from Gabrielle the barman's face lights up with interest. He tells you he's taking the rest of the day off, and adds that you may borrow the corkscrew if you need it - as long as you remember to return it to him later.
+
+> borrow corkscrew
+[ HOLODECK #2                                          Score: 41  Moves: 212 ]
+You pick the corkscrew up, intending to borrow it for a while.
+
+> open wine
+[ HOLODECK #2                                          Score: 41  Moves: 213 ]
+With some difficulty you pull the cork stopper from the neck of the bottle. Since you have no further need of the cork, you unscrew it from the corkscrew and toss it aside.
+
+> drug wine
+[ HOLODECK #2                                          Score: 42  Moves: 214 ]
+Taking care not to spill anything, you pour all the sleeping tablets into the bottle, and toss the empty container away. Then you shake the bottle repeatedly until all the tablets have dissolved.
+
+> e
+[ MIDDLE CORRIDOR                                      Score: 42  Moves: 215 ]
+The corridor appears better lit the further along it you walk. As you glance about you see the corridor running into the gloom to the north, while the way south is clearly visible. A doorway with a sign above it is west of you.
+
+> n
+[ DARK CORRIDOR                                        Score: 42  Moves: 216 ]
+You find yourself standing at the start of a long, dark corridor curving away to the east. The corridor extends both south and north at this point, where it appears to bend eastwards.
+
+> e
+[ CENTRAL GANGWAY                                      Score: 42  Moves: 217 ]
+This long, featureless gangway runs from east to west, with a much narrower exit to the north.
+
+> e
+[ LONG GANGWAY                                         Score: 42  Moves: 218 ]
+The gangway extends to the east and west, and is lit by an eerie blue glow which seems to follow you as you move. Northwards is a doorway with a sign above it, and to the south is a shimmering curtain of light.
+
+> n
+[ START OF FOREST TRAIL                                Score: 42  Moves: 219 ]
+You find yourself at the start of a forest trail, with a narrow grass path continuing northwards, while southwards is the door through which you entered this world. All around you trees loom overhead, their shadows falling in great patches across the sunlit path.
+
+> n
+[ DENSE FOREST                                         Score: 42  Moves: 220 ]
+A rough track divides here to the south and northeast, meandering off in both directions through clusters of tall trees.
+
+> ne
+[ QUIET GLADE                                          Score: 42  Moves: 221 ]
+It is quiet and secluded here in this picturesque little glade where two
+paths from the south converge. Birds twitter softly in the trees, and there's
+a feeling of tranquillity all around.
+   An elegant woman waits in the shadow of the trees.
+   Jack is here.
+
+> tell frenchwoman
+[ QUIET GLADE                                          Score: 42  Moves: 222 ]
+"Mon Dieu! You are ze lovely child, indeed! Perhaps zis could be of some use, non?" She bends down to give you a swift peck on the cheek, and presses something into your hand.
+
+> give corkscrew to barman
+[ QUIET GLADE                                          Score: 42  Moves: 223 ]
+"Thanks, mate." Jack takes the corkscrew from you, and he and Gabrielle wander hand-in-hand towards the start of the forest trail.
+
+> se
+[ MOSSY TRACK                                          Score: 42  Moves: 224 ]
+Moss grows in thick profusion on either side of the shady track. The ground feels soft and squishy underfoot - mind you don't slip. The track angles away to the northwest and slopes gently upwards to the east.
+
+> e
+[ GRASSY HILL                                          Score: 42  Moves: 225 ]
+You stand on the top of a grassy hill, rearing up out of the surrounding
+forest. Large moss-covered boulders lie tumbled in great heaps on the ground.
+A narrow track leads back down the hill.
+   A rounded boulder lies on the top of the hill.
+
+> lever rock
+[ GRASSY HILL                                          Score: 43  Moves: 226 ]
+You slide the crowbar carefully under the rock, and after a few moments of heaving and grunting you move the rock a few inches. Strange...it was much lighter than you thought, and your efforts send it rolling down the grassy slope. You fling the crowbar after it, then take another look around...
+
+> w
+[ MOSSY TRACK                                          Score: 43  Moves: 227 ]
+Moss grows in thick profusion on either side of the shady track. The ground feels soft and squishy underfoot - mind you don't slip. The track angles away to the northwest and slopes gently upwards to the east.
+
+> nw
+[ QUIET GLADE                                          Score: 43  Moves: 228 ]
+It is quiet and secluded here in this picturesque little glade where two paths from the south converge. Birds twitter softly in the trees, and there's a feeling of tranquillity all around.
+
+> sw
+[ DENSE FOREST                                         Score: 43  Moves: 229 ]
+A rough track divides here to the south and northeast, meandering off in both directions through clusters of tall trees.
+
+> s
+[ START OF FOREST TRAIL                                Score: 43  Moves: 230 ]
+You find yourself at the start of a forest trail, with a narrow grass path continuing northwards, while southwards is the door through which you entered this world. All around you trees loom overhead, their shadows falling in great patches across the sunlit path.
+
+> s
+[ LONG GANGWAY                                         Score: 43  Moves: 231 ]
+The gangway extends to the east and west, and is lit by an eerie blue glow which seems to follow you as you move. Northwards is a doorway with a sign above it, and to the south is a shimmering curtain of light.
+
+> e
+[ EAST END OF GANGWAY                                  Score: 43  Moves: 232 ]
+You have arrived at the far eastern end of the gangway. Another doorway gives access to the east, with yet another sign flashing above it.
+
+> e
+[ CASTLE STEPS                                         Score: 43  Moves: 233 ]
+You find yourself standing on the steps of a large and beautiful mediaeval castle. The steps lead northwards to a great entrance hall and to your left is the doorway leading back to the spaceship. A small silver plaque is embedded in the topmost step.
+
+> n
+[ GREAT HALL                                           Score: 43  Moves: 234 ]
+This is the vast entrance hall of the castle. Suits of armour are arranged against the walls while several doorways provide access to and from the Great Hall. A grand staircase sweeps upwards into the gloom above, while a blast of chilled air billows in from the west.
+
+> n
+[ BANQUET HALL                                         Score: 43  Moves: 235 ]
+This banquet hall must have once rung to the sounds of feasting, drinking and merriment; but it is bare of furniture now, except for a heavy oak table which is positioned along one wall and a silk tapestry hanging from another wall. Doorways lead off through the cool dimness in three directions.
+
+> e
+[ CASTLE KITCHEN                                       Score: 43  Moves: 236 ]
+The kitchen is simply a square stone room with a wooden bench against one of the walls. On the bench is a large wooden bowl, sunk into a hole in the bench. Exits from the kitchen lead west and south, and the pantry door is to your east. The castle cook bustles about here, busily preparing something.
+
+> give fruit to cook
+[ CASTLE KITCHEN                                       Score: 44  Moves: 237 ]
+The cook thanks you for your help, and puts aside the fruit until later.
+
+> w
+[ BANQUET HALL                                         Score: 44  Moves: 238 ]
+The cook looks very pleased. "Come back later, and there'll be a surprise for you," she promises with a twinkle in her eyes.
+
+This banquet hall must have once rung to the sounds of feasting, drinking and merriment; but it is bare of furniture now, except for a heavy oak table which is positioned along one wall and a silk tapestry hanging from another wall. Doorways lead off through the cool dimness in three directions.
+
+> w
+[ ROYAL BEDROOM                                        Score: 44  Moves: 239 ]
+This chilly bedroom is heavily decorated with gold and silver trimmings, but
+one item of furniture seems strangely out of place - the bed. It is plain and
+simple, designed from local forest oak. A wave of freezing cold air wafts in
+from the south.
+   A surly-looking guard slouches against the wall.
+   A princess is sitting on the bed.
+
+> give wine to guard
+[ ROYAL BEDROOM                                        Score: 45  Moves: 240 ]
+The guard accepts the bottle with a smile, and tilts his head back to take several gulps of the wine. He soon lowers the bottle, looking dazed and befuddled, then slumps quietly to the floor in an unconscious stupor. The almost-empty bottle slips from his hand, and rolls away out of sight.
+
+> get coat
+[ ROYAL BEDROOM                                        Score: 46  Moves: 241 ]
+Deftly you remove the heavy coat from the sleeping guard.
+
+> search coat
+[ ROYAL BEDROOM                                        Score: 46  Moves: 242 ]
+You rummage about in the coat pockets, and discover something hidden in the bottom of the largest pocket.
+
+> wear coat
+[ ROYAL BEDROOM                                        Score: 46  Moves: 243 ]
+You put on the coat.
+
+> give rug to princess
+[ ROYAL BEDROOM                                        Score: 47  Moves: 244 ]
+"Oh, how very kind", the princess murmurs, and deftly arranges the gaudy mohair rug on top of the bed, then snuggles down under it for warmth.
+
+> give bag to princess
+[ ROYAL BEDROOM                                        Score: 48  Moves: 245 ]
+The Princess graciously thanks you for your thoughtfulness. She quickly unzips the bag and places it over herself.
+
+> e
+[ BANQUET HALL                                         Score: 48  Moves: 246 ]
+This banquet hall must have once rung to the sounds of feasting, drinking and merriment; but it is bare of furniture now, except for a heavy oak table which is positioned along one wall and a silk tapestry hanging from another wall. Doorways lead off through the cool dimness in three directions.
+
+> e
+[ CASTLE KITCHEN                                       Score: 48  Moves: 247 ]
+The kitchen is simply a square stone room with a wooden bench against one of the walls. On the bench is a large wooden bowl, sunk into a hole in the bench. Exits from the kitchen lead west and south, and the pantry door is to your east. The castle cook bustles about here, busily preparing something.
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 48  Moves: 248 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 48  Moves: 249 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 48  Moves: 250 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 48  Moves: 251 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 49  Moves: 252 ]
+The cook hands you something freshly-baked from the oven. Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 49  Moves: 253 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 49  Moves: 254 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 49  Moves: 255 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 49  Moves: 256 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 49  Moves: 257 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 49  Moves: 258 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 49  Moves: 259 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 49  Moves: 260 ]
+Time passes...
+
+> z
+[z -> wait]
+[ CASTLE KITCHEN                                       Score: 49  Moves: 261 ]
+Time passes...
+
+> w
+[ BANQUET HALL                                         Score: 49  Moves: 262 ]
+This banquet hall must have once rung to the sounds of feasting, drinking and merriment; but it is bare of furniture now, except for a heavy oak table which is positioned along one wall and a silk tapestry hanging from another wall. Doorways lead off through the cool dimness in three directions.
+
+> w
+[ ROYAL BEDROOM                                        Score: 49  Moves: 263 ]
+This chilly bedroom is heavily decorated with gold and silver trimmings, but
+one item of furniture seems strangely out of place - the bed. It is plain and
+simple, designed from local forest oak. A wave of freezing cold air wafts in
+from the south.
+   A princess is sitting on the bed.
+   A guard lies unconscious on the floor.
+
+> give loaf to princess
+[ ROYAL BEDROOM                                        Score: 50  Moves: 264 ]
+The princess gratefully accepts the delicious loaf and immediately begins nibbling delicately on it, breaking portions off with her fingers and eating the loaf with a healthy appetite and amazing speed.
+
+> look
+[ ROYAL BEDROOM                                        Score: 50  Moves: 265 ]
+The Princess pauses for a moment, then says she has something in return for your kindness. She feels carefully under the bedclothes, hauls something out, and presents it to you with a smile. Then, stifling a huge yawn, she snuggles down beneath the sleeping bag and rug, falling asleep almost immediately.
+
+This chilly bedroom is heavily decorated with gold and silver trimmings, but
+one item of furniture seems strangely out of place - the bed. It is plain and
+simple, designed from local forest oak. A wave of freezing cold air wafts in
+from the south.
+   A Princess is sleeping in the bed.
+   A guard lies unconscious on the floor.
+
+> s
+[ COLD ROOM                                            Score: 50  Moves: 266 ]
+Good grief! It's unbelievably cold in here, freezing cold, in fact. This room
+must be artificially refrigerated, you think to yourself, as an icy draught
+swirls about your ankles.
+   There is a solid block of ice in a corner of the room.
+
+> chop iceblock
+[ COLD ROOM                                            Score: 51  Moves: 267 ]
+You hack away at the frozen block with the battleaxe, sending little chips of ice scattering all about you. Eventually the entire iceblock is gone, and all that remains is something small and strange...
+
+> get finger
+[ COLD ROOM                                            Score: 51  Moves: 268 ]
+You bend down and pick up the finger.
+
+> drop battleaxe
+[ COLD ROOM                                            Score: 51  Moves: 269 ]
+You drop the battleaxe.
+
+> remove coat
+[ COLD ROOM                                            Score: 51  Moves: 270 ]
+You take off the coat.
+
+> e
+[ GREAT HALL                                           Score: 51  Moves: 271 ]
+This is the vast entrance hall of the castle. Suits of armour are arranged against the walls while several doorways provide access to and from the Great Hall. A grand staircase sweeps upwards into the gloom above, while a blast of chilled air billows in from the west.
+
+> s
+[ CASTLE STEPS                                         Score: 51  Moves: 272 ]
+You find yourself standing on the steps of a large and beautiful mediaeval castle. The steps lead northwards to a great entrance hall and to your left is the doorway leading back to the spaceship. A small silver plaque is embedded in the topmost step.
+
+> w
+[ EAST END OF GANGWAY                                  Score: 51  Moves: 273 ]
+You have arrived at the far eastern end of the gangway. Another doorway gives access to the east, with yet another sign flashing above it.
+
+> w
+[ LONG GANGWAY                                         Score: 51  Moves: 274 ]
+The gangway extends to the east and west, and is lit by an eerie blue glow which seems to follow you as you move. Northwards is a doorway with a sign above it, and to the south is a shimmering curtain of light.
+
+> w
+[ CENTRAL GANGWAY                                      Score: 51  Moves: 275 ]
+This long, featureless gangway runs from east to west, with a much narrower exit to the north.
+
+> w
+[ DARK CORRIDOR                                        Score: 51  Moves: 276 ]
+You find yourself standing at the start of a long, dark corridor curving away to the east. The corridor extends both south and north at this point, where it appears to bend eastwards.
+
+> s
+[ MIDDLE CORRIDOR                                      Score: 51  Moves: 277 ]
+The corridor appears better lit the further along it you walk. As you glance about you see the corridor running into the gloom to the north, while the way south is clearly visible. A doorway with a sign above it is west of you.
+
+> s
+[ CORRIDOR JUNCTION                                    Score: 51  Moves: 278 ]
+You have arrived at a four-way junction - north, east, west or up to the control room above. A sliding door bars entry to the east, protected by what you assume to be a security camera.
+
+> wear card
+[ CORRIDOR JUNCTION                                    Score: 51  Moves: 279 ]
+You put on the card.
+
+> wear overalls
+[ CORRIDOR JUNCTION                                    Score: 51  Moves: 280 ]
+You put on the overalls.
+
+> e
+The door glides open noiselessly....
+          --- HIT ANY KEY ---
+
+[ MAINTENANCE                                          Score: 51  Moves: 281 ]
+This is the ship's secondary maintenance room, where bits and pieces of electrical and electronic equipment are stored. Amongst the bits and pieces of equipment you spy a box-like structure attached to one of the walls.
+
+> replace fuses
+[ MAINTENANCE                                          Score: 52  Moves: 282 ]
+You replace the blown fuse with the unbroken one, and toss the blown one away. It should work properly now.
+
+> w
+[ CORRIDOR JUNCTION                                    Score: 52  Moves: 283 ]
+You have arrived at a four-way junction - north, east, west or up to the control room above. A sliding door bars entry to the east, protected by what you assume to be a security camera.
+
+> remove card
+[ CORRIDOR JUNCTION                                    Score: 52  Moves: 284 ]
+You take off the card.
+
+> get card
+[ CORRIDOR JUNCTION                                    Score: 52  Moves: 285 ]
+You pick up the security card.
+
+> w
+[ HOLD                                                 Score: 52  Moves: 286 ]
+This is the spaceship's hold, a large storage area for food, weapons and
+maintenance equipment. Scattered about are several crates which have been
+ripped open, their contents spilling out on the floor. The only exit from the
+hold is via the door you entered to the east.
+   A dishevelled traveller is sitting on the pile of crates.
+
+> tell traveller
+[ HOLD                                                 Score: 52  Moves: 287 ]
+"I'd love to visit that Wine Bar on the Holodecks; but I need a security card as I.D. to get in....." He pauses, and looks at you hopefully.
+
+> give card to traveller
+[ HOLD                                                 Score: 52  Moves: 288 ]
+He thanks you, and tosses you something before leaving the hold - presumably to find something more suitable to wear.
+
+> e
+[ CORRIDOR JUNCTION                                    Score: 52  Moves: 289 ]
+You have arrived at a four-way junction - north, east, west or up to the control room above. A sliding door bars entry to the east, protected by what you assume to be a security camera.
+
+> u
+[ CONTROL ROOM                                         Score: 52  Moves: 290 ]
+This is the heart of the mothership, where all the ship's operations are
+co-ordinated and supervised. Small green aliens in spiffy spacesuits scuttle
+about busily at the various controls. One control panel is much smaller
+than the rest, situated inconspicuously in a corner of the larger room. The
+only exit is down, to the level below.
+   There's a narrow slot on the control panel.
+
+> put disk in slot
+[ CONTROL ROOM                                         Score: 53  Moves: 291 ]
+As unobtrusively as possible you slide the data disk into the small slot on the panel. None of the aliens seems to notice, and with a sigh of relief you hear a faint hum as the information on the disk begins to activate something, somewhere...
+
+> d
+[ CORRIDOR JUNCTION                                    Score: 53  Moves: 292 ]
+You have arrived at a four-way junction - north, east, west or up to the control room above. A sliding door bars entry to the east, protected by what you assume to be a security camera.
+
+> n
+[ MIDDLE CORRIDOR                                      Score: 53  Moves: 293 ]
+The corridor appears better lit the further along it you walk. As you glance about you see the corridor running into the gloom to the north, while the way south is clearly visible. A doorway with a sign above it is west of you.
+
+> n
+[ DARK CORRIDOR                                        Score: 53  Moves: 294 ]
+You find yourself standing at the start of a long, dark corridor curving away to the east. The corridor extends both south and north at this point, where it appears to bend eastwards.
+
+> e
+[ CENTRAL GANGWAY                                      Score: 53  Moves: 295 ]
+This long, featureless gangway runs from east to west, with a much narrower exit to the north.
+
+> e
+[ LONG GANGWAY                                         Score: 53  Moves: 296 ]
+The gangway extends to the east and west, and is lit by an eerie blue glow which seems to follow you as you move. Northwards is a doorway with a sign above it, and to the south is a shimmering curtain of light.
+
+> n
+[ START OF FOREST TRAIL                                Score: 53  Moves: 297 ]
+You find yourself at the start of a forest trail, with a narrow grass path continuing northwards, while southwards is the door through which you entered this world. All around you trees loom overhead, their shadows falling in great patches across the sunlit path.
+
+> n
+[ DENSE FOREST                                         Score: 53  Moves: 298 ]
+A rough track divides here to the south and northeast, meandering off in both directions through clusters of tall trees.
+
+> ne
+[ QUIET GLADE                                          Score: 53  Moves: 299 ]
+It is quiet and secluded here in this picturesque little glade where two paths from the south converge. Birds twitter softly in the trees, and there's a feeling of tranquillity all around.
+
+> se
+[ MOSSY TRACK                                          Score: 53  Moves: 300 ]
+Moss grows in thick profusion on either side of the shady track. The ground feels soft and squishy underfoot - mind you don't slip. The track angles away to the northwest and slopes gently upwards to the east.
+
+> e
+[ GRASSY HILL                                          Score: 53  Moves: 301 ]
+You stand on the top of a grassy hill, rearing up out of the surrounding
+forest. Large moss-covered boulders lie tumbled in great heaps on the ground.
+A narrow track leads back down the hill.
+   A dark hole is visible, leading down between the boulders.
+
+> d
+Peering down into the hole you first throw all your belongings into it...
+
+Awkwardly you scramble and slide your way into the hole. As you hang
+suspended by your arms, some of the earth surrounding the hole gives way,
+and you fall the last few feet in a shower of soil and stones, landing on
+your feet in a dank, rocky chamber...
+          --- HIT ANY KEY ---
+
+[ UNERGROUND CHAMBER                                   Score: 54  Moves: 302 ]
+Standing in a large dome-shaped underground chamber, you feel dwarfed by the
+odd craft that stands in front of you. Dim light reflects off its strange
+black-mirrored surface, in which you notice the faint outline of a door set
+into the side of the craft which faces you. There's an open archway to the
+west, through which you see a shimmering curtain of light.
+   There is a small brass key here
+   You see a tattered book
+   Yuck!! An alien finger!!
+
+> get cardigan
+[ UNERGROUND CHAMBER                                   Score: 54  Moves: 303 ]
+You pick up the blue cardigan.
+
+> wear cardigan
+[ UNERGROUND CHAMBER                                   Score: 54  Moves: 304 ]
+You put on the cardigan.
+
+> get finger
+[ UNERGROUND CHAMBER                                   Score: 54  Moves: 305 ]
+You bend down and pick up the finger.
+
+> put finger on pad
+The door silently swishes open, and you walk through it to the room beyond..
+          --- HIT ANY KEY ---
+
+[ METALLIC CHAMBER                                     Score: 55  Moves: 306 ]
+This small, cramped area with silvery metallic walls resembles a large foil tube. It heads west towards the outside world and south towards sounds of activity.
+
+> s
+[ FLIGHT DECK                                          Score: 55  Moves: 307 ]
+You find yourself on the ship's flight deck with several aliens staring at you in puzzlement, probably wondering what you are up to.
+
+> w
+[ MINI-POD                                             Score: 55  Moves: 308 ]
+The interior of the mini-pod is cramped, but functional enough for shortish travels. You seat yourself in the comfortable capsule-like seat in front of a small control panel with a series of flashing lights and displays. Protruding prominently above the panel is a silvery switch
+
+> flick switch
+[ EDGE OF VILLAGE                                      Score: 56  Moves: 309 ]
+The mini-pod's engines flare to life as a series of coloured lights flash in sequence and the pod-bay doors slide quietly open above. The little pod swooshes upward through the opening, onward through the hole in a perfect vertical takeoff; then hovers above the hill while warp-speed 3 is automatically selected. A few minutes later you climb out of the pod on wobbly knees in Nether Puddleton, while the pod silently pilots itself back to the alien ship.
+
+A road from the northwest peters out here in a large circular patch of neglected bushes and grass. From this vantage point at the edge of Nether Puddleton you have a magnificent view of the adjacent village, nestling in a green valley between rolling hills and fields.
+
+> nw
+[ VILLAGE CENTRE                                       Score: 56  Moves: 310 ]
+The central shopping area of Nether Puddleton, the village where your grandparents live. Roads branch off in four directions around a central roundabout while a small shop with a sign reading "Handicraft Heaven" lies to the west. The smell of freshly-baked bread drifts out from the bakery on the opposite side of the road, and a tubby policeman stands here, sniffing the air appreciatively while glancing up and down the street.
+
+> n
+[ SHADY STREET                                         Score: 56  Moves: 311 ]
+The street runs from north to south through the little village of Nether Puddleton. The village centre lies to the south, and the shady street meanders on to the north. A tiny cottage is to the east, while you spot an open, grassy area to the west.
+
+> n
+[ SUNNY ROAD                                           Score: 56  Moves: 312 ]
+The road continues north and south, and there is a shop selling antiques to the east. A long, dusty road runs west, disappearing into the distance towards the village where you live with your parents.
+
+> w
+[ THE WAY HOME                                         Score: 57  Moves: 313 ]
+The road runs from west to east, stretching out before you in a shimmering haze to the west, which is where you live.
+
+> w
+[ HOME AGAIN                                           Score: 57  Moves: 314 ]
+At last! Home sweet home! You've managed to find your way back to the familiar surroundings of your very own back yard.
+
+> look
+
+[ HOME AGAIN                                           Score: 59  Moves: 315 ]
+You're finally back home, with the cardigan too!
+
+At last! Home sweet home! You've managed to find your way back to the familiar surroundings of your very own back yard.
+
+> look
+
+Your mum doesn't notice anything amiss, and you wonder if you should tell her about the incredible adventures you've had while on holiday...no, better not; she'd never believe a word of it!
+
+                                 WELL DONE!!
+
+At last! Home sweet home! You've managed to find your way back to the familiar surroundings of your very own back yard.
+
+***** You have won! *****
+
+Your score is 59 (out of 60 possible).
+You have visited 58 locations (out of 60 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

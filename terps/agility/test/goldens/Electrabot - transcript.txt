@@ -1,0 +1,341 @@
+
+Loading game...
+
+                     *********************************
+                     *                               *
+                     * *        ELECTRABOT         * *
+                     * * *                       * * *
+                     * *       by Woody Hunt       * *
+                     *                               *
+                     *********************************
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                            ELECTRABOT
+                           by Woody Hunt
+
+In ELECTRABOT you play the role of a robot named Electrabot.  Your quest is to save your creator.  You aren't yet completed and so all of your special abilities such as flying and time travel are not activated yet.  When finished, you will be the most advanced piece of machinery on the planet but without your creator, you can not be completed.
+
+To save your creator, you must free him from the evil scientist, named Barbarith.  You need to hurry because the evil Barbarith will do anything to your master to get the hiding place for the plans to your construction.
+
+[Press any key...]
+
+[ OUTSIDE BARBARITH'S SHACK                               Score: 0  Moves: 0 ]
+You are outside Barbarith's old shack.
+The entrance is to the North.
+   You see a rusty key.
+   There is a rusty mailbox mounted on the side of the shack.
+
+> get key
+[ OUTSIDE BARBARITH'S SHACK                               Score: 0  Moves: 1 ]
+You pick up the rusty key.
+
+> unlock mailbox with key
+[ OUTSIDE BARBARITH'S SHACK                               Score: 0  Moves: 2 ]
+You unlock the mailbox with the key.
+
+> open mailbox
+[ OUTSIDE BARBARITH'S SHACK                               Score: 0  Moves: 3 ]
+You have opened the mailbox.
+Inside, you see the following:
+   You see a shiny gun.
+
+> get gun
+[ OUTSIDE BARBARITH'S SHACK                               Score: 0  Moves: 4 ]
+You pick up the shiny gun.
+
+> n
+[ INSIDE SHACK                                            Score: 0  Moves: 5 ]
+The one room shack is small and uncomfortable.
+There is a trap door leading downwards.
+   You see an iron horseshoe.
+
+> get horseshoe
+[ INSIDE SHACK                                            Score: 0  Moves: 6 ]
+You pick up the iron horseshoe.
+
+> d
+[ UNDERGROUND TUNNEL                                      Score: 0  Moves: 7 ]
+You see three tunnels leading North, South, and West.
+
+> n
+[ EMPTY STORAGE ROOM                                      Score: 5  Moves: 8 ]
+You are in the storage room.
+The exit is to the South.
+   You see a can of old rat poison.
+
+> get poison
+[ EMPTY STORAGE ROOM                                      Score: 5  Moves: 9 ]
+You pick up the rat poison.
+
+> s
+[ UNDERGROUND TUNNEL                                     Score: 5  Moves: 10 ]
+You see three tunnels leading North, South, and West.
+
+> s
+[ TORTURE CHAMBER                                       Score: 10  Moves: 11 ]
+The torture chamber is filled with dead bodies.
+The exit is to the North.
+   You see an old flask of whiskey.
+   You see a messed up crazy beast.
+
+> attack beast with horseshoe
+[ TORTURE CHAMBER                                       Score: 10  Moves: 12 ]
+You kill the beast; it vanishes in a cloud of red smoke.
+
+> n
+[ UNDERGROUND TUNNEL                                    Score: 10  Moves: 13 ]
+You see three tunnels leading North, South, and West.
+
+> w
+[ LABORATORY                                            Score: 10  Moves: 14 ]
+You are in a fairly big lab.
+Exits are North, South, and East.
+There are a bunch of contraptions on a table.
+   You see a crowbar.
+
+> get crowbar
+[ LABORATORY                                            Score: 10  Moves: 15 ]
+You pick up the steel crowbar.
+
+> n
+[ WALK IN CLOSET                                        Score: 15  Moves: 16 ]
+You are in a large sized walk in closet.
+The exit is to the South.
+   You see a flashlight up on the top shelf.
+
+> get flashlight
+[ WALK IN CLOSET                                        Score: 15  Moves: 17 ]
+You pick up the plastic flashlight.
+
+> s
+[ LABORATORY                                            Score: 15  Moves: 18 ]
+You are in a fairly big lab.
+Exits are North, South, and East. There are a bunch of contraptions on a table.
+
+> s
+[ LAB ANIMAL EXPIRIMENTAL ROOM                          Score: 15  Moves: 19 ]
+There are many locked up animals.
+Exits are to the North and West.
+There is a mysterious door leading to a clear glass room in the corner.
+
+> w
+[ EXPLOSIVES STORAGE ROOM                               Score: 15  Moves: 20 ]
+It is dark. You can't see anything.
+
+> w
+[ INDOOR FOREST                                         Score: 15  Moves: 21 ]
+This is the most unusual room you have ever seen.
+There is are exits to the West and East.
+   On one of the trees you see a piece of paper.
+
+> get paper
+[ INDOOR FOREST                                         Score: 15  Moves: 22 ]
+You can't pick the paper up.
+
+> w
+[ STUDY                                                 Score: 15  Moves: 23 ]
+You notice a desk in the corner of the study.
+The exit is to the East.
+   You see a jar full of salt.
+
+> get salt
+[ STUDY                                                 Score: 15  Moves: 24 ]
+You pick up the white salt.
+
+> u
+[ SLUG'S CHAMBER                                        Score: 20  Moves: 25 ]
+You are in the slug's chamber.
+The exits are Down and North.
+   There is a wooden chest on the floor.
+   You see a giant slug coming toward you.
+
+> attack slug with salt
+[ SLUG'S CHAMBER                                        Score: 20  Moves: 26 ]
+You kill the slug; it vanishes in a cloud of red smoke.
+
+> unlock chest with crowbar
+[ SLUG'S CHAMBER                                        Score: 20  Moves: 27 ]
+You unlock the chest with the crowbar.
+
+> open chest
+[ SLUG'S CHAMBER                                        Score: 20  Moves: 28 ]
+You have opened the chest.
+Inside, you see the following:
+   You see brown dirt.
+
+> get dirt
+[ SLUG'S CHAMBER                                        Score: 20  Moves: 29 ]
+You pick up the brown dirt.
+
+> n
+[ SMALL BATHROOM                                        Score: 20  Moves: 30 ]
+The bathroom is quite small.
+The exit is to the South.
+   There is a small mirror on the wall.
+   There is a toilet up against the opposite wall.
+   You see a huge rat staring at you.
+
+> attack rat with poison
+[ SMALL BATHROOM                                        Score: 20  Moves: 31 ]
+You kill the rat; it vanishes in a cloud of red smoke.
+
+> d
+[ OUTSIDE HOUSE                                         Score: 25  Moves: 32 ]
+You see the sewage pipe that you came out of, above you. You can't reach it because its too high. You are surrounded by fences on the East and West. There is a wall to the South. To the North is a large, purple house.
+
+> n
+[ FRONT HALL                                            Score: 25  Moves: 33 ]
+The front hall is spacious and fancy looking.
+Exits are to the South, East, West.
+   You see a big butler coming towards you.
+
+> attack butler with dirt
+[ FRONT HALL                                            Score: 25  Moves: 34 ]
+You kill the butler; he vanishes in a cloud of red smoke.
+
+> e
+[ MAID'S QUARTERS                                       Score: 30  Moves: 35 ]
+This room has the appearance of regular servant's quarters.
+The exit is to the West.
+   The maid tells you that your creator is being held on the second floor.
+
+> w
+[ FRONT HALL                                            Score: 30  Moves: 36 ]
+The front hall is spacious and fancy looking.
+Exits are to the South, East, West.
+   You see brown dirt.
+
+> w
+[ BROOM CLOSET                                          Score: 30  Moves: 37 ]
+The only light is from the exits,
+which are to the North and East.
+
+> n
+[ DINING ROOM                                           Score: 30  Moves: 38 ]
+There are exits to the South, North, and East.
+There is a big table in the middle of the room.
+   You see a cup of juice.
+
+> get juice
+[ DINING ROOM                                           Score: 30  Moves: 39 ]
+You pick up the fruit juice.
+
+> e
+[ KITCHEN                                               Score: 35  Moves: 40 ]
+The kitchen is full of cooking utensils.
+The exits are to the West and North.
+   You see a pan.
+
+> get pan
+[ KITCHEN                                               Score: 35  Moves: 41 ]
+You pick up the heavy pan.
+
+> w
+[ DINING ROOM                                           Score: 35  Moves: 42 ]
+There are exits to the South, North, and East. There is a big table in the middle of the room.
+
+> n
+[ ART GALLERY                                           Score: 35  Moves: 43 ]
+You see many oddly attractive paintings on the walls.
+Exits are to the North and South.
+   You see an insane artist running towards you.
+
+> attack artist with pan
+[ ART GALLERY                                           Score: 35  Moves: 44 ]
+You kill the artist; he vanishes in a cloud of red smoke.
+
+> n
+[ POOL                                                  Score: 35  Moves: 45 ]
+There is a long indoor lap pool.
+Exits are to the South, South-West, and North-East.
+
+> s
+[ SAUNA                                                 Score: 40  Moves: 46 ]
+The whole room is made of wood.
+The exit is to the North.
+
+> n
+[ POOL                                                  Score: 40  Moves: 47 ]
+There is a long indoor lap pool.
+Exits are to the South, South-West, and North-East.
+
+> ne
+[ JACUZZI                                               Score: 40  Moves: 48 ]
+Exits are to the South and West.
+The jacuzzi is overflowing with water.
+I wouldn't go near it if I were you.
+   You see a giant bug-like creature coming your way.
+
+> attack bug with juice
+[ JACUZZI                                               Score: 40  Moves: 49 ]
+You kill the bug; it vanishes in a cloud of red smoke.
+
+> w
+[ BIG BATHROOM                                          Score: 40  Moves: 50 ]
+This bathroom is similar to the other one except it is much more spacious. Exits are to the East and North.
+
+> n
+[ BACK HALL                                             Score: 40  Moves: 51 ]
+You see a winding staircase leading up.
+You can go South or up the staircase.
+
+> u
+[ 2ND STORY BACK HALL                                   Score: 40  Moves: 52 ]
+You look down and see the bottom floor.
+Exits are back down and South.
+
+> s
+[ SMALL BEDROOM                                         Score: 40  Moves: 53 ]
+This bedroom has room for one bed and nothing else. Exits are to the North-East, North-West, South, and West.
+
+> ne
+[ CLOSET                                                Score: 45  Moves: 54 ]
+There is a hole in the ground.
+You can also go back South.
+
+> s
+[ SMALL BEDROOM                                         Score: 45  Moves: 55 ]
+This bedroom has room for one bed and nothing else. Exits are to the North-East, North-West, South, and West.
+
+> s
+[ WALL SAFE ROOM                                        Score: 45  Moves: 56 ]
+Exits are to the North and South
+   There is a giant safe on the wall.
+   A burglar who is trying to open the safe turns around and stares you down.
+
+> attack burglar with crowbar
+[ WALL SAFE ROOM                                        Score: 45  Moves: 57 ]
+You kill the burglar; he vanishes in a cloud of red smoke.
+
+> s
+[ LARGE BEDROOM                                         Score: 45  Moves: 58 ]
+There is a big bed in the middle of the room.
+   You see a bucket full of heavy looking rocks.
+
+> s
+[ LAST ROOM                                             Score: 45  Moves: 59 ]
+The room is empty of any furniture.
+   You see the evil professor Barbarith.
+
+> attack barbarith with gun
+[ LAST ROOM                                             Score: 45  Moves: 60 ]
+You kill the barbarith; he vanishes in a cloud of red smoke.
+
+> e
+[ CELL                                                 Score: 100  Moves: 60 ]
+You saved your creator!!
+
+***** You have won! *****
+
+Your score is 100 (out of 100 possible). You have visited 32 locations (out of 34 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

@@ -1,0 +1,157 @@
+
+
+get staff
+open cupboard
+get bread
+e
+e
+drop all
+get statue
+w
+ne
+show statue to deean
+talk to lief
+summon mirror
+talk to trent
+talk to deean
+out
+e
+talk to lief
+get bread
+get staff
+w
+s
+s
+e
+e
+e
+e
+n
+e
+e
+e
+e
+e
+x stumper
+talk to stumper
+path
+get flask
+open flask
+w
+w
+w
+n
+n
+get mallows
+s
+s
+w
+w
+s
+e
+get fly
+w
+n
+w
+w
+s
+se
+kiss nymph
+talk to lief
+nw
+nw
+nw
+nw
+n
+sw
+sw
+get stone
+d
+cut root with stone
+get root
+d
+se
+e
+e
+se
+talk to miners
+summon mirror
+give mirror to miners
+s
+w
+push slab
+d
+d
+tie root to stalagmite
+d
+drink flask
+give flask to lief
+eat bread
+e
+e
+se
+e
+u
+s
+touch bark
+u
+u
+u
+w
+w
+s
+get flower
+s
+s
+get golem
+s
+s
+s
+s
+talk to millie
+s
+throw flower at jax
+get cage
+n
+n
+n
+n
+n
+e
+e
+e
+e
+get bag
+open bag
+talk to golem
+n
+drop golem
+s
+in
+e
+unlock first lock with mon key
+unlock second lock with tur key
+unlock third lock with don key
+e
+kiss statue
+climb pedestal
+u
+talk to humfrey
+z
+d
+w
+w
+w
+w
+w
+w
+w
+s
+s
+s
+s
+s
+z
+# key prompt
+t
+e

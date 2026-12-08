@@ -1,0 +1,819 @@
+
+Loading game...
+
+               "But we fell in love again
+                This time forever
+                True love prevails over all....
+                She got hit by a truck!
+                (sob, sob)"
+
+                                - Anthrax, "N.F.B"
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+      |==============================================================|
+      |                                                              |
+      |   "Daddy, tell me a story!"                                  |
+      |   "Sure, son. How about the one where your mom and I - er -  |
+      |    definitely split up........"                              |
+      |                                                              |
+      |                                                         {->} |
+      |                                                              |
+      |==============================================================|
+
+[Press any key...]
+
+[ Last Day On Earth                                       Score: 0  Moves: 0 ]
+
+Last Day On Earth
+Uh, oh, a room with no exits. Looks like we're going to witness some roadkill pretty soon. Well, can you escape? Try your best.
+
+> in
+
+[ Thompson Avenue                                         Score: 0  Moves: 1 ]
+Myopia by Quentin.D.Thompson
+Written using the Adventure Game Toolkit Release Number 990301 Compiled using the MagX Compiler / AGiliTy interpreter
+
+You've just had what any koala would reasonably consider a bad fur day. Three hours jamming in the studio with the bears, and all you got was one lousy riff. It's been aeons since you managed to duplicate the success of your first hit, "Squeak To Me" ('Aeons' means a long, long time, longer than it takes to compile an Inform game. 'Jamming' means fooling around with your musical instruments, trying to make up a half-decent tune). You're just about ready to go home, to your refrigerator full of Castlemaine ('Castlemaine' is a popular brand of beer in Australia) and play Hangman with your son Craig. Your roadie, Dave, honks angrily as you stand outside his truck.....
+
+Thompson Avenue
+You are standing on a totally featureless alley, outside the truck which your roadie, Dave, is using to drive you home. There is nothing to explore here, and the only reasonable move I can suggest is entering the truck.
+
+> in
+Dave holds the door open for you as you climb in. "About time we got home, Quentin", he grunts, as he slams the door and you settle in the bench seat.
+
+[Press any key...]
+z
+
+[ Inside the Truck                                        Score: 0  Moves: 2 ]
+
+Inside the Truck
+You are now inside the transport service kindly run by your friend Dave. It
+has a bench seat with a towel draped around it. There's a thirty-year-old
+radio in one corner blaring Aussie folk music, and a steering wheel that
+looks more like something Dave picked up at a sailors' second-hand auction.
+The digital odometer Pogie gave you last September blinks away merrily.
+   Dave, your roadie, sits in the front seat humming "Highway Star".
+
+> z
+[z -> wait]
+[ Inside the Truck                                        Score: 0  Moves: 3 ]
+Dave starts the truck and you begin to accelerate at a rather alarming rate. ('Alarming' is like the feeling you had when your lawyer showed you Daphne's alimony bills.) Soon you are speeding down Thompson Avenue....
+
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                        Score: 0  Moves: 4 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                        Score: 0  Moves: 5 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                        Score: 0  Moves: 6 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                        Score: 0  Moves: 7 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                        Score: 0  Moves: 8 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                        Score: 0  Moves: 9 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                       Score: 0  Moves: 10 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                       Score: 0  Moves: 11 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                       Score: 0  Moves: 12 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                       Score: 0  Moves: 13 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                       Score: 0  Moves: 14 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                       Score: 0  Moves: 15 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                       Score: 0  Moves: 16 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Inside the Truck                                       Score: 0  Moves: 17 ]
+Time passes...
+
+> z
+[z -> wait]
+At the intersection of Thompson Avenue with 4th North and Central you see the lights turn red.
+
+"Dave!" you shout. "Stop the <expletives deleted> car!!"
+
+"Huh?" says Dave, who was busy humming the keyboard solo of "Call of the
+Wild" all the time.....
+          --- HIT ANY KEY ---
+
+You run bang into a little guy who's helping an old lady cross the street.
+The truck shudders, jolts, and you go flying onto the dashboard. You retain
+consciousness only long enough to realise that that wasn't any old lady
+you just hit.....
+                                                                [->]
+          --- HIT ANY KEY ---
+
+[ Saloon                                                 Score: 0  Moves: 18 ]
+                             /==========\
+                            |            |
+                            | MONOCHROME |
+                            |            |
+                             \==========/
+
+You are CyberCraig, the first cowbear on Planet Abilene. It's been a long hard climb from the early days you spent milking Dr. Ian Wilmut's cows for low-fat milk, or the time you used to fall off your ScooterMount three times a day. Abilene badly needed a young lawman to sort things out; their old, corrupt Sheriff was letting the town run to seed rather badly, allowing the Lipid Pirates to flood the market with their disease-producing cows. ('Lipid' means fat, which is excellent in moderation but murder in excess). You push the computerized gate of Ob's Saloon with a swagger that barely masks the fact that you're quaking in your boots.. Your chief, old Geller, thought this place was a pick-up centre for sildenafil and other addictive drugs. ('Sildenafil' is an outdated drug from the last century.) However, he needed evidence...
+
+Saloon
+Obadaiah Wilkins' Saloon makes Judge Roy Bean look like a circus entertainer. This place is so thick with nicotine-free smoke that it makes you, basically, want to puke. ('Puke' means to throw up.) There's a bar covered with grimy glasses, a slot machine, a few chairs (on their last legs), and a holo-projector that's currently showing a skin flick. (A 'skin flick' is a kind of horror movie, whose plot involves the skinning of koala bears without anaesthesia.) You've obviously chosen a good time to enter the bar, because it seems to be absolutely deserted. ('Deserted' means empty - of people, that is.) If you're feeling scared, you can exit; a dark passage leads east.
+
+> e
+[ Dark Passage                                           Score: 0  Moves: 19 ]
+
+Dark Passage
+This dark passage is lit only by the small fluorescent sign on the north wall, near which is a room whose door has been ripped off its hinges, and lies on the floor. It ends in a blind alley to the east, which you cannot explore simply because there's nothing to explore there.
+
+> lift door
+[ Dark Passage                                           Score: 0  Moves: 20 ]
+All the energy in the world can't lift that door, but you give it a try. You manage to put just enough muscle into your efforts to dislodge a small scroll, that was acting as a fulcrum for the door and making it sway. Quickly, you push it clear of the door, and let the latter clatter.
+
+> x door
+[x -> examine]
+[ Dark Passage                                           Score: 0  Moves: 21 ]
+The door seems to have been blown off by a small explosion, and is balanced awkwardly on the floor, rolling every now and then away from you. It's made of solid platinum, which would be impossible for you to lift if you hadn't had a good breakfast this morning.
+
+> n
+[ Men's Room                                             Score: 0  Moves: 22 ]
+
+Men's Room
+Formerly called a gymnasium, a work-out hang-out, and a 'let's kick the
+hell outta them puny wimps posse HQ', the Men's Room is (as its name
+suggests) only for real males. There are dumbbells all over the room,
+a huge set of weights, and the only thing that isn't related to anabolic
+steroids around here is a computer that keeps watch over you, imperceptibly.
+   A pair of shielded MonoSpecs lies here.
+
+> get specs
+[ Men's Room                                             Score: 0  Moves: 23 ]
+"Not so fast, pipsqueak", the computer barks. "You have to prove yourself first. Do you have the knowledge to answer my riddle? If you feel you are strong enough to do so, just talk to me. Be warned - a fate worse than death awaits he who fails....."
+
+> x computer
+[x -> examine]
+[ Men's Room                                             Score: 0  Moves: 24 ]
+This type of computer is called an NPC, or 'non-personal computer', because it's meant for multiple users and fulfills several purposes. It is built into the wall, and releases powerful jets of nicotinic blockers that would spell death for any thief around here. (A 'nicotinic blocker' is a drug like curare.)
+
+> talk to computer
+"So you really fancy your chances, don't you, little worm? Well, you miserable excuse for a hamster, answer me this simple little question: What is the first name of your alter-ego's father's younger brother's wife? 1) Linda 2) Richard Aloysius 3) Karol Wojtlya
+
+Enter a number from 1 to 3: 1
+[ Men's Room                                             Score: 0  Moves: 25 ]
+"That is absolutely correct! Well, I guess you ought to know your Aunt Linda's first name better than I do. So, as a prize, you can have anything you want in this room. Assuming - of course - that you have the muscle to carry it." The NPC chuckles, then goes into standby.
+
+> get specs
+[ Men's Room                                             Score: 0  Moves: 26 ]
+You pick up the shielded specs.
+
+> wear specs
+[ Men's Room                                             Score: 0  Moves: 27 ]
+You put on the specs.
+
+> s
+[ Dark Passage                                           Score: 0  Moves: 28 ]
+
+Dark Passage
+This dark passage is lit only by the small fluorescent sign on the north wall,
+near which is a room whose door has been ripped off its hinges, and lies on
+the floor. It ends in a blind alley to the east, which you cannot explore
+simply because there's nothing to explore there.
+   A birefringent scroll, glowing in about 256 colours, lies here.
+
+> get scroll
+[ Dark Passage                                           Score: 0  Moves: 29 ]
+You pick up the birefringent scroll.
+
+> read scroll
+[ Dark Passage                                           Score: 0  Moves: 30 ]
+You read the scroll.....it seems to be an account of sales of 1% ethyl alcohol, a banned substance, and glasses of tomato juice laced with Sildenafil, from an ISP (Illegal Substance Provider) called Joey Fratboy to Obadiah Wilkins. That's evidence enough for you.
+
+> w
+[ Saloon                                                 Score: 0  Moves: 31 ]
+
+Saloon
+Obadaiah Wilkins' Saloon makes Judge Roy Bean look like a circus entertainer. This place is so thick with nicotine-free smoke that it makes you, basically, want to puke. ('Puke' means to throw up.) There's a bar covered with grimy glasses, a slot machine, a few chairs (on their last legs), and a holo-projector that's currently showing a skin flick. (A 'skin flick' is a kind of horror movie, whose plot involves the skinning of koala bears without anaesthesia.) You've obviously chosen a good time to enter the bar, because it seems to be absolutely deserted. ('Deserted' means empty - of people, that is.) If you're feeling scared, you can exit; a dark passage leads east.
+
+> out
+You stride out of the saloon, confident that you have all you need to prove your point to old Weller. However, the minute you open the door of your module, a timewarp bomb explodes, driving you far along the strands of the future......
+
+                                                        [->]
+          --- HIT ANY KEY ---
+
+[ Den                                                    Score: 0  Moves: 32 ]
+You hear a crash.
+
+Den
+You are in your den, a place where you and Linda can sit by the fireplace (artificial, of course) and compose the lyrics for those wonderful songs that the Alternatives are so good at. You can exit this room and enter the main corridor, or you can stay here and cut some Z's. Your computer, with some half-completed song lyrics, sits on an easy-table.
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 33 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 34 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 35 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 36 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 37 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 38 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 39 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 40 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 41 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 42 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 43 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 44 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 45 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 46 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 47 ]
+That crash you heard is starting to worry you.
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 48 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 49 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 50 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 51 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 52 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 53 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 54 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 55 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Den                                                    Score: 0  Moves: 56 ]
+Time passes...
+
+> z
+[z -> wait]
+[ On The Front Lawn                                      Score: 0  Moves: 57 ]
+That crash - and the squeals you now hear - are really getting to you. What on earth could the cubs be up to? You rush out of the front door, and find yourself......
+
+On The Front Lawn
+Your front lawn is so neat that no one seriously believes you have anything
+to do with it. The surprising thing is that you do. You were given the
+official post of lawn-mower by your wife when you first moved in, and are
+almost possessive about this grass - you won't even let your kids play over
+here. Unfortunately, they know you're an old softy, and don't take you
+seriously one bit. They even spray graffiti on the old oak tree your
+predecessor planted here.
+   The twisted wrecks of two pedal-cars lie on the grass, defacing it.
+   Your nephew Craig, brandishing a water pistol, runs around you.
+   Craig's cousin, Junior, is hiding behind the tree and grouching.
+
+> z
+[z -> wait]
+[ On The Front Lawn                                      Score: 0  Moves: 58 ]
+"When I get out of here", Junior says, "I'm going to rip your head off and barbecue it, Craig."
+
+"Shquiic!", Craig replies.
+
+Time passes...
+
+> z
+[z -> wait]
+[ On The Front Lawn                                      Score: 0  Moves: 59 ]
+A jet of water from Junior's pistol accidentally hits you, and you splutter.
+
+Time passes...
+
+> z
+[z -> wait]
+[ On The Front Lawn                                      Score: 0  Moves: 60 ]
+"Whee!" Craig shouts. "Look at that wet chicken, Uncle Pogie!"
+
+"Grrrr...", Junior growls, from behind the tree.
+
+Time passes...
+
+> z
+[z -> wait]
+[ On The Front Lawn                                      Score: 0  Moves: 61 ]
+You hear footsteps coming from the house.
+
+Time passes...
+
+> z
+[z -> wait]
+[ On The Front Lawn                                      Score: 0  Moves: 62 ]
+You hear footsteps coming from the house.
+
+Time passes...
+
+> z
+[z -> wait]
+[ On The Front Lawn                                      Score: 0  Moves: 63 ]
+A jet of water from Junior's pistol accidentally hits you, and you splutter.
+
+Time passes...
+
+> z
+[z -> wait]
+[ On The Front Lawn                                      Score: 0  Moves: 64 ]
+"Whee!" Craig shouts. "Look at that wet chicken, Uncle Pogie!"
+
+"Grrrr...", Junior growls, from behind the tree.
+
+Time passes...
+
+> z
+[z -> wait]
+"Whee!" Craig shouts. "Look at that wet chicken, Uncle Pogie!"
+
+"Grrrr...", Junior growls, from behind the tree.
+
+Your wife Linda arrives on the front lawn, and stares at the battle-field in horror.
+
+"Craig! Shane! How many times have I told you cubs not to play on the lawn? It's ruined!"
+
+"Craig rammed my car! On purpose!" Junior says, plaintively.
+
+"Did you really do that?", you ask, sternly.
+
+"Yes", Craig replies, and shoots Junior once more.
+
+"Why did you do that, Craig?", Linda asks him.
+
+"I wanted to see", Craig replies, "if Junior's car looked as stupid from the underside as from the outside."
+
+Linda gives you a look that says, "Cubs will be cubs", and you nod wisely.
+
+                                                                [->]
+          --- HIT ANY KEY ---
+
+[ An Abandoned Palace                                    Score: 0  Moves: 65 ]
+                             /==========\
+                            |            |
+                            | MONOCHROME |
+                            |            |
+                             \==========/
+
+You wake up, dazed and confused, with a vague memory of having come a long way. Suddenly you remember - The explosion! You search frantically in your uniform for the scroll, but it's quite safely in place. The glasses, too, hang limply from your neck, undamaged. You wonder where exactly you are, but you're not too sure that this isn't.....
+
+An Abandoned Palace
+You are in the midst of the ruins of what looks like a palace, and hasn't benefitted much from your jet crashing into it at hyperspatial velocity. The walls, however, are made of steel, rather than the huge stone blocks typical of a warlord's castle. Two stairways lead north and south, but otherwise there is no obvious or hidden exit.
+
+> s
+[ Corridor                                               Score: 0  Moves: 66 ]
+
+Corridor
+This is a large corridor, and your footsteps echo eerily behind you as you wander around it. It runs north and south. Pictures adorn the walls, and seem to look down at you.
+
+> s
+[ Throne Room                                            Score: 0  Moves: 67 ]
+
+Throne Room
+You are now in what seems to be a room where the Emperor himself once
+sat - at least, that's what you judge by the throne in the centre of
+the hall, which is somewhat the worse for wear.
+   Hanging above the throne are a rusty pickaxe and shovel.
+
+> get shovel
+[ Throne Room                                            Score: 0  Moves: 68 ]
+As you take the pickaxe, you hear a dim rumble in the distance. The pickaxe suddenly changes its appearance, turning first into a jigsaw piece and then a chocolate biscuit, before disappearing in the general direction of Venus. You are left holding the shovel.
+
+> n
+[ Corridor                                               Score: 0  Moves: 69 ]
+
+Corridor
+This is a large corridor, and your footsteps echo eerily behind you as you wander around it. It runs north and south. Pictures adorn the walls, and seem to look down at you.
+
+> n
+[ An Abandoned Palace                                    Score: 0  Moves: 70 ]
+
+An Abandoned Palace
+You are in the midst of the ruins of what looks like a palace, and hasn't benefitted much from your jet crashing into it at hyperspatial velocity. The walls, however, are made of steel, rather than the huge stone blocks typical of a warlord's castle. Two stairways lead north and south, but otherwise there is no obvious or hidden exit.
+
+> n
+[ Dead End                                               Score: 0  Moves: 71 ]
+
+Dead End
+You are standing at the bottom of a stairway, which leads up - but you're not sure where to. Other than that, there are no exits, and you really should go back south if you're not sure of yourself.
+
+> u
+You ascend the stairway - but at the top you see a huge, hairy, Intergalactic
+Spider advancing towards you. You are about to deal it a death-blow with
+the shovel when you realize that it is a holographic projection. In fact,
+the whole staircase was some sadist's illusion. You can feel yourself
+falling, falling, falling......
+          --- HIT ANY KEY ---
+
+[ Darkness                                               Score: 0  Moves: 72 ]
+
+Darkness
+You are in darkness. You cannot move a muscle, but you are aware of voices dancing at the edge of your consciousness.
+
+> listen
+[ Darkness                                               Score: 0  Moves: 73 ]
+..."pulse rate approximately 78 per minute"....
+
+> listen
+[ Darkness                                               Score: 0  Moves: 74 ]
+"Yeah, right, Quentin. Blame it on me."
+
+> listen
+[ Darkness                                               Score: 0  Moves: 75 ]
+..."pulse rate approximately 78 per minute"....
+
+> listen
+[ Darkness                                               Score: 0  Moves: 76 ]
+...."killed on the spot - never seen a neater roadkill"....
+
+> listen
+[ Darkness                                               Score: 0  Moves: 77 ]
+"Will you jerks stop arguing? You'll disturb my patient!"
+
+> listen
+[ Darkness                                               Score: 0  Moves: 78 ]
+...."killed on the spot - never seen a neater roadkill"....
+
+> listen
+You come to, slowly, and find Linda by your bedside.
+
+"Huh, whassat? Whassamatter? I'll have breakfast in bed today, Linda...." "Pogie, dear", your wife says, "you've just been hit by a truck."
+
+And then you remember. The crash. Quentin and Dave.
+
+"That lousy bum, Dave.....gonna punch his nose in for him, old wino.."
+
+"Pogie, dear", Linda says gently, "Daphne was....killed..."
+
+"Some guys have all the luck", you grumble, and go back to sleep.
+          --- HIT ANY KEY ---
+
+[ Ghost Beach                                            Score: 0  Moves: 79 ]
+                             /==========\
+                            |            |
+                            | MONOCHROME |
+                            |            |
+                             \==========/
+
+You wake up on a beach resort. Or, at least, a spitting image of one. You check yourself for contusions, internal haemorrhages and liver damage, but find none, and besides, everything you've picked up is still with you. However, this resort isn't your average cup of tea. In fact, it's deserted; it's a.....
+
+Ghost Beach
+This beach was probably a flourishing resort about four hours ago, to judge by the chairs, beach balls and paraphernalia, but right now it's as empty as a whisky bottle at a Martian pub. Apart from a series of footsteps leading east, you see no obvious exit.
+
+> e
+[ On A Tropic Sea-Sand                                   Score: 0  Moves: 80 ]
+
+On A Tropic Sea-Sand
+This spot is so unbearably romantic that if you were a wandering ministrel
+instead of a rough-and-tough, no-nonsense cowboy, you would feel an
+irresistible urge to start composing love poems over here. ("Love poems"
+are a good source of recyclable paper.) But, since you're not that kind,
+your eyes remain riveted on two things: the loose sand at your feet, and
+the trail leading northeast.
+   A channelled whelk lies on the sand here.
+
+> dig sand
+[ On A Tropic Sea-Sand                                   Score: 0  Moves: 81 ]
+You dig around in the sand, and find a gold nugget. Obviously, space corsairs are too cheap to put them in treasure chests nowadays. Well, beggars can't be choosers...
+
+> get nugget
+[ On A Tropic Sea-Sand                                   Score: 0  Moves: 82 ]
+You pick up the gold nugget.
+
+> ne
+You take one last look at the golden beach, and wish you had more leisure
+time to goof off here.
+                                                                   [->]
+          --- HIT ANY KEY ---
+
+[ Backyard                                               Score: 0  Moves: 83 ]
+Bedtime, you think to yourself. Time to go and bring Craig back inside before his dear mother - and your beloved wife - starts giving you both the third degree. Ah, well....
+
+Backyard
+You are standing in your own backyard, which - now that it's been
+cleaned for the umpteenth time - looks rather respectable. Dr.Jekyll's
+recent reverses (including an all-time low debut of #199 on the Cardboard
+charts for 'Day of the Jekyll', your last album) means that you can't
+afford a garage, so there's only one exit: east to the house.
+   Your adorable cub, Craig, is sitting here.
+
+> talk to craig
+[ Backyard                                               Score: 0  Moves: 84 ]
+"Hi, Daddy", Craig squeaks. "Why is the sky blue?"
+
+> talk to craig
+Choose an option:
+1) CRAIG, COME INSIDE
+2) I DON'T KNOW MUCH ABOUT THAT, SON
+3) TELL CRAIG ABOUT RAYLEIGH'S LAW
+
+Enter a number from 1 to 3: 2
+[ Backyard                                               Score: 0  Moves: 85 ]
+"That's all right", Craig says. "Do you mind me asking all these questions?"
+
+"Not at all, son", you reply. "How else are you going to learn anything?"
+
+> talk to craig
+What do you want to say?
+1) TELL CRAIG ABOUT MONSTER MOVIE
+2) CRAIG, COME INSIDE AND I MEAN IT
+3) TELL CRAIG ABOUT TURBO-BEAR
+
+Enter a number from 1 to 3: 1
+"Wow!" Craig says. "A real King Koala movie! That's great!" With this, Craig rushes inside to tell all his buddies about it. Your mission is accomplished [whew!]
+
+                                                        [->]
+          --- HIT ANY KEY ---
+
+[ The Vertical Maze                                      Score: 0  Moves: 86 ]
+                             /==========\
+                            |            |
+                            | MONOCHROME |
+                            |            |
+                             \==========/
+
+You walk through acres and acres of sand, before arriving at.....
+
+The Vertical Maze
+Solid walls of crystal box you inside what look like twisty passages. The maze has passages leading in all four cardinal points. All the exits look equally inviting.
+
+> u
+Didn't know you could fly, did you? Well, anyway, you go soaring up, up and away.....
+
+                                                            [->]
+          --- HIT ANY KEY ---
+
+[ Land Of The Living                                     Score: 0  Moves: 87 ]
+Everything fades to black. You can feel the IF interpreter slowly disconnecting itself from the game's code. You scream, shout, swear, but are finally sucked into.....
+
+Land Of The Living
+This is a perfectly ordinary drawing-room, except for the fact that there
+are no exits, no objects to interact with, and no air-conditioning either
+(the latter is, truly, a crime against mimesis - and hidrosis as well.)
+You can't help but feel that something has gone wrong with the game.
+   Quentin.D.Thompson, reclining in an armchair, studies you.
+
+> talk to quentin
+"Bet you're wondering what you're doing here, when what you really should be doing is playing the game. Well, let me enlighten you...."
+
+ - blinding light....
+
+[Press any key...]
+
+"Oops, sorry about that. Shouldn't be so literal-minded. Well, to answer your question.....this is how I did it
+
+>MAKE WHIRLPOOL WITH AGT CODE
+
+You have made a whirlpool, using the agt code.
+
+>OPEN WHIRLPOOL
+
+You have to unlock it first!
+
+>HEY, LISTEN, I'M THE CODER AROUND HERE!
+
+Sorry, you can't do that......
+
+>(sigh) UNLOCK WHIRLPOOL WITH MIMESIS
+
+I don't understand (SIGH) as a verb.
+
+>UNLOCK WHIRLPOOL WITH MIMESIS
+
+You have unlocked the whirlpool, using the mimesis.
+
+>SUCK PLAYER INTO WHIRLPOOL
+
+What player? There is no player here!
+
+>CREATURETOROOM
+Which creature? 505
+Which room? 23
+
+>SUCK PLAYER INTO WHIRLPOOL
+"You get the idea. It was bloody hard work getting you here", Quentin says. "Well, back to the game......"
+
+                                                               [->]
+          --- HIT ANY KEY ---
+
+[ Concrete Jungle                                        Score: 0  Moves: 88 ]
+                             /==========\
+                            |            |
+                            | MONOCHROME |
+                            |            |
+                             \==========/
+
+You have reached the end of your trail - or, to be precise, you hitched a ride on a hyperwarp cruiser while flying. All you need to do now is give the evidence to your boss, who resides somewhere in the.....
+
+Concrete Jungle
+The jungle surrounds you on all sides. Thick, multi-storeyed underbrush blocks your progress in all directions, except on a freshly metallized road leading north. Above you, skyscrapers tower down menacingly.
+
+> n
+[ Maze                                                   Score: 0  Moves: 89 ]
+
+Maze
+A maze of twisty little metallic strips, all alike. The only exits are south and east.
+
+> e
+[ More Maze                                              Score: 0  Moves: 90 ]
+
+More Maze
+More of the same maze. This time, there are only two obvious breaks in the metallic barriers around you: west and northeast. Oh, and a passage labelled 'Frustration' leads south.
+
+> ne
+[ Still More Maze                                        Score: 0  Moves: 91 ]
+
+Still More Maze
+Aren't you getting tired of this? This time, a passageway leads back southwest, and another leads east into what seems to be a glass dome. Another passageway, labelled "Skin Flick", leads north.
+
+> e
+[ Inside The Dome                                        Score: 0  Moves: 92 ]
+
+Inside The Dome
+You are now inside a glass dome, which is probably the secret H.Q. of the Interplanetary Paw Enforcers. An open door leads north, while a corridor takes you back the way you came.
+
+> n
+[ Secretary's Room                                       Score: 0  Moves: 93 ]
+
+Secretary's Room
+A small antechamber, in which old Weller's secretary filters about 1,000
+beat-walkers per minute and lets the one or two really important people
+get through. There are no obvious exits except the one to your south, back
+to the dome. There is also no furniture, except one table.
+   Jarm Thompson, Weller's humourless secretary, stares at you.
+
+> talk to jarm
+So what'll you say to him, Craig?
+1) ASK JARM FOR AN AUDIENCE WITH WELLER
+2) ASK JARM ABOUT THE TABLE
+3) ASK JARM FOR A DATE WITH HIS DAUGHTER
+4) JARM, WHAT EXACTLY ARE YOU DOING IN THIS STORY?
+
+Enter a number from 1 to 4: 1
+"Oh", says Jarm, uninterested. "So you've got your evidence, have you? Go on in". With these words, he wipes the table clean, and automatically a passageway falls open in the north wall. You step inside.....
+
+[Press any key...]
+
+Inside the office, old Weller sizes you up, weighs your evidence (he has an electronic spring balance that can measure weights as small as 0.001 micrograms) and grins broadly.
+
+"Ah, well, you've done a good job, CyberC. This deserves a promotion."
+
+"Thank you, sir", you reply.
+
+"Well, since you found this mission easy, we're going to have to think of something a little tougher....I'll tell you what. One of our double agents is looking for spies."
+
+"Sounds good, sir."
+
+"Well, he's organising a training camp. In this camp, he'll give you a mission to do, with absolutely no clues as to how it's to be done. You have to keep on muddling around through a certain building by trial and error, looking for plans, and every time you pull a boo-boo he'll shine a flashing light in your eyes and ask you more embarrassing questions than your parents ever did when they saw your report card. Do you feel up to it......."
+
+"Sir", you reply, solemnly, "Nothing is too tough for the Paw Enforcers!"
+
+"That's good, son. If you had refused that assignment, I had another one lined up for you.....rescuing my daughter Joanna from some psychotic warlord.....but I guess Jarm and I can handle that one. CyberCraig, we are proud of you!"
+
+With these words, he hits a button labelled 'XYZZY' on his table, and you are hyperwarped to a galaxy far, far away.....
+
+ -- blinding light..
+
+   ***** You are reconciled to yourself and your role in life. *****
+
+[Press any key...]
+
+[ Victory                                                Score: 0  Moves: 94 ]
+             +-----------------------------------------------+
+             |       "Fear no more the heat o' the sun       |
+             |         Nor the furious winter's rages;       |
+             |        Thou the worldly task hast done,       |
+             |     Home art gone, and ta'en thy wages...."   |
+             |                                               |
+             |                         - Willie Shakespeare. |
+             |                                               |
+             |           (Moving, isn't it? - Q.D.T.)        |
+             |                                               |
+             +-----------------------------------------------+
+
+Victory
+Would you like to read the CREDITS, read the CRITICISM, see some suggestions for AMUSING things to do, or QUIT?
+
+> 
+<end of input>

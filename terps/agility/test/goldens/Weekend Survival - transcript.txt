@@ -1,0 +1,326 @@
+
+Loading game...
+Warning: No nouns or creatures: unable to determine version. Assuming AGT Small
+
+                             WEEKEND SURVIVAL
+
+                       An Interactive Adventure Game
+                          For Learners of English
+
+                           by Lowell Riethmuller
+                          University of Delaware
+                                 June 1990
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+Your name is Toshi.  You are an ELI student from Japan. This is your first session at the English Language Institute of the University of Delaware.  It is week two of the session.
+
+The goal of this game is to survive the weekend in Newark and come to your classes Monday morning prepared for the required classwork.
+
+You will find many things to do over the weekend.  You will need to make decisions about these things.  Remember that your goal is to learn English and get a good job when you return back to Japan.  But also you want to learn as much as possible about the way of life of Americans.
+
+You live in the International House (sometimes called "Little Tokyo").  You have two roommates -- one American (Dave) and one from Lithuania (Zardok).
+
+     You are very fortunate to be in Newark, Delaware  --  one of
+the Middle Atlantic's great centers of culture.
+          --- HIT ANY KEY ---
+
+[ Joe's Class                                             Score: 0  Moves: 0 ]
+It is Friday morning.  You are in your listening/speaking class in room 213 of the Methodist Church.  Your teacher, Joe, is explaining your homework assignment for next Monday.  You are to give a fiveminute presentation to the class.  Each student will be given a piece of paper with a different topic.
+
+Type number (1) when it says WHAT NOW?  Then press ENTER.
+
+     (1)  Take the piece of paper with your assignment.
+
+> 1
+[ Take paper                                              Score: 0  Moves: 1 ]
+Joe assigns you your topic.  The paper says: "GIVE A DESCRIPTION
+OF THE CULTURAL LIFE OF NEWARK.  PRETEND YOU ARE A TRAVEL AGENT
+AND YOU ARE TRYING TO GET PEOPLE TO TAKE A WEEKEND VACATION IN
+NEWARK."
+
+You suddenly feel a little nervous.  You are not confident about giving a speech in front of people.
+
+The class is now over.  You have 20 minutes before your writing class begins.  What should you do?
+
+(1)  Join your friends in Roy Rogers Restaurant for a cheeseburger.
+
+(2)  Stay in the classroom a few minutes and ask Joe some questions about your assignment.
+
+> 1
+[ Roy Rogers                                              Score: 0  Moves: 2 ]
+You are entering Roy Rogers Restaurant.  Fortunately there is no line and you get a cheeseburger in less than a minute.  While you are standing at the Fixin's Bar, you hear some Japanese friends call your name.  They want you to sit and talk with them.  At another table you see two attractive ELI girls  --  Margarita from Panama and Carolina from Italy.
+
+(1)  Join your Japanese friends in the corner. (2)  Sit down next to Margarita and Carolina. (3)  Take your cheeseburger and go back to the church alone.
+
+> 3
+[ Church entrance                                         Score: 0  Moves: 3 ]
+You are standing in front of the church.  This is the smoking area. It's time to go upstairs to Jeanette's Level III Reading/Writing class.
+
+     (1)  Continue on to Jeanette's class
+
+> 1
+[ R/W class                                               Score: 0  Moves: 4 ]
+You walk into your Reading/Writing class -- room 214.  The class soon begins discussing the story "A Day's Wait."  You join in the discussion.  Chris Wolfe comes in about 11:30 with the "Orient Express" -- the weekly ELI newspaper -- to tell you about events for the weekend.  He says that today's film is "Pretty Woman," starring Richard Gere.  There is also a party tonight at the Unitarian Fellowship on Orchard Road -- a good place to go to meet Americans.  You take a copy of the "Orient Express" to read for yourself.
+
+Jeanette reminds the class that the homework for Monday is to write an essay on the meaning of the story "A Day's Wait" in your reading book.
+
+     (1)  Go to Roy's for lunch
+     (2)  Go to your apartment
+
+> 2
+[ Your apartment                                          Score: 0  Moves: 5 ]
+You are in your apartment.  You decide to fix some lunch for yourself before going to Rodney for your tutoring lesson.  Suddenly the telephone rings.
+
+     (1)  Answer the phone
+     (2)  Pretend you're not home and don't answer it.
+
+> 2
+[ Ignore phone                                            Score: 0  Moves: 6 ]
+You decide that you don't want to talk on the phone, so you let it ring.  You continue preparing your lunch.
+
+     (1)  Continue on to go to Rodney for tutoring.
+
+> 1
+[ Outside Rodney                                          Score: 0  Moves: 7 ]
+Now you are standing outside Rodney, at the steps leading down to the entrance.  Jack Anderson is sitting on the wall smoking.  You say hi to Marmaduke, a girl from Turkey.  She asks you for help reading a letter she got from Dr. Stevens.
+
+(1)  Tell Marmaduke you can't help her because you have tutoring now.
+
+(2)  Tell Marmaduke you will be happy to help her with the letter.
+
+> 1
+[ No time for the letter                                  Score: 0  Moves: 8 ]
+That wasn't very nice of you.  Are you so busy that you can't help your friends?  But okay, if that's your decision.
+
+You walk in the door and sit on the sofa.  In five minutes your
+lesson with Linda Bigler begins.
+     (1)  Continue on to your tutoring lesson
+
+> 1
+[ Tutoring                                                Score: 0  Moves: 9 ]
+You are sitting now at Linda's desk for your tutoring lesson.  She asks you what you have brought from class to work on.
+
+(1)  If you bought the Wilmington newspaper this morning in the News Stand, show it to her and ask her to help you make an outline.
+
+(2)  If you did NOT buy a newspaper this morning, tell Linda that you have nothing to work on.
+
+> 1
+[ Tutoring lesson                                        Score: 0  Moves: 10 ]
+You are having tutoring with Linda.  You show her your newspaper and tell her about your presentation Monday.  She helps you prepare by showing you how to make an outline.  You decide to describe five interesting things to do in Newark.  You write an outline with her. You say thank you.  Tutoring time is now over.
+
+(1)  Relax on sofa in Rodney for a while. (2)  Go to ELI office to check your mail.
+
+> 2
+[ ELI mailbox                                            Score: 0  Moves: 11 ]
+You are checking your mail in the ELI office.  You got a post card from a friend in Salt Lake City, Utah.
+
+     (1)  Go to your apartment
+     (2)  Go to Kirkbride to see the Friday UDELI Movie -- "Pretty Woman"
+
+> 2
+[ Outside Kirkbride                                      Score: 0  Moves: 12 ]
+You are standing outside Kirkbride Hall.  It's time to go down the stairs to see the movie -- "Pretty Woman."  There are over a hundred ELI students here.  You wonder if there will be enough room to sit.  The Student Council under Chris's direction certainly knows how to pick popular films.
+
+     (1)  Go downstairs to see the film
+     (2)  Maybe there are too many people.  Go to your apartment without seeing the film
+
+> 1
+[ Film lab                                               Score: 0  Moves: 13 ]
+You enjoy the film.  Richard Gere has never done a better performance.  All the ELI students are laughing and applauding. You're glad you came to the film.
+
+Now the film is over.  You have nothing special to do, no specific plans for tonight.  Maybe later on tonight you'll go to the party at the Unitarian Fellowship on Orchard Road.  Chris mentioned it in the "Orient Express."
+
+     (1)  Go to your apartment
+     (2)  Go to Deer Trap for a drink
+     (3)  Go to the Morris Library to study.
+
+> 1
+[ Apartment                                              Score: 0  Moves: 14 ]
+You are back in your apartment now.  That was a great movie.  You tell your roommates about it.  Dave is American.  Zardok is from Lithuania.  Dave said he saw the movie at the Christiana Mall last month.
+
+You don't know what to do tonight.  You tell Dave that you're thinking of going to the party at the Unitarian Fellowship and ask him if he would like to go along.  Dave gives you a funny look. He says he would rather sit by the window and watch the grass grow outside.
+
+(1)  Go to the Unitarian Fellowship party on Orchard Road. (2)  Stay home the rest of the night. (3)  Go to the Lead Balloon night club on Main Street to dance and drink.
+
+> 3
+[ Lead Balloon                                           Score: 0  Moves: 15 ]
+You are in the Lead Balloon.  It's very crowded.  The band is playing very loud.  You drink some Coors beer at one of the five bars and dance with some Newark girls.  It's too loud to talk to anyone.
+
+     (1)  Go home and go to sleep.
+     (2)  Go to Orchard Road and give the Unitarian Fellowship party a try.
+
+> 1
+[ Saturday morning                                       Score: 0  Moves: 16 ]
+It is 11:45 Saturday morning.  It's time to get out of bed. "What a night!"  you say to yourself.
+
+     (1)  Eat some breakfast.
+
+> 1
+[ Eating breakfast                                       Score: 0  Moves: 17 ]
+You are eating breakfast, actually lunch, because you slept until 12 noon.  Your American roommate, Dave, is going to the Christiana Mall and asks you if you want to go along.  He has a car.
+
+     (1)  Go to Christiana Mall with Dave.
+     (2)  Go to the laundromat to do your laundry. (3)  Go to the library to write your essay on "Day's Wait" for you writing class.
+
+> 1
+[ Christiana Mall                                        Score: 0  Moves: 18 ]
+You and Dave are in the Christiana Mall to do some window shopping. Unfortunately, the windows everywhere are too expensive, so you don't buy any.  Dave would like to get a drink at Chi-Chi's Restaurant before you go home.
+
+     (1)  Go to Chi-Chi's Restaurant for drink.
+
+> 1
+[ Chi-Chi's Restaurant                                   Score: 0  Moves: 19 ]
+You and Dave are in Chi-Chi's Restaurant, located next to the Christiana Mall.  It's a popular family-style Mexican restaurant. It's very noisy and crowded.  You each have two drinks and spend about an hour here.
+
+     (1)  Go back to your apartment with Dave.
+
+> 1
+[ Apartment                                              Score: 0  Moves: 20 ]
+You are back in your apartment at College Town.  Zardok is watching TV -- a special MTV broadcast.  Dave is talking on the phone.  You have a few hours before you get ready to go to the party tonight.
+
+(1)  Practice your speech with Dave and Zardok as the audience.
+
+(2)  Forget about your speech and visit your ELI friend Kazu in his apartment at Hanceton.
+
+     (3)  Take a nap.
+
+> 3
+[ Nap                                                    Score: 0  Moves: 21 ]
+You are still tired from last night and so you take a nap.  You sleep a few hours.  Then it's time to go to the party at Margarita's and Carolina's.  It seems that EVERYBODY is planning to go there.  It's a good thing you didn't go to New York City this weekend.
+
+     (1)  Go to the party at Town Court.
+
+> 1
+[ Town Court party                                       Score: 0  Moves: 22 ]
+You have just entered Carolina's and Margarita's apartment at Town Court.  There are about 20 people there  -- almost all from the ELI.  There is Latin Salsa music playing on the stereo.  All the Panamanians are dancing in perfect rhythm.  You wish you were able to dance like that.
+
+(1)  Sit on the sofa and talk to Barbara from Germany. (2)  Go to the kitchen table and get yourself a drink. (3)  Open the refrigerator to see if there's any food. (4)  Stand in the corner and talk to Kazu and Akira.
+
+> 1
+[ Sofa with Barbara                                      Score: 0  Moves: 23 ]
+You decide to sit down next to Barbara, an attractive girl with brown eyes and brown hair from Germany.  She has a sexy voice. She's in level five.  She asks you how you are.  Soon you are having a conversation.
+
+     (1)  Offer to get Barbara a drink.
+     (2)  Ask Barbara to dance.
+     (3)  Practice your speech with Barbara.
+     (4)  Go into the bedroom with Barbara.
+
+> 1
+[ Drink for Barbara                                      Score: 0  Moves: 24 ]
+You ask Barbara if she would like a drink.  She says yes.  She'd like a screwdriver.  You ask her what that means.  She says it is orange juice with vodka. You go to the kitchen table and make the drink for her and bring it back.
+
+     (1)  Continue talking with Barbara.
+     (2)  Practice speech with Barbara.
+
+> 1
+[ Talking with Barbara                                   Score: 0  Moves: 25 ]
+You talk some more with Barbara.  She's going back to Germany soon to work on her Master's Degree in history.  You are enjoying your talk, but suddenly she gets up and says she has to go home.  "See you Monday," she says.
+
+(1)  Eat some Swiss cheese at the kitchen table. (2)  Talk to Wafer from Turkey.
+
+> 1
+[ Eating Swiss cheese                                    Score: 0  Moves: 26 ]
+You are standing at the kitchen table eating some delicious Swiss cheese.  Suddenly you see Sandra from Switzerland smiling at you.
+
+     (1)  Walk over to Sandra and talk with her.
+
+> 1
+[ Talking with Sandra                                    Score: 0  Moves: 27 ]
+You walk over and talk to Sandra.  She has blond hair.  She asks you how you enjoyed her Swiss cheese.  You tell her it was good. Then you decide to tell her a joke you learned in listening lab from Lowell, your teacher.
+
+"Why do Swiss cows wear bells around their necks?" you ask her.
+
+     Sandra says, "I don't know.  Why?"
+     "Because their horns don't work."
+
+She says she doesn't understand it.  You don't either.  So you see your roommate Dave at the table and ask him to explain it. But he's too busy talking.
+
+(1)  Go out to the balcony for some fresh air. (2)  talk with Margarita.
+
+> 2
+[ Talk to Margarita                                      Score: 0  Moves: 28 ]
+You start talking with Margarita, thanking her for her invitation. She is wearing a Hard Rock Cafe T-shirt.  You tell her you're having a great time.  Much better than at the Unitarian Fellowship last night.  She laughs.
+
+     (1)  Ask Margarita to dance
+     (2)  Talk to Carolina
+
+> 2
+[ Talk to Carolina                                       Score: 0  Moves: 29 ]
+You begin talking with Carolina.  She has dark brown eyes and brown hair and a beautiful smile.  On her wrist she is wearing a large Swatch.  Carolina is from Venice.  She says you should visit her if you ever come to Italy. You feel like going to the travel agent tomorrow and reserving a flight to Italy.
+
+     (1)  Stay at the party for six more hours.
+
+> 1
+[ Staying at party                                       Score: 0  Moves: 30 ]
+You continue partying.  Everyone is having a good time.  You're dancing all the time.  Before you know it, it is almost three o'clock in the morning.  The police come to the door and say that the party has to stop now.  Somebody next door was complaining.
+
+(1)  Obey the police and tell them that you will stop the party immediately.
+
+     (2)  Invite the police in to have a drink.
+
+> 1
+[ Obey police                                            Score: 0  Moves: 31 ]
+You listen to the police very politely.  You say you are sorry. Of course you will stop the party immediately.  The police are satisfied with your answer and they leave.
+
+The party is now over.  You say thank you to Carolina and Margarita.
+
+     (1)  Crawl home.
+
+> 1
+[ Apartment                                              Score: 0  Moves: 32 ]
+You crawl into your apartment.  You are REALLY TIRED.  It's four o'clock in the morning.  You don't pass GO.  You don't collect $200.  You go straight to bed.
+
+     (1)  Go to bed.
+
+> 1
+[ Sleep                                                  Score: 0  Moves: 33 ]
+You sleep all day because you feel hung over from all the partying.
+
+     (1)  Get up for a while at 5 o'clock Sunday afternoon.
+
+> 1
+[ Sunday Evening                                         Score: 0  Moves: 34 ]
+You get up and now it's Sunday afternoon about 5 o'clock.  Dave and Zardok are watching TV. You still feel tired, and your head is killing you.  You have to get up in the morning to give your speech.  Now you have to make a decision.
+
+(1)  I practiced my speech Friday night with Marmaduke. (2)  I practiced my speech Friday night with Dave. (3)  I practiced my speech Saturday with Dave and Zardok. (4)  I haven't practiced my speech at all, but I will now. (5)  I haven't practiced my speech at all, and I'm too tired to do so now.
+
+> 1
+[ Ready for speech                                       Score: 0  Moves: 35 ]
+You have already practiced your speech and feel that you can do a fairly good job tomorrow.
+
+(1)  Go back to bed without practicing the speech any more. (2)  Practice your speech tonight a little bit more with Dave and Zardok.
+
+> 1
+[ Monday morning                                         Score: 0  Moves: 36 ]
+It's 7:15 Monday morning.  You just got up and you feel great -- relaxed.  You put on your clothes and grab your books.
+
+     (1)  Go to class
+
+> 1
+[ Class                                                  Score: 0  Moves: 37 ]
+You are in Joe's speaking class.  It's time for the speeches to begin.  Everyone seems nervous. You wonder if all of the students are prepared.  Most of them were at the party Saturday night.
+
+     Joe now asks you to stand up and give your speech.
+
+          (1)  Give your speech.
+
+> 1
+[ Give speech                                            Score: 0  Moves: 37 ]
+You proudly stand up to speak.  You are confident because you practiced it over the weekend.  You start with these words: "Ladies and Gentlemen, I would like to tell you about the fine city of Newark .  .  . "
+
+Joe's class starts cheering.  When you are finished, Joe tells you this was the best 5 minute speech he has ever heard from a Level II student.  CONGRATULATIONS!!
+
+***** You have won! *****
+
+Your score is 0 (out of 0 possible).
+You have visited 39 locations (out of 140 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

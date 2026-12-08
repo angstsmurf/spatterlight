@@ -1,0 +1,229 @@
+
+Loading game...
+
+                     ╔═══════════════════════════════╗
+                     ║                               ║
+                     ║       IN THE YEAR 2366        ║
+                     ║                               ║
+                     ║       by Robert Ferguson      ║
+                     ║       215-426-5596 (BBS)      ║
+                     ╚═══════════════════════════════╝
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+It is the year 2366. You were ordered by the Klingon High Council to infiltrate the radiation-filled areas of what used to be the capital of QeymoH.
+
+In your six-month travels, you've been attacked by packs of wild dogs and a few wilder humans.  Your supplies were stolen weeks ago, and you've been existing by eating the few surviving vegetables in long-abandoned gardens, despite the risks of eating food grown in this area.  When you finally tried to leave this restricted region, you were shot at by patrols who detected too much radiation in your body.
+
+In your ever-more-desperate search for either a safe temporary home or a way out of the danger-zone, you've begun exploring the hills where other wanderers have said there are caves and tunnels.  Somewhere here, it is rumored, there was once an underground complex where the elite few hid during the atomic cataclysm.  No trace has ever been found of those hidden politicians and millionaires, though the mysterious roars of explosions were heard two years after the Last War ended, suggesting that the survivors above ground might have found and destroyed the survivors who hid below.
+
+After several weeks of living off the land, you discovered a deep pit, apparently man-made, at the center of a neatly-rounded hill.  For two days, you explored the hill, trying to find another cave or even an out-of-place pile of dirt, to no avail.  Far away to the south are five blackened pits in the earth, burned, ash-covered remnants of a few days of sheer hell; you've wondered if their target might have been hills like this.
+
+Finally, you locate a much-used rope and tie one end around some rocks near the pit, hoping to lower yourself into it.  As you explore the top few feet of the cave, you drop your disposable atomic flashlight, and can hear it bounce against the sides of the cave for several seconds before striking the bottom.  Slowly, in darkness, you lower yourself down the rope.  Wisely, you started at noon, and the light is bright enough for you to see above you, though your body blocks most of the light below.
+
+As you approach what you think is the bottom of the pit, your legs push aside a clump of earth and suddenly you are hanging in empty space: the thin vertical tunnel has widened.  As you turn awkwardly, you try to stop moving by reaching a hand out to touch the side of the tunnel, only to suddenly lose your grip with the other hand.  You grab for the rope, but gain only rope burns as you feel the end of the rope slip from your fingers, hardly slowing your fall.
+
+Luckily, you were only about fifteen feet from the bottom of the pit.  Of course, "only" is a relative term: in this case, it means you'll suffer from extreme pain and bruises, not broken bones.
+
+  It takes you only a minute to realize that the sides of the pit are too
+steep and muddy to climb; the rope is dimly visible twenty feet above.  By
+feeling the side of the pit, you can make out some sort of wooden or plastic
+door to the west.  Despite the pain you still feel from the fall, you manage
+to kick the door open, leading to a dark room.
+          --- HIT ANY KEY ---
+
+[ Dark Pit                                                Score: 0  Moves: 0 ]
+You are in a deep pit.  Climbing back up is simply impossible: the side of the
+pit is far too steep and is too slippery to grip.  Through a shattered wooden
+door, you can faintly make out an exit to the west.
+   There is an iron crowbar here.
+   There is a disposable atomic flashlight here.
+
+> get flashlight
+[ Dark Pit                                                Score: 0  Moves: 1 ]
+You pick up the atomic flashlight.
+
+> get crowbar
+[ Dark Pit                                                Score: 0  Moves: 2 ]
+You pick up the iron crowbar.
+
+> turn on flashlight
+[ Dark Pit                                                Score: 0  Moves: 3 ]
+The flashlight is now on.
+
+> w
+[ Storage Room                                            Score: 1  Moves: 4 ]
+You are in a small, dimly-lit room.  Empty shelves line the wall; this must
+have been a storage room of some sort.  A broken plastic door leads east, back
+to the pit you fell into.  Another open door leads west.
+   There is a large wooden crate here.
+   There is a small laser-powered handgun here.
+   There is a white mugato here, snarling and growling at you.
+
+> kill mugato with crowbar
+[ Storage Room                                            Score: 1  Moves: 5 ]
+You kill the mugato; it vanishes in a cloud of red smoke.
+
+> get laser
+[ Storage Room                                            Score: 1  Moves: 6 ]
+You pick up the laser gun.
+
+> w
+[ Middle of Corridor                                      Score: 1  Moves: 7 ]
+It is dark. You can't see anything.
+
+> n
+[ N End of Corridor                                       Score: 1  Moves: 8 ]
+This is the north end of a long corridor.  An open doorway leads east; an arch
+leads north.  The flashlight flickers on and off, but finally stays on.
+   Over the arch is a sign.
+
+> n
+[ Entry Hall                                              Score: 1  Moves: 9 ]
+This is a small entry hall.  An arch leads south to a corridor; smaller arches
+lead east and west.  Another passage goes north.
+   There is a metal desk near the door.
+      There is a small drawer.
+
+> open drawer
+[ Entry Hall                                             Score: 1  Moves: 10 ]
+You have opened the drawer.
+Inside, you see the following:
+   There is a small plastic key here.
+
+> get key
+[ Entry Hall                                             Score: 1  Moves: 11 ]
+You pick up the plastic key.
+
+> e
+[ Collapsed Room                                         Score: 3  Moves: 12 ]
+Something terrible has happened here, probably a cave-in.  The walls have
+collapsed, and all exits are blocked except the door to the west through which
+you entered.  Dirt and mud cover much of the floor.
+   There is a small, square, electronic module here.
+
+> get module
+[ Collapsed Room                                         Score: 3  Moves: 13 ]
+You pick up the rt module.
+
+> w
+[ Entry Hall                                             Score: 3  Moves: 14 ]
+This is a small entry hall.  An arch leads south to a corridor; smaller arches
+lead east and west.  Another passage goes north.
+   There is a metal desk near the door.
+      There is a small drawer.
+
+> s
+[ N End of Corridor                                      Score: 3  Moves: 15 ]
+This is the north end of a long corridor.  An open doorway leads east; an arch
+leads north.  The flashlight flickers on and off, but finally stays on.
+   Over the arch is a sign.
+
+> s
+[ Middle of Corridor                                     Score: 3  Moves: 16 ]
+It is dark. You can't see anything.
+
+> s
+[ S End of Corridor                                      Score: 3  Moves: 17 ]
+This is the south end of a long north-south corridor.  You see a large red triangle painted on the wall next to a doorway to the south.  The flashlight flickers on and off, but finally stays on.
+
+> s
+[ Elevator                                               Score: 3  Moves: 18 ]
+This is an elevator car, with an electroluminescent control panel.  The
+turbo-thrusters hum quietly beneath your feet, ready to rush you to your
+destination.
+   There is a blue square visible on the control console.
+
+> push square
+[ Elevator                                               Score: 4  Moves: 19 ]
+As soon as your finger touches the blue square image on the control panel,
+the doors slide shut and you are slammed violently against the west wall as
+the car begins moving sideways, toward the east.  Just as you get used to that
+motion, the car begins dropping, then seems to be both dropping and moving to
+the south.  Panicked, you poke at the control panel, but nothing is displayed
+on it and it rudely ignores your whimpering.
+   After a few minutes, the car's motion settles into a southeast direction,
+and seems to stop dropping.  There's no way to tell how fast -- or far -- the
+car is traveling.
+   As suddenly as it started, the car brakes, cuts to the west, and stops.  To
+your surprise and confusion, the door opens behind you, to the south.
+
+This is an elevator car, with an electroluminescent control panel.  The
+turbo-thrusters hum quietly beneath your feet, ready to rush you to your
+destination.
+   There is a red triangle visible on the control console.
+
+> s
+[ Shuttle Platform                                       Score: 4  Moves: 20 ]
+You are on a platform outside the hatch leading into a space shuttle. The shuttle hatch is open to the south.  An elevator is to the north.
+
+> s
+[ Bridge                                                 Score: 4  Moves: 21 ]
+This is the bridge, the command hub of the shuttle.  The only visible exit is to the north.  Like most space vehicles, this one runs almost entirely automatically, with all flight parameters pre-programmed.  There is a command console here, but it is dark.  Mounted just below it is a small keyhole.  It is currently set to 'off.'
+
+> turn key
+[ Bridge                                                 Score: 4  Moves: 22 ]
+As you turn the key in the keyhole, you feel a surge as the ion drives prepare
+for a long-awaited takeoff.  The whole ship begins to rumble and shake as the
+overhead bay doors are opened by huge motors built into the hillside, and you
+hear and feel vibrations as debris from above bounces off the shuttle.
+    Out of fear, you reach to turn the key off, but it twists and breaks in
+the lock.  The engines surge more violently, and you are slammed against the
+floor as the shuttle begins to rise into the air.
+    Instantly, you realize that the bay doors have failed at something,
+because you can feel the shuttle collide with something as it ascends.  The
+computer corrects for the damage somehow and the shuttle continues to rise,
+but is vibrating violently.  The ion drives begin to squeal abnormally, and you
+realize that the shuttle cannot possibly remain in one piece for more than a
+few minutes.
+    As if expecting your panic, a wall panel suddenly slides to one side,
+revealing an shuttlepod.
+
+This is the bridge.  The exit to the north has been damaged by the vibrations and is twisted into an impossible position.  An shuttlepod is visible to the west.
+
+> w
+[ Shuttlepod                                             Score: 5  Moves: 23 ]
+You are now in the shuttlepod.  As you sit in the command couch, the door
+slides shut behind you and you feel the pod automatically ejecting from the
+shuttle.  Not surprisingly, it hits something on the way out, and spins out of
+control for a moment before its thrusters regain control.  You can hear the
+wind rushing by, and then the sound of an explosion -- very near by -- drowns
+out all other sounds.  The shuttlepod rises for a few minutes, then begins to
+move horizontally.  It's hard to tell what is happening, but it's certainly not
+as bad as what was happening just a few seconds ago.
+  Directly before you is an extremely simple manual console with a small
+socket, above which are instructions which say "insert command module here."
+
+> insert module
+[ Shuttlepod                                             Score: 5  Moves: 24 ]
+As you insert the RT-584 module, it exerts some sort of magnetic force which
+pulls it from your fingers and snugly into the RT-500 socket.  The shuttlepod
+changes direction and velocity -- almost seeming to stop for a moment -- and
+then accelerates again toward some unknown destination.
+  After a few minutes, you feel the pod turning and then decelerating and
+descending.  Before you expected it, the pod touches down roughly, causing you
+to bump your head against the side of the pod.  The pod's engines begin whining
+as they reduce power.  The door suddenly clicks and swings open, revealing
+bright sunlight outside.  Once the door is locked open, the pod's engines shut
+down completely, leaving you in complete silence.
+
+You are in the shuttlepod, which is not moving.  An open door leads east.
+
+> e
+[ You win game!                                         Score: 15  Moves: 24 ]
+You emerge from the pod to find the sun shinning brightly.  The air is fresh and clean and smells like spring flowers.  For the first time in a long while, you feel good about being alive.
+
+***** You have won! *****
+
+Your score is 15 (out of 15 possible).
+You have visited 15 locations (out of 17 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

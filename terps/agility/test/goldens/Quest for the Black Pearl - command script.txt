@@ -1,0 +1,225 @@
+# Own route from the game data. 380/400: the magic words never work here, so Smythe dies by a thrown knife (no +20). Two volcano deaths are planned.
+get tube
+read watch
+n
+sw
+s
+get pail
+n
+ne
+ne
+sw
+w
+s
+s
+listen to parrot
+enter pool
+d
+get key
+u
+e
+unlock door with key
+e
+get lamp
+light lamp
+e
+s
+e
+n
+e
+e
+s
+w
+s
+d
+read paper
+x polisher
+u
+n
+e
+n
+w
+w
+s
+w
+w
+sw
+n
+turn dial
+left
+9
+turn dial
+right
+13
+turn dial
+left
+60
+get gloves
+s
+s
+s
+w
+go bridge
+w
+w
+s
+wear gloves
+get box
+n
+n
+drop box in water
+get amulet
+remove gloves
+drop gloves
+s
+w
+z
+z
+z
+w
+u
+u
+d
+y
+s
+s
+enter pool
+e
+unlock door with key
+e
+s
+s
+w
+go bridge
+w
+w
+w
+z
+z
+z
+z
+z
+z
+w
+u
+get ash
+d
+y
+s
+s
+enter pool
+e
+unlock door with key
+e
+s
+s
+w
+go bridge
+s
+sw
+sw
+sw
+w
+w
+slide down stalactite
+sw
+s
+w
+nw
+get chalice
+ne
+open box
+get book
+read book
+sw
+se
+e
+n
+ne
+ne
+e
+ne
+nw
+w
+n
+nw
+get card
+pull plywood
+read memo
+read sign
+push plywood
+sw
+s
+w
+n
+d
+put card in slot
+read magazine
+n
+get staff
+s
+w
+turn computer
+3
+e
+put card in slot
+u
+s
+e
+n
+ne
+se
+s
+e
+se
+ne
+d
+s
+e
+open altar
+get knife
+out
+w
+put amulet in plaque
+w
+put staff in holes
+open tube
+wear sunscreen
+w
+w
+s
+put ash in chalice
+drop pail
+feed oyster
+ash
+get pearl
+n
+e
+throw knife at doctor
+e
+e
+e
+e
+n
+u
+n
+n
+drop pearl
+go bridge
+drop all
+get lamp
+go bridge
+get pearl
+go bridge
+get all
+e
+n
+n
+w
+unlock door with key
+enter pool
+n
+n
+n
+read watch
+enter helicopter

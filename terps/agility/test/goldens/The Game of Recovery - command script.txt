@@ -1,0 +1,162 @@
+
+
+pray for help
+ask stranger about help
+ask stranger about rudder
+enter boat
+drop all
+get oars
+launch boat
+row boat
+row boat
+get vine
+row boat
+row boat
+drop oars
+get sack
+get picks
+get rod
+get weeds
+get whip
+get crown
+get idol
+get tar
+get paper
+exit boat
+w
+n
+surrender
+unlock irons with key
+remove irons
+open sack
+s
+tell beggar about merchant
+no
+no
+get lantern
+light lantern
+u
+e
+drop all
+remove rags
+get water
+get all
+w
+push mattress
+wear clothes
+wear shoes
+wear cloak
+d
+n
+w
+w
+n
+show picks to trader
+show weeds to trader
+show whip to trader
+show idol to trader
+show tar to trader
+show rod to trader
+ask trader about sign
+get sign
+get soap
+get bread
+s
+w
+ne
+tie vine
+d
+n
+n
+ne
+se
+s
+s
+get bucket
+put tar in bucket
+n
+n
+nw
+sw
+u
+u
+s
+u
+sw
+sw
+fill bucket
+put soap in bucket
+ne
+e
+e
+s
+clean shack
+n
+w
+n
+ask trader about coins
+eat bread
+s
+e
+e
+n
+kneel
+give idol to monk
+sleep
+sleep
+sleep
+sleep
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+pay collector
+get stool
+ask guard about collector
+apologize to collector
+give whip to collector
+get gem
+put gem in crown
+s
+e
+s
+give crown to prince
+meditate
+give medallion to prince
+n
+e
+enter boat
+drop all
+get oars
+row boat
+row boat
+row boat
+row boat
+get paper
+exit boat
+s
+look
+lead person
+give oars to person
+enter boat
+help person
+help person
+help person
+help person
+help person
+get all
+exit boat
+w
+w
+w
+w
+w
+climb mountain
+climb mountain
+climb mountain
+climb mountain
+w
+w

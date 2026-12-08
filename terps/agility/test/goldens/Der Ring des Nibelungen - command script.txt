@@ -1,0 +1,77 @@
+
+
+s
+throw rocks at volunteer
+open bag
+get program
+open program
+get coupon
+w
+get key
+e
+s
+se
+unlock door with key
+open door
+get coal
+nw
+n
+n
+n
+n
+n
+e
+open box
+get pieces
+w
+put coal in forge
+forge pieces
+forge pieces
+attack dwarf with sword
+s
+s
+get tube
+s
+s
+s
+w
+attack dragon with sword
+drink blood
+n
+get helmet
+s
+e
+n
+
+w
+down
+sw
+s
+push throne
+open matchbox
+light matches
+light program
+push green button
+siegfried
+get envelope
+open envelope
+get ring
+get letter opener
+u
+n
+ne
+up
+n
+e
+give matches to sailor
+e
+wear helmet
+give ring to rhinemaidens
+remove helmet
+drop fear
+e
+put letter opener in hole
+kiss woman
+give tube to woman
+u
+give coupon to usher

@@ -1,0 +1,196 @@
+# Crusade (CRUSADE.D$$): full route, 400 points (all reachable treasures, horse, princess)
+
+
+w
+w
+climb cave
+get torch
+open knapsack
+get matches
+light torch
+in
+s
+u
+w
+get pills
+e
+n
+e
+e
+e
+extinguish torch
+n
+get rope
+read sign
+s
+climb trees
+get egg
+d
+s
+remove knapsack
+drop knapsack
+drop torch
+drop matches
+throw pills in water
+swim
+s
+throw rope
+go rope
+get rope
+e
+e
+u
+get armor
+wear armor
+d
+w
+w
+u
+w
+get axe
+e
+d
+e
+d
+cut rope
+thick
+n
+s
+go drawbridge
+get torch
+get matches
+n
+w
+w
+light torch
+climb cave
+in
+s
+u
+w
+throw rope
+go rope
+cut door with axe
+n
+n
+d
+get chest
+u
+s
+s
+go rope
+e
+n
+e
+e
+e
+extinguish torch
+n
+drop egg
+drop axe
+drop torch
+drop matches
+s
+s
+go drawbridge
+u
+e
+u
+get armor
+wear armor
+get brass key
+get book
+get book
+read book
+hint
+get diamond
+u
+get chest
+d
+d
+w
+d
+go drawbridge
+n
+w
+w
+n
+drop chest
+drop diamond
+drop key
+drop hint book
+drop rare book
+s
+s
+go drawbridge
+u
+e
+u
+enter passage
+e
+get cross
+wear cross
+get bars
+ivanhoe
+s
+z
+z
+z
+attack guard
+search guard
+ivanhoe
+kiss toad
+ivanhoe
+n
+ivanhoe
+unlock door with keys
+open door
+w
+w
+d
+w
+d
+go drawbridge
+n
+w
+w
+n
+drop bars
+drop keys
+s
+s
+go drawbridge
+u
+push fireplace
+d
+d
+get urn
+get skull
+open coffin
+d
+e
+get rubies
+w
+u
+u
+u
+push button
+d
+go drawbridge
+n
+w
+w
+n
+drop urn
+drop skull
+drop rubies
+remove cross
+drop cross
+remove armor
+drop armor
+kiss princess
+get brass key
+unlock chest with brass key
+open chest
+kiss princess
+quit

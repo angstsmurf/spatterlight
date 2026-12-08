@@ -1,0 +1,167 @@
+
+
+s
+sw
+s
+get cake
+get wood
+n
+ne
+n
+e
+n
+get buns
+s
+give buns to jeater
+w
+n
+w
+get tea-bag
+e
+n
+n
+ne
+n
+e
+open fridge
+get beer
+w
+s
+sw
+s
+s
+e
+give beer to tramp
+get stereo
+w
+s
+e
+n
+teabreak
+give stereo to prefect
+get batteries
+s
+s
+w
+s
+se
+s
+give cake to tramp
+kill dog with wood
+get wood
+n
+nw
+n
+w
+give wood to person
+e
+n
+n
+n
+ne
+n
+drop cake
+drop wool
+drop needles
+drop tea-bag
+s
+sw
+s
+e
+get device
+place batteries in device
+place coin in device
+give device to owner
+get pattern
+w
+w
+w
+n
+ne
+n
+look
+s
+sw
+s
+s
+s
+look
+n
+e
+get card
+wear card
+e
+n
+e
+pull book
+n
+open door
+e
+get flour
+get suit
+wear suit
+w
+give flour to chef
+w
+get bottle
+w
+give bottle to guard
+give cake to princess
+s
+drop candle
+get coin
+e
+s
+w
+w
+w
+w
+s
+w
+ask woman about barman
+give note to barman
+e
+s
+e
+open box
+place fuse in box
+w
+w
+remove card
+give card to traveller
+e
+u
+open hole
+place card in hole
+d
+n
+n
+e
+n
+e
+s
+w
+s
+d
+e
+u
+e
+get strange key
+w
+d
+w
+u
+n
+e
+n
+w
+s
+e
+n
+d
+place coin in slot
+open door
+e
+w
+w
+flick switch

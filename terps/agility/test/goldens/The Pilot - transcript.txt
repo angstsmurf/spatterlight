@@ -1,0 +1,867 @@
+
+Loading game...
+
+                             T H E   P I L O T
+
+                                    or
+
+                 A   F L I G H T   I N T O   F A N T A S Y
+
+                                  by the
+                           ADVENTURE GAME JOCKEY
+                             (Copyright 1989)
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+     What a thoroughly delightful day!
+
+Your head is tilted back and you are marveling at the gorgeous, billowing white clouds that are arrayed against a panorama of the most beautiful blue sky you have ever seen.
+
+The clouds are so fantastically formed that you lapse into your old childhood game of imagining shapes and faces on their surfaces.  Look, there's a piggy; and there's a ducky; and there's Uncle Fred; and there's a Tyrannosaurus Rex locked in mortal combat with Godzilla.
+
+     At complete peace with yourself and the universe, you gently lower your
+head to gaze off at the horizon and discover that it's not where you expected
+it to be.  In fact, to your utter astonishment, you notice that the ground is
+in a rather unusual place.........straight ahead.
+
+     How bloody inconvenient!
+
+Suddenly, reality, that fundamentally bothersome quality which conveys truth, asserts it's ugly head, and you remember that you are in the pilot's seat of an F-16 on your very first solo flight.
+
+At the moment, the plane in an attitude quite exactly perpendicular to the surface of the earth, diving right at good old terra, which if you don't do something, will soon demonstrate that it is quite firma.
+
+In point of fact, the airspeed indicator shows that said surface is rushing up at you at the alarming rate of one thousand nine hundred and forty seven miles per hour.
+
+You instinctively reach out to pull back on the thingamajig that causes this metal beast to change direction, but remember that you threw it overboard a couple of hours ago in order to make room for your box lunch.
+
+Your next reaction is to throw the covers up over your head, reasoning, perhaps, that what you can't see can't hurt you.  Too bad you're not in bed; this might have worked.
+
+You begin to do a lot of what's-all-thissing, but quickly resign yourself to the fact that stupid questions usually produce stupid answers.
+
+The cockpit is heating up and you're beginning to feel uncomfortable in your flightsuit (or is it just SHEER PANIC that is causing you to sweat??)
+
+Finally, as a last resort, you frantically begin to study the instrument console before you, the one just slightly below your unobstructed view of the rapidly approaching ground.
+
+[Press any key...]
+
+[ Cockpit                                                 Score: 0  Moves: 0 ]
+You're sitting in the cockpit of an F-16.  The ground is falling up at a staggering rate.
+
+   There is an instrument console here.
+   There is an outlet on the console.
+
+> open suit
+[ Cockpit                                                 Score: 0  Moves: 1 ]
+You have opened the suit.
+Inside, you see the following:
+   flightsuit pocket
+
+> open pocket
+[ Cockpit                                                 Score: 0  Moves: 2 ]
+You have opened the pocket.
+Inside, you see the following:
+   chocolate candy
+
+> get candy
+[ Cockpit                                                 Score: 0  Moves: 3 ]
+You already have the CANDY.  You're wearing it and will have to remove it in order to carry it.
+
+> get straps
+[ Cockpit                                                 Score: 0  Moves: 4 ]
+The parachute harness has been securely tightened.
+
+> pull ring
+[ Ice Cave                                               Score: 20  Moves: 5 ]
+You pull the brass ring and a sudden explosion causes the canopy to fly up over your head.  At the same moment, a bone-crunching impact in the seat of your pants knocks you unconscious.
+
+You are floating through the air securely strapped in your parachute harness, but you don't know it because you're hanging there out cold.
+
+   Falling.....falling.....falling.....falling.......not falling.....
+
+   It sure is cold in here. Brrr!
+
+Everything looks fuzzy and slightly out-of-focus and your stomach feels a little queasy. Your balance and coordination seem to be somewhat affected.
+
+You are in an Ice Cave, an area the size of a large convention hall. The highest part of the ceiling is at least forty feet above you.
+
+From the walls and ceilings hang giant sheets of milk-colored ice rippled into intricate designs and patterns.  Ice coated stalactites and stalagmites of various shapes and sizes are all over the place.
+
+The temperature in here has to be well below freezing since ice covers everything in sight.
+
+Passages leave the main cave in several directions.
+
+> remove spectacles
+[ Ice Cave                                               Score: 20  Moves: 6 ]
+Okey Dokey, you have removed the SPECTACLES and are now carrying it.
+
+> ne
+[ Small Niche                                            Score: 20  Moves: 7 ]
+This is a small niche at the end of the northeastern passageway from the main Ice Cave.
+
+   There is a leather case here.
+
+> open case
+[ Small Niche                                            Score: 20  Moves: 8 ]
+You have opened the case.
+Inside, you see the following:
+   There is a gold latchkey here.
+   There is a silver passkey here.
+   There is a platinum masterkey here.
+
+> get latchkey
+[ Small Niche                                            Score: 20  Moves: 9 ]
+Okey Dokey, you are now carrying the GOLD LATCHKEY.
+
+> get passkey
+[ Small Niche                                           Score: 20  Moves: 10 ]
+Okey Dokey, you are now carrying the SILVER PASSKEY.
+
+> get masterkey
+[ Small Niche                                           Score: 20  Moves: 11 ]
+Okey Dokey, you are now carrying the PLATINUM MASTERKEY.
+
+> sw
+[ Ice Cave                                              Score: 20  Moves: 12 ]
+You are in an Ice Cave, an area the size of a large convention hall. The highest part of the ceiling is at least forty feet above you.
+
+From the walls and ceilings hang giant sheets of milk-colored ice rippled into intricate designs and patterns.  Ice coated stalactites and stalagmites of various shapes and sizes are all over the place.
+
+The temperature in here has to be well below freezing since ice covers everything in sight.
+
+Passages leave the main cave in several directions.
+
+> w
+[ Party Cave                                            Score: 20  Moves: 13 ]
+This place is really messed up.  All kinds of party things are scattered around, including leftover birthday cake, which is frozen rock hard.
+
+A message scrawled on the wall says something vague about choosing a nose before joining the party.
+
+There are party noses laying on the floor. There is a kitchen match here.
+
+> get match
+[ Party Cave                                            Score: 20  Moves: 14 ]
+You pick up the kitchen match.
+
+> e
+[ Ice Cave                                              Score: 20  Moves: 15 ]
+You are in an Ice Cave, an area the size of a large convention hall. The highest part of the ceiling is at least forty feet above you.
+
+From the walls and ceilings hang giant sheets of milk-colored ice rippled into intricate designs and patterns.  Ice coated stalactites and stalagmites of various shapes and sizes are all over the place.
+
+The temperature in here has to be well below freezing since ice covers everything in sight.
+
+Passages leave the main cave in several directions.
+
+> nw
+[ Quantification Area                                   Score: 20  Moves: 16 ]
+This area was apparently used at one time as a location to which items were brought for weighing and measuring.  What appears to be old grocery scales, wooden rulers, and other broken devices are scattered around the floor.  Thick ice covers everything making recognition difficult.
+
+   There is a caliper device here.
+
+> get caliper
+[ Quantification Area                                   Score: 20  Moves: 17 ]
+Okey Dokey, you are now carrying the METAL CALIPER.
+
+> se
+[ Ice Cave                                              Score: 20  Moves: 18 ]
+You are in an Ice Cave, an area the size of a large convention hall. The highest part of the ceiling is at least forty feet above you.
+
+From the walls and ceilings hang giant sheets of milk-colored ice rippled into intricate designs and patterns.  Ice coated stalactites and stalagmites of various shapes and sizes are all over the place.
+
+The temperature in here has to be well below freezing since ice covers everything in sight.
+
+Passages leave the main cave in several directions.
+
+> se
+[ Large Alcove                                          Score: 20  Moves: 19 ]
+A round hole is cut into the icy floor in the center of the alcove.
+
+   There is an outlet on the wall here.
+   There is a flashlight here.
+
+> get flashlight
+[ Large Alcove                                          Score: 20  Moves: 20 ]
+Okey Dokey, you are now carrying the WHITE FLASHLIGHT.
+
+> nw
+[ Ice Cave                                              Score: 20  Moves: 21 ]
+You are in an Ice Cave, an area the size of a large convention hall. The highest part of the ceiling is at least forty feet above you.
+
+From the walls and ceilings hang giant sheets of milk-colored ice rippled into intricate designs and patterns.  Ice coated stalactites and stalagmites of various shapes and sizes are all over the place.
+
+The temperature in here has to be well below freezing since ice covers everything in sight.
+
+Passages leave the main cave in several directions.
+
+> sw
+[ Refrigeration Area                                    Score: 20  Moves: 22 ]
+This area is at the end of a southwestern passageway from the main Ice Cave.
+
+Remnants of various kinds of food litter the floor.  They are all frozen, covered with ice, and indistinguishable.
+
+A plain door is in the western corner of the south wall. An ornate gate is in the southern corner of the west wall. There is a gold knob here, next to the ornate gate. There is a silver lever here, next to the ornate gate. There is a platinum handle here, next to the ornate gate.
+
+> put latchkey in handle
+[ Refrigeration Area                                    Score: 20  Moves: 23 ]
+"Click"
+
+> put passkey in knob
+[ Refrigeration Area                                    Score: 20  Moves: 24 ]
+"Click"
+
+> put masterkey in lever
+[ Refrigeration Area                                    Score: 20  Moves: 25 ]
+"Click"
+
+> turn latchkey
+[ Refrigeration Area                                    Score: 20  Moves: 26 ]
+You turn the latchkey in the handle.  A tiny, hidden hatch opens at your feet; an adorable little gnome races out of it, examines your boots disapprovingly, and scurries about polishing them to a mirror finish with startling efficiency.
+
+Completing his task, the gnome admires his reflection in the boots and pops back through the tiny hatch, which disappears from view.
+
+   (Perhaps you should take a moment to examine them yourself.)
+
+Out of the corner of your left eye, something blue catches your attention.
+
+> push button
+[ Refrigeration Area                                    Score: 20  Moves: 27 ]
+You push the button and hear what sounds like a bolt being retracted in the door.
+
+> turn masterkey
+[ Refrigeration Area                                    Score: 20  Moves: 28 ]
+You turn the masterkey in the lever and a harsh voice barks a command for you to DROP THE PARACHUTE STRAPS...IMMEDIATELY!!!
+
+You're so startled by the noise that you automatically comply.
+
+The voice says, "Hot Doggies, I always wanted some of these!"
+
+A hairy hand reaches up through the icy floor and snatches the parachute straps away.
+
+The voice then says, "I never take something without giving something in return.  My mommy taught me that."
+
+The hairy hand, attached to a hairier arm, reaches up, drops something into your hands and disappears from view.
+
+> ne
+[ Ice Cave                                              Score: 20  Moves: 29 ]
+You are in an Ice Cave, an area the size of a large convention hall. The highest part of the ceiling is at least forty feet above you.
+
+From the walls and ceilings hang giant sheets of milk-colored ice rippled into intricate designs and patterns.  Ice coated stalactites and stalagmites of various shapes and sizes are all over the place.
+
+The temperature in here has to be well below freezing since ice covers everything in sight.
+
+Passages leave the main cave in several directions.
+
+> e
+[ Precipice                                             Score: 20  Moves: 30 ]
+You find yourself at the top of a precipice.  About two hundred feet below is a bubbling thermal pool of steaming water.  All around you are magnificent sheer curtains of ice constantly being formed and reformed by the rising steam. Momentarily transfixed by the beauty you behold, you almost don't notice a narrow ledge about eighteen feet below the edge of the precipice.
+
+   A stalagmite rises from the floor near the edge of the precipice.
+
+> tie rope to stalagmite
+[ Precipice                                             Score: 20  Moves: 31 ]
+Okay, you manage to tie the rope to the icy stalagmite, but since your knot-tieing ability is not too swift.....better check it out!
+
+> drop caliper
+[ Precipice                                             Score: 20  Moves: 32 ]
+You drop the METAL CALIPER, quite narrowly missing your foot in the process.  Do be more careful!
+
+> drop flashlight
+[ Precipice                                             Score: 20  Moves: 33 ]
+You drop the WHITE FLASHLIGHT, quite narrowly missing your foot in the process.  Do be more careful!
+
+> drop spectacles
+[ Precipice                                             Score: 20  Moves: 34 ]
+You drop the WIRE-RIMMED SPECTACLES, quite narrowly missing your foot in the process.  Do be more careful!
+
+> wear match
+[ Precipice                                             Score: 20  Moves: 35 ]
+Okey Dokey, you are now wearing the KITCHEN MATCH, and it looks terrific on you!
+
+> d
+[ On The Ledge                                          Score: 20  Moves: 36 ]
+You successfully climb down the rope, proving the old adage that two hands are better than one.
+
+The ledge is barely wide enough to stand on.  The mouth of a shallow alcove lies to the west.
+
+   The end of the rope is just above your head.
+
+> remove match
+[ On The Ledge                                          Score: 20  Moves: 37 ]
+Okey Dokey, you have removed the MATCH and are now carrying it.
+
+> strike match
+[ On The Ledge                                          Score: 20  Moves: 38 ]
+You successfully ignite the match.
+
+> w
+[ Shallow Alcove                                        Score: 30  Moves: 39 ]
+This is a shallow alcove in the icy rock wall, just high enough to stand up in, and just deep enough not to collect any light from the entrance, which is to the east.
+
+   There is a torch here.
+
+> look
+[ Shallow Alcove                                        Score: 30  Moves: 40 ]
+Damn, it's really cold in this place!  You make a mental note to tell the people who make these flightsuits to put more insulation in them.
+
+This is a shallow alcove in the icy rock wall, just high enough to stand up in, and just deep enough not to collect any light from the entrance, which is to the east.
+
+   There is a torch here.
+
+> light torch with match
+[ Shallow Alcove                                        Score: 30  Moves: 41 ]
+You have lit the torch.
+
+> get torch
+[ Shallow Alcove                                        Score: 30  Moves: 42 ]
+Okey Dokey, you are now carrying the WOODEN TORCH.
+
+> e
+[ On The Ledge                                          Score: 30  Moves: 43 ]
+The ledge is barely wide enough to stand on.  The mouth of a shallow alcove lies to the west.
+
+   The end of the rope is just above your head.
+
+> look
+[ On The Ledge                                          Score: 30  Moves: 44 ]
+The match has burned out.
+
+The ledge is barely wide enough to stand on.  The mouth of a shallow alcove lies to the west.
+
+   The end of the rope is just above your head.
+
+> u
+[ Precipice                                             Score: 30  Moves: 45 ]
+You climb back up to the top of the precipice and remove the rope from the stalagmite, shaping it into a coil for ease of carrying.
+
+You find yourself at the top of a precipice.  About two hundred feet below is a bubbling thermal pool of steaming water.  All around you are magnificent sheer curtains of ice constantly being formed and reformed by the rising steam. Momentarily transfixed by the beauty you behold, you almost don't notice a narrow ledge about eighteen feet below the edge of the precipice.
+
+   There is a caliper device here.
+   A stalagmite rises from the floor near the edge of the precipice.
+
+   There is a flashlight here.
+   A pair of wire-rimmed spectacles is here.
+
+> drop match
+[ Precipice                                             Score: 30  Moves: 46 ]
+You drop the KITCHEN MATCH, quite narrowly missing your foot in the process.  Do be more careful!
+
+> drop rope
+[ Precipice                                             Score: 30  Moves: 47 ]
+You drop the COILED ROPE, quite narrowly missing your foot in the process.  Do be more careful!
+
+> get caliper
+[ Precipice                                             Score: 30  Moves: 48 ]
+Okey Dokey, you are now carrying the METAL CALIPER.
+
+> get flashlight
+[ Precipice                                             Score: 30  Moves: 49 ]
+Okey Dokey, you are now carrying the WHITE FLASHLIGHT.
+
+> w
+[ Ice Cave                                              Score: 30  Moves: 50 ]
+As you enter the Ice Cave, you hear a ear-splitting roar behind you and the floor shakes as if undergoing an earthquake.  You look back toward the precipice and discover that the passageway to the east has been closed off by an avalanche of ice.
+
+You are in an Ice Cave, an area the size of a large convention hall. The highest part of the ceiling is at least forty feet above you.
+
+From the walls and ceilings hang giant sheets of milk-colored ice rippled into intricate designs and patterns.  Ice coated stalactites and stalagmites of various shapes and sizes are all over the place.
+
+The temperature in here has to be well below freezing since ice covers everything in sight.
+
+Passages leave the main cave in several directions.
+
+> sw
+[ Refrigeration Area                                    Score: 30  Moves: 51 ]
+This area is at the end of a southwestern passageway from the main Ice Cave.
+
+Remnants of various kinds of food litter the floor.  They are all frozen, covered with ice, and indistinguishable.
+
+An ornate gate is in the southern corner of the west wall. A plain door is in the western corner of the south wall.
+
+   There is a gold knob here, next to the ornate gate.
+      There is a silver passkey here.
+   There is a silver lever here, next to the ornate gate.
+
+      There is a platinum masterkey here.
+   There is a platinum handle here, next to the ornate gate.
+
+      There is a gold latchkey here.
+
+> open door
+[ Refrigeration Area                                    Score: 30  Moves: 52 ]
+You have opened the door.
+
+> s
+[ Stair Lobby                                           Score: 45  Moves: 53 ]
+You have entered a Stair Lobby.  The temperature in here is pretty low.
+
+There is an ice-coated stairway on the west side of the lobby and a doorway to the north from which frigid air is entering the room.
+
+> u
+[ On The Stairs                                         Score: 45  Moves: 54 ]
+You are on a stone stairway about four feet wide.  The ceiling and walls are also made of rough-hewn blocks of stone.  Everything has a thick coating of ice on it.
+
+> u
+[ On The Stairs                                         Score: 45  Moves: 55 ]
+You are on a stone stairway about four feet wide.  The ceiling and walls are also made of rough-hewn blocks of stone.  There is a thin coating of ice on everything.
+
+> u
+[ Junction                                              Score: 45  Moves: 56 ]
+This is a junction of four passageways: one of them leads down and the others lead north, east, and west.  Some parts of the floor and walls have ice on them, but the temperature is quite tolerable.
+
+> w
+[ Corridor                                              Score: 45  Moves: 57 ]
+You are in a corridor that runs in an east-west direction.
+
+   A sign is hanging on the north wall.
+
+> w
+[ White Room                                            Score: 45  Moves: 58 ]
+You are in a room in which everything is painted white.
+
+   There is a white ball here.
+   There is a outlet on the wall. A sign is painted on the west wall. A keypad is mounted on the wall next to the sign.
+
+> type 360
+[ Corridor                                              Score: 60  Moves: 59 ]
+You are completely disoriented.  Things seem to be whirling around and your sense of balance is extremely precarious.  You see flashes of colors you didn't know existed, but you can't focus your eyes on anything around you.  Your hands are shaking violently.
+
+Abruptly, the sensations disappear and .......
+
+You are in a corridor that extends to the east.
+
+To the west is a wall of perfectly cut blocks of stone laid in place without the use of mortar or any other bonding material.
+
+Your attention is drawn to the middle stone in the wall.
+
+   There is a caliper device here.
+   There is a torch here. (Providing light) There is an old icepick here.
+
+   There is a flashlight here.
+
+> get icepick
+[ Corridor                                              Score: 60  Moves: 60 ]
+Okey Dokey, you are now carrying the OLD ICEPICK.
+
+> get torch
+[ Corridor                                              Score: 60  Moves: 61 ]
+Okey Dokey, you are now carrying the WOODEN TORCH.
+
+> get caliper
+[ Corridor                                              Score: 60  Moves: 62 ]
+Okey Dokey, you are now carrying the METAL CALIPER.
+
+> get flashlight
+[ Corridor                                              Score: 60  Moves: 63 ]
+Okey Dokey, you are now carrying the WHITE FLASHLIGHT.
+
+> look
+[ Corridor                                              Score: 60  Moves: 64 ]
+You are in a corridor that extends to the east.
+
+To the west is a wall of perfectly cut blocks of stone laid in place without the use of mortar or any other bonding material.
+
+Your attention is drawn to the middle stone in the wall.
+
+> e
+[ Junction                                              Score: 60  Moves: 65 ]
+This is a junction of four passageways: one of them leads down and the others lead north, east, and west.  Some parts of the floor and walls have ice on them, but the temperature is quite tolerable.
+
+> d
+[ On The Stairs                                         Score: 60  Moves: 66 ]
+You are on a stone stairway about four feet wide.  The ceiling and walls are also made of rough-hewn blocks of stone.  There is a thin coating of ice on everything.
+
+> d
+[ On The Stairs                                         Score: 60  Moves: 67 ]
+You are on a stone stairway about four feet wide.  The ceiling and walls are also made of rough-hewn blocks of stone.  Everything has a thick coating of ice on it.
+
+> d
+[ Stair Lobby                                           Score: 60  Moves: 68 ]
+You have entered a Stair Lobby.  The temperature in here is pretty low.
+
+There is an ice-coated stairway on the west side of the lobby and a doorway to the north from which frigid air is entering the room.
+
+> n
+[ Refrigeration Area                                    Score: 60  Moves: 69 ]
+This area is at the end of a southwestern passageway from the main Ice Cave.
+
+Remnants of various kinds of food litter the floor.  They are all frozen, covered with ice, and indistinguishable.
+
+An ornate gate is in the southern corner of the west wall. A plain door is in the western corner of the south wall.
+
+   There is a gold knob here, next to the ornate gate.
+      There is a silver passkey here.
+   There is a silver lever here, next to the ornate gate.
+
+      There is a platinum masterkey here.
+   There is a platinum handle here, next to the ornate gate.
+
+      There is a gold latchkey here.
+
+> ne
+[ Ice Cave                                              Score: 60  Moves: 70 ]
+You are in an Ice Cave, an area the size of a large convention hall. The highest part of the ceiling is at least forty feet above you.
+
+From the walls and ceilings hang giant sheets of milk-colored ice rippled into intricate designs and patterns.  Ice coated stalactites and stalagmites of various shapes and sizes are all over the place.
+
+The temperature in here has to be well below freezing since ice covers everything in sight.
+
+Passages leave the main cave in several directions.
+
+> n
+[ Dead End                                              Score: 60  Moves: 71 ]
+The passageway ends at an impenetrable wall of ice.
+
+   There is a block of ice here.
+
+> strike block with icepick
+[ Dead End                                              Score: 60  Moves: 72 ]
+Nothing happens.  Oh well, so much for that!
+
+> strike block with icepick
+[ Dead End                                              Score: 60  Moves: 73 ]
+The point of the pick strikes the block of ice and a couple of small shatter-lines begin to form random patterns in the large cube.  Not much damage done.  You might as well quit.  You're beginning to shiver again and your fingers are turning blue.
+
+> strike block with icepick
+[ Dead End                                              Score: 60  Moves: 74 ]
+The point strikes the block again and the shatter-lines multiply and widen just a bit.  The ice block is still pretty solid. Surely you can find something better to do.  It's pretty damn cold in here and your breathing is getting rapid and difficult from all this exertion.
+
+> strike block with icepick
+[ Dead End                                              Score: 70  Moves: 75 ]
+The block of ice shatters explosively into hundreds of small shards which scatter all about and instantly freeze to the floor. You sure are a determined so-and-so!!  Too bad all that hard work didn't accomplish anything positive.
+
+> get key
+[ Dead End                                              Score: 70  Moves: 76 ]
+Okey Dokey, you are now carrying the GOLD KEY.
+
+> drop caliper
+[ Dead End                                              Score: 70  Moves: 77 ]
+You drop the METAL CALIPER, quite narrowly missing your foot in the process.  Do be more careful!
+
+> drop icepick
+[ Dead End                                              Score: 70  Moves: 78 ]
+You drop the OLD ICEPICK, quite narrowly missing your foot in the process.  Do be more careful!
+
+> s
+[ Ice Cave                                              Score: 70  Moves: 79 ]
+You are in an Ice Cave, an area the size of a large convention hall. The highest part of the ceiling is at least forty feet above you.
+
+From the walls and ceilings hang giant sheets of milk-colored ice rippled into intricate designs and patterns.  Ice coated stalactites and stalagmites of various shapes and sizes are all over the place.
+
+The temperature in here has to be well below freezing since ice covers everything in sight.
+
+Passages leave the main cave in several directions.
+
+> sw
+[ Refrigeration Area                                    Score: 70  Moves: 80 ]
+This area is at the end of a southwestern passageway from the main Ice Cave.
+
+Remnants of various kinds of food litter the floor.  They are all frozen, covered with ice, and indistinguishable.
+
+An ornate gate is in the southern corner of the west wall. A plain door is in the western corner of the south wall.
+
+   There is a gold knob here, next to the ornate gate.
+      There is a silver passkey here.
+   There is a silver lever here, next to the ornate gate.
+
+      There is a platinum masterkey here.
+   There is a platinum handle here, next to the ornate gate.
+
+      There is a gold latchkey here.
+
+> s
+[ Stair Lobby                                           Score: 70  Moves: 81 ]
+You have entered a Stair Lobby.  The temperature in here is pretty low.
+
+There is an ice-coated stairway on the west side of the lobby and a doorway to the north from which frigid air is entering the room.
+
+> u
+[ On The Stairs                                         Score: 70  Moves: 82 ]
+You are on a stone stairway about four feet wide.  The ceiling and walls are also made of rough-hewn blocks of stone.  Everything has a thick coating of ice on it.
+
+> u
+[ On The Stairs                                         Score: 70  Moves: 83 ]
+You are on a stone stairway about four feet wide.  The ceiling and walls are also made of rough-hewn blocks of stone.  There is a thin coating of ice on everything.
+
+> u
+[ Junction                                              Score: 70  Moves: 84 ]
+This is a junction of four passageways: one of them leads down and the others lead north, east, and west.  Some parts of the floor and walls have ice on them, but the temperature is quite tolerable.
+
+> n
+[ Gate Room                                             Score: 70  Moves: 85 ]
+There is iron framework of intimidating proportions across the passageway.
+   There is a massive gate in the center of the iron framework.
+
+   There is a shiny object on the far side of the gate.
+
+> look
+[ Gate Room                                             Score: 70  Moves: 86 ]
+The torch doesn't seem to be giving off as much light now as it did when you first lit it with the match.
+
+There is iron framework of intimidating proportions across the passageway.
+   There is a massive gate in the center of the iron framework.
+
+   There is a shiny object on the far side of the gate.
+
+> unlock gate with key
+[ Gate Room                                             Score: 70  Moves: 87 ]
+The gold key turns freely in the keyhole and the bolt slides open.
+
+> open gate
+[ Gate Room                                             Score: 70  Moves: 88 ]
+You have opened the gate.
+
+> n
+[ Hallway                                               Score: 90  Moves: 89 ]
+You walk through the now open massive iron gate.  The shiny object that you saw earlier turns out to be nothing more than a piece of ice on the wall reflecting light from the torch.
+
+A tremendous roar followed by a violent shaking of the room makes you stumble and fall, causing everything you were holding to drop to the floor.
+
+Getting to your feet, you look back toward the gate and discover that where it used to be is now tons of stone rubble blocking any possible return in that direction.
+
+The torch has burned out.
+
+However, the batteries in the flashlight have thawed sufficiently and the light blinks on.
+
+This is a long hallway extending in a north-south direction.
+
+   There is a gold key here.
+   There is a torch here. There is a flashlight here. (Providing light)
+
+> get flashlight
+[ Hallway                                               Score: 90  Moves: 90 ]
+Okey Dokey, you are now carrying the WHITE FLASHLIGHT.
+
+> remove candy from pocket
+[ Hallway                                               Score: 90  Moves: 91 ]
+Okey Dokey, you have removed the CANDY and are now carrying it.
+
+> n
+[ Hallway                                               Score: 90  Moves: 92 ]
+This is a long hallway extending in a north-south direction. To the south is the hallway end that is blocked off by massive amounts of stone rubble.  The hallway continues to the north.
+
+> n
+[ Theater Lobby                                         Score: 90  Moves: 93 ]
+You have entered the lobby of an old abandoned theater.  Littering the floor are torn and abandoned programs and playbills, empty and broken champagne glasses, crushed cigar and cigarette butts, and assorted other rubbish too abundant and offensive to describe.  Huge silvery spider webs, waving tenuously in the faint whisper of air stirring in the room, adorn the once beautiful crystal chandeliers hanging high overhead from long, slender brass chains.  A thick blanket of dust covers everything in sight. Dim light is visible through a large doorway to the north.  To the south is the dark opening to a long, chilly hallway.
+
+> n
+[ Rear of Old Theater                                   Score: 90  Moves: 94 ]
+This is the rear of an old abandoned theater.  Where lavish seats were once securely anchored to the floor is now a forest of twisted wooden brackets reaching upward like pleading, emaciated arms toward bleak emptyness.  The muted light providing eerie illumination emanates from several badly cracked, opaque glass skylights in the expansive arched ceiling high above. Down the center aisle to the north is the stage.
+
+> n
+[ Center of Old Theater                                 Score: 90  Moves: 95 ]
+As you move through the theater you marvel at what, in its time, must have been the opulent queen of entertainment houses.  Torn remnants of once priceless European and Turkish tapestries hang precariously from cracked and crumbling walls, their tattered remains but an agonizing allusion of their original impecable craftsmanship and incredible beauty. To the north is the stage, and the rear of the theater is to the south.
+
+> n
+[ Front of Old Theater                                  Score: 90  Moves: 96 ]
+This is the front of the old abandoned theater.  From here, there is an excellent view of the stage.  The massive blue-velvet curtains which once were drawn before the magical platform of the performing artists, arousing awaiting audiences in anxious anticipation of the evening's entertainment, now lay rat-chewed and rotting on its floor. Wooden steps lead down to the orchestra pit.  To the south lies the center and, further back, the rear of the theater.
+
+> d
+[ Orchestra Pit                                         Score: 90  Moves: 97 ]
+The floor of the pit is seven feet below the level of the stage. A forty-member orchestra could have performed in here easily, with plenty of room to spare. Crushed and splintered walnut music stands lay scattered about, competing for space with shredded scraps of yellowed paper that once contained the notes of magnificent musical scores. The front of the former seating area of the theater is up wooden steps to the south.  To the northeast is a stairway leading up to the stage. To the east and to the west are tunnels leading away from the pit.
+
+> w
+[ West Tunnel                                           Score: 90  Moves: 98 ]
+This is the center of a dark tunnel extending westward from the orchestra pit.  The ceiling is just over six feet high and the tunnel is barely wide enough for two people walk side-by-side. Something furry scampers past your feet, squeeking angrily. There is an opening to the west.
+
+> w
+[ Costume Storage                                       Score: 90  Moves: 99 ]
+Bits and pieces of once-colorful costumes lay torn and decaying on the floor of the room.  Apparently the rats have been having a field day in here, too.  Good thing you have the flashlight because no light at all enters the room from the tunnel.  The odor in here is awful. There are wooden steps to the north, and a tunnel leads eastward.
+
+   A steel casket stands against the wall in one corner of the room.
+
+> u
+[ Backstage West                                       Score: 90  Moves: 100 ]
+The curtains and lighting were once controlled from this backstage area. Nothing much is left in here, thanks to rodents and vandals. Wood steps lead down into darkness.
+
+   There is a pointed wood stake here.
+   There is a wood mallet here.
+   There is a glass bottle here.
+
+> get stake
+[ Backstage West                                       Score: 90  Moves: 101 ]
+Okey Dokey, you are now carrying the WOOD STAKE.
+
+> get mallet
+[ Backstage West                                       Score: 90  Moves: 102 ]
+Okey Dokey, you are now carrying the WOOD MALLET.
+
+> d
+[ Costume Storage                                      Score: 90  Moves: 103 ]
+Bits and pieces of once-colorful costumes lay torn and decaying on the floor of the room.  Apparently the rats have been having a field day in here, too.  Good thing you have the flashlight because no light at all enters the room from the tunnel.  The odor in here is awful. There are wooden steps to the north, and a tunnel leads eastward.
+
+   A steel casket stands against the wall in one corner of the room.
+
+> open casket
+[ Costume Storage                                      Score: 90  Moves: 104 ]
+You have opened the casket.
+Inside, you see the following:
+   A mummy wrapped in rotting strips of filthy cloth is here.
+
+> feed candy to mummy
+[ Costume Storage                                      Score: 90  Moves: 105 ]
+As you put the chocolate candy in the mummy's mouth, his rheummy eyes flicker open and, with a muffled grunt, he steps out of the steel casket.  You're so startled, something falls from your grasp.
+
+> get flashlight
+[ Costume Storage                                      Score: 90  Moves: 106 ]
+Okey Dokey, you are now carrying the WHITE FLASHLIGHT.
+
+> e
+[ West Tunnel                                          Score: 90  Moves: 107 ]
+This is the center of a dark tunnel extending westward from the orchestra pit.  The ceiling is just over six feet high and the tunnel is barely wide enough for two people walk side-by-side. Something furry scampers past your feet, squeeking angrily. There is an opening to the west.
+
+> e
+[ Orchestra Pit                                        Score: 90  Moves: 108 ]
+The floor of the pit is seven feet below the level of the stage. A forty-member orchestra could have performed in here easily, with plenty of room to spare. Crushed and splintered walnut music stands lay scattered about, competing for space with shredded scraps of yellowed paper that once contained the notes of magnificent musical scores. The front of the former seating area of the theater is up wooden steps to the south.  To the northeast is a stairway leading up to the stage. To the east and to the west are tunnels leading away from the pit.
+
+> look
+[ Orchestra Pit                                        Score: 90  Moves: 109 ]
+The mummy is walking slowly toward you, arms outstretched, legs locked at the knees, every footfall making a resounding, hollow THUMP on the old wood floor.  His rheummy eyes blink frequently and he is making gurgling, guttural sounds.
+
+        THUMP....BLINK..BLINK....GURGLE....THUMP....
+
+The floor of the pit is seven feet below the level of the stage. A forty-member orchestra could have performed in here easily, with plenty of room to spare. Crushed and splintered walnut music stands lay scattered about, competing for space with shredded scraps of yellowed paper that once contained the notes of magnificent musical scores. The front of the former seating area of the theater is up wooden steps to the south.  To the northeast is a stairway leading up to the stage. To the east and to the west are tunnels leading away from the pit.
+
+   A mummy wrapped in rotting strips of filthy cloth is lumbering toward you.
+
+> e
+[ East Tunnel                                          Score: 90  Moves: 110 ]
+This is the center of a dark tunnel extending eastward from the orchestra pit.  The ceiling is just over six feet high and the tunnel is barely wide enough for two people walk side-by-side. Something furry scampers past your feet, squeeking angrily. There is stairway leading down at the east end.
+
+> d
+[ Damp Cellar                                          Score: 90  Moves: 111 ]
+This is a foreboding, dank cellar deep in the ground under the theater. The dirt underfoot is damp, and a putrid, musty odor stings your nostrils. An overpowering sensation of rancor and horrid death causes you to shutter, raising goose-bumps all over your flesh.
+
+   An ancient wood coffin sits atop a pedestal in the center of the room.
+
+> open coffin
+[ Damp Cellar                                          Score: 90  Moves: 112 ]
+You have opened the coffin.
+Inside, you see the following:
+   A vampire dressed in black clothing is lying as if asleep.
+
+> drive stake into vampire
+[ Damp Cellar                                          Score: 90  Moves: 113 ]
+As the mallet arcs in descent toward the pointed stake held over his heart, the vampire, with a lightning movement of his cape, knocks everything from your grasp and jumps out of the coffin, causing it to clatter the floor.
+
+> look
+[ Damp Cellar                                         Score: 120  Moves: 114 ]
+The mummy lumbers into the room and seeing that the vampire is about to go for your throat, grabs the wood stake from the floor and interposes himself in front of the advancing bloodsucker. The vampire shrieks with rage and sinks his vicious teeth into the cloth wrapping around the mummy's neck.  At that precise moment, the mummy manages to plunge the wood stake into the vampire's heart, and the two antagonists fall writhing and screaming onto the pedestal, smashing it to splinters. A moment later, their wretched lives at an end, the mummy and the vampire vanish into another plane of existence, only to re-emerge occasionally in old B-movies on late night television.
+
+This is a foreboding, dank cellar deep in the ground under the theater. The dirt underfoot is damp, and a putrid, musty odor stings your nostrils. An overpowering sensation of rancor and horrid death causes you to shutter, raising goose-bumps all over your flesh.
+
+There is a flashlight here. (Providing light) There is a pointed wood stake here. There is a wood mallet here.
+
+   An ancient wood coffin sits on the floor.
+      Some dank, foul-smelling earth is here ....
+
+> get flashlight
+[ Damp Cellar                                         Score: 120  Moves: 115 ]
+Okey Dokey, you are now carrying the WHITE FLASHLIGHT.
+
+> move coffin
+[ Damp Cellar                                         Score: 120  Moves: 116 ]
+You move the coffin aside.
+
+> get gun
+[ Damp Cellar                                         Score: 120  Moves: 117 ]
+Okey Dokey, you are now carrying the WRAITH GUN.
+
+> u
+[ East Tunnel                                         Score: 120  Moves: 118 ]
+This is the center of a dark tunnel extending eastward from the orchestra pit.  The ceiling is just over six feet high and the tunnel is barely wide enough for two people walk side-by-side. Something furry scampers past your feet, squeeking angrily. There is stairway leading down at the east end.
+
+> w
+[ Orchestra Pit                                       Score: 120  Moves: 119 ]
+The floor of the pit is seven feet below the level of the stage. A forty-member orchestra could have performed in here easily, with plenty of room to spare. Crushed and splintered walnut music stands lay scattered about, competing for space with shredded scraps of yellowed paper that once contained the notes of magnificent musical scores. The front of the former seating area of the theater is up wooden steps to the south.  To the northeast is a stairway leading up to the stage. To the east and to the west are tunnels leading away from the pit.
+
+> ne
+[ Stage                                               Score: 120  Moves: 120 ]
+From the stage, the deplorable shape of the entire theater can be sadly surveyed.  What is left of the massive blue-velvet curtain lies in filthy heaps on the debris-strewn floor. The orchestra pit is accessible by means of a stairway down. Stage wings lie to the east and west.
+
+   At the rear of the stage is a large, paneled door.
+
+> e
+[ Backstage East                                      Score: 120  Moves: 121 ]
+This area was one used to provide eerie off-stage sound effects for selected performances.  Light enters the room from an opening to the north.  In the center of the room is the top of a spiral staircase which winds down into the darkness.
+
+   A massive old organ sits in a corner of the room.
+
+> n
+[ High Balcony                                        Score: 120  Moves: 122 ]
+You are standing on an open balcony high above the ground, but the fog is so thick nothing can be seen from here.  The air is dead still.  You detect faint noises, strangely familiar, seeming to come from a great distance, and strain your hearing to listen.
+
+> s
+[ Backstage East                                      Score: 120  Moves: 123 ]
+A hideously disfigured phantom materializes from the depths of the old organ, startling you so badly something falls from your grasp.
+
+This area was one used to provide eerie off-stage sound effects for selected performances.  Light enters the room from an opening to the north.  In the center of the room is the top of a spiral staircase which winds down into the darkness.
+
+There is a flashlight here. (Providing light) A massive old organ sits in a corner of the room.
+
+   A hideously disfigured phantom lurks within the room.
+
+> fire phantom with gun
+[ Backstage East                                      Score: 150  Moves: 124 ]
+Wyatt Earp you're not, but a powerful green ray of protoplasm streams from the gun and strikes the hideous phantom, changing his already semi-solid state into a driblet of disconnected molecules which float out of the doorway to be lost forever in the fog. As you turn to leave the room, your foot kicks something on the floor.
+
+> get key
+[ Backstage East                                      Score: 150  Moves: 125 ]
+Okey Dokey, you are now carrying the SKELETON KEY.
+
+> w
+[ Stage                                               Score: 150  Moves: 126 ]
+From the stage, the deplorable shape of the entire theater can be sadly surveyed.  What is left of the massive blue-velvet curtain lies in filthy heaps on the debris-strewn floor. The orchestra pit is accessible by means of a stairway down. Stage wings lie to the east and west.
+
+   At the rear of the stage is a large, paneled door.
+
+> drop key
+[ Stage                                               Score: 150  Moves: 127 ]
+You drop the SKELETON KEY, quite narrowly missing your foot in the process.  Do be more careful!
+
+> turn key
+[ Stage                                               Score: 175  Moves: 128 ]
+As you turn the skeleton key, the paneled door silently slides into the wall revealing a long, well lighted, well maintained hallway. You suddenly feel quite naked.
+
+From the stage, the deplorable shape of the entire theater can be sadly surveyed.  You resolve to look into the financial feasibility of a major restoration.
+
+> n
+[ Open Doorway                                        Score: 175  Moves: 129 ]
+You are drawn toward a light at the end of the warm hall and soon
+
+find yourself at an open doorway.  To the north, an opening beckons you into an inviting room.  The hallway you just walked through has dissolved into a warm, swirling mist.
+
+> n
+[ Hospital Room                                       Score: 175  Moves: 130 ]
+As you enter the hospital room, you see a figure lying on a clean, white bed under soft, comfortable sheets.  You move over to the bed to get a closer look and are startled when you peer down into YOUR OWN face.
+
+There are no visible signs of injury to your body, but the breathing is labored and the heartbeat is weak.  Understanding transcends your conscious thought, and you know that you must .......
+
+> enter body
+[ RETURN TO LIFE ***  GAME OVER                       Score: 200  Moves: 131 ]
+
+        ~~~~~~~~~~~ C O N G R A T U L A T I O N S ~~~~~~~~~~~
+
+       Your spirit enters your body and your life is restored.
+
+      You know you have learned a valuable lesson from all this,
+               but whatever it is somehow escapes you.
+
+                           ~~~~~~~~~~~~~~
+
+HOWEVER, you have earned TWO HUNDRED VALUABLE POINTS which are redeamable at your local supermarket for absolutely nothing.
+
+                           ~~~~~~~~~~~~~~
+
+                          THE GAME IS OVER
+
+         [Press Q <RETURN>, then Y <RETURN> to leave program.]
+
+> 
+<end of input>

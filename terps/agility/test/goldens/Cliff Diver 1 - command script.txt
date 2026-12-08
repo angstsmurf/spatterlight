@@ -1,0 +1,253 @@
+# Full solution: wins with 450/450. Blank lines answer title/HIT ANY KEY prompts.
+
+
+look
+look
+w
+n
+get key
+get chair
+s
+e
+s
+e
+open drawer
+get flashlight
+w
+n
+e
+e
+s
+unlock locker with key
+open locker
+get tape
+n
+push door
+
+
+drop chair
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+light flashlight
+e
+e
+push door
+
+
+climb on chair
+
+tape wires
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+d
+push button
+
+w
+n
+get rope
+s
+w
+w
+w
+s
+get pill
+n
+ne
+drop pill
+get piranha
+s
+s
+throw piranha at doberman
+e
+tie rope to desk
+climb rope
+
+n
+n
+# Together now sees the copper sheet inside the open key machine: cuts the copper key
+push button
+get key
+s
+w
+s
+get bottle
+n
+nw
+get step
+se
+e
+e
+unlock door with key
+e
+n
+w
+# glue the step (Flg5), then fit it into the riser: +30, down to 6th floor
+spread bottle on step
+put step in riser
+
+look
+s
+# holding the revolver (Flg6) keeps Bonzo off when taking the bill in the vault
+get revolver
+n
+w
+w
+s
+s
+e
+n
+get bill
+e
+n
+w
+n
+# vending machine gives a ball of string
+put bill in slot
+s
+e
+e
+s
+get balloon
+n
+n
+n
+inflate balloon
+s
+s
+w
+w
+w
+s
+s
+# balloon (inflated from the tank) tied off (Flg7); step off the ledge: +40
+tie string to balloon
+step on ledge
+
+n
+e
+n
+get yarn
+s
+s
+# knitting machine makes the bathrobe, which is worn on pickup (Flg9)
+feed yarn to machine
+push button
+get bathrobe
+n
+e
+e
+s
+# Adriana's red button: sprinkler destroys the fire ring blocking Tatiana's room
+push button
+
+n
+get key
+s
+w
+w
+w
+# gold key opens the West Hall door north
+unlock door with key
+n
+w
+s
+# robe on (Flg9): +50, down to 4th floor
+climb stairs
+
+n
+# diving tape (Flg10); pump-house button fills the pool
+play vcr
+s
+s
+push button
+n
+e
+dive into pool
+e
+get umbrella
+e
+# umbrella: +60, down to 3rd floor
+step off ledge
+
+w
+w
+w
+n
+e
+get liquid
+# strength lasts 6 turns (Cnt2): rip the 3rd-floor door off before it fades
+drink liquid
+w
+s
+open door
+s
+# the fading-strength message eats this turn's move, so east twice
+e
+e
+# +70, down to 2nd floor
+slide down slide
+
+n
+w
+get glass
+s
+get flute
+# one drop of water expands the compressed palm tree
+put glass in tree
+climb tree
+
+e
+e
+# charms the rope up to the duct; climb down it, then stairs: +80
+play flute
+climb rope
+e
+climb stairs
+n
+# silver key is in the vest inside the clown costume
+open costume
+open vest
+get key
+s
+w
+s
+get rope
+n
+n
+# tightrope tape (Flg12), then rope over the charged panel
+play vcr
+s
+throw rope at hook
+step on rope
+# +90 and WinGame
+unlock door with key

@@ -1,0 +1,819 @@
+
+Loading game...
+
+                   ╔═══════════════════════════════════╗
+                   ║        The Caves of Dyanty        ║
+                   ╟───────────────────────────────────╢
+                   ║    A Science Fiction Adventure    ║
+                   ╟───────────────────────────────────╢
+                   ║  copyright 1993 by Nathan Fritz   ║
+                   ╟───────────────────────────────────╢
+                   ║      dedicated to my family       ║
+                   ║  and J.J., who helped program it  ║
+                   ╚═══════════════════════════════════╝
+                             -- version 1.3 --          
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+At one time, the planet Dyanty had been the home of an incredibly advanced race, but much time has passed since then, and the Dyantians mysteriously disappeared long ago.  All that remains of their fantastic civilization are the ruins of their immense cities.  When Dyanty and its ruins were accidently discovered by a space-going trader, it created quite a stir on Earth.  A team of archaeologists was immediately sent to Dyanty to set to work recovering all that remained in the colossal cities of the ancient Dyantians.  However, when, after five years, the scientists were forced by a lack of funding to cease their investigations, the planet Dyanty was again abandoned.
+
+    Recently, the exploration of Dyanty has been rekindled by independent
+archaeologists who, with their own funding, have again begun to investigate
+the abandoned cities of Dyanty.  You are one of these archaeologists.  Lately,
+you have been searching the ruins of what seems to have been the center of the
+Dyantian society for relics that might have been overlooked by the members of
+the original investigative team.  Your luck had not been good until yesterday,
+when you discovered a small switch hidden behind a hulking statue made of some
+indetermineable material.  Upon closer examination, you discover that near the
+switch, in the wall, the faint outline of a doorway could be seen.  Impul-
+sively, you pressed the switch and in response, the panel covering the door
+slowly slid sideways, revealing a dimly lit cavern.  You decided to return the
+next day to explore the cavern.  The day has come.  You press the switch and
+quickly jump through the opening before the panel again closes.  You are now
+within the caves of Dyanty!
+          --- HIT ANY KEY ---
+
+[ Hallway inside panel                                    Score: 0  Moves: 0 ]
+You are standing inside a well-lit hallway.  It extends in only one direction,
+and that one direction is north.  You can see what looks like a large room in
+the distance in that direction.
+   A small switch is imbedded in the wall here.
+   The entry panel to this cave system can be seen behind you
+   There is a large metal plaque mounted on the wall here
+
+> 
+
+> n
+[ Fork in hallway                                         Score: 0  Moves: 1 ]
+The hallway forks here continuing northward and also branching off into a small room to your east.  You can faintly see the panel to the south.  A ceiling plate illuminates this room.
+
+> e
+[ Storage room                                           Score: 10  Moves: 2 ]
+You have discovered a small storage room.  Empty shelves line the walls, and a
+small cabinet is mounted on the eastern wall.  The only exit is to the west.
+   A large laser blaster lies here
+
+> get blaster
+[ Storage room                                           Score: 10  Moves: 3 ]
+You pick up the laser blaster.
+
+> open cabinet
+[ Storage room                                           Score: 20  Moves: 4 ]
+You have opened the cabinet.
+Inside, you see the following:
+   There is a small remote control here (Inside small cabinet)
+
+> get remote
+[ Storage room                                           Score: 20  Moves: 5 ]
+You pick up the remote control.
+
+> w
+[ Fork in hallway                                        Score: 20  Moves: 6 ]
+The hallway forks here continuing northward and also branching off into a small room to your east.  You can faintly see the panel to the south.  A ceiling plate illuminates this room.
+
+> n
+[ South hallway                                          Score: 30  Moves: 7 ]
+The hallway you are standing in continues northward into a large room and
+southward toward the entry panel to the cave complex.  There is nothing
+remarkable at all about this hallway.
+   A menacing defense robot blocks furthur passage northward.
+
+> push control
+[ South hallway                                          Score: 30  Moves: 8 ]
+As you push the button on the remote control, the defense robot suddenly stops moving.  It slowly begins to glow, then suddenly disappears.  Apparently, that remote contol triggered its self-destruct mechanism.  You can now continue travel northward without being stopped.
+
+> n
+[ Central hub                                            Score: 30  Moves: 9 ]
+You have entered a large room with passages leading every direction except
+north, where a large panel is mounted in the wall.  The ceiling lights are
+extremely bright in this room.
+   There is a mysterious pedestal in the center of this room
+
+> w
+[ West hallway                                          Score: 30  Moves: 10 ]
+The hallway you are in is identical to the ones you saw after entering through the entry panel.  This hallway extends from east to west with exits in each end.
+
+> w
+[ Fountain room                                         Score: 30  Moves: 11 ]
+You are standing in a large room, near a beautiful fountain.  The fountain,
+even after countless years without maintenance, still bubbles water slowly
+into a small pool at its base.  Exits lead east and southwest.
+   A water fountain adorns the center of this room
+
+> sw
+[ Library                                               Score: 50  Moves: 12 ]
+The walls of this small library are hidden by massive shelves.  You glance
+around at the shelves and see that they are mainly empty.  You see exits to
+the northeast, southeast, and east.
+   There is a map of Dyanty here.
+   The walls of the library are lined with ceiling high bookshelves.
+   There is a book here
+
+> get map
+[ Library                                               Score: 50  Moves: 13 ]
+You pick up the dyanty map.
+
+> get book
+[ Library                                               Score: 50  Moves: 14 ]
+You pick up the large book.
+
+> n
+[ Hidden room                                           Score: 80  Moves: 15 ]
+Behind the holographic wall, you find a small room.  Again, the exit to this
+room is hidden, but you can see the glimmer of the holographic projection
+better, and know that the exit is to your south.
+   There is a red keycard here
+
+> get keycard
+[ Hidden room                                           Score: 80  Moves: 16 ]
+You pick up the red keycard.
+
+> s
+[ Library                                               Score: 80  Moves: 17 ]
+The walls of this small library are hidden by massive shelves.  You glance
+around at the shelves and see that they are mainly empty.  You see exits to
+the northeast, southeast, and east.
+   The walls of the library are lined with ceiling high bookshelves.
+
+> e
+[ Dining area                                           Score: 90  Moves: 18 ]
+Even unusual aliens must have to eat, or so you assume as you look around this
+small dining area.  A small table extends from the northern wall into the
+center of the room.  A large machine stands near the table.  There are
+doorways in the eastern, southern, and western walls of this room.
+   A small crowbar is lying here ( on table )
+   A large food server is sitting against the north wall
+
+> get crowbar
+[ Dining area                                           Score: 90  Moves: 19 ]
+You pick up the small crowbar.
+
+> s
+[ Recreation area                                       Score: 90  Moves: 20 ]
+This large room seems to have been the center of the social life of the few
+Dyantians that lived in this underground complex.  A large table is in the
+center of this room, possibly used for playing games.  There are many exits
+from this room:  northward, northeastward, southward, southwestward, westward,
+and northwestward.  To the east, a large door is mounted in the wall.
+   A large table sits in the center of the room
+   A large door is visible to the east
+
+> unlock door with keycard
+[ Recreation area                                      Score: 110  Moves: 21 ]
+As you insert the red keycard into the large door's slot, You hear a loud click.  You jump backwards quickly as the door slowly swings open, revealing a walk in safe to the east.
+
+> e
+[ Safe                                                 Score: 110  Moves: 22 ]
+You are in a walk in safe.  The enterance is behind you, to the west.  The
+walls of this safe are made of thick metal.  Anything in this room would be
+very, very safe!
+   A large box hovers mysteriously in the center of the room.
+
+> open box
+[ Safe                                                 Score: 130  Moves: 23 ]
+You have opened the box.
+Inside, you see the following:
+   The red cube is here ( in the hovering box )
+
+> get cube
+[ Safe                                                 Score: 130  Moves: 24 ]
+You pick up the red cube.
+
+> w
+[ Recreation area                                      Score: 130  Moves: 25 ]
+This large room seems to have been the center of the social life of the few
+Dyantians that lived in this underground complex.  A large table is in the
+center of this room, possibly used for playing games.  There are many exits
+from this room:  northward, northeastward, southward, southwestward, westward,
+and northwestward.  To the east, a large door is mounted in the wall.
+   A large table sits in the center of the room
+   A large door is open, revealing a room to the east
+
+> w
+[ Bedroom                                              Score: 140  Moves: 26 ]
+The small bedroom you just entered is primarily bare, but you see a large bed
+in the center of the room.  The only exit is to the east, back into the
+recreation area.
+   There is a suit of reflective armor here
+
+> get armor
+[ Bedroom                                              Score: 140  Moves: 27 ]
+You pick up the reflective armor.
+
+> wear armor
+[ Bedroom                                              Score: 140  Moves: 28 ]
+You put on the armor.
+
+> e
+[ Recreation area                                      Score: 140  Moves: 29 ]
+This large room seems to have been the center of the social life of the few
+Dyantians that lived in this underground complex.  A large table is in the
+center of this room, possibly used for playing games.  There are many exits
+from this room:  northward, northeastward, southward, southwestward, westward,
+and northwestward.  To the east, a large door is mounted in the wall.
+   A large table sits in the center of the room
+   A large door is open, revealing a room to the east
+
+> sw
+[ Bedroom                                              Score: 150  Moves: 30 ]
+The size of this bedroom causes you to think that it must have belonged to an
+important personage.  There is even a WATERBED here!  To the northeast you can
+see the recreation area.
+   A Dyantian coin lies here
+
+> get coin
+[ Bedroom                                              Score: 150  Moves: 31 ]
+You pick up the dyantian coin.
+
+> ne
+[ Recreation area                                      Score: 150  Moves: 32 ]
+This large room seems to have been the center of the social life of the few
+Dyantians that lived in this underground complex.  A large table is in the
+center of this room, possibly used for playing games.  There are many exits
+from this room:  northward, northeastward, southward, southwestward, westward,
+and northwestward.  To the east, a large door is mounted in the wall.
+   A large table sits in the center of the room
+   A large door is open, revealing a room to the east
+
+> s
+[ Bedroom                                              Score: 150  Moves: 33 ]
+This small bedroom is furnished with only a small bed and a three-drawer
+dresser.  To your north, you can see the recreation area through a doorway.
+   A wooden dresser sits against the wall.  It has three drawers.
+
+> open middle drawer
+[ Bedroom                                              Score: 170  Moves: 34 ]
+You have opened the drawer.
+Inside, you see the following:
+   A blue keycard lies here ( in the middle drawer )
+
+> get blue keycard
+[ Bedroom                                              Score: 170  Moves: 35 ]
+You pick up the blue keycard.
+
+> n
+[ Recreation area                                      Score: 170  Moves: 36 ]
+This large room seems to have been the center of the social life of the few
+Dyantians that lived in this underground complex.  A large table is in the
+center of this room, possibly used for playing games.  There are many exits
+from this room:  northward, northeastward, southward, southwestward, westward,
+and northwestward.  To the east, a large door is mounted in the wall.
+   A large table sits in the center of the room
+   A large door is open, revealing a room to the east
+
+> nw
+[ Library                                              Score: 170  Moves: 37 ]
+The walls of this small library are hidden by massive shelves.  You glance
+around at the shelves and see that they are mainly empty.  You see exits to
+the northeast, southeast, and east.
+   The walls of the library are lined with ceiling high bookshelves.
+
+> ne
+[ Fountain room                                        Score: 170  Moves: 38 ]
+You are standing in a large room, near a beautiful fountain.  The fountain,
+even after countless years without maintenance, still bubbles water slowly
+into a small pool at its base.  Exits lead east and southwest.
+   A water fountain adorns the center of this room
+
+> drop coin in fountain
+[ Fountain room                                        Score: 190  Moves: 39 ]
+You toss the dyantian coin into the water.  When it lands in the water, it sends out a pattern of ripples.  At the same instant, a portion of the northwestern corner of the room opens revealing a passage.  You pick your coin up again.
+
+> nw
+[ Narrow passage                                       Score: 190  Moves: 40 ]
+The passage narrows here, leading northward into a small hallway and back southeastward to the fountain.
+
+> n
+[ Dim hallway                                          Score: 190  Moves: 41 ]
+As you examine your surroundings, you notice how particularly gloomy this room is.  Shadows cover most of the walls, and are especially dark in the northeast corner of the room.  The hallway leads northward into a small storage area and southward into a bend in the pasageway.
+
+> push switch
+[ Hidden alcove                                        Score: 190  Moves: 42 ]
+As you push the switch, a small opening appears in the northeastern corner of the room.  You jump through it as soon as it is large enough.
+
+This small alcove is accessible only through the secret panel you entered
+through.  The room appears to have been built for the express purpose of
+protecting something.  You wonder what that something is.
+   A glass box lies on the ground
+   A small floor switch can be seen in the southwestern corner of the room.
+
+> open box
+[ Hidden alcove                                        Score: 210  Moves: 43 ]
+You have opened the box.
+Inside, you see the following:
+   There is a mysterious yellow cube here ( in glass box on the g)
+
+> get yellow cube
+[ Hidden alcove                                        Score: 210  Moves: 44 ]
+You pick up the yellow cube.
+
+> push switch
+[ Dim hallway                                          Score: 210  Moves: 45 ]
+As you push the switch, a small opening appears in the northeastern corner of the room.  You jump through it as soon as it is large enough.
+
+As you examine your surroundings, you notice how particularly gloomy this room is.  Shadows cover most of the walls, and are especially dark in the northeast corner of the room.  The hallway leads northward into a small storage area and southward into a bend in the pasageway.
+
+> n
+[ Storage Area                                         Score: 210  Moves: 46 ]
+You are standing in a dimly lit storage area.  The walls are covered with
+shelves, which have been unocupied for centuries but contian no dust.  There
+is nothing on the shelves, so you lose interest in them.  The only exit is
+southward into a dark hallway.
+   There is a heavy chest in the center of the room
+
+> open chest
+[ Storage Area                                         Score: 220  Moves: 47 ]
+You have opened the chest.
+Inside, you see the following:
+   There is a radiation suit here ( in the chest )
+
+> get suit
+[ Storage Area                                         Score: 220  Moves: 48 ]
+You pick up the radiation suit.
+
+> s
+[ Dim hallway                                          Score: 220  Moves: 49 ]
+As you examine your surroundings, you notice how particularly gloomy this room is.  Shadows cover most of the walls, and are especially dark in the northeast corner of the room.  The hallway leads northward into a small storage area and southward into a bend in the pasageway.
+
+> s
+[ Narrow passage                                       Score: 220  Moves: 50 ]
+The passage narrows here, leading northward into a small hallway and back southeastward to the fountain.
+
+> se
+[ Fountain room                                        Score: 220  Moves: 51 ]
+You are standing in a large room, near a beautiful fountain.  The fountain,
+even after countless years without maintenance, still bubbles water slowly
+into a small pool at its base.  Exits lead east and southwest.
+   A water fountain adorns the center of this room
+   A secret passage is visible to the northwest
+
+> e
+[ West hallway                                         Score: 220  Moves: 52 ]
+The hallway you are in is identical to the ones you saw after entering through the entry panel.  This hallway extends from east to west with exits in each end.
+
+> e
+[ Central hub                                          Score: 220  Moves: 53 ]
+You have entered a large room with passages leading every direction except
+north, where a large panel is mounted in the wall.  The ceiling lights are
+extremely bright in this room.
+   There is a mysterious pedestal in the center of this room
+
+> se
+[ Southeast hallway                                    Score: 220  Moves: 54 ]
+This hallway turns and heads eastward into a small room.  The air here seems very dry, but you cannot explain why.  To your northwest the central hub can be seen.
+
+> e
+[ Laser beam room                                      Score: 230  Moves: 55 ]
+As you step into this room, you see that the floor is covered with a tight grid of laser beams, but luckily, the reflective suit you are wearing reflects the beams and you are perfectly safe.
+
+The exits from this strange "laser" room are to the west and southeast.
+
+> se
+[ Office                                               Score: 230  Moves: 56 ]
+A small desk can be seen in the corner of this room.  Beyond that single piece
+of furniture, this room is bare.  Doors are mounted in the south, west, and
+northwest walls of this room.
+   A large desk is situated in the northeastern corner of this room
+
+> open drawer
+[ Office                                               Score: 240  Moves: 57 ]
+You have opened the drawer.
+Inside, you see the following:
+   You notice a small magnet here (Inside desk drawer)
+
+> get magnet
+[ Office                                               Score: 240  Moves: 58 ]
+You pick up the small magnet.
+
+> w
+[ Command room                                         Score: 240  Moves: 59 ]
+This room appears to be some form of command room.  A map of the complex is
+mounted on the west wall, and a large computer rests on a desk in the corner
+of the room.  You see exits to the office to the east and to a small
+monitoring room to the south.  In the northeast corner of the room, a thick
+security door can be seen.
+   A large blue door is visible to the northeast
+   There is a large computer here
+
+> unlock door with blue keycard
+[ Command room                                         Score: 260  Moves: 60 ]
+As you insert the blue keycard into the large door's slot, You hear a loud click.  You jump backwards quickly as the door slowly swings open, revealing a small room to the northeast.
+
+> ne
+[ Weapon storage room                                  Score: 260  Moves: 61 ]
+Behind the huge safe door, you find a room full of weapons shelves.  However,
+the shelves are bare.  Not a single gun is to be seen.  The doorway is to the
+southwest.
+   A large glass box rests in the center of this room
+
+> open box
+[ Weapon storage room                                  Score: 270  Moves: 62 ]
+You have opened the box.
+Inside, you see the following:
+   A small white cube can be seen here
+
+> get white cube
+[ Weapon storage room                                  Score: 270  Moves: 63 ]
+You pick up the white cube.
+
+> sw
+[ Command room                                         Score: 270  Moves: 64 ]
+This room appears to be some form of command room.  A map of the complex is
+mounted on the west wall, and a large computer rests on a desk in the corner
+of the room.  You see exits to the office to the east and to a small
+monitoring room to the south.  In the northeast corner of the room, a thick
+security door can be seen.
+   A large open door reveals a room to the northeast
+   There is a large computer here
+
+> e
+[ Office                                               Score: 270  Moves: 65 ]
+A small desk can be seen in the corner of this room.  Beyond that single piece
+of furniture, this room is bare.  Doors are mounted in the south, west, and
+northwest walls of this room.
+   A large desk is situated in the northeastern corner of this room
+
+> nw
+[ Laser beam room                                      Score: 280  Moves: 66 ]
+As you step into this room, you see that the floor is covered with a tight grid of laser beams, but luckily, the reflective suit you are wearing reflects the beams and you are perfectly safe.
+
+The exits from this strange "laser" room are to the west and southeast.
+
+> w
+[ Southeast hallway                                    Score: 280  Moves: 67 ]
+This hallway turns and heads eastward into a small room.  The air here seems very dry, but you cannot explain why.  To your northwest the central hub can be seen.
+
+> nw
+[ Central hub                                          Score: 280  Moves: 68 ]
+You have entered a large room with passages leading every direction except
+north, where a large panel is mounted in the wall.  The ceiling lights are
+extremely bright in this room.
+   There is a mysterious pedestal in the center of this room
+
+> ne
+[ Northeast hallway                                    Score: 280  Moves: 69 ]
+This empty hallway continues northeastward toward a small room.  To the southwest you can see the central hub.
+
+> ne
+[ Emergency station                                    Score: 290  Moves: 70 ]
+This room was apparently designed to be a base of operations in the case of an
+emergency.  However, all of the emergency supplies seem to have been removed.
+There are two exits from this room.  One is to the north; the other leads
+south westward into a hallway.
+   A small atomic flashlight is lying on the ground here
+
+> get flashlight
+[ Emergency station                                    Score: 290  Moves: 71 ]
+You pick up the atomic flashlight.
+
+> sw
+[ Northeast hallway                                    Score: 290  Moves: 72 ]
+This empty hallway continues northeastward toward a small room.  To the southwest you can see the central hub.
+
+> sw
+[ Central hub                                          Score: 290  Moves: 73 ]
+You have entered a large room with passages leading every direction except
+north, where a large panel is mounted in the wall.  The ceiling lights are
+extremely bright in this room.
+   There is a mysterious pedestal in the center of this room
+
+> nw
+[ Northwest hallway                                    Score: 290  Moves: 74 ]
+You are standing in an extremely empty hallway which leads westward and southeastward.  There is absolutely nothing of interest here.  (Get out of this room quick before you die of boredom!)
+
+> w
+[ Water station                                        Score: 300  Moves: 75 ]
+You have entered the Dyanty complex's water station.  Or, at least, that is
+what you think the pumps and pipes that fill this large room are for.  You can
+see a single exit to the east.
+   A large metal grate is set into the floor
+   There is a small expandable ladder here
+
+> pry grate
+[ Water station                                        Score: 310  Moves: 76 ]
+As you use the crowbar to pry the grate out of its slot, the grate twists and falls downward into the abyss.  You notice a rope leading downward into the hole.
+
+> get ladder
+[ Water station                                        Score: 310  Moves: 77 ]
+You pick up the expandable ladder.
+
+> d
+[ Under grate                                          Score: 330  Moves: 78 ]
+Yuck!  You have discovered the sewer complex of the Dyanty complex.  The
+tunnel you have climbed down into seems to extend northeastward.  You also see
+a hole in the eastern wall.  The sound of rushing water comes from the hole.
+You peer into the darkness inside the hole, but try as you might, you cannot
+see anything.
+   There is a pair of rubber gloves lying on the ground here
+   A tall, hulking, laser-equipped maintenance robot stands before you
+
+> throw magnet at robot
+[ Under grate                                          Score: 340  Moves: 79 ]
+When the magnet comes into contact with the maintenance robots body, it becomes firmly affixed to the robots metal frame.  The effects of the magnetic field can clearly be seen as the robot turns its laser, cutting equipment on itself and incinerates itself.  You are now free to move without fear.
+
+> get gloves
+[ Under grate                                          Score: 340  Moves: 80 ]
+You pick up the rubber gloves.
+
+> ne
+[ Sewage system                                        Score: 340  Moves: 81 ]
+The underground sewage pipe in which you have been walking shrinks here,
+preventing you from traveling any further.  You must turn back southwest.
+The smell here is slightly stronger than it was in the room under the water
+station.
+   A large glass box hangs from the ceiling of this room.
+
+> open box
+[ Sewage system                                        Score: 360  Moves: 82 ]
+You have opened the box.
+Inside, you see the following:
+   The green cube is here ( in the hanging box )
+
+> get green cube
+[ Sewage system                                        Score: 360  Moves: 83 ]
+You pick up the green cube.
+
+> sw
+[ Under grate                                          Score: 360  Moves: 84 ]
+Yuck!  You have discovered the sewer complex of the Dyanty complex.  The tunnel you have climbed down into seems to extend northeastward.  You also see a hole in the eastern wall.  The sound of rushing water comes from the hole. You peer into the darkness inside the hole, but try as you might, you cannot see anything.
+
+> u
+[ Water station                                        Score: 360  Moves: 85 ]
+You have entered the Dyanty complex's water station.  Or, at least, that is
+what you think the pumps and pipes that fill this large room are for.  You can
+see a single exit to the east.
+   A rope hangs down into a dark hole here
+
+> e
+[ Northwest hallway                                    Score: 360  Moves: 86 ]
+You are standing in an extremely empty hallway which leads westward and southeastward.  There is absolutely nothing of interest here.  (Get out of this room quick before you die of boredom!)
+
+> se
+[ Central hub                                          Score: 360  Moves: 87 ]
+You have entered a large room with passages leading every direction except
+north, where a large panel is mounted in the wall.  The ceiling lights are
+extremely bright in this room.
+   There is a mysterious pedestal in the center of this room
+
+> e
+[ East hallway                                         Score: 360  Moves: 88 ]
+As you look around at your surroundings, you see that you have entered another hallway.  It extends from the central hub in the west to another small room to the east.
+
+> e
+[ Biology lab                                          Score: 370  Moves: 89 ]
+The biology lab you have entered has become overgrown with mold that was
+left in the cultures many years ago.  Exits are to the north, east, and west.
+   A huge multi-colored slime creature squirms toward you
+
+> fire creature
+[ Biology lab                                          Score: 380  Moves: 90 ]
+The laser blaster fires a long stream of concentrated energy at the slime monster.  Quickly, the slime monster is engulfed in a luminescent glow.  There is a brilliant flash and the monster disappears.
+
+> n
+[ Space research lab                                   Score: 390  Moves: 91 ]
+You have entered a small laboratory devoted to the research of outer space.
+All of the portable equipment has been removed, so all that remains is too
+large for you to carry, and too confusing for you to understand.  To the east
+you can see a small chemistry laboratory, and a doorway leads south into the
+biology lab.
+   You see a small star map here
+   There is a dark hole in the ceiling
+
+> pull ladder
+[ Space research lab                                   Score: 400  Moves: 92 ]
+As you pull the string, the ladder begins to unfold.  You quickly move it so that its top extends through the hole in the ceiling.  You can now travel upward, but you must leave the ladder here, since there is no way to fold it up again, and it is too large to carry.
+
+> u
+[ Telescope room                                       Score: 390  Moves: 93 ]
+You have climbed into a small room.  A large telescope is mounted on a
+platform in the center of the room.  It is pointed out of a small window
+toward the sky.  The ladder still extends through the hole in the floor.
+   There is a black box that seems to pull in the surrounding light here
+   A large telescope rests here
+
+> open box
+[ Telescope room                                       Score: 410  Moves: 94 ]
+You have opened the box.
+Inside, you see the following:
+   A black cube can be seen here
+
+> get black cube
+[ Telescope room                                       Score: 410  Moves: 95 ]
+You pick up the black cube.
+
+> d
+[ Space research lab                                   Score: 420  Moves: 96 ]
+You have entered a small laboratory devoted to the research of outer space.
+All of the portable equipment has been removed, so all that remains is too
+large for you to carry, and too confusing for you to understand.  To the east
+you can see a small chemistry laboratory, and a doorway leads south into the
+biology lab.
+   The expandable ladder extends upward into the hole
+   You see a small star map here
+   There is a dark hole in the ceiling
+
+> s
+[ Biology lab                                          Score: 410  Moves: 97 ]
+The biology lab you have entered has become overgrown with mold that was left in the cultures many years ago.  Exits are to the north, east, and west.
+
+> e
+[ Geology station                                      Score: 420  Moves: 98 ]
+Whoever the dyantians were, they really were interested in rocks.  As you look
+around this geology laboratory, you observe rocks of all colors and sizes.
+None of the rocks interest you, however.  A chemistry lab is through the north
+doorway, and you can see the biology lab to the west.
+   A small geiger counter can be found here
+
+> get counter
+[ Geology station                                      Score: 420  Moves: 99 ]
+You pick up the geiger counter.
+
+> w
+[ Biology lab                                         Score: 420  Moves: 100 ]
+The biology lab you have entered has become overgrown with mold that was left in the cultures many years ago.  Exits are to the north, east, and west.
+
+> w
+[ East hallway                                        Score: 420  Moves: 101 ]
+As you look around at your surroundings, you see that you have entered another hallway.  It extends from the central hub in the west to another small room to the east.
+
+> w
+[ Central hub                                         Score: 420  Moves: 102 ]
+You have entered a large room with passages leading every direction except
+north, where a large panel is mounted in the wall.  The ceiling lights are
+extremely bright in this room.
+   There is a mysterious pedestal in the center of this room
+
+> ne
+[ Northeast hallway                                   Score: 420  Moves: 103 ]
+This empty hallway continues northeastward toward a small room.  To the southwest you can see the central hub.
+
+> ne
+[ Emergency station                                   Score: 420  Moves: 104 ]
+This room was apparently designed to be a base of operations in the case of an emergency.  However, all of the emergency supplies seem to have been removed. There are two exits from this room.  One is to the north; the other leads south westward into a hallway.
+
+> n
+[ Power station                                       Score: 420  Moves: 105 ]
+Complex machinery covers the northern wall.  Not being an electrical scientist,
+you can only guess that it controls the dispersal of electricity throughout the
+underground complex, but you are not sure.  You can see doorways to the east,
+south, and west.
+   A deadly power leak extends across the western doorway.
+
+> e
+[ Electrical supply room                              Score: 430  Moves: 106 ]
+This seems to be a small supply room for the electrical station.  The only way
+out of this room is through the western enterance.
+   A piece of steel cable lies on the ground here.
+
+> get cable
+[ Electrical supply room                              Score: 430  Moves: 107 ]
+You pick up the steel cable.
+
+> w
+[ Power station                                       Score: 430  Moves: 108 ]
+Complex machinery covers the northern wall.  Not being an electrical scientist,
+you can only guess that it controls the dispersal of electricity throughout the
+underground complex, but you are not sure.  You can see doorways to the east,
+south, and west.
+   A deadly power leak extends across the western doorway.
+
+> wear gloves
+[ Power station                                       Score: 430  Moves: 109 ]
+You put on the gloves.
+
+> fix broken cable
+[ Power station                                       Score: 440  Moves: 110 ]
+You hold the small portion of cable up to the broken cable, and as you do so, the cables melt together, forming a tight bond and returning the cable to almos new condition.  The power leak is also gone now.
+
+> w
+[ Engineering area                                    Score: 440  Moves: 111 ]
+The geiger counter is beeping loudly!
+
+You can't go that way.
+
+This large cavern is filled with complex machinery.  Each component has an important part in the operation of the cave complex.  You explore for a while, then, losing interest, return to the center of the room.  You notice exits to the south and east.
+
+> wear suit
+[ Engineering area                                    Score: 440  Moves: 112 ]
+You put on the suit.
+
+> s
+[ Power generator room                                Score: 450  Moves: 113 ]
+Though this room has been flooded with radioactivity for hundreds of years, you are protected by the radiation suit.  However, you realize that it would not be wise to stay in this room for overly long.
+
+The majority of this room is filled with a humongous power generator.
+However, something is terribly wrong with the generator and, though it is
+still producing electricity, radiation is leaking into this room.  You decide
+that it would be unwise to stay in this room for very long.
+   A glowing box rests on the floor of this room
+
+> open box
+[ Power generator room                                Score: 470  Moves: 114 ]
+You have opened the box.
+Inside, you see the following:
+   A blue cube can be seen here ( in the glowing box )
+
+> get blue cube
+[ Power generator room                                Score: 470  Moves: 115 ]
+You pick up the blue cube.
+
+> n
+[ Engineering area                                    Score: 470  Moves: 116 ]
+The geiger counter is beeping loudly!
+
+You can't go that way.
+
+This large cavern is filled with complex machinery.  Each component has an important part in the operation of the cave complex.  You explore for a while, then, losing interest, return to the center of the room.  You notice exits to the south and east.
+
+> e
+[ Power station                                       Score: 470  Moves: 117 ]
+Complex machinery covers the northern wall.  Not being an electrical scientist, you can only guess that it controls the dispersal of electricity throughout the underground complex, but you are not sure.  You can see doorways to the east, south, and west.
+
+> s
+[ Emergency station                                   Score: 470  Moves: 118 ]
+This room was apparently designed to be a base of operations in the case of an emergency.  However, all of the emergency supplies seem to have been removed. There are two exits from this room.  One is to the north; the other leads south westward into a hallway.
+
+> sw
+[ Northeast hallway                                   Score: 470  Moves: 119 ]
+This empty hallway continues northeastward toward a small room.  To the southwest you can see the central hub.
+
+> sw
+[ Central hub                                         Score: 470  Moves: 120 ]
+You have entered a large room with passages leading every direction except
+north, where a large panel is mounted in the wall.  The ceiling lights are
+extremely bright in this room.
+   There is a mysterious pedestal in the center of this room
+
+> put red cube in pedestal
+[ Central hub                                         Score: 470  Moves: 121 ]
+You place the cube in the pedestal.
+
+> put yellow cube in pedestal
+[ Central hub                                         Score: 470  Moves: 122 ]
+You place the cube in the pedestal.
+
+> put white cube in pedestal
+[ Central hub                                         Score: 470  Moves: 123 ]
+You place the cube in the pedestal.
+
+> put green cube in pedestal
+[ Central hub                                         Score: 470  Moves: 124 ]
+You place the cube in the pedestal.
+
+> put black cube in pedestal
+[ Central hub                                         Score: 470  Moves: 125 ]
+You place the cube in the pedestal.
+
+> put blue cube in pedestal
+[ Central hub                                         Score: 470  Moves: 126 ]
+You place the cube in the pedestal.
+
+> look
+[ Central hub                                         Score: 520  Moves: 127 ]
+When you have placed the last cube into the pedestal, a large panel slides into the north wall, revealing a large room.
+
+You have entered a large room with passages leading every direction except
+north, where a large panel is mounted in the wall.  The ceiling lights are
+extremely bright in this room.
+   There is a mysterious pedestal in the center of this room
+      There is a mysterious yellow cube here
+      The green cube is here
+      The red cube is here
+      A blue cube can be seen here
+      A black cube can be seen here
+      A small white cube can be seen here
+   A secret doorway has been revealed to the north
+
+> n
+[ Records room                                        Score: 490  Moves: 128 ]
+You have discovered a room that is filled to the brim with valuable Dyantian
+history records.  The large room is packed with neatly arranged shelves.
+Behind a shelf near the north wall, you see the edge of an open doorway.  The
+only other exit leads south back into the central hub.
+   The walls are lined with shelves covered with Dyanty historical records
+
+> get records
+[ Records room                                        Score: 490  Moves: 129 ]
+There are far too many records in this room for you take them all.  You glace around, and choose several that interest you.
+
+> n
+[ Hallway                                             Score: 490  Moves: 130 ]
+Sunlight is shining in through the open doorway at the northern end of this small hallway.  To the north is the passageway back into the records room.
+
+> n
+[ Outside!                                            Score: 510  Moves: 130 ]
+You've done it!  You have escaped the caves of Dyanty, and with the arcaeological treasures you found, you will become famous, possibly even rich! You look around and see the sun of this alien world which is now much less frightening, although it still is quite mysterious.  It will be a good life from here on!  (In other words, you live happily ever after!)
+
+***** You have won! *****
+
+Your score is 510 (out of 440 possible). You have visited 42 locations (out of 47 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

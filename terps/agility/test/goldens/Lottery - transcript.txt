@@ -1,0 +1,338 @@
+
+Loading game...
+
+                          L O T T E R Y
+
+    The test version for the new GAGSEDIT program by E. L. Cheney
+
+               WRITTEN: December, 1985 for Mark Welsh
+                   USING GAG_EDIT.EXE by EV CHENEY
+                      & editgame.com BY M. WELSH
+
+                               -oOo-
+                                 *
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+                                     *
+You have fallen asleep at your computer. You are dreaming of winning the
+California Lottery and visions of thousands of dollars dance through your
+head. All for a $1.00 investment .... But you are NOT a winner! No, You
+have blown the rent money AND the grocery money for a month and have only
+come up with 1 $5.00 winner .    Suddenly the computer clicks to life ..
+          The screen brightens ......
+             The beeper beeps once ....
+                ... and the following is displayed .....
+                               *
+          --- HIT ANY KEY ---
+
+[ A dark, foreboding alley                                Score: 0  Moves: 0 ]
+You are in a dark, wet, dirty alley. The brick walls of the adjacent buildings are slimy with mold and old garbage and the stink is awful. Garbage litters the pavement and overflows from the cans and boxes.
+
+> e
+[ A brightly lit street                                   Score: 1  Moves: 1 ]
+You find yourself on a street lit by many neon signs proclaiming marvelous
+sights, lustful adventures and titilating shows.  There are many shops,
+sailers and hookers parading about. The Alley is to the West while the
+street itself continues North and South.
+     A wooden sign is standing here. It is bolted to the wall.
+     A pretty Hooker leans against a lamp post
+
+> n
+[ A brightly lit street                                   Score: 0  Moves: 2 ]
+The street continues North and South. To the West is a Tobaccanist's shop while to the East is a Brownstone with a red porch light burning.
+
+> w
+[ Smoke shop                                              Score: 7  Moves: 3 ]
+You are inside a heavily scented tobacco shop. You immediately suspect that
+more than tobacco is sold here.  The proprietor has told you that the lottery
+ticket costs $1.00 and you pay the man the money to keep him from suspecting
+that you may be here on other business.
+     The is a smelly cigar sitting on the counter
+     A California lottery ticket is here.
+
+> get ticket
+[ Smoke shop                                              Score: 7  Moves: 4 ]
+You pick up the lottery ticket.
+
+> e
+[ A brightly lit street                                   Score: 7  Moves: 5 ]
+The street continues North and South. To the West is a Tobaccanist's shop while to the East is a Brownstone with a red porch light burning.
+
+> n
+[ road block                                             Score: 17  Moves: 6 ]
+You have encountered a road block. Nothing and no one may pass as police
+are guarding all but the South exit. It seems there is a Parade of many
+strange San Francisco inhabitants in progress.  As the police fear a riot
+may ensue, you are not allowed to pass.
+     A MONEYCLIP is here
+
+> get moneyclip
+[ road block                                             Score: 17  Moves: 7 ]
+You pick up the shiny moneyclip.
+
+> s
+[ A brightly lit street                                  Score: 17  Moves: 8 ]
+The street continues North and South. To the West is a Tobaccanist's shop while to the East is a Brownstone with a red porch light burning.
+
+> s
+[ A brightly lit street                                  Score: 18  Moves: 9 ]
+You find yourself on a street lit by many neon signs proclaiming marvelous
+sights, lustful adventures and titilating shows.  There are many shops,
+sailers and hookers parading about. The Alley is to the West while the
+street itself continues North and South.
+     A wooden sign is standing here. It is bolted to the wall.
+     A pretty Hooker leans against a lamp post
+
+> s
+[ A brightly lit street.                                Score: 17  Moves: 10 ]
+The street continues North and South. The East side of the street parallels an Old movie theater but the one door here is a metal Firedoor which is securly locked from the other side. To the West a brightly lit sign in the windows tells of women massuses.  It's a massage parlor.
+
+> w
+[ Reception room of Massage                             Score: 17  Moves: 11 ]
+You stand before a desk in the reception room of the Massage parlor. The room is decorated with red striped wall paper, with golden cherubs and pink flowers imprinted thereon. On the whole quite tacky. No one seems to at the reception desk and you can hear the laughter of several women coming from a door in the West wall of the office. To the East is the street.
+
+> w
+[ Massage parlor                                        Score: 28  Moves: 12 ]
+The room is divided up into many small, semi-private cubicles, in some you can
+hear muffled activity. A quick peek behind the curtain reveals the naked flesh
+of both a man and a woman. The woman is giving the man a massage. But none
+like you have ever seen before! You quick draw away before they see or hear you
+and glance about the room. The only way out is back through the door you came
+in by.
+     There is a BART Pass here
+
+> get pass
+[ Massage parlor                                        Score: 28  Moves: 13 ]
+You pick up the bart pass.
+
+> e
+[ Reception room of Massage                             Score: 28  Moves: 14 ]
+You stand before a desk in the reception room of the Massage parlor. The room is decorated with red striped wall paper, with golden cherubs and pink flowers imprinted thereon. On the whole quite tacky. No one seems to at the reception desk and you can hear the laughter of several women coming from a door in the West wall of the office. To the East is the street.
+
+> e
+[ A brightly lit street.                                Score: 28  Moves: 15 ]
+The street continues North and South. The East side of the street parallels an Old movie theater but the one door here is a metal Firedoor which is securly locked from the other side. To the West a brightly lit sign in the windows tells of women massuses.  It's a massage parlor.
+
+> s
+[ A brightly lit street                                 Score: 28  Moves: 16 ]
+You find yourself on a street lit by many neon signs proclaiming marvelous
+sights, lustful adventures and titilating shows. There are many shops,
+sailers and hookers parading about. The Street continues North and South while
+on the West side is a Strip show and on the East side of the street a Dirty
+book store is open for business.  Some rather sleezy people are hanging around
+both of these shops.
+     A piece of an old newspaper blows about.
+
+> e
+[ Book store                                            Score: 29  Moves: 17 ]
+In front of you stretch row upon row of magazines. Each with a different
+photo of a different "sexual" activity on the cover. Behind a glass counter,
+and locked inside, are a number of strange devices made of rubber and
+plastic. On the East wall, a partly open curtain reveals a darkened room.
+The street is West of you. There is a man behind the counter giving you
+a strange look.
+     There is a dirty magazine here
+
+> w
+[ A brightly lit street                                 Score: 29  Moves: 18 ]
+You find yourself on a street lit by many neon signs proclaiming marvelous
+sights, lustful adventures and titilating shows. There are many shops,
+sailers and hookers parading about. The Street continues North and South while
+on the West side is a Strip show and on the East side of the street a Dirty
+book store is open for business.  Some rather sleezy people are hanging around
+both of these shops.
+     A piece of an old newspaper blows about.
+
+> s
+[ Bart station                                          Score: 29  Moves: 19 ]
+You are in a bart station. You may exit North to the street but it will
+cost $1.00
+     There is a BART train at the platform.
+
+> unlock train with pass
+[ Bart station                                          Score: 29  Moves: 20 ]
+You unlock the train with the pass.
+
+> open train
+[ Bart station                                          Score: 30  Moves: 21 ]
+You have opened the train.
+Inside, you see the following:
+     There is a red button inside the door.
+
+> push button
+[ Financial district BART s                             Score: 29  Moves: 22 ]
+The Bart train opens. You step in and the doors close.  The train starts up and travels a considerable distance before coming to a stop. The doors open again, you step out and the doors close again.
+
+You are in another BART station. Stairs climb to the street above
+     A BART train is at the platform
+
+> u
+[ Market street                                         Score: 29  Moves: 23 ]
+You are on Market street. The street goes East to West. South of you is the Federal Reserve Bank and down the stairs is the BART station
+
+> e
+[ Corner Market & Spear                                 Score: 29  Moves: 24 ]
+You are on the corner of Market and Spear streets.
+
+> n
+[ Spear st North                                        Score: 34  Moves: 25 ]
+You are on Spear street. You can see the Embarcadero center but it is
+roped off by police. A shopper went berserk in a sculpture shop and
+has taken prisoners. She is armed with a heavy pocket book and considered
+very dangerous.  From the conversation you overhear, it all started when
+she claimed someone had stolen her credit card!
+     There is a charge card here
+
+> get card
+[ Spear st North                                        Score: 34  Moves: 26 ]
+You pick up the charge card.
+
+> e
+[ Hyatt Regency hotel                                   Score: 45  Moves: 27 ]
+You are in the lobby of the famous San Francisco Hotel, the Hyatt Regency.
+You can see the Bubble elevators going up and down and the Sculpture Fountain
+You also can't afford to stay here as it's too expensive.
+     A Golden Cablecar is here
+
+> get cablecar
+[ Hyatt Regency hotel                                   Score: 45  Moves: 28 ]
+You pick up the golden cablecar.
+
+> s
+[ Market street                                         Score: 48  Moves: 29 ]
+You are standing on Market street, East is the Bay, full of boats, North
+is the Hyatt Regency, South is One Market Plaza and West is an intersection.
+     There is a delicious hot dog here
+     The is some ice cold lemonade here
+     There are some pretzels here
+     There is a hot dog vender here
+
+> get hot dog
+[ Market street                                         Score: 48  Moves: 30 ]
+You pick up the hot dog.
+
+> s
+[ One Market Plaza                                      Score: 48  Moves: 31 ]
+You stand in the Southern Pacific Portion of One Market Plaza.
+North is Market street and South is Mission. East and west of you
+are elevators.
+     There is a security badge here
+     There is an Armed guard here
+
+> get badge
+[ One Market Plaza                                      Score: 48  Moves: 32 ]
+You pick up the security badge.
+
+> e
+[ Elevator                                              Score: 48  Moves: 33 ]
+You are in an elevator. The indicator shows you are the ground floor
+
+> u
+[ elevator                                              Score: 48  Moves: 34 ]
+You are in an elevator. The indicator shows you are on the 4th floor.
+
+> out
+[ elevator lobby                                        Score: 48  Moves: 35 ]
+You are in the 4th floor elevator lobby. East and west are Elevators and South is an office
+
+> s
+[ Ev's Office                                           Score: 68  Moves: 36 ]
+You are in Ev's Office. Ev says, "Hi there, Can I help you?"
+You say something muffled under your breath. Ev says," Well just
+make yourself at home", and goes back to work on his computer.
+     There are computer disks here
+
+> get disks
+[ Ev's Office                                           Score: 68  Moves: 37 ]
+You pick up the computer disks.
+
+> n
+[ elevator lobby                                        Score: 68  Moves: 38 ]
+You are in the 4th floor elevator lobby. East and west are Elevators and South is an office
+
+> e
+[ elevator                                              Score: 68  Moves: 39 ]
+You are in an elevator. The indicator shows you are on the 4th floor.
+
+> d
+[ Elevator                                              Score: 68  Moves: 40 ]
+You are in an elevator. The indicator shows you are the ground floor
+
+> out
+[ One Market Plaza                                      Score: 68  Moves: 41 ]
+You stand in the Southern Pacific Portion of One Market Plaza.
+North is Market street and South is Mission. East and west of you
+are elevators.
+     There is an Armed guard here
+
+> s
+[ Mission street                                        Score: 68  Moves: 42 ]
+You are on mission street which continues East and West. North is One Market Plaza and South is the Post office building
+
+> w
+[ Mission & Spear streets                               Score: 68  Moves: 43 ]
+You are at the corner of Mission and Spear streets. To the East you see One market Plaza and the post office building. Westward you see the Maritime building and the back of the Federal Reserve Bank. There are Overhead wires leading West. North leads back toward Market street and you can't go South as the street is blocked with double parked post office trucks.
+
+> w
+[ Mission St. 100 block                                 Score: 68  Moves: 44 ]
+You are walking along Mission street which continues East and West. North is the back Of a bank and South is the maritime building.  The overhead wires continue East and West and run into a lot more ate the Mission and Main intersection.
+
+> s
+[ Maritime Building                                     Score: 88  Moves: 45 ]
+You have entered the Maritime building. There are many display cases here
+containing ship models. The glass is broken on one of them.
+     A beutiful model ship is here
+
+> get ship
+[ Maritime Building                                     Score: 88  Moves: 46 ]
+You pick up the model ship.
+
+> n
+[ Mission St. 100 block                                 Score: 88  Moves: 47 ]
+You are walking along Mission street which continues East and West. North is the back Of a bank and South is the maritime building.  The overhead wires continue East and West and run into a lot more ate the Mission and Main intersection.
+
+> e
+[ Mission & Spear streets                               Score: 88  Moves: 48 ]
+You are at the corner of Mission and Spear streets. To the East you see One market Plaza and the post office building. Westward you see the Maritime building and the back of the Federal Reserve Bank. There are Overhead wires leading West. North leads back toward Market street and you can't go South as the street is blocked with double parked post office trucks.
+
+> e
+[ Mission street                                        Score: 88  Moves: 49 ]
+You are on mission street which continues East and West. North is One Market Plaza and South is the Post office building
+
+> s
+[ Post Office                                           Score: 89  Moves: 50 ]
+You are in the post office lobby. North is Mission street and in the
+South wall is a door with a large orange "L" in a green box painted
+on it. the door is open but it is quite dark in there.
+     The is a postcard here for you
+
+> get postcard
+[ Post Office                                           Score: 89  Moves: 51 ]
+You pick up the officail postcard.
+
+> s
+[ Distribution Center                                   Score: 89  Moves: 52 ]
+You are in a distribution Center for the California Lottery. There are sacks of mail and bundles of Lotter tickets everywhere. If you don't watch your step you could TRIP AND FALL and perhaps BREAK YOUR NECK! North is the post office lobby and SOUTHEAST is the payoff room!  (Oh BOY!)
+
+> se
+[ Payoff Room                                          Score: 109  Moves: 53 ]
+You have reached the payoff room. A large bundle of money is here for you
+            Y O U    H A V E   W O N   T H E   L O T T E R Y !!!
+                             $$$$$$$$$$$$$$$
+  YOU ARE RICH!              Congratulations            YOU ARE RICH!
+
+                  Select the letter 'Q' to End the game
+
+> q
+[q -> quit]
+
+Are you sure you want to quit?  y
+Your score is 109 (out of 115 possible). You have visited 29 locations (out of 47 in the game)

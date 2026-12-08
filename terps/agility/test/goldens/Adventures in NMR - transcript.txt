@@ -1,0 +1,572 @@
+
+Loading game...
+
+                             Adventures in NMR
+
+                                     by
+
+                              Douglas P. Burum
+
+                          Bruker Instruments, Inc.
+
+                                     .
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You are a junior assistant professor at Forgotten State University.
+
+You are fighting for tenure, but so far you have no students, you have done no research, and in short, it seems hopeless.
+
+Don't despair, today you may be given one last chance!
+
+Good luck!
+
+[Press any key...]
+
+[ Office                                                  Score: 0  Moves: 0 ]
+This is your office.  It is quite small, and crowded with a
+single desk and one extra chair just in case a visitor or student
+should happen to drop by.  The bookshelves contain an untidy
+array of battered books.  The door, to the west, opens onto a
+hallway.
+   There is a rolodex full of telephone numbers on the desk.
+   There is a telephone on the desk
+   There is a scientific journal here. ( on the desk. )
+   There is a tweed coat here. ( on a hook on the door)
+   There is a desk here. ( against the wall )
+
+> open journal
+[ Office                                                  Score: 0  Moves: 1 ]
+You have opened the journal.
+Inside, you see the following:
+   There is a slip of paper here.
+
+> get slip
+[ Office                                                  Score: 0  Moves: 2 ]
+You pick up the paper slip.
+
+> read slip
+[ Office                                                  Score: 0  Moves: 3 ]
+The message informs you that the dean would like to see you as soon as possible in his office.
+
+> get journal
+[ Office                                                  Score: 0  Moves: 4 ]
+You pick up the scientific journal.
+
+> w
+[ East Hall                                               Score: 0  Moves: 5 ]
+This is the east end of a hallway which lies outside your office. There is a stairway leading up to the north.  The hall continues to the west.  You have a natural reluctance to go up the stairs.
+
+> w
+[ West Hall                                               Score: 0  Moves: 6 ]
+The is the west end of a hallway which lies outside your office. There is a door to the north.  The hall continues to the east.  There are some stairs leading down to the south.
+
+> n
+[ Coffee Room                                             Score: 0  Moves: 7 ]
+This is a small coffee room.  There is a table and some chairs
+here, and an old and battered looking coffee maker with some cups
+in the corner.  There is a terrible smell in the room, somewhat
+like burned coffee.
+   There is a coffee pot here. ( on the coffee maker. )
+   There is a toaster oven here. ( next to the coffee )
+   There is a battered, old refrigerator here.
+
+> get toaster
+[ Coffee Room                                             Score: 0  Moves: 8 ]
+You pick up the toaster oven.
+
+> pour pot
+[ Coffee Room                                             Score: 0  Moves: 9 ]
+You pour some coffee from the pot into a plastic cup.  The coffee is dark, and muddy looking.  It smells terrible!
+
+> get cup
+[ Coffee Room                                            Score: 0  Moves: 10 ]
+You pick up the coffee cup.
+
+> get cup
+[ Coffee Room                                            Score: 0  Moves: 11 ]
+You already have the cup.
+
+> s
+[ West Hall                                              Score: 0  Moves: 12 ]
+The is the west end of a hallway which lies outside your office. There is a door to the north.  The hall continues to the east.  There are some stairs leading down to the south.
+
+> e
+[ East Hall                                              Score: 0  Moves: 13 ]
+This is the east end of a hallway which lies outside your office. There is a stairway leading up to the north.  The hall continues to the west.  You have a natural reluctance to go up the stairs.
+
+> n
+[ Dean's Anteroom                                        Score: 0  Moves: 14 ]
+This is the anteroom to the Dean's office.  It is well furnished,
+and contains a secretary's desk.  To the north is the door to the
+Dean's office.
+   The door to the Dean's office appears to be locked.
+   There is an ill-tempered secretary here.
+
+> show slip to secretary
+[ Dean's Anteroom                                       Score: 25  Moves: 15 ]
+You show the message from the dean to the secretary.  She looks annoyed, then worried.  She can't believe what she is seeing. Looking at you with a new sense of respect, she finally opens the door to the Dean's office.
+
+> n
+[ Dean's Office                                         Score: 25  Moves: 16 ]
+This is the Dean's office.  It is very well furnished with wooden
+chairs and desk, and beautiful collections of books on shelves on
+the walls.  The only door to the room is to the south.
+   The Dean appears to be asleep in his chair!
+
+> wake dean
+[ Dean's Office                                         Score: 25  Moves: 17 ]
+You gently shake the Dean.  He awakens immediately, and seems to be in an ugly mood.  Without even giving you a chance to speak, he comes straight to the point:
+
+    "You have been here 6 months already, and what do you have to
+     show for yourself?  I don't see any evidence that your
+     research is going anywhere.  In fact, I'm not even sure that
+     you are carrying out any research whatsoever!
+
+    "I've been reading up lately on NMR spectroscopy, and I'm
+     convinced that we should have an NMR program at FSU.  I'm
+     going to give you one last chance.  Buy a quality NMR
+     spectrometer, have it delivered and installed, find a good
+     sample, and be back here with some quality data within 4
+     months, or you can forget any hope of tenure!"
+
+> s
+[ Dean's Anteroom                                       Score: 25  Moves: 18 ]
+This is the anteroom to the Dean's office.  It is well furnished,
+and contains a secretary's desk.  To the north is the door to the
+Dean's office.
+   There is a friendly secretary here.
+
+> s
+[ East Hall                                             Score: 25  Moves: 19 ]
+This is the east end of a hallway which lies outside your office. There is a stairway leading up to the north.  The hall continues to the west.  You have a natural reluctance to go up the stairs.
+
+> e
+[ Office                                                Score: 25  Moves: 20 ]
+This is your office.  It is quite small, and crowded with a
+single desk and one extra chair just in case a visitor or student
+should happen to drop by.  The bookshelves contain an untidy
+array of battered books.  The door, to the west, opens onto a
+hallway.
+   There is a rolodex full of telephone numbers on the desk.
+   There is a telephone on the desk
+   There is a tweed coat here. ( on a hook on the door)
+   There is a desk here. ( against the wall )
+
+> read rolodex
+[ Office                                                Score: 25  Moves: 21 ]
+You look in your rolodex and find the numbers of several NMR salesmen.  You can't recall how or when you obtained these numbers, but now you are glad you have them.
+
+> call salesman
+[ Office                                                Score: 50  Moves: 22 ]
+Picking up the receiver, you call each of the NMR salesmen in your rolodex.  They all sound very eager to talk to you, and each one promises that he will be right over.  In fact, some of them sound so eager that you wonder if making the calls was such a good idea.
+
+> z
+[z -> wait]
+[ Office                                                Score: 50  Moves: 23 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Office                                                Score: 50  Moves: 24 ]
+Suddenly, someone rushes into the room.  You realize that he must be an NMR salesman.  He immediately begins to talk very rapidly, and although you have trouble understanding everything he says, most of it seems to be about his NMR product line.  As time goes on, you realize that this is very boring, and you start to look for ways to escape.
+
+Time passes...
+
+> z
+[z -> wait]
+[ Office                                                Score: 50  Moves: 25 ]
+The salesman continues to talk without ceasing.  There seems to be no way to get away from him!  Furthermore, he keeps trying to shake your hand.
+
+Time passes...
+
+> give cup to salesman
+[ Office                                                Score: 75  Moves: 26 ]
+The salesman continues to talk without ceasing.  There seems to be no way to get away from him!  Furthermore, he keeps trying to shake your hand.
+
+The NMR salesman gratefully takes the cup of coffee from you. He is so busy talking to you about his product, that he does not pay any attention to the coffee as he drinks it.  Suddenly, he drops the cup and begins to look very ill.  He dashes out of the room without a word and runs out of the building.
+
+> z
+[z -> wait]
+[ Office                                                Score: 75  Moves: 27 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Office                                                Score: 75  Moves: 28 ]
+Suddenly, someone rushes into the room.  You realize that he must be an NMR salesman.  He immediately begins to talk very rapidly, and although you have trouble understanding everything he says, most of it seems to be about his NMR product line.  As time goes on, you realize that this is very boring, and you start to look for ways to escape.
+
+Time passes...
+
+> z
+[z -> wait]
+[ Office                                                Score: 75  Moves: 29 ]
+The salesman continues to talk without ceasing.  There seems to be no way to get away from him!  Furthermore, he keeps trying to shake your hand.
+
+Time passes...
+
+> give oven to salesman
+[ Office                                               Score: 100  Moves: 30 ]
+The salesman continues to talk without ceasing.  There seems to be no way to get away from him!  Furthermore, he keeps trying to shake your hand.
+
+The salesman takes the toaster from you, and looks at it with surprise.  It is clear that you have caught him off guard, and that he is somewhat embarrassed.  He has totally lost his train of thought, and seems to have forgotten all about NMR.
+
+"I used to work in the toaster division, and I still have some friends there.  I'll take this back with me, and have it repaired in a jiffy!"
+
+With those words, he dashes out of the room and runs out of the building.
+
+> z
+[z -> wait]
+[ Office                                               Score: 100  Moves: 31 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Office                                               Score: 100  Moves: 32 ]
+Suddenly, someone rushes into the room.  You realize that he must be an NMR salesman.  He immediately begins to talk very rapidly, and although you have trouble understanding everything he says, most of it seems to be about his NMR product line.  As time goes on, you realize that this is very boring, and you start to look for ways to escape.
+
+Time passes...
+
+> z
+[z -> wait]
+[ Office                                               Score: 100  Moves: 33 ]
+The salesman continues to talk without ceasing.  There seems to be no way to get away from him!  Furthermore, he keeps trying to shake your hand.
+
+Time passes...
+
+> show journal to salesman
+[ Office                                               Score: 100  Moves: 34 ]
+The salesman continues to talk without ceasing.  There seems to be no way to get away from him!  Furthermore, he keeps trying to shake your hand.
+
+The Salesman takes a brief look at the article, and then goes back to his monologue.
+
+> show journal to salesman
+[ Office                                               Score: 125  Moves: 35 ]
+The salesman continues to talk without ceasing.  There seems to be no way to get away from him!  Furthermore, he keeps trying to shake your hand.
+
+As you continue to insist on showing him the article, he becomes more and more fearful that you are going to force him to discuss NMR with you.
+
+Finally, he breaks off his conversation, bows to you politely, and hurries out of your office and away from the building.
+
+> z
+[z -> wait]
+[ Office                                               Score: 125  Moves: 36 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Office                                               Score: 125  Moves: 37 ]
+Suddenly, someone rushes into the room.  You realize that he must be an NMR salesman.  He immediately begins to talk about his NMR product line.
+
+Time passes...
+
+> z
+[z -> wait]
+[ Office                                               Score: 125  Moves: 38 ]
+Time passes...
+
+> show journal to salesman
+[ Office                                               Score: 125  Moves: 39 ]
+The salesman shows great interest in the article you hand him. He spends several minutes reading it, and then asks you for a photocopy.
+
+You spend some time discussing the article with the salesman, and this leads to a very meaningful discussion about your research needs, and how NMR can be of help to them.  At the end of the discussion, the salesman proposes a very attractive package of equipment at a reasonable price, and reaches out to shake your hand.
+
+> shake hand
+[ Office                                               Score: 175  Moves: 40 ]
+Congratulations!  You have just purchased a Bruker NMR spectrometer.  This is one of the best moves you have ever made.
+
+The dean is so pleased with your choice that he sends you on a four month vacation while the room is prepared for the instrument.
+
+To everyone's delight, the instrument arrives early.  After some hurried room preparations, it is installed smoothly and quickly. In fact, by the time you return from vacation, the instrument is already installed and ready for operation!
+
+                  ..... Time passes .....
+
+You are in your office.  This morning was your first day back from vacation, and you are still somewhat in a daze.  All morning you have been absent-mindedly picking things up and then putting them down without remembering where you put them.  You still can't believe that the instrument has already arrived and been installed.
+
+In fact, you can't even remember where the instrument is!  You decide to pull yourself together and get on with things.
+
+This is your office.  It is quite small, and crowded with a
+single desk and one extra chair just in case a visitor or student
+should happen to drop by.  The bookshelves contain an untidy
+array of battered books.  The door, to the west, opens onto a
+hallway.
+   There is a rolodex full of telephone numbers on the desk.
+   There is a telephone on the desk
+   There is a tweed coat here.
+   There is a desk here. ( against the wall )
+
+> examine pocket
+[ Office                                               Score: 175  Moves: 41 ]
+The POCKET contains:
+
+   There is a small silver key here.
+
+> get silver key
+[ Office                                               Score: 175  Moves: 42 ]
+You are now carrying the KEY.
+
+> w
+[ East Hall                                            Score: 175  Moves: 43 ]
+This is the east end of a hallway which lies outside your office. There is a stairway leading up to the north.  The hall continues to the west.  You have a natural reluctance to go up the stairs.
+
+> w
+[ West Hall                                            Score: 175  Moves: 44 ]
+The is the west end of a hallway which lies outside your office. There is a door to the north.  The hall continues to the east.  There are some stairs leading down to the south.
+
+> n
+[ Coffee Room                                          Score: 175  Moves: 45 ]
+This is a small coffee room.  There is a table and some chairs
+here, and an old and battered looking coffee maker with some cups
+in the corner.  There is a terrible smell in the room, somewhat
+like burned coffee.
+   There is a coffee pot here. ( on the coffee maker. )
+   There is a battered, old refrigerator here.
+
+> open refrigerator
+[ Coffee Room                                          Score: 175  Moves: 46 ]
+You have opened the refrigerator.
+Inside, you see the following:
+   There is an NMR sample here!
+
+> get sample
+[ Coffee Room                                          Score: 175  Moves: 47 ]
+You pick up the nmr sample.
+
+> close refrigerator
+[ Coffee Room                                          Score: 200  Moves: 48 ]
+You have closed the refrigerator.
+
+> s
+[ West Hall                                            Score: 200  Moves: 49 ]
+The is the west end of a hallway which lies outside your office. There is a door to the north.  The hall continues to the east.  There are some stairs leading down to the south.
+
+> s
+[ Upper Basement Stairs                                Score: 200  Moves: 50 ]
+You are at the top of the stairs which lead from the west end of the hall to the basement
+
+> d
+[ Lower Basement Stairs                                Score: 200  Moves: 51 ]
+You are at the bottom of the stairs which lead from the west end
+of the hall to the basement.  The only doorway leads east.
+   There is a large iron door here.
+
+> unlock door with silver key
+[ Lower Basement Stairs                                Score: 200  Moves: 52 ]
+You unlock the door with the key.
+
+> open door
+[ Lower Basement Stairs                                Score: 200  Moves: 53 ]
+The iron door is now open.
+
+> drop silver key
+[ Lower Basement Stairs                                Score: 200  Moves: 54 ]
+You drop the key.
+
+> e
+[ NMR Laboratory                                       Score: 200  Moves: 55 ]
+This is the new NMR laboratory.  You are amazed at the
+transformation which has taken place during your vacation.  What
+used to be a damp, cluttered basement storage area is now a
+modern, if somewhat crowded, laboratory.  There is a door to the
+south, and another to the east.  The door to the stairs is to the
+west.
+   There is an NMR spectrometer here!
+   There is a red LED display on the spectrometer ( above the shims )
+   There is a large operator's manual here.
+   There is a wooden cupboard on the wall
+
+> w
+[ Lower Basement Stairs                                Score: 225  Moves: 56 ]
+There is a loud beeping noise coming from the spectrometer.
+
+You are at the bottom of the stairs which lead from the west end
+of the hall to the basement.  The only doorway leads east.
+   There is a small silver key here.
+
+> u
+[ Upper Basement Stairs                                Score: 225  Moves: 57 ]
+You are at the top of the stairs which lead from the west end of the hall to the basement
+
+> n
+[ West Hall                                            Score: 225  Moves: 58 ]
+The is the west end of a hallway which lies outside your office. There is a door to the north.  The hall continues to the east.  There are some stairs leading down to the south.
+
+> e
+[ East Hall                                            Score: 225  Moves: 59 ]
+This is the east end of a hallway which lies outside your office. There is a stairway leading up to the north.  The hall continues to the west.  You have a natural reluctance to go up the stairs.
+
+> e
+[ Office                                               Score: 225  Moves: 60 ]
+This is your office.  It is quite small, and crowded with a
+single desk and one extra chair just in case a visitor or student
+should happen to drop by.  The bookshelves contain an untidy
+array of battered books.  The door, to the west, opens onto a
+hallway.
+   There is a rolodex full of telephone numbers on the desk.
+   There is a telephone on the desk
+   There is a tweed coat here.
+   There is a desk here. ( against the wall )
+
+> read rolodex
+[ Office                                               Score: 225  Moves: 61 ]
+You look through the rolodex, and find the number of a liquid helium delivery company.
+
+> call company
+[ Office                                               Score: 225  Moves: 62 ]
+You call your local liquid helium distributor.  Much to your relief, they tell you that there is a radio dispatched truck in your vicinity, and he will be right over.  You only hope that it is in time!
+
+> w
+[ East Hall                                            Score: 225  Moves: 63 ]
+This is the east end of a hallway which lies outside your office. There is a stairway leading up to the north.  The hall continues to the west.  You have a natural reluctance to go up the stairs.
+
+> w
+[ West Hall                                            Score: 225  Moves: 64 ]
+The is the west end of a hallway which lies outside your office. There is a door to the north.  The hall continues to the east.  There are some stairs leading down to the south.
+
+> s
+[ Upper Basement Stairs                                Score: 225  Moves: 65 ]
+You are at the top of the stairs which lead from the west end of the hall to the basement
+
+> s
+[ Lower Basement Stairs                                Score: 225  Moves: 66 ]
+You are at the bottom of the stairs which lead from the west end
+of the hall to the basement.  The only doorway leads east.
+   There is a large iron door here.
+   There is a small silver key here.
+
+> e
+[ NMR Laboratory                                       Score: 225  Moves: 67 ]
+This is the new NMR laboratory.  You are amazed at the
+transformation which has taken place during your vacation.  What
+used to be a damp, cluttered basement storage area is now a
+modern, if somewhat crowded, laboratory.  There is a door to the
+south, and another to the east.  The door to the stairs is to the
+west.
+   There is an NMR spectrometer here!
+   There is a red LED display on the spectrometer ( above the shims )
+   There is a large operator's manual here.
+   There is a wooden cupboard on the wall
+
+> e
+[ Loading Dock                                         Score: 225  Moves: 68 ]
+There is a loud beeping noise coming from the spectrometer.
+
+This is a new loading dock.  It wasn't here before, but is
+obviously part of the renovation which has taken place while you
+were away.  The NMR spectrometer must have been brought in this
+way.
+   There is a liquid helium dewar here!
+
+> get dewar
+[ Loading Dock                                         Score: 225  Moves: 69 ]
+You pick up the helium dewar.
+
+> w
+[ NMR Laboratory                                       Score: 225  Moves: 70 ]
+This is the new NMR laboratory.  You are amazed at the
+transformation which has taken place during your vacation.  What
+used to be a damp, cluttered basement storage area is now a
+modern, if somewhat crowded, laboratory.  There is a door to the
+south, and another to the east.  The door to the stairs is to the
+west.
+   There is a large iron door here.
+   There is an NMR spectrometer here!
+   There is a red LED display on the spectrometer ( above the shims )
+   There is a large operator's manual here.
+   There is a wooden cupboard on the wall
+
+> open cupboard
+[ NMR Laboratory                                       Score: 225  Moves: 71 ]
+There is a loud beeping noise coming from the spectrometer.
+
+You have opened the cupboard.
+Inside, you see the following:
+   There is a helium transferline here!
+
+> fill spectrometer
+[ NMR Laboratory                                       Score: 275  Moves: 72 ]
+There is a loud beeping noise coming from the spectrometer.
+
+You carefully connect the helium transfer line between the liquid helium dewar and the magnet.  Using helium gas from a lab outlet, you gently pressurize the helium tank and fill the magnet.
+
+> open manual
+[ NMR Laboratory                                       Score: 275  Moves: 73 ]
+You have opened the manual.
+
+> read manual
+[ NMR Laboratory                                       Score: 300  Moves: 74 ]
+You spend several hours reading the manual, and finish with a much better understanding of how to operate the spectrometer.
+
+> turn on spectrometer
+[ NMR Laboratory                                       Score: 325  Moves: 75 ]
+The spectrometer hums to life, and seems almost eager to get started acquiring data.
+
+> put sample in spectrometer
+[ NMR Laboratory                                       Score: 325  Moves: 76 ]
+You place the sample in the spectrometer.
+
+> shim spectrometer
+[ NMR Laboratory                                       Score: 350  Moves: 77 ]
+You carefully shim the system until the lock level is optimized.
+
+> measure spectrum
+[ NMR Laboratory                                       Score: 375  Moves: 78 ]
+The spectrometer comes to life, and begins to acquire a spectrum.
+
+You are amazed at the speed with which the signal grows out of the noise.  After relatively few scans, the system automatically halts acquisition and plots a superb spectrum, with fantastic resolution, lineshape and sensitivity.  The water suppression is also unbelievable.
+
+> get spectrum
+[ NMR Laboratory                                       Score: 375  Moves: 79 ]
+You pick up the nmr spectrum.
+
+> w
+[ Lower Basement Stairs                                Score: 375  Moves: 80 ]
+You are at the bottom of the stairs which lead from the west end
+of the hall to the basement.  The only doorway leads east.
+   There is a small silver key here.
+
+> u
+[ Upper Basement Stairs                                Score: 375  Moves: 81 ]
+You are at the top of the stairs which lead from the west end of the hall to the basement
+
+> n
+[ West Hall                                            Score: 375  Moves: 82 ]
+The is the west end of a hallway which lies outside your office. There is a door to the north.  The hall continues to the east.  There are some stairs leading down to the south.
+
+> e
+[ East Hall                                            Score: 375  Moves: 83 ]
+This is the east end of a hallway which lies outside your office. There is a stairway leading up to the north.  The hall continues to the west.  You have a natural reluctance to go up the stairs.
+
+> n
+[ Dean's Anteroom                                      Score: 375  Moves: 84 ]
+This is the anteroom to the Dean's office.  It is well furnished,
+and contains a secretary's desk.  To the north is the door to the
+Dean's office.
+   There is a friendly secretary here.
+
+> n
+[ Dean's Office                                        Score: 375  Moves: 85 ]
+This is the Dean's office.  It is very well furnished with wooden
+chairs and desk, and beautiful collections of books on shelves on
+the walls.  The only door to the room is to the south.
+   The Dean is here.
+
+> show spectrum to dean
+[ Dean's Office                                        Score: 400  Moves: 85 ]
+The dean is amazed by the high quality of the NMR spectrum you have shown him.  He can't believe it's possible to obtain such beautiful results.  More importantly, he looks at you with a new sense of respect, and even admiration!
+
+Your future is assured.  Soon after word of your achievement gets out, highly qualified students begin beating a path to your door wanting to join your research group.  You spend many happy years at the top of your profession, and retire with fame and honor.
+
+***** You have won! *****
+
+Your score is 400 (out of 400 possible). You have visited 10 locations (out of 11 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

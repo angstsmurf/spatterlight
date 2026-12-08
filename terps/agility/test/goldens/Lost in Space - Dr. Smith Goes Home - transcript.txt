@@ -1,0 +1,724 @@
+
+Loading game...
+
+                     ╔═══════════════════════════════╗
+                     ║                               ║
+                     ║         LOST IN SPACE:        ║
+                     ║      Dr. Smith Goes Home      ║
+                     ║         by Graeme Cree        ║
+                     ║                               ║
+                     ╚═══════════════════════════════╝
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+-------------------------------------
+BACKGROUND TO LOST IN SPACE ADVENTURE
+-------------------------------------
+     Year:  2005.  You are Dr. Anne, ...er Zachary Smith.  It's been eight
+years since you became trapped aboard the Jupiter 2 with the tiresome
+Robinson family.  After your early attempts to convince them to return to
+Earth turned rather nasty, you've been lying low ever since, playing the
+buffoon and waiting for your opportunity.  You thought you had it two years
+ago when you traded the ship's fuel supply to the circusmaster Farnum for a
+starchart.  Boy was Major West angry, but it was for his own good as well as
+yours.  Then what did that irritating lot do?  They took the charts and went
+to Alpha Centauri, their original destination, refusing to do a simple
+neighborly thing like drop you off at Earth on the way.
+     Since they were six years behind schedule, they expected to find an
+Earth colony already established, but the planet that had been discovered
+years before was still empty.  Apparently your sabotage of the Jupiter set
+the U.S. space program back farther than you had thought.  At least you were
+well paid for that job, by Aeolis 14-Umbra, an agent from the nation of
+[CENSORED FOR YOUR PROTECTION].  Now all that beautiful money lies rotting in
+a Swiss account and you can't get back to spend it.
+     But now your opportunity has arrived.  After two years of colonization
+the Robinson family has established themselves firmly on Alpha Centauri.
+With aid from you they have built several shelters, and are living off the
+land quite comfortably.  Surely they wouldn't mind too much if you borrowed
+the ship, just to go back and inform Alpha Control where they are, mind you.
+     The Robinsons are just setting off in the chariot to check the weather
+station, or dust the atomic pile, or some fool thing.  You have learned
+enough to pilot the ship, but you must fuel it up, find the course data to
+Earth and make the ship spaceworthy before they return.
+
+                             DEDICATION
+     This game is dedicated to Jonathan Harris who played Dr. Smith on the
+Lost in Space TV show, and to Anne Collins, who since marrying Owen Smith
+and acquiring her doctorate has had to endure being called Dr. Smith by
+half the science fiction fans in Austin, Texas.
+=============================================================================
+LOST IN SPACE and its characters are copyrighted and are the property of...
+well actually I don't know who owns them since Irwin Allen died.  But they
+obviously belong to someone, therefore, this game is produced strictly
+for personal amusement.  It is not to be sold under any circumstances.
+=============================================================================
+                    LOST IN SPACE:  Dr. Smith Goes Home
+           A mini-text game designed to play in a single sitting
+                             by Graeme Cree
+                                  1993
+                       Difficulty:  Introductory
+
+PLAYTESTERS:  Dr. Anne Smith   Debi Flummer   Tony Steele
+              Paul Pence       Cindy Yans     Mark Gillespie
+
+LOST IN SPACE:
+     You wave goodbye as the chariot rolls over the dunes.  The Robinson family will be gone for at least a day.  You must get the ship spaceworthy and be gone before they return.
+
+     Judy and the Robot have remained behind with you, and would undoubtedly
+wish to hinder your plans.  You must do something about them as well.
+          --- HIT ANY KEY ---
+
+[ Campsite                                                Score: 0  Moves: 0 ]
+
+CAMPSITE
+You are standing in front of the Jupiter 2 on a bleak and arid plain.  The
+wind blows gently and you can see mountain peaks in the distance.  To the
+southwest is the airlock to the Jupiter.  A button is on the hull next to the
+airlock.  Over the next hill is the hydroponic garden, and several buildings
+the Robinsons have constructed over the last two years, but you don't know if
+your delicate back could stand the hike to get there.  Oh the pain.  The pain..
+                     [You can walk:  SW (to enter the ship)]
+   There is a Force-Field Projector here.
+
+> start projector
+[ Campsite                                                Score: 0  Moves: 1 ]
+You casually touch your hand to your trouser leg and discover that the key to your trunk is missing!  Reaching into your pocket, you discover a hole that the key must have fallen through.  You know you had it in your cabin not 5 minutes ago.  Then you put it in your pocket, left your cabin, rode the elevator up to the main deck, and walked outside to bid the Robinsons goodbye. You search the campsite ground thoroughly.  It isn't here.  You must have dropped the key inside the ship somewhere.
+
+You turn on the Force Field.  You hear a slight humming and a crackle in the air.  Your hair is standing on end slightly.
+
+> sw
+[ Jupiter 2 Airlock                                       Score: 0  Moves: 2 ]
+
+JUPITER 2 AIRLOCK
+You are in the Jupiter 2's airlock.  You can go northeast to the campsite
+or southwest to enter the ship.
+                         [You can walk:  NE, SW]
+   There is an airlock-control button here.
+
+> sw
+[ Main Control Room                                       Score: 0  Moves: 3 ]
+
+MAIN CONTROL ROOM
+     This is the "bridge" of the Jupiter 2.  A large domed astrogator stands
+in the middle of the room.  A giant viewport covers most of the north wall.
+Below the viewport is a status panel that lists the ships condition.  The
+ships astrogator stands in the middle of the room.  Six cryogenic freezing
+tubes line the west wall.  A lift to the lower level lies to the south, and a
+ladder leads downwards for people who insist on doing it the hard way.  The
+east wall contains various devices; a 2-way radio, an electronic surveillance
+scope, and a box with a globular head that moves around.  Nobody's ever
+figured what it's for.
+                   [You can walk:  NE, NW, S, D, ENTER]
+   There is an Elevator Knob here.
+   There is an airlock button here.
+   There is a launch switch here.
+   The Robot is here.
+
+> get pack
+[ Main Control Room                                       Score: 0  Moves: 4 ]
+     The Robot frets about the possibility of his batteries failing.
+
+You pull the Robot's power pack.  Its lights go out, and it slumps forward, deactivated. You pick up the power pack.
+
+> x scope
+[x -> examine]
+[ Main Control Room                                       Score: 0  Moves: 5 ]
+Peering through the scope you scour the countryside.  Finally, you spot the dutronium drillsite high up on a ridge.  You've found it, but how to get there. It's much too far to walk.  The pain, the pain...
+
+> use scope
+[ Main Control Room                                       Score: 0  Moves: 6 ]
+Peering through the scope, you see a cloud of dust on the horizon at extreme range.  Increasing the magnification to the limit, you can make out the outline of the chariot, heading in this direction.  The Robinsons are on their way back.  You'd better hurry! You see nothing unexpected.
+
+> turn knob
+[ Main Control Room                                       Score: 0  Moves: 7 ]
+     The elevator arrives.  You can go South to board it.
+
+MAIN CONTROL ROOM
+     This is the "bridge" of the Jupiter 2.  A large domed astrogator stands
+in the middle of the room.  A giant viewport covers most of the north wall.
+Below the viewport is a status panel that lists the ships condition.  The
+ships astrogator stands in the middle of the room.  Six cryogenic freezing
+tubes line the west wall.  A lift to the lower level lies to the south, and a
+ladder leads downwards for people who insist on doing it the hard way.  The
+east wall contains various devices; a 2-way radio, an electronic surveillance
+scope, and a box with a globular head that moves around.  Nobody's ever
+figured what it's for.
+                   [You can walk:  NE, NW, S, D, ENTER]
+   There is an Elevator Knob here.
+   There is an airlock button here.
+   There is a launch switch here.
+   The robot has been deactivated and is slumped nearby.
+
+> x panel
+[x -> examine]
+[ Main Control Room                                       Score: 0  Moves: 8 ]
+FUEL TANK:  Empty
+AIR:        3 Year Supply for one person
+FOOD:       4 Year Supply for one person
+
+> nw
+[ Space Pod                                               Score: 0  Moves: 9 ]
+
+SPACE POD
+     This is the Space Pod, a cramped, closet-like landing vehicle
+constructed by the Robinsons to scout out a planets surface without having to
+land the Jupiter.  They could always use the personal parajets to do the same
+job, but for some reason they don't trust those anymore.
+                           [You can walk:  SE]
+   There is a laser pistol here.
+   There is a launch switch here.
+
+> get pistol
+[ Space Pod                                              Score: 0  Moves: 10 ]
+You pick up the pistol laser.
+
+> se
+[ Main Control Room                                      Score: 0  Moves: 11 ]
+
+MAIN CONTROL ROOM
+     This is the "bridge" of the Jupiter 2.  A large domed astrogator stands
+in the middle of the room.  A giant viewport covers most of the north wall.
+Below the viewport is a status panel that lists the ships condition.  The
+ships astrogator stands in the middle of the room.  Six cryogenic freezing
+tubes line the west wall.  A lift to the lower level lies to the south, and a
+ladder leads downwards for people who insist on doing it the hard way.  The
+east wall contains various devices; a 2-way radio, an electronic surveillance
+scope, and a box with a globular head that moves around.  Nobody's ever
+figured what it's for.
+                   [You can walk:  NE, NW, S, D, ENTER]
+   There is an Elevator Knob here.
+   There is an airlock button here.
+   There is a launch switch here.
+   The robot has been deactivated and is slumped nearby.
+
+> d
+[ Lower Deck                                             Score: 0  Moves: 12 ]
+
+LOWER DECK
+You are on the lower deck of the Jupiter 2.  Living quarters lie to the west,
+northwest, north, northeast and east.  A door marked Radioactive lies to
+the southwest.  The Galley lies to the southeast, and a passage leads down.
+                 [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
+
+> s
+[ Elevator Shaft                                         Score: 0  Moves: 13 ]
+
+ELEVATOR SHAFT
+This is the area where the Jupiter 2's elevator connects with the lower level.
+Since the elevator is currently on the upper level, this area is empty.
+                             [You can walk:  N]
+   The key to your trunk is here!
+
+> get key
+[ Elevator Shaft                                         Score: 0  Moves: 14 ]
+You pick up the trunk key.
+
+> n
+[ Lower Deck                                             Score: 0  Moves: 15 ]
+
+LOWER DECK
+You are on the lower deck of the Jupiter 2.  Living quarters lie to the west,
+northwest, north, northeast and east.  A door marked Radioactive lies to
+the southwest.  The Galley lies to the southeast, and a passage leads down.
+                 [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
+
+> se
+[ Galley                                                 Score: 0  Moves: 16 ]
+
+GALLEY
+This is the Jupiters mess, where that darling Mrs. Robinson creates her
+culinary masterpieces (Chicken Kiev pills are her specialty).
+                            [You can walk:  NW]
+   There is a pile of shredded lettuce here.
+   Judy Robinson is bending over the counter slicing and dicing some carrots.
+
+> get lettuce
+[ Galley                                                 Score: 0  Moves: 17 ]
+You pick up the shredded lettuce.
+
+> eat lettuce
+[ Galley                                                 Score: 0  Moves: 18 ]
+You eat the lettuce.  Too late, Judy turns around and sees what you are doing.
+
+"Oh, Doctor Smith, you can be so aggravating sometimes.  I needed that lettuce for the dinner I was making for the both of us.  Now I've got to spend an hour going to the hydroponic gardens to get some more."
+
+She hands you an apple.  "Here, if you're so hungry eat this, and try to stay out of trouble until I get back."
+
+     She leaves the room.  You quickly eat the apple.
+
+> nw
+[ Lower Deck                                             Score: 0  Moves: 19 ]
+
+LOWER DECK
+You are on the lower deck of the Jupiter 2.  Living quarters lie to the west,
+northwest, north, northeast and east.  A door marked Radioactive lies to
+the southwest.  The Galley lies to the southeast, and a passage leads down.
+                 [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
+
+> ne
+[ Major (Ugg) West's Cabin                               Score: 0  Moves: 20 ]
+
+MAJOR (UGG) WEST'S CABIN
+This is the domicile of your erstwhile pilot, Major Donald West, a military
+moron who has never appreciated the value of having a man of your bearing on
+the ship.
+                            [You can walk:  SW]
+   An empty Dutronium Canister is here.
+
+> get bottle
+[ Major (Ugg) West's Cabin                               Score: 0  Moves: 21 ]
+You pick up the fuel bottle.
+
+> sw
+[ Lower Deck                                             Score: 0  Moves: 22 ]
+
+LOWER DECK
+You are on the lower deck of the Jupiter 2.  Living quarters lie to the west,
+northwest, north, northeast and east.  A door marked Radioactive lies to
+the southwest.  The Galley lies to the southeast, and a passage leads down.
+                 [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
+
+> nw
+[ Will Robinson's Cabin                                  Score: 0  Moves: 23 ]
+
+WILL ROBINSON'S CABIN
+This is young William's cabin.  A fine lad whom you've gotten out of many a
+scrape.  The room is strewn with junk that he has collected from the many
+planets you've visited.
+                             [You can walk:  SE]
+   There is a rock specimen here.
+
+> get rock
+[ Will Robinson's Cabin                                  Score: 0  Moves: 24 ]
+You pick up the glittering rock.
+
+> se
+[ Lower Deck                                             Score: 0  Moves: 25 ]
+
+LOWER DECK
+You are on the lower deck of the Jupiter 2.  Living quarters lie to the west,
+northwest, north, northeast and east.  A door marked Radioactive lies to
+the southwest.  The Galley lies to the southeast, and a passage leads down.
+                 [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
+
+> w
+[ Your Cabin                                             Score: 0  Moves: 26 ]
+
+YOUR CABIN
+You are in your cabin.  The Jupiters living quarters are rather cramped, with
+only a bed along one wall and a writing desk on the other.
+                             [You can walk:  E]
+   Your trunk is here.
+
+> unlock trunk with key
+[ Your Cabin                                             Score: 0  Moves: 27 ]
+You unlock the trunk with the key.
+
+> open trunk
+[ Your Cabin                                             Score: 0  Moves: 28 ]
+You have opened the trunk.
+Inside, you see the following:
+   Your black and purple 3rd-Season clothes are here.
+   There is a U.S. Air Force Colonel's Uniform here.
+   There is a spacesuit here.
+   There is a set of white leisure clothes here.
+
+> drop leisure clothes
+[ Your Cabin                                             Score: 0  Moves: 29 ]
+(Taking it off first)
+You drop the clothes.
+
+> get spacesuit
+[ Your Cabin                                             Score: 0  Moves: 30 ]
+You pick up the silver spacesuit.
+
+> wear spacesuit
+[ Your Cabin                                             Score: 0  Moves: 31 ]
+You put on the spacesuit.
+
+> e
+[ Lower Deck                                             Score: 0  Moves: 32 ]
+
+LOWER DECK
+You are on the lower deck of the Jupiter 2.  Living quarters lie to the west,
+northwest, north, northeast and east.  A door marked Radioactive lies to
+the southwest.  The Galley lies to the southeast, and a passage leads down.
+                 [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
+
+> d
+[ Secondary Exit                                         Score: 0  Moves: 33 ]
+
+SECONDARY EXIT
+     This is the alternate exit from the ship, through which passengers
+debark when the landing gear is extended.  Since the landing gear is not
+currently extended, this room is a dead end.  It doubles as a storage area for
+the heavier equipment, and the chariot is stored here when disassembled.
+                            [You can walk:  U]
+   There is a neato jetpack here.
+
+> get jetpack
+[ Secondary Exit                                         Score: 0  Moves: 34 ]
+You pick up the neato jetpack.
+
+> wear jetpack
+[ Secondary Exit                                         Score: 0  Moves: 35 ]
+You put on the jetpack.
+
+> u
+[ Lower Deck                                             Score: 0  Moves: 36 ]
+
+LOWER DECK
+You are on the lower deck of the Jupiter 2.  Living quarters lie to the west,
+northwest, north, northeast and east.  A door marked Radioactive lies to
+the southwest.  The Galley lies to the southeast, and a passage leads down.
+                 [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
+
+> u
+[ Main Control Room                                      Score: 0  Moves: 37 ]
+
+MAIN CONTROL ROOM
+     This is the "bridge" of the Jupiter 2.  A large domed astrogator stands
+in the middle of the room.  A giant viewport covers most of the north wall.
+Below the viewport is a status panel that lists the ships condition.  The
+ships astrogator stands in the middle of the room.  Six cryogenic freezing
+tubes line the west wall.  A lift to the lower level lies to the south, and a
+ladder leads downwards for people who insist on doing it the hard way.  The
+east wall contains various devices; a 2-way radio, an electronic surveillance
+scope, and a box with a globular head that moves around.  Nobody's ever
+figured what it's for.
+                   [You can walk:  NE, NW, S, D, ENTER]
+   There is an Elevator Knob here.
+   There is an airlock button here.
+   There is a launch switch here.
+   The robot has been deactivated and is slumped nearby.
+
+> ne
+[ Jupiter 2 Airlock                                      Score: 0  Moves: 38 ]
+
+JUPITER 2 AIRLOCK
+You are in the Jupiter 2's airlock.  You can go northeast to the campsite
+or southwest to enter the ship.
+                         [You can walk:  NE, SW]
+   There is an airlock-control button here.
+
+> ne
+[ Campsite                                               Score: 0  Moves: 39 ]
+
+CAMPSITE
+You are standing in front of the Jupiter 2 on a bleak and arid plain.  The
+wind blows gently and you can see mountain peaks in the distance.  To the
+southwest is the airlock to the Jupiter.  A button is on the hull next to the
+airlock.  Over the next hill is the hydroponic garden, and several buildings
+the Robinsons have constructed over the last two years, but you don't know if
+your delicate back could stand the hike to get there.  Oh the pain.  The pain..
+                     [You can walk:  SW (to enter the ship)]
+   There is a Force-Field Projector here.
+
+> stop projector
+[ Campsite                                               Score: 0  Moves: 40 ]
+     You turn the Force-Field Projector off.
+
+> use jetpack
+[ Drillsite                                              Score: 0  Moves: 41 ]
+With a WHOOOOOSH, the jetpack flares to life.  You shoot up in the air! You haven't flown one of these in a long time, but of course it's a part of every officer's basic training.  You steer for the drillsite you spotted through the scope.  Once overhead, you reduce thrust and land.
+
+DRILLSITE
+You are on a hilltop where the Robinson's have established a drilling site
+for dutronium fuel which will power the ship.  You can see the Jupiter 2 far
+away in the distance.  The hill looks far too steep for you to climb down.
+                           [No Obvious Directions]
+   There is a pool of dutronium here.
+   There is a dutronium drilling rig set up here.
+
+> look
+[ Drillsite                                              Score: 0  Moves: 42 ]
+
+DRILLSITE
+You are on a hilltop where the Robinson's have established a drilling site
+for dutronium fuel which will power the ship.  You can see the Jupiter 2 far
+away in the distance.  The hill looks far too steep for you to climb down.
+                           [No Obvious Directions]
+   There is a pool of dutronium here.
+   There is a dutronium drilling rig set up here.
+
+> put bottle in hole
+[ Drillsite                                              Score: 0  Moves: 43 ]
+You place the bottle in the hole.
+
+> push button
+[ Drillsite                                              Score: 0  Moves: 44 ]
+Dutronium pours out of the spigot and into the cannister.  The cannister is now full of fuel.
+
+> get bottle
+[ Drillsite                                              Score: 0  Moves: 45 ]
+You pick up the bottle full of bottle.
+
+> use jetpack
+[ Campsite                                               Score: 0  Moves: 46 ]
+You activate the jetpack again.  As you rise into the air, you quickly spot the Jupiter 2 in the distance.  After a pleasant flight, you touch down in front of the ship.
+
+CAMPSITE
+You are standing in front of the Jupiter 2 on a bleak and arid plain.  The
+wind blows gently and you can see mountain peaks in the distance.  To the
+southwest is the airlock to the Jupiter.  A button is on the hull next to the
+airlock.  Over the next hill is the hydroponic garden, and several buildings
+the Robinsons have constructed over the last two years, but you don't know if
+your delicate back could stand the hike to get there.  Oh the pain.  The pain..
+                     [You can walk:  SW (to enter the ship)]
+   There is a Force-Field Projector here.
+
+> start projector
+[ Campsite                                               Score: 0  Moves: 47 ]
+You turn on the Force Field.  You hear a slight humming and a crackle in the air.  Your hair is standing on end slightly.
+
+> sw
+[ Jupiter 2 Airlock                                      Score: 0  Moves: 48 ]
+
+JUPITER 2 AIRLOCK
+You are in the Jupiter 2's airlock.  You can go northeast to the campsite
+or southwest to enter the ship.
+                         [You can walk:  NE, SW]
+   There is an airlock-control button here.
+
+> sw
+[ Main Control Room                                      Score: 0  Moves: 49 ]
+
+MAIN CONTROL ROOM
+     This is the "bridge" of the Jupiter 2.  A large domed astrogator stands
+in the middle of the room.  A giant viewport covers most of the north wall.
+Below the viewport is a status panel that lists the ships condition.  The
+ships astrogator stands in the middle of the room.  Six cryogenic freezing
+tubes line the west wall.  A lift to the lower level lies to the south, and a
+ladder leads downwards for people who insist on doing it the hard way.  The
+east wall contains various devices; a 2-way radio, an electronic surveillance
+scope, and a box with a globular head that moves around.  Nobody's ever
+figured what it's for.
+                   [You can walk:  NE, NW, S, D, ENTER]
+   There is an Elevator Knob here.
+   There is an airlock button here.
+   There is a launch switch here.
+   The robot has been deactivated and is slumped nearby.
+
+> d
+[ Lower Deck                                             Score: 0  Moves: 50 ]
+
+LOWER DECK
+You are on the lower deck of the Jupiter 2.  Living quarters lie to the west,
+northwest, north, northeast and east.  A door marked Radioactive lies to
+the southwest.  The Galley lies to the southeast, and a passage leads down.
+                 [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
+
+> sw
+[ Storage Area                                           Score: 0  Moves: 51 ]
+
+STORAGE AREA
+     This is the storage area for the ship's foodstuffs.  Dozens of crates, each labeled either "Food Concentrate" or "Survival Gear" lie strewn about. You've always wondered at the rationale of storing food behind a radiation door.  Perhaps it's Major West's feeble idea of humor, to try to keep you away from it.
+
+     A passage leads down.
+                           [You can walk:  NE, D]
+
+> d
+[ Power Core                                             Score: 0  Moves: 52 ]
+
+POWER CORE
+This is the ship's engine room.  The machinery here is rather sophisticated,
+and the automatic maintenance devices preclude the necessity of anyone ever
+having to come down here, save to refuel the ship.  Several computer units
+line the walls, which you don't dare mess with.  In the center of the room is
+a large hole, the Power Core itself (which resembles a hot tub more than
+anything else), where new dutronium fuel is placed.
+                             [You can walk:  U]
+   The ships Navigation Chart Book is here!
+
+> get book
+[ Power Core                                             Score: 0  Moves: 53 ]
+The light from Will's rock sample illuminates the room enough for you to see around.
+
+You pick up the navigation book.
+
+> read book
+[ Power Core                                             Score: 0  Moves: 54 ]
+The light from Will's rock sample illuminates the room enough for you to see around.
+
+You read through the book.  The course back to Earth is mentioned here on the final page.  You make a mental note of it.
+
+> pour fuel
+[ Power Core                                             Score: 0  Moves: 55 ]
+The light from Will's rock sample illuminates the room enough for you to see around.
+
+You pour the dutronium fuel into the hole in the Power Core.  The lighting in the core grows in intensity and the humming of the engines assumes a louder pitch.  Oh joy!  The ship is fueled for the journey!  We're going back to Earth!  Tra-la-la!  Your bottle is now empty.
+
+> u
+[ Storage Area                                           Score: 0  Moves: 56 ]
+The light from Will's rock sample illuminates the room enough for you to see around.
+
+STORAGE AREA
+     This is the storage area for the ship's foodstuffs.  Dozens of crates, each labeled either "Food Concentrate" or "Survival Gear" lie strewn about. You've always wondered at the rationale of storing food behind a radiation door.  Perhaps it's Major West's feeble idea of humor, to try to keep you away from it.
+
+     A passage leads down.
+                           [You can walk:  NE, D]
+
+> ne
+[ Lower Deck                                             Score: 0  Moves: 57 ]
+
+LOWER DECK
+You are on the lower deck of the Jupiter 2.  Living quarters lie to the west,
+northwest, north, northeast and east.  A door marked Radioactive lies to
+the southwest.  The Galley lies to the southeast, and a passage leads down.
+                 [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
+
+> u
+[ Main Control Room                                      Score: 0  Moves: 58 ]
+
+MAIN CONTROL ROOM
+     This is the "bridge" of the Jupiter 2.  A large domed astrogator stands
+in the middle of the room.  A giant viewport covers most of the north wall.
+Below the viewport is a status panel that lists the ships condition.  The
+ships astrogator stands in the middle of the room.  Six cryogenic freezing
+tubes line the west wall.  A lift to the lower level lies to the south, and a
+ladder leads downwards for people who insist on doing it the hard way.  The
+east wall contains various devices; a 2-way radio, an electronic surveillance
+scope, and a box with a globular head that moves around.  Nobody's ever
+figured what it's for.
+                   [You can walk:  NE, NW, S, D, ENTER]
+   There is an Elevator Knob here.
+   There is an airlock button here.
+   There is a launch switch here.
+   The robot has been deactivated and is slumped nearby.
+
+> set course
+[ Main Control Room                                      Score: 0  Moves: 59 ]
+You enter the course from the logbook into the astrogator.  The course for Earth is now plotted, and the autopilot is set.
+
+> ne
+[ Jupiter 2 Airlock                                      Score: 0  Moves: 60 ]
+
+JUPITER 2 AIRLOCK
+You are in the Jupiter 2's airlock.  You can go northeast to the campsite
+or southwest to enter the ship.
+                         [You can walk:  NE, SW]
+   There is an airlock-control button here.
+
+> ne
+[ Campsite                                               Score: 0  Moves: 61 ]
+
+CAMPSITE
+You are standing in front of the Jupiter 2 on a bleak and arid plain.  The
+wind blows gently and you can see mountain peaks in the distance.  To the
+southwest is the airlock to the Jupiter.  A button is on the hull next to the
+airlock.  Over the next hill is the hydroponic garden, and several buildings
+the Robinsons have constructed over the last two years, but you don't know if
+your delicate back could stand the hike to get there.  Oh the pain.  The pain..
+                     [You can walk:  SW (to enter the ship)]
+   There is a Force-Field Projector here.
+
+> stop projector
+[ Campsite                                               Score: 0  Moves: 62 ]
+     You turn the Force-Field Projector off.
+
+> sw
+[ Jupiter 2 Airlock                                      Score: 0  Moves: 63 ]
+
+JUPITER 2 AIRLOCK
+You are in the Jupiter 2's airlock.  You can go northeast to the campsite
+or southwest to enter the ship.
+                         [You can walk:  NE, SW]
+   There is an airlock-control button here.
+
+> sw
+[ Main Control Room                                      Score: 0  Moves: 64 ]
+
+MAIN CONTROL ROOM
+     This is the "bridge" of the Jupiter 2.  A large domed astrogator stands
+in the middle of the room.  A giant viewport covers most of the north wall.
+Below the viewport is a status panel that lists the ships condition.  The
+ships astrogator stands in the middle of the room.  Six cryogenic freezing
+tubes line the west wall.  A lift to the lower level lies to the south, and a
+ladder leads downwards for people who insist on doing it the hard way.  The
+east wall contains various devices; a 2-way radio, an electronic surveillance
+scope, and a box with a globular head that moves around.  Nobody's ever
+figured what it's for.
+                   [You can walk:  NE, NW, S, D, ENTER]
+   There is an Elevator Knob here.
+   There is an airlock button here.
+   There is a launch switch here.
+   The robot has been deactivated and is slumped nearby.
+
+> push button
+[ Main Control Room                                      Score: 0  Moves: 65 ]
+The outer airlock door slides shut.
+
+MAIN CONTROL ROOM
+     This is the "bridge" of the Jupiter 2.  A large domed astrogator stands
+in the middle of the room.  A giant viewport covers most of the north wall.
+Below the viewport is a status panel that lists the ships condition.  The
+ships astrogator stands in the middle of the room.  Six cryogenic freezing
+tubes line the west wall.  A lift to the lower level lies to the south, and a
+ladder leads downwards for people who insist on doing it the hard way.  The
+east wall contains various devices; a 2-way radio, an electronic surveillance
+scope, and a box with a globular head that moves around.  Nobody's ever
+figured what it's for.
+                   [You can walk:  NE, NW, S, D, ENTER]
+   There is an Elevator Knob here.
+   There is an airlock button here.
+   There is a launch switch here.
+   The robot has been deactivated and is slumped nearby.
+
+> pull button
+[ Main Control Room                                      Score: 0  Moves: 66 ]
+The inner airlock door slides shut.
+
+> pull switch
+[ Main Control Room                                      Score: 0  Moves: 67 ]
+Never fear.  Smith is here!  You sit down, strap yourself in, and apprehensively pull the switch.  WWWWHHHHOOOOSSSHHH!!  You experience massive G-Forces, nose bleeds, vomiting, the whole nine yards.  You feel a stinging pain in your ears and swallow quickly to equalize the pressure.  Finally the pressure subsides, and you look out the viewport.  You see stars!  You have successfully lifted off, and are in space!  You remove your seat belt and get up.
+
+> enter tube
+[ Freezing Tube                                          Score: 0  Moves: 68 ]
+
+FREEZING TUBE
+     You pick a cryogenic tube at random and enter it, since they're all the
+same.  This is a small, transparent, cylindrical glass case.  When activated,
+it will put you into a state of suspended animation until the ship enters a
+new solar system, or until it is opened from the outside.
+                            [You can walk:  EXIT]
+   There is a freeze activation button here.
+
+> push button
+As you push the button, the tube closes and the cryogenic apparatus activates.
+You quickly lose consciousness.  Moments later, the tube opens and you step
+out.  You glance at the chronometer on the wall.  The date is July 2, 2011!
+Five and a half years have passed!  Quickly you glance out the viewport and see
+the planet Earth dead ahead!  You've done it!  You've returned home, and more
+importantly, you have won the game!!
+          --- HIT ANY KEY ---
+
+EPILOGUE:  You return to Earth, and to the money paid into your secret Swiss
+bank account by your former employer, Aeolis 14-Umbra, for your work in
+sabotaging the Jupiter 2 back in 1997.  You have plenty of money to satisfy
+even your own elegant appetites, but remain a fugitive.  That guard at Alpha
+Control that you slugged when you sabotaged the ship recognised you, and Earth
+authorities have known ever since the Jupiter took off that you were the one
+responsible for the sabotage.  You maintain a renegade existence.  Finally,
+with extradition treaties being what they are, you have no choice but to
+abandon Earth entirely.  Spending a good deal of your considerable fortune, you
+have the Jupiter-2 fitted with the newly invented warp drive and make your way
+to the now-thriving Earth colony on Alpha Centauri!  Oh the pain, the pain!
+You're back where you started, but at least you're rich.  You go into politics
+and are eventually elected mayor of Alpha Centauri's capital city, Robotville.
+          --- HIT ANY KEY ---
+
+[ Freezing Tube                                          Score: 1  Moves: 68 ]
+***** You have won! *****
+
+Your score is 1 (out of 1 possible).
+You have visited 16 locations (out of 18 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

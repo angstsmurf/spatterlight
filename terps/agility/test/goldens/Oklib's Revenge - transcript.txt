@@ -1,0 +1,2843 @@
+
+Loading game...
+
+                                Welcome to
+
+                              Oklib's Revenge
+
+                --Game and Text Copyright 1992 Sue Medley--
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+"Okay, lads," said the Sergeant, looking you and your fellow guards slowly up and down while you looked at the toes of your boots, shuffled your feet and wished you were somewhere else ... anywhere else. You just KNEW that Oklib was looking straight at you.
+
+"All I want is a volunteer to go and find this missing staff of the King's. I'm sure you've all seen the posters about?"
+
+You have, of course, but Rule 1 in the Palace Guards' Union Rule Book says 'Never (repeat, never) volunteer for anything'. You've read the rule book a lot. Perhaps it's because you keep quoting from it that Oklib doesn't like you and has been vowing to get his revenge on you for 'showing him up'?
+
+Sergeant Oklib paused, sighed and continued, "I'm disappointed, lads. King Arcon has been good to us and you all know the situation. He wants his staff recovered and one of you is going to get it back. The question is - who is it going to be?"
+
+Even now, it's hard for you to believe what happened. Oklib walked round behind you, still giving his speech and you were busy staring at the ground and trying not to get noticed.
+
+When Oklib shouted, "Volunteer, one pace forward, now!" you suddenly felt a sharp <<jab>> in your arm and, startled, made a swift hop forward. Turning to rub your stinging arm, you noticed a strange absence of feet to either side of you. None in front either. But behind you was the Sergeant, casually repinning a medal, and you were left - totally alone - the 'volunteer'.
+
+It wasn't hard to see the old devil had planned the whole thing. He put on a good show, though. Over he came, beaming a smile, slapping you on the shoulder and saying, "Well done, lad. I only wish I could go, but you know the way my paperwork has built up. I just couldn't spare the time."
+
+Meanwhile a small figure in black robes was drawing some strange symbols on the ground and muttering to himself. Before you really understood what was happening, Oklib spun you round, got you slightly off-balance and, with a pat on the back, you were propelled onto the symbols and vanished from the sight of your former companions.
+
+You found yourself falling, falling through blackness, getting short of breath
+until you thought you would pass out. Then suddenly you landed by a rickety old
+signpost in the middle of a strange meadow that you'd never seen before in your
+life. As you dusted yourself off, you vowed that, somehow or other, you'd find
+your way back and show Oklib just what you thought of him for doing this to
+you!
+          --- HIT ANY KEY ---
+
+i
+
+[ Crossroads                                              Score: 0  Moves: 0 ]
+You are standing at a crossroads in the middle of who-knows-where. A rickety signpost stands here and there's a dark forest to the north. A path leads west towards a small hill and east into a misty meadow. To the south you can hear the sound of the sea.
+
+> exam boots
+[ Crossroads                                              Score: 0  Moves: 1 ]
+If Oklib was here now, you could think of a pretty good use for them!
+
+> exam leggings
+[ Crossroads                                              Score: 0  Moves: 2 ]
+The leggings are brown and rather baggy at the knees.
+
+> n
+[ Dark Forest                                             Score: 0  Moves: 3 ]
+You are walking through a dark and gloomy forest. A path of beaten earth leads south to the crossroads or north, deeper into the forest, past a huge oak tree.
+
+> n
+[ Middle of Forest                                        Score: 0  Moves: 4 ]
+As you walk deeper into the forest, the trees crowd around the path which twists and turns until you are completely confused about which way you are facing. Finally, pushing your way between two bushes that are encroaching on the path, you arrive at the middle of the forest.
+
+This is the centre of the forest where various paths meet up. Taking into account the tortuous route that you have taken through the forest and the fact that very little light comes through the leaf canopy, it isn't surprising that you are completely disorientated and have no idea where each path will lead.
+
+> nw
+[ Outside a Building                                      Score: 0  Moves: 5 ]
+Eeny, meeny, miney ... mo! Decisively, you take a small path that leads off in a direction you believe to be northwest. Thorns tug at your clothes as you follow a winding path which (finally) emerges from the forest in front of a long, stone building.
+
+The building in front of you looks fairly normal apart from the doorway which looks out of proportion, being at least half as tall again as one would expect. The roof is made of thatch and there are a few small windows though they are all too high off the ground for you to reach. Lying by the doorway (which is to the north) is the most enormous giant you have ever seen. Luckily for you he is fast asleep. A path leads back into the forest to the south.
+
+> exam giant
+[ Outside a Building                                      Score: 0  Moves: 6 ]
+Bending over the giant, you take a close but cautious look at him. He's large ... very large, and you get the feeling he hasn't washed for quite a while. His clothing is ordinary and fairly rumpled. You notice that his trousers are in fact supported by a length of rope. He's a big giant so the rope is probably pretty long.
+
+> get rope
+[ Outside a Building                                      Score: 0  Moves: 7 ]
+Carefully, you untie the rope from around the giant's waist and slowly pull it towards you ... and pull ... and pull. Eventually you end up with a long, useful-looking piece of rope which you coil around your arm.
+
+> n
+[ Entrance Hall                                           Score: 2  Moves: 8 ]
+Very cautiously, you step over the sleeping giant and enter the building.
+
+This is the entrance hall of the building. The main doorway is to the south and rooms lead north and east while a flight of stone stairs leads down to the west. In the northwest corner is a gigantic suit of armour. When you look through the south doorway, you can see the sleeping giant.
+
+> exam armour
+[ Entrance Hall                                           Score: 4  Moves: 9 ]
+The suit of armour must have been lovingly tended because, though you can see it is old, it hasn't a speck of rust on it. A small plaque attached to the front of it reads 'Worn by Hugo XII at the Great Battle'. "What Great Battle?" you wonder, not being a student of history, especially giant history. Hanging on one arm of the armour is an umbrella.
+
+> get umbrella
+[ Entrance Hall                                          Score: 4  Moves: 10 ]
+Okay.
+
+> exam it
+[ Entrance Hall                                          Score: 4  Moves: 11 ]
+The umbrella is black with a handle shaped like a griffon's head. It's closed.
+
+> e
+[ Guard Room                                             Score: 4  Moves: 12 ]
+This small room is the sleeping quarters of a guard - presumably the giant who is "guarding" the entrance. A long, solid bed lies along the north wall and a heavy wooden chest is at the foot of the bed. The entrance hall is to your west and a short flight of stone steps leads up to the east. At the top of the steps you can see daylight.
+
+> exam bed
+[ Guard Room                                             Score: 4  Moves: 13 ]
+On the bed is a large woollen blanket.
+
+> get blanket
+[ Guard Room                                             Score: 4  Moves: 14 ]
+You drag the blanket off the bed.
+
+> w
+[ Entrance Hall                                          Score: 4  Moves: 15 ]
+This is the entrance hall of the building. The main doorway is to the south and rooms lead north and east while a flight of stone stairs leads down to the west. In the northwest corner is a gigantic suit of armour. When you look through the south doorway, you can see the sleeping giant.
+
+> n
+[ Throne Room                                            Score: 4  Moves: 16 ]
+This large and impressive hall must be the most important room in the building. The walls are panelled with fine wood and the floor is made of large wooden blocks, arranged in a geometric pattern. Stairs lead up to the first floor of the building from one corner of the room. From the southern doorway a finely woven red carpet leads to the foot of a throne at the north end of the room and a brilliantly-coloured tapestry adorns the wall behind it. There are other rooms to the east and west.
+
+> exam carpet
+[ Throne Room                                            Score: 4  Moves: 17 ]
+The carpet is a rich red in colour and very finely woven. You feel as though you shouldn't be walking on it with your muddy boots.
+
+> exam tapestry
+[ Throne Room                                            Score: 4  Moves: 18 ]
+The tapestry looks old but is in good condition. It shows various scenes in giant history ... a kind of 'giants through the ages'. You see a famous one-eyed giant laughing at a group of men trying (unsuccessfully) to sneak past him by hiding underneath some sheep by clinging to their fleeces. Another large specimen is taunting a small figure who fires stones at him from a catapult. The stones are missing by yards. Somehow you feel the stories are familiar but not quite accurate.
+
+> u
+[ Corridor                                               Score: 4  Moves: 19 ]
+This is the east end of a corridor and has four rooms leading off it - one doorway leads to the north, another south, a third east while a fourth exit is to the northeast. The stairs down will return you to the throne room and the corridor continues west.
+
+> w
+[ Corridor                                               Score: 4  Moves: 20 ]
+The corridor leads west into the distance or back to the east. Doorways are north and south.
+
+> n
+[ School Room                                            Score: 4  Moves: 21 ]
+Ah, this takes you back to the days of your youth, not that you're old, but you left school when you were still fairly young. This small room has been kitted out as a school room with several rows of chairs and desks and several piles of books. There is a large blackboard at the east end of the room and a window looks out to the north.
+
+> exam books
+[ School Room                                            Score: 6  Moves: 22 ]
+Each book has a name written on it, presumably that of a pupil. You can see quite a few different names including Henshaw, Hall, Ritsik, Grober, Paperelli, Zimmerman and Rocco.
+
+> s
+[ Corridor                                               Score: 6  Moves: 23 ]
+The corridor leads west into the distance or back to the east. Doorways are north and south.
+
+> e
+[ Corridor                                               Score: 6  Moves: 24 ]
+This is the east end of a corridor and has four rooms leading off it - one doorway leads to the north, another south, a third east while a fourth exit is to the northeast. The stairs down will return you to the throne room and the corridor continues west.
+
+> s
+[ Small Bedroom                                          Score: 6  Moves: 25 ]
+This relatively tiny room must belong to a child - a large child, probably the
+son of the Chief Giant. Posters of barbarian heroes decorate the walls apart
+from a gap around the north doorway. There is a wardrobe in one corner of the
+room next to the bed and on the other side of the bed is a chair.
+   A doberman dog, which is chained to the bed, is snarling at you.
+
+> throw blanket over dog
+[ Small Bedroom                                          Score: 8  Moves: 26 ]
+With a deft sweep of your arm, you throw the blanket over the dog's head.
+
+> open wardrobe
+[ Small Bedroom                                          Score: 8  Moves: 27 ]
+The dog can sense you moving about the room but is powerless to stop you. Gingerly you pick your way past the creature and open the wardrobe door.
+
+The wardrobe is made of a dark wood. There's a full-length door on the front.
+Which contains:
+   There's a cloak hanging up (Inside small wardrobe)
+   There's a small book lying on the floor (Inside small wardrobe)
+   You can see a small, multicoloured cube on a low shelf (Inside small wardrobe
+)
+
+> get cloak and book
+[ Small Bedroom                                         Score: 10  Moves: 29 ]
+You reach in and take the cloak from the wardrobe. As you reach into the wardrobe and take the book, the dog realises something is going on and that he ought to stop it! With a tremendous shake of his head, he throws off the blanket and it lands in a heap on the other side of the room. The animal swings his head round and you could swear you see his eyes gleam as they alight on you. Crouching, he prepares to pounce but you're too quick for him. Leaping back from the wardrobe, and slamming the door shut in the process, you get out of his way just in time and drop the book in your panic. The dog's teeth clash together on the space which was, until a second ago, occupied by your left leg! Phew - that was close...
+
+> exam book
+[ Small Bedroom                                         Score: 10  Moves: 30 ]
+The book is a small volume bound in purple leather, about 6" square. There's writing on the cover.
+
+> exam cloak
+[ Small Bedroom                                         Score: 10  Moves: 31 ]
+The cloak is made of a coarse, dark green fabric. It has a pocket on one side
+and a hood attached to the back of the neck.
+Which contains:
+   small pocket
+
+> exam pocket
+[ Small Bedroom                                         Score: 10  Moves: 32 ]
+The pocket is on the side of the cloak.
+Which contains:
+   doggie biscuits
+
+> get biscuits
+[ Small Bedroom                                         Score: 10  Moves: 33 ]
+You take the biscuits out of the pocket.
+
+> give biscuits to dog
+[ Small Bedroom                                         Score: 10  Moves: 34 ]
+Cautiously, you hold out a few of the dog biscuits to the doberman and just as tentatively he sniffs them. Suddenly his eyes light up and his tail begins to thump on the floor. With a quick movement of his massive head, he takes the food from your hand. Slowly you give him the rest of the biscuits.  When he has finished them, he tries to put his paws on your shoulders to lick your face in gratitude and with a clunk, the chain breaks. Then he settles by your side, giving a soft "woof".
+
+> wear cloak
+[ Small Bedroom                                         Score: 10  Moves: 35 ]
+You put on the cloak.
+
+> n
+[ Corridor                                              Score: 10  Moves: 36 ]
+This is the east end of a corridor and has four rooms leading off it - one
+doorway leads to the north, another south, a third east while a fourth exit is
+to the northeast. The stairs down will return you to the throne room and the
+corridor continues west.
+   By your side is a large, friendly doberman.
+
+> e
+[ Lady's Bedroom                                        Score: 10  Moves: 37 ]
+This small room is tastefully decorated in shades of pink from the bright pink
+quilt on the bed to the darker pink carpet and the luminous pink mat on the
+small bedside table. You can leave west.
+   At the side of the bed is a small table.
+   By your side is a large, friendly doberman.
+
+> exam table
+[ Lady's Bedroom                                        Score: 10  Moves: 38 ]
+The table has a single drawer.
+
+> open drawer
+[ Lady's Bedroom                                        Score: 10  Moves: 39 ]
+You have opened the drawer.
+Inside, you see the following:
+   There's a large key here. ( in the drawer )
+
+> look
+[ Lady's Bedroom                                        Score: 10  Moves: 40 ]
+This small room is tastefully decorated in shades of pink from the bright pink
+quilt on the bed to the darker pink carpet and the luminous pink mat on the
+small bedside table. You can leave west.
+   At the side of the bed is a small table.
+      There's a large key here. ( in the drawer )
+   By your side is a large, friendly doberman.
+
+> get key
+[ Lady's Bedroom                                        Score: 10  Moves: 41 ]
+You pick up the large key.
+
+> w
+[ Corridor                                              Score: 10  Moves: 42 ]
+This is the east end of a corridor and has four rooms leading off it - one
+doorway leads to the north, another south, a third east while a fourth exit is
+to the northeast. The stairs down will return you to the throne room and the
+corridor continues west.
+   By your side is a large, friendly doberman.
+
+> d
+[ Throne Room                                           Score: 10  Moves: 43 ]
+This large and impressive hall must be the most important room in the building.
+The walls are panelled with fine wood and the floor is made of large wooden
+blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
+the building from one corner of the room. From the southern doorway a
+finely woven red carpet leads to the foot of a throne at the north end of the
+room and a brilliantly-coloured tapestry adorns the wall behind it. There are
+other rooms to the east and west.
+   By your side is a large, friendly doberman.
+
+> e
+[ Dining Room                                           Score: 10  Moves: 44 ]
+Giants must enjoy their meals! No expense has been spared to make this room an
+ideal place to eat. The long wooden table has a beautiful polish on it,
+reflecting the light from the torches which burn gently on the wall, and the
+chairs are delicately carved. Faint smells of cooking come from the north.
+   By your side is a large, friendly doberman.
+
+> get torch
+[ Dining Room                                           Score: 10  Moves: 45 ]
+You reach up and take a torch from the wall.
+
+> w
+[ Throne Room                                           Score: 10  Moves: 46 ]
+This large and impressive hall must be the most important room in the building.
+The walls are panelled with fine wood and the floor is made of large wooden
+blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
+the building from one corner of the room. From the southern doorway a
+finely woven red carpet leads to the foot of a throne at the north end of the
+room and a brilliantly-coloured tapestry adorns the wall behind it. There are
+other rooms to the east and west.
+   By your side is a large, friendly doberman.
+
+> s
+[ Entrance Hall                                         Score: 10  Moves: 47 ]
+This is the entrance hall of the building. The main doorway is to the south
+and rooms lead north and east while a flight of stone stairs leads down to the
+west. In the northwest corner is a gigantic suit of armour. When you look
+through the south doorway, you can see the sleeping giant.
+   By your side is a large, friendly doberman.
+
+> s
+[ Outside a Building                                    Score: 10  Moves: 48 ]
+You hold your breath and, trying once more not to wake him, step over the giant and out into the sunlight.
+
+The dog leaps across the giant's body and lands beside you.
+
+The building in front of you looks fairly normal apart from the doorway which
+looks out of proportion, being at least half as tall again as one would expect.
+The roof is made of thatch and there are a few small windows though they are
+all too high off the ground for you to reach. Lying by the doorway (which is
+to the north) is the most enormous giant you have ever seen. Luckily for you he
+is fast asleep. A path leads back into the forest to the south.
+   By your side is a large, friendly doberman.
+
+> s
+[ Middle of Forest                                      Score: 10  Moves: 49 ]
+This is the centre of the forest where various paths meet up. Taking into
+account the tortuous route that you have taken through the forest and the fact
+that very little light comes through the leaf canopy, it isn't surprising that
+you are completely disorientated and have no idea where each path will lead.
+   By your side is a large, friendly doberman.
+
+> s
+[ Crossroads                                            Score: 10  Moves: 50 ]
+You are standing at a crossroads in the middle of who-knows-where. A rickety
+signpost stands here and there's a dark forest to the north. A path leads west
+towards a small hill and east into a misty meadow. To the south you can hear
+the sound of the sea.
+   By your side is a large, friendly doberman.
+
+> e
+[ Path                                                  Score: 10  Moves: 51 ]
+You are walking along a path through a misty meadow. Tendrils of mist creep up
+around your ankles from the damp grass. To the east you can see the shore of a
+lake.
+   By your side is a large, friendly doberman.
+
+> e
+[ Lake Shore                                            Score: 10  Moves: 52 ]
+The path ends here at the gently-lapping waters of a small lake. Across the
+lake you can see an island on which is a small, wooden building.
+   A small sign leans crookedly near the water's edge.
+   Someone has left a sledgehammer here. ( lying by the sign )
+   By your side is a large, friendly doberman.
+
+> exam sign
+[ Lake Shore                                            Score: 10  Moves: 53 ]
+The sign looks newly-erected.  There's something written on it.
+
+> read it
+[ Lake Shore                                            Score: 10  Moves: 54 ]
+The sign says, in no uncertain terms:
+    ----------------------------
+   |   NO FISHING, SWIMMING OR  |
+   |   TRESPASSING IN ANY WAY   |
+   |                            |
+   |     KEEP AWAY - OR ELSE    |
+
+    ----------------------------
+There's a scrawled signature at the bottom but you can't read it clearly.
+
+> get hammer
+[ Lake Shore                                            Score: 10  Moves: 55 ]
+You pick up the heavy hammer.
+
+> exam lake
+[ Lake Shore                                            Score: 10  Moves: 56 ]
+The lake is calm but when you touch the water it is icily cold. There's no way you could swim in it without the risk of hypothermia. Under the surface of the water you can see the faint outline of a long line of stones, leading east towards the far side of the lake.
+
+> exam stones
+[ Lake Shore                                            Score: 10  Moves: 57 ]
+Three of them seem to have faint carvings on their surfaces.  The first is a carving of a ring, the second a shield and the third a suit of armour.
+
+> w
+[ Path                                                  Score: 10  Moves: 58 ]
+You are walking along a path through a misty meadow. Tendrils of mist creep up
+around your ankles from the damp grass. To the east you can see the shore of a
+lake.
+   By your side is a large, friendly doberman.
+
+> w
+[ Crossroads                                            Score: 10  Moves: 59 ]
+You are standing at a crossroads in the middle of who-knows-where. A rickety
+signpost stands here and there's a dark forest to the north. A path leads west
+towards a small hill and east into a misty meadow. To the south you can hear
+the sound of the sea.
+   By your side is a large, friendly doberman.
+
+> s
+[ Cliff Top                                             Score: 10  Moves: 60 ]
+You are standing on top of a high cliff. At the base of the cliff, the sea
+rages and waves crash against the jagged rocks far below. Seagulls cry as they
+wheel in the air above you and a cold wind blows off the sea, bringing the tang
+of salt to your lips. A young birch tree is growing at the edge of the cliff
+despite the fierce sea winds which threaten to uproot it.
+   A sturdy plank lies here. ( against the tree )
+   By your side is a large, friendly doberman.
+
+> exam tree
+[ Cliff Top                                             Score: 10  Moves: 61 ]
+The tree has been twisted into a strange shape by the strong winds. Its branches are few but one branch, looking a bit stronger than the others, hangs over the edge of the cliff.
+
+> exam branch
+[ Cliff Top                                             Score: 10  Moves: 62 ]
+It looks strong enough to bear your weight. Whether the same can be said for the tree is another matter!
+
+> tie rope to branch
+[ Cliff Top                                             Score: 10  Moves: 63 ]
+Using your best boy scout knot, you tie the rope to the branch of the tree and give it a sharp tug to make sure it is tight.
+
+> climb rope
+[ Foot of Cliff                                         Score: 12  Moves: 64 ]
+The dog whines as he sees that you are leaving him behind. You give him a final pat and say, "See you soon, boy." Then, taking a firm grip on the rope, you start to slide down it. You're about half-way down when you hear an ominous creaking. Looking up, you see the branch is bending quite considerably. You try to speed up and have almost reached the bottom of the rope when there's an almighty "crack!" and the branch breaks away. You fall to the bottom of the cliff and the rope and branch land beside you.
+
+You're standing at the foot of a steep cliff. A beach leads east and west into
+the distance.
+   There's a broken branch lying here. A rope is tied to it.
+
+> untie rope
+[ Foot of Cliff                                         Score: 12  Moves: 65 ]
+You untie the rope again and coil it round your arm.
+
+> e
+[ East End of Beach                                     Score: 12  Moves: 66 ]
+You appear to have reached the eastern limit of the beach. Sand and small shells crunch under your feet as you survey the grey sea which seems to go on for ever. The cliff rises behind you to the north but cut into the cliff is a small cave.
+
+> n
+[ Small Cave                                            Score: 12  Moves: 67 ]
+This small cave smells of seaweed which is hardly surprising as the walls and ceiling are festooned in the stuff. The whole cave feels very damp and you realise that it was probably hollowed out ages ago by the sea and would fill with water at high tide. A small hole is in the floor and conveniently next to it is a small stalagmite.
+
+> tie rope to stalagmite
+[ Small Cave                                            Score: 12  Moves: 68 ]
+Making a double-reversed, half-hitched, overhand slip knot, you fasten the rope round the stalagmite and lower the free end down the hole in the floor.
+
+> s
+[ East End of Beach                                     Score: 12  Moves: 69 ]
+You appear to have reached the eastern limit of the beach. Sand and small shells crunch under your feet as you survey the grey sea which seems to go on for ever. The cliff rises behind you to the north but cut into the cliff is a small cave.
+
+> w
+[ Foot of Cliff                                         Score: 12  Moves: 70 ]
+You're standing at the foot of a steep cliff. A beach leads east and west into
+the distance.
+   There's a long branch lying here.
+
+> w
+[ West End of Beach                                     Score: 12  Moves: 71 ]
+The beach ends here in a jumbled pile of boulders which have presumably fallen from the cliff above. The sea crashes against them and sends plumes of spray into the air.
+
+> exam boulders
+[ West End of Beach                                     Score: 12  Moves: 72 ]
+The boulders come in a whole range of sizes. There are enormous boulders which a team of giants would find hard to shift, huge boulders that are encrusted with lichen, medium boulders which would squash you if they rolled onto you and small boulders which would probably do you a lot of damage too. Right at the bottom of the pile of boulders, you find a really small rock.
+
+> get rock
+[ West End of Beach                                     Score: 12  Moves: 73 ]
+You pick up the teeny-weeny rock.
+
+> e
+[ Foot of Cliff                                         Score: 12  Moves: 74 ]
+You're standing at the foot of a steep cliff. A beach leads east and west into
+the distance.
+   There's a long branch lying here.
+
+> get branch
+[ Foot of Cliff                                         Score: 12  Moves: 75 ]
+You pick up the broken branch.
+
+> e
+[ East End of Beach                                     Score: 12  Moves: 76 ]
+You appear to have reached the eastern limit of the beach. Sand and small shells crunch under your feet as you survey the grey sea which seems to go on for ever. The cliff rises behind you to the north but cut into the cliff is a small cave.
+
+> n
+[ Small Cave                                            Score: 12  Moves: 77 ]
+This small cave smells of seaweed which is hardly surprising as the walls and
+ceiling are festooned in the stuff. The whole cave feels very damp and you
+realise that it was probably hollowed out ages ago by the sea and would fill
+with water at high tide. A small hole is in the floor and conveniently next to
+it is a small stalagmite.
+   The rope is tied to the stalagmite and dangles into the hole in the floor.
+
+> climb rope
+[ Small Cave                                            Score: 14  Moves: 78 ]
+Well, the stalagmite looks a lot stronger than the branch so you assume you'll be safer this time as you start to climb down the rope. Luckily you're correct. But you hadn't bargained for the fact that the rope wasn't quite long enough to reach the bottom and you have to fall the last ten or twelve feet.
+
+It's very wet underfoot here ... I wonder when high tide is?
+
+Apart from the rope hanging down from the small hole in the ceiling (which is
+out of reach unless you've got any bright ideas), the only exit from this small
+cave leads north into darkness.
+   The end of the rope is dangling through the hole in the cave ceiling.
+
+> n
+[ Junction                                              Score: 14  Moves: 79 ]
+Four tunnels meet here at a small junction. The south exit leads back to the entrance. A narrow tunnel dips down to the north. West is a wider tunnel which leads slightly uphill and to the east is a fourth exit.
+
+> n
+[ Dead End                                              Score: 14  Moves: 80 ]
+This dead end is ankle-deep in sludgy water, probably from the high tide (whenever that is, was or will be again) ...
+
+> s
+[ Junction                                              Score: 14  Moves: 81 ]
+Four tunnels meet here at a small junction. The south exit leads back to the entrance. A narrow tunnel dips down to the north. West is a wider tunnel which leads slightly uphill and to the east is a fourth exit.
+
+> w
+[ Bend                                                  Score: 14  Moves: 82 ]
+This tunnel is narrow and feels warm after the dampness you first felt on entering the cave system. It leads down to the east or up to the south.
+
+> s
+[ Warm Cave                                             Score: 14  Moves: 83 ]
+The tunnel ends here in a roomy cave. The exit is cut into the north wall. It's quite warm in here, in fact the west wall feels especially hot to the touch.
+
+> exam wall
+[ Warm Cave                                             Score: 14  Moves: 84 ]
+You run your hand over the wall. It definitely feels warm and you notice that when you rap your knuckles against it, there's a hollow, echoing sound from behind it.
+
+> hit wall with hammer
+[ Warm Cave                                             Score: 16  Moves: 85 ]
+You swing the sledgehammer a few times experimentally, then lunge at the wall. It takes quite a time, making you hot and sweaty, but eventually you manage to bash a hole through into the room next door. A cloud of steam and hot air leaks through the gap, causing you to cough and choke.
+
+The tunnel ends here in a roomy cave. The exit is cut into the north wall.
+It's quite warm in here, in fact the west wall feels especially hot to the
+touch.
+   A hole has been bashed through the west wall.
+
+> drop hammer
+[ Warm Cave                                             Score: 16  Moves: 86 ]
+You drop the hammer.
+
+> w
+[ Dragon's Lair                                         Score: 16  Moves: 87 ]
+Now you can see the reason why this section of the caves is so warm. Sitting in
+the middle of the room is a huge green dragon, belching clouds of steam and
+small jets of fire. A few bits and pieces of treasure lie on the floor - a
+goblet, a carved figurine, a small helmet and other similar objects. The hole
+you bashed in the wall is to your east while a dragon-shaped crawl leads to the
+west.
+   An enormous dragon stares at you, unblinking.
+
+> wait
+You almost jump out of your skin when a mellow voice speaks and you realise
+it's the dragon!
+   "Excuse me, I don't suppose you've got a moment, have you?"
+You splutter a few times, then manage to nod your head frantically.
+   "Oh good. You see, I've got a bit of a problem. Silly of me, I know, but a
+few hours ago, I was flying around when I saw this dwarf walking along the
+path through the forest up near the giants' place ... you know where I mean?"
+You nod again, inanely.
+   "Well, disgusting I know, but I was a mite peckish so - well, I ate him,
+let's be frank about it." He smiles again. "Small, but quite tasty apart from
+one thing, his shield. I've got the darn thing caught between my back teeth.
+You haven't got anything I could use to pick it out with, have you?"
+He holds out a huge clawed foot, and cocks his head on one side, expectantly.
+          --- HIT ANY KEY ---
+
+g
+
+[ Dragon's Lair                                         Score: 19  Moves: 88 ]
+Now you can see the reason why this section of the caves is so warm. Sitting in
+the middle of the room is a huge green dragon, belching clouds of steam and
+small jets of fire. A few bits and pieces of treasure lie on the floor - a
+goblet, a carved figurine, a small helmet and other similar objects. The hole
+you bashed in the wall is to your east while a dragon-shaped crawl leads to the
+west.
+   An enormous dragon stares at you, unblinking.
+
+> give branch to dragon
+[ Dragon's Lair                                         Score: 21  Moves: 89 ]
+You hold out the branch to the dragon and he grasps it between two talons.
+   "Oh, I say, this looks ideal. Thank you SO much. Excuse me a second."
+He turns his back on you and you hear muffled scraping noises and a few grunts.
+Then there's a popping sound and a small shield flies across the room and out
+through the west exit. The dragon turns back with a huge grin and hands the
+branch back to you.
+
+"You've really saved my life. I can't thank you enough, that shield was driving me crazy. Perhaps I can do you a favour in return ..."
+
+"You see, I know a bit about how you came here," he continues, tapping his muzzle with a claw, knowledgeably, "and I'd like to help." Then he adds,
+
+   "My first covers floors, my next flies in the breeze,
+    My third keeps you dry, my fourth covers your knees,
+    My fifth gives you knowledge, my last covets wealth,
+    An excellent riddle, I made it myself."
+He grins at you again and says, "Not bad for spur-of-the-moment, what? Oh, and
+take this. It will give you another clue and be invaluable in your travels."
+Something drops from his foot with a muffled 'plunk' onto the floor. Looking
+down, you see a small, brown marble.
+
+> drop branch
+[ Dragon's Lair                                         Score: 21  Moves: 90 ]
+You drop the branch.
+
+> get brown marble
+[ Dragon's Lair                                         Score: 21  Moves: 91 ]
+You pick up the brown marble.
+
+> e
+[ Warm Cave                                             Score: 21  Moves: 92 ]
+The tunnel ends here in a roomy cave. The exit is cut into the north wall.
+It's quite warm in here, in fact the west wall feels especially hot to the
+touch.
+   Someone has left a sledgehammer here.
+   A hole has been bashed through the west wall.
+
+> n
+[ Bend                                                  Score: 21  Moves: 93 ]
+This tunnel is narrow and feels warm after the dampness you first felt on entering the cave system. It leads down to the east or up to the south.
+
+> e
+[ Junction                                              Score: 21  Moves: 94 ]
+Four tunnels meet here at a small junction. The south exit leads back to the entrance. A narrow tunnel dips down to the north. West is a wider tunnel which leads slightly uphill and to the east is a fourth exit.
+
+> e
+[ Dead End                                              Score: 21  Moves: 95 ]
+The first thing to strike you when you enter this dead end is how dark it is in here. You can just about make out the far wall and a bit of debris on the floor and that's it.
+
+> exam cave
+[ Dead End                                              Score: 21  Moves: 96 ]
+Part-way up the wall, you find a narrow ledge.
+
+> u
+[ Ledge                                                 Score: 21  Moves: 97 ]
+With a lot of huffing and puffing, you manage to scramble up to the ledge. You don't feel very secure but you're up there!
+
+This ledge is only just about wide enough for you to stand on, and it's crumbling alarmingly. The floor of the cave is below you, and you can see a narrow crawl leading off to the north.
+
+> n
+[ Lake Shore                                            Score: 21  Moves: 98 ]
+You have emerged onto the shore of a large subterranean lake, dimly lit by phosphorescent growths on the walls. Small waves lap on the shingle beach and you can dimly make out the other side of the lake where a huge pinnacle of rock points into the air. A wall of rock stops you going east but the beach continues to the west.
+
+> w
+[ Lake Shore                                            Score: 21  Moves: 99 ]
+This is the farthest western edge of the lake. The shingle beach and the water stop dead as they meet the wall of the cave which reaches up into pitch darkness. Lying in the water, just in front of you, is a small, wooden boat.
+
+> exam boat
+[ Lake Shore                                           Score: 21  Moves: 100 ]
+The boat is rather primitively constructed of rough planks of wood and has a short mast on which is hanging a red sail. On the side is painted the name "Fremont". A chunky seat has been cobbled together out of a few odds and ends of wood and fitted into the middle of the boat, just below the mast. The sail of the boat is lowered and the small craft lies still in the water.
+
+> enter it
+[ Lake                                                 Score: 21  Moves: 101 ]
+You clamber into the boat.
+
+You're sitting in the boat on the calm waters of a large, subterranean lake. The lake stretches off in all directions except south. To the south is the shore of the lake.
+
+> raise sail
+[ Lake                                                 Score: 21  Moves: 102 ]
+You can hear a strange rumbling noise to the northeast.
+
+As you raise the sail, a small breeze springs up from nowhere, then builds into a sizeable wind. The boat rocks in the water in response.
+
+> n
+[ Lake                                                 Score: 21  Moves: 103 ]
+You can hear a strange rumbling noise to the northeast.
+
+You're sitting in the boat on the calm waters of a large, subterranean lake. The lake stretches off in all directions.
+
+> w
+[ Lake                                                 Score: 21  Moves: 104 ]
+You're sitting in the boat on the calm waters of a large, subterranean lake. A fish leaps nearby, then vanishes below the water. The lake stretches off in all directions.
+
+> w
+[ Lake                                                 Score: 21  Moves: 105 ]
+You can hear a strange rumbling noise in the distance to the northeast.
+
+You're sitting in the boat on the calm waters of a large, subterranean lake. There is a small gravel shore to the west and the lake stretches off in all other directions.
+
+> lower sail
+[ Lake                                                 Score: 21  Moves: 106 ]
+You lower the sail again and the wind dies to a soft breeze, then fades completely. The movement of the boat is stilled.
+
+> w
+[ Gravel Shore                                         Score: 21  Moves: 107 ]
+You step out of the boat and back onto dry land.
+
+Gravel crunches beneath your feet as you pace this tiny shore. Digging your hands into the small pieces of rock, you watch them running through your fingers and slowly settling on the ground in uneven mounds.  The little boat is in the lake to your east.
+
+> dig gravel
+[ Gravel Shore                                         Score: 23  Moves: 108 ]
+You sift through the gravel with your hands and turn up a little, green marble.
+
+> get green marble
+[ Gravel Shore                                         Score: 23  Moves: 109 ]
+You pick up the green marble.
+
+> e
+[ Lake                                                 Score: 23  Moves: 110 ]
+You clamber into the boat.
+
+You're sitting in the boat on the calm waters of a large, subterranean lake. There is a small gravel shore to the west and the lake stretches off in all other directions.
+
+> raise sail
+[ Lake                                                 Score: 23  Moves: 111 ]
+You can hear a strange rumbling noise in the distance to the northeast.
+
+As you raise the sail, a small breeze springs up from nowhere, then builds into a sizeable wind. The boat rocks in the water in response.
+
+> e
+[ Lake                                                 Score: 23  Moves: 112 ]
+You're sitting in the boat on the calm waters of a large, subterranean lake. A fish leaps nearby, then vanishes below the water. The lake stretches off in all directions.
+
+> e
+[ Lake                                                 Score: 23  Moves: 113 ]
+You're sitting in the boat on the calm waters of a large, subterranean lake. The lake stretches off in all directions.
+
+> e
+[ Lake                                                 Score: 23  Moves: 114 ]
+You can hear a strange rumbling noise in the distance to the northeast.
+
+You're sitting in the boat on the calm waters of a large, subterranean lake. The water laps against the side of the boat. The lake stretches off in all directions.
+
+> n
+[ Lake                                                 Score: 23  Moves: 115 ]
+You can hear a strange rumbling noise to the northeast.
+
+You're sitting in the boat on the calm waters of a large, subterranean lake. The lake stretches off in all directions. To the east you can hear a strange, rushing sound.
+
+> n
+[ Lake                                                 Score: 23  Moves: 116 ]
+You can hear a strange rumbling noise to the east.
+
+You're sitting in the boat on the calm waters of a large, subterranean lake. A small sandy beach lies to the north while the lake leads in all other directions.
+
+> lower sail
+[ Lake                                                 Score: 23  Moves: 117 ]
+You can hear a strange rumbling noise to the southeast.
+
+You lower the sail again and the wind dies to a soft breeze, then fades completely. The movement of the boat is stilled.
+
+> n
+[ Sandy Beach                                          Score: 23  Moves: 118 ]
+You step out of the boat and back onto dry land.
+
+Walking on this sandy beach brings back memories of your childhood when you used to search for shells or pretty stones. But the sand soon gives way to rocks and out of these rises a huge pillar of rock. It looks man-made ... in fact, you fancy you can see small hand-holds leading up to the top.  Back to the south, the small boat awaits you.
+
+> u
+[ Top of pinnacle                                      Score: 23  Moves: 119 ]
+The ceiling of the underground cave is still high above you, its surface undulating in strange rocky waves with ledges built out at strange angles and holes leading into darkness.  But looking around you, you see that the top of the pinnacle is strangely flat and smooth apart from one large rock which appears to have a small carving incised into it. From here you can see right across the lake to the south shore where you first tested your seamanship. To the west, you can see another patch of land though you can't make out any great detail. Further south and east is a strange wall of spray, rising high into the air.
+
+> exam carving
+[ Top of pinnacle                                      Score: 25  Moves: 120 ]
+There is a carving crudely etched into the rock. It consists of just two short
+sentences.
+   'So you think you're so clever? Remember, pride comes before a fall.'
+As you ponder these words, you hear a strange noise from above and, looking up,
+see a large boulder falling from a ledge in the sloping ceiling high above you.
+Just in time, you leap back out of the way and the boulder falls with a huge
+splash into the water below.  Glancing up again, you are just in time to see a
+figure disappearing into the shadows and a muffled curse of 'Darn it!' reaches
+your ears.
+
+> exam carving
+[ Top of pinnacle                                      Score: 25  Moves: 121 ]
+Looking again, you see that the boulder must have struck the carving as it fell
+because only a few letters remain.
+   '......o......? ........i........b.........'
+
+> d
+[ Sandy Beach                                          Score: 25  Moves: 122 ]
+Walking on this sandy beach brings back memories of your childhood when you used to search for shells or pretty stones. But the sand soon gives way to rocks and out of these rises a huge pillar of rock. It looks man-made ... in fact, you fancy you can see small hand-holds leading up to the top.  Back to the south, the small boat awaits you.
+
+> s
+[ Lake                                                 Score: 25  Moves: 123 ]
+You clamber into the boat.
+
+You're sitting in the boat on the calm waters of a large, subterranean lake. A small sandy beach lies to the north while the lake leads in all other directions.
+
+> raise sail
+[ Lake                                                 Score: 25  Moves: 124 ]
+You can hear a strange rumbling noise to the southeast.
+
+As you raise the sail, a small breeze springs up from nowhere, then builds into a sizeable wind. The boat rocks in the water in response.
+
+> s
+[ Lake                                                 Score: 25  Moves: 125 ]
+You're sitting in the boat on the calm waters of a large, subterranean lake. The lake stretches off in all directions. To the east you can hear a strange, rushing sound.
+
+> e
+[ Lake                                                 Score: 25  Moves: 126 ]
+You can hear a strange rumbling noise to the east.
+
+You're sitting in the boat on the calm waters of a large, subterranean lake. However, to the east is a wall of spray ... you're on the rim of a huge waterfall! Go that way if you dare; otherwise safer routes lead in all other directions.
+
+> e
+[ Falling ... Falling ...                              Score: 25  Moves: 127 ]
+Bravely, you sail off the top of the waterfall. The boat (and you) fall down ... and down ...
+
+It's a long way down from here!
+
+> open umbrella
+[ Falling ... Falling ...                              Score: 25  Moves: 128 ]
+Gosh, what a view ... H-E-L-P!
+
+You try to open the umbrella but it's very stiff and you find you can only partially open it.
+
+> again
+[ Edge of Underground River                            Score: 27  Moves: 129 ]
+You'd better think of something, and quickly, because there are jagged rocks below you.
+
+Even though you've tried to open the umbrella before, and failed, you decide this may be your last hope and grasping the brolly firmly in your sticky hand, you pull it open as far as you can. The speed of your descent pulls it completely open and you float gently to the ground. So miracles CAN happen! Sadly, nothing could save your boat and it is smashed to smithereens on the rocks.
+
+You're standing on a ledge on the edge of an underground river which enters this subterranean cavern from the north and exits through a rough fissure to the south. The water is very rough and you're drenched from the spray from both the river and the waterfall which falls from above. There's a small wooden door in the rock wall to the west of you.
+
+> drop umbrella
+[ Edge of Underground River                            Score: 27  Moves: 130 ]
+You drop the umbrella.
+
+> exam door
+[ Edge of Underground River                            Score: 27  Moves: 131 ]
+It's closed and locked.
+
+> unlock it
+[ Edge of Underground River                            Score: 27  Moves: 132 ]
+You unlock the door and open it.
+
+> drop key
+[ Edge of Underground River                            Score: 27  Moves: 133 ]
+You drop the key.
+
+> w
+[ Underground Room                                     Score: 27  Moves: 134 ]
+This small room has been cut into the rock and the air in here is damp from the
+river outside to the east. A series of roughly-hewn rock steps leads upwards to
+the north.
+   There's a hessian sack thrown in one corner of the room.
+
+> exam sack
+[ Underground Room                                     Score: 27  Moves: 135 ]
+The sack is fairly large and made of rough hessian. It looks .... lumpy. You test its weight - it's very heavy.
+
+> pull it
+[ Underground Room                                     Score: 29  Moves: 136 ]
+You drag the sack into the middle of the room to reveal a small ring lying on the ground. It looks quite valuable. You move the ring towards you and push the sack back to where you found it.
+
+> get ring
+[ Underground Room                                     Score: 29  Moves: 137 ]
+You pick up the silver ring.
+
+> exam it
+[ Underground Room                                     Score: 29  Moves: 138 ]
+The ring looks about your size. It looks as though it's made of silver but you sense it's really made from some metal which is far more valuable than that and possibly magical, you deduce, from the strange glow which emanates from it. On the front is fixed a round seal with an intricate carving of a faun and a dancing nymph on it.
+
+> wear it
+[ Underground Room                                     Score: 29  Moves: 139 ]
+As you put the ring onto your finger you feel a small jolt of electricity. It subsides and then a strange feeling washes over you. Your skin tingles and your hair stands on end with static electricity. Then the feeling passes and your hair goes back to normal - though you fancy that if you looked in a mirror it might be slightly curlier than before.
+
+> u
+[ Dark Forest                                          Score: 31  Moves: 140 ]
+You climb the stairs, taking care because in places they are so worn as to be quite dangerous. They twist and turn and finally you see a gleam of light above you. You push apart some branches and find yourself in thick undergrowth. Striking out in a random direction, you push through tangled vines and shrubbery and walk round a tree to find yourself back on the path in the middle of the forest.
+
+You are walking through a dark and gloomy forest. A path of beaten earth leads south to the crossroads or north, deeper into the forest, past a huge oak tree.
+
+> s
+[ Crossroads                                           Score: 31  Moves: 141 ]
+You are standing at a crossroads in the middle of who-knows-where. A rickety signpost stands here and there's a dark forest to the north. A path leads west towards a small hill and east into a misty meadow. To the south you can hear the sound of the sea.
+
+> s
+[ Cliff Top                                            Score: 31  Moves: 142 ]
+You are standing on top of a high cliff. At the base of the cliff, the sea
+rages and waves crash against the jagged rocks far below. Seagulls cry as they
+wheel in the air above you and a cold wind blows off the sea, bringing the tang
+of salt to your lips. A young birch tree is growing at the edge of the cliff
+despite the fierce sea winds which threaten to uproot it.
+   One branch of the tree has been badly damaged.
+   A sturdy plank lies here. ( against the tree )
+   By your side is a large, friendly doberman.
+
+> wait
+[ Cliff Top                                            Score: 31  Moves: 143 ]
+The dog whirls round at the sound of your footsteps and you'd swear you see him give a sloppy grin. He bounds over to you and jumps up and down, licking your face and giving barks of delight. Finally, exhausted, he sinks down by your side, wagging his tail.
+
+> n
+[ Crossroads                                           Score: 31  Moves: 144 ]
+You are standing at a crossroads in the middle of who-knows-where. A rickety
+signpost stands here and there's a dark forest to the north. A path leads west
+towards a small hill and east into a misty meadow. To the south you can hear
+the sound of the sea.
+   By your side is a large, friendly doberman.
+
+> w
+[ Side of a Small Hill                                 Score: 31  Moves: 145 ]
+You are plodding along a hillside path which winds up the hill towards a castle
+to the west or down to the crossroads to the east.
+   By your side is a large, friendly doberman.
+
+> w
+[ Outside a Castle                                     Score: 31  Moves: 146 ]
+On top of the hill is a large, stone castle, heavily-fortified against
+intruders. Four turrets with narrow windows reach into the sky at each corner;
+the right-hand front turret has a blue flag fluttering in the breeze.  Soldiers
+armed with bows and arrows look down nervously from the battlements. The
+entrance to the castle lies over a drawbridge to the northwest and a path
+leads along the moat to the north and south.
+   The drawbridge of the castle is raised.
+   By your side is a large, friendly doberman.
+
+> wait
+[ Outside a Castle                                     Score: 31  Moves: 147 ]
+Suddenly a voice from above bellows forth.
+   "Haw, haw, haw. What have we here?"
+A chorus of chuckles joins in and you look up to see a particularly
+obnoxious-looking knight and a few other unsavoury characters leaning over the
+battlements. He picks at his teeth with the point of his dagger, grins at
+you and adds,
+
+"Looking for something? Not in here, sonny." He runs his hand over the breastplate of his rusting suit of armour. "Only knights can come in here." Then as an afterthought he adds, somewhat sarcastically you feel,
+
+   "Sorry!"
+
+> exam flag
+[ Outside a Castle                                     Score: 31  Moves: 148 ]
+The flag is triangular in shape. The background fabric is a rich blue and appliqued onto it is a white harp.
+
+> s
+[ Rear of Castle                                       Score: 31  Moves: 149 ]
+You are standing by the moat at the rear of the castle. A path leads north and
+south back to the front of the castle and the wall of the castle is about 20
+feet from where you're standing ... across the moat! High turrets reach into
+the sky at each corner of the building.
+   By your side is a large, friendly doberman.
+
+> wait
+[ Rear of Castle                                       Score: 34  Moves: 150 ]
+Before you can do anything, your attention is caught by movement from high up in one of the castle's turrets. A slender hand is waving from one of the windows. Suddenly it disappears, only to re-emerge holding what looks like a small box, which it throws towards you. The box (yes, you were right) lands by your feet and gives a small bounce, catapulting it into the moat where it floats, just out of your reach.
+
+> remove boots
+[ Rear of Castle                                       Score: 34  Moves: 151 ]
+You take off the boots.
+
+> drop them
+[ Rear of Castle                                       Score: 34  Moves: 152 ]
+You drop the boots.
+
+> drop torch
+[ Rear of Castle                                       Score: 34  Moves: 153 ]
+You drop the torch. Oops! It went out!
+
+> swim
+[ In the Moat                                          Score: 36  Moves: 154 ]
+You have a quick look at the moat. The water is rather dirty but you can't see anything moving about in it. Taking a deep breath, you jump from the path, landing with a faint "splosh" in the moat. Using a gentle dog-paddle, you swim across to the grille.
+
+You're swimming in the moat, close to the grille. As you reflect on the effect
+this disgusting water is having on your clothes, not to mention your health,
+you think that Sergeant Oklib has a lot to answer for. You also hope you get
+the chance to tell him how you feel about what he's done to you.
+   There's a small, carved box here. ( bobbing in the water )
+   The doberman is doing the 'dog paddle' next to you.
+
+> exam dog
+[ In the Moat                                          Score: 36  Moves: 155 ]
+He seems to be an excellent swimmer.
+
+> exam grille
+[ In the Moat                                          Score: 36  Moves: 156 ]
+The grille is made of fine but closely-spaced iron bars. As you peer through the gaps between the bars, you can see a small room on the other side.
+
+> exam room
+[ In the Moat                                          Score: 36  Moves: 157 ]
+In the room is a shining shield and you realise that it is from this that the blue glow emanates.
+
+> exam shield
+[ In the Moat                                          Score: 36  Moves: 158 ]
+The shield is small, made of what appears to be silver. It is engraved with mystic signs and symbols which you cannot decipher and it emits an eerie blue glow which seems to come from deep within the metal.
+
+> get it
+[ In the Moat                                          Score: 36  Moves: 159 ]
+Kicking your feet in the water to keep yourself afloat, you reach out one hand and grasp one bar of the grille. With your other hand, you reach between the bars but, though you stretch and strain, you are unable to touch the shield. After a moment you realise that even if you could manage to grasp the shield, it would never pass between the bars.
+
+> get box
+[ In the Moat                                          Score: 36  Moves: 160 ]
+Okay.
+
+> out
+[ Rear of Castle                                       Score: 34  Moves: 161 ]
+You clamber out of the moat onto the path. With a grimace you look down at your filthy, sodden clothing. It may not have been the height of fashion before but now ... yuk! Luckily the sun is fairly warm so, muttering various curses against Oklib, you strip off, wring out your clothes as best you can and settle down by the moat (hoping no-one passes) until your clothing has dried. After a few hours, you don your clothing again, feeling presentable enough to continue on your quest.
+
+You are standing by the moat at the rear of the castle. A path leads north and
+south back to the front of the castle and the wall of the castle is about 20
+feet from where you're standing ... across the moat! High turrets reach into
+the sky at each corner of the building.
+   There is a pair of heavy boots here.
+   There's a torch lying here. It isn't alight.
+   By your side is a large, friendly doberman.
+
+> get boots
+[ Rear of Castle                                       Score: 34  Moves: 162 ]
+You pick up the heavy boots.
+
+> wear them
+[ Rear of Castle                                       Score: 34  Moves: 163 ]
+Okay.
+
+> get torch
+[ Rear of Castle                                       Score: 34  Moves: 164 ]
+You pick up the unlit torch.
+
+> exam box
+[ Rear of Castle                                       Score: 34  Moves: 165 ]
+The box is small and made from a dark brown wood. Its surface is intricately carved with a pastoral scene featuring dancing fauns and nymphs. It has a round depression on the front where you'd expect the lock to be.
+
+> exam depression
+[ Rear of Castle                                       Score: 34  Moves: 166 ]
+The depression is round and incised into the front of the box.
+
+> put ring in depression
+[ Rear of Castle                                       Score: 35  Moves: 167 ]
+You fit the ring into the depression in the front of the box. It fits and you
+give it a slight push and a twist. The lid of the box flies open!
+The box is small and made from a dark brown wood. Its surface is intricately
+carved with a pastoral scene featuring dancing fauns and nymphs. It has a round
+depression on the front where you'd expect the lock to be.
+Which contains:
+   blue marble ( in the box )
+   red marble ( in the box )
+   black marble ( in a corner of the bo)
+
+> s
+[ Outside a Castle                                     Score: 35  Moves: 168 ]
+On top of the hill is a large, stone castle, heavily-fortified against
+intruders. Four turrets with narrow windows reach into the sky at each corner;
+the right-hand front turret has a blue flag fluttering in the breeze.  Soldiers
+armed with bows and arrows look down nervously from the battlements. The
+entrance to the castle lies over a drawbridge to the northwest and a path
+leads along the moat to the north and south.
+   The drawbridge of the castle is raised.
+   By your side is a large, friendly doberman.
+
+> e
+[ Side of a Small Hill                                 Score: 35  Moves: 169 ]
+You are plodding along a hillside path which winds up the hill towards a castle
+to the west or down to the crossroads to the east.
+   By your side is a large, friendly doberman.
+
+> e
+[ Crossroads                                           Score: 35  Moves: 170 ]
+You are standing at a crossroads in the middle of who-knows-where. A rickety
+signpost stands here and there's a dark forest to the north. A path leads west
+towards a small hill and east into a misty meadow. To the south you can hear
+the sound of the sea.
+   By your side is a large, friendly doberman.
+
+> n
+[ Dark Forest                                          Score: 35  Moves: 171 ]
+You are walking through a dark and gloomy forest. A path of beaten earth leads
+south to the crossroads or north, deeper into the forest, past a huge oak tree.
+   By your side is a large, friendly doberman.
+
+> n
+[ Middle of Forest                                     Score: 35  Moves: 172 ]
+As you walk deeper into the forest, the trees crowd around the path which twists and turns until you are completely confused about which way you are facing. Finally, pushing your way between two bushes that are encroaching on the path, you arrive at the middle of the forest.
+
+This is the centre of the forest where various paths meet up. Taking into
+account the tortuous route that you have taken through the forest and the fact
+that very little light comes through the leaf canopy, it isn't surprising that
+you are completely disorientated and have no idea where each path will lead.
+   By your side is a large, friendly doberman.
+
+> nw
+[ Outside a Building                                   Score: 35  Moves: 173 ]
+Eeny, meeny, miney ... mo! Decisively, you take a small path that leads off in a direction you believe to be northwest. Thorns tug at your clothes as you follow a winding path which (finally) emerges from the forest in front of a long, stone building.
+
+The building in front of you looks fairly normal apart from the doorway which
+looks out of proportion, being at least half as tall again as one would expect.
+The roof is made of thatch and there are a few small windows though they are
+all too high off the ground for you to reach. Lying by the doorway (which is
+to the north) is the most enormous giant you have ever seen. Luckily for you he
+is fast asleep. A path leads back into the forest to the south.
+   By your side is a large, friendly doberman.
+
+> n
+[ Entrance Hall                                        Score: 35  Moves: 174 ]
+Whoops! As you climb across the giant's body, your left foot just clips his ear. You hold your breath as the giant mutters in his sleep, brushes at his ear and continues to snore sonorously.
+
+The dog growls slightly at the giant, then leaps him once again, landing beside you in the hallway.
+
+This is the entrance hall of the building. The main doorway is to the south
+and rooms lead north and east while a flight of stone stairs leads down to the
+west. In the northwest corner is a gigantic suit of armour. When you look
+through the south doorway, you can see the sleeping giant.
+   By your side is a large, friendly doberman.
+
+> e
+[ Guard Room                                           Score: 35  Moves: 175 ]
+This small room is the sleeping quarters of a guard - presumably the giant who
+is "guarding" the entrance. A long, solid bed lies along the north wall and a
+heavy wooden chest is at the foot of the bed. The entrance hall is to your west
+and a short flight of stone steps leads up to the east. At the top of the steps
+you can see daylight.
+   By your side is a large, friendly doberman.
+
+> e
+[ Watchtower                                           Score: 35  Moves: 176 ]
+This is the top of a brick-walled watchtower which gives a good view of the
+surrounding countryside. As you pivot and look in all directions, you can see a
+lake with an island on which is a small wooden structure, a castle and the
+crossroads where you started. Far in the distance you can see the sea.
+   By your side is a large, friendly doberman.
+
+> exam wall
+[ Watchtower                                           Score: 35  Moves: 177 ]
+You look closely at the walls and see that one of the walls has very rough brickwork, the mortar around one brick crumbling badly. The dog paws at the wall, looks up at you and whines.
+
+> scrape mortar
+[ Watchtower                                           Score: 37  Moves: 178 ]
+You scrape at the mortar around the brick. Seeing what you're doing, the dog joins in. His strong claws gouge into the mortar and soon the brick comes away. Putting it on the ground, you admire the hole you have made in the wall.
+
+This is the top of a brick-walled watchtower which gives a good view of the
+surrounding countryside. As you pivot and look in all directions, you can see a
+lake with an island on which is a small wooden structure, a castle and the
+crossroads where you started. Far in the distance you can see the sea.
+   One of the walls has a hole in it.
+      There's a small box here ( in the hole )
+   Some vandal has dropped a brick here.
+   By your side is a large, friendly doberman.
+
+> get small box
+[ Watchtower                                           Score: 37  Moves: 179 ]
+You pick up the small box.
+
+> exam it
+[ Watchtower                                           Score: 37  Moves: 180 ]
+The box is small and made of a light-coloured wood. There's a small clasp on the front for opening and closing it.
+
+> open it
+[ Watchtower                                           Score: 37  Moves: 181 ]
+The box is small and made of a light-coloured wood. There's a small clasp on
+the front for opening and closing it.
+Which contains:
+   white paper ( in the box )
+   purple marble ( in the box )
+
+> get purple marble
+[ Watchtower                                           Score: 37  Moves: 182 ]
+You pick up the purple marble.
+
+> get paper
+[ Watchtower                                           Score: 37  Moves: 183 ]
+You pick up the white paper.
+
+> exam it
+[ Watchtower                                           Score: 37  Moves: 184 ]
+The paper is about 6" by 4". It's white and you can see some writing on it.
+
+> read it
+[ Watchtower                                           Score: 38  Moves: 185 ]
+The paper says 'SynTax and Red Herring magazines. For those times when every adventurers need a little (or a lot of) help. For leaflets on both, write to Sue Medley, 9 Warwick Road, Sidcup, Kent, DA14 6LJ, England.'
+
+> drop small box
+[ Watchtower                                           Score: 38  Moves: 186 ]
+You drop the box.
+
+> w
+[ Guard Room                                           Score: 38  Moves: 187 ]
+This small room is the sleeping quarters of a guard - presumably the giant who
+is "guarding" the entrance. A long, solid bed lies along the north wall and a
+heavy wooden chest is at the foot of the bed. The entrance hall is to your west
+and a short flight of stone steps leads up to the east. At the top of the steps
+you can see daylight.
+   By your side is a large, friendly doberman.
+
+> w
+[ Entrance Hall                                        Score: 38  Moves: 188 ]
+This is the entrance hall of the building. The main doorway is to the south
+and rooms lead north and east while a flight of stone stairs leads down to the
+west. In the northwest corner is a gigantic suit of armour. When you look
+through the south doorway, you can see the sleeping giant.
+   By your side is a large, friendly doberman.
+
+> n
+[ Throne Room                                          Score: 38  Moves: 189 ]
+This large and impressive hall must be the most important room in the building.
+The walls are panelled with fine wood and the floor is made of large wooden
+blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
+the building from one corner of the room. From the southern doorway a
+finely woven red carpet leads to the foot of a throne at the north end of the
+room and a brilliantly-coloured tapestry adorns the wall behind it. There are
+other rooms to the east and west.
+   By your side is a large, friendly doberman.
+
+> wear hood
+[ Throne Room                                          Score: 38  Moves: 190 ]
+You pull the hood over your head.
+
+> w
+[ Study                                                Score: 38  Moves: 191 ]
+Sitting behind the desk in the middle of this study is a burly giant. He appears to be working his way through a pile of papers. Funny - you never thought about giants having to do accounts and that sort of thing.
+
+As you enter the room, the giant looks up and glances quickly at you. Giving what probably passes as a smile from a giant he says, "Hello, son. Come to see Dad, have you? I'm afraid you've caught me at a bad time." He waves his huge hand in the direction of the papers. "I won't be long, son, but remember, don't touch anything."
+
+This room is decorated in shades of brown. All the furniture is made of
+mahogany and a warm glow is cast over the room by the embers of a fire which is
+smouldering in the middle of the floor in a stone hearth, the smoke from it
+escaping through a chimney above. Pride of place is given to a large desk which
+is strewn with papers. On the west wall is a large cupboard.
+   By your side is a large, friendly doberman.
+   Sitting at a desk is a burly giant. He must be the Chief Giant.
+
+> wait
+[ Study                                                Score: 38  Moves: 192 ]
+The giant gives a short chuckle and moves a piece of paper from one pile to another.
+
+Time passes...
+
+> wait
+[ Study                                                Score: 38  Moves: 193 ]
+Making a few marks on one sheet of paper with a pen, the giant says, "Another few groats saved, son."
+
+Time passes...
+
+> wait
+[ Study                                                Score: 38  Moves: 194 ]
+Stretching out his legs, the giant relaxes for a few minutes. Then he returns to his work.
+
+Time passes...
+
+> wait
+[ Study                                                Score: 38  Moves: 195 ]
+The giant shuffles the papers about and looks confused.
+
+Time passes...
+
+> wait
+[ Study                                                Score: 41  Moves: 196 ]
+With a massive grunt, the giant pushes his chair away from the desk and stands up. "That's it, son, I've had enough. I think I'll go and have a short nap for a while." With that, he leaves the room and you hear his footsteps crossing the hall outside and fading into the distance.
+
+Time passes...
+
+> light torch
+[ Study                                                Score: 41  Moves: 197 ]
+You push the extinguished torch deep into the glowing embers of the fire. Faint wisps of smoke emerge and you tap your foot impatiently. Your wait is rewarded when the torch suddenly ignites. Carefully, you retrieve it.
+
+> e
+[ Throne Room                                          Score: 41  Moves: 198 ]
+This large and impressive hall must be the most important room in the building.
+The walls are panelled with fine wood and the floor is made of large wooden
+blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
+the building from one corner of the room. From the southern doorway a
+finely woven red carpet leads to the foot of a throne at the north end of the
+room and a brilliantly-coloured tapestry adorns the wall behind it. There are
+other rooms to the east and west.
+   By your side is a large, friendly doberman.
+
+> u
+[ Corridor                                             Score: 41  Moves: 199 ]
+This is the east end of a corridor and has four rooms leading off it - one
+doorway leads to the north, another south, a third east while a fourth exit is
+to the northeast. The stairs down will return you to the throne room and the
+corridor continues west.
+   By your side is a large, friendly doberman.
+
+> n
+[ Large Bedroom                                        Score: 41  Moves: 200 ]
+This richly-furnished room must belong to the Chief Giant. There is a large,
+carved four-poster bed against the north wall. At the side of the bed is a
+small table. The doorway is south.
+   On the table is a small axe.
+   By your side is a large, friendly doberman.
+   Lying on the bed is the chief giant.
+
+> exam giant
+[ Large Bedroom                                        Score: 41  Moves: 201 ]
+He's fast asleep.
+
+> get axe
+[ Large Bedroom                                        Score: 41  Moves: 202 ]
+You pick up the axe.
+
+> exam it
+[ Large Bedroom                                        Score: 41  Moves: 203 ]
+You don't see anything special.
+
+> s
+[ Corridor                                             Score: 41  Moves: 204 ]
+This is the east end of a corridor and has four rooms leading off it - one
+doorway leads to the north, another south, a third east while a fourth exit is
+to the northeast. The stairs down will return you to the throne room and the
+corridor continues west.
+   By your side is a large, friendly doberman.
+
+> d
+[ Throne Room                                          Score: 41  Moves: 205 ]
+This large and impressive hall must be the most important room in the building.
+The walls are panelled with fine wood and the floor is made of large wooden
+blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
+the building from one corner of the room. From the southern doorway a
+finely woven red carpet leads to the foot of a throne at the north end of the
+room and a brilliantly-coloured tapestry adorns the wall behind it. There are
+other rooms to the east and west.
+   By your side is a large, friendly doberman.
+
+> s
+[ Entrance Hall                                        Score: 41  Moves: 206 ]
+This is the entrance hall of the building. The main doorway is to the south
+and rooms lead north and east while a flight of stone stairs leads down to the
+west. In the northwest corner is a gigantic suit of armour. When you look
+through the south doorway, you can see the sleeping giant.
+   By your side is a large, friendly doberman.
+
+> w
+[ Dungeon Entrance                                     Score: 41  Moves: 207 ]
+This dim corridor is clearly the entrance to the giants' dungeon. The entrance
+hall is up some steps to the east and rooms lead off north, south and west. The
+air here is bitterly cold.
+   By your side is a large, friendly doberman.
+
+> n
+[ Armoury                                              Score: 41  Moves: 208 ]
+You are standing in an armoury. Various bits and pieces of armour and weaponry
+litter the floor, all of them battered, dented and rusty. There are exits south
+and east.
+   A solid door blocks your way east.
+   At its side is a small panel.
+   By your side is a large, friendly doberman.
+
+> exam door
+[ Armoury                                              Score: 41  Moves: 209 ]
+The door is made of metal and is without a handle or lock.
+
+> exam panel
+[ Armoury                                              Score: 41  Moves: 210 ]
+The panel is made of the same metal as the door and has a small hole in the centre of it.
+
+> put red marble in hole
+[ Armoury                                              Score: 41  Moves: 211 ]
+You drop the marble into the hole in the panel and it disappears from sight. From behind the panel you hear a muffled click.
+
+> put blue marble in hole
+[ Armoury                                              Score: 41  Moves: 212 ]
+You drop the marble into the hole in the panel and it disappears from sight. From behind the panel you hear a muffled click.
+
+> put black marble in hole
+[ Armoury                                              Score: 41  Moves: 213 ]
+You drop the marble into the hole in the panel and it disappears from sight. From behind the panel you hear a muffled click.
+
+> put brown marble in hole
+[ Armoury                                              Score: 41  Moves: 214 ]
+You drop the marble into the hole in the panel and it disappears from sight. From behind the panel you hear a muffled click.
+
+> put purple marble in hole
+[ Armoury                                              Score: 41  Moves: 215 ]
+You drop the marble into the hole in the panel and it disappears from sight. From behind the panel you hear a muffled click.
+
+> put green marble in hole
+[ Armoury                                              Score: 41  Moves: 216 ]
+As you drop the final marble into the hole there's an extra-loud click and a faint whirring sound. Slowly the door slides back and you see you can now walk into the eastern room.
+
+> drop box
+[ Armoury                                              Score: 41  Moves: 217 ]
+You drop the box.
+
+> e
+[ Secret Store                                         Score: 41  Moves: 218 ]
+This small room is little more than a cupboard and there is just enough room
+for you to turn around in it. Its walls, ceiling and floor are covered in metal
+panels, probably the same metal used to make the door which has slid back along
+the west wall.
+   A suit of armour stands here.
+   By your side is a large, friendly doberman.
+
+> exam armour
+[ Secret Store                                         Score: 41  Moves: 219 ]
+The armour looks just your size. It's made from light metal yet looks serviceable. In fact, when you rap your knuckles on it, the metal seems to absorb your blow without effect. Your knuckles, on the other hand, feel as though they have been smashed into a wall!
+
+> get it
+[ Secret Store                                         Score: 41  Moves: 220 ]
+Okay.
+
+> w
+[ Armoury                                              Score: 41  Moves: 221 ]
+You are standing in an armoury. Various bits and pieces of armour and weaponry
+litter the floor, all of them battered, dented and rusty. There are exits south
+and east.
+   There's a small, carved box here.
+   The eastern exit is now open.
+   By your side is a large, friendly doberman.
+
+> s
+[ Dungeon Entrance                                     Score: 41  Moves: 222 ]
+This dim corridor is clearly the entrance to the giants' dungeon. The entrance
+hall is up some steps to the east and rooms lead off north, south and west. The
+air here is bitterly cold.
+   By your side is a large, friendly doberman.
+
+> e
+[ Entrance Hall                                        Score: 41  Moves: 223 ]
+This is the entrance hall of the building. The main doorway is to the south
+and rooms lead north and east while a flight of stone stairs leads down to the
+west. In the northwest corner is a gigantic suit of armour. When you look
+through the south doorway, you can see the sleeping giant.
+   By your side is a large, friendly doberman.
+
+> n
+[ Throne Room                                          Score: 41  Moves: 224 ]
+This large and impressive hall must be the most important room in the building.
+The walls are panelled with fine wood and the floor is made of large wooden
+blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
+the building from one corner of the room. From the southern doorway a
+finely woven red carpet leads to the foot of a throne at the north end of the
+room and a brilliantly-coloured tapestry adorns the wall behind it. There are
+other rooms to the east and west.
+   By your side is a large, friendly doberman.
+
+> e
+[ Dining Room                                          Score: 41  Moves: 225 ]
+Giants must enjoy their meals! No expense has been spared to make this room an
+ideal place to eat. The long wooden table has a beautiful polish on it,
+reflecting the light from the torches which burn gently on the wall, and the
+chairs are delicately carved. Faint smells of cooking come from the north.
+   By your side is a large, friendly doberman.
+
+> n
+[ Kitchen                                              Score: 41  Moves: 226 ]
+The kitchen is small but contains all the essential features you would expect -
+a large, stone fireplace with a blackened stew pot hanging over the fire, pots
+and pans arranged along one wall, bunches of herbs hanging from the ceiling and
+a scrubbed, wooden table with a pile of wood under it. There is a door in the
+east wall.
+   There's a large wooden table here.
+   A small hourglass stands here. ( on the table )
+   By your side is a large, friendly doberman.
+
+> get hourglass
+[ Kitchen                                              Score: 41  Moves: 227 ]
+You pick up the small hourglass.
+
+> exam it
+[ Kitchen                                              Score: 41  Moves: 228 ]
+The hourglass would hardly measure enough time to boil a very soft egg. A small sign on it says 'Qwik-Tymer'.
+
+> s
+[ Dining Room                                          Score: 41  Moves: 229 ]
+Giants must enjoy their meals! No expense has been spared to make this room an
+ideal place to eat. The long wooden table has a beautiful polish on it,
+reflecting the light from the torches which burn gently on the wall, and the
+chairs are delicately carved. Faint smells of cooking come from the north.
+   By your side is a large, friendly doberman.
+
+> w
+[ Throne Room                                          Score: 41  Moves: 230 ]
+This large and impressive hall must be the most important room in the building.
+The walls are panelled with fine wood and the floor is made of large wooden
+blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
+the building from one corner of the room. From the southern doorway a
+finely woven red carpet leads to the foot of a throne at the north end of the
+room and a brilliantly-coloured tapestry adorns the wall behind it. There are
+other rooms to the east and west.
+   By your side is a large, friendly doberman.
+
+> w
+[ Study                                                Score: 41  Moves: 231 ]
+This room is decorated in shades of brown. All the furniture is made of
+mahogany and a warm glow is cast over the room by the embers of a fire which is
+smouldering in the middle of the floor in a stone hearth, the smoke from it
+escaping through a chimney above. Pride of place is given to a large desk which
+is strewn with papers. On the west wall is a large cupboard.
+   Against one wall is a mahogany desk.
+   By your side is a large, friendly doberman.
+
+> exam cupboard
+[ Study                                                Score: 41  Moves: 232 ]
+The cupboard is about 7 feet high. It's closed.
+
+> open it
+[ Study                                                Score: 41  Moves: 233 ]
+The door hasn't got a handle or keyhole ...
+
+> exam desk
+[ Study                                                Score: 41  Moves: 234 ]
+The desk is very large and made of mahogany. It's covered with papers. At the back of the desk is an inkwell.
+
+> exam inkwell
+[ Study                                                Score: 41  Moves: 235 ]
+The inkwell is made of a dark metal. It's quite dry. You can feel some small
+indentations along its inside surface.
+Which contains:
+   You can see a quill pen
+
+> get pen
+[ Study                                                Score: 41  Moves: 236 ]
+You take the pen out of the inkwell.
+
+> exam it
+[ Study                                                Score: 41  Moves: 237 ]
+You don't see anything special.
+
+> put pen in inkwell
+[ Study                                                Score: 41  Moves: 238 ]
+As you replace the pen in the inkwell, you scrape the tip along the inside and discover a small recess. The end of the pen just fits into it and as you let go of the pen, you hear a click from behind you. Turning, you see that the cupboard door is now open.
+
+> w
+[ Top of Stairs                                        Score: 43  Moves: 239 ]
+As you step into the cupboard, you hear a shout from behind you. Turning, you see the Chief Giant silhouetted in the doorway into the hall. "Intruder!" he yells and rushes towards you. In your panic you wave your arms wildly and as you brush your hand along the wall you find a tiny recessed button. Pressing it, the door swings shut, just as the Chief's full weight slams into it. You hear the sound of huge fists being banged against the wood and a few curses, then silence ...
+
+You are standing in a small alcove at the top of a flight of stone steps
+leading downwards into darkness. The east wall of the alcove has a wooden door
+in it. The door is closed and the small amount of light which seeps through
+the gap under it provides the only illumination. On the wall is a tiny recessed
+button.
+   By your side is a large, friendly doberman.
+
+> d
+[ Foot of Stairs                                       Score: 43  Moves: 240 ]
+From this dismal room you can see a larger room to the east and a passage
+going west into even deeper darkness. Narrow stairs lead up.
+   By your side is a large, friendly doberman.
+
+> e
+[ Library                                              Score: 43  Moves: 241 ]
+This small, square room has been cut deep into the surrounding rock. Shelves
+have been chipped away from the walls and are lined with rows of books. A dark
+passage leads west.
+   A shelf runs along the east wall.
+   There's a bottle of blue potion here. ( on the shelf )
+   By your side is a large, friendly doberman.
+
+> get bottle
+[ Library                                              Score: 43  Moves: 242 ]
+You pick up the blue bottle.
+
+> w
+[ Foot of Stairs                                       Score: 43  Moves: 243 ]
+In the distance you can hear the Chief Giant shouting to his henchmen to bring him his mace - quickly!
+
+From this dismal room you can see a larger room to the east and a passage
+going west into even deeper darkness. Narrow stairs lead up.
+   By your side is a large, friendly doberman.
+
+> w
+[ Passage                                              Score: 43  Moves: 244 ]
+The floor of this east/west passageway is pitted with pools of water,
+constantly filled by water dripping from the walls and ceiling. Green algal
+growths cover the walls.
+   By your side is a large, friendly doberman.
+
+> w
+[ Bend in Passage                                      Score: 43  Moves: 245 ]
+The passage curves here, the eastern branch heading back to the giants'
+building. A small hole leads into daylight to the south but is overgrown with
+brambles and assorted greenery.
+   By your side is a large, friendly doberman.
+
+> chop brambles with axe
+[ Bend in Passage                                      Score: 45  Moves: 246 ]
+The sound of splintering wood reaches your ears.
+
+You chop away at the brambles with the axe. It's hard and hot work but the fear of capture by the giants makes you work even faster. Soon you clear a hole big enough to get through.
+
+> s
+[ Dark Forest                                          Score: 50  Moves: 247 ]
+You push your way through the hole in the brambles. Your skin gets scratched and you hear a rip as your leggings get caught on one particularly strong thorn but at last you make your way into the sunlight and tumble down a small, steep slope to find yourself ...
+
+You are walking through a dark and gloomy forest. A path of beaten earth leads
+south to the crossroads or north, deeper into the forest, past a huge oak tree.
+   By your side is a large, friendly doberman.
+
+> s
+[ Crossroads                                           Score: 50  Moves: 248 ]
+You are standing at a crossroads in the middle of who-knows-where. A rickety
+signpost stands here and there's a dark forest to the north. A path leads west
+towards a small hill and east into a misty meadow. To the south you can hear
+the sound of the sea.
+   By your side is a large, friendly doberman.
+
+> s
+[ Cliff Top                                            Score: 50  Moves: 249 ]
+You are standing on top of a high cliff. At the base of the cliff, the sea
+rages and waves crash against the jagged rocks far below. Seagulls cry as they
+wheel in the air above you and a cold wind blows off the sea, bringing the tang
+of salt to your lips. A young birch tree is growing at the edge of the cliff
+despite the fierce sea winds which threaten to uproot it.
+   One branch of the tree has been badly damaged.
+   A sturdy plank lies here. ( against the tree )
+   By your side is a large, friendly doberman.
+
+> get plank
+[ Cliff Top                                            Score: 50  Moves: 250 ]
+You pick up the sturdy plank.
+
+> n
+[ Crossroads                                           Score: 50  Moves: 251 ]
+You are standing at a crossroads in the middle of who-knows-where. A rickety
+signpost stands here and there's a dark forest to the north. A path leads west
+towards a small hill and east into a misty meadow. To the south you can hear
+the sound of the sea.
+   By your side is a large, friendly doberman.
+
+> w
+[ Side of a Small Hill                                 Score: 50  Moves: 252 ]
+You are plodding along a hillside path which winds up the hill towards a castle
+to the west or down to the crossroads to the east.
+   By your side is a large, friendly doberman.
+
+> w
+[ Outside a Castle                                     Score: 50  Moves: 253 ]
+On top of the hill is a large, stone castle, heavily-fortified against
+intruders. Four turrets with narrow windows reach into the sky at each corner;
+the right-hand front turret has a blue flag fluttering in the breeze.  Soldiers
+armed with bows and arrows look down nervously from the battlements. The
+entrance to the castle lies over a drawbridge to the northwest and a path
+leads along the moat to the north and south.
+   The drawbridge of the castle is raised.
+   By your side is a large, friendly doberman.
+
+> wait
+[ Outside a Castle                                     Score: 50  Moves: 254 ]
+"Hey, look lads! He's found some armour, and ain't it pretty!" shouts the obnoxious knight to his fellow knights on the battlements. There are several guffaws from his cronies.
+
+"He ain't wearin' it, though," adds another voice. "Yer right, Frank," says the first knight. Leaning over the battlements he says in a stage whisper, "I don't expect he's got the guts to put it on."
+
+> wear armour
+[ Outside a Castle                                     Score: 50  Moves: 255 ]
+Okay.
+
+> wait
+[ Outside a Castle                                     Score: 52  Moves: 256 ]
+"Hey, look lads! He's found some armour, and ain't it pretty!" shouts the obnoxious knight to his fellow knights on the battlements. There are several guffaws from his cronies. Then a more refined and forceful voice shouts "Lower the drawbridge!" Several of the men run to the mechanism and with much puffing and groaning get it into action. The huge drawbridge starts to drop and you step back to avoid getting squashed. It seems to take forever but finally the drawbridge settles in place and you can see into the main part of the castle to the northwest.
+
+> nw
+You walk over the drawbridge and are greeted by a tall soldier who bows and
+introduces himself as the Captain of the Guard.
+   "My Lord is waiting inside the castle to greet you, we're so glad you've
+come at last," he says. Naturally you have no idea what he's talking about but
+decide to play along so you bow, mutter a few pleasantries and smile in what
+you hope is a relaxed fashion.
+Taking you casually but firmly by the arm, he leads you down a passage and into
+a large hall where an elderly gentleman in rich robes is pacing back and forth
+in front of a fireplace. Seeing you, he rushes forward and pumps your arm up
+and down in vigorous greeting.
+   "She tried to help you," he babbles, "but he was too strong for her and now
+.... oh, it's too awful to think about. I knew you'd come eventually to rescue
+my poor Reya. You will help, won't you?" He looks at you with great hope in his
+eyes.
+
+Yes or no?  y
+"Thank heavens!" says the man, clapping his hands and shouting for a glass of wine for each of you. Draining your glasses, you smash them in the fireplace in what you're assured is an old custom. Then his face gets serious again.
+
+   "I can't say too much in case HE's listening. You look a sensible lad, I'm
+sure you'll be able to save my daughter so, good luck. I'm depending on you."
+He gives you a final pat on the shoulder then turns away, lost in thought but
+his agitation still showing clearly.
+          --- HIT ANY KEY ---
+
+[ Great Hall                                           Score: 52  Moves: 257 ]
+The walls of this imposing room are panelled in carved walnut, designs of fruit
+and flowers surrounded by intricately twined ivy. Thick pillars of wood support
+the ceiling and the floor is panelled in lighter coloured wood, with woven rugs
+completing the effect of warmth and welcome.  A fireplace, stacked with logs
+ready for any night chill, stands in the northwest corner of the room. The hall
+continues to the north, another room lies west and a corridor leads off to the
+east, while the drawbridge lies to the southeast down another shorter corridor.
+   By your side is a large, friendly doberman.
+   A grey-haired man stands in front of you, wringing his hands in despair.
+
+> e
+[ Corridor                                             Score: 52  Moves: 258 ]
+This wood-panelled corridor leads from the main hall (which is to your west)
+into the distance to the east. Both north and south walls have curved alcoves
+built into them.
+   By your side is a large, friendly doberman.
+
+> e
+[ Corridor                                             Score: 52  Moves: 259 ]
+You are standing in the middle of the east-west corridor. A small arched window
+lets in a narrow beam of light from above, illuminating the passageway which
+would otherwise been quite dark. Again, there are alcoves in both side walls.
+   By your side is a large, friendly doberman.
+
+> e
+[ Corridor                                             Score: 52  Moves: 260 ]
+The alcoves end here, at the east end of the corridor. The wall at the end is
+clad in stone, rather than wood-panelled like the rest of it. Leaning against
+the stone wall is a small pillar with a bust on it.
+   By your side is a large, friendly doberman.
+
+> exam bust
+[ Corridor                                             Score: 52  Moves: 261 ]
+The bust is made of marble and stands on a narrow stone pillar. It is a most realistic likeness of the man who met you in the main hall except that he looks happy rather than sad.
+
+> push it
+[ Corridor                                             Score: 52  Moves: 262 ]
+You give the bust a gentle push. Strangely, it seems to be fixed to the pillar and the whole things tips back a fraction. As it drops back to the floor, you hear a faint 'click' in the distance.
+
+> w
+[ Corridor                                             Score: 52  Moves: 263 ]
+You are standing in the middle of the east-west corridor. A small arched window
+lets in a narrow beam of light from above, illuminating the passageway which
+would otherwise been quite dark. Again, there are alcoves in both side walls.
+   By your side is a large, friendly doberman.
+
+> w
+[ Corridor                                             Score: 52  Moves: 264 ]
+This wood-panelled corridor leads from the main hall (which is to your west)
+into the distance to the east. Both north and south walls have curved alcoves
+built into them.
+   A door has opened in the south wall.
+   By your side is a large, friendly doberman.
+
+> s
+[ Music Room                                           Score: 52  Moves: 265 ]
+As you enter this small room, you notice your footsteps are strangely silent.
+The thick carpet muffles them. Touching the walls, you realise that they are
+clad in a strange padded material which deadens all sound. Any noise made in
+this room wouldn't be heard anywhere else in the castle, which would be
+fortunate if anyone tone deaf was let loose in it since it appears to be a
+music room.
+   A harpsichord leans against the south wall.
+   Some cymbals are here. ( on the harpsichord )
+   A trumpet lies here. ( on the harpsichord )
+   A violin leans here. ( by the harpsichord )
+   You spy a harp. ( near the harpsichord )
+   By your side is a large, friendly doberman.
+
+> s
+[ Music Room                                           Score: 52  Moves: 266 ]
+You can't go that way.
+
+> exam harpsichord
+[ Music Room                                           Score: 52  Moves: 267 ]
+The harpsicord looks very delicate but when you test its weight you find it is surprisingly heavy.
+
+> open it
+[ Music Room                                           Score: 52  Moves: 268 ]
+You can't open the harpsichord while there's something on top of it.
+
+> get cymbals
+[ Music Room                                           Score: 52  Moves: 269 ]
+You take the cymbals off the top of the harpsichord.
+
+> drop them
+[ Music Room                                           Score: 52  Moves: 270 ]
+How can you do that when you're wearing the boots?
+
+> get trumpet
+[ Music Room                                           Score: 52  Moves: 271 ]
+You take the trumpet off the top of the harpsichord.
+
+> drop it
+[ Music Room                                           Score: 52  Moves: 272 ]
+You drop the trumpet.
+
+> open harpsichord
+[ Music Room                                           Score: 52  Moves: 273 ]
+Okay.
+
+> look
+[ Music Room                                           Score: 52  Moves: 274 ]
+As you enter this small room, you notice your footsteps are strangely silent.
+The thick carpet muffles them. Touching the walls, you realise that they are
+clad in a strange padded material which deadens all sound. Any noise made in
+this room wouldn't be heard anywhere else in the castle, which would be
+fortunate if anyone tone deaf was let loose in it since it appears to be a
+music room.
+   A harpsichord leans against the south wall.
+      An ornate key is discarded here. ( in the harpsichord )
+   A trumpet lies here.
+   A violin leans here. ( by the harpsichord )
+   You spy a harp. ( near the harpsichord )
+   By your side is a large, friendly doberman.
+
+> get ornate key
+[ Music Room                                           Score: 52  Moves: 275 ]
+You pick up the ornate key.
+
+> get harp
+[ Music Room                                           Score: 52  Moves: 276 ]
+You pick up the silver harp.
+
+> n
+[ Corridor                                             Score: 52  Moves: 277 ]
+As you walk through the door, it swings shut behind you, leaving just an expanse of panelling.
+
+This wood-panelled corridor leads from the main hall (which is to your west)
+into the distance to the east. Both north and south walls have curved alcoves
+built into them.
+   By your side is a large, friendly doberman.
+
+> w
+[ Great Hall                                           Score: 52  Moves: 278 ]
+The walls of this imposing room are panelled in carved walnut, designs of fruit
+and flowers surrounded by intricately twined ivy. Thick pillars of wood support
+the ceiling and the floor is panelled in lighter coloured wood, with woven rugs
+completing the effect of warmth and welcome.  A fireplace, stacked with logs
+ready for any night chill, stands in the northwest corner of the room. The hall
+continues to the north, another room lies west and a corridor leads off to the
+east, while the drawbridge lies to the southeast down another shorter corridor.
+   By your side is a large, friendly doberman.
+   A grey-haired man stands in front of you, wringing his hands in despair.
+
+> w
+[ Dining Room                                          Score: 52  Moves: 279 ]
+This narrow dining room contains little furniture - a long table, a few chairs,
+and a sideboard.  Portraits of handsome men and beautiful women, presumably
+ancestors of the current inhabitants, hang on the walls.  A dark blue carpet
+runs the full length of the room under the table.  The main hall is to the east
+and you smell a faint aroma of baking to the west.
+   By your side is a large, friendly doberman.
+
+> exam pictures
+[ Dining Room                                          Score: 52  Moves: 280 ]
+The pictures are of various lords and ladies. One, on the south wall, is larger than the others and runs from ceiling to floor. It shows a young woman with flowing auburn hair, seated at a harpsichord. Leaning against the instrument are a harp and a violin. On top of it are a pair of cymbals and a small trumpet.
+
+> w
+[ Kitchen                                              Score: 52  Moves: 281 ]
+Ah, the kitchen. Presumably it is usually a hive of activity but, today, it is
+empty.  The ovens stand cold, the heavy wooden table is bare. All that remains
+is the faint scent of freshly baked bread in the air, making you realise that
+you are rather hungry. A door to the south is propped open, leading into a
+small garden.
+   By your side is a large, friendly doberman.
+
+> s
+[ Vegetable Garden                                     Score: 52  Moves: 282 ]
+The narrow path from the back door leads you through a small vegetable garden.
+Despite its small size, it contains an amazing array of plants. Carrots,
+onions, cabbage, lettuce and sundry other vegetables grow in neat rows.
+A narrow stream runs along the end of the garden, cutting off a small island
+to the south.
+   By your side is a large, friendly doberman.
+
+> s
+[ Vegetable Garden                                     Score: 52  Moves: 283 ]
+What? And get your feet wet?
+
+> put plank over water
+[ Vegetable Garden                                     Score: 52  Moves: 284 ]
+Good idea. The plank makes an adequate bridge over the stream.
+
+> s
+[ Herb Garden                                          Score: 52  Moves: 285 ]
+You walk cautiously across the 'bridge' and arrive on the island.
+
+What a smart idea! Some clever gardener has turned this small island into a
+herb garden. A narrow box hedge round the edge has only one gap in it to the
+north, back towards the main veg garden across the stream. Shorter hedges
+divide the main bed into subdivisions, each containing a different herb -
+parsley, thyme, rosemary and dill to name just a few. A delightful aroma rises
+from the beds. In case cook should get tired whilst gathering her herbs, a
+rustic wooden bench has been thoughtfully provided under the shade of a slender
+willow tree in the centre.
+   A plank makes a bridge back to the garden.
+   A pair of gardening gloves lie here. ( under the seat )
+   By your side is a large, friendly doberman.
+
+> get gloves
+[ Herb Garden                                          Score: 52  Moves: 286 ]
+You pick up the gardening gloves.
+
+> n
+[ Vegetable Garden                                     Score: 52  Moves: 287 ]
+You scuttle across the plank, back to dry land.
+
+The narrow path from the back door leads you through a small vegetable garden.
+Despite its small size, it contains an amazing array of plants. Carrots,
+onions, cabbage, lettuce and sundry other vegetables grow in neat rows.
+A narrow stream runs along the end of the garden, cutting off a small island
+to the south.
+   A plank makes a bridge to the island.
+   By your side is a large, friendly doberman.
+
+> get plank
+[ Vegetable Garden                                     Score: 52  Moves: 288 ]
+You pick up your home-made 'bridge' again.
+
+> n
+[ Kitchen                                              Score: 52  Moves: 289 ]
+Ah, the kitchen. Presumably it is usually a hive of activity but, today, it is
+empty.  The ovens stand cold, the heavy wooden table is bare. All that remains
+is the faint scent of freshly baked bread in the air, making you realise that
+you are rather hungry. A door to the south is propped open, leading into a
+small garden.
+   By your side is a large, friendly doberman.
+
+> e
+[ Dining Room                                          Score: 52  Moves: 290 ]
+This narrow dining room contains little furniture - a long table, a few chairs,
+and a sideboard.  Portraits of handsome men and beautiful women, presumably
+ancestors of the current inhabitants, hang on the walls.  A dark blue carpet
+runs the full length of the room under the table.  The main hall is to the east
+and you smell a faint aroma of baking to the west.
+   By your side is a large, friendly doberman.
+
+> e
+[ Great Hall                                           Score: 52  Moves: 291 ]
+The walls of this imposing room are panelled in carved walnut, designs of fruit
+and flowers surrounded by intricately twined ivy. Thick pillars of wood support
+the ceiling and the floor is panelled in lighter coloured wood, with woven rugs
+completing the effect of warmth and welcome.  A fireplace, stacked with logs
+ready for any night chill, stands in the northwest corner of the room. The hall
+continues to the north, another room lies west and a corridor leads off to the
+east, while the drawbridge lies to the southeast down another shorter corridor.
+   By your side is a large, friendly doberman.
+   A grey-haired man stands in front of you, wringing his hands in despair.
+
+> remove armour
+[ Great Hall                                           Score: 52  Moves: 292 ]
+Okay.
+
+> drop it
+[ Great Hall                                           Score: 52  Moves: 293 ]
+Okay.
+
+> n
+[ Library                                              Score: 52  Moves: 294 ]
+Any bookworm would be at home here. Each wall of this large room is lined from
+top to bottom with book shelves, and each shelf is full of expensive-looking
+volumes. Each book is bound in leather. The scent from the covers is almost
+overpowering. Ladders are fixed to the tops of the shelves for the more agile
+readers to reach even the highest shelves and, by experimenting, you notice
+that the ladders are fixed on runners, allowing them to be slid, silently, from
+one end of each wall to the other.  At the north end is a short passage which
+appears to open out into a larger room. To the side of the entrance is a faded
+sign. A spiral staircase leads up in one corner of the room.
+   By your side is a large, friendly doberman.
+
+> exam books
+[ Library                                              Score: 53  Moves: 295 ]
+You flick through the books - there are hundreds of them. If you had time you'd like nothing better than to pore over them but you know you haven't that much time to spare. Luckily your search is rewarded quickly as a small scroll falls out of one book and onto the floor.
+
+> get scroll
+[ Library                                              Score: 53  Moves: 296 ]
+You pick up the parchment scroll.
+
+> read it
+[ Library                                              Score: 53  Moves: 297 ]
+Reading the scroll you can see it contains a spell which appears to restore stone to flesh, one use only. To use it you merely 'cast flesh' at ... whatever.
+
+> u
+[ Balcony                                              Score: 53  Moves: 298 ]
+You are standing at the top of the staircase on a narrow balcony above a
+courtyard. The balcony protrudes over the gap to the north. On the opposite
+side of the gap you can see another balcony.
+   By your side is a large, friendly doberman.
+
+> put plank over gap
+[ Balcony                                              Score: 53  Moves: 299 ]
+You clamber gingerly onto the balcony and lay the plank over the gap. It only just stretches from one side to the other and, to be honest, doesn't look too safe.
+
+> n
+[ Balcony                                              Score: 55  Moves: 300 ]
+Cautiously you put one foot on the plank, then the other. It creaks. You take a step forward, then drop to your knees as the plank starts to sag in the middle. You shuffle forward as fast as you can, the plank creaking more with each second. Luckily it doesn't take you long to reach the other side. Just as fortunately, the plank holds out just long enough. You have no sooner set one foot onto the north balcony when the plank slips from its precarious position and tumbles, end over end, into the courtyard below. There's a crash, several growls and the sound of splintering wood. Then all is silent again.
+
+The dog sees the plank fall and howls. He leaps onto the balcony and, tensing his muscles, jumps after you. You just grab the scruff of his neck as he lands and, scrabbling with his claws, he manages to drag himself to safety.
+
+You are standing at the top of the staircase on a narrow balcony above a
+courtyard. The balcony protrudes over the gap to the south. On the opposite
+side of the gap you can see another balcony.
+   By your side is a large, friendly doberman.
+
+> d
+[ Small Room                                           Score: 55  Moves: 301 ]
+This small, square room has a staircase leading back up to the balcony and a
+short passage leads south into a larger room; there's a sign at the side of it.
+A doorway is to the north.  The only remarkable thing about the room is the
+fact that the middle of the floor is covered by a strange disk of dark metal.
+   A metal disk covers the floor.
+   By your side is a large, friendly doberman.
+
+> n
+[ Small Room                                           Score: 55  Moves: 302 ]
+This room is pretty unremarkable. A small, square room made of closely-fitted
+stone blocks. On the middle of the room is a marble plinth.
+   A huge crystal rests on the plinth.
+   By your side is a large, friendly doberman.
+
+> wait
+[ Small Room                                           Score: 55  Moves: 303 ]
+Before you can move, a strange cloud appears above the crystal. Vague shapes
+move within it, initially none of them identifiable. Then one becomes more
+distinct ... the face of a young woman. She smiles at you and speaks.
+     "At last, you have come ... you followed the trail. But beware. Touch
+nothing that you do not understand for it may even yet be your undoing."
+With a final smile, she is gone and the cloud dissipates once more.
+
+> exam crystal
+[ Small Room                                           Score: 55  Moves: 304 ]
+The crystal is flawless and pale green in colour, with innumerable facets. Light is reflected and refracted within its depths making it confusing to gaze into. However you fancy that you can see something deep within it.
+
+> play harp
+[ Small Room                                           Score: 57  Moves: 305 ]
+You tuck the harp under your arm and start to play a merry tune. As you get into your stride, you start to play louder and louder. The crystal glows and violent colour changes take place within it. Mesmerised, you play on. A strange humming reaches your ears. It appears to be coming from within the crystal. Its colour darkens to a deep purple and, with an almighty crack, it splits down the middle. The two halves fall to the floor and shatter into dust and as they do so, a tinkling sound catches your attention as a small, silver whistle falls onto the plinth. Presumably it had been embedded in the crystal.
+
+> drop harp
+[ Small Room                                           Score: 57  Moves: 306 ]
+You drop the harp.
+
+> get whistle
+[ Small Room                                           Score: 57  Moves: 307 ]
+You pick up the shining whistle.
+
+> s
+[ Small Room                                           Score: 57  Moves: 308 ]
+This small, square room has a staircase leading back up to the balcony and a
+short passage leads south into a larger room; there's a sign at the side of it.
+A doorway is to the north.  The only remarkable thing about the room is the
+fact that the middle of the floor is covered by a strange disk of dark metal.
+   A metal disk covers the floor.
+   By your side is a large, friendly doberman.
+
+> read sign
+[ Small Room                                           Score: 57  Moves: 309 ]
+It says:
+     'Danger - keep out!'
+... but not why.
+
+> s
+[ Wolf Compound                                        Score: 57  Moves: 310 ]
+You have company. This courtyard is filled with wolves - you estimate 15 or so
+of the creatures are lying, quietly, looking at you. Maybe staring would be a
+better word as you never see them blinking their yellow eyes. Their gaze is
+starting to make you feel uncomfortable ... worse ... one of them just licked
+his lips ... You can see likely escape route to the north, south and east.
+   By your side is a large, friendly doberman.
+   A pack of wolves are watching you.
+
+> blow whistle
+[ Wolf Compound                                        Score: 59  Moves: 311 ]
+You give a sharp blow on the whistle. The wolves look at you expectantly. One blinks, another wags his tail, a third goes so far as to sniff your foot and look up at you. The rest just wait. The doberman cocks his head to one side and watches you intently.
+
+> e
+[ Statue Room                                          Score: 59  Moves: 312 ]
+The wolves watch silently, but remain still, as you go through the doorway.
+
+Only one exit leads out of this room, to the west, back to the courtyard. The
+room itself is fairly nondescript ... long, narrow, walls of closely-fitting
+stone blocks. Its contents are, however, more interesting. The walls are lined
+with statues of men and women of various ages. All of them are extremely
+lifelike. One especially catches your eye; it's of a young woman. Whereas the
+other statues show people exhibiting fear or apprehension, she alone looks calm
+and defiant.
+   By your side is a large, friendly doberman.
+
+> exam statue
+[ Statue Room                                          Score: 59  Moves: 313 ]
+The statue is incredibly life-like. It's of a beautiful young woman.
+
+> cast flesh at statue
+You recite the words of the spell, directing them at the statue. A shimmer
+forms in the air around you and a bright globe of light appears in the middle
+of it. The light hovers for a minute then darts forwards and strikes the
+statue! A glow passes from the top to the bottom of it ... it's too bright for
+you to look at it and you are forced to turn away until it fades. When it does
+you can see that the woman has become flesh and blood.
+     "My name is Reya. Thank you for saving me," she says. "Alas, the magic
+held by the staff, when used by the wrong person, can have dire consequences as
+you can see." She waves a hand to encompass the remaining statues. "Luckily I
+have some magical knowledge of my own and can now restore these poor people to
+normality. You must ensure the staff can never be used for evil again. Find it
+as quickly as you can and return it to the King, for I fear time is running
+out. Take this," she adds, passing you a shawl of fine net. "It will help you
+in your quest. But for now, please take me back to my father so I can show him
+that I am myself again." She looks at you expectantly.
+          --- HIT ANY KEY ---
+
+e
+
+[ Statue Room                                          Score: 63  Moves: 314 ]
+Only one exit leads out of this room, to the west, back to the courtyard. The
+room itself is fairly nondescript ... long, narrow, walls of closely-fitting
+stone blocks. Its contents are, however, more interesting. The walls are lined
+with statues of men and women of various ages. All of them are extremely
+lifelike.
+   By your side is a large, friendly doberman.
+   A young woman stands here, smiling at you.
+
+> exam woman
+[ Statue Room                                          Score: 63  Moves: 315 ]
+Reya is tall, slim and very beautiful with a smile that lights up the whole room and makes life seems brighter.
+
+> w
+[ Wolf Compound                                        Score: 63  Moves: 316 ]
+You have company. This courtyard is filled with wolves - you estimate 15 or so
+of the creatures are lying, quietly, looking at you. Maybe staring would be a
+better word as you never see them blinking their yellow eyes. Their gaze is
+starting to make you feel uncomfortable ... worse ... one of them just licked
+his lips ... You can see likely escape route to the north, south and east.
+   By your side is a large, friendly doberman.
+   A pack of wolves are watching you.
+   A young woman stands here, smiling at you.
+
+> s
+[ Library                                              Score: 63  Moves: 317 ]
+The wolves watch silently, but remain still, as you go through the doorway.
+
+Any bookworm would be at home here. Each wall of this large room is lined from
+top to bottom with book shelves, and each shelf is full of expensive-looking
+volumes. Each book is bound in leather. The scent from the covers is almost
+overpowering. Ladders are fixed to the tops of the shelves for the more agile
+readers to reach even the highest shelves and, by experimenting, you notice
+that the ladders are fixed on runners, allowing them to be slid, silently, from
+one end of each wall to the other.  At the north end is a short passage which
+appears to open out into a larger room. To the side of the entrance is a faded
+sign. A spiral staircase leads up in one corner of the room.
+   By your side is a large, friendly doberman.
+   A young woman stands here, smiling at you.
+
+> s
+[ Great Hall                                           Score: 63  Moves: 318 ]
+The walls of this imposing room are panelled in carved walnut, designs of fruit
+and flowers surrounded by intricately twined ivy. Thick pillars of wood support
+the ceiling and the floor is panelled in lighter coloured wood, with woven rugs
+completing the effect of warmth and welcome.  A fireplace, stacked with logs
+ready for any night chill, stands in the northwest corner of the room. The hall
+continues to the north, another room lies west and a corridor leads off to the
+east, while the drawbridge lies to the southeast down another shorter corridor.
+   A suit of armour stands here.
+   By your side is a large, friendly doberman.
+   A grey-haired man stands in front of you, wringing his hands in despair.
+   A young woman stands here, smiling at you.
+
+> wait
+[ Great Hall                                           Score: 63  Moves: 319 ]
+Suddenly the man notices you and your companion.
+     "Reya!" he cries, holding out his arms. She rushes into them and they
+embrace. It is a touching reunion and you are forced to hide a tear or two.
+Then he turns to you.
+
+"Thank you for returning my daughter to me. I will be forever grateful to you. I fear that there is little more that I can do to help you in your search for the King's staff and the scoundrel who stole it. Our good wishes will go with you and we will pray for your success for I fear that if you fail, the fate that befell Reya for opposing him will be nothing compared to the fate we will suffer if HE takes charge, wielding the staff, and using it for evil, not good."
+
+> get armour
+[ Great Hall                                           Score: 63  Moves: 320 ]
+Okay.
+
+> nw
+[ Fireplace                                            Score: 63  Moves: 321 ]
+You are standing in the large fireplace, the main hall being back to the
+southeast. Now you can see that, as you suspected, this isn't a real fireplace.
+Twisting, stone steps lead up where the chimney would normally be.
+   By your side is a large, friendly doberman.
+
+> u
+[ Top of Steps                                         Score: 63  Moves: 322 ]
+You are at the top of the steps which lead back down the 'chimney' to the
+fireplace. An open doorway stands to the west. From inside you can hear the
+scrape of metal hitting metal. Every so often a spark escapes through the door
+and lands by your feet where it sizzles and dies.
+   By your side is a large, friendly doberman.
+
+> w
+[ Oval Room                                            Score: 63  Moves: 323 ]
+Hey! Be careful! Who threw that dagger? It almost sliced your ear off! Then a
+sword flashes past you, causing you to leap back into the east doorway from
+which you can survey the scene in (relative) safety. This oval room is full of
+weapons. Not the sort that hang on walls for visitors to gawk at and admire.
+These weapons seem to have a life of their own. Swords, spears, knives and
+sundry other dangerous items fly around the room, rebounding off the walls and
+occasionally hitting each other, when they appear to have a brief 'fight'
+before zooming off again.
+   Flying weapons hurtle round the room.
+   A glass key is here.
+   By your side is a large, friendly doberman.
+
+> turn hourglass
+[ Oval Room                                            Score: 63  Moves: 324 ]
+You turn the hourglass over and the sand starts to trickle through. You watch it for several seconds, hypnotised by the smooth motion. Taking a step forward, you find yourself, suddenly, several yards from your starting position. How could you have moved so quickly? There's only one explanation - time seems to have slowed down with the sand's movement.
+
+> get glass key
+[ Oval Room                                            Score: 65  Moves: 325 ]
+With the added speed given to you through the magic of the hourglass, you cross the room, ducking and diving like a skilled boxer, avoiding the weapons which seem to sense your movement. Grasping the key, you turn and dash for the door. The weapons put on an extra burst of speed too, clattering frantically against each other as they fight for the honour of maiming you. None wins. You puff and pant in the doorway, holding your hard-won prize and hoping it's worth the bother.
+
+> wait
+[ Oval Room                                            Score: 65  Moves: 326 ]
+With a final trickle, the sand completes its short and uneventful journey from the top bulb of the hourglass to the lower one. Your body shivers as you see your surroundings blur, then come back into focus. Time has returned to its normal speed; how tedious.
+
+Time passes...
+
+> e
+[ Top of Steps                                         Score: 65  Moves: 327 ]
+You are at the top of the steps which lead back down the 'chimney' to the
+fireplace. An open doorway stands to the west. From inside you can hear the
+scrape of metal hitting metal. Every so often a spark escapes through the door
+and lands by your feet where it sizzles and dies.
+   By your side is a large, friendly doberman.
+
+> d
+[ Fireplace                                            Score: 65  Moves: 328 ]
+You are standing in the large fireplace, the main hall being back to the
+southeast. Now you can see that, as you suspected, this isn't a real fireplace.
+Twisting, stone steps lead up where the chimney would normally be.
+   By your side is a large, friendly doberman.
+
+> se
+[ Great Hall                                           Score: 65  Moves: 329 ]
+The walls of this imposing room are panelled in carved walnut, designs of fruit
+and flowers surrounded by intricately twined ivy. Thick pillars of wood support
+the ceiling and the floor is panelled in lighter coloured wood, with woven rugs
+completing the effect of warmth and welcome.  A fireplace, stacked with logs
+ready for any night chill, stands in the northwest corner of the room. The hall
+continues to the north, another room lies west and a corridor leads off to the
+east, while the drawbridge lies to the southeast down another shorter corridor.
+   By your side is a large, friendly doberman.
+   A young woman stands here, smiling at you.
+   A grey-haired man stands in front of you, smiling broadly.
+
+> nw
+[ Fireplace                                            Score: 65  Moves: 330 ]
+You are standing in the large fireplace, the main hall being back to the
+southeast. Now you can see that, as you suspected, this isn't a real fireplace.
+Twisting, stone steps lead up where the chimney would normally be.
+   By your side is a large, friendly doberman.
+
+> se
+[ Great Hall                                           Score: 65  Moves: 331 ]
+The walls of this imposing room are panelled in carved walnut, designs of fruit
+and flowers surrounded by intricately twined ivy. Thick pillars of wood support
+the ceiling and the floor is panelled in lighter coloured wood, with woven rugs
+completing the effect of warmth and welcome.  A fireplace, stacked with logs
+ready for any night chill, stands in the northwest corner of the room. The hall
+continues to the north, another room lies west and a corridor leads off to the
+east, while the drawbridge lies to the southeast down another shorter corridor.
+   By your side is a large, friendly doberman.
+   A young woman stands here, smiling at you.
+   A grey-haired man stands in front of you, smiling broadly.
+
+> nw
+[ Great Hall                                           Score: 67  Moves: 332 ]
+As you walk through the hall, the man suddenly looks at you and catches hold of
+your arm.
+   "I just remembered this - you may find it useful," he says, as he presses a
+small vial of red liquid into your hand.
+
+> w
+[ Dining Room                                          Score: 67  Moves: 333 ]
+This narrow dining room contains little furniture - a long table, a few chairs,
+and a sideboard.  Portraits of handsome men and beautiful women, presumably
+ancestors of the current inhabitants, hang on the walls.  A dark blue carpet
+runs the full length of the room under the table.  The main hall is to the east
+and you smell a faint aroma of baking to the west.
+   By your side is a large, friendly doberman.
+
+> push sideboard
+[ Dining Room                                          Score: 67  Moves: 334 ]
+With a mighty heave, you push the sideboard along the wall ... revealing a narrow passage that was hidden behind it.
+
+> s
+[ Passage                                              Score: 67  Moves: 335 ]
+This narrow passage leads north to the dining room and continues south.
+However, to the south it is filled by a bright red light. The walls are cracked
+and scorched.
+   A red light fills the passage.
+   By your side is a large, friendly doberman.
+
+> exam red light
+[ Passage                                              Score: 67  Moves: 336 ]
+The red light appears to be a heat barrier. You can feel its warmth from here. Sweat starts to trickle down your neck.
+
+> examine blue bottle
+[ Passage                                              Score: 67  Moves: 337 ]
+The bottle is carved from delicate crystal and contains a pale blue potion. It feels cold to the touch.
+
+> drink potion
+[ Passage                                              Score: 67  Moves: 338 ]
+Opening the blue bottle, you sniff cautiously at the oily blue potion inside. It smells slightly minty. You sip it; it tastes alright, so you keep drinking until you have drained the bottle. You feel fine for a moment, then a chill starts to spread through your body until your teeth are chattering and you're shivering uncontrollably. The bottle drops from your numb fingers and shatters. A sphere of coldness, about 6 feet wide, surrounds you. The dog keeps close to you and is, fortunately, enclosed within the 'temperature bubble'.
+
+> s
+[ Passage                                              Score: 68  Moves: 339 ]
+You take a step forward toward the red barrier. It's like a wall of pure heat. You feel sweat pouring off you but the chill radiating from your body counteracts the heat barrier and you pass through it, slightly warmer but unharmed.
+
+It feels as though the stone walls of the passage are closing in on you. The
+ceiling is getting noticeably lower as you walk further south. Looking in that
+direction, you see a pale blue haze crossing the passage while behind you the
+heat barrier casts a red glow. The floor in front of you is covered with a
+thick layer of frost.
+   A blue haze fills the passage.
+   By your side is a large, friendly doberman.
+
+> exam haze
+[ Passage                                              Score: 68  Moves: 340 ]
+Thankfully that unbearable chill has worn off and your body temperature feels back to normal.
+
+As you stretch out one hand towards the haze, you notice small icicles forming on your fingertips.
+
+> examine red vial
+[ Passage                                              Score: 68  Moves: 341 ]
+The vial is a long, clear tube of plain glass with a stopper. It contains a red liquid and radiates a gentle warmth.
+
+> drink liquid
+[ Passage                                              Score: 68  Moves: 342 ]
+You open the red vial. The smell that emanates from the liquid within reminds you of hot chilli, curry sauces and anything with peppers in it. The liquid burns like fire as you swallow it and heat radiates from your skin, causing the vial to shatter into minute pieces of glass dust. Your forehead burns as though you were fighting a fierce fever and you see a red glow spread out from your body. It's like walking in a big, red bubble of warmth! The dog keeps close to you and is, fortunately, enclosed within the 'temperature bubble'.
+
+> s
+[ End of Passage                                       Score: 69  Moves: 343 ]
+As you walk into the blue haze, it's worse than stepping into a freezer. A bath of liquid nitrogen might be more like it. But the increase in your body temperature protects you from the intense cold and though frost forms on your eyebrows, you reach the other side unharmed.
+
+You're standing at the end of the north/south passage with the blue haze
+behind you to the north.  The ceiling is so low that you are forced to crouch.
+An arched doorway leads south into a small room.
+   By your side is a large, friendly doberman.
+
+> s
+[ Small Room                                           Score: 69  Moves: 344 ]
+With a shudder, you feel your body temperature plummet back to normal.
+
+The air in this small stone-walled room is damp. You realise why when you look
+through an opening in the south wall and see the water of the castle moat
+lapping outside. In the centre of the room is a low plinth.
+   A shining shield is lying here.
+   By your side is a large, friendly doberman.
+   A grille covers the opening.
+
+> get shield
+[ Small Room                                           Score: 69  Moves: 345 ]
+As you pick up the shield, you feel a warmth enfold you and a faint musical
+sound fills the air before dying away.
+   Outside the grille, you hear a muffled voice say, "Darn it!" and a sploshing
+sound as someone swims away across the moat.
+
+> open grille
+[ Small Room                                           Score: 69  Moves: 346 ]
+You pull open the grille and the smell of the moat reaches you in full force. You'd forgotten how disgusting it was.
+
+> s
+[ Rear of Castle                                       Score: 71  Moves: 347 ]
+You clamber through the hole.  Given additional impulse by your success so far, you leap across the moat in a single bound! A 'clang' from behind you makes you realise that the grille has shut again.
+
+You are standing by the moat at the rear of the castle. A path leads north and
+south back to the front of the castle and the wall of the castle is about 20
+feet from where you're standing ... across the moat! High turrets reach into
+the sky at each corner of the building.
+   By your side is a large, friendly doberman.
+
+> s
+[ Outside a Castle                                     Score: 71  Moves: 348 ]
+On top of the hill is a large, stone castle, heavily-fortified against
+intruders. Four turrets with narrow windows reach into the sky at each corner;
+the right-hand front turret has a blue flag fluttering in the breeze.  Soldiers
+armed with bows and arrows look down nervously from the battlements. The
+entrance to the castle lies over a drawbridge to the northwest and a path
+leads along the moat to the north and south.
+   The drawbridge of the castle is down.
+   By your side is a large, friendly doberman.
+
+> e
+[ Side of a Small Hill                                 Score: 71  Moves: 349 ]
+You are plodding along a hillside path which winds up the hill towards a castle
+to the west or down to the crossroads to the east.
+   By your side is a large, friendly doberman.
+
+> e
+[ Crossroads                                           Score: 71  Moves: 350 ]
+You are standing at a crossroads in the middle of who-knows-where. A rickety
+signpost stands here and there's a dark forest to the north. A path leads west
+towards a small hill and east into a misty meadow. To the south you can hear
+the sound of the sea.
+   By your side is a large, friendly doberman.
+
+> e
+[ Path                                                 Score: 71  Moves: 351 ]
+You are walking along a path through a misty meadow. Tendrils of mist creep up
+around your ankles from the damp grass. To the east you can see the shore of a
+lake.
+   By your side is a large, friendly doberman.
+
+> e
+[ Lake Shore                                           Score: 71  Moves: 352 ]
+The path ends here at the gently-lapping waters of a small lake. Across the
+lake you can see an island on which is a small, wooden building.
+   A small sign leans crookedly near the water's edge.
+   By your side is a large, friendly doberman.
+
+> wait
+[ Lake Shore                                           Score: 75  Moves: 353 ]
+As you gaze over the water, you hear a strange sound. The water begins to boil and, slowly, you see a series of stones rise from beneath the surface of the lake. Gradually the water becomes still again and you can see that the stones form a path from one side of the lake to the other. Under the surface of the lake you can see yet more stones.
+
+> e
+[ East Shore of Lake                                   Score: 75  Moves: 354 ]
+The stones are still wet but you manage to keep your footing as you cross from one side to the other.
+
+Now you are closer to the small, wooden building you can see it isn't very
+impressive. It looks like a shed but there aren't any houses on the island that
+it could belong to. The entrance to the 'shed' is through a door to the north.
+   By your side is a large, friendly doberman.
+   A line of stepping stones leads west across the lake.
+
+> unlock door
+[ East Shore of Lake                                   Score: 75  Moves: 355 ]
+You turn the key in the lock and hear a click as it unlocks. Suddenly the door flies back with tremendous force and you gaze through the doorway into the room within.
+
+> drop ornate key
+[ East Shore of Lake                                   Score: 75  Moves: 356 ]
+You drop the key.
+
+> n
+[ South End of Room                                    Score: 75  Moves: 357 ]
+The interior of the building seems considerably longer than it looked from
+outside though it is still quite narrow. How strange! The door through which
+you entered is behind you to the south and the room continues north where you
+can see another door.
+   By your side is a large, friendly doberman.
+
+> n
+[ North End of Room                                    Score: 75  Moves: 358 ]
+As you walk to the north end of the room you hear a noise behind you. Turning, you see the south door close.
+
+You are standing by an archway at the north end of this narrow room. The room
+continues back to the south. Your footsteps echo in the confined space as you
+pace back and forth.
+   By your side is a large, friendly doberman.
+
+> n
+[ Top of Stairs                                        Score: 75  Moves: 359 ]
+This small room is just large enough for you not to tumble down the flight
+of stairs which lie in front of you, leading down into the depths of the
+island. The archway back into the 'shed' is behind you.
+   By your side is a large, friendly doberman.
+
+> d
+[ Entrance Hall                                        Score: 75  Moves: 360 ]
+You are standing at the base of a flight of stairs which lead back to the
+strange 'shed'. Surrounding you is a small but impressive entrance hall. The
+fact that the room is underground doesn't diminish its attractiveness. Though
+there aren't any windows the room is illuminated by a soft white light which
+emanates from the walls themselves. A statue of a figure in military uniform
+stands against the north wall which is adorned by an abstract mosaic. Doorways
+lead east and west.
+   By your side is a large, friendly doberman.
+
+> n
+[ Entrance Hall                                        Score: 77  Moves: 361 ]
+The dog gives a faint growl and lies down in front of the statue. Though you call him, he refuses to move, resting his head on his paws.
+
+> exam statue
+[ Entrance Hall                                        Score: 77  Moves: 362 ]
+You can't believe it - the statue is of Oklib, in full uniform, with that strange smile and those glasses that are so familiar to you! And he appears to be holding the King's staff ... what is going on?
+
+> pull staff
+[ Entrance Hall                                        Score: 77  Moves: 363 ]
+You grasp the staff and pull it. There's a grinding sound and the statue slowly slides away from the wall, revealing a short passage to the north.
+
+> e
+[ Balcony                                              Score: 77  Moves: 364 ]
+Okay, it's underground but it LOOKS like a balcony! This small structure is
+built overhanging a deep chasm whose walls rise on all sides, gradually
+getting closer together as they reach into the air, until they meet and join in
+a narrow, rock chimney through which faint light can be seen. More illumination
+comes from the walls where strange fungal growths give off a dim glow. At one
+side of the balcony is a small wooden hive.  There is an opening in the front
+of the hive and a few bees are wandering in and out of it.
+   Bees crawl over a scroll in the hive.
+
+> wear gloves
+[ Balcony                                              Score: 77  Moves: 365 ]
+Okay.
+
+> wear net
+[ Balcony                                              Score: 77  Moves: 366 ]
+You experiment with different ways of wearing the net ... like a shawl ... a sarong ... finally you drape it over your head and shoulders. You can just see out through the mesh.
+
+> get scroll
+[ Balcony                                              Score: 79  Moves: 367 ]
+You reach into the hive to get the scroll. Bees crawl onto your hands but the gloves protect you. More bees try to settle on your face but the net keeps them away. You pick up the scroll and, as most of the bees fly back into the hive, step back from it, with a huge sigh of relief.
+
+> exam scroll
+[ Balcony                                              Score: 79  Moves: 368 ]
+The scroll is sticky with honey. There's a something written on it.
+
+> read it
+[ Balcony                                              Score: 79  Moves: 369 ]
+On the scroll are written the word 'Nimbus' and the instructions 'To cast this spell, cast nimbus'.
+
+> w
+[ Entrance Hall                                        Score: 79  Moves: 370 ]
+You are standing at the base of a flight of stairs which lead back to the
+strange 'shed'. Surrounding you is a small but impressive entrance hall. The
+fact that the room is underground doesn't diminish its attractiveness. Though
+there aren't any windows the room is illuminated by a soft white light which
+emanates from the walls themselves. A statue of a figure in military uniform
+stands against the north wall which is adorned by an abstract mosaic. Doorways
+lead east and west.
+   Lying by the statue is a large, friendly doberman.
+   A passage behind the statue leads north.
+
+> w
+[ Dining Room                                          Score: 79  Moves: 371 ]
+This may be a dining room but its owner obviously doesn't do much entertaining. The table is small and only one place is set, although the plates, crystal glasses and cutlery are obviously expensive. The entrance hall is to your east and another doorway leads north.
+
+> n
+[ Bedroom                                              Score: 79  Moves: 372 ]
+This bedroom is a small room but decorated with the most opulent furniture and
+fabrics, obviously by someone with very little taste. Valuable objects from all
+over the world are jumbled together with no sense of style. Fabrics, though
+rich and finely woven, clash violently in colour.
+   A picture here has obviously fallen off the wall.
+   A metal spike is here. ( stuck in the wall )
+
+> exam picture
+[ Bedroom                                              Score: 79  Moves: 373 ]
+The picture is of Oklib ... you'd recognise that shifty smile and those glasses anywhere!
+
+> get spike
+[ Bedroom                                              Score: 79  Moves: 374 ]
+You pull the spike from the wall. It leaves a small hole but, what the heck!
+
+> s
+[ Dining Room                                          Score: 79  Moves: 375 ]
+This may be a dining room but its owner obviously doesn't do much entertaining. The table is small and only one place is set, although the plates, crystal glasses and cutlery are obviously expensive. The entrance hall is to your east and another doorway leads north.
+
+> e
+[ Entrance Hall                                        Score: 79  Moves: 376 ]
+You are standing at the base of a flight of stairs which lead back to the
+strange 'shed'. Surrounding you is a small but impressive entrance hall. The
+fact that the room is underground doesn't diminish its attractiveness. Though
+there aren't any windows the room is illuminated by a soft white light which
+emanates from the walls themselves. A statue of a figure in military uniform
+stands against the north wall which is adorned by an abstract mosaic. Doorways
+lead east and west.
+   Lying by the statue is a large, friendly doberman.
+   A passage behind the statue leads north.
+
+> n
+[ Corridor                                             Score: 79  Moves: 377 ]
+This short corridor leads back to the entrance hall to your south or you can go through a partly-open door to the north into a small, square room that you can just see beyond.
+
+> n
+[ Square Room                                          Score: 79  Moves: 378 ]
+Possible exits from this square room are north and south as there are doorways
+at either end. The north exit leads into what appears to be a small study while
+the south exit would take you back towards the entrance hall. However your
+attention is caught by the strange surface of the walls, ceiling and floor of
+the room. They are white and pitted with small indentations, each of which has
+a pin-hole at the base.
+   The south door is slightly ajar.
+
+> wedge door
+[ Square Room                                          Score: 81  Moves: 379 ]
+You slide the spike under the partly-open door, then give the door an experimental tug. It seems to be held open.
+
+> n
+[ Study                                                Score: 81  Moves: 380 ]
+You pause as you hear a strange hissing sound coming from the small holes. Slowly the sound dies away. You shake your head and walk north into the adjoining room.
+
+This study is filled with military books, books on magic and others entitled
+'How to Make Friends', 'Television, Myth or Magic?' and 'Card Games, Cons and
+Tricksters'. There is only one exit, to the south.
+   A tarnished plaque has been left here.
+
+> drop axe
+[ Study                                                Score: 81  Moves: 381 ]
+You drop the axe.
+
+> drop rock
+[ Study                                                Score: 81  Moves: 382 ]
+You drop the rock.
+
+> i
+[i -> inventory]
+[ Study                                                Score: 81  Moves: 383 ]
+You're carrying:
+   lit torch
+   white paper
+   ornate armour
+   metal cymbals
+   glass key
+   small hourglass
+   shining shield
+   shining whistle
+   sticky scroll
+You're wearing:
+   shabby tunic
+   baggy leggings
+   heavy boots
+   hooded cloak
+      You can see a small pocket
+   small hood
+   silver ring
+   gardening gloves
+   fine net
+
+> drop cymbals
+[ Study                                                Score: 81  Moves: 384 ]
+You drop the cymbals.
+
+> drop hourglass
+[ Study                                                Score: 81  Moves: 385 ]
+You drop the hourglass.
+
+> get plaque
+[ Study                                                Score: 81  Moves: 386 ]
+You pick up the tarnished plaque.
+
+> exam it
+[ Study                                                Score: 81  Moves: 387 ]
+The plaque is made of metal. There's some writing on it but the plaque is so badly tarnished that you're unable to read it.
+
+> s
+[ Square Room                                          Score: 81  Moves: 388 ]
+As you re-enter the room, you hear the hissing sound again. It gets louder and you smell an acrid scent. Turning, you see a green gas coming from the holes in the floor, walls and ceiling of the room. The south door judders, as though trying to shut, but the spike holds it open. You hold your breath as the gas drifts out down the corridor to the south. Finally, the hissing stops and you take a deep breath in relief.
+
+Possible exits from this square room are north and south as there are doorways
+at either end. The north exit leads into what appears to be a small study while
+the south exit would take you back towards the entrance hall. However your
+attention is caught by the strange surface of the walls, ceiling and floor of
+the room. They are white and pitted with small indentations, each of which has
+a pin-hole at the base.
+   The south door is jammed open with a spike.
+
+> s
+[ Corridor                                             Score: 81  Moves: 389 ]
+This short corridor leads back to the entrance hall to your south or you can go through a partly-open door to the north into a small, square room that you can just see beyond.
+
+> s
+[ Entrance Hall                                        Score: 81  Moves: 390 ]
+You are standing at the base of a flight of stairs which lead back to the
+strange 'shed'. Surrounding you is a small but impressive entrance hall. The
+fact that the room is underground doesn't diminish its attractiveness. Though
+there aren't any windows the room is illuminated by a soft white light which
+emanates from the walls themselves. A statue of a figure in military uniform
+stands against the north wall which is adorned by an abstract mosaic. Doorways
+lead east and west.
+   Lying by the statue is a large, friendly doberman.
+   A passage behind the statue leads north.
+
+> w
+[ Dining Room                                          Score: 81  Moves: 391 ]
+This may be a dining room but its owner obviously doesn't do much entertaining. The table is small and only one place is set, although the plates, crystal glasses and cutlery are obviously expensive. The entrance hall is to your east and another doorway leads north.
+
+> exam table
+[ Dining Room                                          Score: 81  Moves: 392 ]
+You look at the table and admire the fine china, glasses and cutlery. They look very expensive. Then you look UNDER the table and spot a small trapdoor, cunningly concealed. You open the trapdoor. Pungent fumes rise from beneath it. Looking down you can see very little.
+
+> d
+[ Circular Room                                        Score: 81  Moves: 393 ]
+You jump down through the trapdoor and land on the top of a metal cylinder, then take a better look around.
+
+You are standing in a circular room which is about 15 feet in diameter. Your feet just fit onto the top of a metal cylinder which is surrounded by a pool of strange liquid from which pungent fumes rise.  You feel your throat constrict with the smell. You feel movement beneath your feet and realise that the cylinder is slowly sinking beneath the liquid! A hole in the ceiling will take you back to the dining room. The only other exit is east, across the liquid, through an archway.
+
+> jump
+[ Well Room                                            Score: 81  Moves: 394 ]
+You jump east over the pool of acid and land safely in the next room.
+
+This room is also circular is shape. In the middle of it is a well. Looking into it you can see that it is very deep and completely dry. You can vaguely make out the outline of a small object at the bottom of it. Going west will take you back to the cylinder room.
+
+> cast nimbus
+"Nimbus," you cry. A small cloud forms above the well ... turns bigger ... and
+blacker, until it covers the ceiling. You hear a small noise and notice a drop
+of water on the ground. More follow as rain begins to fall from the cloud.
+Thunder crashes and lightning flashes. You get drenched as the rain continues
+to fall. Finally the cloud has expended all its water and it slowly shrinks to
+nothing. Looking into the well, you can see it is now full of water. Bobbing on
+the surface is a metallic object. You reach in and take it - it appears to be a
+horn.
+          --- HIT ANY KEY ---
+
+[ Well Room                                            Score: 83  Moves: 395 ]
+This room is also circular is shape. In the middle of it is a well. Looking into it you can see that it is full of water. Going west will take you back to the cylinder room.
+
+> w
+[ Circular Room                                        Score: 83  Moves: 396 ]
+You jump through the west exit and land on the cylinder again.
+
+You are standing in a circular room which is about 15 feet in diameter. Your feet just fit onto the top of a metal cylinder which is surrounded by a pool of strange liquid from which pungent fumes rise.  You feel your throat constrict with the smell. You feel movement beneath your feet and realise that the cylinder is slowly sinking beneath the liquid! A hole in the ceiling will take you back to the dining room. The only other exit is east, across the liquid, through an archway.
+
+> dip plaque
+[ Circular Room                                        Score: 85  Moves: 397 ]
+Cautiously you dip the plaque into the acid. Small bubbles appear around its edge and a pungent smell fills the air. You see the surface of the plaque become clean and whip it out of the liquid before it dissolves completely.
+
+> u
+[ Dining Room                                          Score: 85  Moves: 398 ]
+This may be a dining room but its owner obviously doesn't do much entertaining.
+The table is small and only one place is set, although the plates, crystal
+glasses and cutlery are obviously expensive. The entrance hall is to your east
+and another doorway leads north.
+   An open trapdoor leads down.
+
+> wait
+[ Dining Room                                          Score: 85  Moves: 399 ]
+From nearby, you hear a strange slurping noise and a bubbling sound and realise that the cylinder has sunk under the acid.
+
+> exam plaque
+[ Dining Room                                          Score: 85  Moves: 400 ]
+The plaque is made of metal. There's some writing engraved on it.
+
+> read it
+[ Dining Room                                          Score: 85  Moves: 401 ]
+It says 'Ready for the final confrontation? Just carry this and say my name by my image.'
+
+> e
+[ Entrance Hall                                        Score: 85  Moves: 402 ]
+You are standing at the base of a flight of stairs which lead back to the
+strange 'shed'. Surrounding you is a small but impressive entrance hall. The
+fact that the room is underground doesn't diminish its attractiveness. Though
+there aren't any windows the room is illuminated by a soft white light which
+emanates from the walls themselves. A statue of a figure in military uniform
+stands against the north wall which is adorned by an abstract mosaic. Doorways
+lead east and west.
+   Lying by the statue is a large, friendly doberman.
+   A passage behind the statue leads north.
+
+> say oklib
+[ Corridor                                             Score: 85  Moves: 403 ]
+Taking hold of the dog's collar, you say the name "Oklib". For a moment, nothing happens, then the plaque begins to glow. A haze covers your sight as mist rolls up from the floor. Laughter fills the air and you try to keep your balance as the ground tips beneath you.  Suddenly all goes black and you feel yourself falling. With a bump you hit the ground. Dim light fills the room as you look around you and hope you're ready for what you're about to experience.
+
+You are at the south end of a short, stone-walled corridor. At the north end
+you can see a doorway and a room beyond. There are no other exits.
+   By your side is a large, friendly doberman.
+   A metal grille blocks the corridor to your north.
+   A disembodied human hand reaches through the grille.
+
+> give ring to hand
+[ Corridor                                             Score: 87  Moves: 404 ]
+You hold out the ring and the hand makes a clutching movement, then relaxes, its fingers straightening. You slip the ring onto one of its fingers. For a moment nothing happens, then the hand clenches into a fist and dissolves into smoke. The grille retracts into the ceiling but before you can step forwards a mist appears in your way. You watch as it solidifies into a wall of glass. It reaches from floor to ceiling.
+
+Hearty laughter reaches your ears from the north.
+
+> blow horn
+[ Corridor                                             Score: 89  Moves: 405 ]
+You put the horn to your lips and blow. A long tone is emitted from the horn. You feel a strange vibration through your body and lower the horn. Mesmerised you watch the glass wall. It seems to be rippling! Suddenly there's a loud >>crack!!<< and the wall shatters, glass shards dropping to the floor where they smoke and vanish.
+
+You're about to step forward when you hear a voice say "Now, my beauty!" and something flashes past over your shoulder, landing in front of you. It's a tiger, claws extended, blocking your path.
+
+> wait
+[ Corridor                                             Score: 89  Moves: 406 ]
+The tiger snarls and sharpens its claws on the rough stone wall.
+
+Time passes...
+
+> wait
+[ Corridor                                             Score: 91  Moves: 407 ]
+With a threatening growl, the tiger takes a step towards you.
+
+Suddenly the dog leaps forward and lunges at the tiger. The huge cat leaps back, amazed that anyone would dare to attack it. The two circle each other, the tiger snarling, the dog growling. The tiger crouches, as if to pounce ... the dog eyes him disdainfully and barks ... they circle again. You're just about to call the dog back to you, fearing for his safety, when, to your amazement the tiger turns tail and runs through the north exit. Muffled shouts reach your ears, then silence. You realise the corridor is now clear of any obstructions and you're free to continue, if you dare.
+
+> wait
+[ Corridor                                             Score: 91  Moves: 408 ]
+Time passes...
+
+> n
+[ Throne Room                                          Score: 91  Moves: 409 ]
+A dais stands in front of you and a garish red carpet lies in front of it. The
+throne is carved from dark wood and inlaid with precious stones of all colours.
+Gilt figures decorate the back of it and a cushion covered in fur from some
+unknown animal is on the seat. It is truly the most hideous monstrosity you
+have ever seen.  Exits lead south and east from this throne room, which would
+be a relief. The south exit leads into a passageway but the east exit has a
+doorway in it.
+   By your side is a large, friendly doberman.
+   In front of you is Sergeant Oklib!
+
+> wait
+[ Throne Room                                          Score: 91  Moves: 410 ]
+Time passes...
+
+> wait
+[ Throne Room                                          Score: 91  Moves: 411 ]
+Time passes...
+
+> wait
+[ Throne Room                                          Score: 91  Moves: 412 ]
+Time passes...
+
+> wait
+[ Throne Room                                          Score: 91  Moves: 413 ]
+Oklib whirls the King's staff above his head and points it towards you like a lance. A look of intense concentration crosses his face and you see his hand grip the staff more firmly. A ball of light flashes from the end of the staff, rises into the air and hovers by the ceiling, changing shape into a lightning bolt. It's going to drop any moment and strike you if you don't do something quickly! Time passes...
+
+> reflect bolt
+[ Throne Room                                          Score: 93  Moves: 414 ]
+You hold the shield above your head. The lightning zaps down from the ceiling,
+strikes the shield and rebounds, hitting the ceiling with a spectacular display
+of pyrotechnics. Cautiously you lower the shield and a strange sound reaches
+your ears ... sobbing.  Oklib is weeping, his head buried in his hands.
+     "All I wanted was to be famous," he sobs. "And you drove me crazy with
+your nit-picking! I thought I could steal the staff, get the power I wanted and
+get rid of YOU at the same time. But it's all gone wrong." He throws off his
+robes and hurls the staff to the floor.
+     "What can I do? I can't go back. And everyone hates me. I don't blame
+them, but I wish somebody liked me ... that I had a friend ... "
+
+> unlock door
+[ Throne Room                                          Score: 93  Moves: 415 ]
+You insert the glass key in the keyhole and turn it. The door slides back, silently, and disappears from view. From the room beyond, you catch a glimpse of a huge mirror which covers the far wall.
+
+> give whistle to oklib
+You hand the whistle to Oklib. He looks at it for a moment, then gives it an
+experimental blow. The glass key shatters! The doberman pricks up its ears and
+looks at you.
+     "It's okay, boy," you say. "Thanks for all your help but now you must go
+with Oklib." You pat his head and watch, sadly, as your faithful companion
+walks across to Oklib and stands by him.  The Sergeant pats the dog tentatively
+on the head. Slowly the dog wags his tail and Oklib smiles.
+     "I think I'll call you Doberman," he says to the dog. "I know it's not
+very original for you but it seems appropriate." The dog thumps his tail in
+agreement.
+          --- HIT ANY KEY ---
+
+g
+
+[ Throne Room                                          Score: 95  Moves: 416 ]
+A dais stands in front of you and a garish red carpet lies in front of it. The
+throne is carved from dark wood and inlaid with precious stones of all colours.
+Gilt figures decorate the back of it and a cushion covered in fur from some
+unknown animal is on the seat. It is truly the most hideous monstrosity you
+have ever seen.  Exits lead south and east from this throne room, which would
+be a relief. The south exit leads into a passageway but the east exit has a
+doorway in it.
+   The King's staff is lying on the floor.
+   Oklib stands before you, the dog by his side.
+
+> get staff
+[ Throne Room                                          Score: 95  Moves: 417 ]
+Reverently, you pick up the King's staff. It's surprisingly light. Just for a moment, you wonder what it would be like to use its power, then you shake your head. Still, a part of you can see how Oklib could be tempted by the idea.
+
+> e
+[ Mirror Room                                          Score: 95  Moves: 418 ]
+There is only one exit from this room, to the west. The only object of note is
+a large mirror which covers the east wall from floor to ceiling. The surface of
+the mirror shimmers as you look at it and you see visions of different places
+in it. At one moment you see the throne room of the King's Palace and hear the
+voices of your fellow guards. Next you see a strange room filled with whirring
+machinery and bright lights with people in strange clothes rushing about
+shouting phrases that sound like 'Action!' and 'Cut!'.
+   Oklib stands before you, the dog by his side.
+
+> wait
+[ Mirror Room                                          Score: 95  Moves: 419 ]
+"It's time I went," says Oklib. "I hope you've forgiven me." You assure him that you have and solemnly the two of you shake hands. You give the dog a final pat and are rewarded with a big, sloppy lick across the face.
+
+"All you have to do to leave is touch the mirror with the staff and it will take you home. I've been experimenting with the mirror and I've found a strange world where they don't believe in magic but they have something that looks like magic called 'television'. I think I might fit in there because they said they were looking for a Sergeant for an idea they had. They didn't like my name much but they said they'll change it to Bliko or something like that. Perhaps they could find a part for you too, eh, Doberman?"
+
+The dog barks loudly and the two of them step through the mirror. As they do, you see the dog's form shimmer and change. He slowly rises onto his hind legs and his body thickens. An army uniform appears on his body and by the time the transformation is complete, he has changed into a dumpy little Private.
+
+"Finished in 'Make Up', Bilko?" says a voice, as an harassed-looking man strides into view. "Just put these glasses on. Now, who's this?"
+
+"Erm, his name's Doberman," says your old Sergeant. "Great name! We'll write him in. Come on, time means money and you're going to be famous!" The three of them disappear into the milling crowd.
+
+> wait
+[ Mirror Room                                          Score: 95  Moves: 420 ]
+Time passes...
+
+> touch mirror with staff
+[Press any key...]
+
+[ Mirror Room                                         Score: 100  Moves: 420 ]
+You touch the staff to the surface of the mirror. It shimmers as the vision of
+the television studio vanishes from view and an image of the great hall of King
+Arcon's court appears. You step forward and ...
+     ... You reappear in front of King Arcon's throne, giving the poor old
+geezer (I mean, king) quite a shock! You hold out the staff and blurt out that
+you've recovered it. But you don't mention Oklib's part in its disappearance.
+     Oklib's vanishing trick remains a mystery, to be talked about by new
+recruits for many years to come as you, their Sergeant (promoted due to your
+heroism in recovering the King's staff from person or persons unknown) put them
+through their paces.
+     Occasionally you wonder how Oklib got on in his new job. Did he get to be
+famous? You'd like to think so. Even though he'd hoped to find fame and fortune
+and get his revenge on you, maybe he'd found something even better - fame,
+fortune and a loyal friend like Doberman.
+
+***** You have won! *****
+
+Your score is 100 (out of 100 possible). You have visited 101 locations (out of 121 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

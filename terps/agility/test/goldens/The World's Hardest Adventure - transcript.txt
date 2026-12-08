@@ -1,0 +1,737 @@
+
+Loading game...
+
+     +----------------------------------------------------------------+
+     | │                  T H E    W O R L D ' S                    │ |
+     | │ ▄▄▄ ▄▄▄ ▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄ │ |
+     | │ █ █ █ █ █ ▄▄▄▄ █ █ ▄▄▄▄ █ █▄ ▄▄▄ █ █ ▄▄▄▄█ █ ▄▄▄▄█ █▄▄ ▄▄█ │ |
+     | │ █ █▄█ █ █ █▄▄█ █ █ █▄▄█ █  █ █ █ █ █ █▄▄   █ █▄▄▄▄   █ █   │ |
+     | │ █ ▄▄▄ █ █ ▄▄▄▄ █ █ ▄▄▄ ▄█  █ █ █ █ █ ▄▄█   █▄▄▄▄ █   █ █   │ |
+     | │ █ █ █ █ █ █  █ █ █ █ █ █▄ ▄█ █▄█ █ █ █▄▄▄▄ ▄▄▄▄█ █   █ █   │ |
+     | │ █▄█ █▄█ █▄█  █▄█ █▄█ █▄▄█ █▄▄▄▄▄▄█ █▄▄▄▄▄█ █▄▄▄▄▄█   █▄█   │ |
+     | │                                                            │ |
+     | │                     A D V E N T U R E                      │ |
+     |     by A. Fielding with additional material by D. Malmberg     |
+     |                              ***                               |
+     +----------------------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Somewhere nearby is the old Murgatroid Mansion, where it is rumored a fortune in gold, jewels and other treasure is hidden.  Many adventurer have sought the treasure, but few who entered the Mansion have ever been seen again.
+
+The object of the game is for you to explore the Mansion and return (safely) with as much treasure as possible.
+
+However, be warned -- The Murgatroid Mansion is a mysterious and magical place.  You will face many puzzling and perilous challenges as you explore its secrets.
+
+[Press any key...]
+
+[ Next to stone wall                                     Score: 0   10:15 am ]
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads east and west.
+
+It begins to rain.  You're getting cold standing here.
+
+> look
+[ Next to stone wall                                     Score: 0   10:17 am ]
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads east and west.
+
+It begins to rain.  You're getting cold standing here.
+
+> look
+[ Next to stone wall                                     Score: 0   10:20 am ]
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads east and west.
+
+It begins to rain.  You're getting cold standing here.
+
+> look
+[ Next to stone wall                                     Score: 0   10:22 am ]
+Seven men, wearing gray business suits and carrying briefcases, suddenly appear out of the shadows and surround you.  They identify themselves as representatives of the Internal Revenue Service!  With absolutely no show of emotion, they report: "We understand that you have been accumulating some un-declared income.  We wish to warn you that we are watching you closely as you play this game, and all of this income must be properly and totally accounted for on your next tax return.  If it isn't, you will go to jail or worse!"
+
+They then disappear in a >POOF< of red, white and blue smoke.
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads east and west.
+
+It begins to rain.  You're getting cold standing here.
+
+> e
+[ At corner next to stone wall                           Score: 0   10:22 am ]
+
+At corner next to stone wall
+You are standing beside the corner of a high stone wall.  The brick pathway continues to the north and west.
+
+> n
+[ Next to stone wall                                     Score: 0   10:26 am ]
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads north and south.
+
+> n
+[ At corner next to stone wall                           Score: 0   10:26 am ]
+
+At corner next to stone wall
+You are standing beside the corner of a high stone wall.  The brick pathway continues to the south and west.
+
+> w
+[ Next to stone wall                                     Score: 0   10:29 am ]
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads east and west. Another path leads into the woods to the north.
+
+Just over the wall, you can make out the back of the dark, sinister mansion.
+   There is a large X painted on a spot in the dirt.
+
+> n
+[ Thick woods                                            Score: 0   10:30 am ]
+
+Thick woods
+You are in the midst of a thick woods.  The ground is damp with dew.  The air
+is chilly and you shiver from the cold.  The path leads both north and south.
+   There is a very large tree here.
+   There are a lot of leaves on the ground all around you.
+
+> u
+[ Top of Tree                                            Score: 0   10:33 am ]
+
+Top of Tree
+You are perched somewhat precariously on a limb near the top of a tall tree.
+   Far above you can see what looks like a bird's nest.
+
+> shake tree
+Something shakes out of the nest and falls to the ground below.
+
+> d
+[ Thick woods                                            Score: 0   10:33 am ]
+
+Thick woods
+You are in the midst of a thick woods.  The ground is damp with dew.  The air
+is chilly and you shiver from the cold.  The path leads both north and south.
+   There is a very large tree here.
+   There are a lot of leaves on the ground all around you.
+   There are fresh batteries here.
+
+> get batteries
+[ Thick woods                                            Score: 0   10:35 am ]
+You are now carrying the fresh batteries.
+
+> n
+[ Hill by road                                           Score: 0   10:38 am ]
+
+Hill by road
+You have walked up a hill, still in the forest.  A road slopes down the side of the hill to the east.  There is a small brick building in the distance at the end of the road.
+
+A path leads down into a heavily-wooded valley to the west.
+
+> e
+[ End of road                                            Score: 0   10:42 am ]
+
+End of road
+You are standing at the end of a road before a small brick building.  Around you is a forest.  A small stream flows out of the building and down a gully to the south.
+
+> e
+[ Inside building                                       Score: 10   10:43 am ]
+A little man wearing a derby shambles up and hands you a note.
+
+Inside building
+You are inside a small building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.  There is a doorway in the middle of the
+north wall.
+   There is a beautiful Persian carpet on the floor.
+   A nice heavy parka is here.
+      There is a pocket on the right side of the parka.
+      And, strangely enough, a pocket on the left side also.
+   There is a shiny brass lamp nearby.  It is off.
+
+> get rug
+[ Inside building                                       Score: 10   10:44 am ]
+There is nothing under the carpet.  No trapdoors!  No secret passageways! No treasures!  Nothing!  How unimaginative!!  How dull!!
+
+You are now carrying the persian rug.
+
+> get parka
+[ Inside building                                       Score: 10   10:45 am ]
+You are now carrying the heavy parka.
+
+> get lantern
+[ Inside building                                       Score: 10   10:50 am ]
+You are now carrying the brass lantern.
+
+> open left pocket
+[ Inside building                                       Score: 20   10:52 am ]
+The left pocket is now open.
+Inside, you see the following:
+   Gold key
+
+> get gold key
+[ Inside building                                       Score: 20   10:56 am ]
+You are now carrying the gold key.
+
+> score
+You are obviously a rank amateur.  Better luck next time.
+
+Your score is 20 (out of 450 possible).
+You have visited 10 locations.
+
+> n
+[ Tool room                                             Score: 20   10:59 am ]
+
+Tool room
+You are in a small, low-ceilinged room with the words
+
+   "Witt Company Tool Room - XYZZY Division"
+
+carved into one of the walls.  A doorway exits to the south from here.
+   Near the north wall, there is a trapdoor set in the floor.
+   There is a long-handled shovel here.
+   There are a pair of suction cups here.
+
+> get shovel
+You are now carrying the long-handled shovel.
+
+> get cups
+[ Tool room                                             Score: 20   11:04 am ]
+You are now carrying the suction cups.
+
+> s
+[ Inside building                                       Score: 20   11:06 am ]
+
+Inside building
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  There is a doorway in the middle of the north wall.
+
+> put rain on cups
+[ Inside building                                       Score: 30   11:08 am ]
+You put water on the suction cups.  It doesn't appear to make any difference to the effectiveness of the suction cups.
+
+What a great idea, however!  You are really thinking!  Just because you are trying so hard, I'll give you an extra 10 points.  Keep up the good work.
+
+> put batteries in lantern
+[ Inside building                                       Score: 30   11:12 am ]
+Your lamp is now shining brightly!
+
+Inside building
+You are inside a small building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.  There is a doorway in the middle of the
+north wall.
+   Some worn-out batteries have been discarded nearby.
+
+> score
+You are obviously a rank amateur.  Better luck next time.
+
+Your score is 30 (out of 450 possible).
+You have visited 11 locations.
+
+> w
+[ End of road                                           Score: 30   11:15 am ]
+
+End of road
+You are standing at the end of a road before a small brick building.  Around
+you is a forest.  A small stream flows out of the building and down a gully to
+the south.
+   A little man in a derby is standing next to you.
+
+> w
+[ Hill by road                                          Score: 30   11:15 am ]
+
+Hill by road
+You have walked up a hill, still in the forest.  A road slopes down the side of the hill to the east.  There is a small brick building in the distance at the end of the road.
+
+A path leads down into a heavily-wooded valley to the west.
+
+> w
+[ Clearing                                              Score: 30   11:16 am ]
+
+Clearing
+You are in a clearing, with a forest surrounding you on the west and south.
+
+> sw
+[ Behind House                                          Score: 30   11:17 am ]
+
+Behind House
+You are behind the white house.
+   In one corner of the house, there is a window which is slightly ajar.
+
+> open window
+[ Behind House                                          Score: 30   11:18 am ]
+With great effort, you open the window far enough to allow passage.
+
+> enter window
+[ Kitchen                                               Score: 30   11:19 am ]
+You climb through the window.
+
+Kitchen
+You are in the kitchen of the white house.  A passage leads to the west, and a
+dark staircase can be seen leading upward.
+   In one corner of the room, there is a window which is open.
+   A table seems to have been used recently for the preparation of food.
+   There is a plain brown paper sack here. ( on the table )
+   You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
+
+> drop persian rug
+You drop the persian rug.
+
+> w
+[ Living Room                                           Score: 30   11:23 am ]
+
+Living Room
+You are in the living room.  There is a door to the east.
+   A large trophy case is fastened to the north wall.
+   To the west is a closed wooden door with strange gothic lettering.
+   A oil painting is here.
+   In the center of the room is a large oriental rug.
+   There is a newspaper here.
+
+> get painting
+[ Living Room                                           Score: 30   11:27 am ]
+You are now carrying the oil painting.
+
+> push rug
+[ Living Room                                           Score: 30   11:31 am ]
+With a great effort, the rug is moved to one side of the room.  With the rug moved, the dusty cover of a closed trapdoor appears.
+
+> open trapdoor
+[ Living Room                                           Score: 30   11:35 am ]
+The trapdoor reluctantly opens to reveal a rickety staircase descending into darkness.
+
+> d
+[ Cellar                                                Score: 30   11:38 am ]
+You climb through the trapdoor and descend on the rickety staircase into the darkness below.
+
+Cellar
+You are in a dark and damp cellar with a narrow passageway leading east, and a
+crawlway to the south.  To the west is the bottom of a steep metal ramp which
+is unclimbable.
+   Up the stairs, you see an open trapdoor.
+
+> s
+[ West of Chasm                                         Score: 30   11:42 am ]
+
+West of Chasm
+You are on the west edge of a chasm, the bottom of which cannot be seen. The east side is sheer rock, providing no exits.  A narrow passage goes west. A small tunnel goes north.
+
+> n
+[ "Carpal Tunnel"                                       Score: 30   11:43 am ]
+
+"Carpal Tunnel"
+You are in the middle of a North-South "Carpal Tunnel."  You can see light at the end of tunnel.
+
+Suddenly, you experience some pain in your wrists and it becomes difficult to type in your game commands.
+
+> n
+[ Circular Room                                         Score: 30   11:47 am ]
+
+Circular Room
+This is a strange circular shaped room.  There is a sign over a tunnel leading west that says 'DEAD END'.  Another tunnel exits south -- back the way you entered from.
+
+At the center of the room, there is a circular staircase leading down.  Even though you shine your lamp down the stairwell you are unable to see the bottom.
+
+> d
+[ On the Stairs                                         Score: 30   11:47 am ]
+You step on to the staircase and begin to climb down.  You climb down for a long, long time.  You are getting warmer and quite tired.  You pause to rest.
+
+On the Stairs
+You are on the stairs.  You can see a room far above you.
+
+> d
+[ On the Stairs                                         Score: 30   11:50 am ]
+You resume your climb down.  Down and down you go, round and round you go, in a spin, lovin the spin your in, under that old black magic ... called love, etc....
+
+It is quite warm here.  Once again, you pause to rest.
+
+On the Stairs
+You are on the stairs.  The stairs seems to go on endlessly both above and below you.
+
+> d
+You resume your climb down.  It is really getting hot here.  Once again, you pause to rest.
+
+On the Stairs
+You are on the stairs.  The stairs seems to go on endlessly both above and below you.
+
+> d
+[ On the Stairs                                         Score: 30   11:51 am ]
+You resume your climb down.  It is really getting hot here.  Once again, you pause to rest.
+
+On the Stairs
+You are on the stairs.  The stairs seems to go on endlessly above you.  Far below, you can just make out a room where the stairs end.
+
+> d
+[ Gates of Hell                                         Score: 30   11:51 am ]
+With the end in sight, you make one last effort to finish these !@#$%^&ing stairs.  You can hardly stand the heat.  Finally, you reach the bottom.
+
+Gates of Hell
+You are outside an iron gate.  Above the gateway there is a large plaque which is inscribed:
+
+   Abandon every HELP all ye who enter here!
+
+The gate is closed.  Through it you can see flames and hear cries of great
+pain and agony.  It is incredibly hot!  The heat seems to be coming from
+beyond the gate.  Stairs lead up.
+   There is an old rusty bell here.
+
+> ring bell
+[ Gates of Hell                                         Score: 45   11:53 am ]
+A few moments after you ring the bell, you hear a voice cry out, "Hold your
+horses, I'm coming........damn tourists..."  A little old man in a red velvet
+suit appears on the other side of the gates.  He produces a key from a pocket
+of his coat and unlocks the gate.
+
+"Welcome to the 12592nd level of Hell.  My name is Fred and I will be your guide for today's tour", he says.
+
+"This level of Hell is reserved for Adventure game writers.  Here, we specialize in giving these cruel people some of the same kind of torment that they gave to those unfortunates that played their fiendish creations.  It doesn't matter that the game players played willingly -- in their quest for masochistic pleasures.  No!  No!  No!  Just because the victim is foolish enough to think he or she is enjoying the experience, doesn't make the crime any less heinous.  These wicked Adventure game writers were no better than drug pushers preying on the mental weaknesses of Adventure junkies."
+
+"Remember, as you tour this level of Hell that these people deserve their eternal torment!  They are just being repaid for the misery they have give to others.  Do not pity them.  Save you pity for their unfortunate victims!"
+
+With that introduction finished, Fred begins the tour.  You follow him down a long winding path.  You finally stop by the edge of a cliff.  In the distance below you is a dark labyrinth of high thorny hedges.  In the middle of the labyrinth, you can see two figures groping along the hedge walls.  As they reach out to touch the hedges, they recoil in pain from touching the thorns.
+
+Fred chuckles.  "Those guys are Will Crowther and Don Woods.  They started it all by writing the first Adventure game -- called simply ADVENTURE.  They are now doomed to search in the dark through a maze of twisty little passages. They are trying to find the vending machine to buy some batteries for their lantern.  They will search forever -- in vain.  A fitting punishment, don't you agree?"
+
+Fred chuckles again and wanders down the path to the north.  After a few minutes you arrive at a pleasant sunny meadow.  Off to the south at the edge of the meadow is a swampy area.  In the middle of the swamp, buried in the mud is a very strange sight.  A bearded man is trapped under a sleeping dragon. He alternates between trying to wake the dragon and trying to dig himself free in the mud.  He continues to struggle, but to no avail.
+
+Fred explains, "That is Scott Adams.  He wrote ADVENTURELAND, PIRATE ADVENTURE and many, many others.  His Adventure games were the first written for microcomputers.  Now, he is getting a taste of his own medicine."
+
+"Let's move on."  Fred proceeds to walk to the east.  The ground rises gently until you find yourself overlooking a deep chasm.  On one side of the chasm you see a man.  Directly across from him is a woman.  Both are shouting secret words with very hoarse voices.  They continue to shout out every silly word imaginable.  There doesn't seem to be any result from their efforts except their voices get hoarser.
+
+"Ken and Roberta Williams.  They wrote THE WIZARD AND THE PRINCESS, and KING'S QUEST I, II, III, IV, V, VI, VII, VIII, etc." explains Fred.  "After they discover the correct secret word, Artichoke, they will get to ride in a leaky boat with no way to fix the leak."  He chuckles again.
+
+You follow Fred as he continues on the path to the south.  You finally come to an old house and enter through a broken window.  Fred lifts a rug, brush aside some leaves and you both peek into a dark room through a small grate.  Below, you see two men trapped in a brick-walled room.  There are no doors or windows in the room.  The only exit is the grate and it is locked on the outside. However, even if the grate was unlocked it would do no good, as both men are too big to fit through the grate.
+
+"The only way out of the room is by saying the word 'Ahriman'.  Ahriman was one of the gods of Zoroastrian mythology", Fred whispers.  "After they figure that one out, we have some really hard puzzles for them.  They are Dave Lebling and Marc Blank.  They wrote the ZORK series.  You know those, of course, -- ZORK I, ZORK II, ZORK III, ZORK ZERO, BEYOND ZORK, INSIDE ZORK,
+OUTSIDE ZORK, UNDER ZORK, SON OF ZORK, RETURN TO ZORK, BRIDE OF ZORK, 2ND
+COUSIN OF ZORK, ZORK MINUS 47, IN SEARCH OF ZORK, ZORK'S REVENGE, ZORK -- THE
+SEQUEL, THE HITCHHIKER'S GUIDE TO ZORK, NIGHT OF THE LIVING ZORK, THE
+ESSENTIAL ZORK, THE NON-ESSENTIAL ZORK, ZORK TRIVIA, ZORK CONFIDENTIAL, THE
+VALLEY OF ZORK, IT CAME FROM ZORK, TALES OF ZORK, THE CREATURE FROM ZORK, ZORK
+UNCHAINED, ZORK OBSERVED, THE COMPLEAT ZORK, et al.  For all the pain they have caused Adventure game players, these two deserve some really terrible punishment, but there are some things that are even too nasty and gross for Hell."
+
+Fred puts the leaves back over the grate, puts the rug over the leaves, and then leads you outside the house.  You continue the tour for the remainder of the afternoon.  Finally, exhausted, you return to the entrance gate.
+
+"Well, I hope you have enjoyed the tour of level 12592 of Hell.  And remember, those fiends deserve their fate or worse.  Don't pity them.  Instead, pity their victims -- those poor misguided Adventure game players who can't kick their evil habits!", Fred concludes.
+
+He shakes your hand, says good bye, opens the gate for you to leave and then locks it behind you.  You find yourself back outside the gate to Hell.  Fred disappears down the path on the other side.
+
+> score
+You are obviously a rank amateur.  Better luck next time.
+
+Your score is 45 (out of 450 possible).
+You have visited 24 locations.
+
+> u
+[ Circular Room                                         Score: 45   11:56 am ]
+Your lamp is getting dim.. You'd best start wrapping this up, unless you can find some fresh batteries.
+
+A little man wearing a derby shambles up and hands you a note.
+
+You step on to the stairs and begin to climb up.  It seems like a very easy climb and you don't even have to pause to rest.  You notice that it seems to get cooler as you climb.  Finally, you reach the top of the stairs almost refreshed for your little bout of exercise.  (One of the wonders of Adventure Games is that they need not be logical, consistent or fair.  Sometimes, this works to the player's advantage -- like now.)
+
+Circular Room
+This is a strange circular shaped room.  There is a sign over a tunnel leading west that says 'DEAD END'.  Another tunnel exits south -- back the way you entered from.
+
+At the center of the room, there is a circular staircase leading down.  Even though you shine your lamp down the stairwell you are unable to see the bottom.
+
+> s
+[ "Carpal Tunnel"                                       Score: 45   11:56 am ]
+The batteries in your lamp are growing weaker.  They will only last for 25 more turns!
+
+"Carpal Tunnel"
+You are in the middle of a North-South "Carpal Tunnel."  You can see light at the end of tunnel.
+
+Suddenly, you experience some pain in your wrists and it becomes difficult to type in your game commands.
+
+> s
+[ West of Chasm                                         Score: 45   11:59 am ]
+The batteries in your lamp are growing weaker.  They will only last for 24 more turns!
+
+West of Chasm
+You are on the west edge of a chasm, the bottom of which cannot be seen. The east side is sheer rock, providing no exits.  A narrow passage goes west. A small tunnel goes north.
+
+> w
+[ Cellar                                                Score: 45   12:01 pm ]
+The batteries in your lamp are growing weaker.  They will only last for 23 more turns!
+
+Cellar
+You are in a dark and damp cellar with a narrow passageway leading east, and a
+crawlway to the south.  To the west is the bottom of a steep metal ramp which
+is unclimbable.
+   Up the stairs, you see an open trapdoor.
+
+> u
+[ Living Room                                           Score: 45   12:05 pm ]
+The batteries in your lamp are growing weaker.  They will only last for 22 more turns!
+
+You climb up the rickety staircase into the living room above.
+
+Living Room
+You are in the living room.  There is a door to the east.
+   A large trophy case is fastened to the north wall.
+   To the west is a closed wooden door with strange gothic lettering.
+   In the center of the room is an open trapdoor.
+   There is a rug lying next to the trapdoor.
+   There is a newspaper here.
+
+> extinguish lantern
+[ Living Room                                           Score: 45   12:07 pm ]
+The batteries in your lamp are growing weaker.  They will only last for 21 more turns!
+
+Your lamp is now off.
+
+> e
+[ Kitchen                                               Score: 55   12:12 pm ]
+
+Kitchen
+You are in the kitchen of the white house.  A passage leads to the west, and a
+dark staircase can be seen leading upward.
+   There is a beautiful Persian carpet on the floor.
+   In one corner of the room, there is a window which is open.
+   A table seems to have been used recently for the preparation of food.
+   There is a plain brown paper sack here. ( on the table )
+   You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
+
+> get persian rug
+[ Kitchen                                               Score: 55   12:14 pm ]
+There is nothing under the carpet.  No trapdoors!  No secret passageways! No treasures!  Nothing!  How unimaginative!!  How dull!!
+
+You are now carrying the persian rug.
+
+> exit
+[ Behind House                                          Score: 55   12:18 pm ]
+You climb through the window.
+
+Behind House
+You are behind the white house.
+   In one corner of the house, there is a window which is open.
+
+> e
+[ Clearing                                              Score: 55   12:21 pm ]
+
+Clearing
+You are in a clearing, with a forest surrounding you on the west and south.
+
+> e
+[ Hill by road                                          Score: 55   12:25 pm ]
+
+Hill by road
+You have walked up a hill, still in the forest.  A road slopes down the side of the hill to the east.  There is a small brick building in the distance at the end of the road.
+
+A path leads down into a heavily-wooded valley to the west.
+
+> s
+[ Thick woods                                           Score: 55   12:30 pm ]
+
+Thick woods
+You are in the midst of a thick woods.  The ground is damp with dew.  The air
+is chilly and you shiver from the cold.  The path leads both north and south.
+   There is a very large tree here.
+   There are a lot of leaves on the ground all around you.
+
+> s
+[ Next to stone wall                                    Score: 55   12:30 pm ]
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads east and west. Another path leads into the woods to the north.
+
+Just over the wall, you can make out the back of the dark, sinister mansion.
+   There is a large X painted on a spot in the dirt.
+
+> dig
+You manage to dig a small hole where the X was.
+
+> dig
+[ Next to stone wall                                    Score: 55   12:32 pm ]
+The hole is now considerably bigger.
+
+> dig
+[ Next to stone wall                                    Score: 55   12:36 pm ]
+The hole is now gigantic.
+
+> dig
+[ Bottom of Hole                                        Score: 55   12:39 pm ]
+The dirt is very unstable and you lose your footing and tumble head over heels to the bottom of the hole.  You will never be able to climb back up out of the hole.
+
+Bottom of Hole
+You are at the bottom of a very deep hole.  The walls of the hole are loose dirt.  It is impossible to climb out of the hole.
+
+> dig
+[ Shaft Room                                            Score: 65   12:39 pm ]
+You begin to dig furiously in the dirt.  All of a sudden, your shovel breaks through into empty space.  The dirt crumbles around the sides of the hole and you fall into the hole.  Fortunately, enough dirt fell before you did to cushion your fall as you land on a mound of dirt.
+
+It is pitch black.  You can see nothing, not even your hands.
+
+> light lantern
+[ Shaft Room                                            Score: 65   12:42 pm ]
+It is pitch black.  You can't see your hand in front of your face.
+
+In the dark you are likely to be eaten by a gruesome Grue. It is too dangerous to move around in the dark! Your lamp is now shining brightly!
+
+> d
+[ Ladder Top                                            Score: 65   12:44 pm ]
+The batteries in your lamp are growing weaker.  They will only last for 20 more turns!
+
+Ladder Top
+This is a very small room.  In the corner is a rickety wooden ladder, leading downward.  It might be safe to descend.  In the other corner is a brass shaft which disappears into the darkness above..
+
+> d
+[ Ladder Bottom                                         Score: 65   12:44 pm ]
+The batteries in your lamp are growing weaker.  They will only last for 19 more turns!
+
+Ladder Bottom
+This is a rather wide room.  In the corner is a rickety wooden ladder, leading upward.  A passage leaving the room to the north.
+
+> n
+[ S end of fog-filled room                              Score: 65   12:48 pm ]
+The batteries in your lamp are growing weaker.  They will only last for 18 more turns!
+
+S end of fog-filled room
+You are standing at the southern end of what appears to be a large room filled with multicolored fog.  The sides and far end of the room cannot be seen due to the thickness of the fog - it's a real pea-souper (even to the color in places!).  A passage leads back to the south; a dull rumbling sound issues from the passage.
+
+> extinguish lantern
+[ S end of fog-filled room                              Score: 65   12:49 pm ]
+The batteries in your lamp are growing weaker.  They will only last for 17 more turns!
+
+Your lamp is now off.
+
+> look
+[ S end of fog-filled room                              Score: 65   12:54 pm ]
+
+S end of fog-filled room
+You are standing at the southern end of what appears to be a large room filled with multicolored fog.  The sides and far end of the room cannot be seen due to the thickness of the fog - it's a real pea-souper (even to the color in places!).  A passage leads back to the south; a dull rumbling sound issues from the passage.
+
+> n
+[ Fog-filled room                                       Score: 65   12:55 pm ]
+
+Fog-filled room
+You are standing, badly befuddled, in a pale purple fog.
+   There is a fluorescent arrow painted on the floor pointing east.
+
+> n
+[ Fog-filled room                                       Score: 65    1:00 pm ]
+From somewhere in the distance comes a heart-wrenching scream of mortal terror!  "NO!  DON'T!  NO!  NO!  HELP!!!!" cries the voice, and then lets out a wail of agony that is cut off abruptly.  Subdued crunching and slurping sounds can be heard for a minute or so, and then silence falls.
+
+Fog-filled room
+You are wandering around in the middle of a bright red fog.
+   There is a fluorescent arrow painted on the floor pointing west.
+
+> n
+[ Fog-filled room                                       Score: 65    1:05 pm ]
+
+Fog-filled room
+You are lost in the midst of a thick, pea-green fog.
+   There is a fluorescent arrow painted on the floor pointing north.
+
+> n
+[ Fog-filled room                                       Score: 65    1:08 pm ]
+From the darkness nearby comes the sound of shuffling feet.  As you turn toward the sound, a nine-foot cyclops ambles up and stops about a dozen feet away from you. The cyclops is dressed in a three-piece suit of worsted wool, and is wearing a black silk top-hat and cowboy boots and is carrying an ebony walking-stick. It catches sight of you and stops, seeming frozen in its tracks, with its bloodshot eye bulging in amazement and its fang-filled jaw drooping with shock.  After staring at you in incredulous disbelief for a few moments, it reaches into the pocket of its vest and pulls out a small plastic bag filled with a leafy green substance, and examines it carefully.  "It must be worth eighty pazools an ounce after all" mumbles the cyclops, who casts one final look at you, shudders, and staggers away out of sight.
+
+Fog-filled room
+You are trying to find your way through a dense coal-black fog.
+   There is a fluorescent arrow painted on the floor pointing south.
+
+> n
+[ Fog-filled room                                       Score: 65    1:13 pm ]
+
+Fog-filled room
+You are lost in the heart of a strange yellow fog.
+   There is a fluorescent arrow painted on the floor pointing northeast.
+
+> n
+[ Fog-filled room                                       Score: 65    1:16 pm ]
+
+Fog-filled room
+You are standing, badly bedazzled, in a day-glow orange fog.
+   There is a fluorescent arrow painted on the floor pointing southeast.
+
+> n
+[ Fog-filled room                                       Score: 65    1:18 pm ]
+
+Fog-filled room
+You are hunting your way through a shimmering magenta fog.
+   There is a fluorescent arrow painted on the floor pointing northwest.
+
+> n
+[ Fog-filled room                                       Score: 65    1:20 pm ]
+Seven men, wearing gray business suits and carrying briefcases, suddenly appear out of the shadows and surround you.  They identify themselves as representatives of the Internal Revenue Service!  With absolutely no show of emotion, they report: "We understand that you have been accumulating some un-declared income.  We wish to warn you that we are watching you closely as you play this game, and all of this income must be properly and totally accounted for on your next tax return.  If it isn't, you will go to jail or worse!"
+
+They then disappear in a >POOF< of red, white and blue smoke.
+
+Fog-filled room
+You are somewhere in the center of a weird, pearly pink fog.
+   There is a fluorescent arrow painted on the floor pointing southwest.
+
+> sw
+[ Foggy room by cairn                                   Score: 65    1:20 pm ]
+
+Foggy room by cairn
+You are standing in a fog-filled room next to a tall cairn of glowing rocks. An opening by the cairn leads south to a dark passage.
+
+> s
+[ Outside Fog-Filled Room                               Score: 65    1:24 pm ]
+It is pitch black.  You can see nothing, not even your hands.
+
+> light lantern
+[ Outside Fog-Filled Room                               Score: 80    1:29 pm ]
+It is pitch black.  You can't see your hand in front of your face.
+
+In the dark you are likely to be eaten by a gruesome Grue. It is too dangerous to move around in the dark! Your lamp is now shining brightly!
+
+> get cane
+[ Outside Fog-Filled Room                               Score: 80    1:32 pm ]
+The batteries in your lamp are growing weaker.  They will only last for 16 more turns!
+
+Right behind you, a hoarse voice whispers, "PLUGH!"  When you turn around, whoever it was had disappeared.
+
+You are now carrying the jeweled cane.
+
+> score
+The batteries in your lamp are growing weaker.  They will only last for 15 more turns!
+
+You are obviously a rank amateur.  Better luck next time.
+
+Your score is 80 (out of 450 possible).
+You have visited 39 locations.
+
+> e
+[ Ladder Bottom                                         Score: 80    1:33 pm ]
+The batteries in your lamp are growing weaker.  They will only last for 14 more turns!
+
+Ladder Bottom
+You are at one end of a long corridor.  At the other end is a rickety wooden ladder, leading upward.  A passageway exits to the west.
+
+> u
+[ Small Low Room                                        Score: 80    1:35 pm ]
+The batteries in your lamp are growing weaker.  They will only last for 13 more turns!
+
+Small Low Room
+This is a small, very low room.  In the corner is a rickety wooden ladder
+that disappears into the darkness below.
+   Just above your head, within reach, is a trapdoor set into the ceiling.
+
+> score
+The batteries in your lamp are growing weaker.  They will only last for 12 more turns!
+
+You are obviously a rank amateur.  Better luck next time.
+
+Your score is 80 (out of 450 possible).
+You have visited 41 locations.
+
+> quit
+The batteries in your lamp are growing weaker.  They will only last for 11 more turns!
+
+Listen friend, this is really a fantastic adventure so I'll give you another chance.  Do you really really really really want to quit?
+
+Yes or no?  y
+Thank you for playing THE WORLD'S HARDEST ADVENTURE!
+
+Your score is 80 (out of 450 possible).
+You have visited 41 locations.

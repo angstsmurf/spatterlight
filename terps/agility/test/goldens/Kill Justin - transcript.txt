@@ -1,0 +1,73 @@
+
+Loading game...
+
+                 Kill Justin: A Twisted Text Adventure Game
+
+                                Version 3.2
+
+                        1996-2001 William Mistretta
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Welcome to Kill Justin! The object of this game is to destroy Justin, your
+stepbrother and the single stupidest person on earth, once and for all. To
+accomplish this task, you'll utilize a wide variety of deadly items scattered
+around your house. Well, enough talk. Let's get started!
+          --- HIT ANY KEY ---
+
+[ Living Room                                             Score: 0  Moves: 0 ]
+This is the living room. Justin sits here on the couch playing a game of Street Fighter 2 and losing miserably. Stairs lead up to the second floor and doors lead off to the north, south, and west.
+
+Justin sits here placidly, waiting for you to put him out of his misery. Your couch is here.
+
+> w
+[ BATHROOM                                                Score: 0  Moves: 1 ]
+This is the downstairs bathroom. Not much interesting here. It's just your standard bathroom. The living room is east.
+
+A small radio is here. It is currently switched off. A large bathtub is here.
+
+> get radio
+[ BATHROOM                                                Score: 0  Moves: 2 ]
+You pick up the small radio.
+
+> get bathtub
+You step into the warm bath, carrying the radio! Upon touching the water, the radio begins to smoke and send waves of electricity shooting through your twitching body. After a few moments of this, you begin to black out. Suddenly, a voice from nowhere shouts out:
+
+ WHAT IS THE PASSWORD?
+
+yamo
+[ Secret Room                                             Score: 0  Moves: 3 ]
+CORRECT! You awaken, and find yourself in a strange place...
+
+The walls of this room seem to be composed of waves of bright, ever-shifting, psychedelic color. A marble alter sits in its center. On the north wall is a glowing portal, through which your living room is visible.
+
+   A deadly laser pistol is here.
+
+> get pistol
+[ Secret Room                                             Score: 0  Moves: 4 ]
+You pick up the laser pistol.
+
+> n
+[ Living Room                                             Score: 0  Moves: 5 ]
+This is the living room. Justin sits here on the couch playing a game of Street Fighter 2 and losing miserably. Stairs lead up to the second floor and doors lead off to the north, south, and west.
+
+Justin sits here placidly, waiting for you to put him out of his misery. Your couch is here.
+
+> fire justin with pistol
+[ Living Room                                            Score: 50  Moves: 5 ]
+The laser blast completely disintegrates Justin! You win!
+
+***** You have won! *****
+
+Your score is 50 (out of 0 possible).
+You have visited 3 locations (out of 21 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

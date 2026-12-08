@@ -1,0 +1,871 @@
+
+Loading game...
+
+                      +-----------------------------+
+                      | Ggollek 1: The Dissolution  |
+                      |   Text and Programming by   |
+                      |         The Missing         |
+                      | (C) 1994 Pusrocket Software |
+                      +-----------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+ GGOLLEK 1:THE DISSOLUTION
+ Designed, Written, and Programmed by THE MISSING (C) 1994 Pusrocket Software. All Rights Reserved. Written Using the AGT System by David Malmberg V 1.00 Completed 9/10/94
+
+There is only chaos and paradoxes.  Colors and sounds swirl across your besieged senses as you make the journey from a world you have known to another, alien place.  Reality is warped and twisted; you cannot find a firm hold on your very existance.
+
+Time passes in surges, then slows to a crawl.  Confusion reigns as you are ripped from all that is familiar, to be dumped into a world that is seems washed-out, faded, and grey.
+
+Panic builds as you sense that your final destination is something ancient, and hostile.  Life has no purpose in your new reality; it is something that flickers briefly, then expires, leaving no trace.  You feel your very soul being diluted by a mindless, inexolerable ether that cares little of its victims.
+
+Gradually, your will exerts itself as you realize that only calm coolheadedness gives you the only meagre chance you'll get for survival.
+
+ Blindly, you grope to your feet, and open your eyes to see...
+          --- HIT ANY KEY ---
+
+[ Clearing, In Thorn Forest                               Score: 0  Moves: 0 ]
+
+Clearing, In Thorn Forest
+ You've arrived in your new world.  The light here is dim, sullenly being cast by a bloated red sun low on the horizon.  Above you, the sky is in perpetual violet twilight, with only a few stars twinkling uneasily.  You feel in your bones that the world surrounding you is very old, creaking away its last fading years in total isolation.  You stand upon hard-packed, gritty earth that no breeze has disturbed in centuries.
+
+All around you is a vast forest built of towering, packed thorn bushes. In the shadows cast by the dying sun, they seem like the skeletons of giants, leaning in upon you with malevolent purpose.  Their thorns, as effective as wicked daggers, will prevent you from any in-depth exploration of their secrets, unless someone before you has made paths for you through them.
+
+You stomach crawls with the knowledge that if you do not get from the life-draining effects of this world, the thorn bushes will stand as silent gravestones to your oblivion.
+
+ You may wish to look around more, to get focused.
+
+  Illustrations:   thorn bush
+
+> look
+[ Clearing, In Thorn Forest                               Score: 0  Moves: 1 ]
+
+Clearing, In Thorn Forest
+ You stand in a large clearing inside the immense, dead thorn forest.  The only noise to reach your ears is the beating of your heart.
+
+Cut through the forboding mass is a rough path to the east.  You can only speculate on who blazed that trail, and where they are now.
+
+  Illustrations:   thorn bush
+
+> e
+[ Rough Path, In Thorn Forest                             Score: 0  Moves: 2 ]
+
+Rough Path, In Thorn Forest
+ You are silently trudging along a path cut through the thorn forest.  The trail has been cut to the south and east.  You may also return to the clearing from which you arrived at this world by heading west.
+
+  Illustrations:   thorn bush
+
+> e
+[ Rough Path, In Thorn Forest                             Score: 0  Moves: 3 ]
+
+Rough Path, In Thorn Forest
+ You are in the middle of an intersection of trails hacked through the thorn bushes.  Unfortunately, none of the directions you can travel look particularily promising.  There is nothing special to separate the exits to the north, east, and west.
+
+  Illustrations:   thorn bush
+
+> n
+[ Rough Path, In Thorn Forest                             Score: 0  Moves: 4 ]
+
+Rough Path, In Thorn Forest
+ As you continue along the path, the shadows here create an effect that is extremely disturbing: thorny branches, like skeletal hands, seem to grope hungrily toward you, making your stomach crawl.  You will be glad to leave this area; it as if something horrible occured here long ago, and its residue lingers here to this very day.  The path goes north, west, and south.
+
+  Illustrations:   thorn bush
+
+> examine bush
+[ Rough Path, In Thorn Forest                             Score: 0  Moves: 5 ]
+Fighting the impulse to flee, you summarily begin a cursory examination of the nearest thorn bushes.  This reveals that one of the bushes is a little less structurally sound than the others; a long branch breaks off that particular bush.
+
+> get branch
+[ Rough Path, In Thorn Forest                             Score: 0  Moves: 6 ]
+You are now carrying the thorny branch.
+
+> n
+[ Well-Hewn Trail                                         Score: 0  Moves: 7 ]
+
+Well-Hewn Trail
+ The path here is well cut, the passages through the thorns much larger to the north and east than the rougher trail to the south.  The intersection you occupy almost qualifies as a clearing of its own, and you wonder at the effort it took to hack it out.
+
+  Illustrations:   thorn bush
+
+> n
+[ Well-Hewn Trail                                         Score: 0  Moves: 8 ]
+
+Well-Hewn Trail
+ You are on a trail in the thorn forest, one carefully and expansively cut, as if it were a road to a place of importance.  You swear that you can hear something, quiet white noise, but because of the unreliable acoustics of the thorn bushes, you cannot detirmine its source.
+
+The trail runs north-south, and seems to enter a distant clearing to the west.
+
+  Illustrations:   thorn bush
+
+> n
+[ On a River Beach                                        Score: 0  Moves: 9 ]
+
+On a River Beach
+ You stand on the southern bank of a river that flows swiftly and silently to your north.  Various tinklings and gurglings reach your sound-starved ears.  The beach rounds bends to the northeast and southwest, while a wellcut trail starts to the south.
+
+  Illustrations:   thorn bush
+
+> sw
+[ End of Beach                                           Score: 0  Moves: 10 ]
+
+End of Beach
+ The beach ends here, taken over by thorn bushes hugging the river downstream.  Their roots have conspired to filter out small, smooth stones from the rushing waters.  The beach continues to the northeast.
+
+  Illustrations:   thorn bush
+
+> examine stones
+[ End of Beach                                           Score: 0  Moves: 11 ]
+Digging through the stones on the beach, you grab a stone that seems to fit your hand perfectly.
+
+> ne
+[ On a River Beach                                       Score: 0  Moves: 12 ]
+
+On a River Beach
+ You stand on the southern bank of a river that flows swiftly and silently to your north.  Various tinklings and gurglings reach your sound-starved ears.  The beach rounds bends to the northeast and southwest, while a wellcut trail starts to the south.
+
+  Illustrations:   smooth rock  thorn bush
+
+> s
+[ Well-Hewn Trail                                        Score: 0  Moves: 13 ]
+
+Well-Hewn Trail
+ You are on a trail in the thorn forest, one carefully and expansively cut, as if it were a road to a place of importance.  You swear that you can hear something, quiet white noise, but because of the unreliable acoustics of the thorn bushes, you cannot detirmine its source.
+
+The trail runs north-south, and seems to enter a distant clearing to the west.
+
+  Illustrations:   smooth rock  thorn bush
+
+> w
+[ Hewn Clearing, In Thorn Forest                         Score: 0  Moves: 14 ]
+
+Hewn Clearing, In Thorn Forest
+ Laborious hacked out of the thorn forest is a large, man-made clearing. Large trails have been cut to the north and south.
+
+In the very center of the clearing is a metal cross, about four feet high, firmly planted in the packed ground.  As if in defiance, its buffed surface brightly reflects a reddish lustre.  Carvings on one of the cross-pieces catch your eye with reflected sparkles.
+
+  Illustrations:   smooth rock  thorn bush
+
+> w
+[ Hewn Clearing, In Thorn Forest                         Score: 0  Moves: 15 ]
+
+Hewn Clearing, In Thorn Forest
+ You occupy the space within another man-made clearing.  A path leads northeast to a similar clearing.
+
+A shaft, about three feet square, has been cut into the earth here.  A metal ladder descends into the shaft's uninviting depths.
+
+  Illustrations:   smooth rock  thorn bush
+
+> climb ladder
+[ Ladder, In Blocked Shaft                               Score: 0  Moves: 16 ]
+
+Ladder, In Blocked Shaft
+ You are perched on a ladder, inside a confining shaft cut downward into the earth.  The miserable sunlight glows feebly in the shaft's exit to ground level, ten feet above your head.  Unfortunately, further downward progress is impossible: the shaft below you has totally collapsed, completely filled in.
+
+Someone has etched something into one of the shaft walls.  If you look at it closely, you might be able to comprehend it in the low light.
+
+  Illustrations:   smooth rock  thorn bush
+
+> read etching
+[ Ladder, In Blocked Shaft                              Score: 10  Moves: 17 ]
+As you read the etchings, you feel a mighty, invisible, but painless blow to you mind.  For an instant, you see the face of a beautiful woman speaking to you, as if she were telling you something.  Everything quickly returns to normal, but you now know something you didn't before...but you can't quite figure out just what this new knowledge is.
+
+It is somewhat difficult to read the etching.  So let me try to describe it instead...
+
+The etchings are letters written on the shaft wall.  You think you may be able to read them.
+
+> climb ladder
+[ Hewn Clearing, In Thorn Forest                        Score: 10  Moves: 18 ]
+
+Hewn Clearing, In Thorn Forest
+ You occupy the space within another man-made clearing.  A path leads northeast to a similar clearing.
+
+A shaft, about three feet square, has been cut into the earth here.  A metal ladder descends into the shaft's uninviting depths.
+
+  Illustrations:   smooth rock  thorn bush
+
+> ne
+[ Hewn Clearing, In Thorn Forest                        Score: 10  Moves: 19 ]
+
+Hewn Clearing, In Thorn Forest
+ Laborious hacked out of the thorn forest is a large, man-made clearing. Large trails have been cut to the north and south.
+
+In the very center of the clearing is a metal cross, about four feet high, firmly planted in the packed ground.  As if in defiance, its buffed surface brightly reflects a reddish lustre.  Carvings on one of the cross-pieces catch your eye with reflected sparkles.
+
+  Illustrations:   smooth rock  thorn bush
+
+> e
+[ Well-Hewn Trail                                       Score: 10  Moves: 20 ]
+
+Well-Hewn Trail
+ You are on a trail in the thorn forest, one carefully and expansively cut, as if it were a road to a place of importance.  You swear that you can hear something, quiet white noise, but because of the unreliable acoustics of the thorn bushes, you cannot detirmine its source.
+
+The trail runs north-south, and seems to enter a distant clearing to the west.
+
+  Illustrations:   smooth rock  thorn bush
+
+> s
+[ Well-Hewn Trail                                       Score: 10  Moves: 21 ]
+
+Well-Hewn Trail
+ The path here is well cut, the passages through the thorns much larger to the north and east than the rougher trail to the south.  The intersection you occupy almost qualifies as a clearing of its own, and you wonder at the effort it took to hack it out.
+
+  Illustrations:   smooth rock  thorn bush
+
+> e
+[ Well-Hewn Trail                                       Score: 10  Moves: 22 ]
+
+Well-Hewn Trail
+ You are continuing on a well-cut path that runs north and west.  In the distance, to the east, is a shadowy, barely-seen ridge rising from the thorns.  The trail-cutters evidently also saw it; a rough trail is cut in that direction.
+
+  Illustrations:   smooth rock  thorn bush
+
+> n
+[ Well-Hewn Path                                        Score: 10  Moves: 23 ]
+
+Well-Hewn Path
+ You've arrived at a bend in a well-hacked path.  The path continues deeper in the thorn forest, to the south; it also runs directly toward a ridge rising from the bushes in the eastern distance.
+
+  Illustrations:   smooth rock  thorn bush
+
+> e
+[ Outside a Cave                                        Score: 10  Moves: 24 ]
+
+Outside a Cave
+ You stand at the base of a towering granite ridge, near the entrance of a dark cave.  By staring hard into its depths, you can ascertain the faintest glimmer of light inside the cave.  The path, coming from the west, ends here, before the cave mouth.
+
+  Illustrations:   smooth rock
+
+> e
+[ Inside Cave                                           Score: 10  Moves: 25 ]
+
+Inside Cave
+ You are standing just inside a cave.  To your west lies the cave's mouth, and you can see the dark, forboding thorn forest outside.  The cave extends further to the east.  The light here is dim, but you eyes soon become adjusted to it.  There is no apparent source of illumination.  The air is dry and silent.
+
+  Illustrations:   smooth rock
+
+> e
+[ Inside Cave, By a Hole                                Score: 10  Moves: 26 ]
+
+Inside Cave, By a Hole
+ You are continuing your exploration of the depths of a cave, dimly lit by unknown illumination.  A chill breeze blows from a dark hole cut in the floor to one side of the cavern path.  A large path has been excavated to the north, while a similar path leads east.  It is almost blocked off by some sort of barrier that has apparently decended from the ceiling (and got stuck).  The cave's natural passage leads west.
+
+  Illustrations:   smooth rock
+
+> d
+[ Sublevel, In a Cave                                   Score: 10  Moves: 27 ]
+
+Sublevel, In a Cave
+ You are in a small, excavated chamber.  A steady breeze blows from a corridor to the south through a hole a foot above your head.  The cave's improbable illumination is dimmer than it was in the level above you, but remains barely adequate for exploration.
+
+  Illustrations:   smooth rock
+
+> s
+[ Sublevel Intersection                                 Score: 10  Moves: 28 ]
+
+Sublevel Intersection
+ You've come to an intersection in the man-made passages.  A breeze blows from a corridor to the south to the passage to the north.  Other passages lead east and west.  The light here is too dim to make out anything at the end of the passages.
+
+  Illustrations:   smooth rock
+
+> e
+[ Maintenance Room                                      Score: 10  Moves: 29 ]
+
+Maintenance Room
+ You are stooped inside a small, cramped chamber.  A passage leads west. The east wall is lined with a series of pipes, of various sizes.
+
+  Illustrations:   smooth rock
+
+> turn handwheel
+[ Maintenance Room                                      Score: 10  Moves: 30 ]
+You turn the handwheel fully counterclockwise.
+
+> w
+[ Sublevel Intersection                                 Score: 10  Moves: 31 ]
+
+Sublevel Intersection
+ You've come to an intersection in the man-made passages.  A breeze blows from a corridor to the south to the passage to the north.  Other passages lead east and west.  The light here is too dim to make out anything at the end of the passages.
+
+  Illustrations:   smooth rock
+
+> s
+[ Tank Room                                             Score: 10  Moves: 32 ]
+
+Tank Room
+ This large room is dominated by a huge wooden water tank.  The top of the tank is flush with the ceiling of the chambers.  Pipes exit from the bottom of the tank and run through the eastern wall.  A corridor provides a northern exit.  Metal stairs lead up into another dimly seen area.
+
+  Illustrations:   smooth rock
+
+> turn valve
+[ Tank Room                                             Score: 10  Moves: 33 ]
+You turn the valve to the middle position.
+
+> turn valve
+[ Tank Room                                             Score: 10  Moves: 34 ]
+You turn the valve fully counterclockwise.
+
+> u
+[ Pipe Room                                             Score: 10  Moves: 35 ]
+
+Pipe Room
+ You are in a tiny, close room that has a set of steps leading down.  Pipes obstruct progress in the room, running chaotically from one wall to another in various directions.  Many have no connection, and blow air into the room and down the stairs.
+
+  Illustrations:   smooth rock
+
+> pull lever
+[ Pipe Room                                             Score: 10  Moves: 36 ]
+You pull the lever until it clicks into position.
+
+> d
+[ Tank Room                                             Score: 10  Moves: 37 ]
+
+Tank Room
+ This large room is dominated by a huge wooden water tank.  The top of the tank is flush with the ceiling of the chambers.  Pipes exit from the bottom of the tank and run through the eastern wall.  A corridor provides a northern exit.  Metal stairs lead up into another dimly seen area.
+
+  Illustrations:   smooth rock
+
+> n
+[ Sublevel Intersection                                 Score: 10  Moves: 38 ]
+
+Sublevel Intersection
+ You've come to an intersection in the man-made passages.  A breeze blows from a corridor to the south to the passage to the north.  Other passages lead east and west.  The light here is too dim to make out anything at the end of the passages.
+
+  Illustrations:   smooth rock
+
+> n
+[ Sublevel, In a Cave                                   Score: 10  Moves: 39 ]
+
+Sublevel, In a Cave
+ You are in a small, excavated chamber.  A steady breeze blows from a corridor to the south through a hole a foot above your head.  The cave's improbable illumination is dimmer than it was in the level above you, but remains barely adequate for exploration.
+
+  Illustrations:   smooth rock
+
+> u
+[ Inside Cave, By a Hole                                Score: 10  Moves: 40 ]
+
+Inside Cave, By a Hole
+ You are continuing your exploration of the depths of a cave, dimly lit by unknown illumination.  A chill breeze blows from a dark hole cut in the floor to one side of the cavern path.  A large path has been excavated to the north, while a similar path leads east.  It is almost blocked off by some sort of barrier that has apparently decended from the ceiling (and got stuck).  The cave's natural passage leads west.
+
+  Illustrations:   smooth rock
+
+> e
+[ Statue Chamber, In Cave                               Score: 10  Moves: 41 ]
+Water is pouring from the nymph's pitcher into the west bowl.
+
+Statue Chamber, In Cave
+ This excaved chamber contains an unusual feature: a large, ornate fountain occupies the very center of the room.  The walls are the usual rock, but the floor is surfaced with checkered marble that is broken in many places. The only exit is to the west, under a rock panel that has lowered half-way down.
+
+  Illustrations:   smooth rock  large fountain
+
+> clear drains with branch
+[ Statue Chamber, In Cave                               Score: 20  Moves: 42 ]
+You shove the thorny branch down each of the bowl drains.  In the northern drain, you encounter some resistance, but by using some elbow grease, you clear the obstruction. Water is pouring from the nymph's pitcher into the west bowl.
+
+> turn nymph
+[ Statue Chamber, In Cave                               Score: 30  Moves: 43 ]
+ The nymph smoothly rotates on its base.
+The nymph now faces north.
+
+A large stone panel slides silently upwards into the ceiling, revealing a passageway to the north!
+
+Water is pouring from the nymph's pitcher into the north bowl. There is a new passageway open to the north.
+
+> turn nymph
+[ Statue Chamber, In Cave                               Score: 40  Moves: 44 ]
+ The nymph smoothly rotates on its base.
+The nymph now faces east.
+
+A large stone panel slides silently upwards into the ceiling, revealing a passageway to the east!
+
+Water is pouring from the nymph's pitcher into the east bowl. There is a new passageway open to the east. There is a new passageway open to the north.
+
+> e
+[ Storeroom, In Cave                                    Score: 40  Moves: 45 ]
+
+Storeroom, In Cave
+ You've happened upon an area that seems to be some kind of storeroom.  The walls of the small chamber are lined with dusty wooden shelves.  The statue room is to the west.
+
+  Illustrations:   smooth rock
+
+> examine shelves
+[ Storeroom, In Cave                                    Score: 40  Moves: 46 ]
+ On one of the higher shelves is a silver dagger, along with a small tag.
+
+> get dagger
+[ Storeroom, In Cave                                    Score: 40  Moves: 47 ]
+You are now carrying the silver dagger.
+
+> w
+[ Statue Chamber, In Cave                               Score: 40  Moves: 48 ]
+Water is pouring from the nymph's pitcher into the east bowl. There is a new passageway open to the east. There is a new passageway open to the north.
+
+Statue Chamber, In Cave
+ This excaved chamber contains an unusual feature: a large, ornate fountain occupies the very center of the room.  The walls are the usual rock, but the floor is surfaced with checkered marble that is broken in many places. The only exit is to the west, under a rock panel that has lowered half-way down.
+
+  Illustrations:   smooth rock  silver dagger  large fountain
+
+> n
+[ Inside Cave                                           Score: 40  Moves: 49 ]
+
+Inside Cave
+ You are in a north-south passage, deep inside a cave.
+
+  Illustrations:   smooth rock  silver dagger
+
+> n
+[ Inside Cave                                           Score: 40  Moves: 50 ]
+
+Inside Cave
+ The north-south passage you are in is almost featureless and indistinguishable from much of the rest of the cave.  There is, however, a small crawlhole leading east.
+
+  Illustrations:   smooth rock  silver dagger
+
+> e
+[ In Cave, On Edge of Chasm                             Score: 40  Moves: 51 ]
+
+In Cave, On Edge of Chasm
+ You are on the top edge of a bottomless chasm, which lies to the east.
+Many feet above you is a ledge jutting out from the northern wall.  The
+ceiling of the chamber can barely been seen due to its height.  A crawlhole
+leads west.
+   There is a long pole balanced precariously on the ledge above you.
+
+  Illustrations:   smooth rock  silver dagger
+
+> throw rock at pole
+[ In Cave, On Edge of Chasm                             Score: 50  Moves: 52 ]
+You rear your arm back, then let fly with the rock.  With unerring (and unexpected!) accuracy, the rock sails toward the pole, and connects.  The rock bounces away, into the chasm, gone forever.  For a frightening moment, the pole looks as if it will do likewise.  On its way down from the ledge, however, it lightly bounces from the wall, to land in front of your feet!
+
+> get pole
+[ In Cave, On Edge of Chasm                             Score: 50  Moves: 53 ]
+You are now carrying the long pole.
+
+> w
+[ Inside Cave                                           Score: 50  Moves: 54 ]
+
+Inside Cave
+ The north-south passage you are in is almost featureless and indistinguishable from much of the rest of the cave.  There is, however, a small crawlhole leading east.
+
+  Illustrations:   silver dagger
+
+> n
+[ Passage Intersection, In Cave                         Score: 50  Moves: 55 ]
+
+Passage Intersection, In Cave
+ The hewn passageway you now stand in forms a 'T' here, with paths east, west, and south.  Moisture drips monotonously from the low ceilings.
+
+  Illustrations:   silver dagger
+
+> w
+[ Passageway, In Cave                                   Score: 50  Moves: 56 ]
+
+Passageway, In Cave
+ Moisture runs down the walls of this north-east bend in the passageway. The clear sound of running water comes from the north.
+
+  Illustrations:   silver dagger
+
+> n
+[ South Shore, Underground Lake                         Score: 50  Moves: 57 ]
+
+South Shore, Underground Lake
+ You are standing on the southern shore of a large underground lake.  A shallow, fordable pool created by an eddy of the lake is to the southwest. A rock formation, leaning over the waters, is to the east.  A cut passage heads south.
+
+  Illustrations:   silver dagger
+
+> e
+[ On Rocks, Above Lake                                  Score: 50  Moves: 58 ]
+
+On Rocks, Above Lake
+ You are on a rock formation that extends a few feet out, over the lake to
+the north.  Spray from the moving waters occasionally hits the rock, causing
+a chilling mist to fill the area.  There is a beach to the west.
+   There is a rotted log here.
+
+  Illustrations:   silver dagger
+
+> examine log
+[ On Rocks, Above Lake                                  Score: 50  Moves: 59 ]
+ You've found a nasty-looking caterpillar crawling on the log.
+
+> get caterpillar
+[ On Rocks, Above Lake                                  Score: 50  Moves: 60 ]
+You are now carrying the red caterpillar.
+
+> w
+[ South Shore, Underground Lake                         Score: 50  Moves: 61 ]
+
+South Shore, Underground Lake
+ You are standing on the southern shore of a large underground lake.  A shallow, fordable pool created by an eddy of the lake is to the southwest. A rock formation, leaning over the waters, is to the east.  A cut passage heads south.
+
+  Illustrations:   silver dagger
+
+> sw
+[ In an Underground Pool                                Score: 50  Moves: 62 ]
+
+In an Underground Pool
+ You are standing, knee-deep, in a small pool created by an underground
+lake to the north.  Strong currents tug at your legs, making it difficult
+to stand.  Jagged rocks poke through the water, creating another hazard.
+Dry land is to the northeast.
+   There is a small rowboat here, bobbing in the river.
+
+  Illustrations:   silver dagger
+
+> cross lake in rowboat
+[ North Shore of Lake                                   Score: 50  Moves: 63 ]
+Using the pole to guide you, you cross the river in the boat.
+
+North Shore of Lake
+ This is the north shore of a deep, cold undergroud lake.  Water laps
+restlessly at your feet.  A passageway has been cut into the rock walls to
+the west.  To the north, a chamber is filled with bright, yellow
+illumination.
+   There is a small rowboat here, bobbing in the river.
+
+  Illustrations:   silver dagger
+
+> w
+[ Workroom, In a Cave                                   Score: 50  Moves: 64 ]
+
+Workroom, In a Cave
+ For some reason, this excavated chambers feels like a place where industry once occured.  The room's only feature, however, is a strangely-shaped white metal box, about three-feet square.  A passageway leads to a river shore to the east.
+
+  Illustrations:   silver dagger
+
+> open door
+[ Workroom, In a Cave                                   Score: 50  Moves: 65 ]
+The machine door is now open.
+
+> put caterpillar in box
+[ Workroom, In a Cave                                   Score: 50  Moves: 66 ]
+You have put the caterpillar in the box.
+
+> close door
+[ Workroom, In a Cave                                   Score: 50  Moves: 67 ]
+The machine door is now closed.
+
+> push button
+[ Workroom, In a Cave                                   Score: 60  Moves: 68 ]
+As soon as the red button is depressed, the machine begins lurching violently.  Blue smoke begins oozing from unseen vents.  It emits terrible grinding and shrieking noises, similar to those created by a car engine running without oil.  Your anxiety grows as the machine acts more chaotically as time passes.  Just as you are about to flee, the machine goes absolutely still.  The door on its front panel slams open, and something is forcefully ejected from within the machine's depths.
+
+ A disembodied voice announces, "Transformation complete.  Have a nice day."
+
+> get butterfly
+[ Workroom, In a Cave                                   Score: 60  Moves: 69 ]
+You are now carrying the glass butterfly.
+
+> pull wings from butterfly
+[ Workroom, In a Cave                                   Score: 60  Moves: 70 ]
+Gritting your teeth, you attempt the delicate operation.  After a few moments, you breath a sigh of relief as the wings come free of the glass butterfly's body.  The body itself is unable to stand up to such manhandling, however, and disintegrates to useless shards.  Such a shame.
+
+> e
+[ North Shore of Lake                                   Score: 60  Moves: 71 ]
+
+North Shore of Lake
+ This is the north shore of a deep, cold undergroud lake.  Water laps
+restlessly at your feet.  A passageway has been cut into the rock walls to
+the west.  To the north, a chamber is filled with bright, yellow
+illumination.
+   There is a small rowboat here, bobbing in the river.
+
+  Illustrations:   silver dagger
+
+> n
+[ Bottom of Shaft                                       Score: 60  Moves: 72 ]
+
+Bottom of Shaft
+ You are at the bottom of an immense shaft that extends beyond sight above you. The shaft is filled with an almost-painfully bright yellow light.  The source of the illumination is a yellow orb far up the shaft.  The orb is as bright as the sun, and impossible to look at for long.  There is a darker path to the south.
+
+  Illustrations:   silver dagger
+
+> examine orb through wings
+[ Bottom of Shaft                                       Score: 70  Moves: 73 ]
+You hold the butterfly wings to your eyes, and gaze at the bright orb above you.  Suddenly, you can make something out in the sun!  It's indistinct, so you continue to stare....and stare....and stare....but you can't make it out! Your straining eyes pour tears as you continue your obsessed observations, but with a cry of pain and futility you tear your eyes from the orb, dropping the butterfly wings in the process.  There is a tiny crunch as they break.
+
+After long moments of rubbing your tortured eyes, you once again look around, and jump back in shock.  The world around you, once faded and washedout, now has a crystal clarity.  You wonder how long it will last.
+
+> s
+[ North Shore of Lake                                   Score: 70  Moves: 74 ]
+
+North Shore of Lake
+ This is the north shore of a deep, cold undergroud lake.  Water laps
+restlessly at your feet.  A passageway has been cut into the rock walls to
+the west.  To the north, a chamber is filled with bright, yellow
+illumination.
+   There is a small rowboat here, bobbing in the river.
+
+  Illustrations:   silver dagger
+
+> cross lake in rowboat
+[ In an Underground Pool                                Score: 70  Moves: 75 ]
+Using the pole to guide you, you cross the river in the boat.
+
+In an Underground Pool
+ You are standing, knee-deep, in a small pool created by an underground
+lake to the north.  Strong currents tug at your legs, making it difficult
+to stand.  Jagged rocks poke through the water, creating another hazard.
+Dry land is to the northeast.
+   There is a small rowboat here, bobbing in the river.
+
+  Illustrations:   silver dagger
+
+> ne
+[ South Shore, Underground Lake                         Score: 70  Moves: 76 ]
+
+South Shore, Underground Lake
+ You are standing on the southern shore of a large underground lake.  A shallow, fordable pool created by an eddy of the lake is to the southwest. A rock formation, leaning over the waters, is to the east.  A cut passage heads south.
+
+  Illustrations:   silver dagger
+
+> s
+[ Passageway, In Cave                                   Score: 70  Moves: 77 ]
+
+Passageway, In Cave
+ Moisture runs down the walls of this north-east bend in the passageway. The clear sound of running water comes from the north.
+
+  Illustrations:   silver dagger
+
+> e
+[ Passage Intersection, In Cave                         Score: 70  Moves: 78 ]
+
+Passage Intersection, In Cave
+ The hewn passageway you now stand in forms a 'T' here, with paths east, west, and south.  Moisture drips monotonously from the low ceilings.
+
+  Illustrations:   silver dagger
+
+> e
+[ Passageway, In Cave                                   Score: 70  Moves: 79 ]
+You see an insubstantial something moving to the north.
+
+Passageway, In Cave
+ The passageway forms a bend here, leading north and west.
+
+  Illustrations:   silver dagger
+
+> n
+[ Magical Chamber, In Cave                              Score: 70  Moves: 80 ]
+
+Magical Chamber, In Cave
+ While this small chamber inside the cave looks uninteresting, the air
+around you fairly crackles with potent magical energies that make the small
+hairs on your body stand on end, and your mouth dry as a stone.  A passage
+leads south, while small spaces adjunct to the room are to the north and
+east.
+   Something, an insubstantial spirit (?), wanders the room here.
+
+  Illustrations:   silver dagger  insubstantial spirit
+
+> examine spirit
+[ Magical Chamber, In Cave                              Score: 70  Moves: 81 ]
+Even with your new, clearer vision, the spirit is still indistinct.  However, you are now able to see an etheral black cord attached to the spirit.
+
+> attack cord with dagger
+[ Magical Chamber, In Cave                              Score: 80  Moves: 82 ]
+Quickly, you dart behind the spirit.  With a lightning slash of the silver dagger, you chop through the etheral black cord.  The spirit emits a deafening shriek, then the babble of thousands of voices fills the air. Writhing, the spirit spews forth a great ebon cloud of corruption, whose banshee-like moan fades as the cloud vanishes into the ceiling.
+
+What is left is the ghost of a woman, a woman you swear you've seen before. She is almost as indistinct as the spirit, but she is not a spirit, but rather some magical apparition left behind...for those like you.
+
+"This world is dying for many reasons, " the 'woman' says to you.  "The ruling race brought it in on itself, and now they can't stop it. Even worse, they are not the only ones who pay for their lack of vision. Every other creature on this world is becoming twisted, and even those not from this world must suffer from the ruling race's arrogance.
+
+"Time is short, traveller, so I must tell you this:  Rohadi, this world, was brought down because there were those who thought they were free to do anything they wanted to, to explore any passage, to disturb things better left alone.  But they forgot the most important thing about freedom: what it really is.  They forgot that freedom is the ability to be responsible for their own actions.  And so this world must fade from existance because of this.  Remember this on your own path, traveller."
+
+ With those last words and a blast of static, the apparition disappears.
+
+> n
+[ Chamber, In Cave                                      Score: 80  Moves: 83 ]
+
+Chamber, In Cave
+ You're in a small, cramped chamber.  The chamber's walls are very rough,
+indicating that this space was not cut from the cave, but already existed
+naturally.  The man-made excavations are to the south.
+   A pair of wax wings is here.
+
+  Illustrations:   silver dagger
+
+> get wax wings
+[ Chamber, In Cave                                      Score: 80  Moves: 84 ]
+You are now carrying the wax wings.
+
+> s
+[ Magical Chamber, In Cave                              Score: 80  Moves: 85 ]
+
+Magical Chamber, In Cave
+ While this small chamber inside the cave looks uninteresting, the air around you fairly crackles with potent magical energies that make the small hairs on your body stand on end, and your mouth dry as a stone.  A passage leads south, while small spaces adjunct to the room are to the north and east.
+
+  Illustrations:   silver dagger
+
+> s
+[ Passageway, In Cave                                   Score: 80  Moves: 86 ]
+
+Passageway, In Cave
+ The passageway forms a bend here, leading north and west.
+
+  Illustrations:   silver dagger
+
+> w
+[ Passage Intersection, In Cave                         Score: 80  Moves: 87 ]
+
+Passage Intersection, In Cave
+ The hewn passageway you now stand in forms a 'T' here, with paths east, west, and south.  Moisture drips monotonously from the low ceilings.
+
+  Illustrations:   silver dagger
+
+> w
+[ Passageway, In Cave                                   Score: 80  Moves: 88 ]
+
+Passageway, In Cave
+ Moisture runs down the walls of this north-east bend in the passageway. The clear sound of running water comes from the north.
+
+  Illustrations:   silver dagger
+
+> n
+[ South Shore, Underground Lake                         Score: 80  Moves: 89 ]
+
+South Shore, Underground Lake
+ You are standing on the southern shore of a large underground lake.  A shallow, fordable pool created by an eddy of the lake is to the southwest. A rock formation, leaning over the waters, is to the east.  A cut passage heads south.
+
+  Illustrations:   silver dagger
+
+> sw
+[ In an Underground Pool                                Score: 80  Moves: 90 ]
+
+In an Underground Pool
+ You are standing, knee-deep, in a small pool created by an underground
+lake to the north.  Strong currents tug at your legs, making it difficult
+to stand.  Jagged rocks poke through the water, creating another hazard.
+Dry land is to the northeast.
+   There is a small rowboat here, bobbing in the river.
+
+  Illustrations:   silver dagger
+
+> cross lake in rowboat
+[ North Shore of Lake                                   Score: 80  Moves: 91 ]
+Using the pole to guide you, you cross the river in the boat.
+
+North Shore of Lake
+ This is the north shore of a deep, cold undergroud lake.  Water laps
+restlessly at your feet.  A passageway has been cut into the rock walls to
+the west.  To the north, a chamber is filled with bright, yellow
+illumination.
+   There is a small rowboat here, bobbing in the river.
+
+  Illustrations:   silver dagger
+
+> n
+[ Bottom of Shaft                                       Score: 80  Moves: 92 ]
+
+Bottom of Shaft
+ You are at the bottom of an immense shaft that extends beyond sight above you. The shaft is filled with an almost-painfully bright yellow light.  The source of the illumination is a yellow orb far up the shaft.  The orb is as bright as the sun, and impossible to look at for long.  There is a darker path to the south.
+
+  Illustrations:   silver dagger
+
+> wear wings
+[ Bottom of Shaft                                       Score: 80  Moves: 93 ]
+You are now wearing the wax wings.
+
+> fly wings
+[ Mid-Air in Bright Shaft                               Score: 80  Moves: 94 ]
+Anxiously, you examine the hot globe far above you.  You're not sure that your wings will tolerate heat for very long.  Steeling your courage, you flap the wings....and you rise into the air! Your notice the wax of your wings has become gummy.
+
+Mid-Air in Bright Shaft
+ You are hovering in mid-air about 50 feet from the shaft floor, shoulders pumping your wings mightily.  It is difficult to see because of the glaring orb above you.  The orb is also throwing off a great deal of heat, making you sweat.  You can head up or down.
+
+  Illustrations:   silver dagger
+
+> u
+[ Mid-Air in Bright Shaft                               Score: 80  Moves: 95 ]
+The wax of your wings is almost semi-liquid now.  Looser feathers are being shed from them.
+
+Mid-Air in Bright Shaft
+ You continue your ascent up the towering cave shaft toward a blinding, radiant orb above you.  Your light-tortured eyes are able to make out nothing. It is incredibly hot here.  Your breathing is labored and sweat pours in torrents from your body as you continue to flap your wings. You can go up or down.
+
+  Illustrations:   silver dagger
+
+> u
+[ Mid-Air in Bright Shaft                               Score: 80  Moves: 96 ]
+ In a panic, you see that your wings are almost ready to fall to pieces.
+
+Mid-Air in Bright Shaft
+ Time becomes meaningless as you are bathed in pure white light and heat. You see nothing.  Your body has become an overheated, melting machine that knows nothing but physical sensations of beating wings and blasting heat. You sense that the orb is only a few more feet above you.  You can continue your journey up, or head back down.
+
+  Illustrations:   silver dagger
+
+> u
+[ Next to Orb                                           Score: 80  Moves: 96 ]
+ In your private hell, a face seems to come from the orb.  It looks at you
+for a moment.  A tiny voice, unheard by your ears, speaks to your mind
+instead.  It asks:
+       "Tell me.......
+
+ ...WHAT IS FREEDOM?
+
+responsibility
+In an eyeblink, everything goes black as night as you are ripped away from the dying world of Rohadi.  Once again you feel the disorientation of travelling between worlds, but this time, you are not alone.  Once again, the face of a woman comes to you.  Hers is the same face you saw in the blocked shaft and on the apparition.
+
+"I am glad you learned the only lesson that world has left to teach, traveller.  A being of that world would not know it, and would die there-- which is how it must be."
+
+"I regret that I cannot return you to your own world.  There is only one path out of Rohadi now, and I am sending you along it.  The cleverness you have shown will serve you well in your new home."
+
+ There is a blinding flash of light.....
+
+[Press any key...]
+
+[ Dirty Side Alley                                     Score: 180  Moves: 97 ]
+
+Dirty Side Alley
+ You are lying in a puddle of water in a dirty street alley.  Shaking your head to clear it, you sit up.
+
+Outside the alley, on a street, a battle is occuring.  One of the combatants is a handsome young man, fully decked out in military regalia, while the other combatant is a woman, barely-dressed in a tight, open outfit.  She also has large bat-wings and two horns on her forehead.
+
+Before your disbelieving eyes, the fight continues apace.  The soldier wields a huge handgun, which is constantly firing.  The bat-woman occasionally concentrates a blue ball of energy with her hands, tossing said ball at her opponent.  Both are good shots, but they are better dodgers...the battle continues inconclusively.
+
+Just as you get the idea to try to find a safer location, another figure hops into the fray.  It is so quick that you only see it as a blur, but it slows down enough to show that it is a being similar in form to that of the nymph statue back on Rohadi, only this critter is fully animate, male, and dressed in loose flowing robes.  It holds a sword, and with a single roar of rage, hacks the other combatants into gory messes before either of them can react.
+
+Your stomach rises as the cat-man holds up a bloody gobbet that was once the soldier's head, and screams, "THAT'LL TEACH YOU TO SHUT THE HELL UP!! CAN'T A BAS'AI SLEEP AROUND HERE?"  He then flings the mess into the opposite gutter.  With a final, upset snort, the Bas'ai performs an amazing leap to the top of a telephone pole, then bounds out of sight.
+
+Quiet rustling behind you makes you whirl around.  Behind you is a robed figure.
+
+"We were wondering if someone else would come through.  We thought the Rohadi door was closed forever."
+
+The figure nods.  "Anyway," it says, as its hood is folded back to reveal the face of a woman, a woman now familiar to you, "Welcome to Ggollek."
+
+> look
+ ***** CONGRATULATIONS!  You have completed GGOLLEK I:THE DISSOLUTION *****
+
+ Your adventures will continue in GGOLLEK II: THE SHOPKEEPER.
+
+ Thank you for playing.
+          --- HIT ANY KEY ---
+
+[Press any key...]
+q
+
+Dirty Side Alley
+ You are lying in a puddle of water in a dirty street alley.  Shaking your head to clear it, you sit up.
+
+Outside the alley, on a street, a battle is occuring.  One of the combatants is a handsome young man, fully decked out in military regalia, while the other combatant is a woman, barely-dressed in a tight, open outfit.  She also has large bat-wings and two horns on her forehead.
+
+Before your disbelieving eyes, the fight continues apace.  The soldier wields a huge handgun, which is constantly firing.  The bat-woman occasionally concentrates a blue ball of energy with her hands, tossing said ball at her opponent.  Both are good shots, but they are better dodgers...the battle continues inconclusively.
+
+Just as you get the idea to try to find a safer location, another figure hops into the fray.  It is so quick that you only see it as a blur, but it slows down enough to show that it is a being similar in form to that of the nymph statue back on Rohadi, only this critter is fully animate, male, and dressed in loose flowing robes.  It holds a sword, and with a single roar of rage, hacks the other combatants into gory messes before either of them can react.
+
+Your stomach rises as the cat-man holds up a bloody gobbet that was once the soldier's head, and screams, "THAT'LL TEACH YOU TO SHUT THE HELL UP!! CAN'T A BAS'AI SLEEP AROUND HERE?"  He then flings the mess into the opposite gutter.  With a final, upset snort, the Bas'ai performs an amazing leap to the top of a telephone pole, then bounds out of sight.
+
+Quiet rustling behind you makes you whirl around.  Behind you is a robed figure.
+
+"We were wondering if someone else would come through.  We thought the Rohadi door was closed forever."
+
+The figure nods.  "Anyway," it says, as its hood is folded back to reveal the face of a woman, a woman now familiar to you, "Welcome to Ggollek."
+
+*** Congratulations.  You have won the game. ***
+
+Your score is 180 (out of 180 possible). You have visited 42 locations.
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

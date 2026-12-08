@@ -1,0 +1,108 @@
+
+
+girl
+w
+w
+s
+open purse
+get key
+n
+w
+n
+s
+e
+e
+n
+play flute
+s
+s
+s
+e
+read writing
+w
+s
+e
+turn tap
+get fish
+w
+n
+w
+open bin
+get bracelet
+n
+w
+buy pie
+e
+climb tree
+n
+s
+eat house
+get ring
+s
+examine poppies
+get diploma
+algebra
+get transistor
+u
+w
+s
+s
+w
+s
+e
+feed pie to lion
+s
+w
+drop gold flute
+drop fish
+drop bracelet
+drop ring
+drop diploma
+drop transistor
+e
+n
+w
+w
+n
+examine shelves
+get book
+n
+examine computers
+examine computers
+get game
+get number
+s
+w
+examine video
+s
+get surfboard
+e
+u
+get spade
+u
+dig
+get baseball
+e
+d
+get necklace
+e
+s
+e
+e
+s
+w
+drop book
+drop game
+drop number
+drop surfboard
+drop baseball
+e
+n
+w
+n
+w
+unlock box with key
+open box
+get brooch
+u
+get halo

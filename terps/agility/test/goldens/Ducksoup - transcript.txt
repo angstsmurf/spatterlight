@@ -1,0 +1,1783 @@
+
+Loading game...
+
+                            Welcome to Ducksoup!
+                      A private investigator adventure
+                                By C. Evans
+                        Game and Text Copyright 1993
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamex
+
+                          D U C K S O U P
+                                                   Version 3.0
+
+She came into your office on a steamy city morning. A small angel desperately trying to find someone. Her name is Flood, and she wants you to find him. Shes willing to pay you a handsome fee if you bring him back to her.
+
+   "BURKE FILLS A VOID...WITH HIS SOILED WHITE HAT,
+ THIS LONE RANGER OF THE 1990s ASKS DIFFICULT QUESTIONS
+    WHILE SHINING LIGHT INTO THE DARKEST RECESSES."
+                                    __San Jose Mercury
+
+"The characters and events are as sharply
+ defined as if they were etched in steel.
+ Awesome..Fast paced..A stunner of an ending..
+                   __Seattle Post-Intelligencer
+
+This is a work of fiction. Names, characters, places and incidents either are
+the product of the author's imagination or are used fictitiously and any
+resemblance to actual persons, living or dead, events, or locales is entirely
+coincidental.
+          --- HIT ANY KEY ---
+
+g
+
+[ Garage                                                  Score: 0  Moves: 0 ]
+You are in the garage.
+The garage is actually the first floor of the building, with
+a sliding door opening into a narrow alley. The best part of
+it is that you can get to it from inside the building, so you
+can drive the car into the garage and then just disappear.
+To the north is the alley.
+   Your car is parked nearby.
+   There are stairs leading up.
+
+> go car
+[ Garage                                                  Score: 0  Moves: 1 ]
+You open the car door and spot your house key on the floorboard. You quickly pick it up and slam the car door.
+
+> up
+[ Hallway                                                 Score: 0  Moves: 2 ]
+You sneak up the carpeted stairs to the hallway.
+
+You are in a dimly lit hallway.
+   On the right side of the door is a doorbell. There are stairs leading down. There is a door here.
+
+> unlock door with house key
+[ Office                                                  Score: 0  Moves: 3 ]
+You slip into your office.
+
+I guess the room measures about 12 by 12, walls painted navajo white.
+Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
+   The front door leads to the hallway.
+   A sofa sits against the north wall.
+
+> w
+[ Kitchen                                                 Score: 0  Moves: 4 ]
+You walk in the kitchen and the dog is slamming her paw against the kitchen door to let you know she wants out.
+
+An open doorway leads east.
+   The kitchen door leads to the fire escape. There is a fridge here. There is a dog here.
+
+> open fridge
+[ Kitchen                                                 Score: 5  Moves: 5 ]
+You open the FRIDGE.
+   You see a stack of steaks.
+
+> get steak
+[ Kitchen                                                 Score: 5  Moves: 6 ]
+You peel off a thick juicy steak from the stack.
+
+> open door
+[ Fire escape                                            Score: 10  Moves: 7 ]
+You open the door and let Pansy out. You go outside with her as far as the fire escape and watch her go up the metal stairs to the roof where she would deposit her daily load.
+
+You are on the fire escape.
+   There are metal stairs leading up to the roof. There is a door here.
+
+> up
+[ Fire escape                                            Score: 10  Moves: 8 ]
+Nah, better not--not now anyway. Someday you're going to go up there and clean it all up, but in the meantime it keeps the winos from using your roof as a sleeping porch--too many of them smoke in bed.
+
+> open door
+[ Kitchen                                                Score: 10  Moves: 9 ]
+You wander into the kitchen.
+
+An open doorway leads east.
+   The kitchen door leads to the fire escape.
+   There is a fridge here.
+      You see a stack of steaks.
+
+> e
+[ Office                                                Score: 15  Moves: 10 ]
+You slip into your office.
+
+Well, what do you know, it looks like U P S was here and left your Pooper Scooper that you ordered a year ago. Good thing Pansy was up on the roof-- the U P S person would have been her lunch for today.
+
+I guess the room measures about 12 by 12, walls painted navajo white.
+Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
+   There is a pooper scooper here.
+   The front door leads to the hallway.
+   A sofa sits against the north wall.
+
+> get scooper
+[ Office                                                Score: 15  Moves: 11 ]
+You pick up the red scooper.
+
+> w
+[ Kitchen                                               Score: 15  Moves: 12 ]
+You wander into the kitchen.
+
+An open doorway leads east.
+   The kitchen door leads to the fire escape.
+   There is a fridge here.
+      You see a stack of steaks.
+
+> open door
+[ Fire escape                                           Score: 15  Moves: 13 ]
+You open the door and walk out to the fire escape.
+
+You are on the fire escape.
+   There are metal stairs leading up to the roof. There is a door here.
+
+> up
+[ Roof                                                  Score: 25  Moves: 14 ]
+You trot up the iron stairs to the roof.
+
+Riinnggg.....
+
+Riinnggg.....
+
+You are on the roof. The view from here is disgusting.
+   There are metal stairs leading down to the fire escape.
+   There is dogie-doo here.
+   There is a dog here.
+
+> scoop dogie-doo
+[ Roof                                                  Score: 35  Moves: 15 ]
+You scoop the dogie-doo over the edge of the roof towards the open dumpster. Your pooper scooper is so filthy you give it a swift kick over the edge of the roof. You notice your whistle laying on the roof. Pansy must of brought it up here to play with. Dumb mutt.
+
+> get whistle
+[ Roof                                                  Score: 35  Moves: 16 ]
+You pick up the toy whistle.
+
+> down
+[ Fire escape                                           Score: 35  Moves: 17 ]
+You plunge down the iron stairs to the fire escape.
+
+You are on the fire escape.
+   There are metal stairs leading up to the roof.
+   There is a door here.
+     Pansy trails along with you.
+
+> open door
+[ Kitchen                                               Score: 35  Moves: 18 ]
+You wander into the kitchen.
+
+An open doorway leads east.
+   The kitchen door leads to the fire escape.
+   There is a fridge here.
+      You see a stack of steaks.
+     Pansy trails along with you.
+
+> e
+[ Office                                                Score: 35  Moves: 19 ]
+You slip into your office.
+
+I guess the room measures about 12 by 12, walls painted navajo white.
+Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
+   The front door leads to the hallway.
+   A sofa sits against the north wall.
+     Pansy trails along with you.
+
+> open door
+[ Office                                                Score: 45  Moves: 20 ]
+You open the door and motion the lady to come inside and sit on the low couch next to your desk, activate a switch to open the phony intercom, and say "Sally, hold my calls for awhile, okay?" A quick push of the second switch got you "Certainly, Mr. Burke."
+
+Flood says, "I know you are busy but a client of yours said that you would at least talk to me."
+
+> tell miss flood
+[ Office                                                Score: 55  Moves: 21 ]
+Everything fit together on her nicely but you can't always tell what a woman spends on her get-up the way you can with a man--no jewelry, for example, didn't mean she was broke. She sat as calmly as a toad waiting for flies, and the dog's presence didn't seem to unsettle her. It didn't look like a matrimonial to me. But I've made a career out of being wrong. So I just asked, "How can I help you?" in my neutral professional voice.
+
+ "I want you to find somebody for me."
+   "Why?" Not that I give a senator's morals for her reasons, but this kind of question usually gives you a good clue to how much money the customer wants to spend. "Is that important?" she asked. "It is to me. How do I know you don't want to find this person and do some damage to them, for example?" "If I did, you wouldn't take the job?" I didn't need sarcasm this early in the morning. Even Pansy grinned appreciatively at her before rolling over and cracking another piece of her marrow bone. "I didn't say that. But I have to know what I'm getting into..." "So you can fix the price?" Okay, sure I have to fix the price. But she obviously didn't understand the complexities of my business. If I put a flat fee on the job and find the guy right away, I make money. But if I don't, then I'm out a lot of time and I don't make out so well. And if I set a daily rate and happen to find the guy right away, I still have to keep him under surveillance for a few more days before I turn him over to my client so that I make a decent buck. So I said, "I get paid for the work I do and the risks I take, just like anyone else. If I have to go looking down a sewer, I have to be paid for the possibility of rat bites even if I don't get bit, you understand?" "Yes, I understand quite well. But I don't have time to bargain with you. I'm not a good bargainer. I will pay you a thousand dollars if you will spend one week trying to find him--period." I pretended to think that one over. It was no contest--a grand a week is more than what some legitimate private eyes make. "Okay, sounds reasonable to me. I'll just need some basic facts and then I'll get right to work." You take out a yellow legal pad, your imitation silver ballpoint, and begin the interview. "Who are you looking for?" "My yellow rubber ducky." "Any a.k.a.'s" "What?" "Also known as . . . an alias, you know." "Well, I also call him Dumplings, if that's what you mean." "When was the last time you saw your rubber ducky?" "It was last night when I took my bubble bath." "Yes, go on Miss Flood." "Well, I had just finished my bath and stepped into the bedroom to put on my makeup." "Then what Miss Flood?" "I went in to rinse out the tub and Dumplings was gone. He just dissapered. Thats all I can tell you Mr. Burke." "Well Miss Flood, this case looks like a cinch for me. I'll have your rubber duck back to you within a week or my name is'nt Burke." She gets up from the couch, hands you a personal note and Pansy raises her massive head a few inches to watch the lady leave.
+
+> read note
+[ Office                                                Score: 55  Moves: 22 ]
+               Please hurry!!
+               When you find him please contact
+               me at my cottage.
+
+                       Miss Flood
+                        _Director of Road Maintenance
+
+> blow whistle
+[ Office                                                Score: 80  Moves: 23 ]
+Toot...
+
+And you hear the loud buzzer go off. You stick your hand in the sofa, search around and come up with your car key.
+
+> open door
+[ Hallway                                               Score: 80  Moves: 24 ]
+You open the door and sneak out into the hallway.
+
+Pansy stays in your office to protect your belongings.
+
+You are in a dimly lit hallway.
+   On the right side of the door is a doorbell. There are stairs leading down. There is a door here.
+
+> down
+[ Garage                                                Score: 80  Moves: 25 ]
+You stride down the carpeted stairs to the garage.
+
+You are in the garage.
+The garage is actually the first floor of the building, with
+a sliding door opening into a narrow alley. The best part of
+it is that you can get to it from inside the building, so you
+can drive the car into the garage and then just disappear.
+To the north is the alley.
+   Your car is parked nearby.
+   There are stairs leading up.
+
+> go car
+[ Driver's cockpit                                      Score: 80  Moves: 26 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+
+> open glove box
+[ Driver's cockpit                                      Score: 85  Moves: 27 ]
+You open the BOX.
+   There is a unloaded trap here.
+
+> turn knob
+[ Driver's cockpit                                      Score: 85  Moves: 28 ]
+You turn the stereo on and pick up static.
+
+> turn dial
+[ Driver's cockpit                                      Score: 95  Moves: 29 ]
+You turn the dial and stop at an important commercial. Everyone is invited to Vasona Park. Come and enjoy a day at the duck races. A prize for every winner.
+
+> turn dial
+[ Driver's cockpit                                     Score: 105  Moves: 30 ]
+You turn the dial and listen to Dolly Pardon singing
+ "Nine to Five."
+The announcer comes on and says, "Come and shop at Mucky.
+Still the low price leader."
+
+As you turn the dial something falls out from under the dashboard. You reach down and pick it up.
+
+> go store
+[ Store                                                Score: 105  Moves: 31 ]
+You drive directly to the STORE, grab your car key, open the car door and hop out.
+
+You are on standing in front of a supermarket
+twiddling your thumbs contemplating what to do next.
+Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
+   Your car is parked nearby.
+   There is a store here.
+   You see printing on the store window.
+
+> look
+[ Store                                                Score: 105  Moves: 32 ]
+You are on standing in front of a supermarket
+twiddling your thumbs contemplating what to do next.
+Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
+   Your car is parked nearby.
+   There is a store here.
+   You see printing on the store window.
+
+> n
+[ Novelty section                                      Score: 105  Moves: 33 ]
+You grab a shopping cart and enter the store. Of course you
+picked one that has a square wheel and pulls hard to the right.
+You clunk the cart down the aisle and a little freckled face boy
+shouts, "Hey, Mister, that sure is a funny cart you have. Hee-Hee.
+How about you give me a ride?"
+ "Yeah, kid, i'll give you a ride alright, a fast ride out to
+the dumpster."
+
+A voice booms over the public-address system, "Good evening shoppers, do we have a deal for you. Rubber Ducks only $1.98. Thank you for shopping Mucky." You give the crummy cart a shove down the aisle for some other jerk to push around. The little boy sticks out his tongue at you as you go over to where the ducks are.
+
+You are in the novelty section of the store. The checkouts are at the other end of the store. The exit to the store is south.
+
+Checkout two has a short line and checkout three has a long line. There is a yellow rubber duck here. There is a kid here. Auntie is here.
+
+> look
+[ Novelty section                                      Score: 105  Moves: 34 ]
+You are in the novelty section of the store. The checkouts are at the other end of the store. The exit to the store is south.
+
+Checkout two has a short line and checkout three has a long line. There is a yellow rubber duck here. There is a kid here. Auntie is here.
+
+> get duck
+[ Novelty section                                      Score: 105  Moves: 35 ]
+You pick up the rubber duck.
+
+> go to checkout two
+[ Checkout two                                         Score: 105  Moves: 36 ]
+Reginald gets bored with the novelty section and goes out in front of the store to wait for Auntie.
+
+Auntie jambs both of her full shopping carts in front of you.
+
+The store clerks are hurrying to get everyone
+out before the store closes.
+The exit to the store is south.
+   You are at checkout two.
+   Auntie is in front of you.
+
+> look
+[ Checkout two                                         Score: 105  Moves: 37 ]
+A tall skinny lady walks over to Auntie and says,
+ "Hi Auntie, how are you and your sweet little nephew?"
+"Oh, just fine, and Reginald is doing what he does best. Aggravate."
+The lady slowly edges her full shopping cart in front of you.
+
+The store clerks are hurrying to get everyone
+out before the store closes.
+The exit to the store is south.
+   You are at checkout two.
+   Auntie is in front of you.
+
+> look
+[ Checkout two                                         Score: 105  Moves: 38 ]
+A voice booms over the public address system,
+ "Three's a crowd! All checkers up front please. Thank you."
+
+The store clerks are hurrying to get everyone
+out before the store closes.
+The exit to the store is south.
+   You are at checkout two.
+   Auntie is in front of you.
+
+> look
+[ Checkout two                                         Score: 105  Moves: 39 ]
+The checker at checkout 3 waves her hand at you,
+ "Yoo..Hoo.. Oh, mister, over here."
+
+The store clerks are hurrying to get everyone
+out before the store closes.
+The exit to the store is south.
+   You are at checkout two.
+   Auntie is in front of you.
+
+> go to checkout three
+[ Checkout three                                       Score: 105  Moves: 40 ]
+You rush over to checkout 3 and Auntie must of heard the checker calling you. She barges in front of you.
+
+The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
+
+   You are at checkout three.
+   Auntie is in front of you.
+
+> look
+[ Checkout three                                       Score: 105  Moves: 41 ]
+A voice booms over the public address system,
+ "Three's a crowd! All checkers up front please. Thank you."
+
+The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
+
+   You are at checkout three.
+   Auntie is in front of you.
+
+> look
+[ Checkout three                                       Score: 105  Moves: 42 ]
+The checker at checkout 2 waves her hand at you,
+ "Yoo..hoo.. Oh, mister, over here."
+
+The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
+
+   You are at checkout three.
+   Auntie is in front of you.
+
+> stay at checkout three
+[ Store                                                Score: 130  Moves: 43 ]
+You fake Auntie out by pretending to go to checkout 2.
+You stay at checkout 3 and the checker says,"Have a good day."
+Auntie shouts out to you as you leave the store,
+ "Why you pipsqueak. You think you're so smart. The nerve. Well
+dummy you forgot your silly duck."
+
+The store manager follows you outside and erases the printing on the window, then prints something else. He quickly rushes back in the store.
+
+You are on standing in front of a supermarket
+twiddling your thumbs contemplating what to do next.
+Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
+   Your car is parked nearby.
+   There is a store here.
+   You see printing on the store window.
+   There is a kid here.
+
+> read window
+[ Store                                                Score: 130  Moves: 44 ]
+           ________________________________________
+           *                                       *
+
+             DO NOT LEAVE PERSONEL ITEMS IN STORE
+
+               ALL ITEMS LEFT WILL BE DISCARDED
+
+                   CLOSED FOR REMODELING
+                        WILL OPEN ??
+           *________________________________________*
+
+> go car
+[ Driver's cockpit                                     Score: 130  Moves: 45 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+
+> go garage
+[ Garage                                               Score: 130  Moves: 46 ]
+You drive directly to the GARAGE, grab your car key, open the car door and hop out.
+
+You are in the garage.
+The garage is actually the first floor of the building, with
+a sliding door opening into a narrow alley. The best part of
+it is that you can get to it from inside the building, so you
+can drive the car into the garage and then just disappear.
+To the north is the alley.
+   Your car is parked nearby.
+   There are stairs leading up.
+
+> n
+[ Alley                                                Score: 130  Moves: 47 ]
+You are in a narrow alley just outside your garage. Off to the east is an open dumpster. To the south is the garage.
+
+> e
+[ By dumpster                                          Score: 130  Moves: 48 ]
+Dogie-doo is scattered all over. I wonder who did that anyway--some people have no pride.
+
+You are standing beside the dumpster.
+To the west is the alley.
+   There is dogie-doo here.
+   There is an open dumpster here.
+
+> climb dumpster
+[ Dumpster (inside)                                    Score: 130  Moves: 49 ]
+You climb in the dumpster.
+
+You are inside the dumpster. You can
+leave when you get tired of the smell.
+   There is garbage here.
+
+> dig garbage
+[ Dumpster (inside)                                    Score: 155  Moves: 50 ]
+You dig around in the garbage and find that
+   There is a yellow rubber duck here.
+   There is garbage here.
+
+> get duck
+[ Dumpster (inside)                                    Score: 155  Moves: 51 ]
+You pick up the rubber duck.
+
+> look
+[ Dumpster (inside)                                    Score: 155  Moves: 52 ]
+You are inside the dumpster. You can
+leave when you get tired of the smell.
+   There is garbage here.
+
+> climb dumpster
+[ By dumpster                                          Score: 155  Moves: 53 ]
+You climb out of the dumpster.
+
+You are standing beside the dumpster.
+To the west is the alley.
+   There is dogie-doo here.
+   There is an open dumpster here.
+
+> w
+[ Alley                                                Score: 155  Moves: 54 ]
+You are in a narrow alley just outside your garage. Off to the east is an open dumpster. To the south is the garage.
+
+> s
+[ Garage                                               Score: 155  Moves: 55 ]
+You are in the garage.
+The garage is actually the first floor of the building, with
+a sliding door opening into a narrow alley. The best part of
+it is that you can get to it from inside the building, so you
+can drive the car into the garage and then just disappear.
+To the north is the alley.
+   Your car is parked nearby.
+   There are stairs leading up.
+
+> go car
+[ Driver's cockpit                                     Score: 155  Moves: 56 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+
+> go cottage
+[ Cottage                                              Score: 155  Moves: 57 ]
+You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
+
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+
+> look
+[ Cottage                                              Score: 155  Moves: 58 ]
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+
+> knock door
+[ Cottage                                              Score: 155  Moves: 59 ]
+Okay... Knock.Knock.
+
+Miss Flood bolts out of the cottage.
+"Oh! Mr. Burke you found my little Dumplings, did'nt you? Quick, give him to me."
+
+> look
+[ Cottage                                              Score: 155  Moves: 60 ]
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+   Miss Flood is here.
+
+> show duck to miss flood
+[ Cottage                                              Score: 180  Moves: 61 ]
+Miss Flood grabs the rubber duck by the neck and shoves you away
+from her. She screems in your face, "That's not Dumplings! I know
+Dumplings when I see him. Mr. Burke, don't you ever do that again.
+I was so excited that you had found Dumplings I could cry.
+ I'm going to wring that little imposters neck off."
+She gives the duck's neck a couple of quick jerks and
+the body flies off and lands in the tall grass. She throws
+the bloodless head in the opposite direction. She moves
+closer to you and grabs hold of your belt buckle,
+"Oh Burke could you do me one itsy bitsy favor?"
+ "I really don't have time for that right now Miss Flood
+but maybe later."
+ "Heh-heh. Mr. Burke, oh you think I.. heh-heh want to.."
+She lets loose your belt buckle like it was a hot potato.
+
+"Well anyway Burke when you go over to Vasona Park, would you stop on Winchester Blvd. and put the cover on the open drain? Some of the neighbors have complained about it being a road hazard."
+
+ "Sure Flood, nooo prob'lem."
+She turns around and you watch her go into her cottage.
+
+> look
+[ Cottage                                              Score: 180  Moves: 62 ]
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+
+> go car
+[ Driver's cockpit                                     Score: 180  Moves: 63 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+
+> go park
+[ Vasona Park                                          Score: 180  Moves: 64 ]
+You're clipping along at 50 m.p.h. down
+Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole. Some stupid creep must of removed the cover. You know, someone could get killed around here.
+
+You drive directly to the PARK, grab your car key, open the car door and hop out.
+
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+
+> look
+[ Vasona Park                                          Score: 180  Moves: 65 ]
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+
+> n
+[ Aggregate walkway                                    Score: 180  Moves: 66 ]
+You are on walking on a aggregate sidewalk.
+To the south is where you parked your car.
+   There is a wooden gate here.
+   There is an oak tree here.
+
+> examine tree
+[ Aggregate walkway                                    Score: 190  Moves: 67 ]
+About seven feet up the stately oak tree is a small hole.
+
+> examine hole
+[ Aggregate walkway                                    Score: 190  Moves: 68 ]
+You jump up a couple of feet and on your way back down you glance in the hole but your moving so fast you can't see anything in there.
+
+> look
+[ Aggregate walkway                                    Score: 190  Moves: 69 ]
+You are on walking on a aggregate sidewalk.
+To the south is where you parked your car.
+   There is a wooden gate here.
+   You see a hole in the tree.
+   There is an oak tree here.
+
+> open gate
+[ Winchester Blvd.                                     Score: 190  Moves: 70 ]
+You open the gate and walk in.
+
+You are on the edge of Winchester Blvd.
+A gully runs down to the west.
+   You see an open drain.
+   You see a metal manhole cover here.
+   There is a wooden gate here.
+
+> look
+[ Winchester Blvd.                                     Score: 190  Moves: 71 ]
+You are on the edge of Winchester Blvd.
+A gully runs down to the west.
+   You see an open drain.
+   You see a metal manhole cover here.
+   There is a wooden gate here.
+
+> close drain
+[ Winchester Blvd.                                     Score: 200  Moves: 72 ]
+You wheel the drain cover over to the drain and let it fall.
+ You look down and see a glob where the drain cover was.
+That creep must have dropped it in his hurry to get out of here.
+
+> look
+[ Winchester Blvd.                                     Score: 200  Moves: 73 ]
+You are on the edge of Winchester Blvd.
+A gully runs down to the west.
+   There is a glob here.
+   You see a metal manhole cover here.
+   You see a closed drain.
+   There is a wooden gate here.
+
+> get glob
+[ Winchester Blvd.                                     Score: 200  Moves: 74 ]
+You pick up the sticky glob.
+
+> look
+[ Winchester Blvd.                                     Score: 200  Moves: 75 ]
+You are on the edge of Winchester Blvd.
+A gully runs down to the west.
+   You see a metal manhole cover here.
+   You see a closed drain.
+   There is a wooden gate here.
+
+> open gate
+[ Aggregate walkway                                    Score: 200  Moves: 76 ]
+You open the gate and walk in.
+
+You are on walking on a aggregate sidewalk.
+To the south is where you parked your car.
+   There is a wooden gate here.
+   You see a hole in the tree.
+   There is an oak tree here.
+
+> s
+[ Vasona Park                                          Score: 200  Moves: 77 ]
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+
+> go car
+[ Driver's cockpit                                     Score: 200  Moves: 78 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+
+> go store
+[ Store                                                Score: 200  Moves: 79 ]
+You drive directly to the STORE, grab your car key, open the car door and hop out.
+
+You are on standing in front of a supermarket
+twiddling your thumbs contemplating what to do next.
+Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
+   Your car is parked nearby.
+   There is a store here.
+   You see printing on the store window.
+   There is a kid here.
+
+> w
+[ Blue Willow Animal School                            Score: 200  Moves: 80 ]
+You are in front of an old brick building. The tarnished brassplate on the building reads:
+
+             BLUE WILLOW ANIMAL SCHOOL
+               TRAINER EXTRAODINARE
+                   nedly oaks
+
+As you stand here reading the sign you notice some people and
+animals coming south from the building. It seems each animal is
+wearing a diamond studded collar and each person has a silver leash.
+To the east is the store.
+   There is a tall brick building here.
+
+> look
+[ Blue Willow Animal School                            Score: 200  Moves: 81 ]
+You are in front of an old brick building. The tarnished brassplate on the building reads:
+
+             BLUE WILLOW ANIMAL SCHOOL
+               TRAINER EXTRAODINARE
+                   nedly oaks
+
+As you stand here reading the sign you notice some people and
+animals coming south from the building. It seems each animal is
+wearing a diamond studded collar and each person has a silver leash.
+To the east is the store.
+   There is a tall brick building here.
+
+> n
+[ Waiting room                                         Score: 200  Moves: 82 ]
+You are in the waiting room.
+I guess the room measures about 30x30, white walls and black
+and white checkerboard tile floor. All the people are milling
+around with their animals. It seems each person is holding a
+red ticket.
+   There is a chair here.
+   Poplolly is sitting behind his desk.
+
+> look
+[ Waiting room                                         Score: 200  Moves: 83 ]
+You are in the waiting room.
+I guess the room measures about 30x30, white walls and black
+and white checkerboard tile floor. All the people are milling
+around with their animals. It seems each person is holding a
+red ticket.
+   There is a chair here.
+   Poplolly is sitting behind his desk.
+
+> ask poplolly about ticket
+[ Waiting room                                         Score: 225  Moves: 84 ]
+Pop gives you a ticket and says, "Heres some fluffy popcorn while your waiting. It's on the house."
+
+Your ticket number is 4.
+
+PopLolly says, "Everyone stay put and be quiet except number 82.
+Number 82, step livley. Nedlys waiting.
+ Number 82 gets up and says, "Okay Lollypop!"
+Pop darts over to number 82 and whacks his head with his
+cane. "Now cut that out!" Pop says as he dashes back to his chair.
+
+> look
+[ Waiting room                                         Score: 225  Moves: 85 ]
+You are in the waiting room.
+I guess the room measures about 30x30, white walls and black
+and white checkerboard tile floor. All the people are milling
+around with their animals. It seems each person is holding a
+red ticket.
+   There is a chair here.
+   Poplolly is sitting behind his desk.
+
+> mix glob with popcorn
+[ Waiting room                                         Score: 250  Moves: 86 ]
+You put the sticky glob on the popcorn and smash it around in your hands until you form a very good likeness of a duck.
+
+> s
+[ Blue Willow Animal School                            Score: 250  Moves: 87 ]
+You give the ticket back to PopLolly.
+You won't need it where you're going.
+
+You are in front of an old brick building. The tarnished brassplate on the building reads:
+
+             BLUE WILLOW ANIMAL SCHOOL
+               TRAINER EXTRAODINARE
+                   nedly oaks
+
+As you stand here reading the sign you notice some people and
+animals coming south from the building. It seems each animal is
+wearing a diamond studded collar and each person has a silver leash.
+To the east is the store.
+   There is a tall brick building here.
+
+> look
+[ Blue Willow Animal School                            Score: 250  Moves: 88 ]
+You are in front of an old brick building. The tarnished brassplate on the building reads:
+
+             BLUE WILLOW ANIMAL SCHOOL
+               TRAINER EXTRAODINARE
+                   nedly oaks
+
+As you stand here reading the sign you notice some people and
+animals coming south from the building. It seems each animal is
+wearing a diamond studded collar and each person has a silver leash.
+To the east is the store.
+   There is a tall brick building here.
+
+> e
+[ Store                                                Score: 250  Moves: 89 ]
+You are on standing in front of a supermarket
+twiddling your thumbs contemplating what to do next.
+Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
+   Your car is parked nearby.
+   There is a store here.
+   You see printing on the store window.
+   There is a kid here.
+
+> go car
+[ Driver's cockpit                                     Score: 250  Moves: 90 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+
+> go cottage
+[ Cottage                                              Score: 250  Moves: 91 ]
+You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
+
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+
+> knock door
+[ Cottage                                              Score: 260  Moves: 92 ]
+Okay... Knock.Knock.
+
+Miss Flood comes out of her cottage.
+ "Oh, Mr. Burke, did you find my little ducky?"
+
+> look
+[ Cottage                                              Score: 260  Moves: 93 ]
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+   Miss Flood is here.
+
+> show duck to miss flood
+[ Cottage                                              Score: 285  Moves: 94 ]
+You hand her the popcorn duck and she laughs in your face.
+ "Oh, Burke, you have to be kidding. Go take your funny
+duck to the movies and have it for a snack."
+
+ She hands the popcorn duck back to you.
+"Oh, and one other thing Burke, i'm still getting complaints about that open drain. Would you please close it for me?"
+
+ "Sure Flood, nooo prob'lem."
+You watch her walk back into her cottage.
+
+> look
+[ Cottage                                              Score: 285  Moves: 95 ]
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+
+> go car
+[ Driver's cockpit                                     Score: 285  Moves: 96 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+
+> go park
+[ Vasona Park                                          Score: 285  Moves: 97 ]
+You're clipping along at 50 m.p.h. down
+Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole. Some stupid creep must of removed the cover. You know, someone could get killed around here.
+
+You drive directly to the PARK, grab your car key, open the car door and hop out.
+
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+
+> go creek
+[ Creek                                                Score: 285  Moves: 98 ]
+You hike it over to the duck races.
+
+The loudspeaker squawks out, "Good afternoon folks. Welcome to the annual Vasona Environmental Ducky Races. The race will begin at the creek and finish at the lake. Hope you folks have a wonderful time. And now are you ready?
+
+ Okay. One....Two....Three.GO!"
+
+The creek comes boiling down from the south and roars to the north.
+The park is to the west.
+   There is a roaring creek here.
+   You see a crowd of people lined along the creek holding their duckys.
+
+> look
+[ Creek                                                Score: 285  Moves: 99 ]
+The creek comes boiling down from the south and roars to the north.
+The park is to the west.
+   There is a roaring creek here.
+   You see a crowd of people lined along the creek holding their duckys.
+
+> put duck in creek
+[ Finish line                                         Score: 285  Moves: 100 ]
+You squat down, put your ducky in the water and give it a brisk shove.
+
+You watch all the duckys go down the creek. But your popcorn duck is out in the middle. The current taking him to the next bend.
+
+Your duck is speeding along in the current. They go around the bend in the creek so you rush down to the finish line to watch them come in.
+
+You are on a wood deck overlooking the finish line.
+   There is a lake here.
+   There is a deck here.
+   There are squirrels playing nearby.
+
+> look
+[ Finish line                                         Score: 285  Moves: 101 ]
+You are on a wood deck overlooking the finish line.
+   There is a lake here.
+   There is a deck here.
+   There are squirrels playing nearby.
+
+> cheer for duck
+[ Finish line                                         Score: 310  Moves: 102 ]
+You jump up and down and yell out a cheer for your duck.
+ "Come on little ducky! You can do it. I know you can."
+
+Your duck wins!
+
+The loudspeaker spits out, "Congradulations Mr. Burke. You are now the proud owner of the Biggest Yellow Rubber Ducky in the World."
+
+You accept the Biggest Yellow Rubber Ducky in the World.
+ Tears trinkle down your cheek as they take your
+creation and enshrine it as the Most Environmental
+Ducky in the World.
+
+> look
+[ Finish line                                         Score: 310  Moves: 103 ]
+You are on a wood deck overlooking the finish line.
+   There is a lake here.
+   There is a deck here.
+   The Biggest Yellow Rubber Duck In The World is here.
+   There are squirrels playing nearby.
+
+> get duck
+[ Finish line                                         Score: 310  Moves: 104 ]
+You pick up the big duck.
+
+> go creek
+[ Creek                                               Score: 310  Moves: 105 ]
+A squirrel jumps up on you and digs in your pocket.
+ "Hey! Get off me you pesky squirrel."
+You brush the squirrel off with your hand and it scurries away.
+
+You jog back to the creek.
+A well traveled path leads to the north.
+
+The creek comes boiling down from the south and roars to the north.
+The park is to the west.
+   There is a roaring creek here.
+   You see a crowd of people lined along the creek holding their duckys.
+
+> look
+[ Creek                                               Score: 310  Moves: 106 ]
+The creek comes boiling down from the south and roars to the north.
+The park is to the west.
+   There is a roaring creek here.
+   You see a crowd of people lined along the creek holding their duckys.
+
+> w
+[ Vasona Park                                         Score: 310  Moves: 107 ]
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+
+> n
+[ Aggregate walkway                                   Score: 310  Moves: 108 ]
+You are on walking on a aggregate sidewalk.
+To the south is where you parked your car.
+   There is a wooden gate here.
+   You see a hole in the tree.
+   There is an oak tree here.
+
+> blow whistle
+[ Aggregate walkway                                   Score: 335  Moves: 109 ]
+Toot...
+
+And hear the loud buzzer go off.
+You jump up and stick your hand in the hole, yanking your hand back sharply before dropping back to earth. You sure don't need a broken wrist now. But at least you come up with your car key.
+
+> look
+[ Aggregate walkway                                   Score: 335  Moves: 110 ]
+You are on walking on a aggregate sidewalk.
+To the south is where you parked your car.
+   There is a wooden gate here.
+   You see a hole in the tree.
+   There is an oak tree here.
+
+> s
+[ Vasona Park                                         Score: 335  Moves: 111 ]
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+
+> go car
+[ Driver's cockpit                                    Score: 335  Moves: 112 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+
+> go cottage
+[ Cottage                                             Score: 335  Moves: 113 ]
+You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
+
+Miss Flood comes slowly from her cottage to meet you.
+ "Oh, Burke, what will I ever do with you? I could see
+you from a mile away with that big duck on top of your car."
+
+ "Yes Flood, but I thought maybe you..."
+"No Burke, I don't care what you thought. I want Dumplings! Not an oversized rubber ducky."
+
+She goes over to the duck and pulls the air plug. The duck takes a couple of flips in the air and zooms out of sight.
+
+"How many of these ducks are you going to bring me Burke? Ten? Twenty? Thirty?"
+
+ "No, but, but."
+She raps her purse across your head a few times and you see something fall out of her purse. You bend over to pick up the piece of paper and she gives you a swift kick in the rump.
+
+"Now Burke, get out of here and find my Dumplings." You watch her walk back into her cottage.
+
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+
+> look
+[ Cottage                                             Score: 335  Moves: 114 ]
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+
+> go car
+[ Driver's cockpit                                    Score: 335  Moves: 115 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+
+> go store
+[ Store                                               Score: 335  Moves: 116 ]
+You drive directly to the STORE, grab your car key, open the car door and hop out.
+
+You are on standing in front of a supermarket
+twiddling your thumbs contemplating what to do next.
+Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
+   Your car is parked nearby.
+   There is a store here.
+   You see printing on the store window.
+   There is a kid here.
+
+> w
+[ Blue Willow Animal School                           Score: 335  Moves: 117 ]
+You are in front of an old brick building. The tarnished brassplate on the building reads:
+
+             BLUE WILLOW ANIMAL SCHOOL
+               TRAINER EXTRAODINARE
+                   nedly oaks
+
+As you stand here reading the sign you notice some people and
+animals coming south from the building. It seems each animal is
+wearing a diamond studded collar and each person has a silver leash.
+To the east is the store.
+   There is a tall brick building here.
+
+> n
+[ Waiting room                                        Score: 335  Moves: 118 ]
+You are in the waiting room.
+I guess the room measures about 30x30, white walls and black
+and white checkerboard tile floor. All the people are milling
+around with their animals. It seems each person is holding a
+red ticket.
+   There is a chair here.
+   Poplolly is sitting behind his desk.
+
+> show memo to poplolly
+[ Nedly's office                                      Score: 360  Moves: 119 ]
+PopLolly takes the appointment and shoves you into Nedly's office.
+
+You are in Nedly's office.
+   Nedly Oaks is behind the table.
+
+> look
+[ Nedly's office                                      Score: 360  Moves: 120 ]
+You are in Nedly's office.
+   Nedly Oaks is behind the table.
+
+> ask nedly about manual
+[ Waiting room                                        Score: 385  Moves: 121 ]
+"Well Burke, all I can tell you about your dog
+is she's a mutt. You really need to train her
+the defensive method. Like if someone wanted to
+feed her a poison steak she wouldn't eat it unless
+they gave her the command (SPEAK PANSY). If someone
+else tried to feed her without the right command,
+they could be the food."
+ Nedly hands you a manual and pushes you back into
+the waiting room.
+
+You are in the waiting room.
+I guess the room measures about 30x30, white walls and black
+and white checkerboard tile floor. All the people are milling
+around with their animals. It seems each person is holding a
+red ticket.
+   There is a chair here.
+   Poplolly is sitting behind his desk.
+
+> read manual
+[ Waiting room                                        Score: 385  Moves: 122 ]
+The manual reads:
+
+          HOW TO TRAIN DOGS THE DEFENSIVE METHOD
+
+                      STAY-COME
+                      COME-STAY
+                      SPEAK-FEED
+                      JUMP-ATTACK
+
+> s
+[ Blue Willow Animal School                           Score: 385  Moves: 123 ]
+You are in front of an old brick building. The tarnished brassplate on the building reads:
+
+             BLUE WILLOW ANIMAL SCHOOL
+               TRAINER EXTRAODINARE
+                   nedly oaks
+
+As you stand here reading the sign you notice some people and
+animals coming south from the building. It seems each animal is
+wearing a diamond studded collar and each person has a silver leash.
+To the east is the store.
+   There is a tall brick building here.
+
+> e
+[ Store                                               Score: 385  Moves: 124 ]
+You are on standing in front of a supermarket
+twiddling your thumbs contemplating what to do next.
+Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
+   Your car is parked nearby.
+   There is a store here.
+   You see printing on the store window.
+   There is a kid here.
+
+> go car
+[ Driver's cockpit                                    Score: 385  Moves: 125 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+
+> go garage
+[ Garage                                              Score: 385  Moves: 126 ]
+You drive directly to the GARAGE, grab your car key, open the car door and hop out.
+
+You are in the garage.
+The garage is actually the first floor of the building, with
+a sliding door opening into a narrow alley. The best part of
+it is that you can get to it from inside the building, so you
+can drive the car into the garage and then just disappear.
+To the north is the alley.
+   Your car is parked nearby.
+   There are stairs leading up.
+
+> up
+[ Hallway                                             Score: 385  Moves: 127 ]
+You sneak up the carpeted stairs to the hallway.
+
+You are in a dimly lit hallway.
+   On the right side of the door is a doorbell. There are stairs leading down. There is a door here.
+
+> unlock door with house key
+[ Office                                              Score: 385  Moves: 128 ]
+You slip into your office.
+
+I guess the room measures about 12 by 12, walls painted navajo white.
+Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
+   The front door leads to the hallway.
+   A sofa sits against the north wall.
+   There is a dog here.
+
+> look
+[ Office                                              Score: 385  Moves: 129 ]
+I guess the room measures about 12 by 12, walls painted navajo white.
+Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
+   The front door leads to the hallway.
+   A sofa sits against the north wall.
+   There is a dog here.
+
+> train dog
+[ Office                                              Score: 410  Moves: 130 ]
+After a few hours of putting Pansy through the paces you
+decide she's ready.
+ "Okay Pansy, lets see your stuff."
+
+> look
+[ Office                                              Score: 410  Moves: 131 ]
+I guess the room measures about 12 by 12, walls painted navajo white.
+Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
+   The front door leads to the hallway.
+   A sofa sits against the north wall.
+   There is a dog here.
+
+> open door
+[ Hallway                                             Score: 410  Moves: 132 ]
+You open the door and sneak out into the hallway.
+
+Pansy stays in your office to protect your belongings.
+
+You are in a dimly lit hallway.
+   On the right side of the door is a doorbell. There are stairs leading down. There is a door here.
+
+> down
+[ Garage                                              Score: 410  Moves: 133 ]
+You stride down the carpeted stairs to the garage.
+
+You are in the garage.
+The garage is actually the first floor of the building, with
+a sliding door opening into a narrow alley. The best part of
+it is that you can get to it from inside the building, so you
+can drive the car into the garage and then just disappear.
+To the north is the alley.
+   Your car is parked nearby.
+   There are stairs leading up.
+
+> go car
+[ Driver's cockpit                                    Score: 410  Moves: 134 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+
+> go park
+[ Vasona Park                                         Score: 410  Moves: 135 ]
+You're clipping along at 50 m.p.h. down
+Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole. Some stupid creep must of removed the cover. You know, someone could get killed around here.
+
+You drive directly to the PARK, grab your car key, open the car door and hop out.
+
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+
+> n
+[ Aggregate walkway                                   Score: 410  Moves: 136 ]
+You are on walking on a aggregate sidewalk.
+To the south is where you parked your car.
+   There is a wooden gate here.
+   You see a hole in the tree.
+   There is an oak tree here.
+
+> open gate
+[ Winchester Blvd.                                    Score: 410  Moves: 137 ]
+You open the gate and walk in.
+
+You are on the edge of Winchester Blvd.
+A gully runs down to the west.
+   You see an open drain.
+   You see a metal manhole cover here.
+   There is a wooden gate here.
+
+> look
+[ Winchester Blvd.                                    Score: 410  Moves: 138 ]
+You are on the edge of Winchester Blvd.
+A gully runs down to the west.
+   You see an open drain.
+   You see a metal manhole cover here.
+   There is a wooden gate here.
+
+> jump dog
+[ Winchester Blvd.                                    Score: 435  Moves: 139 ]
+Pansy jumps up and hits the deck like she'd been crushed with a hydraulic press. The hair on the back of her neck sticks straight up. She snarls and lets out a vicious growl. Your brave dog pounces into the drain. After a few terrifiing moments Pansy jumps up out of the drain and drops something near your foot.
+
+> get clump
+[ Winchester Blvd.                                    Score: 435  Moves: 140 ]
+You pick up the mud clump.
+
+> close drain
+[ Winchester Blvd.                                    Score: 435  Moves: 141 ]
+You wheel the drain cover over to the drain and let it fall.
+
+> look
+[ Winchester Blvd.                                    Score: 435  Moves: 142 ]
+You are on the edge of Winchester Blvd.
+A gully runs down to the west.
+   You see a metal manhole cover here.
+   You see a closed drain.
+   There is a wooden gate here.
+
+> open gate
+[ Aggregate walkway                                   Score: 435  Moves: 143 ]
+You open the gate and walk in.
+
+You are on walking on a aggregate sidewalk.
+To the south is where you parked your car.
+   There is a wooden gate here.
+   You see a hole in the tree.
+   There is an oak tree here.
+
+> s
+[ Vasona Park                                         Score: 435  Moves: 144 ]
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+
+> go car
+[ Driver's cockpit                                    Score: 435  Moves: 145 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+
+> go cottage
+[ Cottage                                             Score: 435  Moves: 146 ]
+You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
+
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+
+> knock door
+[ Cottage                                             Score: 445  Moves: 147 ]
+Okay... Knock.Knock.
+
+Flood opens the door and walks out. She strolls up to you
+and puts her hands on her slender hips.
+"What is it this time Burke? And why are you carrying around an
+old clump of debris?"
+ "Excuse me Flood but do you have a washtub, bucket or anything
+large to carry water in? This clump has something yellow
+inside it and I want to wash the debris off."
+"Oh Burke, you're so brilliant. Do you think it could be..be..
+Oh my goodness, i'm so excited. Please let me see it."
+
+> look
+[ Cottage                                             Score: 445  Moves: 148 ]
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+   Miss Flood is here.
+
+> show clump to miss flood
+[ Cottage                                             Score: 470  Moves: 149 ]
+You give the clump of debris to Flood.
+ "Burke I don't even have a pan to carry water but there's bound to be something in this town that nobody wants. You know the old saying," "One person's junk is another person's treasure." She throws the clump of depris in the cottage and heads towards your car. "Come on Burke, lets go!"
+
+> look
+[ Cottage                                             Score: 470  Moves: 150 ]
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+   There is a dry mud clump of debris here.
+     Flood follows along with you.
+
+> go car
+[ Driver's cockpit                                    Score: 470  Moves: 151 ]
+Flood opens the door and puts the clump of debris in the cottage. "Burke we won't need the clump of debris where we're going."
+
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+     Flood follows along with you.
+
+> go store
+[ Store                                               Score: 470  Moves: 152 ]
+You drive directly to the STORE, grab your car key, open the car door and hop out.
+
+You are on standing in front of a supermarket
+twiddling your thumbs contemplating what to do next.
+Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
+   Your car is parked nearby.
+   There is a store here.
+   You see printing on the store window.
+   There is a kid here.
+     Flood follows along with you.
+
+> e
+[ Behind store                                        Score: 470  Moves: 153 ]
+You are behind the store. Trucks are lined up at the
+loading dock waiting for their supplies to be unloaded.
+   There is a closed dumpster here.
+     Flood follows along with you.
+
+> open dumpster
+[ Behind store                                        Score: 470  Moves: 154 ]
+You open the heavy metal lid and it sways back and forth precariously.
+
+> go dumpster
+[ Behind store                                        Score: 495  Moves: 155 ]
+Flood rushes over to the dumpster, "Here Burke, let me help you." Flood holds the heavy metal lid while you go in the dumpster. You search around in the dumpster but can't find anything of use. You climb out of the dumpster and Flood lowers the heavy metal lid down. You shrug your shoulders and Flood looks at you and giggles.
+
+> look
+[ Behind store                                        Score: 495  Moves: 156 ]
+You are behind the store. Trucks are lined up at the
+loading dock waiting for their supplies to be unloaded.
+   There is a closed dumpster here.
+     Flood follows along with you.
+      (Clickty clack--clickty clack.)
+
+> w
+[ Store                                               Score: 495  Moves: 157 ]
+You are on standing in front of a supermarket
+twiddling your thumbs contemplating what to do next.
+Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
+   Your car is parked nearby.
+   There is a store here.
+   You see printing on the store window.
+   There is a kid here.
+     Flood follows along with you.
+      (Clickty clack--clickty clack.)
+
+> w
+[ Blue Willow Animal School                           Score: 495  Moves: 158 ]
+You are in front of an old brick building. The tarnished brassplate on the building reads:
+
+             BLUE WILLOW ANIMAL SCHOOL
+               TRAINER EXTRAODINARE
+                   nedly oaks
+
+As you stand here reading the sign you notice some people and
+animals coming south from the building. It seems each animal is
+wearing a diamond studded collar and each person has a silver leash.
+To the east is the store.
+   There is a tall brick building here.
+     Flood follows along with you.
+      (Clickty clack--clickty clack.)
+
+> n
+[ Waiting room                                        Score: 495  Moves: 159 ]
+You are in the waiting room.
+I guess the room measures about 30x30, white walls and black
+and white checkerboard tile floor. All the people are milling
+around with their animals. It seems each person is holding a
+red ticket.
+   There is a chair here.
+   Poplolly is sitting behind his desk.
+     Flood follows along with you.
+      (Clickty clack--clickty clack.)
+
+> tell lollypop
+[ Waiting room                                        Score: 520  Moves: 160 ]
+PopLolly tears over to you.
+ "You think you're pretty smart Burke, coming in here with a bucket around your ankles."
+
+Pop rears back with his cane and pounds the bucket off your foot. He gives you a couple of whacks across your ankles.
+
+ "Now Burke, that'll give you a lesson to try to fool an old man."
+
+> get bucket
+[ Waiting room                                        Score: 520  Moves: 161 ]
+You pick up the metal bucket.
+
+> look
+[ Waiting room                                        Score: 520  Moves: 162 ]
+You are in the waiting room.
+I guess the room measures about 30x30, white walls and black
+and white checkerboard tile floor. All the people are milling
+around with their animals. It seems each person is holding a
+red ticket.
+   There is a chair here.
+   Poplolly is sitting behind his desk.
+     Flood follows along with you.
+
+> s
+[ Blue Willow Animal School                           Score: 520  Moves: 163 ]
+You are in front of an old brick building. The tarnished brassplate on the building reads:
+
+             BLUE WILLOW ANIMAL SCHOOL
+               TRAINER EXTRAODINARE
+                   nedly oaks
+
+As you stand here reading the sign you notice some people and
+animals coming south from the building. It seems each animal is
+wearing a diamond studded collar and each person has a silver leash.
+To the east is the store.
+   There is a tall brick building here.
+     Flood follows along with you.
+
+> e
+[ Store                                               Score: 520  Moves: 164 ]
+You are on standing in front of a supermarket
+twiddling your thumbs contemplating what to do next.
+Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
+   Your car is parked nearby.
+   There is a store here.
+   You see printing on the store window.
+   There is a kid here.
+     Flood follows along with you.
+
+> go car
+[ Driver's cockpit                                    Score: 520  Moves: 165 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+     Flood follows along with you.
+
+> go park
+[ Vasona Park                                         Score: 520  Moves: 166 ]
+You drive directly to the PARK, grab your car key, open the car door and hop out.
+
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+     Flood follows along with you.
+
+> go creek
+[ Creek                                               Score: 520  Moves: 167 ]
+You hike it over to the duck races.
+
+A well traveled path leads to the north.
+
+The creek comes boiling down from the south and roars to the north.
+The park is to the west.
+   There is a roaring creek here.
+   You see a crowd of people lined along the creek holding their duckys.
+     Flood follows along with you.
+
+> fill bucket
+[ Creek                                               Score: 530  Moves: 168 ]
+You fill the BUCKET with water.
+
+> look
+[ Creek                                               Score: 530  Moves: 169 ]
+The creek comes boiling down from the south and roars to the north.
+The park is to the west.
+   There is a roaring creek here.
+   You see a crowd of people lined along the creek holding their duckys.
+     Flood follows along with you.
+
+> w
+[ Vasona Park                                         Score: 530  Moves: 170 ]
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+     Flood follows along with you.
+
+> go car
+[ Driver's cockpit                                    Score: 530  Moves: 171 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+      There is a unloaded trap here.
+     Flood follows along with you.
+
+> go cottage
+[ Cottage                                             Score: 530  Moves: 172 ]
+You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
+
+Flood jumps out of the car and runs into the cottage. She comes back
+with the clump of depris and throws it on the ground in front
+of you.
+ "Oh Burke, hurry up and do something!"
+
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+   There is a dry mud clump of debris here.
+     Flood follows along with you.
+
+> look
+[ Cottage                                             Score: 530  Moves: 173 ]
+You are standing on El Camino Real in front of a little white cottage.
+The cottage seems out of place sandwiched between two skyscrapers.
+   Your car is parked nearby.
+   There is a cottage here.
+   There is a door here.
+   There is a dry mud clump of debris here.
+     Flood follows along with you.
+
+> pour water on clump
+[ Cottage                                             Score: 580  Moves: 174 ]
+You pour the bucket of water on the clump and
+wash all the debris off. Flood bends over and picks
+up the yellow mass.
+ "Oh! Burke you did it. You found Dumplings."
+Flood wraps her arms around the wet duck and hugs it.
+ "Oh, My little Dumplings. I never thought I would ever
+see you again."
+ You move closer to get a better look at the duck.
+"Hey Flood, that ducks head looks like Robert Redford."
+ "Yes I know, isn't he the cutest."
+
+Flood grabs your belt buckle and pulls you close to her. "Oh sweetcakes, thank you so much for finding Dumplings." She puts the duck between you and her and wraps her arms around your neck. "Oh Burke tell me how you did it." "Don't even ask, Flood. I did it thats all." She plants her hot lips on your lips and your knees buckle under. She lets go of you and you bounce around on your knees.
+
+"Oh Burke I just about forgot to give you the money I owe you. She digs in her purse and brings out a crisp thousand dollar bill.
+
+"Here Burke, take your money and thank you for all the fine detective work you have done."
+
+"Nah Flood, you keep the money. I have had so much fun that it wouldn't be fair for me to accept a payment."
+
+ She slips the money back in her purse and says,
+"Burke, you're such a fine gentleman but the least you can do
+is come in for a nightcap."
+  "Yes Flood I would love to but..but.."
+"I know Burke, your in a hurry. Your always in a hurry."
+
+She reaches in your pocket and gets your car key. You watch her as she goes back into her cottage. She turns, flashes you a smile and says, "Come on in sweetsy pie."
+
+> open door
+[ BEDROOM                                             Score: 630  Moves: 174 ]
+You go up to the front door and just before you enter you think to yourself, if there is ever one thing in your life you want to do is make Flood forget about that dumb duck. And you know your the one that can do it. You open the front door and go in.
+
+Pansy is sitting in the middle of the room with a diamond studded collar around her neck chewing on a stack of steaks. Flood is laying on a duck-shaped bed affectionally cuddling Dumplings. You look around the room in amazement. Ducks everywhere -- a couple of duck-shaped chairs, a duck-shaped bathtub, a duck-shaped table, duck paintings cover the walls and even a couple of duck-shaped clocks.
+
+Flood gets out of the bed, grabs a duck from the table and waddles over to you. You let out a low moan, "Uh-Oh." Flood holds the duck out to you and says,
+
+ "Here Burke, this is for you."
+You look at the duck and it's head looks like Maddona's. It's wearing a screaming-red bikini and a bright blue sunbonnet. Your eyes pop open as big as saucers and yell out at the top of your lungs, "STAY DOG!!" You and Pansy high-tail it out the front door. Flood goes to the open door and all she sees is ass'es and elbows skedaddling down El Camino Real. She throws her hands on her hips and screams at you, "Well, I never!"
+
+ Well Burke, there you go again!
+
+                    "Thats all folks!"
+
+***** You have won! *****
+
+Your score is 630 (out of 550 possible). You have visited 25 locations (out of 36 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

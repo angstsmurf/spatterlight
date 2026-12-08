@@ -1,0 +1,107 @@
+
+climb up the tree
+get staff
+climb down tree
+w
+get doormat and candle
+get key
+w
+get vase and pipe
+e
+n
+d
+light pipe
+put pipe on ice
+get carpet
+examine it
+read label
+open trapdoor
+enter trapdoor
+get pail
+u
+get block
+read note
+get pipe
+put block in pail
+u
+s
+e
+n
+unroll carpet
+put rug under boulder
+say rise
+n
+e
+get gun
+get gold
+w
+s
+s
+e
+show gold to orc
+n
+throw gold
+s
+e
+e
+e
+s
+examine clothline
+get pin
+n
+w
+w
+w
+n
+n
+pin nose with clothpin
+get vial
+s
+s
+e
+fill pail
+e
+get wrapper and lunchbox
+unlock box with key
+get meat
+n
+inventory
+put box, pipe, mat, gun, and pail on scale
+s
+w
+w
+w
+n
+n
+wrap coin
+get coin
+s
+s
+e
+e
+e
+n
+put vase on scale
+get plaque
+step on scale
+look
+step off scale
+e
+get crown
+w
+s
+w
+w
+w
+s
+give coin to ogres
+e
+close gates
+bolt gates with staff
+cut case with crown
+get ruby
+feed beast
+get ruby
+put ruby in crown
+wear crown
+q

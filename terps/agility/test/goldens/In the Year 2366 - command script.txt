@@ -1,0 +1,28 @@
+
+
+get flashlight
+get crowbar
+turn on flashlight
+w
+kill mugato with crowbar
+get laser
+w
+n
+n
+open drawer
+get key
+e
+get module
+w
+s
+s
+s
+s
+push square
+s
+s
+turn key
+w
+insert module
+e
+q

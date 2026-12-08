@@ -1,0 +1,2916 @@
+
+Loading game...
+
+                   ╔═══════════════════════════════════╗
+                   ║                                   ║
+                   ║         PASTORAL PITFALLS         ║
+                   ║            Version 2.0            ║
+                   ║                                   ║
+                   ║       A Text Adventure Game       ║
+                   ║          by Guy Marquardt         ║
+                   ║                                   ║
+                   ║    Game and Text Copyright 1996   ║
+                   ║                                   ║
+                   ╚═══════════════════════════════════╝
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+This day starts like any other.  A startling buzz from the alarm clock.  A stretch.  A yawn.  A prayer of thanks for a night of restful sleep.  The slow dawn of realization of who you are and what you have to do today.
+
+     You are a pastor, the spiritual leader of a congregation of souls.
+
+You go through your morning routine: a quick shower, breakfast with the family, a glance at the morning paper, and the short walk next door to the church.  Now that you've finished your regular morning devotion with the school teachers and principal, you find yourself once again in the familiar environment of your office in the church.
+
+    Looking at your schedule, you decide it's time to get down to work....
+
+[Press any key...]
+
+[ Pastor's Office                                         Score: 0  Moves: 0 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> 
+
+> open briefcase
+[ Pastor's Office                                         Score: 0  Moves: 1 ]
+You have opened the briefcase.
+Inside, you see the following:
+   There is a well-used Bible here.
+
+> get bible
+[ Pastor's Office                                         Score: 0  Moves: 2 ]
+You pick up the well-used bible.
+
+> read bible
+[ Pastor's Office                                        Score: 20  Moves: 3 ]
+The psalmist wrote, "Your word is lamp to my feet and a light for my path." If you expect to be a minister of God's word -- in fact if you expect to be any sort of Christian -- you must devote as much time as you can to studying that word.
+
+You sit down at your desk and, after asking the Holy Spirit to bless your study, open up your Bible for personal devotion.  You have a daily reading schedule that you follow which leads you through the entire Bible once every year and some of the books twice every year.
+
+You finish about half an hour later, feeling refreshed and eager to get at the rest of the day's work.
+
+[You received 20 points for spending time reading the Bible.]
+
+> pray
+[ Pastor's Office                                        Score: 35  Moves: 4 ]
+Just as it is important to spend time reading the Bible, listening to what God has to say to you, so it is also necessary to talk to your heavenly Father in prayer.  In addition to the many short prayers that you offer up during the day, and the prayers at home with your family in devotion, you also take time each morning praying especially for the members of the congregation you are serving and for the work they called you to do among them.  You thank God for the opportunity to share the Good News with others, and you ask him to make you equal to the task.  You plead for his forgiveness for the times you have not followed his will, and confident that the guilt of your sins has been washed away with Jesus' blood, you ask God to strengthen you with his Spirit to keep you from falling again.
+
+After a solid twenty or thirty minutes of speaking to God in prayer, you feel that your burdens have been lifted off your back, and you are ready to get at the rest of your work.
+
+[You received 15 points for taking time for personal prayer.]
+
+> turn on computer
+After a minute your computer comes on, and you now have four options. Would you like to
+
+     1) work on your sermon,
+     2) play a game,
+     3) read your e-mail, or
+     4) turn off the computer?
+
+Enter a number from 1 to 4: 1
+
+[ Pastor's Office                                        Score: 55  Moves: 5 ]
+You find your notes and outline from the stack of papers in front of you and sit down to work on your sermon.  Between your study of the sermon text and the actual writing time, it usually takes you almost twenty hours each week to prepare to preach a twenty minute sermon.  But you wouldn't want to put any less effort into your handling of God's word.
+
+Time passes...
+
+After spending an hour on your sermon, you decide to put it aside for now and get some other things done.  You save your file and turn the computer off again.
+
+[You received 20 points for working on your sermon.]
+
+> nw
+[ Hall                                                   Score: 55  Moves: 6 ]
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> n
+[ Narthex                                                Score: 55  Moves: 7 ]
+Narthex
+   You are standing in the narthex of the church.  This is where worshipers gather to greet each other before and after services.  From here you have many options:  You may exit the church to the north, go east into the nave of the church, south towards the offices, up the stairs to the balcony or down the stairs to the basement.
+
+   There is a guest register here.
+   There is a folded pamphlet here.
+
+> get pamphlet
+[ Narthex                                                Score: 55  Moves: 8 ]
+You pick up the folded pamphlet.
+
+> e
+[ Nave                                                   Score: 55  Moves: 9 ]
+Nave
+   You hear your own footsteps echo as you walk down the center aisle of the nave of the church.  The wooden pews surrounding you are colorfully lit by the sunlight which shines in through the stained-glass windows.  The baptismal font is at the east of the aisle, near the chancel.  To the west are the double doors leading to the narthex.
+
+   There is a red hymnal lying here.
+
+> get hymnal
+[ Nave                                                  Score: 55  Moves: 10 ]
+You pick up the red hymnal.
+
+> w
+[ Narthex                                               Score: 55  Moves: 11 ]
+Narthex
+   You are standing in the narthex of the church.  This is where worshipers gather to greet each other before and after services.  From here you have many options:  You may exit the church to the north, go east into the nave of the church, south towards the offices, up the stairs to the balcony or down the stairs to the basement.
+
+   There is a guest register here.
+
+> s
+[ Hall                                                  Score: 55  Moves: 12 ]
+Henry Philips just entered the room, pushing a dust mop ahead of him.
+
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> se
+[ Pastor's Office                                       Score: 55  Moves: 13 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> choose hymnal
+[ Secretary's Office                                    Score: 65  Moves: 14 ]
+You refer to the readings and your sermon for this coming Sunday to see what the theme of the week is going to be.  Using that as a guide, you carefully select a few hymns for the appropriate places during the liturgy. You hope that it is evident to the worshipers that the entire service -- including sermon, readings, hymns and prayers -- revolves around one or two special themes chosen for that week.
+
+You write the list down on a piece of paper and leave it with your secretary to give to the organist when he comes in.
+
+[You received 10 for picking hymns.]
+
+Secretary's Office
+   The secretary keeps her office very orderly -- you could learn a few
+things from her.  Her desk is neat and tidy; the filing cabinets are
+uncluttered; even the coffee pot looks sparkling clean, although you know
+there's coffee inside.  The hall is to the northeast.
+      There is coffee here. (Inside coffee pot)
+
+   Helen Wimpole, the church secretary, is here.
+
+> drop hymnal
+[ Secretary's Office                                    Score: 65  Moves: 15 ]
+You drop the hymnal.
+
+> ne
+[ Hall                                                  Score: 65  Moves: 16 ]
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> se
+[ Pastor's Office                                       Score: 65  Moves: 17 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> call operator
+The telephone is ringing.
+
+   "WHAT IS THE FULL NAME OF THE PERSON YOU WOULD LIKE TO CALL?"
+
+carl mercer
+[ Pastor's Office                                       Score: 65  Moves: 18 ]
+"The number is . . . 555-7628."
+
+You hang up the phone.
+
+> call mercer
+The telephone is ringing.
+
+   WHAT IS HIS PHONE NUMBER?
+
+555-7628
+[ Pastor's Office                                       Score: 65  Moves: 19 ]
+You call up Carl Mercer and ask him if today would be okay for a visit.  He replies, "Sure, stop by anytime after 3 o'clock this afternoon."  You thank him and hang up the phone.
+
+> nw
+[ Hall                                                  Score: 65  Moves: 20 ]
+The telephone is ringing.
+
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> sw
+[ Secretary's Office                                    Score: 65  Moves: 21 ]
+Secretary's Office
+   The secretary keeps her office very orderly -- you could learn a few
+things from her.  Her desk is neat and tidy; the filing cabinets are
+uncluttered; even the coffee pot looks sparkling clean, although you know
+there's coffee inside.  The hall is to the northeast.
+      There is coffee here. (Inside coffee pot)
+
+   There is a red hymnal lying here.
+   Helen Wimpole, the church secretary, is here.
+
+> secretary, get report
+[ Secretary's Office                                    Score: 65  Moves: 22 ]
+"Certainly, Pastor."  She opens up one of the filing cabinets right beside you, pulls out the treasurer's report and hands it to you.
+
+> ne
+[ Hall                                                  Score: 65  Moves: 23 ]
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> e
+[ Sacristy                                              Score: 65  Moves: 24 ]
+Sacristy
+   The sacristy serves a double purpose.  Various items used for worship are stored here: paraments, candles, banners, linens and towels, communion vessels, and a supply of wafers and wine.  Kind ladies of the Altar Guild keep this area neat and clean.  In addition, you come here before worship services to put on your vestments and prepare yourself mentally and spiritually for the responsibility of leading the congregation in worship. A door to the north opens into the chancel, and the hall is to the west.
+
+   There is communion wine here.
+   There are communion wafers here.
+   There is a black robe here.
+
+> get wine
+[ Sacristy                                              Score: 65  Moves: 25 ]
+Henry Philips just entered the room, pushing a dust mop ahead of him.
+
+You find a portable communion set in a cabinet and stock it with both wine and bread.  You're now ready to give communion to those who are unable to come to church for the sacrament.
+
+> ask henry about flashlight
+[ Sacristy                                              Score: 65  Moves: 26 ]
+Henry reaches into his cart and pulls out an electric flashlight for you.  "Here," he says. "Just bring it back when you're done with it."
+
+> w
+[ Hall                                                  Score: 65  Moves: 27 ]
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> n
+[ Narthex                                               Score: 65  Moves: 28 ]
+Narthex
+   You are standing in the narthex of the church.  This is where worshipers gather to greet each other before and after services.  From here you have many options:  You may exit the church to the north, go east into the nave of the church, south towards the offices, up the stairs to the balcony or down the stairs to the basement.
+
+   There is a guest register here.
+
+> u
+[ Balcony                                               Score: 65  Moves: 29 ]
+Balcony
+   You are in the balcony overlooking the nave of the church.  A pipe organ occupies much of the space, and a rope hangs from a hole in the ceiling to one side.  Stairs lead down to the narthex and continue up into darkness.
+
+> u
+[ Belfry                                                Score: 65  Moves: 30 ]
+It is dark. You can't see anything.
+
+> turn on flashlight
+[ Belfry                                                Score: 65  Moves: 31 ]
+The flashlight is now on.
+
+> get ladder
+[ Belfry                                                Score: 65  Moves: 32 ]
+You pick up the wooden ladder.
+
+> d
+[ Balcony                                               Score: 65  Moves: 33 ]
+Balcony
+   You are in the balcony overlooking the nave of the church.  A pipe organ occupies much of the space, and a rope hangs from a hole in the ceiling to one side.  Stairs lead down to the narthex and continue up into darkness.
+
+> d
+[ Narthex                                               Score: 65  Moves: 34 ]
+Narthex
+   You are standing in the narthex of the church.  This is where worshipers gather to greet each other before and after services.  From here you have many options:  You may exit the church to the north, go east into the nave of the church, south towards the offices, up the stairs to the balcony or down the stairs to the basement.
+
+   There is a guest register here.
+
+> d
+[ Church Basement                                       Score: 65  Moves: 35 ]
+Church Basement
+   The florescent lights occasionally flicker as they illuminate the church basement.  It looks pretty nice now that it has been fixed up.  Rows of long tables and folding chairs, used for church functions and potluck dinners, extend across the length of the room.  On the far side of the basement a low bookshelf contains the church library.  The rest of the church is up the stairs.  The tunnel to the school is to the west.
+
+   There is a cassette tape here.
+
+> w
+[ Tunnel                                                Score: 65  Moves: 36 ]
+Tunnel
+   You are walking through the tunnel that connects the church and the school.
+
+> w
+[ Eastern End of School Hall                            Score: 65  Moves: 37 ]
+Eastern End of School Hall
+   You are walking down the hall at the east end of the school.  The principal's office is to the south and a storage closet is to the north. You can go west to the rest of the school or down and east to the tunnel that connects the school to the church.
+
+> n
+[ Storage Closet                                        Score: 65  Moves: 38 ]
+Storage Closet
+   The walls in this tiny room are lined with metal shelves all the way to the ceiling.  It's somewhat dark in here, but you can see well enough thanks to the light from the hallway to the south.
+
+> drop ladder
+[ Storage Closet                                        Score: 65  Moves: 39 ]
+You drop the ladder.
+
+> climb ladder
+[ Standing on top of the ladder                         Score: 65  Moves: 40 ]
+Standing on Top of the Ladder
+   You are standing on top of the ladder in the storage room.  From here you can see what was stored on the top shelf -- not a whole lot.
+
+   There is a toner cartridge for the photocopier here.
+
+> get toner
+[ Standing on top of the ladder                         Score: 65  Moves: 41 ]
+You pick up the toner cartridge.
+
+> d
+[ Storage Closet                                        Score: 65  Moves: 42 ]
+Storage Closet
+   The walls in this tiny room are lined with metal shelves all the way to the ceiling.  It's somewhat dark in here, but you can see well enough thanks to the light from the hallway to the south.
+
+   There is a little wooden ladder here.
+
+> s
+[ Eastern End of School Hall                            Score: 65  Moves: 43 ]
+Eastern End of School Hall
+   You are walking down the hall at the east end of the school.  The principal's office is to the south and a storage closet is to the north. You can go west to the rest of the school or down and east to the tunnel that connects the school to the church.
+
+> s
+[ Principal's Office                                    Score: 65  Moves: 44 ]
+Principal's Office
+   You are standing in the principal's office -- if possible, it's maybe a little messier than your own.  There are stacks of textbooks, permission slips, report cards and much more.  The only thing you don't see is the principal himself.  He's probably busy elsewhere.
+
+   There is a photocopy machine here.
+
+> replace cartridge
+[ Principal's Office                                    Score: 65  Moves: 45 ]
+You take out the empty toner cartridge, dispose of it, and replace it with the new one.  It should work now.
+
+> put report in machine
+[ Principal's Office                                    Score: 65  Moves: 46 ]
+You put the report in the photocopier and make enough copies for everyone on the church council.
+
+> get copies
+[ Principal's Office                                    Score: 65  Moves: 47 ]
+You pick up the report copies.
+
+> give flashlight to henry
+[ Principal's Office                                    Score: 65  Moves: 48 ]
+"I was wondering where you had got to with that flashlight," says Henry.
+
+> n
+[ Eastern End of School Hall                            Score: 65  Moves: 49 ]
+Henry Philips just entered the room, pushing a dust mop ahead of him.
+
+Eastern End of School Hall
+   You are walking down the hall at the east end of the school.  The principal's office is to the south and a storage closet is to the north. You can go west to the rest of the school or down and east to the tunnel that connects the school to the church.
+
+> w
+[ Center Hall                                           Score: 65  Moves: 50 ]
+Center of School Hall
+   You are walking down the hall in the middle of the school.  To the south is a classroom with its door open.  To the north are the front doors which lead outside.
+
+> wait
+I find it hard to believe that you couldn't find something constructive to do right now.  But time is obviously not going quickly enough for you.  How long would you like to wait?
+
+1) Long enough to recite the Greek alphabet twenty times. (5 minutes) 2) As long as I expect my parishioners to listen to my sermon. (20 minutes) 3) The amount of time Peter couldn't watch and pray with Jesus. (1 hour) 4) Never mind.  I'll find something better to do.
+
+Enter a number from 1 to 4: 2
+[ Center Hall                                           Score: 65  Moves: 51 ]
+Time passes...
+
+> wait
+I find it hard to believe that you couldn't find something constructive to do right now.  But time is obviously not going quickly enough for you.  How long would you like to wait?
+
+1) Long enough to recite the Greek alphabet twenty times. (5 minutes) 2) As long as I expect my parishioners to listen to my sermon. (20 minutes) 3) The amount of time Peter couldn't watch and pray with Jesus. (1 hour) 4) Never mind.  I'll find something better to do.
+
+Enter a number from 1 to 4: 2
+[ Center Hall                                           Score: 65  Moves: 52 ]
+Time passes...
+
+> s
+[ Classroom                                             Score: 80  Moves: 53 ]
+You walk into the classroom and find your 8th grade catechism class waiting here for you. You calm the students down and begin class.  After fifty minutes of struggling to keep their attention, you dismiss the students, who quickly get up and go back to their regular classroom.
+
+[You received 15 points for teaching the Catechism Class.]
+
+You are now standing alone in an empty classroom.
+
+Classroom
+   This is your average classroom with a podium and about twenty desks for students.  There is a blackboard with some scribbling on one wall and maps of the Holy Land on the others.  The only exit is through a door to the north.
+
+> time
+[ Classroom                                             Score: 80  Moves: 54 ]
+The time is currently 12:10 A.M.
+
+> n
+[ Center Hall                                           Score: 80  Moves: 55 ]
+Center of School Hall
+   You are walking down the hall in the middle of the school.  To the south is a classroom with its door open.  To the north are the front doors which lead outside.
+
+> n
+[ Front Sidewalk                                        Score: 80  Moves: 56 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> e
+[ Sidewalk in front of parsonage                        Score: 80  Moves: 57 ]
+Sidewalk in Front of Parsonage
+   You are on the sidewalk in front of the parsonage.  To the south is your front yard.  To the east is your driveway.
+
+   There is a mailbox here.
+
+> s
+[ Front Yard                                            Score: 80  Moves: 58 ]
+Front Yard
+   You are in the front yard of your parsonage.  The driveway is to the east and the parsonage lies to the south.
+
+   The grass is embarrassingly long.
+
+> s
+[ Front Porch                                           Score: 80  Moves: 59 ]
+Front Porch
+   You are standing on the front porch of the parsonage. A welcome mat is lying here.
+
+> s
+[ Foyer                                                 Score: 80  Moves: 60 ]
+Foyer
+   You are in the foyer (front hall) of the parsonage.  A staircase leads up to the second floor.  At the south end of the hall you see the living room.  The front door is to the north.
+
+> look
+[ Foyer                                                 Score: 80  Moves: 61 ]
+Foyer
+   You are in the foyer (front hall) of the parsonage.  A staircase leads up to the second floor.  At the south end of the hall you see the living room.  The front door is to the north.
+
+> s
+[ Living Room                                           Score: 80  Moves: 62 ]
+Living Room
+   The living room is unusually quiet during the day while the children are in school.  All the games have been put away and the television has been turned off.  Exits are to the north, south and east.
+
+   There is a television here.
+
+> e
+[ Kitchen                                               Score: 80  Moves: 63 ]
+Kitchen
+   Table and chairs stand in the middle of the kitchen.  The refrigerator is colorfully decorated with artwork generously provided by your children. Your thoughts go to them and your wife and the many happy hours your family spends at this table, playing and praying together.  To the south is the backyard, the garage is to the east, and the rest of the parsonage lies to the west.
+
+   There is a little note here.
+   There is an empty coffee mug here.
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> look
+[ Kitchen                                               Score: 80  Moves: 64 ]
+Kitchen
+   Table and chairs stand in the middle of the kitchen.  The refrigerator is colorfully decorated with artwork generously provided by your children. Your thoughts go to them and your wife and the many happy hours your family spends at this table, playing and praying together.  To the south is the backyard, the garage is to the east, and the rest of the parsonage lies to the west.
+
+   There is a little note here.
+   There is an empty coffee mug here.
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> open fridge
+[ Kitchen                                               Score: 80  Moves: 65 ]
+You have opened the fridge.
+Inside, you see the following:
+   Yesterday's leftovers are here. (Inside kitchen refrigerator)
+
+> get leftovers
+[ Kitchen                                               Score: 80  Moves: 66 ]
+You pick up the yesterday's leftovers.
+
+> get mug
+[ Kitchen                                               Score: 80  Moves: 67 ]
+You pick up the coffee mug.
+
+> drop report
+[ Kitchen                                               Score: 80  Moves: 68 ]
+You drop the report.
+
+> read note
+[ Kitchen                                               Score: 80  Moves: 69 ]
+            * * * * * * * * * * * * * * * * * * * * * * *
+            *                                           *
+            *   Honey,                                  *
+            *                                           *
+            *      I've gone shopping with my mother.   *
+            *   I won't be back until just before       *
+            *   supper around 6 tonight.                *
+            *      Could you do me a favor and take     *
+            *   your robe and your suit to the dry      *
+            *   cleaners?  Thanks.                      *
+            *                            Love,          *
+            *                            Your wife      *
+            *                                           *
+            *  PS- Don't forget what day it is today.   *
+            *                                           *
+            * * * * * * * * * * * * * * * * * * * * * * *
+
+> w
+[ Living Room                                           Score: 80  Moves: 70 ]
+Living Room
+   The living room is unusually quiet during the day while the children are in school.  All the games have been put away and the television has been turned off.  Exits are to the north, south and east.
+
+   There is a television here.
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> n
+[ Foyer                                                 Score: 80  Moves: 71 ]
+Foyer
+   You are in the foyer (front hall) of the parsonage.  A staircase leads up to the second floor.  At the south end of the hall you see the living room.  The front door is to the north.
+
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> u
+[ Upstairs Landing                                      Score: 80  Moves: 72 ]
+Upstairs Landing
+   The upstairs landing gives you a few choices.  There are rooms in all four compass directions, and stairs leading back down.
+
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> e
+[ Bathroom                                              Score: 80  Moves: 73 ]
+Bathroom
+   You are in the bathroom.  The hall is to the west. There is a key here. There is a mirror on the wall. Viking, the family dog, is here wagging his tail expectantly.
+
+> look
+[ Bathroom                                              Score: 80  Moves: 74 ]
+Bathroom
+   You are in the bathroom.  The hall is to the west. There is a key here. There is a mirror on the wall. Viking, the family dog, is here wagging his tail expectantly.
+
+> get minivan key
+[ Bathroom                                              Score: 80  Moves: 75 ]
+You pick up the minivan key.
+
+> w
+[ Upstairs Landing                                      Score: 80  Moves: 76 ]
+Upstairs Landing
+   The upstairs landing gives you a few choices.  There are rooms in all four compass directions, and stairs leading back down.
+
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> n
+[ Master Bedroom                                        Score: 80  Moves: 77 ]
+Master Bedroom
+   The parsonage's master bedroom is modestly decorated and contains a bed, a dresser and a closet.  The upstairs landing is to the south.
+
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> open closet
+[ Master Bedroom                                        Score: 80  Moves: 78 ]
+You have opened the closet.
+Inside, you see the following:
+   There is a wrinkled suit here. (Inside bedroom closet)
+
+> get suit
+[ Master Bedroom                                        Score: 80  Moves: 79 ]
+You pick up the wrinkled suit.
+
+> examine suit
+[ Master Bedroom                                        Score: 80  Moves: 80 ]
+Good thing you checked!
+
+   identification badge
+
+> s
+[ Upstairs Landing                                      Score: 80  Moves: 81 ]
+Upstairs Landing
+   The upstairs landing gives you a few choices.  There are rooms in all four compass directions, and stairs leading back down.
+
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> s
+[ Boys' Bedroom                                         Score: 80  Moves: 82 ]
+Boys' Bedroom
+   The boys keep their bedroom relatively clean.  Almost all of the toys have been put away in the box in the corner.  The hall is to the north.
+
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> examine box
+[ Boys' Bedroom                                         Score: 80  Moves: 83 ]
+After a short search through the box of toys, you find a plastic bone which appears to be a dog's chew toy.
+
+> get toy
+[ Boys' Bedroom                                         Score: 80  Moves: 84 ]
+You pick up the dog toy.
+
+> get badge
+[ Boys' Bedroom                                         Score: 80  Moves: 85 ]
+You pick up the identification badge.
+
+> n
+[ Upstairs Landing                                      Score: 80  Moves: 86 ]
+Upstairs Landing
+   The upstairs landing gives you a few choices.  There are rooms in all four compass directions, and stairs leading back down.
+
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> d
+[ Foyer                                                 Score: 80  Moves: 87 ]
+Foyer
+   You are in the foyer (front hall) of the parsonage.  A staircase leads up to the second floor.  At the south end of the hall you see the living room.  The front door is to the north.
+
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> n
+[ Front Porch                                           Score: 80  Moves: 88 ]
+Front Porch
+   You are standing on the front porch of the parsonage. A welcome mat is lying here. Viking, the family dog, is here wagging his tail expectantly.
+
+> n
+[ Front Yard                                            Score: 80  Moves: 89 ]
+Front Yard
+   You are in the front yard of your parsonage.  The driveway is to the east and the parsonage lies to the south.
+
+   The grass is embarrassingly long.
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> n
+[ Sidewalk in front of parsonage                        Score: 80  Moves: 90 ]
+Sidewalk in Front of Parsonage
+   You are on the sidewalk in front of the parsonage.  To the south is your front yard.  To the east is your driveway.
+
+   There is a mailbox here.
+   Viking, the family dog, is here wagging his tail expectantly.
+
+> give toy to dog
+[ Sidewalk in front of parsonage                        Score: 80  Moves: 91 ]
+Viking leaps up and catches the toy in mid-air as you toss it in his direction.  He settles down to chew on the toy bone, forgetting all about following you.
+
+> look
+[ Sidewalk in front of parsonage                        Score: 80  Moves: 92 ]
+Sidewalk in Front of Parsonage
+   You are on the sidewalk in front of the parsonage.  To the south is your front yard.  To the east is your driveway.
+
+   There is a mailbox here.
+   Viking is here, contentedly chewing on his favorite toy bone.
+
+> w
+[ Front Sidewalk                                        Score: 80  Moves: 93 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> se
+[ Narthex                                               Score: 80  Moves: 94 ]
+Narthex
+   You are standing in the narthex of the church.  This is where worshipers gather to greet each other before and after services.  From here you have many options:  You may exit the church to the north, go east into the nave of the church, south towards the offices, up the stairs to the balcony or down the stairs to the basement.
+
+   There is a guest register here.
+
+> d
+[ Church Basement                                       Score: 80  Moves: 95 ]
+Henry Philips just entered the room, pushing a dust mop ahead of him.
+
+Church Basement
+   The florescent lights occasionally flicker as they illuminate the church basement.  It looks pretty nice now that it has been fixed up.  Rows of long tables and folding chairs, used for church functions and potluck dinners, extend across the length of the room.  On the far side of the basement a low bookshelf contains the church library.  The rest of the church is up the stairs.  The tunnel to the school is to the west.
+
+   There is a cassette tape here.
+
+> drop copies
+[ Church Basement                                       Score: 80  Moves: 96 ]
+You drop the copies.
+
+> u
+[ Narthex                                               Score: 80  Moves: 97 ]
+Narthex
+   You are standing in the narthex of the church.  This is where worshipers gather to greet each other before and after services.  From here you have many options:  You may exit the church to the north, go east into the nave of the church, south towards the offices, up the stairs to the balcony or down the stairs to the basement.
+
+   There is a guest register here.
+   The custodian, Henry Philips, is working here.
+
+> s
+[ Hall                                                  Score: 80  Moves: 98 ]
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> e
+[ Sacristy                                              Score: 80  Moves: 99 ]
+Sacristy
+   The sacristy serves a double purpose.  Various items used for worship are stored here: paraments, candles, banners, linens and towels, communion vessels, and a supply of wafers and wine.  Kind ladies of the Altar Guild keep this area neat and clean.  In addition, you come here before worship services to put on your vestments and prepare yourself mentally and spiritually for the responsibility of leading the congregation in worship. A door to the north opens into the chancel, and the hall is to the west.
+
+   There is communion wine here.
+   There are communion wafers here.
+   There is a black robe here.
+
+> get robe
+[ Sacristy                                             Score: 80  Moves: 100 ]
+You pick up the black robe.
+
+> w
+[ Hall                                                 Score: 80  Moves: 101 ]
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> sw
+[ Secretary's Office                                   Score: 80  Moves: 102 ]
+Secretary's Office
+   The secretary keeps her office very orderly -- you could learn a few
+things from her.  Her desk is neat and tidy; the filing cabinets are
+uncluttered; even the coffee pot looks sparkling clean, although you know
+there's coffee inside.  The hall is to the northeast.
+      There is coffee here. (Inside coffee pot)
+
+   There is a red hymnal lying here.
+   Helen Wimpole, the church secretary, is here.
+
+> put coffee
+[ Secretary's Office                                   Score: 80  Moves: 103 ]
+You pour some of the hot coffee into your mug.
+
+> ne
+[ Hall                                                 Score: 80  Moves: 104 ]
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> n
+[ Narthex                                              Score: 80  Moves: 105 ]
+Narthex
+   You are standing in the narthex of the church.  This is where worshipers gather to greet each other before and after services.  From here you have many options:  You may exit the church to the north, go east into the nave of the church, south towards the offices, up the stairs to the balcony or down the stairs to the basement.
+
+   There is a guest register here.
+   The custodian, Henry Philips, is working here.
+
+> n
+[ Front Sidewalk                                       Score: 80  Moves: 106 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> e
+[ Sidewalk in front of parsonage                       Score: 80  Moves: 107 ]
+Sidewalk in Front of Parsonage
+   You are on the sidewalk in front of the parsonage.  To the south is your front yard.  To the east is your driveway.
+
+   There is a mailbox here.
+   Viking is here, contentedly chewing on his favorite toy bone.
+
+> e
+[ Driveway                                             Score: 80  Moves: 108 ]
+Driveway
+   You are standing on the driveway to the north of the garage.
+
+> s
+[ Garage                                               Score: 80  Moves: 109 ]
+Garage
+   The walls of the garage contain various tools (mostly unused) along with the usual miscellaneous items that a family tends to collect over the years.  Most of the space is taken up, however, by the family minivan.  The driveway is to the north and a door into the house is to the west.
+
+   The family minivan is here.
+   There is a lawn mower here.
+
+> unlock minivan
+[ Garage                                               Score: 80  Moves: 110 ]
+You unlock the minivan with the proper key.
+
+> in
+[ Family Minivan                                       Score: 80  Moves: 111 ]
+Family Minivan
+   Where do you want to go?
+
+> go to the cleaners
+[ Family Minivan                                       Score: 90  Moves: 112 ]
+You drive to the cleaners and drop off your robe and suit to be cleaned.
+
+[You received 5 points for each item delivered to the dry cleaners.]
+
+Family Minivan
+   Where do you want to go?
+
+> go to the parsonage
+[ Garage                                               Score: 90  Moves: 113 ]
+Before you know it, you're at your destination.
+
+Garage
+   The walls of the garage contain various tools (mostly unused) along with the usual miscellaneous items that a family tends to collect over the years.  Most of the space is taken up, however, by the family minivan.  The driveway is to the north and a door into the house is to the west.
+
+   The family minivan is here.
+   There is a lawn mower here.
+
+> w
+[ Kitchen                                              Score: 90  Moves: 114 ]
+Kitchen
+   Table and chairs stand in the middle of the kitchen.  The refrigerator is colorfully decorated with artwork generously provided by your children. Your thoughts go to them and your wife and the many happy hours your family spends at this table, playing and praying together.  To the south is the backyard, the garage is to the east, and the rest of the parsonage lies to the west.
+
+   There is a little note here.
+   The treasurer's report is here.
+
+> s
+[ Backyard                                             Score: 90  Moves: 115 ]
+Backyard
+   The backyard of the parsonage is surrounded by a wooden fence.  Here you have spent countless hours playing games with your children, making hamburgers and steaks on the grill while Viking watched hungrily from his dog house, and just relaxing in the shade of the large elm tree.
+
+   There is a small stick here.
+
+> examine house
+[ Backyard                                             Score: 90  Moves: 116 ]
+The dog house is your first (and probably last) carpentry project.  It may
+be a little uneven and full of holes, but Viking usually ends up sleeping
+in the boys' bedroom anyway.
+Which contains:
+   There is a slightly chewed-up leather wallet here. (Inside dog house)
+
+Surprisingly, you find an old, beat-up wallet lying in here.
+
+> open wallet
+[ Backyard                                             Score: 90  Moves: 117 ]
+You have opened the wallet.
+Inside, you see the following:
+   There is a ten-dollar bill here.
+
+> get bill
+[ Backyard                                             Score: 90  Moves: 118 ]
+You pick up the ten-dollar bill.
+
+> n
+[ Kitchen                                              Score: 90  Moves: 119 ]
+Kitchen
+   Table and chairs stand in the middle of the kitchen.  The refrigerator is colorfully decorated with artwork generously provided by your children. Your thoughts go to them and your wife and the many happy hours your family spends at this table, playing and praying together.  To the south is the backyard, the garage is to the east, and the rest of the parsonage lies to the west.
+
+   There is a little note here.
+   The treasurer's report is here.
+
+> e
+[ Garage                                               Score: 90  Moves: 120 ]
+Garage
+   The walls of the garage contain various tools (mostly unused) along with the usual miscellaneous items that a family tends to collect over the years.  Most of the space is taken up, however, by the family minivan.  The driveway is to the north and a door into the house is to the west.
+
+   The family minivan is here.
+   There is a lawn mower here.
+
+> mow grass
+[ Garage                                               Score: 95  Moves: 121 ]
+You quickly change into some old jeans and tennis shoes so as not to get your good clothes full of grass stains.  It takes maybe half an hour to finish the whole yard, but it sure looks much better.  You have more to do today, so you put your good clothes back on and come back down to the garage.
+
+[You received 5 points for mowing the lawn.]
+
+> in
+[ Family Minivan                                       Score: 95  Moves: 122 ]
+Family Minivan
+   Where do you want to go?
+
+> go to kowalski
+[ Lois Kowalski's Front Porch                          Score: 95  Moves: 123 ]
+Before you know it, you're at your destination.
+
+Lois Kowalski's Front Porch
+   While standing on the front porch and looking through the window, you can see Lois sitting in her rocking chair, talking to her cat.  The family minivan is on the driveway to the north.
+
+   There is a door bell here.
+
+> push bell
+[ Lois Kowalski's Front Porch                          Score: 95  Moves: 124 ]
+You hear the bell ring inside the house, but nothing happens.
+
+> push bell
+[ Lois Kowalski's Living Room                          Score: 95  Moves: 125 ]
+You hear the bell ring inside the house, but nothing happens -- at first. You are just about to turn around and go home when the door finally opens.
+
+Lois Kowalski appears in the doorway and says, "Oh, hello, Pastor!  I didn't hear the bell ring, but Chester here just kept ascratchin' at the door, and I figured somebody was comin' to visit.  But I shoulda remembered you always come on Tuesdays, don't you?  I thought today was Thursday because I generally see the doctor on every third Wednesday, but this week I went in early because his office called me up on the telephone and asked if it was all right if I changed to Monday.  Well, at first I didn't know what to say, 'cause Ruth always comes to pick me up for my appointments on Thursdays -- You remember Ruth, don't you? She's the lady who makes that delicious lemon meringue pie for the church picnics -- well, anyway, she said that Monday was just fine for her since her cousin was comin' from out of town later this week, and this way she'd have more time to spend with her on Thursday.  But where are my manners?  Come in, come in."
+
+You slowly follow Lois inside and make yourself comfortable for what could be a long visit.
+
+Lois Kowalski's Living Room
+   Lois Kowalski's living room smells of a cat which you can't see here now, but has left a thin layer of hair over all the furniture.  Mrs. Kowalski herself is sitting in her favorite rocking chair with a walker just within reach.
+
+A monthly calendar is hanging on the wall. Lois Kowalski is rocking quietly in her chair.
+
+> read bible
+[ Lois Kowalski's Living Room                         Score: 115  Moves: 126 ]
+You direct her attention to Romans 12:12, "Be joyful in hope, patient in affliction, faithful in prayer."
+
+Sometimes, when a Christian is unable to get out of the house, it is difficult to know what to do.  The Christian may become frustrated with not being able to participate in the life of the church, or may not know what God expects of them.  This verse speaks to every Christian, but the elderly may gain from it even more than others.  The older Christian's thoughts naturally turn more and more towards the eternal reward which is waiting in heaven.  For this reason they can "be joyful in hope."  This truth is also the very motivation for any Christian to be "patient in affliction" -- everything on earth pales in comparison to what lies in our future. Finally, when a Christian feels that he can no longer be active in the church, God reminds us to take advantage of the opportunity we have as his children to bring everything to him in prayer.  The faithful prayers of Christians support the church as much as anything else we do.
+
+[You received 20 points for your devotion with Lois Kowalski.]
+
+> pray
+[ Lois Kowalski's Living Room                         Score: 125  Moves: 127 ]
+You pray with Mrs. Kowalski, "Lord of Heaven, Creator of Earth, only you know the length of our stay on this world.  Give us the strength to live out all of our days as your faithful servants.  Day by day, renew the joy in our hearts with your precious gospel, so that we may patiently endure the crosses of this world and finally reach our heavenly goal.  As always we bring this petition to you in the name of our Lord Jesus.  Amen."
+
+[You received 10 points for praying with Lois Kowalski.]
+
+> give set to lois
+[ Lois Kowalski's Living Room                         Score: 150  Moves: 128 ]
+You begin with the words of institution, "Our Lord Jesus Christ, on the night he was betrayed, took bread; and when he had given thanks, he broke it and gave it to his disciples, saying, 'Take and eat; this is my body, which is given for you.  Do this in remembrance of me.'  Then he took the cup, gave thanks, and gave it to them, saying, 'Drink from it, all of you; this is my blood of the new covenant, which is poured out for you for the forgiveness of sins.  Do this, whenever you drink it, in remembrance of me.'"  These words remind us that Christ himself gave us this sacrament, and also they remind us of the true significance of Holy Communion.
+
+You then give a wafer of bread and a sip of wine, while saying, "Take and eat, this is the true body of our Lord Jesus, given for you," and then, "Take and drink, this is the true blood of our Lord Jesus, shed for your sins."
+
+Finally you say, "May the body and blood of our Lord and Savior strengthen and preserve you in the true faith unto life everlasting.  Amen."  As you finish, you make the sign of the cross -- one last reminder of the source of the blessings received through the sacrament.
+
+[You received 25 points for giving communion.]
+
+> ask lois about recorder
+[ Lois Kowalski's Living Room                         Score: 150  Moves: 129 ]
+You ask Mrs. Kowalski about the tape recorder that she had borrowed from the church.
+
+She replies, "Oh yes, I was meaning to ask you to return it for me.  My grandson bought one for me for my birthday, bless his heart.  You know, he must have scrimped and saved his money from that paper route of his for months and months just to get this tape recorder for his Grandma.  What a nice boy!  And so handsome, too.  See, there's his picture -- right next to the picture of his aunt Dora.  That one was taken at her confirmation -- oh, it must be thirty years ago now.  That was back when Pastor Hausmann was pastor here at St. Paul's.  He was a wonderful preacher -- almost as good as you, Pastor.  But that reminds me, you asked about the tape recorder, didn't you?"  Mrs. Kowalski pulls a tape recorder out a drawer and hands it to you.
+
+> tell kowalski
+[ Lois Kowalski's Living Room                         Score: 160  Moves: 130 ]
+You and Mrs. Kowalski just sit and chat for a while.  She has many stories to share, some more interesting than others -- and some that you've heard her tell you more often the others.  But you know that she really appreciates having company, even when you just sit and listen while she talks.
+
+[You received 10 points just for listening to Lois Kowalski.]
+
+> tell kowalski
+[ Lois Kowalski's Living Room                         Score: 170  Moves: 131 ]
+You and Mrs. Kowalski just sit and chat for a while.  She has many stories to share, some more interesting than others -- and some that you've heard her tell you more often the others.  But you know that she really appreciates having company, even when you just sit and listen while she talks.
+
+[You received 10 points just for listening to Lois Kowalski.]
+
+> score
+Your score is 170 (out of 500 possible). You have visited 33 locations (out of 57 in the game)
+
+> out
+[ Family Minivan                                      Score: 170  Moves: 132 ]
+As you get up to leave, Mrs. Kowalski says, "Just one minute, Pastor, I got something for you."  She slowly makes her way to the kitchen, and after five minutes of banging cupboards and rustling paper she returns with a small package.  As she hands it to you she explains, "It's banana bread.  I made it this morning just for you and your family.  When you visited me last time you mentioned how your wife, the dear thing -- how is she doing anyway? -- used to rave about my zucchini bread whenever I baked some for Ladies Aid meetings.
+
+"Well, I called Ruth to pick up some zucchini for me from the market, but she said her bridge club was coming over and asked if it could wait until tomorrow.  I told her I supposed it would have to wait, but Pastor's wife was really going to be disappointed that I didn't make zucchini bread for her like I was planning to.
+
+"But then I remembered that Joyce told me that your wife told her that she wished she had a copy of the recipe for my banana bread.  I happened to have some bananas here so I decided to skip the zucchinis.  But I almost forgot, I'll give you a copy of that recipe for your wife."
+
+You tell her that it isn't necessary, that you could pick it up next time you visit, but Mrs. Kowalski insists.  She spends another five minutes in the kitchen rummaging through drawers and running into furniture with her walker.  At last she brings you the recipe and you take it and the banana bread with you out the front door.
+
+Family Minivan
+   Where do you want to go?
+
+> go to mercer
+[ Carl Mercer's Dining Room                           Score: 170  Moves: 133 ]
+Before you know it, you're at your destination.
+
+Carl Mercer greets you at the door and invites you inside.
+
+Carl Mercer's Dining Room
+   You are at the table in Carl Mercer's dining room.  Mr. Mercer is seated opposite you.
+
+   Carl Mercer is here -- he seems a bit distracted by the television.
+
+> turn off television
+[ Carl Mercer's Dining Room                           Score: 170  Moves: 134 ]
+You politely ask Carl to turn off his television for a little while.  When he comes back to the table, he is no longer distracted and is ready to give you his full attention.
+
+> give pamphlet to carl
+[ Carl Mercer's Dining Room                           Score: 205  Moves: 135 ]
+In his letter to the Romans, Paul quotes some Old Testament passages, "There is no one righteous, not even one; there is no one who understands, no one who seeks God.  All have turned away, they have together become worthless; there is no one who does good, not even one."  And yet Jesus says in his Sermon on the Mount, "Be perfect, as your heavenly Father is perfect."  God requires that we never do anything bad, and yet he says that nobody ever does anything good.  And what makes our position worse is the fact that God's holiness requires him to punish all sin.
+
+Carl interrupts you at this point and asks, "Then how is it that we are supposed to get to heaven?"
+
+You reply by telling him that the jailor at Philippi asked pretty much the same question: "What must I do to be saved?"  The answer he was given was, "Believe in the Lord Jesus and you will be saved."  So the solution lies with Christ.  In the same chapter as the one quoted above from Romans, Paul wrote that "all have sinned and fall short of the glory of God," but he goes on to say that all "are justified freely by his grace through the redemption that came by Christ Jesus."  Even though we justly deserve punishment, God, the Supreme Judge, has declared us to be free of any guilt.  He could do this because, as John tells us, "the blood of Jesus purifies us from all sin."  These verses, and many more like them in the Bible, explain that through Jesus' death on the cross, our sins have been paid for.
+
+Again you pause while Carl astutely notices, "But we still aren't perfect. I mean, I know I'm not.  What about God's demand for perfection?"
+
+You tell him that he's absolutely correct.  This is the other half of the Great Exchange which God carried out for us.  Jesus not only suffered and died in our place, he also was our perfect substitute in life.  As the Son of God, Jesus was able to do what no other man could do -- he perfectly kept all the laws of God.  And so a switch takes place: we are credited for his perfection and he is punished for our wickedness.
+
+"So what's left for me to do?" asks Carl.
+
+Everything that is necessary for your salvation has been taken care of by God, you tell him.  God freely gives all these things -- as well as the ability to believe that it's true.
+
+"This almost sounds too good to be true," responds Carl.  "I think I'm going to have to think about this a while."
+
+[You received 30 points for sharing God's Word with Carl Mercer.]
+
+You tell Carl that he can keep this pamphlet to look over by himself later. He thanks you and accepts your offer.
+
+[You received 5 points for giving the pamphlet to Carl Mercer.]
+
+> pray
+[ Carl Mercer's Dining Room                           Score: 215  Moves: 136 ]
+You silently ask God to send his Holy Spirit to work through the word that you share with this man.  "Please, God, bring this man to know and believe that Jesus died to forgive his sins too."
+
+[You received 10 points for praying for Carl Mercer.]
+
+> out
+[ Family Minivan                                      Score: 225  Moves: 137 ]
+On your way out, Carl shakes your hand and thanks you for your visit and for your time.  You repeat your promise that you are more than willing to talk with him at any time.
+
+You walk to the van with a smile on your face, and a wonderful feeling in your heart.  You offer a silent prayer to God, asking him to send his Spirit to work through the word that you just shared with Mr. Mercer and to bring this man to faith in his Savior.
+
+[I think that whole encounter was worth another 10 points.]
+
+Family Minivan
+   Where do you want to go?
+
+> score
+Your score is 225 (out of 500 possible). You have visited 34 locations (out of 57 in the game)
+
+> time
+[ Family Minivan                                      Score: 225  Moves: 138 ]
+The time is currently 4:13 P.M.
+
+> go to hospital
+[ Hospital Parking Lot                                Score: 225  Moves: 139 ]
+Before you know it, you're at your destination.
+
+Hospital Parking Lot
+   You are standing in the hospital parking lot next to your van.  The hospital entrance is to the north.
+
+> n
+[ Hospital Lobby                                      Score: 225  Moves: 140 ]
+Hospital Lobby
+   The lobby of the hospital is alive with activity.  Various people are walking through: doctors and nurses are going about their business, and others obviously are coming to visit family and friends.  A receptionist is standing behind a desk.  To the north is an elevator, to the west is the hospital gift shop, and to the south is the exit to the parking lot.
+
+   The lobby receptionist is here.
+
+> w
+[ Gift Shop                                           Score: 225  Moves: 141 ]
+Gift Shop
+   Every available space is filled with flowers, balloons and overpriced knick-knacks in the hospital gift shop.  The lobby is to the east.
+
+There is a beautiful bouquet of flowers on display here. The gift shop cashier is standing behind the counter, smiling at you.
+
+> buy bouquet
+[ Gift Shop                                           Score: 225  Moves: 142 ]
+The cashier hands you the bouquet and five dollars in change.  She smiles and says, "Have a nice day!"
+
+> e
+[ Hospital Lobby                                      Score: 225  Moves: 143 ]
+Hospital Lobby
+   The lobby of the hospital is alive with activity.  Various people are walking through: doctors and nurses are going about their business, and others obviously are coming to visit family and friends.  A receptionist is standing behind a desk.  To the north is an elevator, to the west is the hospital gift shop, and to the south is the exit to the parking lot.
+
+   The lobby receptionist is here.
+
+> s
+[ Hospital Parking Lot                                Score: 225  Moves: 144 ]
+Hospital Parking Lot
+   You are standing in the hospital parking lot next to your van.  The hospital entrance is to the north.
+
+> in
+[ Family Minivan                                      Score: 225  Moves: 145 ]
+Family Minivan
+   Where do you want to go?
+
+> go to church
+[ Garage                                              Score: 225  Moves: 146 ]
+Before you know it, you're at your destination.
+
+Garage
+   The walls of the garage contain various tools (mostly unused) along with the usual miscellaneous items that a family tends to collect over the years.  Most of the space is taken up, however, by the family minivan.  The driveway is to the north and a door into the house is to the west.
+
+   The family minivan is here.
+   There is a lawn mower here.
+
+> n
+[ Driveway                                            Score: 225  Moves: 147 ]
+Driveway
+   You are standing on the driveway to the north of the garage.
+
+> nw
+[ Sidewalk in front of parsonage                      Score: 225  Moves: 148 ]
+Sidewalk in Front of Parsonage
+   You are on the sidewalk in front of the parsonage.  To the south is your front yard.  To the east is your driveway.
+
+   There is a mailbox here.
+   Viking is here, contentedly chewing on his favorite toy bone.
+
+> w
+[ Front Sidewalk                                      Score: 225  Moves: 149 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> se
+[ Narthex                                             Score: 225  Moves: 150 ]
+Narthex
+   You are standing in the narthex of the church.  This is where worshipers gather to greet each other before and after services.  From here you have many options:  You may exit the church to the north, go east into the nave of the church, south towards the offices, up the stairs to the balcony or down the stairs to the basement.
+
+   There is a guest register here.
+
+> s
+[ Hall                                                Score: 225  Moves: 151 ]
+Henry Philips just entered the room, pushing a dust mop ahead of him.
+
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> sw
+[ Secretary's Office                                  Score: 225  Moves: 152 ]
+Henry Philips just entered the room, pushing a dust mop ahead of him.
+
+Secretary's Office
+   The secretary keeps her office very orderly -- you could learn a few
+things from her.  Her desk is neat and tidy; the filing cabinets are
+uncluttered; even the coffee pot looks sparkling clean, although you know
+there's coffee inside.  The hall is to the northeast.
+      There is coffee here. (Inside coffee pot)
+
+   There is a red hymnal lying here.
+   Helen Wimpole, the church secretary, is here.
+
+> give bouquet to secretary
+[ Secretary's Office                                  Score: 240  Moves: 153 ]
+You've never seen Helen's face light up as much as it does the moment you hand her the bouquet of flowers.  "How kind of you to remember me on Secretary's Day," she says.  "Thank you so much!"  You've just made her day.
+
+She takes the bouquet and puts it in a prominent spot for everyone to see.
+
+[You received 15 points for giving the flowers to a special someone.]
+
+> drink coffee
+[ Secretary's Office                                  Score: 240  Moves: 154 ]
+You take a sip of the coffee.  It's so good, and so refreshing, that you quickly finish the whole cup.
+
+> ne
+[ Hall                                                Score: 240  Moves: 155 ]
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+   The custodian, Henry Philips, is working here.
+
+> n
+[ Narthex                                             Score: 240  Moves: 156 ]
+Mr. Philips warns you gruffly, "Watch where you step.  I just washed those floors."
+
+Narthex
+   You are standing in the narthex of the church.  This is where worshipers gather to greet each other before and after services.  From here you have many options:  You may exit the church to the north, go east into the nave of the church, south towards the offices, up the stairs to the balcony or down the stairs to the basement.
+
+   There is a guest register here.
+
+> n
+[ Front Sidewalk                                      Score: 240  Moves: 157 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> e
+[ Sidewalk in front of parsonage                      Score: 240  Moves: 158 ]
+Sidewalk in Front of Parsonage
+   You are on the sidewalk in front of the parsonage.  To the south is your front yard.  To the east is your driveway.
+
+   There is a mailbox here.
+   Viking is here, contentedly chewing on his favorite toy bone.
+
+> e
+[ Driveway                                            Score: 240  Moves: 159 ]
+Driveway
+   You are standing on the driveway to the north of the garage.
+
+> s
+[ Garage                                              Score: 240  Moves: 160 ]
+Garage
+   The walls of the garage contain various tools (mostly unused) along with the usual miscellaneous items that a family tends to collect over the years.  Most of the space is taken up, however, by the family minivan.  The driveway is to the north and a door into the house is to the west.
+
+   The family minivan is here.
+   There is a lawn mower here.
+
+> in
+[ Family Minivan                                      Score: 240  Moves: 161 ]
+Family Minivan
+   Where do you want to go?
+
+> go to hospital
+[ Hospital Parking Lot                                Score: 240  Moves: 162 ]
+Before you know it, you're at your destination.
+
+Hospital Parking Lot
+   You are standing in the hospital parking lot next to your van.  The hospital entrance is to the north.
+
+> n
+[ Hospital Lobby                                      Score: 240  Moves: 163 ]
+Hospital Lobby
+   The lobby of the hospital is alive with activity.  Various people are walking through: doctors and nurses are going about their business, and others obviously are coming to visit family and friends.  A receptionist is standing behind a desk.  To the north is an elevator, to the west is the hospital gift shop, and to the south is the exit to the parking lot.
+
+   The lobby receptionist is here.
+
+> n
+[ Elevator                                            Score: 240  Moves: 164 ]
+Elevator
+   The elevator has buttons for all three floors.
+
+> push 2
+[ Second Floor Lobby                                  Score: 240  Moves: 165 ]
+The Elevator glides to floor 2 and you exit.
+
+Second Floor Lobby
+   A sign on the wall here tells you that you are in the second floor lobby and that the Intensive Care Ward is to the east.  Hallways run both east and west. The elevator is to the north.
+
+> look
+[ Second Floor Lobby                                  Score: 240  Moves: 166 ]
+Second Floor Lobby
+   A sign on the wall here tells you that you are in the second floor lobby and that the Intensive Care Ward is to the east.  Hallways run both east and west. The elevator is to the north.
+
+> s
+[ Second Floor Lobby                                  Score: 240  Moves: 167 ]
+You can't go that way.
+
+> e
+[ Entrance to Intensive Care                          Score: 240  Moves: 168 ]
+Entrance to Intensive Care
+   You are at the entrance to the Intensive Care Ward.  The elevator is back to the west.
+
+   There is a hospital guard sitting here behind a desk.
+
+> show badge
+[ Patient's Room                                      Score: 240  Moves: 169 ]
+The guard nods his head, "Very good. You can go in."
+
+You ask at the desk for George Wilson's room number, and a nurse takes you in to see him.
+
+Patient's Room
+   You are in one of the rooms in the Intensive Care Ward. George Wilson is lying here in bed. There is another patient on the other side of a dividing curtain.
+
+> read bible
+[ Patient's Room                                      Score: 260  Moves: 170 ]
+A nurse walks into the room.
+
+You read to George Wilson from Psalm 27, "Wait for the Lord; be strong and take heart and wait for the Lord."  The Lord has promised to bless his people, but he does not always bless us in ways that are immediately obvious.  When we are suffering with some problem or pain, we need to remember that even through that difficulty God will bring some good result. The psalmist asks us to be patient and to be sure that the Lord WILL grant a solution to whatever problem we are facing.  We hope and pray that God blesses us with good health, but we also need to prepare ourselves for whatever he decides to give us.
+
+[You received 20 points for your devotion with George Wilson.]
+
+> pray
+[ Patient's Room                                      Score: 270  Moves: 171 ]
+You pray with George Wilson, "Heavenly Father, your patience and mercy are beyond our understanding.  You loved us even when we were your enemies. Your Son died for mankind, even though mankind was more than willing to kill him. Help us to learn from your patience, so that we are ready to walk the path you show us, no matter how dark it may appear at first. Strengthen our faith in you, and keep us from questioning and doubting your love for us.  We confidently approach your throne to ask this as those who have been bought with the blood of your Son.  Amen."
+
+[You received 10 points for praying with George Wilson.]
+
+> give set to george
+[ Patient's Room                                      Score: 295  Moves: 172 ]
+You begin with the words of institution, "Our Lord Jesus Christ, on the night he was betrayed, took bread; and when he had given thanks, he broke it and gave it to his disciples, saying, 'Take and eat; this is my body, which is given for you.  Do this in remembrance of me.'  Then he took the cup, gave thanks, and gave it to them, saying, 'Drink from it, all of you; this is my blood of the new covenant, which is poured out for you for the forgiveness of sins.  Do this, whenever you drink it, in remembrance of me.'"  These words remind us that Christ himself gave us this sacrament, and also they remind us of the true significance of Holy Communion.
+
+You then give a wafer of bread and a sip of wine, while saying, "Take and eat, this is the true body of our Lord Jesus, given for you," and then, "Take and drink, this is the true blood of our Lord Jesus, shed for your sins."
+
+Finally you say, "May the body and blood of our Lord and Savior strengthen and preserve you in the true faith unto life everlasting.  Amen."  As you finish, you make the sign of the cross -- one last reminder of the source of the blessings received through the sacrament.
+
+[You received 25 points for giving communion.]
+
+> give recorder to george
+[ Patient's Room                                      Score: 315  Moves: 173 ]
+George isn't feeling all that well right now, but he smiles his thanks to you as you leave the tape recorder next to his bed.
+
+[You received 20 points for delivering the tape recorder to George Wilson.]
+
+> tell roommate
+[ Patient's Room                                      Score: 330  Moves: 174 ]
+The man seems almost surprised to hear someone talking to him.  After chatting briefly with the man, you notice that his face brightens considerably.  After five minutes the man begins to fall asleep as a result of some medication he's taking, but not before he asks you to come and visit him again soon.
+
+[You received 15 points for talking with George Wilson's roommate.]
+
+> score
+Your score is 330 (out of 500 possible). You have visited 41 locations (out of 57 in the game)
+
+> out
+[ Entrance to Intensive Care                          Score: 330  Moves: 175 ]
+You say goodbye and let yourself out.
+
+Entrance to Intensive Care
+   You are at the entrance to the Intensive Care Ward.  The elevator is back to the west.
+
+   There is a hospital guard sitting here behind a desk.
+
+> w
+[ Second Floor Lobby                                  Score: 330  Moves: 176 ]
+Second Floor Lobby
+   A sign on the wall here tells you that you are in the second floor lobby and that the Intensive Care Ward is to the east.  Hallways run both east and west. The elevator is to the north.
+
+> n
+[ Elevator                                            Score: 330  Moves: 177 ]
+Elevator
+   The elevator has buttons for all three floors.
+
+> push 3
+[ Third Floor Lobby                                   Score: 330  Moves: 178 ]
+The Elevator glides to floor 3 and you exit.
+
+Third Floor Lobby
+   A number of men are anxiously pacing the floor of the third floor lobby. A sign on the wall explains the reason: this is the Maternity Ward. Corridors run to the east, west and south.  The elevator is to the north.
+
+> e
+[ Confusing Corridor                                  Score: 330  Moves: 179 ]
+Confusing Corridors
+   You are at an intersection of long corridors in the maternity ward.  The many halls and rooms are somewhat confusing.  Corridors lead north and south, and east and west.
+
+> n
+[ Confusing Corridor                                  Score: 330  Moves: 180 ]
+Confusing Corridors
+   You are at an intersection of long corridors in the maternity ward.  The many halls and rooms are somewhat confusing.  Corridors lead north and south, and east and west.
+
+> se
+[ Cindy Mitchell's Room                               Score: 330  Moves: 181 ]
+Cindy Mitchell's Room
+   You are in one of the rooms in the Maternity Ward.  These rooms are obviously designed for function rather than appearance.  The exit is to the northwest.
+
+There is a glass with a little water from the faucet here. Cindy Mitchell is here lying in bed. Tom Mitchell is here pacing the floor. The newborn baby, Kevin, is sleeping in his mother's arms.
+
+> read bible
+[ Cindy Mitchell's Room                               Score: 350  Moves: 182 ]
+You read to the Mitchells from Isaiah 40:11, "He tends his flock like a shepherd: He gathers the lambs in his arms and carries them close to his heart; he gently leads those that have young."  One of the most beautiful illustrations that God uses to describe himself to us is that of a shepherd.  In this verse he uses the picture of a shepherd to demonstrate the type of loving care that he shows to his children -- especially to younger ones. This is a great comfort to the Mitchells, who have the Lord's assurance that he will not only be with their infant son, but he will also give them (the baby's parents) special guidance during these difficult times.
+
+[You received 20 points for your devotion with the Mitchell family.]
+
+> pray
+[ Cindy Mitchell's Room                               Score: 360  Moves: 183 ]
+You pray with the Mitchell family, "Dear Lord God, Shepherd of our souls, we ask you to remain with this precious lamb which you bought with your own blood.  Keep him protected in your arms and close to your heart.  We ask that you give him good health and a life full of happiness, but no matter what, use the power of your word to bring him to know the greatest happiness: eternal life in heaven with his Savior.  All this we ask in the name of Jesus.  Amen."
+
+[You received 10 points for praying with the Mitchell family.]
+
+> baptize baby
+[ Cindy Mitchell's Room                               Score: 385  Moves: 184 ]
+You begin by reminding the parents of the blessings of baptism.  God works through the water and his word to bring a baptized person into his family. What a comfort it is for the parents of this child who may not live much longer on earth, that he has an eternal home waiting for him in heaven!
+
+Taking a few drops from the nearby glass of water, you drop them on the forehead of the child while saying, "I baptize you in the name of God the Father, God the Son and God the Holy Spirit."
+
+[You received 25 points for baptizing Kevin Mitchell.]
+
+> nw
+[ Confusing Corridor                                  Score: 385  Moves: 185 ]
+Confusing Corridors
+   You are at an intersection of long corridors in the maternity ward.  The many halls and rooms are somewhat confusing.  Corridors lead north and south, and east and west.
+
+> w
+[ Confusing Corridor                                  Score: 385  Moves: 186 ]
+Confusing Corridors
+   You are at an intersection of long corridors in the maternity ward.  The many halls and rooms are somewhat confusing.  Corridors lead north and south, and east and west.
+
+> w
+[ Third Floor Lobby                                   Score: 385  Moves: 187 ]
+Third Floor Lobby
+   A number of men are anxiously pacing the floor of the third floor lobby. A sign on the wall explains the reason: this is the Maternity Ward. Corridors run to the east, west and south.  The elevator is to the north.
+
+> n
+[ Elevator                                            Score: 385  Moves: 188 ]
+Elevator
+   The elevator has buttons for all three floors.
+
+> push 1
+[ Hospital Lobby                                      Score: 385  Moves: 189 ]
+The Elevator glides to floor 1 and you exit.
+
+Hospital Lobby
+   The lobby of the hospital is alive with activity.  Various people are walking through: doctors and nurses are going about their business, and others obviously are coming to visit family and friends.  A receptionist is standing behind a desk.  To the north is an elevator, to the west is the hospital gift shop, and to the south is the exit to the parking lot.
+
+   The lobby receptionist is here.
+
+> s
+[ Hospital Parking Lot                                Score: 385  Moves: 190 ]
+Hospital Parking Lot
+   You are standing in the hospital parking lot next to your van.  The hospital entrance is to the north.
+
+> s
+[ Hospital Parking Lot                                Score: 385  Moves: 191 ]
+You can't go that way.
+
+> in
+[ Family Minivan                                      Score: 385  Moves: 192 ]
+Family Minivan
+   Where do you want to go?
+
+> go to parsonage
+[ Garage                                              Score: 385  Moves: 193 ]
+Because of rush-hour traffic, it takes you a little more time than you expected, but still.... Before you know it, you're at your destination.
+
+Garage
+   The walls of the garage contain various tools (mostly unused) along with the usual miscellaneous items that a family tends to collect over the years.  Most of the space is taken up, however, by the family minivan.  The driveway is to the north and a door into the house is to the west.
+
+   The family minivan is here.
+   There is a lawn mower here.
+
+> time
+[ Garage                                              Score: 385  Moves: 194 ]
+The time is currently 6:01 P.M.
+
+> w
+You walk into the kitchen where your family is getting ready for supper. You help them set the table, and soon everything is ready.  You take your seats, bow your heads in prayer, and then dig in to another wonderful meal.
+
+When you finish it's about 6:30 P.M.  Your Adult Information class starts in half an hour.  Would you like to have a family devotion first?
+
+Yes or no?  y
+[ Kitchen                                             Score: 415  Moves: 195 ]
+Knowing that you have plenty of time before class, and understanding the importance of family devotions, you take out the family Bible and read.
+
+Every day you take advantage of the time after supper, when the entire family is in one place, to make sure that your souls are fed as well as your bodies.
+
+Fifteen minutes later, you finish with the devotion and quickly help the family clear the table and wash the dishes.  The children then run off to work on their homework, and your wife stays in the kitchen to straighten up.
+
+[You received 30 points for having a family devotion.]
+
+Kitchen
+   Table and chairs stand in the middle of the kitchen.  The refrigerator is colorfully decorated with artwork generously provided by your children. Your thoughts go to them and your wife and the many happy hours your family spends at this table, playing and praying together.  To the south is the backyard, the garage is to the east, and the rest of the parsonage lies to the west.
+
+   The treasurer's report is here.
+   Your lovely wife is here.
+
+> give recipe to wife
+[ Kitchen                                             Score: 420  Moves: 196 ]
+Your wife laughs as you tell her the story of how Mrs. Kowalski gave you the wrong recipe.
+
+[You received 5 points for delivering the recipe.]
+
+> w
+[ Living Room                                         Score: 420  Moves: 197 ]
+Living Room
+   The living room is unusually quiet during the day while the children are in school.  All the games have been put away and the television has been turned off.  Exits are to the north, south and east.
+
+   There is a television here.
+
+> n
+[ Foyer                                               Score: 420  Moves: 198 ]
+Foyer
+   You are in the foyer (front hall) of the parsonage.  A staircase leads up to the second floor.  At the south end of the hall you see the living room.  The front door is to the north.
+
+> u
+[ Upstairs Landing                                    Score: 420  Moves: 199 ]
+Upstairs Landing
+   The upstairs landing gives you a few choices.  There are rooms in all four compass directions, and stairs leading back down.
+
+> s
+[ Boys' Bedroom                                       Score: 420  Moves: 200 ]
+Boys' Bedroom
+   The boys keep their bedroom relatively clean.  Almost all of the toys have been put away in the box in the corner.  The hall is to the north.
+
+   Your oldest son, Timothy, is here diligently studying his homework.
+
+> ask son about graffiti
+[ Boys' Bedroom                                       Score: 435  Moves: 201 ]
+You talk to your son about the graffiti written on the back on the desk in the classroom.  Timothy sheepishly admits to defacing the furniture, and the two of you have a long talk about destroying other people's property and about good stewardship of what God has given us.  He promises that he will never do it again, and you assure him that he has God's forgiveness.
+
+[You received 15 points for talking to your son about the graffiti.]
+
+> help son with textbooks
+[ Boys' Bedroom                                       Score: 445  Moves: 202 ]
+You sit down next to your son and help him with his homework.  You're careful not to actually do the work for him, but just give him a nudge in the right direction when he needs it.  What a nice father you are!
+
+[You received 10 points for helping your son with his homework.]
+
+> n
+[ Upstairs Landing                                    Score: 445  Moves: 203 ]
+Your son says, "Dad, do you really have to stand there while I'm doing my homework?  You're acting kind of creepy tonight."
+
+Upstairs Landing
+   The upstairs landing gives you a few choices.  There are rooms in all four compass directions, and stairs leading back down.
+
+> d
+[ Foyer                                               Score: 445  Moves: 204 ]
+Foyer
+   You are in the foyer (front hall) of the parsonage.  A staircase leads up to the second floor.  At the south end of the hall you see the living room.  The front door is to the north.
+
+> n
+[ Front Porch                                         Score: 445  Moves: 205 ]
+Front Porch
+   You are standing on the front porch of the parsonage. A welcome mat is lying here.
+
+> n
+[ Front Yard                                          Score: 445  Moves: 206 ]
+Front Yard
+   You are in the front yard of your parsonage.  The driveway is to the east and the parsonage lies to the south.
+
+   The lawn is freshly mowed.
+
+> n
+[ Sidewalk in front of parsonage                      Score: 445  Moves: 207 ]
+Sidewalk in Front of Parsonage
+   You are on the sidewalk in front of the parsonage.  To the south is your front yard.  To the east is your driveway.
+
+   There is a mailbox here.
+   Viking is here, contentedly chewing on his favorite toy bone.
+
+> w
+[ Front Sidewalk                                      Score: 445  Moves: 208 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> se
+[ Narthex                                             Score: 445  Moves: 209 ]
+Narthex
+   You are standing in the narthex of the church.  This is where worshipers gather to greet each other before and after services.  From here you have many options:  You may exit the church to the north, go east into the nave of the church, south towards the offices, up the stairs to the balcony or down the stairs to the basement.
+
+   There is a guest register here.
+
+> s
+[ Hall                                                Score: 445  Moves: 210 ]
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> se
+[ Pastor's Office                                     Score: 445  Moves: 211 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 212 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 213 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 214 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 215 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 216 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 217 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 218 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 219 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 220 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 221 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 222 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 223 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 224 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 225 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 226 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 227 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 228 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 229 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 230 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 231 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 232 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 233 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 234 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 235 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 236 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 237 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 238 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 239 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 240 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 241 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 242 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 243 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 244 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 245 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 246 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 247 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 248 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 249 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 250 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 251 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 252 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 253 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 254 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 255 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 256 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 257 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 258 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 259 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 260 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 261 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 262 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 263 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 264 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 265 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 266 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 267 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 268 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 269 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 270 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 271 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 272 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 273 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 274 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 275 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 276 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 277 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 278 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 279 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 280 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 281 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 282 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 283 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 284 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 285 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 286 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 287 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 288 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 289 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 290 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 291 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 292 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 293 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 294 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 295 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 296 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 297 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 298 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 299 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 300 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 301 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 302 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 303 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 304 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 305 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 306 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 307 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 308 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 309 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 310 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 311 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 312 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 313 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 314 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 315 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 316 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 317 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 318 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 319 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 320 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 321 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 322 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 323 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 324 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 325 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 326 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 327 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 328 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 329 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 330 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 331 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 332 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 333 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 334 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 335 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 336 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 337 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 338 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 339 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 340 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 341 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 342 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 343 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 344 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 345 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 346 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 347 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 348 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 349 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 350 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+[ Pastor's Office                                     Score: 445  Moves: 351 ]
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook.
+
+> look
+You are interrupted by a knock on the door.  At your invitation, Joe Patterson, a teenager of the congregation, enters and asks if you have some time available.  What do you tell him?
+
+Yes or no?  y
+[ Pastor's Office                                     Score: 445  Moves: 352 ]
+You assure him that your time is his.  He takes a seat in front of you, but seems hesitant to speak.
+
+Your Office
+   As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
+
+   There is a leather briefcase here.
+   Today's schedule is written on a page from a notebook. Joe Patterson, a teenager in your congregation, is here.
+
+> ask joe about problem
+[ Pastor's Office                                     Score: 445  Moves: 353 ]
+"It's about a friend of mine -- well, he used to be a friend of mine, but I don't think he'll ever want to talk to me again.  He used to be the best friend I ever had."
+
+> ask joe about friend
+"Well, one night a couple of months ago I was over at his house and I saw he had this great new CD.  I was going to ask him if I could borrow it, but I forgot -- even though I had already put it in my backpack.  I really was going to ask him, honest!  But the next day I felt guilty about taking it and so I didn't tell him I still had it.  I never got a chance to return it without him noticing, and now his family moved out of the city.  We told each other that we would still keep in touch after he left -- but I just know he'll hate me if he finds out I took his favorite CD.  What do I do, Pastor?"
+
+What do you say to Joe?
+
+1) "It doesn't matter, you thief!  You're going to hell for stealing!" 2) "Forget about the CD, he'll never miss it anyway." 3) "What do you think is the right thing to do, Joe?"
+
+Enter a number from 1 to 3: 3
+[ Pastor's Office                                     Score: 465  Moves: 354 ]
+In answer to your question, Joe replies, "Well, I guess it isn't right for me to keep the CD since it isn't mine.  I suppose I'll talk to him and hope that he'll understand and forgive me."
+
+You tell Joe that you believe his friend will understand.  He will at least respect Joe's honesty and courage.  Jesus asks us to "let our lights shine" for others to see.  That means we let people around us notice the light of the gospel being reflected in us as we thank our Savior with our lives.
+
+You remind Joe that all of his sins have already been forgiven and his guilt has been removed.  With that in mind, it's easier to live as God's children.
+
+Joe thanks you for understanding, and for not coming down hard on him. Before he leaves, you tell Joe that your door is always open to him and all members of the congregation -- no matter what their age.
+
+[You received 20 points for counseling Joe Patterson.]
+
+> nw
+[ Hall                                                Score: 465  Moves: 355 ]
+Hall
+   You are walking down the hall in the church.  To the north is the narthex, to the east is the sacristy.  The church secretary's office is to the southwest and your own office is to the southeast.
+
+> n
+[ Narthex                                             Score: 465  Moves: 356 ]
+Narthex
+   You are standing in the narthex of the church.  This is where worshipers gather to greet each other before and after services.  From here you have many options:  You may exit the church to the north, go east into the nave of the church, south towards the offices, up the stairs to the balcony or down the stairs to the basement.
+
+   There is a guest register here.
+
+> n
+[ Front Sidewalk                                      Score: 465  Moves: 357 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> sw
+[ Center Hall                                         Score: 465  Moves: 358 ]
+Center of School Hall
+   You are walking down the hall in the middle of the school.  To the south is a classroom with its door open.  To the north are the front doors which lead outside.
+
+> s
+[ Classroom                                           Score: 480  Moves: 359 ]
+You walk into the classroom and wait for the students to come for your Adult Information Class.  In the meantime you prepare by going over your notes. Eventually the students arrive and class begins.  You enjoy this class because you have a chance to teach simple truths about the Bible to people who maybe have never heard them before.  It is such a pleasure to see their eyes being opened through faith, as the Spirit works through their reading of the Bible.
+
+You finally dismiss the students about 15 minutes before the Church Council meeting is supposed to start in the church basement.
+
+[You received 15 points for teaching the Adult Information Class.]
+
+Classroom
+   This is your average classroom with a podium and about twenty desks for students.  There is a blackboard with some scribbling on one wall and maps of the Holy Land on the others.  The only exit is through a door to the north.
+
+> n
+[ Center Hall                                         Score: 480  Moves: 360 ]
+Center of School Hall
+   You are walking down the hall in the middle of the school.  To the south is a classroom with its door open.  To the north are the front doors which lead outside.
+
+> n
+[ Front Sidewalk                                      Score: 480  Moves: 361 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 362 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 363 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 364 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 365 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 366 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 367 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 368 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 369 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 370 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 371 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 372 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 373 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 374 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 375 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 376 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 377 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 378 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 379 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 380 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 381 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 382 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 383 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 384 ]
+The Church Council meeting is scheduled to start soon.  It's now 8:07 P.M.
+
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> look
+[ Front Sidewalk                                      Score: 480  Moves: 385 ]
+Front Sidewalk
+   You are on the sidewalk in front of the church and school.  The front doors of the school are to the southwest and the church entrance is to the southeast.  You may also follow the sidewalk towards your parsonage in the east.
+
+   There is a large sign here.
+
+> give leftovers to homeless person
+[ Front Sidewalk                                      Score: 490  Moves: 386 ]
+A homeless person is wandering down the sidewalk.
+
+The man accepts your gift with a smile and a quiet, "Thank you."
+
+[You received 10 points for giving food to the homeless person.]
+
+> sw
+[ Center Hall                                         Score: 490  Moves: 387 ]
+Center of School Hall
+   You are walking down the hall in the middle of the school.  To the south is a classroom with its door open.  To the north are the front doors which lead outside.
+
+> e
+[ Eastern End of School Hall                          Score: 490  Moves: 388 ]
+Eastern End of School Hall
+   You are walking down the hall at the east end of the school.  The principal's office is to the south and a storage closet is to the north. You can go west to the rest of the school or down and east to the tunnel that connects the school to the church.
+
+> e
+[ Tunnel                                              Score: 490  Moves: 389 ]
+Tunnel
+   You are walking through the tunnel that connects the church and the school.
+
+> e
+[ End of the Day                                      Score: 505  Moves: 390 ]
+Immediately after you hand the copies of the report to the treasurer (who gives you his thanks) the Church Council meeting begins.  You open with a short devotion, a hymn and the Lord's Prayer.  After that, the president of the congregation takes over the rest of the meeting.  Various items are discussed -- some more interesting than others, but all more or less important for the orderly running of the church.  You discuss financial matters, business items, and other topics such as which buildings require maintenance.  Church Council meetings are not always the most exciting, but they are necessary to keep things running smoothly.
+
+While the business is being taken care of, you can't help but look at the faces of the men seated around you.  There are farmers and accountants, factory workers and attorneys.  Some are seasoned veterans who know what to expect; others are young rookies nervous about doing things right.  But all of them are here because they are dedicated to their Lord.  They bring their gifts and their wisdom to use in his service.  They come here after a long day of work to see that the Lord's work is done as well.  These are men to be admired and praised.  They are reasons to thank the Lord.
+
+An hour and a half later, your thoughts are interrupted as the meeting is adjourned and everyone goes home.
+
+[You also received 15 points for bringing reports to meeting.]
+
+End of the Day
+   The end of another long day has come without fanfare.  You worked hard today, and you accomplished a lot.  Many of the things that a pastor does during the course of an average day may not be recognized by everyone in the congregation, but they would certainly notice if he didn't do these things.  A parish pastor doesn't work for the money -- although he is generally well-supported by the congregation; and he doesn't work for public recognition -- although a faithful pastor is respected by his own people as well as by the rest of the community.  No, a pastor is a man who loves his Savior and wants to please his Lord.  A pastor does what he does because he shares Christ's desire to have "all people to be saved and to come to a knowledge of the truth."  Some of a pastor's duties are more closely tied to the public proclamation of the Word than others, but his motivation for everything comes from a heart which is devoted to God.
+
+If you want to see how well you did in the game, type RANK.  Or you can just look at your SCORE.  To end the game, just type QUIT.
+
+> quit
+I hope you had as good of a time playing PASTORAL PITFALLS as I had writing it.  Obviously some items were exaggerated in order to make a more interesting game.  But if you followed the schedule, you probably got a fairly good idea of the types of things that a pastor does on a day to day basis.  There are certainly many more pastoral tasks that have to be taken care of -- but those are generally either less common or less adaptable to a computer simulation.  It is my sincere hope that you learned something about the work of Lutheran parish pastors and that your respect for these men was raised.
+
+If you appreciated this game, or even if you didn't, I would very much like to hear from you.
+
+          Guy M. Marquardt                INTERNET: gmm@conex.com.br
+          Rua Aracy Fonseca, 89           http://www.conex.com/user/gmm
+          94000-000 Gravatai, RS
+          Brazil
+
+I'll gladly accept any criticism you have, but "To God alone the glory!"
+          --- HIT ANY KEY ---
+
+***** You have won! *****
+
+Your score is 505 (out of 500 possible). You have visited 46 locations (out of 57 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

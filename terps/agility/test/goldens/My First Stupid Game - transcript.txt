@@ -1,0 +1,135 @@
+
+Loading game...
+
+=======================
+ My First Stupid Game  
+   by Dan McPherson    
+
+  mcphersond@vtls.com  
+=======================
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+[ Red Room                                                Score: 0  Moves: 0 ]
+You are in the Red Room.  There are lots of Van Halen posters on the wall, and many discarded guitar picks lie strewn about the floor. There is an exit to the west and a sturdy wooden door stands on the south wall.  It smells funny in here.
+
+   You really have to piss.
+   There is a turkey sandwich here.
+
+> x posters
+[x -> examine]
+[ Red Room                                                Score: 0  Moves: 1 ]
+The posters are all tattered and faded, souveniers of concerts long past.  Most of the posters show the original band, with David Lee Roth as lead singer.  Only one more recent poster shows Sammy Hagar.
+
+> get sandwich
+[ Red Room                                                Score: 0  Moves: 2 ]
+You pick up the turkey sandwich.
+
+> w
+[ Blue Room                                               Score: 0  Moves: 3 ]
+You are in the Blue Room.  There are lots of blue things here.
+Someone has drawn graffiti on the walls with crayon.  There is a
+single exit to the east.
+   There is a battery-operated flashlight here.
+   There is a blue crayon here.
+
+> get flashlight
+[ Blue Room                                               Score: 0  Moves: 4 ]
+You pick up the plastic flashlight.
+
+> e
+[ Red Room                                                Score: 0  Moves: 5 ]
+You are in the Red Room.  There are lots of Van Halen posters on the wall, and many discarded guitar picks lie strewn about the floor. There is an exit to the west and a sturdy wooden door stands on the south wall.  It smells funny in here.
+
+> get sammy
+[ Red Room                                                Score: 0  Moves: 6 ]
+Removing the Sammy Hagar poster reveals a hole in the east wall.
+ You are now carrying the Sammy Hagar poster.
+
+> open door
+[ Red Room                                                Score: 0  Moves: 7 ]
+You have opened the door.
+
+> e
+[ Dingy Crawlspace                                        Score: 0  Moves: 8 ]
+You are in a dingy crawlspace between the walls of the house.  It is damp and foul-smelling, with leaky water pipes dripping onto the floor.  The light in here is very dim, and you can barely see.  You have to brush away dozens of spider webs to make any progress down this gloomy corridor.  The crawlspace continues to the north, and there is a brightly lit exit to the west. You do a little dance, trying to restrain your urge to piss.
+
+> n
+[ Dingy Crawlspace                                        Score: 0  Moves: 9 ]
+You are in a dingy crawlspace between the walls of the house.  Nasty slime runs down the walls and puddles on the floor.  Cobwebs hamper your progress and your vision.  Through the gloom, you can make out a tiny, darkened exit to north and a slightly brighter exit to the south. Your need to piss is becoming overwhelming.
+
+> n
+[ Gross Room                                             Score: 0  Moves: 10 ]
+It is dark. You can't see anything.
+
+> turn on flashlight
+[ Gross Room                                             Score: 1  Moves: 11 ]
+The flashlight is now on.
+
+> drop sandwich
+[ Gross Room                                             Score: 1  Moves: 12 ]
+The bear pounces on the discarded sandwich and greedily wolfs it down. He stares at you for a moment, and then belches loudly and curls up to take a nap.
+
+> get key
+[ Gross Room                                             Score: 1  Moves: 13 ]
+You pick up the filthy key.
+Your need to piss is becoming overwhelming.
+
+> s
+[ Dingy Crawlspace                                       Score: 1  Moves: 14 ]
+You are in a dingy crawlspace between the walls of the house.  Nasty slime runs down the walls and puddles on the floor.  Cobwebs hamper your progress and your vision.  Through the gloom, you can make out a tiny, darkened exit to north and a slightly brighter exit to the south.
+
+> s
+[ Dingy Crawlspace                                       Score: 1  Moves: 15 ]
+You are in a dingy crawlspace between the walls of the house.  It is damp and foul-smelling, with leaky water pipes dripping onto the floor.  The light in here is very dim, and you can barely see.  You have to brush away dozens of spider webs to make any progress down this gloomy corridor.  The crawlspace continues to the north, and there is a brightly lit exit to the west. You do a little dance, trying to restrain your urge to piss.
+
+> w
+[ Red Room                                               Score: 1  Moves: 16 ]
+You are in the Red Room.  There are lots of Van Halen posters on the wall, and many discarded guitar picks lie strewn about the floor. There is an exit to the west and a sturdy wooden door stands on the south wall.  It smells funny in here.
+
+   The is a hole in the east wall.
+Your need to piss is becoming overwhelming.
+
+> s
+[ Purple room                                            Score: 1  Moves: 17 ]
+You are in the purple room.  Everything in the room is purple, except
+for a white toilet standing in the center of the room.  There is a
+single exit to the north.
+   There is a toilet here.
+
+> unlock toilet with key
+[ Purple room                                            Score: 2  Moves: 18 ]
+The padlock releases with a satisfying *click*, and you hasten to lift the lid of the toilet.  Inside, you see a faded picture of Barney the dinosaur floating in the clear water. You unlock the toilet with the key. Your need to piss is becoming overwhelming.
+
+> get picture
+[ Purple room                                            Score: 1  Moves: 19 ]
+Showing a considerable lack of intelligence, you reach into the toilet bowl to retrieve the picture of Barney.  You lose a point for this terrible lack of taste. You pick up the barney picture. You do a little dance, trying to restrain your urge to piss.
+
+> piss
+[ Purple room                                            Score: 2  Moves: 20 ]
+Aaaaahhhhhhhhhhhhhhh.....................
+Waves of relief flow through your body, and you feel contentment for
+the first time since starting this game.
+
+> rip picture
+[ Purple room                                            Score: 4  Moves: 21 ]
+With great pleasure you rip the picture to shreds, reducing the irritating photo to a mass of tiny, purple confetti.  You feel much better now. You have gained 2 points for this intelligent action.
+
+> flush toilet
+[ Purple room                                            Score: 5  Moves: 21 ]
+There is a great *whoosh* as the toilet flushes, carrying your smelly piss away and replacing it with clean, clear water.  Your mission is now completed, and you have won the game.
+
+***** You have won! *****
+
+Your score is 5 (out of 5 possible).
+You have visited 6 locations (out of 6 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

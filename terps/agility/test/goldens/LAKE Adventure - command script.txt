@@ -1,0 +1,259 @@
+# LAKE Adventure: full 750/750 route. Blank lines answer key prompts.
+
+
+# Bonus points: fart, then the xyzzy detour back to the bedroom
+fart
+xyzzy
+get keys
+out
+s
+s
+s
+unlock grate
+d
+
+# House: two shards for the Vase of Memory
+open dresser
+get glasses
+wear glasses
+get suit
+w
+s
+w
+look
+get shard
+examine records
+e
+s
+put shard in vase
+
+
+
+
+s
+w
+look
+read invitation
+get present
+e
+e
+examine mirror
+w
+n
+d
+ne
+look
+examine doll
+ne
+look
+examine computer
+se
+look
+read paper
+get card
+s
+open bench
+get shard
+look
+n
+nw
+out
+put shard in vase
+
+
+
+
+
+look
+w
+w
+look
+get shard
+e
+n
+look
+in
+look
+out
+n
+look
+in
+look
+out
+e
+w
+s
+s
+e
+in
+sw
+get doll
+ne
+out
+look
+w
+n
+n
+e
+n
+n
+n
+# Nemesis, fishing key, raft, basement compressor
+throw doll at nemesis
+look
+n
+get pole
+s
+s
+s
+fish
+s
+s
+w
+in
+get raft
+out
+s
+e
+kiss cat
+in
+sw
+sw
+s
+unlock door with key
+d
+look
+get compressor
+u
+n
+ne
+ne
+plug compressor in outlet
+fill raft
+sw
+sw
+u
+s
+e
+wear suit
+drop key
+drop pole
+w
+n
+d
+ne
+ne
+out
+w
+n
+n
+e
+n
+n
+n
+n
+# Swim for the gas can, then start the boat
+remove glasses
+drop glasses
+i
+in
+n
+n
+look
+get can
+s
+s
+out
+get glasses
+wear glasses
+i
+s
+s
+s
+s
+w
+in
+fill tank
+push bulb
+start boat
+n
+put shard in vase
+
+
+
+
+look
+n
+n
+e
+e
+n
+n
+look
+# Lake: gasoline bottle for Luke, earrings
+fill bottle with dispenser
+s
+e
+e
+n
+n
+e
+enter
+look
+throw bottle at luke
+get shard
+look
+enter boat
+e
+s
+e
+look
+get earrings
+n
+w
+n
+enter
+put shard in vase
+
+
+
+
+look
+# Hall of Memory, birthday party, time machine, ending
+get gun
+
+
+exit
+
+
+exit
+
+
+exit
+
+
+exit
+
+
+look
+e
+look
+push button
+
+
+forward
+forward
+forward
+forward
+forward
+forward
+forward
+forward
+forward
+look
+z
+z
+z
+z
+
+q

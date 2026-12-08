@@ -1,0 +1,368 @@
+
+Loading game...
+
+                        WARNING   WARNING   WARNING     
+                    This is an R Rated ADULTS ONLY GAME!
+                        Do NOT Distribute to Minors!    
+                                  -------               
+                           SUSAN (A lustful Game)       
+                          (C) 1988 by Bill Larkins      
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+This is an R rated Text Adventure Game written using the Shareware program,
+Adventure Game Toolkit by Softworks. This game, including the RUN.EXE
+program which is a copyrighted part of AGT, are distributed under license
+from Softworks. If you enjoy the game, I urge you to contact Softworks to
+obtain your own copy of AGT.
+The game accepts standard text game instructions, in the form of
+<verb> <noun>.  Examples: OPEN WALLET
+                          TAKE PHOTO
+                          EXAMINE PHOTO
+                          LOOK AT GIRL
+This game is (c) 1988 by Bill Larkins. It may be freely distributed, but
+please do not distribute the game in modified form! Susan is a good friend,
+and the game is entirely raunchy enough as is; while Susan has given
+permission to distribute the game in this form, I doubt if she would
+approve modifications. So, on with the game. Enjoy!
+          --- HIT ANY KEY ---
+
+[ Sidewalk                                                Score: 0  Moves: 0 ]
+This is the sidewalk in front of your girlfriend Susan's house, which
+is toward the east from here. To the south is the sidewalk in front of
+the city park.
+   A bronze plaque has an inscription on it.
+
+> s
+[ Sidewalk at Park                                        Score: 0  Moves: 1 ]
+This is the sidewalk in front of the City Park, which is east of here. The sidewalk continues north and south of here.
+
+> s
+[ Sidewalk Outside Your House                             Score: 0  Moves: 2 ]
+This is the sidewalk in front of your house. The sidewalk continues toward the north. To the south is the porch of your house.
+
+> s
+[ Your Porch                                              Score: 0  Moves: 3 ]
+This is the front porch of your house. The sidewalk is north of here, and to the entrance to your house is to the south.
+
+> s
+[ Living Room                                             Score: 0  Moves: 4 ]
+This is the living room of your house. The kitchen is to the north, while toward the west is the door to the front porch. To the east is the backyard. Stairs lead up to the second floor.
+
+> u
+[ Upstairs                                                Score: 0  Moves: 5 ]
+This is the upstairs hall. The stairs go down, and to the south is your bedroom.
+
+> s
+[ Your Bedroom                                            Score: 0  Moves: 6 ]
+This is your bedroom. Unfortunately, it is much too messy to bring
+your girlfriend Susan here.  The door is to the north.
+   Your wooden dresser is against the wall.
+
+> open dresser
+[ Your Bedroom                                            Score: 0  Moves: 7 ]
+This is your bedroom. Unfortunately, it is much too messy to bring
+your girlfriend Susan here.  The door is to the north.
+   You see a flashlight you keep for emergencies.
+   Your wooden dresser is open.
+
+> get flashlight
+[ Your Bedroom                                            Score: 0  Moves: 8 ]
+You pick up the silvery flashlight.
+
+> light flashlight
+[ Your Bedroom                                            Score: 0  Moves: 9 ]
+The flashlight is now lit.
+
+> n
+[ Upstairs                                               Score: 0  Moves: 10 ]
+This is the upstairs hall. The stairs go down, and to the south is your bedroom.
+
+> d
+[ Living Room                                            Score: 0  Moves: 11 ]
+This is the living room of your house. The kitchen is to the north, while toward the west is the door to the front porch. To the east is the backyard. Stairs lead up to the second floor.
+
+> n
+[ Kitchen                                                Score: 0  Moves: 12 ]
+This is the kitchen of your house. To the south is the living room.
+Your refrigerator and kitchen stove could use a good cleaning!
+   You see your refrigerator.
+
+> open refrigerator
+[ Kitchen                                                Score: 0  Moves: 13 ]
+This is the kitchen of your house. To the south is the living room.
+Your refrigerator and kitchen stove could use a good cleaning!
+   You see a large bottle of Cola.
+   Your refrigerator is standing open.
+
+> get cola
+[ Kitchen                                                Score: 0  Moves: 14 ]
+You pick up the chilled cola.
+
+> s
+[ Living Room                                            Score: 0  Moves: 15 ]
+This is the living room of your house. The kitchen is to the north, while toward the west is the door to the front porch. To the east is the backyard. Stairs lead up to the second floor.
+
+> w
+[ Your Porch                                             Score: 0  Moves: 16 ]
+This is the front porch of your house. The sidewalk is north of here, and to the entrance to your house is to the south.
+
+> n
+[ Sidewalk Outside Your House                            Score: 0  Moves: 17 ]
+This is the sidewalk in front of your house. The sidewalk continues toward the north. To the south is the porch of your house.
+
+> n
+[ Sidewalk at Park                                       Score: 0  Moves: 18 ]
+This is the sidewalk in front of the City Park, which is east of here. The sidewalk continues north and south of here.
+
+> e
+[ City Park                                              Score: 0  Moves: 19 ]
+This is the city park, deserted at this time of night. To the west is
+the sidewalk.
+   There is a closed dumpster here.
+
+> open dumpster
+[ City Park                                              Score: 0  Moves: 20 ]
+This is the city park, deserted at this time of night. To the west is
+the sidewalk.
+   You see a rusty crowbar that someone discarded.
+   There is an opened dumpster here.
+
+> get crowbar
+[ City Park                                              Score: 0  Moves: 21 ]
+You pick up the rusty crowbar.
+
+> w
+[ Sidewalk at Park                                       Score: 0  Moves: 22 ]
+This is the sidewalk in front of the City Park, which is east of here. The sidewalk continues north and south of here.
+
+> s
+[ Sidewalk Outside Your House                            Score: 0  Moves: 23 ]
+This is the sidewalk in front of your house. The sidewalk continues toward the north. To the south is the porch of your house.
+
+> s
+[ Your Porch                                             Score: 0  Moves: 24 ]
+This is the front porch of your house. The sidewalk is north of here, and to the entrance to your house is to the south.
+
+> s
+[ Living Room                                            Score: 0  Moves: 25 ]
+This is the living room of your house. The kitchen is to the north, while toward the west is the door to the front porch. To the east is the backyard. Stairs lead up to the second floor.
+
+> e
+[ Back Yard                                              Score: 0  Moves: 26 ]
+This is the backyard of your house. Your house is to the west, and there is a messy construction site to the east.
+
+> e
+[ Construction Site                                      Score: 0  Moves: 27 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions. Which way to go now?
+
+> s
+[ Construction Site                                      Score: 0  Moves: 28 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions. Which way to go now?
+
+> se
+[ Construction Site                                      Score: 0  Moves: 29 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions. Which way to go now?
+
+> w
+[ Construction Site                                      Score: 0  Moves: 30 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions except down, which is blocked by a large pile of timber. Which way to go now? A large pile of timber covers the hole leading down.
+
+> lift timber
+[ Construction Site                                     Score: 10  Moves: 31 ]
+With the Crowbar which you luckily found, you move the timber away to reveal a downward leading passageway.
+
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions, including down, now that you have lifted up the pile of timber with that crowbar you luckily found. Which way to go now?
+
+> d
+[ Under Lumber                                          Score: 10  Moves: 32 ]
+This is a little hollowed out place under the pile of lumber, where
+the construction workers sometimes go to eat their lunch (and be
+out of sight of the boss, if they are goofing off).
+You can leave here by going up.
+   You see a $20 bill that someone dropped.
+
+> get $20 bill
+[ Under Lumber                                          Score: 10  Moves: 33 ]
+You pick up the $20 bill.
+
+> u
+[ Construction Site                                     Score: 10  Moves: 34 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions except down, which is blocked by a large pile of timber. Which way to go now? A large pile of timber covers the hole leading down.
+
+> ne
+[ Construction Site                                     Score: 10  Moves: 35 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions. Which way to go now?
+
+> n
+[ Sidewalk                                              Score: 10  Moves: 36 ]
+This is a sidewalk beyond the construction site, which is west of here. You see, to the North, a busy street. Another sidewalk is south of here.
+
+> s
+[ Front of Drugstore                                    Score: 10  Moves: 37 ]
+This is the sidewalk in front of the drugstore to your east. North of here, the sidewalk continues.
+
+> e
+[ Drug Store                                            Score: 10  Moves: 38 ]
+This is your friendly neighborhood pharmacy, where you buy such
+necessities as toothpaste, aspirin, and, when you are lucky, rubbers.
+There is a clerk standing at the counter. The exit is toward the west.
+   The clerk is a 21 year old college girl who approves of your using rubbers.
+
+> buy condom
+[ Drug Store                                            Score: 20  Moves: 39 ]
+You purchase condoms with little embarassment, since you have bought rubbers from this clerk many times before. The clerk gives you a $10 in change for the $20 you found.
+
+This is your friendly neighborhood pharmacy, where you buy such
+necessities as toothpaste, aspirin, and, when you are lucky, rubbers.
+There is a clerk standing at the counter. The exit is toward the west.
+   The clerk is a 21 year old college girl who approves of your using rubbers.
+
+> w
+[ Front of Drugstore                                    Score: 20  Moves: 40 ]
+This is the sidewalk in front of the drugstore to your east. North of here, the sidewalk continues.
+
+> n
+[ Sidewalk                                              Score: 20  Moves: 41 ]
+This is a sidewalk beyond the construction site, which is west of here. You see, to the North, a busy street. Another sidewalk is south of here.
+
+> w
+[ Construction Site                                     Score: 20  Moves: 42 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions. Which way to go now?
+
+> nw
+[ Construction Site                                     Score: 20  Moves: 43 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions except down, which is blocked by a large pile of timber. Which way to go now? A large pile of timber covers the hole leading down.
+
+> nw
+[ Construction Site                                     Score: 20  Moves: 44 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions. Which way to go now?
+
+> d
+[ Construction Site                                     Score: 20  Moves: 45 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions. Which way to go now?
+
+> d
+[ Sidewalk                                              Score: 20  Moves: 46 ]
+This is a sidewalk outside a pawn shop. The pawn shop appears to be
+closed.
+   There is a doorbell.
+
+> push bell
+[ Pawnshop                                              Score: 20  Moves: 47 ]
+This is a typical pawnshop, with various items for sale, mostly items
+that either were stolen or lost and found by other than their owners.
+The proprietor is still here, although he had closed for the day.
+There are some gold lockets in the showcase.
+   This is a small gold locket.
+   This is a small gold locket.
+   This is a small gold locket.
+   This is a small gold locket.
+   There is a typical looking Pawnshop owner here.
+
+> buy third locket
+[ Pawnshop                                              Score: 40  Moves: 48 ]
+
+> w
+[ Sidewalk                                              Score: 40  Moves: 49 ]
+This is a sidewalk outside a pawn shop. The pawn shop appears to be
+closed.
+   There is a doorbell.
+
+> u
+[ Construction Site                                     Score: 40  Moves: 50 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions. Which way to go now?
+
+> n
+[ Construction Site                                     Score: 40  Moves: 51 ]
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions. Which way to go now?
+
+> u
+[ Back Yard                                             Score: 40  Moves: 52 ]
+This is the backyard of your house. Your house is to the west, and there is a messy construction site to the east.
+
+> w
+[ Living Room                                           Score: 40  Moves: 53 ]
+This is the living room of your house. The kitchen is to the north, while toward the west is the door to the front porch. To the east is the backyard. Stairs lead up to the second floor.
+
+> w
+[ Your Porch                                            Score: 40  Moves: 54 ]
+This is the front porch of your house. The sidewalk is north of here, and to the entrance to your house is to the south.
+
+> n
+[ Sidewalk Outside Your House                           Score: 40  Moves: 55 ]
+This is the sidewalk in front of your house. The sidewalk continues toward the north. To the south is the porch of your house.
+
+> n
+[ Sidewalk at Park                                      Score: 40  Moves: 56 ]
+This is the sidewalk in front of the City Park, which is east of here. The sidewalk continues north and south of here.
+
+> n
+[ Sidewalk                                              Score: 40  Moves: 57 ]
+This is the sidewalk in front of your girlfriend Susan's house, which
+is toward the east from here. To the south is the sidewalk in front of
+the city park.
+   A bronze plaque has an inscription on it.
+
+> e
+[ Susan's Front Room                                    Score: 40  Moves: 58 ]
+This is the front room of your girlfriend's house. Susan looks glad to
+see you, and you sure are glad to see her! She is wearing a
+see-through nightie that really turns you on! Now if you could only
+convince her to show you that nightie in bed ...
+The only obvious exit is the front door to the west.
+   Your sexy girlfriend Susan is here.
+
+> give cola
+[ Susan's Front Room                                    Score: 40  Moves: 59 ]
+You give her the cola. She gulps it down, and thanks you: "Ah, that really hit the spot!" She smiles at you, with that cute little upturned nose that you love so much.
+
+This is the front room of your girlfriend's house. Susan looks glad to
+see you, and you sure are glad to see her! She is wearing a
+see-through nightie that really turns you on! Now if you could only
+convince her to show you that nightie in bed ...
+The only obvious exit is the front door to the west.
+   Your sexy girlfriend Susan is here.
+
+> kiss susan
+[ Susan's Bedroom                                       Score: 60  Moves: 60 ]
+As you caress Susan, she suggests that the two of you move into her bedroom. You are certainly willing, so the two of you barely squeeze through the door into the bedroom, pressed tightly together side by side.
+
+This is her bedroom. The only obvious exit is to the west.
+
+Well, making progress! You have found your way into your girlfriend Susan's bedroom. Now what are you going to do about it??
+
+> give third locket
+[ Susan's Bedroom                                       Score: 80  Moves: 61 ]
+
+> wear condom
+[ Susan's Bedroom                                       Score: 80  Moves: 62 ]
+You put on the condom.
+
+> kiss susan
+[ Post Coital Bliss                                    Score: 100  Moves: 62 ]
+Susan warmly and fully responds to your attentions!
+
+So, finally, you manage to seduce Susan! The two of you jump into bed,
+and, after much kissing and intimate fondling, you lift up her
+nightie. Susan lies back, with her long, slim legs raised.
+     After many long minutes of passionate lovemaking,
+you both reach a fantastic orgasm together.
+Then, with a final kiss, you cuddle beside each other, warm and
+satisfied.
+Congratulations! You have managed to score with Susan!
+You Win!
+
+***** You have won! *****
+
+Your score is 100 (out of 100 possible). You have visited 26 locations (out of 27 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

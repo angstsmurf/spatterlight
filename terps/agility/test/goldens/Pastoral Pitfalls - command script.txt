@@ -1,0 +1,409 @@
+# Pastoral Pitfalls: full day, 505/500 (the game re-awards 10 for each 'tell kowalski'; we tell twice).
+# RNG/turn-count sensitive: Joe Patterson knocks after Cnt2>350 (141 looks in the office); the homeless person appears on the 24th look on the Front Sidewalk.
+
+
+
+open briefcase
+get bible
+read bible
+pray
+turn on computer
+1
+nw
+n
+get pamphlet
+e
+get hymnal
+w
+s
+se
+choose hymnal
+drop hymnal
+ne
+se
+call operator
+carl mercer
+call mercer
+555-7628
+nw
+sw
+secretary, get report
+ne
+e
+get wine
+ask henry about flashlight
+w
+n
+u
+u
+turn on flashlight
+get ladder
+d
+d
+d
+w
+w
+n
+drop ladder
+climb ladder
+get toner
+d
+s
+s
+replace cartridge
+put report in machine
+get copies
+give flashlight to henry
+n
+w
+wait
+2
+wait
+2
+s
+time
+n
+n
+e
+s
+s
+s
+look
+s
+e
+look
+open fridge
+get leftovers
+get mug
+drop report
+read note
+w
+n
+u
+e
+look
+get minivan key
+w
+n
+open closet
+get suit
+examine suit
+s
+s
+examine box
+get toy
+get badge
+n
+d
+n
+n
+n
+give toy to dog
+look
+w
+se
+d
+drop copies
+u
+s
+e
+get robe
+w
+sw
+put coffee
+ne
+n
+n
+e
+e
+s
+unlock minivan
+in
+go to the cleaners
+go to the parsonage
+w
+s
+examine house
+open wallet
+get bill
+n
+e
+mow grass
+in
+go to kowalski
+push bell
+push bell
+read bible
+pray
+give set to lois
+ask lois about recorder
+tell kowalski
+tell kowalski
+score
+out
+go to mercer
+turn off television
+give pamphlet to carl
+pray
+out
+score
+time
+go to hospital
+n
+w
+buy bouquet
+e
+s
+in
+go to church
+n
+nw
+w
+se
+s
+sw
+give bouquet to secretary
+drink coffee
+ne
+n
+n
+e
+e
+s
+in
+go to hospital
+n
+n
+push 2
+look
+s
+e
+show badge
+read bible
+pray
+give set to george
+give recorder to george
+tell roommate
+score
+out
+w
+n
+push 3
+e
+n
+se
+read bible
+pray
+baptize baby
+nw
+w
+w
+n
+push 1
+s
+s
+in
+go to parsonage
+time
+w
+y
+give recipe to wife
+w
+n
+u
+s
+ask son about graffiti
+help son with textbooks
+n
+d
+n
+n
+n
+w
+se
+s
+se
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+y
+ask joe about problem
+ask joe about friend
+3
+nw
+n
+n
+sw
+s
+n
+n
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+give leftovers to homeless person
+sw
+e
+e
+e
+quit
+
+q

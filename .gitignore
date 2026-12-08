@@ -263,6 +263,9 @@ terps/taylor/test/images/mame/
 terps/level9/headless_obj/
 terps/level9/level9_hl
 terps/level9/test/games/
+terps/agility/test/games/
+terps/agility/test/.game-cache/
+terps/agility/test/build/
 
 # Scarier build artifacts (both Makefiles now build under build/, which is
 # ignored above; these catch objects left by older builds.  The test

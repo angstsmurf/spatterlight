@@ -1,0 +1,620 @@
+
+Loading game...
+
+                                    ****                          
+                                   ******                         
+                          *Games For Children #1*                 
+                            This is the story of                  
+                                 Heather's                        
+                              Easter Egg Hunt                     
+                                   *****                          
+                                Written by:                       
+                                     *                            
+                           Tom & Ginnie Reynolds                  
+                               P.O. Box 893.                      
+                           Los Angeles, Ca 90053                  
+                              *(213)257-5279*                     
+                         *Version 0.91, For Debug*                
+                     *Atari ST version by Sara Groves*            
+                       *****************************              
+          This Game is distributed as shareware.  This means that 
+          you can try out this game to see if you like it without 
+          paying anything. If you decide to keep it, however, you 
+          should pay for it. To purchase this game send ONE WEEKS 
+          ALLOWANCE--but not more than $5.--to the game's authors.
+                                    ***                           
+
+Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001 Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Once upon a time there was a little girl named  Heather.  She was 8 years old and had red hair.
+
+One day her daddy decided that she should have an Easter Egg hunt, But this would not be an ordinary Easter egg hunt.  This Easter egg hunt would be on the computer.
+
+The Easter Egg hunt takes place in the house.  The eggs, all brightly colored, are hidden somewhere in the house.  Heather's job is to find them.   Your job is to help Heather to gather all the Easter Eggs.
+
+Now Heather has a little brother named Alan.  He is nicknamed--Alan the Bink.  Alan the Bink is 4 years old and loves to bother his older sister.
+
+Watch out for Alan the Bink. Sometimes he grabs your leg and says "I'm a gate".  You can't go anywhere until Alan the Bink let's go. The only way to get Alan the Bink to let go is to give him a toy or an Easter Egg.  You don't want to give up any Easter Eggs so pick up every toy you can.
+
+Alan the Bink found some colored locks.  He put them on doors
+and cabinets and things like that.  To open the doors you
+will have to find the right color key.
+          --- HIT ANY KEY ---
+
+[ Front Deck                                              Score: 0  Moves: 0 ]
+You are on the front deck. It is made of wood.  To the North is
+Kathy and Bob Gomber's house.  To the EAST are the stairs leading
+to the front yard.  To the WEST is the sliding glass door that leads
+to the living room.
+   A large glass  TABLE sits in the middle of the deck.
+   Around the TABLE are several deck CHAIRS.
+   On the table is a SMALL PLANT.
+   There is a Brown Key here.
+
+> examine plant
+[ Front Deck                                              Score: 1  Moves: 1 ]
+There is a Red Easter Egg hidden in the plant.
+
+> get red egg
+[ Front Deck                                              Score: 1  Moves: 2 ]
+You pick up the red egg.
+
+> get brown key
+[ Front Deck                                              Score: 1  Moves: 3 ]
+You pick up the brown key.
+
+> e
+[ Stairs                                                  Score: 1  Moves: 4 ]
+These are the stairs from the deck down to the front yard. EAST is the front yard.  WEST is the front porch.
+
+> e
+[ Front Yard                                              Score: 1  Moves: 5 ]
+You are in the front yard.  EAST is the iron gate that
+leads to the street. If you go NORTH you will go to the Gomber's
+house. WEST are the stairs leading to the deck.
+   There is the LARGE TREE with oranges and grapefruit.
+   There is an OLD TREE.  It is dead.
+
+> climb ladder
+[ Front Yard                                              Score: 2  Moves: 6 ]
+You see a PINK EGG hidden in the tree fort.
+
+> get pink egg
+[ Front Yard                                              Score: 2  Moves: 7 ]
+You pick up the pink egg.
+
+> w
+[ Stairs                                                  Score: 2  Moves: 8 ]
+These are the stairs from the deck down to the front yard. EAST is the front yard.  WEST is the front porch.
+
+> w
+[ Front Deck                                              Score: 2  Moves: 9 ]
+You are on the front deck. It is made of wood.  To the North is
+Kathy and Bob Gomber's house.  To the EAST are the stairs leading
+to the front yard.  To the WEST is the sliding glass door that leads
+to the living room.
+   A large glass  TABLE sits in the middle of the deck.
+   Around the TABLE are several deck CHAIRS.
+   On the table is a SMALL PLANT.
+
+> w
+[ Living Room                                            Score: 2  Moves: 10 ]
+You are in the living room.  Against one wall there is a set of
+stereo speakers.  A room divider divides the living room from the
+dining room.  To the NORTH is the door to your parent's bedroom.
+If you go WEST you will be in the dining room.  EAST is the
+sliding glass door leading to the porch.
+   There are two WHITE COUCHES arranged around a coffee table.
+   There is a new color TELEVISION SET sitting on the speakers.
+   Also sitting on the speakers is a FISH TANK with tropical fish.
+   There is some ELECTRONIC EQUIPMENT sitting on the room divider.
+
+> examine tank
+[ Living Room                                            Score: 2  Moves: 11 ]
+There is a Red Key hidden in the filter.
+
+> get red key
+[ Living Room                                            Score: 2  Moves: 12 ]
+You pick up the red key.
+
+> e
+[ Front Deck                                             Score: 2  Moves: 13 ]
+You are on the front deck. It is made of wood.  To the North is
+Kathy and Bob Gomber's house.  To the EAST are the stairs leading
+to the front yard.  To the WEST is the sliding glass door that leads
+to the living room.
+   A large glass  TABLE sits in the middle of the deck.
+   Around the TABLE are several deck CHAIRS.
+   On the table is a SMALL PLANT.
+
+> e
+[ Stairs                                                 Score: 2  Moves: 14 ]
+These are the stairs from the deck down to the front yard. EAST is the front yard.  WEST is the front porch.
+
+> e
+[ Front Yard                                             Score: 2  Moves: 15 ]
+You are in the front yard.  EAST is the iron gate that
+leads to the street. If you go NORTH you will go to the Gomber's
+house. WEST are the stairs leading to the deck.
+   There is the LARGE TREE with oranges and grapefruit.
+   There is an OLD TREE.  It is dead.
+
+> n
+[ Gomber's                                               Score: 2  Moves: 16 ]
+You are at the Gomber's house.
+You can't go any farther. To the SOUTH is the front yard.
+   In front of you is Gomber's FRONT DOOR.
+
+> unlock door with red key
+[ Gomber's                                               Score: 2  Moves: 17 ]
+You unlock the door with the key.
+
+> open door
+[ Gomber's                                               Score: 2  Moves: 18 ]
+You have opened the door.
+
+> get white egg
+[ Gomber's                                               Score: 3  Moves: 19 ]
+Bob and Kathy Gomber left you a big WHITE Easter EGG.  Isn't that nice?
+
+> get white egg
+[ Gomber's                                               Score: 3  Moves: 20 ]
+You pick up the white egg.
+
+> s
+[ Front Yard                                             Score: 3  Moves: 21 ]
+You are in the front yard.  EAST is the iron gate that
+leads to the street. If you go NORTH you will go to the Gomber's
+house. WEST are the stairs leading to the deck.
+   There is the LARGE TREE with oranges and grapefruit.
+   There is an OLD TREE.  It is dead.
+
+> w
+[ Stairs                                                 Score: 3  Moves: 22 ]
+These are the stairs from the deck down to the front yard. EAST is the front yard.  WEST is the front porch.
+
+> w
+[ Front Deck                                             Score: 3  Moves: 23 ]
+You are on the front deck. It is made of wood.  To the North is
+Kathy and Bob Gomber's house.  To the EAST are the stairs leading
+to the front yard.  To the WEST is the sliding glass door that leads
+to the living room.
+   A large glass  TABLE sits in the middle of the deck.
+   Around the TABLE are several deck CHAIRS.
+   On the table is a SMALL PLANT.
+
+> w
+[ Living Room                                            Score: 3  Moves: 24 ]
+You are in the living room.  Against one wall there is a set of
+stereo speakers.  A room divider divides the living room from the
+dining room.  To the NORTH is the door to your parent's bedroom.
+If you go WEST you will be in the dining room.  EAST is the
+sliding glass door leading to the porch.
+   There are two WHITE COUCHES arranged around a coffee table.
+   There is a new color TELEVISION SET sitting on the speakers.
+   Also sitting on the speakers is a FISH TANK with tropical fish.
+   There is some ELECTRONIC EQUIPMENT sitting on the room divider.
+
+> w
+[ Dining Room                                            Score: 3  Moves: 25 ]
+You are in the dining room.  To one side is a large dining room
+table covered with a tablecloth.  EAST you will enter the living
+room.  To the NORTHWEST (NW) is the opening to the hall while to
+the SOUTHWEST (SW) is the kitchen.
+   A RED FIREPLACE, made of brick, is against one wall.
+   Above the fireplace is a WOODEN MANTLE.
+   In the middle of the table is a NAPKIN HOLDER.
+   Behind the table is a Long, LOW CABINET
+
+> examine holder
+[ Dining Room                                            Score: 4  Moves: 26 ]
+Inside the napkins is an Easter Egg.  It is a bright Purple.
+
+> get purple egg
+[ Dining Room                                            Score: 4  Moves: 27 ]
+You pick up the purple egg.
+
+> examine mantle
+[ Dining Room                                            Score: 4  Moves: 28 ]
+On the Mantle are several objects.
+One of the objects is a Yellow Key.
+
+> get yellow key
+[ Dining Room                                            Score: 4  Moves: 29 ]
+You pick up the yellow key.
+
+> e
+[ Living Room                                            Score: 4  Moves: 30 ]
+You are in the living room.  Against one wall there is a set of
+stereo speakers.  A room divider divides the living room from the
+dining room.  To the NORTH is the door to your parent's bedroom.
+If you go WEST you will be in the dining room.  EAST is the
+sliding glass door leading to the porch.
+   There are two WHITE COUCHES arranged around a coffee table.
+   There is a new color TELEVISION SET sitting on the speakers.
+   Also sitting on the speakers is a FISH TANK with tropical fish.
+   There is some ELECTRONIC EQUIPMENT sitting on the room divider.
+
+> n
+[ Parent's Bedroom                                       Score: 4  Moves: 31 ]
+This is your parents bed room.  To the SOUTH is the door to
+the living room.  Another door, to the WEST, leads to your
+parent's bathroom.  Along one wall is a dresser.  It is covered
+with books.
+   In the middle of the room is a LARGE BED.
+   There is a TELEVISION SET on the dresser
+   Right next to you is the CLOSET DOOR.
+   There is a BLACK BOOK here.
+
+> unlock door with yellow key
+[ Parent's Bedroom                                       Score: 4  Moves: 32 ]
+You unlock the door with the key.
+
+> open door
+[ Parent's Bedroom                                       Score: 4  Moves: 33 ]
+You have opened the door.
+
+> get green egg
+[ Parent's Bedroom                                       Score: 5  Moves: 34 ]
+Inside the closet is a Green Egg. Boy, this was a tough one.  That Bink. You'd like to lock HIM in the closet.
+
+> get green egg
+[ Parent's Bedroom                                       Score: 5  Moves: 35 ]
+You pick up the green egg.
+
+> s
+[ Living Room                                            Score: 5  Moves: 36 ]
+You are in the living room.  Against one wall there is a set of
+stereo speakers.  A room divider divides the living room from the
+dining room.  To the NORTH is the door to your parent's bedroom.
+If you go WEST you will be in the dining room.  EAST is the
+sliding glass door leading to the porch.
+   There are two WHITE COUCHES arranged around a coffee table.
+   There is a new color TELEVISION SET sitting on the speakers.
+   Also sitting on the speakers is a FISH TANK with tropical fish.
+   There is some ELECTRONIC EQUIPMENT sitting on the room divider.
+
+> w
+[ Dining Room                                            Score: 5  Moves: 37 ]
+You are in the dining room.  To one side is a large dining room
+table covered with a tablecloth.  EAST you will enter the living
+room.  To the NORTHWEST (NW) is the opening to the hall while to
+the SOUTHWEST (SW) is the kitchen.
+   A RED FIREPLACE, made of brick, is against one wall.
+   Above the fireplace is a WOODEN MANTLE.
+   In the middle of the table is a NAPKIN HOLDER.
+   Behind the table is a Long, LOW CABINET
+
+> nw
+[ Hall                                                   Score: 5  Moves: 38 ]
+You are in the small hall.  To the NORTHEAST (NE) is the door
+to the kid's room.  To the NORTHWEST (NW) is the door to the
+back bedroom.  WEST is the kid's bathroom. EAST is the Dining
+Room.
+   Along one wall is a LARGE CLOSET.
+
+> ne
+[ Kid's Room                                             Score: 5  Moves: 39 ]
+You are in Heather's room.  Heather and Alan the Bink sleep
+here. Where is he anyway?  You see your bed off to one side.
+The hall is SOUTH.
+   There is a WHITE DRESSER in the room.
+   There a bunch of ORANGE CRATES nailed to one wall.
+   There is a Purple Key here
+   There is an Orange Key here.
+
+> get purple key
+[ Kid's Room                                             Score: 5  Moves: 40 ]
+You pick up the purple key.
+
+> get orange key
+[ Kid's Room                                             Score: 5  Moves: 41 ]
+You pick up the orange key.
+
+> examine crates
+[ Kid's Room                                             Score: 6  Moves: 42 ]
+You carefully examine each orange crate looking for a toy to bribe Alan but you don't find any. What you do find is a Black Easter Egg.
+
+> get black egg
+[ Kid's Room                                             Score: 6  Moves: 43 ]
+You pick up the black egg.
+
+> s
+[ Hall                                                   Score: 6  Moves: 44 ]
+You are in the small hall.  To the NORTHEAST (NE) is the door
+to the kid's room.  To the NORTHWEST (NW) is the door to the
+back bedroom.  WEST is the kid's bathroom. EAST is the Dining
+Room.
+   Along one wall is a LARGE CLOSET.
+
+> unlock closet with brown key
+[ Hall                                                   Score: 6  Moves: 45 ]
+Alan the Bink is here.  He just grabbed your leg. "I am a Gate" says Alan the Bink.
+
+> pray
+[ Hall                                                   Score: 6  Moves: 46 ]
+You pray.  You see a bright light and a
+man dressed in pure white emerges from the light.  The man has marks on his hands.  Suddenly a strange look comes over Alan the Bink.  He lets go of your leg and has a big smile.  The man is gone and you are not even sure he was ever there. Nevertheless Alan the Bink is not hostile anymore.
+
+> unlock closet with brown key
+[ Hall                                                   Score: 6  Moves: 47 ]
+You unlock the closet with the key.
+
+> open closet
+[ Hall                                                   Score: 6  Moves: 48 ]
+You have opened the closet.
+
+> get striped egg
+[ Hall                                                   Score: 7  Moves: 49 ]
+You see a Striped Easter Egg.
+
+> get striped egg
+[ Hall                                                   Score: 7  Moves: 50 ]
+You pick up the striped egg.
+
+> w
+[ Bathroom                                               Score: 7  Moves: 51 ]
+You are in the kid's bathroom.  EAST is the
+hall.
+   There is a SHOWER STALL at one end of the room.
+
+> open stall
+[ Bathroom                                               Score: 7  Moves: 52 ]
+You have opened the stall.
+
+> get indigo egg
+[ Bathroom                                               Score: 8  Moves: 53 ]
+There is an Indigo Easter Egg hidden
+in the Shower Stall.
+
+> get indigo egg
+[ Bathroom                                               Score: 8  Moves: 54 ]
+You pick up the indigo egg.
+
+> e
+[ Hall                                                   Score: 8  Moves: 55 ]
+You are in the small hall.  To the NORTHEAST (NE) is the door
+to the kid's room.  To the NORTHWEST (NW) is the door to the
+back bedroom.  WEST is the kid's bathroom. EAST is the Dining
+Room.
+   Along one wall is a LARGE CLOSET.
+   Alan the Bink is here
+
+> e
+[ Dining Room                                            Score: 8  Moves: 56 ]
+You are in the dining room.  To one side is a large dining room
+table covered with a tablecloth.  EAST you will enter the living
+room.  To the NORTHWEST (NW) is the opening to the hall while to
+the SOUTHWEST (SW) is the kitchen.
+   A RED FIREPLACE, made of brick, is against one wall.
+   Above the fireplace is a WOODEN MANTLE.
+   In the middle of the table is a NAPKIN HOLDER.
+   Behind the table is a Long, LOW CABINET
+
+> unlock cabinet with orange key
+[ Dining Room                                            Score: 8  Moves: 57 ]
+You unlock the cabinet with the key.
+
+> open cabinet
+[ Dining Room                                            Score: 8  Moves: 58 ]
+You have opened the cabinet.
+
+> get brown egg
+[ Dining Room                                            Score: 9  Moves: 59 ]
+You see a Brown Easter Egg.
+
+> get brown egg
+[ Dining Room                                            Score: 9  Moves: 60 ]
+You pick up the brown egg.
+
+> sw
+[ Kitchen                                                Score: 9  Moves: 61 ]
+This is the kitchen.  All the cabinet doors are open.  Pots and pans are spread all over the floor, signs that Alan the Bink is near. EAST is the way to the dining room. A door outside to the back yard is WEST.
+
+> get pot
+[ Kitchen                                                Score: 9  Moves: 62 ]
+You pick up the metal pot.
+
+> w
+[ Backyard                                               Score: 9  Moves: 63 ]
+You are in the back yard.
+WEST is the playhouse.
+EAST is the door to the kitchen.
+NORTH is the door to the den.
+   There is a LARGE SWINGSET in the middle of the yard.
+   There is a covered SAND BOX in the yard against the house.
+
+> open sand box
+[ Backyard                                               Score: 9  Moves: 64 ]
+You have opened the box.
+
+> get blue toy
+[ Backyard                                               Score: 9  Moves: 65 ]
+You see a Blue Toy.
+
+> get blue toy
+[ Backyard                                               Score: 9  Moves: 66 ]
+You pick up the blue toy.
+
+> w
+[ Playhouse                                              Score: 9  Moves: 67 ]
+You are in the playhouse.  The back yard is EAST.
+   There is a RED WAGON in the playhouse.
+   There is a LARGE BOX.
+   There is a Purple Toy here.
+
+> push wagon
+[ Playhouse                                             Score: 10  Moves: 68 ]
+You move the Red Wagon.  You see several old blocks of wood. In the woodpile is a Violet Easter Egg.
+
+> get violet egg
+[ Playhouse                                             Score: 10  Moves: 69 ]
+You pick up the violet egg.
+
+> open box
+[ Playhouse                                             Score: 10  Moves: 70 ]
+You have opened the box.
+
+> get red toy
+[ Playhouse                                             Score: 10  Moves: 71 ]
+There is a red toy hidden in the box.
+
+> get red toy
+[ Playhouse                                             Score: 10  Moves: 72 ]
+You pick up the red toy.
+
+> get purple toy
+[ Playhouse                                             Score: 10  Moves: 73 ]
+You pick up the purple toy.
+
+> e
+[ Backyard                                              Score: 10  Moves: 74 ]
+You are in the back yard.
+WEST is the playhouse.
+EAST is the door to the kitchen.
+NORTH is the door to the den.
+   There is a LARGE SWINGSET in the middle of the yard.
+   There is a covered SAND BOX in the yard against the house.
+
+> climb ladder
+[ Top of Slide                                          Score: 10  Moves: 75 ]
+Although you are a little afraid you manage to climb the ladder to the top of the swing set.  It is very high up here. You can either climb DOWN the ladder or you can SLIDE. Either way you wind up in the back yard.
+
+You are at the top of the slide.
+
+> slide
+[ Backyard                                              Score: 11  Moves: 76 ]
+As you slide down the swingset your foot touches a Blue Easter Egg that your daddy stuck to the middle of the slide with scotch tape.  You grab for the egg but it rolls down the slide with you.  Both you and the egg hit the grass with a plop!
+
+You are in the back yard.
+WEST is the playhouse.
+EAST is the door to the kitchen.
+NORTH is the door to the den.
+   There is a LARGE SWINGSET in the middle of the yard.
+   There is a covered SAND BOX in the yard against the house.
+
+   There is a Blue Easter Egg Here.
+
+> get blue egg
+[ Backyard                                              Score: 11  Moves: 77 ]
+You pick up the blue egg.
+
+> e
+[ Kitchen                                               Score: 11  Moves: 78 ]
+This is the kitchen.  All the cabinet doors are open.  Pots and pans are spread all over the floor, signs that Alan the Bink is near. EAST is the way to the dining room. A door outside to the back yard is WEST.
+
+> e
+[ Dining Room                                           Score: 11  Moves: 79 ]
+You are in the dining room.  To one side is a large dining room
+table covered with a tablecloth.  EAST you will enter the living
+room.  To the NORTHWEST (NW) is the opening to the hall while to
+the SOUTHWEST (SW) is the kitchen.
+   A RED FIREPLACE, made of brick, is against one wall.
+   Above the fireplace is a WOODEN MANTLE.
+   In the middle of the table is a NAPKIN HOLDER.
+   Behind the table is a Long, LOW CABINET
+
+> e
+[ Living Room                                           Score: 11  Moves: 80 ]
+You are in the living room.  Against one wall there is a set of
+stereo speakers.  A room divider divides the living room from the
+dining room.  To the NORTH is the door to your parent's bedroom.
+If you go WEST you will be in the dining room.  EAST is the
+sliding glass door leading to the porch.
+   There are two WHITE COUCHES arranged around a coffee table.
+   There is a new color TELEVISION SET sitting on the speakers.
+   Also sitting on the speakers is a FISH TANK with tropical fish.
+   There is some ELECTRONIC EQUIPMENT sitting on the room divider.
+
+> n
+[ Parent's Bedroom                                      Score: 11  Moves: 81 ]
+This is your parents bed room.  To the SOUTH is the door to
+the living room.  Another door, to the WEST, leads to your
+parent's bathroom.  Along one wall is a dresser.  It is covered
+with books.
+   In the middle of the room is a LARGE BED.
+   There is a TELEVISION SET on the dresser
+   Right next to you is the CLOSET DOOR.
+   There is a BLACK BOOK here.
+
+> w
+[ Bathroom                                              Score: 11  Moves: 82 ]
+This is your mother and father's bathroom.  On the EAST
+wall is the door to your parent's bedroom.
+   There is a WASH BASIN here.
+   Above the Wash Basin there is a LONG CABINET.
+   At the end of the room is a glass SHOWER DOOR.
+
+> unlock shower door with purple key
+[ Bathroom                                              Score: 11  Moves: 83 ]
+You unlock the door with the key.
+
+> open door
+[ Bathroom                                              Score: 12  Moves: 84 ]
+You open the shower door.  In the shower are several objects.  You reach for a rubber duckie but it's stuck to the bath tub.  Then you notice a Yellow Easter Egg sitting next to the rubber duckie.
+
+> get yellow egg
+[ Bathroom                                              Score: 12  Moves: 85 ]
+You pick up the yellow egg.
+
+> fill pot
+[ Bathroom                                              Score: 12  Moves: 86 ]
+You Fill the Pot with water
+
+> e
+[ Parent's Bedroom                                      Score: 12  Moves: 87 ]
+This is your parents bed room.  To the SOUTH is the door to
+the living room.  Another door, to the WEST, leads to your
+parent's bathroom.  Along one wall is a dresser.  It is covered
+with books.
+   In the middle of the room is a LARGE BED.
+   There is a TELEVISION SET on the dresser
+   Right next to you is the CLOSET DOOR.
+   There is a BLACK BOOK here.
+
+> s
+[ Living Room                                           Score: 12  Moves: 88 ]
+You are in the living room.  Against one wall there is a set of
+stereo speakers.  A room divider divides the living room from the
+dining room.  To the NORTH is the door to your parent's bedroom.
+If you go WEST you will be in the dining room.  EAST is the
+sliding glass door leading to the porch.
+   There are two WHITE COUCHES arranged around a coffee table.
+   There is a new color TELEVISION SET sitting on the speakers.
+   Also sitting on the speakers is a FISH TANK with tropical fish.
+   There is some ELECTRONIC EQUIPMENT sitting on the room divider.
+
+> w
+[ Dining Room                                           Score: 12  Moves: 89 ]
+You are in the dining room.  To one side is a large dining room
+table covered with a tablecloth.  EAST you will enter the living
+room.  To the NORTHWEST (NW) is the opening to the hall while to
+the SOUTHWEST (SW) is the kitchen.
+   A RED FIREPLACE, made of brick, is against one wall.
+   Above the fireplace is a WOODEN MANTLE.
+   In the middle of the table is a NAPKIN HOLDER.
+   Behind the table is a Long, LOW CABINET
+
+> douse fire
+[ Dining Room                                           Score: 12  Moves: 90 ]
+You pour the water on the fire.  The flames sputter and
+die and fill the room with smoke. After the smoke clears
+you see a doorway in the fireplace. Cautiously you open the
+door and find yourself in a secret room.  In the middle of
+the room is a large wooden table. On it is a piece of paper
+that must have been there for years.  There is some writing on
+the paper. It says:
+   "CONGRATULATIONS YOU HAVE WON THE GAME!
+    Thank you for playing this game.  Please send a
+    report to the authors telling them how you liked it. In
+    return we will send you an 'Official' certificate that
+    certifies that you have successfully solved the game.
+    To receive a copy of the sequel send the code numbers
+    4148 along with a reasonable amount to cover the disk
+    postage and handling---Tom & Ginnie Reynolds"
+
+> 
+<end of input>

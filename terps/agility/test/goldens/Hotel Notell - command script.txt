@@ -1,0 +1,429 @@
+# Hotel Notell: full 200/200 winning route (jail -> robe swap -> Mayor's diary -> evidence to Eve)
+
+# --- morning: room 501, hotel, park
+se
+get clothes
+wear clothes
+nw
+nw
+open nightstand
+get note
+get pills
+get watch
+e
+kick alarm
+e
+push button
+push 1
+get key
+look under couch
+get change
+give note to prostitute
+push button
+push 5
+w
+unlock door
+use telephone
+none
+e
+e
+unlock door
+w
+push button
+push 1
+s
+w
+get bottle
+e
+e
+e
+e
+give bottle to bum
+e
+s
+look under sink
+n
+e
+read graffiti
+w
+w
+w
+w
+w
+n
+give dollars to prostitute
+get key
+look down
+look down
+look down
+d
+open can
+get all
+examine flyer
+u
+e
+d
+w
+push button
+push 1
+s
+e
+e
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+examine watch
+e
+e
+e
+use condom
+w
+w
+w
+w
+n
+sit table
+buy coffee
+s
+w
+n
+push button
+push 5
+w
+unlock door
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+use telephone
+555-1234
+e
+e
+push button
+push 1
+s
+# --- wait for evening
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+examine watch
+w
+knock on door
+none
+# --- casino, City Hall street, room 301 -> jail
+use machine
+use machine
+e
+e
+n
+read directory
+n
+e
+e
+e
+e
+get berries
+s
+get camera
+s
+w
+w
+w
+w
+w
+n
+push button
+push 3
+w
+knock on door
+# photographing Chief Neal gets you jailed; the camera (now holding the evidence) goes to the station
+get picture
+# --- jail: swap places with Bojingles, recover the bag of belongings
+talk to cellmate
+get robe
+z
+z
+z
+z
+get bag
+open bag
+get change
+# this turn is swallowed when the Sergeant returns to his desk (Cnt9 hits 5)
+z
+n
+# robe comes off automatically on the street
+w
+w
+w
+w
+w
+w
+w
+n
+# --- room 501: call the Mayor's Hotline (unlocks the City Hall elevator)
+push button
+push 5
+w
+unlock door
+use telephone
+none
+get red berries
+get casino card
+e
+e
+push button
+push 1
+s
+# --- back room -> City Hall vestibule; robe on, pocketknife works the key slot
+w
+knock on door
+none
+e
+e
+n
+push button
+wear robe
+use pocketknife
+# --- Mayor's office: fake death with the berries, take the diary, leave before the henchmen arrive
+w
+squeeze berries
+open desk
+get diary
+e
+push button
+push 1
+# --- east end of the street: hand the three pieces of evidence to Eve and Tom
+n
+e
+e
+e
+e
+e
+e
+e
+give card to eve
+give camera to eve
+give diary to eve
+score
+quit

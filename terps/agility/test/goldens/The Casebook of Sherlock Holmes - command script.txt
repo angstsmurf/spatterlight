@@ -1,0 +1,144 @@
+
+
+# --- case 1
+1
+walk to scotland_yard
+walk to 221b
+walton
+catapult
+jealousy
+n
+y
+2
+walk to scotland_yard
+walk to 221b
+constance
+leash
+adultery
+n
+y
+3
+walk to scotland_yard
+walk to 221b
+harold smythe
+fraud
+n
+y
+4
+walk to scotland_yard
+walk to 221b
+bellford
+not
+behind
+n
+y
+5
+walk to scotland_yard
+walk to 221b
+robert simms
+fork
+revenge
+n
+y
+6
+walk to scotland_yard
+walk to 221b
+shirley billford
+inheritance
+pitcher
+n
+y
+7
+walk to scotland_yard
+walk to 221b
+denise whipple
+female
+ruth jeffreys
+n
+y
+8
+walk to scotland_yard
+walk to 221b
+chuck wellington
+helicopter
+squash
+n
+y
+9
+walk to scotland_yard
+walk to 221b
+robert grant
+poison
+blackmail
+n
+y
+10
+walk to scotland_yard
+walk to 221b
+ferry
+double agent
+n
+y
+11
+walk to scotland_yard
+walk to 221b
+captain wienburger
+rammed
+stealing fares
+n
+y
+12
+walk to scotland_yard
+walk to 221b
+fingers malone
+strangled
+bank robbery
+n
+y
+13
+walk to scotland_yard
+walk to 221b
+martin lindstrom
+gambling debt
+poison needle
+n
+y
+14
+walk to scotland_yard
+walk to 221b
+lester freeman
+dagger
+jade smuggling
+n
+y
+15
+walk to scotland_yard
+walk to 221b
+jake salisbury
+revenge
+you are sentenced to die for your part in sending me to prison
+n
+y
+16
+walk to scotland_yard
+walk to 221b
+joshua worms
+buried treasure
+n
+y
+17
+walk to scotland_yard
+walk to 221b
+mark johnson
+melted
+n
+y
+18
+walk to scotland_yard
+walk to 221b
+john wright
+stole
+rejected proposal
+n
+n
+q

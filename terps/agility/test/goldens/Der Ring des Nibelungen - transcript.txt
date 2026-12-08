@@ -1,0 +1,495 @@
+
+Loading game...
+
+                          Der Ring des Nibelungen
+                              A Text Adventure
+                   Based on the Operas of Richard Wagner
+             copyrightum Anno Dei MCMLXXXVIII Michael R. Harris
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+It is dark here, except for a strange, ethereal glow from a poorly defined region directly in front of you. Others are gathered here, gazing at the marvel --- some in awe, some in reverence, even a few (brave souls) in derision. Beside you is your companion of many years --- loyal, constant, bravely facing your perils as their own. You know that the battle before you will be fraught with adversity, but you are determined to prevail. "Onward!", you say. "Show me mine enemy!" In other words ...
+
+Your spouse has dragged you to the opera again. You, hunched down in your seat ($57.00), wearing a rented formal outfit ($73.50), have entered Opera Appreciation Mode.
+
+In your dream ...
+
+[Press any key...]
+
+[ Clearing                                                Score: 0  Moves: 0 ]
+You are standing in a wide clearing in a dense forest, wondering how you got here. A path descends into the forest to the south and east; behind you, to the north, a small tunnel appears in a rock face.
+
+> s
+[ Forest Path                                             Score: 0  Moves: 1 ]
+You stand in a tiny clearing of sorts in a dense forest; tall
+trees all but block the sunlight. The path goes north and south;
+from the west, you hear something rustling.
+   There is a red canvas bag here, nailed to a tree.
+   There are some small rocks here, lying around the clearing.
+   There is a crazed Opera Guild Volunteer here.
+
+> throw rocks at volunteer
+[ Forest Path                                             Score: 0  Moves: 2 ]
+You give the rock a skilled, accurate toss (sidearmed), and it strikes the attacking mutant Opera Guild Volunteer right on the temple. Lightening appears at the spot where it struck her skull, and she cries out, "Toreador, your prize is love!" Not knowing just what to make of this, all you can do is watch as the mutant dissipates in a small, discrete "puff".
+
+> open bag
+[ Forest Path                                             Score: 0  Moves: 3 ]
+You have opened the bag.
+Inside, you see the following:
+   There is an opera program here.
+
+> get program
+[ Forest Path                                             Score: 0  Moves: 4 ]
+You pick up the opera program.
+
+> open program
+[ Forest Path                                            Score: 10  Moves: 5 ]
+You have opened the program.
+Inside, you see the following:
+   special coupon
+
+> get coupon
+[ Forest Path                                            Score: 10  Moves: 6 ]
+You pick up the special coupon.
+
+> w
+[ Back Porch                                             Score: 10  Moves: 7 ]
+You're in a small stone cubicle, about the size of your average
+shower stall. To the east, there is an exit, through a thick
+stand of trees.
+   There is a large skeleton key here. ( hanging on the perch )
+   There is a cockatoo perched here, smiling.
+
+> get key
+[ Back Porch                                             Score: 10  Moves: 8 ]
+You pick up the skeleton key.
+
+> e
+[ Forest Path                                            Score: 10  Moves: 9 ]
+You stand in a tiny clearing of sorts in a dense forest; tall
+trees all but block the sunlight. The path goes north and south;
+from the west, you hear something rustling.
+   There is a red canvas bag here, nailed to a tree.
+
+> s
+[ Front Porch                                           Score: 10  Moves: 10 ]
+The terrain is getting rocky; as evidence, you're now standing on a wide shelf of rock. The south side of the shelf drops precipitously down to a river, far below, as does the eastern side; between these two, there is a slope down to some kind of ledge. To the west, a hill looms high over the trees. There is a kind of smell here, hard to define.
+
+> se
+[ Rock Shelf                                            Score: 10  Moves: 11 ]
+You emerge onto a small, nearly round shelf of rock; on all sides
+except the north, it drops down to the river, far below. The exit
+is to the northeast, back up the path. "What a view!" you think,
+nearly falling off the edge like a damn fool.
+   In the north face, you can see an iron door.
+
+> unlock door with key
+[ Rock Shelf                                            Score: 10  Moves: 12 ]
+You unlock the door with the key.
+
+> open door
+[ Rock Shelf                                            Score: 10  Moves: 13 ]
+You have opened the door.
+Inside, you see the following:
+   There are some lumps of black coal here.
+   A straw whiskbroom is here. ( in the door )
+
+> get coal
+[ Rock Shelf                                            Score: 10  Moves: 14 ]
+You pick up the black coal.
+
+> nw
+[ Front Porch                                           Score: 10  Moves: 15 ]
+The terrain is getting rocky; as evidence, you're now standing on a wide shelf of rock. The south side of the shelf drops precipitously down to a river, far below, as does the eastern side; between these two, there is a slope down to some kind of ledge. To the west, a hill looms high over the trees. There is a kind of smell here, hard to define.
+
+> n
+[ Forest Path                                           Score: 10  Moves: 16 ]
+You stand in a tiny clearing of sorts in a dense forest; tall
+trees all but block the sunlight. The path goes north and south;
+from the west, you hear something rustling.
+   There is a red canvas bag here, nailed to a tree.
+
+> n
+[ Clearing                                              Score: 10  Moves: 17 ]
+You are standing in a wide clearing in a dense forest, wondering how you got here. A path descends into the forest to the south and east; behind you, to the north, a small tunnel appears in a rock face.
+
+> n
+[ Tunnel                                                Score: 10  Moves: 18 ]
+It is dark. You can't see anything.
+
+> n
+[ Tunnel                                                Score: 10  Moves: 19 ]
+It is dark. You can't see anything.
+
+> n
+[ Mimas' Cave                                           Score: 10  Moves: 20 ]
+This is a vast cave, the roof lost in shadow. Water drips down
+the side, and a natural spring rises from the floor near the
+center of the room. Metalwork, some half-finished, clutters the
+floor. There appears to be an opening in the eastern wall, and a
+tunnel in the southern wall from which you entered.
+   There is a forge here, with a fire burning inside.
+   Mimas the dwarf is here, cursing.
+
+> e
+[ Storage Area                                          Score: 10  Moves: 21 ]
+This is a small pocket off of the main cave, packed with junk,
+dwarf-style.
+   There is a wooden box here.
+   An old, rusted railroad spike lies here.
+   An iron horseshoe is here. ( hanging on the wall )
+
+> open box
+[ Storage Area                                          Score: 10  Moves: 22 ]
+You have opened the box.
+Inside, you see the following:
+   There are some pieces of a shiny metal here.
+
+> get pieces
+[ Storage Area                                          Score: 10  Moves: 23 ]
+You pick up the metal pieces.
+
+> w
+[ Mimas' Cave                                           Score: 10  Moves: 24 ]
+This is a vast cave, the roof lost in shadow. Water drips down
+the side, and a natural spring rises from the floor near the
+center of the room. Metalwork, some half-finished, clutters the
+floor. There appears to be an opening in the eastern wall, and a
+tunnel in the southern wall from which you entered.
+   There is a forge here, with a fire burning inside.
+   Mimas the dwarf is here, cursing.
+
+> put coal in forge
+[ Mimas' Cave                                           Score: 10  Moves: 25 ]
+As the coal is consumed by the fire, the forge becomes blazing hot, causing you to back away.
+
+> forge pieces
+[ Mimas' Cave                                           Score: 10  Moves: 26 ]
+I dare you to type that command again.
+
+> forge pieces
+[ Mimas' Cave                                           Score: 35  Moves: 27 ]
+Pretty tough, are we? OK ......
+
+You stride confidantly to the forge, pick up a hammer lying nearby, and, bending over the blazing forge, set to work. Behind you, you hear Mimas sneer. "So, he found the pieces. Big Fat Hairy Deal. If he thinks that's gonna be good enough, he's gonna get the biggest disappointment since his first beer. Hell, I've been working towards that for several millennia, and I'm one of the most experi&#%$*(@#", becoming strangely quiescent as your hammer strikes his left nostril.
+
+Sevaral hours and two arias later, you rise from the forge and plunge the white-hot sword into the trough of Artesian Spring water next to the forge. Through the steam rising around you, you can see Mimas, his eyes glaring in fury at your triumph. You hold aloft Nothung, the sword of your father (your real father, not Mimas).
+
+The dwarf seems to be getting angrier.
+
+> attack dwarf with sword
+[ Mimas' Cave                                           Score: 35  Moves: 28 ]
+You attack Mimas with the sword, still smouldering from the heat of the forge despite the chilling bath. True to the warrior heritage of his race, Mimas hauls ass towards the cave exit pronto. In only a few steps (you are, after all, considerably taller), you cut him off and, before he can raise his voice to beg for mercy, you strike him down. Just as well --- you never really liked him anyway.
+
+Still, somehow, you shed a tear for this act of violence. Would that the world did not work in such cruel ways.
+
+> s
+[ Tunnel                                                Score: 35  Moves: 29 ]
+You are in a rocky tunnel about four feet wide.
+
+> s
+[ Tunnel                                                Score: 35  Moves: 30 ]
+You are in a rocky tunnel about four feet wide.
+   There is a small metal tube here.
+
+> get tube
+[ Tunnel                                                Score: 35  Moves: 31 ]
+You pick up the metal tube.
+
+> s
+[ Clearing                                              Score: 35  Moves: 32 ]
+You are standing in a wide clearing in a dense forest, wondering how you got here. A path descends into the forest to the south and east; behind you, to the north, a small tunnel appears in a rock face.
+
+> s
+[ Forest Path                                           Score: 35  Moves: 33 ]
+You stand in a tiny clearing of sorts in a dense forest; tall
+trees all but block the sunlight. The path goes north and south;
+from the west, you hear something rustling.
+   There is a red canvas bag here, nailed to a tree.
+
+> s
+[ Front Porch                                           Score: 35  Moves: 34 ]
+The terrain is getting rocky; as evidence, you're now standing on a wide shelf of rock. The south side of the shelf drops precipitously down to a river, far below, as does the eastern side; between these two, there is a slope down to some kind of ledge. To the west, a hill looms high over the trees. There is a kind of smell here, hard to define.
+
+> w
+[ Fafner's Cave                                         Score: 35  Moves: 35 ]
+You're in a big cavern; it smells like rotten eggs lie everywhere.
+   There are simply troves of treasure spread all over the floor.
+   There is a really massive dragon here, by the name of Fafner.
+The dragon seems to be getting angrier.
+
+> attack dragon with sword
+[ Fafner's Cave                                         Score: 35  Moves: 36 ]
+As the dragon rears high above you, roaring, you step forward and stab with Nothung, striking him in the heart! Nothung bites deeply, and Fafner screams in agony, shaking the walls of the cave itself. You spring away as the great bulk falls. Slowly, in the ensuing silence, the shape of the dragon dissolves slowly into that of a large man, some eleven or twelve feet tall, mortally wounded. He looks up at you with sad eyes, then speaks. "I suppose you did this for her," he whispers. "How beautiful she was!" Then his head drops to the stone floor, and his body disappears, leaving only a pool of blood.
+
+Suddenly the cave fills with light, as what seems like thousands of dwarves scurry in with their torches, accompanied by hundreds of fluttering birds. "Thanks, pal" squeaks one of the dwarves, but in the confusion and the smoke from the torches, you can think of nothing to say. Minutes later, the place clears out, and you alone stand in the middle of an empty cave - except for the birds, who are finding lots of neat insects to munch on (dragons are not known for their hygiene). It appears that the dwarves have taken the entire treasure hoard!
+
+As you stand, somewhat abashed, you notice that the blood has dripped onto your hand, and you feel a strange tingling in your throat. Your hand burns like fire.
+
+> drink blood
+[ Fafner's Cave                                         Score: 55  Moves: 37 ]
+As you drink the blood, the tingling sensation disappears. Then it occurs to you that the birds are saying something other than "chirp" and "tweet" (which they never really say anyway). In fact, they seem to be expressing interest in the little room to the north.
+
+> n
+[ Hidden Room                                           Score: 70  Moves: 38 ]
+It looks like the dwarves missed this place, in their frantic
+grab at Fafner's treasure. Lucky you.
+   There is a magic helmet here.
+
+> get helmet
+[ Hidden Room                                           Score: 70  Moves: 39 ]
+You pick up the magic helmet.
+
+> s
+[ Fafner's Cave                                         Score: 70  Moves: 40 ]
+You're in a big cavern; it smells like rotten eggs lie everywhere.
+
+> e
+[ Front Porch                                           Score: 70  Moves: 41 ]
+The terrain is getting rocky; as evidence, you're now standing on a wide shelf of rock. The south side of the shelf drops precipitously down to a river, far below, as does the eastern side; between these two, there is a slope down to some kind of ledge. To the west, a hill looms high over the trees. There is a kind of smell here, hard to define.
+
+> n
+Suddenly, you hear a piercing cry, and instinctively look upward to see two huge, black ravens circling overhead. Amazed, you find yourself able to understand their speech!
+
+"Beware the Tarnhelm!" cries one.
+"Ignore him, he's lying!" cries the other. "Am not!" "Am too!" "Am not!" "Liar!" "Liar!"
+
+Gradually, their speech fades in the distance.
+          --- HIT ANY KEY ---
+
+[ Forest Path                                           Score: 70  Moves: 42 ]
+You stand in a tiny clearing of sorts in a dense forest; tall
+trees all but block the sunlight. The path goes north and south;
+from the west, you hear something rustling.
+   There is a red canvas bag here, nailed to a tree.
+
+> w
+[ Back Porch                                            Score: 70  Moves: 43 ]
+You're in a small stone cubicle, about the size of your average
+shower stall. To the east, there is an exit, through a thick
+stand of trees.
+   There is a cockatoo perched here, smiling.
+
+> down
+[ Gibichings Hall                                       Score: 95  Moves: 44 ]
+"Eeeraaaaccchhh " opines the cockatoo. The stone floor dissolves beneath you, and suddenly ....
+
+You appear to be in a cavern underground, equipped as a large, if simple, living quarters. There are eight exits from the room, each with an archway; above each archway is writing in dwarvish characters, which frankly means nothing to you.
+
+> sw
+[ Dwarf Throne Room, North End                          Score: 95  Moves: 45 ]
+You're standing in a large stone hall with a high (for dwarves) ceiling, and rows of columns on either side. At the far end, to the south, you can see a raised dias with drapings. The other exit is back where you came from, northeast. Torches on either side, behind the columns, crisscross the floor with quavering shadows.
+
+> s
+[ Dwarf Throne Room, South End                          Score: 95  Moves: 46 ]
+This is the south end of a long stone hallway. Before you stands
+a throne, or what you expect must be a throne in dwarf scale.
+A few torches glow dimly on the wall. Faintly, so faint that it's
+more of a feeling than a sensory preception, you hear a ringing
+sound. Doesn't seem to be anything interesting here --- might as
+well leave.
+   A dwarf-king's empty throne is here.
+
+> push throne
+[ Sweat Shop                                           Score: 105  Moves: 47 ]
+As you tip back the throne, a stone trap door is revealed. Gripping the iron ring, you pull --- and it opens! Hot damn! You hear the sound of hammers, far below. Casting common sense to the seven winds, you descend the precipitous iron spiral staircase with its classic Victorian railing (dwarf kings are nothing if not stylish), and emerge onto a vast work floor.
+
+This is a huge room with hundreds of forges and anvils, with a
+matching number of dwarves chained to them. It's really quite
+loud. Near the center of the room is a little three-walled work
+area, containing a few nice looking office pieces. The iron
+staircase, leading back up to the throne room, is the only exit.
+   There's an albino chimpanzee here, gnashing his little teeth.
+
+> open matchbox
+[ Sweat Shop                                           Score: 105  Moves: 48 ]
+You have opened the matchbox.
+Inside, you see the following:
+   waterproof matches ( in the matchbox )
+
+> light matches
+[ Sweat Shop                                           Score: 105  Moves: 49 ]
+As you strike the match, it bursts into flames, crackling in a lively and reassuring manner. But it looks like it won't last long. The chimpanzee seems to be getting angrier.
+
+> light program
+[ Sweat Shop                                           Score: 130  Moves: 50 ]
+As the program bursts into flames, you can see the poor chimp's eyes literally burn with pain. Screaming, he scrambles blindly away, finally reaching a tiny exit hole, and disappears. The dwarves, unmoved, continue their work.
+
+This is a huge room with hundreds of forges, anvils, and poor
+little slave dwarves chained to them. An iron-railed staircase
+leads upwards, to the throne room.
+   There's a really nice rolltop desk here.
+   You see a tiny red button. ( on the desk )
+   You see a tiny green button. ( on the desk )
+   Alberich, the boss dwarf, is practicing One Minute Management.
+
+> push green button
+The burning match emits a final sputter and goes out.
+
+"Hello. You have activated the Security Query system. Please answer the question to access the interior of the desk. An incorrect response will unfortunately result in destruction. Thank you, and have a nice day."
+
+ WHAT IS YOUR CHARACTER'S NAME?
+
+siegfried
+[ Sweat Shop                                           Score: 130  Moves: 51 ]
+The nice voice returns. "Thank you." As you watch in relief, the desk emits a discrete "click", and the roll top rolls, revealing a typical cluttered desktop.
+
+> get envelope
+[ Sweat Shop                                           Score: 130  Moves: 52 ]
+You pick up the letter-sized envelope.
+
+> open envelope
+[ Sweat Shop                                           Score: 230  Moves: 53 ]
+You have opened the envelope.
+Inside, you see the following:
+   dwarvish ring ( in the envelope )
+
+> get ring
+[ Sweat Shop                                           Score: 230  Moves: 54 ]
+You pick up the dwarvish ring.
+
+> get letter opener
+[ Sweat Shop                                           Score: 230  Moves: 55 ]
+You pick up the letter opener.
+
+> u
+[ Dwarf Throne Room, South End                         Score: 230  Moves: 56 ]
+This is the south end of a long stone hallway. Before you stands
+a throne, or what you expect must be a throne in dwarf scale.
+A few torches glow dimly on the wall. Faintly, so faint that it's
+more of a feeling than a sensory preception, you hear a ringing
+sound. Doesn't seem to be anything interesting here --- might as
+well leave.
+   A dwarf-king's empty throne is here.
+
+> n
+[ Dwarf Throne Room, North End                         Score: 230  Moves: 57 ]
+You're standing in a large stone hall with a high (for dwarves) ceiling, and rows of columns on either side. At the far end, to the south, you can see a raised dias with drapings. The other exit is back where you came from, northeast. Torches on either side, behind the columns, crisscross the floor with quavering shadows.
+
+> ne
+[ Gibichings Hall                                      Score: 230  Moves: 58 ]
+You appear to be in a cavern underground, equipped as a large, if simple, living quarters. There are eight exits from the room, each with an archway; above each archway is writing in dwarvish characters, which frankly means nothing to you.
+
+> up
+[ Forest Path                                          Score: 230  Moves: 59 ]
+You hear a "whoosh" (or some such sound), and your friend the cockatoo appears. Frankly, not even the computer can explain what happens then, except to say that ....
+
+You stand in a tiny clearing of sorts in a dense forest; tall
+trees all but block the sunlight. The path goes north and south;
+from the west, you hear something rustling.
+   There is a red canvas bag here, nailed to a tree.
+
+> n
+[ Clearing                                             Score: 230  Moves: 60 ]
+You are standing in a wide clearing in a dense forest, wondering how you got here. A path descends into the forest to the south and east; behind you, to the north, a small tunnel appears in a rock face.
+
+> e
+[ Forest Path                                          Score: 230  Moves: 61 ]
+You see to the east a large, unfriendly-looking brick wall, probably built by a large, unfriendly-looking resident of these parts. There doesn't appear to be any way around the wall, not even through the thick, briared undergrowth surrounding it.
+
+   There's an old sailor-looking guy slouched against the wall.
+
+> give matches to sailor
+[ Forest Path                                          Score: 240  Moves: 62 ]
+The old man's eyes light up, and he gratefully takes the proffered match. You're about to offer him the box when he expertly strikes the match on the brick wall, in which an opening immediately appears. As the old man lights up his pipe, you spring through the opening. Made it! Snicker-snack! The opening closes behind you.
+
+Further along the path, you can see a wide, flat river, flowing serenely by. The path appears to go down to the bank, east of you. Behind you, you can see that the brick wall is actually transparent from this side, and that the old sailor is smoking merrily away. In fact, you could pass through it, to the west, if you'd like.
+
+> e
+[ Riverbank                                            Score: 240  Moves: 63 ]
+You're standing on a lush, green riverbank; before you is the Rhine river, flowing majestically past. Directly opposite you is the first rocky spur of a great mountain, which soars upwards such that you almost need to lean back to see the peak. There appears to be some kind of orange glow emitting from a point near the top of the mountain. Once, just once, you see a bright glint of reflection as the sun hits some highly polished object high on the mountain peak. Your breath is taken away with desire to go there, and conquer its mysteries.
+
+Unfortunately, you have no way to cross the river. The only way out is back east, the way you came.
+
+   There are three beautiful Rhinemaidens frolicking in the river.
+
+> wear helmet
+[ Riverbank                                            Score: 240  Moves: 64 ]
+You put on the helmet.
+
+> give ring to rhinemaidens
+[ Mountain Pass                                        Score: 265  Moves: 65 ]
+As the ring sails out over the river, the Rhinemaidens coo with joy, and one of them (actually it was Flosshilde) leaps up to grab the ring in mid-arc, doing a quick behind-the-back pass to Woglinde at point, who fires it to Wellgunde inside to set up for one of her famous "jo mamma" dunk shots. Thus satisfied, the Rhinemaidens disappear into the clear water.
+
+You, meanwhile, are watching all of this from high on that mountain peak you saw a little while ago.
+
+You find yourself in a wild mountain pass. In all directions save one, the pass drops away into oblivion; the only way is to the east, towards the mountain peak. But in your way stands a vast wall of flame, flickering and dancing. Occasionally, through the flames, you can see something ... but what, you can't make out.
+
+> remove helmet
+[ Mountain Pass                                        Score: 265  Moves: 66 ]
+Removing the Tarnhelm from your head, you feel much better.
+
+> drop fear
+[ Mountain Pass                                        Score: 265  Moves: 67 ]
+Even here, in the midst of dangers such as no man has faced before, you summon the inner strength needed to eliminate fear from your soul. Your mind and purpose are now clear.
+
+> e
+[ Brunnhilde's Rock                                    Score: 315  Moves: 68 ]
+You stride forward, seeming to part the flames with your very willpower. Which is, in fact, what happens.
+
+You stand near the top of a massive mountain in a deep bowl formed by surrounding rock walls; there is no exit except for a torturous path leading upwards to the uttermost highest point on the mountain, where you can see, occasionally, a reflective glint. The entire bowl of rock in which you stand is surrounded by leaping flames.
+
+A large obelisk, made of black glass, is here. There's an unusually-shaped hole on the front of the obelisk.
+
+> put letter opener in hole
+[ Brunnhilde's Rock                                    Score: 315  Moves: 69 ]
+As you insert the OPENER into the hole, you feel a surge of energy! Backing away (still holding the OPENER), you watch as a thin stripe of blazing white light appears just below the top of the desk --- slowly, the light spills out, as the top of the desk rises. When you eyes get used to the new brightness around you, you can see that ....
+
+You stand near the top of a massive mountain in a deep bowl formed by surrounding rock walls; there is no exit except for a torturous path leading upwards to the uttermost highest point on the mountain, where you can see, occasionally, a reflective glint. The entire bowl of rock in which you stand is surrounded by leaping flames.
+
+A large obelisk, made of black glass, is here. A beautiful woman is sleeping here, inside the obelisk.
+
+> kiss woman
+[ Brunnhilde's Rock                                    Score: 315  Moves: 70 ]
+A shimmering light seems to leap from where she lies! You back away, awe-stricken, as her beautiful, deep blue eyes slowly open from their long slumber. Slowly, shaking the sleep from her limbs, she rises. She looks at you, and comes towards you. You prepare for ..... well, think about it.
+
+Suddenly her seductive smile disappears, replaced by a look of panic. She runs to a small hand mirror, grabs it, and looks at her face. She puts her hand to her pale lips, and looks at you with hope.
+
+> give tube to woman
+[ Brunnhilde's Rock                                    Score: 315  Moves: 71 ]
+She gratefully takes the lipstick, and turns toward her mirror with a sly smile. A few minutes later, you lie on the stone bower together. Trying not to think of the cold, rough stone pressing against your back, the two of you spend a little time getting to know each other. Several hours, in fact.
+
+You rise, stretch, scratch. Smile.
+
+You stand near the top of a massive mountain in a deep bowl formed by surrounding rock walls; there is no exit except for a torturous path leading upwards to the uttermost highest point on the mountain, where you can see, occasionally, a reflective glint. The entire bowl of rock in which you stand is surrounded by leaping flames.
+
+A large obelisk, made of black glass, is here. Brunnhilde, the maiden warrior goddess, follows you.
+
+> u
+[ Entryway                                             Score: 315  Moves: 72 ]
+You arrive at a small, flat rock, precariously perched on the
+mountaintop and surrounded by an iron railing. Directly in front
+of you is a glass door, which occasionally reflects the
+intermittent sunlight bleeding through the dark, swift clouds.
+Through the glass door, you see a simple hallway.
+   There is a carven wooden sign over the door.
+   Brunnhilde, the maiden warrior goddess, follows you.
+   There's an usher here, looking calm and controlled.
+
+> give coupon to usher
+[ Wagner's Study                                       Score: 315  Moves: 72 ]
+"Thank you, Sir. Ma'am. This way." The usher touches a concealed button, and the glass door opens. A Boy appears inside. "May I take your tunic, Sir? House requires checking all weapons at the door, Sir." You argue, but to no avail, and Nothung gets put up in a rack by the door.
+
+The Boy shows you through the door, and points the way back. "Just follow the hallway, Sir. Ma'am. Good day."
+
+You wind your way through an elegantly appointed flat, finally reaching a stunning room --- glass on three sides, overlooking the Rhine valley and the surrounding mountains. In addition to the rich furnishings, there is a grand piano, commanding the entire room. At the piano sits a long-faced man in a beret, playing a gentle piece. He looks up, and says curtly, "Did you like it? My opera, I mean."
+
+You start to say something like "Opera? That's for snobs!", but Brunnhilde gives you a swift kick to the ankle, and says, "It was wonderful! A soul-enriching experience such as mortal man scarcely deserves! Can we use a bedroom?"
+
+The composer grunts, and returns to his work, gesturing. Brunnhilde grabs your arm and drags you into the indicated room, the two of you falling onto the massive oak bed as a single entity, heart, mind, body. As you fall into the very depths of soul-searing passion .....
+
+You get another kick. "Wake up! The opera's over, and you snored the entire time. Oaf."
+
+***** You have won! *****
+
+Your score is 315 (out of 315 possible). You have visited 23 locations (out of 27 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

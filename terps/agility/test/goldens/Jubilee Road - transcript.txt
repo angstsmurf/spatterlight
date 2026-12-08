@@ -1,0 +1,1774 @@
+
+Loading game...
+
+                               --------------  
+                                Jubilee Road   
+                               --------------  
+                             The Text Adventure
+                                  (c) 1993     
+                             Intelligence Ltd. 
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+[ Inside 'Lodge'                                          Score: 0  Moves: 0 ]
+You are currently inside the now very famous Jubilee road newsagents shop,
+also known to the locals as the 'Lodge'. This is the place of your work
+and all around you stands some very familar sights. Like the stationary Area
+and the papers Rack. To the south of where you currently are, is a walk-thru,
+which leads to the back of the newsagents.
+   The customers door
+   The paper display rack
+   The stationary area
+
+> 
+
+> search rack
+[ Inside 'Lodge'                                          Score: 1  Moves: 1 ]
+You look through the paper rack and find various magazines and newspapers about topics ranging from Fishing to Hair for women. You accidentally cause a magazine to fall to the floor, when you try to put back a newspaper in the wrong place.
+
+> get magazine
+[ Inside 'Lodge'                                          Score: 1  Moves: 2 ]
+You pick up the glossy magazine.
+
+> read magazine
+[ Inside 'Lodge'                                          Score: 1  Moves: 3 ]
+You flick through the magazine and find it is mostly houses and advertisements for estate agents, but you find a section under Newfield (where Jubilee road is located). One advert takes your total intrest, so you quickly read it.
+
+     PLANNING APLICATION.
+     AREA - NEWFIELD
+            JUBILLE ROAD to ARKWRIGHT ROAD
+
+It is hereby applyed that the area stated in the above on behalf of the applicator is under purchase contract to build on the said site. All enquires and protest to plan site to be brought to Council application centre by two weeks of advertised date. Telephone 2121 for information.
+
+When you have finished trying to read the advert, you are shocked that you only have one whole day to put a stop to the building on your road. You must organise a petition straight away!
+
+> search area
+[ Inside 'Lodge'                                          Score: 3  Moves: 4 ]
+You root through the stationary area and find a couple of items that you have the feeling might come in handy. Other than that, there is nothing of great interest in the stationary area.
+
+> get pen
+[ Inside 'Lodge'                                          Score: 3  Moves: 5 ]
+You pick up the ballpoint pen.
+
+> get pad
+[ Inside 'Lodge'                                          Score: 3  Moves: 6 ]
+You pick up the plain pad.
+
+> fill pad
+[ Inside 'Lodge'                                          Score: 3  Moves: 7 ]
+What a good idea, you carefully fill in the pages of the pad, which the headings address, name and details about the planning advertisement in the magazine. Now you can set to work getting those people in the area affected to sign the petition.
+
+> s
+[ Storeroom                                               Score: 3  Moves: 8 ]
+You are now inside the back storeroom of the 'Lodge' newsagents,
+this room looks like a small store area, mainly because of all the untidy
+Boxes lying around. Some of them have yet to be sorted and defenantly will
+require your attention soon. To the north is a walk-thru that leads back
+into the main shop.
+   The back door
+   The untidy storage boxes
+   Mrs Dot Wilson
+
+> open boxes
+[ Storeroom                                               Score: 3  Moves: 9 ]
+You open some of the boxes, they open quiet easily by just lifting the flaps on there sides.
+
+> attack spider
+[ Storeroom                                              Score: 3  Moves: 10 ]
+As you open the boxes, something very large and hairy leaps out at you, you just about dodge the leaping attacker. Dot screams with panic, "Aaahhhh, there it is, Kill it Rita!!!"
+
+"Kill It Rita", Dot screams!
+
+You quickly grab one of your shoes and with an almighty swing, hit the spider plump centre. There is an sickening quish sound and lots of blood and guts spat around the floor. In the panic though, Dot tries to jump onto the boxes but fails by a mile. She falls on her backside, dropping some change onto the floor. You are very relieved that the panic is all over, but Dot doesn't seem so sure!
+
+> search boxes
+[ Storeroom                                              Score: 4  Moves: 11 ]
+You take a look look inside the boxes, after a while of searching you come across something.
+
+   A key
+
+> get yale key
+[ Storeroom                                              Score: 4  Moves: 12 ]
+You pick up the yale key.
+
+> get change
+[ Storeroom                                              Score: 4  Moves: 13 ]
+You pick up the loose change.
+
+> sign pad
+[ Storeroom                                              Score: 5  Moves: 14 ]
+You hand the petition over to your friend and assistant Dot, she carefully reads the petition, whilst calling out "Rita, it's simply awfull! What are we to do?". She quickly scrawls her signature onto the paper and hands it back to you.
+
+> unlock back door with yale key
+[ Storeroom                                              Score: 5  Moves: 15 ]
+You unlock the door with the key.
+
+> open back door
+[ Storeroom                                              Score: 5  Moves: 16 ]
+You have opened the door.
+
+> go door
+[ Outside 'Lodge'                                        Score: 5  Moves: 17 ]
+As you go through the back door of the 'Lodge', Dot screams out, "Don't leave me alone, Riitttaaa!". You ignore her and leave anyway, shutting the door behind you.
+
+You are currently outside the side entrance of the 'lodge' newsagents,
+which is located on a small cul-de-sac, running from the north to the south.
+The staff entrance is just ahead of where you currently stand.
+   The back door
+
+> n
+[ Cul-de-sac                                             Score: 5  Moves: 18 ]
+You are currently in the middle of the small cul-de-sac, just off the main
+road to your north. To your east is the side of the 'Lodge' newsagents,
+where the main shop window is situated. Over to the west, passing a garden
+fence, you can see the small gardens of the new homes on the main road.
+The cul-de-sac continues to run southwards.
+   The 'Lodge' shop window
+   Some private advertisements
+   A wooden garden fence
+
+> read advertisement
+[ Cul-de-sac                                             Score: 5  Moves: 19 ]
+You carefully read the advert:
+
+WANTED - Local person to look after
+         small child. Good rates,
+         must be flexable with hours.
+         Contact - Cathy.
+
+> n
+[ Junction Nr.shops                                      Score: 5  Moves: 20 ]
+You have arrived at the main junction of Jubilee road with the cul-de-sac.
+Northwards of where you are, stand the homes of your fellow friends and
+paying customers. Just to your east is the front face of the 'Lodge'
+newsagents. Whilst to to the south and west continue the roads.
+   Number six's front door
+
+> w
+[ Jubilee Road                                           Score: 5  Moves: 21 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced homes of your friends
+and customers. To the southwest is the front garden of the new number eight
+house via a garden gate.
+   Number five front door
+
+> w
+[ Jubilee Road                                           Score: 5  Moves: 22 ]
+You can hear and see a large dog barking at you from number 8.
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the back to back style homes of your
+friends and customers. To the southeast is the front garden of number eight,
+via its front garden gate.
+   A parked van here
+   Number four front door
+
+> w
+[ Jubilee Road                                           Score: 5  Moves: 23 ]
+You can hear and see a large dog barking at you from number 8.
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the homes of your friends and
+customers. To the southwest is the front garden of the new house number seven
+which looks to be in a terrible condition. There is also a sign outside the
+garden stating to 'beware'?
+   Number three front door
+
+> w
+[ Jubilee Road                                           Score: 5  Moves: 24 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the homes of your friends and
+customers. To the southeast is the front garden of number seven which looks
+to be in a terrible condition. There is also a sign outside the garden
+stating to 'beware'?
+   Number two front door
+
+> w
+[ Jubilee Road                                           Score: 5  Moves: 25 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced and new semi-homes of
+your friends and customers. To the southwest is the well supported charity
+shop, run by local residents.
+   Number ones front door
+
+> w
+[ Outside 'King Henry'                                   Score: 5  Moves: 26 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront of you stands the extremely famous and popular 'King Henry'
+public bar, whilst to the southeast is the well supported charity shop,
+run by the local residents.
+   The pubs swing entrance door
+
+> push entrance
+[ 'King Henry'                                           Score: 5  Moves: 27 ]
+You are currently inside the extremly popular 'King Henry' public bar.
+You are infront of the bar and are able to see all the comings and goings
+of this pub. The public toilets stand to the northeast and east, whilst to
+the south is the exit, via a doorway.
+   The pubs swing entrance door
+   The bar entrance flap
+   Cathy
+   Bill (the barman)
+
+> buy sherry
+[ 'King Henry'                                           Score: 5  Moves: 28 ]
+As you enter the 'King Henry' pub, Cathy from number six spots you and says hello.
+
+Bill the bar manager calls over to you, "Usual sherry Rita?"
+
+You buy your usual drink from the bar, it is a small sherry and you find you just have enough money to purchase it.
+
+> ask cathy about advertisement
+[ 'King Henry'                                           Score: 6  Moves: 29 ]
+You ask Cathy about the vacancy for the baby sat. She seems very pleased its you who would volunteer for the job. "Were both at our wits ends" exclaims Cathy, "we just need a few days rest. You know!" She then hands you the keys to the house and tells you to let your self in. Cathy also asks you if there is anything she can do to repay you?
+
+> get six's key
+[ 'King Henry'                                           Score: 6  Moves: 30 ]
+You pick up the six's key.
+
+> sign pad
+[ 'King Henry'                                           Score: 7  Moves: 31 ]
+Cathy reads the petition and remarks on how terrible it all is, and what could happen to her lovely home? She scribbles her name down and wishes you good luck with the petition.
+
+> sign pad
+[ 'King Henry'                                           Score: 7  Moves: 32 ]
+You ask a very busy Bill to sign the petition, but he says he hasn't got time right now. He asks you to fetch Arthur (his cellar man) to give him a hand, if you want his attention for a minute.
+
+> push entrance
+[ Outside 'King Henry'                                   Score: 7  Moves: 33 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront of you stands the extremely famous and popular 'King Henry'
+public bar, whilst to the southeast is the well supported charity shop,
+run by the local residents.
+   The pubs swing entrance door
+
+> e
+[ Jubilee Road                                           Score: 7  Moves: 34 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced and new semi-homes of
+your friends and customers. To the southwest is the well supported charity
+shop, run by local residents.
+   Number ones front door
+
+> e
+[ Jubilee Road                                           Score: 7  Moves: 35 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the homes of your friends and
+customers. To the southeast is the front garden of number seven which looks
+to be in a terrible condition. There is also a sign outside the garden
+stating to 'beware'?
+   Number two front door
+
+> e
+[ Jubilee Road                                           Score: 7  Moves: 36 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the homes of your friends and
+customers. To the southwest is the front garden of the new house number seven
+which looks to be in a terrible condition. There is also a sign outside the
+garden stating to 'beware'?
+   Number three front door
+
+> knock on door
+[ Jubilee Road                                           Score: 7  Moves: 37 ]
+You knock on the front door of number three and wait, after about a minute Arthur answers the door, looking like he has just had a rough night. "Yes", he says whilst rubbing his eyes.
+
+> tell arthur about bill
+[ Jubilee Road                                           Score: 7  Moves: 38 ]
+You tell Arthur about Bills request for him to go to the bar to help him. But he just nods his head and rubs his eyes again.
+
+> sign pad
+[ Jubilee Road                                           Score: 7  Moves: 39 ]
+When you ask Arthur about signing your petition, he seems to get a little worked up. He tells you that he's tired and lost yesterday on the horses. He also tells you that he will not sign your thingy or goto work or do anything, if he cannot get a dead-cert Tip for todays 4.00 at Doncaster.
+
+> e
+[ Jubilee Road                                           Score: 7  Moves: 40 ]
+Arthur suddenly closes his front door saying "its to cold to wait around out here."
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the back to back style homes of your
+friends and customers. To the southeast is the front garden of number eight,
+via its front garden gate.
+   A parked van here
+   Number four front door
+
+> e
+[ Jubilee Road                                           Score: 7  Moves: 41 ]
+You can hear and see a large dog barking at you from number 8.
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced homes of your friends
+and customers. To the southwest is the front garden of the new number eight
+house via a garden gate.
+   Number five front door
+
+> e
+[ Junction Nr.shops                                      Score: 7  Moves: 42 ]
+You can hear and see a large dog barking at you from number 8.
+
+You have arrived at the main junction of Jubilee road with the cul-de-sac.
+Northwards of where you are, stand the homes of your fellow friends and
+paying customers. Just to your east is the front face of the 'Lodge'
+newsagents. Whilst to to the south and west continue the roads.
+   Number six's front door
+
+> unlock door with six's key
+[ Junction Nr.shops                                      Score: 7  Moves: 43 ]
+You unlock the door with the key.
+
+> open door
+[ Junction Nr.shops                                      Score: 7  Moves: 44 ]
+You have opened the door.
+
+> go door
+[ Hallway of no.6                                        Score: 7  Moves: 45 ]
+You go through the front door of 6 Jubilee road, closing it behind you.
+
+You are currently inside the hallway of the home belonging to the newly weds
+Graham and Cathy, who live on Jubilee road. This hallway is beautifully
+decorated in matching carpet and wallpaper. To the north is the entrance to
+what appears to be the kitchen, whilst to the east is the living area.
+A set of stairs lead upwards, just next to where you currently are.
+   Number six's front door
+   A ferrari novelty telephone
+
+> e
+[ Living room                                            Score: 7  Moves: 46 ]
+You have now entered the main living area of number six, Jubilee road.
+All around you are modern accesories, such as cabinets, hi-tec stereo,
+expensive looking table and a comfortable looking couch.
+   A comfortable couch
+   An expensive looking table
+   A stereo hifi
+
+> look under couch
+[ Living room                                            Score: 8  Moves: 47 ]
+As you search under the couch, you find stuffed down the back of it, a key to something.
+
+> get unit key
+[ Living room                                            Score: 8  Moves: 48 ]
+You pick up the unit key.
+
+> w
+[ Hallway of no.6                                        Score: 8  Moves: 49 ]
+You are currently inside the hallway of the home belonging to the newly weds
+Graham and Cathy, who live on Jubilee road. This hallway is beautifully
+decorated in matching carpet and wallpaper. To the north is the entrance to
+what appears to be the kitchen, whilst to the east is the living area.
+A set of stairs lead upwards, just next to where you currently are.
+   Number six's front door
+   A ferrari novelty telephone
+
+> n
+[ Kitchen area                                           Score: 8  Moves: 50 ]
+You are now inside the kitchen of 6 Jubilee road. This kitchen has all the up
+to date features found in kitchen demonstration centres. It has a full
+cabinet, work bench and cooking equipment. The only exit leaving the kitchen
+is back southwards.
+   The kitchen cabinet
+   The kitchen work bench
+
+> unlock cabinet with unit key
+[ Kitchen area                                           Score: 8  Moves: 51 ]
+You unlock the cabinet with the key.
+
+> open cabinet
+[ Kitchen area                                           Score: 8  Moves: 52 ]
+You have opened the cabinet.
+
+> search cabinet
+[ Kitchen area                                           Score: 9  Moves: 53 ]
+The cabinet has mostly cans of food but something grabs your attention!
+
+   A childs rattle
+   A small key
+
+> get rattle
+[ Kitchen area                                           Score: 9  Moves: 54 ]
+You pick up the childs rattle.
+
+> get small key
+[ Kitchen area                                           Score: 9  Moves: 55 ]
+You pick up the small key.
+
+> s
+[ Hallway of no.6                                        Score: 9  Moves: 56 ]
+You are currently inside the hallway of the home belonging to the newly weds
+Graham and Cathy, who live on Jubilee road. This hallway is beautifully
+decorated in matching carpet and wallpaper. To the north is the entrance to
+what appears to be the kitchen, whilst to the east is the living area.
+A set of stairs lead upwards, just next to where you currently are.
+   Number six's front door
+   A ferrari novelty telephone
+
+> u
+[ Top of Stairs                                          Score: 9  Moves: 57 ]
+You are at the top of the staircase that leads downwards toward the hallway of 6 Jubilee road. The landing area, as the rest of this house, is professionally decorated with matching paper and carpet. Eastwards of where you are, is the nursery area. Whilst to the south is the front bedroom.
+
+> e
+[ Nursery                                                Score: 9  Moves: 58 ]
+You are now inside the back bedroom of 6 Jubilee road, this room has been
+converted into a nursery for the newborn baby. As with other rooms in this
+house, the nursery is well decorated and furnished. To leave this room
+walk to your west.
+   A babys cot
+   Graham
+
+> sign pad
+[ Nursery                                                Score: 9  Moves: 59 ]
+Graham is in the nursery and is pleasantly surprised to see you here. "Hello Rita," he says, "Just the help i need at the moment with this baby." He notices that you have the house keys and takes them from you saying that he'll need them later.
+
+You give the petition to Graham to sign, after he reads it, he puts his name down onto the paper saying "I bet i know who's behind this terrible project!"
+
+> shake rattle
+[ Nursery                                                Score: 9  Moves: 60 ]
+As you continually shake the childs rattle, the baby becomes tired and eventually falls asleep.
+
+> z
+[z -> wait]
+[ Nursery                                                Score: 9  Moves: 61 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Nursery                                                Score: 9  Moves: 62 ]
+Graham suddenly tells you he has to get to work, because he is running late. But he informs you that Cathy shouldn't be long now. So you can start your temporary job as baby minder right away! He leaves by the front door, which you hear close.
+
+Time passes...
+
+> search cot
+[ Nursery                                               Score: 10  Moves: 63 ]
+You search the babys cot without problems from the child and find some kind of key.
+
+   A baby
+
+> get six's key
+[ Nursery                                               Score: 10  Moves: 64 ]
+You pick up the six's key.
+
+> w
+[ Top of Stairs                                         Score: 10  Moves: 65 ]
+You are at the top of the staircase that leads downwards toward the hallway of 6 Jubilee road. The landing area, as the rest of this house, is professionally decorated with matching paper and carpet. Eastwards of where you are, is the nursery area. Whilst to the south is the front bedroom.
+
+> d
+[ Hallway of no.6                                       Score: 10  Moves: 66 ]
+You are currently inside the hallway of the home belonging to the newly weds
+Graham and Cathy, who live on Jubilee road. This hallway is beautifully
+decorated in matching carpet and wallpaper. To the north is the entrance to
+what appears to be the kitchen, whilst to the east is the living area.
+A set of stairs lead upwards, just next to where you currently are.
+   Number six's front door
+   A ferrari novelty telephone
+
+> unlock door with six's key
+[ Hallway of no.6                                       Score: 10  Moves: 67 ]
+You unlock the door with the key.
+
+> open door
+[ Hallway of no.6                                       Score: 10  Moves: 68 ]
+You have opened the door.
+
+> go door
+[ Junction Nr.shops                                     Score: 10  Moves: 69 ]
+You go through the front door of 6 Jubilee road, closing it behind you.
+
+You have arrived at the main junction of Jubilee road with the cul-de-sac.
+Northwards of where you are, stand the homes of your fellow friends and
+paying customers. Just to your east is the front face of the 'Lodge'
+newsagents. Whilst to to the south and west continue the roads.
+   Number six's front door
+
+> w
+[ Jubilee Road                                          Score: 10  Moves: 70 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced homes of your friends
+and customers. To the southwest is the front garden of the new number eight
+house via a garden gate.
+   Number five front door
+
+> w
+[ Jubilee Road                                          Score: 10  Moves: 71 ]
+You can hear and see a large dog barking at you from number 8.
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the back to back style homes of your
+friends and customers. To the southeast is the front garden of number eight,
+via its front garden gate.
+   A parked van here
+   Number four front door
+
+> z
+[z -> wait]
+[ Jubilee Road                                          Score: 10  Moves: 72 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                          Score: 10  Moves: 73 ]
+You can hear and see a large dog barking at you from number 8.
+
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                          Score: 10  Moves: 74 ]
+You can hear and see a large dog barking at you from number 8.
+
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                          Score: 10  Moves: 75 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                          Score: 10  Moves: 76 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                          Score: 10  Moves: 77 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                          Score: 10  Moves: 78 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                          Score: 10  Moves: 79 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                          Score: 10  Moves: 80 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                          Score: 10  Moves: 81 ]
+You can hear and see a large dog barking at you from number 8.
+
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                          Score: 10  Moves: 82 ]
+Time passes...
+
+> search pan
+[ Jubilee Road                                          Score: 11  Moves: 83 ]
+Mr Vic Pan arrives here and walks over saying "Hello again!"
+
+You search Vic's pockets and find a valuable looking gold cross on a chain. Vic says that he had just found it outside the 'King Henry' and was going to find its owner. He hopes you will know who it belongs to and its a weight from his mind, worring about having it on him whilst walking in the street.
+
+> knock on door
+[ No.4 Hallway                                          Score: 10  Moves: 84 ]
+You knock on number fours front door and wait, Vic notices that you want to enter the house where he is a lodger, so he lets you in saying "I think Mrs Cake is somewhere inside Rita!" The front door closes behind you.
+
+You are inside the home of Mrs Cake and her nosey lodger Mr Pan. This entrance
+hallway is decorated in an old fashioned style, with wooden staircase and
+walk-thru doors. The wallpaper, once a brillant white, has become yellowed
+with age. To your north and east are doorways leading to other parts of this
+old terraced house.
+   Number four front door
+
+> e
+[ Living area                                           Score: 10  Moves: 85 ]
+You are currently inside the living area of this 'old fashioned' home of
+Mrs Cake. There are various items of furniture here, that look quite old and
+valueable. To your west is the entrance hallway, leading out of this home.
+   An old looking fireplace
+   A victorian writing desk
+
+> search fireplace
+[ Living area                                           Score: 10  Moves: 86 ]
+As you start searching around the back of the fireplace, you disturb lots of dust and creepy crawlies, but find hanging on the back wall a key.
+
+> get ones key
+[ Living area                                           Score: 10  Moves: 87 ]
+You pick up the ones key.
+
+> w
+[ No.4 Hallway                                          Score: 10  Moves: 88 ]
+You are inside the home of Mrs Cake and her nosey lodger Mr Pan. This entrance
+hallway is decorated in an old fashioned style, with wooden staircase and
+walk-thru doors. The wallpaper, once a brillant white, has become yellowed
+with age. To your north and east are doorways leading to other parts of this
+old terraced house.
+   Number four front door
+
+> n
+[ Kitchen area                                          Score: 10  Moves: 89 ]
+You are inside an 'old fashioned' kitchen area belonging to four Jubilee
+road. The kitchen equipment here looks like it has not been modernised or
+repaired for many years and is in a very sorry state. From where you stand
+walking south will bring you to the hallway.
+   The kitchen cabinet
+
+> unlock cabinet with small key
+[ Kitchen area                                          Score: 10  Moves: 90 ]
+You unlock the cabinet with the key.
+
+> open cabinet
+[ Kitchen area                                          Score: 10  Moves: 91 ]
+You have opened the cabinet.
+
+> search cabinet
+[ Kitchen area                                          Score: 10  Moves: 92 ]
+The cabinet has mostly cans of food but something grabs your attention!
+
+   A can opener
+
+> get can opener
+[ Kitchen area                                          Score: 10  Moves: 93 ]
+You pick up the can opener.
+
+> s
+[ No.4 Hallway                                          Score: 10  Moves: 94 ]
+You are inside the home of Mrs Cake and her nosey lodger Mr Pan. This entrance
+hallway is decorated in an old fashioned style, with wooden staircase and
+walk-thru doors. The wallpaper, once a brillant white, has become yellowed
+with age. To your north and east are doorways leading to other parts of this
+old terraced house.
+   Number four front door
+
+> u
+[ Top of stairs                                         Score: 10  Moves: 95 ]
+You are currently at the top of the staircase, which from here you can easily
+get to the bedrooms. The bathroom may be located behind the door to your
+north, but the other rooms are to the south and east.
+   The bathroom door
+
+> s
+[ Main bedroom                                          Score: 10  Moves: 96 ]
+You are inside the main bedroom that overlooks the main road below.
+As with the rest of this house, this room is fashioned in the style of the
+turn of the century. It has a large single bed and furniture to match the
+wooden styles. Walking north brings out to the landing area.
+   A single bed
+
+> look under bed
+[ Main bedroom                                          Score: 10  Moves: 97 ]
+You take a look under the bed and find something of interest.
+
+> get vechical key
+[ Main bedroom                                          Score: 10  Moves: 98 ]
+You pick up the vechical key.
+
+> n
+[ Top of stairs                                         Score: 10  Moves: 99 ]
+You are currently at the top of the staircase, which from here you can easily
+get to the bedrooms. The bathroom may be located behind the door to your
+north, but the other rooms are to the south and east.
+   The bathroom door
+
+> knock on bathroom door
+[ Top of stairs                                        Score: 10  Moves: 100 ]
+You knock on the bathroom door and the noises suddenly stop, after a few seconds, both Mrs Cake and what looks like a waterboard repairman appear. Mrs Cake looks at you saying "Oh Rita, I didn't know you were here!" She looks quite embarrassed, you being here right now!
+
+> search waterboard
+[ Top of stairs                                        Score: 10  Moves: 101 ]
+You search the waterboard repairman and find something that might just be useful.
+
+> get spanner
+[ Top of stairs                                        Score: 10  Moves: 102 ]
+You pick up the workshop spanner.
+
+> z
+[z -> wait]
+[ Top of stairs                                        Score: 10  Moves: 103 ]
+Time passes...
+
+> sign pad
+[ Jubilee Road                                         Score: 12  Moves: 104 ]
+You ask the still embarrassed Mrs Cake to sign the petition to save the road. She quickly signs her name without really reading what the petitions about. She then asks you if you could go because she has to go out in a little while. So you leave as requested.
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the back to back style homes of your
+friends and customers. To the southeast is the front garden of number eight,
+via its front garden gate.
+   A parked van here
+   Number four front door
+   A gold cross
+
+> unlock van with vechical key
+[ Jubilee Road                                         Score: 12  Moves: 105 ]
+You unlock the van with the key.
+
+> open van
+[ Jubilee Road                                         Score: 12  Moves: 106 ]
+You have opened the van.
+
+> search van
+[ Jubilee Road                                         Score: 12  Moves: 107 ]
+You search the van and find some useful things.
+
+   A repairmans overall
+   A workers cap
+
+> get overall
+[ Jubilee Road                                         Score: 12  Moves: 108 ]
+Mr Vic Pan arrives here and walks over saying "Hello again!"
+
+You pick up the repairmans overall.
+
+> ask pan about medal
+[ Jubilee Road                                         Score: 12  Moves: 109 ]
+You hear Vic muttering to himself something about a medal?
+
+Vic tells you that he has lost the war medal, he was given for his bravoury in Maylia many years ago. But he is sure its fallen out from his pocket on the way to the shops or somewhere nearby.
+
+> get cap
+[ Jubilee Road                                         Score: 12  Moves: 110 ]
+Vic suddenly tells you that he has to go for a minute, but will see you again!
+
+You pick up the workers cap.
+
+> get cross
+[ Jubilee Road                                         Score: 12  Moves: 111 ]
+You can hear and see a large dog barking at you from number 8.
+
+You pick up the gold cross.
+
+> wear overall
+[ Jubilee Road                                         Score: 12  Moves: 112 ]
+You put on the overall.
+
+> wear cap
+[ Jubilee Road                                         Score: 12  Moves: 113 ]
+You can hear and see a large dog barking at you from number 8.
+
+You put on the cap.
+
+> e
+[ Jubilee Road                                         Score: 12  Moves: 114 ]
+You can hear and see a large dog barking at you from number 8.
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced homes of your friends
+and customers. To the southwest is the front garden of the new number eight
+house via a garden gate.
+   Number five front door
+
+> e
+[ Junction Nr.shops                                    Score: 12  Moves: 115 ]
+You can hear and see a large dog barking at you from number 8.
+
+You have arrived at the main junction of Jubilee road with the cul-de-sac.
+Northwards of where you are, stand the homes of your fellow friends and
+paying customers. Just to your east is the front face of the 'Lodge'
+newsagents. Whilst to to the south and west continue the roads.
+   Number six's front door
+
+> e
+[ Outside shops                                        Score: 12  Moves: 116 ]
+You are currently in the centre of the Jubilee road, around you are the main
+shops that serve the local community. Southwards is standing the 'Lodge'
+newsagents, whilst to the north is the very popular 'Mini-market' entrance.
+Jubilee road continues to run in an east-west direction.
+   The customers door
+
+> n
+[ Back storeroom                                       Score: 12  Moves: 117 ]
+You see water running from the mini-market entrance!
+
+As you step through the entrance of the mini-market, Mr Robinson rushes over to you and shouts rather loudly, "It's about time matey, Just look at my floor!" He then points to the back entrance to the shop and tells you the waters coming from back there. You quickly walk over to the back of the shop, just to get away from the usually friendly shop keeper!
+
+Here is the back storeroom for 'Garys' mini-market, where Gary and his
+assistant wife keep all used and unused food products. They are then in turn,
+kept in stacks of untidy boxes, lying about the floor. You take heart that
+this storeroom is alot more untidy than the one you own. To leave this unkept
+place, head either south, back to the shop or up the back stairs.
+   Some storage boxes
+
+> u
+[ Top of back stairs                                   Score: 12  Moves: 118 ]
+You are at the top of the stairs that leads from the back storeroom of the mini-market to the private flat, which is located here. To the south is the entrance to the flat.
+
+> s
+[ Inside flat                                          Score: 12  Moves: 119 ]
+You are inside the flat located over the market shop. You hear that this flat is sometimes used by Mr Robinson, when he has had an arguement with his wife. But usually its left vacent and empty, like it is now. You notice that to the northwest is a kitchen area, whilst the staircase is back northwards.
+
+> nw
+[ Kitchen                                              Score: 12  Moves: 120 ]
+You are inside the now unused kitchen area in the flat above the market shop.
+You can see the usual kitchen furniture, like cabinets and a sink unit.
+To the south is the living room area.
+   The Kitchen sink unit
+   A can of dog food
+
+> turn sink with spanner
+[ Kitchen                                              Score: 12  Moves: 121 ]
+The sink unit tap is leaking water quite quickly.
+
+You easily turn off the leaking tap with the spanner.
+
+> get dog food
+[ Kitchen                                              Score: 12  Moves: 122 ]
+You pick up the dog food.
+
+> s
+[ Inside flat                                          Score: 12  Moves: 123 ]
+You are inside the flat located over the market shop. You hear that this flat is sometimes used by Mr Robinson, when he has had an arguement with his wife. But usually its left vacent and empty, like it is now. You notice that to the northwest is a kitchen area, whilst the staircase is back northwards.
+
+> n
+[ Top of back stairs                                   Score: 12  Moves: 124 ]
+You are at the top of the stairs that leads from the back storeroom of the mini-market to the private flat, which is located here. To the south is the entrance to the flat.
+
+> d
+[ Back storeroom                                       Score: 12  Moves: 125 ]
+Here is the back storeroom for 'Garys' mini-market, where Gary and his
+assistant wife keep all used and unused food products. They are then in turn,
+kept in stacks of untidy boxes, lying about the floor. You take heart that
+this storeroom is alot more untidy than the one you own. To leave this unkept
+place, head either south, back to the shop or up the back stairs.
+   Some storage boxes
+
+> s
+[ Inside market                                        Score: 12  Moves: 126 ]
+Before you think about walking into the shop, you decide to discard the repairmans clothing, to stop Mr Robinson having another go at you.
+
+You are now inside the very popular 'Garys' mini-market store. Around you are
+the isles of food and vegetables that can be freshly purchased for bargin
+prices (which his sign states). You see to the north, an entrance to the back
+'staff only' part of the market, whilst to the south is the exit out of the
+shop.
+   A large pool of water
+   Mr Gary Robinson
+
+> sign pad
+[ Inside market                                        Score: 13  Moves: 127 ]
+You hand the petition to save Jubilee road to Gary Robinson, which he reads very carefully, now he can forget about the leaking water. He signs his name straight away. He tells you he will sort the planning office out about this preposterous plan to demolish the road aswell as his mini-market.
+
+> s
+[ Outside shops                                        Score: 13  Moves: 128 ]
+You are currently in the centre of the Jubilee road, around you are the main
+shops that serve the local community. Southwards is standing the 'Lodge'
+newsagents, whilst to the north is the very popular 'Mini-market' entrance.
+Jubilee road continues to run in an east-west direction.
+   The customers door
+
+> w
+[ Junction Nr.shops                                    Score: 13  Moves: 129 ]
+You have arrived at the main junction of Jubilee road with the cul-de-sac.
+Northwards of where you are, stand the homes of your fellow friends and
+paying customers. Just to your east is the front face of the 'Lodge'
+newsagents. Whilst to to the south and west continue the roads.
+   Number six's front door
+
+> w
+[ Jubilee Road                                         Score: 13  Moves: 130 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced homes of your friends
+and customers. To the southwest is the front garden of the new number eight
+house via a garden gate.
+   Number five front door
+
+> knock on door
+[ Living area                                          Score: 13  Moves: 131 ]
+You can hear and see a large dog barking at you from number 8.
+
+You knock on the front door of number five, after a few minutes Diane opens the front door and is very pleased to see you. You step through and she tells you that she's lost her gold cross on a chain and you can lend a hand to help whilst your here.
+
+You are inside the home of 5 Jubilee road, this room as been converted so
+that the stairs and the living room area are located together. The room is
+brightly lit and has the usual furnishings found in MFI. Over to the north
+is the kitchen, whilst up the stairs are the bedrooms.
+   A white telephone
+   A photo in a frame
+   Number five front door
+   Diane Renman
+
+> give cross to diane
+[ Living area                                          Score: 12  Moves: 132 ]
+You hand Diane the cross that she has been looking for and she is so very grateful for your hard work to help her find it. She says if there is anything I can do for you, just name it.
+
+> sign pad
+[ Living area                                          Score: 13  Moves: 133 ]
+Now Diane has time to listen to your request to sign the petition, she does so. She seems quite upset about the plans to demolish her home and will also protest as loud as possible to stop those plans.
+
+> dial telephone
+Which number do you wish to dial?
+
+Enter a number from 1000 to 9999: 1050
+[ Living area                                          Score: 13  Moves: 134 ]
+You can hear the telephone connecting from the other end...
+
+Don't know how to dial here...
+
+> z
+[z -> wait]
+[ Living area                                          Score: 13  Moves: 135 ]
+You dial the number for Craig's work and find out from the taxi controller that he is currently out, but he will call by on his way back to the base to visit you, as you requested.
+
+> unlock dog food with can opener
+[ Living area                                          Score: 13  Moves: 136 ]
+You unlock the food with the opener.
+
+> open dog food
+[ Living area                                          Score: 13  Moves: 137 ]
+You have opened the food.
+
+> go door
+[ Jubilee Road                                         Score: 13  Moves: 138 ]
+As the lost gold cross is now found, Diane is not to busy to open the front door for you and let you get on with obtaining names for the petition.
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced homes of your friends
+and customers. To the southwest is the front garden of the new number eight
+house via a garden gate.
+   Number five front door
+
+> z
+[z -> wait]
+[ Jubilee Road                                         Score: 13  Moves: 139 ]
+You can hear and see a large dog barking at you from number 8.
+
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                         Score: 13  Moves: 140 ]
+You can hear and see a large dog barking at you from number 8.
+
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                         Score: 13  Moves: 141 ]
+Mr Vic Pan arrives here and walks over saying "Hello again!"
+
+You can hear and see a large dog barking at you from number 8.
+
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                         Score: 13  Moves: 142 ]
+You can hear and see a large dog barking at you from number 8.
+
+Time passes...
+
+> z
+[z -> wait]
+[ Jubilee Road                                         Score: 13  Moves: 143 ]
+Vic suddenly tells you that he has to go for a minute, but will see you again!
+
+As you stand outside the house of 5 Jubilee road, the taxi belonging to Craig appears from the end of the road and drives upto where you currently are. Craig pips the car horn and sits waiting in the taxi.
+
+You hear the sound of somebody piping a car horn.
+
+You can hear and see a large dog barking at you from number 8.
+
+Time passes...
+
+> sign pad
+[ Jubilee Road                                         Score: 14  Moves: 144 ]
+Mr Vic Pan arrives here and walks over saying "Hello again!"
+
+You can hear and see a large dog barking at you from number 8.
+
+You ask Craig the taxi driver to sign your petition to save the road. He takes the petition and reads it saying how terrible this all is. He thanks you for bringing this to his notice and tells you that this is the first time he has heard about these plans.
+
+> sw
+[ No.8 Garden                                          Score: 14  Moves: 145 ]
+You can hear and see a large dog barking at you from number 8.
+
+This is the front garden of 8 Jubilee road, it has a concrete walk leading
+to the front door with a small garden bed for some unkept and dying flowers.
+The road is to the north through the gate, whilst westward is the partition
+fence seperating the two new semi-detatched homes.
+   A large dog
+   Number eight front door
+
+> knock on door
+[ No.8 Garden                                          Score: 14  Moves: 146 ]
+You enter the garden of number eight and the dog rushes over toward you. You quickly drop the can of dog food so you can proceed without the threat of attack.
+
+You knock on the cheap front door and wait, soon the door opens and Les appears saying "Hello their Rita, do come in." Les waits for you in his hallway.
+
+> go door
+[ Hallway                                              Score: 14  Moves: 147 ]
+You hear a car start up and drive down the road.
+
+You enter Les's house and wait in his hallway.
+
+This is the hallway of 8 Jubilee road, which is decorated in badly painted
+colours and equally sickly wallpaper. To the east is an entrance to the
+living area, whilst a staircase leads upwards from this dreadful place.
+   Number eight front door
+   Les 'the bookie'
+
+> search les
+[ Hallway                                              Score: 14  Moves: 148 ]
+As casually search Les, giving the excuse that you saw an insect on his back. You see that Les is carrying a newspaper which he tells you that it is just a betting guide for todays horses.
+
+> get newspaper
+[ Hallway                                              Score: 14  Moves: 149 ]
+You pick up the racing newspaper.
+
+> ask les about newspaper
+[ Hallway                                              Score: 14  Moves: 150 ]
+You ask Les for a tip for todays meeting and explain the situation with Arthur over the road. Les tells you to tell Arthur, that if he wants a horse then he'd better pay for it.
+
+> go door
+[ No.8 Garden                                          Score: 14  Moves: 151 ]
+As you leave Les's house, he tells you that he will see you later and for you to take care.
+
+This is the front garden of 8 Jubilee road, it has a concrete walk leading
+to the front door with a small garden bed for some unkept and dying flowers.
+The road is to the north through the gate, whilst westward is the partition
+fence seperating the two new semi-detatched homes.
+   A can of dog food
+   A large dog
+   Number eight front door
+
+> n
+[ Jubilee Road                                         Score: 14  Moves: 152 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced homes of your friends
+and customers. To the southwest is the front garden of the new number eight
+house via a garden gate.
+   Number five front door
+
+> w
+[ Jubilee Road                                         Score: 14  Moves: 153 ]
+Mr Vic Pan arrives here and walks over saying "Hello again!"
+
+You can hear and see a large dog barking at you from number 8.
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the back to back style homes of your
+friends and customers. To the southeast is the front garden of number eight,
+via its front garden gate.
+   A parked van here
+   Number four front door
+
+> w
+[ Jubilee Road                                         Score: 14  Moves: 154 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the homes of your friends and
+customers. To the southwest is the front garden of the new house number seven
+which looks to be in a terrible condition. There is also a sign outside the
+garden stating to 'beware'?
+   Number three front door
+
+> knock on door
+[ Jubilee Road                                         Score: 14  Moves: 155 ]
+You knock on the front door of number three and wait, after about a minute Arthur answers the door, looking like he has just had a rough night. "Yes", he says whilst rubbing his eyes.
+
+> tell arthur about change
+[ Jubilee Road                                         Score: 14  Moves: 156 ]
+You tell Arthur about what Les told you about paying for a tip. He grumbles something about idiots and dam nags, then digs out a note from his trouser pocket.
+
+> get ten note
+[ Jubilee Road                                         Score: 14  Moves: 157 ]
+You pick up the ten note.
+
+> e
+[ Jubilee Road                                         Score: 14  Moves: 158 ]
+Arthur suddenly closes his front door saying "its to cold to wait around out here."
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the back to back style homes of your
+friends and customers. To the southeast is the front garden of number eight,
+via its front garden gate.
+   A parked van here
+   Number four front door
+
+> e
+[ Jubilee Road                                         Score: 14  Moves: 159 ]
+Mr Vic Pan arrives here and walks over saying "Hello again!"
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced homes of your friends
+and customers. To the southwest is the front garden of the new number eight
+house via a garden gate.
+   Number five front door
+
+> sw
+[ No.8 Garden                                          Score: 14  Moves: 160 ]
+Mr Vic Pan arrives here and walks over saying "Hello again!"
+
+You can hear and see a large dog barking at you from number 8.
+
+This is the front garden of 8 Jubilee road, it has a concrete walk leading
+to the front door with a small garden bed for some unkept and dying flowers.
+The road is to the north through the gate, whilst westward is the partition
+fence seperating the two new semi-detatched homes.
+   A can of dog food
+   A large dog
+   Number eight front door
+
+> knock on door
+[ No.8 Garden                                          Score: 14  Moves: 161 ]
+Don't know how to knock here...
+
+> go door
+[ Hallway                                              Score: 14  Moves: 162 ]
+You enter Les's house and wait in his hallway.
+
+This is the hallway of 8 Jubilee road, which is decorated in badly painted
+colours and equally sickly wallpaper. To the east is an entrance to the
+living area, whilst a staircase leads upwards from this dreadful place.
+   Number eight front door
+   Les 'the bookie'
+
+> ask les about newspaper
+[ Hallway                                              Score: 14  Moves: 163 ]
+You tell Les about the need for a tip and show the ten pound note Arthur gave you. Les than carefully fills out the newspaper with todays runners for the meeting and tells you, you've never seen him to do this or it's my job.
+
+> get newspaper
+[ Hallway                                              Score: 14  Moves: 164 ]
+You pick up the racing newspaper.
+
+> sign pad
+[ Hallway                                              Score: 15  Moves: 165 ]
+You ask Les to sign the petition to save the road, and he quickly obliges by signing his name. He tells you how hurt he feels that yours his homes maybe destroyed.
+
+> go door
+[ No.8 Garden                                          Score: 15  Moves: 166 ]
+As you leave Les's house, he tells you that he will see you later and for you to take care.
+
+This is the front garden of 8 Jubilee road, it has a concrete walk leading
+to the front door with a small garden bed for some unkept and dying flowers.
+The road is to the north through the gate, whilst westward is the partition
+fence seperating the two new semi-detatched homes.
+   A can of dog food
+   A large dog
+   Number eight front door
+
+> n
+[ Jubilee Road                                         Score: 15  Moves: 167 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced homes of your friends
+and customers. To the southwest is the front garden of the new number eight
+house via a garden gate.
+   Number five front door
+
+> w
+[ Jubilee Road                                         Score: 15  Moves: 168 ]
+You can hear and see a large dog barking at you from number 8.
+
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the back to back style homes of your
+friends and customers. To the southeast is the front garden of number eight,
+via its front garden gate.
+   A parked van here
+   Number four front door
+
+> w
+[ Jubilee Road                                         Score: 15  Moves: 169 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the homes of your friends and
+customers. To the southwest is the front garden of the new house number seven
+which looks to be in a terrible condition. There is also a sign outside the
+garden stating to 'beware'?
+   Number three front door
+
+> knock on door
+[ Jubilee Road                                         Score: 15  Moves: 170 ]
+You knock on the front door of number three and wait, after about a minute Arthur answers the door, looking like he has just had a rough night. "Yes", he says whilst rubbing his eyes.
+
+> give newspaper to arthur
+[ Jubilee Road                                         Score: 15  Moves: 171 ]
+You had over the racing newspaper with the tips for todays meeting to Arthur. He seems delighted with the prospect of making a tidy sum on the nags. He tells you that he'll sign the petition now.
+
+> sign pad
+[ Jubilee Road                                         Score: 16  Moves: 172 ]
+You hand over the petition to Arthur, which he signs eventually. He tells you he will head over to the bar now, to keep Bill happy. You see him walk down the road to the 'King Henry'.
+
+> w
+[ Jubilee Road                                         Score: 16  Moves: 173 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the homes of your friends and
+customers. To the southeast is the front garden of number seven which looks
+to be in a terrible condition. There is also a sign outside the garden
+stating to 'beware'?
+   Number two front door
+
+> w
+[ Jubilee Road                                         Score: 16  Moves: 174 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced and new semi-homes of
+your friends and customers. To the southwest is the well supported charity
+shop, run by local residents.
+   Number ones front door
+
+> knock on door
+[ Jubilee Road                                         Score: 16  Moves: 175 ]
+You knock on number ones front door and wait, after a moment Louise Thorpe appears at the door and is glad to see you. "Can't chat", Louise adds "going for some more shopping with Joanne in a minute."
+
+> sign pad
+[ Jubilee Road                                         Score: 16  Moves: 176 ]
+You ask Louise to sign the petition to save the road, but she tells you to come back a little later and they will sign. Louise tells you that she'll have to drag Joanne out, "Shes just got TWO letters from her boyfriend today!"
+
+> sign pad
+[ Jubilee Road                                         Score: 17  Moves: 177 ]
+You again ask Louise and her teenage daughter to put there names to the petition to save the road, and to your delight they both sign the paper. Though you do notice that Joanne looks upset over something.
+
+> z
+[z -> wait]
+[ Jubilee Road                                         Score: 17  Moves: 178 ]
+Louise tells you she has to get a move on and get some more shopping completed. She calls Joanne who reluctantly comes to the door and they both head of toward the shops, Louise shouts that they won't be long. You notice that Joanne looks quite upset about something!
+
+> z
+[z -> wait]
+[ Jubilee Road                                         Score: 17  Moves: 179 ]
+Time passes...
+
+> unlock door with ones key
+[ Jubilee Road                                         Score: 17  Moves: 180 ]
+You unlock the door with the key.
+
+> open door
+[ Jubilee Road                                         Score: 17  Moves: 181 ]
+You have opened the door.
+
+> go door
+[ Hallway                                              Score: 17  Moves: 182 ]
+This hallway is brightly decorated and leads to what looks like the back
+kitchen. There is also a staircase here that probably goes to the bedrooms
+and to your west is another doorway.
+   Number ones front door
+   Living room door
+
+> u
+[ Landing                                              Score: 17  Moves: 183 ]
+This is the landing area, from here you can enter the bedrooms to your south and west. Down the stairs leads to the hallway and Jubilee road.
+
+> w
+[ Main bedroom                                         Score: 17  Moves: 184 ]
+This room belongs to the current owner of this house, you friend
+Louise. She has only a single bed, no longer married but her room is
+beautifully decorated with all the furnishings. To the east is the
+landing area.
+   A single bed
+
+> look under bed
+[ Main bedroom                                         Score: 17  Moves: 185 ]
+You take a look under the bed and find something of interest.
+
+> get pink envelope
+[ Main bedroom                                         Score: 17  Moves: 186 ]
+You pick up the pink envelope.
+
+> e
+[ Landing                                              Score: 17  Moves: 187 ]
+This is the landing area, from here you can enter the bedrooms to your south and west. Down the stairs leads to the hallway and Jubilee road.
+
+> d
+[ Hallway                                              Score: 17  Moves: 188 ]
+This hallway is brightly decorated and leads to what looks like the back
+kitchen. There is also a staircase here that probably goes to the bedrooms
+and to your west is another doorway.
+   Number ones front door
+   Living room door
+
+> go one door
+[ Jubilee Road                                         Score: 17  Moves: 189 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced and new semi-homes of
+your friends and customers. To the southwest is the well supported charity
+shop, run by local residents.
+   Number ones front door
+
+> w
+[ Outside 'King Henry'                                 Score: 17  Moves: 190 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront of you stands the extremely famous and popular 'King Henry'
+public bar, whilst to the southeast is the well supported charity shop,
+run by the local residents.
+   The pubs swing entrance door
+
+> push entrance
+[ 'King Henry'                                         Score: 17  Moves: 191 ]
+You are currently inside the extremly popular 'King Henry' public bar.
+You are infront of the bar and are able to see all the comings and goings
+of this pub. The public toilets stand to the northeast and east, whilst to
+the south is the exit, via a doorway.
+   The pubs swing entrance door
+   A glass of sherry
+   The bar entrance flap
+   Cathy
+   Bill (the barman)
+   Arthur the cellarman
+
+> sign pad
+[ 'King Henry'                                         Score: 18  Moves: 192 ]
+As you enter the 'King Henry' pub, Cathy from number six spots you and says hello.
+
+Now you have made Arthur turn up for work, you can finally get the signature of Bill the owner of the 'Kings head' pub. He signs telling you, that it must of been harder than i think it was, to make Arthur turn up today. He doesn't know how right he is.
+
+> ask beth about pad
+[ 'King Henry'                                         Score: 18  Moves: 193 ]
+Your friend Beth 'the barmaid' suddenly appears from a room at the back of the bar. She notices you and gives you a wave.
+
+You ask Beth about Beth, but she tells you its better to have a chat in the back rooms, through the back of the bar.
+
+> open flap
+[ 'King Henry'                                         Score: 18  Moves: 194 ]
+You open the entrance flap without any bother from Bill,he just smiles at you.
+
+> z
+[z -> wait]
+[ 'King Henry'                                         Score: 18  Moves: 195 ]
+Time passes...
+
+> z
+[z -> wait]
+[ 'King Henry'                                         Score: 18  Moves: 196 ]
+Time passes...
+
+> z
+[z -> wait]
+[ 'King Henry'                                         Score: 18  Moves: 197 ]
+Time passes...
+
+> z
+[z -> wait]
+[ 'King Henry'                                         Score: 18  Moves: 198 ]
+Time passes...
+
+> z
+[z -> wait]
+[ 'King Henry'                                         Score: 18  Moves: 199 ]
+Time passes...
+
+> z
+[z -> wait]
+[ 'King Henry'                                         Score: 18  Moves: 200 ]
+You see your friend Beth leaving the bar and walking back to the private rooms at the back.
+
+Time passes...
+
+> z
+[z -> wait]
+[ 'King Henry'                                         Score: 18  Moves: 201 ]
+Time passes...
+
+> z
+[z -> wait]
+[ 'King Henry'                                         Score: 18  Moves: 202 ]
+Time passes...
+
+> go flap
+[ Behind bar                                           Score: 18  Moves: 203 ]
+You are now behind the bar of the 'King Henry' pub. From here the drinks are
+made up and served to the thirsty punters. A doorway is to the north, leading
+to the owners private rooms.
+   The bar entrance flap
+
+> n
+[ Back stairs                                          Score: 18  Moves: 204 ]
+This is the back private area of the 'King Henry' public bar,
+in this room is the stairs leading to the bedrooms and the back entrance
+to the bar. The living room is off to your west.
+   A Lost property box
+
+> w
+[ Living room                                          Score: 18  Moves: 205 ]
+This room is used by the owners of the pub to relax and enjoy
+there free time. It has all the furnishings of a living room found
+in homes around this area. To the east is a doorway to the back stairs.
+   Beth 'the barmaid'
+
+> ask beth about nicky
+[ Living room                                          Score: 18  Moves: 206 ]
+Beth tells you about the reason why 'Nicky' is so upset. Mainly its because she has not received her expected letter from her boyfriend Steve McDoogal, who is on holiday at the moment. She's upstairs and locked herself in her bedroom and Beth suggests you have a word with her.
+
+> ask beth about medal
+[ Living room                                          Score: 18  Moves: 207 ]
+You inform Beth that Vic has recently lost his valuable war medal and you think it may be around this area. She quickly recalls that she found something like that just the other day. "I put it in the box outside", she adds. Beth gives you the key and tells you to get it for her chuck.
+
+> e
+[ Back stairs                                          Score: 18  Moves: 208 ]
+This is the back private area of the 'King Henry' public bar,
+in this room is the stairs leading to the bedrooms and the back entrance
+to the bar. The living room is off to your west.
+   A Lost property box
+
+> unlock box with brass key
+[ Back stairs                                          Score: 18  Moves: 209 ]
+You unlock the box with the key.
+
+> open box
+[ Back stairs                                          Score: 18  Moves: 210 ]
+You have opened the box.
+
+> search box
+[ Back stairs                                          Score: 19  Moves: 211 ]
+When you look inside the box, you finally find what you've been searching for.
+
+   A war medal
+
+> get war medal
+[ Back stairs                                          Score: 19  Moves: 212 ]
+You pick up the war medal.
+
+> u
+[ Top of stairs                                        Score: 19  Moves: 213 ]
+You are at the top of the back stairs of the public bar. To your
+west is an entrance to a bedroom, there is also a door here, possibly leading
+to another bedroom.
+   Bedroom door
+
+> knock on door
+[ Top of stairs                                        Score: 19  Moves: 214 ]
+You knock on the bedroom door and a the voice of Nicky replies saying "If thats you beth, i'm not coming out." You let her know that you are here instead and she opens the door for you.
+
+> go door
+[ Bedroom                                              Score: 19  Moves: 215 ]
+This bedroom is the temporary room to Nicky, the guest staying
+with Bill and Beth. It is dotted with posters of pop groups, tv stars and
+the usual teenage furnishings.
+   Bedroom door
+   A teenage bed
+   Step cousin Nicky
+
+> sign pad
+[ Bedroom                                              Score: 19  Moves: 216 ]
+As soon as you enter the bedroom of Nicky, she asks you if you have her letter from Steve McDoogal. You hand over the envelope addressed to Nicky, which she madly reads. She's so happy and greatfull for you to find this and bring it to her. She then asks you if you want her to do anything to return the favour?
+
+> sign pad
+[ Bedroom                                              Score: 20  Moves: 217 ]
+You ask Nicky to sign the petition to save the road from the builders and get her total support to the petition, thinking that Steve will have to move away otherwise, she signs the paper.
+
+> go door
+[ Top of stairs                                        Score: 20  Moves: 218 ]
+You are at the top of the back stairs of the public bar. To your
+west is an entrance to a bedroom, there is also a door here, possibly leading
+to another bedroom.
+   Bedroom door
+
+> w
+[ Owners bedroom                                       Score: 20  Moves: 219 ]
+This bedroom belongs to Bill and beth, mainly because of the furnishings and photographs around it. You notice the lovely large single beds and cupboards and its only exit going back to the east.
+
+> look under bed
+[ Owners bedroom                                       Score: 20  Moves: 220 ]
+You have a quick look under the beds in the bedroom and only find a ten pence coin amongst the dust.
+
+> get ten coin
+[ Owners bedroom                                       Score: 20  Moves: 221 ]
+You pick up the ten coin.
+
+> e
+[ Top of stairs                                        Score: 20  Moves: 222 ]
+You are at the top of the back stairs of the public bar. To your
+west is an entrance to a bedroom, there is also a door here, possibly leading
+to another bedroom.
+   Bedroom door
+
+> d
+[ Back stairs                                          Score: 20  Moves: 223 ]
+This is the back private area of the 'King Henry' public bar,
+in this room is the stairs leading to the bedrooms and the back entrance
+to the bar. The living room is off to your west.
+   A Lost property box
+
+> w
+[ Living room                                          Score: 20  Moves: 224 ]
+This room is used by the owners of the pub to relax and enjoy
+there free time. It has all the furnishings of a living room found
+in homes around this area. To the east is a doorway to the back stairs.
+   Beth 'the barmaid'
+
+> sign pad
+[ Living room                                          Score: 21  Moves: 225 ]
+When you ask beth to sign the petition, she tells you how glad she is now you have greatfully helped Nicky and her.
+
+> e
+[ Back stairs                                          Score: 21  Moves: 226 ]
+This is the back private area of the 'King Henry' public bar,
+in this room is the stairs leading to the bedrooms and the back entrance
+to the bar. The living room is off to your west.
+   A Lost property box
+
+> s
+[ Behind bar                                           Score: 21  Moves: 227 ]
+You are now behind the bar of the 'King Henry' pub. From here the drinks are
+made up and served to the thirsty punters. A doorway is to the north, leading
+to the owners private rooms.
+   The bar entrance flap
+
+> go flap
+[ 'King Henry'                                         Score: 21  Moves: 228 ]
+You are currently inside the extremly popular 'King Henry' public bar.
+You are infront of the bar and are able to see all the comings and goings
+of this pub. The public toilets stand to the northeast and east, whilst to
+the south is the exit, via a doorway.
+   The pubs swing entrance door
+   A glass of sherry
+   The bar entrance flap
+   Cathy
+   Bill (the barman)
+   Arthur the cellarman
+
+> push entrance
+[ Outside 'King Henry'                                 Score: 21  Moves: 229 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront of you stands the extremely famous and popular 'King Henry'
+public bar, whilst to the southeast is the well supported charity shop,
+run by the local residents.
+   The pubs swing entrance door
+
+> se
+[ Outside shop                                         Score: 21  Moves: 230 ]
+You are just outside the entrance to the famous Charity Shop, run by the local residents. To the east you can see the front gardens of the new houses, whilst to the northwest is the famous 'King Henry' pub. Northeast leads back to the Jubilee road.
+
+> s
+[ Outside shop                                         Score: 21  Moves: 231 ]
+You cannot enter the charity shop at the moment, because it is temporarily closed for 5 mins, as the sign reads at the entrance.
+
+> s
+[ Outside shop                                         Score: 21  Moves: 232 ]
+You cannot enter the charity shop at the moment, because it is temporarily closed for 5 mins, as the sign reads at the entrance.
+
+> s
+[ Outside shop                                         Score: 21  Moves: 233 ]
+You cannot enter the charity shop at the moment, because it is temporarily closed for 5 mins, as the sign reads at the entrance.
+
+> s
+[ Charity shop                                         Score: 21  Moves: 234 ]
+You walk into the charity shop via the entrance which is open.
+
+You are currently inside the Charity Shop at the end of Jubilee road.
+All around you lie bargins galore, much of which are second hand clothes.
+Northwards is the exit to the main road, via a doorway.
+   Some second hand clothes
+   Tom Wilton
+
+> search clothes
+[ Charity shop                                         Score: 21  Moves: 235 ]
+As you rummage through the pile of second hand clothes, you happen to come across an object that attracts your attention by its shining surface.
+
+> get metal key
+[ Charity shop                                         Score: 21  Moves: 236 ]
+You pick up the metal key.
+
+> buy metal key
+[ Charity shop                                         Score: 21  Moves: 237 ]
+You ask Mr Wilton if you can purchase the metal key, in which he tells you it will cost a meager ten pence. You pass over the coin and Mr Wilton thanks you.
+
+> sign pad
+[ Charity shop                                         Score: 22  Moves: 238 ]
+You ask Tom Wilton to sign the petition you are making to save the road from the builders. He seems it's just a joke, "Build on this road, Never", he tells you. But he signs his name on the petition, to your relief.
+
+> n
+[ Outside shop                                         Score: 22  Moves: 239 ]
+As you exit the Charity shop, Mr Wilton calls out for you to give him a visit again in the near future.
+
+You are just outside the entrance to the famous Charity Shop, run by the local residents. To the east you can see the front gardens of the new houses, whilst to the northwest is the famous 'King Henry' pub. Northeast leads back to the Jubilee road.
+
+> ne
+[ Jubilee Road                                         Score: 22  Moves: 240 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced and new semi-homes of
+your friends and customers. To the southwest is the well supported charity
+shop, run by local residents.
+   Number ones front door
+
+> e
+[ Jubilee Road                                         Score: 22  Moves: 241 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the homes of your friends and
+customers. To the southeast is the front garden of number seven which looks
+to be in a terrible condition. There is also a sign outside the garden
+stating to 'beware'?
+   Number two front door
+
+> e
+[ Jubilee Road                                         Score: 22  Moves: 242 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the homes of your friends and
+customers. To the southwest is the front garden of the new house number seven
+which looks to be in a terrible condition. There is also a sign outside the
+garden stating to 'beware'?
+   Number three front door
+
+> e
+[ Jubilee Road                                         Score: 22  Moves: 243 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the back to back style homes of your
+friends and customers. To the southeast is the front garden of number eight,
+via its front garden gate.
+   A parked van here
+   Number four front door
+
+> e
+[ Jubilee Road                                         Score: 22  Moves: 244 ]
+You are currently on the famous Jubilee road that runs from an east, west
+direction. Infront and behind you stand the terraced homes of your friends
+and customers. To the southwest is the front garden of the new number eight
+house via a garden gate.
+   Number five front door
+
+> e
+[ Junction Nr.shops                                    Score: 22  Moves: 245 ]
+You can hear and see a large dog barking at you from number 8.
+
+You have arrived at the main junction of Jubilee road with the cul-de-sac.
+Northwards of where you are, stand the homes of your fellow friends and
+paying customers. Just to your east is the front face of the 'Lodge'
+newsagents. Whilst to to the south and west continue the roads.
+   Number six's front door
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 246 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 247 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 248 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 249 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 250 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 251 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 252 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 253 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 254 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 255 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 256 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 257 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 258 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 259 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 260 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 261 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 262 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 263 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 264 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 265 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 266 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Junction Nr.shops                                    Score: 22  Moves: 267 ]
+Mr Vic Pan arrives here and walks over saying "Hello again!"
+
+Time passes...
+
+> sign pad
+[ Junction Nr.shops                                    Score: 22  Moves: 268 ]
+As you ask Vic to sign the petition, you hand over his war medal you have recovered. His is so pleased that he signs the petition straight away and gives you a big kiss.
+
+> e
+[ Outside shops                                        Score: 22  Moves: 269 ]
+Vic suddenly tells you that he has to go for a minute, but will see you again!
+
+You are currently in the centre of the Jubilee road, around you are the main
+shops that serve the local community. Southwards is standing the 'Lodge'
+newsagents, whilst to the north is the very popular 'Mini-market' entrance.
+Jubilee road continues to run in an east-west direction.
+   The customers door
+
+> n
+[ Inside market                                        Score: 22  Moves: 270 ]
+You go through the entrance to the market.
+
+You are now inside the very popular 'Garys' mini-market store. Around you are
+the isles of food and vegetables that can be freshly purchased for bargin
+prices (which his sign states). You see to the north, an entrance to the back
+'staff only' part of the market, whilst to the south is the exit out of the
+shop.
+   A large pool of water
+   Mr Gary Robinson
+
+> give pad to gary
+[ Inside market                                        Score: 23  Moves: 270 ]
+You hand over the petition to mr Robinson the local council officer, who after reading through the petition with all the signatures written inside, looks very pleased with you. "What a great job you've done Rita, Excellent work." With that he tells you he'll head off to the planning dept. straight away and stop this maddness building project. It looks like you've finally done it.
+
+***** You have won! *****
+
+Your score is 23 (out of 23 possible).
+You have visited 42 locations (out of 59 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

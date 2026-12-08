@@ -1,0 +1,1430 @@
+
+Loading game...
+
+                      _______________________________ 
+                      :                              :
+                      :      NEW ENGLAND GOTHIC      :
+                      :           by Simba           :
+                      :______________________________:
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                          NEW ENGLAND GOTHIC
+                               by Simba
+
+Somewhere in New England, in the little village where I grew up, exists this very house and its immediate surroundings.  When you play this game, you are a young woman in the year 1899 who lives and works in New York, supporting herself as a secretary after her mother passes on.  Suddenly you receive word that your Great Aunt (your grandmother's sister) in New England has died and left you an old colonial house and a lot of debts. You will need luck and patience even more than money if you are to solve the mystery surrounding your Great Aunt's reclusive life, realize the full potential of your inheritance and (of course) find true love.
+
+NEW ENGLAND GOTHIC is purely fictional.  Incidental names of the characters are merely drawn from fore- and surnames which were in use in the region during the nineteenth century.  The characters are also fictional except for one or two who recall the most pleasant memories of people and animals I knew long, long ago.
+
+[Press any key...]
+o
+
+[ On the Train                                            Score: 0  Moves: 0 ]
+You are on a train that's winding its way through New England, heading
+southeast toward the sea.  The clickety-clack of the wheels had put you
+to sleep in the comfortable red plush seat, but now the lonesome whistle
+awakens you, and you sense that you are rapidly nearing your destination.
+   An embroidered satchel rests on the next seat.
+   A closed sliding door is the only exit from the train.
+
+> open satchel
+[ On the Train                                            Score: 0  Moves: 1 ]
+You have opened the satchel.
+Inside, you see the following:
+   You find a folded letter addressed to you.
+   You see a brass key.
+   You see some silver coins.
+   You see some fresh matches.
+
+> get key
+[ On the Train                                            Score: 0  Moves: 2 ]
+You pick up the brass key.
+
+> get coins
+[ On the Train                                            Score: 0  Moves: 3 ]
+You pick up the silver coins.
+
+> get matches
+[ On the Train                                            Score: 0  Moves: 4 ]
+You pick up the fresh matches.
+
+> get letter
+[ On the Train                                            Score: 0  Moves: 5 ]
+You pick up the folded letter.
+
+> wait
+[ On the Train                                            Score: 0  Moves: 6 ]
+Time passes...
+
+> wait
+[ On the Train                                            Score: 0  Moves: 7 ]
+Time passes...
+
+> wait
+[ On the Train                                            Score: 0  Moves: 8 ]
+Time passes...
+
+> wait
+[ On the Train                                            Score: 0  Moves: 9 ]
+Time passes...
+
+> wait
+[ On the Train                                           Score: 0  Moves: 10 ]
+Suddenly, the conductor's voice booms out "Sea Town, next stop!  Next stop, Sea Town!" and shakes you from your reverie.  You look around, but seeing no one there, you realize that he is in another car some distance from you. Time passes...
+
+> wait
+[ On the Train                                           Score: 0  Moves: 11 ]
+The train slows and comes to rest.  The conductor announces "Sea Town!" once again.  You look out of your window and see a dusty platform that looks, even in the late afternoon sun, as if it were miles away from the ocean. Time passes...
+
+> wait
+[ On the Train                                           Score: 0  Moves: 12 ]
+The train has stopped.
+Time passes...
+
+> wait
+[ On the Train                                           Score: 0  Moves: 13 ]
+The train has stopped.
+Time passes...
+
+> open door
+[ On the Train                                           Score: 0  Moves: 14 ]
+The train has stopped.
+You open the door and breathe in the salt air of Sea Town.
+
+> go door
+[ Station Platform                                       Score: 0  Moves: 15 ]
+The conductor cries out:  "All aboard!  Land's End!  All aboard!" You step down onto the station platform and look around at the strange, unfamiliar environment.
+
+The station platform is empty.  Sunlight plays over the wooden boards which creak silently as you move your feet and shift your satchel from hand to hand.  The train rattles on out of sight to the South leaving empty rails stretching away from you on both sides.  The sound of its whistle in the distance makes you feel very lost and lonely. The station to the East is made of whitewashed brick with a wood-shingled roof.  You can go East or North.
+
+> e
+[ Train Station                                          Score: 0  Moves: 16 ]
+You are inside the train station.  You see some uncomfortable-looking
+wooden benches and a row of ticket windows, all of them closed but
+one.  A door leads West, back toward the tracks.  Another door directly
+across the room leads outside, and beyond it you can see a dusty road
+stretching East.
+   You see a calendar hanging on the wall.
+   You see a train schedule.
+   You see a train ticket to New York.
+   An old Stationmaster sits behind the open ticket window.
+
+> tell stationmaster
+[ Train Station                                          Score: 0  Moves: 17 ]
+You approach the old Stationmaster and hesitantly ask him directions to Main Street.  He must like company because he not only answers your question but begins to relate anecdotes about the history of the town.  You're fascinated by his revelations and spend fifteen minutes in conversation before tearing yourself away to find your Great Aunt's house which he claims is somewhere East of the station.
+
+> e
+[ Western end of Main Street                             Score: 0  Moves: 18 ]
+You are on Main Street.  You see shops huddled together on both sides of the thoroughfare.  The road curves ahead.  You can follow it by going East or you can go West, back to the Station.  Main Street branches into two other streets going North and South.
+
+> s
+[ Marshes                                               Score: 20  Moves: 19 ]
+You've stumbled into the marshes.  Sharp reed grass tears at your
+clothes and fat brown bullrushes sway in the breeze.  Spores from
+milkweed fly by overhead.  You can turn around and go North to the
+train station or follow the salty scent of the sea to the South.
+   A tiger lily catches your eye.
+
+> pick lily
+[ Marshes                                               Score: 20  Moves: 20 ]
+You deftly snap the tiger lily from its stalk and run your finger over the flower, marveling at its softness and beauty.  Then you place it behind your right ear, securing it in place with your thick tresses.
+
+> n
+[ Western end of Main Street                            Score: 20  Moves: 21 ]
+You are on Main Street.  You see shops huddled together on both sides of the thoroughfare.  The road curves ahead.  You can follow it by going East or you can go West, back to the Station.  Main Street branches into two other streets going North and South.
+
+> n
+[ Highway                                               Score: 20  Moves: 22 ]
+You find yourself on the Highway that meanders out of town.  You can go in any direction except due East or due West.
+
+> se
+[ Park                                                  Score: 20  Moves: 23 ]
+You've discovered a small park in the middle of the woods.  Designed
+for families, there are wood-and-rope swings and seesaws, grassy
+mounds for picnicing, cultivated trees, and a tiny natural pond.
+Most of the area is surrounded by a stone wall.  You can go North
+into the dense woods or Northwest onto the highway.
+   You notice a horse shoe.
+
+> get shoe
+[ Park                                                  Score: 20  Moves: 24 ]
+You pick up the horse shoe.
+
+> nw
+[ Highway                                               Score: 20  Moves: 25 ]
+You find yourself on the Highway that meanders out of town.  You can go in any direction except due East or due West.
+
+> ne
+[ Woods                                                 Score: 20  Moves: 26 ]
+You have entered the woods.  They are dense with tall, thick pine trees bearing fragrant cones.  Dried needles crunch under your feet except where a well-trodden dirt path leads East.  You can also go South or Southwest.
+
+> e
+[ Fisherman's Cottage                                   Score: 20  Moves: 27 ]
+You have discovered a cottage in the clearing of the dense woods.
+Uncertain of your way in a strange area, you consider asking for
+directions.  You notice the cheery whitewashed walls and the smoke
+curling from the chimney and decide that this must be a friendly place.
+Going West takes you back into the woods.
+   Only one door to the cottage is visible.
+
+> knock on door
+[ Cottage Kitchen                                       Score: 20  Moves: 28 ]
+Gathering up your courage, you knock on the door.  You hear someone call out something in a melodious language which may or may not be an invitation to enter.  While you hesitate on the stoop, the door swings open and, feeling encouraged, you step into the warm, cozy kitchen of the little cottage.
+
+You are in the kitchen of the little cottage.  It is sparsely furnished,
+but it feels cozy and warm nevertheless.  A wooden table and two chairs
+are located against the South wall.  A huge walk-in fireplace takes up
+almost all of the North wall, and you notice a great round pot as well
+as a shiny kettle both boiling over the roaring fire.  A small braided
+rug covers the hardwood floor.  A door in the West wall is closed, as
+it should be since it apparently leads to the family's living quarters.
+The door to the outside is to the West.
+   The old woman has made some herb tea.
+   You see a thick slab of Portuguese bread.
+   You see a piece of grilled fish.
+   An old Portuguese woman smiles at you from across the room.
+
+> tell woman
+[ Cottage Kitchen                                       Score: 20  Moves: 29 ]
+Not knowing what else to say, you say hello.  The woman nods her head and answers in broken English.  With cheerful patience, you soon learn that she is the wife of a Portuguese fisherman, comes from the Azores, and loves company.  She rarely gets any, she laments, since she lives off the beaten track.  Her gestures give you a good idea of how to get back to Main Street.
+
+> drink tea
+[ Cottage Kitchen                                       Score: 25  Moves: 30 ]
+You drink the tea and feel refreshed and eager to explore.
+
+> pay woman
+[ Cottage Kitchen                                       Score: 25  Moves: 31 ]
+You offer to pay for the food, but the woman declines.  Finally, though, you convince her and press six coins into her hand.  Being poor, you rationalize, is better than being hungry.
+
+> w
+[ Fisherman's Cottage                                   Score: 25  Moves: 32 ]
+You have discovered a cottage in the clearing of the dense woods.
+Uncertain of your way in a strange area, you consider asking for
+directions.  You notice the cheery whitewashed walls and the smoke
+curling from the chimney and decide that this must be a friendly place.
+Going West takes you back into the woods.
+   Only one door to the cottage is visible.
+
+> w
+[ Woods                                                 Score: 25  Moves: 33 ]
+You have entered the woods.  They are dense with tall, thick pine trees bearing fragrant cones.  Dried needles crunch under your feet except where a well-trodden dirt path leads East.  You can also go South or Southwest.
+
+> sw
+[ Highway                                               Score: 25  Moves: 34 ]
+You find yourself on the Highway that meanders out of town.  You can go in any direction except due East or due West.
+
+> s
+[ Western end of Main Street                            Score: 25  Moves: 35 ]
+You are on Main Street.  You see shops huddled together on both sides of the thoroughfare.  The road curves ahead.  You can follow it by going East or you can go West, back to the Station.  Main Street branches into two other streets going North and South.
+
+> e
+[ Bend in the Road                                      Score: 25  Moves: 36 ]
+As you round the bend, the little shops yield to huge old homes, some in the grand but simple style of Colonial days and others more elaborate and pretentious sporting long verandas and gingerbread trim.  A chill creeps up your spine as you imagine that most of these dwellings are haunted by spirits that peer from the opaque windows.  You can go Southeast, Northeast, West, or East.
+
+> se
+[ Village Green                                         Score: 25  Moves: 37 ]
+This is the Village Green or Common, a grassy oval located in what
+was the center of the settlement in Colonial times.  In those days
+the militia trained here weekly and sheep grazed on land that belonged
+to all inhabitants.  There is a wooden fence enclosing the green, and
+tall leafy elm trees are ringed around its circumference.
+  You can go East, South, Southeast, Northeast, or Northwest.
+   One ancient Dutch elm looks larger than the others.
+   There is some soft earth here.
+
+> s
+[ Stone Church                                          Score: 25  Moves: 38 ]
+Ahead of you is a stone church that looks as if it were imported
+from an English countryside.  The walls are brownish-gray and
+festooned with ivy vines that climb almost to the base of the spire.
+You can go North or East.
+   The church door is made of heavy oak.
+
+> push door
+[ Inside the Church                                     Score: 25  Moves: 39 ]
+You push open the heavy oak door and enter the church.
+
+The inside of the church is cool and damp and dark, illuminated only
+by the candles on the altar and the walls.  Only a small amount of
+light filters through the stained-glass windows.  There is a plain wooden
+cross on the white-sheeted altar.  You can go Northeast.
+   You notice a wooden pew near the front of the church.
+   A rusty ring is located in the floor on the left side of the altar.
+   You see a fat white candle nearby.
+
+> get candle
+[ Inside the Church                                     Score: 25  Moves: 40 ]
+You pick up the white candle.
+
+> ne
+[ Stone Church                                          Score: 25  Moves: 41 ]
+Ahead of you is a stone church that looks as if it were imported
+from an English countryside.  The walls are brownish-gray and
+festooned with ivy vines that climb almost to the base of the spire.
+You can go North or East.
+   The church door is made of heavy oak.
+
+> n
+[ Village Green                                         Score: 25  Moves: 42 ]
+This is the Village Green or Common, a grassy oval located in what
+was the center of the settlement in Colonial times.  In those days
+the militia trained here weekly and sheep grazed on land that belonged
+to all inhabitants.  There is a wooden fence enclosing the green, and
+tall leafy elm trees are ringed around its circumference.
+  You can go East, South, Southeast, Northeast, or Northwest.
+   One ancient Dutch elm looks larger than the others.
+   There is some soft earth here.
+
+> se
+[ Beach Road                                            Score: 25  Moves: 43 ]
+You are on the Beach Road which, as its name suggests, leads to the sea.  As you walk, you can smell the ocean and feel its breeze whipping your cape around you.  The dirt on the side of the road is mixed with sand, and the tall trees of the village have given way to scrub pines and rough grasses. You can go Northwest, East, or South.
+
+> e
+[ Graveyard                                             Score: 25  Moves: 44 ]
+You find yourself in the town graveyard.  Except for its Western exit
+onto the Beach Road, it is ringed by stone walls to ensure the eternal
+rest of its inhabitants.  But for the wind soughing through the
+tall pines and an occasional chirp of a distant bird, the silence is
+overwhelming.
+   You notice a freshly-dug plot surrounded by older monuments.
+   A solitary headstone lies near the corner of the stone wall.
+   A tiny grave lies next to your Great Aunt's plot.
+   A flower has been chiseled on the baby's grave marker.
+
+> give lily to ghost
+[ Graveyard                                             Score: 25  Moves: 45 ]
+Suddenly the air before you begins to waver and a ghostly form materializes, hovering in mid-air.  With a gasp, you recognize your Great Aunt Eliza.  She's crying and holding out her hands as if she wants something you have in your possession.  "There is something you must know!" she sobs.  You take a tentative step toward her, but she remains beyond your reach.
+
+> z
+[z -> wait]
+[ Graveyard                                             Score: 25  Moves: 46 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Graveyard                                             Score: 25  Moves: 47 ]
+Time passes...
+
+> give lily to ghost
+[ Graveyard                                             Score: 25  Moves: 48 ]
+You find that you feel no fear of the ghost.  Surprisingly, you feel a
+great rush of love and wish not only to find out what she has to impart
+to you but also to help her in her times of anguish.  Not knowing what
+she wants, you tentatively take the tiger lily and offer it to her.
+Her sad smile brightens as she accepts your gift, and she says:
+                   "O very mild laughter of yore!"
+
+> w
+[ Beach Road                                            Score: 25  Moves: 49 ]
+You are on the Beach Road which, as its name suggests, leads to the sea.  As you walk, you can smell the ocean and feel its breeze whipping your cape around you.  The dirt on the side of the road is mixed with sand, and the tall trees of the village have given way to scrub pines and rough grasses. You can go Northwest, East, or South.
+
+> nw
+[ Village Green                                         Score: 25  Moves: 50 ]
+This is the Village Green or Common, a grassy oval located in what
+was the center of the settlement in Colonial times.  In those days
+the militia trained here weekly and sheep grazed on land that belonged
+to all inhabitants.  There is a wooden fence enclosing the green, and
+tall leafy elm trees are ringed around its circumference.
+  You can go East, South, Southeast, Northeast, or Northwest.
+   One ancient Dutch elm looks larger than the others.
+   There is some soft earth here.
+
+> ne
+[ Center of Town                                        Score: 25  Moves: 51 ]
+You are in the center of town.  This is just a dirt road, actually, and the few carriages that pass by this late in the day are heading for the shops located to the Southwest and Southeast to complete their business before they close.  You can also go East or West.
+
+> w
+[ Bend in the Road                                      Score: 25  Moves: 52 ]
+As you round the bend, the little shops yield to huge old homes, some in the grand but simple style of Colonial days and others more elaborate and pretentious sporting long verandas and gingerbread trim.  A chill creeps up your spine as you imagine that most of these dwellings are haunted by spirits that peer from the opaque windows.  You can go Southeast, Northeast, West, or East.
+
+> ne
+[ Wooden Gate                                           Score: 25  Moves: 53 ]
+You see a wooden gate in front of you.  Beyond the gate is your Great Aunt Eliza's house which you recognize from descriptions in her letters.  The house itself is a two-story yellow colonial square with two large windows to the left and right of both the small porch and the second-floor balcony.  A "widow's walk" sits atop the shingled roof like an ornament on a cake.  The entire front of the property is surrounded by a white picket fence.  You can open the gate and go North or you can go back to the bend (Southwest).
+
+> n
+[ Front Walk                                            Score: 25  Moves: 54 ]
+You're on the front walk which is really nothing more than flat, mossy stones set deep into the grass.  You can go North toward the house or South back through the gate.  You can also go Northeast or Northwest.
+
+> nw
+[ Overgrown Garden                                      Score: 25  Moves: 55 ]
+You are in the garden.  It's quite overgrown since your Great Aunt Eliza
+was not well enough to care for it properly in her twilight years.
+Bright flowers spill over each other in colorful profusion, seeming
+almost to dance as sunlight strikes their petals unevenly, much of
+it filtered from the huge elms and oaks that line the picket fence.
+You can go North, East, or Southeast.
+   A stone bench rests in a shady corner of the garden.
+   You discover a sundial hidden in a tangle of weeds.
+
+> read sundial
+[ Overgrown Garden                                      Score: 45  Moves: 56 ]
+
+              "BEAUTIFUL ARE BUDS YE SELDOM GATHER;
+                 "REMEMBER:  ALL VANITIES END"
+
+> n
+[ Gazebo                                                Score: 45  Moves: 57 ]
+This little summerhouse was built a very long time ago, probably when
+your Great Aunt Eliza was still a little girl.  Its paint is faded
+and flaked away in some places, revealing many layers and colors
+underneath.  You can go South or East.
+   You notice that one corner post looks different from the others.
+
+> read post
+[ Gazebo                                                Score: 50  Moves: 58 ]
+
+                            C. I.
+                            LOVES
+                            E. S.
+
+> e
+[ Back Yard                                             Score: 50  Moves: 59 ]
+The back yard is a carpet of lush, green grass.  A mini-garden of pansies,
+crocus, and marigolds borders the rear of the house.  You can go West,
+East, or North.
+   There is a bulkhead here which probably leads to the cellar.
+
+> e
+[ Carriage House                                        Score: 50  Moves: 60 ]
+You are in the Carriage House.  It is divided into three sections.  The
+largest area (in which you are now standing) is where the family's
+conveyances are kept.  You can leave this building and go West and
+South;  or, you can visit the two other rooms which lie to your North
+and East.
+   You see a handsome coach.
+   A leather harness hangs on a peg nearby.
+
+> n
+[ Gardening Tool Room                                   Score: 50  Moves: 61 ]
+This little room is where your Great Aunt kept her gardening tools.
+What few items remain are rusted and clothed in cobwebs since she could
+no longer afford a gardener and was too old and frail to do much outside
+work herself.  You can exit to the South.
+   You notice a heavy shovel.
+
+> get shovel
+[ Gardening Tool Room                                   Score: 50  Moves: 62 ]
+You pick up the heavy shovel.
+
+> s
+[ Carriage House                                        Score: 50  Moves: 63 ]
+You are in the Carriage House.  It is divided into three sections.  The
+largest area (in which you are now standing) is where the family's
+conveyances are kept.  You can leave this building and go West and
+South;  or, you can visit the two other rooms which lie to your North
+and East.
+   You see a handsome coach.
+   A leather harness hangs on a peg nearby.
+
+> e
+[ Stalls                                                Score: 50  Moves: 64 ]
+In the stalls, you can still smell the scent of ancient horses and fresh
+cut hay.  Only a few bales are left for the one remaining animal that
+you have paid your attorneys to care for until you can find a good home
+for him.  The exit is to the West.
+   You see a brass lantern.
+   You see some fresh oats.
+   A friendly horse waits patiently for affection.
+
+> get lantern
+[ Stalls                                                Score: 50  Moves: 65 ]
+You pick up the brass lantern.
+
+> get oats
+[ Stalls                                                Score: 50  Moves: 66 ]
+You pick up the fresh oats.
+
+> feed horse
+[ Stalls                                                Score: 50  Moves: 67 ]
+Picking up the remaining oats, you feed the horse.  He seems so grateful that you are more determined than ever to ask John Ryder to send a greater supply of food next time.
+
+> w
+[ Carriage House                                        Score: 50  Moves: 68 ]
+You are in the Carriage House.  It is divided into three sections.  The
+largest area (in which you are now standing) is where the family's
+conveyances are kept.  You can leave this building and go West and
+South;  or, you can visit the two other rooms which lie to your North
+and East.
+   You see a handsome coach.
+   A leather harness hangs on a peg nearby.
+
+> s
+[ Driveway                                              Score: 50  Moves: 69 ]
+The driveway is made of loose gravel dumped over bare earth.  There are deep ruts on both sides made by the wheels of generations of horse-drawn conveyances going to and from the carriage house. You can go West, Northwest or North.
+
+> w
+[ Front Lawn                                            Score: 50  Moves: 70 ]
+The grass of the front lawn is lush and green, if a bit too high. You can go East or Southwest.
+
+> sw
+[ Front Walk                                            Score: 50  Moves: 71 ]
+You're on the front walk which is really nothing more than flat, mossy stones set deep into the grass.  You can go North toward the house or South back through the gate.  You can also go Northeast or Northwest.
+
+> n
+[ Front Porch                                           Score: 50  Moves: 72 ]
+You are standing on the front porch of your Great Aunt Eliza's house.
+You stare at the old-fashioned bell pull and wish fervently that your
+Great Aunt was alive and that you had simply come to visit the delightful
+old lady.  You can go into the house or leave by going South.
+   You glance with trepidation at the front door.
+
+> unlock door
+[ Front Porch                                           Score: 50  Moves: 73 ]
+You insert the brass key into the lock and turn it.  An audible click emanates from the latch on the other side.  Finally you turn the doorknob and the door opens easily.
+
+> go door
+[ Entry Hall                                            Score: 50  Moves: 74 ]
+You go through the open front door and find that ...
+
+You are standing in the entry hall of the house.  It has a hardwood floor
+covered with a small oval braided rug.  The walls are unique since their
+handpainted French wallpaper was taken from a relative's house seven
+miles to the west and re-applied here.  You can go East or West or back
+outside through the door (South).
+   The front door is open behind you.
+   You see an odd-shaped portal on the stairway wall.
+   A curved stairway winds up the west wall.
+
+> e
+[ Parlor                                                Score: 50  Moves: 75 ]
+You are in the parlor.  It's a cozy room with faded but still-pretty
+flowered wallpaper and white trim.  There are two windows facing South
+and one East window overlooking the driveway.  You can go West or North.
+   You see an overstuffed chair in the Southeast corner.
+   A dirty fireplace is in the center of the North wall.
+   A cluttered bookcase runs along the West wall.
+   You see a large book.
+   You see a small spinet under the South windows.
+   A matching stool has been placed in front of the chair.
+   You see a bud vase on the mantelpiece.
+   You see a plump striped tabby cat with a pink nose and pink pads.
+
+> get vase
+[ Parlor                                                Score: 50  Moves: 76 ]
+You take the vase, noticing that it is solid except for a small hole through which the delicate stem of a flower can be coaxed.
+
+> feed cat
+[ Parlor                                                Score: 60  Moves: 77 ]
+You offer the fish to the cat, spreading it out on the hardwood floor. The poor feline must have been starving because she gulps it down quickly.  After she licks her paws and cleans her face, she sidles up to you gratefully and wraps herself around your feet, weaving in and out until you suddenly feel dizzy and drop the vase which shatters into a million pieces.
+
+You are in the parlor.  It's a cozy room with faded but still-pretty
+flowered wallpaper and white trim.  There are two windows facing South
+and one East window overlooking the driveway.  You can go West or North.
+   You see an overstuffed chair in the Southeast corner.
+   A dirty fireplace is in the center of the North wall.
+   A cluttered bookcase runs along the West wall.
+   You see a large book.
+   You see a small spinet under the South windows.
+   A matching stool has been placed in front of the chair.
+   You see a bud vase on the mantelpiece.
+   You see a tiny key on the floor.
+   You see a plump striped tabby cat with a pink nose and pink pads.
+
+> pet cat
+[ Parlor                                                Score: 60  Moves: 78 ]
+You reach down and stroke the cat's smooth silky fur.  She curls up in a ball on the floor and begins to purr.  You've made a faithful friend, and you'd like to get to know her better.  Amazingly, you can almost hear her talk to you, and an unspoken question forms itself in your mind.
+
+> z
+[z -> wait]
+
+ "WHAT IS MY NAME?" ASKS THE CAT AS SHE LICKS YOUR HAND.
+
+tiger lily
+[ Parlor                                                Score: 60  Moves: 79 ]
+The cat pads away for a few feet and stops, looking over her shoulder as if she wants you to follow her.  You comply and watch with fascination as she disappears through a crack in the back of the fireplace and reappears safely in a few minutes.
+
+You are in the parlor.  It's a cozy room with faded but still-pretty
+flowered wallpaper and white trim.  There are two windows facing South
+and one East window overlooking the driveway.  You can go West or North.
+   You see an overstuffed chair in the Southeast corner.
+   A dirty fireplace is in the center of the North wall.
+   A cluttered bookcase runs along the West wall.
+   You see a large book.
+   You see a small spinet under the South windows.
+   A matching stool has been placed in front of the chair.
+   You see a bud vase on the mantelpiece.
+   You see a tiny key on the floor.
+   You can see a hidden door in the brick wall of the fireplace.
+   You see a plump striped tabby cat with a pink nose and pink pads.
+
+> get tiny key
+[ Parlor                                                Score: 60  Moves: 80 ]
+You pick up the tiny key.
+
+> push door
+[ Parlor                                                Score: 60  Moves: 81 ]
+You push on the wall of the fireplace approximately where the cat had temporarily disappeared.  Suddenly, part of the wall swings away and a hidden door is revealed.
+
+> light candle
+[ Parlor                                                Score: 60  Moves: 82 ]
+The candle is now lit!
+
+> d
+[ Sub-cellar                                            Score: 60  Moves: 83 ]
+You find yourself in a sub-cellar underneath the house.  Since there
+are only three steps leading down from the parlor, you logically
+determine that this area is roughly midway between the first floor and
+the actual cellar of the house.  It appears that this area was used as
+a hiding place perhaps during the American Revolution when the house
+was in its infancy.  You can go Up to leave this room.
+   You see a large wooden box in the corner.
+
+> open box
+[ Sub-cellar                                            Score: 70  Moves: 84 ]
+You have opened the box.
+Inside, you see the following:
+   You see a yellowed newspaper.
+
+> get newspaper
+[ Sub-cellar                                            Score: 70  Moves: 85 ]
+You pick up the yellowed newspaper.
+
+> u
+[ Parlor                                                Score: 70  Moves: 86 ]
+You are in the parlor.  It's a cozy room with faded but still-pretty
+flowered wallpaper and white trim.  There are two windows facing South
+and one East window overlooking the driveway.  You can go West or North.
+   You see an overstuffed chair in the Southeast corner.
+   A dirty fireplace is in the center of the North wall.
+   A cluttered bookcase runs along the West wall.
+   You see a large book.
+   You see a small spinet under the South windows.
+   A matching stool has been placed in front of the chair.
+   You see a bud vase on the mantelpiece.
+   You can see a hidden door in the brick wall of the fireplace.
+   You see a plump striped tabby cat with a pink nose and pink pads.
+
+> w
+[ Entry Hall                                            Score: 70  Moves: 87 ]
+You are standing in the entry hall of the house.  It has a hardwood floor
+covered with a small oval braided rug.  The walls are unique since their
+handpainted French wallpaper was taken from a relative's house seven
+miles to the west and re-applied here.  You can go East or West or back
+outside through the door (South).
+   The front door is open behind you.
+   You see an odd-shaped portal on the stairway wall.
+   A curved stairway winds up the west wall.
+
+> w
+[ Study                                                 Score: 70  Moves: 88 ]
+The study was the place where your great grandfather and his father before
+him retired after dinner to pore over household accounts.  Two windows
+face South onto Main Street and the single West window overlooks the
+garden.  You can go North or East.
+   A bound ledger is lying here.
+   A tall grandfather clock stands in the Northeast corner.
+   There is a fireplace in the center of the North wall.
+   Several wooden chairs are located in this room.
+   You see a folded piece of paper.
+
+> n
+[ West Corridor                                         Score: 70  Moves: 89 ]
+This small north-south corridor has built-in china cabinets on either side Much of the family china is kept here.  Exits are Northeast and South.
+
+> ne
+[ Dining Room                                           Score: 70  Moves: 90 ]
+The dining room runs the whole length of the house.  There are exits
+to the Southwest and Southeast and twin fireplaces on the South wall
+next to each exit. There are six windows in all, two apiece on the East
+and the West end and two on the North wall opposite each fireplace, all
+curtained in dusty white gauze material. A huge Persian rug graces the
+wide-board hardwood floor.  You can also go North.
+   You see a mahogany hutch between the two fireplaces.
+   You see a mahogany sideboard between the two East windows.
+   A long table fills the center of the room.
+   An oil portrait is hung between the two West windows.
+   A mahogany buffet is located against the Southwest wall.
+   You see some claret wine.
+
+> n
+[ Kitchen                                               Score: 70  Moves: 91 ]
+The kitchen was intended to be warm and functional.  Since the house
+narrows at this point, there are only two windows here, one facing
+West and one facing East.  However, there are also Southeast and West
+doors leading to the outside.  You can use them or you can go North,
+South, Southwest, or Up.
+   There is a huge fireplace set into the North wall.
+   You see a large black kettle.
+   Some dry kindling has been laid in the fireplace.
+   You see a metal bedwarmer.
+   A work counter lines the West wall.
+
+> n
+[ Scullery                                              Score: 70  Moves: 92 ]
+You have entered the scullery which is empty save for some pots and
+pans hanging on the West wall.  Another fireplace is situated on the
+North wall along with shelves that were intended to hold food but
+are now bare.  You can go North, South or East.
+   A sink with a cracked basin is located along the West wall.
+   A barren cupboard stands against the South wall.
+   A tiny gray mouse sits on one of the cupboard shelves.
+
+> n
+[ Servant Room                                          Score: 80  Moves: 93 ]
+The small room behind the scullery was originally designed for servants.
+As your great grandparents had more children, however, they began to
+hire day help from town.  This room then belonged to your grandmother
+when she was a young girl.  You can go South.
+   A powerful spyglass rests on the floor.
+   A small-paned window is set into the North wall.
+
+> get spyglass
+[ Servant Room                                          Score: 80  Moves: 94 ]
+You pick up the powerful spyglass.
+
+> s
+[ Scullery                                              Score: 80  Moves: 95 ]
+You have entered the scullery which is empty save for some pots and
+pans hanging on the West wall.  Another fireplace is situated on the
+North wall along with shelves that were intended to hold food but
+are now bare.  You can go North, South or East.
+   A sink with a cracked basin is located along the West wall.
+   A barren cupboard stands against the South wall.
+   A tiny gray mouse sits on one of the cupboard shelves.
+
+> s
+[ Kitchen                                               Score: 80  Moves: 96 ]
+The kitchen was intended to be warm and functional.  Since the house
+narrows at this point, there are only two windows here, one facing
+West and one facing East.  However, there are also Southeast and West
+doors leading to the outside.  You can use them or you can go North,
+South, Southwest, or Up.
+   There is a huge fireplace set into the North wall.
+   You see a large black kettle.
+   Some dry kindling has been laid in the fireplace.
+   You see a metal bedwarmer.
+   A work counter lines the West wall.
+
+> u
+[ Back Stairs                                           Score: 80  Moves: 97 ]
+The back stairs, painted blue like the back hall, has seven winding wooden steps curving left from the kitchen Up and curving right from the back hall Down.  These steps apparently weren't used very much, and many spider webs and eggs are evident in the corners.  You can go Up or Down.
+
+> u
+[ Back Hall                                             Score: 80  Moves: 98 ]
+The back hall is painted pale blue--including floor and ceiling.  You
+can go East, Southwest, Up, or Down.
+   You see a colonial musket.
+
+> e
+[ Library                                               Score: 80  Moves: 99 ]
+The library is a tiny cubbyhole with three exits:  South, East and West.
+One window overlooks the back yard far below.  Bookcases line the North
+and East walls.
+   A round table fills the center of the room.
+   A Queen-Anne chair is pushed in at the table.
+   You see the family Bible lying on the table.
+   You see a pair of reading glasses.
+   You see an oil lamp nearby.
+   There is a moustache cup here.
+
+> wear glasses
+[ Library                                              Score: 80  Moves: 100 ]
+You put on the glasses and look around the room.  Everything looks blurry.  When you hold up your hand to your face, however, you see that close objects are magnified and appear much more clearly than they do with the naked eye.
+
+> open bible
+[ Library                                              Score: 85  Moves: 101 ]
+You have opened the bible.
+Inside, you see the following:
+   You've found a map!
+
+> get map
+[ Library                                              Score: 85  Moves: 102 ]
+You pick up the treasure map.
+
+> read map
+[ Library                                              Score: 90  Moves: 103 ]
+You look at the map and find that the glasses have made it readable. It appears to be a treasure map, and you realize with some excitement that this must have described the faraway island where your Great Uncle and Charles Ivey sought and found their fortune.
+
+> s
+[ Upper Hall                                           Score: 90  Moves: 104 ]
+The upper hall is narrow and curves around from the top of the stairs
+to a short North entry and a longer passage South.  The north wall at
+the head of the stairs and the east wall are lined with oil portraits
+of your ancestors.  Once you get by the white wooden railing on the
+South end, you can go West or East.  You can also go back Down.
+   An embroidered sampler hangs on the east wall.
+
+> w
+[ Master Bedroom                                       Score: 90  Moves: 105 ]
+When your grandmother and your Great Aunt were children, their parents
+slept in this room.  Later, after their death, Great Aunt Eliza claimed
+it as her own.  There are two south windows overlooking the front yard
+and a west window affording a view of the garden below.  A fireplace
+is located on the North wall.  You can go East or North.
+   You see a canopy bed.
+   You also see a trundle bed.
+   An oak bureau stands in the corner of the West wall.
+   A low vanity stands between the two windows on the South wall.
+   A clothes closet lies closed along the North wall next to the fireplace.
+   A cloudy mirror hangs on the wall over the vanity.
+   The top drawer of the bureau is slightly open.
+
+> open drawer
+[ Master Bedroom                                       Score: 90  Moves: 106 ]
+You have opened the drawer.
+Inside, you see the following:
+   You see a secret diary here.
+
+> get diary
+[ Master Bedroom                                       Score: 90  Moves: 107 ]
+You pick up the secret diary.
+
+> unlock diary
+[ Master Bedroom                                      Score: 110  Moves: 108 ]
+You insert the tiny key into the tiny lock and hear a small click as the clasp gives way and the diary falls open to a well-read page.
+
+> get diary
+[ Master Bedroom                                      Score: 110  Moves: 109 ]
+You already have the diary.
+
+> examine mirror
+[ Master Bedroom                                      Score: 110  Moves: 110 ]
+You look in the mirror and see your reflection staring back at you.
+
+> open vanity
+[ Master Bedroom                                      Score: 110  Moves: 111 ]
+You can't open the vanity.
+
+> e
+[ Upper Hall                                          Score: 110  Moves: 112 ]
+The upper hall is narrow and curves around from the top of the stairs
+to a short North entry and a longer passage South.  The north wall at
+the head of the stairs and the east wall are lined with oil portraits
+of your ancestors.  Once you get by the white wooden railing on the
+South end, you can go West or East.  You can also go back Down.
+   An embroidered sampler hangs on the east wall.
+
+> e
+[ Guest Bedroom                                       Score: 110  Moves: 113 ]
+This room belonged to your Great Uncle Elijah since his miraculous
+return from the ill-fated treasure hunt.  When he died, Great Aunt
+Eliza turned it into a guest room.  It is the mirror image of the
+master bedroom, equal in both size and proportion.  Two windows face
+the South and one faces the East.  You can go West.
+   An empty closet stands ajar next to the fireplace.
+   A massive dresser stands between the two South windows.
+   A four-poster bed faces the East wall.
+   You see a high shelf in the closet.
+   You see a parrot on a swinging perch suspended from the ceiling.
+   A solid secretary stands in the corner of the East wall.
+
+> examine shelf
+[ Guest Bedroom                                       Score: 115  Moves: 114 ]
+As you stretch upward and run your hand along the top of the shelf, your fingers come in contact with a dog-eared bankbook that was jammed into the far corner.
+
+> get bankbook
+[ Guest Bedroom                                       Score: 115  Moves: 115 ]
+You pick up the dog-eared bankbook.
+
+> w
+[ Upper Hall                                          Score: 115  Moves: 116 ]
+The upper hall is narrow and curves around from the top of the stairs
+to a short North entry and a longer passage South.  The north wall at
+the head of the stairs and the east wall are lined with oil portraits
+of your ancestors.  Once you get by the white wooden railing on the
+South end, you can go West or East.  You can also go back Down.
+   An embroidered sampler hangs on the east wall.
+
+> n
+[ Library                                             Score: 115  Moves: 117 ]
+The library is a tiny cubbyhole with three exits:  South, East and West.
+One window overlooks the back yard far below.  Bookcases line the North
+and East walls.
+   A round table fills the center of the room.
+   A Queen-Anne chair is pushed in at the table.
+   You see the family Bible lying on the table.
+   You see an oil lamp nearby.
+   There is a moustache cup here.
+
+> w
+[ Back Hall                                           Score: 115  Moves: 118 ]
+The back hall is painted pale blue--including floor and ceiling.  You
+can go East, Southwest, Up, or Down.
+   You see a colonial musket.
+
+> u
+[ Attic Stairs                                        Score: 115  Moves: 119 ]
+The stairs to the attic are narrow and dark.  They appear cracked and nearly broken in places, so you have to watch your step very carefully. You can go Up or Down.
+
+> u
+[ Entry Hall                                          Score: 115  Moves: 120 ]
+You begin the ascent to the attic when you hear a knock at the front door. Reluctantly, you abandon your curiosity and descend to the Entry to see who's on the front porch.
+
+You are standing in the entry hall of the house.  It has a hardwood floor
+covered with a small oval braided rug.  The walls are unique since their
+handpainted French wallpaper was taken from a relative's house seven
+miles to the west and re-applied here.  You can go East or West or back
+outside through the door (South).
+   The front door is open behind you.
+   You see an odd-shaped portal on the stairway wall.
+   A curved stairway winds up the west wall.
+
+> l
+[l -> look]
+[ Entry Hall                                          Score: 115  Moves: 121 ]
+You are standing in the entry hall of the house.  It has a hardwood floor
+covered with a small oval braided rug.  The walls are unique since their
+handpainted French wallpaper was taken from a relative's house seven
+miles to the west and re-applied here.  You can go East or West or back
+outside through the door (South).
+   The front door is open behind you.
+   You see an odd-shaped portal on the stairway wall.
+   A curved stairway winds up the west wall.
+
+> go door
+[ Front Porch                                         Score: 115  Moves: 122 ]
+You go through the door and find John Ryder standing there.
+
+You are standing on the front porch of your Great Aunt Eliza's house.
+You stare at the old-fashioned bell pull and wish fervently that your
+Great Aunt was alive and that you had simply come to visit the delightful
+old lady.  You can go into the house or leave by going South.
+   The front door is now open.
+   John Ryder is with you.
+
+> tell john
+[ Front Porch                                         Score: 115  Moves: 123 ]
+John Ryder doffs his hat and smiles.  "I'm John Ryder, your Great Aunt's lawyer," he says by way of introduction.  "I wrote to you at your New York address.  Did you receive my letter?"  You nod.  "Well," he continues, "there is something more that I need to show you, but I was not at liberty to do so until now.  If you have time now to come with me to my office, we can review the additional information."  Your heart begins to beat faster.  You don't even have enough money to pay for a ticket back home, and a visions of a secret will disclosing a hidden fortune tantalize your mind.  You decide to go with the attorney.
+
+> s
+[ Front Walk                                          Score: 115  Moves: 124 ]
+You're on the front walk which is really nothing more than flat,
+mossy stones set deep into the grass.  You can go North toward
+the house or South back through the gate.  You can also go Northeast
+or Northwest.
+   John Ryder is with you.
+
+> s
+[ Wooden Gate                                         Score: 115  Moves: 125 ]
+You see a wooden gate in front of you.  Beyond the gate is your Great Aunt
+Eliza's house which you recognize from descriptions in her letters.  The
+house itself is a two-story yellow colonial square with two large windows
+to the left and right of both the small porch and the second-floor
+balcony.  A "widow's walk" sits atop the shingled roof like an ornament on
+a cake.  The entire front of the property is surrounded by a white picket
+fence.  You can open the gate and go North or you can go back to the bend
+(Southwest).
+   John Ryder is with you.
+
+> sw
+[ Bend in the Road                                    Score: 115  Moves: 126 ]
+As you round the bend, the little shops yield to huge old homes, some
+in the grand but simple style of Colonial days and others more elaborate
+and pretentious sporting long verandas and gingerbread trim.  A chill
+creeps up your spine as you imagine that most of these dwellings are
+haunted by spirits that peer from the opaque windows.  You can go
+Southeast, Northeast, West, or East.
+   John Ryder is with you.
+
+> se
+[ Village Green                                       Score: 115  Moves: 127 ]
+This is the Village Green or Common, a grassy oval located in what
+was the center of the settlement in Colonial times.  In those days
+the militia trained here weekly and sheep grazed on land that belonged
+to all inhabitants.  There is a wooden fence enclosing the green, and
+tall leafy elm trees are ringed around its circumference.
+  You can go East, South, Southeast, Northeast, or Northwest.
+   One ancient Dutch elm looks larger than the others.
+   There is some soft earth here.
+   John Ryder is with you.
+
+> nw
+[ Outside Law Office                                  Score: 115  Moves: 128 ]
+You are standing in front of the office of Ryder and Lockwood, Attorneys
+at Law.  The building is made of solid brick with dark wood trim.  The
+windows have tiny frosted diamond shaped panes separated by thin strips
+of the same dark wood.  Somehow, this building seems to you like an
+island of safety.  You can go Southeast.
+   You notice a hand-painted sign.
+   You see a brass nameplate.
+   A cheery red door leads into the law office.
+   John Ryder is with you.
+
+> open door
+[ Inside Law Office                                   Score: 115  Moves: 129 ]
+You're anxious to find out what the lawyer has to show you.  But you demurely wait while he extracts his key from his waistcoat and opens the door.
+
+The inside of the law office is warm and friendly.  You feel grateful
+to the man beside you for welcoming you when there was no one else to
+do so.  You can go South to exit the office.
+   You see a faded document on the corner of the desk.
+   You see an executive desk beside one of the windows.
+   John Ryder is with you.
+
+> tell john
+[ Inside Law Office                                   Score: 115  Moves: 130 ]
+Your eyes brim over with tears.  You did not expect that your Great Aunt was really your grandmother.  Her love was a greater legacy than all the riches she could have given you.  John Ryder shares your emotions wordlessly, then coughs slightly and asks if you could search the house for your grandmother's marriage license and bring it to the beach if you should find it within the hour.
+
+> s
+[ Outside Law Office                                  Score: 115  Moves: 131 ]
+You leave the law office, promising to meet John Ryder on the beach with the marriage license if you can find it.
+
+You are standing in front of the office of Ryder and Lockwood, Attorneys
+at Law.  The building is made of solid brick with dark wood trim.  The
+windows have tiny frosted diamond shaped panes separated by thin strips
+of the same dark wood.  Somehow, this building seems to you like an
+island of safety.  You can go Southeast.
+   You notice a hand-painted sign.
+   You see a brass nameplate.
+   A cheery red door leads into the law office.
+
+> se
+[ Village Green                                       Score: 115  Moves: 132 ]
+This is the Village Green or Common, a grassy oval located in what
+was the center of the settlement in Colonial times.  In those days
+the militia trained here weekly and sheep grazed on land that belonged
+to all inhabitants.  There is a wooden fence enclosing the green, and
+tall leafy elm trees are ringed around its circumference.
+  You can go East, South, Southeast, Northeast, or Northwest.
+   One ancient Dutch elm looks larger than the others.
+   There is some soft earth here.
+
+> dig earth
+[ Village Green                                       Score: 115  Moves: 133 ]
+You dig up the earth awkwardly with the shovel, trying not to get too much dirt on the hem of your long skirt.  When you have dug a foot or so down, you feel the shovel hit something soft.
+
+> open bag
+[ Village Green                                       Score: 120  Moves: 134 ]
+You have opened the bag.
+Inside, you see the following:
+   A sparkling gem dazzles your eyes.
+
+> get gem
+[ Village Green                                       Score: 120  Moves: 135 ]
+You pick up the sparkling gem.
+
+> ne
+[ Center of Town                                      Score: 120  Moves: 136 ]
+You are in the center of town.  This is just a dirt road, actually, and the few carriages that pass by this late in the day are heading for the shops located to the Southwest and Southeast to complete their business before they close.  You can also go East or West.
+
+> w
+[ Bend in the Road                                    Score: 120  Moves: 137 ]
+As you round the bend, the little shops yield to huge old homes, some in the grand but simple style of Colonial days and others more elaborate and pretentious sporting long verandas and gingerbread trim.  A chill creeps up your spine as you imagine that most of these dwellings are haunted by spirits that peer from the opaque windows.  You can go Southeast, Northeast, West, or East.
+
+> ne
+[ Wooden Gate                                         Score: 120  Moves: 138 ]
+You see a wooden gate in front of you.  Beyond the gate is your Great Aunt Eliza's house which you recognize from descriptions in her letters.  The house itself is a two-story yellow colonial square with two large windows to the left and right of both the small porch and the second-floor balcony.  A "widow's walk" sits atop the shingled roof like an ornament on a cake.  The entire front of the property is surrounded by a white picket fence.  You can open the gate and go North or you can go back to the bend (Southwest).
+
+> n
+[ Front Walk                                          Score: 120  Moves: 139 ]
+You're on the front walk which is really nothing more than flat, mossy stones set deep into the grass.  You can go North toward the house or South back through the gate.  You can also go Northeast or Northwest.
+
+> n
+[ Front Porch                                         Score: 120  Moves: 140 ]
+You are standing on the front porch of your Great Aunt Eliza's house.
+You stare at the old-fashioned bell pull and wish fervently that your
+Great Aunt was alive and that you had simply come to visit the delightful
+old lady.  You can go into the house or leave by going South.
+   The front door is now open.
+
+> go door
+[ Entry Hall                                          Score: 120  Moves: 141 ]
+You go through the open front door and find that ...
+
+You are standing in the entry hall of the house.  It has a hardwood floor
+covered with a small oval braided rug.  The walls are unique since their
+handpainted French wallpaper was taken from a relative's house seven
+miles to the west and re-applied here.  You can go East or West or back
+outside through the door (South).
+   The front door is open behind you.
+   You see an odd-shaped portal on the stairway wall.
+   A curved stairway winds up the west wall.
+
+> w
+[ Study                                               Score: 120  Moves: 142 ]
+The study was the place where your great grandfather and his father before
+him retired after dinner to pore over household accounts.  Two windows
+face South onto Main Street and the single West window overlooks the
+garden.  You can go North or East.
+   A bound ledger is lying here.
+   A tall grandfather clock stands in the Northeast corner.
+   There is a fireplace in the center of the North wall.
+   Several wooden chairs are located in this room.
+   You see a folded piece of paper.
+
+> n
+[ West Corridor                                       Score: 120  Moves: 143 ]
+This small north-south corridor has built-in china cabinets on either side Much of the family china is kept here.  Exits are Northeast and South.
+
+> ne
+[ Dining Room                                         Score: 120  Moves: 144 ]
+The dining room runs the whole length of the house.  There are exits
+to the Southwest and Southeast and twin fireplaces on the South wall
+next to each exit. There are six windows in all, two apiece on the East
+and the West end and two on the North wall opposite each fireplace, all
+curtained in dusty white gauze material. A huge Persian rug graces the
+wide-board hardwood floor.  You can also go North.
+   You see a mahogany hutch between the two fireplaces.
+   You see a mahogany sideboard between the two East windows.
+   A long table fills the center of the room.
+   An oil portrait is hung between the two West windows.
+   A mahogany buffet is located against the Southwest wall.
+   You see some claret wine.
+
+> n
+[ Kitchen                                             Score: 120  Moves: 145 ]
+The kitchen was intended to be warm and functional.  Since the house
+narrows at this point, there are only two windows here, one facing
+West and one facing East.  However, there are also Southeast and West
+doors leading to the outside.  You can use them or you can go North,
+South, Southwest, or Up.
+   There is a huge fireplace set into the North wall.
+   You see a large black kettle.
+   Some dry kindling has been laid in the fireplace.
+   You see a metal bedwarmer.
+   A work counter lines the West wall.
+
+> sw
+[ Cellar Stairs                                       Score: 120  Moves: 146 ]
+The cellar stairs are made of stone.  They are slimy and wet and very slippery.  You can go Up or Down.
+
+> d
+[ Cellar                                              Score: 130  Moves: 147 ]
+Watch out!  The stairs are treacherous!
+
+It's a dark place, full of shadows and smelling strongly of mildew.
+Dampness pervades, leaving great dark water stains and patches of mold
+on the stone walls.  You can go Up.
+   You see the inside of the bulkhead.
+   You see an unimpressive key here.
+
+> get unimpressive key
+[ Cellar                                              Score: 130  Moves: 148 ]
+You pick up the unimpressive key.
+
+> u
+[ Cellar Stairs                                       Score: 130  Moves: 149 ]
+The cellar stairs are made of stone.  They are slimy and wet and very slippery.  You can go Up or Down.
+
+> u
+[ Kitchen                                             Score: 130  Moves: 150 ]
+The kitchen was intended to be warm and functional.  Since the house
+narrows at this point, there are only two windows here, one facing
+West and one facing East.  However, there are also Southeast and West
+doors leading to the outside.  You can use them or you can go North,
+South, Southwest, or Up.
+   There is a huge fireplace set into the North wall.
+   You see a large black kettle.
+   Some dry kindling has been laid in the fireplace.
+   You see a metal bedwarmer.
+   A work counter lines the West wall.
+
+> u
+[ Back Stairs                                         Score: 130  Moves: 151 ]
+The back stairs, painted blue like the back hall, has seven winding wooden steps curving left from the kitchen Up and curving right from the back hall Down.  These steps apparently weren't used very much, and many spider webs and eggs are evident in the corners.  You can go Up or Down.
+
+> u
+[ Back Hall                                           Score: 130  Moves: 152 ]
+The back hall is painted pale blue--including floor and ceiling.  You
+can go East, Southwest, Up, or Down.
+   You see a colonial musket.
+
+> u
+[ Attic Stairs                                        Score: 130  Moves: 153 ]
+The stairs to the attic are narrow and dark.  They appear cracked and nearly broken in places, so you have to watch your step very carefully. You can go Up or Down.
+
+> u
+[ Attic                                               Score: 130  Moves: 154 ]
+You walk up the stairs and find that ...
+
+The attic is stuffy and dusty.  It's crammed with obsolete items.
+You hear noises and fervently hope that there are no bats here--that
+the scratchings belong to squirrels who live between the walls.  You
+can go Up or Down.
+   You see a horsehair trunk.
+
+> open trunk
+[ Attic                                               Score: 130  Moves: 155 ]
+The ghost of your Great Aunt Eliza appears suddenly before you.  She's smiling now.  "My child," she whispers, so low that it might be the wind, "you are close to my secret.  The knowledge will free both our souls.  But there is a greater purpose to your existence."  She gestures a spectral hand toward the small attic window.  "Go to him!" she urges gently.  "Go to him now!"
+
+> open trunk
+[ Attic                                               Score: 140  Moves: 156 ]
+You have opened the trunk.
+Inside, you see the following:
+   You see a marriage license here.
+
+> get license
+[ Attic                                               Score: 140  Moves: 157 ]
+You pick up the marriage license.
+
+> d
+[ Attic Stairs                                        Score: 140  Moves: 158 ]
+The stairs to the attic are narrow and dark.  They appear cracked and nearly broken in places, so you have to watch your step very carefully. You can go Up or Down.
+
+> d
+[ Back Hall                                           Score: 140  Moves: 159 ]
+The back hall is painted pale blue--including floor and ceiling.  You
+can go East, Southwest, Up, or Down.
+   You see a colonial musket.
+
+> e
+[ Library                                             Score: 140  Moves: 160 ]
+The library is a tiny cubbyhole with three exits:  South, East and West.
+One window overlooks the back yard far below.  Bookcases line the North
+and East walls.
+   A round table fills the center of the room.
+   A Queen-Anne chair is pushed in at the table.
+   You see the family Bible lying on the table.
+   You see an oil lamp nearby.
+   There is a moustache cup here.
+
+> s
+[ Upper Hall                                          Score: 140  Moves: 161 ]
+The upper hall is narrow and curves around from the top of the stairs
+to a short North entry and a longer passage South.  The north wall at
+the head of the stairs and the east wall are lined with oil portraits
+of your ancestors.  Once you get by the white wooden railing on the
+South end, you can go West or East.  You can also go back Down.
+   An embroidered sampler hangs on the east wall.
+
+> d
+[ Entry Hall                                          Score: 140  Moves: 162 ]
+You are standing in the entry hall of the house.  It has a hardwood floor
+covered with a small oval braided rug.  The walls are unique since their
+handpainted French wallpaper was taken from a relative's house seven
+miles to the west and re-applied here.  You can go East or West or back
+outside through the door (South).
+   The front door is open behind you.
+   You see an odd-shaped portal on the stairway wall.
+   A curved stairway winds up the west wall.
+
+> unlock portal
+[ Entry Hall                                          Score: 140  Moves: 163 ]
+You unlock the portal.
+
+> open portal
+[ Shrine                                              Score: 150  Moves: 164 ]
+You open the portal and ...
+
+This is the most amazing room you've ever seen.  A small rectangular
+table, pushed against the sloping wall, is covered with a deep red
+velvet cloth upon which stand white candles in golden candlesticks.
+It gives the impression of an altar.  The exit is East.
+   You see a thick scrapbook here.
+   A child's portrait hangs above the table.
+
+> l
+[l -> look]
+[ Shrine                                              Score: 150  Moves: 165 ]
+This is the most amazing room you've ever seen.  A small rectangular
+table, pushed against the sloping wall, is covered with a deep red
+velvet cloth upon which stand white candles in golden candlesticks.
+It gives the impression of an altar.  The exit is East.
+   You see a thick scrapbook here.
+   A child's portrait hangs above the table.
+
+> e
+[ Entry Hall                                          Score: 150  Moves: 166 ]
+You are standing in the entry hall of the house.  It has a hardwood floor
+covered with a small oval braided rug.  The walls are unique since their
+handpainted French wallpaper was taken from a relative's house seven
+miles to the west and re-applied here.  You can go East or West or back
+outside through the door (South).
+   The front door is open behind you.
+   You see an odd-shaped portal on the stairway wall.
+   A curved stairway winds up the west wall.
+
+> go door
+[ Front Porch                                         Score: 150  Moves: 167 ]
+You go through the door and find that ...
+
+You are standing on the front porch of your Great Aunt Eliza's house.
+You stare at the old-fashioned bell pull and wish fervently that your
+Great Aunt was alive and that you had simply come to visit the delightful
+old lady.  You can go into the house or leave by going South.
+   The front door is now open.
+
+> s
+[ Front Walk                                          Score: 150  Moves: 168 ]
+You're on the front walk which is really nothing more than flat, mossy stones set deep into the grass.  You can go North toward the house or South back through the gate.  You can also go Northeast or Northwest.
+
+> s
+[ Wooden Gate                                         Score: 150  Moves: 169 ]
+You see a wooden gate in front of you.  Beyond the gate is your Great Aunt Eliza's house which you recognize from descriptions in her letters.  The house itself is a two-story yellow colonial square with two large windows to the left and right of both the small porch and the second-floor balcony.  A "widow's walk" sits atop the shingled roof like an ornament on a cake.  The entire front of the property is surrounded by a white picket fence.  You can open the gate and go North or you can go back to the bend (Southwest).
+
+> sw
+[ Bend in the Road                                    Score: 150  Moves: 170 ]
+As you round the bend, the little shops yield to huge old homes, some in the grand but simple style of Colonial days and others more elaborate and pretentious sporting long verandas and gingerbread trim.  A chill creeps up your spine as you imagine that most of these dwellings are haunted by spirits that peer from the opaque windows.  You can go Southeast, Northeast, West, or East.
+
+> se
+[ Village Green                                       Score: 150  Moves: 171 ]
+This is the Village Green or Common, a grassy oval located in what
+was the center of the settlement in Colonial times.  In those days
+the militia trained here weekly and sheep grazed on land that belonged
+to all inhabitants.  There is a wooden fence enclosing the green, and
+tall leafy elm trees are ringed around its circumference.
+  You can go East, South, Southeast, Northeast, or Northwest.
+   One ancient Dutch elm looks larger than the others.
+   There is some soft earth here.
+   You have uncovered a dirty white cloth bag.
+
+> se
+[ Beach Road                                          Score: 150  Moves: 172 ]
+You are on the Beach Road which, as its name suggests, leads to the sea.  As you walk, you can smell the ocean and feel its breeze whipping your cape around you.  The dirt on the side of the road is mixed with sand, and the tall trees of the village have given way to scrub pines and rough grasses. You can go Northwest, East, or South.
+
+> s
+[ Ocean                                               Score: 150  Moves: 173 ]
+You have reached the ocean.  This is a magnificent sight, especially
+for a city girl.  The soft white sands ribboned with bands of pebbles,
+broken shells, seaweed, and other assorted flotsam and jetsam give way
+to the vast blue expanse before you.  On the far horizon to the South
+you can see an island which you correctly identify as Martha's Vineyard.
+You can go Northeast toward what appears to be a ring of rocks below a
+man-made jetty which extends into the sea;  or you can go North, back to
+the Beach Road.
+   You see a conch shell nearby.
+   John Ryder is with you.
+
+> find john
+[ Ocean                                               Score: 150  Moves: 174 ]
+You see the lawyer still sitting on the ring of rocks.  He motions to you to come closer.  You comply, and when you reach him, he takes off his shoes and stockings and bids you to do likewise.  You blush at revealing your ankles and chide yourself for the silly feeling you have when you look at this charming older man.
+
+> ne
+[ Ring of Rocks                                       Score: 150  Moves: 175 ]
+Huge boulders have formed a circle around a tiny inlet.  The pool of
+water is just deep enough to get one's feet wet now, but you can tell
+by the dark line around the rocks that the tide can get very high,
+blocking this whole area from view.  You can go Southwest or you can
+enter and investigate further.
+   A dark opening looms ahead of you.
+   John Ryder is with you.
+
+> enter
+[ Flood Chamber                                       Score: 150  Moves: 176 ]
+"We're in luck!" says your companion.  "It's low tide right now."
+
+It is dark. You can't see anything.
+
+> light lantern
+[ Flood Chamber                                       Score: 150  Moves: 177 ]
+You find yourself in total darkness.  If you don't have light soon, you could seriously injure yourself. The lantern is now glowing brightly!
+
+> n
+[ Underground Tunnel                                  Score: 150  Moves: 178 ]
+You're in an underground tunnel.  It appears to have been created
+many years ago, and you marvel at how long it's lasted in soil that's
+mostly shifting sand.  The walls are quite rocky, though, and the
+openings look as if they were carved out by water rather than by human
+hands.  You can go Up, North, or South.
+   A crude message is scrawled on one of the tunnel walls.
+   John Ryder is with you.
+
+> n
+[ Pirate's Den                                        Score: 150  Moves: 179 ]
+You are in a huge sloping cave which was once the den of pirates that
+roamed the seas off the coast of the town.  You can go South, North,
+or Northeast.
+   You see a rusty sword lying at your feet.
+   John Ryder is with you.
+
+> n
+[ Crawlspace                                          Score: 150  Moves: 180 ]
+This is really a tiny cave set into the larger one.  There is barely
+enough room to stand upright, and the room is only wide enough for
+three people at most.  You can go South.
+   An old sea chest stands against the far wall.
+   John Ryder is with you.
+
+> open chest
+[ Crawlspace                                          Score: 180  Moves: 181 ]
+You open the chest and see unbelievable riches inside.
+
+> s
+[ Pirate's Den                                        Score: 180  Moves: 182 ]
+You are in a huge sloping cave which was once the den of pirates that
+roamed the seas off the coast of the town.  You can go South, North,
+or Northeast.
+   You see a rusty sword lying at your feet.
+   John Ryder is with you.
+
+> ne
+[ Tomb                                                Score: 180  Moves: 183 ]
+Originally a simple cavern, this place became a tomb when the tide
+came in many years ago.  The exit is to the Southwest.
+   A skeleton is chained to the wall.
+   A golden locket hangs around the skeleton's neck.
+   A tender inscription has been cut into the other side of the locket.
+   John Ryder is with you.
+
+> open locket
+[ Tomb                                                Score: 200  Moves: 184 ]
+You open the locket and suddenly you understand the mystery of your Great Aunt's lonely spinsterhood.
+
+> sw
+[ Pirate's Den                                        Score: 200  Moves: 185 ]
+You are in a huge sloping cave which was once the den of pirates that
+roamed the seas off the coast of the town.  You can go South, North,
+or Northeast.
+   You see a rusty sword lying at your feet.
+   John Ryder is with you.
+
+> s
+[ Underground Tunnel                                  Score: 200  Moves: 186 ]
+You're in an underground tunnel.  It appears to have been created
+many years ago, and you marvel at how long it's lasted in soil that's
+mostly shifting sand.  The walls are quite rocky, though, and the
+openings look as if they were carved out by water rather than by human
+hands.  You can go Up, North, or South.
+   A crude message is scrawled on one of the tunnel walls.
+   John Ryder is with you.
+
+> s
+[ Flood Chamber                                       Score: 200  Moves: 187 ]
+This is a flat, nondescript cave with surprisingly smooth walls and a
+floor devoid of everything but a few rocks and some seaweed.  You can
+go North or West.
+   John Ryder is with you.
+
+> w
+[ Ring of Rocks                                       Score: 200  Moves: 188 ]
+Huge boulders have formed a circle around a tiny inlet.  The pool of
+water is just deep enough to get one's feet wet now, but you can tell
+by the dark line around the rocks that the tide can get very high,
+blocking this whole area from view.  You can go Southwest or you can
+enter and investigate further.
+   A dark opening looms ahead of you.
+   John Ryder is with you.
+
+> sw
+[ Ocean                                               Score: 200  Moves: 189 ]
+You have reached the ocean.  This is a magnificent sight, especially
+for a city girl.  The soft white sands ribboned with bands of pebbles,
+broken shells, seaweed, and other assorted flotsam and jetsam give way
+to the vast blue expanse before you.  On the far horizon to the South
+you can see an island which you correctly identify as Martha's Vineyard.
+You can go Northeast toward what appears to be a ring of rocks below a
+man-made jetty which extends into the sea;  or you can go North, back to
+the Beach Road.
+   You see a conch shell nearby.
+   John Ryder is with you.
+
+> kiss john
+[ Infinite Happiness                                  Score: 255  Moves: 189 ]
+You embrace John Ryder intending to give him a quick kiss as thanks for helping you claim your inheritance.  Instead, your lips meet and the stars in the gathering darkness of the spring night seem to explode. You never believed in love at first sight, but here, on this New England beach, you definitely decide to revise your opinion.
+
+Your legacy has been fulfilled:  you have a lovely (if mysterious) home
+and the promise of a fortune to keep it maintained;  you have discovered
+a grandmother and set her ghost free in the knowledge that her child and
+grandchild have been happy;  and finally, you have found someone with
+whom you will share the rest of your days.
+  You and John will go on to buy the neglected property on the eastern
+edge of town, and your daughters Lily and Eliza will become rich in the
+future from the sale of this land.
+  For now, though, as you rest your head against his shoulder, you smile
+as you look down the corridors of the future and see that you will
+never be alone again because
+   John Ryder is with you.
+
+***** You have won! *****
+
+Your score is 255 (out of 265 possible). You have visited 58 locations (out of 85 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

@@ -1,0 +1,1886 @@
+
+Loading game...
+
+                         +------------------------+
+                         |    LAKE Adventure!     |
+                         |                        |
+                         |    By Eddie Hughes     |
+                         |    Copywrong 1993      |
+                         |                        |
+                         |         * * *          |
+                         |                        |
+                         | Revisited by Ed Hughes |
+                         |       March 2020       |
+                         +------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+You are Eddie Hughes, a 13-year-old boy who lives on Okauchee Lake in Wisconsin. The object is to get to your friend Erica's birthday party! Erica is the kid sister of your best friend Richard. You can travel on land, as well as on water using your trusty aluminum boat! Of course, you must do a few things before the boat is operable. Such as, where did you leave that gas tank? The birthday party is this afternoon. Good luck!
+
+### I am Ed Hughes and I'm not thirteen and I don't live in Wisconsin. Heh. I can't believe I even found these disks. Yeah. I was cleaning out a closet because what else are you supposed to do these days. I emailed the IT department at work to see if they could transfer them to something from this century. One guy had set up an old rig in his basement. Guess everyone's bored during quarantine. Yeah. It was like a little drug deal. Heh. I just dropped the disks on his doorstep in a paper bag.
+
+### Everything okay by you?
+
+### Hmm. Yeah ... yeah, I get that. I mean, this is the most time I've ever spent with my daughter, which is great, but it's hard not to feel ... lonely, I guess, like you said. I dunno. I guess we'll see.
+
+### Anyway, she's gonna need the computer in like an hour or something. She's got this study group some of her friends set up. History class. Yeah. And apparently something's wrong with her Chromebook right now. The whole online high school thing is weird to me, but what isn't weird these days with all this COVID stuff. I guess some people are saying the shutdown could last for months. I'm already tired of it after three weeks or whatever. Heh.
+
+### And the game's running fine and everything? Great. I'm glad. I'm still getting used to all this videoconferencing. Yeah, I can read your screen. But-- hmm. Actually, things are pretty small. Let me see if I can zoom in a bit in the browser. There we go. I don't know where my readers are at the moment. Yeah, yeah, middle age sucks.
+
+### No. I was bummed I couldn't figure it out--I'm not sure what I was doing wrong. Maybe it's because I have a Mac. I used to be so good with computers. Heh. But I'm glad you got it to work. It'll be fun to laugh at. Probably not as fun as trivia night at Dave's, or hell, just going to a coffee shop would be real good right now. But who knows when that'll be possible again.
+
+### I mean, the game's ancient; I dunno. Definitely ancient history. It's weird--I was really obsessed with this for a while but now I hardly remember any of it. So I'm interested to see whatever I wrote. Hey, cool. You're in my room now. The map was my real house. I think you can just exit the bed. Okay. This'll be fun. ###
+
+[Press any key...]
+
+[ Your Bed                                                Score: 0  Moves: 0 ]
+
+Your Bed
+You are lying in bed. The warm glow of the sun wakes you up. You remember you have to do something, but you can't figure out what it was.
+
+### Guess I thought I needed to start at the very beginning of the day. Can't wait to see the realistic rendering of my whole room. ###
+
+(Type HELP for assistance on how to play and EXITS to see ways you could go! If you accidentally skipped the intro, type QUIT and begin the story again!)
+
+>? fart
+[ Your Bed                                                Score: 1  Moves: 1 ]
+You fart very, very, very loudly!
+
+>? xyzzy
+[ Inside building                                         Score: 2  Moves: 2 ]
+### So, you remember that game, too? Yeah, I never could get very far. Heh. But I vaguely remember that the game-making software came with the source code for it. Looks like I stole some of it! ###
+
+Inside building
+You are inside a building, a well house for a large spring.
+   There are several iron keys on the ground here.
+   There is a shiny brass lamp nearby. It is off.
+   There is tasty food here.
+   There is a small bottle of water here.
+
+>? get keys
+[ Inside building                                         Score: 2  Moves: 3 ]
+Taken.
+
+>? out
+[ End of road                                             Score: 2  Moves: 4 ]
+
+End of road
+You are standing at the end of a road before a small brick building. Around you is a forest. A small stream flows out of the building and down a gully to the south.
+
+>? s
+[ Valley                                                  Score: 2  Moves: 5 ]
+
+Valley
+You are in a valley in the forest beside a stream tumbling along a rocky bed.
+
+>? s
+[ Slit in streambed                                       Score: 2  Moves: 6 ]
+
+Slit in streambed
+At your feet all the water of the stream splashes into a 2-inch slit in the rock. Downstream the streambed is bare rock.
+
+>? s
+[ Outside grate                                           Score: 2  Moves: 7 ]
+
+Outside grate
+You are in a 20-foot depression floored with bare dirt. Set into the dirt is
+a strong steel grate mounted in concrete. A dry streambed leads into the
+depression.
+   An iron grate covers a hole in the pit.
+
+>? unlock grate
+[ Outside grate                                           Score: 2  Moves: 8 ]
+The grate is now unlocked and open. You can go down.
+
+>? d
+You pass through the open grate and begin to descend a small ladder. Your foot
+slips off the bottom rung, and you fall, and then continue falling, further and
+faster, until with a thud you find yourself in a place that's very familiar ...
+          --- HIT ANY KEY ---
+
+[ Your Bedroom                                            Score: 2  Moves: 9 ]
+
+Your Bedroom
+You are standing in your bedroom. As you look out the window, you remember
+you left something down at the lake. You can go west.
+   Your bed is here.
+   A wooden dresser sits here. It's where you keep your clothes!
+   On the dresser, a photograph of your best friend Richard shines in the light.
+
+>? open dresser
+[ Your Bedroom                                           Score: 2  Moves: 10 ]
+The wooden dresser is now open.
+
+### Guess it doesn't tell you what's actually inside, though. You might have to just look at the room again. ###
+
+>? get glasses
+[ Your Bedroom                                           Score: 2  Moves: 11 ]
+Taken.
+
+>? wear glasses
+[ Your Bedroom                                           Score: 2  Moves: 12 ]
+You are now wearing the red glasses.
+
+>? get suit
+[ Your Bedroom                                           Score: 2  Moves: 13 ]
+Taken.
+
+>? w
+[ Hall                                                   Score: 2  Moves: 14 ]
+
+Hall
+You are standing in a hall. Stencils decorate the top portion of the wall. To the east is your bedroom. Another exit leads south.
+
+### My mother was always redecorating our house, I guess. She went through a wallpaper phase. And a stencil phase. She was always doing something like that. ###
+
+>? s
+[ More Hall                                              Score: 2  Moves: 15 ]
+
+More Hall
+You are in some more hall. Exits lead north, south, east, and west.
+
+### Behold the glory of More Hall. Guess I felt I really had to map my house well. Yeah. Um, let's see. I think it's stairs to the south, sister's room to the east, and a storage closet thing to the west. ###
+
+>? w
+[ Storage Room                                           Score: 2  Moves: 16 ]
+
+Storage Room
+You are standing in a storage room. Many boxes are stacked up. There are also
+several records here, with such artists as Bob Dylan and the Beatles. You can
+go east.
+   There is a Shard of Memory here.
+
+### Wait, what? That memory shard shouldn't ... be there. Yeah. No, after I finished this game I started work on another one. It was an Indiana Jones type of thing. Yeah. It was gonna be called EDDIE HUGHES AND THE VASE OF MEMORY or something. Heh. My work friend said it wasn't on the disks I gave him. I'm not sure. Maybe I saved over some of the code or something.
+
+### Anyway, maybe you'll find that vase of memory. I'm not sure if it'll be here or not. If you do, you need to put the shard in the vase. Yeah. Um, thanks. I guess it was an okay idea. ###
+
+>? look
+[ Storage Room                                           Score: 2  Moves: 17 ]
+
+Storage Room
+You are standing in a storage room. Many boxes are stacked up. There are also
+several records here, with such artists as Bob Dylan and the Beatles. You can
+go east.
+   There is a Shard of Memory here.
+
+>? get shard
+[ Storage Room                                           Score: 2  Moves: 18 ]
+Taken.
+
+>? examine records
+[ Storage Room                                           Score: 2  Moves: 19 ]
+Your dad left these behind when he left. You never listen to them. Once you broke one just to see how that felt. Then you threw it away. Your mom never noticed.
+
+### I actually did that. Break a record, I mean. My father ... he wasn't a good man. ###
+
+>? e
+[ More Hall                                              Score: 2  Moves: 20 ]
+
+More Hall
+You are in some more hall. Exits lead north, south, east, and west.
+
+>? s
+[ Room of Memory                                         Score: 2  Moves: 21 ]
+
+Room of Memory
+You're in the mystical Room of Memory!
+   A marble pedestal is here, glowing in magical light.
+   The Vase of Memory is displayed on the pedestal, also glowing.
+
+>? put shard in vase
+As you drop the shard into the vase, it seems like it disappears! But suddenly
+you have this strong memory ...
+          --- HIT ANY KEY ---
+
+It's a beautiful spring day. You and your 4-year-old sister are playing at a
+park near your house. You're pushing her high on the swings, and she's laughing
+and having a great time!
+          --- HIT ANY KEY ---
+
+### Uff. Um, okay. Okay.
+
+### No. No, I'm fine. It's just ... shit. It's coming back to me. Yeah, the game. You don't know anything about my sister, do you? Yeah. That's me and that's her. Look, this--this might turn into a wild ride. Fair warning. I wrote this game when I was thirteen or whatever, and then I ... I went back to it when I was older. Yeah, kinda. Like revising it. I added stuff. I have no idea what version this--no, no. I mean, we've known each other for a while, right? I ... I'd like to keep going. As long as you would, that is.
+
+### Yeah. The girl in the game is my sister. She might ... she might show up
+again. ###
+          --- HIT ANY KEY ---
+
+You feel yourself transported somewhere else ...
+
+[Press any key...]
+
+[ Stairway                                              Score: 27  Moves: 22 ]
+
+Stairway
+You are standing by a stairway. You can go north, south, and down the stairs.
+   The carpeted stairs here lead downward.
+
+>? s
+[ S. End of Hall                                        Score: 27  Moves: 23 ]
+
+S. End of Hall
+You are standing at the south end of an upstairs hall. You can go north, east, and west.
+
+### So, this is "S. End of Hall." In real life I think the hall was maybe twenty feet long? Maybe. But it's certainly worth three and a half rooms here. Anyway, the bathroom is to the east and my paren--my mom's--room is west. Apparently I just assumed everyone would already know where the rooms were in my house. ###
+
+>? w
+[ Mother's Bedroom                                      Score: 47  Moves: 24 ]
+
+Mother's Bedroom
+You are standing in your mother's bedroom. There are clothes on the floor here.
+The hall is back east.
+   There is a birthday invitation here.
+   There is a birthday present here.
+
+>? look
+[ Mother's Bedroom                                      Score: 47  Moves: 25 ]
+
+Mother's Bedroom
+You are standing in your mother's bedroom. There are clothes on the floor here.
+The hall is back east.
+   There is a birthday invitation here.
+   There is a birthday present here.
+
+>? read invitation
+[ Mother's Bedroom                                      Score: 47  Moves: 26 ]
+The invitation reads: "Eddie, come to my house for my birthday on Sunday, August 17th at 2:00 p.m. See you there. Erica."
+
+Then, in handwriting below that: "Eddie-- We'll have some cake and sing and whatever and then we'll go do something better. --Richard"
+
+### Okay, I don't wanna mislead you about this. Erica's *my* sister, not Richard's. I guess I was trying to make it fiction or something. I dunno. We'll see what else I put in here, I guess. ###
+
+>? get present
+[ Mother's Bedroom                                      Score: 47  Moves: 27 ]
+Taken.
+
+>? e
+[ S. End of Hall                                        Score: 47  Moves: 28 ]
+
+S. End of Hall
+You are standing at the south end of an upstairs hall. You can go north, east, and west.
+
+>? e
+[ Bathroom                                              Score: 52  Moves: 29 ]
+
+Bathroom
+You are standing in the bathroom. The smell of various cleaners tells you that
+the floor has been washed recently.
+  There is a large mirror on the wall here.
+
+### One of my jobs was to clean the bathroom. I guess I kinda cleaned a lot of the house back then. ###
+
+>? examine mirror
+[ Bathroom                                              Score: 52  Moves: 30 ]
+You look into the mirror, and you see ... yourself!
+
+### Ha-ha. ###
+
+>? w
+[ S. End of Hall                                        Score: 52  Moves: 31 ]
+
+S. End of Hall
+You are standing at the south end of an upstairs hall. You can go north, east, and west.
+
+>? n
+[ Stairway                                              Score: 52  Moves: 32 ]
+
+Stairway
+You are standing by a stairway. You can go north, south, and down the stairs.
+   The carpeted stairs here lead downward.
+
+>? d
+[ Downstairs                                            Score: 52  Moves: 33 ]
+
+Downstairs
+You are down the stairs. Exits lead up, northeast, and south.
+  There is a flight of steps here that lead upstairs.
+
+### Okay. Um, here we are on the first floor of my house! Heh. And apparently I discovered how to use directions like northeast. Have mercy.
+
+### And, uh--I kinda feel like I'm talking a lot, so I can stop, or--oh, okay. Good. I'm glad. Hopefully it makes the boring parts a little bit less so, anyway. ###
+
+>? ne
+[ Living Room                                           Score: 52  Moves: 34 ]
+
+Living Room
+You're standing in your living room. It isn't used very much. You mostly spend
+time on the porch, which is northeast. You can also go southwest back to the
+steps.
+   An old piano is against the wall in a corner.
+   Your kid sister's doll is here.
+
+>? look
+[ Living Room                                           Score: 52  Moves: 35 ]
+
+Living Room
+You're standing in your living room. It isn't used very much. You mostly spend
+time on the porch, which is northeast. You can also go southwest back to the
+steps.
+   An old piano is against the wall in a corner.
+   Your kid sister's doll is here.
+
+>? examine doll
+[ Living Room                                           Score: 52  Moves: 36 ]
+This is your kid sister's baby doll. She drags it around everywhere so you're surprised she doesn't have it now. She's cut off all of its hair.
+
+>? ne
+[ Porch                                                 Score: 52  Moves: 37 ]
+
+Porch
+You are standing in the porch. You have a sense of warmth come over you as you
+look at this cozy room. You can go southwest, southeast, or, you can exit the
+house.
+   There is a TV sitting on an end table.
+  There is an electrical outlet here.
+
+### Our house was really old--built in the twenties, maybe. And once upon a time it had a porch, the kind that you'd sit on and talk to your neighbors or whatever. But someone had closed it up and just made it another room to the house a long time ago.
+
+### The computer that I wrote this game on was actually in this room. Heh. Weird to think about. ###
+
+>? look
+[ Porch                                                 Score: 52  Moves: 38 ]
+
+Porch
+You are standing in the porch. You have a sense of warmth come over you as you
+look at this cozy room. You can go southwest, southeast, or, you can exit the
+house.
+   There is a TV sitting on an end table.
+   There is an electrical outlet here.
+
+>? examine computer
+[ Porch                                                 Score: 52  Moves: 39 ]
+This is your computer and it's awesome!! You play a lot of games on it, and you make games on it too.
+
+### Huh. Guess I included it after all. ###
+
+>? se
+[ Kitchen                                               Score: 62  Moves: 40 ]
+
+Kitchen
+You are standing in your kitchen. As you look out the window, you notice a
+chipmunk running outside. You can go northwest and south.
+   There is a small green sheet of paper here.
+   A calendar is nailed to the wall.
+   There is a birthday card lying here.
+
+>? look
+[ Kitchen                                               Score: 62  Moves: 41 ]
+
+Kitchen
+You are standing in your kitchen. As you look out the window, you notice a
+chipmunk running outside. You can go northwest and south.
+   There is a small green sheet of paper here.
+   A calendar is nailed to the wall.
+   There is a birthday card lying here.
+
+>? read paper
+[ Kitchen                                               Score: 62  Moves: 42 ]
+Written in pencil, it reads:
+"Eddie-- Do you know where the basement key is? I thought I left it in the garage, but it's not there. Love, Mom"
+
+### We had this old detached garage on the west side of the house. It was a real run-down thing. Amazing it never actually collapsed. But yeah, of course the key for the basement might randomly be in the garage. ###
+
+>? get card
+[ Kitchen                                               Score: 62  Moves: 43 ]
+Taken.
+
+>? s
+[ Entrance Hall                                         Score: 62  Moves: 44 ]
+
+Entrance Hall
+You are standing in the entrance hall. You can go north and west.
+  A wooden bench is in the hall.
+
+### This is by the front door. Guess I didn't actually make a way to go outside. Yeah. That bench was a nice one. My grandpa made it. You could sit on it and put your shoes on, stuff like that. It was a big thing, a big box, really. Dark stain. We kept winter boots and scarves in it. Wonder if Mom still has it. ###
+
+>? open bench
+[ Entrance Hall                                         Score: 62  Moves: 45 ]
+The wooden bench is now open. There's a Shard of Memory inside!
+
+### Yeah, I thought that was gonna be in there. ###
+
+>? get shard
+[ Entrance Hall                                         Score: 62  Moves: 46 ]
+Taken.
+
+>? look
+[ Entrance Hall                                         Score: 62  Moves: 47 ]
+
+Entrance Hall
+You are standing in the entrance hall. You can go north and west.
+   A wooden bench is in the hall.
+
+>? n
+[ Kitchen                                               Score: 62  Moves: 48 ]
+
+Kitchen
+You are standing in your kitchen. As you look out the window, you notice a
+chipmunk running outside. You can go northwest and south.
+   There is a small green sheet of paper here.
+   A calendar is nailed to the wall.
+
+>? nw
+[ Porch                                                 Score: 62  Moves: 49 ]
+
+Porch
+You are standing in the porch. You have a sense of warmth come over you as you
+look at this cozy room. You can go southwest, southeast, or, you can exit the
+house.
+   There is a TV sitting on an end table.
+   There is an electrical outlet here.
+
+>? out
+[ Room of Memory                                        Score: 62  Moves: 50 ]
+
+Room of Memory
+You're in the mystical Room of Memory!
+
+### Uff. Yeah. I remember this now. Buckle up. ###
+
+A marble pedestal is here, glowing in magical light. The Vase of Memory is displayed on the pedestal, also glowing.
+
+>? put shard in vase
+As you drop the shard into the vase, it seems like it disappears! But suddenly
+you have this strong memory ...
+          --- HIT ANY KEY ---
+
+It's late fall. Your 5-year-old sister refuses to walk home the four blocks
+from her elementary school. She limps and says her bones hurt. You try to make
+her walk anyway, but she collapses, crying. You carry her home and dump her in
+the hall by the front door. Your mom isn't home. You tell your sister she's
+punished and she needs to go to her room. She can't do that, either. So you
+carry here up there, too, and throw her on her bed, slam her door, and put on
+some headphones so you can't hear her.
+          --- HIT ANY KEY ---
+
+### So. That really happened. Uff. Yeah. Look--I'm sorry. There's gonna be a lot that's personal in here. I forgot about some of that, but it's sure as hell coming back to me. So, we can just quit and play something--
+
+### You sure? I mean, yeah, I'd like to. I think. Okay. But like I said, buckle up.
+
+### I'm pretty sure I remember when she'll show up again. Yeah. But I want to
+talk about the next part, because I think it's my favorite, or at least it was
+at the time. ###
+          --- HIT ANY KEY ---
+
+You feel yourself transported somewhere else ...
+
+[Press any key...]
+
+[ Deck                                                 Score: 112  Moves: 51 ]
+
+Deck
+You are standing on your wooden deck. It's about six feet off of the ground. Be
+careful so you don't fall off! You can go north, west, or, you can enter the
+house.
+   Your calico cat sits here.
+
+>? 
+
+>? look
+[ Deck                                                 Score: 112  Moves: 52 ]
+
+Deck
+You are standing on your wooden deck. It's about six feet off of the ground. Be
+careful so you don't fall off! You can go north, west, or, you can enter the
+house.
+   Your calico cat sits here.
+
+>? w
+[ Lawn                                                 Score: 112  Moves: 53 ]
+
+Lawn
+You are standing on the lawn by your house. Here, the sun stops shining for a moment, as if a cloud passed by. You look up, and notice your assumption was correct. You can go east or north.
+
+### So, my house in the game is definitely my house as a kid, but we sure as hell didn't live on a lake. Heh. I was friends with Richard, though. We both lived in Milwaukee. Milwaukee was kinda weird in that it very clearly had poorer sections and richer sections, and literally you would cross a single street and be in a very different part of town. Maybe a lot of cities are like that. I dunno.
+
+### Anyway, we weren't poor, at least that's what my mom always told me. But we definitely didn't live with the rich people. Richard did, though we went to the same schools. But it was never ... I guess it was never a big deal back then. Yeah. "You're two peas in a pod," his mother always said. Heh. We loved the same TV shows and books and stuff like that. His folks had a cottage out west of the suburbs in the country on this lake. Yeah. Okauchee. I really loved it there. ###
+
+>? w
+[ Garage                                               Score: 122  Moves: 54 ]
+
+Garage
+You stand in your garage. It's pretty empty and your mom's car is gone because she's at work. You can go east.
+
+### So, I guess I just ... hid the garage? I don't think it was listed as a possible exit. Yeah, maybe I just forgot to add that direction in. Either way, not cool, Eddie. ###
+
+   There is a Shard of Memory here.
+
+>? look
+[ Garage                                               Score: 122  Moves: 55 ]
+
+Garage
+You stand in your garage. It's pretty empty and your mom's car is gone because
+she's at work. You can go east.
+   There is a Shard of Memory here.
+
+>? get shard
+[ Garage                                               Score: 122  Moves: 56 ]
+Taken.
+
+>? e
+[ Lawn                                                 Score: 122  Moves: 57 ]
+
+Lawn
+You are standing on the lawn by your house. Here, the sun stops shining for a moment, as if a cloud passed by. You look up, and notice your assumption was correct. You can go east or north.
+
+>? n
+[ By Green Shed                                        Score: 122  Moves: 58 ]
+
+By Green Shed
+You are standing by a green shed on your lawn. You can travel north and south. Also, you can enter the shed.
+
+### I wound up spending a lot of time there with Richard and his parents, even on weekends during the school year and stuff. Either that or on the computer at home working on this game. My mom usually wasn't--I guess I just wanted to keep living in this place with sunshine and water and all that. So I made this game. I remember working really hard on this part. I think there's even a reasonable puzzle or two. ###
+
+>? look
+[ By Green Shed                                        Score: 122  Moves: 59 ]
+
+By Green Shed
+You are standing by a green shed on your lawn. You can travel north and south. Also, you can enter the shed.
+
+>? in
+[ Green Shed                                           Score: 122  Moves: 60 ]
+
+Green Shed
+You are standing in the green shed. Lurid spider webs are dominating the
+walls. The light is very dim here. You can exit the shed.
+   An uninflated raft is here.
+
+>? look
+[ Green Shed                                           Score: 122  Moves: 61 ]
+
+Green Shed
+You are standing in the green shed. Lurid spider webs are dominating the
+walls. The light is very dim here. You can exit the shed.
+   An uninflated raft is here.
+
+>? out
+[ By Green Shed                                        Score: 122  Moves: 62 ]
+
+By Green Shed
+You are standing by a green shed on your lawn. You can travel north and south. Also, you can enter the shed.
+
+>? n
+[ By Boat                                              Score: 122  Moves: 63 ]
+
+By Boat
+You are standing by your aluminum boat. Here, you can see the lagoon you are by
+stretch into a larger body of water, the lake. You can go east, south, or enter
+your boat.
+  There is a boat floating in the lagoon here.
+
+### Richard kept his boat in this weird lagoon thing. Yeah. He had his own little boat, and we--we'd go out in it all the time. He would drive it as fast ... I guess what I mean is that it was pretty cool to be fourteen and basically go wherever you wanted. The family's real boat was on the lake itself, but he wasn't allowed to drive it. ###
+
+>? look
+[ By Boat                                              Score: 122  Moves: 64 ]
+
+By Boat
+You are standing by your aluminum boat. Here, you can see the lagoon you are by
+stretch into a larger body of water, the lake. You can go east, south, or enter
+your boat.
+   There is a boat floating in the lagoon here.
+
+>? in
+[ In Boat                                              Score: 132  Moves: 65 ]
+
+In Boat
+You are sitting in the boat. Here you can see more of the lagoon, as well
+as the lake. You can exit the boat.
+   There is a primer bulb on the motor.
+   There's a small instruction plate on the motor as well.
+   There is a black motor attached to the boat here.
+   There is an empty gas tank lying here.
+
+>? look
+[ In Boat                                              Score: 132  Moves: 66 ]
+
+In Boat
+You are sitting in the boat. Here you can see more of the lagoon, as well
+as the lake. You can exit the boat.
+   There is a primer bulb on the motor.
+   There's a small instruction plate on the motor as well.
+   There is a black motor attached to the boat here.
+   There is an empty gas tank lying here.
+
+>? out
+[ By Boat                                              Score: 132  Moves: 67 ]
+
+By Boat
+You are standing by your aluminum boat. Here, you can see the lagoon you are by
+stretch into a larger body of water, the lake. You can go east, south, or enter
+your boat.
+   There is a boat floating in the lagoon here.
+
+>? e
+[ South End of Path                                    Score: 132  Moves: 68 ]
+
+South End of Path
+You are standing at the south end of a path leading down to the lake. To the west is your boat and to the north is more path. Hence, you can go in either of those directions.
+
+### Hence? ###
+
+>? w
+[ By Boat                                              Score: 132  Moves: 69 ]
+
+By Boat
+You are standing by your aluminum boat. Here, you can see the lagoon you are by
+stretch into a larger body of water, the lake. You can go east, south, or enter
+your boat.
+   There is a boat floating in the lagoon here.
+
+>? s
+[ By Green Shed                                        Score: 132  Moves: 70 ]
+
+By Green Shed
+You are standing by a green shed on your lawn. You can travel north and south. Also, you can enter the shed.
+
+>? s
+[ Lawn                                                 Score: 132  Moves: 71 ]
+
+Lawn
+You are standing on the lawn by your house. Here, the sun stops shining for a moment, as if a cloud passed by. You look up, and notice your assumption was correct. You can go east or north.
+
+>? e
+[ Deck                                                 Score: 132  Moves: 72 ]
+
+Deck
+You are standing on your wooden deck. It's about six feet off of the ground. Be
+careful so you don't fall off! You can go north, west, or, you can enter the
+house.
+   Your calico cat sits here.
+
+>? in
+[ Porch                                                Score: 132  Moves: 73 ]
+
+Porch
+You are standing in the porch. You have a sense of warmth come over you as you
+look at this cozy room. You can go southwest, southeast, or, you can exit the
+house.
+   There is a TV sitting on an end table.
+   There is an electrical outlet here.
+
+>? sw
+[ Living Room                                          Score: 132  Moves: 74 ]
+
+Living Room
+You're standing in your living room. It isn't used very much. You mostly spend
+time on the porch, which is northeast. You can also go southwest back to the
+steps.
+   An old piano is against the wall in a corner.
+   Your kid sister's doll is here.
+
+>? get doll
+[ Living Room                                          Score: 132  Moves: 75 ]
+Taken.
+
+>? ne
+[ Porch                                                Score: 132  Moves: 76 ]
+
+Porch
+You are standing in the porch. You have a sense of warmth come over you as you
+look at this cozy room. You can go southwest, southeast, or, you can exit the
+house.
+   There is a TV sitting on an end table.
+   There is an electrical outlet here.
+
+>? out
+[ Deck                                                 Score: 132  Moves: 77 ]
+
+Deck
+You are standing on your wooden deck. It's about six feet off of the ground. Be
+careful so you don't fall off! You can go north, west, or, you can enter the
+house.
+   Your calico cat sits here.
+
+>? look
+[ Deck                                                 Score: 132  Moves: 78 ]
+
+Deck
+You are standing on your wooden deck. It's about six feet off of the ground. Be
+careful so you don't fall off! You can go north, west, or, you can enter the
+house.
+   Your calico cat sits here.
+
+>? w
+[ Lawn                                                 Score: 132  Moves: 79 ]
+
+Lawn
+You are standing on the lawn by your house. Here, the sun stops shining for a moment, as if a cloud passed by. You look up, and notice your assumption was correct. You can go east or north.
+
+>? n
+[ By Green Shed                                        Score: 132  Moves: 80 ]
+
+By Green Shed
+You are standing by a green shed on your lawn. You can travel north and south. Also, you can enter the shed.
+
+>? n
+[ By Boat                                              Score: 132  Moves: 81 ]
+
+By Boat
+You are standing by your aluminum boat. Here, you can see the lagoon you are by
+stretch into a larger body of water, the lake. You can go east, south, or enter
+your boat.
+   There is a boat floating in the lagoon here.
+
+>? e
+[ South End of Path                                    Score: 132  Moves: 82 ]
+
+South End of Path
+You are standing at the south end of a path leading down to the lake. To the west is your boat and to the north is more path. Hence, you can go in either of those directions.
+
+>? n
+[ More Path                                            Score: 132  Moves: 83 ]
+
+More Path
+You're on some more path by the lagoon. You can go north or south.
+  Something shiny glistens from the bottom of the lagoon.
+
+### Ah, yes, "more path," a clear descendant of the "more hall" school of game design. ###
+
+>? n
+[ North End of Path                                    Score: 132  Moves: 84 ]
+
+North End of Path
+You are standing on the north end of a path leading down to the lake. To the north you see the lake, and to the south you see where you just came from.
+
+### Okay, I remember this part. There's an enemy in the next room to the north. The game-making software made it easy to add things to kill, and they all died in the same way--a puff of smoke or something. There was this ... kid. Just a real asshole. Always made fun of me before and after school.
+
+### Anyway, you have to throw something at him and he'll die. I think you've got what you need. ###
+
+>? n
+[ By the Pier                                          Score: 132  Moves: 85 ]
+
+By the Pier
+You are standing down at the lake by your pier. As you look at the lake, you
+see sailboats racing. You can go north onto the pier or south back to the
+path.
+   There is a relatively long bench here.
+   Your age-old nemesis is here.
+
+>? throw doll at nemesis
+[ By the Pier                                          Score: 157  Moves: 86 ]
+"Oh, look at the stupid baby," your nemesis says.
+
+You whip the doll at the nemesis and it goes through his chest and explodes!
+
+The nemesis screams angrily and writhes in agony as he fades away in a cloud of green smoke.
+
+(That felt good! What a jerk!)
+
+>? look
+[ By the Pier                                          Score: 157  Moves: 87 ]
+
+By the Pier
+You are standing down at the lake by your pier. As you look at the lake, you
+see sailboats racing. You can go north onto the pier or south back to the
+path.
+   There is a relatively long bench here.
+
+>? n
+[ Pier                                                 Score: 157  Moves: 88 ]
+
+Pier
+You are standing on a long pier. You can see a lot of Okauchee Lake from this
+vantage point. You can go south. Or maybe you could try swimming!
+   Someone must have left a fishing pole here.
+  Okauchee Lake is here, sparkling in the light.
+
+### The pier was a really nice one. Yeah, some people call them docks, but they were called piers there. You could really see a lot of the lake when you stood at the end of it. I ... miss that place. I'm not sure Richard ever really appreciated the things he had. ###
+
+>? get pole
+[ Pier                                                 Score: 157  Moves: 89 ]
+Taken.
+
+>? s
+[ By the Pier                                          Score: 157  Moves: 90 ]
+
+By the Pier
+You are standing down at the lake by your pier. As you look at the lake, you
+see sailboats racing. You can go north onto the pier or south back to the
+path.
+   There is a relatively long bench here.
+
+>? s
+[ North End of Path                                    Score: 157  Moves: 91 ]
+
+North End of Path
+You are standing on the north end of a path leading down to the lake. To the north you see the lake, and to the south you see where you just came from.
+
+>? s
+[ More Path                                            Score: 157  Moves: 92 ]
+
+More Path
+You're on some more path by the lagoon. You can go north or south.
+   Something shiny glistens from the bottom of the lagoon.
+
+>? fish
+[ More Path                                            Score: 157  Moves: 93 ]
+You cast your fishing line in the direction of the shiny thing. You let the hook slowly sink to the bottom and jiggle the line a bit. You think you hook whatever the thing is and reel the line in. It's a key!
+
+>? s
+[ South End of Path                                    Score: 157  Moves: 94 ]
+
+South End of Path
+You are standing at the south end of a path leading down to the lake. To the west is your boat and to the north is more path. Hence, you can go in either of those directions.
+
+>? s
+[ Secret Room!!                                        Score: 177  Moves: 95 ]
+
+Secret Room!!
+You're in the secret room!! How did you wind up here? Unfortunately, there's no secret things here. But maybe if you looked a bit further to the west!!
+
+### Huh. ###
+
+>? w
+[ By Green Shed                                        Score: 177  Moves: 96 ]
+
+By Green Shed
+You are standing by a green shed on your lawn. You can travel north and south. Also, you can enter the shed.
+
+>? in
+[ Green Shed                                           Score: 177  Moves: 97 ]
+
+Green Shed
+You are standing in the green shed. Lurid spider webs are dominating the
+walls. The light is very dim here. You can exit the shed.
+   An uninflated raft is here.
+
+>? get raft
+[ Green Shed                                           Score: 177  Moves: 98 ]
+Taken.
+
+>? out
+[ By Green Shed                                        Score: 177  Moves: 99 ]
+
+By Green Shed
+You are standing by a green shed on your lawn. You can travel north and south. Also, you can enter the shed.
+
+>? s
+[ Lawn                                                Score: 177  Moves: 100 ]
+
+Lawn
+You are standing on the lawn by your house. Here, the sun stops shining for a moment, as if a cloud passed by. You look up, and notice your assumption was correct. You can go east or north.
+
+>? e
+[ Deck                                                Score: 177  Moves: 101 ]
+
+Deck
+You are standing on your wooden deck. It's about six feet off of the ground. Be
+careful so you don't fall off! You can go north, west, or, you can enter the
+house.
+   Your calico cat sits here.
+
+>? kiss cat
+[ Deck                                                Score: 182  Moves: 102 ]
+You kiss the cat, and she purrs happily.
+
+>? in
+[ Porch                                               Score: 182  Moves: 103 ]
+
+Porch
+You are standing in the porch. You have a sense of warmth come over you as you
+look at this cozy room. You can go southwest, southeast, or, you can exit the
+house.
+   There is a TV sitting on an end table.
+   There is an electrical outlet here.
+
+>? sw
+[ Living Room                                         Score: 182  Moves: 104 ]
+
+Living Room
+You're standing in your living room. It isn't used very much. You mostly spend
+time on the porch, which is northeast. You can also go southwest back to the
+steps.
+   An old piano is against the wall in a corner.
+
+>? sw
+[ Downstairs                                          Score: 182  Moves: 105 ]
+
+Downstairs
+You are down the stairs. Exits lead up, northeast, and south.
+   There is a flight of steps here that lead upstairs.
+
+>? s
+[ Even More Hall                                      Score: 182  Moves: 106 ]
+
+Even More Hall
+You are standing in a hallway downstairs. It is tastefully wallpapered in a
+country motif. There are exits to the north and east.
+  A locked door seals off parts unknown.
+
+### Mom and her wallpaper again. And even more hall! Heh. ###
+
+>? unlock door with key
+[ Even More Hall                                      Score: 182  Moves: 107 ]
+The key turns easily and the door swings open.
+
+>? d
+[ Basement                                            Score: 192  Moves: 108 ]
+
+Basement
+You are in your dim, musty basement. There are many shelves here crammed with
+random junk. The only exit is up.
+   An air compressor is here.
+
+>? look
+[ Basement                                            Score: 192  Moves: 109 ]
+
+Basement
+You are in your dim, musty basement. There are many shelves here crammed with
+random junk. The only exit is up.
+   An air compressor is here.
+
+>? get compressor
+[ Basement                                            Score: 192  Moves: 110 ]
+Taken.
+
+>? u
+[ Even More Hall                                      Score: 192  Moves: 111 ]
+
+Even More Hall
+You are standing in a hallway downstairs. It is tastefully wallpapered in a
+country motif. There are exits to the north and east.
+   A door leads down into the basement.
+
+>? n
+[ Downstairs                                          Score: 192  Moves: 112 ]
+
+Downstairs
+You are down the stairs. Exits lead up, northeast, and south.
+   There is a flight of steps here that lead upstairs.
+
+>? ne
+[ Living Room                                         Score: 192  Moves: 113 ]
+
+Living Room
+You're standing in your living room. It isn't used very much. You mostly spend
+time on the porch, which is northeast. You can also go southwest back to the
+steps.
+   An old piano is against the wall in a corner.
+
+>? ne
+[ Porch                                               Score: 192  Moves: 114 ]
+
+Porch
+You are standing in the porch. You have a sense of warmth come over you as you
+look at this cozy room. You can go southwest, southeast, or, you can exit the
+house.
+   There is a TV sitting on an end table.
+   There is an electrical outlet here.
+
+>? plug compressor in outlet
+[ Porch                                               Score: 192  Moves: 115 ]
+You put the plug in the outlet, and the compressor starts working immediately. Its motor is loud. Air blows out of the nozzle.
+
+>? fill raft
+[ Porch                                               Score: 242  Moves: 116 ]
+The raft is now filled with air and buoyant.
+
+>? sw
+[ Living Room                                         Score: 242  Moves: 117 ]
+
+Living Room
+You're standing in your living room. It isn't used very much. You mostly spend
+time on the porch, which is northeast. You can also go southwest back to the
+steps.
+   An old piano is against the wall in a corner.
+
+>? sw
+[ Downstairs                                          Score: 242  Moves: 118 ]
+
+Downstairs
+You are down the stairs. Exits lead up, northeast, and south.
+   There is a flight of steps here that lead upstairs.
+
+>? u
+[ Stairway                                            Score: 242  Moves: 119 ]
+
+Stairway
+You are standing by a stairway. You can go north, south, and down the stairs.
+   The carpeted stairs here lead downward.
+
+>? s
+[ S. End of Hall                                      Score: 242  Moves: 120 ]
+
+S. End of Hall
+You are standing at the south end of an upstairs hall. You can go north, east, and west.
+
+>? e
+[ Bathroom                                            Score: 242  Moves: 121 ]
+
+Bathroom
+You are standing in the bathroom. The smell of various cleaners tells you that
+the floor has been washed recently.
+   There is a large mirror on the wall here.
+
+>? wear suit
+[ Bathroom                                            Score: 242  Moves: 122 ]
+You quickly change into your swimming suit.
+
+>? drop key
+[ Bathroom                                            Score: 242  Moves: 123 ]
+You drop the shiny key.
+
+>? drop pole
+[ Bathroom                                            Score: 242  Moves: 124 ]
+You drop the fishing pole.
+
+>? w
+[ S. End of Hall                                      Score: 242  Moves: 125 ]
+
+S. End of Hall
+You are standing at the south end of an upstairs hall. You can go north, east, and west.
+
+>? n
+[ Stairway                                            Score: 242  Moves: 126 ]
+
+Stairway
+You are standing by a stairway. You can go north, south, and down the stairs.
+   The carpeted stairs here lead downward.
+
+>? d
+[ Downstairs                                          Score: 242  Moves: 127 ]
+
+Downstairs
+You are down the stairs. Exits lead up, northeast, and south.
+   There is a flight of steps here that lead upstairs.
+
+>? ne
+[ Living Room                                         Score: 242  Moves: 128 ]
+
+Living Room
+You're standing in your living room. It isn't used very much. You mostly spend
+time on the porch, which is northeast. You can also go southwest back to the
+steps.
+   An old piano is against the wall in a corner.
+
+>? ne
+[ Porch                                               Score: 242  Moves: 129 ]
+
+Porch
+You are standing in the porch. You have a sense of warmth come over you as you
+look at this cozy room. You can go southwest, southeast, or, you can exit the
+house.
+   There is a TV sitting on an end table.
+   There is an electrical outlet here.
+   The air compressor is plugged into the outlet. Air blows out of its nozzle.
+
+>? out
+[ Deck                                                Score: 242  Moves: 130 ]
+
+Deck
+You are standing on your wooden deck. It's about six feet off of the ground. Be
+careful so you don't fall off! You can go north, west, or, you can enter the
+house.
+   Your calico cat sits here.
+
+>? w
+[ Lawn                                                Score: 242  Moves: 131 ]
+
+Lawn
+You are standing on the lawn by your house. Here, the sun stops shining for a moment, as if a cloud passed by. You look up, and notice your assumption was correct. You can go east or north.
+
+>? n
+[ By Green Shed                                       Score: 242  Moves: 132 ]
+
+By Green Shed
+You are standing by a green shed on your lawn. You can travel north and south. Also, you can enter the shed.
+
+>? n
+[ By Boat                                             Score: 242  Moves: 133 ]
+
+By Boat
+You are standing by your aluminum boat. Here, you can see the lagoon you are by
+stretch into a larger body of water, the lake. You can go east, south, or enter
+your boat.
+   There is a boat floating in the lagoon here.
+
+>? e
+[ South End of Path                                   Score: 242  Moves: 134 ]
+
+South End of Path
+You are standing at the south end of a path leading down to the lake. To the west is your boat and to the north is more path. Hence, you can go in either of those directions.
+
+>? n
+[ More Path                                           Score: 242  Moves: 135 ]
+
+More Path
+You're on some more path by the lagoon. You can go north or south.
+
+>? n
+[ North End of Path                                   Score: 242  Moves: 136 ]
+
+North End of Path
+You are standing on the north end of a path leading down to the lake. To the north you see the lake, and to the south you see where you just came from.
+
+>? n
+[ By the Pier                                         Score: 242  Moves: 137 ]
+
+By the Pier
+You are standing down at the lake by your pier. As you look at the lake, you
+see sailboats racing. You can go north onto the pier or south back to the
+path.
+   There is a relatively long bench here.
+
+>? n
+[ Pier                                                Score: 242  Moves: 138 ]
+
+Pier
+You are standing on a long pier. You can see a lot of Okauchee Lake from this
+vantage point. You can go south. Or maybe you could try swimming!
+   Okauchee Lake is here, sparkling in the light.
+
+>? remove glasses
+[ Pier                                                Score: 242  Moves: 139 ]
+You take off your glasses.
+
+>? drop glasses
+[ Pier                                                Score: 242  Moves: 140 ]
+You drop the red glasses.
+
+>? i
+[i -> inventory]
+[ Pier                                                Score: 242  Moves: 141 ]
+You are carrying:
+   Birthday present
+   Birthday card
+   Memory shard
+   Inflated raft
+You are wearing:
+   Swimming suit
+
+>? in
+[ Swimming 1                                          Score: 242  Moves: 142 ]
+* Splash! *
+
+Swimming 1
+You are swimming in Okauchee Lake. If you want to get back onto the pier, type EXIT. You can swim north or down.
+
+>? n
+[ Swimming 2                                          Score: 242  Moves: 143 ]
+* You wisely use your inflated raft to keep your possessions afloat! *
+
+Swimming 2
+You're still swimming in Okauchee Lake. To the north you see a raft. You could still swim down and south, too.
+
+>? n
+[ Raft                                                Score: 252  Moves: 144 ]
+
+Raft
+You are standing on a wooden raft. You feel chilled as a cool northerly wind
+blows against your back.
+   There is a filled gas can here.
+
+>? look
+[ Raft                                                Score: 252  Moves: 145 ]
+
+Raft
+You are standing on a wooden raft. You feel chilled as a cool northerly wind
+blows against your back.
+   There is a filled gas can here.
+
+>? get can
+[ Raft                                                Score: 252  Moves: 146 ]
+Taken.
+
+>? s
+[ Swimming 2                                          Score: 252  Moves: 147 ]
+
+Swimming 2
+You're still swimming in Okauchee Lake. To the north you see a raft. You could still swim down and south, too.
+
+>? s
+[ Swimming 1                                          Score: 252  Moves: 148 ]
+
+Swimming 1
+You are swimming in Okauchee Lake. If you want to get back onto the pier, type EXIT. You can swim north or down.
+
+>? out
+[ Pier                                                Score: 252  Moves: 149 ]
+
+Pier
+You are standing on a long pier. You can see a lot of Okauchee Lake from this
+vantage point. You can go south. Or maybe you could try swimming!
+   Your red glasses are here.
+   Okauchee Lake is here, sparkling in the light.
+
+>? get glasses
+[ Pier                                                Score: 252  Moves: 150 ]
+Taken.
+
+>? wear glasses
+[ Pier                                                Score: 252  Moves: 151 ]
+You are now wearing the red glasses.
+
+>? i
+[i -> inventory]
+[ Pier                                                Score: 252  Moves: 152 ]
+You are carrying:
+   Birthday present
+   Birthday card
+   Gas can
+   Memory shard
+   Inflated raft
+You are wearing:
+   Red glasses
+   Swimming suit
+
+>? s
+[ By the Pier                                         Score: 252  Moves: 153 ]
+
+By the Pier
+You are standing down at the lake by your pier. As you look at the lake, you
+see sailboats racing. You can go north onto the pier or south back to the
+path.
+   There is a relatively long bench here.
+
+>? s
+[ North End of Path                                   Score: 252  Moves: 154 ]
+
+North End of Path
+You are standing on the north end of a path leading down to the lake. To the north you see the lake, and to the south you see where you just came from.
+
+>? s
+[ More Path                                           Score: 252  Moves: 155 ]
+
+More Path
+You're on some more path by the lagoon. You can go north or south.
+
+>? s
+[ South End of Path                                   Score: 252  Moves: 156 ]
+
+South End of Path
+You are standing at the south end of a path leading down to the lake. To the west is your boat and to the north is more path. Hence, you can go in either of those directions.
+
+>? w
+[ By Boat                                             Score: 252  Moves: 157 ]
+
+By Boat
+You are standing by your aluminum boat. Here, you can see the lagoon you are by
+stretch into a larger body of water, the lake. You can go east, south, or enter
+your boat.
+   There is a boat floating in the lagoon here.
+
+>? in
+[ In Boat                                             Score: 252  Moves: 158 ]
+
+In Boat
+You are sitting in the boat. Here you can see more of the lagoon, as well
+as the lake. You can exit the boat.
+   There is a primer bulb on the motor.
+   There's a small instruction plate on the motor as well.
+   There is a black motor attached to the boat here.
+   There is an empty gas tank lying here.
+
+>? fill tank
+[ In Boat                                             Score: 252  Moves: 159 ]
+You fill the empty gas tank, and it is soon full.
+
+>? push bulb
+[ In Boat                                             Score: 252  Moves: 160 ]
+You press the bulb.
+
+>? start boat
+[ Start Driving!                                      Score: 302  Moves: 161 ]
+You pull the cord on the motor a few times, and the fourth time it suddenly starts with a jolt, and hums loudly.
+
+### There, that wasn't such an ordeal, was it? Well, okay, maybe. Heh. I'm just amazed I could get it to all work when I made it. ###
+
+Start Driving!
+You are sitting in your boat. The motor hums loudly. You may EXIT the boat or go north.
+
+>? n
+[ Room of Memory                                      Score: 302  Moves: 162 ]
+
+Room of Memory
+You're in the mystical Room of Memory!
+
+### Right, this again. Shit. ###
+
+A marble pedestal is here, glowing in magical light. The Vase of Memory is displayed on the pedestal, also glowing.
+
+>? put shard in vase
+As you drop the shard into the vase, it seems like it disappears! But suddenly
+you have this strong memory ...
+          --- HIT ANY KEY ---
+
+Your five-and-a-half-year-old sister is sitting in a hospital bed. She is pale
+and weak. Her hair is completely gone. She is holding a stuffed zebra she got
+at the zoo, right before she went into the hospital for months. She is asking
+about heaven. She is asking about what happens when you die.
+          --- HIT ANY KEY ---
+
+### God dammit. I don't even know--yeah. Yeah. Leukemia. Acute myeloid. I still remember the term. Why the hell would I ever put all of this into the game? It's like I've been blocking it out. Listen, you don't need to be part of my life's tragedies. This was a bad idea. I'm sorry. We can stop and--
+
+### No. No, not really. Just a few people, and no one really around here. Yeah, not something I really like sharing. I mean--I don't ... Uff. Well, I guess so. I know I keep saying this, but if you're willing. Okay. I guess I'm curious, in kind of a morbid way.
+
+### Yeah. Like I said, I wrote some of this when I was young and then I changed
+some of it when I was older. Yeah, high school. That whole "get the gas can"
+thing--I was left alone in the house most of the time. And I didn't know what
+to do. My sister was in the hospital and my mom was, too. So I guess I worked
+on this game. ###
+          --- HIT ANY KEY ---
+
+You feel yourself transported somewhere else ...
+
+[Press any key...]
+
+[ Lagoon                                              Score: 377  Moves: 163 ]
+
+Lagoon
+You are driving in your boat in a lagoon. Water heads north and south.
+
+>? look
+[ Lagoon                                              Score: 377  Moves: 164 ]
+
+Lagoon
+You are driving in your boat in a lagoon. Water heads north and south.
+
+>? n
+[ By Shore                                            Score: 377  Moves: 165 ]
+
+By Shore
+You are travelling in your boat by shore. Exits lead north and south.
+
+>? n
+[ Lake 1                                              Score: 377  Moves: 166 ]
+
+Lake 1
+You are now on Okauchee Lake. You can go east and south.
+
+### Okay, this part is probably not very well developed. It's just a bunch of stupid rooms all called "Lake" and then a number. Looks like I even gave up on northeast or whatever. I think eventually you'll see something on shore. And that will lead you to the, uh ... party. ###
+
+>? e
+[ Lake 2                                              Score: 377  Moves: 167 ]
+
+Lake 2
+You are on Okauchee Lake near its southern shore. You can go north, east, and west.
+
+As you head east, suddenly your best friend Richard shows up in his awesome Chris-Craft (wooden) boat! "Hey Eddie!" he says. "You might need this!" he says and throws a glass bottle in your direction. You catch it gracefully. "Catch you later, dude!" he says, and motors off.
+
+### Hi, Richard. Bye, Richard. ###
+
+>? e
+[ Lake 3                                              Score: 377  Moves: 168 ]
+
+Lake 3
+You are on the waters of Okauchee Lake.  Exits lead east, west, and north.
+
+>? n
+[ Lake 7                                              Score: 377  Moves: 169 ]
+
+Lake 7
+You are skimming the lake's wavy waters in your trusty motorboat. Exits lead in any main direction.
+
+>? n
+[ Lake 9                                              Score: 377  Moves: 170 ]
+
+Lake 9
+You are in a narrow bay in your aluminum boat. You can go back south.
+  A gas dispenser is on shore, waiting.
+
+### Things got pretty bad. Yeah. I don't know when I added this gas tank in. But why would something like that be randomly on the shore? I guess by then I couldn't even keep the lake bright and sunny or whatever. ###
+
+>? look
+[ Lake 9                                              Score: 377  Moves: 171 ]
+
+Lake 9
+You are in a narrow bay in your aluminum boat. You can go back south.
+   A gas dispenser is on shore, waiting.
+
+>? fill bottle with dispenser
+[ Lake 9                                              Score: 377  Moves: 172 ]
+You place the bottle beneath the spigot, turn the spigot, and soon have a bottle full of gasoline. You slosh it around carelessly.
+
+>? s
+[ Lake 7                                              Score: 377  Moves: 173 ]
+
+Lake 7
+You are skimming the lake's wavy waters in your trusty motorboat. Exits lead in any main direction.
+
+>? e
+[ Lake 8                                              Score: 377  Moves: 174 ]
+
+Lake 8
+You are travelling near a peninsula in your boat on the lake. Exits lie to the east, west, and south.
+
+Your friend Richard comes zooming up again in his boat. "Just making sure you filled up that bottle with something spicy!" he says. "Looks like you've got a good plan. Catch ya later!" he says, and races away at full speed.
+
+### You were an asshole, Richard. You never knew how good you had it. ###
+
+>? e
+[ Lake 10                                             Score: 377  Moves: 175 ]
+
+Lake 10
+You are racing about on Okauchee Lake in your boat. Exits head off into the east, west, and north.
+
+>? n
+[ Lake 11                                             Score: 377  Moves: 176 ]
+
+Lake 11
+You are roaming the choppy waters of Ok-uch-- L-k-. (Fill in the blanks.) You may glide east, north, and south.
+
+>? n
+[ Lake 12                                             Score: 377  Moves: 177 ]
+
+Lake 12
+You are roving the blue waters near a corner of the lake. You can go east or south.
+
+>? e
+[ Lake 15                                             Score: 377  Moves: 178 ]
+
+Lake 15
+You are in your boat on the lake. There is a small island here with a few trees. To get out and explore it, type LAND. Otherwise, you can go in any direction: north, south, east, and west!
+
+>? enter
+[ McDowell Island                                     Score: 377  Moves: 179 ]
+You dock at the island.
+
+McDowell Island
+You are standing on McDowell Island. Various vegetation grows uncontrollably.
+In order to get back on the lake, type EXIT.
+   There is a Shard of Memory here.
+  Luke, your archnemesis, is here, smoking a cigarette.
+
+### The guy who bullied me at school--his name was Carl. But I turned him into Luke here. Get it? Like, LUKE-emia? Yeah. A little on the nose. But at the time I bet I thought I was pretty damn clever. ###
+
+>? look
+[ McDowell Island                                     Score: 377  Moves: 180 ]
+"I knew you'd be back. You're pathetic, just like your sister," Luke says.
+
+McDowell Island
+You are standing on McDowell Island. Various vegetation grows uncontrollably.
+In order to get back on the lake, type EXIT.
+   There is a Shard of Memory here.
+   Luke, your archnemesis, is here, smoking a cigarette.
+
+>? throw bottle at luke
+[ McDowell Island                                     Score: 402  Moves: 181 ]
+You hurl the gasoline-filled bottle at Luke. Some of the gas catches his lit cigarette, and instantly Luke is covered in flames. You watch as the gas burns away his clothes, his skin, his organs, until only his skeleton remains. It smells awful. The skeleton lingers for a moment. "Do you think it's that easy to kill me?" it asks, then falls into black dust which blows into the lake.
+
+### Jesus. Yeah, right? What the hell happened to a fun little game about going on the lake and to a birthday party? I must have been older. I must have changed and rechanged this damn game a million times. ###
+
+>? get shard
+[ McDowell Island                                     Score: 402  Moves: 182 ]
+Taken.
+
+>? look
+[ McDowell Island                                     Score: 402  Moves: 183 ]
+
+McDowell Island
+You are standing on McDowell Island. Various vegetation grows uncontrollably. In order to get back on the lake, type EXIT.
+
+>? enter boat
+[ Lake 15                                             Score: 402  Moves: 184 ]
+You get back into your boat.
+
+Lake 15
+You are in your boat on the lake. There is a small island here with a few trees. To get out and explore it, type LAND. Otherwise, you can go in any direction: north, south, east, and west!
+
+>? e
+[ Lake 18                                             Score: 402  Moves: 185 ]
+
+Lake 18
+You are riding about on Okauchee Lake. You think you might see balloons far to the north. You can go north, south, west, and east.
+
+>? s
+[ Lake 17                                             Score: 402  Moves: 186 ]
+
+Lake 17
+You are aimlessly cruising the waters of Okauchee Lake. You can go east, west, and north.
+
+>? e
+[ Lake 24                                             Score: 452  Moves: 187 ]
+
+Lake 24
+You are driving your boat near the shoreline of Okauchee Lake. You can
+go west and north.
+  There are some anchor earrings here.
+
+### And here's thirteen-year-old Eddie randomly leaving things laying around. Why are the earrings just ... floating in the middle of the lake? ###
+
+>? look
+[ Lake 24                                             Score: 452  Moves: 188 ]
+
+Lake 24
+You are driving your boat near the shoreline of Okauchee Lake. You can
+go west and north.
+   There are some anchor earrings here.
+
+>? get earrings
+[ Lake 24                                             Score: 452  Moves: 189 ]
+Taken.
+
+>? n
+[ Lake 25                                             Score: 452  Moves: 190 ]
+
+Lake 25
+You are traversing the waters of Okauchee lake in your good ol' aluminum boat. You can go south and west.
+
+>? w
+[ Lake 18                                             Score: 452  Moves: 191 ]
+
+Lake 18
+You are riding about on Okauchee Lake. You think you might see balloons far to the north. You can go north, south, west, and east.
+
+>? n
+[ Lake 20                                             Score: 452  Moves: 192 ]
+
+Lake 20
+You are driving your boat near shore on the lake. You can see balloons to the north. This is where the birthday party will be! To get out and walk up the path to it, type LAND. Otherwise, you can go west or south.
+
+>? enter
+[ Room of Memory                                      Score: 452  Moves: 193 ]
+
+Room of Memory
+You're in the mystical Room of Memory!
+
+### I think this is the last one. ###
+
+A marble pedestal is here, glowing in magical light. The Vase of Memory is displayed on the pedestal, also glowing.
+
+>? put shard in vase
+As you drop the shard into the vase, it seems like it disappears! But suddenly
+you have this strong memory ...
+          --- HIT ANY KEY ---
+
+A bully at your school says something one last time about your sister, and you break. You lower your shoulder and charge him, smashing him into the wall and knocking the wind out of him. You straddle him after he falls. And, even though he's significantly larger, you proceed to beat the absolute shit out of him. It takes two teachers and a nearby football player to drag you off.
+
+You are suspended from school for a week and are charged with misdemeanor
+battery. Your mother never says anything about it. She puts bandages on your
+injuries. She drives you to court. She hangs up new curtains she's made in your
+room.
+          --- HIT ANY KEY ---
+
+### That was two days after she died. I was so, so angry.
+
+### Yeah, thanks. I mean, everyone did everything they could at that time. I think the treatments have gotten a lot more successful since then.
+
+### No. You know, I--I really don't remember when this stopped being some goofy game and started becoming more of ... a diary. Maybe I thought no one would ever play it.
+
+### Heh. Yeah, lucky you.
+
+### I mean, yeah, sorta. I took this creative writing class in high school. Had a great teacher. Mrs. Garcia. I guess I did take my writing seriously for a while. But after this game I never wrote another damn thing.
+
+### Anyway, I'm pretty sure I remember what comes next, so I'll just keep quiet
+about it. Into the belly of the beast. Hope you like more halls. ###
+          --- HIT ANY KEY ---
+
+You feel yourself transported somewhere else ...
+
+[Press any key...]
+
+[ Entrance to the Hall of Memory                      Score: 552  Moves: 194 ]
+
+Entrance to the Hall of Memory
+You're at the Entrance to the Hall of Memory. Please claim your vaporizing gun.
+   The electrical impulses of your vaporizing gun sizzle, waiting to be fired.
+
+>? look
+[ Entrance to the Hall of Memory                      Score: 552  Moves: 195 ]
+
+Entrance to the Hall of Memory
+You're at the Entrance to the Hall of Memory. Please claim your vaporizing gun.
+   The electrical impulses of your vaporizing gun sizzle, waiting to be fired.
+
+>? get gun
+You pick up the vaporizing gun, and walk onward into the Hall of Memory.
+
+[Press any key...]
+
+[ Hall of Memory: 13                                  Score: 552  Moves: 196 ]
+
+Hall of Memory: 13
+You are thirteen. Your father has just thrown a baseball mitt, hard, across the garage. He is mad because you do not want to play catch with him. Your sister was diagnosed with leukemia a week ago. In three more weeks, your father will leave your house in the middle of the night and never return.
+
+You can VAPORIZE or LEAVE this memory.
+
+>? 
+
+>? exit
+You are scared and angry, and you run out of the garage and up to your bedroom. You slam the door. No one ever comes to check on you.
+
+[Press any key...]
+
+[ Hall of Memory: 16                                  Score: 552  Moves: 197 ]
+
+Hall of Memory: 16
+You are sixteen. Carl, your high school bully, has avoided you in the halls ever since you beat him up. But today he has come to find you because he has found Jesus. He is very, very sorry for the hurt and pain he has caused you. Can you find it in your heart to forgive him?
+
+You can VAPORIZE or LEAVE this memory.
+
+>? 
+
+>? exit
+You tell him he can go to hell for everything he did to you. You brace yourself for the punch that is coming and which you deserve, but instead, his shoulders slump. He looks chastened and walks away.
+
+[Press any key...]
+
+[ Hall of Memory: 17                                  Score: 552  Moves: 198 ]
+
+Hall of Memory: 17
+You are seventeen. Your mother is hanging up new valances in what used to be your sister's room. It will be her sewing room now. You're angry. Why does the room need to change? There are plenty of other rooms in the house she could use.
+
+You can VAPORIZE or LEAVE this memory.
+
+>? 
+
+>? exit
+Your mother turns from her stepladder momentarily and offers a half-smile. She breathes deep, and wordlessly returns to her rods and cloth.
+
+[Press any key...]
+
+[ Hall of Memory: 18                                  Score: 552  Moves: 199 ]
+
+Hall of Memory: 18
+You are eighteen. You are talking with your friend Richard. Richard now has an unusual condition where his head is separated from his body. He holds his head under his right arm. With his left arm, he is feeding his head a bottle of beer. The head drinks, then sighs. "It's time to get spicy," the head says wearily.
+
+You can VAPORIZE or LEAVE this memory.
+
+>? 
+
+>? exit
+You refuse the beer Richard's body offers you. You look for the last time at Okauchee Lake.
+
+[Press any key...]
+
+[ Path to Birthday Party                              Score: 552  Moves: 199 ]
+### So, I must have been eighteen by the time I was done with this. I guess I had things I ... needed to keep coming back to.
+
+### I mean, the choices don't really change the game, if that's what you're asking. I guess I kinda liked the idea that I could make them one way or the other depending on how I was feeling.
+
+### Sure, I can tell you about them if you wanna know. I don't know how much there is to say. I heard through the grapevine that the Jesus stuff Carl got into really took hold. He must have gone to a seminary or something, because I guess he became a priest. Hard to imagine. But maybe who you were doesn't always make who you become. Maybe.
+
+### Richard ... Richard and I grew apart. He was a real good friend around the time of my sister's funeral. But then we started high school right after that, and he realized he had more money than most. And we drifted apart. His parents even bought him a Camaro for his sixteenth birthday. But by then I barely saw him. He was on the football team and had new jock friends. I never even went to his cottage on the lake again. I thought it was a joke when I heard he died. But no. Car crash, senior year. He was celebrating his eighteenth birthday with his friends, and he was drunk. Wrapped his car around a tree. Wasn't wearing a seat belt like an idiot.
+
+### Yeah ... yeah. Sometimes I'm *still* angry with him. It seemed to me like he had goddamn near everything, and he threw it all away.
+
+### And then I was way too hard on my mom. After my dad left, she was the one trying to juggle my sister and me and everything. All she did was try to make things nice for me. But I still felt ... abandoned, I guess. Yeah. As soon as I graduated high school, I left. Which kinda makes me like my father, which I hate.
+
+### Yeah. I tried to get away from everything as far as I could. I don't know why I wound up in Virginia. Thought maybe I'd join the Navy. Never did. My mom was furious. I mean, her husband left her, her daughter died, and then her son leaves her, too. But I grew up. I patched things up as best as I could, even though we live a thousand miles apart. She remarried and they've been together almost twenty years now. Yeah. I'm glad.
+
+### That's pretty much it. Didn't think you'd get to learn this much about me, did you? No, not at all. No. I really appreciate it. There ... there aren't a lot of people who know these stories.
+
+### Anyway, I'm pretty sure there's just one more room. The birthday party awaits. ###
+
+[Press any key...]
+
+[ Path to Birthday Party                              Score: 552  Moves: 200 ]
+
+Path to Birthday Party
+You're almost at the birthday party! You just have to follow this path leading east.
+
+>? look
+[ Path to Birthday Party                              Score: 552  Moves: 201 ]
+
+Path to Birthday Party
+You're almost at the birthday party! You just have to follow this path leading east.
+
+>? e
+[ Birthday Party!                                     Score: 700  Moves: 202 ]
+
+Birthday Party!
+CONGRATULATIONS!! You've reached the birthday party! HAPPY BIRTHDAY!!
+  There is a time machine here.
+
+### Well, that's it. Not much of an ending. I don't think I said that I started making this game for my sister when she was in the hospital. We were going to play it when she got home. Like, "Look! I made this game about you! We're going to your birthday party!"
+
+### No. No, she never did. So, happy birthday, Erica, I guess.
+
+### Uff. Well.
+
+### Mm? Oh, dear Lord, not the damn time machine. We can just be done now. Again, I really apprec--no, no. There's no eighteen-year-old wisdom there. That is something distinctly left over from when I was thirteen. It's probably the most embarrassing part of this whole game. Heh. So yeah, it'd be just dandy if we quit right now.
+
+### Yes, that's exactly what it does. No, not backwards. Forwards into my embarrassing imagined future. Heh. But heaven knows it's waiting there begging you to be transported to 1994 or whatever. Yeah. If you must, you must. ###
+
+>? look
+[ Birthday Party!                                     Score: 700  Moves: 203 ]
+
+Birthday Party!
+CONGRATULATIONS!! You've reached the birthday party! HAPPY BIRTHDAY!!
+   There is a time machine here.
+
+>? push button
+You turn on the time machine and dissolve into a blast of blue sparks! Suddenly, you're in the future ...
+
+[Press any key...]
+
+[ 1994                                                Score: 700  Moves: 204 ]
+
+1994
+It's 1994 and you're a freshman in high school! Rebecca, the prettiest girl at the school, has asked you to the Homecoming dance. Of course you say yes!
+
+You can look around, but you can only go FORWARD (F) in time!
+
+>? 
+
+>? forward
+
+[ 1996                                                Score: 700  Moves: 205 ]
+
+1996
+It's 1996 and you're a junior in high school. Jenny, the other prettiest girl at the school, has asked you to Junior Prom. Rebecca doesn't mind. So the three of you go together!
+
+You can only go FORWARD (F) in time!
+
+### Gosh, that was awful nice of Rebecca. Heh. I don't even remember who these girls were anymore. ###
+
+>? forward
+
+[ 1998                                                Score: 700  Moves: 206 ]
+
+1998
+It's 1998, and you graduate as the best student from Robert La Follette High School! Because you are so smart, you don't have to go to college! The University of Wisconsin gives you a PhD right away!
+
+Now let's go FORWARD! (Which is also the state motto of Wisconsin, if you didn't know.)
+
+### Also kind of them. The charities given to my future self apparently know no bounds. ###
+
+>? forward
+
+[ 2001                                                Score: 700  Moves: 207 ]
+
+2001
+Wow, 2001! It's weird to be in a new century. It's just like that movie. You're feeling lucky one day and decide to play the lottery with your favorite numbers 43 and 60. It works! You win 2 million dollars and are set for life!
+
+Let's go FORWARD!
+
+### Heh. Even my wildest dreams seem a bit impoverished. ###
+
+>? forward
+
+[ 2003                                                Score: 700  Moves: 208 ]
+
+2003
+Now it's 2003, and you have just won the Super Bowl as the quarterback for the Green Bay Packers! Richard wins MVP as the wide receiver! You threw four touchdowns to him. You beat the Chicago Bears!
+
+Let's go FORWARD!
+
+### This is a weird one. I didn't even like football. And yeah. Yeah, you're right! The Packers and the Bears wouldn't even be able to play in the Super Bowl against each other. But Richard really was a wide receiver. He did pretty well in high school. But that's also when he started hanging out with ... other people.
+
+### Yeah. If you live in Wisconsin, you have to love the Packers. And you have to hate the Bears. It's kinda unsettling, actually. It's like a cult up there. ###
+
+>? forward
+
+[ 2006                                                Score: 700  Moves: 209 ]
+
+2006
+It's 2006 and you are ready to rock!! You're onstage shredding your electric guitar and singing along with Aerosmith! Sweeeeeeeeet emoooooooooo-shuuuuun.
+
+Let's go FORWARD!
+
+### The last instrument I touched was when I gave up the viola in eighth grade, but sure, now I'm a rock star.
+
+### Yeah, I still like them. My first CD that I bought with my own money was PUMP, and I read the liner notes and stuff a lot, so I guess Aerosmith has stuck with me. ###
+
+>? forward
+
+[ 2010                                                Score: 700  Moves: 210 ]
+
+2010
+It's 2010 and you've decided to get married! It's because you're marrying Claudia Schiffer, and she's a beautiful supermodel! Plus, she's rich, and so are you!
+
+Let's go FORWARD!
+
+### All these exclamation points are getting a bit tiresome, don't you think? But hey, marrying Claudia Schiffer. Not bad. Do you remember her? Yeah. German, I think. You don't hear about her much anymore. Heh. Maybe I should give her a call. ###
+
+>? forward
+
+[ 2016                                                Score: 700  Moves: 211 ]
+
+2016
+It is 2016. You are president of the United States! You created the Unity Party, because everyone deserves to be together and treated equally! You and Claudia move into the White House.
+
+Let's go FORWARD!
+
+### Such a thoughtful and robust political platform. ###
+
+>? forward
+
+[ 2022                                                Score: 700  Moves: 212 ]
+
+2022
+It is 2022. You have been elected president of the moon! You and Claudia move there and live in the Blue House. You even build a lake that looks exactly like Okauchee Lake!
+
+Let's go FORWARD!
+
+### Now this is a future I can get behind. And only two years away, too. ###
+
+>? forward
+
+[                                                     Score: 750  Moves: 213 ]
+Sorry, I can't describe that.
+
+### Huh. I think that's as far as I got. I think you're just in an empty room now. Yeah. Guess you should quit. ###
+
+>? look
+[                                                     Score: 750  Moves: 214 ]
+Sorry, I can't describe that.
+
+>? z
+[z -> wait]
+[                                                     Score: 750  Moves: 215 ]
+Time passes ...
+
+>? z
+[z -> wait]
+[                                                     Score: 750  Moves: 216 ]
+### Yeah, I don't think you can do anything else. Let's just quit. ###
+
+Time passes ...
+
+>? z
+[z -> wait]
+[                                                     Score: 750  Moves: 217 ]
+Time passes ...
+
+>? z
+[z -> wait]
+### Yeah. There's really nothing else. Guess you wound up learning a lot more about me than you would have thought. Heh.
+
+### Anyway, like I said, Erica has her study group thing real soon, so I--hmm? Oh. Yeah. Yeah, she's named after my sister. Now you're one of only a few people to know that, too.
+
+### So, thanks again. We should-- ###
+
++++ Dad? I need the computer in like one minute. +++
+
+### Yeah, we were just finishing up something here. ###
+
++++ What are you doing? Who are you talking to? +++
+
+### I was just playing an old game. It was-- ###
+
++++ What is that? It looks ancient. +++
+
+### Yeah. It's ancient. It's ancient history. That's what you're studying, right? Ancient history? ###
+
++++ Um, I guess. Rome and Caesar and whatever. And that's why I need the computer. Like, now. +++
+
+### Yeah, I know. But--let me ask you something. Do you think it's valuable, studying ancient history? Do you think it's worth it? ###
+
++++ What? I mean, we've got a test coming up in two days and no one has any idea how it's supposed to work online. So yeah, my history grade thinks so. +++
+
+### Who's your teacher? Do they think it's worth it? Or if ancient history matters? ###
+
++++ Dad! What the hell are you talking about? Yeah, I'm sure Ms. Jackson thinks it's worth it. She's probably got a degree in it or whatever. And she's giving us a test that we're all freaking out about. So I *need* the computer. Now. Please. +++
+
+### I think she's wrong. But I want you to ask her. ###
+
++++ What has gotten into you? Person on the other end, whoever you are, is my dad being like super-weird right now? What are you even talk-- +++
+
+### Just ask her, Erica ... please. I'd like to know. I'd like to know if ancient history matters. ###
+
+THE END.
+
+[Press any key...]
+
+Your score is 750 (out of 750 possible). You have visited 73 locations (out of 82 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

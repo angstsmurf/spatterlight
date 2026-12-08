@@ -1,0 +1,35 @@
+# Lost Gold 1.55 (shareware): buy a rock pick, clear the rock slide, reach the END room 100.
+
+
+n
+e
+n
+e
+n
+in
+n
+n
+e
+get pick
+w
+n
+n
+n
+n
+w
+s
+s
+w
+n
+n
+n
+out
+w
+w
+w
+w
+w
+push boulders
+n
+n
+q

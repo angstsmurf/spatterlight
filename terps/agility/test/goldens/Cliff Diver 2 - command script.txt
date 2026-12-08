@@ -1,0 +1,191 @@
+
+
+north
+northeast
+north
+northeast
+open the drawer
+examine the drawer
+get the paper
+get the caviar
+close the drawer
+examine the malamute
+southwest
+southwest
+look
+no
+
+get the notice
+south
+east
+north
+board the bus
+south
+east
+east
+north
+board the bus
+south
+east
+east
+north
+west
+south
+west
+west
+north
+north
+east
+east
+open the drawer
+drop the caviar
+examine the drawer
+get the magazine
+photograph the certificate
+close the drawer
+west
+west
+south
+south
+examine the painting
+examine the label
+read the label
+east
+east
+north
+east
+board the bus
+north
+west
+south
+east
+south
+south
+west
+west
+north
+north
+drop the magazine
+examine the drawer
+get the jerky
+photograph the certificate
+close the drawer
+south
+south
+east
+east
+examine the painting
+read the label
+north
+north
+west
+north
+west
+south
+board the bus
+south
+west
+north
+west
+north
+north
+east
+east
+south
+south
+drop the jerky
+examine the drawer
+get the tea
+photograph the certificate
+close the drawer
+north
+north
+west
+west
+examine the painting
+read the label
+south
+south
+east
+south
+west
+north
+board the bus
+east
+north
+east
+east
+south
+south
+west
+west
+drop the tea
+examine the drawer
+photograph the certificate
+close the drawer
+east
+east
+north
+north
+examine the painting
+read the label
+west
+west
+south
+west
+north
+east
+east
+south
+board the bus
+east
+north
+west
+northwest
+west
+south
+southwest
+examine the painting
+northeast
+north
+northwest
+examine the painting
+open the frame
+examine the painting
+examine the safe
+examine the lock
+turn the lock
+081
+014
+109
+060
+020
+look
+drop sonia
+look
+examine the safe
+examine the statement
+read the statement
+photograph the statement
+close the safe
+close the frame
+southeast
+east
+southeast
+east
+board the bus
+north
+east
+east
+south
+board the bus
+south
+east
+north
+west
+talk to buddy
+
+
+
+
+

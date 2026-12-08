@@ -1,0 +1,190 @@
+
+
+# --- dungeon and cell escape
+say hello
+say yes
+lie on bed
+push film
+hide under bed
+push play
+exit
+close door
+up
+get torch
+open oven
+w
+get clay
+e
+s
+e
+e
+mould clay
+w
+w
+n
+cook clay
+s
+e
+u
+get chain
+u
+e
+get string
+w
+w
+get cleaner
+e
+d
+d
+e
+s
+jump on bulge
+push carpet
+d
+get egg
+crack egg
+u
+n
+n
+drop yellow ball
+drop brown ball
+s
+w
+s
+s
+w
+get spade
+e
+n
+n
+w
+n
+w
+w
+get ladder
+open paint
+get green ball
+dig
+e
+e
+s
+e
+u
+u
+climb ladder
+get mask
+d
+d
+d
+e
+n
+drop green ball
+s
+w
+w
+n
+w
+w
+d
+# --- tunnels
+w
+examine pine
+push knot
+put chain in hole
+e
+nw
+unlock cabinet
+get piece
+n
+get balloon
+s
+w
+sw
+e
+fill balloon with gas
+knot balloon
+w
+turn fan
+close grill
+drop balloon
+open grill
+examine grill
+get blue ball
+wait
+w
+s
+s
+wear mask
+empty cleaner
+e
+wear string
+e
+s
+open door
+n
+push cover
+d
+drop spade
+drop chain
+drop key
+drop cleaner
+drop bun
+sw
+get boomerang
+se
+get sunglasses
+se
+get skate
+ne
+wear skate
+e
+sw
+sw
+put torch in holder
+nw
+wear sunglasses
+se
+remove sunglasses
+get sunglasses
+nw
+get white ball
+wear sunglasses
+se
+remove sunglasses
+get sunglasses
+get torch
+ne
+ne
+ne
+throw boomerang at lever
+u
+n
+n
+e
+put piece in puzzle
+s
+d
+empty polish-remover
+d
+e
+get pink ball
+w
+u
+u
+n
+w
+w
+s
+turn dial
+4472
+get black ball
+n
+e
+e
+n
+drop blue ball
+drop white ball
+drop pink ball
+drop black ball
+score
+q
