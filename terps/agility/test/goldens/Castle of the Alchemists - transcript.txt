@@ -55,59 +55,603 @@ You pick up the small lamp.
 [ Main Entrance                                           Score: 0  Moves: 3 ]
 This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
 
-> n
-[ Staircase (Entry Level)                                 Score: 0  Moves: 4 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+> e
+[ East End of Entry Chamber                               Score: 0  Moves: 4 ]
+This is the East end of the Entry Chamber.  There is a painting of some unknown countess on the north wall.  Her eyes seem to be studying you intently.  You see some words on the opposite wall:
 
-           WARNING
-     Monsters Upstairs!!
-     You had better have
-     all of your weapons!
+   IN THIS
+   ART
+   FOR
+   MAY PASS
 
-> u
-[ Staircase (Level II)                                    Score: 0  Moves: 5 ]
-A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
+There is a brass rod here, with an inscription on its side. There is a wooden wand here, with an inscription on its side.
 
-> s
-[ Audience Hall                                           Score: 0  Moves: 6 ]
-You are in a long, carpeted hallway running north and south.  There is a spiral staircase to the north.  You can see a throne at the south end of this hallway.  There is a doorway to the west.
+> get rod
+[ East End of Entry Chamber                               Score: 0  Moves: 5 ]
+You pick up the brass rod.
+
+> get wand
+[ East End of Entry Chamber                               Score: 0  Moves: 6 ]
+You pick up the wooden wand.
 
 > w
-[ Armory                                                 Score: 50  Moves: 7 ]
-This is the Armory.  The Castle's knights of old kept some of their weapons
-here.  You can see a large hall to the east.  There is a small storeroom to
-the north.  Another doorway leads northwest.
-   There is a lance here with a red stain on it. (  beside the armor )
-   There is a rusty suit of armor here.
-   There is a large wooden wheel attached to the wall.
-
-> get lance
-[ Armory                                                 Score: 50  Moves: 8 ]
-You pick up the bleeding lance.
-
-> e
-[ Audience Hall                                          Score: 50  Moves: 9 ]
-You are in a long, carpeted hallway running north and south.  There is a spiral staircase to the north.  You can see a throne at the south end of this hallway.  There is a doorway to the west.
-
-> n
-[ Staircase (Level II)                                  Score: 50  Moves: 10 ]
-A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
-
-> d
-[ Staircase (Entry Level)                               Score: 50  Moves: 11 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
-
-           WARNING
-     Monsters Upstairs!!
-     You had better have
-     all of your weapons!
-
-> s
-[ Main Entrance                                         Score: 50  Moves: 12 ]
+[ Main Entrance                                           Score: 0  Moves: 7 ]
 This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
 
 > n
-[ Staircase (Entry Level)                               Score: 50  Moves: 13 ]
+[ Staircase (Entry Level)                                 Score: 0  Moves: 8 ]
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+
+           WARNING
+     Monsters Upstairs!!
+     You had better have
+     all of your weapons!
+
+> n
+[ Courtyard                                               Score: 0  Moves: 9 ]
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+
+> e
+[ Courtyard                                              Score: 0  Moves: 10 ]
+You are in the Castle's courtyard.  There is a small door to the south.
+   There is a white pistol here.
+
+> get pistol
+[ Courtyard                                              Score: 0  Moves: 11 ]
+You pick up the white pistol.
+
+> s
+[ Dungeon Master's Office                                Score: 0  Moves: 12 ]
+This is the Dungeon Master's Office.  A huge, barred iron door to the
+southeast is ajar, where a dark staircase leads downward.  Whips, chains
+and manacles galore are set in racks against the walls, but none of them
+are usable.
+   In the middle of the room is the Dungeon Master's desk.
+   Upon closer inspection, you find that the desk has one drawer.
+
+> open drawer
+[ Dungeon Master's Office                                Score: 0  Moves: 13 ]
+You have opened the drawer.
+Inside, you see the following:
+   There is a set of iron keys here.
+
+> get keys
+[ Dungeon Master's Office                                Score: 0  Moves: 14 ]
+You pick up the iron keys.
+
+> n
+[ Courtyard                                              Score: 0  Moves: 15 ]
+You are in the Castle's courtyard.  There is a small door to the south.
+
+> n
+[ Courtyard                                              Score: 0  Moves: 16 ]
+You are in the Castle's courtyard.
+
+> n
+[ Courtyard                                              Score: 0  Moves: 17 ]
+You are in the Castle's courtyard.
+   There is a small tree growing near the wall. There is a small pine cone here. (  under the tree )
+
+> w
+[ Courtyard                                              Score: 0  Moves: 18 ]
+You are at the north end of the Castle's courtyard.
+   The Castle's drawbridge is to the north.  It is up.
+
+> w
+[ Courtyard                                              Score: 0  Moves: 19 ]
+You are in the Castle's courtyard.
+
+> s
+[ Courtyard                                              Score: 0  Moves: 20 ]
+You are in the Castle's courtyard.
+   There is a large sword here.
+
+> get sword
+[ Courtyard                                              Score: 0  Moves: 21 ]
+You pick up the large sword.
+
+> e
+[ Courtyard                                              Score: 0  Moves: 22 ]
+You are in the Castle's courtyard.
+
+> se
+[ Courtyard                                              Score: 0  Moves: 23 ]
+You are in the Castle's courtyard.  There is a small door to the south.
+
+> s
+[ Dungeon Master's Office                                Score: 0  Moves: 24 ]
+This is the Dungeon Master's Office.  A huge, barred iron door to the
+southeast is ajar, where a dark staircase leads downward.  Whips, chains
+and manacles galore are set in racks against the walls, but none of them
+are usable.
+   In the middle of the room is the Dungeon Master's desk.
+   Upon closer inspection, you find that the desk has one drawer.
+
+> light lamp
+[ Dungeon Master's Office                                Score: 0  Moves: 25 ]
+The lamp is now lit.
+
+> d
+[ Dungeon                                                Score: 5  Moves: 26 ]
+This is the castle dungeon.  Light barely trickles in from a stairway to the
+northwest.  The dungeon continues to the north.
+   There are many coins here!
+   The evil Bogeyman is here!
+
+> attack bogeyman with sword
+[ Dungeon                                                Score: 5  Moves: 27 ]
+You kill the bogeyman; he vanishes in a cloud of red smoke.
+
+> get sword
+[ Dungeon                                                Score: 5  Moves: 28 ]
+You pick up the large sword.
+
+> n
+[ Dungeon                                               Score: 10  Moves: 29 ]
+You are in the dungeon, which continues to the north and south.  It is a
+dank, dusty place.
+   There is a treasure chest here, filled with gold and jewels!
+   There is a fierce troll here, moving toward you with a club!
+
+> attack troll with sword
+[ Dungeon                                               Score: 10  Moves: 30 ]
+You kill the troll; it vanishes in a cloud of red smoke.
+
+> get sword
+[ Dungeon                                               Score: 10  Moves: 31 ]
+You pick up the large sword.
+
+> n
+[ Dungeon                                                Score: 5  Moves: 32 ]
+You are in the dungeon, which continues to the north and south.  It is a
+dank, dusty place, but certainly secure enough to hold the strongest enemies.
+   There is a small pouch here with a sheaf of bills in it!
+   There is a giant squid here, waving its tentacles toward you!
+
+> attack squid with rod
+[ Dungeon                                                Score: 5  Moves: 33 ]
+You kill the squid; it vanishes in a cloud of red smoke.
+
+> get rod
+[ Dungeon                                                Score: 5  Moves: 34 ]
+You pick up the brass rod.
+
+> n
+[ Dungeon                                                Score: 0  Moves: 35 ]
+You are in the dungeon, which continues to the north and south.  It is a
+dank, dusty place.  There is an odd-looking hole, about a quarter of an
+inch in diameter, in the wall.
+   There is a magic sword here!
+   There is a zombie here, who wanders listlessly in your direction!
+
+> attack zombie with pistol
+[ Dungeon                                                Score: 0  Moves: 36 ]
+You kill the zombie; she vanishes in a cloud of red smoke.
+
+> get pistol
+[ Dungeon                                                Score: 0  Moves: 37 ]
+You pick up the white pistol.
+
+> n
+[ Dungeon                                               Score: 40  Moves: 38 ]
+This is the north end of the dungeon.  The dungeon continues south from here.
+There is a huge mirror covering the west wall.
+   There is a huge ruby here!
+   There is a skeleton here, with his two bony arms set to strangle you!
+
+> attack skeleton with wand
+[ Dungeon                                               Score: 40  Moves: 39 ]
+You kill the skeleton; he vanishes in a cloud of red smoke.
+
+> get wand
+[ Dungeon                                               Score: 40  Moves: 40 ]
+You pick up the wooden wand.
+
+> w
+[ Featureless Hall                                       Score: 5  Moves: 41 ]
+This is the north end of a long featureless hallway, which continues south.
+There is a huge mirror covering the east wall.  The north and west walls
+have pictures of an ancient city that looks like Damascus, with a fabulous
+temple to Rimmon in it.
+   There is a gold statue here!
+   There is a giant rat here, focusing its beady eyes on you!
+
+> attack rat with sword
+[ Featureless Hall                                       Score: 5  Moves: 42 ]
+You kill the rat; it vanishes in a cloud of red smoke.
+
+> get sword
+[ Featureless Hall                                       Score: 5  Moves: 43 ]
+You pick up the large sword.
+
+> s
+[ Featureless Hall                                       Score: 5  Moves: 44 ]
+This room is part of a long featureless hall that runs north and south.
+   There is an emerald pendant here!
+   There is a werewolf here, snarling as it watches you!
+
+> attack werewolf with pistol
+[ Featureless Hall                                       Score: 5  Moves: 45 ]
+You kill the werewolf; it vanishes in a cloud of red smoke.
+
+> get pistol
+[ Featureless Hall                                       Score: 5  Moves: 46 ]
+You pick up the white pistol.
+
+> s
+[ Featureless Hall                                       Score: 5  Moves: 47 ]
+This room is part of a long featureless hall that runs north and south.
+   There are gold cups here!
+   There is a red suit of armor (with nobody in it) clanking its way toward you!
+
+> attack armor with wand
+[ Featureless Hall                                       Score: 5  Moves: 48 ]
+You kill the armor; it vanishes in a cloud of red smoke.
+
+> get wand
+[ Featureless Hall                                       Score: 5  Moves: 49 ]
+You pick up the wooden wand.
+
+> s
+[ Featureless Hall                                      Score: 15  Moves: 50 ]
+This room is part of a long featureless hall that runs north and south.
+   There is a diamond ring here!
+   An ugly Ghoul is advancing toward you!
+
+> attack ghoul with sword
+[ Featureless Hall                                      Score: 15  Moves: 51 ]
+You kill the ghoul; he vanishes in a cloud of red smoke.
+
+> get sword
+[ Featureless Hall                                      Score: 15  Moves: 52 ]
+You pick up the large sword.
+
+> s
+[ Featureless Hall                                       Score: 5  Moves: 53 ]
+You are at the south end of a long and very dark featureless hall.  There is
+an exit to the east.
+   There is a pearl necklace here!
+   The Great Black Pumpkin is here!
+
+> attack pumpkin with rod
+[ Featureless Hall                                       Score: 5  Moves: 54 ]
+You kill the pumpkin; it vanishes in a cloud of red smoke.
+
+> get rod
+[ Featureless Hall                                       Score: 5  Moves: 55 ]
+You pick up the brass rod.
+
+> e
+[ West End of Entry Chamber                              Score: 0  Moves: 56 ]
+This is the west end of the Entry Chamber.  There is a painting of some unknown count on the north wall, and his eyes look like they are studying you intently.  There is a dark, foreboding hallway to the west.  You decide to walk toward the painting, and after studying it turn around.  You see some words on the wall:
+
+   THOU
+   EVERMORE
+   MONARCH
+   THIS DOOR
+
+> e
+[ Main Entrance                                          Score: 0  Moves: 57 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
+
+> drop rod
+[ Main Entrance                                          Score: 0  Moves: 58 ]
+You drop the rod.
+
+> drop wand
+[ Main Entrance                                          Score: 0  Moves: 59 ]
+You drop the wand.
+
+> drop sword
+[ Main Entrance                                          Score: 0  Moves: 60 ]
+You drop the sword.
+
+> drop pistol
+[ Main Entrance                                          Score: 0  Moves: 61 ]
+You drop the pistol.
+
+> w
+[ West End of Entry Chamber                              Score: 0  Moves: 62 ]
+This is the west end of the Entry Chamber.  There is a painting of some unknown count on the north wall, and his eyes look like they are studying you intently.  There is a dark, foreboding hallway to the west.  You decide to walk toward the painting, and after studying it turn around.  You see some words on the wall:
+
+   THOU
+   EVERMORE
+   MONARCH
+   THIS DOOR
+
+> w
+[ Featureless Hall                                       Score: 5  Moves: 63 ]
+You are at the south end of a long and very dark featureless hall.  There is
+an exit to the east.
+   There is a pearl necklace here!
+
+> n
+[ Featureless Hall                                      Score: 15  Moves: 64 ]
+This room is part of a long featureless hall that runs north and south.
+   There is a diamond ring here!
+
+> n
+[ Featureless Hall                                       Score: 5  Moves: 65 ]
+This room is part of a long featureless hall that runs north and south.
+   There are gold cups here!
+
+> n
+[ Featureless Hall                                       Score: 5  Moves: 66 ]
+This room is part of a long featureless hall that runs north and south.
+   There is an emerald pendant here!
+
+> n
+[ Featureless Hall                                       Score: 5  Moves: 67 ]
+This is the north end of a long featureless hallway, which continues south.
+There is a huge mirror covering the east wall.  The north and west walls
+have pictures of an ancient city that looks like Damascus, with a fabulous
+temple to Rimmon in it.
+   There is a gold statue here!
+
+> e
+[ Dungeon                                               Score: 40  Moves: 68 ]
+This is the north end of the dungeon.  The dungeon continues south from here.
+There is a huge mirror covering the west wall.
+   There is a huge ruby here!
+
+> get ruby
+[ Dungeon                                               Score: 40  Moves: 69 ]
+You pick up the huge ruby.
+
+> s
+[ Dungeon                                               Score: 40  Moves: 70 ]
+You are in the dungeon, which continues to the north and south.  It is a
+dank, dusty place.  There is an odd-looking hole, about a quarter of an
+inch in diameter, in the wall.
+   There is a magic sword here!
+
+> s
+[ Dungeon                                               Score: 45  Moves: 71 ]
+You are in the dungeon, which continues to the north and south.  It is a
+dank, dusty place, but certainly secure enough to hold the strongest enemies.
+   There is a small pouch here with a sheaf of bills in it!
+
+> get pouch
+[ Dungeon                                               Score: 45  Moves: 72 ]
+You pick up the money pouch.
+
+> s
+[ Dungeon                                               Score: 55  Moves: 73 ]
+You are in the dungeon, which continues to the north and south.  It is a
+dank, dusty place.
+   There is a treasure chest here, filled with gold and jewels!
+
+> get chest
+[ Dungeon                                               Score: 55  Moves: 74 ]
+You pick up the treasure chest.
+
+> s
+[ Dungeon                                               Score: 60  Moves: 75 ]
+This is the castle dungeon.  Light barely trickles in from a stairway to the
+northwest.  The dungeon continues to the north.
+   There are many coins here!
+
+> get coins
+[ Dungeon                                               Score: 60  Moves: 76 ]
+You pick up the various coins.
+
+> nw
+[ Dungeon Master's Office                               Score: 60  Moves: 77 ]
+This is the Dungeon Master's Office.  A huge, barred iron door to the
+southeast is ajar, where a dark staircase leads downward.  Whips, chains
+and manacles galore are set in racks against the walls, but none of them
+are usable.
+   In the middle of the room is the Dungeon Master's desk.
+   Upon closer inspection, you find that the desk has one drawer.
+
+> n
+[ Courtyard                                             Score: 60  Moves: 78 ]
+You are in the Castle's courtyard.  There is a small door to the south.
+
+> w
+[ Courtyard                                             Score: 60  Moves: 79 ]
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+
+> s
+[ Staircase (Entry Level)                               Score: 60  Moves: 80 ]
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+
+           WARNING
+     Monsters Upstairs!!
+     You had better have
+     all of your weapons!
+
+> s
+[ Main Entrance                                         Score: 60  Moves: 81 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry
+Chamber that stretches off to the east and west.  There is a doorway to the
+north through which you can see stairs.  An enormous crystal chandelier
+hangs suspended above.  Against the south wall of the castle is a huge oaken
+door.  There is some writing on the south wall.
+   There is a brass rod here, with an inscription on its side.
+   There is a wooden wand here, with an inscription on its side.
+   There is a large sword here.
+   There is a white pistol here.
+
+> drop ruby
+[ Main Entrance                                         Score: 60  Moves: 82 ]
+You drop the ruby.
+
+> drop pouch
+[ Main Entrance                                         Score: 60  Moves: 83 ]
+You drop the pouch.
+
+> drop chest
+[ Main Entrance                                         Score: 60  Moves: 84 ]
+You drop the chest.
+
+> drop coins
+[ Main Entrance                                         Score: 60  Moves: 85 ]
+You drop the coins.
+
+> w
+[ West End of Entry Chamber                             Score: 60  Moves: 86 ]
+This is the west end of the Entry Chamber.  There is a painting of some unknown count on the north wall, and his eyes look like they are studying you intently.  There is a dark, foreboding hallway to the west.  You decide to walk toward the painting, and after studying it turn around.  You see some words on the wall:
+
+   THOU
+   EVERMORE
+   MONARCH
+   THIS DOOR
+
+> w
+[ Featureless Hall                                      Score: 65  Moves: 87 ]
+You are at the south end of a long and very dark featureless hall.  There is
+an exit to the east.
+   There is a pearl necklace here!
+
+> get necklace
+[ Featureless Hall                                      Score: 65  Moves: 88 ]
+You pick up the pearl necklace.
+
+> e
+[ West End of Entry Chamber                             Score: 65  Moves: 89 ]
+This is the west end of the Entry Chamber.  There is a painting of some unknown count on the north wall, and his eyes look like they are studying you intently.  There is a dark, foreboding hallway to the west.  You decide to walk toward the painting, and after studying it turn around.  You see some words on the wall:
+
+   THOU
+   EVERMORE
+   MONARCH
+   THIS DOOR
+
+> e
+[ Main Entrance                                         Score: 65  Moves: 90 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry
+Chamber that stretches off to the east and west.  There is a doorway to the
+north through which you can see stairs.  An enormous crystal chandelier
+hangs suspended above.  Against the south wall of the castle is a huge oaken
+door.  There is some writing on the south wall.
+   There is a brass rod here, with an inscription on its side.
+   There is a wooden wand here, with an inscription on its side.
+   There is a large sword here.
+   There is a white pistol here.
+   There are many coins here!
+   There is a treasure chest here, filled with gold and jewels!
+   There is a small pouch here with a sheaf of bills in it!
+   There is a huge ruby here!
+
+> drop necklace
+[ Main Entrance                                         Score: 65  Moves: 91 ]
+You drop the necklace.
+
+> score
+Your score is 65 (out of 1000 possible). You have visited 23 locations (out of 117 in the game)
+
+> n
+[ Staircase (Entry Level)                               Score: 65  Moves: 92 ]
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+
+           WARNING
+     Monsters Upstairs!!
+     You had better have
+     all of your weapons!
+
+> n
+[ Courtyard                                             Score: 65  Moves: 93 ]
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+
+> e
+[ Courtyard                                             Score: 65  Moves: 94 ]
+You are in the Castle's courtyard.  There is a small door to the south.
+
+> s
+[ Dungeon Master's Office                               Score: 65  Moves: 95 ]
+This is the Dungeon Master's Office.  A huge, barred iron door to the
+southeast is ajar, where a dark staircase leads downward.  Whips, chains
+and manacles galore are set in racks against the walls, but none of them
+are usable.
+   In the middle of the room is the Dungeon Master's desk.
+   Upon closer inspection, you find that the desk has one drawer.
+
+> se
+[ Dungeon                                               Score: 65  Moves: 96 ]
+This is the castle dungeon.  Light barely trickles in from a stairway to the northwest.  The dungeon continues to the north.
+
+> n
+[ Dungeon                                               Score: 65  Moves: 97 ]
+You are in the dungeon, which continues to the north and south.  It is a dank, dusty place.
+
+> n
+[ Dungeon                                               Score: 65  Moves: 98 ]
+You are in the dungeon, which continues to the north and south.  It is a dank, dusty place, but certainly secure enough to hold the strongest enemies.
+
+> n
+[ Dungeon                                               Score: 65  Moves: 99 ]
+You are in the dungeon, which continues to the north and south.  It is a
+dank, dusty place.  There is an odd-looking hole, about a quarter of an
+inch in diameter, in the wall.
+   There is a magic sword here!
+
+> get magic sword
+[ Dungeon                                              Score: 65  Moves: 100 ]
+You pick up the magic sword.
+
+> n
+[ Dungeon                                              Score: 65  Moves: 101 ]
+This is the north end of the dungeon.  The dungeon continues south from here. There is a huge mirror covering the west wall.
+
+> w
+[ Featureless Hall                                     Score: 70  Moves: 102 ]
+This is the north end of a long featureless hallway, which continues south.
+There is a huge mirror covering the east wall.  The north and west walls
+have pictures of an ancient city that looks like Damascus, with a fabulous
+temple to Rimmon in it.
+   There is a gold statue here!
+
+> s
+[ Featureless Hall                                     Score: 70  Moves: 103 ]
+This room is part of a long featureless hall that runs north and south.
+   There is an emerald pendant here!
+
+> s
+[ Featureless Hall                                     Score: 70  Moves: 104 ]
+This room is part of a long featureless hall that runs north and south.
+   There are gold cups here!
+
+> s
+[ Featureless Hall                                     Score: 80  Moves: 105 ]
+This room is part of a long featureless hall that runs north and south.
+   There is a diamond ring here!
+
+> s
+[ Featureless Hall                                     Score: 65  Moves: 106 ]
+You are at the south end of a long and very dark featureless hall.  There is an exit to the east.
+
+> e
+[ West End of Entry Chamber                            Score: 65  Moves: 107 ]
+This is the west end of the Entry Chamber.  There is a painting of some unknown count on the north wall, and his eyes look like they are studying you intently.  There is a dark, foreboding hallway to the west.  You decide to walk toward the painting, and after studying it turn around.  You see some words on the wall:
+
+   THOU
+   EVERMORE
+   MONARCH
+   THIS DOOR
+
+> e
+[ Main Entrance                                        Score: 65  Moves: 108 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry
+Chamber that stretches off to the east and west.  There is a doorway to the
+north through which you can see stairs.  An enormous crystal chandelier
+hangs suspended above.  Against the south wall of the castle is a huge oaken
+door.  There is some writing on the south wall.
+   There is a brass rod here, with an inscription on its side.
+   There is a wooden wand here, with an inscription on its side.
+   There is a large sword here.
+   There is a white pistol here.
+   There is a pearl necklace here!
+   There are many coins here!
+   There is a treasure chest here, filled with gold and jewels!
+   There is a small pouch here with a sheaf of bills in it!
+   There is a huge ruby here!
+
+> get pouch
+[ Main Entrance                                        Score: 65  Moves: 109 ]
+You pick up the money pouch.
+
+> n
+[ Staircase (Entry Level)                              Score: 65  Moves: 110 ]
 A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
 
            WARNING
@@ -116,23 +660,346 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
      all of your weapons!
 
 > u
-[ Staircase (Level II)                                  Score: 50  Moves: 14 ]
+[ Staircase (Level II)                                 Score: 65  Moves: 111 ]
 A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
 
-> e
-[ Art Chamber                                           Score: 65  Moves: 15 ]
-This is the art chamber, with several paintings here.  You look at the
-portraits and are suddenly taken aback when you see yourself!  But that is not
-a painting, it is a floor-to-ceiling mirror covering part of the east wall.
-   There is a valuable mural here!
-   There is a red Manticore here, growling and shooting quills at you!
+> u
+[ Staircase (Level II)                                 Score: 60  Moves: 112 ]
+You sense that there is someone behind you.  You spin around, only to see a gorgeous woman in a tight black outfit racing off with your treasures.  She is much too fast for you, and she is out of sight before you can do anything.
 
-> get mural
-[ Art Chamber                                           Score: 65  Moves: 16 ]
-You pick up the valuable mural.
+> d
+[ Staircase (Entry Level)                              Score: 60  Moves: 113 ]
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+
+           WARNING
+     Monsters Upstairs!!
+     You had better have
+     all of your weapons!
+
+> d
+[ Staircase (Entry Level)                              Score: 60  Moves: 114 ]
+You can't go that way.
+
+> s
+[ Main Entrance                                        Score: 60  Moves: 115 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry
+Chamber that stretches off to the east and west.  There is a doorway to the
+north through which you can see stairs.  An enormous crystal chandelier
+hangs suspended above.  Against the south wall of the castle is a huge oaken
+door.  There is some writing on the south wall.
+   There is a brass rod here, with an inscription on its side.
+   There is a wooden wand here, with an inscription on its side.
+   There is a large sword here.
+   There is a white pistol here.
+   There is a pearl necklace here!
+   There are many coins here!
+   There is a treasure chest here, filled with gold and jewels!
+   There is a huge ruby here!
+
+> get coins
+[ Main Entrance                                        Score: 60  Moves: 116 ]
+You pick up the various coins.
+
+> n
+[ Staircase (Entry Level)                              Score: 60  Moves: 117 ]
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+
+           WARNING
+     Monsters Upstairs!!
+     You had better have
+     all of your weapons!
+
+> wait
+[ Staircase (Entry Level)                              Score: 60  Moves: 118 ]
+Time passes...
+
+> wait
+[ Staircase (Entry Level)                              Score: 60  Moves: 119 ]
+Time passes...
+
+> wait
+[ Staircase (Entry Level)                              Score: 60  Moves: 120 ]
+Time passes...
+
+> wait
+[ Staircase (Entry Level)                              Score: 55  Moves: 121 ]
+Out from the shadows, a beautiful woman in a tight black outfit jumps in front of you, holding up a huge, glowing moonstone!  You cannot take your eyes off the moonstone, and you find that you cannot move no matter how hard you try. The Thief walks closer to you, with moonstone in hand, while her other hand searches your pockets and methodically relieves you of your valuables.  After convincing herself that you have nothing else of value hidden in your robe, she caresses your face, smiling at your pitiful condition.  Then she runs away in an instant.  You feel you can move again, but it is too late to do anything about your valuables.
+
+> s
+[ Main Entrance                                        Score: 55  Moves: 122 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry
+Chamber that stretches off to the east and west.  There is a doorway to the
+north through which you can see stairs.  An enormous crystal chandelier
+hangs suspended above.  Against the south wall of the castle is a huge oaken
+door.  There is some writing on the south wall.
+   There is a brass rod here, with an inscription on its side.
+   There is a wooden wand here, with an inscription on its side.
+   There is a large sword here.
+   There is a white pistol here.
+   There is a pearl necklace here!
+   There is a treasure chest here, filled with gold and jewels!
+   There is a huge ruby here!
+
+> get chest
+[ Main Entrance                                        Score: 55  Moves: 123 ]
+You pick up the treasure chest.
+
+> n
+[ Staircase (Entry Level)                              Score: 55  Moves: 124 ]
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+
+           WARNING
+     Monsters Upstairs!!
+     You had better have
+     all of your weapons!
+
+> u
+[ Staircase (Level II)                                 Score: 55  Moves: 125 ]
+A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
+
+> u
+[ Staircase (Level III)                                Score: 55  Moves: 126 ]
+A huge spiral staircase here seems to ascend and descend endlessly.  There are doorways to the east, southwest, and south.
+
+> e
+[ Playroom                                             Score: 55  Moves: 127 ]
+This is the playroom.  One wall of the room is literally covered with a pile
+of colorful toys and stuffed animals.  There is a staircase to the west and
+doorways to the east and south.
+   There is an amphisbaena here, coiled and ready to strike (from both ends)!
+
+> move toys
+[ Thief's Hideout                                      Score: 55  Moves: 128 ]
+As you move the toys, you discover a small hole in the north wall that is big enough for you to fit through.  You crawl through the hole...
+
+This is the Thief's Hideout.  There is a candle on a nearby dresser, and its
+light barely illuminates the room.  There are a number of metal objects,
+embedded in the walls, that look like Ninja stars.  There is a hole in the
+wall to the south.
+   There is a bed here that seems too luxurious for this room!
+   The Thief is here, calmly watching you and waiting for her chance to attack!
+
+> give chest to thief
+[ Thief's Hideout                                      Score: 65  Moves: 129 ]
+The Thief eyes you warily, not quite believing that you want to give her something that valuable.  As you keep holding the Chest out to her, however, tears begin to well up in her eyes.
+
+"Nobody was ever that nice to me before," she sobs as she buries her head in your chest.  After a few moments she looks up at you.  "I'm not going to steal from you again," she says.  "I respect you.  So let's be friends.  Call me Chanel."  She takes your face in her hands and kisses you.  "I'm going to go now, but I'm going to see you again."  With that, she runs out of the room.
+
+> lie on bed
+[ Thief's Hideout                                     Score: 105  Moves: 130 ]
+As you recline on the bed, you notice that there is something hard under the covers!  Quickly you whip off the bedspread, and you see something fall to the floor.
+
+This is the Thief's Hideout.  There is a candle on a nearby dresser, and its
+light barely illuminates the room.  There are a number of metal objects,
+embedded in the walls, that look like Ninja stars.  There is a hole in the
+wall to the south. There is a bed here that seems too luxurious for this room,
+but the bedspread has been hastily removed from it and it looks pretty messy.
+   There are many coins here!
+   There is a treasure chest here, filled with gold and jewels!
+   There is a small pouch here with a sheaf of bills in it!
+   There is a huge, glowing moonstone here! (Providing light)
+
+> get coins
+[ Thief's Hideout                                     Score: 105  Moves: 131 ]
+You pick up the various coins.
+
+> get chest
+[ Thief's Hideout                                     Score: 105  Moves: 132 ]
+You pick up the treasure chest.
+
+> get pouch
+[ Thief's Hideout                                     Score: 105  Moves: 133 ]
+You pick up the money pouch.
+
+> get moonstone
+[ Thief's Hideout                                     Score: 105  Moves: 134 ]
+You pick up the huge moonstone.
+
+> s
+[ Playroom                                            Score: 105  Moves: 135 ]
+This is the playroom.  One wall of the room is literally covered with a pile
+of colorful toys and stuffed animals.  There is a staircase to the west and
+doorways to the east and south.
+   There is an amphisbaena here, coiled and ready to strike (from both ends)!
+
+> attack amphisbaena with magic sword
+[ Playroom                                            Score: 105  Moves: 136 ]
+You kill the amphisbaena; it vanishes in a cloud of red smoke.
+
+> w
+[ Staircase (Level III)                               Score: 105  Moves: 137 ]
+A huge spiral staircase here seems to ascend and descend endlessly.  There are doorways to the east, southwest, and south.
+
+> d
+[ Staircase (Level II)                                Score: 105  Moves: 138 ]
+A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
+
+> d
+[ Staircase (Entry Level)                             Score: 105  Moves: 139 ]
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+
+           WARNING
+     Monsters Upstairs!!
+     You had better have
+     all of your weapons!
+
+> s
+[ Main Entrance                                       Score: 105  Moves: 140 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry
+Chamber that stretches off to the east and west.  There is a doorway to the
+north through which you can see stairs.  An enormous crystal chandelier
+hangs suspended above.  Against the south wall of the castle is a huge oaken
+door.  There is some writing on the south wall.
+   There is a brass rod here, with an inscription on its side.
+   There is a wooden wand here, with an inscription on its side.
+   There is a large sword here.
+   There is a white pistol here.
+   There is a pearl necklace here!
+   There is a huge ruby here!
+
+> drop coins
+[ Main Entrance                                       Score: 105  Moves: 141 ]
+You drop the coins.
+
+> drop chest
+[ Main Entrance                                       Score: 105  Moves: 142 ]
+You drop the chest.
+
+> drop pouch
+[ Main Entrance                                       Score: 105  Moves: 143 ]
+You drop the pouch.
+
+> drop moonstone
+[ Main Entrance                                       Score: 105  Moves: 144 ]
+You drop the moonstone.
+
+> w
+[ West End of Entry Chamber                           Score: 105  Moves: 145 ]
+This is the west end of the Entry Chamber.  There is a painting of some unknown count on the north wall, and his eyes look like they are studying you intently.  There is a dark, foreboding hallway to the west.  You decide to walk toward the painting, and after studying it turn around.  You see some words on the wall:
+
+   THOU
+   EVERMORE
+   MONARCH
+   THIS DOOR
+
+> w
+[ Featureless Hall                                    Score: 105  Moves: 146 ]
+You are at the south end of a long and very dark featureless hall.  There is an exit to the east.
+
+> n
+[ Featureless Hall                                    Score: 120  Moves: 147 ]
+This room is part of a long featureless hall that runs north and south.
+   There is a diamond ring here!
+
+> n
+[ Featureless Hall                                    Score: 110  Moves: 148 ]
+This room is part of a long featureless hall that runs north and south.
+   There are gold cups here!
+
+> get cups
+[ Featureless Hall                                    Score: 110  Moves: 149 ]
+You pick up the gold cups.
+
+> s
+[ Featureless Hall                                    Score: 125  Moves: 150 ]
+This room is part of a long featureless hall that runs north and south.
+   There is a diamond ring here!
+
+> s
+[ Featureless Hall                                    Score: 110  Moves: 151 ]
+You are at the south end of a long and very dark featureless hall.  There is an exit to the east.
+
+> e
+[ West End of Entry Chamber                           Score: 110  Moves: 152 ]
+This is the west end of the Entry Chamber.  There is a painting of some unknown count on the north wall, and his eyes look like they are studying you intently.  There is a dark, foreboding hallway to the west.  You decide to walk toward the painting, and after studying it turn around.  You see some words on the wall:
+
+   THOU
+   EVERMORE
+   MONARCH
+   THIS DOOR
+
+> e
+[ Main Entrance                                       Score: 110  Moves: 153 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry
+Chamber that stretches off to the east and west.  There is a doorway to the
+north through which you can see stairs.  An enormous crystal chandelier
+hangs suspended above.  Against the south wall of the castle is a huge oaken
+door.  There is some writing on the south wall.
+   There is a brass rod here, with an inscription on its side.
+   There is a wooden wand here, with an inscription on its side.
+   There is a large sword here.
+   There is a white pistol here.
+   There is a pearl necklace here!
+   There are many coins here!
+   There is a treasure chest here, filled with gold and jewels!
+   There is a small pouch here with a sheaf of bills in it!
+   There is a huge ruby here!
+   There is a huge, glowing moonstone here! (Providing light)
+
+> drop cups
+[ Main Entrance                                       Score: 110  Moves: 154 ]
+You drop the cups.
+
+> w
+[ West End of Entry Chamber                           Score: 110  Moves: 155 ]
+This is the west end of the Entry Chamber.  There is a painting of some unknown count on the north wall, and his eyes look like they are studying you intently.  There is a dark, foreboding hallway to the west.  You decide to walk toward the painting, and after studying it turn around.  You see some words on the wall:
+
+   THOU
+   EVERMORE
+   MONARCH
+   THIS DOOR
+
+> w
+[ Featureless Hall                                    Score: 110  Moves: 156 ]
+You are at the south end of a long and very dark featureless hall.  There is an exit to the east.
+
+> n
+[ Featureless Hall                                    Score: 125  Moves: 157 ]
+This room is part of a long featureless hall that runs north and south.
+   There is a diamond ring here!
+
+> get ring
+[ Featureless Hall                                    Score: 125  Moves: 158 ]
+You pick up the diamond ring.
+
+> s
+[ Featureless Hall                                    Score: 125  Moves: 159 ]
+You are at the south end of a long and very dark featureless hall.  There is an exit to the east.
+
+> e
+[ West End of Entry Chamber                           Score: 125  Moves: 160 ]
+This is the west end of the Entry Chamber.  There is a painting of some unknown count on the north wall, and his eyes look like they are studying you intently.  There is a dark, foreboding hallway to the west.  You decide to walk toward the painting, and after studying it turn around.  You see some words on the wall:
+
+   THOU
+   EVERMORE
+   MONARCH
+   THIS DOOR
+
+> e
+[ Main Entrance                                       Score: 125  Moves: 161 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry
+Chamber that stretches off to the east and west.  There is a doorway to the
+north through which you can see stairs.  An enormous crystal chandelier
+hangs suspended above.  Against the south wall of the castle is a huge oaken
+door.  There is some writing on the south wall.
+   There is a brass rod here, with an inscription on its side.
+   There is a wooden wand here, with an inscription on its side.
+   There is a large sword here.
+   There is a white pistol here.
+   There is a pearl necklace here!
+   There are gold cups here!
+   There are many coins here!
+   There is a treasure chest here, filled with gold and jewels!
+   There is a small pouch here with a sheaf of bills in it!
+   There is a huge ruby here!
+   There is a huge, glowing moonstone here! (Providing light)
+
+> drop ring
+[ Main Entrance                                       Score: 125  Moves: 162 ]
+You drop the ring.
 
 > score
-Your score is 65 (out of 1000 possible). You have visited 7 locations (out of 117 in the game)
+Your score is 125 (out of 1000 possible). You have visited 28 locations (out of 117 in the game)
 
 > 
 <end of input>

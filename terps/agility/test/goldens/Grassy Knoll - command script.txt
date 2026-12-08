@@ -1,27 +1,31 @@
+# Grassy Knoll: theater + jail ending with Dana; adds the hankerchief and asking Dana her name (710/715).
 
 
 e
 get quarter
 w
 n
-n
+e
+get hankerchief
 w
 n
-n
-ne
-sw
-s
-s
-e
 e
 get camera
 w
 w
+n
+n
+ne
+sw
+s
+s
 push camera
 sw
 sw
+ask name
+s
 ne
-ne
+n
 ne
 get on bus
 se

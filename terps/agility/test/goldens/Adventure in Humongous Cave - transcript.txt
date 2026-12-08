@@ -336,14 +336,84 @@ down to an east-west passage.
 [ Low N-S passage                                       Score: 40  Moves: 42 ]
 You are now carrying the silver bars.
 
+> s
+[ Hall of Mt. King                                      Score: 40  Moves: 43 ]
+
+Hall of Mt. King
+You are in the hall of the mountain king, with passages off in all directions.
+   A cheerful little bird is sitting here singing.
+
+> s
+[ Vaulted ceiling room                                  Score: 40  Moves: 44 ]
+
+Vaulted ceiling room
+You are in a room with a high, vaulted ceiling.  A tunnel leads upwards and to
+the north.  Also, there is a walk-in safe to the north.
+   A massive walk-in safe takes up one entire wall.  It is tightly closed.
+
 > n
-[ "Y2"                                                  Score: 40  Moves: 43 ]
+[ Hall of Mt. King                                      Score: 40  Moves: 45 ]
+
+Hall of Mt. King
+You are in the hall of the mountain king, with passages off in all directions.
+   A cheerful little bird is sitting here singing.
+
+> w
+[ West side chamber                                     Score: 55  Moves: 46 ]
+
+West side chamber
+You are in the west side chamber of the hall of the mountain king.  A passage
+continues to the west.
+   There are many rare coins here!
+
+> get coins
+[ West side chamber                                     Score: 55  Moves: 47 ]
+You are now carrying the rare coins.
+
+> z
+[z -> wait]
+[ West side chamber                                     Score: 55  Moves: 48 ]
+Time passes...
+
+> throw axe at dwarf
+[ West side chamber                                     Score: 55  Moves: 49 ]
+There is a threatening little dwarf in the room with you!
+
+A sharp, nasty knife is thrown at you!
+
+The knife just misses you by inches!
+
+You killed a little Dwarf.  The body vanished in a cloud of greasy black smoke.
+
+> get axe
+[ West side chamber                                     Score: 55  Moves: 50 ]
+You are now carrying the dwarf's axe.
+
+> e
+[ Hall of Mt. King                                      Score: 55  Moves: 51 ]
+
+Hall of Mt. King
+You are in the hall of the mountain king, with passages off in all directions.
+   A cheerful little bird is sitting here singing.
+
+> n
+[ Low N-S passage                                       Score: 55  Moves: 52 ]
+Suddenly, the ground quivers underfoot; a dull rumbling sound resounds from the rock around you, and in the distance you can hear the crash of falling rock.  The earth tremor subsides after a few seconds without causing any major damage.
+
+Low N-S passage
+You are in a low north-south passage at a hole in the floor.  The hole goes down to an east-west passage.
+
+> n
+[ "Y2"                                                  Score: 55  Moves: 53 ]
+There are faint rustling noises from the darkness behind you.
+
+As you turn toward the noise, the beam of your lamp falls across a bearded pirate.  He is carrying a large chest.  "Shiver me timbers!"  he cries, "I've been spotted!  I'd best hide meself off to the maze and hide me chest!"  With that, he vanished into the gloom.
 
 "Y2"
 You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
 
 > plugh
-[ Inside building                                       Score: 40  Moves: 44 ]
+[ Inside building                                       Score: 55  Moves: 54 ]
         >>Foof!<<
 
 Inside building
@@ -361,29 +431,401 @@ steel safe has been installed into the brick wall on the east wall.
    There is cloak made from a heavy metallic fabric here.
 
 > drop silver
-[ Inside building                                       Score: 40  Moves: 45 ]
+[ Inside building                                       Score: 55  Moves: 55 ]
 As you drop the treasure, a voice booms out: "Well done!  You have collected 1 treasure(s) so far out of a total of 37."
 
 As the silver hits the floor, it disappears in a puff of blue smoke!
 
 > drop nugget
-[ Inside building                                       Score: 40  Moves: 46 ]
+[ Inside building                                       Score: 55  Moves: 56 ]
 As you drop the treasure, a voice booms out: "Well done!  You have collected 2 treasure(s) so far out of a total of 37."
 
 As the nugget hits the floor, it disappears in a puff of blue smoke!
 
-> get bottle
-[ Inside building                                       Score: 40  Moves: 47 ]
-You are now carrying the water bottle.
+> drop coins
+[ Inside building                                       Score: 55  Moves: 57 ]
+As you drop the treasure, a voice booms out: "Well done!  You have collected 3 treasure(s) so far out of a total of 37."
 
-> get food
-[ Inside building                                       Score: 40  Moves: 48 ]
-You are now carrying the tasty food.
+As the coins hits the floor, it disappears in a puff of blue smoke!
+
+> plugh
+[ "Y2"                                                  Score: 55  Moves: 58 ]
+        >>Foof!<<
+
+"Y2"
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
+
+> plover
+[ Plover room                                           Score: 70  Moves: 59 ]
+        >>Foof!<<
+
+Plover room
+You're in a small chamber lit by an eerie green light.  An extremely narrow
+tunnel exits to the west.  A dark corridor leads northeast.
+   There is an emerald here the size of a plover's egg!
+
+> ne
+[ Dark-room                                             Score: 70  Moves: 60 ]
+
+Dark-room
+You're in the dark-room.  A corridor leading south is the only exit.
+   There is a massive stone tablet imbedded in the wall.
+   There is a platinum pyramid here, 8 inches on a side!
+
+> get pyramid
+[ Dark-room                                             Score: 70  Moves: 61 ]
+You are now carrying the platinum pyramid.
+
+> s
+[ Plover room                                           Score: 85  Moves: 62 ]
+
+Plover room
+You're in a small chamber lit by an eerie green light.  An extremely narrow
+tunnel exits to the west.  A dark corridor leads northeast.
+   There is an emerald here the size of a plover's egg!
+
+> plover
+[ "Y2"                                                  Score: 70  Moves: 63 ]
+        >>Foof!<<
+
+"Y2"
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
+
+> s
+[ Low N-S passage                                       Score: 70  Moves: 64 ]
+A hollow voice says "Plugh".
+
+Low N-S passage
+You are in a low north-south passage at a hole in the floor.  The hole goes down to an east-west passage.
+
+> s
+[ Hall of Mt. King                                      Score: 70  Moves: 65 ]
+
+Hall of Mt. King
+You are in the hall of the mountain king, with passages off in all directions.
+   A cheerful little bird is sitting here singing.
+
+> sw
+[ Secret E-W canyon                                     Score: 70  Moves: 66 ]
+
+Secret E-W canyon
+You are in a secret canyon which here runs east-west.  It crosses over a very tight canyon 15 feet below.  If you go down you may not be able to get back up.
+
+> w
+[ Secret canyon                                         Score: 85  Moves: 67 ]
+
+Secret canyon
+You are in a secret canyon which exits to the north and east.
+   There is a Persian rug spread out on the floor!
+   A huge green fierce dragon bars the way!
+   The dragon is sprawled out on a Persian rug!!
+
+> kill dragon
+With what? Your bare hands?
+
+Yes or no?  y
+[ Secret canyon                                         Score: 95  Moves: 68 ]
+Congratulations!  You have just vanquished a dragon with your bare hands! (Unbelievable, Isn't it?)
+
+> get rug
+[ Secret canyon                                         Score: 95  Moves: 69 ]
+From the darkness nearby comes the sound of shuffling feet.  As you turn toward the sound, a nine-foot cyclops ambles into the light of your lamp. The cyclops is dressed in a three-piece suit of worsted wool, and is wearing a black silk top-hat and cowboy boots and is carrying an ebony walking-stick. It catches sight of you and stops, seeming frozen in its tracks, with its bloodshot eye bulging in amazement and its fang-filled jaw drooping with shock.  After staring at you in incredulous disbelief for a few moments, it reaches into the pocket of its vest and pulls out a small plastic bag filled with a leafy green substance, and examines it carefully.  "It must be worth eighty pazools an ounce after all" mumbles the cyclops, who casts one final look at you, shudders, and staggers away out of sight.
+
+You are now carrying the persian rug.
+
+> e
+[ Secret E-W canyon                                     Score: 95  Moves: 70 ]
+There are faint rustling noises from the darkness behind you.
+
+Secret E-W canyon
+You are in a secret canyon which here runs east-west.  It crosses over a very tight canyon 15 feet below.  If you go down you may not be able to get back up.
+
+> e
+[ Hall of Mt. King                                      Score: 95  Moves: 71 ]
+There are faint rustling noises from the darkness behind you.
+
+Hall of Mt. King
+You are in the hall of the mountain king, with passages off in all directions.
+   A cheerful little bird is sitting here singing.
+
+> n
+[ Low N-S passage                                       Score: 95  Moves: 72 ]
+
+Low N-S passage
+You are in a low north-south passage at a hole in the floor.  The hole goes down to an east-west passage.
+
+> n
+[ "Y2"                                                  Score: 95  Moves: 73 ]
+
+"Y2"
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
+
+> plugh
+[ Inside building                                       Score: 95  Moves: 74 ]
+        >>Foof!<<
+
+Inside building
+You are inside a small building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
+of the pipes.  There is a doorway in the middle of the north wall.  A huge
+steel safe has been installed into the brick wall on the east wall.
+   The safe door is closed.
+   A large grandfather clock stands against the wall.
+   There are some old, ugly, dirty tennis shoes here.
+   A Boy-Scout compass is lying nearby.
+   There is tasty food here.
+   There is a small bottle of water here.
+   There is cloak made from a heavy metallic fabric here.
+
+> drop pyramid
+[ Inside building                                       Score: 95  Moves: 75 ]
+As you drop the treasure, a voice booms out: "Well done!  You have collected 4 treasure(s) so far out of a total of 37."
+
+As the pyramid hits the floor, it disappears in a puff of blue smoke!
+
+> drop rug
+[ Inside building                                       Score: 95  Moves: 76 ]
+As you drop the treasure, a voice booms out: "Well done!  You have collected 5 treasure(s) so far out of a total of 37."
+
+As the rug hits the floor, it disappears in a puff of blue smoke!
+
+> plugh
+[ "Y2"                                                  Score: 95  Moves: 77 ]
+        >>Foof!<<
+
+"Y2"
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
+
+> s
+[ Low N-S passage                                       Score: 95  Moves: 78 ]
+A hollow voice says "Plugh".
+
+A hollow voice says "Plover".
+
+Low N-S passage
+You are in a low north-south passage at a hole in the floor.  The hole goes down to an east-west passage.
+
+> throw axe at dwarf
+[ Low N-S passage                                       Score: 95  Moves: 79 ]
+There is a threatening little dwarf in the room with you!
+
+You attack a little dwarf, but he dodges out of the way. It misses!
+
+Low N-S passage
+You are in a low north-south passage at a hole in the floor.  The hole goes
+down to an east-west passage.
+   There is a little axe here.
+   There is a threatening little dwarf in the room with you!
+
+> get axe
+[ Low N-S passage                                       Score: 95  Moves: 80 ]
+You are now carrying the dwarf's axe.
+
+> throw axe at dwarf
+[ Low N-S passage                                       Score: 95  Moves: 81 ]
+You attack a little dwarf, but he dodges out of the way. It misses!
+
+Low N-S passage
+You are in a low north-south passage at a hole in the floor.  The hole goes
+down to an east-west passage.
+   There is a little axe here.
+   There is a threatening little dwarf in the room with you!
+
+> get axe
+[ Low N-S passage                                       Score: 95  Moves: 82 ]
+A sharp, nasty knife is thrown at you!
+
+The knife just misses you by inches!
+
+You are now carrying the dwarf's axe.
+
+> throw axe at dwarf
+[ Low N-S passage                                       Score: 95  Moves: 83 ]
+You killed a little Dwarf.  The body vanished in a cloud of greasy black smoke.
+
+> get axe
+[ Low N-S passage                                       Score: 95  Moves: 84 ]
+Suddenly, the ground quivers underfoot; a dull rumbling sound resounds from the rock around you, and in the distance you can hear the crash of falling rock.  The earth tremor subsides after a few seconds without causing any major damage.
+
+You are now carrying the dwarf's axe.
+
+> s
+[ Hall of Mt. King                                      Score: 95  Moves: 85 ]
+
+Hall of Mt. King
+You are in the hall of the mountain king, with passages off in all directions.
+   A cheerful little bird is sitting here singing.
+
+> e
+[ Hall of mists                                         Score: 95  Moves: 86 ]
+
+Hall of mists
+You are at one end of a vast hall stretching forward out of sight to the west,
+filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide
+staircase runs downward into the darkness; a chill wind blows up from below.
+There are small passages to the north and south, and a small crack leads east.
+   Rough stone steps lead up to the dome.
+
+> w
+[ East bank of fissure                                  Score: 95  Moves: 87 ]
+
+East bank of fissure
+You are on the east bank of a fissure slicing clear across the hall.  The mist
+is quite thick here, and the fissure is too wide to jump.
+   You see a book entitled "Adventure Guidebook".
+   A crystal bridge now spans the fissure.
+
+> w
+[ West side of fissure                                  Score: 95  Moves: 88 ]
+
+West side of fissure
+You are on the west side of the fissure in the hall of mists.
+   A crystal bridge spans the fissure.
+
+> w
+[ W end - hall of mists                                 Score: 95  Moves: 89 ]
+
+W end - hall of mists
+You are at the west end of hall of mists.  A low wide crawl continues west and another goes north.  To the south is a little passage 6 feet off the floor.
+
+> s
+[ Twisty little passage                                 Score: 95  Moves: 90 ]
+
+Twisty little passage
+You are in a maze of twisty little passages, all alike.
+
+> w
+[ Twisty little passage                                 Score: 95  Moves: 91 ]
+
+Twisty little passage
+You are in a maze of twisty little passages, all alike.
+
+> e
+[ Pirate's Den                                         Score: 125  Moves: 92 ]
+
+Pirate's Den
+You are in the Pirate's den.  It is very messy and smells awful.  There is a
+black Jolly Rodger flag hanging from the ceiling -- too high to reach.  There
+are exits leading east, west, south, north, up and down.
+   There are several diamonds here!
+   The pirate's treasure chest is here!
+
+> get chest
+[ Pirate's Den                                         Score: 125  Moves: 93 ]
+You are now carrying the treasure chest.
+
+> z
+[z -> wait]
+[ Pirate's Den                                         Score: 125  Moves: 94 ]
+Time passes...
+
+> get diamonds
+[ Pirate's Den                                         Score: 125  Moves: 95 ]
+You are now carrying the several diamonds.
+
+> w
+[ Twisty little passage                                Score: 125  Moves: 96 ]
+There is a rumbling sound deep within the earth.
+
+Twisty little passage
+You are in a maze of twisty little passages, all alike.
+
+> n
+[ Twisty little passage                                Score: 125  Moves: 97 ]
+
+Twisty little passage
+You are in a maze of twisty little passages, all alike.
+
+> n
+[ W end - hall of mists                                Score: 125  Moves: 98 ]
+
+W end - hall of mists
+You are at the west end of hall of mists.  A low wide crawl continues west and another goes north.  To the south is a little passage 6 feet off the floor.
+
+> e
+[ West side of fissure                                 Score: 125  Moves: 99 ]
+
+West side of fissure
+You are on the west side of the fissure in the hall of mists.
+   A crystal bridge spans the fissure.
+
+> e
+[ East bank of fissure                                Score: 125  Moves: 100 ]
+
+East bank of fissure
+You are on the east bank of a fissure slicing clear across the hall.  The mist
+is quite thick here, and the fissure is too wide to jump.
+   You see a book entitled "Adventure Guidebook".
+   A crystal bridge now spans the fissure.
+
+> e
+[ Hall of mists                                       Score: 125  Moves: 101 ]
+
+Hall of mists
+You are at one end of a vast hall stretching forward out of sight to the west,
+filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide
+staircase runs downward into the darkness; a chill wind blows up from below.
+There are small passages to the north and south, and a small crack leads east.
+   Rough stone steps lead up to the dome.
+
+> n
+[ Hall of Mt. King                                    Score: 125  Moves: 102 ]
+
+Hall of Mt. King
+You are in the hall of the mountain king, with passages off in all directions.
+   A cheerful little bird is sitting here singing.
+
+> n
+[ Low N-S passage                                     Score: 125  Moves: 103 ]
+
+Low N-S passage
+You are in a low north-south passage at a hole in the floor.  The hole goes down to an east-west passage.
+
+> n
+[ "Y2"                                                Score: 125  Moves: 104 ]
+
+"Y2"
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
+
+> plugh
+[ Inside building                                     Score: 125  Moves: 105 ]
+A hollow voice says "Plover".
+
+        >>Foof!<<
+
+Inside building
+You are inside a small building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
+of the pipes.  There is a doorway in the middle of the north wall.  A huge
+steel safe has been installed into the brick wall on the east wall.
+   The safe door is closed.
+   A large grandfather clock stands against the wall.
+   There are some old, ugly, dirty tennis shoes here.
+   A Boy-Scout compass is lying nearby.
+   There is tasty food here.
+   There is a small bottle of water here.
+   There is cloak made from a heavy metallic fabric here.
+
+> drop chest
+[ Inside building                                     Score: 125  Moves: 106 ]
+As you drop the treasure, a voice booms out: "Well done!  You have collected 6 treasure(s) so far out of a total of 37."
+
+As the chest hits the floor, it disappears in a puff of blue smoke!
+
+> drop diamonds
+[ Inside building                                     Score: 125  Moves: 107 ]
+As you drop the treasure, a voice booms out: "Well done!  You have collected 7 treasure(s) so far out of a total of 37."
+
+As the diamonds hits the floor, it disappears in a puff of blue smoke!
 
 > score
-You are obviously a rank amateur.  Better luck next time.
+Your score qualifies you as a novice-class adventurer.
 
-Your score is 40 (out of 1000 possible). You have visited 15 locations (out of 298 in the game)
+Your score is 125 (out of 1000 possible). You have visited 24 locations (out of 298 in the game)
 
 > 
 <end of input>

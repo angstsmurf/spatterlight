@@ -1,3 +1,7 @@
+# Dragons in Chocolate Land: every PlusScore in the game is collected (xyzzy at Strange
+# Magic so the dragonet frees you from the licorice web, chocolate for dragonet and
+# Eclipse, sandcastle). The game is unfinished: no WinGame, Council Room unreachable;
+# Eclipse's 50 presence points are lost once she flies you to the Glass Forest.
 # --- Dragons in Chocolate Land: part 1 (cave, cove, ocean, dark passage)
 x
 get glowstone
@@ -68,8 +72,14 @@ e
 e
 e
 n
+e
+xyzzy
+w
 n
 n
+get chocolate
+give chocolate to dragonet
+get chocolate
 climb cliff
 e
 n
@@ -86,6 +96,8 @@ tell eclipse
 ask eclipse about dragonet
 ask eclipse about scale
 ask eclipse about kokoleka
+give chocolate to eclipse
+1
 ask eclipse about council
 yes
 d
@@ -95,6 +107,7 @@ s
 s
 s
 s
+build sandcastle
 s
 s
 s
@@ -165,4 +178,3 @@ e
 n
 nw
 put pendant on altar
-ask eclipse about council

@@ -110,9 +110,832 @@ prevent passage anyway except up.
 [ Beneath Pulpit                                        Score: 15  Moves: 11 ]
 You pick up the silver cross.
 
+> u
+[ Pulpit                                                Score: 15  Moves: 12 ]
+You are standing behind a pulpit.  You have a feeling of power from this viewpoint as you look out over the church.  From here you can exit back into the aisle.
+
+   There is a narrow shaft here, leading down under the pulpit.
+
+> out
+[ Small Church                                          Score: 15  Moves: 13 ]
+The floor boards creak as you enter this small chapel.  Dust covers the floor and pews but you noticed that the center aisle has less dust than the rest of the floor.  Toward the front center of the room is a massive teakwood pulpit.  At the west end of the church is an exit leading back out to the street.
+
+> w
+[ South Main Street                                     Score: 15  Moves: 14 ]
+You are on the main street of Tamoret.  To the north you see an intersection
+with another street and to the south the street continues.  West of you,
+you see a small shop with a sign next to the door identifying it as a
+clothing store.  East of you, you see what looks like it once might
+have been a small church.
+   You see a merchant dressed in a business suit here.
+
+> n
+[ Intersection                                          Score: 15  Moves: 15 ]
+The merchant sighs loudly and shakes his head in dispair.
+
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> n
+[ North Main Street                                     Score: 15  Moves: 16 ]
+You are on the main street of Tamoret.  To the north the street continues and to the south you see an intersection with another street.  West you see a small one story building with a large plate glass window occupying most of the front of the building.  In the window is a non-working neon sign that reads, "TAMORET CAFE".  East is a two story wood framed building that has a large mortar and pestle hanging from it near the top.
+
+> n
+[ North Main Street                                     Score: 15  Moves: 17 ]
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west is a large limestone building.  A sign above the door of the building reads, "TAMORET LAST NATIONAL BANK".  To the east is another large building of brick composition.  A sign on that building reads "TAMORET HARDWARE".
+
+> e
+[ Hardware Store                                        Score: 15  Moves: 18 ]
+You find yourself in a large building, now nearly empty except for a small rack to your right.  The only exits that you can see are to the east and west.
+
+> e
+[ Storeroom                                             Score: 15  Moves: 19 ]
+This is small storeroom filled with empty boxes and crates.  Cobwebs cling to you as you move about the room.  The only exit is back the way you came in.
+
+> examine crate
+[ Storeroom                                             Score: 15  Moves: 20 ]
+In the crate you see a spade.
+
+> get spade
+[ Storeroom                                             Score: 15  Moves: 21 ]
+You pick up the rusty spade.
+
+> w
+[ Hardware Store                                        Score: 15  Moves: 22 ]
+You find yourself in a large building, now nearly empty except for a small rack to your right.  The only exits that you can see are to the east and west.
+
+> w
+[ North Main Street                                     Score: 15  Moves: 23 ]
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west is a large limestone building.  A sign above the door of the building reads, "TAMORET LAST NATIONAL BANK".  To the east is another large building of brick composition.  A sign on that building reads "TAMORET HARDWARE".
+
+> s
+[ North Main Street                                     Score: 15  Moves: 24 ]
+You are on the main street of Tamoret.  To the north the street continues and to the south you see an intersection with another street.  West you see a small one story building with a large plate glass window occupying most of the front of the building.  In the window is a non-working neon sign that reads, "TAMORET CAFE".  East is a two story wood framed building that has a large mortar and pestle hanging from it near the top.
+
+> s
+[ Intersection                                          Score: 15  Moves: 25 ]
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> w
+[ West Park Drive                                       Score: 15  Moves: 26 ]
+Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
+
+You are standing on an east-west street.
+
+> w
+[ West Park Drive                                       Score: 15  Moves: 27 ]
+You are standing near then end of West Park Drive.  The street continues on eastward while to the north you notice a building with a sign identifying it as "TAMORET GROCERY".  To the south you see a small building with an open front door.  A sign has been propped up next to the building.  Upon closer examination of the sign you see it reads, "TAMORET BAR AND GRILL".  To the west you can see the entrance to a cemetery.
+
+> n
+[ Grocery Store                                         Score: 15  Moves: 28 ]
+Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
+
+Your first thought, after entering this grocery store, is where the Board of Health has been keeping themselves.  Your are almost overwhelmed by the smell of rotten meats, fruits and vegtables.  Your first instinct is to get out of here before you lose your lunch but a small shelf attracts your attention.  The only exit you see is the door you just came through.
+
+> examine shelf
+[ Grocery Store                                         Score: 15  Moves: 29 ]
+On the shelf you see a ham bone.
+
+> get bone
+[ Grocery Store                                         Score: 15  Moves: 30 ]
+You pick up the ham bone.
+
+> s
+[ West Park Drive                                       Score: 15  Moves: 31 ]
+Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
+
+You are standing near then end of West Park Drive.  The street continues on eastward while to the north you notice a building with a sign identifying it as "TAMORET GROCERY".  To the south you see a small building with an open front door.  A sign has been propped up next to the building.  Upon closer examination of the sign you see it reads, "TAMORET BAR AND GRILL".  To the west you can see the entrance to a cemetery.
+
+> e
+[ West Park Drive                                       Score: 15  Moves: 32 ]
+You are standing on an east-west street.
+
+> e
+[ Intersection                                          Score: 15  Moves: 33 ]
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> s
+[ South Main Street                                     Score: 15  Moves: 34 ]
+You are on the main street of Tamoret.  To the north you see an intersection
+with another street and to the south the street continues.  West of you,
+you see a small shop with a sign next to the door identifying it as a
+clothing store.  East of you, you see what looks like it once might
+have been a small church.
+   You see a merchant dressed in a business suit here.
+
+> s
+[ South Main Street                                     Score: 15  Moves: 35 ]
+The merchant sighs loudly and shakes his head in dispair.
+
+You are on the main street of Tamoret.  To the north and south the
+street continues.  To the west you see a wooden building with a sign
+that reads "TAMORET SPORTING GOODS".  East is the entrance to one of
+the largest buildings in town.  A sign identifies it as the Tamoret
+Hotel.
+   There is a large black dog here.
+
+> w
+[ South Main Street                                     Score: 15  Moves: 36 ]
+The large dog blocks any action you attempt.  As you approach it, it drops its head, bares a mouthful of nasty fangs, and growls.  The dog seems to be ready to pounce on you when a noise from the west distracts its attention.  Suddenly, the dog makes a leap for you.  Just in time you dart out of the way and the dog flees to the west.
+
+> w
+[ Sporting Goods Store                                  Score: 15  Moves: 37 ]
+Glass cases and gun racks now lie empty in this building which you assess
+once held a large array of weapons.  You notice exits to the east and to
+the west.
+   There is a large black dog here.
+
+> give bone to dog
+[ Sporting Goods Store                                  Score: 15  Moves: 38 ]
+Mustering up as much courage as you can, you offer the bone to the dog. The dog sniffs at it for a second, wags its tail, and gently takes it from you.  The dog lies down directly in front of the door and begins to gnaw at the bone.
+
+> follow dog
+[ Sporting Goods Store                                  Score: 15  Moves: 39 ]
+Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
+
+You watch the dog very closely in hopes that it may lead you somewhere. The dog seems to be getting angrier.
+
+> z
+[z -> wait]
+[ Cemetery                                              Score: 40  Moves: 40 ]
+Suddenly the dog jumps up, with the bone firmly in its jaw, and runs out the door.  You quickly follow the dog out of the building and into the street.  You follow the dog up Main Street and then west on Park Drive.  Picking up speed, the dog enters a cemetery and zigzags its way through old tombstones, finally stopping in front of a small, worn stone. As you try to catch your breath, you notice the dog drop the bone and begin to dig a hole in front of the stone.  Within minutes the dog buries the bone and, satisfied with its work, darts off into the tall weeds of the cemetery.  You are too tired to follow it.
+
+You are standing among tall weeds in a cemetery.  Visibility is very limited and you have a feeling that all is not well.  You notice the top of a large spiked iron fence some distance away, but you are not sure in what direction.
+
+> dig
+[ Cemetery                                              Score: 40  Moves: 41 ]
+You dig in the spot where the dog buried his bone and find it to be very soft.  After several minutes of digging, you spade breaks through to dark chamber located beneath the grave.  With some effort you clear enough of the dirt away to allow passage down into the darkness.
+
+> ne
+[ Cemetery                                              Score: 40  Moves: 42 ]
+You are standing among tall weeds in a cemetery.  Visibility is very limited and you have a feeling that all is not well.  You notice the top of a large spiked iron fence some distance away, but you are not sure in what direction.
+
+> e
+[ Cemetery Entrance                                     Score: 40  Moves: 43 ]
+Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
+
+You are standing at the entrance to a small cemetery. Visibility is quite limited due to the tall weeds that have overtaken the cemetery, but should you have a morbid desire to enter the cemetery, you should be able to from about any direction.  To the east is Park Drive.
+
+> e
+[ West Park Drive                                       Score: 40  Moves: 44 ]
+Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
+
+You are standing near then end of West Park Drive.  The street continues on eastward while to the north you notice a building with a sign identifying it as "TAMORET GROCERY".  To the south you see a small building with an open front door.  A sign has been propped up next to the building.  Upon closer examination of the sign you see it reads, "TAMORET BAR AND GRILL".  To the west you can see the entrance to a cemetery.
+
+> e
+[ West Park Drive                                       Score: 40  Moves: 45 ]
+You are standing on an east-west street.
+
+> e
+[ Intersection                                          Score: 40  Moves: 46 ]
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> n
+[ North Main Street                                     Score: 40  Moves: 47 ]
+You are on the main street of Tamoret.  To the north the street continues and to the south you see an intersection with another street.  West you see a small one story building with a large plate glass window occupying most of the front of the building.  In the window is a non-working neon sign that reads, "TAMORET CAFE".  East is a two story wood framed building that has a large mortar and pestle hanging from it near the top.
+
+> n
+[ North Main Street                                     Score: 40  Moves: 48 ]
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west is a large limestone building.  A sign above the door of the building reads, "TAMORET LAST NATIONAL BANK".  To the east is another large building of brick composition.  A sign on that building reads "TAMORET HARDWARE".
+
+> w
+[ Bank                                                  Score: 40  Moves: 49 ]
+As you enter the Tamoret Bank, you notice immediately that this building
+has been not been in use for quite some time.  Everything has been
+stripped from here except a heavy steel door on the west wall.  An exit
+to the east leads back out to the street.
+   On the vault door is a combination dial.
+
+> turn right
+How many times around do you want me to turn the dial?
+
+Enter a number from 1 to 20: 4
+What number do you want me to stop at?
+
+Enter a number from 1 to 100: 9
+[ Bank                                                  Score: 40  Moves: 50 ]
+You turn the dial on the bank vault very slowly to the number.  You hear a very faint click.
+
+> turn left
+How many times around do you want me to turn the dial?
+
+Enter a number from 1 to 20: 3
+What number do you want me to stop at?
+
+Enter a number from 1 to 100: 96
+[ Bank                                                  Score: 40  Moves: 51 ]
+You turn the dial on the bank vault very slowly to the number.  You hear a very faint click.
+
+> turn right
+How many times around do you want me to turn the dial?
+
+Enter a number from 1 to 20: 2
+What number do you want me to stop at?
+
+Enter a number from 1 to 100: 4
+[ Bank                                                  Score: 40  Moves: 52 ]
+You turn the dial on the bank vault very slowly to the number.  You hear a very faint click.
+
+> turn left
+How many times around do you want me to turn the dial?
+
+Enter a number from 1 to 20: 1
+What number do you want me to stop at?
+
+Enter a number from 1 to 100: 50
+[ Bank                                                  Score: 65  Moves: 53 ]
+You turn the dial on the bank vault very slowly to the number.  When you reach the number the handle begins to spin slowly and then vault door quietly swings open.
+
+> w
+[ Bank Vault                                            Score: 65  Moves: 54 ]
+You are in an empty bank vault with the only exit being the vault door
+to the east.  Along the north wall is a row of safety deposit boxes, all
+of them having been opened and emptied.
+   You see a silver bullet here.
+
+> get bullet
+[ Bank Vault                                            Score: 65  Moves: 55 ]
+You pick up the silver bullet.
+
+> e
+[ Bank                                                  Score: 65  Moves: 56 ]
+As you enter the Tamoret Bank, you notice immediately that this building
+has been not been in use for quite some time.  Everything has been
+stripped from here except a heavy steel door on the west wall.  An exit
+to the east leads back out to the street.
+   On the vault door is a combination dial.
+
+> e
+[ North Main Street                                     Score: 65  Moves: 57 ]
+Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
+
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west is a large limestone building.  A sign above the door of the building reads, "TAMORET LAST NATIONAL BANK".  To the east is another large building of brick composition.  A sign on that building reads "TAMORET HARDWARE".
+
+> s
+[ North Main Street                                     Score: 65  Moves: 58 ]
+You are on the main street of Tamoret.  To the north the street continues and to the south you see an intersection with another street.  West you see a small one story building with a large plate glass window occupying most of the front of the building.  In the window is a non-working neon sign that reads, "TAMORET CAFE".  East is a two story wood framed building that has a large mortar and pestle hanging from it near the top.
+
+> s
+[ Intersection                                          Score: 65  Moves: 59 ]
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> s
+[ South Main Street                                     Score: 65  Moves: 60 ]
+You are on the main street of Tamoret.  To the north you see an intersection
+with another street and to the south the street continues.  West of you,
+you see a small shop with a sign next to the door identifying it as a
+clothing store.  East of you, you see what looks like it once might
+have been a small church.
+   You see a merchant dressed in a business suit here.
+
+> s
+[ South Main Street                                     Score: 65  Moves: 61 ]
+The merchant sighs loudly and shakes his head in dispair.
+
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west you see a wooden building with a sign that reads "TAMORET SPORTING GOODS".  East is the entrance to one of the largest buildings in town.  A sign identifies it as the Tamoret Hotel.
+
+> w
+[ Sporting Goods Store                                  Score: 65  Moves: 62 ]
+Glass cases and gun racks now lie empty in this building which you assess once held a large array of weapons.  You notice exits to the east and to the west.
+
+> w
+[ Stock Room                                            Score: 65  Moves: 63 ]
+This room is quite empty, although you do notice that for a change it is
+not as dusty as the other buildings  you have been in.  To the east is an
+exit leading back out to the showroom.
+   You see a small 38 caliber hand gun here.
+
+> get gun
+[ Stock Room                                            Score: 65  Moves: 64 ]
+Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
+
+You pick up the hand gun.
+
+> load gun
+[ Stock Room                                            Score: 65  Moves: 65 ]
+You put the silver bullet in the gun chamber.
+
+> e
+[ Sporting Goods Store                                  Score: 65  Moves: 66 ]
+Glass cases and gun racks now lie empty in this building which you assess once held a large array of weapons.  You notice exits to the east and to the west.
+
+> e
+[ South Main Street                                     Score: 65  Moves: 67 ]
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west you see a wooden building with a sign that reads "TAMORET SPORTING GOODS".  East is the entrance to one of the largest buildings in town.  A sign identifies it as the Tamoret Hotel.
+
+> n
+[ South Main Street                                     Score: 65  Moves: 68 ]
+Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
+
+You are on the main street of Tamoret.  To the north you see an intersection
+with another street and to the south the street continues.  West of you,
+you see a small shop with a sign next to the door identifying it as a
+clothing store.  East of you, you see what looks like it once might
+have been a small church.
+   You see a merchant dressed in a business suit here.
+
+> n
+[ Intersection                                          Score: 65  Moves: 69 ]
+The merchant sighs loudly and shakes his head in dispair.
+
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> e
+[ East Park Drive                                       Score: 65  Moves: 70 ]
+You are standing on an east-west street.
+
+> e
+[ East Park Drive                                       Score: 65  Moves: 71 ]
+You have approached the end of East Park Drive. To the north and south there appears to be vacant buildings.  To the east you see the entrance to a park.
+
+> e
+[ Park Entrance                                         Score: 65  Moves: 72 ]
+You are standing at the entrance to a small park.  To the east you see a statue of a confederate solider and to the west you see Park Drive.
+
+> e
+[ Statue                                                Score: 65  Moves: 73 ]
+From somewhere in the park you here the blood curdling howl of a wolf.
+
+You standing beside a large statue of what looks like to be a confederate
+soldier in the park.
+   There is a pigeon here.
+
+> se
+[ Fountain                                              Score: 65  Moves: 74 ]
+You are standing beside a small fountain.  To your surprise the fountain is still working, spraying a fine mist up which gently falls back to the pool around the fountain.
+
+   There is a werewolf here!
+
+> fire gun at werewolf
+[ Fountain                                              Score: 80  Moves: 75 ]
+You carefully aim the gun at the werewolf and pull the trigger.  The bullet strikes the werewolf in the chest with a thud.  The werewolf lets out a blood curdling howl and then disappears in a puff of smoke.
+
+> search fountain
+[ Fountain                                              Score: 80  Moves: 76 ]
+You lean over the fountain and look into the pool.  To your surprise you see some coins glistening on the bottom.  Quickly you gather all of them that you can see.
+
+> get coins
+[ Fountain                                              Score: 80  Moves: 77 ]
+You pick up the various coins.
+
+> nw
+[ Statue                                                Score: 80  Moves: 78 ]
+Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
+
+You standing beside a large statue of what looks like to be a confederate
+soldier in the park.
+   There is a pigeon here.
+
+> w
+[ Park Entrance                                         Score: 80  Moves: 79 ]
+You are standing at the entrance to a small park.  To the east you see a statue of a confederate solider and to the west you see Park Drive.
+
+> w
+[ East Park Drive                                       Score: 80  Moves: 80 ]
+You have approached the end of East Park Drive. To the north and south there appears to be vacant buildings.  To the east you see the entrance to a park.
+
+> w
+[ East Park Drive                                       Score: 80  Moves: 81 ]
+You are standing on an east-west street.
+
+> w
+[ Intersection                                          Score: 80  Moves: 82 ]
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> w
+[ West Park Drive                                       Score: 80  Moves: 83 ]
+You are standing on an east-west street.
+
+> w
+[ West Park Drive                                       Score: 80  Moves: 84 ]
+You are standing near then end of West Park Drive.  The street continues on eastward while to the north you notice a building with a sign identifying it as "TAMORET GROCERY".  To the south you see a small building with an open front door.  A sign has been propped up next to the building.  Upon closer examination of the sign you see it reads, "TAMORET BAR AND GRILL".  To the west you can see the entrance to a cemetery.
+
+> s
+[ Bar                                                   Score: 80  Moves: 85 ]
+You have a strange feeling come over you as you enter the bar.  The room
+if filled with smoke and you notice several half filled glasses and beer
+bottles on the bar.  It seems that the customers must have left here
+in a hurry.  Looking around you see a juke box toward the west
+wall, a bar toward the south wall and an exit to the north.  A sign
+above the bar reads, "BEER $2.00"
+   You see two bar patrons here.
+
+> order beer
+[ Bar                                                   Score: 80  Moves: 86 ]
+Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
+
+You yell, "I need a beer!".  From out of nowhere a burly bartender appears, reaches in a cooler, pulls out a beer, mumbles something about noisy customers, and hands you the beer, taking two dollars quickly from you.
+
+> drink beer
+[ Bar                                                   Score: 80  Moves: 87 ]
+You take a short drink from the bottle and find it quite refreshing. As you sit down to savor the rest, an argument erupts between the two patrons sitting next to you.  Trying to avoid trouble you move down one seat, but it is too late.  One of the patrons picks up a beer bottle and throws it at the other, missing him completely and hitting you in the chest.  Enraged, the other patron picks up the bottle thrower and tosses him behind the bar.  Without warning the bottle thrower jumps back over the bar and attacks the other.  You hear the bartender yell, "Stop that or I'll get the sheriff!", but the two combatants pay no attention and continue their battle.
+
+> hide
+[ West Park Drive                                       Score: 80  Moves: 88 ]
+You quickly look around and dive behind an old juke box.  You just barely get hid when the sheriff rushes in.  Without saying a word the sheriff wades into the middle of the two fighters with his nightstick swinging.  You hear the bartender yell, "There was a stranger here, too.  I imagine he started it, but it looks like he high tailed it out."  The sheriff smiles as he mercilessly beats on the struggling fighters and says, "I get him as soon as I get through with these two."  Without waiting to hear anymore, you sneak out the front door, hoping no one saw you.
+
+You are standing near then end of West Park Drive.  The street continues on eastward while to the north you notice a building with a sign identifying it as "TAMORET GROCERY".  To the south you see a small building with an open front door.  A sign has been propped up next to the building.  Upon closer examination of the sign you see it reads, "TAMORET BAR AND GRILL".  To the west you can see the entrance to a cemetery.
+
+> e
+[ West Park Drive                                       Score: 80  Moves: 89 ]
+You are standing on an east-west street.
+
+> e
+[ Intersection                                          Score: 80  Moves: 90 ]
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> s
+[ South Main Street                                     Score: 80  Moves: 91 ]
+You are on the main street of Tamoret.  To the north you see an intersection
+with another street and to the south the street continues.  West of you,
+you see a small shop with a sign next to the door identifying it as a
+clothing store.  East of you, you see what looks like it once might
+have been a small church.
+   You see a merchant dressed in a business suit here.
+
+> s
+[ South Main Street                                     Score: 80  Moves: 92 ]
+The merchant sighs loudly and shakes his head in dispair.
+
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west you see a wooden building with a sign that reads "TAMORET SPORTING GOODS".  East is the entrance to one of the largest buildings in town.  A sign identifies it as the Tamoret Hotel.
+
+> s
+[ South Main Street                                     Score: 80  Moves: 93 ]
+You are standing at the southern end of the main street of Tamoret.  To the south you see a road leading out of town and to the north the street continues.  East of you is large building that seems to be vacant and west you notice a large stone building with bars on the windows.
+
+> w
+[ Sheriff's Office                                      Score: 80  Moves: 94 ]
+You enter a building that you immediately recognize as a police station. On the walls are many pictures of men you assume were previous sheriffs in this town.  In the middle of the room is a large roll top desk. An exit leads out to the east and to the west you see an iron door.
+
+> open desk
+[ Sheriff's Office                                      Score: 80  Moves: 95 ]
+In the desk you notice a large iron key.
+
+> get key
+[ Sheriff's Office                                      Score: 80  Moves: 96 ]
+You pick up the iron key.
+
+> unlock door with key
+[ Sheriff's Office                                      Score: 80  Moves: 97 ]
+It takes a great amount of your effort to turn the key in the lock, but you finally manage to unlock the cell door.
+
+> open door
+[ Sheriff's Office                                      Score: 80  Moves: 98 ]
+You have opened the door.
+
+> hide
+[ Sheriff's Office                                      Score: 80  Moves: 99 ]
+You look around and find a hiding place behind the open cell door.
+
+The sheriff suddenly enters the office, dragging the two bar patrons behind him.  He hesitates for a moment when he sees the cell door open, grunts, and then drags the patrons in to the cell.
+
+> lock door with key
+[ Sheriff's Office                                    Score: 105  Moves: 100 ]
+As you slam the cell door shut you hear a loud burst of profanity from the sheriff.  In you panic to secure the door, you turn the key so hard that you end up bending it in the keyhole, jamming it in the lock. Fortunately the door locks.
+
+> e
+[ South Main Street                                   Score: 105  Moves: 101 ]
+You are standing at the southern end of the main street of Tamoret.  To the south you see a road leading out of town and to the north the street continues.  East of you is large building that seems to be vacant and west you notice a large stone building with bars on the windows.
+
+> n
+[ South Main Street                                   Score: 105  Moves: 102 ]
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west you see a wooden building with a sign that reads "TAMORET SPORTING GOODS".  East is the entrance to one of the largest buildings in town.  A sign identifies it as the Tamoret Hotel.
+
+> n
+[ South Main Street                                   Score: 105  Moves: 103 ]
+You are on the main street of Tamoret.  To the north you see an intersection
+with another street and to the south the street continues.  West of you,
+you see a small shop with a sign next to the door identifying it as a
+clothing store.  East of you, you see what looks like it once might
+have been a small church.
+   You see a merchant dressed in a business suit here.
+
+> w
+[ Clothing Store                                      Score: 105  Moves: 104 ]
+From out of nowhere the black shadow appears.  "I see you have managed to survive for awhile.  Do not get over confident.  I have yet to release much of my power on you."
+
+The merchant sighs loudly and shakes his head in dispair.
+
+This small shop is now nearly empty except for a small table located just inside the door.  There seems to be no other exit other than the east door you just entered.
+
+> examine table
+[ Clothing Store                                      Score: 105  Moves: 105 ]
+On the table you see a large hatbox.
+
+> get hatbox
+[ Clothing Store                                      Score: 105  Moves: 106 ]
+You pick up the large hatbox.
+
+> e
+[ South Main Street                                   Score: 105  Moves: 107 ]
+You are on the main street of Tamoret.  To the north you see an intersection
+with another street and to the south the street continues.  West of you,
+you see a small shop with a sign next to the door identifying it as a
+clothing store.  East of you, you see what looks like it once might
+have been a small church.
+   You see a merchant dressed in a business suit here.
+
+> n
+[ Intersection                                        Score: 105  Moves: 108 ]
+The merchant sighs loudly and shakes his head in dispair.
+
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> n
+[ North Main Street                                   Score: 105  Moves: 109 ]
+You are on the main street of Tamoret.  To the north the street continues and to the south you see an intersection with another street.  West you see a small one story building with a large plate glass window occupying most of the front of the building.  In the window is a non-working neon sign that reads, "TAMORET CAFE".  East is a two story wood framed building that has a large mortar and pestle hanging from it near the top.
+
+> e
+[ Drug Store                                          Score: 105  Moves: 110 ]
+You enter the town drug store and find it to be as empty as the other buildings you have been in.  On your right, you notice a small counter with a sign on it that reads, "PRESCRIPTIONS".  To your left is a small table with a sign that reads, "SALE ITEMS".  An exit to the west leads back to the street.
+
+> examine table
+[ Drug Store                                          Score: 105  Moves: 111 ]
+On the table you see a small pile of bird seed that has probably leaked out of a bag of it.
+
+> get seed
+[ Drug Store                                          Score: 105  Moves: 112 ]
+You pick up the bird seed.
+
+> examine counter
+[ Drug Store                                          Score: 105  Moves: 113 ]
+You see a small pill vial on the counter.
+
+> get vial
+[ Drug Store                                          Score: 105  Moves: 114 ]
+You pick up the pill vial.
+
+> w
+[ North Main Street                                   Score: 105  Moves: 115 ]
+You are on the main street of Tamoret.  To the north the street continues and to the south you see an intersection with another street.  West you see a small one story building with a large plate glass window occupying most of the front of the building.  In the window is a non-working neon sign that reads, "TAMORET CAFE".  East is a two story wood framed building that has a large mortar and pestle hanging from it near the top.
+
+> w
+[ Cafe                                                Score: 105  Moves: 116 ]
+The pungent smell of liver and onions greet you as you enter this small
+cafe.  The only exit that you can see is the door you just entered by,
+but you distinctly hear someone washing dishes behind a wall to the west.
+   There is a switch box on the north wall.
+
+> open box
+[ Cafe                                                Score: 105  Moves: 117 ]
+You have opened the box.
+Inside, you see the following:
+   You see a 30 amp plug fuse here.
+
+> get fuse
+[ Cafe                                                Score: 105  Moves: 118 ]
+You pick up the plug fuse.
+
+> e
+[ North Main Street                                   Score: 105  Moves: 119 ]
+You are on the main street of Tamoret.  To the north the street continues and to the south you see an intersection with another street.  West you see a small one story building with a large plate glass window occupying most of the front of the building.  In the window is a non-working neon sign that reads, "TAMORET CAFE".  East is a two story wood framed building that has a large mortar and pestle hanging from it near the top.
+
+> n
+[ North Main Street                                   Score: 105  Moves: 120 ]
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west is a large limestone building.  A sign above the door of the building reads, "TAMORET LAST NATIONAL BANK".  To the east is another large building of brick composition.  A sign on that building reads "TAMORET HARDWARE".
+
+> e
+[ Hardware Store                                      Score: 105  Moves: 121 ]
+You find yourself in a large building, now nearly empty except for a small rack to your right.  The only exits that you can see are to the east and west.
+
+> examine rack
+[ Hardware Store                                      Score: 105  Moves: 122 ]
+On the rack you see a lamp.
+
+> get lamp
+[ Hardware Store                                      Score: 105  Moves: 123 ]
+You pick up the kerosene lamp.
+
+> w
+[ North Main Street                                   Score: 105  Moves: 124 ]
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west is a large limestone building.  A sign above the door of the building reads, "TAMORET LAST NATIONAL BANK".  To the east is another large building of brick composition.  A sign on that building reads "TAMORET HARDWARE".
+
+> n
+[ North Main Street                                   Score: 105  Moves: 125 ]
+You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement. A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
+
+> e
+[ Gas Pumps                                           Score: 105  Moves: 126 ]
+You find yourself standing on a blacktop driveway that the weeds are beginning
+to take over.  Directly in front of you are two gas pumps and to the west
+is the entrance to the filling station.
+   A sign on one of the pumps identifies it as unleaded gas.
+   A sign on the other pump identifies it as a kersone pump.
+
+> e
+[ Filling Station                                     Score: 105  Moves: 127 ]
+As you enter the filling station an odor of oil and grease greets your
+nostrils.  The station is littered with old rags, cans, and car parts,
+nothing of which seems to be worth much.  An exit to the west leads back
+out to the pumps.
+   You see a switch box hanging from some wires on the south wall.
+   There is an empty fuse holder in the box.
+
+> screw fuse into holder
+[ Filling Station                                     Score: 105  Moves: 128 ]
+As you start to screw the fuse in, you notice an arc of electricity that welds the fuse to its holder.  In the distance you hear a soft whirl for a second.
+
+> w
+[ Gas Pumps                                           Score: 105  Moves: 129 ]
+You find yourself standing on a blacktop driveway that the weeds are beginning
+to take over.  Directly in front of you are two gas pumps and to the west
+is the entrance to the filling station.
+   A sign on one of the pumps identifies it as unleaded gas.
+   A sign on the other pump identifies it as a kersone pump.
+
+> fill lamp from kerosene pump
+[ Gas Pumps                                           Score: 105  Moves: 130 ]
+When you lift the handle from the kerosene pump, you hear a soft whirl. Carefully you fill the lamp with the kerosene and then replace the handle.
+
+> light lamp
+[ Gas Pumps                                           Score: 105  Moves: 131 ]
+The lamp glows softly after you light it.
+
+> w
+[ North Main Street                                   Score: 105  Moves: 132 ]
+You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement. A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
+
+> s
+[ North Main Street                                   Score: 105  Moves: 133 ]
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west is a large limestone building.  A sign above the door of the building reads, "TAMORET LAST NATIONAL BANK".  To the east is another large building of brick composition.  A sign on that building reads "TAMORET HARDWARE".
+
+> s
+[ North Main Street                                   Score: 105  Moves: 134 ]
+You are on the main street of Tamoret.  To the north the street continues and to the south you see an intersection with another street.  West you see a small one story building with a large plate glass window occupying most of the front of the building.  In the window is a non-working neon sign that reads, "TAMORET CAFE".  East is a two story wood framed building that has a large mortar and pestle hanging from it near the top.
+
+> s
+[ Intersection                                        Score: 105  Moves: 135 ]
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> e
+[ East Park Drive                                     Score: 105  Moves: 136 ]
+You are standing on an east-west street.
+
+> e
+[ East Park Drive                                     Score: 105  Moves: 137 ]
+You have approached the end of East Park Drive. To the north and south there appears to be vacant buildings.  To the east you see the entrance to a park.
+
+> e
+[ Park Entrance                                       Score: 105  Moves: 138 ]
+You are standing at the entrance to a small park.  To the east you see a statue of a confederate solider and to the west you see Park Drive.
+
+> e
+[ Statue                                              Score: 105  Moves: 139 ]
+You standing beside a large statue of what looks like to be a confederate
+soldier in the park.
+   There is a pigeon here.
+
+> se
+[ Fountain                                            Score: 105  Moves: 140 ]
+You are standing beside a small fountain.  To your surprise the fountain is still working, spraying a fine mist up which gently falls back to the pool around the fountain.
+
+> se
+[ Elm Tree                                            Score: 105  Moves: 141 ]
+You are standing under a large elm tree in a park.
+   There is a small tree limb here.
+
+> get limb
+[ Elm Tree                                            Score: 105  Moves: 142 ]
+You pick up the tree limb.
+
+> nw
+[ Fountain                                            Score: 105  Moves: 143 ]
+You are standing beside a small fountain.  To your surprise the fountain is still working, spraying a fine mist up which gently falls back to the pool around the fountain.
+
+> nw
+[ Statue                                              Score: 105  Moves: 144 ]
+You standing beside a large statue of what looks like to be a confederate
+soldier in the park.
+   There is a pigeon here.
+
+> capture pigeon
+[ Statue                                              Score: 105  Moves: 145 ]
+You ponder this situation and then come up with a brilliant solution. Using the stick you found, the hatbox, and the bird seed you set about to make a trap.  You set the box on the ground with its bottom up, prop one side up with the stick and put the seeds in under the box on the lid.  Hiding behind the statue you wait.  Finally the pigeon takes the bait and with a quick throw of a rock, you knock the stick out, dropping the box over the pigeon.  You pounce on the box, making sure that the lid is secure and then pick up the box with pigeon flapping wildly in it.  Eventually it settles down, cooing softly.  Now after all that hard work, what are going to do with a pigeon in a hatbox?
+
+> get hatbox
+[ Statue                                              Score: 105  Moves: 146 ]
+You pick up the large hatbox.
+
+> n
+[ Walnut Tree                                         Score: 105  Moves: 147 ]
+You are standing under a large walnut tree in the park.
+
+> ne
+[ Playground                                          Score: 105  Moves: 148 ]
+You are in a small playground in the park.  Most of the equipment
+has been removed and the weeds are slowly taking over the once trampled
+dirt.
+   You see a swingset here.
+   In front of the swingset is a large blue spruce.
+
+> e
+[ Statue                                              Score: 105  Moves: 149 ]
+You are in the standing beside a very strange statue.
+   You see a very strange statue here.
+
+> open hatbox
+[ Statue                                              Score: 120  Moves: 150 ]
+From the statue you hear a deep chuckle and then it says, "Another one.  I shall destroy you like I destroyed the rest.".  Suddenly the statue takes a powerful swing at you, barely missing your head. You tear off the lid of the box and thrust the box toward the statue. The pigeon, sensing its freedom, nearly knocks the box out of you hand as it madly departs its jail.  Rising high above you the pigeon swoops back down and comes to rest on the head of the statue.  The statue lets out a death defying shriek and yells, "Blasted Pigeons!"  The pigeon gently lifts off the head, circles the statue and lands on a shoulder. Filled with raged the statue takes a powerful swing at the pigeon, but misses and hits its shoulder, breaking the arm off.  The pigeon soars up, but swoops right back down and lands back on the statue's head.  Again the statue strikes out at the pigeon, missing completely, but striking its own head so powerful that the head goes flying to the ground.  You hear a soft moan and then silence.  As the statue slowly grows rigid the hand opens and a small key falls from it.
+
+> get key
+[ Statue                                              Score: 120  Moves: 151 ]
+You pick up the small key.
+
+> w
+[ Playground                                          Score: 120  Moves: 152 ]
+You are in a small playground in the park.  Most of the equipment
+has been removed and the weeds are slowly taking over the once trampled
+dirt.
+   You see a swingset here.
+   In front of the swingset is a large blue spruce.
+
+> sw
+[ Walnut Tree                                         Score: 120  Moves: 153 ]
+You are standing under a large walnut tree in the park.
+
+> s
+[ Statue                                              Score: 120  Moves: 154 ]
+You standing beside a large statue of what looks like to be a confederate
+soldier in the park.
+   There is a small amount of bird seed here.
+   There is a small tree limb here.
+
+> w
+[ Park Entrance                                       Score: 120  Moves: 155 ]
+You are standing at the entrance to a small park.  To the east you see a statue of a confederate solider and to the west you see Park Drive.
+
+> w
+[ East Park Drive                                     Score: 120  Moves: 156 ]
+You have approached the end of East Park Drive. To the north and south there appears to be vacant buildings.  To the east you see the entrance to a park.
+
+> w
+[ East Park Drive                                     Score: 120  Moves: 157 ]
+You are standing on an east-west street.
+
+> w
+[ Intersection                                        Score: 120  Moves: 158 ]
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> w
+[ West Park Drive                                     Score: 120  Moves: 159 ]
+You are standing on an east-west street.
+
+> w
+[ West Park Drive                                     Score: 120  Moves: 160 ]
+You are standing near then end of West Park Drive.  The street continues on eastward while to the north you notice a building with a sign identifying it as "TAMORET GROCERY".  To the south you see a small building with an open front door.  A sign has been propped up next to the building.  Upon closer examination of the sign you see it reads, "TAMORET BAR AND GRILL".  To the west you can see the entrance to a cemetery.
+
+> w
+[ Cemetery Entrance                                   Score: 120  Moves: 161 ]
+You are standing at the entrance to a small cemetery. Visibility is quite limited due to the tall weeds that have overtaken the cemetery, but should you have a morbid desire to enter the cemetery, you should be able to from about any direction.  To the east is Park Drive.
+
+> w
+[ Cemetery                                            Score: 120  Moves: 162 ]
+You are standing among tall weeds in a cemetery.  Visibility is very limited and you have a feeling that all is not well.  You notice the top of a large spiked iron fence some distance away, but you are not sure in what direction.
+
+> sw
+[ Cemetery                                            Score: 120  Moves: 163 ]
+You are standing among tall weeds in a cemetery.  Visibility is very
+limited and you have a feeling that all is not well.  You notice
+the top of a large spiked iron fence some distance away, but you are
+not sure in what direction.
+   You see a freshly dug hole here.
+
+> d
+[ Under the Grave                                     Score: 120  Moves: 164 ]
+A foul odor of death greets you as you enter this deep hole.  At your
+feet you notice a coffin that has been smashed open and the remains of
+a skeleton.  Low moans can be heard coming from dark, small passageways
+all around you.  You wonder if it is the wind or if maybe you are not
+alone down here.  Above you you can see the cemetery.
+   There is a half rotten ham bone here.
+
+> wave cross at vampire
+[ Under the Grave                                     Score: 120  Moves: 165 ]
+You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs. You pull the silver cross out of your pocket and wave it at the vampire. The vampire lunges toward you, but when he sees the cross he stops abruptly.  His eyes glows red as he pulls his cape over them and says, "Mere tokens! I will get you sooner or later."  Suddenly his body changes shape and he becomes a bat, flying off into one of the passageways.
+
+> s
+[ Under Cemetery                                      Score: 120  Moves: 166 ]
+You walk aimlessly around small passageways until you finally come out under a caved in grave.  The smell of death is strong here.
+
+> se
+[ Under Cemetery                                      Score: 120  Moves: 167 ]
+You walk aimlessly around small passages until you finally come out under a caved in grave.  The smell of death is strong here.
+
+> s
+[ Under Cemetery                                      Score: 120  Moves: 168 ]
+You walk aimlessly around small passages until you finally come out
+under a caved in grave.  The smell of death is strong here.
+   You see a wood coffin here laying on its side.
+
+> open coffin
+[ Under Cemetery                                      Score: 120  Moves: 169 ]
+You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs. You struggle to open the coffin and are about ready to give up when the lid suddenly pops open letting out a horrible stench.  From inside the coffin a corpse rolls out, stopping at your feet.
+
+> search corpse
+[ Under Cemetery                                      Score: 140  Moves: 170 ]
+Sheesh!  That thing stinks.  Ok, if you insist but I don't like it very much and you are not going to like it either.  As you search the corpse, parts of it begin to fall off in your hand.  (I told you this was not a pleasant task.)  You notice something glistening on the right hand, and as you reach for it the hand falls off.  On a finger you notice a strange looking ring.  You touch the ring, causing the finger to depart from the hand and roll across the ground.  In the process the ring comes off.  I am not going to search this vile thing any longer!
+
 > score
-Your score is 15 (out of 500 possible).
-You have visited 8 locations (out of 198 in the game)
+Your score is 140 (out of 500 possible). You have visited 42 locations (out of 198 in the game)
 
 > 
 <end of input>

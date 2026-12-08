@@ -1,4 +1,6 @@
-# Partial: opening only (open the shaft under the church pulpit).
+# Tamoret: church cross, dog/bone grave dig, bank vault (4R9 3L96 2R4 1L50), silver bullet + gun vs werewolf,
+# fountain coins, bar beer/hide, sheriff locked in his cell, hatbox+seed+limb pigeon trap vs statue,
+# lamp (fuse at filling station, kerosene pump), vampire repelled with cross, coffin corpse ring. Stops at 140/500.
 
 x
 s
@@ -12,4 +14,171 @@ yell amen
 yell amen
 d
 get cross
+u
+out
+w
+n
+n
+n
+e
+e
+examine crate
+get spade
+w
+w
+s
+s
+w
+w
+n
+examine shelf
+get bone
+s
+e
+e
+s
+s
+w
+w
+give bone to dog
+follow dog
+z
+dig
+ne
+e
+e
+e
+e
+n
+n
+w
+turn right
+4
+9
+turn left
+3
+96
+turn right
+2
+4
+turn left
+1
+50
+w
+get bullet
+e
+e
+s
+s
+s
+s
+w
+w
+get gun
+load gun
+e
+e
+n
+n
+e
+e
+e
+e
+se
+fire gun at werewolf
+search fountain
+get coins
+nw
+w
+w
+w
+w
+w
+w
+s
+order beer
+drink beer
+hide
+e
+e
+s
+s
+s
+w
+open desk
+get key
+unlock door with key
+open door
+hide
+lock door with key
+e
+n
+n
+w
+examine table
+get hatbox
+e
+n
+n
+e
+examine table
+get seed
+examine counter
+get vial
+w
+w
+open box
+get fuse
+e
+n
+e
+examine rack
+get lamp
+w
+n
+e
+e
+screw fuse into holder
+w
+fill lamp from kerosene pump
+light lamp
+w
+s
+s
+s
+e
+e
+e
+e
+se
+se
+get limb
+nw
+nw
+capture pigeon
+get hatbox
+n
+ne
+e
+open hatbox
+get key
+w
+sw
+s
+w
+w
+w
+w
+w
+w
+w
+w
+sw
+d
+wave cross at vampire
+s
+se
+s
+open coffin
+search corpse
 score

@@ -1,14 +1,102 @@
-# Partial: opening only (locket to the Queen, then the King sets the quest).
-
+# Partial: mansion, cellar chest, wombat. Stops holding the coins in the burrow:
+# "exit" from Cosy Burrow is caught by the generic exit command first (see notes).
 x
+n
 n
 n
 look under bushes
 get locket
 s
 s
+s
 push button
 e
 give locket to queen
 tell king
+e
+w
+warm self
+e
+s
+u
+tell cook
+w
+get photograph
+e
+u
+tell butler
+w
+open buffet
+look in buffet
+get silver key
+s
+get candle
+n
+e
+s
+open cabinet
+get matchbox
+n
+e
+s
+s
+w
+w
+w
+n
+w
+nw
+n
+u
+move hay
+get secateurs
+d
+get ladder
+s
+se
+e
+n
+sit on bench
+search weeds
+get mallet
+stand
+s
+s
+e
+e
+e
+n
+n
+w
+n
+pull lever
+feel
+open matchbox
+get match
+light match
+light candle
+unlock chest with key
+open chest
+get sword
+u
+get ladder
+put ladder on wall
+u
+s
+e
+s
+s
+w
+w
+w
+sw
+drink water
+ne
+n
+enter burrow
+n
+tell wombat
+pat wombat
+wilhelmina
+get coins
 score

@@ -11,25 +11,21 @@ there; NOWIN games have no reachable win.
 | game | status | score | why |
 | --- | --- | --- | --- |
 | The Search for Princess Alandria | NOWIN | 40/200 | shareware build: CMD 12 forces EndGame at turn 30 (TurnsEquals 30); win (love alandria at forest, room 36) needs far more turns. Script plays 30 useful turns (snake, door symbols, hammer, pastor/torch, shovel) to the shareware end |
-| Grassy Knoll | PARTIAL | 610/715 | No WinGame; best ending (theater + jail with Dana). Hankerchief/Jackie hospital branch (+150) and "ask name" (+50, metacommand noun unparseable) not combined with this route. |
+| Grassy Knoll | PARTIAL | 710/715 | No WinGame; best ending (theater + jail with Dana) plus the hankerchief and the woman's name. The hospital branch loses the theater's 500 and the cooler swaps with Dana, so 715 (the sum of all point sources) is not reachable in one game. |
 | The World's Hardest Adventure | NOWIN | 80/450 | Annoyware joke game with no WinGame; every route dead-ends (tiger pit or dig/fog area, trapdoor in Small Low Room has no key). Best 80 = rug, key, painting, cane, rain-on-cups, dig, Hell bell; ends with quit. Random 1%/turn deaths after turn 30 dodged with 3 opening looks |
 | Klaustrophobia 2 | NOWIN | 0 | The game starts in the Restoration Room, which has no exits and no commands; the only way in is RESTORE START2. START2 was made from part 1's DONE1 save by INTER1.EXE, which is not in the corpus, and AGiliTy cannot load another game's save. Not playable on its own. The script just shows the Restoration Room. |
 | Klaustrophobia 3 | NOWIN | 0 | Same as part 2: it starts in the Restoration Room and needs START3, which INTER2.EXE made from part 2's DONE2 save. Not playable on its own. The script just shows the Restoration Room. |
 | Whatever We Decide to Call This Game | PARTIAL | 37/50 | No solution file; derived from dump. Win needs 50 points, but the Shrine (pot plant -> dried leaves -> toilet guard -> brass key -> car-park door/Volvo/sticker, 13 pts) is unreachable: all 8 "chop bushes" ChangePassageway commands have destination room 0 in the game data, so the passage is closed instead of opened. Looks like a game-data (or AGT 1.35 encoding) issue, not verified in the original RUN.EXE |
 | The Rift | NOWIN | 12/39 | Shareware trial: CMD 24 EndGame on entering room 21 (Hallway), which is the only way to the shuttle (WinGame CMD 49 unreachable) |
-| Dragons in Chocolate Land | PARTIAL | 241/? | work stopped mid-route |
-| CosmoServe | PARTIAL | 480/1000 | Offline password puzzles, forum downloads, shop, delivery, pizza, adaptor install, VR login, vending machine. Not done: timed forum conferences, theatre/casino, hotel, skydive, duct maze, endgame. Marker is last milestone, not a win. |
-| CosmoServe 1997 | PARTIAL | 440/1000 | Offline password puzzles, forum downloads, shop, delivery, pizza, adaptor install, VR login, vending machine. Not done: timed forum conferences, theatre/casino, hotel, skydive, duct maze, endgame. Marker is last milestone, not a win. |
-| Adventure in Humongous Cave | PARTIAL | 40/1000 | Short opening route only (2 of 37 treasures); full solution not derived. No bug found. |
-| Sanity Clause | PARTIAL | 0 (0 of 18 locations) | Opening only; no solution available, game needs ~5 trips round the world. No bug found. |
-| Castle of the Alchemists | PARTIAL | 65/1000 | Short smoke route only (lance, mural); full win needs most of a very large combat game, not derived |
-| Oceana | PARTIAL | 25/300 | the blue card goes into the blue slot; rest of the game not solved |
-| Witchfinder | PARTIAL | 15/310 | opening only, not solved for lack of time budget; no interpreter fault seen |
-| Tamoret | PARTIAL | 15/500 | opening only, large game not solved for lack of time budget; no interpreter fault seen |
+| Dragons in Chocolate Land | PARTIAL | 275/319 | Every PlusScore event collected. No WinGame: the Council Room is unreachable and the only EndGame is refusing the Council; the other 50 are Eclipse presence points. |
+| Adventure in Humongous Cave | PARTIAL | 125/1000 | 7 of 37 treasures. The jewelry room is cut off by a two-way ChangePassageway (likely original behaviour). |
+| Sanity Clause | PARTIAL | 4 of 18 locations | Stops at St Paul Rock: Sugarloaf needs the old rope from Trader Joe's (off Russia), so trip 1 needs replanning. No solution available. |
+| Castle of the Alchemists | PARTIAL | 125/1000 | Weapons, 10 monsters, 8 treasures home, the Thief tamed (see below). The rest of a very large combat game not derived. |
+| Witchfinder | PARTIAL | 34/310 | Stops at the Cosy Burrow: "exit" gets the generic refusal before the game's own exit command (suspected command-order issue, open). |
+| Tamoret | PARTIAL | 140/500 | Cross, dog grave, vault, werewolf, sheriff cell, pigeon/statue, coffin ring; forest, lab and boat dock not attempted. |
 | Wraith Blaster | PARTIAL | - | opening only; win needs 30000 credits plus top rank (long random trading/combat grind), not attempted |
 | Adventures in Sherwood | PARTIAL | 0/300 | large RPG-style game; staff, waterfall hideout, leathers, scroll; random search parties kill |
 | Son of Stagefright | PARTIAL | 100/19900 | first scoring puzzle only; win needs nearly the whole game |
-| The Jeweled Arena | PARTIAL | 10/300 | chapter 1 of 4 opening only |
 
 ## Suspected AGiliTy bugs found along the way
 
@@ -120,7 +116,11 @@ The AGT 1.7 source gives two rules, both now in AGiliTy for versions before 1.5:
 
 ## Numbers that name objects (2026-12-08)
 
-The Multi-Dimensional Thief's mystery object has the synonyms 2471 and #2471. RUNF 1.5F in DOSBox answers `get 2471` and `examine 2471` with "There isn't any object here.", so the number names the object even out of sight. AGiliTy took it as a bare number ("You see nothing unexpected."). parser.c now adds the number record only when no object has the word; the object record still carries the value. AGiliTy's wording is "There isn't any 2471 here." (the typed word, not the noun's name).
+The Multi-Dimensional Thief's mystery object has the synonyms 2471 and #2471. RUNF 1.5F in DOSBox answers `get 2471` and `examine 2471` with "There isn't any object here.", so the number names the object even out of sight. AGiliTy took it as a bare number ("You see nothing unexpected."). parser.c now adds the number record only when no object has the word; the object record still carries the value. AGiliTy's wording is "There isn't any 2471 here." (the typed word, not the noun's name). An adjective doesn't count: in The Jeweled Arena 212 is the adjective of the 212 warrant, and `enter 212` must still be the number (the first version of this fix broke it).
+
+## Castle of the Alchemists' Thief (2026-12-08)
+
+While you carry a treasure outside rooms 1-13 she steals it with Chance 2 each turn. Nothing else draws a random number on those turns, so with seed 1234 she strikes on fixed draws whatever the route does in between; with another seed from turn 90, 88 of 100 seeds let the old route's cups-and-ring trip through. The game's own answer is to give her a treasure worth 10 or more in her hideout (`move toys` in the Playroom): +20, no more thefts, and lying on the bed then gives back what she took. The route lets her take the pouch and then the coins so the chest arrives intact.
 
 ## Original-format saves (2026-12-08)
 

@@ -1,3 +1,6 @@
+# Partial: bird, crystal bridge, nugget, silver, coins (dwarf killed with axe),
+# pyramid via plover, dragon killed for rug, pirate's chest and diamonds from
+# Pirate's Den; 7 treasures deposited in the building. Score 125.
 
 
 in
@@ -42,10 +45,70 @@ n
 free bird
 n
 get silver
+s
+s
+n
+w
+get coins
+z
+throw axe at dwarf
+get axe
+e
+n
 n
 plugh
 drop silver
 drop nugget
-get bottle
-get food
+drop coins
+plugh
+plover
+ne
+get pyramid
+s
+plover
+s
+s
+sw
+w
+kill dragon
+y
+get rug
+e
+e
+n
+n
+plugh
+drop pyramid
+drop rug
+plugh
+s
+throw axe at dwarf
+get axe
+throw axe at dwarf
+get axe
+throw axe at dwarf
+get axe
+s
+e
+w
+w
+w
+s
+w
+e
+get chest
+z
+get diamonds
+w
+n
+n
+e
+e
+e
+n
+n
+n
+plugh
+drop chest
+drop diamonds
 score

@@ -1,10 +1,399 @@
-# Partial: chapter 1, first points at the cobbler.
+# Won 240/300. Chapter 1 (Gwenden): bus to Kumer and Stone, chase, bakery,
+# fine; dry off and sleep. Chapter 2 (Leron): grasshopper, oatmeal, records,
+# sketch, Filipe, Peri, muffin, Tira; warrant from Lida, Miranda joins, 212
+# (pen in hole), Arena's drawing via butler, skunk nest pin, jewelry to Thered.
+# Chapter 3 (Gwenden): hearing, guard and Kera, earring under the anvil,
+# Gelfri reads the bracelet, read healer, Roberto's warrant, whistle at 173,
+# Amanda to Clara, read Edgardo. Chapter 4 (Clara): sign papers, butler,
+# Leron, codicil, accuse Hudan, read Hudan, free Gwenden, Amanda to the clinic.
 x
 
-get all
+wear backpack
+get umbrella
 e
+n
+look in bench
+get nightstick
+put nightstick in backpack
+s
 e
+open umbrella
 s
 se
 buy boots
+remove slippers
+wear boots
+nw
+open umbrella
+z
+z
+z
+z
+enter bus
+buy fare
+s
+z
+z
+z
+z
+z
+z
+z
+z
+exit
+open umbrella
+s
+sw
+s
+close umbrella
+run west
+run north
+read thief
+w
+read thief
+get nightstick
+threaten thief
+get necklace
+tell leron about necklace
+give necklace to leron
+e
+open umbrella
+s
+e
+s
+fine thief 3000
+s
+e
+look
+get towel
+get dry
+i
+w
+w
+eat dinner
+e
+e
+remove all
+get dry
+enter bed
+sleep
+get up
+wear tunic
+wear backpack
+get all
+i
+read newspaper
+s
+s
+w
+open cabinet
+get grasshopper with jar
+make oatmeal
+eat oatmeal
+e
+n
+w
+w
+s
+e
+ne
+e
+e
+s
+n
+e
+read records
+look in backpack
+put newspaper in backpack
+wear cutter
+get diary
+read diary
+w
+w
+w
+n
+put diary in backpack
+enter 134
+tell artist about thief
+out
+s
+e
+sw
+ne
+w
+sw
+n
+show drawing to filipe
+s
+ne
+n
+e
+s
+show drawing to peri
+n
+w
+s
+sw
+w
+n
+w
+buy muffin
+get muffin
+e
+s
+s
+s
+e
+e
+e
+show muffin to tira
+show drawing to tira
 score
+w
+n
+e
+s
+get warrant for 212
+n
+w
+n
+n
+n
+n
+n
+w
+s
+tell miranda about thief
+n
+e
+s
+s
+s
+s
+s
+s
+e
+enter 212
+e
+examine papers
+open desk
+get pen
+put pen in hole
+give pen to miranda
+get brooch
+get ring
+w
+n
+w
+n
+n
+n
+n
+n
+n
+n
+w
+w
+knock on door
+butler, get arena
+buy butler
+show drawing to arena
+out
+e
+s
+s
+s
+s
+s
+s
+s
+e
+enter alley
+open jar
+examine nest
+n
+w
+n
+e
+e
+s
+give jewelry to thered
+n
+w
+w
+sw
+w
+n
+e
+e
+n
+remove all
+enter bed
+sleep
+get up
+wear tunic
+wear boots
+wear backpack
+get all
+i
+w
+n
+look
+n
+ne
+e
+s
+read note
+n
+w
+n
+n
+n
+n
+n
+n
+ne
+ne
+ne
+ne
+ask guard about healer
+sw
+e
+e
+move anvil with fernando
+get earring
+call kera
+ask kera about healer
+give earring to kera
+move anvil with fernando
+w
+w
+sw
+sw
+nw
+sw
+w
+s
+give bracelet to gelfri
+read gelfri
+n
+e
+ne
+se
+ne
+ne
+read healer
+sw
+sw
+sw
+n
+royal guard, get patrika
+s
+s
+s
+sw
+buy whistle
+ne
+n
+n
+ne
+ne
+ne
+enter 173
+play whistle
+w
+untie healer
+e
+e
+sw
+sw
+sw
+n
+n
+e
+e
+w
+w
+read edgardo
+enter carriage
+s
+s
+e
+remove all
+enter bed
+sleep
+get up
+wear tunic
+wear backpack
+get all
+w
+w
+s
+s
+s
+w
+w
+n
+read papers
+sign papers
+s
+e
+e
+n
+w
+knock on door
+butler, get arena
+call butler
+ask butler about hudan
+out
+e
+s
+enter carriage
+carriage driver, go to kumer offices
+out
+e
+s
+n
+w
+w
+sw
+s
+s
+s
+wait
+wait
+wait
+wait
+n
+n
+n
+ne
+e
+enter carriage
+carriage driver, go to valda hall
+out
+n
+w
+w
+hudan
+read hudan
+e
+e
+s
+enter carriage
+carriage driver, go to kumer offices
+out
+e
+n
+s
+w
+enter carriage
+carriage driver, go to guild compound
+out
+n
+tell healer about dora
+out
+enter carriage
+carriage driver, go to kumer offices
+out
+n

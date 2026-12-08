@@ -1,4 +1,6 @@
-# Partial route: ends after breaking the Virtual Reality vending machine.
+# Full route to the win (1001/1000). Times matter: Mario's sex conference runs 9:00-10:00,
+# Jamie's skydive 10:00-11:00, the church adventure opens after 11:00, and the game ends at midnight.
+# Pissing in the bathroom early avoids the skydiving accident. Empty lines answer [Press any key...].
 
 
 x papers
@@ -14,6 +16,7 @@ n
 e
 open tank
 read ballcock
+piss
 s
 turn on computer
 cd orfland
@@ -32,17 +35,37 @@ y
 download ovra
 y
 go venture
+1
+y
 download howto
 y
 go buggy
+1
+n
 download swat
 y
+3
+hello
+smoking gun
+\exit
 go plumb
+1
+y
 download biblio
 y
 go jump
 1
 n
+go havesex
+1
+y
+go venture
+1
+3
+hello
+\exit
+go plumb
+1
 go spend
 order 207
 order 208
@@ -89,6 +112,8 @@ take pizza
 open envelope
 open carton
 take all
+read book
+137
 i
 e
 open microwave
@@ -136,3 +161,220 @@ push 312
 take purse
 take watch
 i
+take paper
+x paper
+s
+se
+show ticket to taker
+se
+se
+talk to bobby
+e
+give purse to bouncer
+e
+put chip on red seventeen
+w
+nw
+nw
+nw
+w
+look
+talk to sysop
+velcro
+look
+take clipboard
+read clipboard
+e
+e
+e
+look
+ask doctor about password
+time
+w
+nw
+y
+
+go paranoid
+y
+go havesex
+1
+go venture
+3
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+time
+\exit
+go havesex
+3
+hello
+unlucky
+women
+\join 8
+\exit
+top
+7
+wear adaptor
+
+look
+i
+take all
+i
+s
+talk to clerk
+talk to clerk
+take key
+e
+open 102
+look
+z
+n
+look
+show sign to party
+take lens
+wear lens
+n
+w
+w
+look
+time
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+ask bartender about jamie
+talk to jamie
+
+d
+look
+d
+look
+d
+look
+open parachute
+d
+i
+ne
+e
+e
+show watch to doctor
+
+w
+w
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+aldeberan
+e
+s
+w
+n
+close left eye
+s
+e
+n
+e
+n
+z
+z
+z
+z
+z
+z
+z
+z
+light incense
+throw chip at virus
+se
+u
+w
+d
+ne
+look
+
+look
+tony
+sam
+3268d
+look
+look
+
+look
+
+w
+nw
+y
+
+logoff
+logoff
+cd orfland
+turborf

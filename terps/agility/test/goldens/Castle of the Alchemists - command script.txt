@@ -1,20 +1,175 @@
-# Partial route only: collect two treasures (not a win)
+# Partial route (not a win): arm with sword, rod, wand and pistol, kill the
+# dungeon and hall monsters (pick the weapon up again after each kill), then
+# ferry ruby, pouch, chest, coins and necklace to the Main Entrance (room 2).
+# The thief (Chance 2 while carrying a treasure in rooms >13) is dealt with
+# below, then the cups and ring come home: 125.
 
 
 w
 get lamp
 e
+e
+get rod
+get wand
+w
+n
+n
+e
+get pistol
+s
+open drawer
+get keys
+n
+n
+n
+w
+w
+s
+get sword
+e
+se
+s
+light lamp
+d
+attack bogeyman with sword
+get sword
+n
+attack troll with sword
+get sword
+n
+attack squid with rod
+get rod
+n
+attack zombie with pistol
+get pistol
+n
+attack skeleton with wand
+get wand
+w
+attack rat with sword
+get sword
+s
+attack werewolf with pistol
+get pistol
+s
+attack armor with wand
+get wand
+s
+attack ghoul with sword
+get sword
+s
+attack pumpkin with rod
+get rod
+e
+e
+drop rod
+drop wand
+drop sword
+drop pistol
+w
+w
+n
+n
+n
+n
+e
+get ruby
+s
+s
+get pouch
+s
+get chest
+s
+get coins
+nw
+n
+w
+s
+s
+drop ruby
+drop pouch
+drop chest
+drop coins
+w
+w
+get necklace
+e
+e
+drop necklace
+score
+# The Thief: fetch the magic sword (it kills the amphisbaena in the Playroom).
+# She strikes at fixed draws of her 2% chance (seed 1234): let her take the
+# pouch, then the coins, so the chest reaches her hideout (move toys in the
+# Playroom). Giving it ends her thefts; the bed hides everything she took.
+n
+n
+e
+s
+se
+n
+n
+n
+get magic sword
+n
+w
+s
+s
+s
+s
+e
+e
+get pouch
 n
 u
-s
-w
-get lance
-e
-n
+u
+d
 d
 s
+get coins
+n
+wait
+wait
+wait
+wait
+s
+get chest
 n
 u
+u
 e
-get mural
+move toys
+give chest to thief
+lie on bed
+get coins
+get chest
+get pouch
+get moonstone
+s
+attack amphisbaena with magic sword
+w
+d
+d
+s
+drop coins
+drop chest
+drop pouch
+drop moonstone
+w
+w
+n
+n
+get cups
+s
+s
+e
+e
+drop cups
+w
+w
+n
+get ring
+s
+e
+e
+drop ring
 score

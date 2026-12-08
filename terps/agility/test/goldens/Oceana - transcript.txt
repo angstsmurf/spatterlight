@@ -565,5 +565,3995 @@ chamber is the only exit.
 [ Inside Chamber                                        Score: 25    7:21 am ]
 You have put the card in the slot.
 
-> 
+> out
+[ Circular Room                                         Score: 25    7:22 am ]
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling are smooth and featureless.  In the center of the room there is a large cylindrical chamber that goes from the floor to the ceiling and is ten feet in diameter.  You notice that there are several tubes leading from the chamber to the ceiling.  There is a large door on the eastern side of the chamber.  The only exit is to the the north.
+
+> n
+[ East-West Corridor                                    Score: 25    7:23 am ]
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and west.  There are doors to the north and south.
+
+> e
+[ Corridor End                                          Score: 25    7:24 am ]
+
+Corridor End
+You are at the end of an e-w corridor.  The corridor continues to the west. There is a door to the south.
+
+> s
+[ Maintenance                                           Score: 25    7:25 am ]
+
+Maintenance
+You are in a large room.  There are many large workspaces and machines that
+could be used for repairing things here.  You notice that the ventilation duct
+in the eastern wall has been opened and a machine rests near it.  A large tube
+runs from one side of the machine into the vent.  The machine looks like an air
+filterer and must have been used to clean the air of the gas that was released
+by OCEANA's commander, when he tried to regain control of the base.  The only
+exit is to the north.
+   There is a beige machine here.
+   A maintenance robot is standing in one corner of the room.
+
+> turn on flashlight
+[ Maintenance                                           Score: 25    7:26 am ]
+The flashlight is now on!
+
+> e
+[ In the Ventilation Duct                               Score: 25    7:27 am ]
+
+In the Ventilation Duct
+You are presently in the ventilation duct that feeds air to the maintenance room.  It is a tight squeeze because of the large tube that is in the duct with you.  The duct continues to the east.
+
+> e
+[ Ventilation Duct                                      Score: 25    7:28 am ]
+
+Ventilation Duct
+You are crawling in a ventilation duct.  The duct continues to the west and to the south.
+
+> s
+[ Bottleneck in Duct                                    Score: 25    7:29 am ]
+
+Bottleneck in Duct
+The ventilation duct narrows further to the south and becomes too small for
+you to fit through it.
+   There is a small, green box with a green button on it here.
+
+> get box
+[ Bottleneck in Duct                                    Score: 25    7:30 am ]
+You are now carrying the green box.
+
+> n
+[ Ventilation Duct                                      Score: 25    7:31 am ]
+
+Ventilation Duct
+You are crawling in a ventilation duct.  The duct continues to the west and to the south.
+
+> w
+[ In the Ventilation Duct                               Score: 25    7:32 am ]
+
+In the Ventilation Duct
+You are presently in the ventilation duct that feeds air to the maintenance room.  It is a tight squeeze because of the large tube that is in the duct with you.  The duct continues to the east.
+
+> w
+[ Maintenance                                           Score: 25    7:33 am ]
+
+Maintenance
+You are in a large room.  There are many large workspaces and machines that
+could be used for repairing things here.  You notice that the ventilation duct
+in the eastern wall has been opened and a machine rests near it.  A large tube
+runs from one side of the machine into the vent.  The machine looks like an air
+filterer and must have been used to clean the air of the gas that was released
+by OCEANA's commander, when he tried to regain control of the base.  The only
+exit is to the north.
+   There is a beige machine here.
+   A maintenance robot is standing in one corner of the room.
+
+> turn off flashlight
+[ Maintenance                                           Score: 25    7:34 am ]
+The flashlight is now off!
+
+> n
+[ Corridor End                                          Score: 25    7:35 am ]
+
+Corridor End
+You are at the end of an e-w corridor.  The corridor continues to the west. There is a door to the south.
+
+> w
+[ East-West Corridor                                    Score: 25    7:36 am ]
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and west.  There are doors to the north and south.
+
+> w
+[ Bend                                                  Score: 25    7:37 am ]
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The corridor continues to the south and east.
+
+> s
+[ Corridor Junction                                     Score: 25    7:38 am ]
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  There is a
+closed green door in the eastern wall.
+   There is a green slot in the wall next to the green door.
+
+> w
+[ Long Corridor                                         Score: 25    7:39 am ]
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+
+> w
+[ Corridor Junction                                     Score: 25    7:40 am ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> s
+[ Elevator                                              Score: 25    7:41 am ]
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+
+> push green button
+[ Elevator                                              Score: 25    7:42 am ]
+You press the green button and wait.  The elevator doors close and the elevator begins to descend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Motor Room                                            Score: 30    7:43 am ]
+
+Motor Room
+You are in a room that has been carved out of solid bedrock.  The most
+prominent feature of the room is the large motor that occupies most of the
+southern half of the room.  The motor is behind the elevator and several cables
+run from the motor up into the ceiling.  Artificial lights have been strung
+across the ceiling to provide light.  The only exit is the elevator.  There is
+a white button next to the elevator.
+   A large cabinet rests against the western wall.
+
+> open cabinet
+[ Motor Room                                            Score: 30    7:44 am ]
+The large cabinet is now open.
+Inside, you see the following:
+   There a small rod here.
+   There is an turquoise card here.
+
+> look in cabinet
+[ Motor Room                                            Score: 30    7:45 am ]
+The cabinet is about six feet tall and has a door on its front.  It appears to
+be an ordinary cabinet.  It rests against the western wall.
+Which contains:
+   There a small rod here.
+   There is an turquoise card here.
+
+> get all from cabinet
+[ Motor Room                                            Score: 30    7:46 am ]
+There is nothing here that can be taken!
+
+> push cabinet
+[ Motor Room                                            Score: 35    7:47 am ]
+You push the cabinet and reveal a small passage in the western wall.
+
+> w
+[ Bedrock Passage                                       Score: 35    7:48 am ]
+
+Bedrock Passage
+You are standing at the southern end of a north-south passage carved out of solid bedrock.  Artificial lights have been strung across the ceiling to provide light.  A small passage leads east.
+
+> n
+[ Stalactite Room                                       Score: 35    7:49 am ]
+
+Stalactite Room
+You are in a large room that is filled with stalactites and stalagmites of all sizes.  On the western side of the room, the stalactites and stalagmites are in a formation that resembles fangs.  There is a ledge high up on the northern wall.  Near the ledge, a stalactite and a stalagmite have grown together to form a natural pillar.  The room is illuminated by lights strung along the ceiling.  A passage leads south.
+
+> u
+[ Narrow Ledge                                          Score: 35    7:50 am ]
+
+Narrow Ledge
+You are standing on a narrow ledge high up in a room filled with stalactites and stalagmites.  The ledge is only a foot wide and doesn't give you much room to stand on.  A natural pillar, which stretches from the ceiling to the floor of the room, is directly in front of you and is your only way off the ledge.  The ledge continues to the east.
+
+> e
+[ End of Ledge                                          Score: 35    7:51 am ]
+
+End of Ledge
+You are at the eastern end of a narrow ledge.  There is no way down here.
+   There is a white block here.
+
+> get block
+[ End of Ledge                                          Score: 35    7:52 am ]
+You are now carrying the white block.
+
+> w
+[ Narrow Ledge                                          Score: 35    7:53 am ]
+
+Narrow Ledge
+You are standing on a narrow ledge high up in a room filled with stalactites and stalagmites.  The ledge is only a foot wide and doesn't give you much room to stand on.  A natural pillar, which stretches from the ceiling to the floor of the room, is directly in front of you and is your only way off the ledge.  The ledge continues to the east.
+
+> d
+[ Stalactite Room                                       Score: 35    7:54 am ]
+
+Stalactite Room
+You are in a large room that is filled with stalactites and stalagmites of all sizes.  On the western side of the room, the stalactites and stalagmites are in a formation that resembles fangs.  There is a ledge high up on the northern wall.  Near the ledge, a stalactite and a stalagmite have grown together to form a natural pillar.  The room is illuminated by lights strung along the ceiling.  A passage leads south.
+
+> s
+[ Bedrock Passage                                       Score: 35    7:55 am ]
+
+Bedrock Passage
+You are standing at the southern end of a north-south passage carved out of solid bedrock.  Artificial lights have been strung across the ceiling to provide light.  A small passage leads east.
+
+> e
+[ Motor Room                                            Score: 35    7:56 am ]
+
+Motor Room
+You are in a room that has been carved out of solid bedrock.  The most
+prominent feature of the room is the large motor that occupies most of the
+southern half of the room.  The motor is behind the elevator and several cables
+run from the motor up into the ceiling.  Artificial lights have been strung
+across the ceiling to provide light.  A small passage leads west.  The only
+other exit is the elevator.  There is a white button next to the elevator.
+   A large cabinet rests against the western wall.
+      There a small rod here.
+      There is an turquoise card here.
+
+> get rod
+[ Motor Room                                            Score: 35    7:57 am ]
+You are now carrying the small rod.
+
+> get turquoise card
+[ Motor Room                                            Score: 35    7:58 am ]
+You are now carrying the turquoise card.
+
+> s
+[ Elevator                                              Score: 35    7:59 am ]
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+
+> push four button
+[ Elevator                                              Score: 35    8:00 am ]
+You press the four button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Corridor Junction                                     Score: 35    8:01 am ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> n
+[ Corridor                                              Score: 35    8:02 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the north and the south. There are doors to the east and west.
+
+> e
+[ Belt Room                                             Score: 35    8:03 am ]
+
+Belt Room
+You are in a medium-sized room with no noticeable features except the conveyor belt in the eastern wall.  The only exit is to the west.
+
+> put block on belt
+[ Belt Room                                             Score: 40    8:04 am ]
+You place the white block on the conveyor belt.  Almost immediately, the belt starts to move and the white block is carried off into the wall and out of sight.
+
+> drop broken module
+[ Belt Room                                             Score: 40    8:05 am ]
+You drop the broken module.
+
+> drop vial
+[ Belt Room                                             Score: 40    8:06 am ]
+You drop the small vial.
+
+> drop green box
+[ Belt Room                                             Score: 40    8:07 am ]
+You drop the green box.
+
+> w
+[ Corridor                                              Score: 40    8:08 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the north and the south. There are doors to the east and west.
+
+> s
+[ Corridor Junction                                     Score: 40    8:09 am ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> s
+[ Elevator                                              Score: 40    8:10 am ]
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+
+> push two button
+[ Elevator                                              Score: 40    8:11 am ]
+You press the two button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Northeast-Southwest Corridor                          Score: 40    8:12 am ]
+
+Northeast-Southwest Corridor
+This is a ne-sw corridor that curves to the south at its sw end.  The corridor
+leads off to the northeast and there is a door to the southeast.  A closed
+yellow door leads northwest.  To the south is the elevator and next to the
+elevator is a white button.  A large 2 has been printed on the western wall.
+   There is a yellow slot in the wall next to the yellow door.
+
+> ne
+[ Northeast-Southwest Corridor                          Score: 40    8:13 am ]
+
+Northeast-Southwest Corridor
+You are in a northeast-southwest corridor.  There is a door to the northwest. The corridor continues to the northeast and southwest.
+
+> ne
+[ Curve                                                 Score: 40    8:14 am ]
+
+Curve
+The corridor from the southwest curves to the southeast here.
+
+> se
+[ Ladder Room                                           Score: 40    8:15 am ]
+
+Ladder Room
+This is the end a nw-se corridor.  A ladder leads up from here and there is a crawl leading southeast.  There are doors to the northeast and southwest.
+
+> sw
+[ Robotics                                              Score: 40    8:16 am ]
+As you enter the room, a shiny robot turns to look at you.  It then moves to take up a position next to you.
+
+Robotics
+This room was apparently used for developing robots, but can never be used for
+that purpose again.  It looks like something went mad and tried to smash
+everything in the room.  The only exit is to the northeast.
+   A shiny robot is here, silently studying the room.
+
+> ne
+[ Ladder Room                                           Score: 40    8:17 am ]
+The shiny robot follows you.
+
+Ladder Room
+This is the end a nw-se corridor.  A ladder leads up from here and there is
+a crawl leading southeast.  There are doors to the northeast and southwest.
+   A shiny robot is here, silently studying the room.
+
+> nw
+[ Curve                                                 Score: 40    8:18 am ]
+The shiny robot follows you.
+
+Curve
+The corridor from the southwest curves to the southeast here.
+   A shiny robot is here, silently studying the room.
+
+> sw
+[ Northeast-Southwest Corridor                          Score: 40    8:19 am ]
+The shiny robot follows you.
+
+Northeast-Southwest Corridor
+You are in a northeast-southwest corridor.  There is a door to the northwest.
+The corridor continues to the northeast and southwest.
+   A shiny robot is here, silently studying the room.
+
+> sw
+[ Northeast-Southwest Corridor                          Score: 40    8:20 am ]
+The shiny robot follows you.
+
+Northeast-Southwest Corridor
+This is a ne-sw corridor that curves to the south at its sw end.  The corridor
+leads off to the northeast and there is a door to the southeast.  A closed
+yellow door leads northwest.  To the south is the elevator and next to the
+elevator is a white button.  A large 2 has been printed on the western wall.
+   There is a yellow slot in the wall next to the yellow door.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Elevator                                              Score: 40    8:21 am ]
+The shiny robot follows you.
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+   A shiny robot is here, silently studying the room.
+
+> push four button
+[ Elevator                                              Score: 40    8:22 am ]
+You press the four button and wait.  The elevator doors close and the elevator begins to descend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Corridor Junction                                     Score: 40    8:23 am ]
+The shiny robot follows you.
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is
+an elevator to the south.  The elevator must be at this floor because the
+elevator door is open.  Next to the elevator door is a white button.  Corridors
+lead off to the north and east.  There is a large 4 printed on the western
+wall.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Long Corridor                                         Score: 40    8:24 am ]
+The shiny robot follows you.
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Corridor Junction                                     Score: 40    8:25 am ]
+The shiny robot follows you.
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  There is a
+closed green door in the eastern wall.
+   There is a green slot in the wall next to the green door.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Bend                                                  Score: 40    8:26 am ]
+The shiny robot follows you.
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The
+corridor continues to the south and east.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ East-West Corridor                                    Score: 40    8:27 am ]
+The shiny robot follows you.
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and
+west.  There are doors to the north and south.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Control Booth                                         Score: 40    8:28 am ]
+The shiny robot follows you.
+
+Control Booth
+You are in a control booth which was probably used to control activities on the
+hangar deck visible through the windows.  There are control panels in front of
+you.  You can enter the hangar deck through the door to the east.  The only
+other exit is to the south.
+   A shiny robot is here, silently studying the room.
+
+> e
+As you move to enter the hangar deck, the shiny robot says, "Do you wish to go to OCEANA's missile complex?"
+
+Yes or no?  y
+[ Hangar Deck                                           Score: 40    8:29 am ]
+The shiny robot walks over to the controls for the hangar deck and stands in front of them.  It turns to you and says, "I will operate the controls from here and will remotely pilot the sub presently in the hangar to the missile complex."  You then turn and enter the hangar deck.
+
+Hangar Deck
+You are in OCEANA's hangar deck.  It is very large and could probably house several underwater craft.  Most prominant is the huge metal door to the north. There are two sets of large clamps in the hangar.  These clamps must be for holding craft that cannot support themselves when not submersed.  Over in one corner of the hangar deck, there is a small submarine.  The only exit is up the stairs to the west.
+
+> yes
+I don't understand 'yes' as a verb.
+
+> enter
+[ Inside the Submarine                                  Score: 40    8:35 am ]
+You enter the sub and sit down.  The hatch closes and seals behind you.  You look out the window and see the hangar deck flood with water.  When the deck is filled, the huge metal door swings open.  The submarine's engine comes to life and the sub leaves the hangar.  You watch rocks and fish go by as the sub proceeds on its journey.  After a few minutes pass, you see that you are nearing a mountain.  You can see a metalic structure attached to the side of the mountain with a large, open metal door in one side.  The sub enters the door and comes to a rest in the middle of a small hangar deck.  The huge metal door swings closed and the deck is pumped dry.  Behind you, the hatch unseals and opens.  As you stand up you hear the shiny robot's voice coming from a speaker.  "When you enter the sub again, I will automatically begin procedures to return you to OCEANA."
+
+Inside the Submarine
+You are inside a small submarine.  In front of you are the submarine's controls and the hatch is behind you.  You can look through the window and see the hangar deck and the big door.
+
+> exit
+[ Small Hangar                                          Score: 45    8:36 am ]
+
+Small Hangar
+You are in a small hangar deck.  It's only about a third of the size of OCEANA's hanger deck.  Most prominant is the huge metal door to the south.  In the center of the room is the submarine you came in.  The only exit is to the north.
+
+> n
+[ Tan Corridor                                          Score: 45    8:37 am ]
+
+Tan Corridor
+You are at the southern end of a north-south corridor.  The walls, ceiling and and floor are all tan colored.  The corridor continues to the north and there is a door to the south.  On the southern wall next to the door is a window through which you can see a small hangar deck.  Under the window is a control panel.
+
+> n
+[ Corridor Junction                                     Score: 45    8:38 am ]
+
+Corridor Junction
+You are standing at the junction of two tan corridors.  One is an east-west
+corridor and the other is a north-south corridor.  Corridors continue east,
+west and south.  There is also a closed turquoise door in the northern wall.
+   There is a turquoise slot in the wall next to the turquoise door.
+
+> e
+[ East End                                              Score: 45    8:39 am ]
+
+East End
+You are at the eastern end of an east-west corridor with tan walls.  There is a door in the eastern wall.
+
+> e
+[ Examination Room                                      Score: 45    8:40 am ]
+
+Examination Room
+You are standing in a large room filled with tables.  Most of the tables are
+empty, but it is apparent that this room was used to study artifacts produced
+by the excavation of the site you heard about.  The only exit is to the west.
+   There is a blue crystal here.
+
+> get crystal
+[ Examination Room                                      Score: 45    8:41 am ]
+You are now carrying the blue crystal.
+
+> w
+[ East End                                              Score: 45    8:42 am ]
+
+East End
+You are at the eastern end of an east-west corridor with tan walls.  There is a door in the eastern wall.
+
+> w
+[ Corridor Junction                                     Score: 45    8:43 am ]
+
+Corridor Junction
+You are standing at the junction of two tan corridors.  One is an east-west
+corridor and the other is a north-south corridor.  Corridors continue east,
+west and south.  There is also a closed turquoise door in the northern wall.
+   There is a turquoise slot in the wall next to the turquoise door.
+
+> put turquoise card in turquoise slot
+[ Corridor Junction                                     Score: 45    8:44 am ]
+You slip the turquoise card into the turquoise slot and the turquoise door slides open.
+
+> n
+[ Pillar Room                                           Score: 50    8:45 am ]
+It is pitch black.  You can see nothing, not even your hands.
+
+> turn on flashlight
+[ Pillar Room                                           Score: 50    8:46 am ]
+The flashlight is now on!
+
+> n
+[ Short Passage                                         Score: 50    8:47 am ]
+
+Short Passage
+You are in a short n-s passage.  The passage continues to the north and south.
+
+> n
+[ South of Pyramid                                      Score: 50    8:48 am ]
+
+South of Pyramid
+You are standing to the south of a large pyramid.  The pyramid is at least 50 yards high, has smooth sloping sides and has a flat top.  On the pyramid's top you can see four pillars that connect it to the ceiling.  The pyramid's surface is a very smooth, polished substance that would make climbing up the side difficult.  There is an exit to the south and you can walk around the pyramid to the east or west.
+
+> e
+[ Southeast of Pyramid                                  Score: 50    8:49 am ]
+
+Southeast of Pyramid
+You are standing at the southwest corner of the pyramid.  You can walk around the pyramid to the north or west.
+
+> n
+[ East of Pyramid                                       Score: 50    8:50 am ]
+
+East of Pyramid
+You are standing east of the pyramid.  The eastern wall of the room is covered inscriptions.  You can walk around the pyramid to the north or south.
+
+> n
+[ Northeast of Pyramid                                  Score: 50    8:51 am ]
+
+Northeast of Pyramid
+You are standing at the northeast corner of the pyramid.  You can walk around
+the pyramid to the west or south.
+   There is a orange card here.
+
+> get orange card
+[ Northeast of Pyramid                                  Score: 50    8:52 am ]
+You are now carrying the orange card.
+
+> s
+[ East of Pyramid                                       Score: 50    8:53 am ]
+
+East of Pyramid
+You are standing east of the pyramid.  The eastern wall of the room is covered inscriptions.  You can walk around the pyramid to the north or south.
+
+> s
+[ Southeast of Pyramid                                  Score: 50    8:54 am ]
+
+Southeast of Pyramid
+You are standing at the southwest corner of the pyramid.  You can walk around the pyramid to the north or west.
+
+> w
+[ South of Pyramid                                      Score: 50    8:55 am ]
+
+South of Pyramid
+You are standing to the south of a large pyramid.  The pyramid is at least 50 yards high, has smooth sloping sides and has a flat top.  On the pyramid's top you can see four pillars that connect it to the ceiling.  The pyramid's surface is a very smooth, polished substance that would make climbing up the side difficult.  There is an exit to the south and you can walk around the pyramid to the east or west.
+
+> s
+[ Pillar Room                                           Score: 50    8:56 am ]
+
+Pillar Room
+You are standing in a room dominated by two large stone pillars that are in
+front of the northern wall.  The pillars are smooth and stretch from the floor
+to the ceiling.  As the pillars near the ceiling they narrow slightlty.  You
+notice a passage in the northern wall between the pillars.  The room's southern
+wall is a tan wall that is part of the complex.  There is a ladder attached to
+the western wall.  The ladder leads up to an opening in the ceiling near the
+western wall.  The only other exit is the open turquoise door in the southern
+wall.
+   There is a turquoise slot in the wall next to the turquoise door.
+
+> s
+[ Corridor Junction                                     Score: 50    8:57 am ]
+
+Corridor Junction
+You are standing at the junction of two tan corridors.  One is an east-west
+corridor and the other is a north-south corridor.  Corridors continue east,
+west and south.  There is also an open turquoise door leading north.
+   There is a turquoise slot in the wall next to the turquoise door.
+      There is an turquoise card here.
+
+> turn off flashlight
+[ Corridor Junction                                     Score: 50    8:58 am ]
+The flashlight is now off!
+
+> s
+[ Tan Corridor                                          Score: 50    8:59 am ]
+
+Tan Corridor
+You are at the southern end of a north-south corridor.  The walls, ceiling and and floor are all tan colored.  The corridor continues to the north and there is a door to the south.  On the southern wall next to the door is a window through which you can see a small hangar deck.  Under the window is a control panel.
+
+> s
+[ Small Hangar                                          Score: 50    9:00 am ]
+
+Small Hangar
+You are in a small hangar deck.  It's only about a third of the size of OCEANA's hanger deck.  Most prominant is the huge metal door to the south.  In the center of the room is the submarine you came in.  The only exit is to the north.
+
+> enter
+[ Inside the Submarine                                  Score: 50    9:06 am ]
+You enter the sub and sit down.  The hatch closes and seals behind you.  You look out the window and see the hangar deck flood with water.  When the deck is filled, the huge metal door swings open.  The submarine's engine comes to life and the sub leaves the hangar.  You watch rocks and fish go by as the sub proceeds on its journey.  After a few minutes pass, you see OCEANA directly ahead.  A large, metal door is open on one side of OCEANA and the sub is heading directly for it.  The sub enters the hangar deck and comes to a rest in one corner.  You watch as the metal door swings closed and the deck is pumped dry.  Behind you, the hatch unseals and opens.  As you stand you hear the shiny robot's voice coming from a speaker, "I will wait for you in the control booth."
+
+Inside the Submarine
+You are inside a small submarine.  In front of you are the submarine's controls and the hatch is behind you.  You can look through the window and see the hangar deck and the big door.
+
+> exit
+[ Hangar Deck                                           Score: 50    9:07 am ]
+
+Hangar Deck
+You are in OCEANA's hangar deck.  It is very large and could probably house several underwater craft.  Most prominant is the huge metal door to the north. There are two sets of large clamps in the hangar.  These clamps must be for holding craft that cannot support themselves when not submersed.  Over in one corner of the hangar deck, there is a small submarine.  The only exit is up the stairs to the west.
+
+> w
+[ Control Booth                                         Score: 50    9:08 am ]
+As you enter the control booth, the shiny robot leaves the control panel and takes up a position next to you.
+
+Control Booth
+You are in a control booth which was probably used to control activities on the
+hangar deck visible through the windows.  There are control panels in front of
+you.  You can enter the hangar deck through the door to the east.  The only
+other exit is to the south.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ East-West Corridor                                    Score: 50    9:09 am ]
+The shiny robot follows you.
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and
+west.  There are doors to the north and south.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Bend                                                  Score: 50    9:10 am ]
+The shiny robot follows you.
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The
+corridor continues to the south and east.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Corridor Junction                                     Score: 50    9:11 am ]
+The shiny robot follows you.
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  There is a
+closed green door in the eastern wall.
+   There is a green slot in the wall next to the green door.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Long Corridor                                         Score: 50    9:12 am ]
+The shiny robot follows you.
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Corridor Junction                                     Score: 50    9:13 am ]
+The shiny robot follows you.
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is
+an elevator to the south.  The elevator must be at this floor because the
+elevator door is open.  Next to the elevator door is a white button.  Corridors
+lead off to the north and east.  There is a large 4 printed on the western
+wall.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Elevator                                              Score: 50    9:14 am ]
+The shiny robot follows you.
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+   A shiny robot is here, silently studying the room.
+
+> push two button
+[ Elevator                                              Score: 50    9:15 am ]
+You press the two button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Northeast-Southwest Corridor                          Score: 50    9:16 am ]
+The shiny robot follows you.
+
+Northeast-Southwest Corridor
+This is a ne-sw corridor that curves to the south at its sw end.  The corridor
+leads off to the northeast and there is a door to the southeast.  A closed
+yellow door leads northwest.  To the south is the elevator and next to the
+elevator is a white button.  A large 2 has been printed on the western wall.
+   There is a yellow slot in the wall next to the yellow door.
+   A shiny robot is here, silently studying the room.
+
+> ne
+[ Northeast-Southwest Corridor                          Score: 50    9:17 am ]
+The shiny robot follows you.
+
+Northeast-Southwest Corridor
+You are in a northeast-southwest corridor.  There is a door to the northwest.
+The corridor continues to the northeast and southwest.
+   A shiny robot is here, silently studying the room.
+
+> ne
+[ Curve                                                 Score: 50    9:18 am ]
+The shiny robot follows you.
+
+Curve
+The corridor from the southwest curves to the southeast here.
+   A shiny robot is here, silently studying the room.
+
+> se
+[ Ladder Room                                           Score: 50    9:19 am ]
+The shiny robot follows you.
+
+Ladder Room
+This is the end a nw-se corridor.  A ladder leads up from here and there is
+a crawl leading southeast.  There are doors to the northeast and southwest.
+   A shiny robot is here, silently studying the room.
+
+> se
+[ Small Passage                                         Score: 50    9:20 am ]
+The shiny robot follows you.
+
+Small Passage
+You are crawling in a small passage that curves to the south.  The passage
+also continues to the northwest.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Small Passage                                         Score: 50    9:21 am ]
+The shiny robot follows you.
+
+Small Passage
+You are crawling in a maze of small passages all the same.
+   A shiny robot is here, silently studying the room.
+
+> se
+[ Dead End                                              Score: 50    9:22 am ]
+The shiny robot follows you.
+
+Dead End
+You have reached a dead end.
+   There is a crystaline cylinder here.
+   A shiny robot is here, silently studying the room.
+
+> get cylinder
+[ Dead End                                              Score: 50    9:23 am ]
+You are now carrying the crystaline cylinder.
+
+> n
+[ Small Passage                                         Score: 50    9:24 am ]
+The shiny robot follows you.
+
+Small Passage
+You are crawling in a maze of small passages all the same.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Small Passage                                         Score: 50    9:25 am ]
+The shiny robot follows you.
+
+Small Passage
+You are crawling in a small passage that curves to the south.  The passage
+also continues to the northwest.
+   A shiny robot is here, silently studying the room.
+
+> nw
+[ Ladder Room                                           Score: 50    9:26 am ]
+The shiny robot follows you.
+
+Ladder Room
+This is the end a nw-se corridor.  A ladder leads up from here and there is
+a crawl leading southeast.  There are doors to the northeast and southwest.
+   A shiny robot is here, silently studying the room.
+
+> nw
+[ Curve                                                 Score: 50    9:27 am ]
+The shiny robot follows you.
+
+Curve
+The corridor from the southwest curves to the southeast here.
+   A shiny robot is here, silently studying the room.
+
+> sw
+[ Northeast-Southwest Corridor                          Score: 50    9:28 am ]
+The shiny robot follows you.
+
+Northeast-Southwest Corridor
+You are in a northeast-southwest corridor.  There is a door to the northwest.
+The corridor continues to the northeast and southwest.
+   A shiny robot is here, silently studying the room.
+
+> sw
+[ Northeast-Southwest Corridor                          Score: 50    9:29 am ]
+The shiny robot follows you.
+
+Northeast-Southwest Corridor
+This is a ne-sw corridor that curves to the south at its sw end.  The corridor
+leads off to the northeast and there is a door to the southeast.  A closed
+yellow door leads northwest.  To the south is the elevator and next to the
+elevator is a white button.  A large 2 has been printed on the western wall.
+   There is a yellow slot in the wall next to the yellow door.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Elevator                                              Score: 50    9:30 am ]
+The shiny robot follows you.
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+   A shiny robot is here, silently studying the room.
+
+> push five button
+[ Elevator                                              Score: 50    9:31 am ]
+You press the five button and wait.  The elevator doors close and the elevator begins to descend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Short Corridor                                        Score: 50    9:32 am ]
+The shiny robot follows you.
+
+Short Corridor
+You are in a short n-s corridor.  The elevator is to the south.  Next to the
+elevator is a white button.  A closed orange door leads north.  Doors also lead
+east and west.  There is a large 5 printed on the western wall.
+   There is an orange slot in the wall next to the orange door.
+   A shiny robot is here, silently studying the room.
+
+> put orange card in orange slot
+[ Short Corridor                                        Score: 50    9:33 am ]
+You slip the orange card into the orange slot and the orange door slides open.
+
+> n
+[ Power Core Control Room                               Score: 55    9:34 am ]
+The shiny robot follows you.
+
+Power Core Control Room
+You are in a large room.  Every wall contains control panels and power level
+indicators.  This room must be the control room for the main power core.  You
+can even hear the throbbing of the power core through the southeastern wall.
+An open orange door leads south and a closed access hatch leads southeast.
+There is also an exit to the north.
+   There is an orange slot in the wall next to the orange door.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Storage Room                                          Score: 55    9:35 am ]
+The shiny robot follows you.
+
+Storage Room
+This room is little more than a broom closet.  The only exit is to the south.
+   There is a radiation suit here.
+   A shiny robot is here, silently studying the room.
+
+> get suit
+[ Storage Room                                          Score: 55    9:36 am ]
+You are now carrying the radiation suit.
+
+> wear suit
+[ Storage Room                                          Score: 55    9:37 am ]
+You are now wearing the radiation suit.
+
+> s
+[ Power Core Control Room                               Score: 55    9:38 am ]
+The shiny robot follows you.
+
+Power Core Control Room
+You are in a large room.  Every wall contains control panels and power level
+indicators.  This room must be the control room for the main power core.  You
+can even hear the throbbing of the power core through the southeastern wall.
+An open orange door leads south and a closed access hatch leads southeast.
+There is also an exit to the north.
+   There is an orange slot in the wall next to the orange door.
+   A shiny robot is here, silently studying the room.
+
+> turn dial
+[ Power Core Control Room                               Score: 55    9:39 am ]
+You turn the black dial to the OFF position and wait.  You see the indicators on the control panel drop until they read zero.  The lights flicker momentarily before a light on the control panel lights up that indicates that an emergency generator has kicked in to power the lights and other essential systems.  The throbbing of the core has stopped and the room has become quiet.
+
+> open outer hatch
+[ Power Core Control Room                               Score: 55    9:40 am ]
+The outer hatch is now open.
+
+> se
+[ Access Room                                           Score: 55    9:41 am ]
+The shiny robot follows you.
+
+Access Room
+This is a room that resembles an airlock.  The walls look like they are lined
+with lead.  The outer access hatch is to the northwest and the inner access
+hatch is to the southeast.  The outer hatch is open and the inner hatch is
+closed.
+   A shiny robot is here, silently studying the room.
+
+> close outer hatch
+[ Access Room                                           Score: 55    9:42 am ]
+The outer hatch is now closed.
+
+> open inner hatch
+[ Access Room                                           Score: 55    9:43 am ]
+The inner hatch is now open.
+
+> se
+[ Power Core Room                                       Score: 55    9:44 am ]
+The shiny robot follows you.
+
+Power Core Room
+You are standing in a heavily shielded room whose purpose is to house the power
+core itself.  The room is absolutely quiet and the vibrations of the core are
+gone.  The only exit is through the inner hatch, which is open.
+   The power core itself is in the center of the room.
+   There is a green card here.
+   A shiny robot is here, silently studying the room.
+
+> open core
+[ Power Core Room                                       Score: 55    9:45 am ]
+The power core is now open.
+Inside, you see the following:
+   There is a slightly melted, crystaline cylinder here.
+
+> get melted cylinder
+[ Power Core Room                                       Score: 55    9:46 am ]
+You are now carrying the melted cylinder.
+
+> put crystaline cylinder in core
+[ Power Core Room                                       Score: 65    9:47 am ]
+You have put the cylinder in the core.
+
+> close core
+[ Power Core Room                                       Score: 65    9:48 am ]
+The power core is now closed.
+
+> get green card
+[ Power Core Room                                       Score: 65    9:49 am ]
+You are now carrying the green card.
+
+> nw
+[ Access Room                                           Score: 65    9:50 am ]
+The shiny robot follows you.
+
+Access Room
+This is a room that resembles an airlock.  The walls look like they are lined
+with lead.  The outer access hatch is to the northwest and the inner access
+hatch is to the southeast.  The outer hatch is closed and the inner hatch is
+open.
+   A shiny robot is here, silently studying the room.
+
+> close inner hatch
+[ Access Room                                           Score: 65    9:51 am ]
+The inner hatch is now closed.
+
+> open outer hatch
+[ Access Room                                           Score: 65    9:52 am ]
+The outer hatch is now open.
+
+> nw
+[ Power Core Control Room                               Score: 65    9:53 am ]
+The shiny robot follows you.
+
+Power Core Control Room
+You are in a large room.  Every wall contains control panels and power level
+indicators.  This room must be the control room for the main power core.  Since
+the core has been shutdown, the room is quiet.  An open orange door leads
+south and an open access hatch leads southeast.  There is also an exit to the
+north.
+   There is an orange slot in the wall next to the orange door.
+   A shiny robot is here, silently studying the room.
+
+> close outer hatch
+[ Power Core Control Room                               Score: 65    9:54 am ]
+The outer hatch is now closed.
+
+> turn dial
+[ Power Core Control Room                               Score: 65    9:55 am ]
+You turn the black dial to the ON postion and wait.  You watch the indicators rise until they indicate the core is functioning at 2/3 capacity.  The lights flicker momentarily as they and other essential systems are switched over to the core for their power.  You can hear the throbbing of the core again.
+
+> remove suit
+[ Power Core Control Room                               Score: 65    9:56 am ]
+You remove the radiation suit.
+
+> drop melted cylinder
+[ Power Core Control Room                               Score: 65    9:57 am ]
+You drop the melted cylinder.
+
+> s
+[ Short Corridor                                        Score: 65    9:58 am ]
+The shiny robot follows you.
+
+Short Corridor
+You are in a short n-s corridor.  The elevator is to the south.  Next to the
+elevator is a white button.  An open orange door leads north.  Doors also lead
+east and west.  There is a large 5 printed on the western wall.
+   There is an orange slot in the wall next to the orange door.
+      There is a orange card here.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Elevator                                              Score: 65    9:59 am ]
+The shiny robot follows you.
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+   A shiny robot is here, silently studying the room.
+
+> push three button
+[ Elevator                                              Score: 65   10:00 am ]
+You press the three button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Wide Corridor                                         Score: 65   10:01 am ]
+The shiny robot follows you.
+
+Wide Corridor
+This is a wide e-w corridor.  There is a door to the north and the corridor
+continues to the east.  The elevator is to the south.  Next to the elevator is
+a white button.  A large 3 is printed on the western wall.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Gym                                                   Score: 65   10:02 am ]
+The shiny robot follows you.
+
+Gym
+You are in a large room that might have been a gymnasium.  However, it looks
+like something went on a mad rampage and crushed, mangled and destroyed
+everything in the room.  The only exit is to the south.
+   There is a red card here.
+   A damaged robot is moving around in here, wrecking everything it sees.
+   A shiny robot is here, silently studying the room.
+
+> get red card
+[ Gym                                                   Score: 70   10:03 am ]
+The damaged robot stops its rampage when it notices the shiny robot.  It studies the shiny robot for a few seconds.  Then, without any warning, the damaged robot wildly charges the shiny robot and the two robots begin to fight. As the fight proceeds, the hole in the side of the damaged robot's head starts to smoke and spark a lot.  As you jump for cover behind a pile of scrap metal, the damaged robot explodes.  When you look again, all that's left of the robots is a pile of charred robot parts. You are now carrying the red card.
+
+> look
+[ Gym                                                   Score: 70   10:04 am ]
+
+Gym
+You are in a large room that might have been a gymnasium.  However, it looks
+like something went on a mad rampage and crushed, mangled and destroyed
+everything in the room.  The only exit is to the south.
+   There are some robot parts here.
+
+> s
+[ Wide Corridor                                         Score: 70   10:05 am ]
+
+Wide Corridor
+This is a wide e-w corridor.  There is a door to the north and the corridor continues to the east.  The elevator is to the south.  Next to the elevator is a white button.  A large 3 is printed on the western wall.
+
+> s
+[ Elevator                                              Score: 70   10:06 am ]
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+
+> push four button
+[ Elevator                                              Score: 70   10:07 am ]
+You press the four button and wait.  The elevator doors close and the elevator begins to descend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Corridor Junction                                     Score: 70   10:08 am ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> e
+[ Long Corridor                                         Score: 70   10:09 am ]
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+
+> e
+[ Corridor Junction                                     Score: 70   10:10 am ]
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  There is a
+closed green door in the eastern wall.
+   There is a green slot in the wall next to the green door.
+
+> put green card in green slot
+[ Corridor Junction                                     Score: 70   10:11 am ]
+You slip the green card into the green slot and the green door slides open.
+
+> e
+[ Weapon Storage                                        Score: 75   10:12 am ]
+
+Weapon Storage
+You are in a small room which might have been used to store weapons.  There
+doesn't seem to be much here now, though.  There is an open green door to the
+east.
+   There is a green slot in the wall next to the green door.
+   There is a laser gun here.
+
+> get gun
+[ Weapon Storage                                        Score: 75   10:13 am ]
+You are now carrying the laser gun.
+
+> w
+[ Corridor Junction                                     Score: 75   10:14 am ]
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  An open green
+door leads east.
+   There is a green slot in the wall next to the green door.
+      There is a green card here.
+
+> w
+[ Long Corridor                                         Score: 75   10:15 am ]
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+
+> w
+[ Corridor Junction                                     Score: 75   10:16 am ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> n
+[ Corridor                                              Score: 75   10:17 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the north and the south. There are doors to the east and west.
+
+> n
+[ Corridor                                              Score: 75   10:18 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the south.  There are doors to the north and east.
+
+> n
+[ Equipment Room                                        Score: 75   10:19 am ]
+
+Equipment Room
+The inhabitants of OCEANA must have used this room to put on their diving
+equipment before entering the airlock to the west.  The inner airlock door is
+open.  There is also an exit to the south.
+   There is some scuba gear here.
+
+> get scuba gear
+[ Equipment Room                                        Score: 75   10:20 am ]
+You are now carrying the scuba gear.
+
+> s
+[ Corridor                                              Score: 75   10:21 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the south.  There are doors to the north and east.
+
+> s
+[ Corridor                                              Score: 75   10:22 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the north and the south. There are doors to the east and west.
+
+> s
+[ Corridor Junction                                     Score: 75   10:23 am ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> e
+[ Long Corridor                                         Score: 75   10:24 am ]
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+
+> e
+[ Corridor Junction                                     Score: 75   10:25 am ]
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  An open green
+door leads east.
+   There is a green slot in the wall next to the green door.
+      There is a green card here.
+
+> n
+[ Bend                                                  Score: 75   10:26 am ]
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The corridor continues to the south and east.
+
+> e
+[ East-West Corridor                                    Score: 75   10:27 am ]
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and west.  There are doors to the north and south.
+
+> s
+[ Circular Room                                         Score: 75   10:28 am ]
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling are smooth and featureless.  In the center of the room there is a large cylindrical chamber that goes from the floor to the ceiling and is ten feet in diameter.  You notice that there are several tubes leading from the chamber to the ceiling.  There is a large door on the eastern side of the chamber.  The only exit is to the the north.
+
+> drop yellow card
+[ Circular Room                                         Score: 75   10:29 am ]
+You drop the yellow card.
+
+> drop red card
+[ Circular Room                                         Score: 75   10:30 am ]
+You drop the red card.
+
+> drop pink key
+[ Circular Room                                         Score: 75   10:31 am ]
+You drop the pink key.
+
+> drop sphere
+[ Circular Room                                         Score: 75   10:32 am ]
+You drop the silver sphere.
+
+> drop blue crystal
+[ Circular Room                                         Score: 75   10:33 am ]
+You drop the blue crystal.
+
+> n
+[ East-West Corridor                                    Score: 75   10:34 am ]
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and west.  There are doors to the north and south.
+
+> e
+[ Corridor End                                          Score: 75   10:35 am ]
+
+Corridor End
+You are at the end of an e-w corridor.  The corridor continues to the west. There is a door to the south.
+
+> s
+[ Maintenance                                           Score: 75   10:36 am ]
+
+Maintenance
+You are in a large room.  There are many large workspaces and machines that
+could be used for repairing things here.  You notice that the ventilation duct
+in the eastern wall has been opened and a machine rests near it.  A large tube
+runs from one side of the machine into the vent.  The machine looks like an air
+filterer and must have been used to clean the air of the gas that was released
+by OCEANA's commander, when he tried to regain control of the base.  The only
+exit is to the north.
+   There is a beige machine here.
+   A maintenance robot is standing in one corner of the room.
+
+> get beige machine
+[ Maintenance                                           Score: 75   10:37 am ]
+You are now carrying the beige machine.
+
+> n
+[ Corridor End                                          Score: 75   10:38 am ]
+
+Corridor End
+You are at the end of an e-w corridor.  The corridor continues to the west. There is a door to the south.
+
+> w
+[ East-West Corridor                                    Score: 75   10:39 am ]
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and west.  There are doors to the north and south.
+
+> s
+[ Circular Room                                         Score: 75   10:40 am ]
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling
+are smooth and featureless.  In the center of the room there is a large
+cylindrical chamber that goes from the floor to the ceiling and is ten feet
+in diameter.  You notice that there are several tubes leading from the chamber
+to the ceiling.  There is a large door on the eastern side of the chamber.  The
+only exit is to the the north.
+   There is an yellow card here.
+   There is a red card here.
+   There is a pink key here.
+   There is a silver sphere here.
+   There is a blue crystal here.
+
+> enter
+[ Inside Chamber                                        Score: 75   10:41 am ]
+
+Inside Chamber
+The chamber is cylindrical with a diameter of ten yards.  The walls are smooth
+and are made from metal several inches thick.  The floor is a grating through
+which you can see nothing except darkness.  On the northern wall there are two
+buttons.  One button is blue and the other is red.  The buttons are side by
+side with the red button on the left.  The door in the eastern side of the
+chamber is the only exit.
+   There is a blue slot centerd beneath the two buttons.
+      There is a blue card here.
+
+> wear scuba gear
+[ Inside Chamber                                        Score: 75   10:42 am ]
+You are now wearing the scuba gear.
+
+> turn on flashlight
+[ Inside Chamber                                        Score: 75   10:43 am ]
+The flashlight is now on!
+
+> push red button
+[ Inside Chamber                                        Score: 75   10:44 am ]
+You push the red button and nothing happens.  A few seconds pass and you notice that the floor has begun to glow.  You suddenly get a tingling sensation all over your body and you see only a blur of colors.  This lasts only a short time.  After the effects pass, you feel perfectly normal.
+
+> e
+[ Circular Room                                         Score: 80   10:45 am ]
+As you open the chamber's door to leave, the room floods with water.  You find the room outside the chamber completely underwater.
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling are smooth and featureless.  In the center of the room there is a large cylindrical chamber that goes from the floor to the ceiling and is ten feet in diameter.  You notice that there are several tubes leading from the chamber to the ceiling.  There is a large door on the eastern side of the chamber.  The only exit is to the east.
+
+> e
+[ Granite Passage                                       Score: 80   10:46 am ]
+
+Granite Passage
+This passage seems to have been carved out of solid granite.  The passage
+continues to the west and east.
+   There is a small, orange colored fish swimming around here.
+
+> e
+[ Intersection                                          Score: 80   10:47 am ]
+
+Intersection
+You are standing at the intersection of an e-w passage with a n-s passage. There is a large fissure in the eastern wall.  The fissure looks like it was created after these passages were made and must be why the entire area is flooded with water.
+
+> e
+[ Outside Fissure                                       Score: 80   10:48 am ]
+
+Outside Fissure
+You are outside the fissure and are at the bottom of the ocean.  The fissure
+leads is to you west and leads back inside the mountain.  Far to the northeast
+you can see OCEANA.  The water is murkey but there is enough light filtering
+down from the surface to see by.  There are numerous seaweed plants growing
+here and you see various types of fish swiming around.  You also notice a ledge
+above you sticking out of the face of the mountain.
+   There is some ugly seaweed here.
+
+> get seaweed
+[ Outside Fissure                                       Score: 80   10:49 am ]
+You are now carrying the ugly seaweed.
+
+> w
+[ Intersection                                          Score: 80   10:50 am ]
+
+Intersection
+You are standing at the intersection of an e-w passage with a n-s passage. There is a large fissure in the eastern wall.  The fissure looks like it was created after these passages were made and must be why the entire area is flooded with water.
+
+> w
+[ Granite Passage                                       Score: 80   10:51 am ]
+
+Granite Passage
+This passage seems to have been carved out of solid granite.  The passage
+continues to the west and east.
+   There is a small, orange colored fish swimming around here.
+
+> give seaweed to fish
+[ Granite Passage                                       Score: 90   10:52 am ]
+You offer the seaweed to the small fish.  He quickly eats it out of your hand. The small fish then swims to take a position next to you.  He seems to want to be your friend.
+
+> e
+[ Intersection                                          Score: 90   10:53 am ]
+The small fish swims along behind you.
+
+Intersection
+You are standing at the intersection of an e-w passage with a n-s passage.
+There is a large fissure in the eastern wall.  The fissure looks like it was
+created after these passages were made and must be why the entire area is
+flooded with water.
+   There is a small, orange colored fish swimming around here.
+
+> e
+[ Outside Fissure                                       Score: 90   10:54 am ]
+The small fish swims along behind you.
+
+Outside Fissure
+You are outside the fissure and are at the bottom of the ocean.  The fissure
+leads is to you west and leads back inside the mountain.  Far to the northeast
+you can see OCEANA.  The water is murkey but there is enough light filtering
+down from the surface to see by.  There are numerous seaweed plants growing
+here and you see various types of fish swiming around.  You also notice a ledge
+above you sticking out of the face of the mountain.
+   There is a small, orange colored fish swimming around here.
+
+> u
+[ Ledge                                                 Score: 90   10:55 am ]
+The small fish swims along behind you.
+
+Ledge
+You are on a ledge on an undersea mountain.  Through the murky water, you can
+see OCEANA far to the northeast.
+   There is a large rock here.
+   There is a small, orange colored fish swimming around here.
+
+> push rock
+[ Ledge                                                 Score: 95   10:56 am ]
+You try to push the large rock but it won't move.  The small fish watches your efforts and looks like he wants to help.  He swims off and a few seconds later returns accompanied by a large rock whale.  You remember hearing about rock whales in school.  They were among the first lifeforms discovered in the oceans of PIBOS.  The rock whales were given that name because their skin has a rock-like appearance.  You get out of the way as the rock whale pushes the large rock off of the ledge revealing a passage into the mountain.  As the rock whale swims off, you wonder if the small fish is somehow intelligent and able to communicate with the creatures of the ocean.
+
+> w
+[ Small Cave                                            Score: 95   10:57 am ]
+The small fish swims along behind you.
+
+Small Cave
+You are in a small cave in the side of an undersea mountain.
+   There is a diamond trident here.
+   There is a small, orange colored fish swimming around here.
+
+> get trident
+[ Small Cave                                            Score: 95   10:58 am ]
+You are now carrying the diamond trident.
+
+> e
+[ Ledge                                                 Score: 95   10:59 am ]
+The small fish swims along behind you.
+
+Ledge
+You are on a ledge on an undersea mountain.  Through the murky water, you can
+see OCEANA far to the northeast.  A passage leads into the mountain to the
+west.
+   There is a small, orange colored fish swimming around here.
+
+> ne
+[ Rocky Plain                                           Score: 95   11:00 am ]
+The small fish swims along behind you.
+
+Rocky Plain
+You are in the middle of a underwater plain.  The area is covered with small
+rocks and few seaweed plants.  You can see OCEANA in the distance to the
+northeast.  To the southwest is a large mountain with a fissure at its base.
+   There is a small, orange colored fish swimming around here.
+
+> ne
+[ Rock Arch                                             Score: 95   11:01 am ]
+The small fish swims along behind you.
+
+Rock Arch
+You are floating near a large, underwater arch made of rock.  The arch appears
+to be a natural formation and is quite impressive.  Its at least 30 feet tall
+and is oriented northwest-southeast.  Through the arch you can see a plateau to
+the southeast.  A large mountain is to the southwest and you can see OCEANA to
+to the northeast.
+   There is a small, orange colored fish swimming around here.
+
+> se
+[ Plateau                                               Score: 95   11:02 am ]
+The small fish swims along behind you.
+
+Plateau
+You are on an underwater plataeu.  The plateau is not very big but it affords a
+good view of the ruins that lie at its base to the east.  You cannot see OCEANA
+from here because it is behind a small hill.  You are able to see a large
+mountain to the southwest and an arch of rock to the northwest.
+   There is a purple crystal here.
+   There is a small, orange colored fish swimming around here.
+
+> get purple crystal
+[ Plateau                                               Score: 95   11:03 am ]
+You are now carrying the purple crystal.
+
+> e
+[ Ruins                                                 Score: 95   11:04 am ]
+The small fish swims along behind you.
+
+Ruins
+You are in the middle of a large area of underwater ruins.  The ruins appear to
+be the remains of a small group of buildings.  There's not much left execept
+execept some stone blocks and pillars.  Nearby, you see a chasm in the ocean
+floor.  A plateau rises above you to the west.
+   There is a small, orange colored fish swimming around here.
+   There is giant, angry squid sitting among the ruins.
+
+> d
+[ Chasm                                                Score: 100   11:05 am ]
+The small fish sees the giant squid and charges him.  The squid is surprised by this and attempts to swat the small fish with one of its tentacles. Fortunately, the small fish is quite agile and is able to dodge the tentacle. The small fish swims up to the squid and bites him.  There must be a poison in the small fish's bite because seconds later the giant squid convulses and dies.
+
+Chasm
+You are at the bottom of an undersea chasm.  Rock walls rise above you on all
+sides.  The only way out is up.
+   There is a gray box here.
+   There is a small, orange colored fish swimming around here.
+
+> unlock box with rod
+[ Chasm                                                Score: 100   11:06 am ]
+You unlock the box using the rod.
+
+> open box
+[ Chasm                                                Score: 100   11:07 am ]
+The gray box is now open.
+Inside, you see the following:
+   There is an amber card here.
+   There is a red crystal here.
+
+> get amber card
+[ Chasm                                                Score: 100   11:08 am ]
+You are now carrying the amber card.
+
+> get red crystal
+[ Chasm                                                Score: 100   11:09 am ]
+You are now carrying the red crystal.
+
+> drop box
+[ Chasm                                                Score: 100   11:10 am ]
+You don't seem to have the gray box.
+
+> drop rod
+[ Chasm                                                Score: 100   11:11 am ]
+You drop the small rod.
+
+> u
+[ Ruins                                                Score: 100   11:12 am ]
+The small fish swims along behind you.
+
+Ruins
+You are in the middle of a large area of underwater ruins.  The ruins appear to
+be the remains of a small group of buildings.  There's not much left execept
+execept some stone blocks and pillars.  Nearby, you see a chasm in the ocean
+floor.  A plateau rises above you to the west.
+   There is giant dead squid here.
+   There is a small, orange colored fish swimming around here.
+
+> w
+[ Plateau                                              Score: 100   11:13 am ]
+The small fish swims along behind you.
+
+Plateau
+You are on an underwater plataeu.  The plateau is not very big but it affords a
+good view of the ruins that lie at its base to the east.  You cannot see OCEANA
+from here because it is behind a small hill.  You are able to see a large
+mountain to the southwest and an arch of rock to the northwest.
+   There is a small, orange colored fish swimming around here.
+
+> nw
+[ Rock Arch                                            Score: 100   11:14 am ]
+The small fish swims along behind you.
+
+Rock Arch
+You are floating near a large, underwater arch made of rock.  The arch appears
+to be a natural formation and is quite impressive.  Its at least 30 feet tall
+and is oriented northwest-southeast.  Through the arch you can see a plateau to
+the southeast.  A large mountain is to the southwest and you can see OCEANA to
+to the northeast.
+   There is a small, orange colored fish swimming around here.
+
+> ne
+[ Near OCEANA                                          Score: 100   11:15 am ]
+The small fish swims along behind you.
+
+Near OCEANA
+You are on a rocky plain near OCEANA.  Small rocks and seaweed plants can be
+seen in every direction.  Just a few hundred yards to the northeast you can see
+OCEANA.  It looks like a giant, gray hemisphere on the ocean floor.  You can
+see a large window on OCEANA's western side and a dish-like structure sitting
+on top.  The dish must be the external part of OCEANA's main gun.  You notice a
+dark spot on OCEANA just under the dish but cannot see what it is because you
+are too far away.  A large mountain can be seen far to the southwest.
+   There is a small, orange colored fish swimming around here.
+
+> ne
+[ Outside OCEANA                                       Score: 100   11:16 am ]
+The small fish swims along behind you.
+
+Outside OCEANA
+You are standing outside of OCEANA.  The surface of OCEANA is a featureless,
+gray metal that is perfectly smooth.  It curves out of sight to the north and
+and southeast.  You can see a large mountain in the distance to the southwest.
+   There is a small, orange colored fish swimming around here.
+
+> u
+[ On OCEANA                                            Score: 100   11:17 am ]
+The small fish swims along behind you.
+
+On OCEANA
+You are standing on OCEANA.  Directly above you is a large satilite dish that
+is part of the main gun.  Its supported on four legs that adjust to properly
+aim the gun.  The surface of OCEANA is a gray metal, which is featureless
+except for a nearby hole.  You can see for a distance in every direction.  All
+around OCEANA you can see fish, rock formations and beds of seaweed.  You can
+see distant mountains in every direction, but the nearest appears to be to the
+the southwest.
+   There is a small, orange colored fish swimming around here.
+
+> push beige button
+[ On OCEANA                                            Score: 105   11:18 am ]
+You press the button and the machine comes to life.  The protrusions move around, searching for a hole to patch.  They find the jagged hole and pull the machine down onto it.  After a few minutes of activity, the machine releases its grip on the hole.  The hole has been filled in with a material that is as strong as OCEANA's hull.
+
+> drop machine
+[ On OCEANA                                            Score: 105   11:19 am ]
+You drop the beige machine.
+
+> d
+[ Outside OCEANA                                       Score: 105   11:20 am ]
+The small fish swims along behind you.
+
+Outside OCEANA
+You are standing outside of OCEANA.  The surface of OCEANA is a featureless,
+gray metal that is perfectly smooth.  It curves out of sight to the north and
+and southeast.  You can see a large mountain in the distance to the southwest.
+   There is a small, orange colored fish swimming around here.
+
+> sw
+[ Near OCEANA                                          Score: 105   11:21 am ]
+The small fish swims along behind you.
+
+Near OCEANA
+You are on a rocky plain near OCEANA.  Small rocks and seaweed plants can be
+seen in every direction.  Just a few hundred yards to the northeast you can see
+OCEANA.  It looks like a giant, gray hemisphere on the ocean floor.  You can
+see a large window on OCEANA's western side and a dish-like structure sitting
+on top.  The dish must be the external part of OCEANA's main gun.  You notice a
+dark spot on OCEANA just under the dish but cannot see what it is because you
+are too far away.  A large mountain can be seen far to the southwest.
+   There is a small, orange colored fish swimming around here.
+
+> sw
+[ Rock Arch                                            Score: 105   11:22 am ]
+The small fish swims along behind you.
+
+Rock Arch
+You are floating near a large, underwater arch made of rock.  The arch appears
+to be a natural formation and is quite impressive.  Its at least 30 feet tall
+and is oriented northwest-southeast.  Through the arch you can see a plateau to
+the southeast.  A large mountain is to the southwest and you can see OCEANA to
+to the northeast.
+   There is a small, orange colored fish swimming around here.
+
+> sw
+[ Rocky Plain                                          Score: 105   11:23 am ]
+The small fish swims along behind you.
+
+Rocky Plain
+You are in the middle of a underwater plain.  The area is covered with small
+rocks and few seaweed plants.  You can see OCEANA in the distance to the
+northeast.  To the southwest is a large mountain with a fissure at its base.
+   There is a small, orange colored fish swimming around here.
+
+> sw
+[ Outside Fissure                                      Score: 105   11:24 am ]
+The small fish swims along behind you.
+
+Outside Fissure
+You are outside the fissure and are at the bottom of the ocean.  The fissure
+leads is to you west and leads back inside the mountain.  Far to the northeast
+you can see OCEANA.  The water is murkey but there is enough light filtering
+down from the surface to see by.  There are numerous seaweed plants growing
+here and you see various types of fish swiming around.  You also notice a ledge
+above you sticking out of the face of the mountain.
+   There is a large rock here.
+   There is a small, orange colored fish swimming around here.
+
+> w
+[ Intersection                                         Score: 105   11:25 am ]
+The small fish swims along behind you.
+
+Intersection
+You are standing at the intersection of an e-w passage with a n-s passage.
+There is a large fissure in the eastern wall.  The fissure looks like it was
+created after these passages were made and must be why the entire area is
+flooded with water.
+   There is a small, orange colored fish swimming around here.
+
+> s
+[ Rock Strewn Passage                                  Score: 105   11:26 am ]
+The small fish swims along behind you.
+
+Rock Strewn Passage
+You are in a passage strewn with rocks.  The passage continues to the north,
+south and west.
+   There is a small, orange colored fish swimming around here.
+
+> w
+[ Debris Room                                          Score: 105   11:27 am ]
+The small fish swims along behind you.
+
+Debris Room
+This room is littered with rocks and debris.  The only exit is a passage
+leading east.
+   There is a small, silver pyramid here.
+   There is a small, orange colored fish swimming around here.
+
+> get pyramid
+[ Debris Room                                          Score: 105   11:28 am ]
+You are now carrying the small pyramid.
+
+> e
+[ Rock Strewn Passage                                  Score: 105   11:29 am ]
+The small fish swims along behind you.
+
+Rock Strewn Passage
+You are in a passage strewn with rocks.  The passage continues to the north,
+south and west.
+   There is a small, orange colored fish swimming around here.
+
+> s
+[ Nest Room                                            Score: 105   11:30 am ]
+The small fish swims along behind you.
+
+Nest Room
+This room has been turned into a nest by some rather large undersea creature,
+based on the size of the nest.  The only exit is a passage to the north.
+   There is a plain, pale green box here.
+   There is a small, orange colored fish swimming around here.
+   An angry looking tentacle fish is swimming around in here.
+
+> shoot tentacle fish with laser gun
+[ Nest Room                                            Score: 110   11:31 am ]
+The small fish sees the tentacle fish and quickly swims away down the passage. You aim the gun at the fish and pull the trigger.  A burst of energy issues from t he muzzle of the gun and engulfs the fish.  The fish screeches angrily, writhes in agony and then vanishes in a flash of light.
+
+> get plain box
+[ Nest Room                                            Score: 110   11:32 am ]
+You are now carrying the plain box.
+
+> n
+[ Rock Strewn Passage                                  Score: 110   11:33 am ]
+
+Rock Strewn Passage
+You are in a passage strewn with rocks.  The passage continues to the north, south and west.
+
+> n
+[ Intersection                                         Score: 110   11:34 am ]
+
+Intersection
+You are standing at the intersection of an e-w passage with a n-s passage. There is a large fissure in the eastern wall.  The fissure looks like it was created after these passages were made and must be why the entire area is flooded with water.
+
+> n
+[ Plain Room                                           Score: 110   11:35 am ]
+
+Plain Room
+You are in a plain, pale green, featureless room.  The walls are perfectly smooth with no marks whatsoever.  The only noteworthy thing about this room is that it is cube shaped. The only exit is to the south.
+
+> open plain box
+[ Plain Room                                           Score: 120   11:36 am ]
+You open the box and it gives off a flash of blinding light.  You are momentarily disoriented, but that passes quickly.  When you recover, you notice that your surroundings have changed and that you are no longer underwater. The plain box is now open.
+
+Plain Room
+You are is a plain, pale green room with perfecly smooth walls.  The room is
+cube shaped.  There is no ceiling in this room, and the only thing you see when
+you look up is absolute blackness.  There don't appear to be any exits from
+this room.
+   There is a silver altar in the center of the room.
+   A large, golden, jewel-encrusted bowl rests in the middle of the altar.
+      There is a silver card here.
+   There is a green crystal here.
+   There are piles of incredible treasures here.
+
+> look
+[ Plain Room                                           Score: 120   11:37 am ]
+
+Plain Room
+You are is a plain, pale green room with perfecly smooth walls.  The room is
+cube shaped.  There is no ceiling in this room, and the only thing you see when
+you look up is absolute blackness.  There don't appear to be any exits from
+this room.
+   There is a silver altar in the center of the room.
+   A large, golden, jewel-encrusted bowl rests in the middle of the altar.
+      There is a silver card here.
+   There is a green crystal here.
+   There are piles of incredible treasures here.
+
+> get silver card
+[ Plain Room                                           Score: 120   11:38 am ]
+You are now carrying the silver card.
+
+> put green crystal in bowl
+[ Plain Room                                           Score: 120   11:39 am ]
+You have put the crystal in the bowl.
+
+> close plain box
+[ Plain Room                                           Score: 120   11:40 am ]
+You close the box and it gives off a flash of blinding light.  You are momentarily disoriented, but that passes quickly.  When you recover, you notice that your surroundings have changed and that you are underwater again. The plain box is now closed.
+
+Plain Room
+You are in a plain, pale green, featureless room.  The walls are perfectly smooth with no marks whatsoever.  The only noteworthy thing about this room is that it is cube shaped. The only exit is to the south.
+
+> s
+[ Intersection                                         Score: 120   11:41 am ]
+
+Intersection
+You are standing at the intersection of an e-w passage with a n-s passage. There is a large fissure in the eastern wall.  The fissure looks like it was created after these passages were made and must be why the entire area is flooded with water.
+
+> w
+[ Granite Passage                                      Score: 120   11:42 am ]
+
+Granite Passage
+This passage seems to have been carved out of solid granite.  The passage continues to the west and east.
+
+> w
+[ Circular Room                                        Score: 120   11:43 am ]
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling are smooth and featureless.  In the center of the room there is a large cylindrical chamber that goes from the floor to the ceiling and is ten feet in diameter.  You notice that there are several tubes leading from the chamber to the ceiling.  There is a large door on the eastern side of the chamber.  The only exit is to the east.
+
+> w
+[ Inside Chamber                                       Score: 120   11:44 am ]
+You open the chamber's door, step through and close it behind you.  You notice that the water you let into the chamber has drained through the grating in the floor.
+
+Inside Chamber
+The chamber is cylindrical with a diameter of ten yards.  The walls are smooth
+and are made from metal several inches thick.  The floor is a grating through
+which you can see nothing except darkness.  On the northern wall there are two
+buttons.  One button is blue and the other is red.  The buttons are side by
+side with the red button on the left.  The door in the eastern side of the
+chamber is the only exit.
+   There is a blue slot centerd beneath the two buttons.
+      There is a blue card here.
+
+> push red button
+[ Inside Chamber                                       Score: 120   11:45 am ]
+You push the red button and nothing happens.  A few seconds pass and you notice that the floor has begun to glow.  You suddenly get a tingling sensation all over your body and you see only a blur of colors.  This lasts only a short time.  After the effects pass, you feel perfectly normal.
+
+> remove scuba gear
+[ Inside Chamber                                       Score: 120   11:46 am ]
+You remove the scuba gear.
+
+> drop scuba gear
+[ Inside Chamber                                       Score: 120   11:47 am ]
+You don't seem to have the scuba gear.
+
+> e
+[ Circular Room                                        Score: 120   11:48 am ]
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling
+are smooth and featureless.  In the center of the room there is a large
+cylindrical chamber that goes from the floor to the ceiling and is ten feet
+in diameter.  You notice that there are several tubes leading from the chamber
+to the ceiling.  There is a large door on the eastern side of the chamber.  The
+only exit is to the the north.
+   There is an yellow card here.
+   There is a red card here.
+   There is a pink key here.
+   There is a silver sphere here.
+   There is a blue crystal here.
+
+> drop trident
+[ Circular Room                                        Score: 120   11:49 am ]
+You drop the diamond trident.
+
+> drop purple crystal
+[ Circular Room                                        Score: 120   11:50 am ]
+You drop the purple crystal.
+
+> drop red crystal
+[ Circular Room                                        Score: 120   11:51 am ]
+You drop the red crystal.
+
+> drop pyramid
+[ Circular Room                                        Score: 120   11:52 am ]
+You drop the small pyramid.
+
+> drop plain box
+[ Circular Room                                        Score: 120   11:53 am ]
+You drop the plain box.
+
+> n
+[ East-West Corridor                                   Score: 120   11:54 am ]
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and west.  There are doors to the north and south.
+
+> w
+[ Bend                                                 Score: 120   11:55 am ]
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The corridor continues to the south and east.
+
+> s
+[ Corridor Junction                                    Score: 120   11:56 am ]
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  An open green
+door leads east.
+   There is a green slot in the wall next to the green door.
+      There is a green card here.
+
+> w
+[ Long Corridor                                        Score: 120   11:57 am ]
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+
+> w
+[ Corridor Junction                                    Score: 120   11:58 am ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> s
+[ Elevator                                             Score: 120   11:59 am ]
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+
+> push three button
+[ Elevator                                             Score: 120   12:00 pm ]
+You press the three button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Wide Corridor                                        Score: 120   12:01 pm ]
+
+Wide Corridor
+This is a wide e-w corridor.  There is a door to the north and the corridor continues to the east.  The elevator is to the south.  Next to the elevator is a white button.  A large 3 is printed on the western wall.
+
+> n
+[ Gym                                                  Score: 120   12:02 pm ]
+
+Gym
+You are in a large room that might have been a gymnasium.  However, it looks
+like something went on a mad rampage and crushed, mangled and destroyed
+everything in the room.  The only exit is to the south.
+   There are some robot parts here.
+
+> get robot parts
+[ Gym                                                  Score: 120   12:03 pm ]
+You are now carrying the robot parts.
+
+> s
+[ Wide Corridor                                        Score: 120   12:04 pm ]
+
+Wide Corridor
+This is a wide e-w corridor.  There is a door to the north and the corridor continues to the east.  The elevator is to the south.  Next to the elevator is a white button.  A large 3 is printed on the western wall.
+
+> s
+[ Elevator                                             Score: 120   12:05 pm ]
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+
+> push four button
+[ Elevator                                             Score: 120   12:06 pm ]
+You press the four button and wait.  The elevator doors close and the elevator begins to descend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Corridor Junction                                    Score: 120   12:07 pm ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> e
+[ Long Corridor                                        Score: 120   12:08 pm ]
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+
+> e
+[ Corridor Junction                                    Score: 120   12:09 pm ]
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  An open green
+door leads east.
+   There is a green slot in the wall next to the green door.
+      There is a green card here.
+
+> n
+[ Bend                                                 Score: 120   12:10 pm ]
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The corridor continues to the south and east.
+
+> e
+[ East-West Corridor                                   Score: 120   12:11 pm ]
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and west.  There are doors to the north and south.
+
+> e
+[ Corridor End                                         Score: 120   12:12 pm ]
+
+Corridor End
+You are at the end of an e-w corridor.  The corridor continues to the west. There is a door to the south.
+
+> s
+[ Maintenance                                          Score: 120   12:13 pm ]
+
+Maintenance
+You are in a large room.  There are many large workspaces and machines that
+could be used for repairing things here.  You notice that the ventilation duct
+in the eastern wall has been opened and a machine rests near it.  A large tube
+runs from one side of the machine into the vent.  The machine looks like an air
+filterer and must have been used to clean the air of the gas that was released
+by OCEANA's commander, when he tried to regain control of the base.  The only
+exit is to the north.
+   A maintenance robot is standing in one corner of the room.
+
+> give robot parts to maintenance robot
+[ Maintenance                                          Score: 130   12:14 pm ]
+The maintenance robot takes the robot parts and studies them for a moment.  It then places them on the floor and proceeds to reassemble and repair the shiny robot and the damaged robot, which is in fact a mining robot.  The maintenance robot was able to give it its other two arms and repair the damage to its head. When the mainteance robot finishes, it says, "I have repaired the robots.  I am ready for another task."  The shiny robot and mining robot take up positions on either side of you.
+
+> turn off flashlight
+[ Maintenance                                          Score: 130   12:15 pm ]
+The flashlight is now off!
+
+> n
+[ Corridor End                                         Score: 130   12:16 pm ]
+The robots follow you.
+
+Corridor End
+You are at the end of an e-w corridor.  The corridor continues to the west.
+There is a door to the south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ East-West Corridor                                   Score: 130   12:17 pm ]
+The robots follow you.
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and
+west.  There are doors to the north and south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Circular Room                                        Score: 130   12:18 pm ]
+The robots follow you.
+The shiny robot studies the pyramid for a moment.  After a few seconds, it
+looks at you and says, "I have translated the inscriptions on the pyramid.
+They translate as follows:
+     If my tomb you wish to find,
+     Take the pyramid and go find
+     The stone of rings.
+
+     When the stone you have found,
+     Place the pyramid that you found
+     On the stone of rings.
+
+                      PZXIAD"
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling
+are smooth and featureless.  In the center of the room there is a large
+cylindrical chamber that goes from the floor to the ceiling and is ten feet
+in diameter.  You notice that there are several tubes leading from the chamber
+to the ceiling.  There is a large door on the eastern side of the chamber.  The
+only exit is to the the north.
+   There is an yellow card here.
+   There is a red card here.
+   There is a pink key here.
+   There is a silver sphere here.
+   There is a diamond trident here.
+   There is a purple crystal here.
+   There is a red crystal here.
+   There is a small, silver pyramid here.
+   There is a plain, pale green box here.
+   There is a blue crystal here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> get pyramid
+[ Circular Room                                        Score: 130   12:19 pm ]
+You are now carrying the small pyramid.
+
+> get trident
+[ Circular Room                                        Score: 130   12:20 pm ]
+You are now carrying the diamond trident.
+
+> w
+[ Inside Chamber                                       Score: 130   12:21 pm ]
+The robots follow you.
+
+Inside Chamber
+The chamber is cylindrical with a diameter of ten yards.  The walls are smooth
+and are made from metal several inches thick.  The floor is a grating through
+which you can see nothing except darkness.  On the northern wall there are two
+buttons.  One button is blue and the other is red.  The buttons are side by
+side with the red button on the left.  The door in the eastern side of the
+chamber is the only exit.
+   There is some scuba gear here.
+   There is a blue slot centerd beneath the two buttons.
+      There is a blue card here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> turn on flashlight
+[ Inside Chamber                                       Score: 130   12:22 pm ]
+The flashlight is now on!
+
+> push blue button
+[ Inside Chamber                                       Score: 130   12:23 pm ]
+You push the blue button and nothing happens.  A few seconds pass and you notice that the floor has begun to glow.  You suddenly get a tingling sensation all over your body and you see only a blur of colors.  This lasts only a short time.  After the effects pass, you feel perfectly normal.
+
+> e
+[ Circular Room                                        Score: 135   12:24 pm ]
+The robots follow you.
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling
+are smooth and featureless.  In the center of the room there is a large
+cylindrical chamber that goes from the floor to the ceiling and is ten feet
+in diameter.  You notice that there are several tubes leading from the chamber
+to the ceiling.  There is a large door on the eastern side of the chamber.  The
+only exit is to the south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Sloping Passage                                      Score: 135   12:25 pm ]
+The robots follow you.
+
+Sloping Passage
+You are in a sloping n-s passage that has been carved out of solid rock.  The
+passage slopes down to the south and up to the north.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Fork                                                 Score: 135   12:26 pm ]
+The robots follow you.
+
+Fork
+You are standing at a fork in the passage.  A sloping passage from the north
+splits into three passages that lead southwest, south and east.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> sw
+[ Twisting Passage                                     Score: 135   12:27 pm ]
+The robots follow you.
+
+Twisting Passage
+This is a twisting passage that curves from the northeast to the southeast.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> se
+[ Abandoned Excavation Site                            Score: 135   12:28 pm ]
+The robots follow you.
+
+Abandoned Excavation Site
+This room was an excavation site but looks as if it was abandoned shortly
+after it was started. The only exit is a passage leading northwest.
+   There is a cylindrical stone in the center of the room.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> put pyramid on stone
+[ Abandoned Excavation Site                            Score: 140   12:29 pm ]
+As you place the pyramid on the stone, a stone door in the eastern wall swings open. You have put the pyramid on the stone.
+
+> e
+[ Crypt                                                Score: 140   12:30 pm ]
+The robots follow you.
+
+Crypt
+You are standing in an ancient crypt.  The walls are covered with images of a
+reptillian person.  The only exit is an open stone door to the west.
+   There is a golden coffin on a stone slab in the center of the room.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> open coffin
+[ Crypt                                                Score: 140   12:31 pm ]
+The golden coffin is now open.
+Inside, you see the following:
+   There is an ancient skeletion here.
+   There is a jewel-encrusted sceptre here.
+
+> get sceptre
+[ Crypt                                                Score: 140   12:32 pm ]
+You remove the sceptre from the coffin and hear a rumbling.  Suddenly, the stone door in the western wall flies closed and you are trapped!
+
+> pzxiad
+[ Abandoned Excavation Site                            Score: 150   12:33 pm ]
+As you speak the word PZXIAD, your vision blurs and you become dizzy.  When the effects pass, you find yourself back in the abandoned excavation site.
+
+Abandoned Excavation Site
+This room was an excavation site but looks as if it was abandoned shortly
+after it was started. The only exit is a passage leading northwest.
+   There is a small, silver pyramid here.
+   There is a cylindrical stone in the center of the room.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> nw
+[ Twisting Passage                                     Score: 150   12:34 pm ]
+The robots follow you.
+
+Twisting Passage
+This is a twisting passage that curves from the northeast to the southeast.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> ne
+[ Fork                                                 Score: 150   12:35 pm ]
+The robots follow you.
+
+Fork
+You are standing at a fork in the passage.  A sloping passage from the north
+splits into three passages that lead southwest, south and east.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Excavation Site                                      Score: 150   12:36 pm ]
+The robots follow you.
+
+Excavation Site
+This room seems to have been recently excavated.  There are signs of recent
+digging all over the place.  Inscriptions cover the eastern wall.  The only
+exit is a passage leading north.
+   There is a small hole in the eastern wall in the center of the inscriptions.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> put sceptre in hole
+[ Excavation Site                                      Score: 150   12:37 pm ]
+You have put the sceptre in the hole.
+
+> turn sceptre
+[ Excavation Site                                      Score: 155   12:38 pm ]
+As you turn the sceptre, you feel it click into place.  You turn it further and a secret door swings open in the eastern wall.
+
+> e
+[ Ancient Passage                                      Score: 155   12:39 pm ]
+The robots follow you.
+
+Ancient Passage
+You are standing in a narrow, ancient e-w passage.  The passage continues to
+the east.  An open stone door is to the west.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Temple                                               Score: 155   12:40 pm ]
+The robots follow you.
+
+Temple
+You are standing in an ancient temple.  The room is circular and has 8 large
+stone columns spaced evenly around its outside edge.  To the east is a
+passage, but a cavein has closed it off.  A thick layer of dust covers
+everything in the room.  The room looks as if no one has been here for
+centuries. The only exit is to the west.
+   There is a stone altar in the center of the room.
+   There is a circle of sculptures here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> wave trident
+[ Temple                                               Score: 170   12:41 pm ]
+You wave the trident in a wide arc and it gives off a brilliant rainbow of colors.  Then, you notice that the eyes on the sculptures have begun to glow brighly.  A beam of light issues from every eye and all of the beams intersect on the altar.  With a clap of thunder, a golden bowl appears at the point of intersection and then the beams vanish.
+
+> get green crystal
+[ Temple                                               Score: 170   12:42 pm ]
+You are now carrying the green crystal.
+
+> w
+[ Ancient Passage                                      Score: 170   12:43 pm ]
+The robots follow you.
+
+Ancient Passage
+You are standing in a narrow, ancient e-w passage.  The passage continues to
+the east.  An open stone door is to the west.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Excavation Site                                      Score: 170   12:44 pm ]
+The robots follow you.
+
+Excavation Site
+This room seems to have been recently excavated.  There are signs of recent
+digging all over the place.  Inscriptions cover the eastern wall.  An open
+secret door leads east and a passage leads north.
+   There is a small hole in the eastern wall in the center of the inscriptions.
+      There is a jewel-encrusted sceptre here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Fork                                                 Score: 170   12:45 pm ]
+The robots follow you.
+
+Fork
+You are standing at a fork in the passage.  A sloping passage from the north
+splits into three passages that lead southwest, south and east.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Top of Crevice                                       Score: 170   12:46 pm ]
+The robots follow you.
+
+Top of Crevice
+You are standing at the top of a deep crevice.  It looks like you could climb
+down into it.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> d
+[ Bottom of Crevice                                    Score: 170   12:47 pm ]
+The robots follow you.
+
+Bottom of Crevice
+You are standing at the bottom of a deep crevice.  You could probably climb
+up out of the crevice.  A passage leads west.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Rocky Passage                                        Score: 170   12:48 pm ]
+The robots follow you.
+
+Rocky Passage
+You are in a maze of rocky passages all different.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Rocky Passage                                        Score: 170   12:49 pm ]
+The robots follow you.
+
+Rocky Passage
+You are in a maze of rocky passages all alike.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> sw
+[ Rocky Passage                                        Score: 170   12:50 pm ]
+The robots follow you.
+
+Rocky Passage
+You are in a maze of rocky passages all different.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Rocky Passage                                        Score: 170   12:51 pm ]
+The robots follow you.
+
+Rocky Passage
+You are in a maze of rocky passages all alike.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> d
+[ Rocky Room                                           Score: 170   12:52 pm ]
+The robots follow you.
+
+Rocky Room
+You are in a small rocky room.  You notice that some of the rocks and parts of
+the walls seem to contain some kind of red crystaline substance.  The only exit
+is through the ceiling.
+   There is an outcropping of rock on the eastern wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> pull outcropping
+[ Rocky Room                                           Score: 170   12:53 pm ]
+The mining robot watches as you try to pull the outcropping off of the wall. You pull as hard as you can, but it won't come off.  The mining robot then steps up to the outcropping and cuts it off with its cutting tool.  It places the red rock on the floor and says, "The rock is a piece of unrefined and uncut ruby."
+
+> get red rock
+[ Rocky Room                                           Score: 170   12:54 pm ]
+You are now carrying the red rock.
+
+> u
+[ Rocky Passage                                        Score: 170   12:55 pm ]
+The robots follow you.
+
+Rocky Passage
+You are in a maze of rocky passages all alike.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Rocky Passage                                        Score: 170   12:56 pm ]
+The robots follow you.
+
+Rocky Passage
+You are in a maze of rocky passages all different.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Rocky Passage                                        Score: 170   12:57 pm ]
+The robots follow you.
+
+Rocky Passage
+You are in a maze of rocky passages all alike.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> nw
+[ Rocky Passage                                        Score: 170   12:58 pm ]
+The robots follow you.
+
+Rocky Passage
+You are in a maze of rocky passages all different.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Bottom of Crevice                                    Score: 170   12:59 pm ]
+The robots follow you.
+
+Bottom of Crevice
+You are standing at the bottom of a deep crevice.  You could probably climb
+up out of the crevice.  A passage leads west.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> u
+[ Top of Crevice                                       Score: 170    1:00 pm ]
+The robots follow you.
+
+Top of Crevice
+You are standing at the top of a deep crevice.  It looks like you could climb
+down into it.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Fork                                                 Score: 170    1:01 pm ]
+The robots follow you.
+
+Fork
+You are standing at a fork in the passage.  A sloping passage from the north
+splits into three passages that lead southwest, south and east.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Sloping Passage                                      Score: 170    1:02 pm ]
+The robots follow you.
+
+Sloping Passage
+You are in a sloping n-s passage that has been carved out of solid rock.  The
+passage slopes down to the south and up to the north.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Circular Room                                        Score: 170    1:03 pm ]
+The robots follow you.
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling
+are smooth and featureless.  In the center of the room there is a large
+cylindrical chamber that goes from the floor to the ceiling and is ten feet
+in diameter.  You notice that there are several tubes leading from the chamber
+to the ceiling.  There is a large door on the eastern side of the chamber.  The
+only exit is to the south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Inside Chamber                                       Score: 170    1:04 pm ]
+The robots follow you.
+
+Inside Chamber
+The chamber is cylindrical with a diameter of ten yards.  The walls are smooth
+and are made from metal several inches thick.  The floor is a grating through
+which you can see nothing except darkness.  On the northern wall there are two
+buttons.  One button is blue and the other is red.  The buttons are side by
+side with the red button on the left.  The door in the eastern side of the
+chamber is the only exit.
+   There is some scuba gear here.
+   There is a blue slot centerd beneath the two buttons.
+      There is a blue card here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> push blue button
+[ Inside Chamber                                       Score: 170    1:05 pm ]
+You push the blue button and nothing happens.  A few seconds pass and you notice that the floor has begun to glow.  You suddenly get a tingling sensation all over your body and you see only a blur of colors.  This lasts only a short time.  After the effects pass, you feel perfectly normal.
+
+> e
+[ Circular Room                                        Score: 170    1:06 pm ]
+The robots follow you.
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling
+are smooth and featureless.  In the center of the room there is a large
+cylindrical chamber that goes from the floor to the ceiling and is ten feet
+in diameter.  You notice that there are several tubes leading from the chamber
+to the ceiling.  There is a large door on the eastern side of the chamber.  The
+only exit is to the the north.
+   There is an yellow card here.
+   There is a red card here.
+   There is a pink key here.
+   There is a silver sphere here.
+   There is a purple crystal here.
+   There is a red crystal here.
+   There is a plain, pale green box here.
+   There is a blue crystal here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> turn off flashlight
+[ Circular Room                                        Score: 170    1:07 pm ]
+The flashlight is now off!
+
+> n
+[ East-West Corridor                                   Score: 170    1:08 pm ]
+The robots follow you.
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and
+west.  There are doors to the north and south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Bend                                                 Score: 170    1:09 pm ]
+The robots follow you.
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The
+corridor continues to the south and east.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Corridor Junction                                    Score: 170    1:10 pm ]
+The robots follow you.
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  An open green
+door leads east.
+   There is a green slot in the wall next to the green door.
+      There is a green card here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Long Corridor                                        Score: 170    1:11 pm ]
+The robots follow you.
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Corridor Junction                                    Score: 170    1:12 pm ]
+The robots follow you.
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is
+an elevator to the south.  The elevator must be at this floor because the
+elevator door is open.  Next to the elevator door is a white button.  Corridors
+lead off to the north and east.  There is a large 4 printed on the western
+wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Corridor                                             Score: 170    1:13 pm ]
+The robots follow you.
+
+Corridor
+This is a n-s corridor.  The corridor continues to the north and the south.
+There are doors to the east and west.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Belt Room                                            Score: 170    1:14 pm ]
+The robots follow you.
+
+Belt Room
+You are in a medium-sized room with no noticeable features except the
+conveyor belt in the eastern wall.  The only exit is to the west.
+   There is a small, green box with a green button on it here.
+   There is a small vial here.
+   There is a broken computer module here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> put red rock on belt
+[ Belt Room                                            Score: 175    1:15 pm ]
+You place the red rock on the conveyor belt.  Almost immediately, the belt starts to move and the red rock is carried off into the wall and out of sight.
+
+> w
+[ Corridor                                             Score: 175    1:16 pm ]
+The robots follow you.
+
+Corridor
+This is a n-s corridor.  The corridor continues to the north and the south.
+There are doors to the east and west.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Corridor Junction                                    Score: 175    1:17 pm ]
+The robots follow you.
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is
+an elevator to the south.  The elevator must be at this floor because the
+elevator door is open.  Next to the elevator door is a white button.  Corridors
+lead off to the north and east.  There is a large 4 printed on the western
+wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Long Corridor                                        Score: 175    1:18 pm ]
+The robots follow you.
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Corridor Junction                                    Score: 175    1:19 pm ]
+The robots follow you.
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  An open green
+door leads east.
+   There is a green slot in the wall next to the green door.
+      There is a green card here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Bend                                                 Score: 175    1:20 pm ]
+The robots follow you.
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The
+corridor continues to the south and east.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ East-West Corridor                                   Score: 175    1:21 pm ]
+The robots follow you.
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and
+west.  There are doors to the north and south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Circular Room                                        Score: 175    1:22 pm ]
+The robots follow you.
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling
+are smooth and featureless.  In the center of the room there is a large
+cylindrical chamber that goes from the floor to the ceiling and is ten feet
+in diameter.  You notice that there are several tubes leading from the chamber
+to the ceiling.  There is a large door on the eastern side of the chamber.  The
+only exit is to the the north.
+   There is an yellow card here.
+   There is a red card here.
+   There is a pink key here.
+   There is a silver sphere here.
+   There is a purple crystal here.
+   There is a red crystal here.
+   There is a plain, pale green box here.
+   There is a blue crystal here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> drop laser gun
+[ Circular Room                                        Score: 175    1:23 pm ]
+You drop the laser gun.
+
+> drop trident
+[ Circular Room                                        Score: 175    1:24 pm ]
+You drop the diamond trident.
+
+> get pink key
+[ Circular Room                                        Score: 175    1:25 pm ]
+You are now carrying the pink key.
+
+> get sphere
+[ Circular Room                                        Score: 175    1:26 pm ]
+You are now carrying the silver sphere.
+
+> get purple crystal
+[ Circular Room                                        Score: 175    1:27 pm ]
+You are now carrying the purple crystal.
+
+> get red crystal
+[ Circular Room                                        Score: 175    1:28 pm ]
+You are now carrying the red crystal.
+
+> get blue crystal
+[ Circular Room                                        Score: 175    1:29 pm ]
+You are now carrying the blue crystal.
+
+> n
+[ East-West Corridor                                   Score: 175    1:30 pm ]
+The robots follow you.
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and
+west.  There are doors to the north and south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Bend                                                 Score: 175    1:31 pm ]
+The robots follow you.
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The
+corridor continues to the south and east.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Corridor Junction                                    Score: 175    1:32 pm ]
+The robots follow you.
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  An open green
+door leads east.
+   There is a green slot in the wall next to the green door.
+      There is a green card here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Long Corridor                                        Score: 175    1:33 pm ]
+The robots follow you.
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Corridor Junction                                    Score: 175    1:34 pm ]
+The robots follow you.
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is
+an elevator to the south.  The elevator must be at this floor because the
+elevator door is open.  Next to the elevator door is a white button.  Corridors
+lead off to the north and east.  There is a large 4 printed on the western
+wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Elevator                                             Score: 175    1:35 pm ]
+The robots follow you.
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> push one button
+[ Elevator                                             Score: 175    1:36 pm ]
+You press the one button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ North-South Corridor                                 Score: 175    1:37 pm ]
+The robots follow you.
+
+North-South Corridor
+This is a wide n-s corridor.  There are doors to the east and west and the
+corridor continues to the north.  To the south is the elevator and next to the
+elevator is a white button.  A large 1 is printed on the western wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Commander's Office                                   Score: 175    1:38 pm ]
+The robots follow you.
+
+Commander's Office
+This room must have been the office of OCEANA's commander.  He had an ornately
+carved desk with a tall chair behind it.  There is also a set of shelves in the
+northern wall and a painting hanging on the western wall.  There is an open
+door in the northern wall and an exit to the the east.
+   There is a yellow crystal here. ( on the desk )
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> get yellow crystal
+[ Commander's Office                                   Score: 175    1:39 pm ]
+You are now carrying the yellow crystal.
+
+> e
+[ North-South Corridor                                 Score: 175    1:40 pm ]
+The robots follow you.
+
+North-South Corridor
+This is a wide n-s corridor.  There are doors to the east and west and the
+corridor continues to the north.  To the south is the elevator and next to the
+elevator is a white button.  A large 1 is printed on the western wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Elevator                                             Score: 175    1:41 pm ]
+The robots follow you.
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> push four button
+[ Elevator                                             Score: 175    1:42 pm ]
+You press the four button and wait.  The elevator doors close and the elevator begins to descend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Corridor Junction                                    Score: 175    1:43 pm ]
+The robots follow you.
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is
+an elevator to the south.  The elevator must be at this floor because the
+elevator door is open.  Next to the elevator door is a white button.  Corridors
+lead off to the north and east.  There is a large 4 printed on the western
+wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Long Corridor                                        Score: 175    1:44 pm ]
+The robots follow you.
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Corridor Junction                                    Score: 175    1:45 pm ]
+The robots follow you.
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  An open green
+door leads east.
+   There is a green slot in the wall next to the green door.
+      There is a green card here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Bend                                                 Score: 175    1:46 pm ]
+The robots follow you.
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The
+corridor continues to the south and east.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ East-West Corridor                                   Score: 175    1:47 pm ]
+The robots follow you.
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and
+west.  There are doors to the north and south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Control Booth                                        Score: 175    1:48 pm ]
+The robots follow you.
+
+Control Booth
+You are in a control booth which was probably used to control activities on the
+hangar deck visible through the windows.  There are control panels in front of
+you.  You can enter the hangar deck through the door to the east.  The only
+other exit is to the south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+As you move to enter the hangar deck, the shiny robot says, "Do you wish to go to OCEANA's missile complex?"
+
+Yes or no?  y
+[ Hangar Deck                                          Score: 175    1:49 pm ]
+The shiny robot walks over to the controls for the hangar deck and stands in front of them.  It turns to you and says, "I will operate the controls from here and will remotely pilot the sub presently in the hangar to the missile complex."  As you turn to enter the hangar deck, the mining robot says, "My programming forbids me to enter the missile complex.  I will wait here."  You then turn and enter the hangar deck.
+
+Hangar Deck
+You are in OCEANA's hangar deck.  It is very large and could probably house several underwater craft.  Most prominant is the huge metal door to the north. There are two sets of large clamps in the hangar.  These clamps must be for holding craft that cannot support themselves when not submersed.  Over in one corner of the hangar deck, there is a small submarine.  The only exit is up the stairs to the west.
+
+> yes
+I don't understand 'yes' as a verb.
+
+> enter
+[ Inside the Submarine                                 Score: 175    1:55 pm ]
+You enter the sub and sit down.  The hatch closes and seals behind you.  You look out the window and see the hangar deck flood with water.  When the deck is filled, the huge metal door swings open.  The submarine's engine comes to life and the sub leaves the hangar.  You watch rocks and fish go by as the sub proceeds on its journey.  After a few minutes pass, you see that you are nearing a mountain.  You can see a metalic structure attached to the side of the mountain with a large, open metal door in one side.  The sub enters the door and comes to a rest in the middle of a small hangar deck.  The huge metal door swings closed and the deck is pumped dry.  Behind you, the hatch unseals and opens.  As you stand up you hear the shiny robot's voice coming from a speaker.  "When you enter the sub again, I will automatically begin procedures to return you to OCEANA."
+
+Inside the Submarine
+You are inside a small submarine.  In front of you are the submarine's controls and the hatch is behind you.  You can look through the window and see the hangar deck and the big door.
+
+> exit
+[ Small Hangar                                         Score: 175    1:56 pm ]
+
+Small Hangar
+You are in a small hangar deck.  It's only about a third of the size of OCEANA's hanger deck.  Most prominant is the huge metal door to the south.  In the center of the room is the submarine you came in.  The only exit is to the north.
+
+> n
+[ Tan Corridor                                         Score: 175    1:57 pm ]
+
+Tan Corridor
+You are at the southern end of a north-south corridor.  The walls, ceiling and and floor are all tan colored.  The corridor continues to the north and there is a door to the south.  On the southern wall next to the door is a window through which you can see a small hangar deck.  Under the window is a control panel.
+
+> n
+[ Corridor Junction                                    Score: 175    1:58 pm ]
+
+Corridor Junction
+You are standing at the junction of two tan corridors.  One is an east-west
+corridor and the other is a north-south corridor.  Corridors continue east,
+west and south.  There is also an open turquoise door leading north.
+   There is a turquoise slot in the wall next to the turquoise door.
+      There is an turquoise card here.
+
+> w
+[ West End                                             Score: 175    1:59 pm ]
+
+West End
+You are at the western end of an east-west corridor with tan walls.  This
+part of the corridor is newer than the other parts.  It seems to have been
+constructed sometime after the rest of this complex was built.  There is a
+closed amber door in the western wall.
+   There is a amber slot in the wall next to the amber door.
+
+> put amber card in amber slot
+[ West End                                             Score: 175    2:00 pm ]
+You slip the amber card into the amber slot and the amber door slides open.
+
+> w
+[ Missile Room                                         Score: 180    2:01 pm ]
+
+Missile Room
+You are standing in large room that stretches far to the west.  Most of the
+room is taken up by row after row of missile tubes.  This must be where
+OCEANA's missiles are launched from.  There are a total of 100 missile tubes in
+the room.  These missiles could be very useful in stopping the war.  On the
+southern wall is a large control panel.  An open amber door is to the east.
+   There is a amber slot in the wall next to the amber door.
+   There is a pink slot on the control panel.
+
+> put pink key in pink slot
+[ Missile Room                                         Score: 185    2:02 pm ]
+You slip the pink key into the pink slot and several lights on the control panel light up.  The lights indicate that the missiles are now armed.
+
+> e
+[ West End                                             Score: 185    2:03 pm ]
+
+West End
+You are at the western end of an east-west corridor with tan walls.  This
+part of the corridor is newer than the other parts.  It seems to have been
+constructed sometime after the rest of this complex was built.  There is an
+open amber door leading north.
+   There is a amber slot in the wall next to the amber door.
+      There is an amber card here.
+
+> e
+[ Corridor Junction                                    Score: 185    2:04 pm ]
+
+Corridor Junction
+You are standing at the junction of two tan corridors.  One is an east-west
+corridor and the other is a north-south corridor.  Corridors continue east,
+west and south.  There is also an open turquoise door leading north.
+   There is a turquoise slot in the wall next to the turquoise door.
+      There is an turquoise card here.
+
+> n
+[ Pillar Room                                          Score: 185    2:05 pm ]
+It is pitch black.  You can see nothing, not even your hands.
+
+> turn on flashlight
+[ Pillar Room                                          Score: 185    2:06 pm ]
+The flashlight is now on!
+
+> u
+[ Puddle Room                                          Score: 185    2:07 pm ]
+
+Puddle Room
+You are standing in a small room with a hole in the floor.  The top of a ladder
+sticks out of the hole.  There is a passage leading north.
+   There is a small puddle in front of the southern wall.
+
+> n
+[ Black Room                                           Score: 185    2:08 pm ]
+
+Black Room
+You are in a room whose walls, ceiling and floor have been painted black.  The room almost seems to absorb the light because there is very little reflection off the walls.  There is a large opaque, white, glassy triangle in the middle of the floor.  The only exit is to the south.
+
+> push triangle
+[ Black Room                                           Score: 185    2:09 pm ]
+You reach down and push the center of the triangle and a pentagon-shaped column rises silently from its center.
+
+> put purple crystal in purple hole
+[ Black Room                                           Score: 185    2:10 pm ]
+You have put the crystal in the hole.
+
+> put blue crystal in blue hole
+[ Black Room                                           Score: 185    2:11 pm ]
+You have put the crystal in the hole.
+
+> put green crystal in green hole
+[ Black Room                                           Score: 185    2:12 pm ]
+You have put the crystal in the hole.
+
+> put yellow crystal in yellow hole
+[ Black Room                                           Score: 185    2:13 pm ]
+You have put the crystal in the hole.
+
+> put red crystal in red hole
+[ Black Room                                           Score: 185    2:14 pm ]
+You have put the crystal in the hole.
+
+> push column
+[ Black Room                                           Score: 195    2:15 pm ]
+You push the center of the top of the column and it silently lowers back into the triangle.  There are no seams visible in the surface of the triangle, but the triangle has begun to glow.
+
+> s
+[ Puddle Room                                          Score: 195    2:15 pm ]
+
+Puddle Room
+You are standing in a small room with a hole in the floor.  The top of a ladder
+sticks out of the hole.  There is a passage leading north.
+   There is a small puddle in front of the southern wall.
+
+> open sphere
+The silver sphere is now open.
+Inside, you see the following:
+   Gray mass
+
+> put gray mass in puddle
+You have put the mass in the puddle.
+
+> d
+[ Pillar Room                                          Score: 195    2:15 pm ]
+
+Pillar Room
+You are standing in a room dominated by two large stone pillars that are in
+front of the northern wall.  The pillars are smooth and stretch from the floor
+to the ceiling.  As the pillars near the ceiling they narrow slightlty.  You
+notice a passage in the northern wall between the pillars.  The room's southern
+wall is a tan wall that is part of the complex.  There is a ladder attached to
+the western wall.  The ladder leads up to an opening in the ceiling near the
+western wall.  The only other exit is the open turquoise door in the southern
+wall.
+   There is a turquoise slot in the wall next to the turquoise door.
+
+> n
+[ Short Passage                                        Score: 195    2:15 pm ]
+
+Short Passage
+You are in a short n-s passage.  The passage continues to the north and south.
+
+> n
+[ South of Pyramid                                     Score: 195    2:15 pm ]
+
+South of Pyramid
+You are standing to the south of a large pyramid.  The pyramid is at least 50 yards high, has smooth sloping sides and has a flat top.  On the pyramid's top you can see four pillars that connect it to the ceiling.  The pyramid's surface is a very smooth, polished substance that would make climbing up the side difficult.  There is an exit to the south and you can walk around the pyramid to the east or west.
+
+> w
+[ Southwest of Pyramid                                 Score: 195    2:15 pm ]
+
+Southwest of Pyramid
+You are standing at the southwest corner of the pyramid.  You can walk around the pyramid to the north or east.
+
+> n
+[ West of Pyramid                                      Score: 195    2:15 pm ]
+
+West of Pyramid
+You are standing west of the pyramid.  The western wall of the room is covered inscriptions.  You can walk around the pyramid to the north or south.
+
+> n
+[ Northwest of Pyramid                                 Score: 195    2:15 pm ]
+
+Northwest of Pyramid
+You are standing at the northwest corner of the pyramid.  You can walk around the pyramid to the east or south.
+
+> e
+[ North of Pyramid                                     Score: 195    2:15 pm ]
+
+North of Pyramid
+You are standing north of the pyramid.  There was once a passage in the northern wall but a cave-in sealed it off.  A staircase leads up the northern face of the pyramid.  You can walk around the pyramid to the east or west.
+
+> u
+[ Top of Pyramid                                       Score: 195    2:15 pm ]
+
+Top of Pyramid
+You are standing on the flat top of the pyramid.  This area is a square that is
+about 5 yards on a side.  At each corner of the square there is a pillar that
+connects the pyramid's surface with the ceiling.  In the center of the square
+there is small octagonal table.  A staircase leads down the northern face of
+the pyramid.
+   There is a black obelisk here. ( on the table )
+
+> get obelisk
+You are now carrying the black obelisk.
+
+> s
+[ South of Pyramid                                     Score: 195    2:15 pm ]
+
+South of Pyramid
+You are standing to the south of a large pyramid.  The pyramid is at least 50 yards high, has smooth sloping sides and has a flat top.  On the pyramid's top you can see four pillars that connect it to the ceiling.  The pyramid's surface is a very smooth, polished substance that would make climbing up the side difficult.  There is an exit to the south and you can walk around the pyramid to the east or west.
+
+> s
+[ Pillar Room                                          Score: 195    2:15 pm ]
+
+Pillar Room
+You are standing in a room dominated by two large stone pillars that are in
+front of the northern wall.  The pillars are smooth and stretch from the floor
+to the ceiling.  As the pillars near the ceiling they narrow slightlty.  You
+notice a passage in the northern wall between the pillars.  The room's southern
+wall is a tan wall that is part of the complex.  There is a ladder attached to
+the western wall.  The ladder leads up to an opening in the ceiling near the
+western wall.  The only other exit is the open turquoise door in the southern
+wall.
+   There is a turquoise slot in the wall next to the turquoise door.
+
+> u
+[ Puddle Room                                          Score: 195    2:15 pm ]
+
+Puddle Room
+You are standing in a small room with a hole in the floor.  The top of a ladder
+sticks out of the hole.  There is a passage leading north.
+   There is a small puddle in front of the southern wall.
+      The is a gray mass here.
+
+> n
+[ Black Room                                           Score: 195    2:15 pm ]
+
+Black Room
+You are in a room whose walls, ceiling and floor have been painted black.  The room almost seems to absorb the light because there is very little reflection off the walls.  There is a large opaque, white, glassy triangle in the middle of the floor.  The only exit is to the south.
+
+> push triangle
+[ Black Room                                           Score: 215    2:15 pm ]
+You reach down and push the center of the triangle and a pentagon-shaped column rises silenly from its center.  At the same time, the triangle stops glowing. You jump as you hear a loud explosion somewhere nearby. The obelisk suddenly feels warm in your hands and begins to glow dimly. Moments later, the obelisk cools off and stops glowing.  It appears to be unchanged.
+
+Black Room
+You are in a room whose walls, ceiling and floor have been painted black.  The
+room almost seems to absorb the light because there is very little reflection
+off the walls.  There is a large opaque, white, glassy triangle in the middle
+of the floor.  The only exit is to the south.
+   A glassy, pentagon-shaped column sticks out of the middle of the triangle.
+   There is a purple hole on one side of the column.
+      There is a purple crystal here.
+   There is a blue hole on one side of the column.
+      There is a blue crystal here.
+   There is a green hole on one side of the column.
+      There is a green crystal here.
+   There is a yellow hole on one side of the column.
+      There is a yellow crystal here.
+   There is a red hole on one side of the column.
+      There is a red crystal here.
+
+> s
+[ Puddle Room                                          Score: 215    2:16 pm ]
+
+Puddle Room
+You are standing in a small room with a hole in the floor.  The top of a ladder
+sticks out of the hole.  The explosion cut a small passage into the southern
+wall.  A passage leads north.
+   There is a small puddle in front of the southern wall.
+
+> s
+[ Octagonal Room                                       Score: 215    2:17 pm ]
+
+Octagonal Room
+You are in a featureless octagon-shaped room.  The walls ceiling and floor are
+smooth, featureless stone.  It looks like an explosion cut a passage into the
+northern wall.
+   The skeleton of OCEANA's former commander lies in the middle of the room.
+   There is a gold card here. ( in the skeleton's hand )
+
+> get gold card
+[ Octagonal Room                                       Score: 215    2:18 pm ]
+You are now carrying the gold card.
+
+> n
+[ Puddle Room                                          Score: 215    2:19 pm ]
+
+Puddle Room
+You are standing in a small room with a hole in the floor.  The top of a ladder
+sticks out of the hole.  The explosion cut a small passage into the southern
+wall.  A passage leads north.
+   There is a small puddle in front of the southern wall.
+
+> d
+[ Pillar Room                                          Score: 215    2:20 pm ]
+
+Pillar Room
+You are standing in a room dominated by two large stone pillars that are in
+front of the northern wall.  The pillars are smooth and stretch from the floor
+to the ceiling.  As the pillars near the ceiling they narrow slightlty.  You
+notice a passage in the northern wall between the pillars.  The room's southern
+wall is a tan wall that is part of the complex.  There is a ladder attached to
+the western wall.  The ladder leads up to an opening in the ceiling near the
+western wall.  The only other exit is the open turquoise door in the southern
+wall.
+   There is a turquoise slot in the wall next to the turquoise door.
+
+> s
+[ Corridor Junction                                    Score: 215    2:21 pm ]
+
+Corridor Junction
+You are standing at the junction of two tan corridors.  One is an east-west
+corridor and the other is a north-south corridor.  Corridors continue east,
+west and south.  There is also an open turquoise door leading north.
+   There is a turquoise slot in the wall next to the turquoise door.
+      There is an turquoise card here.
+
+> s
+[ Tan Corridor                                         Score: 215    2:22 pm ]
+
+Tan Corridor
+You are at the southern end of a north-south corridor.  The walls, ceiling and and floor are all tan colored.  The corridor continues to the north and there is a door to the south.  On the southern wall next to the door is a window through which you can see a small hangar deck.  Under the window is a control panel.
+
+> s
+[ Small Hangar                                         Score: 215    2:23 pm ]
+
+Small Hangar
+You are in a small hangar deck.  It's only about a third of the size of OCEANA's hanger deck.  Most prominant is the huge metal door to the south.  In the center of the room is the submarine you came in.  The only exit is to the north.
+
+> enter
+[ Inside the Submarine                                 Score: 215    2:29 pm ]
+You enter the sub and sit down.  The hatch closes and seals behind you.  You look out the window and see the hangar deck flood with water.  When the deck is filled, the huge metal door swings open.  The submarine's engine comes to life and the sub leaves the hangar.  You watch rocks and fish go by as the sub proceeds on its journey.  After a few minutes pass, you see OCEANA directly ahead.  A large, metal door is open on one side of OCEANA and the sub is heading directly for it.  The sub enters the hangar deck and comes to a rest in one corner.  You watch as the metal door swings closed and the deck is pumped dry.  Behind you, the hatch unseals and opens.  As you stand you hear the shiny robot's voice coming from a speaker, "I will wait for you in the control booth."
+
+Inside the Submarine
+You are inside a small submarine.  In front of you are the submarine's controls and the hatch is behind you.  You can look through the window and see the hangar deck and the big door.
+
+> exit
+[ Hangar Deck                                          Score: 215    2:30 pm ]
+
+Hangar Deck
+You are in OCEANA's hangar deck.  It is very large and could probably house several underwater craft.  Most prominant is the huge metal door to the north. There are two sets of large clamps in the hangar.  These clamps must be for holding craft that cannot support themselves when not submersed.  Over in one corner of the hangar deck, there is a small submarine.  The only exit is up the stairs to the west.
+
+> w
+[ Control Booth                                        Score: 215    2:31 pm ]
+As you enter the control booth, the shiny robot leaves the control panel and both robots take up positions on either side of you.
+
+Control Booth
+You are in a control booth which was probably used to control activities on the
+hangar deck visible through the windows.  There are control panels in front of
+you.  You can enter the hangar deck through the door to the east.  The only
+other exit is to the south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> turn off flashlight
+[ Control Booth                                        Score: 215    2:32 pm ]
+The flashlight is now off!
+
+> s
+[ East-West Corridor                                   Score: 215    2:33 pm ]
+The robots follow you.
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and
+west.  There are doors to the north and south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Circular Room                                        Score: 215    2:34 pm ]
+The robots follow you.
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling
+are smooth and featureless.  In the center of the room there is a large
+cylindrical chamber that goes from the floor to the ceiling and is ten feet
+in diameter.  You notice that there are several tubes leading from the chamber
+to the ceiling.  There is a large door on the eastern side of the chamber.  The
+only exit is to the the north.
+   There is a laser gun here.
+   There is an yellow card here.
+   There is a red card here.
+   There is a diamond trident here.
+   There is a plain, pale green box here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> get red card
+[ Circular Room                                        Score: 215    2:35 pm ]
+You are now carrying the red card.
+
+> n
+[ East-West Corridor                                   Score: 215    2:36 pm ]
+The robots follow you.
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and
+west.  There are doors to the north and south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Bend                                                 Score: 215    2:37 pm ]
+The robots follow you.
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The
+corridor continues to the south and east.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Corridor Junction                                    Score: 215    2:38 pm ]
+The robots follow you.
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  An open green
+door leads east.
+   There is a green slot in the wall next to the green door.
+      There is a green card here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Long Corridor                                        Score: 215    2:39 pm ]
+The robots follow you.
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Corridor Junction                                    Score: 215    2:40 pm ]
+The robots follow you.
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is
+an elevator to the south.  The elevator must be at this floor because the
+elevator door is open.  Next to the elevator door is a white button.  Corridors
+lead off to the north and east.  There is a large 4 printed on the western
+wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Elevator                                             Score: 215    2:41 pm ]
+The robots follow you.
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> push one button
+[ Elevator                                             Score: 215    2:42 pm ]
+You press the one button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ North-South Corridor                                 Score: 215    2:43 pm ]
+The robots follow you.
+
+North-South Corridor
+This is a wide n-s corridor.  There are doors to the east and west and the
+corridor continues to the north.  To the south is the elevator and next to the
+elevator is a white button.  A large 1 is printed on the western wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Bottom of Stairs                                     Score: 215    2:44 pm ]
+The robots follow you.
+
+Bottom of Stairs
+You are at the north end of a wide n-s corridor.  A spiral staircase leads
+up and the corridor continues to the south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> u
+[ Top of Stairs                                        Score: 215    2:45 pm ]
+The robots follow you.
+
+Top of Stairs
+You are at the top of a spiral staircase.  A closed silver door leads east.
+   There is a silver slot in the wall next to the silver door.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> put silver card in silver slot
+[ Top of Stairs                                        Score: 215    2:46 pm ]
+You slip the silver card into the silver slot and the silver door slides open.
+
+> e
+[ Blue Corridor                                        Score: 220    2:47 pm ]
+The robots follow you.
+
+Blue Corridor
+The walls, ceiling and floor of this room are all blue in color, not gray, like
+the rest of OCEANA.  There is an open silver door to the west and a closed gold
+door to the east.
+   There is a silver slot in the wall next to the silver door.
+   There is a gold slot in the wall next to the gold door.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> put gold card in gold slot
+[ Blue Corridor                                        Score: 220    2:48 pm ]
+You slip the gold card into the gold slot and the gold door slides open.
+
+> e
+[ Main Computer Room                                   Score: 230    2:49 pm ]
+The robots follow you.
+As you look around, you are greeted by a voice.  "I'm glad you're finally here. Now we can get down to business.  I have been watching you ever since you got here and I know what your mission is.  You want to use this complex's weapons to force the government of PIBOS to agree to negotiations with ERANOS.  Based on my analysis of your people's news broadcasts and communications with ERANOS, I have come up with the same solution and I can help.  OCEANA has 100 missiles with high explosive warheads and the main energy cannon.  I have analyzed PIBOS' weapon placement and have come to the conclusion that OCEANA has the capability to destroy enough of PIBOS' weapons to force the goverment of PIBOS to surrender to your rebel groups.  I will aim OCEANA's missiles at several key PIBOS military facilities.  Once the missiles are fired, the main energy cannon will protect the missiles and make sure they reach their targets.  Then the cannon will protect OCEANA and destroy other sites.  Once PIBOS' military has been crippled, they should be ready to listen."
+
+The computer continues to speak.  "There are a couple of problems that must be corrected for the plan to work.  Firstly, I cannot fire the energy cannon myself.  A small explosive was set off on the hull of this complex that flooded the main control center for all of OCEANA's defenses and weapons.  Diagnostics indicate that the weapon systems still function but certain key interfaces have been damaged that allow me to fire the cannon.  After each firing of the cannon, it's controlling systems reset themselves.  Once the systems reset, the damaged interfaces will be bypassed and I will gain firing control for the cannon.  Your job is to fire the cannon so that those systems will reset.  You must repair the cannon first, however.  A fault in the cannon's focusing mechanism has developed that must be corrected before the cannon can be fired."
+
+"I will now start the final computations to aim the missiles.  Due to the complexity of the computations, I will be unable to assist you further until you have fired the cannon to reset its systems.  I see that you have already armed the missiles.  This is good because I am unable to perform that function. Before you leave, I have something to give you that may be useful."  A purple card falls out of a hidden compartment inside the computer.  "I suggest you waste as little time as possible in firing the cannon.  Good Luck."  The computer then becomes silent.
+
+Main Computer Room
+This must be the main computer room of OCEANA.  The computer is emmense in its
+size and complexity.  The computer must be able to control everything in
+OCEANA. Every wall contains control panels for it, but since the computer
+probably takes care of itself, the controls are useless unless the computer
+malfunctions.  You can clearly see why only some people were allowed in here.
+The main computer itself is in the southern wall.  The only exit is an open
+gold leading west.
+   There is a gold slot in the wall next to the gold door.
+   There is a purple card here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> get purple card
+[ Main Computer Room                                   Score: 230    2:50 pm ]
+You are now carrying the purple card.
+
+> w
+[ Blue Corridor                                        Score: 230    2:51 pm ]
+The robots follow you.
+
+Blue Corridor
+The walls, ceiling and floor of this room are all blue in color, not gray, like
+the rest of OCEANA.  There is an open silver door to the west and an open gold
+door to the east.
+   There is a silver slot in the wall next to the silver door.
+   There is a gold slot in the wall next to the gold door.
+      There is a gold card here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Top of Stairs                                        Score: 230    2:52 pm ]
+The robots follow you.
+
+Top of Stairs
+You are at the top of a spiral staircase.  An open silver door leads east.
+   There is a silver slot in the wall next to the silver door.
+      There is a silver card here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> d
+[ Bottom of Stairs                                     Score: 230    2:53 pm ]
+The robots follow you.
+
+Bottom of Stairs
+You are at the north end of a wide n-s corridor.  A spiral staircase leads
+up and the corridor continues to the south.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ North-South Corridor                                 Score: 230    2:54 pm ]
+The robots follow you.
+
+North-South Corridor
+This is a wide n-s corridor.  There are doors to the east and west and the
+corridor continues to the north.  To the south is the elevator and next to the
+elevator is a white button.  A large 1 is printed on the western wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Elevator                                             Score: 230    2:55 pm ]
+The robots follow you.
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> push four button
+[ Elevator                                             Score: 230    2:56 pm ]
+You press the four button and wait.  The elevator doors close and the elevator begins to descend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Corridor Junction                                    Score: 230    2:57 pm ]
+The robots follow you.
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is
+an elevator to the south.  The elevator must be at this floor because the
+elevator door is open.  Next to the elevator door is a white button.  Corridors
+lead off to the north and east.  There is a large 4 printed on the western
+wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Long Corridor                                        Score: 230    2:58 pm ]
+The robots follow you.
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> put purple card in purple slot
+[ Long Corridor                                        Score: 230    2:59 pm ]
+You slip the purple card into the purple slot and the purple door slides open.
+
+> n
+[ Refinery                                             Score: 235    3:00 pm ]
+The robots follow you.
+
+Refinery
+You are in a large room that, based on all of the equipment here, is some kind
+of refinery.  There's nothing here to indicate what is was that was refined.
+A conveyor belt with a metal bin attached to its end sticks out of the western
+wall.  The only exit is a closed purple door to the south.
+   There is a purple slot in the wall next to the purple door.
+      There is some black powder here. (Inside metal bin)
+      There is a perfect ruby here. (Inside metal bin)
+      There is a brown card here. (Inside metal bin)
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> get brown card
+[ Refinery                                             Score: 235    3:01 pm ]
+You are now carrying the brown card.
+
+> get ruby
+[ Refinery                                             Score: 235    3:02 pm ]
+You are now carrying the perfect ruby.
+
+> s
+[ Long Corridor                                        Score: 235    3:03 pm ]
+The robots follow you.
+
+Long Corridor
+This is a long e-w corridor.  There is an open purple door leading north.
+   There is a purple slot in the wall next to the purple door.
+      There is a purple card here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Corridor Junction                                    Score: 235    3:04 pm ]
+The robots follow you.
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is
+an elevator to the south.  The elevator must be at this floor because the
+elevator door is open.  Next to the elevator door is a white button.  Corridors
+lead off to the north and east.  There is a large 4 printed on the western
+wall.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Elevator                                             Score: 235    3:05 pm ]
+The robots follow you.
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> push two button
+[ Elevator                                             Score: 235    3:06 pm ]
+You press the two button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Northeast-Southwest Corridor                         Score: 235    3:07 pm ]
+The robots follow you.
+
+Northeast-Southwest Corridor
+This is a ne-sw corridor that curves to the south at its sw end.  The corridor
+leads off to the northeast and there is a door to the southeast.  A closed
+yellow door leads northwest.  To the south is the elevator and next to the
+elevator is a white button.  A large 2 has been printed on the western wall.
+   There is a yellow slot in the wall next to the yellow door.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> ne
+[ Northeast-Southwest Corridor                         Score: 235    3:08 pm ]
+The robots follow you.
+
+Northeast-Southwest Corridor
+You are in a northeast-southwest corridor.  There is a door to the northwest.
+The corridor continues to the northeast and southwest.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> ne
+[ Curve                                                Score: 235    3:09 pm ]
+The robots follow you.
+
+Curve
+The corridor from the southwest curves to the southeast here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> se
+[ Ladder Room                                          Score: 235    3:10 pm ]
+The robots follow you.
+
+Ladder Room
+This is the end a nw-se corridor.  A ladder leads up from here and there is
+a crawl leading southeast.  There are doors to the northeast and southwest.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> se
+[ Small Passage                                        Score: 235    3:11 pm ]
+The robots follow you.
+
+Small Passage
+You are crawling in a small passage that curves to the south.  The passage
+also continues to the northwest.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Small Passage                                        Score: 235    3:12 pm ]
+The robots follow you.
+
+Small Passage
+You are crawling in a maze of small passages all the same.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Small Passage                                        Score: 235    3:13 pm ]
+The robots follow you.
+
+Small Passage
+You are crawling in a maze of small passages all identical.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> d
+[ Small Passage                                        Score: 235    3:14 pm ]
+The robots follow you.
+
+Small Passage
+You are crawling in a maze of small passages all the same.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Small Passage                                        Score: 235    3:15 pm ]
+The robots follow you.
+
+Small Passage
+You are crawling in a maze of small passages all identical.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Tube Room                                            Score: 235    3:16 pm ]
+The robots follow you.
+
+Tube Room
+You are standing in a room whose walls are made up of long thin tubes that
+stretch out of sight to the east.  The tubes start at the western wall.
+A crawl leads west.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> e
+[ Tube End                                             Score: 235    3:17 pm ]
+The robots follow you.
+
+Tube End
+The tubes come to an end here   They all come together at one place on the
+eastern wall.  The tubes stretch out of sight to the west.
+   At the point at which the tubes come together there is a metal box.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> open box
+[ Tube End                                             Score: 235    3:18 pm ]
+The metal box is now open.
+Inside, you see the following:
+   There is a cracked ruby here.
+
+> get cracked ruby
+[ Tube End                                             Score: 235    3:19 pm ]
+You are now carrying the cracked ruby.
+
+> put perfect ruby in box
+[ Tube End                                             Score: 245    3:20 pm ]
+You have put the ruby in the box.
+
+> close box
+[ Tube End                                             Score: 245    3:21 pm ]
+The metal box is now closed.
+
+> drop cracked ruby
+[ Tube End                                             Score: 245    3:22 pm ]
+You drop the cracked ruby.
+
+> w
+[ Tube Room                                            Score: 245    3:23 pm ]
+The robots follow you.
+
+Tube Room
+You are standing in a room whose walls are made up of long thin tubes that
+stretch out of sight to the east.  The tubes start at the western wall.
+A crawl leads west.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> w
+[ Small Passage                                        Score: 245    3:24 pm ]
+The robots follow you.
+
+Small Passage
+You are crawling in a maze of small passages all identical.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> u
+[ Small Passage                                        Score: 245    3:25 pm ]
+The robots follow you.
+
+Small Passage
+You are crawling in a maze of small passages all the same.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Small Passage                                        Score: 245    3:26 pm ]
+The robots follow you.
+
+Small Passage
+You are crawling in a maze of small passages all identical.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Small Passage                                        Score: 245    3:27 pm ]
+The robots follow you.
+
+Small Passage
+You are crawling in a maze of small passages all the same.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> n
+[ Small Passage                                        Score: 245    3:28 pm ]
+The robots follow you.
+
+Small Passage
+You are crawling in a small passage that curves to the south.  The passage
+also continues to the northwest.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> nw
+[ Ladder Room                                          Score: 245    3:29 pm ]
+The robots follow you.
+
+Ladder Room
+This is the end a nw-se corridor.  A ladder leads up from here and there is
+a crawl leading southeast.  There are doors to the northeast and southwest.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> nw
+[ Curve                                                Score: 245    3:30 pm ]
+The robots follow you.
+
+Curve
+The corridor from the southwest curves to the southeast here.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> sw
+[ Northeast-Southwest Corridor                         Score: 245    3:31 pm ]
+The robots follow you.
+
+Northeast-Southwest Corridor
+You are in a northeast-southwest corridor.  There is a door to the northwest.
+The corridor continues to the northeast and southwest.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> sw
+[ Northeast-Southwest Corridor                         Score: 245    3:32 pm ]
+The robots follow you.
+
+Northeast-Southwest Corridor
+This is a ne-sw corridor that curves to the south at its sw end.  The corridor
+leads off to the northeast and there is a door to the southeast.  A closed
+yellow door leads northwest.  To the south is the elevator and next to the
+elevator is a white button.  A large 2 has been printed on the western wall.
+   There is a yellow slot in the wall next to the yellow door.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> s
+[ Elevator                                             Score: 245    3:33 pm ]
+The robots follow you.
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> put brown card in brown slot
+[ Elevator                                             Score: 245    3:34 pm ]
+You have put the card in the slot.
+
+> push brown button
+[ Elevator                                             Score: 245    3:35 pm ]
+You press the brown button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Defense/Weapon Control                               Score: 255    3:36 pm ]
+The robots follow you.
+
+Defense/Weapon Control
+You are in a large dome-shaped room.  Control panels of all sorts ring the edge
+of the room and there are four large screens above them.  This must be the
+control center for OCEANA's defenses and weapons   There are control panels for
+all sorts of weapons and defensive systems and you realize that OCEANA was (and
+still is) a heavily armed, well protected complex.  If it had to, OCEANA could
+hold off an entire army.  You notice a larger control panel directly in front
+of you and realize that it is the master control panel for all of the weapons.
+In the room's ceiling is a hole that has been patched from the other side.  As
+you walk around the room, you realize that there is enough firepower here to
+stop the war and complete your mission.  The only exit is the elevator to the
+south in the center of the room.  Next to the elevator door is a white button.
+   There is a red slot on the master control panel.
+   A mining robot is standing next to you, quietly waiting for something to do.
+   A shiny robot is here, silently studying the room.
+
+> put red card in red slot
+[ Defense/Weapon Control                               Score: 255    3:37 pm ]
+You have put the card in the slot.
+
+> pull orange lever
+[ Defense/Weapon Control                               Score: 295    3:38 pm ]
+You pull the orange lever and wait.  The four large screens light up and show every military target on PIBOS.  You feel vibrations under your feet as OCEANA's energy cannon fires.  Simultaneously, the computer launches every one of OCEANA's missiles.  Firing of the cannon did reset it's systems and bypassed the damaged interfaces so the computer can now fire the cannon.  You watch as the missiles fly toward their targets.  Some are destroyed, but enough survive to reach their targets.  One by one the targets displayed vanish as PIBOS' ability to make war is destroyed.  You go to the communications room and watch the news of the attack.  No more that five minutes after the attack ended, a representative of the PIBOS government comes on and says that the government has received reports from ERANOS that detail your mission.  The representative goes on to say that the PIBOS government has surrendered to the rebel groups that have been in communication with ERANOS.  Now peace can exist in the Centauri system.  Pleased, you return to your sub and return to the surface where you are give a hero's welcome.  The new government of PIBOS give you a medal of valor and tells you that you will be put in charge of getting OCEANA fully operational.  OCEANA's new purpose will be to study the ocean and the life forms contained within it.  OCEANA will also reopen the exploration and of the ruins.  Your efforts have saved countless lives and started a new peace.
+
+Six months later, an alien vessel enters the Centauri system and contacts the colonies on PIBOS and ERANOS.  The aliens call themselves Garrelians and are a race of reptiles.  They explain that they detected a signal beacon here and came to investigate.  You recognize them as being the same race as Pzxiad, the high priest of the race of fish people that lived on PIBOS a millennia ago. You tell them of the crypt you found and of Pzxiad.  The Garrelians ask to have Pzxiad so they can finally take him home to be buried on his own planet.  They tell you that he was an explorer that was presumed lost.  He crashed on this world and became the fish peoples' high priest.  Most likely, he tried to repair his ship, but couldn't and died here.  Pzxiad is given over to his people.  Before leaving, the Garrelians tell you that the obelisk was a test. The Garrelians have explored this galaxy and others for thousands of years and have found many different races.  Since the Garrelians do not want to interfere with a race before it has matured enough, they designed the obelisk as a test to determine the maturity of the race that finds it.  The obelisks activate and emit a signal when they enounter intelligent races that have matured enough to be formally contacted.  The obelisk you found was supposed to be for the fish people but they died out hundreds of years ago.  By working for peace and unifying the planets in this system, you proved your worth to the obelisk and it sent its signal.  The Garelians say they will tell their people about humans that another ship will return to establish formal relations between humans, Garrelians and the many other races that exist in the galaxy.  Humanity is about to enter a new chapter of its existance and, thanks to you, it can enter it at peace with itself.
+
+*** Congratulations.  You have won the game. ***
+
+Your score is 295 (out of 300 possible). You have visited 122 locations.
+
+Would you like to restart, restore, undo, or quit? 
 <end of input>

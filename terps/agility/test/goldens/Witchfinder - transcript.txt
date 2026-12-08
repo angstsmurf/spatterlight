@@ -21,7 +21,7 @@ Created with Malmberg and Welch's Adventure Game Toolkit
                  Copyright (C) 1996-99,2001 by Robert Masenten
                                   Glk version
 
-Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamex
 
 Registered version
 
@@ -39,7 +39,7 @@ Registered version
   imposing residence.
           --- HIT ANY KEY ---
 
-x
+n
 
 [ Front Porch                                             Score: 0  Moves: 0 ]
 You are standing on the front porch of a modestly-sized mansion. There is a brass plaque screwed to the wall with a small button beside it. The front door is firmly shut, and beyond the eaves of the porch you can see the rain teeming down. You glance back towards the entrance gates - how impressive the shrubs and other greenery look, especially the large bushes near the gates.
@@ -68,9 +68,13 @@ You are walking quickly along the driveway in the pouring rain. In the distance 
 [ Front Porch                                             Score: 5  Moves: 6 ]
 You are standing on the front porch of a modestly-sized mansion. There is a brass plaque screwed to the wall with a small button beside it. The front door is firmly shut, and beyond the eaves of the porch you can see the rain teeming down. You glance back towards the entrance gates - how impressive the shrubs and other greenery look, especially the large bushes near the gates.
 
+> s
+[ Front Porch                                             Score: 5  Moves: 7 ]
+  You can't go that way, the door is closed.
+
 > push button
 
-[ Lounge Room                                             Score: 5  Moves: 7 ]
+[ Lounge Room                                             Score: 5  Moves: 8 ]
   You reach out and push the button, intending to ask for shelter here
   until the storm passes...............
   A short while later you hear bolts sliding and the door being unlocked,
@@ -85,7 +89,7 @@ You are standing on the front porch of a modestly-sized mansion. There is a bras
 Comfortable leather chairs and sofas are scattered about the room and a large open fireplace dominates the west wall. A huge chandelier twinkles in the warm orange glow coming from a fire burning merrily in the hearth. Gazing through splendid bay windows set in the north wall you see the front garden sloping down towards wrought-iron entry gates set into a high stone wall.
 
 > e
-[ Lounge Room                                             Score: 5  Moves: 8 ]
+[ Lounge Room                                             Score: 5  Moves: 9 ]
 Just as you try to leave, the King and Queen enter. The King welcomes you to his home as he shakes your hand. "It is very good of you to come and help us in our time of need", he says gravely.
 
 Comfortable leather chairs and sofas are scattered about the room and a large open fireplace dominates the west wall. A huge chandelier twinkles in the warm orange glow coming from a fire burning merrily in the hearth. Gazing through splendid bay windows set in the north wall you see the front garden sloping down towards wrought-iron entry gates set into a high stone wall.
@@ -93,16 +97,459 @@ Comfortable leather chairs and sofas are scattered about the room and a large op
 You see King Claude.  He looks a very worried man. Queen Maude is here. She looks upset about something.
 
 > give locket to queen
-[ Lounge Room                                            Score: 10  Moves: 9 ]
+[ Lounge Room                                           Score: 10  Moves: 10 ]
 The Queen takes the locket, and begins to cry as she sees the miniature picture of the princess inside. She asks for your help in rescuing Gertie, then rushes out of the room clutching the locket, too distraught to remain with you any longer.
 
 > tell king
-[ Lounge Room                                           Score: 15  Moves: 10 ]
+[ Lounge Room                                           Score: 15  Moves: 11 ]
 You talk to the King and discover that his daughter was recently kidnapped by an evil Witch. He assumes you have arrived to rescue her from the Witch's clutches, obviously mistaking you for someone else. You try telling him your reasons for seeking shelter at his mansion, but when he mentions that whoever returns the Princess safely will be well rewarded, your protests grind to a sudden halt, and you decide to set out immediately on a rescue attempt. The King looks a bit more hopeful, and after wishing you good luck, he leaves the room.
 
+> e
+[ North Hall                                            Score: 15  Moves: 12 ]
+You are at the north end of the hall of the mansion. The front door leads outside to the porch, and the hall continues south. Another doorway leads west. A strange little lever protrudes from the east wall, and a chandelier hangs from the high ceiling.
+
+> w
+[ Lounge Room                                           Score: 15  Moves: 13 ]
+You are extremely wet. You start to shiver as the cold seems to penetrate your very bones.
+
+Comfortable leather chairs and sofas are scattered about the room and a large open fireplace dominates the west wall. A huge chandelier twinkles in the warm orange glow coming from a fire burning merrily in the hearth. Gazing through splendid bay windows set in the north wall you see the front garden sloping down towards wrought-iron entry gates set into a high stone wall.
+
+> warm self
+[ Lounge Room                                           Score: 15  Moves: 14 ]
+You warm yourself by the fire. Your clothes are soon dry and you stop shivering. You feel much better.
+
+> e
+[ North Hall                                            Score: 15  Moves: 15 ]
+You are at the north end of the hall of the mansion. The front door leads outside to the porch, and the hall continues south. Another doorway leads west. A strange little lever protrudes from the east wall, and a chandelier hangs from the high ceiling.
+
+> s
+[ South Hall                                            Score: 15  Moves: 16 ]
+This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
+
+> u
+[ South Hall                                            Score: 15  Moves: 17 ]
+As you start up the stairs Milly the Cook comes out from the kitchen. "Sorry, Sir. Upstairs is out of bounds. Family only."
+
+> tell cook
+[ South Hall                                            Score: 15  Moves: 18 ]
+  "I miss the Princess, the place is not the same without her."
+
+> w
+[ Dining Room                                           Score: 15  Moves: 19 ]
+The dining room is spacious and airy, with a magnificent view through the large bay window in the west wall, which overlooks the croquet lawn outside. There is an enormous table in the centre of the room, twelve matching chairs, and a buffet against the east wall. The walls are covered with embossed wallpaper in a pale shade of green.
+
+   You see a framed photograph (  on the table )
+
+> get photograph
+[ Dining Room                                           Score: 15  Moves: 20 ]
+You pick up the family photograph.
+
+> e
+[ South Hall                                            Score: 15  Moves: 21 ]
+This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
+
+> u
+[ South Hall                                            Score: 15  Moves: 22 ]
+As you start to climb the stairs, Charles the Butler walks into the hall. "Sorry, Sir, you can't go up there. That area of the mansion is private, for members of the family only."
+
+> tell butler
+[ South Hall                                            Score: 20  Moves: 23 ]
+  "Sir, has the King told you that some valuable possessions were stolen
+  during the last century? If you were able to find them, I'm sure a
+  substantial reward would be offered for their safe return............
+  and by the way, I don't think the King would approve of you removing the
+  family photo."
+  Sheepishly you hand the photo to the Butler, and he wanders off towards
+  the kitchen.
+
+> w
+[ Dining Room                                           Score: 20  Moves: 24 ]
+The dining room is spacious and airy, with a magnificent view through the large bay window in the west wall, which overlooks the croquet lawn outside. There is an enormous table in the centre of the room, twelve matching chairs, and a buffet against the east wall. The walls are covered with embossed wallpaper in a pale shade of green.
+
+> open buffet
+[ Dining Room                                           Score: 20  Moves: 25 ]
+You have opened the buffet.
+Inside, you see the following:
+   There are many fine pieces of china here.
+      You see a silver key
+
+> look in buffet
+[ Dining Room                                           Score: 20  Moves: 26 ]
+  The buffet is highly polished and has two doors.
+Which contains:
+   There are many fine pieces of china here.
+      You see a silver key
+
+> get silver key
+[ Dining Room                                           Score: 20  Moves: 27 ]
+You pick up the silver key.
+
+> s
+[ Family Room                                           Score: 20  Moves: 28 ]
+  This is the perfect room for relaxing in with one's nearest and dearest.
+  It has a boldly striped carpet in all the colours of the rainbow, and is
+  comfortably furnished.
+   You see a fat candle (  on a table )
+
+> get candle
+[ Family Room                                           Score: 20  Moves: 29 ]
+You pick up the fat candle.
+
+> n
+[ Dining Room                                           Score: 20  Moves: 30 ]
+The dining room is spacious and airy, with a magnificent view through the large bay window in the west wall, which overlooks the croquet lawn outside. There is an enormous table in the centre of the room, twelve matching chairs, and a buffet against the east wall. The walls are covered with embossed wallpaper in a pale shade of green.
+
+      There are many fine pieces of china here.
+
+> e
+[ South Hall                                            Score: 20  Moves: 31 ]
+This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
+
+> s
+[ Downstairs Bathroom                                   Score: 20  Moves: 32 ]
+There is a cream-coloured toilet, shower and basin here. Above the basin is a cabinet with a mirrored door. All the fittings are gold and His and Her towels hang on a gold towel rail.
+
+> open cabinet
+[ Downstairs Bathroom                                   Score: 20  Moves: 33 ]
+You have opened the cabinet.
+Inside, you see the following:
+   You see a battered matchbox
+
+> get matchbox
+[ Downstairs Bathroom                                   Score: 20  Moves: 34 ]
+You pick up the battered matchbox.
+
+> n
+[ South Hall                                            Score: 20  Moves: 35 ]
+This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
+
+> e
+[ Spacious Kitchen                                      Score: 20  Moves: 36 ]
+The kitchen is filled with the sorts of objects and appliances that are found in most kitchens. A refrigerator and pantry are on the south wall and a large table dominates the centre of the room. Cupboards, drawers and shelves line the north wall, and the east window looks out onto a well-maintained vegetable garden.
+
+   Mildred the Cook is here. She keeps a watchful eye on you.
+
+> s
+[ Sun Room                                              Score: 20  Moves: 37 ]
+This room has been designed for summer living. Large windows on the south wall overlook a lush but overgrown garden, and a ceiling fan and wooden shutters ensure that the room is always cool. Solid cane chairs and a few coffee tables are scattered about.
+
+> s
+[ Back Porch                                            Score: 20  Moves: 38 ]
+The porch looks clean and well-swept, devoid of the usual clutter and junk found on most back porches. Flowers and small shrubs planted in tubs provide a refreshing touch of greenery. To the west a shallow flight of stone steps leads into the garden.
+
+> w
+[ Back Yard                                             Score: 20  Moves: 39 ]
+As you leave the mansion and enter the garden you notice that the rainstorm has passed, and the sun is shining brightly.
+
+This section of the back yard has a flagstone path leading west towards a large garden. A faint breeze stirs the leaves of an apricot tree which shades the whole porch area.
+
+> w
+[ Untidy Garden                                         Score: 20  Moves: 40 ]
+Being a holiday home, it's a long time since the grass has been mowed, making everything look neglected and overgrown.
+
+> w
+[ Large Garden                                          Score: 20  Moves: 41 ]
+You are in a large and beautiful garden. You can hear water running to the southwest. The garden is full of flowers, all in various stages of bloom. A tall hedge surrounds most of the garden, but there is a gap to the southwest and the garden continues to the north along the side of the house.
+
+> n
+[ Secluded Corner                                       Score: 20  Moves: 42 ]
+  This area is very quiet except for the sounds of birdsong coming from the
+  surrounding trees. Everything looks overgrown and neglected, and the
+  grass has not been cut for a long time. Trees and shrubs grow in
+  profusion here, and a faint path through the grass running from north to
+  south is joined by an even fainter path from the west.
+   You see the entrance to a small burrow in a grassy mound.
+
+> w
+[ Path to Stables                                       Score: 20  Moves: 43 ]
+You are on a short sandy track leading towards the stables, which are partially hidden behind a clump of trees to the northwest.
+
+> nw
+[ Outside Stables                                       Score: 20  Moves: 44 ]
+To the north the double doors to the old stables hang open, and it looks like any horses that were here have long since gone.
+
+> n
+[ Inside Stables                                        Score: 20  Moves: 45 ]
+All the stalls are empty. A few pieces of straw and chaff lie scattered on the cement floor, and above your head some bales of hay are stacked untidily in the loft. Dust motes float in the dry air, and a familiar horsy smell lingers on everything.
+
+   A ladder is leaning against the wall.
+
+> u
+[ Hay Loft                                              Score: 20  Moves: 46 ]
+  You climb up the ladder to the room above.
+
+Heavy wooden beams support the thatched roof, and some sparrows have built a nest in one corner. Hay lies everywhere - as the bales mouldered away the straw gradually slipped out of its wire bindings, and now it covers most of the floor in large untidy piles.
+
+> move hay
+[ Hay Loft                                              Score: 20  Moves: 47 ]
+  You move the hay and find something!!!
+
+> get secateurs
+[ Hay Loft                                              Score: 20  Moves: 48 ]
+You pick up the pruning secateurs.
+
+> d
+[ Inside Stables                                        Score: 20  Moves: 49 ]
+All the stalls are empty. A few pieces of straw and chaff lie scattered on the cement floor, and above your head some bales of hay are stacked untidily in the loft. Dust motes float in the dry air, and a familiar horsy smell lingers on everything.
+
+   A ladder is leaning against the wall.
+
+> get ladder
+[ Inside Stables                                        Score: 20  Moves: 50 ]
+  You tilt the ladder away from the wall and take it.
+
+> s
+[ Outside Stables                                       Score: 20  Moves: 51 ]
+To the north the double doors to the old stables hang open, and it looks like any horses that were here have long since gone.
+
+> se
+[ Path to Stables                                       Score: 20  Moves: 52 ]
+You are on a short sandy track leading towards the stables, which are partially hidden behind a clump of trees to the northwest.
+
+> e
+[ Secluded Corner                                       Score: 20  Moves: 53 ]
+  This area is very quiet except for the sounds of birdsong coming from the
+  surrounding trees. Everything looks overgrown and neglected, and the
+  grass has not been cut for a long time. Trees and shrubs grow in
+  profusion here, and a faint path through the grass running from north to
+  south is joined by an even fainter path from the west.
+   You see the entrance to a small burrow in a grassy mound.
+
+> n
+[ Croquet Lawn                                          Score: 20  Moves: 54 ]
+How neatly the grass has been trimmed here - obviously croquet is a favourite holiday pastime. Rusting croquet hoops are embedded in the ground, and wooden benches with flaking paint provide a seat for any interested spectators.
+
+> sit on bench
+[ Sitting On Bench                                      Score: 20  Moves: 55 ]
+You recline lazily on the garden bench, admiring the blue sky overhead and listening to the birdsong from the surrounding trees. A few straggly weeds grow behind the bench, and have started pushing untidily through the wooden slats at your back.
+
+> search weeds
+[ Sitting On Bench                                      Score: 20  Moves: 56 ]
+  You search the weeds and find something!!!
+
+> get mallet
+[ Sitting On Bench                                      Score: 20  Moves: 57 ]
+You pick up the croquet mallet.
+
+> stand
+[ Croquet Lawn                                          Score: 20  Moves: 58 ]
+As you stand up you notice a large blackbird has perched on a nearby tree. It surveys you closely with beady little eyes before giving a sharp squawk and flying off.
+
+How neatly the grass has been trimmed here - obviously croquet is a favourite holiday pastime. Rusting croquet hoops are embedded in the ground, and wooden benches with flaking paint provide a seat for any interested spectators.
+
+> s
+[ Secluded Corner                                       Score: 20  Moves: 59 ]
+  This area is very quiet except for the sounds of birdsong coming from the
+  surrounding trees. Everything looks overgrown and neglected, and the
+  grass has not been cut for a long time. Trees and shrubs grow in
+  profusion here, and a faint path through the grass running from north to
+  south is joined by an even fainter path from the west.
+   You see the entrance to a small burrow in a grassy mound.
+
+> s
+[ Large Garden                                          Score: 20  Moves: 60 ]
+You are in a large and beautiful garden. You can hear water running to the southwest. The garden is full of flowers, all in various stages of bloom. A tall hedge surrounds most of the garden, but there is a gap to the southwest and the garden continues to the north along the side of the house.
+
+> e
+[ Untidy Garden                                         Score: 20  Moves: 61 ]
+Being a holiday home, it's a long time since the grass has been mowed, making everything look neglected and overgrown.
+
+> e
+[ Back Yard                                             Score: 20  Moves: 62 ]
+This section of the back yard has a flagstone path leading west towards a large garden. A faint breeze stirs the leaves of an apricot tree which shades the whole porch area.
+
+> e
+[ Back Porch                                            Score: 20  Moves: 63 ]
+The porch looks clean and well-swept, devoid of the usual clutter and junk found on most back porches. Flowers and small shrubs planted in tubs provide a refreshing touch of greenery. To the west a shallow flight of stone steps leads into the garden.
+
+> n
+[ Sun Room                                              Score: 20  Moves: 64 ]
+This room has been designed for summer living. Large windows on the south wall overlook a lush but overgrown garden, and a ceiling fan and wooden shutters ensure that the room is always cool. Solid cane chairs and a few coffee tables are scattered about.
+
+> n
+[ Spacious Kitchen                                      Score: 20  Moves: 65 ]
+The kitchen is filled with the sorts of objects and appliances that are found in most kitchens. A refrigerator and pantry are on the south wall and a large table dominates the centre of the room. Cupboards, drawers and shelves line the north wall, and the east window looks out onto a well-maintained vegetable garden.
+
+   Mildred the Cook is here. She keeps a watchful eye on you.
+
+> w
+[ South Hall                                            Score: 20  Moves: 66 ]
+This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
+
+> n
+[ North Hall                                            Score: 20  Moves: 67 ]
+You are at the north end of the hall of the mansion. The front door leads outside to the porch, and the hall continues south. Another doorway leads west. A strange little lever protrudes from the east wall, and a chandelier hangs from the high ceiling.
+
+> pull lever
+[ Forgotten Cellar                                      Score: 20  Moves: 68 ]
+You pull the lever down, and a rectangular hole silently opens beneath your feet. You are caught by surprise, and plummet downwards, arms flailing the air in an effort to find something to grip. Luckily your fall is broken by something on the ground, but you keep on tumbling and rolling down an incline, losing any possessions you had in the process.
+
+It is dark. You can't see anything.
+
+> feel
+[ Forgotten Cellar                                      Score: 20  Moves: 69 ]
+  You carefully feel around for your possessions.
+
+> open matchbox
+[ Forgotten Cellar                                      Score: 20  Moves: 70 ]
+You have opened the matchbox.
+Inside, you see the following:
+   unused matches
+
+> get match
+[ Forgotten Cellar                                      Score: 20  Moves: 71 ]
+  You take a match.
+
+> light match
+[ Forgotten Cellar                                      Score: 20  Moves: 72 ]
+  You light the match.
+  The match emits a tiny glow, but it's not bright enough to illuminate the room.
+
+> light candle
+[ Forgotten Cellar                                      Score: 20  Moves: 73 ]
+  You light the candle with the match, which then burns out.
+
+This part of the cellar is damp and gloomy. Thick layers of dust lie everywhere, and it's obvious no-one has been down here for a long time. An old wooden chest covered in dust and cobwebs has been pushed against the wall in one dark corner of the cellar. The only exit is up four wooden steps to the north.
+
+> unlock chest with key
+[ Forgotten Cellar                                      Score: 20  Moves: 74 ]
+You unlock the chest with the key.
+
+> open chest
+[ Forgotten Cellar                                      Score: 32  Moves: 75 ]
+You have opened the chest.
+Inside, you see the following:
+   You see an ancient sword
+
+> get sword
+[ Forgotten Cellar                                      Score: 32  Moves: 76 ]
+You pick up the ancient sword.
+
+> u
+[ Musty Cellar                                          Score: 32  Moves: 77 ]
+You are in a cramped cellar under the north end of the hall. Light filters weakly down through the opening in the ceiling, and a peculiar musty smell is everywhere. The dirt floor of the cellar slopes sharply down towards a short flight of rotting wooden steps. An untidy pile of cardboard boxes lies directly below the hole in the ceiling.
+
+   A ladder is lying on the ground.
+
+> get ladder
+[ Musty Cellar                                          Score: 32  Moves: 78 ]
+You pick up the long ladder.
+
+> put ladder on wall
+[ Musty Cellar                                          Score: 32  Moves: 79 ]
+  You place the ladder against the wall.
+
+You are in a cramped cellar under the north end of the hall. Light filters weakly down through the opening in the ceiling, and a peculiar musty smell is everywhere. The dirt floor of the cellar slopes sharply down towards a short flight of rotting wooden steps. An untidy pile of cardboard boxes lies directly below the hole in the ceiling.
+
+   A ladder is leaning against the wall.
+
+> u
+[ North Hall                                            Score: 32  Moves: 80 ]
+  You climb up the ladder to the room above.
+
+  You are at the north end of the hall of the mansion. The front door
+  leads outside to the porch, and the hall continues south. Another
+  doorway leads west. A strange little lever protrudes from the east wall,
+  and a chandelier hangs from the high ceiling.
+   There is an opening in the floor close to your feet.
+
+> s
+[ South Hall                                            Score: 32  Moves: 81 ]
+This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
+
+> e
+[ Spacious Kitchen                                      Score: 32  Moves: 82 ]
+The kitchen is filled with the sorts of objects and appliances that are found in most kitchens. A refrigerator and pantry are on the south wall and a large table dominates the centre of the room. Cupboards, drawers and shelves line the north wall, and the east window looks out onto a well-maintained vegetable garden.
+
+   Mildred the Cook is here. She keeps a watchful eye on you.
+
+> s
+[ Sun Room                                              Score: 32  Moves: 83 ]
+This room has been designed for summer living. Large windows on the south wall overlook a lush but overgrown garden, and a ceiling fan and wooden shutters ensure that the room is always cool. Solid cane chairs and a few coffee tables are scattered about.
+
+> s
+[ Back Porch                                            Score: 32  Moves: 84 ]
+The porch looks clean and well-swept, devoid of the usual clutter and junk found on most back porches. Flowers and small shrubs planted in tubs provide a refreshing touch of greenery. To the west a shallow flight of stone steps leads into the garden.
+
+> w
+[ Back Yard                                             Score: 32  Moves: 85 ]
+This section of the back yard has a flagstone path leading west towards a large garden. A faint breeze stirs the leaves of an apricot tree which shades the whole porch area.
+
+> w
+[ Untidy Garden                                         Score: 32  Moves: 86 ]
+  A light breeze suddenly extinguishes the candle.
+
+Being a holiday home, it's a long time since the grass has been mowed, making everything look neglected and overgrown.
+
+> w
+[ Large Garden                                          Score: 32  Moves: 87 ]
+You are in a large and beautiful garden. You can hear water running to the southwest. The garden is full of flowers, all in various stages of bloom. A tall hedge surrounds most of the garden, but there is a gap to the southwest and the garden continues to the north along the side of the house.
+
+> sw
+[ By Garden Pond                                        Score: 32  Moves: 88 ]
+This end of the garden is almost surrounded by a hedge. There is a large pond here, with a fountain in the centre, and some fish swimming about in the water.
+
+> drink water
+[ By Garden Pond                                        Score: 35  Moves: 89 ]
+Cupping your hand, you scoop up the crystal water and drink it. It is very refreshing, and leaves a sweet taste in your mouth.
+
+Slowly, imperceptibly, you begin feeling a bit odd. The most peculiar sensation overwhelms you - as though everything around you is growing bigger....
+
+  Everything blurs for a moment, then <<<<<P-O-O-O-O-F-F-F>>>>>.......
+  You have been transformed into a small, furry wombat.
+
+> ne
+[ Large Garden                                          Score: 23  Moves: 90 ]
+You scamper back to the garden on all fours, and as you glance up to the sky you notice a large black crow flying overhead.
+
+You are in a large and beautiful garden. You can hear water running to the southwest. The garden is full of flowers, all in various stages of bloom. A tall hedge surrounds most of the garden, but there is a gap to the southwest and the garden continues to the north along the side of the house.
+
+> n
+[ Secluded Corner                                       Score: 23  Moves: 91 ]
+  This area is very quiet except for the sounds of birdsong coming from the
+  surrounding trees. Everything looks overgrown and neglected, and the
+  grass has not been cut for a long time. Trees and shrubs grow in
+  profusion here, and a faint path through the grass running from north to
+  south is joined by an even fainter path from the west.
+   You see the entrance to a large burrow in the hill.
+
+> enter burrow
+[ Cosy Burrow                                           Score: 23  Moves: 92 ]
+  You scamper into the burrow.............
+
+This is a small burrow, tunnelled into the side of the mound. It has been made by an animal approximately your current size, and feels quite warm and cosy.
+
+> n
+[ Burrow End                                            Score: 23  Moves: 93 ]
+  The burrow here widens out into a circular shape, and you feel warm
+  and comfortable.
+   A brown wombat is curled up on a bed of leaves and grass.
+
+> tell wombat
+[ Burrow End                                            Score: 28  Moves: 94 ]
+The Wombat rambles on about Princess Gertrude, reminiscing about the good old days when the Princess was a child, and how they used to play together in the garden. She adds wistfully that she hasn't seen Gertrude for the past few weeks, and wonders where she can be. Then, as an afterthought, she mentions that her back feels rather itchy.
+
+> pat wombat
+
+You pat her back vigorously with your curved claws. She smiles and says... "If you answer my question correctly, I'll give you something interesting that I found near the fountain......."
+  "WHAT IS MY NAME?"
+
+wilhelmina
+[ Burrow End                                            Score: 34  Moves: 95 ]
+  The wombat drops something on the floor of the burrow.
+
+  The burrow here widens out into a circular shape, and you feel warm
+  and comfortable.
+   A brown wombat is curled up on a bed of leaves and grass.
+   You see three gold coins
+
+> get coins
+[ Burrow End                                            Score: 34  Moves: 96 ]
+After some fumbling you manage to pick up the coins in one of your paws, and a slight tingling sensation spreads over your paw-pad and runs up your foreleg.
+
 > score
-Your score is 15 (out of 310 possible).
-You have visited 4 locations (out of 117 in the game)
+Your score is 34 (out of 310 possible).
+You have visited 27 locations (out of 117 in the game)
 
 > 
 <end of input>

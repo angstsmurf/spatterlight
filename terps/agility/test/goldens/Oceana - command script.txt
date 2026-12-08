@@ -1,3 +1,4 @@
+# Oceana: full route to the winning ending (295/300).
 
 wear scuba gear
 open outer door
@@ -80,3 +81,499 @@ s
 s
 in
 put blue card in slot
+out
+n
+e
+s
+turn on flashlight
+e
+e
+s
+get box
+n
+w
+w
+turn off flashlight
+n
+w
+w
+s
+w
+w
+s
+push green button
+n
+open cabinet
+look in cabinet
+get all from cabinet
+push cabinet
+w
+n
+u
+e
+get block
+w
+d
+s
+e
+get rod
+get turquoise card
+s
+push four button
+n
+n
+e
+put block on belt
+drop broken module
+drop vial
+drop green box
+w
+s
+s
+push two button
+n
+ne
+ne
+se
+sw
+ne
+nw
+sw
+sw
+s
+push four button
+n
+e
+e
+n
+e
+n
+e
+yes
+enter
+exit
+n
+n
+e
+e
+get crystal
+w
+w
+put turquoise card in turquoise slot
+n
+turn on flashlight
+n
+n
+e
+n
+n
+get orange card
+s
+s
+w
+s
+s
+turn off flashlight
+s
+s
+enter
+exit
+w
+s
+w
+s
+w
+w
+s
+push two button
+n
+ne
+ne
+se
+se
+s
+se
+get cylinder
+n
+n
+nw
+nw
+sw
+sw
+s
+push five button
+n
+put orange card in orange slot
+n
+n
+get suit
+wear suit
+s
+turn dial
+open outer hatch
+se
+close outer hatch
+open inner hatch
+se
+open core
+get melted cylinder
+put crystaline cylinder in core
+close core
+get green card
+nw
+close inner hatch
+open outer hatch
+nw
+close outer hatch
+turn dial
+remove suit
+drop melted cylinder
+s
+s
+push three button
+n
+n
+get red card
+look
+s
+s
+push four button
+n
+e
+e
+put green card in green slot
+e
+get gun
+w
+w
+w
+n
+n
+n
+get scuba gear
+s
+s
+s
+e
+e
+n
+e
+s
+drop yellow card
+drop red card
+drop pink key
+drop sphere
+drop blue crystal
+n
+e
+s
+get beige machine
+n
+w
+s
+enter
+wear scuba gear
+turn on flashlight
+push red button
+e
+e
+e
+e
+get seaweed
+w
+w
+give seaweed to fish
+e
+e
+u
+push rock
+w
+get trident
+e
+ne
+ne
+se
+get purple crystal
+e
+d
+unlock box with rod
+open box
+get amber card
+get red crystal
+drop box
+drop rod
+u
+w
+nw
+ne
+ne
+u
+push beige button
+drop machine
+d
+sw
+sw
+sw
+sw
+w
+s
+w
+get pyramid
+e
+s
+shoot tentacle fish with laser gun
+get plain box
+n
+n
+n
+open plain box
+look
+get silver card
+put green crystal in bowl
+close plain box
+s
+w
+w
+w
+push red button
+remove scuba gear
+drop scuba gear
+e
+drop trident
+drop purple crystal
+drop red crystal
+drop pyramid
+drop plain box
+n
+w
+s
+w
+w
+s
+push three button
+n
+n
+get robot parts
+s
+s
+push four button
+n
+e
+e
+n
+e
+e
+s
+give robot parts to maintenance robot
+turn off flashlight
+n
+w
+s
+get pyramid
+get trident
+w
+turn on flashlight
+push blue button
+e
+s
+s
+sw
+se
+put pyramid on stone
+e
+open coffin
+get sceptre
+pzxiad
+nw
+ne
+s
+put sceptre in hole
+turn sceptre
+e
+e
+wave trident
+get green crystal
+w
+w
+n
+e
+d
+w
+n
+sw
+e
+d
+pull outcropping
+get red rock
+u
+e
+s
+nw
+e
+u
+w
+n
+n
+w
+push blue button
+e
+turn off flashlight
+n
+w
+s
+w
+w
+n
+e
+put red rock on belt
+w
+s
+e
+e
+n
+e
+s
+drop laser gun
+drop trident
+get pink key
+get sphere
+get purple crystal
+get red crystal
+get blue crystal
+n
+w
+s
+w
+w
+s
+push one button
+n
+w
+get yellow crystal
+e
+s
+push four button
+n
+e
+e
+n
+e
+n
+e
+yes
+enter
+exit
+n
+n
+w
+put amber card in amber slot
+w
+put pink key in pink slot
+e
+e
+n
+turn on flashlight
+u
+n
+push triangle
+put purple crystal in purple hole
+put blue crystal in blue hole
+put green crystal in green hole
+put yellow crystal in yellow hole
+put red crystal in red hole
+push column
+s
+open sphere
+put gray mass in puddle
+d
+n
+n
+w
+n
+n
+e
+u
+get obelisk
+s
+s
+u
+n
+push triangle
+s
+s
+get gold card
+n
+d
+s
+s
+s
+enter
+exit
+w
+turn off flashlight
+s
+s
+get red card
+n
+w
+s
+w
+w
+s
+push one button
+n
+n
+u
+put silver card in silver slot
+e
+put gold card in gold slot
+e
+get purple card
+w
+w
+d
+s
+s
+push four button
+n
+e
+put purple card in purple slot
+n
+get brown card
+get ruby
+s
+w
+s
+push two button
+n
+ne
+ne
+se
+se
+s
+w
+d
+n
+e
+e
+open box
+get cracked ruby
+put perfect ruby in box
+close box
+drop cracked ruby
+w
+w
+u
+s
+n
+n
+nw
+nw
+sw
+sw
+s
+put brown card in brown slot
+push brown button
+n
+put red card in red slot
+pull orange lever
