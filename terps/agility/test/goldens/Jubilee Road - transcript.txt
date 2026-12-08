@@ -921,7 +921,7 @@ Enter a number from 1000 to 9999: 1050
 [ Living area                                          Score: 13  Moves: 136 ]
 You can hear the telephone connecting from the other end...
 
-Don't know how to dial here...
+Sorry, you can't do that....
 
 > z
 [z -> wait]
@@ -1119,7 +1119,7 @@ fence seperating the two new semi-detatched homes.
 
 > knock on door
 [ No.8 Garden                                          Score: 14  Moves: 163 ]
-Don't know how to knock here...
+Sorry, you can't do that....
 
 > go door
 [ Hallway                                              Score: 14  Moves: 164 ]

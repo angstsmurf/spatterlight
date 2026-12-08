@@ -363,7 +363,8 @@ static int wordcode_match(const char **pvarname,char *fill_buff,
       just_seen_adj=get_adj(dobj_rec,fill_buff);
       return 1;
     }
-    if (match_str(pvarname,"PREP$"))
+    if (match_str(pvarname,"PREP$")
+	|| match_str(pvarname,"PREPOSITION$")) /* AGT 1.7 describe.pa4 */
       d2buff(prep);
     if (match_str(pvarname,"N_PRO$"))
       d2buff(it_pronoun(dobj,0));

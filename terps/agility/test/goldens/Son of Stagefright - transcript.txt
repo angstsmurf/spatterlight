@@ -337,7 +337,7 @@ You're carrying:
    oaken bucket
    plaster pluto
 You're wearing:
-   pocket pager ( on your belt )
+   pocket pager
 
 > s
 [ North Side of the Boiler                             Score: 500  Moves: 52 ]

@@ -281,13 +281,13 @@ void putstate(uchar *gs) /* Restores games state. */
     /* Basically, this sets the position of each object to its default */
     /* The problem here is that the usual position info is invalid-- we've
        changed games, and hence dictionaries */
-    for(i=0;i<maxnoun-first_noun;i++) {
+    nounloop(i) {
       if (noun[i].position!=NULL && noun[i].position[0]!=0)
 	noun[i].pos_prep=-1;
       else noun[i].pos_prep=0;
     }
   else   /* Rebuild position information */
-    for(i=0;i<maxnoun-first_noun;i++) 
+    nounloop(i) 
       if (noun[i].pos_prep==-1)
 	noun[i].position=noun[i].initpos;
       else

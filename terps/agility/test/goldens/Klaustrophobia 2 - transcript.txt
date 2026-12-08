@@ -441,7 +441,7 @@ You are in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > lock car with keys
 [ MG Studios Parking Lot                              Score: 575  Moves: 552 ]
-You lock the car $preposition$ the keys.
+You lock the car with the keys.
 
 > w
 [ MG Studios Lobby                                    Score: 575  Moves: 553 ]
@@ -985,7 +985,7 @@ You are in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > lock car with keys
 [ MG Studios Parking Lot                              Score: 600  Moves: 638 ]
-You lock the car $preposition$ the keys.
+You lock the car with the keys.
 
 > w
 [ MG Studios Lobby                                    Score: 600  Moves: 639 ]
@@ -1486,7 +1486,7 @@ You are in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > lock car with keys
 [ MG Studios Parking Lot                              Score: 626  Moves: 702 ]
-You lock the car $preposition$ the keys.
+You lock the car with the keys.
 
 > w
 [ MG Studios Lobby                                    Score: 626  Moves: 703 ]
@@ -1973,7 +1973,7 @@ You are in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > lock car with keys
 [ MG Studios Parking Lot                              Score: 666  Moves: 767 ]
-You lock the car $preposition$ the keys.
+You lock the car with the keys.
 
 > w
 [ MG Studios Lobby                                    Score: 666  Moves: 768 ]
@@ -2733,7 +2733,7 @@ Drive is seen, but not heard, to the west.
    A receptionist is behind the neo neo counter
 
 > show certificate to babs
-You show the certificate $preposition$ the babs.
+You show the certificate to the babs.
           --- HIT ANY KEY ---
 
 [ Styling Booth                                       Score: 696  Moves: 823 ]
@@ -2837,7 +2837,7 @@ You are in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > lock car with keys
 [ MG Studios Parking Lot                              Score: 696  Moves: 841 ]
-You lock the car $preposition$ the keys.
+You lock the car with the keys.
 
 > w
 [ MG Studios Lobby                                    Score: 696  Moves: 842 ]
@@ -3600,7 +3600,8 @@ advertising various scenic and romantic holiday destinations.
 
 > show voucher to trips
 [ Good Trips Travel Agency                            Score: 856  Moves: 905 ]
-You show the voucher $preposition$ the trips. The travel agent turns to her computer terminal and types away madly on the keyboard.  After a few minutes, she gets a listing on your ticket. She looks at it and tells you -
+You show the voucher to the trips.
+The travel agent turns to her computer terminal and types away madly on the keyboard.  After a few minutes, she gets a listing on your ticket. She looks at it and tells you -
 
            - This ticket has some restrictions on available dates.  Let me
              check on the availability of your Club Merde reservations to
@@ -3691,12 +3692,12 @@ a travel agency to the south and an Avid Car Rental Office to the southeast.
 
 > put agreement in slot
 [ South Lobby                                         Score: 876  Moves: 913 ]
-You put the agreement $preposition$ the slot.
+You put the agreement in the slot.
             - Bye-bye, Agreement.......
 
 > put keys in slot
 [ South Lobby                                         Score: 881  Moves: 914 ]
-You put the keys $preposition$ the slot.
+You put the keys in the slot.
             - Bye-bye, Keys.......
 
 > n
@@ -3856,7 +3857,7 @@ The First Class lounge looks more like a private club.  There are leather arm ch
 
 > sit
 [ First Class Departure Lounge                        Score: 896  Moves: 932 ]
-You sit down in a nice leather chair in the departure lounge and wait for your flight to be called.  An AAtendAAnt brings you a cocktail and let's you know that she will call you when it is time to board the plane. (Boy, this sure beats the plastic chairs and paper cups in coach !) Don't know how to sit here...
+You sit down in a nice leather chair in the departure lounge and wait for your flight to be called.  An AAtendAAnt brings you a cocktail and let's you know that she will call you when it is time to board the plane. (Boy, this sure beats the plastic chairs and paper cups in coach !) You need to specify a noun!
 
 > drink cocktail
 [ First Class Departure Lounge                        Score: 896  Moves: 933 ]

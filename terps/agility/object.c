@@ -903,7 +903,9 @@ static int print_obj(int obj,int ind_lev)
         /* Do $word$ formatting if sdesc */
     /* Need to output container */
     parent=it_loc(obj);
-    if (tnoun(obj) && noun[obj-first_noun].pos_prep!=0)
+    if (tnoun(obj) && noun[obj-first_noun].pos_prep!=0
+	/* AGT 1.7 Inventory (execsubs.pa4) never shows a position */
+	&& ((parent!=1 && parent!=1000) || aver>=AGTME10))
       {
 	writestr(" (");
 	if (noun[obj-first_noun].pos_prep==-1)

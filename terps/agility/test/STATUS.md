@@ -75,6 +75,11 @@ All confirmed bugs are fixed (2026-12-08), and the affected goldens are re-bless
 - exec.c: the creature-anger message uses a real parse_rec.
 - parser.c: the SHOOT/FIRE AT swap is gone; pre-Magx `<verb> <word> <noun>` is tried with the word as a preposition; header-only nouns.
 - os_glk.c: short indented list lines keep their line breaks (Eli).
+- object.c: before AGT ME, the inventory shows no item positions, as in AGT 1.7 Inventory (execsubs.pa4). Confirmed in RUNB.
+- savegame.c: native restore, restart and undo rebuild the last noun's position too. Before this, both loops stopped one noun early, and Oceana crashed on restore or undo after taking the gold card.
+- exec.c: `$preposition$` is substituted like `$prep$`, as in AGT 1.7 describe.pa4.
+- runverb.c: in AGT 1.7 games, a verb with no built-in action says "You need to specify a noun!" or "Sorry, you can't do that...." (execute.pa4), not "Don't know how to X here...". Confirmed in RUNB.
+- Left as it is: AGiliTy doesn't count meta commands (score, save, verbose...) as turns, but RUNB 1.7 and MRUN 1.56 do (run.pas:289). Following them would change 8 goldens, and House to House's timed waits would have to be redone.
 
 Results:
 - Hurry wins 430/450.

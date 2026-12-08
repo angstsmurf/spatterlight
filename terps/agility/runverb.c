@@ -1388,7 +1388,13 @@ void exec_verb(void)
 	  agt_clrscr();
 	  print_descr(intro_ptr,1);
 	  break;
-	default: sysmsg(185,"Don't know how to $verb$ here...");
+	default:
+	  if (aver<AGTME10 && (aver<AGT18 || aver>AGT18MAX)) {
+	    /* AGT 1.7 execute.pa4: a verb with no built-in action asks
+	       for a noun, or refuses one */
+	    if (dobj==0) writeln("You need to specify a noun!");
+	    else writeln("Sorry, you can't do that....");
+	  } else sysmsg(185,"Don't know how to $verb$ here...");
 	  return;
     }
   }

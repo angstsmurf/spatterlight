@@ -150,11 +150,11 @@ This is a sack of Kitty Sitty brand cat litter, Klaus' favorite.
 
 > put litter in pan
 [ Bathroom                                              Score: 10  Moves: 21 ]
-You put the litter $preposition$ the pan.
+You put the litter in the pan.
 
 > put newspaper in pan
 [ Bathroom                                              Score: 15  Moves: 22 ]
-You put the newspaper $preposition$ the pan.
+You put the newspaper in the pan.
 
 > e
 [ Bedroom                                               Score: 15  Moves: 23 ]
@@ -2851,7 +2851,7 @@ You pick up the unused sicksaack.
 
 > put bag on seat
 [ Your Seat in the plAAne                             Score: 236  Moves: 400 ]
-You put the bag $preposition$ the seat.
+You put the bag on the seat.
 
 > open table
 [ Your Seat in the plAAne                             Score: 236  Moves: 401 ]
@@ -2863,7 +2863,7 @@ You pick up the breakfaast tray.
 
 > put tray on table
 [ Your Seat in the plAAne                             Score: 236  Moves: 403 ]
-You put the tray $preposition$ the table.
+You put the tray on the table.
 
 > open sack
 [ Your Seat in the plAAne                             Score: 236  Moves: 404 ]
@@ -2871,7 +2871,8 @@ You have opened the sack.
 
 > get fish with puller
 [ Your Seat in the plAAne                             Score: 236  Moves: 405 ]
-You get the fish $preposition$ the puller. The fish is only held by a scale in the nose hair puller. It could fall out any second now......
+You get the fish with the puller.
+The fish is only held by a scale in the nose hair puller. It could fall out any second now......
 
 If you just had something to put it in.....
 
