@@ -629,6 +629,79 @@ void zx_snapshot_chars(uchar *img)
     }
 }
 
+/* The font that machine code in the `len` bytes at `code` points CHARS at,
+ * if it is one in the 64K `img`, else 0. A loader's stub does so before it
+ * starts the runner, in one of these ways:
+ *
+ *   LD HL,font  LD (CHARS),HL			(Dracula, Prelude)
+ *   LD A,hi  LD (CHARS+1),A  LD A,lo  LD (CHARS),A	(Ankebergsaventyret)
+ *   LD HL,CHARS  LD (HL),lo  INC HL  LD (HL),hi	(The Prisoner of the
+ *							 Village)
+ *   LD A,lo  LD HL,CHARS  LD (HL),A  INC HL  LD A,hi  LD (HL),A  (The Helm)
+ *
+ * and the early runner has a routine of its own with two ways in, one for
+ * the game's text and one for what the player types, both giving the ROM's
+ * font until a game changes the first (Kontrabant 2, to LD HL,(nn)):
+ *
+ *   PUSH HL  LD HL,text  JR +4  PUSH HL  LD HL,3C00h  LD (CHARS),HL */
+unsigned zx_code_chars(const uchar *code, size_t len, const uchar *img)
+{
+    static const uchar set[3] = { 0x22, 0x36, 0x5C };	/* LD (CHARS),HL */
+    size_t i;
+
+    for (i = 0; i + 16 <= len; i++)
+    {
+	const uchar *p = code + i;
+	unsigned to = 0;
+
+	if (p[0] == 0x21 && !memcmp(p + 3, set, 3))
+	{
+	    /* not PAUSE 7 and 8's, which font_init() knows */
+	    if (p[6] != 0xAF && !(p[6] == 0x3E && p[7] == 0xFF))
+		to = le16(p + 1);
+	}
+	else if (p[0] == 0x3E && p[2] == 0x32 && p[3] == 0x37 && p[4] == 0x5C
+		 && p[5] == 0x3E && p[7] == 0x32 && p[8] == 0x36
+		 && p[9] == 0x5C)
+	    to = (unsigned)p[1] << 8 | p[6];
+	else if (p[0] == 0x21 && p[1] == 0x36 && p[2] == 0x5C && p[3] == 0x36
+		 && p[5] == 0x23 && p[6] == 0x36)
+	    to = (unsigned)p[7] << 8 | p[4];
+	else if (p[0] == 0x3E && p[2] == 0x21 && p[3] == 0x36 && p[4] == 0x5C
+		 && p[5] == 0x77 && p[6] == 0x23 && p[7] == 0x3E
+		 && p[9] == 0x77)
+	    to = (unsigned)p[8] << 8 | p[1];
+	else if (p[0] == 0xE5 && p[4] == 0x18 && p[5] == 4 && p[6] == 0xE5
+		 && p[7] == 0x21 && !memcmp(p + 10, set, 3))
+	{
+	    if (p[1] == 0x21)
+		to = le16(p + 2);
+	    else if (p[1] == 0x2A && le16(p + 2) >= 0x5C00
+		     && le16(p + 2) < 0xFFFF)
+		to = le16(img + le16(p + 2));
+	}
+	if (to && zx_font_fits(img, to))
+	    return to;
+    }
+    return 0;
+}
+
+/* Point CHARS in the 64K `img` at the font its code would, unless it is
+ * at one already. */
+void zx_image_chars(uchar *img)
+{
+    unsigned to;
+
+    if (zx_font_fits(img, le16(img + 23606)))
+	return;
+    to = zx_code_chars(img + 0x5B00, 0x10000 - 0x5B00, img);
+    if (to)
+    {
+	img[23606] = to & 0xFF;
+	img[23607] = to >> 8;
+    }
+}
+
 /* Whether a signature is anywhere in the `len` bytes at p. */
 int zx_holds_signature(const uchar *p, size_t len)
 {
@@ -1161,6 +1234,9 @@ int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
     struct zx_tape_walk w;
     int kind, found = -1;
     int charsby = 1;		/* the program that loaded the database */
+    const uchar *stub[8];	/* the short blocks */
+    size_t stublen[8];
+    int nstubs = 0;
     ushort at;
 
     game->parts = 1;
@@ -1190,7 +1266,17 @@ int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
 	if (kind == ZX_TAPE_HEADER && w.type == 0 && !tape_program(t, w.prog))
 	    break;	/* the next part starts here */
 	if (kind == ZX_TAPE_DATA)
+	{
 	    tape_data(t, &w);
+	    /* A short block may be a stub that sets the font, loaded where
+	     * the image does not reach: The Helm's goes in the printer
+	     * buffer. */
+	    if (w.paylen <= 512 && nstubs < 8)
+	    {
+		stub[nstubs] = w.payload;
+		stublen[nstubs++] = w.paylen;
+	    }
+	}
     }
     game->screen = t->screen;
 
@@ -1224,6 +1310,17 @@ int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
 	    {
 		t->img[23606] = (uchar)lo;
 		t->img[23607] = (uchar)hi;
+	    }
+	}
+	for (p = 0; p < nstubs && !zx_font_fits(t->img, le16(t->img + 23606));
+	     p++)
+	{
+	    unsigned to = zx_code_chars(stub[p], stublen[p], t->img);
+
+	    if (to)
+	    {
+		t->img[23606] = to & 0xFF;
+		t->img[23607] = to >> 8;
 	    }
 	}
     }

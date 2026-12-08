@@ -3756,7 +3756,7 @@
    header udg 6adc sys c6a5 vocab c8fa dict 6bb0 loc 9ffd obj 7d72 msg c269 conn c84c pos cb98 map cbc7 proc 77a1 resp 70e1
    counts obj 46 loc 87 msg 117 sys 32 carry 3 early 0 0 0 colours 38
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory e57ee747 screen 00000000
+   memory 838b3d6b screen 00000000
   dump 1 bfe62159f5c7f92800175494c107b56d2064073d81301708db7081dc7c69bf4a
 426a215e5d28c58e69a821b3434791a20ebcfa010ae8f547c363514519d63d8b atlantis/ELDORADO.TAP
   Quill signature found.
@@ -4521,7 +4521,7 @@
    header udg 6adc sys b895 vocab bac6 dict 6bb0 loc 8b16 obj 7d79 msg b4b6 conn ba30 pos bdb9 map bdd0 proc 7b3f resp 759e
    counts obj 22 loc 75 msg 146 sys 35 carry 30 early 0 0 0 colours 05
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 1bd47d7d screen 9dfbf022
+   memory fe471af6 screen 9dfbf022
   dump 1 8ccab6261cf9d26218cfec6439f01f94cb522b2ba69ae8448094e0cba9f0dc8d
 5087fc4de5d21c7876ae52e5508e7d0cf33c10b96f09c0ffcb8ddf4e88941625 zxdb/0009505 Atlantis Adventure/Atlantis Adventure.tap
   Quill signature found.
@@ -8044,7 +8044,7 @@
    header udg 6933 sys 69db vocab e1da dict 0000 loc b72d obj 7dc9 msg dd45 conn e0d8 pos e658 map 0000 proc 7af7 resp 74f6
    counts obj 30 loc 129 msg 110 sys 0 carry 6 early 0 0 0 colours 0f
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory cc042ea7 screen 00000000
+   memory 1076dc0e screen 00000000
   dump 1 4af4b732837fe64a177e63ee4cb6368910f080e28f47d5ba2f4e73dca097709f
 8f0dd13d194f80feb18c588ddc9c04db824862fbb07f3b477a2a0283f444ed9d cpcquill/cpc_tapes/Proteus-Das_Hacker-Adventure _GER_/Proteus__GERMAN__Side_B-ZX_Spectrum.tzx
   *** Fatal Error ***
@@ -8266,7 +8266,7 @@
    header udg 6adc sys b74a vocab b7bb dict 6bb0 loc 81d8 obj 7c87 msg b301 conn b7ad pos ba40 map ba46 proc 7b36 resp 7508
    counts obj 5 loc 7 msg 153 sys 35 carry 4 early 0 0 0 colours 0e
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory c196e733 screen 35cc9ded
+   memory 7c3e4714 screen 35cc9ded
   dump 1 74576bd3eefba9a8cc1e4e8024be7b9d28eec74e4c9b05e1123ba407c97ca550
 926ef6b23875d20ed5e8a35181130579986d7761514bfab299175d0f18ef8e7d zxdb/0010845 Kaa_s Kingdom/Kaa's Kingdom - Text Only.tzx
   Quill signature found.
@@ -9653,7 +9653,7 @@ ae11d9c71275d82b75dea0e1000f1bde05afb8720fa09428def6052459c7507d crl/DRACULA2.Z8
    header udg 6adc sys b96a vocab ba8d dict 6bb0 loc 8389 obj 7df4 msg b515 conn ba4b pos bdda map bde3 proc 7c6e resp 760e
    counts obj 8 loc 33 msg 165 sys 35 carry 3 early 0 0 0 colours 0e
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 34171f8f screen 521de87b
+   memory 9fca2644 screen 521de87b
   dump 1 81f911560b8596be7829e11d0abd544bdec78f0e6a10e8637f79dfa45d11b1f9
 ae82691ed035f6e12bc3679e078e45ea36b638b377290fec0e856d8eff11b60a zxdb/0006648 Malice in Wonderland/r1/Malice In Wonderland (Sentient).tzx
   Quill signature found.
@@ -10094,8 +10094,8 @@ b932359006dd8a253ee2ad9f58e0d171b103a266e56c8fcf05a6e45635ac6977 firebird/The He
    header udg 6933 sys e976 vocab e144 dict 0000 loc c082 obj 8138 msg dee1 conn e0c2 pos e42d map 0000 proc 7cbb resp 77f9
    counts obj 53 loc 65 msg 85 sys 0 carry 4 early 0 0 0 colours 07
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 62bb01e4 screen 00000000
-  dump 1 636de9cfd9e07fe3026695bbc2a497eb1e85c96e270ac21dc03851ad6c91b457
+   memory 493057eb screen 00000000
+  dump 1 03c72e36ab9715af8092b07e45f2a9ef0584faf9ec7ea019d8ee680a6fddcc86
 b95a73d6bf8c13df5b7c056ddf4ba195c29a98af16a03c76fdf62fab243bdb3f zxdb/0006002 Behold Atlantis/Behold Atlantis.mgt
   Quill signature found.
   .mgt disk image loaded.
@@ -12896,7 +12896,7 @@ efc5f3ac6a4e6467d395a57eb62d04d6d5759160d3394b11cc9199a47ee16891 zxdb/0021603 Ko
    header udg 6933 sys 6a40 vocab b0c1 dict 0000 loc 9920 obj 7db0 msg ad50 conn aff7 pos b4c7 map 0000 proc 79f6 resp 7556
    counts obj 77 loc 101 msg 89 sys 0 carry 8 early 0 0 0 colours 32
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 2 0 0 27 koi7 0 lower 0 wedge 0
-   memory 5cef1c07 screen 00000000
+   memory 2c4e7251 screen 00000000
   dump 1 86695b5cc785f48a3e443f18bbbb6b27c1f46ae84c23bc4b2841fbc150052bf1
 efe09dc613e769b3e8566dbfab82709b025988a8e1a3f304b0d8f520a63ad576 zxdb/0006763 Operation Turtle/Operation Turtle - Alternate.tzx
   Quill signature found.
@@ -13487,8 +13487,8 @@ fd80dd7cc4df5255f4a65f6e2af55341bf724f55bbe860e4ae3339fda80507a0 zxdb/0005950 An
    header udg 6933 sys 69db vocab a9ad dict 0000 loc 943f obj 75d8 msg a822 conn a953 pos ac0a map 0000 proc 7303 resp 70db
    counts obj 37 loc 45 msg 65 sys 0 carry 10 early 0 0 0 colours 07
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 48b50cc9 screen c09894c4
-  dump 1 59b1541f02abc604386cbd585d824d70cb62a65d368f1bc79245b9ec28e217cd
+   memory 20509c9e screen c09894c4
+  dump 1 c8b62edb15040bbb2ede6c5bafff754944975bd9091419a6f86aa24a53279f49
 fdde624d82a637882a81ec9a7ec3076b3e695281c09d546f9d55d84bcaa08cb5 zxdb/0027108 Ivan Turkjeff_ L_Oro dello Zar/L'OroDelloZar.tap
   Quill signature found.
   .tap tape image loaded.

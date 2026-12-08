@@ -125,6 +125,13 @@ void zx_basic_chars(const uint8_t *prog, size_t len, size_t vars,
 /* Whether CHARS as `chars` would point at a font in the 64K `img`. */
 int zx_font_fits(const uint8_t *img, unsigned chars);
 
+/* The font that machine code in the `len` bytes at `code` points CHARS
+ * at, if one is there in the 64K `img`, else 0. */
+unsigned zx_code_chars(const uint8_t *code, size_t len, const uint8_t *img);
+
+/* Point CHARS in `img` at the font its code would, unless it is at one. */
+void zx_image_chars(uint8_t *img);
+
 /* Set CHARS in a snapshot that has the ROM's, as the BASIC loader still
  * in it would, if that points at a font. */
 void zx_snapshot_chars(uint8_t *img);

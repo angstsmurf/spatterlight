@@ -876,7 +876,7 @@ blizzard_pass	c64quill/gb64-other/BLIZPASS_10089_01/BLIZPASS.T64	3459b4e966a53fe
 bounty_hunter	c64quill/gb64/BOUNTHU5_16667_01/BOUNTHU5.T64	ec0b1a9be5513d984dbea6eea8238cdc36fb0fd9db0f208794a51300833d37db	bounty_hunter.txt	collect all that reward money	win	all 22 viroids killed (548 turns)
 prinsessen_i_berget	zxdb/0006820 Prinsessen i Berget det Blaa/PRINSESS.Z80	26be9da3a8f6c4c30b083868510c10a6d9167a60204ed04c9e1cc09b889fe6bf	prinsessen_i_berget.txt	Gratulerer! Kongen gir deg halve kongeriket	win	100%, 108 turns; no published solution, worked out from the database
 muren	zxdb/0006729 Muren/MUREN.Z80	554ff5e5b3f13df69faf4f271ba607c136968e07de6c936db00d058f8cca424a	muren.txt	DU HAR KLARAT AV DETTA	win	100%; no published solution, worked out from the database
-ankebergsaventyret	zxdb/0005950 Ankebergsaventyret/ANKEBERG.Z80	fd80dd7cc4df5255f4a65f6e2af55341bf724f55bbe860e4ae3339fda80507a0	ankebergsaventyret.txt	OH, DU STORE 8VENTYRARE	win	100%; no published solution, worked out from the database
+ankebergsaventyret	zxdb/0005950 Ankebergsaventyret/ANKEBERG.Z80	fd80dd7cc4df5255f4a65f6e2af55341bf724f55bbe860e4ae3339fda80507a0	ankebergsaventyret.txt	OH, DU STORE ÄVENTYRARE	win	100%; no published solution, worked out from the database
 bugsy.1	48K/GI Games/St Brides/BUGSY1.SNA	50a5ceba07642d3bc7ff2c3a059e9cc2a74227ea173f7d35ebe3ddae7228cb27	bugsy.1.txt	makes a clean getaway	win	part 1 won: bank robbed
 bugsy.2	48K/GI Games/St Brides/BUGSY2.SNA	49baef99e826ca00660a7b7260eec95ae2489a3c41e15b0318e53cec2eb4e91e	bugsy.2.txt	KALAMAZOO! Dis is it	win	part 2 won: Public Enemy No.1
 bugsy_2.1	c64quill/gb64-other/BUGSY_01168_02/BUGSY.D64	357b1e9a54164afc7a0fc8b587af577509e0039fe9cf433f93350a1da1bd4f10	bugsy_c64.1.txt	makes a clean getaway	win	part 1 won: bank robbed

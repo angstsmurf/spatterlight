@@ -423,11 +423,14 @@ void load_file(struct loaded *game, FILE *f, const char *name, int part)
 
     for (i = 0; i < sizeof formats / sizeof *formats; i++)
 	if (has_extension(name, formats[i].ext))
-	{
-	    formats[i].load(&ld);
-	    return;
-	}
-    load_snapshot(&ld);
+	    break;
+    if (i < sizeof formats / sizeof *formats)
+	formats[i].load(&ld);
+    else
+	load_snapshot(&ld);
+    /* Whatever the file said of CHARS, a stub in the game may say more. */
+    if (game->arch == ARCH_SPECTRUM)
+	zx_image_chars(game->img);
 }
 
 void loaded_install(const struct loaded *game)
