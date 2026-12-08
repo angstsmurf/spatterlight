@@ -1043,7 +1043,7 @@ static int checkgram(int vb,int dobj,word prep, int iobj, rbool redir_flag)
      
   if (!(verbflag[vb]&VERB_TAKEOBJ) 
       && (dobj!=0 || iobj!=0 || prep>0) 
-      && vb!=OLD_VERB+11) 
+      && vb!=VERB_REPLAY_STEP) 
     {
       if (redir_flag) return 0; /* Original AGT doesn't check this. */
       sysmsg(190,"$Verb$ doesn't take an object.");
@@ -1244,67 +1244,41 @@ static void no_builtin_action(void)
   } else sysmsg(185,"Don't know how to $verb$ here...");
 }
 
-void exec_verb(void)
-/* Execute both meta-commands and more normal commands */
-/* May need tweaking for AGAIN and UNDO */
+/* exec_verb's object swap: a command with an indirect object but no
+   direct one runs its metacommands with the indirect object as NOUN.
+   Returns true if it swapped. */
+static rbool swap_iobj_to_dobj(void)
 {
-  int objswap;  /* 1=if iobj has been moved to dobj */
-               /* (Done for metacommands when there is an iobj but no dobj) */
-  rbool turndone;
-  int save_vb;
-  int redir_flag;
-
-  if (DEBUG_EXEC_VERB) exec_verb_info();
-
-  do_disambig=0;  /* We're doing this for real */
-
-  save_vb=vb;
-  cmd_saveable=1;
-  redir_flag=0;
-
-  was_metaverb=(verbflag[vb] & VERB_META) 
-    && actor==0 && dobj==0 && prep==0 && iobj==0;
-
-  /* The following is purely for metacommands */
   if (dobj==0 && dobj_rec->info!=D_NUM && iobj!=0) {
     dobj=iobj;
     rfree(dobj_rec);
     dobj_rec=copy_parserec(iobj_rec);
-    objswap=1;
-  } else objswap=0;
-
-  beforecmd=1; /* This is for 1.8x support */
-  
-  turndone=metacommand_cycle(save_vb,&redir_flag) || deadflag;
-
-  if (!turndone && DEBUG_AGT_CMD)
-    debugout("*** Executing Built-in Verbs ****\n");    
-  
-  if (actor>0 && !turndone) {     
-    if (!actor_in_scope)
-      sysmsg(196,"I don't see whom $you$ $are$ trying to address here.");
-    else 
-      sysmsg(192,"$The_name$$name$ doesn't want to.");
+    return 1;
   }
-  else if (vb==VERB_LOOK && dobj==0 && prep==0 && iobj==0) 
-    /* LOOK: Doesn't matter if turn is done. */
-    v_look();
-  else if (!turndone) {  
-    if (!classic_check_if_here(dobj_rec,iobj_rec)) return;
-    /* Execute normal verbs: check grammer and then call */
-    if (!objswap) 
-      {if (checkgram(vb,dobj,prep,iobj,redir_flag)==-1) return;}
-    else if (checkgram(vb,0,prep,iobj,redir_flag)==-1) return;
+  return 0;
+}
 
-    if (!verify_scope(vb,dobj_rec,prep,iobj_rec)) return;
 
-    if (vb<VERB_SPECIAL && vb>0) v_go(vb);
-    else switch(vb) {
+/* exec_verb's built-in dispatch, once no metacommand has ended the turn:
+   grammar and scope checks, then the verb.  Returns false if the turn
+   stops here, with no end-of-turn processing. */
+static rbool run_builtin_verb(rbool objswap, int redir_flag)
+{
+  if (!classic_check_if_here(dobj_rec,iobj_rec)) return 0;
+  /* Execute normal verbs: check grammer and then call */
+  if (!objswap) 
+    {if (checkgram(vb,dobj,prep,iobj,redir_flag)==-1) return 0;}
+  else if (checkgram(vb,0,prep,iobj,redir_flag)==-1) return 0;
+
+  if (!verify_scope(vb,dobj_rec,prep,iobj_rec)) return 0;
+
+  if (vb<VERB_SPECIAL && vb>0) v_go(vb);
+  else switch(vb) {
 	
 	case VERB_THROW: v_throw(dobj_rec,prep,iobj_rec);break;
 	case VERB_PUT: v_put(dobj_rec,prep,iobj_rec,0);break;
 
-       /* _with_ verbs */
+     /* _with_ verbs */
 	case VERB_OPEN: v_open(dobj_rec,iobj_rec);break;
 	case VERB_CLOSE: v_close(dobj_rec);break;
 	case VERB_LOCK: v_lock(0,dobj_rec,iobj_rec);break; /* LOCK */
@@ -1319,7 +1293,7 @@ void exec_verb(void)
 	    v_attack(1,iobj_rec,dobj_rec); /* SHOOT AT */
 	  break;
 
-       /* _about_ verbs */
+     /* _about_ verbs */
 	case VERB_TELL: v_talk(0,dobj_rec,iobj_rec);break; /* TELL */
 	case VERB_ASK: v_talk(1,dobj_rec,iobj_rec);break; /* ASK */	  
 
@@ -1329,7 +1303,7 @@ void exec_verb(void)
 	  break;            /* wait */
 	case VERB_MAGIC_WORD: v_go(VERB_SPECIAL);break;  /* magic_word */
 
-        /* case VERB_LOOK: v_look();break;  -- this is moved up above */
+      /* case VERB_LOOK: v_look();break;  -- this is moved up above */
 
 	case VERB_HELP: runptr(loc,help_ptr,"Sorry, you're on your own here.",
 			2,NULL,NULL);
@@ -1357,14 +1331,14 @@ void exec_verb(void)
 	case VERB_REMOVE: v_remove(dobj_rec);break;
 	case VERB_DROP: v_drop(dobj_rec);break;
 
-        case VERB_LOOK: v_look();break;
+      case VERB_LOOK: v_look();break;
 	case VERB_SCORE: print_score();break;
 	case VERB_QUIT: cmd_saveable=0; v_quit();break;
 	  /* case VERB_SHOW:  SHOW --> default message */
-        case VERB_LIST: 
+      case VERB_LIST: 
 	case VERB_LISTEXIT: v_listexit();break;
 	case VERB_BRIEF: cmd_saveable=0; verboseflag=0;  /* BRIEF */
-          writeln(
+        writeln(
 	   "[Now in BRIEF mode (room descriptions will only be printed"
 		  " when they are entered the first time)]");
 	  break;
@@ -1374,7 +1348,7 @@ void exec_verb(void)
 		  " printed every time you enter a room)]");
 	  break;
 	case VERB_SAVE: cmd_saveable=0;savegame();break;
-	case VERB_RESTORE: cmd_saveable=0;doing_restore=1; return;break;
+	case VERB_RESTORE: cmd_saveable=0;doing_restore=1; return 0;
 	case VERB_SCRIPT: cmd_saveable=0;script(1);break;
 	case VERB_UNSCRIPT: cmd_saveable=0;script(0);break;
 	case VERB_INSTRUCTIONS:         /* INSTRUCTIONS */
@@ -1385,7 +1359,9 @@ void exec_verb(void)
 	case VERB_RESTART: cmd_saveable=0; /* RESTART */
 	  if (restart_state==NULL) 
 	   writeln("Sorry, too little memory to support RESTART.");
-	  else {doing_restore=2;return;}
+	  else {doing_restore=2;return 0;}
+	  /* With no restart state this falls through to NOTIFY, as
+	     upstream does. */
 	case VERB_NOTIFY: cmd_saveable=0;    /* NOTIFY */
 	  notify_flag=!notify_flag; 
 	  if (notify_flag) writeln("Score notification is now on.");
@@ -1412,7 +1388,7 @@ void exec_verb(void)
 	case VERB_REPLAY_STEP: /* REPLAY STEP */
 	  fast_replay=0;
 	  replay(-1);break;
-        case VERB_REPLAY_FAST: /* REPLAY FAST */
+      case VERB_REPLAY_FAST: /* REPLAY FAST */
 	  fast_replay=1;
 	  replay(0); break;
 	case VERB_MENU: /* MENU */
@@ -1434,16 +1410,22 @@ void exec_verb(void)
 	  musiccmd(8,0);break;
 	case VERB_SOUND_OFF: /* SOUND OFF */
 	  musiccmd(9,0);break;
-        case VERB_INTRODUCTION:  /* INTRO */
+      case VERB_INTRODUCTION:  /* INTRO */
 	  agt_clrscr();
 	  print_descr(intro_ptr,1);
 	  break;
 	default:
 	  no_builtin_action();
-	  return;
-    }
+	  return 0;
   }
+  return 1;
+}
 
+
+/* exec_verb's end of turn: the turn counter (if PURE_AFTER is off), the
+   1.8x second metacommand cycle and the AFTER metacommands. */
+static void finish_turn(int save_vb, rbool turndone, int *p_redir_flag)
+{
   compute_seen();
 
   if (!PURE_AFTER && !doing_restore && end_of_turn)
@@ -1458,7 +1440,7 @@ void exec_verb(void)
     if (DEBUG_AGT_CMD)
       debugout("*** Scanning (after) metacommands ****\n");
     /* Normal treatment */
-    metacommand_cycle(save_vb,&redir_flag);
+    metacommand_cycle(save_vb,p_redir_flag);
   }
 
   if (aver>=AGT15 && !quitflag && !endflag && !deadflag) {
@@ -1475,7 +1457,54 @@ void exec_verb(void)
   /* If the player really typed 'q' and we generated an "EndGame"
      metacommand, then really quit. (usually it just gives the
      "restart, restore, undo, quit..." message */
-  if (save_vb==30 && endflag) quitflag=1;
+  if (save_vb==VERB_QUIT && endflag) quitflag=1;
+}
+
+
+void exec_verb(void)
+/* Execute both meta-commands and more normal commands: the object swap,
+   the metacommand cycle, the built-in verb, then the end of the turn. */
+/* May need tweaking for AGAIN and UNDO */
+{
+  rbool objswap;  /* iobj was moved to dobj (swap_iobj_to_dobj) */
+  rbool turndone;
+  int save_vb;
+  int redir_flag;
+
+  if (DEBUG_EXEC_VERB) exec_verb_info();
+
+  do_disambig=0;  /* We're doing this for real */
+
+  save_vb=vb;
+  cmd_saveable=1;
+  redir_flag=0;
+
+  was_metaverb=(verbflag[vb] & VERB_META) 
+    && actor==0 && dobj==0 && prep==0 && iobj==0;
+
+  objswap=swap_iobj_to_dobj();
+
+  beforecmd=1; /* This is for 1.8x support */
+  
+  turndone=metacommand_cycle(save_vb,&redir_flag) || deadflag;
+
+  if (!turndone && DEBUG_AGT_CMD)
+    debugout("*** Executing Built-in Verbs ****\n");    
+  
+  if (actor>0 && !turndone) {     
+    if (!actor_in_scope)
+      sysmsg(196,"I don't see whom $you$ $are$ trying to address here.");
+    else 
+      sysmsg(192,"$The_name$$name$ doesn't want to.");
+  }
+  else if (vb==VERB_LOOK && dobj==0 && prep==0 && iobj==0) 
+    /* LOOK: Doesn't matter if turn is done. */
+    v_look();
+  else if (!turndone) {  
+    if (!run_builtin_verb(objswap,redir_flag)) return;
+  }
+
+  finish_turn(save_vb,turndone,&redir_flag);
 }
 
 

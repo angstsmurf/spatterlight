@@ -1604,7 +1604,7 @@ void menu_cmd(void)
 
   rfree(nounmenu);rfree(nounval);
 
-  if (vnum==OLD_VERB+3) {  /* UNDO */
+  if (vnum==VERB_UNDO) {
     v_undo();
     return;
   }

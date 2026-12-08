@@ -344,10 +344,15 @@ will.
   `metacommand.c`, `disassemble.c`, `agtout.c` and `agtread.c` use
   `COND_*`/`ACT_*`. The readers' old-to-new remap tables in `gamedata.c`
   keep their numbers, which belong to the old formats.
-- [ ] **`exec_verb` (`runverb.c:1238`, 236 lines)**: split into object swap,
+- [x] **`exec_verb` (`runverb.c:1238`, 236 lines)**: split into object swap,
   metacommand cycle, built-in dispatch and end of turn. The classic
   additions (`classic_check_if_here`, the default-verb messages) would then
   sit in the dispatch step alone.
+  *Done:* `swap_iobj_to_dobj`, the existing `metacommand_cycle`,
+  `run_builtin_verb` (checks and the verb switch; false means stop with no
+  end of turn) and `finish_turn`; `exec_verb` is 40 lines. Missed bare verb
+  numbers named on the way: `save_vb==30` (`VERB_QUIT`), `OLD_VERB+11`
+  (`VERB_REPLAY_STEP`, as upstream) and `OLD_VERB+3` (`VERB_UNDO`).
 - [x] **`run_metacommand` (`metacommand.c:442`)** returns 0-5 and -2 with the
   meanings in a comment; `scan_metacommand` returns another such set. Enums.
   *Done:* `meta_result` in `exec.h` serves both (scan returns four of its
