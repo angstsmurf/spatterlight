@@ -25,7 +25,8 @@ CFLAGS  ?= -O2
 WARN     = -w
 
 ENGINE   = agtread gamedata util agxfile auxfile filename parser exec runverb \
-           metacommand savegame debugcmd agil token disassemble object interface
+           metacommand savegame debugcmd agil token disassemble object interface \
+           classicsave klaus klausend
 HEADERS  = $(wildcard $(AGT)/*.h) $(AGT)/os_glk.c
 
 OBJS      = $(ENGINE:%=$(B)/%.o) $(B)/os_glk_headless.o $(B)/randomness.o
@@ -42,14 +43,14 @@ $(B)/asan/agil_glk: $(ASAN_OBJS) $(CHEAP)/libcheapglk.a
 
 $(B)/%.o: $(AGT)/%.c $(HEADERS) | $(B)
 	$(CC) $(CFLAGS) $(WARN) $(DEFS) $(INCS) -c $< -o $@
-$(B)/os_glk_headless.o: harness/os_glk_headless.c harness/klaus_endgame.h $(HEADERS) | $(B)
+$(B)/os_glk_headless.o: harness/os_glk_headless.c $(HEADERS) | $(B)
 	$(CC) $(CFLAGS) $(WARN) $(DEFS) $(INCS) -c $< -o $@
 $(B)/randomness.o: $(COMMON)/randomness.c | $(B)
 	$(CC) $(CFLAGS) $(WARN) $(INCS) -c $< -o $@
 
 $(B)/asan/%.o: $(AGT)/%.c $(HEADERS) | $(B)/asan
 	$(CC) $(ASANFLAGS) $(WARN) $(DEFS) $(INCS) -c $< -o $@
-$(B)/asan/os_glk_headless.o: harness/os_glk_headless.c harness/klaus_endgame.h $(HEADERS) | $(B)/asan
+$(B)/asan/os_glk_headless.o: harness/os_glk_headless.c $(HEADERS) | $(B)/asan
 	$(CC) $(ASANFLAGS) $(WARN) $(DEFS) $(INCS) -c $< -o $@
 $(B)/asan/randomness.o: $(COMMON)/randomness.c | $(B)/asan
 	$(CC) $(ASANFLAGS) $(WARN) $(INCS) -c $< -o $@

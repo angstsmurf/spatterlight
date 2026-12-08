@@ -330,6 +330,7 @@ void savegame(void)
   uchar *gs;
   long size;
 
+  if (klaus_save()) return;  /* Kept for Klaustrophobia's next part */
 #ifndef UNDO_SAVE
   gs=getstate(NULL);
 #else
@@ -362,6 +363,7 @@ rbool loadgame(void)
   uchar *gs;
   char *errstr;
 
+  if (klaus_restore()) return 1;  /* Klaustrophobia's previous part */
   loadfile=get_user_file(2);
   if (!filevalid(loadfile,fSAV)) {
     writeln("Unable to open file.");
@@ -380,6 +382,10 @@ rbool loadgame(void)
     return 0;
   }
   readclose(loadfile);
+  if (klaus_restore_bytes(gs,size)==1) {  /* A DOS save of Klaustrophobia */
+    rfree(gs);
+    return 1;
+  }
   if (size!=gs[0]+(((long)gs[1])<<8)+(((long)gs[2])<<16)+(((long)gs[3])<<24)){
     if (size==gs[0]+(((long)gs[1])<<8)) { 
       /* Old save file format; patch to look like new format */

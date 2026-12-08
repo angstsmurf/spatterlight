@@ -499,6 +499,33 @@ void agt_quit(void);
 void agt_newgame(fc_type fc);
 
 /* --------------------------------------------------------------------	*/
+/* In CLASSICSAVE.C: saves in the DOS runtimes' text format		*/
+/* --------------------------------------------------------------------	*/
+long classic_dsize(void);  /* .D$$ size in 81-byte records */
+void classic_game_name(char *buf, size_t cap);  /* "GAME.DAT" */
+long classic_score_adjustment(void);
+char *classic_save_text(long *len);  /* rmalloc'd; NULL for AGT ME */
+rbool classic_same_trimmed(const char *a, const char *b);
+rbool classic_text_line(const char *text, long len, int n,
+			char *buf, size_t cap);
+rbool classic_restore_text(const char *text, long len); /* 0 if short */
+void classic_restore_finish(void);  /* Look, tick, score */
+
+/* --------------------------------------------------------------------	*/
+/* In KLAUS.C: Klaustrophobia's three parts played as one game		*/
+/* --------------------------------------------------------------------	*/
+void klaus_setup(void);    /* After a game is loaded */
+void klaus_watch(const char *s);  /* Text the game prints */
+rbool klaus_save(void);    /* 1 if SAVE kept the position for the next part */
+int klaus_restore(void);   /* 1 restored, 0 not handled (ask the player) */
+int klaus_restore_bytes(const uchar *buf, long size); /* -1 not classic */
+fc_type klaus_next_part(void);  /* At the end of a game: the next part */
+global int klaus_part;     /* 1..3 while playing Klaustrophobia, else 0 */
+
+/* In KLAUSEND.C */
+void klaus_endgame(const char *folder, long turns, long base);
+
+/* --------------------------------------------------------------------	*/
 /* Object manipulation macros 						*/
 /* --------------------------------------------------------------------	*/
 #define objloop(i) for(i=first_noun; i<=maxnoun || i<=maxcreat; \

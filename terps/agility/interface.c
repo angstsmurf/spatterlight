@@ -336,6 +336,7 @@ void writestr(const char *s)
   char c;
   int endmark, old_x;
 
+  klaus_watch(s);
   if (savenl) {
     assert(par_fill_on);
     if (!isalnum(s[0])) agt_newline();

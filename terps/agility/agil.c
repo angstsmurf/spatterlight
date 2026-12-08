@@ -903,6 +903,7 @@ static fc_type setup_game(fc_type fc)
   build_verbmenu(); 
   fix_dummy(); /* Prevent player from calling dummy verbs or subroutines by 
 		    typing 'Subroutine n' on the command line */
+  klaus_setup();
   can_save=init();
   if (!agx_file) open_descr(fc);
   fix_prompt(); /* Kill off 'What Now?' prompt. */
@@ -981,6 +982,8 @@ void close_game(void)
 
 void run_game(fc_type fc)
 {
+  fc_type next=NULL;
+
   doing_restore=0;
   rm_acct=1;rm_trap=1;  
   rm_size=ralloc_cnt=rfree_cnt=0;
@@ -990,12 +993,16 @@ void run_game(fc_type fc)
   do {
     if (doing_restore==3) {
       release_file_context(&fc);
+      if (next!=NULL)
+	reset_random();  /* Klaustrophobia: as if the next part were a new run */
       fc=setup_game(new_game());
     }
     else setup_game(fc);
     doing_restore=0;
     mainloop();
+    next=klaus_next_part();  /* Klaustrophobia goes on to its next part */
     close_game();
+    if (next!=NULL) agt_newgame(next);
   } while (doing_restore==3);
   release_file_context(&fc);
 }

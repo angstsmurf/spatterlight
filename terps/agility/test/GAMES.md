@@ -62,7 +62,9 @@ keeps them all, each with its own walkthrough:
 
 `lake` holds both `LAKE.D$$` and `LAKE.AGX`; they play identically and the
 suite uses the `.D$$`.  *Klaustrophobia* (`klaus`) is three games in one
-folder, `KLAUS1`-`KLAUS3`, each with its own walkthrough.
+folder, `KLAUS1`-`KLAUS3`, played as one in a single walkthrough; the
+folder's `KEEPME.$AV`, `KEEPME2.$AV` and `ENDGAME.EXE` are part of the
+game (see `../klaus.c`).
 
 `soggy97/SHADES.D$$` is the release the app's UI test plays, as the AGX
 `UITests/Supporting Files/Games/AGT-03201-0000E16C.agx` (an AGX conversion,

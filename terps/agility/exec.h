@@ -72,6 +72,7 @@ void sysmsgd(int msgid,char *s,parse_rec *new_dobj_rec);
 
 rbool ask_question(int qnum);
 void increment_turn(void);
+void animate_turn(void);
 
 /* Warning: the following function rfrees <ans> */
 rbool match_answer(char *ans, int anum);

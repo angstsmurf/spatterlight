@@ -1152,8 +1152,6 @@ static int min_delta(void)
 
 void increment_turn(void)
 {
-  int i;
-
   compute_seen();
 
   newlife_flag=0;
@@ -1174,6 +1172,18 @@ void increment_turn(void)
     else /* if !PURE_TIME */
       add_time(delta_time);
   }
+
+  animate_turn();
+}
+
+
+/* The end of a turn that runs the counters and the hostile creatures'
+   timers.  AGT 1.7 calls this Animate (animate.pa4) and runs it after every
+   command it parses -- RESTORE too, so a restored game's counters move on
+   once before the next command (see classicsave.c). */
+void animate_turn(void)
+{
+  int i;
 
   for(i=0;i<=CNT_NUM;i++)
     if (agt_counter[i]>=0) ++agt_counter[i];

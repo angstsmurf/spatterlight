@@ -479,6 +479,9 @@
 		965038A109F2CD6D0083E64E /* os_glk.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031D809F29EE10083E64E /* os_glk.c */; };
 		965038A209F2CD6D0083E64E /* parser.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031DC09F29EE10083E64E /* parser.c */; };
 		965038A309F2CD6D0083E64E /* runverb.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E209F29EE10083E64E /* runverb.c */; };
+		AC710000000000000000B103 /* classicsave.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A003 /* classicsave.c */; };
+		AC710000000000000000B104 /* klaus.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A004 /* klaus.c */; };
+		AC710000000000000000B105 /* klausend.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A005 /* klausend.c */; };
 		965038A409F2CD6D0083E64E /* savegame.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E309F29EE10083E64E /* savegame.c */; };
 		965038A509F2CD6D0083E64E /* token.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E409F29EE10083E64E /* token.c */; };
 		965038A609F2CD6D0083E64E /* util.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E509F29EE10083E64E /* util.c */; };
@@ -2631,6 +2634,9 @@
 		965031E009F29EE10083E64E /* readme.glk */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = readme.glk; sourceTree = "<group>"; };
 		965031E109F29EE10083E64E /* readme.linux */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = readme.linux; sourceTree = "<group>"; };
 		965031E209F29EE10083E64E /* runverb.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = runverb.c; sourceTree = "<group>"; };
+		AC710000000000000000A003 /* classicsave.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = classicsave.c; sourceTree = "<group>"; };
+		AC710000000000000000A004 /* klaus.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = klaus.c; sourceTree = "<group>"; };
+		AC710000000000000000A005 /* klausend.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = klausend.c; sourceTree = "<group>"; };
 		965031E309F29EE10083E64E /* savegame.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = savegame.c; sourceTree = "<group>"; };
 		965031E409F29EE10083E64E /* token.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = token.c; sourceTree = "<group>"; };
 		965031E509F29EE10083E64E /* util.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = util.c; sourceTree = "<group>"; };
@@ -5261,6 +5267,9 @@
 				965031DC09F29EE10083E64E /* parser.c */,
 				965031E209F29EE10083E64E /* runverb.c */,
 				965031E309F29EE10083E64E /* savegame.c */,
+				AC710000000000000000A003 /* classicsave.c */,
+				AC710000000000000000A004 /* klaus.c */,
+				AC710000000000000000A005 /* klausend.c */,
 				965031E409F29EE10083E64E /* token.c */,
 				965031E509F29EE10083E64E /* util.c */,
 				965031CD09F29EE10083E64E /* interface.c */,
@@ -9260,6 +9269,9 @@
 				965038A309F2CD6D0083E64E /* runverb.c in Sources */,
 				9650389F09F2CD6D0083E64E /* metacommand.c in Sources */,
 				965038A409F2CD6D0083E64E /* savegame.c in Sources */,
+				AC710000000000000000B103 /* classicsave.c in Sources */,
+				AC710000000000000000B104 /* klaus.c in Sources */,
+				AC710000000000000000B105 /* klausend.c in Sources */,
 				9650389909F2CD6D0083E64E /* debugcmd.c in Sources */,
 				9650389309F2CD6D0083E64E /* agil.c in Sources */,
 				965038A509F2CD6D0083E64E /* token.c in Sources */,

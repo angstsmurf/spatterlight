@@ -1,0 +1,2246 @@
+# Klaustrophobia, all three parts and the ending in one run, as AGiliTy
+# plays them (klaus.c).  Each part ends where the game says to SAVE and
+# QUIT; the SAVE keeps the position in a part file in the work folder
+# without asking for a name, and the QUIT loads the next part.  At the
+# Restoration Room of parts 2 and 3 the first RESTORE takes that position,
+# merged into the author's KEEPME or KEEPME2 as INTER1/INTER2.EXE did.  The
+# Winner's Circle SAVE and QUIT at the end of part 3 show ENDGAME.EXE's tour
+# of the house (klausend.c), one blank line for each "Hit <RETURN>".
+# Yes/no prompts read one character per line and key prompts eat a whole
+# line, hence the single letters and blanks.
+#
+# Part 1: Sheena fed, the cat box and the boots, then San Jose to LA via
+# Dallas, Atlanta, Chicago, New York and Newark, recording every flight on
+# the AirPass (11000 miles).  Ends at the Intermission with 500 points.
+
+e
+
+stand
+w
+open cupboard
+get can
+open can with opener
+examine can
+feed sheena to cat
+examine board
+read postit note
+read tacked note
+e
+get newspaper
+s
+w
+open closet
+examine pan
+clean pan
+examine closet
+examine sack
+put litter in pan
+put newspaper in pan
+e
+open closet
+examine closet
+get boots
+get suitcase
+open suitcase
+examine suitcase
+get stub
+examine dresser
+open drawer
+get clothes
+put clothes in suitcase
+get envelope
+examine envelope
+read letter
+get letter
+examine mirror
+get boots
+wear boots
+get stub
+get envelope
+get letter
+stand
+n
+w
+open refrigerator
+get tuna
+feed tuna to cat
+read old note
+get smusher
+e
+get wallet
+change channel
+change channel
+watch tv
+
+
+
+
+
+
+
+
+change channel
+change channel
+watch tv
+
+turn off tv
+get bag
+open bag
+examine bag
+open wallet
+get bill
+read bill
+get statement
+n
+talk to landlord
+tell landlord about klaus
+n
+w
+n
+n
+n
+n
+n
+n
+examine guard
+give badge to guard
+talk to guard
+w
+push 2
+e
+e
+ne
+get checks
+read calendar
+read note
+examine terminal
+turn lock to 4148
+examine bottom drawer
+open soap box
+get stamper
+get crowbar
+sw
+w
+w
+push 1
+e
+d
+s
+w
+search basket
+get stamps
+e
+ne
+examine atm
+put badge in slot
+type 1881
+push 1
+push 2
+put card in slot
+type 9142
+sw
+s
+e
+examine clerk
+give stub to tanya
+pay tanya
+w
+s
+w
+get application
+e
+e
+step on mat
+e
+se
+se
+se
+se
+se
+se
+get case
+sw
+examine clerk
+ask wilma for pen
+write check
+fill in application
+show badge to wilma
+show card to wilma
+give pen to wilma
+w
+w
+w
+examine clerk
+give bill to irma
+give money to irma
+n
+w
+examine clerk
+give receipt to wilson
+give application to wilson
+e
+s
+s
+s
+e
+s
+talk to landlord
+s
+w
+open cupboard
+put catfood in cupboard
+e
+get ticket
+s
+open pocket
+put stamper in pocket
+close pocket
+wear suit
+close suitcase
+get all
+inventory
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+n
+n
+enter limo
+
+look
+talk to beggar
+give suitcase to skycaap
+w
+n
+sw
+examine aatm
+put card in slot
+push 1
+ne
+s
+u
+read monitor
+sw
+talk to stu
+show ticket to saandi
+join line
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+talk to maandi
+show ticket to maandi
+
+ne
+give paass to maandi
+ne
+e
+examine paper
+read paper
+
+get paper
+w
+nw
+show ticket to agent
+examine door
+open door
+in
+get puller
+out
+n
+n
+w
+examine passenger
+wait
+wait
+wait
+wait
+wait
+
+open pocket
+examine pocket
+read maagaazine
+get sicksaack
+get lint
+read maagaazine
+read maagaazine
+push 2
+talk to stu
+
+
+e
+s
+e
+s
+put paass in slot
+put stub in slot
+push 2
+open bag
+n
+w
+w
+w
+walk left
+walk left
+walk left
+walk left
+walk left
+sw
+put caard in slot
+talk to stu
+show ticket to aandi
+
+e
+s
+order drink
+drink cocktail
+n
+w
+e
+get purple thing
+examine thing
+examine thing
+w
+n
+ne
+w
+walk left
+walk left
+walk left
+walk left
+n
+se
+put ticket in slot
+wait
+wait
+wait
+wait
+wait
+wait
+
+unbuckle seaatbelt
+s
+get gq
+n
+sit
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+push 1
+read gq
+
+get bag
+open bag
+get crowbar
+get smusher
+get stamps
+get lint
+eat peanuts
+examine panel
+pry grid with crowbar
+smash plastic with smusher
+add salt to plastic
+spit on plastic
+add lint to plastic
+step on plastic
+unscrew panel
+put wafer in panel
+secure wafer with stamp
+screw panel
+
+push 1
+
+look
+n
+e
+put paass in slot
+put stub in slot
+push 2
+w
+d
+wait
+n
+wait
+wait
+get postage stamp
+put postage stamp on envelope
+wait
+wait
+wait
+exit
+put ticket in slot
+wait
+wait
+wait
+wait
+wait
+wait
+
+wait
+wait
+wait
+
+yyyy
+examine tray
+examine soup
+examine fish
+get tray
+put tray on seat
+close table
+get bag
+open bag
+get puller
+get sicksaack
+put bag on seat
+open table
+get tray
+put tray on table
+open sack
+get fish with puller
+put fish in sicksaack
+close sack
+close table
+unbuckle seaatbelt
+s
+join line
+wait
+wait
+wait
+wait
+wait
+get fish
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wash fish
+put fish in ear
+
+
+put fish in my ear
+e
+e
+se
+e
+e
+n
+put paass in slot
+put stub in slot
+push 2
+push 2
+limp
+limp
+goto 23
+sw
+sw
+nw
+open door
+in
+get coupon
+out
+se
+ne
+ne
+ne
+put ticket in slot
+wait
+wait
+wait
+wait
+wait
+wait
+
+open pocket
+read maagaazine
+unbuckle seaatbelt
+s
+y
+red
+
+stan
+
+fred
+
+yellow
+open buzzer
+get battery
+open bag
+show ticket to aattendaant
+s
+put paass in slot
+put stub in slot
+push 2
+w
+put envelope in slot
+in
+
+give fish to driver
+show chit to driver
+e
+read monitor
+e
+show ticket to agent
+hurry
+
+get bag
+open bag
+give wedgie to baby
+wait
+wait
+
+talk to passenger
+
+
+
+sw
+w
+d
+put paass in slot
+put stub in slot
+push 2
+w
+read sign
+give bag to agent
+
+
+
+
+
+
+
+
+
+
+
+
+save
+quit
+y
+#
+# Part 2.  The four blank lines answer the opening key prompts; restore at
+# the Restoration Room prompt, not before it.
+#
+# Route (seed 1234): LAX shuttle and hotel Sunday-Monday; the I-405 tanker
+# needs the X button only once the NONFLAMMABLE tanker is beside you; CHP
+# stops cancel a move, so a direction is sometimes repeated.  Bid 75 on The
+# Prize is Slight (the bid must equal the prize message number); the board
+# code 1289 is C G A B.  Squeal of Fortune is spun until you are alone,
+# Schleopardy takes DOUBLE on the $1000 airports clue, and the final answer
+# comes from the Lame-Toy clues.  Customs bribes are $10, or $20 while the
+# mug, Dalmatian or stamper is held.  At the Mazatlan AATM the Mexico
+# flight's 4000 miles are recorded, which brings the AirPass to the 15000
+# that part 3's free ticket needs.  Ends at the Intermission with 1000.
+
+
+
+
+restore
+n
+s
+d
+talk to aattendaant
+get suitcase
+show copy to aattendaant
+open suitcase
+open pocket
+get stamper
+w
+w
+talk to clerk
+show card to clerk
+n
+show coupon to clerk
+e
+e
+n
+n
+s
+e
+sw
+n
+e
+n
+s
+sw
+n
+e
+n
+s
+sw
+n
+e
+n
+enter shuttle
+get map
+exit
+unlock car with keys
+enter car
+examine car
+start car
+ask guard about directions
+turn right
+turn left
+turn left
+turn right
+turn right
+turn left
+turn left
+turn left
+turn right
+turn right
+e
+n
+nw
+change lanes
+examine tanker
+change lanes
+change lanes
+examine tanker
+change lanes
+change lanes
+examine tanker
+push x
+nw
+e
+e
+ne
+e
+s
+n
+park car
+lock car with keys
+w
+talk to receptionist
+
+
+join line
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wear earphones
+squeal
+e
+unlock car with keys
+enter car
+start car
+s
+s
+w
+nw
+se
+w
+w
+s
+park car
+tip doorman
+s
+show receipt to clerk
+n
+show keycard to valet
+s
+s
+sw
+buy mug
+ne
+n
+e
+put keycard in slot
+w
+se
+sleep
+nw
+e
+put keycard in slot
+w
+n
+n
+n
+w
+get outfit
+sw
+wear outfit
+get all
+ne
+buy outfit
+e
+e
+talk to babs
+give card to babs
+
+exit
+w
+s
+s
+tip doorman
+show keycard to valet
+enter car
+start car
+n
+e
+s
+nw
+nw
+n
+e
+s
+n
+park car
+lock car with keys
+w
+sw
+wear costume
+ne
+talk to scout
+
+wait
+wait
+wait
+wait
+wait
+y
+
+y
+
+
+y
+
+
+y
+
+
+y
+
+
+
+
+sw
+female
+wear outfit
+y
+
+ne
+e
+unlock car with keys
+enter car
+start car
+s
+s
+w
+nw
+se
+se
+w
+w
+s
+park car
+tip doorman
+show keycard to valet
+s
+e
+put keycard in slot
+w
+read note
+se
+open sack
+examine sack
+search garbage
+search grounds
+open can
+examine can
+get page
+read page
+sleep
+nw
+e
+put keycard in slot
+w
+n
+tip doorman
+show keycard to valet
+enter car
+start car
+n
+e
+s
+nw
+n
+e
+s
+n
+park car
+lock car with keys
+w
+talk to receptionist
+y
+scream
+
+
+
+scream
+
+bid 75
+
+examine board
+push c
+push g
+push a
+push b
+get toy
+e
+unlock car with keys
+enter car
+start car
+s
+s
+w
+nw
+se
+w
+w
+s
+park car
+tip doorman
+show keycard to valet
+s
+e
+put keycard in slot
+w
+read note
+se
+examine toy
+open toy
+put battery in toy
+turn on toy
+turn knob to 1
+turn on toy
+turn knob to 2
+turn on toy
+turn knob to 3
+turn on toy
+turn knob to 4
+turn on toy
+turn knob to 5
+sleep
+nw
+e
+put keycard in slot
+w
+n
+tip doorman
+show keycard to valet
+enter car
+start car
+n
+e
+s
+nw
+n
+e
+s
+n
+park car
+lock car with keys
+w
+talk to receptionist
+show permit to guard
+
+
+
+
+squeal
+
+
+
+
+spin wheel
+
+
+
+spin wheel
+
+
+
+
+spin wheel
+
+
+
+
+spin wheel
+
+
+spin wheel
+
+
+
+spin wheel
+
+
+
+spin wheel
+guess delta
+
+guess drachma
+
+
+e
+unlock car with keys
+enter car
+start car
+s
+s
+w
+nw
+se
+w
+w
+s
+park car
+tip doorman
+show keycard to valet
+s
+e
+put keycard in slot
+w
+read note
+se
+sleep
+nw
+e
+put keycard in slot
+w
+n
+n
+n
+w
+ask shana about ensemble
+get ensemble
+sw
+wear ensemble
+examine ensemble
+get stamper
+stamp tag with stamper
+get all
+ne
+buy ensemble
+e
+e
+show certificate to babs
+
+exit
+w
+s
+s
+tip doorman
+show keycard to valet
+enter car
+start car
+n
+e
+s
+nw
+n
+e
+s
+n
+park car
+lock car with keys
+w
+talk to receptionist
+
+wait
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+examine board
+pick airports for 200
+push buzzer
+answer dfw
+
+
+pick airports for 400
+push buzzer
+answer atlanta
+
+
+pick airports for 600
+push buzzer
+answer ord
+
+
+pick airports for 800
+push buzzer
+answer newark
+
+
+pick airports for 1000
+double
+answer lga
+pick religion for 200
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+write 4000
+avignon
+show answer
+
+
+
+e
+unlock car with keys
+enter car
+start car
+s
+s
+w
+nw
+se
+w
+w
+s
+park car
+tip doorman
+show keycard to valet
+s
+e
+put keycard in slot
+w
+se
+sleep
+inventory
+look
+open suitcase
+put wardrobe in suitcase
+close suitcase
+get suitcase
+nw
+e
+put keycard in slot
+w
+s
+s
+show voucher to trips
+wait
+wait
+n
+n
+n
+y
+n
+n
+ask clerk about car
+y
+show agreement to clerk
+y
+s
+put agreement in slot
+put keys in slot
+n
+n
+enter limo
+
+talk to person
+
+e
+s
+show ticket to maandi
+show badge to maandi
+give paass to maandi
+n
+u
+e
+show ticket to agent
+se
+se
+e
+ne
+sit
+drink cocktail
+wait
+wait
+wait
+wait
+
+examine seat
+get bag
+read magazine
+n
+
+
+look
+s
+e
+open leather bag
+put paass in slot
+put stub in slot
+push 2
+u
+e
+examine agent
+read sign
+give leather bag to agent
+
+
+
+
+
+
+give money to agent
+give money to agent
+y
+n
+
+
+give money to agent
+n
+
+
+give money to agent
+y
+n
+
+
+give money to agent
+n
+
+
+give money to agent
+y
+n
+
+
+give money to agent
+y
+n
+
+
+
+n
+save
+quit
+y
+#
+# Part 3, the same way.  Route: Club Merde Sunday-Wednesday (cabin chores,
+# transmutations, costume contest, treasure hunt, disco), burro ride and
+# raft, jump to the bayou, jokes, boots, cantina, banditos, cream off with
+# soda, dwarves' cave, derail the train, handcar, truck to the border (B C
+# A, SPEED RIGHT SLOW N so Billie Jo pays the $50), AATM voucher, flight,
+# taxi to Big Sur, Aunt Edna's house (transmute the empty can for the
+# dalmatian, feed Clause), and the will reading in the Study.  The Winner's
+# Circle says to save as CLAUSE and quit; ENDGAME.EXE's tour adds 119, so
+# 1500/1500.
+
+
+
+
+restore
+n
+d
+w
+s
+close door
+read door
+open suitcase
+wear casual outfit
+get all
+open door
+n
+e
+talk to biff
+show permit to biff
+wear button
+s
+enter bus
+w
+n
+look under seat
+get book
+read about spells
+read about nouns
+read about verbs
+z
+z
+z
+z
+z
+z
+
+
+
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+exit bus
+e
+compra sombrero
+translate
+compra serape
+translate
+compra frasco
+translate
+read jar
+translate jar
+inventory
+w
+w
+w
+read menu
+pida pollo
+translate
+pida balde
+translate
+responde no
+e
+e
+s
+enter boat
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+exit
+examine key
+inventory
+w
+n
+n
+dig in sand
+get glasses
+n
+knock on door
+open door
+s
+n
+e
+give chicken to alligator
+
+
+w
+n
+read pamphlet
+examine stand
+open safe
+e
+open box
+get tape
+put tape on glasses
+examine serape
+get yarn
+tie yarn on stalactite
+open window
+open tank
+examine flap
+lift flap
+get bead
+w
+examine dresser
+open drawer
+wear evening attire
+get all
+s
+s
+s
+w
+examine bartender
+wait for sunset
+w
+n
+examine staff member
+ask buffy about bingo
+answer 4
+s
+s
+dance with todd
+n
+e
+e
+n
+n
+n
+transmute dalmatian
+get sliderule
+put sliderule in bucket
+transmute schedule
+get hairball
+put hairball in bucket
+transmute copy
+get coin
+put coin in bucket
+put hat in bucket
+put serape in bucket
+put money in bucket
+put card in bucket
+put jar in bucket
+put book in bucket
+put beads in bucket
+put glasses in bucket
+put mug in bucket
+put pass in bucket
+put stamper in bucket
+put badge in bucket
+put permit in bucket
+put wallet in bucket
+put checkbook in bucket
+put bag in bucket
+put bucket in safe
+look in safe
+remove attire
+put attire in drawer
+put casual outfit in drawer
+close safe
+lock safe with key
+hide safe key in sneakers
+close drawer
+wait for bedtime
+sleep
+z
+z
+z
+z
+
+
+open drawer
+wear casual outfit
+e
+examine window
+w
+s
+s
+s
+w
+w
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+
+mount burro
+s
+
+
+e
+e
+n
+w
+n
+n
+e
+n
+e
+e
+s
+s
+w
+s
+e
+e
+s
+e
+se
+open door
+open door
+w
+get shirt
+n
+get tub
+s
+e
+ne
+n
+e
+n
+n
+n
+wait for bedtime
+sleep
+wear shorts
+s
+s
+s
+w
+n
+ask cecily about volleyball
+serve
+spike
+pass
+set
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+serve
+
+
+
+pass
+
+
+
+
+spike
+
+spike
+
+
+
+
+set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+s
+e
+n
+n
+n
+wear swimsuit
+s
+s
+s
+swim
+dive
+get protector
+u
+exit
+n
+n
+n
+wear casual outfit
+look
+s
+s
+s
+w
+s
+n
+e
+n
+n
+n
+wait for dinner
+s
+s
+s
+w
+s
+sw
+ask jessica about dye
+y
+inventory
+ne
+n
+e
+n
+n
+n
+wait for sunset
+wait for bedtime
+sleep
+z
+z
+look
+open drawer
+wear casual outfit
+s
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+examine cart
+examine laundry
+search laundry
+get pants
+inventory
+n
+open closet
+look in closet
+get key from sneakers
+unlock safe with key
+open safe
+open safe
+look in safe
+get bucket
+look in bucket
+get sliderule from bucket
+get glasses from bucket
+put bucket in safe
+get shirt
+get protector
+wait for dinner
+wear pants
+wear shirt
+wear glasses
+wear sliderule
+wear protector
+look in mirror
+inventory
+get button
+wear button
+s
+s
+s
+w
+s
+sw
+
+look
+inventory
+dance with todd
+n
+look
+e
+e
+n
+n
+n
+wait for bedtime
+sleep
+look
+wear swimsuit
+s
+s
+s
+w
+s
+look
+swim
+dive
+look
+get key
+u
+exit
+s
+se
+unlock gate with key
+open gate
+look
+get stripey towel
+exit
+n
+e
+nw
+put key in pool
+n
+e
+n
+z
+z
+z
+z
+z
+z
+z
+open door
+drop towel
+get jumper
+s
+s
+put jumper in laundry
+n
+n
+wear casual outfit
+z
+s
+sw
+s
+s
+sw
+examine clue
+ask jessica about clue
+ne
+e
+se
+
+sw
+examine clue
+ne
+nw
+nw
+w
+
+n
+ask fanatic about clue
+s
+w
+z
+n
+w
+
+nw
+examine clue
+se
+se
+s
+e
+se
+
+e
+search sand
+open chest
+examine chest
+examine treasure
+get treasure
+n
+n
+n
+n
+wear attire
+get beads
+get mug
+s
+s
+s
+w
+s
+sw
+look
+ne
+n
+w
+wait for sunset
+s
+look
+dance with todd
+get key
+n
+se
+e
+se
+se
+unlock gate with key
+open gate
+get phone
+call landlord
+leave message
+drop phone
+exit
+nw
+nw
+w
+n
+w
+s
+drop key
+look
+look
+order soda
+inventory
+n
+se
+open door
+w
+open freezer
+examine freezer
+examine tray
+put cubes in mug
+e
+ne
+n
+e
+n
+wait for bedtime
+open door
+put ice in cup
+look
+n
+n
+sleep
+look
+wear shorts
+inventory
+s
+e
+look
+get bucket
+get cutters
+w
+w
+w
+look
+cut fence with cutters
+e
+e
+n
+get bucket
+get bottle
+get mug
+e
+open cooler
+fill bucket with water
+open bottle
+pour dye in bucket
+fill mug with water
+w
+drop bottle
+drop cutters
+get tub
+open dresser
+get sneakers
+get can
+get beads
+look
+z
+z
+z
+s
+w
+w
+w
+s
+w
+nw
+open sack
+get chow
+se
+se
+look
+give chow to burro
+pour liquid over burro
+put serape on burro
+look
+n
+e
+e
+e
+s
+s
+s
+e
+look
+ask todd about race
+get badge
+get stamper
+get pass
+get permit
+get coin
+get jar
+get hat
+get book
+drop bucket
+drop beads
+remove top
+remove shorts
+open jar
+wear cream
+drop jar
+wear hat
+put tub on your raft
+wait for lunch
+enter your raft
+
+
+e
+ne
+n
+nw
+w
+sw
+s
+jump off raft
+mount burro
+e
+e
+n
+ne
+tell joke
+tell joke
+tell joke
+e
+n
+e
+e
+n
+e
+s
+e
+ask peasant about boots
+trade burro
+wear boots
+w
+n
+n
+w
+
+spit
+y
+burp
+
+talk to customers
+ask customers about bandits
+trade permit
+wear lens
+e
+s
+e
+ne
+e
+put hands up
+give badge to banditos
+give sneakers to banditos
+
+e
+e
+d
+w
+open can
+remove cream with soda
+d
+d
+d
+get handbook
+
+
+z
+z
+remove contacts
+e
+u
+read handbook
+get license
+n
+n
+w
+u
+w
+put coin on tracks
+e
+feel tracks
+e
+e
+e
+enter handcar
+push handle
+push handle
+push handle
+drink water
+push handle
+push handle
+push handle
+push handle
+push handle
+exit
+e
+ne
+n
+w
+examine board
+read poster
+read note
+read ad
+e
+n
+ask trucker for job
+give license to trucker
+enter truck
+turn on cb
+turn on radio
+ne
+answer bubba
+n
+b
+c
+a
+speed
+right
+slow
+n
+give badge to guard
+
+give badge to guard
+e
+n
+read monitor
+n
+give pass to stu
+s
+w
+put pass in slot
+push 3
+y
+e
+n
+give voucher to stu
+s
+e
+e
+e
+e
+e
+s
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+
+look
+examine pocket
+unbuckle seatbelt
+n
+n
+n
+n
+
+s
+s
+se
+se
+e
+enter taxi
+examine alien
+ask alien about sur
+pay driver
+get newspaper
+read newspaper
+wait
+open mailbox
+get envelope
+w
+d
+ne
+enter
+w
+transmute empty can
+get dog
+open can with opener
+open door
+block door with dog
+s
+s
+s
+get cloak
+n
+w
+s
+e
+examine book
+examine lawyer
+talk to lawyer
+
+give badge to lawyer
+give envelope to lawyer
+stamp bill with stamper
+give bill to lawyer
+save
+quit
+y
+
+
+
+
+
+
+
+
+
+
+
+
+
+
