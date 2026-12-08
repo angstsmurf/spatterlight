@@ -333,10 +333,17 @@ will.
   places (`object.c`, `runverb.c`, `token.c`). `LOC_PLAYER` / `LOC_WORN`.
   *Done:* 81 sites in 12 files. Left alone: the 1000s that are action
   opcodes, message bases or redirect values, and the format readers.
-- [ ] **`exec_cond` and `exec_action` (`token.c:318`, `495`; 155 and 259
+- [x] **`exec_cond` and `exec_action` (`token.c:318`, `495`; 155 and 259
   lines)** switch on raw opcode numbers whose names exist only in
   `gamedata.c`'s `cond_def[]`/`act_def[]`. An X-macro list would give both
   the table and an enum.
+  *Done:* `opcodes.h` holds the three lists (`AGT_COND_OPS`,
+  `AGT_ACT_OPS`, `AGT_END_OPS`); `gamedata.c` expands them into the tables
+  (preprocessed output unchanged) and checks at compile time that the enums
+  end at `MAX_COND`, `PREWIN_ACT` and `MAX_ACT`. `token.c`,
+  `metacommand.c`, `disassemble.c`, `agtout.c` and `agtread.c` use
+  `COND_*`/`ACT_*`. The readers' old-to-new remap tables in `gamedata.c`
+  keep their numbers, which belong to the old formats.
 - [ ] **`exec_verb` (`runverb.c:1238`, 236 lines)**: split into object swap,
   metacommand cycle, built-in dispatch and end of turn. The classic
   additions (`classic_check_if_here`, the default-verb messages) would then

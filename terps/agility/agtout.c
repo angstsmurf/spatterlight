@@ -496,7 +496,7 @@ void cmd_codes_out(integer *clist,int cnt)
       }
       else if (op<=MAX_COND) printf("?");
       printf("%s",opdata->opcode);
-      if (op==1063 && !quick_rndmsg) {
+      if (op==ACT_RandomMessage && !quick_rndmsg) {
 	save_dbg_nomsg=dbg_nomsg;
 	dbg_nomsg=1;
       }
@@ -507,7 +507,7 @@ void cmd_codes_out(integer *clist,int cnt)
 		       ip<cnt ? clist[ip] : 0, optype>>2);
 	optype=optype<<2;
       }
-      if (op==1063 && !quick_rndmsg) { 
+      if (op==ACT_RandomMessage && !quick_rndmsg) { 
 	dbg_nomsg=save_dbg_nomsg;
 	if (optype==0 && !dbg_nomsg && dbg_msgrange && ip>=2)
 	  print_message_range(clist[ip-2],clist[ip-1]);

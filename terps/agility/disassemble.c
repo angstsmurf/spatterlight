@@ -212,8 +212,8 @@ void debug_newline(integer op, rbool first_nl)
   rbool early_nl;
 
   if (!dbg_nomsg) return;
-  early_nl=(op==1008||op==1027||op==1083||op==1105
-	    ||(op>=1126&&op<=1131));
+  early_nl=(op==ACT_PrintVariableMessage||op==ACT_ChangeDescr||op==ACT_PrintMessage||op==ACT_Quote
+	    ||(op>=ACT_PrintMessageNoNL&&op<=ACT_ErrStdMessage));
   if (early_nl==first_nl)
     debugout("\n");
 }
@@ -234,7 +234,7 @@ void debug_cmd_out(int ip,integer op,int arg1,int arg2, int optype)
   else {
     if (op>=END_ACT) dbgprintf("!"); /* "Terminal" Actions */
     else if (op<=MAX_COND) dbgprintf("?"); /* Condition */
-    if (op==1063) { /* RandomMessage needs special handling */
+    if (op==ACT_RandomMessage) { /* RandomMessage needs special handling */
       save_dbg_nomsg=dbg_nomsg;
       dbg_nomsg=1;
     }
@@ -245,7 +245,7 @@ void debug_cmd_out(int ip,integer op,int arg1,int arg2, int optype)
 	     optype>>2);
       optype<<=2;
     }
-    if (op==1063) 
+    if (op==ACT_RandomMessage) 
       dbg_nomsg=save_dbg_nomsg;
   }
   debug_newline(op,1);

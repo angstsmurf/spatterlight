@@ -313,148 +313,165 @@ static int exec_cond(int op, int arg1, int arg2)
   switch(op) 
     {
     /* First the conditions */
-    case 0: cret(loc+first_room==arg1);  /* AtLoc(Room) */
-    case 1: cret(loc+first_room>arg1); 
-    case 2: cret(loc+first_room<arg1); 
-    case 3: return musiccmd(-1,-1); /* SongPlaying */
-    case 4: return musiccmd(-2,-1); /* SoundIsOn */
-    case 5: cret(vb<=VERB_SPECIAL && vb>0 && 
+    case COND_AtLocation: cret(loc+first_room==arg1);  /* AtLoc(Room) */
+    case COND_AtLocationGT: cret(loc+first_room>arg1); 
+    case COND_AtLocationLT: cret(loc+first_room<arg1); 
+    case COND_SongPlaying: return musiccmd(-1,-1);
+    case COND_SoundIsOn: return musiccmd(-2,-1);
+    case COND_DirectionOK: cret(vb<=VERB_SPECIAL && vb>0 && 
 		 room[loc].path[vb-1]>=first_room);/*DirOK*/
-    case 6: cret(vb==arg1);  /* DirectionIs */
-    case 7: cret(loc+first_room>=arg1 && 
+    case COND_DirectionIs: cret(vb==arg1);
+    case COND_BetweenRooms: cret(loc+first_room>=arg1 && 
 		 loc+first_room<=arg2); /* BetweenRooms  ?? */
-    case 8: cret(room[arg1-first_room].seen);
-    case 9:  /* Entered Object? i.e. is iobj valid */
+    case COND_HasVisitedRoom: cret(room[arg1-first_room].seen);
+    case COND_EnteredObject:  /* Entered Object? i.e. is iobj valid */
       cret(do_disambig==1 || iobj>0); 
-    case 10: cret(curr_time>arg1);  /* TimeGT */
-    case 11: cret(curr_time<arg1);  /* TimeLT */
-    case 12: cret(first_visit_flag);
-    case 13: cret(newlife_flag);
-    case 14: cret(player_contents!=0);  /* CarrySome */
-    case 15: cret(player_contents==0); /* CarryNo */
-    case 16: cret(player_worn!=0);  /* WearSome */
-    case 18: cret(player_worn==0); /* WearNo */
-    case 17:          /* CarryTreas */
+    case COND_TimeGT: cret(curr_time>arg1);
+    case COND_TimeLT: cret(curr_time<arg1);
+    case COND_FirstVisitToRoom: cret(first_visit_flag);
+    case COND_NewLife: cret(newlife_flag);
+    case COND_IsCarryingSomething: cret(player_contents!=0);  /* CarrySome */
+    case COND_IsCarryingNothing: cret(player_contents==0); /* CarryNo */
+    case COND_IsWearingSomething: cret(player_worn!=0);  /* WearSome */
+    case COND_IsWearingNothing: cret(player_worn==0); /* WearNo */
+    case COND_IsCarryingTreasure:          /* CarryTreas */
       contloop(i,LOC_PLAYER)
 	if (tnoun(i) && noun[i-first_noun].points>=arg1) return 1;
       contloop(i,LOC_WORN)
 	if (tnoun(i) && noun[i-first_noun].points>=arg1) return 1;	
       return 0;
-    case 19:cret(load_weight()==arg1);
-    case 20:cret(load_weight()>arg1);
-    case 21:cret(load_weight()<arg1);
-    case 22: case 23: case 24: case 25: case 26: case 27: case 28:
-      return obj_cond(op-22,arg1,arg2);
-    case 29:cret(open_loc(arg1)==open_loc(arg2)); /* Together */
-    case 30: case 31:
-      return obj_cond(op-23,arg1,arg2);
-    case 32:cret(it_group(arg1));
-    case 33: case 34: case 35: case 36: case 37: case 38: case 39: case 40:
-      return obj_cond(op-24,arg1,arg2);
-    case 41: case 42: case 43: case 44: case 45: case 46: case 47: case 48:
-    case 49: case 50: case 51: case 52: case 53: case 54: case 55: case 56:
-    case 57:
-      return obj_cond(op-41,dobj,arg1);
-    case 58:cretn(dobj,points==arg1);
-    case 59:cretn(dobj,points>arg1);
-    case 60:cretn(dobj,points<arg1);
-    case 61:cretn(dobj,weight==arg1);
-    case 62:cretn(dobj,weight>arg1);
-    case 63:cretn(dobj,weight<arg1);
-    case 64:cret(islit());
-    case 65:cret(room[loc].light!=0);
-    case 66:cret(flag[arg1]);
-    case 67:cret(!flag[arg1]);
-    case 68:cret(room[loc].flag_noun_bits & (1 << (arg1-1) )  );
-    case 70:cret( !(room[loc].flag_noun_bits & (1 << (arg1-1) ) ));
-    case 69:cret(room[loc].PIX_bits & (1 << (arg1-1) )); /* Room Pix here? */
-    case 71:cret(tscore==arg1);
-    case 72:cret(tscore>arg1);
-    case 73:cret(tscore<arg1);
-    case 74:cret(agt_number==arg1);
-    case 75:cret(agt_number>arg1);
-    case 76:cret(agt_number<arg1);
-    case 77:cret(agt_answer);
-    case 78:cret(!agt_answer);
-    case 79:cret(cond_turns()==arg1);
-    case 80:cret(cond_turns()>arg1);
-    case 81:cret(cond_turns()<arg1);
-    case 82:cret(cnt_val(agt_counter[arg1])==arg2);
-    case 83:cret(cnt_val(agt_counter[arg1])>arg2);
-    case 84:cret(cnt_val(agt_counter[arg1])<arg2);
+    case COND_LoadWeightEquals:cret(load_weight()==arg1);
+    case COND_LoadWeightGT:cret(load_weight()>arg1);
+    case COND_LoadWeightLT:cret(load_weight()<arg1);
+    case COND_Present: case COND_IsWearing: case COND_IsCarrying:
+    case COND_IsNowhere: case COND_IsSomewhere: case COND_InRoom:
+    case COND_IsLocated:
+      return obj_cond(op-COND_Present,arg1,arg2);
+    case COND_Together:cret(open_loc(arg1)==open_loc(arg2));
+    case COND_IsON: case COND_IsOFF:
+      return obj_cond(op-COND_Present-1,arg1,arg2); /* past Together */
+    case COND_IsGroupMember:cret(it_group(arg1));
+    case COND_IsOpen: case COND_IsClosed: case COND_IsLocked:
+    case COND_IsUnLocked: case COND_IsEdible: case COND_IsDrinkable:
+    case COND_IsPoisonous: case COND_IsMovable:
+      return obj_cond(op-COND_Present-2,arg1,arg2);
+      /* past Together and IsGroupMember */
+    case COND_NOUNPresent: case COND_NOUNIsWearing: case COND_NOUNIsCarrying:
+    case COND_NOUNIsNowhere: case COND_NOUNIsSomewhere: case COND_NOUNInRoom:
+    case COND_NOUNIsLocated: case COND_NOUNIsOn:
+    case COND_NOUNIsOff: case COND_NOUNIsOpen: case COND_NOUNIsClosed:
+    case COND_NOUNIsLocked: case COND_NOUNIsUnLocked: case COND_NOUNIsEdible:
+    case COND_NOUNIsDrinkable: case COND_NOUNIsPoisonous:
+    case COND_NOUNIsMovable:
+      return obj_cond(op-COND_NOUNPresent,dobj,arg1);
+    case COND_NOUNpointsEquals:cretn(dobj,points==arg1);
+    case COND_NOUNpointsGT:cretn(dobj,points>arg1);
+    case COND_NOUNpointsLT:cretn(dobj,points<arg1);
+    case COND_NOUNweightEquals:cretn(dobj,weight==arg1);
+    case COND_NOUNweightGT:cretn(dobj,weight>arg1);
+    case COND_NOUNweightLT:cretn(dobj,weight<arg1);
+    case COND_LightPresent:cret(islit());
+    case COND_RoomNeedsLight:cret(room[loc].light!=0);
+    case COND_FlagON:cret(flag[arg1]);
+    case COND_FlagOFF:cret(!flag[arg1]);
+    case COND_RoomFlagOn:cret(room[loc].flag_noun_bits & (1 << (arg1-1) )  );
+    case COND_RoomFlagOff:
+      cret( !(room[loc].flag_noun_bits & (1 << (arg1-1) ) ));
+    case COND_Room_PixHere:
+      cret(room[loc].PIX_bits & (1 << (arg1-1) )); /* Room Pix here? */
+    case COND_ScoreEquals:cret(tscore==arg1);
+    case COND_ScoreGT:cret(tscore>arg1);
+    case COND_ScoreLT:cret(tscore<arg1);
+    case COND_NumberEquals:cret(agt_number==arg1);
+    case COND_NumberGT:cret(agt_number>arg1);
+    case COND_NumberLT:cret(agt_number<arg1);
+    case COND_AnswerIsCorrect:cret(agt_answer);
+    case COND_AnswerIsWrong:cret(!agt_answer);
+    case COND_TurnsEquals:cret(cond_turns()==arg1);
+    case COND_TurnsGT:cret(cond_turns()>arg1);
+    case COND_TurnsLT:cret(cond_turns()<arg1);
+    case COND_CounterEquals:cret(cnt_val(agt_counter[arg1])==arg2);
+    case COND_CounterGT:cret(cnt_val(agt_counter[arg1])>arg2);
+    case COND_CounterLT:cret(cnt_val(agt_counter[arg1])<arg2);
 	
-    case 85:cret(agt_var[arg1]==arg2);
-    case 86:cret(agt_var[arg1]>arg2);
-    case 87:cret(agt_var[arg1]<arg2);
-    case 88:cret(agt_var[arg1]<agt_var[arg2]);      
-    case 89:cret(agt_var[arg1]<get_random(1,arg2));
-    case 90:cret( (actor!=0) && (it_loc(actor)==loc+first_room));
-    case 91:cret(actor==arg1);
-    case 92:cret(dobj==arg1);
-    case 93:cret(do_disambig==1 || iobj==arg1);
-    case 94:cret(it_contents(arg1)!=0);
-    case 95:cret(get_random(1,100)<=arg1);
-    case 96:cret(yesno("Yes or no? "));
-    case 97:cret(!yesno("Yes or no? "));
+    case COND_VariableEquals:cret(agt_var[arg1]==arg2);
+    case COND_VariableGT:cret(agt_var[arg1]>arg2);
+    case COND_VariableLT:cret(agt_var[arg1]<arg2);
+    case COND_CompareVariables:cret(agt_var[arg1]<agt_var[arg2]);      
+    case COND_VariableChance:cret(agt_var[arg1]<get_random(1,arg2));
+    case COND_NamePresent:cret( (actor!=0) && (it_loc(actor)==loc+first_room));
+    case COND_NameIsNumber:cret(actor==arg1);
+    case COND_NOUNIsNumber:cret(dobj==arg1);
+    case COND_ObjectIsNumber:cret(do_disambig==1 || iobj==arg1);
+    case COND_SomethingInside:cret(it_contents(arg1)!=0);
+    case COND_Chance:cret(get_random(1,100)<=arg1);
+    case COND_PromptForYES:cret(yesno("Yes or no? "));
+    case COND_PromptForNO:cret(!yesno("Yes or no? "));
     /* The Dutch RUN.EXE does not count ENTER/EXIT with a noun as a direction */
-    case 98:cret(vb>0 && vb<=VERB_SPECIAL && !(dutch_agt && (vb==VERB_ENTER || vb==VERB_EXIT) && dobj>0));
-    case 99:cret(tcreat(dobj));
-    case 100:cretc(dobj,gender==2); /* man */
-    case 101:cretc(dobj,gender==1); /* woman */
-    case 102:cretc(dobj,gender==0); /* thing */
-    case 103:cretc(iobj,gender==2);
-    case 104:cretc(iobj,gender==1); /* woman */
-    case 105:cretc(iobj,gender==0); /* thing */      
-    case 106:cret(do_disambig==1 || tcreat(iobj));
-    case 107:return (do_disambig==1 || obj_cond(0,iobj,0));
+    case COND_VerbIsDirection:
+      cret(vb>0 && vb<=VERB_SPECIAL && !(dutch_agt && (vb==VERB_ENTER || vb==VERB_EXIT) && dobj>0));
+    case COND_NOUNIsCreature:cret(tcreat(dobj));
+    case COND_NOUNIsMan:cretc(dobj,gender==2); /* man */
+    case COND_NOUNIsWoman:cretc(dobj,gender==1); /* woman */
+    case COND_NOUNIsThing:cretc(dobj,gender==0); /* thing */
+    case COND_OBJECTIsMan:cretc(iobj,gender==2);
+    case COND_OBJECTIsWoman:cretc(iobj,gender==1); /* woman */
+    case COND_OBJECTIsThing:cretc(iobj,gender==0); /* thing */      
+    case COND_ObjectIsCreature:cret(do_disambig==1 || tcreat(iobj));
+    case COND_ObjectPresent:return (do_disambig==1 || obj_cond(0,iobj,0));
       /* OR and NOT are handled higher up. */
       /* The following are all v1.8x metacommands */
-    case 110:cret(beforecmd);   
-    case 111:cret(!beforecmd); 
-    case 112:cret(curr_time/100==arg1); /* HoursEqual */
-    case 113:cret(curr_time/100>arg1);  
-    case 114:cret(curr_time/100<arg1);
-    case 115:cret(curr_time%100==arg1); /* MinutesEqual */
-    case 116:cret(curr_time%100>arg1);
-    case 117:cret(curr_time%100<arg1);
-    case 118:cret(curr_time<1200);    /* IsAM */ 
+    case COND_BeforeCommand:cret(beforecmd);   
+    case COND_AfterCommand:cret(!beforecmd); 
+    case COND_HourEquals:cret(curr_time/100==arg1); /* HoursEqual */
+    case COND_HourGT:cret(curr_time/100>arg1);  
+    case COND_HourLT:cret(curr_time/100<arg1);
+    case COND_MinuteEq:cret(curr_time%100==arg1); /* MinutesEqual */
+    case COND_MinuteGT:cret(curr_time%100>arg1);
+    case COND_MinuteLT:cret(curr_time%100<arg1);
+    case COND_IsAM:cret(curr_time<1200);
 
-    case 119:cret(do_disambig);     /* OnDisambig */
-    case 120:cretc(arg1,hostile);    /* IsHostile */
-    case 121:         /* HostilePresent */
+    case COND_OnDisambig:cret(do_disambig);
+    case COND_IsHostile:cretc(arg1,hostile);
+    case COND_HostilePresent:
       creatloop(i)
 	if (creature[i].location==loc+first_room &&
 	    creature[i].hostile) return 1;
       return 0;
       /* Otherwise, we're in trouble. */
-    case 122: cret(actor_in_scope); /* NameWasPresent */
-    case 123: /* OncePerTurn */
+    case COND_NameWasPresent: cret(actor_in_scope);
+    case COND_OncePerTurn:
       if (beforecmd)
 	cret(start_of_turn);  
       else 
 	cret(end_of_turn);
-    case 124:  /* IsClass */
+    case COND_IsClass:
       cret(arg2==0 || matchclass(arg1,arg2));
-    case 125: cret(getattr(arg1,arg2)); /* IsSet */
-    case 126: cret(is_numeric(dobj_rec));
-    case 127: cret(is_numeric(iobj_rec));
-    case 128: cret(arg1==arg2);
-    case 129: cret(arg1>arg2);
-    case 130: cret(arg1<arg2);
-    case 131: cret(arg1>=arg2);
-    case 132: cret(arg1<=arg2);
-    case 133: cret(strcmp(userstr[arg1-1],userstr[arg2-1])==0);
-    case 134: cret(strcmp(userstr[arg1-1],userstr[arg2-1])<0);
-    case 135: cret(strcmp(userstr[arg1-1],userstr[arg2-1])>0);
-    case 136: cret(strcasecmp(userstr[arg1-1],userstr[arg2-1])==0);
-    case 137: cret(strcasecmp(userstr[arg1-1],userstr[arg2-1])<0);
-    case 138: cret(strcasecmp(userstr[arg1-1],userstr[arg2-1])>0);
-    case 139: cret(match_answer(rstrdup(userstr[arg1-1]),arg2-1));
+    case COND_AttrOn: cret(getattr(arg1,arg2)); /* IsSet */
+    case COND_NumericNOUN: cret(is_numeric(dobj_rec));
+    case COND_NumericOBJECT: cret(is_numeric(iobj_rec));
+    case COND_Equal: cret(arg1==arg2);
+    case COND_GT: cret(arg1>arg2);
+    case COND_LT: cret(arg1<arg2);
+    case COND_GE: cret(arg1>=arg2);
+    case COND_LE: cret(arg1<=arg2);
+    case COND_CaseCompareStrings:
+      cret(strcmp(userstr[arg1-1],userstr[arg2-1])==0);
+    case COND_CaseStringBefore:
+      cret(strcmp(userstr[arg1-1],userstr[arg2-1])<0);
+    case COND_CaseStringAfter: cret(strcmp(userstr[arg1-1],userstr[arg2-1])>0);
+    case COND_CompareStrings:
+      cret(strcasecmp(userstr[arg1-1],userstr[arg2-1])==0);
+    case COND_StringBefore:
+      cret(strcasecmp(userstr[arg1-1],userstr[arg2-1])<0);
+    case COND_StringAfter: cret(strcasecmp(userstr[arg1-1],userstr[arg2-1])>0);
+    case COND_StringIsAnswer:
+      cret(match_answer(rstrdup(userstr[arg1-1]),arg2-1));
       /* Note that match_answer rfrees it's first argument */
-    case 140: cret(it_seen(arg1));
-    case 141: cret(op_objflag(2,arg1,arg2));
-    case 142: cret(!op_objflag(2,arg1,arg2));
-    case 143: 
+    case COND_HasSeen: cret(it_seen(arg1));
+    case COND_ObjFlagON: cret(op_objflag(2,arg1,arg2));
+    case COND_ObjFlagOFF: cret(!op_objflag(2,arg1,arg2));
+    case COND_CanGo: 
       i=it_room(arg1);
       cret( troom(i) && troom(room[i-first_room].path[arg2-1]) );
     default: writeln("INTERNAL ERROR: Condition token not supported.");
@@ -490,254 +507,262 @@ static void exec_action(int op,int arg1,int arg2)
 
   switch(op) 
     {
-    case 1000:goto_room(arg1-first_room);break;
-    case 1001:goto_room(get_random(arg1,arg2)-first_room);break;
-    case 1002:agt_var[arg1]=loc+first_room;break;
-    case 1003:agt_var[arg1]=dobj;break;
-    case 1004:agt_var[arg1]=iobj;break;
-    case 1005:goto_room(agt_var[arg1]-first_room);break;
-    case 1006:it_move(arg1,agt_var[arg2]);break;
-    case 1007:get_obj(agt_var[arg1]);break;
-    case 1008:msgout(agt_var[arg1],1);break;
-    case 1009:get_obj(arg1);break;
-    case 1010:get_obj(arg1);it_move(arg1,LOC_WORN);break;
-    case 1011:drop_obj(arg1);break;
-    case 1012:
+    case ACT_GoToRoom:goto_room(arg1-first_room);break;
+    case ACT_GoToRandomRoom:goto_room(get_random(arg1,arg2)-first_room);break;
+    case ACT_MakeVarRoomNum:agt_var[arg1]=loc+first_room;break;
+    case ACT_MakeVarNounNum:agt_var[arg1]=dobj;break;
+    case ACT_MakeVarObjectNum:agt_var[arg1]=iobj;break;
+    case ACT_GoToVariableRoom:goto_room(agt_var[arg1]-first_room);break;
+    case ACT_SendToVariableRoom:it_move(arg1,agt_var[arg2]);break;
+    case ACT_GetVariableIt:get_obj(agt_var[arg1]);break;
+    case ACT_PrintVariableMessage:msgout(agt_var[arg1],1);break;
+    case ACT_GetIt:get_obj(arg1);break;
+    case ACT_WearIt:get_obj(arg1);it_move(arg1,LOC_WORN);break;
+    case ACT_DropIt:drop_obj(arg1);break;
+    case ACT_RemoveIt:
       if (it_loc(arg1)==LOC_WORN) {
 	if (PURE_WEAR) drop_obj(arg1);
 	else it_move(arg1,LOC_PLAYER);
       }
       break;
-    case 1013:fontcmd(0,arg1-1);break;  /* Load font */
-    case 1014:pictcmd(1,pictable[arg1-1]);break;  /* Show picture */
-    case 1015:changepict(arg1,arg2);break; /* ChangePicture */
-    case 1016: if (PICT_SUPPORT && 
+    case ACT_LoadFont:fontcmd(0,arg1-1);break;  /* Load font */
+    case ACT_ShowPicture:pictcmd(1,pictable[arg1-1]);break;  /* Show picture */
+    case ACT_ChangePicture:changepict(arg1,arg2);break;
+    case ACT_IfYShowPicture: if (PICT_SUPPORT && 
 		     yesno("Would you like to see the picture?"))
       pictcmd(1,pictable[arg1-1]);break;
-    case 1017:pictcmd(2,arg1);break;  /* Show room pix */
-    case 1018: if (PICT_SUPPORT && 
+    case ACT_ShowRoom_Pix:pictcmd(2,arg1);break;  /* Show room pix */
+    case ACT_IfYShowRoom_Pix: if (PICT_SUPPORT && 
 		   yesno("Would you like to see the picture?"))
       pictcmd(2,arg1-1);break;
-    case 1019:musiccmd(1,arg1-1);break;
-    case 1020:musiccmd(1,get_random(arg1,arg2)-1);break;
-    case 1021:musiccmd(2,arg1-1);break;
-    case 1022:musiccmd(3,-1); break;  /* Stop Repeat */
-    case 1023:musiccmd(4,-1); break;  /* Stop song */
-    case 1024:musiccmd(5,-1); break;  /* Suspend song */
-    case 1025:musiccmd(6,-1);break;   /* Resume song */
-    case 1026: 
+    case ACT_PlaySong:musiccmd(1,arg1-1);break;
+    case ACT_PlayRandom:musiccmd(1,get_random(arg1,arg2)-1);break;
+    case ACT_RepeatSong:musiccmd(2,arg1-1);break;
+    case ACT_EndRepeatSong:musiccmd(3,-1); break;  /* Stop Repeat */
+    case ACT_StopSong:musiccmd(4,-1); break;  /* Stop song */
+    case ACT_SuspendSong:musiccmd(5,-1); break;  /* Suspend song */
+    case ACT_ResumeSong:musiccmd(6,-1);break;   /* Resume song */
+    case ACT_ToggleMovable: 
       if (tnoun(dobj)) 
 	noun[dobj-first_noun].movable=!noun[dobj-first_noun].movable;
       break;
-    case 1027: it_newdesc(arg1,&msg_ptr[arg2-1]); break;
-    case 1028: 
+    case ACT_ChangeDescr: it_newdesc(arg1,&msg_ptr[arg2-1]); break;
+    case ACT_ChangePoints: 
       if (tnoun(arg1)) noun[arg1-first_noun].points=arg2;
       else if (tcreat(arg1)) creature[arg1-first_creat].points=arg2;
       else if (troom(arg1)) room[arg1-first_room].points=arg2;
       break;
-    case 1029:it_destroy(iobj);break;
-    case 1030:
+    case ACT_DestroyOBJECT:it_destroy(iobj);break;
+    case ACT_GetString:
       tmpstr=agt_readline(3);
       i=strlen(tmpstr)-1;
       if (i>0 && tmpstr[i]=='\n') tmpstr[i]=0;
       strncpy(userstr[arg1-1],tmpstr,80);
       rfree(tmpstr);
       break;
-    case 1031:agt_var[arg1]=read_number();break;
-    case 1032:agt_var[arg1]=curr_time;break;
-    case 1033:curr_time=normalize_time(agt_var[arg1]);break; 
-    case 1034:curr_time=normalize_time(arg1); break;
-    case 1035:add_time(arg1);break; 
-    case 1036:delta_time=arg1;break;
+    case ACT_GetVariable:agt_var[arg1]=read_number();break;
+    case ACT_SetVariableToTime:agt_var[arg1]=curr_time;break;
+    case ACT_SetTimeToVariable:curr_time=normalize_time(agt_var[arg1]);break; 
+    case ACT_SetTime:curr_time=normalize_time(arg1); break;
+    case ACT_AddToTime:add_time(arg1);break; 
+    case ACT_SetDeltaTime:delta_time=arg1;break;
       /* 1037 and 1038 are subroutine commands */
-    case 1039:get_obj(dobj);break;
-    case 1040:it_move(dobj,LOC_WORN);break;
-    case 1041:drop_obj(dobj);break;
-    case 1042:
+    case ACT_GetNOUN:get_obj(dobj);break;
+    case ACT_WearNOUN:it_move(dobj,LOC_WORN);break;
+    case ACT_DropNOUN:drop_obj(dobj);break;
+    case ACT_RemoveNOUN:
       if (it_loc(dobj)==LOC_WORN) {
 	if (PURE_WEAR) it_move(dobj,LOC_PLAYER);
 	else drop_obj(dobj);
       }
       break;
-    case 1043: /* drop all */
+    case ACT_DropEverything: /* drop all */
       safecontloop(i,j,LOC_PLAYER) drop_obj(i);
       break;
-    case 1044: /* remove all */
+    case ACT_RemoveEverything: /* remove all */
       safecontloop(i,j,LOC_WORN) drop_obj(i);
       break;
-    case 1045:deadflag=1;break;
-    case 1046:it_move(arg1,loc+first_room);break;
-    case 1047:it_move(arg1,arg2);break;
-    case 1048:it_reposition(arg1,arg2,1);break; /* RePosition */
-    case 1049:it_move(dobj,loc+first_room);break;
-    case 1050:it_move(dobj,arg1);break;
-    case 1051:
+    case ACT_KillPlayer:deadflag=1;break;
+    case ACT_PutInCurrentRoom:it_move(arg1,loc+first_room);break;
+    case ACT_SendToRoom:it_move(arg1,arg2);break;
+    case ACT_RePosition:it_reposition(arg1,arg2,1);break;
+    case ACT_PutNOUNInCurrentRoom:it_move(dobj,loc+first_room);break;
+    case ACT_SendNOUNToRoom:it_move(dobj,arg1);break;
+    case ACT_SendAllToRoom:
       /* SendAllToRoom: only what the player carries; worn things stay
 	 worn (as in AGT 1.35 RUN.EXE) */
       safecontloop(i,j,LOC_PLAYER) it_move(i,arg1);
       break;
-    case 1052:
+    case ACT_SendTreasuresToRoom:
       nounloop(i)
 	if (player_has(i+first_noun) && noun[i].points>arg2)
 	  it_move(i+first_noun,arg1);
       break;
-    case 1053:
+    case ACT_RelocateAll:
       safecontloop(i,j,arg1) 
 	if (tnoun(i)) it_move(i,arg2);
       break;
-    case 1054:it_destroy(arg1);break;
-    case 1055:it_destroy(dobj);break;
-    case 1056:i=it_loc(arg1);
+    case ACT_Destroy:it_destroy(arg1);break;
+    case ACT_DestroyNOUN:it_destroy(dobj);break;
+    case ACT_SwapLocations:i=it_loc(arg1);
       /* SwapLocations <item> 0 sends the item nowhere: AGT 1.7 takes
 	 ImmediateLocation(0), which is 0 (Grassy Knoll's push camera and
 	 give cooler, CMD 105/106). */
       it_move(arg1,it_loc(arg2));
       if (arg2!=0) it_move(arg2,i);
       break;
-    case 1057:it_move(arg1,it_loc(arg2));break;
-    case 1058:it_move(dobj,it_loc(arg2));break;
-    case 1059: case 1060: /* Add to/remove from group */
+    case ACT_SendToItem:it_move(arg1,it_loc(arg2));break;
+    case ACT_SendNOUNtoItem:it_move(dobj,it_loc(arg2));break;
+    case ACT_AddToGroup: case ACT_RemoveFromGroup:
+      /* Add to/remove from group */
       if (tcreat(arg1))
-	creature[arg1-first_creat].groupmemb=(op==1059);
+	creature[arg1-first_creat].groupmemb=(op==ACT_AddToGroup);
       break;
-    case 1061:   /* Move group */
+    case ACT_MoveTheGroup:   /* Move group */
       safecontloop(i,j,loc+first_room)
 	if (it_group(i)) it_move(i,arg1);
       break; 
       /* 1062 is RedirectTo */
-    case 1063:msgout(get_random(arg1,arg2),1);break;
-    case 1064:show_contents(arg1);break;
-    case 1065: case 1066: case 1067: case 1068: 
-      obj_act(op-1065,arg1);break;
-    case 1069: case 1070: case 1071: case 1072: 
-      obj_act(op-1069,dobj);break;
-    case 1073:print_score();break;
-    case 1074: tscore+=arg1;break;
-    case 1075: tscore-=arg1;break;
-    case 1076:v_inventory();break;
-    case 1077:wait_return();break;
-    case 1078:writeln("Time passes...");break;
-    case 1079:agt_delay(arg1);break;
-    case 1080:agt_clrscr();break;
-    case 1081:it_describe(arg1);break;
-    case 1082:look_room();break;   /* LOOK */
-    case 1083:msgout(arg1,1);break;
-    case 1084:writeln("");break;
-    case 1085:if (PURE_TONE && sound_on) 
+    case ACT_RandomMessage:msgout(get_random(arg1,arg2),1);break;
+    case ACT_ShowContents:show_contents(arg1);break;
+    case ACT_OpenIt: case ACT_CloseIt: case ACT_LockIt: case ACT_UnlockIt: 
+      obj_act(op-ACT_OpenIt,arg1);break;
+    case ACT_OpenNOUN: case ACT_CloseNOUN: case ACT_LockNOUN:
+    case ACT_UnlockNOUN:
+      obj_act(op-ACT_OpenNOUN,dobj);break;
+    case ACT_ShowScore:print_score();break;
+    case ACT_PlusScore: tscore+=arg1;break;
+    case ACT_MinusScore: tscore-=arg1;break;
+    case ACT_ShowInventory:v_inventory();break;
+    case ACT_WaitForReturn:wait_return();break;
+    case ACT_TimePasses:writeln("Time passes...");break;
+    case ACT_Delay:agt_delay(arg1);break;
+    case ACT_ClearScreen:agt_clrscr();break;
+    case ACT_DescribeThing:it_describe(arg1);break;
+    case ACT_LookAtRoom:look_room();break;   /* LOOK */
+    case ACT_PrintMessage:msgout(arg1,1);break;
+    case ACT_BlankLine:writeln("");break;
+    case ACT_Tone:if (PURE_TONE && sound_on) 
 	       agt_tone(arg1,arg2);break; /* Tone */
-    case 1086:agt_number=ask_for_number(arg1,arg2);break;
-    case 1087:agt_answer=ask_question(arg1);break;
-    case 1088:change_passage(loc,arg1,arg2);break;
-    case 1089:flag[arg1]=1;break;
-    case 1090:flag[arg1]=0;break;
-    case 1091:flag[arg1]=!flag[arg1];break;
-    case 1092:room[loc].flag_noun_bits|=(1 << (arg1-1) );
+    case ACT_GetNumberInput:agt_number=ask_for_number(arg1,arg2);break;
+    case ACT_AskQuestion:agt_answer=ask_question(arg1);break;
+    case ACT_ChangePassageway:change_passage(loc,arg1,arg2);break;
+    case ACT_TurnFlagOn:flag[arg1]=1;break;
+    case ACT_TurnFlagOff:flag[arg1]=0;break;
+    case ACT_ToggleFlag:flag[arg1]=!flag[arg1];break;
+    case ACT_TurnRoomFlagOn:room[loc].flag_noun_bits|=(1 << (arg1-1) );
       break; /* Roomflag on */ 
-    case 1093:room[loc].flag_noun_bits&=~(1 << (arg1-1) );break; /* Off */ 
-    case 1094:room[loc].flag_noun_bits^=(1 << (arg1-1) );break; /* Toggle */
-    case 1095: /* if (agt_counter[arg1]==-1)*/
+    case ACT_TurnRoomFlagOff:
+      room[loc].flag_noun_bits&=~(1 << (arg1-1) );break; /* Off */ 
+    case ACT_ToggleRoomFlag:
+      room[loc].flag_noun_bits^=(1 << (arg1-1) );break; /* Toggle */
+    case ACT_TurnCounterOn: /* if (agt_counter[arg1]==-1)*/
       agt_counter[arg1]=1;break;
-    case 1096:agt_counter[arg1]=-1;break;
-    case 1097:agt_var[arg1]=arg2;break;
-    case 1098:agt_var[arg1]+=arg2;break;
-    case 1099:agt_var[arg1]-=arg2;break;
-    case 1100:agt_var[arg1]+=agt_var[arg2];break;
-    case 1101:agt_var[arg1]-=agt_var[arg2];break;
-    case 1102:agt_var[arg1]=get_random(0,arg2);break;
-    case 1103:agt_var[arg1]=dobj_rec->num;break;
-    case 1104:agt_var[arg1]=iobj_rec->num;break;
+    case ACT_TurnCounterOff:agt_counter[arg1]=-1;break;
+    case ACT_SetVariableTo:agt_var[arg1]=arg2;break;
+    case ACT_AddToVariable:agt_var[arg1]+=arg2;break;
+    case ACT_SubtractFromVariable:agt_var[arg1]-=arg2;break;
+    case ACT_AddVariables:agt_var[arg1]+=agt_var[arg2];break;
+    case ACT_SubtractVariables:agt_var[arg1]-=agt_var[arg2];break;
+    case ACT_RandomVariable:agt_var[arg1]=get_random(0,arg2);break;
+    case ACT_NounToVariable:agt_var[arg1]=dobj_rec->num;break;
+    case ACT_ObjectToVariable:agt_var[arg1]=iobj_rec->num;break;
       
       /* The following are v1.8x specific */
-    case 1105:quote(arg1);break;
-    case 1106:add_time(arg1);break;
-    case 1107:add_time(-arg1);break;
-    case 1108:curr_time=(curr_time%100)+100*arg1;break;
-    case 1109:curr_time=(curr_time/100)*100+arg1;break;
-    case 1110:add_time(agt_var[arg1]);break;
-    case 1111:add_time(-agt_var[arg1]);break;
-    case 1112:curr_time=(curr_time%100)+100*agt_var[arg1];break;
-    case 1113:curr_time=(curr_time/100)*100+agt_var[arg1];break;
+    case ACT_Quote:quote(arg1);break;
+    case ACT_TimePlus:add_time(arg1);break;
+    case ACT_TimeMinus:add_time(-arg1);break;
+    case ACT_SetHour:curr_time=(curr_time%100)+100*arg1;break;
+    case ACT_SetMinute:curr_time=(curr_time/100)*100+arg1;break;
+    case ACT_TimePlusVariable:add_time(agt_var[arg1]);break;
+    case ACT_TimeMinusVariable:add_time(-agt_var[arg1]);break;
+    case ACT_SetHourToVariable:
+      curr_time=(curr_time%100)+100*agt_var[arg1];break;
+    case ACT_SetMinutesToVariable:
+      curr_time=(curr_time/100)*100+agt_var[arg1];break;
 
       /* Now for the AGX additions */
-    case 1114:add_time(-arg1);break; /* ME-style SubtractFromTime */
-    case 1115: disambig_score=arg1; break; /* SetDisambigPriority */
-    case 1116:agt_var[arg1]=delta_time;break;
-    case 1117: /* ChangeStatus */
+    case ACT_SubtractFromTime:
+      add_time(-arg1);break; /* ME-style SubtractFromTime */
+    case ACT_SetDisambigPriority: disambig_score=arg1; break;
+    case ACT_SetVariableToDeltaTime:agt_var[arg1]=delta_time;break;
+    case ACT_ChangeStatus:
       statusmode=arg1;
       break;
-    case 1118:
+    case ACT_MultiplyVariable:
       if (!mult_rangecheck(agt_var[arg1],arg2)) break;
       agt_var[arg1]*=arg2;break;
-    case 1119:
+    case ACT_DivideVariable:
       if (arg2==0) {
 	if (!PURE_ERROR)
 	  writeln("GAME ERROR: Division by zero.");
       } else agt_var[arg1]/=arg2;
       break;
-    case 1120:
+    case ACT_ComputeRemainder:
       if (arg2==0) {
 	if (!PURE_ERROR)
 	  writeln("GAME ERROR: Attempt to divide by zero.");
       } else agt_var[arg1]%=arg2;
       break;
-    case 1121:agt_waitkey();break;
-    case 1122:last_he=arg1;break;   /* SetHE */
-    case 1123:last_she=arg1;break;  
-    case 1124:last_it=arg1;break;
-    case 1125:last_they=arg1;break;
-    case 1126:msgout(arg1,0);break;
-    case 1127:
+    case ACT_WaitForKey:agt_waitkey();break;
+    case ACT_SetHE:last_he=arg1;break;
+    case ACT_SetSHE:last_she=arg1;break;  
+    case ACT_SetIT:last_it=arg1;break;
+    case ACT_SetTHEY:last_they=arg1;break;
+    case ACT_PrintMessageNoNL:msgout(arg1,0);break;
+    case ACT_StandardMessage:
       if (!PURE_ERROR)
 	sysmsg(arg1,"GAME ERROR: Standard message not defined.");
       break;
-    case 1128: msgout(arg1,1);break; /* FailMessage */
-    case 1129:  /* StdMessage */
+    case ACT_FailMessage: msgout(arg1,1);break;
+    case ACT_FailStdMessage:  /* StdMessage */
       sysmsg(arg1,"GAME ERROR: Standard message not defined.");
       break;
-    case 1130: msgout(arg2,1);break; /* ErrMessage */
-    case 1131: /* StdErrMessage */
+    case ACT_ErrMessage: msgout(arg2,1);break;
+    case ACT_ErrStdMessage: /* StdErrMessage */
       sysmsg(arg1,"GAME ERROR: Standard message not defined.");
       break;
-    case 1132: /* AND */
+    case ACT_AND:
       break;  /* These don't do anything under normal circumstances */
-    case 1133:  /* SetClass */
+    case ACT_SetClass:
       if (troom(arg1)) room[arg1-first_room].oclass=arg2;
       else if (tnoun(arg1)) noun[arg1-first_noun].oclass=arg2;
       else if (tcreat(arg1)) noun[arg1-first_creat].oclass=arg2;
       break;
-    case 1134: agt_var[arg1]=it_class(arg2); break; /* SetVariableToClass */
+    case ACT_SetVariableToClass: agt_var[arg1]=it_class(arg2); break;
       
       /* Stack commands */
-    case 1135: push_stack(arg1); break;
-    case 1136: agt_var[arg1]=pop_stack(); break;
-    case 1137: case 1138: case 1139: case 1140: case 1141: 
+    case ACT_PushStack: push_stack(arg1); break;
+    case ACT_PopStack: agt_var[arg1]=pop_stack(); break;
+    case ACT_AddStack: case ACT_SubStack: case ACT_MultStack:
+    case ACT_DivStack: case ACT_ModStack:
       op_stack(op-1137); /* +,-,*, /,% * */
       break;
-    case 1142: { /* DupStack */
+    case ACT_DupStack: {
       long n;
       n=pop_stack();
       push_stack(n);
       push_stack(n);
       break;
     }    
-    case 1143: pop_stack();break; /* Discard TOS */
-    case 1144: agt_var[arg1]=agt_number;break; /* SetVariableToInput */
-    case 1145: setattr(arg1,arg2,1); break; /* Set */
-    case 1146: setattr(arg1,arg2,0); break; /* Clear */
-    case 1147: push_stack(getprop(arg1,arg2));break; /* PushProp */
-    case 1148: setprop(arg1,arg2,pop_stack());break; /* PopProp */
+    case ACT_DiscardStack: pop_stack();break; /* Discard TOS */
+    case ACT_SetVariableToInput: agt_var[arg1]=agt_number;break;
+    case ACT_TurnAttrOn: setattr(arg1,arg2,1); break; /* Set */
+    case ACT_TurnAttrOff: setattr(arg1,arg2,0); break; /* Clear */
+    case ACT_PushProp: push_stack(getprop(arg1,arg2));break;
+    case ACT_PopProp: setprop(arg1,arg2,pop_stack());break;
       /* 1149, 1150 handled by run_metacommand */
       /* 1151 is EndDisambig */
       /* 1152 is XRedirect */
-    case 1153: rstrncpy(userstr[arg1-1],userstr[arg2-1],81);break; 
-    case 1154: setcase(userstr[arg1-1],1); break;
-    case 1155: setcase(userstr[arg1-1],0);break;
-    case 1156: op_objflag(1,arg1,arg2);break;
-    case 1157: op_objflag(0,arg1,arg2);break;
-    case 1158: op_objflag(3,arg1,arg2);break;
-    case 1159: push_stack(op_objprop(2,arg1,arg2,0)); break;
-    case 1160: op_objprop(1,arg1,arg2,pop_stack()); break;
-    case 1161: move_in_dir(arg1,arg2); break;
+    case ACT_CopyString: rstrncpy(userstr[arg1-1],userstr[arg2-1],81);break; 
+    case ACT_UpcaseString: setcase(userstr[arg1-1],1); break;
+    case ACT_DowncaseString: setcase(userstr[arg1-1],0);break;
+    case ACT_TurnObjFlagON: op_objflag(1,arg1,arg2);break;
+    case ACT_TurnObjFlagOFF: op_objflag(0,arg1,arg2);break;
+    case ACT_ToggleObjFlag: op_objflag(3,arg1,arg2);break;
+    case ACT_PushObjProp: push_stack(op_objprop(2,arg1,arg2,0)); break;
+    case ACT_PopObjProp: op_objprop(1,arg1,arg2,pop_stack()); break;
+    case ACT_MoveInDirection: move_in_dir(arg1,arg2); break;
     default: 
       writeln("INTERNAL ERROR: Action token not supported.");
       rprintf("Action #%d",op);   
@@ -758,24 +783,26 @@ int exec_instr(op_rec *oprec)
 {
   rbool r;
 
-  if (oprec->op<1000) {
+  if (oprec->op<START_ACT) {
     r=(exec_cond(oprec->op,oprec->arg1,oprec->arg2)!=0); /* Bit tests */
     return (oprec->negate ? r : !r); /* Is it prefixed by NOT? */
   }
   switch(oprec->op)
     {
-    case 1151: /* EndDisambig <num> */
+    case ACT_EndDisambig: /* EndDisambig <num> */
       if (do_disambig) {
 	disambig_score=oprec->arg1;
 	return INSTR_END+META_END_TURN;  /* "End turn" if disambiguating */
       }
       return INSTR_OK;  /* ... otherwise do nothing */
-    case 1062: case 1152: return INSTR_END+META_REDIRECT; /* Redirect */	 	    
-    case WIN_ACT: winflag=1; return INSTR_OK;  /* win game */
-    case (WIN_ACT+1): endflag=1; return INSTR_END+META_END_TURN; /* end game */
-    case (WIN_ACT+2): return INSTR_END+META_NEXT; /* end this command */
-    case (WIN_ACT+3): return INSTR_END+META_END_CMDS; /* end all commands */
-    case (WIN_ACT+4): return INSTR_END+META_END_TURN; /* end turn */
+    case ACT_RedirectTo: case ACT_XRedirect:
+      return INSTR_END+META_REDIRECT; /* Redirect */	 	    
+    case ACT_WinGame: winflag=1; return INSTR_OK;  /* win game */
+    case ACT_EndGame: endflag=1; return INSTR_END+META_END_TURN; /* end game */
+    case ACT_QuitThisCMD: return INSTR_END+META_NEXT; /* end this command */
+    case ACT_QuitAllCMDs:
+      return INSTR_END+META_END_CMDS; /* end all commands */
+    case ACT_DoneWithTurn: return INSTR_END+META_END_TURN; /* end turn */
     default: 
       exec_action(oprec->op,oprec->arg1,oprec->arg2);
       if (oprec->failmsg) return INSTR_END+META_END_TURN;

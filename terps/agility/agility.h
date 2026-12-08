@@ -200,6 +200,10 @@ typedef enum {
 #define END_ACT (WIN_ACT+2)  /* Lowest command-terminating action code */
 #define MAX_ACT (WIN_ACT+4)  /* Highest action code */
 
+/* The tokens by name: COND_AtLocation ... COND_CanGo, ACT_GoToRoom ...
+   ACT_MoveInDirection, ACT_WinGame ... ACT_DoneWithTurn. */
+#include "opcodes.h"
+
 /* Note: the following values are used by Magx internally:
    3000-- Used to mark 'no entry' in the opcode hash table.
    8000-- Used for NEXT

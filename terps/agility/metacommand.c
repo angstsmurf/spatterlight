@@ -210,26 +210,29 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
     return 1;
   }
 
-  if (op<1000) oprec->endor=0; /* Conditional tokens don't end OR block */
+  if (op<START_ACT) oprec->endor=0; /* Conditional tokens don't end OR block */
 
   /* Recall that oprec->disambig is initialized to 0 */
   switch(op) 
     {
-    case 89: case 95: case 96: case 97: 
+    case COND_VariableChance: case COND_Chance: case COND_PromptForYES:
+    case COND_PromptForNO:
       oprec->disambig=1; break; /* YesNo and Chance */
-    case WIN_ACT: case WIN_ACT+1:  
+    case ACT_WinGame: case ACT_EndGame:  
       oprec->disambig=1; break; /* WinGame, EndGame */
 
-    case 1037: case 1038: /* DoSubroutine, Return */
-    case 1062: case 1115: /* RedirectTo, SetDisambigPriority */
-    case 1132:            /* AND */
-    case 1149: case 1150: /* Goto and OnFailGoto */
-    case 1151:            /* EndDisambig */
-    case 1152:            /* XRedirect */
+    case ACT_DoSubroutine: case ACT_Return:
+    case ACT_RedirectTo: case ACT_SetDisambigPriority:
+    case ACT_AND:
+    case ACT_Goto: case ACT_OnFailGoto:
+    case ACT_EndDisambig:
+    case ACT_XRedirect:
       break;   /* Accept default of 0: these tokens don' trigger disambig */
 
-    case 1135: case 1137: case 1138: case 1139: case 1140:
-    case 1141: case 1142: case 1143: case 1147: case 1159:
+    case ACT_PushStack: case ACT_AddStack: case ACT_SubStack:
+    case ACT_MultStack: case ACT_DivStack:
+    case ACT_ModStack: case ACT_DupStack: case ACT_DiscardStack:
+    case ACT_PushProp: case ACT_PushObjProp:
       oprec->endor=0;
       break;  /* Operations that only affect the stack don't 
 		 stop disambiguation, either. They also
@@ -242,7 +245,7 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
       oprec->disambig=(op>=START_ACT && op<WIN_ACT);
     }
 
-  if (op>=1128 && op<=1131)  /* FailMessage group */
+  if (op>=ACT_FailMessage && op<=ACT_ErrStdMessage)  /* FailMessage group */
     oprec->failmsg=1;
 
   leng=oprec->opdata->argnum+1;
@@ -259,7 +262,7 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
     return 1;
   }
 
-  if (op==108) { /* NOT */
+  if (op==COND_NOT) {
     leng=1+decode_instr(oprec,data+1,maxleng-1);
     oprec->negate=!oprec->negate;
     return leng;
@@ -482,7 +485,7 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
     ip+=decode_instr(&currop,command[cnum].data+ip,command[cnum].cmdsize-ip);
 
     /* -------  OR Logic --------------- */
-    if (currop.op==109) { /* OR */
+    if (currop.op==COND_OR) {
       if (!orflag) { /* First OR; set things up */
 	orflag=1;
 	ortrue=0;      
@@ -508,7 +511,7 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
       if (!fail) continue;  /* Skip it; look at next instruction */
       /* ErrMessage and ErrStdMessage: set disambiguation score */
       if (do_disambig) {
-	if (currop.op==1130 || currop.op==1131) {
+	if (currop.op==ACT_ErrMessage || currop.op==ACT_ErrStdMessage) {
 	  if (!decode_args(oip,&currop)) return META_END_TURN;
 	  disambig_score=currop.arg1;
 	  return META_END_TURN;
@@ -529,18 +532,18 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
 
     /* - Finish decoding arguments and print out debugging message - */
     if (!decode_args(oip,&currop)) {
-      if (currop.op<1000) fail=currop.negate ? 0 : 1;
+      if (currop.op<START_ACT) fail=currop.negate ? 0 : 1;
       continue;
       /* return META_END_TURN;*/
     }
 
     /* -------- Commands that need to be handled specially -------------- */
-    if (currop.op==109) {  /* OR */
+    if (currop.op==COND_OR) {
       if (DEBUG_AGT_CMD && !supress_debug) debug_newline(op,0);
       continue; /* OR: skip further processing */
     }
 
-    if (currop.op==1037) {  /* DoSubroutine */
+    if (currop.op==ACT_DoSubroutine) {
       if (!push_subcall(cnum,ip,fail_addr)) {
 	writeln("GAME ERROR: Subroutine stack overflow.");
 	return META_END_TURN;
@@ -550,25 +553,25 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
       return META_SUBCALL;
     }
 
-    if (currop.op==1038) { /* Return */
+    if (currop.op==ACT_Return) {
       restart=1;
       if (DEBUG_AGT_CMD && !supress_debug) debugout("--> Return\n");
       return META_RETURN;
     }
 
-    if (currop.op==1149) { /* Goto */
+    if (currop.op==ACT_Goto) {
       ip=currop.arg1;
       if (DEBUG_AGT_CMD && !supress_debug) debugout("\n");
       continue;
     }
 
-    if (currop.op==1150) { /* OnFailGoto */
+    if (currop.op==ACT_OnFailGoto) {
       fail_addr=currop.arg1;
       if (DEBUG_AGT_CMD && !supress_debug) debugout("\n");
       continue;
     }
 
-    if (currop.op==1152)  /* XRedirect */
+    if (currop.op==ACT_XRedirect)
       *redir_offset=currop.arg1;
 
     /* ---------- Disambiguation Success -------------- */
@@ -1035,8 +1038,10 @@ meta_result scan_metacommand(integer m_actor,int vcode,
 	  /* We are doing disambiguation and reached
 	     an action token */
 	case META_NEXT:break; /* Go onto next metacommand */
-	case META_END_CMDS:rfree(substack); return META_END_CMDS;  /* Done with metacommands */
-	case META_END_TURN:rfree(substack); return META_END_TURN;  /* Done with turn */	  
+	case META_END_CMDS:
+	  rfree(substack); return META_END_CMDS;  /* Done with metacommands */
+	case META_END_TURN:
+	  rfree(substack); return META_END_TURN;  /* Done with turn */	  
 
 
 	  /* -------- REDIRECTION  ------------ */

@@ -2631,6 +2631,7 @@
 		965031CB09F29EE10083E64E /* gamedata.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = gamedata.c; sourceTree = "<group>"; };
 		965031CC09F29EE10083E64E /* GPL */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = GPL; sourceTree = "<group>"; };
 		965031CD09F29EE10083E64E /* interface.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = interface.c; sourceTree = "<group>"; };
+		AC710000000000000000A01B /* opcodes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = opcodes.h; sourceTree = "<group>"; };
 		965031CE09F29EE10083E64E /* interp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = interp.h; sourceTree = "<group>"; };
 		965031CF09F29EE10083E64E /* linux_pict */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; name = linux_pict; path = upstream/linux_pict; sourceTree = "<group>"; };
 		965031D409F29EE10083E64E /* metacommand.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = metacommand.c; sourceTree = "<group>"; };
@@ -5276,6 +5277,7 @@
 				965031C509F29EE10083E64E /* config.h */,
 				965031C909F29EE10083E64E /* exec.h */,
 				965031CE09F29EE10083E64E /* interp.h */,
+				AC710000000000000000A01B /* opcodes.h */,
 				965031BB09F29EE10083E64E /* agil.c */,
 				965031C109F29EE10083E64E /* agtread.c */,
 				AC710000000000000000A001 /* agtifid.c */,

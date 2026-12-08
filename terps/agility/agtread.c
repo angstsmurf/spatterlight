@@ -808,7 +808,7 @@ static void fixcmd(integer *clist,int cnt)
       if (clist[ip]<=MAX_COND)   
 	ip+=cond_def[clist[ip]].argnum;
       else if (clist[ip]<WIN_ACT) {
-	if (clist[ip]==1087 && ip+1<cnt) /* AskQuestion: Adjust top_quest */
+	if (clist[ip]==ACT_AskQuestion && ip+1<cnt) /* AskQuestion: Adjust top_quest */
 	  if (top_quest<clist[ip+1]) top_quest=clist[ip+1];
 	ip+=act_def[clist[ip]-START_ACT].argnum;	  
       }
