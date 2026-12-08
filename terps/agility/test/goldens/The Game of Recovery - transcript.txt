@@ -685,23 +685,21 @@ There is an archway to the north.
 
 > kneel
 [ Chapel                                              Score: 210  Moves: 101 ]
+Cleaning the shack was the hardest work you've done in a long time. You are extremely weary, and you can hardly move.
+
+> kneel
+[ Chapel                                              Score: 210  Moves: 102 ]
+Cleaning the shack was the hardest work you've done in a long time. You are extremely weary, and you can hardly move.
+
+> kneel
+[ Chapel                                              Score: 210  Moves: 103 ]
 You are KNEELing.
 
 > give idol to monk
-[ Chapel                                              Score: 280  Moves: 102 ]
+[ Chapel                                              Score: 280  Moves: 104 ]
 The monk takes the idol from you.  "I can see you have no further need of this," he says.  He reaches into a fold of his robes.  "Take this amulet. It bears a symbol of my calling, and will serve to remind you."
 
 You notice that a new line of words has appeared on the glowing paper.
-
-> sleep
-[ Chapel                                              Score: 280  Moves: 103 ]
-Time passes...
-...and you awaken feeling refreshed.
-
-> sleep
-[ Chapel                                              Score: 280  Moves: 104 ]
-Time passes...
-...and you awaken feeling refreshed.
 
 > sleep
 [ Chapel                                              Score: 280  Moves: 105 ]
@@ -713,13 +711,15 @@ Time passes...
 Time passes...
 ...and you awaken feeling refreshed.
 
-> wait
+> sleep
 [ Chapel                                              Score: 280  Moves: 107 ]
 Time passes...
+...and you awaken feeling refreshed.
 
-> wait
+> sleep
 [ Chapel                                              Score: 280  Moves: 108 ]
 Time passes...
+...and you awaken feeling refreshed.
 
 > wait
 [ Chapel                                              Score: 280  Moves: 109 ]
@@ -739,12 +739,20 @@ Time passes...
 
 > wait
 [ Chapel                                              Score: 280  Moves: 113 ]
+Time passes...
+
+> wait
+[ Chapel                                              Score: 280  Moves: 114 ]
+Time passes...
+
+> wait
+[ Chapel                                              Score: 280  Moves: 115 ]
 Suddenly, you see someone to whom you owe ten silver pieces, shaking his fist.  "Hey!" he shouts.  "I've been looking for you!  I've given you every chance in the world to pay me, and you're not getting away this time! I'll have you thrown in jail!"  The bill collector is very red in the face.
 
 All you have on you is 6 silver pieces, and you need those to buy food at the inn...
 
 > pay collector
-[ Jail Cell                                           Score: 360  Moves: 114 ]
+[ Jail Cell                                           Score: 360  Moves: 116 ]
 You notice that a new line of words has appeared on the glowing paper.
 
 The collector takes your 6 silver coins.  "This isn't enough!" he yells.  "You've caused me enough trouble!  I'm having you arrested! Constable!  Constable!"
@@ -761,25 +769,25 @@ You are in a jail cell, roughly 10' square.  The walls are of thick stone.
    There is a sleeping guard here.
 
 > get stool
-[ Jail Cell                                           Score: 360  Moves: 115 ]
+[ Jail Cell                                           Score: 360  Moves: 117 ]
 As you pull on the stool, one of the legs gives way.  The guard tips over and falls to the floor.  Startled, he wakes up and pulls his sword, waving it madly around the room.  Then he blinks at you.
 
 "Please, don't tell the constable I was asleep!" he says. "I'll do anything you ask!"
 
 > ask guard about collector
-[ Jail Cell                                           Score: 360  Moves: 116 ]
+[ Jail Cell                                           Score: 360  Moves: 118 ]
 "I'll be right back!" says the guard.
 Time passes...
 The guard returns with the bill collector, who is still red-faced. "Make it fast," growls the collector.  "I won't waste time with you!"
 
 > apologize to collector
-[ Jail Cell                                           Score: 450  Moves: 117 ]
+[ Jail Cell                                           Score: 450  Moves: 119 ]
 The bill collector's harsh expression softens. "Well, I suppose you did pay me something," he says.  "If you can make up the difference somehow, I'll get you out of here."
 
 You notice that a new line of words has appeared on the glowing paper.
 
 > give whip to collector
-[ Jail                                                Score: 450  Moves: 118 ]
+[ Jail                                                Score: 450  Moves: 120 ]
 The collector takes the whip and examines it.  "Well, I might be able to sell this," he says.  "It really doesn't even the score, but since you've been so willing, I think I can forgive you."
 
 The collector smiles at you and departs.
@@ -793,26 +801,26 @@ The only opening is a narrow doorway to the south.
    A stern constable is standing here.
 
 > get gem
-[ Jail                                                Score: 450  Moves: 119 ]
+[ Jail                                                Score: 450  Moves: 121 ]
 You pick up the white gem.
 
 > put gem in crown
-[ Jail                                                Score: 450  Moves: 120 ]
+[ Jail                                                Score: 450  Moves: 122 ]
 You PUT the GEM in the CROWN.
 
 > s
-[ Village                                             Score: 450  Moves: 121 ]
+[ Village                                             Score: 450  Moves: 123 ]
 A cobbled road leads both east and west here.
    The village jail stands on the north side of the road.
 
 > e
-[ Village                                             Score: 450  Moves: 122 ]
+[ Village                                             Score: 450  Moves: 124 ]
 A cobbled road leads both east and west here.
    There is a rustic inn to the south.
    There is a stone chapel on the north side of the road.
 
 > s
-[ Inn and Tavern                                      Score: 450  Moves: 123 ]
+[ Inn and Tavern                                      Score: 450  Moves: 125 ]
 This is the dark, shadowy main room of a typical country inn.
 The plaster walls are supported by beams of roughly-finished dark wood.
 The smell of ale pervades the place, and sawdust covers the floor.
@@ -823,7 +831,7 @@ The smell of ale pervades the place, and sawdust covers the floor.
    A stout innkeeper is here.
 
 > give crown to prince
-[ Inn and Tavern                                      Score: 550  Moves: 124 ]
+[ Inn and Tavern                                      Score: 550  Moves: 126 ]
 The Prince places the crown on his head.  "Now I am ready to go and fight for my kingdom," he announces.  "For returning my royal jewels to me, I hereby make you my Knight."  He reaches into his pocket and gives you a medallion.
 
 "As long as you wear this medallion, you will be my personal guard, and will share in my fortunes.  You must never leave my side!"
@@ -831,7 +839,7 @@ The Prince places the crown on his head.  "Now I am ready to go and fight for my
 You notice that a new line of words has appeared on the glowing paper.
 
 > meditate
-[ Inn and Tavern                                      Score: 660  Moves: 125 ]
+[ Inn and Tavern                                      Score: 660  Moves: 127 ]
 "I am going to war for my lost kingdom," announces the prince.  "Now that you are my knight, I command you to follow me on this noble quest!"
 
 A quiet feeling steals over you.  The noise of the room seems to vanish. New strength of spirit grows within you.  An answer comes -- you must rid yourself of the prince, for someone else is in dire need of your help.
@@ -839,13 +847,13 @@ A quiet feeling steals over you.  The noise of the room seems to vanish. New str
 You notice that a new line of words has appeared on the glowing paper.
 
 > give medallion to prince
-[ Inn and Tavern                                      Score: 660  Moves: 126 ]
+[ Inn and Tavern                                      Score: 660  Moves: 128 ]
 A faint cry for help echoes from across the lake. "Please," pleads the prince.  "You must come."
 
 "What!" cries the Prince.  "You would refuse to be my knight?  Away with you, then!  I'll rescue my kingdom myself!"  With that, he snatches the medallion away from you and strides off toward the west.
 
 > n
-[ Village                                             Score: 660  Moves: 127 ]
+[ Village                                             Score: 660  Moves: 129 ]
 A faint cry for help echoes from across the lake.
 
 A cobbled road leads both east and west here.
@@ -853,7 +861,7 @@ A cobbled road leads both east and west here.
    There is a stone chapel on the north side of the road.
 
 > e
-[ Dock                                                Score: 660  Moves: 128 ]
+[ Dock                                                Score: 660  Moves: 130 ]
 A faint cry for help echoes from across the lake.
 
 An ancient boat landing slopes down to the lake at this place.
@@ -865,7 +873,7 @@ A cobbled road leads west.  In the distance you can see a high mountain.
          You see a silent stranger here.
 
 > enter boat
-[ Boat                                                Score: 660  Moves: 129 ]
+[ Boat                                                Score: 660  Moves: 131 ]
 A faint cry for help echoes from across the lake. You are now sitting in the boat.
 
 The small boat you are in bobs up and down on the waves of the lake.
@@ -874,15 +882,15 @@ The small boat you are in bobs up and down on the waves of the lake.
       There are two oars here. A rudder is attached to the back of the boat. You see a silent stranger here.
 
 > drop all
-[ Boat                                                Score: 660  Moves: 130 ]
+[ Boat                                                Score: 660  Moves: 132 ]
 A faint cry for help echoes from across the lake. Everything you are carrying falls into the boat.
 
 > get oars
-[ Boat                                                Score: 660  Moves: 131 ]
+[ Boat                                                Score: 660  Moves: 133 ]
 A faint cry for help echoes from across the lake. You pick up the wooden oars.
 
 > row boat
-[ Rough Water                                         Score: 660  Moves: 132 ]
+[ Rough Water                                         Score: 660  Moves: 134 ]
 A faint cry for help echoes from across the lake.
 
 The wind blows fiercely across the lake at this point, and huge swells of water threaten to overturn your boat.
@@ -900,7 +908,7 @@ The wind blows fiercely across the lake at this point, and huge swells of water 
          You see a silent stranger here.
 
 > row boat
-[ Island                                              Score: 660  Moves: 133 ]
+[ Island                                              Score: 660  Moves: 135 ]
 A faint cry for help echoes from across the lake.
 
 Fear chills your heart as you pass by this place.  Rotting trees lean over the water.  Vines hang down from the branches, scratching you as your boat passes below them.  An unnameable stench irritates your nostrils.
@@ -918,7 +926,7 @@ Fear chills your heart as you pass by this place.  Rotting trees lean over the w
          You see a silent stranger here.
 
 > row boat
-[ Whirlpool                                           Score: 660  Moves: 134 ]
+[ Whirlpool                                           Score: 660  Moves: 136 ]
 A faint cry for help echoes from across the lake.
 
 A sudden cross-current has pushed the boat into the outer edge of a fast-spinning whirlpool!  Deadly-looking spires of rock loom at the center.
@@ -937,7 +945,7 @@ A sudden cross-current has pushed the boat into the outer edge of a fast-spinnin
    There is a violently-spinning whirlpool here!
 
 > row boat
-[ Shore of Misty Lake                                 Score: 660  Moves: 135 ]
+[ Shore of Misty Lake                                 Score: 660  Moves: 137 ]
 A faint cry for help echoes from across the lake.
 
 You are on the shore of a misty lake, on a small beach.
@@ -956,27 +964,27 @@ You are on the shore of a misty lake, on a small beach.
    There is a dark wall of fog to the south here.
 
 > get paper
-[ Shore of Misty Lake                                 Score: 660  Moves: 136 ]
-You hear a cry for help from within the wall of darkness to the south. You pick up the glowing paper.
+[ Shore of Misty Lake                                 Score: 660  Moves: 138 ]
+You pick up the glowing paper.
 
 > exit boat
-[ Shore of Misty Lake                                 Score: 660  Moves: 137 ]
+[ Shore of Misty Lake                                 Score: 660  Moves: 139 ]
 You hear a cry for help from within the wall of darkness to the south. You are now standing on dry land.
 
 > s
-[ Darkness                                            Score: 550  Moves: 138 ]
+[ Darkness                                            Score: 550  Moves: 140 ]
 You hear a cry for help from within the wall of darkness to the south.
 
 A howling wind blows sleet and rain against you.  All is dark here.
    A forlorn person sits weeping here.
 
 > look
-[ Darkness                                            Score: 550  Moves: 139 ]
+[ Darkness                                            Score: 550  Moves: 141 ]
 A howling wind blows sleet and rain against you.  All is dark here.
    A forlorn person sits weeping here.
 
 > lead person
-[ Shore of Misty Lake                                 Score: 660  Moves: 140 ]
+[ Shore of Misty Lake                                 Score: 660  Moves: 142 ]
 The person stumbles along beside you.
 Soon, both of you arrive on the beach, where the boat is.
 
@@ -996,13 +1004,13 @@ You are on the shore of a misty lake, on a small beach.
    A forlorn person sits weeping here.
 
 > give oars to person
-[ Shore of Misty Lake                                 Score: 660  Moves: 141 ]
+[ Shore of Misty Lake                                 Score: 660  Moves: 143 ]
 The person takes the oars, examines them, puts them in the boat, then climbs into the boat and sits there squinting at you.  "I've never rowed a boat before -- will you help me?"
 
 You notice that a new line of words has appeared on the glowing paper.
 
 > enter boat
-[ Boat                                                Score: 660  Moves: 142 ]
+[ Boat                                                Score: 660  Moves: 144 ]
 You are now sitting in the boat.
 
 The small boat you are in bobs up and down on the waves of the lake.
@@ -1020,7 +1028,7 @@ The small boat you are in bobs up and down on the waves of the lake.
       You see a silent stranger here.
 
 > help person
-[ Island                                              Score: 660  Moves: 143 ]
+[ Island                                              Score: 660  Moves: 145 ]
 The person strains at the oars, constantly looking this way and that in a frightened manner.  The boat wobbles through the waves.
 
 Fear chills your heart as you pass by this place.  Rotting trees lean over the water.  Vines hang down from the branches, scratching you as your boat passes below them.  An unnameable stench irritates your nostrils.
@@ -1039,7 +1047,7 @@ Fear chills your heart as you pass by this place.  Rotting trees lean over the w
          You see a silent stranger here.
 
 > help person
-[ Rough Water                                         Score: 660  Moves: 144 ]
+[ Rough Water                                         Score: 660  Moves: 146 ]
 The person strains at the oars, constantly looking this way and that in a frightened manner.  The boat wobbles through the waves.
 
 The wind blows fiercely across the lake at this point, and huge swells of water threaten to overturn your boat.
@@ -1058,7 +1066,7 @@ The wind blows fiercely across the lake at this point, and huge swells of water 
          You see a silent stranger here.
 
 > help person
-[ Mass of Reeds                                       Score: 660  Moves: 145 ]
+[ Mass of Reeds                                       Score: 660  Moves: 147 ]
 The person strains at the oars, constantly looking this way and that in a frightened manner.  The boat wobbles through the waves.
 
 Thick growths of reeds surround you here, rising high above your head.
@@ -1076,7 +1084,7 @@ Thick growths of reeds surround you here, rising high above your head.
       You see a silent stranger here.
 
 > help person
-[ Whirlpool                                           Score: 660  Moves: 146 ]
+[ Whirlpool                                           Score: 660  Moves: 148 ]
 The person strains at the oars, constantly looking this way and that in a frightened manner.  The boat wobbles through the waves.
 
 A sudden cross-current has pushed the boat into the outer edge of a fast-spinning whirlpool!  Deadly-looking spires of rock loom at the center.
@@ -1096,7 +1104,7 @@ A sudden cross-current has pushed the boat into the outer edge of a fast-spinnin
    There is a violently-spinning whirlpool here!
 
 > help person
-[ Dock                                                Score: 660  Moves: 147 ]
+[ Dock                                                Score: 660  Moves: 149 ]
 The person strains at the oars, constantly looking this way and that in a frightened manner.  The boat wobbles through the waves.
 
 Despite the wild rowing of the person holding the oars, you have arrived at safe harbor.
@@ -1118,65 +1126,65 @@ A cobbled road leads west.  In the distance you can see a high mountain.
       You see a silent stranger here.
 
 > get all
-[ Dock                                                Score: 660  Moves: 148 ]
+[ Dock                                                Score: 660  Moves: 150 ]
 You pick up the wooden rowboat.
 
 > exit boat
-[ Dock                                                Score: 660  Moves: 149 ]
+[ Dock                                                Score: 660  Moves: 151 ]
 You are now standing on dry land.
 
 > w
-[ Village                                             Score: 660  Moves: 150 ]
+[ Village                                             Score: 660  Moves: 152 ]
 A cobbled road leads both east and west here.
    There is a rustic inn to the south.
    There is a stone chapel on the north side of the road.
 
 > w
-[ Village                                             Score: 660  Moves: 151 ]
+[ Village                                             Score: 660  Moves: 153 ]
 A cobbled road leads both east and west here.
    The village jail stands on the north side of the road.
 
 > w
-[ Village                                             Score: 660  Moves: 152 ]
+[ Village                                             Score: 660  Moves: 154 ]
 A cobbled road leads both east and west here.
 A narrow, grassy path leads south.
    There is a trading post to the north.
 
 > w
-[ Dark Forest                                         Score: 660  Moves: 153 ]
+[ Dark Forest                                         Score: 660  Moves: 155 ]
 All is silent in this gloomy place.
 Paths lead off in all directions through the tall pine trees and undergrowth.
 
 > w
-[ Mountain                                            Score: 660  Moves: 154 ]
+[ Mountain                                            Score: 660  Moves: 156 ]
 Rising before you is a tall and craggy mountain of granite.
    There is a granite mountain here.
 
 > climb mountain
-[ Mountain                                            Score: 660  Moves: 155 ]
+[ Mountain                                            Score: 660  Moves: 157 ]
 The mountainside is steep and craggy.
 Small rocks tumble down the slope as you climb.
 
 > climb mountain
-[ Mountain                                            Score: 660  Moves: 156 ]
+[ Mountain                                            Score: 660  Moves: 158 ]
 The mountain gets steeper and rockier here, very treacherous footing.
 
 > climb mountain
-[ Mountain                                            Score: 660  Moves: 157 ]
+[ Mountain                                            Score: 660  Moves: 159 ]
 The mountain is nearly impossible to climb here. You could fall to your death at any moment.
 
 > climb mountain
-[ Top of Mountain                                     Score: 660  Moves: 158 ]
+[ Top of Mountain                                     Score: 660  Moves: 160 ]
 Here, on the mountain peak, you would be able to see the entire countryside if not for the thick mist that surrounds you. Snow and ice cover the rocks here -- it is very slippery.
 
 > w
-[ Mountain Pass                                       Score: 780  Moves: 159 ]
+[ Mountain Pass                                       Score: 780  Moves: 161 ]
 This is a narrow mountain pass, leading to a valley west of the mountain.
 It is very cold and windy here.
    There is a golden mirror here.
 
 > w
-[ Road                                                Score: 660  Moves: 160 ]
+[ Road                                                Score: 660  Moves: 162 ]
 You are trudging along a dirt road that runs east and west.
 
 The road before you leads up into the green hills, where the sun shines on wildflowers.  Beyond the hills, you can see blue mountains.  White, fluffy clouds move across the bright blue sky, but there are also some rain clouds in the distance.  Birds sing in the nearby trees; butterflies skip through the sweet, warm air.  You see people from all walks of life on the road ahead of you, waving.

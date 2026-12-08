@@ -1236,7 +1236,15 @@ void sort_cmd(void)
   }
 
 #ifdef SORT_META
-  rsort();
+  /* Classic AGT (1.0 through 1.83) leaves the commands in file order:
+     each verb is scanned from its first to its last command, and ANY
+     commands in that range run there too (AGT 1.7 PERFORM_Special_CMDS;
+     confirmed against the 1.35 RUN.EXE with a test game). Pyramids of
+     Mars depends on it: "pull lever" opens the TARDIS doors, then an ANY
+     command between the lever commands opens the passage and ends the
+     turn before the next lever command can close them again. */
+  if (aver>=AGT15)
+    rsort();
 #endif
 
   if (no_auxsyn) return; /* Used by agt2agx */

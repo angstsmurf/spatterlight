@@ -101,6 +101,8 @@ e
 e
 n
 kneel
+kneel
+kneel
 give idol to monk
 sleep
 sleep

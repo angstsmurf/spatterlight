@@ -630,6 +630,8 @@ the distance.
 
 > u
 [ Eclipse's Perch                                      Score: 210  Moves: 81 ]
+Dragonet pauses for a moment to scratch an itch behind her ear.
+
 A glistening black and gold dragonness is perched atop the
 chocolate tower, calmly eating pieces off of it.  The tower is
 necessarily very wide and quite solid.  It's also very high.
@@ -640,18 +642,16 @@ see a forest of brightly colored trees.
 
 > tell eclipse
 [ Eclipse's Perch                                      Score: 210  Moves: 82 ]
-Dragonet pauses for a moment to scratch an itch behind her ear.
-
 You greet Eclipse, and she smiles at you and says hello, notes your companion and spends a few more minutes in casual conversation with you.
 
 > ask eclipse about dragonet
 [ Eclipse's Perch                                      Score: 214  Moves: 83 ]
+With a mischevious sparkle in her eyes, the Dragonet crouches, wriggles, and pounces on your toes!
+
 Eclipse gently runs a hand over the dragonet, who purrrs happily and looks up at her.  Nodding her head to you, Eclipse says, "Take good care of your companion here; she has chosen you as her caretaker.  If she demonstrates the intelligence and courage befitting a dragon, she will be given a proper name at the next Council Meeting.  Then she will be accepted in draconic society as an individual, not just a baby."
 
 > ask eclipse about scale
 [ Eclipse's Perch                                      Score: 216  Moves: 84 ]
-With a mischevious sparkle in her eyes, the Dragonet crouches, wriggles, and pounces on your toes!
-
 Eclipse holds out her hand, and you place the black and gold scale in it.  She examines it, and smiles at you. "Yes, that is one of mine.  Keep it with you, and I will always be able to find you."
 
 > ask eclipse about kokoleka
@@ -679,6 +679,8 @@ I don't understand 'yes' as a verb.
 
 > d
 [ Chocolate Tower                                      Score: 166  Moves: 87 ]
+With a mischevious sparkle in her eyes, the Dragonet crouches, wriggles, and pounces on your toes!
+
 A HUGE tower of chocolate rises before you.  A large shape is
 perched atop it.  Thick walls of chocolate prevent passage in
 any direction other than South.  Beyond the walls to your
@@ -689,7 +691,7 @@ the distance.
 
 > s
 [ Chocolate Land!                                      Score: 166  Moves: 88 ]
-With a mischevious sparkle in her eyes, the Dragonet crouches, wriggles, and pounces on your toes!
+The Dragonet whistles a cheerful tune to herself.
 
 What a wonderous place!  Everything here seems to be
 constructed entirely of chocolate.  There are chocolate stones
@@ -704,8 +706,6 @@ Solid chocolate cliff faces rise to the East.
 
 > drop stick
 [ Chocolate Land!                                      Score: 166  Moves: 89 ]
-The Dragonet whistles a cheerful tune to herself.
-
 You drop the stick.
 
 > s
@@ -736,6 +736,8 @@ near here.
 
 > s
 [ Shore of Turquoise Cove                              Score: 166  Moves: 93 ]
+Dragonet notices her tail twitching, and begins to chase it, running faster and faster until..oops! She gets dizzy and falls on her face.  She murrs quietly and looks up at you rather sheepishly before picking herself up and attempting to be dignified.
+
 To the south stretches the beautiful Turquoise Cove.  It swirls
 brilliant blue and green, irridescent and amorphous.  The water
 is sparkly, and tingles quite pleasantly to the touch - it's
@@ -745,8 +747,6 @@ silver sand-like dust.
 
 > s
 [ In Turquoise Cove                                    Score: 166  Moves: 94 ]
-Dragonet notices her tail twitching, and begins to chase it, running faster and faster until..oops! She gets dizzy and falls on her face.  She murrs quietly and looks up at you rather sheepishly before picking herself up and attempting to be dignified.
-
 The waters of Turquoise Cove swirl around you. A few little
 fish dart through the water, but they are too quick to catch.
 To the North is the silvery shore.  Open water stretches out in
@@ -781,14 +781,14 @@ You try to take a piece of an especially sturdy vine, but you just can't do it! 
 
 > n
 [ In Turquoise Cove                                    Score: 166  Moves: 99 ]
+Dragonet pauses for a moment to scratch an itch behind her ear.
+
 The waters of Turquoise Cove swirl around you.  To the South
 you see the shore.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
 > n
 [ In Turquoise Cove                                   Score: 166  Moves: 100 ]
-Dragonet pauses for a moment to scratch an itch behind her ear.
-
 The waters of Turquoise Cove swirl around you.  Open water
 stretches out in all directions.
    A cute, inquisitive baby dragon gazes intelligently at you.
@@ -803,6 +803,8 @@ all other directions.
 
 > n
 [ Shore of Turquoise Cove                             Score: 166  Moves: 102 ]
+With a mischevious sparkle in her eyes, the Dragonet crouches, wriggles, and pounces on your toes!
+
 To the south stretches the beautiful Turquoise Cove.  It swirls
 brilliant blue and green, irridescent and amorphous.  The water
 is sparkly, and tingles quite pleasantly to the touch - it's
@@ -812,7 +814,7 @@ silver sand-like dust.
 
 > n
 [ Open Clouds                                         Score: 166  Moves: 103 ]
-With a mischevious sparkle in her eyes, the Dragonet crouches, wriggles, and pounces on your toes!
+The Dragonet whistles a cheerful tune to herself.
 
 The ground here is spongy and bouncy.  It looks like a fluffy cloud.
 The sky stretches overhead, and seems especially bright and
@@ -821,7 +823,7 @@ near here.
 
 > n
 [ Southern End of Rainbow Bridge                      Score: 166  Moves: 104 ]
-The Dragonet whistles a cheerful tune to herself.
+Dragonet nestles lovingly against you, blinking her large lavender eyes.
 
 You are at the southern end of the great Rainbow Bridge.  The
 bridge stretches far into the distance, and beyond, on another
@@ -833,8 +835,6 @@ of the cave you entered in.
 
 > n
 [ On Rainbow Bridge                                   Score: 166  Moves: 105 ]
-Dragonet nestles lovingly against you, blinking her large lavender eyes.
-
 You are on the beautiful rainbow bridge with your draconic
 companion.  It shines brightly and strongly beneath you, but
 don't look down!  Below you can see thin clouds for miles and miles,
@@ -844,6 +844,8 @@ you see - and smell! - something sweet and chocolatey.
 
 > n
 [ Chocolate Land!                                     Score: 166  Moves: 106 ]
+The Dragonet whistles a cheerful tune to herself.
+
 What a wonderous place!  Everything here seems to be
 constructed entirely of chocolate.  There are chocolate stones
 and chocolate trees, chocolate flowers... thick chocolate,
@@ -857,8 +859,6 @@ Solid chocolate cliff faces rise to the East.
 
 > n
 [ Chocolate Tower                                     Score: 166  Moves: 107 ]
-The Dragonet whistles a cheerful tune to herself.
-
 A HUGE tower of chocolate rises before you.  A large shape is
 perched atop it.  Thick walls of chocolate prevent passage in
 any direction other than South.  Beyond the walls to your
@@ -869,6 +869,8 @@ the distance.
 
 > u
 [ Eclipse's Perch                                     Score: 216  Moves: 108 ]
+Dragonet pauses for a moment to scratch an itch behind her ear.
+
 A glistening black and gold dragonness is perched atop the
 chocolate tower, calmly eating pieces off of it.  The tower is
 necessarily very wide and quite solid.  It's also very high.
@@ -879,6 +881,8 @@ see a forest of brightly colored trees.
 
 > ride eclipse
 [ Glass Forest Clearing                               Score: 181  Moves: 109 ]
+The Dragonet stretches, cat-like, her delicate blue scales prickling up and reflecting the light.  You pause for a moment to admire her, murmuring, "Awwww, how kyooooot.."
+
 You pull yourself onto Eclipse's back.  Your companions climb on with you.  Eclipse turns her head to make sure everyone is safely onboard, indicates that you should hang on tightly and stay out of the way of her wings, and with a graceful leap and a rush of air....you're flying.
 
 Eclipse soars through the clouds, diving and curving as you and your companions squeal with delight.  The set of clouds with the forest you had seen from the top of the tower gets nearer and nearer, and all too soon, you reach it, and Eclipse drops to the ground in a clearing.
@@ -893,7 +897,7 @@ passageway in all directions save North.
 
 > inventory
 [ Glass Forest Clearing                               Score: 181  Moves: 110 ]
-Dragonet pauses for a moment to scratch an itch behind her ear.
+Dragonet notices her tail twitching, and begins to chase it, running faster and faster until..oops! She gets dizzy and falls on her face.  She murrs quietly and looks up at you rather sheepishly before picking herself up and attempting to be dignified.
 
 You're carrying:
    soda can
@@ -908,8 +912,6 @@ You're carrying:
 
 > n
 [ Glass Forest                                        Score: 181  Moves: 111 ]
-The Dragonet stretches, cat-like, her delicate blue scales prickling up and reflecting the light.  You pause for a moment to admire her, murmuring, "Awwww, how kyooooot.."
-
 You are in a forest filled with trees of colored glass.  A very
 large fallen tree prevents passage to the West, beyond it you
 see vague glimmers of movement.  What seems to be a pool lies
@@ -919,8 +921,6 @@ to the East, and to the North is a big purple tree.
 
 > e
 [ The Moon Pool                                       Score: 181  Moves: 112 ]
-Dragonet notices her tail twitching, and begins to chase it, running faster and faster until..oops! She gets dizzy and falls on her face.  She murrs quietly and looks up at you rather sheepishly before picking herself up and attempting to be dignified.
-
 Lying peacefully between the glass trees is The Moon Pool,
 perfectly still waters reflecting the sky.  To the east bubbles
 the tiny spring that feeds the Moon Pool.  Grey, rounded
@@ -943,25 +943,27 @@ of the cloud-"island".
 
 > n
 [ Green Plant                                         Score: 181  Moves: 115 ]
+Dragonet notices her tail twitching, and begins to chase it, running faster and faster until..oops! She gets dizzy and falls on her face.  She murrs quietly and looks up at you rather sheepishly before picking herself up and attempting to be dignified.
+
 There is a big, green plant growing in the center of this
 field.  The volcano blocks passage to the North.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
 > put bubble on plant
 [ Green Plant                                         Score: 196  Moves: 116 ]
+Dragonet pauses for a moment to scratch an itch behind her ear.
+
 You set the round cove bubble in the curve of the plant's empty leaves.  Suddenly, the plant begins to glow, and the bubble solidifies, becoming a purple flowerbud.
 
 > w
 [ Field of flowers                                    Score: 196  Moves: 117 ]
-Dragonet notices her tail twitching, and begins to chase it, running faster and faster until..oops! She gets dizzy and falls on her face.  She murrs quietly and looks up at you rather sheepishly before picking herself up and attempting to be dignified.
+Dragonet pauses for a moment to scratch an itch behind her ear.
 
 This is a field of lovely flowers
    There are some pretty flowers here. A cute, inquisitive baby dragon gazes intelligently at you. A small, fire-breathing dragonfly flitters between the flowers.
 
 > w
 [ Great Glass Tree                                    Score: 196  Moves: 118 ]
-Dragonet pauses for a moment to scratch an itch behind her ear.
-
 A great purple glass tree grows here.  It is far bigger than
 any other tree you have ever seen, and dominates the area.
    High up in the purple tree sits a leafy little nest.
@@ -969,8 +971,6 @@ any other tree you have ever seen, and dominates the area.
 
 > n
 [ Volcano, Southside                                  Score: 196  Moves: 119 ]
-Dragonet pauses for a moment to scratch an itch behind her ear.
-
 This is the southside of Mauna'ula, the great volcano.
 There is a small passage along the side of the volcano, between
 high rock formations, leading Northwest.
@@ -1045,14 +1045,14 @@ glass tunnel.
 
 > give storybook to bookwyrm
 [ Mauna'ula Library                                   Score: 211  Moves: 127 ]
+The Dragonet stretches, cat-like, her delicate blue scales prickling up and reflecting the light.  You pause for a moment to admire her, murmuring, "Awwww, how kyooooot.."
+
 Bookwyrm takes the storybook with obvious delight, quickly flipping through it and looking over the various stories and wonderful illustrations.  He thanks you, and digs around for something to give you in return...finding something of interest, he ahs, and holds it out to you.
 
 "This book is a human one, and not terribly old, I've got an extra copy for the Library around here somewhere, so you may have this one.  My colleagues and I couldn't make heads or tails of it..."
 
 > sw
 [ Glass Tunnel                                        Score: 211  Moves: 128 ]
-The Dragonet stretches, cat-like, her delicate blue scales prickling up and reflecting the light.  You pause for a moment to admire her, murmuring, "Awwww, how kyooooot.."
-
 This is a long, rounded tunnel, composed of a glass like
 material - you assume it was created by lavaflow from the
 volcano.  It is smooth and slippery, and in the dim lighting
@@ -1088,6 +1088,8 @@ high rock formations, leading Northwest.
 
 > s
 [ Great Glass Tree                                    Score: 211  Moves: 132 ]
+Dragonet nestles lovingly against you, blinking her large lavender eyes.
+
 A great purple glass tree grows here.  It is far bigger than
 any other tree you have ever seen, and dominates the area.
    High up in the purple tree sits a leafy little nest.
@@ -1099,12 +1101,12 @@ Time passes...
 
 > wait
 [ Great Glass Tree                                    Score: 211  Moves: 134 ]
-Dragonet nestles lovingly against you, blinking her large lavender eyes.
-
 Time passes...
 
 > wait
 [ Great Glass Tree                                    Score: 211  Moves: 135 ]
+Dragonet nestles lovingly against you, blinking her large lavender eyes.
+
 Time passes...
 
 > wait
@@ -1113,8 +1115,6 @@ Time passes...
 
 > wait
 [ Great Glass Tree                                    Score: 211  Moves: 137 ]
-Dragonet nestles lovingly against you, blinking her large lavender eyes.
-
 Time passes...
 
 > wait
@@ -1131,6 +1131,8 @@ Time passes...
 
 > wait
 [ Great Glass Tree                                    Score: 211  Moves: 141 ]
+The Dragonet whistles a cheerful tune to herself.
+
 Time passes...
 
 > wait
@@ -1139,7 +1141,7 @@ Time passes...
 
 > wait
 [ Great Glass Tree                                    Score: 211  Moves: 143 ]
-The Dragonet whistles a cheerful tune to herself.
+Dragonet nestles lovingly against you, blinking her large lavender eyes.
 
 Time passes...
 
@@ -1149,8 +1151,6 @@ Time passes...
 
 > wait
 [ Great Glass Tree                                    Score: 211  Moves: 145 ]
-Dragonet nestles lovingly against you, blinking her large lavender eyes.
-
 Time passes...
 
 > wait
@@ -1218,6 +1218,8 @@ You pick up the scarlet's pendant.
 
 > n
 [ Volcano, Southside                                  Score: 231  Moves: 159 ]
+Dragonet notices her tail twitching, and begins to chase it, running faster and faster until..oops! She gets dizzy and falls on her face.  She murrs quietly and looks up at you rather sheepishly before picking herself up and attempting to be dignified.
+
 This is the southside of Mauna'ula, the great volcano.
 There is a small passage along the side of the volcano, between
 high rock formations, leading Northwest.
@@ -1233,8 +1235,6 @@ before you.  The biggest is to the North.
 
 > n
 [ Mauna'ula Caverns - Statue                          Score: 231  Moves: 161 ]
-Dragonet notices her tail twitching, and begins to chase it, running faster and faster until..oops! She gets dizzy and falls on her face.  She murrs quietly and looks up at you rather sheepishly before picking herself up and attempting to be dignified.
-
 You are standing in the entry way to the Mauna'ula Caverns.
 This room is very dimly lit.  It is dominated by a large stone
 statue, in the shape of a giant lizard.  To the South is the
@@ -1245,6 +1245,8 @@ passageway.  Warm air drifts in from an opening to the Northwest.
 
 > nw
 [ Tiamat's Altar                                      Score: 231  Moves: 162 ]
+Dragonet nestles lovingly against you, blinking her large lavender eyes.
+
 Hot, glowing lava bubbles at the bottom of deep pits and
 trenches around the edges of the room.  The center is solid,
 and is dominated by a beautifully wrought construct - it looks
@@ -1256,7 +1258,7 @@ like an altar.
 You set the beautiful pendant on the altar, as an offering to Tiamat.  It is consumed by purple flames, and a deep, feminine voice whispers inside your head: "Thank you, Tyrk.  I will not forget."
 
 > ask eclipse about council
-Dragonet nestles lovingly against you, blinking her large lavender eyes.
+The Dragonet stretches, cat-like, her delicate blue scales prickling up and reflecting the light.  You pause for a moment to admire her, murmuring, "Awwww, how kyooooot.."
 
 Eclipse gazes at you for a moment, looking as if a childhood dream has been abruptly and painfully shattered.  She sighs softly, and turns away.  You begin to wonder if you made the wrong choice, but before you can say anything, you find yourself losing consciousness...
 

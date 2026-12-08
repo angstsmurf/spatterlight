@@ -1,18 +1,30 @@
 # Full route, wins with 100/100 (escalator fuelled via FILL ESCALATOR -> PUT GASOLINE IN ESCALATOR redirect)
-
+# Re-derived for pre-1.5 file-order command scan: waits re-timed around the Gizzard spells and smoke-room bounces.
 
 get lamp
 light lamp
 s
 s
+z
+z
+z
+z
+z
 s
 z
 z
 z
 z
 z
+s
+s
 z
 z
+z
+z
+z
+s
+sw
 z
 z
 z
@@ -20,35 +32,26 @@ z
 z
 sw
 se
-z
-z
-z
-z
-z
-z
 in
 get match
-z
 get can
-z
-z
-z
-z
 out
 n
 sw
 w
 n
+z
+n
 put gasoline in can
 n
+z
+n
 w
 n
 n
 s
 s
 w
-z
-z
 z
 e
 n
@@ -62,34 +65,24 @@ wear boots
 out
 sw
 n
-n
-n
-w
-n
-w
-n
-sw
-n
-se
-n
 get dynamite
 ne
 n
+n
+n
 w
 n
-nw
-n
 sw
+n
+n
 n
 ne
 n
-sw
+ne
 n
-nw
+ne
 n
-w
-n
-sw
+s
 n
 n
 n
@@ -111,7 +104,27 @@ se
 n
 ne
 n
+se
+n
+se
+n
 ne
+n
+ne
+n
+se
+n
+n
+n
+se
+n
+se
+n
+s
+n
+n
+n
+w
 n
 cajun food
 e

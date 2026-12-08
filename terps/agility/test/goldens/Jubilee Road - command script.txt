@@ -70,7 +70,9 @@ unlock door with six's key
 open door
 go door
 w
+z
 w
+z
 z
 z
 z
@@ -246,20 +248,6 @@ e
 e
 e
 e
-z
-z
-z
-z
-z
-z
-z
-z
-z
-z
-z
-z
-z
-z
 z
 z
 z

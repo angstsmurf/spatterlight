@@ -1071,8 +1071,13 @@ static parse_rec *parse_a_noun(void)
        nlist=add_rec(nlist,-ext_code[weverybody],0,D_INTERN);
 
      /* Next look for number word matches */
+     /* A number that is also an object's name or synonym names that
+        object, even out of sight: MDThief's mystery object has the
+        synonym 2471, and AGT 1.5's RUNF answers "get 2471" with "There
+        isn't any object here." (the object record carries the number
+        too, for commands that want it) */
      numval=strtol(in_text[oip],&errptr,10); /* Is it a number? */
-     if (*errptr==0)  /* Yes */
+     if (*errptr==0 && nlist[0].info==D_END)  /* Yes */
        nlist=add_rec(nlist,-input[oip],numval,D_NUM);     
 
      /* Next handle the flag nouns and global nouns */

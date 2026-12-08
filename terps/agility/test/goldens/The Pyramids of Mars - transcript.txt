@@ -635,6 +635,8 @@ You pick up the pack.
 
 > out
 [ Courtyard                                            Score: 13  Moves: 115 ]
+The emerald on the ring has faded somewhat.
+
 You are in the courtyard before what looks like a small pyramid.  All about
 you several mummies load machinery into the structure by way of a small
 ramp with leads up into the pyramid.
@@ -644,31 +646,33 @@ ramp with leads up into the pyramid.
 [ Gate                                                 Score: 13  Moves: 116 ]
 You are standing by a gate to the east.  Through the gate you can see what looks like a pyramid being constructed by several Egyptian mummies.
 
-> remove ring
-[ Gate                                                 Score: 13  Moves: 117 ]
-As you remove the ring, it ceases to glow.
-
 > i
 [i -> inventory]
-[ Gate                                                 Score: 13  Moves: 118 ]
+[ Gate                                                 Score: 13  Moves: 117 ]
 You're carrying:
    sonic screwdriver
    recall circuit
    brass key
-   emerald ring
    hunting rifle
    power pack
 You're wearing:
    long scarf
    tweed jacket
+   glowing ring
 
 > w
-[ Garden                                               Score: 13  Moves: 119 ]
+[ Garden                                               Score: 13  Moves: 118 ]
+The emerald on the ring fades and stops glowing.
+
 You are in a lovely English garden.  To the east a large courtyard is visible, and the the south you see some woods.  The garden continues north.
 
 > s
-[ Woods                                                Score: 13  Moves: 120 ]
+[ Woods                                                Score: 13  Moves: 119 ]
 You are in the woods which surround the priory grounds.  The air here is still and eerie.  To the north lies the garden, while the woods stretch to the east and the south.
+
+> e
+[ Woods                                                Score: 13  Moves: 120 ]
+You are in the woods behind the priory.
 
 > e
 [ Woods                                                Score: 13  Moves: 121 ]
@@ -684,25 +688,25 @@ You are in the woods behind the priory.
 [ Woods                                                Score: 13  Moves: 123 ]
 You are in the woods behind the priory.
 
-> e
-[ Woods                                                Score: 13  Moves: 124 ]
-You are in the woods behind the priory.
-
 > s
-[ Woods                                                Score: 13  Moves: 125 ]
+[ Woods                                                Score: 13  Moves: 124 ]
 You are in the woods behind the priory.
    You see what looks like an Egyptian funeral urn here.
 
 > deactivate urn
-[ Woods                                                Score: 23  Moves: 126 ]
+[ Woods                                                Score: 23  Moves: 125 ]
 You set the sonic screwdriver to the correct setting, point it at the urn, and turn it on.  As you do so, the lid of the urn silently unscrews and its humming ceases.
 
 > x urn
 [x -> examine]
-[ Woods                                                Score: 23  Moves: 127 ]
+[ Woods                                                Score: 23  Moves: 126 ]
 The lid of the urn (which in reality is a force field generator) has been unscrewed, effectively disabling it.
 
 > n
+[ Woods                                                Score: 23  Moves: 127 ]
+You are in the woods behind the priory.
+
+> w
 [ Woods                                                Score: 23  Moves: 128 ]
 You are in the woods behind the priory.
 
@@ -714,15 +718,15 @@ You are in the woods behind the priory.
 [ Woods                                                Score: 23  Moves: 130 ]
 You are in the woods behind the priory.
 
-> w
+> s
 [ Woods                                                Score: 23  Moves: 131 ]
 You are in the woods behind the priory.
 
-> s
+> w
 [ Woods                                                Score: 23  Moves: 132 ]
 You are in the woods behind the priory.
 
-> w
+> s
 [ Woods                                                Score: 23  Moves: 133 ]
 You are in the woods behind the priory.
 
@@ -734,7 +738,7 @@ You are in the woods behind the priory.
 [ Woods                                                Score: 23  Moves: 135 ]
 You are in the woods behind the priory.
 
-> s
+> e
 [ Woods                                                Score: 23  Moves: 136 ]
 You are in the woods behind the priory.
 
@@ -743,102 +747,97 @@ You are in the woods behind the priory.
 You are in the woods behind the priory.
 
 > e
-[ Woods                                                Score: 23  Moves: 138 ]
-You are in the woods behind the priory.
-
-> e
-[ Woods, behind the Lodge.                             Score: 23  Moves: 139 ]
+[ Woods, behind the Lodge.                             Score: 23  Moves: 138 ]
 You are behind a small lodge.  To the north is the rear wall of the lodge. There are no doors on this side but there is a window.
 
 > e
-[ Woods                                                Score: 23  Moves: 140 ]
+[ Woods                                                Score: 23  Moves: 139 ]
 You are in the woods behind the priory.
 
 > n
-[ Woods, Beside the Lodge                              Score: 23  Moves: 141 ]
+[ Woods, Beside the Lodge                              Score: 23  Moves: 140 ]
 You are standing by the western wall of a small lodge.  There is no door or window visible on this side of the structure.  The woods continue to the north and south.
 
 > n
-[ Woods                                                Score: 23  Moves: 142 ]
+[ Woods                                                Score: 23  Moves: 141 ]
 You are in the woods behind the priory.
 
 > w
-[ Woods, in front of the Lodge.                        Score: 23  Moves: 143 ]
+[ Woods, in front of the Lodge.                        Score: 23  Moves: 142 ]
 Just to the south is a small, well-kept lodge.  It's door stands invitingly open.  Smoke curls from the chimney.
 
 > n
-[ Woods                                                Score: 23  Moves: 144 ]
+[ Woods                                                Score: 23  Moves: 143 ]
 You are in the woods behind the priory.
    The crushed body of a poacher lies here among the leaves.
 
 > x poacher
 [x -> examine]
-[ Woods                                                Score: 25  Moves: 145 ]
+[ Woods                                                Score: 25  Moves: 144 ]
 You search through the pockets of the dead man, and discover an iron key.
 
 > get iron key
-[ Woods                                                Score: 25  Moves: 146 ]
+[ Woods                                                Score: 25  Moves: 145 ]
 You pick up the key.
 
 > e
-[ Woods                                                Score: 25  Moves: 147 ]
+[ Woods                                                Score: 25  Moves: 146 ]
 You are in the woods behind the priory.
    You see an disassembled Egyptian funeral urn here.
 
 > e
-[ Woods                                                Score: 25  Moves: 148 ]
+[ Woods                                                Score: 25  Moves: 147 ]
 You are in the woods behind the priory.
 
 > e
-[ Woods                                                Score: 25  Moves: 149 ]
+[ Woods                                                Score: 25  Moves: 148 ]
 You are in the woods behind the priory.
    You see a small battered shed standing here.
 
 > unlock shed with iron key
-[ Woods                                                Score: 25  Moves: 150 ]
+[ Woods                                                Score: 25  Moves: 149 ]
 You unlock the shed with the key.
 
 > open shed
-[ Woods                                                Score: 25  Moves: 151 ]
+[ Woods                                                Score: 25  Moves: 150 ]
 You have opened the shed.
 
 > in
-[ Inside the Shed                                      Score: 25  Moves: 152 ]
+[ Inside the Shed                                      Score: 25  Moves: 151 ]
 You are in a small shed.  The air is foul and musty.  One side of the shed is lined with some partially empty shelves.
 
 You see a box of gelignite here. ( on the shelves ) You see a crowbar on the floor. There is a rifle shell here. ( on the shelves ) You see a cage here.
 
 > drop iron key
-[ Inside the Shed                                      Score: 25  Moves: 153 ]
+[ Inside the Shed                                      Score: 25  Moves: 152 ]
 You drop the key.
 
 > drop brass key
-[ Inside the Shed                                      Score: 25  Moves: 154 ]
+[ Inside the Shed                                      Score: 25  Moves: 153 ]
 You drop the key.
 
 > drop screwdriver
-[ Inside the Shed                                      Score: 25  Moves: 155 ]
+[ Inside the Shed                                      Score: 25  Moves: 154 ]
 You drop the screwdriver.
 
 > get crowbar
-[ Inside the Shed                                      Score: 25  Moves: 156 ]
+[ Inside the Shed                                      Score: 25  Moves: 155 ]
 You pick up the crowbar.
 
 > get shell
-[ Inside the Shed                                      Score: 25  Moves: 157 ]
+[ Inside the Shed                                      Score: 25  Moves: 156 ]
 You pick up the shell.
 
 > get cage
-[ Inside the Shed                                      Score: 25  Moves: 158 ]
+[ Inside the Shed                                      Score: 25  Moves: 157 ]
 You pick up the cage.
 
 > i
 [i -> inventory]
-[ Inside the Shed                                      Score: 25  Moves: 159 ]
+[ Inside the Shed                                      Score: 25  Moves: 158 ]
 You're carrying:
    recall circuit
    iron crowbar
-   emerald ring
    hunting rifle
    rifle shell
    ferret cage
@@ -846,25 +845,30 @@ You're carrying:
 You're wearing:
    long scarf
    tweed jacket
+   emerald ring
 
 > out
-[ Woods                                                Score: 25  Moves: 160 ]
+[ Woods                                                Score: 25  Moves: 159 ]
 You are in the woods behind the priory.
    You see a small battered shed standing here.
 
 > w
-[ Woods                                                Score: 25  Moves: 161 ]
+[ Woods                                                Score: 25  Moves: 160 ]
 You are in the woods behind the priory.
 
 > w
-[ Woods                                                Score: 25  Moves: 162 ]
+[ Woods                                                Score: 25  Moves: 161 ]
 You are in the woods behind the priory.
    You see an disassembled Egyptian funeral urn here.
 
 > w
-[ Woods                                                Score: 25  Moves: 163 ]
+[ Woods                                                Score: 25  Moves: 162 ]
 You are in the woods behind the priory.
    The crushed body of a poacher lies here among the leaves.
+
+> w
+[ Woods                                                Score: 25  Moves: 163 ]
+You are in the woods behind the priory.
 
 > w
 [ Woods                                                Score: 25  Moves: 164 ]
@@ -874,26 +878,22 @@ You are in the woods behind the priory.
 [ Woods                                                Score: 25  Moves: 165 ]
 You are in the woods behind the priory.
 
-> w
-[ Woods                                                Score: 25  Moves: 166 ]
-You are in the woods behind the priory.
-
 > n
-[ Woods                                                Score: 25  Moves: 167 ]
+[ Woods                                                Score: 25  Moves: 166 ]
 You are in the woods which surround the priory grounds.  The air here is still and eerie.  To the north lies the garden, while the woods stretch to the east and the south.
 
 > n
-[ Garden                                               Score: 25  Moves: 168 ]
+[ Garden                                               Score: 25  Moves: 167 ]
 You are in a lovely English garden.  To the east a large courtyard is visible, and the the south you see some woods.  The garden continues north.
 
 > n
-[ West of the Priory                                   Score: 25  Moves: 169 ]
+[ West of the Priory                                   Score: 25  Moves: 168 ]
 West of the Priory
 
 You are standing in a lovely English garden.  The flower beds, though meticulously planted must have been neglected in recent weeks.  To the east is the priory.  One of the windows is open, and within your reach.  The garden continues to the north and south.
 
 > in
-[ Storage Room                                         Score: 25  Moves: 170 ]
+[ Storage Room                                         Score: 25  Moves: 169 ]
 Storage Room
 
 This is a musty room which can't have been used in years.  The whole room is
@@ -906,22 +906,22 @@ open west window, you see a lovely English garden.  A door is to the east.
    Against a wall there is a wooden cabinet.
 
 > pry case
-[ Storage Room                                         Score: 27  Moves: 171 ]
+[ Storage Room                                         Score: 27  Moves: 170 ]
 You strain as you try to pry open the mummy case with the crowbar.  Just as you think your temples are about to explode, the case snaps open with a groan.
 
 Within the case:
    There are some mummy wrappings here. (Inside mummy case)
 
 > drop crowbar
-[ Storage Room                                         Score: 27  Moves: 172 ]
+[ Storage Room                                         Score: 27  Moves: 171 ]
 You drop the crowbar.
 
 > drop cage
-[ Storage Room                                         Score: 27  Moves: 173 ]
+[ Storage Room                                         Score: 27  Moves: 172 ]
 You drop the cage.
 
 > climb window
-[ West of the Priory                                   Score: 27  Moves: 174 ]
+[ West of the Priory                                   Score: 27  Moves: 173 ]
 You squeeze through the window.
 
 West of the Priory
@@ -929,14 +929,18 @@ West of the Priory
 You are standing in a lovely English garden.  The flower beds, though meticulously planted must have been neglected in recent weeks.  To the east is the priory.  One of the windows is open, and within your reach.  The garden continues to the north and south.
 
 > s
-[ Garden                                               Score: 27  Moves: 175 ]
+[ Garden                                               Score: 27  Moves: 174 ]
 You are in a lovely English garden.  To the east a large courtyard is visible, and the the south you see some woods.  The garden continues north.
 
 > s
-[ Woods                                                Score: 27  Moves: 176 ]
+[ Woods                                                Score: 27  Moves: 175 ]
 You are in the woods which surround the priory grounds.  The air here is still and eerie.  To the north lies the garden, while the woods stretch to the east and the south.
 
 > s
+[ Woods                                                Score: 27  Moves: 176 ]
+You are in the woods behind the priory.
+
+> e
 [ Woods                                                Score: 27  Moves: 177 ]
 You are in the woods behind the priory.
 
@@ -947,35 +951,36 @@ You are in the woods behind the priory.
 > e
 [ Woods                                                Score: 27  Moves: 179 ]
 You are in the woods behind the priory.
+   The crushed body of a poacher lies here among the leaves.
 
 > e
 [ Woods                                                Score: 27  Moves: 180 ]
 You are in the woods behind the priory.
-   The crushed body of a poacher lies here among the leaves.
+   You see an disassembled Egyptian funeral urn here.
 
 > e
 [ Woods                                                Score: 27  Moves: 181 ]
 You are in the woods behind the priory.
-   You see an disassembled Egyptian funeral urn here.
 
 > e
 [ Woods                                                Score: 27  Moves: 182 ]
 You are in the woods behind the priory.
-
-> e
-[ Woods                                                Score: 27  Moves: 183 ]
-You are in the woods behind the priory.
    You see a small battered shed standing here.
 
 > in
-[ Inside the Shed                                      Score: 27  Moves: 184 ]
+[ Inside the Shed                                      Score: 27  Moves: 183 ]
 You are in a small shed.  The air is foul and musty.  One side of the shed is lined with some partially empty shelves.
 
 A gleam makes you notice your sonic screwdriver. You see a box of gelignite here. ( on the shelves ) There is a brass key here. A sturdy iron key is lying here.
 
 > get gelignite
-[ Inside the Shed                                      Score: 27  Moves: 185 ]
+[ Inside the Shed                                      Score: 27  Moves: 184 ]
 You carefully pick up the sweaty gelignite.
+
+> z
+[z -> wait]
+[ Inside the Shed                                      Score: 27  Moves: 185 ]
+Time passes...
 
 > z
 [z -> wait]
@@ -1032,35 +1037,30 @@ Time passes...
 [ Inside the Shed                                      Score: 27  Moves: 196 ]
 Time passes...
 
-> z
-[z -> wait]
-[ Inside the Shed                                      Score: 27  Moves: 197 ]
-Time passes...
-
 > out
-[ Woods                                                Score: 27  Moves: 198 ]
+[ Woods                                                Score: 27  Moves: 197 ]
 You are in the woods behind the priory.
    You see a small battered shed standing here.
 
 > w
-[ Woods                                                Score: 27  Moves: 199 ]
+[ Woods                                                Score: 27  Moves: 198 ]
 You are in the woods behind the priory.
 
 > w
-[ Woods                                                Score: 27  Moves: 200 ]
+[ Woods                                                Score: 27  Moves: 199 ]
 You are in the woods behind the priory.
    You see an disassembled Egyptian funeral urn here.
 
 > s
-[ Woods                                                Score: 27  Moves: 201 ]
+[ Woods                                                Score: 27  Moves: 200 ]
 You are in the woods behind the priory.
 
 > w
-[ Woods, in front of the Lodge.                        Score: 27  Moves: 202 ]
+[ Woods, in front of the Lodge.                        Score: 27  Moves: 201 ]
 Just to the south is a small, well-kept lodge.  It's door stands invitingly open.  Smoke curls from the chimney.
 
 > s
-[ The Lodge                                            Score: 27  Moves: 203 ]
+[ The Lodge                                            Score: 27  Moves: 202 ]
 You are in the Lodge which lies on the grounds of the priory.  Laurence
 Scarman, a independent scientist (or "tinkerer") lives here.  The room is
 quaintly arranged with comfortable-looking furniture.  Upon the dining
@@ -1070,16 +1070,15 @@ room table is a complicated-looking machine.
    There is a magnifying glass here.
 
 > get glass
-[ The Lodge                                            Score: 27  Moves: 204 ]
+[ The Lodge                                            Score: 27  Moves: 203 ]
 You pick up the glass.
 
 > i
 [i -> inventory]
-[ The Lodge                                            Score: 27  Moves: 205 ]
+[ The Lodge                                            Score: 27  Moves: 204 ]
 You're carrying:
    sweaty gelignite
    recall circuit
-   emerald ring
    magnifying glass
    hunting rifle
    rifle shell
@@ -1087,17 +1086,22 @@ You're carrying:
 You're wearing:
    long scarf
    tweed jacket
+   emerald ring
 
 > n
-[ Woods, in front of the Lodge.                        Score: 27  Moves: 206 ]
+[ Woods, in front of the Lodge.                        Score: 27  Moves: 205 ]
 Just to the south is a small, well-kept lodge.  It's door stands invitingly open.  Smoke curls from the chimney.
 
 > n
-[ Woods                                                Score: 27  Moves: 207 ]
+[ Woods                                                Score: 27  Moves: 206 ]
 You are in the woods behind the priory.
    The crushed body of a poacher lies here among the leaves.
 
 > n
+[ Woods                                                Score: 27  Moves: 207 ]
+You are in the woods behind the priory.
+
+> w
 [ Woods                                                Score: 27  Moves: 208 ]
 You are in the woods behind the priory.
 
@@ -1107,24 +1111,20 @@ You are in the woods behind the priory.
 
 > w
 [ Woods                                                Score: 27  Moves: 210 ]
-You are in the woods behind the priory.
-
-> w
-[ Woods                                                Score: 27  Moves: 211 ]
 You are in the woods which surround the priory grounds.  The air here is still and eerie.  To the north lies the garden, while the woods stretch to the east and the south.
 
 > n
-[ Garden                                               Score: 27  Moves: 212 ]
+[ Garden                                               Score: 27  Moves: 211 ]
 You are in a lovely English garden.  To the east a large courtyard is visible, and the the south you see some woods.  The garden continues north.
 
 > n
-[ West of the Priory                                   Score: 27  Moves: 213 ]
+[ West of the Priory                                   Score: 27  Moves: 212 ]
 West of the Priory
 
 You are standing in a lovely English garden.  The flower beds, though meticulously planted must have been neglected in recent weeks.  To the east is the priory.  One of the windows is open, and within your reach.  The garden continues to the north and south.
 
 > in
-[ Storage Room                                         Score: 27  Moves: 214 ]
+[ Storage Room                                         Score: 27  Moves: 213 ]
 Storage Room
 
 This is a musty room which can't have been used in years.  The whole room is
@@ -1140,13 +1140,13 @@ open west window, you see a lovely English garden.  A door is to the east.
    Against a wall there is a wooden cabinet.
 
 > e
-[ Corridor                                             Score: 27  Moves: 215 ]
+[ Corridor                                             Score: 27  Moves: 214 ]
 You are in the main corridor of the priory.  Doors lead east and west, and the
 front door is to the north.  There is a large chest in the corner.
       The charred remains of Ibrahim Namin are here. (Inside large chest)
 
 > e
-[ Temple                                               Score: 27  Moves: 216 ]
+[ Temple                                               Score: 27  Moves: 215 ]
 This is the sitting room, or at least it WAS the sitting room until it had been
 converted into what looks like an Egyptian temple. Against one wall is an
 organ.  Various pieces of furniture are scattered across the room.  There is a
@@ -1154,11 +1154,11 @@ large baywindow on the eastern wall.
    Against the north wall of the room, you see a large sarcophagus.
 
 > examine wall with glass
-[ Temple                                               Score: 30  Moves: 217 ]
+[ Temple                                               Score: 30  Moves: 216 ]
 As you examine the walls through the magnifying glass, you notice a bare patch in the wallpaper of the southern wall.
 
 > push patch
-[ Temple                                               Score: 30  Moves: 218 ]
+[ Temple                                               Score: 30  Moves: 217 ]
 You push the bare patch in the wallpaper and feel something give way.  A secret door opens in the southern wall.
 
 > s
@@ -1183,17 +1183,17 @@ again.  Marcus Scarman turns and heads out of the room.
           --- HIT ANY KEY ---
 
 g
-[ Priest's Hole                                        Score: 35  Moves: 219 ]
+[ Priest's Hole                                        Score: 35  Moves: 218 ]
 This is a tiny priest's hole, with barely enough room to stretch your arms.
 An opening leads north into the main room.
    There are some matches here.
 
 > get matches
-[ Priest's Hole                                        Score: 35  Moves: 220 ]
+[ Priest's Hole                                        Score: 35  Moves: 219 ]
 You pick up the matches.
 
 > n
-[ Temple                                               Score: 35  Moves: 221 ]
+[ Temple                                               Score: 35  Moves: 220 ]
 This is the sitting room, or at least it WAS the sitting room until it had been
 converted into what looks like an Egyptian temple. Against one wall is an
 organ.  Various pieces of furniture are scattered across the room.  There is a
@@ -1203,11 +1203,10 @@ large baywindow on the eastern wall.
 
 > i
 [i -> inventory]
-[ Temple                                               Score: 35  Moves: 222 ]
+[ Temple                                               Score: 35  Moves: 221 ]
 You're carrying:
    sweaty gelignite
    recall circuit
-   emerald ring
    magnifying glass
    hunting rifle
    rifle shell
@@ -1216,19 +1215,20 @@ You're carrying:
 You're wearing:
    long scarf
    tweed jacket
+   emerald ring
 
 > drop glass
-[ Temple                                               Score: 35  Moves: 223 ]
+[ Temple                                               Score: 35  Moves: 222 ]
 You drop the glass.
 
 > w
-[ Corridor                                             Score: 35  Moves: 224 ]
+[ Corridor                                             Score: 35  Moves: 223 ]
 You are in the main corridor of the priory.  Doors lead east and west, and the
 front door is to the north.  There is a large chest in the corner.
       The charred remains of Ibrahim Namin are here. (Inside large chest)
 
 > w
-[ Storage Room                                         Score: 35  Moves: 225 ]
+[ Storage Room                                         Score: 35  Moves: 224 ]
 Storage Room
 
 This is a musty room which can't have been used in years.  The whole room is
@@ -1242,6 +1242,10 @@ open west window, you see a lovely English garden.  A door is to the east.
    There is a dead body here.
    You see a cage here.
    Against a wall there is a wooden cabinet.
+
+> wear wrappings
+[ Storage Room                                         Score: 35  Moves: 225 ]
+After considerable fiddling about, you manage to put on the bandages.
 
 > climb window
 [ West of the Priory                                   Score: 35  Moves: 226 ]
@@ -1259,12 +1263,8 @@ You are in a lovely English garden.  To the east a large courtyard is visible, a
 [ Gate                                                 Score: 35  Moves: 228 ]
 You are standing by a gate to the east.  Through the gate you can see what looks like a pyramid being constructed by several Egyptian mummies.
 
-> wear ring
-[ Gate                                                 Score: 35  Moves: 229 ]
-You slip the ring on your finger and the emerald starts to glow.
-
 > e
-[ Courtyard                                            Score: 35  Moves: 230 ]
+[ Courtyard                                            Score: 35  Moves: 229 ]
 You walk into the courtyard but the mummies don't notice you.  You mingle with the mummies but I don't suggest that you linger.
 
 You are in the courtyard before what looks like a small pyramid.  All about
@@ -1273,27 +1273,25 @@ ramp with leads up into the pyramid.
    There is a piece of heavy equipment here. ( on the ramp )
 
 > put gelignite on ramp
-[ Courtyard                                            Score: 35  Moves: 231 ]
-The emerald on the ring has faded somewhat.
-
+[ Courtyard                                            Score: 35  Moves: 230 ]
 You gingerly place the gelignite on the ramp platform.
 
 You place the gelignite on the ramp.
 
 > w
-[ Gate                                                 Score: 35  Moves: 232 ]
+[ Gate                                                 Score: 35  Moves: 231 ]
 You are standing by a gate to the east.  Through the gate you can see what looks like a pyramid being constructed by several Egyptian mummies.
 
-> remove ring
-[ Gate                                                 Score: 35  Moves: 233 ]
-As you remove the ring, it ceases to glow.
+> remove wrappings
+[ Gate                                                 Score: 35  Moves: 232 ]
+Before you can do anything else, your skin starts itching all over.  You realize that it must be the bandages.  They are chemically impregnated to prevent corrosion and unfortunately, the chemicals used must be toxic to humanoid forms. You don't know how much longer you can stand to wear these wrappings.
 
 > load rifle
-[ Gate                                                 Score: 35  Moves: 234 ]
+[ Gate                                                 Score: 35  Moves: 233 ]
 You slot the shell into the rifle.  Click.  The rifle is ready to fire.
 
 > fire rifle at gelignite
-[ Gate                                                 Score: 45  Moves: 235 ]
+[ Gate                                                 Score: 45  Moves: 234 ]
 Reminding yourself that you only have one shot in the rifle, you meticulously aim the rifle at the gelignite.  Slowly, you pull the trigger...
 
 You feel the butt of the rifle recoil against your shoulder.  You see the gelignite jerk.  There is a sheet of flame then -- nothing.  No sound, and no explosion.
@@ -1302,29 +1300,21 @@ You realize that Sutekh must be containing the explosion by sheer mental power. 
 
 > i
 [i -> inventory]
-[ Gate                                                 Score: 45  Moves: 236 ]
-You're carrying:
-   recall circuit
-   emerald ring
-   hunting rifle
-   box of matches
-   power pack
-You're wearing:
-   long scarf
-   tweed jacket
+[ Gate                                                 Score: 45  Moves: 235 ]
+Before you are able to do anything else, you're skin starts burning badly. You can't stand the bandages any longer! You frantically rip them off.
 
 > w
-[ Garden                                               Score: 45  Moves: 237 ]
+[ Garden                                               Score: 45  Moves: 236 ]
 You are in a lovely English garden.  To the east a large courtyard is visible, and the the south you see some woods.  The garden continues north.
 
 > n
-[ West of the Priory                                   Score: 45  Moves: 238 ]
+[ West of the Priory                                   Score: 45  Moves: 237 ]
 West of the Priory
 
 You are standing in a lovely English garden.  The flower beds, though meticulously planted must have been neglected in recent weeks.  To the east is the priory.  One of the windows is open, and within your reach.  The garden continues to the north and south.
 
 > in
-[ Storage Room                                         Score: 45  Moves: 239 ]
+[ Storage Room                                         Score: 45  Moves: 238 ]
 Storage Room
 
 This is a musty room which can't have been used in years.  The whole room is
@@ -1333,20 +1323,19 @@ dynasty.  A large evil-looking mummy case stands among many funeral urns and
 painted chests.  There is a portrait handing on the wall.  Looking through the
 open west window, you see a lovely English garden.  A door is to the east.
    The TARDIS is here.
-      There are some mummy wrappings here. (Inside mummy case)
    You see a crowbar on the floor.
    There is a dead body here.
    You see a cage here.
    Against a wall there is a wooden cabinet.
 
 > e
-[ Corridor                                             Score: 45  Moves: 240 ]
+[ Corridor                                             Score: 45  Moves: 239 ]
 You are in the main corridor of the priory.  Doors lead east and west, and the
 front door is to the north.  There is a large chest in the corner.
       The charred remains of Ibrahim Namin are here. (Inside large chest)
 
 > e
-[ Temple                                               Score: 45  Moves: 241 ]
+[ Temple                                               Score: 45  Moves: 240 ]
 This is the sitting room, or at least it WAS the sitting room until it had been
 converted into what looks like an Egyptian temple. Against one wall is an
 organ.  Various pieces of furniture are scattered across the room.  There is a
@@ -1356,11 +1345,11 @@ large baywindow on the eastern wall.
    Against the north wall of the room, you see a large sarcophagus.
 
 > push lodestone
-[ Temple                                               Score: 45  Moves: 242 ]
+[ Temple                                               Score: 45  Moves: 241 ]
 The sarcophagus begins to glow an eerie green colour.  The lid of the sarcophagus shimmers and dissolves to be replaced by a spinning vortex.
 
 > in
-[ Anteroom                                             Score: 45  Moves: 243 ]
+[ Anteroom                                             Score: 45  Moves: 242 ]
 You step into the swirling vortex and feel yourself being lifted off your feet. You feel a sense of disorientation as violent patterns of light swirl around you.  Just as you feel you are about to black out...
 
 You are standing in a musty, dark chamber with walls of stone.  Hieroglyphics
@@ -1370,21 +1359,21 @@ and foreboding passageway.  On the southern wall is a spinning vortex.
    To the south is a swirling vortex.
 
 > open chest
-[ Anteroom                                             Score: 45  Moves: 244 ]
+[ Anteroom                                             Score: 45  Moves: 243 ]
 You have opened the chest.
 Inside, you see the following:
    You see a vaporizer bomb.
 
 > get vapourizer
-[ Anteroom                                             Score: 45  Moves: 245 ]
+[ Anteroom                                             Score: 45  Moves: 244 ]
 You pick up the vapourizer.
 
 > put pack in vapourizer
-[ Anteroom                                             Score: 46  Moves: 246 ]
+[ Anteroom                                             Score: 46  Moves: 245 ]
 You insert the power pack into the vaporizer.
 
 > e
-[ Temple                                               Score: 54  Moves: 247 ]
+[ Temple                                               Score: 54  Moves: 246 ]
 You purposefully stride into the dark chamber.  Before you, on a raised throne staring into a monitor is the robed, masked figure of Sutekh.  The monitor is displaying an image of the pyramid-shaped rocket in the courtyard of the priory.  Sutekh seems unaware of your presence, his attention firmly placed on the monitor before him.  Fighting an impulse to run, you take a deep breath.
 
 "Sutekh. Last of the Osirians," you finally say.
@@ -1422,13 +1411,13 @@ large baywindow on the eastern wall.
    Against the north wall of the room, you see a large sarcophagus.
 
 > w
-[ Corridor                                             Score: 54  Moves: 248 ]
+[ Corridor                                             Score: 54  Moves: 247 ]
 You are in the main corridor of the priory.  Doors lead east and west, and the
 front door is to the north.  There is a large chest in the corner.
       The charred remains of Ibrahim Namin are here. (Inside large chest)
 
 > w
-[ Storage Room                                         Score: 54  Moves: 249 ]
+[ Storage Room                                         Score: 54  Moves: 248 ]
 Storage Room
 
 This is a musty room which can't have been used in years.  The whole room is
@@ -1436,31 +1425,21 @@ crammed with ancient Egyptian artifacts, some of them dating back to the first
 dynasty.  A large evil-looking mummy case stands among many funeral urns and
 painted chests.  There is a portrait handing on the wall.  Looking through the
 open west window, you see a lovely English garden.  A door is to the east.
-      There are some mummy wrappings here. (Inside mummy case)
    You see a crowbar on the floor.
    There is a dead body here.
    You see a cage here.
    Against a wall there is a wooden cabinet.
 
 > turn circuit
-[ Storage Room                                         Score: 59  Moves: 250 ]
+[ Storage Room                                         Score: 59  Moves: 249 ]
 You operate the TARDIS recall circuit and hear the familiar sound of the TARDIS materializing.  In the blink of an eye, it appears before you and the doors open wide.
 
-> i
-[i -> inventory]
-[ Storage Room                                         Score: 59  Moves: 251 ]
-You're carrying:
-   recall circuit
-   emerald ring
-   hunting rifle
-   box of matches
-   organic vapourizer
-You're wearing:
-   long scarf
-   tweed jacket
+> get cage
+[ Storage Room                                         Score: 59  Moves: 250 ]
+You pick up the cage.
 
 > in
-[ TARDIS Console Room                                  Score: 59  Moves: 252 ]
+[ TARDIS Console Room                                  Score: 59  Moves: 251 ]
 Console Room
 
 You are in the TARDIS console room.  The room is dominated by a central console
@@ -1470,26 +1449,332 @@ scanner mounted on the far wall beside the main doors.
       There is a computer tape here. (Inside coordinate slot)
 
 > push button
-[ TARDIS Console Room                                  Score: 59  Moves: 253 ]
+[ TARDIS Console Room                                  Score: 59  Moves: 252 ]
 As you press the dematerialization button, the central column begins to move up and down and the whole room vibrates.  The scanner goes black as the TARDIS moves through the space-time continuum.  Suddenly, the whole room jolts and the instruments become quiet.  You have landed.
 
 > pull lever
-[ TARDIS Console Room                                  Score: 59  Moves: 254 ]
+[ TARDIS Console Room                                  Score: 59  Moves: 253 ]
 With a quiet hum, the TARDIS doors open.
 
-The TARDIS doors smoothly close.
+> out
+[ The Pyramids of Mars                                 Score: 59  Moves: 254 ]
+You are standing in what looks like the entrance chamber to an Egyptian pyramid.  The walls around you are solid and seamless, and separate the interior of the pyramid from the inhospitable Martian atmosphere outside. The air here, though breathable, is stale and musty.  The only exit is an archway to the north.  Above the archway are some faded hieroglyphics.
+
+   The TARDIS is here.
+
+> open cage
+[ The Pyramids of Mars                                 Score: 69  Moves: 255 ]
+The ferret rockets out of the cage and runs north.
+
+> drop cage
+[ The Pyramids of Mars                                 Score: 69  Moves: 256 ]
+You drop the cage.
+
+> n
+[ Maze of Horus                                        Score: 69  Moves: 257 ]
+You are inside the Maze of Horus.  The light here is dim, but you can make out passageways to the north, east and west.  Light is streaming in from a passageway to the south, through which you can see the familiar blue form of the TARDIS.
+
+> n
+[ Maze of Horus                                        Score: 69  Moves: 258 ]
+You are wandering through the Maze of Horus.
+
+> w
+[ Maze of Horus                                        Score: 69  Moves: 259 ]
+You are wandering through the Maze of Horus.
+
+> n
+[ Maze of Horus                                        Score: 69  Moves: 260 ]
+You are wandering through the Maze of Horus.
+
+> n
+[ Maze of Horus                                        Score: 69  Moves: 261 ]
+You are wandering through the Maze of Horus.
+
+> e
+[ Maze of Horus                                        Score: 69  Moves: 262 ]
+You are wandering through the Maze of Horus.
+
+> n
+[ Maze of Horus                                        Score: 69  Moves: 263 ]
+You are wandering through the Maze of Horus.
+
+> e
+[ Maze of Horus                                        Score: 69  Moves: 264 ]
+You are wandering through the Maze of Horus.
+
+> e
+[ Maze of Horus                                        Score: 69  Moves: 265 ]
+You are wandering through the Maze of Horus.
+
+> n
+[ Maze of Horus                                        Score: 69  Moves: 266 ]
+You are wandering through the Maze of Horus.
+
+> n
+[ Maze of Horus                                        Score: 69  Moves: 267 ]
+You are wandering through the Maze of Horus.
+
+> w
+[ Maze of Horus                                        Score: 69  Moves: 268 ]
+You are wandering through the Maze of Horus.
+
+> w
+[ Maze of Horus                                        Score: 69  Moves: 269 ]
+You are wandering through the Maze of Horus.
+
+> w
+[ Maze of Horus                                        Score: 69  Moves: 270 ]
+You are wandering through the Maze of Horus.
+
+> w
+[ Maze of Horus                                        Score: 69  Moves: 271 ]
+You are wandering through the Maze of Horus.
+
+> n
+[ Chamber of Light                                     Score: 69  Moves: 272 ]
+You are in a large brightly-lit chamber.  The walls of this rooms look like mirrors but do not reflect any image.  In the center of the chamber is the Eye of Horus, a large glowing red sphere.
+
+Standing over the Eye are Marcus Scarman and the Mummy.  Scarman is focusing all of his mental energy onto the Eye in an attempt to destroy the object and release Sutekh.  The Mummy stands beside him watching.  They are too absorbed in their task to notice you.
+
+> turn vapourizer
+[ Chamber of Light                                     Score: 69  Moves: 273 ]
+You turn on the vaporizer and a red light begins to blink.
+
+> drop vapourizer
+[ Chamber of Light                                     Score: 69  Moves: 274 ]
+You drop the vapourizer.
+
+> s
+[ Maze of Horus                                        Score: 69  Moves: 275 ]
+You are wandering through the Maze of Horus.
 
 > z
 [z -> wait]
-[ TARDIS Console Room                                  Score: 59  Moves: 255 ]
+[ Maze of Horus                                        Score: 78  Moves: 276 ]
+You see a brilliant flash of light.
+
+Time passes...
+
+> n
+[ Chamber of Light                                     Score: 78  Moves: 277 ]
+The vaporizer bomb has done its worst here.  No trace of organic matter remains in the chamber.  Unfortunately, the vaporizer has worked a little too well.  In the center of the room, you notice that the Eye of Horus is cracked and spurting smoke.  It looks like it could explode at any moment!
+
+   You see a steel key.
+   There is a mummy-shaped wire frame lying on the floor of the chamber.
+
+> get key
+[ Chamber of Light                                     Score: 78  Moves: 278 ]
+You pick up the key.
+
+> s
+[ Maze of Horus                                        Score: 78  Moves: 279 ]
+You are wandering through the Maze of Horus.
+
+> e
+[ Maze of Horus                                        Score: 78  Moves: 280 ]
+You are wandering through the Maze of Horus.
+
+> e
+[ Maze of Horus                                        Score: 78  Moves: 281 ]
+You are wandering through the Maze of Horus.
+
+> e
+[ Maze of Horus                                        Score: 78  Moves: 282 ]
+You are wandering through the Maze of Horus.
+
+> e
+[ Maze of Horus                                        Score: 78  Moves: 283 ]
+You are wandering through the Maze of Horus.
+
+> s
+[ Maze of Horus                                        Score: 78  Moves: 284 ]
+You are wandering through the Maze of Horus.
+
+> s
+[ Maze of Horus                                        Score: 78  Moves: 285 ]
+You are wandering through the Maze of Horus.
+
+> w
+[ Maze of Horus                                        Score: 78  Moves: 286 ]
+You are wandering through the Maze of Horus.
+
+> w
+[ Maze of Horus                                        Score: 78  Moves: 287 ]
+You are wandering through the Maze of Horus.
+
+> s
+[ Maze of Horus                                        Score: 78  Moves: 288 ]
+You are wandering through the Maze of Horus.
+
+> w
+[ Maze of Horus                                        Score: 78  Moves: 289 ]
+You are wandering through the Maze of Horus.
+
+> s
+[ Maze of Horus                                        Score: 78  Moves: 290 ]
+You are wandering through the Maze of Horus.
+
+> s
+[ Maze of Horus                                        Score: 78  Moves: 291 ]
+You are wandering through the Maze of Horus.
+
+> e
+[ Maze of Horus                                        Score: 78  Moves: 292 ]
+You are wandering through the Maze of Horus.
+
+> s
+[ Maze of Horus                                        Score: 78  Moves: 293 ]
+You are inside the Maze of Horus.  The light here is dim, but you can make out passageways to the north, east and west.  Light is streaming in from a passageway to the south, through which you can see the familiar blue form of the TARDIS.
+
+> s
+[ The Pyramids of Mars                                 Score: 78  Moves: 294 ]
+You are standing in what looks like the entrance chamber to an Egyptian pyramid.  The walls around you are solid and seamless, and separate the interior of the pyramid from the inhospitable Martian atmosphere outside. The air here, though breathable, is stale and musty.  The only exit is an archway to the north.  Above the archway are some faded hieroglyphics.
+
+   The TARDIS is here.
+   You see a cage here.
+
+> in
+[ TARDIS Console Room                                  Score: 78  Moves: 295 ]
+Console Room
+
+You are in the TARDIS console room.  The room is dominated by a central console
+containing a mind-boggling array of controls and instruments.  There is a
+scanner mounted on the far wall beside the main doors.
+   Your felt hat is here.
+      There is a computer tape here. (Inside coordinate slot)
+
+> pull lever
+[ TARDIS Console Room                                  Score: 78  Moves: 296 ]
+The TARDIS doors smoothly close.
+
+> push button
+[ TARDIS Console Room                                  Score: 78  Moves: 297 ]
+As you press the dematerialization button, the central column begins to move up and down and the whole room vibrates.  The scanner goes black as the TARDIS moves through the space-time continuum.  Suddenly, the whole room jolts and the instruments become quiet.  You have landed.
+
+> pull lever
+[ TARDIS Console Room                                  Score: 78  Moves: 298 ]
+With a quiet hum, the TARDIS doors open.
 
 > out
-[ TARDIS Console Room                                  Score: 59  Moves: 256 ]
-The lack of open doors prevents you from exiting the TARDIS. (And you call yourself a Timelord!)
+[ Storage Room                                         Score: 78  Moves: 299 ]
+Storage Room
 
-> out
-[ TARDIS Console Room                                  Score: 59  Moves: 257 ]
-The lack of open doors prevents you from exiting the TARDIS. (And you call yourself a Timelord!)
+This is a musty room which can't have been used in years.  The whole room is
+crammed with ancient Egyptian artifacts, some of them dating back to the first
+dynasty.  A large evil-looking mummy case stands among many funeral urns and
+painted chests.  There is a portrait handing on the wall.  Looking through the
+open west window, you see a lovely English garden.  A door is to the east.
+   The TARDIS is here.
+   You see a crowbar on the floor.
+   There is a dead body here.
+   Against a wall there is a wooden cabinet.
 
-> 
+> unlock cabinet with steel key
+[ Storage Room                                         Score: 78  Moves: 300 ]
+You unlock the cabinet with the key.
+
+> open cabinet
+[ Storage Room                                         Score: 78  Moves: 301 ]
+You have opened the cabinet.
+Inside, you see the following:
+   You see a stick of dynamite.
+
+> get dynamite
+[ Storage Room                                         Score: 78  Moves: 302 ]
+You pick up the dynamite.
+
+> e
+[ Corridor                                             Score: 78  Moves: 303 ]
+You are in the main corridor of the priory.  Doors lead east and west, and the
+front door is to the north.  There is a large chest in the corner.
+      The charred remains of Ibrahim Namin are here. (Inside large chest)
+
+> e
+[ Temple                                               Score: 78  Moves: 304 ]
+This is the sitting room, or at least it WAS the sitting room until it had been
+converted into what looks like an Egyptian temple. Against one wall is an
+organ.  Various pieces of furniture are scattered across the room.  There is a
+large baywindow on the eastern wall.
+   There is a magnifying glass here.
+   A small patch is visible in the wallpaper of the southern wall.
+   Against the north wall of the room, you see a large sarcophagus.
+
+> z
+[z -> wait]
+[ Temple                                               Score: 78  Moves: 305 ]
+The sarcophagus begins to glow an eerie green colour.  The lid of the sarcophagus shimmers and dissolves to be replaced by a spinning vortex.
+
+Time passes...
+
+> light dynamite
+[ Temple                                               Score: 78  Moves: 306 ]
+Peering into the depths of the vortex, you see a figure appear in the distance.  It's Sutekh!
+
+The fuse starts to burn.
+
+> throw dynamite into vortex
+[ Temple                                               Score: 93  Moves: 307 ]
+Inside the vortex, you see the figure of Sutekh getting closer.
+
+You toss the burning stick of dynamite into the vortex...
+
+A deafening scream fills the air.  Inside the spinning vortex you see a flash and a sheet of flame shoots out of the sarcophagus knocking you off your feet.  You hear the voice of Sutekh screaming in agony.  Moments later his voice is cut off abruptly.  The sarcophagus explodes violently.
+
+Sutekh is no more.
+
+There's no time to celebrate, though.  The whole room has caught fire and your lungs are beginning to fill with smoke.
+
+> w
+[ Corridor                                             Score: 93  Moves: 308 ]
+You are in the main corridor of the priory.  Doors lead east and west, and the
+front door is to the north.  There is a large chest in the corner.
+      The charred remains of Ibrahim Namin are here. (Inside large chest)
+
+> w
+[ Storage Room                                         Score: 93  Moves: 309 ]
+Storage Room
+
+This is a musty room which can't have been used in years.  The whole room is
+crammed with ancient Egyptian artifacts, some of them dating back to the first
+dynasty.  A large evil-looking mummy case stands among many funeral urns and
+painted chests.  There is a portrait handing on the wall.  Looking through the
+open west window, you see a lovely English garden.  A door is to the east.
+   The TARDIS is here.
+   You see a crowbar on the floor.
+   There is a dead body here.
+   Against a wall there is a wooden cabinet.
+
+> in
+[ TARDIS Console Room                                  Score: 93  Moves: 310 ]
+You are finding it difficult to breathe in the smoke-filled air.
+
+Console Room
+
+You are in the TARDIS console room.  The room is dominated by a central console
+containing a mind-boggling array of controls and instruments.  There is a
+scanner mounted on the far wall beside the main doors.
+   Your felt hat is here.
+      There is a computer tape here. (Inside coordinate slot)
+
+> pull lever
+Smoke starts billowing through the open doors of the TARDIS.
+
+The TARDIS doors smoothly close.
+
+You breathe a sigh of relief and set the coordinates for your next destination. The TARDIS dematerializes and sends you off to your next adventure.
+
+The Universe is a safer place.  The reign of Sutekh the Destroyer is well and truly past.
+
+CONGRATULATIONS! You have solved this adventure.  Consider yourself a Timelord of the first rank.
+
+[Press any key...]
+
+[ TARDIS Console Room                                 Score: 105  Moves: 310 ]
+***** You have won! *****
+
+Your score is 105 (out of 105 possible). You have visited 53 locations (out of 109 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+
+Would you like to restart, restore, undo, or quit? 
 <end of input>

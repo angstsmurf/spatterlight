@@ -243,6 +243,10 @@ static void v_read(parse_rec *nounrec)
   if (text_ptr[dobj-first_noun].size>0)
     runptr(dobj-first_noun,text_ptr,
 	   "INTERNAL ERROR: Invalid read pointer",0,NULL,NULL);
+  else if (aver<AGT15)
+    /* Classic AGT prints the short description when a readable noun
+       has no text (AGT 1.7 Describe_It); Space Mule's main console */
+    writeln(noun[dobj-first_noun].shortdesc);
   else 
     runptr(dobj-first_noun,noun_ptr,"$You$ learn nothing new.",
 	   193,nounrec,NULL);

@@ -31,6 +31,7 @@ turn masterkey
 ne
 e
 tie rope to stalagmite
+tie rope to stalagmite
 drop caliper
 drop flashlight
 drop spectacles
@@ -39,11 +40,10 @@ d
 remove match
 strike match
 w
-look
 light torch with match
 get torch
-e
 look
+e
 u
 drop match
 drop rope
@@ -70,6 +70,7 @@ d
 d
 n
 ne
+n
 n
 strike block with icepick
 strike block with icepick
@@ -106,9 +107,10 @@ d
 open casket
 feed candy to mummy
 get flashlight
+u
+u
 e
 e
-look
 e
 d
 open coffin

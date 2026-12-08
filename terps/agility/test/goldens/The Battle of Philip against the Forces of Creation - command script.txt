@@ -74,11 +74,6 @@ n
 wait
 s
 e
-n
-wait
-wait
-wait
-e
 tark, kiss statue
 w
 n
@@ -93,23 +88,14 @@ se
 sw
 get spectacles
 wear spectacles
-ne
-n
 wait
 wait
 wait
 ne
-s
-n
-wait
-wait
 wait
 s
+wait
 w
-n
-n
-wait
-wait
 wait
 n
 get cheesecake
@@ -149,8 +135,12 @@ s
 put tears in vial
 n
 e
+wait
 u
+wait
 w
+wait
+wait
 u
 e
 s
@@ -196,6 +186,9 @@ wait
 wait
 w
 d
+wait
+wait
+wait
 s
 attack me with sword
 out

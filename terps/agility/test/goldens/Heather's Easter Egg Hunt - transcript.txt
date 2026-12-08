@@ -323,21 +323,21 @@ You carefully examine each orange crate looking for a toy to bribe Alan but you 
 You pick up the black egg.
 
 > s
-[ Hall                                                   Score: 6  Moves: 44 ]
+[ Kid's Room                                             Score: 6  Moves: 44 ]
+Alan the Bink is here.  He just grabbed your leg. "I am a Gate" says Alan the Bink.
+
+> pray
+[ Kid's Room                                             Score: 6  Moves: 45 ]
+You pray.  You see a bright light and a
+man dressed in pure white emerges from the light.  The man has marks on his hands.  Suddenly a strange look comes over Alan the Bink.  He lets go of your leg and has a big smile.  The man is gone and you are not even sure he was ever there. Nevertheless Alan the Bink is not hostile anymore.
+
+> s
+[ Hall                                                   Score: 6  Moves: 46 ]
 You are in the small hall.  To the NORTHEAST (NE) is the door
 to the kid's room.  To the NORTHWEST (NW) is the door to the
 back bedroom.  WEST is the kid's bathroom. EAST is the Dining
 Room.
    Along one wall is a LARGE CLOSET.
-
-> unlock closet with brown key
-[ Hall                                                   Score: 6  Moves: 45 ]
-Alan the Bink is here.  He just grabbed your leg. "I am a Gate" says Alan the Bink.
-
-> pray
-[ Hall                                                   Score: 6  Moves: 46 ]
-You pray.  You see a bright light and a
-man dressed in pure white emerges from the light.  The man has marks on his hands.  Suddenly a strange look comes over Alan the Bink.  He lets go of your leg and has a big smile.  The man is gone and you are not even sure he was ever there. Nevertheless Alan the Bink is not hostile anymore.
 
 > unlock closet with brown key
 [ Hall                                                   Score: 6  Moves: 47 ]
@@ -381,7 +381,6 @@ to the kid's room.  To the NORTHWEST (NW) is the door to the
 back bedroom.  WEST is the kid's bathroom. EAST is the Dining
 Room.
    Along one wall is a LARGE CLOSET.
-   Alan the Bink is here
 
 > e
 [ Dining Room                                            Score: 8  Moves: 56 ]

@@ -44,8 +44,8 @@ get orange key
 examine crates
 get black egg
 s
-unlock closet with brown key
 pray
+s
 unlock closet with brown key
 open closet
 get striped egg

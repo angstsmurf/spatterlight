@@ -718,6 +718,41 @@ static rbool fix_objrec(parse_rec **objrec, word match,
   return 1;  /* *objrec changed */
 }
 
+/* Classic AGT (before 1.5) redirects by words: the redirected verb,
+   noun and object words replace the player's, and the built-in verb
+   that runs afterwards looks the noun word up again (AGT 1.7
+   ReDirectTo, then Check_If_Here/Execute_cmd via Noun_Number).
+   Noun_Number keeps the player's own object when there is one, so this
+   only matters when the player named no object or a number (Space
+   Mule's "push 4" -> "read console").  The ANY pass redirects copies of
+   the words, so it never changes the player's objects.  Take a visible
+   noun or creature with the header's name, else the first one.  Returns
+   0 when the old object stays. */
+static rbool classic_any_scan;
+
+static int classic_redirect_obj(word w, int oldobj)
+{
+  int i, first;
+
+  if (aver>=AGT15 || w<=0 || oldobj!=0 || classic_any_scan) return 0;
+  if (w==ext_code[wdverb] || w==ext_code[wdnoun] || w==ext_code[wdobject]
+      || w==ext_code[wdname] || w==ext_code[wdadjective]
+      || w==ext_code[wdprep])
+    return 0;
+  first=0;
+  nounloop(i)
+    if (noun[i].name==w) {
+      if (visible(i+first_noun)) return i+first_noun;
+      if (!first) first=i+first_noun;
+    }
+  creatloop(i)
+    if (creature[i].name==w) {
+      if (visible(i+first_creat)) return i+first_creat;
+      if (!first) first=i+first_creat;
+    }
+  return first;
+}
+
 static void objcode_fix(cmd_rec *cmd)
 /* For $ strings. Fixes object redirection if neccessary */
 {
@@ -731,6 +766,8 @@ static void objcode_fix(cmd_rec *cmd)
   /* dobj_obj/iobj_obj take precedence over anything else */
   actorword=cmd->actor;  nounword=cmd->nouncmd;  objword=cmd->objcmd;
   dobj_obj=cmd->noun_obj; iobj_obj=cmd->obj_obj;
+  if (!dobj_obj) dobj_obj=classic_redirect_obj(nounword,dobj);
+  if (!iobj_obj) iobj_obj=classic_redirect_obj(objword,iobj);
 
   /* Make temporary copies of things for when more than one thing is
      being shuffled around; we don't need to save iobj since
@@ -974,6 +1011,7 @@ int scan_metacommand(integer m_actor,int vcode,
 
   rfree(substack); subcnt=0; subsize=0;
   redirect_count=0;  
+  classic_any_scan=(vcode==0);
 
   if (mars_fix)
     if (vcode==0 || m_actor==2) return 0; 

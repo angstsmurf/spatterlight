@@ -1,6 +1,5 @@
 
 
-# climb window is the only way out of the TARDIS here (see report)
 get circuit
 remove hat
 # stay in the TARDIS while the butler meets his end
@@ -80,7 +79,7 @@ get ring
 get rifle
 w
 climb window
-# to the courtyard
+# to the courtyard; the ring has only enough charge for this one visit
 s
 z
 z
@@ -120,7 +119,6 @@ x urn
 get pack
 out
 w
-remove ring
 i
 # to the force field
 w
@@ -233,18 +231,18 @@ s
 get matches
 n
 i
-# blow up the ramp
+# blow up the ramp, disguised in the mummy wrappings
 drop glass
 w
 w
+wear wrappings
 climb window
 s
 e
-wear ring
 e
 put gelignite on ramp
 w
-remove ring
+remove wrappings
 load rifle
 fire rifle at gelignite
 i
@@ -264,11 +262,71 @@ e
 w
 w
 turn circuit
-i
-# set off for Mars; the script ends here, the lever cannot leave the doors open
+# take the ferret along
+get cage
 in
 push button
 pull lever
+out
+# Mars: the ferret leads through the Maze of Horus
+open cage
+drop cage
+n
+n
+w
+n
+n
+e
+n
+e
+e
+n
+n
+w
+w
+w
+w
+n
+# vaporize Scarman and the mummy, then take the steel key
+turn vapourizer
+drop vapourizer
+s
 z
+n
+get key
+# back to Earth before the Eye of Horus explodes
+s
+e
+e
+e
+e
+s
+s
+w
+w
+s
+w
+s
+s
+e
+s
+s
+in
+pull lever
+push button
+pull lever
 out
-out
+unlock cabinet with steel key
+open cabinet
+get dynamite
+e
+e
+z
+light dynamite
+throw dynamite into vortex
+w
+w
+in
+pull lever
+
+

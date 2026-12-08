@@ -49,6 +49,7 @@ Before the game begins, if I may, I would like to have a few moments to tell you
 The Game of ZORK is absolutely fantastic, and what is more, is currently available either from your local software dealer or directly from Infocom at a ridiculously low price, around $15 each for ZORK I, ZORK II, or ZORK III. Also available is the ZORK Trilogy package, containing all three games, again for an extremely low price. If you have not played ZORK yet, I urge you to run down to your software store, or to contact Infocom, and obtain your own copy of the ZORK trilogy! Believe me, it would more than be worthwhile at several times the very low price.
 
 [Press any key...]
+g
 
 [ Bottom of Crevice                                       Score: 0  Moves: 0 ]
 This is the bottom of a deep crevice, where you fell after the earthquake
@@ -71,113 +72,141 @@ The lamp is now lit.
 This is a narrow tunnel, extending from the bottom of the crevice, to the North of here, toward a footbridge South of here.
 
 > s
-[ Footbridge                                              Score: 0  Moves: 4 ]
-This is a narrow footbridge, extending over a rushing stream in a NorthSouth direction, from a narrow tunnel to your North. To the South, you see a huge cavern opening out.
-
-> s
-[ Great Cavern                                            Score: 0  Moves: 5 ]
-This is a huge cavern. The ceiling is much too high to see clearly. Wandering paths lead off in all directions, but most of them do not look inviting. The only clear exits are a Footbridge to the NorthEast, and, to the SouthWest, you see the entrance to a Dark Tunnel.
-
-> z
-[z -> wait]
-[ Great Cavern                                            Score: 0  Moves: 6 ]
+[ Narrow Tunnel                                           Score: 0  Moves: 4 ]
 A Huge Chicken Gizzard, dressed in a Top Hat and Tails, Tapdances into the room! He tips his hat to you, shakes the hat, and mumbles something. Nothing happens. He looks at the hat in a disappointed manner, then disappears. A Huge Chicken Gizzard, dressed in a Top Hat and Tails, tapdances into the room! He tips his hat to you, and then shakes the hat while yelling "GREASY"! Huge waves of grease pour out of the hat, covering you from head to toe! You try moving, but only manage to slip and slide!
 
 > z
 [z -> wait]
-[ Great Cavern                                            Score: 0  Moves: 7 ]
+[ Narrow Tunnel                                           Score: 0  Moves: 5 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Great Cavern                                            Score: 0  Moves: 8 ]
+[ Narrow Tunnel                                           Score: 0  Moves: 6 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Great Cavern                                            Score: 0  Moves: 9 ]
+[ Narrow Tunnel                                           Score: 0  Moves: 7 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Great Cavern                                           Score: 0  Moves: 10 ]
+[ Narrow Tunnel                                           Score: 0  Moves: 8 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Great Cavern                                           Score: 0  Moves: 11 ]
+[ Narrow Tunnel                                           Score: 0  Moves: 9 ]
 At last, the spell cast by the evil Gizzard ends, and you feel yourself free to move again!
 
-> z
-[z -> wait]
-[ Great Cavern                                           Score: 0  Moves: 12 ]
+> s
+[ Narrow Tunnel                                          Score: 0  Moves: 10 ]
 A Huge Chicken Gizzard, dressed in a Top Hat and Tails, tapdances into the room! He tips his hat to you, and then shakes the hat while yelling "GREASY"! Huge waves of grease pour out of the hat, covering you from head to toe! You try moving, but only manage to slip and slide!
 
 > z
 [z -> wait]
-[ Great Cavern                                           Score: 0  Moves: 13 ]
+[ Narrow Tunnel                                          Score: 0  Moves: 11 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Great Cavern                                           Score: 0  Moves: 14 ]
+[ Narrow Tunnel                                          Score: 0  Moves: 12 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Great Cavern                                           Score: 0  Moves: 15 ]
+[ Narrow Tunnel                                          Score: 0  Moves: 13 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Great Cavern                                           Score: 0  Moves: 16 ]
+[ Narrow Tunnel                                          Score: 0  Moves: 14 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Great Cavern                                           Score: 0  Moves: 17 ]
+[ Narrow Tunnel                                          Score: 0  Moves: 15 ]
+At last, the spell cast by the evil Gizzard ends, and you feel yourself free to move again!
+
+> s
+[ Footbridge                                             Score: 0  Moves: 16 ]
+This is a narrow footbridge, extending over a rushing stream in a NorthSouth direction, from a narrow tunnel to your North. To the South, you see a huge cavern opening out.
+
+> s
+[ Footbridge                                             Score: 0  Moves: 17 ]
+A Huge Chicken Gizzard, dressed in a Top Hat and Tails, tapdances into the room! He tips his hat to you, and then shakes the hat while yelling "GREASY"! Huge waves of grease pour out of the hat, covering you from head to toe! You try moving, but only manage to slip and slide!
+
+> z
+[z -> wait]
+[ Footbridge                                             Score: 0  Moves: 18 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Footbridge                                             Score: 0  Moves: 19 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Footbridge                                             Score: 0  Moves: 20 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Footbridge                                             Score: 0  Moves: 21 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Footbridge                                             Score: 0  Moves: 22 ]
+At last, the spell cast by the evil Gizzard ends, and you feel yourself free to move again!
+
+> s
+[ Great Cavern                                           Score: 0  Moves: 23 ]
+This is a huge cavern. The ceiling is much too high to see clearly. Wandering paths lead off in all directions, but most of them do not look inviting. The only clear exits are a Footbridge to the NorthEast, and, to the SouthWest, you see the entrance to a Dark Tunnel.
+
+> sw
+[ Great Cavern                                           Score: 0  Moves: 24 ]
+A Huge Chicken Gizzard, dressed in a Top Hat and Tails, tapdances into the room! He tips his hat to you, and then shakes the hat while yelling "GREASY"! Huge waves of grease pour out of the hat, covering you from head to toe! You try moving, but only manage to slip and slide!
+
+> z
+[z -> wait]
+[ Great Cavern                                           Score: 0  Moves: 25 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Great Cavern                                           Score: 0  Moves: 26 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Great Cavern                                           Score: 0  Moves: 27 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Great Cavern                                           Score: 0  Moves: 28 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Great Cavern                                           Score: 0  Moves: 29 ]
 At last, the spell cast by the evil Gizzard ends, and you feel yourself free to move again!
 
 > sw
-[ Dark Tunnel                                            Score: 0  Moves: 18 ]
+[ Dark Tunnel                                            Score: 0  Moves: 30 ]
 This is a long, dark tunnel, extending from the North to the SouthWest. Off to the SouthEast, a smaller side tunnel begins.
 
 > se
-[ Parking Lot                                            Score: 0  Moves: 19 ]
+[ Parking Lot                                            Score: 0  Moves: 31 ]
 This is a large, desolate parking lot, which continues off to the South. To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
 
-> z
-[z -> wait]
-[ Parking Lot                                            Score: 0  Moves: 20 ]
-A Huge Chicken Gizzard, dressed in a Top Hat and Tails, tapdances into the room! He tips his hat to you, and then shakes the hat while yelling "GREASY"! Huge waves of grease pour out of the hat, covering you from head to toe! You try moving, but only manage to slip and slide!
-
-> z
-[z -> wait]
-[ Parking Lot                                            Score: 0  Moves: 21 ]
-Time passes...
-
-> z
-[z -> wait]
-[ Parking Lot                                            Score: 0  Moves: 22 ]
-Time passes...
-
-> z
-[z -> wait]
-[ Parking Lot                                            Score: 0  Moves: 23 ]
-Time passes...
-
-> z
-[z -> wait]
-[ Parking Lot                                            Score: 0  Moves: 24 ]
-Time passes...
-
-> z
-[z -> wait]
-[ Parking Lot                                            Score: 0  Moves: 25 ]
-At last, the spell cast by the evil Gizzard ends, and you feel yourself free to move again!
-
 > in
-[ Picnic Area                                            Score: 0  Moves: 26 ]
+[ Picnic Area                                            Score: 0  Moves: 32 ]
+A Huge Chicken Gizzard, dressed in a Top Hat and Tails, Tapdances into the room! He tips his hat to you, shakes the hat, and mumbles something. Nothing happens. He looks at the hat in a disappointed manner, then disappears.
+
 This is a grassy picnic area in the middle of the parking lot. You can
 exit the picnic area back to the parking lot.
    This is a gasoline can. It is currently empty.
@@ -185,81 +214,70 @@ exit the picnic area back to the parking lot.
    You see an ordinary, strike anywhere wooden match.
 
 > get match
-[ Picnic Area                                            Score: 0  Moves: 27 ]
+[ Picnic Area                                            Score: 0  Moves: 33 ]
 You pick up the wooden match.
 
-> z
-[z -> wait]
-[ Picnic Area                                            Score: 0  Moves: 28 ]
-A Huge Chicken Gizzard, dressed in a Top Hat and Tails, tapdances into the room! He tips his hat to you, and then shakes the hat while yelling "GREASY"! Huge waves of grease pour out of the hat, covering you from head to toe! You try moving, but only manage to slip and slide!
-
 > get can
-[ Picnic Area                                            Score: 0  Moves: 29 ]
-You pick up the gasoline can.
-
-> z
-[z -> wait]
-[ Picnic Area                                            Score: 0  Moves: 30 ]
-Time passes...
-
-> z
-[z -> wait]
-[ Picnic Area                                            Score: 0  Moves: 31 ]
-Time passes...
-
-> z
-[z -> wait]
-[ Picnic Area                                            Score: 0  Moves: 32 ]
-Time passes...
-
-> z
-[z -> wait]
-[ Picnic Area                                            Score: 0  Moves: 33 ]
-At last, the spell cast by the evil Gizzard ends, and you feel yourself free to move again!
+[ Picnic Area                                            Score: 0  Moves: 34 ]
+A Huge Chicken Gizzard, dressed in a Top Hat and Tails, Tapdances into the room! He tips his hat to you, shakes the hat, and mumbles something. Nothing happens. He looks at the hat in a disappointed manner, then disappears. You pick up the gasoline can.
 
 > out
-[ Parking Lot                                            Score: 0  Moves: 34 ]
+[ Parking Lot                                            Score: 0  Moves: 35 ]
 This is a large, desolate parking lot, which continues off to the South. To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
 
 > n
-[ Dark Tunnel                                            Score: 0  Moves: 35 ]
+[ Dark Tunnel                                            Score: 0  Moves: 36 ]
 This is a long, dark tunnel, extending from the North to the SouthWest. Off to the SouthEast, a smaller side tunnel begins.
 
 > sw
-[ Stream Bank                                            Score: 0  Moves: 36 ]
-A Huge Chicken Gizzard, dressed in a Top Hat and Tails, Tapdances into the room! He tips his hat to you, shakes the hat, and mumbles something. Nothing happens. He looks at the hat in a disappointed manner, then disappears.
-
+[ Stream Bank                                            Score: 0  Moves: 37 ]
 This is the bank of the small stream you crossed over earlier by the footbridge. To the NorthEast, you see the entrance to the dark tunnel. Additional paths lead off to a large open area to the East, and toward a cloudy looking area to the South, as well as a path going West.
 
 > w
-[ Construction Site                                      Score: 0  Moves: 37 ]
+[ Construction Site                                      Score: 0  Moves: 38 ]
 This is a messy construction site. Paths lead East, North, and, to the SouthEast (where you see a low-lying cloud).
 
 > n
-[ Junkyard                                               Score: 0  Moves: 38 ]
-A Huge Chicken Gizzard, dressed in a Top Hat and Tails, Tapdances into the room! He tips his hat to you, shakes the hat, and mumbles something. Nothing happens. He looks at the hat in a disappointed manner, then disappears.
+[ Construction Site                                      Score: 0  Moves: 39 ]
+A Huge Chicken Gizzard, dressed in a Top Hat and Tails, tapdances into the room! He tips his hat to you, and then shakes the hat while yelling "GRANITE"! Sure enough, particles of granite billow out of the hat and surround you, turning you into a statue!
 
+> z
+[z -> wait]
+[ Construction Site                                      Score: 0  Moves: 40 ]
+At last, the spell cast by the evil Gizzard ends, and you feel yourself free to move again!
+
+> n
+[ Junkyard                                               Score: 0  Moves: 41 ]
 This is a Junkyard.  Exits lead South and North to an open area.
    An old Ford automobile sits here. Fuel is dripping from its' gasoline tank.
    You see some gasoline.
 
 > put gasoline in can
-[ Junkyard                                               Score: 0  Moves: 39 ]
+[ Junkyard                                               Score: 0  Moves: 42 ]
 
 > n
-[ Golf Course                                            Score: 0  Moves: 40 ]
+[ Junkyard                                               Score: 0  Moves: 43 ]
+A Huge Chicken Gizzard, dressed in a Top Hat and Tails, tapdances into the room! He tips his hat to you, and then shakes the hat while yelling "GRAPE"! A gush of wine comes pouring out of the hat, right into your mouth, where you have no choice but to swallow it! You become drunk, and can only stagger helplessly around!
+
+> z
+[z -> wait]
+[ Junkyard                                               Score: 0  Moves: 44 ]
+At last, the spell cast by the evil Gizzard ends, and you feel yourself free to move again!
+
+> n
+[ Golf Course                                            Score: 0  Moves: 45 ]
 This is a lovely golf course. To the West, you see the Fitness Club. A Junkyard mars the scenery to the South.
 
 > w
-[ Fitness Club                                           Score: 0  Moves: 41 ]
+[ Fitness Club                                           Score: 0  Moves: 46 ]
 This is the Fitness Club. Exits lead North (to the street) and East to the Golf Course.  To the West is the door to the shower room.
 
 > n
-[ Street                                                 Score: 0  Moves: 42 ]
+[ Street                                                 Score: 0  Moves: 47 ]
 This is a street. To the South, you see the entrance to the Fitness Club. To the North, there is a ramshackle building.
 
 > n
-[ Biker's ClubHouse                                      Score: 0  Moves: 43 ]
+[ Biker's ClubHouse                                      Score: 0  Moves: 48 ]
 This is the Biker's Club Headquarters. Exits lead South (to the Street),
 East (to the back room of the club), and West (to another building). If
 there are any bikers around, I would suggest you head back out the way
@@ -267,7 +285,7 @@ you came in, FAST!
    A filthy, angry, and huge biker is coming toward you with a lead pipe!
 
 > s
-[ Street                                                 Score: 0  Moves: 44 ]
+[ Street                                                 Score: 0  Moves: 49 ]
 Oh, Oh! The biker starts to follow you. And I don't think it's because he likes you, either!
 
 This is a street. To the South, you see the entrance to the Fitness Club.
@@ -275,14 +293,14 @@ To the North, there is a ramshackle building.
    A filthy, angry, and huge biker is coming toward you with a lead pipe!
 
 > s
-[ Fitness Club                                           Score: 0  Moves: 45 ]
+[ Fitness Club                                           Score: 0  Moves: 50 ]
 This is the Fitness Club. Exits lead North (to the street) and East to the
 Golf Course.  To the West is the door to the shower room.
    A filthy, angry, and huge biker is coming toward you with a lead pipe!
 The biker seems to be getting angrier.
 
 > w
-[ Shower Room                                            Score: 0  Moves: 46 ]
+[ Shower Room                                            Score: 0  Moves: 51 ]
 This is the shower room of the fitness club. The showers are all turned on,
 filling the room with so much steam that you can only barely see the
 doorway to the East where you came in.
@@ -291,35 +309,27 @@ The biker seems to be getting angrier.
 
 > z
 [z -> wait]
-[ Shower Room                                           Score: 10  Moves: 47 ]
+[ Shower Room                                           Score: 10  Moves: 52 ]
 The angry biker follows you into the Shower room. He takes one look at the showers (from his appearance, he hasn't seen a shower in a long, long time!) which are quickly cleaning off his years of accrued filth, and rips out the plumbing in a rage! Unfortunately (for the biker, that is), the pipes fall on him, knocking him out cold, as well as stopping the showers!
 
 This is the shower room of the fitness club. Now that the biker broke the showers, you can see not only the doorway to the East, but also that there is a second exit to the West.
 
-> z
-[z -> wait]
-[ Shower Room                                           Score: 10  Moves: 48 ]
-A Huge Chicken Gizzard, dressed in a Top Hat and Tails, tapdances into the room! He tips his hat to you, and then shakes the hat while yelling "GRANITE"! Sure enough, particles of granite billow out of the hat and surround you, turning you into a statue!
-
-> z
-[z -> wait]
-[ Shower Room                                           Score: 10  Moves: 49 ]
-At last, the spell cast by the evil Gizzard ends, and you feel yourself free to move again!
-
 > e
-[ Fitness Club                                          Score: 10  Moves: 50 ]
+[ Fitness Club                                          Score: 10  Moves: 53 ]
 This is the Fitness Club. Exits lead North (to the street) and East to the Golf Course.  To the West is the door to the shower room.
 
 > n
-[ Street                                                Score: 10  Moves: 51 ]
+[ Street                                                Score: 10  Moves: 54 ]
+A Huge Chicken Gizzard, dressed in a Top Hat and Tails, Tapdances into the room! He tips his hat to you, shakes the hat, and mumbles something. Nothing happens. He looks at the hat in a disappointed manner, then disappears.
+
 This is a street. To the South, you see the entrance to the Fitness Club. To the North, there is a ramshackle building.
 
 > n
-[ Biker's ClubHouse                                     Score: 10  Moves: 52 ]
+[ Biker's ClubHouse                                     Score: 10  Moves: 55 ]
 This is the Biker's Club Headquarters. Exits lead South (to the Street), East (to the back room of the club), and West (to another building). If there are any bikers around, I would suggest you head back out the way you came in, FAST!
 
 > w
-[ Bank                                                  Score: 15  Moves: 53 ]
+[ Bank                                                  Score: 15  Moves: 56 ]
 This is the local bank. It seems strange, but the only exit is through
 the Biker's Club to the East. May not be good for keeping customers,
 but I'll bet the bank doesn't get robbed (at least not by anyone other than
@@ -327,15 +337,15 @@ the bikers!)
    You see a jar of metal polish.
 
 > get polish
-[ Bank                                                  Score: 15  Moves: 54 ]
+[ Bank                                                  Score: 15  Moves: 57 ]
 You pick up the metal polish.
 
 > e
-[ Biker's ClubHouse                                     Score: 15  Moves: 55 ]
+[ Biker's ClubHouse                                     Score: 15  Moves: 58 ]
 This is the Biker's Club Headquarters. Exits lead South (to the Street), East (to the back room of the club), and West (to another building). If there are any bikers around, I would suggest you head back out the way you came in, FAST!
 
 > e
-[ Bikers' Back Room                                     Score: 20  Moves: 56 ]
+[ Bikers' Back Room                                     Score: 20  Moves: 59 ]
 As you walk into the biker's back room, you see a beautiful girl. She is sobbing and obviously afraid of the biker you have just disposed of. You feel sorry for the poor girl, who has clearly been taken advantage of by the nasty biker.
 
 This is the back room of the Biker's club. There is an unmade bed here.
@@ -344,7 +354,7 @@ The only exit is West to the main room.
 
 > z
 [z -> wait]
-[ Picnic Area                                           Score: 20  Moves: 57 ]
+[ Picnic Area                                           Score: 20  Moves: 60 ]
 The girl exclaims, "Thank you! You have saved me from that awful Biker! Now I can go home to my parents, who are probably worried sick about me!"
 
 You walk the girl back to the parked motorcycle in the picnic area, where, before she rides the cycle home to her parents, she opens a compartment in the cycle and takes out a pair of Leather Motorcycle Boots, which she hands to you. "You might as well take these. They belonged to that evil Biker, and I sure don't need them! You might get some use out of them, since they seem to be your size." Then she rides the motorcycle away, waving goodbye to you.
@@ -352,198 +362,140 @@ You walk the girl back to the parked motorcycle in the picnic area, where, befor
 This is a grassy picnic area in the middle of the parking lot. You can exit the picnic area back to the parking lot.
 
 > wear boots
-[ Picnic Area                                           Score: 20  Moves: 58 ]
+[ Picnic Area                                           Score: 20  Moves: 61 ]
 You put on the boots.
 
 > out
-[ Parking Lot                                           Score: 20  Moves: 59 ]
+[ Parking Lot                                           Score: 20  Moves: 62 ]
 This is a large, desolate parking lot, which continues off to the South. To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
 
 > sw
-[ Smoke-filled Room                                     Score: 20  Moves: 60 ]
+[ Smoke-filled Room                                     Score: 20  Moves: 63 ]
 This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
 
 > n
-[ Cajun Chicken House                                   Score: 20  Moves: 61 ]
-This is a fast-food restaurant specializing in spicy Cajun fried chicken.
-The exit is North.
-   You see the tearful Cajun Fried Chicken Cook here.
-
-> n
-[ Smoke-filled Room                                     Score: 20  Moves: 62 ]
-This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
-
-> n
-[ Parking Lot                                           Score: 20  Moves: 63 ]
-This is the south end of the parking lot, which continues to the north.
-A path leads West toward a cloudy area.
-   A group of mean-looking Bikers is here.
-
-> w
-[ Smoke-filled Room                                     Score: 20  Moves: 64 ]
-This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
-
-> n
-[ Parking Lot                                           Score: 20  Moves: 65 ]
-This is the south end of the parking lot, which continues to the north.
-A path leads West toward a cloudy area.
-   A group of mean-looking Bikers is here.
-
-> w
-[ Smoke-filled Room                                     Score: 20  Moves: 66 ]
-This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
-
-> n
-[ Parking Lot                                           Score: 20  Moves: 67 ]
-This is a large, desolate parking lot, which continues off to the South. To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
-
-> sw
-[ Smoke-filled Room                                     Score: 20  Moves: 68 ]
-This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
-
-> n
-[ Construction Site                                     Score: 20  Moves: 69 ]
-This is a messy construction site. Paths lead East, North, and, to the SouthEast (where you see a low-lying cloud).
-
-> se
-[ Smoke-filled Room                                     Score: 20  Moves: 70 ]
-This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
-
-> n
-[ Outside Burlesque Theater                             Score: 20  Moves: 71 ]
+[ Outside Burlesque Theater                             Score: 20  Moves: 64 ]
 You find yourself outside the Burlesque Theater, which is to your South.
 You hear the sound of tapdancing coming from the Theater. The smoke-filled
 room is back to your NorthEast.
    You see a stick of dynamite.
 
 > get dynamite
-[ Outside Burlesque Theater                             Score: 20  Moves: 72 ]
+[ Outside Burlesque Theater                             Score: 20  Moves: 65 ]
 You pick up the dynamite stick.
 
 > ne
-[ Smoke-filled Room                                     Score: 20  Moves: 73 ]
+[ Smoke-filled Room                                     Score: 20  Moves: 66 ]
 This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
 
 > n
-[ Parking Lot                                           Score: 20  Moves: 74 ]
+[ Cajun Chicken House                                   Score: 20  Moves: 67 ]
+This is a fast-food restaurant specializing in spicy Cajun fried chicken.
+The exit is North.
+   You see the tearful Cajun Fried Chicken Cook here.
+
+> n
+[ Smoke-filled Room                                     Score: 20  Moves: 68 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Parking Lot                                           Score: 20  Moves: 69 ]
 This is the south end of the parking lot, which continues to the north.
 A path leads West toward a cloudy area.
    A group of mean-looking Bikers is here.
-The bikers seems to be getting angrier.
 
 > w
-[ Smoke-filled Room                                     Score: 20  Moves: 75 ]
+[ Smoke-filled Room                                     Score: 20  Moves: 70 ]
 This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
 
 > n
-[ Riddle Room                                           Score: 20  Moves: 76 ]
-This is the Riddle Room. In addition to the exit to the NorthWest, there is a door to the East. A large sign above the door says:
-
-       To open this door, you must answer the following riddle:
-
-       What is hotter than dynamite?
-
-   The door to the East is currently closed.
-
-> nw
-[ Smoke-filled Room                                     Score: 20  Moves: 77 ]
-This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
-
-> n
-[ Parking Lot                                           Score: 20  Moves: 78 ]
+[ Parking Lot                                           Score: 20  Moves: 71 ]
 This is a large, desolate parking lot, which continues off to the South. To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
 
 > sw
-[ Smoke-filled Room                                     Score: 20  Moves: 79 ]
+[ Smoke-filled Room                                     Score: 20  Moves: 72 ]
 This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
 
 > n
-[ Outside Burlesque Theater                             Score: 20  Moves: 80 ]
+[ Cajun Chicken House                                   Score: 20  Moves: 73 ]
+This is a fast-food restaurant specializing in spicy Cajun fried chicken.
+The exit is North.
+   You see the tearful Cajun Fried Chicken Cook here.
+
+> n
+[ Smoke-filled Room                                     Score: 20  Moves: 74 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Outside Burlesque Theater                             Score: 20  Moves: 75 ]
 You find yourself outside the Burlesque Theater, which is to your South. You hear the sound of tapdancing coming from the Theater. The smoke-filled room is back to your NorthEast.
 
 > ne
-[ Smoke-filled Room                                     Score: 20  Moves: 81 ]
+[ Smoke-filled Room                                     Score: 20  Moves: 76 ]
 This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
 
 > n
-[ Parking Lot                                           Score: 20  Moves: 82 ]
-This is a large, desolate parking lot, which continues off to the South. To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
+[ Outside Burlesque Theater                             Score: 20  Moves: 77 ]
+You find yourself outside the Burlesque Theater, which is to your South. You hear the sound of tapdancing coming from the Theater. The smoke-filled room is back to your NorthEast.
 
-> sw
-[ Smoke-filled Room                                     Score: 20  Moves: 83 ]
+> ne
+[ Smoke-filled Room                                     Score: 20  Moves: 78 ]
 This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
 
 > n
-[ Riddle Room                                           Score: 20  Moves: 84 ]
-This is the Riddle Room. In addition to the exit to the NorthWest, there is a door to the East. A large sign above the door says:
+[ Outside Burlesque Theater                             Score: 20  Moves: 79 ]
+You find yourself outside the Burlesque Theater, which is to your South. You hear the sound of tapdancing coming from the Theater. The smoke-filled room is back to your NorthEast.
 
-       To open this door, you must answer the following riddle:
-
-       What is hotter than dynamite?
-
-   The door to the East is currently closed.
-
-> nw
-[ Smoke-filled Room                                     Score: 20  Moves: 85 ]
+> ne
+[ Smoke-filled Room                                     Score: 20  Moves: 80 ]
 This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
 
 > n
-[ Parking Lot                                           Score: 20  Moves: 86 ]
-This is the south end of the parking lot, which continues to the north.
-A path leads West toward a cloudy area.
-   A group of mean-looking Bikers is here.
-The bikers seems to be getting angrier.
+[ Stream Bank                                           Score: 20  Moves: 81 ]
+This is the bank of the small stream you crossed over earlier by the footbridge. To the NorthEast, you see the entrance to the dark tunnel. Additional paths lead off to a large open area to the East, and toward a cloudy looking area to the South, as well as a path going West.
 
-> w
-[ Smoke-filled Room                                     Score: 20  Moves: 87 ]
+> s
+[ Smoke-filled Room                                     Score: 20  Moves: 82 ]
 This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
 
 > n
-[ Parking Lot                                           Score: 20  Moves: 88 ]
-This is a large, desolate parking lot, which continues off to the South. To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
-
-> sw
-[ Smoke-filled Room                                     Score: 20  Moves: 89 ]
-This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
-
-> n
-[ Construction Site                                     Score: 20  Moves: 90 ]
+[ Construction Site                                     Score: 20  Moves: 83 ]
 This is a messy construction site. Paths lead East, North, and, to the SouthEast (where you see a low-lying cloud).
 
 > n
-[ Junkyard                                              Score: 20  Moves: 91 ]
+[ Junkyard                                              Score: 20  Moves: 84 ]
 This is a Junkyard.  Exits lead South and North to an open area.
    An old Ford automobile sits here. Fuel is dripping from its' gasoline tank.
    You see some gasoline.
 
 > n
-[ Golf Course                                           Score: 20  Moves: 92 ]
+[ Golf Course                                           Score: 20  Moves: 85 ]
 This is a lovely golf course. To the West, you see the Fitness Club. A Junkyard mars the scenery to the South.
 
 > w
-[ Fitness Club                                          Score: 20  Moves: 93 ]
+[ Fitness Club                                          Score: 20  Moves: 86 ]
 This is the Fitness Club. Exits lead North (to the street) and East to the Golf Course.  To the West is the door to the shower room.
 
 > w
-[ Shower Room                                           Score: 20  Moves: 94 ]
+[ Shower Room                                           Score: 20  Moves: 87 ]
 This is the shower room of the fitness club. Now that the biker broke the showers, you can see not only the doorway to the East, but also that there is a second exit to the West.
 
 > w
-[ Base of Dam                                           Score: 20  Moves: 95 ]
+[ Base of Dam                                           Score: 20  Moves: 88 ]
 This is the base of a large brick dam. To the east is the Shower room of
 the fitness club. You can see a glimmer off to the West.
    The dam has a hole in it from which water is gushing, blocking the path.
 
 > plug dam
-[ Base of Dam                                           Score: 20  Moves: 96 ]
+[ Base of Dam                                           Score: 20  Moves: 89 ]
 You cleverly plug up the hole in the dam with the dynamite. Now the passageway to the West can be reached.
 
 > w
-[ West of the Dam                                       Score: 20  Moves: 97 ]
+[ West of the Dam                                       Score: 20  Moves: 90 ]
 You are to the west of the dam, which you can reach by going East. To your West, you see the glimmer of Gold! Unfortunately, there is a deep pool of water, spilled from the dam, between you and the gold. The pool looks too deep to get through, at least in your ordinary shoes.
 
 > w
-[ Giant Kitchen                                         Score: 25  Moves: 98 ]
+[ Giant Kitchen                                         Score: 25  Moves: 91 ]
 This is the largest kitchen you have ever seen! The stove is 20 feet high,
 and the refrigerator stretches out of sight above! Everything in the
 kitchen, even the pots and pans, are correspondingly huge!
@@ -551,63 +503,149 @@ The only way out is East where you came in.
    You see an enormous copper skillet here.
 
 > get skillet
-[ Giant Kitchen                                         Score: 25  Moves: 99 ]
+[ Giant Kitchen                                         Score: 25  Moves: 92 ]
 You pick up the huge skillet.
 
 > e
-[ West of the Dam                                      Score: 25  Moves: 100 ]
+[ West of the Dam                                       Score: 25  Moves: 93 ]
 You are to the west of the dam, which you can reach by going East. To your West, you see the glimmer of Gold! Unfortunately, there is a deep pool of water, spilled from the dam, between you and the gold. The pool looks too deep to get through, at least in your ordinary shoes.
 
 > e
-[ Base of Dam                                          Score: 25  Moves: 101 ]
+[ Base of Dam                                           Score: 25  Moves: 94 ]
 This is the base of a large brick dam. To the east is the Shower room of
 the fitness club. You can see a glimmer off to the West.
    The dam has a hole in it which you have now plugged with the dynamite.
 
 > e
-[ Shower Room                                          Score: 25  Moves: 102 ]
+[ Shower Room                                           Score: 25  Moves: 95 ]
 This is the shower room of the fitness club. Now that the biker broke the showers, you can see not only the doorway to the East, but also that there is a second exit to the West.
 
 > e
-[ Fitness Club                                         Score: 25  Moves: 103 ]
+[ Fitness Club                                          Score: 25  Moves: 96 ]
 This is the Fitness Club. Exits lead North (to the street) and East to the Golf Course.  To the West is the door to the shower room.
 
 > e
-[ Golf Course                                          Score: 25  Moves: 104 ]
+[ Golf Course                                           Score: 25  Moves: 97 ]
 This is a lovely golf course. To the West, you see the Fitness Club. A Junkyard mars the scenery to the South.
 
 > s
-[ Junkyard                                             Score: 25  Moves: 105 ]
+[ Junkyard                                              Score: 25  Moves: 98 ]
 This is a Junkyard.  Exits lead South and North to an open area.
    An old Ford automobile sits here. Fuel is dripping from its' gasoline tank.
    You see some gasoline.
 
 > s
-[ Construction Site                                    Score: 25  Moves: 106 ]
+[ Construction Site                                     Score: 25  Moves: 99 ]
 This is a messy construction site. Paths lead East, North, and, to the SouthEast (where you see a low-lying cloud).
 
 > se
-[ Smoke-filled Room                                    Score: 25  Moves: 107 ]
+[ Smoke-filled Room                                    Score: 25  Moves: 100 ]
 This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
 
 > n
-[ Outside Burlesque Theater                            Score: 25  Moves: 108 ]
+[ Outside Burlesque Theater                            Score: 25  Moves: 101 ]
 You find yourself outside the Burlesque Theater, which is to your South. You hear the sound of tapdancing coming from the Theater. The smoke-filled room is back to your NorthEast.
 
 > ne
-[ Smoke-filled Room                                    Score: 25  Moves: 109 ]
+[ Smoke-filled Room                                    Score: 25  Moves: 102 ]
 This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
 
 > n
-[ Outside Burlesque Theater                            Score: 25  Moves: 110 ]
+[ Construction Site                                    Score: 25  Moves: 103 ]
+This is a messy construction site. Paths lead East, North, and, to the SouthEast (where you see a low-lying cloud).
+
+> se
+[ Smoke-filled Room                                    Score: 25  Moves: 104 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Construction Site                                    Score: 25  Moves: 105 ]
+This is a messy construction site. Paths lead East, North, and, to the SouthEast (where you see a low-lying cloud).
+
+> se
+[ Smoke-filled Room                                    Score: 25  Moves: 106 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Outside Burlesque Theater                            Score: 25  Moves: 107 ]
 You find yourself outside the Burlesque Theater, which is to your South. You hear the sound of tapdancing coming from the Theater. The smoke-filled room is back to your NorthEast.
 
 > ne
-[ Smoke-filled Room                                    Score: 25  Moves: 111 ]
+[ Smoke-filled Room                                    Score: 25  Moves: 108 ]
 This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
 
 > n
-[ Riddle Room                                          Score: 25  Moves: 112 ]
+[ Outside Burlesque Theater                            Score: 25  Moves: 109 ]
+You find yourself outside the Burlesque Theater, which is to your South. You hear the sound of tapdancing coming from the Theater. The smoke-filled room is back to your NorthEast.
+
+> ne
+[ Smoke-filled Room                                    Score: 25  Moves: 110 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Construction Site                                    Score: 25  Moves: 111 ]
+This is a messy construction site. Paths lead East, North, and, to the SouthEast (where you see a low-lying cloud).
+
+> se
+[ Smoke-filled Room                                    Score: 25  Moves: 112 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Cajun Chicken House                                  Score: 25  Moves: 113 ]
+This is a fast-food restaurant specializing in spicy Cajun fried chicken.
+The exit is North.
+   You see the tearful Cajun Fried Chicken Cook here.
+
+> n
+[ Smoke-filled Room                                    Score: 25  Moves: 114 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Construction Site                                    Score: 25  Moves: 115 ]
+This is a messy construction site. Paths lead East, North, and, to the SouthEast (where you see a low-lying cloud).
+
+> se
+[ Smoke-filled Room                                    Score: 25  Moves: 116 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Construction Site                                    Score: 25  Moves: 117 ]
+This is a messy construction site. Paths lead East, North, and, to the SouthEast (where you see a low-lying cloud).
+
+> se
+[ Smoke-filled Room                                    Score: 25  Moves: 118 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Stream Bank                                          Score: 25  Moves: 119 ]
+This is the bank of the small stream you crossed over earlier by the footbridge. To the NorthEast, you see the entrance to the dark tunnel. Additional paths lead off to a large open area to the East, and toward a cloudy looking area to the South, as well as a path going West.
+
+> s
+[ Smoke-filled Room                                    Score: 25  Moves: 120 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Cajun Chicken House                                  Score: 25  Moves: 121 ]
+This is a fast-food restaurant specializing in spicy Cajun fried chicken.
+The exit is North.
+   You see the tearful Cajun Fried Chicken Cook here.
+
+> n
+[ Smoke-filled Room                                    Score: 25  Moves: 122 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Parking Lot                                          Score: 25  Moves: 123 ]
+This is the south end of the parking lot, which continues to the north.
+A path leads West toward a cloudy area.
+   A group of mean-looking Bikers is here.
+
+> w
+[ Smoke-filled Room                                    Score: 25  Moves: 124 ]
+This room is filled with smoke, smoke so thick you can't see where you are going. The smoke is so thick, it seems that several political conventions must have shared this room recently.  Exits seem to go off in almost all directions, but you can't really tell what direction is what.
+
+> n
+[ Riddle Room                                          Score: 25  Moves: 125 ]
 This is the Riddle Room. In addition to the exit to the NorthWest, there is a door to the East. A large sign above the door says:
 
        To open this door, you must answer the following riddle:
@@ -617,52 +655,52 @@ This is the Riddle Room. In addition to the exit to the NorthWest, there is a do
    The door to the East is currently closed.
 
 > cajun food
-[ Riddle Room                                          Score: 25  Moves: 113 ]
+[ Riddle Room                                          Score: 25  Moves: 126 ]
 As you correctly answer the riddle, the door to the East opens without
   fanfare.
 
 > e
-[ Bottom of Escalator                                  Score: 25  Moves: 114 ]
+[ Bottom of Escalator                                  Score: 25  Moves: 127 ]
 You are at the bottom of an escalator, leading upward a dizzying height.
 An escalator is essential here, since it is clearly too far to climb on
 foot. The doorway to the Riddle Room to the West is now open.
    An escalator leads upward. Unfortunately, the escalator is currently off.
 
 > fill escalator
-[ Bottom of Escalator                                  Score: 35  Moves: 115 ]
+[ Bottom of Escalator                                  Score: 35  Moves: 128 ]
 As you fill the escalator with fuel, the auto-starter detects the fuel in the tank and starts the motor. Now you can take the escalator!
 
 > u
-[ Top of Escalator                                     Score: 35  Moves: 116 ]
+[ Top of Escalator                                     Score: 35  Moves: 129 ]
 This is the top of the long escalator, which is now running down as well as up. You also see an open doorway to the North.
 
 > n
-[ Robot Room                                           Score: 35  Moves: 117 ]
+[ Robot Room                                           Score: 35  Moves: 130 ]
 This is a robot storage and repair room. The only exit is South.
 There is a large power switch here. There is some writing on the switch.
    There is a large power switch, with writing on it.
    A large metal robot is in the room. He seems angry at you!
 
 > polish robot
-[ Robot Room                                           Score: 45  Moves: 118 ]
+[ Robot Room                                           Score: 45  Moves: 131 ]
 You quickly begin to polish the rusty robot. You polish and polish, until you end up completely polishing him away! There is nothing left, you have polished him down to nothing! Smart thinking!
 
 > flip switch
-[ Robot Room                                           Score: 45  Moves: 119 ]
+[ Robot Room                                           Score: 45  Moves: 132 ]
 
 > s
-[ Top of Escalator                                     Score: 45  Moves: 120 ]
+[ Top of Escalator                                     Score: 45  Moves: 133 ]
 This is the top of the long escalator, which is now running down as well as up. You also see an open doorway to the North.
 
 > d
-[ Bottom of Escalator                                  Score: 45  Moves: 121 ]
+[ Bottom of Escalator                                  Score: 45  Moves: 134 ]
 You are at the bottom of an escalator, leading upward a dizzying height.
 An escalator is essential here, since it is clearly too far to climb on
 foot. The doorway to the Riddle Room to the West is now open.
    An escalator leads upward. Now it is working!
 
 > w
-[ Riddle Room                                          Score: 45  Moves: 122 ]
+[ Riddle Room                                          Score: 45  Moves: 135 ]
 This is the Riddle Room. In addition to the exit to the NorthWest, there is a door to the East. A large sign above the door says:
 
        To open this door, you must answer the following riddle:
@@ -672,25 +710,25 @@ This is the Riddle Room. In addition to the exit to the NorthWest, there is a do
    The door to the East is standing open, since you have answered the riddle.
 
 > nw
-[ Smoke-filled Room                                    Score: 45  Moves: 123 ]
+[ Smoke-filled Room                                    Score: 45  Moves: 136 ]
 Now that the ventilation system has cleared the room, you can see exits going in all directions except Up and Down.
 
 > s
-[ Cajun Chicken House                                  Score: 45  Moves: 124 ]
+[ Cajun Chicken House                                  Score: 45  Moves: 137 ]
 This is a fast-food restaurant specializing in spicy Cajun fried chicken.
 The exit is North.
    You see the tearful Cajun Fried Chicken Cook here.
 
 > give skillet to cook
-[ Cajun Chicken House                                  Score: 60  Moves: 125 ]
+[ Cajun Chicken House                                  Score: 60  Moves: 138 ]
 The grateful cook quickly rounds up the wandering Gizzard, and fries it in a spicy Cajun mixture to a golden brown! Now you need never worry about the Gizzard again!
 
 > n
-[ Smoke-filled Room                                    Score: 60  Moves: 126 ]
+[ Smoke-filled Room                                    Score: 60  Moves: 139 ]
 Now that the ventilation system has cleared the room, you can see exits going in all directions except Up and Down.
 
 > w
-[ AT Room                                              Score: 65  Moves: 127 ]
+[ AT Room                                              Score: 65  Moves: 140 ]
 Now that you have finally made it to this room, you are a bit disappointed.
 This is the AT room, where the programmer worked. But the computer is gone
 now, and all that is left is a table with scattered disks of software.
@@ -698,23 +736,23 @@ The only exit is East.
    This is a debugger program, for removing "bugs" from computer programs.
 
 > get program
-[ AT Room                                              Score: 65  Moves: 128 ]
+[ AT Room                                              Score: 65  Moves: 141 ]
 You pick up the debugger program.
 
 > e
-[ Smoke-filled Room                                    Score: 65  Moves: 129 ]
+[ Smoke-filled Room                                    Score: 65  Moves: 142 ]
 Now that the ventilation system has cleared the room, you can see exits going in all directions except Up and Down.
 
 > sw
-[ Outside Burlesque Theater                            Score: 65  Moves: 130 ]
+[ Outside Burlesque Theater                            Score: 65  Moves: 143 ]
 You find yourself outside the Burlesque Theater, which is to your South. You hear the sound of tapdancing coming from the Theater. The smoke-filled room is back to your NorthEast.
 
 > s
-[ Burlesque                                            Score: 65  Moves: 131 ]
+[ Burlesque                                            Score: 65  Moves: 144 ]
 This darkened Burlesque theater is quite empty now. Everyone has run away (or worse) due to the TapDancing Chicken Gizzard on the loose! You can go North back to the sidewalk. Another door leads South.
 
 > s
-[ Programmer's Den                                     Score: 65  Moves: 132 ]
+[ Programmer's Den                                     Score: 65  Moves: 145 ]
 This is the Programmer's Den. The programmer is sitting at his desk,
 pulling his hair out.  He explains to you that you can't go any further in
 the game, because it is still full of bugs, and he can't fix them.  Doors
@@ -723,10 +761,10 @@ are to the North and the South.
    You see the Author of this game, pulling his hair out.
 
 > give debugger to programmer
-[ Programmer's Den                                     Score: 80  Moves: 133 ]
+[ Programmer's Den                                     Score: 80  Moves: 146 ]
 
 > s
-[ Entrance to PORK III                                Score: 100  Moves: 133 ]
+[ Entrance to PORK III                                Score: 100  Moves: 146 ]
 Congratulations! You have successfully completed PORK II! You are now ready for PORK III (as soon as someone writes it). In the meantime, please remember what we said about the ZORK series at the beginning of this Parody. If you have not played the ZORK series (ZORK I, ZORK II, and ZORK III) from Infocom yet, please go out to your dealer (or call Infocom, you can order directly from them) and get the ZORK series. You will find ZORK a much better game than this Parody. And like I said, the original ZORK series is available at a price so cheap that you can't afford NOT to buy them!
 
 ***** You have won! *****

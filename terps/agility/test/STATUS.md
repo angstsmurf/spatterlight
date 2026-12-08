@@ -23,7 +23,6 @@ there; NOWIN games have no reachable win.
 | Adventure in Humongous Cave | PARTIAL | 40/1000 | Short opening route only (2 of 37 treasures); full solution not derived. No bug found. |
 | Sanity Clause | PARTIAL | 0 (0 of 18 locations) | Opening only; no solution available, game needs ~5 trips round the world. No bug found. |
 | Castle of the Alchemists | PARTIAL | 65/1000 | Short smoke route only (lance, mural); full win needs most of a very large combat game, not derived |
-| The Pyramids of Mars | PARTIAL | 59/105 | AGiliTy bug: TARDIS "pull lever" closes the doors again in the same turn, so Mars cannot be explored |
 | Oceana | PARTIAL | 25/300 | the blue card goes into the blue slot; rest of the game not solved |
 | Witchfinder | PARTIAL | 15/310 | opening only, not solved for lack of time budget; no interpreter fault seen |
 | Tamoret | PARTIAL | 15/500 | opening only, large game not solved for lack of time budget; no interpreter fault seen |
@@ -51,10 +50,10 @@ Notes written down while each route was derived. All were checked against the or
 
 ## Open interpreter questions (2026-12-08)
 
-- The Pyramids of Mars: `pull lever` opens and closes the TARDIS doors in one turn; AGT 1.35 only opens them. Confirmed, not fixed.
-- The Multi-Dimensional Thief: `order 2471` takes the number, not the object with that synonym (`order #2471` works). Not compared with the original.
-- Shape Shifter: `get in car` is read as "enter"; the game's command is `get car in car`. Not compared with the original.
-- Space Mule: `push 4` also prints "What do you want to push?". Not compared with the original.
+- The Pyramids of Mars: `pull lever` opened and closed the TARDIS doors in one turn. Fixed; see "Command order" below.
+- The Multi-Dimensional Thief: `order 2471` took the number, not the object with that synonym. Fixed; see "Numbers that name objects" below.
+- Shape Shifter: `get in car` is read as "enter"; the game's command is `get car in car`. Not compared: the game folder has no runtime (no RUN.EXE).
+- Space Mule: `push 4` also printed "What do you want to push?". Fixed; see "Classic redirects" below.
 
 ## Bug confirmation (2026-12-07, original DOS runtimes in DOSBox)
 
@@ -90,3 +89,46 @@ Results:
 - Cliff Diver 1 wins 450/450.
 - PORK II wins 100/100.
 - Pilot's script takes the candy out of the worn pocket.
+
+## Command order in classic AGT (2026-12-08)
+
+AGiliTy sorted all commands by verb.  The original runtimes before 1.5 don't sort them:
+- They scan a verb from its first command to its last command, in file order.
+- Every ANY command lying inside that range runs there as well, so an ANY command can run twice in one turn: once in the ANY pass at the start of the turn and again inside the verb's range.
+
+Evidence:
+- The AGT 1.7 Pascal source works this way: PERFORM_Special_CMDS with StartingIndex/EndingIndex.
+- The 1.35 RUN.EXE agrees on a test game (LEV.*) with PULL, ANY, PULL, ANY and PUSH commands. `pull lever` prints the ANY messages M2 M4, then M1 M2 M3; AGiliTy now prints the same.
+
+Fix:
+- gamedata.c sort_cmd sorts only for AGT 1.5 and later.
+
+Effect on the suite:
+- The Pyramids of Mars: in the TARDIS, `pull lever` opens the doors, then an ANY command between the two lever commands ends the turn before the second one can close them. Mars now wins 105/105. The faithful order also drains the emerald ring twice per move, so the second courtyard visit uses the mummy wrappings.
+- Random events moved in 12 other games:
+  - Lost their wins and were re-routed: Heather's Easter Egg Hunt, My First Stupid Game, Jubilee Road, Quest for the Black Pearl, Philip, The Pilot, PORK II, The Game of Recovery, The Books of Tarotia.
+  - Re-blessed, still winning: the-game, Dragons in Chocolate Land, House 2 House. House 2 House needed one more wait to keep 455.
+- Quest for the Black Pearl now wins 385/400 (was 380): the clock rules run twice on get, put, read and turn, so the route was rebuilt to catch the 8 pm helicopter.
+
+## Classic redirects (2026-12-08)
+
+Space Mule: `push 4` runs a command that redirects to `read console`. The original (MULE's own RUN.EXE in DOSBox) prints the console's short description, "Facing the chair is the Main Control console."; AGiliTy printed "What do you want to push?".
+
+The AGT 1.7 source gives two rules, both now in AGiliTy for versions before 1.5:
+- ReDirectTo replaces the words. Noun_Number keeps the player's object when there is one; with none (or a number), it looks the header's noun up by name, a visible one first. metacommand.c classic_redirect_obj. The ANY pass redirects copies of the words, so it never changes the player's objects.
+- READ on a readable noun with no TEXT prints its short description (Read_Noun -> Describe_It('TEXT')). runverb.c v_read.
+
+## Numbers that name objects (2026-12-08)
+
+The Multi-Dimensional Thief's mystery object has the synonyms 2471 and #2471. RUNF 1.5F in DOSBox answers `get 2471` and `examine 2471` with "There isn't any object here.", so the number names the object even out of sight. AGiliTy took it as a bare number ("You see nothing unexpected."). parser.c now adds the number record only when no object has the word; the object record still carries the value. AGiliTy's wording is "There isn't any 2471 here." (the typed word, not the noun's name).
+
+## Original-format saves (2026-12-08)
+
+The harness binary (harness/os_glk_headless.c, not the app) has a command `#classicsave NAME`. It writes NAME.$AV in the current directory in the save format of the original DOS runtimes, so a position reached in AGiliTy can be restored in DOSBox:
+- The format is AGT 1.7's (saverest.pa4): text, one value per CRLF line. RUNF 1.5F writes the same.
+- Small games (nouns from 200) have counters and variables 0..25, big ones 0..50.
+- A save at the start of MDThief matches RUNF's own save line for line, except the turn count.
+- A save at move 147 of the MDThief walkthrough restores in RUNF to the same room, inventory and text.
+- The Master's Edition save format is different and is not written.
+
+Open question found this way: RUNF 1.5F scores an object only while it is carried or worn (a ruby lying in the room gave 3 when taken, 0 when dropped). The 1.7 source and AGiliTy also count objects in the player's room. Not checked on the 1.35 RUN.EXE yet.

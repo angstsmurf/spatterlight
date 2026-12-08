@@ -83,11 +83,11 @@ You are in the bed room,  an you see the usual things.
 
 > kill bedbug with plunger
 [ BEDROOM                                                Score: 20  Moves: 9 ]
-Your beautiful wife Lori, enters the room and hugs you. You kill the bedbug; it vanishes in a cloud of red smoke.
+You kill the bedbug; it vanishes in a cloud of red smoke.
 
 > love wife
 [ BEDROOM                                               Score: 45  Moves: 10 ]
-You take lori into your arms and make slow and easy love to her. She responds fully to your caresses.
+Your beautiful wife Lori, enters the room and hugs you. You take lori into your arms and make slow and easy love to her. She responds fully to your caresses.
 
 > get key
 [ BEDROOM                                               Score: 45  Moves: 11 ]
@@ -661,14 +661,6 @@ As you push on the wall, you here a low rumbling sound. Suddenly the wall begins
 
 > w
 [ TUNNEL                                              Score: 155  Moves: 107 ]
-You here the flapping of bat wings and glance up to see a bat flying around in this room.
-
-You find yourself in a small crack in the wall, there is nothing
-here of interest. a large stone wall blocks any passage to the
-west.  a passage leads east.
-   YOUR PET CAT IS HERE.
-   THERE IS AN UGLY BLACK BAT HERE.
-
 This is a tunnel carved out of the rock, The walls are damp and
 cold.  You can't help but notice that this room smells like an
 old rubber boot.
@@ -745,7 +737,6 @@ You find yourself in a small crack in the wall, there is nothing
 here of interest. a large stone wall blocks any passage to the
 west.  a passage leads east.
    YOUR PET CAT IS HERE.
-   THERE IS AN UGLY BLACK BAT HERE.
 
 > e
 [ UNDER GROUND CHAMBER                                Score: 175  Moves: 120 ]
@@ -859,22 +850,7 @@ noting the pet food is on special for a dollar ninety-nine.
    YOUR PET CAT IS HERE.
 
 > e
-[ STREET                                              Score: 175  Moves: 135 ]
-A old man with a cane and a dog just walked past you up the street.
-
-> look
-[ STREET                                              Score: 175  Moves: 136 ]
-A young lady carrying a handbag and walking a dog just walk past you down the street.
-
-You find yourself on a street running north to south.  On the
-eastern side is a store.  A sign in the window draws your
-attention.  The sign is a special listing for this weeks specials
-from joe's Pet Supplies.  You read down the listing quickly,
-noting the pet food is on special for a dollar ninety-nine.
-   YOUR PET CAT IS HERE.
-
-> e
-[ STORE                                               Score: 175  Moves: 137 ]
+[ STORE                                               Score: 175  Moves: 135 ]
 You find yourself in Joe's Pet store, all around you are animals
 of every type.  As you stand here in front of the counter you
 glance around the store.  You see cats, dogs, fish, snakes,
@@ -882,13 +858,29 @@ birds, and, mice and lots of other creatures.
    THERE IS A PRICE LIST ON THE COUNTER.
    YOUR PET CAT IS HERE.
 
-> buy food
-[ STORE                                               Score: 175  Moves: 138 ]
+> look
+[ STORE                                               Score: 175  Moves: 136 ]
 The clerk seeing that you are waiting for service walks out from behind a stack of pet supplies. "How may I help you sir?
+
+You find yourself in Joe's Pet store, all around you are animals
+of every type.  As you stand here in front of the counter you
+glance around the store.  You see cats, dogs, fish, snakes,
+birds, and, mice and lots of other creatures.
+   THERE IS A PRICE LIST ON THE COUNTER.
+   THE CLERK IS STANDING BEHIND THE COUNTER.
+   YOUR PET CAT IS HERE.
+
+> e
+[ STORE                                               Score: 175  Moves: 137 ]
+You can't go that way.
+
+> buy food
+[ STORE                                               Score: 215  Moves: 138 ]
+You tell the clerk that you are looking for pet food for your pet cat.  "Well we have Meow Mix for a 1.99 and Tender vittles for 2.99."  You tell her that you will have the Meow Mix for 1.99. walking over to a rack she takes a can of pet food off the shelve and hands it to you.  You pass her the two dollar coin that you have.  "Thank you for shopping at Joe's Pet Supplies."
 
 > buy food
 [ STORE                                               Score: 215  Moves: 139 ]
-You tell the clerk that you are looking for pet food for your pet cat.  "Well we have Meow Mix for a 1.99 and Tender vittles for 2.99."  You tell her that you will have the Meow Mix for 1.99. walking over to a rack she takes a can of pet food off the shelve and hands it to you.  You pass her the two dollar coin that you have.  "Thank you for shopping at Joe's Pet Supplies."
+You all ready have it, there is no need to buy more.
 
 > feed cat
 [ STORE                                               Score: 235  Moves: 140 ]
@@ -981,16 +973,17 @@ hold you.
 
 > look
 [ TREE                                                Score: 235  Moves: 152 ]
+The parrot lands near by.
+
 You find yourself up a tree about fifty feet off the ground.  To
 your right, and left, are leaves and branches of all sizes and
 shapes.  To the north of you is a large limb that may be able to
 hold you.
    A LARGE LIMB IS ATTACHED TO THE TREE.
+   A PARROT LANDS NEAR BY.
 
 > look
 [ TREE                                                Score: 235  Moves: 153 ]
-The parrot lands near by.
-
 You find yourself up a tree about fifty feet off the ground.  To
 your right, and left, are leaves and branches of all sizes and
 shapes.  To the north of you is a large limb that may be able to
@@ -1003,28 +996,24 @@ hold you.
 You feed the parrot the corn.  The parrot deeply grateful for your kind actions flies away and returns a few minutes later and drops a gold chain into your hand.
 
 > n
-[ TREE                                                Score: 255  Moves: 155 ]
-The parrot lands near by.
+[ LIMB                                                Score: 255  Moves: 155 ]
+You find yourself far out on a limb of the oak tree.  Far below you can see the front yard and the street.  Across to the north is the roof of a mansion.  You briefly think about trying to jump, across to the roof, ... but that wouldn't work, would it?
 
 > n
 [ LIMB                                                Score: 255  Moves: 156 ]
-You find yourself far out on a limb of the oak tree.  Far below
-you can see the front yard and the street.  Across to the north
-is the roof of a mansion.  You briefly think about trying to
-jump, across to the roof, ... but that wouldn't work, would it?
-   A PARROT LANDS NEAR BY.
+You can't go that way.
 
 > extend ladder
 [ LIMB                                                Score: 280  Moves: 157 ]
 Being very careful not to drop the ladder in the yard below, you carefully extend the ladder from the limb to the roof of the mansion.  Very Clever.
 
 > n
-[ LIMB                                                Score: 280  Moves: 158 ]
-The parrot flies off into the distance.
+[ WEST SIDE OF ROOF                                   Score: 280  Moves: 158 ]
+You are standing on a roof of a mansion.  The roof is decorated with many sloping tiles.  The roof continues east from here.
 
 > n
 [ WEST SIDE OF ROOF                                   Score: 280  Moves: 159 ]
-You are standing on a roof of a mansion.  The roof is decorated with many sloping tiles.  The roof continues east from here.
+You can't go that way.
 
 > e
 [ EAST SIDE OF ROOF                                   Score: 280  Moves: 160 ]
@@ -1171,6 +1160,16 @@ hanging on the wall.
 
 > look
 [ MASTER BATHROOM                                     Score: 340  Moves: 182 ]
+This is the master bathroom, strangely the air feels like it is
+filled with an electrical charge.  A well ornamented mirror is
+hanging on the wall.
+   A MIRROR IS HERE.
+   THE FLUSH BOX ON THE TOILET IS RUNNING.
+   A LARGE VANITY IS HERE.
+   A SILVER HAIR BRUSH IS LAYING HERE.
+
+> look
+[ MASTER BATHROOM                                     Score: 340  Moves: 183 ]
 With a sweet smell of summer roses a lady in a long white gown appears in the room.  With a hair brush in her hand she is brushing her long wavy brown hair, while tears roll down her cheeks.  She looks at you as if she is crying for help.
 
 This is the master bathroom, strangely the air feels like it is
@@ -1183,19 +1182,19 @@ hanging on the wall.
    OLIVIA APPEARS IN THE ROOM.
 
 > tell olivia
-[ MASTER BATHROOM                                     Score: 365  Moves: 183 ]
+[ MASTER BATHROOM                                     Score: 365  Moves: 184 ]
 You kindly ask the young lady what is the matter.  With tears streaming down her cheeks she tells you this story.  Many years ago I was married to the nice man.  But just a few days after we were married, he had an affaire with another woman.  Naturally when I found out about this, there was a fight between us.  My husband who's name is pear became angry and took a weapon and ended both of our lives.  At this point the girl breaks down in tears.
 
 > give chain to olivia
-[ MASTER BATHROOM                                     Score: 385  Moves: 184 ]
+[ MASTER BATHROOM                                     Score: 385  Moves: 185 ]
 The girl for ever grateful to you, takes the gold chain and puts it around her neck.  For helping me, she says just remember this word "inowowwt."  She again thanks you for your kindness.  With a small laugh that makes your heart sing with joy, she fades into nothing.
 
 > w
-[ NORTH END OF HALL                                   Score: 385  Moves: 185 ]
+[ NORTH END OF HALL                                   Score: 385  Moves: 186 ]
 You are at the north end of the long hall.  Just like the rest of the hall way, this end is decorated with many paintings and carvings.  The skill need to carve such carvings must be something, you note on closer inspection.
 
 > s
-[ MIDDLE OF HALL                                      Score: 385  Moves: 186 ]
+[ MIDDLE OF HALL                                      Score: 385  Moves: 187 ]
 This is the middle of a hall that runs north and south from
 here.  Doors open to the west and east.  Many carved figurines
 are engraved into the woodwork here, giving a feeling of
@@ -1203,11 +1202,11 @@ elegance.
    THERE IS A HATCH IN THE CEILING HERE.
 
 > s
-[ SOUTH END OF HALL                                   Score: 385  Moves: 187 ]
+[ SOUTH END OF HALL                                   Score: 385  Moves: 188 ]
 You find yourself in a tastefully decorated hall that runs to the north from here.  High ornamented ceilings with crown moulding adorn the area.  Doors lead east, west, and, south from here.
 
 > s
-[ LIBRARY                                             Score: 385  Moves: 188 ]
+[ LIBRARY                                             Score: 385  Moves: 189 ]
 This is a large library that holds many books.  Examining some of
 the books you see grate literary works as shakespeare, and hg.
 wells, and Charles Dickens.
@@ -1215,13 +1214,13 @@ wells, and Charles Dickens.
    THIS IS A BOOK CASE
 
 > push bookcase
-[ SECRET PASSAGE                                      Score: 385  Moves: 189 ]
+[ SECRET PASSAGE                                      Score: 385  Moves: 190 ]
 You give the bookcase a little push, to your surprise it swings inward.  You enter the opening made by the bookcase to find.
 
 This is a secret passage behind the bookcase.  Many layers of dust cover the floor, apparently this passage hasn't been used in quite a while.  Passages lead west and south.
 
 > s
-[ SOUTH END OF PASSAGE                                Score: 385  Moves: 190 ]
+[ SOUTH END OF PASSAGE                                Score: 385  Moves: 191 ]
 You find yourself at the south end of a secret passage.  The most
 notable feature of this room is the large hole in the floor.
 peering into the hole you can barely make out the bottom far
@@ -1229,27 +1228,27 @@ below.
    A HOOK IS EMBEDDED IN THE WALL HERE.
 
 > tie rope to hook
-[ SOUTH END OF PASSAGE                                Score: 405  Moves: 191 ]
+[ SOUTH END OF PASSAGE                                Score: 405  Moves: 192 ]
 Taking one end of the rope you tie it to the hook, and drop the other end into the hole in the floor.
 
 > d
-[ MANSION VAULT                                       Score: 405  Moves: 192 ]
+[ MANSION VAULT                                       Score: 405  Moves: 193 ]
 You find yourself in the mansion vault.  All of the riches have
 been removed long ago, by other adventurers.
    A LARGE TREASURE CHEST IS HERE.
 
 > unlock chest with brass key
-[ MANSION VAULT                                       Score: 405  Moves: 193 ]
+[ MANSION VAULT                                       Score: 405  Moves: 194 ]
 You unlock the chest with the key.
 
 > open chest
-[ MANSION VAULT                                       Score: 455  Moves: 194 ]
+[ MANSION VAULT                                       Score: 455  Moves: 195 ]
 You have opened the chest.
 Inside, you see the following:
    WOW A GOLD BAR
 
 > drop all
-[ MANSION VAULT                                       Score: 455  Moves: 195 ]
+[ MANSION VAULT                                       Score: 455  Moves: 196 ]
 You drop the letter.
 You drop the toilet-paper.
 You drop the key.
@@ -1260,11 +1259,11 @@ You drop the key.
 You drop the wire.
 
 > get bar
-[ MANSION VAULT                                       Score: 455  Moves: 196 ]
+[ MANSION VAULT                                       Score: 455  Moves: 197 ]
 You pick up the gold bar.
 
 > inowowwt
-[ WIN ROOM                                            Score: 455  Moves: 196 ]
+[ WIN ROOM                                            Score: 455  Moves: 197 ]
 As you say the word inowowwt, there is a bright flash of light. when your vision clears, you find.
 
 Wow you have finished the game... congratulations on having the skill to win.  This game was brought to you curtacy of Jason Billard and Keith Billard.  Thanks for playing House 2 House.

@@ -185,6 +185,7 @@ e
 look
 look
 look
+look
 tell olivia
 give chain to olivia
 w

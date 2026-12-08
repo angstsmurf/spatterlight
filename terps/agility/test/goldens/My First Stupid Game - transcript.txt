@@ -31,6 +31,7 @@ The posters are all tattered and faded, souveniers of concerts long past.  Most 
 > get sandwich
 [ Red Room                                                Score: 0  Moves: 2 ]
 You pick up the turkey sandwich.
+You feel that if you don't piss soon, your bladder will explode.
 
 > w
 [ Blue Room                                               Score: 0  Moves: 3 ]
@@ -39,6 +40,7 @@ Someone has drawn graffiti on the walls with crayon.  There is a
 single exit to the east.
    There is a battery-operated flashlight here.
    There is a blue crayon here.
+You do a little dance, trying to restrain your urge to piss.
 
 > get flashlight
 [ Blue Room                                               Score: 0  Moves: 4 ]
@@ -47,6 +49,8 @@ You pick up the plastic flashlight.
 > e
 [ Red Room                                                Score: 0  Moves: 5 ]
 You are in the Red Room.  There are lots of Van Halen posters on the wall, and many discarded guitar picks lie strewn about the floor. There is an exit to the west and a sturdy wooden door stands on the south wall.  It smells funny in here.
+
+You feel that if you don't piss soon, your bladder will explode.
 
 > get sammy
 [ Red Room                                                Score: 0  Moves: 6 ]
@@ -59,7 +63,11 @@ You have opened the door.
 
 > e
 [ Dingy Crawlspace                                        Score: 0  Moves: 8 ]
-You are in a dingy crawlspace between the walls of the house.  It is damp and foul-smelling, with leaky water pipes dripping onto the floor.  The light in here is very dim, and you can barely see.  You have to brush away dozens of spider webs to make any progress down this gloomy corridor.  The crawlspace continues to the north, and there is a brightly lit exit to the west. You do a little dance, trying to restrain your urge to piss.
+You are in a dingy crawlspace between the walls of the house.  It is damp and foul-smelling, with leaky water pipes dripping onto the floor.  The light in here is very dim, and you can barely see.  You have to brush away dozens of spider webs to make any progress down this gloomy corridor.  The crawlspace continues to the north, and there is a brightly lit exit to the west.
+
+> x posters
+[x -> examine]
+You don't see any posters here.
 
 > n
 [ Dingy Crawlspace                                        Score: 0  Moves: 9 ]
@@ -72,6 +80,7 @@ It is dark. You can't see anything.
 > turn on flashlight
 [ Gross Room                                             Score: 1  Moves: 11 ]
 The flashlight is now on.
+You do a little dance, trying to restrain your urge to piss.
 
 > drop sandwich
 [ Gross Room                                             Score: 1  Moves: 12 ]
@@ -80,22 +89,22 @@ The bear pounces on the discarded sandwich and greedily wolfs it down. He stares
 > get key
 [ Gross Room                                             Score: 1  Moves: 13 ]
 You pick up the filthy key.
-Your need to piss is becoming overwhelming.
+You really, really need to piss.
 
 > s
 [ Dingy Crawlspace                                       Score: 1  Moves: 14 ]
-You are in a dingy crawlspace between the walls of the house.  Nasty slime runs down the walls and puddles on the floor.  Cobwebs hamper your progress and your vision.  Through the gloom, you can make out a tiny, darkened exit to north and a slightly brighter exit to the south.
+You are in a dingy crawlspace between the walls of the house.  Nasty slime runs down the walls and puddles on the floor.  Cobwebs hamper your progress and your vision.  Through the gloom, you can make out a tiny, darkened exit to north and a slightly brighter exit to the south. You do a little dance, trying to restrain your urge to piss.
 
 > s
 [ Dingy Crawlspace                                       Score: 1  Moves: 15 ]
-You are in a dingy crawlspace between the walls of the house.  It is damp and foul-smelling, with leaky water pipes dripping onto the floor.  The light in here is very dim, and you can barely see.  You have to brush away dozens of spider webs to make any progress down this gloomy corridor.  The crawlspace continues to the north, and there is a brightly lit exit to the west. You do a little dance, trying to restrain your urge to piss.
+You are in a dingy crawlspace between the walls of the house.  It is damp and foul-smelling, with leaky water pipes dripping onto the floor.  The light in here is very dim, and you can barely see.  You have to brush away dozens of spider webs to make any progress down this gloomy corridor.  The crawlspace continues to the north, and there is a brightly lit exit to the west.
 
 > w
 [ Red Room                                               Score: 1  Moves: 16 ]
 You are in the Red Room.  There are lots of Van Halen posters on the wall, and many discarded guitar picks lie strewn about the floor. There is an exit to the west and a sturdy wooden door stands on the south wall.  It smells funny in here.
 
    The is a hole in the east wall.
-Your need to piss is becoming overwhelming.
+You really, really need to piss.
 
 > s
 [ Purple room                                            Score: 1  Moves: 17 ]
@@ -106,11 +115,11 @@ single exit to the north.
 
 > unlock toilet with key
 [ Purple room                                            Score: 2  Moves: 18 ]
-The padlock releases with a satisfying *click*, and you hasten to lift the lid of the toilet.  Inside, you see a faded picture of Barney the dinosaur floating in the clear water. You unlock the toilet with the key. Your need to piss is becoming overwhelming.
+The padlock releases with a satisfying *click*, and you hasten to lift the lid of the toilet.  Inside, you see a faded picture of Barney the dinosaur floating in the clear water. You unlock the toilet with the key.
 
 > get picture
 [ Purple room                                            Score: 1  Moves: 19 ]
-Showing a considerable lack of intelligence, you reach into the toilet bowl to retrieve the picture of Barney.  You lose a point for this terrible lack of taste. You pick up the barney picture. You do a little dance, trying to restrain your urge to piss.
+Showing a considerable lack of intelligence, you reach into the toilet bowl to retrieve the picture of Barney.  You lose a point for this terrible lack of taste. You pick up the barney picture.
 
 > piss
 [ Purple room                                            Score: 2  Moves: 20 ]

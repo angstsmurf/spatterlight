@@ -128,6 +128,8 @@ clearing to your west.
 
 > w
 [ Clearing                                               Score: 0  Moves: 12 ]
+You hear the chirping of a bird.
+
 This is a small clearing. To your north lies a village, and a small cave seems to be cut into the rock to your west.
 
 > w
@@ -141,7 +143,7 @@ lying on the floor.
 
 > give feather to hermit
 [ Cave                                                   Score: 5  Moves: 14 ]
-You hand the feather to the hermit, and he gratefully accepts it. He says, "I have been waiting for a pure, red quill for many years, and now I finally have one. Thank you. I'm sure you will be happy with your reward."
+Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away. You hand the feather to the hermit, and he gratefully accepts it. He says, "I have been waiting for a pure, red quill for many years, and now I finally have one. Thank you. I'm sure you will be happy with your reward."
 
 He drops the feather into the brew, and it starts bubbling. He waits a few minutes, and finally takes a small vial from his pocket, and fills it with the new potion. Here, he exclaims, and hands it to you.
 
@@ -151,8 +153,6 @@ This is a small clearing. To your north lies a village, and a small cave seems t
 
 > n
 [ Dirt road                                              Score: 5  Moves: 16 ]
-Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away.
-
 You are walking along a small, dirt path, leading into a village.
    An old sign has been placed on the side of the path.
 
@@ -300,6 +300,8 @@ You are standing under a large archway. To the north is the royal throne room, a
 
 > s
 [ Bottom of Stairwell                                   Score: 40  Moves: 47 ]
+Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away.
+
 This is the bottom of a huge stairwell leading to the second floor of the castle. The steps are made of wood, and are very steep.
 
 > u
@@ -338,8 +340,6 @@ This is an underground cavern, lit by many burning fires. An archway to the nort
 
 > n
 [ Treasure Room                                         Score: 55  Moves: 55 ]
-Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away.
-
 This is a treasure room. Hordes of gold coins, rings, jewels, necklaces, and
 other priceless items cover the room. Only two items catch your interest.
    A golden hammer catches your eye.
@@ -763,8 +763,6 @@ lying on the floor.
 
 > open cabinet
 [ Cave                                                Score: 105  Moves: 119 ]
-Suddenly, you hear a whistle coming from behind you, and a carefree fool skips
-by. He stops and looks at you for a moment, then skips away.
 You have opened the cabinet.
 Inside, you see the following:
    A small, golden cup is resting here. ( on the shelf )
@@ -790,7 +788,7 @@ Time passes...
 > z
 [z -> wait]
 [ Clearing                                            Score: 105  Moves: 124 ]
-Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away. Time passes...
+Time passes...
 
 > z
 [z -> wait]
@@ -845,16 +843,86 @@ Time passes...
 > z
 [z -> wait]
 [ Clearing                                            Score: 105  Moves: 135 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 136 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 137 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 138 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 139 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 140 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 141 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 142 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 143 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 144 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 145 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 146 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 147 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 148 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Clearing                                            Score: 105  Moves: 149 ]
 You suddenly see a soft, blue glow from behind a tree, and it comes closer. It must be a faerie! It seems intrigued by your ring, and hovers near it.
 
 > n
-[ Dirt road                                           Score: 105  Moves: 136 ]
+[ Dirt road                                           Score: 105  Moves: 150 ]
 You are walking along a small, dirt path, leading into a village.
    An old sign has been placed on the side of the path.
    A small faerie hovers near the ring.
 
 > n
-[ Town Common                                         Score: 105  Moves: 137 ]
+[ Town Common                                         Score: 105  Moves: 151 ]
 This is the town common of the tiny village. The path runs north into the
 heart of the village, near the castle. To the south is a forest. To the west,
 there seems to be an antique shoppe, although you can't tell what it is. A
@@ -862,7 +930,7 @@ small blacksmith's shoppe stands to the east.
    A small faerie hovers near the ring.
 
 > n
-[ Town Square                                         Score: 105  Moves: 138 ]
+[ Town Square                                         Score: 105  Moves: 152 ]
 This is the town square. A beautiful courtyard is to your west, while a small
 apothocary is to your east. You are also standing before a large castle, and
 its gate is to your north.
@@ -870,7 +938,7 @@ its gate is to your north.
    A small faerie hovers near the ring.
 
 > n
-[ Castle gates                                        Score: 105  Moves: 139 ]
+[ Castle gates                                        Score: 105  Moves: 153 ]
 This is the mighty gate of the castle. A large wall, with guards posted every
 ten feet stands next to the gate. A small slot has been cut into the door,
 apparently so people could talk without having to open the doors to the public
@@ -879,7 +947,7 @@ The mean faces on the guards remind you not to try and jump the wall.
    A small faerie hovers near the ring.
 
 > n
-[ Castle Courtyard                                    Score: 105  Moves: 140 ]
+[ Castle Courtyard                                    Score: 105  Moves: 154 ]
 This is the courtyard inside the castle walls. It is breath-taking. Many
 exotic plants cover the inside, along with some fountains and a few statues.
 To your north the castle keep doors are open, allowing an occasional breeze to
@@ -888,68 +956,70 @@ courtyard.
    A small faerie hovers near the ring.
 
 > n
-[ Foyer                                               Score: 105  Moves: 141 ]
+[ Foyer                                               Score: 105  Moves: 155 ]
 This is the castle foyer. The northern wall is a large mirror, and doorways
 lead to the west and east. Other than that, the room is bare.
    A small faerie hovers near the ring.
 
 > e
-[ East Hall                                           Score: 105  Moves: 142 ]
+[ East Hall                                           Score: 105  Moves: 156 ]
 This is the southern end of the eastern hallway. To the north the hall turns
 right, and also continues north.
    A small faerie hovers near the ring.
 
 > n
-[ East Hall                                           Score: 105  Moves: 143 ]
+[ East Hall                                           Score: 105  Moves: 157 ]
 This is the middle of the eastern corridor. A doorway leads east, while the
 hall runs north and south.
    A small faerie hovers near the ring.
 
 > n
-[ East Hall                                           Score: 105  Moves: 144 ]
+[ East Hall                                           Score: 105  Moves: 158 ]
 This is the northern end of the eastern corridor. Here it joins with another
 hall running west.
    A small faerie hovers near the ring.
 
 > w
-[ Archway                                             Score: 105  Moves: 145 ]
+[ Archway                                             Score: 105  Moves: 159 ]
 You are standing under a large archway. To the north is the royal throne room,
 and a large stairwell is to your south. Two small hallways are to your east
 and west.
    A small faerie hovers near the ring.
 
 > s
-[ Bottom of Stairwell                                 Score: 105  Moves: 146 ]
+[ Bottom of Stairwell                                 Score: 105  Moves: 160 ]
 This is the bottom of a huge stairwell leading to the second floor of the
 castle. The steps are made of wood, and are very steep.
    A small faerie hovers near the ring.
 
 > u
-[ stairwell                                           Score: 105  Moves: 147 ]
+[ stairwell                                           Score: 105  Moves: 161 ]
+Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away.
+
 You are currently standing on the middle of the stairwell. It continues up to
 the second floor, as well as down to the first floor.
    The steps creak noisily as you walk upon them.
    A small faerie hovers near the ring.
 
 > u
-[ Top of stairwell                                    Score: 105  Moves: 148 ]
+[ Top of stairwell                                    Score: 105  Moves: 162 ]
 This is the top of the stairwell. It leads down to the first floor.
    A small faerie hovers near the ring.
 
 > e
-[ Upstairs hall                                       Score: 105  Moves: 149 ]
+[ Upstairs hall                                       Score: 105  Moves: 163 ]
 This is the long, upstairs hall. A passage leads north to a small study.
    A small faerie hovers near the ring.
 
 > e
-[ Upstairs hall                                       Score: 105  Moves: 150 ]
+[ Upstairs hall                                       Score: 105  Moves: 164 ]
 This is the eastern end of the upstairs hallway. A doorway leads north to a
 dining room.
    A painting hangs on the wall.
    A small faerie hovers near the ring.
 
 > enter painting
-[ Ice room                                            Score: 135  Moves: 151 ]
+[ Ice room                                            Score: 135  Moves: 165 ]
 You enter the painting. Suddenly, the faerie flies away from the ring and looks at you. She begins to speak.
 
 "Thank you for returning me to my home amongst the other faeries of the land. In return for helping me, I will turn this ice cup into a grail made of crystal, so that it will not melt."
@@ -960,7 +1030,7 @@ The room is made entirely of ice. Many small, blue wisp-like creatures dart arou
 
 > z
 [z -> wait]
-[ Ice room                                            Score: 140  Moves: 152 ]
+[ Ice room                                            Score: 140  Moves: 166 ]
 You suddenly hear a wisper from behind you.
 
 "Hello again, fine traveler." you turn around and see the beggar. "I told you I would repay you for your good deed, and here is your reward."
@@ -968,35 +1038,35 @@ You suddenly hear a wisper from behind you.
 He hands you a small, brass chalice.
 
 > out
-[ Upstairs hall                                       Score: 140  Moves: 153 ]
+[ Upstairs hall                                       Score: 140  Moves: 167 ]
 This is the eastern end of the upstairs hallway. A doorway leads north to a
 dining room.
    A painting hangs on the wall.
 
 > w
-[ Upstairs hall                                       Score: 140  Moves: 154 ]
+[ Upstairs hall                                       Score: 140  Moves: 168 ]
 This is the long, upstairs hall. A passage leads north to a small study.
 
 > w
-[ Top of stairwell                                    Score: 140  Moves: 155 ]
+[ Top of stairwell                                    Score: 140  Moves: 169 ]
 This is the top of the stairwell. It leads down to the first floor.
 
 > d
-[ stairwell                                           Score: 140  Moves: 156 ]
+[ stairwell                                           Score: 140  Moves: 170 ]
 You are currently standing on the middle of the stairwell. It continues up to
 the second floor, as well as down to the first floor.
    The steps creak noisily as you walk upon them.
 
 > d
-[ Bottom of Stairwell                                 Score: 140  Moves: 157 ]
+[ Bottom of Stairwell                                 Score: 140  Moves: 171 ]
 This is the bottom of a huge stairwell leading to the second floor of the castle. The steps are made of wood, and are very steep.
 
 > n
-[ Archway                                             Score: 140  Moves: 158 ]
+[ Archway                                             Score: 140  Moves: 172 ]
 You are standing under a large archway. To the north is the royal throne room, and a large stairwell is to your south. Two small hallways are to your east and west.
 
 > n
-[ Throne room                                         Score: 140  Moves: 159 ]
+[ Throne room                                         Score: 140  Moves: 173 ]
 This is the throne room for the King and Queen of Cups. The two marbel thrones
 are at the far end of the room, and the King and Queen sit at them. Many
 guards stand here, protecting their rulers. A royal jester is here, and also a
@@ -1007,7 +1077,7 @@ painted on the wall, deplicting the family crest of the Royal family.
 
 > z
 [z -> wait]
-[ Throne room                                         Score: 140  Moves: 160 ]
+[ Throne room                                         Score: 140  Moves: 174 ]
 You present the nine cups to the Queen.
 
 "Here you are, madam. I have brought you your nine cups.", you say. "It cannot be true", she claims, "but yes, it is. I can tell they are all real Thank you kind traveler."
@@ -1019,7 +1089,7 @@ Suddenly, a vision of an angel appears above the ground.
 The vision fades, and the two thrones sepperate, revealing a small passage to the north.
 
 > n
-[ Holy grail chamber                                  Score: 140  Moves: 161 ]
+[ Holy grail chamber                                  Score: 140  Moves: 175 ]
 This room has a marbel floor, and is very polished. The roof is a high dome,
 perhaps 40 feet in the air. There is a feeling on magic in the room. A large,
 gold pedestal stands in the center of the room.
@@ -1027,7 +1097,7 @@ gold pedestal stands in the center of the room.
    A glowing force field surrounds the grail.
 
 > attack field with sword
-[ Holy grail chamber                                  Score: 160  Moves: 162 ]
+[ Holy grail chamber                                  Score: 160  Moves: 176 ]
 You strike the sword against the force field with all of your might. The light from the force field is blinding, and the sword glows. The force field shatters, and the sword stops glowing.
 
 > get holy grail

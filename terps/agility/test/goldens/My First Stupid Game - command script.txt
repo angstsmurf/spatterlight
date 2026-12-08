@@ -1,4 +1,4 @@
-# x posters is a spare turn: shifts the per-turn bladder-explosion roll
+# x posters lines are spare turns: they shift the per-turn bladder-explosion roll
 
 x posters
 get sandwich
@@ -8,6 +8,7 @@ e
 get sammy
 open door
 e
+x posters
 n
 n
 turn on flashlight

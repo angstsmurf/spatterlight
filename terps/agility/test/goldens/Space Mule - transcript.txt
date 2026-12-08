@@ -138,7 +138,7 @@ Main Terminal - Status Active
 
 Engine Sequence Initiated
 
-What do you want to push?
+Facing the chair is the Main Control console.
 
 > z
 [z -> wait]
@@ -850,7 +850,7 @@ Main Terminal - Status Active
 
 Engine Sequence Initiated
 
-What do you want to push?
+Facing the chair is the Main Control console.
 
 > z
 [z -> wait]
@@ -1238,7 +1238,7 @@ Main Terminal - Status Active
 
 Engine Sequence Initiated
 
-What do you want to push?
+Facing the chair is the Main Control console.
 
 > z
 [z -> wait]
