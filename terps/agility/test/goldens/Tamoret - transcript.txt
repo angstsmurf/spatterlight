@@ -61,12 +61,12 @@ You are on the main street of Tamoret.  To the north the street continues and to
 
 > s
 [ Intersection                                            Score: 0  Moves: 3 ]
+You here a shrill laugh and a black shadow of a man appears before you. "So she sent you here.  Such weak looking specimens she collects to defeat me.  Go and try!  I need a laugh today.
+
 You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
 
 > s
 [ South Main Street                                       Score: 0  Moves: 4 ]
-You here a shrill laugh and a black shadow of a man appears before you. "So she sent you here.  Such weak looking specimens she collects to defeat me.  Go and try!  I need a laugh today.
-
 You are on the main street of Tamoret.  To the north you see an intersection
 with another street and to the south the street continues.  West of you,
 you see a small shop with a sign next to the door identifying it as a
@@ -602,6 +602,8 @@ You are on the main street of Tamoret.  To the north and south the street contin
 
 > n
 [ South Main Street                                   Score: 105  Moves: 103 ]
+From out of nowhere the black shadow appears.  "I see you have managed to survive for awhile.  Do not get over confident.  I have yet to release much of my power on you."
+
 You are on the main street of Tamoret.  To the north you see an intersection
 with another street and to the south the street continues.  West of you,
 you see a small shop with a sign next to the door identifying it as a
@@ -611,8 +613,6 @@ have been a small church.
 
 > w
 [ Clothing Store                                      Score: 105  Moves: 104 ]
-From out of nowhere the black shadow appears.  "I see you have managed to survive for awhile.  Do not get over confident.  I have yet to release much of my power on you."
-
 The merchant sighs loudly and shakes his head in dispair.
 
 This small shop is now nearly empty except for a small table located just inside the door.  There seems to be no other exit other than the east door you just entered.
@@ -1112,12 +1112,12 @@ You pump harder on the chains and find yourself rising further and further off t
 
 > swing swingset
 [ Playground                                          Score: 160  Moves: 209 ]
+From behind you the black shadow fades in.  "Your hours are numbered, foolish human, and the days of your world are numbered.  Too bad you will not be around to see what I have planned for this miserable clod of dirt and water you call Earth.
+
 You finally reach the maximum heights you can go on the swing.  Looking out on the upswing, you see what appears to be a red amulet hanging off a limb from the spruce tree just in front of you.
 
 > kick amulet
 [ Playground                                          Score: 160  Moves: 210 ]
-From behind you the black shadow fades in.  "Your hours are numbered, foolish human, and the days of your world are numbered.  Too bad you will not be around to see what I have planned for this miserable clod of dirt and water you call Earth.
-
 As you approach the amulet you thrust you feet straight out.  Your left foot brushes the limb, shaking the amulet off, which falls to the ground.  You stop the swing and get up seeing a strange amulet laying at your feet.
 
 > n
@@ -1669,14 +1669,14 @@ near its apex.  The object is emitting a faint white light.
 
 > put orb in hole
 [ Chamber of Mist                                     Score: 270  Moves: 316 ]
+The black shadow fades in, more solid than you have ever seen him. "You annoy me, human.  It is time I make short work of you so I can continue with my work in world domination.
+
 The white shadow slowly fades in to reveal that it is the same vision that visited you in your bedroom.  She floats down close to you and says, "It is fortunate that you have made it this far, but you must now heed my warnings.  This land is unlike any you have ever seen. We created it to hold him as a prisoner for all time.  You will find several sections here, each a different fold in time and each controlled by an artifact that Dr. Braindead has removed.  You must return those artifacts to their proper place but be careful.  Taking the wrong artifact into the wrong area will create an imbalance in the fabric it was created out of.  This can result in a terrible collapse of this dimension.  You must hurry now, but before you close the portal make sure that he is safely locked in in a section.  Remember that he is very dangerous now and do not trust him." Suddenly the whole area shakes violently, knocking you down. The shadow continues, "I must leave.  My very presence here is helping to destroy this fabric.  Please hurry and good luck.  I can help you no more."  With that she slowly fades out.
 
 You gently place the orb in the hole.  It fits perfectly and radiates a soft while light throughout the area. You find that inside the hole is a dull stone that you remove then you gently place the orb in the hole.  It fits perfectly and radiates a soft while light throughout the area.
 
 > get stone
 [ Chamber of Mist                                     Score: 270  Moves: 317 ]
-The black shadow fades in, more solid than you have ever seen him. "You annoy me, human.  It is time I make short work of you so I can continue with my work in world domination.
-
 You pick up the dull stone.
 
 > drop scepter

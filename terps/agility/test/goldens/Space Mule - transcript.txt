@@ -1154,6 +1154,8 @@ doorways going north and south.  A ladder leads both up and downward.
 
 > u
 [ Center Shaft Level 1                                Score: 140  Moves: 151 ]
+You are feeling hungry.
+
 The center shaft allows access through the length of the ship.
 From here you may follow corridors to the east and west, or enter
 doorways going north and south.  A ladder leads downward.
@@ -1257,6 +1259,7 @@ doorways going north and south.  A ladder leads downward.
 > d
 [ Center Shaft Level 2                                Score: 140  Moves: 161 ]
 You are feeling hungry.
+You are feeling ravenous!
 
 The center shaft allows access through the length of the ship.
 From here you may follow corridors to the east and west, or enter
@@ -1377,6 +1380,7 @@ Time passes...
 EVA air supply - 97%
 You are feeling hungry.
 You are feeling ravenous!
+You are feeling faint with hunger!!
 Time passes...
 
 > z

@@ -1,4 +1,4 @@
-# The shareware 75-turn cutoff is skipped: turn 75 is spent on first arrival in the tundra.
+# The shareware 75-turn cutoff is skipped: turn 75 is the first turn in the tundra, which the tundra's start-up command ends.
 # The facility has no way back out; dying on the airless crater returns you to the ship.
 
 
@@ -71,7 +71,6 @@ shoot robot
 shoot robot
 e
 s
-look
 open transporter
 drop pistol
 get return device

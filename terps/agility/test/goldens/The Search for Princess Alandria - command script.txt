@@ -31,4 +31,3 @@ drop stone
 n
 w
 w
-w

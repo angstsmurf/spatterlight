@@ -187,13 +187,13 @@ Time passes...
 > z
 [z -> wait]
 [ TARDIS Console Room                                    Score: 0  Moves: 30 ]
+Your thoughts are interrupted by a horrific scream coming from the direction of the house.
+
 Time passes...
 
 > z
 [z -> wait]
 [ TARDIS Console Room                                    Score: 0  Moves: 31 ]
-Your thoughts are interrupted by a horrific scream coming from the direction of the house.
-
 Time passes...
 
 > z
@@ -299,13 +299,13 @@ Time passes...
 > z
 [z -> wait]
 [ Storage Room                                           Score: 0  Moves: 50 ]
+From the direction of the priory, you hear the sound of an organ playing.
+
 Time passes...
 
 > z
 [z -> wait]
 [ Storage Room                                           Score: 0  Moves: 51 ]
-From the direction of the priory, you hear the sound of an organ playing.
-
 Time passes...
 
 > z
@@ -676,12 +676,12 @@ You are in the woods behind the priory.
 
 > e
 [ Woods                                                Score: 13  Moves: 121 ]
+From somewhere within the woods, you hear a bloodcurdling scream.
+
 You are in the woods behind the priory.
 
 > e
 [ Woods                                                Score: 13  Moves: 122 ]
-From somewhere within the woods, you hear a bloodcurdling scream.
-
 You are in the woods behind the priory.
 
 > e

@@ -42,6 +42,18 @@ extern glui32 gli_determinism;
 
 
 
+/* The turn number the TurnsEquals/GT/LT conditions test.  AGT 1.7's main
+   loop (run.pas) counts a parsed command's turn before it runs the command's
+   metacommands, so they see the turn being played; AGiliTy counts it after
+   the command (increment_turn).  Checked in DOSBox-X against the 1.18,
+   1.3, 1.35, 1.5 and 1.7 runtimes. */
+static long cond_turns(void)
+{
+  if (aver<AGTME10 && (aver<AGT18 || aver>AGT18MAX))
+    return turncnt+1;
+  return turncnt;
+}
+
 static void it_newdesc(integer item,descr_ptr *newdesc)
 {
   descr_ptr *desc;
@@ -373,9 +385,9 @@ static int exec_cond(int op, int arg1, int arg2)
     case 76:cret(agt_number<arg1);
     case 77:cret(agt_answer);
     case 78:cret(!agt_answer);
-    case 79:cret(turncnt==arg1);
-    case 80:cret(turncnt>arg1);
-    case 81:cret(turncnt<arg1);
+    case 79:cret(cond_turns()==arg1);
+    case 80:cret(cond_turns()>arg1);
+    case 81:cret(cond_turns()<arg1);
     case 82:cret(cnt_val(agt_counter[arg1])==arg2);
     case 83:cret(cnt_val(agt_counter[arg1])>arg2);
     case 84:cret(cnt_val(agt_counter[arg1])<arg2);

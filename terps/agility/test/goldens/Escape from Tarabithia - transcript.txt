@@ -422,46 +422,36 @@ many indicators, gages, controls, and a large view screen is
 sitting in the middle of this room.
    Attached to the transporter by a long cord is a key pad.
 
-> look
-[ transporter control                                   Score: 90  Moves: 70 ]
-This is a room filled with extremely complicated equipment.
-Thousands upon thousands of controls, buttons, dials, knobs, and
-levers fill every wall in this room.  Along one wall of this room
-is a large mural.  A large piece of equipment with
-many indicators, gages, controls, and a large view screen is
-sitting in the middle of this room.
-   Attached to the transporter by a long cord is a key pad.
-
 > open transporter
-[ transporter control                                   Score: 90  Moves: 71 ]
+[ transporter control                                   Score: 90  Moves: 70 ]
 You have opened the transporter.
 Inside, you see the following:
    A transporter return device is here. (Inside large transporter)
 
 > drop pistol
-[ transporter control                                   Score: 90  Moves: 72 ]
+[ transporter control                                   Score: 90  Moves: 71 ]
 You drop the pistol.
 
 > get return device
-[ transporter control                                   Score: 90  Moves: 73 ]
+[ transporter control                                   Score: 90  Moves: 72 ]
 You pick up the return device.
 
 > type q5w6e7r8
-[ transporter control                                   Score: 90  Moves: 74 ]
+[ transporter control                                   Score: 90  Moves: 73 ]
 You type in the coordinate.  Across the room something changes.
 
 > push mural
-[ tundra                                                Score: 90  Moves: 75 ]
+[ tundra                                                Score: 90  Moves: 74 ]
 Putting out a finger, you touch the mural.  With a loud bang an Energy field appears around you.  The energy field gets brighter and brighter, until you are nearly blinded by its brilliance.  Suddenly you feel yourself begin to dissolve into your constituent atoms and molecules.  With out warning every adam in your body is scrambled, mixed up, and reassembled in a different location.
 
 You are standing on an open tundra country.  All around you are lots of scrub like bushes.  Huge mountains surround you on all sides, and the mountains are to high to climb.  A harsh biting wind blows down from the mountains, making the air quite bitter. The wind roars around the landscape.  It seems like a storm is brewing, for snow flakes are being scattered by the wind, and large dark ominous looking storm clouds are quickly moving in on your position.
 
 > look
-[ tundra                                                Score: 90  Moves: 76 ]
+[ tundra                                                Score: 90  Moves: 75 ]
 You are standing on an open tundra country.  All around you are lots of scrub like bushes.  Huge mountains surround you on all sides, and the mountains are to high to climb.  A harsh biting wind blows down from the mountains, making the air quite bitter. The wind roars around the landscape.  It seems like a storm is brewing, for snow flakes are being scattered by the wind, and large dark ominous looking storm clouds are quickly moving in on your position.
 
 > pull device
-[ transporter control                                   Score: 90  Moves: 77 ]
+[ transporter control                                   Score: 90  Moves: 76 ]
 You put out a finger, and pull the small lever.  With a loud bang an Energy field appears around you.  The energy field gets brighter and brighter, until you are nearly blinded by its brilliance.  Suddenly you feel yourself begin to dissolve into your constituent atoms and molecules.  With out warning every adam in your body is scrambled, mixed up, and reassembled in a different location.
 
 This is a room filled with extremely complicated equipment.
@@ -474,42 +464,42 @@ sitting in the middle of this room.
    Attached to the transporter by a long cord is a key pad.
 
 > n
-[ technology wing.                                      Score: 90  Moves: 78 ]
+[ technology wing.                                      Score: 90  Moves: 77 ]
 This is a well lit room to the east of the security area.  A door to the north of you proclaims "computer centre" while a door to the south proclaims "transporter control."  There is also a small door to the east.
 
 > w
-[ security area                                         Score: 90  Moves: 79 ]
+[ security area                                         Score: 90  Moves: 78 ]
 This is a large security area to keep unauthorized persons out of this critical complex.  The room is huge with passages exiting to the west and east.  In front of you is a turbo-lift or elevator, if you want to call it that.  Next to the elevator is a small slot.  A quiet humming can be heard somewhere.
 
 > drop sword
-[ security area                                         Score: 90  Moves: 80 ]
+[ security area                                         Score: 90  Moves: 79 ]
 You drop the sword.
 
 > drop rope
-[ security area                                         Score: 90  Moves: 81 ]
+[ security area                                         Score: 90  Moves: 80 ]
 You drop the rope.
 
 > e
-[ technology wing.                                      Score: 90  Moves: 82 ]
+[ technology wing.                                      Score: 90  Moves: 81 ]
 This is a well lit room to the east of the security area.  A door to the north of you proclaims "computer centre" while a door to the south proclaims "transporter control."  There is also a small door to the east.
 
 > e
-[ closet                                                Score: 90  Moves: 83 ]
+[ closet                                                Score: 90  Moves: 82 ]
 This is a small closet, that may have once been used for the
 storage of equipment.  If this was the case, there is none here
 now.
    This is a silver key.
 
 > get silver key
-[ closet                                                Score: 90  Moves: 84 ]
+[ closet                                                Score: 90  Moves: 83 ]
 You pick up the silver key.
 
 > w
-[ technology wing.                                      Score: 90  Moves: 85 ]
+[ technology wing.                                      Score: 90  Moves: 84 ]
 This is a well lit room to the east of the security area.  A door to the north of you proclaims "computer centre" while a door to the south proclaims "transporter control."  There is also a small door to the east.
 
 > w
-[ security area                                         Score: 90  Moves: 86 ]
+[ security area                                         Score: 90  Moves: 85 ]
 This is a large security area to keep unauthorized persons out of
 this critical complex.  The room is huge with passages exiting to
 the west and east.  In front of you is a turbo-lift or elevator,
@@ -520,42 +510,42 @@ somewhere.
    This is a formidable looking sword.
 
 > w
-[ storage wing                                          Score: 90  Moves: 87 ]
+[ storage wing                                          Score: 90  Moves: 86 ]
 This is a small hallway to the west of the security area.  There are doors on the north, west, and south walls of this room.
 
 > w
-[ storage room west                                     Score: 90  Moves: 88 ]
+[ storage room west                                     Score: 90  Moves: 87 ]
 This is a small dark cramped, and not to clean smelling storage room.  The walls are lined with row after row of shelving. However all the shelves are empty.  The only exit is to the east, through the door you entered.  Against one wall is a large cabinet.
 
 > unlock cabinet with silver key
-[ storage room west                                     Score: 90  Moves: 89 ]
+[ storage room west                                     Score: 90  Moves: 88 ]
 You unlock the cabinet with the key.
 
 > open cabinet
-[ storage room west                                     Score: 90  Moves: 90 ]
+[ storage room west                                     Score: 90  Moves: 89 ]
 You have opened the cabinet.
 Inside, you see the following:
    A magnetic card is here. (Inside large cabinet)
    This is a brass key. (Inside large cabinet)
 
 > get card
-[ storage room west                                     Score: 90  Moves: 91 ]
+[ storage room west                                     Score: 90  Moves: 90 ]
 You pick up the magnetic card.
 
 > get brass key
-[ storage room west                                     Score: 90  Moves: 92 ]
+[ storage room west                                     Score: 90  Moves: 91 ]
 You pick up the brass key.
 
 > drop silver key
-[ storage room west                                     Score: 90  Moves: 93 ]
+[ storage room west                                     Score: 90  Moves: 92 ]
 You drop the key.
 
 > e
-[ storage wing                                          Score: 90  Moves: 94 ]
+[ storage wing                                          Score: 90  Moves: 93 ]
 This is a small hallway to the west of the security area.  There are doors on the north, west, and south walls of this room.
 
 > s
-[ storage room south                                    Score: 90  Moves: 95 ]
+[ storage room south                                    Score: 90  Moves: 94 ]
 This is a small dark cramped, and not to clean smelling storage
 room.  The walls are lined with row after row of shelving.
 However all the shelves are empty.  The only exit is to the
@@ -563,33 +553,33 @@ north, through the door you entered.
    A large cupboard is in one corner of this room.
 
 > unlock cupboard with brass key
-[ storage room south                                    Score: 90  Moves: 96 ]
+[ storage room south                                    Score: 90  Moves: 95 ]
 You unlock the cupboard with the key.
 
 > open cupboard
-[ storage room south                                    Score: 90  Moves: 97 ]
+[ storage room south                                    Score: 90  Moves: 96 ]
 You have opened the cupboard.
 Inside, you see the following:
    A radiation suit is here.
 
 > get radiation suit
-[ storage room south                                    Score: 90  Moves: 98 ]
+[ storage room south                                    Score: 90  Moves: 97 ]
 You pick up the radiation suit.
 
 > wear radiation suit
-[ storage room south                                    Score: 90  Moves: 99 ]
+[ storage room south                                    Score: 90  Moves: 98 ]
 You put on the suit.
 
 > drop brass key
-[ storage room south                                   Score: 90  Moves: 100 ]
+[ storage room south                                    Score: 90  Moves: 99 ]
 You drop the key.
 
 > n
-[ storage wing                                         Score: 90  Moves: 101 ]
+[ storage wing                                         Score: 90  Moves: 100 ]
 This is a small hallway to the west of the security area.  There are doors on the north, west, and south walls of this room.
 
 > e
-[ security area                                        Score: 90  Moves: 102 ]
+[ security area                                        Score: 90  Moves: 101 ]
 This is a large security area to keep unauthorized persons out of
 this critical complex.  The room is huge with passages exiting to
 the west and east.  In front of you is a turbo-lift or elevator,
@@ -600,13 +590,13 @@ somewhere.
    This is a formidable looking sword.
 
 > insert card
-[ elevator                                             Score: 90  Moves: 103 ]
+[ elevator                                             Score: 90  Moves: 102 ]
 You reach out and insert the card into the slot next to the elevator.  After a few seconds you here an increasing humming noise.  Before you the elevator doors open revealing the interior of the elevator.  You step through, the doors closing behind you with a soft click.
 
 This is an elevator car, with an electroluminescent control pad. The turbo-thrusters hum quietly beneath your feet, ready to rush you to your destination.
 
 > push pad
-[ elevator lobby                                       Score: 90  Moves: 104 ]
+[ elevator lobby                                       Score: 90  Moves: 103 ]
 As soon as your finger touches the pad.  The doors slide shut and
 you are slammed violently against the west wall as the car begins
 moving sideways, toward the east. Just as you get used to that
@@ -622,7 +612,7 @@ and stops.  The doors open and you exit.
 This is the lower level of this complex.   The room is huge with passages exiting to the west, east, south and southwest.  In front of you is a turbo-lift or elevator, if you want to call it that.  Next to the elevator is a small slot.  A quiet humming can be heard somewhere.
 
 > w
-[ biology lab                                          Score: 90  Moves: 105 ]
+[ biology lab                                          Score: 90  Moves: 104 ]
 This is a biology lab to the west of the elevator lobby.  Many
 experiments once went on here, but were abandoned long ago.
 Various types of genetic, as well as many organic experiments
@@ -633,37 +623,37 @@ you can help but notice the good condition this facility is in.
 The worm seems to be getting angrier.
 
 > feed worm
-[ biology lab                                         Score: 100  Moves: 106 ]
+[ biology lab                                         Score: 100  Moves: 105 ]
 Being very, very careful you toss the dead fish to the worm like creature.  The worm snatches the fish out of mid air, swallows it, and disappears into a crack in one of the walls.
 
 > get cartridge
-[ biology lab                                         Score: 100  Moves: 107 ]
+[ biology lab                                         Score: 100  Moves: 106 ]
 You pick up the data cartridge.
 
 > e
-[ elevator lobby                                      Score: 100  Moves: 108 ]
+[ elevator lobby                                      Score: 100  Moves: 107 ]
 This is the lower level of this complex.   The room is huge with passages exiting to the west, east, south and southwest.  In front of you is a turbo-lift or elevator, if you want to call it that.  Next to the elevator is a small slot.  A quiet humming can be heard somewhere.
 
 > e
-[ power plant                                         Score: 100  Moves: 109 ]
+[ power plant                                         Score: 100  Moves: 108 ]
 This appears to be the source of the power in this complex.  Lots and lots of various coloured wires run all over the floor, walls and ceiling of this room.  The only exit is to the west through the door that you entered.  A large panel is mounted on one of the walls.
 
 > open panel
-[ power plant                                         Score: 100  Moves: 110 ]
+[ power plant                                         Score: 100  Moves: 109 ]
 You have opened the panel.
 Inside, you see the following:
    Inside the panel is a large circuit breaker. (Inside silver panel)
 
 > reset circuit
-[ power plant                                         Score: 110  Moves: 111 ]
+[ power plant                                         Score: 110  Moves: 110 ]
 You reach out your finger, and flick the circuit breaker.  There is a soft click as the power once again engages.  An indicator light on the front of the panel lights to show that power has been restored.
 
 > w
-[ elevator lobby                                      Score: 110  Moves: 112 ]
+[ elevator lobby                                      Score: 110  Moves: 111 ]
 This is the lower level of this complex.   The room is huge with passages exiting to the west, east, south and southwest.  In front of you is a turbo-lift or elevator, if you want to call it that.  Next to the elevator is a small slot.  A quiet humming can be heard somewhere.
 
 > s
-[ radiation lab                                       Score: 110  Moves: 113 ]
+[ radiation lab                                       Score: 110  Moves: 112 ]
 This is a radiation lab, to the east of the elevator lobby.  Many
 experiments once went on here, but were abandoned long ago.
 Various types of experiments dealing with various types of
@@ -674,49 +664,49 @@ soft blue glow.
    This is an extinguished atomic flashlight.
 
 > get flashlight
-[ radiation lab                                       Score: 110  Moves: 114 ]
+[ radiation lab                                       Score: 110  Moves: 113 ]
 You pick up the extinguished flashlight.
 
 > n
-[ elevator lobby                                      Score: 110  Moves: 115 ]
+[ elevator lobby                                      Score: 110  Moves: 114 ]
 This is the lower level of this complex.   The room is huge with passages exiting to the west, east, south and southwest.  In front of you is a turbo-lift or elevator, if you want to call it that.  Next to the elevator is a small slot.  A quiet humming can be heard somewhere.
 
 > remove radiation suit
-[ elevator lobby                                      Score: 110  Moves: 116 ]
+[ elevator lobby                                      Score: 110  Moves: 115 ]
 You take off the suit.
 
 > sw
-[ hallway                                             Score: 110  Moves: 117 ]
+[ hallway                                             Score: 110  Moves: 116 ]
 This is a long hallway that runs  from the northeast to the southwest.  The hall continues southwest to a large room.  The walls of the hall are lit with luminescent panels lighting the length of the hall.
 
 > sw
-[ shuttle bay                                         Score: 110  Moves: 118 ]
+[ shuttle bay                                         Score: 110  Moves: 117 ]
 This was once a shuttle bay, for a large number of space going crafts, However the bay is empty now.  What ever happened to the ships is a mystery.  This room is absolutely huge.  Along the southern wall of the bay is a set of huge doors.  To your surprise there are no burn marks on the floor, suggesting these vessels used something other then rocket power for their propulsion.  A door is on the western side of this huge cavern like room.
 
 > w
-[ shuttle storage                                     Score: 110  Moves: 119 ]
+[ shuttle storage                                     Score: 110  Moves: 118 ]
 This is a storage room, which was probably used for the storage of supplies for outfitting the shuttles before space flights.  A large locker is pushed against one of the walls.  The only exit is through the door you entered.
 
 > open locker
-[ shuttle storage                                     Score: 110  Moves: 120 ]
+[ shuttle storage                                     Score: 110  Moves: 119 ]
 You have opened the locker.
 Inside, you see the following:
    A pressure suit is here. (Inside storage locker)
 
 > get pressurization suit
-[ shuttle storage                                     Score: 110  Moves: 121 ]
+[ shuttle storage                                     Score: 110  Moves: 120 ]
 You pick up the pressurization suit.
 
 > e
-[ shuttle bay                                         Score: 110  Moves: 122 ]
+[ shuttle bay                                         Score: 110  Moves: 121 ]
 This was once a shuttle bay, for a large number of space going crafts, However the bay is empty now.  What ever happened to the ships is a mystery.  This room is absolutely huge.  Along the southern wall of the bay is a set of huge doors.  To your surprise there are no burn marks on the floor, suggesting these vessels used something other then rocket power for their propulsion.  A door is on the western side of this huge cavern like room.
 
 > ne
-[ hallway                                             Score: 110  Moves: 123 ]
+[ hallway                                             Score: 110  Moves: 122 ]
 This is a long hallway that runs  from the northeast to the southwest.  The hall continues southwest to a large room.  The walls of the hall are lit with luminescent panels lighting the length of the hall.
 
 > ne
-[ elevator lobby                                      Score: 110  Moves: 124 ]
+[ elevator lobby                                      Score: 110  Moves: 123 ]
 This is the lower level of this complex.   The room is huge with
 passages exiting to the west, east, south and southwest.  In
 front of you is a turbo-lift or elevator, if you want to call it
@@ -725,13 +715,13 @@ be heard somewhere.
    A radiation suit is here.
 
 > insert card
-[ elevator                                            Score: 110  Moves: 125 ]
+[ elevator                                            Score: 110  Moves: 124 ]
 You reach out and insert the card into the slot next to the elevator.  After a few seconds you here an increasing humming noise.  Before you the elevator doors open revealing the interior of the elevator.  You step through, the doors closing behind you with a soft click.
 
 This is an elevator car, with an electroluminescent control pad. The turbo-thrusters hum quietly beneath your feet, ready to rush you to your destination.
 
 > push pad
-[ security area                                       Score: 110  Moves: 126 ]
+[ security area                                       Score: 110  Moves: 125 ]
 As soon as your finger touches the pad.  The doors slide shut and
 you are slammed violently against the west wall as the car begins
 moving sideways, toward the east. Just as you get used to that
@@ -754,15 +744,15 @@ somewhere.
    This is a formidable looking sword.
 
 > drop card
-[ security area                                       Score: 110  Moves: 127 ]
+[ security area                                       Score: 110  Moves: 126 ]
 You drop the card.
 
 > e
-[ technology wing.                                    Score: 110  Moves: 128 ]
+[ technology wing.                                    Score: 110  Moves: 127 ]
 This is a well lit room to the east of the security area.  A door to the north of you proclaims "computer centre" while a door to the south proclaims "transporter control."  There is also a small door to the east.
 
 > n
-[ computer centre                                     Score: 110  Moves: 129 ]
+[ computer centre                                     Score: 110  Moves: 128 ]
 You have entered the computer centre of this complex.  The walls
 ceiling, and almost all the floor area is covered with a vast
 array
@@ -775,19 +765,19 @@ room, does look promising.
    A working data reader is in the middle of the room.
 
 > insert cartridge
-[ computer centre                                     Score: 120  Moves: 130 ]
+[ computer centre                                     Score: 120  Moves: 129 ]
 You reach out and insert the cartridge into the data reader. There is a click as the data reader begins to play back the message contained in the cartridge.  From the speaker on top of the unit, you here.  "We have recently discovered two new planets.  The coordinates for the transporter control are "a1s2d3f4" and "q5w6e7r8."  At this point the data reader stops play back and ejects the cartridge, which you take.
 
 > drop cartridge
-[ computer centre                                     Score: 120  Moves: 131 ]
+[ computer centre                                     Score: 120  Moves: 130 ]
 You drop the cartridge.
 
 > s
-[ technology wing.                                    Score: 120  Moves: 132 ]
+[ technology wing.                                    Score: 120  Moves: 131 ]
 This is a well lit room to the east of the security area.  A door to the north of you proclaims "computer centre" while a door to the south proclaims "transporter control."  There is also a small door to the east.
 
 > w
-[ security area                                       Score: 120  Moves: 133 ]
+[ security area                                       Score: 120  Moves: 132 ]
 This is a large security area to keep unauthorized persons out of
 this critical complex.  The room is huge with passages exiting to
 the west and east.  In front of you is a turbo-lift or elevator,
@@ -799,15 +789,15 @@ somewhere.
    A magnetic card is here.
 
 > get rope
-[ security area                                       Score: 120  Moves: 134 ]
+[ security area                                       Score: 120  Moves: 133 ]
 You pick up the hemp rope.
 
 > e
-[ technology wing.                                    Score: 120  Moves: 135 ]
+[ technology wing.                                    Score: 120  Moves: 134 ]
 This is a well lit room to the east of the security area.  A door to the north of you proclaims "computer centre" while a door to the south proclaims "transporter control."  There is also a small door to the east.
 
 > s
-[ transporter control                                 Score: 120  Moves: 136 ]
+[ transporter control                                 Score: 120  Moves: 135 ]
 This is a room filled with extremely complicated equipment.
 Thousands upon thousands of controls, buttons, dials, knobs, and
 levers fill every wall in this room.  Along one wall of this room
@@ -818,42 +808,46 @@ sitting in the middle of this room.
    Attached to the transporter by a long cord is a key pad.
 
 > type a1s2d3f4
-[ transporter control                                 Score: 120  Moves: 137 ]
+[ transporter control                                 Score: 120  Moves: 136 ]
 You type in the coordinate.  Across the room something changes.
 
 > wear pressurization suit
-[ transporter control                                 Score: 120  Moves: 138 ]
+[ transporter control                                 Score: 120  Moves: 137 ]
 You put on the suit.
 
 > push mural
-[ crater rim                                          Score: 120  Moves: 139 ]
+[ crater rim                                          Score: 120  Moves: 138 ]
 Putting out a finger, you touch the mural.  With a loud bang an Energy field appears around you.  The energy field gets brighter and brighter, until you are nearly blinded by its brilliance.  Suddenly you feel yourself begin to dissolve into your constituent atoms and molecules.  With out warning every adam in your body is scrambled, mixed up, and reassembled in a different location.
 
 You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks. The ground all around you is covered by a thick layer of dust.
 
 > look
-[ crater rim                                          Score: 120  Moves: 140 ]
+[ crater rim                                          Score: 120  Moves: 139 ]
 You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks. The ground all around you is covered by a thick layer of dust.
 
 > e
-[ crater rim                                          Score: 120  Moves: 141 ]
+[ crater rim                                          Score: 120  Moves: 140 ]
 You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks. The ground all around you is covered by a thick layer of dust. All around you are large mountains.  Someone has imbedded a hook into the crater at this point.
 
 > tie rope
-[ crater rim                                          Score: 130  Moves: 142 ]
+[ crater rim                                          Score: 130  Moves: 141 ]
 You quickly tie the rope to the hook, and drop the other end into the crater.
 
 > light flashlight
-[ crater rim                                          Score: 130  Moves: 143 ]
+[ crater rim                                          Score: 130  Moves: 142 ]
 You turn on the atomic flashlight.
 
 > climb rope
-[ crater ledge                                        Score: 130  Moves: 144 ]
+[ crater ledge                                        Score: 130  Moves: 143 ]
 Swinging your feet over the edge of the crater, you begin to climb hand over hand down the rope.  Several minutes later you come to a ledge.
 
 You are standing on a ledge near the bottom of the crater.  From this vantage point, you can barely make out what appears to be a crashed space craft at the bottom of the crater.  The rest of the way to the bottom seems to be a lot easier to navigate.  A long rope is hanging down into the crater.
 
 > d
+[ crater bottom                                       Score: 130  Moves: 144 ]
+This is the bottom of a very, very deep crater.  All around you is strewn lots and lots of huge boulders, and pieces of unidentified bits of debris.  All around you are shear precipices, and far above you is the crater rim.  It is possible to pick your way in any direction from here.  The ground all around you is covered with a thick layer of lunar dust.
+
+> n
 [ crater bottom                                       Score: 130  Moves: 145 ]
 This is the bottom of a very, very deep crater.  All around you is strewn lots and lots of huge boulders, and pieces of unidentified bits of debris.  All around you are shear precipices, and far above you is the crater rim.  It is possible to pick your way in any direction from here.  The ground all around you is covered with a thick layer of lunar dust.
 
@@ -861,7 +855,7 @@ This is the bottom of a very, very deep crater.  All around you is strewn lots a
 [ crater bottom                                       Score: 130  Moves: 146 ]
 This is the bottom of a very, very deep crater.  All around you is strewn lots and lots of huge boulders, and pieces of unidentified bits of debris.  All around you are shear precipices, and far above you is the crater rim.  It is possible to pick your way in any direction from here.  The ground all around you is covered with a thick layer of lunar dust.
 
-> n
+> w
 [ crater bottom                                       Score: 130  Moves: 147 ]
 This is the bottom of a very, very deep crater.  All around you is strewn lots and lots of huge boulders, and pieces of unidentified bits of debris.  All around you are shear precipices, and far above you is the crater rim.  It is possible to pick your way in any direction from here.  The ground all around you is covered with a thick layer of lunar dust.
 
@@ -869,39 +863,39 @@ This is the bottom of a very, very deep crater.  All around you is strewn lots a
 [ crater bottom                                       Score: 130  Moves: 148 ]
 This is the bottom of a very, very deep crater.  All around you is strewn lots and lots of huge boulders, and pieces of unidentified bits of debris.  All around you are shear precipices, and far above you is the crater rim.  It is possible to pick your way in any direction from here.  The ground all around you is covered with a thick layer of lunar dust.
 
-> w
-[ crater bottom                                       Score: 130  Moves: 149 ]
-This is the bottom of a very, very deep crater.  All around you is strewn lots and lots of huge boulders, and pieces of unidentified bits of debris.  All around you are shear precipices, and far above you is the crater rim.  It is possible to pick your way in any direction from here.  The ground all around you is covered with a thick layer of lunar dust.
-
 > n
-[ crater bottom                                       Score: 130  Moves: 150 ]
+[ crater bottom                                       Score: 130  Moves: 149 ]
 This is the bottom of a very, very deep crater.  All around you is strewn lots and lots of huge boulders, and pieces of unidentified bits of debris.  All around you are shear precipices, and far above you is the crater rim.  It is possible to pick your way in any direction from here.  The ground all around you is covered with a thick layer of lunar dust.  A skeleton of a long crashed space craft is here.
 
 > n
-[ crashed ship                                        Score: 130  Moves: 151 ]
+[ crashed ship                                        Score: 130  Moves: 150 ]
 This ship has been here for a long time.  It is quite obvious who ever built it were a highly advance species.  As you examine the ship, a thought comes to you.  This is a sterile environment so whatever happen to most of the parts is a mystery. You assume that someone was here before you and removed most of the usable components.  This is a very small craft, probably made for just one occupant.  As you look around, you notice a door to the west marked engine room.
 
 > w
-[ engine room                                         Score: 130  Moves: 152 ]
+[ engine room                                         Score: 130  Moves: 151 ]
 This is the engine room of this small craft.  Mostly everything in here has been salvaged long ago.  Pieces of broken wires and pipes show where equipment once stood or was attached.  In one end of the room forgotten by whoever salvaged this craft seems to be an engine of some kind.
 
 > open engine
-[ engine room                                         Score: 130  Moves: 153 ]
+[ engine room                                         Score: 130  Moves: 152 ]
 You have opened the engine.
 Inside, you see the following:
    A warp coil is here. (Inside old engine)
 
 > get coil
-[ engine room                                         Score: 130  Moves: 154 ]
+[ engine room                                         Score: 130  Moves: 153 ]
 You pick up the warp coil.
 
 > e
-[ crashed ship                                        Score: 130  Moves: 155 ]
+[ crashed ship                                        Score: 130  Moves: 154 ]
 This ship has been here for a long time.  It is quite obvious who ever built it were a highly advance species.  As you examine the ship, a thought comes to you.  This is a sterile environment so whatever happen to most of the parts is a mystery. You assume that someone was here before you and removed most of the usable components.  This is a very small craft, probably made for just one occupant.  As you look around, you notice a door to the west marked engine room.
 
 > s
-[ crater bottom                                       Score: 130  Moves: 156 ]
+[ crater bottom                                       Score: 130  Moves: 155 ]
 This is the bottom of a very, very deep crater.  All around you is strewn lots and lots of huge boulders, and pieces of unidentified bits of debris.  All around you are shear precipices, and far above you is the crater rim.  It is possible to pick your way in any direction from here.  The ground all around you is covered with a thick layer of lunar dust.  A skeleton of a long crashed space craft is here.
+
+> s
+[ crater bottom                                       Score: 130  Moves: 156 ]
+This is the bottom of a very, very deep crater.  All around you is strewn lots and lots of huge boulders, and pieces of unidentified bits of debris.  All around you are shear precipices, and far above you is the crater rim.  It is possible to pick your way in any direction from here.  The ground all around you is covered with a thick layer of lunar dust.
 
 > s
 [ crater bottom                                       Score: 130  Moves: 157 ]
@@ -915,20 +909,16 @@ This is the bottom of a very, very deep crater.  All around you is strewn lots a
 [ crater bottom                                       Score: 130  Moves: 159 ]
 This is the bottom of a very, very deep crater.  All around you is strewn lots and lots of huge boulders, and pieces of unidentified bits of debris.  All around you are shear precipices, and far above you is the crater rim.  It is possible to pick your way in any direction from here.  The ground all around you is covered with a thick layer of lunar dust.
 
-> s
-[ crater bottom                                       Score: 130  Moves: 160 ]
-This is the bottom of a very, very deep crater.  All around you is strewn lots and lots of huge boulders, and pieces of unidentified bits of debris.  All around you are shear precipices, and far above you is the crater rim.  It is possible to pick your way in any direction from here.  The ground all around you is covered with a thick layer of lunar dust.
-
 > u
-[ crater ledge                                        Score: 130  Moves: 161 ]
+[ crater ledge                                        Score: 130  Moves: 160 ]
 You are standing on a ledge near the bottom of the crater.  From this vantage point, you can barely make out what appears to be a crashed space craft at the bottom of the crater.  The rest of the way to the bottom seems to be a lot easier to navigate.  A long rope is hanging down into the crater.
 
 > drop flashlight
-[ crater ledge                                        Score: 130  Moves: 162 ]
+[ crater ledge                                        Score: 130  Moves: 161 ]
 You drop the flashlight.
 
 > climb rope
-[ crater rim                                          Score: 130  Moves: 163 ]
+[ crater rim                                          Score: 130  Moves: 162 ]
 Grabbing hold of the rope you begin to climb hand over hand until you reach the crater rim.  Swinging your feed upon the rim you pull yourself up.
 
 You are standing on the rim of a very large crater.  Far below at
@@ -939,7 +929,7 @@ into the crater at this point.
    A long rope is hanging down into the crater.
 
 > pull device
-[ transporter control                                 Score: 130  Moves: 164 ]
+[ transporter control                                 Score: 130  Moves: 163 ]
 You put out a finger, and pull the small lever.  With a loud bang an Energy field appears around you.  The energy field gets brighter and brighter, until you are nearly blinded by its brilliance.  Suddenly you feel yourself begin to dissolve into your constituent atoms and molecules.  With out warning every adam in your body is scrambled, mixed up, and reassembled in a different location.
 
 This is a room filled with extremely complicated equipment.
@@ -952,15 +942,15 @@ sitting in the middle of this room.
    Attached to the transporter by a long cord is a key pad.
 
 > remove pressurization suit
-[ transporter control                                 Score: 130  Moves: 165 ]
+[ transporter control                                 Score: 130  Moves: 164 ]
 You take off the suit.
 
 > n
-[ technology wing.                                    Score: 130  Moves: 166 ]
+[ technology wing.                                    Score: 130  Moves: 165 ]
 This is a well lit room to the east of the security area.  A door to the north of you proclaims "computer centre" while a door to the south proclaims "transporter control."  There is also a small door to the east.
 
 > w
-[ security area                                       Score: 130  Moves: 167 ]
+[ security area                                       Score: 130  Moves: 166 ]
 This is a large security area to keep unauthorized persons out of
 this critical complex.  The room is huge with passages exiting to
 the west and east.  In front of you is a turbo-lift or elevator,
@@ -971,26 +961,26 @@ somewhere.
    A magnetic card is here.
 
 > w
-[ storage wing                                        Score: 130  Moves: 168 ]
+[ storage wing                                        Score: 130  Moves: 167 ]
 This is a small hallway to the west of the security area.  There are doors on the north, west, and south walls of this room.
 
 > n
-[ storage room north                                  Score: 130  Moves: 169 ]
+[ storage room north                                  Score: 130  Moves: 168 ]
 This is a huge storage room.  Every one of the shelves are filled
 with row after row of strange looking  equipment.  The only exit
 is to the south.
    An antigravity unit is here.
 
 > get antigravity unit
-[ storage room north                                  Score: 130  Moves: 170 ]
+[ storage room north                                  Score: 130  Moves: 169 ]
 You pick up the antigravity unit.
 
 > s
-[ storage wing                                        Score: 130  Moves: 171 ]
+[ storage wing                                        Score: 130  Moves: 170 ]
 This is a small hallway to the west of the security area.  There are doors on the north, west, and south walls of this room.
 
 > e
-[ security area                                       Score: 130  Moves: 172 ]
+[ security area                                       Score: 130  Moves: 171 ]
 This is a large security area to keep unauthorized persons out of
 this critical complex.  The room is huge with passages exiting to
 the west and east.  In front of you is a turbo-lift or elevator,
@@ -1001,15 +991,15 @@ somewhere.
    A magnetic card is here.
 
 > get sword
-[ security area                                       Score: 130  Moves: 173 ]
+[ security area                                       Score: 130  Moves: 172 ]
 You pick up the formidable sword.
 
 > e
-[ technology wing.                                    Score: 130  Moves: 174 ]
+[ technology wing.                                    Score: 130  Moves: 173 ]
 This is a well lit room to the east of the security area.  A door to the north of you proclaims "computer centre" while a door to the south proclaims "transporter control."  There is also a small door to the east.
 
 > s
-[ transporter control                                 Score: 130  Moves: 175 ]
+[ transporter control                                 Score: 130  Moves: 174 ]
 This is a room filled with extremely complicated equipment.
 Thousands upon thousands of controls, buttons, dials, knobs, and
 levers fill every wall in this room.  Along one wall of this room
@@ -1021,25 +1011,25 @@ sitting in the middle of this room.
    A pressure suit is here.
 
 > type q5w6e7r8
-[ transporter control                                 Score: 130  Moves: 176 ]
+[ transporter control                                 Score: 130  Moves: 175 ]
 You type in the coordinate.  Across the room something changes.
 
 > push mural
-[ tundra                                              Score: 130  Moves: 177 ]
+[ tundra                                              Score: 130  Moves: 176 ]
 Putting out a finger, you touch the mural.  With a loud bang an Energy field appears around you.  The energy field gets brighter and brighter, until you are nearly blinded by its brilliance.  Suddenly you feel yourself begin to dissolve into your constituent atoms and molecules.  With out warning every adam in your body is scrambled, mixed up, and reassembled in a different location.
 
 You are standing on an open tundra country.  All around you are lots of scrub like bushes.  Huge mountains surround you on all sides, and the mountains are to high to climb.  A harsh biting wind blows down from the mountains, making the air quite bitter. The wind roars around the landscape.  It seems like a storm is brewing, for snow flakes are being scattered by the wind, and large dark ominous looking storm clouds are quickly moving in on your position.
 
 > look
-[ tundra                                              Score: 130  Moves: 178 ]
+[ tundra                                              Score: 130  Moves: 177 ]
 You are standing on an open tundra country.  All around you are lots of scrub like bushes.  Huge mountains surround you on all sides, and the mountains are to high to climb.  A harsh biting wind blows down from the mountains, making the air quite bitter. The wind roars around the landscape.  It seems like a storm is brewing, for snow flakes are being scattered by the wind, and large dark ominous looking storm clouds are quickly moving in on your position.
 
 > s
-[ tundra                                              Score: 130  Moves: 179 ]
+[ tundra                                              Score: 130  Moves: 178 ]
 You are standing on an open tundra country.  All around you are lots of scrub like bushes.  Huge mountains surround you on all sides, and the mountains are to high to climb.  A harsh biting wind blows down from the mountains, making the air quite bitter. The wind roars around the landscape.  It seems like a storm is brewing, for snow flakes are being scattered by the wind, and large dark ominous looking storm clouds are quickly moving in on your position.
 
 > e
-[ tundra                                              Score: 130  Moves: 180 ]
+[ tundra                                              Score: 130  Moves: 179 ]
 You are standing on an open tundra country.  All around you are
 lots of scrub like bushes.  Huge mountains surround you on all
 sides, and the mountains are to high to climb.  A harsh biting
@@ -1052,14 +1042,18 @@ your position.
 The alien seems to be getting angrier.
 
 > attack alien
-[ tundra                                              Score: 140  Moves: 181 ]
+[ tundra                                              Score: 140  Moves: 180 ]
 You decide to have it out with the alien,  Anyway you need that life support system.  Holding the sword out at arms length, you thrust it through the alien's heart.  The alien mortally wounded, responds with an attack of its own.  The alien seeing that the battle is hopeless, presses a small button on it's suit and disappears in a shimmer of blue light.
 
 > get support
-[ tundra                                              Score: 140  Moves: 182 ]
+[ tundra                                              Score: 140  Moves: 181 ]
 You pick up the support life.
 
 > w
+[ tundra                                              Score: 140  Moves: 182 ]
+You are standing on an open tundra country.  All around you are lots of scrub like bushes.  Huge mountains surround you on all sides, and the mountains are to high to climb.  A harsh biting wind blows down from the mountains, making the air quite bitter. The wind roars around the landscape.  It seems like a storm is brewing, for snow flakes are being scattered by the wind, and large dark ominous looking storm clouds are quickly moving in on your position.
+
+> n
 [ tundra                                              Score: 140  Moves: 183 ]
 You are standing on an open tundra country.  All around you are lots of scrub like bushes.  Huge mountains surround you on all sides, and the mountains are to high to climb.  A harsh biting wind blows down from the mountains, making the air quite bitter. The wind roars around the landscape.  It seems like a storm is brewing, for snow flakes are being scattered by the wind, and large dark ominous looking storm clouds are quickly moving in on your position.
 
@@ -1067,12 +1061,8 @@ You are standing on an open tundra country.  All around you are lots of scrub li
 [ tundra                                              Score: 140  Moves: 184 ]
 You are standing on an open tundra country.  All around you are lots of scrub like bushes.  Huge mountains surround you on all sides, and the mountains are to high to climb.  A harsh biting wind blows down from the mountains, making the air quite bitter. The wind roars around the landscape.  It seems like a storm is brewing, for snow flakes are being scattered by the wind, and large dark ominous looking storm clouds are quickly moving in on your position.
 
-> n
-[ tundra                                              Score: 140  Moves: 185 ]
-You are standing on an open tundra country.  All around you are lots of scrub like bushes.  Huge mountains surround you on all sides, and the mountains are to high to climb.  A harsh biting wind blows down from the mountains, making the air quite bitter. The wind roars around the landscape.  It seems like a storm is brewing, for snow flakes are being scattered by the wind, and large dark ominous looking storm clouds are quickly moving in on your position.
-
 > pull device
-[ transporter control                                 Score: 140  Moves: 186 ]
+[ transporter control                                 Score: 140  Moves: 185 ]
 You put out a finger, and pull the small lever.  With a loud bang an Energy field appears around you.  The energy field gets brighter and brighter, until you are nearly blinded by its brilliance.  Suddenly you feel yourself begin to dissolve into your constituent atoms and molecules.  With out warning every adam in your body is scrambled, mixed up, and reassembled in a different location.
 
 This is a room filled with extremely complicated equipment.
@@ -1086,11 +1076,11 @@ sitting in the middle of this room.
    A pressure suit is here.
 
 > type a1s2d3f4
-[ transporter control                                 Score: 140  Moves: 187 ]
+[ transporter control                                 Score: 140  Moves: 186 ]
 You type in the coordinate.  Across the room something changes.
 
 > push mural
-[ crater rim                                          Score: 140  Moves: 188 ]
+[ crater rim                                          Score: 140  Moves: 187 ]
 Putting out a finger, you touch the mural.  With a loud bang an Energy field appears around you.  The energy field gets brighter and brighter, until you are nearly blinded by its brilliance.  Suddenly you feel yourself begin to dissolve into your constituent atoms and molecules.  With out warning every adam in your body is scrambled, mixed up, and reassembled in a different location.
 
 You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks. The ground all around you is covered by a thick layer of dust.
@@ -1105,7 +1095,7 @@ You are standing on the rim of a very large crater.  Far below at the bottom of 
 Hmmm.... so you've gotten yourself killed. Would you like me to try a resurrection?
 
 ?  y
-[ bridge                                              Score: 140  Moves: 188 ]
+[ bridge                                              Score: 140  Moves: 187 ]
 You emerge coughing from a cloud of dark green smoke.
 
 You are standing on the bridge of your ship.  Around you are
@@ -1122,7 +1112,7 @@ a gangway leads down from here into the critical systems.
    A personal access device is here.
 
 > d
-[ critical systems                                    Score: 140  Moves: 189 ]
+[ critical systems                                    Score: 140  Moves: 188 ]
 This is where all the critical systems in your ship are housed.
 Everything from life support to the inboard computer.  To the
 left of you is the inboard computer, while to the right of you is
@@ -1130,11 +1120,11 @@ the atmosphere maneuvering system.
    Smoke is trickling from the life support console.
 
 > fix console
-[ critical systems                                    Score: 160  Moves: 190 ]
+[ critical systems                                    Score: 160  Moves: 189 ]
 You carefully remove the critical components from the alien life support system to repair your own.  After a few minutes the job is complete.
 
 > u
-[ bridge                                              Score: 160  Moves: 191 ]
+[ bridge                                              Score: 160  Moves: 190 ]
 You are standing on the bridge of your ship.  Around you are
 various complex instruments and machinery used to navigate your
 way around the galaxy.  Through the view port, can be seen a vast
@@ -1149,11 +1139,11 @@ a gangway leads down from here into the critical systems.
    A personal access device is here.
 
 > s
-[ personal area                                       Score: 160  Moves: 192 ]
+[ personal area                                       Score: 160  Moves: 191 ]
 You are standing in the personal area of your ship. Like most ships of this size it has the usual ship-hold items.  Along one wall is a large control panel with a large red button mounted upon it labelled "airlock activation."  Next to the panel is a large airlock door that must lead outside of the ship.  Passages lead north to the bridge, and south to the cargo area.  A door also opens to the west.
 
 > s
-[ cargo bay                                           Score: 160  Moves: 193 ]
+[ cargo bay                                           Score: 160  Moves: 192 ]
 You have entered the cargo bay of your ship.  This room is very
 empty at the present time.  Along the walls are lots and lots of
 empty shelves.  A large device resembling a net is fastened to
@@ -1161,7 +1151,7 @@ one wall.
    The hatch that leads down into the engine room is on the floor.
 
 > open hatch
-[ engine room                                         Score: 160  Moves: 194 ]
+[ engine room                                         Score: 160  Moves: 193 ]
 You open the hatch and descend into the engine room.
 
 This is the engine room of your ship.  Pipes and coloured wires
@@ -1170,11 +1160,11 @@ surround you on all sides.
    In one end of the room is the engine trickling smoke.
 
 > fix engine
-[ engine room                                         Score: 180  Moves: 195 ]
+[ engine room                                         Score: 180  Moves: 194 ]
 You remove the burned out warp coil from your engine and replace it with the working one.
 
 > u
-[ cargo bay                                           Score: 180  Moves: 196 ]
+[ cargo bay                                           Score: 180  Moves: 195 ]
 You have entered the cargo bay of your ship.  This room is very
 empty at the present time.  Along the walls are lots and lots of
 empty shelves.  A large device resembling a net is fastened to
@@ -1182,11 +1172,11 @@ one wall.
    The hatch that leads down into the engine room is on the floor.
 
 > n
-[ personal area                                       Score: 180  Moves: 197 ]
+[ personal area                                       Score: 180  Moves: 196 ]
 You are standing in the personal area of your ship. Like most ships of this size it has the usual ship-hold items.  Along one wall is a large control panel with a large red button mounted upon it labelled "airlock activation."  Next to the panel is a large airlock door that must lead outside of the ship.  Passages lead north to the bridge, and south to the cargo area.  A door also opens to the west.
 
 > n
-[ bridge                                              Score: 180  Moves: 198 ]
+[ bridge                                              Score: 180  Moves: 197 ]
 You are standing on the bridge of your ship.  Around you are
 various complex instruments and machinery used to navigate your
 way around the galaxy.  Through the view port, can be seen a vast
@@ -1201,7 +1191,7 @@ a gangway leads down from here into the critical systems.
    A personal access device is here.
 
 > launch ship
-[ in space                                            Score: 200  Moves: 198 ]
+[ in space                                            Score: 200  Moves: 197 ]
 You prepare to launch your ship.  Going over the check list before launching You see that all systems are now up and running.
 
 Engaging the engine and the atmosphere maneuvering system your ship slowly lifts off the desert sands.  Adjusting your course you head into orbit, and onward into interstellar space.

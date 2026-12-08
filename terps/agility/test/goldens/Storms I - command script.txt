@@ -77,7 +77,7 @@ e
 e
 e
 s
-w
+s
 w
 get cutters
 e
@@ -125,6 +125,7 @@ e
 break pot
 get ornate key
 s
+s
 w
 w
 n
@@ -150,7 +151,6 @@ s
 s
 s
 s
-s
 drop needle
 give letter to officer
 n
@@ -168,6 +168,7 @@ s
 push button
 drop cutters
 n
+w
 w
 s
 s
@@ -229,7 +230,6 @@ get queen
 w
 n
 n
-s
 s
 drop torch
 drop stone
@@ -340,6 +340,7 @@ wait
 w
 wait
 w
+look
 wait
 w
 get brass key
@@ -370,6 +371,7 @@ get pendant
 wear pendant
 s
 s
+look
 e
 n
 n
@@ -386,11 +388,13 @@ e
 n
 n
 e
+look
 e
 n
 n
 give urn
 s
+look
 s
 w
 w
@@ -414,6 +418,7 @@ wave wand
 e
 n
 n
+w
 w
 w
 n

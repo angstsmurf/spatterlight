@@ -106,7 +106,7 @@ play hugecave 'hugecave/HUGECAVE.D$$' 'Adventure in Humongous Cave' 'You have no
 play clause 'clause/CLAUSE.D$$' 'Sanity Clause' 'out getting a bologna sandwich'   # WON 18/18 locations in five trips (move 934). Mongolia's portrait buys off the Danger Island con artist on trip 3 (floppy home via the tent computer); trip 4 gets the small key (Greece/Italy) and uses 'erase card game'; trip 5 takes the stroller's surf board to fix the sleigh at Guam and ends in Tokyo. Blank line for HIT ANY KEY before the final look.
 play library 'library/LIBRARY.D$$' 'Library' '***** You have won! *****'   # WON 300/300 max score
 play toho 'toho/TOHO.D$$' 'Toho Academy' 'Congratulations.  You have won the game.'   # WON 35/333 shortest winning route (optional rescues/scoring skipped); random encounters, script is RNG-sensitive
-play hou2hou 'hou2hou/HOU2HOU.D$$' 'House 2 House' 'Wow you have finished the game'   # WON 455/480 Script has timing-sensitive waits for random events; two "score" commands shift RNG past the turn-30 shareware cutoff
+play hou2hou 'hou2hou/HOU2HOU.D$$' 'House 2 House' 'Wow you have finished the game'   # WON 455/480 Script has timing-sensitive waits for random events; three "score" commands shift RNG so a random event takes turn 30, the shareware cutoff
 play cercla 'cercla/CERCLA.D$$' 'Cercla' 'triumphed over the forces of chaos'   # WON 390/410 "throw water" wins from anywhere (unconditional metacommand in game data); script takes the intended full route
 play tsquared 'tsquared/TSQUARED.D$$' 'TimeSquared' 'honored member of the timeline'   # WON 500/500 full score, best ending; timing/RNG sensitive (watch checks and waits matter)
 play joh 'joh/JOH.D$$' 'Jack of Hartz' 'YOU HAVE RESCUED PRINCESS ZANDRIA'   # WON 100/100 full score

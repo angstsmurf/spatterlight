@@ -218,10 +218,6 @@ lake.
 You are in a sandy passage that runs west and east.  Back to the west is the misty cave you just left.  To the east you can here what sounds like water lapping on a shore line.  To spite the great deal of mist in the misty cave the sand here is rather dry.
 
 > w
-[ misty cave                                            Score: 40  Moves: 30 ]
-This is a long low cave, filled with mist.  The mist is very thick, and it is hard to see.  The cave is very, very warm, almost two warm you think, as you wipe your face with your hand. Looking around the cave, you can see that the walls are blacken, almost as if they had been exposed to a great deal of heat. Painted along the west wall is a painting of what appears to be a jagged lightning bolt.  Passages lead north, east, and down.
-
-> w
 I am very sorry but this is a shareware copy of this game, and it will only let you play for thirty turns.  Registration is only ten dollars.  Please send your registration to Jason Billard P.O. Box 288 Burgeo Nf. Canada A0M 1A0.  Please include your name and address and the name of the game when registering, for I have more then one game written.  Please see the file register.txt for more information.
 
 Your score is 40 (out of 200 possible).

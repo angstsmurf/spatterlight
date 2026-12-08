@@ -234,7 +234,7 @@ Officer Katz takes the shakespeare's hamlet and looks it over very carefully.
 Got anything else?  You're gonna have to be able to prove these accusations pretty thoroughly you know."
 
 > give damaged paper to katz
-You hear faint footsteps in the hallway...
+The footsteps grow closer.  They're coming this way...
 
 [ Office                                                 Score: 0  Moves: 32 ]
 Officer Katz takes the damaged paper and looks it over very carefully.

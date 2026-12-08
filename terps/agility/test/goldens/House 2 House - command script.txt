@@ -28,8 +28,9 @@ unlock door
 s
 e
 look
-look
-# two meta-commands shift the random sequence so that turn 31 is taken by a random event
+# three meta-commands shift the random sequence so that turn 30, where the
+# shareware cutoff would end the game, is taken by a random event (Lori)
+score
 score
 score
 look
