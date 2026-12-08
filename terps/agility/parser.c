@@ -1094,6 +1094,17 @@ static parse_rec *parse_a_noun(void)
 	   (room[loc].PIX_bits & (1L<<i))!=0)
 	 nlist=add_rec(nlist,-input[oip],0,D_PIX);         
 
+     /* A word that names no object but appears as a noun in some
+        COMMAND header (e.g. Grassy Knoll's ASK NAME) is still accepted
+        as a noun by the original runtimes, so the metacommand can
+        match it. */
+     if (nlist[0].info==D_END && input[oip]>0 && !w_isterm(input[oip]))
+       for(i=0;i<last_cmd;i++)
+	 if (command[i].nouncmd==input[oip] || command[i].objcmd==input[oip]) {
+	   nlist=add_rec(nlist,-input[oip],0,D_INTERN);
+	   break;
+	 }
+
      if (nlist[0].info!=D_END) ip=oip+1;
    }
    return nlist;
@@ -1256,6 +1267,26 @@ TELLHack:  /* This is used to restart the noun/prep/object scan
 	}
 
 
+  /* Pre-Magx AGT (parse.pa4) tries the word after the verb as a noun
+     and, failing that, as a preposition.  We accept direction words and
+     bare adjectives as nouns, so "CLIMB UP THE TREE" comes out as
+     <verb> <noun> <noun>, with "up" as the first noun (and "down" as
+     the drawbridge in Squynchia).  Two nouns with no preposition
+     between them can only be this, so reparse as <verb> <prep> <noun>. */
+  if (aver<AGX00 && prep==0 && lnoun[0].info!=D_END 
+      && lobj[0].info!=D_END) {
+    int save_ip=ip;
+    word w;
+    ip=np;
+    w=parse_prep();
+    if (w!=0) {
+      rfree(lnoun);rfree(lobj);
+      lnoun=new_list();
+      prep=w; pp=np;
+      op=ip;lobj=parse_noun(0,0);
+    } else ip=save_ip;
+  }
+
   /* For pre-Magx versions of AGT, 
         convert <verb> <prep> <noun>  ==>  <verb> <noun> <prep> <noun> */
   if (aver<AGX00 && lnoun[0].info==D_END && lobj[0].info!=D_END)
@@ -1265,13 +1296,10 @@ TELLHack:  /* This is used to restart the noun/prep/object scan
 	np=op;
       }
 
- /* Next we check to convert SHOOT <noun> AT <object> to 
-    SHOOT <object> WITH <noun> */
-  if (vnum==49 && prep==ext_code[wat] && !multinoun(lnoun)) {
-    tmp=lobj; lobj=lnoun; lnoun=tmp;
-    tp=np;np=op;op=tp;
-    prep=ext_code[wwith];
-  }
+ /* SHOOT <weapon> AT <target> is left as typed: metacommands must
+    match it in that form (AGT 1.35 RUN.EXE does not swap it to
+    SHOOT <target> WITH <weapon>), and the built-in SHOOT in runverb.c
+    handles both the AT and WITH forms itself. */
 
   /* Now to convert SHOW <*nothing*> to SHOW EXITS */
   if (vnum==40 && prep==0 && lnoun[0].info==D_END && lobj[0].info==D_END)

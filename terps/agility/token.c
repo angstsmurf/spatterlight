@@ -262,11 +262,23 @@ void print_tos(void)
 #define icretc(f) cret(do_disambig==1 || \
 		       (tcreat(iobj) && creature[iobj-first_creat].f))
  
+/* Where an item is for Together: like AGT 1.7's location(), an item
+   inside an open container counts as being where the container is. */
+static int open_loc(int item)
+{
+  int i;
+  long cnt;
+
+  i=it_loc(item);
+  for(cnt=0; i>maxroom && i!=1000 && it_open(i) && cnt<40000L; cnt++)
+    i=it_loc(i);
+  return i;
+}
+
 static int obj_cond(int op, int obj, int arg)
 {
   switch(op) {
-    case 0:cret(in_scope(obj));  /* Present-- 
-				      Do we want to use visible here?? */
+    case 0:cret(in_scope_noflag(obj));  /* Present */
     case 1:cret(is_within(obj,1000,1));  /* IsWearing */
     case 2:cret(is_within(obj,1,1)); 
         /* if (PURE_WEAR)  return (it_loc(obj)==1); else */
@@ -330,7 +342,7 @@ static int exec_cond(int op, int arg1, int arg2)
     case 21:cret(totwt<arg1);
     case 22: case 23: case 24: case 25: case 26: case 27: case 28:
       return obj_cond(op-22,arg1,arg2);
-    case 29:cret(it_loc(arg1)==it_loc(arg2));
+    case 29:cret(open_loc(arg1)==open_loc(arg2)); /* Together */
     case 30: case 31:
       return obj_cond(op-23,arg1,arg2);
     case 32:cret(it_group(arg1));
@@ -556,8 +568,9 @@ static void exec_action(int op,int arg1,int arg2)
     case 1049:it_move(dobj,loc+first_room);break;
     case 1050:it_move(dobj,arg1);break;
     case 1051:
+      /* SendAllToRoom: only what the player carries; worn things stay
+	 worn (as in AGT 1.35 RUN.EXE) */
       safecontloop(i,j,1) it_move(i,arg1);
-      safecontloop(i,j,1000) it_move(i,arg1);
       break;
     case 1052:
       nounloop(i)

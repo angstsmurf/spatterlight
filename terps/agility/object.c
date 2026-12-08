@@ -422,10 +422,7 @@ rbool player_has(int item)
 }
 
 
-rbool in_scope(int item)
-/* strictly speaking, visible actually checks scope; this routine
-   determines if an object would be in scope if there were no light
-   problems. */
+static rbool scope_check(int item, rbool use_flags)
 {
   int curloc;
   int tmp;
@@ -435,7 +432,7 @@ rbool in_scope(int item)
 
  /* Flag objects in scope if their associated flag is set. */
  tmp=it_flagnum(item);
- if (tmp && 
+ if (use_flags && tmp && 
      (room[loc].flag_noun_bits & (1L<<(tmp-1)))) return 1;
 
  curloc=it_loc(item); /* Should work for nouns or creatures */
@@ -451,6 +448,23 @@ rbool in_scope(int item)
  }
  if (curloc==1 || curloc==1000 || curloc==loc+first_room) return 1;
  else return 0;
+}
+
+rbool in_scope(int item)
+/* strictly speaking, visible actually checks scope; this routine
+   determines if an object would be in scope if there were no light
+   problems. */
+{
+  return scope_check(item,1);
+}
+
+rbool in_scope_noflag(int item)
+/* As in_scope, but a noun is not present just because the room has
+   its flag set. The Present condition uses this: MRUN.EXE fails
+   ?Present for a flag noun that is elsewhere (Elf's Christmas mirror
+   at the ice door), although the player can still refer to it. */
+{
+  return scope_check(item,0);
 }
 
 

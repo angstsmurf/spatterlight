@@ -2814,6 +2814,29 @@ gagt_assign_paragraph_font_hints (const gagt_paragraphref_t paragraph)
           }
       }
 
+    /*
+     * Also a list: two or more short lines at the same indentation of two
+     * or more spaces, then a line at a lower one, such as an inventory's
+     * items followed by an unindented message ("The gladiator seems to be
+     * getting angrier.").  Without this, Phase 8 runs the items together
+     * once that message reaches half the screen width.  Indented prose has
+     * long lines, so it doesn't match.
+     */
+    if (!is_list && first_line->indent >= 2)
+      {
+        int count;
+
+        count = 0;
+        for (line = first_line;
+             line && line->indent == first_line->indent
+             && line->real_length < screen_width / 2;
+             line = gagt_get_next_paragraph_line (line))
+          count++;
+
+        if (count >= 2 && line && line->indent < first_line->indent)
+          is_list = TRUE;
+      }
+
     if (is_list)
       {
         for (line = first_line;

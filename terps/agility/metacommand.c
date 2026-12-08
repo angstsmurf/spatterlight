@@ -628,7 +628,7 @@ static int run_metacommand(int cnum, int *redir_offset)
 static integer expand_redirect(word w)
 {
   assert(w!=-1);  /* <*NONE*> object shouldn't make it this far */
-  if (w==0 || aver<AGT15) return -w;
+  if (w==0) return -w;
   if (w==ext_code[wdverb]) return -syntbl[auxsyn[vb]];
   if (w==ext_code[wdnoun]) return dobj;
   if (w==ext_code[wdobject]) return iobj;
@@ -925,17 +925,17 @@ static void scan_for_actor(integer m_actor, int *start, int *end)
     *end=verbend[DIR_ADDR_CODE];
     return;
   }
-  for(i=verbend[DIR_ADDR_CODE];i>verbptr[DIR_ADDR_CODE];i--)
+  /* verbend[] is one past the last command, so scan from verbend-1
+     down to verbptr inclusive; *end is exclusive. */
+  for(i=verbend[DIR_ADDR_CODE]-1;i>=verbptr[DIR_ADDR_CODE];i--)
     if (creat_fix[command[i].actor-first_creat]
-	==creat_fix[m_actor-first_creat]) {
-      i++;
+	==creat_fix[m_actor-first_creat])
       break;
-    }
-  *end=i;
+  *end=i+1;
 
   if (start==NULL) return;
 
-  for(i=verbptr[DIR_ADDR_CODE];i<=*end;i++) 
+  for(i=verbptr[DIR_ADDR_CODE];i<*end;i++) 
     if (creat_fix[command[i].actor-first_creat]
 	==creat_fix[m_actor-first_creat]) 
       break;

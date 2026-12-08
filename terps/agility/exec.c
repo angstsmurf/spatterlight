@@ -1147,9 +1147,9 @@ void increment_turn(void)
     if (creature[i].location==loc+first_room && creature[i].hostile &&
 	creature[i].timethresh>0) 
       {       
-  parse_rec *tmpcreat = NULL; /* Used for creature messages */
-	make_parserec(i+first_creat,tmpcreat);
-	curr_creat_rec=tmpcreat;
+	parse_rec tmpcreat; /* Used for creature messages */
+	make_parserec(i+first_creat,&tmpcreat);
+	curr_creat_rec=&tmpcreat;
 
 	if (++creature[i].timecounter>=creature[i].timethresh)
 	  {   /* Creature attacks */
@@ -1163,6 +1163,7 @@ void increment_turn(void)
 	  if (creature[i].timethresh>0 && 
 	      creature[i].timecounter>creature[i].timethresh-3)
 	    sysmsg(15,"$The_c$$c_name$ seems to be getting angrier.");
+	curr_creat_rec=NULL; /* tmpcreat goes out of scope */
       }
 }
 

@@ -92,6 +92,7 @@ parse_rec *copy_parserec(parse_rec *rec);
 void free_all_parserec(void); /* Freeds doj_rec, iobj_rec, and actor_rec */
 
 rbool in_scope(int item);
+rbool in_scope_noflag(int item);
 rbool islit(void);
 rbool it_possess(int item);
 rbool it_proper(int item);
