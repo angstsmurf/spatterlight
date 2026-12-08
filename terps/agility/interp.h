@@ -521,6 +521,7 @@ int klaus_restore(void);   /* 1 restored, 0 not handled (ask the player) */
 int klaus_restore_bytes(const uchar *buf, long size); /* -1 not classic */
 fc_type klaus_next_part(void);  /* At the end of a game: the next part */
 global int klaus_part;     /* 1..3 while playing Klaustrophobia, else 0 */
+char *game_folder_read(const char *file, long *len); /* rmalloc'd or NULL */
 
 /* In KLAUSEND.C */
 void klaus_endgame(const char *folder, long turns, long base);

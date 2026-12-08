@@ -558,6 +558,68 @@ static void parse_loop(void)
 }
 
 
+/* Every original runtime, classic and Master's Edition, has one command
+   that no game defines: PRINT ORDER FORM, typed as the whole line; from
+   1.6 on, PRINT FORM too.  It sends ORDERFRM.AGT from the game's folder
+   to the printer, showing it on the screen as it goes, clears the screen
+   and adds 10 to the score, every time and whether or not the file is
+   there.  It takes no turn.  The classic runtimes then describe the room
+   again.  Adventure in Humongous Cave counts these 10 points in its 1000.
+   The messages are the runtimes' own; here the form is only shown. */
+void look_room(void);  /* In exec.c */
+
+static rbool print_order_form(const char *s)
+{
+  static const char *const cmd[]={"PRINT ORDER FORM","PRINT FORM"};
+  char *form, line[256];
+  long len, i;
+  int n, c;
+
+  if (aver>AGTME16) return 0;
+  while (*s==' ') s++;
+  for(c=0;c<(aver>=AGT16 ? 2 : 1);c++) {
+    for(n=0;cmd[c][n] && toupper((uchar)s[n])==cmd[c][n];n++);
+    if (cmd[c][n]==0) {
+      for(i=n;s[i]==' ' || s[i]=='\r' || s[i]=='\n';i++);
+      if (s[i]==0) break;
+    }
+  }
+  if (c==(aver>=AGT16 ? 2 : 1)) return 0;
+
+  cmd_saveable=0;
+  form=game_folder_read("ORDERFRM.AGT",&len);
+  if (form==NULL) {
+    writeln("THE ORDER FORM FILE (ORDERFRM.AGT) IS NOT ON THE DISK.");
+    writeln("Write or call Softworks for information on ordering the");
+    writeln("Adventure Game Toolket (AGT) and its associated Adventure "
+	    "games.");
+    writeln("");
+  } else {
+    writeln("OK");
+    for(i=0,n=0;i<=len;i++) {
+      if (i==len || form[i]=='\n' || form[i]==26) { /* 26: DOS end of file */
+	line[n]=0;
+	if (i<len || n>0) writeln(line);
+	n=0;
+	if (i<len && form[i]==26) break;
+      } else if (form[i]!='\r' && n<(int)sizeof(line)-1)
+	line[n++]=form[i];
+    }
+    rfree(form);
+    agt_clrscr();
+  }
+  writeln("You just received 10 extra points for printing the order form.");
+  tscore+=10;
+  old_score=tscore;
+  if (aver<=AGTCLASS) {
+    writeln("");
+    look_room();
+  }
+  set_statline();
+  return 1;
+}
+
+
 static long rm_start_size;
 static char memstr[100];
 
@@ -581,6 +643,10 @@ static void mainloop(void)
 	prompt_out(1);
 	s=agt_readline(0);
 	if (dutch_agt && !doing_restore) dutch_split_verbs(s);
+	if (!doing_restore && print_order_form(s)) {
+	  rfree(s);
+	  continue;
+	}
 	if (!doing_restore) tokenise(s);   /* Tokenizes into input */
 	rfree(s);
 	if (!doing_restore) parse_loop();

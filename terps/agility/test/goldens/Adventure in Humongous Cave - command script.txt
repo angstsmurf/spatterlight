@@ -2,8 +2,10 @@
 # eggs paid to the troll and recovered with fee/fie/foe/foo, ring dropped last. The cave then
 # closes and xyzzy leads out of the cylindrical chamber; s, s, d from End of road then dives through
 # the slit in the streambed into the Treasure room (room 53, WIN END, 30 points): 859/1000.
+# 'print form' is the Master's Edition runtime's own command: 10 points, no turn. Typed once.
 foobar
 agt
+print form
 in
 get lamp
 get keys

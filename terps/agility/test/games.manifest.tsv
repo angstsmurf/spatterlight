@@ -218,6 +218,7 @@ elf20/ELF.DA6	40000	c991dbadf4b290f22223d379767cfb8108d43aa9bd728fb7584037013870
 elf20/ELF.INS	9006	2f22b2c7014eb4e7b1755ce5ba6431d03ff12fcf08c63a61582164455dcee32e	https://ifarchive.org/if-archive/games/agt/elf20.zip	ELF.INS	The Elf's Christmas Adventure	-
 elf20/ELF.TTL	197	40269d77d9c2350b128eab8836b276625a3bd677df4011b7156f59097b235781	https://ifarchive.org/if-archive/games/agt/elf20.zip	ELF.TTL	The Elf's Christmas Adventure	-
 elf20/ELF.VOC	1368	1984f4112280b440fd089a6e9349e2c8ec5aaae8644c1d6f568e2f4b23071eb9	https://ifarchive.org/if-archive/games/agt/elf20.zip	ELF.VOC	The Elf's Christmas Adventure	-
+elf20/ORDERFRM.AGT	7786	c5626ccf1f3d9b6c8ab2535db956edae4d784cd46b709f4a9477a8c042ac52de	https://ifarchive.org/if-archive/games/agt/elf20.zip	ORDERFRM.AGT	The Elf's Christmas Adventure	The order form PRINT ORDER FORM shows; AGiliTy reads it
 elfquest/ELFQUEST.D$$	16929	201bd93cbfc2e1d1aeca6305d0dcd218adb815f01c9efdb0e7d4cf4b92158f15	https://ifarchive.org/if-archive/games/agt/elfquest.zip	ELFQUEST.D$$	Elf Quest	-
 elfquest/ELFQUEST.DA1	6715	7ff3f9c8ef8f745bff365f0663c21ad802c5985d394cb643f315b5d917230313	https://ifarchive.org/if-archive/games/agt/elfquest.zip	ELFQUEST.DA1	Elf Quest	-
 elfquest/ELFQUEST.DA2	5220	bbee947073a63546ca65ad1ddefb587055fabd6c800aedd080b3a5da1a7b7b17	https://ifarchive.org/if-archive/games/agt/elfquest.zip	ELFQUEST.DA2	Elf Quest	-
@@ -318,6 +319,7 @@ hardest/HARDEST.DA6	40000	37f663d06cfd94180c717537e7cdbc73f530f3e2137c9f5d9d4f13
 hardest/HARDEST.INS	9273	cd238032d3af96b3d96e405236c8c5572e4e8760de94c7530fadddbd335795fd	https://ifarchive.org/if-archive/games/agt/hardest.zip	HARDEST.INS	The World's Hardest Adventure	-
 hardest/HARDEST.TTL	675	5cab215eea292bcccb80a0828b268632f79d99b3f87f65790dd63532acdd91a3	https://ifarchive.org/if-archive/games/agt/hardest.zip	HARDEST.TTL	The World's Hardest Adventure	-
 hardest/HARDEST.VOC	1311	07673bf570854e698360f6013f42f65d5daf150c7a0a40421737f8fa518f6735	https://ifarchive.org/if-archive/games/agt/hardest.zip	HARDEST.VOC	The World's Hardest Adventure	-
+hardest/ORDERFRM.AGT	7823	a48958bb4af9df5ff89ef71ffc34c56d8a95104ef1b578e3999f9df1b9507895	https://ifarchive.org/if-archive/games/agt/hardest.zip	ORDERFRM.AGT	The World's Hardest Adventure	The order form PRINT ORDER FORM shows; AGiliTy reads it
 helvera/HELVERA.AGX	104642	cd04c5c4f9a1d97108214b53fe0e186a91705e0391e391ba1dc7df8ead7ffd1b	https://ifarchive.org/if-archive/games/agt/Helvera.zip	HELVERA.AGX	Helvera, Mistress of the Park	-
 highe/HIGHE.D$$	15471	55036dc356c855d5cd1e58442f44ae9cb1a3d0ee0bdcca785773ea8f4daa2961	https://ifarchive.org/if-archive/games/agt/highe.zip	HIGHE.D$$	Highe	-
 highe/HIGHE.DA1	10956	a6606078bf09744ee593ca5bce5e2080a8086fe376ffa396b542dcda50ea2f0f	https://ifarchive.org/if-archive/games/agt/highe.zip	HIGHE.DA1	Highe	-
@@ -344,6 +346,7 @@ holmes/HOLMES.INS	3603	d2f62951291cc8de3987fcf07f56a4652c64b73c7890acb6d74bc92b5
 holmes/HOLMES.OPT	14	a4cbf93013d8f76839cc363c038d8620249f0981e6f77c2f3e0e2cc790ad8649	https://ifarchive.org/if-archive/games/agt/holmes.zip	HOLMES.OPT	The Casebook of Sherlock Holmes	-
 holmes/HOLMES.TTL	195	6293e27d4c6cf1c9c8c0c322ee29b753aad5fcb6199201031f5f066b57df6c0f	https://ifarchive.org/if-archive/games/agt/holmes.zip	HOLMES.TTL	The Casebook of Sherlock Holmes	-
 holmes/HOLMES.VOC	203	e77bcc2dfedf337b0effca239336091d490f112dffdfe4b9830105b3a6352ad2	https://ifarchive.org/if-archive/games/agt/holmes.zip	HOLMES.VOC	The Casebook of Sherlock Holmes	-
+holmes/ORDERFRM.AGT	7823	a48958bb4af9df5ff89ef71ffc34c56d8a95104ef1b578e3999f9df1b9507895	https://ifarchive.org/if-archive/games/agt/holmes.zip	ORDERFRM.AGT	The Casebook of Sherlock Holmes	The order form PRINT ORDER FORM shows; AGiliTy reads it
 hotel/HOTEL.D$$	111132	8022f11f0723c5db89b78858776b47443feeacacd9e6c880abd82adc92519f50	https://ifarchive.org/if-archive/games/agt/hotel.zip	HOTEL.D$$	Hotel Notell	-
 hotel/HOTEL.DA1	17977	044f857d32d66ad17f357b377fa219b6ae3a79c05b91a683f64edb31e3f14010	https://ifarchive.org/if-archive/games/agt/hotel.zip	HOTEL.DA1	Hotel Notell	-
 hotel/HOTEL.DA2	33858	ece3057ad11f508ed5a5234f7fd79898e839004dcbe576cb8d1b64a23ebb4f6e	https://ifarchive.org/if-archive/games/agt/hotel.zip	HOTEL.DA2	Hotel Notell	-
@@ -372,6 +375,7 @@ hugecave/HUGECAVE.DA6	40000	85b0e17aaaa5300a230064df3cfadb58e79537d055a9be25e157
 hugecave/HUGECAVE.INS	9274	29b7695da2bc367c2f6d8ddb8de237007db31d8682a2a33387149557ae6d0ae6	https://ifarchive.org/if-archive/games/agt/hugecave.zip	HUGECAVE.INS	Adventure in Humongous Cave	-
 hugecave/HUGECAVE.TTL	264	bf762c9caed8915703b51a35564a933409f9af4000f2c229abf23245b3a3571e	https://ifarchive.org/if-archive/games/agt/hugecave.zip	HUGECAVE.TTL	Adventure in Humongous Cave	-
 hugecave/HUGECAVE.VOC	3215	da3555c6705dd4fb8ebf6dc2cc5876456e88417e9d350c6c0f24abe162175dac	https://ifarchive.org/if-archive/games/agt/hugecave.zip	HUGECAVE.VOC	Adventure in Humongous Cave	-
+hugecave/ORDERFRM.AGT	7823	05a7c51c89d34fbebe71b92b7adbd444908988b55efc9c303e64ae68fa341a67	https://ifarchive.org/if-archive/games/agt/hugecave.zip	ORDERFRM.AGT	Adventure in Humongous Cave	The order form PRINT ORDER FORM shows; AGiliTy reads it
 hurry/HURRY.D$$	165564	249f59bafa2555873e7b1cb2cf89ce4787925d34daac2306be6ff3c088200762	https://ifarchive.org/if-archive/games/agt/hurry.zip	HURRY.D$$	Hurry! Hurry! Hurry!!	-
 hurry/HURRY.DA1	22168	affa514cc43bc6421dd5d2819ae7259b72cb43a725d990c91b03cc5c2026c143	https://ifarchive.org/if-archive/games/agt/hurry.zip	HURRY.DA1	Hurry! Hurry! Hurry!!	-
 hurry/HURRY.DA2	16826	c960d99468a54e2aa2cf3f47ad150af68fd3043e055f2b53e9635166460bd544	https://ifarchive.org/if-archive/games/agt/hurry.zip	HURRY.DA2	Hurry! Hurry! Hurry!!	-
@@ -382,6 +386,7 @@ hurry/HURRY.DA6	40000	96ac1fa2fc4a8ebdd2d417d4f618c3c90ed4680d56ca608713d762834d
 hurry/HURRY.INS	8977	516f7c011296f7d2d9952c1c689eea6853fd4b7b70a4459864824715e432ce02	https://ifarchive.org/if-archive/games/agt/hurry.zip	HURRY.INS	Hurry! Hurry! Hurry!!	-
 hurry/HURRY.TTL	226	2e6b7548d3cd110349611c999b16a2bbf95b29e2a2196fbbd29e158063819bf2	https://ifarchive.org/if-archive/games/agt/hurry.zip	HURRY.TTL	Hurry! Hurry! Hurry!!	-
 hurry/HURRY.VOC	1420	1a5efc17f148e2072d0fd22ffd11bbe933dcd197936bda613dacfd578c8a3020	https://ifarchive.org/if-archive/games/agt/hurry.zip	HURRY.VOC	Hurry! Hurry! Hurry!!	-
+hurry/ORDERFRM.AGT	7832	3eae2a61e8f5767dc8f62850e05be456a5ca64de5a0c5a65016f8f4acac95c76	https://ifarchive.org/if-archive/games/agt/hurry.zip	ORDERFRM.AGT	Hurry! Hurry! Hurry!!	The order form PRINT ORDER FORM shows; AGiliTy reads it
 joh/JOH.D$$	97038	524cda896c1be2b1c367b73910e528e7107b044cdfad38961cc8d4571dc171b4	https://ifarchive.org/if-archive/games/agt/JoH.zip	JOH.D$$	Jack of Hartz	-
 joh/JOH.DA1	18751	719d4f604fee56abfbd88a1d6f74d8638eb20dea6367f1d7b66ce55d7efd72c0	https://ifarchive.org/if-archive/games/agt/JoH.zip	JOH.DA1	Jack of Hartz	-
 joh/JOH.DA2	8178	910a5f18015ea7f12abee7954c548e487823d23137d3f186cf9d069b4fa44abb	https://ifarchive.org/if-archive/games/agt/JoH.zip	JOH.DA2	Jack of Hartz	-
@@ -459,6 +464,7 @@ lake/LAKE.DA6	40000	57f361091a8109587181ed632b741dfbef56f56efae3bb60f729fdaa3256
 lake/LAKE.OPT	14	d831736754ac7c841a50c0d80d292f34b04cd9e8868622face2a946d87cecb8b	https://ifarchive.org/if-archive/games/competition2023/Games/LAKE%20Adventure.zip	LAKE Adventure/LAKE.OPT	LAKE Adventure	-
 lake/LAKE.STD	51033	42223a09cb7261cf6642a60d1f4dbef76ad15a3ca184361768bc729bb73df6d0	https://ifarchive.org/if-archive/games/competition2023/Games/LAKE%20Adventure.zip	LAKE Adventure/LAKE.STD	LAKE Adventure	-
 lake/LAKE.TTL	155	3ade1591c2b402ae3ae5bf3db9fd7e58997ee5e501dc6f13ed801c388fe44bea	https://ifarchive.org/if-archive/games/competition2023/Games/LAKE%20Adventure.zip	LAKE Adventure/LAKE.TTL	LAKE Adventure	-
+lake/ORDERFRM.AGT	7823	a48958bb4af9df5ff89ef71ffc34c56d8a95104ef1b578e3999f9df1b9507895	https://ifarchive.org/if-archive/games/competition2023/Games/LAKE%20Adventure.zip	LAKE Adventure/ORDERFRM.AGT	LAKE Adventure	The order form PRINT ORDER FORM shows; AGiliTy reads it
 library/LIBRARY.D$$	133407	135d106692174f5fd67f357d4bf8ac4fc7e2a2b4cc0477e8500b3b9f8db74383	https://ifarchive.org/if-archive/games/agt/library.zip	LIBRARY.D$$	Library	-
 library/LIBRARY.DA1	16142	0787989cd36bccacb61b234a282300447abab021e515b24cf146d18ecf664e95	https://ifarchive.org/if-archive/games/agt/library.zip	LIBRARY.DA1	Library	-
 library/LIBRARY.DA2	34452	4498a68eb68efc25a577f926484ba6fa956850a7e0a23527d72958976006ee9c	https://ifarchive.org/if-archive/games/agt/library.zip	LIBRARY.DA2	Library	-
@@ -651,6 +657,7 @@ pork/PORK.DA6	20000	c0d0d7fa8d7f9d33314274c0f8fe8f3305f19571344db3d0db87489866aa
 pork/PORK.INS	8467	d3f7f8b99c8b067199e8aa2b656336283658075e6ddd63d2a713e60bedfd3c3b	https://ifarchive.org/if-archive/games/agt/pork.zip	PORK.INS	PORK I	-
 pork/PORK.TTL	256	07ee2eda11ab440d81c56c50b253b8fae21312773f2adde5fad7eb2eced092ac	https://ifarchive.org/if-archive/games/agt/pork.zip	PORK.TTL	PORK I	-
 pork/PORK.VOC	2192	7376c3f10201621087cc166b74b1b5dd22bf7b21a726a3acb8b188cf560b182c	https://ifarchive.org/if-archive/games/agt/pork.zip	PORK.VOC	PORK I	-
+pork/ORDERFRM.AGT	4447	426e335aec5263703c69fdb52c3f3a5e15b55681baf956a18be05f29c8faca17	https://ifarchive.org/if-archive/games/agt/pork.zip	ORDERFRM.AGT	PORK I	The order form PRINT ORDER FORM shows; AGiliTy reads it
 pork2a/PORK2.D$$	28269	c314a1be370d55b0beb6e98902f30f214d354a252422897b96626977e1ab4642	https://ifarchive.org/if-archive/games/agt/pork2a.zip	PORK2.D$$	PORK II	-
 pork2a/PORK2.DA1	8608	969fb50411f83e09bbdde30617d453341067116729c4b846223252d4306e487e	https://ifarchive.org/if-archive/games/agt/pork2a.zip	PORK2.DA1	PORK II	-
 pork2a/PORK2.DA2	8874	0dcc6e274c273fa77e68e90e8e2f6a86a582448a3acaa3ac6675a9841c395061	https://ifarchive.org/if-archive/games/agt/pork2a.zip	PORK2.DA2	PORK II	-
@@ -760,6 +767,7 @@ sos/SOS.DA4	5928	754516d43e05aa2ee038d17cfffe9af2e69faef80ba550c4fb4351a666542b6
 sos/SOS.DA5	52138	21f07a834796f076efaf4b0dfdebbaf91dd2a53d7b5793ddd4363ce5529bb821	https://ifarchive.org/if-archive/games/agt/sos.zip	SOS.DA5	Son of Stagefright	-
 sos/SOS.INS	3064	3983d2c9d7600568d24293fd2b2eb39526eb8374f275fed64c4088bef7c7f399	https://ifarchive.org/if-archive/games/agt/sos.zip	SOS.INS	Son of Stagefright	-
 sos/SOS.TTL	723	f2fe3aa182748fa7f1bfa4f01b0f031e072d1d5b9f5cee8389fd1713f8e56fb8	https://ifarchive.org/if-archive/games/agt/sos.zip	SOS.TTL	Son of Stagefright	-
+sos/ORDERFRM.AGT	4310	dc8ba925358fa7ae804f0efdc0a474d4adbbf9ade0ed78362b88d85432117c6d	https://ifarchive.org/if-archive/games/agt/sos.zip	ORDERFRM.AGT	Son of Stagefright	The order form PRINT ORDER FORM shows; AGiliTy reads it
 spatent/SPA.D$$	85455	ae5b17c84fad2f739e98669b482f2ca1638a7b3c529c1ffcf46834d502284d6f	https://ifarchive.org/if-archive/games/agt/spatent.zip	TEMP2/SPA.D$$	The Spatent Obstruction	-
 spatent/SPA.DA1	10106	10eb262c58685b83fe14ee38a14e80b6bb37783c3c32676ba4fc0a8da77a3099	https://ifarchive.org/if-archive/games/agt/spatent.zip	TEMP2/SPA.DA1	The Spatent Obstruction	-
 spatent/SPA.DA2	11591	3bf4260f093539c8a0e3b937409467d52e2ddbe06e2e5b533343fd3fe460d60d	https://ifarchive.org/if-archive/games/agt/spatent.zip	TEMP2/SPA.DA2	The Spatent Obstruction	-
@@ -777,6 +785,7 @@ squyn15/SQUYNCH.DA5	43450	6062f34d98f92a1d73b65842d2b3f755dd45be36bad2ab3ae2f265
 squyn15/SQUYNCH.INS	8484	55c7992738aafaba1f675bf9300afc24267c65536d299461978be4ab0a539ac0	https://ifarchive.org/if-archive/games/agt/squyn15.zip	SQUYNCH.INS	The Squynchia Adventure	-
 squyn15/SQUYNCH.TTL	112	d086670bff2b3d7ccc395f55214b4a692cb1410ecf70753f010d7540985a7731	https://ifarchive.org/if-archive/games/agt/squyn15.zip	SQUYNCH.TTL	The Squynchia Adventure	-
 squyn15/SQUYNCH.VOC	2381	7a13dace19ee94301566b7b8e75c4bbf700ac4d68f1e3b45740fec044ecdd92e	https://ifarchive.org/if-archive/games/agt/squyn15.zip	SQUYNCH.VOC	The Squynchia Adventure	-
+squyn15/ORDERFRM.AGT	4447	452096a717d0bd8378ce5a080beeff0031313ce4df75148c15b32f65a95c6df5	https://ifarchive.org/if-archive/games/agt/squyn15.zip	ORDERFRM.AGT	The Squynchia Adventure	The order form PRINT ORDER FORM shows; AGiliTy reads it
 stiffy2/STIFFY.D$$	32805	d41a32b95792628f498881538b0b034cead6e70e2131fa1bc2ff9e94c12ec905	https://ifarchive.org/if-archive/games/agt/stiffy2.zip	STIFFY.D$$	The Incredible Erotic Adventures of Stiffy Makane	-
 stiffy2/STIFFY.DA1	16705	896fccc00e9d9b19fc28256029e3e4d94248515151b940e4b1a43ee148e57cc5	https://ifarchive.org/if-archive/games/agt/stiffy2.zip	STIFFY.DA1	The Incredible Erotic Adventures of Stiffy Makane	-
 stiffy2/STIFFY.DA2	780	2c5907f662b6d4e7bbfd3a8cf188a0904817636d4d18d0133eb2d84ae6328dc4	https://ifarchive.org/if-archive/games/agt/stiffy2.zip	STIFFY.DA2	The Incredible Erotic Adventures of Stiffy Makane	-

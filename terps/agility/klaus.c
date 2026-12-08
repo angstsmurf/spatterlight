@@ -231,8 +231,9 @@ static char *part_read(long *len)
 }
 
 /* A file in the game's folder, as it is named or in lower case; its
-   bytes, rmalloc'd, or NULL. */
-static char *folder_read(const char *file, long *len)
+   bytes, rmalloc'd, or NULL.  Also used for the Master's Edition order
+   form (agil.c). */
+char *game_folder_read(const char *file, long *len)
 {
   char path[1024], lower[64];
   FILE *f;
@@ -339,7 +340,7 @@ static char *inter_convert(int part, const char *done, long done_len,
   const int *f;
   int i, nd, nk;
 
-  keep = folder_read(part == 1 ? "KEEPME.$AV" : "KEEPME2.$AV", &keep_len);
+  keep = game_folder_read(part == 1 ? "KEEPME.$AV" : "KEEPME2.$AV", &keep_len);
   if (keep == NULL) return NULL;
   d = rmalloc(sizeof(char*) * NLINES);
   k = rmalloc(sizeof(char*) * NLINES);

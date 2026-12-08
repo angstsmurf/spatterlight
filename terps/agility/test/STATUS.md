@@ -30,7 +30,7 @@ A pass over every won game whose script ended short of the header's maximum. The
 | House 2 House | 455/480 | 475/480 | Every PlusScore taken; the header's last 5 don't exist. |
 | Ducksoup | 630/550 | 640/550 | Over the header; every PlusScore fires. |
 | Shades of Gray 1997 / 1.0 | 991/1000, 990/1000 | 1001/1000, 1000/1000 | Anything above this needs the candle relight loop, which gives points without end. It is not used. |
-| Adventure in Humongous Cave | 829/1000 | 990/1000 | All 37 treasures. |
+| Adventure in Humongous Cave | 829/1000 | 1000/1000 | Full score: all 37 treasures, plus the runtime's PRINT FORM (see PRINT ORDER FORM below). |
 | The Lost Stone Mansion 1.1 | 9890/12000 | 10420/12000 | Gold ducats are too heavy to carry out. |
 | The Lost Stone Mansion (demo) | 693/888 | 698/888 | Marble never placed, zombie never spawns, fixed scenery. |
 | Space Aliens Laughed at My Cardigan | 6179/10000 | 6388/10000 | The Pod strips everything carried; 10000 is nominal. |
@@ -115,6 +115,16 @@ Results:
 - Cliff Diver 1 wins 450/450.
 - PORK II wins 100/100.
 - Pilot's script takes the candy out of the worn pocket.
+
+## PRINT ORDER FORM (2026-12-08)
+
+The original runtimes have a command no game defines. `strings` on every RUN.EXE/MRUN.EXE shipped with the corpus games, from AGT 1.0 (1988) to the Master's Edition, shows `PRINT ORDER FORM` and "You just received 10 extra points for printing the order form."; PORK I's 1.6 RUN.EXE and every MRUN.EXE also have `PRINT FORM`. Humongous Cave's intro and vocabulary list advertise it, the author's own solution (hugecv-s.zip, cave-sol.pt1) types it, and the source's points table counts "10 points -- Print AGT order form" in the 1000.
+
+In DOSBox-X with Humongous Cave's MRUN.EXE (1.0): the line prints "OK", sends ORDERFRM.AGT to the printer while showing it on screen, clears the screen, prints the points message and adds 10. The move counter does not change. It gives 10 points every time it is typed (twice: Score 20, Move 0), and also when ORDERFRM.AGT is missing. `PRINT` alone and `PRINT SIGN` get "I don't understand PRINT as a verb." Crusade's RUN.EXE (1.35) does the same for `PRINT ORDER FORM` (Score 10, Move 0, no ORDERFRM.AGT in its folder) and then describes the room again; `PRINT FORM` is not a command there.
+
+AGiliTy does the same for every game that is not AGX (agil.c, `print_order_form`), showing ORDERFRM.AGT from the game's folder if it is there and the runtime's "not on the disk" text otherwise. The corpus keeps ORDERFRM.AGT for the nine releases that ship one (elf20, hardest, holmes, hugecave, hurry, lake, pork, sos, squyn15).
+
+Only Humongous Cave's walkthrough types it, once, because that game counts the 10 points in its maximum. The other games' scores in this file are without it.
 
 ## Command order in classic AGT (2026-12-08)
 

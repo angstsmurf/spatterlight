@@ -66,6 +66,9 @@ folder, `KLAUS1`-`KLAUS3`, played as one in a single walkthrough; the
 folder's `KEEPME.$AV`, `KEEPME2.$AV` and `ENDGAME.EXE` are part of the
 game (see `../klaus.c`).
 
+Nine folders also keep the release's `ORDERFRM.AGT`, which `PRINT ORDER FORM`
+shows (see STATUS.md).
+
 `soggy97/SHADES.D$$` is the release the app's UI test plays, as the AGX
 `UITests/Supporting Files/Games/AGT-03201-0000E16C.agx` (an AGX conversion,
 not byte-identical to what our agt2agx makes, but it plays the same).  The
