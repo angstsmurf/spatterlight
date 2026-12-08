@@ -1,0 +1,136 @@
+# Mold: Deep Space Awakening -- win with 235/235, using the game's one resurrection.
+# Life 1: handle, hypo-gun from the medical bay, airlock 4 to section C, open airlock 2 from the
+# section B side, spacesuit, Cargo Hold 3, observation dome (HELP), Cargo Hold 4 (HELP), maintenance
+# control, then Cargo Hold 1 (no way out): inject Baxter, answer yes / don't / yes, and die there.
+# Life 2 (restart in the capsule, state kept): airlock 1 in vacuum to the living quarters, out through
+# airlock 2, engineering airlock, hull over the fuel tank to the prefab escape dome.
+
+push button
+pull cable
+open door
+open door
+take handle
+left
+right
+open locker
+take gun
+back
+back
+right
+open airlock_4 door
+ahead
+close section_d door
+open section_c door
+right
+right
+ahead
+ahead
+right
+open airlock_2 door
+back
+left
+back
+open door with handle
+right
+left
+down
+open locker
+take spacesuit
+wear spacesuit
+down
+ahead
+down
+up
+up
+down
+down
+down
+down
+down
+back
+up
+ahead
+help
+down
+down
+ahead
+ahead
+up
+up
+down
+down
+down
+help
+down
+back
+back
+back
+ahead
+ahead
+open door
+up
+down
+down
+right
+ahead
+down
+up
+up
+up
+down
+down
+down
+down
+up
+up
+right
+up
+inject baxter
+ex baxter
+yes
+talk to baxter
+don't
+wait
+yes
+down
+y
+push button
+pull cable
+open door
+left
+open airlock_1 door
+ahead
+close section_d door
+push red button
+open section_a door
+left
+back
+ahead
+up
+down
+down
+right
+open airlock_2 door
+ahead
+left
+back
+left
+back
+right
+left
+down
+up
+close door with handle
+open door
+up
+up
+up
+up
+up
+up
+down
+left
+down
+right
+up
+push button

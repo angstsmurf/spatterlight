@@ -164,11 +164,9 @@ With a deft sweep of your arm, you throw the blanket over the dog's head.
 The dog can sense you moving about the room but is powerless to stop you. Gingerly you pick your way past the creature and open the wardrobe door.
 
 The wardrobe is made of a dark wood. There's a full-length door on the front.
-Which contains:
-   There's a cloak hanging up (Inside small wardrobe)
-   There's a small book lying on the floor (Inside small wardrobe)
-   You can see a small, multicoloured cube on a low shelf (Inside small wardrobe
-)
+      There's a cloak hanging up (in the wardrobe)
+      There's a small book lying on the floor (in the wardrobe)
+      You can see a small, multicoloured cube on a low shelf (in the wardrobe)
 
 > get cloak and book
 [ Small Bedroom                                         Score: 10  Moves: 29 ]
@@ -182,14 +180,12 @@ The book is a small volume bound in purple leather, about 6" square. There's wri
 [ Small Bedroom                                         Score: 10  Moves: 31 ]
 The cloak is made of a coarse, dark green fabric. It has a pocket on one side
 and a hood attached to the back of the neck.
-Which contains:
-   small pocket
+      You can see a small pocket (in the cloak)
 
 > exam pocket
 [ Small Bedroom                                         Score: 10  Moves: 32 ]
 The pocket is on the side of the cloak.
-Which contains:
-   doggie biscuits
+      There are some small biscuits here (in the pocket)
 
 > get biscuits
 [ Small Bedroom                                         Score: 10  Moves: 33 ]
@@ -235,7 +231,7 @@ This small room is tastefully decorated in shades of pink from the bright pink
 quilt on the bed to the darker pink carpet and the luminous pink mat on the
 small bedside table. You can leave west.
    At the side of the bed is a small table.
-      There's a large key here. ( in the drawer )
+      There's a large key here. (in the drawer)
    By your side is a large, friendly doberman.
 
 > get key
@@ -1000,10 +996,9 @@ give it a slight push and a twist. The lid of the box flies open!
 The box is small and made from a dark brown wood. Its surface is intricately
 carved with a pastoral scene featuring dancing fauns and nymphs. It has a round
 depression on the front where you'd expect the lock to be.
-Which contains:
-   blue marble ( in the box )
-   red marble ( in the box )
-   black marble ( in a corner of the bo)
+      There's a small blue marble rolling around. (in the box)
+      There's a small red marble rolling about here. (in the box)
+      There's a small black marble rolling about here. (in the box)
 
 > s
 [ Outside a Castle                                     Score: 35  Moves: 168 ]
@@ -1100,7 +1095,7 @@ surrounding countryside. As you pivot and look in all directions, you can see a
 lake with an island on which is a small wooden structure, a castle and the
 crossroads where you started. Far in the distance you can see the sea.
    One of the walls has a hole in it.
-      There's a small box here ( in the hole )
+      There's a small box here (in the hole)
    Some vandal has dropped a brick here.
    By your side is a large, friendly doberman.
 
@@ -1116,9 +1111,8 @@ The box is small and made of a light-coloured wood. There's a small clasp on the
 [ Watchtower                                           Score: 37  Moves: 181 ]
 The box is small and made of a light-coloured wood. There's a small clasp on
 the front for opening and closing it.
-Which contains:
-   white paper ( in the box )
-   purple marble ( in the box )
+      You can see a sheet of paper (in the box)
+      There's a small purple marble rolling about here. (in the box)
 
 > get purple marble
 [ Watchtower                                           Score: 37  Moves: 182 ]
@@ -1463,8 +1457,7 @@ The desk is very large and made of mahogany. It's covered with papers. At the ba
 [ Study                                                Score: 41  Moves: 235 ]
 The inkwell is made of a dark metal. It's quite dry. You can feel some small
 indentations along its inside surface.
-Which contains:
-   You can see a quill pen
+      You can see a quill pen (in the inkwell)
 
 > get pen
 [ Study                                                Score: 41  Moves: 236 ]
@@ -1742,7 +1735,7 @@ this room wouldn't be heard anywhere else in the castle, which would be
 fortunate if anyone tone deaf was let loose in it since it appears to be a
 music room.
    A harpsichord leans against the south wall.
-      An ornate key is discarded here. ( in the harpsichord )
+      An ornate key is discarded here. (in the harpsichord)
    A trumpet lies here.
    A violin leans here. ( by the harpsichord )
    You spy a harp. ( near the harpsichord )
@@ -2550,7 +2543,7 @@ You're wearing:
    baggy leggings
    heavy boots
    hooded cloak
-      You can see a small pocket
+      You can see a small pocket (in the cloak)
    small hood
    silver ring
    gardening gloves

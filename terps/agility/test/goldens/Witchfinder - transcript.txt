@@ -94,7 +94,8 @@ Just as you try to leave, the King and Queen enter. The King welcomes you to his
 
 Comfortable leather chairs and sofas are scattered about the room and a large open fireplace dominates the west wall. A huge chandelier twinkles in the warm orange glow coming from a fire burning merrily in the hearth. Gazing through splendid bay windows set in the north wall you see the front garden sloping down towards wrought-iron entry gates set into a high stone wall.
 
-You see King Claude.  He looks a very worried man. Queen Maude is here. She looks upset about something.
+   You see King Claude.  He looks a very worried man.
+   Queen Maude is here. She looks upset about something.
 
 > give locket to queen
 [ Lounge Room                                           Score: 10  Moves: 10 ]
@@ -189,14 +190,13 @@ The dining room is spacious and airy, with a magnificent view through the large 
 You have opened the buffet.
 Inside, you see the following:
    There are many fine pieces of china here.
-      You see a silver key
+      You see a silver key (in the cup)
 
 > look in buffet
 [ Dining Room                                           Score: 20  Moves: 30 ]
   The buffet is highly polished and has two doors.
-Which contains:
-   There are many fine pieces of china here.
-      You see a silver key
+      There are many fine pieces of china here. (in the buffet)
+         You see a silver key (in the cup)
 
 > get silver key
 [ Dining Room                                           Score: 20  Moves: 31 ]
@@ -217,7 +217,7 @@ You pick up the fat candle.
 [ Dining Room                                           Score: 20  Moves: 34 ]
 The dining room is spacious and airy, with a magnificent view through the large bay window in the west wall, which overlooks the croquet lawn outside. There is an enormous table in the centre of the room, twelve matching chairs, and a buffet against the east wall. The walls are covered with embossed wallpaper in a pale shade of green.
 
-      There are many fine pieces of china here.
+      There are many fine pieces of china here. (in the buffet)
 
 > e
 [ South Hall                                            Score: 20  Moves: 35 ]
@@ -591,7 +591,7 @@ You are in a large and beautiful garden. You can hear water running to the south
   pond here, with a fountain in the centre, and some fish swimming about in
   the water.
    You see a battered matchbox
-      You see plenty of matches
+      You see plenty of matches (in the matchbox)
    You see an ancient sword
    There is a pile of clothes here.
    There is a pair of hiking boots.
@@ -633,7 +633,7 @@ You put on the boots.
 
 You are standing close to a fountain in a place that looks remarkably like a village square on the outskirts of Rome. A wide road meanders northeast towards seven hills in the distance, and a smaller cobbled road runs south. To the east is a cafe, but it must be a holiday or something, as everything looks locked up and deserted. The sun shines brilliantly from a clear blue sky, and pigeons wander about pecking at scraps of food.
 
-      You see three gold coins
+      You see three gold coins (in the water)
 
 > get coins
 [ Sunny Rome                                           Score: 46  Moves: 109 ]
@@ -1420,7 +1420,7 @@ You are in a cold pool close to the base of a cliff, where the water pours down 
    You see a huge diamond
    You see a child's brightly-coloured book.
    You see a battered matchbox
-      You see plenty of matches
+      You see plenty of matches (in the matchbox)
    You see a small brass key
    You see a tattered leaflet
    You see three gold coins
@@ -1699,7 +1699,7 @@ Keeping your head low, you drop to the ground and squirm through the narrow open
    You see a huge diamond
    You see a child's brightly-coloured book.
    You see a battered matchbox
-      You see plenty of matches
+      You see plenty of matches (in the matchbox)
    You see a small brass key
    You see a tattered leaflet
    You see three gold coins
@@ -1920,15 +1920,15 @@ You pick up the music box.
 You find yourself in a dreary little passage leading south and then curving sharply out of sight. It is dark and featureless, with only a glimmer of light seeping in from the spell room.
 
 > s
-[ Black Bedroom                                       Score: 232  Moves: 327 ]
+[ Black Bedroom                                       Score: 230  Moves: 327 ]
 It is dark. You can't see anything.
 
 > get match
-[ Black Bedroom                                       Score: 232  Moves: 328 ]
+[ Black Bedroom                                       Score: 230  Moves: 328 ]
   You take a match.
 
 > light match
-[ Black Bedroom                                       Score: 232  Moves: 329 ]
+[ Black Bedroom                                       Score: 230  Moves: 329 ]
   You light the match.
   The match emits a tiny glow, but it's not bright enough to illuminate the room.
 

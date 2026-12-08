@@ -57,7 +57,9 @@ You open the car door and spot your house key on the floorboard. You quickly pic
 You sneak up the carpeted stairs to the hallway.
 
 You are in a dimly lit hallway.
-   On the right side of the door is a doorbell. There are stairs leading down. There is a door here.
+   On the right side of the door is a doorbell.
+   There are stairs leading down.
+   There is a door here.
 
 > unlock door with house key
 [ Office                                                  Score: 0  Moves: 3 ]
@@ -74,7 +76,9 @@ An open doorway leads west.
 You walk in the kitchen and the dog is slamming her paw against the kitchen door to let you know she wants out.
 
 An open doorway leads east.
-   The kitchen door leads to the fire escape. There is a fridge here. There is a dog here.
+   The kitchen door leads to the fire escape.
+   There is a fridge here.
+   There is a dog here.
 
 > open fridge
 [ Kitchen                                                 Score: 5  Moves: 5 ]
@@ -90,7 +94,8 @@ You peel off a thick juicy steak from the stack.
 You open the door and let Pansy out. You go outside with her as far as the fire escape and watch her go up the metal stairs to the roof where she would deposit her daily load.
 
 You are on the fire escape.
-   There are metal stairs leading up to the roof. There is a door here.
+   There are metal stairs leading up to the roof.
+   There is a door here.
 
 > up
 [ Fire escape                                            Score: 10  Moves: 8 ]
@@ -103,7 +108,7 @@ You wander into the kitchen.
 An open doorway leads east.
    The kitchen door leads to the fire escape.
    There is a fridge here.
-      You see a stack of steaks.
+      You see a stack of steaks. (in the fridge)
 
 > e
 [ Office                                                Score: 15  Moves: 10 ]
@@ -129,14 +134,15 @@ You wander into the kitchen.
 An open doorway leads east.
    The kitchen door leads to the fire escape.
    There is a fridge here.
-      You see a stack of steaks.
+      You see a stack of steaks. (in the fridge)
 
 > open door
 [ Fire escape                                           Score: 15  Moves: 13 ]
 You open the door and walk out to the fire escape.
 
 You are on the fire escape.
-   There are metal stairs leading up to the roof. There is a door here.
+   There are metal stairs leading up to the roof.
+   There is a door here.
 
 > up
 [ Roof                                                  Score: 25  Moves: 14 ]
@@ -175,7 +181,7 @@ You wander into the kitchen.
 An open doorway leads east.
    The kitchen door leads to the fire escape.
    There is a fridge here.
-      You see a stack of steaks.
+      You see a stack of steaks. (in the fridge)
      Pansy trails along with you.
 
 > e
@@ -224,7 +230,9 @@ You open the door and sneak out into the hallway.
 Pansy stays in your office to protect your belongings.
 
 You are in a dimly lit hallway.
-   On the right side of the door is a doorbell. There are stairs leading down. There is a door here.
+   On the right side of the door is a doorbell.
+   There are stairs leading down.
+   There is a door here.
 
 > down
 [ Garage                                                Score: 80  Moves: 25 ]
@@ -310,13 +318,19 @@ A voice booms over the public-address system, "Good evening shoppers, do we have
 
 You are in the novelty section of the store. The checkouts are at the other end of the store. The exit to the store is south.
 
-Checkout two has a short line and checkout three has a long line. There is a yellow rubber duck here. There is a kid here. Auntie is here.
+   Checkout two has a short line and checkout three has a long line.
+   There is a yellow rubber duck here.
+   There is a kid here.
+   Auntie is here.
 
 > look
 [ Novelty section                                      Score: 105  Moves: 34 ]
 You are in the novelty section of the store. The checkouts are at the other end of the store. The exit to the store is south.
 
-Checkout two has a short line and checkout three has a long line. There is a yellow rubber duck here. There is a kid here. Auntie is here.
+   Checkout two has a short line and checkout three has a long line.
+   There is a yellow rubber duck here.
+   There is a kid here.
+   Auntie is here.
 
 > get duck
 [ Novelty section                                      Score: 105  Moves: 35 ]
@@ -442,7 +456,7 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
+      There is a unloaded trap here. (in the glove box)
 
 > go garage
 [ Garage                                               Score: 130  Moves: 46 ]
@@ -530,7 +544,7 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
+      There is a unloaded trap here. (in the glove box)
 
 > go cottage
 [ Cottage                                              Score: 155  Moves: 57 ]
@@ -608,7 +622,7 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
+      There is a unloaded trap here. (in the glove box)
 
 > go park
 [ Vasona Park                                          Score: 180  Moves: 64 ]
@@ -729,7 +743,7 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
+      There is a unloaded trap here. (in the glove box)
 
 > go store
 [ Store                                                Score: 200  Moves: 79 ]
@@ -872,7 +886,7 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
+      There is a unloaded trap here. (in the glove box)
 
 > go cottage
 [ Cottage                                              Score: 250  Moves: 91 ]
@@ -932,7 +946,7 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
+      There is a unloaded trap here. (in the glove box)
 
 > go park
 [ Vasona Park                                          Score: 285  Moves: 97 ]
@@ -1085,7 +1099,7 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
+      There is a unloaded trap here. (in the glove box)
 
 > go cottage
 [ Cottage                                             Score: 335  Moves: 113 ]
@@ -1133,7 +1147,7 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
+      There is a unloaded trap here. (in the glove box)
 
 > go store
 [ Store                                               Score: 335  Moves: 116 ]
@@ -1252,7 +1266,7 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
+      There is a unloaded trap here. (in the glove box)
 
 > go garage
 [ Garage                                              Score: 385  Moves: 126 ]
@@ -1272,7 +1286,9 @@ To the north is the alley.
 You sneak up the carpeted stairs to the hallway.
 
 You are in a dimly lit hallway.
-   On the right side of the door is a doorbell. There are stairs leading down. There is a door here.
+   On the right side of the door is a doorbell.
+   There are stairs leading down.
+   There is a door here.
 
 > unlock door with house key
 [ Office                                              Score: 385  Moves: 128 ]
@@ -1316,7 +1332,9 @@ You open the door and sneak out into the hallway.
 Pansy stays in your office to protect your belongings.
 
 You are in a dimly lit hallway.
-   On the right side of the door is a doorbell. There are stairs leading down. There is a door here.
+   On the right side of the door is a doorbell.
+   There are stairs leading down.
+   There is a door here.
 
 > down
 [ Garage                                              Score: 410  Moves: 133 ]
@@ -1343,7 +1361,7 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
+      There is a unloaded trap here. (in the glove box)
 
 > get trap
 [ Driver's cockpit                                    Score: 410  Moves: 135 ]

@@ -1,0 +1,528 @@
+# The Spelunker's Tremendous Cave Adventure (STCADV) - full win, 250/250.
+# Part 1: penny/wellies/lamp, CLONES shuttle, log bridge over the fissure (hopped: GET needs light),
+# Gotham (Jester, THAT MAN, utility belt), Alien Invaders; 8 treasures to the wellie house = 131.
+# SAVE in the control room moves to part 2 (an empty file name is given; nothing is saved).
+# Part 2: ceiling scene, DRINK ME hall, triffid, giant, clam/pirate, wombat, Dark Room brick;
+# DIRT/SANDPAPER shuttles, dresser hauled in two-room hops; 11 more treasures = 250, then the ending.
+
+
+n
+get all
+s
+s
+wait
+n
+get penny
+n
+insert penny in slot
+e
+get all
+wear wellies
+examine spring
+fill bottle
+s
+drop bomb
+s
+s
+unlock grate
+d
+
+light lamp
+w
+get cage
+w
+drop all
+clones
+get log
+clones
+w
+w
+drop log
+e
+e
+get lamp
+w
+w
+drop lamp
+get log
+w
+d
+drop log
+u
+e
+get lamp
+w
+d
+drop lamp
+get log
+w
+drop log
+drop log
+e
+get lamp
+s
+get can
+n
+d
+open can
+
+drop can
+w
+n
+get table
+s
+examine cupboard
+open drawer
+get red key
+e
+n
+get silver
+s
+u
+u
+e
+unlock pillar with red key
+drop red key
+e
+e
+get cage
+clones
+drop cage
+drop silver
+drop table
+clones
+get bottle
+w
+w
+w
+d
+w
+w
+w
+w
+d
+drop bottle
+s
+s
+s
+enter
+push button
+
+
+
+se
+examine bubbles
+get canister
+n
+w
+n
+enter
+w
+examine desk
+open box
+get pellet
+e
+exit
+s
+sw
+enter
+wait
+wait
+
+open valve
+
+
+nw
+n
+examine wall
+u
+push switch
+d
+s
+s
+enter
+get nail file
+exit
+s
+e
+enter
+get tiara
+exit
+n
+wait
+wait
+
+get belt
+wear belt
+drop canister
+n
+n
+get bottle
+w
+wait
+wait
+wait
+wait
+examine packet
+water pellet
+
+get goblet
+e
+u
+e
+e
+e
+e
+e
+
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+examine characters
+open airlock
+get crystal
+w
+u
+e
+e
+e
+
+clones
+drop tiara
+drop nail file
+drop goblet
+drop paintings
+drop crystal
+clones
+get food
+get rod
+w
+w
+d
+d
+save
+
+w
+w
+w
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+
+
+w
+examine curtain
+examine curtain
+examine curtain
+examine curtain
+examine curtain
+examine curtain
+examine curtain
+examine curtain
+examine table
+examine table
+examine table
+get glove
+wear glove
+dial file
+
+get small file
+cut chain
+drop small file
+get glass table
+get decanter
+drink liquid
+wait
+wait
+wait
+wait
+wait
+
+wait
+
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+wait
+wait
+wait
+wait
+wait
+
+wait
+
+wait
+wait
+wait
+wait
+
+wait
+
+
+
+
+wait
+w
+d
+drop food
+w
+w
+get plate
+ne
+e
+e
+e
+drop plate
+e
+
+examine gravel
+get diamond
+w
+w
+w
+w
+w
+w
+d
+fill bottle
+u
+w
+d
+water plant
+u
+e
+d
+fill bottle
+u
+w
+d
+water plant
+u
+e
+d
+fill bottle
+u
+w
+d
+dial weedkiller
+
+
+climb triffid
+w
+get record
+n
+dial sledgehammer
+
+water sledgehammer
+hit door
+hit door
+drop bottle
+n
+get eggs
+w
+d
+n
+dirt
+drop glass table
+drop decanter
+drop diamond
+drop eggs
+dirt
+s
+sw
+u
+throw record
+fee
+fie
+foo
+foom
+wave rod
+drop rod
+n
+ne
+e
+ne
+n
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+dial bicarbonate
+
+
+
+get snuff box
+s
+s
+se
+get jemmy
+n
+w
+w
+s
+s
+d
+se
+get vase
+se
+ne
+e
+get food
+n
+open clam
+get pearl
+drop jemmy
+d
+give food to pirate
+get chest
+u
+s
+w
+n
+n
+dirt
+drop snuff box
+drop vase
+drop pearl
+dirt
+sandpaper
+ne
+
+get brick
+get emerald
+w
+ne
+get kit
+s
+w
+sw
+u
+n
+ne
+e
+se
+s
+s
+open chest
+
+drop chest
+get chain
+n
+n
+n
+ne
+e
+varnish dresser
+drop all
+get dresser
+w
+s
+drop dresser
+ne
+e
+get all
+w
+s
+drop all
+get dresser
+w
+w
+drop dresser
+ne
+e
+get all
+w
+w
+drop all
+get dresser
+s
+s
+drop dresser
+u
+n
+get all
+s
+s
+drop all
+get dresser
+d
+n
+dirt
+drop dresser
+dirt
+s
+sw
+get all
+d
+n
+dirt
+drop brick
+drop large emerald
+drop chain
+wait
+
+
+
+
+
+

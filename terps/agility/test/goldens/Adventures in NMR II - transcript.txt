@@ -41,7 +41,9 @@ Good luck.
 [ Office                                                  Score: 0  Moves: 0 ]
 This is your office.  There is a desk against the east wall with a single drawer.  There is a chalk board above the desk and a bookshelf full of tattered chemistry texts and old copies of the Journal of Magnetic Resonance behind you.  To the south is a window and to the north is the door to the corridor.
 
-There is a vial full of alien stuff here ( on the desk ) There is a large safe on the floor ( next to the desk ) There is a lab coat here ( on the door )
+   There is a vial full of alien stuff here ( on the desk )
+   There is a large safe on the floor ( next to the desk )
+   There is a lab coat here ( on the door )
 
    There a drawer in the desk
 
@@ -278,7 +280,8 @@ Suddenly, an ugly, green alien enters the room.  This alien is even uglier (and 
 This is another laboratory, somewhat smaller than the first.  Once again, the walls are white, and the ceiling is high.  There is only one exit, to the west.
 
    There is an NMR spectrometer here
-   There is an NMR salesman here There is a horrible looking alien in the room with you! The alien seems to be getting angrier.
+   There is an NMR salesman here
+   There is a horrible looking alien in the room with you! The alien seems to be getting angrier.
 
 > put tube in spectrometer
 [ Small NMR Room                                       Score: 385  Moves: 46 ]

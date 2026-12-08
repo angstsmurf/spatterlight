@@ -1,0 +1,679 @@
+
+Loading game...
+
+                    ╔══════════╦═══════════╦═══════════╗
+                    ╠╦═════════╩═══════════╩══════════╦╣
+                    ║║                                ║║
+                    ║║     ∙T H E  P Y R A M I D∙     ║║
+                    ╠╬════════════════════════════════╬╣
+                    ║║    ∙An Interactive Fantasy∙    ║║
+                    ║║             ∙by∙               ║║
+                    ║║ R O L A N D   G O U L S B R A  ║║
+                    ╠╬════════════════════════════════╬╣
+                    ╠╣       Ver. 2.1 (c) 1990        ╠╣
+                    ╚╩════════════════════════════════╩╝
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+╔═══════════════════════════════════════════════════════════════╗
+║When you awoke in your hotel bed this morning you weren't quite║
+║sure if all this was true. But then you remembered the long    ║
+║journey by train and boat and how you at last had found a room ║
+║in this ridiculous PYRAMID HOTEL.                              ║
+║After breakfast they had taken you into town and dropped you   ║
+║here among the crowds. There had been a slight misunderstanding║
+║about the room key: they wanted you to leave it with the re-   ║
+║ception, but you didn't have it and they didn't have it.. As   ║
+║long as your room wasn't locked this woudn't be a problem.     ║
+║Coming to think of it, you are now not quite sure if you still ║
+║remembered your room number...                                 ║
+║You hadn't of course come to Egypt to be bored with hotelist   ║
+║technicalities, no, you wanted to see the great pyramids and   ║
+║the mummies and all that sort of stuff.                        ║
+║So now you are standing in the center of Gizeh, wondering where║
+║to begin your journey into the past...                         ║
+╚═══════════════════════════════════════════════════════════════╝
+
+[Press any key...]
+w
+
+[ Rameses Square  >N S E W                                Score: 0  Moves: 0 ]
+You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air. To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
+
+> west
+[ Bazaar  >E                                              Score: 0  Moves: 1 ]
+As you continue along the narrow street you eventually find yourself in a very crowded market hall hung with rugs and tourist junk. Flies are buzzing around you as you stand and watch the people scurrying past, shouting and gesticulating. A pseudo-antiques stand catches your eye.
+
+   You see a carved wooden box among gilded plastic kitsch.
+
+> open box
+[ Bazaar  >E                                              Score: 0  Moves: 2 ]
+You have opened the box.
+Inside, you see the following:
+   You see a heavy brazen corkscrew
+
+> take corkscrew
+[ Bazaar  >E                                              Score: 0  Moves: 3 ]
+As you take the corkscrew an old man appears from behind a curtain and falls to his knees in front of you. In many colorful words he tells you the story of his dying mother and his erring son. He shows his scars and bruises inflicted upon him during a lifelong battle with FATE. He then tells you the price of the corkscrew.
+
+> negotiate
+[ Bazaar  >E                                             Score: 10  Moves: 4 ]
+You never before had to negotiate about prices but you decide to give it a try. You tell the man about your mother's wooden leg and your father's wooden head. (The old man sheds a silent tear) You tell him of your lifelong struggle against your very own NATURE, being a man in a woman's body. (The old man shudders and weeps) Then you top it off by making the man privy to the details involved in your dog's disappearance and final death.
+
+That does it. Having found his master the man hands you the corkscrew cursing you and your offspring from now on till eternity.
+
+Your SCORE just went up.
+
+> east
+[ Rameses Square  >N S E W                               Score: 10  Moves: 5 ]
+You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air. To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
+
+> east
+[ Taxi stand  >E W                                       Score: 10  Moves: 6 ]
+A forsaken taxi sign is the last outpost of civilization under a blazing desert sun.
+
+> whistle
+[ Taxi Cab                                               Score: 10  Moves: 7 ]
+You whistle loudly and wave your 100-dollar bill. It is a well-known fact the by waving money in the air the genius of the taxi drivers can be summonned. Suddenly a grey cab appears from nowhere. "Ju want a go to dee pigamids?" the driver asks. Without hesitation you climb into the back of the cab.
+
+You sit in the back of a shabby Mercedes Taxi Cab. You feel your
+skin itching from bobbing along on the woollen rags covering the
+seats. The driver steps on the accelerator as soon as you enter
+the cab and takes you through an endless stretch of untouched
+desert sand. When he finally stops you find yourself in front of
+a souvenir shop at the foot of a great pyramid.
+   The wall-eyed taxi driver is smiling at you in the rear mirror.
+
+> pay driver
+[ outside shop  >N S E W                                 Score: 10  Moves: 8 ]
+As you pay the fare with the 100-dollar bill the driver returns you a ramshackle collection of coins and buttons. You try to protest, but the driver doesn't seem to understand you. Finally he pushes you out of his cab and races away.
+
+Under the blazing desert sun you see the entrance to a souvenir shop to the north. Towering above you to the east is one of the famous three pyramids of Gizeh, you forget which. In the other directions the endless desert stretches endlessly.
+
+> north
+[ souvenir shop  >S                                      Score: 10  Moves: 9 ]
+In this little shop you can buy pyramids of all sizes, plastic pharaos, scarab cigarette lighters, desert sand and fake antiques.
+
+   The shelves and display stands are filled with lots of tourist junk.
+   You can see a few real-looking antiques here.
+   A tired-looking clerk stands behind the counter.
+
+> talk to clerk
+[ souvenir shop  >S                                     Score: 10  Moves: 10 ]
+As you talk to the clerk he seems to awake from his lethargy. After looking you up and down for a while he smiles and takes your hand. "You don't go for dis sort of junk," he says, gesturing toward his displays. "I can show you somefing much better." From a drawer in the counter he takes a small amulet. "Dis is a priest's sacred amulet used for awakening de dead. It is still OK, still works. I used it once on me fader. You want it?"
+
+> buy amulet
+[ outside shop  >N S E W                                Score: 22  Moves: 11 ]
+You would very much like to buy the amulet, but then you remember the taxi incident that has got you in quite a fix. "Here," you say, showing your collection of coins an buttons to the attendant, "that is all I've got."
+
+Taking it, he says: "Ah, but dat is more dan I would have hoped for, dat is too much... wait here is your change."
+
+As you step outside you notice that he has given you a hundred dollar bill.
+
+Your SCORE just went up.
+
+Under the blazing desert sun you see the entrance to a souvenir shop to the north. Towering above you to the east is one of the famous three pyramids of Gizeh, you forget which. In the other directions the endless desert stretches endlessly.
+
+> whistle
+[ Taxi stand  >E W                                      Score: 22  Moves: 12 ]
+Out of thin air a grey taxi cab appears. You get into the back and before you can tell the driver where to go he takes you back to town and drops you there. He even refuses to take your money.
+
+A forsaken taxi sign is the last outpost of civilization under a blazing desert sun.
+
+> west
+[ Rameses Square  >N S E W                              Score: 22  Moves: 13 ]
+You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air. To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
+
+> north
+[ Outside National Museum  >N S                         Score: 22  Moves: 14 ]
+A huge portal is flanked by mock-dorian columns. To the south you have a cofusing view of Rameses Square.
+
+   There is an important-looking notice hanging from the doorknob.
+
+> north
+[ Great Museum Hall  >N S E W                           Score: 22  Moves: 15 ]
+You are standing in the main hall of the
+  ╔╗                          ╔╗
+  ╚╬══════════════════════════╬╝
+   ║ Egyptian National Museum ║
+  ╔╬══════════════════════════╬╗
+  ╚╝                          ╚╝
+Open doorways lead to other rooms to the north, east and west.
+The exit lies to the south.
+
+   There is an information counter in mock-dorian style in this hall.
+   A tourist guide in uniform is sleeping in his chair.
+
+> open counter
+[ Great Museum Hall  >N S E W                           Score: 22  Moves: 16 ]
+You have opened the counter.
+Inside, you see the following:
+   There's a tiny closet behind the counter curtain.
+   There is a box of safety matches here.
+   A fancy package of oriental cigarettes
+
+> take matches
+[ Great Museum Hall  >N S E W                           Score: 32  Moves: 17 ]
+Your SCORE just went up.
+
+> west
+[ Crafts Room  >E                                       Score: 32  Moves: 18 ]
+This room displays a marvellous collection of Egyptian handicrafts starting from about 2500 B.C. There are hundreds of objects on glass shelves lining the walls.
+
+   A large display stand is located in the center of the room.
+
+> examine display
+[ Crafts Room  >E                                       Score: 37  Moves: 19 ]
+This room displays a marvellous collection of Egyptian handicrafts starting from about 2500 B.C. There are hundreds of objects on glass shelves lining the walls.
+
+   A large display stand is located in the center of the room.
+   You can see a small brazen oil lamp
+   You see a small gold coin. There are various artifacts with dates and descriptions here.
+
+> take all
+[ Crafts Room  >E                                       Score: 37  Moves: 20 ]
+You pick up the oil lamp.
+You pick up the gold coin.
+
+> east
+[ Great Museum Hall  >N S E W                           Score: 37  Moves: 21 ]
+You are standing in the main hall of the
+  ╔╗                          ╔╗
+  ╚╬══════════════════════════╬╝
+   ║ Egyptian National Museum ║
+  ╔╬══════════════════════════╬╗
+  ╚╝                          ╚╝
+Open doorways lead to other rooms to the north, east and west.
+The exit lies to the south.
+
+   There is an information counter in mock-dorian style in this hall.
+      There's a tiny closet behind the counter curtain. (in the counter)
+      A fancy package of oriental cigarettes (in the counter)
+   A tourist guide in uniform is sleeping in his chair.
+
+> east
+[ Shrine Room  >W                                       Score: 37  Moves: 22 ]
+A small group of Japanese tourists enters the room. They smile at you pleasantly and drive you crazy flashing their cameras at you. You feel you'd rather be alone in these rooms.
+
+A large shrine dominates the far end of the room.
+
+   A series of reredos hang above your head
+   You see a richly carved wooden case here.
+
+> insert coin
+[ Shrine Room  >W                                       Score: 37  Moves: 23 ]
+You carefully insert the gold coin into the slot... a perfect fit. A soft click can be heard, then the lid opens, revealing a delicate papyrus scroll.
+
+> take scroll
+[ Shrine Room  >W                                       Score: 49  Moves: 24 ]
+As you touch the sacred scroll you hear a faint tingling sound like glass bells in the wind.
+
+Your SCORE just went up.
+You pick up the papyrus scroll.
+
+> west
+[ Great Museum Hall  >N S E W                           Score: 49  Moves: 25 ]
+You are standing in the main hall of the
+  ╔╗                          ╔╗
+  ╚╬══════════════════════════╬╝
+   ║ Egyptian National Museum ║
+  ╔╬══════════════════════════╬╗
+  ╚╝                          ╚╝
+Open doorways lead to other rooms to the north, east and west.
+The exit lies to the south.
+
+   There is an information counter in mock-dorian style in this hall.
+      There's a tiny closet behind the counter curtain. (in the counter)
+      A fancy package of oriental cigarettes (in the counter)
+   A tourist guide in uniform is sleeping in his chair.
+   A group of Japanese tourists is taking pictures here.
+
+> north
+[ Exhibition Hall  >S                                   Score: 49  Moves: 26 ]
+This is the main exhibition room. Treasures and furnishings from
+several burial chambers have been collected in this hall.
+A large pedestal has been built here for the pharao's mummy.
+   A huge decorated sarcophagus is standing upright in the room's center.
+   You see an embalmed mummy with the king's death mask.
+
+> take mummy
+[ Exhibition Hall  >S                                   Score: 49  Moves: 27 ]
+You pick up the embalmed mummy.
+
+> open sarcophagus
+[ Exhibition Hall  >S                                   Score: 49  Moves: 28 ]
+The heavy lid swings open, revealing an empty space inside the sarcophagus. It might well be large enough to enter. You have opened the sarcophagus.
+
+> enter sarcophagus
+[ burial chamber  >N S E W                              Score: 59  Moves: 29 ]
+As you enter the sarcophagus you notice a soft glow of warm light coming from the papyrus scroll. You feel an insurmountable force pulling you forward while at the same time the sarcophagus' lid closes on you. All of a sudden you cease to exist, your body being torn in every direction, dissolving. A feeling of cold, loneliness and unfathomable darkness tortures your mind. Then, as suddenly as it began, all comes to a standstill and the lid opens...
+
+It is dark. You can't see anything.
+
+> light lamp
+[ burial chamber  >N S E W                              Score: 59  Moves: 30 ]
+The small oil lamp is burning brightly now.
+
+> north
+[ Narrow Passage  >N S                                  Score: 59  Moves: 31 ]
+This narrow Passage gives you a creepy feeling. The ceiling is made of a solid block and the floor is covered with crushed bones and other remains.
+
+> north
+[ Treasure Chamber  >S                                  Score: 91  Moves: 32 ]
+As you walk through the death trap the air tingles a bit. Nothing else happens.
+
+This is the chamber where the Pharao's valuables were stored. Thanks to the intricate protection devices installed in the passage to this room nothing seems to be missing.
+
+   You see a wonderful gilded urn here.
+   You see a heavy chest containing the king's jewels.
+   You see an alabaster vial of embalming oil
+
+> take urn
+[ Treasure Chamber  >S                                  Score: 91  Moves: 33 ]
+You pick up the gold urn.
+
+> take vial
+[ Treasure Chamber  >S                                  Score: 91  Moves: 34 ]
+You pick up the oil vial.
+
+> open vial
+[ Treasure Chamber  >S                                  Score: 91  Moves: 35 ]
+You have some difficulty turning the corkscrew into the petrified cork, but at last it comes out with a satisfying "plop".
+
+> drop corkscrew
+[ Treasure Chamber  >S                                  Score: 91  Moves: 36 ]
+You drop the corkscrew.
+
+> south
+[ Narrow Passage  >N S                                  Score: 91  Moves: 37 ]
+This narrow Passage gives you a creepy feeling. The ceiling is made of a solid block and the floor is covered with crushed bones and other remains.
+
+> south
+[ burial chamber  >N S E W                              Score: 91  Moves: 38 ]
+As you walk through the death trap the air tingles a bit. Nothing else happens.
+
+This is a Pharao's burial chamber. The walls are made of massive stone blocks fitted together without visible fissures.
+
+   A huge decorated sarcophagus is standing upright in the room's center.
+
+> drop mummy
+[ burial chamber  >N S E W                              Score: 91  Moves: 39 ]
+You drop the mummy.
+
+> fill lamp
+[ burial chamber  >N S E W                              Score: 91  Moves: 40 ]
+You pour a little oil into the oil lamp.
+
+> west
+[ Guard Room  >E                                        Score: 91  Moves: 41 ]
+In the old days loyalty really meant something: the king's servants and guards even accompanied their master in his grave, waiting to rend their services to him in a better world. From what you see here, loyalty must have been deeply rooted among the king' followers. What spoils the impression a little is the fact that some of the people here must have been chained to the walls...
+
+   The room is filled with the mortal remains of hundreds of people
+
+> examine remains
+[ Guard Room  >E                                        Score: 91  Moves: 42 ]
+As you browse through the dusty remains of hundreds of servants and guards you notice something shiny among the bones. It seems to be a keyring with several brazen keys.
+
+> take keys
+[ Guard Room  >E                                        Score: 91  Moves: 43 ]
+You pick up the master keys.
+
+> east
+[ burial chamber  >N S E W                              Score: 91  Moves: 44 ]
+This is a Pharao's burial chamber. The walls are made of massive stone blocks fitted together without visible fissures.
+
+   A huge decorated sarcophagus is standing upright in the room's center.
+   You see an embalmed mummy with the king's death mask.
+
+> south
+[ Ante Room  >N S                                       Score: 91  Moves: 45 ]
+This is the ante room of the actual burial chamber where the Pharao's family used to get killed when the king was buried. Judging from the remains the late Pharao had a rather large family.
+
+> south
+[ long passageway  >N S UP/DOWN                         Score: 91  Moves: 46 ]
+This is a long passage sloping down to the south. At the lower end you see light filling the corridor with dim twilight.
+
+> south
+[ Pyramid Entrance  >N S SE SW U                        Score: 91  Moves: 47 ]
+You are standing at the threshold of a huge pyramid. The white desert sun is burning down on you.
+
+> south
+[ South of Pyramid  >ALL                                Score: 91  Moves: 48 ]
+From this point you have a marvellous view of a great pyramid to the NORTH. As far as you remembered, there should be three of them.
+
+> east
+[ Building Site  >S E W NW SE SW                        Score: 91  Moves: 49 ]
+From behind a small dune you have entered a vast plain. What you see
+here is quite extraordinary: There are thousands of people disguised
+as Nubian slaves working on a new pyramid.
+There are two billboards standing before you:
+            ┌─┐                              ┌─┐
+┌───────────┴─┴────────────┐ ┌───────────────┴─┴─────────────────┐
+│Pyramid under construction│ │JOBS OFFERED:                      │
+│     NO TRESPASSING       │ │ skilled slaves for hard labour    │
+└───────────┬─┬────────────┘ │ wanted. No pay, free whipping     │
+            │ │              │ flexible working hours (16 - 23   │
+            │ │              │ hours per day). Apply within.     │
+            │ │              └───────────────┬─┬─────────────────┘
+            │ │                              │ │
+The pyramid is only half-finished and surrounded by scaffolding.
+A ladder leads up.
+
+> east
+[ Slave Quarters  >?E ?W                                Score: 91  Moves: 50 ]
+As you approach the guarded portcullis of the large building you are seized by two guards dressed in the fashion of ancient Egyptian soldiers. You are dragged into a filthy prison room and left there, unguarded.
+
+Though you harbour no prejudice against Nubian slaves as such, you can't help wishing for a little more hygiene on their side. The room you will probably share with 200 of them for the rest of your life is a bit on the small side, lacking windows and all conveniences. There is a heavy portcullis, guarded day and night by two slave masters and a massive wooden door to the east.
+
+> open door
+[ East of gaol  >S E W SW                              Score: 101  Moves: 51 ]
+You have some difficulty deciding which key to use, but finally the lock engages and the door opens wide...
+
+You carefully look around and, seeing no guards, leap outside closing the door behind you to cover your escape.
+
+Your SCORE just went up.
+
+You are standing ouside a flat building where the pharao's slaves are kept. From inside you hear the screaming and whimpering of thousands of voices. There is a heavy door to the west leading inside. An often-used desert trail leads east. Small trails to the south and southwest might lead somewhere, too.
+
+> east
+[ desert trail  >E W NE SW                             Score: 101  Moves: 52 ]
+This much-used trail leads from west to east (or vice versa). At least you won't lose your way if you follow the trail.
+
+> east
+[ banks of the river Nile  >N S                        Score: 101  Moves: 53 ]
+The sacred river Nile lies to the east running from south to north. In the brown waters of the river Nile drift all sorts of flotsam and jetsam. To the north the river seems to broaden.
+
+> north
+[ river delta  >N S E W                                Score: 101  Moves: 54 ]
+The river becomes so wide here that you can't see the other side. Walking is becoming difficult among the high reeds. To the north and the south the papyrus reeds seem to be thinning out a bit.
+
+> north
+[ ocean's edge  >S SE SW                               Score: 101  Moves: 55 ]
+You are standing at the river's mouth overlooking the delta to the south and the vast ocean to the north. The ocean waves lick your aching feet.
+
+   An old sailor sits here tossing stones into the water.
+
+> ask sailor about pharao
+[ ocean's edge  >S SE SW                               Score: 101  Moves: 56 ]
+The mention of the pharao's name seems to ring a bell with the old sailor. He tells you about his time as a midshipman on the pharao's stateship. From some hiding place he then produces a weathered flag and proudly presents it to you. Though he values it very much he would perhaps trade it for something nice, he says.
+
+> trade keyring for flag
+[ ocean's edge  >S SE SW                               Score: 121  Moves: 57 ]
+You trade the KEYRING for the flag, hoping you won't regret that.
+
+Your SCORE just went up.
+
+> south
+[ river delta  >N S E W                                Score: 121  Moves: 58 ]
+The river becomes so wide here that you can't see the other side. Walking is becoming difficult among the high reeds. To the north and the south the papyrus reeds seem to be thinning out a bit.
+
+> south
+[ banks of the river Nile  >N S                        Score: 121  Moves: 59 ]
+The sacred river Nile lies to the east running from south to north. In the brown waters of the river Nile drift all sorts of flotsam and jetsam. To the north the river seems to broaden.
+
+> west
+[ desert trail  >E W NE SW                             Score: 121  Moves: 60 ]
+The oil lamp flickers wildly for lack of fuel.
+
+This much-used trail leads from west to east (or vice versa). At least you won't lose your way if you follow the trail.
+
+> west
+[ East of gaol  >S E W SW                              Score: 121  Moves: 61 ]
+The oil lamp flickers wildly for lack of fuel.
+
+You are standing ouside a flat building where the pharao's slaves are kept. From inside you hear the screaming and whimpering of thousands of voices. There is a heavy door to the west leading inside. An often-used desert trail leads east. Small trails to the south and southwest might lead somewhere, too.
+
+> south
+[ Oasis  >ALL                                          Score: 129  Moves: 62 ]
+The oil lamp flickers wildly for lack of fuel.
+
+In the middle of the endless desert you are glad to find this place of rest. The oasis features a few palm trees and a deep pond of cool water.
+
+   You see a clear pond of cool water.
+
+> north
+[ endless desert  >ALL                                 Score: 121  Moves: 63 ]
+The oil lamp flickers wildly for lack of fuel.
+
+You are standing on a seemingly endless stretch of desert. The sun is standing at his highest point so you have great difficulties deciding which way you are going.
+
+> northeast
+[ Building Site  >S E W NW SE SW                       Score: 121  Moves: 64 ]
+The oil lamp flickers wildly for lack of fuel.
+
+From behind a small dune you have entered a vast plain. What you see
+here is quite extraordinary: There are thousands of people disguised
+as Nubian slaves working on a new pyramid.
+There are two billboards standing before you:
+            ┌─┐                              ┌─┐
+┌───────────┴─┴────────────┐ ┌───────────────┴─┴─────────────────┐
+│Pyramid under construction│ │JOBS OFFERED:                      │
+│     NO TRESPASSING       │ │ skilled slaves for hard labour    │
+└───────────┬─┬────────────┘ │ wanted. No pay, free whipping     │
+            │ │              │ flexible working hours (16 - 23   │
+            │ │              │ hours per day). Apply within.     │
+            │ │              └───────────────┬─┬─────────────────┘
+            │ │                              │ │
+The pyramid is only half-finished and surrounded by scaffolding.
+A ladder leads up.
+
+> west
+[ South of Pyramid  >ALL                               Score: 121  Moves: 65 ]
+The oil lamp flickers wildly for lack of fuel. The small oil lamp flickers and finally goes out.
+
+From this point you have a marvellous view of a great pyramid to the NORTH. As far as you remembered, there should be three of them.
+
+> north
+[ Pyramid Entrance  >N S SE SW U                       Score: 121  Moves: 66 ]
+You are standing at the threshold of a huge pyramid. The white desert sun is burning down on you.
+
+> north
+[ long passageway  >N S UP/DOWN                        Score: 121  Moves: 67 ]
+This is a long passage sloping down to the south. At the lower end you see light filling the corridor with dim twilight.
+
+> north
+[ Ante Room  >N S                                      Score: 121  Moves: 68 ]
+It is dark. You can't see anything.
+
+> fill lamp
+[ Ante Room  >N S                                      Score: 121  Moves: 69 ]
+You pour a little oil into the oil lamp.
+
+> light lamp
+[ Ante Room  >N S                                      Score: 121  Moves: 70 ]
+The small oil lamp is burning brightly now.
+
+> north
+[ burial chamber  >N S E W                             Score: 121  Moves: 71 ]
+This is a Pharao's burial chamber. The walls are made of massive stone blocks fitted together without visible fissures.
+
+   A huge decorated sarcophagus is standing upright in the room's center.
+   You see an embalmed mummy with the king's death mask.
+
+> wear amulet
+[ burial chamber  >N S E W                             Score: 134  Moves: 72 ]
+You put on the amulet and feel a wave of strength fill your body. From very far away you hear the souls of the damned weeping in hell.
+
+Your SCORE just went up.
+You put on the amulet.
+
+> open urn
+[ burial chamber  >N S E W                             Score: 134  Moves: 73 ]
+You have opened the urn.
+
+> pour oil into urn
+[ burial chamber  >N S E W                             Score: 134  Moves: 74 ]
+As you pour the last drop from the vial into the urn a unearthly light permeates the room. Voices boom around your ears and the music of the angels fills the air (you never cared for modern 12-tone-music). A blue flame of fire springs up from the urn and from there to the king's dead body.
+
+> spill urn
+[ burial chamber  >N S E W                             Score: 196  Moves: 75 ]
+As you spill the contents of the urn it becomes suddenly very hot in the chamber. Nobody back home is going to believe you what happens next: The mummy writhes and shivers as if coming to life! He turns and tosses like trying to awake from a 4221 year-long nightmare... and finally opens his eyes.
+
+Your SCORE just went up.
+
+> north
+[ Narrow Passage  >N S                                 Score: 196  Moves: 76 ]
+This narrow Passage gives you a creepy feeling. The ceiling is made of a solid block and the floor is covered with crushed bones and other remains.
+
+   The late Pharao AARKH ANACH RHAG stands by your side.
+
+> north
+[ Treasure Chamber  >S                                 Score: 196  Moves: 77 ]
+As you walk through the death trap the air tingles a bit. Nothing else happens.
+
+This is the chamber where the Pharao's valuables were stored. Thanks to the intricate protection devices installed in the passage to this room nothing seems to be missing.
+
+   You see a heavy brazen corkscrew
+   You see a heavy chest containing the king's jewels.
+   The late Pharao AARKH ANACH RHAG stands by your side.
+
+> open chest
+[ Treasure Chamber  >S                                 Score: 196  Moves: 78 ]
+You have opened the chest.
+Inside, you see the following:
+   You see a profuse collection of the king's valuables.
+
+> take jewels
+[ Treasure Chamber  >S                                 Score: 196  Moves: 79 ]
+You pick up the pharao's jewels.
+
+> south
+[ Narrow Passage  >N S                                 Score: 196  Moves: 80 ]
+This narrow Passage gives you a creepy feeling. The ceiling is made of a solid block and the floor is covered with crushed bones and other remains.
+
+   The late Pharao AARKH ANACH RHAG stands by your side.
+
+> south
+[ burial chamber  >N S E W                             Score: 196  Moves: 81 ]
+As you walk through the death trap the air tingles a bit. Nothing else happens.
+
+This is a Pharao's burial chamber. The walls are made of massive stone blocks fitted together without visible fissures.
+
+   A huge decorated sarcophagus is standing upright in the room's center.
+   The late Pharao AARKH ANACH RHAG stands by your side.
+
+> east
+[ Barque Room  >W UP                                   Score: 196  Moves: 82 ]
+The Pharao that was once buried in this pyramid must have had a profound love for the seas. This room contains all the state-ofthe-art nautical equipment of the time.
+
+On a high pedestal in the room's center the pharaos barque is accessable by marble stairs.
+
+   The late Pharao AARKH ANACH RHAG stands by your side.
+
+> up
+[ in the royal barque  >DOWN                           Score: 196  Moves: 83 ]
+This barque was to the pharao what a yacht might be to today's statesmen. A tall mast rises from its middle wearing a colourful sail, waiting to be filled with wind. You'd expect a flag of some sort to wave from the top.
+
+   The late Pharao AARKH ANACH RHAG stands by your side.
+
+> hoist flag
+[ royal barque  >DOWN                                  Score: 146  Moves: 84 ]
+As you hoist the kings arms to the top a fresh gust of sea breeze fills the barque's sail. The boat dances elegantly on imaginary waves while your surroundings dissolve. Under your very eyes the barque's wood ages and cracks, riggings and sail fall to pieces leaving only dust...
+
+After a while the room reappears.
+Something seems to have changed... you could have sworn there was no neon tube blazing in the room five minutes ago.
+
+This barque was to the pharao what a yacht might be to today's statesmen. It is about 26 feet long, dominated by a tall mast in the middle. Due to millenniums of negligence nothing is left of the boats sails and riggings.
+
+> down
+[ Barque Room  >W UP                                   Score: 146  Moves: 85 ]
+The Pharao that was once buried in this pyramid must have had a profound love for the seas. This room contains all the state-ofthe-art nautical equipment of the time.
+
+On a high pedestal in the room's center the royal barque is accessable by a marble staircase.
+
+> west
+[ burial chamber  >N S E W                             Score: 146  Moves: 86 ]
+This is a Pharao's burial chamber. The walls are made of massive stone blocks fitted together without visible fissures. Someone has scrawled on the wall "Willy is a lazy sod". You wonder who Willy was.
+
+> south
+[ Ante Room  >N S                                      Score: 146  Moves: 87 ]
+This is the ante room of the actual burial chamber where the Pharao's family used to get killed when the king was buried.
+
+> south
+[ long passageway  >N S UP/DOWN                        Score: 146  Moves: 88 ]
+This is a long passage sloping down to the south. At the lower end you see light filling the corridor with dim twilight.
+
+> south
+[ Pyramid Entrance  >N S UP                            Score: 146  Moves: 89 ]
+You are standing at the threshold of a huge pyramid. The white desert sun is burning down on you. A well-lit corridor ascends to the north.
+
+> south
+[ outside pyramid  >N S E W                            Score: 146  Moves: 90 ]
+The oil lamp flickers wildly for lack of fuel.
+
+From here you have a fantastic view of the great pyramid to the north. In the other direction the endless desert stretches... You can see a souvenir shop to the west and a hotel entrance to the east.
+
+> whistle
+[ Taxi stand  >E W                                     Score: 146  Moves: 91 ]
+The oil lamp flickers wildly for lack of fuel. Out of thin air a grey taxi cab appears. You get into the back and before you can tell the driver where to go he takes you back to town and drops you there. He even refuses to take your money.
+
+A forsaken taxi sign is the last outpost of civilization under a blazing desert sun.
+
+> west
+[ Rameses Square  >N S E W                             Score: 146  Moves: 92 ]
+The oil lamp flickers wildly for lack of fuel.
+
+You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air. To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
+
+> south
+[ Bus Stop  >N                                         Score: 146  Moves: 93 ]
+The oil lamp flickers wildly for lack of fuel.
+
+Pushing through the throng in the main square you finally find yourself in a queue waiting at a bus stop. The terminal is surrounded by walls with an exit to the north. The bus lane continues south.
+
+   There is a bus ticket vending machine here.
+
+> turn crank
+[ Bus Stop  >N                                         Score: 146  Moves: 94 ]
+The oil lamp flickers wildly for lack of fuel. As you heartily turn the crank on the machine you hear a noise of gears grinding sand. Afraid to ruin the apparatus you stop cranking. For some time nothing happens. Then, as you turn away in resignation the machine emits a sound of breaking bedsprings. Upon closer scrutiny you find that the machine is almost falling to pieces. It would take only little effort to open the whole front panel of the thing...
+
+> open machine
+[ Bus Stop  >N                                         Score: 146  Moves: 95 ]
+The oil lamp flickers wildly for lack of fuel.
+The small oil lamp flickers and finally goes out.
+You have opened the machine.
+Inside, you see the following:
+   You can see a crumpled bus ticket.
+
+> take ticket
+[ Bus Stop  >N                                         Score: 146  Moves: 96 ]
+You pick up the bus ticket.
+
+> show ticket
+[ Shuttle Bus                                          Score: 146  Moves: 97 ]
+You offer your ticket to the bus conductor for inspection but are boldly pushed inside the bus from behind.
+
+The shuttle bus that will take you to the airport is almost empty at this time. There are lots of free seats available. The bus is about to leave.
+
+> sit
+[ Airport                                              Score: 146  Moves: 98 ]
+As you sit down on one of the empty seats the bus starts to head for the desert. The bus is a rather rickety affair making unexpected noises and shaking unbearably. But after almost 20 minutes of travel...
+
+You happily arrive at the Airport.
+
+> take liff
+[ Airport                                              Score: 146  Moves: 99 ]
+You pick up the meaning of liff.
+
+> examine liff
+As you look at liff from all sides you can't help wondering if it might just be..
+
+That's it! It's a fake! This isn't the real thing. As you look
+very close you find a small label at the bottom, saying:
+      ┌────────────────────────────────┐
+      │LIFE (c) by ROLAND GOULSBRA 1990│
+      └────────────────────────────────┘
+
+***** You have won! *****
+
+Your score is 146 (out of 105 possible). You have visited 40 locations (out of 57 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

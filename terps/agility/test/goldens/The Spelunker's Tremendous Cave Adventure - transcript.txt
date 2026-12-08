@@ -1,0 +1,3259 @@
+
+Loading game...
+
+                 The Spelunker's Tremendous Cave Adventure
+                          (The Original Adventure)
+                with apologies to St. Brides School and CRL.
+                  Converted for the Adventure Game Toolkit
+                             by Douglas Harter
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+If I were to tell you that you are going to play the very first computer adventure, you wouldn't believe me.  You wouldn't say so, of course, since I have the ability to destroy your disk drive.  But you wouldn't believe me. And you'd be wrong.  Way back at the beginning of computer history, enshrouded by the mists of time, there was a computer game called simply "Adventure".  It didn't need any other name because there were no other computer adventures. It was set in a complex of very big caves which were called simply the Very Big Caves for similar reasons.
+
+Things were simple in those days, as you can see.  But nothing could be quite as simple as the minds of the people who wrote the adventure.  Indeed there are many who would argue that simple was too mild a term and that something more expressive was needed such as "cretinous", or perhaps "criminally moronic".  I shall leave others to debate these finer points of language.  The gist is that this adventure was sillier than any computer program has a right to be.  If it had been a chap rather than a length of tape, people would have rung for the men in white coats on sight.
+
+Those sniffy individuals who think that adventures are superior to "mindless alien-zapping" obviously never played this one.  When it comes to sheer unadulterated mindlessness, the program leaves all arcade games at the starting post wondering what happened.  Even P**M**.  Strong men who devote their whole lives to telling people how useful and valuable computers are freeze in their tracks at the mere mention of this program.
+
+Well, you catch my drift.  It is the kind of program which gives computers a bad name.  Come to that, it is the kind of program that gives idiots a bad name.  So you won't be surprised to learn that, in the interests of the good name of computing, the game was banned.  The original programmers were persuaded that it would be in the interests of their health not to publish the adventure.  They were offered a certain sum of money (40 gold pieces?) to part with all rights to the adventure.  It was an offer they couldn't refuse.  Then a couple of programmers were offered a contract to produce a new sensible version of the game.  In return they were given a fresh start in life.  New names.  The names were C***ther and W**ds.
+
+So everything ended well.  The original game was buried deep.  The good name of computing was saved.  Or so it seemed.
+
+Some years later, however, the original game was unearthed by a computer hacker.  Like so many great discoveries it was made by pure accident.  He had been innocently hacking into a computer system owned by a major American government agency with a view of diverting some Fort Knox money into his personal account.  He came to an area deep within the system which was so rigorously protected by security codes that he felt sure that this must be where they kept the boodle.  What he in fact found was the contents of this game.  Let there be no misunderstanding.  We are well aware that the publication of this game may deal a blow to the reputation of computing from which it could take decades to recover.  Nobody could be more concerned with the good name of computing than ourselves, so it is with much heartsearching that we have weighed one consideration against another. On the one hand was the good name, perhaps the very future of computer technology.  On the other was the chance of a fast buck.  It just wasn't a contest!
+
+We proudly present to you The Spelunker's Tremendous Cave..........
+
+Welcome to Adventure.
+
+Hi, I'm Trixie Trinian, spelunk me.  What I mean is, I've done caves before, so I've got the job of showing new adventurers around.
+
+I'm a Prefect.  So you'll have to behave yourself.  Let's have a look at you. Healthy enough, I suppose.   Do with a bit more exercise.  Still, you'll soon get that.  Alright, you'll do.
+
+Let's get going.
+          --- HIT ANY KEY ---
+
+[ End of Road                                             Score: 0  Moves: 0 ]
+You are standing at the end of a road, west of a small brick building.
+Forest lies all about you. A small stream flows out of the building and
+down the gully.
+   There is a door to the building.
+   Trixie, your guide, is here.
+
+> n
+[ Secret hiding place                                     Score: 0  Moves: 1 ]
+
+THE SECRET HIDING PLACE
+   Some tasty food is here.
+   A bottle is here.
+   A shiny brass lamp is here.
+   Trixie, your guide, is here.
+
+> get all
+[ Secret hiding place                                     Score: 0  Moves: 2 ]
+You pick up the tasty food.
+You pick up the green bottle.
+You pick up the brass lamp.
+
+> s
+[ End of Road                                             Score: 0  Moves: 3 ]
+You are standing at the end of a road, west of a small brick building.
+Forest lies all about you. A small stream flows out of the building and
+down the gully.
+   There is a door to the building.
+   Trixie, your guide, is here.
+
+> s
+[ A gully                                                 Score: 0  Moves: 4 ]
+You are in a gully in the forest.  It is rather wet underfoot.
+   Trixie, your guide, is here.
+   A rampaging bull is guarding the gully.
+
+> wait
+The bull roars out: "Are you still there?"
+
+Yes or no?  n
+[ A gully                                                 Score: 0  Moves: 5 ]
+The bull believes your outrageous lie and stops guarding the gully.
+
+It is a GULLY-BULL.
+Looks like pretty ordinary to me.
+Time passes...
+
+> get penny
+[ A gully                                                 Score: 0  Moves: 6 ]
+You pick up the old-style penny.
+
+> n
+[ End of Road                                             Score: 0  Moves: 7 ]
+You are standing at the end of a road, west of a small brick building.
+Forest lies all about you. A small stream flows out of the building and
+down the gully.
+   There is a door to the building.
+   Trixie, your guide, is here.
+
+> insert penny in slot
+[ End of Road                                             Score: 0  Moves: 8 ]
+The door swings open.
+
+> e
+[ A wellie house                                          Score: 0  Moves: 9 ]
+You are in the wellie-house for a large spring.  At the centre stands the
+spring itself.
+The exit is west.
+   A ring of keys is here.
+   There is a spring here.
+   A bomb is here.
+   A hefty log is here.
+   A pair of wellies are here.
+   Trixie, your guide, is here.
+   There is a little fence beside the door.
+
+> get all
+[ A wellie house                                         Score: 0  Moves: 10 ]
+You pick up the small keyring.
+You pick up the little bomb. You're already carrying too much weight as it is. You pick up the black wellies.
+
+> wear wellies
+[ A wellie house                                         Score: 0  Moves: 11 ]
+You put on the wellies.
+
+> examine spring
+[ End of Road                                            Score: 0  Moves: 12 ]
+
+BOOOOIIIIINNNNGGGGGG!
+
+You are standing at the end of a road, west of a small brick building.
+Forest lies all about you. A small stream flows out of the building and
+down the gully.
+   There is a door to the building.
+   Trixie, your guide, is here.
+
+> fill bottle
+[ End of Road                                            Score: 0  Moves: 13 ]
+
+O.K.
+
+> s
+[ A gully                                                Score: 0  Moves: 14 ]
+You are in a gully in the forest.  It is rather wet underfoot.
+   Trixie, your guide, is here.
+   A rampaging bull who thinks he is now very smart guards the gully.
+
+> drop bomb
+[ A gully                                                Score: 0  Moves: 15 ]
+
+                     B O O O O M M M M ! ! !
+The bull eats the bomb and promptly explodes in a most inelegant manner.
+
+It is A BOMB IN A BULL.
+
+But enough of this old bull.  What do you want to do now?
+
+> s
+[ slit in rock                                           Score: 0  Moves: 16 ]
+All the water of the stream gurgles down a two-inch slit in the rock.
+Southward the streambed continues dry.
+West is a bog.
+   Trixie, your guide, is here.
+
+> s
+[ The grate.                                             Score: 0  Moves: 17 ]
+You are in a deep depression.  However, you snap out of it and notice a
+strong steel grate set firmly in the concrete underfoot.
+   The grate is locked
+   Trixie, your guide, is here.
+
+> unlock grate
+[ The grate.                                             Score: 0  Moves: 18 ]
+
+> d
+Yippee! Now we're getting to the really good bits.
+          --- HIT ANY KEY ---
+
+[ Grate Chamber                                          Score: 0  Moves: 19 ]
+You are in a small chamber beneath a three-by-five steel grate.  A low crawl
+over rough, hard cobbles leads west into the darkness.
+(I didn't say it would be fun for you).
+   Trixie, your guide, is here.
+
+> light lamp
+[ Grate Chamber                                          Score: 0  Moves: 20 ]
+The lamp is now lit.
+
+> w
+[ Cobble crawl                                          Score: 10  Moves: 21 ]
+You are crawling over cobbles, muttering something I shall not try too hard
+to hear.  There is a dim light in the east.
+   A gilded cage is here.
+   Trixie, your guide, is here.
+
+> get cage
+[ Cobble crawl                                          Score: 10  Moves: 22 ]
+You pick up the gilded cage.
+
+> w
+[ Debris room                                           Score: 10  Moves: 23 ]
+You are in the Debris room.
+
+The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
+
+A low crawl becomes plugged with mud here but an awkward passage leads
+west.
+There is a very rude word on the wall.
+   A black rod with a rusty star on the end is here.
+   Trixie, your guide, is here.
+
+> drop all
+[ Debris room                                           Score: 10  Moves: 24 ]
+You drop the keyring.
+You drop the food.
+You drop the bottle.
+You drop the lamp.
+You drop the cage.
+
+> clones
+[ A wellie house                                         Score: 0  Moves: 25 ]
+There is a weird sensation and suddenly...
+
+You are in the wellie-house for a large spring.  At the centre stands the
+spring itself.
+The exit is west.
+   There is a spring here.
+   A hefty log is here.
+   Trixie, your guide, is here.
+   There is a little fence beside the door.
+
+> get log
+[ A wellie house                                         Score: 0  Moves: 26 ]
+You pick up the hefty log.
+
+> clones
+[ Debris room                                           Score: 10  Moves: 27 ]
+There is a weird sensation and suddenly...
+
+You are in the Debris room.
+
+The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
+
+A low crawl becomes plugged with mud here but an awkward passage leads
+west.
+There is a very rude word on the wall.
+   A ring of keys is here.
+   Some tasty food is here.
+   A green bottle full of water is here.
+   A shiny brass lamp is here. (Providing light)
+   A black rod with a rusty star on the end is here.
+   A gilded cage is here.
+   Trixie, your guide, is here.
+
+> w
+[ E/W Canyon                                             Score: 0  Moves: 28 ]
+It is dark. You can't see anything.
+
+> w
+[ Chamber with pillar                                    Score: 0  Moves: 29 ]
+It's dark here. You might fall into a sploosh-hole.
+
+It is dark. You can't see anything.
+
+> drop log
+[ Chamber with pillar                                    Score: 0  Moves: 30 ]
+The bird says, "No rod, huh? I can see you've played this game before." You drop the log.
+
+> e
+[ E/W Canyon                                             Score: 0  Moves: 31 ]
+It is dark. You can't see anything.
+
+> e
+[ Debris room                                           Score: 10  Moves: 32 ]
+You are in the Debris room.
+
+The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
+
+A low crawl becomes plugged with mud here but an awkward passage leads
+west.
+There is a very rude word on the wall.
+   A ring of keys is here.
+   Some tasty food is here.
+   A green bottle full of water is here.
+   A shiny brass lamp is here. (Providing light)
+   A black rod with a rusty star on the end is here.
+   A gilded cage is here.
+   Trixie, your guide, is here.
+
+> get lamp
+[ Debris room                                           Score: 10  Moves: 33 ]
+You pick up the brass lamp.
+
+> w
+[ E/W Canyon                                             Score: 0  Moves: 34 ]
+You are in an awkward, sloping E/W canyon.
+   Trixie, your guide, is here.
+
+> w
+[ Chamber with pillar                                    Score: 0  Moves: 35 ]
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west.
+The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
+   A hefty log is here.
+   Trixie, your guide, is here.
+   A cheerful little songbird is here.
+
+> drop lamp
+[ Chamber with pillar                                    Score: 0  Moves: 36 ]
+You drop the lamp.
+
+> get log
+[ Chamber with pillar                                    Score: 0  Moves: 37 ]
+You pick up the hefty log.
+
+> w
+[ Top of pit                                             Score: 0  Moves: 38 ]
+It is dark. You can't see anything.
+
+> d
+[ The Hall Of Mists                                      Score: 0  Moves: 39 ]
+It's dark here. You might fall into a sploosh-hole.
+
+It is dark. You can't see anything.
+
+> drop log
+[ The Hall Of Mists                                      Score: 0  Moves: 40 ]
+You drop the log.
+
+> u
+[ Top of pit                                             Score: 0  Moves: 41 ]
+It is dark. You can't see anything.
+
+> e
+[ Chamber with pillar                                    Score: 0  Moves: 42 ]
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west.
+The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
+   A shiny brass lamp is here. (Providing light)
+   Trixie, your guide, is here.
+   A cheerful little songbird is here.
+
+> get lamp
+[ Chamber with pillar                                    Score: 0  Moves: 43 ]
+You pick up the brass lamp.
+
+> w
+[ Top of pit                                             Score: 0  Moves: 44 ]
+At your feet is a pit breathing traces of white mist.  The passage west
+ends here but for an old crack.  Rough stone steps lead down.
+   Trixie, your guide, is here.
+
+> d
+[ The Hall Of Mists                                      Score: 0  Moves: 45 ]
+You are at one end of a vast hall.  To the west it stretches out of sight.
+Passages are on either side. A wide stone staircase leads down to the
+north. Wisps of white mist curl across the room like living things.
+   A hefty log is here.
+   Trixie, your guide, is here.
+
+> drop lamp
+[ The Hall Of Mists                                      Score: 0  Moves: 46 ]
+You drop the lamp.
+
+> get log
+[ The Hall Of Mists                                      Score: 0  Moves: 47 ]
+You pick up the hefty log.
+
+> w
+[ E. side of fissure                                     Score: 0  Moves: 48 ]
+It is dark. You can't see anything.
+
+> drop log
+[ E. side of fissure                                     Score: 0  Moves: 49 ]
+It's dark here. You might fall into a sploosh-hole. What log?  There is no log here.
+
+> drop log
+[ E. side of fissure                                     Score: 0  Moves: 50 ]
+You drop the log.
+
+> e
+[ The Hall Of Mists                                      Score: 0  Moves: 51 ]
+You are at one end of a vast hall.  To the west it stretches out of sight.
+Passages are on either side. A wide stone staircase leads down to the
+north. Wisps of white mist curl across the room like living things.
+   A shiny brass lamp is here. (Providing light)
+   Trixie, your guide, is here.
+
+> get lamp
+[ The Hall Of Mists                                      Score: 0  Moves: 52 ]
+You pick up the brass lamp.
+
+> s
+[ A low room                                             Score: 0  Moves: 53 ]
+You are in a low room.
+   A can marked "CHEERS" is here.
+   Trixie, your guide, is here.
+
+> get can
+[ A low room                                             Score: 0  Moves: 54 ]
+You pick up the cheers can.
+
+> n
+[ The Hall Of Mists                                      Score: 0  Moves: 55 ]
+You are at one end of a vast hall.  To the west it stretches out of sight.
+Passages are on either side. A wide stone staircase leads down to the
+north. Wisps of white mist curl across the room like living things.
+   Trixie, your guide, is here.
+
+> d
+[ The Hall of the Mountain King                          Score: 0  Moves: 56 ]
+You are in the Hall of the Mountain King.  Passages lead off in all
+directions.
+   Trixie, your guide, is here.
+   A ferocious python is here.
+
+> open can
+[ The Hall of the Mountain King                          Score: 0  Moves: 57 ]
+The sound of tumultous applause roars forth from the can.
+
+The little songbird appears, bowing and blowing kisses.
+
+You close the can.
+
+"Thank you, thank you!" says the little bird. "And for my next little number..."
+
+Suddenly she spots the snake and attacks it. In an astounding flurry she sends it to that great flying circus in the sky.
+
+> 
+
+> drop can
+[ The Hall of the Mountain King                          Score: 0  Moves: 58 ]
+You drop the can.
+
+> w
+[ Habitat cave                                           Score: 0  Moves: 59 ]
+You are in the habitat cave.
+
+The cave is distinguished by sackcloth curtains, a cupboard and other square pieces of furniture in unvarnished pine, almost as beautiful as packing cases.
+
+These and other items of like nature, hideous as they look in houses, seem strangely appropriate in a cave.
+
+Objectively the cave is not large but the cold bleakness of its furnishings gives it a sense of endlessness. A pine cupboard adorns part of one wall.
+
+Exits, thankfully, are north, east, and west.
+   Trixie, your guide, is here.
+
+> n
+[ Twee Chamber                                          Score: 10  Moves: 60 ]
+You are in the Twee Chamber.
+
+The wallpaper is a Laura Ashley pattern of pink flowers on blue, the hangings are the same, only blue on pink.
+
+After the barren wastes of the Habitat Cave this room seems almost a
+relief.  But it is a dead end and only leads back to Habitat.
+   A little Chippendale table is here.
+   Trixie, your guide, is here.
+
+> get table
+[ Twee Chamber                                          Score: 10  Moves: 61 ]
+You pick up the chippendale table.
+
+> s
+[ Habitat cave                                          Score: 10  Moves: 62 ]
+You are in the habitat cave.
+
+The cave is distinguished by sackcloth curtains, a cupboard and other square pieces of furniture in unvarnished pine, almost as beautiful as packing cases.
+
+These and other items of like nature, hideous as they look in houses, seem strangely appropriate in a cave.
+
+Objectively the cave is not large but the cold bleakness of its furnishings gives it a sense of endlessness. A pine cupboard adorns part of one wall.
+
+Exits, thankfully, are north, east, and west.
+   Trixie, your guide, is here.
+
+> examine cupboard
+[ Habitat cave                                          Score: 10  Moves: 63 ]
+It is made of unvarnished pine and has a small drawer.
+
+> open drawer
+[ Habitat cave                                          Score: 10  Moves: 64 ]
+This is not only a fresh example of bad taste but also a BROAD HINT! A key painted bright red is here.
+
+> get red key
+[ Habitat cave                                          Score: 10  Moves: 65 ]
+You pick up the red key.
+
+> e
+[ The Hall of the Mountain King                         Score: 10  Moves: 66 ]
+You are in the Hall of the Mountain King.  Passages lead off in all
+directions.
+   A can marked "CHEERS" is here.
+   Trixie, your guide, is here.
+   A cheerful little songbird is here.
+
+> n
+[ N/S passage                                           Score: 21  Moves: 67 ]
+You are in a N/S passage. A hole in the floor has been repaired and
+cemented over.
+   Bars of silver are here.
+   Trixie, your guide, is here.
+
+> get silver
+[ N/S passage                                           Score: 21  Moves: 68 ]
+You pick up the bars of silver.
+
+> s
+[ The Hall of the Mountain King                         Score: 21  Moves: 69 ]
+You are in the Hall of the Mountain King.  Passages lead off in all
+directions.
+   A can marked "CHEERS" is here.
+   Trixie, your guide, is here.
+   A cheerful little songbird is here.
+
+> u
+[ The Hall Of Mists                                     Score: 21  Moves: 70 ]
+You are at one end of a vast hall.  To the west it stretches out of sight.
+Passages are on either side. A wide stone staircase leads down to the
+north. Wisps of white mist curl across the room like living things.
+   Trixie, your guide, is here.
+
+> u
+[ Top of pit                                            Score: 21  Moves: 71 ]
+At your feet is a pit breathing traces of white mist.  The passage west
+ends here but for an old crack.  Rough stone steps lead down.
+   Trixie, your guide, is here.
+
+> e
+[ Chamber with pillar                                   Score: 21  Moves: 72 ]
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west.
+The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
+   Trixie, your guide, is here.
+
+> unlock pillar with red key
+[ Chamber with pillar                                   Score: 21  Moves: 73 ]
+You unlock the pillar with the key.
+
+> drop red key
+[ Chamber with pillar                                   Score: 21  Moves: 74 ]
+You drop the key.
+
+> e
+[ E/W Canyon                                            Score: 21  Moves: 75 ]
+You are in an awkward, sloping E/W canyon.
+   Trixie, your guide, is here.
+
+> e
+[ Debris room                                           Score: 31  Moves: 76 ]
+You are in the Debris room.
+
+The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
+
+A low crawl becomes plugged with mud here but an awkward passage leads
+west.
+There is a very rude word on the wall.
+   A ring of keys is here.
+   Some tasty food is here.
+   A green bottle full of water is here.
+   A black rod with a rusty star on the end is here.
+   A gilded cage is here.
+   Trixie, your guide, is here.
+
+> get cage
+[ Debris room                                           Score: 31  Moves: 77 ]
+You pick up the gilded cage.
+
+> clones
+[ A wellie house                                        Score: 31  Moves: 78 ]
+There is a weird sensation and suddenly...
+
+You are in the wellie-house for a large spring.  At the centre stands the
+spring itself.
+The exit is west.
+   There is a spring here.
+   Trixie, your guide, is here.
+   There is a little fence beside the door.
+
+> drop cage
+[ A wellie house                                        Score: 31  Moves: 79 ]
+The fence examines it closely and says:
+"Kinda worn. I can let you 'ave a thou' on it."
+
+> drop silver
+[ A wellie house                                        Score: 31  Moves: 80 ]
+The fence examines it closely and says:
+"Kinda worn. I can let you 'ave a thou' on it."
+
+> drop table
+[ A wellie house                                        Score: 31  Moves: 81 ]
+The fence examines it closely and says:
+"'Ard to get rid o' these, but since you're a good supplier, I'll do it."
+
+> clones
+[ Debris room                                           Score: 31  Moves: 82 ]
+There is a weird sensation and suddenly...
+
+You are in the Debris room.
+
+The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
+
+A low crawl becomes plugged with mud here but an awkward passage leads
+west.
+There is a very rude word on the wall.
+   A ring of keys is here.
+   Some tasty food is here.
+   A green bottle full of water is here.
+   A black rod with a rusty star on the end is here.
+   Trixie, your guide, is here.
+
+> get bottle
+[ Debris room                                           Score: 31  Moves: 83 ]
+You pick up the green bottle.
+
+> w
+[ E/W Canyon                                            Score: 31  Moves: 84 ]
+You are in an awkward, sloping E/W canyon.
+   Trixie, your guide, is here.
+
+> w
+[ Chamber with pillar                                   Score: 31  Moves: 85 ]
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west.
+The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
+   A key painted bright red is here.
+   Trixie, your guide, is here.
+
+> w
+[ Top of pit                                            Score: 31  Moves: 86 ]
+At your feet is a pit breathing traces of white mist.  The passage west
+ends here but for an old crack.  Rough stone steps lead down.
+   Trixie, your guide, is here.
+
+> d
+[ The Hall Of Mists                                     Score: 31  Moves: 87 ]
+You are at one end of a vast hall.  To the west it stretches out of sight.
+Passages are on either side. A wide stone staircase leads down to the
+north. Wisps of white mist curl across the room like living things.
+   Trixie, your guide, is here.
+
+> w
+[ E. side of fissure                                    Score: 31  Moves: 88 ]
+You are at the west end of the hall.  To your west is a deep chasm, too
+wide to jump.  The mist is quite thick here.
+   The log forms a bridge over the chasm.
+   Trixie, your guide, is here.
+
+> w
+[ West side of fissure                                  Score: 31  Moves: 89 ]
+You are at the west side of the fissure in the Hall of Mists.
+   Trixie, your guide, is here.
+
+> w
+[ W. end of Hall of Mists                               Score: 31  Moves: 90 ]
+You are at the west end of the Hall of Mists.  A wide passage leads off
+west. Other exits lead north and east.
+   Trixie, your guide, is here.
+
+> w
+[ E. end of hall                                        Score: 31  Moves: 91 ]
+You are at the east end of a hall.  The floor has collapsed, making further
+progress impossible.  However, the rubble from the massive rock-fall slopes
+downward, allowing a precarious descent to the level below.  A hole in the
+rock, six feet up, runs north.
+   Trixie, your guide, is here.
+
+> d
+[ A large cavern                                        Score: 31  Moves: 92 ]
+You are in a large cavern.  The air is still chockingly dusty from a recent
+rock-fall.  A pile of rubble leads up.  Passages run south and west.
+   Trixie, your guide, is here.
+
+> drop bottle
+[ A large cavern                                        Score: 31  Moves: 93 ]
+You drop the bottle.
+
+> s
+[ High dark passage                                     Score: 31  Moves: 94 ]
+You are in a high dark passage.  Somewhere in the blackness above you hear
+occasional squeels and the rustle of leathery wings.
+   Trixie, your guide, is here.
+
+> s
+[ Bat Cave                                              Score: 31  Moves: 95 ]
+You have entered a vast spacious cavern.  Dozens of bats wheel overhead. This is the Bat Cave. On one wall is a coin of massive proportions. On another wall, is a stuffed dinosaur.
+
+From a low cavern in the south glint what would seem to be the two red eyes
+of some monstrous creature.
+   Trixie, your guide, is here.
+
+> s
+[ Batcar garage                                         Score: 31  Moves: 96 ]
+You are in a small low cavern.
+
+You now see that the two red glints come from the tail lights of a
+powerful, low slung automobile.  It is jet black with a bat-like mask on
+the front and a sort of fin along the back resembling a bat's wing.
+   Trixie, your guide, is here.
+
+> enter
+[ Batcar                                                Score: 31  Moves: 97 ]
+You are seated in the driver's seat.  The car looks ready to roll except
+that there is only a blank rock face ahead.
+A red button is on the dashboard.
+   Trixie, your guide, is here.
+
+> push button
+The rock face slides silently aside to reveal a long narrow tunnel.
+          --- HIT ANY KEY ---
+
+The powerful headlights suddenly lance down the tunnel, showing it to be
+much longer than you had thought.
+          --- HIT ANY KEY ---
+
+The engines roar into life.
+          --- HIT ANY KEY ---
+
+[ Gotham City Crossroads                                Score: 31  Moves: 98 ]
+The machine plunges down the tunnel, devouring mile after incredible mile of die-straight underground freeway.
+
+You are in the heart of Gotham City near to the concealed ramp from which
+you emerged.  Roads lead in ALL directions.
+   Trixie, your guide, is here.
+
+> se
+[ Outside infirmary                                     Score: 31  Moves: 99 ]
+You are outside the Gotham Infirmary.  Approximately every ninety seconds a
+man wearing a white shirt with a black tie with a slinky lady crying over
+him is carried in on a stretcher, riddled with bullets.
+Used speech bubbles litter the floor. Roads lead north, Northwest and west.
+   Trixie, your guide, is here.
+
+> examine bubbles
+[ Outside infirmary                                    Score: 31  Moves: 100 ]
+Give 'im some concrete shoes, Louie.
+Plug the dirty rat!
+Stick 'um up, fella.
+You aren't takin' over my territory!
+Who's the louse that leaked to the flatfoots?
+Get down on the floor and don't move or you're dead!
+Here, try a shot of this.
+That little item will cost you 35 pounds.
+As you sort through the bubbles you uncover something buried beneath them.
+                              NITROUS OXIDE
+                                WITH CARE
+The canister has a valve at the top.
+
+> get canister
+[ Outside infirmary                                    Score: 31  Moves: 101 ]
+You pick up the gas canister.
+
+> n
+[ Outside Le Chat Noir                                 Score: 31  Moves: 102 ]
+You are outside Le Chat Noir, a restaurant patronized by the rich and
+famous. Roads lead north, south and west.
+   Trixie, your guide, is here.
+
+> w
+[ Gotham City Crossroads                               Score: 31  Moves: 103 ]
+You are in the heart of Gotham City near to the concealed ramp from which
+you emerged.  Roads lead in ALL directions.
+   Trixie, your guide, is here.
+
+> n
+[ Outside library                                      Score: 31  Moves: 104 ]
+You are on the steps of Gotham Library.  Roads lead south, east and west.
+   Trixie, your guide, is here.
+
+> enter
+[ Gotham Library                                       Score: 31  Moves: 105 ]
+You are in the Gotham Library.  The entire literate population of Gotham
+city is here.
+The wall is full of flattish oblong things with paper inside.
+A corridor runs west.
+   Trixie, your guide, is here.
+   She has a small Pekingese dog under her arm, called Toodloo.
+
+> w
+[ Library study area                                   Score: 31  Moves: 106 ]
+You are in the study area.
+Rows of empty desks fill the room.
+   Trixie, your guide, is here.
+
+> examine desk
+[ Library study area                                   Score: 31  Moves: 107 ]
+
+                          DEHYDRATED ART CRITICS
+                     Surprise your friends with these
+                         AMAZING NATURAL MARVELS
+      A gray pellet is here (in the box)
+
+> open box
+[ Library study area                                   Score: 31  Moves: 108 ]
+A gray pellet is here
+
+> get pellet
+[ Library study area                                   Score: 31  Moves: 109 ]
+You pick up the gray pellet.
+
+> e
+[ Gotham Library                                       Score: 31  Moves: 110 ]
+You are in the Gotham Library.  The entire literate population of Gotham
+city is here.
+The wall is full of flattish oblong things with paper inside.
+A corridor runs west.
+   Trixie, your guide, is here.
+   She has a small Pekingese dog under her arm, called Toodloo.
+
+> exit
+[ Outside library                                      Score: 31  Moves: 111 ]
+You are on the steps of Gotham Library.  Roads lead south, east and west.
+   Trixie, your guide, is here.
+
+> s
+[ Gotham City Crossroads                               Score: 31  Moves: 112 ]
+You are in the heart of Gotham City near to the concealed ramp from which
+you emerged.  Roads lead in ALL directions.
+   Trixie, your guide, is here.
+
+> sw
+[ Outside Gotham Art Gallery                           Score: 31  Moves: 113 ]
+You are outside the Gotham Art Gallery. Roads lead north, northeast and
+east.
+   Trixie, your guide, is here.
+
+> enter
+[ Gotham Art Gallery                                   Score: 61  Moves: 114 ]
+A newsboy cries "Jester escapes!  Read all about it!" A newsboy cries "Jester escapes!  Read all about it!"
+
+You are in the Art Gallery.
+
+It is featuring a special international exhibition of modern art.  You are astounded to see that only three people are present.
+
+   Large striking paintings line the walls.
+   Trixie, your guide, is here.
+
+> wait
+[ Gotham Art Gallery                                   Score: 61  Moves: 115 ]
+Time passes...
+
+> wait
+Suddenly a shriek of inhuman laughter rends the air and a terrible figure
+appears.  Green hair, chalk-white face and ruby mouth set forever in a
+demented grin.  Howling with malevolent mirth, THE JESTER strips the
+gallery of its most priceless paintings.
+          --- HIT ANY KEY ---
+
+[ Gotham Art Gallery                                   Score: 61  Moves: 116 ]
+The room darkens as THAT MAN swoops through the skylight.  His silken THAT-ROPE snakes toward THE JESTER.  But the villian activates his REPELLO FORCE-FIELD, causing the rope to loop back, ensnaring its owner.
+
+THAT MAN is trapped by his own rope.
+
+THE JESTER is escaping.
+
+Is the worst yet to come?
+
+> open valve
+As the gas escapes, THAT MAN begins to laugh, but THE JESTER who is always laughing, now collapses in helpless paroxysms, kicking his legs in the air. THAT MAN slaps the bracelets on him and takes his haul - one Picasso and two recent works by Ferdinand Fink.  The choice is typical of THE JESTER's grotesquely twisted aesthetic sense.
+
+"Here, take these," says THAT MAN. "The city is better off without them."
+
+"I'll take you back to the caves."
+          --- HIT ANY KEY ---
+
+[ Gotham City Crossroads                               Score: 61  Moves: 116 ]
+[Press any key...]
+
+[ Gotham City Crossroads                               Score: 61  Moves: 117 ]
+"One moment," says THAT MAN.  "I just have to visit THAT PLACE before our journey."
+
+The caped figure disappears into a small brick building.
+
+You are in the heart of Gotham City near to the concealed ramp from which
+you emerged.  Roads lead in ALL directions.
+   Trixie, your guide, is here.
+
+> nw
+[ Outside Police Headquarters                          Score: 61  Moves: 118 ]
+You are outside Gotham Police Headquarters.  Roads lead south, southeast
+and east.  A little alleyway leads north.
+   Trixie, your guide, is here.
+
+> n
+[ Back alley                                           Score: 61  Moves: 119 ]
+You are in a back alley behind the station house.  The wall is punctuated only by a series of dismal barred windows.
+
+Approximately every forty-seven seconds a gentlemen wearing a black shirt
+with a white tie arrives, looks furtively around him and drops a file or a
+revolver through the bars of one of the windows.  Occasionally a slinky
+lady in a tight skirt breaks the monotony by doing the same thing.
+   The station wall is tall and black.
+   Trixie, your guide, is here.
+
+> examine wall
+[ Back alley                                           Score: 61  Moves: 120 ]
+An iron ladder is bolted to the wall.The station wall is tall and black.
+
+> u
+[ Police station roof                                  Score: 61  Moves: 121 ]
+You are on the roof of the station.
+
+A panoramic view of Gotham stretches out before you and the teeming
+multitudes below exemplify every field of human endeavor: protection,
+numbers running, bootlegging, blackmail, extortion...
+But why go on?  All human life is here.  The man who is tired of Gotham is
+tired of the rackets.
+   A curious searchlight is bolted to the roof.
+   Trixie, your guide, is here.
+
+> push switch
+[ Police station roof                                  Score: 61  Moves: 122 ]
+A yellow beam thrusts into the sky, projecting upon the clouds that inimitable call-to-arms, the sign of the bat-like splodge. From somewhere below you catch the words: "This is a job for... BARRROOOOOOMMM!" (this last being the roar of a mighty engine).
+
+> d
+[ Back alley                                           Score: 61  Moves: 123 ]
+You are in a back alley behind the station house.  The wall is punctuated only by a series of dismal barred windows.
+
+Approximately every forty-seven seconds a gentlemen wearing a black shirt
+with a white tie arrives, looks furtively around him and drops a file or a
+revolver through the bars of one of the windows.  Occasionally a slinky
+lady in a tight skirt breaks the monotony by doing the same thing.
+   The station wall is tall and black.
+   An iron ladder is bolted to the wall.
+   Trixie, your guide, is here.
+
+> s
+[ Outside Police Headquarters                          Score: 61  Moves: 124 ]
+You are outside Gotham Police Headquarters.  Roads lead south, southeast
+and east.  A little alleyway leads north.
+   Trixie, your guide, is here.
+
+> s
+[ Outside Gotham Museum                                Score: 61  Moves: 125 ]
+You are outside Gotham Musuem.  Roads lead north, south, southeast, and east.
+   Trixie, your guide, is here.
+
+> enter
+[ Gotham Museum                                        Score: 71  Moves: 126 ]
+You are inside Gotham Museum.
+   A Byzanthian gold enameled nail file is here.
+   A group of hippies is here.
+   Trixie, your guide, is here.
+
+> get nail file
+[ Gotham Museum                                        Score: 71  Moves: 127 ]
+You pick up the nail file.
+
+> exit
+[ Outside Gotham Museum                                Score: 71  Moves: 128 ]
+You are outside Gotham Musuem.  Roads lead north, south, southeast, and east.
+   Trixie, your guide, is here.
+
+> s
+[ Outside Gotham Art Gallery                           Score: 71  Moves: 129 ]
+You are outside the Gotham Art Gallery. Roads lead north, northeast and
+east.
+   Trixie, your guide, is here.
+
+> e
+[ Outside jeweler                                      Score: 71  Moves: 130 ]
+You are outside a jeweller's shop.  Roads lead north, east and west.
+   Trixie, your guide, is here.
+
+> enter
+[ Inside jeweler                                       Score: 91  Moves: 131 ]
+A newsboy cries "Daring robbery! Jester captured! Read all about it!"
+
+You are inside the jeweler.
+
+Approximately every fourty-seven seconds a gentleman in a black shirt with
+a white tie arrives with a slinky lady draped over his arm and buys her
+some trinket whose enormous price is matched only by its colossal
+tastelessness.
+   A magnificient emerald tiara is resting in a case.
+   Trixie, your guide, is here.
+
+> get tiara
+[ Inside jeweler                                       Score: 91  Moves: 132 ]
+You pick up the emerald tiara.
+
+> exit
+[ Outside jeweler                                      Score: 91  Moves: 133 ]
+You are outside a jeweller's shop.  Roads lead north, east and west.
+   Trixie, your guide, is here.
+
+> n
+[ Gotham City Crossroads                               Score: 91  Moves: 134 ]
+You are in the heart of Gotham City near to the concealed ramp from which
+you emerged.  Roads lead in ALL directions.
+   Trixie, your guide, is here.
+
+> wait
+[ Gotham City Crossroads                               Score: 91  Moves: 135 ]
+Time passes...
+
+> wait
+THAT MAN returns looking much relieved.
+
+The return journey begins.
+
+"I'm sorry for the delay," apologises THAT MAN.  "I was called away on a
+foolish false alarm."
+          --- HIT ANY KEY ---
+
+[ Bat Cave                                             Score: 91  Moves: 136 ]
+You have entered a vast spacious cavern.  Dozens of bats wheel overhead. This is the Bat Cave. On one wall is a coin of massive proportions. On another wall, is a stuffed dinosaur.
+
+From a low cavern in the south glint what would seem to be the two red eyes
+of some monstrous creature.
+   A utility belt is here.
+   Trixie, your guide, is here.
+
+> get belt
+[ Bat Cave                                             Score: 91  Moves: 137 ]
+You pick up the utility belt.
+
+> wear belt
+[ Bat Cave                                             Score: 91  Moves: 138 ]
+You put on the belt.
+
+> drop canister
+[ Bat Cave                                             Score: 91  Moves: 139 ]
+You drop the canister.
+
+> n
+[ High dark passage                                    Score: 91  Moves: 140 ]
+You are in a high dark passage.  Somewhere in the blackness above you hear
+occasional squeels and the rustle of leathery wings.
+   Trixie, your guide, is here.
+
+> n
+[ A large cavern                                       Score: 91  Moves: 141 ]
+You are in a large cavern.  The air is still chockingly dusty from a recent
+rock-fall.  A pile of rubble leads up.  Passages run south and west.
+   A green bottle full of water is here.
+   Trixie, your guide, is here.
+
+> get bottle
+[ A large cavern                                       Score: 91  Moves: 142 ]
+You pick up the green bottle.
+
+> w
+[ The Parser Cave                                     Score: 111  Moves: 143 ]
+You are in the Brand New Sophisticated Parser Cave.
+
+One wall is covered by crimson silk curtains which look suspiciously as if
+something is concealed behind them.
+   A jewel-encrusted goblet is here.
+   The troll is brandishing a chainsaw.
+   Trixie, your guide, is here.
+   A twelve-foot slavering troll is here.
+
+> wait
+[ The Parser Cave                                     Score: 111  Moves: 144 ]
+Time passes...
+
+> wait
+[ The Parser Cave                                     Score: 111  Moves: 145 ]
+The troll takes a family-size cornflakes packet from his breast pocket and begins to crunch them. Time passes...
+
+> wait
+[ The Parser Cave                                     Score: 111  Moves: 146 ]
+Time passes...
+
+> wait
+[ The Parser Cave                                     Score: 111  Moves: 147 ]
+The troll drops a cornflakes packet.
+A family-size cornflakes packet is here.
+      A Sophisticated Parser - only given away in family size packets - is here.
+ (in the packet)Time passes...
+
+> examine packet
+[ The Parser Cave                                     Score: 111  Moves: 148 ]
+A Sophisticated Parser - only given away in family size packets - is here.A
+family-size cornflakes packet is here.
+      A Sophisticated Parser - only given away in family size packets - is here.
+ (in the packet)
+
+> water pellet
+The pellet blossoms into an angular lady who sprouts the following foliage:
+"While it is perhaps tempting to compare Morone's 'Blank Canvas' with
+'Unpainted Canvas' by Cretine, nothing could be more misleading.  While
+Cretine sees a pure white proto-landscape of limitless possibilities,
+Morone is representing the existential void which confronts us all when the
+superficial pretenses of civilized life are stripped away.  It is necessary
+to remember that Cretine's work is a virgin canvas while Morone's is
+actually a Rembrant scrubbed clean with turpentine in order to fully
+confront..." etc.
+          --- HIT ANY KEY ---
+
+[ The Parser Cave                                     Score: 111  Moves: 149 ]
+
+                         B O O O O O M M M M ! ! !
+Overloaded by the excessive and indigestible verbal input, the SOPHISTICATED PARSER overheats and explodes, vaporizing the troll and the art critic.
+
+> get goblet
+[ The Parser Cave                                     Score: 111  Moves: 150 ]
+You pick up the jewel-encrusted goblet.
+
+> e
+[ A large cavern                                      Score: 111  Moves: 151 ]
+You are in a large cavern.  The air is still chockingly dusty from a recent
+rock-fall.  A pile of rubble leads up.  Passages run south and west.
+   Trixie, your guide, is here.
+
+> u
+[ E. end of hall                                      Score: 111  Moves: 152 ]
+You are at the east end of a hall.  The floor has collapsed, making further
+progress impossible.  However, the rubble from the massive rock-fall slopes
+downward, allowing a precarious descent to the level below.  A hole in the
+rock, six feet up, runs north.
+   Trixie, your guide, is here.
+
+> e
+[ W. end of Hall of Mists                             Score: 111  Moves: 153 ]
+You are at the west end of the Hall of Mists.  A wide passage leads off
+west. Other exits lead north and east.
+   Trixie, your guide, is here.
+
+> e
+[ West side of fissure                                Score: 111  Moves: 154 ]
+You are at the west side of the fissure in the Hall of Mists.
+   Trixie, your guide, is here.
+
+> e
+[ E. side of fissure                                  Score: 111  Moves: 155 ]
+You are at the west end of the hall.  To your west is a deep chasm, too
+wide to jump.  The mist is quite thick here.
+   The log forms a bridge over the chasm.
+   Trixie, your guide, is here.
+
+> e
+[ The Hall Of Mists                                   Score: 111  Moves: 156 ]
+You are at one end of a vast hall.  To the west it stretches out of sight.
+Passages are on either side. A wide stone staircase leads down to the
+north. Wisps of white mist curl across the room like living things.
+   Trixie, your guide, is here.
+
+> e
+As you enter the room, the door slides ominously shut behind you.
+          --- HIT ANY KEY ---
+
+[ Space Invaders room                                 Score: 111  Moves: 157 ]
+You are in a dark place.  High above you hover several rows of brightly-coloured craft.
+
+As you watch, you realize that they are also moving slowly, but inexorably
+. . . DOWN TOWARD YOU.
+
+You can move LEFT(LE), RIGHT(RI), or FIRE(FI)
+(WEST is the same as LEFT, EAST is the same as RIGHT, and UP is the same
+as FIRE)
+   Trixie, your guide, is here.
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 158 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+KERBLOOT! YOUR SHIP IS DESTLOYED!
+
+[ Space Invaders room                                 Score: 111  Moves: 159 ]
+
+PLAY, PLAYER 1
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 160 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 161 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 162 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+
+ZZZAPPP!
+MISSED
+KERBLOOT! YOUR SHIP IS DESTLOYED!
+
+[ Space Invaders room                                 Score: 111  Moves: 163 ]
+
+PLAY, PLAYER 1
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 164 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+KERBLOOT! YOUR SHIP IS DESTLOYED!
+
+[ Space Invaders room                                 Score: 111  Moves: 165 ]
+
+PLAY, PLAYER 1
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 166 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 167 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 168 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 169 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 170 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+
+ZZZAPPP!
+MISSED
+KERBLOOT! YOUR SHIP IS DESTLOYED!
+
+[ Space Invaders room                                 Score: 111  Moves: 171 ]
+
+PLAY, PLAYER 1
+
+> fire
+
+ZZZAPPP!
+MISSED
+KERBLOOT! YOUR SHIP IS DESTLOYED!
+
+[ Space Invaders room                                 Score: 111  Moves: 172 ]
+
+PLAY, PLAYER 1
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 173 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 174 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 175 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 176 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 177 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 178 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 179 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 180 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 181 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 182 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 183 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+
+ZZZAPPP!
+MISSED
+KERBLOOT! YOUR SHIP IS DESTLOYED!
+
+[ Space Invaders room                                 Score: 111  Moves: 184 ]
+
+PLAY, PLAYER 1
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 185 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 186 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 187 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+KERBLOOT! YOUR SHIP IS DESTLOYED!
+
+[ Space Invaders room                                 Score: 111  Moves: 188 ]
+
+PLAY, PLAYER 1
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 189 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 190 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 191 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 192 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 193 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+
+ZZZAPPP!
+MISSED
+KERBLOOT! YOUR SHIP IS DESTLOYED!
+
+[ Space Invaders room                                 Score: 111  Moves: 194 ]
+
+PLAY, PLAYER 1
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 195 ]
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+
+> fire
+[ Space Invaders room                                 Score: 111  Moves: 196 ]
+
+ZZZAPPP!
+MISSED
+
+> fire
+
+ZZZAPPP!
+KERBLANG! ANOTHER GREENSKIN BITES THE DUST!
+CONGRATULATIONS! You have defeated Alien Invaders.
+
+[ Invader Room                                        Score: 111  Moves: 197 ]
+You are in an empty chamber.  The door to your west is now open.
+   A brightly-coloured pile of user-defined characters is on the floor.
+   Trixie, your guide, is here.
+
+> examine characters
+[ Invader Room                                        Score: 111  Moves: 198 ]
+They are in the shape of space ships.  They do not look much the worse for being zapped - the odd pixel out of place here and there, perhaps.  Nothing more.  These are tough characters.
+
+You notice that one of them is rather more than a character.  This is THE MOTHER SHIP, three characters in length by two high.  Pretty big even for a full-blown sprite like yourself.  There is an airlock on the ship.
+
+> open airlock
+[ Invader Room                                        Score: 131  Moves: 199 ]
+You have opened the airlock.
+Inside, you see the following:
+   A Venusian Moon-crystal is here.
+
+> get crystal
+[ Invader Room                                        Score: 131  Moves: 200 ]
+You pick up the venusian crystal.
+
+> w
+[ The Hall Of Mists                                   Score: 131  Moves: 201 ]
+You are at one end of a vast hall.  To the west it stretches out of sight.
+Passages are on either side. A wide stone staircase leads down to the
+north. Wisps of white mist curl across the room like living things.
+   Trixie, your guide, is here.
+
+> u
+[ Top of pit                                          Score: 131  Moves: 202 ]
+At your feet is a pit breathing traces of white mist.  The passage west
+ends here but for an old crack.  Rough stone steps lead down.
+   Trixie, your guide, is here.
+
+> e
+[ Chamber with pillar                                 Score: 131  Moves: 203 ]
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west.
+The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
+   A key painted bright red is here.
+   Trixie, your guide, is here.
+
+> e
+[ E/W Canyon                                          Score: 131  Moves: 204 ]
+You are in an awkward, sloping E/W canyon.
+   Trixie, your guide, is here.
+
+> e
+[Press any key...]
+
+[ Debris room                                         Score: 131  Moves: 205 ]
+A splindly balding creature with a neat ginger beard and spectacles emerges from the gloom.
+
+He throws something which lodges in the wall with a sickening thud, then rushes off cackling wildly. A sharpened zx81 is here. You are in the Debris room.
+
+The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
+
+A low crawl becomes plugged with mud here but an awkward passage leads
+west.
+There is a very rude word on the wall.
+   A ring of keys is here.
+   Some tasty food is here.
+   A black rod with a rusty star on the end is here.
+   Trixie, your guide, is here.
+
+> clones
+[ A wellie house                                      Score: 131  Moves: 206 ]
+There is a weird sensation and suddenly...
+
+You are in the wellie-house for a large spring.  At the centre stands the
+spring itself.
+The exit is west.
+   There is a spring here.
+   A gilded cage is here.
+   Bars of silver are here.
+   A little Chippendale table is here.
+   Trixie, your guide, is here.
+   There is a little fence beside the door.
+
+> drop tiara
+[ A wellie house                                      Score: 131  Moves: 207 ]
+The fence examines it closely and says:
+"Kinda worn. I can let you 'ave a thou' on it."
+
+> drop nail file
+[ A wellie house                                      Score: 131  Moves: 208 ]
+The fence examines it closely and says:
+"'Ere you are. Robbin' myself I am."
+
+> drop goblet
+[ A wellie house                                      Score: 131  Moves: 209 ]
+The fence examines it closely and says:
+"Don't see many o' those about nowadays. I'll take it."
+
+> drop paintings
+[ A wellie house                                      Score: 131  Moves: 210 ]
+The fence examines it closely and says:
+"'Ard to get rid o' these, but since you're a good supplier, I'll do it."
+
+> drop crystal
+[ A wellie house                                      Score: 131  Moves: 211 ]
+The fence examines it closely and says:
+"Yus, I think I can take that off yer 'ands for yer."
+
+> clones
+[ Debris room                                         Score: 131  Moves: 212 ]
+There is a weird sensation and suddenly...
+
+You are in the Debris room.
+
+The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
+
+A low crawl becomes plugged with mud here but an awkward passage leads
+west.
+There is a very rude word on the wall.
+   A ring of keys is here.
+   Some tasty food is here.
+   A black rod with a rusty star on the end is here.
+   Trixie, your guide, is here.
+
+> get food
+[ Debris room                                         Score: 131  Moves: 213 ]
+You pick up the tasty food.
+
+> get rod
+[ Debris room                                         Score: 131  Moves: 214 ]
+You pick up the black rod.
+
+> w
+[ E/W Canyon                                          Score: 131  Moves: 215 ]
+You are in an awkward, sloping E/W canyon.
+   A sharpened zx81 is here.
+   Trixie, your guide, is here.
+
+> w
+[ Chamber with pillar                                 Score: 131  Moves: 216 ]
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west.
+The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
+   A key painted bright red is here.
+   Trixie, your guide, is here.
+
+> d
+[ TO PART 2                                           Score: 131  Moves: 217 ]
+You are sliding down the rope.  If you continue down you will end up in part 2.  Get everything you want before you continue.
+
+YOU CANNOT GET BACK TO PART 1.
+
+You should have gotten 131 points in part 1.  If you have not, you will never get maximum score in the game.
+
+> d
+[ A large cavern                                      Score: 131  Moves: 218 ]
+You are in a large cavern.  Stalactites and stalagmites radiates a cold greenish phosporescense casting an eerie twilight over the whole cave. The very air tastes ancient.
+
+You are deep in the bowels of the earth with countless tons of rock between yourself and the faintest glimmer of sunlight.
+
+A long corridor leads west and a rope hangs above your reach.
+
+You are now in Part 2 of the Spelunker's Tremendous Adventure. YOU CANNOT GET BACK TO PART 1. I hope you brought along everything from Part 1 that you will need. At this point you should save your adventure. You will not be able to get out of the room because the direction commands will not work until you do a SAVE.
+
+> save
+Enter saved game to store: That is not a valid save file.
+
+You are in a large cavern.  Stalactites and stalagmites radiates a cold greenish phosporescense casting an eerie twilight over the whole cave. The very air tastes ancient.
+
+You are deep in the bowels of the earth with countless tons of rock between yourself and the faintest glimmer of sunlight.
+
+A long corridor leads west and a rope hangs above your reach.
+
+> w
+[ E/W corridor                                        Score: 131  Moves: 219 ]
+You are in a long east/west corridor.  Your footsteps resound with a strange, dead echo off the massive weight of granite which surrounds you on every side.
+
+> w
+[ The Soft Room                                       Score: 131  Moves: 220 ]
+You are in the Soft Room.  A deep soft carpet covers the floor.  The walls are coated with some strange, soft subterranean moss.
+
+> w
+[ Stalactite cavern                                   Score: 131  Moves: 221 ]
+You are in a cavern overhung with jagged stalactites which resemble the fangs of some obscene monster.  Your feet sink into a horrible deep-pile wall-to-wall cerise nylon carpet.
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 222 ]
+Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 223 ]
+Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 224 ]
+Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 225 ]
+Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 226 ]
+Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 227 ]
+Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 228 ]
+Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 229 ]
+Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 230 ]
+An eerie green mist drifts across your path.  A drip falls on your hand. Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 231 ]
+An eerie green mist drifts across your path.  A drip falls on your hand. Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 232 ]
+An eerie green mist drifts across your path.  A drip falls on your hand. Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 233 ]
+An eerie green mist drifts across your path.  A drip falls on your hand. Time passes...
+
+> wait
+[ Stalactite cavern                                   Score: 131  Moves: 234 ]
+An eerie green mist drifts across your path.  A drip falls on your hand. Time passes...
+
+> wait
+An eerie green mist drifts across your path.  A drip falls on your hand.
+Suddenly you realize that the razor-spiked ceiling of the cave is descending
+slowly but inexorably toward you.  You try to run but what had seemed a simple
+nylon carpet incapable of harming anything except good taste now turns out to
+be a living thing-or rather a writhing mass of living things twining
+themselves about your ankles and crushing... crushing... while above you the
+glistening red death-spikes move closer with every passing second...
+          --- HIT ANY KEY ---
+
+Alright!  Break it up!
+
+This is a Colossal Caves spoof, not, a B-grade horror movie.  Can't a girl take five minutes to get down a rope in a ladylike way without you third-form idiots messing everything up?
+
+Cynthia! Turn off the green mist machine - do you know how much that stuff costs?  Susan!  Put that ketchup back in the kitchen! Julia! Get out of that living carpet costume.
+
+I'm surprised at you, taking advantage of a half-witted player like that.
+          --- HIT ANY KEY ---
+
+Alright.  Back to your places everyone, let's take it from the top.
+          --- HIT ANY KEY ---
+
+[ A large cavern                                      Score: 131  Moves: 235 ]
+A large white rabbit appears and hops away west muttering to himself "Oh, my ears and whiskers, I'm late! I'm late!"
+
+There. That's much nicer, isn't it?
+
+You are in a large cavern.  Stalactites and stalagmites radiates a cold greenish phosporescense casting an eerie twilight over the whole cave. The very air tastes ancient.
+
+You are deep in the bowels of the earth with countless tons of rock between yourself and the faintest glimmer of sunlight.
+
+A long corridor leads west and a rope hangs above your reach.
+   Trixie, your guide, is here.
+
+> w
+[ Long low hall                                       Score: 131  Moves: 236 ]
+You are in a long low hall which resembles a corridor in a large Victorian
+house, all wood paneling and heavy brocade curtains.  It is lit by a row of
+lanterns hanging from the roof.
+   Trixie, your guide, is here.
+
+> examine curtain
+[ Long low hall                                       Score: 131  Moves: 237 ]
+As you look behind the curtain you see a door. Looking further you see ten doors, all numbered, even numbers on the south side, odd on the north.
+
+> examine curtain
+[ Long low hall                                       Score: 131  Moves: 238 ]
+This time around you discover a little door you had not noticed.
+
+> examine curtain
+[ Long low hall                                       Score: 131  Moves: 239 ]
+As you look behind the curtain you see a door. Looking further you see ten doors, all numbered, even numbers on the south side, odd on the north.
+
+> examine curtain
+[ Long low hall                                       Score: 131  Moves: 240 ]
+As you look behind the curtain you see a door. Looking further you see ten doors, all numbered, even numbers on the south side, odd on the north.
+
+> examine curtain
+[ Long low hall                                       Score: 131  Moves: 241 ]
+As you look behind the curtain you see a door. Looking further you see ten doors, all numbered, even numbers on the south side, odd on the north.
+
+> examine curtain
+[ Long low hall                                       Score: 131  Moves: 242 ]
+As you look behind the curtain you see a door. Looking further you see ten doors, all numbered, even numbers on the south side, odd on the north.
+
+> examine curtain
+[ Long low hall                                       Score: 131  Moves: 243 ]
+As you look behind the curtain you see a door. Looking further you see ten doors, all numbered, even numbers on the south side, odd on the north.
+
+> examine curtain
+[ Long low hall                                       Score: 181  Moves: 244 ]
+Suddenly you come upon a little three-legged table all made of solid glass.
+
+> examine table
+[ Long low hall                                       Score: 181  Moves: 245 ]
+A tiny key is here.
+
+> examine table
+[ Long low hall                                       Score: 181  Moves: 246 ]
+You are in a long low hall which resembles a corridor in a large Victorian
+house, all wood paneling and heavy brocade curtains.  It is lit by a row of
+lanterns hanging from the roof.
+   A little three-legged glass table is here.
+   A tiny key is here.
+   A crystal decanter marked "DRINK ME" is here.
+   Trixie, your guide, is here.
+
+> examine table
+[ Long low hall                                       Score: 181  Moves: 247 ]
+A white kid glove is here.
+
+> get glove
+[ Long low hall                                       Score: 181  Moves: 248 ]
+You pick up the white glove.
+
+> wear glove
+[ Long low hall                                       Score: 181  Moves: 249 ]
+You put on the glove.
+
+> dial file
+One of the pods on the belt pops open...
+          --- HIT ANY KEY ---
+
+[ Long low hall                                       Score: 181  Moves: 250 ]
+A strong, small file is here.
+
+> get small file
+[ Long low hall                                       Score: 181  Moves: 251 ]
+You pick up the small file.
+
+> cut chain
+[ Long low hall                                       Score: 181  Moves: 252 ]
+
+O.K.
+
+> drop small file
+[ Long low hall                                       Score: 181  Moves: 253 ]
+You drop the file.
+
+> get glass table
+[ Long low hall                                       Score: 181  Moves: 254 ]
+You pick up the glass table.
+
+> get decanter
+[ Long low hall                                       Score: 181  Moves: 255 ]
+You pick up the crystal decanter.
+
+> drink liquid
+[ Long low hall                                       Score: 183  Moves: 256 ]
+The first thing you notice is that the ground is a lot closer and the ceiling is a lot further away.  This is because you are lying on your back singing "Nellie Dean" in a powerful but rather slurred voice.  Next your acute sense of smell brings a more distressing fact to your attention - your feet are rather closer to your nose.  This is because you are now about twelve inches high.
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 257 ]
+You fall over...
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 258 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 259 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 260 ]
+You fall over...
+Time passes...
+
+> wait
+[Press any key...]
+
+[ Long low hall                                       Score: 183  Moves: 261 ]
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is tall and thin. You fall over... Time passes...
+
+> wait
+[Press any key...]
+
+[ Long low hall                                       Score: 183  Moves: 262 ]
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is tall and thin. Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 263 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 264 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 265 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 266 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 267 ]
+You fall over...
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 268 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 269 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 270 ]
+Time passes...
+
+> wait
+[Press any key...]
+
+[ Long low hall                                       Score: 183  Moves: 271 ]
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is very shy and continually looking behind it as if for encouragement. Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 272 ]
+You fall over...
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 273 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 274 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 275 ]
+Time passes...
+
+> wait
+[Press any key...]
+
+[ Long low hall                                       Score: 183  Moves: 276 ]
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is short and fat. Time passes...
+
+> wait
+[Press any key...]
+
+[ Long low hall                                       Score: 183  Moves: 277 ]
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is giggling stupidly in between the words. Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 278 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 279 ]
+Time passes...
+
+> wait
+[ Long low hall                                       Score: 183  Moves: 280 ]
+Time passes...
+
+> wait
+[Press any key...]
+
+[ Long low hall                                       Score: 183  Moves: 281 ]
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is short and fat. Time passes...
+
+> wait
+[Press any key...]
+
+A rabbit hops by crying: "I'm late! I'm late! I'm late!"
+It is giggling stupidly in between the words.
+A rabbit hops by crying: "I'm late! I'm late! I'm late!"
+It is giggling stupidly in between the words.
+          --- HIT ANY KEY ---
+
+Oh, get away from the keyboard.  You're obviously not in condition to play this game.  Let an expert take over.
+
+GET RABBIT
+
+Trixie deftly seizes a rabbit by the tail and yanks it, squealing and kicking into the air.
+
+EXAMINE RABBIT
+
+Trixie examines the rabbit very thoroughly, but not very gently, beginning
+by pulling off its skin, which not only produces an ear-splitting squeal of
+indignation, but also reveals a small, freckly schoolgirl, very red in the
+face and splattered all over with paint.
+          --- HIT ANY KEY ---
+
+Just as I thought.
+
+The first form trying to get in on the act.
+
+Now listen carefully, 'cause I'm only going to say this once.  The next person to start messing up this game is going to end up at the bottom of the little stream in a concrete gymslip.
+
+Now let's get back to the start of part 2.
+
+And if we're not in the right game this time...
+
+IT'S CLOBBERIN' TIME!
+          --- HIT ANY KEY ---
+
+[ A large cavern                                      Score: 183  Moves: 282 ]
+You are in a large cavern.  Stalactites and stalagmites radiates a cold greenish phosporescense casting an eerie twilight over the whole cave. The very air tastes ancient.
+
+You are deep in the bowels of the earth with countless tons of rock between yourself and the faintest glimmer of sunlight.
+
+A long corridor leads west and a rope hangs above your reach.
+   Trixie, your guide, is here.
+
+> wait
+[ A large cavern                                      Score: 183  Moves: 283 ]
+Time passes...
+
+> w
+[ Dusty rock room                                     Score: 183  Moves: 284 ]
+You are in a large room full of dusty rock.  There is a big hole in the
+floor and a passage east.
+Cracks are everywhere.
+   Trixie, your guide, is here.
+
+> d
+[ A complex junction                                  Score: 183  Moves: 285 ]
+You are at a complex junction. A low hands and knees passage from the north
+joins a higher crawl from the east to make a walking passage west.  There
+is a hole in the roof.  The air is damp.
+There is an old advertising poster on the wall.
+   Trixie, your guide, is here.
+
+> drop food
+[ A complex junction                                  Score: 183  Moves: 286 ]
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. You drop the food.
+
+> w
+[ Mattress                                            Score: 183  Moves: 287 ]
+You are in mattress, a long east/west passage with holes everywhere.  To
+explore at random go north, south, up, or down.
+   Trixie, your guide, is here.
+
+> w
+[ French Cheese Room                                  Score: 183  Moves: 288 ]
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you.
+
+You are in the French Cheese Room whose walls smell strongly of extremely
+rancid goat-cheese.  Passages run east west and NE. A huge piece of rock
+takes up much of the room.
+   Trixie, your guide, is here.
+
+> get plate
+[ French Cheese Room                                  Score: 183  Moves: 289 ]
+You pick up the dinner plate.
+
+> ne
+[ Mattress                                            Score: 183  Moves: 290 ]
+You are in mattress, a long east/west passage with holes everywhere.  To
+explore at random go north, south, up, or down.
+   Trixie, your guide, is here.
+
+> e
+[ A complex junction                                  Score: 183  Moves: 291 ]
+The parrot flew out of the room.
+
+You are at a complex junction. A low hands and knees passage from the north
+joins a higher crawl from the east to make a walking passage west.  There
+is a hole in the roof.  The air is damp.
+There is an old advertising poster on the wall.
+   Some tasty food is here.
+   Trixie, your guide, is here.
+
+> e
+[ An anteroom                                         Score: 183  Moves: 292 ]
+You are in an anteroom adjoining a large passage to the east.  A smaller
+passage runs west. A sign reads
+                             Dirty Work Ahead
+                         Proceed at your own risk
+                      Finemess Construction Co. Ltd.
+   Trixie, your guide, is here.
+
+> e
+[ A large passage                                     Score: 183  Moves: 293 ]
+You are standing in a large passage.  The floor is littered with broken
+crockery. A large iron gate stands before you.  It has a sign on it.
+   Trixie, your guide, is here.
+
+> drop plate
+[ A large passage                                     Score: 183  Moves: 294 ]
+
+O.K.
+
+> e
+Okay honey, you asked for it
+Now you're going to get it
+
+SPLOTT!!!
+
+There you go, squire.  Fresh (well, not fresh exactly) from the land of the
+Eyefull Tower, one well-matured faceful of soft, ripe, pungent Camembert.  The
+best, Twelve dollars an ounce in the Chat Noir.  Wipe it off with respect,
+kid.
+          --- HIT ANY KEY ---
+
+[ Building site                                       Score: 187  Moves: 295 ]
+You are in the building site amid piles of sand and gravel.  As is usual in
+such places, nobody is working here.
+Two gentlemen in bowler hats, one very fat and the other very thin
+disappear into the distance.
+   Many piles of sand and gravel are here.
+      A large diamond is here. (in the gravel)
+   Trixie, your guide, is here.
+
+> examine gravel
+[ Building site                                       Score: 187  Moves: 296 ]
+You root around in the piles for awhile.
+      A large diamond is here. (in the gravel)
+
+> get diamond
+[ Building site                                       Score: 187  Moves: 297 ]
+You pick up the large diamond.
+
+> w
+[ A large passage                                     Score: 187  Moves: 298 ]
+You are standing in a large passage.  The floor is littered with broken
+crockery. A large iron gate stands before you.  It has a sign on it.
+   Trixie, your guide, is here.
+
+> w
+[ An anteroom                                         Score: 187  Moves: 299 ]
+You are in an anteroom adjoining a large passage to the east.  A smaller
+passage runs west. A sign reads
+                             Dirty Work Ahead
+                         Proceed at your own risk
+                      Finemess Construction Co. Ltd.
+   Trixie, your guide, is here.
+
+> w
+[ A complex junction                                  Score: 187  Moves: 300 ]
+You are at a complex junction. A low hands and knees passage from the north
+joins a higher crawl from the east to make a walking passage west.  There
+is a hole in the roof.  The air is damp.
+There is an old advertising poster on the wall.
+   Some tasty food is here.
+   Trixie, your guide, is here.
+
+> w
+[ Mattress                                            Score: 187  Moves: 301 ]
+You are in mattress, a long east/west passage with holes everywhere.  To
+explore at random go north, south, up, or down.
+   Trixie, your guide, is here.
+
+> w
+[ French Cheese Room                                  Score: 187  Moves: 302 ]
+You are in the French Cheese Room whose walls smell strongly of extremely
+rancid goat-cheese.  Passages run east west and NE. A huge piece of rock
+takes up much of the room.
+   Trixie, your guide, is here.
+
+> w
+[ East end of Two Pit Room                            Score: 187  Moves: 303 ]
+You are at the east end of the Two Pit Room.  Fallen rubble makes it easy
+- if hazardous - to descend the pits.  A path bypasses the pits.  There is
+a large hole in the wall high above the west pit.
+   Trixie, your guide, is here.
+
+> d
+[ Bottom of east pit                                  Score: 187  Moves: 304 ]
+You are by a large pool of water at the bottom of the east pit.
+   Trixie, your guide, is here.
+
+> fill bottle
+[ Bottom of east pit                                  Score: 187  Moves: 305 ]
+
+O.K.
+
+> u
+[ East end of Two Pit Room                            Score: 187  Moves: 306 ]
+You are at the east end of the Two Pit Room.  Fallen rubble makes it easy
+- if hazardous - to descend the pits.  A path bypasses the pits.  There is
+a large hole in the wall high above the west pit.
+   Trixie, your guide, is here.
+
+> w
+[ West end of Two Pit Room                            Score: 187  Moves: 307 ]
+You are at the west end of the Two Pit Room.  There is a large hole in the
+wall high above your reach.
+   Trixie, your guide, is here.
+
+> d
+[ Bottom of west pit                                  Score: 187  Moves: 308 ]
+You are at the bottom of the west pit.  There is a large hole in the wall
+some thirty feet above.
+   A tiny plant is crying: "Little weeeeeed!"
+   Trixie, your guide, is here.
+
+> water plant
+[ Bottom of west pit                                  Score: 187  Moves: 309 ]
+A plant about twelve feet high is shouting: "BIG WEEEEEED!"
+
+> u
+[ West end of Two Pit Room                            Score: 187  Moves: 310 ]
+You are at the west end of the Two Pit Room.  There is a large hole in the
+wall high above your reach.
+   Trixie, your guide, is here.
+
+> e
+[ East end of Two Pit Room                            Score: 187  Moves: 311 ]
+You are at the east end of the Two Pit Room.  Fallen rubble makes it easy
+- if hazardous - to descend the pits.  A path bypasses the pits.  There is
+a large hole in the wall high above the west pit.
+   Trixie, your guide, is here.
+
+> d
+[ Bottom of east pit                                  Score: 187  Moves: 312 ]
+You are by a large pool of water at the bottom of the east pit.
+   Trixie, your guide, is here.
+
+> fill bottle
+[ Bottom of east pit                                  Score: 187  Moves: 313 ]
+
+O.K.
+
+> u
+[ East end of Two Pit Room                            Score: 187  Moves: 314 ]
+You are at the east end of the Two Pit Room.  Fallen rubble makes it easy
+- if hazardous - to descend the pits.  A path bypasses the pits.  There is
+a large hole in the wall high above the west pit.
+   Trixie, your guide, is here.
+
+> w
+[ West end of Two Pit Room                            Score: 187  Moves: 315 ]
+You are at the west end of the Two Pit Room.  There is a large hole in the
+wall high above your reach.
+   Trixie, your guide, is here.
+
+> d
+[ Bottom of west pit                                  Score: 187  Moves: 316 ]
+You are at the bottom of the west pit.  There is a large hole in the wall
+some thirty feet above.
+   A plant about twelve feet high is shouting: "BIG WEEEEEED!"
+   Trixie, your guide, is here.
+
+> water plant
+[ Bottom of west pit                                  Score: 187  Moves: 317 ]
+A thirty-foot plant is roaring "GIANT MAN-EATING TRIFFIIIIIID!"
+
+> u
+[ West end of Two Pit Room                            Score: 187  Moves: 318 ]
+You are at the west end of the Two Pit Room.  There is a large hole in the
+wall high above your reach.
+   Trixie, your guide, is here.
+
+> e
+[ East end of Two Pit Room                            Score: 187  Moves: 319 ]
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you.
+
+You are at the east end of the Two Pit Room.  Fallen rubble makes it easy
+- if hazardous - to descend the pits.  A path bypasses the pits.  There is
+a large hole in the wall high above the west pit.
+   Trixie, your guide, is here.
+
+> d
+[ Bottom of east pit                                  Score: 187  Moves: 320 ]
+You are by a large pool of water at the bottom of the east pit.
+   Trixie, your guide, is here.
+
+> fill bottle
+[ Bottom of east pit                                  Score: 187  Moves: 321 ]
+
+O.K.
+
+> u
+[ East end of Two Pit Room                            Score: 187  Moves: 322 ]
+You are at the east end of the Two Pit Room.  Fallen rubble makes it easy
+- if hazardous - to descend the pits.  A path bypasses the pits.  There is
+a large hole in the wall high above the west pit.
+   Trixie, your guide, is here.
+
+> w
+[ West end of Two Pit Room                            Score: 187  Moves: 323 ]
+The parrot flew out of the room.
+
+You are at the west end of the Two Pit Room.  There is a large hole in the
+wall high above your reach.
+   Trixie, your guide, is here.
+
+> d
+[ Bottom of west pit                                  Score: 187  Moves: 324 ]
+You are at the bottom of the west pit.  There is a large hole in the wall
+some thirty feet above.
+   A thirty-foot plant is roaring "GIANT MAN-EATING TRIFFIIIIIID!"
+   Trixie, your guide, is here.
+
+> dial weedkiller
+One of the pods on the belt pops open...
+          --- HIT ANY KEY ---
+
+A cloud of noxious gas squirts from it making you feel quite ill.
+          --- HIT ANY KEY ---
+
+[ Bottom of west pit                                  Score: 187  Moves: 325 ]
+...however, it makes the plant feel even iller. A thirty-foot dead triffid is here.
+
+> climb triffid
+[ A long narrow passage                               Score: 187  Moves: 326 ]
+You are in a long narrow passage stealing away to the west.  In the east is
+a hole through which you see a profusion of leaves.
+   Trixie, your guide, is here.
+
+> w
+[ Giant room                                          Score: 187  Moves: 327 ]
+You are in the giant room.  The roof here is too high for your lamp to show
+it.  Cavernous passages lead north south and east. On the wall are scrawled
+the words: FEE FIE FOO FOOM!
+   A phonograph record is here.
+   Trixie, your guide, is here.
+
+> get record
+[ Giant room                                          Score: 187  Moves: 328 ]
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. You pick up the lp record.
+
+> n
+[ North/south passage                                 Score: 187  Moves: 329 ]
+You are at one end of a vast north/south passage.
+   A great oaken door is barring the way.
+   Trixie, your guide, is here.
+
+> dial sledgehammer
+One of the pods on the belt pops open...
+          --- HIT ANY KEY ---
+
+[ North/south passage                                 Score: 187  Moves: 330 ]
+You are at one end of a vast north/south passage.
+   A great oaken door is barring the way.
+   A dehydrated sledgehammer is here.
+   Trixie, your guide, is here.
+
+> water sledgehammer
+[ North/south passage                                 Score: 187  Moves: 331 ]
+The parrot flew out of the room.
+A hefty twelve-pound sledgehammer is here.
+
+> hit door
+[ North/south passage                                 Score: 187  Moves: 332 ]
+An oaken door is here. It is slightly broken.
+
+> hit door
+[ North/south passage                                 Score: 187  Moves: 333 ]
+A fine oaken door vandalized and smashed beyond all repair is here.
+
+> drop bottle
+[ North/south passage                                 Score: 187  Moves: 334 ]
+You drop the bottle.
+
+> n
+[ A magnificant cavern                                Score: 207  Moves: 335 ]
+You are in a magnificant cavern where a rushing stream becomes a sparkling
+waterfall which cascades into a roaring whirlpool which disappears into a
+hole in the floor.  Exits south and west.
+   Six golden eggs are here.
+   Trixie, your guide, is here.
+
+> get eggs
+[ A magnificant cavern                                Score: 207  Moves: 336 ]
+You pick up the golden eggs.
+
+> w
+[ Top of steep incline                                Score: 207  Moves: 337 ]
+You are at the top of a steep incline above a large room.  You could climb
+down here but not back up.  A passage leads north.
+   Trixie, your guide, is here.
+
+> d
+[ A large low room                                    Score: 207  Moves: 338 ]
+You are in a large low room.  Crawls lead north, southeast and southwest.
+   Trixie, your guide, is here.
+
+> n
+[ Dead end                                            Score: 207  Moves: 339 ]
+You are in a dead end passage.
+A dirty word is written on the wall.
+   Trixie, your guide, is here.
+
+> dirt
+[ A wellie house                                      Score: 207  Moves: 340 ]
+There is a weird sensation and suddenly...
+
+You are in the wellie-house for a large spring.  At the centre stands the
+spring itself.
+The exit is west.
+   There is a spring here.
+   A gilded cage is here.
+   A Venusian Moon-crystal is here.
+   Bars of silver are here.
+   A little Chippendale table is here.
+   A jewel-encrusted goblet is here.
+   A Byzanthian gold enameled nail file is here.
+   Large striking paintings line the walls.
+   A magnificient emerald tiara is resting in a case.
+   Trixie, your guide, is here.
+   There is a little fence beside the door.
+
+> drop glass table
+[ A wellie house                                      Score: 207  Moves: 341 ]
+The fence examines it closely and says:
+"Kinda worn. I can let you 'ave a thou' on it."
+
+> drop decanter
+[ A wellie house                                      Score: 207  Moves: 342 ]
+The fence examines it closely and says:
+"Luvly! I know just the suck...er, customer what'll take this."
+
+> drop diamond
+[ A wellie house                                      Score: 207  Moves: 343 ]
+The fence examines it closely and says:
+"Yus, I think I can take that off yer 'ands for yer."
+
+> drop eggs
+[ A wellie house                                      Score: 207  Moves: 344 ]
+The fence examines it closely and says:
+"Kinda worn. I can let you 'ave a thou' on it."
+
+> dirt
+[ Dead end                                            Score: 207  Moves: 345 ]
+There is a weird sensation and suddenly...
+
+You are in a dead end passage.
+A dirty word is written on the wall.
+   Trixie, your guide, is here.
+
+> s
+[ A large low room                                    Score: 207  Moves: 346 ]
+You are in a large low room.  Crawls lead north, southeast and southwest.
+   Trixie, your guide, is here.
+
+> sw
+[ A winding corridor                                  Score: 207  Moves: 347 ]
+You are in a long winding corridor sloping up and down out of sight.
+   Trixie, your guide, is here.
+
+> u
+[ South of a deep chasm                               Score: 207  Moves: 348 ]
+You are south of a deep chasm from which rises the customary white mist.
+   A rickety bridge is crossing the chasm.
+   Trixie, your guide, is here.
+   A monstrous hairy figure is guarding the bridge.
+
+> throw record
+[ South of a deep chasm                               Score: 207  Moves: 349 ]
+Oh, wow, like I mean Zarjaz, man.  Now bug off and let me play it.
+
+> fee
+[ South of a deep chasm                               Score: 207  Moves: 350 ]
+Nothing happens
+
+> fie
+[ South of a deep chasm                               Score: 207  Moves: 351 ]
+Nothing happens
+
+> foo
+[ South of a deep chasm                               Score: 207  Moves: 352 ]
+Nothing happens
+
+> foom
+[ South of a deep chasm                               Score: 207  Moves: 353 ]
+ka-ba-foooooom!!
+
+> wave rod
+[ South of a deep chasm                               Score: 207  Moves: 354 ]
+You are south of a deep chasm from which rises the customary white mist.
+   A peculiar bony bridge is spanning the chasm.
+   Trixie, your guide, is here.
+
+> drop rod
+[ South of a deep chasm                               Score: 207  Moves: 355 ]
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. You drop the rod.
+
+> n
+[ North side of deep chasm                            Score: 207  Moves: 356 ]
+You are on the north side of a chasm spanned by a bridge which you now see is the shinbone of some gargantuan creature, the knee resting on one side and the toes on the other.
+
+It is a toe-knee bridge.
+
+The path leads northeast.
+   Trixie, your guide, is here.
+
+> ne
+[ Long east/west corridor                             Score: 207  Moves: 357 ]
+You are in a long e/w corridor.  A faint rumbling noise can be heard in the
+distance.
+   Trixie, your guide, is here.
+
+> e
+[ Fork                                                Score: 207  Moves: 358 ]
+The parrot flew out of the room.
+
+The path forks here.  Northeast a dull rumbling grows louder.  Southeast a
+gentle slope leads down.  The main corridor runs west.
+   Trixie, your guide, is here.
+
+> ne
+[ Shaking room                                        Score: 207  Moves: 359 ]
+The rumbling is abdominably loud from the north.  The entire room seems to
+be shaking.  Other passages lead south and east.
+   Trixie, your guide, is here.
+
+> n
+[ A vast chamber                                      Score: 207  Moves: 360 ]
+You are in a vast chamber.  At one end sits the biggest giant you ever saw. Fat Charlotte from the Lower IV isn't even in the running with this character.  His enormous belly quivers in a way which explains all the rumbling you can hear.
+
+A dark, forboding passage exits to the north.
+   Trixie, your guide, is here.
+
+> wait
+[ A vast chamber                                      Score: 207  Moves: 361 ]
+Time passes...
+
+> wait
+[ A vast chamber                                      Score: 207  Moves: 362 ]
+Time passes...
+
+> wait
+[ A vast chamber                                      Score: 207  Moves: 363 ]
+Time passes...
+
+> wait
+[ A vast chamber                                      Score: 207  Moves: 364 ]
+Time passes...
+
+> wait
+[ A vast chamber                                      Score: 207  Moves: 365 ]
+Time passes...
+
+> wait
+[ A vast chamber                                      Score: 207  Moves: 366 ]
+Time passes...
+
+> wait
+[Press any key...]
+
+[ A vast chamber                                      Score: 207  Moves: 367 ]
+Time passes...
+
+> dial bicarbonate
+One of the pods on the belt pops open...
+          --- HIT ANY KEY ---
+
+A fizzing glass of bicarbonate is here.          --- HIT ANY KEY ---
+
+The giant drinks the bicarbonate and burps more gently.  "Tanks," he says.
+"Yer a proper gent.  'Ere, cop this as a token of me happreciation."  He
+throws you a small glittering object which you neatly fail to catch.
+          --- HIT ANY KEY ---
+
+[ A vast chamber                                      Score: 209  Moves: 368 ]
+You are in a vast chamber.  At one end sits the biggest giant you ever saw. Fat Charlotte from the Lower IV isn't even in the running with this character.  His enormous belly quivers in a way which explains all the rumbling you can hear.
+
+A dark, forboding passage exits to the north.
+   An antique silver snuff box is here.
+   Trixie, your guide, is here.
+
+> get snuff box
+[ A vast chamber                                      Score: 209  Moves: 369 ]
+You pick up the snuff box.
+
+> s
+[ Shaking room                                        Score: 209  Moves: 370 ]
+The rumbling is abdominably loud from the north.  The entire room seems to
+be shaking.  Other passages lead south and east.
+   Trixie, your guide, is here.
+
+> s
+[ Fork                                                Score: 209  Moves: 371 ]
+The path forks here.  Northeast a dull rumbling grows louder.  Southeast a
+gentle slope leads down.  The main corridor runs west.
+   Trixie, your guide, is here.
+
+> se
+[ North/south passage                                 Score: 209  Moves: 372 ]
+You are walking along a gently sloping north/south passage lined with wierd
+limestone foundations.
+   A jemmy is here.
+   Trixie, your guide, is here.
+
+> get jemmy
+[ North/south passage                                 Score: 209  Moves: 373 ]
+You pick up the hefty jemmy.
+
+> n
+[ Fork                                                Score: 209  Moves: 374 ]
+The path forks here.  Northeast a dull rumbling grows louder.  Southeast a
+gentle slope leads down.  The main corridor runs west.
+   Trixie, your guide, is here.
+
+> w
+[ Long east/west corridor                             Score: 209  Moves: 375 ]
+You are in a long e/w corridor.  A faint rumbling noise can be heard in the
+distance.
+   Trixie, your guide, is here.
+
+> w
+[ North side of deep chasm                            Score: 209  Moves: 376 ]
+You are on the north side of a chasm spanned by a bridge which you now see is the shinbone of some gargantuan creature, the knee resting on one side and the toes on the other.
+
+It is a toe-knee bridge.
+
+The path leads northeast.
+   Trixie, your guide, is here.
+
+> s
+[ South of a deep chasm                               Score: 209  Moves: 377 ]
+You are south of a deep chasm from which rises the customary white mist.
+   A black rod with a rusty star on the end is here.
+   A peculiar bony bridge is spanning the chasm.
+   Trixie, your guide, is here.
+
+> s
+[ A winding corridor                                  Score: 209  Moves: 378 ]
+You are in a long winding corridor sloping up and down out of sight.
+   Trixie, your guide, is here.
+
+> d
+[ A large low room                                    Score: 209  Moves: 379 ]
+You are in a large low room.  Crawls lead north, southeast and southwest.
+   Trixie, your guide, is here.
+
+> se
+[ Oriental Room                                       Score: 229  Moves: 380 ]
+You are in the Oriental Room.  Ancient oriental writing adorns the wall.
+Passages lead north and southeast.  A low crawl leads west.
+   A precious ming vase is here.
+   Trixie, your guide, is here.
+
+> get vase
+[ Oriental Room                                       Score: 229  Moves: 381 ]
+You pick up the ming vase.
+
+> se
+[ French Cheese Room                                  Score: 229  Moves: 382 ]
+You are in the French Cheese Room whose walls smell strongly of extremely
+rancid goat-cheese.  Passages run east west and NE. A huge piece of rock
+takes up much of the room.
+   Trixie, your guide, is here.
+
+> ne
+[ Mattress                                            Score: 229  Moves: 383 ]
+You are in mattress, a long east/west passage with holes everywhere.  To
+explore at random go north, south, up, or down.
+   Trixie, your guide, is here.
+
+> e
+[ A complex junction                                  Score: 229  Moves: 384 ]
+You are at a complex junction. A low hands and knees passage from the north
+joins a higher crawl from the east to make a walking passage west.  There
+is a hole in the roof.  The air is damp.
+There is an old advertising poster on the wall.
+   Some tasty food is here.
+   Trixie, your guide, is here.
+
+> get food
+[ A complex junction                                  Score: 229  Moves: 385 ]
+You pick up the tasty food.
+
+> n
+[ Sedimentary rock room                               Score: 229  Moves: 386 ]
+You are in a large room carved from sedimentary rock.  A tiny passage leads
+south.
+   A giant clam is here.
+   Trixie, your guide, is here.
+
+> open clam
+[ Sedimentary rock room                               Score: 232  Moves: 387 ]
+You jemmy the clam like a professional.  You see a pearl and realize that it must actually have been an oyster.  Then you see a flight of stairs leading down inside it and realize that it is not an oyster either but a trap door.
+
+> get pearl
+[ Sedimentary rock room                               Score: 232  Moves: 388 ]
+You pick up the large pearl.
+
+> drop jemmy
+[ Sedimentary rock room                               Score: 232  Moves: 389 ]
+You drop the jemmy.
+
+> d
+[ Pirate's hall                                       Score: 232  Moves: 390 ]
+You are in the pirate's hall.
+   A treasure chest is here.
+   Trixie, your guide, is here.
+   A rough-looking pirate is here.
+
+> give food to pirate
+[ Pirate's hall                                       Score: 232  Moves: 391 ]
+The pirate says: Yo ho ho!
+The pirate eats the food greedily without washing his hands or even looking at it.  He has never been to school, or he would know better.  The food has the effect that school dinners always have on human beings.  "ARRRGGHH!  I'm poisoned!" he yells and dies instantly.  That'll learn him.
+
+> get chest
+[ Pirate's hall                                       Score: 232  Moves: 392 ]
+You pick up the treasure chest.
+
+> u
+[ Sedimentary rock room                               Score: 232  Moves: 393 ]
+You are in a large room carved from sedimentary rock.  A tiny passage leads
+south.
+   A jemmy is here.
+   A giant oyster is here.
+   Trixie, your guide, is here.
+
+> s
+[ A complex junction                                  Score: 232  Moves: 394 ]
+You are at a complex junction. A low hands and knees passage from the north
+joins a higher crawl from the east to make a walking passage west.  There
+is a hole in the roof.  The air is damp.
+There is an old advertising poster on the wall.
+   Trixie, your guide, is here.
+
+> w
+[ Mattress                                            Score: 232  Moves: 395 ]
+You are in mattress, a long east/west passage with holes everywhere.  To
+explore at random go north, south, up, or down.
+   Trixie, your guide, is here.
+
+> n
+[ A large low room                                    Score: 232  Moves: 396 ]
+You are in a large low room.  Crawls lead north, southeast and southwest.
+   Trixie, your guide, is here.
+
+> n
+[ Dead end                                            Score: 232  Moves: 397 ]
+You are in a dead end passage.
+A dirty word is written on the wall.
+   Trixie, your guide, is here.
+
+> dirt
+[ A wellie house                                      Score: 232  Moves: 398 ]
+There is a weird sensation and suddenly...
+
+You are in the wellie-house for a large spring.  At the centre stands the
+spring itself.
+The exit is west.
+   There is a spring here.
+   A gilded cage is here.
+   A Venusian Moon-crystal is here.
+   Bars of silver are here.
+   A little Chippendale table is here.
+   A jewel-encrusted goblet is here.
+   A Byzanthian gold enameled nail file is here.
+   Large striking paintings line the walls.
+   A magnificient emerald tiara is resting in a case.
+   A little three-legged glass table is here.
+   A crystal decanter marked "DRINK ME" is here.
+   A large diamond is here.
+   Six golden eggs are here.
+   Trixie, your guide, is here.
+   There is a little fence beside the door.
+
+> drop snuff box
+[ A wellie house                                      Score: 232  Moves: 399 ]
+The fence examines it closely and says:
+"Yus, I think I can take that off yer 'ands for yer."
+
+> drop vase
+[ A wellie house                                      Score: 232  Moves: 400 ]
+The fence examines it closely and says:
+"'Ard to get rid o' these, but since you're a good supplier, I'll do it."
+
+> drop pearl
+[ A wellie house                                      Score: 232  Moves: 401 ]
+The fence examines it closely and says:
+"'Ard to get rid o' these, but since you're a good supplier, I'll do it."
+
+> dirt
+[ Dead end                                            Score: 232  Moves: 402 ]
+There is a weird sensation and suddenly...
+
+You are in a dead end passage.
+A dirty word is written on the wall.
+   Trixie, your guide, is here.
+
+> sandpaper
+[ Eerie green chamber                                 Score: 234  Moves: 403 ]
+There is a weird sensation and suddenly...
+
+You are in a small chamber lit by an eerie green light.  An extremely
+narrow tunnel exits west.  A corridor runs northeast to the Dark Room.
+There is a coarse word on the wall.
+   A large emerald is here.
+   Trixie, your guide, is here.
+
+> ne
+[ The Dark Room                                       Score: 232  Moves: 403 ]
+You are in the Dark Room.  In the bright light cast by your lamp you see a
+photographer bent over his work. Suddenly he turns around screaming: "You
+a-stupeed a-moron," (he is Italian) "you a-ruin everytheeng."
+   Trixie, your guide, is here.
+          --- HIT ANY KEY ---
+
+[ Eerie green chamber                                 Score: 239  Moves: 404 ]
+A hard, heavy object bounces off your head.
+
+You are in a small chamber lit by an eerie green light.  An extremely
+narrow tunnel exits west.  A corridor runs northeast to the Dark Room.
+There is a coarse word on the wall.
+   A large emerald is here.
+   A platinum brick is here.
+   Trixie, your guide, is here.
+
+> get brick
+[ Eerie green chamber                                 Score: 239  Moves: 405 ]
+You pick up the platinum brick.
+
+> get emerald
+[ Eerie green chamber                                 Score: 239  Moves: 406 ]
+You pick up the large emerald.
+
+> w
+[ Alcove to green room                                Score: 239  Moves: 407 ]
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you.
+
+You are in an alcove.  A passage widens to the northeast.  An eerie green
+light can be seen at the end of a very tight tunnel leading east.
+   Trixie, your guide, is here.
+
+> ne
+[ Path around edge of deep pit                        Score: 239  Moves: 408 ]
+You are following a path around the edge of a deep pit.  Heavy white mist
+billows up from the depths amd strange splashing noises can be heard from
+below.  The mist billows up through a fissure in the roof.  The path exits
+south and west.
+   A wood-stain and varnish kit is here.
+   Trixie, your guide, is here.
+
+> get kit
+[ Path around edge of deep pit                        Score: 239  Moves: 409 ]
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. You pick up the varnish kit.
+
+> s
+[ Oriental Room                                       Score: 239  Moves: 410 ]
+You are in the Oriental Room.  Ancient oriental writing adorns the wall.
+Passages lead north and southeast.  A low crawl leads west.
+   Trixie, your guide, is here.
+
+> w
+[ A large low room                                    Score: 239  Moves: 411 ]
+You are in a large low room.  Crawls lead north, southeast and southwest.
+   Trixie, your guide, is here.
+
+> sw
+[ A winding corridor                                  Score: 239  Moves: 412 ]
+You are in a long winding corridor sloping up and down out of sight.
+   Trixie, your guide, is here.
+
+> u
+[ South of a deep chasm                               Score: 239  Moves: 413 ]
+The parrot flew out of the room.
+
+You are south of a deep chasm from which rises the customary white mist.
+   A black rod with a rusty star on the end is here.
+   A peculiar bony bridge is spanning the chasm.
+   Trixie, your guide, is here.
+
+> n
+[ North side of deep chasm                            Score: 239  Moves: 414 ]
+You are on the north side of a chasm spanned by a bridge which you now see is the shinbone of some gargantuan creature, the knee resting on one side and the toes on the other.
+
+It is a toe-knee bridge.
+
+The path leads northeast.
+   Trixie, your guide, is here.
+
+> ne
+[ Long east/west corridor                             Score: 239  Moves: 415 ]
+You are in a long e/w corridor.  A faint rumbling noise can be heard in the
+distance.
+   Trixie, your guide, is here.
+
+> e
+[ Fork                                                Score: 239  Moves: 416 ]
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you.
+
+The path forks here.  Northeast a dull rumbling grows louder.  Southeast a
+gentle slope leads down.  The main corridor runs west.
+   Trixie, your guide, is here.
+
+> se
+[ North/south passage                                 Score: 239  Moves: 417 ]
+You are walking along a gently sloping north/south passage lined with wierd
+limestone foundations.
+   Trixie, your guide, is here.
+
+> s
+[ Entrance to barren room                             Score: 239  Moves: 418 ]
+You are standing at the entrance to a large barren room.  A sign reads
+                   THIS ROOM GUARDED BY KILLER WOMBATS
+   Trixie, your guide, is here.
+
+> s
+[ A barren room                                       Score: 244  Moves: 419 ]
+You are in a vast barren room.
+   A golden chain is here.
+   Trixie, your guide, is here.
+   A small but very pugnacious wombat is fixed to the back wall by a golden chain.
+
+> open chest
+The parrot flew out of the room.
+          --- HIT ANY KEY ---
+
+[ A barren room                                       Score: 244  Moves: 420 ]
+The wombat hollers "WOMBAT HO!" and leaps at you.  Its teeth are bared, its eyes blaze.  It looks like Swotpot Sally Parker when you look over her shoulder in the end-of-term math test.  Fortunately it is prevented from reaching you by the chain. A blue-nosed ferret leaps out and massacres the wombat with contemptous ease. It then returns to the chest and shuts the lid with a meaningful bang.
+
+> drop chest
+[ A barren room                                       Score: 244  Moves: 421 ]
+You drop the chest.
+
+> get chain
+[ A barren room                                       Score: 244  Moves: 422 ]
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. You pick up the golden chain.
+
+> n
+[ Entrance to barren room                             Score: 244  Moves: 423 ]
+You are standing at the entrance to a large barren room.  A sign reads
+                   THIS ROOM GUARDED BY KILLER WOMBATS
+   Trixie, your guide, is here.
+
+> n
+[ North/south passage                                 Score: 244  Moves: 424 ]
+You are walking along a gently sloping north/south passage lined with wierd
+limestone foundations.
+   Trixie, your guide, is here.
+
+> n
+[ Fork                                                Score: 244  Moves: 425 ]
+The path forks here.  Northeast a dull rumbling grows louder.  Southeast a
+gentle slope leads down.  The main corridor runs west.
+   Trixie, your guide, is here.
+
+> ne
+[ Shaking room                                        Score: 244  Moves: 426 ]
+The parrot flew out of the room.
+
+The rumbling is abdominably loud from the north.  The entire room seems to
+be shaking.  Other passages lead south and east.
+   Trixie, your guide, is here.
+
+> e
+[ Boulder room                                        Score: 244  Moves: 427 ]
+You are in a small chamber full of large boulders.  Thee only exit is a
+passage heading west through which you can hear a low rumbling.
+   A horrible stripped-pine dresser is here.
+   Trixie, your guide, is here.
+
+> varnish dresser
+[ Boulder room                                        Score: 250  Moves: 428 ]
+You carefully stain annd varnish the dresser, slowly revealing its true character which has been hidden by the Polystrippa.
+
+You are in a small chamber full of large boulders.  Thee only exit is a
+passage heading west through which you can hear a low rumbling.
+   A nicely stained and varnished dresser is here.
+   Trixie, your guide, is here.
+
+> drop all
+[ Boulder room                                        Score: 250  Moves: 429 ]
+You drop the lamp.
+You drop the chain.
+You drop the emerald.
+You drop the brick.
+
+> get dresser
+[ Boulder room                                        Score: 250  Moves: 430 ]
+You pick up the beautiful dresser.
+
+> w
+[ Shaking room                                        Score: 238  Moves: 431 ]
+It is dark. You can't see anything.
+
+> s
+[ Fork                                                Score: 238  Moves: 432 ]
+It's dark here. You might fall into a sploosh-hole.
+
+It is dark. You can't see anything.
+
+> drop dresser
+[ Fork                                                Score: 238  Moves: 433 ]
+You drop the dresser.
+
+> ne
+[ Shaking room                                        Score: 232  Moves: 434 ]
+It is dark. You can't see anything.
+
+> e
+[ Boulder room                                        Score: 244  Moves: 435 ]
+You are in a small chamber full of large boulders.  Thee only exit is a
+passage heading west through which you can hear a low rumbling.
+   A shiny brass lamp is here. (Providing light)
+   A golden chain is here.
+   A large emerald is here.
+   A platinum brick is here.
+   Trixie, your guide, is here.
+
+> get all
+[ Boulder room                                        Score: 244  Moves: 436 ]
+You pick up the brass lamp.
+You pick up the golden chain.
+You pick up the large emerald.
+You pick up the platinum brick.
+
+> w
+[ Shaking room                                        Score: 244  Moves: 437 ]
+The rumbling is abdominably loud from the north.  The entire room seems to
+be shaking.  Other passages lead south and east.
+   Trixie, your guide, is here.
+
+> s
+[ Fork                                                Score: 250  Moves: 438 ]
+The path forks here.  Northeast a dull rumbling grows louder.  Southeast a
+gentle slope leads down.  The main corridor runs west.
+   A nicely stained and varnished dresser is here.
+   Trixie, your guide, is here.
+
+> drop all
+[ Fork                                                Score: 250  Moves: 439 ]
+You drop the lamp.
+You drop the chain.
+You drop the emerald.
+You drop the brick.
+
+> get dresser
+[ Fork                                                Score: 250  Moves: 440 ]
+You pick up the beautiful dresser.
+
+> w
+[ Long east/west corridor                             Score: 238  Moves: 441 ]
+It is dark. You can't see anything.
+
+> w
+[ North side of deep chasm                            Score: 238  Moves: 442 ]
+It's dark here. You might fall into a sploosh-hole.
+
+It is dark. You can't see anything.
+
+> drop dresser
+[ North side of deep chasm                            Score: 238  Moves: 443 ]
+You drop the dresser.
+
+> ne
+[ Long east/west corridor                             Score: 232  Moves: 444 ]
+It is dark. You can't see anything.
+
+> e
+[ Fork                                                Score: 244  Moves: 445 ]
+The path forks here.  Northeast a dull rumbling grows louder.  Southeast a
+gentle slope leads down.  The main corridor runs west.
+   A shiny brass lamp is here. (Providing light)
+   A golden chain is here.
+   A large emerald is here.
+   A platinum brick is here.
+   Trixie, your guide, is here.
+
+> get all
+[ Fork                                                Score: 244  Moves: 446 ]
+You pick up the brass lamp.
+You pick up the golden chain.
+You pick up the large emerald.
+You pick up the platinum brick.
+
+> w
+[ Long east/west corridor                             Score: 244  Moves: 447 ]
+You are in a long e/w corridor.  A faint rumbling noise can be heard in the
+distance.
+   Trixie, your guide, is here.
+
+> w
+[ North side of deep chasm                            Score: 250  Moves: 448 ]
+You are on the north side of a chasm spanned by a bridge which you now see is the shinbone of some gargantuan creature, the knee resting on one side and the toes on the other.
+
+It is a toe-knee bridge.
+
+The path leads northeast.
+   A nicely stained and varnished dresser is here.
+   Trixie, your guide, is here.
+
+> drop all
+[ North side of deep chasm                            Score: 250  Moves: 449 ]
+You drop the lamp.
+You drop the chain.
+You drop the emerald.
+You drop the brick.
+
+> get dresser
+[ North side of deep chasm                            Score: 250  Moves: 450 ]
+You pick up the beautiful dresser.
+
+> s
+[ South of a deep chasm                               Score: 238  Moves: 451 ]
+It is dark. You can't see anything.
+
+> s
+[ A winding corridor                                  Score: 238  Moves: 452 ]
+It's dark here. You might fall into a sploosh-hole.
+
+It is dark. You can't see anything.
+
+> drop dresser
+[ A winding corridor                                  Score: 238  Moves: 453 ]
+You drop the dresser.
+
+> u
+[ South of a deep chasm                               Score: 232  Moves: 454 ]
+It is dark. You can't see anything.
+
+> n
+[ North side of deep chasm                            Score: 244  Moves: 455 ]
+You are on the north side of a chasm spanned by a bridge which you now see is the shinbone of some gargantuan creature, the knee resting on one side and the toes on the other.
+
+It is a toe-knee bridge.
+
+The path leads northeast.
+   A shiny brass lamp is here. (Providing light)
+   A golden chain is here.
+   A large emerald is here.
+   A platinum brick is here.
+   Trixie, your guide, is here.
+
+> get all
+[ North side of deep chasm                            Score: 244  Moves: 456 ]
+You pick up the brass lamp.
+You pick up the golden chain.
+You pick up the large emerald.
+You pick up the platinum brick.
+
+> s
+[ South of a deep chasm                               Score: 244  Moves: 457 ]
+You are south of a deep chasm from which rises the customary white mist.
+   A black rod with a rusty star on the end is here.
+   A peculiar bony bridge is spanning the chasm.
+   Trixie, your guide, is here.
+
+> s
+[ A winding corridor                                  Score: 250  Moves: 458 ]
+You are in a long winding corridor sloping up and down out of sight.
+   A nicely stained and varnished dresser is here.
+   Trixie, your guide, is here.
+
+> drop all
+[ A winding corridor                                  Score: 250  Moves: 459 ]
+You drop the lamp.
+You drop the chain.
+You drop the emerald.
+You drop the brick.
+
+> get dresser
+[ A winding corridor                                  Score: 250  Moves: 460 ]
+You pick up the beautiful dresser.
+
+> d
+[ A large low room                                    Score: 238  Moves: 461 ]
+It is dark. You can't see anything.
+
+> n
+[ Dead end                                            Score: 238  Moves: 462 ]
+It's dark here. You might fall into a sploosh-hole.
+
+It is dark. You can't see anything.
+
+> dirt
+[ A wellie house                                      Score: 238  Moves: 463 ]
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. There is a weird sensation and suddenly...
+
+You are in the wellie-house for a large spring.  At the centre stands the
+spring itself.
+The exit is west.
+   There is a spring here.
+   A gilded cage is here.
+   A Venusian Moon-crystal is here.
+   Bars of silver are here.
+   A little Chippendale table is here.
+   A jewel-encrusted goblet is here.
+   A Byzanthian gold enameled nail file is here.
+   Large striking paintings line the walls.
+   A magnificient emerald tiara is resting in a case.
+   A little three-legged glass table is here.
+   A crystal decanter marked "DRINK ME" is here.
+   A precious ming vase is here.
+   A large diamond is here.
+   Six golden eggs are here.
+   An antique silver snuff box is here.
+   A giant pearl is here.
+   Trixie, your guide, is here.
+   There is a little fence beside the door.
+
+> drop dresser
+[ A wellie house                                      Score: 238  Moves: 464 ]
+The fence examines it closely and says:
+"Kinda worn. I can let you 'ave a thou' on it."
+
+> dirt
+[ Dead end                                            Score: 238  Moves: 465 ]
+There is a weird sensation and suddenly...
+
+It is dark. You can't see anything.
+
+> s
+[ A large low room                                    Score: 238  Moves: 466 ]
+It's dark here. You might fall into a sploosh-hole.
+
+It is dark. You can't see anything.
+
+> sw
+[ A winding corridor                                  Score: 250  Moves: 467 ]
+You are in a long winding corridor sloping up and down out of sight.
+   A shiny brass lamp is here. (Providing light)
+   A golden chain is here.
+   A large emerald is here.
+   A platinum brick is here.
+   Trixie, your guide, is here.
+
+> get all
+[ A winding corridor                                  Score: 250  Moves: 468 ]
+The parrot flew out of the room.
+You pick up the brass lamp.
+You pick up the golden chain.
+You pick up the large emerald.
+You pick up the platinum brick.
+
+> d
+[ A large low room                                    Score: 250  Moves: 469 ]
+You are in a large low room.  Crawls lead north, southeast and southwest.
+   Trixie, your guide, is here.
+
+> n
+[ Dead end                                            Score: 250  Moves: 470 ]
+You are in a dead end passage.
+A dirty word is written on the wall.
+   Trixie, your guide, is here.
+
+> dirt
+[ A wellie house                                      Score: 250  Moves: 471 ]
+There is a weird sensation and suddenly...
+
+You are in the wellie-house for a large spring.  At the centre stands the
+spring itself.
+The exit is west.
+   There is a spring here.
+   A gilded cage is here.
+   A Venusian Moon-crystal is here.
+   Bars of silver are here.
+   A little Chippendale table is here.
+   A jewel-encrusted goblet is here.
+   A Byzanthian gold enameled nail file is here.
+   Large striking paintings line the walls.
+   A magnificient emerald tiara is resting in a case.
+   A little three-legged glass table is here.
+   A crystal decanter marked "DRINK ME" is here.
+   A precious ming vase is here.
+   A large diamond is here.
+   Six golden eggs are here.
+   An antique silver snuff box is here.
+   A giant pearl is here.
+   A nicely stained and varnished dresser is here.
+   Trixie, your guide, is here.
+   There is a little fence beside the door.
+
+> drop brick
+[ A wellie house                                      Score: 250  Moves: 472 ]
+The fence examines it closely and says:
+"Yus, I think I can take that off yer 'ands for yer."
+
+> drop large emerald
+[ A wellie house                                      Score: 250  Moves: 473 ]
+The fence examines it closely and says:
+"'Ard to get rid o' these, but since you're a good supplier, I'll do it."
+
+> drop chain
+[ A wellie house                                      Score: 250  Moves: 474 ]
+The fence examines it closely and says:
+"Don't see many o' those about nowadays. I'll take it."
+
+> wait
+[Press any key...]
+
+[Press any key...]
+
+                              MAXIMUM SCORE
+
+Congratters!  You can't be as dim as you look.
+          --- HIT ANY KEY ---
+
+Suddenly a burly policeman arrives.
+          --- HIT ANY KEY ---
+
+The Fence disappears.
+          --- HIT ANY KEY ---
+
+"'Ello, 'ello, 'ello.  So this is where you've bin stashing the loot, is it? 'Ad our eye on you for some time, we 'ave."
+
+"Many thanks, Miss Trinian.  This is the third dangerous villian you've
+'elped us to happrehend this week."
+          --- HIT ANY KEY ---
+
+You have won the game.
+
+You are the smartest spelunker in the Scrubbs.
+
+                                 THE END
+
+***** You have won! *****
+
+Your score is 250 (out of 250 possible). You have visited 90 locations (out of 108 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

@@ -60,7 +60,8 @@ You were sitting there in the garden on the swinging seat, it was your birthday 
 [ Village Centre.                                         Score: 0  Moves: 0 ]
 This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
 
-There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+   There is a overweight policeman standing here like a total and utter prune.
+   A grey pigeon perched on top of the statue.
 
 > s
 [ Fork In Road.                                           Score: 0  Moves: 1 ]
@@ -86,7 +87,8 @@ The store makes you a feel as though you have just been slapped on the jaw by a 
 There are three exits, the door from which you entered, the northern one and two to the south. The two southern doors for some reason are right beside each other.
 
    There is a sponge cake here.
-   There is a plank of wood here. There is an old man waiting to serve you.
+   There is a plank of wood here.
+   There is an old man waiting to serve you.
 
 > get cake
 [ General Store.                                        Score: 189  Moves: 4 ]
@@ -117,7 +119,8 @@ A small twisting gravel path leads south to an old house. The sun is beating dow
 [ Village Centre.                                       Score: 189  Moves: 8 ]
 This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
 
-There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+   There is a overweight policeman standing here like a total and utter prune.
+   A grey pigeon perched on top of the statue.
 
 > e
 [ Cafè entrance.                                        Score: 189  Moves: 9 ]
@@ -157,7 +160,8 @@ With that Hugh trundled off out of the cafe with the buns half in his hands and 
 [ Village Centre.                                      Score: 757  Moves: 14 ]
 This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
 
-There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+   There is a overweight policeman standing here like a total and utter prune.
+   A grey pigeon perched on top of the statue.
 
 > n
 [ Small Crossroads.                                    Score: 757  Moves: 15 ]
@@ -168,7 +172,8 @@ The crossroads here leads off in the four main cardinal points. To the north you
 The building is plain and drab, pieces of plaster hang from the ceiling and bits of ripped wallpaper barely manage to hang onto the wall. A wave of emotion sweeps over you, first it feels like sadness, then it turns to despair and horror. Perhaps you should have seen the doctor when your mother told you to.
 
    There a single unused tea-bag here.
-   There is a broken lampshade at the other side of the room. There is a chess grandmaster sitting here (you feel privileged).
+   There is a broken lampshade at the other side of the room.
+   There is a chess grandmaster sitting here (you feel privileged).
 
 > get tea-bag
 [ Run-down House.                                      Score: 824  Moves: 17 ]
@@ -196,14 +201,19 @@ The living is quite cosy and warm. The walls are papered with nice flowered wall
 
 Even though it is daylight outside all the lights is the living-room are switched on.
 
-There is a television in the corner of the room. There is an arm-chair in the centre of the room. A large fern plant takes-up the left most corner of the room. Your granny is sitting in the armchair here. Your Granda is here.
+   There is a television in the corner of the room.
+   There is an arm-chair in the centre of the room.
+   A large fern plant takes-up the left most corner of the room.
+   Your granny is sitting in the armchair here.
+   Your Granda is here.
 
 > e
 [ Kitchen                                              Score: 824  Moves: 23 ]
 The kitchen is much like any other kitchen that you've seen in that it has a light on the ceiling and quite a large bench on one wall for making food on, there is a mediocre table in the centre of the kitchen, small chips of wood have been chipped out of the side of it with what seems to have been a knife (Please see FOOTNOTE5.)
 
    The fridge is beside the large bench.
-   There is a kettle sitting on the bench. There is an electric light hanging from the ceiling.
+   There is a kettle sitting on the bench.
+   There is an electric light hanging from the ceiling.
 
 > open fridge
 [ Kitchen                                             Score: 1008  Moves: 24 ]
@@ -219,7 +229,11 @@ The living is quite cosy and warm. The walls are papered with nice flowered wall
 
 Even though it is daylight outside all the lights is the living-room are switched on.
 
-There is a television in the corner of the room. There is an arm-chair in the centre of the room. A large fern plant takes-up the left most corner of the room. Your granny is sitting in the armchair here. Your Granda is here.
+   There is a television in the corner of the room.
+   There is an arm-chair in the centre of the room.
+   A large fern plant takes-up the left most corner of the room.
+   Your granny is sitting in the armchair here.
+   Your Granda is here.
 
 > s
 [ Outside Small Thatched Cottage                      Score: 1008  Moves: 27 ]
@@ -242,7 +256,8 @@ The crossroads here leads off in the four main cardinal points. To the north you
 The building inside seems as deteriorated on the inside as it was on the outside if not worse.
 
    There is a bronze key here.
-   There is a medium sized oak cabinet here. There is a male tramp squatted on the ground here.
+   There is a medium sized oak cabinet here.
+   There is a male tramp squatted on the ground here.
 
 > give beer to tramp
 [ Dilapidated Building.                               Score: 2625  Moves: 32 ]
@@ -260,7 +275,8 @@ The crossroads here leads off in the four main cardinal points. To the north you
 [ Village Centre.                                     Score: 2569  Moves: 35 ]
 This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
 
-There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+   There is a overweight policeman standing here like a total and utter prune.
+   A grey pigeon perched on top of the statue.
 
 > e
 [ Cafè entrance.                                      Score: 2569  Moves: 36 ]
@@ -310,7 +326,8 @@ A counter filled to capacity lies to the north, at the right-hand side of the co
 [ Village Centre.                                     Score: 3133  Moves: 43 ]
 This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
 
-There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+   There is a overweight policeman standing here like a total and utter prune.
+   A grey pigeon perched on top of the statue.
 
 > s
 [ Fork In Road.                                       Score: 3133  Moves: 44 ]
@@ -357,7 +374,8 @@ A small twisting gravel path leads south to an old house. The sun is beating dow
 [ Village Centre.                                     Score: 5167  Moves: 52 ]
 This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
 
-There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+   There is a overweight policeman standing here like a total and utter prune.
+   A grey pigeon perched on top of the statue.
 
 > w
 [ Handicraft Shop.                                    Score: 5167  Moves: 53 ]
@@ -379,7 +397,8 @@ The woman snatches the wood and walks into the back room, after a few moments sh
 [ Village Centre.                                     Score: 6810  Moves: 55 ]
 This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
 
-There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+   There is a overweight policeman standing here like a total and utter prune.
+   A grey pigeon perched on top of the statue.
 
 > n
 [ Small Crossroads.                                   Score: 6810  Moves: 56 ]
@@ -403,7 +422,11 @@ The living is quite cosy and warm. The walls are papered with nice flowered wall
 
 Even though it is daylight outside all the lights is the living-room are switched on.
 
-There is a television in the corner of the room. There is an arm-chair in the centre of the room. A large fern plant takes-up the left most corner of the room. Your granny is sitting in the armchair here. Your Granda is here.
+   There is a television in the corner of the room.
+   There is an arm-chair in the centre of the room.
+   A large fern plant takes-up the left most corner of the room.
+   Your granny is sitting in the armchair here.
+   Your Granda is here.
 
 > drop cake
 [ Inside Living-Room.                                 Score: 6870  Moves: 61 ]
@@ -437,7 +460,8 @@ The crossroad leads off to the north, south, east and west. (Not Necessarily in 
 [ Electrical Shop.                                    Score: 6049  Moves: 68 ]
 The shop is quite large and has shelves screwed to all four walls of the room. Chandeliers and lampshades hang from the roof, the light from each of which merge on the walls to form beautiful patterns, you could sit here all day but you must carry-on with your quest at hand. To the east you can see a counter and beyond that a door.
 
-There is small device of some sort here. The shop owner is standing behind the counter.
+   There is small device of some sort here.
+   The shop owner is standing behind the counter.
 
 > get device
 [ Electrical Shop.                                    Score: 6049  Moves: 69 ]
@@ -474,7 +498,8 @@ You are standing behind the large oak counter on the east-most wall of the build
 [ Electrical Shop.                                    Score: 7016  Moves: 75 ]
 The shop is quite large and has shelves screwed to all four walls of the room. Chandeliers and lampshades hang from the roof, the light from each of which merge on the walls to form beautiful patterns, you could sit here all day but you must carry-on with your quest at hand. To the east you can see a counter and beyond that a door.
 
-The shop owner is standing behind the counter. A small pussy cat is wandering about your feet here.
+   The shop owner is standing behind the counter.
+   A small pussy cat is wandering about your feet here.
 
 > w
 [ CrossRoads.                                         Score: 6966  Moves: 76 ]
@@ -500,7 +525,16 @@ The living is quite cosy and warm. The walls are papered with nice flowered wall
 
 Even though it is daylight outside all the lights is the living-room are switched on.
 
-There is a television in the corner of the room. There is an arm-chair in the centre of the room. A large fern plant takes-up the left most corner of the room. There a single unused tea-bag here. There are some knitting needles here. There is a sponge cake here. There is a ball of blue wool here. Your granny is sitting in the armchair here. Your Granda is here. A small pussy cat is wandering about your feet here.
+   There is a television in the corner of the room.
+   There is an arm-chair in the centre of the room.
+   A large fern plant takes-up the left most corner of the room.
+   There a single unused tea-bag here.
+   There are some knitting needles here.
+   There is a sponge cake here.
+   There is a ball of blue wool here.
+   Your granny is sitting in the armchair here.
+   Your Granda is here.
+   A small pussy cat is wandering about your feet here.
 
 > look
 [ Inside Living-Room.                                 Score: 8062  Moves: 80 ]
@@ -512,7 +546,12 @@ The living is quite cosy and warm. The walls are papered with nice flowered wall
 
 Even though it is daylight outside all the lights is the living-room are switched on.
 
-There is a television in the corner of the room. There is an arm-chair in the centre of the room. A large fern plant takes-up the left most corner of the room. Your granny is sitting in the armchair here. Your Granda is here. A small pussy cat is wandering about your feet here.
+   There is a television in the corner of the room.
+   There is an arm-chair in the centre of the room.
+   A large fern plant takes-up the left most corner of the room.
+   Your granny is sitting in the armchair here.
+   Your Granda is here.
+   A small pussy cat is wandering about your feet here.
 
 > s
 [ Outside Small Thatched Cottage                      Score: 8002  Moves: 81 ]
@@ -542,7 +581,9 @@ The crossroads here leads off in the four main cardinal points. To the north you
 [ Village Centre.                                     Score: 8002  Moves: 85 ]
 This is the village centre. There is a large statue here, it resides on a small circular pillar of marble. A round-a-bout runs round the statue, roads lead off in the four main cardinal directions. A small shop with a sign saying "Handicraft" written on the sign outside it lies to the west and a cafè is at the other of the path to the east.
 
-A small pussy cat is wandering about your feet here. There is a overweight policeman standing here like a total and utter prune. A grey pigeon perched on top of the statue.
+   A small pussy cat is wandering about your feet here.
+   There is a overweight policeman standing here like a total and utter prune.
+   A grey pigeon perched on top of the statue.
 
 > look
 [ Dark Room.                                          Score: 7424  Moves: 86 ]
@@ -597,7 +638,8 @@ You are standing in an immensly large hall, large suits of armour which have bee
 [ Study.                                              Score: 7424  Moves: 93 ]
 The study is a small dark room for which the only light supply is a small paraffin lamp in the corner, an oak desk takes-up most of the little room. Shelves of books line the other walls, behind the desk you can see a large leather chair. The main hall is to the west and the kitchen is to the north.
 
-There is a large cookery book on the middle shelf. A small pussy cat is wandering about your feet here.
+   There is a large cookery book on the middle shelf.
+   A small pussy cat is wandering about your feet here.
 
 > pull book
 [ Study.                                              Score: 7424  Moves: 94 ]
@@ -608,7 +650,8 @@ As you pull the book a key pops out from behind it. You pick-up the key and plac
 The kitchen is simply a white-washed room with a bench nailed to one of the walls, on the bench is a hole into which a basin has been placed, this must be what is being used for a sink, three doors lead off from here, one to the south, one to the west and one to the east.
 
    There is a door to the east of you.
-   A small pussy cat is wandering about your feet here. A large fat chef is making a meal at the bench.
+   A small pussy cat is wandering about your feet here.
+   A large fat chef is making a meal at the bench.
 
 > open door
 [ Kitchen.                                            Score: 7424  Moves: 96 ]
@@ -619,7 +662,8 @@ The DOOR is now open.
 The store is almost bare, the view which you saw through the door window was in fact a picture which was stuck on this side of the window, what a rotten trick to play on anyone. A small candle burns in the corner, this is the only source of light for this dismal place, shelves line the walls, most of them are empty unfortunately.
 
    There is a bag-of flour nearby.
-   There is a security suit lying on the ground. A small pussy cat is wandering about your feet here.
+   There is a security suit lying on the ground.
+   A small pussy cat is wandering about your feet here.
 
 > get flour
 [ Store.                                              Score: 7424  Moves: 98 ]
@@ -638,7 +682,8 @@ You put on the suit.
 The kitchen is simply a white-washed room with a bench nailed to one of the walls, on the bench is a hole into which a basin has been placed, this must be what is being used for a sink, three doors lead off from here, one to the south, one to the west and one to the east.
 
    There is a door to the east of you.
-   A small pussy cat is wandering about your feet here. A large fat chef is making a meal at the bench.
+   A small pussy cat is wandering about your feet here.
+   A large fat chef is making a meal at the bench.
 
 > give flour to chef
 [ Kitchen.                                           Score: 7424  Moves: 102 ]
@@ -659,7 +704,9 @@ You pick up the wine bottle.
 [ Gold Enticed Bedroom.                              Score: 7424  Moves: 105 ]
 This bedroom is heavily decorated with gold and silver trimmings, the one thing which seems to be out of place in this room is the bed in the centre of it. The bed, unlike all the other furniture, is plain and un-decorated. Other than this the room is gorgeous, there is a door to the east and one to the south also.
 
-A small pussy cat is wandering about your feet here. A large mean guard is standing right in front of you, he won't let you pass. There is a princess Lying on the bed.
+   A small pussy cat is wandering about your feet here.
+   A large mean guard is standing right in front of you, he won't let you pass.
+   There is a princess Lying on the bed.
 
 > give bottle to guard
 [ Gold Enticed Bedroom.                              Score: 7424  Moves: 106 ]
@@ -673,7 +720,8 @@ The princess thanks you and gobbles down the cake with great ferocity, in the mi
 [ Bedroom.                                           Score: 7424  Moves: 108 ]
 A large four-postered bed leans against the south-most wall, a large valance bedecks the bed while swaying as you walk past it. AS you sit on the bed you sink down, it is quite exquisite. A bantam cabinet resides beside the bed. A large crystal chandelier hangs from the ceiling, its' splendour is altogether amazing. There are only two doors in this room, one is to the north and the other to the east.
 
-There is an ice block in the corner or the room. A small pussy cat is wandering about your feet here.
+   There is an ice block in the corner or the room.
+   A small pussy cat is wandering about your feet here.
 
 > drop candle
 [ Bedroom.                                           Score: 7993  Moves: 109 ]
@@ -732,7 +780,9 @@ The corridor appears to be getting better lit the further down you travel, when 
 [ Holodeck.                                          Score: 7993  Moves: 118 ]
 You have arrived in s small holodeck, the scene is a French Café, there are numerous people here, all sitting at their tables sipping coffee. They are of course all talking in French, the odd person however is talking in English. There is a large bar directly in front of you. The smell of spring is in the air, flowers are scattered all over the floor, it is a beautiful day outside, the sun is shining with an intense heat, its rays stream through the thin glass in the window.
 
-A small pussy cat is wandering about your feet here. A tall barman is standing behind the bar. There is a strange looking woman sitting at one of the tables.
+   A small pussy cat is wandering about your feet here.
+   A tall barman is standing behind the bar.
+   There is a strange looking woman sitting at one of the tables.
 
 > ask woman about barman
 [ Holodeck.                                          Score: 7993  Moves: 119 ]
@@ -779,7 +829,8 @@ You have arrived at a junction, there are four possibilities which you could tak
 [ Hold.                                              Score: 7993  Moves: 127 ]
 This is the ships hold, it is a large storage hall, food, weapons, machines and all other types of paraphernalia can be found here. In the centre of all of the stock is a pile of boxs, they're shaped like a giant chair structure. Scattered about the floor in front of them are about thirty or so boxs which have been ripped open, their contents spilled out and half opened. The only exit from the dismal place is the door from which you entered, eastwards.
 
-A small pussy cat is wandering about your feet here. A male traveller is sitting on the pile of boxs.
+   A small pussy cat is wandering about your feet here.
+   A male traveller is sitting on the pile of boxs.
 
 > remove card
 [ Hold.                                              Score: 7993  Moves: 128 ]
@@ -799,7 +850,8 @@ You have arrived at a junction, there are four possibilities which you could tak
 [ Control Room.                                      Score: 7993  Moves: 131 ]
 This is the heart of the ship, the control room, all the ships operations are undertaken here, there are panels with flashing lights all around you, even on the roof, no, that's a mistake, those are disco lights. Small green aliens are operating all of the panels, they don't seem to be taking any notice of you, even when you try to communicate to them. Upon closer inspection you see that they can't hear you because they're wearing headphones and are listening to what seems to be Stock Aitken and Waterman's music, it is obvious that someone is trying to brain-wash them. There is one panel which sticks out like a sore thumb (I reason I describe it as sticking out like a sore thumb is because for some reason or another it has a bandage on it.), the control panel.
 
-ON the large panel you can see a large hole. A small pussy cat is wandering about your feet here.
+   ON the large panel you can see a large hole.
+   A small pussy cat is wandering about your feet here.
 
 > open hole
 [ Control Room.                                      Score: 7993  Moves: 132 ]
@@ -968,7 +1020,8 @@ You go into the hole, you slide down a small tunnel for quite some time, you exi
 You are standing outside a large tower, to your west is an open door, it's just sitting there doing nothing. The tower is immensly large.
 
    There is a coin slot beside the door.
-   There is a large door here. A small pussy cat is wandering about your feet here.
+   There is a large door here.
+   A small pussy cat is wandering about your feet here.
 
 > place coin in slot
 [ Outside Tower.                                     Score: 7993  Moves: 160 ]
@@ -983,7 +1036,8 @@ You walk through the door and into a pod.
 
 The small pod has a seat in the centre and a small control panel beside it, the panel flashes wildly with small L.E.D.s. The pod door is to your west, when look through it you see that you can see the space ship and not the forest which you saw before.
 
-On the control panel you can see a blue switch. A small pussy cat is wandering about your feet here.
+   On the control panel you can see a blue switch.
+   A small pussy cat is wandering about your feet here.
 
 > w
 [ Ship Main Deck.                                    Score: 6388  Moves: 163 ]
@@ -1008,7 +1062,8 @@ I hope you like our little teeser!, by the way, each pod is identical."
 [ Pod4.                                              Score: 6388  Moves: 164 ]
 The small pod has a seat in the centre and a small control panel beside it, the panel flashes wildly with small L.E.D.s. The pod door is to your east.
 
-On the control panel you can see a red switch. A small pussy cat is wandering about your feet here.
+   On the control panel you can see a red switch.
+   A small pussy cat is wandering about your feet here.
 
 > flick switch
 You flick the switch, the supports which hold the pod in the ship release, the pod floats free of the ship, in about three hours you arrive on earth, amazingly you arrive just before your mother, isn't that a coincidence, you are saved, you played well.

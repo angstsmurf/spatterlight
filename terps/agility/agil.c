@@ -483,7 +483,16 @@ static void game_end(void)
     writeln("");writeln("");agt_center(0);
   }
   if (deadflag && !endflag) {
-    if (curr_lives>1) { /* Resurrection code */
+    /* The classic runtimes resurrect the player MAX_LIVES times, so
+       MAX_LIVES 1 still gives one second chance (AGT 1.7 EXECSUBS.PA4:
+       Current_Life starts at 1 and Resurrect asks while it is no more
+       than Max_Lives; RUN.PAS skips it only for Max_Lives 0).  AGT 1.35
+       RUN.EXE does this with Magic Mansion.  The Master's Edition counts
+       lives, the last of which is final.  Games of 1.8x never resurrect:
+       finish_read() gives them one life. */
+    int last_life = (aver<=AGTCLASS && !(aver>=AGT18 && aver<=AGT18MAX))
+      ? 0 : 1;
+    if (curr_lives>last_life) { /* Resurrection code */
       if (curr_lives==max_lives)
 	gen_sysmsg(151,"Hmmm.... so $you$'ve gotten $your$self killed. "
 		"Would you like me to try a resurrection?",MSG_MAIN,NULL);
@@ -505,7 +514,7 @@ static void game_end(void)
 	return; 
       } else writeln(dutch_agt ? "Zoals je wilt..." : "As you wish...");
     }
-    else if (max_lives>1) 
+    else if (max_lives>last_life) 
       gen_sysmsg(153,"$You$'ve used up all of $your$ lives.",MSG_MAIN,NULL);
   }
   writeln("");

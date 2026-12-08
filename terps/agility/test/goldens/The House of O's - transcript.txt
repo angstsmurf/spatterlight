@@ -1,0 +1,1454 @@
+
+Loading game...
+
+                                     
+                             THE HOUSE OF O'S        
+                            Written by Wally O.      
+                                and Pete             
+                                     
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+                       WELCOME TO THE HOUSE OF O'S!
+
+You are standing at the entrance to an nondescript tract house in suburban Mosquito Heights, New Jersey.  Heaven knows why you're here or what lies in store.  Perhaps a simple adventure game is all that it takes to satisfy your feeble mind.  Besides, you already rotated your sock drawer.  This could to be better than watching yet another re-run of "Cucumbers From Hell", even if it is X-Rated.
+
+    You sort of know why you're here.  Along with your part-time jobs as a
+ mechanic at a local candy factory (tightening nuts on the peanut brittle) and
+ a test pilot for model airplanes; you are struggling to develop your own
+ private detective agency.  A call from the lady of this house provided your
+ first job in this field.  It seems that you have a missing persons case.  The
+ woman was distraught over her husband's disappearance a day and a half ago.
+ Your job, should you choose to take it, is to locate the missing Mr. O.  This
+ should be easy and a real opportunity to prove your skills as a sleuth.
+ Success here should assure a string of new clients as your fame spreads.
+             This tape will self destruct in five minutes.
+          --- HIT ANY KEY ---
+
+o
+
+[ Porch                                                   Score: 0  Moves: 0 ]
+This is a cement porch ouside the house.  There are four white columns along the front. The exterior is made of multicolored bricks. An iron railing along the wall leads down the steps.  The entrance is north.
+
+   There is a black mailbox on the front wall.
+   There is a white paneled door here.
+   There is a white glider here.
+
+> open mailbox
+[ Porch                                                   Score: 0  Moves: 1 ]
+You have opened the mailbox.
+Inside, you see the following:
+   There is a silver key here.
+
+> get key
+[ Porch                                                   Score: 5  Moves: 2 ]
+You pick up the silver key.
+
+> unlock door with key
+[ Porch                                                  Score: 10  Moves: 3 ]
+You unlock the door with the key.
+
+> open door
+[ Porch                                                  Score: 10  Moves: 4 ]
+You have opened the door.
+
+> n
+[ Foyer                                                  Score: 10  Moves: 5 ]
+  The entry foyer floor is covered with fake slate tiles.  There is an ornate
+chandelier hanging from above.  None of the lights in this house seem to have
+obvious switches.  Stairs lead up and down.
+   There is a white paneled door here.
+   On the wall is a fancy mirror.
+   There is a clothes hook firmly attached to the wall.
+   A middle-aged woman (Mrs. O) is here.
+
+> remove shoes
+[ Foyer                                                  Score: 15  Moves: 6 ]
+Very thoughtful of you. Your muddy shoes would have tracked up the house.
+
+> d
+[ Lower Hallway                                          Score: 15  Moves: 7 ]
+This is the lower hallway. Exits go in almost all directions. You can go up to the foyer. West leads to a rather large room, and a smaller room lies to the north. The hall continues east.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ East End of Lower Hall                                 Score: 15  Moves: 8 ]
+This is the eastern part of the lower hallway. Exits are east and west and there are rooms to the north and south.
+
+   There is a wooden door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> open door
+[ East End of Lower Hall                                 Score: 15  Moves: 9 ]
+You have opened the door.
+
+> n
+[ Downstairs Bathroom                                   Score: 15  Moves: 10 ]
+Sallie Ann's bathroom doubles as the nearest bathroom for those who can't hold it until they get upstairs. This bath has a pink color scheme. The sink is covered with cosmetics, but otherwise neat. The shower is north. There are exits to the west and south.
+
+   There's a pink toilet here, for obvious reasons.
+   There is a mirrored medicine cabinet on the east wall.
+   There is a wooden door here.
+
+> open cabinet
+[ Downstairs Bathroom                                   Score: 15  Moves: 11 ]
+You have opened the cabinet.
+Inside, you see the following:
+   There are some fluffy cottonballs here.
+
+> get cottonballs
+[ Downstairs Bathroom                                   Score: 20  Moves: 12 ]
+You pick up the fluffy cottonballs.
+
+> w
+[ SallieAnn's Bedroom                                   Score: 20  Moves: 13 ]
+These are Sallie Ann's sleeping quarters. Several plants line the sill near the window. There is a wrought iron bed against the southern wall. Shelves are filled with stuffed animals and trinkets. Exits are to the south and east.
+
+   There is a stereo rack unit blaring music here.
+   There is a brass bed against the wall.
+   A teenaged girl (SallieAnn) is here.
+
+> look under bed
+[ SallieAnn's Bedroom                                   Score: 20  Moves: 14 ]
+You can see a pair of field glasses under the bed amid the usual dust.
+
+> get glasses
+[ SallieAnn's Bedroom                                   Score: 20  Moves: 15 ]
+You pick up the field glasses.
+
+> put cottonballs in mouth
+[ Lower Hallway                                         Score: 30  Moves: 16 ]
+You'd like to PUT the COTTONBALLS IN the MOUTH? Tell you what we'll do.  The girl puts up a struggle, but you stuff the cottonballs in her mouth. It's quiet at last! SallieAnn is so upset that she kicks you out of the room and locks the doors, mumbling "..and STAY OUT!"
+
+This is the lower hallway. Exits go in almost all directions. You can go up to the foyer. West leads to a rather large room, and a smaller room lies to the north. The hall continues east.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Family Room                                           Score: 30  Moves: 17 ]
+This is apparently the most utilized room in the house. There is a handsome hearth lining the west wall. Comfortable couches, chairs, a TV, and wine rack probably account for its popularity. The absence of the pool table Mr. O wanted here, tells you who's boss in this house! Exits lead north and east.
+
+   There is a bronze bust here. ( on the wall unit )
+   There is a phone book here. ( on the end table )
+   There is a wall phone here (firmly attached to the wall of course).
+   A middle-aged woman (Mrs. O) is here.
+
+> get book
+[ Family Room                                           Score: 30  Moves: 18 ]
+You pick up the phone book.
+
+> e
+[ Lower Hallway                                         Score: 30  Moves: 19 ]
+This is the lower hallway. Exits go in almost all directions. You can go up to the foyer. West leads to a rather large room, and a smaller room lies to the north. The hall continues east.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> u
+[ Foyer                                                 Score: 30  Moves: 20 ]
+  The entry foyer floor is covered with fake slate tiles.  There is an ornate
+chandelier hanging from above.  None of the lights in this house seem to have
+obvious switches.  Stairs lead up and down.
+   There is a white paneled door here.
+   There is a pair of cruddy shoes here.
+   On the wall is a fancy mirror.
+   There is a clothes hook firmly attached to the wall.
+   A middle-aged woman (Mrs. O) is here.
+
+> put glasses on hook
+[ Foyer                                                 Score: 30  Moves: 21 ]
+You place the glasses on the hook.
+
+> u
+[ Upper Hallway                                         Score: 30  Moves: 22 ]
+This is is the top of the half flight of stairs.  The stairs lead down to the foyer.  Rooms lie north and west and a long hall is off to the east.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Middle of Hall                                        Score: 30  Moves: 23 ]
+  The halfway point of this hallway has a room to the south and doors to the
+north and southeast. The hall continues to the east and to the west.
+   There is a closet door here.
+   There is a bathroom door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Computer Room                                         Score: 30  Moves: 24 ]
+This room is apparently a compromise between a guest's quarters and a makeshift office. The sole exit is to the north.
+
+   There is a milk crate here.
+      There is a sleek, black bowling ball here. (in the crate)
+   There is an obsolete computer on the desk.
+   A middle-aged woman (Mrs. O) is here.
+
+> get ball
+[ Computer Room                                         Score: 30  Moves: 25 ]
+You pick up the bowling ball.
+
+> n
+[ Middle of Hall                                        Score: 30  Moves: 26 ]
+  The halfway point of this hallway has a room to the south and doors to the
+north and southeast. The hall continues to the east and to the west.
+   There is a closet door here.
+   There is a bathroom door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> open closet door
+[ Middle of Hall                                        Score: 30  Moves: 27 ]
+You have opened the door.
+
+> se
+[ Linen Closet                                          Score: 30  Moves: 28 ]
+This appears to be a linen closet.  The shelves are packed with sheets, pillow cases, towels, etc. It is rather spacious for a closet, but you feel a bit claustrophobic.
+
+   There is a closet door here.
+   There is a laundry chute on the closet wall.
+
+> open chute
+[ Linen Closet                                          Score: 30  Moves: 29 ]
+You have opened the chute.
+
+> put ball in chute
+[ Linen Closet                                          Score: 40  Moves: 30 ]
+You put the BALL in the chute. After a while you hear a loud Thud!
+
+> nw
+[ Middle of Hall                                        Score: 40  Moves: 31 ]
+  The halfway point of this hallway has a room to the south and doors to the
+north and southeast. The hall continues to the east and to the west.
+   There is a closet door here.
+   There is a bathroom door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Computer Room                                         Score: 40  Moves: 32 ]
+This room is apparently a compromise between a guest's quarters and a makeshift office. The sole exit is to the north.
+
+   There is a milk crate here.
+   There is an obsolete computer on the desk.
+   A middle-aged woman (Mrs. O) is here.
+
+> get crate
+[ Computer Room                                         Score: 40  Moves: 33 ]
+You pick up the milk crate.
+
+> n
+[ Middle of Hall                                        Score: 40  Moves: 34 ]
+  The halfway point of this hallway has a room to the south and doors to the
+north and southeast. The hall continues to the east and to the west.
+   There is a closet door here.
+   There is a bathroom door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Upper Hallway                                         Score: 40  Moves: 35 ]
+This is is the top of the half flight of stairs.  The stairs lead down to the foyer.  Rooms lie north and west and a long hall is off to the east.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ Kitchen Nook                                          Score: 40  Moves: 36 ]
+This is the eating area of the kitchen. The walls are decorated with various knickknacks. An imitation colonial lamp hangs from fake beams. A sliding door is off to the north. Another room is west and the upper hall is south.
+
+   There is a tall wicker basket in the corner.
+   There is a rusty machete here. ( hanging on the wall )
+   There is a sliding door leading north.
+   A pine table is in the center of the room.
+   There is a decorative candle here. ( on the table )
+   A middle-aged woman (Mrs. O) is here.
+   There is a black dog here.  He says his name is Nicky.
+
+> open basket
+[ Kitchen Nook                                          Score: 40  Moves: 37 ]
+You have opened the basket.
+Inside, you see the following:
+   There is a large dog biscuit here.
+
+> get biscuit
+[ Kitchen Nook                                          Score: 45  Moves: 38 ]
+You pick up the doggy biscuit.
+
+> give biscuit to dog
+[ Kitchen Nook                                          Score: 50  Moves: 39 ]
+You GIVE the biscuit to Nicky.  He hesitates, but finally chomps the biscuit and heads off for parts unknown. Whew!
+
+> drop crate
+[ Kitchen Nook                                          Score: 50  Moves: 40 ]
+You drop the crate.
+
+> drop book
+[ Kitchen Nook                                          Score: 50  Moves: 41 ]
+You drop the book.
+
+> get machete
+[ Kitchen Nook                                          Score: 50  Moves: 42 ]
+You pick up the rusty machete.
+
+> get candle
+[ Kitchen Nook                                          Score: 50  Moves: 43 ]
+You pick up the decorative candle.
+
+> pry door with machete
+[ Kitchen Nook                                          Score: 65  Moves: 44 ]
+You pry the sliding door open with the machete. Now you have the opposite problem; the door appears to be stuck in the open position.
+
+> n
+[ West end of Deck                                      Score: 65  Moves: 45 ]
+This is the west end of a long redwood deck overlooking the back yard. A sliding door leads south and the deck continues to the east.
+
+   There is a gas barbecue grille firmly fastened to the deck.
+   The sliding door leading south is jammed open.
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ East End of Deck                                      Score: 65  Moves: 46 ]
+This is the east end of the deck.  From here you can see the east lawn below. The deck continues to the west. There is a sliding door to the south.
+
+   There is some redwood lawn furniture here.
+   There is a glass door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> examine furniture
+[ East End of Deck                                      Score: 65  Moves: 47 ]
+You find a single ordinary match under the furniture. This furniture has definitely seen better days.
+
+> get match
+[ East End of Deck                                      Score: 65  Moves: 48 ]
+You pick up the ordinary match.
+
+> light match
+[ East End of Deck                                      Score: 65  Moves: 49 ]
+You strike the match off your upper incisors. It sparkles then comes to life. The match is now lit.
+
+> light candle
+[ East End of Deck                                      Score: 75  Moves: 50 ]
+You successfully light the candle with the match. Just in time, too! Your match just dwindled down to nothing. The candle is now lit.
+
+> drop machete
+[ East End of Deck                                      Score: 75  Moves: 51 ]
+You drop the machete.
+
+> w
+[ West end of Deck                                      Score: 75  Moves: 52 ]
+This is the west end of a long redwood deck overlooking the back yard. A sliding door leads south and the deck continues to the east.
+
+   There is a gas barbecue grille firmly fastened to the deck.
+   The sliding door leading south is jammed open.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Kitchen Nook                                          Score: 75  Moves: 53 ]
+This is the eating area of the kitchen. The walls are decorated with various knickknacks. An imitation colonial lamp hangs from fake beams. A sliding door is off to the north. Another room is west and the upper hall is south.
+
+   There is a tall wicker basket in the corner.
+   There is a sliding door leading north.
+   A pine table is in the center of the room.
+   There is a milk crate here.
+   There is a phone book here.
+   A middle-aged woman (Mrs. O) is here.
+
+> get crate
+[ Kitchen Nook                                          Score: 75  Moves: 54 ]
+You pick up the milk crate.
+
+> get book
+[ Kitchen Nook                                          Score: 75  Moves: 55 ]
+You pick up the phone book.
+
+> w
+[ Kitchen                                               Score: 75  Moves: 56 ]
+The kitchen has the usual appliances. It is tidy except for cat food on the floor. Gourmet meals are microwaved here. There are rooms to the west and east.
+
+   There is a refrigerator against the south wall.
+   There is a cabinet over the stove.
+   There is a snack cake here. ( on the refrigerator )
+   A middle-aged woman (Mrs. O) is here.
+   There is a brown dog here. She goes by the name Ginger.
+
+> drop crate
+[ Kitchen                                               Score: 75  Moves: 57 ]
+You drop the crate.
+
+> open refrigerator
+[ Kitchen                                               Score: 75  Moves: 58 ]
+You have opened the refrigerator.
+Inside, you see the following:
+   There is an water jug at this location.
+      There is some ice water here. (in the jug)
+
+> get jug
+[ Kitchen                                               Score: 80  Moves: 59 ]
+You pick up the water jug.
+
+> w
+[ Dining Room                                           Score: 80  Moves: 60 ]
+  The dining room though it is rarely used for dining.  Plants line the north
+wall.  An antique commode (for the uninformed - a chest for holding a "potty"
+stands against the west wall. You can go east or south from here.
+   There are many plants under the window.
+   There is a snack tray here. ( on the commode )
+   A middle-aged woman (Mrs. O) is here.
+
+> get tray
+[ Dining Room                                           Score: 80  Moves: 61 ]
+You pick up the snack tray.
+
+> e
+[ Kitchen                                               Score: 80  Moves: 62 ]
+The kitchen has the usual appliances. It is tidy except for cat food on the floor. Gourmet meals are microwaved here. There are rooms to the west and east.
+
+   There is a refrigerator against the south wall.
+   There is a milk crate here.
+   There is a cabinet over the stove.
+   There is a snack cake here. ( on the refrigerator )
+   A middle-aged woman (Mrs. O) is here.
+   There is a brown dog here. She goes by the name Ginger.
+
+> put tray on crate
+[ Kitchen                                               Score: 80  Moves: 63 ]
+You place the tray on the crate.
+
+> put book on tray
+[ Kitchen                                               Score: 80  Moves: 64 ]
+You place the book on the tray.
+
+> stand on crate
+[ Kitchen                                               Score: 80  Moves: 65 ]
+Shakily you climb onto the CRATE. It was clever of you to stack the crate, tray, and the book. Ah! You can finally reach the cabinet.
+
+> open cabinet
+[ Kitchen                                               Score: 80  Moves: 66 ]
+You have opened the cabinet.
+Inside, you see the following:
+   There is a small pill here.
+
+> get small pill
+[ Kitchen                                              Score: 100  Moves: 67 ]
+You pick up the small pill.
+
+> eat small pill
+[ Kitchen                                              Score: 110  Moves: 68 ]
+Ahh - just what the doctor ordered. The pill was a VITAMIN! You feel great now.
+
+> w
+[ Dining Room                                          Score: 110  Moves: 69 ]
+You climb off the pile of household implements and continue with your task.
+
+  The dining room though it is rarely used for dining.  Plants line the north
+wall.  An antique commode (for the uninformed - a chest for holding a "potty"
+stands against the west wall. You can go east or south from here.
+   There are many plants under the window.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Living Room                                          Score: 110  Moves: 70 ]
+The living room is decorated in fine furniture. This is Mrs. O's pride and joy. A wicker chair and an upholstered chair look like they're not meant for sitting. A sketch of a nude woman adorns the southwest corner (a younger Mrs. O?). You can imagine it being cordoned off with velvet ropes like a museum display. There are exits north and east of here. There is a mirror over the sofa.
+
+   There is a strange picture on the west wall.
+   There is an overstuffed sofa here.
+   A middle-aged woman (Mrs. O) is here.
+   There is an orange cat here.
+
+> look behind picture
+[ Living Room                                          Score: 110  Moves: 71 ]
+You spot a safe "cleverly" concealed behind the picture.
+
+> turn dial to 987
+[ Living Room                                          Score: 110  Moves: 72 ]
+You set the dial to 987 and hear the tumbler fall. Eureka!
+
+> turn dial to 12
+[ Living Room                                          Score: 110  Moves: 73 ]
+You set the dial to 12 and hear the tumbler fall. Eureka!
+
+> turn dial to 6543
+[ Living Room                                          Score: 125  Moves: 74 ]
+You set the dial to 6543. Success - The safe pops open!
+
+> get bottle
+[ Living Room                                          Score: 125  Moves: 75 ]
+You pick up the brown bottle.
+
+> e
+[ Upper Hallway                                        Score: 125  Moves: 76 ]
+This is is the top of the half flight of stairs.  The stairs lead down to the foyer.  Rooms lie north and west and a long hall is off to the east.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Middle of Hall                                       Score: 125  Moves: 77 ]
+  The halfway point of this hallway has a room to the south and doors to the
+north and southeast. The hall continues to the east and to the west.
+   There is a closet door here.
+   There is a bathroom door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> open bathroom door
+[ Middle of Hall                                       Score: 125  Moves: 78 ]
+You have opened the door.
+
+> n
+[ Upstairs Bathroom                                    Score: 125  Moves: 79 ]
+The upstairs bathroom. It is done in a blue motif (a fancy word for bathroom decor). There are some sinks and the usual accessories. The tub is to the east, and you can exit this room to the south.
+
+   There is a bathroom scale here. ( on the floor )
+   There is a toilet here, of course.
+   There is a mirrored medicine cabinet on the west wall.
+   There is a bathroom door here.
+
+> open cabinet
+[ Upstairs Bathroom                                    Score: 125  Moves: 80 ]
+You have opened the cabinet.
+Inside, you see the following:
+   There  is a large pill here.
+
+> get large pill
+[ Upstairs Bathroom                                    Score: 130  Moves: 81 ]
+You grab the pill. Maybe it is a vitamin, this game playing is tiring.
+
+> s
+[ Middle of Hall                                       Score: 130  Moves: 82 ]
+  The halfway point of this hallway has a room to the south and doors to the
+north and southeast. The hall continues to the east and to the west.
+   There is a closet door here.
+   There is a bathroom door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ East End of Hall                                     Score: 130  Moves: 83 ]
+This is the east end of the hall. Rooms lies to the south and to the east. The hall continues to the west.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Guest Bedroom                                        Score: 130  Moves: 84 ]
+The guest bedroom. It is in a state of semi-overhaul.  The walls are stripped of paper and half paneled. The only exit is north.
+
+   There is a vacuum cleaner here. ( against the wall )
+   A middle-aged woman (Mrs. O) is here.
+
+> examine vacuum
+[ Guest Bedroom                                        Score: 130  Moves: 85 ]
+You get distracted as a white cat joins you and rubs against your leg.
+
+> pour water on cat
+[ Guest Bedroom                                        Score: 140  Moves: 86 ]
+You pour the ice water on the white cat, drenching his fur.  That should take care of that infernal shedding.  Felix looks more like a wet rat now. He is so insulted that he sulks off to brood.
+
+> get vacuum
+[ Guest Bedroom                                        Score: 140  Moves: 87 ]
+You pick up the vacuum cleaner.
+
+> n
+[ East End of Hall                                     Score: 140  Moves: 88 ]
+This is the east end of the hall. Rooms lies to the south and to the east. The hall continues to the west.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Master Bedroom                                       Score: 140  Moves: 89 ]
+The king-size bed in this master bedroom takes up most of the room. Closets line the west wall and a chest of drawers stands on the south wall. There is a door to the north and exits to the west and northwest. There is a mirror on the dresser.
+
+   There is a glass door here.
+   There is a scribbled note here. ( on the mirror )
+   There is a wallpapered door connecting the master bath and bedroom.
+   A middle-aged woman (Mrs. O) is here.
+   There is a black cat here.
+
+> get note
+[ Master Bedroom                                       Score: 140  Moves: 90 ]
+You pick up the scribbled note.
+
+> open wallpapered door
+[ Master Bedroom                                       Score: 140  Moves: 91 ]
+You have opened the door.
+
+> nw
+[ Master Bath                                          Score: 140  Moves: 92 ]
+  The master bath (for "masterbathers") is decorated in shades of yellow. It
+boasts the usual amenities. A glass shower stall lies to the west. The master
+bedroom is southeast.
+   There is a toilet here, of course. There's some writing on it.
+   There is a wallpapered door connecting the master bath and bedroom.
+
+> open toilet
+[ Master Bath                                          Score: 140  Moves: 93 ]
+You have opened the toilet.
+
+> put note in toilet
+[ Master Bath                                          Score: 140  Moves: 94 ]
+You place the note in the toilet.
+
+> flush toilet
+[ Master Bath                                          Score: 150  Moves: 95 ]
+You flush the toilet and hear gallons of precious water (plus whatever else was in the toilet) sent miles away.
+
+> se
+[ Master Bedroom                                       Score: 150  Moves: 96 ]
+The king-size bed in this master bedroom takes up most of the room. Closets line the west wall and a chest of drawers stands on the south wall. There is a door to the north and exits to the west and northwest. There is a mirror on the dresser.
+
+   There is a glass door here.
+   There is a wallpapered door connecting the master bath and bedroom.
+   A middle-aged woman (Mrs. O) is here.
+   There is a black cat here.
+
+> w
+[ East End of Hall                                     Score: 150  Moves: 97 ]
+This is the east end of the hall. Rooms lies to the south and to the east. The hall continues to the west.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Middle of Hall                                       Score: 150  Moves: 98 ]
+  The halfway point of this hallway has a room to the south and doors to the
+north and southeast. The hall continues to the east and to the west.
+   There is a closet door here.
+   There is a bathroom door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> se
+[ Linen Closet                                         Score: 150  Moves: 99 ]
+This appears to be a linen closet.  The shelves are packed with sheets, pillow cases, towels, etc. It is rather spacious for a closet, but you feel a bit claustrophobic.
+
+   There is a closet door here.
+   There is a laundry chute on the closet wall.
+
+> put vacuum in chute
+[ Linen Closet                                        Score: 150  Moves: 100 ]
+You put the VACUUM in the chute. After a while you hear a loud Thud!
+
+> put candle in chute
+[ Linen Closet                                        Score: 150  Moves: 101 ]
+You put the CANDLE in the chute. After a while you hear a loud Thud!
+
+> enter chute
+[ Laundry Room                                        Score: 155  Moves: 102 ]
+You slide down the laundry chute - just like the playground.
+
+The laundry room doubles as a storage room and even has a chest freezer, but the ironing board is conspicuously out of sight. Ginger claims this as her bedroom. The only exit is north.
+
+   Ginger's food bowl is on the floor. There is some dog food in it.
+   There is a Sears electric dryer here.
+   There is a washing machine here
+   There is a decorative candle here. (Providing light)
+   There is a vacuum cleaner here.
+   There is a bulky blanket here.
+   There is a sleek, black bowling ball here.
+   There is a water pipe connecting the water supply to the washer.
+   There is an opening in the wall that looks like a laundry chute.
+   There is a brown dog here. She goes by the name Ginger.
+
+> put large pill in bowl
+[ Laundry Room                                        Score: 165  Moves: 103 ]
+That's close enough, I guess. When Ginger looks away, you quickly drop the pill into her food bowl. As she returns to eating her food, she begins to sway back and forth. She's so disoriented as she staggers out of the room that she walks right into the wall. The pill must have been some kind of tranquilizer!
+
+> get candle
+[ Laundry Room                                        Score: 165  Moves: 104 ]
+You pick up the decorative candle.
+
+> n
+[ East End of Lower Hall                              Score: 165  Moves: 105 ]
+This is the eastern part of the lower hallway. Exits are east and west and there are rooms to the north and south.
+
+   There is a wooden door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Garage                                              Score: 165  Moves: 106 ]
+This was supposed to be the garage, but it hasn't held a car for years. It serves as a workroom and general junk storage area. Who knows what goodies might be here?  You guessed it, this is the required maze part of the game. You could be lost in here forever.  Then again, you might find something you need.  The entrance to the house is to the west.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Garage                                              Score: 165  Moves: 107 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Garage                                              Score: 165  Moves: 108 ]
+This area of the garage is a second kitchen, used when the O's were into
+canning and preserving vegetables from their garden  - a throwback to their
+days on the farm.  It has most of the amenities - a stove, sink, and cabinets.
+   There is a makeshift drawer in this garage "kitchenette".
+   A middle-aged woman (Mrs. O) is here.
+
+> open drawer
+[ Garage                                              Score: 165  Moves: 109 ]
+You have opened the drawer.
+Inside, you see the following:
+   There is a can of spray paint here.
+
+> get paint
+[ Garage                                              Score: 170  Moves: 110 ]
+You pick up the spray paint.
+
+> e
+[ Garage                                              Score: 170  Moves: 111 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ Garage                                              Score: 170  Moves: 112 ]
+This was supposed to be the garage, but it hasn't held a car for years. It serves as a workroom and general junk storage area. Who knows what goodies might be here?  You guessed it, this is the required maze part of the game. You could be lost in here forever.  Then again, you might find something you need.  The entrance to the house is to the west.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Garage                                              Score: 170  Moves: 113 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> se
+[ Garage                                              Score: 170  Moves: 114 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Garage                                              Score: 170  Moves: 115 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Garage                                              Score: 170  Moves: 116 ]
+This is a dead end.
+   There is a pair of cheap pliers here.
+   A middle-aged woman (Mrs. O) is here.
+
+> get pliers
+[ Garage                                              Score: 170  Moves: 117 ]
+You pick up the cheap pliers.
+
+> e
+[ Garage                                              Score: 170  Moves: 118 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ Garage                                              Score: 170  Moves: 119 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ Garage                                              Score: 170  Moves: 120 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> ne
+[ Garage                                              Score: 170  Moves: 121 ]
+The clutter here is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Garage                                              Score: 170  Moves: 122 ]
+The clutter here is undescribable.
+   There is a length of nylon rope here.
+   A middle-aged woman (Mrs. O) is here.
+
+> get rope
+[ Garage                                              Score: 170  Moves: 123 ]
+You pick up the nylon rope.
+
+> n
+[ Garage                                              Score: 170  Moves: 124 ]
+The clutter here is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> sw
+[ Garage                                              Score: 170  Moves: 125 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Garage                                              Score: 170  Moves: 126 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ Garage                                              Score: 170  Moves: 127 ]
+The clutter here is undescribable.
+   There is a work bench against the wall.
+   There is a staple gun present. ( on the work bench )
+   A middle-aged woman (Mrs. O) is here.
+
+> get gun
+[ Garage                                              Score: 170  Moves: 128 ]
+You pick up the staple gun.
+
+> e
+[ Garage                                              Score: 170  Moves: 129 ]
+The clutter here is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ Garage                                              Score: 170  Moves: 130 ]
+The clutter here is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Garage                                              Score: 170  Moves: 131 ]
+This small closet is crammed with more stuff than seems humanly possible.  But
+judging from the rest of the garage, you'd believe anything.
+   The closet has a shelf made of pressed wood.
+   A middle-aged woman (Mrs. O) is here.
+
+> examine shelf
+[ Garage                                              Score: 170  Moves: 132 ]
+There are some staples on the shelf.
+The closet shelf is made of pressed wood. It is supported by cheap metal brackets.  It holds everything from ski boots to bug zappers.
+
+> get staples
+[ Garage                                              Score: 175  Moves: 133 ]
+You pick up the sharp staples.
+
+> load gun
+[ Garage                                              Score: 175  Moves: 134 ]
+You put the staples in the staple gun.
+
+> w
+[ Garage                                              Score: 175  Moves: 135 ]
+The clutter here is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Garage                                              Score: 175  Moves: 136 ]
+The clutter here is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Garage                                              Score: 175  Moves: 137 ]
+The clutter here is undescribable.
+   There is a work bench against the wall.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Garage                                              Score: 175  Moves: 138 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Garage                                              Score: 175  Moves: 139 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Garage                                              Score: 175  Moves: 140 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> nw
+[ Garage                                              Score: 175  Moves: 141 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Garage                                              Score: 175  Moves: 142 ]
+This was supposed to be the garage, but it hasn't held a car for years. It serves as a workroom and general junk storage area. Who knows what goodies might be here?  You guessed it, this is the required maze part of the game. You could be lost in here forever.  Then again, you might find something you need.  The entrance to the house is to the west.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ East End of Lower Hall                              Score: 175  Moves: 143 ]
+This is the eastern part of the lower hallway. Exits are east and west and there are rooms to the north and south.
+
+   There is a wooden door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> drop rope
+[ East End of Lower Hall                              Score: 175  Moves: 144 ]
+You drop the rope.
+
+> drop gun
+[ East End of Lower Hall                              Score: 175  Moves: 145 ]
+You drop the gun.
+
+> w
+[ Lower Hallway                                       Score: 175  Moves: 146 ]
+This is the lower hallway. Exits go in almost all directions. You can go up to the foyer. West leads to a rather large room, and a smaller room lies to the north. The hall continues east.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Family Room                                         Score: 175  Moves: 147 ]
+This is apparently the most utilized room in the house. There is a handsome hearth lining the west wall. Comfortable couches, chairs, a TV, and wine rack probably account for its popularity. The absence of the pool table Mr. O wanted here, tells you who's boss in this house! Exits lead north and east.
+
+   There is a bronze bust here. ( on the wall unit )
+   There is a wall phone here (firmly attached to the wall of course).
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ Brick Patio                                         Score: 175  Moves: 148 ]
+This patio of brick and railroad ties was constructed by Mr. O some years ago and (like most of his projects) not maintained since.  Patio furniture and a gas grill are the required accessories.  You can see a vegetable garden to the northeast. A pile of scrap lies east and a room is to the south.
+
+   There is a wire fence surrounding the garden.
+   There is a rusted nail here.
+   There is a polluted fountain in the corner.
+   A middle-aged woman (Mrs. O) is here.
+
+> remove nail with pliers
+[ Brick Patio                                         Score: 185  Moves: 149 ]
+You pull as hard as you can, but to no avail. With one last burst of strength, the rusted nail pops out and frees the fence from its bindings.
+
+> ne
+[ Vegetable Garden                                    Score: 185  Moves: 150 ]
+Having succeeded in conquering the fence, you carefully step over it.
+
+The soil in Mrs. O's vegetable garden looks freshly tilled and a bit soggy (could she have buried a body here?). Most of the vegetables have already been harvested, so the garden is somewhat barren now. An open gateway lies to the east and the opening in the fence (which you have created) is southwest of here.
+
+   There is a wilted carrot
+   There is a huge watermelon here.
+
+> get carrot
+[ Vegetable Garden                                    Score: 185  Moves: 151 ]
+You pick up the wilted carrot.
+
+> e
+[ Flower Garden                                       Score: 185  Moves: 152 ]
+What a "charming" little flower garden! There are neatly maintained flowers of many varieties and colors waving in the breeze.  Other areas of the back yard lie west and the East Lawn is east of here, of course.
+
+   There is a piece of scrap lumber here.
+   There is an unusually large bumblebee buzzing about the flowers.
+
+> press nozzle
+[ Flower Garden                                       Score: 195  Moves: 153 ]
+The can emits a fine mist of black paint. The tacky paint rapidly envelopes the bumblebee and it falls helplessly to the ground. Guess it couldn't handle the extra weight (aeronautics experts claim bumblebees really shouldn't be able to fly anyway).
+
+> get lumber
+[ Flower Garden                                       Score: 195  Moves: 154 ]
+You pick up the scrap lumber.
+
+> w
+[ Vegetable Garden                                    Score: 195  Moves: 155 ]
+The soil in Mrs. O's vegetable garden looks freshly tilled and a bit soggy (could she have buried a body here?). Most of the vegetables have already been harvested, so the garden is somewhat barren now. An open gateway lies to the east and the opening in the fence (which you have created) is southwest of here.
+
+   There is a huge watermelon here.
+
+> sw
+[ Brick Patio                                         Score: 195  Moves: 156 ]
+Oops, your clothes get snagged on the wire fence and you fall in the mud. Your suit gets filthy as you slip and slide. Is this what mud wrestling is about?
+
+This patio of brick and railroad ties was constructed by Mr. O some years ago and (like most of his projects) not maintained since.  Patio furniture and a gas grill are the required accessories.  You can see a vegetable garden to the northeast. A pile of scrap lies east and a room is to the south.
+
+   There is a wire fence surrounding the garden.
+   There is a rusted nail here.
+   There is a polluted fountain in the corner.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Family Room                                         Score: 195  Moves: 157 ]
+This is apparently the most utilized room in the house. There is a handsome hearth lining the west wall. Comfortable couches, chairs, a TV, and wine rack probably account for its popularity. The absence of the pool table Mr. O wanted here, tells you who's boss in this house! Exits lead north and east.
+
+   There is a bronze bust here. ( on the wall unit )
+   There is a wall phone here (firmly attached to the wall of course).
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Lower Hallway                                       Score: 195  Moves: 158 ]
+This is the lower hallway. Exits go in almost all directions. You can go up to the foyer. West leads to a rather large room, and a smaller room lies to the north. The hall continues east.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ East End of Lower Hall                              Score: 195  Moves: 159 ]
+This is the eastern part of the lower hallway. Exits are east and west and there are rooms to the north and south.
+
+   There is a length of nylon rope here.
+   There is a staple gun present.
+      Some sharp staples are here. (in the gun)
+   There is a wooden door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Laundry Room                                        Score: 195  Moves: 160 ]
+The laundry room doubles as a storage room and even has a chest freezer, but the ironing board is conspicuously out of sight. Ginger claims this as her bedroom. The only exit is north.
+
+   Ginger's empty bowl is here.
+   There is a Sears electric dryer here.
+   There is a washing machine here
+   There is a vacuum cleaner here.
+   There is a bulky blanket here.
+   There is a sleek, black bowling ball here.
+   There is a water pipe connecting the water supply to the washer.
+   There is an opening in the wall that looks like a laundry chute.
+
+> put carrot in pipe
+[ Laundry Room                                        Score: 195  Moves: 161 ]
+The tapered carrot makes a perfect plug!  You wedge it into the hole in the pipe and stop the gushing water.  How clever to cheat the plumber!
+
+> remove jumpsuit
+[ Laundry Room                                        Score: 195  Moves: 162 ]
+You take off the jumpsuit.
+
+> get jumpsuit
+[ Laundry Room                                        Score: 195  Moves: 163 ]
+You pick up the muddy jumpsuit.
+
+> open washer
+[ Laundry Room                                        Score: 195  Moves: 164 ]
+You have opened the washer.
+
+> put jumpsuit in washer
+[ Laundry Room                                        Score: 195  Moves: 165 ]
+You place the jumpsuit in the washer.
+
+> close washer
+[ Laundry Room                                        Score: 195  Moves: 166 ]
+You have closed the washer.
+
+> turn washer
+[ Laundry Room                                        Score: 195  Moves: 167 ]
+The WASHING WASHER kicks into action..........
+After what seems like an eternity, it finally comes to a clunking halt.
+
+> open washer
+[ Laundry Room                                        Score: 195  Moves: 168 ]
+You have opened the washer.
+Inside, you see the following:
+   There is a wet jumpsuit here.
+
+> get jumpsuit
+[ Laundry Room                                        Score: 195  Moves: 169 ]
+You pick up the wet jumpsuit.
+
+> open dryer
+[ Laundry Room                                        Score: 195  Moves: 170 ]
+You have opened the dryer.
+
+> put jumpsuit in dryer
+[ Laundry Room                                        Score: 195  Moves: 171 ]
+You place the jumpsuit in the dryer.
+
+> close dryer
+[ Laundry Room                                        Score: 195  Moves: 172 ]
+You have closed the dryer.
+
+> turn dryer
+[ Laundry Room                                        Score: 210  Moves: 173 ]
+The ELECTRIC DRYER kicks into action..........
+After what seems like an eternity, it finally comes to a clunking halt.
+
+> open dryer
+[ Laundry Room                                        Score: 210  Moves: 174 ]
+You have opened the dryer.
+Inside, you see the following:
+   There is a clean jumpsuit here.
+
+> get jumpsuit
+[ Laundry Room                                        Score: 210  Moves: 175 ]
+You pick up the clean jumpsuit.
+
+> wear jumpsuit
+[ Laundry Room                                        Score: 210  Moves: 176 ]
+You put on the jumpsuit.
+
+> drop paint
+[ Laundry Room                                        Score: 210  Moves: 177 ]
+You drop the paint.
+
+> drop pliers
+[ Laundry Room                                        Score: 210  Moves: 178 ]
+You drop the pliers.
+
+> drop key
+[ Laundry Room                                        Score: 210  Moves: 179 ]
+You drop the key.
+
+> drop jug
+[ Laundry Room                                        Score: 210  Moves: 180 ]
+You drop the jug.
+
+> get vacuum
+[ Laundry Room                                        Score: 210  Moves: 181 ]
+You pick up the vacuum cleaner.
+
+> n
+[ East End of Lower Hall                              Score: 210  Moves: 182 ]
+This is the eastern part of the lower hallway. Exits are east and west and there are rooms to the north and south.
+
+   There is a length of nylon rope here.
+   There is a staple gun present.
+      Some sharp staples are here. (in the gun)
+   There is a wooden door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Garage                                              Score: 210  Moves: 183 ]
+This was supposed to be the garage, but it hasn't held a car for years. It serves as a workroom and general junk storage area. Who knows what goodies might be here?  You guessed it, this is the required maze part of the game. You could be lost in here forever.  Then again, you might find something you need.  The entrance to the house is to the west.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Garage                                              Score: 210  Moves: 184 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> se
+[ Garage                                              Score: 210  Moves: 185 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ Garage                                              Score: 210  Moves: 186 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Garage                                              Score: 210  Moves: 187 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ Garage                                              Score: 210  Moves: 188 ]
+The clutter here is undescribable.
+   There is a work bench against the wall.
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Garage                                              Score: 210  Moves: 189 ]
+The clutter here is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ Garage                                              Score: 210  Moves: 190 ]
+The clutter here is undescribable except for the bits of wood on the floor.
+   There is a radial saw against the wall
+   A middle-aged woman (Mrs. O) is here.
+
+> examine saw
+[ Garage                                              Score: 210  Moves: 191 ]
+There is a button on top of the radial saw. The radial arm saw (or radial "alarm" saw, as Mrs. O calls it) can probably cut most anything with the blade that is currently mounted.
+
+> press button
+[ Garage                                              Score: 210  Moves: 192 ]
+As you press the button, the saw comes to life with an overwhelming "buzz".
+
+> saw lumber
+[ Garage                                              Score: 215  Moves: 193 ]
+You line the scrap lumber up against the saw guide and try to saw it in half. But you misjudge; so now you have one piece larger than the other.
+
+> flip switch
+[ Garage                                              Score: 215  Moves: 194 ]
+You turn the vacuum on and it sucks vigorously.
+
+> vacuum sawdust
+[ Garage                                              Score: 225  Moves: 195 ]
+The vacuum begins to suck profusely. It quickly gobbles up all of the sawdust.
+
+> get small piece
+[ Garage                                              Score: 225  Moves: 196 ]
+You pick up the small piece.
+
+> s
+[ Garage                                              Score: 225  Moves: 197 ]
+The clutter here is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Garage                                              Score: 225  Moves: 198 ]
+The clutter here is undescribable.
+   There is a work bench against the wall.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Garage                                              Score: 225  Moves: 199 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ Garage                                              Score: 225  Moves: 200 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> ne
+[ Garage                                              Score: 225  Moves: 201 ]
+The clutter here is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> ne
+[ Garage                                              Score: 225  Moves: 202 ]
+The clutter here is undescribable.
+   A large drill press stands against the wall.
+   A middle-aged woman (Mrs. O) is here.
+
+> examine drill
+[ Garage                                              Score: 225  Moves: 203 ]
+There is a button on the front of the drill press. The drill press is an impressive machine capable of drilling through almost anything.  A very large bit is in the chuck, ready to go.
+
+> press button
+[ Garage                                              Score: 225  Moves: 204 ]
+The drill press starts up with a low roar. The bit spins, ready to bore a hole.
+
+> drill small piece
+[ Garage                                              Score: 225  Moves: 205 ]
+The drill bit furiously bites its way through the wood.
+
+> drill small piece
+[ Garage                                              Score: 225  Moves: 206 ]
+The drill bit furiously bites its way through the wood.
+
+> drill small piece
+[ Garage                                              Score: 225  Moves: 207 ]
+The drill bit furiously bites its way through the wood.
+
+> drill small piece
+[ Garage                                              Score: 225  Moves: 208 ]
+The drill bit furiously bites its way through the wood.
+
+> sw
+[ Garage                                              Score: 225  Moves: 209 ]
+The clutter here is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> sw
+[ Garage                                              Score: 225  Moves: 210 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> s
+[ Garage                                              Score: 225  Moves: 211 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> nw
+[ Garage                                              Score: 225  Moves: 212 ]
+The clutter is undescribable.
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ Garage                                              Score: 225  Moves: 213 ]
+This was supposed to be the garage, but it hasn't held a car for years. It serves as a workroom and general junk storage area. Who knows what goodies might be here?  You guessed it, this is the required maze part of the game. You could be lost in here forever.  Then again, you might find something you need.  The entrance to the house is to the west.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> w
+[ East End of Lower Hall                              Score: 225  Moves: 214 ]
+This is the eastern part of the lower hallway. Exits are east and west and there are rooms to the north and south.
+
+   There is a length of nylon rope here.
+   There is a staple gun present.
+      Some sharp staples are here. (in the gun)
+   There is a wooden door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> drop candle
+[ East End of Lower Hall                              Score: 225  Moves: 215 ]
+You drop the candle.
+
+> get rope
+[ East End of Lower Hall                              Score: 225  Moves: 216 ]
+You pick up the nylon rope.
+
+> get gun
+[ East End of Lower Hall                              Score: 225  Moves: 217 ]
+You pick up the staple gun.
+
+> w
+[ Lower Hallway                                       Score: 225  Moves: 218 ]
+This is the lower hallway. Exits go in almost all directions. You can go up to the foyer. West leads to a rather large room, and a smaller room lies to the north. The hall continues east.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> u
+[ Foyer                                               Score: 225  Moves: 219 ]
+  The entry foyer floor is covered with fake slate tiles.  There is an ornate
+chandelier hanging from above.  None of the lights in this house seem to have
+obvious switches.  Stairs lead up and down.
+   There is a white paneled door here.
+   There is a pair of cruddy shoes here.
+   On the wall is a fancy mirror.
+   There is a clothes hook firmly attached to the wall.
+   A middle-aged woman (Mrs. O) is here.
+
+> u
+[ Upper Hallway                                       Score: 225  Moves: 220 ]
+This is is the top of the half flight of stairs.  The stairs lead down to the foyer.  Rooms lie north and west and a long hall is off to the east.
+
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ Kitchen Nook                                        Score: 225  Moves: 221 ]
+This is the eating area of the kitchen. The walls are decorated with various knickknacks. An imitation colonial lamp hangs from fake beams. A sliding door is off to the north. Another room is west and the upper hall is south.
+
+   There is a tall wicker basket in the corner.
+   There is a sliding door leading north.
+   A pine table is in the center of the room.
+   A middle-aged woman (Mrs. O) is here.
+
+> n
+[ West end of Deck                                    Score: 225  Moves: 222 ]
+This is the west end of a long redwood deck overlooking the back yard. A sliding door leads south and the deck continues to the east.
+
+   There is a gas barbecue grille firmly fastened to the deck.
+   The sliding door leading south is jammed open.
+   A middle-aged woman (Mrs. O) is here.
+
+> e
+[ East End of Deck                                    Score: 225  Moves: 223 ]
+This is the east end of the deck.  From here you can see the east lawn below. The deck continues to the west. There is a sliding door to the south.
+
+   There is a rusty machete here.
+   There is some redwood lawn furniture here.
+   There is a glass door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> drop vacuum
+[ East End of Deck                                    Score: 225  Moves: 224 ]
+You drop the vacuum.
+
+> tie rope to furniture
+[ East End of Deck                                    Score: 225  Moves: 225 ]
+You firmly fasten the LAWN FURNITURE to the rope.
+
+> throw rope
+[ East End of Deck                                    Score: 225  Moves: 226 ]
+You throw the end of the rope over the deck, so it hangs down from the edge.
+
+> d
+[ East Lawn                                           Score: 225  Moves: 227 ]
+You climb the rope in your best imitation of a mountaineer.
+
+The grass here looks like it could use some help.  It suffers from neglect and the wear and tear of weekend volleyball games. The deck is overhead and some trees lie to the northwest.
+   There is a length of nylon rope here.
+   There is a sundial in the center of a small bed of flowers.
+
+> nw
+[ Base of Oak tree                                    Score: 225  Moves: 228 ]
+The gardens here are a bit more overrun with weeds. Several larger trees are planted in this area. The lawn continues to the southeast.
+
+   There is a mighty oak tree here.
+   There is a gray squirrel here.
+
+> shoot gun at squirrel
+[ Base of Oak tree                                    Score: 225  Moves: 229 ]
+You squeeze the staple gun and a sharp staple plunges into the squirrel's hide.  You have wounded it, but it is still alive and now it is REALLY angry.  That'll teach you to play with guns.
+
+> shoot gun at squirrel
+[ Base of Oak tree                                    Score: 240  Moves: 230 ]
+You squeeze off another shot at the wounded squirrel.  This time you score a direct hit!  The squirrel staggers off, licking its wounds.  Too bad, but it was probably rabid anyway.
+
+> drop gun
+[ Base of Oak tree                                    Score: 240  Moves: 231 ]
+You drop the gun.
+
+> climb tree
+[ Top of Oak tree                                     Score: 240  Moves: 232 ]
+Wally (Mr. O) has constructed an impressive tree house atop this mighty oak. Looking through the leaves, you can see nests built by all sorts of birds that are `just passing through'. The view from here isn't exactly spectacular - not worth being this far off the ground without a ladder..
+
+> talk to wally
+[ Top of Oak tree                                     Score: 240  Moves: 233 ]
+A rustling from above catches your eye.  A wierd looking man climbs down and greets you. "Hi there, great spot for bird watching, eh?  I'm glad I found my binoculars. Imagine that  - they were right on the hook where I left them.
+
+> give small piece to wally
+[ Top of Oak tree                                     Score: 250  Moves: 234 ]
+Wally is delighted, "This is perfect! The four holes will give each bird a private entrance."  He scampers up the tree, where you hear the sounds of a major building project. After a while, he returns and says, "The house is great but I still have one slight problem. I've rigged a device to raise the house to the desired position, but now I need some kind of counterweight."  Mr. O whips out his pocket calculator and quickly says, "I've calculated the exact weight needed to be 31 pounds, no more or less. I have'nt any idea what I could use. If you could find something suitable, I would be eternally grateful."
+
+> d
+[ Base of Oak tree                                    Score: 250  Moves: 235 ]
+The gardens here are a bit more overrun with weeds. Several larger trees are planted in this area. The lawn continues to the southeast.
+
+   There is a staple gun present.
+      Some sharp staples are here. (in the gun)
+   There is a mighty oak tree here.
+
+> se
+[ East Lawn                                           Score: 250  Moves: 236 ]
+The grass here looks like it could use some help.  It suffers from neglect and the wear and tear of weekend volleyball games. The deck is overhead and some trees lie to the northwest.
+   There is a length of nylon rope here.
+   There is a sundial in the center of a small bed of flowers.
+
+> u
+[ East End of Deck                                    Score: 250  Moves: 237 ]
+You climb the rope in your best imitation of a mountaineer.
+
+This is the east end of the deck.  From here you can see the east lawn below. The deck continues to the west. There is a sliding door to the south.
+
+   There is a rusty machete here.
+   There is some redwood lawn furniture here.
+   There is a length of nylon rope here.
+   There is a vacuum cleaner here.
+   There is a glass door here.
+   A middle-aged woman (Mrs. O) is here.
+
+> get vacuum
+[ East End of Deck                                    Score: 250  Moves: 238 ]
+You pick up the vacuum cleaner.
+
+> d
+[ East Lawn                                           Score: 250  Moves: 239 ]
+You climb the rope in your best imitation of a mountaineer.
+
+The grass here looks like it could use some help.  It suffers from neglect and the wear and tear of weekend volleyball games. The deck is overhead and some trees lie to the northwest.
+   There is a length of nylon rope here.
+   There is a sundial in the center of a small bed of flowers.
+
+> nw
+[ Base of Oak tree                                    Score: 250  Moves: 240 ]
+The gardens here are a bit more overrun with weeds. Several larger trees are planted in this area. The lawn continues to the southeast.
+
+   There is a staple gun present.
+      Some sharp staples are here. (in the gun)
+   There is a mighty oak tree here.
+
+> climb tree
+[ Top of Oak tree                                     Score: 250  Moves: 241 ]
+Wally (Mr. O) has constructed an impressive tree house atop this mighty oak. Looking through the leaves, you can see nests built by all sorts of birds that are `just passing through'. The view from here isn't exactly spectacular - not worth being this far off the ground without a ladder..
+
+   There is a pair of field glasses here.
+   A bearded man (Mr. O) is here.
+
+> give vacuum to wally
+[ Top of Oak tree                                     Score: 260  Moves: 242 ]
+Wally eyes the vacuum cleaner and says, "This could be just the weight I need!" He clambers up the tree where you hear strange sounds like the raising and lowering of a drawbridge in a medieval castle. Eventually Mr. O reappears and states, "That did the trick. The birdhouse looks great and should be able to withstand anything nature can throw at it. Thanks for all your help."
+
+> give bottle to wally
+[ Top of Oak tree                                     Score: 270  Moves: 243 ]
+You give the brown bottle to Wally. He opens it and gulps down the liquid. Guess he really needed that bad. He prods, "Hurry up!" and bolts down the tree.
+
+> d
+[ Base of Oak tree                                    Score: 270  Moves: 244 ]
+The gardens here are a bit more overrun with weeds. Several larger trees are planted in this area. The lawn continues to the southeast.
+
+   There is a staple gun present.
+      Some sharp staples are here. (in the gun)
+   There is a mighty oak tree here.
+   A bearded man (Mr. O) is here.
+
+> se
+[ East Lawn                                           Score: 270  Moves: 245 ]
+The grass here looks like it could use some help.  It suffers from neglect and the wear and tear of weekend volleyball games. The deck is overhead and some trees lie to the northwest.
+   There is a length of nylon rope here.
+   There is a sundial in the center of a small bed of flowers.
+   A bearded man (Mr. O) is here.
+
+> u
+[ Porch                                               Score: 270  Moves: 246 ]
+You ascend the nylon rope and arrive on the deck with Wally close behind.
+Mrs. O notices Wally and says to him, "Where the hell have you been? Do you
+realize I had to hire this private detective just to find you? You know what
+that'll do to our budget this month; especially on the puny salary you bring
+home?" Mrs. O thanks you profusely for the wonderful job.
+  "And now for that BIG REWARD I promised you...", Mrs. O beams. She runs into
+the kitchen and returns with a furry white cat. "Little Felix, here is a real
+gem. We hate to part with him, but it's the LEAST we can do for your efforts."
+She escorts you and your reward to the door and snickers a "Thank you."
+               !!!! CONGRATULATIONS, YOU HAVE WON THE GAME !!!!
+               (It certainly was worth the effort, wasn't it?)
+Your score is 270 (out of 270 possible).
+You have visited 47 locations (out of 69 in the game)
+
+This is a cement porch ouside the house.  There are four white columns along the front. The exterior is made of multicolored bricks. An iron railing along the wall leads down the steps.  The entrance is north.
+
+   There is a black mailbox on the front wall.
+   There is a white paneled door here.
+   There is a white glider here.
+   There is a white cat here.
+
+> 
+<end of input>

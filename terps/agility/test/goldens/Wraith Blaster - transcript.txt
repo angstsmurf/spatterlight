@@ -42,7 +42,7 @@ This is your space ship.  The airlock is down the ladder.
 > fire laser
 
 [ Ship                                                    Score: 0  Moves: 3 ]
-You don't see any laser here.
+What laser?  There is no laser here.
 
 > orbit
 

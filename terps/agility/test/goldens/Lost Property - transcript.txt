@@ -445,7 +445,7 @@ The exit is east.
 There is a maths video showing. It is so boring you fall asleep...
 
 [ Dream                                                Score: 110  Moves: 74 ]
-You don't see any video here.
+What video?  There is no video here.
 
 You are in a dream. Vague images float about, triangles, squares, numbers.
 
@@ -498,7 +498,8 @@ You are in a dream. Vague images float about, triangles, squares, numbers.
 [ By the cylinder.                                     Score: 130  Moves: 84 ]
 There is a cylindrical pool here. The waters are clear and inviting.
 
-Light plays on the surface of the water. A *diamond necklace* shimmers under the water.
+   Light plays on the surface of the water.
+   A *diamond necklace* shimmers under the water.
 
 > get necklace
 

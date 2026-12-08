@@ -1,0 +1,98 @@
+# Betty Carlson's Big Date: gather the nine goodies, mend the necklace, bring all to Betty's bedroom.
+# Hanger->hook knocks the key into the basement; key opens the tool chest (pliers, polish); glue+pliers+diamond
+# mend the necklace; ladder on the porch roof reaches the ring on the antenna. 160/170: the diamond (10) is consumed.
+
+
+w
+w
+w
+n
+get hanger
+bend hanger
+s
+w
+examine lavatory
+get necklace
+e
+s
+open icebox
+get glue
+n
+e
+s
+get key
+w
+e
+examine bed
+get diamond
+n
+get blouse
+s
+w
+w
+s
+s
+d
+e
+s
+get key
+n
+open door
+go door
+get papers
+get lipstick
+drop papers
+go door
+w
+u
+w
+unlock chest
+open chest
+get pliers
+get polish
+fix necklace
+drop pliers
+drop glue
+drop hook
+drop key
+w
+w
+open car
+go car
+get razor
+exit
+get ladder
+e
+e
+e
+n
+n
+e
+s
+u
+e
+open window
+go window
+drop ladder
+climb ladder
+examine antenna
+get ring
+d
+w
+w
+n
+open cabinet
+get earrings
+s
+w
+u
+examine costume
+examine pocket
+d
+e
+n
+w
+s
+get shoes
+n
+read message

@@ -1,0 +1,477 @@
+
+Loading game...
+
+                         BETTY CARLSON'S BIG DATE
+
+                                    By
+
+                               Betty Carlson
+
+             Converted from a LADS adventure by David Malmberg
+
+                                   -o0o-
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+WELCOME TO BETTY CARLSON'S WORLD........................
+
+In this adventure game, you are Betty Carlson, a blonde beauty, and you are trying to get ready to go out on a date with your boss.  For the date, you must gather such items as you will need...lipstick, earrings, perfume, a razor, a gold ring, a diamond necklace, a fancy blouse, and your red high heels.  You will also need some nail polish and fake fingernails.  Since you have three children, aged 13 (Mary), 11 (Danny), and 8 (Derek), some of the items will be scattered and hard to find.  Also, some of the items may be broken and need to be repaired before you would dare to wear them.
+
+[Press any key...]
+
+[ Front porch                                             Score: 0  Moves: 0 ]
+You are on the front porch of a white clapboard house.  The entrance to the house is to the west.
+
+> w
+[ Foyer                                                   Score: 0  Moves: 1 ]
+This is the foyer.  A windowseat and coat rack are built into the walls,
+which are paneled with inlayed oak.  Exits lead East and West.  Stairs go up.
+   There is a small hole in the windowseat.
+
+> w
+[ Living room                                             Score: 0  Moves: 2 ]
+This is a large living room.  Windows are at the south and north ends of the room, which are paneled in oak.  The ceiling is painted white.  Exits go South, East and West.
+
+> w
+[ Dining room                                             Score: 0  Moves: 3 ]
+You are in the dining room.  A pleasant fragrance seems to be coming from the room to the North.  Other exits go South, East and West.
+
+> n
+[ Cedar closet                                            Score: 0  Moves: 4 ]
+This is a small cedar closet, barely large enough to stand up in.  The smell
+of the cedar is overpowering.
+   There is a coat hanger here.
+
+> get hanger
+[ Cedar closet                                            Score: 0  Moves: 5 ]
+You pick up the coat hanger.
+
+> bend hanger
+[ Cedar closet                                            Score: 0  Moves: 6 ]
+The coat hanger is now a bent hook.
+
+> s
+[ Dining room                                             Score: 0  Moves: 7 ]
+You are in the dining room.  A pleasant fragrance seems to be coming from the room to the North.  Other exits go South, East and West.
+
+> w
+[ Downstairs bathroom                                     Score: 0  Moves: 8 ]
+This is the downstairs half-bath.  The ceiling slopes down toward the west.
+   A lavatory is on the north wall.
+
+> examine lavatory
+[ Downstairs bathroom                                    Score: 10  Moves: 9 ]
+There is a diamond necklace here!
+
+> get necklace
+[ Downstairs bathroom                                   Score: 10  Moves: 10 ]
+You pick up the diamond necklace.
+
+> e
+[ Dining room                                           Score: 10  Moves: 11 ]
+You are in the dining room.  A pleasant fragrance seems to be coming from the room to the North.  Other exits go South, East and West.
+
+> s
+[ Kitchen                                               Score: 10  Moves: 12 ]
+This is the kitchen.  Light is coming from a flourescent fixture on the
+ceiling.  Against the south wall is an icebox.
+   There is a glass of water here.
+   There is food here.
+   There is a bottle of cheap wine here.
+
+> open icebox
+[ Kitchen                                               Score: 10  Moves: 13 ]
+The icebox is now standing open.
+A tube of glue falls out of the icebox onto the floor.
+
+> get glue
+[ Kitchen                                               Score: 10  Moves: 14 ]
+You pick up the a glue.
+
+> n
+[ Dining room                                           Score: 10  Moves: 15 ]
+You are in the dining room.  A pleasant fragrance seems to be coming from the room to the North.  Other exits go South, East and West.
+
+> e
+[ Living room                                           Score: 10  Moves: 16 ]
+This is a large living room.  Windows are at the south and north ends of the room, which are paneled in oak.  The ceiling is painted white.  Exits go South, East and West.
+
+> s
+[ Foyer                                                 Score: 10  Moves: 17 ]
+This is the foyer.  A windowseat and coat rack are built into the walls,
+which are paneled with inlayed oak.  Exits lead East and West.  Stairs go up.
+   There is a small hole in the windowseat.
+
+> get key
+[ Foyer                                                 Score: 10  Moves: 18 ]
+The key disappears in the hole and you hear it fall on cement.
+
+> w
+[ Living room                                           Score: 10  Moves: 19 ]
+This is a large living room.  Windows are at the south and north ends of the room, which are paneled in oak.  The ceiling is painted white.  Exits go South, East and West.
+
+> e
+[ Mary's bedroom                                        Score: 10  Moves: 20 ]
+You are in Mary's bedroom.  Wallpaper with little bears on it decorates the south wall.  Through the windows on the east wall can be seen the front porch. There is a bed against the south wall.  Mary's closet is North.
+
+> examine bed
+[ Mary's bedroom                                        Score: 20  Moves: 21 ]
+A diamond to your necklace was under the covers.
+
+> get diamond
+[ Mary's bedroom                                        Score: 20  Moves: 22 ]
+You pick up the small diamond.
+
+> n
+[ Small closet                                          Score: 30  Moves: 23 ]
+You are in Mary's closet.  It is a mess.
+   There is a pretty blouse here.
+
+> get blouse
+[ Small closet                                          Score: 30  Moves: 24 ]
+You pick up the pretty blouse.
+
+> s
+[ Mary's bedroom                                        Score: 30  Moves: 25 ]
+You are in Mary's bedroom.  Wallpaper with little bears on it decorates the south wall.  Through the windows on the east wall can be seen the front porch. There is a bed against the south wall.  Mary's closet is North.
+
+> w
+[ Living room                                           Score: 30  Moves: 26 ]
+This is a large living room.  Windows are at the south and north ends of the room, which are paneled in oak.  The ceiling is painted white.  Exits go South, East and West.
+
+> w
+[ Dining room                                           Score: 30  Moves: 27 ]
+You are in the dining room.  A pleasant fragrance seems to be coming from the room to the North.  Other exits go South, East and West.
+
+> s
+[ Kitchen                                               Score: 30  Moves: 28 ]
+This is the kitchen.  Light is coming from a flourescent fixture on the
+ceiling.  Against the south wall is an icebox.
+   There is a glass of water here.
+   There is food here.
+   There is a bottle of cheap wine here.
+
+> s
+[ Laundry room                                          Score: 30  Moves: 29 ]
+You are in the laundry room.  Powdered Oxydol and dog hair is scattered over the floor.  A stairway half covered with clothes leads down.  Other exits go North and West.
+
+> d
+[ Lower laundry room                                    Score: 30  Moves: 30 ]
+This is the lower laundry room, which is part of a stone basement.  The walls and floor are painted a blue-gray.  Stairs lead up.  Other exits are South and East.
+
+> e
+[ North basement                                        Score: 30  Moves: 31 ]
+This is the north basement, which is separated from the rest of the basement by furnace pipes.  A lone light bulb dangles down from the ceiling. There is a small door high up on the east wall.
+
+> s
+[ Southeast basement                                    Score: 30  Moves: 32 ]
+You are in the southeast basement.  The lone light bulb dimly illuminates
+dust kittens on the floor.
+   There is an old key here.
+
+> get key
+[ Southeast basement                                    Score: 30  Moves: 33 ]
+
+OK
+
+> n
+[ North basement                                        Score: 30  Moves: 34 ]
+This is the north basement, which is separated from the rest of the basement by furnace pipes.  A lone light bulb dangles down from the ceiling. There is a small door high up on the east wall.
+
+> open door
+[ North basement                                        Score: 30  Moves: 35 ]
+The door is now open.
+
+> go door
+[ Under the porch                                       Score: 30  Moves: 36 ]
+You are underneath the front porch in a four-foot-high crawlspace.
+Scattered garbage indicates that this is where Derek has been spending his
+free time.
+   There is a pile of smeary papers here.
+
+> get papers
+[ Under the porch                                       Score: 40  Moves: 37 ]
+
+OK
+There was lipstick under the papers.
+
+> get lipstick
+[ Under the porch                                       Score: 40  Moves: 38 ]
+You pick up the some lipstick.
+
+> drop papers
+[ Under the porch                                       Score: 40  Moves: 39 ]
+You drop the papers.
+
+> go door
+[ North basement                                        Score: 40  Moves: 40 ]
+This is the north basement, which is separated from the rest of the basement by furnace pipes.  A lone light bulb dangles down from the ceiling. There is a small door high up on the east wall.
+
+> w
+[ Lower laundry room                                    Score: 40  Moves: 41 ]
+This is the lower laundry room, which is part of a stone basement.  The walls and floor are painted a blue-gray.  Stairs lead up.  Other exits are South and East.
+
+> u
+[ Laundry room                                          Score: 40  Moves: 42 ]
+You are in the laundry room.  Powdered Oxydol and dog hair is scattered over the floor.  A stairway half covered with clothes leads down.  Other exits go North and West.
+
+> w
+[ Back porch                                            Score: 40  Moves: 43 ]
+You are on the back porch.  Once open to the elements, the porch is now covered
+with a corrigated metal roof.  A door leads into the house to the East.  The
+back yard is West.
+   There is an old tool chest here.
+
+> unlock chest
+[ Back porch                                            Score: 40  Moves: 44 ]
+The chest is unlocked.
+
+> open chest
+[ Back porch                                            Score: 60  Moves: 45 ]
+It is now open.
+You took a pair of pliers and nail polish from the chest.
+
+> get pliers
+[ Back porch                                            Score: 60  Moves: 46 ]
+You pick up the needle-nosed pliers.
+
+> get polish
+[ Back porch                                            Score: 60  Moves: 47 ]
+You pick up the nail polish.
+
+> fix necklace
+[ Back porch                                            Score: 70  Moves: 48 ]
+Congratulations!  Maybe you should be a jeweler!
+
+> drop pliers
+[ Back porch                                            Score: 70  Moves: 49 ]
+You drop the pliers.
+
+> drop glue
+[ Back porch                                            Score: 70  Moves: 50 ]
+You drop the glue.
+
+> drop hook
+[ Back porch                                            Score: 70  Moves: 51 ]
+You drop the hook.
+
+> drop key
+[ Back porch                                            Score: 70  Moves: 52 ]
+You drop the key.
+
+> w
+[ Back yard                                             Score: 70  Moves: 53 ]
+You are standing on a walkway in the back yard.  Weeds almost cover the path. To the East is the house, and to the West is a garage.
+
+> w
+[ Garage                                                Score: 70  Moves: 54 ]
+You are inside the garage.  Everything is dusty.
+   There is a long ladder resting against the wall.
+   There is an old Indiana license plate here.
+   There is an old Chevette parked squarely in front of you.
+
+> open car
+[ Garage                                                Score: 70  Moves: 55 ]
+The door is now open.
+
+> go car
+[ Inside Car                                            Score: 80  Moves: 56 ]
+You are inside the Chevette.
+   There is a Bic razor here.
+
+> get razor
+[ Inside Car                                            Score: 80  Moves: 57 ]
+You pick up the bic razor.
+
+> exit
+[ Garage                                                Score: 80  Moves: 58 ]
+You are inside the garage.  Everything is dusty.
+   There is a long ladder resting against the wall.
+   There is an old Indiana license plate here.
+   There is an old Chevette parked squarely in front of you.
+
+> get ladder
+[ Garage                                                Score: 80  Moves: 59 ]
+You pick up the long ladder.
+
+> e
+[ Back yard                                             Score: 80  Moves: 60 ]
+You are standing on a walkway in the back yard.  Weeds almost cover the path. To the East is the house, and to the West is a garage.
+
+> e
+[ Back porch                                            Score: 80  Moves: 61 ]
+You are on the back porch.  Once open to the elements, the porch is now covered
+with a corrigated metal roof.  A door leads into the house to the East.  The
+back yard is West.
+   There is an old key here.
+   There is a tube of glue here.
+   There is a hook which was once a coat hanger.
+   There is an old tool chest here.
+   There is a pair of needle-nosed pliers here.
+
+> e
+[ Laundry room                                          Score: 80  Moves: 62 ]
+You are in the laundry room.  Powdered Oxydol and dog hair is scattered over the floor.  A stairway half covered with clothes leads down.  Other exits go North and West.
+
+> n
+[ Kitchen                                               Score: 80  Moves: 63 ]
+This is the kitchen.  Light is coming from a flourescent fixture on the
+ceiling.  Against the south wall is an icebox.
+   There is a glass of water here.
+   There is food here.
+   There is a bottle of cheap wine here.
+
+> n
+[ Dining room                                           Score: 80  Moves: 64 ]
+You are in the dining room.  A pleasant fragrance seems to be coming from the room to the North.  Other exits go South, East and West.
+
+> e
+[ Living room                                           Score: 80  Moves: 65 ]
+This is a large living room.  Windows are at the south and north ends of the room, which are paneled in oak.  The ceiling is painted white.  Exits go South, East and West.
+
+> s
+[ Foyer                                                 Score: 80  Moves: 66 ]
+This is the foyer.  A windowseat and coat rack are built into the walls,
+which are paneled with inlayed oak.  Exits lead East and West.  Stairs go up.
+   There is a small hole in the windowseat.
+
+> u
+[ Upstairs hallway                                      Score: 80  Moves: 67 ]
+This is the upstairs hallway.  A large light fixture hangs suspended from the middle of the ceiling.  Noise, as if from a television, is coming from the room to your East.  Other exits lead North, West and Down the stairs.
+
+> e
+[ Rec room                                              Score: 80  Moves: 68 ]
+This is the recreation room.  A television is blaring with no one to watch.
+From the window in the east wall you can see the front porch roof.
+   The TV has an unusually good picture.
+
+> open window
+[ Rec room                                              Score: 80  Moves: 69 ]
+It is now open.
+
+> go window
+[ Porch roof                                            Score: 80  Moves: 70 ]
+You are standing on the roof of the front porch.  You can see the peak of the courthouse in the distance.  The Rec room is to the West.
+
+> drop ladder
+[ Porch roof                                            Score: 80  Moves: 71 ]
+You drop the ladder.
+
+> climb ladder
+[ Roof                                                  Score: 80  Moves: 72 ]
+You are on the top roof of the house, a steep peak covered with asphalt
+shingles and bird droppings.  It is windy up here.
+   There is a TV antenna mounted on the peak of the roof.
+
+> examine antenna
+[ Roof                                                  Score: 90  Moves: 73 ]
+There is a ring here that Danny put on the antenna.
+
+> get ring
+[ Roof                                                  Score: 90  Moves: 74 ]
+You pick up the gold ring.
+
+> d
+[ Porch roof                                            Score: 90  Moves: 75 ]
+You are standing on the roof of the front porch.  You can see the peak of the
+courthouse in the distance.  The Rec room is to the West.
+   There is a long ladder resting against the wall.
+
+> w
+[ Rec room                                              Score: 90  Moves: 76 ]
+This is the recreation room.  A television is blaring with no one to watch.
+From the window in the east wall you can see the front porch roof.
+   The TV now has a bad picture.
+
+> w
+[ Upstairs hallway                                      Score: 90  Moves: 77 ]
+This is the upstairs hallway.  A large light fixture hangs suspended from the middle of the ceiling.  Noise, as if from a television, is coming from the room to your East.  Other exits lead North, West and Down the stairs.
+
+> n
+[ Upstairs bathroom                                     Score: 90  Moves: 78 ]
+You are in the upstairs bathroom.  From the window on the north wall you can
+see over the neighbor's house.  Exits lead South and West.
+   There is a medicine cabinet on the south wall of the bathroom.
+
+> open cabinet
+[ Upstairs bathroom                                    Score: 100  Moves: 79 ]
+It is now open.
+You found a pair of earrings.
+
+> get earrings
+[ Upstairs bathroom                                    Score: 100  Moves: 80 ]
+You pick up the pair earrings.
+
+> s
+[ Upstairs hallway                                     Score: 100  Moves: 81 ]
+This is the upstairs hallway.  A large light fixture hangs suspended from the middle of the ceiling.  Noise, as if from a television, is coming from the room to your East.  Other exits lead North, West and Down the stairs.
+
+> w
+[ Dan and Derek's room                                 Score: 100  Moves: 82 ]
+You are standing in the middle of Derek and Danny's bedroom.  This is a very messy place to be standing.  A stairway leads to the attic.  The hallway is East.
+
+> u
+[ Attic                                                Score: 100  Moves: 83 ]
+You are in the attic.  Signs of squirrels and rats may be seen on the floor.
+The stairs go down.
+   There is a Halloween costume here.
+
+> examine costume
+[ Attic                                                Score: 100  Moves: 84 ]
+There is a pocket in the costume.
+
+> examine pocket
+[ Attic                                                Score: 120  Moves: 85 ]
+You got a set of fake nails from the pocket.
+
+> d
+[ Dan and Derek's room                                 Score: 120  Moves: 86 ]
+You are standing in the middle of Derek and Danny's bedroom.  This is a very messy place to be standing.  A stairway leads to the attic.  The hallway is East.
+
+> e
+[ Upstairs hallway                                     Score: 120  Moves: 87 ]
+This is the upstairs hallway.  A large light fixture hangs suspended from the middle of the ceiling.  Noise, as if from a television, is coming from the room to your East.  Other exits lead North, West and Down the stairs.
+
+> n
+[ Upstairs bathroom                                    Score: 120  Moves: 88 ]
+You are in the upstairs bathroom.  From the window on the north wall you can
+see over the neighbor's house.  Exits lead South and West.
+   There is a medicine cabinet on the south wall of the bathroom.
+
+> w
+[ Betty's bedroom                                      Score: 120  Moves: 89 ]
+This is your bedroom!  You know your way around in here.  Exits go South and
+East.
+   There is a message scrawled in lipstick on the rear wall.
+
+> s
+[ Closet                                               Score: 130  Moves: 90 ]
+You are in a small closet.  The only light in the room is from the doorway to
+the north.
+   There is a pair of red high-heeled shoes here.
+
+> get shoes
+[ Closet                                               Score: 130  Moves: 91 ]
+You pick up the high-heeled shoes.
+
+> n
+[ Betty's bedroom                                      Score: 130  Moves: 92 ]
+This is your bedroom!  You know your way around in here.  Exits go South and
+East.
+   There is a message scrawled in lipstick on the rear wall.
+
+> read message
+[ Betty's bedroom                                      Score: 160  Moves: 92 ]
+You did it!  Good luck on your date!
+
+Your score is 160 (out of 170 possible). You have visited 27 locations (out of 29 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

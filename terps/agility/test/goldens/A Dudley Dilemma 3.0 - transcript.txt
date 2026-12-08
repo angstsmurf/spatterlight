@@ -138,7 +138,10 @@ Living Room
 You have entered a large, nicely-furnished living room, with many bookshelves lining the walls. You'd love to explore the library, but you are eager to discover some clue as to who or where you are.
 
    There is a crystal decanter here.
-   On the south wall, beside the large window, is an antique calendar. There is a large glass-front bookcase here, filled with interesting books. On the west wall, between the many books, is a large fireplace. There is an antique radio here, permanently tuned to an oldies station.
+   On the south wall, beside the large window, is an antique calendar.
+   There is a large glass-front bookcase here, filled with interesting books.
+   On the west wall, between the many books, is a large fireplace.
+   There is an antique radio here, permanently tuned to an oldies station.
 
   Illustrations:   large fireplace
 
@@ -289,7 +292,8 @@ Suddenly, you are confronted by a terrifying apparition: a headless ghost! You t
                   "I think we are in rat's alley
                    Where the dead men lost their bones."
 
-There is a rechargeable flashlight here. ( in the ghost's hand ) There is a ghost writer here. He looks disturbingly like T.S. Eliot.
+   There is a rechargeable flashlight here. ( in the ghost's hand )
+   There is a ghost writer here. He looks disturbingly like T.S. Eliot.
 
  What Now?  examine ghost
 [ Rat's Alley                                            Score: 5  Moves: 25 ]
@@ -844,7 +848,8 @@ You descend the stairs to a dank, creepy basement. There is a stairway leading u
 
 You stop dead in your tracks as you see an enormous silverfish crouched in the shadows of the basement. It must be someone's experiment gone awry. It is the size of a large doberman with fangs to match. It looks at you with distinct interest, the way you might view a nice medium-rare sirloin. I'd climb out of here if I were you!
 
-There is an enormous silverfish here, looking rather irritated. There is a rather scruffy-looking pigeon here, following you about.
+   There is an enormous silverfish here, looking rather irritated.
+   There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  examine silverfish
 [ Basement                                              Score: 25  Moves: 99 ]
@@ -1072,7 +1077,8 @@ Harvard Yard
 You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and to the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
 
   There is an iron gate to the northwest.
-   There is a strange woman dressed in black, standing near you. There is a rather scruffy-looking pigeon here, following you about.
+   There is a strange woman dressed in black, standing near you.
+   There is a rather scruffy-looking pigeon here, following you about.
 
   Illustrations:   scene
 
@@ -1732,7 +1738,8 @@ This is a busy office, clearly the hub of house activity -- papers piled everywh
 
 Several students are handing small gifts to the two administrative assistants. A chorus of voices join in wishing them a happy Secretary's Day.
 
-There is a tall woman (Mrs J) seated here. There is a short woman (Mrs Handy) seated here.
+   There is a tall woman (Mrs J) seated here.
+   There is a short woman (Mrs Handy) seated here.
 
  What Now?  give flower to tall woman
 [ House Office                                         Score: 60  Moves: 226 ]
@@ -3003,7 +3010,13 @@ You are on the banks of the Charles River, which flows by to the north.  The riv
 The day has grown hot, and the river looks cool and inviting.
 
    There is an appointment slip here.
-   There is a lump of rare steak here. There is a subway token here. There is a rechargeable flashlight here. There is an ID Card here. There is a pigeon feather here. There is a complicated doohickey here. There is a tassel here.
+   There is a lump of rare steak here.
+   There is a subway token here.
+   There is a rechargeable flashlight here.
+   There is an ID Card here.
+   There is a pigeon feather here.
+   There is a complicated doohickey here.
+   There is a tassel here.
 
   Illustrations:   harvard b-school
 

@@ -6,7 +6,8 @@ whole transcript diffed byte for byte against a committed golden.
 
 ```sh
 cd terps/agility/test
-make gamesfetch        # once: download the corpus (see GAMES.md)
+make gamescompile      # once: build the 19 source-only games (needs DOSBox-X)
+make gamesfetch        # once: download the rest of the corpus (see GAMES.md)
 make check             # replay every walkthrough, diff every transcript
 make asan              # the same under AddressSanitizer + UBSan
 sh harness/run_walkthroughs.sh --only cosmo          # just some games
@@ -19,6 +20,7 @@ sh harness/run_walkthroughs.sh --win-only            # win markers, no diffs
 | path | what |
 | --- | --- |
 | `games/` | the corpus, gitignored; `games.manifest.tsv` pins it, `fetch_games.sh` fetches and verifies it (GAMES.md) |
+| `compile_games.sh` | compiles the games the Archive holds only as AGT source, under DOSBox-X (GAMES.md) |
 | `goldens/<Title> - command script.txt` | our winning walkthrough for one game |
 | `goldens/<Title> - transcript.txt` | what AGiliTy prints replaying it |
 | `STATUS.md` | which games are won, partial or unwinnable and suspected engine bugs |

@@ -7,6 +7,7 @@
 #   make asan           AddressSanitizer build, then replay every walkthrough
 #   make gamescheck     verify games/ against games.manifest.tsv
 #   make gamesfetch     download the corpus from the IF Archive
+#   make gamescompile   build the source-only games with the DOS AGT compiler
 #
 # The interpreter is built from the same sources and with the same defines as
 # the Xcode "agility" target (GLK, __unix, GARGLK), plus
@@ -78,7 +79,11 @@ gamescheck:
 gamesfetch:
 	@sh ./fetch_games.sh fetch
 
+# Needs DOSBox-X; see compile_games.sh.  Run gamesfetch afterwards.
+gamescompile:
+	@sh ./compile_games.sh
+
 clean:
 	rm -rf $(B)
 
-.PHONY: all walkthroughs check bless asan gamescheck gamesfetch clean
+.PHONY: all walkthroughs check bless asan gamescheck gamesfetch gamescompile clean

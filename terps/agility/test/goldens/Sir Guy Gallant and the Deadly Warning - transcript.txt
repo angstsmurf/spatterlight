@@ -475,7 +475,7 @@ in the windows appears to be broken.
    There's a long table located in the center of the room.
    The table is decorated with carved roundels along the sides.
    One of the roundels has come open, revealing a secret compartment!
-      There's a silver key here.
+      There's a silver key here. (in the compartment)
 
 > get silver key
 [ Dinning Hall                                        Score: 2250  Moves: 53 ]
@@ -781,7 +781,7 @@ There are openings in both the east & west walls.
                                     -<<*>>-
    The handrail of the staircase is supported by a newel post with an open
 panel.
-      There's a small, leather-bound, book here.
+      There's a small, leather-bound, book here. (in the post)
 
 > get book
 [ Short corridor                                      Score: 3500  Moves: 81 ]
@@ -1146,7 +1146,7 @@ stapwork design of intersecting oak mouldings. There's a window bay in the
 west wall. The ceiling has fallen in blocking the northern half of the room.
                                     -<<*>>-
    There's a fireplace in the south wall.
-      There's a,burned, piece of parchment here.
+      There's a,burned, piece of parchment here. (in the fireplace)
    There's a growling bitch hound here.
 The hound seems to be getting angrier.
 
@@ -1164,8 +1164,7 @@ that separates the upper from the lower tier. Between each set of
 posts on the upper tier is a carved figure of an armored knight holding a
 sword. In the center of this tier is an plaster mounted knight attacking a
 griffin. The upper tier is topped by a strapwork carved oak mantle.
-Which contains:
-   There's a,burned, piece of parchment here.
+      There's a,burned, piece of parchment here. (in the fireplace)
 
 > get parchment
 [ Withdrawing room                                   Score: 4950  Moves: 121 ]
@@ -1199,13 +1198,12 @@ opening through which Sir Guy might be able to squeeze. The rest would have to
 be moved. There are ceiling high bookcases along the walls.
                                     -<<*>>-
    There are wooden bookcases along the walls.
-      There's a leather volume here.
+      There's a leather volume here. (in the bookcases)
 
 > examine bookcases
 [ Library                                            Score: 5200  Moves: 126 ]
 These bookcases are made of oak.
-Which contains:
-   There's a leather volume here.
+      There's a leather volume here. (in the bookcases)
 
 > get volume
 [ Library                                            Score: 5200  Moves: 127 ]
@@ -1243,7 +1241,7 @@ only one way out of this part of the room. There are ceiling high bookcases
 along the walls.
                                     -<<*>>-
    There are wooden bookcases along the walls.
-      There's a small key here.
+      There's a small key here. (in the bookcases)
    There's a snarling hound here.
 The hound seems to be getting angrier.
 
@@ -1258,7 +1256,7 @@ along the walls.
                                     -<<*>>-
    There's a dagger here.
    There are wooden bookcases along the walls.
-      There's a small key here.
+      There's a small key here. (in the bookcases)
 
 > get dagger
 [ Library                                            Score: 5200  Moves: 134 ]
@@ -1271,8 +1269,7 @@ You drop the dagger.
 > examine bookcases
 [ Library                                            Score: 5200  Moves: 136 ]
 These bookcases are made of oak.
-Which contains:
-   There's a small key here.
+      There's a small key here. (in the bookcases)
 
 > get small key
 [ Library                                            Score: 5200  Moves: 137 ]
@@ -1286,13 +1283,12 @@ only one way out of this part of the room. There are ceiling high bookcases
 along the walls.
                                     -<<*>>-
    There are wooden bookcases along the walls.
-      There's a red tome here.
+      There's a red tome here. (in the bookcases)
 
 > examine bookcases
 [ Library                                            Score: 5400  Moves: 139 ]
 These bookcases are made of oak.
-Which contains:
-   There's a red tome here.
+      There's a red tome here. (in the bookcases)
 
 > get tome
 [ Library                                            Score: 5400  Moves: 140 ]
@@ -1330,7 +1326,7 @@ way out of this part of the room. There are ceiling high bookcases along the
 walls, on either side of a fireplace, in the south wall.
                                     -<<*>>-
    There's a fireplace in the south wall.
-      There's a firedog.
+      There's a firedog. (in the fireplace)
    The fireplace is decorated with a plaster scroll.
    There are wooden bookcases on either side of the fireplace.
 
@@ -1344,8 +1340,7 @@ that separates the upper from the lower tier. Between each set of carved
 posts on the upper tier is a plaster figure of a cavalier soldier. In the
 center of this tier is a partially unrolled plaster scroll.
 The upper tier is topped by a guilloche carved oak mantle.
-Which contains:
-   There's a firedog.
+      There's a firedog. (in the fireplace)
 
 > get firedog
 [ Library                                            Score: 5500  Moves: 147 ]

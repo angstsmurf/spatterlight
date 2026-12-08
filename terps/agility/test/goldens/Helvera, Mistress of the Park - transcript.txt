@@ -688,7 +688,8 @@ You are in a long dank dark passage leading west and a fork to the northeast and
  Also visible:
 
    an electric fan.
-   a beam of light crossing your path at the west end of the passage. a grill covering a small ventilator shaft.
+   a beam of light crossing your path at the west end of the passage.
+   a grill covering a small ventilator shaft.
 
 > e
 [ A long dank dark passage                             Score: 155  Moves: 99 ]
@@ -713,7 +714,8 @@ You are in a long dank dark passage leading west and a fork to the northeast and
  Also visible:
 
    an electric fan.
-   a beam of light crossing your path at the west end of the passage. a grill covering a small ventilator shaft.
+   a beam of light crossing your path at the west end of the passage.
+   a grill covering a small ventilator shaft.
 
 > turn fan
 [ A long dank dark passage                            Score: 155  Moves: 103 ]

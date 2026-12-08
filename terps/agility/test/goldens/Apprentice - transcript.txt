@@ -67,7 +67,7 @@ You're carrying:
    white stone
    silver flute
    tiny bottle
-      There is clear water here.
+      There is clear water here. (in the bottle)
    pocket lint
    brass compass
 You're wearing:
@@ -230,432 +230,348 @@ The road widens a bit, and there is a smell of sea air.
    There is a persian carpet here.
    There is a blind boy here.
 
-> nw
-[ The road southeast                                    Score: 33  Moves: 28 ]
-The road you are on stretches to the sea, to the southeast, and northwest to Dardhad. On either side of the road are steep unscalable cliffs. You may only go northwest and southeast.
+> close eyes
+[ The road widens.                                      Score: 43  Moves: 28 ]
+All right, you CLOSE the EYES.
 
-> nw
-[ The road southeast                                    Score: 33  Moves: 29 ]
+> visualize flame
+[ The road widens.                                      Score: 43  Moves: 29 ]
+Your eyes closed tightly, you visualize the FLAME.
 
-> nw
-[ The road southeast                                    Score: 33  Moves: 30 ]
+> exhale flame
+[ The road widens.                                      Score: 43  Moves: 30 ]
+You blow gently into the cupped palm of your hand. You feel the warmth of your breath, and sense, perhaps, a brightening of the darkness behind your closed eyes... but you have no way of being certain the flame is there.
 
-> nw
-[ The road southeast                                    Score: 33  Moves: 31 ]
+> heal boy
+[ The road widens.                                      Score: 43  Moves: 31 ]
+You focus your concentration and picture in your mind what the BOY would look like, healthy. You feel a great affinity with the BOY at this moment.
 
-> nw
-[ The road southeast                                    Score: 33  Moves: 32 ]
+You have healed the boy's eyes. He stands, glorying in the sunlight.
 
-> nw
-[ The road southeast                                    Score: 33  Moves: 33 ]
+> remove shoes
+[ The road widens.                                      Score: 43  Moves: 32 ]
+All right, you REMOVE the SHOES.
 
-> nw
-[ The road southeast                                    Score: 33  Moves: 34 ]
+You remember the wizards stern last words. Don't go misplacing any of the things I gave you...
 
-> nw
-[ The road southeast                                    Score: 33  Moves: 35 ]
+> get shoes
+[ The road widens.                                      Score: 43  Moves: 33 ]
+You pick up the ceremonial shoes.
 
-> nw
-[ A bend in the road.                                   Score: 33  Moves: 36 ]
-You are at a bend in the road. To the north, the road runs along
-the bottom of a deep cut in the mountains. To the southwest it
-enters another such cut. An oasis and the desert beyond, are
-to the west.
-   There is a crude sign here.
+> unroll carpet
+[ The road widens.                                      Score: 43  Moves: 34 ]
+All right, you UNROLL the CARPET.
+
+This is a fine persian carpet, with a courtyard motif... that is to say the pattern incorporates trellises entwined with flowers, fountains, and reposing nobles. The pile is thick and fine, the colors bold without being gaudy. You know little of rugs, but you don't have to look at the tag to know that this is a fine one.
+
+> say zalaam
+[ The road widens.                                      Score: 43  Moves: 35 ]
+You pronouce the magic word and the carpet gives a little flex, like a waking cat, and rises to hover at about knee heighth.
+
+> sit on carpet
+[ The road widens.                                      Score: 43  Moves: 36 ]
+You SIT cautiously on the hovering carpet. It remains firm beneath underneath you. It seems to tremble like a horse ready to run.
+
+There you are, safely and comfortably ready to fly. Now just say where you'ld like to go...
+
+> say sand
+[ The desert expanse.                                   Score: 43  Moves: 37 ]
+From your hovering carpet, you view your surroundings.
+
+You instruct the rug as to your destination, and it rises with stomach wrenching suddenness. The landscape falls away below, till you see the whole sweep of the kingdom, desert mountains and sea. In a twinkling, you find you have arrived at your destination. The rug slows down and cruises slowly about six feet above the SAND.
+
+You are on a trackless desert wasteland. The relentless sun is beating down on an endless expanse of white sand. It would be easy to get lost here, and easy to die... not pleasant thoughts. You can go in nearly any direction unless it is blocked by steep dunes.
+
+   There is a persian carpet here.
+
+> stop carpet
+[ The desert expanse.                                   Score: 43  Moves: 38 ]
+From your hovering carpet, you view your surroundings.
+
+The rug sinks to the ground and you step off The carpet immediately rolls itself up. You realize that this is its resting position.
+
+> get bearings
+[ The desert expanse.                                   Score: 43  Moves: 39 ]
+You study the compass and get your bearings.
 
 > n
-[ The road north.                                       Score: 33  Moves: 37 ]
-You head north, wondering what waits at the end of this road.
+[ Salt Flat                                             Score: 33  Moves: 40 ]
+After deliberating, you decide to go N.
 
-You are on the road to Dardhad. On either side of the road, steep cliffs rise. The sky is a thin line of blue above you. Nowhere to go but north and south.
+This is a particularly barren stretch. The heat of the sun here is
+like an oven. In some directions you see treacherous sinkholes and
+sand traps.
+   You see a distant speck.
 
-> n
-[ The road north.                                       Score: 33  Moves: 38 ]
-You are on the road to Dardhad. On either side of the road, steep cliffs rise. The sky is a thin line of blue above you. Nowhere to go but north and south.
+> sw
+[ Table land                                            Score: 33  Moves: 41 ]
+The desert here is varied. The sand is of many colors and more
+compacted. There are table mesas dotting the landscape--steep, flat
+topped mountains that prevent you from going in certain directions.
+   There is a wild camel here.
 
-> n
-[ The road north.                                       Score: 33  Moves: 39 ]
-You are on the road to Dardhad. On either side of the road, steep cliffs rise. The sky is a thin line of blue above you. Nowhere to go but north and south.
+> practice flute
+[ Table land                                            Score: 33  Moves: 42 ]
+You sit and practice. Weak at first, your playing soon becomes acceptable, perhaps even pleasing.
 
-> n
-[ The road north.                                       Score: 33  Moves: 40 ]
-You are on the road to Dardhad. On either side of the road, steep cliffs rise. The sky is a thin line of blue above you. Nowhere to go but north and south.
+> play flute
+[ Table land                                            Score: 53  Moves: 43 ]
+The camel ceases its fidgeting and snorting and sidles up to you. It kneels and nuzzles you. Your newfound musical skill has worked wonders. It will now follow you anywhere! You recall having once been told that before you try to ride a camel, you should walk it around a bit, to get it used to your company...
 
-> n
-[ The road north.                                       Score: 33  Moves: 41 ]
-You are on the road to Dardhad. On either side of the road, steep cliffs rise. The sky is a thin line of blue above you. Nowhere to go but north and south.
+> e
+[ The desert expanse.                                   Score: 63  Moves: 44 ]
+You are on a trackless desert wasteland. The relentless sun is beating down on an endless expanse of white sand. It would be easy to get lost here, and easy to die... not pleasant thoughts. You can go in nearly any direction unless it is blocked by steep dunes.
 
-> n
-[ The road north.                                       Score: 33  Moves: 42 ]
-You are on the road to Dardhad. On either side of the road, steep cliffs rise. The sky is a thin line of blue above you. Nowhere to go but north and south.
+   There is a persian carpet here.
+   You have a camel at your service.
 
-> n
-[ The road north.                                       Score: 33  Moves: 43 ]
-You are on the road to Dardhad. On either side of the road, steep cliffs rise. The sky is a thin line of blue above you. Nowhere to go but north and south.
+> z
+[z -> wait]
+[ The desert expanse.                                   Score: 63  Moves: 45 ]
+You see a wandering bedouin. He steps up to you and regards you with agitated curiosity. He is chomping on a handrolled cigarette, now unlit, and his eyes flick back and forth between you and the camel. From his burnoose he takes a little pouch, and from this he removes a tiny stick of wood with a bit of red on one end. He strikes this against the sole of his sandal and, to your amazement, it bursts into flame. He lights his smoke and then extinguishes the little flame with a breath. He puts the amazing little stick back in the pouch and pockets it.
 
-> n
-[ A scene on the highway.                               Score: 33  Moves: 44 ]
-You are on the road to Dardhad. On either side of the road, steep cliffs rise. The sky is a thin line of blue above you. Nowhere to go but north and south.
+> drop all
+[ The desert expanse.                                   Score: 63  Moves: 46 ]
+You drop the stone.
+You drop the flute.
+You drop the bottle.
+You drop the lint.
+You drop the shoes.
+You drop the compass.
 
-The road narrow here and gets more worn and pocked.
-   There is a broken cart here.
-      There are assorted rolled-up carpets here.
-   There is a wooden wheel here.
-   There is an itinerant merchant here.
-   There is a swaybacked donkey here.
+> get carpet
+[ The desert expanse.                                   Score: 63  Moves: 47 ]
+You pick up the persian carpet.
 
-> unload cart
-[ A scene on the highway.                               Score: 33  Moves: 45 ]
-While the merchant watches you, you unload his cart.
+> ride camel
+[ More desert                                           Score: 30  Moves: 48 ]
+The camel senses your intent and kneels. Cautiously, you climb up onto the saddle, and give it a gentle slap on the flank. It takes off across the burning sands. As you ride, you hear a clattering sound, and glancing down, you see the metallic glint of something the camel has kicked up from the sand. But in a moment that's far behind you, to the west... and the camel seems intent on heading east.
 
-As you drag the heavy carpets from the cart, a tiny movement catches your eye. You investigate and discover to your wonder and amazement, that it is your little charge, the mouse. And he has the white stone the wizard gave you.
+This is a region of fine, sugary white sand. There are many steep dunes. In every direction the desert seems to go on forever.
 
-> get mouse
-[ A scene on the highway.                               Score: 33  Moves: 46 ]
-You take the mouse and place it in your pouch. It seems to perk up immediately. It's head pops up from the pocket and it places its paws on your pocket hem. You feel, absurdly, like a mother kangeroo.
+   There is a line of hoof prints.
+   You have a camel at your service.
 
-> get stone
-[ A scene on the highway.                               Score: 33  Moves: 47 ]
+> drop carpet
+[ More desert                                           Score: 30  Moves: 49 ]
+You drop the carpet.
+
+> stop camel
+[ More desert                                           Score: 30  Moves: 50 ]
+The camel halts, and kneels, allowing you to dismount.
+
+This is a region of fine, sugary white sand. There are many steep dunes. In every direction the desert seems to go on forever.
+
+   There is a line of hoof prints.
+   There is a persian carpet here.
+   You have a camel at your service.
+
+A line of camel tracks extends back across the sand. They are a temporary thing. Already, the wind is beginning to erase them.
+
+> follow prints
+[ More desert                                           Score: 40  Moves: 51 ]
+On foot now, the camel following faithfully behind you, you trace the line of foot prints. After a while, you find a brass lantern.
+
+Good thing you found the lantern when you did. The late afternoon breeze is really whipping now, erasing the camel tracks from the sand.
+
+> get lantern
+[ More desert                                           Score: 40  Moves: 52 ]
+You pick up the brass lantern.
+
+> rub lantern
+[ More desert                                           Score: 40  Moves: 53 ]
+There is a flash and a cloud of sulferous smoke. A deep voice intones, "You rubbed?" You behold in wonder an enormous genie dressed in harem pants, with a turban wrapped around his head. He wears a huge gold earring, and a bit of ivory through his nose. He regards you with obvious distaste. He doesn't seem at all grateful to you for having released him from the confines of the lantern.
+
+Come on, pal, you know what's supposed to happen next. Go ahead, ask him about it.
+
+> ask genie about possibility
+[ More desert                                           Score: 40  Moves: 54 ]
+The Genie sneers, "No wishes granted for the likes of you. You'll have to work for what you get." He throws a peculiar looking pan at your feet, and vanishes in a cloud of stinky smoke.
+
+> sift sand
+[ More desert                                           Score: 40  Moves: 55 ]
+Hey pal, there's a lot of sand in the desert This could take a while!
+
+> sift sand
+[ More desert                                           Score: 50  Moves: 56 ]
+After endlessly sifting the desert sand you have managed to find this ring. The metal of the band seems of no particular value. It might be brass. The gem set in it is not a gem at all, but rather a tiny bit of anthracite coal. There is an inscription on the inside of the band.
+
+> get ring
+[ More desert                                           Score: 50  Moves: 57 ]
+You pick up the unimpressive ring.
+
+> unroll carpet
+[ More desert                                           Score: 50  Moves: 58 ]
+All right, you UNROLL the CARPET.
+
+This is a fine persian carpet, with a courtyard motif... that is to say the pattern incorporates trellises entwined with flowers, fountains, and reposing nobles. The pile is thick and fine, the colors bold without being gaudy. You know little of rugs, but you don't have to look at the tag to know that this is a fine one.
+
+> say zalaam
+[ More desert                                           Score: 50  Moves: 59 ]
+You pronouce the magic word and the carpet gives a little flex, like a waking cat, and rises to hover at about knee heighth.
+
+> sit on carpet
+[ More desert                                           Score: 50  Moves: 60 ]
+You SIT cautiously on the hovering carpet. It remains firm beneath underneath you. It seems to tremble like a horse ready to run.
+
+There you are, safely and comfortably ready to fly. Now just say where you'ld like to go...
+
+> say sand
+[ The desert expanse.                                   Score: 83  Moves: 61 ]
+From your hovering carpet, you view your surroundings.
+
+You instruct the rug as to your destination, and it rises with stomach wrenching suddenness. The landscape falls away below, till you see the whole sweep of the kingdom, desert mountains and sea. In a twinkling, you find you have arrived at your destination. The rug slows down and cruises slowly about six feet above the SAND.
+
+You are on a trackless desert wasteland. The relentless sun is
+beating down on an endless expanse of white sand. It would be easy
+to get lost here, and easy to die... not pleasant thoughts. You can
+go in nearly any direction unless it is blocked by steep dunes.
+   There is a white stone here.
+   There is a silver flute here.
+   There is a tiny bottle here.
+      There is clear water here. (in the bottle)
+   There's a little wad of pocket lint.
+   There is a pair of ceremonial shoes here.
+   There is a persian carpet here.
+   There is a brass compass here.
+   You have a camel at your service.
+   There is a wandering Bedouin here.
+
+> get all
+[ The desert expanse.                                   Score: 83  Moves: 62 ]
+From your hovering carpet, you view your surroundings.
+
 You pick up the white stone.
+You pick up the silver flute. You pick up the tiny bottle. You pick up the pocket lint. You pick up the ceremonial shoes. You're already carrying too much weight as it is. You pick up the brass compass.
 
-> lift cart
-[ A scene on the highway.                               Score: 33  Moves: 48 ]
-Now that the cart is unloaded, lifting it proves no real challenge. You hoist it up and the merchant rolls the wheel over and fits it in place on the axel. Then, feeling really helpful, you load the rugs back on the cart. Now that the cart is fixed, the merchant climbs up onto the driver's seat and applies his whip to the poor donkey's scarred back. The donkey doesn't move. The merhant seethes and mutters, "Glue, you stupid beast. You'll be glue come Dardhad." The beast begins to pull without much enthusiasm. The merchant looks back at you, and as as afterthought, offers you a ride.
+> say sundial
+[ Minaret.                                              Score: 83  Moves: 63 ]
+From your hovering carpet, you view your surroundings.
 
-> n
-[ Above Dardhad                                         Score: 33  Moves: 49 ]
-The road finally breaks out of the canyon and into the open. You are now above Dardhad. The road winds down along a cliff face to the west, where you see it enters the main gate of the city. South of you the gloom of the canyon road extends. To the north and east are sheer drops to the valley floor.
+You instruct the rug as to your destination, and it rises with stomach wrenching suddenness. The landscape falls away below, till you see the whole sweep of the kingdom, desert mountains and sea. In a twinkling, you find you have arrived at your destination. The rug slows down and cruises slowly about six feet above the SUNDIAL.
 
-> w
-[ Dardhad market.                                       Score: 33  Moves: 50 ]
-You are in the drowded market of lower Dardhad. The palace gates
-stand imposingly shut to the west. To the north you see some shabby
-tents and impermanent looking houses. To the south are silk tents,
-and buildings made of stone and wood.
-   There is a jostling crowd here.
-   There are various vendors here.
+You are at thee highest prospect in Dhardad. From this lofty
+tower you can see the rooves of the palace, the greenery of its
+courtyards, and then, beyond the palace wall to the east, the
+crude buildings of lower Dardhad.
+   There is a persian carpet here.
+   There is a broken sundial here.
+   You have a camel at your service.
 
-> s
-[ Street of fine wares.                                 Score: 33  Moves: 51 ]
-You are in a distinctly a better part of town. The houses are quite
-fancy, all with huge imposing columns and oak doors. There is
-a some kind of shop to the south of you, and to the east you see
-an open lot, full of camels. To the northwest are the close and
-twisting streets of the ancient inner city.
-   There is a gangly mendicant here.
+> stop carpet
+[ Minaret.                                              Score: 83  Moves: 64 ]
+From your hovering carpet, you view your surroundings.
 
-> ask mendicant about himself
-[ Street of fine wares.                                 Score: 33  Moves: 52 ]
-Your attention is drawn to the gangly beggar who is doing some sort of magic trick for a small circle of unlookers. There seems to be a flame in his open palm. He is deep inconcentration with his eyes shut. In the small circle around him, amazement holds sway. Then the trick is over... and the crowd dispersed. They seem to have given him nothing for his trick.
+The rug sinks to the ground and you step off The carpet immediately rolls itself up. You realize that this is its resting position.
 
-> ask mendicant about courtyard
-[ The courtyard.                                        Score: 33  Moves: 53 ]
-The begger leads you northwest, into the old part of the city. You follow him through that impossible maze, wondering if you could ever find this route again... through alleys, backstreets, ruined corridors and finally to an ancient wall, broken mortar revealing bricks corroded as the begger's teeth. He nimbly hops the wall and shouts for you to follow. You do so and find yourself in a fragrent, shaded place.
-
-This place could make a man quite indolent. Why go anywhere, why
-do anything, when there are all these dates to eat, and this
-lush, cool, fragrant shade, and the quiet in the city's heart?
-   There is an opulent tree here.
-   There is an eroded stone birdbath here.
-      There is rain water.
-   There is a gangly mendicant here.
-
-> eat dates
-[ The courtyard.                                        Score: 33  Moves: 54 ]
-You eat and eat from the heavily laden tree. The heavy, sweet air makes you quite drowsy.
-
-Your mouse pulls itself up onto your pocket hem. It has a hungry look to it... you realize it hasn't eaten since you found it.
-
-> share dates with mouse
-[ The courtyard.                                        Score: 33  Moves: 55 ]
-Very thoughtfully, you remember your little friend the mouse. You fish it out of your pocket and feed it dates. The mendicant studies you a moment, then says, "I can't help but notice your mouse is hurt... Will you let me apply my meager talents?" He extends a hand...
-
-> give mouse to mendicant
-[ The courtyard.                                        Score: 33  Moves: 56 ]
-The mendicant takes the mouse tenderly in his left hand, and cradles him a moment by his heart. "Right that it should be in this very courtyard, under this very tree, that we should have a healing..." He turns up his right hand and put it before his pursed lips. His lids drop in concentration, and in the middle of his palm, a little flame springs up, floating just a little over his flesh. It is a very lovely, unwavering flame, and you stand mesmerized, watching it.
-
-> z
-[z -> wait]
-[ The courtyard.                                        Score: 33  Moves: 57 ]
-Time passes...
-
-> z
-[z -> wait]
-[ The courtyard.                                        Score: 33  Moves: 58 ]
-The mouse's crushed leg seems to fill out, and it's coat takes on a new sheen. What you took for discolorations from its injuries turn out to be natural spots, brown on a black field. The begger opens his eyes, the flame vanishes, and the spell you've been under for the last several minutes falls away. The begger takes up the little fellow and studies him. "This is a fine creature... fastidious and bright. It can be trained, you know, to do such things as fetch and count. Could make you a living on the streets with it," he suggests.
-
-> z
-[z -> wait]
-[ The courtyard.                                        Score: 33  Moves: 59 ]
-Time passes...
-
-> ask mendicant about flame
-[ The courtyard.                                        Score: 33  Moves: 60 ]
-The begger studies you a moment. "You look like a man of the Way. I'll tell you how to summon and use the healing flame. First, you must close your eyes and visualize the flame, then breathe it... now, if you try you might be able to heal with it."
-
-> se
-[ Street of fine wares.                                 Score: 33  Moves: 61 ]
-You hop the fence and make your way out of the dense inner city. Negotiating the mazelike alleyways and streets you find you have been able to memorize the torturous route between the courtyard and the Street of Fine Wares...
-
-You are in a distinctly a better part of town. The houses are quite
-fancy, all with huge imposing columns and oak doors. There is
-a some kind of shop to the south of you, and to the east you see
-an open lot, full of camels. To the northwest are the close and
-twisting streets of the ancient inner city.
-   There is a spotted mouse here.
-
-> n
-[ Dardhad market.                                       Score: 33  Moves: 62 ]
-You are in the drowded market of lower Dardhad. The palace gates
-stand imposingly shut to the west. To the north you see some shabby
-tents and impermanent looking houses. To the south are silk tents,
-and buildings made of stone and wood.
-   There is a jostling crowd here.
-   There are various vendors here.
-   There is a spotted mouse here.
-
-> w
-[ Before the palace gate.                               Score: 33  Moves: 63 ]
-You stand before the palace gates. The gates are set in an imposing
-unscalable wall. The bars of the gate are heavy and close-set.
-   There is a key ring here.
-   There is a guard sleeping on the other side of the bars.
-   There is a spotted mouse here.
-
-> fetch key
-[ A dungeon cell.                                        Score: 3  Moves: 64 ]
-You have a brilliant idea. You dispatch your mouse through the bars to get the keys. Incredibly enough, the mouse seems to understand perfectly well. It scurries onto the bench and gnaws through the loop holding the keyring. You are thinking you're home free, when the loop gives and the chain hits the bench with a clatter. The guard comes awake, and spies first the mouse, then you. He sees your scheme instantly and gives a loud cry.
-
-Rough hands seize you, and pin your arms. You find yourself surrounded by the royal guard. You struggle and it invites a blow alongside your head. Consciousness drains from your body... when you come to you find...
-
-You are in a dungeon. You are in deep. The door on the east wall
-is shut. It has close-set bars. Not much better than the place you
-started this adventure.
-   There is a key ring here.
-   There is a drainage hole.
-
-   There is some stinky cheese here.
-   There is a guard sleeping on the other side of the bars.
-
-> put cheese in hole
-[ A dungeon cell.                                        Score: 3  Moves: 65 ]
-You regret the stupidity that has brought you to this place. Your head hurts and you are terribly hungry.
-
-You place the cheese in the hole.
-
-> z
-[z -> wait]
-[ A dungeon cell.                                        Score: 3  Moves: 66 ]
-Time passes...
-
-> z
-[z -> wait]
-[ A dungeon cell.                                        Score: 3  Moves: 67 ]
-Time passes...
-
-> z
-[z -> wait]
-[ A dungeon cell.                                        Score: 3  Moves: 68 ]
-Time passes...
-
-> z
-[z -> wait]
-[ A dungeon cell.                                        Score: 3  Moves: 69 ]
-Time passes...
-
-> z
-[z -> wait]
-[ A dungeon cell.                                        Score: 3  Moves: 70 ]
-Time passes...
-
-> z
-[z -> wait]
-[ A dungeon cell.                                        Score: 3  Moves: 71 ]
-Time passes...
-
-> z
-[z -> wait]
-[ A dungeon cell.                                        Score: 3  Moves: 72 ]
-Time passes...
-
-> z
-[z -> wait]
-[ A dungeon cell.                                        Score: 3  Moves: 73 ]
-You hear a scraping and chittering sound. You look down and see your little friend the spotted mouse poking his head up from the drain. He scurries into the room and makes short work of the cheese.
-
-Time passes...
-
-> z
-[z -> wait]
-[ A dungeon cell.                                        Score: 3  Moves: 74 ]
-Time passes...
-
-> fetch key
-[ A dungeon cell.                                        Score: 3  Moves: 75 ]
-The mouse crawls out through the bars, across the room beyond the dungeon door, and up onto the bench the dozing guard is reclining on. It nibbles through the loop holding the key ring in a trice. Before the keyring can hit the ground, it catches it in its mouth and carries it faithfully back to you.
-
-> unlock door with key
-[ A dungeon cell.                                        Score: 3  Moves: 76 ]
-You unlock the door with the key.
-
-> get mouse
-[ A dungeon cell.                                        Score: 3  Moves: 77 ]
-You take the mouse and place it in your pouch. It seems to perk up immediately. It's head pops up from the pocket and it places its paws on your pocket hem. You feel, absurdly, like a mother kangeroo.
-
-> e
-[ Dungeon Hallway.                                       Score: 3  Moves: 78 ]
-You are in a narrow passage that runs east from the cell. Nowhere
-to go but east. The guard sleeps on the bench... do not disturb.
-   There is a spotted mouse here.
-
-> e
-[ Meeting of hallways.                                   Score: 3  Moves: 79 ]
-You've come to a junction. A hallway extends to the south. There is a
-low arch to the north. Your cell is west of here. A sign says it on
-the wall spells it all out. "North to minaret/South to guards quarters/
-West to deep detention." Not a difficult choice, perhaps.
-   There is a spotted mouse here.
-
-> n
-[ The spiral stairway.                                   Score: 3  Moves: 80 ]
+> d
+[ The spiral stairway.                                  Score: 73  Moves: 65 ]
 You are on a set of spiral steps. They climb up into light, and extend
 a short way's down into darkness. To your south is a dimly lit stone
 passageway.
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > d
-[ The bottom of the stairs.                              Score: 3  Moves: 81 ]
+[ The bottom of the stairs.                             Score: 73  Moves: 66 ]
 It is dark. You can't see anything.
 
 > close eyes
-[ The bottom of the stairs.                              Score: 3  Moves: 82 ]
+[ The bottom of the stairs.                             Score: 73  Moves: 67 ]
 All right, you CLOSE the EYES.
 
 > visualize match
-[ The bottom of the stairs.                              Score: 3  Moves: 83 ]
+[ The bottom of the stairs.                             Score: 73  Moves: 68 ]
 Your eyes closed tightly, you visualize the MATCH.
 
 > summon match
-[ The bottom of the stairs.                              Score: 3  Moves: 84 ]
+[ The bottom of the stairs.                             Score: 73  Moves: 69 ]
 Very well, the MATCH is here now.
 
 > get match
-[ The bottom of the stairs.                              Score: 3  Moves: 85 ]
+[ The bottom of the stairs.                             Score: 73  Moves: 70 ]
 You pick up the flaming match.
 
+> wear shoes
+[ The bottom of the stairs.                             Score: 73  Moves: 71 ]
+You put on the shoes.
+
 > break hinges
-[ The bottom of the stairs.                              Score: 3  Moves: 86 ]
+[ The bottom of the stairs.                             Score: 73  Moves: 72 ]
 You kick at the door with your heavy shoes, and the ancient metal crumbles away to rust. You hear a hissing sound as new air floods into the time capsule chamber, on the east wall.
 
 > e
-[ Time capsule chamber.                                  Score: 3  Moves: 87 ]
+[ Time capsule chamber.                                 Score: 73  Moves: 73 ]
 You have crawled into a very cramped space, the time capsule of
 a long dead prince. It contains none of the expected riches.
 You can still smell the old air, unchanged for who knows how
 long... but now new air floods the chamber.
    There is an ancient book here.
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > get book
-[ Time capsule chamber.                                  Score: 3  Moves: 88 ]
+[ Time capsule chamber.                                 Score: 73  Moves: 74 ]
 You pick up the ancient book.
 
 > memorize maps
-[ Time capsule chamber.                                  Score: 3  Moves: 89 ]
+[ Time capsule chamber.                                 Score: 73  Moves: 75 ]
 All right, you MEMORIZE the MAPS.
 
 Now you know all the secret passages in the palace, and the devices that lead into them.
 
 > w
-[ The bottom of the stairs.                              Score: 3  Moves: 90 ]
+[ The bottom of the stairs.                             Score: 73  Moves: 76 ]
 This is a very tiny space at the bottom end of the steps.
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > u
-[ The spiral stairway.                                   Score: 3  Moves: 91 ]
+[ The spiral stairway.                                  Score: 73  Moves: 77 ]
 You are on a set of spiral steps. They climb up into light, and extend
 a short way's down into darkness. To your south is a dimly lit stone
 passageway.
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > extinguish match
-[ The spiral stairway.                                   Score: 3  Moves: 92 ]
+[ The spiral stairway.                                  Score: 73  Moves: 78 ]
 All right, you EXTINGUISH the MATCH.
 
 > s
-[ Meeting of hallways.                                   Score: 3  Moves: 93 ]
+[ Meeting of hallways.                                  Score: 73  Moves: 79 ]
 You've come to a junction. A hallway extends to the south. There is a
 low arch to the north. Your cell is west of here. A sign says it on
 the wall spells it all out. "North to minaret/South to guards quarters/
 West to deep detention." Not a difficult choice, perhaps.
    There is a loose brick here.
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > push brick
-[ Behind the dungeon wall.                               Score: 3  Moves: 94 ]
+[ Behind the dungeon wall.                              Score: 73  Moves: 80 ]
 You push the brick and the catch is tripped. You push against the sign and it swings inward. You step through into darkness, and the door swings shut after you, clicking firmly into place.
 
 You are in a narrow passageway behind the dungeon wall. You know from the diagrams in Habib's book that there is a sluice at the south end of this tunnel, which will take you completely out of the palace. To get deeper into the palace you must go north. There is no light here, but having memorized the book, you are confident you can make your way by feel. Perhaps the most important feature of this tiny space is a loose board, just above your head when you come through the hinged sign.
 
-   There is a spotted mouse here.
-
-> lift board
-[ Behind the dungeon wall.                              Score: 33  Moves: 95 ]
-You lift the board and recover your belongings.
-
-> get stone
-[ Behind the dungeon wall.                              Score: 33  Moves: 96 ]
-You already have the stone.
-
-> get flute
-[ Behind the dungeon wall.                              Score: 33  Moves: 97 ]
-You think to examine the book, and find its pages are all blank.
-
-You already have the flute.
-
-> get bottle
-[ Behind the dungeon wall.                              Score: 33  Moves: 98 ]
-You already have the bottle.
-
-> get lint
-[ Behind the dungeon wall.                              Score: 33  Moves: 99 ]
-You already have the lint.
-
-> get compass
-[ Behind the dungeon wall.                             Score: 33  Moves: 100 ]
-You study the compass and get your bearings.
-
-> get shoes
-[ Behind the dungeon wall.                             Score: 33  Moves: 101 ]
-You pick up the ceremonial shoes.
-
-> look
-[ Behind the dungeon wall.                             Score: 33  Moves: 102 ]
-You are in a narrow passageway behind the dungeon wall. You know from the diagrams in Habib's book that there is a sluice at the south end of this tunnel, which will take you completely out of the palace. To get deeper into the palace you must go north. There is no light here, but having memorized the book, you are confident you can make your way by feel. Perhaps the most important feature of this tiny space is a loose board, just above your head when you come through the hinged sign.
-
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > n
-[ Bottom of the shaft.                                 Score: 33  Moves: 103 ]
-After deliberating, you decide to go N.
-
+[ Bottom of the shaft.                                  Score: 73  Moves: 81 ]
 According to Habib's book, this shaft is the bottom of a dumb-waiter
 that once served the entire palace, but was already long unused in
 his day. A rope dangles down from the darkness above. To get out
 of the palace, it's south you'll want to go. If you want to get in
 deeper... upward ho!
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > u
-[ Top of shaft.                                        Score: 33  Moves: 104 ]
+[ Top of shaft.                                         Score: 73  Moves: 82 ]
 This is the top of the dumbwaiter shaft. You could go back down,
 or through the hinged flap into the royal banquet hall.
 From the silence, you sense there is noone presently in the hall.
 There is a little crawlway to the north.
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > s
-[ Banquet Hall.                                        Score: 33  Moves: 105 ]
+[ Banquet Hall.                                         Score: 73  Moves: 83 ]
+You think to examine the book, and find its pages are all blank.
+
 All is quiet in the royal banquet hall... once the scene of festivity
 during the reign of Habib the Good, it has not been used in a terribly
 long time. Gone are the great tables, the comfortable chairs, the
@@ -663,10 +579,10 @@ wonderful tapestries. Who knows what the Angry King has done with
 these things. The great oaken door to the main hall is locked. The
 only way out is by turning the painting.
    There is a royal portrait on the wall.
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > turn painting
-[ Another secret passageway.                           Score: 33  Moves: 106 ]
+[ Another secret passageway.                            Score: 73  Moves: 84 ]
 You turn the painting a bit and you hear the tumblers of a hidden mechanism. A whole section of wall slides open and you step through quickly. The sliding panel hisses shut behind you.
 
 You are in another of the secret passageways, this one between
@@ -674,56 +590,98 @@ the walls of the main floor of the palace. To the north is a
 curtain that hides the secret passage from casual eyes in the royal
 bedroom. From the south, light filters into the room from a tiny
 open window.
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > n
-[ Royal bed chamber.                                   Score: 33  Moves: 107 ]
+[ Royal bed chamber.                                    Score: 73  Moves: 85 ]
 These are the bedchambers of the king. You expect more lavish
 furnishings than this. All there is is a narrow bed. The window has
 been bricked over, and the door out to the main hall is locked from
 the outside. The way out is through the curtain on the south wall.
    There is a dressing mirror here.
-   There is a spotted mouse here.
+   You have a camel at your service.
    There is a person entranced before the mirror.
 
 > throw compass at mirror
-[ Royal bed chamber.                                   Score: 33  Moves: 108 ]
+[ Royal bed chamber.                                    Score: 73  Moves: 86 ]
 You throw the compass at the mirror. It sails through the air and smashes into the glass. What happens next is truly remarkable. For an instant, the mirror frame seems to become a doorway, leading to the throne room. In it, you see the angry king, rising in shock from the throne. His face contorts in pain, then becomes pale... no, transparent! His royal robes collapse, and in the next instant he is gone entirely. A beam of light springs from the place where he was and passes through the mirror frame into the body of the enraptured man, who now trembles and staggers back from the mirror. He sits on the bed and holds his hands up before his face. You realise that this is the legendary Good King Habib. There is a commotion in the hallway and a pounding at the door... you realize you had best get out before anyone enters and assumes you are some sort of assassin.
 
 > get compass
-[ Royal bed chamber.                                   Score: 33  Moves: 109 ]
+[ Royal bed chamber.                                    Score: 73  Moves: 87 ]
 You pick up the brass compass.
 
 > s
-[ Another secret passageway.                           Score: 33  Moves: 110 ]
+[ Another secret passageway.                            Score: 73  Moves: 88 ]
 You are in another of the secret passageways, this one between
 the walls of the main floor of the palace. To the north is a
 curtain that hides the secret passage from casual eyes in the royal
 bedroom. From the south, light filters into the room from a tiny
 open window.
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > s
-[ Slanting roof.                                       Score: 33  Moves: 111 ]
+[ Slanting roof.                                        Score: 73  Moves: 89 ]
 You have climbed out the tiny window onto a sharply slanting roof.
 You find yourself sliding, falling, and though you try to gain
 some hold, you continue to fall. You tumble off the edge of the
 roof and land in some shrubbery.
-   There is a spotted mouse here.
+   You have a camel at your service.
 
 > look
-[ The courtyard.                                       Score: 33  Moves: 112 ]
+[ The courtyard.                                        Score: 73  Moves: 90 ]
 This place could make a man quite indolent. Why go anywhere, why
 do anything, when there are all these dates to eat, and this
 lush, cool, fragrant shade, and the quiet in the city's heart?
    There is an opulent tree here.
    There is an eroded stone birdbath here.
-      There is rain water.
-   There is a spotted mouse here.
-   There is a gangly mendicant here.
+      There is rain water. (in the birdbath)
+   You have a camel at your service.
+
+> dream
+[ Land's end.                                           Score: 73  Moves: 91 ]
+You close your eyes and drift off to sleep...
+
+You are on a tiny island of sand with the raging sea on all sides.
+   There is a candystriped lighthouse here.
+   You have a camel at your service.
+
+> u
+[ The beacon.                                           Score: 73  Moves: 92 ]
+This is the top of the lighthouse tower. While you climbed the
+long spiraling stair, night seems to have fallen. There are dark
+clouds over the ocean, and unspeakable forms haunting the sky.
+Just the sort of night when a lighthouse beacon would come in handy.
+   There is an impressive electrical switch here.
+   There is a huge parabolic reflector here.
+   There is a little pile here.
+   You have a camel at your service.
+
+> close eyes
+[ The beacon.                                           Score: 73  Moves: 93 ]
+All right, you CLOSE the EYES.
+
+> visualize flame
+[ The beacon.                                           Score: 73  Moves: 94 ]
+Your eyes closed tightly, you visualize the FLAME.
+
+> exhale flame
+[ The beacon.                                           Score: 73  Moves: 95 ]
+You blow gently into the cupped palm of your hand. You feel the warmth of your breath, and sense, perhaps, a brightening of the darkness behind your closed eyes... but you have no way of being certain the flame is there.
+
+> put flame in reflector
+[ The courtyard.                                        Score: 73  Moves: 96 ]
+By feel, because you dare not open your eyes... you lift the flame up before the reflector. Instantly, its light, already so strong, is amplified ten thousand fold. You are bathed in light. The old man falls to his knees and covers his eyes. The radiance spreads out into the night of chaos beyond the lighthouse panes. Over the ocean the great clouds cease to roil and spew their savage bolts. They lift, revealing that it is still daytime. On the newly tranquil horizon, you see a sail boat turn toward land, its sails filling with wind. And over the chaos to the west, a great calmness settles. You look down at the beach below, and the last image of the dream is of a young woman on the shore turning toward you, and a blue flower in her hair, rising like a butterfly, fluttering toward you on the freshets of consciousness that scatter the dream to mist.
+
+This place could make a man quite indolent. Why go anywhere, why
+do anything, when there are all these dates to eat, and this
+lush, cool, fragrant shade, and the quiet in the city's heart?
+   There is an opulent tree here.
+   There is an eroded stone birdbath here.
+      There is rain water. (in the birdbath)
+   You have a camel at your service.
 
 > se
-[ Street of fine wares.                                Score: 33  Moves: 113 ]
+[ Street of fine wares.                                 Score: 73  Moves: 97 ]
 You hop the fence and make your way out of the dense inner city. Negotiating the mazelike alleyways and streets you find you have been able to memorize the torturous route between the courtyard and the Street of Fine Wares...
 
 You are in a distinctly a better part of town. The houses are quite
@@ -731,66 +689,106 @@ fancy, all with huge imposing columns and oak doors. There is
 a some kind of shop to the south of you, and to the east you see
 an open lot, full of camels. To the northwest are the close and
 twisting streets of the ancient inner city.
-   There is a spotted mouse here.
-
-> n
-[ Dardhad market.                                      Score: 33  Moves: 114 ]
-You are in the drowded market of lower Dardhad. The palace gates
-stand imposingly shut to the west. To the north you see some shabby
-tents and impermanent looking houses. To the south are silk tents,
-and buildings made of stone and wood.
-   There is a jostling crowd here.
-   There are various vendors here.
-   There is a spotted mouse here.
-
-> n
-[ Street of Thieves.                                   Score: 33  Moves: 115 ]
-You are on the infamous street of thieves. The open market of Dardhad
-is to your south. There are many locked private dwellings on the
-street. There is a rather nice looking house with a bright red door
-to the northwest, and an inn east of you.
-   There is a spotted mouse here.
-
-> nw
-[ Street of Thieves.                                    Score: 3  Moves: 116 ]
-You make your way through the press of humanity. You have never in your life been in the middle of so many people. You are shoved and manhandled at every turn. You have a sudden awareness of rogues and cutpurses. There are rough looking people everywhere. Someone collides with you, and you fall, you'll have to look around to see where you are.
-
-> nw
-[ Street of Thieves.                                    Score: 3  Moves: 117 ]
-You have found an asimi on the ground.
+   You have a camel at your service.
+   There is a gangly mendicant here.
 
 > look
-[ Street of Thieves.                                    Score: 3  Moves: 118 ]
-You are on the infamous street of thieves. The open market of Dardhad
-is to your south. There are many locked private dwellings on the
-street. There is a rather nice looking house with a bright red door
-to the northwest, and an inn east of you.
-   There is a copper asimi here.
-   There is a spotted mouse here.
+[ Street of fine wares.                                 Score: 73  Moves: 98 ]
+Your attention is drawn to the gangly beggar who is doing some sort of magic trick for a small circle of unlookers. There seems to be a flame in his open palm. He is deep inconcentration with his eyes shut. In the small circle around him, amazement holds sway. Then the trick is over... and the crowd dispersed. They seem to have given him nothing for his trick.
 
-> nw
-[ Before the stone house.                               Score: 3  Moves: 119 ]
-You stand on the porch of a very old stone house. The street of
-thieves with its noisy bustle is southeast of here. There is a narrow
-looking alley to your south, in the shadow of the palace wall.
-   There is a heavy oaken door here.
-   There is a spotted mouse here.
+You are in a distinctly a better part of town. The houses are quite
+fancy, all with huge imposing columns and oak doors. There is
+a some kind of shop to the south of you, and to the east you see
+an open lot, full of camels. To the northwest are the close and
+twisting streets of the ancient inner city.
+   You have a camel at your service.
+   There is a gangly mendicant here.
 
-> look
-[ Before the stone house.                               Score: 3  Moves: 120 ]
-You stand on the porch of a very old stone house. The street of
-thieves with its noisy bustle is southeast of here. There is a narrow
-looking alley to your south, in the shadow of the palace wall.
-   There is a heavy oaken door here.
-   There is a spotted mouse here.
+> close eyes
+[ Street of fine wares.                                 Score: 73  Moves: 99 ]
+All right, you CLOSE the EYES.
 
-> knock on door
-The door opens and it is the Magii. He admits you into the Transit House and stands a moment, looking out the door as you accustome yourself to the gloom of the anteroom. Outside, bells have started ring and chanters are shouting joy from the minarets. The mage says, simply, "This is what needed doing. Welcome to our brotherhood Omar, apprentice no more. Wizard now, and Hero." He shuts the door and leads you back to the inner chamber, where your brother's and sisters sit. You are led to a place of honor at the head of the table, the wizard personally presents you with a staff and a ring, and all rise to applaud the grand wizard king of New Dardhek.
+> heal mendicant
+[ Street of fine wares.                                Score: 73  Moves: 100 ]
+You focus your concentration and picture in your mind what the MENDICANT would look like, healthy. You feel a great affinity with the MENDICANT at this moment.
+
+The mendicant is a new man. Amazing what a difference the teeth make in his appearance, and apparently in his attitude. He thanks you again and again for healing his teeth.
+
+> remove shoes
+[ Street of fine wares.                                Score: 73  Moves: 101 ]
+All right, you REMOVE the SHOES.
+
+You remember the wizards stern last words. Don't go misplacing any of the things I gave you...
+
+> get shoes
+[ Street of fine wares.                                Score: 73  Moves: 102 ]
+You pick up the ceremonial shoes.
+
+> close eyes
+[ Street of fine wares.                                Score: 73  Moves: 103 ]
+All right, you CLOSE the EYES.
+
+> visualize carpet
+[ Street of fine wares.                                Score: 73  Moves: 104 ]
+Your eyes closed tightly, you visualize the CARPET.
+
+> summon carpet
+[ Street of fine wares.                                Score: 83  Moves: 105 ]
+Very well, the CARPET is here now.
+
+> unroll carpet
+[ Street of fine wares.                                Score: 83  Moves: 106 ]
+All right, you UNROLL the CARPET.
+
+This is a fine persian carpet, with a courtyard motif... that is to say the pattern incorporates trellises entwined with flowers, fountains, and reposing nobles. The pile is thick and fine, the colors bold without being gaudy. You know little of rugs, but you don't have to look at the tag to know that this is a fine one.
+
+> say zalaam
+[ Street of fine wares.                                Score: 83  Moves: 107 ]
+You pronouce the magic word and the carpet gives a little flex, like a waking cat, and rises to hover at about knee heighth.
+
+> sit on carpet
+[ Street of fine wares.                                Score: 83  Moves: 108 ]
+You SIT cautiously on the hovering carpet. It remains firm beneath underneath you. It seems to tremble like a horse ready to run.
+
+There you are, safely and comfortably ready to fly. Now just say where you'ld like to go...
+
+> inventory
+[ Street of fine wares.                                Score: 83  Moves: 109 ]
+From your hovering carpet, you view your surroundings.
+
+You're carrying:
+   white stone
+   silver flute
+   tiny bottle
+      There is clear water here. (in the bottle)
+   pocket lint
+   unimpressive ring
+   brass lantern
+   blue flower
+   ceremonial shoes
+   unlit match
+   brass compass
+   blank book
+You're wearing:
+   simple tunic
+
+> score
+From your hovering carpet, you view your surroundings.
+
+Your score is 83 (out of 83 possible).
+You have visited 31 locations (out of 71 in the game)
+
+> say dardhad
+From your hovering carpet, you view your surroundings.
+
+You instruct the rug as to your destination, and it rises with stomach wrenching suddenness. The landscape falls away below, till you see the whole sweep of the kingdom, desert mountains and sea. In a twinkling, you find you have arrived at your destination. The rug slows down and cruises slowly about six feet above the DARDHAD.
+
+Your carpet sails into the crowded marketplace. The people step back at first, and a momentary hush falls; then, all at once they surge forward, shouting, waving, jostling one another to have a better look at you. In the crowd you see the Mage Bartholomo, smiling broadly; there are chanters in the minarets of the palace, and they are singing out in joy. Bartholomo steps forward, and offers you a hand from your carpet. "Welcome back to Dardhad, Omar. You are truly the hero, and much beloved to these people. You have saved the kingdom from the the reign of the Angry King. It goes without saying you are a wizard... what might be of more interest to you is this fact which you may have guessed... you are the son of Habib, cast out when the Angry King took over. Come... let us go to the palace, that you might properly meet your father, Wizard Omar." And so saying, the Magii Bartholomo leads you through the cheering throng toward the open palace gates.
 
 ***** You have won! *****
 
-Your score is 3 (out of 83 possible).
-You have visited 36 locations (out of 71 in the game)
+Your score is 83 (out of 83 possible).
+You have visited 31 locations (out of 71 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

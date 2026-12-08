@@ -151,7 +151,7 @@ You struggle up branch by branch till you reach the tallest part of the tree.
 
 You are perched somewhat precariously on a limb near the top of a tall tree.
    There is a bird's nest here.
-      You see a golden egg.
+      You see a golden egg. (in the nest)
    You can see the castle in the moonlight to the south through the trees.
 
 > get egg
@@ -228,7 +228,7 @@ You are in the west end of the great hall.  A door is open to the west.
 Stairs lead down to the castle courtyard.  More of the great hall lies to the
 east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
-      There is an abundance of fire wood.
+      There is an abundance of fire wood. (in the fireplace)
 
 > e
 [ East hall                                             Score: 25  Moves: 38 ]
@@ -268,7 +268,7 @@ You are in the west end of the great hall.  A door is open to the west.
 Stairs lead down to the castle courtyard.  More of the great hall lies to the
 east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
-      There is an abundance of fire wood.
+      There is an abundance of fire wood. (in the fireplace)
 
 > w
 [ Catwalk                                               Score: 35  Moves: 44 ]
@@ -306,7 +306,7 @@ You are in the west end of the great hall.  A door is open to the west.
 Stairs lead down to the castle courtyard.  More of the great hall lies to the
 east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
-      There is an abundance of fire wood.
+      There is an abundance of fire wood. (in the fireplace)
 
 > d
 [ Courtyard                                             Score: 35  Moves: 51 ]
@@ -557,7 +557,7 @@ You are in the west end of the great hall.  A door is open to the west.
 Stairs lead down to the castle courtyard.  More of the great hall lies to the
 east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
-      There is an abundance of fire wood.
+      There is an abundance of fire wood. (in the fireplace)
 
 > e
 [ East hall                                             Score: 10  Moves: 93 ]
@@ -649,7 +649,7 @@ You are in the west end of the great hall.  A door is open to the west.
 Stairs lead down to the castle courtyard.  More of the great hall lies to the
 east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
-      There is an abundance of fire wood.
+      There is an abundance of fire wood. (in the fireplace)
 
 > d
 [ Courtyard                                            Score: 85  Moves: 107 ]
@@ -745,7 +745,7 @@ You are in the west end of the great hall.  A door is open to the west.
 Stairs lead down to the castle courtyard.  More of the great hall lies to the
 east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
-      There is an abundance of fire wood.
+      There is an abundance of fire wood. (in the fireplace)
 
 > e
 [ East hall                                            Score: 10  Moves: 122 ]
@@ -768,7 +768,9 @@ You are in a secret passageway.  There are exits to the east and to the west.
 > e
 [ Treasure room                                        Score: 60  Moves: 125 ]
 You are in the Baron's treasure room.
-   There are many gold bars here. You see a small silver cross on a silver chain. There is an open doorway in the middle of the west wall.
+   There are many gold bars here.
+   You see a small silver cross on a silver chain.
+   There is an open doorway in the middle of the west wall.
 
 > get cross
 [ Treasure room                                        Score: 60  Moves: 126 ]
@@ -900,7 +902,7 @@ You are in the west end of the great hall.  A door is open to the west.
 Stairs lead down to the castle courtyard.  More of the great hall lies to the
 east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
-      There is an abundance of fire wood.
+      There is an abundance of fire wood. (in the fireplace)
 
 > d
 [ Courtyard                                            Score: 75  Moves: 147 ]
@@ -1000,7 +1002,7 @@ You are in the west end of the great hall.  A door is open to the west.
 Stairs lead down to the castle courtyard.  More of the great hall lies to the
 east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
-      There is an abundance of fire wood.
+      There is an abundance of fire wood. (in the fireplace)
 
 > push fireplace
 [ Passage                                              Score: 35  Moves: 159 ]
@@ -1117,7 +1119,7 @@ You are in the west end of the great hall.  A door is open to the west.
 Stairs lead down to the castle courtyard.  More of the great hall lies to the
 east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
-      There is an abundance of fire wood.
+      There is an abundance of fire wood. (in the fireplace)
 
 > d
 [ Courtyard                                           Score: 105  Moves: 173 ]
@@ -1215,7 +1217,22 @@ As you caress her you feel the earth move and bells ringing in the distance. Oh 
 You have successfully reached the end of CRUSADE ADVENTURE!
 
    There is an unlit torch nearby.
-   There is a box of wooden matches. You see a large, sharp battle axe. The Baron's silver suit of armor stands nearby. You see a book of adventure game hints. You see a rare 1st edition of Sir Walter Scott. There is a large diamond. You see a jeweled urn. There is a large skull nearby. There is a large bag of precious rubies. You see a jewel-encrusted, golden treasure chest. There are many gold bars here. You see a small silver cross on a silver chain. The guard's keys are on the ground. You see a golden egg. There is a an old brass key here. You see the Baron's horse is grazing nearby.
+   There is a box of wooden matches.
+   You see a large, sharp battle axe.
+   The Baron's silver suit of armor stands nearby.
+   You see a book of adventure game hints.
+   You see a rare 1st edition of Sir Walter Scott.
+   There is a large diamond.
+   You see a jeweled urn.
+   There is a large skull nearby.
+   There is a large bag of precious rubies.
+   You see a jewel-encrusted, golden treasure chest.
+   There are many gold bars here.
+   You see a small silver cross on a silver chain.
+   The guard's keys are on the ground.
+   You see a golden egg.
+   There is a an old brass key here.
+   You see the Baron's horse is grazing nearby.
 
 > get brass key
 [ VICTORY!!                                           Score: 325  Moves: 187 ]

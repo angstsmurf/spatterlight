@@ -127,7 +127,7 @@ Well... you made it, but I wouldn't advise going back, as the fence has fallen d
   To the West, out in the tunnel, you can hear water cascading into
   the gap in the tunnel floor.
      There's a set of blue denim overalls hanging here,
-        and a patch pocket
+        and a patch pocket (in the overalls)
      ============
 
 > open pocket
@@ -492,7 +492,7 @@ You have opened the gate with the key.
      There is a doormat here.
      There is a wicker basket here.
      There's a magazine rack on the floor.
-        There's a dog-eared magazine here.
+        There's a dog-eared magazine here. (in the rack)
      There is a faded yellow notice on the wall.
      There is a catflap in the East wall.
      There is a featureless door on the South wall.
@@ -672,7 +672,7 @@ The scenery becomes a blur (well, MORE of a blur, really) as the mat transports 
   This is the waiting room of a veterinary surgeon.  Behind you, to
   the West, are the 539 steps.
      There's a magazine rack on the floor.
-        There's a dog-eared magazine here.
+        There's a dog-eared magazine here. (in the rack)
      There is a faded yellow notice on the wall.
      There is a catflap in the East wall.
      There is a rusty key here.
@@ -894,7 +894,7 @@ Just as you fumble the last turn of the knot, the rope slithers off the ring, an
   Midden. To the West, there is a blank wall.
      There's a broken trapdoor lying on the floor.
      There is a collapsed inflatable ladder here.
-        There's a cartridge slot
+        There's a cartridge slot (in the ladder)
      ============
 
 > get ladder
@@ -1312,7 +1312,7 @@ You pick up the eternal flame.
   There is a dark opening to the South.   The torture  chamber
   is West from here.
      There is a collapsed inflatable ladder here.
-        There's a cartridge slot
+        There's a cartridge slot (in the ladder)
      Harvey is here.
      There is a rubber bone lying near your feet.
      ============
@@ -1338,7 +1338,7 @@ You drop the glider.
   There is a dark opening to the South.   The torture  chamber
   is West from here.
      There is a collapsed inflatable ladder here.
-        There's a cartridge slot
+        There's a cartridge slot (in the ladder)
      Harvey is here.
      There is a rubber bone lying near your feet.
      ============
@@ -1425,7 +1425,7 @@ You pick up the hang glider.
 [ The clifftop                                        Score: 112  Moves: 162 ]
 The eternal flame goes out without warning.  Isn't that just the kind of thing you'd expect?  This quest is a bummer, I tell you.
 
-You don't see any flame here.
+What flame?  There is no flame here.
 
 > fly glider
 [ On the Road                                         Score: 113  Moves: 163 ]

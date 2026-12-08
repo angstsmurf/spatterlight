@@ -1,0 +1,640 @@
+
+Loading game...
+
+│                    _____                                                   │
+│                   (░_░_░)                                                  │
+│                    ||| |                                                   │
+│                    /// \                                                   │
+│                   ///   \        We've bottled this one up for long enough.│
+│  What?           ///     \                                                 │
+│  No Low alcohol |░MINERAL█|          It's time the cork was let out of the │
+│                 |░░WATER██|           bottle on SLYsoftwares latest game.  │
+│                  \\\     /                                                 │
+│                   )))   (           WHAT? NO ALCOHOL FREE MINERAL WATER?!  │
+│                  /       \                                                 │
+│                 (_________)                                                │
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+The Plot (Revised and shortened):
+
+The aim of the game is to cast a spell on some objects to change them into a chip which may be used to complete the game.
+
+For a full game plot see the end of the instructions.
+
+[Press any key...]
+
+[ Nest.                                                   Score: 0  Moves: 0 ]
+The nest is made from bird guano and large branches, the large branches are
+interlaced with smaller ones, the nest is perfect in almost every way.
+   There is a small twig sticking out of the nest here.
+
+> pull twig
+[ Bottom of Tree.                                        Score: 40  Moves: 1 ]
+The nest deteriorates and you fall to the ground multitudinous months later.
+
+The tree which looms above you is unbelievably large, you are amazed that anyone could ever be able to climb down it. The ground is soft and mushy, your feet start to sink, you have to keep moving or you will sink into the swampy ground and your quest will surly be over. A gravel path leads off to the east and the branches of the tree lead up.
+
+> e
+[ Crossroads.                                            Score: 40  Moves: 2 ]
+The crossroads at which your are standing is at the top of a large cliff, it leads off into three directions, north, west and east. To the east is a church and to the west an unbelievably large tree of some sort, it is hard to see anything to the north as there is quite a heavy mist, you strain your eyes and just manage to see another crossroads. You could also go straight down the side of the mountain.
+
+> n
+[ Crossroad.                                             Score: 40  Moves: 3 ]
+ The crossroad has three turnings, northwest, south and northeast. You cannot
+see what lies to the northeast or northwest but can see a crossroads to the
+south. The seems to be getting constantly thicker.
+   A sign has been driven into the road here.
+
+> nw
+[ Outside Shack.                                         Score: 40  Moves: 4 ]
+You are standing outside the cottage which is to the west. A path leads from where you're standing to the southeast where there is a crossroad. As you look around you can just manage to see a ritual ground to the east, there doesn't seem to be any apparent way to get to it from here though.
+
+> w
+[ Inside Shack.                                          Score: 40  Moves: 5 ]
+ The shack is quite small, there is some sort of small attachment to the
+outside of the shack, you can see an object glowing inside it but you cannot
+get in. Shelves line the walls of the shack, each shelf containing something
+different. One shelf is full of books, another has jars on it. There are some
+truly amazing things here. You feel like taking some of the more fanciful
+things but that would be immoral, wouldn't it?
+   There is a glass jar here.
+
+> open jar
+[ Inside Attachment to Shack.                           Score: 733  Moves: 6 ]
+An opening has appeared in the wall which blocked your way to the attachment, you walk through the small hole into the other small room.
+
+ The small attachment is only large enough to squat-down in, a small table is
+in the left-most corner. There is an opening to the east leading back into the
+shack. You start to feel claustrophobic and want to SHOUT.
+   There is a gray stone here.
+
+> get gray stone
+[ Inside Attachment to Shack.                           Score: 733  Moves: 7 ]
+You pick up the gray stone.
+
+> e
+[ Inside Shack.                                         Score: 733  Moves: 8 ]
+ The shack is quite small, there is some sort of small attachment to the
+outside of the shack, you can see an object glowing inside it but you cannot
+get in. Shelves line the walls of the shack, each shelf containing something
+different. One shelf is full of books, another has jars on it. There are some
+truly amazing things here. You feel like taking some of the more fanciful
+things but that would be immoral, wouldn't it?
+   There is a glass jar here.
+
+> e
+[ Outside Shack.                                        Score: 733  Moves: 9 ]
+You are standing outside the cottage which is to the west. A path leads from where you're standing to the southeast where there is a crossroad. As you look around you can just manage to see a ritual ground to the east, there doesn't seem to be any apparent way to get to it from here though.
+
+> look
+[ Outside Shack.                                       Score: 733  Moves: 10 ]
+The colour of the sky is changing, what used to be a light blue has now changed to a deep blood red, perhaps the computer is starting to go haywire.
+
+You are standing outside the cottage which is to the west. A path leads from where you're standing to the southeast where there is a crossroad. As you look around you can just manage to see a ritual ground to the east, there doesn't seem to be any apparent way to get to it from here though.
+
+> se
+[ Crossroad.                                           Score: 733  Moves: 11 ]
+ The crossroad has three turnings, northwest, south and northeast. You cannot
+see what lies to the northeast or northwest but can see a crossroads to the
+south. The seems to be getting constantly thicker.
+   A sign has been driven into the road here.
+
+> s
+[ Crossroads.                                          Score: 733  Moves: 12 ]
+The crossroads at which your are standing is at the top of a large cliff, it leads off into three directions, north, west and east. To the east is a church and to the west an unbelievably large tree of some sort, it is hard to see anything to the north as there is quite a heavy mist, you strain your eyes and just manage to see another crossroads. You could also go straight down the side of the mountain.
+
+> e
+[ Outside Church.                                      Score: 733  Moves: 13 ]
+The church has recently been white-washed and looks spanking new. The church doors are however closed and you cannot get in. The crossroads are to the west.
+
+> pray
+[ Inside Church.                                       Score: 733  Moves: 14 ]
+You kneel down and start to pray to God, there is a blinding flash of light and the doors of the church open themselves, you stand-up and walk into the church.
+
+ The church is beutiful, there are two isles of seats, one to your left and
+one to your right, at the end of them is a small pew where the rector does his
+sermons.
+   There is a dog biscuit here.
+
+> get biscuit
+[ Inside Church.                                       Score: 733  Moves: 15 ]
+You pick up the dog biscuit.
+
+> w
+[ Outside Church.                                      Score: 733  Moves: 16 ]
+The church has recently been white-washed and looks spanking new. The church doors are however closed and you cannot get in. The crossroads are to the west.
+
+> w
+[ Crossroads.                                          Score: 733  Moves: 17 ]
+The crossroads at which your are standing is at the top of a large cliff, it leads off into three directions, north, west and east. To the east is a church and to the west an unbelievably large tree of some sort, it is hard to see anything to the north as there is quite a heavy mist, you strain your eyes and just manage to see another crossroads. You could also go straight down the side of the mountain.
+
+> d
+[ Bottom of Mountain.                                  Score: 733  Moves: 18 ]
+The mountain looms overhead, it casts a shadow on you and just about everything else near you. There are just about enough out-crops for you to climb to the top of it.
+
+> se
+[ V in Path.                                           Score: 733  Moves: 19 ]
+ The V in the path leads to a mountain to the northwest and a forest to the
+northeast, it also goes to the south.
+   An evil little elf blocks your way, you can't get past it.
+
+> give biscuit to elf
+[ V in Path.                                           Score: 970  Moves: 20 ]
+The elf grabs the biscuit and says,
+"MMMMM, a BEEFE (this is a copyrighted name) biscuit." He places it in his mouth, "MMMMM, a tasty tit-bit for my tummy." He pulls a map out of his coat and gives it to you, he disappears in a puff of smoke.
+
+> drop map
+[ V in Path.                                           Score: 970  Moves: 21 ]
+You drop the map.
+
+> ne
+[ Beginning of Forest.                                 Score: 970  Moves: 22 ]
+You're leaning against the east side of a wooden gate which is the only boundary between the gravel path to the southwest and the grassy trail to the north, the trail to the north leads deep into the forest.
+
+> n
+[ Edge of Forest.                                      Score: 970  Moves: 23 ]
+The trail breaks-off here and leads off to the northeast to a temple of some kind. The trail also leads on to the south and the east.
+
+> ne
+[ Bottom of Temple.                                    Score: 970  Moves: 24 ]
+The temple looms overhead, its vastness is simply inconceivable, it's like nothing you've ever seen or read about before. Steps hie up to the pinnacle of the great pyramid like structure. The forest trail leads off to the southwest.
+
+> u
+[ Top of Temple.                                       Score: 970  Moves: 25 ]
+You are standing at the top of the temple, as you look over the edge a small stone tumbles over the edge and falls to the ground far below, you strain your ears to try and hear the stone hit the ground but you can't. There is a pathway to the north leading into a large shack.
+
+> n
+[ Inside Shack.                                        Score: 970  Moves: 26 ]
+The shack is quite large in size but seems crowded as there are lots of people kneeling on the ground, they are all facing a man on a throne to the north. There are some strangly dressed people to your east and west, they seem to be dressed in the apparel of a witch doctor. The shacks exit is to your south.
+
+> n
+[ In front of Throne.                                  Score: 970  Moves: 27 ]
+ The throne is decorated with gold, silver and precious jewels of all kinds. A
+tall thin slender man is sitting on it with great pride, you wave to him, he
+looks at you in a strange sort of way and reluctantly waves back.
+   The king is sitting on his throne.
+
+> give can to king
+[ In front of Throne.                                 Score: 1009  Moves: 28 ]
+The king grabs the can and press the nozzle, everyone in the room breaths a sigh of relief, I guess everyone though he had a nasty niff. He reaches into his robe and brings out a small pouch, he opens it and brings out a small stone and reaches it to you.
+
+> s
+[ Inside Shack.                                       Score: 1009  Moves: 29 ]
+The shack is quite large in size but seems crowded as there are lots of people kneeling on the ground, they are all facing a man on a throne to the north. There are some strangly dressed people to your east and west, they seem to be dressed in the apparel of a witch doctor. The shacks exit is to your south.
+
+> s
+[ Top of Temple.                                      Score: 1009  Moves: 30 ]
+You are standing at the top of the temple, as you look over the edge a small stone tumbles over the edge and falls to the ground far below, you strain your ears to try and hear the stone hit the ground but you can't. There is a pathway to the north leading into a large shack.
+
+> d
+[ Bottom of Temple.                                   Score: 1009  Moves: 31 ]
+The temple looms overhead, its vastness is simply inconceivable, it's like nothing you've ever seen or read about before. Steps hie up to the pinnacle of the great pyramid like structure. The forest trail leads off to the southwest.
+
+> sw
+[ Edge of Forest.                                     Score: 1009  Moves: 32 ]
+The trail breaks-off here and leads off to the northeast to a temple of some kind. The trail also leads on to the south and the east.
+
+> s
+[ Beginning of Forest.                                Score: 1009  Moves: 33 ]
+You're leaning against the east side of a wooden gate which is the only boundary between the gravel path to the southwest and the grassy trail to the north, the trail to the north leads deep into the forest.
+
+> sw
+[ V in Path.                                          Score: 1009  Moves: 34 ]
+ The V in the path leads to a mountain to the northwest and a forest to the
+northeast, it also goes to the south.
+   There is a forest rangers map here.
+
+> s
+[ Crossroads.                                         Score: 1009  Moves: 35 ]
+You are standing at a crossroads, the path goes west to a forest, north to a V in the path, to the east you can see a village.
+
+> e
+[ Cell.                                               Score: 1009  Moves: 36 ]
+You walk to the east, everything goes blurry, you find yourself floating in space, an object hits you from behind, you black-out for a while. When you wake-up you see that you're in a strange room.
+
+ You're standing in a damp cell, there is ooze dripping from the ceiling onto
+the floor all around you. The stench is almost unbearable, as a matter of
+fact it smells rather like linx MUSK, you stomach begins to churn as the foul
+air begins to fill-up you stomach. The only exit is through a door to the
+north.
+   There's a sink plug here.
+   There is a male prisoner lying on the ground injured.
+
+> get plug
+[ Cell.                                               Score: 1009  Moves: 37 ]
+You pick up the sink plug.
+
+> n
+[ Wash-Room.                                          Score: 1009  Moves: 38 ]
+ The door from which you came has now shut tight and you can't get back
+through it. This seems to be a wash-room of some sort, perhaps it was were the
+poor devils that dwelled in the cell washed, they must definitely have needed
+it after sitting in there for any great length of time. A bath abides in the
+left most corner of the room, beside it is a small shower unit, the gunge
+which you unfortunately encountered in the cell is lying on the floor all
+about this room, it has even managed to get into the bath and shower.
+   There is a marble sink leaning against the east wall here.
+   There are two metal taps on the sink.
+
+> put plug in sink
+[ Wash-Room.                                          Score: 1365  Moves: 39 ]
+
+> turn taps
+[ Middle of Corridor.                                 Score: 2432  Moves: 40 ]
+The sink starts to fill-up with water, after a few minutes the level of the water is around your neck, as the level of the water rises you are lifted closer and closer towards the ceiling, the water eventually pushes you through a hole in the ceiling, you find yourself in another room.
+
+ You're standing in the middle of a long and melancholy looking corridor. It
+extends off to the east and also to the west.
+   There is an oil lamp here.
+
+> get lamp
+[ Middle of Corridor.                                 Score: 2432  Moves: 41 ]
+You pick up the oil lamp.
+
+> e
+[ Corridor.                                           Score: 2432  Moves: 42 ]
+You walk along the corridor, you footsteps echo along the vast abyss of darkness until they can be heard no more. The corridor continues to the east and west.
+
+> e
+[ East end of Corridor.                               Score: 2432  Moves: 43 ]
+ There is a flight of stairs here leading up to a small room, torches light
+the way up to it, it looks quite inviting and warm, it definitely makes a
+change from the usual around these parts.
+   There is a petrolium can here.
+
+> get petrolium can
+[ East end of Corridor.                               Score: 2432  Moves: 44 ]
+You pick up the petrolium can.
+
+> w
+[ Corridor.                                           Score: 2432  Moves: 45 ]
+You walk along the corridor, you footsteps echo along the vast abyss of darkness until they can be heard no more. The corridor continues to the east and west.
+
+> w
+[ Middle of Corridor.                                 Score: 2432  Moves: 46 ]
+You're standing in the middle of a long and melancholy looking corridor. It extends off to the east and also to the west.
+
+> w
+[ West end of Corridor.                               Score: 2432  Moves: 47 ]
+You're at the end of the corridor, it continues to the north and also to the east.
+
+> n
+[ Bottom of Tower.                                    Score: 2432  Moves: 48 ]
+This is the bottom of the west tower, the stairs which lead up to it are made from large stone blocks, they look as though they've got the use they were built for anyway, large holes have been worn away into them leaving them concaved in the middle, the corridor leads off to the east.
+
+> u
+[ Tower.                                              Score: 2432  Moves: 49 ]
+The tower has no prominent features, it looks quite bland really! The roof thankfully is well built and is still in one peace, it's quite lucky because there's a terrible wind blowing outside. The west window of the tower is lying wide open, the wind which is rushing through the window sends a chill throughout your whole body, it leaves you feeling strangly refreshed.
+
+> enter
+[ Window Ledge.                                       Score: 2432  Moves: 50 ]
+ You're standing on the ledge of the window now, it's quite a thrilling
+experience as one false move and you'd be sent flying over the edge on the
+rocks below. Aaaaaaahhhhh, excitement, there's nothing like it for the heart.
+There are only two places to go, one, you could enter the window, or two you
+could kill yourself.
+   There's a small red stone here.
+
+> get red stone
+[ Window Ledge.                                       Score: 2432  Moves: 51 ]
+You pick up the red stone.
+
+> jump
+[ Crossroads.                                         Score: 2581  Moves: 52 ]
+You jump off the edge of the ledge, you float through the air for a while and then rise above the clouds, you float about weightlessly for a while, you start to sink through the soft clouds and eventually land at the crossroads were you entered the warp.
+
+You are standing at a crossroads, the path goes west to a forest, north to a V in the path, to the east you can see a village.
+
+> n
+[ V in Path.                                          Score: 2581  Moves: 53 ]
+ The V in the path leads to a mountain to the northwest and a forest to the
+northeast, it also goes to the south.
+   There is a forest rangers map here.
+
+> ne
+[ Beginning of Forest.                                Score: 2581  Moves: 54 ]
+You're leaning against the east side of a wooden gate which is the only boundary between the gravel path to the southwest and the grassy trail to the north, the trail to the north leads deep into the forest.
+
+> n
+[ Edge of Forest.                                     Score: 2581  Moves: 55 ]
+The trail breaks-off here and leads off to the northeast to a temple of some kind. The trail also leads on to the south and the east.
+
+> e
+[ Thick Undergrowth.                                  Score: 2581  Moves: 56 ]
+The forest trail goes west and southeast from here. Large trees line either side of the trail, they block out the sun which is bearing down heavily on them, a few beams of light manage to pierce the thick green umbrella overhead.
+
+> se
+[ Trail Junction.                                     Score: 2581  Moves: 57 ]
+ Three trails meet here, one from the north, one from the east and another
+from the northwest. Under your feet are a few scattered leaves and branches.
+   There is a metal sign hammered into the ground here.
+
+> light lamp
+[ Trail Junction.                                     Score: 2581  Moves: 58 ]
+The lamp is now lit.
+
+> jump
+[ Dark Tunnel.                                        Score: 2626  Moves: 59 ]
+The ground gives-way below your feet and you find yourself in a dark, damp tunnel.
+
+The tunnel is quite dark, the moistness of the air is instantly felt as your lungs fill-up with damp groggy air. The tunnel leads off to the southwest. Vines entwine themselves along the wall which leads upwards to the forest.
+
+> sw
+[ Tunnel Junction.                                    Score: 2626  Moves: 60 ]
+Three parts of the tunnel join here, one to the north, another to the south and the final to the southeast.
+
+> se
+[ Four Tunnel Junction.                               Score: 2626  Moves: 61 ]
+Tunnels from the east, west, south and northwest join here at one point. To the east is a well lit chamber, a shadow lurks stealthily around the corner of the chamber as though hiding, waiting.
+
+> s
+[ Tunnel End.                                         Score: 2626  Moves: 62 ]
+The tunnel ends here, it leads out to the east to a clearing in a wooded area. To the north and northwest are two more tunnels.
+
+> e
+[ Cleared Area.                                       Score: 2626  Moves: 63 ]
+You're standing in the middle of a large clearing, scantily placed tree stumps are tucked deep into the soil all around you, they look as though they've been cut with a high-tech cutting edge of some sort, you never know, perhaps a time travelling wood-cutter came this way and had an urge to wreck havoc on a few trees. The tunnel from which you came is to the east and the entrance to a large mansion is to your north.
+
+> n
+[ Castle Steps.                                       Score: 2626  Moves: 64 ]
+You're standing on the steps which lead-up to the great entrance hall of the mansion, above the great door in front of you are several gargoyles each of which is as hideous as the last. Their faces carved from granite have an evil look to them which cannot do anything but hate. The clearing is to the south.
+
+> n
+[ West end of Entrance Hall.                          Score: 2626  Moves: 65 ]
+ This is the immensly oversized west-end of the entrance hall to the mansion.
+Large suits of armour which have been heavily laden with weapons line the
+walls to the north, the only break in which is for the door to the library.
+The mansion exit is to the south.
+   The door to the bedroom lies to the west, it's closed.
+
+> open bedroom door
+[ West end of Entrance Hall.                          Score: 2626  Moves: 66 ]
+You have opened the door.
+
+> w
+[ Beutiful Bedroom.                                   Score: 2626  Moves: 67 ]
+You walk through the door into the next room.
+
+ The bedroom is heavily decorated with gold and silver trimmings, the one
+thing which seems strange about this room is the bed in the centre of it. The
+bed unlike the rest of the room is plain and undecorated.
+   There is a fireplace to the west, pity is isn't lit.
+   There is an ice block here.
+
+> put petrolium can in fireplace
+[ Beutiful Bedroom.                                   Score: 2885  Moves: 68 ]
+
+> put lamp in fireplace
+[ Beutiful Bedroom.                                   Score: 3069  Moves: 69 ]
+The torch slips from your hand into the fire, the petrolium can catches fire. The fireplace begins to blaze with a brilliant light and heat, the ice surrounding the woman has melted. She walks over to you, kisses you and hands you a small yellow stone. She disappears in a flash of brilliant light.
+
+> e
+[ West end of Entrance Hall.                          Score: 3069  Moves: 70 ]
+ This is the immensly oversized west-end of the entrance hall to the mansion.
+Large suits of armour which have been heavily laden with weapons line the
+walls to the north, the only break in which is for the door to the library.
+The mansion exit is to the south.
+   The door to the bedroom lies to the west, it's closed.
+
+> n
+[ Library.                                            Score: 3069  Moves: 71 ]
+ The library walls are covered in shelves which are full to the brim with
+books of every type. Along the many books are those about physics,
+chemistry, biology and stone collecting. There are two open doors here, one
+leads to the south to the entrance hall and the other east to the dining-room.
+   The door to the bedroom is to your west. It is closed.
+   There is a book about stones here.
+
+> get book
+[ Study.                                              Score: 3069  Moves: 72 ]
+You pull the book from its shelf, a secret panel opens, you are just the right size to crawl through it, you do so and find yourself in another room.
+
+ The study is a small dark room for which the only light is that which comes
+from a small paraffin lamp burning in a corner, an oak desk takes-up most of
+the little room, the space which is left has just about been taken-up by a
+large arm-chair. The entrance from which you came is to the south.
+   There is a can opener here.
+
+> get opener
+[ Study.                                              Score: 3069  Moves: 73 ]
+You pick up the can opener.
+
+> s
+[ Library.                                            Score: 3069  Moves: 74 ]
+ The library walls are covered in shelves which are full to the brim with
+books of every type. Along the many books are those about physics,
+chemistry, biology and stone collecting. There are two open doors here, one
+leads to the south to the entrance hall and the other east to the dining-room.
+   The door to the bedroom is to your west. It is closed.
+   There is a book about stones here.
+
+> e
+[ Dining-room.                                        Score: 3069  Moves: 75 ]
+A large table runs along from one side of the room to the other here. Every so often a candle has been strategically placed on the table to provide the correct mood. A window in the ceiling lets in light onto the table for meals which would probably be held during the day. At this precise moment a stream of light is shining through the stained-glass onto a candle in the centre of the table. A door leads off to the kitchen which is to your east and one to the library which is to your west.
+
+> e
+[ Kitchen.                                            Score: 3069  Moves: 76 ]
+ The kitchen is just a white-washed room with a bench nailed against one wall,
+on the bench is a hole with a basin placed in it, this must be the kitchen
+sink. Three doors are here, one to the west, another to the south and yet
+another to the east.
+   The door to the store is to the east.
+
+> open store door
+[ Kitchen.                                            Score: 3069  Moves: 77 ]
+You have opened the door.
+
+> e
+[ Store.                                              Score: 3069  Moves: 78 ]
+You walk through the door and into the store.
+
+ The store has three shelves all of which are filled with food of some sort.
+There are bottles of wine of the top shelve hidden behind some fruits. The
+door to the kitchen is to the north.
+   There is a paper bag here.
+
+> open bag
+[ Store.                                              Score: 3069  Moves: 79 ]
+You have opened the bag.
+Inside, you see the following:
+   There is a closed can here.
+
+> get closed can
+[ Store.                                              Score: 3069  Moves: 80 ]
+You pick up the closed can.
+
+> open can with opener
+[ Store.                                              Score: 3116  Moves: 81 ]
+You strain a little but finally manage to open the can.
+
+> open open can
+[ Store.                                              Score: 3116  Moves: 82 ]
+You have opened the can.
+Inside, you see the following:
+   black stone
+
+> get black stone
+[ Store.                                              Score: 3116  Moves: 83 ]
+You pick up the black stone.
+
+> w
+[ Kitchen.                                            Score: 3116  Moves: 84 ]
+ The kitchen is just a white-washed room with a bench nailed against one wall,
+on the bench is a hole with a basin placed in it, this must be the kitchen
+sink. Three doors are here, one to the west, another to the south and yet
+another to the east.
+   The door to the store is to the east.
+
+> w
+[ Dining-room.                                        Score: 3116  Moves: 85 ]
+A large table runs along from one side of the room to the other here. Every so often a candle has been strategically placed on the table to provide the correct mood. A window in the ceiling lets in light onto the table for meals which would probably be held during the day. At this precise moment a stream of light is shining through the stained-glass onto a candle in the centre of the table. A door leads off to the kitchen which is to your east and one to the library which is to your west.
+
+> w
+[ Library.                                            Score: 3116  Moves: 86 ]
+ The library walls are covered in shelves which are full to the brim with
+books of every type. Along the many books are those about physics,
+chemistry, biology and stone collecting. There are two open doors here, one
+leads to the south to the entrance hall and the other east to the dining-room.
+   The door to the bedroom is to your west. It is closed.
+   There is a book about stones here.
+
+> s
+[ West end of Entrance Hall.                          Score: 3116  Moves: 87 ]
+ This is the immensly oversized west-end of the entrance hall to the mansion.
+Large suits of armour which have been heavily laden with weapons line the
+walls to the north, the only break in which is for the door to the library.
+The mansion exit is to the south.
+   The door to the bedroom lies to the west, it's closed.
+
+> s
+[ Castle Steps.                                       Score: 3116  Moves: 88 ]
+You're standing on the steps which lead-up to the great entrance hall of the mansion, above the great door in front of you are several gargoyles each of which is as hideous as the last. Their faces carved from granite have an evil look to them which cannot do anything but hate. The clearing is to the south.
+
+> s
+[ Cleared Area.                                       Score: 3116  Moves: 89 ]
+You're standing in the middle of a large clearing, scantily placed tree stumps are tucked deep into the soil all around you, they look as though they've been cut with a high-tech cutting edge of some sort, you never know, perhaps a time travelling wood-cutter came this way and had an urge to wreck havoc on a few trees. The tunnel from which you came is to the east and the entrance to a large mansion is to your north.
+
+> e
+[ Tunnel End.                                         Score: 3116  Moves: 90 ]
+The tunnel ends here, it leads out to the east to a clearing in a wooded area. To the north and northwest are two more tunnels.
+
+> n
+[ Four Tunnel Junction.                               Score: 3116  Moves: 91 ]
+Tunnels from the east, west, south and northwest join here at one point. To the east is a well lit chamber, a shadow lurks stealthily around the corner of the chamber as though hiding, waiting.
+
+> nw
+[ Tunnel Junction.                                    Score: 3116  Moves: 92 ]
+Three parts of the tunnel join here, one to the north, another to the south and the final to the southeast.
+
+> ne
+[ Dark Tunnel.                                        Score: 3116  Moves: 93 ]
+The tunnel is quite dark, the moistness of the air is instantly felt as your lungs fill-up with damp groggy air. The tunnel leads off to the southwest. Vines entwine themselves along the wall which leads upwards to the forest.
+
+> u
+[ Trail Junction.                                     Score: 3116  Moves: 94 ]
+ Three trails meet here, one from the north, one from the east and another
+from the northwest. Under your feet are a few scattered leaves and branches.
+   There is a metal sign hammered into the ground here.
+
+> nw
+[ Thick Undergrowth.                                  Score: 3116  Moves: 95 ]
+The forest trail goes west and southeast from here. Large trees line either side of the trail, they block out the sun which is bearing down heavily on them, a few beams of light manage to pierce the thick green umbrella overhead.
+
+> w
+[ Edge of Forest.                                     Score: 3116  Moves: 96 ]
+The trail breaks-off here and leads off to the northeast to a temple of some kind. The trail also leads on to the south and the east.
+
+> s
+[ Beginning of Forest.                                Score: 3116  Moves: 97 ]
+You're leaning against the east side of a wooden gate which is the only boundary between the gravel path to the southwest and the grassy trail to the north, the trail to the north leads deep into the forest.
+
+> sw
+[ V in Path.                                          Score: 3116  Moves: 98 ]
+ The V in the path leads to a mountain to the northwest and a forest to the
+northeast, it also goes to the south.
+   There is a forest rangers map here.
+
+> s
+[ Crossroads.                                         Score: 3116  Moves: 99 ]
+You are standing at a crossroads, the path goes west to a forest, north to a V in the path, to the east you can see a village.
+
+> w
+[ Entrance to Forest.                                Score: 3116  Moves: 100 ]
+You are standing at the entrance to a large forest, the gate to it is lying wide open, the stony path on which you're standing leads off to a crossroads towards the east, to the west it joins onto a grass track at the other side of the gate.
+
+> w
+[ Start of Forest Trail.                             Score: 3116  Moves: 101 ]
+ You find yourself standing at the start of a forest trail of some sort.
+   A wooden sign has been hammered into the ground here.
+
+> sw
+[ Forest.                                            Score: 3116  Moves: 102 ]
+You're standing in the middle of a quite large forest, guess what, there are lots of trees about here, don't you find that amazing? If so please send you answer to the question to the authors address. (type HELP for the address). Oh!, I nearly forgot, the track goes off to the northwest, northeast, south and east.
+
+> nw
+[ You're Lost.                                       Score: 3116  Moves: 103 ]
+You feel lost, alone an most importantly scared useless. The gravel track goes west and southeast, you suddenly realize that the ground on which you're standing in quite soft and is starting to give-way under your feet. There looks to be a slide going down to a muddy pool here.
+
+> w
+[ In Midst of Thick Vegetation.                      Score: 3116  Moves: 104 ]
+You are in the midst of some seriously thick undergrowth, the large trees loom overhead giving you a feeling of minusculity and diminutiveness. The track on which you're standing stops here and joins onto two other tracks, one to the west and the other to the east. There are however two other places which you can go to. Each of which is a hole in a large hedge to your south and southwest.
+
+> w
+[ Forest.                                            Score: 3116  Moves: 105 ]
+To your north you can see the end of the forest track and to your south the track leads to a dead-end. The track also goes off to the east and southeast. To your west you can see a large ravine on the other side of which is another large forest.
+
+> n
+[ Entrance to Forest.                                Score: 3116  Moves: 106 ]
+The forest trail ends here, the grassy track comes from the forest and leads north to a clearing of some sort.
+
+> n
+[ End Of Forest Trail.                               Score: 3116  Moves: 107 ]
+The forest trail ends here and joins onto a small gravelled path. A rickety whitewashed fence adheres to the sides of the path until it reaches the large opening to the north. In the middle of the clearing is a quite large tower of some sort. It is surrounded by bushes and hedges of different types.
+
+> n
+[ Large Clearing.                                    Score: 3116  Moves: 108 ]
+You are standing in front of a large tower in the middle of a clearing. The tower looms overhead casting a shadow on almost everything to its' immediate south. The door to the tower is shut tight. The only apparent way to go is south. There is something on the door to the tower.
+
+   There is a paper notice cellotaped to the door of the tower.
+
+> evening time
+[ Inside tower.                                      Score: 3195  Moves: 109 ]
+Well done, that was very clever of you, the door opens and you walk through it into the tower.
+
+The inside of the tower is bland and boring, you have a feeling of death and despondency, maybe you forgot to hand in your maths project, then again maybe not. Back to the story..  A flight of old worn-down steps lead upwards to the second floor of the tower and the main entrance to the tower is to the south.
+
+> u
+[ Second Floor of Tower.                             Score: 3195  Moves: 110 ]
+ The roof of the tower has been damaged quite badly here but seems to keep
+out what rain there is on this desolate planet. Tiles are scattered about the
+floor, there are only three exits, down, a shut door to your west and if
+you're a mascacist, out the window where you would definitely plunge to your
+death on the jagged rocks below, that's if you don't have wings of course.
+Strangly enough there is a plug on one of the walls. Through the door you can
+hear laughter and people joking, it must be the bar from which you came.
+   There is a large machine placed against the eastern wall.
+
+> throw spell at stones
+[ Second Floor of Tower.                             Score: 3940  Moves: 111 ]
+The stones start to glow and in a blinding flash of light are merged together into a computer chip of some sort.
+
+> put chip in machine
+[ Octagonal Room.                                    Score: 4398  Moves: 112 ]
+As you place the chip in the machine a small hole starts to develop in the floor, the hole gets bigger and bigger until it's big enough for you to fit through it, amazingly enough you do, you fall through the floor and land in another room.
+
+ The room is plane, boring and quite depressing overall really. There is a
+large hole in the roof and the floor, a ladder runs directly through both
+therefore creating an exit both up and down, there is one door on each of the
+eight walls. Each od the doors are open.
+   There is a leather chair placed near the hole here.
+
+> 
+<end of input>

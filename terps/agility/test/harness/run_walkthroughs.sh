@@ -85,17 +85,33 @@ selected() {   # selected <label>: does --only pick this game?
     return 1
 }
 
-# play  <label>  <game file under games/>  <title>  <win marker>
+# patched  <folder under games/>  <file in it>  <offset>...
+# Copies the folder into $chain/<folder>-fixed and writes the byte 25 at
+# each (0-based) offset of the file there: a game with a known fault, set
+# right without keeping a second copy of it.  Prints nothing; the copy is
+# simply missing when the game is.
+patched() {
+    pf=$1; pfile=$2; shift 2
+    [ -f "$G/$pf/$pfile" ] || return 0
+    rm -rf "$chain/$pf-fixed"
+    cp -R "$G/$pf" "$chain/$pf-fixed" || return 0
+    for off; do
+        printf '\031' | dd of="$chain/$pf-fixed/$pfile" bs=1 seek="$off" conv=notrunc 2>/dev/null
+    done
+}
+
+# play  <label>  <game file under games/, or an absolute path>  <title>  <win marker>
 play() {
     label=$1; game=$2; title=$3; marker=$4
     wtfile="$GOLD/$title - command script.txt"
     golden="$GOLD/$title - transcript.txt"
     selected "$label" || return
-    if [ ! -f "$G/$game" ] || [ ! -f "$wtfile" ]; then
+    case $game in /*) ;; *) game=$G/$game ;; esac   # patched copies are absolute
+    if [ ! -f "$game" ] || [ ! -f "$wtfile" ]; then
         printf '%-14s SKIP (missing files)\n' "$label"; skip=$((skip+1)); return
     fi
 
-    got=$(transcript "$G/$game" "$wtfile")
+    got=$(transcript "$game" "$wtfile")
     won=no
     printf '%s\n' "$got" | grep -F -- "$marker" >/dev/null && won=yes
 

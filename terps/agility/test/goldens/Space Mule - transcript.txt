@@ -1700,7 +1700,7 @@ EVA air supply - 77%
 You have opened the core.
 Inside, you see the following:
    A Circuit Card
-      A Black-Brown computer chip.
+      A Black-Brown computer chip. (in the card)
 
 > put grey-brown chip in card
 [ SD North Area                                       Score: 200  Moves: 225 ]
@@ -1723,7 +1723,7 @@ EVA air supply - 76%
 You have opened the core.
 Inside, you see the following:
    A Circuit Card
-      A Black-Green computer chip.
+      A Black-Green computer chip. (in the card)
 
 > put grey-green chip in card
 [ SD North Area                                       Score: 200  Moves: 229 ]
@@ -1746,7 +1746,7 @@ EVA air supply - 75%
 You have opened the core.
 Inside, you see the following:
    A Circuit Card
-      A Grey-Black computer chip.
+      A Grey-Black computer chip. (in the card)
 
 > put grey-blue chip in card
 [ SD North Area                                       Score: 200  Moves: 233 ]
@@ -1766,10 +1766,9 @@ clearly.
 This is one of three massive parallel calculators required to navigate
 through skip-space.  Each is the size of a large filing cabinet and are
 connected together with massive multi-strand cables.
-Which contains:
-   A Circuit Card
-      A Grey-Blue computer chip.
-      A Grey-Black computer chip.
+      A Circuit Card (in the core)
+         A Grey-Blue computer chip. (in the card)
+         A Grey-Black computer chip. (in the card)
 
 > close x core
 [ SD North Area                                       Score: 200  Moves: 235 ]

@@ -142,7 +142,7 @@ row of cabinets attached to the wall at about eye-level.
 [ COTTAGE KITCHEN                                        Score: 3  Moves: 23 ]
 You have opened the fridge.
 Inside, you see the following:
-   There is a can of chilled beer here. (Inside white fridge)
+   There is a can of chilled beer here.
 
 > get beer
 [ COTTAGE KITCHEN                                        Score: 3  Moves: 24 ]
@@ -261,8 +261,8 @@ This is the sparsely-furnished downstairs bedroom where you sometimes stay when 
 > open wardrobe
 [ SPARE BEDROOM                                          Score: 6  Moves: 47 ]
 Using the small brass key, you unlock the wardrobe and then open it.
-   Your old sleeping bag is here (Inside pine wardrobe)
-   There is a length of wood here (Inside pine wardrobe)
+   Your old sleeping bag is here
+   There is a length of wood here
 
 > get bag
 [ SPARE BEDROOM                                          Score: 6  Moves: 48 ]
@@ -484,7 +484,6 @@ The living-room is cosy and comfortable, with floral wallpaper, chintz
 cottagey furniture and thick wool carpets. A large tapestry holdall rests on
 the floor, close to one of two armchairs. You can go east to the kitchen, or
 south to the garden.
-      There is a tatty leaflet here. (Inside knitting holdall)
    Your granny is sitting in the armchair.
    Your grandpa wanders about the living-room.
 
@@ -521,8 +520,6 @@ cottagey furniture and thick wool carpets. A large tapestry holdall rests on
 the floor, close to one of two armchairs. You can go east to the kitchen, or
 south to the garden.
    There's a ten-pound note here
-      There is a tatty leaflet here. (Inside knitting holdall)
-      There is a pair of knitting needles here. (Inside knitting holdall)
    Your granny is sitting in the armchair.
 
 > get money
@@ -541,7 +538,7 @@ row of cabinets attached to the wall at about eye-level.
 [ COTTAGE KITCHEN                                      Score: 21  Moves: 106 ]
 You have opened the cabinets.
 Inside, you see the following:
-   There is a set of china cups here (Inside kitchen cabinets)
+   There is a set of china cups here
 
 > make teabag
 [ COTTAGE KITCHEN                                      Score: 22  Moves: 107 ]
@@ -557,8 +554,6 @@ The living-room is cosy and comfortable, with floral wallpaper, chintz
 cottagey furniture and thick wool carpets. A large tapestry holdall rests on
 the floor, close to one of two armchairs. You can go east to the kitchen, or
 south to the garden.
-      There is a tatty leaflet here. (Inside knitting holdall)
-      There is a pair of knitting needles here. (Inside knitting holdall)
    Your granny is sitting in the armchair.
 
 > give tea to granny
@@ -683,8 +678,6 @@ The living-room is cosy and comfortable, with floral wallpaper, chintz
 cottagey furniture and thick wool carpets. A large tapestry holdall rests on
 the floor, close to one of two armchairs. You can go east to the kitchen, or
 south to the garden.
-      There is a tatty leaflet here. (Inside knitting holdall)
-      There is a pair of knitting needles here. (Inside knitting holdall)
    Your granny is sitting in the armchair.
 
 > give wool to granny

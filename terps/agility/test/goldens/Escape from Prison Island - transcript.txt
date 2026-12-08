@@ -95,7 +95,7 @@ close and you find it hard to breathe here because of the poisonous
 vapours. The forest is to the west and you can see the ocean to the east.
 You can move in any direction.
    The lake is not very deep.
-      There are some fish here.
+      There are some fish here. (in the lake)
    The water in the lake is calm.
 
 > get fish
@@ -209,7 +209,7 @@ shrubbery everywhere. To the west you can see the little bay. To the
 east and southeast is the shore, while the hill flatens out to the south
 and southwest.
    There is an oak tree here.
-      There is a borrower's ticket here.
+      There is a borrower's ticket here. (in the tree)
    There is a mad man here.
    There is a blue cat here.
 

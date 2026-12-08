@@ -40,7 +40,8 @@ You are in a secret hallway of an ancient mansion.  Gossamer gently floats in th
 To the north is a large, heavy door, slightly open.  A cool blue light shimmers from behind the door.  You hear a slow creaking sound.
 
    You see a powerful-looking flashlight.
-   A small sign is located near a highly decayed painting. You see a stone door set into the wall.  It is closed.
+   A small sign is located near a highly decayed painting.
+   You see a stone door set into the wall.  It is closed.
 
 > get flashlight
 [ Hallway                                                 Score: 0  Moves: 1 ]
@@ -92,7 +93,8 @@ You are in a massive dining hall with a table extending fifty feet down the room
 
      To the north is an open doorway.
 
-A short distance away, a pile of golden coins gleam in the light. Near the far end of the long table, there appears to be a large opossum.
+   A short distance away, a pile of golden coins gleam in the light.
+   Near the far end of the long table, there appears to be a large opossum.
 
 > get coins
 [ Dining room                                          Score: 120  Moves: 10 ]
@@ -135,7 +137,8 @@ You have entered the study.  The room is comfortable--the host obviously spent a
 
 A narrow wooden doorway exits to the south of the room.  It appears to be a private or secret door of sorts, blending in with the woodwork of the wall. A small latch is tucked against a piece of wooden trim.
 
-A wooden latch is fastened to the secret door. You see a leather rucksack here.
+   A wooden latch is fastened to the secret door.
+   You see a leather rucksack here.
 
 > get rucksack
 [ Study                                                Score: 180  Moves: 17 ]
@@ -169,7 +172,9 @@ You are in a giant tubroom, where a mock roman bath stands in front of you.  Mar
 
 To the north is a partially-open door.  To the east is a small door. Venture you must!
 
-A richly-hued brown mahogany jewelbox is visible to you. A short dagger is visible.  The S-shaped blade indicates great age. A rank, hairy beast scurried out of the room and disappeared.
+   A richly-hued brown mahogany jewelbox is visible to you.
+   A short dagger is visible.  The S-shaped blade indicates great age.
+   A rank, hairy beast scurried out of the room and disappeared.
 
 > get dagger
 [ Tubroom                                              Score: 390  Moves: 22 ]
@@ -191,8 +196,7 @@ Inside, you see the following:
 [ Tubroom                                              Score: 440  Moves: 25 ]
 You have opened the trapdoor.
 Inside, you see the following:
-   A metal slide descends from the bottom of the bathtub. (Inside wooden
-trapdoor)
+   A metal slide descends from the bottom of the bathtub.
 
 > look
 [ Tubroom                                              Score: 540  Moves: 26 ]
@@ -204,7 +208,8 @@ You are in a giant tubroom, where a mock roman bath stands in front of you.  Mar
 
 To the north is a partially-open door.  To the east is a small door. Venture you must!
 
-A metal slide descends from the bottom of the bathtub. (Inside wooden trapdoor) You see a marble. A rank, hairy beast scurried out of the room and disappeared.
+   You see a marble.
+   A rank, hairy beast scurried out of the room and disappeared.
 
 > get marble
 [ Tubroom                                              Score: 540  Moves: 27 ]
@@ -288,7 +293,8 @@ You've entered a room filled with sculptures, paintings, and art of all types.  
 
      Doors lead in some directions.
 
-On the near wall, seemingly-fresh, is a message crudely written in blood. A wall safe is visible from behind a cockeyed painting.
+   On the near wall, seemingly-fresh, is a message crudely written in blood.
+   A wall safe is visible from behind a cockeyed painting.
 
 > look
 [ Art room                                             Score: 780  Moves: 40 ]
@@ -296,7 +302,8 @@ You've entered a room filled with sculptures, paintings, and art of all types.  
 
      Doors lead in some directions.
 
-On the near wall, seemingly-fresh, is a message crudely written in blood. A wall safe is visible from behind a cockeyed painting.
+   On the near wall, seemingly-fresh, is a message crudely written in blood.
+   A wall safe is visible from behind a cockeyed painting.
 
 > read message
 [ Art room                                             Score: 780  Moves: 41 ]
@@ -318,8 +325,8 @@ Inside, you see the following:
 [ Art room                                             Score: 980  Moves: 44 ]
 A large wall safe is clearly visible from behind a painting.  You place the huge painting on the floor to reveal the safe.  The safe is a black metal structure, having both a combination dial and a key slot.
 
-Which contains:
-   There are gold ducats here. A small Chinese treasure chest is visible.
+      There are gold ducats here. (in the safe)
+      A small Chinese treasure chest is visible. (in the safe)
 
 > unlock chest with needle
 [ Art room                                             Score: 980  Moves: 45 ]
@@ -420,7 +427,8 @@ You've stepped into a room that has melting ice blocks all over the floor!  Thes
 
 Pools of water cover most of the room's floor.  A plank is off the wall to the north.  You might be able to squeeze through it.  On the western wall, you notice a doorway five feet up the wall.  The door is closed, but you might be able to open it and jump up to it to get through.
 
-You can barely believe it, but you see a small gold brick. You discern a compact battle sword, with sheath and belt.
+   You can barely believe it, but you see a small gold brick.
+   You discern a compact battle sword, with sheath and belt.
 
 > get sword
 [ Ice room                                            Score: 4240  Moves: 62 ]
@@ -432,13 +440,14 @@ You pick up the gold brick.
 
 > fire crossbow to leopard
 [ Ice room                                            Score: 4240  Moves: 64 ]
-Fire doesn't take to as a preposition.
+What leopard?  There is no leopard here.
 
 > w
 [ Kitchen                                             Score: 4240  Moves: 65 ]
 You've entered a kitchen, full of rat-eaten bulk canvas bags of wheat, rice, oats and other grains.  There seems to be a bad smell--an omen?
 
-A rattlesnake rises from its slumber and shakes its rattles as it coils up! A foul-smelling, animated corpse appears, thrusting its arms toward you.
+   A rattlesnake rises from its slumber and shakes its rattles as it coils up!
+   A foul-smelling, animated corpse appears, thrusting its arms toward you.
 
 > kill rattlesnake with sword
 [ Kitchen                                             Score: 4240  Moves: 66 ]
@@ -661,7 +670,7 @@ Next to you in the shadows is a rowboat!  You move toward it, starting to get ch
 
 > fire crossbow to leopard
 [ Rowboat                                            Score: 7110  Moves: 104 ]
-Fire doesn't take to as a preposition.
+What leopard?  There is no leopard here.
 
 > s
 [ Underground river                                  Score: 7110  Moves: 105 ]
@@ -683,7 +692,8 @@ You see a sandy beach and a dock.  You are on the western shore.  You tie the sm
 
 You near the grass hut.  Light is coming from inside.  You may open the door to your west--the grass door to the hut--or continue southwest on the beach, toward the cave wall.  Strange voices come from inside the hut.
 
-You see a single match in an open, ragged-looking matchbook. Gunther is with you.
+   You see a single match in an open, ragged-looking matchbook.
+   Gunther is with you.
 
 > n
 [ Beach with hut                                     Score: 7210  Moves: 108 ]
@@ -706,7 +716,8 @@ The shadow is a cave!  You step inside, where you find there is one burning cand
 A small shaft in the cave also extends above you.  It looks dark and difficult to climb the vertical tunnel.  The shaft is man-made.
 
    You see a small candle.
-   A giant king cobra rises from its slumber and flashes its hood, hissing! Gunther is with you.
+   A giant king cobra rises from its slumber and flashes its hood, hissing!
+   Gunther is with you.
 
 > fire crossbow to cobra
 [ Cave                                               Score: 7400  Moves: 112 ]
@@ -718,7 +729,8 @@ You ventured into the dark passage.  You had to stoop to get past a very low ove
 
 You are in a small cave with a low ceiling.  The walls are jagged, with several ledges and protruding rocks.  You see dirt and bones on the floor of the cave.  You can't see where some of the ledges lead.  They extend into darkness and shadow.
 
-You see a huge black panther crouch low and move toward you. Gunther is with you. The panther seems to be getting angrier.
+   You see a huge black panther crouch low and move toward you.
+   Gunther is with you. The panther seems to be getting angrier.
 
 > fire bow to panther
 [ Dark cave                                          Score: 7610  Moves: 114 ]
@@ -732,7 +744,8 @@ You are in a concrete alcove that extends north from a dark cave.  A small concr
 
      A steel hatchway is visible on the concrete ceiling.
 
-You see a shiny steel ladder rising from the floor to the hatchway. Gunther is with you.
+   You see a shiny steel ladder rising from the floor to the hatchway.
+   Gunther is with you.
 
 > climb ladder
 [ Metal ladder                                       Score: 7810  Moves: 116 ]

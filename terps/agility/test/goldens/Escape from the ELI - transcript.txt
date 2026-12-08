@@ -400,7 +400,9 @@ You pick up the wooden stick.
 > w
 [ Listening/ Speaking class - 02                        Score: 35  Moves: 62 ]
 You are in 022 Rodney.
-   Your 8" by 11" spiral notebook is here There is an important letter here for you Suddenly an attractive smiling woman appears
+   Your 8" by 11" spiral notebook is here
+   There is an important letter here for you
+   Suddenly an attractive smiling woman appears
 
 > attack woman with earrings
 [ Listening/ Speaking class - 02                        Score: 25  Moves: 63 ]
@@ -416,8 +418,8 @@ Vodvarka's office.  Upstairs is the entrance to Rodney. To the east
 is 030 Rodney, Jack Anderson's pronunciation cluster room.
    A secret paper is here
    Chris Wolfe's tool box is here
-      There is a large hammer here
-      There is a yellow screwdriver here
+      There is a large hammer here (in the box)
+      There is a yellow screwdriver here (in the box)
    There is a serious determined student here
 
 > e
@@ -444,8 +446,8 @@ Vodvarka's office.  Upstairs is the entrance to Rodney. To the east
 is 030 Rodney, Jack Anderson's pronunciation cluster room.
    A secret paper is here
    Chris Wolfe's tool box is here
-      There is a large hammer here
-      There is a yellow screwdriver here
+      There is a large hammer here (in the box)
+      There is a yellow screwdriver here (in the box)
    There is a serious determined student here
 
 > u
@@ -495,8 +497,8 @@ Vodvarka's office.  Upstairs is the entrance to Rodney. To the east
 is 030 Rodney, Jack Anderson's pronunciation cluster room.
    A secret paper is here
    Chris Wolfe's tool box is here
-      There is a large hammer here
-      There is a yellow screwdriver here
+      There is a large hammer here (in the box)
+      There is a yellow screwdriver here (in the box)
    There is a serious determined student here
 
 > sw
@@ -525,8 +527,8 @@ Vodvarka's office.  Upstairs is the entrance to Rodney. To the east
 is 030 Rodney, Jack Anderson's pronunciation cluster room.
    A secret paper is here
    Chris Wolfe's tool box is here
-      There is a large hammer here
-      There is a yellow screwdriver here
+      There is a large hammer here (in the box)
+      There is a yellow screwdriver here (in the box)
    There is a serious determined student here
 
 > e

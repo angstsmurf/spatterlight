@@ -55,7 +55,11 @@ A dim light grows in the clouds above you to illuminate the area.
 You are on the shore of a misty lake, on a small beach.
 
    There is a rowboat here.
-      A rudder is attached to the back of the boat. There are two oars here. There is a misty lake here. There is a dark wall of fog to the south here. You see a silent stranger here.
+      A rudder is attached to the back of the boat. (in the rowboat)
+   There are two oars here.
+   There is a misty lake here.
+   There is a dark wall of fog to the south here.
+   You see a silent stranger here.
 
 > ask stranger about help
 [ Shore of Misty Lake                                    Score: 10  Moves: 2 ]
@@ -88,25 +92,36 @@ You don't have that.
 The small boat you are in bobs up and down on the waves of the lake.
 
    There is a rowboat here.
-      A rudder is attached to the back of the boat. There is a large burlap sack here. There is a set of lock picks here. There is an iron rod here. There is a bundle of weeds here. There is a rawhide whip here. There is a golden crown here. There is a wooden idol here. There is a lump of black, sticky tar here. There is a sheet of paper here. (Providing light) You see a silent stranger here. There is a misty lake here.
+      A rudder is attached to the back of the boat. (in the rowboat)
+      There is a large burlap sack here. (in the rowboat)
+      There is a set of lock picks here. (in the rowboat)
+      There is an iron rod here. (in the rowboat)
+      There is a bundle of weeds here. (in the rowboat)
+      There is a rawhide whip here. (in the rowboat)
+      There is a golden crown here. (in the rowboat)
+      There is a wooden idol here. (in the rowboat)
+      There is a lump of black, sticky tar here. (in the rowboat)
+      There is a sheet of paper here. (in the rowboat) (Providing light)
+      You see a silent stranger here. (in the rowboat)
+   There is a misty lake here.
 
 > row boat
 [ Rough Water                                            Score: 10  Moves: 8 ]
 The wind blows fiercely across the lake at this point, and huge swells of water threaten to overturn your boat.
 
    There is a misty lake here.
-      There is a rowboat here.
-         A rudder is attached to the back of the boat.
-         There is a large burlap sack here.
-         There is a set of lock picks here.
-         There is an iron rod here.
-         There is a bundle of weeds here.
-         There is a rawhide whip here.
-         There is a golden crown here.
-         There is a wooden idol here.
-         There is a lump of black, sticky tar here.
-         There is a sheet of paper here. (Providing light)
-         You see a silent stranger here.
+      There is a rowboat here. (in the lake)
+         A rudder is attached to the back of the boat. (in the rowboat)
+         There is a large burlap sack here. (in the rowboat)
+         There is a set of lock picks here. (in the rowboat)
+         There is an iron rod here. (in the rowboat)
+         There is a bundle of weeds here. (in the rowboat)
+         There is a rawhide whip here. (in the rowboat)
+         There is a golden crown here. (in the rowboat)
+         There is a wooden idol here. (in the rowboat)
+         There is a lump of black, sticky tar here. (in the rowboat)
+         There is a sheet of paper here. (in the rowboat) (Providing light)
+         You see a silent stranger here. (in the rowboat)
 
 > row boat
 [ Island                                                 Score: 10  Moves: 9 ]
@@ -114,18 +129,18 @@ Fear chills your heart as you pass by this place.  Rotting trees lean over the w
 
    There is a twisted old vine here.
    There is a misty lake here.
-      There is a rowboat here.
-         A rudder is attached to the back of the boat.
-         There is a large burlap sack here.
-         There is a set of lock picks here.
-         There is an iron rod here.
-         There is a bundle of weeds here.
-         There is a rawhide whip here.
-         There is a golden crown here.
-         There is a wooden idol here.
-         There is a lump of black, sticky tar here.
-         There is a sheet of paper here. (Providing light)
-         You see a silent stranger here.
+      There is a rowboat here. (in the lake)
+         A rudder is attached to the back of the boat. (in the rowboat)
+         There is a large burlap sack here. (in the rowboat)
+         There is a set of lock picks here. (in the rowboat)
+         There is an iron rod here. (in the rowboat)
+         There is a bundle of weeds here. (in the rowboat)
+         There is a rawhide whip here. (in the rowboat)
+         There is a golden crown here. (in the rowboat)
+         There is a wooden idol here. (in the rowboat)
+         There is a lump of black, sticky tar here. (in the rowboat)
+         There is a sheet of paper here. (in the rowboat) (Providing light)
+         You see a silent stranger here. (in the rowboat)
 
 > get vine
 [ Island                                                Score: 10  Moves: 10 ]
@@ -136,18 +151,18 @@ You pick up the twisted vine.
 A sudden cross-current has pushed the boat into the outer edge of a fast-spinning whirlpool!  Deadly-looking spires of rock loom at the center.
 
    There is a misty lake here.
-      There is a rowboat here.
-         A rudder is attached to the back of the boat.
-         There is a large burlap sack here.
-         There is a set of lock picks here.
-         There is an iron rod here.
-         There is a bundle of weeds here.
-         There is a rawhide whip here.
-         There is a golden crown here.
-         There is a wooden idol here.
-         There is a lump of black, sticky tar here.
-         There is a sheet of paper here. (Providing light)
-         You see a silent stranger here.
+      There is a rowboat here. (in the lake)
+         A rudder is attached to the back of the boat. (in the rowboat)
+         There is a large burlap sack here. (in the rowboat)
+         There is a set of lock picks here. (in the rowboat)
+         There is an iron rod here. (in the rowboat)
+         There is a bundle of weeds here. (in the rowboat)
+         There is a rawhide whip here. (in the rowboat)
+         There is a golden crown here. (in the rowboat)
+         There is a wooden idol here. (in the rowboat)
+         There is a lump of black, sticky tar here. (in the rowboat)
+         There is a sheet of paper here. (in the rowboat) (Providing light)
+         You see a silent stranger here. (in the rowboat)
    There is a violently-spinning whirlpool here!
 
 > row boat
@@ -157,18 +172,18 @@ Your rowing has brought you to safe harbor.  The stranger steers the boat alongs
 An ancient boat landing slopes down to the lake at this place.
 A cobbled road leads west.  In the distance you can see a high mountain.
    There is a misty lake here.
-      There is a rowboat here.
-         A rudder is attached to the back of the boat.
-         There is a large burlap sack here.
-         There is a set of lock picks here.
-         There is an iron rod here.
-         There is a bundle of weeds here.
-         There is a rawhide whip here.
-         There is a golden crown here.
-         There is a wooden idol here.
-         There is a lump of black, sticky tar here.
-         There is a sheet of paper here. (Providing light)
-         You see a silent stranger here.
+      There is a rowboat here. (in the lake)
+         A rudder is attached to the back of the boat. (in the rowboat)
+         There is a large burlap sack here. (in the rowboat)
+         There is a set of lock picks here. (in the rowboat)
+         There is an iron rod here. (in the rowboat)
+         There is a bundle of weeds here. (in the rowboat)
+         There is a rawhide whip here. (in the rowboat)
+         There is a golden crown here. (in the rowboat)
+         There is a wooden idol here. (in the rowboat)
+         There is a lump of black, sticky tar here. (in the rowboat)
+         There is a sheet of paper here. (in the rowboat) (Providing light)
+         You see a silent stranger here. (in the rowboat)
 
 > drop oars
 [ Dock                                                  Score: 10  Moves: 13 ]
@@ -317,7 +332,7 @@ It is ten feet square, painted white, with green tiles covering the floor.
 A small door opens to the west.
    There is a cake of soap here.
    There is a large wooden washtub here.
-      There is soapy water here.
+      There is soapy water here. (in the washtub)
 
 > drop all
 [ Bathroom                                              Score: 60  Moves: 38 ]
@@ -365,7 +380,7 @@ There is a doorway to the east.
    There is a set of new clothes here.
    There is a pair of shoes here.
    There is a gray cloak here.
-      There is a white gem here.
+      There is a white gem here. (in the cloak)
    There is a wooden bed against the north wall.
    There is a straw mattress here. ( on the bed )
    There is a patchwork quilt here. ( on the mattress )
@@ -422,7 +437,7 @@ floor to ceiling.  Jars of candy sit on the wooden counter.
    There is a loaf of rye bread here.
    There is a bar of soap here.
    A large glass jar filled with candy sits on the counter.
-      There are two pounds of chocolate candy here.
+      There are two pounds of chocolate candy here. (in the jar)
    There is a steel sword here.
    The trader smiles at you from behind the counter.
 
@@ -644,7 +659,7 @@ A narrow, grassy path leads south.
 Dry goods of all sorts are stacked on the shelves, which reach from
 floor to ceiling.  Jars of candy sit on the wooden counter.
    A large glass jar filled with candy sits on the counter.
-      There are two pounds of chocolate candy here.
+      There are two pounds of chocolate candy here. (in the jar)
    There is a steel sword here.
    The trader smiles at you from behind the counter.
 
@@ -867,10 +882,10 @@ A faint cry for help echoes from across the lake.
 An ancient boat landing slopes down to the lake at this place.
 A cobbled road leads west.  In the distance you can see a high mountain.
    There is a misty lake here.
-      There is a rowboat here.
-         There are two oars here.
-         A rudder is attached to the back of the boat.
-         You see a silent stranger here.
+      There is a rowboat here. (in the lake)
+         There are two oars here. (in the rowboat)
+         A rudder is attached to the back of the boat. (in the rowboat)
+         You see a silent stranger here. (in the rowboat)
 
 > enter boat
 [ Boat                                                Score: 660  Moves: 131 ]
@@ -879,7 +894,9 @@ A faint cry for help echoes from across the lake. You are now sitting in the boa
 The small boat you are in bobs up and down on the waves of the lake.
 
    There is a rowboat here.
-      There are two oars here. A rudder is attached to the back of the boat. You see a silent stranger here.
+      There are two oars here. (in the rowboat)
+      A rudder is attached to the back of the boat. (in the rowboat)
+      You see a silent stranger here. (in the rowboat)
 
 > drop all
 [ Boat                                                Score: 660  Moves: 132 ]
@@ -896,16 +913,17 @@ A faint cry for help echoes from across the lake.
 The wind blows fiercely across the lake at this point, and huge swells of water threaten to overturn your boat.
 
    There is a misty lake here.
-      There is a rowboat here.
-         A rudder is attached to the back of the boat.
-         There is a large burlap sack here.
-         There is a loaf of rye bread here.
-         There is a warped wooden bucket here.
-            There is soapy water here.
-         You see a tin lantern here. (glowing) (Providing light)
-         There is an iron key here.
-         There is a sheet of paper here. (Providing light)
-         You see a silent stranger here.
+      There is a rowboat here. (in the lake)
+         A rudder is attached to the back of the boat. (in the rowboat)
+         There is a large burlap sack here. (in the rowboat)
+         There is a loaf of rye bread here. (in the rowboat)
+         There is a warped wooden bucket here. (in the rowboat)
+            There is soapy water here. (in the bucket)
+         You see a tin lantern here. (glowing) (in the rowboat) (Providing
+light)
+         There is an iron key here. (in the rowboat)
+         There is a sheet of paper here. (in the rowboat) (Providing light)
+         You see a silent stranger here. (in the rowboat)
 
 > row boat
 [ Island                                              Score: 660  Moves: 135 ]
@@ -914,16 +932,17 @@ A faint cry for help echoes from across the lake.
 Fear chills your heart as you pass by this place.  Rotting trees lean over the water.  Vines hang down from the branches, scratching you as your boat passes below them.  An unnameable stench irritates your nostrils.
 
    There is a misty lake here.
-      There is a rowboat here.
-         A rudder is attached to the back of the boat.
-         There is a large burlap sack here.
-         There is a loaf of rye bread here.
-         There is a warped wooden bucket here.
-            There is soapy water here.
-         You see a tin lantern here. (glowing) (Providing light)
-         There is an iron key here.
-         There is a sheet of paper here. (Providing light)
-         You see a silent stranger here.
+      There is a rowboat here. (in the lake)
+         A rudder is attached to the back of the boat. (in the rowboat)
+         There is a large burlap sack here. (in the rowboat)
+         There is a loaf of rye bread here. (in the rowboat)
+         There is a warped wooden bucket here. (in the rowboat)
+            There is soapy water here. (in the bucket)
+         You see a tin lantern here. (glowing) (in the rowboat) (Providing
+light)
+         There is an iron key here. (in the rowboat)
+         There is a sheet of paper here. (in the rowboat) (Providing light)
+         You see a silent stranger here. (in the rowboat)
 
 > row boat
 [ Whirlpool                                           Score: 660  Moves: 136 ]
@@ -932,16 +951,17 @@ A faint cry for help echoes from across the lake.
 A sudden cross-current has pushed the boat into the outer edge of a fast-spinning whirlpool!  Deadly-looking spires of rock loom at the center.
 
    There is a misty lake here.
-      There is a rowboat here.
-         A rudder is attached to the back of the boat.
-         There is a large burlap sack here.
-         There is a loaf of rye bread here.
-         There is a warped wooden bucket here.
-            There is soapy water here.
-         You see a tin lantern here. (glowing) (Providing light)
-         There is an iron key here.
-         There is a sheet of paper here. (Providing light)
-         You see a silent stranger here.
+      There is a rowboat here. (in the lake)
+         A rudder is attached to the back of the boat. (in the rowboat)
+         There is a large burlap sack here. (in the rowboat)
+         There is a loaf of rye bread here. (in the rowboat)
+         There is a warped wooden bucket here. (in the rowboat)
+            There is soapy water here. (in the bucket)
+         You see a tin lantern here. (glowing) (in the rowboat) (Providing
+light)
+         There is an iron key here. (in the rowboat)
+         There is a sheet of paper here. (in the rowboat) (Providing light)
+         You see a silent stranger here. (in the rowboat)
    There is a violently-spinning whirlpool here!
 
 > row boat
@@ -951,15 +971,15 @@ A faint cry for help echoes from across the lake.
 You are on the shore of a misty lake, on a small beach.
 
    There is a rowboat here.
-      A rudder is attached to the back of the boat.
-      There is a large burlap sack here.
-      There is a loaf of rye bread here.
-      There is a warped wooden bucket here.
-         There is soapy water here.
-      You see a tin lantern here. (glowing) (Providing light)
-      There is an iron key here.
-      There is a sheet of paper here. (Providing light)
-      You see a silent stranger here.
+      A rudder is attached to the back of the boat. (in the rowboat)
+      There is a large burlap sack here. (in the rowboat)
+      There is a loaf of rye bread here. (in the rowboat)
+      There is a warped wooden bucket here. (in the rowboat)
+         There is soapy water here. (in the bucket)
+      You see a tin lantern here. (glowing) (in the rowboat) (Providing light)
+      There is an iron key here. (in the rowboat)
+      There is a sheet of paper here. (in the rowboat) (Providing light)
+      You see a silent stranger here. (in the rowboat)
    There is a misty lake here.
    There is a dark wall of fog to the south here.
 
@@ -991,14 +1011,14 @@ Soon, both of you arrive on the beach, where the boat is.
 You are on the shore of a misty lake, on a small beach.
 
    There is a rowboat here.
-      A rudder is attached to the back of the boat.
-      There is a large burlap sack here.
-      There is a loaf of rye bread here.
-      There is a warped wooden bucket here.
-         There is soapy water here.
-      You see a tin lantern here. (glowing) (Providing light)
-      There is an iron key here.
-      You see a silent stranger here.
+      A rudder is attached to the back of the boat. (in the rowboat)
+      There is a large burlap sack here. (in the rowboat)
+      There is a loaf of rye bread here. (in the rowboat)
+      There is a warped wooden bucket here. (in the rowboat)
+         There is soapy water here. (in the bucket)
+      You see a tin lantern here. (glowing) (in the rowboat) (Providing light)
+      There is an iron key here. (in the rowboat)
+      You see a silent stranger here. (in the rowboat)
    There is a misty lake here.
    There is a dark wall of fog to the south here.
    A forlorn person sits weeping here.
@@ -1016,16 +1036,16 @@ You are now sitting in the boat.
 The small boat you are in bobs up and down on the waves of the lake.
 
    There is a rowboat here.
-      There are two oars here.
-      A rudder is attached to the back of the boat.
-      There is a large burlap sack here.
-      There is a loaf of rye bread here.
-      There is a warped wooden bucket here.
-         There is soapy water here.
-      You see a tin lantern here. (glowing) (Providing light)
-      There is an iron key here.
-      There is a forlorn person here.
-      You see a silent stranger here.
+      There are two oars here. (in the rowboat)
+      A rudder is attached to the back of the boat. (in the rowboat)
+      There is a large burlap sack here. (in the rowboat)
+      There is a loaf of rye bread here. (in the rowboat)
+      There is a warped wooden bucket here. (in the rowboat)
+         There is soapy water here. (in the bucket)
+      You see a tin lantern here. (glowing) (in the rowboat) (Providing light)
+      There is an iron key here. (in the rowboat)
+      There is a forlorn person here. (in the rowboat)
+      You see a silent stranger here. (in the rowboat)
 
 > help person
 [ Island                                              Score: 660  Moves: 145 ]
@@ -1034,17 +1054,18 @@ The person strains at the oars, constantly looking this way and that in a fright
 Fear chills your heart as you pass by this place.  Rotting trees lean over the water.  Vines hang down from the branches, scratching you as your boat passes below them.  An unnameable stench irritates your nostrils.
 
    There is a misty lake here.
-      There is a rowboat here.
-         There are two oars here.
-         A rudder is attached to the back of the boat.
-         There is a large burlap sack here.
-         There is a loaf of rye bread here.
-         There is a warped wooden bucket here.
-            There is soapy water here.
-         You see a tin lantern here. (glowing) (Providing light)
-         There is an iron key here.
-         There is a forlorn person here.
-         You see a silent stranger here.
+      There is a rowboat here. (in the lake)
+         There are two oars here. (in the rowboat)
+         A rudder is attached to the back of the boat. (in the rowboat)
+         There is a large burlap sack here. (in the rowboat)
+         There is a loaf of rye bread here. (in the rowboat)
+         There is a warped wooden bucket here. (in the rowboat)
+            There is soapy water here. (in the bucket)
+         You see a tin lantern here. (glowing) (in the rowboat) (Providing
+light)
+         There is an iron key here. (in the rowboat)
+         There is a forlorn person here. (in the rowboat)
+         You see a silent stranger here. (in the rowboat)
 
 > help person
 [ Rough Water                                         Score: 660  Moves: 146 ]
@@ -1053,17 +1074,18 @@ The person strains at the oars, constantly looking this way and that in a fright
 The wind blows fiercely across the lake at this point, and huge swells of water threaten to overturn your boat.
 
    There is a misty lake here.
-      There is a rowboat here.
-         There are two oars here.
-         A rudder is attached to the back of the boat.
-         There is a large burlap sack here.
-         There is a loaf of rye bread here.
-         There is a warped wooden bucket here.
-            There is soapy water here.
-         You see a tin lantern here. (glowing) (Providing light)
-         There is an iron key here.
-         There is a forlorn person here.
-         You see a silent stranger here.
+      There is a rowboat here. (in the lake)
+         There are two oars here. (in the rowboat)
+         A rudder is attached to the back of the boat. (in the rowboat)
+         There is a large burlap sack here. (in the rowboat)
+         There is a loaf of rye bread here. (in the rowboat)
+         There is a warped wooden bucket here. (in the rowboat)
+            There is soapy water here. (in the bucket)
+         You see a tin lantern here. (glowing) (in the rowboat) (Providing
+light)
+         There is an iron key here. (in the rowboat)
+         There is a forlorn person here. (in the rowboat)
+         You see a silent stranger here. (in the rowboat)
 
 > help person
 [ Mass of Reeds                                       Score: 660  Moves: 147 ]
@@ -1072,16 +1094,16 @@ The person strains at the oars, constantly looking this way and that in a fright
 Thick growths of reeds surround you here, rising high above your head.
 
    There is a rowboat here.
-      There are two oars here.
-      A rudder is attached to the back of the boat.
-      There is a large burlap sack here.
-      There is a loaf of rye bread here.
-      There is a warped wooden bucket here.
-         There is soapy water here.
-      You see a tin lantern here. (glowing) (Providing light)
-      There is an iron key here.
-      There is a forlorn person here.
-      You see a silent stranger here.
+      There are two oars here. (in the rowboat)
+      A rudder is attached to the back of the boat. (in the rowboat)
+      There is a large burlap sack here. (in the rowboat)
+      There is a loaf of rye bread here. (in the rowboat)
+      There is a warped wooden bucket here. (in the rowboat)
+         There is soapy water here. (in the bucket)
+      You see a tin lantern here. (glowing) (in the rowboat) (Providing light)
+      There is an iron key here. (in the rowboat)
+      There is a forlorn person here. (in the rowboat)
+      You see a silent stranger here. (in the rowboat)
 
 > help person
 [ Whirlpool                                           Score: 660  Moves: 148 ]
@@ -1090,17 +1112,18 @@ The person strains at the oars, constantly looking this way and that in a fright
 A sudden cross-current has pushed the boat into the outer edge of a fast-spinning whirlpool!  Deadly-looking spires of rock loom at the center.
 
    There is a misty lake here.
-      There is a rowboat here.
-         There are two oars here.
-         A rudder is attached to the back of the boat.
-         There is a large burlap sack here.
-         There is a loaf of rye bread here.
-         There is a warped wooden bucket here.
-            There is soapy water here.
-         You see a tin lantern here. (glowing) (Providing light)
-         There is an iron key here.
-         There is a forlorn person here.
-         You see a silent stranger here.
+      There is a rowboat here. (in the lake)
+         There are two oars here. (in the rowboat)
+         A rudder is attached to the back of the boat. (in the rowboat)
+         There is a large burlap sack here. (in the rowboat)
+         There is a loaf of rye bread here. (in the rowboat)
+         There is a warped wooden bucket here. (in the rowboat)
+            There is soapy water here. (in the bucket)
+         You see a tin lantern here. (glowing) (in the rowboat) (Providing
+light)
+         There is an iron key here. (in the rowboat)
+         There is a forlorn person here. (in the rowboat)
+         You see a silent stranger here. (in the rowboat)
    There is a violently-spinning whirlpool here!
 
 > help person
@@ -1116,14 +1139,14 @@ You see a light shining on the mountain to the west.
 An ancient boat landing slopes down to the lake at this place.
 A cobbled road leads west.  In the distance you can see a high mountain.
    There is a rowboat here.
-      There are two oars here.
-      A rudder is attached to the back of the boat.
-      There is a loaf of rye bread here.
-      There is a warped wooden bucket here.
-         There is soapy water here.
-      You see a tin lantern here. (glowing) (Providing light)
-      There is an iron key here.
-      You see a silent stranger here.
+      There are two oars here. (in the rowboat)
+      A rudder is attached to the back of the boat. (in the rowboat)
+      There is a loaf of rye bread here. (in the rowboat)
+      There is a warped wooden bucket here. (in the rowboat)
+         There is soapy water here. (in the bucket)
+      You see a tin lantern here. (glowing) (in the rowboat) (Providing light)
+      There is an iron key here. (in the rowboat)
+      You see a silent stranger here. (in the rowboat)
 
 > get bread
 [ Dock                                                Score: 660  Moves: 150 ]

@@ -1,0 +1,1103 @@
+
+Loading game...
+
+                       ##    ##    ###    #       ##         
+                       # #  # #   #   #   #       # #        
+                      #  ##  #  #     #  #       #  #        
+                      #      #  #     #  #       #  #        
+                       #      #   #   #   #       # #        
+                       #      #    ###    ######  ##         
+
+                            Deep Space Awakening
+
+                                Version 1.1
+               Game and Text Copyright 1990 By Declan Stanley
+                            All Rights Reserved
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+It is the early part of the twenty-second century.  Mankind has colonised the Moon and Mars and has established colonies in space around the Earth and Moon and in the asteroid  belt.  There are over 500 million people living and working off Earth.
+
+The next great step of colonising the stars has started and there is a colony being set up around Alpha-Centurai.  And plans for many more.
+
+You are a brave young micro-culture specialist who has volunteered and been lucky enough to be selected to go to Alpha-Centurai to help establish the colony there.
+
+There are lots of media people to get your life story and take your Holo as you climb into the deep sleep capsule where you will sleep while you take the long journey to the stars.
+
+You wake in the same deep sleep capsule that you went to sleep in, but nothing else is the same.  There are no media people taking your Holo, no technicians scurrying about tending the machinery.  There isn't even a member of the star colony smiling down at you.
+
+    In fact there is nobody at all.
+          --- HIT ANY KEY ---
+
+p
+
+[ Sleep capsule                                           Score: 0  Moves: 0 ]
+    You are floating in an tiny enclosed space.  In the darkness you can
+just make out the shape of what you think is the main control board for
+the deep sleep capsules.  All the displays seem to be showing red flashing
+lights.  As you try to sit up you hit your head on the lid of the capsule.
+Obviously it did not open when you were revived as it should have.  You
+will have to open it manually.
+     Under your right hand is the manual button that will open the capsule.
+
+> push button
+[ Control Room                                            Score: 0  Moves: 1 ]
+You hear a sharp click and the hiss of escaping air.  You think "that was a mistake.  There's a vacuum on the other side, that's why it did not open automatically".   But the hissing soon stops.   Calming down you realise that there must just have been a slight difference in air pressure between the capsule and the control room.   Breathing deeply you push yourself out of the capsule.
+
+    Slowly you tumble as you float in the control room.  It is very dark,
+even the emergency lighting seems to have failed.  All you can see are the
+few remaining readouts on the control boards, they all show red warning
+lights.  As you continue to tumble you see that most of the controls have
+been smashed and the circuit boards pulled out.
+     Floating in front of you is a dark snake like electrical cable.
+     Floating beside you is a battered circuit board.
+     Below you can just make out the shapes of the deep sleep capsules.
+
+> pull cable
+[ Control Room                                            Score: 0  Moves: 2 ]
+As you touch the cable you are relieved to discover that it is not live.  You pull the cable towards you.  At first the cable is slack, but soon it pulls taught and you start to move.  You pull yourself hand over hand along the cable until you reach a wall.
+
+    You hold onto the wall of the cabin beside a large hole, through which
+you can just make out the electronic remains of the ship's life support
+computer.
+     Looking around you see that you are beside the door to the control room.
+
+> open door
+[ Control Room                                            Score: 0  Moves: 3 ]
+You hit the door open switch, but nothing happens.  All the automatic controls on the ship seem to be out.  Bracing yourself against the wall you grab hold of the manual handle and start to turn it.  At first it is stiff and you start to sweat as you turn it, but soon it loosens up and the door starts to open.  Suddenly you hear the hiss of escaping air.
+
+> open door
+[ Section D Link Corridor                                 Score: 5  Moves: 4 ]
+Ignoring the sound of escaping air is a dangerous thing to do on a spaceship, but it does not normally lead to immediate death.  You take a deep breath and swiftly turn the handle.  The door swings open and you launch yourself through it.  You fly head over heals into a slightly brighter corridor and hit the far wall with a thud.  You grab a handhold and remind yourself to go easy on jumping in zero-G.
+
+You struggle for breath as you grip a handhold in the wall of the main link corridor.  The air pressure here is dropping fast, you will not be able to breathe for long.
+
+    In front of you is the open door to the control room.
+    On either side of you the link corridor curves away into the darkness.
+     Floating in front of you, slowly turning, is the door's manual handle.
+     Behind you is the closed door to the emergency equipment locker.
+     Above you is an air vent with a smashed grill.
+
+> take handle
+[ Section D Link Corridor                                 Score: 5  Moves: 5 ]
+You are having great trouble breathing.  The air here is very thin. You take a deep breath and hold it.
+
+You catch hold of the HANDLE and slip it into an empty slot on your tool belt. You pick up the manual handle.
+
+> left
+[ Section D Link Corridor                                 Score: 5  Moves: 6 ]
+You are having great trouble breathing.  The air here is very thin. You take a deep breath and hold it.
+
+Looking down the corridor you judge the curve and jump.  You sail through the air, catch yourself on the side wall of the corridor and bring yourself to a stop.
+
+You float in the link corridor beside two doors.  The air seems to be getting thinner in this section.  The longer you stay in the corridor the more difficulty you have in breathing.
+
+The door in front of you is a bulkhead airlock between the different sections of the ship.  It has a large number one painted on it in orange.
+
+    The door to your right is the open door to the medical bay.
+     In front of you is the closed door of bulkhead airlock number one.
+
+> right
+[ Medical Bay                                             Score: 5  Moves: 7 ]
+You are having great trouble breathing.  The air here is very thin. You take a deep breath and hold it.
+
+    Catching hold of the door you pull yourself through.
+
+You are in the ship's small but well equipped medical bay.  That is it used to be well equipped, but somebody seems to have taken a dislike to modern medicine and smashed the place up.  All around you are broken pieces of delicate instruments.  All the cabinets seem to have been opened and the contents smashed.  There are great globules of red and orange liquids floating every where.  And all along the opposite wall there are great bunches of a luminous orange fungus of some sort.
+
+    Behind you is the open door into the link corridor
+     Then you notice one of the lockers looks undamaged.
+
+> open locker
+[ Medical Bay                                             Score: 5  Moves: 8 ]
+You have opened the locker.
+Inside, you see the following:
+     Inside the locker you see an automatic hypo-gun.
+
+> take gun
+[ Medical Bay                                             Score: 5  Moves: 9 ]
+You catch hold of the GUN and slip it into an empty slot on your tool belt. You pick up the automatic gun.
+
+> back
+[ Section D Link Corridor                                Score: 5  Moves: 10 ]
+    Catching hold of the door you pull yourself through.
+
+You float in the link corridor beside two doors.  The air seems to be getting thinner in this section.  The longer you stay in the corridor the more difficulty you have in breathing.
+
+The door in front of you is a bulkhead airlock between the different sections of the ship.  It has a large number one painted on it in orange.
+
+    The door to your right is the open door to the medical bay.
+     In front of you is the closed door of bulkhead airlock number one.
+
+> back
+[ Section D Link Corridor                                Score: 5  Moves: 11 ]
+You are having great trouble breathing.  The air here is very thin. You take a deep breath and hold it.
+
+You jump back down the main link corridor towards the door to the deep sleep control room and the emergency equipment locker.  Bouncing around the curve you aim for the equipment locker and float to a stop beside it.
+
+You struggle for breath as you grip a handhold in the wall of the main link corridor.  The air pressure here is dropping fast, you will not be able to breathe for long.
+
+    In front of you is the open door to the control room.
+    On either side of you the link corridor curves away into the darkness.
+     Behind you is the closed door to the emergency equipment locker.
+     Above you is an air vent with a smashed grill.
+
+> right
+[ Section D Link Corridor                                Score: 5  Moves: 12 ]
+You are having great trouble breathing.  The air here is very thin. You take a deep breath and hold it.
+
+Looking down the corridor you judge the curve and jump.  You sail through the air, catch yourself on the side wall of the corridor and bring yourself to a stop.
+
+    You float in front of one of the bulkhead airlocks between the
+different sections of the ship.  It has a large number four painted on it
+in orange.  The air seems to be geting thinner in this section.  The
+longer you stay in the corridor the greater the difficulty you have in breathin
+     In front of you is the closed door of bulkhead airlock number four.
+
+> open airlock_4 door
+[ Section D Link Corridor                                Score: 5  Moves: 13 ]
+You push the open button on the airlock control panel and the airlock door slides smoothly open.
+
+> ahead
+[ Bulkhead Airlock 4                                     Score: 5  Moves: 14 ]
+    You push yourself off the wall and float through the door.
+
+    You float in number four bulkhead airlock, which allows access
+between sections C and D.  The display above the control panel shows that
+the air pressure in section D is dangerously low, but that in section C it
+is normal.
+     To your left is the open door to section D.
+     To your right is the closed door to section C.
+
+> close section_d door
+[ Bulkhead Airlock 4                                     Score: 5  Moves: 15 ]
+    The airlock door to section D slides closed.
+
+> open section_c door
+[ Bulkhead Airlock 4                                     Score: 5  Moves: 16 ]
+    The airlock door slides smoothly open.
+
+> right
+[ Section C Link Corridor                                Score: 5  Moves: 17 ]
+As you go through the door you hear a loud buzzing sound from the door's control panel.  Followed by a shower of sparks spraying out into the airlock.  You pull yourself through just in time to avoid the door as it slams shut.
+
+    You float in the link corridor of section C.  It curves around to your
+right towards Bulkhead Airlock 3.
+     In front of you is the open door to the navigation control room.
+     To your left is the closed door to bulkhead airlock 4.
+
+> right
+[ Section C Link Corridor                                Score: 5  Moves: 18 ]
+Looking down the corridor you judge the curve and jump.  You sail through the air, catch yourself on the side wall of the corridor and bring yourself to a stop.
+
+Holding onto the wall of the link corridor you float beside the door into the cargo section.
+
+    Ahead the link corridor curves away from you towards the next Bulkhead.
+    Behind you it goes back towards Bulkhead Airlock 4 and the Navigation
+Control Room.
+     To your right is the closed and locked door into the cargo section.
+
+> ahead
+[ Section C Link Corridor                                Score: 5  Moves: 19 ]
+Looking down the corridor you judge the curve and jump.  You sail through the air, catch yourself on the side wall of the corridor and bring yourself to a stop.
+
+You float in front of the open door to Bulkhead Airlock 3.  The control panel looks undamaged.  But it is completely dead and does not respond when you touch the controls.
+
+    Behind you the corridor curves away back towards the door into the
+Cargo Section.
+     In front of you is the open door to bulkhead airlock 3.
+
+> ahead
+[ Bulkhead Airlock 3                                     Score: 5  Moves: 20 ]
+Catching hold of the edge of the door you pull yourself into the airlock.
+
+    You float in number three bulkhead airlock, which allows access
+between sections B and C.  The display above the control panel and the
+panel itself have been smashed.  The doors to both sections B and C are
+open and their control panels have also been smashed.
+     To your left is the open door to section C.
+     To your right is the open door to section B.
+
+> right
+[ Section B Link Corridor                                Score: 5  Moves: 21 ]
+    Catching hold of the door you pull yourself through.
+
+    You are in Section B floating in a very short section of corridor.
+The lights in this section of corridor have all been smashed.  The only
+light comes from the control panel of Bulkhead Airlock 2 that is directly
+in front of you and a dim light from the half open door into the main
+Control Room.
+     To your left is the buckled, half open door into the control room.
+     In front of you is the closed door to bulkhead airlock 2.
+     Behind you is the open door to bulkhead airlock 3.
+
+> open airlock_2 door
+[ Section B Link Corridor                                Score: 5  Moves: 22 ]
+You push the open button on the airlock control panel and the airlock door slides smoothly open.
+
+> back
+[ Bulkhead Airlock 3                                     Score: 5  Moves: 23 ]
+Catching hold of the edge of the door you pull yourself into the airlock.
+
+    You float in number three bulkhead airlock, which allows access
+between sections B and C.  The display above the control panel and the
+panel itself have been smashed.  The doors to both sections B and C are
+open and their control panels have also been smashed.
+     To your left is the open door to section C.
+     To your right is the open door to section B.
+
+> left
+[ Section C Link Corridor                                Score: 5  Moves: 24 ]
+    Catching hold of the door you pull yourself through.
+
+You float in front of the open door to Bulkhead Airlock 3.  The control panel looks undamaged.  But it is completely dead and does not respond when you touch the controls.
+
+    Behind you the corridor curves away back towards the door into the
+Cargo Section.
+     In front of you is the open door to bulkhead airlock 3.
+
+> back
+[ Section C Link Corridor                                Score: 5  Moves: 25 ]
+Looking down the corridor you judge the curve and jump.  You sail through the air, catch yourself on the side wall of the corridor and bring yourself to a stop.
+
+Holding onto the wall of the link corridor you float beside the door into the cargo section.
+
+    Ahead the link corridor curves away from you towards the next Bulkhead.
+    Behind you it goes back towards Bulkhead Airlock 4 and the Navigation
+Control Room.
+     To your right is the closed and locked door into the cargo section.
+
+> open door with handle
+[ Section C Link Corridor                                Score: 5  Moves: 26 ]
+You slot the manual override handle into the socket under the control panel and bracing yourself against the wall you start to turn it.  At first the door does not seem to want to move, but as you apply more pressure it starts to give.  Slowly it grinds back into the wall behind the panel and locks into place.
+
+> right
+[ Cargo Access Corridor                                  Score: 5  Moves: 27 ]
+Catching hold of the edge of the side corridor you pull yourself through using the handholds inset along the corridor.
+
+You float in the dim light of the cargo access corridor.  Ahead of you the corridor stretchs through the ship towards cargo holds 1 and 2.  To your left a narrow corridor curves around the ship towards cargo hold 3. And to your right an identical corridor curves around to cargo hold 4. Behind you the corridor leads back to the section C link corridor.
+
+> left
+[ Cargo Access Corridor 3                                Score: 5  Moves: 28 ]
+You pull yourself along the narrow corridor for over ten minuets.  All the time the curve of the corridor stops you from seeing what is ahead. Most of the maintenance panels in the walls along the corridor have been ripped out and the wiring inside is a complete mess.  Suddenly you come to a junction with another corridor.  Quickly you pull yourself along and out into the bulge formed by the junction.
+
+In front of you is the open door to cargo hold number 3.  The door's control panel has been smashed beyond all chance of repair.
+
+Above and below you a corridor stretches into darkness. Behind you a corridor leads back to the main cargo access corridor.
+
+> down
+[ Engineering Maintenance Corr                           Score: 5  Moves: 29 ]
+You float in a small room with a long bank of control panels along one wall and a large storage locker along the other.  Everything here is covered with orange mould.
+
+All the control panels are dead and on close inspection you see that in places the mould seems to have forced its way out from inside the panel, which indicates that they are beyond repair.
+
+    Above you is the open door to engineering airlock 1.
+    Below you is the corridor that leads back towards cargo hold 3.
+     On the opposite wall from the controls is a locker.
+
+> open locker
+[ Engineering Maintenance Corr                           Score: 5  Moves: 30 ]
+You have opened the locker.
+Inside, you see the following:
+     You see a bright green spacesuit.
+
+> take spacesuit
+[ Engineering Maintenance Corr                           Score: 5  Moves: 31 ]
+You catch hold of the SPACESUIT and slip it into an empty slot on your tool belt. You pick up the green spacesuit.
+
+> wear spacesuit
+[ Engineering Maintenance Corr                           Score: 5  Moves: 32 ]
+You put on the spacesuit.
+
+> down
+[ Cargo Access Corridor 3                                Score: 5  Moves: 33 ]
+In front of you is the open door to cargo hold number 3.  The door's control panel has been smashed beyond all chance of repair.
+
+Above and below you a corridor stretches into darkness. Behind you a corridor leads back to the main cargo access corridor.
+
+> ahead
+[ Cargo Hold 3                                           Score: 5  Moves: 34 ]
+    You push yourself off the wall and float through the door.
+
+You are floating is a narrow space.   In five directions all you can see are tightly packed, bright orange packing crates.
+
+While behind you is the open door out into the access corridor. Above you there is a tunnel formed by removing some crates.  There is just enough room between the crates for you to pull yourself through. Below you a similar tunnel disapears through another gap in the orange packing crates.
+
+> down
+[ Cargo Hold 3                                           Score: 5  Moves: 35 ]
+You pull yourself along the dark, narrow tunnel and out into a chamber formed by the removal of over twenty crates.   The remaining crates that surround you are all covered with orange mould.
+
+    Below is a tunnel that seems to be brighter than the one above you.
+
+> up
+[ Cargo Hold 3                                           Score: 5  Moves: 36 ]
+As you pull yourself along the tunnel you hear somebody shouting.  You stop to try to hear what they are saying but the shouting stops as suddendly as it started.
+
+    Above and below you the tunnel continues on uninterrupted.
+
+> up
+[ Cargo Hold 3                                          Score: 15  Moves: 37 ]
+You pull yourself along the narrow tunnel until you can go no further. All around you are crates with orange mould growing on them and the light is very dim.
+
+    Below you the tunnel leads back the way you have just come.
+
+> down
+[ Cargo Hold 3                                          Score: 15  Moves: 38 ]
+You pull yourself along the narrow tunnel.   All around you are crates covered with orange mould.
+
+Stopping you think to yourself, "Why am I wasting my time searching all these tunnels.   I already know somebody has raided the cargo hold and that it must be Baxter.   Why not go back and try to find her."
+
+    Above and below you the tunnel continues into darkness.
+
+> down
+[ Cargo Hold 3                                          Score: 15  Moves: 39 ]
+You pull yourself along the narrow tunnel until you come to quite a large chamber.   You are surrounded by mould covered crates.
+
+    Above, below and in front of you a tunnel stretches into darkness.
+
+> down
+[ Cargo Hold 3                                          Score: 15  Moves: 40 ]
+As you pull yourself along the tunnel you hear somebody shouting.  You stop to try to hear what they are saying but the shouting stops as suddendly as it started.
+
+    Above and below you the tunnel continues on uninterrupted.
+
+> down
+[ Cargo Hold 3                                          Score: 15  Moves: 41 ]
+You pull yourself along the dark, narrow tunnel and out into a chamber formed by the removal of over twenty crates.   The remaining crates that surround you are all covered with orange mould.
+
+    Below is a tunnel that seems to be brighter than the one above you.
+
+> down
+[ Cargo Hold 3                                          Score: 15  Moves: 42 ]
+You are floating is a narrow space.   In five directions all you can see are tightly packed, bright orange packing crates.
+
+While behind you is the open door out into the access corridor. Above you there is a tunnel formed by removing some crates.  There is just enough room between the crates for you to pull yourself through. Below you a similar tunnel disapears through another gap in the orange packing crates.
+
+> back
+[ Cargo Access Corridor 3                               Score: 15  Moves: 43 ]
+You catch hold of the edge of the door and pull yourself back out into the cargo access corridor.
+
+In front of you is the open door to cargo hold number 3.  The door's control panel has been smashed beyond all chance of repair.
+
+Above and below you a corridor stretches into darkness. Behind you a corridor leads back to the main cargo access corridor.
+
+> up
+[ Forward Link Corridor                                 Score: 15  Moves: 44 ]
+You pull yourself hand over hand along the corridor for nearly ten minutes.  All the time the gentle curve of the corridor stops you from seeing far ahead.  Then you see a dent in the outside wall.  Quickening your pace you pull yourself along to it and catching hold of the wall you stop yourself.
+
+Above and below you the corridor curves away, back towards the cargo holds.
+
+    In front of you is the entrance to the forward observation dome.
+
+> ahead
+[ Forward Observation Dome                              Score: 25  Moves: 45 ]
+    Catching hold of the door you pull yourself through.
+
+You float in the observation dome.  Above you the is that deep ultrablack of interstellar space.   The stars are bright pinpricks of light scattered across the sky.   All around the base of the dome you should be able to see the glare from the ship's main engines, but it is not there.
+
+    Below you is the door back into the corridor
+
+> help
+[ Forward Observation Dome                              Score: 45  Moves: 46 ]
+You breathe a sigh of relief when you see that the stars are spread across the whole of the sky and not clumped together in the middle as they would be if the ship was travelling at full speed.  (Ask Einstein about it if you want to know why.)
+
+This means that the ship is either at the start or near the end of its 10 year long journey.
+
+[Try 'glk help' for help on special interpreter commands]
+> down
+[ Forward Link Corridor                                 Score: 45  Moves: 47 ]
+Above and below you the corridor curves away, back towards the cargo holds.
+
+    In front of you is the entrance to the forward observation dome.
+
+> down
+[ Cargo Access Corridor 4                               Score: 45  Moves: 48 ]
+You pull yourself along the narrow corridor for over ten minuets.  All the time the curve of the corridor stops you from seeing what is ahead. suddenly you come to a junction with another corridor.  Quickly you pull yourself along and out into the bulge formed by the junction.
+
+In front of you is the mutilated door into cargo hold number 4.  The bottom half of the door has been torn off its runners and bent nearly double upon itself.
+
+To your left and right a corridor curves away into darkness. Behind you a corridor leads back to the main cargo access corridor.
+
+> ahead
+[ Cargo Hold 4                                          Score: 45  Moves: 49 ]
+    Catching hold of the door you pull yourself through.
+
+You float in a tiny space.  In front of you the hold is cramed full of bright orange packing crates.  You read the labels on the crates, but there are only bar codes and numbers that are meaningless to you printed on them.
+
+In front of you there is a gap in the packing crates where one has been removed and as you look closer you see that others have been removed behind it forming a narrow tunnel into the tightly packed crates.
+
+    Behind you is the door back out into the access corridor.
+
+> ahead
+[ Cargo Hold 4                                          Score: 60  Moves: 50 ]
+Catching hold of a packing crate you pull yourself into the narrow opening.  It is a tight squeeze but you just manage to fit through.
+
+You pull yourself through the narrow space formed by the removal of packing crates and out into a larger opening.   It is almost pitch black here.  The only light comes form a large patch of luminous orange mould growing on the crates opposite you.
+
+Behind, above and below you are more narrow tunnels formed by the removal of packing crates.
+
+> up
+[ Cargo Hold 4                                          Score: 60  Moves: 51 ]
+You are in a narrow tunnel with orange packing crates all around you. It is nearly completely dark.  The only light comes from a faint orange glow below you and a small patch of luminous mould growing on a crate to your right.
+
+    There is a foul smell in the air.
+    The tunnel continues above and below you.
+
+> up
+[ Cargo Hold 4                                          Score: 65  Moves: 52 ]
+As you continue along the tunnel the smell gets worse.   Until you come to a chamber made by removing several crates.   And here you recognise the smell, because there are several large globules of liquid, that seem to glow a deep orange in the faint light.   Your stomach tightens and you would be sick if you hand eaten anything, because the air is thick with the smell of stale urine.
+
+Trying to breath as shallowly as possible you float in the chamber. Keeping as far as possible from the orange globules and the dried out lumps of brown matter floating between the discarded, half eaten tins of food.
+
+    A large patch of orange mould is growing on a crate to your right.
+    Below you is the exit from the room.
+     Floating in the middle of the chamber is a crumpled pice of paper.
+
+> down
+[ Cargo Hold 4                                          Score: 65  Moves: 53 ]
+You are in a narrow tunnel with orange packing crates all around you. It is nearly completely dark.  The only light comes from a faint orange glow below you and a small patch of luminous mould growing on a crate to your right.
+
+    There is a foul smell in the air.
+    The tunnel continues above and below you.
+
+> down
+[ Cargo Hold 4                                          Score: 65  Moves: 54 ]
+You pull yourself through the narrow space formed by the removal of packing crates and out into a larger opening.   It is almost pitch black here.  The only light comes form a large patch of luminous orange mould growing on the crates opposite you.
+
+Behind, above and below you are more narrow tunnels formed by the removal of packing crates.
+
+> down
+[ Cargo Hold 4                                          Score: 75  Moves: 55 ]
+You grab hold of a crate and pull yourself along the narrow tunnel and out into a quite sizable chamber.  You begin to wonder what happened to all the crates that have been removed to make this warren.   Maybe you need help to remember what was supposed to be the cargo for this voyage.
+
+Most of the crates around you seem to be covered with orange mould. Below you is the tunnel that leads back towards the entrance. Above you is another.
+
+> help
+[ Cargo Hold 4                                          Score: 95  Moves: 56 ]
+Travelling from star to star is astronomicaly expensive and there are very few items that are worth shipping across the stellar gulfs.
+
+What this ship is carrying are the high precision parts for starships that require a high technology base to manufacture.   These are parts for guidance, computing, power and, most importantly, deep sleep systems that will bring the day closer when a budding colony will be able to launch its own starship.
+
+[Try 'glk help' for help on special interpreter commands]
+> down
+[ Cargo Hold 4                                          Score: 95  Moves: 57 ]
+You pull yourself through the narrow space formed by the removal of packing crates and out into a larger opening.   It is almost pitch black here.  The only light comes form a large patch of luminous orange mould growing on the crates opposite you.
+
+Behind, above and below you are more narrow tunnels formed by the removal of packing crates.
+
+> back
+[ Cargo Hold 4                                          Score: 95  Moves: 58 ]
+Catching hold of a packing crate you pull yourself into the narrow opening.  It is a tight squeeze but you just manage to fit through.
+
+You float in a tiny space.  In front of you the hold is cramed full of bright orange packing crates.  You read the labels on the crates, but there are only bar codes and numbers that are meaningless to you printed on them.
+
+In front of you there is a gap in the packing crates where one has been removed and as you look closer you see that others have been removed behind it forming a narrow tunnel into the tightly packed crates.
+
+    Behind you is the door back out into the access corridor.
+
+> back
+[ Cargo Access Corridor 4                               Score: 95  Moves: 59 ]
+You catch hold of the edge of the door and pull yourself back out into the cargo access corridor.
+
+In front of you is the mutilated door into cargo hold number 4.  The bottom half of the door has been torn off its runners and bent nearly double upon itself.
+
+To your left and right a corridor curves away into darkness. Behind you a corridor leads back to the main cargo access corridor.
+
+> back
+[ Cargo Access Corridor                                 Score: 95  Moves: 60 ]
+You pull yourself along the narrow corridor for over ten minuets.  All the time the curve of the corridor stops you from seeing what is ahead. Most of the maintenance panels in the walls along the corridor have been ripped out and the wiring inside is a complete mess.  Suddenly you come to a junction with another corridor.  Quickly you pull yourself along and out into the bulge formed by the junction.
+
+You float in the dim light of the cargo access corridor.  Ahead of you the corridor stretchs through the ship towards cargo holds 1 and 2.  To your left a narrow corridor curves around the ship towards cargo hold 3. And to your right an identical corridor curves around to cargo hold 4. Behind you the corridor leads back to the section C link corridor.
+
+> ahead
+[ Cargo Access Corridor                                 Score: 95  Moves: 61 ]
+Catching hold of the edge of the side corridor you pull yourself through using the handholds inset along the corridor.
+
+You pull yourself out of the narrow corridor into the bulge formed by the junction.  In front of you the corridor stretches into the darkness and seems to end in a door.  Behind you the corridor leads back to the section C link corridor.
+
+To your left is the access corridor to cargo hold number 2. And to your right is the access corridor to cargo hold number 1.
+
+> ahead
+[ Cargo Access Corridor                                 Score: 95  Moves: 62 ]
+Catching hold of the edge of the side corridor you pull yourself through using the handholds inset along the corridor.
+
+All the lights in this section of corridor have been smashed.  As you pull yourself along it gets dimmer and dimmer.  You slow down for fear of running into something.  But you discover nothing unexpected and come safely to the end of the corridor.
+
+    Below you the corridor leads back towards the section C link corridor.
+     Above you is the closed door to maintenance control.
+
+> open door
+[ Cargo Access Corridor                                 Score: 95  Moves: 63 ]
+You push the open button on the control panel and the door slides open.
+
+> up
+[ Maintenance  Control                                 Score: 120  Moves: 64 ]
+    Catching hold of the door you pull yourself through.
+
+You are floating in maintenance control.   All around you are smashed display screens and control panels.  Everything here has been systematically destroyed.   There is no hope of gaining control over the maintenance robots to even try to repair the ship.
+
+    Below you is the door to the access corridor.
+     Above your head you notice a display that has not been smashed.
+
+> down
+[ Cargo Access Corridor                                Score: 120  Moves: 65 ]
+All the lights in this section of corridor have been smashed.  As you pull yourself along it gets dimmer and dimmer.  You slow down for fear of running into something.  But you discover nothing unexpected and come safely to the end of the corridor.
+
+    Below you the corridor leads back towards the section C link corridor.
+     Above you is the open door to maintenance control.
+
+> down
+[ Cargo Access Corridor                                Score: 120  Moves: 66 ]
+You pull yourself out of the narrow corridor into the bulge formed by the junction.  In front of you the corridor stretches into the darkness and seems to end in a door.  Behind you the corridor leads back to the section C link corridor.
+
+To your left is the access corridor to cargo hold number 2. And to your right is the access corridor to cargo hold number 1.
+
+> right
+[ Cargo Entrance Corridor 1                            Score: 120  Moves: 67 ]
+Catching hold of the edge of the side corridor you pull yourself through using the handholds inset along the corridor.
+
+You float in near darkness in front of the door into cargo hold 1. The corridor is very dark and there is a terrible smell coming from the cargo hold.
+
+In front of you the door the cargo hold is open, but the control panel is completely covered by orange mould.
+
+    Behind you the corridor leads back to the main cargo access corridor.
+
+> ahead
+[ Cargo Hold 1                                         Score: 120  Moves: 68 ]
+    Catching hold of the door you pull yourself through.
+
+You are floating is a narrow space just inside the door.   All around you are bright orange packing crates.
+
+Behind you is the open door out into the access corridor. Above you there is a tunnel formed by removing some crates.   There is just enough room between the crates for you to pull yourself through. Below you a similar tunnel disappears through another gap in the crates.
+
+> down
+[ Cargo Hold 1                                         Score: 120  Moves: 69 ]
+You pull yourself along the dark, narrow tunnel and out into a chamber formed by the removal of a great many crates.  The remaining crates that surround you are all covered with orange mould.
+
+    Above you is a very dark tunnel.
+    Below you is a tunnel that seems to be brighter.
+
+> up
+[ Cargo Hold 1                                         Score: 120  Moves: 70 ]
+As you pull yourself along the tunnel you hear somebody shouting. You stop to try to hear what they are saying but the shouting stops as suddenly as it started.
+
+    Above and below you the tunnel continues on uninterrupted.
+
+> up
+[ Cargo Hold 1                                         Score: 120  Moves: 71 ]
+You pull yourself along the narrow tunnel until you come to quite a large chamber.   You are surrounded by mould covered crates.
+
+    Above, below and in front of you a tunnel stretches into darkness.
+
+> up
+[ Cargo Hold 1                                         Score: 130  Moves: 72 ]
+You pull yourself along the narrow tunnel until you come to another chamber.   The light is very dim and the air is quite stale.  All around you are crates with orange mould growing on them.
+
+    Below you the tunnel leads back the way you have just come.
+
+> down
+[ Cargo Hold 1                                         Score: 130  Moves: 73 ]
+You pull yourself along the narrow tunnel until you come to quite a large chamber.   You are surrounded by mould covered crates.
+
+    Above, below and in front of you a tunnel stretches into darkness.
+
+> down
+[ Cargo Hold 1                                         Score: 130  Moves: 74 ]
+As you pull yourself along the tunnel you hear somebody shouting. You stop to try to hear what they are saying but the shouting stops as suddenly as it started.
+
+    Above and below you the tunnel continues on uninterrupted.
+
+> down
+[ Cargo Hold 1                                         Score: 130  Moves: 75 ]
+You pull yourself along the dark, narrow tunnel and out into a chamber formed by the removal of a great many crates.  The remaining crates that surround you are all covered with orange mould.
+
+    Above you is a very dark tunnel.
+    Below you is a tunnel that seems to be brighter.
+
+> down
+[ Cargo Hold 1                                         Score: 130  Moves: 76 ]
+You are floating is a narrow space just inside the door.   All around you are bright orange packing crates.
+
+Behind you is the open door out into the access corridor. Above you there is a tunnel formed by removing some crates.   There is just enough room between the crates for you to pull yourself through. Below you a similar tunnel disappears through another gap in the crates.
+
+> up
+[ Cargo Hold 1                                         Score: 130  Moves: 77 ]
+Catching hold of the packing crates you pull yourself through the narrow tunnel.   It is very dark here.   The only light comes from clumps of luminous orange mould growing on the crates around you.
+
+    Above and below you the tunnel merges into the gloom.
+
+> up
+[ Cargo Hold 1                                         Score: 130  Moves: 78 ]
+You pull yourself along the narrow tunnel until you come to a small chamber.   You are surrounded by mould covered crates.
+
+Above and below you the tunnel stretches into darkness. And to your right another tunnel leads somewhere.
+
+> right
+[ Cargo Hold 1                                         Score: 130  Moves: 79 ]
+Catching hold of a packing crate you pull yourself into the narrow opening.  It is a tight squeeze but you just manage to fit through.
+
+You pull yourself along a narrow tunnel until you come to a small chamber.  It is very dark and the air is very stale.
+
+    Above and below you are tunnels.
+
+> up
+[ Cargo Hold 1                                         Score: 130  Moves: 80 ]
+You are floating in a very small chamber.  The mould here is much thicker than you have seen it before, so it is slightly brighter, though still very dark.  The air here is very stale.
+
+    Above and below you are tunnels.
+     In the dim light you can just make out a humaniod form.
+
+> inject baxter
+[ Cargo Hold 1                                         Score: 130  Moves: 81 ]
+The creature howls in pain and crumples into a tight ball.  The howl echos around the small chamber and you are momentarily stuned.
+
+You are floating in a small chamber made by the removal of packing crates.  The mould here is much thicker than you have ever seen it before, so it is slightly brighter, though still very dark.  The air is very stale.
+
+    Above and below you are tunnels.
+     In the dim light you can just make out a humaniod form.
+
+> ex baxter
+You look at the curled up body in the dim light and you realise that it is wearing a blue jumpsuit.  You move over to it and see the company's insignia with the name Baxter underneath.
+
+It's Baxter, your fellow crewmate.  You've finally found her.  But she dosen't look very well.
+
+    You take her in your arms and hold her frail body close to yours.
+    She seems to be talking, but her voice is so low that you have to
+put your ear next to her mouth before you can hear what she is saying.
+    Her voice is broken and dry but you can just make out her words.
+     "Have to stop them ..... stop working .... program droids to fix it
+up ..... get out alone ...." Her words fade and come back as she mumbles
+to herself.
+    Then she seems to waken, as if from a light sleep.  She opens her eyes
+and notices you.  She trys to swallow, but her mouth is too dry.  Her breath
+is a hiss as she trys to speak, but no words come out.  She trys to swallow
+and talk again.  This time you can just make out these words.
+    "Is that .... John .... is that you Johnny?"
+        ?
+
+yes
+[ Cargo Hold 1                                         Score: 140  Moves: 82 ]
+
+> talk to baxter
+As she floats in your arms you realise just how thin and frail she is. She mustn't have eaten very much for weeks.
+
+    She trys to swallow again and manages to say these words.
+    "Do you have .... got ... any water, Johnny?"
+        ?
+
+don't
+[ Cargo Hold 1                                         Score: 150  Moves: 83 ]
+Her voice is a bare whisper as she trys to smile and says, "No .... didn't expect .... never .... prepared ... You?"
+
+She breakes into terrible fit of coughing.  Her whole body convulses, as she fights to control it.
+
+> wait
+It stops as suddenly as it began.  She floats in your arms for a while silent.  You begin to wonder if she has passed out, then her lips start to move again.  She swallows painfully and forces some words out.
+
+"It was all for the best ...  Wasn't it ?" She coughs again, but swallows hard to stop the next one.  "All those deaths I mean." She coughs violently for a long minute.
+
+    Then asks, "It will be a better world .... for all the pain we caused?"
+        ?
+
+yes
+[ Cargo Hold 1                                         Score: 180  Moves: 84 ]
+    She smiles as she floats in your arms.
+    "That's good,"  She whispers. The hiss of her breath slowly fades as she smiles up at you. You wait for her to say more.  Then you realise that she has died. Slowly you push yourself away from her body.
+
+You are floating in a very small chamber.  The mould here is much thicker than you have seen it before, so it is slightly brighter, though still very dark.  The air here is very stale.
+
+    Above and below you are tunnels.
+     In the middle of the chamber floats a dead body.
+
+> down
+Suddenly Baxter jumps at you.  She looked so skinny and frail, but as her hands grip your throat you realise she has hidden strength.  You try to pull her hands away but they are unmovable.
+
+Trashing about wildly you hit against her but she just tightens her grip.
+
+Your eyesight begins to fade and you hear a ringing in your ears as you slip into unconsciousness and death.
+
+***** You have died! *****
+
+Hmmm.... so you've gotten yourself killed. Would you like me to try a resurrection?
+
+?  y
+[ Sleep capsule                                        Score: 180  Moves: 84 ]
+You emerge coughing from a cloud of dark green smoke.
+
+    You are floating in an tiny enclosed space.  In the darkness you can
+just make out the shape of what you think is the main control board for
+the deep sleep capsules.  All the displays seem to be showing red flashing
+lights.  As you try to sit up you hit your head on the lid of the capsule.
+Obviously it did not open when you were revived as it should have.  You
+will have to open it manually.
+     Under your right hand is the manual button that will open the capsule.
+
+> push button
+[ Control Room                                         Score: 180  Moves: 85 ]
+You hear a sharp click and the hiss of escaping air.  You think "that was a mistake.  There's a vacuum on the other side, that's why it did not open automatically".   But the hissing soon stops.   Calming down you realise that there must just have been a slight difference in air pressure between the capsule and the control room.   Breathing deeply you push yourself out of the capsule.
+
+    Slowly you tumble as you float in the control room.  It is very dark,
+even the emergency lighting seems to have failed.  All you can see are the
+few remaining readouts on the control boards, they all show red warning
+lights.  As you continue to tumble you see that most of the controls have
+been smashed and the circuit boards pulled out.
+     Floating in front of you is a dark snake like electrical cable.
+     Floating beside you is a battered circuit board.
+     Below you can just make out the shapes of the deep sleep capsules.
+
+> pull cable
+[ Control Room                                         Score: 180  Moves: 86 ]
+As you touch the cable you are relieved to discover that it is not live.  You pull the cable towards you.  At first the cable is slack, but soon it pulls taught and you start to move.  You pull yourself hand over hand along the cable until you reach a wall.
+
+    You hold onto the wall of the cabin beside a large hole, through which
+you can just make out the electronic remains of the ship's life support
+computer.
+     Looking around you see that you are beside the door to the control room.
+
+> open door
+[ Section D Link Corridor                              Score: 180  Moves: 87 ]
+Ignoring the sound of escaping air is a dangerous thing to do on a spaceship, but it does not normally lead to immediate death.  You take a deep breath and swiftly turn the handle.  The door swings open and you launch yourself through it.  You fly head over heals into a slightly brighter corridor and hit the far wall with a thud.  You grab a handhold and remind yourself to go easy on jumping in zero-G.
+
+You struggle for breath as you grip a handhold in the wall of the main link corridor.  The air pressure here is dropping fast, you will not be able to breathe for long.
+
+    In front of you is the open door to the control room.
+    On either side of you the link corridor curves away into the darkness.
+     Behind you is the closed door to the emergency equipment locker.
+     Above you is an air vent with a smashed grill.
+
+> left
+[ Section D Link Corridor                              Score: 180  Moves: 88 ]
+You are having great trouble breathing.  The air here is very thin. You take a deep breath and hold it.
+
+Looking down the corridor you judge the curve and jump.  You sail through the air, catch yourself on the side wall of the corridor and bring yourself to a stop.
+
+You float in the link corridor beside two doors.  The air seems to be getting thinner in this section.  The longer you stay in the corridor the more difficulty you have in breathing.
+
+The door in front of you is a bulkhead airlock between the different sections of the ship.  It has a large number one painted on it in orange.
+
+    The door to your right is the open door to the medical bay.
+     In front of you is the closed door of bulkhead airlock number one.
+
+> open airlock_1 door
+[ Section D Link Corridor                              Score: 180  Moves: 89 ]
+You are having great trouble breathing.  The air here is very thin. You take a deep breath and hold it.
+
+You push the open button on the airlock control panel and the airlock door slides smoothly open.
+
+> ahead
+[ Bulkhead Airlock 1                                   Score: 180  Moves: 90 ]
+You are having great trouble breathing.  The air here is very thin. You take a deep breath and hold it.
+
+    You push yourself off the wall and float through the door.
+
+    You float in number one bulkhead airlock, which allows access to
+sections A and D.  The display above the control panel shows that the air
+pressure in section D is dangerously low and that section A is in vacuum.
+     To your left is the closed door to section A.
+     To your right is the open door to section D.
+     In front of you are the airlock controls.
+     There is a green button on the control panel.
+     And there is a red button on the control panel.
+
+> close section_d door
+[ Bulkhead Airlock 1                                   Score: 180  Moves: 91 ]
+    The airlock door to section D slides closed.
+
+> push red button
+[ Bulkhead Airlock 1                                   Score: 180  Moves: 92 ]
+You hear the sound of a pump starting up and a hiss as the air is sucked out of the airlock.  The hiss slowly fades as the air pressure drops too low to carry the sound.  Soon you are in vacuum.
+
+> open section_a door
+[ Bulkhead Airlock 1                                   Score: 180  Moves: 93 ]
+    The airlock door to section A slides smoothly open.
+
+> left
+[ Section A Link Corridor                              Score: 180  Moves: 94 ]
+    Pushing yourself from the opposite door you sail out of the airlock.
+
+    This section of corridor has been completely destroyed by fire.
+    Behind you the link corridor stretches back towards the living
+quarters.
+     In front of you is the open door to bulkhead airlock 1.
+
+> back
+[ Section A Link Corridor                              Score: 180  Moves: 95 ]
+Looking down the corridor you judge the curve and jump.  You sail through the air, catch yourself on the side wall of the corridor and bring yourself to a stop.
+
+This section of corridor has also been completely gutted by fire. Nothing looks to be salvageable.
+
+To your right and left the link corridor stretches into the darkness. In front of you another corridor leads into the living quarters.
+
+> ahead
+[ Living Quarters                                      Score: 180  Moves: 96 ]
+Catching hold of the edge of the side corridor you pull yourself through using the handholds inset along the corridor.
+
+You are in the corridor that runs through the middle of the living quarters.  It is extremely dark, the only light comes from the headlights on your suit.  The corridor has been completely gutted by fire.
+
+    Above and below you the corridor continues.
+
+> up
+[ Living Quarters                                      Score: 190  Moves: 97 ]
+Everything here is covered with orange mould and there is a solid wall of mould completely blocking the corridor.
+
+    Below you is the corridor that leads back towards the bulkhead airlock.
+
+> down
+[ Living Quarters                                      Score: 190  Moves: 98 ]
+You are in the corridor that runs through the middle of the living quarters.  It is extremely dark, the only light comes from the headlights on your suit.  The corridor has been completely gutted by fire.
+
+    Above and below you the corridor continues.
+
+> down
+[ Section A Link Corridor                              Score: 190  Moves: 99 ]
+This section of corridor has also been completely gutted by fire. Nothing looks to be salvageable.
+
+To your right and left the link corridor stretches into the darkness. In front of you another corridor leads into the living quarters.
+
+> right
+[ Section A Link Corridor                             Score: 190  Moves: 100 ]
+Looking down the corridor you judge the curve and jump.  You sail through the air, catch yourself on the side wall of the corridor and bring yourself to a stop.
+
+It is completely dark here.  The only light comes from the headlamps of your space suit.  And in that light you see that there has been a major fire here.
+
+    Behind you the corridor stretches into the darkness.
+     In front of you is the closed door to bulkhead airlock 2.
+
+> open airlock_2 door
+[ Section A Link Corridor                             Score: 190  Moves: 101 ]
+You push the open button on the airlock control panel and the airlock door slides smoothly open.
+
+> ahead
+[ Bulkhead Airlock 2                                  Score: 190  Moves: 102 ]
+Catching hold of the edge of the door you pull yourself into the airlock.
+
+    You float in number two bulkhead airlock, which allows access to
+sections A and B.  The display above the control panel shows that section
+A is in vacuum, but that the air pressure in section B is normal.
+     To your left is the open door to section B.
+     To your right is the open door to section A.
+     In front of you are the airlock controls.
+     There is a green button on the control panel.
+     And there is a red button on the control panel.
+
+> left
+[ Section B Link Corridor                             Score: 190  Moves: 103 ]
+    Catching hold of the door you pull yourself through.
+
+    You are in Section B floating in a very short section of corridor.
+The lights in this section of corridor have all been smashed.  The only
+light comes from the control panel of Bulkhead Airlock 2 that is directly
+in front of you and a dim light from the half open door into the main
+Control Room.
+     To your left is the buckled, half open door into the control room.
+     In front of you is the open door to bulkhead airlock 2.
+     Behind you is the open door to bulkhead airlock 3.
+
+> back
+[ Bulkhead Airlock 3                                  Score: 190  Moves: 104 ]
+Catching hold of the edge of the door you pull yourself into the airlock.
+
+    You float in number three bulkhead airlock, which allows access
+between sections B and C.  The display above the control panel and the
+panel itself have been smashed.  The doors to both sections B and C are
+open and their control panels have also been smashed.
+     To your left is the open door to section C.
+     To your right is the open door to section B.
+
+> left
+[ Section C Link Corridor                             Score: 190  Moves: 105 ]
+    Catching hold of the door you pull yourself through.
+
+You float in front of the open door to Bulkhead Airlock 3.  The control panel looks undamaged.  But it is completely dead and does not respond when you touch the controls.
+
+    Behind you the corridor curves away back towards the door into the
+Cargo Section.
+     In front of you is the open door to bulkhead airlock 3.
+
+> back
+[ Section C Link Corridor                             Score: 190  Moves: 106 ]
+Looking down the corridor you judge the curve and jump.  You sail through the air, catch yourself on the side wall of the corridor and bring yourself to a stop.
+
+Holding onto the wall of the link corridor you float beside the door into the cargo section.
+
+    Ahead the link corridor curves away from you towards the next Bulkhead.
+    Behind you it goes back towards Bulkhead Airlock 4 and the Navigation
+Control Room.
+     To your right is the open door into the cargo section.
+
+> right
+[ Cargo Access Corridor                               Score: 190  Moves: 107 ]
+Catching hold of the edge of the side corridor you pull yourself through using the handholds inset along the corridor.
+
+You float in the dim light of the cargo access corridor.  Ahead of you the corridor stretchs through the ship towards cargo holds 1 and 2.  To your left a narrow corridor curves around the ship towards cargo hold 3. And to your right an identical corridor curves around to cargo hold 4. Behind you the corridor leads back to the section C link corridor.
+
+> left
+[ Cargo Access Corridor 3                             Score: 190  Moves: 108 ]
+You pull yourself along the narrow corridor for over ten minuets.  All the time the curve of the corridor stops you from seeing what is ahead. Most of the maintenance panels in the walls along the corridor have been ripped out and the wiring inside is a complete mess.  Suddenly you come to a junction with another corridor.  Quickly you pull yourself along and out into the bulge formed by the junction.
+
+In front of you is the open door to cargo hold number 3.  The door's control panel has been smashed beyond all chance of repair.
+
+Above and below you a corridor stretches into darkness. Behind you a corridor leads back to the main cargo access corridor.
+
+> down
+[ Engineering Maintenance Corr                        Score: 190  Moves: 109 ]
+You float in a small room with a long bank of control panels along one wall and a large storage locker along the other.  Everything here is covered with orange mould.
+
+All the control panels are dead and on close inspection you see that in places the mould seems to have forced its way out from inside the panel, which indicates that they are beyond repair.
+
+    Above you is the open door to engineering airlock 1.
+    Below you is the corridor that leads back towards cargo hold 3.
+     On the opposite wall from the controls is a locker.
+
+> up
+[ Engineering Airlock 1                               Score: 190  Moves: 110 ]
+You are floating in the larger of the two engineering airlocks. Everything here is covered with orange mould and the control panel in front of you is completely dead.  As are the controls for both doors.
+
+Below you is the open door to engineering maintenance. Above you is the closed outer door of the airlock.
+
+> close door with handle
+[ Engineering Airlock 1                               Score: 190  Moves: 111 ]
+You insert the manual override handle in the slot beside the door's control panel and start to turn.
+
+At first it is quite stiff, but after you have applied enough pressure it starts to move.  Several minutes later after much energy has been expended, and much sweat created by you the door locks into place, closed.
+
+You are floating in the larger of the two engineering airlocks. Everything here is covered with orange mould and the control panel in front of you is completely dead.  As are the controls for both doors.
+
+Below you is the closed door to engineering maintenance. Above you is the closed outer door of the airlock.
+
+> open door
+[ Engineering Airlock 1                               Score: 190  Moves: 112 ]
+Taking care not to touch any mould you push the open button on the door's control panel.
+
+The door slides smoothly open and you feel the tug of air escaping into the interstellar vacuum beyond.
+
+You are floating in the larger of the two engineering airlocks. Everything here is covered with orange mould and the control panel in front of you is completely dead.   As are the controls for both doors.
+
+Below you is the closed door to engineering maintenance. Above you is the open outer door of the airlock.
+
+> up
+[ On Hull                                             Score: 190  Moves: 113 ]
+You grab onto the first of a series of handholds set into the outside of the ship's hull.
+
+You can't see the stars behind you because of the restricted view from within your spacesuit.  But if you look up you can see the vast bulk of the starship stretching above you with a black band of star-filled night beyond.
+
+Above you the line of handholds stretches up the ship's hull. Below you is the open door to the airlock.
+
+> up
+[ On Hull                                             Score: 190  Moves: 114 ]
+You pull yourself along the handholds inset in the featureless grey of the ship's hull.
+
+Taking a firm grip on a handhold you pause to catch your breath at a junction with another set of handholds.
+
+Above and below you the line of handholds stretches along the hull. While to the left and right another set goes around the ship.
+
+> up
+[ On Hull                                             Score: 190  Moves: 115 ]
+As you pull yourself along you alternately feel as if you are climbing up the side of a tall cylindrical building and are about to fall off, or that you are balanced on top of some small patch of solid earth with nothing but endless night to fall through on all sides, if you slip.
+
+Taking a firm grip on a handhold you pause to catch your breath at a junction with another set of handholds.
+
+Diagonally above and to your right you can see the bulk of an auxiliary fuel tank that has not yet been jettisoned.
+
+Above and below you the line of handholds stretches along the hull. While to the left and right another set goes around the ship.
+
+> up
+[ On Hull                                             Score: 190  Moves: 116 ]
+You pull yourself along the series of handholds inset on the hull. Taking a firm grip on a handhold you pause to catch your breath again. To your right you can see the bulk of an auxiliary fuel tank towering above you. Above and below you the line of handholds stretches along the hull.
+
+> up
+[ On Auxiliary Fuel Tank                              Score: 210  Moves: 117 ]
+You pause for breath as you reach the "top" of the fuel tank and discover another set of handholds leading along the tank.
+
+To your left and right a line of handholds lead off the fuel tank. Above you another line of handholds lead Aft.
+
+> up
+[ On Auxiliary Fuel Tank                              Score: 235  Moves: 118 ]
+You pull yourself along the handholds towards the bottom of the fuel tank.  As you get near the bottom you begin to see signs of work, like the paint has been scratched in a way that is characteristic of the magnetic clamps used by the maintenance robots to attach themselves to the ship's hull.
+
+Suddenly you come to the end of the line of handholds.  Across your path a broad band of metal has been welded around the fuel tank.  It is quite smooth, almost shiny, and completely obscures the handholds for several metres.
+
+As you lean back to look ahead you can see that there is a bulge in the otherwise smooth outline of the fuel tank against the interstellar night.
+
+    Below you the line of handholds lead back the way you have just come.
+
+> down
+[ On Auxiliary Fuel Tank                              Score: 235  Moves: 119 ]
+You pause for breath as you reach the "top" of the fuel tank and discover another set of handholds leading along the tank.
+
+To your left and right a line of handholds lead off the fuel tank. Above you another line of handholds lead Aft.
+
+> left
+[ On Hull                                             Score: 235  Moves: 120 ]
+    You pull yourself along the line of handholds.
+
+You pull yourself along the series of handholds inset on the hull. Taking a firm grip on a handhold you pause to catch your breath again. To your right you can see the bulk of an auxiliary fuel tank towering above you. Above and below you the line of handholds stretches along the hull.
+
+> down
+[ On Hull                                             Score: 235  Moves: 121 ]
+As you pull yourself along you alternately feel as if you are climbing up the side of a tall cylindrical building and are about to fall off, or that you are balanced on top of some small patch of solid earth with nothing but endless night to fall through on all sides, if you slip.
+
+Taking a firm grip on a handhold you pause to catch your breath at a junction with another set of handholds.
+
+Diagonally above and to your right you can see the bulk of an auxiliary fuel tank that has not yet been jettisoned.
+
+Above and below you the line of handholds stretches along the hull. While to the left and right another set goes around the ship.
+
+> right
+[ On Hull                                             Score: 235  Moves: 122 ]
+    You pull yourself along the line of handholds.
+
+You pull yourself around the ship until you come to the top of the auxiliary fuel tank.
+
+The fuel tank towers above you against the interstellar night and its bulk stretches along the ship for as far as you can see, which isn't very far from within your spacesuit.
+
+Attached to the fuel tank with quite a number of cables is a prefab dome.
+
+    To your left and right a line of handholds runs parallel to the top of
+the fuel tank.
+     Above you is the entrance to the prefab dome.
+
+> up
+[ Escape Pod                                          Score: 235  Moves: 123 ]
+    You are floating inside a small prefab dome.
+    Below you is the door to the prefab dome.
+     Crudely fixed to the wall beside the door is a red button.
+     On the other side of the dome is a deep sleep capsule
+
+> push button
+The door to the dome slides closed and you hear the hiss of air being pumped from a vent behind you.  Soon the readouts on your suit tell you that there is a normal atmosphere in the dome.
+
+Suddenly a loud shudder runs through the dome, sending you flying against the wall.  You scramble to the door and look out through its tiny window.  You see the main bulk of the starship drifting away and slowly fading into the black night.
+
+    You watch until it is completely gone.
+    Then, having no other choice really, you take off your suit and get into the deep sleep capsule.   As the door slowly closes and you begin to drift into deep sleep you begin to wonder if the capsule is working properly and will keep you alive.  Then you wonder if this makeshift escape pod has been put together properly.  And you wonder if the calculations were ....  You wonder what calculations ....  You wonder if somebody programmed some robots correctly ....  And you ....
+
+              IF YOU HAVEN'T REGISTERED YET DO SO NOW.
+
+Remember this game is a Shareware program.  That means that you can only make a copy to try out the game and see if you like it (and think its worth the money I'm asking).  If you do, you must send me the registration fee (£5/US$10).
+
+You have gotten this far so I have to assume that you did like it and ask you a simple question:
+
+                DON'T YOU WANT A COPY OF THE SEQUEL ?
+
+    Please send any comments, complaints, donations, fees, etc. to:
+
+      Declan Stanley
+       133 Tonlegee rd.
+       Raheny,
+       Dublin 5.
+       Ireland.
+
+***** You have won! *****
+
+Your score is 235 (out of 235 possible). You have visited 63 locations (out of 112 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

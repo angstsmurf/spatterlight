@@ -1,0 +1,112 @@
+# Two Ways: 77/77. Sword, demon, scroll outside the city; book from the display case;
+# five rewarded deaths (stacks, Desiree's, Pride's Peak, Deep Shadows, Ooze), each
+# resurrecting at the Bend; vault garden, treadmill, temple rooms, studio, presses;
+# then sewer -> mission -> bathhouse, believe, and into Eirene to The Table.
+
+touch object
+get sword
+e
+e
+push tree
+s
+e
+kill demon with sword
+get sword
+w
+n
+get scroll
+unroll scroll
+nw
+ne
+n
+n
+s
+get case
+open case
+sw
+unlock glass case with brass key
+open glass case
+enter glass case
+get book
+exit
+s
+s
+y
+ne
+n
+n
+n
+follow hostess
+drink
+y
+ne
+n
+n
+u
+u
+y
+ne
+n
+n
+d
+d
+y
+ne
+n
+n
+w
+w
+w
+e
+nw
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+se
+e
+get pamphlet
+e
+kill black bird with book
+get book
+n
+s
+s
+awake spell
+w
+w
+s
+s
+n
+e
+s
+y
+ne
+n
+n
+sw
+w
+s
+get lighter
+shoot press with lighter
+ne
+ne
+ne
+ne
+d
+u
+d
+d
+believe christ
+rest
+unlock book with sword
+open book
+wait
+e

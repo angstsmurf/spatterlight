@@ -1,0 +1,2608 @@
+
+Loading game...
+
+                                  ANDKARA
+                         Baby, the Rain Must Fall
+                    Text Copyright 1990  Randy H. Smith
+
+                   Registration for this program is $10.
+           This includes maps of locations and a coded solution.
+
+                        Mail registration fees to:
+                              Randy H. Smith
+                          3669 Wood Bridge Drive
+                        Nashville, Tennessee 37217
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You awaken from a refreshing sleep, lying on your stomach and noting that it seems unusually bright in your bedroom this morning and the that birds which normally sing outside your window sound much louder than usual. Then you feel a cool breeze on your skin as you snuggle a little farther under the covers. And it hits you. Instead of smelling morning aromas like bacon, coffee and such, your nose is telling you tales of grass, trees and wild flowers. You ease your eyes open, roll over and there you are, lying in your bed......in the middle of a forest clearing, underneath a sky bluer than any you've ever seen before!
+
+[Press any key...]
+
+[ Bed                                                     Score: 0  Moves: 0 ]
+You are lying in your bed. The same warm, comfortable, secure bed you sleep in evey night. It just happens to be outdoors now.
+
+> up
+[ Clearing                                                Score: 0  Moves: 1 ]
+  You are standing in the middle of a forest clearing which stretches off in
+all directions. The sights, sounds, smells and textures of this place seem
+clearer and sharper than those you experience every day.
+   You are standing next to the bed you sleep in every night.
+   You see a sign at the head of your bed.
+
+> look under the bed
+[ Clearing                                                Score: 5  Moves: 2 ]
+Looking under the bed, you find a change of clothing more suitable for travel and a pair of soft boots. You reach down and get them.
+
+> remove nightwear
+[ Clearing                                                Score: 5  Moves: 3 ]
+You pick up the usual nightwear.
+
+> wear clothing
+[ Clearing                                                Score: 5  Moves: 4 ]
+You put on the clothing.
+
+> wear boots
+[ Clearing                                                Score: 5  Moves: 5 ]
+You put on the boots.
+
+> move sign
+[ Clearing                                               Score: 15  Moves: 6 ]
+As you MOVE the sign, it vibrates, then rings faintly, like a distant bell. Hanging on the back of the sign is a beautiful iridescent bracelet, fashioned from a material which looks like a solid liquid, a liquid gemstone, a melting diamond.  Oh, heck, it looks odd but valuable.
+
+> get bracelet
+[ Clearing                                               Score: 15  Moves: 7 ]
+You pick up the magic bracelet.
+
+> wear bracelet
+[ Clearing                                               Score: 15  Moves: 8 ]
+You put on the bracelet.
+
+> n
+[ Clearing                                               Score: 15  Moves: 9 ]
+Before you can move, there is a violent peal of thunder from the clear sky. As you look to the sky, you see a large, black cloud moving toward you at express train speed.
+
+> crawl under the bed
+[ Under the Bed                                         Score: 15  Moves: 10 ]
+As the cloud moves closer, drops of precipitation begin to fall from it.  As the drops fall upon the vegetation, the plants burst into an all-consuming flame, vanishing within seconds.  Thunder continues to boom from the cloud and the configuration of its surface looks uncomfortably like a human face.
+
+You squeeze yourself under the bed.
+
+The area under your bed is very cramped. But it does seem to be safe. Aren't you glad you didn`t buy that waterbed?
+
+> look
+[ Under the Bed                                         Score: 15  Moves: 11 ]
+Deafening blasts of thunder roar over the clearing, sounding like some demented giant's angry voice.
+
+The area under your bed is very cramped. But it does seem to be safe. Aren't you glad you didn`t buy that waterbed?
+
+> look
+[ Under the Bed                                         Score: 15  Moves: 12 ]
+The thunder slowly dies away and, within a few minutes, the normal sounds of the forest animals and birds return.
+
+The area under your bed is very cramped. But it does seem to be safe. Aren't you glad you didn`t buy that waterbed?
+
+> exit
+[ Clearing                                              Score: 15  Moves: 13 ]
+The swath of destruction created by the acid rain is a ruler-straight line north to south, but both the bed and the sign are seemingly untouched.  Then, to your amazement, the blighted region begins to shimmer and shine, becoming too bright to watch.  When the light show is over, the clearing looks as beautiful as it did before the passing of the cloud.
+
+  You are standing in the middle of a forest clearing which stretches off in
+all directions. The sights, sounds, smells and textures of this place seem
+clearer and sharper than those you experience every day.
+   You are standing next to the bed you sleep in every night.
+   You see a sign at the head of your bed.
+
+> e
+[ East Clearing                                         Score: 15  Moves: 14 ]
+There is a well lit wooded path leading off to the east, while your familiar bed stands to the west.
+
+> e
+[ Wooded Path                                           Score: 15  Moves: 15 ]
+Huge trees loom over the path leading through the forest.  The path continues to lead east and west.
+
+> e
+[ Ravine                                                Score: 15  Moves: 16 ]
+The forest grows right up to the edge of a deep ravine passing north and south. There is no way into the ravine but there is a log that has fallen across the gorge.
+
+> remove boots
+[ Ravine                                                Score: 15  Moves: 17 ]
+You pick up the sturdy boots.
+
+> e
+[ Cottage Glen                                          Score: 15  Moves: 18 ]
+  A small thatched-roof cottage lies to the north here.  There are animals all
+about, but they do not seem to be the slighest bit afraid of you.  There is a
+sign above the door of the cottage.
+   You see a average looking door.
+   There is a sign above the door.
+
+> knock door
+[ Cottage Glen                                          Score: 15  Moves: 19 ]
+Nothing seems to happen.  Nothing stirs.  The whole forest seems to have become gravely quiet.  You raise your fist to knock a second time and the door opens silently and smoothly.
+
+> enter
+[ Inside Cottage                                        Score: 15  Moves: 20 ]
+  The inside of the cottage is so dark that it is difficult to see any details.
+As your eyes adjust to the dim illumination, you notice that, while the room
+is starkly furnished, it is also clean and neat. And empty.  You are alone.
+As you turn to look behind you, the door closes without out a sound.
+   You see a average looking door.
+
+> wear boots
+[ Inside Cottage                                        Score: 15  Moves: 21 ]
+You put on the boots.
+
+> kick door
+There is a flash of darkness.  You spin around to see an aged crone glaring at you with hatred.  A truly exceptional speciman of cronehood, she is almost as ugly as your Aunt Greta.
+
+"Why have you defiled my home with your violence? The door was opened to you freely. You have responded with rudeness and anger. You do not even know me.
+ WHAT IS MY NAME?!"
+
+karalyn
+"Ah, you surprise me, strange one.  You may go."
+
+  "Ah, you surprise me, strange one.  You may go."
+  The crone opens the door, but, as she starts to usher you out, catches sight
+of the bracelet you wear. Her expression changes from one of bored indifference
+to surprised amazement.
+  "The bracelet! We have waited so long for its return."  The old woman grabs
+your arm and, at the moment of contact, begins to change. The wrinkles fade,
+her hair thickens and darkens to a deep black and the crone strightens from a
+painful stoop to a regal height of almost six feet.  Her clothing transforms
+from worn rags to a beautiful blue cloak.
+  "The prophecy has come to pass. The time has come to gather the proper
+members of the band. Come, we have much work to do."
+   The sorceress moves about the cottage, gathering up things she will need.
+Then, motioning you to precede her out of her home, she passes through the door
+then closes it. She moves from animal to animal, setting each one free.
+"They will be able to care for themselves."
+          --- HIT ANY KEY ---
+
+[ Cottage Glen                                          Score: 25  Moves: 22 ]
+  A small thatched-roof cottage lies to the north here.  There are animals all
+about, but they do not seem to be the slighest bit afraid of you.  There is a
+sign above the door of the cottage.
+   You see a average looking door.
+   There is a sign above the door.
+   A dark-haired sorceress.
+
+> remove boots
+[ Cottage Glen                                          Score: 25  Moves: 23 ]
+You pick up the sturdy boots.
+
+> w
+[ Ravine                                                Score: 25  Moves: 24 ]
+  The forest grows right up to the edge of a deep ravine passing north and
+south. There is no way into the ravine but there is a log that has fallen
+across the gorge.
+   A dark-haired sorceress.
+
+> wear boots
+[ Ravine                                                Score: 25  Moves: 25 ]
+You put on the boots.
+
+> w
+[ Wooded Path                                           Score: 25  Moves: 26 ]
+  Huge trees loom over the path leading through the forest.  The path continues
+to lead east and west.
+   A dark-haired sorceress.
+
+> w
+[ East Clearing                                         Score: 25  Moves: 27 ]
+  There is a well lit wooded path leading off to the east, while your familiar
+bed stands to the west.
+   A dark-haired sorceress.
+
+> w
+[ Clearing                                              Score: 25  Moves: 28 ]
+  You are standing in the middle of a forest clearing which stretches off in
+all directions. The sights, sounds, smells and textures of this place seem
+clearer and sharper than those you experience every day.
+   You are standing next to the bed you sleep in every night.
+   You see a sign at the head of your bed.
+   A dark-haired sorceress.
+
+> sw
+[ Southwest Clearing                                    Score: 25  Moves: 29 ]
+  Standing in the southwestern section of the clearing, you see the entrance
+to a rocky valley to the southwest. Your bed stands to the northeast.
+   A dark-haired sorceress.
+
+> sw
+[ Valley Entrance                                       Score: 25  Moves: 30 ]
+  The land here is rocky and desolate.  Very few plants are in evidence and
+you don't think that you would like to live here. The prevailing color here
+is grey: grey rocks with grey shadows under a pale blue-grey sky.
+   A dark-haired sorceress.
+   There is a human figure in the distance.
+
+> tell karalyn to sit
+[ Valley Entrance                                       Score: 25  Moves: 31 ]
+The sorceress sits on the rock and waits watchfully.
+
+> sw
+[ Valley Floor                                          Score: 15  Moves: 32 ]
+  Steep walls rise on three sides of the valley.  The stream in the center
+flows underground to the southwest.  The only way in or out of the valley is
+through the entrance to the northeast.
+   There is a human figure in the distance.
+
+> ne
+[ Valley Entrance                                       Score: 25  Moves: 32 ]
+As you return to the entrance to the rocky valley, Karalyn states that the figure never moved.  As you puzzle on this, you turn to see one of the figures coming toward you on the path from the southwest. As the figure moves closer, you become aware that this is a child, ten to twelve years old. You hear the other figure scrambling down the side of the valley. Twins. As the two arrive along side you, one of them speaks.
+
+"My name is Alfar. This is Aldar.  We live in this forbidding place.  Our parents died two years ago and we have since lived here alone. We recognize you, Sorceress, from tales we were told. May we accompany you?"
+
+Karalyn motions you aside and says, "This must be the pair of which the prophecy speaks. We must allow them to come with us!"
+
+  Although you have doubts about the wisdom of allowing two children to follow
+you, you agree to let them come along.
+          --- HIT ANY KEY ---
+
+[ Valley Entrance                                       Score: 45  Moves: 33 ]
+As you make preparations to leave the valley, you notice that the children are making motions with their hands, as if communicating with each other in code.
+
+  The land here is rocky and desolate.  Very few plants are in evidence and
+you don't think that you would like to live here. The prevailing color here
+is grey: grey rocks with grey shadows under a pale blue-grey sky.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+
+> ne
+[ Southwest Clearing                                    Score: 45  Moves: 34 ]
+  Standing in the southwestern section of the clearing, you see the entrance
+to a rocky valley to the southwest. Your bed stands to the northeast.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+
+> e
+[ South Clearing                                        Score: 45  Moves: 35 ]
+  The forest becomes much thicker to the south. The bed lies to the north.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+
+> e
+[ Southeast Clearing                                    Score: 45  Moves: 36 ]
+  You see a path leading into the deep woods to the south. The remainder of
+the clearing, and your bed, lies to the northwest.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+
+> s
+[ Forest Path                                           Score: 45  Moves: 37 ]
+  The forest here is dense and reduces the intensity of the sunlight.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+
+> s
+[ Deep Forest Path                                      Score: 45  Moves: 38 ]
+  The foliage is becoming more dense and is beginning to interfere with the
+path. You are sure that you can see movement in the shadows to each side.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+
+> e
+[ Deep Dark Forest Path                                 Score: 45  Moves: 39 ]
+  The forest here has almost reached the maximum density possible.  Very little
+light reaches ground level and the path is becoming more and more narrow.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+
+> e
+[ Deep Dark Dangerous Path                              Score: 45  Moves: 40 ]
+As you look to the south, you notice a shadow standing in the woods. As it moves closer, you see that it is a huge man in muted green clothing, watching the twins intently and twiddling his fingers.
+
+  The forest here has become so dense that the path has been reduced to a
+less congested way through the undergrowth.  Sunlight reaches you only after
+being reduced to a faint glow.  You cannot see more than two or three feet. But
+you have a definite feeling of being watched.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+
+> ask alfar about mother
+[ Deep Dark Dangerous Path                              Score: 55  Moves: 41 ]
+"Her name was Diana and ....". As the child continues, Christopher spins about and begins signing furiously to the twins.
+
+"He says that Diana is the name of his aunt who taught him to sign. That make us cousins and that honor cannot allow him to let us go into danger alone.  He will accompany us to insure that we come to no harm."
+
+Christopher embraces the two of them and, as the party moves on, they begin a furious conversation in sign language that looks as if it could go on for hours.
+
+> n
+[ Deep Dark Wooded Path                                 Score: 55  Moves: 42 ]
+  The trees here encroach upon the path and cut off almost all the light.
+Without such a clear path, you would be lost.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+
+> n
+[ Deep Wooded Path                                      Score: 55  Moves: 43 ]
+  While the trees are dense here, there are still spots where sunlight can
+shine through to the ground, creating bright areas which only serve to
+emphasize the dark shadows.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+
+> n
+[ Ravine                                                Score: 55  Moves: 44 ]
+  The forest grows right up to the edge of a deep ravine passing north and
+south. There is no way into the ravine but there is a log that has fallen
+across the gorge.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+
+> w
+[ Wooded Path                                           Score: 55  Moves: 45 ]
+  Huge trees loom over the path leading through the forest.  The path continues
+to lead east and west.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+
+> w
+[ East Clearing                                         Score: 55  Moves: 46 ]
+  There is a well lit wooded path leading off to the east, while your familiar
+bed stands to the west.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+
+> w
+[ Clearing                                              Score: 55  Moves: 47 ]
+  You are standing in the middle of a forest clearing which stretches off in
+all directions. The sights, sounds, smells and textures of this place seem
+clearer and sharper than those you experience every day.
+   You are standing next to the bed you sleep in every night.
+   You see a sign at the head of your bed.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+
+> w
+[ West Clearing                                         Score: 55  Moves: 48 ]
+  You are now in the western part of the clearing.  To the northwest is a steep
+mountain path and to the east stands your bed.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+
+> nw
+[ Mountain Pass                                         Score: 55  Moves: 49 ]
+  The path leads upward into a mountainous region.  It would be quite easy to
+take a few misguided steps and end up falling far enough to guarantee that you
+would never complete this adventure.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+
+> sw
+[ Battle Circle                                         Score: 55  Moves: 50 ]
+You are standing in a circle of stones in the shadow of the mountain peak behind you. The circle is surrounded by spars of rock, but with plenty of room in between for a person to fall to his death. There is a heavily armed young woman here.
+
+The sorceress shows shock at the sight of the young woman, her fact closing into an expression of extreme disapproval.
+
+  "I feared that this was the meaning of the prophecy, but I see no reason to
+waste our time on such as this.  She is a weapons master and has dedicated her
+life to violence and destruction. Such a foolish person could not be of any
+help to us."
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> look
+[ Battle Circle                                         Score: 55  Moves: 51 ]
+  You are standing in a circle of stones in the shadow of the mountain peak
+behind you. The circle is surrounded by spars of rock, but with plenty of room
+in between for a person to fall to his death. There is a heavily armed young
+woman here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> tell christopher to attack
+[ Battle Circle                                         Score: 55  Moves: 52 ]
+The woodsman move backwards and seems to slowly disappear into the surrounding landscape. The woman notices that he has gone, but, before she can react, he has risen behind her, taken the sword and dagger and thrown them over the side of the mountain. She instantly attacks but is held helpless by Christopher's long reach.
+
+  "Why do you attack me? Why come to this place to disturb me?"
+
+> tell woman about quest
+[ Battle Circle                                         Score: 65  Moves: 53 ]
+The weapons master ponders your words, then replies, "Of course, I will help you.  Just because a hypocritical caster of spells claims to be the only keeper of the truth does not make the rest of the world cowardly, ignorant or insensitive. I am Melaia and, if this oaf will release me, I give my word not to attack, and will make ready to travel."
+
+Christopher lets go of Melaia's arms and she walks to the edge of the mountain. "I will miss those weapons and must replace them before we travel far."  She leaves the circle to the west, returning after only a few minutes with a light pack.
+
+> ne
+[ Mountain Pass                                         Score: 65  Moves: 54 ]
+  The path leads upward into a mountainous region.  It would be quite easy to
+take a few misguided steps and end up falling far enough to guarantee that you
+would never complete this adventure.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> se
+[ West Clearing                                         Score: 65  Moves: 55 ]
+  You are now in the western part of the clearing.  To the northwest is a steep
+mountain path and to the east stands your bed.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> ne
+[ North Clearing                                        Score: 65  Moves: 56 ]
+  This is the northern part of the forest clearing.  To the north you see the
+the beginning of a path.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+[ Northern Path                                         Score: 65  Moves: 57 ]
+  You are standing on a rough path which begins to widen to the north. To the
+south lies the forest clearing where this all started.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+[ Northern Road                                         Score: 65  Moves: 58 ]
+  You can see fences, farms and animals from the middle of this road.  There
+are signs of civilization everywhere.  The path leads north to a walled city
+and south to the wilderness.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+[ Gate to the City                                      Score: 65  Moves: 59 ]
+  Before you stands a solid wooden gate, which separates in the center and
+swings open.  The walls continue out of sight to the north and south.  There
+is a giant brass knocker in the center of the gate, with a small opening in
+door above the knocker.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> knock door
+[ Gate to the City                                      Score: 65  Moves: 60 ]
+The knocker makes a defening clatter and a uniformed guard stickes his head out of a small opening in the door. After a few moments he states pompously, "Entrance tax will be 2 gold pieces per head.  VISA and MASTERCARD accepted."
+
+> look
+[ Gate to the City                                      Score: 75  Moves: 61 ]
+The guard looks disgusted and slams the opening. Dejected, you sit down at side of the road. You realize that it would feel good to just rest your head against the tree behind you and, as you begin to drift off to sleep, you feel your pack move and a light touch on your wrist.
+
+  Before you stands a solid wooden gate, which separates in the center and
+swings open.  The walls continue out of sight to the north and south.  There
+is a giant brass knocker in the center of the gate, with a small opening in
+door above the knocker.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> look
+[ Gate to the City                                      Score: 75  Moves: 62 ]
+You reach behind you, but, before you can grab anything, Melaia has nabbed a thief.  She drags him into the sunlit road and holds him fast. He struggles, but to little effect.  He is a small, fair-haired man, dressed in poor quality clothing, with a confused look in his eyes and no visible weapons.
+
+"Why do you try to steal from us, worm?  We have little to tempt even the most hungry thief." Melaia begins to shake him.
+
+"Melaia, stop!" commands the sorceress, "This is just like you to react with violence. I can sense that this pitiful creature cannot control his actions. He has been enchanted to steal anything within reach. The pain and guilt of his actions have driven him nearly insane.  What is you name, confused one?"
+
+The bewildered man looks at Karalyn and says, "I cannot remember anything other than my life as a thief. I call myself Yalda, now."
+
+Karalyn looks deep into his eyes and tells you, "He needs our help and most certainly fulfills the final part of the prophecy. He is definitely a 'thief insane'."
+
+  Before you stands a solid wooden gate, which separates in the center and
+swings open.  The walls continue out of sight to the north and south.  There
+is a giant brass knocker in the center of the gate, with a small opening in
+door above the knocker.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> s
+[ Northern Road                                         Score: 75  Moves: 63 ]
+  You can see fences, farms and animals from the middle of this road.  There
+are signs of civilization everywhere.  The path leads north to a walled city
+and south to the wilderness.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> s
+[ Northern Path                                         Score: 75  Moves: 64 ]
+  You are standing on a rough path which begins to widen to the north. To the
+south lies the forest clearing where this all started.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> s
+[ North Clearing                                        Score: 75  Moves: 65 ]
+  This is the northern part of the forest clearing.  To the north you see the
+the beginning of a path.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> sw
+[ West Clearing                                         Score: 75  Moves: 66 ]
+  You are now in the western part of the clearing.  To the northwest is a steep
+mountain path and to the east stands your bed.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> nw
+[ Mountain Pass                                         Score: 75  Moves: 67 ]
+  The path leads upward into a mountainous region.  It would be quite easy to
+take a few misguided steps and end up falling far enough to guarantee that you
+would never complete this adventure.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+[ Mountain Peak                                         Score: 75  Moves: 68 ]
+  The view from here is awe-inspiring.  Vast fields of clouds are below you in
+the valleys between these peaks.  To the north east is a building seemingly
+carved out of the substance of the mountain itself.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> ne
+[ Temple Entrance                                       Score: 75  Moves: 69 ]
+  You are standing in front of a massive stone structure. There are carving
+over virtually every inch of the stone and an arched doorway in the center of
+the wall facing you.  The area looks deserted.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> tell karalyn to open
+[ Temple Entrance                                       Score: 75  Moves: 70 ]
+Karalyn closes her eyes and raises her hands above her head. Her lips move in a silent incantation while the rest of the Band look on. Her body tension becomes increasingly evident and, suddenly, she throws her hands forward in a pushing motion and, in a burst of sound, an heated wind passes from behind her and through the entrance.
+
+Karalyn sinks slowly to the ground to sit with head bowed and whispers, "The way is clear."
+
+> tell yalda to enter
+[ Temple Entrance                                       Score: 65  Moves: 71 ]
+With much fear and trembling, Yalda moves into the open doorway, then vanishes into the interior of the temple.
+
+> look
+[ Temple Entrance                                       Score: 65  Moves: 72 ]
+  You are standing in front of a massive stone structure. There are carving
+over virtually every inch of the stone and an arched doorway in the center of
+the wall facing you.  The area looks deserted.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> look
+[ Temple Entrance                                       Score: 65  Moves: 73 ]
+  "The little worm has taken the treasure and left us", Melaia growls.
+
+  You are standing in front of a massive stone structure. There are carving
+over virtually every inch of the stone and an arched doorway in the center of
+the wall facing you.  The area looks deserted.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> look
+[ Temple Entrance                                       Score: 65  Moves: 74 ]
+  You are standing in front of a massive stone structure. There are carving
+over virtually every inch of the stone and an arched doorway in the center of
+the wall facing you.  The area looks deserted.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> look
+[ Temple Entrance                                       Score: 95  Moves: 75 ]
+Several hundred pounds of loose gravel falls to the floor just inside the the doorway to the temple, raising a thick, choking cloud of dust. Out of the dust staggers Yalda, carrying a leather pouch which he hands to you.
+
+  You are standing in front of a massive stone structure. There are carving
+over virtually every inch of the stone and an arched doorway in the center of
+the wall facing you.  The area looks deserted.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> sw
+[ Mountain Peak                                         Score: 95  Moves: 76 ]
+  The view from here is awe-inspiring.  Vast fields of clouds are below you in
+the valleys between these peaks.  To the north east is a building seemingly
+carved out of the substance of the mountain itself.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> s
+[ Mountain Pass                                         Score: 95  Moves: 77 ]
+  The path leads upward into a mountainous region.  It would be quite easy to
+take a few misguided steps and end up falling far enough to guarantee that you
+would never complete this adventure.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> se
+[ West Clearing                                         Score: 95  Moves: 78 ]
+  You are now in the western part of the clearing.  To the northwest is a steep
+mountain path and to the east stands your bed.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> ne
+[ North Clearing                                        Score: 95  Moves: 79 ]
+  This is the northern part of the forest clearing.  To the north you see the
+the beginning of a path.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+[ Northern Path                                         Score: 95  Moves: 80 ]
+  You are standing on a rough path which begins to widen to the north. To the
+south lies the forest clearing where this all started.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+[ Northern Road                                         Score: 95  Moves: 81 ]
+  You can see fences, farms and animals from the middle of this road.  There
+are signs of civilization everywhere.  The path leads north to a walled city
+and south to the wilderness.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+[ Gate to the City                                      Score: 95  Moves: 82 ]
+  Before you stands a solid wooden gate, which separates in the center and
+swings open.  The walls continue out of sight to the north and south.  There
+is a giant brass knocker in the center of the gate, with a small opening in
+door above the knocker.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> knock door
+[ Gate to the City                                      Score: 95  Moves: 83 ]
+The knocker makes a defening clatter and a uniformed guard stickes his head out of a small opening in the door. After a few moments he states pompously, "Entrance tax will be 2 gold pieces per head.  VISA and MASTERCARD accepted."
+
+> pay guard
+You reach into the bag and give the guard 14 gold coins.
+
+The guard looks surprised and quickly closes the opening in the gate.  He reopens it and says, "Wait a few minutes while I check with my superior."
+
+  Karalyn says, "Everyone sit down while I make some necessary explanations.
+Now that the Band is complete, I can reveal some things that will be familiar
+to some, but not others.
+          --- HIT ANY KEY ---
+
+"About one thousand, six hundred years ago, there was a terrible war in this land. Today, we call this the Dim War, since very little is remembered about it. What information that survived is fragmentary. We know that it centered around two great nations, but nothing about them has come down to us. When the war was finished, most of the people had been wiped out. Our civilization as we know it today was created by a brother and sister, Andrew and Kara, who discovered the principals of magic that allow us to exist. Our land is named for them, and I myself bear a variation of my ancestor's name.
+
+  "No one knows what makes the magic of our world function. What magic we can
+use, we use by rote. Discoveries are occasionally made, but only after years
+of trial and error. Andrew and Kara had a source of information that is
+unknown to us today. Near the end of his life, Andrew lost much of the mental
+acuity which had served him for so long, and began to develop an attitude of
+protectiveness about his world. Somehow, just before his death, he was able to
+cast one last, great spell, which has both benefited and cursed us, even to
+this day. Anyone killing another person, even if accidently, is immediately
+sent to a magical cell, never to escape. This is what makes fighting so
+dangerous. Any death which occurs is punished immediately." Melaia makes a face
+          --- HIT ANY KEY ---
+
+"But someone has managed to finally circumvent this age-old spell and begun sending the acid rain into the land. That someone is a wizard name Galdrax. Galdrax has been working for years to discover any details possible about the source of our magic and why so many of the spells we cast require such precision in the wording.
+
+Galdrax has discovered something so important that it has obviously cost him his mind. Although arrogant, the wizard I knew would not have caused such destruction. We must travel to his fortress to the north and stop him or all of us are doomed."
+
+  The entire band sits and thinks about this until the guard returns and opens
+the gate to the city.
+          --- HIT ANY KEY ---
+
+[ Southern City Gate                                   Score: 100  Moves: 84 ]
+  You are on the southern edge of a busy, confusing city.  The gate through
+which you entered stands, closed, to the south. A winding city street beckons
+from the northwest.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> nw
+
+[ Kruger's                                             Score: 100  Moves: 85 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                                 KRUGER'S
+                  Shopping anywhere else is a nightmare!
+
+   There are provisions for sale here.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> nw
+
+[ Proton Palace                                        Score: 100  Moves: 86 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                              PROTON PALACE
+                      While you wait for the Games!!
+
+   There are rooms for rent here.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> w
+
+[ House Of Gandalf                                     Score: 100  Moves: 87 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                              HOUSE OF GANDALF
+                     Free resurrection with every purchase!
+
+   There are socerer's kits for sale here.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+
+[ Laurel and Hardy's                                   Score: 100  Moves: 88 ]
+Melaia says, "I'm starved. Let's find someplace to eat."
+
+  After much confused wandering, you enter a place of business. A sign reads:
+                           LAUREL AND HARDY'S
+                             We try harder!
+
+   There are meals for sale here.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> buy dinner
+
+[ Laurel and Hardy's                                   Score: 110  Moves: 89 ]
+Chris makes eating motions with his hands.
+
+  You have purchased dinner for the Band.
+  It cost 8 gold pieces.
+
+> s
+
+[ House Of Gandalf                                     Score: 110  Moves: 90 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                              HOUSE OF GANDALF
+                     Free resurrection with every purchase!
+
+   There are socerer's kits for sale here.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> e
+
+[ The Beetlejuice Burglar                              Score: 110  Moves: 91 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                         THE BEETLEJUICE BURGLAR
+                The best tools this side of the Afterlife!
+
+   There are thieve's tools for sale here.
+   A fair-haired, dark-clothed young man.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> buy tools
+
+[ The Beetlejuice Burglar                              Score: 120  Moves: 92 ]
+You have purchased a thieves' tools for Yalda. It cost 11 gold pieces.
+
+> n
+
+[ Klingon Slings                                       Score: 120  Moves: 93 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                              KLINGON SLINGS
+                       We're always ready to fight!
+
+   There are slings for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> n
+
+[ Swords R Us]                                         Score: 120  Moves: 94 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                               SWORDS R US
+                          A cut above the rest!
+
+   There are swords for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> n
+
+[ Alice's                                              Score: 120  Moves: 95 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                                 ALICE'S
+                      Food for all shapes and sizes!
+
+   There are meals for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> se
+
+[ Quayle's Magic Shop                                  Score: 120  Moves: 96 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                           QUAYLE'S MAGIC SHOP
+                   A rabbit out of the hat every time!
+
+   There are socerer's kits for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> se
+
+[ Outrageous Fortune                                   Score: 120  Moves: 97 ]
+Aldar yawns hugely, while Alfar seems to be asleep his feet.
+
+  After much confused wandering, you enter a place of business. A sign reads:
+                            OUTRAGEOUS FORTUNE
+                           Aren't we Literary?!
+
+   There are slings for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> s
+
+[ Bilbo Inn                                            Score: 120  Moves: 98 ]
+Yalda is barely able to put one foot in front of the other.
+
+  After much confused wandering, you enter a place of business. A sign reads:
+                                BILBO INN
+                     Better than a hole in the ground!
+
+   There are rooms for rent here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> rent rooms
+
+[ Bilbo Inn                                            Score: 130  Moves: 99 ]
+Karalyn says, "This band needs to stop and rest."
+
+  You have rented rooms for the Band.
+  They cost 48 gold pieces.
+
+> n
+
+[ Outrageous Fortune                                  Score: 130  Moves: 100 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                            OUTRAGEOUS FORTUNE
+                           Aren't we Literary?!
+
+   There are slings for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> nw
+
+[ Quayle's Magic Shop                                 Score: 130  Moves: 101 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                           QUAYLE'S MAGIC SHOP
+                   A rabbit out of the hat every time!
+
+   There are socerer's kits for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> n
+
+[ Overture                                            Score: 130  Moves: 102 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                                OVERTURE
+                           We'll never Tell!!!
+
+   There are crossbows with arrows for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> w
+
+[ Alice's                                             Score: 130  Moves: 103 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                                 ALICE'S
+                      Food for all shapes and sizes!
+
+   There are meals for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> s
+
+[ Swords R Us]                                        Score: 130  Moves: 104 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                               SWORDS R US
+                          A cut above the rest!
+
+   There are swords for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> s
+
+[ Klingon Slings                                      Score: 130  Moves: 105 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                              KLINGON SLINGS
+                       We're always ready to fight!
+
+   There are slings for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> e
+
+[ L. L. Beet                                          Score: 130  Moves: 106 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                                L. L. BEET
+                         We charge more for less!
+
+   There are fur parkas for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> s
+
+[ Outrageous Fortune II                               Score: 130  Moves: 107 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                          OUTRAGEOUS FORTUNE II
+                          Aren't We Literary?!!
+
+   There are crossbows with arrows for sale here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> buy crossbow
+
+[ Outrageous Fortune II                               Score: 140  Moves: 108 ]
+You have purchased a crossbow, with a quiver of arrows, for Christopher. It cost 12 gold pieces.
+
+> n
+
+[ L. L. Beet                                          Score: 140  Moves: 109 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                                L. L. BEET
+                         We charge more for less!
+
+   There are fur parkas for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+
+> n
+
+[ Klingon Slings                                      Score: 140  Moves: 110 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                              KLINGON SLINGS
+                       We're always ready to fight!
+
+   There are slings for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+
+> n
+
+[ Swords R Us]                                        Score: 140  Moves: 111 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                               SWORDS R US
+                          A cut above the rest!
+
+   There are swords for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+
+> n
+
+[ Alice's                                             Score: 140  Moves: 112 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                                 ALICE'S
+                      Food for all shapes and sizes!
+
+   There are meals for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+
+> se
+
+[ Quayle's Magic Shop                                 Score: 140  Moves: 113 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                           QUAYLE'S MAGIC SHOP
+                   A rabbit out of the hat every time!
+
+   There are socerer's kits for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+
+> e
+
+[ Elric's                                             Score: 140  Moves: 114 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                                ELRIC'S
+               A sword that goes on and on and on and and ...
+
+   There are swords for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+
+> buy sword
+
+[ Elric's                                             Score: 150  Moves: 115 ]
+  You have purchased a sword for Melaia.
+  It cost 17 gold pieces.
+
+> e
+
+[ Noriega's                                           Score: 150  Moves: 116 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                                 NORIEGA'S
+                       The finest in illicit tools!
+
+   There are thieve's tools for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+   A young woman, ready to do battle with the sword she carries.
+
+> n
+
+[ Xanth Foods                                         Score: 150  Moves: 117 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                               XANTH FOODS
+                   Next best thing to an enchanted path!
+
+   There are provisions for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+   A young woman, ready to do battle with the sword she carries.
+
+> buy provisions
+
+[ Xanth Foods                                         Score: 160  Moves: 118 ]
+You have purchased provisions for the Band. They cost 55 gold pieces.
+
+> e
+
+[ Covenant Gardens                                    Score: 160  Moves: 119 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                             COVENANT GARDENS
+                      We won't treat you like a leper!
+
+   There are rooms for rent here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+   A young woman, ready to do battle with the sword she carries.
+
+> n
+
+[ Amber Swords                                        Score: 160  Moves: 120 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                              AMBER SWORDS
+                  Other swords are but a shadow of ours!
+
+   There are swords for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+   A young woman, ready to do battle with the sword she carries.
+
+> e
+
+[ Steers'                                             Score: 160  Moves: 121 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                                 STEERS'
+                     We'll make you all look alike!
+
+   There are fur parkas for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+   A young woman, ready to do battle with the sword she carries.
+
+> buy parkas
+
+[ Steers'                                             Score: 170  Moves: 122 ]
+You have purchased fur parkas for the Band. They cost 28 gold pieces.
+
+> n
+
+[ To Serve Man                                        Score: 170  Moves: 123 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                              TO SERVE MAN
+                    Ask about out secret ingredient!
+
+   There are provisions for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+   A young woman, ready to do battle with the sword she carries.
+
+> n
+
+[ Mandrake's                                          Score: 170  Moves: 124 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                               MANDRAKE'S
+                            Look into my eyes!
+
+   There are socerer's kits for sale here.
+   A dark-haired sorceress.
+   One of a pair of twins.
+   The other twin.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+   A young woman, ready to do battle with the sword she carries.
+
+> buy kit
+
+[ Mandrake's                                          Score: 180  Moves: 125 ]
+You have purchased a socerer's kit for Karalyn. It cost 25 gold pieces.
+
+> sw
+
+[ Hiawatha's                                          Score: 180  Moves: 126 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                                HIAWATHA'S
+                    We don't know where these'll come down!
+
+   There are crossbows with arrows for sale here.
+   One of a pair of twins.
+   The other twin.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   A young woman, ready to do battle with the sword she carries.
+
+> nw
+
+[ David and Goliath                                   Score: 180  Moves: 127 ]
+  After much confused wandering, you enter a place of business. A sign reads:
+                       DAVID AND GOLIATH SLING SHOP
+                            We see both sides!
+
+   There are slings for sale here.
+   One of a pair of twins.
+   The other twin.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   A young woman, ready to do battle with the sword she carries.
+
+> buy slings
+
+[ David and Goliath                                   Score: 190  Moves: 128 ]
+You have purchased two slings for the twins. They cost 6 gold pieces.
+
+> n
+
+[ Northern City Gate                                  Score: 190  Moves: 129 ]
+  After much confused wandering, you find yourself standing in front of the
+northern gate of the city. It stands open. The view beyond is not pleasant.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> n
+
+[ North of the City                                   Score: 200  Moves: 130 ]
+  You are standing just outside the northern gate of the city. The scenery here
+is vastly different from that of the southern area.  To the east and west, you
+are blocked a vast, impassable swamp.  The only way open to you is a narrow,
+overgrown path to the north.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> n
+
+[ Swamp                                               Score: 200  Moves: 131 ]
+  You are standing in the middle of a oozing, fetid, muddy swamp.  To the
+north, you can see a tremendous fortress.  To the south lies the city walls, bu
+you seem to have lost track of the path back to the city and see no easy way
+to return. Paths through the swamp lead northeast, northwest, southeast and
+southwest.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> ne
+
+[ Swamp                                               Score: 200  Moves: 132 ]
+As you leave the city, you see a black cloud approaching from the north. It is moving at such a high rate of speed that it has passed over almost before you have time to notice it.
+
+  All about you, there are sounds of unseen crawling things moving about
+in the water. When you stop to listen for a moment, something nibbles your leg
+and convinces you to move on.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> w
+[ Swamp                                               Score: 200  Moves: 133 ]
+The black cloud stops abruptly over the city and begins to pour out the deadly drops.  You can see smoke start to rise from the damaged buildings and can imagine only too well what the inhabitants are experiencing. In a few minutes, the storm is over, and, even at this great distance, you can see the massive destruction.
+
+  There are skeletons hanging in the trees in this part of the swamp. Hoping
+that none of them are human remains, you don't hang around along enough to
+find out for certain.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> e
+[ Swamp                                               Score: 200  Moves: 134 ]
+  All about you, there are sounds of unseen crawling things moving about
+in the water. When you stop to listen for a moment, something nibbles your leg
+and convinces you to move on.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> w
+[ Swamp                                               Score: 200  Moves: 135 ]
+  There are skeletons hanging in the trees in this part of the swamp. Hoping
+that none of them are human remains, you don't hang around along enough to
+find out for certain.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> e
+[ Swamp                                               Score: 200  Moves: 136 ]
+  All about you, there are sounds of unseen crawling things moving about
+in the water. When you stop to listen for a moment, something nibbles your leg
+and convinces you to move on.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> w
+[ Swamp                                               Score: 200  Moves: 137 ]
+  There are skeletons hanging in the trees in this part of the swamp. Hoping
+that none of them are human remains, you don't hang around along enough to
+find out for certain.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> e
+[ Swamp                                               Score: 200  Moves: 138 ]
+  All about you, there are sounds of unseen crawling things moving about
+in the water. When you stop to listen for a moment, something nibbles your leg
+and convinces you to move on.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> w
+[ Swamp                                               Score: 190  Moves: 139 ]
+  There are skeletons hanging in the trees in this part of the swamp. Hoping
+that none of them are human remains, you don't hang around along enough to
+find out for certain.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> e
+[ Swamp                                               Score: 190  Moves: 140 ]
+  All about you, there are sounds of unseen crawling things moving about
+in the water. When you stop to listen for a moment, something nibbles your leg
+and convinces you to move on.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> w
+[ Swamp                                               Score: 190  Moves: 141 ]
+  There are skeletons hanging in the trees in this part of the swamp. Hoping
+that none of them are human remains, you don't hang around along enough to
+find out for certain.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> e
+[ Swamp                                               Score: 180  Moves: 142 ]
+  All about you, there are sounds of unseen crawling things moving about
+in the water. When you stop to listen for a moment, something nibbles your leg
+and convinces you to move on.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> w
+[ Swamp                                               Score: 180  Moves: 143 ]
+  There are skeletons hanging in the trees in this part of the swamp. Hoping
+that none of them are human remains, you don't hang around along enough to
+find out for certain.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> e
+[ Swamp                                               Score: 180  Moves: 144 ]
+  All about you, there are sounds of unseen crawling things moving about
+in the water. When you stop to listen for a moment, something nibbles your leg
+and convinces you to move on.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> w
+[ Swamp                                               Score: 180  Moves: 145 ]
+  There are skeletons hanging in the trees in this part of the swamp. Hoping
+that none of them are human remains, you don't hang around along enough to
+find out for certain.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> e
+[ Swamp                                               Score: 180  Moves: 146 ]
+  All about you, there are sounds of unseen crawling things moving about
+in the water. When you stop to listen for a moment, something nibbles your leg
+and convinces you to move on.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> w
+[ Cell                                                Score: 130  Moves: 147 ]
+Although most of the Band has vanished without your hearing a sound, Melaia must manage to land at least a blow or two, because you hear a scuffle. But when you turn to look, you see only Yalda.
+
+Suddenly, you are surrounded by a group of armored men. As you turn to fight, Yalda grabs the bracelet from your arm and runs off into the swamp. With very little trouble the men subdue you, tie you with rope and put a burlap bag over your head. You can't tell where they are taking you, but your thoughts during the trip are concerned with things you would do to that thief if you could get your hands on him.
+
+When your hands are unbound and the bag taken off of your head, the situation you see looks pretty bleak.
+
+  You are in a dimly lit cell, lined with damp stone blocks. There are no
+windows, so you can't tell whether it's day or night.  Although you would
+really like to get out of here, there don't seem to be any obvious exits.
+   A canvas cot.
+   A heavy wooden door.
+
+> move cot
+[ Cell                                                Score: 130  Moves: 148 ]
+The light cot is easy to move.
+
+> move block
+[ Cell                                                Score: 130  Moves: 149 ]
+As you shift the block slightly, you see the glint of metal. Working your fingers into the opening between the block and the rest of the wall, you manage to retrieve a metal rod.
+
+> put rod in crack
+[ Cell                                                Score: 130  Moves: 150 ]
+  With an effort, you manage to push the rod through the largest of the cracks.
+
+> lift rod
+[ Cell                                                Score: 140  Moves: 151 ]
+Lifting upwards on a thin rod through a tiny crack, while trying to raise a heavy wooden timber is not easy, but you succeed and the door opens.
+
+  You are in a dimly lit cell, lined with damp stone blocks. There are now
+windows, so you can't tell whether it's day or night.  The cell door to the
+north stands open.
+   A canvas cot.
+   You see a loose stone block here.
+   A heavy wooden door.
+
+> drop rod
+[ Cell                                                Score: 140  Moves: 152 ]
+You drop the rod.
+
+> n
+[ Hallway                                             Score: 140  Moves: 153 ]
+  You are standing in a hallway that continues on to the west.  There is an
+exit to the south and the east.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+
+> w
+[ Hallway                                             Score: 140  Moves: 154 ]
+  You are standing in a hallway that continues on to the east.  There is an
+exit to the west.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+
+> w
+[ Stairwell                                           Score: 140  Moves: 155 ]
+You are standing at the bottom of a damp starwell. The light here is not very bright and there is an exit to the east.
+
+> u
+[ Stairwell                                           Score: 140  Moves: 156 ]
+You are standing on a damp starwell. The light here is not very bright and there is an exit to the east.
+
+> e
+[ Hallway                                             Score: 140  Moves: 157 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north, south and west.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+
+> e
+[ Hallway                                             Score: 140  Moves: 158 ]
+  You are standing in a hallway that continues on to the west.  There is an
+exit to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+
+> move chair
+[ Hallway                                             Score: 140  Moves: 159 ]
+You push the chair to a position underneath the torch.
+
+> u
+[ Standing on Chair                                   Score: 140  Moves: 160 ]
+  You are standing on a chair in a hallway.
+   A brightly-shining torch.
+
+> get torch
+[ Standing on Chair                                   Score: 140  Moves: 161 ]
+You pick up the burning torch.
+
+> d
+[ Hallway                                             Score: 140  Moves: 162 ]
+  You are standing in a hallway that continues on to the west.  There is an
+exit to the north and the east.
+   There is a massive chair under the torch holder here.
+   There is a hall rug here.
+
+> n
+[ Kitchen                                             Score: 140  Moves: 163 ]
+  This is the fortress' kitchen.  It contains all the necessary equipment for
+preparing food for several hundred people.  But, strangly enough, like the othe
+rooms in the fortress, there isn't anyone here.
+   An old-fashioned butter churn.
+
+> open churn
+[ Kitchen                                             Score: 140  Moves: 164 ]
+You have opened the churn.
+Inside, you see the following:
+   An butter churn dasher.
+
+> get dasher
+[ Kitchen                                             Score: 140  Moves: 165 ]
+You pick up the churn dasher.
+
+> drop dasher
+[ Kitchen                                             Score: 140  Moves: 166 ]
+You drop the dasher.
+
+> get churn
+[ Kitchen                                             Score: 140  Moves: 167 ]
+You pick up the butter churn.
+
+> s
+[ Hallway                                             Score: 140  Moves: 168 ]
+  You are standing in a hallway that continues on to the west.  There is an
+exit to the north and the east.
+   There is a massive chair under the torch holder here.
+   There is a hall rug here.
+
+> e
+[ Stairwell                                           Score: 140  Moves: 169 ]
+You are standing on a damp starwell. The light here is not very bright and there is an exit to the west.
+
+> u
+[ Stairwell                                           Score: 140  Moves: 170 ]
+You are standing on a damp starwell. The light here is not very bright and there is an exit to the west.
+
+> w
+[ Hallway                                             Score: 140  Moves: 171 ]
+  You are standing in a hallway that continues on to the west.  There is an
+exit to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+
+> w
+[ Hallway                                             Score: 140  Moves: 172 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch.
+
+> n
+[ Dark Room                                           Score: 140  Moves: 173 ]
+  This is a strong room with a solid wooden door in the north wall. The door
+has a very large bar across it.
+   A barred door.
+
+> drop churn
+[ Dark Room                                           Score: 140  Moves: 174 ]
+You drop the churn.
+
+> put torch in churn
+[ Dark Room                                           Score: 140  Moves: 175 ]
+You place the torch in the hole in the top of the churn.
+
+> open door
+[ Dark Room                                           Score: 160  Moves: 176 ]
+You struggle with the bar, and move it enough to open the door. Melaia is on the other side and is very happy to see you.
+
+  This is a strong room with a solid wooden door in the north wall. The door
+door is standing open.
+   An old-fashioned butter churn.
+      A brightly-shining torch. (in the churn)
+   A barred door.
+   A young woman, ready to do battle.
+
+> s
+[ Hallway                                             Score: 160  Moves: 177 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch.
+   A young woman, ready to do battle.
+
+> move rug
+[ Hallway                                             Score: 160  Moves: 178 ]
+You move the rug out of the way and find a grate underneath.
+
+> open grate
+[ Hallway                                             Score: 160  Moves: 179 ]
+You have opened the grate.
+
+> e
+[ Hallway                                             Score: 160  Moves: 180 ]
+  You are standing in a hallway that continues on to the west.  There is an
+exit to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   A young woman, ready to do battle.
+
+> n
+[ Cloak Room                                          Score: 160  Moves: 181 ]
+  There are a number of coats and wraps of different kinds hung on hooks here.
+There is an exit to the south and an arched doorway to the east.
+   There is a guard's coat here.
+   A young woman, ready to do battle.
+
+> get coat
+[ Cloak Room                                          Score: 160  Moves: 182 ]
+You remove the coat from the hook.
+
+> examine coat
+[ Cloak Room                                          Score: 160  Moves: 183 ]
+You have found a key in the pocket of a guard's coat.
+
+> unscrew hook with key
+[ Cloak Room                                          Score: 160  Moves: 184 ]
+With some effort, you remove the screws holding the hook.
+
+> drop coat
+[ Cloak Room                                          Score: 160  Moves: 185 ]
+You drop the coat.
+
+> s
+[ Hallway                                             Score: 160  Moves: 186 ]
+  You are standing in a hallway that continues on to the west.  There is an
+exit to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   A young woman, ready to do battle.
+
+> s
+[ Guard's Room                                        Score: 160  Moves: 187 ]
+  This is where the fortress guards come to shoot the breeze when they are
+relieved from duty. It isn't the neatest place you've seen. The exit lies to
+to the north.
+   There is a desk here.
+      There is a drawer in the desk. (in the desk)
+   A young woman, ready to do battle.
+
+> open drawer
+[ Guard's Room                                        Score: 160  Moves: 188 ]
+You have opened the drawer.
+Inside, you see the following:
+   There is a metal box here.
+
+> unlock box with key
+[ Guard's Room                                        Score: 160  Moves: 189 ]
+You unlock the box with the key.
+
+> open box
+[ Guard's Room                                        Score: 160  Moves: 190 ]
+You have opened the box.
+Inside, you see the following:
+   There is a strip of paper here.
+
+> read strip
+[ Guard's Room                                        Score: 160  Moves: 191 ]
+  36  35  39  30
+
+> n
+[ Hallway                                             Score: 160  Moves: 192 ]
+  You are standing in a hallway that continues on to the west.  There is an
+exit to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   A young woman, ready to do battle.
+
+> w
+[ Hallway                                             Score: 160  Moves: 193 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here, moved to the side.
+   There is a brightly-shining torch.
+   A metal grate is set in the floor of the hallway.
+   A young woman, ready to do battle.
+
+> w
+[ Stairwell                                           Score: 160  Moves: 194 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   A young woman, ready to do battle.
+
+> d
+[ Stairwell                                           Score: 160  Moves: 195 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   A young woman, ready to do battle.
+
+> e
+[ Hallway                                             Score: 160  Moves: 196 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north, south and west.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   A young woman, ready to do battle.
+
+> s
+[ Barred Cell                                         Score: 160  Moves: 197 ]
+  The south wall of this room is the north wall of a barred cell containing
+the twins, Aldar and Alfar.  Both of them are so dejected that they fail to
+look up and notice that you are standing there.
+   There is a combination lock here.
+   A young woman, ready to do battle.
+
+> set dial to 36
+[ Barred Cell                                         Score: 160  Moves: 198 ]
+You SET the DIAL to 36.
+
+> set dial to 35
+[ Barred Cell                                         Score: 160  Moves: 199 ]
+You SET the DIAL to 35.
+
+> set dial to 39
+[ Barred Cell                                         Score: 160  Moves: 200 ]
+You SET the DIAL to 39.
+
+> set dial to 30
+[ Barred Cell                                         Score: 160  Moves: 201 ]
+You SET the DIAL to 30.
+
+> set dial to 46
+[ Barred Cell                                         Score: 160  Moves: 202 ]
+You SET the DIAL to 46.
+
+> open door
+[ Barred Cell                                         Score: 190  Moves: 203 ]
+The combination lock springs open and the barred door swings free. The twins jump to their feet and grab you from both sides. You struggle to squirm free of their choke hold.
+
+  The south wall of this room is the north wall of a barred cell, standing
+with the door open.
+   There is a combination lock here.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+[ Hallway                                             Score: 190  Moves: 204 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north, south and west.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+[ Storage Room                                        Score: 190  Moves: 205 ]
+  This is a storage room with piles of crates and other objects standing all
+around the room. Most of the stuff seems to be junk and therefore useless.
+   A large crate is here.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> open large crate
+[ Storage Room                                        Score: 190  Moves: 206 ]
+You have opened the crate.
+Inside, you see the following:
+   A medium-sized crate is here.
+
+> open medium crate
+[ Storage Room                                        Score: 190  Moves: 207 ]
+You have opened the crate.
+Inside, you see the following:
+   A small crate is here.
+
+> open small crate
+[ Storage Room                                        Score: 190  Moves: 208 ]
+You have opened the crate.
+Inside, you see the following:
+   A long length of rope is here.
+
+> get rope
+[ Storage Room                                        Score: 190  Moves: 209 ]
+You pick up the woven rope.
+
+> tie rope to hook
+[ Storage Room                                        Score: 190  Moves: 210 ]
+You tie the rope to the hook.
+
+> get small crate
+[ Storage Room                                        Score: 190  Moves: 211 ]
+You pick up the small crate.
+
+> s
+[ Hallway                                             Score: 190  Moves: 212 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north, south and west.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> w
+[ Stairwell                                           Score: 190  Moves: 213 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> u
+[ Stairwell                                           Score: 190  Moves: 214 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> e
+[ Hallway                                             Score: 190  Moves: 215 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here, moved to the side.
+   There is a brightly-shining torch.
+   A metal grate is set in the floor of the hallway.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> drop small crate
+[ Hallway                                             Score: 190  Moves: 216 ]
+The small crate falls at Christopher's feet.
+
+> w
+[ Stairwell                                           Score: 190  Moves: 217 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> d
+[ Stairwell                                           Score: 190  Moves: 218 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> e
+[ Hallway                                             Score: 190  Moves: 219 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north, south and west.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+[ Storage Room                                        Score: 190  Moves: 220 ]
+  This is a storage room with piles of crates and other objects standing all
+around the room. Most of the stuff seems to be junk and therefore useless.
+   A large crate is here.
+      A medium-sized crate is here. (in the crate)
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> get medium crate
+[ Storage Room                                        Score: 190  Moves: 221 ]
+You pick up the medium crate.
+
+> s
+[ Hallway                                             Score: 190  Moves: 222 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north, south and west.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> w
+[ Stairwell                                           Score: 190  Moves: 223 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> u
+[ Stairwell                                           Score: 190  Moves: 224 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> e
+[ Hallway                                             Score: 190  Moves: 225 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here, moved to the side.
+   There is a brightly-shining torch.
+   A metal grate is set in the floor of the hallway.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> drop medium crate
+[ Hallway                                             Score: 190  Moves: 226 ]
+The medium crate falls at Christopher's feet.
+
+> w
+[ Stairwell                                           Score: 190  Moves: 227 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> d
+[ Stairwell                                           Score: 190  Moves: 228 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> e
+[ Hallway                                             Score: 190  Moves: 229 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north, south and west.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> n
+[ Storage Room                                        Score: 190  Moves: 230 ]
+  This is a storage room with piles of crates and other objects standing all
+around the room. Most of the stuff seems to be junk and therefore useless.
+   A large crate is here.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> get large crate
+[ Storage Room                                        Score: 190  Moves: 231 ]
+You pick up the large crate.
+
+> s
+[ Hallway                                             Score: 190  Moves: 232 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north, south and west.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> w
+[ Stairwell                                           Score: 190  Moves: 233 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> u
+[ Stairwell                                           Score: 190  Moves: 234 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> e
+[ Hallway                                             Score: 190  Moves: 235 ]
+  You are standing in a hallway that continues on to the east.  There are
+exits to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here, moved to the side.
+   There is a brightly-shining torch.
+   A metal grate is set in the floor of the hallway.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> drop large crate
+[ Hallway                                             Score: 210  Moves: 236 ]
+The large crate falls at Christopher's feet.
+
+As you drop the last of the crates through the grate, Christopher swiftly stacks them up, and, climbing atop them, easily reaches a height sufficent to allow him to leap upwards and grab the edge of the grate. You help him climb out and, after a silent but emotional reunion, you continue on. The grate closes and locks behind you.
+
+> w
+[ Stairwell                                           Score: 210  Moves: 237 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the east.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> u
+[ Stairwell                                           Score: 210  Moves: 238 ]
+  You are standing at the top of a damp stairwell. The light here is not very
+bright and there is an exit to the east.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> e
+[ Roof                                                Score: 210  Moves: 239 ]
+  You are standing on the roof of the fortress.  The sky above is clear and
+filled with stars.  Rising above the center of the roof is a turret with
+smoothly-finished sides. There doesn't seem to be any way up.
+   There is a turret here.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+
+> throw rope at window
+[ Roof                                                Score: 230  Moves: 240 ]
+You throw the hook upwards to the window. It catches on the sill and holds as the rope hangs down to the roof. Withing seconds of the impact, a figure throws itself over the side of the window and climbs rapidly down the rope. When the figure is almost at the bottom, you recognize the sorceress. She thanks you with a wide smile and asks about the others.
+
+> look
+[ Roof                                                Score: 250  Moves: 241 ]
+Before you can move on, out from the shadows comes the last remaining member of your party, Yalda. Melaia instantly rushes toward him.
+
+"You thieving devil, I would almost be willing to spend the rest of my days alone just to see you die."
+
+But before the angry woman can reach him, Yalda hands the bracelet to you and you take it and put it on. You tell Melaia to stop.
+
+Yalda says, "I am sorry I ran out on you, but I thought I needed to save the bracelet.  I got into the fortress before you and placed the rod where you could find it.  I couldn't help otherwise because the guards had me trapped in the rear of the banquet hall until just now."
+
+  You are standing on the roof of the fortress.  The sky above is clear and
+filled with stars.  Rising above the center of the roof is a turret with
+smoothly-finished sides. There doesn't seem to be any way up.
+   There is a rope hanging from a window here.
+   There is a turret here.
+   A dark-haired sorceress.
+   A silent, muscular man.
+   One of a pair of twins.
+   The other twin.
+   A young woman, ready to do battle.
+   A fair-haired, dark-clothed young man, carrying a bag.
+
+> ask yalda about weapons
+[ Roof                                                Score: 260  Moves: 242 ]
+Yalda tells you that he thinks he can find them and vanishes into the shadows. Melaia is beginning to look very sheepish. When Yalda reappears, he is bearing all the weapons.
+
+After the gear has been distributed, Melaia moves to Yalda. He cringes, but the weapon master speaks quietly, "I'm sorry. In my usual haste, I took you for what I thought you would be. You are an honorable man and I will be proud to fight beside you."
+
+Yalda looks uncomfortable. "I'm not much of a fighter, but I thank you." Melaia stands with the thief.
+
+> e
+[ Stairwell                                           Score: 260  Moves: 243 ]
+  You are standing at the top of a damp stairwell. The light here is not very
+bright and there is an exit to the west.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> d
+[ Stairwell                                           Score: 260  Moves: 244 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the west.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> w
+[ Hallway                                             Score: 260  Moves: 245 ]
+  You are standing in a hallway that continues on to the west.  There is an
+exit to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> n
+[ Cloak Room                                          Score: 260  Moves: 246 ]
+  There are a number of coats and wraps of different kinds hung on hooks here.
+There is an exit to the south and an arched doorway to the east.
+   There is a guard's coat here.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> e
+[ Banquet Hall                                        Score: 260  Moves: 247 ]
+  Now you see where everyone is. There have to be at least three hundred men
+crammed into this banquet hall. Galdrax is at the head of the main table,
+holding court. There is an exit to the west.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   One of a pair of twins, holding a sling.
+   The other twin, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+   An evil wizard is here.
+
+> look
+[ Banquet Hall                                        Score: 270  Moves: 248 ]
+Before you can move, Galdrax looks at your group and laughs. "You idiots. Why do you not pay attention to your own prophecies?  'The Band of one plus three plus three.' Do you have some idea that hair color would rule the day." The evil wizard finds this amusing. "Anyone studying the old tales should realize that the old ones were fascinated by the deepest, most pervasive dichotomy of the human race and certainly isn't skin or hair or skin coloring. You pose no more danger to me the wind or rain. Guards, gather up this vermin and put them back where they belong." But before Galdrax's guards can move a muscle, Aldar, who has yet to speak a single word, steps forward, and stands directly in front of him. With back erect and eyes boring deep into his, Aldar reaches up to remove the grey cap. A gasp moves through the room, both friend and foe, as Aldar, in a clear, soprano voice, says "Watch who you call vermin, wizard!", as her waist-length blond hair falls down her back. She winds up her sling and catches the wizard directly between the eyes. The battle is on.
+
+  The banquet hall is filled with Gladrax's men and they are all trying to
+get their chance to greet you personally!
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+   An evil wizard is here.
+
+> look
+[ Banquet Hall                                        Score: 270  Moves: 249 ]
+All around you, each of the band members is doing his or her best to hold off the men faithful to Galdrax. Unfortunatly, the blow to the head delivered by Aldar only stunned the wizard for a few seconds, after which he began to trade spells with Karalyn.  The others are doing the best they can but you can see them looking at you, expecting you to turn the tide.
+
+  The banquet hall is filled with Gladrax's men and they are all trying to
+get their chance to greet you personally!
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+   An evil wizard is here.
+
+> look
+[ Banquet Hall                                        Score: 270  Moves: 250 ]
+Nothing you do seems to work.  The battle is going badly for your friends and, if you do not come to their aid soom, all will be lost.
+
+  The banquet hall is filled with Gladrax's men and they are all trying to
+get their chance to greet you personally!
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+   An evil wizard is here.
+
+> look
+[ Banquet Hall                                        Score: 270  Moves: 251 ]
+It is almost over.  The twins have been recaptured, Christopher is almost down, Melaia is being overmatched 10 to 1 and the Sorceress' response to the evil magician's attacks si starting to slow. Only Yalda is still fighting at any level of ability, parrying but never attacking, with almost machine-like efficency.
+
+  Then, when it seems almost over, you feel your bracelet start to grow warm.
+
+  The banquet hall is filled with Gladrax's men and they are all trying to
+get their chance to greet you personally!
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+   An evil wizard is here.
+
+> remove bracelet
+[ Banquet Hall                                        Score: 270  Moves: 252 ]
+The battle is over.  All of your friends have been subdued. Galdrax is coming for you. He doesn't look very happy.
+
+As you remove the bracelet, it begins to grow, until it is about a meter in diameter. It glows with an eerie light and hums with some kind of power.
+
+> throw bracelet at galdrax
+[ Banquet Hall                                        Score: 295  Moves: 253 ]
+  Galdrax is reaching for you. It looks like the end.
+
+The bracelet, in flight, seems to guide itself. It hovers over the wizard for a moment, then lowers to the ground around his feet. As he reaches for it, the bracelet begins to rise slowly into the air.
+
+You look on in amazement as you see that, below the level of the enlarged bracelet, you cannot see Galdrax's feet or legs. As the hoop rises, more and more of the magician's body vanishes. There is no indication of pain on his face, only a great surprise.  In only a few seconds, he is gone.
+
+When it has finished with Galdrax, the bracelet turns on its side and flies out the window. You race to the window in time to see the hoop enlarge further and pass over the huge smokestack responsible for creating the acid rains. In seconds, the stack has followed Galdrax to its destination.
+
+The bracelet returns through the window, and falls at your feet, its normal size restored.
+
+The room is empty. All of Galdrax's men have taken this opportunity to get the hell out of here.
+
+  The banquet hall is now empty, except for you and yours. The room looks like
+there has been a battle in here.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> w
+[ Cloak Room                                          Score: 295  Moves: 254 ]
+  There are a number of coats and wraps of different kinds hung on hooks here.
+There is an exit to the south and an arched doorway to the east.
+   There is a guard's coat here.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> s
+[ Hallway                                             Score: 295  Moves: 255 ]
+  You are standing in a hallway that continues on to the west.  There is an
+exit to the north and the east.
+   There is a massive chair here.
+   There is a hall rug here.
+   There is a brightly-shining torch here.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> e
+[ Stairwell                                           Score: 295  Moves: 256 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the west.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> d
+[ Stairwell                                           Score: 295  Moves: 257 ]
+  You are standing on a damp starwell. The light here is not very bright and
+there is an exit to the south and the west.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> s
+[ Outside of Fortress                                 Score: 295  Moves: 258 ]
+  You are in front of the fortress. Dawn is breaking to the east in a clear
+blue sky. As you leave the fortress, the door to the north closes and seals.
+To the south is a path through the swamp where you were abducted.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> s
+[ Swamp Path                                          Score: 295  Moves: 259 ]
+  Even the swamp seems to be less threatening in the light of day. Much of
+what seemed to be dangerous was really just nerves. There is a path north to
+the fortress and south to the city.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> s
+[ North City Gate                                     Score: 295  Moves: 260 ]
+  The gate to the city is standing open, allowing free entry to all. There
+seems to be some kind of celebration going on inside.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> s
+[ Heart of the City                                   Score: 295  Moves: 261 ]
+The minute your party enters the city, the inhabitants rush to greet you. They recognize the sorceress immediatly and try to thank her for freeing them from the damage rained upon them. But Karalyn quickly points them in your direction, causing them to change the focus of their praise. You are inundated with well-wishers.
+
+  After several hours of jubilant festivities, the party finally dies down and
+all of you are left alone. You may leave the city to the north or south.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> s
+[ South City Gate                                     Score: 295  Moves: 262 ]
+  The city gate here is not only open, but has been removed from its hinges to
+allow free access to the city from the south. The road lies south.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> s
+[ Northern Road                                       Score: 295  Moves: 263 ]
+  You can see fences, farms and animals from the middle of this road.  There
+are signs of civilization everywhere.  The path leads north to a walled city
+and south to the wilderness.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> s
+[ Northern Path                                       Score: 295  Moves: 264 ]
+  You are standing on a rough path which begins to widen to the north. To the
+south lies the forest clearing where this all started.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> s
+[ North Clearing                                      Score: 295  Moves: 265 ]
+  This is the northern part of the forest clearing.  To the north you see the
+the beginning of a path.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> s
+[ Clearing                                            Score: 295  Moves: 266 ]
+  You are standing in the middle of a forest clearing which stretches off in
+all directions. The sights, sounds, smells and textures of this place seem
+clearer and sharper than those you experience every day.
+   You are standing next to the bed you sleep in every night.
+   You see a sign at the head of your bed.
+   A fair-haired, dark-clothed young man, carrying a bag.
+   A regal and impressive woman, carrying a magic kit.
+   A silent, muscular man, armed with a crossbow.
+   The female twin is here, holding a sling.
+   The male twin is here, holding a sling.
+   A young woman, ready to do battle with the sword she carries.
+
+> enter bed
+The members of the band look sad, but they all know that you must go. Karalyn says, "You must lie down now and return to your own world. We will miss you and can only hope that you will look back upon us fondly. Do not forget."
+
+You say goodbye to each of your friends.  Christopher and the twins will live in the forest, Melaia is returning to her mountaintop home and the sorceress will return to her cottage. Yalda looks at you with sad eyes, but, before you can say your farewell, he turns and vanishes into the trees.
+
+  You lie down on the bed and, just as you begin to fall asleep, you realize
+that there are questions that were never answered. But it is too late.
+          --- HIT ANY KEY ---
+
+[ Home Again                                          Score: 300  Moves: 266 ]
+As you open your eyes, you stretch and feel rested from a good night's sleep. You rise and seem to remember some sort of dream, but it must not have been very impressive, since you can't seem to recall any details about it. You stumble into the bathroom to brush your teeth. There, in the mirror, you stare at your reflection in shock. You look at you arm and see nothing unusual but, in the mirror, you can see the bracelet!
+
+***** You have won! *****
+
+Your score is 300 (out of 300 possible). You have visited 94 locations (out of 108 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

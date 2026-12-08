@@ -47,7 +47,9 @@ You are standing in your office on your first day back at work following a fanta
 As usual, your desk is a mess, with papers, reports, and books scattered to and fro.  There is a HIGH QUALITY RISK ASSESSMENT on your desk from your favorite sub-contractor, PALADIN ASSOCIATES, INC.
 
 There is a door to the east.
-   There is a sheet of paper pinned to your cork board. There is a memorandum in your IN box. There is a green knapsack hanging from your chair.  It looks useful.
+   There is a sheet of paper pinned to your cork board.
+   There is a memorandum in your IN box.
+   There is a green knapsack hanging from your chair.  It looks useful.
 
 > get knapsack
 [ Player's Office                                         Score: 0  Moves: 1 ]
@@ -209,7 +211,8 @@ You look closer and read the following.
 
                                                         Hughes Mearns
 
-Straight ahead of you, on the far wall, are two average-sized refrigerator To the north is the door through which you entered the lunch room. There is a silver cross hanging by a chain here.
+Straight ahead of you, on the far wall, are two average-sized refrigerator To the north is the door through which you entered the lunch room.
+   There is a silver cross hanging by a chain here.
 
 > get cross
 [ Lunch Room                                            Score: 30  Moves: 32 ]

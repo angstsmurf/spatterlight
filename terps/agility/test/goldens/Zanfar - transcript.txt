@@ -1421,7 +1421,7 @@ You walk swiftly through this narrow hallway on the West side of the manor. The 
 The entrance serves as a storage area for the overflow of kitchen equipment.
 Shelves line the walls, and tea-chests are stacked neatly in a corner.
       An old tin trunk has been pushed into a dark corner of the Kitchen.
-          There is a heavy sledgehammer here
+          There is a heavy sledgehammer here (in the trunk)
 
 > e
 [ Spacious Kitchen                                    Score: 345  Moves: 264 ]
@@ -1873,7 +1873,7 @@ You walk swiftly through this narrow hallway on the West side of the manor. The 
 The entrance serves as a storage area for the overflow of kitchen equipment.
 Shelves line the walls, and tea-chests are stacked neatly in a corner.
       An old tin trunk has been pushed into a dark corner of the Kitchen.
-          There is a heavy sledgehammer here
+          There is a heavy sledgehammer here (in the trunk)
 
 > e
 [ Spacious Kitchen                                    Score: 450  Moves: 348 ]
@@ -1882,7 +1882,7 @@ wooden table stands in the centre of the kitchen. Utensils, pots, pans and
 other kitchen knick-knacks hang from hooks in the wall. A thick layer of
 dust covers everything.
        There is a spacious kitchen cupboard here.
-          You see a zinc diskspell
+          You see a zinc diskspell (in the cupboard)
 
 > e
 [ Scullery                                            Score: 450  Moves: 349 ]

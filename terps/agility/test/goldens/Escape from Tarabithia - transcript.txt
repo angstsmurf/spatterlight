@@ -82,7 +82,7 @@ here.
 [ quarters                                                Score: 0  Moves: 3 ]
 You have opened the closet.
 Inside, you see the following:
-   A personal access device is here. (Inside small closet)
+   A personal access device is here.
 
 > get device
 [ quarters                                                Score: 0  Moves: 4 ]
@@ -256,7 +256,7 @@ very long without some type of protection from the elements.
 [ out side airlock                                      Score: 40  Moves: 39 ]
 You have opened the panel.
 Inside, you see the following:
-   A small blue button is here. (Inside small panel)
+   A small blue button is here.
 
 > push button
 [ airlock                                               Score: 40  Moves: 40 ]
@@ -303,7 +303,6 @@ The desert stretches as far as the eye can see.  It is also
 unmercifully hot out here a human couldn't survive out here for
 very long without some type of protection from the elements.
    Your space ship is here on the desert sands.
-      A small blue button is here. (Inside small panel)
 
 > n
 [ desert plain                                          Score: 50  Moves: 47 ]
@@ -426,7 +425,7 @@ sitting in the middle of this room.
 [ transporter control                                   Score: 90  Moves: 70 ]
 You have opened the transporter.
 Inside, you see the following:
-   A transporter return device is here. (Inside large transporter)
+   A transporter return device is here.
 
 > drop pistol
 [ transporter control                                   Score: 90  Moves: 71 ]
@@ -525,8 +524,8 @@ You unlock the cabinet with the key.
 [ storage room west                                     Score: 90  Moves: 89 ]
 You have opened the cabinet.
 Inside, you see the following:
-   A magnetic card is here. (Inside large cabinet)
-   This is a brass key. (Inside large cabinet)
+   A magnetic card is here.
+   This is a brass key.
 
 > get card
 [ storage room west                                     Score: 90  Moves: 90 ]
@@ -642,7 +641,7 @@ This appears to be the source of the power in this complex.  Lots and lots of va
 [ power plant                                         Score: 100  Moves: 109 ]
 You have opened the panel.
 Inside, you see the following:
-   Inside the panel is a large circuit breaker. (Inside silver panel)
+   Inside the panel is a large circuit breaker.
 
 > reset circuit
 [ power plant                                         Score: 110  Moves: 110 ]
@@ -691,7 +690,7 @@ This is a storage room, which was probably used for the storage of supplies for 
 [ shuttle storage                                     Score: 110  Moves: 119 ]
 You have opened the locker.
 Inside, you see the following:
-   A pressure suit is here. (Inside storage locker)
+   A pressure suit is here.
 
 > get pressurization suit
 [ shuttle storage                                     Score: 110  Moves: 120 ]
@@ -879,7 +878,7 @@ This is the engine room of this small craft.  Mostly everything in here has been
 [ engine room                                         Score: 130  Moves: 152 ]
 You have opened the engine.
 Inside, you see the following:
-   A warp coil is here. (Inside old engine)
+   A warp coil is here.
 
 > get coil
 [ engine room                                         Score: 130  Moves: 153 ]

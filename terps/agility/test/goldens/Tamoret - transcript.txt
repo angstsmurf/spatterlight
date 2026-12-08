@@ -1431,7 +1431,8 @@ You push the button and hear a soft whirling sound.  Suddenly, the metal doors s
 
 You are standing in a large brick room.  All about you are large boxes and crates and packing material, left from previous deliveries. A platform sits snugly on the floor next to the east wall.
 
-There is a small button on the wall here. Sitting along the north wall is small white rat.
+   There is a small button on the wall here.
+   Sitting along the north wall is small white rat.
 
 > capture rat
 [ Workshop                                            Score: 235  Moves: 269 ]
@@ -1768,7 +1769,9 @@ near its apex.  The object is emitting a faint white light.
    There is a large steel prybar here.
    You see a small amulet here.
 
-There is an orb here in the hole of the triangular object. You see a small talisman here. Dr. Braindead is here with you.
+   There is an orb here in the hole of the triangular object.
+   You see a small talisman here.
+   Dr. Braindead is here with you.
 
 > get scepter
 [ Chamber of Mist                                     Score: 290  Moves: 334 ]
@@ -1828,7 +1831,8 @@ near its apex.  The object is emitting a faint white light.
    There is a large steel prybar here.
    You see a small amulet here.
 
-There is an orb here in the hole of the triangular object. You see a small talisman here.
+   There is an orb here in the hole of the triangular object.
+   You see a small talisman here.
 
 > get amulet
 [ Chamber of Mist                                     Score: 310  Moves: 344 ]
@@ -1887,7 +1891,8 @@ near its apex.  The object is emitting a faint white light.
    You see a square key here.
    There is a large steel prybar here.
 
-There is an orb here in the hole of the triangular object. You see a small talisman here.
+   There is an orb here in the hole of the triangular object.
+   You see a small talisman here.
 
 > get talisman
 [ Chamber of Mist                                     Score: 330  Moves: 354 ]
@@ -2041,7 +2046,8 @@ The bare block walls and concrete floor here in the basement makes you feel a li
 [ Office                                              Score: 330  Moves: 380 ]
 You are in a rather large office.  A desk sits in the middle of the room, with a nameplate on that reads, "DR. SAMUEL U. BRAINDEAD".  Several filing cabinets occupy the east part of the room.  The filing cabinets have been opened and files have been flung everywhere about the room.  A bookcase sits along the west wall, with hundreds of books pile haphazardly on it. Hanging on the north wall are several diplomas and plaques testifying to Dr. Braindead's education and achievements.  A door to south leads back out into the basement.
 
-There is a black shadow with firey red eyes here! There is a passage here to the north
+   There is a black shadow with firey red eyes here!
+   There is a passage here to the north
 
 > n
 [ Secret Passage                                      Score: 330  Moves: 381 ]
@@ -2098,7 +2104,8 @@ near its apex.  The object is emitting a faint white light.
    You see a square key here.
    There is a large steel prybar here.
 
-There is an orb here in the hole of the triangular object. There is a black shadow with firey red eyes here!
+   There is an orb here in the hole of the triangular object.
+   There is a black shadow with firey red eyes here!
 
 > drop ring
 [ Chamber of Mist                                     Score: 330  Moves: 386 ]

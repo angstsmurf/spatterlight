@@ -615,7 +615,7 @@ static void exec_action(int op,int arg1,int arg2)
       break; 
       /* 1062 is RedirectTo */
     case 1063:msgout(get_random(arg1,arg2),1);break;
-    case 1064:print_contents(arg1,1);break;
+    case 1064:show_contents(arg1);break;
     case 1065: case 1066: case 1067: case 1068: 
       obj_act(op-1065,arg1);break;
     case 1069: case 1070: case 1071: case 1072: 

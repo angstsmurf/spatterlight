@@ -1123,7 +1123,7 @@ Inside, you see the following:
 You pick up the demonology textbook.
 
 > look
-[ Library                                              Score: 40  Moves: 119 ]
+[ Library                                              Score: 50  Moves: 119 ]
 Suddenly, and without ceremony, the light in your magic lantern extinguishes, and the lantern itself fades into insubstantiality a moment later.
 
 It is dark. You can't see anything.
@@ -1183,8 +1183,10 @@ so understand it to be an eldritch portal of some kind.
    There is a Summon manacord here.
    There is a Light manacord here.
    A steel bookshelf with odd transparent panels stands against the wall.
-      An untitled thin book, covered with black kid leather, is lying here.
+      An untitled thin book, covered with black kid leather, is lying here. (in
+the cabinet)
       There is a single long scroll here, unbound and loosely coiled on itself.
+(in the cabinet)
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 

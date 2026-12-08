@@ -169,7 +169,7 @@ Inside, you see the following:
 You are standing in a small, walk-in closet.  There are clothes hanging
 everywhere. You can exit to the south.
    There is a wooden dresser here, piled with odds and ends.
-      There is a tattered umbrella here.
+      There is a tattered umbrella here. (in the dresser)
 
 > take umbrella
 [ Closet                                                Score: 15  Moves: 22 ]
@@ -201,8 +201,7 @@ Inside, you see the following:
 > examine it
 [ Living Room                                           Score: 15  Moves: 27 ]
 The decanter is exquisitely crafted from cut crystal.
-Which contains:
-   sherry wine
+      There is some fine sherry here. (in the decanter)
 
 > examine radio
 [ Living Room                                           Score: 15  Moves: 28 ]
@@ -261,8 +260,7 @@ Inside, you see the following:
 > examine it
 [ Roof                                                  Score: 15  Moves: 39 ]
 This is a bottle of Bain de Soleil, sunblock #99 (supernova protection).
-Which contains:
-   suntan lotion
+      There is some suntan lotion here. (in the bottle)
 
 > examine tutors
 [ Roof                                                  Score: 15  Moves: 40 ]
@@ -391,7 +389,7 @@ You pick up the brass key.
 [ Bathtub                                               Score: 20  Moves: 62 ]
 This is a skeleton key made of sturdy brass. It looks pretty much like any other skeleton key.
 
-> exit tub
+> exit
 [ Bathroom                                              Score: 20  Moves: 63 ]
 You are in a large, marble bathroom with antique fixtures.  You can tell that
 this place has seen better days.
@@ -609,7 +607,7 @@ You are at a dead end in a maze of steam tunnels.  This is obviously the den
 of some huge animal.  The stench is awful, and it is much too quiet here.
    There is a matted nest in one corner.
    There is a battered skeleton here. ( in the nest )
-      There is a map here.
+      There is a map here. (in the skeleton)
    There is a rather scruffy-looking pigeon here.
 
 > take map
@@ -689,7 +687,8 @@ west, and there is an elevator button against the east wall.
 [ Harvard Yard                                         Score: 35  Moves: 108 ]
 You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to several pigeons.
 
-There is a rather scruffy-looking pigeon here. There is a strange woman dressed in black, standing near you.
+   There is a rather scruffy-looking pigeon here.
+   There is a strange woman dressed in black, standing near you.
 
 > examine woman
 [ Harvard Yard                                         Score: 35  Moves: 109 ]
@@ -934,7 +933,7 @@ Helen gives you the thumbs up, as the line resumes its sluggish pace.
 You're carrying:
    black flashlight
    brown bottle
-      There is some suntan lotion here.
+      There is some suntan lotion here. (in the bottle)
    full glass
    fragrant flower
    tattered umbrella
@@ -1137,7 +1136,7 @@ numerous plants and a nice view of the yard.  Out the window you can see
 a woman in black flapping a small piece of newspaper at anyone who comes
 near her. You can exit to the northeast.
    There is a large, ornate desk here.
-      There is a small coin here.
+      There is a small coin here. (in the desk)
 
 > take coin
 [ Master's Office                                      Score: 60  Moves: 193 ]

@@ -1,0 +1,496 @@
+
+Loading game...
+
+                     ╔═══════════════════════════════╗ 
+                     ║                               ║ 
+                     ║    An Underground Adventure   ║ 
+                     ║                               ║ 
+                     ║        by Mark J. Welch       ║ 
+                     ║                               ║ 
+                     ║     (Last revised 8/24/95)    ║ 
+                     ║                               ║ 
+                     ╚═══════════════════════════════╝ 
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+It is the year 2093. You, a foolish explorer, decided to wander the
+radiation-filled areas near what used to be the nation's capital:
+Washington, D.C. You've found the adventure you sought, though few of your
+exploits turned out as you'd expected.
+   In your six-month travels, you've been attacked by packs of wild dogs and
+a few wilder humans. Your supplies were stolen weeks ago, and you've been
+surviving by eating the few surviving vegetables in long-abandoned gardens,
+despite the risks of eating food grown in this area. When you finally tried
+to leave this restricted region, you were shot at by patrols who detected
+too much radiation in your body.
+   In your ever-more-desparate search for either a safe temporary home or a
+way out of the danger-zone, you've begun exploring the hills where other
+wanderers have said there are caves and tunnels. Somewhere here, it is
+rumored, there was once an underground complex where the elite few hid
+during the atomic cataclysm. No trace has ever been found of those hidden
+politicians and millionaires, though the mysterious roars of explosions were
+heard two years after the Last War ended, suggesting that the survivors
+above ground might have found and destroyed the survivors who hid below.
+   After several weeks of living off the land, you discovered a deep pit,
+apparently man-made, at the center of a neatly-rounded hill. For two days,
+you explored the hill, trying to find another cave or even an out-of-place
+pile of dirt, to no avail. Far away to the south are five blackened pits in
+the earth, burned, ash-covered remnants of a few days of sheer hell; you've
+wondered if their target might have been hills like this.
+   Finally, you locate a much-used rope and tie one end around some rocks
+near the pit, hoping to lower yourself into it. As you explore the top few
+feet of the cave, you drop your disposable flashlight, and can hear it
+bounce against the sides of the cave for several seconds before striking the
+bottom. Slowly, in darkness, you lower yourself down the rope. Wisely, you
+started at noon, and the light is bright enough for you to see above you,
+though your body blocks most of the light below.
+   As you approach what you think is the bottom of the pit, your legs push
+aside a clump of earth and suddenly you are hanging in empty space: the thin
+vertical tunnel has widened. As you turn awkwardly, you try to stop moving
+by reaching a hand out to touch the side of the tunnel, only to suddenly
+lose your grip with the other hand. You grab for the rope, but gain only
+rope burns as you feel the end of the rope slip from your fingers, hardly
+slowing your fall.
+   Luckily, you were only about fifteen feet from the bottom of the pit. Of
+course, "only" is a relative term: in this case, it means you'll suffer from
+extreme pain and bruises, not broken bones.
+   It takes you only a minute to realize that the sides of the pit are too
+steep and muddy to climb; the rope is dimly visible twenty feet above.  By
+feeling the side of the pit, you can make out some sort of wooden or plastic
+door to the west. Despite the pain you still feel from the fall, you manage
+to kick the door open, leading to a dark room.
+          --- HIT ANY KEY ---
+
+[ Dark Pit                                                Score: 0  Moves: 0 ]
+You are in a deep pit. Climbing back up is simply impossible: the side of the
+pit is far too steep and is too slippery to grip. Through a shattered wooden
+door, you can faintly make out an exit to the west.
+   There is a short metal bar here.
+   There is a disposable flashlight here.
+
+> get flashlight
+[ Dark Pit                                                Score: 0  Moves: 1 ]
+You pick up the disposable flashlight.
+
+> turn on flashlight
+[ Dark Pit                                                Score: 0  Moves: 2 ]
+The flashlight is now on.
+
+> get bar
+[ Dark Pit                                                Score: 0  Moves: 3 ]
+You pick up the metal bar.
+
+> w
+[ Storage Room                                            Score: 1  Moves: 4 ]
+You are in a small, dimly-lit room. Empty shelves line the wall; this must
+have been a storage room of some sort. A broken plastic door leads east, back
+to the pit you fell into. Another open door leads west.
+   There is a large wooden crate here.
+   There is a small laser-powered handgun here.
+   There is a grey wolf here, snarling and growling at you.
+
+> kill wolf with bar
+[ Storage Room                                            Score: 1  Moves: 5 ]
+You kill the wolf; it vanishes in a cloud of red smoke.
+
+> get bar
+[ Storage Room                                            Score: 1  Moves: 6 ]
+You pick up the metal bar.
+
+> get gun
+[ Storage Room                                            Score: 1  Moves: 7 ]
+You pick up the laser gun.
+
+> w
+[ Middle of Corridor                                      Score: 1  Moves: 8 ]
+This is a well-lit corridor, leading north and south. To the east, an open door leads to a storage room of some kind. A door to the west is securely locked.
+
+> n
+[ N End of Corridor                                       Score: 1  Moves: 9 ]
+This is the north end of a long corridor. An open door leads east; an arch
+leads north.
+   Over the arch is a sign.
+
+> n
+[ Entry Hall                                             Score: 1  Moves: 10 ]
+This is a small entry hall. An arch leads south to a corridor; smaller arches
+lead east and west. Another passage goes north.
+   There is a metal desk near the door.
+      There is a small drawer. (in the desk)
+
+> open drawer
+[ Entry Hall                                             Score: 1  Moves: 11 ]
+You have opened the drawer.
+Inside, you see the following:
+   There is a small plastic key here.
+
+> get key
+[ Entry Hall                                             Score: 1  Moves: 12 ]
+You pick up the plastic key.
+
+> e
+[ Collapsed Room                                         Score: 3  Moves: 13 ]
+Something terrible has happened here, probably a cave-in. The walls have
+collapsed, and all exits are blocked except the door to the west through which
+you entered. Dirt and mud cover much of the floor.
+   There is a small, square, electronic module here.
+
+> get module
+[ Collapsed Room                                         Score: 3  Moves: 14 ]
+You pick up the rt module.
+
+> w
+[ Entry Hall                                             Score: 3  Moves: 15 ]
+This is a small entry hall. An arch leads south to a corridor; smaller arches
+lead east and west. Another passage goes north.
+   There is a metal desk near the door.
+      There is a small drawer. (in the desk)
+
+> w
+[ Narrow Corridor East                                   Score: 3  Moves: 16 ]
+This is the east end of a narrow corridor. An arch leads east; doors lead north and south.
+
+> w
+[ Narrow Corridor Middle                                 Score: 3  Moves: 17 ]
+This is the middle of a narrow east-west corridor. Doors lead north and south.
+
+> w
+[ Narrow Corridor West                                   Score: 3  Moves: 18 ]
+This is the west end of a narrow corridor. Doors lead west, north and south.
+
+> w
+[ Bathroom                                               Score: 4  Moves: 19 ]
+This is a tiny bathroom, with just one toilet, one sink, and one shower. The only exit is east.
+
+> e
+[ Narrow Corridor West                                   Score: 4  Moves: 20 ]
+This is the west end of a narrow corridor. Doors lead west, north and south.
+
+> s
+[ SW Cramped Bedroom                                     Score: 5  Moves: 21 ]
+This is a small room, apparently a bedroom. Four bunks are mounted on each of
+three walls -- it's hard to imagine how twelve people could share one room!
+   There is an envelope here.
+
+> open envelope
+[ SW Cramped Bedroom                                     Score: 5  Moves: 22 ]
+You have opened the envelope.
+Inside, you see the following:
+   There is a letter here.
+
+> get envelope
+[ SW Cramped Bedroom                                     Score: 5  Moves: 23 ]
+You pick up the small envelope.
+
+> n
+[ Narrow Corridor West                                   Score: 5  Moves: 24 ]
+This is the west end of a narrow corridor. Doors lead west, north and south.
+
+> e
+[ Narrow Corridor Middle                                 Score: 5  Moves: 25 ]
+This is the middle of a narrow east-west corridor. Doors lead north and south.
+
+> e
+[ Narrow Corridor East                                   Score: 5  Moves: 26 ]
+This is the east end of a narrow corridor. An arch leads east; doors lead north and south.
+
+> e
+[ Entry Hall                                             Score: 5  Moves: 27 ]
+This is a small entry hall. An arch leads south to a corridor; smaller arches
+lead east and west. Another passage goes north.
+   There is a metal desk near the door.
+      There is a small drawer. (in the desk)
+
+> s
+[ N End of Corridor                                      Score: 5  Moves: 28 ]
+This is the north end of a long corridor. An open door leads east; an arch
+leads north.
+   Over the arch is a sign.
+
+> s
+[ Middle of Corridor                                     Score: 5  Moves: 29 ]
+This is a well-lit corridor, leading north and south. To the east, an open door leads to a storage room of some kind. A door to the west is securely locked.
+
+> s
+[ S End of Corridor                                      Score: 5  Moves: 30 ]
+This is the south end of a long north-south corridor. A door leads south. A large red triangle is painted on the wall here.
+
+> s
+[ Elevator                                               Score: 5  Moves: 31 ]
+This is an elevator car, with an electroluminescent control panel. The
+turbo-thrusters hum quietly beneath your feet, ready to rush you to your
+destination.
+   There is a blue square visible on the control console.
+
+> push square
+[ Elevator                                               Score: 6  Moves: 32 ]
+As soon as your finger touches the blue square image on the control panel,
+the doors slide shut and you are slammed violently against the west wall as
+the car begins moving sideways, toward the east. Just as you get used to that
+motion, the car begins dropping, then seems to be both dropping and moving to
+the south. Panicked, you poke at the control panel, but nothing is displayed
+on it and it rudely ignores your whimpering.
+    After a few minutes, the car's motion settles into a southeast direction,
+and seems to stop dropping. There's no way to tell how fast -- or far -- the
+car is traveling.
+    As suddenly as it started, the car brakes, cuts to the west, and stops. To
+your surprise and confusion, the door opens behind you, to the south.
+On the control panel, a red triangle image appears.
+
+This is an elevator car, with an electroluminescent control panel. The
+turbo-thrusters hum quietly beneath your feet, ready to rush you to your
+destination.
+   There is a red triangle visible on the control console.
+
+> s
+[ N End of Corridor                                      Score: 6  Moves: 33 ]
+This is the north end of a north-south corridor. Doors lead to the east and west; to the north is an elevator.
+
+> s
+[ Middle of Corridor                                     Score: 6  Moves: 34 ]
+This is the middle of a north-south corridor. Doors lead to the east and west.
+
+> s
+[ S End of Corridor                                      Score: 6  Moves: 35 ]
+This is the south end of a north-south corridor. Doors lead to the east and west; an arch leads to the south.
+
+> s
+[ Repair Room                                            Score: 6  Moves: 36 ]
+This must've been a maintenance or repair room at some time, judging from the counters and tables bolted to the floor here. But it's been stripped of anything useful. Dusty outlines on the floor suggest the former locations of toolboxes, heavy machinery, and other equipment. The exit is north; another door leads east. A badly damaged doorway leads west.
+
+> w
+[ Bottom of Stairs                                       Score: 6  Moves: 37 ]
+This is the bottom of a concrete-block staircase. The walls are damaged, and dirt can be seen through cracks in the walls in spots. It does appear to continue upward, but probably doesn't go far.
+
+> u
+[ End of Stairs                                          Score: 7  Moves: 38 ]
+This is as far up as the stairs go. The walls have collapsed here, and rocks and mud are everywhere.
+
+> d
+[ Bottom of Stairs                                       Score: 7  Moves: 39 ]
+This is the bottom of a concrete-block staircase. The walls are damaged, and dirt can be seen through cracks in the walls in spots. It does appear to continue upward, but probably doesn't go far.
+
+> e
+[ Repair Room                                            Score: 7  Moves: 40 ]
+This must've been a maintenance or repair room at some time, judging from the counters and tables bolted to the floor here. But it's been stripped of anything useful. Dusty outlines on the floor suggest the former locations of toolboxes, heavy machinery, and other equipment. The exit is north; another door leads east. A badly damaged doorway leads west.
+
+> n
+[ S End of Corridor                                      Score: 7  Moves: 41 ]
+This is the south end of a north-south corridor. Doors lead to the east and west; an arch leads to the south.
+
+> n
+[ Middle of Corridor                                     Score: 7  Moves: 42 ]
+This is the middle of a north-south corridor. Doors lead to the east and west.
+
+> n
+[ N End of Corridor                                      Score: 7  Moves: 43 ]
+This is the north end of a north-south corridor. Doors lead to the east and west; to the north is an elevator.
+
+> e
+[ Access Hallway                                         Score: 7  Moves: 44 ]
+This is an access walkway, leading to an open doorway to the east.
+
+> e
+[ Shuttle Bay 4                                          Score: 7  Moves: 45 ]
+This is Shuttle Bay Four, a typical space shuttle launching bay.
+A ramp leads up.
+   There is a Warrior-Class space shuttle here.
+
+> u
+[ Ramp to Shuttle                                        Score: 7  Moves: 46 ]
+You are on a thin metal ramp, about thirty feet above the concrete floor. Ahead and up is the space shuttle's hatch.
+
+> u
+[ Shuttle Platform                                       Score: 7  Moves: 47 ]
+You are on a platform outside the hatch leading into the shuttle. The hatch is open. The inside of the shuttle's airlock is visible to the east. A ramp leads down toward the ground, which is at least a hundred feet down.
+
+> e
+[ Auxiliary Airlock                                      Score: 7  Moves: 48 ]
+This is the shuttle's auxiliary airlock, used for boarding the shuttle before
+takeoff and also for emergencies when the main airlock is not functioning.
+There is a standard control panel here similar to the control panels used in
+most elevators. To the west is the hatch leading outside; to the east is a
+locked door.
+   The image of a diamond is visible on the control panel.
+
+> push diamond
+[ Auxiliary Airlock                                      Score: 8  Moves: 49 ]
+When you touch the control panel's diamond icon, you hear a "click" as the outer door's lock releases, and motors grind as they close it. Another "click" locks the outer door tightly, and then you hear and feel the signs of re-pressurization as the air is replaced by canned gases. A gentle "pop" signals the release of the inner door's lock, and the motors grind again to lift the inner door clear so you can safely enter. You hear a "click" as the door locks into its open position.
+
+This is the shuttle's auxiliary airlock, used for boarding the shuttle before
+takeoff and also for emergencies when the main airlock is not functioning.
+There is a standard control panel here similar to the control panels used in
+most elevators. To the west is a locked hatch leading outside; to the east is
+an open door.
+   There is a white circle on the control console's touchscreen.
+
+> e
+[ Auxiliary Tunnel                                       Score: 8  Moves: 50 ]
+This is the auxiliary access tunnel. It leads east and west.
+
+> e
+[ Central Pathway                                        Score: 8  Moves: 51 ]
+This is the central pathway of the space shuttle. Airlock access tunnels lead east and west, while passages to the north and south lead to the main decks.
+
+> s
+[ N Lower Deck                                           Score: 8  Moves: 52 ]
+This is the north end of the lower deck. It continues to the south; doors lead port and starboard. A passage above and to the north leads to the central pathway.
+
+> s
+[ S Lower Deck                                           Score: 8  Moves: 53 ]
+You are now at the south end of the lower deck, which also continues north. Doorways lead south, east, and west.
+
+> e
+[ Engine Room                                            Score: 9  Moves: 54 ]
+This is the main engine room. Translucent wall panels partially conceal the
+ion drives' main components. You can feel the power surging beneath your feet,
+and you can almost feel the radiation seeping into your skin.
+     Someone has removed the control panel that belongs here; perhaps it has
+been salvaged for use by another shuttle. The ion drives are being kept in
+control by the ship's automatic computer control system, which are almost
+always better than manual control anyway. The access doorway to the ion drives
+is locked shut. The only exit is west.
+
+> w
+[ S Lower Deck                                           Score: 9  Moves: 55 ]
+You are now at the south end of the lower deck, which also continues north. Doorways lead south, east, and west.
+
+> n
+[ N Lower Deck                                           Score: 9  Moves: 56 ]
+This is the north end of the lower deck. It continues to the south; doors lead port and starboard. A passage above and to the north leads to the central pathway.
+
+> n
+[ Central Pathway                                        Score: 9  Moves: 57 ]
+This is the central pathway of the space shuttle. Airlock access tunnels lead east and west, while passages to the north and south lead to the main decks.
+
+> e
+[ Main Tunnel                                            Score: 9  Moves: 58 ]
+This is the main airlock tunnel, with passages to the east and west.
+
+> e
+[ Cargo Bay                                              Score: 9  Moves: 59 ]
+This is the shuttle's cargo bay. During any flight, it should be full of crates, boxes, and barrels tied to the floor and walls with metal cables. Since the shuttle is plainly not going anywhere, it's empty.
+
+> e
+[ Main Airlock                                          Score: 10  Moves: 60 ]
+This is the shuttle's main airlock, with a standard command console.. During
+space voyages, it is used to dock with space stations and other spacecraft.
+After landing, it is used to disembark and to load and unload cargo before the
+shuttle is raised to a launch position. When the shuttle is in launch
+position, all cargo and passengers must use the auxiliary airlock.
+   The control panel displays a red oval.
+
+> w
+[ Cargo Bay                                             Score: 10  Moves: 61 ]
+This is the shuttle's cargo bay. During any flight, it should be full of crates, boxes, and barrels tied to the floor and walls with metal cables. Since the shuttle is plainly not going anywhere, it's empty.
+
+> w
+[ Main Tunnel                                           Score: 10  Moves: 62 ]
+This is the main airlock tunnel, with passages to the east and west.
+
+> w
+[ Central Pathway                                       Score: 10  Moves: 63 ]
+This is the central pathway of the space shuttle. Airlock access tunnels lead east and west, while passages to the north and south lead to the main decks.
+
+> n
+[ S Upper Deck                                          Score: 10  Moves: 64 ]
+This is the south end of the upper deck. It continues to the north; doors lead east and west. A passage down and to the south leads to the central pathway.
+
+> n
+[ N Upper Deck                                          Score: 10  Moves: 65 ]
+This is the north end of the upper deck. It continues to the south; there is a door to the north.
+
+> n
+[ Bridge                                                Score: 10  Moves: 66 ]
+This is the bridge, the command hub of the shuttle. The only visible exit is
+to the south. Like most space vehicles, this one runs almost entirely
+automatically, with all flight parameters pre-programmed. There is a command
+console here, but it is dark. Mounted just below it is a small keyhole. It is
+currently set to 'off.'
+   There is a small, round keyhole in the command console.
+
+> turn key
+[ Bridge                                                Score: 10  Moves: 67 ]
+As you turn the key in the keyhole, you feel a surge as the ion drives prepare
+for a long-awaited takeoff. The whole ship begins to rumble and shake as the
+overhead bay doors are opened by huge motors built into the hillside, and you
+hear and feel vibrations as debris from above bounces off the shuttle.
+     Out of fear, you reach to turn the key off, but it twists and breaks in
+the lock. The engines surge more violently, and you are slammed against the
+floor as the shuttle begins to rise into the air.
+     Instantly, you realize that the bay doors have failed at something,
+because you can feel the shuttle collide with something as it ascends. The
+computer corrects for the damage somehow and the shuttle continues to rise,
+but is vibrating violently. The ion drives begin to squeal abnormally, and you
+realize that the shuttle cannot possibly remain in one piece for more than a
+few minutes.
+     As if expecting your panic, a wall panel suddenly slides to one side,
+revealing an escape pod to the east.
+
+This is the bridge, the command hub of the shuttle. The exit to the south has been damaged by the vibrations and is twisted into an impossible position. Like most space vehicles, this one runs almost entirely automatically, with all flight parameters pre-programmed. There is a command console here, but it is dark. Mounted just below it is a small keyhole; a plastic key is in the hole but appears to be broken. The exit to the south has been damaged by the vibrations and is twisted into an impossible position. An escape pod is visible to the east.
+
+> e
+[ Escape Pod                                            Score: 11  Moves: 68 ]
+You are now in the escape pod. As you sit in the command couch, the door
+slides shut behind you and you feel the pod automatically ejecting from the
+shuttle. Not surprisingly, it hits something on the way out, and spins out of
+control for a moment before its thrusters regain control. You can hear the
+wind rushing by, and then the sound of an explosion -- very near by -- drowns
+out all other sounds. The escape pod rises for a few minutes, then begins to
+move horizontally. It's hard to tell what is happening, but it's certainly not
+as bad as what was happening just a few seconds ago.
+   Directly before you is an extremely simple manual console with a small
+socket, above which are instructions which say "insert command module here."
+   There is a small RT-500-size socket on the command panel.
+
+> push module
+[ Escape Pod                                            Score: 11  Moves: 69 ]
+As you press the RT-584 module, it exerts some sort of magnetic force which
+pulls it from your fingers and snugly into the RT-500 socket. The escape pod
+changes direction and velocity -- almost seeming to stop for a moment -- and
+then accelerates again toward some unknown destination.
+   After a few minutes, you feel the pod turning and then decelerating and
+descending. Before you expected it, the pod touches down roughly, causing you
+to bump your head against the side of the pod. The pod's engines begin whining
+as they reduce power. The door suddenly clicks and swings open, revealing
+bright sunlight outside. Once the door is locked open, the pod's engines shut
+down completely, leaving you in complete silence.
+
+You are in the escape pod, which is not moving. An open door leads west.
+
+> w
+[ Pod Platform                                          Score: 11  Moves: 70 ]
+You are standing on a small platform on the outside of the escape pod. A ladder leads down to the ground. A desert stretches in all directions; except for mountains in the distance, the only thing visible is a small, crude shack about five hundred yards to the north.
+
+> d
+[ Near Pod                                              Score: 11  Moves: 71 ]
+You are now on the ground. In the distance, you can see mountains. To the north is a crude wooden shack.
+
+> n
+[ Inside shack                                          Score: 11  Moves: 71 ]
+The shack contains a single room, with a dirt floor. Since you're surrounded by
+desert, this seems like the safest place to wait for rescuers, since the shack
+will protect you from any sandstorms or desert dragons.
+   Unfortunately, it's doubtful that anyone will come to your rescue. You have
+no idea where you are -- it might be western North America or Africa, for all
+you know. Since both places were laid waste by extensive nuclear bombing to
+roust out the contras, no one would dare come near. In fact, you're probably in
+one of the most deadly locations in the world, since the sand itself is
+probably radioactive. You have two choices: wait here and die of old age very
+quickly, or wander into the desert and be killed quickly by the heat or by a
+wandering monster.
+
+{ This is the end of the game. This game has no happy ending. C'est la vie. }
+
+Your score is 11 (out of 11 possible).
+You have visited 43 locations (out of 68 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

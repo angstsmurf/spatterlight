@@ -73,7 +73,7 @@ from this room, tunnels leading off to the northwest, northeast, and south.
 There is a huge amount of dust here, considering the University only opened
 yesterday. (It was probably imported specially.)
    There is an Acme Halo Repair Kit here.
-      There are Halo Repair instructions.
+      There are Halo Repair instructions. (in the repair kit)
 
 > get kit
 [ Room Of Much Dust                                       Score: 1  Moves: 4 ]
@@ -376,7 +376,7 @@ things they have found. There is a counter here, where all the things that get
 lost usually end up. Some people are just so careless with their possessions.
 There is something sort of doorlike to the southwest.
    There is an Acme Halo Repair Kit here.
-      There are Halo Repair instructions.
+      There are Halo Repair instructions. (in the repair kit)
    There is a tube lying here.
    There is a tin of paint here.
    There is a small paintbrush here.
@@ -395,7 +395,7 @@ You pick up the enrolment form.
 You're carrying:
    blunt machete
    halo repair kit
-      There are Halo Repair instructions.
+      There are Halo Repair instructions. (in the repair kit)
    tube of spak-filla
    tin of gold paint
    small paintbrush
@@ -754,7 +754,9 @@ As you look around this dingy little room, you feel the eyes of a thousand littl
 
 *Note: for reasons which I am not at liberty to divulge, I am only going to let you take one of the following bottles. Choose carefully.
 
-There is a green bottle here. (  in the rack ) There is a brown bottle here. (  in the rack ) There is a clear bottle here. (  in the rack )
+   There is a green bottle here. (  in the rack )
+   There is a brown bottle here. (  in the rack )
+   There is a clear bottle here. (  in the rack )
 
 > get green bottle
 [ Plonk Cellar                                         Score: 20  Moves: 126 ]

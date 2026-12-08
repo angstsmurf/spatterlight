@@ -116,6 +116,7 @@ void goto_room(int newroom);
 
 void it_describe(int dobj);
 int print_contents(int obj,int ind_lev);
+int show_contents(int obj);
 
 void recompute_score(void);
 

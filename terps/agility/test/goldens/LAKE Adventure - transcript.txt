@@ -444,7 +444,8 @@ You're in the mystical Room of Memory!
 
 ### Uff. Yeah. I remember this now. Buckle up. ###
 
-A marble pedestal is here, glowing in magical light. The Vase of Memory is displayed on the pedestal, also glowing.
+   A marble pedestal is here, glowing in magical light.
+   The Vase of Memory is displayed on the pedestal, also glowing.
 
 >? put shard in vase
 As you drop the shard into the vase, it seems like it disappears! But suddenly
@@ -1303,7 +1304,8 @@ You're in the mystical Room of Memory!
 
 ### Right, this again. Shit. ###
 
-A marble pedestal is here, glowing in magical light. The Vase of Memory is displayed on the pedestal, also glowing.
+   A marble pedestal is here, glowing in magical light.
+   The Vase of Memory is displayed on the pedestal, also glowing.
 
 >? put shard in vase
 As you drop the shard into the vase, it seems like it disappears! But suddenly
@@ -1543,7 +1545,8 @@ You're in the mystical Room of Memory!
 
 ### I think this is the last one. ###
 
-A marble pedestal is here, glowing in magical light. The Vase of Memory is displayed on the pedestal, also glowing.
+   A marble pedestal is here, glowing in magical light.
+   The Vase of Memory is displayed on the pedestal, also glowing.
 
 >? put shard in vase
 As you drop the shard into the vase, it seems like it disappears! But suddenly

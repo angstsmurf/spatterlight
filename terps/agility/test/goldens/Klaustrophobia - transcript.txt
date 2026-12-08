@@ -72,7 +72,7 @@ You open the can with the electric can opener.  Klaus starts climbing up your le
 
 > examine can
 [ Kitchen                                                 Score: 0  Moves: 7 ]
-You don't see any can here.
+What can?  There is no can here.
 
 > feed sheena to cat
 [ Kitchen                                                 Score: 5  Moves: 8 ]
@@ -140,8 +140,7 @@ Klaus comes into the room.  He is licking his chops and has cat food on his whis
 > examine closet
 [ Bathroom                                              Score: 10  Moves: 19 ]
 This is the closet where you keep your clean sheets and towels.
-Which contains:
-   There is a sack of Kitty Sitty Brand cat litter
+      There is a sack of Kitty Sitty Brand cat litter (in the closet)
 
 > examine sack
 [ Bathroom                                              Score: 10  Moves: 20 ]
@@ -176,9 +175,8 @@ Inside, you see the following:
 > examine closet
 [ Bedroom                                               Score: 15  Moves: 25 ]
 This is your clothes closet
-Which contains:
-   There is a suitcase here
-   This is a pair of boots ( in the closet. )
+      There is a suitcase here (in the closet)
+      This is a pair of boots (in the closet)
 
 > get boots
 [ Bedroom                                               Score: 15  Moves: 26 ]
@@ -199,9 +197,8 @@ Inside, you see the following:
 [ Bedroom                                               Score: 15  Moves: 29 ]
 This is a new Louis Extravagant suitcase that you bought for your trip to LA.
 It has cute little LEs woven into the fabric.
-Which contains:
-   cleaning stub
-   secret pocket
+      This is a claim stub from the cleaners (in the suitcase)
+      There is a secret pocket in the suitcase (in the suitcase)
 
 > get stub
 [ Bedroom                                               Score: 15  Moves: 30 ]
@@ -282,8 +279,8 @@ There is an unmade bed here, and a desk
    There is a letter here
    There is a closet on the East Wall
    There is a suitcase here
-      There is a secret pocket in the suitcase
-      There are some clothes here
+      There is a secret pocket in the suitcase (in the suitcase)
+      There are some clothes here (in the suitcase)
    This is a claim stub from the cleaners
    This is a pair of boots
    There mirror attached to the closet door
@@ -549,8 +546,7 @@ Inside, you see the following:
 > examine bag
 [ Living Room                                           Score: 30  Moves: 64 ]
 The Leather bag could hold lots of things.
-Which contains:
-   empty checkbook ( in your bag )
+      There is a checkbook here. (in the bag)
 
 > open wallet
 [ Living Room                                           Score: 30  Moves: 65 ]
@@ -736,9 +732,8 @@ The lock pops open and the drawer slides out, revealing a soap box and an itty b
 > examine bottom drawer
 [ Your Cubicle                                          Score: 45  Moves: 93 ]
 The third drawer is marked "Tax Files".  It has a lock on it.
-Which contains:
-   There is a soap box here ( in the drawer )
-   There is an Itty-bitty Crowbar here ( in the file cabinet. )
+      There is a soap box here (in the drawer)
+      There is an Itty-bitty Crowbar here (in the drawer)
 
 > open soap box
 [ Your Cubicle                                          Score: 45  Moves: 94 ]
@@ -1153,8 +1148,8 @@ This is your bedroom.  There are doors to the North and West.
 There is an unmade bed here, and a desk
    There is a closet on the East Wall
    There is a suitcase here
-      There is a secret pocket in the suitcase
-      There are some clothes here
+      There is a secret pocket in the suitcase (in the suitcase)
+      There are some clothes here (in the suitcase)
    There mirror attached to the closet door
    There is a wooden dresser here
    Your personal computer sits on the desk
@@ -1199,7 +1194,7 @@ You pick up the airline ticket.
 [ Bedroom                                             Score: 106  Moves: 176 ]
 You're carrying:
    leather bag
-      There is a checkbook here
+      There is a checkbook here (in the bag)
    your wallet
    maxit card
    icon badge
@@ -1753,10 +1748,9 @@ Inside, you see the following:
 [ Your Seat in the plAAne                             Score: 151  Moves: 251 ]
 This is your usual seatback pocket, full of disgusting stuff.  The upholstery
 fabric has little AAs cunningly woven into it.
-Which contains:
-   There is an AAirline mAAgAAzine here
-   There is a sicksAAck here
-   There is some seatback lint here. ( in the bottom of the )
+      There is an AAirline mAAgAAzine here (in the pocket)
+      There is a sicksAAck here (in the pocket)
+      There is some seatback lint here. (in the pocket)
 
 > read maagaazine
 [ Your Seat in the plAAne                             Score: 151  Moves: 252 ]
@@ -2743,9 +2737,6 @@ armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
    There is a seAAtbAAck pocket here.
    There is a leather bag under the seat in front of you.
    There is an empty seat next to you.
-      There is a Fun With Duct Tape stamp (Inside button panel)
-      There are a bunch of wires inside the control panel. (Inside button panel)
-       There is a plastic wafer here. (Inside button panel)
    A uniformed OAAsis AAttendAAnt is in the AAisle serving breakfast.
 
 > wait
@@ -2787,15 +2778,13 @@ The AAttendAAnt lowers your trAAy tAAble and puts a trAAy of food in front of yo
 There are masses of various colors on the tray.  The green stuff looks like
 peas, the white stuff seems to be potatoes, and the stuff that moves must be
 that old airline favorite - Cream of Mystery Soup.
-Which contains:
-   There is a some Cream of Mystery Soup on the tray
+      There is a some Cream of Mystery Soup on the tray (in the traay)
 
 > examine soup
 [ Your Seat in the plAAne                             Score: 236  Moves: 391 ]
 There appears to be something floating (swimming ?) in your Cream of Mystery
 Soup.
-Which contains:
-   There is a cream coated fish here
+      There is a cream coated fish here (in the soup)
 
 > examine fish
 [ Your Seat in the plAAne                             Score: 236  Moves: 392 ]
@@ -2977,9 +2966,6 @@ armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
    There is a seAAtbAAck pocket here.
    There is a leather bag under the seat in front of you.
    There is an empty seat next to you.
-      There is a Fun With Duct Tape stamp (Inside button panel)
-      There are a bunch of wires inside the control panel. (Inside button panel)
-       There is a plastic wafer here. (Inside button panel)
 
 The CAAptain comes on the PAA to tell everyone to prepare for landing.
 The plAAne touches down and begins to taxi to the gate.
@@ -3190,9 +3176,6 @@ You are sitting in your seat in the plane.  There are three buttons on your
 armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
    There is a seAAtbAAck pocket here.
    There is a leather bag under the seat in front of you.
-      There is a Fun With Duct Tape stamp (Inside button panel)
-      There are a bunch of wires inside the control panel. (Inside button panel)
-       There is a plastic wafer here. (Inside button panel)
 
 > open pocket
 [ Your Seat in the plAAne                             Score: 316  Moves: 460 ]
@@ -3399,7 +3382,8 @@ A message flashes on the screen.
 > w
 [ Curbside                                            Score: 351  Moves: 472 ]
 You are in front of LaGuardia Airport.
-   There is a slot in the wall. There is a taxi cab here. ( at the curb )
+   There is a slot in the wall.
+   There is a taxi cab here. ( at the curb )
 
 > put envelope in slot
 [ Curbside                                            Score: 376  Moves: 473 ]
@@ -3491,9 +3475,6 @@ You are sitting in your seat in the plane.  There are three buttons on your
 armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
    There is a seAAtbAAck pocket here.
    There is a leather bag under the seat in front of you.
-      There is a Fun With Duct Tape stamp (Inside button panel)
-      There are a bunch of wires inside the control panel. (Inside button panel)
-       There is a plastic wafer here. (Inside button panel)
    There is a mother with a small child sitting in the aisle seat.
    There is a screaming baby sitting in his mother's lap.
 
@@ -5062,8 +5043,7 @@ You drop the sack and undo the cinch tie.
 [ Beverly Suites Suite                                Score: 611  Moves: 694 ]
 The celebrity garbage is packed in a gold plastic garbage sack. It is closed
 with a red satin cinch tie. (Boy, these guys really know how to live !!)
-Which contains:
-   There is celebrity garbage inside the sack
+      There is celebrity garbage inside the sack (in the sack)
 
 > search garbage
 [ Beverly Suites Suite                                Score: 616  Moves: 695 ]
@@ -5085,8 +5065,7 @@ The empty Sheena can has the lid closed back over it.  Other than that, it
 looks kind of like the empty cans that you have after you are done feeding
 Klaus (You did remember to ask Fred and Ethel to feed Klaus while you were
 gone, didn't you ?), but this can seems to have something stuck inside it.
-Which contains:
-   There is a page from the Hummacher Schlummacher catalog here.
+      There is a page from the Hummacher Schlummacher catalog here. (in the can)
 
 > get page
 [ Beverly Suites Suite                                Score: 626  Moves: 699 ]
@@ -5755,7 +5734,10 @@ Applause signs flash all over the studio.  The stage lights come up and Matt Swa
 
 [ Squeal of Fortune Set                               Score: 666  Moves: 788 ]
 Squeal of Fortune set
-   The Wheel is here. Matt Swayback, the host of Squeal of Fortune, is here Merlina Merkurikrome, contestant Number 2, is here. Nikos Akropolis, contestant Number 3, is here.
+   The Wheel is here.
+   Matt Swayback, the host of Squeal of Fortune, is here
+   Merlina Merkurikrome, contestant Number 2, is here.
+   Nikos Akropolis, contestant Number 3, is here.
 
 > squeal
 As the applause dies down, Matt welcomes everyone to the show.
@@ -8987,8 +8969,6 @@ You put the tape on the glasses.
 The serape is woven of heavy wool.  It has yellow, orange and green stripes
 and the word MOSCATON is embroidered on it in black yarn.  The serape is old,
 though and the yarn is beginning to come loose.
-Which contains:
-   black yarn
 
 > get yarn
 [ In Your Bathroom                                  Score: 1190  Moves: 1126 ]
@@ -9047,12 +9027,12 @@ The dresser looks a lot like your dresser at home.  Only all the drawers are stu
 [ Inside Your Cabin                                 Score: 1230  Moves: 1135 ]
 You have opened the drawer.
 Inside, you see the following:
-   There are some baggy shorts here. (Inside your dresser)
-   There is a tank top here. (Inside your dresser)
-   There is some evening attire here. (Inside your dresser)
-   There is a pair cotton pajamas here. (Inside your dresser)
-   There is a sexy swimsuit here. (Inside your dresser)
-   There is a pair of designer sneakers here. (Inside your dresser)
+   There are some baggy shorts here.
+   There is a tank top here.
+   There is some evening attire here.
+   There is a pair cotton pajamas here.
+   There is a sexy swimsuit here.
+   There is a pair of designer sneakers here.
 
 > wear evening attire
 [ Inside Your Cabin                                 Score: 1230  Moves: 1136 ]
@@ -9245,11 +9225,6 @@ You are standing in front of your cabin.   The ground around the cabin is pretty
 You are in your cabin.  There is a twin bed here and a small dresser.  There is
 a bedstand next to the bed.  There is a mirror on the wall by the door.  The
 bathroom is to the east and the front door opens to the south.
-      There are some baggy shorts here. (Inside your dresser)
-      There is a tank top here. (Inside your dresser)
-      There is a pair cotton pajamas here. (Inside your dresser)
-      There is a sexy swimsuit here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
    There is a closet next to the bathroom.
 
 > transmute dalmatian
@@ -9261,8 +9236,7 @@ I just hope you won't be needing that dalmatian later.........
 
 There is a blue swirling cloud here.  There appears to be something inside of
 it.
-Which contains:
-   There is a plastic sliderule here. (Inside blue cloud)
+      There is a plastic sliderule here. (in the cloud)
 
 > get sliderule
 [ Inside Your Cabin                                 Score: 1235  Moves: 1159 ]
@@ -9281,8 +9255,7 @@ I just hope you won't be needing that schedule later.........
 
 There is a blue swirling cloud here.  There appears to be something inside of
 it.
-Which contains:
-   There is a hairball here. (Inside blue cloud)
+      There is a hairball here. (in the cloud)
 
 > get hairball
 [ Inside Your Cabin                                 Score: 1240  Moves: 1162 ]
@@ -9301,8 +9274,7 @@ I just hope you won't be needing that copy later.........
 
 There is a blue swirling cloud here.  There appears to be something inside of
 it.
-Which contains:
-   There is an old coin here. (Inside blue cloud)
+      There is an old coin here. (in the cloud)
 
 > get coin
 [ Inside Your Cabin                                 Score: 1245  Moves: 1165 ]
@@ -9385,27 +9357,26 @@ You place the bucket in the safe.
 The safe looks like a bus station locker and seems to work in the same way.
 When the safe is open, the little key stays in the lock.  When you lock the
 safe, the little key slides out of the lock so that you can take it with you.
-Which contains:
-   There is a paper bucket here (Inside small safe)
-      There is a Leather Bag here
-      There is a wallet here
-      There is a Maxit Card
-      There is a checkbook
-      This is your ICON ID Badge.
-      There is a paperback book here.
-      There is a prototype Z-Stamper
-      There is a money
-      There are some beads here.
-      There is a striped serape here.
-      There is a BS Travel Mug Here
-      There is a jar marked Espantamoscas
-      There is a straw hat here
-      This is your AAirPAAss
-      There is a pair of taped glasses here.
-      There is a Mexican Visitor's Permit here.
-      There is an old coin here.
-      There is a hairball here.
-      There is a plastic sliderule here.
+      There is a paper bucket here (in the safe)
+         There is a Leather Bag here (in the bucket)
+         There is a wallet here (in the bucket)
+         There is a Maxit Card (in the bucket)
+         There is a checkbook (in the bucket)
+         This is your ICON ID Badge. (in the bucket)
+         There is a paperback book here. (in the bucket)
+         There is a prototype Z-Stamper (in the bucket)
+         There is a money (in the bucket)
+         There are some beads here. (in the bucket)
+         There is a striped serape here. (in the bucket)
+         There is a BS Travel Mug Here (in the bucket)
+         There is a jar marked Espantamoscas (in the bucket)
+         There is a straw hat here (in the bucket)
+         This is your AAirPAAss (in the bucket)
+         There is a pair of taped glasses here. (in the bucket)
+         There is a Mexican Visitor's Permit here. (in the bucket)
+         There is an old coin here. (in the bucket)
+         There is a hairball here. (in the bucket)
+         There is a plastic sliderule here. (in the bucket)
 
 > remove attire
 [ Inside Your Cabin                                 Score: 1245  Moves: 1185 ]
@@ -9496,14 +9467,14 @@ a good strong cup of coffee.  You turn on the light ....
 [ Inside Your Cabin                                 Score: 1275  Moves: 1198 ]
 You have opened the drawer.
 Inside, you see the following:
-   There is a hot pink Club Merde button here. (Inside your dresser)
-   There are some baggy shorts here. (Inside your dresser)
-   There is a tank top here. (Inside your dresser)
-   There is some evening attire here. (Inside your dresser)
-   There is a casual outfit here. (Inside your dresser)
-   There is a sexy swimsuit here. (Inside your dresser)
-   There is a pair of designer sneakers here. (Inside your dresser)
-      There is a safe key here.
+   There is a hot pink Club Merde button here.
+   There are some baggy shorts here.
+   There is a tank top here.
+   There is some evening attire here.
+   There is a casual outfit here.
+   There is a sexy swimsuit here.
+   There is a pair of designer sneakers here.
+      There is a safe key here. (in the sneakers)
 
 > wear casual outfit
 [ Inside Your Cabin                                 Score: 1275  Moves: 1199 ]
@@ -9527,12 +9498,6 @@ You are in your cabin.  There is a twin bed here and a small dresser.  There is
 a bedstand next to the bed.  There is a mirror on the wall by the door.  The
 bathroom is to the east and the front door opens to the south.
    There is a pair cotton pajamas here.
-      There are some baggy shorts here. (Inside your dresser)
-      There is a tank top here. (Inside your dresser)
-      There is some evening attire here. (Inside your dresser)
-      There is a sexy swimsuit here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-         There is a safe key here.
    There is a closet next to the bathroom.
 
 > s
@@ -10048,12 +10013,6 @@ You are in your cabin.  There is a twin bed here and a small dresser.  There is
 a bedstand next to the bed.  There is a mirror on the wall by the door.  The
 bathroom is to the east and the front door opens to the south.
    There is a pair cotton pajamas here.
-      There are some baggy shorts here. (Inside your dresser)
-      There is a tank top here. (Inside your dresser)
-      There is some evening attire here. (Inside your dresser)
-      There is a sexy swimsuit here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-         There is a safe key here.
    There is a closet next to the bathroom.
 
 > wait for bedtime
@@ -10878,11 +10837,6 @@ You are in your cabin.  There is a twin bed here and a small dresser.  There is
 a bedstand next to the bed.  There is a mirror on the wall by the door.  The
 bathroom is to the east and the front door opens to the south.
    There is a pair cotton pajamas here.
-      There is some evening attire here. (Inside your dresser)
-      There is a casual outfit here. (Inside your dresser)
-      There is a sexy swimsuit here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-         There is a safe key here.
    There is a closet next to the bathroom.
 
 > wear swimsuit
@@ -10945,10 +10899,6 @@ bathroom is to the east and the front door opens to the south.
    There is a tank top here.
    There is a pair cotton pajamas here.
    There are some beads here.
-      There is some evening attire here. (Inside your dresser)
-      There is a casual outfit here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-         There is a safe key here.
    There is a closet next to the bathroom.
 
 > wear casual outfit
@@ -10966,9 +10916,6 @@ bathroom is to the east and the front door opens to the south.
    There is a sexy swimsuit here.
    There are some beads here.
    There is a pocket protector here.
-      There is some evening attire here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-         There is a safe key here.
    There is a closet next to the bathroom.
 
 > s
@@ -11023,9 +10970,6 @@ bathroom is to the east and the front door opens to the south.
    There is a sexy swimsuit here.
    There are some beads here.
    There is a pocket protector here.
-      There is some evening attire here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-         There is a safe key here.
    There is a closet next to the bathroom.
 
 > wait for dinner
@@ -11144,9 +11088,6 @@ bathroom is to the east and the front door opens to the south.
    There is a sexy swimsuit here.
    There are some beads here.
    There is a pocket protector here.
-      There is some evening attire here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-         There is a safe key here.
    There is a closet next to the bathroom.
    The rest of your team is here.
 
@@ -11182,11 +11123,6 @@ bathroom is to the east and the front door opens to the south.
    There is a sexy swimsuit here.
    There are some beads here.
    There is a pocket protector here.
-      There is a hot pink Club Merde button here. (Inside your dresser)
-      There is some evening attire here. (Inside your dresser)
-      There is a casual outfit here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-         There is a safe key here.
    There is a closet next to the bathroom.
 
 > open drawer
@@ -11345,8 +11281,7 @@ The maid rolls her linen cart up to the door of the cabin. She grabs a pile of t
 [ Cabin 3                                           Score: 1105  Moves: 1460 ]
 The laundry cart has clean towels and sheets stacked on top of it.  There is a
 bin on the end of the cart for dirty linen.
-Which contains:
-   There is a some dirty laundry in the bin.
+      There is a some dirty laundry in the bin. (in the cart)
 
 > examine laundry
 [ Cabin 3                                           Score: 1105  Moves: 1461 ]
@@ -11380,9 +11315,6 @@ bathroom is to the east and the front door opens to the south.
    There is a sexy swimsuit here.
    There are some beads here.
    There is a pocket protector here.
-      There is some evening attire here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-         There is a safe key here.
    There is a closet next to the bathroom.
 
 > open closet
@@ -11397,11 +11329,10 @@ Inside, you see the following:
 > look in closet
 [ Inside Your Cabin                                 Score: 1310  Moves: 1467 ]
 This is a pretty good sized closet.  You could put a lot of things in here.
-Which contains:
-   There is a bottle of pink hair dye here.
-   There is a galvenized tub here
-   The is a white shirt hanging here.
-   There is a bit of stripey fluff here.
+      There is a bottle of pink hair dye here. (in the closet)
+      There is a galvenized tub here (in the closet)
+      The is a white shirt hanging here. (in the closet)
+      There is a bit of stripey fluff here. (in the closet)
 
 > get key from sneakers
 [ Inside Your Cabin                                 Score: 1310  Moves: 1468 ]
@@ -11419,51 +11350,50 @@ You unlock the safe with the key.
 [ Inside Your Cabin                                 Score: 1310  Moves: 1471 ]
 You have opened the safe.
 Inside, you see the following:
-   There is a paper bucket here (Inside small safe)
-      There is a Leather Bag here
-      There is a wallet here
-      There is a Maxit Card
-      There is a checkbook
-      This is your ICON ID Badge.
-      There is a paperback book here.
-      There is a prototype Z-Stamper
-      There is a money
-      There is a striped serape here.
-      There is a BS Travel Mug Here
-      There is a jar marked Espantamoscas
-      There is a straw hat here
-      This is your AAirPAAss
-      There is a pair of taped glasses here.
-      There is a Mexican Visitor's Permit here.
-      There is an old coin here.
-      There is a hairball here.
-      There is a plastic sliderule here.
+   There is a paper bucket here
+      There is a Leather Bag here (in the bucket)
+      There is a wallet here (in the bucket)
+      There is a Maxit Card (in the bucket)
+      There is a checkbook (in the bucket)
+      This is your ICON ID Badge. (in the bucket)
+      There is a paperback book here. (in the bucket)
+      There is a prototype Z-Stamper (in the bucket)
+      There is a money (in the bucket)
+      There is a striped serape here. (in the bucket)
+      There is a BS Travel Mug Here (in the bucket)
+      There is a jar marked Espantamoscas (in the bucket)
+      There is a straw hat here (in the bucket)
+      This is your AAirPAAss (in the bucket)
+      There is a pair of taped glasses here. (in the bucket)
+      There is a Mexican Visitor's Permit here. (in the bucket)
+      There is an old coin here. (in the bucket)
+      There is a hairball here. (in the bucket)
+      There is a plastic sliderule here. (in the bucket)
 
 > look in safe
 [ Inside Your Cabin                                 Score: 1310  Moves: 1472 ]
 The safe looks like a bus station locker and seems to work in the same way.
 When the safe is open, the little key stays in the lock.  When you lock the
 safe, the little key slides out of the lock so that you can take it with you.
-Which contains:
-   There is a paper bucket here (Inside small safe)
-      There is a Leather Bag here
-      There is a wallet here
-      There is a Maxit Card
-      There is a checkbook
-      This is your ICON ID Badge.
-      There is a paperback book here.
-      There is a prototype Z-Stamper
-      There is a money
-      There is a striped serape here.
-      There is a BS Travel Mug Here
-      There is a jar marked Espantamoscas
-      There is a straw hat here
-      This is your AAirPAAss
-      There is a pair of taped glasses here.
-      There is a Mexican Visitor's Permit here.
-      There is an old coin here.
-      There is a hairball here.
-      There is a plastic sliderule here.
+      There is a paper bucket here (in the safe)
+         There is a Leather Bag here (in the bucket)
+         There is a wallet here (in the bucket)
+         There is a Maxit Card (in the bucket)
+         There is a checkbook (in the bucket)
+         This is your ICON ID Badge. (in the bucket)
+         There is a paperback book here. (in the bucket)
+         There is a prototype Z-Stamper (in the bucket)
+         There is a money (in the bucket)
+         There is a striped serape here. (in the bucket)
+         There is a BS Travel Mug Here (in the bucket)
+         There is a jar marked Espantamoscas (in the bucket)
+         There is a straw hat here (in the bucket)
+         This is your AAirPAAss (in the bucket)
+         There is a pair of taped glasses here. (in the bucket)
+         There is a Mexican Visitor's Permit here. (in the bucket)
+         There is an old coin here. (in the bucket)
+         There is a hairball here. (in the bucket)
+         There is a plastic sliderule here. (in the bucket)
 
 > get bucket
 [ Inside Your Cabin                                 Score: 1310  Moves: 1473 ]
@@ -11475,25 +11405,24 @@ This is your typical plastic coated, grease-resistant, paper chicken bucket.
 It has red, white and green stipes on it and it says POLLITO FRITO.  It looks
 like it could hold about a gallon of grease, oops, I mean, chicken.
 It looks pretty useful.  You better keep it in a safe place.
-Which contains:
-   leather bag
-   your wallet
-   maxit card
-   full checkbook
-   icon badge
-   paperback book
-   z stamper
-   your money
-   striped serape
-   travel mug
-   espantamoscas jar
-   straw hat
-   your aairpaass
-   taped glasses
-   visitor's permit
-   old coin
-   dried hairball
-   plastic sliderule
+      There is a Leather Bag here (in the bucket)
+      There is a wallet here (in the bucket)
+      There is a Maxit Card (in the bucket)
+      There is a checkbook (in the bucket)
+      This is your ICON ID Badge. (in the bucket)
+      There is a paperback book here. (in the bucket)
+      There is a prototype Z-Stamper (in the bucket)
+      There is a money (in the bucket)
+      There is a striped serape here. (in the bucket)
+      There is a BS Travel Mug Here (in the bucket)
+      There is a jar marked Espantamoscas (in the bucket)
+      There is a straw hat here (in the bucket)
+      This is your AAirPAAss (in the bucket)
+      There is a pair of taped glasses here. (in the bucket)
+      There is a Mexican Visitor's Permit here. (in the bucket)
+      There is an old coin here. (in the bucket)
+      There is a hairball here. (in the bucket)
+      There is a plastic sliderule here. (in the bucket)
 
 > get sliderule from bucket
 [ Inside Your Cabin                                 Score: 1310  Moves: 1475 ]
@@ -11710,30 +11639,11 @@ bathroom is to the east and the front door opens to the south.
    There is a casual outfit here.
    There is a pair cotton pajamas here.
    There is a sexy swimsuit here.
-      There is a paper bucket here (Inside small safe)
-         There is a Leather Bag here
-         There is a wallet here
-         There is a Maxit Card
-         There is a checkbook
-         This is your ICON ID Badge.
-         There is a paperback book here.
-         There is a prototype Z-Stamper
-         There is a money
-         There is a striped serape here.
-         There is a BS Travel Mug Here
-         There is a jar marked Espantamoscas
-         There is a straw hat here
-         This is your AAirPAAss
-         There is a Mexican Visitor's Permit here.
-         There is an old coin here.
-         There is a hairball here.
-      There is some evening attire here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
    There is a safe key here.
    There is a closet next to the bathroom.
-      There is a bottle of pink hair dye here.
-      There is a galvenized tub here
-      There is a bit of stripey fluff here.
+      There is a bottle of pink hair dye here. (in the closet)
+      There is a galvenized tub here (in the closet)
+      There is a bit of stripey fluff here. (in the closet)
 
 > wait for bedtime
 [ Inside Your Cabin                                 Score: 1335  Moves: 1506 ]
@@ -11752,38 +11662,13 @@ bathroom is to the east and the front door opens to the south.
    There is a tank top here.
    There is a casual outfit here.
    There is a sexy swimsuit here.
-      There is a paper bucket here (Inside small safe)
-         There is a Leather Bag here
-         There is a wallet here
-         There is a Maxit Card
-         There is a checkbook
-         This is your ICON ID Badge.
-         There is a paperback book here.
-         There is a prototype Z-Stamper
-         There is a money
-         There is a striped serape here.
-         There is a BS Travel Mug Here
-         There is a jar marked Espantamoscas
-         There is a straw hat here
-         This is your AAirPAAss
-         There is a Mexican Visitor's Permit here.
-         There is an old coin here.
-         There is a hairball here.
-      There is a hot pink Club Merde button here. (Inside your dresser)
-      There is some evening attire here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-      The is a white shirt hanging here. (Inside your dresser)
-      There is a pair of pants here. (Inside your dresser)
-      There is a pocket protector here. (Inside your dresser)
-      There is a pair of taped glasses here. (Inside your dresser)
-      There is a plastic sliderule here. (Inside your dresser)
    There is a safe key here.
    There is a closet next to the bathroom.
-      There is a bottle of pink hair dye here.
-      There are some beads here.
-      There is a galvenized tub here
-      The is a message here.
-      There is a bit of stripey fluff here.
+      There is a bottle of pink hair dye here. (in the closet)
+      There are some beads here. (in the closet)
+      There is a galvenized tub here (in the closet)
+      The is a message here. (in the closet)
+      There is a bit of stripey fluff here. (in the closet)
 
 > wear swimsuit
 [ Inside Your Cabin                                 Score: 1335  Moves: 1509 ]
@@ -11983,7 +11868,7 @@ the cabin is stippled with mildew and sags slightly, due to it's proximity to
 the mangrove wetlands.  Three more cabins are visible through the brush to the
 north and east.
    There is a laundry cart outside of the cabin
-      There is a some dirty laundry in the bin.
+      There is a some dirty laundry in the bin. (in the cart)
 
 > put jumper in laundry
 [ Cabin 4                                           Score: 1170  Moves: 1548 ]
@@ -12006,37 +11891,13 @@ bathroom is to the east and the front door opens to the south.
    There is a tank top here.
    There is a casual outfit here.
    There is a pair cotton pajamas here.
-      There is a paper bucket here (Inside small safe)
-         There is a Leather Bag here
-         There is a wallet here
-         There is a Maxit Card
-         There is a checkbook
-         This is your ICON ID Badge.
-         There is a paperback book here.
-         There is a prototype Z-Stamper
-         There is a money
-         There is a striped serape here.
-         There is a BS Travel Mug Here
-         There is a jar marked Espantamoscas
-         There is a straw hat here
-         This is your AAirPAAss
-         There is a Mexican Visitor's Permit here.
-         There is an old coin here.
-         There is a hairball here.
-      There is some evening attire here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-      The is a white shirt hanging here. (Inside your dresser)
-      There is a pair of pants here. (Inside your dresser)
-      There is a pocket protector here. (Inside your dresser)
-      There is a pair of taped glasses here. (Inside your dresser)
-      There is a plastic sliderule here. (Inside your dresser)
    There is a safe key here.
    There is a closet next to the bathroom.
-      There is a bottle of pink hair dye here.
-      There are some beads here.
-      There is a galvenized tub here
-      The is a message here.
-      There is a bit of stripey fluff here.
+      There is a bottle of pink hair dye here. (in the closet)
+      There are some beads here. (in the closet)
+      There is a galvenized tub here (in the closet)
+      The is a message here. (in the closet)
+      There is a bit of stripey fluff here. (in the closet)
 
 > wear casual outfit
 [ Inside Your Cabin                                 Score: 1370  Moves: 1551 ]
@@ -12388,36 +12249,12 @@ bathroom is to the east and the front door opens to the south.
    There is a tank top here.
    There is a pair cotton pajamas here.
    There is a sexy swimsuit here.
-      There is a paper bucket here (Inside small safe)
-         There is a Leather Bag here
-         There is a wallet here
-         There is a Maxit Card
-         There is a checkbook
-         This is your ICON ID Badge.
-         There is a paperback book here.
-         There is a prototype Z-Stamper
-         There is a money
-         There is a striped serape here.
-         There is a BS Travel Mug Here
-         There is a jar marked Espantamoscas
-         There is a straw hat here
-         This is your AAirPAAss
-         There is a Mexican Visitor's Permit here.
-         There is an old coin here.
-         There is a hairball here.
-      There is some evening attire here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-      The is a white shirt hanging here. (Inside your dresser)
-      There is a pair of pants here. (Inside your dresser)
-      There is a pocket protector here. (Inside your dresser)
-      There is a pair of taped glasses here. (Inside your dresser)
-      There is a plastic sliderule here. (Inside your dresser)
    There is a safe key here.
    There is a closet next to the bathroom.
-      There is a bottle of pink hair dye here.
-      There is a galvenized tub here
-      The is a message here.
-      There is a bit of stripey fluff here.
+      There is a bottle of pink hair dye here. (in the closet)
+      There is a galvenized tub here (in the closet)
+      The is a message here. (in the closet)
+      There is a bit of stripey fluff here. (in the closet)
 
 > wear attire
 [ Inside Your Cabin                                 Score: 1400  Moves: 1593 ]
@@ -12770,21 +12607,19 @@ You are in the kitchen at the Club Merde.  There is a big commercial freezer in 
 [ Kitchen                                           Score: 1265  Moves: 1638 ]
 You have opened the freezer.
 Inside, you see the following:
-   There is an ice tray in the freezer. (Inside commercial freezer)
+   There is an ice tray in the freezer.
 
 > examine freezer
 [ Kitchen                                           Score: 1265  Moves: 1639 ]
 The freezer is about twice the size of your old white refrigerator.  It is
 made out of stainless steel and has big stainless steel doors.
-Which contains:
-   There is an ice tray in the freezer. (Inside commercial freezer)
+      There is an ice tray in the freezer. (in the freezer)
 
 > examine tray
 [ Kitchen                                           Score: 1265  Moves: 1640 ]
 This is a shallow tray with dividers into which you can put water.  Then you
 put the tray somewhere very cold and the water will get all hard....
-Which contains:
-   There are a few ice cubes here (in the ice tray)
+      There are a few ice cubes here (in the tray)
 
 > put cubes in mug
 [ Kitchen                                           Score: 1265  Moves: 1641 ]
@@ -12869,34 +12704,12 @@ bathroom is to the east and the front door opens to the south.
    There is a casual outfit here.
    There is a pair cotton pajamas here.
    There is a sexy swimsuit here.
-      There is a paper bucket here (Inside small safe)
-         There is a Leather Bag here
-         There is a wallet here
-         There is a Maxit Card
-         There is a checkbook
-         This is your ICON ID Badge.
-         There is a paperback book here.
-         There is a prototype Z-Stamper
-         There is a money
-         There is a striped serape here.
-         There is a jar marked Espantamoscas
-         There is a straw hat here
-         This is your AAirPAAss
-         There is a Mexican Visitor's Permit here.
-         There is an old coin here.
-         There is a hairball here.
-      There is a pair of designer sneakers here. (Inside your dresser)
-      The is a white shirt hanging here. (Inside your dresser)
-      There is a pair of pants here. (Inside your dresser)
-      There is a pocket protector here. (Inside your dresser)
-      There is a pair of taped glasses here. (Inside your dresser)
-      There is a plastic sliderule here. (Inside your dresser)
    There is a safe key here.
    There is a closet next to the bathroom.
-      There is a bottle of pink hair dye here.
-      There is a galvenized tub here
-      The is a message here.
-      There is a bit of stripey fluff here.
+      There is a bottle of pink hair dye here. (in the closet)
+      There is a galvenized tub here (in the closet)
+      The is a message here. (in the closet)
+      There is a bit of stripey fluff here. (in the closet)
 
 > sleep
 [ Inside Your Cabin                                 Score: 1465  Moves: 1653 ]
@@ -12911,39 +12724,15 @@ bathroom is to the east and the front door opens to the south.
    There is a tank top here.
    There is a casual outfit here.
    There is a sexy swimsuit here.
-      There is a paper bucket here (Inside small safe)
-         There is a Leather Bag here
-         There is a wallet here
-         There is a Maxit Card
-         There is a checkbook
-         This is your ICON ID Badge.
-         There is a paperback book here.
-         There is a prototype Z-Stamper
-         There is a money
-         There is a striped serape here.
-         There is a jar marked Espantamoscas
-         There is a straw hat here
-         This is your AAirPAAss
-         There is a Mexican Visitor's Permit here.
-         There is an old coin here.
-         There is a hairball here.
-      There is a hot pink Club Merde button here. (Inside your dresser)
-      There is some evening attire here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-      The is a white shirt hanging here. (Inside your dresser)
-      There is a pair of pants here. (Inside your dresser)
-      There is a pocket protector here. (Inside your dresser)
-      There is a pair of taped glasses here. (Inside your dresser)
-      There is a plastic sliderule here. (Inside your dresser)
    There is a safe key here.
    There is a closet next to the bathroom.
-      There is a bottle of pink hair dye here.
-      There are some beads here.
-      There is a BS Travel Mug Here
-      There is a galvenized tub here
-      The is a message here.
-      There is a bit of stripey fluff here.
-      There is a can of Club Soda here.
+      There is a bottle of pink hair dye here. (in the closet)
+      There are some beads here. (in the closet)
+      There is a BS Travel Mug Here (in the closet)
+      There is a galvenized tub here (in the closet)
+      The is a message here. (in the closet)
+      There is a bit of stripey fluff here. (in the closet)
+      There is a can of Club Soda here. (in the closet)
 
 > wear shorts
 [ Inside Your Cabin                                 Score: 1465  Moves: 1655 ]
@@ -12994,7 +12783,7 @@ into the swamp, you can glimpse a bayou winding away towards the west.
 
 > get bucket
 [ At the edge of the Swamp                          Score: 1275  Moves: 1660 ]
-You don't see any bucket here.
+What bucket?  There is no bucket here.
 
 > get cutters
 [ At the edge of the Swamp                          Score: 1275  Moves: 1661 ]
@@ -13059,38 +12848,15 @@ bathroom is to the east and the front door opens to the south.
    There is a casual outfit here.
    There is a pair cotton pajamas here.
    There is a sexy swimsuit here.
-      There is a paper bucket here (Inside small safe)
-         There is a Leather Bag here
-         There is a wallet here
-         There is a Maxit Card
-         There is a checkbook
-         This is your ICON ID Badge.
-         There is a paperback book here.
-         There is a prototype Z-Stamper
-         There is a money
-         There is a striped serape here.
-         There is a jar marked Espantamoscas
-         There is a straw hat here
-         This is your AAirPAAss
-         There is a Mexican Visitor's Permit here.
-         There is an old coin here.
-         There is a hairball here.
-      There is some evening attire here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-      The is a white shirt hanging here. (Inside your dresser)
-      There is a pair of pants here. (Inside your dresser)
-      There is a pocket protector here. (Inside your dresser)
-      There is a pair of taped glasses here. (Inside your dresser)
-      There is a plastic sliderule here. (Inside your dresser)
    There is a safe key here.
    There is a closet next to the bathroom.
-      There is a bottle of pink hair dye here.
-      There are some beads here.
-      There is a BS Travel Mug Here
-      There is a galvenized tub here
-      The is a message here.
-      There is a bit of stripey fluff here.
-      There is a can of Club Soda here.
+      There is a bottle of pink hair dye here. (in the closet)
+      There are some beads here. (in the closet)
+      There is a BS Travel Mug Here (in the closet)
+      There is a galvenized tub here (in the closet)
+      The is a message here. (in the closet)
+      There is a bit of stripey fluff here. (in the closet)
+      There is a can of Club Soda here. (in the closet)
 
 > get bucket
 [ Inside Your Cabin                                 Score: 1475  Moves: 1670 ]
@@ -13149,20 +12915,13 @@ bathroom is to the east and the front door opens to the south.
    There is a casual outfit here.
    There is a pair cotton pajamas here.
    There is a sexy swimsuit here.
-      There is some evening attire here. (Inside your dresser)
-      There is a pair of designer sneakers here. (Inside your dresser)
-      The is a white shirt hanging here. (Inside your dresser)
-      There is a pair of pants here. (Inside your dresser)
-      There is a pocket protector here. (Inside your dresser)
-      There is a pair of taped glasses here. (Inside your dresser)
-      There is a plastic sliderule here. (Inside your dresser)
    There is a safe key here.
    There is a closet next to the bathroom.
-      There are some beads here.
-      There is a galvenized tub here
-      The is a message here.
-      There is a bit of stripey fluff here.
-      There is a can of Club Soda here.
+      There are some beads here. (in the closet)
+      There is a galvenized tub here (in the closet)
+      The is a message here. (in the closet)
+      There is a bit of stripey fluff here. (in the closet)
+      There is a can of Club Soda here. (in the closet)
 
 > drop bottle
 [ Inside Your Cabin                                 Score: 1475  Moves: 1680 ]
@@ -13201,17 +12960,11 @@ bathroom is to the east and the front door opens to the south.
    There is a pair cotton pajamas here.
    There is a sexy swimsuit here.
    There is a bottle of pink hair dye here.
-      There is some evening attire here. (Inside your dresser)
-      The is a white shirt hanging here. (Inside your dresser)
-      There is a pair of pants here. (Inside your dresser)
-      There is a pocket protector here. (Inside your dresser)
-      There is a pair of taped glasses here. (Inside your dresser)
-      There is a plastic sliderule here. (Inside your dresser)
    There is a safe key here.
    There is a pair of ruined boltcutters here.
    There is a closet next to the bathroom.
-      The is a message here.
-      There is a bit of stripey fluff here.
+      The is a message here. (in the closet)
+      There is a bit of stripey fluff here. (in the closet)
 
 > z
 [z -> wait]
@@ -13238,7 +12991,7 @@ walls of the cabin are stippled with mildew and sag slightly, due to their
 proximity to the mangrove wetlands.  (Wetlands, Schmetlands .. The place is a
 swamp !!)  More cabins are visible through the brush to the south and west.
    There is a laundry cart outside of the cabin
-      There is a some dirty laundry in the bin.
+      There is a some dirty laundry in the bin. (in the cart)
 
 > w
 [ Cabin 2                                           Score: 1275  Moves: 1692 ]
@@ -14868,8 +14621,7 @@ I just hope you won't be needing that can later.........
 
 There is a blue swirling cloud here.  There appears to be something inside of
 it.
-Which contains:
-   There is a ceramic dalmatian here (Inside blue cloud)
+      There is a ceramic dalmatian here (in the cloud)
 
 > get dog
 [ Kitchen                                           Score: 1356  Moves: 1902 ]

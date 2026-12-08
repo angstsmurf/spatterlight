@@ -315,7 +315,7 @@ he is quite disheveled, and you are not at all sure that you would care to
 attend any party that he was at.  He smiles, then spins around three times and
 rushes out the northern door.
        The Hatter's hat is lying in the corner.
-          There is a note here
+          There is a note here (in the hat)
        There is a bottle sitting in the corner.
 
 > get hat
@@ -403,7 +403,7 @@ This is the entry hall.  To the south is the room that you are supposed to
 enter from this hall. That must be, I suppose, why they call it an entry
 hall.  The south door is closed.
        There is a scarlet vase on a table here.
-          There is a red flower
+          There is a red flower (in the vase)
 
 > get flower
 [ Entry Hall                                           Score: 222  Moves: 53 ]

@@ -1,0 +1,289 @@
+# Zim Greenleaf's Laboratory (Melody Grandy) -- WON, 1821 of 1871 (the other 50 are the two monsters, scored only while alive in view).
+# Shrink with the vial, walk every floor tile (pin, hair), kill the spider, bureau in the dark (weed killer, fishhook),
+# table by the walking stick (wand, kill the Horriblis, berry), bookcase by fishhook (copper and silver keys, pole),
+# twig, pry the cabinet door (bag, music box, keys, casket and emerald, knife, silverware), bureau again with the wand
+# (iron key), palm (platinum key from the dull date), sow the berry, vine to the cabinet top, teak box, silver bird to
+# the round table, push the ruby, tell Zim about Veebris (answer n), give all to Zim. "y" lines = hide from Zim's footsteps.
+
+open vial
+w
+s
+s
+w
+n
+n
+n
+e
+n
+w
+n
+e
+n
+w
+ne
+w
+e
+w
+ne
+n
+get pin
+n
+w
+w
+s
+y
+s
+e
+s
+w
+s
+y
+s
+s
+s
+s
+s
+s
+s
+s
+s
+w
+w
+ne
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+sw
+s
+s
+s
+s
+s
+s
+get hair
+s
+s
+s
+sw
+n
+n
+n
+nw
+kill spider with pin
+u
+s
+n
+n
+s
+u
+s
+u
+s
+u
+n
+open box
+get weed killer
+n
+get fishhook
+s
+s
+e
+n
+d
+n
+d
+d
+e
+ne
+ne
+n
+n
+u
+u
+w
+s
+e
+s
+w
+s
+get wand
+e
+y
+e
+s
+w
+kill horriblis with weed killer
+get berry
+n
+n
+n
+ne
+d
+d
+e
+e
+u
+s
+s
+s
+throw fishhook
+y
+throw fishhook
+n
+n
+n
+throw fishhook
+s
+s
+s
+throw fishhook
+n
+get copper key
+n
+n
+throw fishhook
+s
+s
+s
+get silver key
+throw fishhook
+n
+get pole
+n
+n
+turn fishhook
+w
+w
+w
+w
+w
+nw
+w
+n
+n
+e
+get twig
+s
+e
+e
+pry door with pole
+drop pole
+n
+e
+u
+w
+w
+push twig
+push twig
+push twig
+push twig
+drop twig
+e
+get bag
+open bag
+put copper key in bag
+put silver key in bag
+get all
+e
+get all
+unlock casket with gold key
+open casket
+w
+w
+d
+e
+e
+open drawer
+get knife
+get silverware
+put silverware in bag
+d
+w
+e
+d
+w
+w
+d
+d
+e
+s
+get pole
+s
+s
+s
+s
+w
+se
+w
+s
+u
+u
+n
+u
+n
+s
+s
+get iron key
+put iron key in bag
+n
+d
+s
+d
+d
+s
+e
+sw
+s
+s
+u
+u
+u
+u
+pry date with knife
+get platinum key
+d
+d
+d
+d
+n
+n
+ne
+n
+n
+y
+n
+n
+nw
+u
+d
+n
+n
+nw
+w
+sow berry
+u
+s
+s
+n
+n
+u
+e
+e
+w
+unlock door with platinum key
+open door
+n
+e
+push amethyst
+w
+push ruby
+tell zim about veebris
+n
+give all to zim

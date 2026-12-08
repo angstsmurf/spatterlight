@@ -79,9 +79,9 @@ The wallet is made of red leather.  The initials A.G. are embossed in gold leaf 
 > open wallet
 [ Gutter                                                  Score: 0  Moves: 5 ]
 You open the wallet and have a look at what is inside.
-   news clipping
-   color photograph
-   foil wrapper
+   There is a yellowed news clipping.
+   There is color photograph of a pretty girl.
+   You find a silver foil wrapper.
 
 > x clipping
 [x -> examine]
@@ -173,7 +173,8 @@ The eyes follow you as you walk down the street.
 
 You are in an amphitheater.  You can hear the roar of a crowd in your ears. Animals snarl in their cages.  You smell stale sweat and blood.  There are exits to the south and east.
 
-There is a metal-studded club lying on the sand. A Roman gladiator armed with a sword is advancing towards you.
+   There is a metal-studded club lying on the sand.
+   A Roman gladiator armed with a sword is advancing towards you.
 
 > take club
 [ Gladiators' Stadium                                    Score: 0  Moves: 19 ]
@@ -216,7 +217,9 @@ Horrified at having taken a life, you drop the club.  The gladiator seems to hav
 You are in an amphitheater.  You can hear the roar of a crowd in your ears. Animals snarl in their cages.  You smell stale sweat and blood.  There are exits to the south and east.
 
    You notice a short-bladed sword.
-   You can see two Roman coins lying on the ground. There is a metal-studded club lying on the sand. You can see the dead body of a gladiator lying face down in the sand.
+   You can see two Roman coins lying on the ground.
+   There is a metal-studded club lying on the sand.
+   You can see the dead body of a gladiator lying face down in the sand.
 
 > x sword
 [x -> examine]
@@ -300,7 +303,8 @@ You are on the sidewalk outside some anonymous office building.  The stones are 
 [ Flophouse                                              Score: 0  Moves: 40 ]
 You are on the sidewalk outside a flophouse, a hostel for vagrants.  The sidewalk ends here, and the only way to walk seems to be to the north, back the way you came.
 
-There is a paper-wrapped parcel lying on the ground. You see a dirty old tramp who looks vaguely familiar.
+   There is a paper-wrapped parcel lying on the ground.
+   You see a dirty old tramp who looks vaguely familiar.
 
 > s
 
@@ -312,7 +316,8 @@ You can't go that way.
 
 You are on a rough track outside a monastery, but you don't see any way to enter the building.  The only way to go seems to be north, back the way you came.
 
-There is a wrapped parcel tied up with rope lying on the ground. There is a monk here.  You're sure you've seen him somewhere before.
+   There is a wrapped parcel tied up with rope lying on the ground.
+   There is a monk here.  You're sure you've seen him somewhere before.
 
 > untie parcel
 [ Monastery                                              Score: 0  Moves: 42 ]
@@ -379,14 +384,14 @@ You are in a forest glade.  It has been raining all night.  Water is dripping fr
 > open pouch
 [ Forest Glade                                           Score: 0  Moves: 52 ]
 You open the pouch and have a look at what is inside.
-   heresy censure
-   painted portrait
-   glass vial
+   You see a censure for heresy.
+   There is a small, painted portrait of a pretty girl.
+   You find a glass vial containing some noxious liquid.
 
 > open vial
 [ Forest Glade                                           Score: 0  Moves: 53 ]
 You open the vial and have a look at what is inside.
-   leaky bucket
+   Oddly enough, there's a wooden bucket here.
 
 > tie rope to bucket
 [ Forest Glade                                           Score: 0  Moves: 54 ]
@@ -564,7 +569,8 @@ You find yourself in a cemetery.  All you can see are headstones and holes in th
 [ Church                                                Score: 20  Moves: 80 ]
 You are inside a small, country church.  The only exit is to the west.
 
-The Church Registry provides a dated list of all the events in the parish. You find a priest who reminds you of someone you know.
+   The Church Registry provides a dated list of all the events in the parish.
+   You find a priest who reminds you of someone you know.
 
 > n
 [ Church                                                Score: 20  Moves: 81 ]
@@ -972,7 +978,8 @@ x
 [ A Battlefield                                       Score: 130  Moves: 136 ]
 You are in a field overlooking a large valley.  The field is surrounded by a thick forest.  Debris thrown up by hours of shelling litters the ground. There is very little breeze, and the blue sky is obscured by smoke that billows from someplace nearby.  The only sounds you can hear are the echoes of guns firing and shells exploding.
 
-There are a few large rocks in the area. A veteran soldier is working beside you.
+   There are a few large rocks in the area.
+   A veteran soldier is working beside you.
 
 > x rocks. x soldier.
 [x -> examine]
@@ -994,8 +1001,8 @@ You're wearing:
 > open knapsack.
 [ A Battlefield                                       Score: 130  Moves: 140 ]
 You open the knapsack and have a look at what is inside.
-   small shovel
-   shiny bullets
+   You see a small shovel here.
+   There are some bullets here.
 
 > load rifle.
 [ A Battlefield                                       Score: 130  Moves: 141 ]
@@ -1100,7 +1107,7 @@ You are in a desolate field.  The grey skies produce a steady drizzle.  A calm h
 [ A Desolate Field                                    Score: 140  Moves: 154 ]
 You're carrying:
    canvas knapsack
-      There are some bullets here.
+      There are some bullets here. (in the knapsack)
 You're wearing:
    confederate uniform
    broken watch
@@ -1243,7 +1250,7 @@ The troops let out a loud cheer as the colonel walks away with his entourage. Th
 >  open box
 [ Main Camp                                           Score: 140  Moves: 176 ]
 You jam the crowbar into the box and pry open the lid.
-   A length of strong rope is coiled here. (Inside wooden box)
+   A length of strong rope is coiled here.
 
 > take rope
 [ Main Camp                                           Score: 140  Moves: 177 ]
@@ -1262,7 +1269,6 @@ You are standing outside your tent, which lies to the south. There are tents all
 This storage tent contains various supplies.  You can exit to the west.
 
    A powder keg is stored here for safekeeping.
-      There's an old rag here. (Inside keg hole)
 
 >  light rag with torch
 [ Main Camp                                           Score: 140  Moves: 181 ]
@@ -1279,7 +1285,11 @@ You get up, shake your head, and wipe the dirt off your clothes.
 This is a makeshift main camp.  There is a large campfire in the center of the area, and empty crates that serve duty as seats.  There is a heavy wooden box lying near the fire.
 
    Your canvas knapsack is here.
-      There are some bullets here. There are some new clothes neatly folded in a pile. There is an old crowbar here. A length of strong rope is coiled here. There is a burning torch here.
+      There are some bullets here. (in the knapsack)
+      There are some new clothes neatly folded in a pile. (in the knapsack)
+   There is an old crowbar here.
+   A length of strong rope is coiled here.
+   There is a burning torch here.
 
 >  take all
 [ Main Camp                                           Score: 140  Moves: 182 ]
@@ -1331,8 +1341,8 @@ You take off your smelly old uniform and cast it away with distaste.
 You hear someone say, "Get the hell outta there, you goddam bum!"
 
 You open the knapsack and have a look at what is inside.
-   shiny bullets
-   new clothes
+   There are some bullets here.
+   There are some new clothes neatly folded in a pile.
 
 >  wear new clothes
 [ In a Boxcar                                         Score: 165  Moves: 191 ]
@@ -1888,7 +1898,8 @@ You can hear the sound of footsteps to the east.
 
 You are in the eastern cell block.  All the cells seem not to have been used for a long time, except perhaps the one to the south.  The open doors reveal empty cells.  To the north, there is an archway that looks as if it might lead into the castle proper. The cell block continues to the west.
 
-There is a ring of keys here. ( hanging on the wall ) A well-armed guard is about to notice you.
+   There is a ring of keys here. ( hanging on the wall )
+   A well-armed guard is about to notice you.
 
 > throw rock at guard
 [ East Cell Block                                     Score: 345  Moves: 289 ]
@@ -2644,7 +2655,7 @@ The voice fades as the the world takes shape and form again.
 [ Plain White Room                                    Score: 655  Moves: 449 ]
 You are in a plain, white room.  The walls have an opalescent quality, as if you could almost see through them.  An elaborate design is painted on the floor.  Rising from the center of the design is an odd post, decorated in a spiral pattern.  A circular table surrounds the post.
 
-There are some wooden matches here. ( in the box ) There is an earthenware jug here. ( in the box ) There is a piece of scented paper here. ( in the box ) There is a large mirror on the north wall.
+   There is a large mirror on the north wall.
 
 >  i
 [i -> inventory]
@@ -2677,10 +2688,9 @@ The drum is handmade, from a hollowed-out section of an oak tree.  It is covered
 [x -> examine]
 [ Plain White Room                                    Score: 655  Moves: 462 ]
 The box seems to be built into the altar.  It is open.
-Which contains:
-   There are some wooden matches here. ( in the box )
-   There is an earthenware jug here. ( in the box )
-   There is a piece of scented paper here. ( in the box )
+      There are some wooden matches here. (in the box)
+      There is an earthenware jug here. (in the box)
+      There is a piece of scented paper here. (in the box)
 
 The matches appear quite fresh.
 
@@ -2772,7 +2782,9 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
 
-There is a large mirror on the south wall. A small straw basket sits beside a shaggy pine tree. An elderly gentleman regards you with curiosity.
+   There is a large mirror on the south wall.
+   A small straw basket sits beside a shaggy pine tree.
+   An elderly gentleman regards you with curiosity.
 
 > take basket. x basket. open it. look in it.
 [ Clearing                                            Score: 720  Moves: 479 ]
@@ -2788,10 +2800,9 @@ Inside, you see the following:
 
 The basket is cunningly made, and painted in bright colors.
 It has a hinged wooden lid.
-Which contains:
-   large orange ( in the basket )
-   firm lemon ( in the basket )
-   plump banana ( in the basket )
+      There is a large orange here. (in the basket)
+      There is a firm lemon here. (in the basket)
+      There is a plump banana here. (in the basket)
 
 > x orange. x lemon. x banana.
 [x -> examine]
@@ -2854,7 +2865,8 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You step through the curtain into the courtyard of an expensive-looking villa.  Tall, sable columns march across the villa's facade, forming a shaded verandah.  In the courtyard's center is a black marble fountain.  An odd carving decorates the flagstones surrounding it.  Beyond the fountain lies a carefully tended formal garden containing a small cemetery.  A sleek, midnight-hued Maserati is parked nearby.  You notice that its gearshift lever is crowned with a small gold human skull.
 
-An elderly gentleman regards you with curiosity. A handsome fellow leans casually against the Maserati.
+   An elderly gentleman regards you with curiosity.
+   A handsome fellow leans casually against the Maserati.
 
 > x fellow. x carving. read writing
 [x -> examine]
@@ -2930,7 +2942,8 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
 
-You see a shiny weapon hidden beneath the bougainvillea. An elderly gentleman regards you with curiosity.
+   You see a shiny weapon hidden beneath the bougainvillea.
+   An elderly gentleman regards you with curiosity.
 
 >  take weapon. x weapon
 [ Clearing                                            Score: 730  Moves: 502 ]
@@ -2954,7 +2967,8 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You pass through the curtain into what appears to be a military command post. Maps and charts line the walls.  On a waist-high platform, tiny soldiers, tanks, jeeps, and field artillery seem to be frozen in a raging battle.  A securely locked cabinet contains small arms and ammunition.  Along one wall, an array of electronic equipment surrounds a television monitor.  A bold painting covers the floor.  The only exit is to the east.
 
-An elderly gentleman regards you with curiosity. A tall, stern-looking officer paces rapidly back and forth.
+   An elderly gentleman regards you with curiosity.
+   A tall, stern-looking officer paces rapidly back and forth.
 
 > x officer. x painting. read painting
 [x -> examine]
@@ -3065,7 +3079,8 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You pass through the curtain into an elegant boudoir.  The air is cool and refreshing, with a delicate floral scent.  Pale pink watered silk covers the walls.  In a velvet-draped niche, ivory-painted wrought-iron lilies entwine on an antique bedstead.  Its lacy coverlet is dotted with silken pillows. Along one wall, a mauve velvet loveseat beckons.  A dressing table laden with perfumes, jars, and silver implements stands opposite.  The glittering contents of a rosewood jewelry box spill onto the table, throwing dancing patterns of light onto a heavy mirror with a gilded frame.  A complex pattern is woven into the thick ivory carpet.
 
-An elderly gentleman regards you with curiosity. A bewitching beauty is here.
+   An elderly gentleman regards you with curiosity.
+   A bewitching beauty is here.
 
 > x beauty. x carpet. read carpet
 [x -> examine]
@@ -3130,7 +3145,8 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
 
-There is a silver dagger here, driven deep into a fallen pine tree. An elderly gentleman regards you with curiosity.
+   There is a silver dagger here, driven deep into a fallen pine tree.
+   An elderly gentleman regards you with curiosity.
 
 >  take dagger. x dagger. read dagger
 [ Clearing                                            Score: 760  Moves: 530 ]
@@ -3154,7 +3170,8 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
 
-You spy a tan muslin sack in the shade of a banana tree. An elderly gentleman regards you with curiosity.
+   You spy a tan muslin sack in the shade of a banana tree.
+   An elderly gentleman regards you with curiosity.
 
 > take sack. x sack. read sack
 [ Clearing                                            Score: 760  Moves: 536 ]
@@ -3171,8 +3188,7 @@ The sack is full, and weighs about five pounds.  It is tied closed with a length
 You untie and discard the twine.
 
 The muslin sack is open.
-Which contains:
-   corn meal ( in the sack )
+      You see white and gold grains of corn meal. (in the sack)
 
 > x corn. ask Legba about corn
 [x -> examine]
@@ -3187,7 +3203,8 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
 
-An elderly gentleman regards you with curiosity. A white hen sits on her nest and eyes you suspiciously.
+   An elderly gentleman regards you with curiosity.
+   A white hen sits on her nest and eyes you suspiciously.
 
 > x hen. x nest
 [x -> examine]
@@ -3208,8 +3225,7 @@ The white hen runs toward the corn meal and begins gobbling it up.  She seems to
 [x -> examine]
 [ Clearing                                            Score: 770  Moves: 548 ]
 The hen's nest is made of straw and twigs.  It's cozy and warm to the touch.
-Which contains:
-   There's a single egg here. ( in the nest )
+      There's a single egg here. (in the nest)
 
 You pick up the single egg.
 
@@ -3239,7 +3255,8 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You pass through the curtain into a thick grove of mapou trees.  Under the soaring branches, the grove has the stillness of a cathedral.  The deep green leaves throw dappled shadows on a sparkling pool.  The air is cool and fresh. Nearby, strange lines have been drawn in the moist soil.  You sense that this place is immensely old -- perhaps as old as time itself.
 
-An elderly gentleman regards you with curiosity. A man-thick serpent coils in the largest tree.
+   An elderly gentleman regards you with curiosity.
+   A man-thick serpent coils in the largest tree.
 
 > x serpent. x pool. x soil. read soil
 [x -> examine]
@@ -3308,7 +3325,8 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
 
-A conch shell lies half-buried in the sandy soil. An elderly gentleman regards you with curiosity.
+   A conch shell lies half-buried in the sandy soil.
+   An elderly gentleman regards you with curiosity.
 
 >  e
 [ Clearing                                            Score: 780  Moves: 560 ]
@@ -3316,7 +3334,8 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
 
-A conch shell lies half-buried in the sandy soil. An elderly gentleman regards you with curiosity.
+   A conch shell lies half-buried in the sandy soil.
+   An elderly gentleman regards you with curiosity.
 
 >  take shell. x shell.
 [ Clearing                                            Score: 780  Moves: 562 ]
@@ -3352,7 +3371,8 @@ Papa Legba walks beside you, swinging his walking stick.
 
 You pass through the curtain into what appears to be the captain's cabin on a square-rigged sailing ship.  The air has a salt-sea tang, and gulls cry in the distance.  The cabin's surfaces are immaculate, polished teak.  Ornate seashell carvings adorn a massive bunk bed.  A large desk littered with ocean charts and navigational instruments stands to one side.  In the exterior bulkhead, you see a brass-rimmed porthole.  There is a detailed drawing inscribed in the deck.  The only exit is to the west.
 
-An elderly gentleman regards you with curiosity. A vigorous-looking seaman is studying the charts on the desk.
+   An elderly gentleman regards you with curiosity.
+   A vigorous-looking seaman is studying the charts on the desk.
 
 >  x drawing. read it
 [x -> examine]
@@ -3419,7 +3439,8 @@ Papa Legba walks beside you, swinging his walking stick.
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
 
    The hen's nest is visible now.
-   An elderly gentleman regards you with curiosity. The white hen pecks contentedly at the corn meal.
+   An elderly gentleman regards you with curiosity.
+   The white hen pecks contentedly at the corn meal.
 
 Papa Legba walks beside you, swinging his walking stick.
 
@@ -3555,10 +3576,10 @@ You are on the sidewalk.  The road is to your west, and the sidewalk continues t
 You're carrying:
    washington post
    leather wallet
-      There is a yellowed news clipping.
-      There is color photograph of a pretty girl.
-      You find a silver foil wrapper.
-         There's a sticky, chewed piece of gum.
+      There is a yellowed news clipping. (in the wallet)
+      There is color photograph of a pretty girl. (in the wallet)
+      You find a silver foil wrapper. (in the wallet)
+         There's a sticky, chewed piece of gum. (in the wrapper)
    knotty string
    sharp switchblade
    two dollars
@@ -3668,7 +3689,7 @@ The agent at the other end promises to get to you as soon as he can.
 You pick up the tan briefcase.
 
 You open the briefcase and have a look at what is inside.
-   research papers
+   You find your research papers.
 
 > x papers. 
 [x -> examine]
@@ -3679,7 +3700,7 @@ He introduces himself as Terry Smith, and his partner as Arthur Wesson.
 
 You've been writing notes about Lend-Lease on these papers. You open the papers and have a look at what is inside.
 
-   beige folder
+   You see a folder that is not your own.
 
 > x folder.
 [x -> examine]
@@ -3692,7 +3713,7 @@ The second man is short, with piercing blue eyes and a shock of blond hair. Thom
 
 It is a pink-trimmed, beige folder with some writing on the cover. You open the folder and have a look at what is inside.
 
-   crucial documents
+   You discover some official-looking documents.
 
 > read folder.
 [ Living Room                                         Score: 890  Moves: 613 ]
@@ -3886,7 +3907,9 @@ Michel looks to be a bit of a thug.  Of medium build, he is dark-skinned and dar
 You are in Hilary's cozy living room.  Scatter rugs cover the wood floor, and pictures decorate the walls.  The furniture is very modern, steel and glass, although the sofa is leather.  There is a telephone on a small table in one corner.  The door to the south leads down to the street, and an open doorway to the west leads to Hilary's bedroom.  Hilary is here, her face a picture of love and concern.
 
    David Thomas stares at you keenly.
-   Charles Calthrop is taking in all the details of Hilary's apartment. Terry Smith, a hefty man in a gray topcoat, assesses the situation. Arthur Wesson, an athletic-looking man in a gray topcoat, surveys the scene.
+   Charles Calthrop is taking in all the details of Hilary's apartment.
+   Terry Smith, a hefty man in a gray topcoat, assesses the situation.
+   Arthur Wesson, an athletic-looking man in a gray topcoat, surveys the scene.
 
 >  give folder to david.
 [ Living Room                                        Score: 1001  Moves: 661 ]

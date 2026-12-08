@@ -1,0 +1,501 @@
+
+Loading game...
+
+     ******************************************************************
+     **                                                              **
+     **                    THE LADY IN GREEN                         **
+     **                                                              **
+     **                      By D. F. Stone                          **
+     **                                                              **
+     ******************************************************************
+
+     ******************************************************************
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+It has been a good week, but you are a long drive from home. Friday night at highly regarded 18th century hotel is a reward for exceeding your sales targets again. You know your expenses will cover a gourmet meal in the Michelin 3 star restaurant.
+
+Despite the meal to come you are looking forward to returning home to your family tomorrow, A weeks grass to cut, June's car to fix and your wife wants taking into town for a new coat. You just never see enough of them.  That new head office job in town might be worth considering after all.
+
+[Press any key...]
+
+[ Conservatory                                            Score: 0  Moves: 0 ]
+A sliding glass door from  the car park to the west leads gently into the verdant conservatory which doubles as the hotel reception. A charming desk, carved from the stump of an old gnarled oak, highlights the foyer entrance to the north. A shallow pond, fed from a gushing waterfall, reflects the many small lights strung between the ivy covered cast iron roof supports above.
+
+> w
+[ Car Park                                                Score: 0  Moves: 1 ]
+You are parked to the North of this gravel covered Car Park in front of an old stable building which appears to have been converted to Staff Accommodation.
+
+   The car park is edged by a border of summer flowers
+   Your car is parked here
+
+> examine flowers
+[ Car Park                                               Score: 15  Moves: 2 ]
+You see something metallic, partially hidden under the brown leaves of a Tulip. You clear away the foliage and discover a small brass disc.
+
+> get disc
+[ Car Park                                               Score: 15  Moves: 3 ]
+You pick up the small brass disc.
+
+> n
+[ In Car                                                 Score: 15  Moves: 4 ]
+You open the car door easily and realise that the £200 alarm system you installed is ineffective when the keys are left in the ignition. The Ford Sierra interior is tidy, and still has the new plasticky smell common among modern cars.
+
+   The keys rattle impatiently
+   Your eye is drawn to the decorative cover of an 'antique' map
+
+> get keys
+[ In Car                                                 Score: 15  Moves: 5 ]
+You pick up the car keys.
+
+> get map
+[ In Car                                                 Score: 15  Moves: 6 ]
+You pick up the antique map.
+
+> s
+[ Car Park                                               Score: 15  Moves: 7 ]
+You are parked to the North of this gravel covered Car Park in front of an old stable building which appears to have been converted to Staff Accommodation.
+
+   The car park is edged by a border of summer flowers
+   Your car is parked here
+
+> lock car
+[ Car Park                                               Score: 25  Moves: 8 ]
+    You lock the car securely and set the alarm.
+
+> e
+[ Conservatory                                           Score: 25  Moves: 9 ]
+A sliding glass door from  the car park to the west leads gently into the verdant conservatory which doubles as the hotel reception. A charming desk, carved from the stump of an old gnarled oak, highlights the foyer entrance to the north. A shallow pond, fed from a gushing waterfall, reflects the many small lights strung between the ivy covered cast iron roof supports above.
+
+> n
+[ FOYER                                                 Score: 25  Moves: 10 ]
+The rich Royal Blues of the ballroom to the north give way to a deep blushing crimson which enhances the broad sweep of the staircase to the upper floor. A large mirror sparkles with reflections from the Conservatory.
+
+> n
+[ BALLROOM                                              Score: 25  Moves: 11 ]
+The blue painted mouldings round the high arched ceiling are complemented by rich velvet drapes , creased with memories of bygone balls. Stirring waltzes , swirling skirts and fine summer evenings are all remembered here. A shaft of sunlight casts a golden orange glow over an Alcove to the west.
+
+> w
+[ Alcove                                                Score: 25  Moves: 12 ]
+Many a young girl enjoyed a first blushing kiss hidden here from adult reproach. A small potted plant sits beside the telephone which intrudes on the period atmosphere.
+
+Your eyes are drawn to a large painting which fills the North wall ahead of you.
+
+   Did you see something move?
+
+> n
+[ In Front of Painting                                  Score: 25  Moves: 13 ]
+You are so close to the painting you can see the detail of the brushstrokes. You feel you are being watched.
+
+   As you stare at the picture your eyes go briefly out of focus
+   You are sure something in the painting has moved!
+
+> hold hand
+[ Ladies Bedroom                                        Score: 55  Moves: 14 ]
+You are surprised by the soft warmth of the Lady's hand, you notice a delicate perfume as the orange glow of the sun begins to fade. Your eyes close and your heart beats a trifle faster.
+
+The whiff of perfume becomes stronger ,the room is much cooler and a bright streak of sunlight forces you to re-open your eyes.
+
+The delicate fabrics and soft sweet smells indicate that you are tresspassing in the bedroom of a Lady.  Light from the deep leaded Bay Window reveals a long green dress draped on the small, well upholstered bed which blocks a locked door to the north.
+
+Opposite the window you notice a china bowl standing on an oak sideboard. Beside the bowl a jug of cold water partially obscures the last inch of a well burned candle.
+
+   A nightdress is draped behind an open door to the south.
+
+> s
+[ Dressing Room                                         Score: 55  Moves: 15 ]
+A dressing table mirror reflects two candles and various feminine accessories. As you stand quietly you can hear a cat mewling in a small closed cupboard beside the exit to the west.
+
+   There is a slight draught from a badly fitting window.
+
+> w
+[ Landing                                               Score: 55  Moves: 16 ]
+You notice that the upper floor rooms are arranged in a horseshoe overlooking the large entrance area. A grand staircase leads down, while the balcony continues to the North. A large laundry basket obstructs the passage to the west.
+
+> n
+[ End of Balcony                                        Score: 55  Moves: 17 ]
+The Master bedroom lies to the east, ahead of you a small window is tightly shuttered.
+
+> e
+[ Master Bedroom                                        Score: 55  Moves: 18 ]
+  This Austerely decorated room is shaded by partially closed shutters.
+It is dominated by a large four poster bed. There is fusty smell
+suggesting a period of disuse. Two new candles stand on an otherwise
+empty sidetable.  You could enter the ladys bedroom to the south if you
+had the key.
+   A pair of soft leather Riding Breeches lies folded nearby
+
+> get breeches
+[ Master Bedroom                                        Score: 55  Moves: 19 ]
+You pick up the soft leather breeches.
+
+> w
+[ End of Balcony                                        Score: 55  Moves: 20 ]
+The Master bedroom lies to the east, ahead of you a small window is tightly shuttered.
+
+> s
+[ Landing                                               Score: 55  Moves: 21 ]
+You notice that the upper floor rooms are arranged in a horseshoe overlooking the large entrance area. A grand staircase leads down, while the balcony continues to the North. A large laundry basket obstructs the passage to the west.
+
+> d
+[ FOYER                                                 Score: 55  Moves: 22 ]
+The entrance hall glows in hues of deep crimson offset by gilt tracing on the elegant ceiling mouldings. There is a wooden conservatory to the south. You admire the carvings on the sturdy oak door to the East.
+
+> e
+[ LIVING ROOM                                           Score: 55  Moves: 23 ]
+A lit oil lamp in the centre of a lace covered table plays flickers of yellow light across a leather bound bible.  The room is richly furnished with several well upholstered armchairs.  A portrait above the fireplace shows a stern bearded man of about thirty, in army uniform.
+
+   A strikingly handsome woman waits in a well worn armchair
+
+> examine woman
+[ LIVING ROOM                                           Score: 65  Moves: 24 ]
+Suddenly the Lady turns towards you. "Thank heaven you came" she says, then bursts into tears.
+
+After wiping her eyes you learn that the Lady is called Sarah. You ask her about the portrait. "My husband, a few years ago now...(her voice goes very faint).... commanding his regiment in France".
+
+There is a short pause "You must help me find Richard, my son, he is only 13, and he never returned from town yesterday" . She pauses, gets up slowly, and looks at you imploringly.  "Excuse me", and she picks up her Bible ,drops it in a panic, and rushes upstairs.
+
+> w
+[ FOYER                                                 Score: 65  Moves: 25 ]
+The entrance hall glows in hues of deep crimson offset by gilt tracing on the elegant ceiling mouldings. There is a wooden conservatory to the south. You admire the carvings on the sturdy oak door to the East.
+
+> s
+[ CONSERVATORY                                          Score: 65  Moves: 26 ]
+This wooden feature with many small windows and a wooden double door to the west, contains many butterflies flying freely around the plant displays.
+
+> w
+[ Courtyard                                             Score: 65  Moves: 27 ]
+The tree lined courtyard leads to a Stable block at the north end. Opposite the entrance to the wooden conservatory you can see a partially collapsed stone outbuilding. Ivy graces the low entrance from which you can hear the sound of a barking dog.
+
+> w
+[ OUTBUILDING                                           Score: 75  Moves: 28 ]
+Toby rushes towards you and noses in your hand, finding the small brass disc. He begins to lick you furiously. You realise that the tag belongs to him and you replace it on his collar.
+
+Few stones remain of the original roof, but they are sufficient to provide shelter for Toby who is watching quietly from a mossy corner.
+
+   There is a handful of silver coins beside an overturned stone
+   Toby licks your hand
+
+> get coins
+[ OUTBUILDING                                           Score: 75  Moves: 29 ]
+You pick up the silver coins.
+
+> e
+[ Courtyard                                             Score: 75  Moves: 30 ]
+The tree lined courtyard leads to a Stable block at the north end. Opposite the entrance to the wooden conservatory you can see a partially collapsed stone outbuilding. Ivy graces the low entrance from which you can hear the sound of a barking dog.
+
+> n
+[ STABLES                                               Score: 75  Moves: 31 ]
+A large grey horse is watching you distractedly.  The stables are warm with a thick layer of hay.  Several horse brasses line the walls.
+
+   There is a horse ignoring you
+
+> wear breeches
+[ STABLES                                               Score: 75  Moves: 32 ]
+You put on the breeches.
+
+> ride horse
+[ Overlooking docks                                    Score: 105  Moves: 33 ]
+As you take hold of the reins The Horse reacts to the familiar scent still lingering on the breeches and responds to your commands. You ride at a pleasant speed for several miles. As you rise over a gentle hill you see a small seaport nestled in a sheltered bay. Most of the shanty type houses are burning sulphourous coal and the unfamiliar acid smell catches in the back of your throat.
+
+You dismount, leaving the horse in a small field where it soon starts to graze.
+
+Looking down the hill you can see the tall masted warship preparing for departure. A steep cliff edge to the east is covered with nesting seabirds which swoop recklessly over the paths to the north and west, while calling raucously.
+
+   There is a horse ignoring you
+
+> n
+[ Cliff Path                                           Score: 105  Moves: 34 ]
+The steeply decending cliff path is edged by thick bramble and briar. You see two rabbits run close to the cliff slope where the fearless gulls have nested.  A well tended graveyard forms the bottom of the path, which leads into the church to the north, or northeast to the beach.
+
+> ne
+[ Beach                                                Score: 105  Moves: 35 ]
+The bright yellow sand on the upper half of the beach contrasts with seaweed covered rocks towards the tideline. Gulls swoop among the rockpools, left by the retreating tide. There is a small ledge on the cliff behind you.
+
+> u
+[ Ledge                                                Score: 105  Moves: 36 ]
+You are almost on a small ledge which does not appear to lead anywhere. Your head begins to swim as you recall your fear of unguarded heights.
+
+> u
+[ Foothold                                             Score: 105  Moves: 37 ]
+  You are clinging to a foothold on the edge of the cliff.
+   A dagger is just within your reach
+
+> get dagger
+[ Foothold                                             Score: 105  Moves: 38 ]
+You pick up the sharp dagger.
+
+> d
+[ Ledge                                                Score: 105  Moves: 39 ]
+You are almost on a small ledge which does not appear to lead anywhere. Your head begins to swim as you recall your fear of unguarded heights.
+
+> d
+[ Beach                                                Score: 105  Moves: 40 ]
+The bright yellow sand on the upper half of the beach contrasts with seaweed covered rocks towards the tideline. Gulls swoop among the rockpools, left by the retreating tide. There is a small ledge on the cliff behind you.
+
+> sw
+[ Cliff Path                                           Score: 105  Moves: 41 ]
+The steeply decending cliff path is edged by thick bramble and briar. You see two rabbits run close to the cliff slope where the fearless gulls have nested.  A well tended graveyard forms the bottom of the path, which leads into the church to the north, or northeast to the beach.
+
+> n
+[ CHURCHYARD                                           Score: 105  Moves: 42 ]
+The churchyard is unlike any you have ever seen. Rich marble gravestones contrast with simpler Sandstone memorials among well tended lawns embellished by sprays of wild flowers. The long shadow of the church tower draws your eye to the entrance of the church at the end of the pretty southwesterly path. You pause and feel at peace.
+
+> sw
+[ CHURCH                                               Score: 105  Moves: 43 ]
+  The medieval windows allow little daylight into this dark and holy place.
+Carvings adorn the wooden trusses which support the wide arched roof. You
+pause once more, reflecting on the task which awaits you.
+   An old leather Bible rests on a pew
+
+> get bible
+[ CHURCH                                               Score: 105  Moves: 44 ]
+You pick up the leather bible.
+
+> read bible
+[ CHURCH                                               Score: 115  Moves: 45 ]
+    The Bible falls open at Proverbs
+
+   ....A fool will believe anything, sensible people watch their step...
+
+> ne
+[ TOWN PATH                                            Score: 115  Moves: 46 ]
+As you start to leave the Church A young Curate enters from a side room. "I hope the Lords Word was helpfull to you" he says, taking the Bible from you. You explain your search for the young boy, and tell of his mothers fear for his safety.
+
+"Perhaps I can help you at least find the right road" the curate offers, hustling you into a side room and out of a side entrance.
+
+      "Take care, you are entering a dangerous world down there"
+
+This southerly path slopes gently towards the town from the side door of the church which, surprisingly, appears to be locked. You can hear the sounds of Carts bustling to and from the ships provisioning in the dockyard.
+
+> s
+[ TOWN                                                 Score: 135  Moves: 47 ]
+You are in a maze of narrow streets which all look alike. You pause and examine the map you are carrying and the town plan becomes clearer. North will return to the cliff path, south will take you to Boultings Yard. You do not need a map to recognise the Ale House beside you.
+
+> s
+[ BOULTINGS YARD                                       Score: 135  Moves: 48 ]
+A pair of wide wooden boards partially cover the cellar beneath the inn. A foul smell draws your attention to a half starved cat running down a narrow ginnel to the East. The gates to a small forge ahead of you are high and securely locked.
+
+You can see from your map that the eastward path will take you towards the docks.
+
+> e
+[ GINNEL                                               Score: 135  Moves: 49 ]
+This long and very narrow alleyway is replete with unsavoury odours. You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
+
+> ne
+[ RUTTED ROAD                                          Score: 135  Moves: 50 ]
+This well used track runs between a grain store to the South east and the Harbour which is more or less North East. There is however no traffic at present. The SW path is eerily dark.
+
+> se
+[ GRAIN STORE                                          Score: 135  Moves: 51 ]
+Mounds of grain almost fill this open yard. One corner is used to store the carts used to convey the grain to the dock. Although you know little about farming, the moulds and the smell convince you that the grain is not of the highest quality.
+
+   You see a small coil of rope
+
+> get rope
+[ GRAIN STORE                                          Score: 135  Moves: 52 ]
+You pick up the tarred rope.
+
+> nw
+[ RUTTED ROAD                                          Score: 135  Moves: 53 ]
+This well used track runs between a grain store to the South east and the Harbour which is more or less North East. There is however no traffic at present. The SW path is eerily dark.
+
+> sw
+[ RUTTED ROAD                                          Score: 135  Moves: 54 ]
+The already unpleasant atmosphere of the alley is not enhanced by the Vagrant who is blocking the passage in front of you. It is clear that he is not likely to let you pass unless you fund his appetite for Beer.
+
+This well used track runs between a grain store to the South east and the Harbour which is more or less North East. There is however no traffic at present. The SW path is eerily dark.
+
+> sw
+[ GINNEL                                               Score: 145  Moves: 55 ]
+In a surprising fit of generosity you give the silver coins to the old tramp.  Grudgingly he shuffles off towards the alehouse leaving only his smell behind.  Expecting some thanks you follow him a short distance and watch him enter the pub. You are dissapointed.
+
+This long and very narrow alleyway is replete with unsavoury odours. You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
+
+> w
+[ BOULTINGS YARD                                       Score: 145  Moves: 56 ]
+A pair of wide wooden boards partially cover the cellar beneath the inn. A foul smell draws your attention to a half starved cat running down a narrow ginnel to the East. The gates to a small forge ahead of you are high and securely locked.
+
+You can see from your map that the eastward path will take you towards the docks.
+
+> d
+[ CELLAR                                               Score: 145  Moves: 57 ]
+As your eyes adjust to the grey light admitted by glass bullions set in the Yard floor above you notice rats scurry away from an amber pool of beer spilled from a huge oak cask.
+
+The 'hoppy' smell, (quite unlike the aroma of any beer with which you are familiar), comes from the brewhouse to the north. There is a creaking sound from a pulley above.
+
+   You can see a large beer barrel
+
+> tie rope
+[ BOULTINGS YARD                                       Score: 155  Moves: 58 ]
+You tie the rope to the barrel and run it across the pulley wheel. Carefully you climb out of the cellar and take hold of the end of the rope. After regaining your breath you slowly lever the barrel out of the cellar, hoping that the creaking wheel does not attract attention.
+
+    You then untie the rope and close the doors to the cellar.
+
+A pair of wide wooden boards partially cover the cellar beneath the inn. A foul smell draws your attention to a half starved cat running down a narrow ginnel to the East. The gates to a small forge ahead of you are high and securely locked.
+
+  You can see from your map that the eastward path will take you towards
+the docks.
+   You can see a large beer barrel
+   You see a small coil of rope
+
+> push barrel
+[ GINNEL                                               Score: 155  Moves: 59 ]
+You manage to push the Barrel into the alley. You manouvre it, but find that it is too heavy for you to stand it upright.  After a few moments thought you rotate the barrel and remove the bung. Tears fill your eyes as the frothing liquid soaks into the ground.
+
+    Once empty the barrel is easily upended.
+
+  This long and very narrow alleyway is replete with unsavoury odours.
+You are relieved that light is visible both to the West and the North East
+because it is too dark to see the ground. The high walls magnify the
+shrieks and laughter coming from an open window on the first floor of
+the ale house.
+   You can see a large beer barrel
+
+> u
+[ BEDROOM                                              Score: 165  Moves: 60 ]
+Carefully climbing onto the barrel you stand and grab the end of the window ledge. With a momentous swing you raise yourself up to the ledge and promptly fall to the ground.
+
+Bruised, but undaunted, you make a second, less flamboyant, but more successful attempt.
+
+This room is not used for sleeping. A screen hides the activities on the bed but you the giggling sounds of the young girl suggest you are unlikely to be discovered.
+
+    A naval uniform lies carelessly on the ground.
+   A dress hangs by the window
+
+> get dress
+[ BEDROOM                                              Score: 165  Moves: 61 ]
+You pick up the pretty dress.
+
+> get uniform
+[ BEDROOM                                              Score: 165  Moves: 62 ]
+You pick up the naval uniform.
+
+> d
+[ GINNEL                                               Score: 165  Moves: 63 ]
+  This long and very narrow alleyway is replete with unsavoury odours.
+You are relieved that light is visible both to the West and the North East
+because it is too dark to see the ground. The high walls magnify the
+shrieks and laughter coming from an open window on the first floor of
+the ale house.
+   You can see a large beer barrel
+
+> remove breeches
+[ GINNEL                                               Score: 165  Moves: 64 ]
+You take off the breeches.
+
+> wear uniform
+[ GINNEL                                               Score: 165  Moves: 65 ]
+You put on the uniform.
+
+> ne
+[ RUTTED ROAD                                          Score: 165  Moves: 66 ]
+This well used track runs between a grain store to the South east and the Harbour which is more or less North East. There is however no traffic at present. The SW path is eerily dark.
+
+> ne
+[                                                      Score: 165  Moves: 67 ]
+A small wooden warship lies to the East. The ship is riding low in the water and looks ready to sail.  A burly and unfriendly looking sailor stands close to the gangplank, kicking the occasional rat into the sea.
+
+Further out you notice about a dozen ships. From what you know of the press gangs you assume that the fleet is capturing replacements for men lost in battle, or to the ravages of scurvy.
+
+> e
+[ WARSHIP                                              Score: 185  Moves: 68 ]
+Wearing the uniform of a naval officer you stroll past the guard who hurriedly stands to attention. You stumble nervously on the gangplank, then, recovering your poise, walk smartly onto the upper deck.
+
+The well scrubbed deck verifies the efficiency of British naval Discipline. You realise that the ship is only lightly armed , and guess that it probably is used for transport. Noises above alert you to activity in the rigging as the sails are prepared for sea. You hear groans coming from a hatch leading to the lower deck.
+
+> d
+[ LOWER DECK                                           Score: 185  Moves: 69 ]
+You retch violently as you are assaulted by the vile stench of a hundred prisoners chained to iron rings set in the outer hull. You are horrified at the dismal fate of these men, who, once ferried to the anchored fleet would be forced into naval service.
+
+   There is a young boy in the middle of the floor
+
+> cut rope
+[ DRIFTING BOAT                                        Score: 210  Moves: 70 ]
+Daggers are intended to be stuck up to the hilt into creatures, they are not designed for cutting through old bits of ships mooring rope.
+
+Not surprisingly you earn several blisters and a couple of cuts before you manage to cut Richard free. He stand slowly and runs off towards the upper deck. As you follow you call out his Mothers name. He stops suddenly and bursts into tears.
+
+You hear the guard on the Dock below and realise that escape with Richard will not be easy.
+
+You give him the Dress. He looks at you surprised, then as you point towards the guard he puts the Dress on. It is a tolerable fit, but a remarkably poor disguise which you do not expect will decieve anyone.
+
+   You take a deep breath and wait........
+
+Suddenly the moon passes behind a cloud, with Richard to your right you stroll carelessly past the Guard onto the dockside. Richard points out a small dingy moored behind the warship and you clamber aboard, unhooking the mooring rope.  The boat begins drifting slowly.
+
+The boat is drifting gently and going nowhere in particular. Richard suggests that when you are ready the current will enable him to paddle gently towards the East, which will get you clear of the bay.
+
+   Richard smiles at you, bravely
+
+> e
+[ Out to Sea                                           Score: 210  Moves: 71 ]
+Behind you lies the forbidding shape of the Warship.  The open sea threatens to the east while the welcoming shore beckons to the North. A stiff onshore breeze gently rocks the boat.
+
+> n
+[ Beach                                                Score: 210  Moves: 72 ]
+Battling against the prevailing current You eventually manage to manouvre the boat towards the shore.  You both run the last 100 yards up the beach ,allowing the boat to drift gently out to sea. You are very tired.
+
+The bright yellow sand on the upper half of the beach contrasts with seaweed covered rocks towards the tideline. Gulls swoop among the rockpools, left by the retreating tide. There is a small ledge on the cliff behind you.
+
+> sw
+[ Cliff Path                                           Score: 210  Moves: 73 ]
+The steeply decending cliff path is edged by thick bramble and briar. You see two rabbits run close to the cliff slope where the fearless gulls have nested.  A well tended graveyard forms the bottom of the path, which leads into the church to the north, or northeast to the beach.
+
+> s
+[ Overlooking docks                                    Score: 210  Moves: 74 ]
+Looking down the hill you can see the tall masted warship preparing for departure. A steep cliff edge to the east is covered with nesting seabirds which swoop recklessly over the paths to the north and west, while calling raucously.
+
+   There is a horse ignoring you
+
+> ride horse
+[ Bed                                                  Score: 210  Moves: 75 ]
+Partly as a result of your exhaustion you make several unsuccessful attempts to ride the horse.
+
+"Stay here" Richard shouts after easily mounting the beast, "I will get you some help".
+
+You fall asleep and have no recollection of the journey back to the house accompanied by the local Doctor, or of the medicines you recieved to revive your strength and fight your fever. In fact you have very few memories left at all.
+
+You are in a soft warm bed. Light streams in from the unshuttered windows and there is a pleasant smell of perfume.
+
+> stand
+[ Master Bedroom                                       Score: 210  Moves: 76 ]
+This Austerely decorated room is brightly lit by the sun streaming in through opened shutters. It is dominated by a large four poster bed which shows signs of recent use. There is fresh ,feminine smell. Two well burned candles stand next to a bunch of flowers on a lace covered sidetable. The door to the south is slightly open. You can hear the gentle sound of a Lady singing.
+
+> s
+[ White Space                                          Score: 250  Moves: 77 ]
+As you enter the most beautiful woman you have ever seen turns towards you and smiles.
+
+" Awake then ?" she asks, moving towards you, her long green dress trailing across the warm wooden floor. "I am so glad".
+
+Slowly, softly, you embrace and your mind clears. You have a wife and family to return to - but do you want to go? You break off the embrace with a start. Who is this lady and what form of witchcraft brought you here.
+
+Sarah looks at you and nods. "Of course you must go back". Gently she strokes your cheek and whispers goodbye. There are tears in her eyes as you watch her, slowly, disappear ....
+
+You are in a thick unreal fog.  Eddies in the vapour suggest that passage is possible both to the North and the South from where you hear a soft soft persuasive voice.
+
+       "I love you, come here, come back, stay with me".
+
+Then the mist clears and you think you briefly see a car parked in a hotel car park to the North.
+
+  Think carefully.  Whatever you decide the decision is final.
+
+> s
+[ BEDROOM                                              Score: 250  Moves: 77 ]
+You slowly walk away from your past, which is now no more than a faded memory.  A long passionate embrace celebrates your rebirth into a more romantic age.
+
+    In the corner of the room you see a newly finished portrait
+
+                     "THE LADY IN GREEN"
+
+Your score is 250 (out of 250 possible). You have visited 42 locations (out of 49 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

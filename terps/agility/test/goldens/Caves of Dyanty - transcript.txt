@@ -68,7 +68,7 @@ You pick up the laser blaster.
 [ Storage room                                           Score: 20  Moves: 4 ]
 You have opened the cabinet.
 Inside, you see the following:
-   There is a small remote control here (Inside small cabinet)
+   There is a small remote control here
 
 > get remote
 [ Storage room                                           Score: 20  Moves: 5 ]
@@ -386,7 +386,7 @@ northwest walls of this room.
 [ Office                                               Score: 240  Moves: 57 ]
 You have opened the drawer.
 Inside, you see the following:
-   You notice a small magnet here (Inside desk drawer)
+   You notice a small magnet here
 
 > get magnet
 [ Office                                               Score: 240  Moves: 58 ]
@@ -783,12 +783,12 @@ You have entered a large room with passages leading every direction except
 north, where a large panel is mounted in the wall.  The ceiling lights are
 extremely bright in this room.
    There is a mysterious pedestal in the center of this room
-      There is a mysterious yellow cube here
-      The green cube is here
-      The red cube is here
-      A blue cube can be seen here
-      A black cube can be seen here
-      A small white cube can be seen here
+      There is a mysterious yellow cube here (in the pedestal)
+      The green cube is here (in the pedestal)
+      The red cube is here (in the pedestal)
+      A blue cube can be seen here (in the pedestal)
+      A black cube can be seen here (in the pedestal)
+      A small white cube can be seen here (in the pedestal)
    A secret doorway has been revealed to the north
 
 > n

@@ -38,7 +38,8 @@ The three hour train ride from London to Folkestone is exciting and wickedly fun
 
 You and Violet, however, have eyes only for each other, and it is only through the exercise of extreme will power that you keep from making complete spectacles of yourselves.  As the conductor announces your arrival into Folkestone you hurry back to your compartment to prepare to leave the train.
 
-There are headlines on all the newspapers The man named Nigel stares openly at Vita and Violet
+   There are headlines on all the newspapers
+   The man named Nigel stares openly at Vita and Violet
 
 > read newspaper
 [ Train Car                                               Score: 5  Moves: 1 ]
@@ -125,7 +126,8 @@ You push open the door just far enough to see the two men on the opposite side o
 [ Hallway                                               Score: 60  Moves: 16 ]
 As you continue down the hallway heading toward the staircase you adjust your tie and waistcoat and reach into your pocket for a cigar.  You imagine you will have to wait a bit in the pub for your food and want to be sure you seem the part of the young rogue.
 
-A white envelope lies on the floor of the hallway. A brass spittoon stands at the end of the hallway
+   A white envelope lies on the floor of the hallway.
+   A brass spittoon stands at the end of the hallway
 
 > x spittoon
 [x -> examine]
@@ -160,7 +162,8 @@ You step outside onto the terrace area.  Though it is dark you can hear the Chan
 
 Just as Ray disappears over the railing, the innkeeper's daughter enters the terrace with a tray of food.  She sees you kneeling over the dead body and drops the tray with a tremendous crash.  As soon as she can recover her senses she lets out a mighty scream.
 
-The bloody knife lies between Vita and the body *
+   The bloody knife lies between Vita and the body
+   *
 
 > get knife
 [ Terrace                                               Score: 85  Moves: 22 ]

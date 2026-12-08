@@ -1,0 +1,279 @@
+# Andkara: dress, take the bracelet, shelter from the acid rain under the bed.
+# Gather the Band, loot the temple, shop the city on exactly 210 coins.
+# Escape the fortress cell, free the Band, throw the bracelet at Galdrax, go home.
+
+
+up
+look under the bed
+remove nightwear
+wear clothing
+wear boots
+move sign
+get bracelet
+wear bracelet
+n
+crawl under the bed
+look
+look
+exit
+e
+e
+e
+remove boots
+e
+knock door
+enter
+wear boots
+kick door
+karalyn
+
+remove boots
+w
+wear boots
+w
+w
+w
+sw
+sw
+tell karalyn to sit
+sw
+ne
+
+ne
+e
+e
+s
+s
+e
+e
+ask alfar about mother
+n
+n
+n
+w
+w
+w
+w
+nw
+sw
+look
+tell christopher to attack
+tell woman about quest
+ne
+se
+ne
+n
+n
+n
+knock door
+look
+look
+s
+s
+s
+sw
+nw
+n
+ne
+tell karalyn to open
+tell yalda to enter
+look
+look
+look
+look
+sw
+s
+se
+ne
+n
+n
+n
+knock door
+pay guard
+
+
+
+nw
+nw
+w
+n
+buy dinner
+s
+e
+buy tools
+n
+n
+n
+se
+se
+s
+rent rooms
+n
+nw
+n
+w
+s
+s
+e
+s
+buy crossbow
+n
+n
+n
+n
+se
+e
+buy sword
+e
+n
+buy provisions
+e
+n
+e
+buy parkas
+n
+n
+buy kit
+sw
+nw
+buy slings
+n
+n
+n
+ne
+w
+e
+w
+e
+w
+e
+w
+e
+w
+e
+w
+e
+w
+e
+w
+move cot
+move block
+put rod in crack
+lift rod
+drop rod
+n
+w
+w
+u
+e
+e
+move chair
+u
+get torch
+d
+n
+open churn
+get dasher
+drop dasher
+get churn
+s
+e
+u
+w
+w
+n
+drop churn
+put torch in churn
+open door
+s
+move rug
+open grate
+e
+n
+get coat
+examine coat
+unscrew hook with key
+drop coat
+s
+s
+open drawer
+unlock box with key
+open box
+read strip
+n
+w
+w
+d
+e
+s
+set dial to 36
+set dial to 35
+set dial to 39
+set dial to 30
+set dial to 46
+open door
+n
+n
+open large crate
+open medium crate
+open small crate
+get rope
+tie rope to hook
+get small crate
+s
+w
+u
+e
+drop small crate
+w
+d
+e
+n
+get medium crate
+s
+w
+u
+e
+drop medium crate
+w
+d
+e
+n
+get large crate
+s
+w
+u
+e
+drop large crate
+w
+u
+e
+throw rope at window
+look
+ask yalda about weapons
+e
+d
+w
+n
+e
+look
+look
+look
+look
+remove bracelet
+throw bracelet at galdrax
+w
+s
+e
+d
+s
+s
+s
+s
+s
+s
+s
+s
+s
+enter bed
+

@@ -1261,13 +1261,25 @@ TELLHack:  /* This is used to restart the noun/prep/object scan
   if (lactor[0].info==D_END && lnoun[0].info!=D_END && 
       vnum==31 && prep==ext_code[wto] && !multinoun(lnoun))  
     {
+      int save_ip=ip;
+      int newverb;
       ip=op; /* Back up */
-      rfree(lactor);rfree(lobj);
-      lactor=lnoun;lnoun=NULL;
-      vp=ip;  /* Replace TELL with new verb */
-      vnum=id_verb(); /* May increment ip (ip points att last word in verb) */
-      goto TELLHack;  /* Go back up and reparse the sentence from
-			 the new start point. */
+      newverb=id_verb(); /* May increment ip (ip points at last word in verb) */
+      /* TELL <actor> TO <noun> stays as it is.  The classic parser
+	 (AGT 1.7 PARSE.PA4) knows nothing of actors: it wants a noun
+	 after the preposition, and Andkara supplies them, with nouns
+	 named SIT, ATTACK, OPEN and ENTER for its TELL ANY TO ...
+	 metacommands.  And there is nothing for an actor to do with a
+	 word that is not a verb. */
+      if (newverb==0 || (aver<=AGTCLASS && lobj[0].info!=D_END)) ip=save_ip;
+      else {
+	rfree(lactor);rfree(lobj);
+	lactor=lnoun;lnoun=NULL;
+	vp=op;  /* Replace TELL with new verb */
+	vnum=newverb;
+	goto TELLHack;  /* Go back up and reparse the sentence from
+			   the new start point. */
+      }
     }
 
   /* Convert TURN <noun> ON to TURN ON <noun> */

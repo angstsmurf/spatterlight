@@ -74,7 +74,7 @@ You don't see any posters here.
 You are in a dingy crawlspace between the walls of the house.  Nasty slime runs down the walls and puddles on the floor.  Cobwebs hamper your progress and your vision.  Through the gloom, you can make out a tiny, darkened exit to north and a slightly brighter exit to the south. Your need to piss is becoming overwhelming.
 
 > n
-[ Gross Room                                             Score: 0  Moves: 10 ]
+[ Gross Room                                             Score: 1  Moves: 10 ]
 It is dark. You can't see anything.
 
 > turn on flashlight

@@ -43,11 +43,11 @@ The light is now on.
 [ Office                                                  Score: 0  Moves: 3 ]
 You have opened the drawer.
 Inside, you see the following:
-   A new battery is here. (Inside top drawer)
+   A new battery is here.
    A can of WD40 is here. (  in top drawer )
    A pair of scissors is here. (  in top drawer )
-   A pair of old tweezers is here. (Inside top drawer)
-   An electrical extension is here. (Inside top drawer)
+   A pair of old tweezers is here.
+   An electrical extension is here.
 
 > get scissors
 [ Office                                                  Score: 0  Moves: 4 ]

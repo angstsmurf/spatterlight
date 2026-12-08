@@ -65,7 +65,7 @@ turn faucet
 look
 take brass key
 examine it
-exit tub
+exit
 east
 north
 east

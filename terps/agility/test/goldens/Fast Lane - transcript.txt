@@ -1,0 +1,1129 @@
+
+Loading game...
+
+                        ===========================    
+                                 FAST LANE             
+                        ===========================    
+
+                     An adventure game by R. Baribault
+                                 copyright
+                    October, 1989 (All rights reserved)
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You are in your bedroom after having woken from a deep sleep.  The sun is streaming in your window as you clear the fog from your head.  Suddenly you realize that today is Saturday.  Freedom! Its a perfect day for a drive in your shiny new sports car (a Corvette, of course).  You jump out of bed and after taking a quick shower, are back in your room and ready to hit the pavement.  Well, almost ready, the pavement might be a little tough on your bare feet....You think to yourself that it would be nice if you could make a little money with that car of yours (you currently have a minor cash-flow problem; in other words, you are broke!)
+
+[Press any key...]
+
+[ BEDROOM                                                 Score: 0  Moves: 0 ]
+You are in a bedroom of a house (your bedroom, to be exact, of your
+house). There is a bed here next to a dresser under a mirror. A closet
+is to the southeast. A hallway is to the east.
+   There is an unmade lumpy bed here.
+   There is a mirror here.
+   There is a dresser here.
+
+> se
+[ CLOSET                                                 Score: 10  Moves: 1 ]
+You are in a closet.  It is dark but you can make out the outline
+of your vast wardrobe. Your room is to the northwest
+   There is a classy leather driving jacket here.
+      There is a zippered pocket here. (in the jacket)
+   There is a pair of sneakers here.
+
+> wear shoes
+[ CLOSET                                                 Score: 10  Moves: 2 ]
+You put on the shoes.
+
+> wear jacket
+[ CLOSET                                                 Score: 10  Moves: 3 ]
+You put on the jacket.
+
+> nw
+[ BEDROOM                                                Score: 10  Moves: 4 ]
+You are in a bedroom of a house (your bedroom, to be exact, of your
+house). There is a bed here next to a dresser under a mirror. A closet
+is to the southeast. A hallway is to the east.
+   There is an unmade lumpy bed here.
+   There is a mirror here.
+   There is a dresser here.
+
+> open drawer
+[ BEDROOM                                                Score: 13  Moves: 5 ]
+You have opened the drawer.
+Inside, you see the following:
+   There is this months edition of Vette Magazine Here
+
+> get magazine
+[ BEDROOM                                                Score: 13  Moves: 6 ]
+You pick up the vette magazine.
+
+> read magazine
+[ BEDROOM                                                Score: 13  Moves: 7 ]
+The Table of Contents of the Vette Magazine has a few interesting articles listed. One catches your eye...it's a story about a nearby car show.
+
+> read article
+[ BEDROOM                                                Score: 18  Moves: 8 ]
+You read the story.  It tells about a car show open to the public.  The entry fee is $10.00.  The first prize is $10,000.00! The show is scheduled for today, and all entrants must register in person at...OH NO! That page is torn and the address is missing! But wait...a telephone number is listed to call for more information.  The number is 555-1278.
+
+> e
+[ HALLWAY                                                Score: 18  Moves: 9 ]
+You are in a hallway leading to the livingroom. Your bedroom is to the west. The livingroom is to the east. The kitchen is to the north. Even though the light is on, it is rather dim in here because the ceiling is made partially of dark wood and doesn't reflect the light very well.
+
+> look at ceiling
+[ HALLWAY                                               Score: 20  Moves: 10 ]
+As you look up, the stairs leading to the attic drop down suddenly. You are startled, but uninjured.
+
+> n
+[ KITCHEN                                               Score: 20  Moves: 11 ]
+You are in the kitchen. There are the usual things found in a kitchen.  There
+are things to eat here.
+   There is a kitchen counter here.
+   There is a refrigerator here.
+   There is a paper bag here. ( on the counter )
+
+> get bag
+[ KITCHEN                                               Score: 20  Moves: 12 ]
+You pick up the paper bag.
+
+> open bag
+[ KITCHEN                                               Score: 25  Moves: 13 ]
+
+OK
+
+> get apple
+[ KITCHEN                                               Score: 25  Moves: 14 ]
+You pick up the red apple.
+
+> read apple
+[ KITCHEN                                               Score: 30  Moves: 15 ]
+The writing on the apple says "PRODUCT OF CHILE"
+
+> open refrigerator
+[ KITCHEN                                               Score: 30  Moves: 16 ]
+You have opened the refrigerator.
+Inside, you see the following:
+   There is a drawer for fruits and vegetables here.
+
+> open drawer
+[ KITCHEN                                               Score: 30  Moves: 17 ]
+You have opened the drawer.
+Inside, you see the following:
+   There are wilted leaves here.
+
+> move leaves
+[ KITCHEN                                               Score: 33  Moves: 18 ]
+As you move aside the pile of wilted vegetable leaves, you see a can opener.  It may prove useful to you.
+
+> get opener
+[ KITCHEN                                               Score: 33  Moves: 19 ]
+You pick up the can opener.
+
+> s
+[ HALLWAY                                               Score: 33  Moves: 20 ]
+You are in a hallway leading to the livingroom. Your bedroom is to the west.
+The livingroom is to the east. The kitchen is to the north. Even though the
+light is on, it is rather dim in here because the ceiling is made partially
+of dark wood and doesn't reflect the light very well.
+   The attic stairs are here.
+
+> e
+[ LIVINGROOM                                            Score: 33  Moves: 21 ]
+You are in the livingroom of your house. A hallway is to the west. There is
+a stairway down.
+   There are some sloppy homework papers here.
+   There is a brown couch here.
+   There is an old pink telephone here.
+   Your mother is here and she looks MAD! What did you do?
+
+> get homework
+[ LIVINGROOM                                            Score: 33  Moves: 22 ]
+You pick up the (sloppy) homework.
+
+> look under couch
+[ LIVINGROOM                                            Score: 35  Moves: 23 ]
+There is a pen under the couch!
+
+> get pen
+[ LIVINGROOM                                            Score: 35  Moves: 24 ]
+You pick up the ballpoint pen.
+
+> finish homework
+You forgot to do question 8, 12 and 15; here they are.
+  WHAT IS THE ONLY MOON OF PLUTO?
+
+charon
+Great answer, go to question 12.
+ WHAT THE FIRST NAME OF TEDDY ROOSEVELT'S MOTHER?
+
+martha
+[ LIVINGROOM                                            Score: 35  Moves: 25 ]
+Super. To get question 15 type "GO ON"
+
+> go on
+
+ THE LAST NAME OF THE FIRST AMERICAN ASTRONAUT TO ORBIT THE EARTH?
+
+glenn
+[ LIVINGROOM                                            Score: 40  Moves: 26 ]
+Great, your mother looks pleased! She takes your now complete homework and your pen, and offers you a key!
+
+> get key
+[ LIVINGROOM                                            Score: 40  Moves: 27 ]
+You pick up the garage key.
+
+> d
+[ VESTIBULE                                             Score: 40  Moves: 28 ]
+You are in a vestibule leading to the garage. There is a stairway up. A door
+leading into the garage is to the west. The den is to the north.
+   The door to the garage is locked.
+
+> n
+[ DEN                                                   Score: 40  Moves: 29 ]
+You are in the den.  There are den furnishings here. There is a fireplace here.
+There is a big cat here. The vestibule lies to the south.
+   There is a fireplace here.
+   There is a huge cat here.
+
+> feed cat
+[ DEN                                                   Score: 45  Moves: 30 ]
+The cat takes the food you gave it and contently eats it in a corner!
+
+> s
+[ VESTIBULE                                             Score: 45  Moves: 31 ]
+You are in a vestibule leading to the garage. There is a stairway up. A door
+leading into the garage is to the west. The den is to the north.
+   The door to the garage is locked.
+
+> unlock door
+[ VESTIBULE                                             Score: 50  Moves: 32 ]
+The garage door is now unlocked and open. The key broke in the lock, but you don't need it anymore.
+
+> w
+[ GARAGE, EAST SIDE                                     Score: 50  Moves: 33 ]
+You are on the east side of your garage. A door to the first floor of your
+house lies to the east.  In the west side of your garage is
+space for another car.  To the south lies the driveway.  To get into the
+car that is parked here just type ENTER.  To get out of the car type EXIT.
+   The door to the vestibule is unlocked
+   There is a Yugo here.
+
+> look at yugo
+[ GARAGE, EAST SIDE                                     Score: 50  Moves: 34 ]
+The Yugo is a great little car (if you come from an Eastern Bloc country). By American standards, on a scale of from 1 to 10, its off the scale (on the bottom.)  In the unlikely event that your want to sit in the Yugo, just type ENTER.
+
+The Yugo's hood is not fully closed.
+
+> open hood
+[ GARAGE, EAST SIDE                                     Score: 52  Moves: 35 ]
+As you open the hood of the Yugo, you see two loose wires.  Maybe you should connect them.  It may fix the problem your father was having with the car.
+
+> look at wires
+[ GARAGE, EAST SIDE                                     Score: 52  Moves: 36 ]
+There is a loose wire on the engine.  Maybe if you connect it the engine will
+start!
+      Your wallet is here. You thought it was lost. (in the engine)
+
+> get wallet
+[ GARAGE, EAST SIDE                                     Score: 52  Moves: 37 ]
+You pick up the your wallet.
+
+> enter
+[ INSIDE OF YUGO                                        Score: 52  Moves: 38 ]
+Your are sitting inside your Yugo. To get out type EXIT.
+   The dashboard of your Yugo is here.
+      There is a handwritten note taped to the dashboard. (in the dashboard)
+      The glove compartment is on the dashboard. (in the dashboard)
+
+> read note
+[ INSIDE OF YUGO                                        Score: 52  Moves: 39 ]
+The note reads as follows:
+_________________________________________________
+|Keith:                                         |
+|                                               |
+|I think there is something wrong with the Yugo.|
+|I smelled gas when I parked it.                |
+|Now it won't start.                            |
+|I opened the hood and checked,                 |
+|but could not see anything.                    |
+|                                               |
+|                       DAD                     |
+|_______________________________________________|
+
+> open glove compartment
+[ INSIDE OF YUGO                                        Score: 54  Moves: 40 ]
+You have opened the compartment.
+Inside, you see the following:
+   There is a powerful flashlight here.
+   There are an old pair of gloves here.
+
+> get flashlight
+[ INSIDE OF YUGO                                        Score: 54  Moves: 41 ]
+You pick up the powerful flashlight.
+
+> get gloves
+[ INSIDE OF YUGO                                        Score: 54  Moves: 42 ]
+You pick up the old gloves.
+
+> exit
+[ GARAGE, EAST SIDE                                     Score: 54  Moves: 43 ]
+You are on the east side of your garage. A door to the first floor of your
+house lies to the east.  In the west side of your garage is
+space for another car.  To the south lies the driveway.  To get into the
+car that is parked here just type ENTER.  To get out of the car type EXIT.
+   The door to the vestibule is unlocked
+   The Yugo's engine is visible here.
+   There is a Yugo here.
+
+> e
+[ VESTIBULE                                             Score: 54  Moves: 44 ]
+You are in a vestibule leading to the garage. There is a stairway up. A door
+leading into the garage is to the west. The den is to the north.
+   The door to the garage is unlocked.
+
+> u
+[ LIVINGROOM                                            Score: 54  Moves: 45 ]
+You are in the livingroom of your house. A hallway is to the west. There is
+a stairway down.
+   There is a brown couch here.
+   There is an old pink telephone here.
+   Your mother is here and she looks pleased with you now!
+
+> w
+[ HALLWAY                                               Score: 54  Moves: 46 ]
+You are in a hallway leading to the livingroom. Your bedroom is to the west.
+The livingroom is to the east. The kitchen is to the north. Even though the
+light is on, it is rather dim in here because the ceiling is made partially
+of dark wood and doesn't reflect the light very well.
+   The attic stairs are here.
+
+> turn on flashlight
+[ HALLWAY                                               Score: 54  Moves: 47 ]
+The flashlight is now on.
+
+> u
+[ ATTIC                                                 Score: 54  Moves: 48 ]
+This is the attic of your house.  It is very dark. Stairs lead down to the floor below.
+
+> look
+[ ATTIC                                                 Score: 54  Moves: 49 ]
+Your flashlight illuminates the abundance of pink fiberglass insulation that keeps your house warm in the winter and cool in the summer. Looking around, you see nothing else.
+
+This is the attic of your house.  It is very dark. Stairs lead down to the
+floor below.
+   Pink fiberglass insulation is here.
+
+> move insulation
+[ ATTIC                                                 Score: 58  Moves: 50 ]
+As you move the pink insulation you see that two items were hidden under it: a birth certificate and an old map.
+
+> get map
+[ ATTIC                                                 Score: 58  Moves: 51 ]
+You pick up the road map.
+
+> get certificate
+[ ATTIC                                                 Score: 58  Moves: 52 ]
+You pick up the birth certificate.
+
+> d
+[ HALLWAY                                               Score: 58  Moves: 53 ]
+You are in a hallway leading to the livingroom. Your bedroom is to the west.
+The livingroom is to the east. The kitchen is to the north. Even though the
+light is on, it is rather dim in here because the ceiling is made partially
+of dark wood and doesn't reflect the light very well.
+   The attic stairs are here.
+
+> e
+[ LIVINGROOM                                            Score: 58  Moves: 54 ]
+You are in the livingroom of your house. A hallway is to the west. There is
+a stairway down.
+   There is a brown couch here.
+   There is an old pink telephone here.
+   Your mother is here and she looks pleased with you now!
+
+> d
+[ VESTIBULE                                             Score: 58  Moves: 55 ]
+You are in a vestibule leading to the garage. There is a stairway up. A door
+leading into the garage is to the west. The den is to the north.
+   The door to the garage is unlocked.
+
+> w
+[ GARAGE, EAST SIDE                                     Score: 58  Moves: 56 ]
+You are on the east side of your garage. A door to the first floor of your
+house lies to the east.  In the west side of your garage is
+space for another car.  To the south lies the driveway.  To get into the
+car that is parked here just type ENTER.  To get out of the car type EXIT.
+   The door to the vestibule is unlocked
+   The Yugo's engine is visible here.
+   There is a Yugo here.
+
+> s
+[ SOUTH SIDE OF HOUSE                                   Score: 58  Moves: 57 ]
+You are on the south side, outside your house. To the north is your garage. To the northwest is the side of your house.
+
+> nw
+[ SIDE OF HOUSE                                         Score: 58  Moves: 58 ]
+You are standing on the side of your house.  Everything is very peaceful here; it is a beautiful day. To the southeast is the front of the house and to the east is the back of the house.
+
+> e
+[ BACK OF HOUSE                                         Score: 58  Moves: 59 ]
+You are standing at the back of your house. It is very shady here. You
+rarely come to this side of the house. To the west is the side of the house.
+   Your sister is here!
+
+> talk to sister
+[ BACK OF HOUSE                                         Score: 58  Moves: 60 ]
+Your sister says "I want to play a game."
+
+> w
+[ SIDE OF HOUSE                                         Score: 58  Moves: 61 ]
+You are standing on the side of your house.  Everything is very peaceful here;
+it is a beautiful day. To the southeast is the front of the house and to the
+east is the back of the house.
+   Your sister is here!
+
+> look
+[ OLD ABANDONED CESSPOOL                                Score: 58  Moves: 62 ]
+OH NO! You have fallen into a hidden cesspool! You are dazed but not hurt.
+
+You are at the bottom of a deep abandoned cesspool. Above you see daylight.
+   A vicious troll is here!
+
+> give apple to troll
+[ OLD ABANDONED CESSPOOL                                Score: 63  Moves: 63 ]
+The troll grabs the apple and quickly consumes it. It's eyes roll upward and it falls to the ground.  You have killed the troll. It dissolves into a puddle of ooze that quickly is absorbed by the soil.
+
+> u
+[ SIDE OF HOUSE                                         Score: 63  Moves: 64 ]
+You are standing on the side of your house.  Everything is very peaceful here;
+it is a beautiful day. To the southeast is the front of the house and to the
+east is the back of the house.
+   Your sister is here!
+
+> give gum to sister
+[ SIDE OF HOUSE                                         Score: 68  Moves: 65 ]
+Your sister has what she wants and won't bother with you anymore.
+
+> se
+[ SOUTH SIDE OF HOUSE                                   Score: 68  Moves: 66 ]
+You are on the south side, outside your house. To the north is your garage. To the northwest is the side of your house.
+
+> n
+[ GARAGE, EAST SIDE                                     Score: 68  Moves: 67 ]
+You are on the east side of your garage. A door to the first floor of your
+house lies to the east.  In the west side of your garage is
+space for another car.  To the south lies the driveway.  To get into the
+car that is parked here just type ENTER.  To get out of the car type EXIT.
+   The door to the vestibule is unlocked
+   The Yugo's engine is visible here.
+   There is a Yugo here.
+
+> w
+[ GARAGE, WEST SIDE                                     Score: 68  Moves: 68 ]
+This is the west side of your garage.  To the east is the side of the garage
+where your father parks his Yugo.  To the south is the driveway leading to
+the street.  To get into the car parked here just type ENTER.  To get out of
+it just type EXIT.
+   Your Corvette is parked here.
+
+> enter
+[ INSIDE OF CORVETTE                                    Score: 68  Moves: 69 ]
+You are sitting in your Corvette.  To get out type EXIT.
+   You are sitting on a comfortable leather seat.
+   Your car has a nice stereo.
+   The dashboard of your Corvette is here.
+
+> look under seat
+[ INSIDE OF CORVETTE                                    Score: 71  Moves: 70 ]
+
+> get change
+[ INSIDE OF CORVETTE                                    Score: 71  Moves: 71 ]
+You pick up the pocket change.
+
+> open pocket
+[ INSIDE OF CORVETTE                                    Score: 71  Moves: 72 ]
+You have opened the pocket.
+Inside, you see the following:
+   corvette key
+
+> put key in ignition
+[ INSIDE OF CORVETTE                                    Score: 71  Moves: 73 ]
+OK, the Corvette key is in the ignition.
+
+> start car
+[ INSIDE OF CORVETTE                                    Score: 71  Moves: 74 ]
+The Corvette is now running.
+
+> turn on radio
+[ INSIDE OF CORVETTE                                    Score: 71  Moves: 75 ]
+The radio is now on.
+
+> push 3
+[ INSIDE OF CORVETTE                                    Score: 73  Moves: 76 ]
+An all-news station enlightens you as to the current news. You hear a warning about tainted Chilean fruit.
+
+> push 4
+[ INSIDE OF CORVETTE                                    Score: 76  Moves: 77 ]
+A commercial on one of your favorite channels tells you that the telephone number to call about the car show written about in Vette magazine has been changed to 555-9307. The commercial goes off and music fills the car
+
+> back car
+[ INSIDE OF CORVETTE                                    Score: 76  Moves: 78 ]
+You back the Corvette out of your garage into the street.
+
+> drive to garage
+[ INSIDE OF CORVETTE                                    Score: 79  Moves: 79 ]
+You are now at your local garage and gas station. An attendant is nearby.
+
+> turn off car
+[ INSIDE OF CORVETTE                                    Score: 79  Moves: 80 ]
+The Corvette is now off.
+
+> get key
+[ INSIDE OF CORVETTE                                    Score: 79  Moves: 81 ]
+You pick up the corvette key.
+
+> exit
+[ GARAGE AND GAS STATION                                Score: 79  Moves: 82 ]
+This is your local garage and gas station.  They sell gas here and they
+also fix cars. This place looks like a real dump.  You cringe at the thought
+of bringing your car here for ANY reason. To the south is a telephone booth.
+To the northeast is a dark alley.
+   Your Corvette is parked here.
+   There is a gas pump here.
+   There is a garage attendant here.
+
+> s
+[ TELEPHONE BOOTH                                       Score: 79  Moves: 83 ]
+You are inside a dirty telephone booth.  The smell in here is unbearable.
+The telephone appears to be intact. There is no telephone book here.
+To the north is the front of the garage.
+   There is a telephone here.
+
+> use phone
+You put a coin in the phone.
+
+The operator gets on the phone and says "number please".
+
+ TYPE THE LAST FOUR DIGITS OF THE NUMBER DESIRED (FOR EXAMPLE 5555).
+
+9307
+[ TELEPHONE BOOTH                                       Score: 82  Moves: 84 ]
+"This is a recording...the location of today's car show is:
+SOUTHSIDE RACETRACK."
+
+CLICK.
+
+> n
+[ GARAGE AND GAS STATION                                Score: 82  Moves: 85 ]
+This is your local garage and gas station.  They sell gas here and they
+also fix cars. This place looks like a real dump.  You cringe at the thought
+of bringing your car here for ANY reason. To the south is a telephone booth.
+To the northeast is a dark alley.
+   Your Corvette is parked here.
+   There is a gas pump here.
+   There is a garage attendant here.
+
+> ne
+[ DARK ALLEY                                            Score: 82  Moves: 86 ]
+On the side of the garage is a dark alley.  It makes you think of the stories you have read in the news about the high crime rate in this part of town. To the southwest is the front of the garage. To the west is a bathroom.
+
+> w
+[ DIRTY BATHROOM                                        Score: 82  Moves: 87 ]
+This place is the pits! You have never seen anything like it. The floors are
+covered with some sort of slimy substance.  The walls are green (they are
+painted white under the green). The wall seems to be alive with small
+disgusting insects! I wouldn't touch anything if I were you.
+The exit is to the east.
+   There is a greasy sink here.
+   There is an old Toilet here.
+
+> look in toilet
+[ DIRTY BATHROOM                                        Score: 84  Moves: 88 ]
+Through the murky liquid you see a ring!
+
+> wear gloves
+[ DIRTY BATHROOM                                        Score: 87  Moves: 89 ]
+You put on the gloves.
+
+> get ring
+[ DIRTY BATHROOM                                        Score: 92  Moves: 90 ]
+You take the ring and discard the useless gloves.
+
+> put ring in pocket
+[ DIRTY BATHROOM                                        Score: 92  Moves: 91 ]
+
+OK
+
+> e
+[ DARK ALLEY                                            Score: 92  Moves: 92 ]
+On the side of the garage is a dark alley.  It makes you think of the stories you have read in the news about the high crime rate in this part of town. To the southwest is the front of the garage. To the west is a bathroom.
+
+> sw
+[ GARAGE AND GAS STATION                                Score: 92  Moves: 93 ]
+This is your local garage and gas station.  They sell gas here and they
+also fix cars. This place looks like a real dump.  You cringe at the thought
+of bringing your car here for ANY reason. To the south is a telephone booth.
+To the northeast is a dark alley.
+   Your Corvette is parked here.
+   There is a gas pump here.
+   There is a garage attendant here.
+
+> enter
+[ INSIDE OF CORVETTE                                    Score: 92  Moves: 94 ]
+You are sitting in your Corvette.  To get out type EXIT.
+   You are sitting on a comfortable leather seat.
+   Your car has a nice stereo.
+   The dashboard of your Corvette is here.
+
+> open flashlight
+[ INSIDE OF CORVETTE                                    Score: 97  Moves: 95 ]
+You have opened the flashlight.
+Inside, you see the following:
+   two batteries
+   hundred dollars
+
+> get hundred
+[ INSIDE OF CORVETTE                                    Score: 97  Moves: 96 ]
+You pick up the hundred dollars.
+
+> buy superduper
+[ INSIDE OF CORVETTE                                    Score: 99  Moves: 97 ]
+
+OK
+
+The attendant takes your $100.00 and gives you your change. He puts in some SuperDuper. Your car seems transformed into something almost mystical. That's what I call good gas.
+
+> put key in ignition
+[ INSIDE OF CORVETTE                                    Score: 99  Moves: 98 ]
+OK, the Corvette key is in the ignition.
+
+> start car
+[ INSIDE OF CORVETTE                                    Score: 99  Moves: 99 ]
+The Corvette is now running.
+
+> drive to racetrack
+
+ WHICH RACETRACK DO YOU WANT TO DRIVE TO?
+
+southside
+[ INSIDE OF CORVETTE                                  Score: 104  Moves: 100 ]
+You've been stopped for speeding!
+
+There is a stern looking State Trooper standing outside your car. He tells you to exit your vehicle (you better listen to him!)
+
+> turn off car
+[ INSIDE OF CORVETTE                                  Score: 104  Moves: 101 ]
+The Corvette is now off.
+
+> get key
+[ INSIDE OF CORVETTE                                  Score: 104  Moves: 102 ]
+You pick up the corvette key.
+
+> exit
+[ SIDE OF THE ROAD                                    Score: 104  Moves: 103 ]
+You are standing on the side of your corvette after having been stopped for
+speeding by a State Trooper. He doesn't look too pleased and you don't look
+too happy. At this rate, you'll never get to the car show.
+   Your Corvette is parked here.
+   The State Trooper is standing here.
+
+> talk to trooper
+[ SIDE OF THE ROAD                                    Score: 104  Moves: 104 ]
+The Trooper says, "can I see your license please."
+
+> open wallet
+[ SIDE OF THE ROAD                                    Score: 104  Moves: 105 ]
+You have opened the wallet.
+Inside, you see the following:
+   driver's license
+   corvette registration
+   credit card
+
+> give license to trooper
+[ SIDE OF THE ROAD                                    Score: 104  Moves: 106 ]
+The Trooper says, "this picture doesn't look like you, do you have any other proof of age?"
+
+> give certificate to trooper
+[ SIDE OF THE ROAD                                    Score: 104  Moves: 107 ]
+The Trooper says, "Do you have any proof that you own this car?"
+
+> give registration to trooper
+[ JAIL CELL                                           Score: 107  Moves: 108 ]
+The Trooper says, "Something is not right here. Are you sure you never were in Topeka." Apparently the Trooper suspects you are a wanted criminal who murdered some people in Topeka.
+
+He grabs you and spins you around. As your face is pressed against the side of the car, you are searched and handcuffed! After a quick search,  your possessions are removed, and you are placed in the back of the police cruiser.
+
+After a short, bumpy ride, you are thrown in a cell with a VERY mean looking character named Bubba.
+
+You wonder how long it will be before you will get out of here!
+
+You have no idea where your car is right now!
+
+You are in a very dreary and bare jail cell.
+   There is a wooden bench here.
+   Bubba is your cellmate here! He is sitting on the wooden cell bench.
+
+> talk to bubba
+[ JAIL CELL                                           Score: 107  Moves: 109 ]
+Bubba says, "I think I'll rip your arms off and beat you with them!"
+
+> open pocket
+[ JAIL CELL                                           Score: 107  Moves: 110 ]
+You have opened the pocket.
+Inside, you see the following:
+   diamond ring
+
+> look at bubba
+[ JAIL CELL                                           Score: 107  Moves: 111 ]
+Bubba is 6 foot 9, 290 pounds, and VERY mean. You wonder who the poor cop was who put HIM in here! Bubba eyes you in a strange (and frightening) way.
+
+> look at bench
+[ JAIL CELL                                           Score: 107  Moves: 112 ]
+There is a wooden bench here.
+
+> wait
+[ JAIL CELL                                           Score: 107  Moves: 113 ]
+Suddenly, Bubba threatens to rip you from limb to limb unless you give him something to brighten his day, NOW!
+
+I really think you should find something for him...FAST!
+
+> give ring to bubba
+[ JAIL CELL                                           Score: 112  Moves: 114 ]
+Bubba has never seen a gem as fine as that in the ring you "donated" to him. His gratitude will probably keep him from killing you (at least for the next few hours.)
+
+As Bubba takes your "gift" he moves slightly on the cell bench. As he moves, you see a lever on the wall that had been hidden behind him.
+
+> pull lever
+[ JAIL CELL                                           Score: 112  Moves: 115 ]
+As you pull the lever on the wall, you hear an annoying buzzing sound blaring in a nearby room.  You hope that whomever is in that room does not have sensitive ears!  Bubba tells you that not every one of the four guards on duty tonight is the friendly type.
+
+The beautiful female guard says, "What seems to be the problem here? I'd really like to keep things on an even keel today."
+
+> talk to guard
+[ JAIL CELL                                           Score: 112  Moves: 116 ]
+As you speak to the guard, you can't help but admire her beauty. She listens to you intently and appears sympathetic. You don't know whether to trust her or not. She says, "Come on, lets go see the desk Sergeant. By the way, my name is Jill."  She unlocks the cell door and motions for you to open it. You nervously wonder whether you should listen to her (it seems very unusual to you for her to be asking YOU to open the door to the cell.) Maybe you should go back and sit on the bench.
+
+> open door
+[ DESK SERGEANT'S ROOM                                Score: 117  Moves: 117 ]
+As you open the cell door, the beautiful guard escorts you in to see the Desk Sergeant. You explain to the Sergeant that this is a case of mistaken identity. He looks at you as if he has heard this story before. The Sergeant says, "how would you suggest that we prove what you say, that you are not a wanted murderer from Topeka?"
+
+How, indeed!
+
+The Desk Sergeant's room is decorated in early civil service motif: grey metal
+desk, green painted walls, wanted posters, etc. The desk sergeant only seems
+interested in when his tour of duty ends.
+   There is a metal desk here.
+   A plain metal table is here.
+   There is a computerized device here.
+   There is a wanted poster here.
+   A panel is on the front of the device.
+   Jill, the beautiful jail guard is here.
+   The Desk Sergeant sits behind his desk.
+
+> open drawer
+[ DESK SERGEANT'S ROOM                                Score: 117  Moves: 118 ]
+You have opened the drawer.
+Inside, you see the following:
+   There are official cards in the metal table drawer.
+
+> get card
+[ DESK SERGEANT'S ROOM                                Score: 117  Moves: 119 ]
+You pick up the fingerprint card.
+
+> talk to sergeant
+[ DESK SERGEANT'S ROOM                                Score: 117  Moves: 120 ]
+The Desk Sergeant impatiently tells you that you better think of some way to prove that you are not the criminal in the wanted poster or he will throw you back in the cell with Bubba!
+
+"If you have any suggestions, tell us and we will give it a try," he says.
+
+> take print
+[ DESK SERGEANT'S ROOM                                Score: 122  Moves: 121 ]
+At your suggestion, Jill inks your fingers and proceeds to take your prints on the fingerprint card. When she is finished she hands the card to you and says, "now what?"
+
+> put card in machine
+[ DESK SERGEANT'S ROOM                                Score: 125  Moves: 122 ]
+You insert the inked fingerprint card in the appropriate part of the FAX machine.
+
+> press 1
+[ DESK SERGEANT'S ROOM                                Score: 125  Moves: 123 ]
+As you press the send button the computer indicates that it is transmitting a document to Albany.
+
+> press 2
+[ DESK SERGEANT'S ROOM                                Score: 127  Moves: 124 ]
+
+OK
+
+> look at poster
+[ DESK SERGEANT'S ROOM                                Score: 127  Moves: 125 ]
+The picture on the wanted poster looks just like you. No wonder these people think you are a wanted criminal. Under the picture is the name Spike Blackwell, along with a description supplied by the State Police that is a good match for yours. The poster ends by stating that Blackwell has a long criminal record and his prints are on file and can be verified on request.
+
+> look at device
+[ DESK SERGEANT'S ROOM                                Score: 127  Moves: 126 ]
+The device looks like some sort of FAX machine. That surprises you since you feel that this outfit has just entered the age of carbon paper and ballpoint pens! There is a panel on the front of the machine marked "1" and "2."
+
+> wait
+[ DESK SERGEANT'S ROOM                                Score: 129  Moves: 127 ]
+After a couple of minutes, a report comes over the FAX machine indicating that you are not apparently wanted for any crime!
+
+The Desk Sergeant tells you that based on the fingerprint check, he is willing to release you. But, since he is still a little suspicious, you will have to post bail (the bail will be returned to you next week if you still check out ok.  The bail is $50.00, payable by cash or credit card.
+
+Your belongings have been placed on the desk.
+
+The desk sergeant only seems interested in when his tour of duty ends.
+   There is a set of keys here
+   Your wallet is here. You thought it was lost.
+   There is a fifty dollar bill here.
+   There is a metal desk here.
+   A plain metal table is here.
+   There is a computerized device here.
+   There is a wanted poster here.
+   A panel is on the front of the device.
+   Jill, the beautiful jail guard is here.
+   The Desk Sergeant sits behind his desk.
+
+> get wallet
+[ DESK SERGEANT'S ROOM                                Score: 129  Moves: 128 ]
+You pick up the your wallet.
+
+> get key
+[ DESK SERGEANT'S ROOM                                Score: 129  Moves: 129 ]
+You pick up the corvette key.
+
+> get fifty
+[ DESK SERGEANT'S ROOM                                Score: 129  Moves: 130 ]
+You pick up the fifty dollars.
+
+> open wallet
+[ DESK SERGEANT'S ROOM                                Score: 129  Moves: 131 ]
+You have opened the wallet.
+Inside, you see the following:
+   driver's license
+   corvette registration
+   credit card
+
+> give credit card to sergeant
+[ THE PARKING LOT OF THE JAIL                         Score: 134  Moves: 132 ]
+The Desk Sergeant takes your credit card, runs it through the credit card machine,  and tells you that you are now free to leave!
+
+You and Jill exit the jail through the side door.
+
+The parking lot of the jail is full of vehicles. Your car is here!
+   Your Corvette is parked here.
+   Jill, the beautiful jail guard is here.
+
+> enter
+[ INSIDE OF CORVETTE                                  Score: 134  Moves: 133 ]
+You are sitting in your Corvette.  To get out type EXIT.
+   You are sitting on a comfortable leather seat.
+   Your car has a nice stereo.
+   The dashboard of your Corvette is here.
+   Jill, the beautiful jail guard is here.
+
+> put key in ignition
+[ INSIDE OF CORVETTE                                  Score: 134  Moves: 134 ]
+OK, the Corvette key is in the ignition.
+
+> start car
+[ INSIDE OF CORVETTE                                  Score: 134  Moves: 135 ]
+The Corvette is now running.
+
+> drive to racetrack
+
+ WHICH RACETRACK DO YOU WANT TO DRIVE TO?
+
+southside
+[ INSIDE OF CORVETTE                                  Score: 139  Moves: 136 ]
+Your car is now parked outside the Southside Racetrack.
+
+> turn off car
+[ INSIDE OF CORVETTE                                  Score: 139  Moves: 137 ]
+The Corvette is now off.
+
+> get key
+[ INSIDE OF CORVETTE                                  Score: 139  Moves: 138 ]
+You pick up the corvette key.
+
+> exit
+[ PARKING LOT OF THE RACETRACK                        Score: 139  Moves: 139 ]
+The parking lot of the racetrack is loaded with beautiful cars! Your car
+has a shot at the prize! Your Corvette is parked just outside the door
+into the racetrack office which is to your north.
+   Your Corvette is parked here.
+   Jill, the beautiful jail guard is here.
+
+> n
+[ ENTRY TABLE IN THE OFFICE                           Score: 139  Moves: 140 ]
+The racetrack office is a large, bare room with an table set up to register
+entrants for the car show.  To the south is the parking lot of the racetrack.
+To the North, behind the table, is a door marked "Private".  There is a exit
+to the east and one to the west.
+   A plain metal registration table is here.
+   The registration decal is here. ( on the table )
+   There is a show poster here ( on the wall )
+   There is a locked door here marked "Private" ( behind the table )
+   Jill, the beautiful jail guard is here.
+   The registration clerk sits at the registration table.
+
+> talk to clerk
+[ ENTRY TABLE IN THE OFFICE                           Score: 139  Moves: 141 ]
+The clerk says, "the registration fee is $10.00."
+
+> give fifty to clerk
+[ ENTRY TABLE IN THE OFFICE                           Score: 144  Moves: 142 ]
+The clerk takes your money and gives you your change.  She says, "take a registration decal and put it on your car. The judge will review it soon."
+
+> get decal
+[ ENTRY TABLE IN THE OFFICE                           Score: 144  Moves: 143 ]
+You pick up the registration decal.
+
+> s
+[ PARKING LOT OF THE RACETRACK                        Score: 144  Moves: 144 ]
+The parking lot of the racetrack is loaded with beautiful cars! Your car
+has a shot at the prize! Your Corvette is parked just outside the door
+into the racetrack office which is to your north.
+   Your Corvette is parked here.
+   Jill, the beautiful jail guard is here.
+
+> put decal on car
+[ PARKING LOT OF THE RACETRACK                        Score: 146  Moves: 145 ]
+You put the decal on the car.  All there is to do now is wait for the judge and hope for the best. Or is there something else you should do before the judging?
+
+> polish car
+[ PARKING LOT OF THE RACETRACK                        Score: 150  Moves: 146 ]
+As you inspect your car one last time you notice a smudge that would have certainly cost you the first place prize. You carefully buff the paint to a high luster.
+
+> wait
+[ PARKING LOT OF THE RACETRACK                        Score: 150  Moves: 147 ]
+Time passes...
+
+> wait
+[ PARKING LOT OF THE RACETRACK                        Score: 150  Moves: 148 ]
+Time passes...
+
+> wait
+[ PARKING LOT OF THE RACETRACK                        Score: 150  Moves: 149 ]
+The Car Show judge is finally here!  He walks over to your car and begins to carefully examine it.
+
+The judge, oblivious to all around him, mumbles. "Engine compartment looks good."
+
+> wait
+[ PARKING LOT OF THE RACETRACK                        Score: 150  Moves: 150 ]
+The judge, oblivious to all around him, mumbles. "Interior looks good."
+
+> wait
+[ PARKING LOT OF THE RACETRACK                        Score: 155  Moves: 151 ]
+The judge carefully inspects your car and tells you that you have been selected as one of the semi-finalists in the competition!  He directs you to see "Betty" for your final instructions.
+
+The judge is about to hand you a blue pass when, suddenly, a gust of wind blows his hat off and sends it bouncing down the parking field.  He follows it in hot pursuit.  You are momentarily blinded by a swirl of blowing dirt and papers which surround you in the wind.  Just as suddenly as it began, the wind quickly subsides and calm weather returns.
+
+You wonder if the now missing judge caught up to his hat!
+
+> look under car
+[ PARKING LOT OF THE RACETRACK                        Score: 160  Moves: 152 ]
+As you look under the car you notice a piece of blue paper deposited by the wind in the midst of other debris.
+
+> get pass
+[ PARKING LOT OF THE RACETRACK                        Score: 160  Moves: 153 ]
+You pick up the blue pass.
+
+> n
+[ ENTRY TABLE IN THE OFFICE                           Score: 160  Moves: 154 ]
+The racetrack office is a large, bare room with an table set up to register
+entrants for the car show.  To the south is the parking lot of the racetrack.
+To the North, behind the table, is a door marked "Private".  There is a exit
+to the east and one to the west.
+   A plain metal registration table is here.
+   There is a show poster here ( on the wall )
+   There is a locked door here marked "Private" ( behind the table )
+   Jill, the beautiful jail guard is here.
+   The registration clerk sits at the registration table.
+
+> give pass to clerk
+[ ENTRY TABLE IN THE OFFICE                           Score: 165  Moves: 155 ]
+The clerk smiles and says, "Why didn't you show me this before."  She validates your pass and tells you to give it to the first official you see.
+
+> e
+[ BLUE ROOM                                           Score: 167  Moves: 156 ]
+This is a room with its walls painted blue.  Many entrants are milling about
+here. There is an exit to the west and one to the north
+   There is a roll of soldering metal here.
+   Jill, the beautiful jail guard is here.
+
+> get metal
+[ BLUE ROOM                                           Score: 167  Moves: 157 ]
+You pick up the soldering metal.
+
+> n
+[ GREEN ROOM                                          Score: 168  Moves: 158 ]
+This is a room with its walls painted green.  Many entrants are milling about
+here.  There are exits to the east, north and south.
+   There is a circuit board here
+   Jill, the beautiful jail guard is here.
+
+> get board
+[ GREEN ROOM                                          Score: 168  Moves: 159 ]
+You pick up the circuit board.
+
+> e
+[ STORAGE ROOM                                        Score: 169  Moves: 160 ]
+This is a room obviously used to store racetrack supplies of all sorts.
+There is nothing here of any interest to you.
+Exits are to the east, north and south.
+   There is a tiny speaker here.
+   Jill, the beautiful jail guard is here.
+
+> get speaker
+[ STORAGE ROOM                                        Score: 169  Moves: 161 ]
+You pick up the tiny speaker.
+
+> n
+[ DESERTED OFFICE                                     Score: 170  Moves: 162 ]
+This is apparently an office that is currently not being used by anyone.
+You see exits to the east and to the south.
+   There is a nine volt battery here
+   Jill, the beautiful jail guard is here.
+
+> get battery
+[ DESERTED OFFICE                                     Score: 170  Moves: 163 ]
+You pick up the small battery.
+
+> put speaker in board
+[ DESERTED OFFICE                                     Score: 172  Moves: 164 ]
+You carefully plug the speaker into the board, but notice that it will not work unless it is soldered in place.
+
+> put battery in board
+[ DESERTED OFFICE                                     Score: 174  Moves: 165 ]
+
+OK
+
+> s
+[ STORAGE ROOM                                        Score: 174  Moves: 166 ]
+This is a room obviously used to store racetrack supplies of all sorts.
+There is nothing here of any interest to you.
+Exits are to the east, north and south.
+   Jill, the beautiful jail guard is here.
+
+> s
+[ TROPHY ROOM                                         Score: 174  Moves: 167 ]
+This is the room where they keep the prizes before they are awarded.
+Exits are to the east and to the north.
+   The First Place Trophy is here.
+   Jill, the beautiful jail guard is here.
+
+> e
+[ ENTRY TABLE IN THE OFFICE                           Score: 174  Moves: 168 ]
+The racetrack office is a large, bare room with an table set up to register
+entrants for the car show.  To the south is the parking lot of the racetrack.
+To the North, behind the table, is a door marked "Private".  There is a exit
+to the east and one to the west.
+   A plain metal registration table is here.
+   There is a show poster here ( on the wall )
+   There is a locked door here marked "Private" ( behind the table )
+   Jill, the beautiful jail guard is here.
+   The registration clerk sits at the registration table.
+
+> ask clerk for iron
+[ ENTRY TABLE IN THE OFFICE                           Score: 179  Moves: 169 ]
+The now friendly registration clerk cheerfully tells you "Of course you can borrow a soldering iron.  Return it to me when you are finished." She then hands you the requested tool.
+
+> solder board
+[ ENTRY TABLE IN THE OFFICE                           Score: 184  Moves: 170 ]
+You carefully melt the solder with the soldering iron and transform the batch of electronic parts into a functioning radio.  It is permanently tuned to the internal racetrack official transmitting band.
+
+You return the tool to the clerk and thank her for its use.
+
+> e
+[ BLUE ROOM                                           Score: 184  Moves: 171 ]
+This is a room with its walls painted blue.  Many entrants are milling about
+here. There is an exit to the west and one to the north
+   Jill, the beautiful jail guard is here.
+
+> n
+[ GREEN ROOM                                          Score: 184  Moves: 172 ]
+This is a room with its walls painted green.  Many entrants are milling about
+here.  There are exits to the east, north and south.
+   Jill, the beautiful jail guard is here.
+
+> n
+[ ORANGE ROOM                                         Score: 184  Moves: 173 ]
+This is a room with its walls painted orange.  Like many other rooms in this
+modern raceway, it serves some unknown purpose.  You notice that there are
+exits to the west and south.
+   Jill, the beautiful jail guard is here.
+   The official looks very official.
+
+> give pass to official
+[ ORANGE ROOM                                         Score: 186  Moves: 174 ]
+The official takes your pass and tells you to immediately go to the room overlooking the judging area and wait for him there.
+
+> w
+[ HALLWAY                                             Score: 186  Moves: 175 ]
+This is a deserted hallway between rooms.  You feel like a rat in a maze as
+you explore the many rooms of this vast racing complex.
+You see an exit to the east, west and to the north.
+   Jill, the beautiful jail guard is here.
+
+> n
+[ GLASS ENCLOSED ROOM                                 Score: 186  Moves: 176 ]
+You are amazed at the luxurious beauty of this room!  It is filled with
+expensive furnishings and it has beautiful floor to ceiling  windows
+overlooking the main judging area of the track.  As you look down through
+the glass, you notice that cars are being brought into the finalists
+area for judging.
+To the south is hallway.  There are exits to the southeast and southwest.
+   Jill, the beautiful jail guard is here.
+
+> wait
+[ GLASS ENCLOSED ROOM                                 Score: 186  Moves: 177 ]
+Time passes...
+
+> wait
+[ GLASS ENCLOSED ROOM                                 Score: 186  Moves: 178 ]
+Time passes...
+
+> wait
+[ FINAL JUDGING AREA                                  Score: 188  Moves: 179 ]
+The official who told you to wait here returns and, you follow him back to the registration desk area.  He takes a key and opens the door marked "Private" and brings you into the judging area you were observing from the fancy waiting room.  The official leaves you in the judging area.
+
+You are standing in a vast hall filled with beautiful cars and countless
+people.  This the judging area where the finals are held!  You can barely
+hear above the noise.
+   There is a telephone here.
+   Your Corvette is parked here.
+   Jill, the beautiful jail guard is here.
+   The Car Show judge is here.
+
+> talk to judge
+[ FINAL JUDGING AREA                                  Score: 188  Moves: 180 ]
+
+> give radio to judge
+[ FINAL JUDGING AREA                                  Score: 193  Moves: 181 ]
+The judge looks relieved to see HIS radio!  Apparently some sore loser took it and dismantled it.  Without the radio the judge would have been too preoccupied to judge your car.
+
+The judge says, "Thanks!  As Chief Judge of today's show, and by the power vested in me pursuant to the Bylaws of this noble establishment, I hereby grant to you the 'Coin of the Show.'"  He then hands you a quarter!
+
+As you stare at the coin, the judge concludes with, "I sure you have studied the Vette Magazine article and know what you must do next." You wonder whether you should tell him that the page in question must have been the same missing page that had the Racetrack address!  Great!  Now What!?
+
+> flip coin
+[ FINAL JUDGING AREA                                  Score: 200  Moves: 181 ]
+As you flip the coin, it comes up HEADS.
+
+The judge states that based upon the rules of the show, since you were the lucky finalist allowed to flip the "Car Show Coin of Fate" (a promotional gimmick of the show's primary sponsor), and since the coin flip came up heads, you have won:  the First Place Trophy, a check in the amount of $10,000.00, a trip for two to Europe, and a brand new Corvette ZR-1!
+
+Jill gives you a big kiss.
+
+The roar of the crowd makes you feel GREAT (the prizes helped a little too!)
+
+***** You have won! *****
+
+Your score is 200 (out of 200 possible). You have visited 36 locations (out of 39 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

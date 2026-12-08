@@ -1,0 +1,156 @@
+# What Personal Computer? -- WON 300/300 in 144 moves (limit 240).
+# Route: answer Gail's call, shoes, ceiling tile, hedge fiver, sardine key; bank leaflet -> fish
+# booklet; bet on horse 3, change from the beggar, ticket, sweets; swap the guard's bread for the
+# tile, off at stop 2; maze herring, drunk's screwdriver; dustbin -> tape, south+west pearls,
+# sardine tin; lager, pocket computer, towel; feed the programmer, disk, silver paper in the lock;
+# write the review in the taxi; Mavis's sou'wester through the gale.
+
+read letter
+get letter
+get release
+s
+get shoe
+s
+look under bed
+get left shoe
+wear left shoe
+wear right shoe
+n
+n
+answer telephone
+s
+e
+get key
+s
+get stepladder
+n
+n
+drop stepladder
+u
+pull tile
+pull tile
+pull tile
+u
+pull tile
+d
+s
+e
+examine hedge
+get fiver
+e
+e
+get sardine key
+w
+s
+s
+w
+get leaflet
+w
+give leaflet to cashier
+get pen
+exit
+s
+w
+w
+get slip
+write slip
+write 3
+give slip to clerk
+e
+e
+give money to beggar
+y
+s
+w
+buy ticket
+d
+d
+buy sweets
+1
+pull machine
+hit machine
+get packet
+s
+open packet
+open box
+get sandwich
+swap bread with tile
+put sandwich in box
+read map
+z
+z
+z
+z
+n
+n
+e
+e
+get herring
+e
+n
+e
+n
+sit
+talk to drunk
+y
+z
+z
+n
+n
+get dustbin
+e
+n
+n
+get tape
+s
+s
+drop dustbin
+s
+open compass
+get south pearl
+get west pearl
+n
+e
+s
+buy sardines
+n
+open tin
+read booklet
+n
+n
+press 3
+s
+e
+give release to receptionist
+z
+z
+z
+drink lager
+n
+look behind bowl
+get computer
+pull towel
+give sardine to programmer
+give peanut butter to programmer
+give bread to programmer
+give screwdriver to programmer
+give tape to programmer
+get disk
+s
+insert silver paper into lock
+e
+d
+e
+write review
+write review
+write review
+write review
+n
+u
+u
+u
+n
+get sou'wester
+wear sou'wester
+n
+

@@ -143,7 +143,8 @@ This place is really messed up.  All kinds of party things are scattered around,
 
 A message scrawled on the wall says something vague about choosing a nose before joining the party.
 
-There are party noses laying on the floor. There is a kitchen match here.
+   There are party noses laying on the floor.
+   There is a kitchen match here.
 
 > get match
 [ Party Cave                                            Score: 20  Moves: 14 ]
@@ -206,7 +207,11 @@ This area is at the end of a southwestern passageway from the main Ice Cave.
 
 Remnants of various kinds of food litter the floor.  They are all frozen, covered with ice, and indistinguishable.
 
-A plain door is in the western corner of the south wall. An ornate gate is in the southern corner of the west wall. There is a gold knob here, next to the ornate gate. There is a silver lever here, next to the ornate gate. There is a platinum handle here, next to the ornate gate.
+   A plain door is in the western corner of the south wall.
+   An ornate gate is in the southern corner of the west wall.
+   There is a gold knob here, next to the ornate gate.
+   There is a silver lever here, next to the ornate gate.
+   There is a platinum handle here, next to the ornate gate.
 
 > put latchkey in handle
 [ Refrigeration Area                                    Score: 20  Moves: 23 ]
@@ -376,16 +381,17 @@ This area is at the end of a southwestern passageway from the main Ice Cave.
 
 Remnants of various kinds of food litter the floor.  They are all frozen, covered with ice, and indistinguishable.
 
-An ornate gate is in the southern corner of the west wall. A plain door is in the western corner of the south wall.
+   An ornate gate is in the southern corner of the west wall.
+   A plain door is in the western corner of the south wall.
 
    There is a gold knob here, next to the ornate gate.
-      There is a silver passkey here.
+      There is a silver passkey here. (in the knob)
    There is a silver lever here, next to the ornate gate.
 
-      There is a platinum masterkey here.
+      There is a platinum masterkey here. (in the lever)
    There is a platinum handle here, next to the ornate gate.
 
-      There is a gold latchkey here.
+      There is a gold latchkey here. (in the handle)
 
 > open door
 [ Refrigeration Area                                    Score: 30  Moves: 52 ]
@@ -420,7 +426,9 @@ You are in a corridor that runs in an east-west direction.
 You are in a room in which everything is painted white.
 
    There is a white ball here.
-   There is a outlet on the wall. A sign is painted on the west wall. A keypad is mounted on the wall next to the sign.
+   There is a outlet on the wall.
+   A sign is painted on the west wall.
+   A keypad is mounted on the wall next to the sign.
 
 > type 360
 [ Corridor                                              Score: 60  Moves: 59 ]
@@ -435,7 +443,8 @@ To the west is a wall of perfectly cut blocks of stone laid in place without the
 Your attention is drawn to the middle stone in the wall.
 
    There is a caliper device here.
-   There is a torch here. (Providing light) There is an old icepick here.
+   There is a torch here. (Providing light)
+   There is an old icepick here.
 
    There is a flashlight here.
 
@@ -487,16 +496,17 @@ This area is at the end of a southwestern passageway from the main Ice Cave.
 
 Remnants of various kinds of food litter the floor.  They are all frozen, covered with ice, and indistinguishable.
 
-An ornate gate is in the southern corner of the west wall. A plain door is in the western corner of the south wall.
+   An ornate gate is in the southern corner of the west wall.
+   A plain door is in the western corner of the south wall.
 
    There is a gold knob here, next to the ornate gate.
-      There is a silver passkey here.
+      There is a silver passkey here. (in the knob)
    There is a silver lever here, next to the ornate gate.
 
-      There is a platinum masterkey here.
+      There is a platinum masterkey here. (in the lever)
    There is a platinum handle here, next to the ornate gate.
 
-      There is a gold latchkey here.
+      There is a gold latchkey here. (in the handle)
 
 > ne
 [ Ice Cave                                              Score: 60  Moves: 70 ]
@@ -562,16 +572,17 @@ This area is at the end of a southwestern passageway from the main Ice Cave.
 
 Remnants of various kinds of food litter the floor.  They are all frozen, covered with ice, and indistinguishable.
 
-An ornate gate is in the southern corner of the west wall. A plain door is in the western corner of the south wall.
+   An ornate gate is in the southern corner of the west wall.
+   A plain door is in the western corner of the south wall.
 
    There is a gold knob here, next to the ornate gate.
-      There is a silver passkey here.
+      There is a silver passkey here. (in the knob)
    There is a silver lever here, next to the ornate gate.
 
-      There is a platinum masterkey here.
+      There is a platinum masterkey here. (in the lever)
    There is a platinum handle here, next to the ornate gate.
 
-      There is a gold latchkey here.
+      There is a gold latchkey here. (in the handle)
 
 > s
 [ Stair Lobby                                           Score: 70  Moves: 82 ]
@@ -628,7 +639,8 @@ However, the batteries in the flashlight have thawed sufficiently and the light 
 This is a long hallway extending in a north-south direction.
 
    There is a gold key here.
-   There is a torch here. There is a flashlight here. (Providing light)
+   There is a torch here.
+   There is a flashlight here. (Providing light)
 
 > get flashlight
 [ Hallway                                               Score: 90  Moves: 91 ]
@@ -762,10 +774,12 @@ The mummy lumbers into the room and seeing that the vampire is about to go for y
 
 This is a foreboding, dank cellar deep in the ground under the theater. The dirt underfoot is damp, and a putrid, musty odor stings your nostrils. An overpowering sensation of rancor and horrid death causes you to shutter, raising goose-bumps all over your flesh.
 
-There is a flashlight here. (Providing light) There is a pointed wood stake here. There is a wood mallet here.
+   There is a flashlight here. (Providing light)
+   There is a pointed wood stake here.
+   There is a wood mallet here.
 
    An ancient wood coffin sits on the floor.
-      Some dank, foul-smelling earth is here ....
+      Some dank, foul-smelling earth is here .... (in the coffin)
 
 > get flashlight
 [ Damp Cellar                                         Score: 120  Moves: 117 ]
@@ -809,7 +823,8 @@ A hideously disfigured phantom materializes from the depths of the old organ, st
 
 This area was one used to provide eerie off-stage sound effects for selected performances.  Light enters the room from an opening to the north.  In the center of the room is the top of a spiral staircase which winds down into the darkness.
 
-There is a flashlight here. (Providing light) A massive old organ sits in a corner of the room.
+   There is a flashlight here. (Providing light)
+   A massive old organ sits in a corner of the room.
 
    A hideously disfigured phantom lurks within the room.
 

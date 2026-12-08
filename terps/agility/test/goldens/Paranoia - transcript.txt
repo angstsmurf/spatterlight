@@ -1,0 +1,207 @@
+
+Loading game...
+Warning: No nouns or creatures: unable to determine version. Assuming AGT Small
+
+                                  Paranoia
+
+                              by Sam Shirley.
+
+              Originally a non-computer solo adventure game in
+             issue No. 77 of "SpaceGamer/FantasyGamer" magazine
+
+                     Adapted for AGT by David Malmberg
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+Welcome to Paranoia!
+
+YOUR MISSION:
+  It is the era of 2467.  You are a Troubleshooter clone unit on a secret assignment on GDH7-beta.  You have specially selected to single handedly wipe out a den of traitorous Christmas activity.  Your mission is to go to Goods Distribution Hall 7-beta and assess any Christmas activity you find there.  You are to infiltrate these Christmas celebrants, locate their ringleader, an unknown master retailer, and bring him back for execution and trial.
+
+HOW TO PLAY:
+  Just press <RETURN> until you are asked to make a choice. Select '1' or '2' or whatever for your choice, then press <RETURN>. You may select 'S' at any time to get a display of your status. Always choose the least dangerous option.  Continue doing this until you win. At times you will use a skill or engage in combat and and will be informed of the outcome.  These sections will be self explanatory.
+
+HOW TO DIE:
+  As Philo-R-DMD you will die at times during the adventure. When this happens you will be given an new clone at a particular location. The new Philo-R will usually have to retrace some of the old Philo-R's path; hopefully he won't make the same mistake as his predecessor.
+
+HOW TO WIN:
+  Simply complete the mission before you expend all six clones. If you make it, congratulations, you win. If not, you lose and must try again.
+
+[Press any key...]
+
+[ Security Cells                                          Score: 0  Moves: 0 ]
+You wake up face down on the red and pink checked E-Z-Kleen linoleum floor. You recognise the pattern, it's the type preferred in the internal security briefing cells.  When you finally look around you, you see that you are alone in a large mission briefing room.
+
+  1 - Examine room
+
+> 1
+[ Security Cells                                        Score: 100  Moves: 1 ]
+In the centre of the room is a table and a single chair.  There is an Orange folder on the table top, but you can't make out the lettering on it.
+
+  1 - You sit down and read the folder
+  2 - You leave the room
+
+> 1
+[ Security Cells                                        Score: 100  Moves: 2 ]
+The printing on the folder says "Experimental Self Briefing."
+You open it and begin to read the following:
+Step 1: Compel the briefing subject to attend the briefing.
+        Note: See Experimental Briefing Sub Form Indigo-WY-2,
+        'Experimental Self Briefing Subject Acquisition Through The Use Of
+         Neurotoxin Room Foggers.'
+Step 2: Inform the briefing subject that the briefing has begun.
+        ATTENTION: THE BRIEFING HAS BEGUN.
+Step 3: Present the briefing material to the briefing subject.
+        GREETINGS TROUBLESHOOTER.
+        YOU HAVE BEEN SPECIALLY SELECTED TO SINGLEHANDEDLY
+        WIPE OUT A DEN OF TRAITOROUS CHRISTMAS ACTIVITY.  YOUR MISSION IS TO
+        GO TO GOODS DISTRIBUTION HALL 7-BETA AND ASSESS ANY CHRISTMAS ACTIVITY
+        YOU FIND THERE.  YOU ARE TO INFILTRATE THESE CHRISTMAS CELEBRANTS,
+        LOCATE THEIR RINGLEADER, AN UNKNOWN MASTER RETAILER, AND BRING HIM
+        BACK FOR EXECUTION AND TRIAL.  THANK YOU.  THE COMPUTER IS YOUR FRIEND.
+Step 4: Sign the briefing subject's briefing release form to indicate that
+        the briefing subject has completed the briefing.
+        ATTENTION: PLEASE SIGN YOUR BRIEFING RELEASE FORM.
+Step 5: Terminate the briefing
+        ATTENTION: THE BRIEFING IS TERMINATED.
+
+You walk to the door and hold your signed briefing release form up to the plexiglass window.  A guard scrutinises it for a moment and then slides back the megabolts holding the door shut.  You are now free to continue the mission.
+
+1 - You wish to ask The Computer for more information about Christmas 2 - You have decided to go directly to Goods Distribution Hall 7-beta
+
+> 2
+[ Tubecar Station                                       Score: 100  Moves: 3 ]
+You stroll briskly down the corridor, up a ladder, across an unrailed catwalk, under a perilously swinging blast door in urgent need of repair, and into tubecar grand central.  This is the bustling hub of Alpha Complex tubecar transportation.  Before you spreads a spaghetti maze of magnalift tube tracks and linear accelerators.  You bravely study the specially enhanced 3-D tube route map; you wouldn't be the first Troubleshooter to take a fast tube ride to nowhere.
+
+1 - You decide to ask The Computer about Christmas using a nearby terminal 2 - You think you have the route worked out, so you'll board a tube train
+
+> 2
+[ In Tubecar                                            Score: 100  Moves: 4 ]
+You neverously select a tubecar and step aboard. You just caught a purple line tubecar.
+
+You step into the shiny plasteel tubecar, wondering why the shape has always reminded you of bullets.  The car shoots forward the instant your feet touch the slippery gray floor, pinning you immobile against the back wall as the tubecar careens toward GDH7-beta.  Your only solace is the knowledge that it could be worse, much worse.
+
+Before too long the car comes to a stop.  You can see signs for GDH7-beta through the window.  With a little practice you discover that you can crawl to the door and pull open the latch.
+
+  1 - Continue with game
+
+> 1
+[ Goods Centre 7-beta                                   Score: 100  Moves: 5 ]
+You manage to pull yourself out of the tubecar and look around.  Before you is one of the most confusing things you have ever seen, a hallway that is simultaneously both red and green clearance.  If this is the result of Christmas then it's easy to see the evils inherent in its practice. You are in the heart of a large goods distribution centre.  You can see all about you evidence of traitorous secret society Christmas celebration; rubber faced robots whiz back and forth selling toys to holiday shoppers, simul-plast wreaths hang from every light fixture, while ahead in the shadows is a citizen wearing a huge red synthetic flower.
+
+  1 - Continue with game
+
+> 1
+[ Goods Centre 7-beta                                   Score: 100  Moves: 6 ]
+You are searching Goods Distribution Hall 7-beta.
+
+  1 - Continue with game
+
+> 1
+[ Goods Centre 7-beta                                   Score: 100  Moves: 7 ]
+You walk to the centre of the hall, ogling like an infrared fresh from the clone vats.  Towering before you is the most unearthly thing you have ever seen, a green multi armed mutant horror hulking 15 feet above your head. Its skeletal body is draped with hundreds of metallic strips (probably to negate the effects of some insidious mutant power), and the entire hideous creature is wrapped in a thousand blinking hazard lights.  It's times like this when you wish you'd had some training for this job.  Luckily the creature doesn't take notice of you but stands unmoving, as though waiting for a summons from its dark lord, the Master Retailer.
+
+WHAM, suddenly you are struck from behind.
+
+  1 - Continue with game
+
+> 1
+[ Goods Centre 7-beta                                   Score: 100  Moves: 8 ]
+Quickly you regain your balance, whirl and fire your laser into the Ultraviolet citizen behind you.  For a moment your heart leaps to your throat, then you realise that he is indeed dead and you will be the only one filing a report on this incident.  Besides, he was participating in this traitorous Christmas shopping, as is evident from the rain of shoddy toys falling all around you.
+
+Another valorous deed done in the service of The Computer!
+
+1 - You search the body, keeping an eye open for Internal Security 2 - You run away like the cowardly dog you are
+
+> 2
+[ Goods Centre 7-beta                                   Score: 100  Moves: 9 ]
+You are searching Goods Distribution Hall 7-beta.
+
+  1 - Continue with game
+
+> 1
+[ Near Goods Centre                                    Score: 100  Moves: 10 ]
+"Psst, hey citizen, come here.  Pssfft," you hear.  When you peer around you can see someone's dim outline in the shadows.  "I got some information on the Master Retailer.  It'll only cost you 30 psst credits."
+
+  1 - You pay the 30 credits for the info
+  2 - You would rather threaten him for the information 3 - You ignore him and walk away
+
+> 1
+[ Near Goods Centre                                    Score: 100  Moves: 11 ]
+You step into the shadows and offer the man a thirty credit bill.  "Just drop it on the floor," he says.  "So you're looking for the Master Retailer, pssfft? I've seen him, he's a fat man in a fuzzy red and white jump suit.  They say he's a high programmer with no respect for proper security.  If you want to find him then pssfft step behind me and go through the door."
+
+Behind the man is a reinforced plasteel blast door.  The centre of it has been buckled toward you in a manner you only saw once before when you were field testing the rocket assist plasma slingshot (you found it easily portable but prone to misfire).  Luckily it isn't buckled too far for you to make out the warning sign.  WARNING!! Don't open this door or the same thing will happen to you.  Opening this door is a capital offense.  Do not do it.  Not at all. This is not a joke.
+
+1 - You use your Precognition mutant power on opening the door 2 - You just go through the door anyway 3 - You decide it's too dangerous and walk away
+
+> 2
+[ By Blast Door                                        Score: 100  Moves: 12 ]
+You release the megabolts on the blast door, then strain against it with your awesome strength.  Slowly the door creaks open.  You bravely leap through the opening and smack your head into the barrel of a 300 mm 'ultra shock' class plasma cannon.  It's dark in the barrel now, but just before your head got stuck you can remember seeing a group of technicians anxiously watch you leap into the room.
+
+  1 - Continue with game
+
+> 1
+[ Near Cannon                                          Score: 100  Moves: 13 ]
+"Congratulations, troubleshooter, you have successfully found the lair of the Master Retailer and completed the Troubleshooter Training Course test mission," a muffled voice tells you through the barrel.  "Once we dislodge your head from the barrel of the 'Ultra Shock' plasma cannon you can begin with the training seminars, the first of which will concern the 100% accurate identification and elimination of unregistered mutants.  If you have any objections please voice them now."
+
+  1 - You appreciate his courtesy and voice an objection
+  2 - After your head is removed from the cannon, you register as a mutant
+  3 - After your head is removed from the cannon, you go to the unregistered
+      mutant identification and elimination seminar
+
+> 3
+[ Lecture Hall                                         Score: 100  Moves: 14 ]
+"Come with me please, Troubleshooter," says the Green clearance technician after he has dislodged your head from the cannon.  "You have been participating in the Troubleshooter Training Course since you got off the tube car in GDH7-beta," he explains as he leads you down a corridor.  "The entire Christmas assignment was a test mission to assess your current level of training.  You didn't do so well.  We're going to start at the beginning with the other student.  Ah, here we are, the mutant identification and elimination lecture."  He shows you into a vast lecture hall filled with empty seats. There is only one other student here, a Troubleshooter near the front row playing with his Action Troubleshooter(tm) figure.  "Find a seat and I will begin," says the instructor.
+
+  1 - Continue with game
+
+> 1
+[ Lecture Hall                                         Score: 100  Moves: 15 ]
+"I am Plato-B-PHI, head of mutant propaganda here at the training course. If you have any questions about mutants please come to me.  Today I will be talking about mutant detection.  Detecting mutants is very easy.  One simply watches for certain tell tale signs, such as the green scaly skin, the third arm growing from the forehead, or other similar disfigurements so common with their kind.  There are, however, a few rare specimens that show no outward sign of their treason.  This has been a significant problem, so our researchers have been working on a solution.  I would like a volunteer to test this device," he says, holding up a ray gun looking thing.  "It is a mutant detection ray. This little button detects for mutants, and this big button stuns them once they are discovered.  Who would like to volunteer for a test?"
+
+The Troubleshooter down the front squirms deeper into his chair.
+
+  1 - You volunteer for the test
+  2 - You duck behind a chair and hope the instructor doesn't notice you
+
+> 1
+[ Lecture Hall                                         Score: 100  Moves: 16 ]
+You bravely volunteer to test the mutant detection gun.  You stand up and walk down the steps to the podium, passing a very relieved Troubleshooter along the way.  When you reach the podium Plato-B-PHI hands you the mutant detection gun and says, "Here, aim the gun at that Troubleshooter and push the small button. If you see a purple light, stun him."  Grasping the opportunity to prove your worth to The Computer, you fire the mutant detection ray at the Troubleshooter. A brilliant purple nimbus instantly surrounds his body.  You slip your finger to the large stun button and he falls writhing to the floor.
+
+"Good shot," says the instructor as you hand him the mutant detection gun, "I'll see that you get a commendation for this.  It seems you have the hang of mutant detection and elimination.  You can go on to the secret society infiltration class.  I'll see that the little mutie gets packaged for tomorrow's mutant dissection class."
+
+  1 - Continue with game
+
+> 1
+[ In Hallway                                           Score: 100  Moves: 17 ]
+You stumble down the hallway of the Troubleshooter Training Course looking for your next class.  Up ahead you see one of the instructors waving to you.  When you get there he shakes your hand and says, "I am Jung-I-PSY.  Welcome to the secret society infiltration seminar.  I hope you ..."  You don't catch the rest of his greeting because you're paying too much attention to his handshake; it is the strangest thing that has ever been done to your hand, sort of how it would feel if you put a neuro whip in a high energy palm massage unit.
+
+It doesn't take you long to learn what he is up to; you feel him briefly shake your hand with the secret Illuminati handshake.
+
+1 - You respond with the proper Illuminati code phrase, "Ewige Blumenkraft" 2 - You ignore this secret society contact
+
+> 2
+[ In Classroom                                         Score: 100  Moves: 18 ]
+You sit through a long lecture on how to recognise and infiltrate secret societies, with an emphasis on mimicking secret handshakes.  The basic theory, which you realise to be sound from your Iluminati training, is that with the proper handshake you can pass unnoticed in any secret society gathering. What's more, the proper handshake will open doors faster than an 'ultra shock' plasma cannon.  You are certain that with the information you learn here you will easily be promoted to the next level of your Illuminati secret society. The lecture continues for three hours, during which you have the opportunity to practice many different handshakes.  Afterwards everyone is directed to attend the graduation ceremony.  Before you must go you have a little time to talk to The Computer about, you know, certain topics.
+
+1 - You go looking for a computer terminal 2 - You go to the graduation ceremony immediately
+
+> 2
+[ Auditorium                                           Score: 100  Moves: 18 ]
+You and 300 other excited graduates are marched  from the lecture hall and into a large auditorium for the graduation exercise.  The auditorium is extravagantly decorated in the colours of the graduating class.  Great red and green plasti-paper ribbons drape from the walls, while a huge sign reading "Congratulations class of GDH7-beta-203.44/A" hangs from the raised stage down front.  Once everyone finds a seat the ceremony begins.  Jung-I-PSY is the first to speak, "Congratulations students, you have successfully survived the Troubleshooter Training Course.  It always brings me great pride to address the graduating class, for I know, as I am sure you do too, that you are now qualified for the most perilous missions The Computer may select for you.  The thanks is not owed to us of the teaching staff, but to all of you, who have persevered and graduated.  Good luck and die trying."  Then the instructor begins reading the names of the students who one by one walk to the front of the auditorium and receive their diplomas.  Soon it is your turn, "Philo-R-DMD, graduating a master of mutant identification and secret society infiltration."  You walk up and receive your diploma from Plato-B-PHI, then return to your seat.  There is another speech after the diplomas are handed out, but it is cut short by by rapid fire laser bursts from the high spirited graduating class.  You are free to return to your barracks to wait, trained and fully qualified, for your next mission.  You also get that cherished promotion from the Illuminati secret society.
+
+In a week you receive a detailed Training Course bill totalling 1,523 credits.
+
+                                   THE END
+
+Your score is 100 (out of 100 possible). You have visited 19 locations (out of 55 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

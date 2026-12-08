@@ -539,7 +539,11 @@ rbool islit(void)
 rbool visible(int item)
 {
   assert(item>=0);
-  if (islit())
+  /* The classic runtimes never ask about light here: their Is_Visible
+     (AGT 1.7 SPCTOOLS.PA4) only wants the thing in the room, carried or
+     worn, so what lies in a dark room can be picked up by name.  Hiding
+     it came with the Master's Edition. */
+  if (islit() || aver<=AGTCLASS)
     return in_scope(item);
   else 
     return player_has(item);
@@ -818,6 +822,21 @@ static void rundesc(int i, descr_ptr dp[],const char *shortdesc, int msgid)
   else sysmsg(msgid,"$You$ see nothing unexpected.");
 } 
 
+/* The classic runtimes' List_Contents (AGT 1.7 DESCRIBE.PA4; checked
+   against RUN.EXE 1.35) differs from the Master's Edition one in three
+   ways: below the top level each entry ends in " (in the <noun>)" and
+   shows no position; what an INVISIBLE noun holds is not listed; and
+   EXAMINE lists a noun's contents a level down with no "Which contains:"
+   above them.  It also indents two spaces a level where we keep three:
+   the Glk front end tells a list from a paragraph by its indentation,
+   and descriptions indented three spaces are common.  The runtimes of
+   Cosmoserve and Shades of Gray (the 1992 and 1991 releases, tried in
+   DOSBox-X) list the same way.  The 1.8x runtimes are left as they
+   were, since neither their source nor a copy to try was at hand. */
+#define CLASSIC_LISTS (aver<=AGTCLASS \
+		       && !(aver>=AGT18 && aver<=AGT18MAX))
+
+
 void it_describe(int dobj)
 {
   if (troom(dobj)) 
@@ -837,8 +856,15 @@ void it_describe(int dobj)
   if (tnoun(dobj) && 
       (noun[dobj-first_noun].open || !noun[dobj-first_noun].closable) && 
       !it_appears_empty(dobj)) {
-    sysmsg(228,"Which contains:");
-    print_contents(dobj,1);
+    /* A noun with no description of its own was described by its short
+       one, which ends no line. */
+    if (curr_x>0) writeln("");
+    if (CLASSIC_LISTS)
+      print_contents(dobj,2);
+    else {
+      sysmsg(228,"Which contains:");
+      print_contents(dobj,1);
+    }
   }
 }
 
@@ -865,6 +891,9 @@ static char *build_position(word prep,word name)
 
 
 
+/* Set while show_contents() lists for a classic game */
+static rbool list_by_sdesc=0;
+
 static int print_obj(int obj,int ind_lev)
 /* Prints out s on a line of its own if obj isn't INVISIBLE */
 /* parent_descr is true if the parent has been described, false
@@ -883,6 +912,7 @@ static int print_obj(int obj,int ind_lev)
 
   s0=NULL;
   sdesc_flag=!player_has(obj); /* This should be tested. */
+  sdesc_flag=sdesc_flag||list_by_sdesc;
   sdesc_flag=sdesc_flag||(ind_lev>1);  /* It seems that AGT uses the
 					    sdesc for describing items
 					    contained in other items */
@@ -909,12 +939,18 @@ static int print_obj(int obj,int ind_lev)
   }
   else if (!invischeck(s)) {
     retval=1; /* We're actually going to print something */
+    list_line=1;
     for(i=0;i<ind_lev;i++) writestr("   ");
     raw_lineout(s,sdesc_flag,MSG_DESC,NULL);
         /* Do $word$ formatting if sdesc */
     /* Need to output container */
     parent=it_loc(obj);
-    if (tnoun(obj) && noun[obj-first_noun].pos_prep!=0
+    if (CLASSIC_LISTS && ind_lev>1) {
+      writestr(" (in the ");
+      writestr(dict[it_name(parent)]);
+      writestr(")");
+    }
+    else if (tnoun(obj) && noun[obj-first_noun].pos_prep!=0
 	/* AGT 1.7 Inventory (execsubs.pa4) never shows a position */
 	&& ((parent!=1 && parent!=1000) || aver>=AGTME10))
       {
@@ -929,8 +965,11 @@ static int print_obj(int obj,int ind_lev)
 	}
 	writestr(")");
       }
-    else if (parent>=first_noun && it_invisible(parent,sdesc_flag) 
+    else if (!CLASSIC_LISTS
+	     && parent>=first_noun && it_invisible(parent,sdesc_flag) 
 	     && (it_name(parent)!=0 || it_adj(parent)!=0) ) {
+      /* (The classic List_Contents has nothing of the kind: Cosmoserve's
+	 runtime lists the letter in the INVISIBLE drain with no note.) */
       /* If the parent object *isn't* invisible, we will already have
 	 printed it out */
       /* This also relies on sdesc_flag being the same for parent 
@@ -964,9 +1003,28 @@ int print_contents(int obj,int ind_lev)
   cnt=0;
 
   contloop(i,obj) {
-      if (print_obj(i,ind_lev)) cnt++;
-      if (it_open(i)) print_contents(i,ind_lev+1);
+      int shown=print_obj(i,ind_lev);
+      if (shown) cnt++;
+      if (it_open(i) && (shown || !CLASSIC_LISTS))
+	print_contents(i,ind_lev+1);
     }
+  return cnt;
+}
+
+
+/* The ShowContents action.  The classic List_Contents (AGT 1.7
+   DESCRIBE.PA4, which COMMAND.PA4 calls for it) always prints the short
+   description; only the inventory, which is separate code there, names
+   what the player holds.  So the contents of a carried container come
+   out as descriptions, as Shades of Gray's runtime shows them for OPEN
+   WALLET. */
+int show_contents(int obj)
+{
+  int cnt;
+
+  list_by_sdesc=CLASSIC_LISTS;
+  cnt=print_contents(obj,1);
+  list_by_sdesc=0;
   return cnt;
 }
 

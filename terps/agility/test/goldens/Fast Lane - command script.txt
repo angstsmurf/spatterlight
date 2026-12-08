@@ -1,0 +1,196 @@
+# Fast Lane -- WON, 200/200 (188 from the 44 PlusScore actions + jacket 5, shoes 5, wallet 2 held).
+# House: dress, magazine, ceiling, kitchen bag, homework quiz (charon / martha, then "go on" / glenn),
+# feed cat, garage key, Yugo (wallet, flashlight, gloves), attic map + certificate, troll and sister.
+# Corvette: radio 3 and 4, back out, garage: phone 9307, ring from the toilet, superduper gas.
+# Trooper -> jail (ring to Bubba, lever, Jill's door), fingerprint FAX, bail by credit card.
+# Racetrack: register, decal, polish, pass, build the radio, official, judge, flip the coin.
+
+
+se
+wear shoes
+wear jacket
+nw
+open drawer
+get magazine
+read magazine
+read article
+e
+look at ceiling
+n
+get bag
+open bag
+get apple
+read apple
+open refrigerator
+open drawer
+move leaves
+get opener
+s
+e
+get homework
+look under couch
+get pen
+finish homework
+charon
+martha
+go on
+glenn
+get key
+d
+n
+feed cat
+s
+unlock door
+w
+look at yugo
+open hood
+look at wires
+get wallet
+enter
+read note
+open glove compartment
+get flashlight
+get gloves
+exit
+e
+u
+w
+turn on flashlight
+u
+look
+move insulation
+get map
+get certificate
+d
+e
+d
+w
+s
+nw
+e
+talk to sister
+w
+look
+give apple to troll
+u
+give gum to sister
+se
+n
+w
+enter
+look under seat
+get change
+open pocket
+put key in ignition
+start car
+turn on radio
+push 3
+push 4
+back car
+drive to garage
+turn off car
+get key
+exit
+s
+use phone
+9307
+n
+ne
+w
+look in toilet
+wear gloves
+get ring
+put ring in pocket
+e
+sw
+enter
+open flashlight
+get hundred
+buy superduper
+put key in ignition
+start car
+drive to racetrack
+southside
+turn off car
+get key
+exit
+talk to trooper
+open wallet
+give license to trooper
+give certificate to trooper
+give registration to trooper
+talk to bubba
+open pocket
+look at bubba
+look at bench
+wait
+give ring to bubba
+pull lever
+talk to guard
+open door
+open drawer
+get card
+talk to sergeant
+take print
+put card in machine
+press 1
+press 2
+look at poster
+look at device
+wait
+get wallet
+get key
+get fifty
+open wallet
+give credit card to sergeant
+enter
+put key in ignition
+start car
+drive to racetrack
+southside
+turn off car
+get key
+exit
+n
+talk to clerk
+give fifty to clerk
+get decal
+s
+put decal on car
+polish car
+wait
+wait
+wait
+wait
+wait
+look under car
+get pass
+n
+give pass to clerk
+e
+get metal
+n
+get board
+e
+get speaker
+n
+get battery
+put speaker in board
+put battery in board
+s
+s
+e
+ask clerk for iron
+solder board
+e
+n
+n
+give pass to official
+w
+n
+wait
+wait
+wait
+talk to judge
+give radio to judge
+flip coin

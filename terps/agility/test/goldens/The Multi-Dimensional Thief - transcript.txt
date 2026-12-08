@@ -52,7 +52,7 @@ Storeroom
 I'm sure you're familiar with storerooms and what they're for, so I won't go
 into great detail (they're self-explanatory, really). The exit's to the north.
    There are a few rows of wooden shelving attached to the south wall.
-      There is a portable hole here.
+      There is a portable hole here. (in the shelves)
 
 > take hole
 [ Storeroom                                               Score: 0  Moves: 4 ]
@@ -756,7 +756,7 @@ the west, and a smaller exit marked "Storeroom" to the south.
    There is a long, green cloak here.
    There is a large sapphire here.
    There is a wooden pail here.
-      There is some water.
+      There is some water. (in the pail)
    There is a portable hole here.
 
 > take all
@@ -1096,15 +1096,15 @@ This is a flat place with no trees and only a few rocks, which is probably about
 The chest marked ∙H Sibbur∙ is now open. You'd better look inside to see
 what you've found.
 Inside, you see the following:
-   There is a golden amulet lying here. (Inside h h sibbur)
-   There is a pair of beautiful ruby slippers here. (Inside h h sibbur)
-   There is a lightsabre here. (Inside h h sibbur)
-   There is a long, green cloak here. (Inside h h sibbur)
-   There is a small coin here. (Inside h h sibbur)
-   There is a large emerald here. (Inside h h sibbur)
-   There is a small pot of purple goo here. (Inside h h sibbur)
-   There is a large sapphire here. (Inside h h sibbur)
-   There is a wooden pail here. (Inside h h sibbur)
+   There is a golden amulet lying here.
+   There is a pair of beautiful ruby slippers here.
+   There is a lightsabre here.
+   There is a long, green cloak here.
+   There is a small coin here.
+   There is a large emerald here.
+   There is a small pot of purple goo here.
+   There is a large sapphire here.
+   There is a wooden pail here.
 
 > take all from h sibbur
 [ A Clearing In Hell                                   Score: 33  Moves: 155 ]

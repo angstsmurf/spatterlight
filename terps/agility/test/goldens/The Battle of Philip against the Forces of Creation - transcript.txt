@@ -191,7 +191,8 @@ Putting your back into it, you start shovelling the earth away from the door. Af
 > n
 [ Guest Bathroom                                         Score: 0  Moves: 24 ]
 You are in the guest bathroom.
-   There is a toilet here. Tark is here, looking dazed and not quite herself.
+   There is a toilet here.
+   Tark is here, looking dazed and not quite herself.
 
 > flush toilet
 [ Guest Bathroom                                        Score: 10  Moves: 25 ]
@@ -294,7 +295,7 @@ You are about to do that when you are distracted by the appearance of a squad ca
 
 > get pouch
 [ Outside Castle                                        Score: 10  Moves: 37 ]
-You don't see any pouch here.
+What pouch?  There is no pouch here.
 
 > n
 [ Scree                                                 Score: 10  Moves: 38 ]
@@ -397,19 +398,18 @@ wearing chef hats.  No one living seems to be around at the moment.
 There are doors to the north, south, and east.
    A spice rack hangs from the wall.
    There is a dinner tray here.
-      There is a roasted human baby.
+      There is a roasted human baby. (in the tray)
    There is a silver tray here.
-      There is a piece of chocolate cheesecake.
+      There is a piece of chocolate cheesecake. (in the tray)
    Tark is here, looking dazed and not quite herself.
 
 > examine rack
 [ Kitchen                                               Score: 20  Moves: 52 ]
 The spice rack contains an impressive array of spices, including a number of
 exotic ones.  Among them, you find Jurbura, Muirapuma, and Skullcap.
-Which contains:
-   There is a packet of Jurbura here.
-   There is a packet of MuiraPuma here.
-   There is a packet of Skullcap here.
+      There is a packet of Jurbura here. (in the rack)
+      There is a packet of MuiraPuma here. (in the rack)
+      There is a packet of Skullcap here. (in the rack)
 
 > get jurbura
 [ Kitchen                                               Score: 20  Moves: 53 ]
@@ -442,12 +442,12 @@ except for the high shelf along one wall bearing several human skulls
 wearing chef hats.  No one living seems to be around at the moment.
 There are doors to the north, south, and east.
    A spice rack hangs from the wall.
-      There is a packet of MuiraPuma here.
-      There is a packet of Skullcap here.
+      There is a packet of MuiraPuma here. (in the rack)
+      There is a packet of Skullcap here. (in the rack)
    There is a dinner tray here.
-      There is a roasted human baby.
+      There is a roasted human baby. (in the tray)
    There is a silver tray here.
-      There is a piece of chocolate cheesecake.
+      There is a piece of chocolate cheesecake. (in the tray)
    Tark is here, looking dazed and not quite herself.
 
 > e
@@ -716,10 +716,10 @@ except for the high shelf along one wall bearing several human skulls
 wearing chef hats.  No one living seems to be around at the moment.
 There are doors to the north, south, and east.
    A spice rack hangs from the wall.
-      There is a packet of MuiraPuma here.
-      There is a packet of Skullcap here.
+      There is a packet of MuiraPuma here. (in the rack)
+      There is a packet of Skullcap here. (in the rack)
    There is a silver tray here.
-      There is a piece of chocolate cheesecake.
+      There is a piece of chocolate cheesecake. (in the tray)
    Tark is here, looking dazed and not quite herself.
 
 > get cheesecake
@@ -772,7 +772,7 @@ Tark tries to lever her off of you, and the demoness knocks Tark to the ground a
 [ Study                                                Score: 40  Moves: 106 ]
 Tark has been turning the globe.  "Oh, my.  How remarkable!"
 
-You don't see any key here.
+What key?  There is no key here.
 
 > e
 [                                                      Score: 40  Moves: 107 ]
@@ -854,8 +854,8 @@ except for the high shelf along one wall bearing several human skulls
 wearing chef hats.  No one living seems to be around at the moment.
 There are doors to the north, south, and east.
    A spice rack hangs from the wall.
-      There is a packet of MuiraPuma here.
-      There is a packet of Skullcap here.
+      There is a packet of MuiraPuma here. (in the rack)
+      There is a packet of Skullcap here. (in the rack)
    There is a piece of chocolate cheesecake.
    Tark is here, looking dazed and not quite herself.
 
@@ -977,7 +977,8 @@ south and east.
 Here you find what were once 35 healthy children.  Now their bodies are twisted and melted beyond comprehension.  It as though they were made of wax and had been left too near the stove.  Their bodies are just bags of pink flesh with soft, blunted protrusions where once were arms and legs.  They have no hair, no nails, no mouths, no ears.  Only their eyes remain untouched, and those are filled with silent tears.
 
 The only exit is to the north.
-   You can still see here by the light of Tark's spell. (Providing light) Tark is here, looking dazed and not quite herself.
+   You can still see here by the light of Tark's spell. (Providing light)
+   Tark is here, looking dazed and not quite herself.
 
 > put tears in vial
 [ Storage Room                                         Score: 40  Moves: 132 ]
@@ -1362,7 +1363,7 @@ and west.  Alternatively, you may enter the mud house.
    There is a shovel here, retired after the great, dead garden purge.
    There is a power drill here.
    There is a drinking glass here.
-      There is some holy water here.
+      There is some holy water here. (in the glass)
    There is a 6' extension cord here.
    There is a pistol here.
    There is a package of twinkies here.
@@ -1373,7 +1374,7 @@ and west.  Alternatively, you may enter the mud house.
    There is a pair of spectacles here.
    There is a black heart here.
    There is a perfume vial here.
-      There are tears of sadness here.
+      There are tears of sadness here. (in the vial)
    There is a packet of Jurbura here.
    There is a key here.
    Tark is here, looking dazed and not quite herself.
@@ -1410,7 +1411,7 @@ You're carrying:
    garden shovel
    power drill
    drinking glass
-      There is some holy water here.
+      There is some holy water here. (in the glass)
    extension cord
    hand pistol
    hostess twinkie
@@ -1419,7 +1420,7 @@ You're carrying:
    black heart
    cindy hair
    perfume vial
-      There are tears of sadness here.
+      There are tears of sadness here. (in the vial)
    some jurbura
    quartz key
 

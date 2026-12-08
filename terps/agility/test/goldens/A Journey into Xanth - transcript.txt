@@ -125,7 +125,7 @@ You pick up the walking staff.
 You have opened the cupboard.
 Inside, you see the following:
    A loaf of Rye Breadfruit is here. ( in the cupboard )
-   There is a scroll attached to the cupboard door. (Inside wooden cupboard)
+   There is a scroll attached to the cupboard door.
 
 > get bread
 [ Mim's Cabin                                             Score: 0  Moves: 3 ]
@@ -1553,14 +1553,7 @@ With a flash and a *pop* you arrive home.
 
 Everything looks just like the way you left it, and you almost feel sad that the danger and adventure seems to have come to an end.  As those thoughts cross your mind, the sword at your side stirs slightly in the unusual way that magical, semi-sentient swords often do when restless.
 
-The inside of your log cabin is a long and cylindrical hollow; the curved
-wood walls sport small tokens and keepsakes but nothing of any great value.
-A small card table made of a large 5 of diamonds and accompanied by a lone
-chair serves as a desk and dining table and a cupboard enchanted with a
-freshness spell is fastened to one wall with gluebark.
-The only exit from the cabin is through the front door to the east, this exit
-opens out into the village common.
-      There is a scroll attached to the cupboard door. (Inside wooden cupboard)
+The inside of your log cabin is a long and cylindrical hollow; the curved wood walls sport small tokens and keepsakes but nothing of any great value. A small card table made of a large 5 of diamonds and accompanied by a lone chair serves as a desk and dining table and a cupboard enchanted with a freshness spell is fastened to one wall with gluebark. The only exit from the cabin is through the front door to the east, this exit opens out into the village common.
 
 > e
 [ Mim's Cabin                                         Score: 126  Moves: 151 ]

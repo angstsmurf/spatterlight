@@ -71,7 +71,8 @@ This is a small room adjacent to the main hall of the chess club. There is a met
 The Martindale Chess Club
 This is the main playing hall. It smells like stale cigar smoke in here. The walls are disgusting and the floor is covered with a thin layer of dust and dirt. In one corner is a dusty cabinet with trophies from long-ago tournaments inside it. It seems awfully quiet around here...
 
-You see a crumpled-up piece of paper on the floor with writing on it. The janitor Johnnie is busy cleaning up a mess here.
+   You see a crumpled-up piece of paper on the floor with writing on it.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > n
 [ The Back Yard Outside                                            Score: 45 ]
@@ -79,7 +80,8 @@ You see a crumpled-up piece of paper on the floor with writing on it. The janito
 The Back Yard Outside
 The back yard outside of the chess club is nothing special. There are some old car parts strewn about and also a place where winos probably gather. There is a strange calm today, with leaves scattering to and fro on the ground...To the North, you can see some train tracks. Beyond the train tracks, you can just make out the train station in the distance. An eerie feeling comes over you, complete with goose bumps, as you discover...
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > s
 [ The Martindale Chess Club                                        Score: 45 ]
@@ -87,7 +89,9 @@ The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy clea
 The Martindale Chess Club
 This is the main playing hall. It smells like stale cigar smoke in here. The walls are disgusting and the floor is covered with a thin layer of dust and dirt. In one corner is a dusty cabinet with trophies from long-ago tournaments inside it. It seems awfully quiet around here...
 
-You see a crumpled-up piece of paper on the floor with writing on it. The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   You see a crumpled-up piece of paper on the floor with writing on it.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > s
 [ The Front Sidewalk                                               Score: 45 ]
@@ -95,7 +99,8 @@ You see a crumpled-up piece of paper on the floor with writing on it. The hoveri
 The Front Sidewalk
 The sidewalk is an ordinary sidewalk, which is located between the chess club, which is North, and the street. You hear loud music coming from the West. To the East and West is more sidewalk. To the South is an extremely busy street, with cars travelling at a high rate of speed in both directions.
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > e
 [ Sidewalk to the East                                             Score: 45 ]
@@ -103,7 +108,8 @@ The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy clea
 Sidewalk to the East
 The sidewalk is an ordinary sidewalk, which is located between the buildings and the street. To the South is an extremely busy street, with cars traveling at a high rate of speed in both directions. Maybe this would be a good time to talk to a companion, if someone is accompanying you as you walk...
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > talk to ghost
 
@@ -117,7 +123,8 @@ The Examination of Peter Patzer
 
 If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > talk to ghost
 
@@ -131,7 +138,8 @@ The Examination of Peter Patzer
 
 If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > talk to ghost
 
@@ -145,7 +153,8 @@ The Examination of Peter Patzer
 
 If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > talk to ghost
 
@@ -159,7 +168,8 @@ The Examination of Peter Patzer
 
 If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > talk to ghost
 
@@ -190,7 +200,10 @@ Frank and Horatio are arguing about who was better, Spielmann or Bogoljubov - yo
 
 Marco is drinking coffee and kibitzing one of the blitz games, as is usual. The basement is cool and poorly lit.
 
-There is a beautiful, medium-sized blue book here. The hovering ghost of Alekhine is by your side. Slimy Hustler Harry is, unfortunately, standing beside you. The janitor Johnnie is busy cleaning up a mess here.
+   There is a beautiful, medium-sized blue book here.
+   The hovering ghost of Alekhine is by your side.
+   Slimy Hustler Harry is, unfortunately, standing beside you.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > get book
 You pick up the blue book.
@@ -204,7 +217,8 @@ You kill Harry; he vanishes in a cloud of red smoke.
 The Small Lounge In Basement
 This is a small room where the players relax in between games. You could try talking to Alekhine again...
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > talk to ghost
 
@@ -218,7 +232,8 @@ The Examination of Peter Patzer
 
 If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > talk to ghost
 
@@ -232,7 +247,8 @@ The Examination of Peter Patzer
 
 If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > talk to ghost
 
@@ -246,7 +262,8 @@ The Examination of Peter Patzer
 
 If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > talk to ghost
 
@@ -260,7 +277,8 @@ The Examination of Peter Patzer
 
 If you continue talking to the Ghost of Alekhine, you will gain points and chess experience...
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > talk to ghost
 WHAT IS THE COLOR OF THE C3 (White's QB3) SQUARE, LIGHT OR DARK?
@@ -278,7 +296,8 @@ After you come back to your senses, you take a look around.
 The Funny Room
 What a strange place. White walls, and the only piece of furniture in the entire room is a mirror.
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > touch mirror
 [ The Engine Room                                                 Score: 140 ]
@@ -290,7 +309,8 @@ The Engine Room
 
 There is a plain table next to the soft chair which has a functioning computer on it. You notice that the computer is running a chess program called NARDOZ 5.3, by WeRuinedChess, Inc., the famous chess software company, on the screen.
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 > play nardoz
 [ The Endgame Room                                                Score: 215 ]
@@ -315,7 +335,8 @@ Your name is still Patzer (that will never change) but you have come a long way.
 
 Keep an eye out for Peter Patzer II - The Tournament 1001 Words Web Site: http://if.correspondencechess.com/
 
-The hovering ghost of Alekhine is by your side. The janitor Johnnie is busy cleaning up a mess here.
+   The hovering ghost of Alekhine is by your side.
+   The janitor Johnnie is busy cleaning up a mess here.
 
 Your score is 215 (out of 215 possible).
 

@@ -856,7 +856,7 @@ You are inside a particularly dense portion of the undergrowth. You would never 
 [ Inside the Shrubs                                   Score: 160  Moves: 153 ]
 You jump back as a door silently opens.  Lights begin to glow within the craft, but you can't see any details from here.
 
-> enter craft
+> enter
 [ Lifeboat                                            Score: 190  Moves: 154 ]
 You cautiously enter the small craft, through the double doors of the airlock, You turn quickly as the doors quietly close you in.
 
@@ -884,7 +884,7 @@ You are in an alien lifeboat.
    There is a Perma-Charge flashlight here.
    There is a PeaceMaker blaster here.
    There is an alien device here.
-      There is a powerful battery here.
+      There is a powerful battery here. (in the device)
    There is a large rock here.
    There is a length of rope here.
    There is a command panel here.
@@ -992,7 +992,7 @@ You are in a low, wide corridor that runs in an east-west direction.
 [ Airlock                                             Score: 220  Moves: 176 ]
 You see a large airlock, with a passage leading off to the west. The entrance to the landing craft is here.  The lighting is of a different hue than you are used to.  It's very quiet.
 
-> enter craft
+> enter
 [ Lifeboat                                            Score: 220  Moves: 177 ]
 You are in an alien lifeboat.
 
@@ -1216,7 +1216,8 @@ You are wandering around in an oozing swamp.  It's just like all the other oozin
 [ Swamp                                               Score: 220  Moves: 207 ]
 You are wandering around in an oozing swamp.  It's just like all the other oozing swamps you have been in, except there are some skinny trees here with a lot of shrubbery stuff at the top.  They aren't big enough for you to climb. There is an exit to the west.  You don't like it here.
 
-There is an alligator-looking thing here. Daar is here, gathering information. The alligator seems to be getting angrier.
+   There is an alligator-looking thing here.
+   Daar is here, gathering information. The alligator seems to be getting angrier.
 
 > yell
 [ Swamp                                               Score: 230  Moves: 208 ]
@@ -1290,7 +1291,10 @@ Daar gives Odie an apologetic grin.
 You are wandering around in an oozing swamp.  It's just like all the other oozing swamps you have been in.  There is quicksand off to the west, and you can see a way north and south.  You can see something sparkling off to the west.  You don't like it here.
 
    There is a large rock here.
-   There is a small piece of a branch here. There is a shovel-like device here. Daar is here, gathering information. Odie is here, patiently waiting for something exciting to happen.
+   There is a small piece of a branch here.
+   There is a shovel-like device here.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
 
 > get branch
 [ Swamp                                               Score: 255  Moves: 219 ]
@@ -1775,7 +1779,11 @@ Something in the vicinity of the door clicks, and the door itself flickers.
 [ Treasure Room                                       Score: 255  Moves: 281 ]
 You are in the Sacred Treasure Room.  There is a large altar in the north end of the room.  There is a door to the east.
 
-There is a Mystical Sword here (on the altar). There is a Sacred Altar here. Daar is here, gathering information. Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   There is a Mystical Sword here (on the altar).
+   There is a Sacred Altar here.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > get sword
 [ Treasure Room                                       Score: 255  Moves: 282 ]
@@ -2066,7 +2074,8 @@ You are in the Sacred Treasure Room.  There is a large altar in the north end of
 
    There is a Sacred Altar here.
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > e
 [ Treasure Room                                       Score: 265  Moves: 342 ]
@@ -2091,7 +2100,8 @@ OZ speaks, "Here is the riddle:"
 You are outside and to the west of a small cubicle, in a short hall.  There is a door to the west, and a doorway to the east.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > e
 [ Short Hall                                          Score: 290  Moves: 345 ]
@@ -2114,56 +2124,64 @@ You sigh, remembering the last time someone told you that.
 This room is perhaps three meters square, with a door to the south.  There is an open door to the west.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > s
 [ Cubicle                                             Score: 290  Moves: 348 ]
 This room is perhaps three meters square, with a door to the north.  There is an open door to the east.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > e
 [ Long Hallway                                        Score: 290  Moves: 349 ]
 This is a dim east-west hallway that extends for some distance to the east The hallway is circular in cross section, except for the floor (which is flat). You can't see to the end.  There is a doorway to the west.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > e
 [ Long Hallway                                        Score: 290  Moves: 350 ]
 You are in a long, dim hallway that extends to the east and the west.  In the distance to the west you can see a doorway.  To the east it is dim.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > e
 [ Dim Hallway                                         Score: 290  Moves: 351 ]
 You are in a long, dim hallway running to the east and the west.  To the east you can see a doorway in the gloom.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > e
 [ On the Stairs                                       Score: 290  Moves: 352 ]
 You are on the stairs.  They spiral both upward and downward from here.  There is a passage to the west.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > d
 [ On the Stairs                                       Score: 290  Moves: 353 ]
 You are on the stairs.  They spiral both upward and downward from here.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > d
 [ On the Stairs                                       Score: 290  Moves: 354 ]
 You are on the stairs.  They spiral both upward and downward from here.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > d
 [ On the Stairs                                       Score: 290  Moves: 355 ]
@@ -2173,7 +2191,10 @@ Hmmm.   There is a door to the east.  You could swear it wasn't here when you pa
 [ Unfinished Room                                     Score: 290  Moves: 356 ]
 This a room that is roughly finished except for the east wall, which is *very* roughly finished, bearing marks of excavation.
 
-There is a small sign on the north wall. Daar is here, gathering information. Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   There is a small sign on the north wall.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > read sign
 [ Unfinished Room                                     Score: 290  Moves: 357 ]
@@ -2206,12 +2227,13 @@ You pull the handle.  There is a loud popping noise and a large panel in the wal
 This a room that is roughly finished except for the east wall, which is *very* roughly finished, bearing marks of excavation.
 
    There is a small recess here.
-      There is a red t-handle here.
+      There is a red t-handle here. (in the recess)
    There is a storage compartment here.
 
-      There is a signal flare here.
+      There is a signal flare here. (in the compartment)
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > get flare
 [ Unfinished Room                                     Score: 305  Moves: 364 ]
@@ -2223,97 +2245,114 @@ You are on the stairs.  They spiral both upward and downward from here.
 
    There is an open door to the east.
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > d
 [ On the Stairs                                       Score: 305  Moves: 366 ]
 You are on the stairs.  They spiral both upward and downward from here.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > d
 [ On the Stairs                                       Score: 305  Moves: 367 ]
 You are on the stairs.  They spiral both upward and downward from here.  There is a passage to the west.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > w
 [ Long Hallway                                        Score: 305  Moves: 368 ]
 You are in a long, dim hallway running to the east and the west.  To the east you can see a doorway in the gloom.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > w
 [ Long Hallway                                        Score: 305  Moves: 369 ]
 You are in a long, dim hallway that extends to the east and the west.  In the distance to the west you can see a doorway.  To the east it is dim.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > w
 [ Dim Hallway                                         Score: 305  Moves: 370 ]
 This is a dim east-west hallway that extends for some distance to the east The hallway is circular in cross section, except for the floor (which is flat). You can't see to the end.  There is a doorway to the west.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > w
 [ Cubicle                                             Score: 305  Moves: 371 ]
 This room is perhaps three meters square, with a door to the north.  There is an open door to the east.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > n
 [ Cubicle                                             Score: 305  Moves: 372 ]
 You are in a small room, perhaps 3 meters square.  It is featureless.  There is a door to the west, and a door to the south.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > w
 [ Outside Cubicle                                     Score: 305  Moves: 373 ]
 You are outside a small cubicle.  The hall is to the west, and a door is to the east.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > w
 [ Entranceway                                         Score: 305  Moves: 374 ]
 You are in the entrance hall of the building.  The exit is to the west, and the hall continues to the east.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > w
 [ Wide Porch                                          Score: 305  Moves: 375 ]
 You are at the end of the footpath, at a wide, porch-like construction with flagstone flooring.  This is the front of a large, windowless building.  There is an open doorway to the east, and the path goes to the west.
 
-There is an ornament on the nw corner of the porch. There is an ornament on the sw corner of the porch. Daar is here, gathering information. Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   There is an ornament on the nw corner of the porch.
+   There is an ornament on the sw corner of the porch.
+   Daar is here, gathering information.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > w
 [ Along the Path                                      Score: 305  Moves: 376 ]
 You are on a path.  To the southwest, the path winds its way among some hedges. To the east, you see a large windowless building.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > sw
 [ On the Path                                         Score: 305  Moves: 377 ]
 You are on a seldom-used footpath that goes in a northeast-southwest direction.  It is bordered by hedges that need a good trim job.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > sw
 [ End of Path                                         Score: 305  Moves: 378 ]
 This is the end of a footpath.  It does not look as though it is used very much, although it is clear of weeds and grass.  It continues off to the northeast, between some hedges.  A Portal is to the south.
 
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > s
 [ Portal                                              Score: 305  Moves: 379 ]
@@ -2321,7 +2360,8 @@ You are in the Portal.  Outside, you see a footpath that ends at the door.
 
    There is a lever in the south wall.
    Daar is here, gathering information.
-   Odie is here, patiently waiting for something exciting to happen. There is an invisible presence here.
+   Odie is here, patiently waiting for something exciting to happen.
+   There is an invisible presence here.
 
 > push lever
 [ Portal                                              Score: 305  Moves: 380 ]

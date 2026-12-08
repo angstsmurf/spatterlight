@@ -88,7 +88,7 @@ After walking around the tree to find the best footholds you haul yourself up in
 Sitting on a branch at the top of an ancient oak tree you have an excellent
 view of the countryside that lies beyond the Royal Forests.
    a bird's nest has been built on a branch
-      there is a small wooden object here ( in the nest )
+      there is a small wooden object here (in the nest)
 
 > get dagger
 [ TOP OF TREE                                            Score: 0  Moves: 12 ]
@@ -362,7 +362,7 @@ It's rather disappointing up here. You can't see much in the surrounding gloom, 
 [ TOP OF STALAGMITE                                     Score: 10  Moves: 70 ]
 You poke about in the guano with the fork and soon uncover something that was hidden in all that muck. Fastidiously you wipe the fork clean on your tunic.
 
-   you see some chocolates (Inside bat guano)
+   you see some chocolates
 
 > get chocolates
 [ TOP OF STALAGMITE                                     Score: 10  Moves: 71 ]
@@ -833,7 +833,7 @@ After landing in the lake you look around. The water you are floating in is surp
 [ SWIMMING IN LAKE                                     Score: 47  Moves: 159 ]
 Uh-oh. The matches apparently were not the waterproof variety.
 
-You don't see any matches here.
+What matches?  There is no matches here.
 
 > s
 [ THIN STRIP OF BEACH                                  Score: 47  Moves: 160 ]

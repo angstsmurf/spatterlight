@@ -90,9 +90,9 @@ see the top because of the steep incline. A path heads off the the northwest
 that looks as if it winds up and around the mountain. To the east is a dark
 cave.
    There is an oak tree here.
-      There is a bird's nest here.
-         There is a gold coin here.
-         There is a vicious looking bird here.
+      There is a bird's nest here. (in the tree)
+         There is a gold coin here. (in the nest)
+         There is a vicious looking bird here. (in the nest)
 
 > look tree
 [ Base of Mountain                                        Score: 0  Moves: 9 ]
@@ -101,9 +101,9 @@ see the top because of the steep incline. A path heads off the the northwest
 that looks as if it winds up and around the mountain. To the east is a dark
 cave.
    There is an oak tree here.
-      There is a bird's nest here.
-         There is a gold coin here.
-         There is a vicious looking bird here.
+      There is a bird's nest here. (in the tree)
+         There is a gold coin here. (in the nest)
+         There is a vicious looking bird here. (in the nest)
 
 > look nest
 [ Base of Mountain                                       Score: 0  Moves: 10 ]
@@ -112,9 +112,9 @@ see the top because of the steep incline. A path heads off the the northwest
 that looks as if it winds up and around the mountain. To the east is a dark
 cave.
    There is an oak tree here.
-      There is a bird's nest here.
-         There is a gold coin here.
-         There is a vicious looking bird here.
+      There is a bird's nest here. (in the tree)
+         There is a gold coin here. (in the nest)
+         There is a vicious looking bird here. (in the nest)
 
 > give muffin to bird
 [ Base of Mountain                                       Score: 2  Moves: 11 ]
@@ -179,8 +179,7 @@ This is the very pleasant garden of the temple. The scent of fresh flowers drift
 [ Temple Garden                                          Score: 4  Moves: 23 ]
 It is exquisitly crafted fountain with a statue of Athena in the center. The
 water shoots up high above her and falls like a water umbrella over her.
-Which contains:
-   There is a electrum coin here. (Inside beautiful fountain)
+      There is a electrum coin here. (in the fountain)
 
 > get electrum coin
 [ Temple Garden                                          Score: 4  Moves: 24 ]
@@ -234,8 +233,8 @@ see the top because of the steep incline. A path heads off the the northwest
 that looks as if it winds up and around the mountain. To the east is a dark
 cave.
    There is an oak tree here.
-      There is a bird's nest here.
-         There is a vicious looking bird here.
+      There is a bird's nest here. (in the tree)
+         There is a vicious looking bird here. (in the nest)
 
 > nw
 [ Mountain Path                                          Score: 4  Moves: 34 ]
@@ -379,9 +378,9 @@ The once grand bed has nearly disintegrated and the tapestries that covered the
 walls are now rags. The only piece of furniture that is in good condition is a
 large oak cabinet. You can enter the hallway to the west.
    There is a secret niche here.
-      There is a green vial here.
-      There is a red vial here.
-      There is a blue vial here.
+      There is a green vial here. (in the niche)
+      There is a red vial here. (in the niche)
+      There is a blue vial here. (in the niche)
 
 > get all
 [ Lord's Bedroom                                         Score: 6  Moves: 65 ]
@@ -391,7 +390,7 @@ You pick up the blue vial.
 
 > drop box
 [ Lord's Bedroom                                         Score: 6  Moves: 66 ]
-You don't see any box here.
+What box?  There is no box here.
 
 > w
 [ East Hall                                              Score: 6  Moves: 67 ]
@@ -539,8 +538,8 @@ see the top because of the steep incline. A path heads off the the northwest
 that looks as if it winds up and around the mountain. To the east is a dark
 cave.
    There is an oak tree here.
-      There is a bird's nest here.
-         There is a vicious looking bird here.
+      There is a bird's nest here. (in the tree)
+         There is a vicious looking bird here. (in the nest)
 
 > s
 [ Village Square                                        Score: 10  Moves: 96 ]
@@ -925,7 +924,7 @@ You pick up the gold statuette.
 
 > drop box
 [ Inside Stronghold                                    Score: 21  Moves: 143 ]
-You don't see any box here.
+What box?  There is no box here.
 
 > n
 [ Outside Stronghold                                   Score: 21  Moves: 144 ]
@@ -974,8 +973,8 @@ see the top because of the steep incline. A path heads off the the northwest
 that looks as if it winds up and around the mountain. To the east is a dark
 cave.
    There is an oak tree here.
-      There is a bird's nest here.
-         There is a vicious looking bird here.
+      There is a bird's nest here. (in the tree)
+         There is a vicious looking bird here. (in the nest)
 
 > e
 [ Warlock's Cave                                       Score: 21  Moves: 154 ]
@@ -996,8 +995,8 @@ see the top because of the steep incline. A path heads off the the northwest
 that looks as if it winds up and around the mountain. To the east is a dark
 cave.
    There is an oak tree here.
-      There is a bird's nest here.
-         There is a vicious looking bird here.
+      There is a bird's nest here. (in the tree)
+         There is a vicious looking bird here. (in the nest)
 
 > look
 [ Base of Mountain                                     Score: 21  Moves: 157 ]
@@ -1006,8 +1005,8 @@ see the top because of the steep incline. A path heads off the the northwest
 that looks as if it winds up and around the mountain. To the east is a dark
 cave.
    There is an oak tree here.
-      There is a bird's nest here.
-         There is a vicious looking bird here.
+      There is a bird's nest here. (in the tree)
+         There is a vicious looking bird here. (in the nest)
 
 > nw
 [ Mountain Path                                        Score: 21  Moves: 158 ]
@@ -1183,8 +1182,8 @@ see the top because of the steep incline. A path heads off the the northwest
 that looks as if it winds up and around the mountain. To the east is a dark
 cave.
    There is an oak tree here.
-      There is a bird's nest here.
-         There is a vicious looking bird here.
+      There is a bird's nest here. (in the tree)
+         There is a vicious looking bird here. (in the nest)
 
 > s
 [ Village Square                                       Score: 21  Moves: 194 ]
@@ -1351,7 +1350,7 @@ filled with odd looking and smelling liquids can be found all over the place.
 The most noticeable thing in the room, however, is a large vat filled with a
 bubbling liquid. The only exit is to the north.
    There is a large vat here.
-      There is a bubbling liquid here.
+      There is a bubbling liquid here. (in the vat)
 
 > remove glasses
 [ Alchemist's Hut                                      Score: 25  Moves: 224 ]
@@ -1395,7 +1394,7 @@ is to the north.
    There is a pair of strange glasses here.
    There is a magic amulet here.
    There is a large vat here.
-      There is a gold brick here.
+      There is a gold brick here. (in the vat)
 
 > get gold brick
 [ Alchemist's Hut                                      Score: 25  Moves: 229 ]
@@ -1609,7 +1608,7 @@ This is a small dimly lit guard room with a small table and stool in the
 corner. There is a small cell to the east, and through a doorway to the north
 is the hallway.
    There is a beer stein here. (  on the table )
-      There is some beer here.
+      There is some beer here. (in the stein)
    There is a small table here.
    There is a small stool here.
 
@@ -1629,7 +1628,7 @@ This is a small dimly lit guard room with a small table and stool in the
 corner. There is a small cell to the east, and through a doorway to the north
 is the hallway.
    There is a beer stein here. (  on the table )
-      There is some beer here.
+      There is some beer here. (in the stein)
    There is a small table here.
    There is a small stool here.
 

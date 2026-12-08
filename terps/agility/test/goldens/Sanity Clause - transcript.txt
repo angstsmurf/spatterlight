@@ -93,7 +93,7 @@ You pick up the frozen carrot.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      A warm fire is burning
+      A warm fire is burning (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > get stick
@@ -139,7 +139,7 @@ You find a small office.  There is a door to the outside in the North wall and d
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > u
@@ -160,7 +160,7 @@ You pick up the ice skates.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > e
@@ -218,7 +218,7 @@ You find a small office.  There is a door to the outside in the North wall and d
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
    Mrs Clause is bustling around the house.
 
@@ -227,7 +227,7 @@ fireplace sends shadows across the stairway leading upstairs.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
    Mrs Clause is bustling around the house.
 
@@ -248,12 +248,14 @@ Nibbling on the cookies reminds you of the need to be careful eating goodies lef
 You wander into the garden as Mrs Clause finishes hitching up the team.  She gives you a good-bye kiss and heads back into the house as you climb in.
 
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > look
 [ 13 In your Sleigh                                      Score: 0  Moves: 42 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > look under bench
 [ 13 In your Sleigh                                      Score: 0  Moves: 43 ]
@@ -297,7 +299,8 @@ It seems to be written in elfish.  Too bad you never studied that language.
 [ 13 In your Sleigh                                      Score: 0  Moves: 50 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                      Score: 0  Moves: 51 ]
@@ -311,7 +314,8 @@ Dudley skillfully guides the reindeer through the starry night and sets the slei
 [ 13 In your Sleigh                                      Score: 0  Moves: 53 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > read map
 [ 13 In your Sleigh                                      Score: 0  Moves: 54 ]
@@ -335,7 +339,8 @@ You pick up the coconut, figuring it might make an interesting souvenir of what 
 [ 13 In your Sleigh                                      Score: 0  Moves: 57 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                      Score: 0  Moves: 58 ]
@@ -373,7 +378,8 @@ Luckily, your ruse works.  The coconut bounces through the herd of toads and rol
 [ 13 In your Sleigh                                      Score: 1  Moves: 64 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                      Score: 1  Moves: 65 ]
@@ -469,7 +475,10 @@ You have set down nicely on a rooftop in New Guinea.
 Dudley looks up and says, "Oh sure, here you go," and gives you a hand up into the sleigh.  Getting in after you, he hands you the knife and says, "Looks like that ought to hold 'em for a little longer," pointing down toward the runners. "I whittled us some new runners out of an old surfboard and a few odds and ends.  By the way, did you enjoy your trip?  (Snicker, snicker.)"
 
 The sleigh is packed and ready to go.
-   The wall clock is ticking relentlessly. You sit on the cramped driver's bench. The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The wall clock is ticking relentlessly.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 [Try 'glk help' for help on special interpreter commands]
 > whistle
@@ -561,7 +570,10 @@ very ornate house down the street to the East.
 > enter sleigh
 [ 13 In your Sleigh                                      Score: 3  Moves: 93 ]
 The sleigh is packed and ready to go.
-   The wall clock is ticking relentlessly. You sit on the cramped driver's bench. The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The wall clock is ticking relentlessly.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                      Score: 3  Moves: 94 ]
@@ -612,7 +624,9 @@ You're carrying:
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 4  Moves: 100 ]
 The sleigh is packed and ready to go.
-   The wall clock is ticking relentlessly. You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   The wall clock is ticking relentlessly.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 4  Moves: 101 ]
@@ -815,7 +829,10 @@ You drag the boat down the beach and push it out onto the placid water.
 You carefully climb into the boat and start rowing for England.  It seems like no time at all.  Actually, after passing through that time vortex in Nicobar, you have not been able to get a grip on what time it is.  Then it occurs to you that you might be able to get out of this mess if you could make your way to the Royal Observatory in Greenwich England and reset your time.  You alter your course to West by NorthWest toward London's Greenwich district.  Soon, you have docked the boat and made your way through the foggy streets until Father Christmas stands in front of The Greenwich Observatory.
 
 You are in a foggy London lane.
-   The bobby's bicycle is lying there There is the Royal Observatory Building. An old green tram is at the stop. A constable is standing next to the building.
+   The bobby's bicycle is lying there
+   There is the Royal Observatory Building.
+   An old green tram is at the stop.
+   A constable is standing next to the building.
 
 > tell bobby
 [ 81 London                                             Score: 4  Moves: 138 ]
@@ -854,7 +871,8 @@ You are at the Royal Observatory at Herstmonceux Castle in Sussex.
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 4  Moves: 144 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > read map
 [ 13 In your Sleigh                                     Score: 4  Moves: 145 ]
@@ -893,7 +911,7 @@ You walk around until you come to the front of a Merry-go-round.
 You have walked around to the back of the Merry-go-round.
    The Merry-go-round is standing still
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
    There is a fuse box next to the metal chute (Providing light)
 
 > look
@@ -901,7 +919,7 @@ You have walked around to the back of the Merry-go-round.
 You have walked around to the back of the Merry-go-round.
    The Merry-go-round is standing still
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
    There is a fuse box next to the metal chute (Providing light)
 
 > pull fuse box
@@ -941,7 +959,7 @@ The Merry-go-round horses are bobbing merrily (what else?) as the platform turns
 You are on the Merry-go-round
    The Merry-go-round is turning.
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
    There is a particularly colorful horse.
 
 > ride horse
@@ -950,7 +968,7 @@ The Merry-go-round horses are bobbing merrily (what else?) as the platform turns
 
 You are sitting on the back of the horse.
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
    There is a particularly colorful horse.
 
 > get ring
@@ -966,7 +984,8 @@ see bleak foothills in all directions.  A path leads off to the South.
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 4  Moves: 164 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 4  Moves: 165 ]
@@ -994,7 +1013,8 @@ You pick up the rock salt.
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 4  Moves: 169 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 4  Moves: 170 ]
@@ -1041,7 +1061,8 @@ You pick up the comic book.
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 4  Moves: 177 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 4  Moves: 178 ]
@@ -1060,7 +1081,8 @@ You are in Venezuela.  A broad avenida extends to the West.
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 5  Moves: 181 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 5  Moves: 182 ]
@@ -1096,7 +1118,8 @@ Taking careful aim, you dowse the globos drifting overhead, causing them to defl
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 6  Moves: 188 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 6  Moves: 189 ]
@@ -1130,7 +1153,8 @@ Land of the Maya Indians.  Home of Marimba music.
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 6  Moves: 193 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 6  Moves: 194 ]
@@ -1162,7 +1186,8 @@ You need to paraglide (ride a parachute towed by a speed boat) out of here.
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 6  Moves: 199 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 6  Moves: 200 ]
@@ -1242,7 +1267,8 @@ You push the button marked "transport" and the panel immediately comes to life. 
 > n
 [ 127 in a closet                                       Score: 6  Moves: 213 ]
 You are in a closet.
-   There is an electronic device of some sort in the corner. There is a herd of purring tribbles.
+   There is an electronic device of some sort in the corner.
+   There is a herd of purring tribbles.
 
 > push
 [ 126 Alaska                                            Score: 6  Moves: 214 ]
@@ -1292,7 +1318,8 @@ You are in Alaska, outside the city of Homer.
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 6  Moves: 218 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 6  Moves: 219 ]
@@ -1352,7 +1379,8 @@ You play the hot air in the bag carefully over the ground around the runners and
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 6  Moves: 230 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 6  Moves: 231 ]
@@ -1408,7 +1436,8 @@ on the island.  The thought of being home in an hour is starting to drive you.
 As you enter the sleigh, you get a sudden hunch.  You check your pockets and, sure enough, the ten dollars is missing and the five you got in Hawaii is gone also.  "Once a con artist, always a con artist," you console yourself.
 
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 6  Moves: 239 ]
@@ -1521,7 +1550,7 @@ You pick up the frozen carrot.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      A warm fire is burning
+      A warm fire is burning (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > get stick
@@ -1567,7 +1596,7 @@ You find a small office.  There is a door to the outside in the North wall and d
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > u
@@ -1588,7 +1617,7 @@ You pick up the ice skates.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > e
@@ -1646,7 +1675,7 @@ You find a small office.  There is a door to the outside in the North wall and d
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
    Mrs Clause is bustling around the house.
 
@@ -1655,7 +1684,7 @@ fireplace sends shadows across the stairway leading upstairs.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
    Mrs Clause is bustling around the house.
 
@@ -1676,12 +1705,14 @@ Nibbling on the cookies reminds you of the need to be careful eating goodies lef
 You wander into the garden as Mrs Clause finishes hitching up the team.  She gives you a good-bye kiss and heads back into the house as you climb in.
 
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > look
 [ 13 In your Sleigh                                     Score: 6  Moves: 290 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > look under bench
 [ 13 In your Sleigh                                     Score: 6  Moves: 291 ]
@@ -1715,7 +1746,8 @@ You tell the stranger about your predicament.  He lets out a small laugh and say
 [ 13 In your Sleigh                                     Score: 6  Moves: 296 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 6  Moves: 297 ]
@@ -1738,7 +1770,8 @@ You are in the Caroline Islands.  Small villages dot the low, atolls.
 [ 13 In your Sleigh                                     Score: 6  Moves: 300 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 6  Moves: 301 ]
@@ -1856,7 +1889,7 @@ You're in the kitchen.  The pantry is to the East and the main room is West. It 
 This is the pantry.  The kitchen is back to the West.  Almost everything is put
 neatly away for the night.
    There is a small metal bucket.
-      There is a pile of uncooked grain.
+      There is a pile of uncooked grain. (in the bucket)
 
 > take bucket
 [ 21 Pantry                                             Score: 7  Moves: 319 ]
@@ -1918,7 +1951,8 @@ the East and a small shop to the South.
 > enter sleigh
 [ 13 In your Sleigh                                     Score: 7  Moves: 328 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 7  Moves: 329 ]
@@ -1989,7 +2023,8 @@ You pick up the bi-polar device.
 [ 13 In your Sleigh                                     Score: 8  Moves: 339 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 8  Moves: 340 ]
@@ -2015,7 +2050,8 @@ that must be where the `Rock' part of the island's name comes from.
 [ 13 In your Sleigh                                     Score: 8  Moves: 343 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 8  Moves: 344 ]
@@ -2067,7 +2103,8 @@ You pick up the crayon drawing.
 [ 13 In your Sleigh                                     Score: 8  Moves: 351 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 8  Moves: 352 ]
@@ -2122,7 +2159,8 @@ You're carrying:
 [ 13 In your Sleigh                                     Score: 9  Moves: 357 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                     Score: 9  Moves: 358 ]
@@ -2165,7 +2203,8 @@ You find yourself in Peru.  A path leads off Eastward into the jungle.
 [ 13 In your Sleigh                                    Score: 10  Moves: 364 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 10  Moves: 365 ]
@@ -2188,7 +2227,8 @@ Darwin, home of penguins, iguanas and giant tortoises.
 [ 13 In your Sleigh                                    Score: 10  Moves: 368 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 114 Galápagos                                        Score: 10  Moves: 369 ]
@@ -2206,7 +2246,8 @@ Once again you approach the reminiscing tortoises.  After re-introducing yoursel
 > enter sleigh
 [ 13 In your Sleigh                                    Score: 10  Moves: 371 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The herd of Galápagos tortoises are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The herd of Galápagos tortoises are harnessed to the sleigh.
 
 > give pizza to tortoises
 [ 118 Mexico                                           Score: 10  Moves: 372 ]
@@ -2317,7 +2358,8 @@ You push the button marked "transport" and the panel immediately comes to life. 
 > n
 [ 127 in a closet                                      Score: 10  Moves: 391 ]
 You are in a closet.
-   There is an electronic device of some sort in the corner. There is a herd of purring tribbles.
+   There is an electronic device of some sort in the corner.
+   There is a herd of purring tribbles.
 
 > push
 [ 126 Alaska                                           Score: 10  Moves: 392 ]
@@ -2368,7 +2410,8 @@ You are in Alaska, outside the city of Homer.
 [ 13 In your Sleigh                                    Score: 10  Moves: 396 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 10  Moves: 397 ]
@@ -2390,7 +2433,8 @@ average annual rainfall of 451 inches.  There is a convention hall to the West.
 [ 13 In your Sleigh                                    Score: 10  Moves: 400 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 10  Moves: 401 ]
@@ -2458,7 +2502,8 @@ You play the hot air in the bag carefully over the ground around the runners and
 [ 13 In your Sleigh                                    Score: 10  Moves: 412 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 10  Moves: 413 ]
@@ -2508,7 +2553,8 @@ As you enter the sleigh, you get a sudden hunch.  You check your pockets and, su
 
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 10  Moves: 420 ]
@@ -2582,7 +2628,7 @@ You pick up the frozen carrot.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      A warm fire is burning
+      A warm fire is burning (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > get stick
@@ -2628,7 +2674,7 @@ You find a small office.  There is a door to the outside in the North wall and d
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > u
@@ -2649,7 +2695,7 @@ You pick up the ice skates.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > e
@@ -2711,7 +2757,7 @@ You find a small office.  There is a door to the outside in the North wall and d
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
    Mrs Clause is bustling around the house.
 
@@ -2720,7 +2766,7 @@ fireplace sends shadows across the stairway leading upstairs.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
    Mrs Clause is bustling around the house.
 
@@ -2741,12 +2787,14 @@ Nibbling on the cookies reminds you of the need to be careful eating goodies lef
 You wander into the garden as Mrs Clause finishes hitching up the team.  She gives you a good-bye kiss and heads back into the house as you climb in.
 
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > look
 [ 13 In your Sleigh                                    Score: 10  Moves: 464 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > look under bench
 [ 13 In your Sleigh                                    Score: 10  Moves: 465 ]
@@ -2782,7 +2830,8 @@ You tell the stranger about your predicament.  He lets out a small laugh and say
 [ 13 In your Sleigh                                    Score: 10  Moves: 470 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 10  Moves: 471 ]
@@ -2808,7 +2857,8 @@ As you turn to climb into the sleigh, you notice an odd smell like burning boot 
 
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 10  Moves: 475 ]
@@ -2826,7 +2876,7 @@ waist in the dense growth.  It is then that you realize that Dudley has landed
 the sleigh in the top of a large apple tree in the hills of Tasmania.
    Your sleigh is sitting there
    There is an apple-picker's tin bucket.
-      You have a small green apple.
+      You have a small green apple. (in the bucket)
    The elf fidgets, smiles quizzically and acts generally elfish.
    The reindeer are harnessed to the sleigh.
 
@@ -2860,7 +2910,7 @@ You're in the kitchen.  The pantry is to the East and the main room is West. It 
 This is the pantry.  The kitchen is back to the West.  Almost everything is put
 neatly away for the night.
    There is a small metal bucket.
-      There is a pile of uncooked grain.
+      There is a pile of uncooked grain. (in the bucket)
 
 > take metal bucket
 [ 21 Pantry                                            Score: 11  Moves: 484 ]
@@ -2940,7 +2990,8 @@ You're carrying:
 [ 13 In your Sleigh                                    Score: 11  Moves: 494 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 11  Moves: 495 ]
@@ -2978,7 +3029,8 @@ You are in the bleak hills of Mongolia. You see a drab hut to the East.
 [ 13 In your Sleigh                                    Score: 11  Moves: 501 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 11  Moves: 502 ]
@@ -3031,7 +3083,8 @@ You pour the tea over the runners and gravel forming a slick runway.  A few tria
 [ 13 In your Sleigh                                    Score: 12  Moves: 510 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 12  Moves: 511 ]
@@ -3074,7 +3127,9 @@ bleak caves.  One to the North and one to the South.
 [ 13 In your Sleigh                                    Score: 12  Moves: 516 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh. The abominable snowman is lumbering forward and grabbing at your suit.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+   The abominable snowman is lumbering forward and grabbing at your suit.
 
 > whistle
 [ 52 Endeyφr Island Norway                             Score: 12  Moves: 517 ]
@@ -3218,7 +3273,7 @@ You're carrying:
    family portrait
    gold coin
    tin bucket
-      The pail is full of cows milk.
+      The pail is full of cows milk. (in the bucket)
    frozen carrot
    pocket beeper
 
@@ -3327,7 +3382,11 @@ You pick up the rug and discover that there is a weak spot on the floor below. Y
 You pry at the board with the improvised wedge.  At first it resists, then it really resists.  Finally, it COMPLETELY resists, and the stone shard shatters into dust and grit.  You stand up slowly, stretching the crick in your back, staring down at the pile of dust on the ground.  A lump starts to form in your throat.  You are tired, you itch, you have to go to the bathroom, and you're Sinterklaas.  These things aren't supposed to happen to you.  As you choke back the welling tears, you turn around and stomp the floor in frustration.  Without warning, your foot goes straight through the floor as it comes down on the other end of the board which was completely unsupported all the time.  You crash through the floor and into an underground storm drain and are swept out to sea.  "I am NOT Indiana Jones!" you yell out to no one in particular as you grab onto several of the splintered floor boards and settle in to drift with the tide.  "This wouldn't be happening if Dudley hadn't messed up time with that `light speed to Endor' remark," you muse.  Then it hits you that you can fix all this if you get to Greenwich England to reset your time.  Thus inspired, you start kicking Westward across the English Channel to London. After beaching and wringing out your wet outfit (at least the fleas gave up in the icy water), you wander on until your reach the Royal Observatory.
 
 You are in a foggy London lane.
-   The bobby's bicycle is lying there There is the Royal Observatory Building. An old green tram is at the stop. A constable is standing next to the building. The calico cat is now snuggling in your arms.
+   The bobby's bicycle is lying there
+   There is the Royal Observatory Building.
+   An old green tram is at the stop.
+   A constable is standing next to the building.
+   The calico cat is now snuggling in your arms.
 
 > give milk to cat
 [ 81 London                                            Score: 12  Moves: 551 ]
@@ -3352,7 +3411,8 @@ You are at the Royal Observatory at Herstmonceux Castle in Sussex.
 [ 13 In your Sleigh                                    Score: 12  Moves: 554 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 12  Moves: 555 ]
@@ -3380,7 +3440,7 @@ You walk around until you come to the front of a Merry-go-round.
 You have walked around to the back of the Merry-go-round.
    The Merry-go-round is standing still
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
    There is a fuse box next to the metal chute (Providing light)
 
 > look
@@ -3388,7 +3448,7 @@ You have walked around to the back of the Merry-go-round.
 You have walked around to the back of the Merry-go-round.
    The Merry-go-round is standing still
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
    There is a fuse box next to the metal chute (Providing light)
 
 > pull fuse box
@@ -3428,7 +3488,7 @@ The Merry-go-round horses are bobbing merrily (what else?) as the platform turns
 You are on the Merry-go-round
    The Merry-go-round is turning.
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
 
 > ride horse
 [ 92 On the horse                                      Score: 12  Moves: 569 ]
@@ -3436,7 +3496,7 @@ The Merry-go-round horses are bobbing merrily (what else?) as the platform turns
 
 You are sitting on the back of the horse.
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
    There is a particularly colorful horse.
 
 > get ring
@@ -3453,7 +3513,8 @@ see bleak foothills in all directions.  A path leads off to the South.
 [ 13 In your Sleigh                                    Score: 12  Moves: 571 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 12  Moves: 572 ]
@@ -3483,7 +3544,8 @@ You pick up the rock salt.
 [ 13 In your Sleigh                                    Score: 12  Moves: 576 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 12  Moves: 577 ]
@@ -3553,7 +3615,8 @@ You're carrying:
 [ 13 In your Sleigh                                    Score: 12  Moves: 585 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 12  Moves: 586 ]
@@ -3618,7 +3681,8 @@ out.  You see a newspaper office to the East.
 [ 13 In your Sleigh                                    Score: 13  Moves: 596 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 13  Moves: 597 ]
@@ -3644,7 +3708,8 @@ You pull out the copy of Archie Comics and shove it under the reindeers' noses. 
 [ 13 In your Sleigh                                    Score: 14  Moves: 601 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 14  Moves: 602 ]
@@ -3776,7 +3841,8 @@ You push the button marked "transport" and the panel immediately comes to life. 
 > n
 [ 127 in a closet                                      Score: 14  Moves: 624 ]
 You are in a closet.
-   There is an electronic device of some sort in the corner. There is a herd of purring tribbles.
+   There is an electronic device of some sort in the corner.
+   There is a herd of purring tribbles.
 
 > push
 [ 126 Alaska                                           Score: 14  Moves: 625 ]
@@ -3827,7 +3893,8 @@ You are in Alaska, outside the city of Homer.
 [ 13 In your Sleigh                                    Score: 14  Moves: 629 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 14  Moves: 630 ]
@@ -3895,7 +3962,8 @@ You play the hot air in the bag carefully over the ground around the runners and
 [ 13 In your Sleigh                                    Score: 14  Moves: 641 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 14  Moves: 642 ]
@@ -3956,7 +4024,8 @@ As you enter the sleigh, you get a sudden hunch.  You check your pockets and, su
 
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 14  Moves: 650 ]
@@ -4072,7 +4141,7 @@ You pick up the frozen carrot.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      A warm fire is burning
+      A warm fire is burning (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > get stick
@@ -4118,7 +4187,7 @@ You find a small office.  There is a door to the outside in the North wall and d
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > u
@@ -4139,7 +4208,7 @@ You pick up the ice skates.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > e
@@ -4197,7 +4266,7 @@ You find a small office.  There is a door to the outside in the North wall and d
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
    Mrs Clause is bustling around the house.
 
@@ -4206,7 +4275,7 @@ fireplace sends shadows across the stairway leading upstairs.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
    Mrs Clause is bustling around the house.
 
@@ -4227,12 +4296,14 @@ Nibbling on the cookies reminds you of the need to be careful eating goodies lef
 You wander into the garden as Mrs Clause finishes hitching up the team.  She gives you a good-bye kiss and heads back into the house as you climb in.
 
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > look
 [ 13 In your Sleigh                                    Score: 14  Moves: 700 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > look under bench
 [ 13 In your Sleigh                                    Score: 14  Moves: 701 ]
@@ -4272,7 +4343,8 @@ The elf digs down into his pocket and hands you a small almanac.
 [ 13 In your Sleigh                                    Score: 14  Moves: 707 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 14  Moves: 708 ]
@@ -4300,7 +4372,8 @@ You pick up the coconut, figuring it might make an interesting souvenir of what 
 [ 13 In your Sleigh                                    Score: 14  Moves: 712 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 14  Moves: 713 ]
@@ -4334,7 +4407,8 @@ Luckily, your ruse works.  The coconut bounces through the herd of toads and rol
 [ 13 In your Sleigh                                    Score: 14  Moves: 718 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 14  Moves: 719 ]
@@ -4426,7 +4500,10 @@ You have set down nicely on a rooftop in New Guinea.
 Dudley looks up and says, "Oh sure, here you go," and gives you a hand up into the sleigh.  Getting in after you, he hands you the knife and says, "Looks like that ought to hold 'em for a little longer," pointing down toward the runners. "I whittled us some new runners out of an old surfboard and a few odds and ends.  By the way, did you enjoy your trip?  (Snicker, snicker.)"
 
 The sleigh is packed and ready to go.
-   The wall clock is ticking relentlessly. You sit on the cramped driver's bench. The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The wall clock is ticking relentlessly.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 [Try 'glk help' for help on special interpreter commands]
 > whistle
@@ -4512,7 +4589,10 @@ from that yard to the South.
 > enter sleigh
 [ 13 In your Sleigh                                    Score: 15  Moves: 743 ]
 The sleigh is packed and ready to go.
-   The wall clock is ticking relentlessly. You sit on the cramped driver's bench. The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The wall clock is ticking relentlessly.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 15  Moves: 744 ]
@@ -4547,7 +4627,10 @@ old gate to the South
 > enter sleigh
 [ 13 In your Sleigh                                    Score: 16  Moves: 748 ]
 The sleigh is packed and ready to go.
-   The wall clock is ticking relentlessly. You sit on the cramped driver's bench. The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The wall clock is ticking relentlessly.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 16  Moves: 749 ]
@@ -4751,7 +4834,10 @@ You drag the boat down the beach and push it out onto the placid water.
 You carefully climb into the boat and start rowing for England.  It seems like no time at all.  Actually, after passing through that time vortex in Nicobar, you have not been able to get a grip on what time it is.  Then it occurs to you that you might be able to get out of this mess if you could make your way to the Royal Observatory in Greenwich England and reset your time.  You alter your course to West by NorthWest toward London's Greenwich district.  Soon, you have docked the boat and made your way through the foggy streets until Father Christmas stands in front of The Greenwich Observatory.
 
 You are in a foggy London lane.
-   The bobby's bicycle is lying there There is the Royal Observatory Building. An old green tram is at the stop. A constable is standing next to the building.
+   The bobby's bicycle is lying there
+   There is the Royal Observatory Building.
+   An old green tram is at the stop.
+   A constable is standing next to the building.
 
 > tell bobby
 [ 81 London                                            Score: 16  Moves: 786 ]
@@ -4791,7 +4877,8 @@ You are at the Royal Observatory at Herstmonceux Castle in Sussex.
 [ 13 In your Sleigh                                    Score: 16  Moves: 792 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 16  Moves: 793 ]
@@ -4819,7 +4906,7 @@ You walk around until you come to the front of a Merry-go-round.
 You have walked around to the back of the Merry-go-round.
    The Merry-go-round is standing still
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
    There is a fuse box next to the metal chute (Providing light)
 
 > look
@@ -4827,7 +4914,7 @@ You have walked around to the back of the Merry-go-round.
 You have walked around to the back of the Merry-go-round.
    The Merry-go-round is standing still
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
    There is a fuse box next to the metal chute (Providing light)
 
 > pull fuse box
@@ -4867,7 +4954,7 @@ The Merry-go-round horses are bobbing merrily (what else?) as the platform turns
 You are on the Merry-go-round
    The Merry-go-round is turning.
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
 
 > ride horse
 [ 92 On the horse                                      Score: 16  Moves: 807 ]
@@ -4875,7 +4962,7 @@ The Merry-go-round horses are bobbing merrily (what else?) as the platform turns
 
 You are sitting on the back of the horse.
    A long metal chute stands behind the Merry-go-round.
-      There is a solid brass ring
+      There is a solid brass ring (in the chute)
    There is a particularly colorful horse.
 
 > get ring
@@ -4892,7 +4979,8 @@ see bleak foothills in all directions.  A path leads off to the South.
 [ 13 In your Sleigh                                    Score: 16  Moves: 809 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 16  Moves: 810 ]
@@ -4922,7 +5010,8 @@ You pick up the rock salt.
 [ 13 In your Sleigh                                    Score: 16  Moves: 814 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 16  Moves: 815 ]
@@ -4966,7 +5055,8 @@ presents into the shoes that have been left out for you.
 [ 13 In your Sleigh                                    Score: 16  Moves: 820 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 16  Moves: 821 ]
@@ -4994,7 +5084,8 @@ You are in Venezuela.  A broad avenida extends to the West.
 [ 13 In your Sleigh                                    Score: 16  Moves: 825 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 16  Moves: 826 ]
@@ -5101,7 +5192,8 @@ Luckily, you remember enough high school chemistry to know that the salt lick is
 
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > out
 [ 131 Nome                                             Score: 17  Moves: 839 ]
@@ -5116,7 +5208,8 @@ Dudley remains very silent and sheepish while you make your delivery rounds in t
 
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 17  Moves: 841 ]
@@ -5184,7 +5277,8 @@ You play the hot air in the bag carefully over the ground around the runners and
 [ 13 In your Sleigh                                    Score: 17  Moves: 852 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 17  Moves: 853 ]
@@ -5247,7 +5341,8 @@ As you enter the sleigh, you get a sudden hunch.  You check your pockets and, su
 
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 17  Moves: 861 ]
@@ -5368,7 +5463,7 @@ You pick up the frozen carrot.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      A warm fire is burning
+      A warm fire is burning (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > get stick
@@ -5414,7 +5509,7 @@ You find a small office.  There is a door to the outside in the North wall and d
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > u
@@ -5435,7 +5530,7 @@ You pick up the ice skates.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
 
 > e
@@ -5493,7 +5588,7 @@ You find a small office.  There is a door to the outside in the North wall and d
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
    Mrs Clause is bustling around the house.
 
@@ -5502,7 +5597,7 @@ fireplace sends shadows across the stairway leading upstairs.
 Your office is East and a door leads out West to the garden.  The glow from the
 fireplace sends shadows across the stairway leading upstairs.
    Gentle heat radiates from the fireplace.
-      The room glows red from the embers of the banked fire.
+      The room glows red from the embers of the banked fire. (in the fireplace)
    An overstuffed chair sits facing the fire.
    Mrs Clause is bustling around the house.
 
@@ -5523,12 +5618,14 @@ Nibbling on the cookies reminds you of the need to be careful eating goodies lef
 You wander into the garden as Mrs Clause finishes hitching up the team.  She gives you a good-bye kiss and heads back into the house as you climb in.
 
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > look
 [ 13 In your Sleigh                                    Score: 17  Moves: 912 ]
 The sleigh is packed and ready to go.
-   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+   You sit on the cramped driver's bench.
+   The reindeer are harnessed to the sleigh.
 
 > look under bench
 [ 13 In your Sleigh                                    Score: 17  Moves: 913 ]
@@ -5568,11 +5665,12 @@ The elf digs down into his pocket and hands you a small almanac.
 [ 13 In your Sleigh                                    Score: 17  Moves: 919 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > enter sleigh
 [ 13 In your Sleigh                                    Score: 17  Moves: 920 ]
-You can't enter anything here.
+What sleigh?  There is no sleigh here.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 17  Moves: 921 ]
@@ -5596,7 +5694,8 @@ You are in the Caroline Islands.  Small villages dot the low, atolls.
 [ 13 In your Sleigh                                    Score: 17  Moves: 924 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 17  Moves: 925 ]
@@ -5638,7 +5737,8 @@ With a little ingenuity, you and the elf manage to wedge the surf board under th
 [ 13 In your Sleigh                                    Score: 17  Moves: 930 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
-   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
 
 > whistle
 [ 13 In your Sleigh                                    Score: 17  Moves: 931 ]

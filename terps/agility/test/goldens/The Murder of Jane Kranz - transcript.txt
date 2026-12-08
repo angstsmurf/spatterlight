@@ -1,0 +1,323 @@
+
+Loading game...
+
+                          The Murder of Jane Kranz
+
+                          Starring: Pete Sharpeye
+
+                           A Detective Adventure
+
+                                 Created by
+
+                             Christian Andersen
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                        THE MURDER OF JANE KRANZ
+
+It is the year 1922. The scene is London. The roaring twenties have just begun and everybody is happy because the world war has ended.
+
+You, Pete Sharpeye, the famous private detective, are sitting in your
+office. The time is 22.00 and you have just poured yourself a good
+strong whiskey and are just about to drink it. Suddenly the telephone
+rings. You reach out for the receiver. "Hello, this is Pete Sharpeye
+speaking." "This is inspector Blind. Could you come to Victoria Street
+221B. I have a murder case and frankly speaking, I do not know what to
+do." You smile for yourself. Inspector Dumb Blind - the lousiest
+inspector in the whole yard is stuck! "OK, I shall be there in 15
+minutes" you say. Quickly, you swallow the whiskey, grab a cab and soon
+you are outside Victoria Street 221B....
+          --- HIT ANY KEY ---
+
+o
+
+[ Outside the house.                                      Score: 0  Moves: 0 ]
+You are standing in front of the house. The house is in the old
+Victorian style. It has 3 floors.
+   The door is closed.
+   There is a handle on the door.
+
+> open door
+[ Outside the house.                                      Score: 0  Moves: 1 ]
+You press the handle and open the door. You can now enter the hall to the south.
+
+> s
+[ Main hall.                                              Score: 0  Moves: 2 ]
+You are in the main hall of the house. There is a carpet on the floor.
+There is a mirror and some paintings on the wall. You can go east to the
+stairs leading up on 1st floor and down in the cellar. The hall
+continues south.
+   The mirror is hanging besides the stairs.
+   There is an old painting on the wall.
+   There is an expensive carpet on the floor.
+   There is a stout police officer here.
+
+> show card
+[ Southern part of the livingroo                          Score: 0  Moves: 3 ]
+When the officer sees your card he says, "Oh, it's you Mr. Sharpeye, I'm so sorry. You see I'm new in this department, so I didn't recognize  you at first. If you will come this way." He then escorts you into the livingroom, where detective Dumb Blind and the suspects are gathered around the fireplace. The officer then returns to the main hall.
+
+Inspector Blind greets you with a big smile. "Thank you for coming Mr. Sharpeye." He points at the people gathered around. "This is Mr. and Mrs. Ricks, they own this house. This is Major Corny, Professor Godbole and his secretary Miss Hansen, this is Mr. Drier, he is renting a room in the house - on the second floor. And this is Jones, the butler and Harriet, the maid."
+
+You and the inspector move to another part of the livingroom and he tells you the following,
+
+"The victim is a Miss Jane Kranz. She was last seen by Mrs. Ricks at 20.00. At 20.30 she was found murdered in the library. It was Jones who found her. No one of the suspects have an alibi for these 30 minutes: Mr. Ricks was in the garden, his wife was in the kitchen. The major was taking a nap in the guest room beside the library. He says that he heard somebody arguing in the library. He is not sure exactly when, but he is certain that it was a man and a woman. Professor Godbole was in the bathroom on the 1st floor, his secretary arrived first at 20.45. Pete Drier, the lodger, was in his room. The butler was in the wine cellar and the maid was cleaning the bedroom on the first floor."
+
+He continues, "The most weird thing is that the door was locked from the inside and so was the only window, but it is impossible that she has committed suicide. Frankly speaking Mr. Sharpeye, I do not know what to do."
+
+After you have got this information you return to the fire place.
+
+You are in the southern part of the livingroom. This is the "cozy
+corner" of the room. There is a fireplace surrounded by a three-piece
+livingroom set. Above the fireplace is a painting by Renoir. The
+livingroom continues to the north.
+   There is a bottle of wine here. It is half full.
+   The painting is genuine!
+   Inspector Dumb Blind is here.
+   Doctor Ricks is here.
+   Mrs. Ricks is here.
+   Major Corny is here.
+   Professor Godbole is here.
+   Miss Hansen, professor Godbole's secretary, is here.
+   The lodger, Peter Drier is here.
+   The butler is here.
+   The maid, Harriet, is here.
+
+> go library
+[ Library                                                 Score: 0  Moves: 4 ]
+You are in the library. There is a quiet and nice atmosphere here. There
+are many books and in the middle of the room is a table and two chairs.
+You can exit the room to the north.
+   The victim's left hand is clinched tightly together.
+   There is a bloody candlestick lying on the floor.
+   There are various books in the library.
+   There is a big bookcase standing at the wall.
+   The only window in the library is closed and locked.
+   The body of miss Jane Kranz is lying on the floor.
+
+> open window
+[ Library                                                Score: 10  Moves: 5 ]
+You open the window and see some footprints just outside the room. They are a man's footprints.
+
+Congratulations! Your cleverness has earned you 10 points.
+
+> open hand
+[ Library                                                Score: 20  Moves: 6 ]
+You force the victim's left hand open. You need to use force because of Rigor Mortis, which has advanced quite a bit. However, you soon succeed in getting the hand open.
+
+Congratulations! Your cleverness has earned you 10 points.
+
+> get hair
+[ Library                                                Score: 20  Moves: 7 ]
+You pick up the wisp hair.
+
+> lift bookcase
+Are you crazy??? If you try to lift the bookcase you risk getting a slipped disk in your back if you try it. Are you sure you want to do it?
+
+Yes or no?  y
+[ Library                                                Score: 45  Moves: 8 ]
+You grab the bookcase. It is suprisingly light! You have no troubles whatsoever in lifting it. It swings back and you can enter a secret passage.
+
+Congratulations! Your cleverness has earned you 25 points.
+
+> s
+[ You are in a secret passage.                           Score: 45  Moves: 9 ]
+You are in a secret passage. It looks as if someone has been here
+recently because there are foot prints in the dust.
+   There is a big cord hanging here.
+
+> pull cord
+[ You are in a secret passage.                          Score: 45  Moves: 10 ]
+You pull the cord and a door swings open.
+
+> s
+[ Wine cellar                                           Score: 45  Moves: 11 ]
+You are in the wine cellar. The shelves are filled with various types of
+wines, both expensive and cheap ones.
+   There is an old corkscrew here.
+   There is a mirror on the wall.
+   There are many bottles of wine here.
+
+> smash mirror
+Are you sure?
+
+Yes or no?  y
+[ Wine cellar                                           Score: 70  Moves: 12 ]
+You succeed in smashing the mirror. Behind it you find a key!
+
+Congratulations! Your cleverness has earned you 25 points.
+
+> get key
+[ Wine cellar                                           Score: 70  Moves: 13 ]
+You pick up the small key.
+
+> go bedroom
+[ Master bedroom                                        Score: 70  Moves: 14 ]
+You are in the master bedroom of the house. There is a big bed (a
+four-poster), a closet and a dressing table. You can go out on the
+passageway to the east.
+   There is a big bed here.
+   There is a big closet beside the bed.
+   There is a dressing table at the wall.
+
+> e
+[ Passageway                                            Score: 70  Moves: 15 ]
+You are in a passageway. It continues to the south. The stairs are to the north. To the west lies the master bedroom while the bathroom is to the east.
+
+> s
+[ Passageway                                            Score: 70  Moves: 16 ]
+You are in a passageway. It continues to the north. To the east is the butler's room while the guest room is to the west.
+
+> e
+[ Butler's room                                         Score: 70  Moves: 17 ]
+You are in the butler's room. It looks very old-fashioned. There is a
+bed, a closet and a chair in the room. You can go west from here.
+   There is a pile of books on the table.
+   There is a bed here.
+   The closet is standing beside the bed.
+
+> lift books
+[ Butler's room                                         Score: 80  Moves: 18 ]
+You lift the books and find a magazine.
+
+Congratulations! Your cleverness has earned you 10 points.
+
+> get magazine
+[ Butler's room                                         Score: 80  Moves: 19 ]
+You pick up the weekly magazine.
+
+> read it
+[ Butler's room                                         Score: 80  Moves: 20 ]
+You flip through the magazine. An article on page 25 has been circled in red. It reads as follows,
+
+KNOWN ACTRESS RETIRES
+
+The well-known actress Janet Crance announced yesterday that she had the intention to retire. This is an unexpected move from this extremely charming young actress, who recently has experienced many great successes such as the wife in Norman Change's "The Old Farm" and probably the play which gave her her popularity among especially younger men, naimly the role as the maid in Peter Catwer's "I Can See Into Your Heart".
+
+Lately, however, there have been consistent roumers that she has been seen several times with a certain young man, whose name is unknown to this journalist, but who has the initials P.J.
+
+The reason for miss Crance's much too early retirement from a successful career stands as a mystery to everybody interested in show business, her manager, Mr. James Wincle has been suprisingly silent about the matter. The only thing he would reveal is that miss Crance's reasons are of a very private matter and that he has not been authorized to say anything more. To the question of whether miss Crance is pregnent he just answered, "No comments".
+
+> w
+[ Passageway                                            Score: 80  Moves: 21 ]
+You are in a passageway. It continues to the north. To the east is the butler's room while the guest room is to the west.
+
+> n
+[ Passageway                                            Score: 80  Moves: 22 ]
+You are in a passageway. It continues to the south. The stairs are to the north. To the west lies the master bedroom while the bathroom is to the east.
+
+> n
+[ Stairs on 1st floor                                   Score: 80  Moves: 23 ]
+You are on the stairs on the 1st floor. You can go down to the ground floor or up to the 2nd floor. Furthermore you can go into the toilet to the east and into a passageway to the south.
+
+> up
+[ Stairs on the 2nd floor                               Score: 80  Moves: 24 ]
+You are on the 2nd floor. You can enter the toilet to the east and the passageway to the south.
+
+> s
+[ Passageway                                            Score: 80  Moves: 25 ]
+You are in the passageway. It continues to the south. The bathroom is to the east and Mr. Drier's room is to the west. To the north are the stairs leading down to the 1st floor.
+
+> w
+[ Lodger's room                                         Score: 80  Moves: 26 ]
+You are in the lodger's, Peter Drier's, room. There is a table and some
+chairs in the room. The room continues to the south and you can enter
+the passageway to the east.
+   There is a wastebasket standing on the floor, beside the table.
+   There is a small ashtray on the table.
+   There is a big table at the window.
+   There is a chair at the table.
+
+> empty wastebasket
+[ Lodger's room                                         Score: 90  Moves: 27 ]
+You empty the wastebasket. Most of the contents are of no interest. However, there is a certain letter which immediately catches you eye.
+
+Congratulations! Your cleverness has earned you 10 points.
+
+> get letter
+[ Lodger's room                                         Score: 90  Moves: 28 ]
+You pick up the half-burned letter.
+
+> read it
+[ Lodger's room                                         Score: 90  Moves: 29 ]
+Most of the letter is gone, however you can decipher the following,
+
+... you don't do what I tell you I'll inform everybody what a pig you ... ... at Victoria Street 221B ... ... be there at 8.00 pm or else ...
+
+The letter is signed Jane.
+
+> e
+[ Passageway                                            Score: 90  Moves: 30 ]
+You are in the passageway. It continues to the south. The bathroom is to the east and Mr. Drier's room is to the west. To the north are the stairs leading down to the 1st floor.
+
+> s
+[ Passageway                                            Score: 90  Moves: 31 ]
+You are in a passageway. It continues north. To the west is Mr. Drier's room. To the east is a lumber-room.
+
+> e
+[ Lumber-room                                           Score: 90  Moves: 32 ]
+You have entered the lumber-room. It is very dusty in here and there are
+many different objects scattered around. You can enter the passageway to
+the west.
+   There is a little black notebook here.
+   There is a neat little chest here.
+
+> open chest with key
+[ Lumber-room                                          Score: 100  Moves: 33 ]
+You open the chest with the key.
+
+You find a diary!
+
+Congratulations! Your cleverness has earned you 10 points.
+
+> get diary
+[ Lumber-room                                          Score: 100  Moves: 34 ]
+You pick up the little diary.
+
+> read it
+[ Lumber-room                                          Score: 100  Moves: 35 ]
+One of the pages in the diary reads,
+
+"Today I did a mortal sin. I performed an abortion. The patient's name was Janet Crance. Luckily, she survived."
+
+The diary has the initials P.R. on the back.
+
+> solution
+Are you sure?
+
+Yes or no?  y
+
+ WHO KILLED JANE KRANZ ?
+
+the butler
+Correct! How in the world did you deduce that? This is how it happened:
+
+Jane Kranz had written and threatened Jones and Mr. Ricks that if they did not pay her £10,000 she would reveal their crime (see below) to the press. She arrived at 8:00 am and went straight to the library where Jones and Mr. Ricks were expecting her. There was a fight and finally Jones grabbed the candlestick and hit Jane on the head. She died immediately. Mr. Ricks jumped out of the window, and the butler fled through the secret passage, through which he also had come.
+
+The grim secret was that Jane had once been a promising film star, but then she met Jones and became pregnant. He refused to marry her and refered her to Dr. Ricks where she got an illegal abortion. It nearly killed her and she got a deep depression, which lasted almost two years, which she spent in an asylum. When she came back she discovered that Jones had got work as a butler at the Ricks' residence. Probably he had threatened Mr. Ricks to give him this job. It was thus an easy matter to write the fatal letter, which cost her her life.
+
+The clues are:
+
+The footprints outside the library belonged to Mr. Ricks.
+The hair in Miss Krantz' hand belonged to the butler.
+Jane Kranz real name was Janet Crance, but she changed it (slightly)
+   after her stay in the asylum.
+The diary belonged to Mr. Ricks.
+The letter had been sent to the butler. After the murder he went into
+   Peter Drier's room and burnt it in order to distract the attention
+   from himself.
+
+***** You have won! *****
+
+Your score is 100 (out of 100 possible). You have visited 16 locations (out of 39 in the game)
+
+Would you like to restart, restore, undo, or quit? score
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

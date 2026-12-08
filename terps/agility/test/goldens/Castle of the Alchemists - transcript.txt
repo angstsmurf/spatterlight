@@ -64,7 +64,8 @@ This is the East end of the Entry Chamber.  There is a painting of some unknown 
    FOR
    MAY PASS
 
-There is a brass rod here, with an inscription on its side. There is a wooden wand here, with an inscription on its side.
+   There is a brass rod here, with an inscription on its side.
+   There is a wooden wand here, with an inscription on its side.
 
 > get rod
 [ East End of Entry Chamber                               Score: 0  Moves: 5 ]
@@ -130,7 +131,8 @@ You are in the Castle's courtyard.
 > n
 [ Courtyard                                              Score: 0  Moves: 17 ]
 You are in the Castle's courtyard.
-   There is a small tree growing near the wall. There is a small pine cone here. (  under the tree )
+   There is a small tree growing near the wall.
+   There is a small pine cone here. (  under the tree )
 
 > w
 [ Courtyard                                              Score: 0  Moves: 18 ]
@@ -1094,7 +1096,8 @@ You are in the Castle's courtyard.
 > n
 [ Courtyard                                           Score: 135  Moves: 180 ]
 You are in the Castle's courtyard.
-   There is a small tree growing near the wall. There is a small pine cone here. (  under the tree )
+   There is a small tree growing near the wall.
+   There is a small pine cone here. (  under the tree )
 
 > get cone
 [ Courtyard                                           Score: 135  Moves: 181 ]

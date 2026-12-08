@@ -112,7 +112,7 @@ What a noble gesture!  As you begin to wash the dishes you notice a scrap of pap
 [ Your Kitchen                                           Score: 40  Moves: 8 ]
   You open the drain and look inside of it.
 
-   There is a soggy letter covered with garbage here. (Inside disposal drain)
+   There is a soggy letter covered with garbage here.
 
 > read letter
 [ Your Kitchen                                           Score: 40  Moves: 9 ]
@@ -1437,8 +1437,6 @@ You are in your office, which used to be a living room until the couch was taken
 [ Your Kitchen                                         Score: 200  Moves: 57 ]
 Your kitchen is only a little neater than your office which lies to the east. A large refrigerator dominates the room and a small microwave oven sits in its own small niche on the counter. Your sink is equipped with a garbage disposal. There are doorways to the north and west.
 
-      There is a soggy letter covered with garbage here. (Inside disposal drain)
-
 > w
 [ Outside Your House                                   Score: 240  Moves: 58 ]
 As you step out the kitchen door you see a SPEED E COURIER Truck roaring away.
@@ -1635,18 +1633,16 @@ You're carrying:
    plumbing book
    cold pizza
    padded envelope
-      There is a Phillips screwdriver here.
+      There is a Phillips screwdriver here. (in the envelope)
    large box
    well-packaged carton
-      There is an Interface Card here.
+      There is an Interface Card here. (in the carton)
 You're wearing:
    comfy clothes
 
 > e
 [ Your Kitchen                                         Score: 310  Moves: 94 ]
 Your kitchen is only a little neater than your office which lies to the east. A large refrigerator dominates the room and a small microwave oven sits in its own small niche on the counter. Your sink is equipped with a garbage disposal. There are doorways to the north and west.
-
-      There is a soggy letter covered with garbage here. (Inside disposal drain)
 
 > open microwave
 [ Your Kitchen                                         Score: 310  Moves: 95 ]
@@ -1668,8 +1664,7 @@ You turn on your microwave and it hums for a while. Then it dings.
 [ Your Kitchen                                         Score: 310  Moves: 99 ]
 You have opened the microwave.
 Inside, you see the following:
-   The cheese is sizzling in the pesto. This pizza smells great. (Inside
-microwave oven)
+   The cheese is sizzling in the pesto. This pizza smells great.
 
 > take pizza
 [ Your Kitchen                                        Score: 310  Moves: 100 ]
@@ -1729,7 +1724,8 @@ You do your business and feel much better afterwards. You flush the toilet, and 
 [ Your Office                                         Score: 360  Moves: 113 ]
 You are in your office, which used to be a living room until the couch was taken over by a pile of papers and books. The spot in front of the computer is now the only unoccupied seat in the room. Lucky thing you don't do much entertaining. There is stack of papers teetering dangerously on the edge of your desk and your computer stares at you from the middle of it all, daring you to turn it on. There are escape routes to the north and the west.
 
-There's a pair of comfy jeans and a baggy shirt here. There is an assembled Adaptor here, attached to your computer.
+   There's a pair of comfy jeans and a baggy shirt here.
+   There is an assembled Adaptor here, attached to your computer.
 
 > turn on computer
 
@@ -2330,10 +2326,7 @@ You pick up the yellow paper.
 > x paper
 [x -> examine]
 [ Virtual SHOP                                        Score: 530  Moves: 174 ]
-The square piece of paper has some writing on one side. Some sort of theatre
-ticket appears to be stuck to the other side.
-Which contains:
-   theatre ticket
+The square piece of paper has some writing on one side. Some sort of theatre ticket appears to be stuck to the other side.
 
 > s
 [ Virtual TOP                                         Score: 530  Moves: 175 ]
@@ -2773,14 +2766,22 @@ She ushers you out of the room.
 You are at the TOP of the CosmoServe Virtual Reality. This is a large round room with exits leading in every direction. The floor is covered by a dizzying mosaic of colorful tiles which form winding shapes and patterns.
 
    There is an incense stick here.
-   There is a brass lantern here. There is a sign here. There is a Rolex watch here. There is a torn ticket stub here. There is a strange looking roulette chip here.
+   There is a brass lantern here.
+   There is a sign here.
+   There is a Rolex watch here.
+   There is a torn ticket stub here.
+   There is a strange looking roulette chip here.
 
 > look
 [ Virtual TOP                                         Score: 660  Moves: 234 ]
 You are at the TOP of the CosmoServe Virtual Reality. This is a large round room with exits leading in every direction. The floor is covered by a dizzying mosaic of colorful tiles which form winding shapes and patterns.
 
    There is an incense stick here.
-   There is a brass lantern here. There is a sign here. There is a Rolex watch here. There is a torn ticket stub here. There is a strange looking roulette chip here.
+   There is a brass lantern here.
+   There is a sign here.
+   There is a Rolex watch here.
+   There is a torn ticket stub here.
+   There is a strange looking roulette chip here.
 
 > i
 [i -> inventory]
@@ -3036,7 +3037,9 @@ Jamie approaches you with a big smile on his face. "Thanks for sharing your nake
 [ Virtual HOLIDAZE INN LOUNGE                         Score: 740  Moves: 278 ]
 You are in the crowded and smoke-filled Hotel lounge. There is a bar which stretches along one side of the room. A wide corridor opens to the east, or you can exit the lounge to the northeast.
 
-There is a friendly bartender serving drinks at the bar. Lucille flashes you a secret smile. A handsome fellow is striding manfully around the room.
+   There is a friendly bartender serving drinks at the bar.
+   Lucille flashes you a secret smile.
+   A handsome fellow is striding manfully around the room.
 
 > ne
 [ Virtual TOP                                         Score: 740  Moves: 279 ]

@@ -1,0 +1,736 @@
+
+Loading game...
+Warning: No nouns or creatures: unable to determine version. Assuming AGT Small
+
+    ██▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀█▀██
+    █                                                                 █
+    █             L O V E ' S   F I E R Y   R A P T U R E             █
+    █                                                                 █
+    █                               BY                                █
+    █                                                                 █
+    █                         Natasha Mirage                          █
+    █                                                                 █
+    █  The Torrid Tale of What Could Turn Out to be THE Perfect Date  █
+    █                                                                 █
+    ██▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄█▄██
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+[ Preface                                                 Score: 0  Moves: 0 ]
+By the way, this story will be a "straight" encounter.  You know ... boy meets girl.  If you want boy-meets-boy or girl-meets-girl or android-meets-llama, you'll have to look elsewhere.
+
+Is a "straight" encounter what you were hoping for?
+
+  1 --  Yes
+  2 --  No
+
+> 1
+[ Preface                                                 Score: 0  Moves: 1 ]
+Okay, now here's the important question:
+
+Are you male or female?
+
+  1 --  Female
+  2 --  Male
+
+> 1
+[ Your Apartment                                          Score: 0  Moves: 2 ]
+It's a dreary day in San Franscisco.  You stand at the window and watch the rain splattering against the glass.  Nothing's going right, today.  You nicked yourself quite badly while shaving your legs, and you ruined a good pair of nylons.  (That'll teach you not to shave with your nylons on!)
+
+Rain, rain, rain!  What's the use?  Turning around, you spot a big pile of laundry that you've been trying to avoid.  The hangers in your closet are conspicuously bare of clothing.  What a depressing day!
+
+What do you do?
+
+  1 --  I do my laundry.
+  2 --  I keep staring out the window.
+
+> 2
+[ Your Apartment                                          Score: 0  Moves: 3 ]
+Suddenly, the phone rings.  "Who could that be?" you wonder.  Since it's not likely that you'll be able to figure it out without actually asking, you lift the receiver and say, "Hello?"
+
+"Hello!"  His voice seems confident and self-assured.  But you get the feeling that he is maybe a little bit fretful.
+
+"Who is this?" you ask.  You're certainly entitled to ask such a question! After all, it isn't every day a girl gets a confident, self-assured "Hello!" Maybe this guy is a confident, self-assured NUT!
+
+There's a pause.  The fellow seems to be at a loss.  Perhaps his notes don't cover that kind of response.  But he forges ahead.  "Hi.  My name is Bill. A friend of mine gave me your number.  He said that he thought you and I should get together.  Are you free tonight?"
+
+What do you do?
+
+  1 --  Hang up the phone.
+  2 --  Tell him that, by some amazing fluke, you're not busy tonight.
+
+> 2
+[ Your Apartment                                          Score: 0  Moves: 4 ]
+"Marvelous!" he exclaims.  "Is six o'clock okay with you?"
+
+  1 --  Tell him it's just perfect.
+  2 --  Tell him it's a little late for you. 3 --  Tell him it's a little early for you.
+
+> 1
+[ Your Apartment                                          Score: 0  Moves: 5 ]
+Okay, so he's going to be here at 6:00.  You frantically tidy up your place, throwing the worst of the junk into a closet and hoping you won't have to go back in there for some reason.
+
+Now what do you do?
+
+  1 --  Take a shower
+  2 --  Take a bath
+
+> 1
+[ In the Shower                                           Score: 0  Moves: 6 ]
+Are you NUTS?  Didn't you see "Psycho"?
+
+But you take a shower anyway.  The hot, stinging blast of water revives and invigorates you, mind and body.
+
+Meanwhile, a crazed killer with a foot-long knife is lurking.
+
+But that's okay -- he's next door.  Not only do you enjoy your shower, but you
+get to read a very interesting story in the paper the next day.
+  1 --  Continue
+
+> 1
+[ In the Bathroom                                         Score: 0  Moves: 7 ]
+You towel yourself off then wipe off the mirror to stare at your face.  A thousand questions are banging around in your head.  (You can't see this in the mirror; you'll have to take my word for it.)
+
+What'll he be like?  Will he like me?  Will he like my face?  Will I like him? Will I like HIS face?  What'll I be like?  Will I like it if he likes me?  Is it likely that he'll be like I want him to be like?  Like, will he?
+
+Likely -- er -- luckily for you, you bought a new outfit just yesterday.  You know it makes you look GOOD:  emphasizing the bits that need emphasizing and pushing, pulling, slimming, trimming and generally sprucing up the other parts.  It's daring without being saucy, respectable without being stodgy, fashionable without being outrageous.
+
+Have you got a picture of that outfit firmly in your mind?
+
+  1 --  Yes, I can picture it perfectly
+  2 --  No, I haven't the foggiest idea
+
+> 1
+[ Your Apartment                                          Score: 0  Moves: 8 ]
+Good.  That means I don't have to describe it.  I've haven't a clue how any outfit could be all those things.
+
+If YOU can picture it, maybe you should consider a job in the fashion
+industry.
+  1 --  Continue
+
+> 1
+[ Your Apartment                                          Score: 0  Moves: 9 ]
+Still steaming a little, you give yourself the "once over".  Legs shaved, eyebrows plucked, all systems go.  You check your purse for all the essentials.  Tissues, three shades of lipstick, sundry powders and sprays, tour guide of Leningrad (how'd that get in there?), all the necessary feminine supplies including -- a monkey wrench?  Gotta remember to return that.
+
+Staggering a little under the weight, you deposit your purse by the door.
+
+Suddenly, there's a knock at the door.  What do you do?
+
+  1 --  Answer the door.
+  2 --  Yell out "Be there in a minute!"
+
+> 2
+[ Your Apartment                                         Score: 0  Moves: 10 ]
+Hastily tossing on a bath-robe, you open the door.  A pimply-faced delivery boy thrusts a bouquet of roses into your hand, then trundles off.
+
+Amongst the dozen deep red roses, you notice a single white rose, with a note attached.
+
+1 --  I flush the roses down the toilet. 2 --  I read the note.
+
+> 2
+[ Your Apartment                                         Score: 0  Moves: 11 ]
+ Here is what the note says:
+
+                ┌───────────────────────────────────┐
+                │ Just from our brief conversation, │
+                │ I feel that you are the kind of   │
+                │ girl who stands out from the      │
+                │ crowd.  I'm looking forward to    │
+                │ seeing you, tonight.              │
+                │                                   │
+                │ I have a fine restaurant in mind. │
+                │ Do you like continental cuisine?  │
+                │ Carry this rose with you tonight  │
+                │ if the answer is "Yes".           │
+                └───────────────────────────────────┘
+
+With wings on your feet and a song in your heart, you get dressed and give extra loving care to your make-up.  And now...
+
+1 --  I stand by the door, holding the rose. 2 --  I happen to HATE continental cuisine, so I ditch the rose.
+
+> 1
+[ Your Apartment                                         Score: 0  Moves: 12 ]
+At precisely 6:00, there's a knock on the door.
+
+  1 --  I open the door.
+  2 --  I pretend I'm not home.
+
+> 1
+[ Your Apartment                                         Score: 0  Moves: 13 ]
+You open the door.
+
+Standing before you is ... a demi-god.  Let me describe this hunk!
+
+Bill is just a tad over 6 feet tall, with wavy, sandy-coloured hair, and sparkling blue eyes.  He looks trim and marvelously fit, and is sporting a perfect tan.  Something tells you (without even looking) that he's probably got great buns, too!
+
+All this hits you in the first half-second.
+
+During the next second, you quickly assess his attire.  He's wearing a sharp, dark blue suit with a subtle pattern to the weave.  This goes well with his tie (light and dark blue stripes) and his shirt (palest azure with tiny black pin-stripes).
+
+You become conscious that he's using this slight pause to size you up as well.  You feel you should say something, but you've GOT to check one last thing.
+
+Ah, yes, his socks go well with the shoes!
+
+"Hello, Amy."
+
+You smile.  What a wonderful voice he has!  He sounds MUCH better in person! There's that same self-assurance, but you sense a profound gentleness in him.
+
+But you can't lose your cool.  Trying to look unaffected by his charms, you step aside and say, "Come in.  I'm almost ready."
+
+He sweeps gracefully by you.
+
+Is this guy something, or what?
+
+  1 --  He's okay.
+  2 --  I hate him.
+  3 --  Pardon my rapid breathing.
+
+> 3
+[ Your Apartment                                         Score: 0  Moves: 14 ]
+As he sweeps by you, you catch a whiff of his after-shave.  Now how on earth did he know to pick THAT particular fragrance?  There's something about THAT after-shave that brings back those kinds of memories ... memories you didn't even know you had ... something primordial, perhaps?
+
+You become aware that you're standing there inhaling a lot.  Bill looks at you curiously.
+
+"Oh, um, well, just sit down on the couch.  I'll be with you in just a bit."
+
+You retreat to the washroom and do a last-minute appraisal.  Every hair in place?  Good.  Make-up hunky-dorey?  Good.  What else?  Maybe one extra teensy little spritz of perfume ... there.  You're perfection itself!  What a lucky guy he is!
+
+1 --  I fling open the door and shout, "Take me, you beast!" 2 --  I stand in the foyer and say, "I'm ready, now."
+
+> 2
+[ Your Apartment                                         Score: 0  Moves: 15 ]
+Bill arises from the couch with a single, fluid motion.  It's marvelous, just watching him walk towards you!
+
+You wave the white rose around in what you hope is an inconspicuous manner. In your mind's eye, the white rose becomes a white flag -- a sign of surrender?  You scold yourself:  No!  Don't think like that!
+
+He holds open the door and says, "I'm parked out front."
+
+1 --  Now that his guard is down, I give him a swift karate kick. 2 --  We go out to the car.
+
+> 2
+[ In Bill's Car                                          Score: 0  Moves: 16 ]
+His car is a two-seat convertible of some kind.  It looks faintly familiar, but you're not sure where you've seen it before.  In a movie, perhaps?  You ask him what kind of car it is.
+
+"Oh, that.  It's not really the best choice, but my BMW is in the shop."
+
+"Oh.  But what kind of car is that?  It looks familiar, somehow..."
+
+"Well, that's a nice compliment.  A buddy of mine was opening up a fiberglass shop and I figured I'd help him test out the new equipment, so I whipped up a replica of an A.C. Cobra."
+
+The sleek yet brutal appearance of the vehicle impresses you.  "It's very nice," you admit.  The car is certainly exciting, in a faintly menacing way.
+
+"Thanks.  But I really should have taken a little more time.  As you can see," -- he tugs on a handle -- "the doors stick a bit."
+
+1 --  What a dummy!  Can't he even get the doors right? 2 --  I tell him it's very nice anyway.
+
+> 2
+[ In Bill's Car                                          Score: 0  Moves: 17 ]
+He starts up the engine.  It roars to life, then settles into a heavy, throbbing rhythm.  You can feel the steady beat of the cylinders in your tush.  You experience a sudden attack of panic.
+
+"You're not going to drive too fast, I hope?"
+
+Bill tosses back his head whimsically.  "Oh, no, I don't need that.  I take this thing down to the track every couple of weeks.  I feel safer there than on the highway with some of the nuts we have on our roads!"
+
+You both laugh lightly, and you relax.
+
+"Okay, the restaurant's about 20 minutes away," says Bill.  "I'm afraid it gets a little noisey in an open car like this, so ... is there anything you want to say before we leave?"  His playful grin melts your heart.
+
+  1 --  I tell him I've changed my mind and we should go for 'burgers.
+  2 --  I make small-talk for a few minutes then say, "Okay, show me what
+        this baby can do!"
+  3 --  I make small-talk for a few minutes then say, "Okay, let's go!"
+
+> 3
+[ In Bill's Car                                          Score: 0  Moves: 18 ]
+Bill's powerful car hugs the road and leaps eagerly from curve to curve.  It's not that Bill is driving FAST, mind you.  You've been covertly glancing at the speedometer and it seems that he never exceeds the speed limit.  But when the speed limit changes, the car seems to react instantly.  And when you go into a corner, Bill doesn't slow down.
+
+"I'm not driving too fast, am I?  I can tone it down, if you'd like!" he shouts over the blast of the slipstream.
+
+  1 --  I tell him to slow down.
+  2 --  I tell him, "That's okay!  This is fun!"
+
+> 2
+[ At the Restaurant                                      Score: 0  Moves: 19 ]
+You pull into the restaurant.  It's located in what appears to be a very old house that has been refurbished -- probably at great expense.  The sign outside identifies it as:
+
+                      ┌─────────────────────────────┐
+                      │                             │
+                      │   Le Gastronome En Extase   │
+                      │                             │
+                      └─────────────────────────────┘
+
+Bill leaps from the car and circles round to hold open your door.  (This takes a little bit of struggling, since, as we've already noted, the doors on this car stick a bit.)
+
+"We've got reservations for 6:30," he comments.  He glances at his watch. "Well!  Good timing!  It's just a few seconds after 6:29!"
+
+You enter the restaurant, and for the first time, you notice that Bill is strutting somewhat proudly.  You ponder this for a moment, and watch him as his eyes survey the place.  And then you realize what's going on.
+
+There's a gleam in his eyes.  It seems like a challenge to all those who are assembled in this restaurant.  He's saying, "Look what I brought!  Look at this woman and marvel!  I found her!  And that's why she's here with ME, not you!"
+
+Oh, MEN!  *GIGGLE!*  Like, you really hate this, don't you?
+
+1 --  His attitude is terribly demeaning. 2 --  Oh, you know men! 3 --  Maybe I'm reading a little too much into his strut.
+
+> 2
+[ At the Restaurant                                      Score: 0  Moves: 20 ]
+Yes, we all know about MEN!  Men are beasts!  Men are animals!  Men only think about one thing!
+
+Of course, depending on who you ask, that "one thing" might be sex, or football, or golf, or something equally evil.
+
+Isn't it amazing how men are all thinking about the same multiple thing?  Wait a second ... that doesn't make sense.
+
+Maybe we don't know men as well as we thought...
+
+Let's just watch Bill and see what he does next.
+  1 --  Continue
+
+> 1
+[ At the Restaurant                                      Score: 0  Moves: 21 ]
+The maitre-d' approaches you and addresses Bill with a pronounced French accent, "Do you have a reservation, sir?"
+
+"Oui, nous l'avons," replies Bill.  The maitre-d' grins.  The two proceed to banter in French for a short time, after which you are led to your table and handed your menus.
+
+You glance at the menu -- noticing that there aren't any prices on your copy -- and say, "You seem very comfortable with French.  Where did you learn it?"
+
+"Oh, well, my family lived in France for a while.  Quite close to the Riviera, in fact.  Lovely country!  Lovely climate, too!"
+
+"Sounds ... lovely!  Where do your parents live now?"
+
+Bill's expression clouds briefly and he stares at the table.  "My parents are ... no longer ..."  His voice trails off.
+
+Mortified, you stutter, "Oh, I'm so sorry.  What ... happened?"
+
+He looks up at you.  "The past is the past.  I'd rather not go into it. Perhaps some day we can discuss it.  But for now, let's enjoy our meal." He tries to maintain a stoney expression, but you notice the pained furrowing of his brow.
+
+Hastily opening your menu, you exclaim, "There sure seems to be a good selection, doesn't there?"  You feel crass; you feel heartless.  You know there's no way you could have known, but you feel bad anyway.
+
+Looking up from the menu to gauge Bill's reaction to your last outburst, you see that he seems more relaxed, now.  Perhaps he really does have the ability to bury the past!  He says, "Yes, they have a fine selection, and it's always prepared to perfection.  Have you decided what you're going to have?"
+
+"Well, since you seem to know this place, why don't you pick out something that you know is really special?"
+
+Bill nods, and studies the menu.  "Ah, I know just the dish!"
+
+At that moment, a waiter appears.  He's a tall, wirey fellow with a thin mustache gracing his boney face.  "Are we ready to order?" he asks.
+
+Bill looks up at the waiter with a start and asks, "Lyons?"
+
+The waiter looks surprised.  "Why, yes.  How did you know?"
+
+Bill grins.  "Your accent.  Just a guess.  It's harder to pick it out when somebody's speaking English, but ... well, I got it right after all!  Did you ever visit 'Bistro Chez Louis'?"
+
+The two chatter for a while about their exploits in Lyons.  But finally, the waiter notices the critical gaze of the maitre-d' and repeats, "Are we ready to order, then?"
+
+Bill replies, "Pour nous, numero cinquante".  The waiter bows slightly and scurries away.
+
+"What did you order?" you ask.
+
+His eyes shine as he says, "Get your taste-buds ready for the experience of a life-time!  French restaurants aren't known for their pasta, but this is an incredible concoction of Fettucine Verdi avec Jambon et Fromage."  He leans forward in his enthusiasm.  "It's not the basics that make this dish special.  It's the spices!  I've had this dish many times and -- for the life of me -- I can't figure out what the spices are!  Oh, sure, I can spot the obvious ones, such as oregano and estragon -- pepper, of course -- but there's something extra they add, and I JUST can't figure what it is!"
+
+1 --  I suggest that the secret ingredient is salt. 2 --  I nod a lot. 3 --  I'm a gourmet, and I can probably figure out the magic formula.
+
+> 2
+[ At the Restaurant                                      Score: 0  Moves: 22 ]
+That's a considerate reaction.  And let's face it:  why get into a big debate
+when there's a yummy meal coming up?
+  1 --  Continue
+
+> 1
+[ At the Restaurant                                      Score: 0  Moves: 23 ]
+You and Bill chat pleasantly about meaningless things as you await your meal. One thing catches your eye:  Bill surreptitiously picks up the wine list, scowls briefly, and deposits it on the table behind him.  You don't comment on this.
+
+The waiter returns with two steaming plates.
+
+1 --  I'd like to know more about the waiter. 2 --  Who cares about the waiter?  Let's eat!
+
+> 2
+[ At the Restaurant                                      Score: 0  Moves: 24 ]
+Good company makes for good appetite, so you pick up your fork and attack the pasta with relish.  (No, no, the pasta doesn't have relish on it.  You're relishing the pasta.  Okay?)
+
+Your tastebuds soar with ecstasy!  The flavour-centers of your brain are singing with joy!  Even your gums are enjoying this!
+
+"This is quite good," you concede.
+
+Bill nods and continues eating.  Little is said until you both finish eating. You have a strong urge to lick the plate clean.
+
+"Well," says Bill, "was I right about that dish?"
+
+  1 --  "Yes, you certainly were right!"
+  2 --  "Not bad!"
+
+> 1
+[ At the Restaurant                                      Score: 0  Moves: 25 ]
+Bill orders dessert.  The waiter brings you a tasty spice cake.  No icing, not too sweet.  A perfect sequel to the main course.  You chat some more, and linger dreamily over coffee.  Bill tells you that the waiter is personally responsible for making the coffee and that he makes the best coffee in the world.  Sipping the hot, fragrant brew, you have no reason to doubt it.
+
+You are relaxed and ... happy!  And it's not just the food that's making you feel this way.
+
+You're glowing with enjoyment.  When Bill speaks, you hang on his every word. Music is playing in your head.  You're a little short of breath.
+
+  1 --  What does it all mean?
+  2 --  Ahh, yes!  Here we go down that old roller-coaster, again!
+
+> 2
+[ At the Restaurant                                      Score: 0  Moves: 26 ]
+Yes, Amy!  It seems that old magic spell has once again grabbed you!  Your heart is doing cartwheels!  You have a desperate desire to get shipwrecked with Bill on a desert island.
+
+WOW!
+
+(Let's take a moment to catch our breath and think snuggly thoughts.)
+
+You're suddenly burning with curiousity:  how is it that such a hunk is unattached?  You deftly swing the conversation around to "friends", trying to find out something about his last girlfriend, but it doesn't work.
+
+The waiter arrives with that little platter that you always dread.  He places it in front of Bill.
+
+You quickly say, "So, what does my part come to?"
+
+"Thanks for the offer, but I can handle it.  I just got a royalty cheque from my poetry collection."
+
+"You write poetry?" you blurt out.
+
+"Yes," he says absently.  He reaches into the inner pocket of his suit and pulls out a billfold.  As he does so, a napkin falls out and flutters to the table.  You notice that it's covered in ball-point pen scribbling.
+
+1 --  I grab it and daintily wipe my mouth with it. 2 --  I ask, "What's that?"
+
+> 2
+[ At the Restaurant                                      Score: 0  Moves: 27 ]
+Bill stares at the napkin in surprise.  "Oh, dear," he mutters.  He smoothes it reverently, folds it, and places it in his left pocket.
+
+"That was a poem I was writing for my ... ex-fiancee."
+
+"Oh," you reply.
+
+You notice that he's not looking at you.  He's now looking THROUGH you. He seems lost in some poignant reverie.  When he comes back to reality, he speaks haltingly and his pain is evident.
+
+"Her name was Julie.  I was going to ask her to move up the wedding date with that poem."  He brightens up a bit.  "It was going to be cast in a Shakespearian mode.  I re-read 'Romeo and Juliet' and I consulted with a local thespian company to check on the fine points.  But ..." he deflates slightly, "it never came to pass."
+
+"What happened?" you ask tremulously.
+
+His head snaps up and he replies, somewhat savagely, "The past is the past. I'd rather not go into it.  Let's blow this joint."  He stands up, hurls some bills on the table and gestures towards the door.
+
+You follow after him meekly, mumbling platitudes.
+
+Once outside, Bill takes a deep breath of fresh air.  His dark mood has passed like a brief summer thundershower.  "Let's head into town," he suggests. "I think San Franscisco has some of the best window-shopping around."
+
+1 --  I press him on the subject of his ex-fiancee. 2 --  I agree with him because I like window-shopping. 3 --  I agree with him even though I abhor window-shopping.
+
+> 2
+[ In Bill's Car                                          Score: 0  Moves: 28 ]
+As you're getting into the car, Bill says, "Sorry if I snapped at you.  I really loved Julie, you know.  She was intelligent, she was witty, and she was beautiful.  Oh, was she beautiful!"
+
+Suddenly, his expression changes.  He obviously realizes that he's putting you on the spot:  can YOU be as intelligent, witty, and beautiful?
+
+You try to come to his rescue by attempting to steer away from the subject. Even as you speak, you realize that your approach isn't quite right.  But your emotions are in turmoil, and you're fighting a reckless urge to hug him and soothe his torment.
+
+"I know a girl named Julie," you say brightly.  "Isn't it amazing, the way there are so many weird coincidences in life?"
+
+"Coincidences, yes," he says distantly.  "What was -- I mean, what is she like?"
+
+You want to terminate this line of inquiry and move on to other subjects. So you deliberately play down your friend's charms.
+
+  1 --  Why would I do that?
+  2 --  That makes sense.
+
+> 2
+[ In Bill's Car                                          Score: 0  Moves: 29 ]
+"Oh, nothing special," you tell him.  "Just a girl I know.  She's okay, I guess.  Not what you'd call 'beautiful' by any stretch of the imagination!"
+
+You snicker.  "In fact, I know a few guys who say she's a real dog!"
+
+Bill jerks as if he's grabbed a wire carrying 10,000 volts.  "Don't you EVER say that about ANYBODY!" he bellows.  Then, looking a little sheepish, he explains, somewhat lamely, "It's just not fair to judge people that way."
+
+  1 --  I think he's over-reacting.
+  2 --  I don't quite understand what's going on with this guy. 3 --  I guess he's right.
+
+> 3
+[ In Bill's Car                                          Score: 0  Moves: 30 ]
+Behind the wheel of the car, Bill brightens up considerably.  As you charge down the highway, the crisp country air refreshes you.  It's still difficult to talk above the slipstream and the unmuted growl of the engine, but you can plainly see a smile on his face, which greatly diminishes your unease.  And from time to time, he glances at you and his eyes shine enchantingly.  You settle back comfortably in the seat and watch the approaching lights of San Franscisco.
+
+You ponder the situation.  The evening has been plagued by blunders.  But surely you couldn't have known about his parents, or his distaste for certain words.  How does it all fit together?
+
+But above all, one question burns in your mind...
+
+1 --  How do I skip ahead to the sexy dirty parts? 2 --  Does he like me?
+
+> 2
+[ In Bill's Car                                          Score: 0  Moves: 31 ]
+In his frequent glances, you can see in his eyes that he really does like you.  You also notice that he glares accusingly at the gas gauge, which is obviously not as close to empty as he'd like it to be.
+
+The lights of the city rush towards you.  As the car slows down, you're once again able to talk.  "Window-shopping!" you say.  Somehow, with the present company, it sounds like a mysterious, exciting event.
+
+He skilfully guides the car into a tight parking space, cutting the engine as you roll to a stop.  "Window-shopping!" he assents.  You giggle lightly, evoking one of his magical smiles.
+
+  1 -- Continue
+
+> 1
+[ Shopping                                               Score: 0  Moves: 32 ]
+The next hour passes very pleasantly.  Arm in arm, you wander along the streets.  Not in a hurry.  Going nowhere in particular.  You stop from time to time and comment on the items behind the glass.  He demonstrates a detailed knowledge of Swiss watches, French pastries, Japanese bonsai, Indian carvings, Turkish rugs and generally has an amusing anecdote to relate to any particular store's wares.
+
+It's a splendid, entertaining way to pass time!  And it's giving you a chance to learn more about Bill's personality and background.
+
+One particular episode gives you some insight..
+
+You're passing by a pet shop and an adorable cutesy-wutsey itsy-bitsy puppywuppykins catches your eye.  "Ooo, what a nice little doggy!" you shriek with delight.
+
+Bill puts on a stoney face.  "Let's move on," he grumbles.
+
+You deduce that Bill is one of those fanatic cat-lovers.  You resolve to ignore any pet shops that don't give prominence to adorable cutesy-wutsey itsy-bitsy snuggle-soft huggable playful galavanting kitty-kats!
+
+You suddenly note that -- quite naturally -- his arm has slipped around your
+waist.  You're walking close together, and passers-by nod knowingly.
+  1 --  Continue
+
+> 1
+[ Shopping                                               Score: 0  Moves: 33 ]
+Guess what happens next?
+
+1 --  I've got a good idea, but I'll wait and see. 2 --  I have no idea whatsoever, so I HAVE to wait and see. 3 --  We spend another hour window-shopping.
+
+> 1
+[ Shopping                                               Score: 0  Moves: 34 ]
+You pause by a china shop.  "Oh, there's a beautiful vase!" he exclaims. "Here, step into the doorway; you can see it better."
+
+You join him in the cosy alcove of the doorway and invitingly bump your hip against him.  He slips his arm around you.  "I guess you can't see it better from here, after all.  The lighting's terrible."
+
+"Yes," you concur, "it's pretty dark here."
+
+"Yes," he says, moving closer.  "I don't think anybody could see anything in here, do you?"
+
+"No, no," you reply, "I don't think that anybody..."
+
+His lips meet yours and he holds you gently but firmly.  He strokes your hair sensuously; you can barely hear his laboured breathing over the hammering of your heart.  The moment builds; you want him to hold you forever and ever!  You squeeze him tightly, feeling his taut muscles yield in response, bringing you ever closer.
+
+Your emotions are in turmoil.  You feel that this is happening too fast, too soon.  Part of you insists that you pull away, yet ... it feels so good!  You want to be cautious.  But -- no!  This is real!  This is wonderful!  You press your lips against his with strong resolve and ever-growing passion.
+
+His grip relaxes slightly and his burning lips move to caress your forehead. He gazes down into your eyes.  "Well," he says inadequately.
+
+"Yes.  Well," you agree.  A sudden thought occurs to you, and you glance out into the street.  "Uh, it's not as dark here as I thought."
+
+He nods and licks his lips delicately.  "Shall we go back to my car, then?"
+
+1 --  No, I don't think so.  Get me out of this, author! 2 --  Let's go back to the car.
+
+> 2
+[ By Bill's Car                                          Score: 0  Moves: 35 ]
+The evening's chill is setting in as you stroll back to the car.  Bill draws you closer and you enjoy sharing the warmth.
+
+The lights of San Franscisco are sparkling magically.  It's as if you're seeing them for the first time.  You feel full of giddy energy.
+
+"What shall we do next?" you ask.
+
+"A movie, perhaps?" suggests Bill.
+
+1 --  I agree that a movie would be nice. 2 --  I suggest we head back to my place; there's a really good show on TV.
+
+> 2
+[ By Bill's Car                                          Score: 0  Moves: 36 ]
+"That sounds like fun," replies Bill.  "Ah, here's the car.  What time does this show start?"
+
+1 --  I just made that up -- I don't have a particular show in mind. 2 --  Hey, there really IS a good show on!  I mean it!  Really!
+
+> 2
+[ By Bill's Car                                          Score: 0  Moves: 37 ]
+Sure, sure.
+
+Millions wouldn't believe you.
+
+In fact, I don't believe you, either!
+
+Get into the car, you rascal!
+  1 --  Continue
+
+> 1
+[ In Bill's Car                                          Score: 0  Moves: 38 ]
+You settle into the seat as Bill cranks the engine to life.  Once again, because of the noise of the engine and the slipstream, you're alone with your thoughts.
+
+1 --  What the heck IS a slipstream, anyway? 2 --  I already know what it is.  What am I thinking about so hard? 3 --  I don't know and I don't care.  What's on my mind?
+
+> 2
+[ In Bill's Car                                          Score: 0  Moves: 39 ]
+You look at Bill.  He's got his attention on the road (which is as it should be).  There's no denying he's stunningly handsome.  But he seems to have a lot of ... secrets.  Why won't he talk about his parents or his ex-fiancee? Why is he so upset by certain words?  Was it wise to invite him over to your place?
+
+Presently, you arrive at your place.  Bill kills the engine, slings one arm over the seat, turning to face you.  "Here we are!"
+
+1 --  I think I'd better find out about his "secrets" before we go on. 2 --  I'm sure he's a nice enough guy.  Let's go on inside.
+
+> 2
+[ In Bill's Car                                          Score: 0  Moves: 40 ]
+Bill hops out of the car, not deigning to use the door.  (It's a convertible, remember!  He's FIT, but not fit enough to jump through a roof!)
+
+"Let me get the door for you," he says eagerly, as he trots around to your side.  Either he's a real gentleman, or he's embarrassed that the doors stick.
+
+You take a quick, covert peek at yourself in the rear-view mirror before getting out of the car.  Gad, you're lovely!
+
+  1 --  How true!
+  2 --  Yes, I can agree with that!
+  3 --  No doubt about it!
+
+> 1
+[ Your Apartment                                         Score: 0  Moves: 41 ]
+That's the spirit!
+
+Once inside, you suggest that Bill turn on the TV and get comfortable on the sofa, while you freshen up.
+
+In the inner sanctum of the washroom, you check out your make-up carefully and verify that your deodorant and perfume are doing their jobs properly.  You brush your teeth, fluff up your hair a bit, and stand back for a critical appraisal.
+
+"Mirror, mirror, on the wall.  Who's the fairest of them all?"
+
+You say this to yourself -- not out loud.  But you feel that if he'd heard you, he wouldn't have hesitated to tell you that YOU are the fairest of them all!  That's how he's affecting you; he makes you feel so ... beautiful!
+
+But your blissful mood is momentarily soured by a passing thought:  What do you do now?  What is he going to want from you?  And when he wants what he wants will you want him to want that?
+
+There's only one way to find out, Amy!  See if you can pick the right one:
+
+  1 --  Mail him a questionnaire.
+  2 --  Go on out there! 3 --  Lock the bathroom and hope he forgets you're in there.
+
+> 2
+[ Your Apartment                                         Score: 0  Moves: 42 ]
+Bill looks up as you come out of the bathroom.  He's got the TV on, but the sound is turned WAY down.
+
+"What are you watching?" you ask.
+
+"A documentary."
+
+"Oh?  What's it about?"
+
+"Primate mating rituals."
+
+Uh-oh!  This is moving a little too fast!  You think quickly.  There's one strategy that might cool his jets.  It's a calculated risk, but it's worked for you many times before.  "I think Star Trek is on, right now..."
+
+"All RIGHT!" he exclaims, leaping at the dial.
+
+Yup!  Worked again!
+
+As the exploits of the Starship Enterprise hold his attention, you sit down beside him.  He's engrossed in the show.  A little TOO engrossed, for your taste.  You wanted to cool his jets, but now he's going Warp 9 in the opposite direction.
+
+You emit a polite little cough.
+
+"Oh," he says, "I didn't mean to ignore you!  Anyway, this is a repeat."
+
+"No, you go ahead and watch, if you want."
+
+Do you REALLY want him to "go ahead and watch"?
+
+1 --  No, I just wanted to see what he'd do if I said that. 2 --  Sure, let him watch!
+
+> 1
+[ Your Apartment                                         Score: 0  Moves: 43 ]
+Bill turns to you.  "I think it's a little loud, don't you?"
+
+The television is barely audible.  "No, it's okay." you say.
+
+"Well, we don't want to wake up the neighbours."  He turns down the volume a little more so that now, if you were to jam your ear right against the speaker, you MIGHT be able to hear what's being said.  He then flips the channel a few times, finally settling on a Disco Revival Telethon.  (The Big Board proclaims "HOUR 157!" and "$000004".)
+
+He returns to the sofa and sits next to you.  REALLY next to you.  The almost-on-top-of-you kind of next to you.  He puts his arm around your shoulder.
+
+  1 --  His "moves" are kind of obvious!
+  2 --  Is this guy ever smooth!
+
+> 1
+[ Your Apartment                                         Score: 0  Moves: 44 ]
+Bill is silent for a moment.  He seems to be reconsidering his approach.
+
+His sense of occasion apparently wins out over his hormones.  He gives you a little more room, so that it's now actually possible for you to breathe. His arm, however, is still around your shoulder.
+
+1 --  I wish he'd take it off my shoulder. 2 --  That's fine.  I like it there.
+
+> 2
+[ Your Apartment                                         Score: 0  Moves: 45 ]
+The TV forgotten, you make small talk.
+
+To call it "small talk" is a bit misleading, however.  Your "small" conversation lasts something like 5 hours.
+
+You find out SO much about him in those 5 hours!  And almost all of it is good!
+
+  1 --  Tell me the nice parts!
+  2 --  Tell me the bad parts.
+
+> 1
+[ Your Apartment                                         Score: 0  Moves: 46 ]
+You find out that ...
+
+Bill is currently doing some volunteer work to help a local hospital deal with some governmental red tape that is preventing them from opening a new wing.
+
+Recently, Bill's poetry collection ALMOST won a very prestigious award, and about a third of the judges are lobbying on his behalf to have the results of the vote reassessed.
+
+Bill recently saved a friend from some extremely unpleasant side-effects by insisting he consult a pharmacologist about the possible interactions of some prescription drugs he was taking.
+
+Bill has lots of money, moves in high circles, knows all the right people, is utterly brilliant, and really wants what he calls "a girl with a good heart".
+
+(Be sure to write letters to all your girl-friends about this, Amy.  I think
+the basic premise of each letter should be something like:  "Nyah-nyahh!")
+  1 --  Continue
+
+> 1
+[ Your Apartment                                         Score: 0  Moves: 47 ]
+It's getting late.  You know you should be tired, but you feel super-charged with energy.  And you DON'T want to let this guy slip away!
+
+But ... it's late!  You really should call it a night!  It's all been very very nice, but ...
+
+Oh, darn it!  You've got to make a decision!
+
+1 --  I make it clear to him that he's welcome to spend the night here. 2 --  This is our first date.  Let's not go overboard.
+
+> 1
+[ Your Apartment                                         Score: 0  Moves: 48 ]
+As you snuggle up to him, Bill gets your message.  It's hard NOT to get your message.  You're broadcasting it at 100,000 watts!
+
+But that's good communication.  Words aren't necessary.
+
+He takes you in his arms and looks at you ever so warmly.  You are lost in the sparkling pools of his bright blue eyes.
+
+"You are SO beautiful!" he says feelingly.  "I --" he falters.  "I --"
+
+He can't seem to finish the sentence.  But he gathers his wits and speaks candidly.  "I ... want you," he says, simply.
+
+You worry, for a moment, not quite sure how to interpret his words.  Does he want you -- for you?  Or is just a physical thing?
+
+You survey his face -- the tightened lines around his eyes, the grim desperate tightening of his mouth, the hopefulness depicted by the raised muscles above his cheek-bones.
+
+And suddenly, you know.  You know it's true.  He wants you!  He yearns for you.  You can see in his eyes that he needs you to make him complete.
+
+  1 --  How nice.
+  2 --  Wow!
+
+> 2
+[ Your Apartment                                     Score: 10000  Moves: 48 ]
+Yes, WOW's the word!  Remember that word!  A relationship without WOW is like a day without sunshine!
+
+Your trembling lips meet his ... and ...
+
+ ════   ░██           ░██  ░█████████████  ░██           ░██  ░██   ════
+ ════   ░██           ░██  ░██        ░██  ░██           ░██  ░██   ════
+ ════   ░██           ░██  ░██        ░██  ░██           ░██  ░██   ════
+ ════   ░██    ░██    ░██  ░██        ░██  ░██    ░██    ░██  ░██   ════
+ ════   ░██    ░██    ░██  ░██        ░██  ░██    ░██    ░██  ░██   ════
+ ════   ░██    ░██    ░██  ░██        ░██  ░██    ░██    ░██        ════
+ ════   ░███████ ░███████  ░█████████████  ░███████ ░███████  ░██   ════
+
+                    Is this guy ever a good kisser!
+
+I leave it to your imagination what happened next.
+
+Sure, sure, you might want to read all about it, but would you really want me standing there, taking notes?
+
+So I don't know what went on.  But there are ways I can figure it out.
+
+The next morning, Bill was seen buying eggs and milk at the corner store.  For some reason, he seemed extremely cheerful.
+
+He was last seen heading back to your place, whistling a happy tune.  People he passed looked at him rather strangely, wondering how anybody could be so full of life, this early in the day.
+
+His mood became even brighter as he approached your door.  There you were, arms open, awaiting the return of your knight in shining armour, with the eggs and milk!
+
+I strongly suspect you didn't get around to making breakfast until noon.
+
+***** You have won! *****
+
+Your score is 10000 (out of 10000 possible). You have visited 50 locations (out of 149 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

@@ -1,0 +1,119 @@
+# The Pyramid of Muna: bus to the ruins, pay Jose, uncover and read the four wall
+# carvings, open the pyramid with the star, sit in the chair, return the emerald,
+# rub the carvings, take circle+square from the stone box, ride the platform down,
+# win the four spheres (charity / father-creator / electromagnetic / scorpio),
+# ride back up, fetch the emerald again for its treasure points, push the circle.
+# Ends 360 of a nominal 365 (the source only contains 360 points).
+
+get all
+south
+ask clerk about bus
+board bus
+give coins to driver
+exit bus
+east
+east
+open wallet
+pay jose with bills
+remove moss
+read bull
+northeast
+remove moss
+read man
+southeast
+remove moss
+read eagle
+southwest
+remove moss
+read lion
+northeast
+put star in recess
+get star
+west
+light flashlight
+west
+west
+sit in chair
+y
+north
+west
+get emerald
+put emerald on pedestal
+south
+rub carvings
+south
+west
+west
+open box
+get circle
+get square
+get parchment
+east
+east
+stand on platform
+put square in square recess
+get square
+north
+ra
+north
+extinguish flashlight
+north
+north
+talk to man
+charity
+get white sphere
+south
+south
+push door
+light flashlight
+south
+southwest
+mu
+west
+west
+west
+talk to bull
+father-creator
+south
+get red sphere
+north
+east
+east
+push door
+east
+southeast
+ta
+south
+south
+east
+talk to lion
+electromagnetic
+west
+south
+get blue sphere
+north
+north
+push door
+north
+northeast
+la
+east
+east
+talk to eagle
+scorpio
+enter sea
+get yellow sphere
+exit sea
+west
+push door
+west
+west
+stand on platform
+put circle in circular recess
+north
+north
+get emerald
+south
+south
+stand on platform
+push circle

@@ -571,7 +571,7 @@ In de woonkamer. Er staan wat oude meubels, die echter wel hun beste tijd
 gehad hebben. Alles is bedekt met een dikke laag stof. In het noorden ligt
 een keuken. Een open deur in het westen geeft uitzicht op de hal.
    In een hoek van de kamer zie je een staande klok.
-      Je ziet een koperen slinger.
+      Je ziet een koperen slinger. (in the klok)
 
 Wat ga je nu doen? > w
 
@@ -2177,7 +2177,7 @@ Je legt een vettige oliekan neer.
 Wat ga je nu doen? > open flesje
 [ in een kelderruimte                                  Score: 74  Moves: 371 ]
 Met enige moeite open je het flesje.
-   ronde pil
+   Je ziet een ronde pil.
 
 Wat ga je nu doen? > pak pil
 [ in een kelderruimte                                  Score: 75  Moves: 372 ]
@@ -3687,8 +3687,7 @@ ademt een luxueuze en comfortabele sfeer.
 Wat ga je nu doen? > onderzoek tafel
 [ in woongedeelte kasteel                              Score: 95  Moves: 618 ]
 Het is een zeer massieve en vrijwel lege mahoniehouten tafel.
-Which contains:
-   Je ziet een verkreukeld dokument liggen.
+      Je ziet een verkreukeld dokument liggen. (in the tafel)
    Je ziet een verkreukeld dokument liggen.
 
 Wat ga je nu doen? > lees dokument

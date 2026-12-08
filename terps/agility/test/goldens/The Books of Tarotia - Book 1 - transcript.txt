@@ -114,7 +114,7 @@ To the north, is a large castle, with a tiny village in front of it. There are
 many peasants and merchants running around in the village streets. Just below
 you is a forest, and to the south there is a high plateau.
    A small bird's next is snug between two branches.
-      A little red bird is sleeping. ( in the nest )
+      A little red bird is sleeping. (in the nest)
 
 > get bird
 [ Tree top                                               Score: 0  Moves: 10 ]
@@ -137,7 +137,7 @@ This is a small clearing. To your north lies a village, and a small cave seems t
 This is a small cave, and also the home of an old hermit. He has many items
 lying on the floor.
    A heavy, iron cauldron is in the middle of the cave.
-      A foul-smelling brew is cooking. ( in the cauldron )
+      A foul-smelling brew is cooking. (in the cauldron)
    A tall, wooden cabinet is pushed against the far wall.
    An old hermit paces around the cave.
 
@@ -668,7 +668,7 @@ This is the town square. A beautiful courtyard is to your west, while a small
 apothocary is to your east. You are also standing before a large castle, and
 its gate is to your north.
    A broken clamshell is lying on the street.
-      A perfect pearl is shining in the sun. ( in the clamshell )
+      A perfect pearl is shining in the sun. (in the clamshell)
 
 > get pearl
 [ Town Square                                          Score: 95  Moves: 104 ]

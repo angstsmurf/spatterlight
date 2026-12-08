@@ -90,7 +90,7 @@ leads north.  The flashlight flickers on and off, but finally stays on.
 This is a small entry hall.  An arch leads south to a corridor; smaller arches
 lead east and west.  Another passage goes north.
    There is a metal desk near the door.
-      There is a small drawer.
+      There is a small drawer. (in the desk)
 
 > open drawer
 [ Entry Hall                                             Score: 1  Moves: 10 ]
@@ -118,7 +118,7 @@ You pick up the rt module.
 This is a small entry hall.  An arch leads south to a corridor; smaller arches
 lead east and west.  Another passage goes north.
    There is a metal desk near the door.
-      There is a small drawer.
+      There is a small drawer. (in the desk)
 
 > s
 [ N End of Corridor                                      Score: 3  Moves: 15 ]

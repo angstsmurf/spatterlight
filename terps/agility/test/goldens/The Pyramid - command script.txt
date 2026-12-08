@@ -1,0 +1,107 @@
+# The Pyramid: haggle for the corkscrew, taxi to the shop for the amulet, museum
+# (matches, lamp, coin, scroll, mummy), sarcophagus into the past, urn + oil vial,
+# keys from the guard room, escape the gaol, trade the keyring for the sailor's
+# flag, resurrect the pharao (amulet, oil in urn, spill), take his jewels, hoist
+# the flag to return, taxi + bus to the airport, take and examine LIFF.
+# Ends 146 (nominal maximum 105; urn and coin are still carried).
+
+west
+open box
+take corkscrew
+negotiate
+east
+east
+whistle
+pay driver
+north
+talk to clerk
+buy amulet
+whistle
+west
+north
+north
+open counter
+take matches
+west
+examine display
+take all
+east
+east
+insert coin
+take scroll
+west
+north
+take mummy
+open sarcophagus
+enter sarcophagus
+light lamp
+north
+north
+take urn
+take vial
+open vial
+drop corkscrew
+south
+south
+drop mummy
+fill lamp
+west
+examine remains
+take keys
+east
+south
+south
+south
+south
+east
+east
+open door
+east
+east
+north
+north
+ask sailor about pharao
+trade keyring for flag
+south
+south
+west
+west
+south
+north
+northeast
+west
+north
+north
+north
+fill lamp
+light lamp
+north
+wear amulet
+open urn
+pour oil into urn
+spill urn
+north
+north
+open chest
+take jewels
+south
+south
+east
+up
+hoist flag
+down
+west
+south
+south
+south
+south
+whistle
+west
+south
+turn crank
+open machine
+take ticket
+show ticket
+sit
+take liff
+examine liff

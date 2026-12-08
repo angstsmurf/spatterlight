@@ -464,6 +464,8 @@ int musiccmd(int cmd,int song); /* songlist[song] */
 /* --------------------------------------------------------------------	*/
 /* init_interface() (in os_?????.c) is responsible for initializing these */
 global rbool par_fill_on, center_on;
+global rbool list_line; /* The line being written is one entry of an object
+			   list; the front end may keep its line break */
 global rbool textbold;  /* Is the text currently bold? */
 
 void wait_return(void);

@@ -545,7 +545,6 @@ some of which seem to be empty. There are several rows of wooden barrels to the
 one side, not all of them the same color,  as well as a row of metal drums.   A
 wine rack is against the opposite wall from the barrels.  You hear snoring from
 somewhere in one of the dark corners.
-      There are many bottles. (Inside wine rack)
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1950,7 +1949,7 @@ you on the hill to the south.   This part of the  town square has an open stall
 set up on it  that the tax collector  uses to  shelter himself  from the fierce
 sun while he robs the people of their hard earned goods and coin.
    The tax collector is laying dead at your feet.
-      There is a bag. ( on the tax collector')
+      There is a bag. (in the tax collector)
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.

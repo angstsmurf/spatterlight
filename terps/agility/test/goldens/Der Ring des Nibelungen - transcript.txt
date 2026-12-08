@@ -436,7 +436,8 @@ You stride forward, seeming to part the flames with your very willpower. Which i
 
 You stand near the top of a massive mountain in a deep bowl formed by surrounding rock walls; there is no exit except for a torturous path leading upwards to the uttermost highest point on the mountain, where you can see, occasionally, a reflective glint. The entire bowl of rock in which you stand is surrounded by leaping flames.
 
-A large obelisk, made of black glass, is here. There's an unusually-shaped hole on the front of the obelisk.
+   A large obelisk, made of black glass, is here.
+   There's an unusually-shaped hole on the front of the obelisk.
 
 > put letter opener in hole
 [ Brunnhilde's Rock                                    Score: 315  Moves: 69 ]
@@ -444,7 +445,8 @@ As you insert the OPENER into the hole, you feel a surge of energy! Backing away
 
 You stand near the top of a massive mountain in a deep bowl formed by surrounding rock walls; there is no exit except for a torturous path leading upwards to the uttermost highest point on the mountain, where you can see, occasionally, a reflective glint. The entire bowl of rock in which you stand is surrounded by leaping flames.
 
-A large obelisk, made of black glass, is here. A beautiful woman is sleeping here, inside the obelisk.
+   A large obelisk, made of black glass, is here.
+   A beautiful woman is sleeping here, inside the obelisk.
 
 > kiss woman
 [ Brunnhilde's Rock                                    Score: 315  Moves: 70 ]
@@ -460,7 +462,8 @@ You rise, stretch, scratch. Smile.
 
 You stand near the top of a massive mountain in a deep bowl formed by surrounding rock walls; there is no exit except for a torturous path leading upwards to the uttermost highest point on the mountain, where you can see, occasionally, a reflective glint. The entire bowl of rock in which you stand is surrounded by leaping flames.
 
-A large obelisk, made of black glass, is here. Brunnhilde, the maiden warrior goddess, follows you.
+   A large obelisk, made of black glass, is here.
+   Brunnhilde, the maiden warrior goddess, follows you.
 
 > u
 [ Entryway                                             Score: 315  Moves: 72 ]

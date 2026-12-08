@@ -1,0 +1,213 @@
+# Magic Mansion (Denise Sawicki) -- WON, 33/33 (recompiled build).
+# Ring out of the cell, soap the cat, choke/save the dog, flower jewels, library book, safe:
+# dollars + eraser, box from the secret room stashed in the pink servants' room; back in the
+# cell for the wizard's turn-105 check; servant disguise, silver key, erase the certificate's
+# bar, name the wizard backwards; outside: letter -> paper airplane, collar, raft, coin; the dog
+# carries the plane to each runway; fly W,D to the shop road, then S,S,SW,S,E,SE,D and home.
+
+look floor
+wear ring
+w
+get soap
+e
+e
+look
+look
+throw soap at cat
+e
+look
+look
+look
+nw
+w
+u
+s
+e
+e
+open refrigerator
+get chicken
+eat chicken
+w
+nw
+throw bone at dog
+get bone
+w
+w
+open flower
+dig flower
+ne
+u
+w
+look books
+e
+e
+turn sixteentwelvefifteense
+s
+get dollars
+get eraser
+n
+lock safe
+e
+s
+e
+get box
+w
+n
+w
+w
+u
+w
+s
+drop all
+get apron
+get cap
+n
+e
+d
+d
+d
+e
+se
+w
+stay dog
+w
+w
+remove ring
+drop apron
+drop cap
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+w
+get all
+wear ring
+wear apron
+wear cap
+e
+e
+come dog
+e
+nw
+w
+w
+u
+u
+e
+e
+e
+get key
+w
+w
+u
+w
+s
+unlock box with key
+open box
+get certificate
+get eraser
+erase bar
+read certificate
+drop certificate
+drop eraser
+get diamond ring
+get bracelet
+get book
+get dollars
+n
+e
+d
+d
+nameipelprup
+d
+w
+argaharg
+open mailbox
+get envelope
+open envelope
+get letter
+make airplane
+stay dog
+n
+look
+get collar
+se
+enter pool
+deflate raft
+get raft
+exit
+s
+argaharg
+enter limousine
+get coin
+exit
+push button
+w
+throw airplane
+drop all
+get airplane
+come dog
+put airplane on dog
+get all
+w
+s
+drop all
+get airplane
+drop airplane
+get all
+enter airplane
+push button
+w
+d
+disembark airplane
+drop all
+get airplane
+put airplane on dog
+get all
+n
+drop all
+get airplane
+drop airplane
+get all
+enter airplane
+push button
+s
+s
+sw
+s
+e
+se
+d
+disembark airplane
+w

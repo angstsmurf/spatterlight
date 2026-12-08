@@ -44,7 +44,9 @@ You are in the banqueting hall.  There are tables and benches here. There is a d
 
 The room is lit by some high inaccessible windows, and a gallery runs round the hall, also totally inaccessible.
 
-There's a substantial fire in the fireplace on the West Wall. There's a tureen of Brown Windsor Soup here. There's a tapestry hanging on the wall.
+     There's a substantial fire in the fireplace on the West Wall.
+     There's a tureen of Brown Windsor Soup here.
+     There's a tapestry hanging on the wall.
 
 > read agreement
 [ Banqueting Hall                                         Score: 0  Moves: 1 ]
@@ -86,7 +88,9 @@ Banqueting Hall
 
 The room is lit by some high inaccessible windows, and a gallery runs round the hall, also totally inaccessible.
 
-There's a substantial fire in the fireplace on the West Wall. There's a tureen of Brown Windsor Soup here. There's a tapestry hanging on the wall.
+     There's a substantial fire in the fireplace on the West Wall.
+     There's a tureen of Brown Windsor Soup here.
+     There's a tapestry hanging on the wall.
 
 > throw soup on fire
 [ Banqueting Hall                                         Score: 5  Moves: 6 ]
@@ -159,7 +163,8 @@ It was probably once a priest hole - the kind of place in which the Barons of Do
 
 The cell appears to contain only a huge dog.  According to my information, the dog is called Harvey, and people avoid him. ... If they can.
 
-There is a rubber bone lying near your feet. Harvey is here.
+     There is a rubber bone lying near your feet.
+     Harvey is here.
 
 > throw bone
 [ In the Cell                                            Score: 5  Moves: 16 ]
@@ -191,7 +196,9 @@ Banqueting Hall
 
 The room is lit by some high inaccessible windows, and a gallery runs round the hall, also totally inaccessible.
 
-There's a substantial fireplace on the West Wall. There's a tapestry hanging on the wall. There's a soup tureen here.
+     There's a substantial fireplace on the West Wall.
+     There's a tapestry hanging on the wall.
+     There's a soup tureen here.
 
 > turn tapestry
 [ Banqueting Hall                                       Score: 10  Moves: 20 ]
@@ -357,7 +364,8 @@ Unfortunately, half of Baron Doar's books are out on loan, but, luckily, both of
 At one end of the room, the librarian appears to be instructing a large dog in the art of lying on one's back, screaming and begging.  The dog is a slow learner, and is holding the librarian down with one paw while chewing its rubber bone.
 
      There's a red book here.
-     There's a blue book here. The sheet music for Amazing Grace is here.
+     There's a blue book here.
+     The sheet music for Amazing Grace is here.
 
 > get all
 [ Library                                               Score: 15  Moves: 41 ]
@@ -375,7 +383,8 @@ Gallery round Banqueting Hall
 
 There are doorways leading off to North (a bedroom), South (the Library) and West (a study).
 
-There is a rubber bone lying near your feet. Harvey is here.
+     There is a rubber bone lying near your feet.
+     Harvey is here.
 
 > d
 [ An Alcove                                             Score: 15  Moves: 43 ]
@@ -524,7 +533,9 @@ Banqueting Hall
 The room is lit by some high inaccessible windows, and a gallery runs round the hall, also totally inaccessible.
 
      There is a comfy armchair here.
-     There's a secret cupboard on the wall. There's a substantial fireplace on the West Wall. There's a soup tureen here.
+     There's a secret cupboard on the wall.
+     There's a substantial fireplace on the West Wall.
+     There's a soup tureen here.
 
 > e
 [ The Anteroom                                          Score: 35  Moves: 63 ]
@@ -560,7 +571,8 @@ Gallery round Banqueting Hall
 
 There are doorways leading off to North (a bedroom), South (the Library) and West (a study).
 
-There is a rubber bone lying near your feet. Harvey is here.
+     There is a rubber bone lying near your feet.
+     Harvey is here.
 
 > w
 [ Study                                                 Score: 35  Moves: 67 ]
@@ -569,7 +581,9 @@ Study
   You are in a study.  It's a tiny room.  The gallery is to the East.
 
      There's a printing press here.
-     .... with a plate holder .... an ink reservoir (abbreviation 'res', folks) .... and a paper hopper
+     .... with a plate holder
+     .... an ink reservoir (abbreviation 'res', folks)
+     .... and a paper hopper
 
 > put handle in press
 [ Study                                                 Score: 35  Moves: 68 ]
@@ -613,7 +627,8 @@ Gallery round Banqueting Hall
 
 There are doorways leading off to North (a bedroom), South (the Library) and West (a study).
 
-There is a rubber bone lying near your feet. Harvey is here.
+     There is a rubber bone lying near your feet.
+     Harvey is here.
 
 > d
 [ An Alcove                                             Score: 40  Moves: 76 ]
@@ -641,7 +656,9 @@ Banqueting Hall
 The room is lit by some high inaccessible windows, and a gallery runs round the hall, also totally inaccessible.
 
      There is a comfy armchair here.
-     There's a secret cupboard on the wall. There's a substantial fireplace on the West Wall. There's a soup tureen here.
+     There's a secret cupboard on the wall.
+     There's a substantial fireplace on the West Wall.
+     There's a soup tureen here.
 
 > sit
 [ Banqueting Hall                                       Score: 40  Moves: 79 ]
@@ -805,7 +822,8 @@ There is definitely something wrong, but you can't put your finger on it.... Wha
 The Courtyard of ... you know.
   You are in a magnificent courtyard.  To the North is a beautiful palace with a large arched doorway, whose interior is lit by cunning skylights.
 
-There's a flattened fence littering the Courtyard here.. Quince is here in the form of a mouse
+     There's a flattened fence littering the Courtyard here..
+     Quince is here in the form of a mouse
 
 > drink vial
 [ The Courtyard of ... you know.                       Score: 50  Moves: 102 ]
@@ -832,7 +850,8 @@ Really?  It looks to me like a one-roomed shack with no door, holes in the roof,
 
 However, such is the power of T M F K A Q, that it probably appears to you to be a magnificent palace.
 
-There's a copy of the Frog-Keeper's Yearbook here. The floor here is littered with frogs.
+     There's a copy of the Frog-Keeper's Yearbook here.
+     The floor here is littered with frogs.
 
 > say grep
 [ The Palace of ... old whatsit                        Score: 55  Moves: 104 ]

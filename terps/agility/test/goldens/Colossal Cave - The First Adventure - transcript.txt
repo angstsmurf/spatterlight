@@ -911,7 +911,7 @@ You just barely manage to squeeze through the tunnel into the next room.
 It is dark. You can't see anything.
 
 > drop emerald
-[ Alcove                                              Score: 167  Moves: 144 ]
+[ Alcove                                              Score: 182  Moves: 144 ]
 You drop the emerald.
 
 > e
@@ -2176,7 +2176,11 @@ You are at the southwest end of the repository.  To one side is a pit full of fi
              ║   Treasure vault.  Keys in main office.   ║
              ╚═══════════════════════════════════════════╝
 
-An iron grate covers a hole in the concrete. A three foot rod with rusty marks on one end lies nearby. There is a little bird in a wicker cage. A small velvet pillow lies on the floor. A huge green fierce snake bars the way!
+   An iron grate covers a hole in the concrete.
+   A three foot rod with rusty marks on one end lies nearby.
+   There is a little bird in a wicker cage.
+   A small velvet pillow lies on the floor.
+   A huge green fierce snake bars the way!
 
 > look
 [ Southwest end of repository                         Score: 326  Moves: 338 ]
@@ -2187,7 +2191,11 @@ You are at the southwest end of the repository.  To one side is a pit full of fi
              ║   Treasure vault.  Keys in main office.   ║
              ╚═══════════════════════════════════════════╝
 
-An iron grate covers a hole in the concrete. A three foot rod with rusty marks on one end lies nearby. There is a little bird in a wicker cage. A small velvet pillow lies on the floor. A huge green fierce snake bars the way!
+   An iron grate covers a hole in the concrete.
+   A three foot rod with rusty marks on one end lies nearby.
+   There is a little bird in a wicker cage.
+   A small velvet pillow lies on the floor.
+   A huge green fierce snake bars the way!
 
 > get rod
 [ Southwest end of repository                         Score: 326  Moves: 339 ]
@@ -2224,7 +2232,10 @@ You are at the southwest end of the repository.  To one side is a pit full of fi
              ║   Treasure vault.  Keys in main office.   ║
              ╚═══════════════════════════════════════════╝
 
-An iron grate covers a hole in the concrete. There is a little bird in a wicker cage. A small velvet pillow lies on the floor. A huge green fierce snake bars the way!
+   An iron grate covers a hole in the concrete.
+   There is a little bird in a wicker cage.
+   A small velvet pillow lies on the floor.
+   A huge green fierce snake bars the way!
 
 > blast
 [ Cave's Main Office                                  Score: 360  Moves: 342 ]

@@ -1,0 +1,45 @@
+# The Murder of Jane Kranz: footprints at the library window, the hair in the victim's hand, the bookcase
+# passage to the wine cellar, the key behind the mirror, the bedroom magazine, the wastebasket letter and
+# the diary in the lumber-room chest (100/100), then SOLUTION and the accusation.
+
+open door
+s
+show card
+go library
+open window
+open hand
+get hair
+lift bookcase
+y
+s
+pull cord
+s
+smash mirror
+y
+get key
+go bedroom
+e
+s
+e
+lift books
+get magazine
+read it
+w
+n
+n
+up
+s
+w
+empty wastebasket
+get letter
+read it
+e
+s
+e
+open chest with key
+get diary
+read it
+solution
+y
+the butler
+score

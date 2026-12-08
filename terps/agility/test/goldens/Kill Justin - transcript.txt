@@ -25,13 +25,15 @@ around your house. Well, enough talk. Let's get started!
 [ Living Room                                             Score: 0  Moves: 0 ]
 This is the living room. Justin sits here on the couch playing a game of Street Fighter 2 and losing miserably. Stairs lead up to the second floor and doors lead off to the north, south, and west.
 
-Justin sits here placidly, waiting for you to put him out of his misery. Your couch is here.
+   Justin sits here placidly, waiting for you to put him out of his misery.
+   Your couch is here.
 
 > w
 [ BATHROOM                                                Score: 0  Moves: 1 ]
 This is the downstairs bathroom. Not much interesting here. It's just your standard bathroom. The living room is east.
 
-A small radio is here. It is currently switched off. A large bathtub is here.
+   A small radio is here. It is currently switched off.
+   A large bathtub is here.
 
 > get radio
 [ BATHROOM                                                Score: 0  Moves: 2 ]
@@ -58,7 +60,8 @@ You pick up the laser pistol.
 [ Living Room                                             Score: 0  Moves: 5 ]
 This is the living room. Justin sits here on the couch playing a game of Street Fighter 2 and losing miserably. Stairs lead up to the second floor and doors lead off to the north, south, and west.
 
-Justin sits here placidly, waiting for you to put him out of his misery. Your couch is here.
+   Justin sits here placidly, waiting for you to put him out of his misery.
+   Your couch is here.
 
 > fire justin with pistol
 [ Living Room                                            Score: 50  Moves: 5 ]

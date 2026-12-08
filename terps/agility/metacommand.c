@@ -1053,7 +1053,12 @@ int scan_metacommand(integer m_actor,int vcode,
 	  if (MAX_REDIR!=0 && ++redirect_count>MAX_REDIR) {
 	    if (!PURE_ERROR) writeln("GAME ERROR: Infinite REDIRECT loop.");
 	    rfree(substack);
-	    return 2;
+	    /* The original runtimes hang here (Quest for the Black
+	       Pearl, ATTACK SMYTHE with no doctor about: its command 130
+	       redirects ATTACK DOCTOR to itself).  The commands have had
+	       their say; leave the turn to the built-in verb rather
+	       than end it without a word. */
+	    return 0;
 	  }
 	  if (DEBUG_AGT_CMD && !supress_debug) {
 	    debugout("   ==>");

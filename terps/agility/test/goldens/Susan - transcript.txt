@@ -173,7 +173,8 @@ Oh, oh! This construction site is a complete tangle of piles of lumber and build
 
 > w
 [ Construction Site                                      Score: 0  Moves: 30 ]
-Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions except down, which is blocked by a large pile of timber. Which way to go now? A large pile of timber covers the hole leading down.
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions except down, which is blocked by a large pile of timber. Which way to go now?
+   A large pile of timber covers the hole leading down.
 
 > lift timber
 [ Construction Site                                     Score: 10  Moves: 31 ]
@@ -195,7 +196,8 @@ You pick up the $20 bill.
 
 > u
 [ Construction Site                                     Score: 10  Moves: 34 ]
-Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions except down, which is blocked by a large pile of timber. Which way to go now? A large pile of timber covers the hole leading down.
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions except down, which is blocked by a large pile of timber. Which way to go now?
+   A large pile of timber covers the hole leading down.
 
 > ne
 [ Construction Site                                     Score: 10  Moves: 35 ]
@@ -239,7 +241,8 @@ Oh, oh! This construction site is a complete tangle of piles of lumber and build
 
 > nw
 [ Construction Site                                     Score: 20  Moves: 43 ]
-Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions except down, which is blocked by a large pile of timber. Which way to go now? A large pile of timber covers the hole leading down.
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions except down, which is blocked by a large pile of timber. Which way to go now?
+   A large pile of timber covers the hole leading down.
 
 > nw
 [ Construction Site                                     Score: 20  Moves: 44 ]

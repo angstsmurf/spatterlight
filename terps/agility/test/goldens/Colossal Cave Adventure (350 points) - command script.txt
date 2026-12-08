@@ -1,0 +1,247 @@
+# Colossal Cave (AGT, Malmberg) - 350/350.  xyzzy in, bird/snake, hall treasures (the pirate robs us once,
+# which is what makes his chest appear), pyramid by PLOVER; plugh+bedquilt: magazine at Witt's End, plant,
+# oil door, eggs to the troll, bear/chain/spices, FEE FIE FOE FOO, emerald, vase+pillow, TURBO home; eggs again,
+# pearl, dragon/rug; last the pirate's den via the crystal bridge - the 15th treasure starts the closing.
+# Wait it out, move the red rod out of the SW end of the repository and BLAST there.
+# "attack dwarf" + "n" (not with bare hands) kills a blocking dwarf; the first "get nugget" is eaten by the axe throw.
+
+
+e
+get lamp
+get cloak
+wear cloak
+xyzzy
+light lamp
+e
+get cage
+w
+w
+w
+get bird
+w
+d
+s
+get nugget
+get nugget
+n
+d
+release bird
+drop cage
+s
+get jewelry
+n
+w
+get coins
+attack dwarf
+n
+e
+n
+get bars
+attack dwarf
+n
+n
+plover
+ne
+get pyramid
+s
+plover
+plugh
+drop pyramid
+get keys
+get food
+get bottle
+plugh
+bedquilt
+d
+get magazine
+attack dwarf
+n
+e
+drop magazine
+e
+w
+w
+w
+w
+d
+pour water
+u
+w
+u
+n
+n
+fill bottle
+s
+s
+d
+s
+d
+pour water
+u
+e
+attack dwarf
+n
+d
+fill bottle
+u
+w
+d
+climb plant
+w
+get eggs
+n
+pour oil
+n
+get trident
+w
+d
+sw
+sw
+ne
+throw eggs
+ne
+barren
+throw food
+unlock chain with keys
+unlock chain with keys
+get bear
+get chain
+w
+n
+n
+ne
+e
+get spices
+w
+s
+w
+w
+sw
+throw bear
+sw
+sw
+d
+fee
+fie
+foe
+foo
+oriental
+n
+w
+drop all
+e
+get emerald
+w
+get lamp
+get trident
+get spices
+get chain
+nw
+s
+get vase
+se
+e
+get pillow
+attack dwarf
+n
+n
+s
+turbo
+drop pillow
+drop vase
+drop spices
+drop chain
+drop emerald
+turbo
+s
+w
+w
+w
+d
+climb plant
+w
+get eggs
+s
+d
+u
+w
+n
+e
+n
+open clam
+d
+d
+get pearl
+u
+u
+s
+slab
+u
+s
+attack dragon
+y
+get rug
+e
+e
+n
+n
+plugh
+drop trident
+drop eggs
+drop pearl
+drop rug
+xyzzy
+get rod
+w
+w
+w
+d
+w
+wave rod
+w
+get diamonds
+drop rod
+attack dwarf
+n
+w
+s
+u
+u
+get nugget
+get bars
+get jewelry
+get coins
+get chest
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+get lamp
+s
+get red rod
+ne
+drop red rod
+s
+blast

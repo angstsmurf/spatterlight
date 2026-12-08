@@ -1,0 +1,1447 @@
+
+Loading game...
+
+     ******************************************************************
+     **                                                              **
+     **                 Zim Greenleaf's Laboratory                   **
+     **                                                              **
+     **                      By Melody Grandy                        **
+     **                                                              **
+     ******************************************************************
+
+     ******************************************************************
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+       _              _
+      |_|      _     |_|               /\         _
+              |_|             _       (  )       |_|
+     =======                 |_|  (\   )  __                      _____
+      ||  |                        )\  (  / \                    |_  _|
+      ||  | |=====================(========| \                    / /
+      ||  | |                      )       |  )   _______________/_/__     ___
+      ||  | |  Zim Greenleaf's Laboratory  | (     \\              /      /
+     //    \|                              |  )     \\            /      /
+____//      \         Version 1.1          |_________\\          /_______\____
+   //        \                             |          \\        /
+  //__________\ ============================         __\\      /__
+   __                                               |_____________|
+  \  \                                By
+   \  \                           Melody Grandy
+    \  \                         Copyright 1991
+ /\  \  \  / \                 21 Hazelwood Street
+/  \  | | /   \          Asheville, North Carolina 28806
+\   \_\  \         If you enjoy this game, $10 would be fair.
+
+Stamping and shivering on the doorstep, your foggy breath blustering about in the night wind, you knock at the heavy door of Dr. Veebris, a (slightly) eccentric scientist.
+
+"Hello!" he cries, delighted to see you.  "Come in out of that nasty weather! Let me SHOW you something!"
+
+You follow the cheerful, bustling fellow to his machinery-crammed lab. Veebris flings out a hand at a huge, imposing piece of equipment he has never named for you before.
+
+"There, my friend!  The Interdimensional Warp Transporter -- if it works! I've been perspiring over this brainchild for years, and I think I'm close, very close to a breakthrough."  Looking at you, he startles as if his manners just hit him.  "You're still shivering, my friend!  May I get you something hot to drink?"
+
+ You nod.  Emphatically!
+ Left alone in the lab, amidst blinking lights and humming -- you really know
+you shouldn't, but you press an Interdimensional Warp Transporter button.
+Mmmmm--pzzzzzzZZap!  A rectangle snaps into existence like a glowing doorway
+in the north wall!  Cautiously, you touch the rectangle -- and your hand
+passes right through the once-solid sheetrock wall!
+          --- HIT ANY KEY ---
+
+o
+
+[ Storage Closet                                          Score: 0  Moves: 0 ]
+From Veebris' ultramodern lab, you enter a closet of blue marble.  Marble? You whirl.  Your hands slap stone.  The portal -- gone!  The faint ozone of humming electrical equipment -- banished!  One gasp of strange new herbal fragrances tells you you aren't in Kansas anymore.
+
+ Above, a glass globe lights the room.  Boxes of gold, silver, and carved wood
+cram the S marble shelves.  You examine the boxes, solid, locked, and too
+stone-heavy to lift.  One box bears a silver plate engraved "Vischtargen
+glass."  Another huge box filling the N closet bears a gold plate engraved:
+"Portal spreader."  W is a tall door with star sapphire knob.
+    Here is a crystal vial.
+
+> open vial
+--W-w-W-ww--WWWWHOOSH!  A cloud of violet vapor mushrooms forth.  You draw back, but the violet cloud enfolds you, clinging.  Your surroundings spread out, enlarge.  No!  YOU are ...
+
+     |                ____________________________               /
+     |                |                          |              |
+     |                |                          |              |
+     |                |                          |              |
+     |                |                          |         *    |
+     |                |     becoming...          |    ___       |
+     |                |         _ ( ))           |   (  ))      |
+     |        *       |        ( )_  shorter...  |  (    ))     |
+     |           _    |   _    (   )    )))    __|_(      )))   |
+     |         _( ))  |  (*)  (     *    ))))_(  |         ))___|_
+     |        (    )) |        (          ))     |   *  ))))    | ))
+     |    ____(     ))|)*     (        )))       |    )))       |  ))  *
+     |   (        *   |))))__(  *         )))    |     )))) *   |   ))__
+     |  (             ))               *   ))))  |      ))))))  |    )  )
+    _|_(            )))    *            )))      |        ))    |   )    )))_
+   ( |       *    ))))|              )))) *      |         ))   |)))      )))
+  (__|              )))))              ))        |        )  )))|      *   ))
+    ((((              | ))))))           ))))))  |      * ))))) |      ))))
+     |(               |____))))))_________))))_)_|              |    )))*
+     |_(______________|      ))             )))  |______________| ))))
+
+                                            _
+                   ________(                 )______________
+      *         __(                      *  )             )))_
+            ___(__                   )))   )))           ))))))______   *
+           (__                    )))      * )))           )))       )
+          (_                 *   )   ))))))))))))))      )))))        )_____
+     _______(                           ))))))))         *  ))))            )_
+    (                  *                   ))       *   ))))))           )))
+   (    *     (                 *            )          )       *      ))))
+__(          (                          *   )))          )____           ))))
+          (                         *     )))))))       *     )        ))))
+   *        (___        And smaller.   *       )))))))      ))    ))))))))))))
+_      *       (____          *             * ))))        )))            ))___
+ (               _(        *                ))         ))))   )       ))))
+  (       ______(                    And littler. ))))))     )))   )))))    __
+*  (     (            *                   )) *         ))))))))  )))       )__
+  (  *    (  *                          )))     *        ))))))))   )))
+_(         (____    *                )))))))))   *          ))))))    )))
+               (                 * )))))))))))))   *     ))))))))   ))
+__              (                ))))))))))))     *    ))))         )_________
+  (              ((          )))))))))))))))))))))))))) ))))))        )
+
+[ Giant closet                                           Score: 25  Moves: 1 ]
+ )_____               ____________________________                   *   __(
+    *  ))            /                             \                    (   *
+     _)))   *       /__                             \            *     ( (
+  __))))           (_*_)                             \                ((( (( *
+ )))) *))         /  \ \       *                      \                  (((__
+ *_))))          /                                     \                *  (((
+ ))) )          /                                       \                   ((
+)))) *         /                     *                   \   *               (
+))            /      *                        *           \
+)            /                                             \
+       *    /              *                                \
+           /                                                 \
+          /                          *                        \
+         /                    *                                \
+        /                                                       \
+       /                               *                         \
+      /                                    *                      \
+     /_____________________________________________________________\
+    / \___________________________________________________________/ \
+___/__/                      And tinier still...                  \__\________
+ The vapor clears -- but you're small enough to fit in Veebris' vest pocket.
+But -- is Veebris the scientist CAPABLE of such a crazy concoction?  If so,
+do you want him to see you this way?  But -- if Veebris invention has sent you
+another place -- or world! -- who or what can help you now?
+
+The closet seems the size of a skyscraper.  S, huge metal and wood boxes sit
+on ever-higher shelves.  A door with a star sapphire knob towers W, and the
+crack under it is just big enough to crawl through.
+    A gigantic, empty crystal vial lies on the floor.
+
+> w
+[ St. John's wort tile                                   Score: 26  Moves: 2 ]
+You stand agape on a thirty-six-'foot' tile inlaid with flowers and leaves of "hypericum perforatum" in precious and semiprecious stones.  Blue marble tiles of herbs pictured with Latin names pave the floor to the horizons of this stupendous marble chamber.  The ceiling arches to near-celestial heights above dismayingly huge Fairyland-Victorian furnishings.  The elegant sixlegged oak table at room's center could easily fill a city block or two, and it seems fifty feet tall.  How tall would Veebris seem to you, a mere fraction of your former self?  But you suspect your size is the work of a magician, not a scientist.  This chamber is too out of keeping with Veebris' style and pocketbook.  Yes, the Transporter has sent you to another world. NW, oak leaves and acorns weave up the nearest table leg into graceful openwork skirting the tabletop.  Far NW looms a bureau, round table, alcove, and cabinet.  A bookcase looms N.  Directly E is a huge closet door.  SW towers a luxuriant date palm in a marble pot.
+
+> s
+[ Coltsfoot tile                                         Score: 27  Moves: 3 ]
+"Tussilago farfara" tile.  NW towers the SE leg of the vast oaken table. Far NW towers the bureau, round table, alcove, and cabinet.  A bookcase towers N. SW towers a luxuriant date palm in a marble pot.
+
+> s
+[ Chervil tile                                           Score: 28  Moves: 4 ]
+"Anthriscus cerefolium" tile.  NW towers the vast oaken table in the center of the room.  Far NW towers bureau, round table, alcove, and cabinet.  A bookcase looms N.  W towers a luxuriant date palm in a marble pot.
+
+> w
+[ Ash tile                                               Score: 29  Moves: 5 ]
+"Fraxinus excelsior" tile.  NW towers the SE leg of the vast oaken table in the middle of the room.  Far NW loom the round table, bureau, alcove, and cabinet.  A bookcase towers NE.  NE towers a huge closet door.  Directly S is a wall.  W towers a luxuriant date palm in a marble pot.
+
+> n
+[ Herb bennet                                            Score: 30  Moves: 6 ]
+"Geum urbanum" tile.  Far NW looms the bureau, round table, alcove, and cabinet.  NE towers the SE leg of the vast six-legged oak table.  A bookcase towers NE.  Somewhat E towers a huge door.  Far SW is a potted date palm.
+
+> n
+[ Calamint tile                                          Score: 31  Moves: 7 ]
+"Calamintha officinalis" tile.  NW towers the SE leg of the vast oak table. Far NW towers the bureau, round table, alcove, and cabinet.  A bookcase bulks NE.  A huge door towers E.  SW towers a date palm in a marble pot.
+
+> n
+[ Winter and summer savory tile                          Score: 32  Moves: 8 ]
+"Satureja montana" and "satureja hortensis" tile.  W is the SE oak table leg. Far NW towers the round table, alcove, and cabinet.  A bookcase looms NE.
+
+> e
+[ Marsh mallow tile                                      Score: 33  Moves: 9 ]
+"Althaea officinalis" tile.  W towers the SE leg of the oak table, the centerpiece of the chamber.  Far W is a bureau.  Far NW towers the round table, alcove, and cabinet.  The S side of a bookcase towers somewhat to the N.  E is a wall.  Far SW towers a luxuriant date palm in a marble pot.
+
+> n
+[ Lesser celandine tile                                 Score: 34  Moves: 10 ]
+"Ficaria verna" tile.  West looms the oak table.  The SE leg towers SW of you.  Far SW is a potted palm.  Far W is the bureau.  Far NW towers the round table, alcove, and cabinet.  N looms the end of the bookcase -- straight up!
+
+> w
+[ Agrimony tile                                         Score: 35  Moves: 11 ]
+"Agrimonia eupatoria" tile.  W looms a vast six-legged oaken table.  The SE leg towers SW.  Far SW towers a potted palm.  Far NW towers the round table, alcove, and cabinet.  Far W is the bureau.  A bookcase towers directly NE.
+
+> n
+[ Coriander tile                                        Score: 36  Moves: 12 ]
+"Coriandrum sativum" tile.  W hulks the vast six-legged oak table.  Far NW towers the round table, alcove, and cabinet.  Far W is the bureau.  NW, a blackthorn walking stick leans on the NE oak table.  A fragrant five-story cedar bookcase looms E.  Among the titles on the first shelf are 'Magical Specialties,' 'Uses of Phillantilleration,' and 'Spells That Unlock All.'
+
+> e
+[ Arnica tile                                           Score: 38  Moves: 13 ]
+It is dark. You can't see anything.
+
+> n
+[ Primrose tile                                         Score: 39  Moves: 14 ]
+It is dark. You can't see anything.
+
+> w
+[ Purslane tile                                         Score: 40  Moves: 15 ]
+"Portulaca oleracea" tile.  NW, a blackthorn walking stick leans against the NE table.  Far NW towers the round table.  Far SW loom the bureau and potted palm.  The alcove and cabinet loom far NW.  A fragrant five-story bookcase towers directly E.  On the lower shelf are "Sorcery Made Easy," "Complete Encyclopoedia of Magical Plants," and "Book of Elixirs and Powders."
+
+> ne
+[ Dog rose tile                                         Score: 41  Moves: 16 ]
+It is dark. You can't see anything.
+
+> w
+[ Orris tile                                            Score: 42  Moves: 17 ]
+"Iris florentina" tile.  W hulks the six-legged oak table.  Further W is the round table and bureau.  The alcove and cabinet loom far NW.  A fragrant fivestory cedar bookcase towers E, with "Methods of Micromorphosis," "Shrinking Cures," "The Various Uses of Gaulau," and "Magical Crossbreeding Techniques."
+
+> e
+[ Smooth and prickly sowthistle                         Score: 43  Moves: 18 ]
+It is dark. You can't see anything.
+
+> w
+[ Damask rose tile                                      Score: 44  Moves: 19 ]
+"Rosa damascena" tile.  Far SW tower the round table, bureau, and potted palm.  W, a blackthorn walking stick leans against the NE leg of the oaken table.  The alcove and cabinet loom NW.  A fragrant five-story cedar bookcase towers E.  A low graceful arch leads under the bookcase.  On the first shelf are "Natural Magical Healing," "Artemer's Herbology," "Zim's Perpetually Updating Geographical Factual Atlas of All Countries Near and Far."
+
+> ne
+[ Cornflower tile                                       Score: 45  Moves: 20 ]
+"Centaurea cyanus" tile.  Far SW towers the round table, bureau, and potted palm.  SW, a blackthorn walking stick leans on the oak table.  The cabinet looms NW.  Directly S towers the bookcase.  A plant-laden workbench in an alcove lies far W.
+
+> n
+[ Sweet flag tile                                       Score: 51  Moves: 21 ]
+ "Acorus calamus" tile.  Far SW towers the round table, bureau and potted
+palm.  SW, a blackthorn walking stick leans on the table.  The cabinet looms
+NW.  S towers the bookcase.  A plant-laden workbench fills an alcove far W.
+   Here is a straight silver pin the size (to you) of a large sword. (5 points)
+
+> get pin
+[ Sweet flag tile                                       Score: 51  Moves: 22 ]
+You pick up the silver pin.
+
+> n
+[ Costmary tile                                         Score: 52  Moves: 23 ]
+"Tanacetum balsamita" tile.  Far SW towers the round table, bureau, and palm tree.  SW, a blackthorn walking stick leans on the oak table.  A cabinet looms W.  S towers a bookcase.  Far W, a plant-grown workbench resides in an alcove.
+
+> w
+[ Chickweed tile                                        Score: 53  Moves: 24 ]
+ "Stellaria media" tile.  SW, a blackthorn walking stick leans on the NE oaken
+table.  Far SW towers round table, bureau, and potted palm.  The cabinet is W.
+A bookcase towers SE.  A greenery-filled workbench in an alcove lies far W.
+   The great oaken door to the room looms here.
+
+> w
+[ Anise tile                                            Score: 54  Moves: 25 ]
+"Pimpinella anisum" tile.  SW, a blackthorn stick leans against the NE table leg.  Far SW loom round table, bureau and potted palm.  The cabinet looms W. A bookcase towers SE.  A greenery-filled workbench in an alcove lies far W.
+
+> s
+Suddenly, low, leisurely footfalls approach the Laboratory.  doom... doom... Shall we hide?
+
+Yes or no?  y
+[ Anise tile                                            Score: 54  Moves: 26 ]
+DOOM!  Click.  The door opens.  In comes someone towering, green-clad. Hiding, you can't see details.  Humming in superhumanly bass octaves, the intruder putters around the laboratory, picks up something, and leaves.
+
+> s
+[ Comfrey tile                                          Score: 55  Moves: 27 ]
+"Symphytum officinale" tile.  SW, a blackthorn walking stick leans on the NE table leg.  Far SW tower round table, bureau, and potted palm.  The cabinet is NW.  A bookcase towers SE.  A greenery-loaded alcove workbench lies far W.
+
+> e
+[ Burdock tile                                          Score: 56  Moves: 28 ]
+"Arctium lappa" tile.  Far SW towers the round table, bureau, and potted palm.  SW, a blackthorn walking stick leans against the NE table leg. The cabinet looms NW.  A bookcase looms SE.  A workbench in an alcove lies far W.
+
+> s
+[ Barberry tile                                         Score: 57  Moves: 29 ]
+"Berberis vulgaris" tile.  SW, a blackthorn stick leans on the NE oak table. Far SW towers the round table, bureau, and potted palm.  The cabinet looms NW. A five-story cedar bookcase looms SE.  An alcove with a workbench lies far W.
+
+> w
+[ Borage tile                                           Score: 58  Moves: 30 ]
+"Borago officinalis" tile.  SW, a blackthorn stick leans on the NE table leg. Far SW loom the round table, bureau and potted palm.  W is a Persian carpet. The cabinet looms NW.  A bookcase towers SE.  An alcove lies far W.
+
+> s
+Suddenly, low, leisurely footfalls approach the Laboratory.  doom... doom... Shall we hide?
+
+Yes or no?  y
+[ Borage tile                                           Score: 58  Moves: 31 ]
+DOOM!  Click.  The door opens.  In comes someone towering, green-clad. Hiding, you can't see details.  Humming in superhumanly bass octaves, the intruder putters around the laboratory, picks up something, and leaves.
+
+> s
+[ Rosemary tile                                         Score: 59  Moves: 32 ]
+"Rosmarinus officinalis" tile.  W, a blackthorn walking stick slants against the NE table.  Far SW towers the round table, cabinet, and potted palm.  The cabinet looms far NW.  A five-story bookcase towers E.  W is an alcove with a greenery-filled workbench.  NW looms a cabinet with glass doors.
+
+> s
+[ Angelica tile                                         Score: 60  Moves: 33 ]
+"Angelica archangelica" tile.  Directly W towers the NE leg of the big table. Far SW loom the date palm and bureau.  Far W towers the round table.  Far NW loom a greenery-crammed alcove and a cabinet.  A five-story bookcase looms E.
+
+> s
+[ Bergamot tile                                         Score: 61  Moves: 34 ]
+"Monarda didyma" tile.  Far NW tower the round table, alcove, and cabinet. Directly SE towers the mid-E table leg.  E looms a five-story bookcase.
+
+> s
+[ Balm tile                                             Score: 62  Moves: 35 ]
+"Melissa officinalis" tile.  Far NW tower the round table, alcove, and cabinet.  Directly W towers the central E leg of the six-legged oaken table. Far W looms a bureau. A five-story bookcase towers E. SW is a palm pot.
+
+> s
+[ Heather tile                                          Score: 63  Moves: 36 ]
+"Calluna vulgaris" tile.  W hulks the oak table, behind it the bureau.  NW towers the round table, cabinet, and alcove.  NW towers a table leg.  NE looms a bookcase.  Far SW is a palm.
+
+> s
+[ Sorrel and wood sorrel tile                           Score: 64  Moves: 37 ]
+"Rumex acetosa" and "oxalis acetosella" tile.  Far W looms the bureau.  Far NW tower the round table, alcove, and cabinet.  Directly W towers the SE leg of the oaken table, and NW towers the mid-E leg.  A bookcase towers NE.
+
+> s
+[ Eglantine tile                                        Score: 65  Moves: 38 ]
+"Rosa rubiginosa" tile.  Far NW lie bureau, round table, alcove, and cabinet. Directly NE towers the SE table leg.  A bookcase is NE.  A palm is far SW.
+
+> s
+[ Meadowsweet tile                                      Score: 66  Moves: 39 ]
+"Filipendula ulmaria" tile.  Far NW loom the bureau, round table, alcove, and cabinet.  NW towers the oak table.  A bookcase is NE.  A date palm is far SW.
+
+> s
+[ Chamomile tile                                        Score: 67  Moves: 40 ]
+"Chamaemelum nobile" tile.  Far NW loom bureau, round table, cabinet, and alcove.  NW is the SE table leg.  A bookcase towers NE.  A date palm is far W.
+
+> w
+[ Horsetail tile                                        Score: 68  Moves: 41 ]
+"Equisetum arvense" tile.  Far NW is the bureau, round table, alcove, and cabinet.  N is the oak table.  A bookcase is far NE.  A date palm is far W.
+
+> w
+[ Lavender tile                                         Score: 69  Moves: 42 ]
+"Lavandula vera" tile.  NW looms the bureau, round table, and alcove.  N is a vast six-legged table festooned with oak-leaf and acorn openwork.  The cabinet looms far N.  NE looms a bookcase.
+
+> ne
+[ Eleclampane tile                                      Score: 70  Moves: 43 ]
+"Inula helenium" tile.  Far NW towers the bureau, end table, alcove, and cabinet.  Somewhat N towers the SE leg of the six-legged table.  A bookcase looms far NE.  A date palm towers SW.
+
+> n
+[ Hawthorn tile                                         Score: 71  Moves: 44 ]
+"Crataegus oxyacantha" tile.  NW loom the bureau, round table, alcove, and cabinet.  Directly N towers the SE leg of the oaken table.  A bookcase towers far NE.  SW towers a potted palm.
+
+> n
+[ Heartsease tile                                       Score: 72  Moves: 45 ]
+"Viola tricolor" tile.  Here, a fifty-'foot' leg carved with oak leaves and acorns supports the openworked SE table corner.  N, a walking stick leans against the NE corner.  NW towers the round table.  The cabinet and alcove loom far NW.  A bookcase towers far NE.  SW is a date palm in a marble pot.
+
+> n
+[ Nasturtium tile                                       Score: 73  Moves: 46 ]
+"Tropaeolum majus" tile, between mid-E and SE table legs.  N, a walking stick leans against the NE table.  NW towers the round table.  The cabinet looms far N.  A bookcase towers NE.  A workbench-occupied alcove yawns far NW.  W towers the bureau, and NW towers the round table.  SW towers a potted palm.
+
+> n
+[ Melilot tile                                          Score: 74  Moves: 47 ]
+"Melilotus officinalus" tile.  Here, oak leaf and acorn carvings arabesque up the mid-E table leg.  N, a blackthorn walking stick leans against the NE table corner.  Far NW towers the round table.  Far W is the bureau.  Far SW towers a potted palm.  The cabinet and alcove loom far NW.  A bookcase towers far E.
+
+> n
+[ Lemon verbena                                         Score: 75  Moves: 48 ]
+"Lippia citriodora" tile.  Fifty 'feet' up is the dusty underside of the oak table between the NE and mid-E table legs.  Far NW towers the round table and alcove.  A blackthorn walking stick rests against the NE table leg.  The cabinet looms far N.  A bookcase towers far E.  SW is a potted palm.
+
+> n
+[ Selfheal tile                                         Score: 76  Moves: 49 ]
+"Prunella vulgaris" tile.  Directly E, carven oak leaves and acorns arabesque fifty 'feet' up the table leg to the gracefully openworked NE corner of the oaken table.  A blackthorn walking stick slants up against it. Far W towers the round table.  The cabinet and an alcove containing a workbench loom far NW.  Far N is a massive door.  A bookcase towers far E.  SW is a potted palm.
+
+> n
+[ Mugwort tile                                          Score: 77  Moves: 50 ]
+"Artemisia vulgaris" tile.  NW towers the cabinet with glass doors.  Far NW is an alcove containing a workbench loaded with plants.  N is a great door.  E looms a bookcase.  Far SW is the round table, bureau, and the bottom of the date palm.  Directly S towers a corner leg of the oaken table. From the gold tip resting here to massive gold knob, an elegant blackthorn walking stick slants up to the tabletop.
+
+> n
+[ Southeast carpet corner.                              Score: 78  Moves: 51 ]
+You wallow in the lush pile of a Persian carpet.  A greenery-filled alcove lies far W.  The cabinet looms NW.  S, a blackthorn stick with a gold knob slants against the NE oak table.  A bookcase towers SE.
+
+> n
+[ Northeast corner of carpet.                           Score: 79  Moves: 52 ]
+NE corner of Persian carpet.  SW towers the round table.  S, a blackthorn walking stick leans on the oaken table.  The cabinet looms directly NW.  A bookcase towers far SE.  A greenery-loaded workbench in an alcove lies far W.
+
+> n
+[ Evening primrose tile                                 Score: 79  Moves: 53 ]
+"Oenothera biennis" tile.  Far SW towers the round table.  S, a blackthorn walking stick leans against the NE leg of the oaken table.  The cabinet looms directly W.  A bookcase towers far SE.  A workbench in an alcove lies far W.
+
+> sw
+[ North central carpet                                  Score: 80  Moves: 54 ]
+You wade through a lush persian carpet.  SW towers the round cherry table.  S is the NW table leg.  A blackthorn stick leans on the NE table.  The cabinet looms directly N.  A bookcase is far SE.  A greenery-filled alcove lies far W.
+
+> s
+[ Carpet, center S                                      Score: 81  Moves: 55 ]
+You wade through a Persian carpet.  Far SW towers the round table.  Somewhat S towers the NW leg of the oaken table, and a blackthorn walking stick leans against the NE leg.  The cabinet looms N.  A bookcase towers SE.  A greeneryfilled workbench in an alcove lies W.
+
+> s
+[ Betony tile                                           Score: 82  Moves: 56 ]
+"Stachys officinalis" tile.  Directly S is the NW table leg.  A blackthorn walking stick leans on the NE table corner.  SW is the round table and bureau. NW is an alcove with a plant-laden workbench.  Far N is a cabinet with glass doors.  NE is a ironbound wooden door.  Far E towers a bookcase.
+
+> s
+[ Tansy tile                                            Score: 83  Moves: 57 ]
+"Tanacetum vulgare" tile.  Oak leaves and acorns arabesque up the NW table leg here to openwork gracing the table edge.  A blackthorn walking stick slants against the NE leg.  W towers the round table.  The cabinet looms N.  A bookcase towers E.  An alcove with a workbench lies far NW.
+
+> s
+[ Elder tile                                            Score: 84  Moves: 58 ]
+"Sambucus nigra" tile.  NW towers the round table.  N towers the NW oak table leg.  NE, a blackthorn walking stick leans on the table.  The cabinet is N.  A bookcase towers far E.  An alcoved workbench is far NW.  SW is a potted palm.
+
+> s
+[ Sage tile                                             Score: 84  Moves: 59 ]
+"Salvia officinalis" tile.  Somewhat W looms the bureau.  NW towers the round table, and a workbench in an alcove.  Here a mid-W leg, carved with oak leaves and acorns, supports the dusty table underside.  A blackthorn walking stick leans on the table NE.  The cabinet is far N.  A bookcase towers far E.
+
+> s
+[ Fennel tile                                           Score: 95  Moves: 60 ]
+ "Foeniculum vulgare" tile.  W looms the bureau.  S and N, huge oaken table
+legs buttress the dusty overhead tabletop.  Carved oak leaf and acorn openwork
+dances all around the table edge.  NE, a blackthorn walking stick leans
+against the table.  The cabinet is far N.  SW is a potted date palm.  A
+bookcase towers far E.  NW towers the round table, and an alcove yawns like a
+contented cow with a mouth full of greenery.
+   There is a long hair lying on the floor.  (Worth 10 points)
+
+> get hair
+[ Fennel tile                                           Score: 95  Moves: 61 ]
+You pick up the green hair.
+
+> s
+[ Plaintain tile                                        Score: 96  Moves: 62 ]
+"Plantago major" tile.  Somewhat W looms the bureau.  NW towers the round table.  Far NE, a blackthorn walking stick leans against the table.  Oak leaves and acorns spill from the openwork of the SW table corner to the foot of the towering leg here.  The cabinet is far N.  E is a bookcase.  Far NW, an alcove yawns.  SW towers a potted date palm.
+
+> s
+[ Lovage tile                                           Score: 97  Moves: 63 ]
+"Levisticum officinale" tile.  NW towers the bureau, round table, and alcove. Directly N towers the SW leg of the oaken table.  SW towers a potted date palm.  The cabinet looms far N.  A bookcase towers far NE.
+
+> s
+[ Valerian tile                                         Score: 98  Moves: 64 ]
+"Valeriana officinalis" tile.  Far NW towers the bureau, round table, and alcove.  SW towers a potted date palm.  Somewhat N is the SW leg of the oaken table.  The cabinet is far N.  A bookcase towers far NE.
+
+> sw
+[ Marjoram tile                                         Score: 99  Moves: 65 ]
+"Origanum vulgare" tile.  The greenwood bureau looms NW.  The cabinet N.  NE towers the table and bookcase.  Directly W towers a date palm in a marble pot.
+
+> n
+[ Chicory tile                                         Score: 100  Moves: 66 ]
+"Cichorium intybus" tile.  NW towers the bureau, round table, and alcove. The cabinet looms far N.  A bookcase and table tower NE.  Directly SW, a lush date palm shoots to the ceiling.
+
+> n
+[ Caraway tile                                         Score: 101  Moves: 67 ]
+"Carum carvi" tile.  NW looms the bureau, round table, and alcove.  NE towers a table corner.  A bookcase towers far NE.  The cabinet looms far N.  A date palm towers in the SW corner.
+
+> n
+[ Pink and white clover tile                           Score: 102  Moves: 68 ]
+Pink "trifolium pratense" and white "trifolium repens" and tri-lobed leaves of both herbs embellish this tile.  W goes under the bureau.  NW towers the round table.  Directly E towers the oak table.  Far NE is a bookcase, and a thorny stick leaning on the oak table.  The cabinet looms far N.  An alcove housing a workbench lies far NW.  Far SW towers a date palm in a marble pot.
+
+> nw
+[ Downy rose tile                                      Score: 123  Moves: 69 ]
+ Dusty "rosa tomentosa" tile.  A mere inch above your head, two huge drawers
+fit snugly into their runners with a gap between.
+   Pending downward on a thread, a hairy spider has just dropped to the floor.
+
+> kill spider with pin
+[ Downy rose tile                                      Score: 103  Moves: 70 ]
+You skewer the spider's vitals, again and again.  Faster and faster you parry and jig, jabbing, jabbing, jabbing until you knock the spider's pulsating, hole-riddled abdomen from its cephalothorax.  The spider keels over dead.
+
+> u
+[ Space between bottom drawers.                        Score: 113  Moves: 71 ]
+It is dark. You can't see anything.
+
+> s
+[ S bottom drawer of bureau                            Score: 123  Moves: 72 ]
+It is dark. You can't see anything.
+
+> n
+[ Space between bottom drawers.                        Score: 123  Moves: 73 ]
+It is dark. You can't see anything.
+
+> n
+[ N bottom drawer.                                     Score: 133  Moves: 74 ]
+It is dark. You can't see anything.
+
+> s
+[ Space between bottom drawers.                        Score: 133  Moves: 75 ]
+It is dark. You can't see anything.
+
+> u
+[ Space between N and S middle d                       Score: 143  Moves: 76 ]
+It is dark. You can't see anything.
+
+> s
+[ S middle drawer                                      Score: 153  Moves: 77 ]
+It is dark. You can't see anything.
+
+> u
+[ Left top drawer space                                Score: 163  Moves: 78 ]
+It is dark. You can't see anything.
+
+> s
+[ Top S drawer.                                        Score: 173  Moves: 79 ]
+ A small open drawer containing multiple bottles of magic incense.
+    Here among the other bottles is a glass vial.
+
+> u
+[ Chest of drawers, top, S.                            Score: 183  Moves: 80 ]
+ A green malachite bureau top which runs N.  E is a drop into an open drawer.
+S is a drop to the floor.
+   Here is a green canister labeled 'Spearmint Sweetburn.'
+   Here is a gold matchbox about the size of a fireplace.
+
+> n
+[ Bureau, center top                                   Score: 193  Moves: 81 ]
+ A malachite bureau top continuing N and S.  E is a long drop to the floor.
+   A cardboard box sits here.
+
+> open box
+[ Bureau, center top                                   Score: 193  Moves: 82 ]
+You have opened the box.
+Inside, you see the following:
+   Here is some weed killer.
+
+> get weed killer
+[ Bureau, center top                                   Score: 193  Moves: 83 ]
+You pick up the weed killer.
+
+> n
+[ N bureau top                                         Score: 213  Moves: 84 ]
+ A malachite bureau top, which runs S.  N and E are long drops. Further N is
+the round tabletop, where a ruby glitters on a gold box.  Here is a well-used,
+long-stemmed clay pipe reeking of mint instead of tobacco.
+   A three-barbed silver fishhook lies here.  (10 points)
+
+> get fishhook
+[ N bureau top                                         Score: 213  Moves: 85 ]
+You pick up the three-barbed fishhook.
+
+> s
+[ Bureau, center top                                   Score: 213  Moves: 86 ]
+ A malachite bureau top continuing N and S.  E is a long drop to the floor.
+   A cardboard box sits here.
+
+> s
+[ Chest of drawers, top, S.                            Score: 213  Moves: 87 ]
+ A green malachite bureau top which runs N.  E is a drop into an open drawer.
+S is a drop to the floor.
+   Here is a green canister labeled 'Spearmint Sweetburn.'
+   Here is a gold matchbox about the size of a fireplace.
+
+> e
+[ Top S drawer.                                        Score: 213  Moves: 88 ]
+ A small open drawer containing multiple bottles of magic incense.
+    Here among the other bottles is a glass vial.
+
+> n
+[ Left top drawer space                                Score: 213  Moves: 89 ]
+It is dark. You can't see anything.
+
+> d
+[ S middle drawer                                      Score: 213  Moves: 90 ]
+It is dark. You can't see anything.
+
+> n
+[ Space between N and S middle d                       Score: 213  Moves: 91 ]
+It is dark. You can't see anything.
+
+> d
+[ Space between bottom drawers.                        Score: 213  Moves: 92 ]
+It is dark. You can't see anything.
+
+> d
+[ Downy rose tile                                      Score: 213  Moves: 93 ]
+ Dusty "rosa tomentosa" tile.  A mere inch above your head, two huge drawers
+fit snugly into their runners with a gap between.
+    Here is a dead, hole-riddled spider.
+
+> e
+[ Spearmint tile                                       Score: 213  Moves: 94 ]
+"Mentha spicata" tile.  W is under the bureau.  A tall round table and alcove stand NW.  N looms a cabinet.  E, a table looms, and far E, a bookcase towers. A date palm towers SW.
+
+> ne
+[ Sage tile                                            Score: 213  Moves: 95 ]
+"Salvia officinalis" tile.  Somewhat W looms the bureau.  NW towers the round table, and a workbench in an alcove.  Here a mid-W leg, carved with oak leaves and acorns, supports the dusty table underside.  A blackthorn walking stick leans on the table NE.  The cabinet is far N.  A bookcase towers far E.
+
+> ne
+[ Lemon verbena                                        Score: 213  Moves: 96 ]
+"Lippia citriodora" tile.  Fifty 'feet' up is the dusty underside of the oak table between the NE and mid-E table legs.  Far NW towers the round table and alcove.  A blackthorn walking stick rests against the NE table leg.  The cabinet looms far N.  A bookcase towers far E.  SW is a potted palm.
+
+> n
+[ Selfheal tile                                        Score: 213  Moves: 97 ]
+"Prunella vulgaris" tile.  Directly E, carven oak leaves and acorns arabesque fifty 'feet' up the table leg to the gracefully openworked NE corner of the oaken table.  A blackthorn walking stick slants up against it. Far W towers the round table.  The cabinet and an alcove containing a workbench loom far NW.  Far N is a massive door.  A bookcase towers far E.  SW is a potted palm.
+
+> n
+[ Mugwort tile                                         Score: 213  Moves: 98 ]
+"Artemisia vulgaris" tile.  NW towers the cabinet with glass doors.  Far NW is an alcove containing a workbench loaded with plants.  N is a great door.  E looms a bookcase.  Far SW is the round table, bureau, and the bottom of the date palm.  Directly S towers a corner leg of the oaken table. From the gold tip resting here to massive gold knob, an elegant blackthorn walking stick slants up to the tabletop.
+
+> u
+[ Blackthorn walking stick                             Score: 218  Moves: 99 ]
+Using its long, black thorns as hand and footholds, you climb the shaky blackthorn walking stick which leans against the NE tabletop.
+
+> u
+[ NE tabletop                                         Score: 222  Moves: 100 ]
+On the N tabletop leans the elegant gold knob of a blackthorn walking stick. N and E are long drops to the floor.  Here are several potted pimpernels, and a gigantic dirt-soiled hand spade.
+
+> w
+[ NW end of oaken tabletop                            Score: 226  Moves: 101 ]
+ A golden pestle leans in a golden mortar.  On the table are faint traces of
+blue powder.  N and W are long drops to the floor.  S and E the table spreads.
+    A huge blue parchment is here.
+
+> s
+[ Directly N of midW tabletop.                        Score: 230  Moves: 102 ]
+ A retort hunched on a silver tripod runs its spout into a beaker.  Underneath
+the retort is a bunsen burner.  W is the edge.  N, E, and S the table runs.
+   There is a Bunsen Burner here.
+   An ornate turnkey juts from the bunsen burner.
+
+> e
+[ East table N of center.                             Score: 234  Moves: 103 ]
+The ceiling globe's light filters through the shade of a freshly planted fern.  E is a long drop to the floor. The table spreads out N, S, and W.
+
+> s
+[ East center of table                                Score: 238  Moves: 104 ]
+ E is the edge of the oak table.  N, S, and W the oak table spreads out.  Here
+is a hand scraper that looks like a huge metal claw.
+   Lying criss-cross with the scraper is a shining yardstick made of gold.
+
+> w
+[ Central W part of table                             Score: 242  Moves: 105 ]
+Here is a 12 'foot' gold dish containing flower petals, a square brown box, and a pair of calipers.  W is the edge. The table continues N, E, and S.
+
+> s
+[ Table S of center, W                                Score: 266  Moves: 106 ]
+ Here is a box piled with gigantic canvas gardening gloves.  Their long,
+skinny 14 to 16 'foot' grasp makes you nervous.  W is a long drop to the
+floor.  N, S, and E the tabletop continues.
+   Here is a wand tipped with a large, shining, magic diamond.  (Worth 20
+points) (Providing light)
+
+> get wand
+[ Table S of center, W                                Score: 266  Moves: 107 ]
+You pick up the light wand.
+
+> e
+Suddenly, low, leisurely footfalls approach the Laboratory.  doom... doom... Shall we hide?
+
+Yes or no?  y
+[ Table S of center, W                                Score: 266  Moves: 108 ]
+DOOM!  Click.  The door opens.  In comes someone towering, green-clad. Hiding, you can't see details.  Humming in superhumanly bass octaves, the intruder putters around the laboratory, picks up something, and leaves.
+
+> e
+[ S of center east of oaken tabl                      Score: 270  Moves: 109 ]
+An apple seedling grafted with several additional limbs sits atop a large, flat cardboard box.  E is the edge.  N, W, and S the table spreads out.
+
+> s
+[ Seast end of oaken table                            Score: 274  Moves: 110 ]
+A veritable forest of unusual potted zinnias -- each ring of petals a different shade or color, and each plant a different color scheme.  One outstanding zinnia colors like the rainbow, from red center to purple border. Another shades from light green to dark.  Another from light blue to dark.  To the E and S are long drops to the floor.  N and W the table spreads out.
+
+> w
+[ SW oaken table                                      Score: 308  Moves: 111 ]
+ You walk through a potted forest of miniature roses.  Yellow, orange, red,
+purple, blue, and green in small pots, and a larger silver rose in the big
+pot.  W and S are table edges. N and E the table continues.
+   A small berry is here.
+    A Carnivora Horriblis snares you with a tentacle and starts dragging you in!
+
+> kill horriblis with weed killer
+[ SW oaken table                                      Score: 278  Moves: 112 ]
+"RUUUHHH!  RUHHH!"  As the weed killer settles, the carnivora horriblis writhes in agony.  Slowly, painfully, the monster collapses in on itself. "RUUUUHGHGH!  RRrugh... blughghghghftt..."   Once the noise dies, nothing is left but a slimy black puddle.  You've triumphed!
+
+> get berry
+[ SW oaken table                                      Score: 278  Moves: 113 ]
+You pick up the small berry.
+
+> n
+[ Table S of center, W                                Score: 278  Moves: 114 ]
+Here is a box piled with gigantic canvas gardening gloves.  Their long, skinny 14 to 16 'foot' grasp makes you nervous.  W is a long drop to the floor.  N, S, and E the tabletop continues.
+
+> n
+[ Central W part of table                             Score: 278  Moves: 115 ]
+Here is a 12 'foot' gold dish containing flower petals, a square brown box, and a pair of calipers.  W is the edge. The table continues N, E, and S.
+
+> n
+[ Directly N of midW tabletop.                        Score: 278  Moves: 116 ]
+ A retort hunched on a silver tripod runs its spout into a beaker.  Underneath
+the retort is a bunsen burner.  W is the edge.  N, E, and S the table runs.
+   There is a Bunsen Burner here.
+   An ornate turnkey juts from the bunsen burner.
+
+> ne
+[ NE tabletop                                         Score: 278  Moves: 117 ]
+On the N tabletop leans the elegant gold knob of a blackthorn walking stick. N and E are long drops to the floor.  Here are several potted pimpernels, and a gigantic dirt-soiled hand spade.
+
+> d
+[ Blackthorn walking stick                            Score: 278  Moves: 118 ]
+Using its long, black thorns as hand and footholds, you climb the shaky blackthorn walking stick which leans against the NE tabletop.
+
+> d
+[ Mugwort tile                                        Score: 278  Moves: 119 ]
+"Artemisia vulgaris" tile.  NW towers the cabinet with glass doors.  Far NW is an alcove containing a workbench loaded with plants.  N is a great door.  E looms a bookcase.  Far SW is the round table, bureau, and the bottom of the date palm.  Directly S towers a corner leg of the oaken table. From the gold tip resting here to massive gold knob, an elegant blackthorn walking stick slants up to the tabletop.
+
+> e
+[ Rosemary tile                                       Score: 278  Moves: 120 ]
+"Rosmarinus officinalis" tile.  W, a blackthorn walking stick slants against the NE table.  Far SW towers the round table, cabinet, and potted palm.  The cabinet looms far NW.  A five-story bookcase towers E.  W is an alcove with a greenery-filled workbench.  NW looms a cabinet with glass doors.
+
+> e
+[ Damask rose tile                                    Score: 278  Moves: 121 ]
+"Rosa damascena" tile.  Far SW tower the round table, bureau, and potted palm.  W, a blackthorn walking stick leans against the NE leg of the oaken table.  The alcove and cabinet loom NW.  A fragrant five-story cedar bookcase towers E.  A low graceful arch leads under the bookcase.  On the first shelf are "Natural Magical Healing," "Artemer's Herbology," "Zim's Perpetually Updating Geographical Factual Atlas of All Countries Near and Far."
+
+> u
+[ N end of bookcase, first shelf                      Score: 280  Moves: 122 ]
+You stand on a cedar ledge running S.  W is a short drop to the floor.  E is a solid wall of giant book spines.
+
+> s
+[ First shelf bookcase, just N o                      Score: 282  Moves: 123 ]
+The narrow shelf space running N and S, first shelf of bookcase.  W is a short drop to the floor.  E is a wall of giant books.
+
+> s
+[ Bookcase, first level, just S                       Score: 284  Moves: 124 ]
+On the first shelf of the bookcase, narrow shelf space runs N and S. W is a short drop to the floor.  E is a solid wall of giant book spines.
+
+> s
+[ S end of bookcase, first shelf                      Score: 286  Moves: 125 ]
+Bookcase, first shelf, S end.  W is a short drop to the floor.  E is a solid wall of magic books.  A narrow section of shelf runs N.
+
+> throw fishhook
+Suddenly, low, leisurely footfalls approach the Laboratory.  doom... doom... Shall we hide?
+
+Yes or no?  y
+[ S end of bookcase, first shelf                      Score: 286  Moves: 126 ]
+DOOM!  Click.  The door opens.  In comes someone towering, green-clad. Hiding, you can't see details.  Humming in superhumanly bass octaves, the intruder putters around the laboratory, picks up something, and leaves.
+
+> throw fishhook
+[ S end of second shelf, bookcas                      Score: 290  Moves: 127 ]
+Toss...Miss...Ping!  Toss...Miss...Ping!  Finally you snag the above ledge. Securing the hook with a firm tug or two, you climb the string to Shelf Two.
+
+W is a long drop to the floor.  E is a solid wall of giant book spines.  All you stand on is a narrow cedar ledge, running N.  So watch that step!
+
+> n
+[ Just S of center of bookcase,                       Score: 293  Moves: 128 ]
+W is a long drop to the floor.  E is a wall of book spines.  Papers and parchments droop from atop some ancient magical tomes.  N and S runs the ledge. Watch your step!
+
+> n
+[ N of mid-bookcase, second she                       Score: 296  Moves: 129 ]
+You step on a narrow cedar ledge.  So watch that step!  W is a long drop to the floor.  E is solid wall of giant book spines.
+
+> n
+[ N bookcase, second shelf                            Score: 299  Moves: 130 ]
+You stand on a narrow cedar ledge running S.  W is a long drop to the floor. E is a wall of giant book spines.
+
+> throw fishhook
+[ N end of bookcase third shelf.                      Score: 303  Moves: 131 ]
+You catch the upper ledge after several hurls.  You shimmy up the string to the next shelf.
+
+W is a long drop to the floor.  A solid wall of giant book spines E nearly crowd you off the cedar ledge, which runs S. Watch your step!
+
+> s
+[ N of mid-bookcase, third shelf                      Score: 307  Moves: 132 ]
+W is a long drop to the floor.  E is a solid wall of giant book spines, most of them twice your height.  Papers and parchments droop from the top of the tomes.  The narrow shelf space in front of the books runs N and S.
+
+> s
+[ S of center third shelf, bookc                      Score: 311  Moves: 133 ]
+W is a loong drop to the floor.  E is a solid wall of giant book spines twice your height.  The narrow shelf space runs N and S.  Watch your step.
+
+> s
+[ S end of third bookcase shelf                       Score: 315  Moves: 134 ]
+W is a looong drop to the floor.  E are book spines twice your height.  Some are spiral-bound notebooks.  The narrow shelf underfoot runs N.
+
+> throw fishhook
+[ S end of bookcase fourth shelf                      Score: 320  Moves: 135 ]
+Lob.  Hurl.  Tug, tug.  Secure?  Good!  You shimmy up the string (with a little help from the spiral bindings) to the next shelf.
+
+W is a loooong drop to the floor.  The E is a solid wall of giant book spines.  The narrow cedar ledge runs N.
+
+> n
+[ S of fourth mid-shelf, bookcas                      Score: 326  Moves: 136 ]
+ W is a loooong drop to the floor.  The E is a solid wall of giant book
+spines.  The narrow shelf space runs N and S.
+   A copper key with a square top is here.  (Worth 1 point!  Wow!)
+
+> get copper key
+[ S of fourth mid-shelf, bookcas                      Score: 326  Moves: 137 ]
+You pick up the copper key.
+
+> n
+[ Directly N of center of fourth                      Score: 331  Moves: 138 ]
+W is a loooong drop to the floor.  The E is a solid wall of giant book spines.  You stand on narrow shelf space in front of the books.
+
+> n
+[ N end of bookcase fourth shelf                      Score: 336  Moves: 139 ]
+W is a loooong drop to the floor.  E is a wall of giant book spines.  The narrow shelf space underfoot runs S.  Watch your step!
+
+> throw fishhook
+[ N end of bookcase fifth shelf                       Score: 342  Moves: 140 ]
+ Swing.  Lob.  Catch.  Tug, tug.  You haul yourself up the string.
+
+To the W is a looooong drop to the floor.  The E is a solid wall of giant book spines.  The narrow cedar ledge runs S.
+
+> s
+[ Directly N of center of bookca                      Score: 348  Moves: 141 ]
+W is a loooooong drop to the floor.  The E is a solid wall of giant book spines.  The narrow cedar ledge runs N and S.
+
+> s
+[ S of fifth mid-bookshelf.                           Score: 354  Moves: 142 ]
+W is a loooooong drop to the floor.  The E is a wall of giant book spines. The narrow cedar ledge space runs N and S.
+
+> s
+[ S end of fifth bookshelf.                           Score: 390  Moves: 143 ]
+ W is a loooooong drop to the floor.  E is a solid wall of giant book spines.
+The narrow cedar ledge in front of the books goes N.
+   Here lies a silver key.  (Worth 30 points)
+
+> get silver key
+[ S end of fifth bookshelf.                           Score: 390  Moves: 144 ]
+You pick up the silver key.
+
+> throw fishhook
+[ S end of bookcase top                               Score: 397  Moves: 145 ]
+Throw.  Drat!  Oh, well, nobody's perfect.  Throw again.  Ah!  Got it!   You haul yourself up the string to the very top of the bookcase.
+
+ To the W and S is a loooooong drop to the floor.  The bookcase top goes N.
+
+> n
+[ Directly S of bookcase top cen                      Score: 434  Moves: 146 ]
+ You are on the very top of the bookcase, beside a flowering bonsai cherry.
+To the W is a loooooong drop to the floor.
+   Here is a silver pole about seven inches long.  (Worth 30 points)
+
+> get pole
+[ Directly S of bookcase top cen                      Score: 434  Moves: 147 ]
+You pick up the silver pole.
+
+> n
+[ Directly N of center of bookca                      Score: 441  Moves: 148 ]
+You are directly N of center of the bookcase top.  Here are several enormous leatherbound books stacked atop one other.  W is a loooooong drop to the floor.  E is a wall. The bookcase top runs N and S.  Watch your step!
+
+> n
+[ N end of bookcase top                               Score: 448  Moves: 149 ]
+You walk in the shade of an gnarled pine bonsai.  W and N is a loooooong drop to the floor.  E is a wall, and a narrow space between bookcase and wall.  The broad cedar top continues S.
+
+> turn fishhook
+[ Damask rose tile                                    Score: 448  Moves: 150 ]
+Securing the fishhook to the edge, you slide by fits and starts down the string until you drop safely to the floor.  You tug the line.  The fishhook arcs down and pings on the floor.
+
+"Rosa damascena" tile.  Far SW tower the round table, bureau, and potted palm.  W, a blackthorn walking stick leans against the NE leg of the oaken table.  The alcove and cabinet loom NW.  A fragrant five-story cedar bookcase towers E.  A low graceful arch leads under the bookcase.  On the first shelf are "Natural Magical Healing," "Artemer's Herbology," "Zim's Perpetually Updating Geographical Factual Atlas of All Countries Near and Far."
+
+> w
+[ Rosemary tile                                       Score: 448  Moves: 151 ]
+"Rosmarinus officinalis" tile.  W, a blackthorn walking stick slants against the NE table.  Far SW towers the round table, cabinet, and potted palm.  The cabinet looms far NW.  A five-story bookcase towers E.  W is an alcove with a greenery-filled workbench.  NW looms a cabinet with glass doors.
+
+> w
+[ Mugwort tile                                        Score: 448  Moves: 152 ]
+"Artemisia vulgaris" tile.  NW towers the cabinet with glass doors.  Far NW is an alcove containing a workbench loaded with plants.  N is a great door.  E looms a bookcase.  Far SW is the round table, bureau, and the bottom of the date palm.  Directly S towers a corner leg of the oaken table. From the gold tip resting here to massive gold knob, an elegant blackthorn walking stick slants up to the tabletop.
+
+> w
+[ Betony tile                                         Score: 448  Moves: 153 ]
+"Stachys officinalis" tile.  Directly S is the NW table leg.  A blackthorn walking stick leans on the NE table corner.  SW is the round table and bureau. NW is an alcove with a plant-laden workbench.  Far N is a cabinet with glass doors.  NE is a ironbound wooden door.  Far E towers a bookcase.
+
+> w
+[ Pennyroyal tile                                     Score: 449  Moves: 154 ]
+"Mentha pulegium" tile.  SW towers the round table and bureau.  SE, a blackthorn walking stick leans against the oak table.  The cabinet looms N.  A bookcase is far E.  NW, a plant-laden workbench nestles in an alcove.
+
+> w
+[ Hyssop tile                                         Score: 450  Moves: 155 ]
+"Hyssopus officinalis" tile.  Directly S towers the round table.  SE, blackthorn walking stick leans against a vast table.  The cabinet looms N.  A bookcase towers far E.  NW, an alcove harbors a plant-laden workbench.
+
+> nw
+[ Parsley tile                                        Score: 451  Moves: 156 ]
+"Carum petroselinum" tile.  SE towers the round table  Far SE loom the oaken table, the bookcase, and the closet door.  A blackthorn walking stick leans against the N end of the oaken table.  The cabinet looms NE.  You are in an alcove, standing before the S end of a workbench loaded with plants.
+
+> w
+[ Lady's smock tile                                   Score: 452  Moves: 157 ]
+"Cardamine pratensis" tile.  SE hulks the table, blackthorn stick propped against it.  The cabinet looms NE.  A bookcase and closet door tower far SE. You are in an alcove, under the S end of a workbench.  S and W are walls.
+
+> n
+[ Centaury tile                                       Score: 453  Moves: 158 ]
+ "Centaurium umbellatum" tile.  SE towers the vast oaken table.  A blackthorn
+walking stick leans against its NE leg.  The cabinet looms NE.  A bookcase and
+closet tower far SE.  You are in an alcove, above is the workbench center. W
+is a wall.  Here are several malachite, sodalite, and azurite flowerpots.
+   Here is a very large pot full of potting soil.
+
+> n
+[ Solidago tile                                       Score: 454  Moves: 159 ]
+"Solidago virgaurea" tile.  SE, the towering end table peeks around the corner at you.  SE towers the oak table.  A blackthorn walking stick leans against the NE leg of the oaken table.  The cabinet looms E.  Far SE looms a bookcase and closet door.  Overhead is the one end of a workbench.  N and W are walls.  Here are several flowerpots.
+
+> e
+[ Southernwood tile                                   Score: 455  Moves: 160 ]
+ "Artemisia abrotanum" tile.  SE is the round table, and the oak table, the
+centerpiece of the room.  A blackthorn walking stick leans against the NE leg
+of the table.  The cabinet looms E.  A bookcase towers far SE.  You are in an
+alcove.  W leads under a workbench dripping with plants.
+   There is a branchy twig here.
+
+> get twig
+[ Southernwood tile                                   Score: 455  Moves: 161 ]
+You pick up the branchy twig.
+
+> s
+[ Lady's mantle tile                                  Score: 456  Moves: 162 ]
+"Alchemilla vulgaris" tile.  SE towers the round table.  Far SE looms the vast oak table, bookcase, and closet door.  A blackthorn walking stick leans against the NE table leg.  The cabinet looms NE.  A bookcase towers to the far SE.  You are in an alcove.  W is under a workbench dripping with green leaves.
+
+> e
+[ Hazel tile                                          Score: 457  Moves: 163 ]
+"Corylus avellana" tile.  S towers the round table and bureau.  Further S, palm fronds brush the vaulted ceiling.  SE, a blackthorn stick leans against the oak table.  A bookcase towers far SE.  The cabinet looms directly N. Directly W yawns an alcove like a green-filled, grazing maw.
+
+> e
+[ Persian carpet, NW corner                           Score: 458  Moves: 164 ]
+ You wallow in a luxurious Persian carpet.  W, a plant-laden workbench resides
+in an alcove.  NE is the door.  Far SE is the bookcase.  Directly N, magic
+tools crowd the shelves behind two glass cabinet doors.
+    The cabinet's left door is held fast by an inside catch, the right is not.
+
+> pry door with pole
+[ Persian carpet, NW corner                           Score: 458  Moves: 165 ]
+ Grooooooan.  The door opens.  You giant-step onto the first shelf.
+  You have opened the door, and now you can proceed north.
+
+> drop pole
+[ Persian carpet, NW corner                           Score: 458  Moves: 166 ]
+You drop the pole.
+
+> n
+[ 1st center cabinet                                  Score: 448  Moves: 167 ]
+The cabinet shelf runs E and W.  A two-foot silver wand leans on a jewelcrusted gold box.  A great brass catch at your feet locks the W glass door.
+
+> e
+[ East cabinet, first level                           Score: 449  Moves: 168 ]
+The first cabinet shelf runs W.  Stacked near to the 'ceiling' are wooden boxes fragrant with herbs. S is a view of the lab through the glass door.
+
+> u
+[ East cabinet, second shelf.                         Score: 454  Moves: 169 ]
+The second shelf of the cabinet, which runs W.  S is the laboratory through the huge glass door.  Here is grouped a gaggle of big potion bottles.
+
+> w
+[ Central second shelf of cabine                      Score: 459  Moves: 170 ]
+The second shelf of the cabinet, running W and E.  S is a panorama of the laboratory through the glass.  You are surrounded by potion bottles.
+
+> w
+[ W cabinet second shelf                              Score: 464  Moves: 171 ]
+This cabinet shelf runs E.  S is the laboratory seen beyond the glass door. You are surrounded by elixir bottles.
+
+> push twig
+[ W third shelf, cabinet                              Score: 469  Moves: 172 ]
+You lean the twig against the glass door to the S.  Using the stubs of branches as a ladder, you climb to the next shelf.
+
+The third shelf of the cabinet, which runs E.  S, you take in the panoramic sweep of the laboratory outside the huge glass door.  Here is a stack of six nested gold braziers.
+
+> push twig
+[ Cabinet, fourth shelf, W                            Score: 474  Moves: 173 ]
+You shove the twig into the space between the shelf above and the S glass door.  You climb the ladderlike branch stubs to the next shelf.
+
+This is the fourth shelf of the cabinet.  The shelf runs E.  S is a picturewindow sweep of the vast laboratory.  Here are iron, tin, brass, bronze, copper, silver, gold and platinum measuring cups and spoons.
+
+> push twig
+[ Miniature living room, W fifth                      Score: 479  Moves: 174 ]
+You push the twig into the space between the shelf above and the glass door to the S.  Using the branch stubs as a ladder, you climb up to the next shelf.
+
+A magnificent living room scaled and exquisitely detailed to suit your size. A red velvet divan reclines before a large fireplace in the N wall.  Against both E and W walls are matching chairs and tables.  A door leads E.
+
+> push twig
+[ Miniature library, sixth shelf                      Score: 484  Moves: 175 ]
+You lean the twig against the glass door to the S.  Using the branches as a ladder, you climb to the next shelf.
+
+A library scaled to your size.  But when you reach for one of the books lining the walls, an invisible barrier stings your fingers like an electric fence.  And no wonder.  Upon close examination, many of them are books of curses, transformations and just plain evil magic.  An overstuffed purple velvet chair and candlestand reposes in the very center of the room.  An open door leads E.  S is a panoramic view of the magic laboratory.
+
+> drop twig
+[ Miniature library, sixth shelf                      Score: 484  Moves: 176 ]
+You drop the twig.
+
+> e
+[ Miniature lady's bedroom on si                      Score: 544  Moves: 177 ]
+ An exquisite bedroom fit for a miniature queen.  The golden canopy bed
+against the N wall is studded with diamonds and rubies, and topped with a
+ruby-studded red velvet spread.  Beside the bed is a nighttable.  W, a
+mirrored vanity with a mother-of-pearl top and gold-knobbed drawers faces a
+matching red-padded chair.  Doors lead E and W.  Only the S panoramic picture-
+window view of the laboratory reminds you of your miniaturized predicament.
+   Here lies a tiny electrum key.  (Worth 5 points)
+   There is a red velvet bag with a gold drawstring here.  (20 points)
+   Here is a valuable golden jeweled music box.  (Worth 30 points)
+
+> get bag
+[ Miniature lady's bedroom on si                      Score: 544  Moves: 178 ]
+You pick up the drawstring bag.
+
+> open bag
+[ Miniature lady's bedroom on si                      Score: 544  Moves: 179 ]
+You have opened the bag.
+
+> put copper key in bag
+[ Miniature lady's bedroom on si                      Score: 544  Moves: 180 ]
+ The KEY disappears into the bag.
+
+> put silver key in bag
+[ Miniature lady's bedroom on si                      Score: 544  Moves: 181 ]
+ The KEY disappears into the bag.
+
+> get all
+[ Miniature lady's bedroom on si                      Score: 544  Moves: 182 ]
+You pick up the electrum key.
+You pick up the music box.
+
+> e
+[ Miniature green bedroom on six                      Score: 599  Moves: 183 ]
+ An elegant green bedroom fit for a miniature king.  Everything is to your
+scale, including the green rugs, the solid gold canopy bed with emerald-
+studded velvet bedcovers, the gold bureau with emerald-studded mirror, the
+malachite-topped washstand equipped with bowl and pitcher, and four gold
+velvet-cushioned chairs and couch.  The velvet reminds you of soft moss.
+Several gold-framed oil paintings hang on the walls.  An open door leads W.
+   There is a gold key here.  (Worth 5 points)
+   Here is a bed of solid gold studded with emeralds.
+   Here is a jewel casket about the size of a gold brick.  (Worth 30 points)
+
+> get all
+[ Miniature green bedroom on six                      Score: 599  Moves: 184 ]
+You pick up the gold key.
+You pick up the jewel casket.
+
+> unlock casket with gold key
+[ Miniature green bedroom on six                      Score: 599  Moves: 185 ]
+You unlock the casket with the key.
+
+> open casket
+[ Miniature green bedroom on six                      Score: 649  Moves: 186 ]
+You have opened the casket.
+Inside, you see the following:
+   large emerald
+
+> w
+[ Miniature lady's bedroom on si                      Score: 649  Moves: 187 ]
+An exquisite bedroom fit for a miniature queen.  The golden canopy bed against the N wall is studded with diamonds and rubies, and topped with a ruby-studded red velvet spread.  Beside the bed is a nighttable.  W, a mirrored vanity with a mother-of-pearl top and gold-knobbed drawers faces a matching red-padded chair.  Doors lead E and W.  Only the S panoramic picturewindow view of the laboratory reminds you of your miniaturized predicament.
+
+> w
+[ Miniature library, sixth shelf                      Score: 649  Moves: 188 ]
+ A library scaled to your size.  But when you reach for one of the books
+lining the walls, an invisible barrier stings your fingers like an electric
+fence.  And no wonder.  Upon close examination, many of them are books of
+curses, transformations and just plain evil magic.  An overstuffed purple
+velvet chair and candlestand reposes in the very center of the room.  An open
+door leads E.  S is a panoramic view of the magic laboratory.
+   There is a branchy twig here.
+
+> d
+[ Miniature living room, W fifth                      Score: 649  Moves: 189 ]
+A magnificent living room scaled and exquisitely detailed to suit your size. A red velvet divan reclines before a large fireplace in the N wall.  Against both E and W walls are matching chairs and tables.  A door leads E.
+
+> e
+[ Miniature dining room, mid fif                      Score: 654  Moves: 190 ]
+A miniature dining room with fireplace and chandelier.  A mahogany table and chairs graces nearly the entire length of the room.  Detailing is as perfect as in full-sized items.
+
+> e
+[ Miniature kitchen, east fifth                       Score: 659  Moves: 191 ]
+ You are in a miniature kitchen equipped with wood stove, cupboards, and a
+sink with an old-fashioned hand pump.  Only, the pump is gold with a sapphire-
+studded handle.
+   There is a kitchen drawer to the lower right of the sink.
+
+> open drawer
+[ Miniature kitchen, east fifth                       Score: 675  Moves: 192 ]
+You have opened the drawer.
+Inside, you see the following:
+   There is a miniature silver knife here.  (Worth 1 point)
+   Here is a 31-piece miniature silverware set.   (Worth 31 points)
+
+> get knife
+[ Miniature kitchen, east fifth                       Score: 675  Moves: 193 ]
+You pick up the silver knife.
+
+> get silverware
+[ Miniature kitchen, east fifth                       Score: 675  Moves: 194 ]
+You pick up the 32-piece silverware.
+
+> put silverware in bag
+[ Miniature kitchen, east fifth                       Score: 675  Moves: 195 ]
+ The SILVERWARE disappears into the bag.
+
+> d
+[ East end of third cabinet shel                      Score: 680  Moves: 196 ]
+The E end of the fourth shelf of the cabinet.  Here are mortars and pestles of all descriptions -- tin, brass, copper, iron, silver, malachite, ruby, ceramic, clay, wood -- the most unusual is the ivory one, with tiny niches containing tinier carved elephants.
+
+> w
+[ Center fourth shelf cabinet                         Score: 685  Moves: 197 ]
+The cabinet shelf runs E and W.  S, you see the laboratory through the glass door.  A silver wand rests beside a brass censure with three chains.
+
+> e
+[ East end of third cabinet shel                      Score: 685  Moves: 198 ]
+The E end of the fourth shelf of the cabinet.  Here are mortars and pestles of all descriptions -- tin, brass, copper, iron, silver, malachite, ruby, ceramic, clay, wood -- the most unusual is the ivory one, with tiny niches containing tinier carved elephants.
+
+> d
+[ East third shelf, cabinet.                          Score: 690  Moves: 199 ]
+The third shelf of the cabinet, which runs W.  S is a glass wall, presenting a view of the laboratory outside.  Here are various boxes of herbal powders.
+
+> w
+[ Central third cabinet shelf                         Score: 695  Moves: 200 ]
+ The third shelf of the cabinet, which runs E and W.  S, the laboratory is
+visible through a huge glass door.
+    Here is a gold scale marked off in ounces.
+
+> w
+[ W third shelf, cabinet                              Score: 695  Moves: 201 ]
+The third shelf of the cabinet, which runs E.  S, you take in the panoramic sweep of the laboratory outside the huge glass door.  Here is a stack of six nested gold braziers.
+
+> d
+[ W cabinet second shelf                              Score: 695  Moves: 202 ]
+This cabinet shelf runs E.  S is the laboratory seen beyond the glass door. You are surrounded by elixir bottles.
+
+> d
+[ W first shelf of cabinet                            Score: 696  Moves: 203 ]
+A shelf running E.  A green silk tablecloth embroidered with gold symbols lies neatly folded.  A space yawns between S glass and shelf above.
+
+> e
+[ 1st center cabinet                                  Score: 696  Moves: 204 ]
+The cabinet shelf runs E and W.  A two-foot silver wand leans on a jewelcrusted gold box.  A great brass catch at your feet locks the W glass door.
+
+> s
+[ Persian carpet, NW corner                           Score: 726  Moves: 205 ]
+ You wallow in a luxurious Persian carpet.  W, a plant-laden workbench resides
+in an alcove.  NE is the door.  Far SE is the bookcase.  Directly N, magic
+tools crowd the shelves behind two glass cabinet doors.
+    The cabinet's left door is held fast by an inside catch, the right is not.
+   Here is a silver pole about seven inches long.  (Worth 30 points)
+
+> get pole
+[ Persian carpet, NW corner                           Score: 726  Moves: 206 ]
+You pick up the silver pole.
+
+> s
+[ SW corner of Persian Carpet.                        Score: 727  Moves: 207 ]
+You wade through a luxurious Persian carpet.  N is a cabinet with magician's tools.  SE, a walking stick leans against a vast table.  W is a plant-filled bench in an alcove.  NE looms the door.  Far SE is the bookcase.
+
+> s
+[ Pennyroyal tile                                     Score: 727  Moves: 208 ]
+"Mentha pulegium" tile.  SW towers the round table and bureau.  SE, a blackthorn walking stick leans against the oak table.  The cabinet looms N.  A bookcase is far E.  NW, a plant-laden workbench nestles in an alcove.
+
+> s
+[ Eau de Cologne mint tile                            Score: 728  Moves: 209 ]
+ "Mentha citrata" tile.  E is the NW oak table leg.  W is the round table.  SW
+is the bureau and palm tree.  An alcove containing a huge workbench lies NW.
+   A blue powder is here.
+
+> s
+[ Peppermint tile                                     Score: 728  Moves: 210 ]
+"Mentha piperita" tile.  SW is the bureau.  NW is the round table, and a workbench in the alcove.  E hulks table and bookcase.  N towers the cabinet.
+
+> w
+[ Yarrow tile                                         Score: 729  Moves: 211 ]
+"Achillea millefolium" tile.  N towers the round table and cabinet.  E hulks the six-legged oak table, thorny stick, and bookcase.  A workbench in an alcove lies far NW.  Directly S looms the bureau.
+
+> se
+[ Apple mint tile                                     Score: 729  Moves: 212 ]
+"Mentha rotundifolia" tile.  W is under the bureau.  NW, a round tabletop sits on a four-legged post.  E is a table, then a bookcase.  N is a cabinet.
+
+> w
+[ Bogmyrtle tile                                      Score: 730  Moves: 213 ]
+ Slightly dusty "myrica gale" tile.  Overhead is the N bureau drawer.
+
+> s
+[ Downy rose tile                                     Score: 730  Moves: 214 ]
+ Dusty "rosa tomentosa" tile.  A mere inch above your head, two huge drawers
+fit snugly into their runners with a gap between.
+    Here is a dead, hole-riddled spider.
+
+> u
+[ Space between bottom drawers.                       Score: 730  Moves: 215 ]
+ A space between drawers, dusty enough to make one --aaa-aah-aaaah--CHOOO!
+
+> u
+[ Space between N and S middle d                      Score: 730  Moves: 216 ]
+ Dusty, dusty, DUSTY drawer space.
+
+> n
+[ N middle drawer                                     Score: 740  Moves: 217 ]
+This large drawer holds several huge jars of liquids.  Potion of Perpetual Genetic Stability, Eyesprout Potion, Rooter Elixir, Graft Accepter, etc. There is a gap between the overhead N and mid-top drawers.
+
+> u
+[ Right top drawer space                              Score: 750  Moves: 218 ]
+AAAAAH--CHOO!  The dust flies in this drawer space.
+
+> n
+[ N top drawer                                        Score: 760  Moves: 219 ]
+Stones of various shapes, sizes and colors nearly fill this small drawer. Black, red, yellow opals, purple amethyst, citrines, blue granite, azurite, sodalite, jasper, etc.  All too big for you to take.  (Darn it!)
+
+> s
+[ Right top drawer space                              Score: 760  Moves: 220 ]
+AAAAAH--CHOO!  The dust flies in this drawer space.
+
+> s
+[ Center top drawer                                   Score: 785  Moves: 221 ]
+This small drawer contains several metal magical instruments.  Gold stars,
+moons, triangles, circles, and polygons of every description.
+   Here lies a key of iron.  (Worth 15 points)
+
+> get iron key
+[ Center top drawer                                   Score: 785  Moves: 222 ]
+You pick up the iron key.
+
+> put iron key in bag
+[ Center top drawer                                   Score: 785  Moves: 223 ]
+ The KEY disappears into the bag.
+
+> n
+[ Right top drawer space                              Score: 785  Moves: 224 ]
+AAAAAH--CHOO!  The dust flies in this drawer space.
+
+> d
+[ N middle drawer                                     Score: 785  Moves: 225 ]
+This large drawer holds several huge jars of liquids.  Potion of Perpetual Genetic Stability, Eyesprout Potion, Rooter Elixir, Graft Accepter, etc. There is a gap between the overhead N and mid-top drawers.
+
+> s
+[ Space between N and S middle d                      Score: 785  Moves: 226 ]
+ Dusty, dusty, DUSTY drawer space.
+
+> d
+[ Space between bottom drawers.                       Score: 785  Moves: 227 ]
+ A space between drawers, dusty enough to make one --aaa-aah-aaaah--CHOOO!
+
+> d
+[ Downy rose tile                                     Score: 785  Moves: 228 ]
+ Dusty "rosa tomentosa" tile.  A mere inch above your head, two huge drawers
+fit snugly into their runners with a gap between.
+    Here is a dead, hole-riddled spider.
+
+> s
+[ Rock samphire tile                                  Score: 786  Moves: 229 ]
+ Slightly dusty "crithmum maritimum" tile.  The S bureau drawer is overhead.
+
+> e
+[ Pink and white clover tile                          Score: 786  Moves: 230 ]
+Pink "trifolium pratense" and white "trifolium repens" and tri-lobed leaves of both herbs embellish this tile.  W goes under the bureau.  NW towers the round table.  Directly E towers the oak table.  Far NE is a bookcase, and a thorny stick leaning on the oak table.  The cabinet looms far N.  An alcove housing a workbench lies far NW.  Far SW towers a date palm in a marble pot.
+
+> sw
+[ Rowan tile                                          Score: 787  Moves: 231 ]
+"Sorbus aucuparia" tile.  NE towers the SW oak table leg.   A bookcase towers far NE.  S is a potted palm.  Directly N, bureau looms like city hall!
+
+> s
+[ Arnica tile                                         Score: 788  Moves: 232 ]
+"Arnica montana" tile.  NE towers the oak table.  The greenwood bureau looms N.  A bookcase towers far NE.  Directly S squats a huge marble pot.  Its fruitful date palm fans fronds overhead.
+
+> s
+[ Richly carved marble pot.                           Score: 789  Moves: 233 ]
+A monster pot of carved green marble hides the tile.  NE is the table.  North looms the bureau and cabinet.  A bookcase towers far E.  Up towers the palm.
+
+> u
+[ Top of marble pot                                   Score: 794  Moves: 234 ]
+You stand on soil in a huge pot.  Here, a verdant date palm with smoothly jagged bark towers to the ceiling.
+
+> u
+[ Lower date palm trunk                               Score: 804  Moves: 235 ]
+You cling to the smoothly jagged bark of a date palm.  Below is its marble pot.  Above is the upper trunk and foliage.
+
+> u
+[ Upper date palm trunk                               Score: 814  Moves: 236 ]
+You cling to the smoothly jagged bark of a date palm.  Below is the lower trunk and pot it grows in.  Above are the palm's leaves and date clusters.
+
+> u
+[ The top of the date palm                            Score: 824  Moves: 237 ]
+ You reached the top of the date palm.  Amidst the fronds are date clusters.
+   Here hang clusters of dates.
+   Here's a dull date, not so shiny as a regular one.
+
+> pry date with knife
+[ The top of the date palm                            Score: 854  Moves: 238 ]
+ The date is now open.
+
+> get platinum key
+[ The top of the date palm                            Score: 854  Moves: 239 ]
+You pick up the platinum key.
+
+> d
+[ Upper date palm trunk                               Score: 854  Moves: 240 ]
+You cling to the smoothly jagged bark of a date palm.  Below is the lower trunk and pot it grows in.  Above are the palm's leaves and date clusters.
+
+> d
+[ Lower date palm trunk                               Score: 854  Moves: 241 ]
+You cling to the smoothly jagged bark of a date palm.  Below is its marble pot.  Above is the upper trunk and foliage.
+
+> d
+[ Top of marble pot                                   Score: 854  Moves: 242 ]
+You stand on soil in a huge pot.  Here, a verdant date palm with smoothly jagged bark towers to the ceiling.
+
+> d
+[ Richly carved marble pot.                           Score: 854  Moves: 243 ]
+A monster pot of carved green marble hides the tile.  NE is the table.  North looms the bureau and cabinet.  A bookcase towers far E.  Up towers the palm.
+
+> n
+[ Arnica tile                                         Score: 854  Moves: 244 ]
+"Arnica montana" tile.  NE towers the oak table.  The greenwood bureau looms N.  A bookcase towers far NE.  Directly S squats a huge marble pot.  Its fruitful date palm fans fronds overhead.
+
+> n
+[ Rowan tile                                          Score: 854  Moves: 245 ]
+"Sorbus aucuparia" tile.  NE towers the SW oak table leg.   A bookcase towers far NE.  S is a potted palm.  Directly N, bureau looms like city hall!
+
+> ne
+[ Pink and white clover tile                          Score: 854  Moves: 246 ]
+Pink "trifolium pratense" and white "trifolium repens" and tri-lobed leaves of both herbs embellish this tile.  W goes under the bureau.  NW towers the round table.  Directly E towers the oak table.  Far NE is a bookcase, and a thorny stick leaning on the oak table.  The cabinet looms far N.  An alcove housing a workbench lies far NW.  Far SW towers a date palm in a marble pot.
+
+> n
+[ Spearmint tile                                      Score: 854  Moves: 247 ]
+"Mentha spicata" tile.  W is under the bureau.  A tall round table and alcove stand NW.  N looms a cabinet.  E, a table looms, and far E, a bookcase towers. A date palm towers SW.
+
+> n
+Suddenly, low, leisurely footfalls approach the Laboratory.  doom... doom... Shall we hide?
+
+Yes or no?  y
+[ Spearmint tile                                      Score: 854  Moves: 248 ]
+DOOM!  Click.  The door opens.  In comes someone towering, green-clad. Hiding, you can't see details.  Humming in superhumanly bass octaves, the intruder putters around the laboratory, picks up something, and leaves.
+
+> n
+[ Apple mint tile                                     Score: 854  Moves: 249 ]
+"Mentha rotundifolia" tile.  W is under the bureau.  NW, a round tabletop sits on a four-legged post.  E is a table, then a bookcase.  N is a cabinet.
+
+> n
+[ Peppermint tile                                     Score: 854  Moves: 250 ]
+"Mentha piperita" tile.  SW is the bureau.  NW is the round table, and a workbench in the alcove.  E hulks table and bookcase.  N towers the cabinet.
+
+> nw
+[ Basil tile                                          Score: 855  Moves: 251 ]
+"Clinopodium vulgare" tile.  Four cherry legs, carved with pomegranates and acanthus leaves, arch into a cherry pillar holding a round tabletop fifty 'feet' above.  The bookcase looms far E.  The cabinet looms far N.  An alcove containing a workbench lies far NW.  Somewhat S looms the bureau.
+
+> u
+[ Leg of Round table                                  Score: 860  Moves: 252 ]
+You stand on the arch of a cherry table leg, next to the polished pillar supporting the round tabletop above.
+
+> d
+[ Basil tile                                          Score: 860  Moves: 253 ]
+"Clinopodium vulgare" tile.  Four cherry legs, carved with pomegranates and acanthus leaves, arch into a cherry pillar holding a round tabletop fifty 'feet' above.  The bookcase looms far E.  The cabinet looms far N.  An alcove containing a workbench lies far NW.  Somewhat S looms the bureau.
+
+> n
+[ Hyssop tile                                         Score: 860  Moves: 254 ]
+"Hyssopus officinalis" tile.  Directly S towers the round table.  SE, blackthorn walking stick leans against a vast table.  The cabinet looms N.  A bookcase towers far E.  NW, an alcove harbors a plant-laden workbench.
+
+> n
+[ Woodruff tile                                       Score: 861  Moves: 255 ]
+"Galium odoratum" tile.  N looms a cabinet with glass doors.  SE looms the oak table, a blackthorn stick leaning against it.  W yawns an alcove holding a plant-laden workbench.  Far NE is the door.  Far SE looms a bookcase.  S towers a round table, then a bureau.  Far SW, a date palm brushes the ceiling.
+
+> nw
+[ Lady's mantle tile                                  Score: 861  Moves: 256 ]
+"Alchemilla vulgaris" tile.  SE towers the round table.  Far SE looms the vast oak table, bookcase, and closet door.  A blackthorn walking stick leans against the NE table leg.  The cabinet looms NE.  A bookcase towers to the far SE.  You are in an alcove.  W is under a workbench dripping with green leaves.
+
+> w
+[ Centaury tile                                       Score: 861  Moves: 257 ]
+ "Centaurium umbellatum" tile.  SE towers the vast oaken table.  A blackthorn
+walking stick leans against its NE leg.  The cabinet looms NE.  A bookcase and
+closet tower far SE.  You are in an alcove, above is the workbench center. W
+is a wall.  Here are several malachite, sodalite, and azurite flowerpots.
+   Here is a very large pot full of potting soil.
+
+> sow berry
+[ Centaury tile                                       Score: 861  Moves: 258 ]
+You plant the berry in the pot.
+ You wait.  Through the soil breaks a green sprout.  It grows and leafs out into a flourishing English ivy vine.  Reaching the bench, it clambers up the wall and arches over to the cabinet top.
+
+> u
+[ N end of workbench.                                 Score: 871  Moves: 259 ]
+Here is a jungle of sheffelera, English ivy, and blue African violets.  An ivy vine curls over the E edge of the bench, then continues to the top of the cabinet.  The bench runs S.  E is a drop to the floor.
+
+> s
+[ Center of the workbench                             Score: 881  Moves: 260 ]
+Here are pots of spotted basil, striped sage, yellow marjoram, red nightshade, and blue morel mushrooms.  Here also are mushrooms which appear to have sugar cookie caps.  E, the edge of the workbench runs N and S.
+
+> s
+[ S end of workbench                                  Score: 891  Moves: 261 ]
+More fantastical herbs -- black dill, green spearmint, pink peppermint, and wintergreen. E is a long drop to the floor.  The bench runs N and S.
+
+> n
+[ Center of the workbench                             Score: 891  Moves: 262 ]
+Here are pots of spotted basil, striped sage, yellow marjoram, red nightshade, and blue morel mushrooms.  Here also are mushrooms which appear to have sugar cookie caps.  E, the edge of the workbench runs N and S.
+
+> n
+[ N end of workbench.                                 Score: 891  Moves: 263 ]
+Here is a jungle of sheffelera, English ivy, and blue African violets.  An ivy vine curls over the E edge of the bench, then continues to the top of the cabinet.  The bench runs S.  E is a drop to the floor.
+
+> u
+[ Cabinet top, W                                      Score: 921  Moves: 264 ]
+The mahogany cabinet top, which runs E.  W, a clambering English ivy vine descends to a workbench crowded with plants.  S is the edge.
+
+> e
+[ Center top of cabinet                               Score: 951  Moves: 265 ]
+ The cabinet top runs E and W.  N is a huge, polished teak box.
+    The box front is a teak door.
+
+> e
+[ East top of cabinet                                 Score: 971  Moves: 266 ]
+A fragile mimosa bonsai in bloom shades you here. The top runs W.  S is the magic laboratory, with a large oaken table, a small round table, a bureau, a large bookcase, and a workbench in an alcove.  S and E are long drops.
+
+> w
+[ Center top of cabinet                               Score: 971  Moves: 267 ]
+ The cabinet top runs E and W.  N is a huge, polished teak box.
+    The box front is a teak door.
+
+> unlock door with platinum key
+[ Center top of cabinet                               Score: 971  Moves: 268 ]
+You unlock the door with the key.
+
+> open door
+[ Center top of cabinet                               Score: 971  Moves: 269 ]
+  You have opened the door, and now you can proceed north.
+
+> n
+[ Teak Box                                           Score: 1021  Moves: 270 ]
+A tight spot in the teak box beside a silver bird with fully articulated and diamond-dusted feathered wings.  E is the bird's back.  S is the open door.
+
+> e
+[ Silver bird's back                                 Score: 1071  Moves: 271 ]
+ You have mounted the silver bird's back.  Set in its back before you are a
+silver control stick and a sparkling amethyst.
+   There is a sparkling amethyst set in the bird's back.
+
+> push amethyst
+[ Silver bird hovering in the la                     Score: 1121  Moves: 272 ]
+With a silvery cry, the silver bird takes wing to hover over the laboratory. Pushing its control stick N will take you back to the cabinet.  S, SE, and NE to the floor.  E to the bookcase.  W to the top of the round table.  NW to the workbench.  SW to the date palm.  Up to the shining glass globe hanging from the ceiling.  And down will take you to the oaken table directly below. Choose carefully! The bird will fly back to its covy when you disembark!
+
+> w
+[ Round Tabletop                                     Score: 1321  Moves: 273 ]
+ A cherry tabletop inlaid with mother-of-pearl, and holding several crystal
+bottles.  ANY direction is a long drop to the floor!  A gold box reposes on
+the exact center of the table.
+   A ruby glows, set into the top of the gold box.
+
+> push ruby
+[ Round Tabletop                                     Score: 1321  Moves: 274 ]
+Distant chimes ring.  In moments, rapid sonorous footfalls approach.  doom. doom.  Doom.  DOOM.  The great laboratory door groans open.  In leans a tall, slender, hundred-'foot' sorcerer, wafting spearmint fragrance as fresh and green as his old-fashioned attire.  This is NOT Dr. Veebris!  And none of his friends have green hair!
+
+Glancing around, he sees you.  To accustom you to his presence, he pauses with hand on the doorknob.  "Permit me to introduce myself," he murmurs with a formal nod.  "I am Zim the Flying Sorcerer."  Green brows furrowed, he asks, "Who are you, and how did you gain access to my laboratory?"
+
+> tell zim about veebris
+"Ah," says Zim, his demeanor thawing somewhat.  "So you came from another dimension.  What I do with magic, your friend Veebris does with science."
+
+"I see you are in a bit of difficulty," he continues pleasantly.  "Do you like your new size?"
+
+Yes or no?  n
+[ The Sorcerer's Laboratory                          Score: 1821  Moves: 275 ]
+Zim laughs softly.  "I rather thought not.  Very well."  Walking to the bureau, he picks up the vial with golden-yellow contents.  Offering you a long, spearminty palm, he lifts you to the floor, pops the vial, and steps back as golden vapor puffs out.  The lab closes in as you expand to normal. Magically, Zim conjures a portal to Dr. Veebris' lab.
+
+A magic laboratory hewn in marble, with handsome marble floor tiles picturing herbs in precious and semiprecious stones.  Herbal fragrances tickle the nose.
+
+From the lofty ceiling, a glass globe sheds sunny light.  You notice that Zim and his lab still seem oversized.  "I am eight feet, two inches tall.  You are your correct size," he reassures you.
+
+ A tall oak table loaded with bottles, elixirs, retorts, boxes, test tubes,
+potted plants, and small gardening tools takes up the center of the room.  SW
+is a potted date palm.  E is a large bookcase.  N is an iron-bound door and
+cabinet with double glass doors.  NW is an alcove.  Precious curios and plants
+abound. W stands a small round table and big greenwood bureau.
+    A magic portal has opened on the wall.
+    Zim the Flying Sorcerer
+
+> give all to zim
+ A warm smile deeply etches Zim's lean face.  "Thank you for wishing to return
+what you have taken.  That is quite all right.  In this land, precious metals
+and gems are quite common, so take those things with you."
+  He graciously motions at the portal.  You step through.  "Thank -- "  You
+face a solid sheetrock wall. " -- you."
+  "Where have you BEEN!"  Veebris breaks into your thoughts.  "Who were you
+talking to?"
+  When you tell, showing him your loot (it enlarged when you did), he trembles
+and shakes and leaps for joy!  "My Warp Transporter!  It took you to another
+dimension!  A wonderful, magical dimension!  It works, it works, IT WORKS!
+Ha-HAA!"  Veebris punches the button.  But this time the Transporter doesn't
+warp worth a lick.  "Blast!  Ah, well, it worked once -- maybe it will work
+again someday."
+
+As you think of all you want to buy with your treasure -- perhaps including better parts for Veebris' machine -- you wonder if you might see Zim the Flying Sorcerer again someday.
+
+***** You have won! *****
+
+Your score is 1821 (out of 1871 possible). You have visited 172 locations (out of 176 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

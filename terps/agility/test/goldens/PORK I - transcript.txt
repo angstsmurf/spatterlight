@@ -30,7 +30,7 @@ You do not need to have played ZORK to enjoy PORK.  However, previous experience
 You are west of the house.  The house has a boarded front door.  Paths lead
 north and south.
    A mailbox without a lid (which probably was take by vandals) is here.
-      There is a letter addressed to you.
+      There is a letter addressed to you. (in the mailbox)
 
 > south
 [ South of House                                          Score: 0  Moves: 1 ]
@@ -52,7 +52,7 @@ You scramble to the top of the tree.
 
 You are perched somewhat precariously on a limb near the top of a tall tree.
    There is a bird's nest here.
-      You see a golden egg.
+      You see a golden egg. (in the nest)
 
 > get egg
 [ Top of Tree                                            Score: 10  Moves: 4 ]
@@ -82,7 +82,7 @@ You are inside the house, which seems very beaten down.  There is a
 smashed window leading to the east (probably broken by a baseball).
    There is a closed trapped door here.
    There is an open bank vault here.
-      You see a book entitled "PORK Guidebook".
+      You see a book entitled "PORK Guidebook". (in the vault)
    There is a wooden table against one wall.
    There is a hand gun here. ( on the table )
    You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
@@ -489,8 +489,8 @@ You are inside the house, which seems very beaten down.  There is a
 smashed window leading to the east (probably broken by a baseball).
    There is a open trap door here, which leads down to a smelly cellar.
    There is an open bank vault here.
-      You see a book entitled "PORK Guidebook".
-      You see a golden egg.
+      You see a book entitled "PORK Guidebook". (in the vault)
+      You see a golden egg. (in the vault)
    There is a wooden table against one wall.
    There is a hand gun here. ( on the table )
    You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
@@ -552,8 +552,8 @@ You are inside the house, which seems very beaten down.  There is a
 smashed window leading to the east (probably broken by a baseball).
    There is a open trap door here, which leads down to a smelly cellar.
    There is an open bank vault here.
-      You see a book entitled "PORK Guidebook".
-      You see a golden egg.
+      You see a book entitled "PORK Guidebook". (in the vault)
+      You see a golden egg. (in the vault)
    There is a wooden table against one wall.
    There is a hand gun here. ( on the table )
    You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
@@ -702,9 +702,9 @@ You are inside the house, which seems very beaten down.  There is a
 smashed window leading to the east (probably broken by a baseball).
    There is a open trap door here, which leads down to a smelly cellar.
    There is an open bank vault here.
-      You see a book entitled "PORK Guidebook".
-      You see a golden egg.
-      There is a $500 dollar bill here.
+      You see a book entitled "PORK Guidebook". (in the vault)
+      You see a golden egg. (in the vault)
+      There is a $500 dollar bill here. (in the vault)
    There is a wooden table against one wall.
    There is a hand gun here. ( on the table )
    You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
@@ -812,12 +812,12 @@ You are inside the house, which seems very beaten down.  There is a
 smashed window leading to the east (probably broken by a baseball).
    There is a open trap door here, which leads down to a smelly cellar.
    There is an open bank vault here.
-      You see a book entitled "PORK Guidebook".
-      You see a golden egg.
-      There is a pot full of pot here.  It looks mighty fine.
-      There is a `One-Hour Tax exemption' form here.
-      There is a prayer book here.
-      There is a $500 dollar bill here.
+      You see a book entitled "PORK Guidebook". (in the vault)
+      You see a golden egg. (in the vault)
+      There is a pot full of pot here.  It looks mighty fine. (in the vault)
+      There is a `One-Hour Tax exemption' form here. (in the vault)
+      There is a prayer book here. (in the vault)
+      There is a $500 dollar bill here. (in the vault)
    There is a wooden table against one wall.
    There is a hand gun here. ( on the table )
    You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
@@ -1407,13 +1407,13 @@ You are inside the house, which seems very beaten down.  There is a
 smashed window leading to the east (probably broken by a baseball).
    There is a open trap door here, which leads down to a smelly cellar.
    There is an open bank vault here.
-      You see a book entitled "PORK Guidebook".
-      You see a golden egg.
-      There is a pot full of pot here.  It looks mighty fine.
-      There is a `One-Hour Tax exemption' form here.
-      There is a prayer book here.
-      There is a $500 dollar bill here.
-      There is an electric guitar here.
+      You see a book entitled "PORK Guidebook". (in the vault)
+      You see a golden egg. (in the vault)
+      There is a pot full of pot here.  It looks mighty fine. (in the vault)
+      There is a `One-Hour Tax exemption' form here. (in the vault)
+      There is a prayer book here. (in the vault)
+      There is a $500 dollar bill here. (in the vault)
+      There is an electric guitar here. (in the vault)
    There is a wooden table against one wall.
    There is a hand gun here. ( on the table )
    You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
@@ -1608,7 +1608,8 @@ The little green frog hops along behind you.
 
 This is a rather wide room.  In the corner is a rickety wooden ladder leading upward.  To the east and west are passages leaving the room.
 
-The infamous Grue is here.  He seems rather timid, actually. There is a small green frog hopping around.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping around.
 
 > east
 [ Grating Room                                        Score: 140  Moves: 211 ]
@@ -1629,7 +1630,8 @@ The little green frog hops along behind you.
 
 This is a rather wide room.  In the corner is a rickety wooden ladder leading upward.  To the east and west are passages leaving the room.
 
-The infamous Grue is here.  He seems rather timid, actually. There is a small green frog hopping around.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping around.
 
 > west
 [ Rabbit's Warren                                     Score: 140  Moves: 213 ]
@@ -1815,18 +1817,18 @@ You are inside the house, which seems very beaten down.  There is a
 smashed window leading to the east (probably broken by a baseball).
    There is a open trap door here, which leads down to a smelly cellar.
    There is an open bank vault here.
-      You see a book entitled "PORK Guidebook".
-      You see a golden egg.
-      There is a pot full of pot here.  It looks mighty fine.
-      There is a `One-Hour Tax exemption' form here.
-      You see a lump of black coal here.
-      There is a large baseball bat here.  It is autographed.
-      There are some bottles of some cheap wine here.
-      There is a prayer book here.
-      There is a $500 dollar bill here.
-      Your portrait is here.
-      There is a beautiful Persian carpet on the floor.
-      There is an electric guitar here.
+      You see a book entitled "PORK Guidebook". (in the vault)
+      You see a golden egg. (in the vault)
+      There is a pot full of pot here.  It looks mighty fine. (in the vault)
+      There is a `One-Hour Tax exemption' form here. (in the vault)
+      You see a lump of black coal here. (in the vault)
+      There is a large baseball bat here.  It is autographed. (in the vault)
+      There are some bottles of some cheap wine here. (in the vault)
+      There is a prayer book here. (in the vault)
+      There is a $500 dollar bill here. (in the vault)
+      Your portrait is here. (in the vault)
+      There is a beautiful Persian carpet on the floor. (in the vault)
+      There is an electric guitar here. (in the vault)
    There is a wooden table against one wall.
    There is a hand gun here. ( on the table )
    You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
@@ -2184,19 +2186,19 @@ You are inside the house, which seems very beaten down.  There is a
 smashed window leading to the east (probably broken by a baseball).
    There is a open trap door here, which leads down to a smelly cellar.
    There is an open bank vault here.
-      You see a book entitled "PORK Guidebook".
-      You see a golden egg.
-      There is a pot full of pot here.  It looks mighty fine.
-      There is a `One-Hour Tax exemption' form here.
-      You see a lump of black coal here.
-      There is a large baseball bat here.  It is autographed.
-      There are some bottles of some cheap wine here.
-      There is a prayer book here.
-      There is a $500 dollar bill here.
-      There is a jewelled cane here.
-      Your portrait is here.
-      There is a beautiful Persian carpet on the floor.
-      There is an electric guitar here.
+      You see a book entitled "PORK Guidebook". (in the vault)
+      You see a golden egg. (in the vault)
+      There is a pot full of pot here.  It looks mighty fine. (in the vault)
+      There is a `One-Hour Tax exemption' form here. (in the vault)
+      You see a lump of black coal here. (in the vault)
+      There is a large baseball bat here.  It is autographed. (in the vault)
+      There are some bottles of some cheap wine here. (in the vault)
+      There is a prayer book here. (in the vault)
+      There is a $500 dollar bill here. (in the vault)
+      There is a jewelled cane here. (in the vault)
+      Your portrait is here. (in the vault)
+      There is a beautiful Persian carpet on the floor. (in the vault)
+      There is an electric guitar here. (in the vault)
    There is a wooden table against one wall.
    There is a hand gun here. ( on the table )
    You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )

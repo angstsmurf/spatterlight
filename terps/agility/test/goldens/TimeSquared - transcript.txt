@@ -63,7 +63,10 @@ one piece of furniture. There are signs of a plumbing disaster here.
 [ Dressing room.                                          Score: 0  Moves: 3 ]
 As you open the closet door, your eyes fall on the dress blacks hanging inside, and a strange vision flashes through your mind. It is of the Chronos Complex... the pavillion before the great hall. There is an explosion. You start, as if waking from a dream. What is wrong with you?
 
-There is a mirror on inside of the door. There is a ceremonial uniform here. There is some sort of fancy rifle here. There is a nondescript suit here.
+   There is a mirror on inside of the door.
+   There is a ceremonial uniform here.
+   There is some sort of fancy rifle here.
+   There is a nondescript suit here.
 
 > get suit
 [ Dressing room.                                          Score: 0  Moves: 4 ]
@@ -110,8 +113,8 @@ Your spartan flat: a bed, dresser, holo phone. You have your
 bathroom and a food dispensory. What else you need? Do you
 need help?
    There is a rumpled suit here.
-      There is an apartment key here.
-      There is an Omnibank Credcard here.
+      There is an apartment key here. (in the suit)
+      There is an Omnibank Credcard here. (in the suit)
 
    There is a crumpled note here. ( on the dresser )
 
@@ -157,8 +160,8 @@ Your spartan flat: a bed, dresser, holo phone. You have your
 bathroom and a food dispensory. What else you need? Do you
 need help?
    There is a rumpled suit here.
-      There is an apartment key here.
-      There is an Omnibank Credcard here.
+      There is an apartment key here. (in the suit)
+      There is an Omnibank Credcard here. (in the suit)
 
    There is a crumpled note here. ( on the dresser )
 
@@ -190,8 +193,8 @@ Your spartan flat: a bed, dresser, holo phone. You have your
 bathroom and a food dispensory. What else you need? Do you
 need help?
    There is a rumpled suit here.
-      There is an apartment key here.
-      There is an Omnibank Credcard here.
+      There is an apartment key here. (in the suit)
+      There is an Omnibank Credcard here. (in the suit)
 
    There is a crumpled note here. ( on the dresser )
 

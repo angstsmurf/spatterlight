@@ -1,0 +1,1349 @@
+
+Loading game...
+
+              ╔══════════════════════════════════════════════╗
+              ║                                              ║
+              ║   « Whatever We Decide To Call This Game »   ║
+              ║                                              ║
+              ║         by Joel Finch, Glen Henville         ║
+              ║      and little bits by Matthew Newbery      ║
+              ║                                              ║
+              ║ (The Nearest Thing To God is in this game!!) ║
+              ╟──────────────────────────────────────────────╢
+              ║         (c) 1990 The Three Engineers         ║
+              ╚══════════════════════════════════════════════╝
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Since most of you are only going to read this once (if that), I'll keep it down to one screen full. This is the Introduction. Here's where I tell you all about the game, so that you know what to do after you push <RETURN> like it says at the bottom.
+
+The story goes like this: it's your first day at University, and you don't know exactly what's going on (who ever does?). For reasons too complicated and confusing to delve too deeply into, the game has these basic aims:
+
+ (1) Find a toilet. University is big, and finding the toilet is probably the
+     most important thing you will do in the first month.
+ (2) Get enrolled. This is secondary to finding a toilet. If you don't find a
+
+toilet, you'll probably do yourself some awful damage, whereas if you don't get enrolled, the worst that can happen is getting kicked out. (3) Obtain a parking sticker. You actually do own a car (I use the term loosely) and it's parked illegally, so find a sticker quickly.
+
+ There are other, smaller things to do, but you'll find out about them without
+me spoiling the entire game for you. Good luck. You're gonna need it.
+          --- HIT ANY KEY ---
+
+[ Entrance                                                Score: 0  Moves: 0 ]
+You are standing in front of a very important looking entrance-thinger. You
+know the ones, with sandstone lions and big steps and stuff. Across the top of
+the entrance is written "Tumbulgum University", along with some Latin words
+that nobody can understand. The whole effect is very awe-inspiring, and gives
+you a feeling of total insignificance. There is only one thing for you to
+do.... enter. (After all, that's what entrances are for.)
+   Next to the entrance-thinger, there is a faded sign.
+
+> in
+[ Administration                                          Score: 0  Moves: 1 ]
+This is the foyer of the Administration building. It is large and very boring.
+It is filled with secretaries doing whatever it is that secretaries actually
+do. The roof is high and domed, and looks like it hasn't been cleaned since
+the University was opened (yesterday). There are exits, mostly through
+sandstone arches, in every direction except south. There is also a staircase,
+which appears to lead upward. (But only because you're at the bottom.)
+   There is a large door to the west.
+
+> n
+[ Storeroom                                               Score: 0  Moves: 2 ]
+This is, in fact, a storeroom. (Perhaps this is why things are stored here.)
+The only exit is via the stairs to the south, leading up. To the east there is
+a wall. At the moment there is very little else of interest here except what
+I tell you on the next line. If there's nothing there, there's nothing here.
+   There is an ancient typewriter here.
+
+> push wall
+[ Room Of Much Dust                                       Score: 1  Moves: 3 ]
+Pushing the wall. Now there's a novel idea. Where'd you come up with that? The wall slides out of the way, revealing a passage to the east. Which, naturally, you enter. It's dark and musty, and probably full of the sorts of things your mother would jump on the table and scream about, but you enter it anyway. The wall reassumes its position behind you. The passage twists and turns until it finally opens into a junction.
+
+This set of tunnels was probably designed specifically so that girls could
+be smuggled into or out of the nearby college at night. There are three exits
+from this room, tunnels leading off to the northwest, northeast, and south.
+There is a huge amount of dust here, considering the University only opened
+yesterday. (It was probably imported specially.)
+   There is an Acme Halo Repair Kit here.
+      There are Halo Repair instructions. (in the repair kit)
+
+> get kit
+[ Room Of Much Dust                                       Score: 1  Moves: 4 ]
+You pick up the halo kit.
+
+> ne
+[ College Basement                                        Score: 1  Moves: 5 ]
+You walk through a dusty, dirty, grimy little tunnel until you come to a wall, which blocks the passage. Applying your phenomenal memory, you give the offending wall a bit of a push, and it opens up. As you walk out, it slides shut again. You are in another room. Wow!
+
+This is the basement of the college. It has a large number of spiderwebs, and almost no spiders. (Ever notice that? All the horror movies have jungles of spiderwebs, and no spiders? Weird, huh?) In this case, there is a reason why there are no spiders. All the little eight-legged things.... caught IT. Don't stay here, you might get IT too. There is a definitely a wall to the east. You can leave via the staircase leading upward; other than that, you can stay here and take you chances with IT.
+
+> u
+[ College                                                 Score: 1  Moves: 6 ]
+You are inside Tumbulgum Residential College. It has many architecturally useless pillars, specifically designed to make the entire room look about forty times older than it really is. Thus, it looks like someone has tried to make the room look forty times older than it really is. It looks forty days old. Leave quickly. (You don't want to catch what they have here!) There are a number of dark, forbidding doorways here, which I forbid you to enter. You can, however, go south and west, to the outside, or down a small staircase which is neither dark nor forbidding.
+
+> w
+[ Back Of College                                         Score: 1  Moves: 7 ]
+You are at the back of the college. To the east is a wall with a doorway in
+it leading into the college. West from here is a forested area. To the north
+is a strange hazy grey area, which swirls ceaselessly and has no shape.
+   There is a tin of paint here.
+   There is a sign to the north.
+
+> get tin
+[ Back Of College                                         Score: 1  Moves: 8 ]
+You pick up the tin of tin.
+
+> e
+[ College                                                 Score: 1  Moves: 9 ]
+You are inside Tumbulgum Residential College. It has many architecturally useless pillars, specifically designed to make the entire room look about forty times older than it really is. Thus, it looks like someone has tried to make the room look forty times older than it really is. It looks forty days old. Leave quickly. (You don't want to catch what they have here!) There are a number of dark, forbidding doorways here, which I forbid you to enter. You can, however, go south and west, to the outside, or down a small staircase which is neither dark nor forbidding.
+
+> s
+[ A Long Garden Path                                     Score: 1  Moves: 10 ]
+This path differs from every other garden path in that it is very, very, very
+LONG. We're talking longer than the Yellow Brick Road here kids. Longer than
+a Baptist church service even. Longer than an elephant's.... boy, is it long!
+(You know it is not the Yellow Brick Road though. The distinct lack of yellow
+bricks is a dead giveaway.) The path runs northeast to southwest.
+   Sprayed above the underpass is some graffiti.
+
+> sw
+[ A Garden Path                                          Score: 1  Moves: 11 ]
+You are on a nice grassy path outside the ARTS building. (This is possibly the
+most boring location in the whole game.) There are trees and all those other
+park-type plants all around. To the north and northwest, arches enter various
+parts of the ARTS building. Thankfully, trees block your view to the east. To
+the southwest are more lovely green things, while to the northeast an underpass
+has been constructed specifically so that path users do not have to enter ARTS.
+   There is a tube lying here.
+
+> get tube
+[ A Garden Path                                          Score: 1  Moves: 12 ]
+You pick up the tube of tube.
+
+> sw
+[ A Garden Path                                          Score: 1  Moves: 13 ]
+Birds twitter as the sun filters peacefully onto this path. You take a deep breath of polluted air and pretend it tastes good. Trees abound. You can see the Medicine building to the southeast, while other exits can be found in most directions. There are many nasty bushes to the west.
+
+> se
+[ Medicine Building                                      Score: 1  Moves: 14 ]
+This room in the Medicine building is devoted to displaying the endeavours of medical science over the past hundred years. Most of them are pretty graphic; I won't describe them in too much detail, since lunch was too good to lose. They deal with a lot of things that nobody really wants to know about. The predominant colour here is red, with blue overtones. Many little jars and bottles with long Latin words on them can be seen inside the display cases. The bottles contain unspeakable objects. Arches lead outside to the northwest and southwest, and there is a doorway to the east.
+
+> sw
+[ Between Buildings                                      Score: 1  Moves: 15 ]
+This is a pathway between two segments of the Medicine building. Sandstonecoloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
+
+> e
+[ Outside The Tower                                      Score: 1  Moves: 16 ]
+You are just outside a circular 10 storey building which is painted pearly white. This is the research centre of the University, nicknamed the Ivory Tower, where all the brainy people go to figure things out. At about the ninth floor there appears to be a balcony, but you can't see too well at that distance. Other than that, the tower is featureless. No windows, and no entrances other than the one to the east. (Makes sense, really, doesn't it? An entrance on the fifth floor probably wouldn't get much use.) To the west is a boring path between two bits of the Medicine building.
+
+> e
+[ Ivory Tower, Bottom                                    Score: 1  Moves: 17 ]
+This is the bottom floor of the Ivory Tower. The walls are painted the same nice pearly white as the outside (must have been a special at the paint shop that week), and the floor is carpeted in white. There isn't a whole lot here that would interest you, so don't hang around too long. You'll get bored, and I'll have to deal with depressed instructions. Like they aren't bad enough as it is. When you decide to leave, you can go west, to the outside, or use the small spiral staircase that winds both up and down from here.
+
+> u
+[ Ivory Tower, Floor 2                                   Score: 1  Moves: 18 ]
+This is the second floor of the Ivory Tower. It too is painted in pristine white. There is a staircase leading up and down here.
+
+> u
+[ Ivory Tower, Floor 3                                   Score: 1  Moves: 19 ]
+Another empty room, painted white. A small spiral staircase winds both up and down from here.
+
+> u
+[ Ivory Tower, Floor 4                                   Score: 1  Moves: 20 ]
+Floor Four, and still no sign of a break in the never-ending whiteness. A small spiral staircase still makes its own way up and down from here.
+
+> u
+[ Ivory Tower, Floor 5                                   Score: 1  Moves: 21 ]
+You are inside the Ivory Tower. I don't know what goes in this room yet, so
+come back later. A small spiral staircase winds both up and down from here.
+   There is a form here. It looks important.
+
+> get form
+[ Ivory Tower, Floor 5                                   Score: 1  Moves: 22 ]
+You pick up the enrolment form.
+
+> u
+[ Ivory Tower, Floor 6                                   Score: 1  Moves: 23 ]
+This appears to be the Physics Research floor. You can tell that from the sign attached to the wall saying "Physics Research". There is a large white partition to the south, which screens the rest of the room from view, with a tiny doorway in it. A small spiral staircase does its own thing here, winding away, up and down.
+
+> s
+[ Physics Research                                       Score: 1  Moves: 24 ]
+A Physics experiment is in progress here. There are lots of little bits of
+wire and small broken pieces of machinery embedded in the carpet, and the
+occasional tuft of hair indicates the level of frustration these people have
+reached. There are many scratches on the walls, and black soot stains cover
+the ceiling. It appears that whatever is being built here has exploded many
+times. Pages of notes are spread across the room in a haphazard fashion,
+covered in scrawls that could easily pass for Arabic. The only exit is north.
+   There is a machine here that looks very.... interesting.
+   There is a control panel here. (attached to the machine)
+   There is a Physics researcher here. She looks busy.
+
+> push button
+[ Physics Research                                       Score: 2  Moves: 25 ]
+As you push the button, the machine changes the pitch of its humming, from hairdryer to blender, and then to lawn-mower. It starts to spark a little more frequently than before. Your hair stands higher.
+
+> enter machine
+[ Physics Research                                       Score: 4  Moves: 26 ]
+The Physics researcher sees that you are actually going to step into the mirror thing, and pales visibly. Covering her ears, she runs from the room.
+
+As you get nearer to the mirror thing, it changes from blue to the bright
+yellow that I should have mentioned earlier. It crackles with even more
+energy. You step into the mirror thing....
+                     *oh*wow*ah*wow*gee*wiz*wow*oh*
+                                       .... and come out the other side.
+As a cat.
+
+You are now a cat. You are black, with whiskers and a tail. You run around on all fours, jump huge fences in a single bound, and eat jellied liver. A cat. I leave you to figure it out. (No peeing on the carpet, okay?)
+
+(Oh, by the way, the machine has just exploded, so there's no hope of having it turn you back. It's in teeny-weeny little bits, all over the room.)
+
+> n
+[ Ivory Tower, Floor 6                                   Score: 4  Moves: 27 ]
+You are a cat. (I'm never going to let you forget this!)
+
+This appears to be the Physics Research floor. You can tell that from the sign attached to the wall saying "Physics Research". There is a large white partition to the south, which screens the rest of the room from view, with a tiny doorway in it. A small spiral staircase does its own thing here, winding away, up and down.
+
+> d
+[ Ivory Tower, Floor 5                                   Score: 4  Moves: 28 ]
+You are a cat. (I'm never going to let you forget this!)
+
+You are inside the Ivory Tower. I don't know what goes in this room yet, so come back later. A small spiral staircase winds both up and down from here.
+
+> d
+[ Ivory Tower, Floor 4                                   Score: 4  Moves: 29 ]
+You are a cat. (I'm never going to let you forget this!)
+
+Floor Four, and still no sign of a break in the never-ending whiteness. A small spiral staircase still makes its own way up and down from here.
+
+> d
+[ Ivory Tower, Floor 3                                   Score: 4  Moves: 30 ]
+You are a cat. (I'm never going to let you forget this!)
+
+Another empty room, painted white. A small spiral staircase winds both up and down from here.
+
+> d
+[ Ivory Tower, Floor 2                                   Score: 4  Moves: 31 ]
+You are a cat. (I'm never going to let you forget this!)
+
+This is the second floor of the Ivory Tower. It too is painted in pristine white. There is a staircase leading up and down here.
+
+> d
+[ Ivory Tower, Bottom                                    Score: 4  Moves: 32 ]
+You are a cat. (I'm never going to let you forget this!)
+
+This is the bottom floor of the Ivory Tower. The walls are painted the same nice pearly white as the outside (must have been a special at the paint shop that week), and the floor is carpeted in white. There isn't a whole lot here that would interest you, so don't hang around too long. You'll get bored, and I'll have to deal with depressed instructions. Like they aren't bad enough as it is. When you decide to leave, you can go west, to the outside, or use the small spiral staircase that winds both up and down from here.
+
+> w
+[ Outside The Tower                                      Score: 4  Moves: 33 ]
+You are a cat. (I'm never going to let you forget this!)
+
+You are just outside a circular 10 storey building which is painted pearly white. This is the research centre of the University, nicknamed the Ivory Tower, where all the brainy people go to figure things out. At about the ninth floor there appears to be a balcony, but you can't see too well at that distance. Other than that, the tower is featureless. No windows, and no entrances other than the one to the east. (Makes sense, really, doesn't it? An entrance on the fifth floor probably wouldn't get much use.) To the west is a boring path between two bits of the Medicine building.
+
+> w
+[ Between Buildings                                      Score: 4  Moves: 34 ]
+You are a cat. (I'm never going to let you forget this!)
+
+This is a pathway between two segments of the Medicine building. Sandstonecoloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
+
+> ne
+[ Medicine Building                                      Score: 4  Moves: 35 ]
+You are a cat. (I'm never going to let you forget this!)
+
+This room in the Medicine building is devoted to displaying the endeavours of medical science over the past hundred years. Most of them are pretty graphic; I won't describe them in too much detail, since lunch was too good to lose. They deal with a lot of things that nobody really wants to know about. The predominant colour here is red, with blue overtones. Many little jars and bottles with long Latin words on them can be seen inside the display cases. The bottles contain unspeakable objects. Arches lead outside to the northwest and southwest, and there is a doorway to the east.
+
+> nw
+[ A Garden Path                                          Score: 4  Moves: 36 ]
+You are a cat. (I'm never going to let you forget this!)
+
+Birds twitter as the sun filters peacefully onto this path. You take a deep breath of polluted air and pretend it tastes good. Trees abound. You can see the Medicine building to the southeast, while other exits can be found in most directions. There are many nasty bushes to the west.
+
+> ne
+[ A Garden Path                                          Score: 4  Moves: 37 ]
+You are a cat. (I'm never going to let you forget this!)
+
+You are on a nice grassy path outside the ARTS building. (This is possibly the most boring location in the whole game.) There are trees and all those other park-type plants all around. To the north and northwest, arches enter various parts of the ARTS building. Thankfully, trees block your view to the east. To the southwest are more lovely green things, while to the northeast an underpass has been constructed specifically so that path users do not have to enter ARTS.
+
+> ne
+[ A Long Garden Path                                     Score: 4  Moves: 38 ]
+You are a cat. (I'm never going to let you forget this!)
+
+Gee, it's surprising what a difference being a cat can make! For instance, you get to see things that nobody else does. Like that machete I'm going to tell you about at the end of the next paragraph or so. It was there all along, hidden in the grass, and you just couldn't see it. Amazing, huh?
+
+This path differs from every other garden path in that it is very, very, very
+LONG. We're talking longer than the Yellow Brick Road here kids. Longer than
+a Baptist church service even. Longer than an elephant's.... boy, is it long!
+(You know it is not the Yellow Brick Road though. The distinct lack of yellow
+bricks is a dead giveaway.) The path runs northeast to southwest.
+   There is a sharp machete here.
+   Sprayed above the underpass is some graffiti.
+
+> z
+[z -> wait]
+[ A Long Garden Path                                     Score: 4  Moves: 39 ]
+Time passes...
+
+> z
+[z -> wait]
+[ A Long Garden Path                                     Score: 4  Moves: 40 ]
+Time passes...
+
+> z
+[z -> wait]
+[ A Long Garden Path                                     Score: 4  Moves: 41 ]
+Time passes...
+
+> z
+[z -> wait]
+[ A Long Garden Path                                     Score: 4  Moves: 42 ]
+Time passes...
+
+> z
+[z -> wait]
+[ A Long Garden Path                                     Score: 4  Moves: 43 ]
+Time passes...
+
+> z
+[z -> wait]
+[ A Long Garden Path                                     Score: 4  Moves: 44 ]
+Time passes...
+
+> z
+[z -> wait]
+[ A Long Garden Path                                     Score: 4  Moves: 45 ]
+Time passes...
+
+> z
+[z -> wait]
+[ A Long Garden Path                                     Score: 4  Moves: 46 ]
+Suddenly you feel all funny, like lime jelly left out too long at a children's party. You shiver and shake, and then, without warning, you are human again (or at least, as close as you were before). And you still have all your clothes, which is a blessing for those around you. Of course, you'll probably feel the occasional craving for fish from time to time, but it'll wear off.
+
+Time passes...
+
+> z
+[z -> wait]
+[ A Long Garden Path                                     Score: 4  Moves: 47 ]
+A black cat slinks onto the path. It sits at your feet, purring contentedly.
+
+Time passes...
+
+> z
+[z -> wait]
+[ A Long Garden Path                                     Score: 4  Moves: 48 ]
+Time passes...
+
+> get machete
+[ A Long Garden Path                                     Score: 4  Moves: 49 ]
+The cat gets up and slinks away into the greenery.
+
+You pick up the sharp machete.
+
+> sw
+[ A Garden Path                                          Score: 4  Moves: 50 ]
+You are on a nice grassy path outside the ARTS building. (This is possibly the most boring location in the whole game.) There are trees and all those other park-type plants all around. To the north and northwest, arches enter various parts of the ARTS building. Thankfully, trees block your view to the east. To the southwest are more lovely green things, while to the northeast an underpass has been constructed specifically so that path users do not have to enter ARTS.
+
+> sw
+[ A Garden Path                                          Score: 4  Moves: 51 ]
+Birds twitter as the sun filters peacefully onto this path. You take a deep breath of polluted air and pretend it tastes good. Trees abound. You can see the Medicine building to the southeast, while other exits can be found in most directions. There are many nasty bushes to the west.
+
+> chop bushes with machete
+[ A Garden Path                                          Score: 6  Moves: 52 ]
+So, you want to tackle the nasty bushes, huh? Good thing you've got that machete, or you wouldn't stand a chance. These bushes are BAD. Nonetheless, they plead for mercy when you display your Not-Made-In-Taiwan machete. They, cower, they beg. Unfortunately for them, you can't understand thing they're saying, so you hack them to bits anyway. (Though I think you probably would have hacked them to bits even if you could hear them.) You fight until your machete is blunt. There is now a pathway through what is left of the bushes.
+
+> w
+[ Shrine                                                 Score: 6  Moves: 53 ]
+This is a very well concealed shrine in the middle of the University gardens.
+In the shrine there is a small pedestal, the sort that people put things on.
+There are nasty bushes in most directions (except, of course, for the large
+passage created by your brave machete assault). The shrine itself appears to
+be of Oriental origin, with conspicuously ARTS-like modifications. It seems to
+be a place of worship for many people. There are many flat ARTS-student-bottom
+shaped areas in the grass, indicating large gatherings.
+   There is a "pot" plant here.
+   There is a softly glowing box here. (  on the pedestal )
+
+> get plant
+[ Shrine                                                 Score: 6  Moves: 54 ]
+You were once a cat. (I told you I wouldn't let you forget!)
+
+You pick up the "pot" plant.
+
+> drop machete
+[ Shrine                                                 Score: 6  Moves: 55 ]
+You drop the machete.
+
+> e
+[ A Garden Path                                          Score: 6  Moves: 56 ]
+You were once a cat. (I told you I wouldn't let you forget!)
+
+Birds twitter as the sun filters peacefully onto this path. You take a deep
+breath of polluted air and pretend it tastes good. Trees abound. You can see
+the Medicine building to the southeast, while other exits can be found in most
+directions. There are many nasty bushes to the west.
+   The nasty bushes have been hacked to bits by your lightning machete attack.
+
+> ne
+[ A Garden Path                                          Score: 6  Moves: 57 ]
+You are on a nice grassy path outside the ARTS building. (This is possibly the most boring location in the whole game.) There are trees and all those other park-type plants all around. To the north and northwest, arches enter various parts of the ARTS building. Thankfully, trees block your view to the east. To the southwest are more lovely green things, while to the northeast an underpass has been constructed specifically so that path users do not have to enter ARTS.
+
+> n
+[ Inside The ARTS Building                               Score: 6  Moves: 58 ]
+You are in another part of the ARTS building. After the last room, this one should be an improvement. It isn't. Arty objects can be found in profusion. Unfortunately, nobody knows what they are or where they come from. There has been some debate over whether they actually grew there, or were left by aliens from outer space in an attempt to destroy all culture on Earth. To the south is an arch leading outside. Doors to the west and southeast lead to other rooms in the ARTS building. There is a doorway labelled "LeCtuRe" to the north, and to the northeast is a small, nondescript, vaguely door-shaped hole in the wall.
+
+> ne
+[ Lost And Found                                         Score: 6  Moves: 59 ]
+This room is much like the door leading to it. Small, nondescript, and
+vaguely room-shaped. People come here to find things they have lost, or lose
+things they have found. There is a counter here, where all the things that get
+lost usually end up. Some people are just so careless with their possessions.
+There is something sort of doorlike to the southwest.
+   There is an Acme Halo Repair Kit here.
+      There are Halo Repair instructions. (in the repair kit)
+   There is a tube lying here.
+   There is a tin of paint here.
+   There is a small paintbrush here.
+   There is a form here. It looks important.
+
+> get all
+[ Lost And Found                                         Score: 6  Moves: 60 ]
+You pick up the halo repair kit.
+You pick up the tube of spak-filla.
+You pick up the tin of gold paint.
+You pick up the small paintbrush.
+You pick up the enrolment form.
+
+> inventory
+[ Lost And Found                                         Score: 6  Moves: 61 ]
+You're carrying:
+   "pot" plant
+   halo repair kit
+      There are Halo Repair instructions. (in the repair kit)
+   tube of spak-filla
+   tin of gold paint
+   small paintbrush
+   enrolment form
+
+> sw
+[ Inside The ARTS Building                               Score: 6  Moves: 62 ]
+You are in another part of the ARTS building. After the last room, this one should be an improvement. It isn't. Arty objects can be found in profusion. Unfortunately, nobody knows what they are or where they come from. There has been some debate over whether they actually grew there, or were left by aliens from outer space in an attempt to destroy all culture on Earth. To the south is an arch leading outside. Doors to the west and southeast lead to other rooms in the ARTS building. There is a doorway labelled "LeCtuRe" to the north, and to the northeast is a small, nondescript, vaguely door-shaped hole in the wall.
+
+> s
+[ A Garden Path                                          Score: 6  Moves: 63 ]
+You are on a nice grassy path outside the ARTS building. (This is possibly the most boring location in the whole game.) There are trees and all those other park-type plants all around. To the north and northwest, arches enter various parts of the ARTS building. Thankfully, trees block your view to the east. To the southwest are more lovely green things, while to the northeast an underpass has been constructed specifically so that path users do not have to enter ARTS.
+
+> sw
+[ A Garden Path                                          Score: 6  Moves: 64 ]
+Birds twitter as the sun filters peacefully onto this path. You take a deep
+breath of polluted air and pretend it tastes good. Trees abound. You can see
+the Medicine building to the southeast, while other exits can be found in most
+directions. There are many nasty bushes to the west.
+   The nasty bushes have been hacked to bits by your lightning machete attack.
+
+> e
+[ Between Buildings                                      Score: 6  Moves: 65 ]
+This is a narrow walkway between two buildings. Sandstone walls tower above you. To the north is the ARTS building, characterized by the word ARTS written in Swahili. South from here is the Medicine building. You can also go west, where it is green, or east.
+
+> e
+[ Mall                                                   Score: 6  Moves: 66 ]
+It's a mall. What does it look like? I don't know! What do you expect a mall
+to look like? You've seen one before, use your imagination. There are exits in
+most directions.
+   There is a full waterpistol here.
+
+> get waterpistol
+[ Mall                                                   Score: 6  Moves: 67 ]
+You pick up the plastic waterpistol.
+
+> se
+[ A Craft Shop                                           Score: 6  Moves: 68 ]
+You are in a craft shop. Many leather and wooden and metal things for making other leather and wooden and metal things are all over the room. There are also some pre-made leather and wooden and metal things for sale. There is a distinct lack of fishnet stockings here. The walls are covered in racks and racks of little bits and pieces, going from buttons and studs and stuff at one end to gnarly little glass objects at the other. There is a mall to the northwest (through a doorway, naturally) and a small bead-curtained doorway to the east, which tries valiantly and just fails to conceal an ascending staircase. The owner of the shop is strangely absent (maybe because he or she is strangely somewhere else). They may be out searching for fishnet stockings.
+
+> e
+[ Storeroom                                              Score: 6  Moves: 69 ]
+(Your "pot" plant is wilting.)
+
+There are shelves full of little boxes, and the little boxes are full of many
+little leather and wooden and metal things. Who would have guessed there'd be
+such a huge market for stuff like that? Maybe there's not, which is why they're
+in the storeroom instead of some silly twit's pocket, or on his keyring, or
+making marks on his coffee table. There may be some objects of interest here,
+but it's unlikely, and finding them could be hell. Forget about it.
+   There is a small box here.
+
+> get glitter
+[ Storeroom                                              Score: 6  Moves: 70 ]
+You pick up the gold glitter.
+
+> w
+[ A Craft Shop                                           Score: 6  Moves: 71 ]
+You are in a craft shop. Many leather and wooden and metal things for making other leather and wooden and metal things are all over the room. There are also some pre-made leather and wooden and metal things for sale. There is a distinct lack of fishnet stockings here. The walls are covered in racks and racks of little bits and pieces, going from buttons and studs and stuff at one end to gnarly little glass objects at the other. There is a mall to the northwest (through a doorway, naturally) and a small bead-curtained doorway to the east, which tries valiantly and just fails to conceal an ascending staircase. The owner of the shop is strangely absent (maybe because he or she is strangely somewhere else). They may be out searching for fishnet stockings.
+
+> nw
+[ Mall                                                   Score: 6  Moves: 72 ]
+It's a mall. What does it look like? I don't know! What do you expect a mall to look like? You've seen one before, use your imagination. There are exits in most directions.
+
+> w
+[ Between Buildings                                      Score: 6  Moves: 73 ]
+This is a narrow walkway between two buildings. Sandstone walls tower above you. To the north is the ARTS building, characterized by the word ARTS written in Swahili. South from here is the Medicine building. You can also go west, where it is green, or east.
+
+> w
+[ A Garden Path                                          Score: 6  Moves: 74 ]
+Birds twitter as the sun filters peacefully onto this path. You take a deep
+breath of polluted air and pretend it tastes good. Trees abound. You can see
+the Medicine building to the southeast, while other exits can be found in most
+directions. There are many nasty bushes to the west.
+   The nasty bushes have been hacked to bits by your lightning machete attack.
+
+> se
+[ Medicine Building                                      Score: 6  Moves: 75 ]
+This room in the Medicine building is devoted to displaying the endeavours of medical science over the past hundred years. Most of them are pretty graphic; I won't describe them in too much detail, since lunch was too good to lose. They deal with a lot of things that nobody really wants to know about. The predominant colour here is red, with blue overtones. Many little jars and bottles with long Latin words on them can be seen inside the display cases. The bottles contain unspeakable objects. Arches lead outside to the northwest and southwest, and there is a doorway to the east.
+
+> sw
+[ Between Buildings                                      Score: 6  Moves: 76 ]
+This is a pathway between two segments of the Medicine building. Sandstonecoloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
+
+> e
+[ Outside The Tower                                      Score: 6  Moves: 77 ]
+You are just outside a circular 10 storey building which is painted pearly white. This is the research centre of the University, nicknamed the Ivory Tower, where all the brainy people go to figure things out. At about the ninth floor there appears to be a balcony, but you can't see too well at that distance. Other than that, the tower is featureless. No windows, and no entrances other than the one to the east. (Makes sense, really, doesn't it? An entrance on the fifth floor probably wouldn't get much use.) To the west is a boring path between two bits of the Medicine building.
+
+> e
+[ Ivory Tower, Bottom                                    Score: 6  Moves: 78 ]
+This is the bottom floor of the Ivory Tower. The walls are painted the same nice pearly white as the outside (must have been a special at the paint shop that week), and the floor is carpeted in white. There isn't a whole lot here that would interest you, so don't hang around too long. You'll get bored, and I'll have to deal with depressed instructions. Like they aren't bad enough as it is. When you decide to leave, you can go west, to the outside, or use the small spiral staircase that winds both up and down from here.
+
+> u
+[ Ivory Tower, Floor 2                                   Score: 6  Moves: 79 ]
+This is the second floor of the Ivory Tower. It too is painted in pristine white. There is a staircase leading up and down here.
+
+> u
+[ Ivory Tower, Floor 3                                   Score: 6  Moves: 80 ]
+Another empty room, painted white. A small spiral staircase winds both up and down from here.
+
+> u
+[ Ivory Tower, Floor 4                                   Score: 6  Moves: 81 ]
+(Your "pot" plant is wilting.)
+
+Floor Four, and still no sign of a break in the never-ending whiteness. A small spiral staircase still makes its own way up and down from here.
+
+> u
+[ Ivory Tower, Floor 5                                   Score: 6  Moves: 82 ]
+You are inside the Ivory Tower. I don't know what goes in this room yet, so come back later. A small spiral staircase winds both up and down from here.
+
+> u
+[ Ivory Tower, Floor 6                                   Score: 6  Moves: 83 ]
+This appears to be the Physics Research floor. You can tell that from the sign attached to the wall saying "Physics Research". There is a large white partition to the south, which screens the rest of the room from view, with a tiny doorway in it. A small spiral staircase does its own thing here, winding away, up and down.
+
+> u
+[ Ivory Tower, Floor 7                                   Score: 6  Moves: 84 ]
+Take a breather. Only three storeys from the top. There is a staircase here, behaving in a staircase-like fashion; up and down.
+
+> u
+[ Ivory Tower, Floor 8                                   Score: 6  Moves: 85 ]
+Level Eight! Wow, what a climb! I promise things will get more interesting further up, just stick with it. A small spiral staircase.... well you know where the stairs go.
+
+> u
+[ Ivory Tower, Floor 9                                   Score: 6  Moves: 86 ]
+Yep, I told you it would get more intersting. There is a doorway leading south. Unfortunately, everything is still this annoying white colour. A small spiral staircase winds both up and down from here, but you knew that already.
+
+> u
+[ Ivory Tower, Top                                       Score: 6  Moves: 87 ]
+This room has a cheerful air about it. It's still ivory-coloured, but you can
+overlook that. Everything seems brighter and better. In a radical break with
+tradition, the small spiral staircase winds only down from here.
+   There is a cracked halo lying here.
+   Karen, the Nearest Thing To God is here. She is halo-less.
+
+> fill halo with spak-filla
+[ Ivory Tower, Top                                       Score: 9  Moves: 88 ]
+Boy, filling the cracks is going to be one big job. Luckily they're all at the back of the halo, so there isn't too much area to cover. You can tell it's the back of the halo from the size tag there. Finally, you fill all the cracks. The halo is now crack free, but it looks like someone has come along and filled all the cracks with Acme Cracked Halo Repair Spak-Filla. It doesn't look that pretty, and it certainly isn't good enough for The Nearest Thing To God.
+
+> paint halo with paintbrush
+[ Ivory Tower, Top                                      Score: 11  Moves: 89 ]
+Using the Acme Super-Wiz Horsehair Reglow Applicator Paintbrush, you coat the halo liberally with Acme "Addglow" Reglow Paint (Gold). The halo begins to glow softly on the floor, and looks almost ready for use by The Nearest Thing To God. Maybe a little more work, some sparkles, and who knows?
+
+> put glitter on halo
+[ Ivory Tower, Top                                      Score: 12  Moves: 90 ]
+You open the box of Acme "SparkleBack" Resparkle Powder (Gold), and sprinkle
+the golden dust all over the glowing halo. Suddenly, there is a crackle of
+energies so complex that no-one but an Engineer could possibly hope to
+understand, and the halo floats gently to its rightful position above the head
+of the now-happy Nearest Thing To God. She looks you up and down, in an
+appraising sort of way, smiles in gratitude (with lovely little dents appearing
+on her face) and says:
+ "Not Prince Charming, but you have my thanks anyway." (Some people would kill
+for even that.) "Here," she says, tossing you a strange object. Suddenly she
+disappears into nothingness, singing Irish folk songs in a loud voice. You
+stand in awe as the final vestiges of her presence vanish, before looking at
+the strange object she left as a parting gift. It seems to be a mask-snorkel
+combination. You can only wonder at the wisdom of The Nearest Thing To God.
+
+> drop kit
+[ Ivory Tower, Top                                      Score: 12  Moves: 91 ]
+You drop the kit.
+
+> d
+[ Ivory Tower, Floor 9                                  Score: 12  Moves: 92 ]
+Yep, I told you it would get more intersting. There is a doorway leading south. Unfortunately, everything is still this annoying white colour. A small spiral staircase winds both up and down from here, but you knew that already.
+
+> d
+[ Ivory Tower, Floor 8                                  Score: 12  Moves: 93 ]
+Level Eight! Wow, what a climb! I promise things will get more interesting further up, just stick with it. A small spiral staircase.... well you know where the stairs go.
+
+> d
+[ Ivory Tower, Floor 7                                  Score: 12  Moves: 94 ]
+Take a breather. Only three storeys from the top. There is a staircase here, behaving in a staircase-like fashion; up and down.
+
+> d
+[ Ivory Tower, Floor 6                                  Score: 12  Moves: 95 ]
+This appears to be the Physics Research floor. You can tell that from the sign attached to the wall saying "Physics Research". There is a large white partition to the south, which screens the rest of the room from view, with a tiny doorway in it. A small spiral staircase does its own thing here, winding away, up and down.
+
+> d
+[ Ivory Tower, Floor 5                                  Score: 12  Moves: 96 ]
+You are inside the Ivory Tower. I don't know what goes in this room yet, so come back later. A small spiral staircase winds both up and down from here.
+
+> d
+[ Ivory Tower, Floor 4                                  Score: 12  Moves: 97 ]
+Floor Four, and still no sign of a break in the never-ending whiteness. A small spiral staircase still makes its own way up and down from here.
+
+> d
+[ Ivory Tower, Floor 3                                  Score: 12  Moves: 98 ]
+Another empty room, painted white. A small spiral staircase winds both up and down from here.
+
+> d
+[ Ivory Tower, Floor 2                                  Score: 12  Moves: 99 ]
+This is the second floor of the Ivory Tower. It too is painted in pristine white. There is a staircase leading up and down here.
+
+> d
+[ Ivory Tower, Bottom                                  Score: 12  Moves: 100 ]
+You were once a cat. (I told you I wouldn't let you forget!)
+
+This is the bottom floor of the Ivory Tower. The walls are painted the same nice pearly white as the outside (must have been a special at the paint shop that week), and the floor is carpeted in white. There isn't a whole lot here that would interest you, so don't hang around too long. You'll get bored, and I'll have to deal with depressed instructions. Like they aren't bad enough as it is. When you decide to leave, you can go west, to the outside, or use the small spiral staircase that winds both up and down from here.
+
+> w
+[ Outside The Tower                                    Score: 12  Moves: 101 ]
+You are just outside a circular 10 storey building which is painted pearly white. This is the research centre of the University, nicknamed the Ivory Tower, where all the brainy people go to figure things out. At about the ninth floor there appears to be a balcony, but you can't see too well at that distance. Other than that, the tower is featureless. No windows, and no entrances other than the one to the east. (Makes sense, really, doesn't it? An entrance on the fifth floor probably wouldn't get much use.) To the west is a boring path between two bits of the Medicine building.
+
+> w
+[ Between Buildings                                    Score: 12  Moves: 102 ]
+This is a pathway between two segments of the Medicine building. Sandstonecoloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
+
+> ne
+[ Medicine Building                                    Score: 12  Moves: 103 ]
+This room in the Medicine building is devoted to displaying the endeavours of medical science over the past hundred years. Most of them are pretty graphic; I won't describe them in too much detail, since lunch was too good to lose. They deal with a lot of things that nobody really wants to know about. The predominant colour here is red, with blue overtones. Many little jars and bottles with long Latin words on them can be seen inside the display cases. The bottles contain unspeakable objects. Arches lead outside to the northwest and southwest, and there is a doorway to the east.
+
+> nw
+[ A Garden Path                                        Score: 12  Moves: 104 ]
+(Your "pot" plant just died.)
+
+Birds twitter as the sun filters peacefully onto this path. You take a deep
+breath of polluted air and pretend it tastes good. Trees abound. You can see
+the Medicine building to the southeast, while other exits can be found in most
+directions. There are many nasty bushes to the west.
+   The nasty bushes have been hacked to bits by your lightning machete attack.
+
+> n
+[ A Garden Path                                        Score: 12  Moves: 105 ]
+This is a path. It looks like many new trees have been planted here by
+greenies on a weekend working bee. Some of the trees have been planted
+upside-down, suggesting that many of the planters were not paying attention at
+the time (or any time, for that matter). You can go north, east, or southwest
+to other paths. To the northeast is a building labelled ARTS in letters large
+enough for the visually impaired to read from the Moon. An arch is visible to
+the northwest. There are many nasty bushes to the south.
+   There is a red brick here.
+
+> get brick
+[ A Garden Path                                        Score: 12  Moves: 106 ]
+You pick up the red brick.
+
+> n
+[ Between Buildings                                    Score: 12  Moves: 107 ]
+You are situated between two large buildings. To the west is a large arch leading into the Administration. To the east is another building, subtly labelled ARTS, indicating that just maybe it's the ARTS building. A path runs north-south from here, opening into green areas at both ends.
+
+> n
+[ South Lake Shore                                     Score: 12  Moves: 108 ]
+You are now at the south shore of a large blue lake. Well, actually, it's not really that big. It's more like a duckpond. I guess it's not really that blue, either. Okay, you are at the south shore of a small, grotty duckpond, which doesn't even have any ducks. To the north is the La..um... the duckpond. The actual water bit. To the west and east are paths leading off into the trees, and a path leads south toward some buildings.
+
+> wear mask
+[ South Lake Shore                                     Score: 12  Moves: 109 ]
+You were once a cat. (I told you I wouldn't let you forget!)
+
+You put on the mask.
+
+> in
+[ In The Lake                                          Score: 12  Moves: 110 ]
+You are currently trying to swim in a neck-deep viscous brown goo that is alleged to be water. There are weeds and unmentionable swamp things all around, and something very unpleasant wriggles between your legs. Ignore it. Going down would put you under the surface (but I don't recommend it). If you wish to leave the lake (which I do recommend) you can climb out of this slime to the north and south.
+
+> d
+[ Under The Lake                                       Score: 12  Moves: 111 ]
+It's a good thing you're wearing that mask and snorkel, otherwise you wouldn't
+be able to see a thing under here. Looking through the mask, you can now see
+some of the unmentionable wiggly things you felt before. There is also a lot of
+rubbish here, foremost among them a retired Kelvinator with bonus vegetable &
+fruit crisper. Other, more general junk, such as tins, wrappers, car tyres,
+duck droppings (from before they left), and other boring things can be found
+all around. Just the usual bottom of the duckpond type stuff.
+   There is a silver money card here. (  in the mud )
+
+> get card
+[ Under The Lake                                       Score: 12  Moves: 112 ]
+You pick up the money card.
+
+> u
+[ In The Lake                                          Score: 12  Moves: 113 ]
+You are currently trying to swim in a neck-deep viscous brown goo that is alleged to be water. There are weeds and unmentionable swamp things all around, and something very unpleasant wriggles between your legs. Ignore it. Going down would put you under the surface (but I don't recommend it). If you wish to leave the lake (which I do recommend) you can climb out of this slime to the north and south.
+
+> s
+[ South Lake Shore                                     Score: 12  Moves: 114 ]
+You are now at the south shore of a large blue lake. Well, actually, it's not really that big. It's more like a duckpond. I guess it's not really that blue, either. Okay, you are at the south shore of a small, grotty duckpond, which doesn't even have any ducks. To the north is the La..um... the duckpond. The actual water bit. To the west and east are paths leading off into the trees, and a path leads south toward some buildings.
+
+> s
+[ Between Buildings                                    Score: 12  Moves: 115 ]
+You are situated between two large buildings. To the west is a large arch leading into the Administration. To the east is another building, subtly labelled ARTS, indicating that just maybe it's the ARTS building. A path runs north-south from here, opening into green areas at both ends.
+
+> s
+[ A Garden Path                                        Score: 12  Moves: 116 ]
+This is a path. It looks like many new trees have been planted here by greenies on a weekend working bee. Some of the trees have been planted upside-down, suggesting that many of the planters were not paying attention at the time (or any time, for that matter). You can go north, east, or southwest to other paths. To the northeast is a building labelled ARTS in letters large enough for the visually impaired to read from the Moon. An arch is visible to the northwest. There are many nasty bushes to the south.
+
+> e
+[ A Garden Path                                        Score: 12  Moves: 117 ]
+Birds twitter as the sun filters peacefully onto this path. You take a deep
+breath of polluted air and pretend it tastes good. Trees abound. You can see
+the Medicine building to the southeast, while other exits can be found in most
+directions. There are many nasty bushes to the west.
+   The nasty bushes have been hacked to bits by your lightning machete attack.
+
+> e
+[ Between Buildings                                    Score: 12  Moves: 118 ]
+This is a narrow walkway between two buildings. Sandstone walls tower above you. To the north is the ARTS building, characterized by the word ARTS written in Swahili. South from here is the Medicine building. You can also go west, where it is green, or east.
+
+> e
+[ Mall                                                 Score: 12  Moves: 119 ]
+It's a mall. What does it look like? I don't know! What do you expect a mall to look like? You've seen one before, use your imagination. There are exits in most directions.
+
+> e
+[ Outside The Bank                                     Score: 12  Moves: 120 ]
+You are currently standing just outside the Bank Of Tumbulgum. There is an
+impressive edifice here. If that doesn't impress you, what will? The bank doors
+are closed, and you have a feeling (mostly because I'm telling you) that they
+are locked. Yes, that's right, locked. However, there is an Automatic Teller
+Machine here which looks like it might be able to help, IF you have a card.
+Otherwise, unless you think you can open the doors, you might as well leave.
+   The ATM is set into the east wall, next to the doors.
+
+> put card in machine
+The card fits easily into the slot, and is sucked greedily from your grasp. The plastic shield slides up and the machine beeps to itself for a while. Then the little message window lights up.
+
+Enter a number: 3214
+[ Outside The Bank                                     Score: 14  Moves: 121 ]
+The machine seems mildly peeved that you actually got the number right, but nevertheless proceeds to grudgingly process your transaction. It takes twice as long, however, in an attempt to save some face. Finally, it spews some money at you, and, just to prove who's boss, shreds your "borrowed" card and spits it at your feet. You take the money, and bend to pick up the what's left of the card. The machine whirs smugly for a while, and the plastic shield slams shut.
+
+> w
+[ Mall                                                 Score: 14  Moves: 122 ]
+It's a mall. What does it look like? I don't know! What do you expect a mall to look like? You've seen one before, use your imagination. There are exits in most directions.
+
+> ne
+[ Wrecked Club                                         Score: 14  Moves: 123 ]
+You are currently inhaling enough alcohol to turn any given breathalyzer to
+green, back to orange, and then straight to black. You can't tell (anymore),
+but you guess that this must be the Wrecked Club, the on-campus drink-until-
+you-fall-down-and-then-drink-until-you-fall-back-up place. There are doors to
+the north and southwest (if they'd just stay still).
+   There is a nerd standing here.
+
+> n
+[ Bar                                                  Score: 14  Moves: 124 ]
+Your "pot" plant has dried up. All that is left is a small handful of crackly brown leaves. Taking the leaves, you throw away the heavy ceramic pot as a bad joke. Someone wanders by and picks it up as a souvenir.
+
+This is the Bar. You know it is the Bar because you can see a Bar, with a
+bartender, and drinks. It would be very hard to recognize this as, say, a
+camel, or something. There is ankle deep beer washing over the floor, in time
+to the pulsing of the headache you now have. The only visible exit is south
+(which is a subtle hint to tell you that there just might be another way out).
+   There is a wooden Bar here (like I said) with a rail along the base.
+   There is a large bartender behind the bar.
+
+> hit bartender with brick
+[ Bar                                                  Score: 17  Moves: 125 ]
+You take the brick and hit the bartender, right between the eyes. Boy, is that going to be a BRUISE! He doesn't stand a chance. The room shakes as he hits the floor. I sure wouldn't want to be you when he wakes up. You like making enemies, don't you?
+
+> examine bar
+[ Bar                                                  Score: 18  Moves: 126 ]
+The Bar is made of wood. That's why it's called a wooden Bar. On the Bar are the usual sopping wet, beer drenched towel-things. (You know, the sort they have on bars. Don't hassle me, just because I don't know what they're called. You can't expect ME to know everything. I mean, gosh, do you know what they're called?) There is a rail for putting a single foot on, as one should when ordering a drink correctly. Behind the Bar you can see a small trapdoor. Also on the Bar is a sign.
+
+> open trapdoor
+[ Bar                                                  Score: 18  Moves: 127 ]
+You have opened the trapdoor.
+
+> d
+[ Plonk Cellar                                         Score: 18  Moves: 128 ]
+As you look around this dingy little room, you feel the eyes of a thousand little crawly things upon you. Shuddering, you brush them off. The room is poorly lit and full of shadows. There are a bunch of homemade concertina-type wine bottle racks leaning dangerously against the wall. They are full of bottles, but most of them have little wiggly things inside. The floor is covered in large pieces of dust (boulder variety). There is a rickety ladder leaning against the wall, leading up to the trapdoor through which you entered. This is the only visible exit. (This is NOT a subtle hint that there might be other exits, okay?)
+
+*Note: for reasons which I am not at liberty to divulge, I am only going to let you take one of the following bottles. Choose carefully.
+
+   There is a green bottle here. (  in the rack )
+   There is a brown bottle here. (  in the rack )
+   There is a clear bottle here. (  in the rack )
+
+> get green bottle
+[ Plonk Cellar                                         Score: 20  Moves: 129 ]
+You pick up the green bottle.
+
+> u
+[ Bar                                                  Score: 20  Moves: 130 ]
+This is the Bar. You know it is the Bar because you can see a Bar, with a
+bartender, and drinks. It would be very hard to recognize this as, say, a
+camel, or something. There is ankle deep beer washing over the floor, in time
+to the pulsing of the headache you now have. The only visible exit is south
+(which is a subtle hint to tell you that there just might be another way out).
+   There is a wooden Bar here (like I said) with a rail along the base.
+   There is a trapdoor here. (behind the bar)
+   There is a large unconscious bartender here.
+
+> s
+[ Wrecked Club                                         Score: 20  Moves: 131 ]
+You are currently inhaling enough alcohol to turn any given breathalyzer to
+green, back to orange, and then straight to black. You can't tell (anymore),
+but you guess that this must be the Wrecked Club, the on-campus drink-until-
+you-fall-down-and-then-drink-until-you-fall-back-up place. There are doors to
+the north and southwest (if they'd just stay still).
+   There is a nerd standing here.
+
+> sw
+[ Mall                                                 Score: 20  Moves: 132 ]
+It's a mall. What does it look like? I don't know! What do you expect a mall to look like? You've seen one before, use your imagination. There are exits in most directions.
+
+> w
+[ Between Buildings                                    Score: 20  Moves: 133 ]
+This is a narrow walkway between two buildings. Sandstone walls tower above you. To the north is the ARTS building, characterized by the word ARTS written in Swahili. South from here is the Medicine building. You can also go west, where it is green, or east.
+
+> w
+[ A Garden Path                                        Score: 20  Moves: 134 ]
+Birds twitter as the sun filters peacefully onto this path. You take a deep
+breath of polluted air and pretend it tastes good. Trees abound. You can see
+the Medicine building to the southeast, while other exits can be found in most
+directions. There are many nasty bushes to the west.
+   The nasty bushes have been hacked to bits by your lightning machete attack.
+
+> n
+[ A Garden Path                                        Score: 20  Moves: 135 ]
+This is a path. It looks like many new trees have been planted here by greenies on a weekend working bee. Some of the trees have been planted upside-down, suggesting that many of the planters were not paying attention at the time (or any time, for that matter). You can go north, east, or southwest to other paths. To the northeast is a building labelled ARTS in letters large enough for the visually impaired to read from the Moon. An arch is visible to the northwest. There are many nasty bushes to the south.
+
+> nw
+[ Administration                                       Score: 20  Moves: 136 ]
+This is the foyer of the Administration building. It is large and very boring.
+It is filled with secretaries doing whatever it is that secretaries actually
+do. The roof is high and domed, and looks like it hasn't been cleaned since
+the University was opened (yesterday). There are exits, mostly through
+sandstone arches, in every direction except south. There is also a staircase,
+which appears to lead upward. (But only because you're at the bottom.)
+   There is a large door to the west.
+
+> u
+[ Registrar's Office                                   Score: 20  Moves: 137 ]
+There is very little light in this room, despite the large window overlooking
+the University. The inhabitant obviously functions better in the dark. You read
+the label at the top of the screen and discover that this is the Registrar's
+Office. The room is dingy and full of paper. On the walls are many frames,
+telling anyone who cares to know that the owner is a registered Registrar.
+The only exit is down. You feel suddenly depressed.
+   The registrar is hunched over his desk, scribbling furiously.
+
+> give bottle to registrar
+[ Registrar's Office                                   Score: 23  Moves: 138 ]
+The Registrar looks at you dully, and then notices the lovely bottle-green
+bottle. His eyes light up like a Christmas tree in a power station.
+ "I don't believe it! How did you find this? Where did it come from? Is there
+any more? No, never mind...." He grabs the bottle, rips the cork out with his
+teeth, takes a deep breath and almost seems to float off the floor. When he
+comes down, he puts the bottle away, and looks at you with a certain respect.
+ "What can I do for you, little first year? Enrolment? Not a problem. Just
+go down to enrolments, and see the secretaries with all the appropriate bits.
+
+> d
+[ Administration                                       Score: 23  Moves: 139 ]
+This is the foyer of the Administration building. It is large and very boring.
+It is filled with secretaries doing whatever it is that secretaries actually
+do. The roof is high and domed, and looks like it hasn't been cleaned since
+the University was opened (yesterday). There are exits, mostly through
+sandstone arches, in every direction except south. There is also a staircase,
+which appears to lead upward. (But only because you're at the bottom.)
+   There is a large door to the west.
+
+> nw
+[ Enrolments                                           Score: 23  Moves: 140 ]
+You are in the Enrolments section of the Administration building. This is the
+place where all enquiries about enrolments are made, and the person here tries
+very hard to ignore you. She takes her job seriously. There is carpet on the
+floor, which has tracks worn into it by the huge flow of people who come here
+to query things. (It only opened yesterday, too!) An arch leaves the room to
+the southeast. There is a sign here saying "Have a nice day".
+   The Enrolments secretary is behind the counter, busily ignoring you.
+
+> give form to secretary
+[ Enrolments                                           Score: 27  Moves: 141 ]
+You hand the form to the secretary. She gives it a cursory glance, signs it, and then looks at you expectantly. I think she wants something more. (Keep your mind out of the gutter!) Money would probably be the best bet.
+
+> give money to secretary
+[ Enrolments                                           Score: 31  Moves: 142 ]
+She takes your hard-stolen money, and quickly makes it vanish.
+ "I'll just have to check your eligibility with the Registrar. Back in a
+minute," she says. Half an hour later she returns, smoothing her clothing,
+and informs you that you are enrolled. You are now a proud enrollee of the
+University Of Tumbulgum. You will also have noticed that your score has
+increased quite a chunk. (You clever little Vegemite, you.)
+
+> se
+[ Administration                                       Score: 31  Moves: 143 ]
+This is the foyer of the Administration building. It is large and very boring.
+It is filled with secretaries doing whatever it is that secretaries actually
+do. The roof is high and domed, and looks like it hasn't been cleaned since
+the University was opened (yesterday). There are exits, mostly through
+sandstone arches, in every direction except south. There is also a staircase,
+which appears to lead upward. (But only because you're at the bottom.)
+   There is a large door to the west.
+
+> e
+[ Between Buildings                                    Score: 31  Moves: 144 ]
+You are situated between two large buildings. To the west is a large arch leading into the Administration. To the east is another building, subtly labelled ARTS, indicating that just maybe it's the ARTS building. A path runs north-south from here, opening into green areas at both ends.
+
+> e
+[ Inside The ARTS Building                             Score: 31  Moves: 145 ]
+Your stomach heaves, your mind reels. You can't believe it! You're inside the ARTS building! This entire room is devoted to telling people just how honoured they should feel to be here. There are a multitude of cheese platters and empty wine glasses scattered around the room, in such a way as to indicate carefully planned spontaneity. Arches lead outside to the west, southwest, and southeast. A doorway leads east, into another part of the ARTS building. To the north is a room. (If you desperately want to know what's in it, go find out. If you already know, don't bother.)
+
+> e
+[ Inside The ARTS Building                             Score: 31  Moves: 146 ]
+You are in another part of the ARTS building. After the last room, this one should be an improvement. It isn't. Arty objects can be found in profusion. Unfortunately, nobody knows what they are or where they come from. There has been some debate over whether they actually grew there, or were left by aliens from outer space in an attempt to destroy all culture on Earth. To the south is an arch leading outside. Doors to the west and southeast lead to other rooms in the ARTS building. There is a doorway labelled "LeCtuRe" to the north, and to the northeast is a small, nondescript, vaguely door-shaped hole in the wall.
+
+> se
+[ Inside The ARTS Building                             Score: 31  Moves: 147 ]
+Many paintings are hung around the walls of this room. They are of questionable taste. In fact, it is questionable whether they are paintings. Perhaps they are dirty placemats. The floor is covered in arty rugs (of St Vincent DePaul origin) and the ceiling is painted a long-extinct shade of chartreuse. Small fiddly bits (with a kind of raffia-work base) can be found in all the corners. You can leave by doors to the northwest and northeast, and via a large and very self-important arch to the south.
+
+> ne
+[ Almost Lost                                          Score: 31  Moves: 148 ]
+You are inside the ARTS building. Boy, is there some tasteless decor here. In most directions, exits lead off into the unknown. There is a doorway back to the main part of the ARTS building to the southwest.
+
+> n
+[ Lost                                                 Score: 31  Moves: 149 ]
+You are inside the ARTS building. Boy, is there some tasteless decor here.
+
+> ne
+[ Lost                                                 Score: 31  Moves: 150 ]
+You are inside the ARTS building. Boy, is there some tasteless decor here.
+
+> ne
+[ Lost                                                 Score: 31  Moves: 151 ]
+You are inside the ARTS building. Boy, is there some tasteless decor here.
+
+> n
+[ Lost                                                 Score: 31  Moves: 152 ]
+You are inside the ARTS building. Boy, is there some tasteless decor here.
+
+> e
+[ Lost                                                 Score: 31  Moves: 153 ]
+You are inside the ARTS building. Boy, is there some tasteless decor here.
+
+> w
+[ Lost                                                 Score: 31  Moves: 154 ]
+You are inside the ARTS building. Boy, is there some tasteless decor here.
+
+> s
+[ Rome                                                 Score: 31  Moves: 155 ]
+This room is called Rome. Not because all roads lead here. Most of them don't.
+However, it is really quite hot and smoky here, and there sure are a lot of
+people fiddling. Besides, Rome has a nice ring to it. You can go east, north,
+or northwest from here.
+   A guard is standing to the east, looking mean.
+
+> give leaves to guard
+[ Rome                                                 Score: 36  Moves: 156 ]
+The guard's face lights up when he sees the dried leaves you are offering him.
+ "Oh, boy. Oh boy oh boy oh boy!" he says. Snatching the leaves from your hand,
+the guard whips out a cigarette lighter, and disappears in a puff of smoke.
+
+> e
+[ THE Toilet                                           Score: 36  Moves: 157 ]
+You've found it! This is THE toilet. A really truly ceramic waste disposal
+unit. It is probably the only working toilet in the entire University, since
+it is so well hidden. The guard at the door was probably a major factor too.
+There are nice clean white tiles, even a working paper dispenser. Beautiful.
+   There is a brass key here.
+
+> get key
+[ THE Toilet                                           Score: 36  Moves: 158 ]
+You pick up the brass key.
+
+> w
+[ Rome                                                 Score: 36  Moves: 159 ]
+This room is called Rome. Not because all roads lead here. Most of them don't. However, it is really quite hot and smoky here, and there sure are a lot of people fiddling. Besides, Rome has a nice ring to it. You can go east, north, or northwest from here.
+
+> n
+[ Lost                                                 Score: 36  Moves: 160 ]
+You are inside the ARTS building. Boy, is there some tasteless decor here.
+
+> e
+[ Lost                                                 Score: 36  Moves: 161 ]
+You are inside the ARTS building. Boy, is there some tasteless decor here.
+
+> w
+[ Lost                                                 Score: 36  Moves: 162 ]
+You are inside the ARTS building. Boy, is there some tasteless decor here.
+
+> s
+[ Almost Lost                                          Score: 36  Moves: 163 ]
+You are inside the ARTS building. Boy, is there some tasteless decor here. In most directions, exits lead off into the unknown. There is a doorway back to the main part of the ARTS building to the southwest.
+
+> sw
+[ Inside The ARTS Building                             Score: 36  Moves: 164 ]
+Many paintings are hung around the walls of this room. They are of questionable taste. In fact, it is questionable whether they are paintings. Perhaps they are dirty placemats. The floor is covered in arty rugs (of St Vincent DePaul origin) and the ceiling is painted a long-extinct shade of chartreuse. Small fiddly bits (with a kind of raffia-work base) can be found in all the corners. You can leave by doors to the northwest and northeast, and via a large and very self-important arch to the south.
+
+> nw
+[ Inside The ARTS Building                             Score: 36  Moves: 165 ]
+You are in another part of the ARTS building. After the last room, this one should be an improvement. It isn't. Arty objects can be found in profusion. Unfortunately, nobody knows what they are or where they come from. There has been some debate over whether they actually grew there, or were left by aliens from outer space in an attempt to destroy all culture on Earth. To the south is an arch leading outside. Doors to the west and southeast lead to other rooms in the ARTS building. There is a doorway labelled "LeCtuRe" to the north, and to the northeast is a small, nondescript, vaguely door-shaped hole in the wall.
+
+> w
+[ Inside The ARTS Building                             Score: 36  Moves: 166 ]
+Your stomach heaves, your mind reels. You can't believe it! You're inside the ARTS building! This entire room is devoted to telling people just how honoured they should feel to be here. There are a multitude of cheese platters and empty wine glasses scattered around the room, in such a way as to indicate carefully planned spontaneity. Arches lead outside to the west, southwest, and southeast. A doorway leads east, into another part of the ARTS building. To the north is a room. (If you desperately want to know what's in it, go find out. If you already know, don't bother.)
+
+> w
+[ Between Buildings                                    Score: 36  Moves: 167 ]
+You are situated between two large buildings. To the west is a large arch leading into the Administration. To the east is another building, subtly labelled ARTS, indicating that just maybe it's the ARTS building. A path runs north-south from here, opening into green areas at both ends.
+
+> w
+[ Administration                                       Score: 36  Moves: 168 ]
+This is the foyer of the Administration building. It is large and very boring.
+It is filled with secretaries doing whatever it is that secretaries actually
+do. The roof is high and domed, and looks like it hasn't been cleaned since
+the University was opened (yesterday). There are exits, mostly through
+sandstone arches, in every direction except south. There is also a staircase,
+which appears to lead upward. (But only because you're at the bottom.)
+   There is a large door to the west.
+
+> n
+[ Storeroom                                            Score: 36  Moves: 169 ]
+This is, in fact, a storeroom. (Perhaps this is why things are stored here.)
+The only exit is via the stairs to the south, leading up. To the east there is
+a wall. At the moment there is very little else of interest here except what
+I tell you on the next line. If there's nothing there, there's nothing here.
+   There is an ancient typewriter here.
+
+> get typewriter
+[ Storeroom                                            Score: 36  Moves: 170 ]
+You were once a cat. (I told you I wouldn't let you forget!)
+
+You pick up the ancient typewriter.
+
+> s
+[ Administration                                       Score: 36  Moves: 171 ]
+This is the foyer of the Administration building. It is large and very boring.
+It is filled with secretaries doing whatever it is that secretaries actually
+do. The roof is high and domed, and looks like it hasn't been cleaned since
+the University was opened (yesterday). There are exits, mostly through
+sandstone arches, in every direction except south. There is also a staircase,
+which appears to lead upward. (But only because you're at the bottom.)
+   There is a large door to the west.
+
+> unlock door
+[ Administration                                       Score: 39  Moves: 172 ]
+(with the brass key)
+You have just unlocked the door, using the key. Ten marks for co-ordination.
+
+> open door
+[ Administration                                       Score: 39  Moves: 173 ]
+Not a problem. The large door is now open.
+
+> w
+[ Carpark                                              Score: 39  Moves: 174 ]
+This is the University carpark. A good guess would be that this is the place
+where people park their cars. There is a nice gravel surface here, with some
+white lines painted all over it. There are trees all around, except for east
+and west. (Okay, so the trees aren't ALL around.) West, there is more bitumen.
+   There is a menacing white Volvo parked here.
+   There is a large door to the east.
+
+> smash volvo with typewriter
+[ Carpark                                              Score: 43  Moves: 175 ]
+The windscreen of the Volvo can't take the stress of the typewriter impact, and shatters into a thousand little pieces. The typewriter then continues through, into the passenger seat of the car, and sits there, looking smug. The legendary parking sticker is miraculously unharmed. The Volvo, however....
+
+> get sticker
+[ Carpark                                              Score: 43  Moves: 176 ]
+You pick up the parking sticker.
+
+> w
+[ Carpark Gate                                         Score: 43  Moves: 177 ]
+This is a bitumen carpark, with a gravel surface and a whole set of painted
+lines. Just like every other carpark in the free world. There are trees in most
+directions, except for the east, where there is more lovely soul-stirring black
+bitumen, and the west, where there is a really big red-and-white striped
+boomgate. The trees are green, in case you were wondering.
+   Your (alleged) car is parked here.
+
+> attach sticker
+[ Carpark Gate                                         Score: 44  Moves: 178 ]
+You attach the sticker to the very grubby windscreen of your (ha ha) car. Nobody will touch it now, not that they probably would have before.
+
+> e
+[ Carpark                                              Score: 44  Moves: 179 ]
+This is the University carpark. A good guess would be that this is the place
+where people park their cars. There is a nice gravel surface here, with some
+white lines painted all over it. There are trees all around, except for east
+and west. (Okay, so the trees aren't ALL around.) West, there is more bitumen.
+   There is white Volvo here. It is in very bad shape.
+      There is an ancient typewriter here. (in the volvo)
+   There is a large door to the east.
+
+> e
+[ Administration                                       Score: 44  Moves: 180 ]
+This is the foyer of the Administration building. It is large and very boring.
+It is filled with secretaries doing whatever it is that secretaries actually
+do. The roof is high and domed, and looks like it hasn't been cleaned since
+the University was opened (yesterday). There are exits, mostly through
+sandstone arches, in every direction except south. There is also a staircase,
+which appears to lead upward. (But only because you're at the bottom.)
+   There is a large door to the west.
+
+> sw
+[ Psychology                                           Score: 44  Moves: 181 ]
+There are oak wall panels and stuffed leather couches in a deep burgundy here.
+Many pieces of paper are displayed around the room in a non-threatening
+manner. You feel safe, secure, and warm inside. You feel as if you could trust
+anybody, even someone with tattoos. The floor is covered in a nice expensive
+carpet, with relaxing geometric designs woven into it. You can leave through a
+beautiful door to the west, and arches to the northeast and southeast. There
+are no clocks here.
+   There is a nerd standing here.
+
+> se
+[ A Garden Path                                        Score: 44  Moves: 182 ]
+You are in a nice green space, specifically created to soothe tattered nerves,
+and to hide couples from prying eyes on Saturdays. There are lots of leaves on
+the ground, which look like they haven't been raked since the University opened
+(yesterday). Paths continue northeast and south, while to the northwest,
+southwest, and west are buildings. There are many nasty bushes to the east.
+   There is a tattered poster here. (  nailed to a tree )
+
+> s
+[ A Garden Path                                        Score: 44  Moves: 183 ]
+Green. Green. Green. That pretty much wraps this place up. Trees and plants and stuff like that. Shrubs. Leaves. Mintie wrappers. Socks. You know the sort of thing. Paths lead in most directions. There are many nasty bushes to the north.
+
+> s
+[ Between Buildings                                    Score: 44  Moves: 184 ]
+This is a narrow pathway between two tall sandstone buildings. To the west
+you can see one of the walls that make up the Science building. It has no door,
+so don't try to go in, you'll only hurt yourself. There is an arch to the
+east, leading into the Medicine building. Paths lead north and south into
+lovely green areas. (The Science building wall to the west still definitely has
+no door.) To the southeast is a huge ugly concrete and glass structure. It is
+probably a building, but you never can tell.
+   On the wall is some graffiti, the work of mindless vandals.
+
+> se
+[ Library                                              Score: 44  Moves: 185 ]
+This is the inside of the huge ugly concrete and glass structure. It is the
+library. There are books here; too many to count, but that's not important
+since you weren't trying to. A desk marked "Loans" can be found beside the
+door. There are lots of shelves here, but don't bother trying to examine them;
+they are boring so leave them alone. It is very quiet here, for no really good
+reason except that the librarian is bigger than you are. From here you can go
+northeast or northwest. To the east is a door marked "Bathroom".
+   There is a library book here. It looks expensive.
+   There is a nerd standing here.
+
+> fire nerd with waterpistol
+[ Library                                              Score: 46  Moves: 186 ]
+You take aim at the nerd with the waterpistol.
+You fire.
+A squirt of water flies across the room.
+It hits the bulge.
+Now things get interesting.
+The bulge in the nerd's pocket was never a waterpistol at all. That was just
+your inherent paranoia. The bulge in his pocket was, in fact, a (relatively)
+inoffensive Hewlett-Packard personal calculator, a brand new model HP-28s
+(serial number 2908A92032) which the nerd was using as a pocket protector. It
+used to look like a hard plastic box that opened, with keys and screen inside.
+You, however, got it wet. Silly. Very silly.
+The Hewlett-Packard fizzes for a few seconds, before exploding in a puff of
+higher calculation and vector analysis. Bits scatter across the library.
+The nerd looks down at the place where his precious calculator used to be.
+ "Crumbs," he says.
+Then the enormity of the situation finally sinks in. The nerd looks at you
+with an expression of utter disbelief. Calculator withdrawal syndrome begins.
+He dies, unable to face the thought of life without his beloved HP-28s.
+The librarian frowns, seems about to say something, thinks better of it, and
+goes back to doing whatever it is that librarians do.
+
+This is the inside of the huge ugly concrete and glass structure. It is the
+library. There are books here; too many to count, but that's not important
+since you weren't trying to. A desk marked "Loans" can be found beside the
+door. There are lots of shelves here, but don't bother trying to examine them;
+they are boring so leave them alone. It is very quiet here, for no really good
+reason except that the librarian is bigger than you are. From here you can go
+northeast or northwest. To the east is a door marked "Bathroom".
+   There is a dead nerd here. (Shame!)
+   There is an interesting bit here. It looks like a nifty thing to have.
+   There is a library book here. It looks expensive.
+
+> get bit
+[ Library                                              Score: 46  Moves: 187 ]
+You pick up the interesting bit.
+
+> nw
+[ Between Buildings                                    Score: 46  Moves: 188 ]
+This is a narrow pathway between two tall sandstone buildings. To the west
+you can see one of the walls that make up the Science building. It has no door,
+so don't try to go in, you'll only hurt yourself. There is an arch to the
+east, leading into the Medicine building. Paths lead north and south into
+lovely green areas. (The Science building wall to the west still definitely has
+no door.) To the southeast is a huge ugly concrete and glass structure. It is
+probably a building, but you never can tell.
+   On the wall is some graffiti, the work of mindless vandals.
+
+> s
+[ A Garden Path                                        Score: 46  Moves: 189 ]
+An environmental masterpiece, this path has successfully combined the best of many different landscaping styles to blend with the natural treescape around you. At least, that's what the designer said before he took his payment cheque and went on holidays in Rio. Realistically, it's nothing to get excited about. Just some more green things going about their green-thing business. The path leads north and south.
+
+> s
+[ Outside Engineering                                  Score: 46  Moves: 190 ]
+You are currently outside the Engineering building. It is an architect's nightmare. No attempt has been made to consider the aesthetic impact of ten thousand tonnes of dull grey concrete; boring cement, ugly silicon sealant, unpainted steel struts and metal railings. The only saving grace is the few forlorn little plants surrounded by a huge expanse of pine bark chips. A door leads east into the building, and a path runs north to some nice greenery.
+
+> e
+[ Engineering Building                                 Score: 46  Moves: 191 ]
+You are in the foyer of the Engineering building. It has a concrete floor, concrete walls, and a few cheap pine noticeboards sensibly bolted up in such a way as to increase their visibility and thereby enhance their usefulness. Doors lead southwest and southeast, helpfully labelled "Lecture 1" and "Lecture 2" respectively. Another door leads west to the outside, while to the east, the foyer continues....
+
+> se
+[ Lecture 2                                            Score: 46  Moves: 192 ]
+Picture a man, going on a journey.... a journey beyond sight and sound....
+this man has entered.... an Engineering lecture. You are currently in LT-2,
+and there is a lecture in progress. Something white flashes past, and you
+duck as another half-metre plane whizzes past your ear in hot pursuit. Most of
+the seats in the room are taken; however there appears to be one desk that is
+mostly empty. Doors lead northwest and west from this room.
+   The desk I mentioned about two lines ago is still free, if you're interested.
+   The lecturer is at the blackboard, boring people to tears.
+
+> push button
+[ Lecture 2                                            Score: 46  Moves: 193 ]
+A small sign in the desk lights up:
+
+                               "OUT OF ORDER"
+
+Your attention is attracted as a small hatch suddenly pops open and then immediately slams shut again. There's probably something wrong with the mechanism. Maybe you could get it fixed again. You'd sure be doing a lot of people a favour, believe me!
+
+> open hatch
+[ Lecture 2                                            Score: 46  Moves: 194 ]
+You have opened the hatch.
+
+> put bit in hatch
+[ Lecture 2                                            Score: 46  Moves: 195 ]
+You place the bit in the hatch.
+
+> close hatch
+[ Lecture 2                                            Score: 46  Moves: 196 ]
+You have closed the hatch.
+
+> push button
+[ Lecture 2                                            Score: 49  Moves: 197 ]
+As you push the button, there is a slight hum from the machine. At first you
+think it must still be out of order, but then there is a crackle of energy.
+The lecturer looks up at you, ready to evict you from his lecture for any
+reason whatsoever. He raises his fist....
+                                          ....and suddenly disappears, replaced
+by a large cloud of steam and a rather nasty smell. All that is left is chalk
+dust and some unsolvable differential equations that nobody really cares much
+about anyway. The whole room spontaneously breaks into cheers at your heroic
+effort. It seems you have made some friends (not to mention some points).
+
+> nw
+[ Engineering Building                                 Score: 49  Moves: 198 ]
+You are in the foyer of the Engineering building. It has a concrete floor, concrete walls, and a few cheap pine noticeboards sensibly bolted up in such a way as to increase their visibility and thereby enhance their usefulness. Doors lead southwest and southeast, helpfully labelled "Lecture 1" and "Lecture 2" respectively. Another door leads west to the outside, while to the east, the foyer continues....
+
+> e
+[ Coke Machine Alcove                                  Score: 49  Moves: 199 ]
+You are surrounded on three sides by concrete walls. Boy, there's a lot of
+concrete here. This alcove is just big enough to fit the large red-and-white
+striped plastic and metal thing that you see before you.
+   (It's a Coke machine, for those of you who haven't picked that up yet.)
+
+> push button
+There's a whole lot of buttons you could push. Here, let me show you. Maybe you could pick one out of this lot.
+
+              ╔══════════════╗┌───┐
+              ║     COKE     ║│ 1 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 2 │     (*) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 3 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 4 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 5 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 6 │     ( ) Sold Out
+              ╚══════════════╝└───┘
+
+Enter a number: 2
+[ Coke Machine Alcove                                  Score: 49  Moves: 200 ]
+Nothing much happens. There's a bit of noise from inside the machine; humming and thudding and stuff like that, but nothing worth bothering with. You certainly don't get a drink.
+
+> push button
+There's a whole lot of buttons you could push. Here, let me show you. Maybe you could pick one out of this lot.
+
+              ╔══════════════╗┌───┐
+              ║     COKE     ║│ 1 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 2 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 3 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 4 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 5 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 6 │     (*) Sold Out
+              ╚══════════════╝└───┘
+
+Enter a number: 6
+[ Coke Machine Alcove                                  Score: 49  Moves: 201 ]
+Nothing much happens. There's a bit of noise from inside the machine; humming and thudding and stuff like that, but nothing worth bothering with. You certainly don't get a drink.
+
+> push button
+There's a whole lot of buttons you could push. Here, let me show you. Maybe you could pick one out of this lot.
+
+              ╔══════════════╗┌───┐
+              ║     COKE     ║│ 1 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 2 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 3 │     (*) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 4 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 5 │     ( ) Sold Out
+              ╠══════════════╣├───┤
+              ║     COKE     ║│ 6 │     ( ) Sold Out
+              ╚══════════════╝└───┘
+
+Enter a number: 3
+[ Coke Machine Alcove                                  Score: 50  Moves: 202 ]
+There is a loud banging noise from the machine, and you jump back in surprise. Something shoots out of the can-slot at the bottom of the machine and rolls across the floor. It appears to be a can of some sort of beer.
+
+> z
+[z -> wait]
+Uh, look, in case it escaped your attention, you now have all fifty credit points. That means you have won the game. There's really no point in continuing any further, is there? I hope you're pleased with yourself. (Smarty pants!) That deserves a few diamonds and hearts and stars and things. Here:   . You might as well give the disk to someone else now, it's pretty useless as far as you're concerned.
+
+                          *** You have Passed ***
+
+[Press any key...]
+
+Your score is 50 (out of 50 possible).
+You have visited 66 locations (out of 100 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

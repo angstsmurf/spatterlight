@@ -1,0 +1,119 @@
+# What? No Low Alcohol Mineral Water!: unwinnable as written -- SITON CHAIR needs the gray stone,
+# which the spell that makes the chip destroys. Best end state: Octagonal Room, 4398 points.
+# Gray stone (shack), biscuit -> elf, can -> king (purple), cell/sink/tower ledge (red), jump into
+# the mine, mansion: fireplace (yellow), opener + can (black), tower: EVENING TIME, cast the spell,
+# put the chip in the machine. (Turn 10 is swallowed by the sky message, hence the "look".)
+
+
+pull twig
+e
+n
+nw
+w
+open jar
+get gray stone
+e
+e
+look
+se
+s
+e
+pray
+get biscuit
+w
+w
+d
+se
+give biscuit to elf
+drop map
+ne
+n
+ne
+u
+n
+n
+give can to king
+s
+s
+d
+sw
+s
+sw
+s
+e
+get plug
+n
+put plug in sink
+turn taps
+get lamp
+e
+e
+get petrolium can
+w
+w
+w
+n
+u
+enter
+get red stone
+jump
+n
+ne
+n
+e
+se
+light lamp
+jump
+sw
+se
+s
+e
+n
+n
+open bedroom door
+w
+put petrolium can in fireplace
+put lamp in fireplace
+e
+n
+get book
+get opener
+s
+e
+e
+open store door
+e
+open bag
+get closed can
+open can with opener
+open open can
+get black stone
+w
+w
+w
+s
+s
+s
+e
+n
+nw
+ne
+u
+nw
+w
+s
+sw
+s
+w
+w
+sw
+nw
+w
+w
+n
+n
+n
+evening time
+u
+throw spell at stones
+put chip in machine

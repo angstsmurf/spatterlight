@@ -147,11 +147,7 @@ You write the list down on a piece of paper and leave it with your secretary to 
 [You received 10 for picking hymns.]
 
 Secretary's Office
-   The secretary keeps her office very orderly -- you could learn a few
-things from her.  Her desk is neat and tidy; the filing cabinets are
-uncluttered; even the coffee pot looks sparkling clean, although you know
-there's coffee inside.  The hall is to the northeast.
-      There is coffee here. (Inside coffee pot)
+   The secretary keeps her office very orderly -- you could learn a few things from her.  Her desk is neat and tidy; the filing cabinets are uncluttered; even the coffee pot looks sparkling clean, although you know there's coffee inside.  The hall is to the northeast.
 
    Helen Wimpole, the church secretary, is here.
 
@@ -202,11 +198,7 @@ Hall
 > sw
 [ Secretary's Office                                    Score: 65  Moves: 21 ]
 Secretary's Office
-   The secretary keeps her office very orderly -- you could learn a few
-things from her.  Her desk is neat and tidy; the filing cabinets are
-uncluttered; even the coffee pot looks sparkling clean, although you know
-there's coffee inside.  The hall is to the northeast.
-      There is coffee here. (Inside coffee pot)
+   The secretary keeps her office very orderly -- you could learn a few things from her.  Her desk is neat and tidy; the filing cabinets are uncluttered; even the coffee pot looks sparkling clean, although you know there's coffee inside.  The hall is to the northeast.
 
    There is a red hymnal lying here.
    Helen Wimpole, the church secretary, is here.
@@ -426,7 +418,8 @@ Front Yard
 > s
 [ Front Porch                                           Score: 80  Moves: 59 ]
 Front Porch
-   You are standing on the front porch of the parsonage. A welcome mat is lying here.
+   You are standing on the front porch of the parsonage.
+   A welcome mat is lying here.
 
 > s
 [ Foyer                                                 Score: 80  Moves: 60 ]
@@ -467,7 +460,7 @@ Kitchen
 [ Kitchen                                               Score: 80  Moves: 65 ]
 You have opened the fridge.
 Inside, you see the following:
-   Yesterday's leftovers are here. (Inside kitchen refrigerator)
+   Yesterday's leftovers are here.
 
 > get leftovers
 [ Kitchen                                               Score: 80  Moves: 66 ]
@@ -525,12 +518,18 @@ Upstairs Landing
 > e
 [ Bathroom                                              Score: 80  Moves: 73 ]
 Bathroom
-   You are in the bathroom.  The hall is to the west. There is a key here. There is a mirror on the wall. Viking, the family dog, is here wagging his tail expectantly.
+   You are in the bathroom.  The hall is to the west.
+   There is a key here.
+   There is a mirror on the wall.
+   Viking, the family dog, is here wagging his tail expectantly.
 
 > look
 [ Bathroom                                              Score: 80  Moves: 74 ]
 Bathroom
-   You are in the bathroom.  The hall is to the west. There is a key here. There is a mirror on the wall. Viking, the family dog, is here wagging his tail expectantly.
+   You are in the bathroom.  The hall is to the west.
+   There is a key here.
+   There is a mirror on the wall.
+   Viking, the family dog, is here wagging his tail expectantly.
 
 > get minivan key
 [ Bathroom                                              Score: 80  Moves: 75 ]
@@ -554,7 +553,7 @@ Master Bedroom
 [ Master Bedroom                                        Score: 80  Moves: 78 ]
 You have opened the closet.
 Inside, you see the following:
-   There is a wrinkled suit here. (Inside bedroom closet)
+   There is a wrinkled suit here.
 
 > get suit
 [ Master Bedroom                                        Score: 80  Moves: 79 ]
@@ -564,7 +563,7 @@ You pick up the wrinkled suit.
 [ Master Bedroom                                        Score: 80  Moves: 80 ]
 Good thing you checked!
 
-   identification badge
+   There is a clergy ID badge here.
 
 > s
 [ Upstairs Landing                                      Score: 80  Moves: 81 ]
@@ -609,7 +608,9 @@ Foyer
 > n
 [ Front Porch                                           Score: 80  Moves: 88 ]
 Front Porch
-   You are standing on the front porch of the parsonage. A welcome mat is lying here. Viking, the family dog, is here wagging his tail expectantly.
+   You are standing on the front porch of the parsonage.
+   A welcome mat is lying here.
+   Viking, the family dog, is here wagging his tail expectantly.
 
 > n
 [ Front Yard                                            Score: 80  Moves: 89 ]
@@ -700,11 +701,7 @@ Hall
 > sw
 [ Secretary's Office                                   Score: 80  Moves: 102 ]
 Secretary's Office
-   The secretary keeps her office very orderly -- you could learn a few
-things from her.  Her desk is neat and tidy; the filing cabinets are
-uncluttered; even the coffee pot looks sparkling clean, although you know
-there's coffee inside.  The hall is to the northeast.
-      There is coffee here. (Inside coffee pot)
+   The secretary keeps her office very orderly -- you could learn a few things from her.  Her desk is neat and tidy; the filing cabinets are uncluttered; even the coffee pot looks sparkling clean, although you know there's coffee inside.  The hall is to the northeast.
 
    There is a red hymnal lying here.
    Helen Wimpole, the church secretary, is here.
@@ -802,8 +799,7 @@ Backyard
 The dog house is your first (and probably last) carpentry project.  It may
 be a little uneven and full of holes, but Viking usually ends up sleeping
 in the boys' bedroom anyway.
-Which contains:
-   There is a slightly chewed-up leather wallet here. (Inside dog house)
+      There is a slightly chewed-up leather wallet here. (in the house)
 
 Surprisingly, you find an old, beat-up wallet lying in here.
 
@@ -868,7 +864,8 @@ You slowly follow Lois inside and make yourself comfortable for what could be a 
 Lois Kowalski's Living Room
    Lois Kowalski's living room smells of a cat which you can't see here now, but has left a thin layer of hair over all the furniture.  Mrs. Kowalski herself is sitting in her favorite rocking chair with a walker just within reach.
 
-A monthly calendar is hanging on the wall. Lois Kowalski is rocking quietly in her chair.
+   A monthly calendar is hanging on the wall.
+   Lois Kowalski is rocking quietly in her chair.
 
 > read bible
 [ Lois Kowalski's Living Room                         Score: 115  Moves: 126 ]
@@ -1010,7 +1007,8 @@ Hospital Lobby
 Gift Shop
    Every available space is filled with flowers, balloons and overpriced knick-knacks in the hospital gift shop.  The lobby is to the east.
 
-There is a beautiful bouquet of flowers on display here. The gift shop cashier is standing behind the counter, smiling at you.
+   There is a beautiful bouquet of flowers on display here.
+   The gift shop cashier is standing behind the counter, smiling at you.
 
 > buy bouquet
 [ Gift Shop                                           Score: 225  Moves: 142 ]
@@ -1082,11 +1080,7 @@ Hall
 Henry Philips just entered the room, pushing a dust mop ahead of him.
 
 Secretary's Office
-   The secretary keeps her office very orderly -- you could learn a few
-things from her.  Her desk is neat and tidy; the filing cabinets are
-uncluttered; even the coffee pot looks sparkling clean, although you know
-there's coffee inside.  The hall is to the northeast.
-      There is coffee here. (Inside coffee pot)
+   The secretary keeps her office very orderly -- you could learn a few things from her.  Her desk is neat and tidy; the filing cabinets are uncluttered; even the coffee pot looks sparkling clean, although you know there's coffee inside.  The hall is to the northeast.
 
    There is a red hymnal lying here.
    Helen Wimpole, the church secretary, is here.
@@ -1201,7 +1195,9 @@ The guard nods his head, "Very good. You can go in."
 You ask at the desk for George Wilson's room number, and a nurse takes you in to see him.
 
 Patient's Room
-   You are in one of the rooms in the Intensive Care Ward. George Wilson is lying here in bed. There is another patient on the other side of a dividing curtain.
+   You are in one of the rooms in the Intensive Care Ward.
+   George Wilson is lying here in bed.
+   There is another patient on the other side of a dividing curtain.
 
 > read bible
 [ Patient's Room                                      Score: 260  Moves: 170 ]
@@ -1283,7 +1279,10 @@ Confusing Corridors
 Cindy Mitchell's Room
    You are in one of the rooms in the Maternity Ward.  These rooms are obviously designed for function rather than appearance.  The exit is to the northwest.
 
-There is a glass with a little water from the faucet here. Cindy Mitchell is here lying in bed. Tom Mitchell is here pacing the floor. The newborn baby, Kevin, is sleeping in his mother's arms.
+   There is a glass with a little water from the faucet here.
+   Cindy Mitchell is here lying in bed.
+   Tom Mitchell is here pacing the floor.
+   The newborn baby, Kevin, is sleeping in his mother's arms.
 
 > read bible
 [ Cindy Mitchell's Room                               Score: 350  Moves: 182 ]
@@ -1440,7 +1439,8 @@ Foyer
 > n
 [ Front Porch                                         Score: 445  Moves: 205 ]
 Front Porch
-   You are standing on the front porch of the parsonage. A welcome mat is lying here.
+   You are standing on the front porch of the parsonage.
+   A welcome mat is lying here.
 
 > n
 [ Front Yard                                          Score: 445  Moves: 206 ]
@@ -2615,7 +2615,8 @@ Your Office
    As usual, your office at the church is somewhat of a chaotic mess.  You try to straighten up everyday, but things just have a way of stacking up. Despite the chaos on your desk, you can still get at your computer and the telephone.  The room's only exit is out the door to the northwest.
 
    There is a leather briefcase here.
-   Today's schedule is written on a page from a notebook. Joe Patterson, a teenager in your congregation, is here.
+   Today's schedule is written on a page from a notebook.
+   Joe Patterson, a teenager in your congregation, is here.
 
 > ask joe about problem
 [ Pastor's Office                                     Score: 445  Moves: 353 ]

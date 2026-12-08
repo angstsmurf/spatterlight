@@ -664,8 +664,8 @@ After a few minutes the King gets up from his desk, closes it, and walks out the
 [ Kings Private Chamber                                Score: 25  Moves: 118 ]
 You have opened the desk.
 Inside, you see the following:
-   An enormous diary is here. (Inside large desk)
-   A small coin is here. (Inside large desk)
+   An enormous diary is here.
+   A small coin is here.
 
 > get coin
 [ Kings Private Chamber                                Score: 25  Moves: 119 ]
@@ -964,7 +964,6 @@ The Princess looks up as you enter. Recognising you as one of her father's trust
   candles high up on the wall, the light it is somewhat dim. The dome ceiling
   is covered in precious stones of all descriptions. Rich-looking tapestries
   and a gilded framed mirror give this room a feeling of eloquence.
-      An enormous diary is here. (Inside large desk)
    The Princess Sabina is here.
    Sir Lancelot is here with the Princess.
 
@@ -1051,7 +1050,6 @@ You push the button. You hear loud snaps and crackles, and the Princess screamin
   candles high up on the wall, the light it is somewhat dim. The dome ceiling
   is covered in precious stones of all descriptions. Rich-looking tapestries
   and a gilded framed mirror give this room a feeling of eloquence.
-      An enormous diary is here. (Inside large desk)
    The Princess Sabina is here.
    Sir Lancelot is here with the Princess.
 

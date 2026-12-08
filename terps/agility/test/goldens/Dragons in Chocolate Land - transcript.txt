@@ -1005,7 +1005,9 @@ You set the round cove bubble in the curve of the plant's empty leaves.  Suddenl
 > w
 [ Field of flowers                                    Score: 230  Moves: 125 ]
 This is a field of lovely flowers
-   There are some pretty flowers here. A cute, inquisitive baby dragon gazes intelligently at you. A small, fire-breathing dragonfly flitters between the flowers.
+   There are some pretty flowers here.
+   A cute, inquisitive baby dragon gazes intelligently at you.
+   A small, fire-breathing dragonfly flitters between the flowers.
 
 > w
 [ Great Glass Tree                                    Score: 230  Moves: 126 ]

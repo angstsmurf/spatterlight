@@ -1,0 +1,253 @@
+# The House of O's -- WON 270/270.
+# Route: key, shoes off; cottonballs gag SallieAnn, binoculars to the foyer hook; upstairs: chute
+# cleared with the bowling ball, biscuit, machete/deck match/candle, crate+tray+book for the
+# vitamin, safe 987-12-6543, cat, note flushed; chute to laundry, drug Ginger; garage (paint,
+# pliers, rope, stapler), garden (bee, lumber, carrot), wash+dry suit, saw/vacuum/drill;
+# rope off the deck, staple the squirrel, give Wally wood, vacuum, bottle; climb back with him.
+
+open mailbox
+get key
+unlock door with key
+open door
+n
+remove shoes
+d
+e
+open door
+n
+open cabinet
+get cottonballs
+w
+look under bed
+get glasses
+put cottonballs in mouth
+w
+get book
+e
+u
+put glasses on hook
+u
+e
+s
+get ball
+n
+open closet door
+se
+open chute
+put ball in chute
+nw
+s
+get crate
+n
+w
+n
+open basket
+get biscuit
+give biscuit to dog
+drop crate
+drop book
+get machete
+get candle
+pry door with machete
+n
+e
+examine furniture
+get match
+light match
+light candle
+drop machete
+w
+s
+get crate
+get book
+w
+drop crate
+open refrigerator
+get jug
+w
+get tray
+e
+put tray on crate
+put book on tray
+stand on crate
+open cabinet
+get small pill
+eat small pill
+w
+s
+look behind picture
+turn dial to 987
+turn dial to 12
+turn dial to 6543
+get bottle
+e
+e
+open bathroom door
+n
+open cabinet
+get large pill
+s
+e
+s
+examine vacuum
+pour water on cat
+get vacuum
+n
+e
+get note
+open wallpapered door
+nw
+open toilet
+put note in toilet
+flush toilet
+se
+w
+w
+se
+put vacuum in chute
+put candle in chute
+enter chute
+put large pill in bowl
+get candle
+n
+e
+s
+w
+open drawer
+get paint
+e
+n
+e
+se
+s
+w
+get pliers
+e
+n
+n
+ne
+s
+get rope
+n
+sw
+w
+n
+get gun
+e
+n
+e
+examine shelf
+get staples
+load gun
+w
+s
+w
+s
+e
+s
+nw
+w
+w
+drop rope
+drop gun
+w
+w
+n
+remove nail with pliers
+ne
+get carrot
+e
+press nozzle
+get lumber
+w
+sw
+s
+e
+e
+s
+put carrot in pipe
+remove jumpsuit
+get jumpsuit
+open washer
+put jumpsuit in washer
+close washer
+turn washer
+open washer
+get jumpsuit
+open dryer
+put jumpsuit in dryer
+close dryer
+turn dryer
+open dryer
+get jumpsuit
+wear jumpsuit
+drop paint
+drop pliers
+drop key
+drop jug
+get vacuum
+n
+e
+e
+se
+n
+w
+n
+w
+n
+examine saw
+press button
+saw lumber
+flip switch
+vacuum sawdust
+get small piece
+s
+e
+s
+e
+ne
+ne
+examine drill
+press button
+drill small piece
+drill small piece
+drill small piece
+drill small piece
+sw
+sw
+s
+nw
+w
+w
+drop candle
+get rope
+get gun
+w
+u
+u
+n
+n
+e
+drop vacuum
+tie rope to furniture
+throw rope
+d
+nw
+shoot gun at squirrel
+shoot gun at squirrel
+drop gun
+climb tree
+talk to wally
+give small piece to wally
+d
+se
+u
+get vacuum
+d
+nw
+climb tree
+give vacuum to wally
+give bottle to wally
+d
+se
+u

@@ -27,64 +27,50 @@ ride seahorse
 wear shoes
 nw
 nw
-nw
-nw
-nw
-nw
-nw
-nw
-nw
-nw
-nw
+close eyes
+visualize flame
+exhale flame
+heal boy
+remove shoes
+get shoes
+unroll carpet
+say zalaam
+sit on carpet
+say sand
+stop carpet
+get bearings
 n
-n
-n
-n
-n
-n
-n
-n
-unload cart
-get mouse
-get stone
-lift cart
-n
-w
-s
-ask mendicant about himself
-ask mendicant about courtyard
-eat dates
-share dates with mouse
-give mouse to mendicant
-z
-z
-z
-ask mendicant about flame
-se
-n
-w
-fetch key
-put cheese in hole
-z
-z
-z
-z
-z
-z
-z
-z
-z
-fetch key
-unlock door with key
-get mouse
+sw
+practice flute
+play flute
 e
-e
-n
+z
+drop all
+get carpet
+ride camel
+drop carpet
+stop camel
+follow prints
+get lantern
+rub lantern
+ask genie about possibility
+sift sand
+sift sand
+get ring
+unroll carpet
+say zalaam
+sit on carpet
+say sand
+get all
+say sundial
+stop carpet
+d
 d
 close eyes
 visualize match
 summon match
 get match
+wear shoes
 break hinges
 e
 get book
@@ -94,14 +80,6 @@ u
 extinguish match
 s
 push brick
-lift board
-get stone
-get flute
-get bottle
-get lint
-get compass
-get shoes
-look
 n
 u
 s
@@ -112,12 +90,24 @@ get compass
 s
 s
 look
+dream
+u
+close eyes
+visualize flame
+exhale flame
+put flame in reflector
 se
-n
-n
-nw
-nw
 look
-nw
-look
-knock on door
+close eyes
+heal mendicant
+remove shoes
+get shoes
+close eyes
+visualize carpet
+summon carpet
+unroll carpet
+say zalaam
+sit on carpet
+inventory
+score
+say dardhad

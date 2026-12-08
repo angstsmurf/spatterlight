@@ -446,7 +446,7 @@ Despite your best intentions, you wolf down the entire steak in only 4-1/3 bites
 
 > read fortune
 [ Green Room                                           Score: 600  Moves: 73 ]
-You don't see any fortune here.
+What fortune?  There is no fortune here.
 
 > s
 [ At a Turn in the Hall                                Score: 600  Moves: 74 ]
@@ -2078,8 +2078,8 @@ The spotlight booth has doors East and West.  There is no glass in the window
 to the North (to avoid blinding the spot operator.  By, the way, don't try
 going through the window.  It won't work.)
    A large follow spot stands by the window
-      You can see the socket
-         There is a burned-out bulb.
+      You can see the socket (in the spotlight)
+         There is a burned-out bulb. (in the socket)
 
 > e
 [ Lighting Booth                                     Score: 4600  Moves: 396 ]
@@ -2504,7 +2504,7 @@ This is the center of the stage, closest to the audience, where all actors hope 
 Near the right proscenium arch you see the tracks that guide the counterweight
 for the main stage curtain and a faint glimmer of light to the West.
    There is the curtain counterweight
-      There is a wooden chest
+      There is a wooden chest (in the counterweight)
 
 > get chest
 [ Down-Right                                         Score: 4550  Moves: 481 ]
@@ -3113,8 +3113,8 @@ The spotlight booth has doors East and West.  There is no glass in the window
 to the North (to avoid blinding the spot operator.  By, the way, don't try
 going through the window.  It won't work.)
    A large follow spot stands by the window
-      You can see the socket
-         There is a burned-out bulb.
+      You can see the socket (in the spotlight)
+         There is a burned-out bulb. (in the socket)
    The girl is standing by your side
 
 > w
@@ -3145,7 +3145,7 @@ Just as you part your lips to go for it, she seems to explode before your eyes. 
 
 Ripped wires and broken racks show where sound equipment used to be mounted.
    One tape recorder is all that's left of the equipment.
-      A 7 inch reel of good quality sound recording tape
+      A 7 inch reel of good quality sound recording tape (in the recorder)
    The princess is walking arm-in-arm with you.
 
 > e
@@ -3154,8 +3154,8 @@ The spotlight booth has doors East and West.  There is no glass in the window
 to the North (to avoid blinding the spot operator.  By, the way, don't try
 going through the window.  It won't work.)
    A large follow spot stands by the window
-      You can see the socket
-         There is a burned-out bulb.
+      You can see the socket (in the spotlight)
+         There is a burned-out bulb. (in the socket)
    The princess is walking arm-in-arm with you.
 
 > e

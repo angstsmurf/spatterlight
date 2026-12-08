@@ -98,7 +98,8 @@ Warehouse shipping orders are sent from Valeux, through the warehouse office, to
  layout of the building for you. Generally, the format will the name of build-
  ing and the area you're in. This (█) means you're in an office or room. Ok?)
 
-There's what looks like a shipping notice The Shipping Foreman is standing over by the west wall
+   There's what looks like a shipping notice
+   The Shipping Foreman is standing over by the west wall
 
 Now what? northeast
 [ Warehouse                  SE                           Score: 0  Moves: 2 ]
@@ -208,7 +209,8 @@ Warehouse shipping orders are sent from Valeux, through the warehouse office, to
  layout of the building for you. Generally, the format will the name of build-
  ing and the area you're in. This (█) means you're in an office or room. Ok?)
 
-There's what looks like a shipping notice Sonia walks over and sits down beside me
+   There's what looks like a shipping notice
+   Sonia walks over and sits down beside me
 
 Now what? get the notice
 [ Warehouse            DISPATCH                         Score: 60  Moves: 14 ]
@@ -223,7 +225,8 @@ I'm facing Mariposa. Alabama is to the west. Florida is off to the east. Dennis 
 
 Let me describe these sidewalk streetsigns...  In the middle of each sign is a symbol (╔ ═ ╗ ║ ╚ or ╝). At each end of the sign is a streetname (ex ALABAMA). If the symbol is a (═) or a (║) the streetname will be the same on both ends, since it's a single street. The other four symbols indicate intersections. Ok?
 
-There's a Rt-104 bus (parked at the curb) Sonia walks over and sits down beside me
+   There's a Rt-104 bus (parked at the curb)
+   Sonia walks over and sits down beside me
 
 Now what? east
 [ MARIPOSA       ╝      FLORIDA                         Score: 60  Moves: 16 ]

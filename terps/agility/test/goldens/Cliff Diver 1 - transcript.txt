@@ -84,7 +84,8 @@ Ricardo may never have read one book about architecture, but he could speak volu
 
 Whatever Zamboni wanted to secure must be in that room off to the west.
 
-There's a metal key hanging on the east wall. There's a folding chair over near the north wall.
+   There's a metal key hanging on the east wall.
+   There's a folding chair over near the north wall.
 
 > get key
 [ Ninth Floor: Security                                   Score: 0  Moves: 5 ]
@@ -113,7 +114,7 @@ Whoever works in here enjoys the outdoors, going off and leaving that south wind
 Boy, it's cold out there tonight.
 
    There's an executive desk over there, along that east wall.
-      There's a wooden drawer.
+      There's a wooden drawer. (in the desk)
 
 > open drawer
 [ Ninth Floor: South Office                              Score: 0  Moves: 11 ]
@@ -184,7 +185,9 @@ I personally don't care much for elevators.
 
 You know those glass ones that crawl along the outside of a building?  Keep em' Give me a sturdy flight of stairs any day.
 
-There's a brass button built into the east wall. There's a wooden hatch up in the ceiling. There's a two-piece metal door set into the south wall.
+   There's a brass button built into the east wall.
+   There's a wooden hatch up in the ceiling.
+   There's a two-piece metal door set into the south wall.
 
 > drop chair
 [ Ninth Floor: Elevator                                  Score: 0  Moves: 23 ]
@@ -324,7 +327,10 @@ I personally don't care much for elevators.
 
 You know those glass ones that crawl along the outside of a building?  Keep em' Give me a sturdy flight of stairs any day.
 
-There's a folding chair over near the north wall. There's a brass button built into the east wall. There's a wooden hatch up in the ceiling. There's a two-piece metal door set into the south wall.
+   There's a folding chair over near the north wall.
+   There's a brass button built into the east wall.
+   There's a wooden hatch up in the ceiling.
+   There's a two-piece metal door set into the south wall.
 
 > climb on chair
 
@@ -423,7 +429,10 @@ I personally don't care much for elevators.
 
 You know those glass ones that crawl along the outside of a building?  Keep em' Give me a sturdy flight of stairs any day.
 
-There's a folding chair over near the north wall. There's a brass button built into the east wall. There's a wooden hatch up in the ceiling. There's a two-piece metal door set into the south wall.
+   There's a folding chair over near the north wall.
+   There's a brass button built into the east wall.
+   There's a wooden hatch up in the ceiling.
+   There's a two-piece metal door set into the south wall.
 
 > push button
 
@@ -489,7 +498,8 @@ Musicians store instrument cases, folding chairs and music stands back here.
 
 This place has certainly seen its share of band members who sat out, or more than likely slept off, one or two music sessions.
 
-There's a large orange bottle laying on the floor. There's a small pill here.
+   There's a large orange bottle laying on the floor.
+   There's a small pill here.
 
 > get pill
 [ Eighth Floor: Storage Area                            Score: 10  Moves: 74 ]
@@ -507,7 +517,8 @@ This ballroom makes Das Rhineskeller in Berlin's Frauhauffer Hotel look like the
 
 I'll lay you odds the silverware's put away under armed guard.
 
-There's a large aquarium standing in front of the north windows. For cryin' out loud!  That's a deadly piranha.
+   There's a large aquarium standing in front of the north windows.
+   For cryin' out loud!  That's a deadly piranha.
 
 > drop pill
 
@@ -594,9 +605,9 @@ Although there's light coming from the room off to the west, it doesn't look too
 This looks like a workshop. There are a number of machines here, each capable of performing a specialized operation on different types of material. These controls appear to be marked off in metric units.
 
    There's a key machine over against that east wall.
-      There's a copper sheet here.
-      There's a black button.
-      There's a clear plastic key form.
+      There's a copper sheet here. (in the machine)
+      There's a black button. (in the machine)
+      There's a clear plastic key form. (in the machine)
 
 > push button
 
@@ -760,7 +771,9 @@ For cryin' out loud!  This is Zamboni's vault. I'm up to my ankles in Washington
 
 There's an open window off to the south. Boy, it's cold out there tonight.
 
-There's a dollar bill laying off by itself on the table. There's a metal door in the east wall. Joseph's guard, the huge, silent one, is in the room.
+   There's a dollar bill laying off by itself on the table.
+   There's a metal door in the east wall.
+   Joseph's guard, the huge, silent one, is in the room.
 
 > get bill
 
@@ -793,7 +806,7 @@ There are several wooden cabinets in here, each with a stamped metal label. ┌�
 └─────────────┘└─────────────┘└─────────────┘└─────────────┘└─────────────┘ We'll have to trust the labels. Everything in here's locked up tight.
 
    There's a vending machine built into the north wall.
-      There's a bill slot.
+      There's a bill slot. (in the machine)
    There's a metal sign here.
 
 > put bill in slot
@@ -941,7 +954,7 @@ Sorry, I was distracted... There are rooms to the north and to the south.
 [ Fifth Floor: Mariana's                              Score: 100  Moves: 144 ]
 This is someone's bedroom. The floor's covered in a blue, deep-pile carpet.
    There's a knitting machine over in the corner.
-      There's a black button here.
+      There's a black button here. (in the machine)
 
 > feed yarn to machine
 [ Fifth Floor: Mariana's                              Score: 100  Moves: 145 ]
@@ -1341,7 +1354,8 @@ This is the middle section of the air duct. There's a section to the west and a 
 > e
 [ Second Floor: Air Duct, East                        Score: 280  Moves: 198 ]
 This is the east end of the air duct.
-   There's an air register on the floor of the air duct. From up here I can see a thick rope coiled down below.
+   There's an air register on the floor of the air duct.
+   From up here I can see a thick rope coiled down below.
 
 > play flute
 [ Second Floor: Air Duct, East                        Score: 280  Moves: 199 ]

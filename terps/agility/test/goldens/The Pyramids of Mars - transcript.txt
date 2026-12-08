@@ -806,7 +806,10 @@ You have opened the shed.
 [ Inside the Shed                                      Score: 25  Moves: 151 ]
 You are in a small shed.  The air is foul and musty.  One side of the shed is lined with some partially empty shelves.
 
-You see a box of gelignite here. ( on the shelves ) You see a crowbar on the floor. There is a rifle shell here. ( on the shelves ) You see a cage here.
+   You see a box of gelignite here. ( on the shelves )
+   You see a crowbar on the floor.
+   There is a rifle shell here. ( on the shelves )
+   You see a cage here.
 
 > drop iron key
 [ Inside the Shed                                      Score: 25  Moves: 152 ]
@@ -910,7 +913,7 @@ open west window, you see a lovely English garden.  A door is to the east.
 You strain as you try to pry open the mummy case with the crowbar.  Just as you think your temples are about to explode, the case snaps open with a groan.
 
 Within the case:
-   There are some mummy wrappings here. (Inside mummy case)
+   There are some mummy wrappings here.
 
 > drop crowbar
 [ Storage Room                                         Score: 27  Moves: 171 ]
@@ -971,7 +974,10 @@ You are in the woods behind the priory.
 [ Inside the Shed                                      Score: 27  Moves: 183 ]
 You are in a small shed.  The air is foul and musty.  One side of the shed is lined with some partially empty shelves.
 
-A gleam makes you notice your sonic screwdriver. You see a box of gelignite here. ( on the shelves ) There is a brass key here. A sturdy iron key is lying here.
+   A gleam makes you notice your sonic screwdriver.
+   You see a box of gelignite here. ( on the shelves )
+   There is a brass key here.
+   A sturdy iron key is lying here.
 
 > get gelignite
 [ Inside the Shed                                      Score: 27  Moves: 184 ]
@@ -1133,7 +1139,6 @@ dynasty.  A large evil-looking mummy case stands among many funeral urns and
 painted chests.  There is a portrait handing on the wall.  Looking through the
 open west window, you see a lovely English garden.  A door is to the east.
    The TARDIS is here.
-      There are some mummy wrappings here. (Inside mummy case)
    You see a crowbar on the floor.
    There is a dead body here.
    You see a cage here.
@@ -1141,9 +1146,7 @@ open west window, you see a lovely English garden.  A door is to the east.
 
 > e
 [ Corridor                                             Score: 27  Moves: 214 ]
-You are in the main corridor of the priory.  Doors lead east and west, and the
-front door is to the north.  There is a large chest in the corner.
-      The charred remains of Ibrahim Namin are here. (Inside large chest)
+You are in the main corridor of the priory.  Doors lead east and west, and the front door is to the north.  There is a large chest in the corner.
 
 > e
 [ Temple                                               Score: 27  Moves: 215 ]
@@ -1223,9 +1226,7 @@ You drop the glass.
 
 > w
 [ Corridor                                             Score: 35  Moves: 223 ]
-You are in the main corridor of the priory.  Doors lead east and west, and the
-front door is to the north.  There is a large chest in the corner.
-      The charred remains of Ibrahim Namin are here. (Inside large chest)
+You are in the main corridor of the priory.  Doors lead east and west, and the front door is to the north.  There is a large chest in the corner.
 
 > w
 [ Storage Room                                         Score: 35  Moves: 224 ]
@@ -1237,7 +1238,6 @@ dynasty.  A large evil-looking mummy case stands among many funeral urns and
 painted chests.  There is a portrait handing on the wall.  Looking through the
 open west window, you see a lovely English garden.  A door is to the east.
    The TARDIS is here.
-      There are some mummy wrappings here. (Inside mummy case)
    You see a crowbar on the floor.
    There is a dead body here.
    You see a cage here.
@@ -1330,9 +1330,7 @@ open west window, you see a lovely English garden.  A door is to the east.
 
 > e
 [ Corridor                                             Score: 45  Moves: 239 ]
-You are in the main corridor of the priory.  Doors lead east and west, and the
-front door is to the north.  There is a large chest in the corner.
-      The charred remains of Ibrahim Namin are here. (Inside large chest)
+You are in the main corridor of the priory.  Doors lead east and west, and the front door is to the north.  There is a large chest in the corner.
 
 > e
 [ Temple                                               Score: 45  Moves: 240 ]
@@ -1412,9 +1410,7 @@ large baywindow on the eastern wall.
 
 > w
 [ Corridor                                             Score: 54  Moves: 247 ]
-You are in the main corridor of the priory.  Doors lead east and west, and the
-front door is to the north.  There is a large chest in the corner.
-      The charred remains of Ibrahim Namin are here. (Inside large chest)
+You are in the main corridor of the priory.  Doors lead east and west, and the front door is to the north.  There is a large chest in the corner.
 
 > w
 [ Storage Room                                         Score: 54  Moves: 248 ]
@@ -1446,7 +1442,6 @@ You are in the TARDIS console room.  The room is dominated by a central console
 containing a mind-boggling array of controls and instruments.  There is a
 scanner mounted on the far wall beside the main doors.
    Your felt hat is here.
-      There is a computer tape here. (Inside coordinate slot)
 
 > push button
 [ TARDIS Console Room                                  Score: 59  Moves: 252 ]
@@ -1641,7 +1636,6 @@ You are in the TARDIS console room.  The room is dominated by a central console
 containing a mind-boggling array of controls and instruments.  There is a
 scanner mounted on the far wall beside the main doors.
    Your felt hat is here.
-      There is a computer tape here. (Inside coordinate slot)
 
 > pull lever
 [ TARDIS Console Room                                  Score: 78  Moves: 296 ]
@@ -1685,9 +1679,7 @@ You pick up the dynamite.
 
 > e
 [ Corridor                                             Score: 78  Moves: 303 ]
-You are in the main corridor of the priory.  Doors lead east and west, and the
-front door is to the north.  There is a large chest in the corner.
-      The charred remains of Ibrahim Namin are here. (Inside large chest)
+You are in the main corridor of the priory.  Doors lead east and west, and the front door is to the north.  There is a large chest in the corner.
 
 > e
 [ Temple                                               Score: 78  Moves: 304 ]
@@ -1726,9 +1718,7 @@ There's no time to celebrate, though.  The whole room has caught fire and your l
 
 > w
 [ Corridor                                             Score: 93  Moves: 308 ]
-You are in the main corridor of the priory.  Doors lead east and west, and the
-front door is to the north.  There is a large chest in the corner.
-      The charred remains of Ibrahim Namin are here. (Inside large chest)
+You are in the main corridor of the priory.  Doors lead east and west, and the front door is to the north.  There is a large chest in the corner.
 
 > w
 [ Storage Room                                         Score: 93  Moves: 309 ]
@@ -1754,7 +1744,6 @@ You are in the TARDIS console room.  The room is dominated by a central console
 containing a mind-boggling array of controls and instruments.  There is a
 scanner mounted on the far wall beside the main doors.
    Your felt hat is here.
-      There is a computer tape here. (Inside coordinate slot)
 
 > pull lever
 Smoke starts billowing through the open doors of the TARDIS.

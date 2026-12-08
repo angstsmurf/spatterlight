@@ -1,0 +1,83 @@
+# The Lady in Green (D. F. Stone). Find Toby's disc, lock the car, take the painted hand into
+# the past, meet the lady, ride to the docks, get dagger/bible/rope/uniform/dress, free Richard
+# from the warship, ride home and go south to the lady; in the mist choose south (stay with her).
+
+
+w
+examine flowers
+get disc
+n
+get keys
+get map
+s
+lock car
+e
+n
+n
+w
+n
+hold hand
+s
+w
+n
+e
+get breeches
+w
+s
+d
+e
+examine woman
+w
+s
+w
+w
+get coins
+e
+n
+wear breeches
+ride horse
+n
+ne
+u
+u
+get dagger
+d
+d
+sw
+n
+sw
+get bible
+read bible
+ne
+s
+s
+e
+ne
+se
+get rope
+nw
+sw
+sw
+w
+d
+tie rope
+push barrel
+u
+get dress
+get uniform
+d
+remove breeches
+wear uniform
+ne
+ne
+e
+d
+cut rope
+e
+n
+sw
+s
+ride horse
+stand
+s
+s

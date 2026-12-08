@@ -153,7 +153,7 @@ n
 se
 n
 touch device to circle
-enter craft
+enter
 examine panel
 touch shape
 examine panel
@@ -176,7 +176,7 @@ s
 s
 e
 e
-enter craft
+enter
 ask squirrel about pilot
 look
 look

@@ -1718,6 +1718,7 @@ struct gagt_line_s
   int real_length;                /* Real line length. */
   int is_blank;                   /* Line blank flag. */
   int is_hyphenated;              /* Line hyphenated flag. */
+  int is_list_item;               /* Line begins an object list entry. */
 
   gagt_paragraphref_t paragraph;  /* Paragraph containing the line. */
   gagt_font_hint_t font_hint;     /* Line's font hint. */
@@ -1974,6 +1975,10 @@ agt_newline (void)
       line->real_length = gagt_get_string_real_length (&line->buffer);
       line->is_blank = gagt_is_string_blank (&line->buffer);
       line->is_hyphenated = gagt_is_string_hyphenated (&line->buffer);
+
+      /* The interpreter flags the lines of its object lists. */
+      line->is_list_item = list_line;
+      list_line = FALSE;
 
       /* For now, default the remaining page buffer fields for the line. */
       line->paragraph = NULL;
@@ -3023,7 +3028,27 @@ gagt_assign_font_hints (void)
        paragraph; paragraph = gagt_get_next_paragraph (paragraph))
     {
       if (!paragraph->special)
-        gagt_assign_paragraph_font_hints (paragraph);
+        {
+          gagt_lineref_t line;
+
+          gagt_assign_paragraph_font_hints (paragraph);
+
+          /*
+           * An object list entry always starts on a line of its own, however
+           * much the heuristics above took the paragraph for prose: a long
+           * entry, such as one with "(in the refrigerator)" after it, is
+           * otherwise run together with its neighbours.
+           */
+          for (line = gagt_get_first_paragraph_line (paragraph);
+               line; line = gagt_get_next_paragraph_line (line))
+            {
+              gagt_lineref_t prior_line;
+
+              prior_line = gagt_get_prior_paragraph_line (line);
+              if (line->is_list_item && prior_line)
+                gagt_set_font_hint_proportional_newline (prior_line);
+            }
+        }
     }
 }
 

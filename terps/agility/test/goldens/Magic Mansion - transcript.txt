@@ -1,0 +1,1203 @@
+
+Loading game...
+
+                                   _-^-_              
+                               Magic Mansion          
+                         Written by Denise Sawicki    
+                        ***************************   
+                      Escape from the wizard's mansion
+                      and get back to your own house, 
+                      collecting treasures as you go. 
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+You are a young girl, captive of an evil wizard. He keeps you locked in a tiny, prison-like room in the basement of his mansion. Rarely do you even catch a glimpse of the rest of the house, and then it is only the bare stretch of hall that leads out from your prison. Never since you were captured have you looked upon the outside world. The wizard feeds you on disgusting mushy food with plenty of nutrients, but little in the way of taste.
+
+This morning you get out of bed to see the wizard making his daily breakfast visit to your room. But today he brings no breakfast.
+
+"Hello there!" he says cheerfully. "Today is the anniversary of our first meeting. I've had you for a whole year! So we'll celebrate."
+
+    Your heart races. This may mean you get some decent food!
+    The wizard sees your face light up. "That doesn't include you," he scolds.
+"I'm taking my friends out to breakfast. That's the cheapest meal. But it's
+still very expensive, so you'll have to go without food for a day to make up
+for it."
+    This is about the worst he has treated you yet! He has plenty of money to
+spare, you know it. He tells you all about his mansion, his limousine, and his
+heaps of servants. Yet he says he can't afford to feed you if he goes out to
+eat.
+    "Goodbye!" he says, interrupting your thoughts. Not waiting for you to
+respond, he heads for the door.
+    As he leaves the room, carefully locking the door behind him, you see a
+small object fall from his pocket. But before you can investigate, a new
+thought dawns on you.
+    If it is the anniversary of your capture, it is your birthday! You nearly
+cry as you think of your last day at home. It started out as a perfect
+birthday, but by the evening you were locked up in your prison. You think of
+all the presents waiting on the table. You were just about to open them when
+he appeared. It's your birthday, and the old miser isn't feeding you a thing!
+    This has got to stop. You suddenly are determined to get out of here and
+back to your parents.
+          --- HIT ANY KEY ---
+
+l
+
+[ Your Bedroom                                            Score: 0  Moves: 0 ]
+The walls, floor and ceiling of your bedroom are bare stone, cracking apart in many places. It is dimly lit by an ever-burning torch mounted on the south wall.
+
+The only furniture here is a hard cot. Small though it is, it takes up virtually all of the space.
+
+The door to the hallway, locked securely, is in the east. The door to the bathroom is in the west.
+   You have spent many sleepless nights on the tiny, rock-hard cot.
+   A blazing torch fills the room with its spooky light.
+
+> look floor
+[ Your Bedroom                                            Score: 1  Moves: 1 ]
+You look closely at the cracked stone floor. Suddenly you notice a ring wedged into one of the cracks. You pick it up.
+
+> wear ring
+[ Your Bedroom                                            Score: 1  Moves: 2 ]
+You put on the ring.
+
+> w
+[ Your Bathroom                                           Score: 1  Moves: 3 ]
+You stand shivering in your cold, damp, smelly bathroom. This is no better than an outhouse. It is bare stone like your bedroom, but there is a vent in the ceiling. The walls here glow just brightly enough for you to distinguish colors.
+
+    Your bedroom is in the east.
+   The toilet has a stinking pit like one in an outhouse.
+   The sink squirts water in three directions whenever you turn it on.
+   This bar of soap is tiny and green.
+   The shower dribbles cold water whether on or off.
+
+> get soap
+[ Your Bathroom                                           Score: 1  Moves: 4 ]
+You pick up the green soap.
+
+> e
+[ Your Bedroom                                            Score: 1  Moves: 5 ]
+The walls, floor and ceiling of your bedroom are bare stone, cracking apart in many places. It is dimly lit by an ever-burning torch mounted on the south wall.
+
+The only furniture here is a hard cot. Small though it is, it takes up virtually all of the space.
+
+The door to the hallway, locked securely, is in the east. The door to the bathroom is in the west.
+   You have spent many sleepless nights on the tiny, rock-hard cot.
+   A blazing torch fills the room with its spooky light.
+
+> e
+[ Hallway                                                 Score: 2  Moves: 6 ]
+You actually pass through the locked door! You think you see the ring on your finger sparkle.
+
+You are standing in the middle of a long east-west hallway. Odd spotlights follow you as you walk, seeming to watch every move. But you hope it is just another odd lighting technique. You know that at the west end is the locked door to your so-called bedroom. There are no doorways to the north or south, but you can see a green room through the open doorway at the east end.
+
+> look
+[ Hallway                                                 Score: 2  Moves: 7 ]
+You are standing in the middle of a long east-west hallway. Odd spotlights follow you as you walk, seeming to watch every move. But you hope it is just another odd lighting technique. You know that at the west end is the locked door to your so-called bedroom. There are no doorways to the north or south, but you can see a green room through the open doorway at the east end.
+
+> look
+[ Hallway                                                 Score: 2  Moves: 8 ]
+A mean-looking black cat storms into the room. Out of the corner of your eye, you see someone come into the room.
+
+You are standing in the middle of a long east-west hallway. Odd spotlights follow you as you walk, seeming to watch every move. But you hope it is just another odd lighting technique. You know that at the west end is the locked door to your so-called bedroom. There are no doorways to the north or south, but you can see a green room through the open doorway at the east end.
+   There is a large, snarling cat here.
+   You see a thin girl here.
+
+> throw soap at cat
+[ Hallway                                                 Score: 3  Moves: 9 ]
+You throw the little bar of soap directly in front of the cat. It steps on it! It slips, screeches, gets up, slips again, again, again... and finally gives up. It puffs itself away with a cloud of black smoke.
+
+> e
+[ Green Guest Room                                       Score: 3  Moves: 10 ]
+This appears to be a guest room, since it doesn't look lived-in at the moment. Everything here is some shade of green. The bed and dresser are mint green, the carpet is forest green, and the wallpaper has a pretty green vine pattern. The room is well lit by some unseen force.
+
+To the west is a long hallway, to the north is a bathroom, and there is another door in the northwest corner.
+   A canopy bed stands in the middle of the room.
+   The huge dresser could hold two normal wardrobes!
+
+> look
+[ Green Guest Room                                       Score: 3  Moves: 11 ]
+This appears to be a guest room, since it doesn't look lived-in at the moment. Everything here is some shade of green. The bed and dresser are mint green, the carpet is forest green, and the wallpaper has a pretty green vine pattern. The room is well lit by some unseen force.
+
+To the west is a long hallway, to the north is a bathroom, and there is another door in the northwest corner.
+   A canopy bed stands in the middle of the room.
+   The huge dresser could hold two normal wardrobes!
+
+> look
+[ Green Guest Room                                       Score: 3  Moves: 12 ]
+This appears to be a guest room, since it doesn't look lived-in at the moment. Everything here is some shade of green. The bed and dresser are mint green, the carpet is forest green, and the wallpaper has a pretty green vine pattern. The room is well lit by some unseen force.
+
+To the west is a long hallway, to the north is a bathroom, and there is another door in the northwest corner.
+   A canopy bed stands in the middle of the room.
+   The huge dresser could hold two normal wardrobes!
+
+> look
+[ Green Guest Room                                       Score: 3  Moves: 13 ]
+This appears to be a guest room, since it doesn't look lived-in at the moment. Everything here is some shade of green. The bed and dresser are mint green, the carpet is forest green, and the wallpaper has a pretty green vine pattern. The room is well lit by some unseen force.
+
+To the west is a long hallway, to the north is a bathroom, and there is another door in the northwest corner.
+   A canopy bed stands in the middle of the room.
+   The huge dresser could hold two normal wardrobes!
+
+> nw
+[ Hallway                                                Score: 3  Moves: 14 ]
+This hallway is fairly short. You can see a staircase in the west. A diagonal passageway goes northwest and southeast at the other end.
+
+> w
+[ Staircase                                              Score: 3  Moves: 15 ]
+You are at the bottom of a staircase slanting up, up, up. From every stair comes a magical ray of light. In the east is a hallway. You can see a closed door behind the stairs, to the west.
+
+> u
+[ Staircase                                              Score: 3  Moves: 16 ]
+The staircase slants both up and down from here. You notice that a ray of light seems to come from every stair. There are also exits to the east, west, and south.
+
+> s
+[ Living Room                                            Score: 3  Moves: 17 ]
+You are in the large living room of the wizard's mansion. Soft colors of light come from nowhere, making the walls look like they are splashed with watercolors.
+
+There are exits to the east and west, and two to the north. (Call them northeast and northwest.)
+   There is a large, soft couch here.
+   A gigantic TV screen takes up most of the south wall.
+
+> e
+[ Banquet Hall                                           Score: 3  Moves: 18 ]
+You would call this place a dining room, but it does have an excessive amount of space on the table for food. It has a lot of space for people, too, considering that the wizard says he doesn't have a family. The light seems to dance all around.
+
+The kitchen is to the east, and there are two west exits. Call them northwest and southwest.
+   A massive oak table dominates the room.
+   A dozen oak chairs stand by the table.
+
+> e
+[ Kitchen                                                Score: 3  Moves: 19 ]
+The kitchen is surprisingly normal compared to the rest of the house you have seen. The only odd things are the magical light coming up from the floor and something resembling a doorknob on the wall. You are drawn to the refrigerator, hardly noticing the other appliances.
+
+    The banquet hall is west of here.
+   The white refrigerator entices you.
+   Something resembling an iron doorknob is mounted on the wall.
+   There is a blue doormat here.
+   There is a set of measuring spoons here.
+
+> open refrigerator
+[ Kitchen                                                Score: 3  Moves: 20 ]
+You have opened the refrigerator.
+Inside, you see the following:
+   There is plenty of disgusting food here.
+   There is a cold chicken drumstick here.
+
+> get chicken
+[ Kitchen                                                Score: 3  Moves: 21 ]
+Out of the corner of your eye, you see someone come into the room. You pick up the cold chicken.
+
+> eat chicken
+[ Kitchen                                                Score: 3  Moves: 22 ]
+    You gnaw the chicken to the bone. Mmm, delicious!
+
+> w
+[ Banquet Hall                                           Score: 3  Moves: 23 ]
+You would call this place a dining room, but it does have an excessive amount of space on the table for food. It has a lot of space for people, too, considering that the wizard says he doesn't have a family. The light seems to dance all around.
+
+The kitchen is to the east, and there are two west exits. Call them northwest and southwest.
+   A massive oak table dominates the room.
+   A dozen oak chairs stand by the table.
+
+> nw
+[ Hallway                                                Score: 3  Moves: 24 ]
+You are in a little, magically lit east-west hallway. There is also a south exit.
+   There is a large, mean-looking dog here. You think it's a pit bull. The dog seems to be getting angrier.
+
+> throw bone at dog
+[ Hallway                                                Score: 4  Moves: 25 ]
+Out of the corner of your eye, you see someone come into the room. You throw the chicken bone to the dog, hoping to keep him busy. You forgot one thing, though. Dogs choke on chicken bones. The dog gnaws at the bone for only a few seconds. Then the whole thing gets stuck in his mouth. The dog is powerless to get it out.
+
+> get bone
+[ Hallway                                                Score: 6  Moves: 26 ]
+Hands trembling, you loosen the bone and pull it gently out of his mouth, then dispose of it. You expect the dog to start snapping immediately. But apparently he has a very short memory. He doesn't remember that you were the one that got it stuck in the first place, and he decides you are a friend!
+
+> w
+[ Staircase                                              Score: 6  Moves: 27 ]
+The staircase slants both up and down from here. You notice that a ray of light seems to come from every stair. There are also exits to the east, west, and south.
+   There is a large, friendly dog here.
+
+> w
+[ Entry Room                                             Score: 6  Moves: 28 ]
+This room has a doorknob on the west wall. This is puzzling, since there is definitely no door. You decide that it must be an entry room anyway, and there must be some magical way through. Rainbows of light flood the room from an unseen source.
+
+    There are two east exits from here. Call them northeast and southeast.
+   Something resembling a brass doorknob is mounted on the wall.
+   There is an orange doormat here.
+   A pretty flower grows happily in its pot.
+   There is a large, friendly dog here.
+
+> open flower
+[ Entry Room                                             Score: 8  Moves: 29 ]
+You pinch open several blossoms, one by one. You are startled to find a diamond ring inside one of them. You add it to your load.
+
+> dig flower
+[ Entry Room                                            Score: 10  Moves: 30 ]
+You dig around in the soil with your fingers. You find something! You pull it out of the dirt and clean it off. It is a ruby bracelet!
+
+> ne
+[ Staircase                                             Score: 10  Moves: 31 ]
+The staircase slants both up and down from here. You notice that a ray of light seems to come from every stair. There are also exits to the east, west, and south.
+   There is a large, friendly dog here.
+
+> u
+[ Staircase                                             Score: 10  Moves: 32 ]
+The staircase slants both up and down from here. A ray of light comes out every stair. There are doorways to the south, east, and west.
+   There is a large, friendly dog here.
+
+> w
+[ Library                                               Score: 10  Moves: 33 ]
+You are in the wizard's monstrous library. Bookshelves line the walls, books of all colors and sizes line the bookshelves. The light here seems to form letters in the air, but there are too many and they are too mixed up to actually read. There is a doorway in the eastern wall.
+   There is a large, friendly dog here.
+
+> look books
+[ Library                                               Score: 11  Moves: 34 ]
+You pull out a few books at random. Most of them are about technical magic things, so you put them back. But one is about paper airplanes. You keep it.
+
+> e
+[ Staircase                                             Score: 11  Moves: 35 ]
+The staircase slants both up and down from here. A ray of light comes out every stair. There are doorways to the south, east, and west.
+   There is a large, friendly dog here.
+
+> e
+[ Hallway                                               Score: 11  Moves: 36 ]
+This is a long, east-west hallway. There is a large door in the south with a combination lock. You assume it is a safe. Light dances up and down the hall like fireflies.
+   There seems to be a large safe in the south wall.
+   You just have to find out the combination.
+   There is a large, friendly dog here.
+
+> turn sixteentwelvefifteense
+[ Hallway                                               Score: 12  Moves: 37 ]
+You turn the lock back and forth, carefully stopping at the right numbers. The door swings open! Good job!
+
+> s
+[ Money Bin                                             Score: 13  Moves: 38 ]
+The large room is filled with every kind of money you can imagine, and the top of the pile reaches the ceiling. There are crinkly bills and shiny coins. Most of the money is from various foreign countries, in fact with a quick glance you see no American money. There is definitely enough to swim in, but you find it quite impossible to do so. As you look around, you realize just how much of a miser the wizard really was, giving you that horrible prison. And not feeding you on your birthday! Gold and silver light streams out from everything, illuminating the doorway in the north.
+   There is a small pink eraser here.
+   There is a large, friendly dog here.
+
+> get dollars
+[ Money Bin                                             Score: 15  Moves: 39 ]
+You look through the heap of money and get all the American money you can find. You end up with five dollars.
+
+> get eraser
+[ Money Bin                                             Score: 15  Moves: 40 ]
+You pick up the pink eraser.
+
+> n
+[ Hallway                                               Score: 15  Moves: 41 ]
+This is a long, east-west hallway. There is a large door in the south with a combination lock. You assume it is a safe. Light dances up and down the hall like fireflies.
+   There is a large, open safe here.
+   There is a large, friendly dog here.
+
+> lock safe
+[ Hallway                                               Score: 15  Moves: 42 ]
+    You push the door shut and hear it click and lock.
+
+> e
+[ Wizard's Bedroom                                      Score: 15  Moves: 43 ]
+This bedroom just has to be the wizard's, it is so grand. The lush carpet is deep purple. The walls look like real gold, but they couldn't be, and they work like mirrors. The ceiling is purple with golden constellations. The bed is gigantic, and it too is purple and gold. The room is definitely fit for a king, or an emperor, or someone more important than that. Even the light seems royal. It comes from a circle of sparkling points in midair, like an invisible chandelier. You may go west, south, or east from here.
+   Your eyes widen to take in the huge purple bed.
+   There is a tiny bottle here.
+   There is a large, friendly dog here.
+
+> s
+[ Wizard's Bathroom                                     Score: 15  Moves: 44 ]
+This bathroom is all silver. You see your reflection where ever you look. Even the soap, towels, and toothbrushes shine like silver. But clearly none of it is really metal, it must be a magical effect. When you feel things, they are soapy, soft, bristly, or whatever. You know the door is in the north, but the fun house effect makes it a little hard to tell. The mirrors make a light of their own.
+   There is a large, friendly dog here.
+
+> e
+[ Secret Room                                           Score: 16  Moves: 45 ]
+You walk towards one of the door's reflections. You bump into the wall, but are surprised to find that the wall swings away and you end up in another room.
+
+The tiny room is filled with dim red light, coming from no visible source. There is no furniture at all here, but a single chair would have taken up most of the floor space.
+   An odd-looking box rests on the floor.
+   There is a large, friendly dog here.
+
+> get box
+[ Secret Room                                           Score: 16  Moves: 46 ]
+You pick up the odd-looking box.
+
+> w
+[ Wizard's Bathroom                                     Score: 16  Moves: 47 ]
+This bathroom is all silver. You see your reflection where ever you look. Even the soap, towels, and toothbrushes shine like silver. But clearly none of it is really metal, it must be a magical effect. When you feel things, they are soapy, soft, bristly, or whatever. You know the door is in the north, but the fun house effect makes it a little hard to tell. The mirrors make a light of their own.
+   There is a large, friendly dog here.
+
+> n
+[ Wizard's Bedroom                                      Score: 16  Moves: 48 ]
+This bedroom just has to be the wizard's, it is so grand. The lush carpet is deep purple. The walls look like real gold, but they couldn't be, and they work like mirrors. The ceiling is purple with golden constellations. The bed is gigantic, and it too is purple and gold. The room is definitely fit for a king, or an emperor, or someone more important than that. Even the light seems royal. It comes from a circle of sparkling points in midair, like an invisible chandelier. You may go west, south, or east from here.
+   Your eyes widen to take in the huge purple bed.
+   There is a tiny bottle here.
+   There is a large, friendly dog here.
+
+> w
+[ Hallway                                               Score: 16  Moves: 49 ]
+This is a long, east-west hallway. There is a large door in the south with a combination lock. You assume it is a safe. Light dances up and down the hall like fireflies.
+   There seems to be a large safe in the south wall.
+   You just have to find out the combination.
+   There is a large, friendly dog here.
+
+> w
+[ Staircase                                             Score: 16  Moves: 50 ]
+The staircase slants both up and down from here. A ray of light comes out every stair. There are doorways to the south, east, and west.
+   There is a large, friendly dog here.
+
+> u
+[ Staircase                                             Score: 16  Moves: 51 ]
+This is the top of a staircase, slanting down out of sight. A ray of light streams out of every single stair. There are doorways to the east, west, and south.
+   There is a large, friendly dog here.
+
+> w
+[ Hallway                                               Score: 16  Moves: 52 ]
+You are in a narrow, splintery hallway. A staircase is in the east, and you can see a pink room through the south doorway. The wizard has overdone the magical lighting here; it is much too bright.
+   There is a large, friendly dog here.
+
+> s
+[ Pink Servants' Room                                   Score: 16  Moves: 53 ]
+You are in a small pink bedroom. Two bunk beds stand by opposite walls, both sickly pink all over. Not only the walls, but the splintery floor and the ceiling, are painted the exact same color. A luminous pink haze hangs in the air, making everything else look much too pink. You assume the room belongs to servants, since it is not grand like the wizard's own rooms. There is a north doorway from here.
+   Two pink bunk beds fill up most of the floor space.
+   There is a pink apron here.
+   There is a lacy pink cap here.
+   There is a large, friendly dog here.
+
+> drop all
+[ Pink Servants' Room                                   Score: 16  Moves: 54 ]
+Out of the corner of your eye, you see someone come into the room. You drop the ring. You drop the bracelet. You drop the book. You drop the dollars. You drop the box. You drop the eraser.
+
+> get apron
+[ Pink Servants' Room                                   Score: 16  Moves: 55 ]
+You pick up the pink apron.
+
+> get cap
+[ Pink Servants' Room                                   Score: 16  Moves: 56 ]
+You pick up the pink cap.
+
+> n
+[ Hallway                                               Score: 13  Moves: 57 ]
+You are in a narrow, splintery hallway. A staircase is in the east, and you can see a pink room through the south doorway. The wizard has overdone the magical lighting here; it is much too bright.
+   There is a large, friendly dog here.
+
+> e
+[ Staircase                                             Score: 13  Moves: 58 ]
+This is the top of a staircase, slanting down out of sight. A ray of light streams out of every single stair. There are doorways to the east, west, and south.
+   There is a large, friendly dog here.
+
+> d
+[ Staircase                                             Score: 13  Moves: 59 ]
+The staircase slants both up and down from here. A ray of light comes out every stair. There are doorways to the south, east, and west.
+   There is a large, friendly dog here.
+
+> d
+[ Staircase                                             Score: 13  Moves: 60 ]
+The staircase slants both up and down from here. You notice that a ray of light seems to come from every stair. There are also exits to the east, west, and south.
+   There is a large, friendly dog here.
+
+> d
+[ Staircase                                             Score: 13  Moves: 61 ]
+You are at the bottom of a staircase slanting up, up, up. From every stair comes a magical ray of light. In the east is a hallway. You can see a closed door behind the stairs, to the west.
+   There is a large, friendly dog here.
+
+> e
+[ Hallway                                               Score: 13  Moves: 62 ]
+This hallway is fairly short. You can see a staircase in the west. A diagonal passageway goes northwest and southeast at the other end.
+   There is a large, friendly dog here.
+
+> se
+[ Green Guest Room                                      Score: 13  Moves: 63 ]
+This appears to be a guest room, since it doesn't look lived-in at the moment. Everything here is some shade of green. The bed and dresser are mint green, the carpet is forest green, and the wallpaper has a pretty green vine pattern. The room is well lit by some unseen force.
+
+To the west is a long hallway, to the north is a bathroom, and there is another door in the northwest corner.
+   A canopy bed stands in the middle of the room.
+   The huge dresser could hold two normal wardrobes!
+   There is a large, friendly dog here.
+
+> w
+[ Hallway                                               Score: 13  Moves: 64 ]
+You are standing in the middle of a long east-west hallway. Odd spotlights follow you as you walk, seeming to watch every move. But you hope it is just another odd lighting technique. You know that at the west end is the locked door to your so-called bedroom. There are no doorways to the north or south, but you can see a green room through the open doorway at the east end.
+   This bar of soap is tiny and green.
+   There is a large, friendly dog here.
+   You see a thin girl here.
+
+> stay dog
+[ Hallway                                               Score: 13  Moves: 65 ]
+Someone leaves the room, muttering, "I better go clean something." "Bitsy, stay," you tell the dog firmly. He sits down obediently and stays there.
+
+> w
+[ Your Bedroom                                          Score: 12  Moves: 66 ]
+You actually pass through the locked door! You think you see the ring on your finger sparkle.
+
+The walls, floor and ceiling of your bedroom are bare stone, cracking apart in many places. It is dimly lit by an ever-burning torch mounted on the south wall.
+
+The only furniture here is a hard cot. Small though it is, it takes up virtually all of the space.
+
+The door to the hallway, locked securely, is in the east. The door to the bathroom is in the west.
+   You have spent many sleepless nights on the tiny, rock-hard cot.
+   A blazing torch fills the room with its spooky light.
+
+> w
+[ Your Bathroom                                         Score: 12  Moves: 67 ]
+You stand shivering in your cold, damp, smelly bathroom. This is no better than an outhouse. It is bare stone like your bedroom, but there is a vent in the ceiling. The walls here glow just brightly enough for you to distinguish colors.
+
+    Your bedroom is in the east.
+   The toilet has a stinking pit like one in an outhouse.
+   The sink squirts water in three directions whenever you turn it on.
+   The shower dribbles cold water whether on or off.
+
+> remove ring
+[ Your Bathroom                                         Score: 12  Moves: 68 ]
+You take off the ring.
+
+> drop apron
+[ Your Bathroom                                         Score: 12  Moves: 69 ]
+You drop the apron.
+
+> drop cap
+[ Your Bathroom                                         Score: 12  Moves: 70 ]
+You drop the cap.
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 71 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 72 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 73 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 74 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 75 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 76 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 77 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 78 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 79 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 80 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 81 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 82 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 83 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 84 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 85 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 86 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 87 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 88 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 89 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 90 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 91 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 92 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 93 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 94 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 95 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 96 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 97 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 98 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                         Score: 12  Moves: 99 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                        Score: 12  Moves: 100 ]
+You hear a car drive up and screech to a halt, somewhere near the house. It must be the wizard coming home in the limousine he's told you all about. Time passes...
+
+> wait
+[ Your Bathroom                                        Score: 12  Moves: 101 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                        Score: 12  Moves: 102 ]
+Time passes...
+
+> wait
+[ Your Bathroom                                        Score: 12  Moves: 103 ]
+"Argaharg," you hear faintly from the vent in the ceiling. It is the wizard's odd-sounding cough.
+
+You hear a door swinging open and two large feet stamping in. Time passes...
+
+> wait
+[ Your Bathroom                                        Score: 12  Moves: 104 ]
+Time passes...
+
+> wait
+[ Your Bedroom                                         Score: 12  Moves: 105 ]
+You hear your door open and see the wizard come into your bedroom. "Come here!" he snaps. You rush to his side. "I'm back from my breakfast. Just checking on you," he says, and leaves. Nothing falls out of his pocket this time.
+
+The walls, floor and ceiling of your bedroom are bare stone, cracking apart in many places. It is dimly lit by an ever-burning torch mounted on the south wall.
+
+The only furniture here is a hard cot. Small though it is, it takes up virtually all of the space.
+
+The door to the hallway, locked securely, is in the east. The door to the bathroom is in the west.
+   You have spent many sleepless nights on the tiny, rock-hard cot.
+   A blazing torch fills the room with its spooky light.
+
+> w
+[ Your Bathroom                                        Score: 12  Moves: 106 ]
+You stand shivering in your cold, damp, smelly bathroom. This is no better than an outhouse. It is bare stone like your bedroom, but there is a vent in the ceiling. The walls here glow just brightly enough for you to distinguish colors.
+
+    Your bedroom is in the east.
+   You can almost see your reflection in this shiny blue ring.
+   The toilet has a stinking pit like one in an outhouse.
+   The sink squirts water in three directions whenever you turn it on.
+   The shower dribbles cold water whether on or off.
+   There is a pink apron here.
+   There is a lacy pink cap here.
+
+> get all
+[ Your Bathroom                                        Score: 12  Moves: 107 ]
+You pick up the blue ring.
+You pick up the pink apron.
+You pick up the pink cap.
+
+> wear ring
+[ Your Bathroom                                        Score: 12  Moves: 108 ]
+You put on the ring.
+
+> wear apron
+[ Your Bathroom                                        Score: 12  Moves: 109 ]
+You put on the apron.
+
+> wear cap
+[ Your Bathroom                                        Score: 12  Moves: 110 ]
+You put on the cap.
+
+> e
+[ Your Bedroom                                         Score: 12  Moves: 111 ]
+The walls, floor and ceiling of your bedroom are bare stone, cracking apart in many places. It is dimly lit by an ever-burning torch mounted on the south wall.
+
+The only furniture here is a hard cot. Small though it is, it takes up virtually all of the space.
+
+The door to the hallway, locked securely, is in the east. The door to the bathroom is in the west.
+   You have spent many sleepless nights on the tiny, rock-hard cot.
+   A blazing torch fills the room with its spooky light.
+
+> e
+[ Hallway                                              Score: 13  Moves: 112 ]
+You actually pass through the locked door! You think you see the ring on your finger sparkle.
+
+You are standing in the middle of a long east-west hallway. Odd spotlights follow you as you walk, seeming to watch every move. But you hope it is just another odd lighting technique. You know that at the west end is the locked door to your so-called bedroom. There are no doorways to the north or south, but you can see a green room through the open doorway at the east end.
+   This bar of soap is tiny and green.
+   There is a large, friendly dog here.
+
+> come dog
+[ Hallway                                              Score: 13  Moves: 113 ]
+"Bitsy, come!" you cry loudly. This dog has magical powers! He appears by your side, but he definitely didn't run up. He just appeared!
+
+> e
+[ Green Guest Room                                     Score: 13  Moves: 114 ]
+This appears to be a guest room, since it doesn't look lived-in at the moment. Everything here is some shade of green. The bed and dresser are mint green, the carpet is forest green, and the wallpaper has a pretty green vine pattern. The room is well lit by some unseen force.
+
+To the west is a long hallway, to the north is a bathroom, and there is another door in the northwest corner.
+   A canopy bed stands in the middle of the room.
+   The huge dresser could hold two normal wardrobes!
+   There is a large, friendly dog here.
+
+> nw
+[ Hallway                                              Score: 13  Moves: 115 ]
+This hallway is fairly short. You can see a staircase in the west. A diagonal passageway goes northwest and southeast at the other end.
+   There is a large, friendly dog here.
+
+> w
+[ Hallway                                              Score: 13  Moves: 116 ]
+The wizard stalks into the room. You stop what you were about to do and stare at him.
+
+> w
+[ Staircase                                            Score: 13  Moves: 117 ]
+You are at the bottom of a staircase slanting up, up, up. From every stair comes a magical ray of light. In the east is a hallway. You can see a closed door behind the stairs, to the west.
+   There is a large, friendly dog here.
+
+> u
+[ Staircase                                            Score: 13  Moves: 118 ]
+The staircase slants both up and down from here. You notice that a ray of light seems to come from every stair. There are also exits to the east, west, and south.
+   There is a large, friendly dog here.
+
+> u
+[ Staircase                                            Score: 13  Moves: 119 ]
+The staircase slants both up and down from here. A ray of light comes out every stair. There are doorways to the south, east, and west.
+   There is a large, friendly dog here.
+
+> e
+[ Hallway                                              Score: 13  Moves: 120 ]
+This is a long, east-west hallway. There is a large door in the south with a combination lock. You assume it is a safe. Light dances up and down the hall like fireflies.
+   There seems to be a large safe in the south wall.
+   You just have to find out the combination.
+   There is a large, friendly dog here.
+
+> e
+[ Hallway                                              Score: 13  Moves: 121 ]
+The wizard stalks into the room. You stop what you were about to do and stare at him.
+
+> e
+[ Wizard's Bedroom                                     Score: 14  Moves: 122 ]
+This bedroom just has to be the wizard's, it is so grand. The lush carpet is deep purple. The walls look like real gold, but they couldn't be, and they work like mirrors. The ceiling is purple with golden constellations. The bed is gigantic, and it too is purple and gold. The room is definitely fit for a king, or an emperor, or someone more important than that. Even the light seems royal. It comes from a circle of sparkling points in midair, like an invisible chandelier. You may go west, south, or east from here.
+   Your eyes widen to take in the huge purple bed.
+   You notice a small silver key here.
+   There is a tiny bottle here.
+   There is a large, friendly dog here.
+
+> get key
+[ Wizard's Bedroom                                     Score: 14  Moves: 123 ]
+You pick up the silver key.
+
+> w
+[ Hallway                                              Score: 14  Moves: 124 ]
+This is a long, east-west hallway. There is a large door in the south with a combination lock. You assume it is a safe. Light dances up and down the hall like fireflies.
+   There seems to be a large safe in the south wall.
+   You just have to find out the combination.
+   There is a large, friendly dog here.
+   The evil wizard stands nearby.
+
+> w
+[ Staircase                                            Score: 14  Moves: 125 ]
+The staircase slants both up and down from here. A ray of light comes out every stair. There are doorways to the south, east, and west.
+   There is a large, friendly dog here.
+
+> u
+[ Staircase                                            Score: 14  Moves: 126 ]
+This is the top of a staircase, slanting down out of sight. A ray of light streams out of every single stair. There are doorways to the east, west, and south.
+   There is a large, friendly dog here.
+
+> w
+[ Hallway                                              Score: 14  Moves: 127 ]
+You are in a narrow, splintery hallway. A staircase is in the east, and you can see a pink room through the south doorway. The wizard has overdone the magical lighting here; it is much too bright.
+   There is a large, friendly dog here.
+
+> s
+[ Pink Servants' Room                                  Score: 17  Moves: 128 ]
+You are in a small pink bedroom. Two bunk beds stand by opposite walls, both sickly pink all over. Not only the walls, but the splintery floor and the ceiling, are painted the exact same color. A luminous pink haze hangs in the air, making everything else look much too pink. You assume the room belongs to servants, since it is not grand like the wizard's own rooms. There is a north doorway from here.
+   The diamond ring looks very expensive.
+   There could be a hundred rubies in this bracelet.
+   There is a little book here.
+   There are five dollars here.
+   An odd-looking box rests on the floor.
+   Two pink bunk beds fill up most of the floor space.
+   There is a small pink eraser here.
+   There is a large, friendly dog here.
+   A tall girl stands here.
+
+> unlock box with key
+[ Pink Servants' Room                                  Score: 17  Moves: 129 ]
+You unlock the box with the key.
+
+> open box
+[ Pink Servants' Room                                  Score: 17  Moves: 130 ]
+Someone leaves the room, muttering, "I better go clean something." You have opened the box. Inside, you see the following:
+   A birth certificate is here.
+
+> get certificate
+[ Pink Servants' Room                                  Score: 17  Moves: 131 ]
+You pick up the birth certificate.
+
+> get eraser
+[ Pink Servants' Room                                  Score: 17  Moves: 132 ]
+Out of the corner of your eye, you see someone come into the room. Out of the corner of your eye, you see someone come into the room. You pick up the pink eraser.
+
+> erase bar
+[ Pink Servants' Room                                  Score: 18  Moves: 133 ]
+Carefully, you rub the magic eraser over the black bar. It disappears, revealing the wizard's name!
+
+> read certificate
+[ Pink Servants' Room                                  Score: 18  Moves: 134 ]
+Someone leaves the room, muttering, "I better go clean something." Of course, you read the name first. It is Purplepieman! Now you know where you have always known his face from! You had a little Strawberry Shortcake doll by that name, and it looked just like him! In case you have forgotten, his birthday was about sixty years ago, on Halloween, and he has Eman disease.
+
+> drop certificate
+[ Pink Servants' Room                                  Score: 18  Moves: 135 ]
+Someone leaves the room, muttering, "I better go clean something." You drop the certificate.
+
+> drop eraser
+[ Pink Servants' Room                                  Score: 18  Moves: 136 ]
+You drop the eraser.
+
+> get diamond ring
+[ Pink Servants' Room                                  Score: 18  Moves: 137 ]
+You pick up the diamond ring.
+
+> get bracelet
+[ Pink Servants' Room                                  Score: 18  Moves: 138 ]
+You pick up the ruby bracelet.
+
+> get book
+[ Pink Servants' Room                                  Score: 18  Moves: 139 ]
+Out of the corner of your eye, you see someone come into the room. Out of the corner of your eye, you see someone come into the room. Someone leaves the room, muttering, "I better go clean something." You pick up the little book.
+
+> get dollars
+[ Pink Servants' Room                                  Score: 18  Moves: 140 ]
+You pick up the five dollars.
+
+> n
+[ Hallway                                              Score: 18  Moves: 141 ]
+You are in a narrow, splintery hallway. A staircase is in the east, and you can see a pink room through the south doorway. The wizard has overdone the magical lighting here; it is much too bright.
+   There is a large, friendly dog here.
+
+> e
+[ Staircase                                            Score: 18  Moves: 142 ]
+This is the top of a staircase, slanting down out of sight. A ray of light streams out of every single stair. There are doorways to the east, west, and south.
+   There is a large, friendly dog here.
+
+> d
+[ Staircase                                            Score: 18  Moves: 143 ]
+The staircase slants both up and down from here. A ray of light comes out every stair. There are doorways to the south, east, and west.
+   There is a large, friendly dog here.
+
+> d
+[ Staircase                                            Score: 18  Moves: 144 ]
+The wizard stalks into the room. You stop what you were about to do and stare at him.
+
+> nameipelprup
+[ Staircase                                            Score: 19  Moves: 145 ]
+    You yell "Nameipelprup!"
+    It works! The wizard starts jumping all around the room, crying out in pain. You keep well out of his way, and after a short while he disappears in a beautiful burst of colors. Everything is silent for a long moment. Then you hear the pattering of feet all around the house. All eight of the wizard's servants gather around you, hugging you, clapping you on the back, congratulating you, just basically celebrating. Someone breaks out in song, and all the rest of you join in. "Ding-dong, the wizard's dead..." you sing joyously. The Munchkins themselves couldn't have done a better job. After much more celebrating, everybody goes back where they came from to do whatever they were doing before. Obviously they enjoy doing housework, though they hated the wizard. You find it hard to believe.
+
+> d
+[ Staircase                                            Score: 19  Moves: 146 ]
+The staircase slants both up and down from here. You notice that a ray of light seems to come from every stair. There are also exits to the east, west, and south.
+   There is a large, friendly dog here.
+
+> w
+[ Entry Room                                           Score: 19  Moves: 147 ]
+This room has a doorknob on the west wall. This is puzzling, since there is definitely no door. You decide that it must be an entry room anyway, and there must be some magical way through. Rainbows of light flood the room from an unseen source.
+
+    There are two east exits from here. Call them northeast and southeast.
+   Something resembling a brass doorknob is mounted on the wall.
+   There is an orange doormat here.
+   A pretty flower grows happily in its pot.
+   There is a large, friendly dog here.
+
+> argaharg
+[ Wizard's front yard                                  Score: 20  Moves: 148 ]
+"Argaharg!" you say. Suddenly that doorknob that has been puzzling you is really on a door! You immediately pull the door open and go outside. Now you are in the front yard! The door swings shut behind you, and you see that the outside doorknob isn't on a door either.
+
+You stand in the wizard's front yard and examine your surroundings. His house is way out in the country, surrounded by trees. It is very large, painted purple, and has absolutely no windows. It has an orange mailbox. The front door, in the east, is shut, and therefore its place is marked only by the doorknob. A very large garden is in the north, the driveway is in the south, and a dirt road is in the west.
+   The orange mailbox clashes violently with the purple paint of the house.
+   There is a large, friendly dog here.
+
+> open mailbox
+[ Wizard's front yard                                  Score: 20  Moves: 149 ]
+You have opened the mailbox.
+Inside, you see the following:
+   A white paper envelope is here.
+
+> get envelope
+[ Wizard's front yard                                  Score: 20  Moves: 150 ]
+You pick up the paper envelope.
+
+> open envelope
+[ Wizard's front yard                                  Score: 20  Moves: 151 ]
+You have opened the envelope.
+Inside, you see the following:
+   paper letter
+
+> get letter
+[ Wizard's front yard                                  Score: 20  Moves: 152 ]
+You pick up the paper letter.
+
+> make airplane
+[ Wizard's front yard                                  Score: 21  Moves: 153 ]
+You read about how to make a little airplane that has all kinds of controls in it. You think at first that the directions are very easy to follow. But you make more and more folds and don't seem to be getting anywhere. You start to worry that you made a mistake in the beginning. But then you open it up and are amazed to see a perfect little airplane that you didn't even know was there!
+
+> stay dog
+[ Wizard's front yard                                  Score: 21  Moves: 154 ]
+"Bitsy, stay," you tell the dog firmly. He sits down obediently and stays there.
+
+> n
+[ Wizard's Garden                                      Score: 20  Moves: 155 ]
+It is early summer, and the vegetables in the wizard's garden are just babies, not ready for eating. You see carrots, onions, lettuce, and many other things that are harder to identify. The garden stretches all the way along one side of the house, so you can go southwest to get to the front yard and southeast for the back yard. A dense forest surrounds the north and east sides of the garden. A dirt road runs by the west side.
+
+> look
+[ Wizard's Garden                                      Score: 21  Moves: 156 ]
+There is a large white rabbit grazing on the carrots. It is wearing a golden collar that seems to be choking it.
+
+It is early summer, and the vegetables in the wizard's garden are just babies, not ready for eating. You see carrots, onions, lettuce, and many other things that are harder to identify. The garden stretches all the way along one side of the house, so you can go southwest to get to the front yard and southeast for the back yard. A dense forest surrounds the north and east sides of the garden. A dirt road runs by the west side.
+   There is a gold collar here.
+   A large white rabbit is here.
+
+> get collar
+[ Wizard's Garden                                      Score: 22  Moves: 157 ]
+There is a large white rabbit grazing on the carrots. You find a latch in the collar and remove it. You add it to your load. The rabbit is wearing another collar that was underneath the first one, but it is only cloth. The rabbit seems much happier now.
+
+> se
+[ Wizard's Back Yard                                   Score: 23  Moves: 158 ]
+The wizard's back yard is beautiful. His huge garden is in the north. If you go south, you will be behind his garage. A dense forest is east of here. There is a doorknob on the side of the house.
+   The wizard has a nice big swimming pool.
+
+> enter pool
+[ Wizard's Pool                                        Score: 23  Moves: 159 ]
+You are taking a refreshing swim in the wizard's pool. Of course, you are still wearing your normal clothes and are holding an odd assortment of things. You must be a funny sight!
+   You suddenly notice an inflatable raft here.
+
+> deflate raft
+[ Wizard's Pool                                        Score: 25  Moves: 160 ]
+    You take out the little stopper and squeeze all the air out.
+
+> get raft
+[ Wizard's Pool                                        Score: 25  Moves: 161 ]
+You pick up the deflated raft.
+
+> exit
+[ Wizard's Back Yard                                   Score: 25  Moves: 162 ]
+The wizard's back yard is beautiful. His huge garden is in the north. If you go south, you will be behind his garage. A dense forest is east of here. There is a doorknob on the side of the house.
+   The wizard has a nice big swimming pool.
+
+> s
+[ Behind the Wizard's Garage                           Score: 25  Moves: 163 ]
+You are directly behind the wizard's garage. There is a doorless doorknob on its side. The back yard is in the north, and a forest surrounds the south and east sides of the area.
+
+> argaharg
+[ Wizard's Garage                                      Score: 25  Moves: 164 ]
+The door swings open by itself when you say "Argaharg." You step into the garage, and the door shuts itself after you.
+
+The wizard's garage is very long and narrow, just right for a limousine. The walls, floor, and ceiling are spotless white. Magical light whirls around the room, making you a little dizzy. The garage door is in the west, and a doorknob like the ones in the house is in the east.
+   There is a small white button on the wall.
+   There is a long, blue limousine parked here.
+
+> enter limousine
+[ Wizard's Limousine                                   Score: 26  Moves: 165 ]
+You are in the wizard's giant limousine. There is a large TV screen in here, but it can't be used unless the car is running. Five rows of seats, you count! All those seats are covered with a soft, fuzzy, blue material. The inside is just as clean as the outside was.
+   Someone has left a gold coin here.
+
+> get coin
+[ Wizard's Limousine                                   Score: 26  Moves: 166 ]
+You pick up the gold coin.
+
+> exit
+[ Wizard's Garage                                      Score: 26  Moves: 167 ]
+The wizard's garage is very long and narrow, just right for a limousine. The walls, floor, and ceiling are spotless white. Magical light whirls around the room, making you a little dizzy. The garage door is in the west, and a doorknob like the ones in the house is in the east.
+   There is a small white button on the wall.
+   There is a long, blue limousine parked here.
+
+> push button
+[ Wizard's Garage                                      Score: 26  Moves: 168 ]
+You reach out to press the little button, preparing yourself for an explosion. Then you hear a loud rumbling sound. What, have you caused an earthquake? No, you have opened the garage door. Hey, what else would a button be doing on the garage wall?
+
+> w
+[ Wizard's Driveway                                    Score: 26  Moves: 169 ]
+The wizard's driveway is long. It leads east to the garage and west to a dirt road. North of here is the front yard, and south is a forest.
+   There is a basketball net above the garage door.
+
+> throw airplane
+[ Wizard's Driveway                                    Score: 27  Moves: 170 ]
+You throw the paper airplane. It soars up in the air and comes down through the basketball net! You were not even trying to make a basket! Suddenly, the airplane starts to grow. Within seconds, it is about as big as the bed in your prison!
+
+> drop all
+[ Wizard's Driveway                                    Score: 27  Moves: 171 ]
+You drop the ring.
+You drop the bracelet.
+You drop the book.
+You drop the dollars.
+You drop the key.
+You drop the envelope.
+You drop the collar.
+You drop the raft.
+You drop the coin.
+
+> get airplane
+[ Wizard's Driveway                                    Score: 27  Moves: 172 ]
+You pick up the paper airplane.
+
+> come dog
+[ Wizard's Driveway                                    Score: 28  Moves: 173 ]
+"Bitsy, come!" you cry loudly. This dog has magical powers! He appears by your side, but he definitely didn't run up. He just appeared!
+
+> put airplane on dog
+[ Wizard's Driveway                                    Score: 29  Moves: 174 ]
+You put the giant plane on top of the dog's back. It balances nicely- it has a fold in it that the dog's back fits right into. The dog doesn't seem to mind- the plane is just bulky, not very heavy.
+
+> get all
+[ Wizard's Driveway                                    Score: 29  Moves: 175 ]
+You pick up the diamond ring.
+You pick up the ruby bracelet. You pick up the little book. You pick up the five dollars. You pick up the silver key. You pick up the paper envelope. You pick up the gold collar. You're carrying too much to also carry the airplane. You pick up the deflated raft. You pick up the gold coin.
+
+> w
+[ Dirt Road                                            Score: 29  Moves: 176 ]
+    The dog follows behind you, the plane still balanced on his back.
+
+You are in the middle of a dirt road. It seems to go on forever to the south, but you think you see a dead end in the north. The wizard's driveway comes into the road from the east. A huge forest runs along the west side.
+   There is a large, friendly dog here.
+
+> s
+[ Dirt Road                                            Score: 29  Moves: 177 ]
+    The dog follows behind you, the plane still balanced on his back.
+
+You are on a dirt road. Funny, you don't see the wizard's house anywhere! The road goes as far as the eye can see to both the north and the south. There is nothing but forest on either side.
+   There is a large, friendly dog here.
+
+> drop all
+[ Dirt Road                                            Score: 29  Moves: 178 ]
+You drop the ring.
+You drop the bracelet.
+You drop the book.
+You drop the dollars.
+You drop the key.
+You drop the envelope.
+You drop the collar.
+You drop the raft.
+You drop the coin.
+
+> get airplane
+[ Dirt Road                                            Score: 29  Moves: 179 ]
+    You take the plane off of the dog's back.
+
+> drop airplane
+[ Dirt Road                                            Score: 29  Moves: 180 ]
+You drop the airplane.
+
+> get all
+[ Dirt Road                                            Score: 29  Moves: 181 ]
+You pick up the diamond ring.
+You pick up the ruby bracelet. You pick up the little book. You pick up the five dollars. You pick up the silver key. You pick up the paper envelope. You pick up the gold collar. You're carrying too much to also carry the airplane. You pick up the deflated raft. You pick up the gold coin.
+
+> enter airplane
+[ Dirt Road                                            Score: 29  Moves: 182 ]
+    You step into the airplane and sit down. It is quite comfortable.
+
+> push button
+[ Flying                                               Score: 30  Moves: 183 ]
+You press the button. The airplane's engine rumbles much like the way a car's would. It has an engine!?
+
+You look at all the different buttons and controls. They are very plainly labeled, so you can easily figure out what does what. You make the plane roll forward, using the dirt road as a runway. When you think you have built up enough speed, you make it soar up into the air. How easy! How fun!
+
+You are flying in the air above the wizard's mansion. What's this? You see another building off in the west.
+   There is a large, friendly dog here.
+
+> w
+[ Flying                                               Score: 30  Moves: 184 ]
+    You steer the plane W.
+
+You are flying in the air above a small building. You can see the wizard's mansion off in the east.
+   There is a large, friendly dog here.
+
+> d
+[ Dirt Road                                            Score: 31  Moves: 185 ]
+    You steer the plane D.
+    You make a perfect landing on a nearby road. The engine is still running, so you press the button to turn it off.
+
+You are in a north-south dirt road. A small store is in the east. A huge forest is all along the west side.
+   There is a large sign on the store.
+   There is a large, friendly dog here.
+
+> disembark airplane
+[ Dirt Road                                            Score: 31  Moves: 186 ]
+    You step out of the airplane.
+
+> drop all
+[ Dirt Road                                            Score: 31  Moves: 187 ]
+You drop the ring.
+You drop the bracelet.
+You drop the book.
+You drop the dollars.
+You drop the key.
+You drop the envelope.
+You drop the collar.
+You drop the raft.
+You drop the coin.
+
+> get airplane
+[ Dirt Road                                            Score: 31  Moves: 188 ]
+You pick up the paper airplane.
+
+> put airplane on dog
+[ Dirt Road                                            Score: 31  Moves: 189 ]
+You put the giant plane on top of the dog's back. It balances nicely- it has a fold in it that the dog's back fits right into. The dog doesn't seem to mind- the plane is just bulky, not very heavy.
+
+> get all
+[ Dirt Road                                            Score: 31  Moves: 190 ]
+You pick up the diamond ring.
+You pick up the ruby bracelet. You pick up the little book. You pick up the five dollars. You pick up the silver key. You pick up the paper envelope. You pick up the gold collar. You're carrying too much to also carry the airplane. You pick up the deflated raft. You pick up the gold coin.
+
+> n
+[ Dirt Road                                            Score: 31  Moves: 191 ]
+    The dog follows behind you, the plane still balanced on his back.
+
+This is a long, north-south road. You only see forest on both sides, which ever way you look. There are no buildings anywhere!
+   There is a large, friendly dog here.
+
+> drop all
+[ Dirt Road                                            Score: 31  Moves: 192 ]
+You drop the ring.
+You drop the bracelet.
+You drop the book.
+You drop the dollars.
+You drop the key.
+You drop the envelope.
+You drop the collar.
+You drop the raft.
+You drop the coin.
+
+> get airplane
+[ Dirt Road                                            Score: 31  Moves: 193 ]
+    You take the plane off of the dog's back.
+
+> drop airplane
+[ Dirt Road                                            Score: 31  Moves: 194 ]
+You drop the airplane.
+
+> get all
+[ Dirt Road                                            Score: 31  Moves: 195 ]
+You pick up the diamond ring.
+You pick up the ruby bracelet. You pick up the little book. You pick up the five dollars. You pick up the silver key. You pick up the paper envelope. You pick up the gold collar. You're carrying too much to also carry the airplane. You pick up the deflated raft. You pick up the gold coin.
+
+> enter airplane
+[ Dirt Road                                            Score: 31  Moves: 196 ]
+    You step into the airplane and sit down. It is quite comfortable.
+
+> push button
+[ Flying                                               Score: 31  Moves: 197 ]
+You press the on/off button. The airplane's engine rumbles and turns on. You use all the right controls, and take off perfectly. Wow, this is fun!
+
+You are flying in the air above a small building. You can see the wizard's mansion off in the east.
+   There is a large, friendly dog here.
+
+> s
+[ Flying                                               Score: 31  Moves: 198 ]
+    You steer the plane S.
+
+You fly through the air, watching the beautiful scenery below. You can see a small building in the north.
+   There is a large, friendly dog here.
+
+> s
+[ Flying                                               Score: 31  Moves: 199 ]
+    You steer the plane S.
+
+    You soar through the air, watching the landscape drift by far below.
+   There is a large, friendly dog here.
+
+> sw
+[ Flying                                               Score: 31  Moves: 200 ]
+    You steer the plane SW.
+
+    You soar through the air, watching the landscape drift by far below.
+   There is a large, friendly dog here.
+
+> s
+[ Flying                                               Score: 31  Moves: 201 ]
+    You steer the plane S.
+
+    You soar through the air, watching the landscape drift by far below.
+   There is a large, friendly dog here.
+
+> e
+[ Flying                                               Score: 31  Moves: 202 ]
+    You steer the plane E.
+
+You fly through the air, staring at the beautiful forest below. You think you see your house off in the southeast!
+   There is a large, friendly dog here.
+
+> se
+[ Flying                                               Score: 31  Moves: 203 ]
+    You steer the plane SE.
+
+You are flying above your house. It is much smaller than the wizard's, but there's no place like home! It, like the wizard's, is surrounded by the Great Forest of Fargo.
+   There is a large, friendly dog here.
+
+> d
+[ Dirt Road                                            Score: 32  Moves: 204 ]
+    You steer the plane D.
+    You make a perfect landing on a nearby road. The engine is still running, so you press the button to turn it off.
+
+You are in the middle of a dirt road, going north and south. Your house is in the west. All along the east side of the road you see nothing but the Great Forest of Fargo.
+   You see your house in the west!
+   There is a large, friendly dog here.
+
+> disembark airplane
+[ Dirt Road                                            Score: 32  Moves: 205 ]
+    You step out of the airplane.
+
+> w
+[ At Home                                              Score: 33  Moves: 205 ]
+You find the door open and step inside your house. Everything is as you remembered it. You run to the kitchen. Why, your presents for your eleventh birthday are still on the table! Only there are twice as many as before. Your parents must have gotten presents for your twelfth birthday as well. But why are you thinking about such unimportant things?
+
+You call your parents. "Mom? Dad?" you cry joyfully. They come running up through the other doorway to hug you. "You came home!" your mother says, a mixture of joy and surprise in her voice. She hugs you again, nearly lifting you off your feet. Then she breaks into tears of joy. "And just in time for your birthday!" exclaims your father, hugging you from the other side. "We got you presents, even though we didn't really think you'd come home. We knew it would be useless to search for you." "But why did you think it would be useless?" you ask, after they both have let go of you and settled down a little. "Well," begins your mother, "we didn't at first. But about a week after that man kidnaped you, we met a lady who convinced us it was really useless." Your father continues. "We were putting up signs around the neighborhood with your picture and a description of the man who took you away. Then the lady walked up and looked at the nearest sign. She had purple eyes, just like the man who kidnaped you." "I can still remember every word she said," announces your mother. "She said, 'He has purple eyes, does he. He'd have to be a magical person, then.' Her own purple eyes gave us a mysterious look, and then she was gone." "She disappeared," explains your father. "So of course she was a magical person herself." "I guess so," you say. "And all magical people live in protected places that you can't get to unless you have something magical to help you." "Exactly," your mother says. "But no more delay, I'm sure you're dying to open your presents." "The presents can wait!" you cry. "I'm going to tell you all that happened to me!" "Why not tell it while you open you presents," suggests your father. You settle down to open your double load of presents and tell your parents all about your adventures.
+
+Nearly an hour later, you are finished telling your story and you have opened every one of your presents. Wrapping paper is still scattered about the room, and you and your parents are sitting around the table with contented smiles on your faces. Your mother suddenly speaks up.
+
+"But what about all those servants?" she asks. "They're kind of weird," you say. "They love it there, and they actually like housework." "That's not what I mean," she says. "Won't they starve in there? They can't get out, and they've got nobody to bring them food." "You're right!" you say, distressed. "I was so worried about myself that I didn't think about them!" "Could we go back on the plane and rescue them?" your father asks you. "We could try!" you say. "I still know the route." So you go out right away and set to work bringing the servants back. The three of you take turns driving the plane, and you rescue one servant at a time. You would take more, but only two people fit in the plane. The servants all tell you their phone numbers, and your parents call up their parents and tell them of the situation. They tell them to fly in to the Fargo airport and pick up their kids. The next few days are full of joyous family reunions and sorrowful goodbyes. When at last all of the servants have been claimed, you sit down and think about all the strange things that happened to you lately. You wonder why the wizard kidnaped you, and why he didn't make you work for him like he did the other kids. He must have had some wizardly reason for doing all the things he did, but you never do find out what his reason was.
+
+   There is a large, friendly dog here.
+
+***** You have won! *****
+
+Your score is 33 (out of 33 possible).
+You have visited 44 locations (out of 63 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

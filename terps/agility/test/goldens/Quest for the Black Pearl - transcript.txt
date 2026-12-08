@@ -1050,7 +1050,7 @@ dominated by a large altar overlaid with mother-of-pearl.
 [ Inside Temple                                       Score: 215  Moves: 144 ]
 Without warning, the ground underneath your feet jerks violently, and a
 rumbling sound can be heard in the distance.
-   A sharp, nasty-looking knife lies here. (Inside mother-of-pearl altar)
+   A sharp, nasty-looking knife lies here.
 
 > get knife
 [ Inside Temple                                       Score: 215  Moves: 145 ]
@@ -1084,7 +1084,7 @@ You are standing in the entrance to a strange room.  There is a visible seam bet
 [ Entrance to Strange Room                            Score: 250  Moves: 151 ]
 Without warning, the ground underneath your feet jerks violently, and a
 rumbling sound can be heard in the distance.
-   creamy sunscreen
+   There is some creamy sunscreen here.
 
 > wear sunscreen
 [ Entrance to Strange Room                            Score: 250  Moves: 152 ]

@@ -1055,6 +1055,11 @@ static int checkgram(int vb,int dobj,word prep, int iobj, rbool redir_flag)
   /* Now verify prepositons. If PURE_GRAMMAR is set, we don't
      check prepositions unless the verb actually accepts at least one.
      (this reflects the behavior of the original AGT interpreters). */
+  /* The classic runtimes' Push looks at neither the preposition nor its
+     object (AGT 1.7 SPECIALS.PA4), so PUSH BEHIND TREE is PUSH TREE:
+     Two Ways' own solution opens its hidden path with LOOK BEHIND TREE,
+     LOOK being a room synonym of PUSH there. */
+  if (prep>0 && vb==36 && aver<=AGTCLASS && PURE_GRAMMAR) prep=0;
   if (prep>0 && !(redir_flag && syntbl[preplist[vb]]==0)) 
       {
 	for(i=preplist[vb];syntbl[i]!=0 && syntbl[i]!=prep;i++);
@@ -1133,6 +1138,41 @@ static rbool verify_scope(int vb,parse_rec *nounrec,
       return 0;
     }
   }
+  return 1;
+}
+
+
+/* AGT 1.7 run.pas, Check_If_Here (animate.pa4): once the game's own
+   commands have declined the turn, and before any built-in verb or the
+   refusal of an unknown one, the classic runtimes turn away a noun or
+   object that is not in the room, carried or worn.  RUN.EXE 1.35 says
+   this for EXAMINE, GET, PUT x IN y, ASK and the game's own verbs
+   alike.  DOOR is let through, as are words that name no noun. */
+static rbool classic_absent(parse_rec *rec)
+{
+  int obj=rec->obj;
+  char buff[200];
+  const char *name;
+
+  if (obj<=0 || !(tnoun(obj) || tcreat(obj)) || visible(obj)) return 0;
+  name=dict[it_name(obj)];
+  if (strcasecmp(name,"door")==0 || strcasecmp(name,"doors")==0) return 0;
+  if (aver==AGTCOS) {
+    /* The Cosmoserve and Shades of Gray runtimes word it their own way */
+    writeln("Not sure what you're referring to...");
+    return 1;
+  }
+  snprintf(buff,sizeof(buff),"What %s?  There %s no %s here.",name,
+	   (tnoun(obj) && it_plur(obj)) ? "are" : "is",name);
+  writeln(buff);
+  return 1;
+}
+
+static rbool classic_check_if_here(parse_rec *nounrec, parse_rec *objrec)
+{
+  if (aver>AGTCLASS || (aver>=AGT18 && aver<=AGT18MAX)) return 1;
+  if (classic_absent(nounrec)) return 0;
+  if (classic_absent(objrec)) return 0;
   return 1;
 }
 
@@ -1241,6 +1281,7 @@ void exec_verb(void)
     /* LOOK: Doesn't matter if turn is done. */
     v_look();
   else if (!turndone) {  
+    if (!classic_check_if_here(dobj_rec,iobj_rec)) return;
     /* Execute normal verbs: check grammer and then call */
     if (!objswap) 
       {if (checkgram(vb,dobj,prep,iobj,redir_flag)==-1) return;}
@@ -1393,6 +1434,8 @@ void exec_verb(void)
 	    /* AGT 1.7 execute.pa4: a verb with no built-in action asks
 	       for a noun, or refuses one */
 	    if (dobj==0) writeln("You need to specify a noun!");
+	    else if (aver==AGTCOS && ver==4) /* Shades of Gray's runtime */
+	      writeln("Better try something else...");
 	    else writeln("Sorry, you can't do that....");
 	  } else sysmsg(185,"Don't know how to $verb$ here...");
 	  return;

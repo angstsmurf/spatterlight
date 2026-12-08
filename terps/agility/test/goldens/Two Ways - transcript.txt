@@ -1,0 +1,998 @@
+
+Loading game...
+
+                                ------------             
+                               >  TWO WAYS  <            
+                                ------------             
+
+                   COPYRIGHT (C) 1990 BY GRANT E. METCALF
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                                  ------------
+                                  < TWO WAYS >
+                                  ------------
+
+TWO WAYS is a Christian text adventure -- a twentieth-century, sometimes just a little mixed up "Tale of Two Cities".  You, the weary traveler, can choose between a quick and easy path to the city of Eirene or take the path which leads through Apoleia, a city fraught with untold hidden dangers which can strike without warning.
+
+     In this day of R&X rated everything, I offer this unabashedly evangelistic
+text adventure for your consideration and enjoyment.  Of course, there are
+numerous Biblical quotations and personal biases, however, I think you will
+find them presented in an entertaining fashion by the time you have discovered
+all the traps, solved the puzzles, acquired all the points and finished the
+adventure.  Besides which, if the "religious" stuff gets a little thick you can
+always skip ahead or even quit--well, almost always.  Which reminds me, be sure
+and check out the helpful hints which, if not always helpful at all times,
+should at least provide some insight into this man's too often twisted sense of
+humor.
+                                      --Grant E. Metcalf
+You are a weary night time traveler who has been sent out by your master into
+the world to look for valuable treasure.  The darkness seems to press down
+heavily on your shoulders as you pick your way along an obscure desert trail
+toward the eastern horizon.  The sounds and shadows of the passing night have
+served well to frighten you many times.  Scratched, bruised and scared half out
+of your wits, after innumerable collisions and falls in the dark, you wonder
+what thing of so great importance could exist, causing you to embark on such
+a journey as this.
+
+Miserable traveler that you are, once again, you stumble over some unseen object hidden by the darkness.  Somehow, life just doesn't seem fair.  If there was a God, if you could just find Him, then you would lodge your complaint and demand an answer.
+
+[Press any key...]
+t
+
+[ DESERT TRAIL                                            Score: 0  Moves: 0 ]
+You are sprawled near the end of a long, dusty, desert trail that winds its
+way invisibly across the darkened landscape  behind you. Hoping that your long
+trek through the night will soon end, and more than willing to forget it, you
+gather yourself and prepare to forge ahead.
+   There is an unseen object here.
+
+> touch object
+[ DESERT TRAIL                                            Score: 6  Moves: 1 ]
+After groping about in the dark for a bit, you manage to find a discarded sword and scabbard.
+
+You are squatting near the end of a long, dusty, desert trail that winds its
+way invisibly westward across the darkened landscape  behind you. Convinced
+that your long trek through the night will soon be over, and already beginning
+to push its memories toward the recesses of your mind, you prepare to forge
+ahead.  Your eager senses tell you that the day-spring is swelling just below
+the horizon.
+   There is a discarded sword here.
+      TRUTH and LIGHT reside (in the sword)
+
+> get sword
+[ DESERT TRAIL                                            Score: 6  Moves: 2 ]
+You pick up the discarded sword.
+
+> e
+[ DESERT TRAIL                                            Score: 6  Moves: 3 ]
+You move steadily along the trail beneath an ever expanding vault of azure sky. Comforted by the sword you carry, you determine to always keep it nearby.
+
+> e
+[ BEND IN TRAIL                                           Score: 6  Moves: 4 ]
+With the landscape awash in the light of another dawn, you see a massive
+boulder blocking the trail and preventing any further progress directly toward
+the east.  There is a tree with bushy branches next to it on your right.  The
+trail now bends toward the northeast, where it quickly broadens into a well
+traveled way.  You look around, seeking for some indication as to what could
+lie ahead.
+   There is a massive boulder here.
+   A bushy tree stands beside it.
+
+> push tree
+[ NARROW PATH                                            Score: 12  Moves: 5 ]
+Pushing the foliage aside you see angling off to the right a narrow path which had been hidden by the tree.  You decide quickly to follow it.
+
+As you walk along the path, it is obvious that not much traffic comes this way.
+Rounding an outcropping of rock, suddenly, you come face-to-face with a man
+dressed in the garb of an old Roman citizen.
+   You see a scroll.
+   There is an old Roman here with some good news for you.
+
+> s
+[ NARROW PATH                                             Score: 7  Moves: 6 ]
+You stroll along the path toward your destination in a somewhat reflective
+mood.  Ahead you see another traveler coming along the path.  Her smile is
+sincere and she moves with an air of confidence and purpose.
+   There is a woman on the path.
+
+> e
+[ OUTSIDE NARROW GATE                                     Score: 8  Moves: 7 ]
+This lady's unbridled loquacity is incredible. After going on at some length, she finally pauses imperceptibly and says, "You know, I really must be going! Thanks for the wonderful dialogue!"  With that she turns and hurries away.
+
+Stepping back on the path, you draw your sleeve across your brow and wonder....
+
+What Now?
+
+You are standing outside the narrow gate in the wall to the city of Eirene. There's a  sound of rustling  leaves emanating from the shrubs that line the path.  To one side stands a gatekeeper.  Written on the gate are these words:
+
+       I AM
+     THE WAY
+     THE TRUTH
+     THE LIFE
+     THE DOOR
+
+   A gatekeeper is standing watch.
+   The demon of doubt is lurking in the bushes.
+
+> kill demon with sword
+[ OUTSIDE NARROW GATE                                     Score: 8  Moves: 8 ]
+You kill the demon; it vanishes in a cloud of red smoke.
+
+> get sword
+[ OUTSIDE NARROW GATE                                     Score: 8  Moves: 9 ]
+You pick up the discarded sword.
+
+> w
+[ NARROW PATH                                            Score: 8  Moves: 10 ]
+You stroll along the path toward your destination in a somewhat reflective
+mood.  Ahead you see another traveler coming along the path.  Her smile is
+sincere and she moves with an air of confidence and purpose.
+   There is a woman on the path.
+
+> n
+[ NARROW PATH                                           Score: 13  Moves: 11 ]
+As you walk along the path, it is obvious that not much traffic comes this way.
+Rounding an outcropping of rock, suddenly, you come face-to-face with a man
+dressed in the garb of an old Roman citizen.
+   You see a scroll.
+   There is an old Roman here with some good news for you.
+
+> get scroll
+[ NARROW PATH                                           Score: 13  Moves: 12 ]
+You pick up the small scroll.
+
+> unroll scroll
+[ NARROW PATH                                           Score: 18  Moves: 13 ]
+You have opened the scroll.
+Inside, you see the following:
+   good news
+
+> nw
+[ BEND IN TRAIL                                         Score: 18  Moves: 14 ]
+With the landscape awash in the light of another dawn, you see a massive
+boulder blocking the trail and preventing any further progress directly toward
+the east.  There is a tree with bushy branches next to it on your right.  The
+trail now bends toward the northeast, where it quickly broadens into a well
+traveled way.  You look around, seeking for some indication as to what could
+lie ahead.
+   There is a massive boulder here.
+   A bushy tree stands beside it.
+
+> ne
+[ BROAD PATH                                            Score: 18  Moves: 15 ]
+Thinking about the pleasant tree, you hurry along the broad way hoping to
+learn somewhat more about your destination.  Other travelers are also walking
+along the way.  Moving through the fringe of the crowd, you can see the wall of
+a city having a wide gate opening up before you.  Above the gate is written
+"APOLEIA" and across the way is a young man extolling the virtues of the city.
+   You are nearing a cosmopolitan city.
+   There is a handsome young man calling out here.
+
+> n
+[ OUTSIDE WIDE GATE                                     Score: 19  Moves: 16 ]
+Trailing along behind the crowd as it compresses inward through the gate you
+see the word APOLEIA inscribed above the opening.  To one side stands a wizened
+old man greeting those who pass by.
+   You are about to enter a megalopolis.
+   There is a wizened old man standing near the gate.
+
+> n
+[ CENTRAL PLAZA                                         Score: 19  Moves: 17 ]
+You are standing in the central plaza of Apoleia.  Turning on your heels you gape in awe at your surroundings.  No matter which direction you turn something appears to grab your attention.
+
+                              PRIDE'S PEAK 'U'
+                                        ^
+                            DESIREE'S PLACE 'N'
+                     'NW' TREADMILL WAY\|/WELL HOUSE 'NE'
+                'W' GOTROX BANK & TRUST-O-NEW AGE TEMPLE 'E'
+                      'SW' TRASCH MEDIA/|\HALLS OF IVY 'SE'
+                                  LIBRARY 'S'
+                                        v
+                              DEEP SHADOWS 'D'
+
+> s
+[ LIBRARY                                               Score: 19  Moves: 18 ]
+A quiet hush envelops you as you approach the desk in the library.  Collected
+here are copies of most of the literature known to man.  To the north, east and
+west are exits which lead elsewhere in the city.  Ahead of you are stacked row
+upon row of countless tomes. Tucked away in the right hand corner is a display
+case.  The librarian has deserted her post for the moment to locate a book.
+   You notice a small case.
+
+> get case
+[ LIBRARY                                               Score: 19  Moves: 19 ]
+You pick up the leather case.
+
+> open case
+[ LIBRARY                                               Score: 19  Moves: 20 ]
+You have opened the case.
+Inside, you see the following:
+   brass key
+   steel key
+
+> sw
+[ DISPLAY CASE                                          Score: 19  Moves: 21 ]
+You find yourself standing before the glass display case.  Scotch-taped to its
+surface is a large hand-lettered sign.  Casting a furtive glance about the
+room, you quickly decide on your next move.
+   You see a sign.
+   There is a display case in the corner.
+
+> unlock glass case with brass key
+[ DISPLAY CASE                                          Score: 19  Moves: 22 ]
+You unlock the case with the key.
+
+> open glass case
+[ DISPLAY CASE                                          Score: 19  Moves: 23 ]
+You have opened the case.
+Inside, you see the following:
+   Ah!  There is a dusty shelf
+
+> enter glass case
+[ INSIDE DISPLAY CASE                                   Score: 26  Moves: 24 ]
+The popping sounds emanating from your knees  as you squat before the forbidden prize reverberate in your ears like firecrackers on the 4th of July.
+
+Having pushed the glass panel aside you thrust your head and shoulders inside
+the display case in order to better examine its contents.
+   You see an old book.
+
+> get book
+[ INSIDE DISPLAY CASE                                   Score: 26  Moves: 25 ]
+You pick up the old book.
+
+> exit
+[ DISPLAY CASE                                          Score: 26  Moves: 26 ]
+You find yourself standing before the glass display case.  Scotch-taped to its
+surface is a large hand-lettered sign.  Casting a furtive glance about the
+room, you quickly decide on your next move.
+   You see a sign.
+   There is a display case in the corner.
+      Ah!  There is a dusty shelf (in the case)
+
+> s
+[ BOOK STACKS                                           Score: 27  Moves: 27 ]
+Towering all around you are shelves crowded with books.  The cramped aisles communicate a feeling of claustrophobia.  Uneasy about what evil thing could happen if you stay here, you immediately determine to get out of this place.
+
+> s
+[ BOTTOM OF STACK                                       Score: 29  Moves: 27 ]
+Solomon, after applying all of his great wisdom, drew this conclusion and also wrote it in a book.  "Remember now your Creator in the days of your youth, while the evil days come not, nor the years draw nigh, when you shall say, I have no pleasure in them; ..... And further, by these, my son be admonished: of making many books there is no end; and much study is a weariness of the flesh. Let us hear the conclusion of the whole matter: Fear God and keep His commandments: for this is the whole duty of man.  For God shall bring every work into judgment, with every secret thing, whether it be good or whether it be evil."  Ecclesiastes 12:1, 12-14
+
+You know, I enjoy books for what they can bring to me.  In them are found facts, fiction, history, humor, music, poetry, and much, much more.  But above all, there is one book that is tops on my list.  The Bible.  It's the all time "best seller".  Have you read it?  On its pages are recorded what God would have us know about Himself, mankind and more.  Of course, like many other things in life, it involves the matter of belief and unbelief.  I have read and believed its message which has changed my life.  Indeed, Jesus Christ died for the sin of the whole world, being raised again to show that His sacrifice was satisfactory.  Now then, all that remains is for each man to obey the word of God.  The apostle John put it this way:  "This is His commandment, that we should believe in the name of His Son Jesus Christ, and love one another, even as He gave us commandment.  And he that keeps His commandments abides in Him, and He in him."  1 John 3:23-24
+
+If you want to win this game, or more importantly at the game of life, there will come a time and place when you must believe on the Lord Jesus Christ.
+
+Poor unfortunate that you are, you have chosen a wrong way.  Turning, you stumble, dislodging  a large volume that was holding up the stack of tomes that crushes you.
+
+***** You have died! *****
+
+Hmmm.... so you've gotten yourself killed. Would you like me to try a resurrection?
+
+?  y
+[ BEND IN TRAIL                                         Score: 29  Moves: 27 ]
+You emerge coughing from a cloud of dark green smoke.
+
+With the landscape awash in the light of another dawn, you see a massive
+boulder blocking the trail and preventing any further progress directly toward
+the east.  There is a tree with bushy branches next to it on your right.  The
+trail now bends toward the northeast, where it quickly broadens into a well
+traveled way.  You look around, seeking for some indication as to what could
+lie ahead.
+   There is a massive boulder here.
+   A bushy tree stands beside it.
+
+> ne
+[ BROAD PATH                                            Score: 29  Moves: 28 ]
+Thinking about the pleasant tree, you hurry along the broad way hoping to
+learn somewhat more about your destination.  Other travelers are also walking
+along the way.  Moving through the fringe of the crowd, you can see the wall of
+a city having a wide gate opening up before you.  Above the gate is written
+"APOLEIA" and across the way is a young man extolling the virtues of the city.
+   You are nearing a cosmopolitan city.
+   There is a handsome young man calling out here.
+
+> n
+[ OUTSIDE WIDE GATE                                     Score: 29  Moves: 29 ]
+Trailing along behind the crowd as it compresses inward through the gate you
+see the word APOLEIA inscribed above the opening.  To one side stands a wizened
+old man greeting those who pass by.
+   You are about to enter a megalopolis.
+   There is a wizened old man standing near the gate.
+
+> n
+[ CENTRAL PLAZA                                         Score: 29  Moves: 30 ]
+You are standing in the central plaza of Apoleia.  Turning on your heels you gape in awe at your surroundings.  No matter which direction you turn something appears to grab your attention.
+
+                              PRIDE'S PEAK 'U'
+                                        ^
+                            DESIREE'S PLACE 'N'
+                     'NW' TREADMILL WAY\|/WELL HOUSE 'NE'
+                'W' GOTROX BANK & TRUST-O-NEW AGE TEMPLE 'E'
+                      'SW' TRASCH MEDIA/|\HALLS OF IVY 'SE'
+                                  LIBRARY 'S'
+                                        v
+                              DEEP SHADOWS 'D'
+
+> n
+[ DESIREE'S PLACE                                       Score: 29  Moves: 31 ]
+Your eyes take a few moments to adjust to the dim lighting, tearing at the
+corners in response to the smoky atmosphere.  All around you swirls a babble
+of voices and the tinkling of ice cubes against glass.
+   A hostess sees you waiting.
+
+> follow hostess
+[ DESIREE'S PLACE                                       Score: 29  Moves: 32 ]
+You float along in her wake.
+
+The hostess leads you to a table and indicates a chair.  Gathered around you is
+an interesting array of characters.
+   You welcome the chance to sit for a few minutes.
+   An attractive blond smiles at you above the brim of her glass.
+   The athletic appearing yuppie next to you is toying with a small white
+packet.
+   A cocktail waitress sets a complimentary beverage before you.
+
+> drink
+[ EMPTY SHELL                                           Score: 31  Moves: 32 ]
+Responding to the proffered inducement you wonder where next it will lead.
+
+One drink, fix or illicit sexual relationship may seem harmless at the moment, yet no one is able to predict with absolute certainty where it will lead or the effect it will have.  However, one thing does seem evident, that as long as men occupy this mortal flesh they will have problems with desires that get out of control.  So then, the purpose here is not to further incite the imagination but rather to commend the virtue found in self-control and perhaps cause you to think about some of the hidden dangers.  Many a story might be told of how the misuse of drugs and sex has ruined life and health. Perhaps you can think of someone you know to whom this is happening even now. Sad, but true, the piper must be paid.  Ah!  But there is good news.
+
+In the Bible I read about the help God provides for those who are engaged in the battle for self-control.  Each person can experience ultimate victory when he seeks it by exercising faith in the Lord Jesus Christ.  Not only did He die for sin, He also rose from the dead to provide a new life with power over it for those who put their trust in Him.  Putting it to the test in my own life, I have found this to be true.
+
+My best recommendation for you in life (and in the game) is that you should also believe on the Lord Jesus Christ.
+
+It now becomes apparent that you have been led astray by your would-be friends.
+
+***** You have died! *****
+
+<Sigh>  You've died *again*. Would you like me to try another resurrection?
+
+?  y
+[ BEND IN TRAIL                                         Score: 31  Moves: 32 ]
+You emerge coughing from a cloud of dark green smoke.
+
+With the landscape awash in the light of another dawn, you see a massive
+boulder blocking the trail and preventing any further progress directly toward
+the east.  There is a tree with bushy branches next to it on your right.  The
+trail now bends toward the northeast, where it quickly broadens into a well
+traveled way.  You look around, seeking for some indication as to what could
+lie ahead.
+   There is a massive boulder here.
+   A bushy tree stands beside it.
+
+> ne
+[ BROAD PATH                                            Score: 31  Moves: 33 ]
+Thinking about the pleasant tree, you hurry along the broad way hoping to
+learn somewhat more about your destination.  Other travelers are also walking
+along the way.  Moving through the fringe of the crowd, you can see the wall of
+a city having a wide gate opening up before you.  Above the gate is written
+"APOLEIA" and across the way is a young man extolling the virtues of the city.
+   You are nearing a cosmopolitan city.
+   There is a handsome young man calling out here.
+
+> n
+[ OUTSIDE WIDE GATE                                     Score: 31  Moves: 34 ]
+Trailing along behind the crowd as it compresses inward through the gate you
+see the word APOLEIA inscribed above the opening.  To one side stands a wizened
+old man greeting those who pass by.
+   You are about to enter a megalopolis.
+   There is a wizened old man standing near the gate.
+
+> n
+[ CENTRAL PLAZA                                         Score: 31  Moves: 35 ]
+You are standing in the central plaza of Apoleia.  Turning on your heels you gape in awe at your surroundings.  No matter which direction you turn something appears to grab your attention.
+
+                              PRIDE'S PEAK 'U'
+                                        ^
+                            DESIREE'S PLACE 'N'
+                     'NW' TREADMILL WAY\|/WELL HOUSE 'NE'
+                'W' GOTROX BANK & TRUST-O-NEW AGE TEMPLE 'E'
+                      'SW' TRASCH MEDIA/|\HALLS OF IVY 'SE'
+                                  LIBRARY 'S'
+                                        v
+                              DEEP SHADOWS 'D'
+
+> u
+[ PRIDE'S PEAK                                          Score: 32  Moves: 36 ]
+Ascending the final thirteen steps to the observation platform doesn't seem to
+require much effort.  In fact, the altitude and atmosphere portend a rather
+heady quality.  Glancing over the balustrade at the scene far below, very
+little thought is given as to how much smaller and less significant things now
+appear to you.
+   Wisps of smoke spiral lazily upward from below.
+   The statue of a Babylonian stands at the eastern end of the observation deck.
+   There is a proclamation chiseled in its base.
+   There is a mysterious gentleman drinking in the view.
+
+> u
+[ EGO'S END                                             Score: 34  Moves: 36 ]
+Persuaded that you can indeed be the master of your fate, you boldly ascend the ephemeral staircase that so miraculously appeared  while talking with Mr. Hanagash.  Glancing over your shoulder you see him smiling wryly up at you.
+
+In the garden of Eden Satan's scheme was to defeat the plan of God by getting man to act independent of God and in so doing to become like God.  How foolish it is to think that the creature could ever equal the Creator.  Our progenitors did gain some understanding of the difference between good and evil but in the process managed  to separate themselves and their progeny from God by their rebellion.  Nevertheless, God promised and now has provided reconciliation for us through the redemptive work of Christ Jesus who died for our sin, was buried because He was dead, then rose from among the dead victorious over death with new life for all who will put their trust in Him.  "For as in Adam all die, so also in Christ shall all be made alive."  1 Corinthians 15:22
+
+As for our friend Mr. Hanagash (the serpent), the prophet Isaiah says this--
+
+How you have fallen from heaven, O Lucifer, son of the morning!  You have been cut down to the earth, you who have weakened the nations!  For you said in your heart, "I will ascend into heaven, I will raise my throne above the stars of God, and I will sit on the mount of assembly in the recesses of the north. I will ascend above the heights of the clouds; I will make myself like the Most High."  Nevertheless you will be thrust down to hell, to the recesses of the pit.
+
+What you also now discover is that the short-lived bridge that was to conduct you to untold heights is disappearing in a shower of sparks.  Plummeting toward your death on the paving far below, you realize much to late that other forces are at work here far beyond your control and you've been had.
+
+***** You have died! *****
+
+<Sigh>  You've died *again*. Would you like me to try another resurrection?
+
+?  y
+[ BEND IN TRAIL                                         Score: 34  Moves: 36 ]
+You emerge coughing from a cloud of dark green smoke.
+
+With the landscape awash in the light of another dawn, you see a massive
+boulder blocking the trail and preventing any further progress directly toward
+the east.  There is a tree with bushy branches next to it on your right.  The
+trail now bends toward the northeast, where it quickly broadens into a well
+traveled way.  You look around, seeking for some indication as to what could
+lie ahead.
+   There is a massive boulder here.
+   A bushy tree stands beside it.
+
+> ne
+[ BROAD PATH                                            Score: 34  Moves: 37 ]
+Thinking about the pleasant tree, you hurry along the broad way hoping to
+learn somewhat more about your destination.  Other travelers are also walking
+along the way.  Moving through the fringe of the crowd, you can see the wall of
+a city having a wide gate opening up before you.  Above the gate is written
+"APOLEIA" and across the way is a young man extolling the virtues of the city.
+   You are nearing a cosmopolitan city.
+   There is a handsome young man calling out here.
+
+> n
+[ OUTSIDE WIDE GATE                                     Score: 34  Moves: 38 ]
+Trailing along behind the crowd as it compresses inward through the gate you
+see the word APOLEIA inscribed above the opening.  To one side stands a wizened
+old man greeting those who pass by.
+   You are about to enter a megalopolis.
+   There is a wizened old man standing near the gate.
+
+> n
+[ CENTRAL PLAZA                                         Score: 34  Moves: 39 ]
+You are standing in the central plaza of Apoleia.  Turning on your heels you gape in awe at your surroundings.  No matter which direction you turn something appears to grab your attention.
+
+                              PRIDE'S PEAK 'U'
+                                        ^
+                            DESIREE'S PLACE 'N'
+                     'NW' TREADMILL WAY\|/WELL HOUSE 'NE'
+                'W' GOTROX BANK & TRUST-O-NEW AGE TEMPLE 'E'
+                      'SW' TRASCH MEDIA/|\HALLS OF IVY 'SE'
+                                  LIBRARY 'S'
+                                        v
+                              DEEP SHADOWS 'D'
+
+> d
+[ DEEP SHADOWS                                          Score: 35  Moves: 40 ]
+Looking for a shortcut, you duck  down an alley behind Trasch Media and happen
+across a stairwell probably leading down to a service entrance.  Being almost
+invisible there in the gloom, you pause momentarily to rest against the top
+rail and listen to sounds from the street beyond.
+   You hear the sound of a troubled voice calling you.
+
+> d
+[ BOTTOM OF STAIRS                                      Score: 37  Moves: 40 ]
+With every good intention you carefully descend the steps.--
+
+I recall facing this dilemma one evening many years ago on Howard Street in San Francisco.  When my offer to get help was refused a sincere doubt arose in my mind about the intentions of the one calling for help.  Beyond a doubt the man had a need, whether physical, spiritual or both I cannot say.  However, this incident has caused me to think about those all around me who are less fortunate and how they might best be helped.  While meeting the physical needs, I believe the greatest help one can give or receive spiritually is the good news concerning Jesus Christ.  As you play the game I trust you will read and consider what has been included in it about Him for your benefit.--
+
+Meanwhile, far above you in the news directors office he is slapping the back of Charlie the technician who had earlier that day placed a remote camera in the stairwell.  Grabbing the phone he calls the anchor and says, "Dan! We've got a good one!  Headline it 'CRIME WAVE IN CITY' and promise them
+'FILM AT ELEVEN!' "
+
+Reaching the bottom of the stairwell, you strain your eyes against the darkness to find the one who was calling for help.  Unfortunately, you now become the victim of another brutal crime.
+
+***** You have died! *****
+
+<Sigh>  You've died *again*. Would you like me to try another resurrection?
+
+?  y
+[ BEND IN TRAIL                                         Score: 37  Moves: 40 ]
+You emerge coughing from a cloud of dark green smoke.
+
+With the landscape awash in the light of another dawn, you see a massive
+boulder blocking the trail and preventing any further progress directly toward
+the east.  There is a tree with bushy branches next to it on your right.  The
+trail now bends toward the northeast, where it quickly broadens into a well
+traveled way.  You look around, seeking for some indication as to what could
+lie ahead.
+   There is a massive boulder here.
+   A bushy tree stands beside it.
+
+> ne
+[ BROAD PATH                                            Score: 37  Moves: 41 ]
+Thinking about the pleasant tree, you hurry along the broad way hoping to
+learn somewhat more about your destination.  Other travelers are also walking
+along the way.  Moving through the fringe of the crowd, you can see the wall of
+a city having a wide gate opening up before you.  Above the gate is written
+"APOLEIA" and across the way is a young man extolling the virtues of the city.
+   You are nearing a cosmopolitan city.
+   There is a handsome young man calling out here.
+
+> n
+[ OUTSIDE WIDE GATE                                     Score: 37  Moves: 42 ]
+Trailing along behind the crowd as it compresses inward through the gate you
+see the word APOLEIA inscribed above the opening.  To one side stands a wizened
+old man greeting those who pass by.
+   You are about to enter a megalopolis.
+   There is a wizened old man standing near the gate.
+
+> n
+[ CENTRAL PLAZA                                         Score: 37  Moves: 43 ]
+You are standing in the central plaza of Apoleia.  Turning on your heels you gape in awe at your surroundings.  No matter which direction you turn something appears to grab your attention.
+
+                              PRIDE'S PEAK 'U'
+                                        ^
+                            DESIREE'S PLACE 'N'
+                     'NW' TREADMILL WAY\|/WELL HOUSE 'NE'
+                'W' GOTROX BANK & TRUST-O-NEW AGE TEMPLE 'E'
+                      'SW' TRASCH MEDIA/|\HALLS OF IVY 'SE'
+                                  LIBRARY 'S'
+                                        v
+                              DEEP SHADOWS 'D'
+
+> w
+[ GOTROX MORTGAGE & TRUST                               Score: 37  Moves: 44 ]
+The clinking of coins and rustling of paper sound like music to the ears of
+one whose resources are all but depleted.  All around the bank clients and
+clerks are busy about matters financial.  A large, polished, Philippine
+mahogany desk dominates the room.
+   There is a stack of paper money on the desk.
+   A bronze name plate is attached to the desk.
+   There is a distinguished looking man walking toward the vault.
+
+> w
+[ BANK VAULT                                            Score: 37  Moves: 45 ]
+Standing behind the CEO in the bank vault you're overwhelm by the signs of
+enormous wealth.  All around you are piles of gold and silver coins and bars,
+jewels, paper certificates and securities; some locked in safety deposit boxes
+and some not.  Deep in the right hand corner of the vault a deposit box door
+stands slightly ajar.  Bold lettering warns you to "KEEP OUT".
+   There is a unique coin mounted on the far wall.
+
+> w
+[ QUIET GARDEN                                          Score: 39  Moves: 46 ]
+Stepping across to the coin for a closer look, you feel yourself being drawn into and through its surface.  Momentarily it seems you are standing in a peaceful garden.  You ponder over the meaning of what is happening to you.  It probably has something to do with the coin, or perhaps more accurately, the two words forming a cross on its surface.
+
+At first you consider their possible meaning.  One definition for grace is "unmerited favor"; whereas, faith frequently involves "the act of believing".
+
+Piecing things together with bits of information you have read or heard before, you realize that the words themselves also can be used to form an acrostic.
+
+     GRACE--God's Righteousness At Christ's Expense
+            and
+     FAITH--Forsaking All I Trust Him
+
+You now understand that God's offer of deliverance through faith in the
+sacrificial work  of Jesus for sin is grace in action.  You wonder if this
+might be the time to exercise faith in Jesus.
+   A tattered scrap of paper flutters near your right foot.
+
+> e
+[ BANK VAULT                                            Score: 39  Moves: 47 ]
+Standing behind the CEO in the bank vault you're overwhelm by the signs of
+enormous wealth.  All around you are piles of gold and silver coins and bars,
+jewels, paper certificates and securities; some locked in safety deposit boxes
+and some not.  Deep in the right hand corner of the vault a deposit box door
+stands slightly ajar.  Bold lettering warns you to "KEEP OUT".
+   There is a unique coin mounted on the far wall.
+
+> nw
+[ TREADMILL                                             Score: 40  Moves: 48 ]
+Teaming thousands trod the treadmill toiling till they topple.
+
+> e
+[ TREADMILL                                             Score: 41  Moves: 49 ]
+Relentless rollers racing round, running reluctant riders ragged.
+
+> e
+[ TREADMILL                                             Score: 42  Moves: 50 ]
+Ubiquitous ulcers undergoing utterly urgent upset.
+
+> e
+[ TREADMILL                                             Score: 43  Moves: 51 ]
+Stepping, striding, slipping, sliding, struggling, stumbling, slowly sinking.
+
+> e
+[ TREADMILL                                             Score: 44  Moves: 52 ]
+Think things through then try the thesis.
+
+> e
+[ TREADMILL                                             Score: 45  Moves: 53 ]
+Initial information is indubitably important.
+
+> e
+[ TREADMILL                                             Score: 46  Moves: 54 ]
+Nothing negates neglected news needed now.
+
+> e
+[ TREADMILL                                             Score: 47  Moves: 55 ]
+Joining Jesus' justified, John journeyed joyfully.
+
+> e
+[ TREADMILL                                             Score: 48  Moves: 56 ]
+Every enlightened electee, enjoys eternal effect.
+
+> e
+[ TREADMILL                                             Score: 49  Moves: 57 ]
+Switching sides, sincere seekers shed sin's shackles.
+
+> e
+[ TREADMILL                                             Score: 50  Moves: 58 ]
+Unconditional understanding usually unbinds us.
+
+> e
+[ TREADMILL                                             Score: 51  Moves: 59 ]
+Surely somewhere, someone still saves sinking, seeking sinners?
+
+> se
+[ CENTRAL PLAZA                                         Score: 51  Moves: 60 ]
+Collapsing from exhaustion, someone rolls your spent body off the treadmill. Dragging yourself along the rough paving you crawl away and after much effort are at last able to struggle to your feet.
+
+You are standing in the central plaza of Apoleia.  Turning on your heels you gape in awe at your surroundings.  No matter which direction you turn something appears to grab your attention.
+
+                              PRIDE'S PEAK 'U'
+                                        ^
+                            DESIREE'S PLACE 'N'
+                     'NW' TREADMILL WAY\|/WELL HOUSE 'NE'
+                'W' GOTROX BANK & TRUST-O-NEW AGE TEMPLE 'E'
+                      'SW' TRASCH MEDIA/|\HALLS OF IVY 'SE'
+                                  LIBRARY 'S'
+                                        v
+                              DEEP SHADOWS 'D'
+
+> e
+[ NEW AGE TEMPLE                                        Score: 56  Moves: 61 ]
+Om om om om om om.
+
+Simultaneous with the smell of incense greeting your nostrils there comes to
+your ears the sound of transcendental meditation, one of the many religious
+practices of Hinduism.
+   Your foot strikes a crumpled wad of paper lying near the door.
+   A beautifully variegated parrot sits atop a perch near the entrance.
+
+> get pamphlet
+[ NEW AGE TEMPLE                                        Score: 56  Moves: 62 ]
+You pick up the crumpled pamphlet.
+
+> e
+[ PARROT ROOM                                           Score: 56  Moves: 63 ]
+Stepping into the next room proves to be a challenge indeed.  Not only is it
+necessary to carefully place your feet but also to duck the brightly-colored
+missiles constantly assailing you with their kamikaze tactics.  Squawking with
+religious fervor as they pass, their senseless chatter fills the air with a
+cacophony of noise.  The zodiac sprawls seductively across the remaining wall.
+   There are three signs, one beside each door.
+   There is a black bird here.
+   A large white bird stands on one leg in the middle of a gently swaying bar.
+
+> kill black bird with book
+[ PARROT ROOM                                           Score: 56  Moves: 64 ]
+You kill the bird; it vanishes in a cloud of red smoke.
+
+> get book
+[ PARROT ROOM                                           Score: 56  Moves: 65 ]
+You pick up the old book.
+
+> n
+[ DARKENED CHAMBER                                      Score: 57  Moves: 66 ]
+Opening a door you quickly step inside closing it quietly behind you.  In the
+darkness which follows hands reach out and grip your own, pulling you into a
+chair.  All the people in the room are seated around a table.
+   There is a medallion lying on the table before you.
+   There is a medium here, trying to communicate with a departed spirit.
+   A faint luminescence, perhaps a spirit, pulses in the corner.
+
+> s
+[ PARROT ROOM                                           Score: 57  Moves: 67 ]
+Stepping into the next room proves to be a challenge indeed.  Not only is it
+necessary to carefully place your feet but also to duck the brightly-colored
+missiles constantly assailing you with their kamikaze tactics.  Squawking with
+religious fervor as they pass, their senseless chatter fills the air with a
+cacophony of noise.  The zodiac sprawls seductively across the remaining wall.
+   There are three signs, one beside each door.
+   A large white bird stands on one leg in the middle of a gently swaying bar.
+
+> s
+[ SATANIC ALTAR                                         Score: 58  Moves: 68 ]
+You decide to examine the signs of the zodiac more closely.  Moving in the direction of the  zodiac, hypnotic and dreamlike feelings begin descending over you like a spell.  Bracing yourself against the wall, a hidden door slides open in response to your touch and you stumble into the next room.  The door snicks shot behind you closing the path of retreat.
+
+Scanning the dimly lit room you see several small animals and what obviously is
+an altar used for diabolic sacrifice.  The scent  of blood and incense move on
+the air.  You can feel oppression all around you.
+   Could it be this is a dream?  Or, have you fallen prey to some evil spell?
+   A dagger lies on the altar.
+   A scarlet ribbon drops down beside the altar.
+   You see a suckling pig.
+   There is a chicken present.
+   A young black foal nervously stamps his hoofs in the corner of the room.
+   Out of the corner of your eye you detect the faint outline of a mourning
+dove.
+   In the dimness you can feel the malignant glare of a yet undiscovered
+presence.
+
+> awake spell
+[ ANTECHAMBER                                           Score: 59  Moves: 69 ]
+Unable to explain exactly how, you find yourself returning to full awareness.
+
+You find yourself standing in the small room that leads to the herpaterrium.
+   You see an open door and a second having a good lock.
+   A little green snake wriggles across the floor.
+
+> w
+[ PARROT ROOM                                           Score: 59  Moves: 70 ]
+Stepping into the next room proves to be a challenge indeed.  Not only is it
+necessary to carefully place your feet but also to duck the brightly-colored
+missiles constantly assailing you with their kamikaze tactics.  Squawking with
+religious fervor as they pass, their senseless chatter fills the air with a
+cacophony of noise.  The zodiac sprawls seductively across the remaining wall.
+   There are three signs, one beside each door.
+   A large white bird stands on one leg in the middle of a gently swaying bar.
+
+> w
+[ NEW AGE TEMPLE                                        Score: 59  Moves: 71 ]
+Om om om om om om.
+
+Simultaneous with the smell of incense greeting your nostrils there comes to
+your ears the sound of transcendental meditation, one of the many religious
+practices of Hinduism.
+   A beautifully variegated parrot sits atop a perch near the entrance.
+
+> s
+[ HALLS OF IVY                                          Score: 59  Moves: 72 ]
+You walk briskly between the rows of clipped shrubbery lining the pathways. To your right the sparkling new science building is devouring students by the score.  With its stony gray aspect even darker against the backdrop of the morning sun, the old philosophy edifice glowers at you from its perch atop an eastern knoll.  The library stands to the west.  Directly ahead looms a sign which reads, "DANGER!  PRIME ORDEAL OOZE".
+
+> s
+[ SCIENCE HALL                                          Score: 60  Moves: 73 ]
+Arriving a few minutes early for the biology lecture you are able to locate a
+seat in the front row.  Once settled, you look around.
+   There is a paper here.
+   There is an instructor here waiting for his students to arrive.
+   An attractive student with a winsome smile slides into the seat beside you.
+
+> n
+[ HALLS OF IVY                                          Score: 60  Moves: 74 ]
+You walk briskly between the rows of clipped shrubbery lining the pathways. To your right the sparkling new science building is devouring students by the score.  With its stony gray aspect even darker against the backdrop of the morning sun, the old philosophy edifice glowers at you from its perch atop an eastern knoll.  The library stands to the west.  Directly ahead looms a sign which reads, "DANGER!  PRIME ORDEAL OOZE".
+
+> e
+[ PHILOSOPHY HALL                                       Score: 61  Moves: 75 ]
+Being an eager student you arrive five minutes early for class and take up a
+position near the front of the room.  You note that a handful of others have
+arrived before you.
+   Another student is seated by you reading a poem from a  book on his desk.
+   The philosophy professor is seated behind his desk at the front of the hall.
+   Someone is seated in the chair usually reserved for a guest lecturer.
+
+> s
+[ PRIME ORDEAL OOZE                                     Score: 62  Moves: 75 ]
+"Professing themselves to be wise, men became fools."  For man said, "Let us
+make god in our image that we might have dominion over him."  And thereby they
+traded the glory of the incorruptible God for images made like corruptible man.
+So man formed gods out of the dust of his head, and in his own likeness created
+he them both males and females.  Now one they called Gramps, for he was old and
+senile, deaf and blind; and because he was lonely he tried very hard to please
+everyone, and was ever so grateful for the least of their attentions--and that
+is just what he got--while they gobbled his goodies and robbed his pockets and
+sought mostly to please themselves.  Gramps applauded  them with only one hand.
+     Yet others made god from a yardstick by which they measured themselves by
+themselves, and they looked down at other men--but never! no never looked up!
+And they said, "Truth is what we say it is.  Please, spare us the confusion of
+facts."  They plant their feet firmly on air while gravity goes out for a walk.
+     Then the call went out across the land to worship Hypothesis; and great
+multitudes gathered to mount PHuD, for of a truth it was Piled High and Deep.
+There every man scribed his own god supposing that his was supreme--but anarchy
+reigned, and great was the thud of PHuD, for every one worshipped himself.
+     In no way are the gods that man creates able to deliver him--but THE GOD
+who created all things can!
+
+Having fallen into the Prime Ordeal Ooze, with nothing solid on which to stand, you slowly sink beneath its murky surface.
+
+***** You have died! *****
+
+<Sigh>  You've died *again*. Would you like me to try another resurrection?
+
+?  y
+[ BEND IN TRAIL                                         Score: 62  Moves: 75 ]
+You emerge coughing from a cloud of dark green smoke.
+
+With the landscape awash in the light of another dawn, you see a massive
+boulder blocking the trail and preventing any further progress directly toward
+the east.  There is a tree with bushy branches next to it on your right.  The
+trail now bends toward the northeast, where it quickly broadens into a well
+traveled way.  You look around, seeking for some indication as to what could
+lie ahead.
+   There is a massive boulder here.
+   A bushy tree stands beside it.
+
+> ne
+[ BROAD PATH                                            Score: 62  Moves: 76 ]
+Thinking about the pleasant tree, you hurry along the broad way hoping to
+learn somewhat more about your destination.  Other travelers are also walking
+along the way.  Moving through the fringe of the crowd, you can see the wall of
+a city having a wide gate opening up before you.  Above the gate is written
+"APOLEIA" and across the way is a young man extolling the virtues of the city.
+   You are nearing a cosmopolitan city.
+   There is a handsome young man calling out here.
+
+> n
+[ OUTSIDE WIDE GATE                                     Score: 62  Moves: 77 ]
+Trailing along behind the crowd as it compresses inward through the gate you
+see the word APOLEIA inscribed above the opening.  To one side stands a wizened
+old man greeting those who pass by.
+   You are about to enter a megalopolis.
+   There is a wizened old man standing near the gate.
+
+> n
+[ CENTRAL PLAZA                                         Score: 62  Moves: 78 ]
+You are standing in the central plaza of Apoleia.  Turning on your heels you gape in awe at your surroundings.  No matter which direction you turn something appears to grab your attention.
+
+                              PRIDE'S PEAK 'U'
+                                        ^
+                            DESIREE'S PLACE 'N'
+                     'NW' TREADMILL WAY\|/WELL HOUSE 'NE'
+                'W' GOTROX BANK & TRUST-O-NEW AGE TEMPLE 'E'
+                      'SW' TRASCH MEDIA/|\HALLS OF IVY 'SE'
+                                  LIBRARY 'S'
+                                        v
+                              DEEP SHADOWS 'D'
+
+> sw
+[ TRASCH MEDIA                                          Score: 62  Moves: 79 ]
+Thinking that it may be time to  catch up with current happenings, you wander
+into the Trasch Media Building.  A number of people are scattered around the
+room, busy at their daily tasks.  Above the studio 86 door in the west wall a
+red bulb winks on and off.  The rumble of printing presses can be heard above
+the office clatter behind the doors to the southwest.  "TRASCH'S ASHES" has
+been rakishly written over the garbage shoot at the south side of the room.
+Having no interest in rejects or desire to become one, you turn your attention
+in other directions.
+   A letter lies open on the editorial desk.
+
+> w
+[ STUDIO 86                                             Score: 63  Moves: 80 ]
+You are now in the main production area for the television outlet.  Surrounding
+you are all the various tools of the trade.  Some rogue has scrawled over the
+trasch bin "FIRE EXIT".
+   There is a TV talk-show host present.
+
+> s
+[ PRINTING PRESSES                                      Score: 64  Moves: 81 ]
+Large presses are clattering all about the room.  They are spewing out ream
+upon ream of dubious printed materials bound in plain brown wrappers.
+   The pressman has dropped his cigarette lighter.
+   You see a freshly rolled cigarette.
+   A monstrous printing press snarls and growls in the middle of the room.
+
+> get lighter
+[ PRINTING PRESSES                                      Score: 64  Moves: 82 ]
+You pick up the pistol lighter.
+
+> shoot press with lighter
+[ PRINTING PRESSES                                      Score: 64  Moves: 83 ]
+You shoot the press; it vanishes in a cloud of red smoke.
+
+> ne
+[ TRASCH MEDIA                                          Score: 64  Moves: 84 ]
+Thinking that it may be time to  catch up with current happenings, you wander
+into the Trasch Media Building.  A number of people are scattered around the
+room, busy at their daily tasks.  Above the studio 86 door in the west wall a
+red bulb winks on and off.  The rumble of printing presses can be heard above
+the office clatter behind the doors to the southwest.  "TRASCH'S ASHES" has
+been rakishly written over the garbage shoot at the south side of the room.
+Having no interest in rejects or desire to become one, you turn your attention
+in other directions.
+   A letter lies open on the editorial desk.
+
+> ne
+[ CENTRAL PLAZA                                         Score: 64  Moves: 85 ]
+You are standing in the central plaza of Apoleia.  Turning on your heels you gape in awe at your surroundings.  No matter which direction you turn something appears to grab your attention.
+
+                              PRIDE'S PEAK 'U'
+                                        ^
+                            DESIREE'S PLACE 'N'
+                     'NW' TREADMILL WAY\|/WELL HOUSE 'NE'
+                'W' GOTROX BANK & TRUST-O-NEW AGE TEMPLE 'E'
+                      'SW' TRASCH MEDIA/|\HALLS OF IVY 'SE'
+                                  LIBRARY 'S'
+                                        v
+                              DEEP SHADOWS 'D'
+
+> ne
+[ WELL HOUSE                                            Score: 65  Moves: 86 ]
+Seeing a number of people entering the small building at the northeast corner
+of the plaza you step inside too.  In the center is a lovely wishing well.
+Those walking past are continually adding to its contents.
+   There is a wishing well situated in the center of the building.
+   A sturdy looking wooden bucket gently sways above the well's mouth.
+   There is a man wearing a uniform standing by the well.
+
+> ne
+[ SEWER                                                 Score: 65  Moves: 87 ]
+Stepping around the well you accidentally trip over someone else's foot. Angrily shoved away, you stumble into the well's maw.  Frantically you clutch at the bucket hanging there and pull yourself in.  The moment your weight transfers the bucket starts to descend.  Suddenly, the entire apparatus breaks loose and you plummet downward with the sound of mocking laughter and curses ringing in your ears.  It seems that once again fate has been less than kind to you.  Plunged neck deep in turbid water, the refuse from the town are floating all about you.
+
+Finding yourself in the sewer that runs beneath the city of Apoleia, you look for a way out.
+
+> d
+[ SEWAGE DITCH                                          Score: 65  Moves: 88 ]
+You wade through the waist deep muck of the sewer to where it empties out into
+a fast moving stream.  Fearful of being swept away by the current you look to
+your right and left for possible escape.
+    There is a rescue mission up stream.
+   Down stream there is a deserted looking public bathhouse.
+
+> u
+[ RESCUE MISSION                                        Score: 67  Moves: 89 ]
+Someone reaches down to give you a helping hand.  Scrambling over the edge of
+the bank you follow the man into the rescue mission where you are allowed to
+shower and put on clean clothing.  Following this a hot meal is served.
+   The mission superintendent is here.
+
+> d
+[ SEWAGE DITCH                                          Score: 67  Moves: 90 ]
+You wade through the waist deep muck of the sewer to where it empties out into
+a fast moving stream.  Fearful of being swept away by the current you look to
+your right and left for possible escape.
+    There is a rescue mission up stream.
+   Down stream there is a deserted looking public bathhouse.
+
+> d
+[ PUBLIC BATHHOUSE                                      Score: 68  Moves: 91 ]
+Trying mightily to scrabble up the slimy bank you slip and fall being caught by the current and carried down stream.  Spotting a tattered rope ladder dangling from the door of the bathhouse, you grab for it and pull yourself up and into the shabby interior.  A few old towels are crumpled in  one corner while protruding from the wall is the end of a broken shower head.  Twisting the handle below it you are dismayed by the discovery that the water coming out from the end of the pipe is supplied out of the polluted waters from the river. Rubbing yourself off as best you can, you check for exits.  Evidently, the only one is the one you came in.
+
+Having escaped the river once, it is plain to see that chancing the deadly currents again probably will mean your doom. Echoing over the water's surface comes the refrain--
+
+Are you washed in the blood,
+In the soul-cleansing blood of the Lamb? Are your garments spotless? Are they white as snow? Are you washed In the blood of the Lamb?
+
+Growing up on a farm can have its special moments.  Around the age of three I experienced the misfortune of falling into the creek that traversed my father's pig pen.  After three scourings, administered by my mother, some of the stink still remained.  Needless to say, water and I have not always been the best of friends since.
+
+Just as impossible for man is the ability to rid himself of the stain and stink of his own sin.  Thankfully, cleansing can be found by washing in the blood of the Lamb.  John the baptist put it this way:  "Behold, the Lamb of God that takes away the sin of the world."  When we look to the Lord Jesus Christ for spiritual cleansing he will not disappoint us.  Why not believe on the Lord Jesus Christ now?
+
+> believe christ
+[ PEACEFUL GARDEN                                       Score: 71  Moves: 92 ]
+Through the exercise of faith in the Lord Jesus Christ you have at last entered the city of Eirene, the city of Peace.  Something wonderful has happened--You have been washed by the blood of the Lamb! That blood keeps on cleansing you as you walk in His light.  But for the present, God has graciously provided a peaceful garden in which you may rest awhile from your journey.
+
+> rest
+[ PEACEFUL GARDEN                                       Score: 72  Moves: 93 ]
+Through the exercise of faith in the Lord Jesus Christ you have reached this place of rest.  Soon you will resume your journey and experience many tests of this newly found faith.  Along the way there are many dangerous pitfalls but victory is already assured even though from time-to-time you may suffer due to some reversal.  Listen to your instructors and learn your lessons well.  Now relax and enjoy the surrounding garden; and remember, "Patience is a virtue!"
+
+> unlock book with sword
+[ PEACEFUL GARDEN                                       Score: 72  Moves: 94 ]
+You unlock the book with the sword.
+
+> open book
+[ PEACEFUL GARDEN                                       Score: 74  Moves: 95 ]
+You have opened the book.
+Inside, you see the following:
+   crocheted bookmark
+
+> wait
+[ PEACEFUL GARDEN                                       Score: 75  Moves: 96 ]
+Having rested for awhile longer, you begin to look around.  The flora and fauna which surrounds you causes your soul to exalt in its beauty.  The gate through which you entered lies to the west and written above it are the words "CHOSEN IN HIM".  You get to your feet and start along a shaded path.  Totally absorbed in the peacefulness of the place, you are unaware of any forces that may be at work to destroy your newly found tranquility.
+
+> e
+[ THE TABLE                                             Score: 77  Moves: 96 ]
+You have arrived at the place of fellowship with the Lord Jesus Christ and His church.....  (TO BE CONTINUED)
+
+     If your score isn't 77 points, you haven't really died trying.
+
+If you have enjoyed this adventure, another is being written which picks up at this point and continues on through Eirene.  You might liken it to the old classic "Pilgrim's Progress", however, any resemblance will most likely be purely unintentional--I haven't read the book yet!  I could say that I haven't seen the movie either--but that's an inside joke.  Eventually I will combine the two parts into one big adventure.
+
+I have enjoyed your company and want to say, thanks for traveling with me this far.  Hopefully, we'll meat again soon! -- GEM
+
+***** You have won! *****
+
+Your score is 77 (out of 77 possible).
+You have visited 58 locations (out of 66 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>
