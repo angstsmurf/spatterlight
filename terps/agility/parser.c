@@ -1260,7 +1260,7 @@ TELLHack:  /* This is used to restart the noun/prep/object scan
   /* Check for TELL <actor> TO <verb> ... construction */ 
   /* If found, convert to <actor>, <verb> ... construction */
   if (lactor[0].info==D_END && lnoun[0].info!=D_END && 
-      vnum==31 && prep==ext_code[wto] && !multinoun(lnoun))  
+      vnum==VERB_TELL && prep==ext_code[wto] && !multinoun(lnoun))  
     {
       int save_ip=ip;
       int newverb;
@@ -1284,7 +1284,7 @@ TELLHack:  /* This is used to restart the noun/prep/object scan
     }
 
   /* Convert TURN <noun> ON to TURN ON <noun> */
-  if ( vnum==35 && (prep==ext_code[won] || prep==ext_code[woff])
+  if ( vnum==VERB_TURN && (prep==ext_code[won] || prep==ext_code[woff])
 	        && lobj[0].info==D_END )
 	{
 	  tmp=lobj; lobj=lnoun; lnoun=tmp;
@@ -1327,18 +1327,18 @@ TELLHack:  /* This is used to restart the noun/prep/object scan
     handles both the AT and WITH forms itself. */
 
   /* Now to convert SHOW <*nothing*> to SHOW EXITS */
-  if (vnum==40 && prep==0 && lnoun[0].info==D_END && lobj[0].info==D_END)
-    vnum=42; /* LISTEXITS */
+  if (vnum==VERB_SHOW && prep==0 && lnoun[0].info==D_END && lobj[0].info==D_END)
+    vnum=VERB_LISTEXIT; /* LISTEXITS */
 
   /* Convert LOOK <something> into EXAMINE <something> */
-  if (smart_look && vnum==19 && lnoun[0].info!=D_END) vnum=20;
+  if (smart_look && vnum==VERB_LOOK && lnoun[0].info!=D_END) vnum=VERB_EXAMINE;
 
   /* need better error msgs */
   if ( (verbflag[vnum]&VERB_MULTI)==0 && multinoun(lnoun) ) {
     /* Multiple objects when they are not allowed */
     int msgnum;
-    if (vnum==31) msgnum=155; /* TALK */
-    else if (vnum==34) msgnum=160; /* ASK */
+    if (vnum==VERB_TELL) msgnum=155; /* TALK */
+    else if (vnum==VERB_ASK) msgnum=160; /* ASK */
     else msgnum=231;
     return parseerr(msgnum,
 		    "The verb '$word$' doesn't take multiple objects.",vp);
@@ -1469,7 +1469,7 @@ rbool parse(void)
     lnoun=expand_all(lnoun);
     if (lnoun[0].info==D_END) { /* ALL expands to nothing */
       int msgnum;
-      if (vnum>=15 && vnum<=24)
+      if (vnum>=VERB_OPEN && vnum<=VERB_DRINK)
 	msgnum=all_err_msg[vnum-15];
       else 
 	msgnum=239;

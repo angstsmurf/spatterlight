@@ -304,7 +304,7 @@ static char *inter_convert(int part, const char *done, long done_len,
     for (i = 0; i < NOUN_COUNT; i++) {
       int line = NOUN_LINE0 + NOUN_LINES*i + NOUN_LOC;
       double v = qb_val(d[line - 1]);
-      if (v == 1 || v == 1000) TAKE(line);  /* carried or worn */
+      if (v == LOC_PLAYER || v == LOC_WORN) TAKE(line);  /* carried or worn */
     }
 #undef TAKE
     for (n = 0, i = 0; i < NLINES; i++) n += strlen(k[i]) + 2;

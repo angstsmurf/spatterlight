@@ -17,7 +17,7 @@ static void d_moveobj(int obj,int dest)
   if (obj==-1) {
     writestr("Which object? ");
     obj=read_number();
-    if (obj!=1 && !tnoun(obj) && !tcreat(obj)) {
+    if (obj!=LOC_PLAYER && !tnoun(obj) && !tcreat(obj)) {
       writeln("Invalid object");
       return;
     }
@@ -25,12 +25,12 @@ static void d_moveobj(int obj,int dest)
   if (dest==-1) {
     writestr("To where? ");
     dest=read_number();
-    if (dest!=1 && dest!=0 && !tnoun(dest) && !tcreat(dest) && !troom(dest)) {
+    if (dest!=LOC_PLAYER && dest!=0 && !tnoun(dest) && !tcreat(dest) && !troom(dest)) {
       writeln("Invalid object");
       return;
     }
   }
-  if (obj!=1)
+  if (obj!=LOC_PLAYER)
     it_move(obj,dest);
   else  {
     if (!troom(dest)) {

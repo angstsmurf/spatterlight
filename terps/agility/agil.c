@@ -748,8 +748,8 @@ static void fix_dummy(void)
       dict[ syntbl[auxsyn[i+BASE_VERB]] ][5]=' ';
 	   /* Convert underscores into spaces: 
 	      i.e. 'dummy_verb5' -> 'dummy verb5' */
-    dict[ syntbl[auxsyn[21]] ][6]=' '; /* change_locations */
-    dict[ syntbl[auxsyn[55]] ][5]=' '; /* magic_word */
+    dict[ syntbl[auxsyn[VERB_CHANGE_LOCATIONS]] ][6]=' '; /* change_locations */
+    dict[ syntbl[auxsyn[VERB_MAGIC_WORD]] ][5]=' '; /* magic_word */
   }
 
   if (!PURE_SUBNAME)     /* Replace the 'e' by a space */

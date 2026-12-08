@@ -320,13 +320,19 @@ Lower priority: each of these is worthwhile only if the tree is going to
 keep diverging from Gargoyle's anyway. The fixes of 2026-12-08 suggest it
 will.
 
-- [ ] **Verb numbers are bare integers** in about 40 comparisons:
+- [x] **Verb numbers are bare integers** in about 40 comparisons:
   `vnum==31` (TELL), `vb==36` (PUSH), `vb==15` (OPEN), the list at
   `runverb.c:1108-1117`, the `switch(vb)` in `exec_verb`, `vb==11 || vb==12`
   in `token.c:409`. An enum in `interp.h` in `verbdef[]` order would name
   them, and section 3.1's table check could use its last member.
-- [ ] **Locations 1 (player) and 1000 (worn)** are bare numbers in about 50
+  *Done:* `verb_id` in `agility.h` (`VERB_NORTH` ... `VERB_DIR_ADDR`, which is
+  now `DIR_ADDR_CODE`); `reinit_dict` asserts that `verbdef[]` has exactly
+  that many entries. `set_verbflag`, the change_locations/magic_word
+  spacing in `agil.c` and `v_go(VERB_SPECIAL)` use it too.
+- [x] **Locations 1 (player) and 1000 (worn)** are bare numbers in about 50
   places (`object.c`, `runverb.c`, `token.c`). `LOC_PLAYER` / `LOC_WORN`.
+  *Done:* 81 sites in 12 files. Left alone: the 1000s that are action
+  opcodes, message bases or redirect values, and the format readers.
 - [ ] **`exec_cond` and `exec_action` (`token.c:318`, `495`; 155 and 259
   lines)** switch on raw opcode numbers whose names exist only in
   `gamedata.c`'s `cond_def[]`/`act_def[]`. An X-macro list would give both

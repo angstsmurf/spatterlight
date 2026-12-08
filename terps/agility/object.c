@@ -87,7 +87,7 @@ rbool it_possess(int item)
   int l;
 
   l=it_loc(item);
-  return (l==1 || l==1000);
+  return (l==LOC_PLAYER || l==LOC_WORN);
 }
 
 rbool it_proper(int item) 
@@ -167,8 +167,8 @@ rbool it_door(int obj,word nword)
 static void set_contents(int p, int newval)
 {
   if (troom(p)) room[p-first_room].contents=newval;
-  else if (p==1) player_contents=newval;
-  else if (p==1000) player_worn=newval;
+  else if (p==LOC_PLAYER) player_contents=newval;
+  else if (p==LOC_WORN) player_worn=newval;
   else if (tnoun(p)) noun[p-first_noun].contents=newval;
   else if (tcreat(p)) creature[p-first_creat].contents=newval;
   else {writeln("INT ERR: Invalid object heading chain.");return;}
@@ -240,7 +240,7 @@ void it_reposition(int item,int newloc,rbool save_pos)
   if (tnoun(item)) {
     /* A container takes the weight of its contents with it */
     if (player_has(item)) totwt-=noun[item-first_noun].weight+contweight(item);
-    if (it_loc(item)==1) totsize-=noun[item-first_noun].size;
+    if (it_loc(item)==LOC_PLAYER) totsize-=noun[item-first_noun].size;
     
     /* Set position to NULL */
     if (!save_pos) {
@@ -261,7 +261,7 @@ void it_reposition(int item,int newloc,rbool save_pos)
 	if (noun[item-first_noun].win)
 	  winflag=1;
       }
-  if (it_loc(item)==1) /* only things you are carrying directly count vs.
+  if (it_loc(item)==LOC_PLAYER) /* only things you are carrying directly count vs.
 			  size limit. */
     totsize+=noun[item-first_noun].size;
   }
@@ -323,7 +323,7 @@ static long contweight(integer obj)
 long load_weight(void)
 {
   if (agt_is_classic_runtime())
-    return contweight(1);
+    return contweight(LOC_PLAYER);
   return totwt;
 }
 
@@ -334,7 +334,7 @@ rbool is_within(integer obj1, integer obj2, rbool stop_if_closed)
   long cnt;
 
   for(i=obj1, cnt=0;
-      i!=obj2 && i>=maxroom && i!=1000 && cnt<40000L;
+      i!=obj2 && i>=maxroom && i!=LOC_WORN && cnt<40000L;
       cnt++) {
     i=it_loc(i);
     if (stop_if_closed && !it_open(i)) break;
@@ -357,9 +357,9 @@ int check_fit(int obj1, int obj2)
   long net;
 
   assert(tnoun(obj1)); /* This should have been checked earlier */
-  if (obj2==1000) obj2=1; 
+  if (obj2==LOC_WORN) obj2=LOC_PLAYER; 
 
-  if (obj2==1) size=weight=100;
+  if (obj2==LOC_PLAYER) size=weight=100;
   else {
     assert(tnoun(obj2)); /* check_fit shouldn't be called otherwise */
     size=noun[obj2-first_noun].size;
@@ -367,7 +367,7 @@ int check_fit(int obj1, int obj2)
   }
 
   /* Weight */
-  if (obj2==1 || (aver>AGTME155 && aver<AGX00) ) {
+  if (obj2==LOC_PLAYER || (aver>AGTME155 && aver<AGX00) ) {
     /* Pre-1.56 interpreters forgot to check this;
        Magx deliberatly *doesn't* check this */
 
@@ -375,11 +375,11 @@ int check_fit(int obj1, int obj2)
     if (aver>=AGX00) net+=contweight(obj1);
     if (net>weight) return FIT_WEIGHT;
 
-    if (obj2==1){
-      if (is_within(obj1,1,0) || is_within(obj1,1000,0)) net=0;
-      net+=contweight(1);
+    if (obj2==LOC_PLAYER){
+      if (is_within(obj1,LOC_PLAYER,0) || is_within(obj1,LOC_WORN,0)) net=0;
+      net+=contweight(LOC_PLAYER);
       if (aver>=AGX00) 
-	net+=contweight(1000); 
+	net+=contweight(LOC_WORN); 
       if (!PURE_SIZE) net=0;
     } else {
       if (is_within(obj1,obj2,0)) net=0; /* Avoid double-counting */
@@ -391,9 +391,9 @@ int check_fit(int obj1, int obj2)
   net=noun[obj1-first_noun].size;
   if (net>size) return FIT_SIZE;
 
-  if (obj2==1 && !PURE_SIZE) return FIT_OK;
+  if (obj2==LOC_PLAYER && !PURE_SIZE) return FIT_OK;
 
-  if (obj2==1 || aver>AGTME155) {
+  if (obj2==LOC_PLAYER || aver>AGTME155) {
     /* Pre-ME/1.56 interpreters didn't check this except for the player's
        inventory */
     if (it_loc(obj1)==obj2 
@@ -420,7 +420,7 @@ integer it_room(int item)
   while(!troom(item)) {
     tmploc=item;
     if (item==0) return 0;    
-    if (item==1 || item==1000) item=loc;
+    if (item==LOC_PLAYER || item==LOC_WORN) item=loc;
     else item=it_loc(item);
     if (item==tmploc || ++cnt>=40000L) {
       /* writeln("GAME ERROR: Loop in object tree."); */
@@ -432,7 +432,7 @@ integer it_room(int item)
 
 rbool player_has(int item)
 {
-  return is_within(item,1,0) || is_within(item,1000,0);
+  return is_within(item,LOC_PLAYER,0) || is_within(item,LOC_WORN,0);
 }
 
 
@@ -451,7 +451,7 @@ static rbool scope_check(int item, rbool use_flags)
 
  curloc=it_loc(item); /* Should work for nouns or creatures */
  cnt=0;
- while (curloc>maxroom && curloc!=1000 && it_open(curloc)) {
+ while (curloc>maxroom && curloc!=LOC_WORN && it_open(curloc)) {
    int tmploc;
    tmploc=it_loc(curloc);
    if (tmploc==curloc || ++cnt>=40000L) {
@@ -460,7 +460,7 @@ static rbool scope_check(int item, rbool use_flags)
    }
    else curloc=tmploc;
  }
- if (curloc==1 || curloc==1000 || curloc==loc+first_room) return 1;
+ if (curloc==LOC_PLAYER || curloc==LOC_WORN || curloc==loc+first_room) return 1;
  else return 0;
 }
 
@@ -527,8 +527,8 @@ rbool islit(void)
 {
   if (room[loc].light==0) return 1;
   if (lightcheck(loc+first_room,room[loc].light,1)) return 1;
-  if (lightcheck(1,room[loc].light,1)) return 1; /* Player carried light */
-  if (lightcheck(1000,room[loc].light,1)) return 1; /* Worn light */
+  if (lightcheck(LOC_PLAYER,room[loc].light,1)) return 1; /* Player carried light */
+  if (lightcheck(LOC_WORN,room[loc].light,1)) return 1; /* Worn light */
   return 0;
 }
 
@@ -619,7 +619,7 @@ static void add_to_scope(integer item)
     }
   }
   else if (tcreat(item)) creature[item-first_creat].scope=1;
-  if (item==1 || item==1000 || troom(item) || it_open(item))
+  if (item==LOC_PLAYER || item==LOC_WORN || troom(item) || it_open(item))
     contloop(i,item) 
       add_to_scope(i);
 }
@@ -632,8 +632,8 @@ void compute_scope(void)
 
   nounloop(i) noun[i].scope=0;
   creatloop(i) creature[i].scope=0;
-  add_to_scope(1);
-  add_to_scope(1000);
+  add_to_scope(LOC_PLAYER);
+  add_to_scope(LOC_WORN);
   add_to_scope(loc+first_room);
   rflag=room[loc].flag_noun_bits;
   nounloop(i)
@@ -702,7 +702,7 @@ static void add_mitem(int item)
   integer i;
 
   if (tnoun(item) || tcreat(item)) add_mnoun(item);
-  if (item==1 || item==1000 || troom(item) || it_open(item))
+  if (item==LOC_PLAYER || item==LOC_WORN || troom(item) || it_open(item))
     contloop(i,item) 
       add_mitem(i);
   /* Need to check related nouns */
@@ -757,8 +757,8 @@ int *get_nouns(void)
   for(i=0;i<MAX_FLAG_NOUN;i++)
     if (room[loc].flag_noun_bits & (1L<<i)) 
       add_mnoun(-flag_noun[i]);
-  add_mitem(1);
-  add_mitem(1000);
+  add_mitem(LOC_PLAYER);
+  add_mitem(LOC_WORN);
   add_mitem(loc+first_room);
   rflag=room[loc].flag_noun_bits;
   nounloop(i)
@@ -893,7 +893,7 @@ static char *build_position(word prep,word name)
    Edition does, for what the player carries or wears too */
 static rbool shows_position(int parent)
 {
-  return (parent!=1 && parent!=1000) || aver>=AGTME10;
+  return (parent!=LOC_PLAYER && parent!=LOC_WORN) || aver>=AGTME10;
 }
 
 static void print_obj_where(int obj,int ind_lev,rbool sdesc_flag)
@@ -1166,8 +1166,8 @@ int it_contents(integer obj)
   if (tnoun(obj)) return noun[obj-first_noun].contents;
   else if (troom(obj)) return room[obj-first_room].contents;
   else if (tcreat(obj)) return creature[obj-first_creat].contents;
-  else if (obj==1) return player_contents;
-  else if (obj==1000) return player_worn;
+  else if (obj==LOC_PLAYER) return player_contents;
+  else if (obj==LOC_WORN) return player_worn;
   else return 0;
 }
 

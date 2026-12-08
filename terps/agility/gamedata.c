@@ -841,12 +841,12 @@ void build_verblist(void)
 
 void set_verbflag(void)
 {
-  verbflag[14]|=VERB_MULTI;  /* throw */
-  verbflag[29]|=VERB_MULTI;  /* put */
-  verbflag[33]|=VERB_MULTI;  /* get */
-  verbflag[41]|=VERB_MULTI;  /* drop */
-  verbflag[51]|=VERB_MULTI;  /* wear */
-  verbflag[52]|=VERB_MULTI;  /* remove */
+  verbflag[VERB_THROW]|=VERB_MULTI;  /* throw */
+  verbflag[VERB_PUT]|=VERB_MULTI;  /* put */
+  verbflag[VERB_GET]|=VERB_MULTI;  /* get */
+  verbflag[VERB_DROP]|=VERB_MULTI;  /* drop */
+  verbflag[VERB_WEAR]|=VERB_MULTI;  /* wear */
+  verbflag[VERB_REMOVE]|=VERB_MULTI;  /* remove */
 }
 
 
@@ -879,7 +879,9 @@ void reinit_dict(void)
   auxsyn[0]=synptr;
   addsyn(-1);
   
-  /* Both lists must name the same verbs in the same order */
+  /* Both lists must name the same verbs in the same order, the order of
+     verb_id (agility.h) */
+  assert(verb_entries(verbdef)==VERB_DIR_ADDR && VERB_DIR_ADDR==BASE_VERB-1);
   assert(verb_entries(dutch_verbdef)==verb_entries(verbdef));
   enter_verbs(1,dutch_agt ? dutch_verbdef : verbdef);
   set_verbflag(); /* Do additional verbflag initialization */
@@ -1082,8 +1084,8 @@ char *objname(int i)  /* returns malloc'd name string of object i */
     return rstrdup(dict[-i]);
   if (i==0)
     return rstrdup("....");
-  if (i==1) return rstrdup("*Self*");
-  if (i==1000) return rstrdup("*Worn*");
+  if (i==LOC_PLAYER) return rstrdup("*Self*");
+  if (i==LOC_WORN) return rstrdup("*Worn*");
   if (i>=first_room && i<=maxroom)
     return rstrdup(room[i-first_room].name);
   if ( (i>=first_noun && i<=maxnoun) || (i>=first_creat && i<=maxcreat) ) 

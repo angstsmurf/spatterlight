@@ -80,9 +80,9 @@ rbool argvalid(int argtype,int arg)
     if (tnoun(arg)) return (argtype&AGT_ITEM)!=0;
     if (troom(arg)) return (argtype&AGT_ROOM)!=0;
     if (arg==0) return (argtype&AGT_NONE)!=0;
-    if (arg==1) return (argtype&AGT_SELF)!=0;
+    if (arg==LOC_PLAYER) return (argtype&AGT_SELF)!=0;
     if (tcreat(arg)) return (argtype&AGT_CREAT)!=0;
-    if (arg==1000) return (argtype&AGT_WORN)!=0;
+    if (arg==LOC_WORN) return (argtype&AGT_WORN)!=0;
     return 0;
   }
   else switch(argtype) 

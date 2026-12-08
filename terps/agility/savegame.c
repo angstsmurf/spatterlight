@@ -42,7 +42,7 @@ void init_vals(void)
   player_contents=player_worn=0;
   for(i=0;i<=maxnoun-first_noun;i++) {
     if (player_has(i+first_noun)) totwt+=noun[i].weight;
-    if (noun[i].location==1) totsize+=noun[i].size;
+    if (noun[i].location==LOC_PLAYER) totsize+=noun[i].size;
     noun[i].something_pos_near_noun=0;
     noun[i].contents=noun[i].next=0;
   }

@@ -139,8 +139,8 @@ char *classic_save_text(long *len)
   out(w, "%d", treas_room);
   out(w, "%ld", max_score);
   out(w, "%d", max_lives - curr_lives + 1);    /* lives used + 1 */
-  out(w, "%d", count_at(1));
-  out(w, "%d", count_at(1000));
+  out(w, "%d", count_at(LOC_PLAYER));
+  out(w, "%d", count_at(LOC_WORN));
   out_bool(w, verboseflag, "verbose", "brief");
   out(w, "%d", loc + first_room);
   for (i = 0; i <= 255; i++)

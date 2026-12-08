@@ -1089,9 +1089,9 @@ void list_viewable(void)
 
   if (room[loc].pict!=0) 
     listpictname("scene");
-  contloop(i,1)
+  contloop(i,LOC_PLAYER)
     listpict(i);
-  contloop(i,1000)
+  contloop(i,LOC_WORN)
     listpict(i);
   contloop(i,loc+first_room)
     listpict(i);

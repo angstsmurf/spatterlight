@@ -158,13 +158,37 @@ typedef enum {fNONE,
 
 
 
+/* The player as a location: things carried are at LOC_PLAYER (which is
+   also "the player" or "self" as an object), things worn at LOC_WORN. */
+#define LOC_PLAYER 1
+#define LOC_WORN 1000
+
 #define OLD_VERB 59    /* Number of built in verbs in original interpreters-- 
 			  this number includes ANY, which is verb 0. */
-#define DIR_ADDR_CODE (OLD_VERB+17)  /* Verb ID used for direct address */
+#define DIR_ADDR_CODE VERB_DIR_ADDR  /* Verb ID used for direct address */
 #define AUX_VERB 18    /* Additional verbs supported by the interpreter */
 #define BASE_VERB (OLD_VERB+AUX_VERB)  /* Total number of built-in verbs */
 #define DUMB_VERB (DVERB+MAX_SUB)  /* Number of dummy verbs and subroutines */
 #define TOTAL_VERB (BASE_VERB+DUMB_VERB)  /* Total count of verbs */
+
+/* The built-in verbs, numbered as verbdef[] (gamedata.c) lists them;
+   0 is ANY.  The first OLD_VERB-1 are the original interpreters' own. */
+typedef enum {
+  VERB_ANY, VERB_NORTH, VERB_SOUTH, VERB_EAST, VERB_WEST, VERB_NORTHEAST,
+  VERB_NORTHWEST, VERB_SOUTHEAST, VERB_SOUTHWEST, VERB_UP, VERB_DOWN,
+  VERB_ENTER, VERB_EXIT, VERB_SPECIAL, VERB_THROW, VERB_OPEN, VERB_CLOSE,
+  VERB_LOCK, VERB_UNLOCK, VERB_LOOK, VERB_EXAMINE, VERB_CHANGE_LOCATIONS,
+  VERB_READ, VERB_EAT, VERB_DRINK, VERB_SCORE, VERB_ATTACK, VERB_WAIT,
+  VERB_YELL, VERB_PUT, VERB_QUIT, VERB_TELL, VERB_INVENTORY, VERB_GET,
+  VERB_ASK, VERB_TURN, VERB_PUSH, VERB_PULL, VERB_PLAY, VERB_LIST, VERB_SHOW,
+  VERB_DROP, VERB_LISTEXIT, VERB_BRIEF, VERB_VERBOSE, VERB_SAVE, VERB_RESTORE,
+  VERB_LIGHT, VERB_EXTINGUISH, VERB_FIRE, VERB_HELP, VERB_WEAR, VERB_REMOVE,
+  VERB_SCRIPT, VERB_UNSCRIPT, VERB_MAGIC_WORD, VERB_VIEW, VERB_AFTER,
+  VERB_INSTRUCTIONS, VERB_AGAIN, VERB_RESTART, VERB_OOPS, VERB_UNDO,
+  VERB_NOTIFY, VERB_LISTEXIT_ON, VERB_LISTEXIT_OFF, VERB_AGILDEBUG, VERB_LOG,
+  VERB_LOGOFF, VERB_REPLAY, VERB_REPLAY_STEP, VERB_MENU, VERB_REPLAY_FAST,
+  VERB_SOUND_ON, VERB_SOUND_OFF, VERB_INTRODUCTION, VERB_DIR_ADDR
+} verb_id;
 
 
 /* The following numbers refer to the ideal code we are translating into,

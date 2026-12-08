@@ -159,7 +159,7 @@ void move_in_dir(int obj, int dir)
   if (!troom(r)) {writeln("GAME ERROR: Object not in a room."); return;}
   r=room[r-first_room].path[dir-1];
   if (!troom(r)) return; /* Can't go that way; Fail silently */
-  if (obj==1) 
+  if (obj==LOC_PLAYER) 
     goto_room(r);
   else 
     it_move(obj,r);
@@ -273,7 +273,7 @@ static int open_loc(int item)
   long cnt;
 
   i=it_loc(item);
-  for(cnt=0; i>maxroom && i!=1000 && it_open(i) && cnt<40000L; cnt++)
+  for(cnt=0; i>maxroom && i!=LOC_WORN && it_open(i) && cnt<40000L; cnt++)
     i=it_loc(i);
   return i;
 }
@@ -282,9 +282,9 @@ static int obj_cond(int op, int obj, int arg)
 {
   switch(op) {
     case 0:cret(in_scope_noflag(obj));  /* Present */
-    case 1:cret(is_within(obj,1000,1));  /* IsWearing */
-    case 2:cret(is_within(obj,1,1)); 
-        /* if (PURE_WEAR)  return (it_loc(obj)==1); else */
+    case 1:cret(is_within(obj,LOC_WORN,1));  /* IsWearing */
+    case 2:cret(is_within(obj,LOC_PLAYER,1)); 
+        /* if (PURE_WEAR)  return (it_loc(obj)==LOC_PLAYER); else */
     case 3:cret(it_loc(obj)==0);  /* Nowhere */
     case 4:cret(it_loc(obj)!=0);
     case 5:cret(!player_has(obj) && in_scope(obj));
@@ -318,7 +318,7 @@ static int exec_cond(int op, int arg1, int arg2)
     case 2: cret(loc+first_room<arg1); 
     case 3: return musiccmd(-1,-1); /* SongPlaying */
     case 4: return musiccmd(-2,-1); /* SoundIsOn */
-    case 5: cret(vb<=13 && vb>0 && 
+    case 5: cret(vb<=VERB_SPECIAL && vb>0 && 
 		 room[loc].path[vb-1]>=first_room);/*DirOK*/
     case 6: cret(vb==arg1);  /* DirectionIs */
     case 7: cret(loc+first_room>=arg1 && 
@@ -335,9 +335,9 @@ static int exec_cond(int op, int arg1, int arg2)
     case 16: cret(player_worn!=0);  /* WearSome */
     case 18: cret(player_worn==0); /* WearNo */
     case 17:          /* CarryTreas */
-      contloop(i,1)
+      contloop(i,LOC_PLAYER)
 	if (tnoun(i) && noun[i-first_noun].points>=arg1) return 1;
-      contloop(i,1000)
+      contloop(i,LOC_WORN)
 	if (tnoun(i) && noun[i-first_noun].points>=arg1) return 1;	
       return 0;
     case 19:cret(load_weight()==arg1);
@@ -397,7 +397,7 @@ static int exec_cond(int op, int arg1, int arg2)
     case 96:cret(yesno("Yes or no? "));
     case 97:cret(!yesno("Yes or no? "));
     /* The Dutch RUN.EXE does not count ENTER/EXIT with a noun as a direction */
-    case 98:cret(vb>0 && vb<=13 && !(dutch_agt && (vb==11 || vb==12) && dobj>0));
+    case 98:cret(vb>0 && vb<=VERB_SPECIAL && !(dutch_agt && (vb==VERB_ENTER || vb==VERB_EXIT) && dobj>0));
     case 99:cret(tcreat(dobj));
     case 100:cretc(dobj,gender==2); /* man */
     case 101:cretc(dobj,gender==1); /* woman */
@@ -500,12 +500,12 @@ static void exec_action(int op,int arg1,int arg2)
     case 1007:get_obj(agt_var[arg1]);break;
     case 1008:msgout(agt_var[arg1],1);break;
     case 1009:get_obj(arg1);break;
-    case 1010:get_obj(arg1);it_move(arg1,1000);break;
+    case 1010:get_obj(arg1);it_move(arg1,LOC_WORN);break;
     case 1011:drop_obj(arg1);break;
     case 1012:
-      if (it_loc(arg1)==1000) {
+      if (it_loc(arg1)==LOC_WORN) {
 	if (PURE_WEAR) drop_obj(arg1);
-	else it_move(arg1,1);
+	else it_move(arg1,LOC_PLAYER);
       }
       break;
     case 1013:fontcmd(0,arg1-1);break;  /* Load font */
@@ -551,19 +551,19 @@ static void exec_action(int op,int arg1,int arg2)
     case 1036:delta_time=arg1;break;
       /* 1037 and 1038 are subroutine commands */
     case 1039:get_obj(dobj);break;
-    case 1040:it_move(dobj,1000);break;
+    case 1040:it_move(dobj,LOC_WORN);break;
     case 1041:drop_obj(dobj);break;
     case 1042:
-      if (it_loc(dobj)==1000) {
-	if (PURE_WEAR) it_move(dobj,1);
+      if (it_loc(dobj)==LOC_WORN) {
+	if (PURE_WEAR) it_move(dobj,LOC_PLAYER);
 	else drop_obj(dobj);
       }
       break;
     case 1043: /* drop all */
-      safecontloop(i,j,1) drop_obj(i);
+      safecontloop(i,j,LOC_PLAYER) drop_obj(i);
       break;
     case 1044: /* remove all */
-      safecontloop(i,j,1000) drop_obj(i);
+      safecontloop(i,j,LOC_WORN) drop_obj(i);
       break;
     case 1045:deadflag=1;break;
     case 1046:it_move(arg1,loc+first_room);break;
@@ -574,7 +574,7 @@ static void exec_action(int op,int arg1,int arg2)
     case 1051:
       /* SendAllToRoom: only what the player carries; worn things stay
 	 worn (as in AGT 1.35 RUN.EXE) */
-      safecontloop(i,j,1) it_move(i,arg1);
+      safecontloop(i,j,LOC_PLAYER) it_move(i,arg1);
       break;
     case 1052:
       nounloop(i)

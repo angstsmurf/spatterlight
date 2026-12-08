@@ -147,7 +147,7 @@ static void v_noun(int vc,parse_rec *nounrec)
     return;
   }
   if (matchclass(dobj,room[loc].key)) { /* SPECIAL triggered */    
-    v_go(13);
+    v_go(VERB_SPECIAL);
     return;
   }
   if (vc==4) {
@@ -289,7 +289,7 @@ static int can_wear(parse_rec *objrec)
   if (!it_canmove(objrec->obj)) {
     sysmsgd(202,"$You$ can't move $the_n$$noun$.",objrec);
   }
-  n=check_fit(objrec->obj,1000);
+  n=check_fit(objrec->obj,LOC_WORN);
   if (n==FIT_OK /* || n>=FIT_SIZE */ )  return 1;
   sysmsgd(37+n,errs[n-1],objrec);
   return 0;
@@ -306,7 +306,7 @@ static int can_carry(parse_rec *objrec)
     "$You're$ carrying too much to also carry $the_n$$noun$."};
   int n;
 
-  n=check_fit(objrec->obj,1);
+  n=check_fit(objrec->obj,LOC_PLAYER);
   if (n==FIT_OK) return 1;
   sysmsgd(30+n-1,errs[n-1],objrec);
   return 0;
@@ -363,7 +363,7 @@ static int v_get(parse_rec *objrec)
 	     "$You$ can't pick $the_n$$noun$ up.", objrec );
       return 0;
     }
-  if (it_loc(obj)==1)
+  if (it_loc(obj)==LOC_PLAYER)
     {sysmsgd(27,"$You$ already have $the_n$$noun$.",objrec);return 1;}
   if (!can_carry(objrec)) return 0;
   get_obj(obj);
@@ -381,11 +381,11 @@ static int v_remove(parse_rec *objrec)
     if (player_worn==0) {
       sysmsgd(46,"$You're$ not wearing anything.",objrec);
       return 0;}
-    safecontloop(i,j,1000)
+    safecontloop(i,j,LOC_WORN)
       if (it_canmove(i)) {
 	parse_rec tmp;
 	if (PURE_WEAR) drop_obj(i);
-	else it_move(i,1);  /* Really need to check to make sure
+	else it_move(i,LOC_PLAYER);  /* Really need to check to make sure
 			       we haven't exceeded weight requirement 
 			     here */
 	make_parserec(i,&tmp);
@@ -393,7 +393,7 @@ static int v_remove(parse_rec *objrec)
       }
     return 1;
   }  
-  if (it_loc(obj)!=1000) 
+  if (it_loc(obj)!=LOC_WORN) 
     {sysmsgd(213,"$You're$ not wearing that.",objrec);return 0;}
   if (!it_canmove(obj)) {
     sysmsgd(201,"$You're$ not able to remove $the_n$$noun$.",objrec);return 0;
@@ -420,7 +420,7 @@ static void v_drop(parse_rec *objrec)
   if (obj==ALL_MARK) {    
     if (player_contents==0) 
       sysmsgd(45,"$You$ don't have anything to drop.",objrec);
-    else safecontloop(i,j,1) {
+    else safecontloop(i,j,LOC_PLAYER) {
       parse_rec tmp;
       make_parserec(i,&tmp);
       drop_obj(i);
@@ -434,7 +434,7 @@ static void v_drop(parse_rec *objrec)
     sysmsgd(200,"$You're$ not able to $verb$ $the_n$$noun$.",objrec);
     return;
   }
-  if (it_loc(obj)==1000) {
+  if (it_loc(obj)==LOC_WORN) {
     sysmsgd(216,"(Taking it off first)",objrec);
   }
   drop_msg(objrec);
@@ -450,12 +450,12 @@ static void v_wear(parse_rec *objrec)
   if (objrec->info==D_ALL) {
     cnt=0;
     nounloop(i) 
-      if (noun[i].location!=1000 && visible(i+first_noun) && 
+      if (noun[i].location!=LOC_WORN && visible(i+first_noun) && 
 	  noun[i].wearable) {
 	parse_rec tmp;
 	make_parserec(i+first_noun,&tmp);
 	if (can_wear(&tmp)) {
-	  it_move(i+first_noun,1000);
+	  it_move(i+first_noun,LOC_WORN);
 	  sysmsgd(42,"$You$ put on $the_n$$adjective$ $noun$.",&tmp);
 	}
 	cnt++;
@@ -470,11 +470,11 @@ static void v_wear(parse_rec *objrec)
 	    "$You$ can't wear that.",objrec);
     return;
   }
-  if (it_loc(obj)==1000)
+  if (it_loc(obj)==LOC_WORN)
     {sysmsgd(37,"$You$ $are$ already wearing $the_n$$noun$.",objrec);return;}
   if (!can_wear(objrec)) return;
   sysmsgd(42,"$You$ put on $the_n$$noun$.",objrec);
-  it_move(obj,1000);
+  it_move(obj,LOC_WORN);
 }
 
 static int do_lock(uchar l_or_u,
@@ -539,7 +539,7 @@ static int do_lock(uchar l_or_u,
     return 0;
   }
   if (!matchclass(iobj,noun[dnoun].key)) { 
-    alt_sysmsg( l_or_u ? (vb==15?80:111) : 121,  /* vb 15 is OPEN */
+    alt_sysmsg( l_or_u ? (vb==VERB_OPEN?80:111) : 121,
 		"$The_o$$object$ doesn't fit.",nounrec,objrec); 
     return 0;
   }
@@ -664,7 +664,7 @@ static void v_turn(word prep, parse_rec *nounrec)
     return;
   }
   if (matchclass(dobj,room[loc].key)) { /* SPECIAL triggered */    
-    v_go(13);
+    v_go(VERB_SPECIAL);
     return;
   }
   if (!tnoun(dobj)) { /* This should be redundant */
@@ -844,7 +844,7 @@ static rbool v_put(parse_rec *nounrec,word prep,
     return 0;
   }
   if (player_has(iobj) && !in_prep) {
-    alt_sysmsg(is_within(iobj,1,0)?68:69,
+    alt_sysmsg(is_within(iobj,LOC_PLAYER,0)?68:69,
 	   "$You$ can't put $the_n$$noun$ $prep$ something that $you$ "
 	   "$are$ carrying.",nounrec,objrec);
     return 0;
@@ -856,7 +856,7 @@ static rbool v_put(parse_rec *nounrec,word prep,
 		   nounrec,objrec);
 	return 0;
     }
-    if (it_loc(dobj)==1000)
+    if (it_loc(dobj)==LOC_WORN)
       alt_sysmsg(216,"(Taking $n_indir$ off first)",nounrec,objrec);
     it_move(dobj,iobj);
   }
@@ -870,7 +870,7 @@ static rbool v_put(parse_rec *nounrec,word prep,
       if (!v_put(nounrec,ext_code[win],&parent_rec,1)) return 0;
     }
     else { 
-      if (it_loc(dobj)==1000) 
+      if (it_loc(dobj)==LOC_WORN) 
 	alt_sysmsg(216,"(Taking $n_indir$ off first)",nounrec,objrec);
       drop_obj(dobj);
     }
@@ -920,7 +920,7 @@ static void v_throw(parse_rec *nounrec,word prep,parse_rec *objrec)
 	       nounrec,objrec);
 	return;
       }
-      if (it_loc(dobj)==1000) 
+      if (it_loc(dobj)==LOC_WORN) 
 	alt_sysmsg(216,"(Taking it off first)",nounrec,objrec);
 
       if (tnoun(dobj) && noun[dobj-first_noun].drinkable) {
@@ -960,11 +960,11 @@ void v_inventory(void)
 {
   if (player_contents!=0) {
     sysmsg(130,"$You're$ carrying:");
-    print_contents(1,1);   /* obj=1=self, ind_lev=1 */
+    print_contents(LOC_PLAYER,1);   /* ind_lev=1 */
   } else sysmsg(131,"$You$ $are$ empty-handed.");    
   if (player_worn!=0) {
     sysmsg(132,"$You're$ wearing:");
-    print_contents(1000,1);
+    print_contents(LOC_WORN,1);
   }
 }	
 
@@ -1056,26 +1056,26 @@ static int checkgram(int vb,int dobj,word prep, int iobj, rbool redir_flag)
      object (AGT 1.7 SPECIALS.PA4), so PUSH BEHIND TREE is PUSH TREE:
      Two Ways' own solution opens its hidden path with LOOK BEHIND TREE,
      LOOK being a room synonym of PUSH there. */
-  if (prep>0 && vb==36 && aver<=AGTCLASS && PURE_GRAMMAR) prep=0;
+  if (prep>0 && vb==VERB_PUSH && aver<=AGTCLASS && PURE_GRAMMAR) prep=0;
   if (prep>0 && !(redir_flag && syntbl[preplist[vb]]==0)) 
       {
 	for(i=preplist[vb];syntbl[i]!=0 && syntbl[i]!=prep;i++);
 	if (syntbl[i]!=prep) { 
 	  msgnum=191;
-	  if (vb==15) msgnum=74;  /* Open */
-	  if (vb==17) msgnum=116; /* Lock */
-	  if (vb==14) msgnum=48;  /* Throw */
+	  if (vb==VERB_OPEN) msgnum=74;  /* Open */
+	  if (vb==VERB_LOCK) msgnum=116; /* Lock */
+	  if (vb==VERB_THROW) msgnum=48;  /* Throw */
 	  sysmsg(msgnum,"$Verb$ doesn't take $prep$ as a preposition.");
 	  return -1;
 	}
   }
   if (iobj==ALL_MARK) {
     sysmsg(199,"You can't use ALL as an indirect object");return -1;}
-  if (dobj==ALL_MARK && vb!=33 && vb!=41 && vb!=51 && vb!=52) {
+  if (dobj==ALL_MARK && vb!=VERB_GET && vb!=VERB_DROP && vb!=VERB_WEAR && vb!=VERB_REMOVE) {
     /* i.e. verb is not GET,DROP,WEAR,REMOVE */
     msgnum=5;
-    if (vb==31) msgnum=155; /* Talk */
-    if (vb==34) msgnum=160; /* Ask */
+    if (vb==VERB_TELL) msgnum=155; /* Talk */
+    if (vb==VERB_ASK) msgnum=160; /* Ask */
     sysmsg(msgnum,"You can't use ALL with '$verb$'.");return -1;}
   return 0;
 }
@@ -1093,7 +1093,7 @@ static rbool verify_scope(int vb,parse_rec *nounrec,
       /* No objects (and we've already checked the grammar in 
 	 a previous routine) */
 
-  if (vb==31 || vb==34)  /* TELL, ASK */
+  if (vb==VERB_TELL || vb==VERB_ASK)  /* TELL, ASK */
     return 1;  /* These verbs handle this themselves */
 
   if (dobj==0) {    
@@ -1102,24 +1102,24 @@ static rbool verify_scope(int vb,parse_rec *nounrec,
   }
   if (dobj!=ALL_MARK && !genvisible(nounrec) 
       && !(it_door(dobj,nounrec->noun) &&  /* DOOR object handling */
-	   (vb==33 || vb==15 || vb==16 || vb==17 || vb==18
-  	      || vb==29 || vb==24 || vb==22 || vb==21))) {
+	   (vb==VERB_GET || vb==VERB_OPEN || vb==VERB_CLOSE || vb==VERB_LOCK || vb==VERB_UNLOCK
+  	      || vb==VERB_PUT || vb==VERB_DRINK || vb==VERB_READ || vb==VERB_CHANGE_LOCATIONS))) {
     msgnum=3;
-    if (vb==33) msgnum=28; /* Get */
-    if (vb==29) msgnum=63; /* Put */
-    if (vb==15) msgnum=75; /* Open */
-    if (vb==16) msgnum=86; /* Close */
-    if (vb==24) msgnum=126; /* Drink */
-    if (vb==22) msgnum=133; /* Read */
-    if (vb==21) msgnum=179; /* Change_Locations */
+    if (vb==VERB_GET) msgnum=28; /* Get */
+    if (vb==VERB_PUT) msgnum=63; /* Put */
+    if (vb==VERB_OPEN) msgnum=75; /* Open */
+    if (vb==VERB_CLOSE) msgnum=86; /* Close */
+    if (vb==VERB_DRINK) msgnum=126; /* Drink */
+    if (vb==VERB_READ) msgnum=133; /* Read */
+    if (vb==VERB_CHANGE_LOCATIONS) msgnum=179; /* Change_Locations */
     sysmsg(msgnum,"$You$ don't see any $noun$ here.");
     return 0;
   }
 
-  if (prep!=0 && vb!=35) { /* verb 35 is TURN e.g. ON|OFF */
+  if (prep!=0 && vb!=VERB_TURN) { /* TURN takes ON|OFF */
     if (iobj==0) {
       msgnum=214;
-      if (vb==29) msgnum=70; /* Put */
+      if (vb==VERB_PUT) msgnum=70; /* Put */
       sysmsg(msgnum,"What do $you$ want to $verb$ $the_n$$noun$ $prep$?");
       return 0;
     }
@@ -1129,8 +1129,8 @@ static rbool verify_scope(int vb,parse_rec *nounrec,
     }
     if (iobj!=ALL_MARK && !genvisible(objrec)) {
       msgnum=4;
-      if (vb==15) msgnum=76; /* Open */
-      if (vb==18) msgnum=207; /* Unlock */
+      if (vb==VERB_OPEN) msgnum=76; /* Open */
+      if (vb==VERB_UNLOCK) msgnum=207; /* Unlock */
       sysmsg(msgnum,"$You$ don't see any $object$ here.");
       return 0;
     }
@@ -1286,7 +1286,7 @@ void exec_verb(void)
     else 
       sysmsg(192,"$The_name$$name$ doesn't want to.");
   }
-  else if (vb==19 && dobj==0 && prep==0 && iobj==0) 
+  else if (vb==VERB_LOOK && dobj==0 && prep==0 && iobj==0) 
     /* LOOK: Doesn't matter if turn is done. */
     v_look();
   else if (!turndone) {  
@@ -1298,21 +1298,21 @@ void exec_verb(void)
 
     if (!verify_scope(vb,dobj_rec,prep,iobj_rec)) return;
 
-    if (vb<13 && vb>0) v_go(vb);
+    if (vb<VERB_SPECIAL && vb>0) v_go(vb);
     else switch(vb) {
 	
-	case 14: v_throw(dobj_rec,prep,iobj_rec);break;
-	case 29: v_put(dobj_rec,prep,iobj_rec,0);break;
+	case VERB_THROW: v_throw(dobj_rec,prep,iobj_rec);break;
+	case VERB_PUT: v_put(dobj_rec,prep,iobj_rec,0);break;
 
        /* _with_ verbs */
-	case 15: v_open(dobj_rec,iobj_rec);break;
-	case 16: v_close(dobj_rec);break;
-	case 17: v_lock(0,dobj_rec,iobj_rec);break; /* LOCK */
-	case 18: v_lock(1,dobj_rec,iobj_rec);break; /* UNLOCK */
-	case 36: v_noun(0,dobj_rec);break; /* PUSH (WITH);Ignore indir object*/
+	case VERB_OPEN: v_open(dobj_rec,iobj_rec);break;
+	case VERB_CLOSE: v_close(dobj_rec);break;
+	case VERB_LOCK: v_lock(0,dobj_rec,iobj_rec);break; /* LOCK */
+	case VERB_UNLOCK: v_lock(1,dobj_rec,iobj_rec);break; /* UNLOCK */
+	case VERB_PUSH: v_noun(0,dobj_rec);break; /* PUSH (WITH);Ignore indir object*/
 
-	case 26: v_attack(0,dobj_rec,iobj_rec);break;
-	case 49: 
+	case VERB_ATTACK: v_attack(0,dobj_rec,iobj_rec);break;
+	case VERB_FIRE: 
 	  if (prep==ext_code[wwith])
 	    v_attack(1,dobj_rec,iobj_rec); /* SHOOT WITH */
 	  else 
@@ -1320,102 +1320,102 @@ void exec_verb(void)
 	  break;
 
        /* _about_ verbs */
-	case 31: v_talk(0,dobj_rec,iobj_rec);break; /* TELL */
-	case 34: v_talk(1,dobj_rec,iobj_rec);break; /* ASK */	  
+	case VERB_TELL: v_talk(0,dobj_rec,iobj_rec);break; /* TELL */
+	case VERB_ASK: v_talk(1,dobj_rec,iobj_rec);break; /* ASK */	  
 
-	case 28: v_yell();break;
-	case 27: 
+	case VERB_YELL: v_yell();break;
+	case VERB_WAIT: 
 	  sysmsg(149,"Time passes...");
 	  break;            /* wait */
-	case 55: v_go(13);break;  /* magic_word */
+	case VERB_MAGIC_WORD: v_go(VERB_SPECIAL);break;  /* magic_word */
 
-        /* case 19: v_look();break;  -- this is moved up above */
+        /* case VERB_LOOK: v_look();break;  -- this is moved up above */
 
-	case 50: runptr(loc,help_ptr,"Sorry, you're on your own here.",
+	case VERB_HELP: runptr(loc,help_ptr,"Sorry, you're on your own here.",
 			2,NULL,NULL);
 	  break;   /* HELP */
-	case 32: v_inventory();break;
-	case 56: v_view(dobj_rec); break;  /* VIEW */
-	case 35:
+	case VERB_INVENTORY: v_inventory();break;
+	case VERB_VIEW: v_view(dobj_rec); break;  /* VIEW */
+	case VERB_TURN:
 	  if (prep>0) 
 	    v_turn(prep,dobj_rec); /* TURN ON|OFF */
 	  else 
 	    v_noun(2,dobj_rec); /* TURN */
 	  break;
-	case 20: v_examine(dobj_rec);break;
-	case 22: v_read(dobj_rec);break;
-	case 23: v_eat(0,dobj_rec);break;  /* EAT */
-	case 24: v_eat(1,dobj_rec);break;  /* DRINK */
-	case 37: v_noun(1,dobj_rec);break;   /* PULL  */
-	case 38: v_noun(3,dobj_rec);break;  /* PLAY */
-	case 47: v_light(1,dobj_rec);break;   /* LIGHT */
-	case 48: v_light(0,dobj_rec);break;   /* EXTINGUISH */
-	case 21: v_noun(4,dobj_rec);break; /* Change Location */
+	case VERB_EXAMINE: v_examine(dobj_rec);break;
+	case VERB_READ: v_read(dobj_rec);break;
+	case VERB_EAT: v_eat(0,dobj_rec);break;  /* EAT */
+	case VERB_DRINK: v_eat(1,dobj_rec);break;  /* DRINK */
+	case VERB_PULL: v_noun(1,dobj_rec);break;   /* PULL  */
+	case VERB_PLAY: v_noun(3,dobj_rec);break;  /* PLAY */
+	case VERB_LIGHT: v_light(1,dobj_rec);break;   /* LIGHT */
+	case VERB_EXTINGUISH: v_light(0,dobj_rec);break;   /* EXTINGUISH */
+	case VERB_CHANGE_LOCATIONS: v_noun(4,dobj_rec);break; /* Change Location */
 
-	case 51: v_wear(dobj_rec);break;
-	case 33: v_get(dobj_rec);break;    /* ? */
-	case 52: v_remove(dobj_rec);break;
-	case 41: v_drop(dobj_rec);break;
+	case VERB_WEAR: v_wear(dobj_rec);break;
+	case VERB_GET: v_get(dobj_rec);break;    /* ? */
+	case VERB_REMOVE: v_remove(dobj_rec);break;
+	case VERB_DROP: v_drop(dobj_rec);break;
 
-        case 19: v_look();break;
-	case 25: print_score();break;
-	case 30: cmd_saveable=0; v_quit();break;
-	  /* case 40:  SHOW --> default message */
-        case 39: 
-	case 42: v_listexit();break;
-	case 43: cmd_saveable=0; verboseflag=0;  /* BRIEF */
+        case VERB_LOOK: v_look();break;
+	case VERB_SCORE: print_score();break;
+	case VERB_QUIT: cmd_saveable=0; v_quit();break;
+	  /* case VERB_SHOW:  SHOW --> default message */
+        case VERB_LIST: 
+	case VERB_LISTEXIT: v_listexit();break;
+	case VERB_BRIEF: cmd_saveable=0; verboseflag=0;  /* BRIEF */
           writeln(
 	   "[Now in BRIEF mode (room descriptions will only be printed"
 		  " when they are entered the first time)]");
 	  break;
-	case 44:
+	case VERB_VERBOSE:
 	  cmd_saveable=0; verboseflag=1;v_look();  /* VERBOSE */
 	  writeln("[Now in VERBOSE mode (room descriptions will be"
 		  " printed every time you enter a room)]");
 	  break;
-	case 45: cmd_saveable=0;savegame();break;
-	case 46: cmd_saveable=0;doing_restore=1; return;break;
-	case 53: cmd_saveable=0;script(1);break;
-	case 54: cmd_saveable=0;script(0);break;
-	case 58:         /* INSTRUCTIONS */
+	case VERB_SAVE: cmd_saveable=0;savegame();break;
+	case VERB_RESTORE: cmd_saveable=0;doing_restore=1; return;break;
+	case VERB_SCRIPT: cmd_saveable=0;script(1);break;
+	case VERB_UNSCRIPT: cmd_saveable=0;script(0);break;
+	case VERB_INSTRUCTIONS:         /* INSTRUCTIONS */
 	  agt_clrscr();
 	  print_instructions(hold_fc); 
 	  close_ins_file();
 	  break;
-	case (OLD_VERB+1): cmd_saveable=0; /* RESTART */
+	case VERB_RESTART: cmd_saveable=0; /* RESTART */
 	  if (restart_state==NULL) 
 	   writeln("Sorry, too little memory to support RESTART.");
 	  else {doing_restore=2;return;}
-	case (OLD_VERB+4): cmd_saveable=0;    /* NOTIFY */
+	case VERB_NOTIFY: cmd_saveable=0;    /* NOTIFY */
 	  notify_flag=!notify_flag; 
 	  if (notify_flag) writeln("Score notification is now on.");
 	 else writeln("Score notification is now off."); break; 
-	case (OLD_VERB+5): listexit_flag=1;
+	case VERB_LISTEXIT_ON: listexit_flag=1;
 	  writeln("[LISTEXIT mode on: room exits will be listed.]");
 	  break; /* LISTEXIT ON */
-	case (OLD_VERB+6): listexit_flag=0;
+	case VERB_LISTEXIT_OFF: listexit_flag=0;
 	  writeln("[LISTEXIT mode off: room exits will not be listed.]");
 	  break; 
-	case (OLD_VERB+7):  /* AGILDEBUG */
+	case VERB_AGILDEBUG:  /* AGILDEBUG */
 	  if (debug_mode) get_debugcmd();
 	  else writeln("Nice try.");
 	  break;
-	case (OLD_VERB+8): /* LOG, LOG ON */
+	case VERB_LOG: /* LOG, LOG ON */
 	  logon();break;
-	case (OLD_VERB+9): /* LOG OFF */
+	case VERB_LOGOFF: /* LOG OFF */
 	  if (logflag&2) break; /* We're replaying; ignore. */
 	  if (logflag&1) close_pfile(log_out,5);
 	  logflag=0;break;
-	case (OLD_VERB+10): /* REPLAY n */
+	case VERB_REPLAY: /* REPLAY n */
 	  fast_replay=0;
 	  replay(dobj_rec->num);break;
-	case (OLD_VERB+11): /* REPLAY STEP */
+	case VERB_REPLAY_STEP: /* REPLAY STEP */
 	  fast_replay=0;
 	  replay(-1);break;
-        case (OLD_VERB+13): /* REPLAY FAST */
+        case VERB_REPLAY_FAST: /* REPLAY FAST */
 	  fast_replay=1;
 	  replay(0); break;
-	case (OLD_VERB+12): /* MENU */
+	case VERB_MENU: /* MENU */
 	  if (verbmenu==NULL) {
 	    writeln("Sorry, but menus are not supported by this game.");
 	    menu_mode=0;
@@ -1427,14 +1427,14 @@ void exec_verb(void)
 	  }
 	  menu_mode=!menu_mode;
 	  break;
-	case 57: /* AFTER ?!? */
+	case VERB_AFTER: /* AFTER ?!? */
 	  writeln("INTERNAL ERROR: Invalid execution of AFTER");
 	  break;
-	case (OLD_VERB+14): /* SOUND ON */
+	case VERB_SOUND_ON: /* SOUND ON */
 	  musiccmd(8,0);break;
-	case (OLD_VERB+15): /* SOUND OFF */
+	case VERB_SOUND_OFF: /* SOUND OFF */
 	  musiccmd(9,0);break;
-        case (OLD_VERB+16):  /* INTRO */
+        case VERB_INTRODUCTION:  /* INTRO */
 	  agt_clrscr();
 	  print_descr(intro_ptr,1);
 	  break;
@@ -1594,18 +1594,18 @@ int check_obj(parse_rec *act, int verbid,
       case 51:  /* WEAR */
 	if (do_disambig==1)
 	  if (tnoun(dobj) && visible(dobj) && noun[dobj-first_noun].wearable
-	      && it_loc(dobj)!=1000)
+	      && it_loc(dobj)!=LOC_WORN)
 	    return DISAMBIG_SUCC;
 	break;
       case 33: /* GET */
 	if (do_disambig==1 && tnoun(dobj) 
 	    && visible(dobj) 
-	    && noun[dobj-first_noun].location!=1
+	    && noun[dobj-first_noun].location!=LOC_PLAYER
 	    && noun[dobj-first_noun].movable) 
 	  return (player_has(dobj)) ? 499 : DISAMBIG_SUCC;
 	break;
       case 52:  /* REMOVE */
-	if (do_disambig==1 && it_loc(dobj)==1000) return DISAMBIG_SUCC;
+	if (do_disambig==1 && it_loc(dobj)==LOC_WORN) return DISAMBIG_SUCC;
 	break;
 	
       /* The following could be better, but I don't want to give
