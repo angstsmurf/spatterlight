@@ -31,6 +31,9 @@ typedef struct {
 
 
 
+/* The noun exec() keeps between calls; close_game() frees it. */
+extern parse_rec *save_lnoun;
+
 /* The following determines if we are doing disambiguation
    or actually executing a verb */
 global uchar do_disambig;  /* 0= execution

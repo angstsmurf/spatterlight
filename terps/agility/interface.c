@@ -23,6 +23,8 @@
 
 #include "agility.h"
 #include "interp.h"
+#include "dutch.h"
+#include "klaus.h"
 
 #ifdef _DOS
 #ifdef UNIX_IO
@@ -660,8 +662,7 @@ rbool yesno(const char *s)
   c='y';
   do {
     if (c!='y') 
-      writestr(dutch_agt ? "Antwoord met ja of nee: "
-	       : "Please answer <y>es or <n>o. ");
+      writestr(runtime_str(RS_YES_OR_NO));
     c=tolower(agt_getchar());
     if (dutch_agt && c=='j') c='y';
   } while (c!='y' && c!='n' && !quitflag);
@@ -701,8 +702,6 @@ void set_test_mode(fc_type fc)
 
 
 #ifdef UNIX_IO
-
-extern const char *extname[]; /* From filename.c */
 
 static rbool check_fname(char *name, filetype ext)
 {
@@ -1083,18 +1082,10 @@ void parse_options(char *opt,char *next)
 
 #ifndef REPLACE_MAIN
 
-#ifdef MSDOS
-extern rbool use_bios;
-#endif
-
-
 int main(int argc,char *argv[])
 {
   int i;
   char *gamefile; 
-#ifdef MSDOS
-  rbool biosvar=0;
-#endif
 
   set_default_options();
   end_cmd_options=0;
@@ -1102,11 +1093,6 @@ int main(int argc,char *argv[])
   for(i=1;i<argc;i++)
     if (argv[i][0]=='-' && !end_cmd_options)
       parse_options(argv[i]+1,argv[i+1]);
-#ifdef MSDOS  /* For backward compatibility w/ original AGT interpreters */
-    else if (argv[i][0]=='/' && tolower(argv[i][1])=='b' 
-	     && argv[i][2]==0)
-      biosvar=1;
-#endif
     else if (gamefile==NULL)
       gamefile=argv[i];
     else fatal("Please specify only one game\n");
@@ -1118,9 +1104,6 @@ int main(int argc,char *argv[])
  /* From this point on, MUST use writestr/writeln or may
     cause problems w/ the interfaces on some platforms
     that have to keep track of cursor position */
-#ifdef MSDOS  
-  use_bios=biosvar;
-#endif
   run_game(init_file_context(gamefile,fDA1));
   return EXIT_SUCCESS;
 }

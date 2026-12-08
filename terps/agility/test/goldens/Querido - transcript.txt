@@ -1950,9 +1950,7 @@ Wat ga je nu doen? > l
 [ kelder van herberg                                   Score: 65  Moves: 334 ]
 Voorzichtig gaat u langs de gladde trap omlaag.
 
-Je bevindt je in een vochtige en muf aandoende kelder.  De kelder loopt
-verder naar het westen. Een met mos begroeide stenen trap leidt omhoog.
-   Tegen de zuidelijke wand staat een bruine kast.
+Het is donker. Je ziet helemaal niets.
 
 Wat ga je nu doen? > open kast
 [ kelder van herberg                                   Score: 68  Moves: 335 ]
@@ -2776,10 +2774,7 @@ Wat ga je nu doen? > omlaag
 [ kelder van herberg                                   Score: 83  Moves: 467 ]
 Voorzichtig gaat u langs de gladde trap omlaag.
 
-Je bevindt je in een vochtige en muf aandoende kelder.  De kelder loopt
-verder naar het westen. Een met mos begroeide stenen trap leidt omhoog.
-   Tegen de zuidelijke wand staat een bruine kast.
-   Je ziet een verroeste sleutel.
+Het is donker. Je ziet helemaal niets.
 
 Wat ga je nu doen? > ontsteek lamp
 [ kelder van herberg                                   Score: 83  Moves: 468 ]

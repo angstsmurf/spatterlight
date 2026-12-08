@@ -32,15 +32,6 @@
 extern glui32 gli_determinism;
 #endif
 
-#ifdef AGT_HEADLESS
-/* Headless regression harness (Makefile.headless): use the same shared
-   erkyrath_random() as the Glk build so the deterministic seed-1234 sequence
-   matches Spatterlight exactly, letting us replay UITest command scripts. */
-#include "randomness.h"
-#endif
-
-
-
 
 /* The turn number the TurnsEquals/GT/LT conditions test.  AGT 1.7's main
    loop (run.pas) counts a parsed command's turn before it runs the command's
@@ -49,7 +40,7 @@ extern glui32 gli_determinism;
    1.3, 1.35, 1.5 and 1.7 runtimes. */
 static long cond_turns(void)
 {
-  if (aver<AGTME10 && (aver<AGT18 || aver>AGT18MAX))
+  if (agt_is_classic_runtime())
     return turncnt+1;
   return turncnt;
 }
@@ -813,30 +804,6 @@ static void seed_random(void)
 void reset_random(void)
 {
   /* AGT resets the generator to a standard state on RESTART/RESTORE. */
-  seed_random();
-}
-
-int get_random(int a, int b)
-{
-  if (b <= a) return a;
-  if (!random_seeded) seed_random();
-  return a + (int)(erkyrath_random() % (uint32_t)(b - a + 1));
-}
-
-#elif defined(AGT_HEADLESS) /* headless harness: mirror the Glk erkyrath path */
-
-#define AGILITY_DETERMINISTIC_SEED 1234
-
-static rbool random_seeded = 0;
-
-static void seed_random(void)
-{
-  set_erkyrath_random(AGILITY_DETERMINISTIC_SEED);
-  random_seeded = 1;
-}
-
-void reset_random(void)
-{
   seed_random();
 }
 

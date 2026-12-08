@@ -301,11 +301,23 @@ static void read_da2(fc_type fc)
   
       setb(seen);
       seti(key);setb(locked_door);
-      if (room_inside!=NULL) 
-	room_inside[i]=fixsign16(buff[bp],buff[bp+1]);
-      bp+=2;   /* Skip # of nouns in this room */
-	
-      seti(points);seti(light);setb(end);setb(win);
+      /* The Dutch 1.2 runtime's rooms, 4 bytes shorter, have neither the
+	 noun count nor points: light follows locked_door.  Querido's
+	 170-byte records keep its oil lamp (noun 341) there, and its own
+	 RUN.EXE starts in darkness when the start room's record names the
+	 lamp at that offset.  Reading the English layout took end, win and
+	 killplayer from past the record. */
+      if (dutch_agt && aver<AGT15) {
+	if (room_inside!=NULL) room_inside[i]=0;
+	room[i].points=0;
+	seti(light);
+      } else {
+	if (room_inside!=NULL) 
+	  room_inside[i]=fixsign16(buff[bp],buff[bp+1]);
+	bp+=2;   /* Skip # of nouns in this room */
+	seti(points);seti(light);
+      }
+      setb(end);setb(win);
       /* AGT 1.0 has no KILL_PLAYER: its rooms are GAME_END or GAME_WIN,
 	 and the 1988 RUN.EXE ends An Underground Adventure in a GAME_END
 	 room with the score alone, no word of death. */
@@ -1072,7 +1084,7 @@ static void deduce_sizes(fc_type fc, rbool diag)
     else last_message=700;
   }
 
-  if (aver>=AGT18 && aver<=AGT18MAX) {
+  if (agt_is_18x()) {
     bold_mode=1;
     build_fixchar();
     fixchar['\\']=FORMAT_CODE;
@@ -1184,8 +1196,12 @@ static void deduce_sizes(fc_type fc, rbool diag)
 /*   game information that wouldn't fit elsewhere                          */
 /*-------------------------------------------------------------------------*/
 
+/* try_read_da1's results other than a version to try next */
+#define DA1_READ_OK 0      /* The file read as the current aver */
+#define DA1_IS_DUTCH (-1)  /* Same aver again, now with dutch_agt set */
+
 static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
-/* Returns new aver value to try, or 0 on success. */
+/* Returns new aver value to try, DA1_IS_DUTCH, or DA1_READ_OK. */
 /* diag determines if noun inside info will be read */
 /* VER values: 1=Small
                2=Large
@@ -1367,7 +1383,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     if (!unexpected_eof && linebuffer[0]!='-' 
 	&& !(linebuffer[0]>='0' && linebuffer[0]<='9')) {
       dutch_agt=1;
-      return -1;
+      return DA1_IS_DUTCH;
     }
   }
 
@@ -1472,7 +1488,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     delta_time=readnum(fda1);
   }
   if (DIAG) rprintf("Read in  %d lines\n",linenum);
-  return 0;
+  return DA1_READ_OK;
 }
 
 
@@ -1539,9 +1555,9 @@ static rbool read_da1(fc_type fc, rbool diag)
   }
   set_da1_null();
   dutch_agt=0;
-  while( (i=try_read_da1(fc,fda1,diag))!=0)
+  while( (i=try_read_da1(fc,fda1,diag))!=DA1_READ_OK)
     {
-      if (i==-1) i=aver; /* Same version, but now known to be Dutch */
+      if (i==DA1_IS_DUTCH) i=aver; /* Same version, but now Dutch */
       else if (aver==i) {
 	rprintf("[Recoginiton loop: AVER=%d]\n",aver);
 	fatal("AGT version not recognized\n");
@@ -1574,7 +1590,7 @@ static void finish_read(rbool cleanup)
 {
   int i;
 
-  if (aver>=AGT18 && aver<=AGT18MAX) {
+  if (agt_is_18x()) {
     intro_first=1;
     max_lives=1;
     TWO_CYCLE=1;

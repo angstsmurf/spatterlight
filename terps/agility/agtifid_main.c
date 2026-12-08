@@ -1,4 +1,4 @@
-/* agt_ifid.c -- CLI wrapper around agt_copy_ifid_for_file().                */
+/* agtifid_main.c -- CLI wrapper around agt_copy_ifid_for_file().                */
 /*                                                                           */
 /* Prints the Treaty-of-Babel IFID (AGT-NNNNN-XXXXXXXX) of a raw AGT game,   */
 /* computed directly from its .D$$/.DA1 data files (no AGX conversion).      */

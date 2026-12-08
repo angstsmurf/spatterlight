@@ -51,7 +51,6 @@ static char *getname(int inum)
 }
 
 
-extern integer dobj, iobj, actor;
 
 void print_special_obj(int i)
      /* This is called by the disassembler in agtdbg.c */

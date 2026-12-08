@@ -727,14 +727,13 @@ static rbool fix_objrec(parse_rec **objrec, word match,
    Mule's "push 4" -> "read console").  The ANY pass redirects copies of
    the words, so it never changes the player's objects.  Take a visible
    noun or creature with the header's name, else the first one.  Returns
-   0 when the old object stays. */
-static rbool classic_any_scan;
-
-static int classic_redirect_obj(word w, int oldobj)
+   0 when the old object stays.  any_scan: the scan began as an ANY
+   scan (scan_metacommand with vcode 0). */
+static int classic_redirect_obj(word w, int oldobj, rbool any_scan)
 {
   int i, first;
 
-  if (aver>=AGT15 || w<=0 || oldobj!=0 || classic_any_scan) return 0;
+  if (!agt_pre_15() || w<=0 || oldobj!=0 || any_scan) return 0;
   if (w==ext_code[wdverb] || w==ext_code[wdnoun] || w==ext_code[wdobject]
       || w==ext_code[wdname] || w==ext_code[wdadjective]
       || w==ext_code[wdprep])
@@ -753,7 +752,7 @@ static int classic_redirect_obj(word w, int oldobj)
   return first;
 }
 
-static void objcode_fix(cmd_rec *cmd)
+static void objcode_fix(cmd_rec *cmd, rbool any_scan)
 /* For $ strings. Fixes object redirection if neccessary */
 {
   int actorword;
@@ -766,8 +765,8 @@ static void objcode_fix(cmd_rec *cmd)
   /* dobj_obj/iobj_obj take precedence over anything else */
   actorword=cmd->actor;  nounword=cmd->nouncmd;  objword=cmd->objcmd;
   dobj_obj=cmd->noun_obj; iobj_obj=cmd->obj_obj;
-  if (!dobj_obj) dobj_obj=classic_redirect_obj(nounword,dobj);
-  if (!iobj_obj) iobj_obj=classic_redirect_obj(objword,iobj);
+  if (!dobj_obj) dobj_obj=classic_redirect_obj(nounword,dobj,any_scan);
+  if (!iobj_obj) iobj_obj=classic_redirect_obj(objword,iobj,any_scan);
 
   /* Make temporary copies of things for when more than one thing is
      being shuffled around; we don't need to save iobj since
@@ -798,8 +797,9 @@ static void objcode_fix(cmd_rec *cmd)
 /* The one exception is when we use the special redirection tokens */
 /* NOUN or OBJECT */
 
-void redirect_exec(cmd_rec *cmd,word *m_actor,int *vcode,
-	      word *m_dobj,word *m_prep,word *m_iobj)
+static void redirect_exec(cmd_rec *cmd,word *m_actor,int *vcode,
+			  word *m_dobj,word *m_prep,word *m_iobj,
+			  rbool any_scan)
 {
   *m_actor=extract_actor(cmd->actor);
   vb=*vcode=verb_code(it_name(expand_redirect(cmd->verbcmd)));
@@ -812,7 +812,7 @@ void redirect_exec(cmd_rec *cmd,word *m_actor,int *vcode,
   
   /* This shuffles the _real_ objects if $noun$ forms are being
      used */
-  objcode_fix(cmd);
+  objcode_fix(cmd,any_scan);
 }
 
 
@@ -826,13 +826,21 @@ void redirect_exec(cmd_rec *cmd,word *m_actor,int *vcode,
 /* Sees if w2 matches COMMMAND pattern word w1; w1==0 corresponds to ANY */
 #define cmatch(w1,w2) ((w1)==0 || (w1)==(w2) || ((w1)==-1 && (w2)==0))
 
+/* The creature an actor stands for: creat_fix[] makes duplicate creatures
+   one.  Anything else (2 for EVERYBODY, -1 for a REDIRECT data line)
+   stands for itself, rather than indexing creat_fix out of bounds. */
+static integer actor_class(integer actor)
+{
+  return tcreat(actor) ? creat_fix[actor-first_creat] : actor;
+}
+
 static int cm_actor(int actnum,int actor)
      /* cmd: actnum,  player entry: actor */
 {
   if (aver<AGX00) return 1; /* Bit of AGT brain-deadness. */
   if (actnum==1) return actor==0;  /* No actor: just the player  */
   if (tcreat(actnum))
-    return (creat_fix[actor-first_creat]==creat_fix[actnum-first_creat]);
+    return actor_class(actor)==actor_class(actnum);
   if (actnum==2) return (actor!=0);  /* ANYBODY? */
   return (actor==0);
 }
@@ -965,16 +973,14 @@ static void scan_for_actor(integer m_actor, int *start, int *end)
   /* verbend[] is one past the last command, so scan from verbend-1
      down to verbptr inclusive; *end is exclusive. */
   for(i=verbend[DIR_ADDR_CODE]-1;i>=verbptr[DIR_ADDR_CODE];i--)
-    if (creat_fix[command[i].actor-first_creat]
-	==creat_fix[m_actor-first_creat])
+    if (actor_class(command[i].actor)==actor_class(m_actor))
       break;
   *end=i+1;
 
   if (start==NULL) return;
 
   for(i=verbptr[DIR_ADDR_CODE];i<*end;i++) 
-    if (creat_fix[command[i].actor-first_creat]
-	==creat_fix[m_actor-first_creat]) 
+    if (actor_class(command[i].actor)==actor_class(m_actor)) 
       break;
   *start=i;
 }
@@ -997,6 +1003,8 @@ int scan_metacommand(integer m_actor,int vcode,
   int i, oldi;
   word m_verb;
   int scanend;
+  rbool any_scan=(vcode==0);  /* Scanning ANY commands (see
+				  classic_redirect_obj) */
   int redir_offset;   /* Used for multiple redirects in the same
 			 metacommand (which can occur in AGATE-style
 			 commands)-- this is used to hold the offset
@@ -1011,7 +1019,6 @@ int scan_metacommand(integer m_actor,int vcode,
 
   rfree(substack); subcnt=0; subsize=0;
   redirect_count=0;  
-  classic_any_scan=(vcode==0);
 
   if (mars_fix)
     if (vcode==0 || m_actor==2) return 0; 
@@ -1081,7 +1088,7 @@ int scan_metacommand(integer m_actor,int vcode,
 	     header and shuffling around nouns and verbs as 
 	     neccessary */
 	  redirect_exec(&command[i],&m_actor,&vcode,
-			   &m_dobj,&m_prep,&m_iobj);
+			&m_dobj,&m_prep,&m_iobj,any_scan);
 
 	  /* REDIRECT: Start scanning again from the beginning */
 	  if (!mars_fix) {/* In MARS, we *don't* go back to the top */

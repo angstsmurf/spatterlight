@@ -13,7 +13,6 @@
 */
 
 #include "agility.h"
-#define DUTCH_VERBS
 #include "dutch.h"
 #include <ctype.h>
 #include <assert.h>
@@ -794,6 +793,16 @@ static void enter_verbs(int vp, const char *s)
 
 
 
+/* The number of verbs a definition string like verbdef[] holds: each ends
+   in '.', ';' or '!' (enter_verbs) */
+static int verb_entries(const char *s)
+{
+  int n=0;
+  for(;*s!=0;s++)
+    if (*s==';' || *s=='.' || *s=='!') n++;
+  return n;
+}
+
 void init_dict(void)
 {
   dict=NULL;verblist=NULL;syntbl=NULL;no_syn=0;
@@ -870,7 +879,9 @@ void reinit_dict(void)
   auxsyn[0]=synptr;
   addsyn(-1);
   
-  enter_verbs(1,dutch_agt ? dutch_verbdef : verbdef); 
+  /* Both lists must name the same verbs in the same order */
+  assert(verb_entries(dutch_verbdef)==verb_entries(verbdef));
+  enter_verbs(1,dutch_agt ? dutch_verbdef : verbdef);
   set_verbflag(); /* Do additional verbflag initialization */
 
   for(i=0;i<DVERB;i++)
@@ -1247,7 +1258,7 @@ void sort_cmd(void)
      Mars depends on it: "pull lever" opens the TARDIS doors, then an ANY
      command between the lever commands opens the passage and ends the
      turn before the next lever command can close them again. */
-  if (aver>=AGT15)
+  if (!agt_pre_15())
     rsort();
 #endif
 
@@ -1297,7 +1308,9 @@ void sort_cmd(void)
   }
 }
 
-static word check_comb(int combptr, int verb, int noun)
+static word comb_matches_cmd(int combptr, int verb, int noun)
+/* The synonym at combptr if it is exactly VERB NOUN, else 0.  (parser.c
+   has check_comb, which matches the player's input instead.) */
 {
   word w;
 
@@ -1333,7 +1346,7 @@ void cmds_syns_canon(void)
       command[i].prep==0 && command[i].objcmd==0) {
       for(j=0;j<num_auxcomb;j++) {
         if (classic_get_comb(auxcomb[j])) continue;
-        w=check_comb(auxcomb[j],command[i].verbcmd,command[i].nouncmd);
+        w=comb_matches_cmd(auxcomb[j],command[i].verbcmd,command[i].nouncmd);
         if (w>0) {
           vb = verb_builtin(w);
           if(vb>0) {

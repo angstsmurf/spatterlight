@@ -68,7 +68,8 @@
 #include <ctype.h>
 #include "agility.h"
 #include "interp.h"
-#define DUTCH_VOC
+#include "exec.h"
+#include "klaus.h"
 #include "dutch.h"
 
 /*   The following are AGT 'purity' flags; they turn off features of */
@@ -108,6 +109,8 @@ static const char* ext_voc[]=
    "toward", "towards", "between", "around", "upon", "thru", 
    "by", "over", "up", "down", 
    "about"};
+typedef char ext_voc_size_check[(sizeof ext_voc/sizeof ext_voc[0])
+				==wabout+1 ? 1 : -1];
  /* 'about' must be the last element of this list */
 
 
@@ -292,7 +295,7 @@ static rbool noise_word(word w)
 {
   if (w==ext_code[wthe] || w==ext_code[wa] || w==ext_code[wan]) return 1;
   if (w==ext_code[wmy]) return 1;
-  if (aver>=AGT18 && aver<=AGT18MAX && w==ext_code[wis]) return 1;
+  if (agt_is_18x() && w==ext_code[wis]) return 1;
   return 0;
 }
 
@@ -358,63 +361,6 @@ static rbool check_dot(char *prevtext, int prevcnt, char *lookahead)
 
 
 
-static rbool same_word(const char *s, int len, const char *word)
-{
-  for(;len>0;len--,s++,word++)
-    if (tolower((uchar)*s)!=*word) return 0;
-  return *word==0;
-}
-
-static void dutch_clause(char *s, int len)
-/* The Dutch runtime splits some verbs: LEG X NEER, TREK X AAN and TREK X UIT
-   are the verbs LEG NEER, TREK AAN and TREK UIT, while TREK AAN X means
-   "pull X". Reorder one clause in place into the form the parser knows. */
-{
-  int start[3], size[3];  /* First, second and last word */
-  int i, n, last, lastsize, out;
-  char *t;
-
-  n=0;last=lastsize=0;
-  for(i=0;i<len;) {
-    while(i<len && isspace((uchar)s[i])) i++;
-    if (i==len) break;
-    last=i;
-    while(i<len && !isspace((uchar)s[i])) i++;
-    lastsize=i-last;
-    if (n<2) {start[n]=last;size[n]=lastsize;}
-    n++;
-  }
-  if (n<3) return;
-
-  t=rmalloc(len);
-  memset(t,' ',len);
-  if ((same_word(s+start[0],size[0],"leg")
-       && same_word(s+last,lastsize,"neer"))
-      || (same_word(s+start[0],size[0],"trek")
-	  && (same_word(s+last,lastsize,"aan")
-	      || same_word(s+last,lastsize,"uit")))) {
-    out=start[0];
-    memcpy(t+out,s+start[0],size[0]);out+=size[0]+1;
-    memcpy(t+out,s+last,lastsize);out+=lastsize;
-    i=start[0]+size[0];  /* The words in between */
-    memcpy(t+out,s+i,last-i);
-    memcpy(s,t,len);
-  } else if (same_word(s+start[0],size[0],"trek")
-	     && same_word(s+start[1],size[1],"aan"))
-    memset(s+start[1],' ',size[1]);
-  rfree(t);
-}
-
-static void dutch_split_verbs(char *s)
-{
-  int len;
-
-  for(;*s!=0;s+=len+(s[len]!=0)) {
-    len=strcspn(s,".;");
-    dutch_clause(s,len);
-  }
-}
-
 static void tokenise(char *buff)
 /* Convert input string into vocabulary codes */
 /* 0 here denotes an unrecognized word and -1 marks the end. */
@@ -469,6 +415,23 @@ static void tokenise(char *buff)
 /* Main game loop: Get player input and call the parser.             */
 /*-------------------------------------------------------------------*/
 
+/* The question after the game ends: the Dutch runtime's own, or one
+   naming only the choices there is memory for */
+static void ask_after_end(void)
+{
+  if (dutch_agt) {
+    writestr(runtime_str(RS_END_ASK));
+    return;
+  }
+  writestr("Would you like to ");
+  if (restart_state!=NULL) writestr("restart, ");
+  writestr("restore");
+  if (undo_state!=NULL && can_undo)
+    writestr(", undo,");
+  else if (restart_state!=NULL) writestr(",");
+  writestr(" or quit? ");
+}
+
 static void game_end(void)
 {
   rbool done_flag;
@@ -490,8 +453,7 @@ static void game_end(void)
        RUN.EXE does this with Magic Mansion.  The Master's Edition counts
        lives, the last of which is final.  Games of 1.8x never resurrect:
        finish_read() gives them one life. */
-    int last_life = (aver<=AGTCLASS && !(aver>=AGT18 && aver<=AGT18MAX))
-      ? 0 : 1;
+    int last_life = agt_is_classic_runtime() ? 0 : 1;
     if (curr_lives>last_life) { /* Resurrection code */
       if (curr_lives==max_lives)
 	gen_sysmsg(151,"Hmmm.... so $you$'ve gotten $your$self killed. "
@@ -512,7 +474,7 @@ static void game_end(void)
 	do_look=do_autoverb=1; 
 	newroom();
 	return; 
-      } else writeln(dutch_agt ? "Zoals je wilt..." : "As you wish...");
+      } else writeln(runtime_str(RS_AS_YOU_WISH));
     }
     else if (max_lives>last_life) 
       gen_sysmsg(153,"$You$'ve used up all of $your$ lives.",MSG_MAIN,NULL);
@@ -522,18 +484,7 @@ static void game_end(void)
   writeln("");
   done_flag=quitflag;  /* If player has QUIT, don't ask again */
   while (!done_flag && !quitflag) {
-    if (dutch_agt) {
-      writestr("Wil je opnieuw beginnen (restart), een situatie terughalen "
-	       "(restore) of stoppen (einde)? ");
-    } else {
-    writestr("Would you like to ");
-    if (restart_state!=NULL) writestr("restart, ");
-    writestr("restore");
-    if (undo_state!=NULL && can_undo)
-      writestr(", undo,");
-    else if (restart_state!=NULL) writestr(",");
-    writestr(" or quit? ");
-    }
+    ask_after_end();
     s=agt_readline(5);
     if (strncasecmp(s,"RESTART",7)==0)
       if (restart_state!=NULL)
@@ -575,48 +526,63 @@ static void parse_loop(void)
    there.  It takes no turn.  The classic runtimes then describe the room
    again.  Adventure in Humongous Cave counts these 10 points in its 1000.
    The messages are the runtimes' own; here the form is only shown. */
-void look_room(void);  /* In exec.c */
-
-static rbool print_order_form(const char *s)
+/* Is s, the whole input line, the order form command? */
+static rbool order_form_command(const char *s)
 {
   static const char *const cmd[]={"PRINT ORDER FORM","PRINT FORM"};
-  char *form, line[256];
-  long len, i;
-  int n, c;
+  int ncmd=(aver>=AGT16) ? 2 : 1;  /* PRINT FORM from 1.6 on */
+  int c, n;
+  long i;
 
   if (aver>AGTME16) return 0;
   while (*s==' ') s++;
-  for(c=0;c<(aver>=AGT16 ? 2 : 1);c++) {
+  for(c=0;c<ncmd;c++) {
     for(n=0;cmd[c][n] && toupper((uchar)s[n])==cmd[c][n];n++);
     if (cmd[c][n]==0) {
       for(i=n;s[i]==' ' || s[i]=='\r' || s[i]=='\n';i++);
-      if (s[i]==0) break;
+      if (s[i]==0) return 1;
     }
   }
-  if (c==(aver>=AGT16 ? 2 : 1)) return 0;
+  return 0;
+}
 
-  cmd_saveable=0;
-  form=game_folder_read("ORDERFRM.AGT",&len);
+/* Show ORDERFRM.AGT line by line up to the DOS end of file mark, or the
+   runtimes' message when it is missing */
+static void show_order_form(void)
+{
+  char *form, line[256];
+  long len, i;
+  int n;
+
+  form=game_folder_read(hold_fc,"ORDERFRM.AGT",&len);
   if (form==NULL) {
     writeln("THE ORDER FORM FILE (ORDERFRM.AGT) IS NOT ON THE DISK.");
     writeln("Write or call Softworks for information on ordering the");
     writeln("Adventure Game Toolket (AGT) and its associated Adventure "
 	    "games.");
     writeln("");
-  } else {
-    writeln("OK");
-    for(i=0,n=0;i<=len;i++) {
-      if (i==len || form[i]=='\n' || form[i]==26) { /* 26: DOS end of file */
-	line[n]=0;
-	if (i<len || n>0) writeln(line);
-	n=0;
-	if (i<len && form[i]==26) break;
-      } else if (form[i]!='\r' && n<(int)sizeof(line)-1)
-	line[n++]=form[i];
-    }
-    rfree(form);
-    agt_clrscr();
+    return;
   }
+  writeln("OK");
+  for(i=0,n=0;i<=len;i++) {
+    if (i==len || form[i]=='\n' || form[i]==26) { /* 26: DOS end of file */
+      line[n]=0;
+      if (i<len || n>0) writeln(line);
+      n=0;
+      if (i<len && form[i]==26) break;
+    } else if (form[i]!='\r' && n<(int)sizeof(line)-1)
+      line[n++]=form[i];
+  }
+  rfree(form);
+  agt_clrscr();
+}
+
+static rbool print_order_form(const char *s)
+{
+  if (!order_form_command(s)) return 0;
+
+  cmd_saveable=0;
+  show_order_form();
   writeln("You just received 10 extra points for printing the order form.");
   tscore+=10;
   old_score=tscore;
@@ -793,7 +759,7 @@ static void fix_dummy(void)
   
   /* Now set PURE_DOT based on whether any dictionary word 
      contains a period. */
-  if (aver>=AGT18 && aver<=AGT18MAX) PURE_DOT=0;
+  if (agt_is_18x()) PURE_DOT=0;
   else {
     PURE_DOT=FORCE_PURE_DOT;
     for(i=0;i<dp && !PURE_DOT;i++)
@@ -1025,9 +991,6 @@ static fc_type setup_game(fc_type fc)
   return fc;
 }
 
-
-/* We need to import save_lnoun from exec.c so that we can free it. */
-extern parse_rec *save_lnoun;
 
 void close_game(void)
 {

@@ -928,7 +928,7 @@ int read_agx(fc_type fc, rbool diag)
     filehead.extnum=2;
   }
   if (filehead.version==0 || (filehead.version==1 && filehead.extnum<5)) {
-    if (aver>=AGT182 && aver<=AGT18MAX) 
+    if (agt_is_18x()) 
       {if (filehead.extnum<4) TWO_CYCLE=1;}
     else 
       PURE_AFTER=1;

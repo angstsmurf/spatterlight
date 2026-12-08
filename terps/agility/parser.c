@@ -31,6 +31,7 @@
 
 #include "agility.h"
 #include "interp.h"
+#include "dutch.h"
 
 
 /* These store the previous turn's values for use in disambiguation and
@@ -903,13 +904,13 @@ static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
     assert(list[ofs].info!=D_END && list[ofs].info!=D_AND);
     if (list[ofs+1].info!=D_END &&  list[ofs+1].info!=D_AND)
             /* Disambiguation failed */
-      {  writestr(dutch_agt ? "Bedoel je" : "Do you mean");
+      {  writestr(runtime_str(RS_DO_YOU_MEAN));
 	 for(i=ofs;list[i].info!=D_END && list[i].info!=D_AND;i++) {
 	   if (list[i+1].info==D_END || list[i+1].info==D_AND) 
-	     if (i>ofs+1) writestr(dutch_agt ? ", of" : ", or");
-	     else writestr(dutch_agt ? " of" : " or");
+	     if (i>ofs+1) writestr(runtime_str(RS_COMMA_OR));
+	     else writestr(runtime_str(RS_OR));
 	   else if (i>ofs) writestr(",");
-	   writestr(dutch_agt ? " de " : " the ");
+	   writestr(runtime_str(RS_THE));
 	   if (list[i].info!=D_NUM || list[i].obj!=0)
 	     s=objname(list[i].obj);
 	   else { s=rmalloc(30*sizeof(char));

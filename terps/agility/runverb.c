@@ -23,6 +23,7 @@
 
 #include "agility.h"
 #include "interp.h"
+#include "dutch.h"
 #include "exec.h"
 
 
@@ -243,7 +244,7 @@ static void v_read(parse_rec *nounrec)
   if (text_ptr[dobj-first_noun].size>0)
     runptr(dobj-first_noun,text_ptr,
 	   "INTERNAL ERROR: Invalid read pointer",0,NULL,NULL);
-  else if (aver<AGT15)
+  else if (agt_pre_15())
     /* Classic AGT prints the short description when a readable noun
        has no text (AGT 1.7 Describe_It); Space Mule's main console */
     writeln(noun[dobj-first_noun].shortdesc);
@@ -986,10 +987,6 @@ const char directions[12][10]={"north","south","east","west",
 			      "northeast","northwest","southeast","southwest",
 			      "up","down","in","out"};
 
-static const char *dutch_directions[12]={"noord","zuid","oost","west",
-  "noordoost","noordwest","zuidoost","zuidwest","omhoog","omlaag",
-  "binnen","buiten"};
-
 void v_listexit(void)
 {
   int i, j,k;
@@ -1170,7 +1167,7 @@ static rbool classic_absent(parse_rec *rec)
 
 static rbool classic_check_if_here(parse_rec *nounrec, parse_rec *objrec)
 {
-  if (aver>AGTCLASS || (aver>=AGT18 && aver<=AGT18MAX)) return 1;
+  if (!agt_is_classic_runtime()) return 1;
   if (classic_absent(nounrec)) return 0;
   if (classic_absent(objrec)) return 0;
   return 1;
@@ -1234,6 +1231,18 @@ rbool metacommand_cycle(int save_vb, int *p_redir_flag)
 }
 
 
+
+/* A verb with no built-in action that no command handled */
+static void no_builtin_action(void)
+{
+  if (agt_is_classic_runtime()) {
+    /* AGT 1.7 execute.pa4: ask for a noun, or refuse the one given */
+    if (dobj==0) writeln("You need to specify a noun!");
+    else if (agt_is_soggy_runtime())
+      writeln("Better try something else...");
+    else writeln("Sorry, you can't do that....");
+  } else sysmsg(185,"Don't know how to $verb$ here...");
+}
 
 void exec_verb(void)
 /* Execute both meta-commands and more normal commands */
@@ -1430,14 +1439,7 @@ void exec_verb(void)
 	  print_descr(intro_ptr,1);
 	  break;
 	default:
-	  if (aver<AGTME10 && (aver<AGT18 || aver>AGT18MAX)) {
-	    /* AGT 1.7 execute.pa4: a verb with no built-in action asks
-	       for a noun, or refuses one */
-	    if (dobj==0) writeln("You need to specify a noun!");
-	    else if (aver==AGTCOS && ver==4) /* Shades of Gray's runtime */
-	      writeln("Better try something else...");
-	    else writeln("Sorry, you can't do that....");
-	  } else sysmsg(185,"Don't know how to $verb$ here...");
+	  no_builtin_action();
 	  return;
     }
   }

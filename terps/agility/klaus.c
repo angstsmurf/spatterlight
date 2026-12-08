@@ -35,71 +35,64 @@
 #include <ctype.h>
 #include "agility.h"
 #include "interp.h"
+#include "classicsave.h"
+#include "klaus.h"
 
 #ifdef GLK
 #include "glk.h"
 #endif
-
-#define FC(x) ((file_context_rec*)(x))
 
 /* The .D$$ size of each part in 81-byte records, which every save of the
    part repeats on line 2.  INTER does not check it; the runtime does. */
 static const long part_dsize[4] = {0, 2998, 3609, 4519};
 
 /* A classic save of Klaustrophobia (RUNB, nouns 300..499) has this many
-   lines.  See convert() for where they are. */
+   lines, in the order classic_save_text writes them.  Lines are numbered
+   from 1: lines 3..13 are the turn count .. the player's room, flag f is
+   line FLAG_LINE0+f, variable v line VAR_LINE0+v, and noun n (from 0) has
+   the NOUN_LINES lines from NOUN_LINE0+NOUN_LINES*n, its location
+   NOUN_LOC lines into them. */
 #define NLINES 6643
+#define FLAG_LINE0 14    /* After 13 lines of name, size, turns .. room */
+#define VAR_LINE0 321    /* After 256 flags and 51 counters */
+#define NOUN_LINE0 4544  /* After 51 variables and 298 rooms of 14 lines */
+#define NOUN_LINES 8     /* open, on, locked, shootable, shots, location,
+			    contents, position */
+#define NOUN_LOC 5
+#define NOUN_COUNT 200   /* Nouns 300..499 */
 
-static int save_loc = -1;     /* Where the game said to save, or -1 */
-static int restore_loc = -1;  /* Where it said to restore, until the first
-				 RESTORE there */
-static int kept_loc = -1;     /* Where the position was kept, or -1 */
-static long kept_dsize, kept_adj;  /* Lines 2 and 6 of the kept save */
+#define NO_ROOM (-1)
+
+/* What the game has said about restoring, in parts 2 and 3 */
+typedef enum {
+  RESTORE_UNSAID,  /* Nothing yet */
+  RESTORE_SAID,    /* The Restoration Room said to; restore_loc is it */
+  RESTORE_DONE     /* The first RESTORE there has been made */
+} restore_state;
+
+static struct {
+  int part;              /* 1..3 while playing Klaustrophobia, else 0 */
+  int save_loc;          /* Where the game said to save, or NO_ROOM */
+  restore_state restore;
+  int restore_loc;       /* Where it said to restore */
+  int kept_loc;          /* Where the position was kept, or NO_ROOM */
+  long kept_dsize, kept_adj;  /* Lines 2 and 6 of the kept save */
+} ks = {0, NO_ROOM, RESTORE_UNSAID, NO_ROOM, NO_ROOM, 0, 0};
 
 
 /*-------------------------------------------------------------------*/
 /*  Recognising the parts                                            */
 /*-------------------------------------------------------------------*/
 
-/* The game's folder, with its separator, "" for the current one, and its
-   file name without the extension.  Without PATH_SEP (the Unix and Glk
-   builds) filename.c leaves the folder in the short name. */
-static char folder_buf[1024];
-
-static const char *game_base(void)
-{
-  const char *name = FC(hold_fc)->shortname, *slash;
-
-  if (name == NULL) return "";
-  slash = strrchr(name, '/');
-  return slash ? slash + 1 : name;
-}
-
-static const char *game_folder(void)
-{
-  const char *name = FC(hold_fc)->shortname;
-  size_t n;
-
-  snprintf(folder_buf, sizeof folder_buf, "%s",
-	   FC(hold_fc)->path ? FC(hold_fc)->path : "");
-  if (name != NULL) {
-    n = strlen(folder_buf);
-    if (game_base() - name < (long)(sizeof folder_buf - n)) {
-      memcpy(folder_buf + n, name, game_base() - name);
-      folder_buf[n + (game_base() - name)] = 0;
-    }
-  }
-  return folder_buf;
-}
-
 void klaus_setup(void)
 {
-  const char *name = game_base();
+  const char *name = game_base(hold_fc);
   long dsize;
   int n;
 
-  klaus_part = 0;
-  save_loc = restore_loc = kept_loc = -1;
+  ks.part = 0;
+  ks.save_loc = ks.restore_loc = ks.kept_loc = NO_ROOM;
+  ks.restore = RESTORE_UNSAID;
   if (aver >= AGTME10 || first_noun != 300
       || strlen(name) != 6 || strncasecmp(name, "KLAUS", 5) != 0)
     return;
@@ -107,7 +100,7 @@ void klaus_setup(void)
   if (n < 1 || n > 3) return;
   dsize = classic_dsize();
   if (dsize != part_dsize[n]) return;
-  klaus_part = n;
+  ks.part = n;
 }
 
 /* The game says where to save and restore in the text of a room:
@@ -119,15 +112,17 @@ void klaus_watch(const char *s)
 {
   char want[40];
 
-  if (!klaus_part || s == NULL) return;
-  snprintf(want, sizeof want, "Use the name DONE%d to save", klaus_part);
+  if (!ks.part || s == NULL) return;
+  snprintf(want, sizeof want, "Use the name DONE%d to save", ks.part);
   if (strstr(s, want) != NULL
-      || (klaus_part == 3 && strstr(s, "after Aunt Edna's cat") != NULL))
-    save_loc = loc;
-  snprintf(want, sizeof want, "Use the name START%d to restore", klaus_part);
-  /* -2: the first RESTORE has been made; the room may be described again */
-  if (klaus_part > 1 && restore_loc != -2 && strstr(s, want) != NULL)
-    restore_loc = loc;
+      || (ks.part == 3 && strstr(s, "after Aunt Edna's cat") != NULL))
+    ks.save_loc = loc;
+  snprintf(want, sizeof want, "Use the name START%d to restore", ks.part);
+  /* Once the first RESTORE is made the room may be described again */
+  if (ks.part > 1 && ks.restore != RESTORE_DONE && strstr(s, want) != NULL) {
+    ks.restore = RESTORE_SAID;
+    ks.restore_loc = loc;
+  }
 }
 
 
@@ -142,7 +137,7 @@ static void part_file_name(char *buf, size_t cap)
   unsigned long hash = 0x811C9DC5UL;
   const char *p;
 
-  for (p = game_folder(); *p; p++)
+  for (p = game_folder(hold_fc); *p; p++)
     hash = ((hash ^ (uchar)*p) * 0x01000193UL) & 0xFFFFFFFFUL;
   snprintf(buf, cap, "agility-part-%08lx", hash);
 }
@@ -181,8 +176,8 @@ static char *part_read(long *len)
 {
   char name[40];
   char *buf = NULL;
-  long n = 0, cap = 0;
 #ifdef GLK
+  long n = 0, cap = 0;
   frefid_t fref;
   strid_t str;
   char chunk[4096];
@@ -208,67 +203,19 @@ static char *part_read(long *len)
     n += got;
   }
   glk_stream_close(str, NULL);
+  *len = n;
+  return buf;
 #else
   FILE *f;
-  char chunk[4096];
-  size_t got;
 
   part_file_name(name, sizeof name);
   f = fopen(name, "rb");
   if (f == NULL) return NULL;
-  while ((got = fread(chunk, 1, sizeof chunk, f)) > 0) {
-    if (n + (long)got > cap) {
-      cap = (n + got) * 2;
-      buf = rrealloc(buf, cap);
-    }
-    memcpy(buf + n, chunk, got);
-    n += got;
-  }
+  buf = read_whole_file(f, 0x100000, len);
   fclose(f);
+  return buf;
 #endif
-  *len = n;
-  return buf;
 }
-
-/* A file in the game's folder, as it is named or in lower case; its
-   bytes, rmalloc'd, or NULL.  Also used for the Master's Edition order
-   form (agil.c). */
-char *game_folder_read(const char *file, long *len)
-{
-  char path[1024], lower[64];
-  FILE *f;
-  char *buf;
-  long n;
-  int i;
-
-  snprintf(path, sizeof path, "%s%s", game_folder(), file);
-  f = fopen(path, "rb");
-  if (f == NULL) {
-    for (i = 0; file[i] && i < (int)sizeof lower - 1; i++)
-      lower[i] = tolower((uchar)file[i]);
-    lower[i] = 0;
-    snprintf(path, sizeof path, "%s%s", game_folder(), lower);
-    f = fopen(path, "rb");
-  }
-  if (f == NULL) return NULL;
-  fseek(f, 0, SEEK_END);
-  n = ftell(f);
-  fseek(f, 0, SEEK_SET);
-  if (n <= 0 || n > 0x100000) {
-    fclose(f);
-    return NULL;
-  }
-  buf = rmalloc(n);
-  if (fread(buf, 1, n, f) != (size_t)n) {
-    fclose(f);
-    rfree(buf);
-    return NULL;
-  }
-  fclose(f);
-  *len = n;
-  return buf;
-}
-
 
 /*-------------------------------------------------------------------*/
 /*  INTER1 and INTER2                                                */
@@ -324,8 +271,7 @@ static double qb_val(const char *s)
      noun locations   of each noun whose DONE location is 1 (carried) or
 		      1000 (worn); its other lines stay the template's
 
-   Lines are numbered from 1 here; flag f is line 14+f, variable v line
-   321+v, and noun n's location line 4544+8n+5.  Found by running the real
+   (Line numbers as at NLINES.)  Found by running the real
    EXEs in DOSBox on crafted saves; the output was the same byte for byte
    on the game's own DONE1 and DONE2.  The text is rmalloc'd, NULL if
    either save is not a Klaustrophobia save of the expected shape. */
@@ -340,7 +286,8 @@ static char *inter_convert(int part, const char *done, long done_len,
   const int *f;
   int i, nd, nk;
 
-  keep = game_folder_read(part == 1 ? "KEEPME.$AV" : "KEEPME2.$AV", &keep_len);
+  keep = game_folder_read(hold_fc, part == 1 ? "KEEPME.$AV" : "KEEPME2.$AV",
+			  &keep_len);
   if (keep == NULL) return NULL;
   d = rmalloc(sizeof(char*) * NLINES);
   k = rmalloc(sizeof(char*) * NLINES);
@@ -351,11 +298,13 @@ static char *inter_convert(int part, const char *done, long done_len,
   if (nd == NLINES && nk == NLINES) {
 #define TAKE(line) (rfree(k[(line)-1]), k[(line)-1]=rstrdup(d[(line)-1]))
     for (i = 3; i <= 13; i++) TAKE(i);
-    for (f = (part == 1 ? flags1 : flags2); *f >= 0; f++) TAKE(14 + *f);
-    for (f = vars; *f >= 0; f++) TAKE(321 + *f);
-    for (i = 0; i < 200; i++) {
-      double v = qb_val(d[4544 + 8*i + 5 - 1]);
-      if (v == 1 || v == 1000) TAKE(4544 + 8*i + 5);
+    for (f = (part == 1 ? flags1 : flags2); *f >= 0; f++)
+      TAKE(FLAG_LINE0 + *f);
+    for (f = vars; *f >= 0; f++) TAKE(VAR_LINE0 + *f);
+    for (i = 0; i < NOUN_COUNT; i++) {
+      int line = NOUN_LINE0 + NOUN_LINES*i + NOUN_LOC;
+      double v = qb_val(d[line - 1]);
+      if (v == 1 || v == 1000) TAKE(line);  /* carried or worn */
     }
 #undef TAKE
     for (n = 0, i = 0; i < NLINES; i++) n += strlen(k[i]) + 2;
@@ -403,17 +352,17 @@ static rbool restore_classic(const char *text, long len)
   long conv_len = 0;
   rbool ok;
 
-  if (from == klaus_part - 1 && from > 0) {
+  if (from == ks.part - 1 && from > 0) {
     conv = inter_convert(from, text, len, &conv_len);
     if (conv == NULL) return 0;
     text = conv;
     len = conv_len;
-  } else if (from != klaus_part)
+  } else if (from != ks.part)
     return 0;
   ok = classic_restore_text(text, len);
   rfree(conv);
-  restore_loc = -2;
-  save_loc = kept_loc = -1;
+  ks.restore = RESTORE_DONE;
+  ks.save_loc = ks.kept_loc = NO_ROOM;
   if (!ok) writeln("[The save ended early; the position may be incomplete.]");
   return 1;
 }
@@ -428,7 +377,7 @@ rbool klaus_save(void)
   char *text, line[40];
   long len;
 
-  if (!klaus_part || save_loc != loc) return 0;
+  if (!ks.part || ks.save_loc != loc) return 0;
   text = classic_save_text(&len);
   if (text == NULL) return 0;
   if (!part_write(text, len)) {
@@ -436,26 +385,27 @@ rbool klaus_save(void)
     return 0;  /* Let the player save the usual way */
   }
   classic_text_line(text, len, 2, line, sizeof line);
-  kept_dsize = strtol(line, NULL, 10);
+  ks.kept_dsize = strtol(line, NULL, 10);
   classic_text_line(text, len, 6, line, sizeof line);
-  kept_adj = strtol(line, NULL, 10);
+  ks.kept_adj = strtol(line, NULL, 10);
   rfree(text);
-  kept_loc = loc;
-  writeln(klaus_part == 3 ? "[The position is kept for the ending.]"
+  ks.kept_loc = loc;
+  writeln(ks.part == 3 ? "[The position is kept for the ending.]"
 	  : "[The position is kept for the next part.]");
   return 1;
 }
 
-int klaus_restore(void)
+rbool klaus_restore(void)
 {
   char *text;
   long len;
 
-  if (klaus_part < 2 || restore_loc != loc) return 0;
-  restore_loc = -2;  /* Only the first RESTORE */
+  if (ks.part < 2 || ks.restore != RESTORE_SAID || ks.restore_loc != loc)
+    return 0;
+  ks.restore = RESTORE_DONE;  /* Only the first RESTORE */
   text = part_read(&len);
   if (text == NULL) return 0;
-  if (save_part(text, len) != klaus_part - 1 || !restore_classic(text, len)) {
+  if (save_part(text, len) != ks.part - 1 || !restore_classic(text, len)) {
     rfree(text);
     return 0;
   }
@@ -464,7 +414,7 @@ int klaus_restore(void)
     char msg[80];
     snprintf(msg, sizeof msg,
 	     "[The position saved at the end of part %d is loaded.]",
-	     klaus_part - 1);
+	     ks.part - 1);
     writeln(msg);
   }
   classic_restore_finish();
@@ -472,12 +422,12 @@ int klaus_restore(void)
 }
 
 /* A file the player chose: a DOS save of this part or of the one before
-   (a START or DONE file) is restored.  -1 if it is not one, else 1. */
-int klaus_restore_bytes(const uchar *buf, long size)
+   (a START or DONE file) is restored.  0 if it is not one. */
+rbool klaus_restore_bytes(const uchar *buf, long size)
 {
-  if (!klaus_part || size < 6 || strncasecmp((const char*)buf, "KLAUS", 5) != 0)
-    return -1;
-  if (!restore_classic((const char*)buf, size)) return -1;
+  if (!ks.part || size < 6 || strncasecmp((const char*)buf, "KLAUS", 5) != 0)
+    return 0;
+  if (!restore_classic((const char*)buf, size)) return 0;
   classic_restore_finish();
   return 1;
 }
@@ -492,18 +442,19 @@ fc_type klaus_next_part(void)
   genfile gf;
   char *err = NULL;
   char msg[300];
-  int part = klaus_part;
+  const char *folder = game_folder(hold_fc);
+  int part = ks.part;
 
-  klaus_part = 0;
-  if (!part || !quitflag || kept_loc != loc) return NULL;
+  ks.part = 0;
+  if (!part || !quitflag || ks.kept_loc != loc) return NULL;
   if (part == 3) {
-    klaus_endgame(game_folder(), kept_dsize, kept_adj);
+    klaus_endgame(ks.kept_dsize, ks.kept_adj);
     return NULL;
   }
   /* KLAUS1 -> KLAUS2, in the same folder; readopen finds the .D$$ as it
      did for this part */
-  snprintf(path, sizeof path, "%s%s", game_folder(), game_base());
-  path[strlen(game_folder()) + 5] = '0' + part + 1;
+  snprintf(path, sizeof path, "%s%s", folder, game_base(hold_fc));
+  path[strlen(folder) + 5] = '0' + part + 1;
   nfc = init_file_context(path, fDA1);
   gf = readopen(nfc, fDSS, &err);
   if (gf == NULL) {
@@ -517,7 +468,7 @@ fc_type klaus_next_part(void)
   }
   readclose(gf);
   snprintf(msg, sizeof msg, "[The next part, %s, is loaded.]",
-	   path + strlen(game_folder()));
+	   path + strlen(folder));
   writeln("");
   writeln(msg);
   writeln("");

@@ -1,0 +1,44 @@
+# The command-line tools built from the AGiliTy sources:
+#
+#   agt_ifid  prints the Treaty-of-Babel IFID (AGT-NNNNN-XXXXXXXX) of a raw
+#             AGT game, the same one babel derives from the agt2agx-converted
+#             .agx file.  agt_copy_ifid_for_file() (agtifid.c) is the
+#             function the app links; agtifid_main.c just exercises it.
+#   agtout    dumps a game's data (agtout -v); the walkthroughs in test/
+#             were derived from these dumps.
+#   agt2agx   converts a raw AGT game to the single-file AGX format.
+#
+#   make -f Makefile.tools            all three, into build/ (gitignored)
+#   build/agt_ifid <game.d$$> [more games...]
+#
+# Built with -DGLK to select the SAME file layer as the Spatterlight app, so
+# absolute .D$$ paths and case-insensitive sibling lookup behave exactly as
+# they will in-process.  The interpreter itself is built by Xcode, or for
+# the tests by test/Makefile.
+
+CC= clang
+CFLAGS= -w -O2 -DGLK -DMAXSTRUC=4194304L -I.
+B= build
+
+BASE= $(addprefix $(B)/,agilstub.o agtread.o gamedata.o util.o agxfile.o \
+      auxfile.o filename.o dutch.o)
+
+all: $(B)/agt_ifid $(B)/agtout $(B)/agt2agx
+
+$(B)/agt_ifid: $(B)/agtifid_main.o $(B)/agtifid.o $(BASE)
+	$(CC) $(CFLAGS) -o $@ $^
+$(B)/agtout: $(B)/agtout.o $(B)/disassemble.o $(BASE)
+	$(CC) $(CFLAGS) -o $@ $^
+$(B)/agt2agx: $(B)/agt2agx.o $(BASE)
+	$(CC) $(CFLAGS) -o $@ $^
+
+$(B)/%.o: %.c $(wildcard *.h) | $(B)
+	$(CC) $(CFLAGS) -c -o $@ $<
+
+$(B):
+	mkdir -p $@
+
+clean:
+	rm -rf $(B)
+
+.PHONY: all clean

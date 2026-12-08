@@ -13,16 +13,6 @@
  * Built with the defines of the Xcode "agility" target: GLK, __unix, GARGLK.
  */
 
-/* os_glk.c has a "Glk linkage relevant only to the Mac platform" section
-   guarded by #ifdef TARGET_OS_MAC, written for the classic MacGlk.  The macOS
-   SDK defines TARGET_OS_MAC (to 1) through TargetConditionals.h, which CheapGlk's
-   system headers pull in.  Include it first, so its include guard holds, and
-   take the macro away again. */
-#ifdef __APPLE__
-#include <TargetConditionals.h>
-#endif
-#undef TARGET_OS_MAC
-
 #include <stdio.h>
 #include <stdlib.h>
 #include "glk.h"
@@ -70,6 +60,7 @@ __attribute__((constructor)) static void agil_headless_setup(void)
 #define agt_input gagt_harness_agt_input
 #include "../../os_glk.c"
 #undef agt_input
+#include "classicsave.h"
 
 /* The name a #classic command gives, upper-cased, with .$AV unless it
    has an extension; a path may name a folder. */
@@ -156,12 +147,12 @@ static void classic_restore(const char *arg)
         writeln("[#classicrestore: cannot open the file]");
         return;
     }
-    fseek(f, 0, SEEK_END);
-    len = ftell(f);
-    fseek(f, 0, SEEK_SET);
-    text = rmalloc(len + 1);
-    len = (long)fread(text, 1, len, f);
+    text = read_whole_file(f, 0x100000, &len);
     fclose(f);
+    if (text == NULL) {
+        writeln("[#classicrestore: cannot read the file]");
+        return;
+    }
 
     classic_game_name(gamename, sizeof gamename);
     classic_text_line(text, len, 1, line, sizeof line);

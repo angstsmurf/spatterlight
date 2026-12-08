@@ -19,6 +19,7 @@
 #include "agility.h"
 #include "interp.h"
 #include "exec.h"
+#include "classicsave.h"
 
 
 /*-------------------------------------------------------------------*/
@@ -59,10 +60,13 @@ void classic_game_name(char *buf, size_t cap)
 /*  Writing                                                           */
 /*-------------------------------------------------------------------*/
 
-static char *out_buf;
-static long out_len, out_cap;
+/* The text being written */
+typedef struct {
+  char *buf;
+  long len, cap;
+} writer;
 
-static void out(const char *fmt, ...)
+static void out(writer *w, const char *fmt, ...)
 {
   char line[300];
   va_list ap;
@@ -75,17 +79,17 @@ static void out(const char *fmt, ...)
   if (n > (int)sizeof line - 3) n = sizeof line - 3;
   line[n++] = '\r';
   line[n++] = '\n';
-  if (out_len + n > out_cap) {
-    out_cap = (out_len + n) * 2 + 4096;
-    out_buf = rrealloc(out_buf, out_cap);
+  if (w->len + n > w->cap) {
+    w->cap = (w->len + n) * 2 + 4096;
+    w->buf = rrealloc(w->buf, w->cap);
   }
-  memcpy(out_buf + out_len, line, n);
-  out_len += n;
+  memcpy(w->buf + w->len, line, n);
+  w->len += n;
 }
 
-static void out_bool(int b, const char *yes, const char *no)
+static void out_bool(writer *w, int b, const char *yes, const char *no)
 {
-  out("%s", b ? yes : no);
+  out(w, "%s", b ? yes : no);
 }
 
 static int count_at(int where)
@@ -115,70 +119,66 @@ long classic_score_adjustment(void)
    goes in *len.  NULL for a Master's Edition game. */
 char *classic_save_text(long *len)
 {
+  writer wr = {NULL, 0, 0}, *w = &wr;
   char name[256];
   int i, d, nvars;
-  char *res;
 
   if (aver >= AGTME10) return NULL;
-  out_buf = NULL;
-  out_len = out_cap = 0;
 
   classic_game_name(name, sizeof name);
-  out("%s", name);
-  out("%ld", classic_dsize());
+  out(w, "%s", name);
+  out(w, "%ld", classic_dsize());
   /* In AGT 1.7 SAVE is an ordinary command: run.pas counts its turn before
      running it and saverest.pa4 writes that count, while the counters are
      written before the turn's Animate, as they stand now.  RUNB restoring
      a turn-1568 save and saving at once writes 1569. */
-  out("%d", turncnt + 1);
-  out("1");                                 /* saves */
-  out("0");                                 /* restores */
-  out("%ld", classic_score_adjustment());
-  out("%d", treas_room);
-  out("%ld", max_score);
-  out("%d", max_lives - curr_lives + 1);    /* lives used + 1 */
-  out("%d", count_at(1));
-  out("%d", count_at(1000));
-  out_bool(verboseflag, "verbose", "brief");
-  out("%d", loc + first_room);
+  out(w, "%d", turncnt + 1);
+  out(w, "1");                                 /* saves */
+  out(w, "0");                                 /* restores */
+  out(w, "%ld", classic_score_adjustment());
+  out(w, "%d", treas_room);
+  out(w, "%ld", max_score);
+  out(w, "%d", max_lives - curr_lives + 1);    /* lives used + 1 */
+  out(w, "%d", count_at(1));
+  out(w, "%d", count_at(1000));
+  out_bool(w, verboseflag, "verbose", "brief");
+  out(w, "%d", loc + first_room);
   for (i = 0; i <= 255; i++)
-    out_bool(i <= FLAG_NUM && flag[i], "TRUE", "FALSE");
+    out_bool(w, i <= FLAG_NUM && flag[i], "TRUE", "FALSE");
   /* The small runtime (nouns from 200) keeps counters and variables
      0..25, the big one (nouns from 300) 0..50 (declare.pa3).  A counter
      that is off is -1 in AGiliTy and 0 in the original. */
   nvars = (first_noun < 300) ? 25 : 50;
   for (i = 0; i <= nvars; i++)
-    out("%d", i <= CNT_NUM && agt_counter[i] > 0 ? agt_counter[i] : 0);
+    out(w, "%d", i <= CNT_NUM && agt_counter[i] > 0 ? agt_counter[i] : 0);
   for (i = 0; i <= nvars; i++)
-    out("%ld", i <= VAR_NUM ? (long)agt_var[i] : 0L);
+    out(w, "%ld", i <= VAR_NUM ? (long)agt_var[i] : 0L);
   for (i = 0; i <= maxroom - first_room; i++) {
-    out_bool(room[i].seen, "has", "has not");
-    out("%d", count_at(i + first_room));
+    out_bool(w, room[i].seen, "has", "has not");
+    out(w, "%d", count_at(i + first_room));
     for (d = 0; d < 12; d++)
-      out("%d", room[i].path[d]);
+      out(w, "%d", room[i].path[d]);
   }
   nounloop(i) {
-    out_bool(noun[i].open, "open", "closed");
-    out_bool(noun[i].on, "on", "off");
-    out_bool(noun[i].locked, "locked", "unlocked");
-    out_bool(noun[i].shootable, "can_shoot", "cant_shoot");
-    out("%d", noun[i].num_shots);
-    out("%d", noun[i].location);
-    out("%d", count_at(i + first_noun));
-    out("%s", noun[i].position && noun[i].position[0]
+    out_bool(w, noun[i].open, "open", "closed");
+    out_bool(w, noun[i].on, "on", "off");
+    out_bool(w, noun[i].locked, "locked", "unlocked");
+    out_bool(w, noun[i].shootable, "can_shoot", "cant_shoot");
+    out(w, "%d", noun[i].num_shots);
+    out(w, "%d", noun[i].location);
+    out(w, "%d", count_at(i + first_noun));
+    out(w, "%s", noun[i].position && noun[i].position[0]
         ? noun[i].position : "none");
   }
   creatloop(i) {
-    out("%d", creature[i].location);
-    out("%d", count_at(i + first_creat));
-    out("%d", creature[i].counter);
-    out("%d", creature[i].timecounter);
-    out_bool(creature[i].groupmemb, "TRUE", "FALSE");
+    out(w, "%d", creature[i].location);
+    out(w, "%d", count_at(i + first_creat));
+    out(w, "%d", creature[i].counter);
+    out(w, "%d", creature[i].timecounter);
+    out_bool(w, creature[i].groupmemb, "TRUE", "FALSE");
   }
-  res = out_buf;
-  *len = out_len;
-  out_buf = NULL;
-  return res;
+  *len = w->len;
+  return w->buf;
 }
 
 
@@ -186,35 +186,38 @@ char *classic_save_text(long *len)
 /*  Reading                                                           */
 /*-------------------------------------------------------------------*/
 
-static const char *in_p, *in_end;
-static rbool in_short;
+/* The text being read */
+typedef struct {
+  const char *p, *end;
+  rbool short_text;  /* Set when a line past the end was asked for */
+  char line[300];    /* The last line read */
+} reader;
 
-/* The next line, without its line end; "" (and in_short set) past the
-   end. */
-static char *in_line(void)
+/* The next line, without its line end, in r->line; "" (and short_text
+   set) past the end. */
+static char *in_line(reader *r)
 {
-  static char buf[300];
   size_t n = 0;
 
-  if (in_p >= in_end) {
-    in_short = 1;
-    buf[0] = 0;
-    return buf;
+  if (r->p >= r->end) {
+    r->short_text = 1;
+    r->line[0] = 0;
+    return r->line;
   }
-  while (in_p < in_end && *in_p != '\n') {
-    if (n < sizeof buf - 1) buf[n++] = *in_p;
-    in_p++;
+  while (r->p < r->end && *r->p != '\n') {
+    if (n < sizeof r->line - 1) r->line[n++] = *r->p;
+    r->p++;
   }
-  if (in_p < in_end) in_p++;
-  while (n > 0 && buf[n - 1] == '\r') n--;
-  buf[n] = 0;
-  return buf;
+  if (r->p < r->end) r->p++;
+  while (n > 0 && r->line[n - 1] == '\r') n--;
+  r->line[n] = 0;
+  return r->line;
 }
 
 /* Pascal Val() on a line: the leading number, 0 if none. */
-static long in_num(void)
+static long in_num(reader *r)
 {
-  return strtol(in_line(), NULL, 10);
+  return strtol(in_line(r), NULL, 10);
 }
 
 /* Whether a and b are the same once spaces at either end are left out. */
@@ -232,9 +235,9 @@ rbool classic_same_trimmed(const char *a, const char *b)
 
 /* The runtime tests st = 'TRUE' and so on.  INTER's output has no spaces
    around words, and the runtime's own saves none either. */
-static int in_bool(const char *yes)
+static int in_bool(reader *r, const char *yes)
 {
-  return classic_same_trimmed(in_line(), yes);
+  return classic_same_trimmed(in_line(r), yes);
 }
 
 /* Line n (from 1) of a classic save's text, into buf; 0 if it is short. */
@@ -268,60 +271,61 @@ rbool classic_text_line(const char *text, long len, int n,
    classic_restore_finish() then describes the room. */
 rbool classic_restore_text(const char *text, long len)
 {
+  reader rd, *r = &rd;
   long adj, lives;
   int i, d, nvars, room_no;
   char *s;
 
-  in_p = text;
-  in_end = text + len;
-  in_short = 0;
+  rd.p = text;
+  rd.end = text + len;
+  rd.short_text = 0;
 
-  in_line();                              /* game name */
-  in_num();                               /* .D$$ size */
-  turncnt = (int)in_num();
-  in_num();                               /* saves */
-  in_num();                               /* restores */
-  adj = in_num();
-  treas_room = (int)in_num();
-  max_score = in_num();
-  lives = in_num();                       /* lives used + 1 */
+  in_line(r);                              /* game name */
+  in_num(r);                               /* .D$$ size */
+  turncnt = (int)in_num(r);
+  in_num(r);                               /* saves */
+  in_num(r);                               /* restores */
+  adj = in_num(r);
+  treas_room = (int)in_num(r);
+  max_score = in_num(r);
+  lives = in_num(r);                       /* lives used + 1 */
   curr_lives = (int)(max_lives - lives + 1);
   if (curr_lives < 0) curr_lives = 0;
-  in_num();                               /* items carried */
-  in_num();                               /* items worn */
-  verboseflag = in_bool("verbose");
-  room_no = (int)in_num();
+  in_num(r);                               /* items carried */
+  in_num(r);                               /* items worn */
+  verboseflag = in_bool(r, "verbose");
+  room_no = (int)in_num(r);
   for (i = 0; i <= 255; i++) {
-    int b = in_bool("TRUE");
+    int b = in_bool(r, "TRUE");
     if (i <= FLAG_NUM) flag[i] = b;
   }
   nvars = (first_noun < 300) ? 25 : 50;
   for (i = 0; i <= nvars; i++) {
-    long c = in_num();
+    long c = in_num(r);
     if (i <= CNT_NUM) agt_counter[i] = (c > 0) ? (short)c : -1;
   }
   for (i = 0; i <= nvars; i++) {
-    long v = in_num();
+    long v = in_num(r);
     if (i <= VAR_NUM) agt_var[i] = v;
   }
   for (i = 0; i <= maxroom - first_room; i++) {
-    room[i].seen = in_bool("has");
-    in_num();                             /* nouns inside */
+    room[i].seen = in_bool(r, "has");
+    in_num(r);                             /* nouns inside */
     for (d = 0; d < 12; d++)
-      room[i].path[d] = (integer)in_num();
+      room[i].path[d] = (integer)in_num(r);
   }
   nounloop(i) {
-    noun[i].open = in_bool("open");
-    noun[i].on = in_bool("on");
-    noun[i].locked = in_bool("locked");
-    noun[i].shootable = in_bool("can_shoot");
-    noun[i].num_shots = (integer)in_num();
-    noun[i].location = (integer)in_num();
-    in_num();                             /* nouns inside */
+    noun[i].open = in_bool(r, "open");
+    noun[i].on = in_bool(r, "on");
+    noun[i].locked = in_bool(r, "locked");
+    noun[i].shootable = in_bool(r, "can_shoot");
+    noun[i].num_shots = (integer)in_num(r);
+    noun[i].location = (integer)in_num(r);
+    in_num(r);                             /* nouns inside */
     /* Kept verbatim: RUNB writes back the string it read, so a position
        INTER trimmed stays trimmed (" in your wallet " in KEEPME, "in
        your wallet" in START2 and in RUNB's later saves). */
-    s = in_line();
+    s = in_line(r);
     if (classic_same_trimmed(s, "none") || classic_same_trimmed(s, "")) {
       noun[i].position = NULL;
       noun[i].pos_prep = 0;
@@ -335,11 +339,11 @@ rbool classic_restore_text(const char *text, long len)
     noun[i].pos_name = 0;
   }
   creatloop(i) {
-    creature[i].location = (integer)in_num();
-    in_num();                             /* nouns inside */
-    creature[i].counter = (integer)in_num();
-    creature[i].timecounter = (integer)in_num();
-    creature[i].groupmemb = in_bool("TRUE");
+    creature[i].location = (integer)in_num(r);
+    in_num(r);                             /* nouns inside */
+    creature[i].counter = (integer)in_num(r);
+    creature[i].timecounter = (integer)in_num(r);
+    creature[i].groupmemb = in_bool(r, "TRUE");
   }
 
   loc = room_no - first_room;
@@ -353,7 +357,7 @@ rbool classic_restore_text(const char *text, long len)
   tscore = adj;
   for (i = 0; i <= maxroom - first_room; i++)
     if (room[i].seen) tscore += room[i].points;
-  return !in_short;
+  return !r->short_text;
 }
 
 /* After classic_restore_text(): describe the room, run the end-of-command

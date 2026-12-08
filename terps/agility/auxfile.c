@@ -339,8 +339,11 @@ static const char *sog97last="and Hercules (a CIS GAMERS Forum SysOp)";
 /* The 1997 re-release of Cosmoserve has an empty box for a title: its
    interpreter (C_RUN.EXE) types the title into the box itself, as if at a
    terminal, and corrects "BBS-Addicted" to "BBS-Enslaved" on the way.
-   These are the lines it leaves behind; the Glk port replays the typing.
-   Positions are relative to the top left corner of the box. */
+   These are the lines it leaves behind; the Glk port replays the typing
+   (GAGT_COSMOS97_TITLE in os_glk.c).  Positions are relative to the top
+   left corner of the box, as there; these are the script's last state
+   (its texts start one column early with a space, and it types each line
+   on row 7 before moving it up).  Change the two together. */
 
 #define COSBOX_WIDTH 53
 #define COSBOX_HEIGHT 16
@@ -370,7 +373,34 @@ static void cosmos97_title(descr_line *buff, int height)
   for(k=0;k<sizeof(coscredit)/sizeof(coscredit[0]);k++)
     memcpy(buff[top+coscredit[k].row]+left+coscredit[k].col,
 	   coscredit[k].text,strlen(coscredit[k].text));
-  title_anim=1;
+  title_anim=TITLE_COSMOS97;
+}
+
+static void sog_credits(descr_line *buff, int height)
+/* Put the Shades of Gray authors' names into the title, as its
+   interpreters print them while the game loads */
+{
+  int i;
+
+  if (height<17) return;
+  if (game_sig==SOG97_SIG) {
+    for(i=0;i<SOG97CREDIT;i++) 
+      if (strlen(sog97author[i])+8+3*i<strlen(buff[i+8]))
+	memcpy(buff[i+8]+8+3*i,sog97author[i],strlen(sog97author[i]));
+    if (strlen(sog97last)+6<strlen(buff[15]))
+      memcpy(buff[15]+6,sog97last,strlen(sog97last));
+  } else
+    for(i=0;i<SOGCREDIT;i++) 
+      if (strlen(sogauthor[i])+9+i<strlen(buff[i+8]))
+	memcpy(buff[i+8]+9+i,sogauthor[i],strlen(sogauthor[i]));
+}
+
+static void fix_title(descr_line *buff, int height)
+/* What the games' own interpreters add to the title file's text.  (The
+   1.8x '$' line is handled as the file is read, since it is dropped.) */
+{
+  if (agt_is_soggy_runtime()) sog_credits(buff,height);
+  if (agt_is_cosmos_runtime()) cosmos97_title(buff,height);
 }
 
 static rbool check_dollar(char *s)
@@ -393,7 +423,7 @@ descr_line *read_ttl(fc_type fc)
 
   ttlfile=openfile(fc,fTTL,NULL,0);
 		   /* "Warning: Could not open title file '%s'." */ 
-  title_anim=0;
+  title_anim=TITLE_STILL;
   if (!filevalid(ttlfile,fTTL)) return NULL;
   build_fixchar();
 
@@ -401,7 +431,7 @@ descr_line *read_ttl(fc_type fc)
   i=0;
   while( NULL!=(buff[i]=readln(ttlfile,NULL,0)) ) {
     if (strncmp(buff[i],"END OF FILE",11)==0) break;
-    else if (aver>=AGT18 && aver<=AGT18MAX && check_dollar(buff[i]))
+    else if (agt_is_18x() && check_dollar(buff[i]))
       statusmode=4;
     else {
       for(j=0;buff[i][j]!=0;j++) 
@@ -422,22 +452,7 @@ descr_line *read_ttl(fc_type fc)
   } 
   height=i;
 
-  if (aver==AGTCOS && ver==4 && height>=17) { /* SOGGY */
-    if (game_sig==SOG97_SIG) {
-      for(i=0;i<SOG97CREDIT;i++) 
-	if (strlen(sog97author[i])+8+3*i<strlen(buff[i+8]))
-	  memcpy(buff[i+8]+8+3*i,sog97author[i],strlen(sog97author[i]));
-      if (strlen(sog97last)+6<strlen(buff[15]))
-	memcpy(buff[15]+6,sog97last,strlen(sog97last));
-    } else
-      for(i=0;i<SOGCREDIT;i++) 
-	if (strlen(sogauthor[i])+9+i<strlen(buff[i+8]))
-	  memcpy(buff[i+8]+9+i,sogauthor[i],strlen(sogauthor[i]));
-  }
-
-  if (aver==AGTCOS && ver!=4) /* COSMOS */
-    cosmos97_title(buff,height);
-
+  fix_title(buff,height);
   return buff;
 }
 

@@ -266,6 +266,7 @@ terps/level9/test/games/
 terps/agility/test/games/
 terps/agility/test/.game-cache/
 terps/agility/test/build/
+terps/agility/build/
 
 # Scarier build artifacts (both Makefiles now build under build/, which is
 # ignored above; these catch objects left by older builds.  The test

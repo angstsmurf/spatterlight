@@ -27,6 +27,7 @@ sh harness/run_walkthroughs.sh --win-only            # win markers, no diffs
 | `harness/games.sh` | the table: label, game file, title, win marker |
 | `harness/run_walkthroughs.sh` | plays the table, checks marker + transcript |
 | `harness/os_glk_headless.c` | builds the shipping `../os_glk.c` against CheapGlk |
+| `logs/` | command logs of games played by hand (MDThief, Shades of Gray); not part of the suite |
 | `build/` | `agil_glk` and its objects (gitignored) |
 
 ## The interpreter under test
@@ -45,8 +46,6 @@ garglk/Spatterlight calls CheapGlk lacks and, before `main`, sets
   key request using its first character; commands are echoed.
 
 So a command script here plays the same in the app's *Read command script*.
-The older `../Makefile.headless` harness, built on a hand-written `os_headless.c`
-that answers every key prompt by itself, is unrelated to this suite.
 
 ## Command scripts and goldens
 

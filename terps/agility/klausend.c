@@ -35,6 +35,7 @@
 #include <string.h>
 #include "agility.h"
 #include "interp.h"
+#include "klaus.h"
 
 #define EXE_SIZE 57590L
 #define EXE_HASH 0x5dd869a5UL
@@ -197,39 +198,23 @@ static void put_line(const char *s, int n)
   writeln(buf);
 }
 
-void klaus_endgame(const char *folder, long turns, long base)
+void klaus_endgame(long turns, long base)
 {
-  char path[1024], line[200];
+  char line[200];
   const uchar *str[NSTRINGS];
   int len[NSTRINGS];
   uchar *exe, *img;
   long n, img_len, num[2];
   unsigned long hash;
   const uchar *p;
-  FILE *f;
   long i;
 
-  snprintf(path, sizeof path, "%sENDGAME.EXE", folder);
-  f = fopen(path, "rb");
-  if (f == NULL) {
-    snprintf(path, sizeof path, "%sendgame.exe", folder);
-    f = fopen(path, "rb");
-  }
-  if (f == NULL) return;
-  fseek(f, 0, SEEK_END);
-  n = ftell(f);
-  fseek(f, 0, SEEK_SET);
+  exe = (uchar*)game_folder_read(hold_fc, "ENDGAME.EXE", &n);
+  if (exe == NULL) return;
   if (n != EXE_SIZE) {
-    fclose(f);
-    return;
-  }
-  exe = rmalloc(n);
-  if (fread(exe, 1, n, f) != (size_t)n) {
-    fclose(f);
     rfree(exe);
     return;
   }
-  fclose(f);
   hash = 0x811C9DC5UL;
   for (i = 0; i < n; i++)
     hash = ((hash ^ exe[i]) * 0x01000193UL) & 0xFFFFFFFFUL;

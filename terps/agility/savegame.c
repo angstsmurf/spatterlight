@@ -14,6 +14,7 @@
 #include "agility.h"
 #include "interp.h"
 #include "exec.h"
+#include "klaus.h"
 
 #define DEBUG_SAVE_SIZE 0
 
@@ -382,7 +383,7 @@ rbool loadgame(void)
     return 0;
   }
   readclose(loadfile);
-  if (klaus_restore_bytes(gs,size)==1) {  /* A DOS save of Klaustrophobia */
+  if (klaus_restore_bytes(gs,size)) {  /* A DOS save of Klaustrophobia */
     rfree(gs);
     return 1;
   }

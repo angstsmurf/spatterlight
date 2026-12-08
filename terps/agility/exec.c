@@ -18,7 +18,6 @@
 
 #include "agility.h"
 #include "interp.h"
-#define DUTCH_MSGS
 #include "dutch.h"
 #include "exec.h"
 
@@ -671,14 +670,12 @@ void gen_sysmsg(int msgid,char *s,int context,const char *pword)
 		 && err_ptr!=NULL );
 
   /* The Dutch runtime has its own standard messages */
-  if (dutch_agt && msgid!=0) {
-    int i;
-    for(i=0;dutch_msg_table[i].s!=NULL;i++)
-      if (dutch_msg_table[i].id==msgid) {
-	s=(char*)dutch_msg_table[i].s;
-	use_game_msg=0;
-	break;
-      }
+  if (dutch_agt) {
+    const char *dutch_s=dutch_sysmsg(msgid);
+    if (dutch_s!=NULL) {
+      s=(char*)dutch_s;
+      use_game_msg=0;
+    }
   }
 
   if (use_game_msg) {
@@ -909,17 +906,7 @@ void print_score(void)
   int i,rmcnt, totroom;
 
   if (dutch_agt) {
-    for(rmcnt=totroom=0,i=0;i<=maxroom-first_room;i++)
-      if (!room[i].unused) {
-	totroom++;
-	if (room[i].seen) rmcnt++;
-      }
-    snprintf(s,sizeof(s),"Je hebt %d locatie(s) bezocht (uit een totaal van %d), "
-	     "in %ld beurt(en).",rmcnt,totroom,(long)turncnt);
-    writeln(s);
-    snprintf(s,sizeof(s),"Je score bedraagt %ld uit een mogelijk totaal van %ld "
-	     "punten.",(long)tscore,(long)max_score);
-    writeln(s);
+    dutch_print_score((long)tscore,(long)turncnt);
     return;
   }
 

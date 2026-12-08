@@ -50,35 +50,7 @@
 #include <limits.h>
 #include <stddef.h>
 
-#ifndef GLK_ANSI_ONLY
-# if !defined (__USE_POSIX)
-#  define __USE_POSIX  /* Gets fdopen() definition. */
-#  include <stdio.h>
-#  undef __USE_POSIX
-# else
-#  include <stdio.h>
-# endif
-
-# if TARGET_RT_MAC_CFM
-#  include <time.h>
-   /* Sys/types.h absent on CW MSL (aka CFM), replace with fcntls. */
-#  include <fcntl.h>
-#  define  FD_SETSIZE  1024
-   /*
-    * CW's MSL defines exec() in unistd.h which conflicts with exec in
-    * interp.  To work around this I'll put prototypes of the stuff we
-    * use from it here.
-    */
-   _MSL_IMP_EXP_C int close (int);
-# else
-#  include <unistd.h>
-#  include <fcntl.h>
-#  include <sys/time.h>
-#  include <sys/types.h>
-# endif
-#else
-# include <stdio.h>
-#endif
+#include <stdio.h>
 
 #include "agility.h"
 #include "interp.h"
@@ -2575,24 +2547,17 @@ gagt_set_font_hint_fixed_width (gagt_lineref_t line)
 
 
 /*
- * gagt_assign_paragraph_font_hints()
+ * gagt_punctuation_threshold()
  *
- * For a given paragraph in the page buffer, this function looks at the text
- * style used, and assigns a font hint value to each line.  Font hints
- * indicate whether the line probably requires fixed width font, or may be
- * okay in variable width, and for lines that look like they might be okay
- * in variable width, whether the newline should probably be rendered at the
- * end of the line, or if it might be omitted.
+ * The length of a run of the punctuation character c that marks a table:
+ * a larger one for punctuation that tends to come in runs in ordinary text.
+ * Zero for characters that aren't punctuation.
  */
-static void
-gagt_assign_paragraph_font_hints (const gagt_paragraphref_t paragraph)
+static int
+gagt_punctuation_threshold (int c)
 {
   static int is_initialized = FALSE;
   static int threshold[UCHAR_MAX + 1];
-
-  gagt_lineref_t line, first_line;
-  int is_table, in_list;
-  assert (paragraph);
 
   /* On first call, set up the table on punctuation run thresholds. */
   if (!is_initialized)
@@ -2616,43 +2581,27 @@ gagt_assign_paragraph_font_hints (const gagt_paragraphref_t paragraph)
       is_initialized = TRUE;
     }
 
-  /*
-   * Note the first paragraph line.  This value is commonly used, and under
-   * certain circumstances, it's also modified later on.
-   */
-  first_line = gagt_get_first_paragraph_line (paragraph);
-  assert (first_line);
+  return threshold[c];
+}
 
-  /*
-   * Phase 1 -- look for pages that consist of just one paragraph,
-   *            itself consisting of only one line.
-   *
-   * There is no point in attempting alignment of text in a one paragraph,
-   * one line page.  This would be, for example, an error message from the
-   * interpreter parser.  In this case, set the line for proportional with
-   * newline, and return immediately.
-   */
-  if (gagt_get_first_paragraph () == paragraph
-      && !gagt_get_next_paragraph (paragraph)
-      && !gagt_get_next_paragraph_line (first_line))
-    {
-      /*
-       * Set the first paragraph line for proportional with a newline, and
-       * return.
-       */
-      gagt_set_font_hint_proportional_newline (first_line);
-      return;
-    }
 
-  /*
-   * Phase 2 -- try to identify paragraphs that are tables, based on
-   *            looking for runs of punctuation.
-   *
-   * Search for any string that has a run of apparent line drawing or other
-   * formatting characters in it.  If we find one, we'll consider the
-   * paragraph to be a "table", that is, it has some quality that we might
-   * destroy if we used a proportional font.
-   */
+/*
+ * gagt_has_punctuation_run()
+ *
+ * Phase 2 -- try to identify paragraphs that are tables, based on
+ *            looking for runs of punctuation.
+ *
+ * Search for any string that has a run of apparent line drawing or other
+ * formatting characters in it.  If we find one, we'll consider the
+ * paragraph to be a "table", that is, it has some quality that we might
+ * destroy if we used a proportional font.
+ */
+static int
+gagt_has_punctuation_run (gagt_lineref_t first_line)
+{
+  gagt_lineref_t line;
+  int is_table;
+
   is_table = FALSE;
   for (line = first_line;
        line && !is_table; line = gagt_get_next_paragraph_line (line))
@@ -2687,7 +2636,8 @@ gagt_assign_paragraph_font_hints (const gagt_paragraphref_t paragraph)
               counts[character]++;
               total_counts++;
 
-              is_table = (counts[character] >= threshold[character]);
+              is_table = (counts[character]
+                          >= gagt_punctuation_threshold (character));
             }
           else
             {
@@ -2705,43 +2655,362 @@ gagt_assign_paragraph_font_hints (const gagt_paragraphref_t paragraph)
         }
     }
 
-  /*
-   * Phase 3 -- try again to identify paragraphs that are tables, based
-   *            this time on looking for runs of whitespace.
-   *
-   * If no evidence found so far, look again, this time searching for any
-   * run of four or more spaces on the line (excluding any lead-in or
-   * trailing spaces).
-   */
-  if (!is_table)
+  return is_table;
+}
+
+
+/*
+ * gagt_has_space_run()
+ *
+ * Phase 3 -- try again to identify paragraphs that are tables, based
+ *            this time on looking for runs of whitespace.
+ *
+ * If no evidence found so far, look again, this time searching for any
+ * run of four or more spaces on the line (excluding any lead-in or
+ * trailing spaces).
+ */
+static int
+gagt_has_space_run (gagt_lineref_t first_line)
+{
+  gagt_lineref_t line;
+  int is_table;
+
+  is_table = FALSE;
+  for (line = first_line;
+       line && !is_table; line = gagt_get_next_paragraph_line (line))
     {
-      for (line = first_line;
-           line && !is_table; line = gagt_get_next_paragraph_line (line))
+      int index, count;
+
+      /*
+       * Count consecutive spaces in the line, excluding the indentation
+       * and outdent.
+       */
+      count = 0;
+      for (index = line->indent;
+           index < line->buffer.length - line->outdent && !is_table;
+           index++)
         {
-          int index, count;
+          int character;
+          character = line->buffer.data[index];
+
+          if (isspace (character))
+            {
+              count++;
+              is_table = (count >= GAGT_THRESHOLD);
+            }
+          else
+            count = 0;
+        }
+    }
+
+  return is_table;
+}
+
+
+/*
+ * gagt_is_indented_list()
+ *
+ * Phase 4.5 -- preserve line breaks in indented lists.
+ *
+ * If any remaining line is indented more deeply than the paragraph's
+ * first line, then the paragraph isn't flowing prose; it's structured
+ * output such as an inventory or other nested list.  AGT hard-wraps real
+ * prose with uniform indentation, so a more deeply indented line is a
+ * reliable signal of a list rather than a wrapped paragraph.
+ *
+ * Phase 5 below only keeps the newline significant for the single line
+ * that returns to the first-line indentation after a nested block, so
+ * sibling list items at the first-line indentation that follow such a
+ * block get run together (for example the top-level inventory items
+ * "sharp switchblade" and "two dollars" after a containing item's
+ * contents).  Phase 8's "all lines short" safeguard doesn't rescue this
+ * when a deeper line happens to be long.  So when this recognizes a list,
+ * the caller honours every line's newline.
+ */
+static int
+gagt_is_indented_list (gagt_lineref_t first_line)
+{
+  gagt_lineref_t line;
+  int is_list;
+
+  is_list = FALSE;
+  for (line = gagt_get_next_paragraph_line (first_line);
+       line; line = gagt_get_next_paragraph_line (line))
+    {
+      if (line->indent > first_line->indent)
+        {
+          is_list = TRUE;
+          break;
+        }
+    }
+
+  /*
+   * Also a list: two or more short lines at the same indentation of two
+   * or more spaces, then a line at a lower one, such as an inventory's
+   * items followed by an unindented message ("The gladiator seems to be
+   * getting angrier.").  Without this, Phase 8 runs the items together
+   * once that message reaches half the screen width.  Indented prose has
+   * long lines, so it doesn't match.
+   */
+  if (!is_list && first_line->indent >= 2)
+    {
+      int count;
+
+      count = 0;
+      for (line = first_line;
+           line && line->indent == first_line->indent
+           && line->real_length < screen_width / 2;
+           line = gagt_get_next_paragraph_line (line))
+        count++;
+
+      if (count >= 2 && line && line->indent < first_line->indent)
+        is_list = TRUE;
+    }
+
+  return is_list;
+}
+
+
+/*
+ * gagt_hint_indented_lines()
+ *
+ * Phase 5 -- try to identify lists by a simple initial look at line
+ *            indentations.
+ *
+ * Look through the paragraph for apparent lists, and decide for each
+ * line whether it's appropriate to output a newline, and render
+ * proportionally, or just render proportionally.
+ *
+ * After this loop, each line will have some form of font hint assigned
+ * to it.
+ */
+static void
+gagt_hint_indented_lines (gagt_lineref_t first_line)
+{
+  gagt_lineref_t line;
+  int in_list;
+
+  in_list = FALSE;
+  for (line = first_line;
+       line; line = gagt_get_next_paragraph_line (line))
+    {
+      gagt_lineref_t next_line;
+
+      next_line = gagt_get_next_paragraph_line (line);
+
+      /*
+       * Special last-iteration processing.  The newline is always output at
+       * the end of a paragraph, so if there isn't a next line, then this
+       * line is the last paragraph line.  Set its font hint appropriately,
+       * and do no more for the line.
+       */
+      if (!next_line)
+        {
+          gagt_set_font_hint_proportional_newline (line);
+          continue;
+        }
+
+      /*
+       * If the next line's indentation is deeper that that of the first
+       * line, this paragraph looks like it is trying to be some form of a
+       * list.  In this case, make newline significant for the current line,
+       * and set the in_list flag so we can delay the return to proportional
+       * by one line.  On return to first line indentation, make newline
+       * significant for the return line.
+       */
+      if (next_line->indent > first_line->indent)
+        {
+          gagt_set_font_hint_proportional_newline (line);
+          in_list = TRUE;
+        }
+      else
+        {
+          if (in_list)
+            gagt_set_font_hint_proportional_newline (line);
+          else
+            gagt_set_font_hint_proportional (line);
+          in_list = FALSE;
+        }
+    }
+}
+
+
+/*
+ * gagt_hint_standout_lines()
+ *
+ * Phase 6 -- look again for lines that look like they are supposed
+ *            to stand out from their neighbors.
+ *
+ * Now rescan the paragraph, looking this time for lines that stand out
+ * from their neighbours.  Make newline significant for each such line,
+ * and the line above, if there is one.
+ *
+ * Here we split the loop on lines so that we avoid looking at the prior
+ * line of the current first line -- because of "adjustments", it may not
+ * be the real paragraph first line.
+ *
+ * So, deal with the current first line...
+ */
+static void
+gagt_hint_standout_lines (gagt_lineref_t first_line)
+{
+  gagt_lineref_t line;
+
+  if (gagt_line_is_standout (first_line))
+    {
+      /* Make newline significant for this line. */
+      gagt_set_font_hint_proportional_newline (first_line);
+    }
+
+  /* ... then deal with the rest of the lines, looking for standouts. */
+  for (line = gagt_get_next_paragraph_line (first_line);
+       line; line = gagt_get_next_paragraph_line (line))
+    {
+      if (gagt_line_is_standout (line))
+        {
+          gagt_lineref_t prior_line;
+
+          /* Make newline significant for this line. */
+          gagt_set_font_hint_proportional_newline (line);
 
           /*
-           * Count consecutive spaces in the line, excluding the indentation
-           * and outdent.
+           * Make newline significant for the line above.  There will always
+           * be one because we start the loop past the first line.
            */
-          count = 0;
-          for (index = line->indent;
-               index < line->buffer.length - line->outdent && !is_table;
-               index++)
-            {
-              int character;
-              character = line->buffer.data[index];
+          prior_line = gagt_get_prior_paragraph_line (line);
+          gagt_set_font_hint_proportional_newline (prior_line);
+        }
+    }
+}
 
-              if (isspace (character))
-                {
-                  count++;
-                  is_table = (count >= GAGT_THRESHOLD);
-                }
-              else
-                count = 0;
+
+/*
+ * gagt_hint_title_line()
+ *
+ * Phase 7 -- special case short lines at the paragraph start.
+ *
+ * Make a special case of lines that begin a paragraph, and are short and
+ * followed by a much longer line.  This should catch games which output
+ * room titles above descriptions without using AGT fonts/bold/whatever.
+ * Without this trap, room titles and their descriptions are run together.
+ * This is more programmatic guesswork than heuristics.
+ */
+static void
+gagt_hint_title_line (gagt_lineref_t first_line)
+{
+  if (gagt_get_next_paragraph_line (first_line))
+    {
+      gagt_lineref_t next_line;
+
+      next_line = gagt_get_next_paragraph_line (first_line);
+
+      /*
+       * See if the first line is less than half width, and the second line
+       * is more than three quarters width.  If it is, set newline as
+       * significant for the first paragraph line.
+       */
+      if (first_line->real_length < screen_width / 2
+          && next_line->real_length > screen_width * 3 / 4)
+        {
+          gagt_set_font_hint_proportional_newline (first_line);
+        }
+    }
+}
+
+
+/*
+ * gagt_hint_short_paragraph()
+ *
+ * Phase 8 -- special case paragraphs of only short lines.
+ *
+ * Make a special case out of paragraphs where all lines are short.  This
+ * catches elements like indented addresses.
+ */
+static void
+gagt_hint_short_paragraph (gagt_lineref_t first_line)
+{
+  gagt_lineref_t line;
+
+  if (gagt_get_next_paragraph_line (first_line))
+    {
+      int all_short;
+
+      all_short = TRUE;
+      for (line = first_line;
+           line; line = gagt_get_next_paragraph_line (line))
+        {
+          /* Clear flag if this line isn't 'short'. */
+          if (line->real_length >= screen_width / 2)
+            {
+              all_short = FALSE;
+              break;
+            }
+        }
+
+      /*
+       * If all lines were short, mark the complete paragraph as having
+       * significant newlines.
+       */
+      if (all_short)
+        {
+          for (line = first_line;
+               line; line = gagt_get_next_paragraph_line (line))
+            {
+              gagt_set_font_hint_proportional_newline (line);
             }
         }
     }
+}
+
+
+/*
+ * gagt_assign_paragraph_font_hints()
+ *
+ * For a given paragraph in the page buffer, this function looks at the text
+ * style used, and assigns a font hint value to each line.  Font hints
+ * indicate whether the line probably requires fixed width font, or may be
+ * okay in variable width, and for lines that look like they might be okay
+ * in variable width, whether the newline should probably be rendered at the
+ * end of the line, or if it might be omitted.
+ */
+static void
+gagt_assign_paragraph_font_hints (const gagt_paragraphref_t paragraph)
+{
+  gagt_lineref_t line, first_line;
+  int is_table;
+  assert (paragraph);
+
+  /*
+   * Note the first paragraph line.  This value is commonly used, and under
+   * certain circumstances, it's also modified later on.
+   */
+  first_line = gagt_get_first_paragraph_line (paragraph);
+  assert (first_line);
+
+  /*
+   * Phase 1 -- look for pages that consist of just one paragraph,
+   *            itself consisting of only one line.
+   *
+   * There is no point in attempting alignment of text in a one paragraph,
+   * one line page.  This would be, for example, an error message from the
+   * interpreter parser.  In this case, set the line for proportional with
+   * newline, and return immediately.
+   */
+  if (gagt_get_first_paragraph () == paragraph
+      && !gagt_get_next_paragraph (paragraph)
+      && !gagt_get_next_paragraph_line (first_line))
+    {
+      /*
+       * Set the first paragraph line for proportional with a newline, and
+       * return.
+       */
+      gagt_set_font_hint_proportional_newline (first_line);
+      return;
+    }
+
+  /* Phases 2 and 3 -- is the paragraph a table? */
+  is_table = gagt_has_punctuation_run (first_line)
+             || gagt_has_space_run (first_line);
 
   /*
    * If the paragraph appears to be a table, and if it consists of more than
@@ -2787,228 +3056,22 @@ gagt_assign_paragraph_font_hints (const gagt_paragraphref_t paragraph)
         return;
     }
 
-  /*
-   * Phase 4.5 -- preserve line breaks in indented lists.
-   *
-   * If any remaining line is indented more deeply than the paragraph's
-   * first line, then the paragraph isn't flowing prose; it's structured
-   * output such as an inventory or other nested list.  AGT hard-wraps real
-   * prose with uniform indentation, so a more deeply indented line is a
-   * reliable signal of a list rather than a wrapped paragraph.
-   *
-   * Phase 5 below only keeps the newline significant for the single line
-   * that returns to the first-line indentation after a nested block, so
-   * sibling list items at the first-line indentation that follow such a
-   * block get run together (for example the top-level inventory items
-   * "sharp switchblade" and "two dollars" after a containing item's
-   * contents).  Phase 8's "all lines short" safeguard doesn't rescue this
-   * when a deeper line happens to be long.  So when we recognize a list,
-   * honour every line's newline and return.
-   */
-  {
-    int is_list;
-
-    is_list = FALSE;
-    for (line = gagt_get_next_paragraph_line (first_line);
-         line; line = gagt_get_next_paragraph_line (line))
-      {
-        if (line->indent > first_line->indent)
-          {
-            is_list = TRUE;
-            break;
-          }
-      }
-
-    /*
-     * Also a list: two or more short lines at the same indentation of two
-     * or more spaces, then a line at a lower one, such as an inventory's
-     * items followed by an unindented message ("The gladiator seems to be
-     * getting angrier.").  Without this, Phase 8 runs the items together
-     * once that message reaches half the screen width.  Indented prose has
-     * long lines, so it doesn't match.
-     */
-    if (!is_list && first_line->indent >= 2)
-      {
-        int count;
-
-        count = 0;
-        for (line = first_line;
-             line && line->indent == first_line->indent
-             && line->real_length < screen_width / 2;
-             line = gagt_get_next_paragraph_line (line))
-          count++;
-
-        if (count >= 2 && line && line->indent < first_line->indent)
-          is_list = TRUE;
-      }
-
-    if (is_list)
-      {
-        for (line = first_line;
-             line; line = gagt_get_next_paragraph_line (line))
-          gagt_set_font_hint_proportional_newline (line);
-
-        /* Nothing more to do. */
-        return;
-      }
-  }
-
-  /*
-   * Phase 5 -- try to identify lists by a simple initial look at line
-   *            indentations.
-   *
-   * Look through the paragraph for apparent lists, and decide for each
-   * line whether it's appropriate to output a newline, and render
-   * proportionally, or just render proportionally.
-   *
-   * After this loop, each line will have some form of font hint assigned
-   * to it.
-   */
-  in_list = FALSE;
-  for (line = first_line;
-       line; line = gagt_get_next_paragraph_line (line))
+  /* Phase 4.5 -- an indented list keeps all of its line breaks. */
+  if (gagt_is_indented_list (first_line))
     {
-      gagt_lineref_t next_line;
-
-      next_line = gagt_get_next_paragraph_line (line);
-
-      /*
-       * Special last-iteration processing.  The newline is always output at
-       * the end of a paragraph, so if there isn't a next line, then this
-       * line is the last paragraph line.  Set its font hint appropriately,
-       * and do no more for the line.
-       */
-      if (!next_line)
-        {
-          gagt_set_font_hint_proportional_newline (line);
-          continue;
-        }
-
-      /*
-       * If the next line's indentation is deeper that that of the first
-       * line, this paragraph looks like it is trying to be some form of a
-       * list.  In this case, make newline significant for the current line,
-       * and set the in_list flag so we can delay the return to proportional
-       * by one line.  On return to first line indentation, make newline
-       * significant for the return line.
-       */
-      if (next_line->indent > first_line->indent)
-        {
-          gagt_set_font_hint_proportional_newline (line);
-          in_list = TRUE;
-        }
-      else
-        {
-          if (in_list)
-            gagt_set_font_hint_proportional_newline (line);
-          else
-            gagt_set_font_hint_proportional (line);
-          in_list = FALSE;
-        }
-    }
-
-  /*
-   * Phase 6 -- look again for lines that look like they are supposed
-   *            to stand out from their neighbors.
-   *
-   * Now rescan the paragraph, looking this time for lines that stand out
-   * from their neighbours.  Make newline significant for each such line,
-   * and the line above, if there is one.
-   *
-   * Here we split the loop on lines so that we avoid looking at the prior
-   * line of the current first line -- because of "adjustments", it may not
-   * be the real paragraph first line.
-   *
-   * So, deal with the current first line...
-   */
-  if (gagt_line_is_standout (first_line))
-    {
-      /* Make newline significant for this line. */
-      gagt_set_font_hint_proportional_newline (first_line);
-    }
-
-  /* ... then deal with the rest of the lines, looking for standouts. */
-  for (line = gagt_get_next_paragraph_line (first_line);
-       line; line = gagt_get_next_paragraph_line (line))
-    {
-      if (gagt_line_is_standout (line))
-        {
-          gagt_lineref_t prior_line;
-
-          /* Make newline significant for this line. */
-          gagt_set_font_hint_proportional_newline (line);
-
-          /*
-           * Make newline significant for the line above.  There will always
-           * be one because we start the loop past the first line.
-           */
-          prior_line = gagt_get_prior_paragraph_line (line);
-          gagt_set_font_hint_proportional_newline (prior_line);
-        }
-    }
-
-  /*
-   * Phase 7 -- special case short lines at the paragraph start.
-   *
-   * Make a special case of lines that begin a paragraph, and are short and
-   * followed by a much longer line.  This should catch games which output
-   * room titles above descriptions without using AGT fonts/bold/whatever.
-   * Without this trap, room titles and their descriptions are run together.
-   * This is more programmatic guesswork than heuristics.
-   */
-  if (gagt_get_next_paragraph_line (first_line))
-    {
-      gagt_lineref_t next_line;
-
-      next_line = gagt_get_next_paragraph_line (first_line);
-
-      /*
-       * See if the first line is less than half width, and the second line
-       * is more than three quarters width.  If it is, set newline as
-       * significant for the first paragraph line.
-       */
-      if (first_line->real_length < screen_width / 2
-          && next_line->real_length > screen_width * 3 / 4)
-        {
-          gagt_set_font_hint_proportional_newline (first_line);
-        }
-    }
-
-  /*
-   * Phase 8 -- special case paragraphs of only short lines.
-   *
-   * Make a special case out of paragraphs where all lines are short.  This
-   * catches elements like indented addresses.
-   */
-  if (gagt_get_next_paragraph_line (first_line))
-    {
-      int all_short;
-
-      all_short = TRUE;
       for (line = first_line;
            line; line = gagt_get_next_paragraph_line (line))
-        {
-          /* Clear flag if this line isn't 'short'. */
-          if (line->real_length >= screen_width / 2)
-            {
-              all_short = FALSE;
-              break;
-            }
-        }
+        gagt_set_font_hint_proportional_newline (line);
 
-      /*
-       * If all lines were short, mark the complete paragraph as having
-       * significant newlines.
-       */
-      if (all_short)
-        {
-          for (line = first_line;
-               line; line = gagt_get_next_paragraph_line (line))
-            {
-              gagt_set_font_hint_proportional_newline (line);
-            }
-        }
+      /* Nothing more to do. */
+      return;
     }
+
+  /* Phases 5 to 8 -- prose, with the newlines that look significant. */
+  gagt_hint_indented_lines (first_line);
+  gagt_hint_standout_lines (first_line);
+  gagt_hint_title_line (first_line);
+  gagt_hint_short_paragraph (first_line);
 }
 
 
@@ -3987,6 +4050,21 @@ static int gagt_delays_suspended = FALSE;
 
 
 /*
+ * gagt_delays_enabled()
+ *
+ * Return TRUE if game delays may be shown at all: Glk has timers, delays
+ * are not turned off, and we are not in fast replay or batch mode.
+ */
+static int
+gagt_delays_enabled (void)
+{
+  return glk_gestalt (gestalt_Timer, 0)
+         && gagt_delay_mode != DELAY_OFF
+         && !fast_replay && !BATCH_MODE;
+}
+
+
+/*
  * agt_delay()
  *
  * Delay for the specified number of seconds.  The delay can be canceled
@@ -3998,17 +4076,11 @@ agt_delay (int seconds)
   glui32 milliseconds, delayed;
   int delay_completed;
 
-  /* Suppress delay if in fast replay or batch mode. */
-  if (fast_replay || BATCH_MODE)
-    return;
-
   /*
-   * Do nothing if Glk doesn't have timers, if the delay state is set to
-   * ignore delays, if a zero or negative delay was specified, or if delays
-   * are currently temporarily suspended.
+   * Do nothing if delays are off, if a zero or negative delay was
+   * specified, or if delays are currently temporarily suspended.
    */
-  if (!glk_gestalt (gestalt_Timer, 0)
-      || gagt_delay_mode == DELAY_OFF
+  if (!gagt_delays_enabled ()
       || seconds <= 0 || gagt_delays_suspended)
     return;
 
@@ -4092,55 +4164,27 @@ static const glui32 GAGT_TITLE_REVEAL_MS = 120;
  *
  * Return TRUE if the title screen should be revealed line by line.  This
  * requires the Spatterlight slow-draw/delays option (gli_sa_delays) to be
- * enabled, and otherwise follows the same gating as agt_delay() -- a usable
- * Glk timer, delays not turned off, and not replaying or batching.
+ * enabled, and delays that agt_delay() would show.
  */
 static int
 gagt_title_reveal_wanted (void)
 {
-  return gli_sa_delays
-         && glk_gestalt (gestalt_Timer, 0)
-         && gagt_delay_mode != DELAY_OFF
-         && !fast_replay && !BATCH_MODE;
+  return gli_sa_delays && gagt_delays_enabled ();
 }
+
+static int gagt_title_wait (glui32 milliseconds);
 
 /*
  * gagt_title_delay()
  *
- * Pause for GAGT_TITLE_REVEAL_MS between title lines.  Like agt_delay(),
- * the pause can be cut short by a keypress; the return value is TRUE if the
- * pause ran to completion, or FALSE if the user pressed a key to skip it.
+ * Pause for GAGT_TITLE_REVEAL_MS between title lines.  The return value is
+ * TRUE if the pause ran to completion, or FALSE if the user pressed a key
+ * to skip it.
  */
 static int
 gagt_title_delay (void)
 {
-  glui32 milliseconds, delayed;
-  int completed;
-
-  milliseconds = GAGT_TITLE_REVEAL_MS
-                 / (gagt_delay_mode == DELAY_SHORT ? 2 : 1);
-
-  glk_request_char_event (gagt_main_window);
-  glk_request_timer_events (GAGT_DELAY_TIMEOUT);
-
-  completed = TRUE;
-  for (delayed = 0; delayed < milliseconds; delayed += GAGT_DELAY_TIMEOUT)
-    {
-      event_t event;
-
-      gagt_event_wait_2 (evtype_CharInput, evtype_Timer, &event);
-      if (event.type == evtype_CharInput)
-        {
-          completed = FALSE;
-          break;
-        }
-    }
-
-  if (completed)
-    glk_cancel_char_event (gagt_main_window);
-  glk_request_timer_events (0);
-
-  return completed;
+  return gagt_title_wait (GAGT_TITLE_REVEAL_MS);
 }
 
 /*
@@ -4401,175 +4445,7 @@ typedef struct {
   const char *text;
 } gagt_title_step_t;
 
-static const gagt_title_step_t GAGT_COSMOS97_TITLE[] = {
-  {300, 16,  7, " C  "},
-  {100, 16,  7, " C _ "},
-  {100, 16,  7, " C O "},
-  {100, 16,  7, " C O _"},
-  {100, 16,  7, " C O S  "},
-  {100, 16,  7, " C O S _ "},
-  {100, 16,  7, " C O S M  "},
-  {100, 16,  7, " C O S M _ "},
-  {100, 16,  7, " C O S M O  "},
-  {100, 16,  7, " C O S M O _ "},
-  {100, 16,  7, " C O S M O S "},
-  {100, 16,  7, " C O S M O S _"},
-  {100, 16,  7, " C O S M O S E  "},
-  {100, 16,  7, " C O S M O S E _ "},
-  {100, 16,  7, " C O S M O S E R  "},
-  {100, 16,  7, " C O S M O S E R _ "},
-  {100, 16,  7, " C O S M O S E R V  "},
-  {100, 16,  7, " C O S M O S E R V _ "},
-  {100, 16,  7, " C O S M O S E R V E "},
-  {300, 36,  7, "_"},
-  {300, 36,  7, " "},
-  {300, 36,  7, "_"},
-  {300, 36,  7, " "},
-  {300, 36,  7, "_"},
-  {300, 36,  7, " "},
-  {300, 36,  7, "_"},
-  {300, 36,  7, " "},
-  {300, 36,  7, "_"},
-  {300, 16,  7, "                      "},
-  {100, 16,  6, " C O S M O S E R V E"},
-  {100,  6,  7, " A_"},
-  {160,  6,  7, " An "},
-  {160,  6,  7, " An _"},
-  {160,  6,  7, " An A "},
-  {160,  6,  7, " An Ad_"},
-  {160,  6,  7, " An Adv "},
-  {160,  6,  7, " An Adve_"},
-  {160,  6,  7, " An Adven "},
-  {160,  6,  7, " An Advent_"},
-  {160,  6,  7, " An Adventu "},
-  {160,  6,  7, " An Adventur_"},
-  {160,  6,  7, " An Adventure  "},
-  {160,  6,  7, " An Adventure _ "},
-  {160,  6,  7, " An Adventure G "},
-  {160,  6,  7, " An Adventure Ga_"},
-  {160,  6,  7, " An Adventure Gam "},
-  {160,  6,  7, " An Adventure Game_"},
-  {160,  6,  7, " An Adventure Game  "},
-  {160,  6,  7, " An Adventure Game f_"},
-  {160,  6,  7, " An Adventure Game fo "},
-  {160,  6,  7, " An Adventure Game for_ "},
-  {160,  6,  7, " An Adventure Game for  "},
-  {160,  6,  7, " An Adventure Game for t_"},
-  {160,  6,  7, " An Adventure Game for th "},
-  {160,  6,  7, " An Adventure Game for the_ "},
-  {160,  6,  7, " An Adventure Game for the   "},
-  {160,  6,  7, " An Adventure Game for the B_"},
-  {160,  6,  7, " An Adventure Game for the BB "},
-  {160,  6,  7, " An Adventure Game for the BBS_"},
-  {160,  6,  7, " An Adventure Game for the BBS- "},
-  {160,  6,  7, " An Adventure Game for the BBS-A_"},
-  {160,  6,  7, " An Adventure Game for the BBS-Ad "},
-  {160,  6,  7, " An Adventure Game for the BBS-Add_"},
-  {160,  6,  7, " An Adventure Game for the BBS-Addi "},
-  {160,  6,  7, " An Adventure Game for the BBS-Addic_"},
-  {160,  6,  7, " An Adventure Game for the BBS-Addict "},
-  {160,  6,  7, " An Adventure Game for the BBS-Addicte_"},
-  {160,  6,  7, " An Adventure Game for the BBS-Addicted "},
-  {300, 45,  7, "_"},
-  {300, 45,  7, " "},
-  {300, 45,  7, "_"},
-  {300, 45,  7, " "},
-  {300, 45,  7, "_"},
-  {300, 45,  7, " "},
-  {300, 45,  7, "_"},
-  {300, 45,  7, " "},
-  {300, 45,  7, "_"},
-  {300,  6,  7, " An Adventure Game for the BBS-Addicte_  "},
-  {300,  6,  7, " An Adventure Game for the BBS-Addict_ "},
-  {300,  6,  7, " An Adventure Game for the BBS-Addic_  "},
-  {300,  6,  7, " An Adventure Game for the BBS-Addi_   "},
-  {300,  6,  7, " An Adventure Game for the BBS-Add_    "},
-  {300,  6,  7, " An Adventure Game for the BBS-Ad_     "},
-  {300,  6,  7, " An Adventure Game for the BBS-A_      "},
-  {300,  6,  7, " An Adventure Game for the BBS-        "},
-  {  0, 37,  7, "_"},
-  {300, 37,  7, " "},
-  {300, 37,  7, "_"},
-  {300,  6,  7, " An Adventure Game for the BBS-E "},
-  {160,  6,  7, " An Adventure Game for the BBS-En_"},
-  {200,  6,  7, " An Adventure Game for the BBS-Ens "},
-  {200,  6,  7, " An Adventure Game for the BBS-Ensl_"},
-  {200,  6,  7, " An Adventure Game for the BBS-Ensla "},
-  {200,  6,  7, " An Adventure Game for the BBS-Enslav_"},
-  {200,  6,  7, " An Adventure Game for the BBS-Enslave "},
-  {200,  6,  7, " An Adventure Game for the BBS-Enslaved_"},
-  {200, 45,  7, " "},
-  {300, 45,  7, "_"},
-  {300, 45,  7, " "},
-  {300, 45,  7, "_"},
-  {300, 45,  7, " "},
-  {300, 45,  7, "_"},
-  {300, 45,  7, " "},
-  {300, 45,  7, "_"},
-  {300, 45,  7, " "},
-  {300, 45,  7, "_"},
-  {300, 16,  6, "                          "},
-  {  0,  6,  7, "                                         "},
-  {100, 16,  5, " C O S M O S E R V E"},
-  {  0,  6,  6, " An Adventure Game for the BBS-Enslaved"},
-  {300, 14,  7, " W "},
-  {160, 14,  7, " Wr_"},
-  {160, 14,  7, " Wri "},
-  {160, 14,  7, " Writ_"},
-  {160, 14,  7, " Writt "},
-  {160, 14,  7, " Writte_"},
-  {160, 14,  7, " Written "},
-  {160, 14,  7, " Written _"},
-  {160, 14,  7, " Written b "},
-  {160, 14,  7, " Written by_"},
-  {160, 14,  7, " Written by  "},
-  {160, 14,  7, " Written by J_"},
-  {160, 14,  7, " Written by Ju "},
-  {160, 14,  7, " Written by Jud_"},
-  {160, 14,  7, " Written by Judi "},
-  {160, 14,  7, " Written by Judit_"},
-  {160, 14,  7, " Written by Judith "},
-  {160, 14,  7, " Written by Judith _"},
-  {160, 14,  7, " Written by Judith P "},
-  {160, 14,  7, " Written by Judith Pi_"},
-  {160, 14,  7, " Written by Judith Pin "},
-  {160, 14,  7, " Written by Judith Pint_"},
-  {160, 14,  7, " Written by Judith Pinta "},
-  {160, 14,  7, " Written by Judith Pintar_"},
-  {300, 39,  7, " "},
-  {300, 39,  7, "_"},
-  {300, 39,  7, " "},
-  {300, 39,  7, "_"},
-  {300, 39,  7, " "},
-  {300, 39,  7, "_"},
-  {300, 39,  7, " "},
-  {300, 39,  7, "_"},
-  {300, 39,  7, " "},
-  {300, 39,  7, "_"},
-  {300, 39,  7, " "},
-  {300, 39,  7, "_"},
-  {300, 39,  7, " "},
-  {300, 39,  7, "_"},
-  {300, 39,  7, " "},
-  {300, 39,  7, "_"},
-  {300, 39,  7, " "},
-  {300, 39,  7, "_"},
-  {300, 39,  7, " "},
-  {300, 39,  7, "_"},
-  {300, 39,  7, " "},
-  {300, 39,  7, "_"},
-  {300, 39,  7, " "},
-  {300,  7, 10, "_"},
-  {300,  7, 10, " "},
-  {300,  7, 10, "_"},
-  {300,  7, 10, " "},
-  {300,  6, 10, " /_"},
-  {200,  6, 10, " /E "},
-  {200,  6, 10, " /EX "},
-  {200,  6, 10, " /EXI "},
-  {200,  6, 10, " /EXIT "},
-  {200,  0,  0, ""},
-};
+#include "os_glk_cosmos97.h"  /* GAGT_COSMOS97_TITLE */
 
 /*
  * gagt_title_wait()
@@ -4702,7 +4578,7 @@ gagt_title_reveal_grid (void)
                               gagt_title_line_count, NULL);
 
   gagt_title_animating = TRUE;
-  if (title_anim == 1)
+  if (title_anim == TITLE_COSMOS97)
     gagt_title_type (GAGT_COSMOS97_TITLE,
                      sizeof (GAGT_COSMOS97_TITLE)
                      / sizeof (GAGT_COSMOS97_TITLE[0]));
@@ -5657,6 +5533,8 @@ typedef const struct
   const char * const command;                     /* Glk subcommand. */
   void (* const handler) (const char *argument);  /* Subcommand handler. */
   const int takes_argument;                       /* Argument flag. */
+  const char * const help;  /* For glk help: {...} marks a command, shown
+                               in the standout style. */
 } gagt_command_t;
 typedef gagt_command_t *gagt_commandref_t;
 
@@ -5664,21 +5542,70 @@ static void gagt_command_summary (const char *argument);
 static void gagt_command_help (const char *argument);
 
 static gagt_command_t GAGT_COMMAND_TABLE[] = {
-  {"summary",        gagt_command_summary,        FALSE},
-  {"script",         gagt_command_script,         TRUE},
-  {"inputlog",       gagt_command_inputlog,       TRUE},
-  {"readlog",        gagt_command_readlog,        TRUE},
-  {"abbreviations",  gagt_command_abbreviations,  TRUE},
-  {"fonts",          gagt_command_fonts,          TRUE},
-  {"delays",         gagt_command_delays,         TRUE},
-  {"width",          gagt_command_width,          FALSE},
-  {"replacements",   gagt_command_replacements,   TRUE},
-  {"statusline",     gagt_command_statusline,     TRUE},
-  {"version",        gagt_command_version,        FALSE},
-  {"commands",       gagt_command_commands,       TRUE},
-  {"license",        gagt_command_license,        FALSE},
-  {"help",           gagt_command_help,           TRUE},
-  {NULL, NULL, FALSE}
+  {"summary", gagt_command_summary, FALSE,
+   "Prints a summary of all the current Glk AGiliTy settings.\n"},
+  {"script", gagt_command_script, TRUE,
+   "Logs the game's output to a file.\n\nUse {glk script on} to begin "
+   "logging game output, and {glk script off} to end it.  Glk AGiliTy will "
+   "ask you for a file when you turn scripts on.\n"},
+  {"inputlog", gagt_command_inputlog, TRUE,
+   "Records the commands you type into a game.\n\nUse {glk inputlog on}, "
+   "to begin recording your commands, and {glk inputlog off} to turn off "
+   "input logs.  You can play back recorded commands into a game with the "
+   "{glk readlog} command.\n"},
+  {"readlog", gagt_command_readlog, TRUE,
+   "Plays back commands recorded with {glk inputlog on}.\n\nUse {glk "
+   "readlog on}.  Command play back stops at the end of the file.  You can "
+   "also play back commands from a text file created using any standard "
+   "editor.\n"},
+  {"abbreviations", gagt_command_abbreviations, TRUE,
+   "Controls abbreviation expansion.\n\nGlk AGiliTy automatically expands "
+   "several standard single letter abbreviations for you; for example, "
+   "\"x\" becomes \"examine\".  Use {glk abbreviations on} to turn this "
+   "feature on, and {glk abbreviations off} to turn it off.  While the "
+   "feature is on, you can bypass abbreviation expansion for an individual "
+   "game command by prefixing it with a single quote.\n"},
+  {"fonts", gagt_command_fonts, TRUE,
+   "Controls the way Glk AGiliTy uses fonts.\n\nAGT games normally assume "
+   "80x25 monospaced font displays.  Glk can often use proportional "
+   "fonts.  To try to improve text display, Glk AGiliTy will attempt to "
+   "automatically detect when game text can be displayed safely in a "
+   "proportional font, and when fixed width fonts are required.  For some "
+   "games, however, you may need to override it.  Use {glk fonts "
+   "automatic}, {glk fonts proportional}, and {glk fonts fixed} to switch "
+   "between Glk AGiliTy font modes.\n"},
+  {"delays", gagt_command_delays, TRUE,
+   "Shortens, or eliminates, AGT game delays.\n\nUse {glk delays full}, "
+   "{glk delays short}, or {glk delays none}.  In Glk AGiliTy, you can "
+   "also end an AGT game's delay early, by pressing Space while the game "
+   "is delaying.\n"},
+  {"width", gagt_command_width, FALSE,
+   "Prints the screen width available for fixed font display.\n\nEven "
+   "though Glk AGiliTy tries to handle issues surrounding proportional "
+   "font displays for you automatically, some game elements may still need "
+   "to display in fixed width fonts.  These elements will be happiest if "
+   "the available screen width is at least 80 columns.\n"},
+  {"replacements", gagt_command_replacements, TRUE,
+   "Controls game text scanning and replacement.\n\nGlk AGiliTy can "
+   "monitor the game's output, and replace a few selected standard "
+   "messages with equivalents, printed using a style that stands out "
+   "better in Glk displays.  Use {glk replacements on} to turn this "
+   "feature on, and {glk replacements off} to turn it off.\n"},
+  {"statusline", gagt_command_statusline, TRUE,
+   "Controls the Glk AGiliTy status line display.\n\nUse {glk statusline "
+   "extended} to display a full, two line status display, and {glk "
+   "statusline short} for a single line status display.\n"},
+  {"version", gagt_command_version, FALSE,
+   "Prints the version numbers of the Glk library and the Glk AGiliTy "
+   "port.\n"},
+  {"commands", gagt_command_commands, TRUE,
+   "Turn off Glk commands.\n\nUse {glk commands off} to disable all Glk "
+   "commands, including this one.  Once turned off, there is no way to "
+   "turn Glk commands back on while inside the game.\n"},
+  {"license", gagt_command_license, FALSE,
+   "Prints Glk AGiliTy's software license.\n"},
+  {"help", gagt_command_help, TRUE, NULL},
+  {NULL, NULL, FALSE, NULL}
 };
 
 
@@ -5706,6 +5633,38 @@ gagt_command_summary (const char *argument)
 
       entry->handler ("");
     }
+}
+
+
+/*
+ * gagt_help_string()
+ *
+ * Print a command's help text, with each {...} in the standout style.
+ */
+static void
+gagt_help_string (const char *text)
+{
+  char *copy, *p, *mark;
+
+  copy = gagt_malloc (strlen (text) + 1);
+  strcpy (copy, text);
+  for (p = copy; *p; p = mark + 1)
+    {
+      mark = strchr (p, '{');
+      if (!mark)
+        {
+          gagt_normal_string (p);
+          break;
+        }
+      *mark = '\0';
+      gagt_normal_string (p);
+      p = mark + 1;
+      mark = strchr (p, '}');
+      assert (mark);
+      *mark = '\0';
+      gagt_standout_string (p);
+    }
+  free (copy);
 }
 
 
@@ -5768,149 +5727,10 @@ gagt_command_help (const char *command)
       return;
     }
 
-  if (matched->handler == gagt_command_summary)
-    {
-      gagt_normal_string ("Prints a summary of all the current Glk AGiliTy"
-                          " settings.\n");
-    }
-
-  else if (matched->handler == gagt_command_script)
-    {
-      gagt_normal_string ("Logs the game's output to a file.\n\nUse ");
-      gagt_standout_string ("glk script on");
-      gagt_normal_string (" to begin logging game output, and ");
-      gagt_standout_string ("glk script off");
-      gagt_normal_string (" to end it.  Glk AGiliTy will ask you for a file"
-                          " when you turn scripts on.\n");
-    }
-
-  else if (matched->handler == gagt_command_inputlog)
-    {
-      gagt_normal_string ("Records the commands you type into a game.\n\nUse ");
-      gagt_standout_string ("glk inputlog on");
-      gagt_normal_string (", to begin recording your commands, and ");
-      gagt_standout_string ("glk inputlog off");
-      gagt_normal_string (" to turn off input logs.  You can play back"
-                          " recorded commands into a game with the ");
-      gagt_standout_string ("glk readlog");
-      gagt_normal_string (" command.\n");
-    }
-
-  else if (matched->handler == gagt_command_readlog)
-    {
-      gagt_normal_string ("Plays back commands recorded with ");
-      gagt_standout_string ("glk inputlog on");
-      gagt_normal_string (".\n\nUse ");
-      gagt_standout_string ("glk readlog on");
-      gagt_normal_string (".  Command play back stops at the end of the"
-                          " file.  You can also play back commands from a"
-                          " text file created using any standard editor.\n");
-    }
-
-  else if (matched->handler == gagt_command_abbreviations)
-    {
-      gagt_normal_string ("Controls abbreviation expansion.\n\nGlk AGiliTy"
-                          " automatically expands several standard single"
-                          " letter abbreviations for you; for example, \"x\""
-                          " becomes \"examine\".  Use ");
-      gagt_standout_string ("glk abbreviations on");
-      gagt_normal_string (" to turn this feature on, and ");
-      gagt_standout_string ("glk abbreviations off");
-      gagt_normal_string (" to turn it off.  While the feature is on, you"
-                          " can bypass abbreviation expansion for an"
-                          " individual game command by prefixing it with a"
-                          " single quote.\n");
-    }
-
-  else if (matched->handler == gagt_command_fonts)
-    {
-      gagt_normal_string ("Controls the way Glk AGiliTy uses fonts.\n\n"
-                          "AGT games normally assume 80x25 monospaced font"
-                          " displays.  Glk can often use proportional fonts."
-                          "  To try to improve text display, Glk AGiliTy will"
-                          " attempt to automatically detect when game text"
-                          " can be displayed safely in a proportional font,"
-                          " and when fixed width fonts are required.  For"
-                          " some games, however, you may need to override"
-                          " it.  Use ");
-      gagt_standout_string ("glk fonts automatic");
-      gagt_normal_string (", ");
-      gagt_standout_string ("glk fonts proportional");
-      gagt_normal_string (", and ");
-      gagt_standout_string ("glk fonts fixed");
-      gagt_normal_string (" to switch between Glk AGiliTy font modes.\n");
-    }
-
-  else if (matched->handler == gagt_command_delays)
-    {
-      gagt_normal_string ("Shortens, or eliminates, AGT game delays.\n\nUse ");
-      gagt_standout_string ("glk delays full");
-      gagt_normal_string (", ");
-      gagt_standout_string ("glk delays short");
-      gagt_normal_string (", or ");
-      gagt_standout_string ("glk delays none");
-      gagt_normal_string (".  In Glk AGiliTy, you can also end an AGT game's"
-                          " delay early, by pressing Space while the game is"
-                          " delaying.\n");
-    }
-
-  else if (matched->handler == gagt_command_width)
-    {
-      gagt_normal_string ("Prints the screen width available for fixed font"
-                          " display.\n\nEven though Glk AGiliTy tries to handle"
-                          " issues surrounding proportional font displays for"
-                          " you automatically, some game elements may still"
-                          " need to display in fixed width fonts.  These"
-                          " elements will be happiest if the available screen"
-                          " width is at least 80 columns.\n");
-    }
-
-  else if (matched->handler == gagt_command_replacements)
-    {
-      gagt_normal_string ("Controls game text scanning and replacement.\n\n"
-                          "Glk AGiliTy can monitor the game's output, and"
-                          " replace a few selected standard messages with"
-                          " equivalents, printed using a style that stands"
-                          " out better in Glk displays.  Use ");
-      gagt_standout_string ("glk replacements on");
-      gagt_normal_string (" to turn this feature on, and ");
-      gagt_standout_string ("glk replacements off");
-      gagt_normal_string (" to turn it off.\n");
-    }
-
-  else if (matched->handler == gagt_command_statusline)
-    {
-      gagt_normal_string ("Controls the Glk AGiliTy status line display.\n\n"
-                          "Use ");
-      gagt_standout_string ("glk statusline extended");
-      gagt_normal_string (" to display a full, two line status display, and ");
-      gagt_standout_string ("glk statusline short");
-      gagt_normal_string (" for a single line status display.\n");
-    }
-
-  else if (matched->handler == gagt_command_version)
-    {
-      gagt_normal_string ("Prints the version numbers of the Glk library"
-                          " and the Glk AGiliTy port.\n");
-    }
-
-  else if (matched->handler == gagt_command_commands)
-    {
-      gagt_normal_string ("Turn off Glk commands.\n\nUse ");
-      gagt_standout_string ("glk commands off");
-      gagt_normal_string (" to disable all Glk commands, including this one."
-                          "  Once turned off, there is no way to turn Glk"
-                          " commands back on while inside the game.\n");
-    }
-
-  else if (matched->handler == gagt_command_license)
-    {
-      gagt_normal_string ("Prints Glk AGiliTy's software license.\n");
-    }
-
-  else if (matched->handler == gagt_command_help)
+  if (matched->handler == gagt_command_help)
     gagt_command_help ("");
-
+  else if (matched->help)
+    gagt_help_string (matched->help);
   else
     gagt_normal_string ("There is no help available on that Glk command."
                         "  Sorry.\n");
@@ -6602,162 +6422,20 @@ enum {
 enum { GAGT_MAX_PATH = 1024 };
 
 
-#ifdef GLK_ANSI_ONLY
-/*
- * gagt_confirm()
- *
- * Print a confirmation prompt, and read a single input character, taking
- * only [YyNn] input.  If the character is 'Y' or 'y', return TRUE.
- *
- * This function is only required for the ANSI version of get_user_file().
- */
-static int
-gagt_confirm (const char *prompt)
-{
-  event_t event;
-  unsigned char response;
-  assert (prompt);
-
-  /*
-   * Print the confirmation prompt, in a style that hints that it's from the
-   * interpreter, not the game.
-   */
-  gagt_standout_string (prompt);
-
-  /* Wait for a single 'Y' or 'N' character response. */
-  response = ' ';
-  do
-    {
-      glk_request_char_event (gagt_main_window);
-      gagt_event_wait (evtype_CharInput, &event);
-
-      if (event.val1 <= UCHAR_MAX)
-        response = glk_char_to_upper (event.val1);
-    }
-  while (!(response == 'Y' || response == 'N'));
-
-  /* Echo the confirmation response, and a blank line. */
-  glk_set_style (style_Input);
-  glk_put_string (response == 'Y' ? "Yes" : "No");
-  glk_set_style (style_Normal);
-  glk_put_string ("\n");
-
-  return response == 'Y';
-}
-#endif
-
 
 /*
  * gagt_get_user_file()
  *
- * Alternative versions of functions to get a file name from the user, and
- * return a file stream structure.  These functions are front-ended by the
- * main get_user_file() function, which first converts the AGT file type
- * into Glk usage and filemode, and also a mode for fopen()/fdopen().
- *
- * The ANSI version of the function prompts for the file using the simple
- * method of querying the user through input in the main window.  It then
- * constructs a file stream around the path entered, and returns it.
- *
- * The non-ANSI, Glk version is more sneaky.  It prompts for a file using
- * Glk's functions to get filenames by prompt, file selection dialog, or
- * whatever.  Then it attempts to uncover which file descriptor Glk opened
- * its file on, dup's it, closes the Glk stream, and returns a file stream
- * built on this file descriptor.  This is all highly non-ANSI, requiring
- * dup() and fdopen(), and making some assumptions about the way that dup,
- * open, and friends work.  It works on Linux, and on Mac (CodeWarrior).
- * It may also work for you, but if it doesn't, or if your system lacks
- * things like dup or fdopen, define GLK_ANSI_ONLY and use the safe version.
- *
- * If GARGLK is used, non-ansi version calls garglk_fileref_get_name()
- * instead, and opens a file the highly portable way, but still with a
- * Glkily nice prompt dialog.
+ * Get a file name from the user through Glk's prompt (a file selection
+ * dialog in Spatterlight and Gargoyle), and open it with fopen() in mode
+ * fdtype: the interpreter reads and writes its files through stdio, not
+ * through Glk streams.  Front-ended by get_user_file(), which converts the
+ * AGT file type into Glk usage and filemode, and a mode for fopen().
  */
-#ifdef GLK_ANSI_ONLY
-static genfile
-gagt_get_user_file (glui32 usage, glui32 fmode, const char *fdtype)
-{
-  char filepath[GAGT_MAX_PATH];
-  event_t event;
-  int index, all_spaces;
-  genfile retfile;
-  assert (fdtype);
-
-  /* Prompt in a similar way to Glk. */
-  switch (usage)
-    {
-    case fileusage_SavedGame:
-      gagt_normal_string ("Enter saved game");
-      break;
-
-    case fileusage_Transcript:
-      gagt_normal_string ("Enter transcript file");
-      break;
-
-    case fileusage_InputRecord:
-      gagt_normal_string ("Enter command record file");
-      break;
-    }
-  switch (fmode)
-    {
-    case filemode_Read:
-      gagt_normal_string (" to load: ");
-      break;
-
-    case filemode_Write:
-      gagt_normal_string (" to store: ");
-      break;
-    }
-
-  /* Get the path to the file from the user. */
-  glk_request_line_event (gagt_main_window, filepath, sizeof (filepath) - 1, 0);
-  gagt_event_wait (evtype_LineInput, &event);
-
-  /* Terminate the file path with a NUL. */
-  assert (event.val1 < sizeof (filepath));
-  filepath[event.val1] = '\0';
-
-  /* Reject file paths that only contain any whitespace characters. */
-  all_spaces = TRUE;
-  for (index = 0; index < strlen (filepath); index++)
-    {
-      if (!isspace (filepath[index]))
-        {
-          all_spaces = FALSE;
-          break;
-        }
-    }
-  if (all_spaces)
-    return badfile (fSAV);
-
-  /* Confirm overwrite of any existing file. */
-  if (fmode == filemode_Write)
-    {
-      genfile file;
-
-      file = fopen (filepath, "r");
-      if (file)
-        {
-          fclose (file);
-
-          if (!gagt_confirm ("Overwrite existing file? [y/n] "))
-            return badfile (fSAV);
-        }
-    }
-
-  /* Open and return a FILE* stream, or badfile if this fails. */
-  retfile = fopen (filepath, fdtype);
-  return retfile ? retfile : badfile (fSAV);
-}
-#endif
-
-#ifndef GLK_ANSI_ONLY
 static genfile
 gagt_get_user_file (glui32 usage, glui32 fmode, const char *fdtype)
 {
   frefid_t fileref;
-  /* strid_t stream;
-  int tryfd, glkfd, dupfd, retfd; */
   genfile retfile;
   assert (fdtype);
 
@@ -6776,89 +6454,10 @@ gagt_get_user_file (glui32 usage, glui32 fmode, const char *fdtype)
       return badfile (fSAV);
     }
 
-  /*
-   * Now, it gets ugly.  Glk assumes that the interpreter will do all of
-   * its reading and writing using the Glk streams read/write functions.
-   * It won't; at least, not without major surgery.  So here we're going
-   * to do some dangerous stuff...
-   *
-   * Since a Glk stream is opaque, it's hard to tell what the underlying
-   * file descriptor is for it.  We can get it if we want to play around
-   * in the internals of the strid_t structure, but it's unpleasant.
-   * The alternative is, arguably, no more pleasant, but it makes for
-   * (perhaps) more portable code.  What we'll do is to dup a file, then
-   * immediately close it, and call glk_stream_open_file().  The open()
-   * in glk_stream_open_file() will return the same file descriptor number
-   * that we just close()d (in theory...).  This makes the following two
-   * major assumptions:
-   *
-   *  1) glk_stream_open_file() opens precisely one file with open()
-   *  2) open() always uses the lowest available file descriptor number,
-   *     like dup()
-   *
-   * Believe it or not, this is better than the alternatives.  There is
-   * no Glk function to return the filename from a frefid_t, and it
-   * moves about in different Glk libraries so we can't just take it
-   * from a given offset.  And there is no Glk function to return the
-   * underlying file descriptor or FILE* from a Glk stream either. :-(
-   */
-
-#ifdef GARGLK
-  retfile = fopen(glkunix_fileref_get_filename(fileref), fdtype);
-#else
-
-  /* So, start by dup()'ing the first file descriptor we can, ... */
-  glkfd = -1;
-  for (tryfd = 0; tryfd < FD_SETSIZE; tryfd++)
-    {
-      glkfd = fcntl (tryfd, F_DUPFD, 0);
-      if (glkfd != -1)
-        break;
-    }
-  if (tryfd >= FD_SETSIZE)
-    {
-      glk_fileref_destroy (fileref);
-      return badfile (fSAV);
-    }
-
-  /* ...then closing it, ... */
-  close (glkfd);
-
-  /* ...now open the Glk stream, assuming it opens on file 'glkfd', ... */
-  stream = glk_stream_open_file (fileref, fmode, 0);
-  if (!stream)
-    {
-      glk_fileref_destroy (fileref);
-      return badfile (fSAV);
-    }
-
-  /* ...dup() the Glk file onto another file descriptor, ... */
-  dupfd = fcntl (glkfd, F_DUPFD, 0);
-  assert (dupfd != -1);
-
-  /* ...close and destroy the Glk edifice for this file, ... */
-  glk_stream_close (stream, NULL);
+  retfile = fopen (glkunix_fileref_get_filename (fileref), fdtype);
   glk_fileref_destroy (fileref);
-
-  /* ...for neatness, dup() back to the old Glk file descriptor, ... */
-  retfd = fcntl (dupfd, F_DUPFD, 0);
-  assert (retfd != -1 && retfd == glkfd);
-  close (dupfd);
-
-  /* ...and finally, open a FILE* stream onto the return descriptor. */
-  retfile = fdopen (retfd, fdtype);
-  if (!retfile)
-    return badfile (fSAV);
-#endif /* GARGLK */
-
-  /*
-   * The result of all of this should now be that retfile is a FILE* wrapper
-   * round a file descriptor open on a file indicated by the user through Glk.
-   * Return it.
-   */
   return retfile;
 }
-#endif
 
 
 /*
@@ -7365,10 +6964,6 @@ gagt_finalizer (void)
    */
   if (gagt_agility_running && !gagt_event_in_glk_select ())
     {
-#if !(defined(GARGLK) || defined(GLK_CLEAN_EXIT))
-      event_t event;
-#endif
-
       /*
        * If we have a main window, try to update status (which may go to the
        * status window, or to the main window) and flush any pending buffered
@@ -7381,42 +6976,11 @@ gagt_finalizer (void)
         }
 
       /*
-       * Clear the flag to avoid recursion, and call glk_exit() to clean up
-       * Glk and terminate.  This is the call that probably re-calls exit(),
-       * and thus prods "undefined" bits of the C runtime, so we'll make it
-       * configurable and overrideable for problem cases.
+       * Clear the flag to avoid recursion.  Gargoyle's and Spatterlight's
+       * Glk libraries clean up after glk_main() themselves, so there is no
+       * call to glk_exit() here.
        */
       gagt_agility_running = FALSE;
-
-#ifdef GARGLK
-      return;
-
-#elif !defined(GLK_CLEAN_EXIT)
-      if (!getenv ("GLKAGIL_CLEAN_EXIT"))
-        {
-          glk_exit ();
-          return;
-        }
-#else
-      /*
-       * We've decided not to take the dangerous route.
-       *
-       * In that case, providing we have a main window, fake a Glk-like-ish
-       * hit-any-key-and-wait message using a simple string in the main
-       * window.  Not great, but usable where we're forced into bypassing
-       * glk_exit().  If we have no main window, there's no point in doing
-       * anything more.
-       */
-      if (gagt_main_window)
-        {
-          glk_cancel_char_event (gagt_main_window);
-          glk_cancel_line_event (gagt_main_window, NULL);
-
-          gagt_styled_string(style_Alert, "\n\nHit any key to exit.\n");
-          glk_request_char_event (gagt_main_window);
-          gagt_event_wait (evtype_CharInput, &event);
-        }
-#endif /* GARGLK */
     }
 }
 
@@ -7439,53 +7003,6 @@ gagt_exit (void)
    */
   gagt_agility_running = FALSE;
   gagt_output_delete ();
-  glk_exit ();
-}
-
-
-/*
- * __wrap_exit()
- *
- * Exit() wrapper where a linker does --wrap.  This is the third part of
- * trying to catch and redirect calls to exit().
- *
- * This function is for use only with IFP, and avoids a nasty attempt at
- * reusing a longjmp buffer.   IFP will redirect calls to exit() into
- * glk_exit() as a matter of course.  It also handles atexit(), and we've
- * registered a function with atexit() that calls glk_exit(), and
- * IFP redirects glk_exit() to be an effective return from glk_main().  At
- * that point it calls finalizers.  So without doing something special for
- * IFP, we'll find ourselves calling glk_exit() twice -- once as the IFP
- * redirected exit(), and once from our finalizer.  Two returns from the
- * function glk_main() is a recipe for unpleasantness.
- *
- * As IFP is Linux-only, at present, --wrap will always be available to IFP
- * plugin builds.  So here, we'll wrap exit() before IFP can get to it, and
- * handle it safely.  For non-IFP/non-wrap links, this is just an unused
- * function definition, and can be safely ignored...
- */
-void
-__wrap_exit (int status)
-{
-  assert (gagt_agility_running);
-
-  /*
-   * In an IFP plugin, only the core interpreter code could have called exit()
-   * here -- we don't, and IFP redirects glk_exit(), the only other potential
-   * caller of exit().  (It also redirects exit() if we don't get to it here
-   * first.)
-   *
-   * So, if we have a main window, flush it.  This is the same cleanup as
-   * done by the finalizer.
-   */
-  if (gagt_main_window)
-    {
-      gagt_status_notify ();
-      gagt_output_flush ();
-    }
-
-  /* Clear the running flag, and transform exit() into a glk_exit(). */
-  gagt_agility_running = FALSE;
   glk_exit ();
 }
 
@@ -7628,81 +7145,3 @@ glkunix_startup_code (glkunix_startup_t * data)
   return gagt_startup_code (data->argc, data->argv);
 }
 #endif /* _unix */
-
-
-/*---------------------------------------------------------------------*/
-/*  Glk linkage relevant only to the Mac platform                      */
-/*---------------------------------------------------------------------*/
-#ifdef TARGET_OS_MAC
-
-#include "macglk_startup.h"
-
-static strid_t gagt_mac_gamefile = NULL;
-static short gagt_savedVRefNum = 0;
-static long gagt_savedDirID = 0;
-
-
-/*
- * gagt_mac_whenselected()
- * gagt_mac_whenbuiltin()
- * macglk_startup_code()
- *
- * Startup entry points for Mac versions of Glk AGiliTy.  Glk will call
- * macglk_startup_code() for details on what to do when the application is
- * selected.  On selection, an argv[] vector is built, and passed to the
- * normal AGiliTy startup code, after which, Glk will call glk_main().
- */
-static Boolean
-gagt_mac_whenselected (FSSpec * file, OSType filetype)
-{
-  static char *argv[2];
-  assert (!gagt_startup_called);
-  gagt_startup_called = TRUE;
-
-  /* Set the WD to where the file is, so later fopens work. */
-  if (HGetVol (0, &gagt_savedVRefNum, &gagt_savedDirID) != 0)
-    {
-      gagt_fatal ("GLK: HGetVol failed");
-      return FALSE;
-    }
-  if (HSetVol (0, file->vRefNum, file->parID) != 0)
-    {
-      gagt_fatal ("GLK: HSetVol failed");
-      return FALSE;
-    }
-
-  /* Put a CString version of the PString name into argv[1]. */
-  argv[1] = gagt_malloc (file->name[0] + 1);
-  BlockMoveData (file->name + 1, argv[1], file->name[0]);
-  argv[1][file->name[0]] = '\0';
-  argv[2] = NULL;
-
-  return gagt_startup_code (2, argv);
-}
-
-static Boolean
-gagt_mac_whenbuiltin (void)
-{
-  /* Not implemented yet. */
-  return TRUE;
-}
-
-Boolean
-macglk_startup_code (macglk_startup_t * data)
-{
-  static OSType gagt_mac_gamefile_types[] = { 'AGTS' };
-
-  data->startup_model = macglk_model_ChooseOrBuiltIn;
-  data->app_creator = 'cAGL';
-  data->gamefile_types = gagt_mac_gamefile_types;
-  data->num_gamefile_types = sizeof (gagt_mac_gamefile_types)
-                             / sizeof (*gagt_mac_gamefile_types);
-  data->savefile_type = 'BINA';
-  data->datafile_type = 0x3f3f3f3f;
-  data->gamefile = &gagt_mac_gamefile;
-  data->when_selected = gagt_mac_whenselected;
-  data->when_builtin = gagt_mac_whenbuiltin;
-  /* macglk_setprefs(); */
-  return TRUE;
-}
-#endif /* TARGET_OS_MAC */

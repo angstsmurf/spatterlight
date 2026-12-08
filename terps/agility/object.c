@@ -322,7 +322,7 @@ static long contweight(integer obj)
    anything inside them) don't. */
 long load_weight(void)
 {
-  if (aver<AGTME10 && (aver<AGT18 || aver>AGT18MAX))
+  if (agt_is_classic_runtime())
     return contweight(1);
   return totwt;
 }
@@ -831,10 +831,8 @@ static void rundesc(int i, descr_ptr dp[],const char *shortdesc, int msgid)
    the Glk front end tells a list from a paragraph by its indentation,
    and descriptions indented three spaces are common.  The runtimes of
    Cosmoserve and Shades of Gray (the 1992 and 1991 releases, tried in
-   DOSBox-X) list the same way.  The 1.8x runtimes are left as they
-   were, since neither their source nor a copy to try was at hand. */
-#define CLASSIC_LISTS (aver<=AGTCLASS \
-		       && !(aver>=AGT18 && aver<=AGT18MAX))
+   DOSBox-X) list the same way.  Not 1.8x (see agt_is_classic_runtime). */
+#define CLASSIC_LISTS agt_is_classic_runtime()
 
 
 void it_describe(int dobj)
@@ -891,11 +889,63 @@ static char *build_position(word prep,word name)
 
 
 
-/* Set while show_contents() lists for a classic game */
-static rbool list_by_sdesc=0;
+/* AGT 1.7 Inventory (execsubs.pa4) never shows a position: the Master's
+   Edition does, for what the player carries or wears too */
+static rbool shows_position(int parent)
+{
+  return (parent!=1 && parent!=1000) || aver>=AGTME10;
+}
 
-static int print_obj(int obj,int ind_lev)
+static void print_obj_where(int obj,int ind_lev,rbool sdesc_flag)
+/* The note after an object in a list that says where it is: its
+   container in a classic game, its position, or the invisible object
+   holding it */
+{
+  int parent;
+  char *t, *posstr;
+
+  parent=it_loc(obj);
+  if (CLASSIC_LISTS && ind_lev>1) {
+    writestr(" (in the ");
+    writestr(dict[it_name(parent)]);
+    writestr(")");
+  }
+  else if (tnoun(obj) && noun[obj-first_noun].pos_prep!=0
+	   && shows_position(parent)) {
+    writestr(" (");
+    if (noun[obj-first_noun].pos_prep==-1)
+      writestr(noun[obj-first_noun].position);
+    else  {
+      posstr=build_position(noun[obj-first_noun].pos_prep,
+			    noun[obj-first_noun].pos_name);
+      writestr(posstr);
+      rfree(posstr);
+    }
+    writestr(")");
+  }
+  else if (!CLASSIC_LISTS
+	   && parent>=first_noun && it_invisible(parent,sdesc_flag) 
+	   && (it_name(parent)!=0 || it_adj(parent)!=0) ) {
+    /* (The classic List_Contents has nothing of the kind: Cosmoserve's
+       runtime lists the letter in the INVISIBLE drain with no note.) */
+    /* If the parent object *isn't* invisible, we will already have
+       printed it out */
+    /* This also relies on sdesc_flag being the same for parent 
+       and child objects */
+    if (parent>=first_creat && parent<=maxcreat)
+      sysmsg(221,"(Carried by");
+    else 
+      sysmsg(222," (Inside");      
+    t=objname(parent);
+    writestr(t);rfree(t);
+    sysmsg(223,")");
+  }
+}
+
+static int print_obj(int obj,int ind_lev,rbool by_sdesc)
 /* Prints out s on a line of its own if obj isn't INVISIBLE */
+/* by_sdesc: always use the short description (show_contents() in a
+   classic game) */
 /* parent_descr is true if the parent has been described, false
    otherwise (say if the parent is invisible). */
 /* ind_lev=indentation level */
@@ -903,16 +953,16 @@ static int print_obj(int obj,int ind_lev)
 {
   int sdesc_flag; /* True if should print out as sdesc rather than
 		as adjective-noun */
-  int i, retval, parent;
+  int i, retval;
   const char *s;
-  char *t, *s0,  *posstr;
+  char *t, *s0;
 
   if (tcreat(obj) && creature[obj-first_creat].initdesc!=0)
     return 0; /* Don't print normal description if printing initdesc */
 
   s0=NULL;
   sdesc_flag=!player_has(obj); /* This should be tested. */
-  sdesc_flag=sdesc_flag||list_by_sdesc;
+  sdesc_flag=sdesc_flag||by_sdesc;
   sdesc_flag=sdesc_flag||(ind_lev>1);  /* It seems that AGT uses the
 					    sdesc for describing items
 					    contained in other items */
@@ -943,46 +993,7 @@ static int print_obj(int obj,int ind_lev)
     for(i=0;i<ind_lev;i++) writestr("   ");
     raw_lineout(s,sdesc_flag,MSG_DESC,NULL);
         /* Do $word$ formatting if sdesc */
-    /* Need to output container */
-    parent=it_loc(obj);
-    if (CLASSIC_LISTS && ind_lev>1) {
-      writestr(" (in the ");
-      writestr(dict[it_name(parent)]);
-      writestr(")");
-    }
-    else if (tnoun(obj) && noun[obj-first_noun].pos_prep!=0
-	/* AGT 1.7 Inventory (execsubs.pa4) never shows a position */
-	&& ((parent!=1 && parent!=1000) || aver>=AGTME10))
-      {
-	writestr(" (");
-	if (noun[obj-first_noun].pos_prep==-1)
-	  writestr(noun[obj-first_noun].position);
-	else  {
-	  posstr=build_position(noun[obj-first_noun].pos_prep,
-				noun[obj-first_noun].pos_name);
-	  writestr(posstr);
-	  rfree(posstr);
-	}
-	writestr(")");
-      }
-    else if (!CLASSIC_LISTS
-	     && parent>=first_noun && it_invisible(parent,sdesc_flag) 
-	     && (it_name(parent)!=0 || it_adj(parent)!=0) ) {
-      /* (The classic List_Contents has nothing of the kind: Cosmoserve's
-	 runtime lists the letter in the INVISIBLE drain with no note.) */
-      /* If the parent object *isn't* invisible, we will already have
-	 printed it out */
-      /* This also relies on sdesc_flag being the same for parent 
-	 and child objects */
-      
-      if (parent>=first_creat && parent<=maxcreat)
-	sysmsg(221,"(Carried by");
-      else 
-	sysmsg(222," (Inside");      
-      t=objname(parent);
-      writestr(t);rfree(t);
-      sysmsg(223,")");
-    }
+    print_obj_where(obj,ind_lev,sdesc_flag);
     if (tnoun(obj) && noun[obj-first_noun].light && noun[obj-first_noun].on
 	&& PURE_OBJ_DESC)
       sysmsg(220," (Providing light)");
@@ -994,7 +1005,7 @@ static int print_obj(int obj,int ind_lev)
 }
 
 
-int print_contents(int obj,int ind_lev)
+static int list_contents(int obj,int ind_lev,rbool by_sdesc)
 /* obj=object to list contents of; ind_lev=indentation level */
 /* Returns number of objects contained in obj that were listed */
 {
@@ -1003,12 +1014,17 @@ int print_contents(int obj,int ind_lev)
   cnt=0;
 
   contloop(i,obj) {
-      int shown=print_obj(i,ind_lev);
+      int shown=print_obj(i,ind_lev,by_sdesc);
       if (shown) cnt++;
       if (it_open(i) && (shown || !CLASSIC_LISTS))
-	print_contents(i,ind_lev+1);
+	list_contents(i,ind_lev+1,by_sdesc);
     }
   return cnt;
+}
+
+int print_contents(int obj,int ind_lev)
+{
+  return list_contents(obj,ind_lev,0);
 }
 
 
@@ -1020,12 +1036,7 @@ int print_contents(int obj,int ind_lev)
    WALLET. */
 int show_contents(int obj)
 {
-  int cnt;
-
-  list_by_sdesc=CLASSIC_LISTS;
-  cnt=print_contents(obj,1);
-  list_by_sdesc=0;
-  return cnt;
+  return list_contents(obj,1,CLASSIC_LISTS);
 }
 
 

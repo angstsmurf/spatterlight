@@ -563,10 +563,14 @@ global integer start_time, delta_time;
 
 /* ver contains the size of the game, aver indicates its version */
 /*  See the #define's below for details */
+/* How the title screen is shown */
+typedef enum {
+  TITLE_STILL,     /* All at once */
+  TITLE_COSMOS97   /* Cosmoserve 97: its interpreter typed the title out
+		      letter by letter (GAGT_COSMOS97_TITLE, os_glk.c) */
+} title_anim_t;
 global int ver,aver;  /* ver: 0=unknown, 1=small, 2=big, 4=masters1.5 */
-global int title_anim;  /* Set by read_ttl(): 1 if the title is that of
-			   Cosmoserve 97, which its interpreter typed out
-			   letter by letter; else 0 */
+global title_anim_t title_anim;  /* Set by read_ttl() */
 global long game_sig; /* 2-byte quantity used to identify game files */
                    /* (It's declared long to avoid overflow problems when
 		      computing it) */
@@ -730,6 +734,28 @@ global rbool open_as_binary;  /* Open text files as binary, anyhow. */
 #define AGT18 AGT182  /* Defines lowest 1.8x version */
 #define AGT18MAX AGT183 /* Defines the highest 1.8x version */
 #define AGTSTD AGT135  /* "Default" version of AGT */
+
+/* Version predicates.  The codes above are not in release order: 1.82 and
+   1.83 (AGT182, AGT183) sit between 1.35 and 1.5, so "classic" taken as
+   aver<=AGTCLASS includes them. */
+#define agt_is_18x() (aver>=AGT18 && aver<=AGT18MAX)
+#define agt_is_classic() (aver<=AGTCLASS)
+/* Classic AGT whose behaviour we take from the AGT 1.7 Pascal source and
+   the original RUN.EXEs tried in DOSBox-X (1.0 to 1.7, and the Cosmoserve
+   and Shades of Gray runtimes).  The 1.8x versions are left out: neither
+   their source nor a runtime to try was at hand, so they keep AGiliTy's
+   own (Master's Edition-like) rules. */
+#define agt_is_classic_runtime() (agt_is_classic() && !agt_is_18x())
+/* Before 1.5.  Some rules read in the AGT 1.7 source were checked only
+   against runtimes older than 1.5 (the 1.35 RUN.EXE, Space Mule's), and
+   AGiliTy's own behaviour was kept for 1.5, 1.5F and 1.6 (Hotel, MDThief,
+   PORK), where nothing contradicted it.  So 1.5 is where the evidence
+   stops, not a boundary seen in a runtime.  By code order this includes
+   the 1.8x versions. */
+#define agt_pre_15() (aver<AGT15)
+/* AGTCOS covers two runtimes: Shades of Gray's (ver 4) and Cosmoserve's. */
+#define agt_is_soggy_runtime() (aver==AGTCOS && ver==4)
+#define agt_is_cosmos_runtime() (aver==AGTCOS && ver!=4)
 
 
 
@@ -1008,6 +1034,10 @@ void dbgprintf(const char *fmt,...);
 void debugout(const char *s);
 int argout(int dtype, int dval, int optype);
 
+/* The current command's noun, object and actor: interp.h in the
+   interpreter, agtout.c for the stand-alone disassembler. */
+extern integer dobj, iobj, actor;
+
 /* ------------------------------------------------------------------- */
 /* In INTERFACE.C, AGIL.C and/or AGILSTUB.C                            */
 /*   agilstub.c provides minimal versions of these routines for use by */
@@ -1150,6 +1180,8 @@ char *timestring(void);
 /*   The low-level file routines                                       */
 /* ------------------------------------------------------------------- */
 
+extern const char *extname[]; /* The extension of each filetype */
+
 fc_type init_file_context(const char *game_name, filetype ft);
 /* This sets up the filename system, based around a game with name
    "gamename".  Must be called before any of the following are called
@@ -1185,6 +1217,11 @@ rbool textrewind(genfile f);
 
 char *assemble_filename(const char *path, const char *root, 
 			       const char *ext);
+
+const char *game_base(fc_type fc);   /* File name, no folder or extension */
+const char *game_folder(fc_type fc); /* Folder with separator; static */
+char *read_whole_file(FILE *f, long max, long *len); /* rmalloc'd or NULL */
+char *game_folder_read(fc_type fc, const char *file, long *len);
 
 
 #ifdef global_defined_agtread

@@ -741,3 +741,85 @@ genfile badfile(filetype ft)
 {
   return NULL;
 }
+
+
+
+/*----------------------------------------------------------------------*/
+/* The game's folder, and whole files read from it                      */
+/*----------------------------------------------------------------------*/
+
+/* The game's file name without folder or extension.  Without PATH_SEP
+   (the Unix and Glk builds) the folder stays in the short name. */
+const char *game_base(fc_type fc)
+{
+  const char *name = fc->shortname, *slash;
+
+  if (name == NULL) return "";
+  slash = strrchr(name, '/');
+  return slash ? slash + 1 : name;
+}
+
+/* The game's folder, with its separator; "" for the current folder.  The
+   result is a static buffer. */
+const char *game_folder(fc_type fc)
+{
+  static char folder_buf[1024];
+  const char *name = fc->shortname;
+  size_t n;
+
+  snprintf(folder_buf, sizeof folder_buf, "%s", fc->path ? fc->path : "");
+  if (name != NULL) {
+    n = strlen(folder_buf);
+    if (game_base(fc) - name < (long)(sizeof folder_buf - n)) {
+      memcpy(folder_buf + n, name, game_base(fc) - name);
+      folder_buf[n + (game_base(fc) - name)] = 0;
+    }
+  }
+  return folder_buf;
+}
+
+/* The rest of an open file, rmalloc'd; NULL if it is empty, longer than
+   max bytes, or cannot be read.  The file is left open. */
+char *read_whole_file(FILE *f, long max, long *len)
+{
+  char *buf;
+  long start, n;
+
+  start = ftell(f);
+  if (start < 0 || fseek(f, 0, SEEK_END) != 0) return NULL;
+  n = ftell(f) - start;
+  fseek(f, start, SEEK_SET);
+  if (n <= 0 || n > max) return NULL;
+  buf = rmalloc(n);
+  if (fread(buf, 1, n, f) != (size_t)n) {
+    rfree(buf);
+    return NULL;
+  }
+  *len = n;
+  return buf;
+}
+
+/* A file in the game's folder, as it is named or in lower case: its bytes,
+   rmalloc'd, or NULL.  Klaustrophobia reads its KEEPME saves and
+   ENDGAME.EXE this way, and PRINT ORDER FORM the folder's ORDERFRM.AGT. */
+char *game_folder_read(fc_type fc, const char *file, long *len)
+{
+  char path[1024], lower[64];
+  FILE *f;
+  char *buf;
+  int i;
+
+  snprintf(path, sizeof path, "%s%s", game_folder(fc), file);
+  f = fopen(path, "rb");
+  if (f == NULL) {
+    for (i = 0; file[i] && i < (int)sizeof lower - 1; i++)
+      lower[i] = tolower((uchar)file[i]);
+    lower[i] = 0;
+    snprintf(path, sizeof path, "%s%s", game_folder(fc), lower);
+    f = fopen(path, "rb");
+  }
+  if (f == NULL) return NULL;
+  buf = read_whole_file(f, 0x100000, len);
+  fclose(f);
+  return buf;
+}
