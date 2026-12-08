@@ -464,7 +464,7 @@ int musiccmd(int cmd,int song); /* songlist[song] */
 /* --------------------------------------------------------------------	*/
 /* init_interface() (in os_?????.c) is responsible for initializing these */
 global rbool par_fill_on, center_on;
-global rbool list_line; /* The line being written is one entry of an object
+extern rbool list_line; /* (object.c) The line being written is one entry of an object
 			   list; the front end may keep its line break.
 			   print_obj() (object.c) sets it; the front end
 			   reads and clears it as it ends the line

@@ -11,6 +11,9 @@
 #include <ctype.h>
 #include "agility.h"
 
+title_anim_t title_anim;  /* How to show the title; set by read_ttl() */
+
+
 /* ------------------------------------------------------------------- */
 /* Purity flag initialization                                          */
 /*    Logically, these belong in agtdata.c, but I wanted to keep them  */

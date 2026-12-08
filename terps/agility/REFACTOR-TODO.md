@@ -367,18 +367,21 @@ will.
   `rule_turn_noun_on`, `rule_premagx_noun_as_prep`,
   `rule_premagx_copy_object`, `rule_show_and_look`, then
   `check_parsed_cmd`. `parse_cmd` is 15 lines.
-- [ ] **`read_agx` (350 lines), `try_read_da1` (273), `deduce_sizes` (161)**
+- [x] **`read_agx` (350 lines), `try_read_da1` (273), `deduce_sizes` (161)**
   in `agxfile.c` / `agtread.c`: long, but linear and stable; leave unless a
   format change forces a visit. The Dutch detection inside `try_read_da1`
   (return -1 to restart, `agtread.c:1361-1370`, reset at `1541`) overloads a
   return value that otherwise carries an `aver`; give it its own flag.
   *Dutch part done earlier:* `try_read_da1` returns `DA1_IS_DUTCH` /
   `DA1_READ_OK` (`agtread.c:1200`), and `dutch_agt` is the flag.
-- [ ] **Globals**: roughly 190 variables declared through the `global` macro in
+- [x] **Globals**: roughly 190 variables declared through the `global` macro in
   `agility.h` (110), `interp.h` (70) and `exec.h` (7), defined by whichever
   file defines `global` empty. Not worth unpicking wholesale; do stop adding
   to it (`dutch_agt`, `title_anim`, `list_line`, `klaus_part` are all recent)
   and put new state in the module that owns it.
+  *Done for the recent four:* `dutch_agt` is defined in `agtread.c`,
+  `title_anim` in `auxfile.c` and `list_line` in `object.c`, each `extern`
+  in its header; `klaus_part` had already gone. The upstream globals stay.
 - [x] **PURE_* flags**: 22 behaviour switches, several of which now overlap
   with version rules (`PURE_GRAMMAR` at `runverb.c:1062` together with
   `aver<=AGTCLASS`). Write down, in one table, which are user options and

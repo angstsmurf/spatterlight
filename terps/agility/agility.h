@@ -494,7 +494,8 @@ global uchar DIAG, interp_arg, debug_da1, RAW_CMD_OUT;
 global int ERR_LEVEL;
 
 global rbool agx_file;  /* Are we reading an AGX file? */
-global rbool dutch_agt; /* Dutch-translated runtime (see dutch.h) */
+extern rbool dutch_agt; /* Dutch-translated runtime (see dutch.h);
+			   defined in agtread.c, which detects it */
 global rbool have_opt;      /* Do we have an OPT file? */
 global rbool skip_descr; /* Causes read_filerec() to skip over description
 			   pointers without actually reading them in.
@@ -598,7 +599,7 @@ typedef enum {
 		      letter by letter (GAGT_COSMOS97_TITLE, os_glk_cosmos97.h) */
 } title_anim_t;
 global int ver,aver;  /* ver: 0=unknown, 1=small, 2=big, 4=masters1.5 */
-global title_anim_t title_anim;  /* Set by read_ttl() */
+extern title_anim_t title_anim;  /* Set by read_ttl(); defined in auxfile.c */
 global long game_sig; /* 2-byte quantity used to identify game files */
                    /* (It's declared long to avoid overflow problems when
 		      computing it) */

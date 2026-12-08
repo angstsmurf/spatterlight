@@ -13,6 +13,8 @@
 #include "dutch.h"
 
 
+rbool dutch_agt=0; /* Set by read_da1() for the Dutch runtime */
+
 static void read_da6(fc_type fc);
 static void check_cmd_version(void);
 static void build_cmd_table(void);
