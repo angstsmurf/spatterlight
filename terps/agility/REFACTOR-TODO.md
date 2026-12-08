@@ -386,16 +386,22 @@ Not in the Xcode project, not in `test/Makefile`:
 
 ## 7. Test harness
 
-- [ ] `test/harness/games.sh` rows carry their status in a trailing comment
+- [x] `test/harness/games.sh` rows carry their status in a trailing comment
   of up to several hundred characters. Move the long notes to `STATUS.md`
   and keep `WON n/m` in the row, or make the status a fifth field that
   `run_walkthroughs.sh` can print and check.
-- [ ] `test/STATUS.md` (350 lines) mixes open work with findings that have
+  *Done:* the status (`'WON 1001/1000'`) is a fifth field; the runner checks
+  its form, prints it after PASS and totals WON/PARTIAL/NOWIN. The notes are
+  comment lines above each row.
+- [x] `test/STATUS.md` (350 lines) mixes open work with findings that have
   since been fixed (the dated sections from 2026-12-07 and 2026-12-08).
   Split into open items and a log.
+  *Done:* `STATUS.md` keeps where the games stand and ends with the open
+  questions; the dated findings are in `test/LOG.md`, oldest first.
 - [x] `test/Makefile` repeats each compile rule for the plain and the ASan
   build; one pattern rule with a per-target flags variable.
-- [ ] The harness-only `#classicsave` / `#classicrestore` commands
+- [x] The harness-only `#classicsave` / `#classicrestore` commands
   (`os_glk_headless.c:70-198`) are fine where they are (the decision was to
   keep them out of the app); they would shrink by half with the shared file
   helper from 3.2.
+  *Done:* they already use `read_whole_file()`; what is left is messages.

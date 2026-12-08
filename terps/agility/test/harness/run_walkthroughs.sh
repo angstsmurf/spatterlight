@@ -71,6 +71,7 @@ tmpdiff=${TMPDIR:-/tmp}/agil_walkthrough_diff.$$
 chain=$(mktemp -d "${TMPDIR:-/tmp}/agil_walkthrough_chain.XXXXXX") || exit 1
 trap 'rm -f "$tmpdiff"; rm -rf "$chain"' EXIT INT TERM
 pass=0; fail=0; skip=0
+nwon=0; npartial=0; nnowin=0   # games run, by status field
 
 transcript() {   # transcript <game> <script>
     (cd "$chain" &&
@@ -100,9 +101,13 @@ patched() {
     done
 }
 
-# play  <label>  <game file under games/, or an absolute path>  <title>  <win marker>
+# play  <label>  <game file under games/, or an absolute path>  <title>  <win marker>  <status>
 play() {
-    label=$1; game=$2; title=$3; marker=$4
+    label=$1; game=$2; title=$3; marker=$4; status=$5
+    case $status in
+        WON|WON\ *|PARTIAL|PARTIAL\ *|NOWIN|NOWIN\ *) ;;
+        *) printf '%-14s FAIL (bad status field: %s)\n' "$label" "$status"; fail=$((fail+1)); return ;;
+    esac
     wtfile="$GOLD/$title - command script.txt"
     golden="$GOLD/$title - transcript.txt"
     selected "$label" || return
@@ -127,17 +132,20 @@ play() {
         return
     fi
 
+    case $status in
+        WON*) nwon=$((nwon+1)) ;; PARTIAL*) npartial=$((npartial+1)) ;; NOWIN*) nnowin=$((nnowin+1)) ;;
+    esac
     if [ "$won" != yes ]; then
         printf '%-14s FAIL (win marker)\n' "$label"; fail=$((fail+1)); return
     fi
     if [ "$winonly" = yes ]; then
-        printf '%-14s PASS (win marker only)\n' "$label"; pass=$((pass+1)); return
+        printf '%-14s PASS (win marker only)  %s\n' "$label" "$status"; pass=$((pass+1)); return
     fi
     if [ ! -f "$golden" ]; then
         printf '%-14s NO TRANSCRIPT (run with --bless)\n' "$label"; fail=$((fail+1)); return
     fi
     if printf '%s\n' "$got" | diff -u "$golden" - > "$tmpdiff" 2>&1; then
-        printf '%-14s PASS\n' "$label"; pass=$((pass+1))
+        printf '%-14s PASS  %s\n' "$label" "$status"; pass=$((pass+1))
     else
         printf '%-14s FAIL (transcript, %s lines differ)\n' \
             "$label" "$(grep -c '^[-+][^-+]' "$tmpdiff")"
@@ -150,4 +158,5 @@ play() {
 
 [ "$bless" = yes ] && exit 0
 printf '\n%d passed, %d failed, %d skipped\n' "$pass" "$fail" "$skip"
+printf '(games run: %d WON, %d PARTIAL, %d NOWIN)\n' "$nwon" "$npartial" "$nnowin"
 [ "$fail" -eq 0 ]

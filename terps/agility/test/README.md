@@ -23,8 +23,9 @@ sh harness/run_walkthroughs.sh --win-only            # win markers, no diffs
 | `compile_games.sh` | compiles the games the Archive holds only as AGT source, under DOSBox-X (GAMES.md) |
 | `goldens/<Title> - command script.txt` | our winning walkthrough for one game |
 | `goldens/<Title> - transcript.txt` | what AGiliTy prints replaying it |
-| `STATUS.md` | which games are won, partial or unwinnable and suspected engine bugs |
-| `harness/games.sh` | the table: label, game file, title, win marker |
+| `STATUS.md` | which games are won, partial or unwinnable, and the open questions |
+| `LOG.md` | engine bugs and runtime behaviour found while deriving the walkthroughs, oldest first |
+| `harness/games.sh` | the table: label, game file, title, win marker, status |
 | `harness/run_walkthroughs.sh` | plays the table, checks marker + transcript |
 | `harness/os_glk_headless.c` | links the shipping Glk port (`../os_glk*.c`) against CheapGlk |
 | `logs/` | command logs of games played by hand (MDThief, Shades of Gray); not part of the suite |
