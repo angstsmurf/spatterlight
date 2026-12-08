@@ -37,48 +37,70 @@ static ushort zx_font7 = 0, zx_font8 = 0;	/* 0: no such code */
 static ushort zx_chars_start = ZXCHARS_ROM;	/* as the game starts */
 static ushort zx_font_var = 0;	/* where the runtime notes PAUSE 7 or 8 */
 
+/* Whether the PAUSE 7/8 code is at a: LD HL,font7; LD (CHARS),HL; XOR A;
+ * LD (var),A; RET; LD HL,font8; LD (CHARS),HL; LD A,FFh. */
+static int pause_font_code_at(int a)
+{
+    return zmem(a) == 0x21 && zmem(a + 3) == 0x22 && zmem(a + 4) == 0x36
+	&& zmem(a + 5) == 0x5C && zmem(a + 6) == 0xAF
+	&& zmem(a + 7) == 0x32 && zmem(a + 10) == 0xC9
+	&& zmem(a + 11) == 0x21 && zmem(a + 14) == 0x22
+	&& zmem(a + 15) == 0x36 && zmem(a + 16) == 0x5C
+	&& zmem(a + 17) == 0x3E && zmem(a + 18) == 0xFF;
+}
+
+/* The address of the start-up code that may put another font in the place
+ * of font7 in the PAUSE 7/8 code at a, or 0 if there is none. */
+static int font_startup_code(int a)
+{
+    static const short code[] = {
+	0x2A, -1, -1, 0x23, 0x23, 0x23, 0x7E, 0xFE, -1, 0x28, 0x0F,
+	0x3A, -1, -1, 0xFE, 0x02, 0x20, 0x0C, 0x21, -1, -1, 0x22 };
+    int i, k, n = sizeof code / sizeof code[0];
+
+    for (i = 0x5C00; i < 0xFFD0; i++)
+    {
+	for (k = 0; k < n; k++)
+	    if (code[k] >= 0 && zmem(i + k) != code[k])
+		break;
+	if (k == n && zword(i + n) == (ushort)(a + 1))
+	    return i;
+    }
+    return 0;
+}
+
 /* Find the runtime's PAUSE 7 and 8 code and the font it starts in. */
 void font_init(void)
 {
-    ushort a;
-    int i;
+    int a, i, found = 0;
 
     zx_font7 = zx_font8 = zx_font_var = 0;
     zx_chars_start = zx_chars = zword(23606);
     if (arch != ARCH_SPECTRUM)
 	return;
+    /* A snapshot may hold a stale second copy of the PAUSE 7/8 code (the
+     * Balrog games, Castle Eerie): the runner's own is the one its start-up
+     * code writes to, and failing that the first. */
     for (a = 0x5C00; a < 0xFFE0; a++)
-	if (zmem(a) == 0x21 && zmem(a + 3) == 0x22 && zmem(a + 4) == 0x36
-	    && zmem(a + 5) == 0x5C && zmem(a + 6) == 0xAF
-	    && zmem(a + 7) == 0x32 && zmem(a + 10) == 0xC9
-	    && zmem(a + 11) == 0x21 && zmem(a + 14) == 0x22
-	    && zmem(a + 15) == 0x36 && zmem(a + 16) == 0x5C
-	    && zmem(a + 17) == 0x3E && zmem(a + 18) == 0xFF)
+	if (pause_font_code_at(a))
 	{
-	    zx_font7 = zword(a + 1);
-	    zx_font8 = zword(a + 12);
-	    zx_font_var = zword(a + 8);
-	    break;
+	    i = font_startup_code(a);
+	    if (!found || i)
+		found = a;
+	    if (i)
+		break;
 	}
+    if (!found)
+	return;
+    a = found;
+    zx_font7 = zword(a + 1);
+    zx_font8 = zword(a + 12);
+    zx_font_var = zword(a + 8);
     if (!zx_font8)
 	return;
-    /* The start-up code that may put another font in font7's place. */
-    for (i = 0x5C00; i < 0xFFD0; i++)
-    {
-	static const short code[] = {
-	    0x2A, -1, -1, 0x23, 0x23, 0x23, 0x7E, 0xFE, -1, 0x28, 0x0F,
-	    0x3A, -1, -1, 0xFE, 0x02, 0x20, 0x0C, 0x21, -1, -1, 0x22 };
-	int k, n = sizeof code / sizeof code[0];
-
-	for (k = 0; k < n; k++)
-	    if (code[k] >= 0 && zmem(i + k) != code[k])
-		break;
-	if (k < n || zword(i + n) != (ushort)(a + 1))
-	    continue;
-	if (zmem(zword(i + 1) + 3) != zmem(i + 8) && zmem(zword(i + 12)) == 2)
-	    zx_font7 = zword(i + 19);
-	break;
-    }
+    i = font_startup_code(a);
+    if (i && zmem(zword(i + 1) + 3) != zmem(i + 8) && zmem(zword(i + 12)) == 2)
+	zx_font7 = zword(i + 19);
     zx_chars_start = zx_chars = zx_font7;
 }
 

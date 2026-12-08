@@ -2094,7 +2094,7 @@
    counts obj 50 loc 56 msg 255 sys 32 carry 20 early 0 0 0 colours 06
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory d39d0ed2 screen 00000000
-  dump 1 ff2d28ace6d478ece00a5d28fea1c68cc16e19b1e5ed6f861a19f6d90fe0fc8c
+  dump 1 218aa0a647da5b0a80d370d03329e7f4c8de0a90278eee25f273e0d0df1d8149
 24efdbc67572befcfad0ae0060f66113a0b9f2f58db0f026a271e1fc038649b0 zxdb/0010746 Confidential/Confidential - Alternate.tzx
   Quill signature found.
   .tzx tape image loaded.
@@ -2494,7 +2494,7 @@
    counts obj 17 loc 2 msg 191 sys 32 carry 50 early 0 0 0 colours 05
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory 36b7c36e screen 00000000
-  dump 1 4bf78c6671fcc292132cc32790bafea3f8e32cf818e54fa37f3752534abae8b4
+  dump 1 26f8e7d6b803b8bcd01354a83c57a6c315f4af780020bd44a203832a10d0e01b
 2ae7049746d9f0b2cdf451988b42e6cbb018c56f8d0add8a64c13251cdbfd847 c64quill/gb64/HAMMEROG_11341_01/HAMMEROG.T64
   .t64 C64 Quill game loaded.
   part 1/1 tape arch c64 base 0000 size ffff dbver 5
