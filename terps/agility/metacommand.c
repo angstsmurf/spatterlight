@@ -439,17 +439,10 @@ static rbool pop_subcall_grammar(integer *m_actor,int *vcode,
 /*  Run Metacommand                                                    */
 /* ------------------------------------------------------------------- */
 
-static int run_metacommand(int cnum, int *redir_offset)
+static meta_result run_metacommand(int cnum, int *redir_offset)
 /* cnum=command number to run. */
 /* *redir_offset=offset of redirect header, if we exit with redirection. */
-/* Return 
-      0 to go on to next metacommand, 
-      1 to stop running metacommands,  and 
-      2 to end the turn. 
-      3 indicates that redirection has just occured 
-      4 indicates a subcall has just occured.
-      5 Is used to go on to the next metacommand after a Return.
-      -2 means we're doing disambiguation and just hit an action token. */
+/* Returns a meta_result (exec.h). */
 {
   int ip, oip;  /* ip=Instruction pointer, oip=Old instruction pointer */
   int r;        /* Used to hold return value from token execution */
@@ -516,11 +509,11 @@ static int run_metacommand(int cnum, int *redir_offset)
       /* ErrMessage and ErrStdMessage: set disambiguation score */
       if (do_disambig) {
 	if (currop.op==1130 || currop.op==1131) {
-	  if (!decode_args(oip,&currop)) return 2;
+	  if (!decode_args(oip,&currop)) return META_END_TURN;
 	  disambig_score=currop.arg1;
-	  return 2;
+	  return META_END_TURN;
 	}
-	else return -2; /* FailMessage counts as an action token */
+	else return META_DISAMBIG_HIT; /* FailMessage counts as an action token */
       }
       /* Then run the failmessage, skipping the following step... */
     } 
@@ -531,14 +524,14 @@ static int run_metacommand(int cnum, int *redir_offset)
       ip=fail_addr;
       fail_addr=32000; /* Reset fail_addr */
       continue; /* Usually fail_addr will fall off the end, causing this to
-		   return 0 */
+		   return META_NEXT */
     }
 
     /* - Finish decoding arguments and print out debugging message - */
     if (!decode_args(oip,&currop)) {
       if (currop.op<1000) fail=currop.negate ? 0 : 1;
       continue;
-      /* return 2;*/
+      /* return META_END_TURN;*/
     }
 
     /* -------- Commands that need to be handled specially -------------- */
@@ -550,17 +543,17 @@ static int run_metacommand(int cnum, int *redir_offset)
     if (currop.op==1037) {  /* DoSubroutine */
       if (!push_subcall(cnum,ip,fail_addr)) {
 	writeln("GAME ERROR: Subroutine stack overflow.");
-	return 2;
+	return META_END_TURN;
       }
       subcall_arg=currop.arg1;
       if (DEBUG_AGT_CMD && !supress_debug) debugout("--> Call\n");
-      return 4;
+      return META_SUBCALL;
     }
 
     if (currop.op==1038) { /* Return */
       restart=1;
       if (DEBUG_AGT_CMD && !supress_debug) debugout("--> Return\n");
-      return 5;
+      return META_RETURN;
     }
 
     if (currop.op==1149) { /* Goto */
@@ -581,16 +574,16 @@ static int run_metacommand(int cnum, int *redir_offset)
     /* ---------- Disambiguation Success -------------- */
     if (do_disambig && currop.disambig) {
       if (DEBUG_AGT_CMD && !supress_debug) debugout("==> ACTION\n");
-      return -2;
+      return META_DISAMBIG_HIT;
     }
 
     /* ---------- Run normal metacommands -------------- */
     switch(r=exec_instr(&currop)) 
       {
-      case 0:  /* Normal action token or successful conditional token */
+      case INSTR_OK:  /* Normal action token or successful conditional token */
 	if (DEBUG_AGT_CMD && !supress_debug) debug_newline(op,0);
 	continue;
-      case 1: /* Conditional token: fail */
+      case INSTR_FAIL: /* Conditional token: fail */
 	if (DEBUG_AGT_CMD && !supress_debug) {
 	  if (orflag) debugout("  (-->FAIL)\n");
 	  else debugout("--->FAIL\n");
@@ -599,13 +592,13 @@ static int run_metacommand(int cnum, int *redir_offset)
 	continue;
       default: /* Return explicit value */
 	if (DEBUG_AGT_CMD && !supress_debug) {
-	  if (r==103) debugout("-->Redirect\n");
+	  if (r==INSTR_END+META_REDIRECT) debugout("-->Redirect\n");
 	  else debugout("==> END\n");
 	}
-	return r-100; 
+	return (meta_result)(r-INSTR_END);
       }
   }
-  return 0;
+  return META_NEXT;
 }
 
 
@@ -989,13 +982,12 @@ static void scan_for_actor(integer m_actor, int *start, int *end)
 /* m_<word> are the matching criterion; they have no *neccessary*
   connection to dobj, iobj, etc. */
 
-int scan_metacommand(integer m_actor,int vcode,
+meta_result scan_metacommand(integer m_actor,int vcode,
 		     integer m_dobj, word m_prep, integer m_iobj,
 		     int *redir_flag)
-/* Return codes:  0=end of this cycle, 1=end of all commands
-   2=end of turn */
-/* If doing disambiguation, then -2=end of cycle, something happened;
-   0 or 1=end of cycle; nothing happened; 2=end of turn, nothing happened. */
+/* Returns META_NEXT (end of this cycle), META_END_CMDS (end of all
+   commands), META_END_TURN, or in disambiguation META_DISAMBIG_HIT; see
+   meta_result in exec.h. */
 /* If redir_flag is non-NULL, it is set when redirection occurs:
    1+=Redirection occured
    2=Grammar-changing redirection occured. */
@@ -1021,7 +1013,7 @@ int scan_metacommand(integer m_actor,int vcode,
   redirect_count=0;  
 
   if (mars_fix)
-    if (vcode==0 || m_actor==2) return 0; 
+    if (vcode==0 || m_actor==2) return META_NEXT; 
      /* Don't explicity scan ANY metacommands if MARS fix is active. */
   if (m_actor==-ext_code[weverybody]) m_actor=2;
 
@@ -1039,23 +1031,23 @@ int scan_metacommand(integer m_actor,int vcode,
     else if (cm_command(&command[i],m_actor,m_verb,m_dobj,m_prep,m_iobj)) 
       switch (run_metacommand(i,&redir_offset))
 	{
-	case -2:rfree(substack); return -2; 
+	case META_DISAMBIG_HIT:rfree(substack); return META_DISAMBIG_HIT; 
 	  /* We are doing disambiguation and reached
 	     an action token */
-	case 0:break; /* Go onto next metacommand */
-	case 1:rfree(substack); return 1;  /* Done with metacommands */
-	case 2:rfree(substack); return 2;  /* Done with turn */	  
+	case META_NEXT:break; /* Go onto next metacommand */
+	case META_END_CMDS:rfree(substack); return META_END_CMDS;  /* Done with metacommands */
+	case META_END_TURN:rfree(substack); return META_END_TURN;  /* Done with turn */	  
 
 
 	  /* -------- REDIRECTION  ------------ */
 	  /* This handles RedirectTo tokens */
-	case 3: 
+	case META_REDIRECT: 
 	  oldi=i;
 	  i+=redir_offset;
 	  if (i==last_cmd || command[i].actor>0) {
 	    if (!PURE_ERROR) writeln("GAME ERROR: Invalid REDIRECT token.");
 	    rfree(substack);
-	    return 2;
+	    return META_END_TURN;
 	  }
 	  if (MAX_REDIR!=0 && ++redirect_count>MAX_REDIR) {
 	    if (!PURE_ERROR) writeln("GAME ERROR: Infinite REDIRECT loop.");
@@ -1065,7 +1057,7 @@ int scan_metacommand(integer m_actor,int vcode,
 	       redirects ATTACK DOCTOR to itself).  The commands have had
 	       their say; leave the turn to the built-in verb rather
 	       than end it without a word. */
-	    return 0;
+	    return META_NEXT;
 	  }
 	  if (DEBUG_AGT_CMD && !supress_debug) {
 	    debugout("   ==>");
@@ -1112,7 +1104,7 @@ int scan_metacommand(integer m_actor,int vcode,
 
 
 	  /* -------- SUBROUTINE CALL  ------------ */
-	case 4:	 /* Subroutine Call -- same idea as RedirectTo,
+	case META_SUBCALL:	 /* Subroutine Call -- same idea as RedirectTo,
 		  but less complicated */
 	  push_subcall_grammar(m_actor,vcode,m_dobj,m_prep,m_iobj,i);
 	  vcode=verb_code(sub_name[subcall_arg-1]);
@@ -1126,12 +1118,12 @@ int scan_metacommand(integer m_actor,int vcode,
 
 
 	  /* -------- RETURN  ------------ */
-	case 5: /* Return: pop grammar state, then ... ? */
+	case META_RETURN: /* Return: pop grammar state, then ... ? */
 	  if (!pop_subcall_grammar(&m_actor,&vcode,
 				   &m_dobj,&m_prep,&m_iobj,&i)) {
 	    writeln("GAME ERROR: Return without DoSubroutine.");
 	    rfree(substack);
-	    return 2;
+	    return META_END_TURN;
 	  }
 	  
 	  if (m_actor==0) 
@@ -1147,7 +1139,7 @@ int scan_metacommand(integer m_actor,int vcode,
 	  break;
 	}
   rfree(substack);
-  return 0; /* Done with this cycle of metacommands */
+  return META_NEXT; /* Done with this cycle of metacommands */
 }
 
 /* ====================================================================*/

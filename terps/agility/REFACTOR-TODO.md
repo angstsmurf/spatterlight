@@ -341,8 +341,11 @@ will.
   metacommand cycle, built-in dispatch and end of turn. The classic
   additions (`classic_check_if_here`, the default-verb messages) would then
   sit in the dispatch step alone.
-- [ ] **`run_metacommand` (`metacommand.c:442`)** returns 0-5 and -2 with the
+- [x] **`run_metacommand` (`metacommand.c:442`)** returns 0-5 and -2 with the
   meanings in a comment; `scan_metacommand` returns another such set. Enums.
+  *Done:* `meta_result` in `exec.h` serves both (scan returns four of its
+  values); `exec_instr`'s 100-103 are `INSTR_END+META_*`, with `INSTR_OK`
+  and `INSTR_FAIL`. The AFTER scan's bare 57 is `VERB_AFTER`.
 - [ ] **`parse_cmd` (`parser.c:1195`, 162 lines, one `goto TELLHack`)** is a
   sequence of rewrite rules (TELL x TO, TURN x ON, pre-Magx preposition
   reparse, SHOW, smart LOOK). One function per rule, applied in order, would

@@ -1202,7 +1202,7 @@ rbool metacommand_cycle(int save_vb, int *p_redir_flag)
      supress_debug=!debug_any;
      clear_stack();
      if ((PURE_METAVERB || !was_metaverb) 
-	 && 2==scan_metacommand(0,0,0,0,0,NULL)) 
+	 && META_END_TURN==scan_metacommand(0,VERB_ANY,0,0,0,NULL)) 
        return 1;
 
      supress_debug=0;
@@ -1214,7 +1214,7 @@ rbool metacommand_cycle(int save_vb, int *p_redir_flag)
      if (actor!=0 && aver<AGX00) {
        if (DEBUG_AGT_CMD)
 	 debugout("*** Scanning: ANYBODY metacommands ****\n");
-       if (2==scan_metacommand(2,vb,dobj,prep,iobj,NULL))
+       if (META_END_TURN==scan_metacommand(2,vb,dobj,prep,iobj,NULL))
 	 return 1;
      }
 
@@ -1222,7 +1222,7 @@ rbool metacommand_cycle(int save_vb, int *p_redir_flag)
      if (DEBUG_AGT_CMD)
        debugout("*** Scanning: VERB metacommands ****\n");
      /* Normal treatment */
-     if (2==scan_metacommand(actor,vb,dobj,prep,iobj,p_redir_flag))
+     if (META_END_TURN==scan_metacommand(actor,vb,dobj,prep,iobj,p_redir_flag))
        return 1;
      /* Note that scan_metacommand will change the -global- copy of vb if a 
 	RedirectTo occurs. */ 
@@ -1468,7 +1468,7 @@ void exec_verb(void)
     supress_debug=!debug_any;
     clear_stack();
     if ((PURE_METAVERB || !was_metaverb) && 
-	2==scan_metacommand(0,57,0,0,0,NULL)) 
+	META_END_TURN==scan_metacommand(0,VERB_AFTER,0,0,0,NULL)) 
     supress_debug=0;
   }
 
@@ -1498,7 +1498,7 @@ void exec_verb(void)
 int objcheck_cycle(rbool *success, parse_rec *act, int verbid, 
 		   parse_rec *dorec, word prep, parse_rec *iorec)
 {
-  int result;
+  meta_result result;
 
   actor=act->obj; actor_rec=copy_parserec(act);
   /* The xobj_rec don't really matter */
@@ -1515,21 +1515,21 @@ int objcheck_cycle(rbool *success, parse_rec *act, int verbid,
   supress_debug=!debug_disambig;    
   if (actor!=0 && aver<AGX00) {
     result=scan_metacommand(2,verbid,dobj,prep,iobj,NULL);
-    if (result==2) {free_all_parserec();return disambig_score;}
-    if (result==-2) {free_all_parserec();return DISAMBIG_SUCC;}
+    if (result==META_END_TURN) {free_all_parserec();return disambig_score;}
+    if (result==META_DISAMBIG_HIT) {free_all_parserec();return DISAMBIG_SUCC;}
   }
   clear_stack();
   result=scan_metacommand(actor,verbid,dobj,prep,iobj,NULL);
   supress_debug=0;
   switch (result)
     {
-    case -2:
+    case META_DISAMBIG_HIT:
       free_all_parserec();
       return DISAMBIG_SUCC; /* We matched with something */
-    case 0:
-    case 1:break;  /* Nothing matched, but we still need to check
+    case META_NEXT:
+    case META_END_CMDS:break;  /* Nothing matched, but we still need to check
 		      built-in verbs */
-    case 2:
+    case META_END_TURN:
       free_all_parserec();
       return disambig_score; /* End of turn, no match */
     default:

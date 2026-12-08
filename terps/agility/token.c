@@ -748,13 +748,13 @@ static void exec_action(int op,int arg1,int arg2)
 int exec_instr(op_rec *oprec)
 /* This routine is responsible for executing all conditions and action
    tokens. Remember action tokens are numbered from 1000. */
-/* Return codes:
-   0 to continue running commands
-   1 for a failed conditional token
-   100 Next metacommand
-   101 Stop running metacommands
-   102 End turn
-   103 Redirection */    
+/* Return codes (exec.h):
+   INSTR_OK to continue running commands
+   INSTR_FAIL for a failed conditional token
+   INSTR_END+META_NEXT       Next metacommand
+   INSTR_END+META_END_CMDS   Stop running metacommands
+   INSTR_END+META_END_TURN   End turn
+   INSTR_END+META_REDIRECT   Redirection */
 {
   rbool r;
 
@@ -767,19 +767,19 @@ int exec_instr(op_rec *oprec)
     case 1151: /* EndDisambig <num> */
       if (do_disambig) {
 	disambig_score=oprec->arg1;
-	return 102;  /* "End turn" if disambiguating */
+	return INSTR_END+META_END_TURN;  /* "End turn" if disambiguating */
       }
-      return 0;  /* ... otherwise do nothing */
-    case 1062: case 1152: return 103; /* Redirect */	 	    
-    case WIN_ACT: winflag=1; return 0;  /* win game */
-    case (WIN_ACT+1): endflag=1; return 102; /* end game */
-    case (WIN_ACT+2): return 100; /* end this command */
-    case (WIN_ACT+3): return 101; /* end all commands */
-    case (WIN_ACT+4): return 102; /* end turn */
+      return INSTR_OK;  /* ... otherwise do nothing */
+    case 1062: case 1152: return INSTR_END+META_REDIRECT; /* Redirect */	 	    
+    case WIN_ACT: winflag=1; return INSTR_OK;  /* win game */
+    case (WIN_ACT+1): endflag=1; return INSTR_END+META_END_TURN; /* end game */
+    case (WIN_ACT+2): return INSTR_END+META_NEXT; /* end this command */
+    case (WIN_ACT+3): return INSTR_END+META_END_CMDS; /* end all commands */
+    case (WIN_ACT+4): return INSTR_END+META_END_TURN; /* end turn */
     default: 
       exec_action(oprec->op,oprec->arg1,oprec->arg2);
-      if (oprec->failmsg) return 102;
-      else return 0;
+      if (oprec->failmsg) return INSTR_END+META_END_TURN;
+      else return INSTR_OK;
     }
 }
 

@@ -158,9 +158,24 @@ void exec_verb(void);
 /* ---------------------------------------------------------------------- */
 /* In METACOMMAND.C 							  */
 /* ---------------------------------------------------------------------- */
+/* What one metacommand, or a scan of them, leaves its caller to do.
+   run_metacommand() returns any of these; scan_metacommand() only the
+   first four.  In disambiguation, scan_metacommand()'s META_NEXT and
+   META_END_CMDS both mean nothing happened, META_END_TURN means the turn
+   ended without a match. */
+typedef enum {
+  META_DISAMBIG_HIT=-2, /* disambiguating, and reached an action token */
+  META_NEXT=0,          /* go on to the next metacommand */
+  META_END_CMDS=1,      /* stop running metacommands; built-in verb next */
+  META_END_TURN=2,      /* end the turn */
+  META_REDIRECT=3,      /* a RedirectTo or XRedirect just ran */
+  META_SUBCALL=4,       /* a DoSubroutine just ran */
+  META_RETURN=5         /* a Return just ran: resume the caller */
+} meta_result;
+
 /* The main routine to search the metacommand list and run the appropriate
    meta-commands */
-int scan_metacommand(integer m_actor,int vcode,
+meta_result scan_metacommand(integer m_actor,int vcode,
 		     integer m_dobj, word m_prep, integer m_iobj,
 		     int *redir_flag);
 
@@ -170,6 +185,10 @@ rbool argvalid(int argtype,int arg);
 /* ---------------------------------------------------------------------- */
 /* In TOKEN.C 								  */
 /* ---------------------------------------------------------------------- */
+/* exec_instr() returns INSTR_OK, INSTR_FAIL, or INSTR_END plus the
+   meta_result (META_NEXT .. META_REDIRECT) of a token that stops the
+   command. */
+enum { INSTR_OK=0, INSTR_FAIL=1, INSTR_END=100 };
 int exec_instr(op_rec *oprec); /* Execute instruction */
 long pop_expr_stack(void);  /* Wrapper around routine to access TOS */
 
