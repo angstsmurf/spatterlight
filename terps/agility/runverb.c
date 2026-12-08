@@ -1042,8 +1042,7 @@ static int checkgram(int vb,int dobj,word prep, int iobj, rbool redir_flag)
   if (vb>=BASE_VERB && vb<TOTAL_VERB) return 0;
      
   if (!(verbflag[vb]&VERB_TAKEOBJ) 
-      && (dobj!=0 || iobj!=0 || prep>0) 
-      && vb!=VERB_REPLAY_STEP) 
+      && (dobj!=0 || iobj!=0 || prep>0)) 
     {
       if (redir_flag) return 0; /* Original AGT doesn't check this. */
       sysmsg(190,"$Verb$ doesn't take an object.");
@@ -1360,8 +1359,7 @@ static rbool run_builtin_verb(rbool objswap, int redir_flag)
 	  if (restart_state==NULL) 
 	   writeln("Sorry, too little memory to support RESTART.");
 	  else {doing_restore=2;return 0;}
-	  /* With no restart state this falls through to NOTIFY, as
-	     upstream does. */
+	  break;
 	case VERB_NOTIFY: cmd_saveable=0;    /* NOTIFY */
 	  notify_flag=!notify_flag; 
 	  if (notify_flag) writeln("Score notification is now on.");

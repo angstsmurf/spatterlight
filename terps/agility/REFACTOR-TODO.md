@@ -353,6 +353,10 @@ will.
   end of turn) and `finish_turn`; `exec_verb` is 40 lines. Missed bare verb
   numbers named on the way: `save_vb==30` (`VERB_QUIT`), `OLD_VERB+11`
   (`VERB_REPLAY_STEP`, as upstream) and `OLD_VERB+3` (`VERB_UNDO`).
+  Two upstream oddities fixed afterwards: `checkgram` no longer exempts
+  REPLAY STEP from "doesn't take an object" (REPLAY n already passes, a
+  bare number leaving `dobj` 0), and RESTART with no restart state stops
+  instead of falling through to NOTIFY.
 - [x] **`run_metacommand` (`metacommand.c:442`)** returns 0-5 and -2 with the
   meanings in a comment; `scan_metacommand` returns another such set. Enums.
   *Done:* `meta_result` in `exec.h` serves both (scan returns four of its
