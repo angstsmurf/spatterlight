@@ -14,10 +14,9 @@ code written in this repository.
 
 Order of the sections is the suggested order of work.
 
-**Status (2026-12-09):** every item is done and committed. The one open
-problem found on the way is menu mode (4.4): it stays off because
-`menu_cmd()` builds noun records the parser would not. Line numbers below
-are from the audit and are now out of date.
+**Status (2026-12-09):** every item is done and committed, and so is the
+menu mode fix that came out of 4.4. Line numbers below are from the audit
+and are now out of date.
 Fixes made along the way:
 - Querido (the Dutch AGT 1.2 runtime) has 170-byte room records with no noun
   count and no points; `light` follows `locked_door`. We read the English
@@ -305,8 +304,12 @@ links the parts; `test/Makefile` builds `os_glk_input.c` with
   unset and `num_name_func()` indexes `dict[]` with them. Filling them with
   `make_parserec()` moves the failure on: a global or flag noun from the
   menu reaches `genvisible()` as D_NOUN with a negative number and stops in
-  `fatal()`. Menus stay off; menu mode would need its noun records built as
-  the parser builds them.
+  `fatal()`.
+  *Menus fixed (2026-12-09):* `menu_cmd()` builds its records as the parser
+  does (D_GLOBAL, D_FLAG, D_END for empty slots), and `gagt_workround_menus`
+  is gone. A line typed at a menu's "Choice:" that is not a number runs as a
+  command, since Holmes starts in menu mode with no Menu entry to leave by.
+  See `test/LOG.md`.
 - [x] `gagt_command_help` is 198 lines of `if (strcmp...)` and print calls
   (`os_glk.c:5718`); a table of command name and help text would halve it.
   *Done:* a table of commands and their help text.

@@ -309,7 +309,7 @@ void run_game(fc_type fc);
 /* In PARSER.C 								*/
 /* --------------------------------------------------------------------	*/
 rbool parse(void);  /* Returns true unless there is ambiguity */
-void menu_cmd(void);
+char *menu_cmd(void);  /* A typed command line to run, or NULL */
 
 
 /* --------------------------------------------------------------------	*/
@@ -355,6 +355,7 @@ rbool genvisible(parse_rec *dobj);
 int *get_nouns(void);  /* Returns list of in scope nouns */
 void add_object(int loc, int item); /* Adds item to loc's contents list */
 void tmpobj(parse_rec *objrec); 
+parse_rec *make_parserec(int obj,parse_rec *rec);
 void compute_scope(void); /* Sets scope flags for all of the objects */
 void compute_seen(void);  /* Determine HAS_SEEN flag for nouns and creatures */
 
@@ -483,7 +484,8 @@ void replay(int delay); /* REPLAY */
 rbool yesno(const char*);
 void textbox(char *(txt[]),int len,unsigned long flags);
 void padout(int padleng); /* Outputs padleng spaces */
-int agt_menu(char *header,int size,int width,menuentry *menu);
+#define MENU_TYPED (-2)  /* agt_menu: the player typed a command instead */
+int agt_menu(char *header,int size,int width,menuentry *menu,char **typed);
 fc_type new_game(void); 
 
 void set_test_mode(fc_type fc); 

@@ -1533,11 +1533,43 @@ rbool parse(void)
 }
 
 
-void menu_cmd(void)
+/* The parse record for a noun menu entry, built as the parser would build
+   it for the same word: get_nouns() lists objects by number and global and
+   flag nouns as negated words, which the parser reads as D_GLOBAL (first)
+   and D_FLAG records whose noun is that word. */
+static void menu_noun_rec(int item, parse_rec *rec)
+{
+  int i;
+
+  if (item>0) {
+    make_parserec(item,rec);
+  } else {
+    rec->obj=item;
+    rec->num=0;
+    rec->noun=-item;
+    rec->adj=0;
+    rec->info=D_FLAG;
+    if (globalnoun!=NULL)
+      for(i=0;i<numglobal;i++)
+	if (-item==globalnoun[i]) {rec->info=D_GLOBAL;break;}
+  }
+  rec->score=0;
+}
+
+/* An empty slot (no actor, no object), as the parser leaves one */
+static void menu_end_rec(parse_rec *rec)
+{
+  tmpobj(rec);
+  rec->info=D_END;
+  rec->score=0;
+}
+
+char *menu_cmd(void)
 {
   int i,j;
   int choice;
   char *curr_cmd, *tmp1, *tmp2;  /* String of current command */
+  char *typed;  /* A command typed in place of a choice */
   int objcnt; /* Number of objects taken by the current verb */
   int verbword; /* Verb word */
   parse_rec actrec;
@@ -1549,13 +1581,16 @@ void menu_cmd(void)
   menuentry *nounmenu;
   int *nounval;  /* Object id's for the menu entries */
   int nm_size, nm_width; /* Size and width of noun menu */
+  char echo[4*MENU_WIDTH];  /* The command the choices add up to */
+  size_t n;
 
 
   nounval=NULL;
   nounmenu=NULL;
   /* Get verb+prep */
-  choice=agt_menu("",vm_size,vm_width,verbmenu);
-  if (choice==-1 || doing_restore) return; 
+  choice=agt_menu("",vm_size,vm_width,verbmenu,&typed);
+  if (choice==MENU_TYPED) return typed;
+  if (choice==-1 || doing_restore) return NULL; 
 
   verbword=verbinfo[choice].verb;
   prep=verbinfo[choice].prep;
@@ -1566,9 +1601,15 @@ void menu_cmd(void)
   input[0]=verbword;input[1]=input[2]=-1;
   if (objcnt<=1 && prep!=0) input[1]=prep;
   vnum=id_verb();    
+  if (objcnt>=2 || prep==0)
+    snprintf(echo,sizeof(echo),"%s",dict[verbword]);
+  else
+    snprintf(echo,sizeof(echo),"%s %s",dict[verbword],dict[prep]);
 
   lnoun=rmalloc(sizeof(parse_rec)*2);
-  lnoun[0].obj=0;lnoun[0].num=0;lnoun[0].info=D_END;
+  menu_end_rec(&lnoun[0]);
+  menu_end_rec(&lnoun[1]);
+  menu_end_rec(&mobj);
   
   nm_size=nm_width=0;
 
@@ -1576,35 +1617,37 @@ void menu_cmd(void)
     /* Construct noun list */
     nounval=get_nouns();
     for(nm_size=0;nounval[nm_size]!=0;nm_size++);
+    if (nm_size==0) {  /* agt_menu() would return entry 0 of nothing */
+      gen_sysmsg(239,"I don't know what you are referring to.",
+		 MSG_PARSE,"");
+      rfree(nounval);rfree(lnoun);return NULL;
+    }
     nounmenu=rmalloc(nm_size*sizeof(menuentry));
     nm_width=0;
     for(i=0;i<nm_size;i++) {
       tmp1=objname(nounval[i]);
-      strncpy(nounmenu[i],tmp1,MENU_WIDTH);
-      j=strlen(tmp1);
+      snprintf(nounmenu[i],MENU_WIDTH,"%s",tmp1);
+      j=strlen(nounmenu[i]);
       if (j>nm_width) nm_width=j;
+      rfree(tmp1);
     }
-    if (nm_width>MENU_WIDTH) nm_width=MENU_WIDTH;
 
     if (objcnt>=2 || prep==0)
       curr_cmd=rstrdup(dict[verbword]);
     else 
       curr_cmd=concdup(dict[verbword],dict[prep]);
 
-    choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu);
+    choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu,&typed);
     rfree(curr_cmd);
-    if (choice==-1 || doing_restore) 
-      {rfree(nounmenu);rfree(nounval);rfree(lnoun);return;}
+    if (choice<0 || doing_restore) 
+      {rfree(nounmenu);rfree(nounval);rfree(lnoun);return typed;}
 
-    if (objcnt==1 && prep!=0) { /* VERB PREP OBJ construction */ 
-      mobj.obj=nounval[choice];
-      mobj.num=0;
-      mobj.info=D_NOUN;      
-    } else {  /* Normal VERB OBJ construction */
-      lnoun[0].obj=nounval[choice];
-      lnoun[0].num=0;
-      lnoun[0].info=D_NOUN;
-      lnoun[1].obj=0;lnoun[1].num=0;lnoun[1].info=D_END;
+    n=strlen(echo);
+    snprintf(echo+n,sizeof(echo)-n," %s",nounmenu[choice]);
+    if (objcnt==1 && prep!=0) /* VERB PREP OBJ construction */ 
+      menu_noun_rec(nounval[choice],&mobj);
+    else {  /* Normal VERB OBJ construction */
+      menu_noun_rec(nounval[choice],&lnoun[0]);
     }
   }
 
@@ -1615,21 +1658,24 @@ void menu_cmd(void)
     curr_cmd=concdup(tmp2,dict[prep]);  /* VERB NOUN PREP */
     rfree(tmp2);
 
-    choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu);
+    choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu,&typed);
     rfree(curr_cmd);
-    if (choice==-1 || doing_restore) 
-      {rfree(lnoun);rfree(nounmenu);rfree(nounval);return;}
+    if (choice<0 || doing_restore) 
+      {rfree(lnoun);rfree(nounmenu);rfree(nounval);return typed;}
 
-    mobj.obj=nounval[choice];
-    mobj.num=0;
-    mobj.info=D_NOUN;
+    menu_noun_rec(nounval[choice],&mobj);
+    n=strlen(echo);
+    snprintf(echo+n,sizeof(echo)-n," %s %s",dict[prep],nounmenu[choice]);
   } 
 
   rfree(nounmenu);rfree(nounval);
 
+  /* The original runtime echoes the chosen command after the prompt */
+  writeln(echo);
+
   if (vnum==VERB_UNDO) {
     v_undo();
-    return;
+    return NULL;
   }
   
   if (undo_state!=NULL) {
@@ -1638,10 +1684,10 @@ void menu_cmd(void)
   }
 
   /* Now to actually execute the command that has been selected. */
-  tmpobj(&actrec);
-  actrec.obj=0;
+  menu_end_rec(&actrec);
   exec(&actrec,vnum,lnoun,prep,&mobj);
   lnoun=NULL;  /* exec() is responsible for freeing lnoun */
+  return NULL;
 }
 
 

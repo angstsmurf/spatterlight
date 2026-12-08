@@ -91,7 +91,6 @@ void add_time(int dt);
 /* --------------------------------------------------------------------	*/
 /* Defined in OBJECT.C 							*/
 /* --------------------------------------------------------------------	*/
-parse_rec *make_parserec(int obj,parse_rec *rec);
 parse_rec *copy_parserec(parse_rec *rec);
 void free_all_parserec(void); /* Freeds doj_rec, iobj_rec, and actor_rec */
 

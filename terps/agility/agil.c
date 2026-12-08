@@ -248,22 +248,23 @@ void print_instructions(fc_type fc)
 static void build_verbmenu(void)
 {
   int i, n;
-  char *p,*d;
+  char *p;
   
   verbmenu=rmalloc(vm_size*sizeof(menuentry));
   vm_width=0;
   for(i=0;i<vm_size;i++) {
-    p=verbmenu[i]; d=dict[verbinfo[i].verb];
-    n=0;
-    for(;n<MENU_WIDTH && *d!=0;p++,d++,n++) *p=*d;
-    if (verbinfo[i].prep!=0 && n+1<MENU_WIDTH) {
-      *p++=' ';    
-      d=dict[verbinfo[i].prep];
-      *p++=toupper(*d++);
-      for(;n<MENU_WIDTH && *d!=0;p++,d++,n++) *p=*d;    
-    } 
-    verbmenu[i][0]=toupper(verbmenu[i][0]);
-    *p=0;
+    p=verbmenu[i];
+    if (verbinfo[i].prep!=0)  /* "Put In" */
+      snprintf(p,MENU_WIDTH,"%s %s",dict[verbinfo[i].verb],
+	       dict[verbinfo[i].prep]);
+    else
+      snprintf(p,MENU_WIDTH,"%s",dict[verbinfo[i].verb]);
+    p[0]=toupper(p[0]);
+    if (verbinfo[i].prep!=0) {
+      p=strchr(p,' ');
+      if (p!=NULL) p[1]=toupper(p[1]);
+    }
+    n=strlen(verbmenu[i]);
     if (n>vm_width) vm_width=n;
   }
 }
@@ -614,9 +615,12 @@ static void mainloop(void)
 	writeln(memstr);}
       rm_size=0;  /* Reset it to zero */
       rm_freesize=get_rm_freesize();
-      if (!menu_mode) {
-	prompt_out(1);
+      prompt_out(1);  /* In menu mode the menu follows the prompt */
+      if (menu_mode) 
+	s=menu_cmd();  /* NULL unless a command was typed at the menu */
+      else
 	s=agt_readline(0);
+      if (s!=NULL) {
 	if (dutch_agt && !doing_restore) dutch_split_verbs(s);
 	if (!doing_restore && print_order_form(s)) {
 	  rfree(s);
@@ -626,8 +630,6 @@ static void mainloop(void)
 	rfree(s);
 	if (!doing_restore) parse_loop();
       } 
-      else 
-	menu_cmd();
       if (doing_restore) {
 	if (doing_restore==1) loadgame();
 	else if (doing_restore==2) restart_game();

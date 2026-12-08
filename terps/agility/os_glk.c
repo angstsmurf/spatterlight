@@ -73,40 +73,6 @@ int gagt_replacement_enabled = TRUE,
 /*---------------------------------------------------------------------*/
 
 /*
- * gagt_workround_menus()
- *
- * Somewhere in AGiliTy's menu handling stuff is a condition that sets up
- * an eventual NULL dereference in rstrncpy(), called from num_name_func().
- * For some reason, perhaps memory overruns, perhaps something else, it
- * happens after a few turns have been made through agt_menu().  Replacing
- * agt_menu() won't avoid it.
- *
- * However, the menu stuff isn't too useful, or attractive, in a game, so one
- * solution is to simply disable it.  While not possible to do this directly,
- * there is a sneaky way, using our carnal knowledge of core AGiliTy.  In
- * runverb.c, there is code to prevent menu mode from being turned on where
- * verbmenu is NULL.  Verbmenu is set up in agil.c on loading the game, but,
- * crucially, is set up before agil.c calls start_interface().  So... here
- * we can free it, set it to NULL, set menu_mode to 0 (it probably is already)
- * and AGiliTy behaves as if the game prevents menu mode.
- *
- * Still needed (checked 2026-12-08 under ASan with a game that has a .VOC
- * file): menu_cmd() in parser.c hands exec() parse records whose noun and
- * adj fields are never set, and num_name_func() indexes dict[] with them;
- * with that fixed, a noun menu entry for a global or flag noun reaches
- * genvisible() as D_NOUN with a negative number and stops in fatal().
- */
-static void
-gagt_workround_menus (void)
-{
-  free (verbmenu);
-  verbmenu = NULL;
-
-  menu_mode = 0;
-}
-
-
-/*
  * gagt_workround_fileexist()
  *
  * This function verifies that the game file can be opened, in effect second-
@@ -173,8 +139,6 @@ start_interface (fc_type fc)
     default:
       break;
     }
-
-  gagt_workround_menus ();
 
   gagt_debug ("start_interface", "fc=%p", fc);
 }

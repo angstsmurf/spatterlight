@@ -577,13 +577,20 @@ void textbox(char *(txt[]),int len,unsigned long flags)
 
 #ifndef REPLACE_MENU
 
-int agt_menu(char *header,int size,int width,menuentry *menu)
-/* This is _very_ minimal as it stands */
+int agt_menu(char *header,int size,int width,menuentry *menu,char **typed)
+/* This is _very_ minimal as it stands.  Returns the entry chosen, -1 if
+   nothing was, or MENU_TYPED with *typed set to the (malloc'd) line when
+   the player types something that isn't a number: a game that starts in
+   menu mode may have no Menu entry to leave it by, and a typed command
+   is the way out. */
 {
   int i,j;
   char sbuff[10];
   int numcol, colheight;
+  char *s, *p, *err;
+  long n;
 
+  *typed=NULL;
   if (size==0) return 0;
 
   width=width+5;
@@ -604,10 +611,22 @@ int agt_menu(char *header,int size,int width,menuentry *menu)
   }
   do {
     writestr("Choice:");
-    i=read_number()-1;
-    if (i<0 || i>=size) 
+    s=agt_readline(1);
+    for(p=s;isspace(*p);p++);
+    if (*p==0) n=0;
+    else {
+      n=strtol(p,&err,10);
+      while(isspace(*err)) err++;
+      if (err==p || *err!=0) {  /* Not a number: a command */
+	*typed=s;
+	return MENU_TYPED;
+      }
+    }
+    rfree(s);
+    i=(n>=1 && n<=size) ? (int)(n-1) : -1;
+    if (i<0) 
       writeln("Please choose an option from the menu.");
-  } while (!quitflag && (i<0 || i>=size));
+  } while (!quitflag && !doing_restore && i<0);
   return i;
 }
 
