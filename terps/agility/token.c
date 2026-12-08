@@ -337,9 +337,9 @@ static int exec_cond(int op, int arg1, int arg2)
       contloop(i,1000)
 	if (tnoun(i) && noun[i-first_noun].points>=arg1) return 1;	
       return 0;
-    case 19:cret(totwt==arg1);
-    case 20:cret(totwt>arg1);
-    case 21:cret(totwt<arg1);
+    case 19:cret(load_weight()==arg1);
+    case 20:cret(load_weight()>arg1);
+    case 21:cret(load_weight()<arg1);
     case 22: case 23: case 24: case 25: case 26: case 27: case 28:
       return obj_cond(op-22,arg1,arg2);
     case 29:cret(open_loc(arg1)==open_loc(arg2)); /* Together */

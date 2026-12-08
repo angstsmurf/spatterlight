@@ -316,6 +316,17 @@ static long contweight(integer obj)
   return net;
 }
 
+/* The weight the LoadWeight conditions test.  AGT 1.7's Load_Weight
+   (spctools.pa4) sums the nouns whose chain of locations ends at the
+   player: things inside carried containers count, but worn things (and
+   anything inside them) don't. */
+long load_weight(void)
+{
+  if (aver<AGTME10 && (aver<AGT18 || aver>AGT18MAX))
+    return contweight(1);
+  return totwt;
+}
+
 rbool is_within(integer obj1, integer obj2, rbool stop_if_closed)
      /* True if obj1 is contained in obj2 */     
 {

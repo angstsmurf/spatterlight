@@ -5532,22 +5532,12 @@ You drop the jar.
 [ Wharf                                             Score: 1290  Moves: 1730 ]
 You put on the hat.
 
-> open can
-[ Wharf                                             Score: 1290  Moves: 1731 ]
-You have opened the can.
-Inside, you see the following:
-   club soda
-
-> close can
-[ Wharf                                             Score: 1290  Moves: 1732 ]
-You have closed the can.
-
 > put tub on your raft
-[ Wharf                                             Score: 1290  Moves: 1733 ]
+[ Wharf                                             Score: 1290  Moves: 1731 ]
 You place the tub on the raft.
 
 > wait for lunch
-[ Wharf                                             Score: 1290  Moves: 1734 ]
+[ Wharf                                             Score: 1290  Moves: 1732 ]
 BONNNGGGG !  BONNNGGGG !  That must be the lunch gong...
 
 > enter your raft
@@ -5555,7 +5545,7 @@ The rest of the team piles on the raft before you.  As you step onto the raft, i
 
 [Press any key...]
 
-[ On Your Raft                                      Score: 1290  Moves: 1735 ]
+[ On Your Raft                                      Score: 1290  Moves: 1733 ]
 .... but then it stabilizes, with the platform just far enough above the water to clear the slight waves in the cove.
 
 You are standing on your raft, ready for the start of the raft race.  Looking
@@ -5584,7 +5574,7 @@ Biff fires the starters pistol and you're off..........
 [Press any key...]
 n
 
-[ On Your Raft in the gulf                          Score: 1290  Moves: 1736 ]
+[ On Your Raft in the gulf                          Score: 1290  Moves: 1734 ]
 At the sound of the starting gun, you head e, and immediatley jump into the lead, as the breeze catches the raft's sail !!
 
 The Red Raft is right behind you, followed closely by the Yellow Raft.
@@ -5594,7 +5584,7 @@ to the northeast.
    There is a little pink burro here, wearing a serape.
 
 > ne
-[ On Your Raft in the gulf                          Score: 1290  Moves: 1737 ]
+[ On Your Raft in the gulf                          Score: 1290  Moves: 1735 ]
 You head the raft to the ne .....
 
 The Red Raft is right behind you, followed closely by the Yellow Raft.
@@ -5604,7 +5594,7 @@ buoy to the north.
    There is a little pink burro here, wearing a serape.
 
 > n
-[ On Your Raft in the gulf                          Score: 1290  Moves: 1738 ]
+[ On Your Raft in the gulf                          Score: 1290  Moves: 1736 ]
 You head the raft to the n .....
 As you round the buoy into the bay, the Venture Capitalists pass you !!
 They have unveiled their secret means of propulsion -
@@ -5618,7 +5608,7 @@ to the northwest.
    There is a little pink burro here, wearing a serape.
 
 > nw
-[ On Your Raft in the gulf                          Score: 1290  Moves: 1739 ]
+[ On Your Raft in the gulf                          Score: 1290  Moves: 1737 ]
 You head the raft to the nw .....
 The Venture Capitalists take a big lead ....  Buffy is pushing the ATM buttons madly and you can hear the POPs as the ATM shoots the beads sternwards ... The Yellow Yuppies seem to be losing ground.  They keep slowing down to pick up the beads left behind by the VC....
 
@@ -5627,7 +5617,7 @@ buoy to the west.
    There is a little pink burro here, wearing a serape.
 
 > w
-[ On Your Raft in the gulf                          Score: 1290  Moves: 1740 ]
+[ On Your Raft in the gulf                          Score: 1290  Moves: 1738 ]
 You head the raft to the w .....
 The VC drop back a little, it seems that Buffy has forgotten her PIN number and the ATM is refusing to shoot out any more beads.... The Yellow Yuppies overtake the VC, but as they turn to pass the buoy, a stray breeze pulls rips the fax paper out of Kelley's hands and blows it back towards the VC raft ....
 
@@ -5636,7 +5626,7 @@ to the southwest.
    There is a little pink burro here, wearing a serape.
 
 > sw
-[ On Your Raft in the gulf                          Score: 1290  Moves: 1741 ]
+[ On Your Raft in the gulf                          Score: 1290  Moves: 1739 ]
 You head the raft to the sw .....
 Geoff grabs the end of the YY fax and starts to read .......  The rest of the VC gather around, and the raft slows .... Kelley and the YY, noticing the Venture Capitalist interest, also start reading the fax messages .....
 
@@ -5645,7 +5635,7 @@ buoy to the south.
    There is a little pink burro here, wearing a serape.
 
 > s
-[ On Your Raft in the gulf                          Score: 1295  Moves: 1742 ]
+[ On Your Raft in the gulf                          Score: 1295  Moves: 1740 ]
 Both of the other rafts have stopped dead in the water.  As you sail by, you can hear them reading aloud and making frantic calls on the cellular phones -
 
       - IBM .... down 1/8, ATT ... down 2 1/4, GM .... Oh my Gawd !!!
@@ -5658,7 +5648,7 @@ buoy to the southeast.  You are very close to the headland, north of the Club
    There is a little pink burro here, wearing a serape.
 
 > jump off raft
-[ At the edge of the bayou                          Score: 1300  Moves: 1743 ]
+[ At the edge of the bayou                          Score: 1300  Moves: 1741 ]
 Don't you think you better get going ?? This is a race, you know.... As you pass close to the headland, you jump off the raft, waving a fond farewell to your friends and promising to write (yeh, just like you wrote to Aunt Edna....)  You land safely on the headland, as the raft continues on.... Seeing the tub of chow (with you) on the headland, the little burro jumps overboard and swims to shore....
 
 You are standing at the edge a bayou leading through the mangrove swamp.  The
@@ -5670,11 +5660,11 @@ The bayou winds away towards the east.
    There is a little pink burro here, wearing a serape.
 
 > mount burro
-[ At the edge of the bayou                          Score: 1300  Moves: 1744 ]
+[ At the edge of the bayou                          Score: 1300  Moves: 1742 ]
 You mount the pink burro.
 
 > e
-[ Down on the bayou                                 Score: 1300  Moves: 1745 ]
+[ Down on the bayou                                 Score: 1300  Moves: 1743 ]
 You are riding the burro through the swamp.
 
 You follow the bayou deeper into the mangrove swamp.  The water is murky, and
@@ -5684,7 +5674,7 @@ to either side of the narrowing inlet.  The bayou winds away towards the east.
    There is a little pink burro here, wearing a serape.
 
 > e
-[ On your Burro on the bayou                        Score: 1300  Moves: 1746 ]
+[ On your Burro on the bayou                        Score: 1300  Moves: 1744 ]
 You are riding the burro through the swamp.
 As the burro walks through the muck, cute, fluffy little leeches crawl out of
 the slime and start to attach themselves to the burro's legs, but the
@@ -5697,7 +5687,7 @@ arms.  The bayou loops away to the north.
    There is a little pink burro here, wearing a serape.
 
 > n
-[ In the heart of the swamp                         Score: 1300  Moves: 1747 ]
+[ In the heart of the swamp                         Score: 1300  Moves: 1745 ]
 You are riding the burro through the swamp. These bugs are getting really annoying .... You're really glad you put on the Espantamoscas !!  At least it keeps them from biting you and you have a feeling that if you were bitten by one of these bugs something VERY unpleasant might happen.....
 
 The mangrove roots close in, leaving only a narrow rivulet of scummy water.
@@ -5708,7 +5698,7 @@ the northeast.
    There is a little pink burro here, wearing a serape.
 
 > ne
-[ Up to your Burro in Alligators                    Score: 1300  Moves: 1748 ]
+[ Up to your Burro in Alligators                    Score: 1300  Moves: 1746 ]
 You are riding the burro through the swamp.
 
 As you come around the corner, you find the way north blocked by at least a
@@ -5719,7 +5709,7 @@ snake glides noiselessly through the reeds, looking for food.
    There is a little pink burro here, wearing a serape.
 
 > tell joke
-[ Up to your Burro in Alligators                    Score: 1300  Moves: 1749 ]
+[ Up to your Burro in Alligators                    Score: 1300  Moves: 1747 ]
 You quickly hide behind a convenient mangrove and start your stand-up routine-
 
     - A funny thing happened to me on the way to the swamp, tonight....
@@ -5729,7 +5719,7 @@ I was driving down here on the freeway and I got behind an alligator driving a p
 The water snake stops it's search for food to listen to you. The alligators begin to wake up ....
 
 > tell joke
-[ Up to your Burro in Alligators                    Score: 1300  Moves: 1750 ]
+[ Up to your Burro in Alligators                    Score: 1300  Moves: 1748 ]
 You try again -
 
     - Speaking of alligators ...  You know why alligators quit playing
@@ -5740,7 +5730,7 @@ You try again -
 The water snake laughs, and the alligators look around suspiciously, wondering if they've been insulted
 
 > tell joke
-[ On the banks of the pond                          Score: 1305  Moves: 1751 ]
+[ On the banks of the pond                          Score: 1305  Moves: 1749 ]
 You try again -
 
     - OK, we're on a roll with this alligator thing ...
@@ -5761,20 +5751,20 @@ and swamp grass.  The path continues to the east.
    There is a little pink burro here, wearing a serape.
 
 > e
-[ On the banks of the pond                          Score: 1305  Moves: 1752 ]
+[ On the banks of the pond                          Score: 1305  Moves: 1750 ]
 You are walking around the edge of a large stagnant pond, choked with reeds
 and swamp grass.  The path continues to the north.
    There is a little pink burro here, wearing a serape.
 
 > n
-[ On the banks of the pond                          Score: 1305  Moves: 1753 ]
+[ On the banks of the pond                          Score: 1305  Moves: 1751 ]
 You are walking around the edge of a large stagnant pond, choked with reeds
 and swamp grass.  The path veers off to the east.  Looking down the path, it
 seems to widen out into a more open area.
    There is a little pink burro here, wearing a serape.
 
 > e
-[ At the other edge of the Swamp                    Score: 1305  Moves: 1754 ]
+[ At the other edge of the Swamp                    Score: 1305  Moves: 1752 ]
 You are standing on the inland edge of the mangrove swamp.  The air is hot and
 heavy with the odor of rotting vegetation and mildew.  Oily water forms pools
 here and there among the muck.  Swamp gas bubbles up though the water, emitting
@@ -5784,35 +5774,35 @@ into the swamp, you can glimpse a pond towards the west.
    There is a little pink burro here, wearing a serape.
 
 > e
-[ Road                                              Score: 1305  Moves: 1755 ]
+[ Road                                              Score: 1305  Moves: 1753 ]
 You are on the road leading inland from Club Merde.  There are curious holes
 scattered along the road to the south.
  There is a big sign by the side of the road.
    There is a little pink burro here, wearing a serape.
 
 > n
-[ Road                                              Score: 1305  Moves: 1756 ]
+[ Road                                              Score: 1305  Moves: 1754 ]
 You are on the road leading inland from Club Merde.  The Club lies behind you
 to the south.  To the east, the road leads across a dusty plain and up into
 the foothills of the Sierra Madre.
    There is a little pink burro here, wearing a serape.
 
 > e
-[ Crossroad                                         Score: 1305  Moves: 1757 ]
+[ Crossroad                                         Score: 1305  Moves: 1755 ]
 You are in the middle of the dusty plain, at a crossroad. The road you are on
 continues to the east towards the mountains.  Another larger road crosses it,
 leading north to Guaymas and south to Mazatlan.
    There is a little pink burro here, wearing a serape.
 
 > s
-[ Road To Mazatlan                                  Score: 1305  Moves: 1758 ]
+[ Road To Mazatlan                                  Score: 1305  Moves: 1756 ]
 You are on the road to Mazatlan, just south of the crossroads.  There is a
 roadside stand here on the east side of the road.  The road continues south
 as far as the eye can see.  It's a very long road.
    There is a little pink burro here, wearing a serape.
 
 > e
-[ Boot Stand                                        Score: 1305  Moves: 1759 ]
+[ Boot Stand                                        Score: 1305  Moves: 1757 ]
 You are standing in front of a road side boot stand.  The stand is run by
 a local peasant.  He obliviously is doing a brisk business, because he only
 has one pair of boots left.  Amazingly enough, they are just you size !
@@ -5823,13 +5813,13 @@ has one pair of boots left.  Amazingly enough, they are just you size !
    There is a tourist here, looking at the boots.
 
 > ask peasant about boots
-[ Boot Stand                                        Score: 1305  Moves: 1760 ]
+[ Boot Stand                                        Score: 1305  Moves: 1758 ]
 The peasant asks you -
 
       - What will you trade me for these boots ?
 
 > trade burro
-[ Boot Stand                                        Score: 1310  Moves: 1761 ]
+[ Boot Stand                                        Score: 1310  Moves: 1759 ]
 You offer the peasant your burro for the boots.  The tourist looks in the trunk of his car, but he hasn't got any burros !!!
 
 The peasant agrees to trade the burro for the boots, provided that you throw in the tub and burro chow, too.  He gives you the boots and takes the burro.
@@ -5837,30 +5827,30 @@ The peasant agrees to trade the burro for the boots, provided that you throw in 
 The tourist seems totally disgusted at losing those boots.   All of a sudden, he says - INVOICES and disappears in a puff of smoke.  After a few seconds, the car disappears, too !  The peasant, oblivious to the weird ways of the white man leads his new pink burro down the road towards Mazatlan.
 
 > wear boots
-[ Boot Stand                                        Score: 1310  Moves: 1762 ]
+[ Boot Stand                                        Score: 1310  Moves: 1760 ]
 You put on the boots.
 
 > w
-[ Road To Mazatlan                                  Score: 1310  Moves: 1763 ]
+[ Road To Mazatlan                                  Score: 1310  Moves: 1761 ]
 You are on the road to Mazatlan, just south of the crossroads.  There is a roadside stand here on the east side of the road.  The road continues south as far as the eye can see.  It's a very long road.
 
 > n
-[ Crossroad                                         Score: 1310  Moves: 1764 ]
+[ Crossroad                                         Score: 1310  Moves: 1762 ]
 You are in the middle of the dusty plain, at a crossroad. The road you are on continues to the east towards the mountains.  Another larger road crosses it, leading north to Guaymas and south to Mazatlan.
 
 > n
-[ Road To Guaymas                                   Score: 1310  Moves: 1765 ]
+[ Road To Guaymas                                   Score: 1310  Moves: 1763 ]
 You are on the road to Guaymas, just north of the crossroads.  There is a cantina here on the west side of the road.  The road continues north as far as the eye can see.  It's a very long road.
 
 > w
-[ Rosa's Cantina                                    Score: 1310  Moves: 1765 ]
+[ Rosa's Cantina                                    Score: 1310  Moves: 1763 ]
 You walk into Rosa's Cantina.  The place is hot and dark.  Stale tobacco smoke hangs in the air.  The floor is covered with sawdust and there is a battered bar at the end of the room.  There are no stools at the bar, but it is crowded with rough looking types resting their feet on the brass rail.  The bartender looks just as rough.  He has a biker tattoo showing through his sleeveless T-Shirt.  Mariachi music from the old juke box in the corner punctuates the buzz of conversation.  As soon as the customers see you, they all stop talking and stare at you. You walk up to the bar.  The customers watch your every step.  The bartender stares at you for a while, then spits pointedly in the spittoon on the floor.
 
          - What you want, Gringo ?
 
 [Press any key...]
 
-[ Rosa's Cantina                                    Score: 1310  Moves: 1766 ]
+[ Rosa's Cantina                                    Score: 1310  Moves: 1764 ]
 You are in Rosa's Cantina.  The place is hot and dark.  Stale tobacco smoke hangs in the air.  The floor is covered with sawdust and there is a battered bar at the end of the room.  There are no stools at the bar, but it is crowded with rough looking types resting their feet on the brass rail.  The bartender looks just as rough.  He has a biker tattoo showing through his sleeveless T-Shirt.  Mariachi music whines from the old juke box in the corner.  The customers are staring at you, as if they are waiting for something.
 
 > spit
@@ -5869,7 +5859,7 @@ Summoning up a great gooey wad of saliva - you spit.  You hit the spittoon dead 
       - Try a Rosa Special, Amigo, on the house ??
 
 Yes or no?  y
-[ Rosa's Cantina                                    Score: 1315  Moves: 1767 ]
+[ Rosa's Cantina                                    Score: 1315  Moves: 1765 ]
 The bartender brings you a dirty glass full of a doubtful liquid.
 
 You take a sip.  It tastes, well, how shall we put this ..... different .... but you drink it down anyway.
@@ -5881,11 +5871,11 @@ As soon as the burp escapes your lips, the rest of the customers nod acceptingly
 
 [Press any key...]
 
-[ Rosa's Cantina                                    Score: 1320  Moves: 1768 ]
+[ Rosa's Cantina                                    Score: 1320  Moves: 1766 ]
 You are in Rosa's Cantina.  The place is hot and dark.  Stale tobacco smoke hangs in the air.  The floor is covered with sawdust and there is a battered bar at the end of the room.  There are no stools at the bar, but it is crowded with rough looking types resting their feet on the brass rail.  The bartender looks just as rough.  He has a biker tattoo showing through his sleeveless T-Shirt.  Mariachi music from the old juke box in the corner punctuates the buzz of conversation.
 
 > talk to customers
-[ Rosa's Cantina                                    Score: 1320  Moves: 1769 ]
+[ Rosa's Cantina                                    Score: 1320  Moves: 1767 ]
 The customers are discussing the best way to get across the border into the US.
 
       - Amigo, if you are heading for the border, the best way is to go over
@@ -5898,7 +5888,7 @@ Another one of the customers interrupts -
         rob them !!
 
 > ask customers about bandits
-[ Rosa's Cantina                                    Score: 1320  Moves: 1770 ]
+[ Rosa's Cantina                                    Score: 1320  Moves: 1768 ]
 Since you have proved that you are one of them, by spitting, drinking rotgut and burping, the regulars at the bar are willing to talk to you.
 
       - Amigo, the way you look, the banditos will know you are a gringo right
@@ -5907,7 +5897,7 @@ Since you have proved that you are one of them, by spitting, drinking rotgut and
 He holds out a pair of brown contact lens.
 
 > trade permit
-[ Rosa's Cantina                                    Score: 1325  Moves: 1771 ]
+[ Rosa's Cantina                                    Score: 1325  Moves: 1769 ]
 He looks at the permit and nods ...
 
         - Hey, with this I can get back to LA.  Gracias, Amigo !!
@@ -5915,27 +5905,27 @@ He looks at the permit and nods ...
 He hands you the contact lens
 
 > wear lens
-[ Rosa's Cantina                                    Score: 1325  Moves: 1772 ]
+[ Rosa's Cantina                                    Score: 1325  Moves: 1770 ]
 You put on the lens.
 
 > e
-[ Road To Guaymas                                   Score: 1325  Moves: 1773 ]
+[ Road To Guaymas                                   Score: 1325  Moves: 1771 ]
 You are on the road to Guaymas, just north of the crossroads.  There is a cantina here on the west side of the road.  The road continues north as far as the eye can see.  It's a very long road.
 
 > s
-[ Crossroad                                         Score: 1325  Moves: 1774 ]
+[ Crossroad                                         Score: 1325  Moves: 1772 ]
 You are in the middle of the dusty plain, at a crossroad. The road you are on continues to the east towards the mountains.  Another larger road crosses it, leading north to Guaymas and south to Mazatlan.
 
 > e
-[ Across the Dusty Plain                            Score: 1325  Moves: 1775 ]
+[ Across the Dusty Plain                            Score: 1325  Moves: 1773 ]
 After a long walk across the dusty plain, you finally arrive at the foothills. The Sierra Madre rise stark and barren above you.  A rockfall has blocked the road across the mountains, but there is a footpath leading off to the northeast A long road leads back across the plain to the west.
 
 > ne
-[ Climbing towards the Pass                         Score: 1325  Moves: 1776 ]
+[ Climbing towards the Pass                         Score: 1325  Moves: 1774 ]
 The path curves towards a narrow pass over the mountain. As you turn back towards the west, you get a spectacular view of the sunset.  The path continues eastward, and up, past some large red boulders.
 
 > e
-[ Ambush Pass                                       Score: 1325  Moves: 1777 ]
+[ Ambush Pass                                       Score: 1325  Moves: 1775 ]
 You climb the pass, skirting the boulders.  Just after you pass them, you hear an ominous voice behinds you ....
 
       - ALTO, AMIGO !!!  THIS IS A STEECK-UP !!!
@@ -5943,7 +5933,7 @@ You climb the pass, skirting the boulders.  Just after you pass them, you hear a
 You turn around to see a scruffy bunch of banditos .... with guns ....
 
 > put hands up
-[ Ambush Pass                                       Score: 1325  Moves: 1778 ]
+[ Ambush Pass                                       Score: 1325  Moves: 1776 ]
 The leader sidles up to you -
 
        - Hey, Compadre ..  You got anything for us, eh ?  Any money ???
@@ -5958,7 +5948,7 @@ boulders.
    There is a gang of heavily armed banditos here.
 
 > give badge to banditos
-[ Ambush Pass                                       Score: 1326  Moves: 1779 ]
+[ Ambush Pass                                       Score: 1326  Moves: 1777 ]
      Badges ?? BADGES ???  We don't need no stinkin' badges  !!!
         Hey, - 'e thinks we're Federales  - Hahahaha
 
@@ -5967,7 +5957,7 @@ boulders.
 The Banditos looks at the badge and gives it back to you.
 
 > give sneakers to banditos
-[ East of the Pass                                  Score: 1331  Moves: 1779 ]
+[ East of the Pass                                  Score: 1331  Moves: 1777 ]
    - Hey, man, check out these shoes !!!  They're pretty cool !
 
 We got shoes like this, we're gonna get some real respect back in LA. Wait till Carmen sees these babies.  An' she thinks that outfit she scored from Egregio's was hot ....
@@ -5976,47 +5966,47 @@ While the gang gather's around to admire Pancho's new shoes, you sneak away over
 
 [Press any key...]
 
-[ East of the Pass                                  Score: 1331  Moves: 1780 ]
+[ East of the Pass                                  Score: 1331  Moves: 1778 ]
 The sun sinks behind the mountains, and the sky darkens.
 
 You on a path just east of the pass over the mountain.  The ground is very rough and covered with small sharp stones.  A path twists down the side of the mountain leading eastward towards a tumbled landscape of canyons.
 
 > e
-[ On a twisty Path                                  Score: 1331  Moves: 1781 ]
+[ On a twisty Path                                  Score: 1331  Moves: 1779 ]
 You on a path just east of the pass over the mountain.  The ground is very rough and covered with small sharp stones.  A path twists down the side of the mountain leading eastward.
 
 > e
-[ Barranca del Cobre                                Score: 1331  Moves: 1782 ]
+[ Barranca del Cobre                                Score: 1331  Moves: 1780 ]
 You are on the edge of the Barranca del Cobre (Copper Canyon), believed to be deeper than the Grand Canyon.  It was carved by the course of the Urique River, which glints far below the canyon walls.  The path continues north, hugging the canyon edge.  There is a ledge just below you.  You could get down to it, if you are careful.
 
 > d
-[ In the canyon                                     Score: 1331  Moves: 1783 ]
+[ In the canyon                                     Score: 1331  Moves: 1781 ]
 You are on a ledge just below the lip of the Barranca del Cobre.  As soon as you are below the canyon wall, the sun is blocked by the rocks and the high peaks to the west.  There is an entrance to a cave to the west, and you can climb up, back out of the canyon.  The Urique river glints far below you on the canyon floor.
 
 > w
-[ In a Cave                                         Score: 1331  Moves: 1784 ]
+[ In a Cave                                         Score: 1331  Moves: 1782 ]
 You are in a cozy little cave just below the canyon wall.  It is very private here and very quiet.  Just enough light comes in from the entrance so that you can see what you are doing.  Actually, now that you look around, this looks like it might be the entrance to one of the old copper mines that are found all over the area.  A rusty track leads further down into the mine.
 
 > open can
-[ In a Cave                                         Score: 1331  Moves: 1785 ]
+[ In a Cave                                         Score: 1331  Moves: 1783 ]
 You have opened the can.
 Inside, you see the following:
    club soda
 
 > remove cream with soda
-[ In a Cave                                         Score: 1336  Moves: 1786 ]
+[ In a Cave                                         Score: 1336  Moves: 1784 ]
 You splash nice fizzy club soda all over the cream.  The cream seems to melt away, and before you know it, you are back to your normal skin tone.
 
 > d
-[ Down the Mine                                     Score: 1336  Moves: 1787 ]
+[ Down the Mine                                     Score: 1336  Moves: 1785 ]
 You follow the tracks further into the mine.  There is an old ore car here, and a few rusty picks and shovels.  In the dim light, you can just make out the tracks leading further into the mine.  A whistling noise seems to come from the depths .....
 
 > d
-[ Further Down the Mine                             Score: 1336  Moves: 1788 ]
+[ Further Down the Mine                             Score: 1336  Moves: 1786 ]
 You follow the tracks further into the mine.  The whistling is louder here and, while the light from the mine entrance is almost gone, a glow seems to emanate from the tunnel ahead of you.
 
 > d
-[ In a Cavern                                       Score: 1336  Moves: 1789 ]
+[ In a Cavern                                       Score: 1336  Moves: 1787 ]
 You enter a large cavern which opens out from the tunnel behind you.  Some lanterns hanging on the walls give out a feeble light, by which you can just make out that the cavern is inhabited !  There are a bunch of very short, old people here, working with picks and shovels and whistling !!
 
             - Whistle while you work.... Da-da-dum-da-da-da-da
@@ -6051,84 +6041,84 @@ The head linesman blows his whistle and the ball is snapped.
 
 [Press any key...]
 
-[ In a Cave                                         Score: 1341  Moves: 1790 ]
+[ In a Cave                                         Score: 1341  Moves: 1788 ]
 You are in a cozy little cave just below the canyon wall.  It is very private here and very quiet.  Just enough light comes in from the entrance so that you can see what you are doing.  Actually, now that you look around, this looks like it might be the entrance to one of the old copper mines that are found all over the area.  A rusty track leads further down into the mine.
 
 > z
 [z -> wait]
-[ In a Cave                                         Score: 1341  Moves: 1791 ]
+[ In a Cave                                         Score: 1341  Moves: 1789 ]
 The last light finally fades from the sky and leaves you in the dark
 
 You are in a cozy little cave just below the canyon wall.  It is very private here and also very quiet.  The sun has set, so it's also very dark in here. You decide to lie down and sleep until the sun comes up.
 
 > z
 [z -> wait]
-[ In a Cave                                         Score: 1341  Moves: 1792 ]
+[ In a Cave                                         Score: 1341  Moves: 1790 ]
 You are in a cozy little cave just below the canyon wall.  It is very private here and very quiet.  Just enough light comes in from the entrance so that you can see what you are doing.  Actually, now that you look around, this looks like it might be the entrance to one of the old copper mines that are found all over the area.  A rusty track leads further down into the mine.
 
 > remove contacts
-[ In a Cave                                         Score: 1341  Moves: 1793 ]
+[ In a Cave                                         Score: 1341  Moves: 1791 ]
 You take off the contacts.
 
 > e
-[ In the canyon                                     Score: 1341  Moves: 1794 ]
+[ In the canyon                                     Score: 1341  Moves: 1792 ]
 You are on a ledge just below the lip of the Barranca del Cobre.  As soon as you are below the canyon wall, the sun is blocked by the rocks and the high peaks to the west.  There is an entrance to a cave to the west, and you can climb up, back out of the canyon.  The Urique river glints far below you on the canyon floor.
 
 > u
-[ Barranca del Cobre                                Score: 1341  Moves: 1795 ]
+[ Barranca del Cobre                                Score: 1341  Moves: 1793 ]
 You are on the edge of the Barranca del Cobre (Copper Canyon), believed to be deeper than the Grand Canyon.  It was carved by the course of the Urique River, which glints far below the canyon walls.  The path continues north, hugging the canyon edge.  There is a ledge just below you.  You could get down to it, if you are careful.
 
 > read handbook
-[ Barranca del Cobre                                Score: 1341  Moves: 1796 ]
+[ Barranca del Cobre                                Score: 1341  Moves: 1794 ]
 As you open the handbook, something falls out of it and flutters to the ground.
 
 > get license
-[ Barranca del Cobre                                Score: 1341  Moves: 1797 ]
+[ Barranca del Cobre                                Score: 1341  Moves: 1795 ]
 You pick up the geek license.
 
 > n
-[ On the Edge                                       Score: 1341  Moves: 1798 ]
+[ On the Edge                                       Score: 1341  Moves: 1796 ]
 You pick your way carefully along the edge of the Barranca del Cobre.  The path get narrower and narrower.....
 
 > n
-[ On the Edge                                       Score: 1341  Moves: 1799 ]
+[ On the Edge                                       Score: 1341  Moves: 1797 ]
 You pick your way carefully along the edge of the Barranca del Cobre.  The path, now hardly more than a foot across, takes a sharp turn to the west.
 
 > w
-[ On the Edge                                       Score: 1341  Moves: 1800 ]
+[ On the Edge                                       Score: 1341  Moves: 1798 ]
 As you round the corner, you see a large rock has fallen from the mountains above and blocks the path in front of you.  Just beyond the rock, you can make out a bridge of some sort which crosses the canyon.
 
 > u
-[ West of the Railway Bridge                        Score: 1341  Moves: 1801 ]
+[ West of the Railway Bridge                        Score: 1341  Moves: 1799 ]
 You have arrived at some railroad tracks.  They continue to the east across a bridge over the canyon.  To the west, they curve back through the mountains. These must be the tracks for the Chihuahua al Pacifico Railroad; the final realization of Albert Owen's dream for Topolobampo.
 
 Completed in the early 1960s, the Chihuahua al Pacifico Railway begins at Ojinaga, which faces Presidio, Tx..  It crosses the plains and the mountains of Chihuahua, and then descends westwards to Sinaloa, terminating at the Port of Topolobampo.
 
 > w
-[ Narrow Cutting                                    Score: 1341  Moves: 1802 ]
+[ Narrow Cutting                                    Score: 1341  Moves: 1800 ]
 You follow the tracks to the west. A little beyond you, they pass through a
 narrow cutting in the mountains.  The roadbed is so narrow, there is barely
 enough room for a train to get by.
    There are some railroad tracks here.
 
 > put coin on tracks
-[ Narrow Cutting                                    Score: 1341  Moves: 1803 ]
+[ Narrow Cutting                                    Score: 1341  Moves: 1801 ]
 You actually believe that old story about putting a penny on the railroad track and derailing a train ??  What a maroon !!
 
 Ok, just to humor you, go ahead.  Try it ..... You place the coin on the tracks.
 
 > e
-[ West of the Railway Bridge                        Score: 1341  Moves: 1804 ]
+[ West of the Railway Bridge                        Score: 1341  Moves: 1802 ]
 You have arrived at some railroad tracks.  They continue to the east across a bridge over the canyon.  To the west, they curve back through the mountains. These must be the tracks for the Chihuahua al Pacifico Railroad; the final realization of Albert Owen's dream for Topolobampo.
 
 Completed in the early 1960s, the Chihuahua al Pacifico Railway begins at Ojinaga, which faces Presidio, Tx..  It crosses the plains and the mountains of Chihuahua, and then descends westwards to Sinaloa, terminating at the Port of Topolobampo.
 
 > feel tracks
-[ West of the Railway Bridge                        Score: 1341  Moves: 1805 ]
+[ West of the Railway Bridge                        Score: 1341  Moves: 1803 ]
 You feel a vibration coming from the tracks.  That means that a train is coming Well, at least that's what it meant in all the old westerns you used to watch.
 
 > e
-[ West of the Railway Bridge                        Score: 1346  Moves: 1806 ]
+[ West of the Railway Bridge                        Score: 1346  Moves: 1804 ]
 Sure enough, as you peer down the tracks from a safe distance, a fast freight appears on the other side of the cutting.  Just as the engine reaches the east end of the cutting, it hits the penny on the tracks and .... YES !! It worked ! The engine derails and sticks sideways in the cutting !!
 
 OK, so you were right... the old penny-on-the-track-trick really works.
@@ -6136,32 +6126,40 @@ OK, so you were right... the old penny-on-the-track-trick really works.
 You are standing by some railroad tracks.  They continue to the east across a bridge over the canyon.  A freight train has derailed just to the the west. The engine is stuck sideways in the a narrow cutting, blocking the tracks in that direction.  The engineer and the rest of the crew of the train are milling around, trying to figure out how to get it out.
 
 > e
-[ On the Railway Bridge                             Score: 1346  Moves: 1807 ]
+[ On the Railway Bridge                             Score: 1346  Moves: 1805 ]
 You cross the railway bridge, carefully jumping from cross-tie to cross-tie. Below, you can see the river glinting at the bottom of the canyon.
 
 > e
-[ East of the Railway Bridge                        Score: 1346  Moves: 1808 ]
+[ East of the Railway Bridge                        Score: 1346  Moves: 1806 ]
 You have arrived at the east side of the railway a bridge over the canyon. There is an old handcar here, sitting on a siding.
 
 > enter handcar
-[ On the Handcar                                    Score: 1346  Moves: 1809 ]
+[ On the Handcar                                    Score: 1346  Moves: 1807 ]
 You are on an old handcar, on a siding by the Chihuahua al Pacifico RR tracks. If you push the handle of the car, it will probably go somewhere ....
 
 > push handle
-[ On the Handcar                                    Score: 1346  Moves: 1810 ]
+[ On the Handcar                                    Score: 1346  Moves: 1808 ]
 You are start pumping the handle up and down and the handcar moves off of the siding and starts rolling east on the main tracks.
 
 > push handle
-[ On the Handcar                                    Score: 1346  Moves: 1811 ]
+[ On the Handcar                                    Score: 1346  Moves: 1809 ]
 You are travelling east on the Chihuahua al Pacifico RR tracks, on an old handcar.  The tracks lead east through the rough dry terrain.  As the sun gets higher, you get hotter and thirstier
+
+> push handle
+[ On the Handcar                                    Score: 1346  Moves: 1810 ]
+You are travelling east on the Chihuahua al Pacifico RR tracks, on an old handcar.  The tracks lead east through the rough dry terrain.  As the sun gets higher, you get hotter and thirstier
+
+> drink water
+[ On the Handcar                                    Score: 1346  Moves: 1811 ]
+Ahhh ... that Yuppie water tastes good ! (You do feel a sudden yearning to do lunch and take a meeting, but otherwise..)
 
 > push handle
 [ On the Handcar                                    Score: 1346  Moves: 1812 ]
 You are travelling east on the Chihuahua al Pacifico RR tracks, on an old handcar.  The tracks lead east through the rough dry terrain.  As the sun gets higher, you get hotter and thirstier
 
-> drink water
+> push handle
 [ On the Handcar                                    Score: 1346  Moves: 1813 ]
-Ahhh ... that Yuppie water tastes good ! (You do feel a sudden yearning to do lunch and take a meeting, but otherwise..)
+You are travelling east on the Chihuahua al Pacifico RR tracks, on an old handcar.  The tracks lead east through the rough dry terrain.  As the sun gets higher, you get hotter and thirstier
 
 > push handle
 [ On the Handcar                                    Score: 1346  Moves: 1814 ]
@@ -6169,46 +6167,38 @@ You are travelling east on the Chihuahua al Pacifico RR tracks, on an old handca
 
 > push handle
 [ On the Handcar                                    Score: 1346  Moves: 1815 ]
-You are travelling east on the Chihuahua al Pacifico RR tracks, on an old handcar.  The tracks lead east through the rough dry terrain.  As the sun gets higher, you get hotter and thirstier
-
-> push handle
-[ On the Handcar                                    Score: 1346  Moves: 1816 ]
-You are travelling east on the Chihuahua al Pacifico RR tracks, on an old handcar.  The tracks lead east through the rough dry terrain.  As the sun gets higher, you get hotter and thirstier
-
-> push handle
-[ On the Handcar                                    Score: 1346  Moves: 1817 ]
 You have arrived at the outskirts of Chihuahua.  The railroad tracks branch in many directions, but there is a convenient siding to the south.
 
 > push handle
-[ On the Handcar                                    Score: 1346  Moves: 1818 ]
+[ On the Handcar                                    Score: 1346  Moves: 1816 ]
 You direct the handcar off onto the siding and roll to a stop.
 
 > exit
-[ On the Handcar                                    Score: 1346  Moves: 1819 ]
+[ On the Handcar                                    Score: 1346  Moves: 1817 ]
 You are standing by a siding on the outskirts of Chihuahua.  You can hear the sounds of traffic coming from the east. There is an old handcar here, sitting on a siding.
 
 > e
-[ On a hill                                         Score: 1346  Moves: 1820 ]
+[ On a hill                                         Score: 1346  Moves: 1818 ]
 You climb a small hill and look down on a major road to the northeast.  Cars and trucks crowd the highway.
 
 > ne
-[ By the Roadside                                   Score: 1346  Moves: 1821 ]
+[ By the Roadside                                   Score: 1346  Moves: 1819 ]
 You climb down the small hill and end up beside on a major road running north to south.  Cars and trucks crowd the highway.  There is a truck stop to the north.
 
 > n
-[ Truck Haven                                       Score: 1346  Moves: 1822 ]
+[ Truck Haven                                       Score: 1346  Moves: 1820 ]
 You arrive in the parking lot of Truck Haven, a full service truck stop.  The entrance to the truck stop in to the west.  The parking lot continues to the north.
 
 > w
-[ Truck Haven                                       Score: 1346  Moves: 1823 ]
+[ Truck Haven                                       Score: 1346  Moves: 1821 ]
 You are inside Truck Haven.  The place is packed with truckers, eating and drinking coffee.  Country Western music plays in the background.  The buzz of conversation is punctuated by the occasional crackle of CB speakers on the walls.  There is a bulletin board on the wall by the door to the parking lot.
 
 > examine board
-[ Truck Haven                                       Score: 1346  Moves: 1824 ]
+[ Truck Haven                                       Score: 1346  Moves: 1822 ]
 The bulletin board has lots of things stuck on it.  A poster catches your eye; so does an ad and a note.
 
 > read poster
-[ Truck Haven                                       Score: 1346  Moves: 1825 ]
+[ Truck Haven                                       Score: 1346  Moves: 1823 ]
 
                    ~~~~~~ FAMOUS TRUCKERS SCHOOL ~~~~~~
 
@@ -6237,14 +6227,14 @@ If you can answer these simple questions correctly, you could be accepted at The
              Truckers - The Courteous Professionals of the Road
 
 > read note
-[ Truck Haven                                       Score: 1346  Moves: 1826 ]
+[ Truck Haven                                       Score: 1346  Moves: 1824 ]
 Needed Immediately: Relief Driver for long-haul to El Paso
                     Must be licensed !!
 
 Contact: Mother Truckers Driver #10
 
 > read ad
-[ Truck Haven                                       Score: 1346  Moves: 1827 ]
+[ Truck Haven                                       Score: 1346  Moves: 1825 ]
            ***** SEVEN DWARVES TRUCKING COMPANY ***********
                      SMALL LOADS OUR SPECIALTY
 
@@ -6257,43 +6247,43 @@ Contact: Doc
          Barranca del Cobre
 
 > e
-[ Truck Haven                                       Score: 1346  Moves: 1828 ]
+[ Truck Haven                                       Score: 1346  Moves: 1826 ]
 You arrive in the parking lot of Truck Haven, a full service truck stop.  The entrance to the truck stop in to the west.  The parking lot continues to the north.
 
 > n
-[ Truck Haven                                       Score: 1346  Moves: 1829 ]
+[ Truck Haven                                       Score: 1346  Moves: 1827 ]
 This is the area of the truck stop where the truckers fuel up.  There are lots
 of diesel pumps here.  The parking lot continues to the south.
    There is an 18-Wheeler parked here.
    There is a trucker here.
 
 > ask trucker for job
-[ Truck Haven                                       Score: 1346  Moves: 1830 ]
+[ Truck Haven                                       Score: 1346  Moves: 1828 ]
 The truck driver tells you -
 
          - I only hire on Class A GEEKS as relief drivers....
 
 > give license to trucker
-[ Truck Haven                                       Score: 1346  Moves: 1831 ]
+[ Truck Haven                                       Score: 1346  Moves: 1829 ]
 You show the driver your GEEK license.
 
          - Well, that's different, honey.  Why didn't ya say so !!  Hop in
            and let's roll....
 
 > enter truck
-[ In the Driver's Seat                              Score: 1346  Moves: 1832 ]
+[ In the Driver's Seat                              Score: 1346  Moves: 1830 ]
 You are sitting in the cab of the 18 Wheeler.  There is a radio here, and a CB, as well as the usual instruments and controls that one expects in a motor vehicle.  The road is to the northeast
 
 > turn on cb
-[ In the Driver's Seat                              Score: 1346  Moves: 1833 ]
+[ In the Driver's Seat                              Score: 1346  Moves: 1831 ]
 The cb is now on.
 
 > turn on radio
-[ In the Driver's Seat                              Score: 1346  Moves: 1834 ]
+[ In the Driver's Seat                              Score: 1346  Moves: 1832 ]
 The radio is now on.
 
 > ne
-[ Driving North in a Big Rig                        Score: 1346  Moves: 1835 ]
+[ Driving North in a Big Rig                        Score: 1346  Moves: 1833 ]
 You get the truck started and pull out into traffic, shifting madly through all sixteen gears.  Bobbie Jo watches you critically.
 
 You are driving north along a two-lane divided road.  You pick up speed to 55 and stay in the right lane.  The road continues to the north.
@@ -6305,7 +6295,7 @@ The radio keeps blaring - Staaannnd by your maaann ...
                      ... come back .....
 
 > answer bubba
-[ Driving North in a Big Rig                        Score: 1346  Moves: 1836 ]
+[ Driving North in a Big Rig                        Score: 1346  Moves: 1834 ]
 You thumb the CB mike and tell Road Hog your handle is Bubba ..
 
     ... crackle .... What'd ya' say ? Bubba ??, OK .... crackle ...
@@ -6341,7 +6331,7 @@ Weigh station, eh, well you could :
 
 b
 
-[ Driving a Big Rig                                 Score: 1346  Moves: 1836 ]
+[ Driving a Big Rig                                 Score: 1346  Moves: 1834 ]
 You pull off on onto a small side road heading northeast, avoiding the weigh station completely.  You continue bouncing along at 55.  Billie Jo smiles approvingly...
 
 The radio keeps blaring - Aaalll my exxes live in Texas ......
@@ -6378,7 +6368,7 @@ A little white sedan comes up behind you and pulls out to pass.  Will you:
 
 a
 
-[ Driving a Big Rig                                 Score: 1346  Moves: 1837 ]
+[ Driving a Big Rig                                 Score: 1346  Moves: 1835 ]
 You make a change to the left lane.  The white car slams on its brakes and swerves over into the right lane.  You slow down, and just when the car between your cab and trailer, you jack knife the rig.  In the side view mirror, you can see the blood drain out of the driver's face as he sees his life flash before him.  You straighten out the rig and drive on down the road while the white car pulls to the shoulder and screeches to a stop.
 
 Billie Jo finally decides that you are a real truck driver, after all, and retires to the sleeper compartment.
@@ -6403,7 +6393,7 @@ You are driving along to the north on the main road.  Your speedometer reads 55 
              (You can SPEED up, SLOW down, go RIGHT or continue NORTH)
 
 > speed
-[ Driving a Big Rig                                 Score: 1346  Moves: 1838 ]
+[ Driving a Big Rig                                 Score: 1346  Moves: 1836 ]
 You put the pedal to the metal and speed up.  Small cars are caught in the vortex as you pass and get sucked along behind the truck !
 
 You are driving along to the north on the main road.  You are in the left lane and your speedometer reads 75.  The highway continues to the north. The radio keeps blaring -
@@ -6416,7 +6406,7 @@ You are driving along to the north on the main road.  You are in the left lane a
              (You can SPEED up, SLOW down, go RIGHT or continue NORTH)
 
 > right
-[ Driving a Big Rig                                 Score: 1346  Moves: 1839 ]
+[ Driving a Big Rig                                 Score: 1346  Moves: 1837 ]
 You follow the rest of the truckers and change into the right lane. Just ahead, you see brakelights in the left lane and traffic stops for an armadillo which has strayed onto the road from the median.  You fly by in the right lane, leaving cursing motorists in your wake.....
 
 You are driving along to the north on the main road.  You are in the right lane and your speedometer reads 75.  The highway continues to the north. The radio keeps blaring -
@@ -6431,7 +6421,7 @@ You are driving along to the north on the main road.  You are in the right lane 
              (You can SPEED up, SLOW down, go RIGHT or continue NORTH)
 
 > slow
-[ Driving North in a Big Rig                        Score: 1346  Moves: 1840 ]
+[ Driving North in a Big Rig                        Score: 1346  Moves: 1838 ]
 You slow down to a sedate (and legal) 55 miles per hour.  Within moments, you spot a Mexican police car hiding behind a cactus on the road side.  The small white sedan that you trapped earlier, passes you in the left, at an excessive rate of speed.  This does not escape the notice of the representative of law enforcement who immediately hits the lights and siren and pulls the car over. You wave and toot your air horn at the driver as you roll by....
 
 You are driving north along a two-lane divided road.  You are going 55 in the right lane.  The border station is just ahead of you to the north. The radio keeps blaring -
@@ -6445,7 +6435,7 @@ You are driving north along a two-lane divided road.  You are going 55 in the ri
 Road Hog and the rest of the convoy roar away to the east.
 
 > n
-[ At the Border Station                             Score: 1346  Moves: 1841 ]
+[ At the Border Station                             Score: 1346  Moves: 1839 ]
 You have finally arrived at the border checkpoint.  You pull the truck into the far right lane and come to a stop.  Billie Jo climbs out of the sleeper and you both get out of the truck.
 
 You are almost back in the good old US of A !!
@@ -6455,7 +6445,7 @@ You are almost back in the good old US of A !!
    There is a border guard here.
 
 > give badge to guard
-[ Back in the US of A                               Score: 1346  Moves: 1841 ]
+[ Back in the US of A                               Score: 1346  Moves: 1839 ]
 The guard looks at your badge and hands it back to you -
 
        - So, you work at ICON, eh ?  I got a cousin that works at ICON.
@@ -6471,7 +6461,7 @@ Billie Jo revs up the old rig and the two of you take off for the El Paso
 Airport.  You never knew you would be so glad to be back !!
           --- HIT ANY KEY ---
 
-[ Air Freight at El Paso Airport                    Score: 1346  Moves: 1842 ]
+[ Air Freight at El Paso Airport                    Score: 1346  Moves: 1840 ]
 You arrive at the Air Freight Depot at the El Paso airport.  Billie Jo backs the truck up to the loading dock and the airline personnel begin to off-load the piñatas.
 
 Billie Jo hands you $50.00 -
@@ -6485,15 +6475,15 @@ He goes into the freight office to sign off his bill of lading.
 You are standing in front of the Air Freight Depot at the El Paso airport. A sign indicates that the main terminal it to your east.
 
 > give badge to guard
-[ Air Freight at El Paso Airport                    Score: 1346  Moves: 1843 ]
+[ Air Freight at El Paso Airport                    Score: 1346  Moves: 1841 ]
 The Guard looks at the badge and gives it back to you.
 
 > e
-[ In front of ELP                                   Score: 1346  Moves: 1844 ]
+[ In front of ELP                                   Score: 1346  Moves: 1842 ]
 You are in front of El Paso Airport.  The scene seems somehow familiar to you, only a lot quieter.  There aren't any skycAAps here, but that's OK, because you don't have any luggage, anyway, but, more ominously, there aren't any cars driving up and dropping off passengers, or picking up friends and relatives. And, there aren't any people surging in and out of the doors to the north. In other words, the place is deader than the proverbial doornail !!
 
 > n
-[ Main Lobby at ELP                                 Score: 1346  Moves: 1845 ]
+[ Main Lobby at ELP                                 Score: 1346  Moves: 1843 ]
 This is the main lobby at ELP.  It, too, is virtually deserted.  The check-in
 desks are straight ahead.  The boarding gates are to the east, past a security
 check-point.  There is a little alcove to the west.  There is elevator music
@@ -6501,7 +6491,7 @@ playing on the PA system.
    There is a monitor here.
 
 > read monitor
-[ Main Lobby at ELP                                 Score: 1346  Moves: 1846 ]
+[ Main Lobby at ELP                                 Score: 1346  Moves: 1844 ]
               FLT     GATE      DEST             ETD        STATUS
              -----    ----      -----------    -------      ------
              8438G     A2       JFK             8:00 PM     DEPARTED
@@ -6511,13 +6501,13 @@ playing on the PA system.
              9937Q     A4       ORD            10:00 PM     DEPARTED
 
 > n
-[ Check-In Desks                                    Score: 1346  Moves: 1847 ]
+[ Check-In Desks                                    Score: 1346  Moves: 1845 ]
 You have arrived at the AAlied AAirlines check-in desk.  There is hardly
 anyone around.  There is elevator music playing on the PA system.
    A bored desk AAtendAAnt is tAAlking on the phone
 
 > give pass to stu
-[ Check-In Desks                                    Score: 1346  Moves: 1848 ]
+[ Check-In Desks                                    Score: 1346  Moves: 1846 ]
 CAAndi Sue seems really irritated that you have interrupted her telephone call.
 
        - CAAn't you see I'm busy ?
@@ -6527,7 +6517,7 @@ She takes your AAirpAAss, runs it through a cAArd reader and returns it to you
 She goes back to her phone conversation ....
 
 > s
-[ Main Lobby at ELP                                 Score: 1346  Moves: 1849 ]
+[ Main Lobby at ELP                                 Score: 1346  Moves: 1847 ]
 This is the main lobby at ELP.  It, too, is virtually deserted.  The check-in
 desks are straight ahead.  The boarding gates are to the east, past a security
 check-point.  There is a little alcove to the west.  There is elevator music
@@ -6535,13 +6525,13 @@ playing on the PA system.
    There is a monitor here.
 
 > w
-[ Alcove at ELP                                     Score: 1346  Moves: 1850 ]
+[ Alcove at ELP                                     Score: 1346  Moves: 1848 ]
 You are in a little alcove off of the main lobby at El Paso Airport.  There is
 elevator music playing on the PA system.
    There is an AATM here.
 
 > put pass in slot
-[ Alcove at ELP                                     Score: 1346  Moves: 1851 ]
+[ Alcove at ELP                                     Score: 1346  Moves: 1849 ]
      Your pass slides into the slot
 
 > push 3
@@ -6552,11 +6542,11 @@ You NOW hAAve enough mileAAge to get a free ticket on AAlied AAirlines anywhere 
             Do you want to claim your ticket now ?
 
 Yes or no?  y
-[ Alcove at ELP                                     Score: 1351  Moves: 1852 ]
+[ Alcove at ELP                                     Score: 1351  Moves: 1850 ]
 A ticket voucher spits out of the little slot, shortly followed by your pass.
 
 > e
-[ Main Lobby at ELP                                 Score: 1351  Moves: 1853 ]
+[ Main Lobby at ELP                                 Score: 1351  Moves: 1851 ]
 This is the main lobby at ELP.  It, too, is virtually deserted.  The check-in
 desks are straight ahead.  The boarding gates are to the east, past a security
 check-point.  There is a little alcove to the west.  There is elevator music
@@ -6564,13 +6554,13 @@ playing on the PA system.
    There is a monitor here.
 
 > n
-[ Check-In Desks                                    Score: 1351  Moves: 1854 ]
+[ Check-In Desks                                    Score: 1351  Moves: 1852 ]
 You have arrived at the AAlied AAirlines check-in desk.  There is hardly
 anyone around.  There is elevator music playing on the PA system.
    A bored desk AAtendAAnt is tAAlking on the phone
 
 > give voucher to stu
-[ Check-In Desks                                    Score: 1351  Moves: 1855 ]
+[ Check-In Desks                                    Score: 1351  Moves: 1853 ]
 She takes your voucher and looks at it.
 
        - Oh, you wAAnt AA free ticket.  Well, there's only one flight leAAving
@@ -6584,7 +6574,7 @@ She punches some buttons on her computer console and gets your ticket.
 As soon as she hands you your ticket, she puts a CLOSED sign on the check-in desk and leaves the counter.
 
 > s
-[ Main Lobby at ELP                                 Score: 1351  Moves: 1856 ]
+[ Main Lobby at ELP                                 Score: 1351  Moves: 1854 ]
 This is the main lobby at ELP.  It, too, is virtually deserted.  The check-in
 desks are straight ahead.  The boarding gates are to the east, past a security
 check-point.  There is a little alcove to the west.  There is elevator music
@@ -6592,32 +6582,42 @@ playing on the PA system.
    There is a monitor here.
 
 > e
-[ Security at ELP                                   Score: 1351  Moves: 1857 ]
+[ Security at ELP                                   Score: 1351  Moves: 1855 ]
 This is the security checkpoint.  Only ticketed passengers can proceed past the gate.  There is an X-ray machine here and a metal detector gate. The main lobby is to the west and the gates are to the east.  There is elevator music playing on the PA system.
 
 > e
-[ Main Concourse                                    Score: 1351  Moves: 1858 ]
+[ Main Concourse                                    Score: 1351  Moves: 1856 ]
 This is the concourse at ELP.  There's nobody here.  Gates 1-9 are to the east. There is elevator music playing on the PA system.
 
 > e
-[ Concourse by Gate 1                               Score: 1351  Moves: 1859 ]
+[ Concourse by Gate 1                               Score: 1351  Moves: 1857 ]
 This is the concourse at ELP.  There's nobody here. Gates 2-5 are to the east. There is elevator music playing on the PA system.
 
 > e
-[ Concourse by Gate 2                               Score: 1351  Moves: 1860 ]
+[ Concourse by Gate 2                               Score: 1351  Moves: 1858 ]
 This is the concourse at ELP.  There's nobody here. Gates 3-5 are to the east. There is elevator music playing on the PA system.
 
 > e
-[ Concourse by Gate 3                               Score: 1351  Moves: 1861 ]
+[ Concourse by Gate 3                               Score: 1351  Moves: 1859 ]
 This is the concourse at ELP.  There's nobody here. Gate 4 is to the east. There is elevator music playing on the PA system.  There is a  waiting room to the south.
 
 > s
-[ Waiting Room                                      Score: 1351  Moves: 1862 ]
+[ Waiting Room                                      Score: 1351  Moves: 1860 ]
 You sit down in the waiting room and wait for your flight to be called.
 There is a plane visible outside the window of the lounge.  The door to the
 jet way is to the south, but it's closed.
 There is elevator music playing on the PA system.
    There's nobody here.
+
+> z
+[z -> wait]
+[ Waiting Room                                      Score: 1351  Moves: 1861 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Waiting Room                                      Score: 1351  Moves: 1862 ]
+Time passes...
 
 > z
 [z -> wait]
@@ -6642,16 +6642,6 @@ Time passes...
 > z
 [z -> wait]
 [ Waiting Room                                      Score: 1351  Moves: 1867 ]
-Time passes...
-
-> z
-[z -> wait]
-[ Waiting Room                                      Score: 1351  Moves: 1868 ]
-Time passes...
-
-> z
-[z -> wait]
-[ Waiting Room                                      Score: 1351  Moves: 1869 ]
 After you have been waiting about 3 hours, CAAndi Sue finally comes into the waiting room to open the jetway door and board the  flight.
 
   - We'd like to AAnnounce boAArding for AAlied AAirline's Flight 1212,
@@ -6665,7 +6655,7 @@ She waits.  You don't know what she's waiting for.  You are the only person in t
 
 > z
 [z -> wait]
-[ Waiting Room                                      Score: 1351  Moves: 1870 ]
+[ Waiting Room                                      Score: 1351  Moves: 1868 ]
 After about five minutes, CAAndi Sue continues -
 
   - ThAAnk you for wAAiting, now we would like to welcome AAll of our First
@@ -6676,7 +6666,7 @@ She waits.  You're still the only person here .... Time passes...
 
 > z
 [z -> wait]
-[ Waiting Room                                      Score: 1351  Moves: 1871 ]
+[ Waiting Room                                      Score: 1351  Moves: 1869 ]
 After another few minutes, CAAndi Sue continues -
 
   - ThAAnk you for wAAiting, now we would like to boAArd AAll pAAssengers
@@ -6687,7 +6677,7 @@ Time passes...
 
 > z
 [z -> wait]
-[ Waiting Room                                      Score: 1351  Moves: 1872 ]
+[ Waiting Room                                      Score: 1351  Moves: 1870 ]
 After another few minutes, CAAndi Sue continues -
 
   - ThAAnk you for wAAiting, would AAll pAAssengers seAAted in Rows 21 - 30 ...
@@ -6697,7 +6687,7 @@ Time passes...
 
 > z
 [z -> wait]
-[ Waiting Room                                      Score: 1351  Moves: 1873 ]
+[ Waiting Room                                      Score: 1351  Moves: 1871 ]
 After another few minutes, CAAndi Sue continues -
 
   - This is the finAAl boAArding cAAll for AAlied AAirline Flight 1212.  AAll
@@ -6716,7 +6706,7 @@ You proceed down the jet way and board your plane.
 
 [Press any key...]
 
-[ Your Seat in the plAAne                           Score: 1351  Moves: 1874 ]
+[ Your Seat in the plAAne                           Score: 1351  Moves: 1872 ]
 As you get on the plane, you realize that it is empty.  You are the only passenger.  As you find your way to your seat, you realize what CAAndi Sue meant about putting you in the last seat in the plane.  She didn't mean that there was only 1 seat left, she meant the last seat in the last row !!
 
 You sit down, stow your bag and put on your seat belt.  Oh well, you think, as the plane takes off, at least they won't run out of food ....
@@ -6726,35 +6716,35 @@ the plane is empty.
    There is a seatbAAck pocket here.
 
 > look
-[ Your Seat in the plAAne                           Score: 1351  Moves: 1875 ]
+[ Your Seat in the plAAne                           Score: 1351  Moves: 1873 ]
 You are sitting in your seat in the plane in the very last row.  The rest of
 the plane is empty.
    There is a seatbAAck pocket here.
 
 > examine pocket
-[ Your Seat in the plAAne                           Score: 1351  Moves: 1876 ]
+[ Your Seat in the plAAne                           Score: 1351  Moves: 1874 ]
 This is your usual seatback pocket, full of disgusting stuff.
 
 > unbuckle seatbelt
-[ AAisle of the plAAne                              Score: 1351  Moves: 1877 ]
+[ AAisle of the plAAne                              Score: 1351  Moves: 1875 ]
 You unbuckle the seAAtbelt and stand up in the aisle
 
 Your are standing in the aaisle of the plane by your seat.  The aaisle stretches to the north.  The restrooms are to the south.  The plane is empty.
+
+> n
+[ AAisle of the plAAne                              Score: 1351  Moves: 1876 ]
+Your are standing in the aaisle of the plane.  The aaisle stretches north and south.  The plane is empty.
+
+> n
+[ AAisle of the plAAne                              Score: 1351  Moves: 1877 ]
+Your are standing in the aaisle of the plane.  The aaisle stretches north and south.  The plane is empty.
 
 > n
 [ AAisle of the plAAne                              Score: 1351  Moves: 1878 ]
 Your are standing in the aaisle of the plane.  The aaisle stretches north and south.  The plane is empty.
 
 > n
-[ AAisle of the plAAne                              Score: 1351  Moves: 1879 ]
-Your are standing in the aaisle of the plane.  The aaisle stretches north and south.  The plane is empty.
-
-> n
-[ AAisle of the plAAne                              Score: 1351  Moves: 1880 ]
-Your are standing in the aaisle of the plane.  The aaisle stretches north and south.  The plane is empty.
-
-> n
-[ In First Class                                    Score: 1351  Moves: 1880 ]
+[ In First Class                                    Score: 1351  Moves: 1878 ]
 This is the first class section of the plane.  The seats are upholstered in soft leather and are very comfortable.  The AAttendAAnts and cockpit crew are all lounging around, sharing a pizza.  When they see you, they look really surprized...
 
      - Ooops, sorry... we forgot thAAt we hAAd AA pAAssenger !  In fAAct,
@@ -6767,35 +6757,35 @@ You sit down and join the party.  It isn't until you are almost to San Jose
 that it occurs to you to wonder who is flying the plane ?????
           --- HIT ANY KEY ---
 
-[ Gate A8                                           Score: 1351  Moves: 1881 ]
+[ Gate A8                                           Score: 1351  Moves: 1879 ]
 You arrive in San Jose at 5:45 in the morning.  You're tired.  You're sleepy. You're rumpled, but you're home !!
 
 This is Gate A8.  The cleaning crew is here, washing the windows. The concourse extends North and South from here.
 
 > s
-[ Gate A7                                           Score: 1351  Moves: 1882 ]
+[ Gate A7                                           Score: 1351  Moves: 1880 ]
 This is Gate A7.  The cleaning crew is here, dusting the plastic plants. The concourse extends North and South from here.
 
 > s
-[ Main Concourse                                    Score: 1351  Moves: 1883 ]
+[ Main Concourse                                    Score: 1351  Moves: 1881 ]
 You are in the main concourse of the airport.  Gate A6 is to the south and A7 to the north.  The concourse is empty. Security is Southeast.
 
 > se
-[ Security                                          Score: 1351  Moves: 1884 ]
+[ Security                                          Score: 1351  Moves: 1882 ]
 This is the security checkpoint.  Only ticketed passengers can proceed past the gate.  There is an X-ray machine here and a metal detector gate.  The upper lobby is to the Southeast and the check-in desk is to the South.
 
 > se
-[ Upper Lobby                                       Score: 1351  Moves: 1885 ]
+[ Upper Lobby                                       Score: 1351  Moves: 1883 ]
 You have arrived in the upper lobby of the airport.  The Departure Desks are to the Southwest.  Security is to Northwest.  A hallway leads to the East An escalator leads down to the Lower Lobby.
 
 > e
-[ Parking Lot                                       Score: 1351  Moves: 1886 ]
+[ Parking Lot                                       Score: 1351  Moves: 1884 ]
 This is the second level of the airport parking lot.  There is a loading zone
 in front of you.  There is a door to the West.
    There is a lone taxi cab here, as if it were waiting just for you.
 
 > enter taxi
-[ In a Taxi                                         Score: 1351  Moves: 1887 ]
+[ In a Taxi                                         Score: 1351  Moves: 1885 ]
 You climb in the taxi, and the cabbie says  -
 
                  -  WAYRTUMAK ?  .....
@@ -6809,11 +6799,11 @@ you can pass your fare to the driver.
    There is a cab driver driving the taxi cab
 
 > examine alien
-[ In a Taxi                                         Score: 1351  Moves: 1888 ]
+[ In a Taxi                                         Score: 1351  Moves: 1886 ]
 The cab driver looks very strange, but familiar, nonetheless.  He has a small fish stuck in his ear (Does that give you a hint ?).  On the seat beside him you see something that looks suspiciously like a sub-ether device.
 
 > ask alien about sur
-[ In a Taxi                                         Score: 1351  Moves: 1889 ]
+[ In a Taxi                                         Score: 1351  Moves: 1887 ]
 The cabbie recognizes you immediately -
 
         - Good to see you again.  I don't suppose you want to go back to
@@ -6828,7 +6818,7 @@ The cabbie recognizes you immediately -
 I must have picked the wrong sub-ether bypass on the way back, cause I ended up here and I still have $2567.35 on the meter. The dispatcher is going to really PO'd unless I work it off somehow....
 
 > pay driver
-[ In a Taxi                                         Score: 1351  Moves: 1890 ]
+[ In a Taxi                                         Score: 1351  Moves: 1888 ]
 The cabbie takes your money -
 
      - Thanks, this should help a little.  Maybe someone down in Big Sur
@@ -6841,11 +6831,11 @@ You are riding in a taxi south towards Big Sur.
    There is a newspaper here.
 
 > get newspaper
-[ In a Taxi                                         Score: 1351  Moves: 1891 ]
+[ In a Taxi                                         Score: 1351  Moves: 1889 ]
 You pick up the morning newspaper.
 
 > read newspaper
-[ In a Taxi                                         Score: 1351  Moves: 1892 ]
+[ In a Taxi                                         Score: 1351  Moves: 1890 ]
 
                        SMUGGLERS ESCAPE POLICE DRAGNET
 
@@ -6858,7 +6848,7 @@ Late last night, two men, claiming to be british citizens, were apprehended at M
 As you read, the cab races ever southward towards Big Sur and... The Endgame !
 
 > wait
-[ At the top of the Drive                           Score: 1351  Moves: 1893 ]
+[ At the top of the Drive                           Score: 1351  Moves: 1891 ]
 The taxi pulls up in front of a winding drive, leading down towards the ocean. There is a mailbox at the top of the driveway which says "EDNA WITHERING"
 
      - This must be the place - The cabbie tells you
@@ -6870,35 +6860,35 @@ the bluffs overlooking the ocean.
    There is mailbox here
 
 > open mailbox
-[ At the top of the Drive                           Score: 1351  Moves: 1894 ]
+[ At the top of the Drive                           Score: 1351  Moves: 1892 ]
 You have opened the mailbox.
 Inside, you see the following:
    There is a sealed, stamped, postmarked envelope here
 
 > get envelope
-[ At the top of the Drive                           Score: 1351  Moves: 1895 ]
+[ At the top of the Drive                           Score: 1351  Moves: 1893 ]
 You pick up the postmarked envelope.
 
 > w
-[ Middle of the Drive                               Score: 1351  Moves: 1896 ]
+[ Middle of the Drive                               Score: 1351  Moves: 1894 ]
 You follow the drive to a sharp curve.  It continues downwards to the south and up to the north.
 
 > d
-[ Heath Cliffs                                      Score: 1351  Moves: 1897 ]
+[ Heath Cliffs                                      Score: 1351  Moves: 1895 ]
 You are standing at the top of an ocean bluff.  Wind is whipping through your hair and would be blowing your voluminous black cape out behind you, if only you had one.  You can hear the hiss of the surf crashing far below you.  Out towards the horizon, a distant storm sends flickers of lightning across the darkening sky.  The last rays of the setting sun reflect red off the windows of the grey stone mansion to the east.   As you turn towards the house, you catch a glimpse of a haunting face in one of the windows.  That face, that's the face you saw in your dream !!!
 
 There are some steps leading up to the front door of the mansion to the east. A gravel path leads around towards the back of the house to the northeast.
 
 > ne
-[ Back Door                                         Score: 1351  Moves: 1898 ]
+[ Back Door                                         Score: 1351  Moves: 1896 ]
 You walk around to the back of the house.  The screen door to the service porch stands part way open, as if beckoning you to enter.
 
 > enter
-[ Service Porch                                     Score: 1351  Moves: 1899 ]
+[ Service Porch                                     Score: 1351  Moves: 1897 ]
 You are standing in a screened in service porch at the back of your Aunt Edna's house.  The place seems deserted.  The door to the kitchen lies to the west and a screen door stands open to the east.
 
 > w
-[ Kitchen                                           Score: 1351  Moves: 1900 ]
+[ Kitchen                                           Score: 1351  Moves: 1898 ]
 This is your Aunt Edna's kitchen.  It is a large old fashioned kitchen, with
 lots of cupboards and miles of counter space.  The floor is done in small white
 octagonal tiles, with a black border.  It looks just like it used to when you
@@ -6908,7 +6898,7 @@ door to the south.
    There is a can of cat food here (next to the can opene)
 
 > transmute empty can
-[ Kitchen                                           Score: 1356  Moves: 1901 ]
+[ Kitchen                                           Score: 1356  Moves: 1899 ]
 OK, Here goes .....  Using all your alchemical skills, you intone a spell of transmutation and cast it on the can. Tendrils of blue smoke curls around the object, joining to form a large cloud. Lightening flashes within the cloud as it swirls and grows.  A loud WHOMP! is heard and something falls out of the cloud.
 
 You have done it !  You have transmuted the can !!!
@@ -6920,53 +6910,53 @@ Which contains:
    There is a ceramic dalmatian here (Inside blue cloud)
 
 > get dog
-[ Kitchen                                           Score: 1356  Moves: 1902 ]
+[ Kitchen                                           Score: 1356  Moves: 1900 ]
 As soon you get the dog from the cloud, the dictionary bursts into flames. You drop it and can only watch as it burns to a cinder.  The flames transform the cloud into a whirlwind which sucks the ashes back into the warp and woof of the time .....  Wow !!
 
 > open can with opener
-[ Kitchen                                           Score: 1361  Moves: 1903 ]
+[ Kitchen                                           Score: 1361  Moves: 1901 ]
 You open the can with the electric can opener.  The cat starts climbing up your legs to get to the food...  You put the opened can on the floor and the cat moves in like a shark in a feeding frenzy.
 
 > open door
-[ Kitchen                                           Score: 1361  Moves: 1904 ]
+[ Kitchen                                           Score: 1361  Moves: 1902 ]
 As soon as you open the door, you hear piteous crying coming from the hallway.
 
 > block door with dog
-[ Kitchen                                           Score: 1366  Moves: 1905 ]
+[ Kitchen                                           Score: 1366  Moves: 1903 ]
 You block the door with the dog.
 
 > s
-[ Hall                                              Score: 1366  Moves: 1906 ]
+[ Hall                                              Score: 1366  Moves: 1904 ]
 You walk through the open door into the hall.  The light from the kitchen
 window illuminates the hallway.
    There is a cat here.
 
 > s
-[ Main Hall                                         Score: 1366  Moves: 1907 ]
+[ Main Hall                                         Score: 1366  Moves: 1905 ]
 This is the front hall of Aunt Edna's house.  Thick carpeting muffles your footsteps.  The hallway opens into a foyer to the west.  An imposing stairway rises to the east.  A small door lies ahead of you and another door opens to the southwest.  The hall leads back to the kitchen to the north.
 
 > s
-[ Cloak Room                                        Score: 1366  Moves: 1908 ]
+[ Cloak Room                                        Score: 1366  Moves: 1906 ]
 You walk into a small cloak room.  It's pretty dark in here, but you think there is something hanging on a hook by the door . (Now, come on, think.. What in the world would possibly be kept in a cloak room....)
 
 > get cloak
-[ Cloak Room                                        Score: 1371  Moves: 1909 ]
+[ Cloak Room                                        Score: 1371  Moves: 1907 ]
 You get the black cloak.
 
 > n
-[ Main Hall                                         Score: 1371  Moves: 1910 ]
+[ Main Hall                                         Score: 1371  Moves: 1908 ]
 This is the front hall of Aunt Edna's house.  Thick carpeting muffles your footsteps.  The hallway opens into a foyer to the west.  An imposing stairway rises to the east.  A small door lies ahead of you and another door opens to the southwest.  The hall leads back to the kitchen to the north.
 
 > w
-[ Foyer                                             Score: 1371  Moves: 1911 ]
+[ Foyer                                             Score: 1371  Moves: 1909 ]
 You in the foyer of Aunt Edna's house.  The imposing front door is to your west.  Archways open north and south into darkened rooms.
 
 > s
-[ Living Room                                       Score: 1371  Moves: 1912 ]
+[ Living Room                                       Score: 1371  Moves: 1910 ]
 You in Aunt Edna's livingroom.  She was always so proud of this room, and all of her fine antiques, but now everything is covered with dust sheets.  They remind you of shrouds ... The shapeless lumps almost mask a doorway to east. An archway leads north to the foyer.
 
 > e
-[ Study                                             Score: 1371  Moves: 1913 ]
+[ Study                                             Score: 1371  Moves: 1911 ]
 As you walk into the study, you see that there is someone here, reading a book. The person turns to look a you, putting the book down.
 
    - Oh,I didn't hear you come in.  I've been waiting for you....
@@ -6975,11 +6965,11 @@ As you walk into the study, you see that there is someone here, reading a book. 
    There's a very attractive man here.
 
 > examine book
-[ Study                                             Score: 1371  Moves: 1914 ]
+[ Study                                             Score: 1371  Moves: 1912 ]
 It's entitled - ADMINISTERING PROBATES FOR FUN AND PROFIT
 
 > examine lawyer
-[ Study                                             Score: 1371  Moves: 1915 ]
+[ Study                                             Score: 1371  Moves: 1913 ]
 It's the owner of That Face !!  What in the world is going on here ?  Who is this and why is he here in Aunt Edna's house ???
 
 > talk to lawyer
@@ -6997,7 +6987,7 @@ You are truly shocked and saddened to hear of Aunt Edna's death  She was an
 eccentric old thing, but you really loved her ...
           --- HIT ANY KEY ---
 
-[ Study                                             Score: 1371  Moves: 1916 ]
+[ Study                                             Score: 1371  Moves: 1914 ]
 Robin starts to read the Will -
 
     - I, Edna Withering, being of sound mind, do hereby will, bequeath and
@@ -7008,7 +6998,7 @@ As the lawyer rambles on about parties of various parts and heretofores with whe
     - Well, can you ?  Prove that you are indeed the legatee ?
 
 > give badge to lawyer
-[ Study                                             Score: 1371  Moves: 1917 ]
+[ Study                                             Score: 1371  Moves: 1915 ]
 The lawyer checks you identification and continues -
 
     - In the event that the legatee should predecease the legator ....
@@ -7019,7 +7009,7 @@ You start snoozing again ...
       a regular and recent basis ?
 
 > give envelope to lawyer
-[ Study                                             Score: 1371  Moves: 1918 ]
+[ Study                                             Score: 1371  Moves: 1916 ]
 Robin looks at the envelope, verifies the postmark and continues reading -
 
     - And, upon full payment of any fees, debts or other liens against the
@@ -7031,11 +7021,11 @@ Robin looks at the envelope, verifies the postmark and continues reading -
 The lawyer hands you a bill
 
 > stamp bill with stamper
-[ Study                                             Score: 1376  Moves: 1919 ]
+[ Study                                             Score: 1376  Moves: 1917 ]
 You stamp little red-circles-with-lines-through-them all over the BILL.
 
 > give bill to lawyer
-[ Study                                             Score: 1381  Moves: 1919 ]
+[ Study                                             Score: 1381  Moves: 1917 ]
 The lawyer accepts the Z-Stamped Bill as payment in full -
 
     - Well, that should do it !  You are now the proud owner of this house
@@ -7048,7 +7038,7 @@ You're RICH !!  You never need to worry about money again.  You can quit your jo
 [Press any key...]
 #
 
-[ Winner's Circle                                   Score: 1381  Moves: 1920 ]
+[ Winner's Circle                                   Score: 1381  Moves: 1918 ]
 Well, you've won the game ! Aren't you thrilled ?
 
                           Now, do you want to see how the game really ends ???

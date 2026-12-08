@@ -355,6 +355,7 @@ int get_random(int a,int b); /* Return random number from a to b, inclusive */
 /* In OBJECT.C 								*/
 /* --------------------------------------------------------------------	*/
 rbool player_has(int item);
+long load_weight(void); /* Weight the LoadWeight conditions test */
 rbool visible(int item);
 rbool genvisible(parse_rec *dobj);
 int *get_nouns(void);  /* Returns list of in scope nouns */

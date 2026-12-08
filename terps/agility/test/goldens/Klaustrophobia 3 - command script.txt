@@ -4,8 +4,7 @@
 # prompts; restore at the Restoration Room prompt.
 #
 # Route: Club Merde Sunday-Wednesday (cabin chores, transmutations, costume
-# contest, treasure hunt, disco), burro ride and raft (open/close the soda
-# can before boarding so the raft load stays at 14), jump to the bayou,
+# contest, treasure hunt, disco), burro ride and raft, jump to the bayou,
 # jokes, boots, cantina, banditos, cream off with soda, dwarves' cave,
 # derail the train, handcar, truck to the border (B C A, SPEED RIGHT SLOW N
 # so Billie Jo pays the $50), AATM voucher, flight, taxi to Big Sur, Aunt
@@ -816,8 +815,6 @@ open jar
 wear cream
 drop jar
 wear hat
-open can
-close can
 put tub on your raft
 wait for lunch
 enter your raft
