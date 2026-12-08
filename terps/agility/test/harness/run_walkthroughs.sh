@@ -26,7 +26,8 @@
 # "Read command script" feeds them.  A key request ("Press any key", the
 # <I>nstructions menu, a yes/no question) takes one line and uses its first
 # character, so an empty line is a bare Return.  Lines starting with "#" are
-# comments and are dropped before the script is played.
+# comments and are dropped before the script is played, except the harness's
+# own #classicsave and #classicrestore commands (see os_glk_headless.c).
 #
 # The interpreter is ../build/agil_glk: the shipping os_glk.c on CheapGlk with
 # gli_determinism set, so get_random() draws from erkyrath_random() seeded
@@ -61,25 +62,55 @@ if [ ! -d "$G" ]; then
     exit 0
 fi
 
+case $G in /*) ;; *) G=$PWD/$G ;; esac   # the games run in $chain
+
 tmpdiff=${TMPDIR:-/tmp}/agil_walkthrough_diff.$$
-trap 'rm -f "$tmpdiff"' EXIT INT TERM
-pass=0; fail=0; skip=0
+# Every game runs with this directory as its working directory, so the
+# #classicsave/#classicrestore files of a multi-part game (see chain_save)
+# pass from one part to the next and never land in the source tree.
+chain=$(mktemp -d "${TMPDIR:-/tmp}/agil_walkthrough_chain.XXXXXX") || exit 1
+trap 'rm -f "$tmpdiff"; rm -rf "$chain"' EXIT INT TERM
+pass=0; fail=0; skip=0; last_label=; last_game=; last_wtfile=
 
 transcript() {   # transcript <game> <script>
-    grep -v '^#' "$2" | "$AGIL_BIN" -u "$1" 2>&1 | head -c 20000000 | sed 1d | cat -s
+    (cd "$chain" &&
+     sed -e '/^#classic/b' -e '/^#/d' "$2" | "$AGIL_BIN" -u "$1" 2>&1 | head -c 20000000 | sed 1d | cat -s)
+}
+
+selected() {   # selected <label>: does --only pick this game?
+    [ -z "$only" ] && return 0
+    case "$(printf '%s' "$1" | tr '[:upper:]' '[:lower:]')" in
+        $only_lc | *"$only_lc"*) return 0 ;;
+    esac
+    return 1
+}
+
+# chain_save <part> <next> <step> <template> <START name>
+#
+# Klaustrophobia is three games.  The end of part <step> saves DONE<step>.$AV
+# (the script's #classicsave), and the DOS INTER<step>.EXE merged that into
+# the author's template save to make the START file the next part restores.
+# harness/klaus_inter.py does the same here, in $chain.  If --only skipped
+# <part> but picks <next>, <part> is replayed first to get its DONE save.
+chain_save() {
+    cs_part=$1; cs_next=$2; cs_step=$3; cs_tmpl=$4; cs_out=$5
+    selected "$cs_next" || return 0
+    if [ ! -f "$chain/DONE$cs_step.\$AV" ] && [ "$last_label" = "$cs_part" ] &&
+       [ -f "$last_game" ] && [ -f "$last_wtfile" ]; then
+        transcript "$last_game" "$last_wtfile" >/dev/null
+    fi
+    [ -f "$chain/DONE$cs_step.\$AV" ] && [ -f "$G/$cs_tmpl" ] || return 0
+    python3 -I "$here/klaus_inter.py" "$cs_step" "$chain/DONE$cs_step.\$AV" \
+        "$G/$cs_tmpl" "$chain/$cs_out.\$AV" >/dev/null
 }
 
 # play  <label>  <game file under games/>  <title>  <win marker>
 play() {
     label=$1; game=$2; title=$3; marker=$4
-    if [ -n "$only" ]; then
-        case "$(printf '%s' "$label" | tr '[:upper:]' '[:lower:]')" in
-            $only_lc | *"$only_lc"*) ;;
-            *) return ;;
-        esac
-    fi
     wtfile="$GOLD/$title - command script.txt"
     golden="$GOLD/$title - transcript.txt"
+    last_label=$label; last_game="$G/$game"; last_wtfile=$wtfile
+    selected "$label" || return
     if [ ! -f "$G/$game" ] || [ ! -f "$wtfile" ]; then
         printf '%-14s SKIP (missing files)\n' "$label"; skip=$((skip+1)); return
     fi

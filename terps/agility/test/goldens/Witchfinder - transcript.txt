@@ -134,26 +134,44 @@ As you start up the stairs Milly the Cook comes out from the kitchen. "Sorry, Si
 [ South Hall                                            Score: 15  Moves: 18 ]
   "I miss the Princess, the place is not the same without her."
 
+> e
+[ Spacious Kitchen                                      Score: 15  Moves: 19 ]
+The kitchen is filled with the sorts of objects and appliances that are found in most kitchens. A refrigerator and pantry are on the south wall and a large table dominates the centre of the room. Cupboards, drawers and shelves line the north wall, and the east window looks out onto a well-maintained vegetable garden.
+
+> open pantry
+[ Spacious Kitchen                                      Score: 15  Moves: 20 ]
+You have opened the pantry.
+Inside, you see the following:
+   There is lots of food and a cooler
+
+> get cooler
+[ Spacious Kitchen                                      Score: 15  Moves: 21 ]
+  You take the cooler out of the pantry.
+
 > w
-[ Dining Room                                           Score: 15  Moves: 19 ]
+[ South Hall                                            Score: 15  Moves: 22 ]
+This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
+
+> w
+[ Dining Room                                           Score: 15  Moves: 23 ]
 The dining room is spacious and airy, with a magnificent view through the large bay window in the west wall, which overlooks the croquet lawn outside. There is an enormous table in the centre of the room, twelve matching chairs, and a buffet against the east wall. The walls are covered with embossed wallpaper in a pale shade of green.
 
    You see a framed photograph (  on the table )
 
 > get photograph
-[ Dining Room                                           Score: 15  Moves: 20 ]
+[ Dining Room                                           Score: 15  Moves: 24 ]
 You pick up the family photograph.
 
 > e
-[ South Hall                                            Score: 15  Moves: 21 ]
+[ South Hall                                            Score: 15  Moves: 25 ]
 This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
 
 > u
-[ South Hall                                            Score: 15  Moves: 22 ]
+[ South Hall                                            Score: 15  Moves: 26 ]
 As you start to climb the stairs, Charles the Butler walks into the hall. "Sorry, Sir, you can't go up there. That area of the mansion is private, for members of the family only."
 
 > tell butler
-[ South Hall                                            Score: 20  Moves: 23 ]
+[ South Hall                                            Score: 20  Moves: 27 ]
   "Sir, has the King told you that some valuable possessions were stolen
   during the last century? If you were able to find them, I'm sure a
   substantial reward would be offered for their safe return............
@@ -163,96 +181,96 @@ As you start to climb the stairs, Charles the Butler walks into the hall. "Sorry
   the kitchen.
 
 > w
-[ Dining Room                                           Score: 20  Moves: 24 ]
+[ Dining Room                                           Score: 20  Moves: 28 ]
 The dining room is spacious and airy, with a magnificent view through the large bay window in the west wall, which overlooks the croquet lawn outside. There is an enormous table in the centre of the room, twelve matching chairs, and a buffet against the east wall. The walls are covered with embossed wallpaper in a pale shade of green.
 
 > open buffet
-[ Dining Room                                           Score: 20  Moves: 25 ]
+[ Dining Room                                           Score: 20  Moves: 29 ]
 You have opened the buffet.
 Inside, you see the following:
    There are many fine pieces of china here.
       You see a silver key
 
 > look in buffet
-[ Dining Room                                           Score: 20  Moves: 26 ]
+[ Dining Room                                           Score: 20  Moves: 30 ]
   The buffet is highly polished and has two doors.
 Which contains:
    There are many fine pieces of china here.
       You see a silver key
 
 > get silver key
-[ Dining Room                                           Score: 20  Moves: 27 ]
+[ Dining Room                                           Score: 20  Moves: 31 ]
 You pick up the silver key.
 
 > s
-[ Family Room                                           Score: 20  Moves: 28 ]
+[ Family Room                                           Score: 20  Moves: 32 ]
   This is the perfect room for relaxing in with one's nearest and dearest.
   It has a boldly striped carpet in all the colours of the rainbow, and is
   comfortably furnished.
    You see a fat candle (  on a table )
 
 > get candle
-[ Family Room                                           Score: 20  Moves: 29 ]
+[ Family Room                                           Score: 20  Moves: 33 ]
 You pick up the fat candle.
 
 > n
-[ Dining Room                                           Score: 20  Moves: 30 ]
+[ Dining Room                                           Score: 20  Moves: 34 ]
 The dining room is spacious and airy, with a magnificent view through the large bay window in the west wall, which overlooks the croquet lawn outside. There is an enormous table in the centre of the room, twelve matching chairs, and a buffet against the east wall. The walls are covered with embossed wallpaper in a pale shade of green.
 
       There are many fine pieces of china here.
 
 > e
-[ South Hall                                            Score: 20  Moves: 31 ]
+[ South Hall                                            Score: 20  Moves: 35 ]
 This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
 
 > s
-[ Downstairs Bathroom                                   Score: 20  Moves: 32 ]
+[ Downstairs Bathroom                                   Score: 20  Moves: 36 ]
 There is a cream-coloured toilet, shower and basin here. Above the basin is a cabinet with a mirrored door. All the fittings are gold and His and Her towels hang on a gold towel rail.
 
 > open cabinet
-[ Downstairs Bathroom                                   Score: 20  Moves: 33 ]
+[ Downstairs Bathroom                                   Score: 20  Moves: 37 ]
 You have opened the cabinet.
 Inside, you see the following:
    You see a battered matchbox
 
 > get matchbox
-[ Downstairs Bathroom                                   Score: 20  Moves: 34 ]
+[ Downstairs Bathroom                                   Score: 20  Moves: 38 ]
 You pick up the battered matchbox.
 
 > n
-[ South Hall                                            Score: 20  Moves: 35 ]
+[ South Hall                                            Score: 20  Moves: 39 ]
 This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
 
 > e
-[ Spacious Kitchen                                      Score: 20  Moves: 36 ]
+[ Spacious Kitchen                                      Score: 20  Moves: 40 ]
 The kitchen is filled with the sorts of objects and appliances that are found in most kitchens. A refrigerator and pantry are on the south wall and a large table dominates the centre of the room. Cupboards, drawers and shelves line the north wall, and the east window looks out onto a well-maintained vegetable garden.
 
    Mildred the Cook is here. She keeps a watchful eye on you.
 
 > s
-[ Sun Room                                              Score: 20  Moves: 37 ]
+[ Sun Room                                              Score: 20  Moves: 41 ]
 This room has been designed for summer living. Large windows on the south wall overlook a lush but overgrown garden, and a ceiling fan and wooden shutters ensure that the room is always cool. Solid cane chairs and a few coffee tables are scattered about.
 
 > s
-[ Back Porch                                            Score: 20  Moves: 38 ]
+[ Back Porch                                            Score: 20  Moves: 42 ]
 The porch looks clean and well-swept, devoid of the usual clutter and junk found on most back porches. Flowers and small shrubs planted in tubs provide a refreshing touch of greenery. To the west a shallow flight of stone steps leads into the garden.
 
 > w
-[ Back Yard                                             Score: 20  Moves: 39 ]
+[ Back Yard                                             Score: 20  Moves: 43 ]
 As you leave the mansion and enter the garden you notice that the rainstorm has passed, and the sun is shining brightly.
 
 This section of the back yard has a flagstone path leading west towards a large garden. A faint breeze stirs the leaves of an apricot tree which shades the whole porch area.
 
 > w
-[ Untidy Garden                                         Score: 20  Moves: 40 ]
+[ Untidy Garden                                         Score: 20  Moves: 44 ]
 Being a holiday home, it's a long time since the grass has been mowed, making everything look neglected and overgrown.
 
 > w
-[ Large Garden                                          Score: 20  Moves: 41 ]
+[ Large Garden                                          Score: 20  Moves: 45 ]
 You are in a large and beautiful garden. You can hear water running to the southwest. The garden is full of flowers, all in various stages of bloom. A tall hedge surrounds most of the garden, but there is a gap to the southwest and the garden continues to the north along the side of the house.
 
 > n
-[ Secluded Corner                                       Score: 20  Moves: 42 ]
+[ Secluded Corner                                       Score: 20  Moves: 46 ]
   This area is very quiet except for the sounds of birdsong coming from the
   surrounding trees. Everything looks overgrown and neglected, and the
   grass has not been cut for a long time. Trees and shrubs grow in
@@ -261,53 +279,53 @@ You are in a large and beautiful garden. You can hear water running to the south
    You see the entrance to a small burrow in a grassy mound.
 
 > w
-[ Path to Stables                                       Score: 20  Moves: 43 ]
+[ Path to Stables                                       Score: 20  Moves: 47 ]
 You are on a short sandy track leading towards the stables, which are partially hidden behind a clump of trees to the northwest.
 
 > nw
-[ Outside Stables                                       Score: 20  Moves: 44 ]
+[ Outside Stables                                       Score: 20  Moves: 48 ]
 To the north the double doors to the old stables hang open, and it looks like any horses that were here have long since gone.
 
 > n
-[ Inside Stables                                        Score: 20  Moves: 45 ]
-All the stalls are empty. A few pieces of straw and chaff lie scattered on the cement floor, and above your head some bales of hay are stacked untidily in the loft. Dust motes float in the dry air, and a familiar horsy smell lingers on everything.
-
-   A ladder is leaning against the wall.
-
-> u
-[ Hay Loft                                              Score: 20  Moves: 46 ]
-  You climb up the ladder to the room above.
-
-Heavy wooden beams support the thatched roof, and some sparrows have built a nest in one corner. Hay lies everywhere - as the bales mouldered away the straw gradually slipped out of its wire bindings, and now it covers most of the floor in large untidy piles.
-
-> move hay
-[ Hay Loft                                              Score: 20  Moves: 47 ]
-  You move the hay and find something!!!
-
-> get secateurs
-[ Hay Loft                                              Score: 20  Moves: 48 ]
-You pick up the pruning secateurs.
-
-> d
 [ Inside Stables                                        Score: 20  Moves: 49 ]
 All the stalls are empty. A few pieces of straw and chaff lie scattered on the cement floor, and above your head some bales of hay are stacked untidily in the loft. Dust motes float in the dry air, and a familiar horsy smell lingers on everything.
 
    A ladder is leaning against the wall.
 
+> u
+[ Hay Loft                                              Score: 20  Moves: 50 ]
+  You climb up the ladder to the room above.
+
+Heavy wooden beams support the thatched roof, and some sparrows have built a nest in one corner. Hay lies everywhere - as the bales mouldered away the straw gradually slipped out of its wire bindings, and now it covers most of the floor in large untidy piles.
+
+> move hay
+[ Hay Loft                                              Score: 20  Moves: 51 ]
+  You move the hay and find something!!!
+
+> get secateurs
+[ Hay Loft                                              Score: 20  Moves: 52 ]
+You pick up the pruning secateurs.
+
+> d
+[ Inside Stables                                        Score: 20  Moves: 53 ]
+All the stalls are empty. A few pieces of straw and chaff lie scattered on the cement floor, and above your head some bales of hay are stacked untidily in the loft. Dust motes float in the dry air, and a familiar horsy smell lingers on everything.
+
+   A ladder is leaning against the wall.
+
 > get ladder
-[ Inside Stables                                        Score: 20  Moves: 50 ]
+[ Inside Stables                                        Score: 20  Moves: 54 ]
   You tilt the ladder away from the wall and take it.
 
 > s
-[ Outside Stables                                       Score: 20  Moves: 51 ]
+[ Outside Stables                                       Score: 20  Moves: 55 ]
 To the north the double doors to the old stables hang open, and it looks like any horses that were here have long since gone.
 
 > se
-[ Path to Stables                                       Score: 20  Moves: 52 ]
+[ Path to Stables                                       Score: 20  Moves: 56 ]
 You are on a short sandy track leading towards the stables, which are partially hidden behind a clump of trees to the northwest.
 
 > e
-[ Secluded Corner                                       Score: 20  Moves: 53 ]
+[ Secluded Corner                                       Score: 20  Moves: 57 ]
   This area is very quiet except for the sounds of birdsong coming from the
   surrounding trees. Everything looks overgrown and neglected, and the
   grass has not been cut for a long time. Trees and shrubs grow in
@@ -316,29 +334,29 @@ You are on a short sandy track leading towards the stables, which are partially 
    You see the entrance to a small burrow in a grassy mound.
 
 > n
-[ Croquet Lawn                                          Score: 20  Moves: 54 ]
+[ Croquet Lawn                                          Score: 20  Moves: 58 ]
 How neatly the grass has been trimmed here - obviously croquet is a favourite holiday pastime. Rusting croquet hoops are embedded in the ground, and wooden benches with flaking paint provide a seat for any interested spectators.
 
 > sit on bench
-[ Sitting On Bench                                      Score: 20  Moves: 55 ]
+[ Sitting On Bench                                      Score: 20  Moves: 59 ]
 You recline lazily on the garden bench, admiring the blue sky overhead and listening to the birdsong from the surrounding trees. A few straggly weeds grow behind the bench, and have started pushing untidily through the wooden slats at your back.
 
 > search weeds
-[ Sitting On Bench                                      Score: 20  Moves: 56 ]
+[ Sitting On Bench                                      Score: 20  Moves: 60 ]
   You search the weeds and find something!!!
 
 > get mallet
-[ Sitting On Bench                                      Score: 20  Moves: 57 ]
+[ Sitting On Bench                                      Score: 20  Moves: 61 ]
 You pick up the croquet mallet.
 
 > stand
-[ Croquet Lawn                                          Score: 20  Moves: 58 ]
+[ Croquet Lawn                                          Score: 20  Moves: 62 ]
 As you stand up you notice a large blackbird has perched on a nearby tree. It surveys you closely with beady little eyes before giving a sharp squawk and flying off.
 
 How neatly the grass has been trimmed here - obviously croquet is a favourite holiday pastime. Rusting croquet hoops are embedded in the ground, and wooden benches with flaking paint provide a seat for any interested spectators.
 
 > s
-[ Secluded Corner                                       Score: 20  Moves: 59 ]
+[ Secluded Corner                                       Score: 20  Moves: 63 ]
   This area is very quiet except for the sounds of birdsong coming from the
   surrounding trees. Everything looks overgrown and neglected, and the
   grass has not been cut for a long time. Trees and shrubs grow in
@@ -347,96 +365,96 @@ How neatly the grass has been trimmed here - obviously croquet is a favourite ho
    You see the entrance to a small burrow in a grassy mound.
 
 > s
-[ Large Garden                                          Score: 20  Moves: 60 ]
+[ Large Garden                                          Score: 20  Moves: 64 ]
 You are in a large and beautiful garden. You can hear water running to the southwest. The garden is full of flowers, all in various stages of bloom. A tall hedge surrounds most of the garden, but there is a gap to the southwest and the garden continues to the north along the side of the house.
 
 > e
-[ Untidy Garden                                         Score: 20  Moves: 61 ]
+[ Untidy Garden                                         Score: 20  Moves: 65 ]
 Being a holiday home, it's a long time since the grass has been mowed, making everything look neglected and overgrown.
 
 > e
-[ Back Yard                                             Score: 20  Moves: 62 ]
+[ Back Yard                                             Score: 20  Moves: 66 ]
 This section of the back yard has a flagstone path leading west towards a large garden. A faint breeze stirs the leaves of an apricot tree which shades the whole porch area.
 
 > e
-[ Back Porch                                            Score: 20  Moves: 63 ]
+[ Back Porch                                            Score: 20  Moves: 67 ]
 The porch looks clean and well-swept, devoid of the usual clutter and junk found on most back porches. Flowers and small shrubs planted in tubs provide a refreshing touch of greenery. To the west a shallow flight of stone steps leads into the garden.
 
 > n
-[ Sun Room                                              Score: 20  Moves: 64 ]
+[ Sun Room                                              Score: 20  Moves: 68 ]
 This room has been designed for summer living. Large windows on the south wall overlook a lush but overgrown garden, and a ceiling fan and wooden shutters ensure that the room is always cool. Solid cane chairs and a few coffee tables are scattered about.
 
 > n
-[ Spacious Kitchen                                      Score: 20  Moves: 65 ]
+[ Spacious Kitchen                                      Score: 20  Moves: 69 ]
 The kitchen is filled with the sorts of objects and appliances that are found in most kitchens. A refrigerator and pantry are on the south wall and a large table dominates the centre of the room. Cupboards, drawers and shelves line the north wall, and the east window looks out onto a well-maintained vegetable garden.
 
    Mildred the Cook is here. She keeps a watchful eye on you.
 
 > w
-[ South Hall                                            Score: 20  Moves: 66 ]
+[ South Hall                                            Score: 20  Moves: 70 ]
 This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
 
 > n
-[ North Hall                                            Score: 20  Moves: 67 ]
+[ North Hall                                            Score: 20  Moves: 71 ]
 You are at the north end of the hall of the mansion. The front door leads outside to the porch, and the hall continues south. Another doorway leads west. A strange little lever protrudes from the east wall, and a chandelier hangs from the high ceiling.
 
 > pull lever
-[ Forgotten Cellar                                      Score: 20  Moves: 68 ]
+[ Forgotten Cellar                                      Score: 20  Moves: 72 ]
 You pull the lever down, and a rectangular hole silently opens beneath your feet. You are caught by surprise, and plummet downwards, arms flailing the air in an effort to find something to grip. Luckily your fall is broken by something on the ground, but you keep on tumbling and rolling down an incline, losing any possessions you had in the process.
 
 It is dark. You can't see anything.
 
 > feel
-[ Forgotten Cellar                                      Score: 20  Moves: 69 ]
+[ Forgotten Cellar                                      Score: 20  Moves: 73 ]
   You carefully feel around for your possessions.
 
 > open matchbox
-[ Forgotten Cellar                                      Score: 20  Moves: 70 ]
+[ Forgotten Cellar                                      Score: 20  Moves: 74 ]
 You have opened the matchbox.
 Inside, you see the following:
    unused matches
 
 > get match
-[ Forgotten Cellar                                      Score: 20  Moves: 71 ]
+[ Forgotten Cellar                                      Score: 20  Moves: 75 ]
   You take a match.
 
 > light match
-[ Forgotten Cellar                                      Score: 20  Moves: 72 ]
+[ Forgotten Cellar                                      Score: 20  Moves: 76 ]
   You light the match.
   The match emits a tiny glow, but it's not bright enough to illuminate the room.
 
 > light candle
-[ Forgotten Cellar                                      Score: 20  Moves: 73 ]
+[ Forgotten Cellar                                      Score: 20  Moves: 77 ]
   You light the candle with the match, which then burns out.
 
 This part of the cellar is damp and gloomy. Thick layers of dust lie everywhere, and it's obvious no-one has been down here for a long time. An old wooden chest covered in dust and cobwebs has been pushed against the wall in one dark corner of the cellar. The only exit is up four wooden steps to the north.
 
 > unlock chest with key
-[ Forgotten Cellar                                      Score: 20  Moves: 74 ]
+[ Forgotten Cellar                                      Score: 20  Moves: 78 ]
 You unlock the chest with the key.
 
 > open chest
-[ Forgotten Cellar                                      Score: 32  Moves: 75 ]
+[ Forgotten Cellar                                      Score: 32  Moves: 79 ]
 You have opened the chest.
 Inside, you see the following:
    You see an ancient sword
 
 > get sword
-[ Forgotten Cellar                                      Score: 32  Moves: 76 ]
+[ Forgotten Cellar                                      Score: 32  Moves: 80 ]
 You pick up the ancient sword.
 
 > u
-[ Musty Cellar                                          Score: 32  Moves: 77 ]
+[ Musty Cellar                                          Score: 32  Moves: 81 ]
 You are in a cramped cellar under the north end of the hall. Light filters weakly down through the opening in the ceiling, and a peculiar musty smell is everywhere. The dirt floor of the cellar slopes sharply down towards a short flight of rotting wooden steps. An untidy pile of cardboard boxes lies directly below the hole in the ceiling.
 
    A ladder is lying on the ground.
 
 > get ladder
-[ Musty Cellar                                          Score: 32  Moves: 78 ]
+[ Musty Cellar                                          Score: 32  Moves: 82 ]
 You pick up the long ladder.
 
 > put ladder on wall
-[ Musty Cellar                                          Score: 32  Moves: 79 ]
+[ Musty Cellar                                          Score: 32  Moves: 83 ]
   You place the ladder against the wall.
 
 You are in a cramped cellar under the north end of the hall. Light filters weakly down through the opening in the ceiling, and a peculiar musty smell is everywhere. The dirt floor of the cellar slopes sharply down towards a short flight of rotting wooden steps. An untidy pile of cardboard boxes lies directly below the hole in the ceiling.
@@ -444,7 +462,7 @@ You are in a cramped cellar under the north end of the hall. Light filters weakl
    A ladder is leaning against the wall.
 
 > u
-[ North Hall                                            Score: 32  Moves: 80 ]
+[ North Hall                                            Score: 32  Moves: 84 ]
   You climb up the ladder to the room above.
 
   You are at the north end of the hall of the mansion. The front door
@@ -454,43 +472,43 @@ You are in a cramped cellar under the north end of the hall. Light filters weakl
    There is an opening in the floor close to your feet.
 
 > s
-[ South Hall                                            Score: 32  Moves: 81 ]
+[ South Hall                                            Score: 32  Moves: 85 ]
 This is a long hallway, extending almost the full length of the mansion from North to South. A few pictures hang on the walls, mostly portraits of ancestors down through the ages to the present time. A beautiful spiral staircase leads up to the second floor.
 
 > e
-[ Spacious Kitchen                                      Score: 32  Moves: 82 ]
+[ Spacious Kitchen                                      Score: 32  Moves: 86 ]
 The kitchen is filled with the sorts of objects and appliances that are found in most kitchens. A refrigerator and pantry are on the south wall and a large table dominates the centre of the room. Cupboards, drawers and shelves line the north wall, and the east window looks out onto a well-maintained vegetable garden.
 
    Mildred the Cook is here. She keeps a watchful eye on you.
 
 > s
-[ Sun Room                                              Score: 32  Moves: 83 ]
+[ Sun Room                                              Score: 32  Moves: 87 ]
 This room has been designed for summer living. Large windows on the south wall overlook a lush but overgrown garden, and a ceiling fan and wooden shutters ensure that the room is always cool. Solid cane chairs and a few coffee tables are scattered about.
 
 > s
-[ Back Porch                                            Score: 32  Moves: 84 ]
+[ Back Porch                                            Score: 32  Moves: 88 ]
 The porch looks clean and well-swept, devoid of the usual clutter and junk found on most back porches. Flowers and small shrubs planted in tubs provide a refreshing touch of greenery. To the west a shallow flight of stone steps leads into the garden.
 
 > w
-[ Back Yard                                             Score: 32  Moves: 85 ]
+[ Back Yard                                             Score: 32  Moves: 89 ]
 This section of the back yard has a flagstone path leading west towards a large garden. A faint breeze stirs the leaves of an apricot tree which shades the whole porch area.
 
 > w
-[ Untidy Garden                                         Score: 32  Moves: 86 ]
+[ Untidy Garden                                         Score: 32  Moves: 90 ]
   A light breeze suddenly extinguishes the candle.
 
 Being a holiday home, it's a long time since the grass has been mowed, making everything look neglected and overgrown.
 
 > w
-[ Large Garden                                          Score: 32  Moves: 87 ]
+[ Large Garden                                          Score: 32  Moves: 91 ]
 You are in a large and beautiful garden. You can hear water running to the southwest. The garden is full of flowers, all in various stages of bloom. A tall hedge surrounds most of the garden, but there is a gap to the southwest and the garden continues to the north along the side of the house.
 
 > sw
-[ By Garden Pond                                        Score: 32  Moves: 88 ]
+[ By Garden Pond                                        Score: 32  Moves: 92 ]
 This end of the garden is almost surrounded by a hedge. There is a large pond here, with a fountain in the centre, and some fish swimming about in the water.
 
 > drink water
-[ By Garden Pond                                        Score: 35  Moves: 89 ]
+[ By Garden Pond                                        Score: 35  Moves: 93 ]
 Cupping your hand, you scoop up the crystal water and drink it. It is very refreshing, and leaves a sweet taste in your mouth.
 
 Slowly, imperceptibly, you begin feeling a bit odd. The most peculiar sensation overwhelms you - as though everything around you is growing bigger....
@@ -499,13 +517,13 @@ Slowly, imperceptibly, you begin feeling a bit odd. The most peculiar sensation 
   You have been transformed into a small, furry wombat.
 
 > ne
-[ Large Garden                                          Score: 23  Moves: 90 ]
+[ Large Garden                                          Score: 23  Moves: 94 ]
 You scamper back to the garden on all fours, and as you glance up to the sky you notice a large black crow flying overhead.
 
 You are in a large and beautiful garden. You can hear water running to the southwest. The garden is full of flowers, all in various stages of bloom. A tall hedge surrounds most of the garden, but there is a gap to the southwest and the garden continues to the north along the side of the house.
 
 > n
-[ Secluded Corner                                       Score: 23  Moves: 91 ]
+[ Secluded Corner                                       Score: 23  Moves: 95 ]
   This area is very quiet except for the sounds of birdsong coming from the
   surrounding trees. Everything looks overgrown and neglected, and the
   grass has not been cut for a long time. Trees and shrubs grow in
@@ -514,19 +532,19 @@ You are in a large and beautiful garden. You can hear water running to the south
    You see the entrance to a large burrow in the hill.
 
 > enter burrow
-[ Cosy Burrow                                           Score: 23  Moves: 92 ]
+[ Cosy Burrow                                           Score: 23  Moves: 96 ]
   You scamper into the burrow.............
 
 This is a small burrow, tunnelled into the side of the mound. It has been made by an animal approximately your current size, and feels quite warm and cosy.
 
 > n
-[ Burrow End                                            Score: 23  Moves: 93 ]
+[ Burrow End                                            Score: 23  Moves: 97 ]
   The burrow here widens out into a circular shape, and you feel warm
   and comfortable.
    A brown wombat is curled up on a bed of leaves and grass.
 
 > tell wombat
-[ Burrow End                                            Score: 28  Moves: 94 ]
+[ Burrow End                                            Score: 28  Moves: 98 ]
 The Wombat rambles on about Princess Gertrude, reminiscing about the good old days when the Princess was a child, and how they used to play together in the garden. She adds wistfully that she hasn't seen Gertrude for the past few weeks, and wonders where she can be. Then, as an afterthought, she mentions that her back feels rather itchy.
 
 > pat wombat
@@ -535,7 +553,7 @@ You pat her back vigorously with your curved claws. She smiles and says... "If y
   "WHAT IS MY NAME?"
 
 wilhelmina
-[ Burrow End                                            Score: 34  Moves: 95 ]
+[ Burrow End                                            Score: 34  Moves: 99 ]
   The wombat drops something on the floor of the burrow.
 
   The burrow here widens out into a circular shape, and you feel warm
@@ -544,12 +562,1515 @@ wilhelmina
    You see three gold coins
 
 > get coins
-[ Burrow End                                            Score: 34  Moves: 96 ]
+[ Burrow End                                           Score: 34  Moves: 100 ]
 After some fumbling you manage to pick up the coins in one of your paws, and a slight tingling sensation spreads over your paw-pad and runs up your foreleg.
 
-> score
-Your score is 34 (out of 310 possible).
-You have visited 27 locations (out of 117 in the game)
+> s
+[ Cosy Burrow                                          Score: 34  Moves: 101 ]
+This is a small burrow, tunnelled into the side of the mound. It has been made by an animal approximately your current size, and feels quite warm and cosy.
 
-> 
+> exit
+[ Secluded Corner                                      Score: 34  Moves: 102 ]
+  You scuttle out of the burrow, and <<<<P-O-O-O-F>>>> - you appear to
+  be back to your old self again.
+
+  This area is very quiet except for the sounds of birdsong coming from the
+  surrounding trees. Everything looks overgrown and neglected, and the
+  grass has not been cut for a long time. Trees and shrubs grow in
+  profusion here, and a faint path through the grass running from north to
+  south is joined by an even fainter path from the west.
+   You see the entrance to a small burrow in a grassy mound.
+
+> s
+[ Large Garden                                         Score: 34  Moves: 103 ]
+You are in a large and beautiful garden. You can hear water running to the southwest. The garden is full of flowers, all in various stages of bloom. A tall hedge surrounds most of the garden, but there is a gap to the southwest and the garden continues to the north along the side of the house.
+
+> sw
+[ By Garden Pond                                       Score: 46  Moves: 104 ]
+  This end of the garden is almost surrounded by a hedge. There is a large
+  pond here, with a fountain in the centre, and some fish swimming about in
+  the water.
+   You see a battered matchbox
+      You see plenty of matches
+   You see an ancient sword
+   There is a pile of clothes here.
+   There is a pair of hiking boots.
+   There is a pair of secateurs here
+
+   You see a croquet mallet
+   You see a silver key
+
+   You see a fat candle
+   You see an insulated cooler
+
+> get all
+[ By Garden Pond                                       Score: 46  Moves: 105 ]
+You pick up the battered matchbox.
+You pick up the ancient sword.
+You pick up the ordinary clothes.
+You pick up the hiking boots.
+You pick up the pruning secateurs.
+You pick up the croquet mallet.
+You pick up the silver key.
+You pick up the fat candle.
+You pick up the insulated cooler.
+
+> wear clothes
+[ By Garden Pond                                       Score: 46  Moves: 106 ]
+You put on the clothes.
+
+> wear boots
+[ By Garden Pond                                       Score: 46  Moves: 107 ]
+You put on the boots.
+
+> throw coins in fountain
+[ Sunny Rome                                           Score: 46  Moves: 108 ]
+  As the coins land in the water it begins to bubble, and a strange mist
+  rises from the surface. You are soon engulfed by it, all vision and
+  sight completely muffled. The mist suddenly vanishes as quickly as it
+  appeared, and as you look around you discover you are no longer in the
+  garden - you have been magically teleported somewhere else..........
+
+You are standing close to a fountain in a place that looks remarkably like a village square on the outskirts of Rome. A wide road meanders northeast towards seven hills in the distance, and a smaller cobbled road runs south. To the east is a cafe, but it must be a holiday or something, as everything looks locked up and deserted. The sun shines brilliantly from a clear blue sky, and pigeons wander about pecking at scraps of food.
+
+      You see three gold coins
+
+> get coins
+[ Sunny Rome                                           Score: 46  Moves: 109 ]
+You pick up the coins, and a slight tingling sensation spreads over the palm of your hand and runs up your forearm.
+
+> e
+[ Cafe Doors                                           Score: 46  Moves: 110 ]
+You are standing in front of the cafe doors, which are closed. A sign has been tacked to one of the doors and a doormat lies at your feet.
+
+> look under doormat
+[ Cafe Doors                                           Score: 46  Moves: 111 ]
+  You lift up the doormat and find a key underneath.
+
+> get brass key
+[ Cafe Doors                                           Score: 46  Moves: 112 ]
+You pick up the brass key.
+
+> w
+[ Sunny Rome                                           Score: 46  Moves: 113 ]
+You are standing close to a fountain in a place that looks remarkably like a village square on the outskirts of Rome. A wide road meanders northeast towards seven hills in the distance, and a smaller cobbled road runs south. To the east is a cafe, but it must be a holiday or something, as everything looks locked up and deserted. The sun shines brilliantly from a clear blue sky, and pigeons wander about pecking at scraps of food.
+
+> ne
+[ Road To Foothills                                    Score: 46  Moves: 114 ]
+You are on a broad road winding gradually upwards towards some green hills in the distance.
+
+> nw
+[ Path To Hills                                        Score: 46  Moves: 115 ]
+This is a well-defined path climbing steadily northwards into the hills. The air smells fresh and clean, and the scent of wildflowers drifts everywhere.
+
+> n
+[ Track To Mountains                                   Score: 46  Moves: 116 ]
+The mountain track is much narrower here, and climbs steadily upwards at a sharp angle. To the east you catch a glimpse of green valleys and small cottages which dot the landscape.
+
+> e
+[ Deep Valley                                          Score: 46  Moves: 117 ]
+This valley lies between the ridges of two mountains to the north and south. Here and there you see a farm or cottage, and some sheep graze higher up the side of a hill. The path continues eastwards.
+
+> e
+[ Green Valley                                         Score: 46  Moves: 118 ]
+This narrow valley is more secluded than the one to the west. No dwellings are visible, and you have the feeling of total solitude. You see a building further down the valley, along a track running between two low hills to the southwest.
+
+> sw
+[ Ruined Cottage                                       Score: 46  Moves: 119 ]
+You stand outside the ruins of a tiny cottage. Whoever lived here planted a rambling rose long ago, and the creeper has certainly rambled over everything in sight. The fallen masonry is covered with the creeper, and roses fill the air with their rich perfume.
+
+> pick rose
+[ Ruined Cottage                                       Score: 48  Moves: 120 ]
+Using the secateurs you carefully pick a rose. YEEEEOOOWWWWWWCCHHH!!! Your hands are badly scratched on the thorns, and blood wells from a deep cut between your fingers.
+
+> ne
+[ Green Valley                                         Score: 48  Moves: 121 ]
+This narrow valley is more secluded than the one to the west. No dwellings are visible, and you have the feeling of total solitude. You see a building further down the valley, along a track running between two low hills to the southwest.
+
+> w
+[ Deep Valley                                          Score: 48  Moves: 122 ]
+This valley lies between the ridges of two mountains to the north and south. Here and there you see a farm or cottage, and some sheep graze higher up the side of a hill. The path continues eastwards.
+
+> w
+[ Track To Mountains                                   Score: 48  Moves: 123 ]
+The mountain track is much narrower here, and climbs steadily upwards at a sharp angle. To the east you catch a glimpse of green valleys and small cottages which dot the landscape.
+
+> s
+[ Path To Hills                                        Score: 48  Moves: 124 ]
+This is a well-defined path climbing steadily northwards into the hills. The air smells fresh and clean, and the scent of wildflowers drifts everywhere.
+
+> se
+[ Road To Foothills                                    Score: 48  Moves: 125 ]
+You are on a broad road winding gradually upwards towards some green hills in the distance.
+
+> sw
+[ Sunny Rome                                           Score: 48  Moves: 126 ]
+You are standing close to a fountain in a place that looks remarkably like a village square on the outskirts of Rome. A wide road meanders northeast towards seven hills in the distance, and a smaller cobbled road runs south. To the east is a cafe, but it must be a holiday or something, as everything looks locked up and deserted. The sun shines brilliantly from a clear blue sky, and pigeons wander about pecking at scraps of food.
+
+> s
+[ Cobbled Road                                         Score: 48  Moves: 127 ]
+The cobbled road ends here in a cul-de-sac with shops on most sides, which all appear to be closed and shuttered due to the holiday. You see an ivy-covered archway in a high stone wall to the east.
+
+> e
+[ Sunny Courtyard                                      Score: 48  Moves: 128 ]
+This walled courtyard is the outdoor area of a restaurant to the east, which is closed. Tables and chairs fill the area, and geraniums spill from large ceramic pots close to the walls. The sun blazes down from a clear blue sky, and you squint in the bright light. An archway in the wall opens to the south.
+
+> s
+[ Shaded Courtyard                                     Score: 48  Moves: 129 ]
+  A large tree grows at the centre of this courtyard, covering the whole
+  area with welcome shade. A grapevine grows over the stone walls, and a
+  gate to the west is locked, as is a door to the south. Tables and chairs
+  are randomly placed on the flagstone floor, and at first glance the
+  courtyard appears deserted.
+   You see someone sitting at a table.
+
+> give blood to stranger
+
+[ Shaded Courtyard                                     Score: 58  Moves: 130 ]
+The stranger's face lights up with pleasure as he takes the blood from your hand and pops it into his mouth. "That will tide me over till tonight", he says with a smirk, and mangles your poor hand in a grateful handshake. Then he whirls out of the courtyard with an elegant flourish of his silk-lined cloak. You see something propped in the corner that was hidden by the folds of his long black cloak.
+
+> get scythe
+[ Shaded Courtyard                                     Score: 58  Moves: 131 ]
+You pick up the sharp scythe.
+
+> n
+[ Sunny Courtyard                                      Score: 58  Moves: 132 ]
+This walled courtyard is the outdoor area of a restaurant to the east, which is closed. Tables and chairs fill the area, and geraniums spill from large ceramic pots close to the walls. The sun blazes down from a clear blue sky, and you squint in the bright light. An archway in the wall opens to the south.
+
+> w
+[ Cobbled Road                                         Score: 58  Moves: 133 ]
+The cobbled road ends here in a cul-de-sac with shops on most sides, which all appear to be closed and shuttered due to the holiday. You see an ivy-covered archway in a high stone wall to the east.
+
+> n
+[ Sunny Rome                                           Score: 58  Moves: 134 ]
+You are standing close to a fountain in a place that looks remarkably like a village square on the outskirts of Rome. A wide road meanders northeast towards seven hills in the distance, and a smaller cobbled road runs south. To the east is a cafe, but it must be a holiday or something, as everything looks locked up and deserted. The sun shines brilliantly from a clear blue sky, and pigeons wander about pecking at scraps of food.
+
+> ne
+[ Road To Foothills                                    Score: 58  Moves: 135 ]
+You are on a broad road winding gradually upwards towards some green hills in the distance.
+
+> nw
+[ Path To Hills                                        Score: 58  Moves: 136 ]
+This is a well-defined path climbing steadily northwards into the hills. The air smells fresh and clean, and the scent of wildflowers drifts everywhere.
+
+> n
+[ Track To Mountains                                   Score: 58  Moves: 137 ]
+The mountain track is much narrower here, and climbs steadily upwards at a sharp angle. To the east you catch a glimpse of green valleys and small cottages which dot the landscape.
+
+> n
+[ Cliff Path                                           Score: 58  Moves: 138 ]
+You are on a long winding track through the mountains, heading towards a high cliff. The track is rough and uneven, and you stumble often over tree roots and rocks as you climb steadily upwards through a lightly forested area on the side of a steep mountain.
+
+> ne
+[ Eastern Edge of Chasm                                Score: 58  Moves: 139 ]
+The path ends abruptly here at the edge of a sheer cliff. A river glints far below at the bottom of a huge chasm, and across the chasm you can see the marks where an old bridge used to hang. The bridge has vanished entirely, and the chasm is far too wide for you to jump. A huge copper beech tree with rich brown leaves grows near the edge of the cliff. Large trees and bushes block any further progress to the north and east.
+
+> throw scythe across chasm
+[ Eastern Edge of Chasm                                Score: 58  Moves: 140 ]
+  You throw the sharp scythe.
+  It flies through the air in a graceful arc, and lands on the opposite side of the chasm in a small puff of dust.
+
+> throw sword across chasm
+[ Eastern Edge of Chasm                                Score: 46  Moves: 141 ]
+  You throw the ancient sword.
+  It flies through the air in a graceful arc, and lands on the opposite side of the chasm in a small puff of dust.
+
+> throw mallet across chasm
+[ Eastern Edge of Chasm                                Score: 46  Moves: 142 ]
+  You throw the croquet mallet.
+  It flies through the air in a graceful arc, and lands on the opposite side of the chasm in a small puff of dust.
+
+> throw cooler across chasm
+[ Eastern Edge of Chasm                                Score: 46  Moves: 143 ]
+ You throw the insulated cooler.
+ You watch the cooler fly across the chasm and land close to the cliff edge on the other side, fortunately not sliding into the chasm.
+
+> climb tree
+[ In Tree                                              Score: 46  Moves: 144 ]
+  You climb up through the leafy branches of the old beech tree.
+
+You are among the lower branches, still quite close to the ground. The foliage is very dense here, so you only catch glimpses of the surrounding view between leaf-covered branches.
+
+> climb tree
+[ Fork In Tree                                         Score: 46  Moves: 145 ]
+  You climb up through the leafy branches of the old beech tree.
+
+You are sitting in a fork up in the tree. The huge trunk splits in two here, forming a comfortable resting-place. You sit back for a while to catch your breath and admire the scenery spread out below.
+
+> climb tree
+[ Top of Tree                                          Score: 46  Moves: 146 ]
+  You climb up through the leafy branches of the old beech tree.
+
+  You are at the very top of the beech tree. You can see a deep chasm to
+  the west, and green valleys with some cottages nestling on their flanks
+  to the south. Further south the path turns into a road, which leads
+  towards a large town.
+   You see a jewel case wedged tightly between two branches.
+
+> unlock case with brass key
+[ Top of Tree                                          Score: 46  Moves: 147 ]
+You unlock the case with the key.
+
+> open case
+[ Top of Tree                                          Score: 56  Moves: 148 ]
+You have opened the case.
+Inside, you see the following:
+   You see a diamond ring.
+
+> get ring
+[ Top of Tree                                          Score: 56  Moves: 149 ]
+You pick up the diamond ring.
+
+> d
+[ Fork In Tree                                         Score: 56  Moves: 150 ]
+You are sitting in a fork up in the tree. The huge trunk splits in two here, forming a comfortable resting-place. You sit back for a while to catch your breath and admire the scenery spread out below.
+
+> d
+[ In Tree                                              Score: 56  Moves: 151 ]
+You are among the lower branches, still quite close to the ground. The foliage is very dense here, so you only catch glimpses of the surrounding view between leaf-covered branches.
+
+> d
+[ Eastern Edge of Chasm                                Score: 56  Moves: 152 ]
+The path ends abruptly here at the edge of a sheer cliff. A river glints far below at the bottom of a huge chasm, and across the chasm you can see the marks where an old bridge used to hang. The bridge has vanished entirely, and the chasm is far too wide for you to jump. A huge copper beech tree with rich brown leaves grows near the edge of the cliff. Large trees and bushes block any further progress to the north and east.
+
+> get vine
+[ Eastern Edge of Chasm                                Score: 56  Moves: 153 ]
+You pick up the long vine.
+
+> swing across chasm
+[ Western Edge of Chasm                                Score: 71  Moves: 154 ]
+  Hanging onto the vine, you swing across the chasm to the other side.
+
+  You are standing on the edge of a cliff, with a river running far below
+  in a deep chasm. A large beech tree grows on the other side of the chasm,
+  and a path continues northwards down a small hill. A faint track is barely
+  discernible to the southwest.
+   You see an ancient sword
+   There is a gigantic fire-breathing Dragon here.
+   You see a croquet mallet
+   You see a long-handled scythe
+   You see an insulated cooler
+
+> drop vine
+[ Western Edge of Chasm                                Score: 71  Moves: 155 ]
+You release your grip on the vine and watch it swing back towards the tree.
+
+> get sword
+[ Western Edge of Chasm                                Score: 71  Moves: 156 ]
+You pick up the ancient sword.
+
+> attack dragon with sword
+[ Western Edge of Chasm                                Score: 71  Moves: 157 ]
+The dragon roars, and covers you in a thick cloud of black smoke. You cough and splutter as you charge towards him.
+
+You manage to plunge your sword through the scales covering the Dragon's neck, but the blow is not fatal.
+
+As you thrust at the Dragon with your sword he blows a cloud of smoke towards you. With a final desperate effort you plunge the sword through the hard scales of his body. He gives a startled roar and staggers backwards, slipping and falling over the edge of the cliff. You hear a distant splash as his body lands in the river below, and peering into the chasm you see the Dragon swimming strongly towards the opposite shore.
+
+> get scythe
+[ Western Edge of Chasm                                Score: 71  Moves: 158 ]
+You pick up the sharp scythe.
+
+> get mallet
+[ Western Edge of Chasm                                Score: 71  Moves: 159 ]
+You pick up the croquet mallet.
+
+> get cooler
+[ Western Edge of Chasm                                Score: 71  Moves: 160 ]
+You pick up the insulated cooler.
+
+> sw
+[ Narrow Gorge                                         Score: 71  Moves: 161 ]
+You are in a narrow tree-filled gorge between mountains to the west and a deep chasm somewhere to the east. It is cool and shady here, and you walk on feeling refreshed.
+
+> s
+[ Winding Track                                        Score: 71  Moves: 162 ]
+You are walking slightly downhill along a winding track which twists and turns from north to west between mountains to the west and a chasm to the east.
+
+> w
+[ Grassy Meadow                                        Score: 71  Moves: 163 ]
+The winding track ends in this tiny meadow in the centre of a small valley encircled by mountains. The grass is lush and green, brushing against your knees as you walk.
+
+> cut grass
+[ Grassy Meadow                                        Score: 75  Moves: 164 ]
+Working quickly with the scythe you cut into a patch of long grass at the centre of the meadow. Underneath you find something that was hidden from view by the long grass.
+
+  The winding track ends in this tiny meadow in the centre of a small
+  valley encircled by mountains. The grass is lush and green, brushing
+  against your knees as you walk.
+   You see a tattered leaflet
+
+> get leaflet
+[ Grassy Meadow                                        Score: 75  Moves: 165 ]
+You pick up the tattered leaflet.
+
+> read leaflet
+[ Grassy Meadow                                        Score: 75  Moves: 166 ]
+  The leaflet contains instructions for operating a magic carpet:-
+     ┌──┐─────---───┬┬──────┬───────--- ────┬┬───-----────╥──┌──┐
+     |                        FLYING HIGH!                      │
+     ╞                                                          ⌡
+     │             Off to a flying start in 5 easy steps:-      │
+     ⌠                                                          ╡
+     │  1) You must have in your possession a magic carpet/rug. ╡
+     ╞  2) UNROLL CARPET and place it on the ground.            │
+     │  3) SIT ON CARPET.                                       │
+     !  4) FLY CARPET to take off.                              )
+     │  5) Use compass directions when airborne.                ┤
+     │  6) LAND CARPET will land the carpet/rug safely.         │
+     │  7) LEAVE carpet to get off.                             │
+     |                                                          !
+     └────----──╨───────╨───┴───----───┴┴─ ┴─────-─---──╨───╨───┘
+
+> drop scythe
+[ Grassy Meadow                                        Score: 75  Moves: 167 ]
+You drop the scythe.
+
+> e
+[ Winding Track                                        Score: 75  Moves: 168 ]
+You are walking slightly downhill along a winding track which twists and turns from north to west between mountains to the west and a chasm to the east.
+
+> n
+[ Narrow Gorge                                         Score: 75  Moves: 169 ]
+You are in a narrow tree-filled gorge between mountains to the west and a deep chasm somewhere to the east. It is cool and shady here, and you walk on feeling refreshed.
+
+> ne
+[ Western Edge of Chasm                                Score: 75  Moves: 170 ]
+You are standing on the edge of a cliff, with a river running far below in a deep chasm. A large beech tree grows on the other side of the chasm, and a path continues northwards down a small hill. A faint track is barely discernible to the southwest.
+
+> n
+[ Path Down Hill                                       Score: 75  Moves: 171 ]
+The path meanders downhill towards the northwest, passing through an old grove of olive trees.
+
+> nw
+[ Bottom Of Hill                                       Score: 75  Moves: 172 ]
+Here at the bottom of the hill the path flattens out to the north, and rises gently to climb up a small hill to the southeast.
+
+> n
+[ Entrance To Hedge Maze                               Score: 75  Moves: 173 ]
+  There is a thick hedge here blocking your travel northeast and north,
+  but there is a small gap in the hedge directly east, and a narrow path
+  continues to the northwest. A rocky ridge with many scattered boulders
+  slopes up sharply to the west.
+   A wizened old Hag blocks any progress to the northwest.
+
+> give rose to hag
+[ Entrance To Hedge Maze                               Score: 83  Moves: 174 ]
+You offer the Hag the rose you picked at the ruined cottage, and her eyes light up with delight and gratitude as she accepts your small gift. "It has been many years since anyone has given me such a token of affection", she murmurs, and bends her head forwards to smell the fragrant perfume from the rose. As she lifts her head, you are transfixed by the complete transformation in her appearance. She has changed back to her real form - a beautiful young peasant girl glowing with health and vitality. She kisses you on the cheek and waves farewell as she runs towards the distant hills and home.
+
+> nw
+[ At Stone Wall                                        Score: 83  Moves: 175 ]
+  You are in a small sandy area where a few stunted trees struggle for
+  survival. To the west a stony track passes through an open gate. A high
+  wall built from massive stone blocks curves in front of you to the north,
+  and the tall hedge is still in evidence to the east. A ridge of fallen
+  boulders lies to the south, and a track passes through to the southeast.
+   A heavy wooden door is set into the wall.
+
+> w
+[ Empty Field                                          Score: 83  Moves: 176 ]
+An empty field of flattened wheat stubble stretches in all directions, bounded by a barbed wire fence. A few oddly shaped boulders are scattered about the field, weathered by the wind and rain. You can leave by an open gate to the east, or follow a faint track which runs southwards through the wheat stalks.
+
+> s
+[ At Strange Boulders                                  Score: 83  Moves: 177 ]
+  This is a cleared area between a rocky cliff to the west and a tall
+  ridge of fallen boulders to the east. A mountain range rises sharply
+  to the south, forming a natural barrier in that direction. The ground
+  here is sandy, and massive rocks lie scattered about, as though
+  dropped randomly by a giant hand. They have been eroded by the wind
+  and rain into fantastic shapes, and there are so many that you have to
+  stoop and twist to walk between them. A trail of footprints is clearly
+  visible in the slightly damp earth.
+   You see a dusty rolled carpet.
+
+> get carpet
+[ At Strange Boulders                                  Score: 83  Moves: 178 ]
+You pick up the rolled carpet.
+
+> follow footprints
+[ Hidden Garden                                        Score: 86  Moves: 179 ]
+You follow the footprints into the maze of tunnels between and under the boulders. In places you have to bend almost double to avoid cracking your head on projecting lumps of rock. After climbing down some steps cut into the sheer face of a particularly large boulder, you at last emerge into the sunlight on the far side of the boulders.
+
+This lush garden is like paradise! Hidden deep in a circular valley and completely surrounded by a ridge of rocks, its abundance of flowers and trees amazes you. An underground spring bubbles up near your feet, which provides the necessary water for all this greenery. The spring water also feeds a small lily pond in a corner of the garden. From this side of the ridge a way through the fallen boulders is clearly visible to the west.
+
+> w
+[ At Strange Boulders                                  Score: 86  Moves: 180 ]
+This is a cleared area between a rocky cliff to the west and a tall ridge of fallen boulders to the east. A mountain range rises sharply to the south, forming a natural barrier in that direction. The ground here is sandy, and massive rocks lie scattered about, as though dropped randomly by a giant hand. They have been eroded by the wind and rain into fantastic shapes, and there are so many that you have to stoop and twist to walk between them. A trail of footprints is clearly visible in the slightly damp earth.
+
+> unroll carpet
+[ At Strange Boulders                                  Score: 86  Moves: 181 ]
+  You unroll the carpet and place it carefully on the ground.
+
+> sit on carpet
+[ On Carpet                                            Score: 86  Moves: 182 ]
+You settle yourself down on the carpet, trying to find a comfortable position.
+
+  You are sitting on a magic Persian carpet which is lying on the ground.
+
+> fly carpet
+[ On Carpet In Clouds                                  Score: 89  Moves: 183 ]
+The carpet quivers a bit, then takes off, soaring easily upwards through the sky. It takes you straight as an arrow toward the clouds, and then slows down, hovering quietly over the landscape far below.
+
+The carpet hovers high in the air close to some fluffy white clouds, and to your amazement you realize that the corny old proverb is true - most of the clouds have a silver lining. Far below is the hedge maze, and you can just make out the hills and valleys which lie to the north of sunny Rome. You feel very tranquil up here, far away from the cares and worries of the earth below.
+
+> nw
+[ On Carpet By Shed                                    Score: 89  Moves: 184 ]
+The carpet takes off and flies over a patchwork of green fields and trees. You see small hamlets and the occasional farm beyond the swept-back fringe on the carpet's edge. At last the carpet lands in a herb garden surrounded by a brushwood fence, close to a small shed.
+
+You are sitting on a magic Persian carpet in the centre of a magnificent herb garden.
+
+> leave
+[ In Herb Garden                                       Score: 89  Moves: 185 ]
+  You are standing in an English country garden near a small shed. Herbs
+  grow all around you, and the air is fragrant with their smell.
+   There is a beautiful Persian carpet lying on the ground.
+
+> cut herbs
+[ In Herb Garden                                       Score: 89  Moves: 186 ]
+Overcome by an urge to do some gardening, you cut into the nearest bush of herbs and discover something hidden below the dense foliage.
+
+> get glove
+[ In Herb Garden                                       Score: 89  Moves: 187 ]
+You pick up the gardening glove.
+
+> wear glove
+[ In Herb Garden                                       Score: 89  Moves: 188 ]
+You put on the glove.
+
+> n
+[ In Garden Shed                                       Score: 89  Moves: 189 ]
+  You are in a small ramshackle garden shed. The unpainted wooden structure
+  is so weather-beaten that the walls are a uniform grey, and hardly
+  resemble wood at all.
+   You see a garden trowel ( on the floor )
+
+> get trowel
+[ In Garden Shed                                       Score: 89  Moves: 190 ]
+You pick up the garden trowel.
+
+> s
+[ In Herb Garden                                       Score: 89  Moves: 191 ]
+  You are standing in an English country garden near a small shed. Herbs
+  grow all around you, and the air is fragrant with their smell.
+   There is a beautiful Persian carpet lying on the ground.
+
+> sit on carpet
+[ On Carpet By Shed                                    Score: 89  Moves: 192 ]
+You settle yourself down on the carpet, trying to find a comfortable position.
+
+You are sitting on a magic Persian carpet in the centre of a magnificent herb garden.
+
+> fly carpet
+[ On Carpet In Clouds                                  Score: 89  Moves: 193 ]
+Nothing happens for a moment, then the carpet shudders and jerks upwards, nearly tipping you off. Up...up.... so high you can't see anything except white clouds below. After a while the carpet descends and flies southeast, back to its hovering position in the clouds.
+
+The carpet hovers high in the air close to some fluffy white clouds, and to your amazement you realize that the corny old proverb is true - most of the clouds have a silver lining. Far below is the hedge maze, and you can just make out the hills and valleys which lie to the north of sunny Rome. You feel very tranquil up here, far away from the cares and worries of the earth below.
+
+> get lining
+[ On Carpet In Clouds                                  Score: 98  Moves: 194 ]
+Very carefully you tear the lining away from the nearest cloud, and fold it into a neat square.
+
+> se
+[ On Carpet At Volcano                                 Score: 98  Moves: 195 ]
+The carpet turns and twists as it takes off, and soon you are flying over a large mountain range. You catch a glimpse of jagged peaks and craters as the carpet comes down for a rough landing, nearly tipping you over the edge. You have landed half-way up the side of a volcano.
+
+You are sitting on a magic Persian carpet, which has landed on the steep side of an active volcano.
+
+> leave
+[ On Volcano                                          Score: 112  Moves: 196 ]
+  You are standing on the side of an active volcano. A small amount of lava
+  bubbles slowly from the crater rim above, and flows down the side of the
+  volcano. From where you stand you can feel the tremendous heat coming
+  from the glowing lava.
+   You see a huge diamond ( on the ground )
+   There is a beautiful Persian carpet lying on the ground.
+
+> get diamond
+[ On Volcano                                          Score: 112  Moves: 197 ]
+  Fumbling a bit, you clumsily pick up the diamond in your gloved hand.
+
+> sit on carpet
+[ On Carpet At Volcano                                Score: 112  Moves: 198 ]
+You settle yourself down on the carpet, trying to find a comfortable position.
+
+You are sitting on a magic Persian carpet, which has landed on the steep side of an active volcano.
+
+> fly carpet
+[ On Carpet In Clouds                                 Score: 112  Moves: 199 ]
+The carpet turns and twists as it rises into the sky, flying over a large mountain range with jagged peaks and craters. Then it bounces about in the air nearly tipping you off, finally levelling out to hover above a familiar landscape.
+
+The carpet hovers high in the air close to some fluffy white clouds, and to your amazement you realize that the corny old proverb is true - most of the clouds have a silver lining. Far below is the hedge maze, and you can just make out the hills and valleys which lie to the north of sunny Rome. You feel very tranquil up here, far away from the cares and worries of the earth below.
+
+> s
+[ On Carpet In Desert                                 Score: 112  Moves: 200 ]
+The carpet takes off and within minutes you are flying over a vast expanse of burning desert sand. Soon the carpet descends and lands on a convenient sand dune, from where you see the desert stretching to the horizon in all directions.
+
+You are sitting on a magic Persian carpet. The air seems to shimmer in the heat radiating up from the hot sand.
+
+> leave
+[ In Desert                                           Score: 112  Moves: 201 ]
+On top of a huge sand dune. There is nothing but sand for miles around, except for a small oasis in one direction. The sun burns down relentlessly.
+
+   There is a beautiful Persian carpet lying on the ground.
+
+> dig
+[ In Desert                                           Score: 129  Moves: 202 ]
+You dig around in the fine warm sand until suddenly...Eureka! The trowel strikes against something hard which was buried underneath.
+
+> get orb
+[ In Desert                                           Score: 129  Moves: 203 ]
+  The diamond seems quite cool now.
+
+You pick up the magic orb.
+
+> sit on carpet
+[ On Carpet In Desert                                 Score: 129  Moves: 204 ]
+You settle yourself down on the carpet, trying to find a comfortable position.
+
+You are sitting on a magic Persian carpet. The air seems to shimmer in the heat radiating up from the hot sand.
+
+> fly carpet
+[ On Carpet In Clouds                                 Score: 129  Moves: 205 ]
+The carpet rises quickly above the desert. It turns left, then right, then heads off in a northerly direction, soon decreasing speed as it returns to its hovering position.
+
+The carpet hovers high in the air close to some fluffy white clouds, and to your amazement you realize that the corny old proverb is true - most of the clouds have a silver lining. Far below is the hedge maze, and you can just make out the hills and valleys which lie to the north of sunny Rome. You feel very tranquil up here, far away from the cares and worries of the earth below.
+
+> e
+[ On Carpet In Jungle Clearing                        Score: 129  Moves: 206 ]
+Nothing happens for a few seconds, then the carpet quivers and rises upwards. Soon you are flying over lush green scenery, and peering over the edge of the carpet you can see the hazy outlines of a dense tropical jungle below. The carpet slowly descends......
+
+  The carpet settles down in the centre of a tiny jungle clearing.
+
+You are sitting on a magic Persian carpet, in a tiny clearing in the dense jungle. There is lush vegetation all about you, and the air is hot and steamy. You see a flash of red from something growing at the edge of the jungle.
+
+> leave
+[ By Carpet In Jungle                                 Score: 129  Moves: 207 ]
+  You are surrounded by lush vegetation which is dense and almost
+  impenetrable. It is extremely hot and humid here, and there seems to be
+  no way out except via the trusty magic carpet. There is a strange plant
+  growing here.
+   You see the rare Devilblood plant growing here.
+   There is a beautiful Persian carpet lying on the ground.
+
+> pick plant
+[ By Carpet In Jungle                                 Score: 129  Moves: 208 ]
+  You gingerly use the secateurs to pick a sprig of the red herb.
+
+> sit on carpet
+[ On Carpet In Jungle Clearing                        Score: 129  Moves: 209 ]
+You settle yourself down on the carpet, trying to find a comfortable position.
+
+You are sitting on a magic Persian carpet, in a tiny clearing in the dense jungle. There is lush vegetation all about you, and the air is hot and steamy. You see a flash of red from something growing at the edge of the jungle.
+
+> fly carpet
+[ On Carpet In Clouds                                 Score: 129  Moves: 210 ]
+The carpet quivers and takes off. It turns, then banks sharply while you increase your grip on the fringing at the edge. You fly high above lush green scenery towards a more familiar landscape, then the carpet slows down and comes to a gentle halt in the clouds.
+
+The carpet hovers high in the air close to some fluffy white clouds, and to your amazement you realize that the corny old proverb is true - most of the clouds have a silver lining. Far below is the hedge maze, and you can just make out the hills and valleys which lie to the north of sunny Rome. You feel very tranquil up here, far away from the cares and worries of the earth below.
+
+> ne
+[ On Carpet At Small Island                           Score: 129  Moves: 211 ]
+The carpet takes off, travelling northeast over a vast stretch of water. Then it turns and flies downwards, coming to rest on a desert island.
+
+You are sitting on a magic Persian carpet on the beach of a tiny island. Small waves roll up the beach, and from here you can see most of the island.
+
+> leave
+[ Small Island                                        Score: 129  Moves: 212 ]
+  You are standing on the white beach of a small island. The sun shines
+  brightly and the aquamarine sea rolls up in lazy waves which break on
+  the shoreline. Seaweed and bits of debris have washed up on the beach
+  above the high-tide line.
+   There is a beautiful Persian carpet lying on the ground.
+
+> kick seaweed
+[ Small Island                                        Score: 129  Moves: 213 ]
+  You kick the seaweed and find something!!!
+
+> get book
+[ Small Island                                        Score: 129  Moves: 214 ]
+You pick up the child's book.
+
+> sit on carpet
+[ On Carpet At Small Island                           Score: 129  Moves: 215 ]
+You settle yourself down on the carpet, trying to find a comfortable position.
+
+You are sitting on a magic Persian carpet on the beach of a tiny island. Small waves roll up the beach, and from here you can see most of the island.
+
+> fly carpet
+[ On Carpet In Clouds                                 Score: 129  Moves: 216 ]
+The carpet takes off from the island, then circles and rises into layers of thick white cloud. It twists and turns as it travels southwest, then slowly descends to hover in the clouds above the landscape where you originally took off.
+
+The carpet hovers high in the air close to some fluffy white clouds, and to your amazement you realize that the corny old proverb is true - most of the clouds have a silver lining. Far below is the hedge maze, and you can just make out the hills and valleys which lie to the north of sunny Rome. You feel very tranquil up here, far away from the cares and worries of the earth below.
+
+> n
+[ On Carpet At North Pole                             Score: 129  Moves: 217 ]
+The carpet zooms off northwards, and after a few minutes you see snow-capped mountains glistening below you, blindingly white in the reflected sunlight. Gradually the carpet begins to descend, coming to rest near a small chalet surrounded by deep drifts of snow.
+
+You are sitting on a magic Persian carpet. There is snow all around and it is freezing cold here. There is a chalet a short distance away.
+
+> leave
+[ At North Pole                                       Score: 129  Moves: 218 ]
+  Snow and ice cover the ground in every direction. It is freezing here,
+  and your breath comes out in cloudy wisps as it hits the chilled air.
+  There is a chalet in the distance, but the snow looks thick, deep and
+  dangerous.
+   There is a beautiful Persian carpet lying on the ground.
+   There is something here concealed under the snow.
+
+> get something
+[ At North Pole                                       Score: 129  Moves: 219 ]
+You carefully scrape away the surrounding snow and pick up a round object.
+
+> sit on carpet
+[ On Carpet At North Pole                             Score: 129  Moves: 220 ]
+You settle yourself down on the carpet, trying to find a comfortable position.
+
+You are sitting on a magic Persian carpet. There is snow all around and it is freezing cold here. There is a chalet a short distance away.
+
+> fly carpet
+[ On Carpet In Clouds                                 Score: 131  Moves: 221 ]
+As you take off, a delicate snowflake flutters down from the sky and lands on the magic carpet.
+
+The carpet quivers and shakes, and you hold on tightly as it takes off again. It rises rapidly into the air, then turns and heads south, until it hovers over a much warmer landscape than the one you just left.
+
+The carpet hovers high in the air close to some fluffy white clouds, and to your amazement you realize that the corny old proverb is true - most of the clouds have a silver lining. Far below is the hedge maze, and you can just make out the hills and valleys which lie to the north of sunny Rome. You feel very tranquil up here, far away from the cares and worries of the earth below.
+
+   A delicate snowflake  is here.
+
+> get snowflake
+[ On Carpet In Clouds                                 Score: 131  Moves: 222 ]
+You pick up the delicate snowflake.
+
+> open cooler
+[ On Carpet In Clouds                                 Score: 131  Moves: 223 ]
+You have opened the cooler.
+
+> put snowflake in cooler
+[ On Carpet In Clouds                                 Score: 131  Moves: 224 ]
+You place the snowflake in the cooler.
+
+> close cooler
+[ On Carpet In Clouds                                 Score: 129  Moves: 225 ]
+You have closed the cooler.
+
+> land carpet
+[ On Carpet                                           Score: 129  Moves: 226 ]
+The carpet descends...down.. down, falling gently through the clouds. Then the carpet jerks slightly backwards, and lands.
+
+  You are sitting on a magic Persian carpet which is lying on the ground.
+
+> drop sprig
+[ On Carpet                                           Score: 129  Moves: 227 ]
+You drop the sprig.
+
+> leave
+[ At Strange Boulders                                 Score: 129  Moves: 228 ]
+  This is a cleared area between a rocky cliff to the west and a tall
+  ridge of fallen boulders to the east. A mountain range rises sharply
+  to the south, forming a natural barrier in that direction. The ground
+  here is sandy, and massive rocks lie scattered about, as though
+  dropped randomly by a giant hand. They have been eroded by the wind
+  and rain into fantastic shapes, and there are so many that you have to
+  stoop and twist to walk between them. A trail of footprints is clearly
+  visible in the slightly damp earth.
+   A beautiful carpet is lying on the ground.
+
+> follow footprints
+[ Hidden Garden                                       Score: 129  Moves: 229 ]
+You follow the footprints into the maze of tunnels between and under the boulders. In places you have to bend almost double to avoid cracking your head on projecting lumps of rock. After climbing down some steps cut into the sheer face of a particularly large boulder, you at last emerge into the sunlight on the far side of the boulders.
+
+This lush garden is like paradise! Hidden deep in a circular valley and completely surrounded by a ridge of rocks, its abundance of flowers and trees amazes you. An underground spring bubbles up near your feet, which provides the necessary water for all this greenery. The spring water also feeds a small lily pond in a corner of the garden. From this side of the ridge a way through the fallen boulders is clearly visible to the west.
+
+> get waterlily
+[ Hidden Garden                                       Score: 129  Moves: 230 ]
+You heave and tug at the lily. Suddenly it pulls free, and a few moments later you hear a peculiar gurgling noise as the water in the pond slowly begins draining away. After a few minutes the process is complete, and only a few solitary pools of water are left.
+
+> dig
+[ Hidden Garden                                       Score: 133  Moves: 231 ]
+You dig around in the oozing slime until the small trowel breaks under the strain of shifting all that heavy mud. But just as it falls apart in your hands you hear the soft "clink" of trowel against metal. The now-useless trowel disappears under the mud as you toss it aside and scrabble around frantically with your hands to uncover something small and shiny!
+
+> get earring
+[ Hidden Garden                                       Score: 133  Moves: 232 ]
+You pick up the gold earring.
+
+> w
+[ At Strange Boulders                                 Score: 133  Moves: 233 ]
+  This is a cleared area between a rocky cliff to the west and a tall
+  ridge of fallen boulders to the east. A mountain range rises sharply
+  to the south, forming a natural barrier in that direction. The ground
+  here is sandy, and massive rocks lie scattered about, as though
+  dropped randomly by a giant hand. They have been eroded by the wind
+  and rain into fantastic shapes, and there are so many that you have to
+  stoop and twist to walk between them. A trail of footprints is clearly
+  visible in the slightly damp earth.
+   A beautiful carpet is lying on the ground.
+
+> sit on carpet
+[ On Carpet                                           Score: 133  Moves: 234 ]
+You settle yourself down on the carpet, trying to find a comfortable position.
+
+  You are sitting on a magic Persian carpet which is lying on the ground.
+   You see a sprig of Devilblood
+
+> get sprig
+[ On Carpet                                           Score: 133  Moves: 235 ]
+You pick up the devilblood sprig.
+
+> n
+[ On Carpet In Forest                                 Score: 143  Moves: 236 ]
+Unexpectedly the orb begins to glow with a soft golden radiance which spreads out and envelopes both you and the carpet. Without warning the carpet takes off at a tremendous speed, and you just manage to grab the edges as it zooms upwards. The carpet soars over hills and valleys, over cities large and small, past mountain ranges and through clouds, until finally it lands in a dark and gloomy place.
+
+You are sitting on a magic carpet deep in a gloomy forest. There is a path to the south, running between twisted and blackened trees. The path to the north disappears deeper into the forest.
+
+> leave
+[ In Gloomy Forest                                    Score: 143  Moves: 237 ]
+As you step off the carpet there is a sudden gust of wind, and with a puff of foul-smelling smoke the carpet turns into a venomous snake which slithers into the forest. You stay motionless with shock for a few moments, until you start to feel the dank chill coming from the forest.
+
+You are in a dark and gloomy forest, surrounded by trees. The atmosphere here makes you feel apprehensive, and a shiver of foreboding runs down your spine.
+
+> read book
+[ In Gloomy Forest                                    Score: 143  Moves: 238 ]
+
+  MY FIRST SPELL BOOK.
+
+> s
+[ Grassy Path                                         Score: 143  Moves: 239 ]
+You are walking along a grassy path running south across a rickety bridge, and north towards a dark forest. There is no sound of birdsong, and all around you sense an eerie stillness. The only sound to break the silence is the murmur of running water to the south and somewhere off to the east.
+
+> e
+[ By Murmuring Stream                                 Score: 143  Moves: 240 ]
+The forest is greener here where you stand on the north bank of a stream. A path continues winding towards the southeast, sloping downwards as it enters a narrow gorge.
+
+> se
+[ On Riverbank                                        Score: 143  Moves: 241 ]
+You are further in the gorge now, standing on the northern bank of the river. It is much deeper and broader here, flowing swiftly westwards. To the northeast you hear the sound of falling water.
+
+> ne
+[ By Waterfall                                        Score: 143  Moves: 242 ]
+To the east the river tumbles over the edge of a cliff in a small but spectacular waterfall, and drops into a deep rock pool filled with cold champagne-coloured water. There is no obvious way past the waterfall, but huge moss-covered rocks to the northeast might provide a way out of the gorge.
+
+> drop all
+[ By Waterfall                                        Score: 143  Moves: 243 ]
+You drop the diamond.
+You drop the book.
+You drop the matchbox.
+You drop the key.
+You drop the leaflet.
+You drop the coins.
+You drop the sword.
+You drop the orb.
+You drop the sprig.
+You drop the secateurs.
+You drop the lining.
+You drop the mallet.
+You drop the key.
+You drop the plug.
+You drop the ring.
+You drop the candle.
+You drop the earring.
+You drop the cooler.
+You drop the ball.
+
+> remove boots
+[ By Waterfall                                        Score: 143  Moves: 244 ]
+You take off the boots.
+
+> dive into pool
+[ Swimming In Pool                                     Score: 71  Moves: 245 ]
+You take a deep breath, and execute a neat swallow dive into the pool. Turning quickly under the water, you return to the surface.
+
+You are in a cold pool close to the base of a cliff, where the water pours down in a liquid curtain. Ripples spread around you in ever-widening circles as you swim about.
+
+> d
+[ Underwater                                           Score: 71  Moves: 246 ]
+Swimming underwater about 7 feet below the surface of the pool. You can make out the ghostly shapes of large rocks below, and a few small fish swim past, gazing curiously at you.
+
+> d
+[ Pool Bottom                                          Score: 71  Moves: 247 ]
+  You have reached the bottom of the pool, about 15 feet below the
+  surface. Large rocks and pebbles lie strewn about, tumbled to smooth
+  round shapes by the relentless force of the river.
+   A rusted metal box is here
+
+> get box
+[ Pool Bottom                                          Score: 71  Moves: 248 ]
+You pick up the rusty box.
+
+> u
+[ Underwater                                           Score: 71  Moves: 249 ]
+Swimming underwater about 7 feet below the surface of the pool. You can make out the ghostly shapes of large rocks below, and a few small fish swim past, gazing curiously at you.
+
+> u
+[ Swimming In Pool                                     Score: 71  Moves: 250 ]
+You are in a cold pool close to the base of a cliff, where the water pours down in a liquid curtain. Ripples spread around you in ever-widening circles as you swim about.
+
+> get out
+[ By Waterfall                                        Score: 143  Moves: 251 ]
+  You clamber out of the rock pool, chilled to the bone. You sit by the
+  waterfall for a while, feeling the warmth of the sun.
+  Time passes...............
+  That's better! Feeling drier and warmer, you decide to continue with
+  your adventure.
+
+  To the east the river tumbles over the edge of a cliff in a small but
+  spectacular waterfall, and drops into a deep rock pool filled with cold
+  champagne-coloured water. There is no obvious way past the waterfall,
+  but huge moss-covered rocks to the northeast might provide a way out of
+  the gorge.
+   You see a huge diamond
+   You see a child's brightly-coloured book.
+   You see a battered matchbox
+      You see plenty of matches
+   You see a small brass key
+   You see a tattered leaflet
+   You see three gold coins
+   You see an ancient sword
+   You see a Magic Orb
+   You see a sprig of Devilblood
+   There is a pair of hiking boots.
+   There is a pair of secateurs here
+   There is a silver lining here.
+   You see a croquet mallet
+   You see a silver key
+   You see a plug shaped like a waterlily
+
+   You see a diamond ring.
+   You see a fat candle
+
+   There is an earring
+   You see an insulated cooler
+   There is a muddy ball here.
+
+> get all
+[ By Waterfall                                        Score: 143  Moves: 252 ]
+You pick up the huge diamond.
+You pick up the child's book.
+You pick up the battered matchbox.
+You pick up the brass key.
+You pick up the tattered leaflet.
+You pick up the gold coins.
+You pick up the ancient sword.
+You pick up the magic orb.
+You pick up the devilblood sprig.
+You pick up the hiking boots.
+You pick up the pruning secateurs.
+You pick up the silver lining.
+You pick up the croquet mallet.
+You pick up the silver key.
+You pick up the floral plug.
+You pick up the diamond ring.
+You pick up the fat candle.
+You pick up the gold earring.
+You pick up the insulated cooler.
+You pick up the muddy ball.
+
+> wear boots
+[ By Waterfall                                        Score: 143  Moves: 253 ]
+You put on the boots.
+
+> drop box
+[ By Waterfall                                        Score: 143  Moves: 254 ]
+You drop the box.
+
+> break box with mallet
+[ By Waterfall                                        Score: 163  Moves: 255 ]
+You viciously attack the box with the mallet, and the rusty metal disintegrates in a shower of reddish fragments. The croquet mallet looks even more battered and scratched than it did before, but at least it's still in one piece.
+
+> get sceptre
+[ By Waterfall                                        Score: 163  Moves: 256 ]
+You pick up the golden sceptre.
+
+> ne
+[ Steep path                                          Score: 163  Moves: 257 ]
+You scramble nimbly over the mossy boulders, hopping from rock to rock in your hiking boots.
+
+You are standing at the bottom of a steep path, angling up out of the gorge towards the northeast, and petering out at some mossy boulders to the southwest.
+
+> ne
+[ Gorge View                                          Score: 163  Moves: 258 ]
+Here on a rocky outcrop above the gorge you have a magnificent view of the waterfall below you to the southwest, and you catch glimpses of the river, sparkling in the sun as it snakes its way along the bottom of the gorge. Dense forest surrounds you, but you notice a gently sloping track leading southeast towards the river.
+
+> se
+[ Forest Glade                                        Score: 163  Moves: 259 ]
+You have come to a quiet glade in the forest. Everything seems hushed here, sounds muted by the surrounding trees. You are standing on the north bank of a wide river, at the edge of a shallow pool carved out of the rocks by the river. In the distance you can hear the faint sounds of rushing water as it plunges over a steep cliff somewhere to the west of you. The only way out is where you entered.
+
+> clean ball
+[ Forest Glade                                        Score: 171  Moves: 260 ]
+Crouching at the edge of the pool, you carefully remove several layers of mud from the ball. You continue cleaning and scraping it until all the mud has been washed off.
+
+> gaze into ball
+[ Forest Glade                                        Score: 176  Moves: 261 ]
+You gaze hopefully into the sparkling depths of the crystal ball. At first you see nothing, then the crystal clouds over and slowly clears again......You see the distorted image of a young woman and yourself standing side by side. The image slowly clouds over and disappears, and is gradually replaced by a fragmented image of children running....then the crystal clouds over once again and this time when it clears you see nothing except a faint pinkish splodge, which you soon realize is the palm of your left hand, refracted through the crystal.
+
+> nw
+[ Gorge View                                          Score: 176  Moves: 262 ]
+Here on a rocky outcrop above the gorge you have a magnificent view of the waterfall below you to the southwest, and you catch glimpses of the river, sparkling in the sun as it snakes its way along the bottom of the gorge. Dense forest surrounds you, but you notice a gently sloping track leading southeast towards the river.
+
+> sw
+[ Steep path                                          Score: 176  Moves: 263 ]
+You are standing at the bottom of a steep path, angling up out of the gorge towards the northeast, and petering out at some mossy boulders to the southwest.
+
+> sw
+[ By Waterfall                                        Score: 176  Moves: 264 ]
+You scramble nimbly over the mossy boulders, hopping from rock to rock in your hiking boots.
+
+To the east the river tumbles over the edge of a cliff in a small but spectacular waterfall, and drops into a deep rock pool filled with cold champagne-coloured water. There is no obvious way past the waterfall, but huge moss-covered rocks to the northeast might provide a way out of the gorge.
+
+   A heap of rusty fragments are scattered on the ground.
+
+> sw
+[ On Riverbank                                        Score: 176  Moves: 265 ]
+You are further in the gorge now, standing on the northern bank of the river. It is much deeper and broader here, flowing swiftly westwards. To the northeast you hear the sound of falling water.
+
+> nw
+[ By Murmuring Stream                                 Score: 176  Moves: 266 ]
+The forest is greener here where you stand on the north bank of a stream. A path continues winding towards the southeast, sloping downwards as it enters a narrow gorge.
+
+> w
+[ Grassy Path                                         Score: 176  Moves: 267 ]
+You are walking along a grassy path running south across a rickety bridge, and north towards a dark forest. There is no sound of birdsong, and all around you sense an eerie stillness. The only sound to break the silence is the murmur of running water to the south and somewhere off to the east.
+
+> n
+[ In Gloomy Forest                                    Score: 176  Moves: 268 ]
+You are in a dark and gloomy forest, surrounded by trees. The atmosphere here makes you feel apprehensive, and a shiver of foreboding runs down your spine.
+
+> drop sprig
+[ In Gloomy Forest                                    Score: 176  Moves: 269 ]
+You drop the sprig.
+
+> n
+[ In Gloomy Forest                                    Score: 176  Moves: 270 ]
+You are in a dark and gloomy forest, which has an unpleasant feel about it. The trees are twisted and misshapen, and the air here is damp and unnaturally cold.
+
+> n
+[ In Gloomy Forest                                    Score: 176  Moves: 271 ]
+You are in a dark and gloomy forest, which has an unpleasant feel about it. The trees are twisted and misshapen, and the air here is damp and unnaturally cold.
+
+> se
+[ In Gloomy Forest                                    Score: 176  Moves: 272 ]
+  You are in a dark and gloomy forest, which has an unpleasant feel about
+  it. The trees are twisted and misshapen, and the air here is damp and
+  unnaturally cold.
+   There is a metal trunk here.
+
+> break padlock with mallet
+[ In Gloomy Forest                                    Score: 176  Moves: 273 ]
+You smash the lock with one mighty blow. The lock disintegrates in a shower of rust which is lost in the moss and lichen of the forest floor. Unfortunately the old croquet mallet also falls apart and disintegrates.
+
+> open trunk
+[ In Gloomy Forest                                    Score: 187  Moves: 274 ]
+You have opened the trunk.
+Inside, you see the following:
+   One of the Royal family crowns is here ( in the trunk )
+
+> get crown
+[ In Gloomy Forest                                    Score: 187  Moves: 275 ]
+You pick up the jewelled crown.
+
+> wear crown
+[ In Gloomy Forest                                    Score: 187  Moves: 276 ]
+You put on the crown.
+
+> n
+[ In Gloomy Forest                                    Score: 187  Moves: 277 ]
+You are in a dark and gloomy forest, which has an unpleasant feel about it. The trees are twisted and misshapen, and the air here is damp and unnaturally cold.
+
+> w
+[ In Gloomy Forest                                    Score: 187  Moves: 278 ]
+  You are in a dark and gloomy forest, which has an unpleasant feel about
+  it. A sheer limestone cliff rises abruptly to the north, towering high
+  above you and blocking any further progress in that direction.
+   A large moss-covered boulder lies directly in your path.
+
+> wave sceptre
+[ In Gloomy Forest                                    Score: 192  Moves: 279 ]
+Without any warning twin beams of brilliant blue light flash out from the sapphires on both the crown and the sceptre, converging to strike the boulder squarely in the centre. The boulder splits in half with a terrible cracking sound, and you quickly jump out of the way as the two sections roll apart, away from the cliff.
+
+> drop all
+[ In Gloomy Forest                                    Score: 192  Moves: 280 ]
+You drop the diamond.
+You drop the book.
+You drop the matchbox.
+You drop the key.
+You drop the leaflet.
+You drop the coins.
+You drop the sword.
+You drop the orb.
+You drop the secateurs.
+You drop the lining.
+You drop the ball.
+You drop the key.
+You drop the plug.
+You drop the ring.
+You drop the sceptre.
+You drop the candle.
+You drop the earring.
+You drop the cooler.
+
+> remove crown
+[ In Gloomy Forest                                    Score: 192  Moves: 281 ]
+You take off the crown.
+
+> remove boots
+[ In Gloomy Forest                                    Score: 192  Moves: 282 ]
+You take off the boots.
+
+> get candle
+[ In Gloomy Forest                                    Score: 192  Moves: 283 ]
+You pick up the fat candle.
+
+> get matchbox
+[ In Gloomy Forest                                    Score: 192  Moves: 284 ]
+You pick up the battered matchbox.
+
+> get silver key
+[ In Gloomy Forest                                    Score: 192  Moves: 285 ]
+You pick up the silver key.
+
+> get match
+[ In Gloomy Forest                                    Score: 192  Moves: 286 ]
+  You take a match.
+
+> light match
+[ In Gloomy Forest                                    Score: 192  Moves: 287 ]
+  You light the match.
+
+> light candle
+[ In Gloomy Forest                                    Score: 192  Moves: 288 ]
+  You light the candle with the match, which then burns out.
+
+  You are in a dark and gloomy forest, which has an unpleasant feel about
+  it. A sheer limestone cliff rises abruptly to the north, towering high
+  above you and blocking any further progress in that direction.
+   You see a huge diamond
+   You see a child's brightly-coloured book.
+   You see a small brass key
+   You see a tattered leaflet
+   You see three gold coins
+   You see an ancient sword
+   You see a Magic Orb
+   There is a pair of hiking boots.
+   There is a pair of secateurs here
+   There is a silver lining here.
+   There is a shiny crystal ball here.
+   You see a plug shaped like a waterlily
+   You see a diamond ring.
+   You see a golden sceptre
+   There is an earring
+   One of the Royal family crowns is here
+   You see an insulated cooler
+   Two sections of a boulder have rolled away from the cliff face.
+
+> drop matchbox
+[ In Gloomy Forest                                    Score: 192  Moves: 289 ]
+You drop the matchbox.
+
+> crawl
+[ Dim Grotto                                           Score: 85  Moves: 290 ]
+Keeping your head low, you drop to the ground and squirm through the narrow opening on your stomach, using knees and elbows to move yourself forwards.
+
+You feel like the first intruder after many centuries into this small and stuffy little cave. A welcome breeze from outside stirs the stale air as you look about, and shadows from your candle flame dance and flicker across the cold limestone walls. It looks as though this tiny grotto might be a secret hiding-place or storeroom from times long past, although it's empty now except for an oak chest which occupies about a third of the cramped interior.
+
+> unlock chest with silver key
+[ Dim Grotto                                           Score: 85  Moves: 291 ]
+You unlock the chest with the key.
+
+> open chest
+[ Dim Grotto                                           Score: 90  Moves: 292 ]
+You have opened the chest.
+Inside, you see the following:
+   There is a strange metallic cloak
+
+> get cloak
+[ Dim Grotto                                           Score: 90  Moves: 293 ]
+You pick up the chain-mail cloak.
+
+> drop silver key
+[ Dim Grotto                                           Score: 90  Moves: 294 ]
+You drop the key.
+
+> crawl
+[ In Gloomy Forest                                    Score: 197  Moves: 295 ]
+Keeping your head low, you drop to the ground and squirm through the narrow opening on your stomach, using knees and elbows to move yourself forwards.
+
+  You are in a dark and gloomy forest, which has an unpleasant feel about
+  it. A sheer limestone cliff rises abruptly to the north, towering high
+  above you and blocking any further progress in that direction.
+   You see a huge diamond
+   You see a child's brightly-coloured book.
+   You see a battered matchbox
+      You see plenty of matches
+   You see a small brass key
+   You see a tattered leaflet
+   You see three gold coins
+   You see an ancient sword
+   You see a Magic Orb
+   There is a pair of hiking boots.
+   There is a pair of secateurs here
+   There is a silver lining here.
+   There is a shiny crystal ball here.
+   You see a plug shaped like a waterlily
+   You see a diamond ring.
+   You see a golden sceptre
+   There is an earring
+   One of the Royal family crowns is here
+   You see an insulated cooler
+   Two sections of a boulder have rolled away from the cliff face.
+
+> get all
+[ In Gloomy Forest                                    Score: 197  Moves: 296 ]
+You pick up the huge diamond.
+You pick up the child's book.
+You pick up the battered matchbox.
+You pick up the brass key.
+You pick up the tattered leaflet.
+You pick up the gold coins.
+You pick up the ancient sword.
+You pick up the magic orb.
+You pick up the hiking boots.
+You pick up the pruning secateurs.
+You pick up the silver lining.
+You pick up the crystal ball.
+You pick up the floral plug.
+You pick up the diamond ring.
+You pick up the golden sceptre.
+You pick up the gold earring.
+You pick up the jewelled crown.
+You pick up the insulated cooler.
+
+> wear boots
+[ In Gloomy Forest                                    Score: 197  Moves: 297 ]
+You put on the boots.
+
+> wear crown
+[ In Gloomy Forest                                    Score: 197  Moves: 298 ]
+You put on the crown.
+
+> wear cloak
+[ In Gloomy Forest                                    Score: 197  Moves: 299 ]
+You put on the cloak.
+
+> look
+[ In Gloomy Forest                                    Score: 197  Moves: 300 ]
+  You are in a dark and gloomy forest, which has an unpleasant feel about
+  it. A sheer limestone cliff rises abruptly to the north, towering high
+  above you and blocking any further progress in that direction.
+   Two sections of a boulder have rolled away from the cliff face.
+
+> look
+[ In Gloomy Forest                                    Score: 197  Moves: 301 ]
+  You are in a dark and gloomy forest, which has an unpleasant feel about
+  it. A sheer limestone cliff rises abruptly to the north, towering high
+  above you and blocking any further progress in that direction.
+   Two sections of a boulder have rolled away from the cliff face.
+
+> look
+[ In Gloomy Forest                                    Score: 197  Moves: 302 ]
+  You are in a dark and gloomy forest, which has an unpleasant feel about
+  it. A sheer limestone cliff rises abruptly to the north, towering high
+  above you and blocking any further progress in that direction.
+   Two sections of a boulder have rolled away from the cliff face.
+
+> look
+[ In Gloomy Forest                                    Score: 197  Moves: 303 ]
+  You are in a dark and gloomy forest, which has an unpleasant feel about
+  it. A sheer limestone cliff rises abruptly to the north, towering high
+  above you and blocking any further progress in that direction.
+   Two sections of a boulder have rolled away from the cliff face.
+
+> look
+[ In Gloomy Forest                                    Score: 197  Moves: 304 ]
+  You are in a dark and gloomy forest, which has an unpleasant feel about
+  it. A sheer limestone cliff rises abruptly to the north, towering high
+  above you and blocking any further progress in that direction.
+   Two sections of a boulder have rolled away from the cliff face.
+
+> e
+[ In Gloomy Forest                                    Score: 197  Moves: 305 ]
+You are in a dark and gloomy forest, which has an unpleasant feel about it. The trees are twisted and misshapen, and the air here is damp and unnaturally cold.
+
+> se
+[ In Gloomy Forest                                    Score: 197  Moves: 306 ]
+  A light breeze suddenly extinguishes the candle.
+
+You are in a dark and gloomy forest, which has an unpleasant feel about it. The trees are twisted and misshapen, and the air here is damp and unnaturally cold.
+
+> s
+[ In Gloomy Forest                                    Score: 197  Moves: 307 ]
+  You are in a dark and gloomy forest, surrounded by trees. The atmosphere
+  here makes you feel apprehensive, and a shiver of foreboding runs down
+  your spine.
+   You see a sprig of Devilblood
+
+> get sprig
+[ In Gloomy Forest                                    Score: 197  Moves: 308 ]
+You pick up the devilblood sprig.
+
+> s
+[ Grassy Path                                         Score: 197  Moves: 309 ]
+You are walking along a grassy path running south across a rickety bridge, and north towards a dark forest. There is no sound of birdsong, and all around you sense an eerie stillness. The only sound to break the silence is the murmur of running water to the south and somewhere off to the east.
+
+> s
+[ Rickety Bridge                                      Score: 197  Moves: 310 ]
+You are standing on a small wooden bridge which spans a stream. You peer over the edge and see the stream flowing swiftly underneath. The path continues to the south, and runs northwards into a gloomy forest.
+
+> s
+[ Close To Cottage                                    Score: 197  Moves: 311 ]
+  You are standing outside a small cottage in the middle of the forest. The
+  front door is slightly ajar and light spills out from the doorway.
+   A black serpent lies coiled in the middle of the path.
+
+> s
+[ Spell Room                                          Score: 197  Moves: 312 ]
+As you move towards the open door the serpent hisses a warning, then strikes. Fortunately the cloak you are wearing is excellent protection against its vicious fangs, and you pass unharmed into the cottage.
+
+  A bubbling cauldron hangs over a large open fire near the centre of the
+  room. Glancing quickly around you notice that every available shelf is
+  crammed with spells, magic potions and tattered scrolls. An antique desk
+  dominates the cramped room, it's surface also cluttered with various
+  scrolls and pieces of parchment.
+   There is a leather-bound volume ( on the desk )
+
+> open book
+[ Spell Room                                          Score: 197  Moves: 313 ]
+You have opened the book.
+Inside, you see the following:
+   first page
+   second page
+
+> read first page
+[ Spell Room                                          Score: 197  Moves: 314 ]
+                    To Find and Destroy Ye Olde Witch:
+                  ───────────────────────────────────── 1) This book must be in your possession. 2) You must be holding the Magic Orb called "Witchfinder". 3) You must be carrying a sprig of Devilblood herb. 4) Then utter the magic word "OWATTAGOOSIAM".
+
+> read second page
+[ Spell Room                                          Score: 197  Moves: 315 ]
+To Rescue a Royal Person from A Kidnapping: ─────────────────────────────────────────────────── 1) The kidnapper must be disposed of suitably. 2) Hold a snowflake, then ki.. ... ....
+
+At this point the writing becomes smudged and illegible, trailing off the bottom of the page.
+
+> e
+[ Cottage Kitchen                                     Score: 197  Moves: 316 ]
+The small kitchen is decorated in typical "cottage" style, very twee and pretentious. Fake oak beams pretend to support the ceiling, and a laminated table stands on wobbly legs in the centre of the room. Drawers are filled with the usual clutter, and strange jars and bottles are carelessly scattered on wide benches. A large wooden barrel stands in a shadowed corner.
+
+> owattagoosiam
+[ Cottage Kitchen                                     Score: 197  Moves: 317 ]
+  Suddenly the magic orb emits an eerie greenish glow.
+
+  Before you can do anything.......
+  A foul stench invades the room, and the Witch appears from nowhere.
+
+> owattagoosiam
+[ Cottage Kitchen                                     Score: 212  Moves: 318 ]
+You hold the orb and the sprig of herb above your head, and utter the magic word. The Witch cowers in a corner of the room, watching you malevolently. She screams "You'll never find the princess. Never... never...never...", then she slowly and silently fades away. Something drops to the floor with a clunk as the last bits of her torso disappear into thin air.
+
+  The small kitchen is decorated in typical "cottage" style, very twee and
+  pretentious. Fake oak beams pretend to support the ceiling, and a
+  laminated table stands on wobbly legs in the centre of the room. Drawers
+  are filled with the usual clutter, and strange jars and bottles are
+  carelessly scattered on wide benches. A large wooden barrel stands in a
+  shadowed corner.
+   An iron key lies on the ground.
+
+> get iron key
+[ Cottage Kitchen                                     Score: 212  Moves: 319 ]
+You pick up the iron key.
+
+> search powder
+[ Cottage Kitchen                                     Score: 216  Moves: 320 ]
+You reach into the barrel, and try to pick up some of the strange powder. It is very fine and slips through your fingers, but buried about halfway down you discover a whole piece of horn.
+
+> get horn
+[ Cottage Kitchen                                     Score: 216  Moves: 321 ]
+You pick up the unicorn horn.
+
+> s
+[ Cottage Lounge                                      Score: 225  Moves: 322 ]
+  The dominant colour here is black and......black. The lounge contains
+  only a few chairs and a sofa, and some objects are displayed at the far
+  side of the room.
+   There is a music box here ( on a table )
+
+> get music box
+[ Cottage Lounge                                      Score: 225  Moves: 323 ]
+You pick up the music box.
+
+> turn box
+[ Cottage Lounge                                      Score: 230  Moves: 324 ]
+  You turn the handle of the music box.
+
+               It plays a merry little tune.    
+                                            
+                                              
+                                          
+                                       
+                                 
+
+> nw
+[ Spell Room                                          Score: 230  Moves: 325 ]
+  A bubbling cauldron hangs over a large open fire near the centre of the
+  room. Glancing quickly around you notice that every available shelf is
+  crammed with spells, magic potions and tattered scrolls. An antique desk
+  dominates the cramped room, it's surface also cluttered with various
+  scrolls and pieces of parchment.
+   There is a leather-bound volume ( on the desk )
+
+> w
+[ Gloomy Passage                                      Score: 230  Moves: 326 ]
+You find yourself in a dreary little passage leading south and then curving sharply out of sight. It is dark and featureless, with only a glimmer of light seeping in from the spell room.
+
+> s
+[ Black Bedroom                                       Score: 232  Moves: 327 ]
+It is dark. You can't see anything.
+
+> get match
+[ Black Bedroom                                       Score: 232  Moves: 328 ]
+  You take a match.
+
+> light match
+[ Black Bedroom                                       Score: 232  Moves: 329 ]
+  You light the match.
+  The match emits a tiny glow, but it's not bright enough to illuminate the room.
+
+> light candle
+[ Black Bedroom                                       Score: 230  Moves: 330 ]
+  You light the candle with the match, which then burns out.
+
+This tiny bedroom is furnished entirely in stark, unrelieved black, and there are no windows at all in the black stone walls. Even the ceiling has been painted black, and the thick wool carpet covering the floor is a sombre shade of black. A strange mirror hangs on the south wall and most of the furniture is made from shiny black wood - a large four-poster bed (and mattress), a bedside table and a roomy wardrobe. No prizes for guessing the Witch's favourite colour.
+
+> open wardrobe
+[ Black Bedroom                                       Score: 235  Moves: 331 ]
+You open the wardrobe and a stream of creatures comes running, flying, hopping and crawling out. You catch a glimpse of bats, lizards, snakes, insects, butterflies, toads, and even a few goblins and elves, followed by a frog and a fairy. They crowd past you in a brilliant stream of moving colours and head out of the cottage towards the forest. The procession continues for a few moments until the wardrobe is empty.
+
+The fairy, who was keeping an eye on all the other creatures until the last toad had hopped off, pops her head around the door and thanks you profusely for rescuing them all. "The Witch captured us and locked us in her wardrobe to use in concocting her spells." She shudders dramatically. "She intended tearing my beautiful wings off to make one of her dreadful magic potions." She smiles and bids you goodbye before flying off to her home in the forest.
+
+> push mirror
+[ Entrance To Hedge Maze                              Score: 240  Moves: 332 ]
+You touch the mirror. It's reflective surface feels like jelly beneath your fingers, and your hand seems to slide through the glass. You pull your hand away for a moment, then try to squirm your entire body through the mirror. Good Grief! You've succeeded!
+
+There is a thick hedge here blocking your travel northeast and north, but there is a small gap in the hedge directly east, and a narrow path continues to the northwest. A rocky ridge with many scattered boulders slopes up sharply to the west.
+
+> nw
+[ At Stone Wall                                       Score: 240  Moves: 333 ]
+  You are in a small sandy area where a few stunted trees struggle for
+  survival. To the west a stony track passes through an open gate. A high
+  wall built from massive stone blocks curves in front of you to the north,
+  and the tall hedge is still in evidence to the east. A ridge of fallen
+  boulders lies to the south, and a track passes through to the southeast.
+   A heavy wooden door is set into the wall.
+
+> unlock door
+[ At Stone Wall                                       Score: 240  Moves: 334 ]
+You unlock the heavy door and push it. It slowly creaks open with a squeal of protest from the rusty hinges.
+
+> n
+[ Walled Garden                                       Score: 243  Moves: 335 ]
+This is a pleasant garden completely surrounded by a high stone wall. Wild grasses and flowers cover the ground and there is a pond in the middle surrounded by clumps of reeds. The only exit is through a stone archway in the wall, where a wooden door hangs sadly from broken hinges.
+
+   A cute small green frog is hopping about here.
+
+> open cooler
+[ Walled Garden                                       Score: 245  Moves: 336 ]
+You have opened the cooler.
+Inside, you see the following:
+   delicate snowflake
+
+> get snowflake
+[ Walled Garden                                       Score: 245  Moves: 337 ]
+You pick up the delicate snowflake.
+
+> kiss frog
+[ Walled Garden                                       Score: 265  Moves: 338 ]
+You bend down and kiss the frog. In the wink of an eye the frog changes to a beautiful Princess, who kisses you warmly, and says "Thank you so much. I thought I was doomed to live the rest of my life as a frog."
+
+> tell princess
+[ Walled Garden                                       Score: 275  Moves: 339 ]
+The Princess smiles, and starts to speak. "When I was locked up at the Witch's house, before she changed me into a frog, I overheard her telling someone about a strange magic word. It must be said backwards, somewhere in the maze. I think the word was "HOBGOBLIN", but I'm not certain."
+
+> give ring to princess
+[ Walled Garden                                       Score: 285  Moves: 340 ]
+Gertrude accepts the ring, and puts it on her finger. She hugs you briefly, then suggests you both hurry home to get her father's blessing.
+
+> s
+[ At Stone Wall                                       Score: 285  Moves: 341 ]
+  You are in a small sandy area where a few stunted trees struggle for
+  survival. To the west a stony track passes through an open gate. A high
+  wall built from massive stone blocks curves in front of you to the north,
+  and the tall hedge is still in evidence to the east. A ridge of fallen
+  boulders lies to the south, and a track passes through to the southeast.
+   There is an open archway in the stone wall.
+   Princess Gertrude is here, wearing an engagement ring.
+
+> se
+[ Entrance To Hedge Maze                              Score: 285  Moves: 342 ]
+  There is a thick hedge here blocking your travel northeast and north,
+  but there is a small gap in the hedge directly east, and a narrow path
+  continues to the northwest. A rocky ridge with many scattered boulders
+  slopes up sharply to the west.
+   Princess Gertrude is here, wearing an engagement ring.
+
+> e
+[ Twisting Hedge Maze                                 Score: 285  Moves: 343 ]
+You are lost in a maze of tall green hedges.
+   Princess Gertrude is here, wearing an engagement ring.
+
+> s
+[ Twisting Hedge Maze                                 Score: 285  Moves: 344 ]
+You are lost in a maze of tall green hedges.
+   Princess Gertrude is here, wearing an engagement ring.
+
+> se
+[ Open Area                                           Score: 285  Moves: 345 ]
+  You are in a large open area surrounded by a thick hedge on all sides.
+  This could be the centre of the maze, and there appears to be no way out.
+  The hedge seems to be closing in on you, as though the open area was
+  gradually getting smaller. The gap where you entered has vanished
+  completely.
+   Princess Gertrude is here, wearing an engagement ring.
+
+> nilbogboh
+[ Open Area                                           Score: 292  Moves: 346 ]
+You say the magic word backwards and a section of hedge to the north begins to shudder as green smoke curls upwards from the foliage. Behind the smoke you see a circular opening gradually forming in the spiky green leaves, and by the time the smoke clears there is a large hole in the centre of it.
+
+> n
+
+[ Happy Ever After!                                   Score: 310  Moves: 347 ]
+You both run swiftly through the opening, and find yourselves back in the Royal gardens.
+
+  Gertrude spots the King and Queen wandering sadly around, and quickly
+  tells her story. After much hugging and kissing they walk over to where
+  you wait. The Queen is overjoyed to see her daughter again, and the King
+  smiles broadly..........
+
+Then he tells you that your reward is his best holiday cottage high in the hills, and Gertrude's hand in marriage.
+
+Your adventure appears to have ended happily....now type SCORE <enter>.
+
+> score
+[ Happy Ending!                                       Score: 310  Moves: 347 ]
+Your score is 310 (out of 310 possible). You have visited 101 locations (out of 117 in the game)
+
+  Your adventure has ended, but you might like to know what happens further
+  into the future..........
+
+                                Postscript
+                  ┌────────────────────────────────────┐
+                  │        GERTIE and BERTIE           │
+                  │                                    │
+                  │   Were married, and had four       │
+                  │   lovely children. After the       │
+                  │   death of the King and Queen      │
+                  │   they ruled Gorrungah together.   │
+                  │                                    │
+                  │                                    │
+                  │  THEY LIVED HAPPILY EVER AFTER!    │
+                  └────────────────────────────────────┘
+
+  And as for Wilhelmina....well, she just sleeps most of the day.....
+
+***** You have won! *****
+
+Your score is 310 (out of 310 possible). You have visited 101 locations (out of 117 in the game)
+
+Would you like to restart, restore, undo, or quit? 
 <end of input>

@@ -1,10 +1,16 @@
+# Sanity Clause: complete route, 18/18 locations in five trips. Derived from the game data dump.
+# Trip 1: Queensland, Philippines, Singapore, New Guinea, Nicobar, the Syria/Greece/Italy/Alps/France/London side trips,
+# Azores, ending at St Paul Rock with the rock salt.
 # Trip 2: Caroline-Siberia (horses)-Russia-China (shanghaied)-Cape Verde-Brazil (drawing)-Chile-Peru (rabbit, pizza)-
 # Galapagos (tortoises)-Mexico (parasail)-Hollywood-Alaska-Hawaii-Danger Island (badge)-Antarctica, home via the translator.
-# Trip 3: Fiji-New Hebrides-Tasmania (devil)-Russia-Mongolia-Tibet (snowman)-Norway-Denmark (cat)-Germany (cow milk)-
-# ferry-Netherlands-London: the singing cat distracts the bobby and you take his bicycle (12/18).
-# Sanity Clause: partial route (4/18 locations: Queensland, Philippines, Santa house, Singapore),
-# trip 1 through New Guinea, Nicobar, Syria/Greece/Italy/Alps/France/London side trips, Azores,
-# ending at St Paul Rock with the rock salt. Derived from the game data dump.
+# Trip 3: Fiji-New Hebrides-Tasmania (devil)-Russia-Mongolia (portrait)-Tibet (snowman)-Norway-Denmark (cat)-Germany-
+# ferry-Netherlands-London (bobby's bicycle)-Observatory-Azores (ring)-St Paul (salt)-Brazil-New York (Nast)-Canada (elk)-
+# Hollywood-Star Trek detour-Hawaii (money)-Danger Island: the Mongolian portrait buys off the con artist, who hands over
+# a floppy; home by programming the Antarctic tent computer (14/18).
+# Trip 4: Pacific route again via Western Australia and Christmas Island, Nicobar, Greece/Italy (small key), London,
+# Azores, St Paul, Brazil, Venezuela, Haiti, Oz (salt for the wizard), Nome, Hawaii, Danger Island (erase the card game),
+# home via the crate's sunglasses on the reindeer (17/18).
+# Trip 5: Fiji (surf board), Guam (surf board under the runners), Tokyo (18/18), then score and the closing text.
 
 climb pole
 s
@@ -507,6 +513,9 @@ enter sleigh
 whistle
 w
 out
+e
+take portrait
+w
 enter sleigh
 whistle
 sw
@@ -559,3 +568,391 @@ turn rug
 chisel board with chunk
 give milk to cat
 get bicycle
+turn clock
+enter sleigh
+whistle
+sw
+out
+s
+e
+look
+pull fuse box
+open fuse box
+take fuse
+put coin in fuse box
+put fuse in fuse box
+close fuse box
+push fuse box
+n
+ride horse
+get ring
+enter sleigh
+whistle
+sw
+out
+take salt
+enter sleigh
+whistle
+sw
+out
+in
+throw rope at cable
+take comic book
+take drawing
+i
+enter sleigh
+whistle
+nw
+out
+enter
+in
+tell nast
+tell nast
+tell nast
+show drawing
+w
+enter sleigh
+whistle
+nw
+out
+show book to reindeer
+enter sleigh
+whistle
+sw
+out
+n
+n
+give salt to elk
+s
+put elk in trace
+enter sleigh
+whistle
+w
+n
+tell director
+y
+look
+n
+look
+s
+take communicator
+open communicator
+push communicator
+look
+push panel
+n
+push
+look
+put tribbles on pipeline
+look
+enter sleigh
+whistle
+sw
+out
+w
+n
+take bag
+s
+open bag
+close bag
+e
+open bag
+enter sleigh
+whistle
+sw
+out
+w
+look
+give portrait to artist
+e
+enter sleigh
+whistle
+s
+out
+look
+s
+in
+look
+put floppy in computer
+close computer
+program
+look
+w
+w
+take all
+e
+e
+dig garden with spade
+take carrot
+e
+get stick
+bank fire
+e
+take calendar
+take clock
+e
+take skate
+w
+w
+u
+look under bed
+take ice skates
+d
+e
+e
+e
+wear ice skates
+e
+look
+show calendar to reindeer
+turn calendar
+w
+remove ice skates
+w
+w
+w
+look
+ask clause about clock
+drink milk
+eat cookies
+w
+look
+look under bench
+whistle
+look
+push sleigh
+tell stroller
+ask elf about map
+enter sleigh
+whistle
+nw
+out
+take coconut
+enter sleigh
+whistle
+sw
+out
+look
+throw coconut
+enter sleigh
+whistle
+nw
+drop clock
+out
+look
+w
+look
+exit
+look
+s
+trade spade for rope
+exit
+climb
+look
+help
+whistle
+sw
+out
+look
+throw bone
+s
+take garlic
+n
+look
+enter sleigh
+whistle
+w
+out
+look
+enter sleigh
+whistle
+w
+take clock
+out
+enter
+eat bucket
+s
+put bucket in well
+eat tokens
+make wish
+take kollyva
+s
+look
+take cake
+open cake
+take all
+examine fireplace
+throw garlic at kallikantzaroi
+u
+take key
+s
+examine fireplace
+look
+tell befana
+look
+s
+tell lucy
+n
+wear skis
+help
+tell bernard
+y
+w
+take all
+w
+put kollyva in channel
+put boat in channel
+enter boat
+tell bobby
+board tram
+look
+out
+look
+turn clock
+enter sleigh
+whistle
+sw
+out
+s
+e
+look
+pull fuse box
+open fuse box
+take fuse
+put coin in fuse box
+put fuse in fuse box
+close fuse box
+push fuse box
+n
+ride horse
+get ring
+enter sleigh
+whistle
+sw
+out
+take salt
+enter sleigh
+whistle
+sw
+out
+in
+throw rope at cable
+enter sleigh
+whistle
+w
+out
+look
+enter sleigh
+whistle
+nw
+out
+look
+enter
+look
+read sign
+look
+tell scarecrow
+tell lion
+tell woodsman
+tell guard
+woodsman
+give salt to wizard
+out
+look
+whistle
+s
+out
+w
+n
+take bag
+s
+open bag
+close bag
+e
+open bag
+enter sleigh
+whistle
+sw
+out
+w
+look
+erase card game
+e
+enter sleigh
+whistle
+s
+out
+s
+in
+look
+unlock crate with key
+open crate
+take sunglasses
+out
+n
+put sunglasses on reindeer
+w
+w
+take all
+e
+e
+dig garden with spade
+take carrot
+e
+get stick
+bank fire
+e
+take calendar
+take clock
+e
+take skate
+w
+w
+u
+look under bed
+take ice skates
+d
+e
+e
+e
+wear ice skates
+e
+look
+show calendar to reindeer
+turn calendar
+w
+remove ice skates
+w
+w
+w
+look
+ask clause about clock
+drink milk
+eat cookies
+w
+look
+look under bench
+whistle
+look
+push sleigh
+tell stroller
+ask elf about map
+enter sleigh
+enter sleigh
+whistle
+nw
+out
+enter sleigh
+whistle
+w
+out
+i
+put surf board under sleigh
+enter sleigh
+whistle
+nw
+out
+look
+score
+
+look

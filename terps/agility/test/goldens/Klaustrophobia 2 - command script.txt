@@ -1,2 +1,641 @@
+# Klaustrophobia part 2 starts in the Restoration Room and needs START2.$AV.
+# run_walkthroughs.sh makes it: part 1's script ends with #classicsave DONE1,
+# and harness/klaus_inter.py merges DONE1 into the author's KEEPME.$AV as
+# INTER1.EXE did.  The four blank lines answer the opening key prompts;
+# restore at the Restoration Room prompt, not before it.
+#
+# Route (seed 1234): LAX shuttle and hotel Sunday-Monday; the I-405 tanker
+# needs the X button only once the NONFLAMMABLE tanker is beside you; CHP
+# stops cancel a move, so a direction is sometimes repeated.  Bid 75 on The
+# Prize is Slight (the bid must equal the prize message number); the board
+# code 1289 is C G A B.  Squeal of Fortune is spun until you are alone,
+# Schleopardy takes DOUBLE on the $1000 airports clue, and the final answer
+# comes from the Lame-Toy clues.  Customs bribes are $10, or $20 while the
+# mug, Dalmatian or stamper is held.  Yes/no prompts read one character per
+# line and key prompts eat a whole line, hence the single letters and blanks.
+# Ends at the Intermission save prompt with 1000 points and saves DONE2.
+
+
+
+
+#classicrestore START2
+n
+s
+d
+talk to aattendaant
+get suitcase
+show copy to aattendaant
+open suitcase
+open pocket
+get stamper
+w
+w
+talk to clerk
+show card to clerk
+n
+show coupon to clerk
+e
+e
+n
+n
+s
+e
+sw
+n
+e
+n
+s
+sw
+n
+e
+n
+s
+sw
+n
+e
+n
+enter shuttle
+get map
+exit
+unlock car with keys
+enter car
+examine car
+start car
+ask guard about directions
+turn right
+turn left
+turn left
+turn right
+turn right
+turn left
+turn left
+turn left
+turn right
+turn right
+e
+n
+nw
+change lanes
+examine tanker
+change lanes
+change lanes
+examine tanker
+change lanes
+change lanes
+examine tanker
+push x
+nw
+e
+e
+ne
+e
+s
+n
+park car
+lock car with keys
+w
+talk to receptionist
+
+
+join line
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wear earphones
+squeal
+e
+unlock car with keys
+enter car
+start car
+s
+s
+w
+nw
+se
+w
+w
+s
+park car
+tip doorman
+s
+show receipt to clerk
+n
+show keycard to valet
+s
+s
+sw
+buy mug
+ne
+n
+e
+put keycard in slot
+w
+se
+sleep
+nw
+e
+put keycard in slot
+w
+n
+n
+n
+w
+get outfit
+sw
+wear outfit
+get all
+ne
+buy outfit
+e
+e
+talk to babs
+give card to babs
+
+exit
+w
+s
+s
+tip doorman
+show keycard to valet
+enter car
+start car
+n
+e
+s
+nw
+nw
+n
+e
+s
+n
+park car
+lock car with keys
+w
+sw
+wear costume
+ne
+talk to scout
+
+wait
+wait
+wait
+wait
+wait
+y
+
+y
+
+
+y
+
+
+y
+
+
+y
+
+
+
+
+sw
+female
+wear outfit
+y
+
+ne
+e
+unlock car with keys
+enter car
+start car
+s
+s
+w
+nw
+se
+se
+w
+w
+s
+park car
+tip doorman
+show keycard to valet
+s
+e
+put keycard in slot
+w
+read note
+se
+open sack
+examine sack
+search garbage
+search grounds
+open can
+examine can
+get page
+read page
+sleep
+nw
+e
+put keycard in slot
+w
+n
+tip doorman
+show keycard to valet
+enter car
+start car
+n
+e
+s
+nw
+n
+e
+s
+n
+park car
+lock car with keys
+w
+talk to receptionist
+y
+scream
+
+
+
+scream
+
+bid 75
+
+examine board
+push c
+push g
+push a
+push b
+get toy
+e
+unlock car with keys
+enter car
+start car
+s
+s
+w
+nw
+se
+w
+w
+s
+park car
+tip doorman
+show keycard to valet
+s
+e
+put keycard in slot
+w
+read note
+se
+examine toy
+open toy
+put battery in toy
+turn on toy
+turn knob to 1
+turn on toy
+turn knob to 2
+turn on toy
+turn knob to 3
+turn on toy
+turn knob to 4
+turn on toy
+turn knob to 5
+sleep
+nw
+e
+put keycard in slot
+w
+n
+tip doorman
+show keycard to valet
+enter car
+start car
+n
+e
+s
+nw
+n
+e
+s
+n
+park car
+lock car with keys
+w
+talk to receptionist
+show permit to guard
+
+
+
+
+squeal
+
+
+
+
+spin wheel
+
+
+
+spin wheel
+
+
+
+
+spin wheel
+
+
+
+
+spin wheel
+
+
+spin wheel
+
+
+
+spin wheel
+
+
+
+spin wheel
+guess delta
+
+guess drachma
+
+
+e
+unlock car with keys
+enter car
+start car
+s
+s
+w
+nw
+se
+w
+w
+s
+park car
+tip doorman
+show keycard to valet
+s
+e
+put keycard in slot
+w
+read note
+se
+sleep
+nw
+e
+put keycard in slot
+w
+n
+n
+n
+w
+ask shana about ensemble
+get ensemble
+sw
+wear ensemble
+examine ensemble
+get stamper
+stamp tag with stamper
+get all
+ne
+buy ensemble
+e
+e
+show certificate to babs
+
+exit
+w
+s
+s
+tip doorman
+show keycard to valet
+enter car
+start car
+n
+e
+s
+nw
+n
+e
+s
+n
+park car
+lock car with keys
+w
+talk to receptionist
+
+wait
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+examine board
+pick airports for 200
+push buzzer
+answer dfw
+
+
+pick airports for 400
+push buzzer
+answer atlanta
+
+
+pick airports for 600
+push buzzer
+answer ord
+
+
+pick airports for 800
+push buzzer
+answer newark
+
+
+pick airports for 1000
+double
+answer lga
+pick religion for 200
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+push buzzer
+
+
+
+write 4000
+avignon
+show answer
+
+
+
+e
+unlock car with keys
+enter car
+start car
+s
+s
+w
+nw
+se
+w
+w
+s
+park car
+tip doorman
+show keycard to valet
+s
+e
+put keycard in slot
+w
+se
+sleep
+inventory
+look
+open suitcase
+put wardrobe in suitcase
+close suitcase
+get suitcase
+nw
+e
+put keycard in slot
+w
+s
+s
+show voucher to trips
+wait
+wait
+n
+n
+n
+y
+n
+n
+ask clerk about car
+y
+show agreement to clerk
+y
+s
+put agreement in slot
+put keys in slot
+n
+n
+enter limo
+
+talk to person
+
+e
+s
+show ticket to maandi
+show badge to maandi
+give paass to maandi
+n
+u
+e
+show ticket to agent
+se
+se
+e
+ne
+sit
+drink cocktail
+wait
+wait
+wait
+wait
+
+examine seat
+get bag
+read magazine
+n
+
 
 look
+s
+e
+u
+e
+examine agent
+read sign
+give leather bag to agent
+
+
+
+
+
+
+give money to agent
+give money to agent
+y
+n
+
+
+give money to agent
+n
+
+
+give money to agent
+y
+n
+
+
+give money to agent
+n
+
+
+give money to agent
+y
+n
+
+
+give money to agent
+y
+n
+
+
+
+n
+#classicsave DONE2

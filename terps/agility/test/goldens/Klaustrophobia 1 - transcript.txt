@@ -3619,5 +3619,8 @@ Use the name DONE1 to save the file
 
 When the save is completed, type QUIT.
 
-> 
+> #classicsave DONE1
+
+[Classic save written to DONE1.$AV]
+
 <end of input>

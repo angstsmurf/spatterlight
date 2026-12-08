@@ -1,5 +1,8 @@
-# Partial: mansion, cellar chest, wombat. Stops holding the coins in the burrow:
-# "exit" from Cosy Burrow is caught by the generic exit command first (see notes).
+# Win, 310/310: mansion, wombat burrow, chasm and dragon, the hag, carpet flights,
+# the pool box, crystal ball, sceptre and crown at the boulder, the cloak, then
+# the witch in the cottage (orb + sprig + book), the horn in the powder, the music box, the frog, and the maze exit.
+# Snowflake goes in the closed cooler (it melts at the Hidden Garden otherwise).
+# Spare looks in the forest dodge the orb-stealing crow and time the witch.
 x
 n
 n
@@ -20,6 +23,10 @@ e
 s
 u
 tell cook
+e
+open pantry
+get cooler
+w
 w
 get photograph
 e
@@ -99,4 +106,251 @@ tell wombat
 pat wombat
 wilhelmina
 get coins
+s
+exit
+s
+sw
+get all
+wear clothes
+wear boots
+throw coins in fountain
+get coins
+e
+look under doormat
+get brass key
+w
+ne
+nw
+n
+e
+e
+sw
+pick rose
+ne
+w
+w
+s
+se
+sw
+s
+e
+s
+give blood to stranger
+get scythe
+n
+w
+n
+ne
+nw
+n
+n
+ne
+throw scythe across chasm
+throw sword across chasm
+throw mallet across chasm
+throw cooler across chasm
+climb tree
+climb tree
+climb tree
+unlock case with brass key
+open case
+get ring
+d
+d
+d
+get vine
+swing across chasm
+drop vine
+get sword
+attack dragon with sword
+get scythe
+get mallet
+get cooler
+sw
+s
+w
+cut grass
+get leaflet
+read leaflet
+drop scythe
+e
+n
+ne
+n
+nw
+n
+give rose to hag
+nw
+w
+s
+get carpet
+follow footprints
+w
+unroll carpet
+sit on carpet
+fly carpet
+nw
+leave
+cut herbs
+get glove
+wear glove
+n
+get trowel
+s
+sit on carpet
+fly carpet
+get lining
+se
+leave
+get diamond
+sit on carpet
+fly carpet
+s
+leave
+dig
+get orb
+sit on carpet
+fly carpet
+e
+leave
+pick plant
+sit on carpet
+fly carpet
+ne
+leave
+kick seaweed
+get book
+sit on carpet
+fly carpet
+n
+leave
+get something
+sit on carpet
+fly carpet
+get snowflake
+open cooler
+put snowflake in cooler
+close cooler
+land carpet
+drop sprig
+leave
+follow footprints
+get waterlily
+dig
+get earring
+w
+sit on carpet
+get sprig
+n
+leave
+read book
+s
+e
+se
+ne
+drop all
+remove boots
+dive into pool
+d
+d
+get box
+u
+u
+get out
+get all
+wear boots
+drop box
+break box with mallet
+get sceptre
+ne
+ne
+se
+clean ball
+gaze into ball
+nw
+sw
+sw
+sw
+nw
+w
+n
+drop sprig
+n
+n
+se
+break padlock with mallet
+open trunk
+get crown
+wear crown
+n
+w
+wave sceptre
+drop all
+remove crown
+remove boots
+get candle
+get matchbox
+get silver key
+get match
+light match
+light candle
+drop matchbox
+crawl
+unlock chest with silver key
+open chest
+get cloak
+drop silver key
+crawl
+get all
+wear boots
+wear crown
+wear cloak
+look
+look
+look
+look
+look
+e
+se
+s
+get sprig
+s
+s
+s
+s
+open book
+read first page
+read second page
+e
+owattagoosiam
+owattagoosiam
+get iron key
+search powder
+get horn
+s
+get music box
+turn box
+nw
+w
+s
+get match
+light match
+light candle
+open wardrobe
+push mirror
+nw
+unlock door
+n
+open cooler
+get snowflake
+kiss frog
+tell princess
+give ring to princess
+s
+se
+e
+s
+se
+nilbogboh
+n
 score

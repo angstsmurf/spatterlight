@@ -1,8 +1,8 @@
-# Partial: bird, crystal bridge, nugget, silver, coins (dwarf killed with axe),
-# pyramid via plover, dragon killed for rug, pirate's chest and diamonds from
-# Pirate's Den; 7 treasures deposited in the building. Score 125.
-
-
+# Wizard mode (foobar/agt). All 37 treasures: 35 dropped in the building or the walk-in safe,
+# eggs paid to the troll and recovered with fee/fie/foe/foo, ring dropped last. The cave then
+# closes and xyzzy leads out of the cylindrical chamber; the game has no win action, so 829/1000.
+foobar
+agt
 in
 get lamp
 get keys
@@ -22,54 +22,114 @@ w
 w
 d
 w
-inventory
-z
-inventory
-z
-inventory
-z
-inventory
-z
-get axe
-inventory
 wave rod
 w
+get diamonds
+get axe
 get diamonds
 e
 e
 s
 get nugget
 n
-d
 n
 free bird
+drop cage
+drop rod
+s
+get jewelry
+n
 n
 get silver
 s
-s
-n
 w
 get coins
-z
-throw axe at dwarf
-get axe
 e
 n
 n
 plugh
-drop silver
+drop diamonds
 drop nugget
+drop jewelry
+drop silver
 drop coins
+get bottle
+inventory
 plugh
-plover
-ne
-get pyramid
 s
-plover
-s
-s
-sw
+d
 w
+d
+w
+w
+w
+w
+d
+pour water
+u
+w
+u
+n
+n
+get water
+s
+s
+d
+s
+d
+pour water
+u
+e
+d
+get oil
+u
+w
+d
+climb beanstalk
+w
+get eggs
+n
+pour oil
+n
+get trident
+w
+d
+se
+se
+e
+get pillow
+w
+nw
+get vase
+n
+w
+remove knapsack
+drop all
+e
+get emerald
+w
+get lamp
+get pillow
+get eggs
+get trident
+get vase
+nw
+s
+se
+ne
+e
+n
+open clam
+d
+d
+get pearl
+u
+u
+s
+w
+s
+u
+s
 kill dragon
 y
 get rug
@@ -78,37 +138,510 @@ e
 n
 n
 plugh
-drop pyramid
+drop pillow
+drop vase
+drop emerald
+drop pearl
+drop trident
 drop rug
 plugh
+plover
+ne
+get pyramid
 s
-throw axe at dwarf
-get axe
-throw axe at dwarf
-get axe
-throw axe at dwarf
-get axe
-s
+plover
 e
+u
 w
 w
 w
 s
 w
 e
-get chest
-z
 get diamonds
+get chest
+n
+d
 w
-n
-n
-e
-e
-e
+d
 n
 n
 n
 plugh
-drop chest
+drop pyramid
 drop diamonds
+drop chest
+w
+w
+w
+get rose
+n
+get apple
+w
+w
+w
+w
+w
+get pitcher
+put rose in pitcher
+get water
+e
+n
+e
+e
+e
+n
+n
+e
+e
+s
+s
+get cross
+n
+e
+s
+climb rope
+get weathercock
+climb rope
+n
+d
+get urn
+open urn
+get ashes
+drop ashes
+u
+w
+n
+w
+w
+s
+s
+s
+wash urn
+e
+s
+e
+e
+e
+drop urn
+drop weathercock
+drop apple
+drop cross
+get rose
+drop rose
+n
+drop eggs
+get cups
+s
+turn dial
+right
+7
+turn dial
+left
+20
+turn dial
+right
+43
+turn handle
+open safe
+d
+s
+n
+drop card
+attach cups to floor
+d
+w
+examine wires
+get watch
+e
+u
+n
+get duct
+s
+s
+s
+s
+s
+w
+w
+get mail
+get parka
+wear parka
+open left pocket
+get gold key
+open right pocket
+get foot
+e
+e
+n
+n
+n
+n
+n
+w
+s
+s
+u
+drop stamps
+drop watch
+drop cups
+drop foot
+drop gold key
+drop pitcher
+drop card
+drop parka
+inventory
+plugh
+s
+d
+w
+d
+w
+w
+w
+w
+d
+climb beanstalk
+w
+n
+n
+d
+y
+n
+ne
+get disk
+get beads
+w
+s
+ring gong
+s
+s
+s
+s
+get teeth
+e
+e
+n
+n
+plugh
+drop disk
+drop beads
+n
+get shovel
+s
+get shoes
+wear shoes
+get compass
+get foot
+plugh
+s
+s
+ne
+get helmet
+s
+get rod
+n
+d
+w
+d
+n
+u
+e
+wave rod
+e
+n
+e
+s
+get spyglass
+n
+w
+n
+sw
+d
+get bag
+dig
+dig
+dig
+dig
+dig
+d
+d
+w
+throw foot to rabbit
+get cane
+n
+examine compass
+e
+n
+n
+n
+n
+n
+w
+s
+s
+u
+drop helmet
+drop spyglass
+drop bag
+drop cane
+drop shovel
+drop compass
+plugh
+s
+s
+nw
+e
+eat mushroom
+s
+s
+e
+e
+get sword
+w
+n
+nw
+n
+get vial
+n
+s
+n
+n
+s
+d
+w
+d
+w
+w
+w
+w
+d
+climb beanstalk
+w
+e
+n
+attack ogre with sword
+get ring
+n
+e
+e
+ne
+se
+blast vial
+s
+s
+get opals
+n
+n
+w
+sw
+n
+w
+se
+e
+s
+get sculpture
+thurb
+nw
+n
+n
+w
+s
+w
+s
+e
+u
+e
+e
+e
+n
+turbo
+drop opals
+drop sculpture
+get food
+n
+get eggs
+s
+turbo
+s
+w
+nw
+n
+w
+get keys
+nw
+s
+w
+sw
+n
+ne
+throw eggs
+ne
+ne
+e
+ne
+e
+get spices
+w
+s
+se
+s
+e
+feed bear
+unlock bear with keys
+unlock chain with keys
+get chain
+w
+n
+n
+ne
+n
+wave rod
+n
+n
+melenkurion
+ne
+n
+nw
+get bracelet
+e
+throw teeth
+e
+s
+nw
+nw
+extinguish lantern
+n
+n
+n
+n
+n
+n
+n
+n
+sw
+light lantern
+d
+examine yacht
+get yacht
+n
+n
+u
+s
+s
+s
+n
+n
+n
+d
+d
+d
+get plate
+u
+n
+w
+s
+sw
+nw
+s
+d
+w
+nw
+n
+s
+n
+e
+e
+get sceptre
+w
+w
+sw
+e
+se
+ne
+e
+se
+d
+s
+n
+s
+u
+u
+s
+s
+n
+n
+n
+zorton
+enter safe
+get crown
+drop yacht
+drop plate
+drop spices
+drop chain
+drop sceptre
+drop bracelet
+drop crown
+out
+close safe
+s
+s
+s
+s
+s
+s
+s
+s
+se
+s
+e
+get bear
+w
+n
+n
+w
+w
+sw
+release bear
+sw
+fee
+fie
+foe
+foo
+sw
+s
+se
+n
+w
+get axe
+nw
+s
+se
+e
+n
+turbo
+w
+n
+n
+n
+attack tree with axe
+get eggs
+s
+s
+e
+drop eggs
+drop ring
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+zorton
+xyzzy
 score

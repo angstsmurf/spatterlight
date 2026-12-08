@@ -197,13 +197,225 @@ static void classic_save(const char *arg)
     }
 }
 
+/*
+ * "#classicrestore NAME" is the inverse: it reads NAME.$AV, a save of the
+ * original DOS runtimes in the format above, into AGiliTy's state, as the
+ * runtime's own Restore (saverest.pa4) does, and describes the room.  Like
+ * #classicsave it is not a turn.  It exists for Klaustrophobia, whose parts 2
+ * and 3 start from START2.$AV and START3.$AV, made by the game's own INTER1
+ * and INTER2 converters (see klaus_inter.py) and not loadable otherwise.
+ *
+ * The runtime refuses a save of another game or another .D$$ size; this only
+ * warns.  The item counts the save keeps (carried, worn, and the contents of
+ * each room and noun) are left out: AGiliTy works them out from locations.
+ */
+void look_room(void);         /* exec.h */
+void recompute_score(void);
+
+static FILE *classic_in;
+static int classic_line_no;
+
+static char *classic_line(void)
+{
+    static char buf[300];
+    size_t n;
+    if (fgets(buf, sizeof buf, classic_in) == NULL) {
+        buf[0] = 0;
+        classic_line_no = -1;
+        return buf;
+    }
+    if (classic_line_no >= 0) classic_line_no++;
+    n = strlen(buf);
+    while (n > 0 && (buf[n - 1] == '\n' || buf[n - 1] == '\r'))
+        buf[--n] = 0;
+    return buf;
+}
+
+/* Pascal Value() on a line: the leading number, 0 if none. */
+static long classic_num(void)
+{
+    return strtol(classic_line(), NULL, 10);
+}
+
+static int classic_same_trimmed(const char *a, const char *b);
+
+/* The runtime tests st = 'TRUE' and so on; INTER's output has no spaces
+   around words, and the runtime's own saves none either. */
+static int classic_bool(const char *yes)
+{
+    return classic_same_trimmed(classic_line(), yes);
+}
+
+static int classic_same_trimmed(const char *a, const char *b)
+{
+    size_t la, lb;
+    while (*a == ' ') a++;
+    while (*b == ' ') b++;
+    la = strlen(a);
+    lb = strlen(b);
+    while (la > 0 && a[la - 1] == ' ') la--;
+    while (lb > 0 && b[lb - 1] == ' ') lb--;
+    return la == lb && strncmp(a, b, la) == 0;
+}
+
+static void classic_restore(const char *arg)
+{
+    char name[256], gamename[256], *base, *p, *s;
+    genfile gf;
+    char *err = NULL;
+    long dsize = 0, fsize, adj, lives;
+    int i, d, nvars, room_no;
+
+    if (aver >= AGTME10) {
+        writeln("[#classicrestore: Master's Edition saves are not supported]");
+        return;
+    }
+    while (*arg == ' ') arg++;
+    if (!*arg) {
+        writeln("[#classicrestore: give a name, e.g. #classicrestore START2]");
+        return;
+    }
+    snprintf(name, sizeof name, "%s", arg);
+    for (p = name; *p; p++)
+        if (*p == ' ' || *p == '\r' || *p == '\n') *p = 0;
+    /* A path may name a folder; only the file name gets .$AV. */
+    base = strrchr(name, '/');
+    base = base ? base + 1 : name;
+    if (!strchr(base, '.')) {
+        for (p = base; *p; p++) *p = toupper((unsigned char)*p);
+        strncat(name, ".$AV", sizeof name - strlen(name) - 1);
+    }
+    classic_in = fopen(name, "rb");
+    if (classic_in == NULL) {
+        writeln("[#classicrestore: cannot open the file]");
+        return;
+    }
+    classic_line_no = 0;
+
+    gf = readopen(hold_fc, fDSS, &err);
+    if (gf != NULL) {
+        dsize = binsize(gf) / 81;
+        readclose(gf);
+    }
+    base = formal_name(hold_fc, fNONE);
+    for (p = base; *p; p++) *p = toupper((unsigned char)*p);
+    if ((p = strrchr(base, '/')) != NULL) base = p + 1;
+    snprintf(gamename, sizeof gamename, "%s.DAT", base);
+
+    s = classic_line();
+    if (!classic_same_trimmed(s, gamename)) {
+        char msg[400];
+        snprintf(msg, sizeof msg,
+                 "[#classicrestore: saved from game \"%s\"; restoring anyway]", s);
+        writeln(msg);
+    }
+    fsize = classic_num();
+    if (fsize != dsize)
+        writeln("[#classicrestore: the .D$$ size differs; restoring anyway]");
+
+    turncnt = (int)classic_num();
+    classic_num();                          /* saves */
+    classic_num();                          /* restores */
+    adj = classic_num();
+    treas_room = (int)classic_num();
+    max_score = classic_num();
+    lives = classic_num();                  /* lives used + 1 */
+    curr_lives = (int)(max_lives - lives + 1);
+    if (curr_lives < 0) curr_lives = 0;
+    classic_num();                          /* items carried */
+    classic_num();                          /* items worn */
+    verboseflag = classic_bool("verbose");
+    room_no = (int)classic_num();
+    for (i = 0; i <= 255; i++) {
+        int b = classic_bool("TRUE");
+        if (i <= FLAG_NUM) flag[i] = b;
+    }
+    nvars = (first_noun < 300) ? 25 : 50;
+    for (i = 0; i <= nvars; i++) {
+        long c = classic_num();
+        if (i <= CNT_NUM) agt_counter[i] = (c > 0) ? (short)c : -1;
+    }
+    for (i = 0; i <= nvars; i++) {
+        long v = classic_num();
+        if (i <= VAR_NUM) agt_var[i] = v;
+    }
+    for (i = 0; i <= maxroom - first_room; i++) {
+        room[i].seen = classic_bool("has");
+        classic_num();                      /* nouns inside */
+        for (d = 0; d < 12; d++)
+            room[i].path[d] = (integer)classic_num();
+    }
+    nounloop(i) {
+        noun[i].open = classic_bool("open");
+        noun[i].on = classic_bool("on");
+        noun[i].locked = classic_bool("locked");
+        noun[i].shootable = classic_bool("can_shoot");
+        noun[i].num_shots = (integer)classic_num();
+        noun[i].location = (integer)classic_num();
+        classic_num();                      /* nouns inside */
+        /* Kept verbatim: RUNB writes back the string it read, so a position
+           INTER trimmed stays trimmed (" in your wallet " in KEEPME, "in
+           your wallet" in START2 and in RUNB's later saves). */
+        s = classic_line();
+        if (classic_same_trimmed(s, "none") || classic_same_trimmed(s, "")) {
+            noun[i].position = NULL;
+            noun[i].pos_prep = 0;
+        } else if (noun[i].initpos != NULL
+                   && strcmp(s, noun[i].initpos) == 0) {
+            noun[i].position = noun[i].initpos;
+            noun[i].pos_prep = -1;
+        } else {
+            noun[i].position = rstrdup(s);
+            noun[i].pos_prep = -1;
+        }
+        noun[i].pos_name = 0;
+    }
+    creatloop(i) {
+        creature[i].location = (integer)classic_num();
+        classic_num();                      /* nouns inside */
+        creature[i].counter = (integer)classic_num();
+        creature[i].timecounter = (integer)classic_num();
+        creature[i].groupmemb = classic_bool("TRUE");
+    }
+    fclose(classic_in);
+    if (classic_line_no < 0) {
+        writeln("[#classicrestore: the file is too short; state is partial]");
+    }
+
+    loc = room_no - first_room;
+    if (loc < 0 || loc > maxroom - first_room) loc = 0;
+    /* A restore at the first prompt would otherwise keep the new game's
+       pending state: NewLife true (games test it to set themselves up), the
+       first-visit flags, and a look and autoverb still to run. */
+    newlife_flag = first_visit_flag = room_firstdesc = 0;
+    do_look = do_autoverb = 0;
+    init_vals();                            /* contents lists, objscore=0 */
+    tscore = adj;
+    for (i = 0; i <= maxroom - first_room; i++)
+        if (room[i].seen) tscore += room[i].points;
+    {
+        char msg[300];
+        snprintf(msg, sizeof msg, "[Classic save %s restored]", name);
+        writeln(msg);
+    }
+    look_room();
+    recompute_score();
+    old_score = tscore;
+    set_statline();
+}
+
 char *agt_input(int in_type)
 {
     for (;;) {
         char *s = gagt_harness_agt_input(in_type);
-        if (in_type != 0 || s == NULL || strncasecmp(s, "#classicsave", 12) != 0)
+        if (in_type != 0 || s == NULL)
             return s;
-        classic_save(s + 12);
+        if (strncasecmp(s, "#classicsave", 12) == 0)
+            classic_save(s + 12);
+        else if (strncasecmp(s, "#classicrestore", 15) == 0)
+            classic_restore(s + 15);
+        else
+            return s;
         free(s);
     }
 }

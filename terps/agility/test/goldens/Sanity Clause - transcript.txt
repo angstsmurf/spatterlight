@@ -2957,22 +2957,39 @@ You are in the bleak hills of Mongolia. You see a drab hut to the East.
    The elf fidgets, smiles quizzically and acts generally elfish.
    The reindeer are harnessed to the sleigh.
 
+> e
+[ 16 Mongolian hut                                     Score: 11  Moves: 498 ]
+The hut is sparsely furnished.  Dusty light filters in through the doorway.
+   You see a family portrait hanging on the wall.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> take portrait
+[ 16 Mongolian hut                                     Score: 11  Moves: 499 ]
+You pick up the family portrait.
+
+> w
+[ 41 Mongolia                                          Score: 11  Moves: 500 ]
+You are in the bleak hills of Mongolia. You see a drab hut to the East.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
 > enter sleigh
-[ 13 In your Sleigh                                    Score: 11  Moves: 498 ]
+[ 13 In your Sleigh                                    Score: 11  Moves: 501 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
    The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
 
 > whistle
-[ 13 In your Sleigh                                    Score: 11  Moves: 499 ]
+[ 13 In your Sleigh                                    Score: 11  Moves: 502 ]
 At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
 
 > sw
-[ 13 In your Sleigh                                    Score: 11  Moves: 500 ]
+[ 13 In your Sleigh                                    Score: 11  Moves: 503 ]
 Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
 
 > out
-[ 47 Tibet                                             Score: 11  Moves: 501 ]
+[ 47 Tibet                                             Score: 11  Moves: 504 ]
 You are in the wind-swept Himalyas of Tibet on the slopes of Mt. Everest.
 Appropriate that you should land here on the "Roof of the World."  You see two
 bleak caves.  One to the North and one to the South.
@@ -2982,22 +2999,22 @@ bleak caves.  One to the North and one to the South.
    The reindeer are harnessed to the sleigh.
 
 > s
-[ 22 Cave                                              Score: 12  Moves: 502 ]
+[ 22 Cave                                              Score: 12  Moves: 505 ]
 The cavern offers scant protection from the biting wind and cold.  The only
 illumination is thin Northern light filtering in from the mouth of the cave.
    The elf fidgets, smiles quizzically and acts generally elfish.
    There's Fred, the Wonder Lama!
 
 > tell lama
-[ 22 Cave                                              Score: 12  Moves: 503 ]
+[ 22 Cave                                              Score: 12  Moves: 506 ]
 "Your existence is in question, since, if I were to believe in belief, I would not believe in you, yet, since I am beyond believing and know that I know not, I know that I know you know, that I know . . . that I know you now believe . . . that.  Oh, bother.  Here, have a nice cup o' tea while I sort it out." He holds out the tea to you and starts mumbling to himself.
 
 > take tea
-[ 22 Cave                                              Score: 12  Moves: 504 ]
+[ 22 Cave                                              Score: 12  Moves: 507 ]
 You pick up the strong tea.
 
 > n
-[ 47 Tibet                                             Score: 12  Moves: 505 ]
+[ 47 Tibet                                             Score: 12  Moves: 508 ]
 You are in the wind-swept Himalyas of Tibet on the slopes of Mt. Everest.
 Appropriate that you should land here on the "Roof of the World."  You see two
 bleak caves.  One to the North and one to the South.
@@ -3007,21 +3024,21 @@ bleak caves.  One to the North and one to the South.
    The reindeer are harnessed to the sleigh.
 
 > put tea on sleigh
-[ 47 Tibet                                             Score: 12  Moves: 506 ]
+[ 47 Tibet                                             Score: 12  Moves: 509 ]
 You pour the tea over the runners and gravel forming a slick runway.  A few trial shoves on the sleigh show that it is now able to slide freely.
 
 > enter sleigh
-[ 13 In your Sleigh                                    Score: 12  Moves: 507 ]
+[ 13 In your Sleigh                                    Score: 12  Moves: 510 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
    The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
 
 > whistle
-[ 13 In your Sleigh                                    Score: 12  Moves: 508 ]
+[ 13 In your Sleigh                                    Score: 12  Moves: 511 ]
 Just as you are about to whistle, the elf pipes up, "Wait a second, boss,  I think I left my mittens back in one of those caves when I was taking a . . . , well, anyway, we better go back get 'em before we take off."
 
 > out
-[ 47 Tibet                                             Score: 12  Moves: 509 ]
+[ 47 Tibet                                             Score: 12  Moves: 512 ]
 You are in the wind-swept Himalyas of Tibet on the slopes of Mt. Everest.
 Appropriate that you should land here on the "Roof of the World."  You see two
 bleak caves.  One to the North and one to the South.
@@ -3031,7 +3048,7 @@ bleak caves.  One to the North and one to the South.
    The reindeer are harnessed to the sleigh.
 
 > n
-[ 46 Cave                                              Score: 12  Moves: 510 ]
+[ 46 Cave                                              Score: 12  Moves: 513 ]
 You are in a foul smelling cave.  The walls seem to muffle the wind noise and
 the blackness soaks up all light a short distance inside.  The mouth of the
 cavern is barely visible to the South.
@@ -3039,11 +3056,11 @@ cavern is barely visible to the South.
    The elf fidgets, smiles quizzically and acts generally elfish.
 
 > get mitten
-[ 46 Cave                                              Score: 12  Moves: 511 ]
+[ 46 Cave                                              Score: 12  Moves: 514 ]
 Just as you bend over to pick up the mittens, you notice a movement in the back of the cave.  Looking up, you see a huge, shaggy figure lumber into the light.
 
 > s
-[ 47 Tibet                                             Score: 12  Moves: 512 ]
+[ 47 Tibet                                             Score: 12  Moves: 515 ]
 You are in the wind-swept Himalyas of Tibet on the slopes of Mt. Everest.
 Appropriate that you should land here on the "Roof of the World."  You see two
 bleak caves.  One to the North and one to the South.
@@ -3054,13 +3071,13 @@ bleak caves.  One to the North and one to the South.
    The reindeer are harnessed to the sleigh.
 
 > enter sleigh
-[ 13 In your Sleigh                                    Score: 12  Moves: 513 ]
+[ 13 In your Sleigh                                    Score: 12  Moves: 516 ]
 The sleigh is packed and ready to go.
    You sit on the cramped driver's bench.
    The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh. The abominable snowman is lumbering forward and grabbing at your suit.
 
 > whistle
-[ 52 Endeyφr Island Norway                             Score: 12  Moves: 514 ]
+[ 52 Endeyφr Island Norway                             Score: 12  Moves: 517 ]
 As the sleigh leaps to the sky, you look over and see the look of terror in
 Dudley's eyes.  Before you can grab the reins from his clammy little hands you
 hear his shrill voice pipe out, "LIGHT SPEED TO ENDOR!"
@@ -3085,52 +3102,52 @@ uncharacteristic, "Oh shi-i--i--i_          i_i
 You are in on Endeyφr Island, across the Haristan Fjord from the coast of Norway (I don't make these things up).  A cozy looking farm house is West. Through the crisp, clear night air, you can just make out the coast of the mainland to the East.
 
 > w
-[ 51 Farm House                                        Score: 12  Moves: 515 ]
+[ 51 Farm House                                        Score: 12  Moves: 518 ]
 You are in a neatly kept farm house.  The hand painted front doorway is East. a
 doorway to the West leads to the attached barn.
    The bowl is full of steaming porridge.
 
 > take porridge
-[ 51 Farm House                                        Score: 12  Moves: 516 ]
+[ 51 Farm House                                        Score: 12  Moves: 519 ]
 You pick up the steaming porridge.
 
 > w
-[ 53 Barn                                              Score: 12  Moves: 517 ]
+[ 53 Barn                                              Score: 12  Moves: 520 ]
 You are in a snug, well insulated barn.  The animals are all asleep.  The door to the house is East.  A small door leads North out to the back.
 
 > drop porridge
-[ 53 Barn                                              Score: 12  Moves: 518 ]
+[ 53 Barn                                              Score: 12  Moves: 521 ]
 You set the bowl down in the barn and hide around a corner to watch.  Soon a small figure with white beard and red cap peers out from the hayloft, then scampers down to scoop up the porridge.  As he gulps it down, you step out and shout, "Gotcha!"  The little figure looks up. wipes the last of the porridge off his chin and says, "About time you got here, boss.  I was about to set out to cover Scandinavia myself.  I left the goat parked out back."  Well, at least Dudley gets his costumes right.  His Juul Nisse is as good as you'd ever done.
 
 > n
-[ 56 Goat Pen                                          Score: 12  Moves: 519 ]
+[ 56 Goat Pen                                          Score: 12  Moves: 522 ]
 You are in the goat pen behind the barn.  The air is clear and clean.
    The elf fidgets, smiles quizzically and acts generally elfish.
    The Yule Goat stands at the ready.
 
 > ride goat
-[ 56 Goat Pen                                          Score: 12  Moves: 520 ]
+[ 56 Goat Pen                                          Score: 12  Moves: 523 ]
 You flip Dudley for the honor of being the Juul Nisse this year.  You win the toss, so you mount the Yule Goat and prepare to make the rounds while Dudley heads off for other duties.
 
 > look
-[ 56 Goat Pen                                          Score: 12  Moves: 521 ]
+[ 56 Goat Pen                                          Score: 12  Moves: 524 ]
 You are in the goat pen behind the barn.  The air is clear and clean.
    You are riding the Yule Goat.
 
 > s
-[ 53 Barn                                              Score: 12  Moves: 522 ]
+[ 53 Barn                                              Score: 12  Moves: 525 ]
 You are in a snug, well insulated barn.  The animals are all asleep.  The door
 to the house is East.  A small door leads North out to the back.
    You are riding the Yule Goat.
 
 > e
-[ 51 Farm House                                        Score: 12  Moves: 523 ]
+[ 51 Farm House                                        Score: 12  Moves: 526 ]
 You are in a neatly kept farm house.  The hand painted front doorway is East. a
 doorway to the West leads to the attached barn.
    You are riding the Yule Goat.
 
 > e
-[ 52 Endeyφr Island Norway                             Score: 12  Moves: 524 ]
+[ 52 Endeyφr Island Norway                             Score: 12  Moves: 527 ]
 You are in on Endeyφr Island, across the Haristan Fjord from the coast of
 Norway (I don't make these things up).  A cozy looking farm house is West.
 Through the crisp, clear night air, you can just make out the coast of the
@@ -3138,7 +3155,7 @@ mainland to the East.
    You are riding the Yule Goat.
 
 > e
-[ 57 Denmark                                           Score: 12  Moves: 525 ]
+[ 57 Denmark                                           Score: 12  Moves: 528 ]
 With very little urging, the Julebrock takes to the air and whisks you over the fjord and through your rounds.  You zip through the more Northerly Scandinavian countries, delivering gifts, nibbling on the ginger snaps, julekake, and hjortetkake, and following all the Julafton traditions.  Finally finished with your duties as the Norwegian Nisse and Swedish Tomten, you turn Southward across the Skagerrak toward Denmark.
 
 With the help of your trusty Yule Goat (Julebrokke, as he is known in these
@@ -3150,19 +3167,19 @@ last farm house on an East/West lane.
    You are riding the Yule Goat.
 
 > open bag
-[ 57 Denmark                                           Score: 12  Moves: 526 ]
+[ 57 Denmark                                           Score: 12  Moves: 529 ]
 You let the cat out of the bag.  You really ought to be better at keeping secrets, considering your line of work.  You throw the bag in a recycling bin.
 
 > take milk
-[ 57 Denmark                                           Score: 12  Moves: 527 ]
+[ 57 Denmark                                           Score: 12  Moves: 530 ]
 You pick up the warm milk.
 
 > give milk to cat
-[ 57 Denmark                                           Score: 12  Moves: 528 ]
+[ 57 Denmark                                           Score: 12  Moves: 531 ]
 The cat quickly laps up the milk then does a very odd thing.  She starts singing "MY COUNTRY TIS OF THEE..."  Not at all what you'd expect to be in a Danish cat's repertoire.
 
 > look
-[ 57 Denmark                                           Score: 12  Moves: 529 ]
+[ 57 Denmark                                           Score: 12  Moves: 532 ]
 With the help of your trusty Yule Goat (Julebrokke, as he is known in these
 parts) you have just about finished up your Denmark route, when you come to one
 last farm house on an East/West lane.
@@ -3171,7 +3188,7 @@ last farm house on an East/West lane.
    You are riding the Yule Goat.
 
 > e
-[ 62 Germany                                           Score: 12  Moves: 530 ]
+[ 62 Germany                                           Score: 12  Moves: 533 ]
 With the cat in tow, you continue your rounds, finally making your way down to Germany where you ditch the goat.  (OK, you send it back to wherever these Christmas characters hang out during the off-season.  Personally, I think it's Rudolph in disguise picking up a few extra bucks -- no pun intended -- while your back is turned.)  As Sankt Klass, you and your attendant, Knecht Ruprecht, go over in a big way.  There are Christmas trees everywhere, shoes to fill with toys, windows decorated with holly, laurel, ivy, pine and moss.  When you finish, you look around for a ferry terminal.  After all, your next stop is the Netherlands and you are expected to arrive on a ferry riding a snowy horse.
 
 You are in a little German village on the coast of the North Sea.  There is a
@@ -3181,16 +3198,16 @@ small dock and ticket office to the West.
    A stray cow is grazing on a patch of dune grass.
 
 > give apple to cow
-[ 62 Germany                                           Score: 12  Moves: 531 ]
+[ 62 Germany                                           Score: 12  Moves: 534 ]
 You take the APPLE you have been carrying and GIVE it to the COW. Suddenly you have new friends.
 
 > milk cow with bucket
-[ 62 Germany                                           Score: 12  Moves: 532 ]
+[ 62 Germany                                           Score: 12  Moves: 535 ]
 While the cow chews on the apple, you are able to slip the bucket under her udder and fill it with fresh hot milk.  (A real good trick while wearing mittens.)  Once you stand back up, the cow wanders away back toward home.
 
 > i
 [i -> inventory]
-[ 62 Germany                                           Score: 12  Moves: 533 ]
+[ 62 Germany                                           Score: 12  Moves: 536 ]
 You're carrying:
    office calendar
    ice skates
@@ -3198,6 +3215,7 @@ You're carrying:
    old rope
    roller skate
    pocket knife
+   family portrait
    gold coin
    tin bucket
       The pail is full of cows milk.
@@ -3205,7 +3223,7 @@ You're carrying:
    pocket beeper
 
 > w
-[ 66 Ferry building                                    Score: 12  Moves: 534 ]
+[ 66 Ferry building                                    Score: 12  Moves: 537 ]
 You are in the ticket office for the ferry.  The polished wooden benches are
 all empty at this time of night.  All the travelers have made Their passages
 early and are now home for the holidays.  Most of the lights have been dimmed
@@ -3215,7 +3233,7 @@ and there is a cheery glow coming from the ticket booth.
    A pleasant looking little man sits in the ticket booth.
 
 > tell attendant
-[ 63 court                                             Score: 12  Moves: 535 ]
+[ 63 court                                             Score: 12  Moves: 538 ]
 You ask the man about booking passage to the Netherlands.  He smiles politely and consults the schedule before quoting the fare.  Then you realize that you are temporarily without local currency. Then you remember the small coin you found in Russia.  You dig deep into your robe pocket and, politely, you hand it to the man and ask whether it might cover the cost of passage.  The man squints at it distractedly, then his eyes shoot wide open.  He starts screaming something so loudly that you jump back in shock.  He pulls a small tin whistle out from under the counter and blows on it till his cheeks turn a shade of purple that matches the small ornaments on his Christmas tree.  Just as you turn to exit, two policemen step in and bar your way.  The little man shows the coin to the officers, and the next thing you know, you have been hustled away and find yourself in a courtroom.
 
 You are in magistrate's court.  The lighting is dim and dark wood panelling
@@ -3225,7 +3243,7 @@ soaks up that little light.  Every footstep seems to echo around the chamber.
    The judge looks down at you from the tall podium.
 
 > look
-[ 63 court                                             Score: 12  Moves: 536 ]
+[ 63 court                                             Score: 12  Moves: 539 ]
 You are in magistrate's court.  The lighting is dim and dark wood panelling
 soaks up that little light.  Every footstep seems to echo around the chamber.
    The elf fidgets, smiles quizzically and acts generally elfish.
@@ -3233,7 +3251,7 @@ soaks up that little light.  Every footstep seems to echo around the chamber.
    The judge looks down at you from the tall podium.
 
 > give coin to magistrate
-[ 61 Ferry                                             Score: 12  Moves: 537 ]
+[ 61 Ferry                                             Score: 12  Moves: 540 ]
 The magistrate takes one look at the coin and immediately sentences you to be deported for passing counterfeit money.  You are whisked down to the docks where your are put on the first available ship, a livestock ferry headed South.
 
 You're aboard a cargo ferry making the choppy crossing of the North Sea toward
@@ -3244,7 +3262,7 @@ port side.  It appears that the only other passengers are the four-footed kind.
    There is a snowy horse
 
 > ride horse
-[ 67 The Netherlands                                   Score: 12  Moves: 538 ]
+[ 67 The Netherlands                                   Score: 12  Moves: 541 ]
 You mount the snowy horse and as if by magic (this could get monotonous), the ferry boat docks at Amsterdam.  You make your traditional entrance to the Netherlands as Sinter Klaas and Dudley appears at your side appropriately outfitted as Black Peter.  After dismounting, you go about your rounds.
 
 You are in the Netherlands.  It is a cold gray night, with icicles hanging from
@@ -3254,7 +3272,7 @@ frozen canals.
    Black Peter scampers at your side
 
 > w
-[ 90 In Windmill                                       Score: 12  Moves: 539 ]
+[ 90 In Windmill                                       Score: 12  Moves: 542 ]
 The mill works are still now, with the canvas neatly stowed and the shafts
 greased and covered for the season.  The door leading up to the gear room is
 locked up.  It looks like this windmill served double duty -- as a pump to
@@ -3263,15 +3281,15 @@ keep the seawater away from the fields and as a gristmill.
    The calico cat is now snuggling in your arms.
 
 > turn stone
-[ 90 In Windmill                                       Score: 12  Moves: 540 ]
+[ 90 In Windmill                                       Score: 12  Moves: 543 ]
 Putting your shoulder to the wheel, you give a massive shove and the grind stone spins a few times, then shudders and cracks, kicking out a small chunk.
 
 > take chunk
-[ 90 In Windmill                                       Score: 12  Moves: 541 ]
+[ 90 In Windmill                                       Score: 12  Moves: 544 ]
 You pick up the rock chunk.
 
 > e
-[ 67 The Netherlands                                   Score: 12  Moves: 542 ]
+[ 67 The Netherlands                                   Score: 12  Moves: 545 ]
 You are in the Netherlands.  It is a cold gray night, with icicles hanging from
 the eaves.  There is an old weathered wind mill to the West, surrounded by
 frozen canals.
@@ -3279,7 +3297,7 @@ frozen canals.
    Black Peter scampers at your side
 
 > n
-[ 85 Dutch canal                                       Score: 12  Moves: 543 ]
+[ 85 Dutch canal                                       Score: 12  Moves: 546 ]
 The ice is almost impossible to walk on as you make your way toward the edge of the canal.  Wobbling uncertainly, you reach for the canal wall.  Suddenly, your feet shoot out from under you and you slide and spin unceremoniously out to the center of the frozen channel.  Black Peter peers over the edge, shakes his head at your antics, then shuffles off to do whatever it is that sidekicks do while the hero is in a tight spot all by himself.
 
 No matter how hard you try, you only slip and slide on the frozen surface of
@@ -3287,7 +3305,7 @@ the canal.
    The calico cat is now snuggling in your arms.
 
 > wear ice skates
-[ 72 Belgian Schoolhouse                               Score: 12  Moves: 544 ]
+[ 72 Belgian Schoolhouse                               Score: 12  Moves: 547 ]
 Putting on your trusty ice skates, you head off to the South toward Belgium. Like a Dutch child on the way to school, you push along for several kilometers until you come to a low spot in the dike and you pull over.  To your amazement. you find that you have already skated across the border, so you take off your skates and go about your rounds.  Finally, you come to a school house lit up as if set for a midnight Christmas party.  "Well, we better just get some presents set out for the party," you think as you go in.
 
 You are in a Belgian school house.  A closet is East.  Oddly, it looks as if
@@ -3295,31 +3313,2390 @@ your milk and cookies have been left in the closet, instead of out in the room.
    The calico cat is now snuggling in your arms.
 
 > e
-[ 71 In a Closet                                       Score: 12  Moves: 545 ]
+[ 71 In a Closet                                       Score: 12  Moves: 548 ]
 You are in a small storage closet.  The door is locked from the outside.
    There is an old throw rug on the floor.
    The calico cat is now snuggling in your arms.
 
 > turn rug
-[ 71 In a Closet                                       Score: 12  Moves: 546 ]
+[ 71 In a Closet                                       Score: 12  Moves: 549 ]
 You pick up the rug and discover that there is a weak spot on the floor below. You also discover that the rug has fleas.  You cram it back in a corner and look down at the floor trying your best not to scratch.
 
 > chisel board with chunk
-[ 81 London                                            Score: 12  Moves: 547 ]
+[ 81 London                                            Score: 12  Moves: 550 ]
 You pry at the board with the improvised wedge.  At first it resists, then it really resists.  Finally, it COMPLETELY resists, and the stone shard shatters into dust and grit.  You stand up slowly, stretching the crick in your back, staring down at the pile of dust on the ground.  A lump starts to form in your throat.  You are tired, you itch, you have to go to the bathroom, and you're Sinterklaas.  These things aren't supposed to happen to you.  As you choke back the welling tears, you turn around and stomp the floor in frustration.  Without warning, your foot goes straight through the floor as it comes down on the other end of the board which was completely unsupported all the time.  You crash through the floor and into an underground storm drain and are swept out to sea.  "I am NOT Indiana Jones!" you yell out to no one in particular as you grab onto several of the splintered floor boards and settle in to drift with the tide.  "This wouldn't be happening if Dudley hadn't messed up time with that `light speed to Endor' remark," you muse.  Then it hits you that you can fix all this if you get to Greenwich England to reset your time.  Thus inspired, you start kicking Westward across the English Channel to London. After beaching and wringing out your wet outfit (at least the fleas gave up in the icy water), you wander on until your reach the Royal Observatory.
 
 You are in a foggy London lane.
    The bobby's bicycle is lying there There is the Royal Observatory Building. An old green tram is at the stop. A constable is standing next to the building. The calico cat is now snuggling in your arms.
 
 > give milk to cat
-[ 81 London                                            Score: 12  Moves: 548 ]
+[ 81 London                                            Score: 12  Moves: 551 ]
 The cat quickly laps up the milk then does a very odd thing.  She starts singing "MY COUNTRY TIS OF THEE..."  Not at all what you'd expect to be in a Danish cat's repertoire. Looking up, you see that the Bobby has come to bolt upright attention.  Of course, that's the tune to GOD SAVE THE QUEEN too.
 
 > get bicycle
-[ 82 The Royal Observatory                             Score: 12  Moves: 549 ]
+[ 82 The Royal Observatory                             Score: 12  Moves: 552 ]
 With the bobby thus distracted you decide to apply expediency to the situation. You "borrow" the bicycle and peddle down the lane toward the new location of the Royal Observatory . . . making a mental note to give the bobby a new bicycle as soon as you get your time straightened out. You finally arrive at your destination.
 
 You are at the Royal Observatory at Herstmonceux Castle in Sussex.
 
-> 
+> turn clock
+[ 82 The Royal Observatory                             Score: 12  Moves: 553 ]
+You reset your CLOCK to coincide with Greenwich standard time (allowing for the 1-½ minutes offset because the Royal Observatory is no longer on the Prime Meridian.)  "About time you got here," a squeaky voice pipes up from behind you.  Turning around, you see Dudley standing beside the rig as if nothing were amiss.  "I finished up the deliveries in Africa while you were struttin' through Europe.  Oh, by the way, I'm sure Mrs. Clause can get the hippopotamus stains out of your spare suit."
+
+You are at the Royal Observatory at Herstmonceux Castle in Sussex.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 12  Moves: 554 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 12  Moves: 555 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 12  Moves: 556 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 87 Azores                                            Score: 12  Moves: 557 ]
+You are in the Azores.  Dudley is looking over the team.  Looking around you
+see bleak foothills in all directions.  A path leads off to the South.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> s
+[ 86 In front of Merry-go-round                        Score: 12  Moves: 558 ]
+You walk around until you come to the front of a Merry-go-round.
+   The Merry-go-round is standing still
+
+> e
+[ 91 Behind the Merry-go-round                         Score: 12  Moves: 559 ]
+You have walked around to the back of the Merry-go-round.
+   The Merry-go-round is standing still
+   A long metal chute stands behind the Merry-go-round.
+      There is a solid brass ring
+   There is a fuse box next to the metal chute (Providing light)
+
+> look
+[ 91 Behind the Merry-go-round                         Score: 12  Moves: 560 ]
+You have walked around to the back of the Merry-go-round.
+   The Merry-go-round is standing still
+   A long metal chute stands behind the Merry-go-round.
+      There is a solid brass ring
+   There is a fuse box next to the metal chute (Providing light)
+
+> pull fuse box
+[ 91 Behind the Merry-go-round                         Score: 12  Moves: 561 ]
+You pull the lever down into the OFF position, but nothing happens.
+
+> open fuse box
+[ 91 Behind the Merry-go-round                         Score: 12  Moves: 562 ]
+You have opened the box.
+Inside, you see the following:
+   There is a dead fuse
+
+> take fuse
+[ 91 Behind the Merry-go-round                         Score: 12  Moves: 563 ]
+You pick up the dead fuse.
+
+> put coin in fuse box
+[ 91 Behind the Merry-go-round                         Score: 12  Moves: 564 ]
+You place the coin in the box.
+
+> put fuse in fuse box
+[ 91 Behind the Merry-go-round                         Score: 12  Moves: 565 ]
+You place the fuse in the box.
+
+> close fuse box
+[ 91 Behind the Merry-go-round                         Score: 12  Moves: 566 ]
+You have closed the box.
+
+> push fuse box
+[ 91 Behind the Merry-go-round                         Score: 12  Moves: 567 ]
+You push up on the switch and the Merry-go-round rouses itself into motion. The chase lights twinkle, the band box starts wheezing out an off-key version of some Johny Cash tune and the carriage starts turning to around.
+
+> n
+[ 89 On the Merry-go-round                             Score: 12  Moves: 568 ]
+The Merry-go-round horses are bobbing merrily (what else?) as the platform turns round and the music plays.
+
+You are on the Merry-go-round
+   The Merry-go-round is turning.
+   A long metal chute stands behind the Merry-go-round.
+      There is a solid brass ring
+
+> ride horse
+[ 92 On the horse                                      Score: 12  Moves: 569 ]
+The Merry-go-round horses are bobbing merrily (what else?) as the platform turns round and the music plays. You carefully climb up.
+
+You are sitting on the back of the horse.
+   A long metal chute stands behind the Merry-go-round.
+      There is a solid brass ring
+   There is a particularly colorful horse.
+
+> get ring
+[ 87 Azores                                            Score: 12  Moves: 570 ]
+The Merry-go-round horses are bobbing merrily (what else?) as the platform turns round and the music plays. As the horse reaches the top of its arc, the chute swings into view.  Holding onto the brass pole with your left hand, you reach out as far as you can with your right and manage to spear your finger directly through the brass ring. Since you still to this date have no memory of the events that followed, I will now explain them for your benefit.  The short circuit that had originally blown that fuse had left the metal structure of the Merry-go-round electrically charged and the metal chute directly grounded.  Only your inability to touch both at once had saved you from a nasty jolt--until you grabbed the brass ring. The shower of sparks was something to behold.  Your reflex jerk threw the brass ring all the way back over to the sleigh (where Dudley found it and repaired the harness) and the voltage spike to the Merry-go-round motor completely fried the speed governor, causing the mechanism to spin forward at such speed that it first threw off all loose objects, then all passengers (guess who) and finally tore the entire mechanism apart in a shower of splinters and sparks that made the Death Star explosion look like a cherry bomb.  That is how you found yourself leaning upside down against the sleigh just as Dudley finished fixing the harness.  Now, back to our story. . . .  (Oh, I think that Johny Cash tune was "Ring of Fire".
+
+You are in the Azores.  Dudley is looking over the team.  Looking around you
+see bleak foothills in all directions.  A path leads off to the South.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 12  Moves: 571 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 12  Moves: 572 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 12  Moves: 573 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 93 St Paul Rock                                      Score: 12  Moves: 574 ]
+You step out onto the small Pacific island and have no trouble delivering
+presents to the scattered houses around the barren landscape.  When you finish,
+you take a moment to look around the star-lit countryside.  As you turn to
+leave, your foot brushes against something.  Looking down, you observe, "Well,
+that must be where the `Rock' part of the island's name comes from.
+   Your sleigh is sitting there
+   You see a chunk of white rock.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> take salt
+[ 93 St Paul Rock                                      Score: 12  Moves: 575 ]
+You pick up the rock salt.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 12  Moves: 576 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 12  Moves: 577 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 12  Moves: 578 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 99 Sugarloaf mountain                                Score: 12  Moves: 579 ]
+As you start to step out of the sleigh, you feel it move beneath you.  You jump free just as it slips over the edge of the cliff where Dudley had landed. Looking over the edge, you see the team and elf tobogganing down the precipitous slope toward the city below.  You look around to see where you are.
+
+You are on Sugarloaf Mountain, 1325 feet above Rio de Janeiro.  There is a
+suspended cable car system going from the mountaintop down to the city, but it
+doesn't seem to be running this late.  You find the winch house standing open.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> in
+[ 97 winch house                                       Score: 12  Moves: 580 ]
+You are in the winch house of the cable car system.  Everything is shut down
+for the night.
+   The large drive cable looms over your head just out of reach.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> throw rope at cable
+[ 100 Brazil                                           Score: 12  Moves: 581 ]
+You flip the piece of rope over the main cable and start your slide down to the city below.  How were you to know that rope was a bungee cord?  After all, there isn't anything high enough to jump off of at the North Pole, and the guy at Trader Joe's certainly didn't warn you.  Anyway, the slide down starts to look less and less like a stunt from a James Bond movie and more and more like a demonstration for a Slinky or Yo-yo.  When you finally reach the bottom, you make a graceful 17 point landing and casually walk over to the waiting sleigh. Dusting your sleeves nonchalantly, you tell Dudley, "I meant to do that". You gather your pride and set off to go about your rounds, studiously ignoring Dudley's suppressed giggles.  Eventually you finish up.
+
+You are in Rio de Janeiro, Brazil.  You see the swirling mosaic of the
+sidewalks in the starlight.  Everywhere you see eucalyptus leaves and red
+flowers set out to celebrate the Bom Natal.  As Papa Noël, you go about putting
+presents into the shoes that have been left out for you.
+   Your sleigh is sitting there
+   You see a simple crayon drawing of Santa
+   There is well-read comic book
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> take comic book
+[ 100 Brazil                                           Score: 12  Moves: 582 ]
+You pick up the comic book.
+
+> take drawing
+[ 100 Brazil                                           Score: 12  Moves: 583 ]
+You pick up the crayon drawing.
+
+> i
+[i -> inventory]
+[ 100 Brazil                                           Score: 12  Moves: 584 ]
+You're carrying:
+   office calendar
+   ice skates
+   wall clock
+   old rope
+   roller skate
+   pocket knife
+   rock salt
+   family portrait
+   tin bucket
+   frozen carrot
+   crayon drawing
+   comic book
+   pocket beeper
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 12  Moves: 585 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 12  Moves: 586 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> nw
+[ 13 In your Sleigh                                    Score: 12  Moves: 587 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 103 Bermuda                                          Score: 12  Moves: 588 ]
+You feel very strange as you leave the sleigh.  It is as if time itself were
+starting to spin around you.  In desperation, you call to Dudley, back in the
+sleigh for help.  His voice starts to fade and waver as he calls back something
+about you being in the Bermuda Triangle.  You stare in horror as the sleigh and
+all its contents start to fade from sight.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter
+[ 106 New York 1863                                    Score: 12  Moves: 589 ]
+As you clamber back to the sleigh, it completely dissolves from view.  In fact, the entire world fades from sight leaving you in a swirling darkness. Gradually, the swirling becomes tangible and cold.  Squinting your eyes you see that you are sitting in the middle of a city street.  There is only a faint glow from the gas street lights.  A GAS light?  "What city is this?" you wonder, but your thoughts are cut short by the sight of a late night horsedrawn street car bearing down on you.  A quick jump gets you out of harms way and onto the sidewalk.  Looking up, you see that you are next to a newspaper office.  "Maybe I can find out where I am in there."  Going in, you look at one of the papers on the counter and read, "HARPERS WEEKLY - published New York - December 17, 1863." 1863!!  You run quickly back into the street, sure enough, through the blowing snow, you see gas street lights, hitching posts, civil war conscription posters, street car tracks.  A glance at your costume confirms it. You are wearing a broad-brimmed Dutch hat and Flemish trunk hose, the image of St. Nicholas portrayed by Washington Irving at the beginning of the 19th century.  You are stuck in 1863, before you were ever invented.
+
+All around are the snow-covered streets of 1863 New York.  In the blizzard you can see no further than your outstretched arm.  The only safe course is to go back into the building.
+
+> in
+[ 102 1863 newspaper office                            Score: 12  Moves: 590 ]
+You are in a newspaper office.  The door is to the West.  All around you is the
+hustle and bustle of typesetting, telegraphy, carrier pigeoning and carbon
+copying.  Most of the staff is too tied up in producing the tabloid to notice
+you.  Only one of the political cartoonists looks up briefly at your approach.
+   There sits Thomas Nast!
+
+> tell nast
+[ 102 1863 newspaper office                            Score: 12  Moves: 591 ]
+"If you don't mind, sir, I am quite busy.  A good Christmas Eve to you"
+
+> tell nast
+[ 102 1863 newspaper office                            Score: 12  Moves: 592 ]
+"I would be most happy to talk with you sir, on this Christmas Eve, but I am working against a terrible deadline and my mind is as blank as my sketch pad."
+
+> tell nast
+[ 102 1863 newspaper office                            Score: 12  Moves: 593 ]
+"Please, I have a deadline to meet.  I must come up with an image of Santa Claus for the next edition and it is only minutes till press time."
+
+> show drawing
+[ 101 modern newspaper office                          Score: 12  Moves: 594 ]
+"That is it!  THAT is the image I want.  It seems somehow familiar.  Wait.  Of course, Dr. Moore's poem, `A Visit from St. Nicholas'.  Good sir, I don't know how I can repay you, but at the moment I must start to work." With that he turns to his sketch pad and starts to pencil in a vision of Santa Claus with white-trimmed red fur suit, black boots, snow cap. . . . As his pencil fills the page, strange sounds start to fill the room.  The glow of the gas lamps is replaced by the glare of fluorescent tubes, the click of typewriters is replaced by the hum of laser printers.  You look down and see that you have become your "modern" self again.  (With a magic wink of your eye, you change little Caterina's new crayons into a full 64 box complete with silver and gold crayons and a built-in sharpener.)
+
+You are in a modern newspaper office.  The door is to the West.  Around you is the hustle and bustle of word processing, FAXing, and tele-conferencing. Everyone is so wrapped up in their computer terminals -- desperately seeking the world shattering story of the century for the early morning edition -- that you go completely unnoticed.
+
+> w
+[ 107 Modern New York                                  Score: 12  Moves: 595 ]
+You are on a frosty street in New York.  It is a clear night and the stars are
+out.  You see a newspaper office to the East.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 13  Moves: 596 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 13  Moves: 597 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> nw
+[ 13 In your Sleigh                                    Score: 13  Moves: 598 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 111 Canada                                           Score: 13  Moves: 599 ]
+You are in the Canadian Rockies.  This looks like Moose (and squirrel) country.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   There is a moose strutting around
+   The reindeer are giggling as they gather around the moose.
+
+> show book to reindeer
+[ 111 Canada                                           Score: 14  Moves: 600 ]
+You pull out the copy of Archie Comics and shove it under the reindeers' noses. They look at the MOOSE character in the book, then up to Chris Moose, then back to the book, then at Chris. . . . Suddenly, they throw their noses into the air and parade back to the sleigh with a snort.  Dudley quickly re-harnesses them as Chris shrugs and saunters back into the woods to look for other potential adoring fans.  "Everybody gets to be famoose for 15 minutes," you hear Dudley say as he finishes up the rigging.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 14  Moves: 601 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 14  Moves: 602 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 14  Moves: 603 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 117 Yellowstone Park                                 Score: 14  Moves: 604 ]
+You are in Yellowstone Park.  The smell of sulphur is everywhere.  A small
+meadow is to the North.
+   Your sleigh is sitting there
+   There is the "Old Faithful" geyser.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> n
+[ 117 Yellowstone Park                                 Score: 14  Moves: 605 ]
+Without warning, the ground starts to shake beneath your feet.  You spin around just in time to see the team bolt into the air and fly away to the North. Dudley is standing there with that all-too-familiar sheepish grin, "Well, gee, boss, I thought I might as well take the team over for a drink as long as we're here."  Oh, great.  A near face-full of geyser water would be enough to spook about any animal from the North Pole.
+
+> n
+[ 121 Firehole basin                                   Score: 14  Moves: 606 ]
+You find a patch of meadow kept free of snow by the heat of the geysers.  Old
+faithful bubbles menacingly to the South.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   A small herd of wild elk graze in the basin.
+   A few wild bison are milling around.
+
+> give salt to elk
+[ 121 Firehole basin                                   Score: 14  Moves: 607 ]
+You take the SALT you have been carrying and GIVE it to the ELK. Suddenly you have new friends.
+
+> s
+[ 117 Yellowstone Park                                 Score: 14  Moves: 608 ]
+You are in Yellowstone Park.  The smell of sulphur is everywhere.  A small
+meadow is to the North.
+   Your sleigh is sitting there
+   There is the "Old Faithful" geyser.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The now tame elk are following you.
+
+> put elk in trace
+[ 117 Yellowstone Park                                 Score: 14  Moves: 609 ]
+You gently, but firmly guide the ELK into the empty trace.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 14  Moves: 610 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> whistle
+[ 122 Hollywood                                        Score: 14  Moves: 611 ]
+You take off with a lurch.  The new team is so enthusiastic and eager to show their gratitude, that they go all out.  The sleigh rises swiftly toward the West and then starts a steep climb.  Higher and higher you go then. . . , STALL-OUT!  The sleigh goes into a slow speed pitching roll then into an uncontrollable tumble toward the ground.  You are thrown clear and plummet toward the ground.  Overhead, you see that Dudley has managed to get the sleigh back on a new course toward the North, but it is all he can do to keep the team on a level heading.  Then you land with a splat.  Slowly opening your eyes, you look down and see that at least it wasn't you that splatted.
+
+You are on Sunset Boulevard in Hollywood, outside the famous Chinese theater.
+   You are standing in a patch of wet cement.
+   A casting director is looking at you.
+
+> w
+[ 122 Hollywood                                        Score: 14  Moves: 612 ]
+You start to head along the street to look at the other sights but the wet cement clings to your boots.
+
+> n
+[ 122 Hollywood                                        Score: 14  Moves: 613 ]
+You can't go that way.
+
+> tell director
+Hello, bubba.  What's the haps?  I love that get up.  You know, I need a Santa type for a picture that's on the lot now.  But guess what?  My Santa gets an Equity card and goes legit.  Now where am I going to find a Santa at this time of night, I ask you.  Say, wait a minute - a flash!  You already got the suit, your face might even pass (with a little makeup).  What say?  You want to earn a few quick bucks playing Santa?  Think you can do it?"
+
+Yes or no?  y
+[ 123 movie studio                                     Score: 14  Moves: 614 ]
+"Great, walk this way."  An old vaudeville joke runs briefly through your mind as you set off down the street toward the studio.  Once there, wardrobe cleans the wet cement off your boots while makeup and costume do their best to make you look like yourself.  Finally you find yourself in front of the camera on a low budget set.  A glance at the clapper board shows that this is THE RETURN OF
+SANTA CLAUS RECONQUERS THE MARTIANS II THE SEQUEL.
+
+You are on a small sound stage in an old movie studio.  A quick look around confirms that this is a low budget picture.
+
+> look
+[ 123 movie studio                                     Score: 14  Moves: 615 ]
+You are on a small sound stage in an old movie studio.  A quick look around confirms that this is a low budget picture.
+
+> n
+[ 124 on Mars                                          Score: 14  Moves: 616 ]
+Just as you start to wander over to the script lady to ask if you have any lines, the AD calls for quiet and the director, in a completely overdone parody of the Hollywood glitz of the '30s yells out "OK, kids, lets make some Hollywood MAGIC!"  The Kleig lights snap on, the fog machine starts pumping, the wind machine cranks into action and magic does start to happen.  The set dims and changes color, looking more and more like a real Martian landscape. Wait a minute, this IS a real Martian landscape!  "Now what did that director say?  Oh yeah. `Hollywood MAGIC'!  Well looks like magic has got me again."
+
+You find yourself on a dusty Martian plane.  You can see little in the dim light.  There seems to be a path to the South and a crumbly cliff to the West.
+
+> look
+[ 124 on Mars                                          Score: 14  Moves: 617 ]
+You find yourself on a dusty Martian plane.  You can see little in the dim light.  There seems to be a path to the South and a crumbly cliff to the West.
+
+> s
+[ 125 in a Martian canal                               Score: 14  Moves: 618 ]
+You have fallen into a Martian canal.  (At least this canal is dry.)  You can
+get back up the North wall of the canal.  The upstream direction is blocked by
+boulders.  A strong wind is blowing toward the downstream direction, but the
+sand is too soft for you to walk on.  You would like to see where the canal
+leads if only you could ride over the sand some way.
+   You find a communicator
+
+> take communicator
+[ 125 in a Martian canal                               Score: 14  Moves: 619 ]
+You pick up the subspace communicator.
+
+> open communicator
+[ 125 in a Martian canal                               Score: 14  Moves: 620 ]
+With the cover open you see an assortment of dials and a buttons.
+
+> push communicator
+[ 128 transporter room                                 Score: 14  Moves: 621 ]
+When you push the button, a small message panel starts flashing, "EMERGENCY RECALL".  As the air around you starts to shimmer and sparkle, you throw the communicator as far away as you can.  It does no good, for the dim red dust and rocks disappear from sight and are replaced by the antiseptic greys and silvers of some sort of high-tech equipment.
+
+You are in the transporter room.  There is a closet to the North.  The door to
+the hall corridor is locked.
+   There is the control panel for the transporter.
+
+> look
+[ 128 transporter room                                 Score: 14  Moves: 622 ]
+You are in the transporter room.  There is a closet to the North.  The door to
+the hall corridor is locked.
+   There is the control panel for the transporter.
+
+> push panel
+[ 128 transporter room                                 Score: 14  Moves: 623 ]
+You push the button marked "transport" and the panel immediately comes to life. Power indicators start to rise, focus alignment grids condense, beam integrity lines pulse, then settle to a sharp track, and a shimmering blue and gold beam plays over the transporter platform briefly, then dissipates leaving a writhing, furry pile of tribbles.  The little furballs are immediately up to their old tricks, reproducing, purring, making cute and looking for a good Samaritan to take them in.  Almost immediately, they have wiggled their way to you and determinedly follow you everywhere, multiplying even as you walk.
+
+> n
+[ 127 in a closet                                      Score: 14  Moves: 624 ]
+You are in a closet.
+   There is an electronic device of some sort in the corner. There is a herd of purring tribbles.
+
+> push
+[ 126 Alaska                                           Score: 14  Moves: 625 ]
+You push the button.  The word HOMER on the label flashes green once and you
+find yourself sitting beside a single lane road on a cold, barren landscape.
+You see a small sign ahead:
+                        ┌─────────────────────────────╖
+  You walk on past and  │  ~     HOMER, ALASKA      ~ ║
+  eventually end up at  ├─    POP. 1,083 ELEV. 23  ~ ─╢
+  a section of the      │ LOCATED AT THE MOUTH OF THE ║
+  trans-Alaska pipeline.│    BEAUTIFUL HALIBUT COVE ~ ║
+                        ├─    JUST OFF COOK INLET    ─╢
+                        │    ~  HAVE A NICE BAY! ~   ~║
+                        ╘═════════════╤═╦═════════════╝
+                                      │░║
+                                      │░║
+
+You are in Alaska, outside the city of Homer.
+   Your sleigh is sitting there
+   There is a remote branch of the trans-Alaska pipeline.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   There is a herd of purring tribbles.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 126 Alaska                                           Score: 14  Moves: 626 ]
+You are in Alaska, outside the city of Homer.
+   Your sleigh is sitting there
+   There is a remote branch of the trans-Alaska pipeline.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   There is a herd of purring tribbles.
+   The reindeer are harnessed to the sleigh.
+
+> put tribbles on pipeline
+[ 126 Alaska                                           Score: 14  Moves: 627 ]
+You plop the colony of tribbles down on the spreading pool of oil and they start to feed greedily.. Of course, that isn't all they do greedily, so the colony quickly spreads until it completely seals off the leak in the pipe, effectively stopping the flow.  This in turn stops the reproduction of the tribbles, and an ecologically sound balance is achieved.
+
+> look
+[ 126 Alaska                                           Score: 14  Moves: 628 ]
+You are in Alaska, outside the city of Homer.
+   Your sleigh is sitting there
+   There is a remote branch of the trans-Alaska pipeline.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   There is a herd of purring tribbles.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 14  Moves: 629 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 14  Moves: 630 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 14  Moves: 631 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 132 Mount Waialeale, Hawaii                          Score: 14  Moves: 632 ]
+You are on Mt Waialeale, Hawaii, the wettest place in the United States with an
+average annual rainfall of 451 inches.  There is a convention hall to the West.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> w
+[ 137 convention hall                                  Score: 14  Moves: 633 ]
+As you walk through the door, bells go off, whistles blow, lights flash and a shower of balloons falls from the ceiling.  "Congratulations," says the greeter as she shakes your hand.  "You are our two-dozenth conventioneer.  You win our fabulous door prize."  With that, she passes the hat among the conventioneers already present and comes up with five dollars which she awards to you, takes your picture for the press release, and heads back to her business.
+
+You are in a convention hall.  There is a speaker at the podium delivering what
+he considers a very important dissertation.  There is a storeroom off the hall.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> n
+[ 136 storeroom                                        Score: 14  Moves: 634 ]
+You are in a storeroom.
+   You find a large plastic bag.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> take bag
+[ 136 storeroom                                        Score: 14  Moves: 635 ]
+You pick up the plastic bag.
+
+> s
+[ 137 convention hall                                  Score: 14  Moves: 636 ]
+You are in a convention hall.  There is a speaker at the podium delivering what
+he considers a very important dissertation.  There is a storeroom off the hall.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> open bag
+[ 137 convention hall                                  Score: 14  Moves: 637 ]
+The speaker drones on and on . . .
+"The British astronomer, Edmond Haley, of comet fame, proposed that the earth might consist of several concentric spheres placed one inside of another..." You open the bag and start collecting the hot air emanating from the speakers' platform.  In no time at all, it is full to overflowing. The bag is already open.
+
+> close bag
+[ 137 convention hall                                  Score: 14  Moves: 638 ]
+The speaker drones on and on . . .
+"John Cleves Symmes proposed that there would be a large hole (`Symmes' Hole') at each pole.  In 1820, he petitioned Congress to fund an expedition. Unfortunately, only 25 congressmen voted for it . . . " You have closed the bag.
+
+> e
+[ 132 Mount Waialeale, Hawaii                          Score: 14  Moves: 639 ]
+You are on Mt Waialeale, Hawaii, the wettest place in the United States with an
+average annual rainfall of 451 inches.  There is a convention hall to the West.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> open bag
+[ 132 Mount Waialeale, Hawaii                          Score: 14  Moves: 640 ]
+You play the hot air in the bag carefully over the ground around the runners and the volcanic soil dries quickly.  After recycling the bag, you come back to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 14  Moves: 641 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 14  Moves: 642 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 14  Moves: 643 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 138 Danger Island                                    Score: 14  Moves: 644 ]
+You are on Danger Island.  You see a small casino building to the West.  This
+really doesn't catch your attention as you make your deliveries to the houses
+on the island.  The thought of being home in an hour is starting to drive you.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The Con Artist is looking around with shifty eyes.
+   The reindeer are harnessed to the sleigh.
+
+> w
+[ 119 Casino                                           Score: 14  Moves: 645 ]
+This is a VERY small casino.  The one slot machine is out of order and there
+is only one table.  The Con Artist is sitting at it waiting for you to play
+his game.  Kinda like the spider and the fly?
+   A rickety green table sits by the door.
+   A suspicious deck of cards sits on the table.
+   There is a rusty old slot machine in the corner.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The Con Artist is looking around with shifty eyes.
+
+> look
+[ 119 Casino                                           Score: 14  Moves: 646 ]
+This is a VERY small casino.  The one slot machine is out of order and there
+is only one table.  The Con Artist is sitting at it waiting for you to play
+his game.  Kinda like the spider and the fly?
+   A rickety green table sits by the door.
+   A suspicious deck of cards sits on the table.
+   There is a rusty old slot machine in the corner.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The Con Artist is looking around with shifty eyes.
+
+> give portrait to artist
+[ 119 Casino                                           Score: 14  Moves: 647 ]
+He thanks you profusely and hands you a computer disk and ten dollars to handle postage and shipping.  You forward this to the programmer to register your copy of this game and. . . .Oh, sorry, a commercial seems to have slipped into the script.  Sorry.  It won't happen again.  For ten dollars I can positively guarantee that it doesn't happen again.  Oh, sorry again.  Carry on.  "Wish I could find a way to reprogram this game," you mutter as you look at the disk.
+
+> e
+[ 138 Danger Island                                    Score: 14  Moves: 648 ]
+You are on Danger Island.  You see a small casino building to the West.  This
+really doesn't catch your attention as you make your deliveries to the houses
+on the island.  The thought of being home in an hour is starting to drive you.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 14  Moves: 649 ]
+As you enter the sleigh, you get a sudden hunch.  You check your pockets and, sure enough, the ten dollars is missing and the five you got in Hawaii is gone also.  "Once a con artist, always a con artist," you console yourself.
+
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 14  Moves: 650 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> s
+[ 13 In your Sleigh                                    Score: 14  Moves: 651 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 139 Antarctica                                       Score: 14  Moves: 652 ]
+Dudley looks up at you with the mother of all sheepish grins.  "Oops, silly me. I forgot all about this being the time for midnight sun at the South Pole.  The reindeer fell asleep as soon as we crossed the Antarctic Circle and the sun hit them.  I guess we're kinda stranded for the next 3 months.  Heh."
+
+You have landed on the edge of Antarctica, just inside the Antarctic circle.
+Unfortunately, this is the land of midnight sun at this time of year.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are snoring away.
+
+> look
+[ 139 Antarctica                                       Score: 14  Moves: 653 ]
+You have landed on the edge of Antarctica, just inside the Antarctic circle.
+Unfortunately, this is the land of midnight sun at this time of year.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are snoring away.
+
+> s
+[ 133 base camp                                        Score: 14  Moves: 654 ]
+You are at a an abandoned base camp left over from some polar exploration.
+There is one weather-worn tent left in the otherwise barren landscape.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> in
+[ 134 in a tent                                        Score: 14  Moves: 655 ]
+You are inside the tent.  The wind whistles through the holes in the walls.
+   There is a weather worn wooden crate.
+   There is an old personal computer.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> look
+[ 134 in a tent                                        Score: 14  Moves: 656 ]
+You are inside the tent.  The wind whistles through the holes in the walls.
+   There is a weather worn wooden crate.
+   There is an old personal computer.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> put floppy in computer
+[ 134 in a tent                                        Score: 14  Moves: 657 ]
+You place the floppy in the computer.
+
+> close computer
+[ 134 in a tent                                        Score: 14  Moves: 658 ]
+You have closed the computer.
+
+> program
+[ 6 Garden                                             Score: 14  Moves: 659 ]
+You are a sneaky one.  You pull up the master CLAUSE.DAT file, edit ROOM 134 to have an exit to the NORTH connecting directly to ROOM 2, then you quickly recompile the edited version and RUN it.  In milliseconds you are standing at the North Pole.  (I just hope you sent in your $10 registration before you pulled that stunt.)
+
+Of course, once there, being the saint that you are, you cannot stand the thought of the kids in those 0 countries that you missed not getting their presents.  With a little help from your emergency supply of Christmas magic that Mrs. Clause keeps tucked away in her pantry, you manage to turn the clock back a day and set out once again to catch the places you missed.  Ho Ho Ho!
+
+The glow from your house's West window falls on the barren plot where your
+garden once stood.  Somehow, you just couldn't seem to make a go of the poor
+thing.  From the West, you hear a sound like a gate swinging in the breeze.
+   The garden is frozen solid.
+
+> look
+[ 6 Garden                                             Score: 14  Moves: 660 ]
+The glow from your house's West window falls on the barren plot where your
+garden once stood.  Somehow, you just couldn't seem to make a go of the poor
+thing.  From the West, you hear a sound like a gate swinging in the breeze.
+   The garden is frozen solid.
+
+> w
+[ 7 Reindeer Pens                                      Score: 14  Moves: 661 ]
+You find the reindeer pens.
+   The corral gate is swinging in the breeze.
+
+> w
+[ 8 The edge of the forest                             Score: 14  Moves: 662 ]
+It is dark. You can't see anything.
+
+> take all
+[ 8 The edge of the forest                             Score: 14  Moves: 663 ]
+You pick up the garden spade.
+
+> e
+[ 7 Reindeer Pens                                      Score: 14  Moves: 664 ]
+You find the reindeer pens.
+   The corral gate is swinging in the breeze.
+
+> e
+[ 6 Garden                                             Score: 14  Moves: 665 ]
+The glow from your house's West window falls on the barren plot where your
+garden once stood.  Somehow, you just couldn't seem to make a go of the poor
+thing.  From the West, you hear a sound like a gate swinging in the breeze.
+   The garden is frozen solid.
+
+> dig garden with spade
+[ 6 Garden                                             Score: 14  Moves: 666 ]
+It takes some effort, but you finally open a small hole in the cold ground.
+
+The glow from your house's West window falls on the barren plot where your
+garden once stood.  Somehow, you just couldn't seem to make a go of the poor
+thing.  From the West, you hear a sound like a gate swinging in the breeze.
+   You turn up a carrot.
+   The garden is frozen solid.
+
+> take carrot
+[ 6 Garden                                             Score: 14  Moves: 667 ]
+You pick up the frozen carrot.
+
+> e
+[ 5 Living Room                                        Score: 14  Moves: 668 ]
+Your office is East and a door leads out West to the garden.  The glow from the
+fireplace sends shadows across the stairway leading upstairs.
+   Gentle heat radiates from the fireplace.
+      A warm fire is burning
+   An overstuffed chair sits facing the fire.
+
+> get stick
+[ 5 Living Room                                        Score: 14  Moves: 669 ]
+You poke around in the fireplace until you pick up a stick about a foot and a half long with a large boll flaming on one end, custom made for use as a torch.
+
+> bank fire
+[ 5 Living Room                                        Score: 14  Moves: 670 ]
+You carefully work with the fire until there is only a stack of glowing coals that will keep the house warm the rest of the night.
+
+> e
+[ 4 Office                                             Score: 14  Moves: 671 ]
+You find a small office.  There is a door to the outside in the North wall and
+doors East and West into other rooms.
+   There is your calendar
+   The wall clock is ticking relentlessly.
+
+> take calendar
+[ 4 Office                                             Score: 14  Moves: 672 ]
+You pick up the office calendar.
+
+> take clock
+[ 4 Office                                             Score: 14  Moves: 673 ]
+You pick up the wall clock.
+
+> e
+[ 3 Toy Shop                                           Score: 14  Moves: 674 ]
+The toy shop is almost empty now.  The toys have all been packed into bags and
+taken away for loading into your sleigh.  You see what appears to be an office
+through the door to the West.  The Eastern door leads out to a sloping path.
+   A roller skate sits right in the middle of the floor.
+
+> take skate
+[ 3 Toy Shop                                           Score: 14  Moves: 675 ]
+You pick up the roller skate.
+
+> w
+[ 4 Office                                             Score: 14  Moves: 676 ]
+You find a small office.  There is a door to the outside in the North wall and doors East and West into other rooms.
+
+> w
+[ 5 Living Room                                        Score: 14  Moves: 677 ]
+Your office is East and a door leads out West to the garden.  The glow from the
+fireplace sends shadows across the stairway leading upstairs.
+   Gentle heat radiates from the fireplace.
+      The room glows red from the embers of the banked fire.
+   An overstuffed chair sits facing the fire.
+
+> u
+[ 12 Bedroom                                           Score: 14  Moves: 678 ]
+You tiptoe up to the bedroom.
+   Your cozy feather bed is barely visible in the dim light.
+
+> look under bed
+[ 12 Bedroom                                           Score: 14  Moves: 679 ]
+Back among the dust bunnies you notice your old skates.
+
+> take ice skates
+[ 12 Bedroom                                           Score: 14  Moves: 680 ]
+You pick up the ice skates.
+
+> d
+[ 5 Living Room                                        Score: 14  Moves: 681 ]
+Your office is East and a door leads out West to the garden.  The glow from the
+fireplace sends shadows across the stairway leading upstairs.
+   Gentle heat radiates from the fireplace.
+      The room glows red from the embers of the banked fire.
+   An overstuffed chair sits facing the fire.
+
+> e
+[ 4 Office                                             Score: 14  Moves: 682 ]
+You find a small office.  There is a door to the outside in the North wall and doors East and West into other rooms.
+
+> e
+[ 3 Toy Shop                                           Score: 14  Moves: 683 ]
+The toy shop is almost empty now.  The toys have all been packed into bags and taken away for loading into your sleigh.  You see what appears to be an office through the door to the West.  The Eastern door leads out to a sloping path.
+
+> e
+[ 11 Gentle Slope                                      Score: 14  Moves: 684 ]
+A gentle slope leads down from the toy shop toward the Western edge of the pond.  The snow crackles under the weight of your boots.
+
+> wear ice skates
+[ 11 Gentle Slope                                      Score: 14  Moves: 685 ]
+You put on the skates.
+
+> e
+[ 10 Center of the Pond                                Score: 14  Moves: 686 ]
+You glide your way to the center of the pond.
+   The reindeer are skating blissfully around the pond.
+
+> look
+[ 10 Center of the Pond                                Score: 14  Moves: 687 ]
+You glide your way to the center of the pond.
+   The reindeer are skating blissfully around the pond.
+
+> show calendar to reindeer
+[ 10 Center of the Pond                                Score: 14  Moves: 688 ]
+The reindeer glance at the page and shrug, "Sure you've got December 24th circled, but this is leap year.  You're a day early."
+
+> turn calendar
+[ 10 Center of the Pond                                Score: 14  Moves: 689 ]
+As you flip to the February page, the reindeer freeze in shock.  "Oh X%$#! This ISN'T a leap year after all!" and they fly off toward the pen, leaving you skating alone under the frosty winter moon.  (Yes, I know a moon overhead at the North Pole is impossible.  It's poetic license.)
+
+> w
+[ 11 Gentle Slope                                      Score: 14  Moves: 690 ]
+A gentle slope leads down from the toy shop toward the Western edge of the pond.  The snow crackles under the weight of your boots.
+
+> remove ice skates
+[ 11 Gentle Slope                                      Score: 14  Moves: 691 ]
+You take off the skates.
+
+> w
+[ 3 Toy Shop                                           Score: 14  Moves: 692 ]
+The toy shop is almost empty now.  The toys have all been packed into bags and taken away for loading into your sleigh.  You see what appears to be an office through the door to the West.  The Eastern door leads out to a sloping path.
+
+> w
+[ 4 Office                                             Score: 14  Moves: 693 ]
+You find a small office.  There is a door to the outside in the North wall and doors East and West into other rooms.
+
+> w
+[ 5 Living Room                                        Score: 14  Moves: 694 ]
+Your office is East and a door leads out West to the garden.  The glow from the
+fireplace sends shadows across the stairway leading upstairs.
+   Gentle heat radiates from the fireplace.
+      The room glows red from the embers of the banked fire.
+   An overstuffed chair sits facing the fire.
+   Mrs Clause is bustling around the house.
+
+> look
+[ 5 Living Room                                        Score: 14  Moves: 695 ]
+Your office is East and a door leads out West to the garden.  The glow from the
+fireplace sends shadows across the stairway leading upstairs.
+   Gentle heat radiates from the fireplace.
+      The room glows red from the embers of the banked fire.
+   An overstuffed chair sits facing the fire.
+   Mrs Clause is bustling around the house.
+
+> ask clause about clock
+[ 5 Living Room                                        Score: 14  Moves: 696 ]
+"Why dear, you know your magic only works within an hour of midnight.  Now hurry, dumpling.  I forgot it was Christmas Eve.  Here, I fixed you some cookies and milk.  Better hurry, it's already 37 after 11." She hands you the goodies then disappears out the door to harness the reindeer.
+
+> drink milk
+[ 5 Living Room                                        Score: 14  Moves: 697 ]
+As you drink the milk, you hear Mrs. Clause hitching up the sleigh outside.
+
+> eat cookies
+[ 5 Living Room                                        Score: 14  Moves: 698 ]
+Nibbling on the cookies reminds you of the need to be careful eating goodies left around.  Many countries' traditions call for coins or small gifts to be baked into them, and good dentists are so hard to find around midnight.
+
+> w
+[ 13 In your Sleigh                                    Score: 14  Moves: 699 ]
+You wander into the garden as Mrs Clause finishes hitching up the team.  She gives you a good-bye kiss and heads back into the house as you climb in.
+
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+
+> look
+[ 13 In your Sleigh                                    Score: 14  Moves: 700 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+
+> look under bench
+[ 13 In your Sleigh                                    Score: 14  Moves: 701 ]
+You notice an elf napping under the driver's bench.  Just then, he wakes up.
+
+> whistle
+[ 24 Fiji                                              Score: 14  Moves: 702 ]
+At your command, the reindeer leap to the sky and charge madly off into the inky night.  The swiftness of the ascent catches you off guard and you fall backwards, striking your head on some hard surface. As you come to, you sense a warmth in the air.  Looking around, you see that you are on the ground on what appears to be a tropical island.  Dudley is trying to push the sleigh.  You get out and ask him what the problem is. "Well, it's kinda embarrassing to say. I got the presents delivered for you while you were out, but when I got back to the sleigh, I realized I made a small boo boo.  You see, I forgot this island is smack dab on the International Date Line and I overshot it when I landed -- so we ended up in yesterday. We're a day too early for any of your magic to work.  We gotta push the sleigh back West into tomorrow, er, today."
+
+You are on the island of Taveuni, in the Fiji group.  It is a balmy, winter
+night in the equatorial Pacific.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 24 Fiji                                              Score: 14  Moves: 703 ]
+You are on the island of Taveuni, in the Fiji group.  It is a balmy, winter
+night in the equatorial Pacific.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> push sleigh
+[ 24 Fiji                                              Score: 14  Moves: 704 ]
+Reluctantly, you bend down and start to push on the sleigh.  The runners refuse to budge in the soft sand, however, and you are nearly exhausted by the time you look up and notice a late night beach stroller looking on curiously.
+
+> tell stroller
+[ 24 Fiji                                              Score: 14  Moves: 705 ]
+You tell the stranger about your predicament.  He lets out a small laugh and says, "That was years ago.  The International Date Line was moved East of here so the Fiji Islands would all be in the same day and time zone.  It's still 46 after 11 on the 24th." He then wishes you Merry Christmas and hands you a very nice surf board before continuing his stroll down the beach.  Sheepishly, Dudley pipes up, "I guess I should have studied the maps in your almanac a little closer, huh, Boss?"
+
+> ask elf about map
+[ 24 Fiji                                              Score: 14  Moves: 706 ]
+The elf digs down into his pocket and hands you a small almanac.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 14  Moves: 707 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 14  Moves: 708 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> nw
+[ 13 In your Sleigh                                    Score: 14  Moves: 709 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 28 Caroline Islands                                  Score: 14  Moves: 710 ]
+Ah, how good it feels to rest in your soft, comfortable chair, warming your feet in front of your fireplace . . . wait a minute, you're not in your living room, you're lying flat on your back on a sandy beach.  You start to scratch your head and discover the reason for your confusion, ANOTHER tender bump. Then you notice the coconut lying on the beach next to you and a certain clumsy elf just coming down from a coconut tree looking very sheepish.
+
+You are in the Caroline Islands.  Small villages dot the low, atolls.
+   Your sleigh is sitting there
+   The coconut rattles and sloshes.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> take coconut
+[ 28 Caroline Islands                                  Score: 14  Moves: 711 ]
+You pick up the coconut, figuring it might make an interesting souvenir of what is starting out to be the wierdest Christmas Eve in memory - or is your memory still messed up?  You take your bag of toys and make the rounds of the houses on the island, stopping only once to dodge a brick that Dudley knocks loose from a chimney top. You pick up the ripe coconut.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 14  Moves: 712 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 14  Moves: 713 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 14  Moves: 714 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 34 Queensland                                        Score: 14  Moves: 715 ]
+You're on the coast of Queensland.  A sandy beach spreads out to the East.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   Large, ugly cane toads are everywhere.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 34 Queensland                                        Score: 14  Moves: 716 ]
+You're on the coast of Queensland.  A sandy beach spreads out to the East.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   Large, ugly cane toads are everywhere.
+   The reindeer are harnessed to the sleigh.
+
+> throw coconut
+[ 34 Queensland                                        Score: 14  Moves: 717 ]
+Luckily, your ruse works.  The coconut bounces through the herd of toads and rolls on down the road.  The ever amorous toads set out in hot pursuit.  (These things are known to make "passes" at anything that moves and quite a few that don't.)  With that threat out of the way, you make your rounds as Santa and Father Christmas.  There is no sign of the toads when you return to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 14  Moves: 718 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 14  Moves: 719 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> nw
+[ 13 In your Sleigh                                    Score: 14  Moves: 720 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> drop clock
+[ 13 In your Sleigh                                    Score: 14  Moves: 721 ]
+You drop the clock.
+
+> out
+[ 38 New Guinea                                        Score: 14  Moves: 722 ]
+As you get out onto the rooftop, Dudley pipes up, "Why don't you lend me your pocket knife so I can work on the sleigh's runners while you're making your rounds."  It makes sense to you (and will keep the bumbling elf off your back while you make the toy deliveries) so you lend him the knife and he sets to work.  Looks like this should be an uneventful stop.
+
+You have set down nicely on a rooftop in New Guinea.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 38 New Guinea                                        Score: 14  Moves: 723 ]
+You have set down nicely on a rooftop in New Guinea.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> w
+[ 58 In a Grass Shack                                  Score: 14  Moves: 724 ]
+You take one step and the world falls out from under you!  Looking up you see the Santa-shaped hole in the thatched roof and a few shreds of reeds and fronds slowly drifting down.  Dudley's face appears briefly in the opening, silhouetted against the tropical moon then disappears with a suppressed snicker.  You get up, and dust yourself off.
+
+Looking around, you see that you have somehow managed to miss the family sleeping on the floor of the shack so you quickly dispense the appropriate presents and look for the nearest exit.
+
+> look
+[ 58 In a Grass Shack                                  Score: 14  Moves: 725 ]
+Looking around, you see that you have somehow managed to miss the family sleeping on the floor of the shack so you quickly dispense the appropriate presents and look for the nearest exit.
+
+> exit
+[ 76 Under the Grass Shack                             Score: 14  Moves: 726 ]
+This just isn't your night.  In your hurry to get out of the shack, you forgot that the natives in this lowland area build their homes on top of wooden poles to keep them cooler.  You step out into empty space and plummet to the ground.
+
+Looking around, you see nothing but impenetrable jungle in all directions.
+There is a light on in the shack to the South.
+   You are standing next to one of the wooden poles holding up the shack.
+
+> look
+[ 76 Under the Grass Shack                             Score: 14  Moves: 727 ]
+Looking around, you see nothing but impenetrable jungle in all directions.
+There is a light on in the shack to the South.
+   You are standing next to one of the wooden poles holding up the shack.
+
+> s
+[ 55 Trader Joe's                                      Score: 14  Moves: 728 ]
+You are in a small store.  The sign behind the counter reads:  Trader Joe's.
+   There is an old pair of roller blades.
+   You see an old piece of rope.
+   A man stands behind the counter.
+
+> trade spade for rope
+[ 55 Trader Joe's                                      Score: 14  Moves: 729 ]
+You trade the SPADE for the ROPE
+
+> exit
+[ 76 Under the Grass Shack                             Score: 14  Moves: 730 ]
+Looking around, you see nothing but impenetrable jungle in all directions.
+There is a light on in the shack to the South.
+   You are standing next to one of the wooden poles holding up the shack.
+
+> climb
+[ 38 New Guinea                                        Score: 14  Moves: 731 ]
+You shinny up the wooden pole to the bottom of the shack, then, grabbing handsful of the thatched walls, you pull yourself once more onto the roof.
+
+You have set down nicely on a rooftop in New Guinea.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 38 New Guinea                                        Score: 14  Moves: 732 ]
+You have set down nicely on a rooftop in New Guinea.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> help
+[ 13 In your Sleigh                                    Score: 14  Moves: 733 ]
+Dudley looks up and says, "Oh sure, here you go," and gives you a hand up into the sleigh.  Getting in after you, he hands you the knife and says, "Looks like that ought to hold 'em for a little longer," pointing down toward the runners. "I whittled us some new runners out of an old surfboard and a few odds and ends.  By the way, did you enjoy your trip?  (Snicker, snicker.)"
+
+The sleigh is packed and ready to go.
+   The wall clock is ticking relentlessly. You sit on the cramped driver's bench. The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+[Try 'glk help' for help on special interpreter commands]
+> whistle
+[ 13 In your Sleigh                                    Score: 14  Moves: 734 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 14  Moves: 735 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 44 Australia                                         Score: 14  Moves: 736 ]
+You've set down in Western Australia.  Lots of wide open spaces here so you're
+really kept hopping (appropriate amongst the 'roos) hitting all the stations in
+the outback and such.  Also keeps you on your toes switching back and forth
+between Santa and Father Christmas.  You're about to pack it in and jump back
+in the old sleigh when you notice the smell from a late night cook-out coming
+from that yard to the South.
+   Your sleigh is sitting there
+   There is a tall wooden fence barring the way South.
+   A large soup bone is lying next to the fence.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 44 Australia                                         Score: 15  Moves: 737 ]
+You've set down in Western Australia.  Lots of wide open spaces here so you're
+really kept hopping (appropriate amongst the 'roos) hitting all the stations in
+the outback and such.  Also keeps you on your toes switching back and forth
+between Santa and Father Christmas.  You're about to pack it in and jump back
+in the old sleigh when you notice the smell from a late night cook-out coming
+from that yard to the South.
+   Your sleigh is sitting there
+   There is a tall wooden fence barring the way South.
+   A large soup bone is lying next to the fence.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> throw bone
+[ 44 Australia                                         Score: 15  Moves: 738 ]
+You toss the soup bone over the fence.  There is a rustling noise like a large animal moving about, then silence.
+
+> s
+[ 45 In a Yard                                         Score: 15  Moves: 739 ]
+You find a barbecue with the coals still glowing.   Looks like it has been left
+to die out overnight.  "No use letting some dingo get it," you hear the little
+voice in your head say.  Little voice in your STOMACH, more likely.
+   There is a big garlic clove.
+   There is a tall wooden fence barring the way North.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   A very large watch dog, with very large teeth is lying in the yard
+
+> take garlic
+[ 45 In a Yard                                         Score: 15  Moves: 740 ]
+You pick up the garlic clove.
+
+> n
+[ 44 Australia                                         Score: 15  Moves: 741 ]
+You've set down in Western Australia.  Lots of wide open spaces here so you're
+really kept hopping (appropriate amongst the 'roos) hitting all the stations in
+the outback and such.  Also keeps you on your toes switching back and forth
+between Santa and Father Christmas.  You're about to pack it in and jump back
+in the old sleigh when you notice the smell from a late night cook-out coming
+from that yard to the South.
+   Your sleigh is sitting there
+   There is a tall wooden fence barring the way South.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 44 Australia                                         Score: 15  Moves: 742 ]
+You've set down in Western Australia.  Lots of wide open spaces here so you're
+really kept hopping (appropriate amongst the 'roos) hitting all the stations in
+the outback and such.  Also keeps you on your toes switching back and forth
+between Santa and Father Christmas.  You're about to pack it in and jump back
+in the old sleigh when you notice the smell from a late night cook-out coming
+from that yard to the South.
+   Your sleigh is sitting there
+   There is a tall wooden fence barring the way South.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 15  Moves: 743 ]
+The sleigh is packed and ready to go.
+   The wall clock is ticking relentlessly. You sit on the cramped driver's bench. The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 15  Moves: 744 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> w
+[ 13 In your Sleigh                                    Score: 15  Moves: 745 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 49 Christmas Island                                  Score: 15  Moves: 746 ]
+You are on Christmas Island, on a coral atoll among what seem to be the remains
+of some kind of structure.  Not a very good landing site, Dudley.  There seems
+to be a fence completely around the area.  You can barely squeeze through the
+old gate to the South
+   Your sleigh is sitting there
+   Some metal railing is sticking out of the ground.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 49 Christmas Island                                  Score: 16  Moves: 747 ]
+You are on Christmas Island, on a coral atoll among what seem to be the remains
+of some kind of structure.  Not a very good landing site, Dudley.  There seems
+to be a fence completely around the area.  You can barely squeeze through the
+old gate to the South
+   Your sleigh is sitting there
+   Some metal railing is sticking out of the ground.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 16  Moves: 748 ]
+The sleigh is packed and ready to go.
+   The wall clock is ticking relentlessly. You sit on the cramped driver's bench. The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 16  Moves: 749 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> w
+[ 13 In your Sleigh                                    Score: 16  Moves: 750 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> take clock
+[ 13 In your Sleigh                                    Score: 16  Moves: 751 ]
+You pick up the wall clock.
+
+> out
+[ 54 Nicobar                                           Score: 16  Moves: 752 ]
+You feel very strange as you leave the sleigh.  It is as if time itself were
+starting to spin around you.  In desperation, you call to Dudley, back in the
+sleigh for help.  His voice starts to fade and waver as he calls back something
+about you standing directly on the corner where 4 separate time zones, each 1/2
+hour apart, meet.  Time IS starting to spin around you.  You stare in horror as
+the sleigh and all its contents start to fade from sight.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter
+[ 59 Syria                                             Score: 16  Moves: 753 ]
+Your mittened hand passes through the sleigh -- or is it the other way around? Your hand itself seems to be changing into something more like a  . . . HOOF! Suddenly the air clears around you and you find yourself in a desert.  A quick look around confirms your suspicion.  You are now the Syrian Christmas camel. (Local tradition, you know -- presents are delivered by one of the three wise men's camels.) You go about your duties as best you can, then start looking around for a way to get to your next stop (and to get back onto your own TWO feet.)
+
+You are in a chilly Syrian desert.  An oasis looms on the Southern horizon.
+   There is a bucket on a short piece of rope.
+
+> eat bucket
+[ 59 Syria                                             Score: 16  Moves: 754 ]
+Rolling back your lips, you manage to nip the BUCKET gingerly in your teeth.
+
+> s
+[ 60 Oasis                                             Score: 16  Moves: 755 ]
+You are at a small muddy oasis.  The desert stretches to the North.
+   There is a shallow well in the ground.
+
+> put bucket in well
+[ 60 Oasis                                             Score: 16  Moves: 756 ]
+Grasping the rope in your teeth, you lower the bucket into the well.  As it nears the bottom, you seem to feel a gentle tugging on the other end.  As you pull the rope back up, there is shimmer of bright metal in the bucket. You carefully go through the small pile of coins, rolling them back and forth into different little stacks, but all you find are streetcar tokens.
+
+> eat tokens
+[ 60 Oasis                                             Score: 16  Moves: 757 ]
+You give a quick tug on the rope and then snap at the coins in the bottom of the bucket just before it falls back down into the darkness of the well.  At least you were able to catch a few of the coins in your mouth.
+
+> make wish
+[ 64 Greece                                            Score: 16  Moves: 758 ]
+You do your best to voice the wish to get out of your predicament, but all you utter is a mix of camelish grunts, bleats and spit, mixed with the tinkling of the coins in your mouth.  The tinkling, however, doesn't seem to die out after you fall silent.  You notice a golden, wispy glow seeping out your lips and nostrils and slowly wrapping around your snout.  An involuntary sneeze blasts a cloud of shimmering golden haze everywhere.  As it dissipates, you notice that you are your old self again.  You take the coins out of your mouth and put them into your pocket.
+
+You are in a street in Greece.  A house stands to the South.
+   The bowl is full of lukewarm kollyva.
+
+> take kollyva
+[ 64 Greece                                            Score: 16  Moves: 759 ]
+You pick up the lukewarm kollyva.
+
+> s
+[ 65 in a house                                        Score: 16  Moves: 760 ]
+You are in a house.  The door is to the North.
+   Gentle heat radiates from the fireplace.
+   You see a small "vasilopita" cake.
+
+> look
+[ 65 in a house                                        Score: 16  Moves: 761 ]
+You are in a house.  The door is to the North.
+   Gentle heat radiates from the fireplace.
+   You see a small "vasilopita" cake.
+
+> take cake
+[ 65 in a house                                        Score: 16  Moves: 762 ]
+You pick up the small cake.
+
+> open cake
+[ 65 in a house                                        Score: 16  Moves: 763 ]
+You have opened the cake.
+Inside, you see the following:
+   gold coin
+
+> take all
+[ 65 in a house                                        Score: 16  Moves: 764 ]
+There doesn't seem to be anything here to take.
+
+> examine fireplace
+[ 65 in a house                                        Score: 16  Moves: 765 ]
+You look around the beautifully worked mantel and fireplace, admiring the workmanship.  Just for professional curiosity, you take a peek up the chimney, being careful not to disturb the glowing Christmas fire.  Suddenly your nostrils twitch at the onslaught of a familiar, acrid smell.  It takes your mind but a moment to register it's significance, but even before then, your instincts make you pull back and jump off the hearth.  Sure enough, a gnarled, hairy goblin face pops into view at the top of the fire box, then disappears with a wicked cackle and is replaced by an even fouler smelling, noxious stream tinkling down on the fire.
+
+> throw garlic at kallikantzaroi
+[ 68 Venetian canal                                    Score: 16  Moves: 766 ]
+You barely have time to grab the GARLIC CLOVE before the goblin comes tumbling down the chimney and somersaults into the room with you.  It rears back its misshapen head and starts spitting in your direction.  Unable to dodge the filthy onslaught, and no longer able to see through the wet air, you heave the GARLIC wildly in the direction of the demonic laughter. There is a blood-curdling scream and the room fills with a rush of water.  You flail frantically against the current until you bob like a cork to the surface. Looking around, you find yourself in a moonlight canal with the sounds of Italian carols mixed with "O Sole Mio" drifting through the night.  There is a dock to the South.
+
+You find yourself treading water in a Venetian canal.  (Better than a Martian canal, I guess - if you like being soaked.)
+
+> u
+[ 69 Italy                                             Score: 16  Moves: 767 ]
+You are in Venice, Italy, city of canals etc.  There is a house to the South.
+   You see a small unimpressive key.
+
+> take key
+[ 69 Italy                                             Score: 16  Moves: 768 ]
+You pick up the small key.
+
+> s
+[ 70 in a house                                        Score: 16  Moves: 769 ]
+You are in a quiet house.  The smell of freshly cooked stufoli and panettoni
+hangs in the air.
+   Gentle heat radiates from the fireplace.
+
+> examine fireplace
+[ 70 in a house                                        Score: 16  Moves: 770 ]
+It is a simple Italian tile-lined fireplace. You are drenched from the dip in the canal.  Looking around to see if you are alone, you take off your soggy clothes and hang them over the back of a chair.
+
+> look
+[ 70 in a house                                        Score: 16  Moves: 771 ]
+Just then, you hear a noise and turn around to see a WOMAN come down the chimney.  She proceeds to start distributing Christmas presents.
+
+You are in a quiet house.  The smell of freshly cooked stufoli and panettoni
+hangs in the air.
+   Gentle heat radiates from the fireplace.
+   Your wet suit is hanging on a chair.
+   The good fairyqueen, La Befana is here.
+
+> tell befana
+[ 73 the Alps                                          Score: 16  Moves: 772 ]
+"Well, hello dear, I didn't expect to see you working this side of the street. Doing a little off-season sun bathing?" "Silly old fool.  You put those clothes on before they're dry, and you'll catch a cold that'll last till Spring.  Let me finish up here and I'll send you off to your next stop.  Bye, bye."   With that, you suddenly find yourself whisked up into the cold night air and hurled NorthWest toward the snowfields of Switzerland.  Then it hits you where you've heard that voice before.  It's Mrs. Clause, handling the activities in countries where they expect a woman to deliver presents.  (You never ran across her before because you never had your route this fouled up before.)  Suddenly something else hits you -- a snowbank.
+
+You are in the beautiful Swiss Alps.  There is a quaint village to the South.
+
+> look
+[ 73 the Alps                                          Score: 16  Moves: 773 ]
+A chill at the base of your spine informs you that you are sitting in a snowbank, in only your birthday suit and it isn't even your birthday.  You jump up to brush off the frigid snow when you hear a distant, very familiar voice saying, "Here, dear, your clothes are dry," and your suit magically appears about you, all dry and snug.
+
+You are in the beautiful Swiss Alps.  There is a quaint village to the South.
+
+> s
+[ 74 Swiss village                                     Score: 16  Moves: 774 ]
+You are in a Swiss village at the foot of the Alps.
+   Saint Lucy is standing beside you.
+
+> tell lucy
+[ 74 Swiss village                                     Score: 16  Moves: 775 ]
+"Well, hello again dear.  You look much better with your suit dry." You always liked Switzerland, where Mrs. Clause would show up so the people could be visited by Father Christmas and his wife, Lucy. You go about your rounds distributing presents and making sure that the children are all safely snuggled into their beds.  You, of course, take the opportunity to tell Lucy about the night you've been having, fully expecting a generous helping of sympathy.  "Well, it's your own fault, you old coot, making your rounds with that little ding-dong, Dudley.  Without the sleigh, you'll have a terrible time trying to get around.  Here, take these skis.  I'll head back to the shop and pick up a new pair for little Hanz."
+
+> n
+[ 73 the Alps                                          Score: 16  Moves: 776 ]
+You are in the beautiful Swiss Alps.  There is a quaint village to the South.
+
+> wear skis
+[ 75 in a snowbank                                     Score: 16  Moves: 777 ]
+You climb up to a likely looking shelf overlooking a steep Westerly slope and strap on the skis.  As you finish, you hear Mrs.  Clause call a good bye as she heads back home.  You turn to wave, but the pivot kicks the lip of snow out from under you and you shoot off down the slope backwards.  Needless to say, this doesn't continue for long before you slam full force into a very un-soft tree trunk.  When you come to, you are buried up to your neck in the snow.
+
+You are buried up to your neck in a snowbank.
+
+> help
+[ 75 in a snowbank                                     Score: 16  Moves: 778 ]
+You yell for help at the top of your lungs.  You are immediately answered by a new fall of snow off the nearby trees and rocks.  As you shake the snow off your head, you notice a massive figure loping slowly toward you.
+
+[Try 'glk help' for help on special interpreter commands]
+> tell bernard
+"Well, not very many people know that animals can talk on Christmas around this area.  Would you like to hear my Yodelling?   Huh, would ya?"
+
+Yes or no?  y
+[ 79 France                                            Score: 16  Moves: 779 ]
+The dog clears its throat, does a few quick scales and warm up exercises, then launches into the opening number from THE SOUND OF MUSIC.  He gets no further than, "The hills are alive ... " when there is a deep rumble and the entire hillside starts to crack and slide out from under you.  Once again you start tumbling head over heels down the slope.  From uphill, you hear the dog asking, "Would you like to hear some SWEENEY TODD?"  On and on you tumble until you come to rest at the base of the mountain miles from your canine Carusso.
+
+You have come to rest at the foot of the French alps.  Looking around, you see that you are in a steep canyon that leads to the West.
+
+> w
+[ 84 A French farm house                               Score: 16  Moves: 780 ]
+You push on down the slope until you reach a small road that leads on to a village.  Here, you assume your role as Perè Noël and proceed to distribute presents as you work your way West.  Your final stop is a small farm house near the coast.  You put the last of the small presents in the children's wooden sabots, then stop to look around the room.
+
+You are in a simple French farm house.  The smells in the air tell you they
+have been preparing deserts today.  You smell Bûche de Noël and Colombes.
+   There is a hot pie sitting there.
+   There is an ink eraser.
+
+> take all
+[ 84 A French farm house                               Score: 16  Moves: 781 ]
+You pick up the ink eraser.
+
+> w
+[ 80 Boulogne-sur-Mer                                  Score: 16  Moves: 782 ]
+You have reached the west coast of France, near the town of Boulogne-sur-mer.
+There is a sandy beach leading down to the English channel.
+   The English channel is before you
+   There is a small fishing boat.
+
+> put kollyva in channel
+[ 80 Boulogne-sur-Mer                                  Score: 16  Moves: 783 ]
+You pour the kollyva in the water.  Like magic (what else?) the wind stops and the water calms.  Saint Nicholas isn't the patron saint of Sailors for nothing.
+
+> put boat in channel
+[ 80 Boulogne-sur-Mer                                  Score: 16  Moves: 784 ]
+You drag the boat down the beach and push it out onto the placid water.
+
+> enter boat
+[ 81 London                                            Score: 16  Moves: 785 ]
+You carefully climb into the boat and start rowing for England.  It seems like no time at all.  Actually, after passing through that time vortex in Nicobar, you have not been able to get a grip on what time it is.  Then it occurs to you that you might be able to get out of this mess if you could make your way to the Royal Observatory in Greenwich England and reset your time.  You alter your course to West by NorthWest toward London's Greenwich district.  Soon, you have docked the boat and made your way through the foggy streets until Father Christmas stands in front of The Greenwich Observatory.
+
+You are in a foggy London lane.
+   The bobby's bicycle is lying there There is the Royal Observatory Building. An old green tram is at the stop. A constable is standing next to the building.
+
+> tell bobby
+[ 81 London                                            Score: 16  Moves: 786 ]
+"New to these parts, ain't yu gov'ner?  They moved the Royal Observatory down to Sussex 30 years ago on account of the lights of London.  You can nip right round to it by tram or bicycle if you brought one."
+
+> board tram
+[ 78 On a Tram                                         Score: 16  Moves: 787 ]
+You give the matter some serious thought then decide to give the tram a try. You climb aboard and tentatively hand one of the Syrian streetcar tokens to the sleepy motorman.  He drops it in the coin box without even looking, releases the brake and cranks the rheostat up a few notches to set the car in motion. The tram drones and creaks through the night, empty save for yourself, until it squeaks to a halt in front of an impressive building.  Finally, the motorman calls, "End of the line," flips the signboard to "OUT OF SERVICE" and gets out to check the car over for the night.
+
+You are left alone in the streetcar.
+
+> look
+[ 78 On a Tram                                         Score: 16  Moves: 788 ]
+You are left alone in the streetcar.
+
+> out
+[ 82 The Royal Observatory                             Score: 16  Moves: 789 ]
+You are at the Royal Observatory at Herstmonceux Castle in Sussex.
+   There is the Royal Observatory Building.
+
+> look
+[ 82 The Royal Observatory                             Score: 16  Moves: 790 ]
+You are at the Royal Observatory at Herstmonceux Castle in Sussex.
+   There is the Royal Observatory Building.
+
+> turn clock
+[ 82 The Royal Observatory                             Score: 16  Moves: 791 ]
+You reset your CLOCK to coincide with Greenwich standard time (allowing for the 1-½ minutes offset because the Royal Observatory is no longer on the Prime Meridian.)  "About time you got here," a squeaky voice pipes up from behind you.  Turning around, you see Dudley standing beside the rig as if nothing were amiss.  "I finished up the deliveries in Africa while you were struttin' through Europe.  Oh, by the way, I'm sure Mrs. Clause can get the hippopotamus stains out of your spare suit."
+
+You are at the Royal Observatory at Herstmonceux Castle in Sussex.
+   Your sleigh is sitting there
+   There is the Royal Observatory Building.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 16  Moves: 792 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 16  Moves: 793 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 16  Moves: 794 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 87 Azores                                            Score: 16  Moves: 795 ]
+You are in the Azores.  Dudley is looking over the team.  Looking around you
+see bleak foothills in all directions.  A path leads off to the South.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> s
+[ 86 In front of Merry-go-round                        Score: 16  Moves: 796 ]
+You walk around until you come to the front of a Merry-go-round.
+   The Merry-go-round is standing still
+
+> e
+[ 91 Behind the Merry-go-round                         Score: 16  Moves: 797 ]
+You have walked around to the back of the Merry-go-round.
+   The Merry-go-round is standing still
+   A long metal chute stands behind the Merry-go-round.
+      There is a solid brass ring
+   There is a fuse box next to the metal chute (Providing light)
+
+> look
+[ 91 Behind the Merry-go-round                         Score: 16  Moves: 798 ]
+You have walked around to the back of the Merry-go-round.
+   The Merry-go-round is standing still
+   A long metal chute stands behind the Merry-go-round.
+      There is a solid brass ring
+   There is a fuse box next to the metal chute (Providing light)
+
+> pull fuse box
+[ 91 Behind the Merry-go-round                         Score: 16  Moves: 799 ]
+You pull the lever down into the OFF position, but nothing happens.
+
+> open fuse box
+[ 91 Behind the Merry-go-round                         Score: 16  Moves: 800 ]
+You have opened the box.
+Inside, you see the following:
+   There is a dead fuse
+
+> take fuse
+[ 91 Behind the Merry-go-round                         Score: 16  Moves: 801 ]
+You pick up the dead fuse.
+
+> put coin in fuse box
+[ 91 Behind the Merry-go-round                         Score: 16  Moves: 802 ]
+You place the coin in the box.
+
+> put fuse in fuse box
+[ 91 Behind the Merry-go-round                         Score: 16  Moves: 803 ]
+You place the fuse in the box.
+
+> close fuse box
+[ 91 Behind the Merry-go-round                         Score: 16  Moves: 804 ]
+You have closed the box.
+
+> push fuse box
+[ 91 Behind the Merry-go-round                         Score: 16  Moves: 805 ]
+You push up on the switch and the Merry-go-round rouses itself into motion. The chase lights twinkle, the band box starts wheezing out an off-key version of some Johny Cash tune and the carriage starts turning to around.
+
+> n
+[ 89 On the Merry-go-round                             Score: 16  Moves: 806 ]
+The Merry-go-round horses are bobbing merrily (what else?) as the platform turns round and the music plays.
+
+You are on the Merry-go-round
+   The Merry-go-round is turning.
+   A long metal chute stands behind the Merry-go-round.
+      There is a solid brass ring
+
+> ride horse
+[ 92 On the horse                                      Score: 16  Moves: 807 ]
+The Merry-go-round horses are bobbing merrily (what else?) as the platform turns round and the music plays. You carefully climb up.
+
+You are sitting on the back of the horse.
+   A long metal chute stands behind the Merry-go-round.
+      There is a solid brass ring
+   There is a particularly colorful horse.
+
+> get ring
+[ 87 Azores                                            Score: 16  Moves: 808 ]
+The Merry-go-round horses are bobbing merrily (what else?) as the platform turns round and the music plays. As the horse reaches the top of its arc, the chute swings into view.  Holding onto the brass pole with your left hand, you reach out as far as you can with your right and manage to spear your finger directly through the brass ring. Since you still to this date have no memory of the events that followed, I will now explain them for your benefit.  The short circuit that had originally blown that fuse had left the metal structure of the Merry-go-round electrically charged and the metal chute directly grounded.  Only your inability to touch both at once had saved you from a nasty jolt--until you grabbed the brass ring. The shower of sparks was something to behold.  Your reflex jerk threw the brass ring all the way back over to the sleigh (where Dudley found it and repaired the harness) and the voltage spike to the Merry-go-round motor completely fried the speed governor, causing the mechanism to spin forward at such speed that it first threw off all loose objects, then all passengers (guess who) and finally tore the entire mechanism apart in a shower of splinters and sparks that made the Death Star explosion look like a cherry bomb.  That is how you found yourself leaning upside down against the sleigh just as Dudley finished fixing the harness.  Now, back to our story. . . .  (Oh, I think that Johny Cash tune was "Ring of Fire".
+
+You are in the Azores.  Dudley is looking over the team.  Looking around you
+see bleak foothills in all directions.  A path leads off to the South.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 16  Moves: 809 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 16  Moves: 810 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 16  Moves: 811 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 93 St Paul Rock                                      Score: 16  Moves: 812 ]
+You step out onto the small Pacific island and have no trouble delivering
+presents to the scattered houses around the barren landscape.  When you finish,
+you take a moment to look around the star-lit countryside.  As you turn to
+leave, your foot brushes against something.  Looking down, you observe, "Well,
+that must be where the `Rock' part of the island's name comes from.
+   Your sleigh is sitting there
+   You see a chunk of white rock.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> take salt
+[ 93 St Paul Rock                                      Score: 16  Moves: 813 ]
+You pick up the rock salt.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 16  Moves: 814 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 16  Moves: 815 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 16  Moves: 816 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 99 Sugarloaf mountain                                Score: 16  Moves: 817 ]
+As you start to step out of the sleigh, you feel it move beneath you.  You jump free just as it slips over the edge of the cliff where Dudley had landed. Looking over the edge, you see the team and elf tobogganing down the precipitous slope toward the city below.  You look around to see where you are.
+
+You are on Sugarloaf Mountain, 1325 feet above Rio de Janeiro.  There is a
+suspended cable car system going from the mountaintop down to the city, but it
+doesn't seem to be running this late.  You find the winch house standing open.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> in
+[ 97 winch house                                       Score: 16  Moves: 818 ]
+You are in the winch house of the cable car system.  Everything is shut down
+for the night.
+   The large drive cable looms over your head just out of reach.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> throw rope at cable
+[ 100 Brazil                                           Score: 16  Moves: 819 ]
+You flip the piece of rope over the main cable and start your slide down to the city below.  How were you to know that rope was a bungee cord?  After all, there isn't anything high enough to jump off of at the North Pole, and the guy at Trader Joe's certainly didn't warn you.  Anyway, the slide down starts to look less and less like a stunt from a James Bond movie and more and more like a demonstration for a Slinky or Yo-yo.  When you finally reach the bottom, you make a graceful 17 point landing and casually walk over to the waiting sleigh. Dusting your sleeves nonchalantly, you tell Dudley, "I meant to do that". You gather your pride and set off to go about your rounds, studiously ignoring Dudley's suppressed giggles.  Eventually you finish up.
+
+You are in Rio de Janeiro, Brazil.  You see the swirling mosaic of the
+sidewalks in the starlight.  Everywhere you see eucalyptus leaves and red
+flowers set out to celebrate the Bom Natal.  As Papa Noël, you go about putting
+presents into the shoes that have been left out for you.
+   Your sleigh is sitting there
+   You see a simple crayon drawing of Santa
+   There is well-read comic book
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 16  Moves: 820 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 16  Moves: 821 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> w
+[ 13 In your Sleigh                                    Score: 16  Moves: 822 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 104 Venezuela                                        Score: 16  Moves: 823 ]
+You are in Venezuela.  A broad avenida extends to the West.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 104 Venezuela                                        Score: 16  Moves: 824 ]
+You are in Venezuela.  A broad avenida extends to the West.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 16  Moves: 825 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 16  Moves: 826 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> nw
+[ 13 In your Sleigh                                    Score: 16  Moves: 827 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 108 Haiti                                            Score: 16  Moves: 828 ]
+You exit the sleigh, but before you can say, "Joyeuse Noël," a strange feeling
+comes over you.  It is as if time itself were starting to spin around you.  In
+desperation, you call to Dudley, back in the sleigh for help.  His voice starts
+to fade and waver as he calls back something about you being in the Bermuda
+Triangle.  You stare in horror as the sleigh starts to fade from sight.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 108 Haiti                                            Score: 17  Moves: 829 ]
+You exit the sleigh, but before you can say, "Joyeuse Noël," a strange feeling
+comes over you.  It is as if time itself were starting to spin around you.  In
+desperation, you call to Dudley, back in the sleigh for help.  His voice starts
+to fade and waver as he calls back something about you being in the Bermuda
+Triangle.  You stare in horror as the sleigh starts to fade from sight.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter
+[ 112 Kansas                                           Score: 17  Moves: 830 ]
+As you clamber back to the sleigh, it completely dissolves form view.  In fact, the entire world fades from sight leaving your in a swirling darkness. Suddenly, the  soundless darkness is replaced by a softer darkness of a starry night.  You hear the sound of a stiff wind blowing across the fields.  Looking up, you see a sign.
+
+You are in Kansas.  You could swear you just saw a little girl and her scruffy
+dog running from a skinny lady on a bicycle.  The wind is kicking up so hard
+that you cannot move any distance down the road.
+   A faded road sign stands at the edge of the field
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> look
+[ 112 Kansas                                           Score: 17  Moves: 831 ]
+You are in Kansas.  You could swear you just saw a little girl and her scruffy
+dog running from a skinny lady on a bicycle.  The wind is kicking up so hard
+that you cannot move any distance down the road.
+   A faded road sign stands at the edge of the field
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> read sign
+[ 112 Kansas                                           Score: 17  Moves: 832 ]
+                        ┌─────────────────────────────╖
+                        │  ~  HOME, KANSAS 3 Mi.    ~ ║
+                        ├─ GULCHVILLE, KANSAS 10 Mi. ─╢
+                        │GULCH COUNTY - ALL AROUND YOU║
+                        │ ~     HAVE A NICE DAY     ~ ║
+                        ├─     AND THAT GOES FOR ──  ─╢
+                        │    YOUR LITTLE DOG, TOO.   ~║
+                        ╘═════════════╤═╦═════════════╝
+                                      │░║
+                                      │░║
+
+> look
+[ 116 Oz                                               Score: 17  Moves: 833 ]
+Wouldn't you know it.  You turn around and find yourself face to face with a TWISTER.  As you and Dudley are sucked up into the giant funnel, you hear the elf call out, "Auntie Em, Auntie Em."  Strange, you always thought his aunt's name was Merryweather.  Your train of thought is cut short as you are suddenly dropped into the central square of a very, very green city.
+
+You are in the Emerald City of Oz.  It's the same beautifully overdone art deco
+masterpiece that you imagined it would be.  The Wizard's palace is to the East.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The wise scarecrow is mumbling to himself
+   The cowardly Lion peers at the scarecrow nervously
+   The tin woodsman shakes his head as he watches the scarecrow.
+   The palace guard blocks the way into the Wizard's Palace
+
+> tell scarecrow
+[ 116 Oz                                               Score: 17  Moves: 834 ]
+The scarecrow puts his finger to the side of his forehead and blurts out, "The sum of the square roots of any two sides of an isosceles triangle is equal to the square root of the remaining side."
+
+> tell lion
+[ 116 Oz                                               Score: 17  Moves: 835 ]
+The cowardly lion wrings his tail nervously and whimpers, "I don't have the nerve to tell scarecrow and tin woodsman that they have it wrong.  The sum of the squares of any two sides of an equilateral triangle is equal to the square of the remaining side."
+
+> tell woodsman
+[ 116 Oz                                               Score: 17  Moves: 836 ]
+The tin woodsman shakes his head and says softly, "I don't have the heart to tell them that they are wrong.  The sum of the squares of the two sides of a right triangle is equal to the square of the hypotenuse."
+
+> tell guard
+The palace guard shakes his head and says firmly, "No one may enter while the
+Wizard is pondering important questions, not no one, not no how.  He must
+determine which of his advisors, the scarecrow, lion or woodsman is correct."
+ WHO IS RIGHT, SCARECROW, LION OR TIN WOODSMAN?
+
+woodsman
+[ 129 The Wizard's Throne Room                         Score: 17  Moves: 837 ]
+The guard pulls his head back and the massive door swings slowly open.  You walk tentatively down the great art deco hallway and into the throne room.
+
+You are in the great hall and throne room of the Wizard's Palace.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The mighty wizard stands before you
+
+> give salt to wizard
+[ 13 In your Sleigh                                    Score: 17  Moves: 838 ]
+Luckily, you remember enough high school chemistry to know that the salt lick is NaCl, Sodium Chloride.  The wizard takes it and puts it into a convenient electrolysis cell.  With the salt making the water conductive, the direct current breaks the water molecules down and evolves Oxygen and Hydrogen gases, which the Wizard collects to fill his carnival balloon.  After much ceremony and other ado, he sends you off.  Just as you clear the tallest spires of the Emerald City, Dudley taps you on the shoulder and points to the West.  Wicked witch at 2 o'clock!  A desperate dog fight ensues, with Dudley doing his best bad Snoopy-as-the-World-War-I-flying-ace impersonation, but the extremely limited maneuverability of a Hydrogen-filled carnival balloon quickly betrays you.  You wince as the witch cackles, "... and your little dog too!" and hurls a magic fireball.  The concussion from the Hydrogen explosion is deafening. When the air clears you find yourself, elf, sleigh and all on a bleak windswept plane.  "Never can tell what'll happen when you mix magic," you offer to Dudley,  He looks up at you and asks, "Do I really look like a little dog?"
+
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> out
+[ 131 Nome                                             Score: 17  Moves: 839 ]
+You are in Nome.  (This IS no place like home.)
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 13 In your Sleigh                                    Score: 17  Moves: 840 ]
+Dudley remains very silent and sheepish while you make your delivery rounds in the frozen North.  Finally, as you get back into the sleigh he offers, "Hey, boss, I think we need an easy stop after that last couple of disasters - er - adventures.  How about South to Hawaii next?"  At this point you see no reason to object, so you prepare to whistle the team.
+
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 17  Moves: 841 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> s
+[ 13 In your Sleigh                                    Score: 17  Moves: 842 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 132 Mount Waialeale, Hawaii                          Score: 17  Moves: 843 ]
+You are on Mt Waialeale, Hawaii, the wettest place in the United States with an
+average annual rainfall of 451 inches.  There is a convention hall to the West.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> w
+[ 137 convention hall                                  Score: 17  Moves: 844 ]
+As you walk through the door, bells go off, whistles blow, lights flash and a shower of balloons falls from the ceiling.  "Congratulations," says the greeter as she shakes your hand.  "You are our two-dozenth conventioneer.  You win our fabulous door prize."  With that, she passes the hat among the conventioneers already present and comes up with five dollars which she awards to you, takes your picture for the press release, and heads back to her business.
+
+You are in a convention hall.  There is a speaker at the podium delivering what
+he considers a very important dissertation.  There is a storeroom off the hall.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> n
+[ 136 storeroom                                        Score: 17  Moves: 845 ]
+You are in a storeroom.
+   You find a large plastic bag.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> take bag
+[ 136 storeroom                                        Score: 17  Moves: 846 ]
+You pick up the plastic bag.
+
+> s
+[ 137 convention hall                                  Score: 17  Moves: 847 ]
+You are in a convention hall.  There is a speaker at the podium delivering what
+he considers a very important dissertation.  There is a storeroom off the hall.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> open bag
+[ 137 convention hall                                  Score: 17  Moves: 848 ]
+The speaker drones on and on . . .
+"The British astronomer, Edmond Haley, of comet fame, proposed that the earth might consist of several concentric spheres placed one inside of another..." You open the bag and start collecting the hot air emanating from the speakers' platform.  In no time at all, it is full to overflowing. The bag is already open.
+
+> close bag
+[ 137 convention hall                                  Score: 17  Moves: 849 ]
+The speaker drones on and on . . .
+"John Cleves Symmes proposed that there would be a large hole (`Symmes' Hole') at each pole.  In 1820, he petitioned Congress to fund an expedition. Unfortunately, only 25 congressmen voted for it . . . " You have closed the bag.
+
+> e
+[ 132 Mount Waialeale, Hawaii                          Score: 17  Moves: 850 ]
+You are on Mt Waialeale, Hawaii, the wettest place in the United States with an
+average annual rainfall of 451 inches.  There is a convention hall to the West.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> open bag
+[ 132 Mount Waialeale, Hawaii                          Score: 17  Moves: 851 ]
+You play the hot air in the bag carefully over the ground around the runners and the volcanic soil dries quickly.  After recycling the bag, you come back to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 17  Moves: 852 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 17  Moves: 853 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> sw
+[ 13 In your Sleigh                                    Score: 17  Moves: 854 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 138 Danger Island                                    Score: 17  Moves: 855 ]
+You are on Danger Island.  You see a small casino building to the West.  This
+really doesn't catch your attention as you make your deliveries to the houses
+on the island.  The thought of being home in an hour is starting to drive you.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The Con Artist is looking around with shifty eyes.
+   The reindeer are harnessed to the sleigh.
+
+> w
+[ 119 Casino                                           Score: 17  Moves: 856 ]
+This is a VERY small casino.  The one slot machine is out of order and there
+is only one table.  The Con Artist is sitting at it waiting for you to play
+his game.  Kinda like the spider and the fly?
+   A rickety green table sits by the door.
+   A suspicious deck of cards sits on the table.
+   A pair of dice sit on the table.
+   There is a rusty old slot machine in the corner.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The Con Artist is looking around with shifty eyes.
+
+> look
+[ 119 Casino                                           Score: 17  Moves: 857 ]
+This is a VERY small casino.  The one slot machine is out of order and there
+is only one table.  The Con Artist is sitting at it waiting for you to play
+his game.  Kinda like the spider and the fly?
+   A rickety green table sits by the door.
+   A suspicious deck of cards sits on the table.
+   A pair of dice sit on the table.
+   There is a rusty old slot machine in the corner.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The Con Artist is looking around with shifty eyes.
+
+> erase card game
+[ 119 Casino                                           Score: 17  Moves: 858 ]
+Distracting the Con Artist again with another of your clever diversions, you quickly erase the marks on the cards' backs.  Without them, your opponent is a complete mess, and you soon break the house.  Actually, the house's entire bank roll is ten dollars, so no big deal, don't quit your night job.  The Con Artist is so taken by your ingenuity that he takes about five minutes to tell you his life story (about how he's not really a "con artist", just an ordinary artist that likes to paint things that sound like "con" who got stuck on this island a few years ago while looking for one of his lost paintings after his gig on Sesame Street ran out).  He waives the exit tax and heads off to continue his search.  "Not such a bad guy after all," you surmise.
+
+> e
+[ 138 Danger Island                                    Score: 17  Moves: 859 ]
+You are on Danger Island.  You see a small casino building to the West.  This
+really doesn't catch your attention as you make your deliveries to the houses
+on the island.  The thought of being home in an hour is starting to drive you.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 17  Moves: 860 ]
+As you enter the sleigh, you get a sudden hunch.  You check your pockets and, sure enough, the ten dollars is missing and the five you got in Hawaii is gone also.  "Once a con artist, always a con artist," you console yourself.
+
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 17  Moves: 861 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> s
+[ 13 In your Sleigh                                    Score: 17  Moves: 862 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 139 Antarctica                                       Score: 17  Moves: 863 ]
+Dudley looks up at you with the mother of all sheepish grins.  "Oops, silly me. I forgot all about this being the time for midnight sun at the South Pole.  The reindeer fell asleep as soon as we crossed the Antarctic Circle and the sun hit them.  I guess we're kinda stranded for the next 3 months.  Heh."
+
+You have landed on the edge of Antarctica, just inside the Antarctic circle.
+Unfortunately, this is the land of midnight sun at this time of year.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are snoring away.
+
+> s
+[ 133 base camp                                        Score: 17  Moves: 864 ]
+You are at a an abandoned base camp left over from some polar exploration.
+There is one weather-worn tent left in the otherwise barren landscape.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> in
+[ 134 in a tent                                        Score: 17  Moves: 865 ]
+You are inside the tent.  The wind whistles through the holes in the walls.
+   There is a weather worn wooden crate.
+   There is an old personal computer.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> look
+[ 134 in a tent                                        Score: 17  Moves: 866 ]
+You are inside the tent.  The wind whistles through the holes in the walls.
+   There is a weather worn wooden crate.
+   There is an old personal computer.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> unlock crate with key
+[ 134 in a tent                                        Score: 17  Moves: 867 ]
+You unlock the crate with the key.
+
+> open crate
+[ 134 in a tent                                        Score: 17  Moves: 868 ]
+You have opened the crate.
+Inside, you see the following:
+   There are a bunch of very large sunglasses
+
+> take sunglasses
+[ 134 in a tent                                        Score: 17  Moves: 869 ]
+You pick up the large sunglasses.
+
+> out
+[ 133 base camp                                        Score: 17  Moves: 870 ]
+You are at a an abandoned base camp left over from some polar exploration.
+There is one weather-worn tent left in the otherwise barren landscape.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+
+> n
+[ 139 Antarctica                                       Score: 17  Moves: 871 ]
+You have landed on the edge of Antarctica, just inside the Antarctic circle.
+Unfortunately, this is the land of midnight sun at this time of year.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are snoring away.
+
+> put sunglasses on reindeer
+[ 6 Garden                                             Score: 17  Moves: 872 ]
+With the sunglasses on over their eyes, the reindeer wake up refreshed and ready for action.  "Yeah, that's all well and good," whines Dudley, "but we still can't make it home.  It'll still take us over an hour at top speed to go half way around the world and we won't make it."   Now you pull your master stroke, "We'll just take a short cut."  You bundle everybody into the sleigh and as Dudley looks on in disbelief, you head out from the base camp DUE SOUTH toward the SOUTH Pole.  Just as Dudley is about to open his mouth in protest, you pull the team up in a sharp climb, terminating in a wing-over into a power dive straight down!  You chuckle with satisfaction as you see Dudley's normally pallid skin go to snow white then to green as he sees the barren landscape around the pole racing up at ever increasing speed.  He screams as you reach the ground and his voice echoes as you plummet into the opening of the Symmes Hole and rocket toward the center of the earth.  "You should have paid attention to the speakers at that convention hall in Hawaii," you chuckle at Dudley as he peeks back over the dashboard.  In less than 42 minutes, you pass completely through the earth from pole to pole and arrive safely back home.
+
+Of course, once there, being the saint that you are, you cannot stand the thought of the kids in those 1 countries that you missed not getting their presents.  With some help from the emergency supply of Christmas magic that Mrs. Clause keeps tucked away in her pantry, you manage to turn the clock back a day and set out once again to catch the places you missed.  Ho Ho Ho!
+
+The glow from your house's West window falls on the barren plot where your
+garden once stood.  Somehow, you just couldn't seem to make a go of the poor
+thing.  From the West, you hear a sound like a gate swinging in the breeze.
+   The garden is frozen solid.
+
+> w
+[ 7 Reindeer Pens                                      Score: 17  Moves: 873 ]
+You find the reindeer pens.
+   The corral gate is swinging in the breeze.
+
+> w
+[ 8 The edge of the forest                             Score: 17  Moves: 874 ]
+It is dark. You can't see anything.
+
+> take all
+[ 8 The edge of the forest                             Score: 17  Moves: 875 ]
+You pick up the garden spade.
+
+> e
+[ 7 Reindeer Pens                                      Score: 17  Moves: 876 ]
+You find the reindeer pens.
+   The corral gate is swinging in the breeze.
+
+> e
+[ 6 Garden                                             Score: 17  Moves: 877 ]
+The glow from your house's West window falls on the barren plot where your
+garden once stood.  Somehow, you just couldn't seem to make a go of the poor
+thing.  From the West, you hear a sound like a gate swinging in the breeze.
+   The garden is frozen solid.
+
+> dig garden with spade
+[ 6 Garden                                             Score: 17  Moves: 878 ]
+It takes some effort, but you finally open a small hole in the cold ground.
+
+The glow from your house's West window falls on the barren plot where your
+garden once stood.  Somehow, you just couldn't seem to make a go of the poor
+thing.  From the West, you hear a sound like a gate swinging in the breeze.
+   You turn up a carrot.
+   The garden is frozen solid.
+
+> take carrot
+[ 6 Garden                                             Score: 17  Moves: 879 ]
+You pick up the frozen carrot.
+
+> e
+[ 5 Living Room                                        Score: 17  Moves: 880 ]
+Your office is East and a door leads out West to the garden.  The glow from the
+fireplace sends shadows across the stairway leading upstairs.
+   Gentle heat radiates from the fireplace.
+      A warm fire is burning
+   An overstuffed chair sits facing the fire.
+
+> get stick
+[ 5 Living Room                                        Score: 17  Moves: 881 ]
+You poke around in the fireplace until you pick up a stick about a foot and a half long with a large boll flaming on one end, custom made for use as a torch.
+
+> bank fire
+[ 5 Living Room                                        Score: 17  Moves: 882 ]
+You carefully work with the fire until there is only a stack of glowing coals that will keep the house warm the rest of the night.
+
+> e
+[ 4 Office                                             Score: 17  Moves: 883 ]
+You find a small office.  There is a door to the outside in the North wall and
+doors East and West into other rooms.
+   There is your calendar
+   The wall clock is ticking relentlessly.
+
+> take calendar
+[ 4 Office                                             Score: 17  Moves: 884 ]
+You pick up the office calendar.
+
+> take clock
+[ 4 Office                                             Score: 17  Moves: 885 ]
+You pick up the wall clock.
+
+> e
+[ 3 Toy Shop                                           Score: 17  Moves: 886 ]
+The toy shop is almost empty now.  The toys have all been packed into bags and
+taken away for loading into your sleigh.  You see what appears to be an office
+through the door to the West.  The Eastern door leads out to a sloping path.
+   A roller skate sits right in the middle of the floor.
+
+> take skate
+[ 3 Toy Shop                                           Score: 17  Moves: 887 ]
+You pick up the roller skate.
+
+> w
+[ 4 Office                                             Score: 17  Moves: 888 ]
+You find a small office.  There is a door to the outside in the North wall and doors East and West into other rooms.
+
+> w
+[ 5 Living Room                                        Score: 17  Moves: 889 ]
+Your office is East and a door leads out West to the garden.  The glow from the
+fireplace sends shadows across the stairway leading upstairs.
+   Gentle heat radiates from the fireplace.
+      The room glows red from the embers of the banked fire.
+   An overstuffed chair sits facing the fire.
+
+> u
+[ 12 Bedroom                                           Score: 17  Moves: 890 ]
+You tiptoe up to the bedroom.
+   Your cozy feather bed is barely visible in the dim light.
+
+> look under bed
+[ 12 Bedroom                                           Score: 17  Moves: 891 ]
+Back among the dust bunnies you notice your old skates.
+
+> take ice skates
+[ 12 Bedroom                                           Score: 17  Moves: 892 ]
+You pick up the ice skates.
+
+> d
+[ 5 Living Room                                        Score: 17  Moves: 893 ]
+Your office is East and a door leads out West to the garden.  The glow from the
+fireplace sends shadows across the stairway leading upstairs.
+   Gentle heat radiates from the fireplace.
+      The room glows red from the embers of the banked fire.
+   An overstuffed chair sits facing the fire.
+
+> e
+[ 4 Office                                             Score: 17  Moves: 894 ]
+You find a small office.  There is a door to the outside in the North wall and doors East and West into other rooms.
+
+> e
+[ 3 Toy Shop                                           Score: 17  Moves: 895 ]
+The toy shop is almost empty now.  The toys have all been packed into bags and taken away for loading into your sleigh.  You see what appears to be an office through the door to the West.  The Eastern door leads out to a sloping path.
+
+> e
+[ 11 Gentle Slope                                      Score: 17  Moves: 896 ]
+A gentle slope leads down from the toy shop toward the Western edge of the pond.  The snow crackles under the weight of your boots.
+
+> wear ice skates
+[ 11 Gentle Slope                                      Score: 17  Moves: 897 ]
+You put on the skates.
+
+> e
+[ 10 Center of the Pond                                Score: 17  Moves: 898 ]
+You glide your way to the center of the pond.
+   The reindeer are skating blissfully around the pond.
+
+> look
+[ 10 Center of the Pond                                Score: 17  Moves: 899 ]
+You glide your way to the center of the pond.
+   The reindeer are skating blissfully around the pond.
+
+> show calendar to reindeer
+[ 10 Center of the Pond                                Score: 17  Moves: 900 ]
+The reindeer glance at the page and shrug, "Sure you've got December 24th circled, but this is leap year.  You're a day early."
+
+> turn calendar
+[ 10 Center of the Pond                                Score: 17  Moves: 901 ]
+As you flip to the February page, the reindeer freeze in shock.  "Oh X%$#! This ISN'T a leap year after all!" and they fly off toward the pen, leaving you skating alone under the frosty winter moon.  (Yes, I know a moon overhead at the North Pole is impossible.  It's poetic license.)
+
+> w
+[ 11 Gentle Slope                                      Score: 17  Moves: 902 ]
+A gentle slope leads down from the toy shop toward the Western edge of the pond.  The snow crackles under the weight of your boots.
+
+> remove ice skates
+[ 11 Gentle Slope                                      Score: 17  Moves: 903 ]
+You take off the skates.
+
+> w
+[ 3 Toy Shop                                           Score: 17  Moves: 904 ]
+The toy shop is almost empty now.  The toys have all been packed into bags and taken away for loading into your sleigh.  You see what appears to be an office through the door to the West.  The Eastern door leads out to a sloping path.
+
+> w
+[ 4 Office                                             Score: 17  Moves: 905 ]
+You find a small office.  There is a door to the outside in the North wall and doors East and West into other rooms.
+
+> w
+[ 5 Living Room                                        Score: 17  Moves: 906 ]
+Your office is East and a door leads out West to the garden.  The glow from the
+fireplace sends shadows across the stairway leading upstairs.
+   Gentle heat radiates from the fireplace.
+      The room glows red from the embers of the banked fire.
+   An overstuffed chair sits facing the fire.
+   Mrs Clause is bustling around the house.
+
+> look
+[ 5 Living Room                                        Score: 17  Moves: 907 ]
+Your office is East and a door leads out West to the garden.  The glow from the
+fireplace sends shadows across the stairway leading upstairs.
+   Gentle heat radiates from the fireplace.
+      The room glows red from the embers of the banked fire.
+   An overstuffed chair sits facing the fire.
+   Mrs Clause is bustling around the house.
+
+> ask clause about clock
+[ 5 Living Room                                        Score: 17  Moves: 908 ]
+"Why dear, you know your magic only works within an hour of midnight.  Now hurry, dumpling.  I forgot it was Christmas Eve.  Here, I fixed you some cookies and milk.  Better hurry, it's already 36 after 11." She hands you the goodies then disappears out the door to harness the reindeer.
+
+> drink milk
+[ 5 Living Room                                        Score: 17  Moves: 909 ]
+As you drink the milk, you hear Mrs. Clause hitching up the sleigh outside.
+
+> eat cookies
+[ 5 Living Room                                        Score: 17  Moves: 910 ]
+Nibbling on the cookies reminds you of the need to be careful eating goodies left around.  Many countries' traditions call for coins or small gifts to be baked into them, and good dentists are so hard to find around midnight.
+
+> w
+[ 13 In your Sleigh                                    Score: 17  Moves: 911 ]
+You wander into the garden as Mrs Clause finishes hitching up the team.  She gives you a good-bye kiss and heads back into the house as you climb in.
+
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+
+> look
+[ 13 In your Sleigh                                    Score: 17  Moves: 912 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench. The reindeer are harnessed to the sleigh.
+
+> look under bench
+[ 13 In your Sleigh                                    Score: 17  Moves: 913 ]
+You notice an elf napping under the driver's bench.  Just then, he wakes up.
+
+> whistle
+[ 24 Fiji                                              Score: 17  Moves: 914 ]
+At your command, the reindeer leap to the sky and charge madly off into the inky night.  The swiftness of the ascent catches you off guard and you fall backwards, striking your head on some hard surface. As you come to, you sense a warmth in the air.  Looking around, you see that you are on the ground on what appears to be a tropical island.  Dudley is trying to push the sleigh.  You get out and ask him what the problem is. "Well, it's kinda embarrassing to say. I got the presents delivered for you while you were out, but when I got back to the sleigh, I realized I made a small boo boo.  You see, I forgot this island is smack dab on the International Date Line and I overshot it when I landed -- so we ended up in yesterday. We're a day too early for any of your magic to work.  We gotta push the sleigh back West into tomorrow, er, today."
+
+You are on the island of Taveuni, in the Fiji group.  It is a balmy, winter
+night in the equatorial Pacific.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 24 Fiji                                              Score: 17  Moves: 915 ]
+You are on the island of Taveuni, in the Fiji group.  It is a balmy, winter
+night in the equatorial Pacific.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> push sleigh
+[ 24 Fiji                                              Score: 17  Moves: 916 ]
+Reluctantly, you bend down and start to push on the sleigh.  The runners refuse to budge in the soft sand, however, and you are nearly exhausted by the time you look up and notice a late night beach stroller looking on curiously.
+
+> tell stroller
+[ 24 Fiji                                              Score: 17  Moves: 917 ]
+You tell the stranger about your predicament.  He lets out a small laugh and says, "That was years ago.  The International Date Line was moved East of here so the Fiji Islands would all be in the same day and time zone.  It's still 45 after 11 on the 24th." He then wishes you Merry Christmas and hands you a very nice surf board before continuing his stroll down the beach.  Sheepishly, Dudley pipes up, "I guess I should have studied the maps in your almanac a little closer, huh, Boss?"
+
+> ask elf about map
+[ 24 Fiji                                              Score: 17  Moves: 918 ]
+The elf digs down into his pocket and hands you a small almanac.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 17  Moves: 919 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 17  Moves: 920 ]
+You can't enter anything here.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 17  Moves: 921 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> nw
+[ 13 In your Sleigh                                    Score: 17  Moves: 922 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 28 Caroline Islands                                  Score: 17  Moves: 923 ]
+Ah, how good it feels to rest in your soft, comfortable chair, warming your feet in front of your fireplace . . . wait a minute, you're not in your living room, you're lying flat on your back on a sandy beach.  You start to scratch your head and discover the reason for your confusion, ANOTHER tender bump. Then you notice the coconut lying on the beach next to you and a certain clumsy elf just coming down from a coconut tree looking very sheepish.
+
+You are in the Caroline Islands.  Small villages dot the low, atolls.
+   Your sleigh is sitting there
+   The coconut rattles and sloshes.
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 17  Moves: 924 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 17  Moves: 925 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> w
+[ 13 In your Sleigh                                    Score: 17  Moves: 926 ]
+As you settle back to enjoy the warm tropical air, Dudley says, "Hey look, a little cloud ahead."  Just as you look up, you are engulfed by a short, but torrential tropical storm.  Dudley manages to throw the top up on the sleigh in time to protect the two of you, but the team gets a soaking. Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 33 Guam                                              Score: 17  Moves: 927 ]
+Just as you start to get out of the sleigh, it heaves over to one side, throwing you unceremoniously onto the very wet sand.  Looking under the sleigh, you see that the runners are completely torn away.  That rain squall must have left the beach so wet that they sank in when you touched down.
+
+You are on the island of Guam.  You can hear the sound of the surf pounding the
+beach somewhere in the vicinity.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> i
+[i -> inventory]
+[ 33 Guam                                              Score: 17  Moves: 928 ]
+You're carrying:
+   office calendar
+   wall clock
+   almanac map
+   roller skate
+   surf board
+   pocket knife
+   garden spade
+   frozen carrot
+   pocket beeper
+
+> put surf board under sleigh
+[ 33 Guam                                              Score: 17  Moves: 929 ]
+With a little ingenuity, you and the elf manage to wedge the surf board under the sleigh.  You push the sleigh back and forth a few times, and it seems to slide ok.
+
+> enter sleigh
+[ 13 In your Sleigh                                    Score: 17  Moves: 930 ]
+The sleigh is packed and ready to go.
+   You sit on the cramped driver's bench.
+   The elf fidgets, smiles quizzically and acts generally elfish. The reindeer are harnessed to the sleigh.
+
+> whistle
+[ 13 In your Sleigh                                    Score: 17  Moves: 931 ]
+At your whistle, the reindeer rise swiftly into the air.  Dudley grabs the reins and asks, "What direction shall we go?"
+
+> nw
+[ 13 In your Sleigh                                    Score: 17  Moves: 932 ]
+Dudley skillfully guides the reindeer through the starry night and sets the sleigh down softly at the next destination.
+
+> out
+[ 37 Tokyo                                             Score: 17  Moves: 933 ]
+You have landed near downtown Tokyo on a dock of a busy shipping complex.
+There is a building to the North with a sign reading, "Acme Gag Warehouse:
+Tokyo Division"  Even at this hour of night there is plenty of activity.  The
+crowds in the street seem distracted by something or other and don't pay any
+attention to "Hoteiosho" as you busy yourself distributing the children's
+little presents while Dudley stays with the sleigh to repair the undercarriage.
+It is only after you have finished your duties that you notice the reason for
+the crowd's distraction through the eyes in the back of your head.  Something
+big is happening toward the East.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> look
+[ 37 Tokyo                                             Score: 18  Moves: 934 ]
+You have landed near downtown Tokyo on a dock of a busy shipping complex.
+There is a building to the North with a sign reading, "Acme Gag Warehouse:
+Tokyo Division"  Even at this hour of night there is plenty of activity.  The
+crowds in the street seem distracted by something or other and don't pay any
+attention to "Hoteiosho" as you busy yourself distributing the children's
+little presents while Dudley stays with the sleigh to repair the undercarriage.
+It is only after you have finished your duties that you notice the reason for
+the crowd's distraction through the eyes in the back of your head.  Something
+big is happening toward the East.
+   Your sleigh is sitting there
+   The elf fidgets, smiles quizzically and acts generally elfish.
+   The reindeer are harnessed to the sleigh.
+
+> score
+               You have not yet visited the following locations:
+
+Wait a minute.  You got them all!  Now all you have to do is find your way back
+safely to the North Pole and you've won!
+          --- HIT ANY KEY ---
+
+Your score is 18 (out of 18 possible).
+You have visited 122 locations (out of 140 in the game)
+
+> look
+[ Merry Christmas!                                     Score: 18  Moves: 934 ]
+Wait a minute!  Sorry.  I was out getting a bologna sandwich and I missed your arrival.  Boy, leave it to Dudley to tell me when you get back with all your locations covered.  If you want something done right you just gotta do it yourself.  Well, since you DID manage to see all the locations in these past 5 trips around the globe, I think I'll just let you sit the rest of this year out.  Ho Ho HO and Merry Chris Moose.
+
+You were expecting maybe a big finish?
+
+By the way,  If you see Dudley around anywhere, would you send him back, I want
+to talk to him about his next raise.  Thanks.
+Mike
+          --- HIT ANY KEY ---
+
 <end of input>
