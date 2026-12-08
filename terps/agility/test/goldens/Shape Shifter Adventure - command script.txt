@@ -38,7 +38,7 @@ l
 l
 l
 l
-get car in car
+get in car
 n
 n
 n
@@ -136,7 +136,7 @@ get fire suit
 wear fire suit
 answer phone
 open bay door
-get truck in truck
+get in truck
 e
 e
 d

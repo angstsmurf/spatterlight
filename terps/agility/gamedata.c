@@ -1309,6 +1309,17 @@ static word check_comb(int combptr, int verb, int noun)
   return 0;
 }
 
+/* True for a built-in multi-word synonym that starts with GET (GET IN,
+   GET OUT and so on) in a game for a DOS runtime.  Those runtimes keep GET
+   as the verb: AGT 1.7's parse.pa4 folds only GO IN/GO INTO into ENTER, and
+   RUNB 1.35 and MRUN 1.56 do the same, so the game's own GET commands run
+   (Witchfinder's GET OUT ANY at the pool, Shape Shifter's GET CAR IN CAR).
+   AGiliTy's GET IN/GET OUT synonyms of ENTER/EXIT are for AGX games only. */
+rbool classic_get_comb(int combptr)
+{
+  return aver<AGX00 && combptr!=0 && syntbl[combptr+1]==search_dict("get");
+}
+
 /* For metacommands that apply to built-in two-word synonyms (e.g. GET OUT),
 change the command to apply to the canonical form. */
 void cmds_syns_canon(void)
@@ -1321,6 +1332,7 @@ void cmds_syns_canon(void)
     if(command[i].verbcmd>0 && command[i].nouncmd>0 &&
       command[i].prep==0 && command[i].objcmd==0) {
       for(j=0;j<num_auxcomb;j++) {
+        if (classic_get_comb(auxcomb[j])) continue;
         w=check_comb(auxcomb[j],command[i].verbcmd,command[i].nouncmd);
         if (w>0) {
           vb = verb_builtin(w);

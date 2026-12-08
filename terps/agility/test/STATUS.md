@@ -15,14 +15,12 @@ there; NOWIN games have no reachable win.
 | The World's Hardest Adventure | NOWIN | 80/450 | Annoyware joke game with no WinGame; every route dead-ends (tiger pit or dig/fog area, trapdoor in Small Low Room has no key). Best 80 = rug, key, painting, cane, rain-on-cups, dig, Hell bell; ends with quit. Random 1%/turn deaths after turn 30 dodged with 3 opening looks |
 | Klaustrophobia 2 | NOWIN | 0 | The game starts in the Restoration Room, which has no exits and no commands; the only way in is RESTORE START2. START2 was made from part 1's DONE1 save by INTER1.EXE, which is not in the corpus, and AGiliTy cannot load another game's save. Not playable on its own. The script just shows the Restoration Room. |
 | Klaustrophobia 3 | NOWIN | 0 | Same as part 2: it starts in the Restoration Room and needs START3, which INTER2.EXE made from part 2's DONE2 save. Not playable on its own. The script just shows the Restoration Room. |
-| Whatever We Decide to Call This Game | PARTIAL | 37/50 | No solution file; derived from dump. Win needs 50 points, but the Shrine (pot plant -> dried leaves -> toilet guard -> brass key -> car-park door/Volvo/sticker, 13 pts) is unreachable: all 8 "chop bushes" ChangePassageway commands have destination room 0 in the game data, so the passage is closed instead of opened. Looks like a game-data (or AGT 1.35 encoding) issue, not verified in the original RUN.EXE |
+| Whatever We Decide to Call This Game | PARTIAL | 37/50 | No solution file; derived from dump. Win needs 50 points, but the Shrine (pot plant -> dried leaves -> toilet guard -> brass key -> car-park door/Volvo/sticker, 13 pts) is unreachable: all 8 "chop bushes" ChangePassageway commands have destination room 0 in the game data, so the passage is closed instead of opened. Game data: the original RUN.EXE also says "You can't go west from here!" after the chop (checked 2026-12-08) |
 | The Rift | NOWIN | 12/39 | Shareware trial: CMD 24 EndGame on entering room 21 (Hallway), which is the only way to the shuttle (WinGame CMD 49 unreachable) |
 | Dragons in Chocolate Land | PARTIAL | 275/319 | Every PlusScore event collected. No WinGame: the Council Room is unreachable and the only EndGame is refusing the Council; the other 50 are Eclipse presence points. |
 | Adventure in Humongous Cave | PARTIAL | 125/1000 | 7 of 37 treasures. The jewelry room is cut off by a two-way ChangePassageway (likely original behaviour). |
 | Sanity Clause | PARTIAL | 12 of 18 locations | Three trips, ending at the Royal Observatory. Missing Tokyo, Western Australia, Christmas Island, New York, Canada, Haiti; trip 3 cannot get home from Danger Island ($10 con artist, no small key from Italy, no translator ring). No solution available. |
-| Witchfinder | PARTIAL | 34/310 | Stops at the Cosy Burrow: "exit" gets the generic refusal before the game's own exit command (suspected command-order issue, open). |
-| Tamoret | PARTIAL | 140/500 | Cross, dog grave, vault, werewolf, sheriff cell, pigeon/statue, coffin ring; forest, lab and boat dock not attempted. |
-| Adventures in Sherwood | PARTIAL | 75/300 | Sheriff, jailer and the first dungeon-guard fight; two more guard fights (40 and 45 HP), Marion (+50) and the walk out via cistern and sewer (+125) still to do |
+| Witchfinder | PARTIAL | 34/310 | Stops at Burrow End with the coins. The Cosy Burrow's "exit" was blocked by an AGiliTy bug (GET OUT folded into EXIT; fixed 2026-12-08, see below), so the route can now go on. |
 
 ## Suspected AGiliTy bugs found along the way
 
@@ -46,11 +44,13 @@ Notes written down while each route was derived. All were checked against the or
 - Adventures in Sherwood: the dungeon-guard kill commands (CMD 278-280) test `IsLocated <room 285> 0`. AGiliTy rejected a room as the item (argvalid), so the guards never died. AGT 1.7 (command.pa4 ImmediateLocation) gives 0 for anything not a noun or creature, so the test holds. Fixed in gamedata.c: IsLocated accepts a room as its first argument. No other game changed.
 - Adventures in Sherwood again: a hostile creature's TimeThres count never started over, so the dungeon guards' second fight began with the first fight's count and they killed you mid-fight. AGT 1.7 (animate.pa4) resets it on every turn the creature isn't a hostile timed attacker in the player's room. Fixed in exec.c increment_turn. Only Tamoret changed: one "The dog seems to be getting angrier." line is gone.
 
-- Son of Stagefright: `propose girl` gets "you want to PROPOSE to WHOM?" though the game's commands are `propose girl -> girl`; `propose to girl` works. Probably the verb's own syntax (it wants an object after a preposition); not checked against the runtime.
+- Son of Stagefright: `propose girl` gets "you want to PROPOSE to WHOM?"; `propose to girl` works. Game data: RUN 1.35 prints the same line. Only cosmetic difference: AGiliTy upper-cases `$VERB$` ("PROPOSE"), 1.35 prints "propose". Not changed.
+- Son of Stagefright: the repeated +100 every turn of the first stay at In Hall by Stream matches RUN 1.35.
 
 - The Pyramids of Mars: `pull lever` opened and closed the TARDIS doors in one turn. Fixed; see "Command order" below.
 - The Multi-Dimensional Thief: `order 2471` took the number, not the object with that synonym. Fixed; see "Numbers that name objects" below.
-- Shape Shifter: `get in car` is read as "enter"; the game's command is `get car in car`. Not compared: the game folder has no runtime (no RUN.EXE).
+- Shape Shifter and Witchfinder: AGiliTy made GET IN / GET INTO a synonym of ENTER and GET OUT / GET OUT OF a synonym of EXIT, both when parsing and in the game's commands (cmds_syns_canon). The DOS runtimes keep GET as the verb: MRUN 1.56 runs Shape Shifter's `get car in car` for `get in car` ("You hop in the car..."), and RUNB 1.35 keeps Witchfinder's three `GET OUT ANY` pool commands as GET, so the Cosy Burrow's EXIT command runs ("You scuttle out of the burrow..."). AGT 1.7's parse.pa4 folds only GO IN/GO INTO. Fixed in gamedata.c/parser.c (classic_get_comb): the GET multi-word synonyms apply to AGX games only. No golden changed; the Shape Shifter script now says `get in car` / `get in truck`.
+- Oceana: the hangar robot's yes/no question. MRUN 1.55 reads a whole line there and the line is used up. AGiliTy's Glk port reads one key (a deliberate interface choice, kept), and the script line `yes` then ran again as a command ("I don't understand 'yes' as a verb."). Script fixed to answer `y`. Side note: MRUN 1.55 knows neither IN nor OUT as verbs; AGiliTy accepts both.
 - Space Mule: `push 4` also printed "What do you want to push?". Fixed; see "Classic redirects" below.
 
 ## Bug confirmation (2026-12-07, original DOS runtimes in DOSBox)
@@ -133,4 +133,4 @@ The harness binary (harness/os_glk_headless.c, not the app) has a command `#clas
 - A save at move 147 of the MDThief walkthrough restores in RUNF to the same room, inventory and text.
 - The Master's Edition save format is different and is not written.
 
-Open question found this way: RUNF 1.5F scores an object only while it is carried or worn (a ruby lying in the room gave 3 when taken, 0 when dropped). The 1.7 source and AGiliTy also count objects in the player's room. Not checked on the 1.35 RUN.EXE yet.
+Open question found this way: RUNF 1.5F scores an object only while it is carried or worn (a ruby lying in the room gave 3 when taken, 0 when dropped). The 1.7 source and AGiliTy also count objects in the player's room. Checked 2026-12-08 with a purpose-built 1.35 game: RUN 1.35 counts an object lying in the player's room, like AGiliTy and the AGT documentation ("carrying, wearing or in the current room"). So only RUNF 1.5F differs; not gated. MRUN not checked.

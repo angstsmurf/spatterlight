@@ -865,6 +865,7 @@ void build_verblist(void);  /* Creates verblist */
 void reinit_dict(void);
 void free_dict(void);
 word search_dict(const char*);
+rbool classic_get_comb(int combptr);
 word add_dict(const char*);
 const char *gdict(word w);  /* Almost equivalent to dict[w], but with
 			       some error checking and handling for 

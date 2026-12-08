@@ -210,6 +210,7 @@ static int comb_verb(void)
   }
 
   for(i=0;i<num_auxcomb;i++) {
+    if (classic_get_comb(auxcomb[i])) continue;
     w=check_comb(auxcomb[i]);
     if (w!=0) return w;    
   }

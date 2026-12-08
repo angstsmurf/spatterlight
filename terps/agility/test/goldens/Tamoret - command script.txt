@@ -1,6 +1,11 @@
 # Tamoret: church cross, dog/bone grave dig, bank vault (4R9 3L96 2R4 1L50), silver bullet + gun vs werewolf,
 # fountain coins, bar beer/hide, sheriff locked in his cell, hatbox+seed+limb pigeon trap vs statue,
-# lamp (fuse at filling station, kerosene pump), vampire repelled with cross, coffin corpse ring. Stops at 140/500.
+# lamp (fuse at filling station, kerosene pump), vampire repelled with cross, coffin corpse ring (cross waved
+# until the vampire stops returning), gasoline in the lamp, swing amulet (load <= 10), boat-house oars and row
+# boat, fly into the web, spider to the mantis, scepter, pack rat nest talisman, gasoline lamp blows the back
+# gate, delivery-room rat, prybar, nine ball key, attic trunk orb, office plaque, console (ring holds the gate
+# open), orb in hole/dull stone, cross/void, knob/scepter alcove, umbrella pit/amulet, ring worn to meet the
+# shadow + talisman, shrine, ring on the hand, back through the archway. WON 500/500.
 
 x
 s
@@ -181,4 +186,240 @@ se
 s
 open coffin
 search corpse
-score
+get ring
+wave cross at vampire
+wave cross at vampire
+wave cross at vampire
+n
+w
+n
+u
+sw
+s
+e
+e
+e
+n
+n
+n
+e
+extinguish lamp
+empty lamp
+fill lamp with gasoline
+w
+s
+s
+s
+e
+e
+e
+e
+n
+ne
+drop spade
+drop gun
+drop hatbox
+drop cross
+drop lamp
+go on swingset
+swing swingset
+swing swingset
+swing swingset
+kick amulet
+n
+get amulet
+get cross
+get lamp
+se
+s
+sw
+s
+s
+unlock door with key
+open door
+w
+get oars
+e
+go in boat
+row boat
+out
+u
+u
+w
+u
+s
+ne
+swat fly
+sw
+nw
+n
+wait
+wait
+s
+sw
+s
+sw
+look
+n
+ne
+ne
+n
+get scepter
+s
+se
+s
+s
+follow rat
+drop vial
+get talisman
+s
+s
+w
+w
+light lamp
+drop lamp
+e
+wait
+wait
+w
+w
+push button
+capture rat
+examine counter
+get prybar
+w
+w
+u
+n
+e
+s
+get ball
+9
+e
+n
+n
+put ball on shelf
+get square key
+s
+w
+w
+s
+u
+u
+wave scepter at bat
+pry trunk
+search trunk
+get orb
+d
+d
+d
+e
+n
+shine orb at plaque
+n
+e
+n
+examine console
+unlock console with square key
+flip switch
+turn dial
+slide lever
+put ring on console
+wait
+wait
+wait
+wait
+wait
+w
+go through archway
+put orb in hole
+get stone
+drop scepter
+drop amulet
+drop talisman
+drop oars
+drop prybar
+drop small key
+drop square key
+drop lighter
+n
+w
+w
+n
+nw
+look
+throw stone at structure
+put cross on altar
+get scepter
+n
+e
+e
+u
+n
+sw
+put knob in door
+turn knob
+put scepter on pedestal
+get amulet
+s
+s
+se
+jump
+s
+e
+open umbrella
+wait
+put amulet on stand
+get talisman
+go through archway
+e
+get ring
+wear ring
+s
+w
+s
+s
+w
+u
+u
+n
+e
+e
+n
+wave talisman at shadow
+remove ring
+get ring
+s
+w
+w
+s
+d
+d
+e
+n
+n
+e
+n
+w
+go through archway
+drop ring
+s
+w
+sw
+w
+s
+s
+s
+e
+e
+blow horn
+give talisman to statue
+get ring
+n
+n
+n
+ne
+n
+put ring on finger
+go through archway
+wait

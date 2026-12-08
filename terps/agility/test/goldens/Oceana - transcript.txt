@@ -1080,9 +1080,6 @@ The shiny robot walks over to the controls for the hangar deck and stands in fro
 Hangar Deck
 You are in OCEANA's hangar deck.  It is very large and could probably house several underwater craft.  Most prominant is the huge metal door to the north. There are two sets of large clamps in the hangar.  These clamps must be for holding craft that cannot support themselves when not submersed.  Over in one corner of the hangar deck, there is a small submarine.  The only exit is up the stairs to the west.
 
-> yes
-I don't understand 'yes' as a verb.
-
 > enter
 [ Inside the Submarine                                  Score: 45    8:38 am ]
 You enter the sub and sit down.  The hatch closes and seals behind you.  You look out the window and see the hangar deck flood with water.  When the deck is filled, the huge metal door swings open.  The submarine's engine comes to life and the sub leaves the hangar.  You watch rocks and fish go by as the sub proceeds on its journey.  After a few minutes pass, you see that you are nearing a mountain.  You can see a metalic structure attached to the side of the mountain with a large, open metal door in one side.  The sub enters the door and comes to a rest in the middle of a small hangar deck.  The huge metal door swings closed and the deck is pumped dry.  Behind you, the hatch unseals and opens.  As you stand up you hear the shiny robot's voice coming from a speaker.  "When you enter the sub again, I will automatically begin procedures to return you to OCEANA."
@@ -3577,9 +3574,6 @@ The shiny robot walks over to the controls for the hangar deck and stands in fro
 
 Hangar Deck
 You are in OCEANA's hangar deck.  It is very large and could probably house several underwater craft.  Most prominant is the huge metal door to the north. There are two sets of large clamps in the hangar.  These clamps must be for holding craft that cannot support themselves when not submersed.  Over in one corner of the hangar deck, there is a small submarine.  The only exit is up the stairs to the west.
-
-> yes
-I don't understand 'yes' as a verb.
 
 > enter
 [ Inside the Submarine                                 Score: 180    1:57 pm ]

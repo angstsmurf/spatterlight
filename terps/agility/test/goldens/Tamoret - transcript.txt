@@ -934,8 +934,1326 @@ You hear something behind you.  You quickly spin around and gasps as you see a f
 [ Under Cemetery                                      Score: 140  Moves: 170 ]
 Sheesh!  That thing stinks.  Ok, if you insist but I don't like it very much and you are not going to like it either.  As you search the corpse, parts of it begin to fall off in your hand.  (I told you this was not a pleasant task.)  You notice something glistening on the right hand, and as you reach for it the hand falls off.  On a finger you notice a strange looking ring.  You touch the ring, causing the finger to depart from the hand and roll across the ground.  In the process the ring comes off.  I am not going to search this vile thing any longer!
 
-> score
-Your score is 140 (out of 500 possible). You have visited 42 locations (out of 198 in the game)
+> get ring
+[ Under Cemetery                                      Score: 140  Moves: 171 ]
+You pick up the strange ring.
 
-> 
+> wave cross at vampire
+[ Under Cemetery                                      Score: 140  Moves: 172 ]
+You pull the silver cross out of your pocket and wave it at the vampire. The vampire lunges toward you, but when he sees the cross he stops abruptly.  His eyes glows red as he pulls his cape over them and says, "Mere tokens! I will get you sooner or later."  Suddenly his body changes shape and he becomes a bat, flying off into one of the passageways.
+
+> wave cross at vampire
+[ Under Cemetery                                      Score: 140  Moves: 173 ]
+You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs. You pull the silver cross out of your pocket and wave it at the vampire. The vampire lunges toward you, but when he sees the cross he stops abruptly.  His eyes glows red as he pulls his cape over them and says, "Mere tokens! I will get you sooner or later."  Suddenly his body changes shape and he becomes a bat, flying off into one of the passageways.
+
+> wave cross at vampire
+[ Under Cemetery                                      Score: 140  Moves: 174 ]
+You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs. You pull the silver cross out of your pocket and wave it at the vampire. The vampire lunges toward you, but when he sees the cross he stops abruptly.  His eyes glows red as he pulls his cape over them and says, "Mere tokens! I will get you sooner or later."  Suddenly his body changes shape and he becomes a bat, flying off into one of the passageways.
+
+> n
+[ Under Cemetery                                      Score: 140  Moves: 175 ]
+You walk aimlessly around small passages until you finally come out under a caved in grave.  The smell of death is strong here.
+
+> w
+[ Under Cemetery                                      Score: 140  Moves: 176 ]
+You walk aimlessly around small passageways until you finally come out under a caved in grave.  The smell of death is strong here.
+
+> n
+[ Under the Grave                                     Score: 140  Moves: 177 ]
+A foul odor of death greets you as you enter this deep hole.  At your
+feet you notice a coffin that has been smashed open and the remains of
+a skeleton.  Low moans can be heard coming from dark, small passageways
+all around you.  You wonder if it is the wind or if maybe you are not
+alone down here.  Above you you can see the cemetery.
+   There is a half rotten ham bone here.
+
+> u
+[ Cemetery                                            Score: 140  Moves: 178 ]
+You are standing among tall weeds in a cemetery.  Visibility is very
+limited and you have a feeling that all is not well.  You notice
+the top of a large spiked iron fence some distance away, but you are
+not sure in what direction.
+   You see a freshly dug hole here.
+
+> sw
+[ Cemetery                                            Score: 140  Moves: 179 ]
+You are standing among tall weeds in a cemetery.  Visibility is very limited and you have a feeling that all is not well.  You notice the top of a large spiked iron fence some distance away, but you are not sure in what direction.
+
+> s
+[ Cemetery Entrance                                   Score: 140  Moves: 180 ]
+You are standing at the entrance to a small cemetery. Visibility is quite limited due to the tall weeds that have overtaken the cemetery, but should you have a morbid desire to enter the cemetery, you should be able to from about any direction.  To the east is Park Drive.
+
+> e
+[ West Park Drive                                     Score: 140  Moves: 181 ]
+You are standing near then end of West Park Drive.  The street continues on eastward while to the north you notice a building with a sign identifying it as "TAMORET GROCERY".  To the south you see a small building with an open front door.  A sign has been propped up next to the building.  Upon closer examination of the sign you see it reads, "TAMORET BAR AND GRILL".  To the west you can see the entrance to a cemetery.
+
+> e
+[ West Park Drive                                     Score: 140  Moves: 182 ]
+You are standing on an east-west street.
+
+> e
+[ Intersection                                        Score: 140  Moves: 183 ]
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> n
+[ North Main Street                                   Score: 140  Moves: 184 ]
+You are on the main street of Tamoret.  To the north the street continues and to the south you see an intersection with another street.  West you see a small one story building with a large plate glass window occupying most of the front of the building.  In the window is a non-working neon sign that reads, "TAMORET CAFE".  East is a two story wood framed building that has a large mortar and pestle hanging from it near the top.
+
+> n
+[ North Main Street                                   Score: 140  Moves: 185 ]
+You notice that the sun is slowly slipping toward the western horizon. You begin to feel very uncomfortable about what might happen after dark.
+
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west is a large limestone building.  A sign above the door of the building reads, "TAMORET LAST NATIONAL BANK".  To the east is another large building of brick composition.  A sign on that building reads "TAMORET HARDWARE".
+
+> n
+[ North Main Street                                   Score: 140  Moves: 186 ]
+You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement. A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
+
+> e
+[ Gas Pumps                                           Score: 140  Moves: 187 ]
+You find yourself standing on a blacktop driveway that the weeds are beginning
+to take over.  Directly in front of you are two gas pumps and to the west
+is the entrance to the filling station.
+   A sign on one of the pumps identifies it as unleaded gas.
+   A sign on the other pump identifies it as a kersone pump.
+
+> extinguish lamp
+[ Gas Pumps                                           Score: 140  Moves: 188 ]
+You extinguish the lamp.
+
+> empty lamp
+[ Gas Pumps                                           Score: 140  Moves: 189 ]
+You open up the lamp and pour out the fuel which quickly evaporates.
+
+> fill lamp with gasoline
+[ Gas Pumps                                           Score: 140  Moves: 190 ]
+When you lift the handle from the gasoline pump, you hear a soft whirl. Carefully you fill the lamp with the gasoline and then replace the handle.
+
+> w
+[ North Main Street                                   Score: 140  Moves: 191 ]
+You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement. A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
+
+> s
+[ North Main Street                                   Score: 140  Moves: 192 ]
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west is a large limestone building.  A sign above the door of the building reads, "TAMORET LAST NATIONAL BANK".  To the east is another large building of brick composition.  A sign on that building reads "TAMORET HARDWARE".
+
+> s
+[ North Main Street                                   Score: 140  Moves: 193 ]
+You are on the main street of Tamoret.  To the north the street continues and to the south you see an intersection with another street.  West you see a small one story building with a large plate glass window occupying most of the front of the building.  In the window is a non-working neon sign that reads, "TAMORET CAFE".  East is a two story wood framed building that has a large mortar and pestle hanging from it near the top.
+
+> s
+[ Intersection                                        Score: 140  Moves: 194 ]
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> e
+[ East Park Drive                                     Score: 140  Moves: 195 ]
+You are standing on an east-west street.
+
+> e
+[ East Park Drive                                     Score: 140  Moves: 196 ]
+You have approached the end of East Park Drive. To the north and south there appears to be vacant buildings.  To the east you see the entrance to a park.
+
+> e
+[ Park Entrance                                       Score: 140  Moves: 197 ]
+You are standing at the entrance to a small park.  To the east you see a statue of a confederate solider and to the west you see Park Drive.
+
+> e
+[ Statue                                              Score: 140  Moves: 198 ]
+You standing beside a large statue of what looks like to be a confederate
+soldier in the park.
+   There is a small amount of bird seed here.
+   There is a small tree limb here.
+
+> n
+[ Walnut Tree                                         Score: 140  Moves: 199 ]
+You are standing under a large walnut tree in the park.
+
+> ne
+[ Playground                                          Score: 140  Moves: 200 ]
+You are in a small playground in the park.  Most of the equipment
+has been removed and the weeds are slowly taking over the once trampled
+dirt.
+   You see a swingset here.
+   In front of the swingset is a large blue spruce.
+
+> drop spade
+[ Playground                                          Score: 140  Moves: 201 ]
+The sun has set!  If I was you, I would find a place to hide.
+
+You drop the spade.
+
+> drop gun
+[ Playground                                          Score: 140  Moves: 202 ]
+You drop the gun.
+
+> drop hatbox
+[ Playground                                          Score: 140  Moves: 203 ]
+You drop the hatbox.
+
+> drop cross
+[ Playground                                          Score: 140  Moves: 204 ]
+You drop the cross.
+
+> drop lamp
+[ Playground                                          Score: 140  Moves: 205 ]
+You drop the lamp.
+
+> go on swingset
+[ Playground                                          Score: 140  Moves: 206 ]
+You sit down on the swing.
+
+> swing swingset
+[ Playground                                          Score: 140  Moves: 207 ]
+You pump on the chains holding the seat and find yourself slowing going back and forth.  This is fun!
+
+> swing swingset
+[ Playground                                          Score: 140  Moves: 208 ]
+You pump harder on the chains and find yourself rising further and further off the ground.
+
+> swing swingset
+[ Playground                                          Score: 160  Moves: 209 ]
+You finally reach the maximum heights you can go on the swing.  Looking out on the upswing, you see what appears to be a red amulet hanging off a limb from the spruce tree just in front of you.
+
+> kick amulet
+[ Playground                                          Score: 160  Moves: 210 ]
+From behind you the black shadow fades in.  "Your hours are numbered, foolish human, and the days of your world are numbered.  Too bad you will not be around to see what I have planned for this miserable clod of dirt and water you call Earth.
+
+As you approach the amulet you thrust you feet straight out.  Your left foot brushes the limb, shaking the amulet off, which falls to the ground.  You stop the swing and get up seeing a strange amulet laying at your feet.
+
+> n
+[ Playground                                          Score: 160  Moves: 211 ]
+You get up from the swingset and continue on your adventure. You can't go that way.
+
+> get amulet
+[ Playground                                          Score: 160  Moves: 212 ]
+You pick up the small amulet.
+
+> get cross
+[ Playground                                          Score: 160  Moves: 213 ]
+You pick up the silver cross.
+
+> get lamp
+[ Playground                                          Score: 160  Moves: 214 ]
+You pick up the kerosene lamp.
+
+> se
+[ Willow Tree                                         Score: 160  Moves: 215 ]
+You are standing under a large willow tree in the park.
+
+> s
+[ Walnut Tree                                         Score: 160  Moves: 216 ]
+You are standing under a large walnut tree in the park.
+
+> sw
+[ Fountain                                            Score: 160  Moves: 217 ]
+You are standing beside a small fountain.  To your surprise the fountain is still working, spraying a fine mist up which gently falls back to the pool around the fountain.
+
+> s
+[ Mound                                               Score: 160  Moves: 218 ]
+You are standing on a small, grassy mound in the park.
+
+> s
+[ Boat Dock                                           Score: 160  Moves: 219 ]
+You are standing at the edge of a large lake.  Across the lake you can make out the outline of what appears to be a house on the top of a cliff.  To the west is a small shack with a sign on it that reads, "BOAT HOUSE".  On the front of the shack is a door.
+
+   You see a row boat at the water's edge.
+
+> unlock door with key
+[ Boat Dock                                           Score: 160  Moves: 220 ]
+You insert the small key into the keyhole and turn it.  You hear a click.
+
+> open door
+[ Boat Dock                                           Score: 160  Moves: 221 ]
+You have opened the door.
+
+> w
+[ Boat House                                          Score: 160  Moves: 222 ]
+You are standing in a small boat house.  The smell of fish hangs heavy
+here. There is a door to the east.
+   You see a set of boat oars here.
+
+> get oars
+[ Boat House                                          Score: 160  Moves: 223 ]
+You pick up the boat oars.
+
+> e
+[ Boat Dock                                           Score: 160  Moves: 224 ]
+You are standing at the edge of a large lake.  Across the lake you can make out the outline of what appears to be a house on the top of a cliff.  To the west is a small shack with a sign on it that reads, "BOAT HOUSE".  On the front of the shack is a door.
+
+   You see a row boat at the water's edge.
+
+> go in boat
+[ Row Boat                                            Score: 160  Moves: 225 ]
+You are sitting in a small row boat that is moored beside a dock.
+   Swimming about the boat is a large largemouth bass.
+
+> row boat
+[ Row Boat                                            Score: 160  Moves: 226 ]
+With great effort you start to row the boat across the lake.  After what seems like and hour, but was only a few minutes, you come to rest on the other side of the lake.
+
+You are sitting in a small row boat that is beached on a sandy beach.
+
+> out
+[ Sandy Beach                                         Score: 160  Moves: 227 ]
+You are standing on a small sandy beach.  Across the lack to the north,
+you can see the town of Tamoret.  Blocking passages in all other
+directions are towering cliffs.  Snaking its way up one of the cliffs
+is a small wooden stairway.
+   There is a small sign on the stairway.
+   You see a row boat at the water's edge.
+
+> u
+[ Wood Stairway                                       Score: 160  Moves: 228 ]
+The white shadow of a woman floats down from the sky and says, "You have done well so far but you are getting close to him.  I am afraid I cannot help you anymore.  Be carefull, from now on, death will be permanent."
+
+You are standing on a wood stairway that leads on up the cliff and back down to the beach.
+
+> u
+[ Wood Stairway                                       Score: 160  Moves: 229 ]
+You are standing on a wood stairway leading down the cliff.  The stairway continues to west here.
+
+> w
+[ Wood Stairway                                       Score: 160  Moves: 230 ]
+You are standing on a wood stairway the leads up to the top of the cliff. The stairs continue on eastward from here.
+
+> u
+[ Top of the Cliff                                    Score: 160  Moves: 231 ]
+You have an awe inspiring view of the lake and the town of Tamoret from
+the top of the cliff here.  Leading down the cliff to the beach is a
+wood stairway and to your south a small dirt path leads into a forest.
+   There is a large sign here by the entrance to the forest.
+
+> s
+[ Path                                                Score: 160  Moves: 232 ]
+You are walking along a small dirt path in a very dense forest.  To the north you can see the top of a large cliff.  The path continues southwest.
+
+> ne
+[ Forest                                              Score: 160  Moves: 233 ]
+You are wandering around in a very dense forest.
+   A giant fly buzzes around you.
+
+> swat fly
+[ Forest                                              Score: 160  Moves: 234 ]
+You take a mighty swat at the fly, but the fly darts up to avoid the blow.  Picking up speed, the fly begins to swarm around you.  As you swat at it, the angrier it becomes.
+
+> sw
+[ Path                                                Score: 160  Moves: 235 ]
+From behind the fly dive bombs you, grazing you with its feet and cutting into your flesh.
+
+You are walking along a small dirt path in a very dense forest.  To the
+north you can see the top of a large cliff.  The path continues southwest.
+   A giant fly buzzes around you.
+
+> nw
+[ Forest                                              Score: 160  Moves: 236 ]
+From behind the fly dive bombs you, grazing you with its feet and cutting into your flesh.
+
+You are wandering around in a very dense forest.
+   A giant fly buzzes around you.
+
+> n
+[ Forest                                              Score: 160  Moves: 237 ]
+From behind the fly dive bombs you, grazing you with its feet and cutting into your flesh.
+
+You are wandering around in a very dense forest.
+   There is a large, sticky spider web here.
+   A giant fly buzzes around you.
+
+> wait
+[ Forest                                              Score: 180  Moves: 238 ]
+From behind the fly dive bombs you, grazing you with its feet and cutting into your flesh. The fly swoops at you from behind, but you manage to duck its blow. Missing, the fly flies directly into the web.  Its wings beat furiously as it tries to free itself, but the harder it struggles the more entangled it becomes.  In its struggle, it manages to break a few of the sticky strands. but eventually the web wins out and the fly settles down to a half hearted struggle.  During the struggle you notice that the fly has broken a scepter partly free.  It now hangs from the web by just one strand.
+
+> wait
+[ Forest                                              Score: 180  Moves: 239 ]
+Suddenly a giant spider emerges from the treetops.  It moves down the web a few feet then stops.  You watch it as its head slowly rotates toward you and then back to the fly.
+
+From somewhere up in the trees, a huge spider emerges in response to the vibrating web.  It quickly spots you and begins to inch towards you.
+
+> s
+[ Forest                                              Score: 180  Moves: 240 ]
+You look behind you and are almost overcome with panic as you see a giant spider is following you.
+
+You are wandering around in a very dense forest.
+   A huge spider is here with you.
+
+> sw
+[ Forest                                              Score: 180  Moves: 241 ]
+You look behind you and are almost overcome with panic as you see a giant spider is following you.
+
+You are wandering around in a very dense forest.
+   A huge spider is here with you.
+   A beautiful giant butterfly is peacefully fluttering around here.
+
+> s
+[ Path                                                Score: 180  Moves: 242 ]
+You look behind you and are almost overcome with panic as you see a giant spider is following you.
+
+You are walking along a small dirt path in a very dense forest.  The path
+continues to the east and northwest.
+   A huge spider is here with you.
+
+> sw
+[ Forest                                              Score: 180  Moves: 243 ]
+You look behind you and are almost overcome with panic as you see a giant spider is following you.
+
+You are wandering around in a very dense forest.
+   A huge spider is here with you.
+   A giant praying mantis descends from the tress.
+
+> look
+[ Forest                                              Score: 200  Moves: 244 ]
+You look behind you and are almost overcome with panic as you see a giant spider is following you. The mantis slowly turns its head as it sees the spider.  The spider moves for you but the mantis is quicker and catches the spider in its powerful front legs.  Raising it up to it jaws, it pauses for a moment to inspect its catch and then jams the spider in its mouth.  You hear the sound of bone being crushed as the mantis slowly chews on it catch.  Satisfied, the mantis spreads its massive wings and slowly flies back up into the trees, out of sight.
+
+You are wandering around in a very dense forest.
+
+> n
+[ Forest                                              Score: 200  Moves: 245 ]
+You are wandering around in a very dense forest.
+
+> ne
+[ Forest                                              Score: 200  Moves: 246 ]
+You are wandering around in a very dense forest.
+   A beautiful giant butterfly is peacefully fluttering around here.
+
+> ne
+[ Forest                                              Score: 200  Moves: 247 ]
+You are wandering around in a very dense forest.
+
+> n
+[ Forest                                              Score: 200  Moves: 248 ]
+You are wandering around in a very dense forest.
+   You see a large gold scepter here.
+   There is a large, sticky spider web here.
+   You see a giant fly stuck in the web.
+
+> get scepter
+[ Forest                                              Score: 200  Moves: 249 ]
+You pick up the gold scepter.
+
+> s
+[ Forest                                              Score: 200  Moves: 250 ]
+You are wandering around in a very dense forest.
+
+> se
+[ Path                                                Score: 200  Moves: 251 ]
+You are walking along a small dirt path in a very dense forest.  To the north you can see the top of a large cliff.  The path continues southwest.
+
+> s
+[ Forest                                              Score: 200  Moves: 252 ]
+You are wandering around in a very dense forest.
+
+> s
+[ Forest                                              Score: 200  Moves: 253 ]
+You are wandering around a very dense forest.
+   There is a rather large pack rat here
+
+> follow rat
+[ Forest                                              Score: 200  Moves: 254 ]
+You watch the rat intently with plans of following it should it go anywhere.
+
+> drop vial
+[ Pack Rat Nest                                       Score: 215  Moves: 255 ]
+You drop the pill vial in front of the rat.  Seeing it, the rat quickly picks it up and heads north with you right on its tail.  The rat leads you on a merry chase through the dense forest till if finally emerges in a small clearing.
+
+You are standing in a small clearing in the dense forest.  Scattered
+about the clearing are numerous objects that have been collected by
+the pack rat.  To the south you see a small passage between the trees.
+   You see a small pill bottle here
+   You see a small talisman here.
+   There is a rather large pack rat here
+
+> get talisman
+[ Pack Rat Nest                                       Score: 215  Moves: 256 ]
+You pick up the small talisman.
+
+> s
+[ Forest                                              Score: 215  Moves: 257 ]
+You are wandering around a very dense forest.
+
+> s
+[ Forest                                              Score: 215  Moves: 258 ]
+You are wandering around in a very dense forest.
+
+> w
+[ Path                                                Score: 215  Moves: 259 ]
+You are walking along a small dirt path in a very dense forest.  To the west you see a small clearing.  The path leads south from here.
+
+> w
+[ Back Gate                                           Score: 215  Moves: 260 ]
+You enter a small clearing in the forest.  Ahead of you, you see a very
+large stone wall with a small iron bar gate toward the middle of it.
+Behind you, to the east, is a small dirt lane that leads into the
+forest.
+   There is an iron gate in the middle of the wall.
+
+> light lamp
+[ Back Gate                                           Score: 215  Moves: 261 ]
+You notice the lamp is glowing extremely bright.
+
+> drop lamp
+[ Back Gate                                           Score: 215  Moves: 262 ]
+You quickly drop the lamp by the gate.  The lamp seems to be burning brighter.
+
+> e
+[ Path                                                Score: 215  Moves: 263 ]
+You are walking along a small dirt path in a very dense forest.  To the west you see a small clearing.  The path leads south from here.
+
+> wait
+[ Path                                                Score: 215  Moves: 264 ]
+
+KABOOM!
+
+> wait
+[ Path                                                Score: 230  Moves: 265 ]
+Time passes...
+
+> w
+[ Back Gate                                           Score: 230  Moves: 266 ]
+You enter a small clearing in the forest.  Ahead of you, you see a very
+large stone wall with a small iron bar gate toward the middle of it.
+Behind you, to the east, is a small dirt lane that leads into the
+forest.
+   There is a iron gate hanging from one hinge here.
+
+> w
+[ Back Porch                                          Score: 230  Moves: 267 ]
+You are standing on the small back porch of the house.  A door to the west leads into the house and to east there is a gate in a stone wall that looks to have been heavily damaged.  A path leads to the north from here. To the left of the porch is a pair of metal doors on the ground. A sign beside the back door reads:
+
+                  Dr. Samuel U. Braindead's Residence
+               Laboratory deliveries, please press button.
+                      All others, please go away!
+
+   You see a small button next to the door.
+
+> push button
+[ Delivery Room                                       Score: 230  Moves: 268 ]
+You push the button and hear a soft whirling sound.  Suddenly, the metal doors swing open and a platform rises from beneath them.  You step on the platform and it slowly descends, the doors closing behind you.
+
+You are standing in a large brick room.  All about you are large boxes and crates and packing material, left from previous deliveries. A platform sits snugly on the floor next to the east wall.
+
+There is a small button on the wall here. Sitting along the north wall is small white rat.
+
+> capture rat
+[ Workshop                                            Score: 235  Moves: 269 ]
+Slowly and quietly you move toward the rat which seems to be frozen with terror in the corner of the room.  With great stealth, you bend down and reach out for the rat, slowly moving you hand toward the trapped critter. When you are within inches of it, the rat panics and madly scales the brick wall.  With all the speed you can muster, your hand follows the fleeing rat up the wall.  About half way up the rat turns and heads across the wall with lightning speed, its claws desperately trying to hold on to the bricks.  Suddenly the rat reaches a brick that is lose in the wall.  The brick gives, falling to the floor with the rat still attached.  You lunge toward the rat and for a moment have it in your grasp, but the rat wiggles free and heads back up the wall.  You jump up just in time to see it disappear in the hole that the brick had left in the wall.  Without thinking you thrust you hand into the hole and begin to feel around for your prey.  Your fingers bump into some sort of a small lever and accidentally flips it.  Before you can step back, a small section of the wall where you are at spins around 180 degrees, taking you with it.
+
+You are in a small workshop.  A thick layer of sawdust covers everything here, although you can see by the tracks that this room is used quite alot.  Along the east wall is a work bench. Exits from here is to the north, and west.  To the south is an opening in the wall.
+
+> examine counter
+[ Workshop                                            Score: 235  Moves: 270 ]
+On the workbench you see a large steel prybar.
+
+> get prybar
+[ Workshop                                            Score: 235  Moves: 271 ]
+You pick up the steel prybar.
+
+> w
+[ Basement                                            Score: 235  Moves: 272 ]
+The bare block walls and concrete floor here in the basement makes you feel a little chilled.  The basement is full of junk machinery and crates, none of which looks worth much.  Doors lead north and east.  To the west you see a stairway.
+
+> w
+[ Stairway                                            Score: 235  Moves: 273 ]
+You're at the bottom of a staircase.  To the north you see what looks like a laundry room and to east you see the basement.
+
+> u
+[ Stairs                                              Score: 235  Moves: 274 ]
+You are standing on the landing of a staircase which leads both up and down.  To the north you see a small foyer.
+
+> n
+[ Foyer                                               Score: 235  Moves: 275 ]
+You are standing in a small foyer.  To the south you see a set of stairs. An archway leads east to the dining room and a door leads off to the north.
+
+> e
+[ Dining Room                                         Score: 235  Moves: 276 ]
+You enter a very elegant dining room.  In the center of the room is an oak table with a crystal chandelier hanging over it.  Dirty dishes, with dried food on them, cover the table.  To the north there is an archway leading into what looks like a great room and to the west another archway leads into a hall.  South and east doorways lead to other rooms.
+
+> s
+[ Recreation Room                                     Score: 235  Moves: 277 ]
+Entering the recreation room you are confused by the mess here.  Around the walls are several video games, each having been violenty destroyed. Pieces of glass and circuit boards litter the floor.  There are doors leading to rooms north and east here.  In the center of the room you see an eight foot pool table.
+
+> get ball
+Which ball do you want to get?
+
+Enter a number from 1 to 15: 9
+[ Recreation Room                                     Score: 235  Moves: 278 ]
+You are now carrying a nine ball from a pool table.
+
+> e
+[ Bathroom                                            Score: 235  Moves: 279 ]
+You are in a small half bath.  Entry to this bath is made from either the west or north.
+
+> n
+[ Kitchen                                             Score: 235  Moves: 280 ]
+You are standing in Dr. Braindead's kitchen.  As you look around, you
+are taken back by the mess it is in.  Dirty dishes are piled in the
+sink, cabinets are open and emptied, and trash and garbage is
+strung all over the place.  There are exits to the north, south,
+and west from here.
+   A giant ant is wandering around here.
+
+> n
+[ Pantry                                              Score: 235  Moves: 281 ]
+You are in a small pantry.  On the back wall is a wire shelf with six shelves built in it.  The shelves have been bent and broken and looks as if someone has tried to climb them.  The shelving is quite empty. A door leads back to the kitchen to the south.
+
+> put ball on shelf
+[ Pantry                                              Score: 250  Moves: 282 ]
+You gently place the nine ball on the top shelf.  Slowly it begins to roll down the slanted shelf.  Reaching the end, it drops down to the second shelf and rolls in the opposite direction picking up speed. Faster and faster it goes, dropping down to the lower shelves on its journey to the bottom shelf.  With great speed and force it hits the bottle shelf and heads toward the wall at an amazingly quick pace. Suddenly the ball hits the wall, breaking a thin layer of tissue paper that has been taped on the wall, and disappears into the wall, You hear the ball rumbling in the wall for a few moments and then to your surprise the ball reemerges, pushing a square key out ahead of it.
+
+> get square key
+[ Pantry                                              Score: 250  Moves: 283 ]
+You pick up the square key.
+
+> s
+[ Kitchen                                             Score: 250  Moves: 284 ]
+You are standing in Dr. Braindead's kitchen.  As you look around, you
+are taken back by the mess it is in.  Dirty dishes are piled in the
+sink, cabinets are open and emptied, and trash and garbage is
+strung all over the place.  There are exits to the north, south,
+and west from here.
+   A giant ant is wandering around here.
+
+> w
+[ Dining Room                                         Score: 250  Moves: 285 ]
+You enter a very elegant dining room.  In the center of the room is an oak table with a crystal chandelier hanging over it.  Dirty dishes, with dried food on them, cover the table.  To the north there is an archway leading into what looks like a great room and to the west another archway leads into a hall.  South and east doorways lead to other rooms.
+
+> w
+[ Foyer                                               Score: 250  Moves: 286 ]
+You are standing in a small foyer.  To the south you see a set of stairs. An archway leads east to the dining room and a door leads off to the north.
+
+> s
+[ Stairs                                              Score: 250  Moves: 287 ]
+You are standing on the landing of a staircase which leads both up and down.  To the north you see a small foyer.
+
+> u
+[ Stairs                                              Score: 250  Moves: 288 ]
+You are standing on a landing of a stairway which leads up and down. To the north is a hallway.
+
+> u
+[ Attic                                               Score: 250  Moves: 289 ]
+You are standing in a musty attic.  Cobwebs cling to your face as you
+move about.  Junk litters much of the attic and makes movement very
+difficult.
+   There is a large trunk here.
+   There is a giant bat in here with you.
+
+> wave scepter at bat
+[ Attic                                               Score: 250  Moves: 290 ]
+You wave the scepter at the bat.  A brilliant blue light shoots from stone and strikes the bat in mid flight.  Stunned the bat falls to the floor.  Slowly it regains its senses and flies to a corner of the attic where it disappears.
+
+> pry trunk
+[ Attic                                               Score: 250  Moves: 291 ]
+You insert the prybar between the lid and body of the trunk and give a mighty push to it.  The locks springs open and the trunk lid flies up.
+
+> search trunk
+[ Attic                                               Score: 270  Moves: 292 ]
+You search through old clothes and personal items in the trunk finding little of value until you reach the bottom of the trunk.  There you see a small orb shaped stone.  The orb is emitting a bright white light.
+
+> get orb
+[ Attic                                               Score: 270  Moves: 293 ]
+You pick up the stone orb.
+
+> d
+[ Stairs                                              Score: 270  Moves: 294 ]
+You are standing on a landing of a stairway which leads up and down. To the north is a hallway.
+
+> d
+[ Stairs                                              Score: 270  Moves: 295 ]
+You are standing on the landing of a staircase which leads both up and down.  To the north you see a small foyer.
+
+> d
+[ Stairway                                            Score: 270  Moves: 296 ]
+You're at the bottom of a staircase.  To the north you see what looks like a laundry room and to east you see the basement.
+
+> e
+[ Basement                                            Score: 270  Moves: 297 ]
+The bare block walls and concrete floor here in the basement makes you feel a little chilled.  The basement is full of junk machinery and crates, none of which looks worth much.  Doors lead north and east.  To the west you see a stairway.
+
+> n
+[ Office                                              Score: 270  Moves: 298 ]
+You are in a rather large office.  A desk sits in the middle of the room,
+with a nameplate on that reads, "DR. SAMUEL U. BRAINDEAD".  Several filing
+cabinets occupy the east part of the room.  The filing cabinets have been
+opened and files have been flung everywhere about the room.  A bookcase
+sits along the west wall, with hundreds of books pile haphazardly on it.
+Hanging on the north wall are several diplomas and plaques testifying to Dr.
+Braindead's education and achievements.  A door to south leads back out
+into the basement.
+   A brightly gold colored plaque catches your eye.
+
+> shine orb at plaque
+[ Office                                              Score: 270  Moves: 299 ]
+You raise the orb up and direct it toward the plaque.  As the light hits the plaque, the plaque seems to absorb it for a few moments, then, in a terrifying moment, the plaque reflects thousands of rays of light that bounce throughout the room.  Reflex makes you hit the floor and cover you head.  The light stops a quick as it started and you hear the crunching of stone.  When you stand up you see a opening in the wall where once the plaque hung.
+
+> n
+[ Secret Passage                                      Score: 270  Moves: 300 ]
+You are in a narrow corridor which runs east and west.
+
+> e
+[ Secret Passage                                      Score: 270  Moves: 301 ]
+You are in a narrow corridor which runs west from here.  The corridor widens to the north.
+
+> n
+[ Control Room                                        Score: 270  Moves: 302 ]
+You are in small control room.  There is a heavy glass wall with
+a door set in it to the west.  Through the glass you see the laboratory
+with a strange archway in the middle of it.  In the middle
+of this room is a small console facing the window.  A door leads to
+the south.
+   A control console sits here.
+
+> examine console
+[ Control Room                                        Score: 270  Moves: 303 ]
+On the console you see a key hole, a red button, a large switch, a slide switch, a segmented dial, and a digital readout.
+
+> unlock console with square key
+[ Control Room                                        Score: 270  Moves: 304 ]
+You insert the square key in the keyhole and turn it.  Several lights on the console light up and you hear a small whirling sound from within the console.  Once unlocked you remove the key from the keyhole.
+
+> flip switch
+[ Control Room                                        Score: 270  Moves: 305 ]
+You flip the switch to its on position and hearing a dull whining coming from behind you.
+
+> turn dial
+[ Control Room                                        Score: 270  Moves: 306 ]
+You turn the dial to is full on position.  Through the glass you see the archway come to life.  The glass panels begin to glow with multicolored lights and then immense electrical arcs jump from within the archway. Slowly the room fills with a bluish-green vapor that blocks your vision.
+
+> slide lever
+[ Control Room                                        Score: 270  Moves: 307 ]
+You slide the lever forward.  A soft sucking noise comes form the lab.
+
+> put ring on console
+[ Control Room                                        Score: 270  Moves: 308 ]
+You place the ring over the switch on the console.
+
+> wait
+[ Control Room                                        Score: 270  Moves: 309 ]
+Time passes...
+
+> wait
+[ Control Room                                        Score: 270  Moves: 310 ]
+Time passes...
+
+> wait
+[ Control Room                                        Score: 270  Moves: 311 ]
+Time passes...
+
+> wait
+[ Control Room                                        Score: 270  Moves: 312 ]
+Time passes...
+
+> wait
+[ Control Room                                        Score: 270  Moves: 313 ]
+Time passes...
+
+> w
+[ Laboratory                                          Score: 270  Moves: 314 ]
+Standing in the laboratory, you a dwarfed by an object that stands in the
+middle of the room.  It looks like a archway made of steel and glass.
+Thousands of wires run from the archway to electronic equipment jammed
+in to the room.  Exits from the room are to the east and west.
+   There is a steel and glass archway in the middle of the room.
+
+> go through archway
+[ Chamber of Mist                                     Score: 270  Moves: 315 ]
+You hesitantly walk through the middle of the archway.  For a second you feel your body hair stand on end and then you find yourself on the other side of the archway.
+
+Strange mist curls about your body in this chamber which seems to have no
+walls, floors, or ceilings, yet you feel that if you should take a step in
+any direction you would be somewhere else.  Strange sounds echo
+throughout the chamber as if a million people were whispering all at once.
+In the middle of the room is a strange triangular object with a hole
+near its apex.  The object is emitting a faint white light.
+   There is a steel and glass archway in the middle of the room.
+
+   There is a white shadow in the room with you.
+
+> put orb in hole
+[ Chamber of Mist                                     Score: 270  Moves: 316 ]
+The white shadow slowly fades in to reveal that it is the same vision that visited you in your bedroom.  She floats down close to you and says, "It is fortunate that you have made it this far, but you must now heed my warnings.  This land is unlike any you have ever seen. We created it to hold him as a prisoner for all time.  You will find several sections here, each a different fold in time and each controlled by an artifact that Dr. Braindead has removed.  You must return those artifacts to their proper place but be careful.  Taking the wrong artifact into the wrong area will create an imbalance in the fabric it was created out of.  This can result in a terrible collapse of this dimension.  You must hurry now, but before you close the portal make sure that he is safely locked in in a section.  Remember that he is very dangerous now and do not trust him." Suddenly the whole area shakes violently, knocking you down. The shadow continues, "I must leave.  My very presence here is helping to destroy this fabric.  Please hurry and good luck.  I can help you no more."  With that she slowly fades out.
+
+You gently place the orb in the hole.  It fits perfectly and radiates a soft while light throughout the area. You find that inside the hole is a dull stone that you remove then you gently place the orb in the hole.  It fits perfectly and radiates a soft while light throughout the area.
+
+> get stone
+[ Chamber of Mist                                     Score: 270  Moves: 317 ]
+The black shadow fades in, more solid than you have ever seen him. "You annoy me, human.  It is time I make short work of you so I can continue with my work in world domination.
+
+You pick up the dull stone.
+
+> drop scepter
+[ Chamber of Mist                                     Score: 270  Moves: 318 ]
+You drop the scepter.
+
+> drop amulet
+[ Chamber of Mist                                     Score: 270  Moves: 319 ]
+You drop the amulet.
+
+> drop talisman
+[ Chamber of Mist                                     Score: 270  Moves: 320 ]
+You drop the talisman.
+
+> drop oars
+[ Chamber of Mist                                     Score: 270  Moves: 321 ]
+You drop the oars.
+
+> drop prybar
+[ Chamber of Mist                                     Score: 270  Moves: 322 ]
+You drop the prybar.
+
+> drop small key
+[ Chamber of Mist                                     Score: 270  Moves: 323 ]
+You drop the key.
+
+> drop square key
+[ Chamber of Mist                                     Score: 270  Moves: 324 ]
+You drop the key.
+
+> drop lighter
+[ Chamber of Mist                                     Score: 270  Moves: 325 ]
+You drop the lighter.
+
+> n
+[ Corridor                                            Score: 270  Moves: 326 ]
+It is dark. You can't see anything.
+
+> w
+[ Corridor                                            Score: 270  Moves: 327 ]
+It is dark. You can't see anything.
+
+> w
+[ Void                                                Score: 270  Moves: 328 ]
+You are floating in a what seems an endless void.  A soft silver light barely illuminates the area around you but beyond that all you see is darkness.  Although very difficult, you find that you can move about by using a swimming like motion.
+
+> n
+[ Void                                                Score: 270  Moves: 329 ]
+You are floating in a what seems an endless void.  A soft silver light barely illuminates the area around you but beyond that all you see is darkness.  Although very difficult, you find that you can move about by using a swimming like motion.
+
+> nw
+[ Void                                                Score: 270  Moves: 330 ]
+You are floating in a what seems an endless void.  A soft silver light barely illuminates the area around you but beyond that all you see is darkness.  Although very difficult, you find that you can move about by using a swimming like motion.  To your amazement you see a small stone structure floating aimlessly about here.
+
+   Dr. Braindead is here with you.
+
+> look
+[ Void                                                Score: 270  Moves: 331 ]
+Dr. Braindead looks at you and nervously says,  "Thank goodness someone has finally come.  What a mess I have created here.  I should have stuck with the enlargement experiments.  I just didn't have enough money to continue to feed those creatures.  We must get out of here.  Please take me out of here."
+
+You are floating in a what seems an endless void.  A soft silver light barely illuminates the area around you but beyond that all you see is darkness.  Although very difficult, you find that you can move about by using a swimming like motion.  To your amazement you see a small stone structure floating aimlessly about here.
+
+   Dr. Braindead is here with you.
+
+> throw stone at structure
+[ Stone Structure                                     Score: 270  Moves: 332 ]
+You heave the stone toward the structure which hits it squarely. The structure suddenly turns and heads directly for you.  You try to move but in an instant is upon you sucking you into through a small opening that closes as soon as you are inside.
+
+You are inside a large stone structure with no obvious exits from it. You have to shade your eyes from the bright silver light that is being reflected from the thousands of mirrors hung on the walls. In the center of the room is a small altar type structure.
+
+   Dr. Braindead is here with you.
+
+> put cross on altar
+[ Chamber of Mist                                     Score: 290  Moves: 333 ]
+As you place the cross on the altar, the room begins to vibrate violently.  From under the altar a small door knob rolls out. You pick it up just as a multitude of silver lights explode from the mirrors.  You reach for the cross, but it is too late.  The room violently erupts, flinging you outward and into darkness.  Suddenly you land with a thud and find yourself back in the chamber.
+
+Strange mist curls about your body in this chamber which seems to have no
+walls, floors, or ceilings, yet you feel that if you should take a step in
+any direction you would be somewhere else.  Strange sounds echo
+throughout the chamber as if a million people were whispering all at once.
+In the middle of the room is a strange triangular object with a hole
+near its apex.  The object is emitting a faint white light.
+   There is a blue disposable lighter here.
+   You see a set of boat oars here.
+   You see a small key here.
+   You see a large gold scepter here.
+   There is a steel and glass archway in the middle of the room.
+   You see a square key here.
+   There is a large steel prybar here.
+   You see a small amulet here.
+
+There is an orb here in the hole of the triangular object. You see a small talisman here. Dr. Braindead is here with you.
+
+> get scepter
+[ Chamber of Mist                                     Score: 290  Moves: 334 ]
+"AH, the archway," Braindead yells, "I shall return to the lab and make preparations to close the gate as soon as you have completed your task."  With that Braindead disappears through the archway.
+
+You pick up the gold scepter.
+
+> n
+[ Corridor                                            Score: 290  Moves: 335 ]
+It is dark. You can't see anything.
+
+> e
+[ Corridor                                            Score: 290  Moves: 336 ]
+It is dark. You can't see anything.
+
+> e
+[ Sloping Corridor                                    Score: 290  Moves: 337 ]
+You are in a corridor that slopes up to the northeast and down to the east.  Through the opening to the northeast you see a faint blue light.
+
+> u
+[ Tunnel                                              Score: 290  Moves: 338 ]
+You are standing in a circular tunnel just barely large enough for you to walk down.  The tunnel is made of a smooth, blue substance that is cold to the touch.  Strands of cotton like material whips about you with lightning speed.  The tunnel continues north from here and to the southwest you see a small hole in the wall.
+
+> n
+[ Tunnel                                              Score: 290  Moves: 339 ]
+You are standing in a circular tunnel just barely large enough for you to walk down.  The tunnel is made of a smooth, blue substance that is cold to the touch.  Strands of cotton like material whips about you with lightning speed.  The tunnel continues north and south from here. To the southwest you see a small hole in the wall.
+
+> sw
+[ Tiny Room                                           Score: 290  Moves: 340 ]
+You have to crawl to make it into this very tiny room.  Looking around you see that it is made out of the same stuff that the tunnel was made of.  Toward the west wall of the room is what look likes a door, its frame made of a dark blue light.  Inside the frame it is pitch back.  A small hole on the northeast wall leads out of the room.
+
+> put knob in door
+[ Tiny Room                                           Score: 290  Moves: 341 ]
+You thrust the door knob in the door.  The frame glows brightly for a moment but then dims.  The door knob is now firmly attached to the black door.
+
+> turn knob
+[ Alcove                                              Score: 290  Moves: 342 ]
+You reach out and turn the knob.  At first nothing happens, and the without warning, a brilliant flash of blue light comes from where the door was.  You are momentarily blinded.  When you regain your eyesight you see that you are in a small alcove of some sort.
+
+You are in a what looks like a small alcove, but there is no obvious exits from it.  The walls emits a faint blue light and upon closer examination you see that the walls are slowly revolving.  At times you see images of people cast on the walls, but they fade out as quick as the appear.  In the middle of the room is a small pedestal.
+
+> put scepter on pedestal
+[ Chamber of Mist                                     Score: 310  Moves: 343 ]
+You place the scepter on the pedestal which slowly begins to rotate. A small panel opens on the pedestal and an umbrella falls out.  You pick up the umbrella and begin to inspect it when suddenly the walls begin to spin at a ferocious speed.  You reach for the pedestal for support as the centrifugal force draws you to the walls, but it is to no avail.  You are drawn to the walls and as they gain speed you find yourself pressed harder and harder into them.  All of a sudden the walls stop and you find yourself back in the chamber.
+
+Strange mist curls about your body in this chamber which seems to have no
+walls, floors, or ceilings, yet you feel that if you should take a step in
+any direction you would be somewhere else.  Strange sounds echo
+throughout the chamber as if a million people were whispering all at once.
+In the middle of the room is a strange triangular object with a hole
+near its apex.  The object is emitting a faint white light.
+   There is a blue disposable lighter here.
+   You see a set of boat oars here.
+   You see a small key here.
+   There is a steel and glass archway in the middle of the room.
+   You see a square key here.
+   There is a large steel prybar here.
+   You see a small amulet here.
+
+There is an orb here in the hole of the triangular object. You see a small talisman here.
+
+> get amulet
+[ Chamber of Mist                                     Score: 310  Moves: 344 ]
+You pick up the small amulet.
+
+> s
+[ Corridor                                            Score: 310  Moves: 345 ]
+It is dark. You can't see anything.
+
+> s
+[ Red Sea                                             Score: 310  Moves: 346 ]
+You are wading in waist deep red water, or what looks like water, although it neither feels or acts like water.  Strangely you do not feel wet, yet the water ripples as you wade through it.  A soft, rolling red light surrounds you and the sea of water looks endless.
+
+> se
+[ Island                                              Score: 310  Moves: 347 ]
+You are standing on a small island in the middle of the sea.  The island is barren except for a large hole in the middle of the island.  All around you you see the the red sea.
+
+> jump
+[ Pit                                                 Score: 310  Moves: 348 ]
+You close your eyes and jump into the hole.  To your surprise you find that a strong updraft slows your fall.  You gently float to the bottom of a pit.
+
+You are standing in a deep pit.  A strong updraft makes standing here hard and you try to grasp a wall for support but the wall is made of some sort of elastic material that gives no support.  To the south there is a opening in the pit wall.
+
+> s
+[ Grotto                                              Score: 310  Moves: 349 ]
+You are walking along a small ledge in a large grotto which runs from the north to the east.  To the east you hear a loud howling sound.
+
+> e
+[ Cave of Wind                                        Score: 310  Moves: 350 ]
+Strong winds makes movement in this small cave very hard.  Howling sounds come at you from every direction and you are not sure if it is the wind or something else.  You see a small opening to the west.
+
+> open umbrella
+[ Cave of Wind                                        Score: 310  Moves: 351 ]
+You have opened the umbrella.
+
+> wait
+[ Sepulcher                                           Score: 310  Moves: 352 ]
+Suddenly the wind catches your umbrella and jerks you off the ground. You clumsily try to close the umbrella as the wind bounces you off the walls here.  Failing to close the umbrella you reach for a hand hold in the wall, but it is too late.  Your head strikes a rock and you are knocked unconscious.
+
+You awake to find yourself in a vault of some sort.  The walls of the vault are honeycombed and reflects a very bright red light.  Various object, which you cannot identify, briefly appear in the honeycombs and then fade out.  Floating in the middle of the room is a metallic stand, slowly revolving.
+
+> put amulet on stand
+[ Chamber of Mist                                     Score: 330  Moves: 353 ]
+As you place the amulet on the table, the walls begin to pulsate. From one of the honeycombs section a golden horn drops out.  You pick up the horn and notice that from the honeycomb section where the horn appeared, a dark opening is there now.  Without reason you slowly enter the opening.  Suddenly the pulsating stops and you find yourself back in the chamber.
+
+Strange mist curls about your body in this chamber which seems to have no
+walls, floors, or ceilings, yet you feel that if you should take a step in
+any direction you would be somewhere else.  Strange sounds echo
+throughout the chamber as if a million people were whispering all at once.
+In the middle of the room is a strange triangular object with a hole
+near its apex.  The object is emitting a faint white light.
+   There is a blue disposable lighter here.
+   You see a set of boat oars here.
+   You see a small key here.
+   There is a steel and glass archway in the middle of the room.
+   You see a square key here.
+   There is a large steel prybar here.
+
+There is an orb here in the hole of the triangular object. You see a small talisman here.
+
+> get talisman
+[ Chamber of Mist                                     Score: 330  Moves: 354 ]
+You pick up the small talisman.
+
+> go through archway
+[ Laboratory                                          Score: 330  Moves: 355 ]
+You walk through the middle of the archway and find yourself back in the lab.
+
+Standing in the laboratory, you a dwarfed by an object that stands in the
+middle of the room.  It looks like a archway made of steel and glass.
+Thousands of wires run from the archway to electronic equipment jammed
+in to the room.  Exits from the room are to the east and west.
+   There is a steel and glass archway in the middle of the room.
+
+> e
+[ Control Room                                        Score: 330  Moves: 356 ]
+You are in small control room.  There is a heavy glass wall with
+a door set in it to the west.  Through the glass you see the laboratory
+with a strange archway in the middle of it.  In the middle
+of this room is a small console facing the window.  A door leads to
+the south.
+   On the console is a red button.
+   On the console you see a large switch.
+   On the console you see a digital readout.
+   On the console you see a slide lever.
+   On the console you see a segmented dial.
+   A control console sits here.
+   On the console you see a strange looking ring over the switch.
+   Dr. Braindead is here with you.
+
+> get ring
+[ Control Room                                        Score: 330  Moves: 357 ]
+"Hurry," Braindead says as he fidgets with the control console.  "We have little time left."
+
+You remove the ring from the switch on the console.
+
+> wear ring
+[ Control Room                                        Score: 330  Moves: 358 ]
+"Hurry," Braindead says as he fidgets with the control console.  "We have little time left."
+
+You put on the ring.
+
+> s
+[ Secret Passage                                      Score: 330  Moves: 359 ]
+"Hurry," Braindead says as he fidgets with the control console.  "We have little time left."
+
+You are in a narrow corridor which runs west from here.  The corridor widens to the north.
+
+> w
+[ Secret Passage                                      Score: 330  Moves: 360 ]
+You are in a narrow corridor which runs east and west.
+
+> s
+[ Office                                              Score: 330  Moves: 361 ]
+You are in a rather large office.  A desk sits in the middle of the room, with a nameplate on that reads, "DR. SAMUEL U. BRAINDEAD".  Several filing cabinets occupy the east part of the room.  The filing cabinets have been opened and files have been flung everywhere about the room.  A bookcase sits along the west wall, with hundreds of books pile haphazardly on it. Hanging on the north wall are several diplomas and plaques testifying to Dr. Braindead's education and achievements.  A door to south leads back out into the basement.
+
+   There is a passage here to the north
+
+> s
+[ Basement                                            Score: 330  Moves: 362 ]
+The bare block walls and concrete floor here in the basement makes you feel a little chilled.  The basement is full of junk machinery and crates, none of which looks worth much.  Doors lead north and east.  To the west you see a stairway.
+
+> w
+[ Stairway                                            Score: 330  Moves: 363 ]
+You're at the bottom of a staircase.  To the north you see what looks like a laundry room and to east you see the basement.
+
+> u
+[ Stairs                                              Score: 330  Moves: 364 ]
+You are standing on the landing of a staircase which leads both up and down.  To the north you see a small foyer.
+
+> u
+[ Stairs                                              Score: 330  Moves: 365 ]
+You are standing on a landing of a stairway which leads up and down. To the north is a hallway.
+
+> n
+[ Hallway                                             Score: 330  Moves: 366 ]
+You are at the west end of a small hallway.  To the north a door leads to another room and to the west a window leads out on a balcony.  A stairway is to the south.
+
+> e
+[ Hallway                                             Score: 330  Moves: 367 ]
+In the middle of the hallway here there is a door leading to the north.
+
+> e
+[ Hallway                                             Score: 330  Moves: 368 ]
+You are at the west end of a narrow hallway.  There are doors leading to the north and east.
+
+> n
+[ Bedroom                                             Score: 330  Moves: 369 ]
+This bedroom is much larger than the other two.  A king size waterbed
+sits off the west wall and a dresser with a large mirror on top of it
+sits along the north wall.  To the east is a bifold door and to the south
+a door leads out into a hallway.
+   There is a black shadow with firey red eyes here!
+
+> wave talisman at shadow
+[ Bedroom                                             Score: 330  Moves: 370 ]
+The black shadow is surrounded by a green light from the talisman.  You hear the shadow scream in agony as it struggles to break free but the light from the talisman is holding him secure.
+
+> remove ring
+[ Bedroom                                             Score: 330  Moves: 371 ]
+You take off the ring.
+
+> get ring
+[ Bedroom                                             Score: 330  Moves: 372 ]
+You pick up the strange ring.
+
+> s
+[ Hallway                                             Score: 330  Moves: 373 ]
+You are at the west end of a narrow hallway.  There are doors leading to
+the north and east.
+   There is a black shadow with firey red eyes here!
+
+> w
+[ Hallway                                             Score: 330  Moves: 374 ]
+In the middle of the hallway here there is a door leading to the north.
+   There is a black shadow with firey red eyes here!
+
+> w
+[ Hallway                                             Score: 330  Moves: 375 ]
+You are at the west end of a small hallway.  To the north a door leads
+to another room and to the west a window leads out on a balcony.  A
+stairway is to the south.
+   There is a black shadow with firey red eyes here!
+
+> s
+[ Stairs                                              Score: 330  Moves: 376 ]
+You are standing on a landing of a stairway which leads up and down.
+To the north is a hallway.
+   There is a black shadow with firey red eyes here!
+
+> d
+[ Stairs                                              Score: 330  Moves: 377 ]
+You are standing on the landing of a staircase which leads both up
+and down.  To the north you see a small foyer.
+   There is a black shadow with firey red eyes here!
+
+> d
+[ Stairway                                            Score: 330  Moves: 378 ]
+You're at the bottom of a staircase.  To the north you see what looks like
+a laundry room and to east you see the basement.
+   There is a black shadow with firey red eyes here!
+
+> e
+[ Basement                                            Score: 330  Moves: 379 ]
+The bare block walls and concrete floor here in the basement makes you feel a little chilled.  The basement is full of junk machinery and crates, none of which looks worth much.  Doors lead north and east.  To the west you see a stairway.
+
+   There is a black shadow with firey red eyes here!
+
+> n
+[ Office                                              Score: 330  Moves: 380 ]
+You are in a rather large office.  A desk sits in the middle of the room, with a nameplate on that reads, "DR. SAMUEL U. BRAINDEAD".  Several filing cabinets occupy the east part of the room.  The filing cabinets have been opened and files have been flung everywhere about the room.  A bookcase sits along the west wall, with hundreds of books pile haphazardly on it. Hanging on the north wall are several diplomas and plaques testifying to Dr. Braindead's education and achievements.  A door to south leads back out into the basement.
+
+There is a black shadow with firey red eyes here! There is a passage here to the north
+
+> n
+[ Secret Passage                                      Score: 330  Moves: 381 ]
+You are in a narrow corridor which runs east and west.
+   There is a black shadow with firey red eyes here!
+
+> e
+[ Secret Passage                                      Score: 330  Moves: 382 ]
+You are in a narrow corridor which runs west from here.  The corridor
+widens to the north.
+   There is a black shadow with firey red eyes here!
+
+> n
+[ Control Room                                        Score: 330  Moves: 383 ]
+You are in small control room.  There is a heavy glass wall with
+a door set in it to the west.  Through the glass you see the laboratory
+with a strange archway in the middle of it.  In the middle
+of this room is a small console facing the window.  A door leads to
+the south.
+   On the console is a red button.
+   On the console you see a large switch.
+   On the console you see a digital readout.
+   On the console you see a slide lever.
+   On the console you see a segmented dial.
+   A control console sits here.
+   There is a black shadow with firey red eyes here!
+   Dr. Braindead is here with you.
+
+> w
+[ Laboratory                                          Score: 330  Moves: 384 ]
+"Hurry," Braindead says as he fidgets with the control console.  "We have little time left."
+
+Standing in the laboratory, you a dwarfed by an object that stands in the
+middle of the room.  It looks like a archway made of steel and glass.
+Thousands of wires run from the archway to electronic equipment jammed
+in to the room.  Exits from the room are to the east and west.
+   There is a steel and glass archway in the middle of the room.
+   There is a black shadow with firey red eyes here!
+
+> go through archway
+[ Chamber of Mist                                     Score: 330  Moves: 385 ]
+You hesitantly walk through the middle of the archway.  For a second you feel your body hair stand on end and then you find yourself on the other side of the archway.
+
+Strange mist curls about your body in this chamber which seems to have no
+walls, floors, or ceilings, yet you feel that if you should take a step in
+any direction you would be somewhere else.  Strange sounds echo
+throughout the chamber as if a million people were whispering all at once.
+In the middle of the room is a strange triangular object with a hole
+near its apex.  The object is emitting a faint white light.
+   There is a blue disposable lighter here.
+   You see a set of boat oars here.
+   You see a small key here.
+   There is a steel and glass archway in the middle of the room.
+   You see a square key here.
+   There is a large steel prybar here.
+
+There is an orb here in the hole of the triangular object. There is a black shadow with firey red eyes here!
+
+> drop ring
+[ Chamber of Mist                                     Score: 330  Moves: 386 ]
+You drop the ring.
+
+> s
+[ Corridor                                            Score: 330  Moves: 387 ]
+It is dark. You can't see anything.
+
+> w
+[ Corridor                                            Score: 330  Moves: 388 ]
+It is dark. You can't see anything.
+
+> sw
+[ Valley                                              Score: 330  Moves: 389 ]
+You are wandering around in a valley which leads west through very
+tall mountains.  Green clouds rush over the mountains and down into
+the valley and then back up the other side and back over the mountains.
+A fragrance of pine oil fills the air around you.  A small passage
+to the northeast leads through the mountains.
+   There is a black shadow with firey red eyes here!
+
+> w
+[ Valley                                              Score: 330  Moves: 390 ]
+You are wandering around in a valley which leads east through very
+tall mountains.  Green clouds rush over the mountains and down into
+the valley and then back up the other side and back over the mountains.
+A fragrance of pine oil fills the air around you.  A small passage
+to the south leads through the mountains.
+   There is a black shadow with firey red eyes here!
+
+> s
+[ Dais                                                Score: 330  Moves: 391 ]
+You find yourself standing on a dias that seems to be floating in space.
+Green clouds slowly rise from below and drift about you.  To the north
+is a small dark hole floating just behind the dias.  The dias continues
+to the south.
+   There is a black shadow with firey red eyes here!
+
+> s
+[ Dias                                                Score: 330  Moves: 392 ]
+You find yourself standing on a dias that seems to be floating in space.
+Green clouds slowly rise from below and drift about you.  To the north
+and to the south the dais continues.
+   There is a black shadow with firey red eyes here!
+
+> s
+[ Dais                                                Score: 330  Moves: 393 ]
+You find yourself standing on a dias that seems to be floating in space.
+Green clouds slowly rise from below and drift about you.  To the north
+the dais continues.  To the east a black hole floats just off the dais.
+   There is a black shadow with firey red eyes here!
+
+> e
+[ Metallic Room                                       Score: 330  Moves: 394 ]
+You are in a green metallic room with exits to the east and west.
+   There is a black shadow with firey red eyes here!
+
+> e
+[ Pulsating Room                                      Score: 330  Moves: 395 ]
+You are in a green metallic room that seems to be pulsating as if it
+was breathing.  An exit is to the west.
+   There is a black shadow with firey red eyes here!
+
+> blow horn
+[ Shrine                                              Score: 330  Moves: 396 ]
+You blow on the horn but hear no notes from it.  You try again and still no notes emerge from it.  You about to try to again when you notice that the walls are beginning to vibrate stronger. You blow the horn again and suddenly the walls seem to turn inside out.  As you look around you see that you are in shrine of some sort.
+
+You're standing in a large structure, its walls glowing a bright green.
+Floating around the room, close to the walls, are several busts, the
+likeness you have never seen before.  In the middle of the room is a
+statue of a woman with her arms outstretched towards.  You notice
+wherever you walk in the room the statue turns to face you.
+   There is a black shadow with firey red eyes here!
+
+> give talisman to statue
+[ Chamber of Mist                                     Score: 380  Moves: 397 ]
+You hand the talisman to the statue, who takes it and smiles at you. The smile quickly fades as the statue turns and faces the shadow. It waves the talisman at the shadow and brilliant green light shoots from it and surrounds the shadow.  "Hurry," she says, "I cannot not hold him long.  You have done well so far but your work is not done." The statue raises her left hand and flicks a finger at you.  You suddenly find yourself back in the chamber.
+
+Strange mist curls about your body in this chamber which seems to have no
+walls, floors, or ceilings, yet you feel that if you should take a step in
+any direction you would be somewhere else.  Strange sounds echo
+throughout the chamber as if a million people were whispering all at once.
+In the middle of the room is a strange triangular object with a hole
+near its apex.  The object is emitting a faint white light.
+   There is a blue disposable lighter here.
+   You see a strange looking ring here.
+   You see a set of boat oars here.
+   You see a small key here.
+   There is a steel and glass archway in the middle of the room.
+   You see a square key here.
+   There is a large steel prybar here.
+
+   There is an orb here in the hole of the triangular object.
+
+> get ring
+[ Chamber of Mist                                     Score: 380  Moves: 398 ]
+You pick up the strange ring.
+
+> n
+[ Corridor                                            Score: 380  Moves: 399 ]
+It is dark. You can't see anything.
+
+> n
+[ Passage                                             Score: 380  Moves: 400 ]
+You are in a more solid passage way made of a violet stone material that is emitting a soft light.  The passage runs north and south.
+
+> n
+[ Passage                                             Score: 380  Moves: 401 ]
+You are in a more solid passage way made of a violet stone material that is emitting a soft light.  The passage runs northeast and south.  Through the opening in the northeast wall you see a soft orange light.
+
+> ne
+[ Misty Cavern                                        Score: 380  Moves: 402 ]
+You are standing in a enormous cavern.  A thick, orange colored mist fills the cavern obscuring your vision.  You have a queasy feeling that someone, or something is here with you.
+
+> n
+[ Misty Cavern                                        Score: 380  Moves: 403 ]
+You are standing in a enormous cavern.  A thick, orange colored mist fills the cavern obscuring your vision.  You have a queasy feeling that someone, or something is here with you.  From out of nowhere a hand with no arm appears.  The hand floats around you head, its fingers motioning for something.
+
+> put ring on finger
+[ Chamber of Mist                                     Score: 400  Moves: 404 ]
+You slip the ring on the finger of the hand.  The hand slowly closes and the reopens to reveal a small orange circle of light.  The circle lifts off the hand and grows larger until it is about your size. The circle drifts over you, lifting you up.  In an instant the circle disappears and you find yourself back in the chamber.
+
+Strange mist curls about your body in this chamber which seems to have no
+walls, floors, or ceilings, yet you feel that if you should take a step in
+any direction you would be somewhere else.  Strange sounds echo
+throughout the chamber as if a million people were whispering all at once.
+In the middle of the room is a strange triangular object with a hole
+near its apex.  The object is emitting a faint white light.
+   There is a blue disposable lighter here.
+   You see a set of boat oars here.
+   You see a small key here.
+   There is a steel and glass archway in the middle of the room.
+   You see a square key here.
+   There is a large steel prybar here.
+
+   There is an orb here in the hole of the triangular object.
+
+> go through archway
+[ Laboratory                                          Score: 400  Moves: 405 ]
+You walk through the middle of the archway and find yourself back in the lab.
+
+Standing in the laboratory, you a dwarfed by an object that stands in the
+middle of the room.  It looks like a archway made of steel and glass.
+Thousands of wires run from the archway to electronic equipment jammed
+in to the room.  Exits from the room are to the east and west.
+   There is a steel and glass archway in the middle of the room.
+
+> wait
+[ Laboratory                                          Score: 500  Moves: 405 ]
+You are back in the lab, sweaty and dirty from your work.  Seeing Dr. Braindead at the control console you motion for him to shut off the archway.  He quickly punches a button and the archway shuts down. A voice from within your head says, "You have succeeded in saving my world and your world.  You shall always be a hero here but I doubt whether your world will ever know what you did.  I shall now transport you back to your home."  In an instant you find yourself back in your bedroom.  A smile crosses your face, a testament to what you have done.
+
+***** You have won! *****
+
+Your score is 500 (out of 500 possible). You have visited 126 locations (out of 198 in the game)
+
+Would you like to restart, restore, undo, or quit? 
 <end of input>

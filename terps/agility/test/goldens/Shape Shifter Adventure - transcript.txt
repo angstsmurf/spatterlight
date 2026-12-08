@@ -322,7 +322,7 @@ The sun glares off the water creating little
 circles of light on the water.
    You see a red sports car
 
-What Is Your Move, Shifter? get car in car
+What Is Your Move, Shifter? get in car
 [ ROAD                                                  Score: 85  Moves: 39 ]
 You hop in the car and start it up.  The engine is purring like a kitty cat.  You take off down the road.
 
@@ -1074,7 +1074,7 @@ What Is Your Move, Shifter? open bay door
 [ FIRE TRUCK BAY                                      Score: 215  Moves: 136 ]
 The bay door is now open.
 
-What Is Your Move, Shifter? get truck in truck
+What Is Your Move, Shifter? get in truck
 [ CAB OF FIRE ENGINE                                  Score: 215  Moves: 137 ]
 You hop in your trusty fire engine.
 

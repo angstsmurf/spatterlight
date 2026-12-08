@@ -152,7 +152,7 @@ n
 e
 n
 e
-yes
+y
 enter
 exit
 n
@@ -462,7 +462,7 @@ n
 e
 n
 e
-yes
+y
 enter
 exit
 n
