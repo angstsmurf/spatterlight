@@ -305,7 +305,7 @@ gagt_cp_to_iso (const unsigned char *from_string, unsigned char *to_string)
 void
 gagt_cp_to_uni (const unsigned char *from_string, glui32 *to_string)
 {
-  int length = strlen(from_string);
+  int length = strlen((const char *)from_string);
   int i;
   for (i = 0; i < length; i++) {
     to_string[i] = from_string[i] & 0xff;

@@ -1399,7 +1399,7 @@ gagt_display_special (const gagt_specialref_t special, glui32 current_style)
   assert (special->replace);
   length = strlen (special->replace);
   string = gagt_malloc((length + 1) * sizeof(glui32));
-  gagt_cp_to_uni(special->replace, string);
+  gagt_cp_to_uni((const unsigned char *)special->replace, string);
 
   set_style = current_style;
 

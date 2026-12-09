@@ -257,8 +257,10 @@ agt_puts (const char *cp_string)
 
       /* Add the string to any script file. */
       if (script_on) {
-        gagt_cp_to_iso(cp_string, (char *)cp_string);
-        textputs (scriptfile, cp_string);
+        unsigned char *script_string = gagt_malloc (length + 1);
+        gagt_cp_to_iso ((const unsigned char *)cp_string, script_string);
+        textputs (scriptfile, (const char *)script_string);
+        free (script_string);
       }
 
       free (iso_string);

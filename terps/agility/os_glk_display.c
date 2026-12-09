@@ -544,7 +544,7 @@ gagt_styled_string (glui32 style, const char *message)
   if (length == 0)
     return;
   glui32 *unibuffer = gagt_malloc((length + 1) * sizeof(glui32));
-  gagt_cp_to_uni(message, unibuffer);
+  gagt_cp_to_uni((const unsigned char *)message, unibuffer);
   glk_set_style (style);
   glk_put_string_uni (unibuffer);
   glk_set_style (style_Normal);
