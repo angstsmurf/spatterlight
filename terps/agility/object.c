@@ -184,17 +184,17 @@ static void set_next(int p, int newval)
   else {writeln("INT ERR: Invalid object in chain.");return;}
 }
 
-void add_object(int loc,int item)
+void add_object(int where,int item)
 {
   int p, q;
 
   set_next(item,0);
 
-  if (loc==0) return;
-  p=it_contents(loc);
+  if (where==0) return;
+  p=it_contents(where);
  
   if (p==0 || p>item) {   
-    set_contents(loc,item);
+    set_contents(where,item);
     set_next(item,p);
   } else {  /* Figure out where to put the item */
     do {
@@ -564,27 +564,27 @@ rbool visible(int item)
     return player_has(item);
 }
 
-rbool genvisible(parse_rec *dobj)
+rbool genvisible(parse_rec *dob)
 {
   int i;
 
-  if (dobj->obj>0) return visible(dobj->obj);
+  if (dob->obj>0) return visible(dob->obj);
   
-  if (dobj->info==D_INTERN) {
-    if (dobj->obj!=-ext_code[wdoor]) return 1;
+  if (dob->info==D_INTERN) {
+    if (dob->obj!=-ext_code[wdoor]) return 1;
     return islit(); /* If item is a is a door */
   }
-  if (dobj->info==D_GLOBAL || dobj->info==D_NUM) return 1;
-  if (dobj->info==D_FLAG) {
+  if (dob->info==D_GLOBAL || dob->info==D_NUM) return 1;
+  if (dob->info==D_FLAG) {
     for(i=0;i<MAX_FLAG_NOUN;i++)  /* Flag nouns */
-      if (flag_noun[i]!=0 && dobj->obj==-flag_noun[i]
+      if (flag_noun[i]!=0 && dob->obj==-flag_noun[i]
 	  && (room[loc].flag_noun_bits & (1L<<i))!=0)
 	 return 1;
     return 0;
   }
-  if (dobj->info==D_PIX) {
+  if (dob->info==D_PIX) {
     for(i=0;i<MAX_PIX;i++)  /* PIX names */
-      if (pix_name[i]!=0 && dobj->obj==-pix_name[i] && 
+      if (pix_name[i]!=0 && dob->obj==-pix_name[i] && 
 	  (room[loc].PIX_bits & (1L<<i))!=0)
 	return 1;
     return 0;
@@ -828,10 +828,10 @@ void goto_room(int newroom)
 }
 
 
-static void rundesc(int i, descr_ptr dp[],const char *shortdesc, int msgid)
+static void rundesc(int i, descr_ptr dptr[],const char *shortdesc, int msgid)
 {
-  if (dp[i].size>0) 
-    print_descr(dp[i],1);
+  if (dptr[i].size>0) 
+    print_descr(dptr[i],1);
   else if (!invischeck(shortdesc)) 
     raw_lineout(shortdesc,1,MSG_DESC,NULL);
   else sysmsg(msgid,"$You$ see nothing unexpected.");
@@ -850,16 +850,16 @@ static void rundesc(int i, descr_ptr dp[],const char *shortdesc, int msgid)
 #define CLASSIC_LISTS agt_is_classic_runtime()
 
 
-void it_describe(int dobj)
+void it_describe(int dob)
 {
-  if (troom(dobj)) 
-    print_descr(room_ptr[dobj-first_room],1);
-  else if (tnoun(dobj))
-    rundesc(dobj-first_noun,noun_ptr,noun[dobj-first_noun].shortdesc,194);
-  else if (tcreat(dobj))
-    rundesc(dobj-first_creat,creat_ptr,
-	   creature[dobj-first_creat].shortdesc,195);
-  else if (dobj==-ext_code[wdoor])  /* i.e. DOOR */
+  if (troom(dob)) 
+    print_descr(room_ptr[dob-first_room],1);
+  else if (tnoun(dob))
+    rundesc(dob-first_noun,noun_ptr,noun[dob-first_noun].shortdesc,194);
+  else if (tcreat(dob))
+    rundesc(dob-first_creat,creat_ptr,
+	   creature[dob-first_creat].shortdesc,195);
+  else if (dob==-ext_code[wdoor])  /* i.e. DOOR */
     {
       if (room[loc].locked_door) 
 	sysmsg(21,"$You$ see a locked door.");
@@ -870,33 +870,33 @@ void it_describe(int dobj)
      (it_open). The Atari ST runtime shows nothing in Dragonslayer's marble
      stone, which is neither open nor closable; listing such contents gave
      away the wallet in pp20 before the game's own "you find" text. */
-  if (tnoun(dobj) && 
-      noun[dobj-first_noun].open && 
-      !it_appears_empty(dobj)) {
+  if (tnoun(dob) && 
+      noun[dob-first_noun].open && 
+      !it_appears_empty(dob)) {
     /* A noun with no description of its own was described by its short
        one, which ends no line. */
     if (curr_x>0) writeln("");
     if (CLASSIC_LISTS)
-      print_contents(dobj,2);
+      print_contents(dob,2);
     else {
       sysmsg(228,"Which contains:");
-      print_contents(dobj,1);
+      print_contents(dob,1);
     }
   }
 }
 
 
 
-static char *build_position(word prep,word name)
+static char *build_position(word prp,word name)
 /* Return the malloc'd string '$prep$ the $name$' */
 {
   int leng;
   char *s;
 
-  leng=strlen(dict[prep])+strlen(dict[name])+6; /* includes final '\0' */
+  leng=strlen(dict[prp])+strlen(dict[name])+6; /* includes final '\0' */
   s=rmalloc(leng*sizeof(char));
   
-  strncpy(s,dict[prep],leng);
+  strncpy(s,dict[prp],leng);
   strncat(s," the ",leng-strlen(s)-1);
   strncat(s,dict[name],leng-strlen(s)-1);
   assert(strlen(s)+1==leng);

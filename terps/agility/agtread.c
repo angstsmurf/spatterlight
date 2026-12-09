@@ -813,13 +813,13 @@ static int check_endcmd(void)
   return maxtok;
 }
 
-static int compute_endcode(int ver)
+static int compute_endcode(int v)
 /* Computes the correct endcode for a given gamefile version  */
 {
   int i;
 
-  for(i=0;FIX_LIST[ver][i].tnew!=-1;i++);
-  return (FIX_LIST[ver][i].told-3);  /* -3 to get to EndCmd */
+  for(i=0;FIX_LIST[v][i].tnew!=-1;i++);
+  return (FIX_LIST[v][i].told-3);  /* -3 to get to EndCmd */
 }
 
 

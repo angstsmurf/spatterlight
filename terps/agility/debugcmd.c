@@ -229,6 +229,7 @@ static void edit_str(void)
       j=strlen(tmpstr)-1;
       if (j>0 && tmpstr[j]=='\n') tmpstr[j]=0;
       strncpy(userstr[i-1],tmpstr,80);
+      userstr[i-1][80]=0;
     } else writeln("Invalid string number");
   }
 }

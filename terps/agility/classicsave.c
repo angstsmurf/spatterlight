@@ -69,12 +69,12 @@ typedef struct {
 static void out(writer *w, const char *fmt, ...)
 {
   char line[300];
-  va_list ap;
+  va_list args;
   int n;
 
-  va_start(ap, fmt);
-  n = vsnprintf(line, sizeof line - 2, fmt, ap);
-  va_end(ap);
+  va_start(args, fmt);
+  n = vsnprintf(line, sizeof line - 2, fmt, args);
+  va_end(args);
   if (n < 0) n = 0;
   if (n > (int)sizeof line - 3) n = sizeof line - 3;
   line[n++] = '\r';

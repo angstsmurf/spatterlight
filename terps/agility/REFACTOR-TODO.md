@@ -18,7 +18,7 @@ Order of the sections is the suggested order of work.
 and so is the menu mode fix that came out of 4.4. Line numbers in those
 sections are from the audit and are now out of date. Sections 8-12 are a
 second audit, at f40b7788e (2026-12-09), with that commit's line numbers;
-sections 8 to 11 are done.
+sections 8 to 12 are done.
 Fixes made along the way:
 - Querido (the Dutch AGT 1.2 runtime) has 170-byte room records with no noun
   count and no points; `light` follows `locked_door`. We read the English
@@ -753,24 +753,43 @@ prototype now matches.
 
 ## 12. Engine style and smaller items **[upstream]**
 
-- [ ] **Locals and parameters shadow the parser globals** 74 times
+- [x] **Locals and parameters shadow the parser globals** 74 times
   (`-Wshadow`): `dobj` 17, `prep` 11, `iobj` 9, `actor` 4, `vb` 3, mostly
   in `runverb.c` (30) and `metacommand.c`/`parser.c` (9 each). Every
   refactor of `runverb.c` has had to check which `dobj` it was reading.
   Rename the parameters (`d`, `i`, `who`, ...) one file at a time; no
   behaviour change, but it makes the next verb-handler change safer.
   Three locals shadow locals (`agil.c:146`, `agxfile.c:969`, `1107`).
-- [ ] **`wordcode_match` (`exec.c:290-430`, 140 lines)** is a chain of
+  *Done:* 73 renamed by a script, with the scope found by matching braces:
+  `dobj`/`iobj`/`actor` became `dob`/`iob`/`who`, and `prep` `prp`,
+  `vb` `v`, `op` `opc`, `ip` `ipc`, `dp` `dptr`, `loc` `where`. Member
+  accesses (`->actor`) were left alone. The redundant inner `char *s` in
+  `print_title` went; the two inner `i`s in `agxfile.c` became `c` and
+  `k`. All twelve objects (`-O1 -g0 -DNDEBUG`) are byte-identical to
+  before, so no macro picked up a different variable. `-Wshadow` is clean.
+- [x] **`wordcode_match` (`exec.c:290-430`, 140 lines)** is a chain of
   `match_str` tests; the `$N_PRO$`/`$O_PRO$`/`$NAME_PRO$`, `_INDIR$`,
   `_IS$`, `_WAS$` and `THE_` families each repeat one rule for dobj, iobj
   and actor. A table of `{name, object selector, rule}` would replace
   about 60 lines. The `$OPEN`/`$ON`/`$LOCKED` arms use `strncpy` where the
   others use `rstrncpy`, so the result is not guaranteed terminated.
-- [ ] **Unbounded or unterminated copies left after 294e577e2:**
+  *Done:* the `_PRO$`, `_INDIR$`, `_IS$`, `_WAS$` and `THE_` families
+  are one `wordcode_obj[]` table, tried in the same order. `$OPEN`, `$ON`,
+  `$LOCKED` and `youme()` use `rstrncpy`.
+- [x] **Unbounded or unterminated copies left after 294e577e2:**
   `sprintf` at `exec.c:58`, `62`, `221`, `util.c:1370`, `klausend.c:158`
   (ours); `strcpy` at `agtread.c` and `os_glk_commands.c`; 21 `strncpy`
   calls, of which `exec.c` (10) and `gamedata.c` (4) should be checked for
   termination.
-- [ ] `token.c:529`, `533`, `639`: `if (...) call();break;` on one line
+  *Done:* `time_out()` takes a size and the `exec.c` `sprintf`s are
+  `snprintf`. `using_num()` in `klausend.c` is bounded by the real end of
+  the buffer rather than a 40-byte margin. The `util.c` one was gone already.
+  Terminators were added where the source can fill the field: user
+  strings (`token.c`, `debugcmd.c`), `verblist`, `add_dict`'s `s[50]`, and
+  `parser.c`'s input backup, which copied 24 bytes of a 25-byte word and
+  so lost the NUL of a 24-letter word. The rest are fine: literals shorter
+  than the buffer, exact-length allocations, or an explicit terminator.
+- [x] `token.c:529`, `533`, `639`: `if (...) call();break;` on one line
   reads as if `break` were conditional (`-Wmisleading-indentation`). Put
   the `break` on its own line; no change in behaviour.
+  *Done.*

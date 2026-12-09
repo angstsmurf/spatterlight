@@ -16,23 +16,23 @@
 
 void dbgprintf(const char *fmt,...)
 {
-  va_list vp;
+  va_list args;
   char buff[300];
   
-  va_start(vp,fmt);
-  vsnprintf(buff,sizeof(buff),fmt,vp);
-  va_end(vp);
+  va_start(args,fmt);
+  vsnprintf(buff,sizeof(buff),fmt,args);
+  va_end(args);
 
   debugout(buff);
 }
 
 
-static void print_msg(descr_ptr dp)
+static void print_msg(descr_ptr dptr)
 {
   int j;
   descr_line *txt;
 
-  txt=read_descr(dp.start,dp.size);
+  txt=read_descr(dptr.start,dptr.size);
   if (txt!=NULL) {
     for(j=0;txt[j]!=NULL;j++)
       {
@@ -208,34 +208,34 @@ int argout(int dtype, int dval, int optype)
 }
 
 
-void debug_newline(integer op, rbool first_nl)
+void debug_newline(integer opc, rbool first_nl)
 {
   rbool early_nl;
 
   if (!dbg_nomsg) return;
-  early_nl=(op==ACT_PrintVariableMessage||op==ACT_ChangeDescr||op==ACT_PrintMessage||op==ACT_Quote
-	    ||(op>=ACT_PrintMessageNoNL&&op<=ACT_ErrStdMessage));
+  early_nl=(opc==ACT_PrintVariableMessage||opc==ACT_ChangeDescr||opc==ACT_PrintMessage||opc==ACT_Quote
+	    ||(opc>=ACT_PrintMessageNoNL&&opc<=ACT_ErrStdMessage));
   if (early_nl==first_nl)
     debugout("\n");
 }
 
 
-void debug_cmd_out(int ip,integer op,int arg1,int arg2, int optype)
+void debug_cmd_out(int ipc,integer opc,int arg1,int arg2, int optype)
 {
   int j;
   const opdef *opdata;
   rbool save_dbg_nomsg;
 
-  dbgprintf("  %2d:",ip);
+  dbgprintf("  %2d:",ipc);
   save_dbg_nomsg=0; /* Just to silence compiler warnings. */
 
-  opdata=get_opdef(op);
+  opdata=get_opdef(opc);
   if (opdata==&illegal_def)
-    dbgprintf("ILLEGAL %d\n",op);
+    dbgprintf("ILLEGAL %d\n",opc);
   else {
-    if (op>=END_ACT) dbgprintf("!"); /* "Terminal" Actions */
-    else if (op<=MAX_COND) dbgprintf("?"); /* Condition */
-    if (op==ACT_RandomMessage) { /* RandomMessage needs special handling */
+    if (opc>=END_ACT) dbgprintf("!"); /* "Terminal" Actions */
+    else if (opc<=MAX_COND) dbgprintf("?"); /* Condition */
+    if (opc==ACT_RandomMessage) { /* RandomMessage needs special handling */
       save_dbg_nomsg=dbg_nomsg;
       dbg_nomsg=1;
     }
@@ -246,10 +246,10 @@ void debug_cmd_out(int ip,integer op,int arg1,int arg2, int optype)
 	     optype>>2);
       optype<<=2;
     }
-    if (op==ACT_RandomMessage) 
+    if (opc==ACT_RandomMessage) 
       dbg_nomsg=save_dbg_nomsg;
   }
-  debug_newline(op,1);
+  debug_newline(opc,1);
 }
 
 

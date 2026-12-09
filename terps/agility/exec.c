@@ -47,7 +47,7 @@ static void set_compass_rose(void)
     if (troom(room[loc].path[i])) compass_rose|=bit;
 }
 
-static void time_out(char *s)
+static void time_out(char *s, size_t size)
 {
   int hr,min;
   
@@ -55,11 +55,11 @@ static void time_out(char *s)
   min=curr_time%100;
 
   if (milltime_mode)
-    sprintf(s,"%02d:%02d",hr,min);
+    snprintf(s,size,"%02d:%02d",hr,min);
   else {
     if (hr>12) hr=hr-12;
     if (hr==0) hr=12;
-    sprintf(s,"%2d:%02d %s",hr,min,(curr_time>=1200)?"pm":"am");
+    snprintf(s,size,"%2d:%02d %s",hr,min,(curr_time>=1200)?"pm":"am");
   }
 }
 
@@ -76,7 +76,7 @@ void set_statline(void)
 
   rstrncpy(l_stat,room[loc].name,81);
 
-  time_out(timestr);
+  time_out(timestr,sizeof(timestr));
 
   switch(statusmode) {
      case 0:snprintf(r_stat,sizeof(r_stat),"Score: %ld  Moves: %d",tscore,turncnt);break;
@@ -218,7 +218,7 @@ static void num_name_func(parse_rec *obj_rec,char *fill_buff, word prev_adj)
     w=it_name(obj_rec->obj);
 
   if (w==0) {
-    if (obj_rec->info==D_NUM) sprintf(fill_buff,"%ld",(long)obj_rec->num);
+    if (obj_rec->info==D_NUM) snprintf(fill_buff,FILL_SIZE,"%ld",(long)obj_rec->num);
     else strncpy(fill_buff,"",FILL_SIZE);
 #if 0
     strncpy(fill_buff,"that",FILL_SIZE); /* We can try and hope */
@@ -261,8 +261,27 @@ static word get_adj( parse_rec *obj_rec, char *buff)
 #define d2buff(i) {rstrncpy(fill_buff,dict[i],FILL_SIZE);return 1;}
 #define num_name(obj_rec,jsa)  {num_name_func(obj_rec,fill_buff,jsa);return 1;}
 /* jsa= Just seen adj */
-#define youme(mestr,youstr) {strncpy(fill_buff,irun_mode?mestr:youstr,FILL_SIZE);\
+#define youme(mestr,youstr) {rstrncpy(fill_buff,irun_mode?mestr:youstr,FILL_SIZE);\
 			       return 1;}
+
+/* The $word$s that say something about the noun (N), the object (O) or
+   the actor (NAME), in the order wordcode_match() tries them. */
+typedef enum { W_DOBJ, W_IOBJ, W_ACTOR } wordcode_who;
+typedef enum { W_PRO, W_INDIR, W_IS, W_WAS, W_THE } wordcode_rule;
+static const struct {
+  const char *name;
+  wordcode_who who;
+  wordcode_rule rule;
+} wordcode_obj[]={
+  {"N_PRO$",W_DOBJ,W_PRO}, {"O_PRO$",W_IOBJ,W_PRO}, {"NAME_PRO$",W_ACTOR,W_PRO},
+  {"N_INDIR$",W_DOBJ,W_INDIR}, {"O_INDIR$",W_IOBJ,W_INDIR},
+  {"NAME_INDIR$",W_ACTOR,W_INDIR},
+  {"N_IS$",W_DOBJ,W_IS}, {"O_IS$",W_IOBJ,W_IS}, {"NAME_IS$",W_ACTOR,W_IS},
+  {"N_WAS$",W_DOBJ,W_WAS}, {"O_WAS$",W_IOBJ,W_WAS}, 
+  {"NAME_WAS$",W_ACTOR,W_WAS},
+  {"THE_N$",W_DOBJ,W_THE}, {"THE_O$",W_IOBJ,W_THE}, {"THE_NAME$",W_ACTOR,W_THE},
+  {NULL,W_DOBJ,W_PRO}
+};
 
 word just_seen_adj;  /* This determines if we just saw $adjective$; if so,
 		      this is set to it, otherwise it is zero. See 
@@ -288,7 +307,7 @@ static int wordcode_match(const char **pvarname,char *fill_buff,
 /*  Support for FLAG, ON, OPEN, and LOCKED added by Mitch Mlinar */
 /* Return 0 if no match, 1 if there is  */
 {
-  int hold_val, hold_id;
+  int hold_val, hold_id, i, obj;
 
   fill_buff[0]=0; /* By default, return "\0" string */
   if (match_str(pvarname,"STR")) { /* String variable */
@@ -324,17 +343,17 @@ static int wordcode_match(const char **pvarname,char *fill_buff,
       return 1;
   } else if (match_str(pvarname,"OPEN")) {
     hold_val = extract_number(pvarname,maxnoun,'$');
-    strncpy(fill_buff,it_open(hold_val)? "open" : "closed",FILL_SIZE);
+    rstrncpy(fill_buff,it_open(hold_val)? "open" : "closed",FILL_SIZE);
     return 1;
   } 
   else if (match_str(pvarname,"ON")) {
     hold_val = extract_number(pvarname,maxnoun,'$');
-    strncpy(fill_buff,it_on(hold_val)? "on" : "off",FILL_SIZE);
+    rstrncpy(fill_buff,it_on(hold_val)? "on" : "off",FILL_SIZE);
     return 1;
   }
   else if (match_str(pvarname,"LOCKED")) {
     hold_val = extract_number(pvarname,maxnoun,'$');
-    strncpy(fill_buff,it_locked(hold_val,0) ? "locked" : "unlocked",FILL_SIZE);
+    rstrncpy(fill_buff,it_locked(hold_val,0) ? "locked" : "unlocked",FILL_SIZE);
     return 1;
   }
 
@@ -365,55 +384,24 @@ static int wordcode_match(const char **pvarname,char *fill_buff,
     if (match_str(pvarname,"PREP$")
 	|| match_str(pvarname,"PREPOSITION$")) /* AGT 1.7 describe.pa4 */
       d2buff(prep);
-    if (match_str(pvarname,"N_PRO$"))
-      d2buff(it_pronoun(dobj,0));
-    if (match_str(pvarname,"O_PRO$"))
-      d2buff(it_pronoun(iobj,0));
-    if (match_str(pvarname,"NAME_PRO$"))
-      d2buff(it_pronoun(actor,0));
-    if (match_str(pvarname,"N_INDIR$"))
-      d2buff(it_pronoun(dobj,1));
-    if (match_str(pvarname,"O_INDIR$"))
-      d2buff(it_pronoun(iobj,1));
-    if (match_str(pvarname,"NAME_INDIR$"))
-      d2buff(it_pronoun(actor,1));
-    if (match_str(pvarname,"N_IS$")) {
-      if (!it_plur(dobj)) d2buff(ext_code[wis])
-      else d2buff(ext_code[ware]);
+    for(i=0;wordcode_obj[i].name!=NULL;i++) {
+      if (!match_str(pvarname,wordcode_obj[i].name)) continue;
+      obj=(wordcode_obj[i].who==W_DOBJ) ? dobj
+	: (wordcode_obj[i].who==W_IOBJ) ? iobj : actor;
+      switch(wordcode_obj[i].rule) {
+      case W_PRO: d2buff(it_pronoun(obj,0));
+      case W_INDIR: d2buff(it_pronoun(obj,1));
+      case W_IS: d2buff(ext_code[it_plur(obj) ? ware : wis]);
+      case W_WAS: d2buff(ext_code[it_plur(obj) ? wwere : wwas]);
+      case W_THE: theset(fill_buff,obj); return 1;
+      }
     }
-    if (match_str(pvarname,"O_IS$")) {
-      if (!it_plur(iobj)) d2buff(ext_code[wis])
-      else d2buff(ext_code[ware]);
-    }
-    if (match_str(pvarname,"NAME_IS$")) {
-      if (!it_plur(actor)) d2buff(ext_code[wis])
-      else d2buff(ext_code[ware]);
-    }
-
-    if (match_str(pvarname,"N_WAS$")) {
-      if (!it_plur(dobj)) d2buff(ext_code[wwas])
-      else d2buff(ext_code[wwere]);
-    }
-    if (match_str(pvarname,"O_WAS$")) {
-      if (!it_plur(iobj)) d2buff(ext_code[wwas])
-      else d2buff(ext_code[wwere]);
-    }
-    if (match_str(pvarname,"NAME_WAS$")) {
-      if (!it_plur(actor)) d2buff(ext_code[wwas])
-      else d2buff(ext_code[wwere]);
-    }
-    if (match_str(pvarname,"THE_N$"))
-      {theset(fill_buff,dobj);return 1;}
-    if (match_str(pvarname,"THE_O$"))
-      {theset(fill_buff,iobj);return 1;}
-    if (match_str(pvarname,"THE_NAME$"))
-      {theset(fill_buff,actor);return 1;}
     if (match_str(pvarname,"THE_C$"))
       {theset(fill_buff,curr_creat_rec ? curr_creat_rec->obj : 0); return 1;}
     if (match_str(pvarname,"C_NAME$")) 
       num_name(curr_creat_rec,0); 
     if (match_str(pvarname,"TIME$")) 
-      {time_out(fill_buff);return 1;}
+      {time_out(fill_buff,FILL_SIZE);return 1;}
   }
 
   if (pronoun_mode && match_str(pvarname,"YOU$")) 
@@ -577,7 +565,7 @@ static void lineout(const char *s, rbool nl,int context,const char *pword)
   else writestr(" ");
 }
 
-static void gen_print_descr(descr_ptr dp,rbool nl,
+static void gen_print_descr(descr_ptr dptr,rbool nl,
 			    int context,const char *pword)
 {
   int j;
@@ -586,7 +574,7 @@ static void gen_print_descr(descr_ptr dp,rbool nl,
   agt_textcolor(AGT_NORMAL);
   textbold=0;
   agt_par(1);
-  txt=read_descr(dp.start,dp.size);
+  txt=read_descr(dptr.start,dptr.size);
   if (txt!=NULL) 
     for(j=0;txt[j]!=NULL;j++)  
       lineout(txt[j], nl || (txt[j+1]!=NULL), context,pword);
@@ -596,9 +584,9 @@ static void gen_print_descr(descr_ptr dp,rbool nl,
   textbold=0;
 }
 
-void print_descr(descr_ptr dp,rbool nl)
+void print_descr(descr_ptr dptr,rbool nl)
 {
-  gen_print_descr(dp,nl,MSG_DESC,NULL);
+  gen_print_descr(dptr,nl,MSG_DESC,NULL);
 }
 
 void quote(int msgnum)
@@ -875,13 +863,13 @@ long read_number(void)
 
 
 
-void runptr(int i, descr_ptr dp[], char *msg, int msgid, 
+void runptr(int i, descr_ptr dptr[], char *msg, int msgid, 
 	    parse_rec *nounrec, parse_rec *objrec)
 /* Prints out description unless it doesn't exist, in which
    case it prints out either system message #msgid or the message
    contained in msg. */
 {
-  if (dp[i].size>0) print_descr(dp[i],1);
+  if (dptr[i].size>0) print_descr(dptr[i],1);
   else alt_sysmsg(msgid,msg,nounrec,objrec);
 }
 
@@ -1328,26 +1316,26 @@ parse_rec *save_lnoun=NULL;
 
 
 
-void exec(parse_rec *actor, int vnum,
-	  parse_rec *lnoun, word prep, parse_rec *iobj)
+void exec(parse_rec *who, int vnum,
+	  parse_rec *lnoun, word prp, parse_rec *iob)
 {
 
   cmd_saveable=0;
   pronoun_mode=!PURE_PROSUB;
 
   if (vnum==verb_code(ext_code[wagain]) && lnoun[0].info==D_END
-      && iobj->info==D_END && 
-      (actor->info==D_END || actor->obj==save_actor.obj) )
+      && iob->info==D_END && 
+      (who->info==D_END || who->obj==save_actor.obj) )
     if (save_lnoun==NULL) {
       rfree(lnoun);
       sysmsg(186,
  	"You can't use AGAIN until you've entered at least one command.");
       return;
     } else {
-	memcpy(actor,&save_actor,sizeof(parse_rec));
+	memcpy(who,&save_actor,sizeof(parse_rec));
 	vnum=save_vnum;
-	prep=save_prep;
-	memcpy(iobj,&save_obj,sizeof(parse_rec));
+	prp=save_prep;
+	memcpy(iob,&save_obj,sizeof(parse_rec));
 	rfree(lnoun);
 	lnoun=save_lnoun;save_lnoun=NULL;
       }
@@ -1355,16 +1343,16 @@ void exec(parse_rec *actor, int vnum,
     realverb=input[vp];
 
 
-  runverbs(actor,vnum,lnoun,prep,iobj);
+  runverbs(who,vnum,lnoun,prp,iob);
 
   if (cmd_saveable) {
     if (save_lnoun!=NULL) rfree(save_lnoun);
 
-    memcpy(&save_actor,actor,sizeof(parse_rec));
+    memcpy(&save_actor,who,sizeof(parse_rec));
     save_vnum=vnum;
     save_lnoun=lnoun; lnoun=NULL;
-    save_prep=prep;
-    memcpy(&save_obj,iobj,sizeof(parse_rec));
+    save_prep=prp;
+    memcpy(&save_obj,iob,sizeof(parse_rec));
   } 
   else 
     rfree(lnoun);

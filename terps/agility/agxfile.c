@@ -958,9 +958,9 @@ int read_agx(fc_type fc, rbool diag)
 		       fi_cmdhead,"Metacommand",index[5].file_offset,
 		       index[5].blocksize);
   if (filehead.ext_own!='R' && filehead.fallback_ext<=1) {
-    int i;
-    for(i=0;i<last_cmd;i++)
-      command[i].noun_obj=command[i].obj_obj=0;
+    int c;
+    for(c=0;c<last_cmd;c++)
+      command[c].noun_obj=command[c].obj_obj=0;
   }
 
   NUM_ERR=index[6].numrec;  
@@ -1096,12 +1096,12 @@ int read_agx(fc_type fc, rbool diag)
 
   if (filehead.ext_own!='R' && filehead.fallback_ext<=1) { 
     /* Non-standard extension */
-    int i;
-    for(i=0;i<oflag_cnt;i++) {  /* These are converted later */
-      attrtable[i].ystr=NULL; attrtable[i].nstr=NULL;
+    int k;
+    for(k=0;k<oflag_cnt;k++) {  /* These are converted later */
+      attrtable[k].ystr=NULL; attrtable[k].nstr=NULL;
     }
-    for(i=0;i<oprop_cnt;i++)
-      proptable[i].str_cnt=0;
+    for(k=0;k<oprop_cnt;k++)
+      proptable[k].str_cnt=0;
     propstr_size=0; propstr=NULL;
     vartable=NULL; flagtable=NULL;
   } else { /* Normal case */	
@@ -1331,7 +1331,7 @@ static void agx_finish_index(void)
 
 /* The following routine writes a description to disk,
    and stores the size and length in dp */
-void write_descr(descr_ptr *dp,descr_line *txt)
+void write_descr(descr_ptr *dptr,descr_line *txt)
 {
   long i;
   long size;
@@ -1339,8 +1339,8 @@ void write_descr(descr_ptr *dp,descr_line *txt)
 
   size=0;
   if (txt==NULL) {
-    dp->start=0;
-    dp->size=0;
+    dptr->start=0;
+    dptr->size=0;
     return;
   } 
 
@@ -1354,8 +1354,8 @@ void write_descr(descr_ptr *dp,descr_line *txt)
       *buffptr=*src;
     *buffptr++=0;
   }
-  dp->start=gindex[11].numrec;
-  dp->size=size;
+  dptr->start=gindex[11].numrec;
+  dptr->size=size;
   gindex[11].numrec+=
     write_recblock(buff,FT_CHAR,size,
 		   gindex[11].file_offset+gindex[11].numrec);

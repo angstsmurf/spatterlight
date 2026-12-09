@@ -149,13 +149,15 @@ static const uchar order[] = {
 };
 
 /* QuickBASIC's PRINT USING for one numeric field of n '#'s: right-aligned,
-   with a '%' in front if the number does not fit. */
-static char *using_num(char *o, long v, int n)
+   with a '%' in front if the number does not fit.  Writes no further than
+   limit, the end of the buffer, and returns the end of what it wrote. */
+static char *using_num(char *o, char *limit, long v, int n)
 {
   char buf[32];
   int l = snprintf(buf, sizeof buf, "%ld", v);
-  if (l > n) *o++ = '%';
-  return o + sprintf(o, "%*s", n, buf);
+  if (l > n && o < limit - 1) *o++ = '%';
+  l = snprintf(o, limit - o, "%*s", n, buf);
+  return (l < limit - o) ? o + l : limit - 1;
 }
 
 /* PRINT USING with fmt (string fields \..\, numeric fields ##..) and the
@@ -175,7 +177,7 @@ static void print_using(char *out, size_t cap, const uchar *fmt, int flen,
       i += w;
     } else if (fmt[i] == '#') {
       for (w = 0; i + w < flen && fmt[i + w] == '#'; w++);
-      o = using_num(o, *num++, w);
+      o = using_num(o, out + cap, *num++, w);
       i += w;
     } else
       *o++ = fmt[i++];

@@ -654,8 +654,10 @@ void build_verblist(void)
   int i;
 
   verblist=rmalloc(sizeof(words)*TOTAL_VERB);
-  for(i=0;i<TOTAL_VERB;i++)
+  for(i=0;i<TOTAL_VERB;i++) {
     strncpy(verblist[i],dict[syntbl[auxsyn[i]]],sizeof(words));
+    verblist[i][sizeof(words)-1]=0;
+  }
 #ifdef DUMP_VLIST
   { 
     int j;
@@ -768,6 +770,7 @@ word add_dict(const char *str)
   char s[50];
   
   strncpy(s,str,48);
+  s[48]=0;
   for(i=0;s[i]!=0 && rspace(s[i]);i++); 
   if (s[i]==0) return 0; /* If it's all whitespace, ignore. */
  /* i now points at first non-whitespace character */
@@ -1132,7 +1135,7 @@ void sort_cmd(void)
   }
 }
 
-static word comb_matches_cmd(int combptr, int verb, int noun)
+static word comb_matches_cmd(int combptr, int verb, int n)
 /* The synonym at combptr if it is exactly VERB NOUN, else 0.  (parser.c
    has check_comb, which matches the player's input instead.) */
 {
@@ -1141,7 +1144,7 @@ static word comb_matches_cmd(int combptr, int verb, int noun)
   if (combptr==0) return 0;
   w=syntbl[combptr];
   if (syntbl[combptr+1]!=verb) return 0;
-  if (syntbl[combptr+2]!=noun) return 0;
+  if (syntbl[combptr+2]!=n) return 0;
   if (syntbl[combptr+3]==0) return w;
   return 0;
 }

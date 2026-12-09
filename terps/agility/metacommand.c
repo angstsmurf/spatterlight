@@ -175,7 +175,7 @@ static int argok(const opdef *opdata,int *arg1,int *arg2, int optype,
 
 static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
 {
-  integer op;
+  integer opc;
   int optype;
   int leng;
   rbool special_arg1;  /* Is the first argument a special 0-length argument? */
@@ -193,27 +193,27 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
     oprec->errmsg="GAME ERROR: Unexpected end of token sequence.";
     return 1;
   }
-  op=data[0];
-  if (op<0) {
+  opc=data[0];
+  if (opc<0) {
     oprec->errmsg="GAME ERROR: Negative token found.";
     return 1;
   }
-  oprec->optype=optype=OP_TYPE(op); /* Split op into operand proper and optype */
-  oprec->op=op=OP_CODE(op);
-  oprec->opdata=get_opdef(op);
+  oprec->optype=optype=OP_TYPE(opc); /* Split op into operand proper and optype */
+  oprec->op=opc=OP_CODE(opc);
+  oprec->opdata=get_opdef(opc);
 
   if (oprec->opdata==&illegal_def) {
-    if (op<START_ACT)
+    if (opc<START_ACT)
       oprec->errmsg="GAME ERROR: Illegal condition token encountered.";
     else
       oprec->errmsg="GAME ERROR: Illegal action token encountered.";
     return 1;
   }
 
-  if (op<START_ACT) oprec->endor=0; /* Conditional tokens don't end OR block */
+  if (opc<START_ACT) oprec->endor=0; /* Conditional tokens don't end OR block */
 
   /* Recall that oprec->disambig is initialized to 0 */
-  switch(op) 
+  switch(opc) 
     {
     case COND_VariableChance: case COND_Chance: case COND_PromptForYES:
     case COND_PromptForNO:
@@ -242,10 +242,10 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
       /* Aside from the above exceptions, all actions will stop
 	 disambiguation (with success) and all conditions will let it
 	 continue. */
-      oprec->disambig=(op>=START_ACT && op<WIN_ACT);
+      oprec->disambig=(opc>=START_ACT && opc<WIN_ACT);
     }
 
-  if (op>=ACT_FailMessage && op<=ACT_ErrStdMessage)  /* FailMessage group */
+  if (opc>=ACT_FailMessage && opc<=ACT_ErrStdMessage)  /* FailMessage group */
     oprec->failmsg=1;
 
   leng=oprec->opdata->argnum+1;
@@ -262,7 +262,7 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
     return 1;
   }
 
-  if (op==COND_NOT) {
+  if (opc==COND_NOT) {
     leng=1+decode_instr(oprec,data+1,maxleng-1);
     oprec->negate=!oprec->negate;
     return leng;
@@ -284,7 +284,7 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
 
 /* decode_args checks and decodes the arguments to metacommand tokens */
 /* Returns false on an error */
-static rbool decode_args(int ip,op_rec *oprec)
+static rbool decode_args(int ipc,op_rec *oprec)
 {
   rbool grammer_arg; /* Have NOUN/OBJECT that is 0 and so failed argok tests */
 
@@ -295,13 +295,13 @@ static rbool decode_args(int ip,op_rec *oprec)
   }
   if (DEBUG_AGT_CMD && !supress_debug) {
     if (oprec->negate) { /* Output NOT */
-      debug_cmd_out(ip,COND_NOT,0,0,0);
-      ip++;
+      debug_cmd_out(ipc,COND_NOT,0,0,0);
+      ipc++;
     }
   }
 
   if (DEBUG_AGT_CMD && !supress_debug)
-    debug_cmd_out(ip,oprec->op,oprec->arg1,oprec->arg2,oprec->optype);
+    debug_cmd_out(ipc,oprec->op,oprec->arg1,oprec->arg2,oprec->optype);
   
   /* This checks and translates the arguments */
   if (!argok(oprec->opdata,&(oprec->arg1),&(oprec->arg2),
@@ -369,7 +369,7 @@ static short subcnt=0;
 static short subsize=0;
 
 
-static rbool push_subcall(int cnum, int ip, int failaddr)
+static rbool push_subcall(int cnum, int ipc, int failaddr)
 {
   subcall_rec *savestack; /* In case something goes wrong. */
 
@@ -387,7 +387,7 @@ static rbool push_subcall(int cnum, int ip, int failaddr)
     }
   }
   substack[subcnt-1].cnum=cnum;
-  substack[subcnt-1].ip=ip;
+  substack[subcnt-1].ip=ipc;
   substack[subcnt-1].failaddr=failaddr;
   return 1;
 }
@@ -447,7 +447,7 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
 /* *redir_offset=offset of redirect header, if we exit with redirection. */
 /* Returns a meta_result (exec.h). */
 {
-  int ip, oip;  /* ip=Instruction pointer, oip=Old instruction pointer */
+  int ipc, oip;  /* ipc=Instruction pointer, oip=Old instruction pointer */
   int r;        /* Used to hold return value from token execution */
   int fail_addr;  /* What address to jump to on failure */
   rbool fail;    /* Last token was a conditional token that failed */
@@ -461,14 +461,14 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
   
   fail_addr=32000; /* Fall off the end when we fail */
   fail=0;
-  ip=0;
+  ipc=0;
   orflag=blocktrue=ortrue=0;
   *redir_offset=1;  /* Default: This is what RedirectTo does.
 		       Only XRedirect can send a different value */
 
 
   if (restart)  /* finish up Return from subroutine */
-    pop_subcall(&cnum,&ip,&fail_addr);
+    pop_subcall(&cnum,&ipc,&fail_addr);
 
   if (DEBUG_AGT_CMD && !supress_debug) {
     debug_head(cnum);
@@ -479,10 +479,10 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
 
   
   /* ==========  Main Loop ================= */
-  while(ip<command[cnum].cmdsize) {
+  while(ipc<command[cnum].cmdsize) {
 
-    oip=ip;
-    ip+=decode_instr(&currop,command[cnum].data+ip,command[cnum].cmdsize-ip);
+    oip=ipc;
+    ipc+=decode_instr(&currop,command[cnum].data+ipc,command[cnum].cmdsize-ipc);
 
     /* -------  OR Logic --------------- */
     if (currop.op==COND_OR) {
@@ -524,7 +524,7 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
     else if (fail) {  /* ... and not failmessage */
       /* consequences of failure */
       fail=0;  /* In case fail_addr doesn't point off the edge of the world */
-      ip=fail_addr;
+      ipc=fail_addr;
       fail_addr=32000; /* Reset fail_addr */
       continue; /* Usually fail_addr will fall off the end, causing this to
 		   return META_NEXT */
@@ -544,7 +544,7 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
     }
 
     if (currop.op==ACT_DoSubroutine) {
-      if (!push_subcall(cnum,ip,fail_addr)) {
+      if (!push_subcall(cnum,ipc,fail_addr)) {
 	writeln("GAME ERROR: Subroutine stack overflow.");
 	return META_END_TURN;
       }
@@ -560,7 +560,7 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
     }
 
     if (currop.op==ACT_Goto) {
-      ip=currop.arg1;
+      ipc=currop.arg1;
       if (DEBUG_AGT_CMD && !supress_debug) debugout("\n");
       continue;
     }
@@ -690,12 +690,12 @@ static int extract_obj(word name, word adj)
 
 static void fix_objnum(integer *objnum, word match, 
 		       int real_obj,
-		       int actor, int dobj, int iobj)
+		       int who, int dob, int iob)
 {
   if (real_obj) *objnum=real_obj; 
-  else if (match==ext_code[wdobject]) *objnum=iobj;
-  else if (match==ext_code[wdnoun]) *objnum=dobj;
-  else if (match==ext_code[wdname]) *objnum=actor;
+  else if (match==ext_code[wdobject]) *objnum=iob;
+  else if (match==ext_code[wdnoun]) *objnum=dob;
+  else if (match==ext_code[wdname]) *objnum=who;
 }
 
 /* Returns TRUE if we changed *objrec, FALSE otherwise */
@@ -825,20 +825,20 @@ static void redirect_exec(cmd_rec *cmd,word *m_actor,int *vcode,
 /* The creature an actor stands for: creat_fix[] makes duplicate creatures
    one.  Anything else (2 for EVERYBODY, -1 for a REDIRECT data line)
    stands for itself, rather than indexing creat_fix out of bounds. */
-static integer actor_class(integer actor)
+static integer actor_class(integer who)
 {
-  return tcreat(actor) ? creat_fix[actor-first_creat] : actor;
+  return tcreat(who) ? creat_fix[who-first_creat] : who;
 }
 
-static int cm_actor(int actnum,int actor)
+static int cm_actor(int actnum,int who)
      /* cmd: actnum,  player entry: actor */
 {
   if (aver<AGX00) return 1; /* Bit of AGT brain-deadness. */
-  if (actnum==1) return actor==0;  /* No actor: just the player  */
+  if (actnum==1) return who==0;  /* No actor: just the player  */
   if (tcreat(actnum))
-    return actor_class(actor)==actor_class(actnum);
-  if (actnum==2) return (actor!=0);  /* ANYBODY? */
-  return (actor==0);
+    return actor_class(who)==actor_class(actnum);
+  if (actnum==2) return (who!=0);  /* ANYBODY? */
+  return (who==0);
 }
 
 

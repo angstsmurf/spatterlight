@@ -119,16 +119,16 @@ static void print_nlist(parse_rec *n)
 
 /* Output the parser's analysis of the current input line; used
    for debugging */
-static int parse_out(parse_rec *lactor,int vb,parse_rec *lnoun,int prep,
-	      parse_rec *lobj) 
+static int parse_out(parse_rec *actrec,int v,parse_rec *nounrec,int prp,
+	      parse_rec *objrec) 
 {
   writeln("ANALYSIS:");
-  writestr("Actor: ");print_nlist(lactor);
-  writestr("Verb:");writeln(dict[ syntbl[auxsyn[vb]] ]);
-  writestr("DObj: ");print_nlist(lnoun);
+  writestr("Actor: ");print_nlist(actrec);
+  writestr("Verb:");writeln(dict[ syntbl[auxsyn[v]] ]);
+  writestr("DObj: ");print_nlist(nounrec);
   writestr("Prep: ");
-  if (prep!=0) writeln(dict[prep]); else writeln("---");
-  writestr("IObj: ");print_nlist(lobj); 
+  if (prp!=0) writeln(dict[prp]); else writeln("---");
+  writestr("IObj: ");print_nlist(objrec); 
   return 0;
 }
 
@@ -139,7 +139,7 @@ static void save_input(void)
 
   for(i=0;input[i]!=-1 && i<MAXINPUT;i++) {
     input_back[i]=input[i];
-    strncpy(in_text_back[i],in_text[i],24);
+    strncpy(in_text_back[i],in_text[i],sizeof(words));
     }
   input_back[i]=-1;
   ip_back=ip;
@@ -151,7 +151,7 @@ static void restore_input(void)
 
   for(i=0;input_back[i]!=-1 && i<MAXINPUT;i++) {
     input[i]=input_back[i];
-    strncpy(in_text[i],in_text_back[i],24);
+    strncpy(in_text[i],in_text_back[i],sizeof(words));
     }
   input[i]=-1;
   ip=ip_back;
@@ -651,7 +651,7 @@ static int score_disambig(parse_rec *rec, int ambig_type)
  current context (lactor, vnum, <ALL>, prep, lobj) */
 /* lnoun is assumed to be a list of exceptions, which needs to be freed
    at the end. (i.e. we want to expand to ALL EXCEPT <lnoun>) */
-static parse_rec *expand_all(parse_rec *lnoun)
+static parse_rec *expand_all(parse_rec *nounrec)
 {
   parse_rec *list;
   int i, j;
@@ -661,7 +661,7 @@ static parse_rec *expand_all(parse_rec *lnoun)
 
   if (debug_parse) {
     writestr("ALL BUT:");
-    print_nlist(lnoun);
+    print_nlist(nounrec);
   }
   tmpobj(&temp_obj);
   nounloop(i)
@@ -670,7 +670,7 @@ static parse_rec *expand_all(parse_rec *lnoun)
     creature[i].scratch=0;
   objloop(i)
     if ( ( (verbflag[vnum]&VERB_GLOBAL)!=0 || visible(i) )
-	&& (lnoun==NULL || !scan_andrec(i,lnoun))) {
+	&& (nounrec==NULL || !scan_andrec(i,nounrec))) {
       temp_obj.obj=i;
       if (score_disambig(&temp_obj,2)>=500) {
 	if (tnoun(i)) noun[i-first_noun].scratch=1;
@@ -700,7 +700,7 @@ static parse_rec *expand_all(parse_rec *lnoun)
     writestr("ALL==>");
     print_nlist(list);
   }
-  rfree(lnoun);
+  rfree(nounrec);
   return list;
 }
 
@@ -1111,23 +1111,23 @@ static parse_rec *parse_noun(int and_ok,int is_actor)
      /* Either_ok indicates whether EITHER is okay (only true when
 	resolving disambiguation) */
 {
-  parse_rec *next, *lnoun;
+  parse_rec *next, *nounrec;
   int saveinfo;
   rbool all_except;
 
   all_except=0;
-  next=lnoun=parse_a_noun();   
+  next=nounrec=parse_a_noun();   
   saveinfo=next[0].info;
 
 #if 0  /* Let the main parser sort this out */
-  if (!and_ok) return lnoun; /* If no ANDs allowed, stop here. */
+  if (!and_ok) return nounrec; /* If no ANDs allowed, stop here. */
 #endif
   /* We need to explicitly handle the actor case here because
      the comma after an actor can be confused with the comma
      used to separate multiple objects */
-  if (is_actor) return lnoun; /* If no ANDs allowed, stop here. */
+  if (is_actor) return nounrec; /* If no ANDs allowed, stop here. */
 
-  if (lnoun[0].info==D_ALL && w_but(input[ip])) /* ALL EXCEPT ... */
+  if (nounrec[0].info==D_ALL && w_but(input[ip])) /* ALL EXCEPT ... */
     all_except=1; /* This will cause us to skip over EXCEPT and
 		     start creating an AND list */
 
@@ -1138,13 +1138,13 @@ static parse_rec *parse_noun(int and_ok,int is_actor)
       ip++; /* Skip over AND or EXCEPT */
       next=parse_a_noun(); saveinfo=next[0].info;
       if (next[0].info!=D_END) {            /* We found a word */
-	if (!all_except) lnoun=add_rec(lnoun,AND_MARK,0,D_AND);
-	lnoun=concat_list(lnoun,next); 
+	if (!all_except) nounrec=add_rec(nounrec,AND_MARK,0,D_AND);
+	nounrec=concat_list(nounrec,next); 
       } else ip--; /* We hit trouble: back up to the AND  */
       all_except=0; /* Only skip EXCEPT once */
       rfree(next);  
     }
-  return lnoun;
+  return nounrec;
  }
 
 
@@ -1575,8 +1575,8 @@ char *menu_cmd(void)
   parse_rec actrec;
 
   parse_rec mobj; 
-  int vnum;  /* Verb number */
-  word prep;
+  int vn;  /* Verb number */
+  word prp;
 
   menuentry *nounmenu;
   int *nounval;  /* Object id's for the menu entries */
@@ -1593,18 +1593,18 @@ char *menu_cmd(void)
   if (choice==-1 || pending) return NULL; 
 
   verbword=verbinfo[choice].verb;
-  prep=verbinfo[choice].prep;
+  prp=verbinfo[choice].prep;
   objcnt=verbinfo[choice].objnum;
 
   /* Now identify the verb */
   ip=0;
   input[0]=verbword;input[1]=input[2]=-1;
-  if (objcnt<=1 && prep!=0) input[1]=prep;
-  vnum=id_verb();    
-  if (objcnt>=2 || prep==0)
+  if (objcnt<=1 && prp!=0) input[1]=prp;
+  vn=id_verb();    
+  if (objcnt>=2 || prp==0)
     snprintf(echo,sizeof(echo),"%s",dict[verbword]);
   else
-    snprintf(echo,sizeof(echo),"%s %s",dict[verbword],dict[prep]);
+    snprintf(echo,sizeof(echo),"%s %s",dict[verbword],dict[prp]);
 
   lnoun=rmalloc(sizeof(parse_rec)*2);
   menu_end_rec(&lnoun[0]);
@@ -1632,10 +1632,10 @@ char *menu_cmd(void)
       rfree(tmp1);
     }
 
-    if (objcnt>=2 || prep==0)
+    if (objcnt>=2 || prp==0)
       curr_cmd=rstrdup(dict[verbword]);
     else 
-      curr_cmd=concdup(dict[verbword],dict[prep]);
+      curr_cmd=concdup(dict[verbword],dict[prp]);
 
     choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu,&typed);
     rfree(curr_cmd);
@@ -1644,7 +1644,7 @@ char *menu_cmd(void)
 
     n=strlen(echo);
     snprintf(echo+n,sizeof(echo)-n," %s",nounmenu[choice]);
-    if (objcnt==1 && prep!=0) /* VERB PREP OBJ construction */ 
+    if (objcnt==1 && prp!=0) /* VERB PREP OBJ construction */ 
       menu_noun_rec(nounval[choice],&mobj);
     else {  /* Normal VERB OBJ construction */
       menu_noun_rec(nounval[choice],&lnoun[0]);
@@ -1655,7 +1655,7 @@ char *menu_cmd(void)
     tmp1=objname(lnoun[0].obj);        /* Build up current command line */
     tmp2=concdup(dict[verbword],tmp1); /* VERB NOUN */
     rfree(tmp1);
-    curr_cmd=concdup(tmp2,dict[prep]);  /* VERB NOUN PREP */
+    curr_cmd=concdup(tmp2,dict[prp]);  /* VERB NOUN PREP */
     rfree(tmp2);
 
     choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu,&typed);
@@ -1665,7 +1665,7 @@ char *menu_cmd(void)
 
     menu_noun_rec(nounval[choice],&mobj);
     n=strlen(echo);
-    snprintf(echo+n,sizeof(echo)-n," %s %s",dict[prep],nounmenu[choice]);
+    snprintf(echo+n,sizeof(echo)-n," %s %s",dict[prp],nounmenu[choice]);
   } 
 
   rfree(nounmenu);rfree(nounval);
@@ -1673,7 +1673,7 @@ char *menu_cmd(void)
   /* The original runtime echoes the chosen command after the prompt */
   writeln(echo);
 
-  if (vnum==VERB_UNDO) {
+  if (vn==VERB_UNDO) {
     v_undo();
     return NULL;
   }
@@ -1685,7 +1685,7 @@ char *menu_cmd(void)
 
   /* Now to actually execute the command that has been selected. */
   menu_end_rec(&actrec);
-  exec(&actrec,vnum,lnoun,prep,&mobj);
+  exec(&actrec,vn,lnoun,prp,&mobj);
   lnoun=NULL;  /* exec() is responsible for freeing lnoun */
   return NULL;
 }

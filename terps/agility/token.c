@@ -276,9 +276,9 @@ static int open_loc(int item)
   return i;
 }
 
-static int obj_cond(int op, int obj, int arg)
+static int obj_cond(int opc, int obj, int arg)
 {
-  switch(op) {
+  switch(opc) {
     case 0:cret(in_scope_noflag(obj));  /* Present */
     case 1:cret(is_within(obj,LOC_WORN,1));  /* IsWearing */
     case 2:cret(is_within(obj,LOC_PLAYER,1)); 
@@ -303,11 +303,11 @@ static int obj_cond(int op, int obj, int arg)
 }
 
 
-static int exec_cond(int op, int arg1, int arg2)
+static int exec_cond(int opc, int arg1, int arg2)
 {
   int i;
   
-  switch(op) 
+  switch(opc) 
     {
     /* First the conditions */
     case COND_AtLocation: cret(loc+first_room==arg1);  /* AtLoc(Room) */
@@ -343,15 +343,15 @@ static int exec_cond(int op, int arg1, int arg2)
     case COND_Present: case COND_IsWearing: case COND_IsCarrying:
     case COND_IsNowhere: case COND_IsSomewhere: case COND_InRoom:
     case COND_IsLocated:
-      return obj_cond(op-COND_Present,arg1,arg2);
+      return obj_cond(opc-COND_Present,arg1,arg2);
     case COND_Together:cret(open_loc(arg1)==open_loc(arg2));
     case COND_IsON: case COND_IsOFF:
-      return obj_cond(op-COND_Present-1,arg1,arg2); /* past Together */
+      return obj_cond(opc-COND_Present-1,arg1,arg2); /* past Together */
     case COND_IsGroupMember:cret(it_group(arg1));
     case COND_IsOpen: case COND_IsClosed: case COND_IsLocked:
     case COND_IsUnLocked: case COND_IsEdible: case COND_IsDrinkable:
     case COND_IsPoisonous: case COND_IsMovable:
-      return obj_cond(op-COND_Present-2,arg1,arg2);
+      return obj_cond(opc-COND_Present-2,arg1,arg2);
       /* past Together and IsGroupMember */
     case COND_NOUNPresent: case COND_NOUNIsWearing: case COND_NOUNIsCarrying:
     case COND_NOUNIsNowhere: case COND_NOUNIsSomewhere: case COND_NOUNInRoom:
@@ -360,7 +360,7 @@ static int exec_cond(int op, int arg1, int arg2)
     case COND_NOUNIsLocked: case COND_NOUNIsUnLocked: case COND_NOUNIsEdible:
     case COND_NOUNIsDrinkable: case COND_NOUNIsPoisonous:
     case COND_NOUNIsMovable:
-      return obj_cond(op-COND_NOUNPresent,dobj,arg1);
+      return obj_cond(opc-COND_NOUNPresent,dobj,arg1);
     case COND_NOUNpointsEquals:cretn(dobj,points==arg1);
     case COND_NOUNpointsGT:cretn(dobj,points>arg1);
     case COND_NOUNpointsLT:cretn(dobj,points<arg1);
@@ -472,7 +472,7 @@ static int exec_cond(int op, int arg1, int arg2)
       i=it_room(arg1);
       cret( troom(i) && troom(room[i-first_room].path[arg2-1]) );
     default: writeln("INTERNAL ERROR: Condition token not supported.");
-	rprintf("Condition #%d",op);
+	rprintf("Condition #%d",opc);
 	writeln(""); 
 	return 0;
       }
@@ -483,26 +483,26 @@ static int exec_cond(int op, int arg1, int arg2)
 #undef cretc
 
 
-static void obj_act(int op,int obj)
+static void obj_act(int opc,int obj)
 {
-  switch(op) {
+  switch(opc) {
     case 0: case 1:  /* open and close */
       if (tnoun(obj))
-	noun[obj-first_noun].open=(op==0);
+	noun[obj-first_noun].open=(opc==0);
       break;
     case 2: case 3: /* lock and unlock */
       if (tnoun(obj))
-	noun[obj-first_noun].locked=(op==2);
+	noun[obj-first_noun].locked=(opc==2);
     }
 }
 
 
-static void exec_action(int op,int arg1,int arg2)
+static void exec_action(int opc,int arg1,int arg2)
 {
   int i, j;
   char *tmpstr;
 
-  switch(op) 
+  switch(opc) 
     {
     case ACT_GoToRoom:goto_room(arg1-first_room);break;
     case ACT_GoToRandomRoom:goto_room(get_random(arg1,arg2)-first_room);break;
@@ -524,11 +524,13 @@ static void exec_action(int op,int arg1,int arg2)
     case ACT_ChangePicture:changepict(arg1,arg2);break;
     case ACT_IfYShowPicture: if (PICT_SUPPORT && 
 		     yesno("Would you like to see the picture?"))
-      pictcmd(1,pictable[arg1-1]);break;
+      pictcmd(1,pictable[arg1-1]);
+      break;
     case ACT_ShowRoom_Pix:pictcmd(2,arg1-1);break;  /* Show room pix */
     case ACT_IfYShowRoom_Pix: if (PICT_SUPPORT && 
 		   yesno("Would you like to see the picture?"))
-      pictcmd(2,arg1-1);break;
+      pictcmd(2,arg1-1);
+      break;
     case ACT_PlaySong:musiccmd(1,arg1-1);break;
     case ACT_PlayRandom:musiccmd(1,get_random(arg1,arg2)-1);break;
     case ACT_RepeatSong:musiccmd(2,arg1-1);break;
@@ -552,6 +554,7 @@ static void exec_action(int op,int arg1,int arg2)
       i=strlen(tmpstr)-1;
       if (i>0 && tmpstr[i]=='\n') tmpstr[i]=0;
       strncpy(userstr[arg1-1],tmpstr,80);
+      userstr[arg1-1][80]=0;
       rfree(tmpstr);
       break;
     case ACT_GetVariable:agt_var[arg1]=read_number();break;
@@ -607,7 +610,7 @@ static void exec_action(int op,int arg1,int arg2)
     case ACT_AddToGroup: case ACT_RemoveFromGroup:
       /* Add to/remove from group */
       if (tcreat(arg1))
-	creature[arg1-first_creat].groupmemb=(op==ACT_AddToGroup);
+	creature[arg1-first_creat].groupmemb=(opc==ACT_AddToGroup);
       break;
     case ACT_MoveTheGroup:   /* Move group */
       safecontloop(i,j,loc+first_room)
@@ -617,10 +620,10 @@ static void exec_action(int op,int arg1,int arg2)
     case ACT_RandomMessage:msgout(get_random(arg1,arg2),1);break;
     case ACT_ShowContents:show_contents(arg1);break;
     case ACT_OpenIt: case ACT_CloseIt: case ACT_LockIt: case ACT_UnlockIt: 
-      obj_act(op-ACT_OpenIt,arg1);break;
+      obj_act(opc-ACT_OpenIt,arg1);break;
     case ACT_OpenNOUN: case ACT_CloseNOUN: case ACT_LockNOUN:
     case ACT_UnlockNOUN:
-      obj_act(op-ACT_OpenNOUN,dobj);break;
+      obj_act(opc-ACT_OpenNOUN,dobj);break;
     case ACT_ShowScore:print_score();break;
     case ACT_PlusScore: tscore+=arg1;break;
     case ACT_MinusScore: tscore-=arg1;break;
@@ -634,7 +637,8 @@ static void exec_action(int op,int arg1,int arg2)
     case ACT_PrintMessage:msgout(arg1,1);break;
     case ACT_BlankLine:writeln("");break;
     case ACT_Tone:if (PURE_TONE && sound_on) 
-	       agt_tone(arg1,arg2);break; /* Tone */
+	       agt_tone(arg1,arg2); /* Tone */
+      break;
     case ACT_GetNumberInput:agt_number=ask_for_number(arg1,arg2);break;
     case ACT_AskQuestion:agt_answer=ask_question(arg1);break;
     case ACT_ChangePassageway:change_passage(loc,arg1,arg2);break;
@@ -727,7 +731,7 @@ static void exec_action(int op,int arg1,int arg2)
     case ACT_PopStack: agt_var[arg1]=pop_stack(); break;
     case ACT_AddStack: case ACT_SubStack: case ACT_MultStack:
     case ACT_DivStack: case ACT_ModStack:
-      op_stack(op-1137); /* +,-,*, /,% * */
+      op_stack(opc-1137); /* +,-,*, /,% * */
       break;
     case ACT_DupStack: {
       long n;
@@ -756,7 +760,7 @@ static void exec_action(int op,int arg1,int arg2)
     case ACT_MoveInDirection: move_in_dir(arg1,arg2); break;
     default: 
       writeln("INTERNAL ERROR: Action token not supported.");
-      rprintf("Action #%d",op);   
+      rprintf("Action #%d",opc);   
       writeln(""); 
     }
 }

@@ -143,8 +143,6 @@ static void print_title(fc_type fc)
     buff=read_ttl(fc);
 
   if (buff==NULL) {
-    char *s;
-    
     writeln("");writeln("");
     s=formal_name(fc,fNONE);
     if (s!=NULL) {
@@ -366,10 +364,10 @@ static void tokenise(char *buff)
 /* Convert input string into vocabulary codes */
 /* 0 here denotes an unrecognized word and -1 marks the end. */
 {
-  int ip,j, k;
+  int ipc,j, k;
   rbool punctuation;
 
-  j=0;ip=0;
+  j=0;ipc=0;
   /* k=0; k is the character pointer */
   for(k=0;;k++) {
     /* If PURE_DOT is set, then there are periods in some of the dictionary
@@ -378,36 +376,36 @@ static void tokenise(char *buff)
     if (buff[k]=='.' && PURE_DOT) 
       /* Note: check_dot is in agtdata.c, since it needs to access
 	 internal implementation details of the dictionary */
-      punctuation=check_dot(in_text[ip],j,buff+k+1);
+      punctuation=check_dot(in_text[ipc],j,buff+k+1);
     else 
       punctuation=(buff[k]==',' || buff[k]==';' || buff[k]=='.');
     if (buff[k]!=0 && !isspace(buff[k]) && !punctuation) {
 	if (j<WORD_LENG-1) 
-	  in_text[ip][j++]=buff[k];
+	  in_text[ipc][j++]=buff[k];
     } else if (j>0)  /* End of word: add it to input */
       {
-	in_text[ip][j]=0;
-	input[ip]=search_dict(in_text[ip]);
-	if (input[ip]==-1) input[ip]=0;
-	else if (input[ip]==0) input[ip]=ext_code[w_any]; /* _Real_ 'ANY' */
-        if (!noise_word(input[ip])) ip+=1; 
+	in_text[ipc][j]=0;
+	input[ipc]=search_dict(in_text[ipc]);
+	if (input[ipc]==-1) input[ipc]=0;
+	else if (input[ipc]==0) input[ipc]=ext_code[w_any]; /* _Real_ 'ANY' */
+        if (!noise_word(input[ipc])) ipc+=1; 
 	     /* i.e. if not one of the four ignored words, advance */
 	j=0;
       } /* If j=0 and not punct, then no new word; just skip the whitespace */
     if (punctuation) {
-      in_text[ip][0]=buff[k];in_text[ip][1]=0;
-      input[ip]=search_dict(in_text[ip]);
-      if (input[ip]==-1) input[ip]=0;
-      j=0;ip++;    
+      in_text[ipc][0]=buff[k];in_text[ipc][1]=0;
+      input[ipc]=search_dict(in_text[ipc]);
+      if (input[ipc]==-1) input[ipc]=0;
+      j=0;ipc++;    
     }
-    if (ip>=MAXINPUT-1) {
+    if (ipc>=MAXINPUT-1) {
       writeln("Too many words in input; ignoring rest of line.");
       break;
     }
     if (buff[k]==0) break;
   } 
-  input[ip]=-1;
-  in_text[ip][0]=0;
+  input[ipc]=-1;
+  in_text[ipc][0]=0;
 }
 
 
