@@ -1105,8 +1105,9 @@ int read_agx(fc_type fc, rbool diag)
   if (filehead.ext_own!='R' && filehead.fallback_ext<=1) { 
     /* Non-standard extension */
     int i;
-    for(i=0;i<oflag_cnt;i++)  /* These are converted later */
+    for(i=0;i<oflag_cnt;i++) {  /* These are converted later */
       attrtable[i].ystr=NULL; attrtable[i].nstr=NULL;
+    }
     for(i=0;i<oprop_cnt;i++)
       proptable[i].str_cnt=0;
     propstr_size=0; propstr=NULL;

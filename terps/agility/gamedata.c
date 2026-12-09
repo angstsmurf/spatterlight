@@ -1473,8 +1473,14 @@ jmp_buf *agt_fatal_jmp = NULL;
 
 void fatal(const char *s)
 {
+  static rbool in_fatal=0;
+
   if (agt_fatal_jmp)
     longjmp(*agt_fatal_jmp, 1);  /* recoverable: bail back to the caller */
+  /* The allocators call fatal() too; if printing the message runs out of
+     memory, don't recurse. */
+  if (in_fatal) exit(EXIT_FAILURE);
+  in_fatal=1;
   /* Should really change this so it uses only low-level primitives,
      instead of rprintf (which depends on writestr, etc.) */
   rprintf("Fatal error: %s\n",s);

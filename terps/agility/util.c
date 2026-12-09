@@ -139,16 +139,14 @@ void *rmalloc(long size)
   void *p;
 
   if (size>MAXSTRUC) {
-    printf("Memory allocation error: Over-sized structure requested.\n");
-    exit(EXIT_FAILURE);
+    fatal("Memory allocation error: Over-sized structure requested.");
   }
   assert(size>=0);
   if (size==0) return NULL;
   p=malloc((size_t)size);
   if (p==NULL && rm_trap && size>0) 
     {
-      printf("Memory allocation error: Out of memory.\n");
-      exit(EXIT_FAILURE);
+      fatal("Memory allocation error: Out of memory.");
     }
   if (rm_acct) ralloc_cnt++;
   return p;
@@ -159,8 +157,7 @@ void *rrealloc(void *old,long size)
   void *p;
   
   if (size>MAXSTRUC) {
-    printf("Memory reallocation error: Oversized structure requested.\n");
-    exit(EXIT_FAILURE);
+    fatal("Memory reallocation error: Oversized structure requested.");
   }
   assert(size>=0);
   if (size==0) {
@@ -171,8 +168,7 @@ void *rrealloc(void *old,long size)
   p=realloc(old,(size_t)size);
   if (p==NULL && rm_trap && size>0)
     {
-      printf("Memory reallocation error: Out of memory.\n");
-      exit(EXIT_FAILURE);
+      fatal("Memory reallocation error: Out of memory.");
     }
   return p;
 }
@@ -194,8 +190,7 @@ char *rstrdup(const char *s)
     {
       if (rm_trap)
       {
-        printf("Memory duplication error: Out of memory.\n");
-        exit(EXIT_FAILURE);
+        fatal("Memory duplication error: Out of memory.");
       }
       else
         return NULL;

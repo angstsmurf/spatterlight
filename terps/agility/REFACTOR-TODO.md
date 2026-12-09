@@ -14,9 +14,11 @@ code written in this repository.
 
 Order of the sections is the suggested order of work.
 
-**Status (2026-12-09):** every item is done and committed, and so is the
-menu mode fix that came out of 4.4. Line numbers below are from the audit
-and are now out of date.
+**Status (2026-12-09):** every item in sections 1-7 is done and committed,
+and so is the menu mode fix that came out of 4.4. Line numbers in those
+sections are from the audit and are now out of date. Sections 8-12 are a
+second audit, at f40b7788e (2026-12-09), with that commit's line numbers;
+section 8 is done.
 Fixes made along the way:
 - Querido (the Dutch AGT 1.2 runtime) has 170-byte room records with no noun
   count and no points; `light` follows `locked_door`. We read the English
@@ -493,3 +495,238 @@ Not in the Xcode project, not in `test/Makefile`:
   keep them out of the app); they would shrink by half with the shared file
   helper from 3.2.
   *Done:* they already use `read_whole_file()`; what is left is messages.
+
+
+---
+
+# Second audit (f40b7788e, 2026-12-09)
+
+Same rules as above: nothing changed yet, goldens are meant to stay
+byte-identical, **[upstream]** marks Masenten's or Baldwin's code. The
+builds that count are the Xcode `agility` target and `test/Makefile` (both
+`GLK __unix GARGLK`), the app's importer (`agtifid.c`, `agtread.c`,
+`agxfile.c`, `auxfile.c`, `filename.c`, `gamedata.c`, `util.c`,
+`agilstub.c` and `dutch.c` built into Spatterlight itself with
+`-DGLK -DMAXSTRUC=4194304L`) and `Makefile.tools` (`-DGLK`, same
+MAXSTRUC). How the dead code was found: `unifdef` with those defines, `nm`
+over `test/build/*.o` for exported symbols no other object uses, and a
+`-Wall -Wshadow -Wmissing-prototypes -Wunreachable-code` pass over every
+source.
+
+
+## 8. Bugs found on the way (fix before refactoring)
+
+- [x] **`agxfile.c:1108-1109`, loop body is one statement, not two**
+  **[upstream]**:
+  `for(i=0;i<oflag_cnt;i++) attrtable[i].ystr=NULL; attrtable[i].nstr=NULL;`
+  The second assignment runs once, after the loop, with `i==oflag_cnt`: one
+  record past the end of `attrtable`, and every `nstr` but that one is left
+  as read. Only AGX files with a non-standard extension take this path
+  (`ext_own!='R' && fallback_ext<=1`), so neither the corpus nor ASan has
+  hit it. Found by `-Wmisleading-indentation`. *Done: braced.*
+- [x] **An oversized or failed allocation calls `exit()` inside the app.**
+  `rmalloc`, `rrealloc` and `rstrdup` (`util.c:137-205`) `printf` and
+  `exit(EXIT_FAILURE)` when a request is over `MAXSTRUC` or `malloc`
+  fails. `fatal()` (`gamedata.c:1474`) already honours `agt_fatal_jmp` so
+  that the importer survives a malformed game, but these three do not go
+  through `fatal()`. A damaged `.agx` whose index claims a huge record
+  block (`read_recarray`, `numrec*eltsize`) would quit Spatterlight during
+  import. *Done: all five failure paths call `fatal()`, which now also
+  refuses to recurse if printing its message runs out of memory.*
+- [x] **`-DMAXSTRUC=4194304L` does nothing.** The app's importer files
+  (pbxproj `COMPILER_FLAGS`) and `Makefile.tools` pass it, but the GLK arm
+  of `config.h` (`config.h:154`) `#define`s `MAXSTRUC` again without an
+  `#ifndef`. The later definition wins and the warning is hidden by `-w`,
+  so everything gets 1 MB (checked with `clang -E`). The interpreter and
+  importer therefore agree, but the flag suggests a 4 MB limit that does not
+  exist. Either drop the flag, or guard the GLK define with `#ifndef` if
+  4 MB was what was wanted, and then use it in all three builds. *Done:
+  dropped the flag from the pbxproj and `Makefile.tools`; nothing changes.*
+- [x] `ACT_ShowRoom_Pix` passes `arg1` and `ACT_IfYShowRoom_Pix` passes
+  `arg1-1` (`token.c:529-533`) **[upstream]**. Harmless in this port
+  (`pictcmd` is a stub) but one of them is wrong; AGT 1.7 has no picture
+  commands (they came with Master's Edition), so it can't say which. The
+  rest of AGiliTy can: `AGT_PIX` operands are 1-based
+  (`metacommand.c:100`), `Room_PixHere` tests bit `arg1-1`, and VIEW passes
+  `pictcmd(2,i)` a 0-based index into `pix_name`. *Done: `arg1-1`.*
+
+
+## 9. Code nothing builds or calls
+
+### 9.1 Platform arms that Glk never takes (`config.h`, `filename.c`, `interface.c`, `util.c`) **[upstream]**
+
+Section 5 removed the DOS/Amiga/NeXT arms. What is left is still dead in
+every build here:
+
+- [ ] **`UNIX` and `UNIX_IO` are never defined.** `config.h` defines
+  `UNIX` only in the `LINUX` arm or under `__POSIX__`, neither of which the
+  Glk builds set (`__unix` is not `UNIX`). So the pipe support
+  (`try_open_pipe`, `closepipe`, `fc->special`, `filename.c:324-343`,
+  `429-448`, `477-482`, `507-512`, `545-555`, `643-675`), the `open()`/`read()`
+  fast path (`UNIX_IO`, nine sites) and `interface.c`'s `<dirent.h>` file
+  lister are all compiled out. `fc->special` survives as a field that is
+  always 0 and is still tested in `fileexist` (`filename.c:526`).
+- [ ] **`LINUX`, `_WIN32` and `PLAIN` arms of `config.h`** (`config.h:94-130`,
+  `174-185`): `_WIN32` is `#undef`ed at `config.h:20`; `PLAIN` is defined at
+  line 28 only to be `#undef`ed by the GLK arm; `LINUX` belongs to
+  `upstream/os_linux.c`. With them go `NEED_STR_CMP`/`NEED_STRN_CMP` and
+  the replacement `strcasecmp`/`strncasecmp` in `util.c:288-318`,
+  `FAST_FIXSIGN`, `HAVE_STRDUP` (and `rstrdup`'s hand-copy loop),
+  `OPEN_AS_TEXT` / `OPEN_FILE_AS_TEXT` (13 sites, including the `-b`
+  options in `os_glk.c`), `PREFIX_EXT` and the four `#if 0` blocks in
+  `config.h`.
+- [ ] **`PATH_SEP` is undefined in the Glk build**, so `path_sep` is NULL
+  and `find_path_sep()` always returns -1 (`filename.c:48-52`, `154-163`);
+  `test_file`/`fix_path` (`filename.c:276-304`) are compiled out and
+  `absolute_path()` always says yes. The folder handling that actually
+  runs is `game_base()`/`game_folder()` (`filename.c:731-758`), which split
+  on `'/'` by hand. Either define `PATH_SEP "/"` for Glk and let the
+  upstream code do it, or delete the upstream half; today there are two
+  path splitters, one of them dead. The comment at `filename.c:729` says
+  "Without PATH_SEP (the Unix and Glk builds)", but the Unix arm does
+  define it.
+- [ ] **`MEM_INFO`, `DEBUG_SEEK`, `DEBUG_BELLS_AND_WHISTLES`,
+  `PROFILE_SUPPORT`, `PROFILE`, `SORT_META`, `REPLACE_BNW`, `REPLACE_FC`,
+  `DEVEL_TEST`** (`interface.c`, `util.c`, `agil.c`, `gamedata.c`,
+  `os_glk.c`) are never defined. `MEM_INFO` costs at run time: with it off,
+  `r_free` (`util.c:212`) still calls `get_rm_size()` and
+  `get_rm_freesize()` on every free to keep high-water marks of 0.
+  `unifdef` with the Glk defines takes about 780 lines out of `filename.c`
+  (164), `interface.c` (312, including the `REPLACE_*` code in 9.2),
+  `util.c` (122), `gamedata.c` (147), `agility.h` (30) and `agil.c` (7).
+
+### 9.2 Functions with no caller
+
+- [ ] **`interface.c:711-917`, the stdio `get_user_file` and its helpers**,
+  and **`main`, `helpmsg`, `parse_options` (`interface.c:1011-1116`)**: the
+  GLK arm defines `REPLACE_GETFILE` and `REPLACE_MAIN`; `os_glk_files.c`
+  and `os_glk.c` supply both. About 300 lines, a third of the file.
+  `set_default_options` (`interface.c:1000`) is the one function there the
+  Glk port still calls, through a stray `extern` at `os_glk.c:341`; give it
+  a prototype in `interp.h`.
+- [ ] **`agt_save`, `agt_restore`, `agt_restart`, `agt_quit`**
+  (`interface.c:963-985`): "They're never called from the rest of the
+  code", and the Glk port does not call them either.
+- [ ] **`patch_08` and `agx_wabort`** (`agxfile.c:1172`, `1495`): no caller
+  in the interpreter or `agt2agx`.
+- [ ] **`__wrap_toupper` / `__wrap_tolower`** (`os_glk.c:299-333`): meant
+  for GNU ld's `--wrap`; Apple's linker has no such option and nothing
+  passes it.
+- [ ] **`glkunix_arguments[]` and `gagt_parse_option()`**
+  (`os_glk.c:370-470`, `816-880`) list the same 25 options twice, by hand,
+  with matching `#ifdef`s. Spatterlight never passes options. Either keep
+  them (Gargoyle compatibility) and generate one from the other, or cut
+  both to the file name. Low priority.
+
+### 9.3 Exported but used in one file
+
+`nm` finds 46 exported functions that no other object references. Most
+are tool-only (`agtout`, `agt2agx`) and fine. These are used only in their
+own file and should be `static` (they also trip
+`-Wmissing-prototypes`): `convert_agt_descr` (`agtread.c`),
+`set_verbflag`, `add_multi_word`, `op_simpflag` (`gamedata.c`),
+`print_error`, `fixsign32` (`util.c`), `write_header` (`agxfile.c`),
+`filetype_info`, `assemble_filename`, `varread` (`filename.c`),
+`update_rec_words`, `parse_disambig_answer` (`parser.c`), `listpictname`,
+`listpict`, `list_viewable` (`exec.c`), `metacommand_cycle`,
+`objcheck_cycle` (`runverb.c`), `writenum` (`debugcmd.c`), `move_in_dir`
+(`token.c`), `lightcheck` (`object.c`), `init_verbrec`, `add_verbrec`,
+`finish_verbrec`, `parse_config_line` (`auxfile.c`), `close_game`
+(`agil.c`), `classic_score_adjustment` (`classicsave.c`, also drop it
+from `classicsave.h`), `strcmp_uni` (`os_glk_status.c`),
+`gagt_event_wait` (`os_glk_input.c`). `disassemble.c` defines
+`debug_head`/`debug_cmd_out`/`debug_newline` without including
+`interp.h`, which declares them; include it so a signature change is
+caught.
+
+
+## 10. Bare numbers that have names elsewhere
+
+- [ ] **Text attributes.** `agt_textcolor()` takes 0-11, -1 and -2. The
+  names (`AGT_NORMAL`, `AGT_EMPHASIS`, `AGT_DE_EMPHASIS`,
+  `AGT_FIXED_FONT`, ...) are a private enum in `os_glk_style.c:37-51`,
+  while the engine passes 30 bare numbers: `agil.c` (7), `interface.c`
+  (16), `exec.c` (5) and `klausend.c` (2, with comments that point at
+  `os_glk_style.c` for the meaning). `run_format_code`
+  (`interface.c:319`) passes `c-3`. Move the enum to `interp.h` next to
+  the prototype and use it.
+- [ ] **`doing_restore`** (`interp.h:100`) is a `char` holding 0-4: 1 restore,
+  2 restart, 3 new game, 4 quit. Set at `runverb.c:1346`, `1357` and
+  `interface.c:970-995`, tested at `agil.c:633-638`, `1027-1046` and in five
+  "any pending" checks. An enum (`PENDING_NONE`, `PENDING_RESTORE`, ...).
+  The name is also wrong for three of the four values.
+- [ ] **Metacommand opcode words.** `op/2048` and `op%2048` split an
+  operand type from an opcode in `metacommand.c:201-202`,
+  `gamedata.c:1201` and `agtout.c:483-484`; `debug_cmd_out(ip,108,...)`
+  (`metacommand.c:298`) means `COND_NOT`. Two macros in `opcodes.h` and
+  the enum name.
+
+
+## 11. The Glk port (`os_glk_*.c`, Baldwin's code plus ours)
+
+- [ ] **`agt_input` and `agt_getkey` share most of their bodies**
+  (`os_glk_input.c:123-263`, `282-380`): the same four-line prologue
+  (status, flush, delay resume, `curr_x=0`), the same read-log block, the
+  same ISO-to-cp437 and script epilogue. Factor `gagt_input_prologue()`,
+  `gagt_readlog_next_line()` and `gagt_input_finish()`. While there: a line
+  from a read log keeps its `'\n'`, skips abbreviation expansion and `glk`
+  commands, and is not copied to an input log, where a typed line gets
+  all three. Decide whether that is intended and say so.
+- [ ] **On/off and mode commands are written out six times.**
+  `gagt_command_script`, `_inputlog`, `_readlog`, `_abbreviations`,
+  `_replacements`, `_commands`, `_statusline`, `_delays`, `_fonts`
+  (`os_glk_commands.c:41-670`) each spell out "already on", "now on",
+  "is on", "can be on, or off". One helper taking the setting's name, a
+  table of values with their names, and an optional open/close callback
+  would remove most of 600 lines; the user-visible text should stay as
+  is, except that "Glk input log is now off" (`os_glk_commands.c:164`)
+  becomes "input logging" like its neighbours.
+- [ ] **Two transcript and two input-log systems.** The engine's
+  SCRIPT/UNSCRIPT and LOG/REPLAY (`interface.c:920-960`, `scriptfile`,
+  `script_on`, `logon`, `replay`) and the port's `glk script`,
+  `glk inputlog`, `glk readlog` do the same jobs, and `agt_input` serves
+  both. Not a code fix so much as a decision: document which one
+  Spatterlight users should use, or make the `glk` ones call the engine's.
+- [ ] **`gagt_strcasecmp` / `gagt_strncasecmp`** (`os_glk_util.c:119-175`,
+  37 uses) reimplement libc, which the engine already uses directly.
+  `gagt_strncasecmpuni` is the only one with a reason to exist.
+- [ ] **Two allocators.** The port allocates with `gagt_malloc` (abort on
+  failure) and the engine frees the result of `agt_input` with `rfree`,
+  so `ralloc_cnt`/`rfree_cnt` (`agil.c:1018`) never balance. Use `rmalloc`
+  for buffers handed to the engine.
+- [ ] `gagt_workround_fileexist` (`os_glk.c:88-103`) exists because
+  `fileexist()` (`filename.c:522`) passes `nofix=1`. With 9.1 done,
+  `fileexist` has one caller in the engine (`interface.c:792`, itself dead
+  under `REPLACE_GETFILE`) and one in the port; give `fileexist` the
+  case retry and drop the workround.
+- [ ] **Two case-fallback rules for opening game files.**
+  `try_open_file` (`filename.c:451-467`) retries with the whole path
+  upper-cased, folders included, which only works on a case-insensitive
+  volume; `game_folder_read` (`filename.c:783-803`) retries with the file
+  name alone lower-cased. One helper that retries the leaf name in both
+  cases, and leaves the folder alone.
+
+
+## 12. Engine style and smaller items **[upstream]**
+
+- [ ] **Locals and parameters shadow the parser globals** 74 times
+  (`-Wshadow`): `dobj` 17, `prep` 11, `iobj` 9, `actor` 4, `vb` 3, mostly
+  in `runverb.c` (30) and `metacommand.c`/`parser.c` (9 each). Every
+  refactor of `runverb.c` has had to check which `dobj` it was reading.
+  Rename the parameters (`d`, `i`, `who`, ...) one file at a time; no
+  behaviour change, but it makes the next verb-handler change safer.
+  Three locals shadow locals (`agil.c:146`, `agxfile.c:969`, `1107`).
+- [ ] **`wordcode_match` (`exec.c:290-430`, 140 lines)** is a chain of
+  `match_str` tests; the `$N_PRO$`/`$O_PRO$`/`$NAME_PRO$`, `_INDIR$`,
+  `_IS$`, `_WAS$` and `THE_` families each repeat one rule for dobj, iobj
+  and actor. A table of `{name, object selector, rule}` would replace
+  about 60 lines. The `$OPEN`/`$ON`/`$LOCKED` arms use `strncpy` where the
+  others use `rstrncpy`, so the result is not guaranteed terminated.
+- [ ] **Unbounded or unterminated copies left after 294e577e2:**
+  `sprintf` at `exec.c:58`, `62`, `221`, `util.c:1370`, `klausend.c:158`
+  (ours); `strcpy` at `agtread.c` and `os_glk_commands.c`; 21 `strncpy`
+  calls, of which `exec.c` (10) and `gamedata.c` (4) should be checked for
+  termination.
+- [ ] `token.c:529`, `533`, `639`: `if (...) call();break;` on one line
+  reads as if `break` were conditional (`-Wmisleading-indentation`). Put
+  the `break` on its own line; no change in behaviour.
