@@ -859,8 +859,12 @@ void it_describe(int dobj)
       else sysmsg(22,"$You$ see a perfectly normal doorway.");
     }
   else sysmsg(194,"$You$ see nothing unexpected.");
+  /* Only an open container shows what it holds, as in the scope rules
+     (it_open). The Atari ST runtime shows nothing in Dragonslayer's marble
+     stone, which is neither open nor closable; listing such contents gave
+     away the wallet in pp20 before the game's own "you find" text. */
   if (tnoun(dobj) && 
-      (noun[dobj-first_noun].open || !noun[dobj-first_noun].closable) && 
+      noun[dobj-first_noun].open && 
       !it_appears_empty(dobj)) {
     /* A noun with no description of its own was described by its short
        one, which ends no line. */

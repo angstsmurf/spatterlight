@@ -1,0 +1,430 @@
+
+Loading game...
+
+                               MISSION'S END          
+                      A Personalized Adventure Sample 
+                           Written By L.R. Nogg       
+                         For "PLAYER'S NAME HERE"     
+                              ****************        
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                    PERSONALIZED ADVENTURE GAMES
+                    ----------------------------
+                         BY L.R. NOGG PRODS.
+
+     Welcome the world of PERSONALIZED Adventure Games!
+
+For the first time you can have the fun, excitement and challenge of playing a computer adventure game written just for you!  That's right, as you make your way through these hilarious adventures you will encounter your friends, your relatives, your boss and maybe even your pet dog!  With information supplied by you, the computer adventure game suddenly takes on all new dimensions.  With stories written by L.R. Nogg, the adventures are not only a challenge but have the off-beat humor one of Hollywood's brightest up-and-coming writers.
+
+     " 'THE MACHINE' is probably the best adventure game I've
+        ever played. I liked it even better than 'Hitchhiker's
+        Guide To The Galaxy.' It was hilarious!"
+                                        Dr. L.M.
+                                        Avon, CT.
+                                        July 1991
+
+     "I always wanted to be in the movies, but I never thought
+      it would happen like this! 'SO... YOU WANT TO BE IN
+      PICTURES?' was great fun, especially with the
+      personalization!"
+                                        L.P.
+                                        Independence, MO.
+                                        January 1991
+
+The following shareware program is a short sample of what a Personalized Adventure Game from L.R. Nogg Prods. is like.  Of course, without your personal information we can't actually customize this sample for you. In order to give you an idea of what you might expect we have used capitalized generic terms where actual names would normally be placed (e.g. "PLAYER'S NAME,"  "BEST MALE FRIEND'S NAME" etc.)  . As you play the game just imagine how much fun a full length adventure would be as you encounter people from your everyday life in the most unusual situations!  Personalized Adventure Games also make exceptionally unique gifts for anyone you know with a P.C.... a gift made just for them!
+
+So have fun with this sample game. If you like what you see, just print out the two page order form located in file ORDER.FRM, fill out all the information and send it in with your check or money order and you'll soon be on the computer-adventure of your life!
+
+                            HAVE FUN!!
+
+Note: This short sample is a complete adventure and not just a
+portion of a larger game.  The full size Personalized Adventure
+Games -- available on the order form -- are considerably longer
+than this sample, with many more locations, creatures, and
+objects... as well as a much more detailed story.
+          --- HIT ANY KEY ---
+
+[ CAPTAIN'S HEAD                                          Score: 0  Moves: 0 ]
+     You are in a small bathroom. There is a door to the south.
+   There is a mirror
+   There is a toilet
+   There is a button ( near the toilet )
+
+> open mirror
+[ CAPTAIN'S HEAD                                          Score: 2  Moves: 1 ]
+For some reason, you feel a bit dizzy... although much of your crew thinks you're that way most of the time anyway.  As you look around this small room a rather nauseating smell fills your nostrils.
+
+You have opened the mirror.
+Inside, you see the following:
+   A Glass Bottle
+
+> get bottle
+[ CAPTAIN'S HEAD                                          Score: 2  Moves: 2 ]
+You pick up the glass bottle.
+
+> open bottle
+[ CAPTAIN'S HEAD                                          Score: 2  Moves: 3 ]
+You have opened the bottle.
+
+> drink bottle
+[ CAPTAIN'S HEAD                                         Score: 12  Moves: 4 ]
+You swig down the viscous liquid.  The taste is something like year-old strawberry yogurt.
+
+After a few moments you actually begin to feel a little better.
+
+> push button
+[ CAPTAIN'S HEAD                                         Score: 22  Moves: 5 ]
+With a deafening "WHOOSH,"  the unsightly mess in the toilet bowl is sucked into the vacuum of space where it freezes into a solid mass... where, some 1,267 years from now, Joyce and Irv Platz, an unsuspecting retired couple from "PLAYER'S HOME TOWN," traveling in their MEGA-X3005 Inter-galactic Family Camper -- with optional dual hyper-drive boost and simulated wood-grain dash -- will smack into the frozen mass at roughly eight tenths the speed of light.  This collision will knock them 83,893 miles off course and make them late for their grandson, Bernie's, 12th birthday party.  Fortunately, this won't prove to be all that traumatic for Bernie since the only present his grandparents will be bringing him is a new pair of dress pants... which of course no normal twelve year old cares about anyway.
+
+Now that the toilet has been flushed the atmosphere in the room is a little more tolerable.
+
+> open door
+[ CAPTAIN'S HEAD                                         Score: 22  Moves: 6 ]
+You have opened the door.
+
+> south
+[ CORRIDOR                                               Score: 22  Moves: 7 ]
+This poorly lit corridor extends east and west. The flickering lights suggest that there might be a problem with the ship's power supply.
+   There is a door on the north wall.
+
+> west
+[ CORRIDOR                                               Score: 22  Moves: 8 ]
+This end of the corridor looks pretty much like the rest of the corridor.  It extends to the east and turns off to the north.
+   A Metal Ladder
+   A large metal door
+
+> unlock door with straight key
+[ CORRIDOR                                               Score: 22  Moves: 9 ]
+You unlock the door with the key.
+
+> open door
+[ CORRIDOR                                              Score: 22  Moves: 10 ]
+How disappointing!  All that security and it is only a storage closet.
+
+> get tube
+[ CORRIDOR                                              Score: 22  Moves: 11 ]
+You pick up the black tube.
+
+> get tin can
+[ CORRIDOR                                              Score: 22  Moves: 12 ]
+You pick up the tin can.
+
+> get green can
+[ CORRIDOR                                              Score: 22  Moves: 13 ]
+You pick up the green can.
+
+> drop bottle
+[ CORRIDOR                                              Score: 22  Moves: 14 ]
+You drop the bottle.
+
+> down
+[ REPAIR BAY                                            Score: 22  Moves: 15 ]
+It is dark. You can't see anything.
+
+> push green button
+[ REPAIR BAY                                            Score: 22  Moves: 16 ]
+As you push the green button, the black tube suddenly begins to hum.  A moment later the entire tube lights up with a bright florescent light.
+
+This room appears to be some kind of small repair shop. There are all kinds of greasy tools and broken equipment lying about. There is a metal ladder going upwards through the ceiling.
+   An Android
+   A Cord
+   An Electrical Panel
+
+> pull cord
+[ REPAIR BAY                                            Score: 37  Moves: 17 ]
+As you pull the cord from the panel the previously stationary android comes to life, slaps your hand and grabs the cord from you.  As it retracts the cord into its side it says to you in a synthesized voice that sounds very much like "YOUR BEST FRIEND,"  "If you needed me for something, you only had to ask! There is no need to go yanking my cord from the recharging unit... not that I've had enough time to properly recharge of course.  But then considering what condition our power cells are in after that last battle it's a wonder I can get any recharging at all."
+
+The android sluggishly steps away from the panel. "But then you are the captain" it says with as much disdain as its synthetic voice can manage. "So who am I to say that it was an absolutely idiotic idea to attack a fully operational enemy starbase with this out-of-date garbage scow of a spaceship! Far be it from me to point these things out.  My duty is just to serve my captain and follow orders no matter how senseless they may be.  After all who cares about me... I'm just another replaceable android. The fact that my neutronic brain has a calculating speed that's approximately 1,304,345.0846 times faster than yours, not to mention the fact that its capacity is so much greater than your human brain it's like comparing a lima bean to the known universe.... well, what more can I say, your wish is my command, Captain `PLAYER'S NAME'."
+
+> up
+Well Done!  Your score has just reached the level of a NOVICE ADVENTURER. Keep up the good work `PLAYER'S FIRST NAME.'
+
+[Press any key...]
+
+[ CORRIDOR                                              Score: 37  Moves: 18 ]
+This end of the corridor looks pretty much like the rest of the corridor.  It extends to the east and turns off to the north.
+   A Glass Bottle
+   A Metal Ladder
+   A large metal door
+   A Closet
+   An Android
+
+> east
+[ CORRIDOR                                              Score: 37  Moves: 19 ]
+This poorly lit corridor extends east and west. The flickering lights suggest that there might be a problem with the ship's power supply.
+   There is a door on the north wall.
+   An Android
+
+> east
+[ MORE CORRIDOR                                         Score: 37  Moves: 20 ]
+This part of the corridor is not lit any better then the rest --  although their really isn't much to see, just more corridor to the east and west.
+   An Android
+
+> east
+[ PASSAGEWAY                                            Score: 37  Moves: 21 ]
+The lighting is a little better here... but not much. The corridor continues off to the west.
+   A Metal Ladder
+
+   An Android
+
+> up
+[ STORAGE ROOM                                          Score: 37  Moves: 22 ]
+This room looks something like you'd imagine an attic would look like in a super-advanced, inter-galactic spaceship that's been out in space way too long.  The walls are lined with lots of empty shelves.  There is a ladder going downward... but you know that since you just came up it.
+   There is a green door.
+   An Android
+
+> unlock door with gold key
+[ STORAGE ROOM                                          Score: 37  Moves: 23 ]
+You unlock the door with the key.
+
+> open door
+[ STORAGE ROOM                                          Score: 42  Moves: 24 ]
+As you open the door a blast of cold, foul air hits you like a tidal wave.  From the stale smell and the furry, greenish mold growing on the inside, you can bet this refrigeration unit hasn't been cleaned in months.  Maybe someone should have left a box of baking soda inside. You see a plastic bottle on a shelf.
+
+> fire green can at mold
+[ STORAGE ROOM                                          Score: 62  Moves: 25 ]
+You take aim and spray the Omegasol all over the furry mold. You get the feeling that the furry mold doesn't really appreciate this as it grabs you and growls nastily.  Before it can consume you -- which incidently is exactly what it was about to do -- the Omegasol takes effect and the mold starts to boil and fizzle. With a sound like bacon frying, the mold disappears in a puff of green, putrid smoke.
+
+> down
+[ PASSAGEWAY                                            Score: 62  Moves: 26 ]
+The lighting is a little better here... but not much. The corridor continues off to the west.
+   A Metal Ladder
+
+   An Android
+
+> west
+[ MORE CORRIDOR                                         Score: 62  Moves: 27 ]
+This part of the corridor is not lit any better then the rest --  although their really isn't much to see, just more corridor to the east and west.
+   An Android
+
+> west
+[ CORRIDOR                                              Score: 62  Moves: 28 ]
+This poorly lit corridor extends east and west. The flickering lights suggest that there might be a problem with the ship's power supply.
+   There is a door on the north wall.
+   An Android
+
+> west
+[ CORRIDOR                                              Score: 62  Moves: 29 ]
+This end of the corridor looks pretty much like the rest of the corridor.  It extends to the east and turns off to the north.
+   A Glass Bottle
+   A Metal Ladder
+   A large metal door
+   A Closet
+   An Android
+
+> north
+[ CORRIDOR                                              Score: 62  Moves: 30 ]
+You are in long corridor which goes off to the north and south.
+   A Poster ( on the wall )
+   An Android
+
+> north
+[ CORRIDOR                                              Score: 62  Moves: 31 ]
+One corridor goes off to the south and another runs to the east and west.
+   A Door ( on north wall )
+   An Android
+
+> unlock door with round key
+[ CORRIDOR                                              Score: 62  Moves: 32 ]
+You unlock the door with the key.
+
+> open door
+[ CORRIDOR                                              Score: 62  Moves: 33 ]
+You have opened the door.
+
+> north
+[ CAPTAIN'S QUARTERS                                    Score: 62  Moves: 34 ]
+     Referring to this room as a "pig sty" would be an insult to
+pigs. It doesn't look like you've cleaned this place in weeks.
+There are a dozen soiled uniforms piled in the corner, stacks of
+dirty dishes with half eaten meals still on them, papers and
+manuals tossed everywhere. The exit from the room is to the
+south.
+   A Pistol
+      A Switch (in the pistol)
+   An Onion Bagel
+   An Android
+
+> get pistol
+[ CAPTAIN'S QUARTERS                                    Score: 62  Moves: 35 ]
+"This room is really disgusting, even by human standards" grunts the Android as it glances around your quarters. "If I wasn't a synthetic being, I'd probably be sick... or at least be unable to eat for the next millennium or so." You pick up the transmutation pistol.
+
+> get bagel
+[ CAPTAIN'S QUARTERS                                    Score: 62  Moves: 36 ]
+You pick up the onion bagel.
+
+> cut bagel with gold key
+[ CAPTAIN'S QUARTERS                                    Score: 67  Moves: 37 ]
+You take the gold key and deftly cut the onion bagel.  You devour the bagel as politely as your hunger will allow. It was quite tasty!
+
+> south
+[ CORRIDOR                                              Score: 67  Moves: 38 ]
+One corridor goes off to the south and another runs to the east and west.
+   A Door ( on north wall )
+   An Android
+
+> turn switch
+[ CORRIDOR                                              Score: 67  Moves: 39 ]
+     You turn the switch to "Transform."
+
+> west
+[ EVEN MORE CORRIDOR                                    Score: 67  Moves: 40 ]
+You are standing in another corridor.  The only thing which distinguishes it from all the other corridors is the fact the overhead lighting seems to have burned out. This ship is clearly not in ship-shape.  This corridor extends to the east and southwest.
+   An Android
+
+> southwest
+[ CORRIDOR                                              Score: 67  Moves: 41 ]
+You are standing at the end of a corridor which trails off to the northeast.
+   A Door ( on south bulkhead )
+   A Security System ( surrounding door )
+   An Android
+
+> open door
+[ CORRIDOR                                              Score: 67  Moves: 42 ]
+Glancing at the lethal alarm system you gently reach for the hatch.  With a lump in your throat and beads of perspiration forming on your brow, you pull the hatch open.  Nothing happens... I guess you must be authorized.  The hatch is now open.
+
+> south
+[ BRIDGE                                                Score: 67  Moves: 43 ]
+You are standing on the Bridge of the ship.  In front of you is a large wall-size view screen. Scattered around the bridge are various pieces of what look like old broken-down equipment. Above the view screen, in faded blue letters on a gold background you can see the name "STARSHIP FIASCO." The exit to the bridge is to the north.
+   A View Screen
+   Electronic Gauges
+   An Intergalactic Radio
+   A Lever
+   A Big Button ( on a console )
+   An Android
+   A Transgelian Werewolf
+
+> fire pistol at android
+[ BRIDGE                                                Score: 87  Moves: 44 ]
+You raise the pistol and take careful aim at the android. "What the hell do you think you're doing?" it asks.  Rather than answer you pull the trigger and with a "ZAP" and a bright red flash, the android is transformed into a hideous Lladnar Beast.
+
+The Lladnar beast starts to come after you.  Suddenly it stops in its tracks and appears to be sniffing the air.  It smiles and licks its lips -- at least you assume they are lips. It turns from you and spots the Transgellian Werewolf.
+
+Before you can shake the tail of a blood-sucking lamb from Sucram Tau, the Lladnar Beast jumps on the Werewolf and a really grisly battle ensues. I'd give you the gory details but this is a PG rated game.  Suffice it to say the battle ended when the Lladnar Beast sucked out the brains of the Transgellian Werewolf.
+
+The Lladnar Beast still seems a bit hungry as it turns towards you.
+
+> turn switch
+Congratulation "PLAYER'S FIRST NAME"!  Your score has reached the level of an AMATEUR EXPLORER.  At this rate you'll soon reach the next level... but don't get cocky!
+
+[Press any key...]
+
+[ BRIDGE                                                Score: 87  Moves: 45 ]
+     You turn the switch to "Restore."
+
+> fire pistol at beast
+[ BRIDGE                                                Score: 87  Moves: 46 ]
+As you shoot the transmutation ray at the beast, there is a deafening "ZAP" and a blinding blue flash. The android stands before you. It turns and looks at you, "I really hope you don't plan on doing that again. I didn't enjoy it at all!  For some reason it has given me terrible indigestion."
+
+> get paper
+[ BRIDGE                                                Score: 87  Moves: 47 ]
+You pick up the scrap paper.
+
+> read paper
+[ BRIDGE                                                Score: 87  Moves: 48 ]
+In rather poor handwriting it says, "Exit - 7621  Enter - 4413."
+
+> push big button
+You push the button and an authoritative voice crackles over the speaker system. "FOR EMERGENCY LANDING CLEARANCE PLEASE
+ IDENTIFY YOUR SHIP, NOW!
+
+fiasco
+[ BRIDGE                                                Score: 87  Moves: 49 ]
+The authoritative voice replies, "Roger, Captain "PLAYER'S NAME," S.S. Fiasco, is cleared for immediate landing."
+
+> pull lever
+[ BRIDGE                                                Score: 97  Moves: 50 ]
+You pull the lever and the ship shudders slightly.  You can see from the view screen that the ship is adjusting course to land on the planet.  After a few deft maneuvers by the ship's computer, the ship has made its way through the planet's atmosphere and come to a soft landing.
+
+> north
+Congratulations Captain "PLAYER'S NAME!" You have just reached the level of EXPERT ADVENTURER. When you started I personally didn't think you would have what it takes, but I guess you've proved me wrong.  You're close to completing this adventure, just a little ways to go.
+
+[Press any key...]
+
+[ CORRIDOR                                              Score: 97  Moves: 51 ]
+You are standing at the end of a corridor which trails off to the northeast.
+   A Door ( on south bulkhead )
+   A Security System ( surrounding door )
+   An Android
+
+> northeast
+[ EVEN MORE CORRIDOR                                    Score: 97  Moves: 52 ]
+You are standing in another corridor.  The only thing which distinguishes it from all the other corridors is the fact the overhead lighting seems to have burned out. This ship is clearly not in ship-shape.  This corridor extends to the east and southwest.
+   An Android
+
+> east
+[ CORRIDOR                                              Score: 97  Moves: 53 ]
+One corridor goes off to the south and another runs to the east and west.
+   A Door ( on north wall )
+   An Android
+
+> east
+[ AIRLOCK                                               Score: 97  Moves: 54 ]
+You are standing in front of what appears to be some kind of airlock.  The corridor retreats to the west.
+   A Hatch
+   A Sign ( next to hatchway )
+   An Android
+
+> open hatch
+[ INNER-AIRLOCK                                         Score: 97  Moves: 55 ]
+Throwing all caution to the wind, you open the hatch and enter the airlock.  The hatch closes behind you and locks with the "whoosh" of an airtight seal being formed.
+
+You are standing inside an airlock.  There's really not much to look at.  But then what would you expect to look at inside an airlock.
+   A Small Panel
+   A Square Button ( on panel )
+   An Inner Hatch
+   An Outer Hatch
+   A Porthole
+   An Android
+
+> push square button
+You push the square button. Lights begin to flash on the panel and it begins to beep...
+
+     An authoritative computer voice politely asks you:
+
+Enter a number from 0 to 9999: 7621
+[ PODIUM                                               Score: 122  Moves: 56 ]
+A computerized voice booms out at you as the outer hatch opens, "You have correctly entered the exit code. Please watch your step when exiting."  Not heeding the advice of the computer, you clumsily step out of the ship and tumble down the steps to the roar of laughter from the large crowd gathered around your ship.
+
+Slightly bruised, but uninjured, you stand and brush yourself off.  A sleazy politician (of course, that's a bit redundant), runs up to you and begins shaking your hand as dozens of photographers snap lots of pictures.
+
+Before you know what's happening, the politician pulls you up next to a podium. He walks up to the microphone and raises his hands to quiet the crowd. He begins speaking "This is a glorious day for all humankind!"  The crowd applauds wildly. "We are all pleased as punch to have Captain "PLAYER'S NAME," from right here in "PLAYER'S HOME TOWN," as the conquering hero of our time.  The one person, who after eight years and 17 quadrillion dollars, has finally brought to Earth the universally acclaimed `Magdellian Peanut Brittle' -- renowned as the tastiest snack in the entire galaxy."  The crowd cheers!
+
+He reaches into his cheap suit and hands you a can opener. "Here is the can opener you requested, Captain `PLAYER'S NAME.' With the whole world waiting in anxious anticipation, will you do us the honor and be the first human to try `Magdellian Peanut Brittle?'"
+
+A large crowd of reporters and excited spectators anxiously surround you. Your spaceship is to the west.
+   An Android
+   A Sleazy Politician
+
+> open tin can with opener
+With the press, photographers, huge crowd and the whole world looking on, you slowly open the tin can.  As the last little bit of metal is cut away, the top flies off and a half dozen rubber snakes spring out of the can and fall to the ground.
+
+There are a few snickers from the crowd but mostly stunned silence.  They realize that they have just spent 17 quadrillion dollars to find out that, besides being known for the finest peanut brittle in the galaxy, the Megdellian's are infamous for their lame sense of humor and playing practical jokes on unwitting space travellers.
+
+The crowd quickly disperses and you are left standing alone with a dozen rubber snakes at your feet.
+
+As they say, "Fame is fleeting"... unlike old jokes, which seem to stay around forever.
+
+     *    *    *    *    *    *    *    *    *    *    *    *
+
+[Press any key...]
+
+[ PODIUM                                               Score: 137  Moves: 56 ]
+Congratulations Captain "PLAYER'S NAME", you have successfully completed this short sample game!
+
+If you have enjoyed this challenge and would like to try your hand at a full size adventure game, personalized just for you, just print out the file "ORDER.FRM" and fill in all the information that is requested.  And don't forget, Personalized Adventure Games can make great gifts for anyone you know who owns a P.C.!
+
+***** You have won! *****
+
+Your score is 137 (out of 137 possible). You have visited 16 locations (out of 16 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

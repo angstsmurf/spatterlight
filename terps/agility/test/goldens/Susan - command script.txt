@@ -32,7 +32,7 @@ se
 w
 lift timber
 d
-get $20 bill
+get bill
 u
 ne
 n

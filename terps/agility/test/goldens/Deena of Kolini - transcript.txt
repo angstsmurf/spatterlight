@@ -1,0 +1,492 @@
+
+Loading game...
+
+                   * * * * * * * * * * * * * * * * * *
+                   *   D E E N A   of   K O L I N I  *
+                   * * * * * * * * * * * * * * * * * *
+
+                   An adventure game for WOMEN Warriors
+
+                           by E. L. (Ev) Cheney
+
+                 FANTASY FACTORY of PACIFICA (BBS & PCUG)
+                              (415) 355-6047
+
+                                     *
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+You are a Woman warrier of the tribe of Koloni. You fought in a terrible war with the evil Gendi who would conquor the free Earth and enslave it's peoples. Many tribes had banded together to fight this horrible invasion you you alone were captured. Most of the others were killed outright. The Castle in which you are imprisoned once was that of a handsom prince, but is now in the hands of the monster Gendi warriors and their letcherous band.
+
+    There is an opportunity to escape or die, here. You have stolen a small
+bit of metal from a serving tray and have been scraping at the morter
+around the stones that make your dungeon. Soon the horrible Gendi General
+will come for you. His evil plans do not include your immediate death. You
+must escape ... if you can ....
+                                  -oOo-
+                                    *
+          --- HIT ANY KEY ---
+
+[ Dungeon                                                 Score: 5  Moves: 0 ]
+You are in a dungeon. The Cell door in the North wall is closed and locked. You
+have been able to loosen a few stones in the East wall and  have  opened  up  a
+small hole there.
+   There is a pitch torch here
+
+> get torch
+[ Dungeon                                                 Score: 5  Moves: 1 ]
+You pick up the pitch torch.
+
+> light torch
+[ Dungeon                                                 Score: 5  Moves: 2 ]
+The torch is now lit.
+
+> e
+[ Dungeon                                                Score: 10  Moves: 3 ]
+You are in another dungeon cell. The room has a corrupt smell. Probably from
+the bloated body on the floor. There is a hole in the West wall. The Cell
+Door in the North wall is tightly bolted.
+   There is the body of a dead prisoner laying on the floor
+
+> turn body
+[ Dungeon                                                Score: 20  Moves: 4 ]
+As you turn the body over ... you hear a little "Clink". The body rolls back onto it's face.
+
+The body vanishes into a cloud of blue smoke. There is a hole in the West
+wall. The Door in then North wall is tightly bolted.
+   There is an Iron Key here.
+   There is an old parchment here
+
+> get key
+[ Dungeon                                                Score: 20  Moves: 5 ]
+You pick up the iron key.
+
+> get parchment
+[ Dungeon                                                Score: 20  Moves: 6 ]
+You pick up the old parchment.
+
+> read parchment
+[ Dungeon                                                Score: 20  Moves: 7 ]
+The parchment reads:
+           ________________________________________________
+          ///\                                             \
+         /////\        YE OLDE ESKAPE PLANNE        ------  \
+         :  __|                                              |
+         \_/__|  If Goal ye have, this Gaol to flee,         |
+              |_   Pay thee mind to thy warnings three.      |
+               _>--------------    ---                    ---<
+              |  Thy Master departs in smoke puryst Green    |
+              |    Kilt by it wrought in fire new seen.      |
+               >--                                           |
+              |  The water doth flow, t'ard caves and grills |
+              |    And then silvery tune is played in trills |
+              |                                              |
+              |  To gain ye portal, help a wounded young man |
+              |    A sword and a dagger are part of the plan_|
+              |                                       -----<_
+              >---------                   Merlin            |
+              |                                              |
+              |      __ ___________________________________________
+               \ \\\/ //                   //       /             /
+                \__/_____________________________________________/
+
+> w
+[ Dungeon                                                Score: 21  Moves: 8 ]
+You are in a dungeon. The Cell door in the North wall is closed and locked. You have been able to loosen a few stones in the East wall and have opened up a small hole there.
+
+> turn key
+[ Torture Room                                           Score: 26  Moves: 9 ]
+As you turn the key in the lock you hear a "CLICK" and the door swings open with a loud creak! You quietly, and carefully, go through the door and it suddenly slams shut behind you.
+
+You stand in a torture chamber. The room is well equiped for the extraction
+of the "Truth" from any hapless prisoner entrapped here. South is your cell
+West is another and East is a staircase.
+   There is an Iron Bar here
+   There is a Rawhide Whip here
+   There are Iron Manacles here
+   There is a red hot poker here
+   The Hot Brazier has a very hot fire burning in it
+   The Dungeon Master notes your escape. He will probably kill you now
+
+> get poker
+[ Torture Room                                          Score: 26  Moves: 10 ]
+You pick up the hot poker.
+
+> kill master with poker
+[ Torture Room                                          Score: 26  Moves: 11 ]
+You kill the master; it vanishes in a cloud of red smoke.
+
+> look
+[ Torture Room                                          Score: 26  Moves: 12 ]
+You stand in a torture chamber. The room is well equiped for the extraction
+of the "Truth" from any hapless prisoner entrapped here. South is your cell
+West is another and East is a staircase.
+   There is an Iron Bar here
+   There is a Rawhide Whip here
+   There are Iron Manacles here
+   There is a red hot poker here
+   The Hot Brazier has a very hot fire burning in it
+
+> e
+[ Dungeon                                               Score: 36  Moves: 13 ]
+You stand in a dungeon. The dungeon door is not locked. There is no need
+as prisoner is manacled to the wall.
+   There is a jeweled pendant here
+   There is a woman prisoner manacled to the wall. She is drooling.
+
+> get pendant
+[ Dungeon                                               Score: 36  Moves: 14 ]
+You pick up the jeweled pendant.
+
+> read pendant
+[ Dungeon                                               Score: 36  Moves: 15 ]
+The writing on the Pendant says:
+                         o   o
+                          o o
+                        ___o___
+                      //*  *  *\
+                     //  * * *  \
+                    /| LIT***TLE :   "Little Smokey"
+                    :<***********>
+                    :| SMO***KEY :   Perhaps a pet name for someone!
+                     \\  * * *  /
+                      \\*__*__*/
+                        ------
+
+> w
+[ Torture Room                                          Score: 36  Moves: 16 ]
+You stand in a torture chamber. The room is well equiped for the extraction
+of the "Truth" from any hapless prisoner entrapped here. South is your cell
+West is another and East is a staircase.
+   There is an Iron Bar here
+   There is a Rawhide Whip here
+   There are Iron Manacles here
+   There is a red hot poker here
+   The Hot Brazier has a very hot fire burning in it
+
+> w
+[ Stone Stair case                                      Score: 41  Moves: 17 ]
+The stone stair case ascends upward into the structure. East is the entrance to a torture chamber.
+
+> u
+[ Stone staircase                                       Score: 41  Moves: 18 ]
+The staircase is made of stone.
+
+> u
+[ Stone staircase                                       Score: 46  Moves: 19 ]
+The Staircase is made of stone.
+   There is a large mirror attached to the wall
+
+> u
+[ Stone staircase                                       Score: 46  Moves: 20 ]
+Stone staircase. The stairs continue Up and Down. A stone archway leads East.
+
+> u
+[ Stone staircase                                       Score: 46  Moves: 21 ]
+Stone staircase.
+
+> u
+[ Tower room                                            Score: 46  Moves: 22 ]
+You are in the tower room. High above the Castle. There is a window in the
+South wall. It is unbarred. From it you see a river emerging from the wall
+of the castle and going West into a forest. The window is small, but you could
+fit through it. You can see no more from this position. There is a Stone
+staircase leading down into the depths of the castle.
+   A tall Wooden Cabinette stands against the wall
+   There is a Battle Banner here
+
+> unlock cabinette with pendant
+[ Tower room                                            Score: 46  Moves: 23 ]
+You unlock the cabinette with the pendant.
+
+> open cabinette
+[ Tower room                                            Score: 76  Moves: 24 ]
+You have opened the cabinette.
+Inside, you see the following:
+   A golden sword is here
+   There is a little siver Dagger here
+
+> get sword
+[ Tower room                                            Score: 76  Moves: 25 ]
+You pick up the golden sword.
+
+> get dagger
+[ Tower room                                            Score: 76  Moves: 26 ]
+You pick up the silver dagger.
+
+> d
+[ Stone staircase                                       Score: 76  Moves: 27 ]
+Stone staircase.
+
+> d
+[ Stone staircase                                       Score: 76  Moves: 28 ]
+Stone staircase. The stairs continue Up and Down. A stone archway leads East.
+
+> e
+[ Hall way                                              Score: 76  Moves: 29 ]
+You stand in a long East West hallway
+
+> e
+[ Gallery                                               Score: 76  Moves: 30 ]
+You stand in a well lighted Gallery. There are exits East and West The East exit, however is a large door. The door is closed and locked.
+
+> turn key
+[ Court Yard                                            Score: 76  Moves: 31 ]
+The key unlocks the door. You open it and step through. The door then closes and relocks.
+
+You stand now in a open court yard. There are deep gouges in the Stone Walls
+and courtyard flagging. There is a large stain of dried blood here.
+   An oil painting hangs on the wall.
+   There is a huge, ugly, Ghoulish Guard here.
+
+> kill guard with sword
+[ Court Yard                                            Score: 76  Moves: 32 ]
+You kill the guard; it vanishes in a cloud of red smoke.
+
+> get sword
+[ Court Yard                                            Score: 76  Moves: 33 ]
+You pick up the golden sword.
+
+> n
+[ Baracks                                               Score: 86  Moves: 34 ]
+You have entered what is obviously a Soldier's Barracks. Rough bunks and a rough table are all the furnishings. The barracks is deserted. There are two doors here. The East door is marked "MEN" while the West door is marked "WOMEN". The Southern exit goes to a court yard.
+
+> w
+[ WOMEN's Bath                                          Score: 96  Moves: 35 ]
+You are in the "WOMAN'S" room. The fixtures are rough yet servicable.
+   There is a Perfume bottle here
+
+> get bottle
+[ WOMEN's Bath                                          Score: 96  Moves: 36 ]
+You pick up the perfume bottle.
+
+> read bottle
+[ WOMEN's Bath                                          Score: 96  Moves: 37 ]
+The Lable says," River rose water "
+
+> e
+[ Baracks                                               Score: 96  Moves: 38 ]
+You have entered what is obviously a Soldier's Barracks. Rough bunks and a rough table are all the furnishings. The barracks is deserted. There are two doors here. The East door is marked "MEN" while the West door is marked "WOMEN". The Southern exit goes to a court yard.
+
+> s
+[ Court Yard                                            Score: 96  Moves: 39 ]
+You stand now in a open court yard. There are deep gouges in the Stone Walls
+and courtyard flagging. There is a large stain of dried blood here.
+   An oil painting hangs on the wall.
+
+> s
+[ Passageway                                            Score: 96  Moves: 40 ]
+You are in a North to East passageway.
+
+> e
+[ Throne Room                                           Score: 96  Moves: 41 ]
+You stand in a throne room. Many battle flags hang from the rafters. The
+great door to the West remains open. Testament to countries and armies
+defeated and conquored.
+   A Massive Throne dominates the room
+
+> push throne
+[ Staircase                                             Score: 96  Moves: 42 ]
+When you touch the throne it swings easily aside revealing a hidden staircase.
+
+You are on a stair case the walls of which are covered in tapestries.
+   Colorful Tapestries hang here
+
+> d
+[ Music room                                           Score: 116  Moves: 43 ]
+You have entered a music room.
+   There is a silver flute here
+   There is a beautiful golden harp here
+   There is a wooden lyre here
+
+> get flute
+[ Music room                                           Score: 116  Moves: 44 ]
+You pick up the silver flute.
+
+> get harp
+[ Music room                                           Score: 116  Moves: 45 ]
+You pick up the golden harp.
+
+> u
+[ Staircase                                            Score: 116  Moves: 46 ]
+You are on a stair case the walls of which are covered in tapestries.
+   Colorful Tapestries hang here
+
+> u
+[ Landing                                              Score: 116  Moves: 47 ]
+You stand on a little landing. It is quite narrow. Stairs continue
+Up and Down.
+   An old man runs his hands up and down your thigh. He Drools lecherously
+
+> u
+[ Bulwark                                              Score: 121  Moves: 48 ]
+You are now on an Bulwark which runs along the side of another tower over
+the courtyard. A stair well opens to the East and Westward is an Archway.
+All other directions are probably fatal.
+   An old Maid here berrates you for tempting her husband on the stairs below
+
+> kill maid with dagger
+[ Bulwark                                              Score: 121  Moves: 49 ]
+You kill the maid; it vanishes in a cloud of red smoke.
+
+> get dagger
+[ Bulwark                                              Score: 121  Moves: 50 ]
+You pick up the silver dagger.
+
+> e
+[ Guard room                                           Score: 121  Moves: 51 ]
+You are in a Guard room. There isn't much here except for a huge red lever
+attached to a rope which leads through the floor. A sign by the lever
+says,"In event of attack, pull lever!"
+   There is a large lever here attached to a rope
+
+> pull lever
+[ Storage room                                         Score: 121  Moves: 52 ]
+As you pull the lever an opening appears in the South wall. You walk through it. You also hear the distand sound of rocks falling.
+
+You are in a musty storage room.
+   The is a large storage chest in the corner
+
+> unlock chest with pendant
+[ Storage room                                         Score: 121  Moves: 53 ]
+You unlock the chest with the pendant.
+
+> open chest
+[ Storage room                                         Score: 171  Moves: 54 ]
+You have opened the chest.
+Inside, you see the following:
+   There is a handsom Prince here. He is wounded. (Providing light)
+
+> get prince
+[ Storage room                                         Score: 171  Moves: 55 ]
+You pick up the wounded prince.
+
+> n
+[ Guard room                                           Score: 171  Moves: 56 ]
+You are in a Guard room. There isn't much here except for a huge red lever
+attached to a rope which leads through the floor. A sign by the lever
+says,"In event of attack, pull lever!"
+   There is a large lever here attached to a rope
+
+> w
+[ Bulwark                                              Score: 171  Moves: 57 ]
+You are now on an Bulwark which runs along the side of another tower over the courtyard. A stair well opens to the East and Westward is an Archway. All other directions are probably fatal.
+
+> w
+[ Landing                                              Score: 171  Moves: 58 ]
+You stand on a little landing. It is quite narrow. Stairs continue
+Up and Down.
+   An old man runs his hands up and down your thigh. He Drools lecherously
+
+> d
+[ Staircase                                            Score: 171  Moves: 59 ]
+You are on a stair case the walls of which are covered in tapestries.
+   Colorful Tapestries hang here
+
+> w
+[ Throne Room                                          Score: 171  Moves: 60 ]
+You stand in a throne room. Many battle flags hang from the rafters. The
+great door to the West remains open. Testament to countries and armies
+defeated and conquored.
+   A Massive Throne dominates the room
+
+> w
+[ Passageway                                           Score: 171  Moves: 61 ]
+You are in a North to East passageway.
+
+> n
+[ Court Yard                                           Score: 171  Moves: 62 ]
+You stand now in a open court yard. There are deep gouges in the Stone Walls
+and courtyard flagging. There is a large stain of dried blood here.
+   An oil painting hangs on the wall.
+
+> turn key
+[ Gallery                                              Score: 171  Moves: 63 ]
+The key unlocks the door. You open it and pass thru. The door closes and locks
+
+You stand in a well lighted Gallery. There are exits East and West The East exit, however is a large door. The door is closed and locked.
+
+> e
+[ Hall way                                             Score: 171  Moves: 64 ]
+You stand in a long East West hallway
+
+> w
+[ Stone staircase                                      Score: 171  Moves: 65 ]
+Stone staircase. The stairs continue Up and Down. A stone archway leads East.
+
+> d
+[ Stone staircase                                      Score: 171  Moves: 66 ]
+The Staircase is made of stone.
+   There is a large mirror attached to the wall
+
+> push mirror
+[ Well                                                 Score: 171  Moves: 67 ]
+As your hand touches the mirror - It suddenly passes completely through the glass. You are suddenly pulled forcably through the mirror and find yourself standing on the opposite side of the wall. The mirror has vanished.
+
+You are on a small ledge inside a deep well. The opening above you is filled
+with dirt and rock. It impassable. There is another ledge just below and
+deeper into the well.
+   There is a metal lamp bolted to the wall (Providing light)
+
+> d
+[ Well                                                 Score: 171  Moves: 68 ]
+Above you is a ledge. Below is darkness. There is the sound of water coming from the abyss below.
+
+> d
+[ Underground river                                    Score: 181  Moves: 69 ]
+You stand, knee deep in flowing water. The water flows from East to West. Just within reach above, there is a stone ledge.
+
+> turn bottle
+[ Cave                                                 Score: 181  Moves: 70 ]
+Tipping the bottle, a few drops spill into the water ... Strangely, the oily liquid flows UP steam instead of down. You decide to follow the path of this amazing liquid and begin to walk East.
+
+You are in a cave. The river joins here flowing from the East and North to flow West.
+
+> n
+[ Cave                                                 Score: 181  Moves: 71 ]
+
+< CAVE >
+You are in a cave. The river flows from South to East
+
+> e
+[ Cave                                                 Score: 181  Moves: 72 ]
+
+< CAVE >
+You are in a cave. The river flows East to West. There are other openings here in other directions.
+
+> e
+[ Cave                                                 Score: 181  Moves: 73 ]
+
+< CAVE >
+You are in a cave. The river flows from South to West.
+
+> s
+[ Cave                                                 Score: 191  Moves: 74 ]
+
+< CAVE >
+You are in a cave. The river flows from North through an Iron Grill East.
+   An iron grill blocks the way. It is solidly bolted to the stone
+
+> play flute
+[ Freedom                                              Score: 241  Moves: 75 ]
+You blow the flute. A magical sound is heard and the grill opens. You step thru and the grill crashes down behind you.
+
+You have reached freedom. You dash across the field toward the forest
+and escape. You have won the game fairly ....
+         * * * * * * * * * * * * * * * * * * *
+         *   C O N G R A T U L A T I O N S   *
+         * * * * * * * * * * * * * * * * * * *
+Please Enter 'Q' to End the game .......................
+
+> q
+[q -> quit]
+
+Are you sure you want to quit?  y
+Your score is 241 (out of 241 possible). You have visited 34 locations (out of 50 in the game)

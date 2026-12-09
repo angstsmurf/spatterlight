@@ -1,0 +1,342 @@
+
+Loading game...
+
+                              DROOLIG AND THE
+
+                                KING'S GOLD
+
+                            A game by Jon Dixon
+
+                  Loosely converted from the BBC ELECTRON
+
+                        (c)COPYRIGHT Jon Dixon 1992
+                    (c)COPYRIGHT NEMESIS SOFTWARE 1992
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+                          DROOLIG AND THE KING'S GOLD
+
+HISTORY
+
+Like all good stories start. Once upon a time,a long, time ago, in a far off distant country. There lived a King, and a dwarf named 'Droolig'. The King his wife the queen, and there beautiful daughter, lived in the most splendid palace. They were happy there and everyone liked them.
+
+The King was very rich and gived lots of money to the poor and needy, and made their lifes a little less miserable. Life went by like this for many years, until the appearence of Droolig.
+
+Droolig was a mean, old, twisted dwarf. He had turned to the dark ways when he was young, and as his consequences he was rejected from the dwarvish clan. Alone and miserable, Droolig set out to cause misery to everyone. Killing animals and burning crops, causing people to starve. To killing princes on quests and leaving princesses to stay captured.
+
+In his dank, dark cave, Droolig planned his evilness. He heard many tales of niceness. Then one day, he heard the tale of the King and his riches. Determined to ruin this man's life, Droolig set out to take the king's gold and turn him to a peasant, like all the rest. With this he set out.
+
+Upon a stormy night, Droolig finally made his way to the palace. He stole in, like any other petty thief, but he had bigger plans. Upon entering the treasure room, even he was amazed at the amount of gold and jewels. This, however did not deter him and he muttered the black magic words to banish the treasure far away.
+
+At the same time a guard, who was on patrol, entered the room, to make a routine check. Droolig suprised and in mid sentence, made a fatal error and banished the treasure and himself under the palace.
+
+PRESENT
+
+Until this day, many moons later, Droolig and the treasure remain in the underground labyrinths of the palace. Many have gone down, but none have returned. The king, now poor and destitute, has sent a notice across the land, that any who kills Droolig and returns the treasure, shall marry his daughter and recieve half of the loot for himself.
+
+   It has been many months, since anyone went down, until now. . .
+
+[Press any key...]
+
+[ Top of stairs                                           Score: 0  Moves: 0 ]
+You are at the top of a flight of stairs, leading off into the darkness below. To the EAST lies a hallway which leads to the throne room.
+
+   One of the palace guards, looking and laughing at you
+
+> d
+[ Middle of Stairs                                        Score: 0  Moves: 1 ]
+Halfway down the stairs you decide wether or not to continue. It is decision time, what should you do. Carry on down or go back up?
+
+> d
+[ Bottom of stairs                                        Score: 0  Moves: 2 ]
+You are now at the entrance to the labyrinth. Everywhere has a dark, dank look and feel. A cold shiver runs up and down your back. There are tunnels leading off to the EAST and SOUTH.
+
+> s
+[ Dungeon                                                 Score: 0  Moves: 3 ]
+You have entered the dungeon. All around lie rusted instruments of torture. The smell is of a very pungent nature. It reeks of burned and rotten flesh. Just like a dungeon should.
+
+   There is an iron bar lying here
+
+> get bar
+[ Dungeon                                                 Score: 0  Moves: 4 ]
+You pick up the iron bar.
+
+> sw
+[ Dungeon Cell                                            Score: 0  Moves: 5 ]
+Upon entering the cell, the smell overpowers you. You thought it was bad out there. Trust me, you do not want to hang around here to long. Straw covers the floor and is covered in rodent droppings.
+
+   A small silver key is lying here
+   There is a large vicious rat here
+The rat seems to be getting angrier.
+
+> kill rat with bar
+[ Dungeon Cell                                            Score: 0  Moves: 6 ]
+You kill the rat; it vanishes in a cloud of red smoke.
+
+> get key
+[ Dungeon Cell                                            Score: 0  Moves: 7 ]
+You pick up the silver key.
+
+> ne
+[ Dungeon                                                 Score: 0  Moves: 8 ]
+You have entered the dungeon. All around lie rusted instruments of torture. The smell is of a very pungent nature. It reeks of burned and rotten flesh. Just like a dungeon should.
+
+> nw
+[ Passageway                                              Score: 0  Moves: 9 ]
+You have entered a passageway, which is covered in a yellow florescent substance. Besides that there is nothing of interest here.
+
+   Flourescent yellow substance is everywhere
+
+> e
+[ Amoury                                                 Score: 0  Moves: 10 ]
+Upon entering the room, you realise that you have entered the armoury. All the hangings and shelves, show where weapons were hung. Now they are empty. Each of the king's knights now gone. Either killed by Droolig or desserted.
+
+   A locked metal cupboard stands in the corner
+
+> unlock cupboard with key
+[ Amoury                                                 Score: 0  Moves: 11 ]
+You unlock the cupboard with the key.
+
+> open cupboard
+[ Amoury                                                 Score: 0  Moves: 12 ]
+You have opened the cupboard.
+Inside, you see the following:
+   A large two handed elven broadsword
+
+> get sword
+[ Amoury                                                 Score: 0  Moves: 13 ]
+You pick up the elven sword.
+
+> w
+[ Passageway                                             Score: 0  Moves: 14 ]
+You have entered a passageway, which is covered in a yellow florescent substance. Besides that there is nothing of interest here.
+
+   Flourescent yellow substance is everywhere
+
+> n
+[ Narrow Passageway                                      Score: 0  Moves: 15 ]
+The passageway here has narrowed, forcing you to crawl on your knees on the floor. The cavern runs in a NORTH/SOUTH direction.
+
+> n
+[ Cavern                                                 Score: 0  Moves: 16 ]
+You have reached a huge cavern. Stalagtites and stalagmites cover the roof and floor. Every noise echoes throughout the entire cave. There are exits to the NORTH, SOUTH, EAST, WEST and SOUTHWEST.
+
+> w
+[ Muddy Maze                                             Score: 0  Moves: 17 ]
+You have entered a maze created from mud. The brown gooey stuff is everywhere, forming the walls of the maze.
+
+> n
+[ Muddy Maze                                             Score: 0  Moves: 18 ]
+Continuing upon your quest you reach another crossroads in the maze.
+
+> w
+[ Muddy Maze                                             Score: 0  Moves: 19 ]
+Still walking, you reach yet another significant turning point in the maze.
+
+> sw
+[ Wizards Room                                           Score: 0  Moves: 20 ]
+A building has been built inside one of the caves. The building has also been destroyed. It looks like it was probably caused by a fire. Upon entering the house the first room, is what used to be a wizards room. All the magical items in this room are now long gone, destroyed with the rest of the house. Only ruins lie here now. Another room lies to the EAST.
+
+   A charred scroll lies here
+
+> get scroll
+[ Wizards Room                                           Score: 0  Moves: 21 ]
+You pick up the burned scroll.
+
+> read scroll
+[ Wizards Room                                           Score: 0  Moves: 22 ]
+The word F--REB--L is all that can be made out.
+
+> e
+[ Purple Room                                            Score: 0  Moves: 23 ]
+You have entered the remnants of large room, which was painted in a purple colour. Not much remains now, except for one wall.
+
+   A large picture hangs on the remaining wall.
+
+> x picture
+[x -> examine]
+[ Purple Room                                            Score: 0  Moves: 24 ]
+This appears to be a picture of the resident. from his outfit, he was either in fancy dress or was a magician. Upon his robe, lies a strange symbol with the word SHAZAAM written in large letters upon the bottom of the symbol. The picture description in the bottom corner says, 'Elbereth of Time & Knowledge'.
+
+> shazaam
+[ Cavern                                                 Score: 0  Moves: 25 ]
+By saying the magic word SHAZAAM, you are suddenly transported to the cavern from whence you started your search to the building.
+
+You have reached a huge cavern. Stalagtites and stalagmites cover the roof and floor. Every noise echoes throughout the entire cave. There are exits to the NORTH, SOUTH, EAST, WEST and SOUTHWEST.
+
+> n
+[ Twisty Passageway                                      Score: 0  Moves: 26 ]
+You are in another part of this complex labyrinth. Exits lead to the NORTH and the NORTHWEST.
+
+> n
+[ Passage                                                Score: 0  Moves: 27 ]
+Another passage, they are starting to look the same. To the WEST lies another maze. This time made of stones. To the EAST lies a green patch.
+
+> w
+[ Stoney Maze                                            Score: 0  Moves: 28 ]
+The maze is made of small stones which have miraculously landed on top of each over to form a maze. The maze leads of in a NORTH, SOUTH, EAST and WEST direction.
+
+> s
+[ Stoney Maze                                            Score: 0  Moves: 29 ]
+Moving aimlessly forward you have once again come across a choice of change in direction.
+
+> w
+[ Stoney Maze                                            Score: 0  Moves: 30 ]
+Still moving aimlessly around. Where now?
+
+> s
+[ Glowing Room                                           Score: 0  Moves: 31 ]
+This room has some strange magical glow. It is well lit, but by no means, is there a source to this strange phenomina.
+
+   A wand is here
+
+> get wand
+[ Glowing Room                                           Score: 0  Moves: 32 ]
+You pick up the wizards wand.
+
+> e
+[ The Haze                                               Score: 0  Moves: 33 ]
+It looks like some strange fog, It swirls everywhere. All that can be made out is a mysterious light coming from the SOUTH.
+
+   There is a haze surrounding you
+
+> s
+[ Passage                                                Score: 0  Moves: 34 ]
+Another passage, they are starting to look the same. To the WEST lies another maze. This time made of stones. To the EAST lies a green patch.
+
+> e
+[ East of Chasm                                          Score: 0  Moves: 35 ]
+The chasm is really a ledge on a very large cavern. You are standing on the ledge, which is covered in damp moss. You can see right over to the west side. The drop must be at least 1000ft. From this, there is no physical way of crossing the gap.
+
+> wave wand
+[ West of Chasm                                          Score: 0  Moves: 36 ]
+The wand casts a magical bridge over which you are able to walk across to the other side. As soon as you step off the bridge vanishes.
+
+You've made it. You have reached the grassy, sunny, west side of the chasm. There is more grass to the NORTH and another ledge to the SOUTH.
+
+   The patch of grass covers the whole floor.
+
+> n
+[ Grassy patch                                           Score: 0  Moves: 37 ]
+This is just a small grassy patch against the walls of the cavern. There is nothing to look at here. It's not the type of place you would open a McDonalds franchise.
+
+   There is a woodsmans axe here
+
+> get axe
+[ Grassy patch                                           Score: 0  Moves: 38 ]
+You pick up the woodsmans axe.
+
+> s
+[ West of Chasm                                          Score: 0  Moves: 39 ]
+You've made it. You have reached the grassy, sunny, west side of the chasm. There is more grass to the NORTH and another ledge to the SOUTH.
+
+   The patch of grass covers the whole floor.
+
+> s
+[ South of Chasm                                         Score: 0  Moves: 40 ]
+Another grassy patch, with a large drop to the bottom. A huge iron ring is lying here, hammered into the ground. A lengthy piece of rope is attached to it.
+
+   An iron ring is lying on the ground.
+   A length of strong rope is attached to the iron ring.
+
+> get rope
+[ Inside a Hole                                          Score: 0  Moves: 41 ]
+You lower yourself gently over the edge of the chasm. Soon enough you run out of rope. To your amazement a hole has been dug into the cliff face and is just right for you to climb into. So you do.
+
+You are inside a small hole which has been cut into the chasm. Steps lead DOWN, and the entrance to the hole is WEST.
+
+> d
+[ Inside a Tree?                                         Score: 0  Moves: 42 ]
+The stone steps are changing into wood, and the walls have also got a barky feel to them. Well no-one said that this labyrinth was normal.
+
+> d
+[ Bottom of Tree                                         Score: 0  Moves: 43 ]
+You have reached the bottom of the tree. A small locked door faces you. Upon the door is a small sign which has a faint familiarity about it.
+
+   A locked door bars your way forward.
+   familiar sign is upon the door
+
+> shazaam
+[ Forest                                                 Score: 0  Moves: 44 ]
+Just like before, saying the magic word SHAZAAM has you magically picked up and transported somewhere else.
+
+You have entered a forest all the trees are interlocked to form tall dark towers. Thorny bushes and hedges, are wrapped around the bottom, making them unclimbable.
+
+> e
+[ Forest                                                 Score: 0  Moves: 45 ]
+The forest seems to be thining out now. The trees are more spaced out. Light seems to be entering the forest, but looking up onto it, there is something suspicious, whatever it is, it is not sunlight.
+
+> e
+[ Clearing                                               Score: 0  Moves: 46 ]
+You have walked into a clearing. Another river flows to the EAST. The clearing has no redeeming features.
+
+   A large oak tree stands upright against the bank of the river.
+
+> cut tree
+[ Clearing                                               Score: 0  Moves: 47 ]
+You hack and slash at the large tree until it tumbles to the ground. The tree
+is tall enough to be used as a makeshift bridge. You bravely stride across
+until you reach the other side.
+   Just in time the bank is unable to take the weight of such a tree and
+starts to crumble. The tree starts to shift and it's within seconds that the
+tree starts to sail down the river.
+
+You are on the other bank, and it's appearence is like that of the other clearing. To the NORTH lies a small wooden hut.
+
+> n
+[ Outside Hut                                            Score: 0  Moves: 48 ]
+The hut is a small wooden affair. In disrepair, but has the look of onw which is lived in. The only entrance into the hut is by a little door.
+
+> in
+[ Inside Hut                                             Score: 0  Moves: 49 ]
+Upon entering the hut you notice an awful stench, the place is covered in rubbish and all manner of dirty plates and pans.
+
+The evil Droolig the Dwarf is staring at you The droolig seems to be getting angrier.
+
+> kill droolig with sword
+[ Inside Hut                                             Score: 0  Moves: 50 ]
+You kill the droolig; he vanishes in a cloud of red smoke.
+
+> w
+[ Treasure Room                                          Score: 0  Moves: 51 ]
+You have found it. The reward for your toil. The king's gold and jewels. It sparkles and gleams, all around, you are unable to contain your joy, and you let out a shout of delight.
+
+   All the kings jewels litter the room.
+   Elbereth the Wizard is standing here
+
+> get jewels
+[ Treasure Room                                          Score: 0  Moves: 52 ]
+You pick up the kings jewels.
+
+> shazaam
+[ Throne Room                                            Score: 0  Moves: 52 ]
+You say the magic word SHAZAAM and as before you are transported through space to another location.
+
+The king is astounded to see you as you appear before him, laden with all his gold and jewels. He jumps up and runs toward you shouting and laughing at the top of his voice. He grabs you and you start to dance a wild happy dance.
+
+While in your merry making, you do not see the entrance, from behind a curtain of the princess. She stands before you, and when you stop spinning you realise who she is, and how beautiful she looks.
+
+She looks at you with passion in here eyes. You are unable to stop looking at here, and you wish to be married at once.
+
+The king looking up from his gold, sees the look you two are giving to each other and calls for the priest to enter at once.
+
+Soon after, you are declared man and wife, and the whole palace is in celebration. Soon the whole kingdom, knows of your exploits and everyone from the lowly peasant to the royal court declare you a hero.
+
+So prince, this is it, you've made it. Married a beautiful princess and got the king's gold. It's all over now.
+
+                                   . . . . .Till next time.
+
+***** You have won! *****
+
+Your score is 0 (out of 0 possible).
+You have visited 36 locations (out of 53 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

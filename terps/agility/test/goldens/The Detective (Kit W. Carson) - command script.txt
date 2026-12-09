@@ -1,0 +1,186 @@
+# The Detective (Kit W. Carson), compiled from source with AGT 1.35.
+# AGT scores visible/carried objects, so every pointed item is kept to the end.
+# Title screen key, then the intro's HIT ANY KEY.
+
+
+# Office 204: keys, knuckles, guns, lock pick; coat pocket has the special key.
+open cabinet
+get silver key
+get brass key
+get knuckles
+unlock drawer with silver key
+open drawer
+get gun
+get coin
+get case
+open case
+get pick
+get coat
+open coat
+open pocket
+get .38 gun
+get special key
+wear coat
+wear knuckles
+west
+north
+# Office 202 (pick), 201 (ledger hides the steel key), 203 (punch the man), 206, 205.
+pick lock with pick
+get candy
+exit
+north
+west
+get ledger
+open ledger
+get steel key
+east
+south
+south
+south
+pick lock with pick
+punch man
+get watch
+exit
+south
+pick lock with pick
+get hammer
+get wrench
+unlock closet with special key
+open closet
+get box
+open box
+get ring
+exit
+south
+unlock lock with special key
+unlock closet with pick
+open closet
+get hat
+get shotgun
+exit
+north
+north
+north
+north
+north
+# Elevator down to the 1st floor.
+push button
+# Janitor closet: rusty bar, scabbard with sword, screwdriver, clipboard.
+open closet
+get scabbard
+open scabbard
+get bar
+get screwdriver
+get clipboard
+# Office 101: the hostile dog needs the .357.
+west
+shoot dog with .357 gun
+east
+south
+unlock lock with special key
+unlock closet with pick
+open closet
+open brown box
+exit
+south
+pick lock with pick
+unlock closet with pick
+open closet
+# Office 104: the cobra needs the shotgun.
+lift lid
+shoot cobra with shotgun
+exit
+south
+# Office 103 (Big Bets): steel key opens cabinet and safe.
+pry lock with bar
+unlock closet with pick
+open closet
+unlock cabinet with steel key
+open cabinet
+unlock safe with steel key
+open safe
+get black book
+open black book
+get paper
+exit
+south
+# Sidewalk trash cans: bloody rag, and the stubby key for the closet in 201.
+open brown can
+get newspaper
+open newspaper
+get rag
+open bent can
+open bad garbage
+get stubby key
+north
+north
+north
+north
+push button
+west
+# Office 201: the body in the trunk. Shed zero-point items first, or the wallet is too heavy.
+unlock closet with stubby key
+open closet
+open trunk with bar
+open suit
+open inside pocket
+eat candy
+drop watch
+drop newspaper
+drop ledger
+wear hat
+wear ring
+wear scabbard
+get envelope
+get wallet
+open envelope
+get letter
+open wallet
+get card
+# Back down to the street; chips, and two beers to see the other two bar rooms.
+east
+push button
+south
+south
+south
+south
+south
+get chips
+buy beer
+drink beer
+buy beer
+drink beer
+north
+# Alleys (the dirty mugger needs the .357), then the streets (the mean mugger needs the .38).
+east
+south
+south
+south
+south
+shoot mugger with .357 gun
+north
+north
+north
+north
+north
+west
+north
+north
+east
+north
+shoot mugger with .38 gun
+west
+west
+west
+west
+south
+east
+north
+south
+south
+south
+east
+# Ring the number from Wilkes's letter and hand the letter to the police.
+put coin in phone
+279-5972
+put letter in hand

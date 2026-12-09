@@ -1,0 +1,12 @@
+# Kithe #14 (Mistigris e-mag, AGT 1997) - WON 0/0. No metacommands and no score: the win is pure
+# geography. Through the free-standing door to the Hallway, into the Computer Room, ENTER through the
+# goggles to the issue's menu screen, then DOWN ("GET DOWN") to room 99, Freedom!
+# (ENTER, not IN: bare IN is an AGiliTy convenience that RUN.EXE does not take.)
+# Title screen, then the intro's HIT ANY KEY.
+
+
+s
+s
+nw
+enter
+d

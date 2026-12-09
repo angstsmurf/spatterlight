@@ -796,7 +796,6 @@ Rows of empty desks fill the room.
                           DEHYDRATED ART CRITICS
                      Surprise your friends with these
                          AMAZING NATURAL MARVELS
-      A gray pellet is here (in the box)
 
 > open box
 [ Library study area                                   Score: 31  Moves: 108 ]
@@ -1074,9 +1073,7 @@ Time passes...
 > wait
 [ The Parser Cave                                     Score: 111  Moves: 147 ]
 The troll drops a cornflakes packet.
-A family-size cornflakes packet is here.
-      A Sophisticated Parser - only given away in family size packets - is here.
- (in the packet)Time passes...
+A family-size cornflakes packet is here.Time passes...
 
 > examine packet
 [ The Parser Cave                                     Score: 111  Moves: 148 ]

@@ -1,0 +1,70 @@
+# WINS: 137/137. Drink NoBlow before the stomach timer, light the tube from the closet, wake the android,
+# spray the mold, cut the bagel with the gold key; on the bridge, transform the android so the beast eats the
+# werewolf (drops the code paper), restore it, identify as "fiasco", land, exit with code 7621, open the tin can.
+# Blank lines after "up", "turn switch" and "north" answer the score-rank [Press any key...] prompts.
+
+
+open mirror
+get bottle
+open bottle
+drink bottle
+push button
+open door
+south
+west
+unlock door with straight key
+open door
+get tube
+get tin can
+get green can
+drop bottle
+down
+push green button
+pull cord
+up
+
+east
+east
+east
+up
+unlock door with gold key
+open door
+fire green can at mold
+down
+west
+west
+west
+north
+north
+unlock door with round key
+open door
+north
+get pistol
+get bagel
+cut bagel with gold key
+south
+turn switch
+west
+southwest
+open door
+south
+fire pistol at android
+turn switch
+
+fire pistol at beast
+get paper
+read paper
+push big button
+fiasco
+pull lever
+north
+
+northeast
+east
+east
+open hatch
+push square button
+7621
+open tin can with opener
+# Return for the [Press any key...] before the win text
+

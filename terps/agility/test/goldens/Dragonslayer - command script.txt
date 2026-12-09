@@ -1,0 +1,107 @@
+
+
+get scroll
+# The bell cord is the street's special: it lets you into the gate house.
+pull cord
+open can
+get meat
+e
+e
+# Each creature dies to one particular object (agtout "Weap").
+attack wizard with scroll
+get scroll
+# Art Gallery (10 points), then up to the torture chamber for the torch.
+s
+n
+n
+d
+e
+get torch
+s
+get gong
+get chime
+n
+e
+get drum
+w
+w
+u
+u
+n
+get all
+s
+u
+get plate
+turn plate
+e
+d
+s
+e
+shoot crossbow at eunuch
+# The gong opens the harem; each act moves to the next harem room.
+play gong
+get scimitar
+pull veil
+push pillow
+turn body
+play breast
+pull hips
+# The girl is the light for the river and caverns past the grate.
+get girl
+w
+w
+w
+d
+e
+s
+d
+throw meat at fish
+turn valve
+get key
+pull lever
+u
+n
+w
+turn key
+# Caverns: 40 W 43 W 42 W 41 N 38 W to the beach.
+w
+w
+w
+w
+n
+w
+s
+get bone
+turn bone
+n
+n
+n
+u
+u
+u
+# The spear bridges the gap; the sword-in-the-fire route is not needed.
+push spear
+u
+shoot bone at dragon
+push chains
+# The princess would put the load over the weight limit: leave the torch.
+drop torch
+get princess
+get note
+read note
+d
+push trunk
+d
+d
+d
+d
+s
+e
+n
+s
+s
+e
+e
+u
+push princess
+w

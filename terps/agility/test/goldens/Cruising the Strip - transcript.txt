@@ -1,0 +1,257 @@
+
+Loading game...
+
+                             CRUSING THE STRIP
+                                     BY
+                            MISTRESS CLEO TAURUS
+
+                                    AND
+
+                                    SIR1
+
+                                NO ONE ELSE
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamew
+
+[ Your Bedroom                                            Score: 0  Moves: 0 ]
+You are standing naked before your mirrored dresser.  On the dresser and in the closet (are you?) are the following:
+
+   A black leather wallet
+   A Mennen Speed Stick
+   A 9-inch leather toy
+   A clean red hankerchief
+   A clean black hankerchief
+   A stylish Levi's Jean Jacket
+   A Leather Jacket made at Mr. S Products
+   A very worn-out pair of blue jeans
+   Faded gray cords
+   An ordinary white tshirt
+   An ordinary black tshirt
+
+> wear whip
+[ Your Bedroom                                            Score: 0  Moves: 1 ]
+You put on the whip.
+
+> wear leather jacket
+[ Your Bedroom                                            Score: 0  Moves: 2 ]
+You put on the jacket.
+
+> wear blue jeans
+[ Your Bedroom                                            Score: 0  Moves: 3 ]
+You put on the jeans.
+
+> wear white tshirt
+[ Your Bedroom                                            Score: 0  Moves: 4 ]
+You put on the tshirt.
+
+> get wallet
+[ Your Bedroom                                            Score: 0  Moves: 5 ]
+You pick up the black wallet.
+
+> look
+[ Hideaway                                                Score: 0  Moves: 6 ]
+A Cab arrives and takes you to the "HIDEAWAY"
+
+You are in the Hideaway.  You have heard that people into leather and uniforms occasionally show up at this bar.  You can exit the bar to the north.
+
+   You see a normal looking pool table
+   A cigarette machine that has a sign the reads "BOOTRACK" (mean anything to you)
+   You notice a ordinary jukebox
+
+> open wallet
+[ Hideaway                                                Score: 0  Moves: 7 ]
+"Who's birthday is it tonight?"
+
+You have opened the wallet.
+Inside, you see the following:
+   paper money
+
+> get money
+[ Hideaway                                                Score: 0  Moves: 8 ]
+You pick up the paper money.
+
+> n
+[ NEWHALL                                                 Score: 0  Moves: 9 ]
+You turn to your left to see SLUG'S mascot singing at the top of his lungs "There's no business like show business"
+
+You find yourself on Newhall, to the West is the railroad yard, to the south is the Hideaway, to the northwest is the "STRIP".  You feel like going somewhere.
+
+> nw
+[ 641                                                    Score: 0  Moves: 10 ]
+Your in 641.  Southeast is Newhall, West is Julian, and to the North is El Camino.
+
+> w
+[ Julian                                                 Score: 0  Moves: 11 ]
+Your peering to your right and see Mistress Cleo Taurus with her hands wrapped tightly around a man's throat shaking him vigorously and SHOUTING
+"LISTEN ASSHOLE I'M A LESBIAN AND WE'RE GONNA SEE WHAT KIND OF A SHOT-PUT YOU
+MAKE!!"
+
+Your on Julian. To the east is 641, and to the west is Renegades.
+
+> w
+[ Renegades                                              Score: 0  Moves: 12 ]
+Your in a sleazy bar called Renegades.  To the east is Julian, and to the west is W. Santa Clara.
+
+> w
+[ W. Santa Clara                                         Score: 0  Moves: 13 ]
+Your on the corner.  Looking to the south you see your favorite country bar Jus' Country, to the north you see the Alameda.
+
+   You see a lighter shinning from the streetlights
+
+> get lighter
+[ W. Santa Clara                                         Score: 0  Moves: 14 ]
+You pick up the cigarette lighter.
+
+> e
+[ Renegades                                              Score: 0  Moves: 15 ]
+Your in a sleazy bar called Renegades.  To the east is Julian, and to the west is W. Santa Clara.
+
+> e
+[ Julian                                                 Score: 0  Moves: 16 ]
+You see a very drunk man approach Steve L. and stutters "Are you aaaaa (hiccup) rrreal cop?"
+
+Your on Julian. To the east is 641, and to the west is Renegades.
+
+> e
+[ 641                                                    Score: 0  Moves: 17 ]
+Your in 641.  Southeast is Newhall, West is Julian, and to the North is El Camino.
+
+> se
+[ NEWHALL                                                Score: 0  Moves: 18 ]
+You find yourself on Newhall, to the West is the railroad yard, to the south is the Hideaway, to the northwest is the "STRIP".  You feel like going somewhere.
+
+> s
+[ Hideaway                                               Score: 0  Moves: 19 ]
+You are in the Hideaway.  You have heard that people into leather and uniforms occasionally show up at this bar.  You can exit the bar to the north.
+
+   You see a normal looking pool table
+   A cigarette machine that has a sign the reads "BOOTRACK" (mean anything to you)
+   You notice a ordinary jukebox
+
+> buy cigarettes
+[ Hideaway                                               Score: 0  Moves: 20 ]
+You receive a pack of Marlboro
+
+> n
+[ NEWHALL                                                Score: 0  Moves: 21 ]
+You find yourself on Newhall, to the West is the railroad yard, to the south is the Hideaway, to the northwest is the "STRIP".  You feel like going somewhere.
+
+> nw
+[ 641                                                    Score: 0  Moves: 22 ]
+Your in 641.  Southeast is Newhall, West is Julian, and to the North is El Camino.
+
+> w
+[ Julian                                                 Score: 0  Moves: 23 ]
+Your on Julian. To the east is 641, and to the west is Renegades.
+
+> w
+[ Renegades                                              Score: 0  Moves: 24 ]
+Your in a sleazy bar called Renegades.  To the east is Julian, and to the west is W. Santa Clara.
+
+> buy drink
+[ Renegades                                              Score: 0  Moves: 25 ]
+Help us-We need one more person to hold down John E. for his birthday spanking
+
+You give the bartender $1.50 and go about your business
+
+> s
+[ RESTROOM                                              Score: 50  Moves: 26 ]
+You turn to your left to see SLUG'S mascot singing at the top of his lungs "There's no business like show business"
+
+RESTROOM
+You smell a stench.  You see a hole carved between the stalls and a eyeball
+looking at you.  In a few moments a person is standing near you.
+   A good looking groupie is following you.
+
+> n
+[ Renegades                                             Score: 50  Moves: 27 ]
+Your in a sleazy bar called Renegades.  To the east is Julian, and to the west
+is W. Santa Clara.
+   A good looking groupie is following you.
+
+> w
+[ W. Santa Clara                                        Score: 50  Moves: 28 ]
+Your on the corner.  Looking to the south you see your favorite country bar Jus' Country, to the north you see the Alameda.
+
+   A good looking groupie is following you.
+
+> s
+[ Jus' Country                                          Score: 50  Moves: 29 ]
+You are in Jus' Country, the band is playing (awful as usual).  To the south
+is a bar stool.
+   A good looking groupie is following you.
+
+> s
+[ Jus' Country Bar Stool                                Score: 50  Moves: 30 ]
+The band has just taken a break and the jukebox is begging to be played. Joseph asks "What can I get you?"
+
+   You notice the jukebox
+   You feel very thirsty
+   A good looking groupie is following you.
+
+> buy drink
+[ Jus' Country Bar Stool                                Score: 50  Moves: 31 ]
+You give the bartender $1.50 and go about your business
+
+> n
+[ Jus' Country                                          Score: 50  Moves: 32 ]
+You are in Jus' Country, the band is playing (awful as usual).  To the south
+is a bar stool.
+   A good looking groupie is following you.
+
+> n
+[ W. Santa Clara                                        Score: 50  Moves: 33 ]
+Your on the corner.  Looking to the south you see your favorite country bar Jus' Country, to the north you see the Alameda.
+
+   A good looking groupie is following you.
+
+> n
+[ Alameda                                               Score: 50  Moves: 34 ]
+You are standing on the Alameda. Looking to the
+south you see W. Santa Clara, to the east you see a bunch of dykes going in and
+out of the Savoy. ( a few of the women are clad in leathers).
+   You and a bunch of streetwalkers are standing on the corner
+   A good looking groupie is following you.
+
+> e
+[ Savoy                                                 Score: 50  Moves: 35 ]
+You hear grunting and snorting noises cuming from nearby
+
+You are at a Women's
+ bar called the Savoy. $2.00 says the women at the door, you
+pay and enter quickly.  You see a bartender with a poofy doo.
+   A good looking groupie is following you.
+
+> nw
+[ MENS RESTROOM                                         Score: 50  Moves: 36 ]
+You turn to your left to see SLUG'S mascot singing at the top of his lungs "There's no business like show business"
+
+MENS RESTROOM
+A exceptionally clean john.
+   The sink looks interesting
+   A good looking groupie is following you.
+
+> light cigarette
+[ MENS RESTROOM                                         Score: 50  Moves: 37 ]
+I wish there was a hot and horny person in here with me
+
+> look
+
+MENS RESTROOM
+A exceptionally clean john.
+   The sink looks interesting
+   A good looking groupie is following you.
+
+***** You have won! *****
+
+Your score is 50 (out of 50 possible).
+You have visited 13 locations (out of 16 in the game)
+
+Would you like to restart, restore, undo, or quit? quit

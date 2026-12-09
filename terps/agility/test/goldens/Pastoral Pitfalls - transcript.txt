@@ -796,10 +796,7 @@ Backyard
 
 > examine house
 [ Backyard                                             Score: 90  Moves: 116 ]
-The dog house is your first (and probably last) carpentry project.  It may
-be a little uneven and full of holes, but Viking usually ends up sleeping
-in the boys' bedroom anyway.
-      There is a slightly chewed-up leather wallet here. (in the house)
+The dog house is your first (and probably last) carpentry project.  It may be a little uneven and full of holes, but Viking usually ends up sleeping in the boys' bedroom anyway.
 
 Surprisingly, you find an old, beat-up wallet lying in here.
 

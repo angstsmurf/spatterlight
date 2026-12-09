@@ -1,0 +1,139 @@
+
+Loading game...
+
+                         ╒────────────────────────╕
+                         │         kithe          │
+                         │   ├├╪╠╠       ┬┐╪╠     │
+                         │   ┤├╪╠╠     .│╠┤╠      │
+                         │   ├├┤┼╣   .│╠l┴        │
+                         │    │╪╪╠╣.┬╪            │
+                         │    ┤┤╪╣╣ `┴┤╪╦,        │
+                         │    │├╪╪╣    │├╪╠,      │
+                         │     ├├╪╣╠    `│╪╠╠     │
+                         │     │┤╪╣╣     `│╪╠╠    │
+                         │     ┤├╪╪╠      `┴╪╠╢we │
+                         ⌡     issue          14  ⌡
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+It surrounds you... it consumes you.  Swirling thick around your ankles like a stubborn pair of underwear, you find yourself quite in the thick of it, of this strange and arcane fog - this eldrich and arcane mist.
+
+Shaking your head, you try to reconstruct the events that lead you to this juncture in surreality.
+
+You do remember downloading the Mistigris 3 year anniversary pack.
+
+What a bitch.  It was so huge, and there was so little ansi in it. But there was this huge archive purportedly containing an e-mag.
+
+Puzzling.
+
+Anxious to see perhaps if this mag justified the ridiculous size of the pack, you opened it up and ran it.
+
+And here you are now, waist deep in some nasty magical fog.
+
+You're pretty sure your computer shouldn't be reacting in this manner, even if it has been running kind of funny since you tried out those old warez.  This is no tai-pan virus, you fear.
+
+Maybe if you look around you can make some order out of this chaos.
+          --- HIT ANY KEY ---
+
+[ I'm sure you'll be missed...                            Score: 0  Moves: 0 ]
+The mists surround you, swirling this way and that -- white and gray, dancing about on conflicting winds, obscuring your vision. Ghosts, as lost as you, flicker through your peripheral vision, calling softly in voices too soft to be heard. The ground is difficult and unseen -- hard, jagged rocks sticking out invisibly, threatening to trip you.
+
+You may wander to the east, to the west, to the north, and to the south.
+
+> s
+[ Gateway to... ?                                         Score: 0  Moves: 1 ]
+The mists surround you, swirling this way and that -- white and gray, dancing about on conflicting winds, obscuring your vision. Ghosts, as lost as you, flicker through your peripheral vision, calling softly in voices too soft to be heard. The ground is difficult and unseen -- hard, jagged rocks sticking out invisibly, threatening to trip you.
+
+You brush away the spiderweb strands in front of you, and find yourself confronted with a free-standing door; it appears to be of oak, with a well-polished gold doorhandle. It appears to be the same on both sides -- perhaps it opens both ways?
+
+You may wander to the north, to the west, to the east, and through the door to the south.
+
+> s
+[ Hallway                                                 Score: 0  Moves: 2 ]
+A grandiose example of 18th century Baroque architecture, this Great Hall towers above you -- buttresses flying here and there, reaching up, up, up to touch at the top of the supporting arches of the room. The room's five walls are lined with doors -- doors here, doors there, doors everywhere, along with a great display of assorted knicknacks and scallywags and whotsits and whosats.
+
+In the middle of the hall, you espy a magnificent spiral staircase; it glitters gold and silver, wrapping upwards like a clockwork snake around a tree of sculpted granite who's branches scar the ceiling as they spread outward. The staircase's end is never quite in sight, no matter which way you turn -- at it's bottom, the stairs continue underground, burrowing into the earth like a corkscrew.
+
+There are working doors to the north-east, north, north-west, west,
+south-west, south, and east. There is a suspicious-looking door in the far
+north-east corner, which has been boarded up and appears abandoned and
+unused. Furthermore, you may ascend or descend the staircase.
+   A tasteful female nude statue sits in the corner, waving armless to the past.
+   Spidery words and hieroglyphs circle the belly and navel of the statue.
+   A faded sign hangs from the handle of the door to the north.
+   There is a bulletin board here, reading "Meats," bristling with notes.
+    A curious feline constructed of metal rests in the corner.
+
+> nw
+[ Computer Room (aka the "Matrix                          Score: 0  Moves: 3 ]
+This room is the ultimate phreak phantasy: white walls, white linoleum, white ceiling; the room is perfectly clean, perfectly clear of any static electricity -- your vision blurs as you are de-gaussed. After all, you wouldn't want to damage... the equipment.
+
+The whole room is set up around a central monitor and keyboard -- from it, wires erupt like tidalwaves, attaching to ceiling sockets, ceiling fans, printers, harddrives, and strange stereophonic devices. Reel-to-reel microrecorders line the north wall, and something that looks suspiciously like the Bat-Computer spits out decimals of Pi at an alarming rate.
+
+You can leave this haven of the hardc0re through a door to the south, but
+the strange goggles lying near the computer hint at a different sort of
+escape.
+   A familiar computer sits before you, waiting to be used.
+
+> enter
+[ Kithe Issue #14                                         Score: 0  Moves: 4 ]
+      │ FEATURES │   MIST  │   KITHE   │  STANDARD  │  ET CETERA... │
+-──── ┼ ─────────┼ ────────┼ ──────────┼ ───────────┼ ──────────────┼-─────────
+ PUSH │  part d  │ members │   about   │ ascii wars │ pronunciation │   ─
+-──── ┼ ─────────┼ ────────┼ ──────────┼ ───────────┼ ──────────────┤-─     -
+ PULL │   i-net  │  sites  │   music   │ getting in │ wolf's wisdom │   -
+-──── ┼ ─────────┼ ────────┼ ──────────┼ ───────────┼ ──────────────┤ ─     ─
+ PLAY │   judge  │   news  │ checklist │   groups   │    taglines   │   ─
+-──── │ ─────────┼ ────────┼ ──────────┼ ───────────┼ ──────────────┼-─────────
+
+      ┴          ┴         ┴           ┴            ┴               ┴
+   ((this issue of kithe (number fourteen) appears courtesy of mistfunk 1997))
+
+      ┬          ┬         ┬           ┬            ┬               ┬
+──────┴──────────┴─────────┴───────────┴────────────┴───────────────┴──────────
+
+> d
+[ Freedom!                                                Score: 0  Moves: 4 ]
+From: Hippy
+Subj: Freedom
+
+I'm finally completely and totally free, running after a lifestyle that can easily (sorta) support itself. I feel like I'm bragging, but I've been after this freedom for far too long. Anyone who moves out at 18 probably wont appreciate being hounded and somewhat controlled and the being set free like I do. I've been totally free, but the lifestyle didn't support itself. Dont get me wrong, I wouldn't give up the experience for anything, but being 27 years old with a 10 oclock lights out time is far too army for this hippy. Now I can do anything. And I am. I'm back in school, I come home to a beautiful woman who loves me and whom I love. This is a beautiful thing, boys and girls.
+
+Freedom. I love this shit. Gimme some more. I feel powerful as Heracles. With a little more breathing room than Atlas could ever hope for. People are asking me my opinion on some tough subjects, all related to Psychology. My first love. I can usually pin someones personality type in about 10-15 minutes, if I choose to pay that much attention. I can choose to do anything. I can stand in my front window and whack off if I so choose. Not that I have...yet. I've got school and work within walking distance, the cold beer and wine store is 2 minutes each way walking. I like to run though. There's a big field right across the street where I can take my sticks and go nuts in the sun. I can play any music I want at any time. I can be civilized or barbaric. I can wrap myself in saran wrap and roll around on the floor. I can act out scenes from any Shakespearean play and change anything I dont happen to like.
+
+Fuck proper. Fuck etiquette. Fuck everything even though I love it all. Fuck me. I love this life.
+
+Damn moths are everywhere in this apartment, but the cat finds them quite tasty. I just bought a tree because I happened to like it. Bast has seen it, it's cool. She drew pictures of both me and it, She's quite free that way, and I glued them to the pot the tree is in. It's a weeping ficus, which is good. I like figs.
+
+        Time to sleep and dream good dreams. G'night folks.
+
+...
+
+f       r       e       e       d       o       m
+
+..
+
+And congratulations!  You have "won" whatever paltry prize there may have been to be had in this issue of Kithe the game, though it didn't require anything beyond geographical positioning.  You didn't have to solve any puzzles, but you did have to be a sharp observer and critical thinker nonetheless.
+
+If you enjoyed this product, please don't hesitate to mail cthulu@berlin.infomatch.com and tell him all about it.  He'll be surprised to hear that people made it this far, especially considering the amount of material they'd have had to slog through to get the hints.
+
+In other related news, Mistigris is looking for coders willing to code e-mags on a semi-regular basis. 8)
+
+Congratulations once again on having had the patience to sift through all of this content.  Hopefully, you'll have found a few gems in the rough along the way.
+
+...
+
+***** You have won! *****
+
+Your score is 0 (out of 0 possible).
+You have visited 6 locations (out of 43 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

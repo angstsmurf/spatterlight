@@ -1,0 +1,170 @@
+# Pirate's Adventure (AGT, David Malmberg): full route, both treasures, 100/100.
+# Blank line: title screen.
+
+get crackers
+get rum
+wear sneakers
+go stairs
+get book
+get book
+go passage
+e
+get torch
+open bag
+get matches
+w
+w
+read book
+go window
+yoho
+drop book
+e
+go shack
+give rum to pirate
+give crackers to parrot
+w
+e
+go path
+go crack
+light torch
+go shed
+get hammer
+get wings
+n
+go crack
+extinguish torch
+go path
+w
+w
+drop wings
+drop torch
+drop matches
+get book
+yoho
+enter
+go passage
+e
+get rum
+drink rum
+w
+w
+go stairs
+get nails
+get rug
+drop rug
+get keys
+go stairs
+go window
+yoho
+drop book
+drop hammer
+drop nails
+get wings
+go lagoon
+wait
+wait
+n
+get water
+get fish
+s
+s
+drop wings
+get torch
+get matches
+e
+e
+light torch
+go cave
+d
+give fish to crocodiles
+drop bottle
+unlock door
+go hallway
+e
+go shed
+get shovel
+n
+get lumber
+get sails
+w
+go pit
+u
+w
+extinguish torch
+w
+w
+drop lumber
+drop sails
+drop torch
+drop matches
+e
+go shack
+unlock chest with keys
+open chest
+get map
+get plans
+w
+w
+get wings
+go lagoon
+dig
+s
+drop all
+build ship
+get book
+yoho
+enter
+go passage
+e
+wake pirate
+w
+w
+go window
+yoho
+drop book
+get shovel
+get map
+get wings
+get hammer
+go lagoon
+go ship
+wait
+set sail
+go ashore
+dig
+# the pirate takes the dug-up rum to the graveyard during this turn
+look
+s
+e
+go 30
+dig
+get box
+drop shovel
+n
+# the parrot drives off the snakes
+wait
+get doubloons
+s
+w
+wake pirate
+n
+go dinghy
+set sail
+# the tide must be coming in to sail; waiting turns it
+wait
+set sail
+go ashore
+s
+open box
+open box
+get stamps
+drop box
+drop hammer
+get book
+yoho
+enter
+go stairs
+drop stamps
+drop doubloons
+score
+q

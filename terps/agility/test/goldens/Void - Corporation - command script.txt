@@ -1,0 +1,85 @@
+
+
+w
+get triangle
+e
+e
+get slab
+se
+get software
+fire agent with pistol
+get leaflet
+nw
+w
+s
+se
+get matchbox
+open matchbox
+get white software
+nw
+n
+n
+get tablet
+nw
+n
+e
+get silver tablet
+ne
+get torch
+fire cyberpunk with pistol
+sw
+w
+s
+se
+s
+e
+turn on torch
+ne
+get brochure
+sw
+w
+n
+# The fan (weight 99) can only be carried alone; it is the light source the
+# Electronics Room needs, so leave everything here and fetch it.
+drop all
+nw
+n
+w
+get fan
+e
+s
+se
+ne
+# Fan stays here: it cannot be carried with anything else (300 points lost).
+drop fan
+get black software
+sw
+get all
+nw
+n
+w
+get shotgun
+e
+e
+ne
+# This one is bulletproof against the pistol.
+fire cyberpunk with shotgun
+ne
+se
+get monorail brochure
+# The monorail station's special exit: turn the key object.
+turn white software
+get lychee brochure
+s
+s
+s
+# Push the FMI badge in view of the robot.
+push triangle
+u
+get gold slab
+d
+e
+turn gold slab
+inventory
+score
+turn black software

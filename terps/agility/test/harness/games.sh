@@ -1,6 +1,6 @@
 # The walkthrough table, sourced by run_walkthroughs.sh.
 #
-# play <label> <game file under games/> <golden title> <win marker> <status>
+# play <label> <game file under games/> <golden title> <win marker> <status> [<script title>]
 #
 # <status> is where the script gets to: WON (a win), PARTIAL (furthest point
 # reached; not yet a win) or NOWIN (the game has no win), then the score
@@ -78,6 +78,12 @@ play dudley 'dudley/DUDLEY.D$$' 'A Dudley Dilemma 1.2' 'VNIVERSITAS HARVARDIANA'
 
 # Full score. Party-animal token comes via AskQuestion so the 1.2
 # actor-command bug does not
+# archive.org release between 1.2 and 3.0: the 1.2 route with 2.0's changed
+# puzzles (hairball for the brass key, conundrum for the Hansons, token by
+# answering "charley", no "click"). Graduation needs score exactly 160;
+# z padding keeps it on the fixed RNG sequence
+play dudley2 'dudley2/DUDLEY.D$$' 'A Dudley Dilemma 2.0' 'VNIVERSITAS HARVARDIANA' 'WON 200/200'
+
 play dudley3 'dudley3/DUDLEY.D$$' 'A Dudley Dilemma 3.0' 'VNIVERSITAS HARVARDIANA' 'WON 200/200'
 
 # all treasures + all PlusScore puzzles; game's own total exceeds its stated
@@ -683,3 +689,171 @@ play stcadv 'stcadv/STCADV.D$$' 'The Spelunker'\''s Tremendous Cave Adventure' '
 
 # (the 50 are two creatures that must be killed)
 play zimlab 'zimlab/ZIMLAB.D$$' 'Zim Greenleaf'\''s Laboratory' 'Thank you for wishing to return' 'WON 1821/1871'
+
+# Other releases of the games above, won by the same command script (the
+# sixth field names it); each keeps its own transcript.  See GAMES.md,
+# "Versions and duplicates".
+play agtk1988-alice 'agtk1988/ALICE.D$$' 'The Adventures of Alice [1988 AGT disk]' 'Mama and Papa step out of the house' 'WON 272/272' 'The Adventures of Alice Who Went Through the Looking-Glass'
+play agtk1988-crusade 'agtk1988/CRUSADE.D$$' 'Crusade [1988 AGT disk]' 'You marry the princess and live happily ever after' 'WON 400/1000' 'Crusade'
+play agtk1988-cave 'agtk1988/CAVE.D$$' 'Colossal Cave Adventure [1988 AGT disk]' 'burying the Dwarves in the rubble' 'WON 350/350' 'Colossal Cave Adventure (350 points)'
+play cave_ia 'cave_ia/CAVE.D$$' 'Colossal Cave Adventure [archive.org CAVE-AGT]' 'burying the Dwarves in the rubble' 'WON 350/350' 'Colossal Cave Adventure (350 points)'
+play hugecave_ia 'hugecave_ia/HUGECAVE.D$$' 'Adventure in Humongous Cave [archive.org HUGECAVE]' 'You have now completed your quest for treasure!' 'WON 1000/1000' 'Adventure in Humongous Cave'
+play hurry93 'hurry93/HURRY.D$$' 'Hurry! Hurry! Hurry!! [1993]' 'Congratulations!  You have won the game.' 'WON 440/450' 'Hurry! Hurry! Hurry!!'
+play cdadvt 'cdadvt/CLIFF.D$$' 'Cliff Diver 1 [1991 shareware]' '***** You have won! *****' 'WON 450/450' 'Cliff Diver 1'
+play muna137 'muna137/MUNA.D$$' 'The Pyramid of Muna 1.37' 'you discern a single word, "Hun"' 'WON 360/365' 'The Pyramid of Muna'
+
+# Malmberg's Master's Edition sample, compiled here with MCOMPILE 1.56 (route
+# from PIRATE.AGT). Both treasures score while held; SCORE in the London
+# apartment with them ends it. The "look" after digging up the rum on
+# Treasure Island is the pirate's 80% rum grab, tied to the RNG sequence.
+# The parrot's lines print cut short (check the chest!") because MCOMPILE
+# compiled each PrintMessage [label] whose label holds a quote as inline text
+# from the quote on; MRUN.EXE 1.56 in DOSBox-X prints the same cut lines
+play pirate 'pirate/PIRATE.D$$' "Pirate Adventure [AGT Master's Edition]" 'You are also a winner!' 'WON 100/100'
+
+# Malmberg's Master's Edition sample, compiled here with MCOMPILE 1.56 (route
+# from ADVLAND.AGT). The lamp starts empty: oil from the Dismal Swamp. 100 is
+# the ceiling: the hot and cold firestone are two 8-point nouns and only one
+# exists. SCORE typed in the swamp at 100 ends it
+play advland 'advland/ADVLAND.D$$' "Adventureland [AGT Master's Edition]" 'You are also a winner!' 'WON 100/108'
+
+# archive.org shareware release (Classic runtime): same map and treasures as
+# the IF Archive release, own script. No PRINT FORM in this runtime (its 10
+# points are the gap); Witt's end east needs two tries under the seed; CMD 678
+# "feed bear" destroys the red apple even when deposited, so "throw food"
+play hugecave_sw 'hugecave_sw/HUGECAVE.D$$' 'Adventure in Humongous Cave [1990 shareware]' 'You have now completed your quest for treasure!' 'WON 990/1000'
+
+# Humongous Cave renumbered with Windows joke rooms; the Classic runtime has
+# no PRINT FORM (the 10 missing points). A dwarf's axe blocks the Awkward
+# canyon under the seed (extra "e"); Witt's end east is 20% (CMD 136)
+play wincave 'wincave/WINCAVE.D$$' 'Windows Humongous Cave' 'SECRET WORD #10 -- TURPITUDE' 'WON 990/1000'
+
+# Colossal Cave retitled by search-and-replace of "Treasure" with "'orbs'" in
+# the source (the release's BAJORAN.CMD), which broke it: IsCarrying'orbs' 5
+# compiled as IsCarrying <5:Forest> and Send'orbs'sToRoom was dropped, so the
+# pirate never steals and the chest never appears. DA1's treasure room is
+# 3000 (no such room), so treasures score only while in view: the release's
+# own RUN.EXE (AGT 1.5) in DOSBox-X, restored from a #classicsave of this
+# end position, also shows 270 inside the building and 60 at the end of the
+# road. The closing needs ScoreGT 271, as in Cave; a fair route tops out at
+# 270 (14 treasures piled in the building, plus every one-time bonus)
+play bajoran 'bajoran/BAJORAN.D$$' 'Bajoran Mercenary Adventure' 'Your score is 270 (out of 350 possible)' 'PARTIAL 270/350'
+
+# Mark Welch's In the Year 2093, the SAMPLE game on the 1988 AGT disk; full
+# 15 (rooms 3, 9, 12, 16, the RT module, and 10 for the escape-pod room 18).
+# The wolf's death drops the crowbar, which is the light in room 4.
+play agtk1988-sample 'agtk1988/SAMPLE.D$$' 'In the Year 2093' 'You emerge from the pod to find the sun shinning brightly' 'WON 15/15'
+
+# Kithe #14 (Mistigris e-magazine, 1997): no metacommands and no score; the
+# win is reaching room 99 through the issue's menu room. The articles are
+# skipped.
+play kithe14 'kithe14/KITHE-14.D$$' 'Kithe #14' 'You have "won" whatever paltry prize' 'WON 0/0'
+
+# Mad Cow Man: no metacommands and no score; rooms, exits and magic words
+# (the phone number in the W.C.) only. The shipped B.DAT matches the game,
+# but its ROOM_DESC/END_ROOM_DESC blocks for rooms 190/191 were dropped by
+# the compiler, so the win room prints no text before the win line.
+play madcow 'madcow/B.D$$' 'Mad Cow Man and Deep Fried Beef Fat Boy' '***** You have won! *****' 'WON 0/0'
+
+# E-mailbox (IFComp): the "read real mail" ending, CMD 45/46, the only good
+# one of seven EndGames; 9 of 9 tasks. The box is opened while bulging,
+# before Var0 reaches 11 and it explodes.
+play emailbox 'emailbox/emailbox.agx' 'E-mailbox' "YOU'VE GOT E-MAIL!" 'WON 0/0'
+
+# Mission's End: A Personalized Adventure Sample (AGT 1.2); full 137. NoBlow
+# stops the turn-40 stomach death. The rank messages at 25, 75 and 95 wait
+# for a key during the next command, hence the blank lines after them.
+play pag 'pag/PAG.D$$' "Mission's End" 'you have successfully completed this short sample game!' 'WON 137/137'
+
+# Cruising the Strip (AGT 1.0); full 50, all from the groupie in the
+# Renegades restroom. The bars take only loose money, so it comes out of the
+# wallet first; the win fires on the turn after the fourth flag (cigarette).
+play thestrip 'thestrip/THESTRIP.D$$' 'Cruising the Strip' 'Your score is 50 (out of 50 possible).' 'WON 50/50'
+
+# Void: Corporation (IFComp). The score counts carried and in-room nouns, so
+# it dips while things are dropped. 7701/8001: the large fan (300) weighs 99,
+# goes only in empty hands, lights the Electronics Room and stays there; the
+# win room 34 has no way back. Hostile spawns follow the seed; the kill lines
+# match this run.
+play void 'void/void.d$$' 'Void - Corporation' 'YOU HAVE WON THE GAME!!!!' 'WON 7701/8001'
+
+# The Detective (Kit W. Carson), compiled from source; route from
+# DETECTIV.CMD/.DAT. 796/816: the score counts carried and visible nouns,
+# and the two muggers (10 each) count only while alive and in view, never
+# in the police car at the end. The candy is eaten and the watch, newspaper
+# and ledger dropped to make room for the wallet.
+play detectiv 'detectiv/DETECTIV.D$$' 'The Detective (Kit W. Carson)' 'He slaps you on the back for a job well done.' 'WON 796/816'
+
+# The Curse of Manorland (IFComp): the route of the game's own VIEW SOLUTION
+# (CMD 165). 218 against a header maximum of 35; the game's death text says
+# the score is out of 200, and the win alone gives 60. Repeatable +1 talks
+# and examines are taken once. Until the sweater is worn the cold eats some
+# commands, hence the repeats; the extra waits at the anchor time the sword
+# fight's 20% lunge to this seed.
+play curse 'curse/curse.agx' 'The Curse of Manorland' 'You hand the skull to King Centrall' 'WON 218/35'
+
+# The Stolen -- Landmark?! -- of Delos 1.2: no score; the endings are ranked
+# by stars, set by the bowl the statue goes in (blue with Duella present is
+# the 6-star best). Both EndGame commands are the end menu's Exit. The
+# grotto's PLOP! can replace a command's result, hence the repeated examine.
+play delos 'delos/land.agx' 'The Stolen Landmark of Delos 1.2' 'You have won the 6-star ending!' 'WON 0/0'
+
+# The Artisan's Tomb: the Atari ST release (AGT 1.3, big-endian and
+# even-padded records; see st_agt in agtread.c). Push the statue before
+# taking the vase, or the stone warrior blocks the way out; the pouch from
+# the jars drives off the werebear, whose rule fires on the next command
+# outside. The chainmail would bring the tunnel down, so it stays behind.
+play artisan 'artisan/ARTISAN.D$$' "The Artisan's Tomb" '***** You have won! *****' 'WON 100/100'
+
+# The Tomb of the Ancient Pharaohs 3.1: its .D$$ text is encrypted, which
+# the old letter count took for plain (see count_descr_words). A gallinipper
+# turns up at random; swatting it costs 15 points and drops the lamp in the
+# dirt, and cleaning the lamp gives 5 back, hence the repeated pairs. The
+# route wins with 616 of 785.
+play tomb 'tomb/TOMB.D$$' 'The Tomb of the Ancient Pharaohs 3.1' '***** You have won! *****' 'WON 616/785'
+
+# Atari ST releases from AtariMania (st_* folders; see GAMES.md), played
+# with the DOS releases' scripts. ST Susan has no '$20' noun, so the shared
+# script takes 'get bill'. ST Eighty and ST Elf are earlier versions with
+# scripts of their own (below).
+play st-crusade 'st_crusade/CRUSADE.D$$' 'Crusade (Atari ST)' 'You marry the princess and live happily ever after' 'WON 400/1000' 'Crusade'
+play st-cave 'st_crusade/CAVE.D$$' 'Colossal Cave (Atari ST)' 'burying the Dwarves in the rubble' 'WON 350/350' 'Colossal Cave Adventure (350 points)'
+play st-fable 'st_crusade/FABLE.D$$' 'A Fable (Atari ST)' 'T H E      E N D' 'WON 75/75' 'A Fable'
+play st-odieus 'st_crusade/QUEST.D$$' 'Odieus'\''s Quest for the Magic Flingshot (Atari ST)' 'Buried among his various treasures is your precious flingshot' 'WON 150/150' 'Odieus'\''s Quest for the Magic Flingshot'
+play st-tark 'st_crusade/TARK.D$$' 'The Adventure of Tark Simmons (Atari ST)' 'With a soft trill of delighted freedom' 'WON 50/50' 'The Adventure of Tark Simmons'
+play st-hobbs 'st_dslayer/HOBBS.D$$' 'Sir Ramic Hobbs and the High Level Gorilla (Atari ST)' '***** You have won! *****' 'WON 163/163' 'Sir Ramic Hobbs and the High Level Gorilla'
+play st-rapture 'st_dslayer/RAPTURE.D$$' 'Love'\''s Fiery Rapture (Atari ST)' 'knight in shining armour, with the eggs and milk' 'WON 10000/10000' 'Love'\''s Fiery Rapture'
+play st-susan 'st_dslayer/SUSAN.D$$' 'Susan (Atari ST)' 'You have managed to score with Susan!' 'WON 100/100' 'Susan'
+play st-undergnd 'st_dslayer/UNDERGND.D$$' 'An Underground Adventure (Atari ST)' 'This game has no happy ending.' 'NOWIN 11/11' 'An Underground Adventure'
+play st-dudley 'st_dudley/DUDLEY.D$$' 'A Dudley Dilemma (Atari ST)' 'VNIVERSITAS HARVARDIANA' 'WON 200/200' 'A Dudley Dilemma 1.2'
+
+# Around the World in Eighty Days, ST v1.1: an earlier version with no
+# commands at all; each city scores on the first visit, and the 7 points
+# missed belong to rooms that end the game (Tahiti, Siberia, Reykjavik).
+play st-eighty 'st_eighty/EIGHTY.D$$' 'Around the World in Eighty Days (Atari ST)' 'You made it to London in one piece.  Congratulations!' 'WON 48/55'
+
+# The Elf's Christmas Adventure, ST: an earlier version. The ice door opens
+# with OPEN DOOR both ways, and the mirror takes you back from it (until the
+# snowflake forms), so no drowning. The flake forms wherever you stand two
+# turns after the thermometer goes in the cooler: stay in the barn.
+play st-elf 'st_crusade/ELF.D$$' "The Elf's Christmas Adventure (Atari ST)" 'Congratulations and thank you for playing Elves' 'WON 250/250'
+
+# The following three are Atari ST only. Their puzzles are room key objects
+# (push or turn them) and creatures that die to one weapon; a kill drops the
+# weapon, and the score counts treasures carried, so weapons are picked up
+# again.
+# Christian Text Adventure: the scepter weighs 50 of 100, so the papers wait
+# in the study until the way back.
+play st-cta 'st_cta/CTA.D$$' 'Christian Text Adventure' 'you have been dreaming at the computer again' 'WON 40/40'
+# Deena of Kolini (AGT 1.2): the prince is the light for the last caves.
+# Freedom is not an end room; its text asks for Q, hence q/y at the end.
+play st-deena 'st_deena/DEENA.D$$' 'Deena of Kolini' 'You have reached freedom. You dash across the field toward the forest' 'WON 241/241'
+# Dragonslayer (AGT 1.2): the girl lights the way past the grate. The torch
+# (1 point) stays on the ledge for weight. The magical sword (10) sits in a
+# stone that is neither open nor closable; the ST RUN.TTP (in Hatari) says
+# "There is no sword here." too, so it is out of reach. The spear route
+# reaches the ledge without it.
+play st-dragons 'st_dslayer/DRAGONS.D$$' 'Dragonslayer' 'You have won the game!' 'WON 247/258'
+# Droolig and the King's Gold: no score. SHAZAAM, read off the wizard's
+# picture, carries you on; the coins and ruby are optional.
+play st-droolig 'st_droolig/DROOLIG.D$$' "Droolig and the King's Gold" "Married a beautiful princess and got the king's gold" 'WON 0/0'

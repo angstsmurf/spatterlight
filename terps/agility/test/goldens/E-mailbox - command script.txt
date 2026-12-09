@@ -1,0 +1,27 @@
+# Title screen and intro
+a
+
+open box
+get bomb
+# Return after the explosion
+
+dig
+# Return to fall into the real world
+
+look
+# Return to go back to the digital domain
+
+put letter in box
+close box
+# wait for the reply: the mailbox bulges after a few turns
+wait
+wait
+wait
+wait
+open box
+read real mail
+# Return after the congratulations, the [More], and the exit prompt
+
+
+
+q

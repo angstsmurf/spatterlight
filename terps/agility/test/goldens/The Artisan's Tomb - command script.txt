@@ -1,0 +1,24 @@
+
+
+read monolith
+east
+get pickax
+get cloth
+west
+clean monolith
+read monolith
+east
+dig mortar
+east
+examine statue
+examine jars
+get pouch
+push statue
+down
+examine tapestry
+get vase
+up
+west
+west
+wait
+

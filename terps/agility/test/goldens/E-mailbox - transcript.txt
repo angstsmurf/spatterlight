@@ -1,0 +1,216 @@
+
+Loading game...
+
+You're extremely excited because you've just signed on with your local internet provider.  You've composed an e-mail letter that you plan to send to all of your friends on the 'net.  In the message, you've enclosed your internet address, so they know exactly where to send you their e-mail.
+
+   Now, let's see if you can make this whole thing work successfully.
+
+   Virtual letter in hand, you approach the electronic mailbox . . .
+
+[Press any key...]
+a
+
+             +-----------------------------------------------+
+             |                  E-MAILBOX                    |
+             |                                               |
+             |                  v0.3 (beta)                  |
+             |                                               |
+             |     A true story based on actual events       |
+             |      that occurred to a real individual       |
+             |                                               |
+             |    Copyright (c) 1996, 1997 Jay A. Goemmer    |
+             |                                               |
+             | Compiled with Robert Masenten's Magx Compiler |
+             |                      and                      |
+             |     Formatted for the AGiliTy Interpreter     |
+             +-----------------------------------------------+
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+[ West of White House                                               Moves: 0 ]
+
+West of White House
+
+   You're near a tiny cottage just off of the Information Superhighway.
+   The highway disappears into the distance.
+   A closed e-mail box is loitering at the end of the driveway.
+
+>  open box
+[ West of White House                                               Moves: 1 ]
+   You open the mailbox.
+
+West of White House
+
+   You're near a tiny cottage just off of the Information Superhighway.
+   The highway disappears into the distance.
+   An open e-mail box is loitering nearby, waiting for your letter.
+   An electronic device in the mailbox is producing a rather ominous noise.
+
+>  get bomb
+
+You carefully attempt to get the bomb.  Despite the fact that you were *extremely* cautious, you accidentally trip the electronic mail bomb's detonator, which triggers an irresistable chain reaction.
+
+Because you're not an electronic lifeform, the mail bomb has no effect on your carbon-based existence.  However, your letter, the e-mail box and the white house are completely obliterated.
+
+You find yourself suspended in mid-air, surrounded by a large cloud of dust.  You gradually realize your situation is only temporary, as gravity reclaims its usual grip on you, and you begin to hurtle earthward.
+
+Surprisingly, you touch down gently at the bottom of the crater caused by the explosion.  Your absence of injury probably has something to do with the fact that you're an analog visitor in a digital world.
+
+   Lucky for you.
+
+   Smack the "Return" key -- *really* good.
+
+[ Bottom of Crater                                                  Moves: 2 ]
+
+Bottom of Crater
+
+Very little of your surroundings remains intact at ground zero (i.e., the point at which the bomb exploded.)
+
+   Steep walls of soft, loose dirt rise above you in an inverted cone shape.
+
+>  dig
+The digital dirt collapses beneath you, and you find yourself falling back into the analog realm.
+
+   Please hit "Enter" to continue.
+
+[ Real World                                                        Moves: 3 ]
+
+Real World
+
+   You recognize the surroundings as your computer room at home.
+
+Aggravated by your apparent inability to successfully send your e-mail epistle, you place a call to your local internet service provider.
+
+The operator suggests that you stop by the office and pick up the installation disks, which weren't originally available when you first signed up.
+
+   Survey your surroundings (have a look around, please.)
+
+>  look
+
+You reinstall the software, activate the dialer program, and anxiously hold your breath as you fearfully expect failure to turn in a repeat performance.
+
+Miraculously, the connection attempt succeeds, and a now-familiar scene materializes around you.
+
+   Without warning, you find yourself whisked back into the digital domain.
+
+   Please press "Enter" to fully escape your mundane existence.
+
+[ West of White House                                               Moves: 4 ]
+
+West of White House
+
+   You're near a tiny cottage.
+   An open e-mail box is loitering nearby, waiting for your letter.
+
+   Your e-mail letter materializes in your hand.
+
+West of White House
+
+   You're near a tiny cottage.
+   An open e-mail box is loitering nearby, waiting for your letter.
+
+>  put letter in box
+[ West of White House                                               Moves: 5 ]
+   You put the e-mail letter in the open mailbox.
+
+West of White House
+
+   You're near a tiny cottage.
+   An open e-mail box is loitering nearby, with your letter in it.
+
+>  close box
+[ West of White House                                               Moves: 6 ]
+You close the mailbox firmly, and settle down to wait for a reply to your e-mail note.
+
+West of White House
+
+   You're near a tiny cottage.
+   A closed e-mail box is loitering at the end of the driveway.
+
+>  wait
+[ West of White House                                               Moves: 7 ]
+   You twiddle your thumbs idly as you wait.
+
+>  wait
+[ West of White House                                               Moves: 8 ]
+   You whistle tunelessly to pass the time.
+
+>  wait
+[ West of White House                                               Moves: 9 ]
+   You twiddle your thumbs idly as you wait.
+
+>  wait
+
+[ West of White House                                              Moves: 10 ]
+   You suddenly notice that the mailbox is crammed full of letters.
+
+West of White House
+
+   You're near a tiny cottage.
+   The mailbox is now bulging with letters.
+
+>  open box
+[ West of White House                                              Moves: 11 ]
+You open the bulging mailbox, and e-mail letters pour out onto the driveway, nearly burying you beneath their volume.
+
+The mailbox, now of more natural proportions, sighs contentedly with relief, and almost seems to ooze gratitude.
+
+West of White House
+
+   You're near a tiny cottage.
+   The formerly swollen mailbox has returned to normal size.
+   A pile of e-mail letters litters the driveway.
+   You notice a manila envelope protruding from the pile of letters.
+
+>  read real mail
+   It actually *worked!*  You can hardly believe your effort succeeded!
+
+The letters that erupted from your electronic mailbox onto your digital driveway are responses from the first e-mail note that you sent to your list of friends!
+
+Elated, you bask in the success of sending *and* receiving e-mail as you leaf through the letters, in which your friends congratulate you on finally getting connected, and welcome you to the 'net.
+
+   Addressing no one in particular and everyone in general, you shout,
+"Hey!  I've got E-MAIL!"
+
+Whooping with excitement and jumping for joy as you celebrate your victory earns you an assortment of strange looks from passersby, including several small dogs, a mother pushing her little one in a baby stroller, and an itinerant ice-cream truck driver, who lifts an irritated eyebrow in your direction.
+
+In your excitement, you hug and kiss your mailbox fervently.  The dogs bark excitedly at your antics, while the mother eyes you suspiciously, and pushes her baby in its stroller hurriedly around the nearest corner.
+
+The ice-cream truck screeches to a halt, and you see the driver gazing into his rearview mirror in disbelief.  He gibbers into a cellular phone, obviously reporting your ecstatic behavior to the local mental hospital's administrator.
+
+   You could care less.  YOU'VE GOT E-MAIL!
+
+   Congratulations!
+
+You have successfully:
+
+   opened the mailbox
+   dallied with the mail bomb
+   dug in the bottom of the crater
+   endured the real world
+   put the letter in the mailbox (again)
+   closed the mailbox (yet again)
+   waited for a reply
+   opened the mailbox (one more time)
+   read the e-mail letters
+
+   and completed this interaction fiction adventure!
+
+[More]
+
+                     Thanks for playing E-MAILBOX.
+
+                Copyright (c) 1996, 1997 Jay A. Goemmer.
+
+                       Strike any key to exit.
+
+Your score is 0.
+You have visited 4 locations.
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

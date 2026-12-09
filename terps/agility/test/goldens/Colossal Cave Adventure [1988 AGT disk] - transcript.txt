@@ -1,0 +1,1403 @@
+
+Loading game...
+
+                    Welcome to COLOSSAL CAVE ADVENTURE!
+
+                (The Original Computerized Adventure Game)
+
+              Original game by Willie Crowther and Don Woods
+
+  This version adapted using the Adventure Game Toolkit by David Malmberg
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Somewhere nearby is Colossal Cave, where others have found fortunes in treasure and gold, though it is rumored that some who enter are never seen again. The object of the game is for you to explore the cave and return (safely) with as much treasure as possible.  The cave is a mysterious and magical place.  You will face many puzzling and perilous challenges as you explore.
+
+[Press any key...]
+
+[ End of road                                             Score: 0  Moves: 0 ]
+You are standing at the end of a road before a small brick building.  Around
+you is a forest.  A small stream flows out of the building and down a gully to
+the south.
+   Next to the door of the building, there is a faded sign.
+
+> e
+[ Inside building                                         Score: 0  Moves: 1 ]
+You are inside a building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.
+   There are several iron keys on the ground here.
+   There is a shiny brass lamp nearby.  It is off.
+   There is tasty food here.
+   There is a small bottle of water here.
+   There is cloak made from a heavy metallic fabric here.
+
+> get lamp
+[ Inside building                                         Score: 0  Moves: 2 ]
+You pick up the brass lamp.
+
+> get cloak
+[ Inside building                                         Score: 0  Moves: 3 ]
+You pick up the metallic cloak.
+
+> wear cloak
+[ Inside building                                         Score: 0  Moves: 4 ]
+You put on the cloak.
+
+> xyzzy
+[ Debris room                                             Score: 0  Moves: 5 ]
+As you say the magic word, you are instantly transported to ...
+
+It is dark. You can't see anything.
+
+> light lamp
+[ Debris room                                             Score: 0  Moves: 6 ]
+It is now pitch dark.  If you proceed you will likely fall into a pit. Your lamp is now shining brightly!
+
+> e
+[ Cobble crawlway                                         Score: 0  Moves: 7 ]
+You are crawling over cobbles in a low passage.  There is a dim light at the
+east end of the passage.
+   There is a small wicker cage discarded nearby.
+
+> get cage
+[ Cobble crawlway                                         Score: 0  Moves: 8 ]
+You pick up the wicker cage.
+
+> w
+[ Debris room                                             Score: 0  Moves: 9 ]
+You are in a debris room filled with stuff washed in from the surface.  A low
+wide passage with cobbles becomes plugged with mud and debris here, but an
+awkward canyon leads upward and west.  A note on the wall says:
+       Magic Word "XYZZY"
+   A three foot black rod with a rusty star on an end lies nearby.
+
+> w
+[ Awkward canyon                                         Score: 0  Moves: 10 ]
+You are in an awkward sloping east/west canyon.
+
+> w
+[ Bird chamber                                           Score: 0  Moves: 11 ]
+You are in a splendid chamber thirty feet high.  The walls are frozen rivers
+of orange stone.  An awkward canyon and a good passage exit from east and west
+sides of the chamber.
+   A cheerful little bird is sitting here singing.
+
+> get bird
+[ Bird chamber                                           Score: 0  Moves: 12 ]
+You catch the bird and put it inside the wicker cage.
+
+> w
+[ Top of small pit                                       Score: 0  Moves: 13 ]
+At your feet is a small pit breathing traces of white mist.  An east passage
+ends here except for a small crack leading on.
+   Rough stone steps lead down to the pit.
+
+> d
+[ Hall of mists                                          Score: 0  Moves: 14 ]
+You are at one end of a vast hall stretching forward out of sight to the west.
+There are openings to either side.  Nearby, a wide stone staircase leads
+downward.  The hall is filled with wisps of white mist swaying to and fro
+almost as if alive.  A cold wind blows up the staircase.  There is a passage
+at the top of a dome behind you.
+   Rough stone steps lead up to the dome.
+
+> s
+[ Nugget of gold room                                   Score: 15  Moves: 15 ]
+This is a low room with a crude note on the wall.  The note says:
+       You won't get it up the steps.
+   There is a large sparkling nugget of gold here!
+
+> get nugget
+[ Nugget of gold room                                   Score: 15  Moves: 16 ]
+A little dwarf just walked around a corner, saw you, threw a little axe at you which missed, cursed, and ran away.
+
+This is a low room with a crude note on the wall.  The note says:
+       You won't get it up the steps.
+   There is a little axe here.
+   There is a large sparkling nugget of gold here!
+
+> get nugget
+[ Nugget of gold room                                   Score: 15  Moves: 17 ]
+You pick up the gold nugget.
+
+> n
+[ Hall of mists                                         Score: 15  Moves: 18 ]
+You are at one end of a vast hall stretching forward out of sight to the west.
+There are openings to either side.  Nearby, a wide stone staircase leads
+downward.  The hall is filled with wisps of white mist swaying to and fro
+almost as if alive.  A cold wind blows up the staircase.  There is a passage
+at the top of a dome behind you.
+   Rough stone steps lead up to the dome.
+
+> d
+[ Hall of Mt. King                                      Score: 15  Moves: 19 ]
+You are in the hall of the mountain king, with passages off in all directions.
+   A huge green fierce snake bars the way!
+
+> release bird
+[ Hall of Mt. King                                      Score: 25  Moves: 20 ]
+You release the bird from the wicker cage. The little bird attacks the green snake, and in an astounding flurry drives the snake away.
+
+> drop cage
+[ Hall of Mt. King                                      Score: 25  Moves: 21 ]
+You drop the cage.
+
+> s
+[ South side chamber                                    Score: 40  Moves: 22 ]
+You are in the south side chamber.
+   There is precious jewelry here!
+
+> get jewelry
+[ South side chamber                                    Score: 40  Moves: 23 ]
+There are faint rustling noises from the darkness behind you.
+
+You pick up the precious jewelry.
+
+> n
+[ Hall of Mt. King                                      Score: 40  Moves: 24 ]
+You are in the hall of the mountain king, with passages off in all directions.
+   There is a small wicker cage discarded nearby.
+   A cheerful little bird is sitting here singing.
+
+> w
+[ West side chamber                                     Score: 55  Moves: 25 ]
+You are in the west side chamber of the hall of the mountain king.  A passage
+continues to the west.
+   There are many rare coins here!
+
+> get coins
+[ West side chamber                                     Score: 55  Moves: 26 ]
+There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you! The knife just misses you by inches! You pick up the rare coins.
+
+> attack dwarf
+With what? Your bare hands?
+
+Yes or no?  n
+[ West side chamber                                     Score: 55  Moves: 27 ]
+You killed a little dwarf.
+
+> e
+[ Hall of Mt. King                                      Score: 55  Moves: 28 ]
+You are in the hall of the mountain king, with passages off in all directions.
+   There is a small wicker cage discarded nearby.
+   A cheerful little bird is sitting here singing.
+
+> n
+[ Low N-S passage                                       Score: 70  Moves: 29 ]
+You are in a low north-south passage at a hole in the floor.  The hole goes
+down to an east-west passage.
+   There are bars of silver here!
+
+> get bars
+[ Low N-S passage                                       Score: 70  Moves: 30 ]
+There is a threatening little dwarf in the room with you! You pick up the silver bars.
+
+> attack dwarf
+With what? Your bare hands?
+
+Yes or no?  n
+[ Low N-S passage                                       Score: 70  Moves: 31 ]
+You killed a little dwarf.
+
+> n
+[ "Y2"                                                  Score: 10  Moves: 32 ]
+Out from the shadows behind you pounces a bearded pirate!  "Har, har" he chortles, "I'll just take all this booty and hide it away with me chest deep in the maze!".  He snatches your treasure and vanishes into the gloom.
+
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
+
+> plover
+[ Plover room                                           Score: 25  Moves: 33 ]
+As you say the magic word, you are instantly transported to ...
+
+You're in a small chamber lit by an eerie green light.  An extremely narrow
+tunnel exits to the west.  A dark corridor leads northeast.
+   There is an emerald here the size of a plover's egg!
+
+> ne
+[ Dark-room                                             Score: 25  Moves: 34 ]
+You're in the dark-room.  A corridor leading south is the only exit.
+   There is a massive stone tablet imbedded in the wall.
+   There is a platinum pyramid here, 8 inches on a side!
+
+> get pyramid
+[ Dark-room                                             Score: 25  Moves: 35 ]
+You pick up the platinum pyramid.
+
+> s
+[ Plover room                                           Score: 40  Moves: 36 ]
+You're in a small chamber lit by an eerie green light.  An extremely narrow
+tunnel exits to the west.  A dark corridor leads northeast.
+   There is an emerald here the size of a plover's egg!
+
+> plover
+[ "Y2"                                                  Score: 25  Moves: 37 ]
+There are faint rustling noises from the darkness behind you.
+
+As you turn toward the noise, the beam of your lamp falls across a bearded pirate.  He is carrying a large chest.  "Shiver me timbers!"  he cries, "I've been spotted!  I'd best hide meself off to the maze and hide me chest!"  With that, he vanished into the gloom. As you say the magic word, you are instantly transported to ...
+
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
+
+> plugh
+[ Inside building                                       Score: 25  Moves: 38 ]
+As you say the magic word, you are instantly transported to ...
+
+You are inside a building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.
+   There are several iron keys on the ground here.
+   There is tasty food here.
+   There is a small bottle of water here.
+
+> drop pyramid
+[ Inside building                                       Score: 25  Moves: 39 ]
+You drop the pyramid.
+
+> get keys
+[ Inside building                                       Score: 25  Moves: 40 ]
+You pick up the iron keys.
+
+> get food
+[ Inside building                                       Score: 25  Moves: 41 ]
+You pick up the tasty food.
+
+> get bottle
+[ Inside building                                       Score: 25  Moves: 42 ]
+You pick up the water bottle.
+
+> plugh
+[ "Y2"                                                  Score: 25  Moves: 43 ]
+As you say the magic word, you are instantly transported to ...
+
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
+
+> bedquilt
+[ Bedquilt room                                         Score: 25  Moves: 44 ]
+A hollow voice says "Plugh".
+After a few minutes of walking and a little climbing, you find yourself ...
+
+You are in bedquilt, a long east/west passage with holes everywhere.  To explore at random select north, south, up or down.
+
+> d
+[ Anteroom                                              Score: 25  Moves: 45 ]
+You are in an anteroom leading to a large passage to the east.  Small passages
+go west and up.  The remnants of recent digging are evident.  A sign in midair
+here says:
+       "Cave under construction beyond this point."
+              "Proceed at your own risk."
+              "Witt construction company"
+   There is a recent issue of "Spelunker Today" magazine here.
+
+> get magazine
+[ Anteroom                                              Score: 25  Moves: 46 ]
+There is a threatening little dwarf in the room with you! You pick up the spelunker magazine.
+
+> attack dwarf
+A sharp, nasty knife is thrown at you!
+The knife just misses you by inches!
+With what? Your bare hands?
+
+Yes or no?  n
+[ Anteroom                                              Score: 25  Moves: 47 ]
+You killed a little dwarf.
+
+> e
+[ Witt's end                                            Score: 25  Moves: 48 ]
+You are at Witt's end.  Passages lead off in ALL directions.
+
+> drop magazine
+[ Witt's end                                            Score: 26  Moves: 49 ]
+The magazine disappears in a puff of green smoke as it hits the ground.  A loud voice echoes through the cave, "Well done!"
+
+> e
+[ Anteroom                                              Score: 26  Moves: 50 ]
+You have crawled around in some little holes and found your way blocked by a recent cave-in.  You are now back in the main passage. Finally, you discover a small tunnel leading east.  You just manage to fit through and find yourself ...
+
+You are in an anteroom leading to a large passage to the east.  Small passages
+go west and up.  The remnants of recent digging are evident.  A sign in midair
+here says:
+       "Cave under construction beyond this point."
+              "Proceed at your own risk."
+              "Witt construction company"
+
+> w
+[ Bedquilt room                                         Score: 26  Moves: 51 ]
+You are in bedquilt, a long east/west passage with holes everywhere.  To explore at random select north, south, up or down.
+
+> w
+[ Swiss cheese room                                     Score: 26  Moves: 52 ]
+You are in a room whose walls resemble swiss cheese.  Obvious passages go west, east, northeast, and northwest.  Part of the room is occupied by a large bedrock block.
+
+> w
+[ E end of twopit room                                  Score: 26  Moves: 53 ]
+You are at the east end of the twopit room.  The floor here is littered with thin rock slabs, which make it easy to descend the pits.  There is a path here bypassing the pits to connect passages from east and west.  There are holes all over, but the only big one is on the wall directly over the west pit where you can't get at it.
+
+> w
+[ W end of twopit room                                  Score: 26  Moves: 54 ]
+You are at the west end of the twopit room.  There is a large hole in the wall above the pit at this end of the room.
+
+> d
+[ West pit                                              Score: 26  Moves: 55 ]
+You are at the bottom of the western pit in the twopit room.  There is a large
+hole in the wall about 25 feet above you.
+   There is a tiny little plant in the pit, murmuring "Water, Water, ..."
+
+> pour water
+[ West pit                                              Score: 31  Moves: 56 ]
+The plant spurts into furious growth for a few seconds.
+
+> u
+[ W end of twopit room                                  Score: 31  Moves: 57 ]
+You are at the west end of the twopit room.  There is a large hole in the wall
+above the pit at this end of the room.
+   The top of a 12-foot-tall beanstalk is poking up out of the west pit.
+
+> w
+[ Slab room                                             Score: 31  Moves: 58 ]
+You are in a large low circular chamber whose floor is an immense slab fallen from the ceiling (slab room).  East and west there once were large passages, but they are now filled with boulders.  Low small passages go north and south, and the south one quickly bends west around the boulders.
+
+> u
+[ North-south canyon                                    Score: 31  Moves: 59 ]
+You are in a secret north-south canyon above a large room.
+
+> n
+[ Mirror canyon                                         Score: 31  Moves: 60 ]
+You are in a north/south canyon about 25 feet across.  The floor is covered by
+white mist seeping in from the north.  The walls extend upward for well over
+100 feet.  Suspended from some unseen point far above you, an enormous two-
+sided mirror is hanging parallel to and midway between the canyon walls.  (The
+mirror is obviously provided for the use of the dwarves, who as you know, are
+extremely vain.)  A small window can be seen in either wall, some fifty feet
+up.
+   You see a shinny mirror here.
+
+> n
+[ Reservoir                                             Score: 31  Moves: 61 ]
+You are at the edge of a large underground reservoir.  An opaque cloud of white mist fills the room and rises rapidly upward.  The lake is fed by a stream which tumbles out of a hole in the wall about 10 feet overhead and splashes noisily into the water somewhere within the mist.  The only passage goes back toward the south.
+
+> fill bottle
+[ Reservoir                                             Score: 31  Moves: 62 ]
+Your bottle is now full of water.
+
+> s
+[ Mirror canyon                                         Score: 31  Moves: 63 ]
+You are in a north/south canyon about 25 feet across.  The floor is covered by
+white mist seeping in from the north.  The walls extend upward for well over
+100 feet.  Suspended from some unseen point far above you, an enormous two-
+sided mirror is hanging parallel to and midway between the canyon walls.  (The
+mirror is obviously provided for the use of the dwarves, who as you know, are
+extremely vain.)  A small window can be seen in either wall, some fifty feet
+up.
+   You see a shinny mirror here.
+
+> s
+[ North-south canyon                                    Score: 31  Moves: 64 ]
+You are in a secret north-south canyon above a large room.
+
+> d
+[ Slab room                                             Score: 31  Moves: 65 ]
+You are in a large low circular chamber whose floor is an immense slab fallen from the ceiling (slab room).  East and west there once were large passages, but they are now filled with boulders.  Low small passages go north and south, and the south one quickly bends west around the boulders.
+
+> s
+[ W end of twopit room                                  Score: 31  Moves: 66 ]
+You are at the west end of the twopit room.  There is a large hole in the wall
+above the pit at this end of the room.
+   The top of a 12-foot-tall beanstalk is poking up out of the west pit.
+
+> d
+[ West pit                                              Score: 31  Moves: 67 ]
+You are at the bottom of the western pit in the twopit room.  There is a large
+hole in the wall about 25 feet above you.
+   A 12-foot-tall beanstalk stretches out of the pit, bellowing "Water!!!"
+
+> pour water
+[ West pit                                              Score: 35  Moves: 68 ]
+The plant grows explosively, almost filling the bottom of the pit.
+
+> u
+[ W end of twopit room                                  Score: 35  Moves: 69 ]
+You are at the west end of the twopit room.  There is a large hole in the wall above the pit at this end of the room.
+
+> e
+[ E end of twopit room                                  Score: 35  Moves: 70 ]
+You are at the east end of the twopit room.  The floor here is littered with thin rock slabs, which make it easy to descend the pits.  There is a path here bypassing the pits to connect passages from east and west.  There are holes all over, but the only big one is on the wall directly over the west pit where you can't get at it.
+
+> attack dwarf
+There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you! The knife just misses you by inches! With what? Your bare hands?
+
+Yes or no?  n
+[ E end of twopit room                                  Score: 35  Moves: 71 ]
+You killed a little dwarf.
+
+> d
+[ East pit                                              Score: 35  Moves: 72 ]
+There are faint rustling noises from the darkness behind you.
+
+You are that the bottom of the eastern pit in the twopit room.  There is a small pool of oil in one corner of the pit.
+
+> fill bottle
+[ East pit                                              Score: 35  Moves: 73 ]
+There is a threatening little dwarf in the room with you! Your bottle is now full of oil.
+
+> u
+[ E end of twopit room                                  Score: 35  Moves: 74 ]
+A sharp, nasty knife is thrown at you!
+The knife just misses you by inches!
+
+You are at the east end of the twopit room.  The floor here is littered with thin rock slabs, which make it easy to descend the pits.  There is a path here bypassing the pits to connect passages from east and west.  There are holes all over, but the only big one is on the wall directly over the west pit where you can't get at it.
+
+> w
+[ W end of twopit room                                  Score: 35  Moves: 75 ]
+You are at the west end of the twopit room.  There is a large hole in the wall above the pit at this end of the room.
+
+> d
+[ West pit                                              Score: 35  Moves: 76 ]
+You are at the bottom of the western pit in the twopit room.  There is a large
+hole in the wall about 25 feet above you.
+   There is a gigantic beanstalk stretching all the way up to the hole.
+
+> climb plant
+[ Long narrow corridor                                  Score: 35  Moves: 77 ]
+You climb up the beanstalk and scurry through the hole in the ceiling of the cavern.
+
+You are in a long, narrow corridor stretching out of sight to the west.  At
+the eastern end is a hole through which you can see a profusion of leaves,
+   There is a huge beanstalk growing out of the west pit up to the hole.
+
+> w
+[ Giant room                                            Score: 50  Moves: 78 ]
+You are in the giant room.  The ceiling is too high up for your lamp to show
+it.  Cavernous passages lead east, north, and south.  On the west wall is
+scrawled the inscription:
+               Fee
+               Fie
+               Foe
+               Foo  {sic}
+   There is a large nest here, full of golden eggs!
+
+> get eggs
+[ Giant room                                            Score: 50  Moves: 79 ]
+You pick up the golden eggs.
+
+> n
+[ End of immense passage                                Score: 50  Moves: 80 ]
+You are at one end of an immense north/south passage.
+   The way north is barred by a massive, rusty, iron door.
+
+> pour oil
+[ End of immense passage                                Score: 60  Moves: 81 ]
+The oil has freed up the hinges so that the door will now move, although it requires some effort.
+
+> n
+[ Cavern with waterfall                                 Score: 75  Moves: 82 ]
+You are in a magnificent cavern with a rushing stream, which cascades over a
+sparkling waterfall into a roaring whirlpool which disappears through a hole
+in the floor.  Passages exit to the south and west.
+   There is a jewel-encrusted trident here!
+
+> get trident
+[ Cavern with waterfall                                 Score: 75  Moves: 83 ]
+You pick up the jeweled trident.
+
+> w
+[ Above large room                                      Score: 75  Moves: 84 ]
+You are at the top of a steep incline above a large room.  You could climb down here, but you would not be able to climb up.  There is a passage leading back to the north.
+
+> d
+[ Large low room                                        Score: 75  Moves: 85 ]
+You are in a large low room.  Crawls lead north, southeast, and southwest.
+   A three foot red rod with a white mark on one end lies nearby.
+
+> sw
+[ Sloping corridor                                      Score: 75  Moves: 86 ]
+You are in a long winding north/south corridor sloping out of sight in both directions.
+
+> sw
+[ SW side of chasm                                      Score: 75  Moves: 87 ]
+You are on one side of a large deep chasm.  A heavy white mist rising up from
+below obscures all view of the far side.  A southwest path leads away from the
+chasm into a winding corridor.
+   A rickety bridge extends across the chasm, vanishing into the mist.
+   There is a small sign posted on the bridge.
+
+> ne
+[ SW side of chasm                                      Score: 75  Moves: 88 ]
+A burley troll steps out from beneath the bridge and blocks your way.  "You must give me something of great value or I won't let you cross my bridge.  Pay up or return from whence you came!", he says grumpily.
+
+> throw eggs
+[ SW side of chasm                                      Score: 60  Moves: 89 ]
+The troll catches your treasure and scurries away out of sight.
+
+> ne
+[ NE side of chasm                                      Score: 60  Moves: 90 ]
+Quickly, you scamper across the bridge -- before the troll returns.
+
+You are on the far side of the chasm.  A northeast path leads away from the
+chasm on this side.
+   A rickety bridge extends across the chasm, vanishing into the mist.
+   The troll is nowhere to be seen.
+
+> barren
+[ Barren room                                           Score: 60  Moves: 91 ]
+After a few minutes of walking and a little climbing, you find yourself ...
+
+You are inside a barren room.  The center of the room is completely empty
+except for some dust.  Marks in the dust lead away toward the far end of the
+room.  The only exit is the way you came in.
+   There is a ferocious cave bear eyeing you from the far end of the room!
+   The bear is locked to the wall with a golden chain!
+
+> throw food
+[ Barren room                                           Score: 70  Moves: 92 ]
+The bear eagerly wolfs down your food, after which he seems to calm down considerably, and even becomes rather friendly.
+
+> unlock chain with keys
+[ Barren room                                           Score: 70  Moves: 93 ]
+The bear is now unlocked and is free to roam about the cave.
+
+> unlock chain with keys
+[ Barren room                                           Score: 85  Moves: 94 ]
+OK.  The chain is now unlocked!
+
+> get bear
+[ Barren room                                           Score: 85  Moves: 95 ]
+You pet the bear affectionately and tickle it under its chin and behind its ears.  It seems very happy and licks your hand (UGH!).  The bear likes you and will follow you anywhere.  (Lucky you!)
+
+> get chain
+[ Barren room                                           Score: 85  Moves: 96 ]
+You pick up the golden chain.
+
+> w
+[ Entry to barren room                                  Score: 85  Moves: 97 ]
+You are being followed by a very large, tame bear.
+
+You are standing at the entrance to a large, barren room.  A sign posted above
+the entrance reads:
+       "Caution!  Bear in room!"
+
+> n
+[ Limestone passage                                     Score: 85  Moves: 98 ]
+You are being followed by a very large, tame bear.
+
+You are walking along a gently sloping north/south passage lined with oddly shaped limestone formations.
+
+> n
+[ Fork in path                                          Score: 85  Moves: 99 ]
+You are being followed by a very large, tame bear.
+
+The path forks here.  The left fork leads northeast.  A dull rumbling seems to get louder in that direction.  The right fork leads southeast down a gentle slope.  The main corridor enters from the west.
+
+> ne
+[ Place with warm walls                                Score: 85  Moves: 100 ]
+You are being followed by a very large, tame bear.
+
+The walls are quite warm here.  From the north can be heard a steady roar, so loud that the entire cave seems to be trembling.  Another passage leads south, and a low crawl goes east.
+
+> e
+[ Chamber of boulders                                 Score: 100  Moves: 101 ]
+You are being followed by a very large, tame bear.
+
+You are in a small chamber filled with large boulders.  The walls are very
+warm, causing the air in the room to be almost stifling from the heat.  The
+only exit is a crawl heading west, through which is coming a low rumbling.
+   There are rare spices here!
+
+> get spices
+[ Chamber of boulders                                 Score: 100  Moves: 102 ]
+You pick up the rare spices.
+
+> w
+[ Place with warm walls                               Score: 100  Moves: 103 ]
+You are being followed by a very large, tame bear.
+
+The walls are quite warm here.  From the north can be heard a steady roar, so loud that the entire cave seems to be trembling.  Another passage leads south, and a low crawl goes east.
+
+> s
+[ Fork in path                                        Score: 100  Moves: 104 ]
+You are being followed by a very large, tame bear.
+
+The path forks here.  The left fork leads northeast.  A dull rumbling seems to get louder in that direction.  The right fork leads southeast down a gentle slope.  The main corridor enters from the west.
+
+> w
+[ Corridor                                            Score: 100  Moves: 105 ]
+You are being followed by a very large, tame bear.
+
+You're in a long east/west corridor.  A faint rumbling noise can be heard in the distance.
+
+> w
+[ NE side of chasm                                    Score: 100  Moves: 106 ]
+You are being followed by a very large, tame bear.
+
+You are on the far side of the chasm.  A northeast path leads away from the
+chasm on this side.
+   A rickety bridge extends across the chasm, vanishing into the mist.
+
+> sw
+[ NE side of chasm                                    Score: 100  Moves: 107 ]
+You are being followed by a very large, tame bear. A burley troll steps out from beneath the bridge and blocks your way.  "You must give me something of great value or I won't let you cross my bridge.  Pay up or return from whence you came!", he says grumpily.
+
+> throw bear
+[ NE side of chasm                                    Score: 110  Moves: 108 ]
+The bear lumbers toward the troll, who lets out a startled shriek and scurries away.  The bear soon gives up pursuit and wanders back.
+
+> sw
+[ SW side of chasm                                    Score: 110  Moves: 109 ]
+Quickly, you scamper across the bridge -- before the troll returns.
+
+You are on one side of a large deep chasm.  A heavy white mist rising up from
+below obscures all view of the far side.  A southwest path leads away from the
+chasm into a winding corridor.
+   A rickety bridge extends across the chasm, vanishing into the mist.
+   There is a small sign posted on the bridge.
+   The troll is nowhere to be seen.
+
+> sw
+[ Sloping corridor                                    Score: 110  Moves: 110 ]
+You are in a long winding north/south corridor sloping out of sight in both directions.
+
+> d
+[ Large low room                                      Score: 110  Moves: 111 ]
+You are in a large low room.  Crawls lead north, southeast, and southwest.
+   A three foot red rod with a white mark on one end lies nearby.
+
+> fee
+[ Large low room                                      Score: 110  Moves: 112 ]
+Nothing happens.
+
+> fie
+[ Large low room                                      Score: 110  Moves: 113 ]
+Nothing happens.
+
+> foe
+[ Large low room                                      Score: 110  Moves: 114 ]
+Nothing happens.
+
+> foo
+[ Large low room                                      Score: 110  Moves: 115 ]
+As you finish speaking the magic phrase, you feel a slight earth tremor.  Then after a moment of silence, a strange voice echoes through the cave -- "They have been returned to their rightful place!"
+
+> oriental
+[ Oriental room                                       Score: 110  Moves: 116 ]
+After a few minutes of walking and a little climbing, you find yourself ...
+
+This is the oriental room.  A gently sloping passage leads upward to the
+north, another passage leads southeast, and a hands and knees crawl leads
+west.
+   Ancient oriental cave drawings cover the walls.
+   There is a delicate, precious, ming vase here!
+
+> n
+[ Misty cavern                                        Score: 110  Moves: 117 ]
+You are following a wide path around the outer edge of a large cavern.  Far below, through a heavy white mist, strange splashing noises can be heard.  The mist rises up through a fissure in the ceiling.  The path exits to the south and west.
+
+> w
+[ Alcove                                              Score: 110  Moves: 118 ]
+You are in an alcove.  A small northwest path seems to widen after a short distance.  An extremely tight tunnel leads east.  It looks like a very tight squeeze.  An eerie light can be seen at the other end.
+
+> drop all
+[ Alcove                                              Score: 110  Moves: 119 ]
+You drop the keys.
+You drop the lantern.
+You drop the bottle.
+You drop the trident.
+You drop the spices.
+You drop the chain.
+
+> e
+[ Plover room                                          Score: 80  Moves: 120 ]
+You just barely manage to squeeze through the tunnel into the next room.
+
+You're in a small chamber lit by an eerie green light.  An extremely narrow
+tunnel exits to the west.  A dark corridor leads northeast.
+   There is an emerald here the size of a plover's egg!
+
+> get emerald
+[ Plover room                                          Score: 80  Moves: 121 ]
+You pick up the egg-sized emerald.
+
+> w
+[ Alcove                                              Score: 125  Moves: 122 ]
+You just barely manage to squeeze through the tunnel into the next room.
+
+You are in an alcove.  A small northwest path seems to widen after a short
+distance.  An extremely tight tunnel leads east.  It looks like a very tight
+squeeze.  An eerie light can be seen at the other end.
+   There are several iron keys on the ground here.
+   There is a lamp shining nearby.
+   There is a small empty bottle here.
+   There is a jewel-encrusted trident here!
+   There are rare spices here!
+   There is a golden chain lying in a heap on the floor!
+
+> get lamp
+[ Alcove                                              Score: 125  Moves: 123 ]
+You pick up the shining lamp.
+
+> get trident
+[ Alcove                                              Score: 125  Moves: 124 ]
+You pick up the jeweled trident.
+
+> get spices
+[ Alcove                                              Score: 125  Moves: 125 ]
+You pick up the rare spices.
+
+> get chain
+[ Alcove                                              Score: 125  Moves: 126 ]
+There are faint rustling noises from the darkness behind you.
+
+You pick up the golden chain.
+
+> nw
+[ Misty cavern                                        Score: 125  Moves: 127 ]
+You are following a wide path around the outer edge of a large cavern.  Far below, through a heavy white mist, strange splashing noises can be heard.  The mist rises up through a fissure in the ceiling.  The path exits to the south and west.
+
+> s
+[ Oriental room                                       Score: 125  Moves: 128 ]
+This is the oriental room.  A gently sloping passage leads upward to the
+north, another passage leads southeast, and a hands and knees crawl leads
+west.
+   Ancient oriental cave drawings cover the walls.
+   There is a delicate, precious, ming vase here!
+
+> get vase
+[ Oriental room                                       Score: 125  Moves: 129 ]
+You pick up the ming vase.
+
+> se
+[ Swiss cheese room                                   Score: 125  Moves: 130 ]
+You are in a room whose walls resemble swiss cheese.  Obvious passages go west, east, northeast, and northwest.  Part of the room is occupied by a large bedrock block.
+
+> e
+[ Soft room                                           Score: 125  Moves: 131 ]
+You are in the soft room.  The walls are covered with heavy curtains, the
+floor with a thick pile carpet.  Moss covers the ceiling.
+   A small velvet pillow lies on the floor.
+   You see a carpet of moss here.
+
+> get pillow
+[ Soft room                                           Score: 125  Moves: 132 ]
+You pick up the velvet pillow.
+
+> attack dwarf
+There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you! The knife bounces harmlessly off your magic cloak. With what? Your bare hands?
+
+Yes or no?  n
+[ Soft room                                           Score: 125  Moves: 133 ]
+You killed a little dwarf.
+
+> n
+[ Programmer's Den                                    Score: 125  Moves: 134 ]
+You are in a strange room whose entrance was hidden behind the curtains.  The floor is carpeted, the walls are rubber, the room is strewn with papers, listings, books, and half-empty Dr.  Pepper bottles.  The cryptic anagram "G + S" is inscribed throughout the room.  The door in the south wall is almost covered by a large color centerfold of a naked supercomputer.  A sign on the wall says,
+
+                "PROGRAMMER'S DEN"
+
+The software wizard is nowhere to be seen.
+
+There are many computers here: micros, minis, maxis and megas.
+
+> s
+[ Programmer's Den                                    Score: 125  Moves: 135 ]
+A bearded programmer steps out from the shadows and says, "Since you didn't try to steal any of my stuff, I'll reveal a secret password.  Use the password wisely and enjoy your stay in COLOSSAL CAVE, my son."  With that, the programmer vanishes, leaving a few 0 and 1 bits that briefly form the word:
+
+     TURBO
+
+> turbo
+[ Inside building                                     Score: 125  Moves: 136 ]
+As you say the magic word, you are instantly transported to ...
+
+You are inside a building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.
+   There is a platinum pyramid here, 8 inches on a side!
+
+> drop pillow
+[ Inside building                                     Score: 125  Moves: 137 ]
+You drop the pillow.
+
+> drop vase
+[ Inside building                                     Score: 140  Moves: 138 ]
+The ming vase drops with a delicate crash. However, it didn't break.
+
+> drop spices
+[ Inside building                                     Score: 140  Moves: 139 ]
+You drop the spices.
+
+> drop chain
+[ Inside building                                     Score: 140  Moves: 140 ]
+You drop the chain.
+
+> drop emerald
+[ Inside building                                     Score: 140  Moves: 141 ]
+You drop the emerald.
+
+> turbo
+[ Programmer's Den                                    Score: 140  Moves: 142 ]
+As you say the magic word, you are instantly transported to ...
+
+You are in a strange room whose entrance was hidden behind the curtains.  The floor is carpeted, the walls are rubber, the room is strewn with papers, listings, books, and half-empty Dr.  Pepper bottles.  The cryptic anagram "G + S" is inscribed throughout the room.  The door in the south wall is almost covered by a large color centerfold of a naked supercomputer.  A sign on the wall says,
+
+                "PROGRAMMER'S DEN"
+
+The software wizard is nowhere to be seen.
+
+There are many computers here: micros, minis, maxis and megas.
+
+> s
+[ Soft room                                           Score: 140  Moves: 143 ]
+You are in the soft room.  The walls are covered with heavy curtains, the
+floor with a thick pile carpet.  Moss covers the ceiling.
+   You see a carpet of moss here.
+
+> w
+[ Swiss cheese room                                   Score: 140  Moves: 144 ]
+You are in a room whose walls resemble swiss cheese.  Obvious passages go west, east, northeast, and northwest.  Part of the room is occupied by a large bedrock block.
+
+> w
+[ E end of twopit room                                Score: 140  Moves: 145 ]
+You are at the east end of the twopit room.  The floor here is littered with thin rock slabs, which make it easy to descend the pits.  There is a path here bypassing the pits to connect passages from east and west.  There are holes all over, but the only big one is on the wall directly over the west pit where you can't get at it.
+
+> w
+[ W end of twopit room                                Score: 140  Moves: 146 ]
+You are at the west end of the twopit room.  There is a large hole in the wall above the pit at this end of the room.
+
+> d
+[ West pit                                            Score: 140  Moves: 147 ]
+You are at the bottom of the western pit in the twopit room.  There is a large
+hole in the wall about 25 feet above you.
+   There is a gigantic beanstalk stretching all the way up to the hole.
+
+> climb plant
+[ Long narrow corridor                                Score: 140  Moves: 148 ]
+You climb up the beanstalk and scurry through the hole in the ceiling of the cavern.
+
+You are in a long, narrow corridor stretching out of sight to the west.  At
+the eastern end is a hole through which you can see a profusion of leaves,
+   There is a huge beanstalk growing out of the west pit up to the hole.
+
+> w
+[ Giant room                                          Score: 155  Moves: 149 ]
+You are in the giant room.  The ceiling is too high up for your lamp to show
+it.  Cavernous passages lead east, north, and south.  On the west wall is
+scrawled the inscription:
+               Fee
+               Fie
+               Foe
+               Foo  {sic}
+   There is a large nest here, full of golden eggs!
+
+> get eggs
+[ Giant room                                          Score: 155  Moves: 150 ]
+You pick up the golden eggs.
+
+> s
+[ Long narrow corridor                                Score: 155  Moves: 151 ]
+You are in a long, narrow corridor stretching out of sight to the west.  At
+the eastern end is a hole through which you can see a profusion of leaves,
+   There is a huge beanstalk growing out of the west pit up to the hole.
+
+> d
+[ West pit                                            Score: 155  Moves: 152 ]
+There are faint rustling noises from the darkness behind you.
+
+Carefully, you climb down the beanstalk to the bottom of the pit -- far below.
+
+You are at the bottom of the western pit in the twopit room.  There is a large
+hole in the wall about 25 feet above you.
+   There is a gigantic beanstalk stretching all the way up to the hole.
+
+> u
+[ W end of twopit room                                Score: 155  Moves: 153 ]
+You are at the west end of the twopit room.  There is a large hole in the wall above the pit at this end of the room.
+
+> w
+[ Slab room                                           Score: 155  Moves: 154 ]
+You are in a large low circular chamber whose floor is an immense slab fallen from the ceiling (slab room).  East and west there once were large passages, but they are now filled with boulders.  Low small passages go north and south, and the south one quickly bends west around the boulders.
+
+> n
+[ Bedquilt room                                       Score: 155  Moves: 155 ]
+You are in bedquilt, a long east/west passage with holes everywhere.  To explore at random select north, south, up or down.
+
+> e
+[ Complex junction                                    Score: 155  Moves: 156 ]
+You are at a complex junction.  A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage going west. There is also a large room above, but there are no hand or toe holds to climb up.  The air is damp here.
+
+> n
+[ Shell room                                          Score: 155  Moves: 157 ]
+You're in a large room carved out of sedimentary rock.  The floor and walls
+are littered with bits of shells imbedded in the stone.  A shallow passage
+proceeds downward, and a somewhat steeper one leads up.  A low hands and knees
+passage enters from the south.
+   There is an enormous clam here with its shell tightly closed.
+
+> open clam
+[ Shell room                                          Score: 155  Moves: 158 ]
+A glistening pearl falls out of the clam and rolls away.  Goodness, this must really be an oyster.  (I never was very good at identifying bivalves.) Whatever it is, it has now snapped shut again.
+
+> d
+[ Long sloping corridor                               Score: 155  Moves: 159 ]
+You are in a long sloping corridor with ragged sharp walls.
+
+> d
+[ Cul-de-sac                                          Score: 170  Moves: 160 ]
+You are in a cul-de-sac about eight feet across.
+   Off to one side lies a glistening pearl!
+
+> get pearl
+[ Cul-de-sac                                          Score: 170  Moves: 161 ]
+You pick up the glistening pearl.
+
+> u
+[ Long sloping corridor                               Score: 170  Moves: 162 ]
+There are faint rustling noises from the darkness behind you.
+
+You are in a long sloping corridor with ragged sharp walls.
+
+> u
+[ Shell room                                          Score: 170  Moves: 163 ]
+You're in a large room carved out of sedimentary rock.  The floor and walls
+are littered with bits of shells imbedded in the stone.  A shallow passage
+proceeds downward, and a somewhat steeper one leads up.  A low hands and knees
+passage enters from the south.
+   There is an enormous oyster here with its shell tightly closed.
+
+> s
+[ Complex junction                                    Score: 170  Moves: 164 ]
+You are at a complex junction.  A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage going west. There is also a large room above, but there are no hand or toe holds to climb up.  The air is damp here.
+
+> slab
+[ Slab room                                           Score: 170  Moves: 165 ]
+After a few minutes of walking and a little climbing, you find yourself ...
+
+You are in a large low circular chamber whose floor is an immense slab fallen from the ceiling (slab room).  East and west there once were large passages, but they are now filled with boulders.  Low small passages go north and south, and the south one quickly bends west around the boulders.
+
+> u
+[ North-south canyon                                  Score: 170  Moves: 166 ]
+You are in a secret north-south canyon above a large room.
+
+> s
+[ Secret canyon                                       Score: 185  Moves: 167 ]
+You are in a secret canyon which exits to the north and east.
+   A huge green fierce dragon bars the way!
+   There is a Persian rug spread out on the floor!
+   The dragon is sprawled out on a Persian rug!!
+
+> attack dragon
+With what? Your bare hands?
+
+Yes or no?  y
+[ Secret canyon                                       Score: 195  Moves: 168 ]
+Congratulations!  You have just vanquished a dragon with your bare hands! (Unbelievable, Isn't it?)
+
+> get rug
+[ Secret canyon                                       Score: 195  Moves: 169 ]
+You pick up the persian rug.
+
+> e
+[ Secret E-W canyon                                   Score: 195  Moves: 170 ]
+You are in a secret canyon which here runs east-west.  It crosses over a very tight canyon 15 feet below.  If you go down you may not be able to get back up.
+
+> e
+[ Hall of Mt. King                                    Score: 195  Moves: 171 ]
+You are in the hall of the mountain king, with passages off in all directions.
+   There is a small wicker cage discarded nearby.
+   A cheerful little bird is sitting here singing.
+
+> n
+[ Low N-S passage                                     Score: 195  Moves: 172 ]
+You are in a low north-south passage at a hole in the floor.  The hole goes down to an east-west passage.
+
+> n
+[ "Y2"                                                Score: 195  Moves: 173 ]
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
+
+> plugh
+[ Inside building                                     Score: 195  Moves: 174 ]
+As you say the magic word, you are instantly transported to ...
+
+You are inside a building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.
+   The vase is now resting, delicately, on a velvet pillow.
+   There is an emerald here the size of a plover's egg!
+   There is a platinum pyramid here, 8 inches on a side!
+   There are rare spices here!
+   There is a golden chain lying in a heap on the floor!
+
+> drop trident
+[ Inside building                                     Score: 195  Moves: 175 ]
+You drop the trident.
+
+> drop eggs
+[ Inside building                                     Score: 195  Moves: 176 ]
+You drop the eggs.
+
+> drop pearl
+[ Inside building                                     Score: 195  Moves: 177 ]
+You drop the pearl.
+
+> drop rug
+[ Inside building                                     Score: 195  Moves: 178 ]
+You drop the rug.
+
+> xyzzy
+[ Debris room                                         Score: 195  Moves: 179 ]
+As you say the magic word, you are instantly transported to ...
+
+You are in a debris room filled with stuff washed in from the surface.  A low
+wide passage with cobbles becomes plugged with mud and debris here, but an
+awkward canyon leads upward and west.  A note on the wall says:
+       Magic Word "XYZZY"
+   A three foot black rod with a rusty star on an end lies nearby.
+
+> get rod
+[ Debris room                                         Score: 195  Moves: 180 ]
+You pick up the black rod.
+
+> w
+[ Awkward canyon                                      Score: 195  Moves: 181 ]
+You are in an awkward sloping east/west canyon.
+
+> w
+[ Bird chamber                                        Score: 195  Moves: 182 ]
+You are in a splendid chamber thirty feet high.  The walls are frozen rivers of orange stone.  An awkward canyon and a good passage exit from east and west sides of the chamber.
+
+> w
+[ Top of small pit                                    Score: 195  Moves: 183 ]
+At your feet is a small pit breathing traces of white mist.  An east passage
+ends here except for a small crack leading on.
+   Rough stone steps lead down to the pit.
+
+> d
+[ Hall of mists                                       Score: 195  Moves: 184 ]
+You are at one end of a vast hall stretching forward out of sight to the west.
+There are openings to either side.  Nearby, a wide stone staircase leads
+downward.  The hall is filled with wisps of white mist swaying to and fro
+almost as if alive.  A cold wind blows up the staircase.  There is a passage
+at the top of a dome behind you.
+   Rough stone steps lead up to the dome.
+
+> w
+[ East bank of fissure                                Score: 195  Moves: 185 ]
+You are on the east bank of a fissure slicing clear across the hall.  The mist is quite thick here, and the fissure is too wide to jump.
+
+> wave rod
+[ East bank of fissure                                Score: 195  Moves: 186 ]
+You are on the east bank of a fissure slicing clear across the hall.  The mist
+is quite thick here, and the fissure is too wide to jump.
+   A crystal bridge now spans the fissure.
+
+> w
+[ West side of fissure                                Score: 210  Moves: 187 ]
+You are on the west side of the fissure in the hall of mists.
+   There are several diamonds here!
+   A crystal bridge spans the fissure.
+
+> get diamonds
+[ West side of fissure                                Score: 210  Moves: 188 ]
+You pick up the several diamonds.
+
+> drop rod
+[ West side of fissure                                Score: 210  Moves: 189 ]
+There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you! The knife just misses you by inches! You drop the rod.
+
+> attack dwarf
+A sharp, nasty knife is thrown at you!
+The knife just misses you by inches!
+With what? Your bare hands?
+
+Yes or no?  n
+[ West side of fissure                                Score: 210  Moves: 190 ]
+You killed a little dwarf.
+
+> w
+[ W end - hall of mists                               Score: 210  Moves: 191 ]
+You are at the west end of hall of mists.  A low wide crawl continues west and another goes north.  To the south is a little passage 6 feet off the floor.
+
+> s
+[ Twisty little passage                               Score: 210  Moves: 192 ]
+You are in a maze of twisty little passages, all alike.
+
+> u
+[ Twisty little passage                               Score: 210  Moves: 193 ]
+You are in a maze of twisty little passages, all alike.
+
+> u
+[ Pirate's Den                                        Score: 285  Moves: 194 ]
+You are in the Pirate's den.  It is very messy and smells awful.  There is a
+black Jolly Rodger flag hanging from the ceiling -- too high to reach.  There
+are exits leading east, west, south, north, up and down.
+   There is a large sparkling nugget of gold here!
+   There are bars of silver here!
+   There is precious jewelry here!
+   There are many rare coins here!
+   The pirate's treasure chest is here!
+
+> get nugget
+[ Pirate's Den                                        Score: 305  Moves: 195 ]
+A sepulchral voice reverberating through the cave says: "Cave closing soon. All adventurers exit immediately through main office." You pick up the gold nugget.
+
+> get bars
+[ Pirate's Den                                        Score: 305  Moves: 196 ]
+You pick up the silver bars.
+
+> get jewelry
+[ Pirate's Den                                        Score: 305  Moves: 197 ]
+The cave will close in 28 turns!
+
+You pick up the precious jewelry.
+
+> get coins
+[ Pirate's Den                                        Score: 305  Moves: 198 ]
+The cave will close in 27 turns!
+
+You pick up the rare coins.
+
+> get chest
+[ Pirate's Den                                        Score: 305  Moves: 199 ]
+The cave will close in 26 turns!
+
+You pick up the treasure chest.
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 200 ]
+The cave will close in 25 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 201 ]
+The cave will close in 24 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 202 ]
+The cave will close in 23 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 203 ]
+The cave will close in 22 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 204 ]
+The cave will close in 21 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 205 ]
+The cave will close in 20 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 206 ]
+The cave will close in 19 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 207 ]
+The cave will close in 18 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 208 ]
+The cave will close in 17 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 209 ]
+The cave will close in 16 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 210 ]
+The cave will close in 15 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 211 ]
+The cave will close in 14 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 212 ]
+The cave will close in 13 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 213 ]
+The cave will close in 12 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 214 ]
+The cave will close in 11 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 215 ]
+The cave will close in 10 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 216 ]
+The cave will close in 9 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 217 ]
+The cave will close in 8 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 218 ]
+The cave will close in 7 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 219 ]
+The cave will close in 6 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 220 ]
+The cave will close in 5 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 221 ]
+The cave will close in 4 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 222 ]
+The cave will close in 3 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 223 ]
+The cave will close in 2 turns!
+
+Time passes...
+
+> wait
+[ Pirate's Den                                        Score: 305  Moves: 224 ]
+The cave will close in 1 turns!
+
+Time passes...
+
+> wait
+[ NE end of repository                                Score: 315  Moves: 225 ]
+The sepulchral voice entones, "The cave is now closed."  As the echoes fade, there is a blinding flash of light (and a small puff of orange smoke).  . . . As your eyes refocus you look around and find...
+
+You are at the northeast end of an immense room, even larger than the giant room.  It appears to be a repository for the "adventure" program.  Scattered about the room you can be seen a pile of bottles (all of them empty), a nursery of young beanstalks murmuring quietly, a bed of oysters, a bundle of black rods with rusty stars on their ends, and a collection of brass lanterns. Off to one side a great many Dwarves are sleeping on the floor, snoring loudly.  A sign nearby reads:
+
+        "Do NOT disturb the Dwarves!"
+
+An immense mirror is hanging against one wall, and stretches to the other end
+of the room, where various other sundry objects can be glimpsed dimly in the
+distance.
+   There is a lamp shining nearby.
+   A three foot black rod with a rusty star on an end lies nearby.
+   There is an enormous oyster here with its shell tightly closed.
+   There is a small empty bottle here.
+   You see a shinny mirror here.
+   There is a tiny little plant in the pit, murmuring "Water, Water, ..."
+
+> get lamp
+[ NE end of repository                                Score: 315  Moves: 226 ]
+You pick up the shining lamp.
+
+> s
+[ SW end of repository                                Score: 315  Moves: 227 ]
+You are at the southwest end of the repository.  To one side is a pit full of
+fierce green snakes.  On the other side is a row of small wicker cages, each
+of which contains a little sulking bird.  In one corner is a bundle of red
+rods with white marks on their ends.  A large number of velvet pillows are
+scattered about on the floor.  A vast mirror stretches off to the northeast.
+At your feet is a large steel grate, next to which is a sign which reads:
+     "Treasure vault.  Keys in main office."
+   An iron grate covers a hole in the pit.
+   A three foot red rod with a white mark on one end lies nearby.
+   There is a little bird in a wicker cage.
+   A small velvet pillow lies on the floor.
+   A huge green fierce snake bars the way!
+
+> get red rod
+[ SW end of repository                                Score: 315  Moves: 228 ]
+You pick up the red rod.
+
+> ne
+[ NE end of repository                                Score: 315  Moves: 229 ]
+You are at the northeast end of an immense room, even larger than the giant room.  It appears to be a repository for the "adventure" program.  Scattered about the room you can be seen a pile of bottles (all of them empty), a nursery of young beanstalks murmuring quietly, a bed of oysters, a bundle of black rods with rusty stars on their ends, and a collection of brass lanterns. Off to one side a great many Dwarves are sleeping on the floor, snoring loudly.  A sign nearby reads:
+
+        "Do NOT disturb the Dwarves!"
+
+An immense mirror is hanging against one wall, and stretches to the other end
+of the room, where various other sundry objects can be glimpsed dimly in the
+distance.
+   A three foot black rod with a rusty star on an end lies nearby.
+   There is an enormous oyster here with its shell tightly closed.
+   There is a small empty bottle here.
+   You see a shinny mirror here.
+   There is a tiny little plant in the pit, murmuring "Water, Water, ..."
+
+> drop red rod
+[ NE end of repository                                Score: 315  Moves: 230 ]
+You drop the rod.
+
+> s
+[ SW end of repository                                Score: 315  Moves: 231 ]
+You are at the southwest end of the repository.  To one side is a pit full of
+fierce green snakes.  On the other side is a row of small wicker cages, each
+of which contains a little sulking bird.  In one corner is a bundle of red
+rods with white marks on their ends.  A large number of velvet pillows are
+scattered about on the floor.  A vast mirror stretches off to the northeast.
+At your feet is a large steel grate, next to which is a sign which reads:
+     "Treasure vault.  Keys in main office."
+   An iron grate covers a hole in the pit.
+   There is a little bird in a wicker cage.
+   A small velvet pillow lies on the floor.
+   A huge green fierce snake bars the way!
+
+> blast
+[ Cave's Main Office                                  Score: 350  Moves: 231 ]
+There is a loud explosion, and a twenty-foot hole appears in the far wall, burying the Dwarves in the rubble.  You march through the hole and find yourself in the Cave's main office, where a cheering band of friendly elves carry the conquering adventurer around the room on their shoulders -- all the time singing "For he's a jolly good fellow!!" at the top of their lungs.
+
+You are a conquering hero!  The elves carry you off to fame and glory!
+
+***** You have won! *****
+
+Your score is 350 (out of 350 possible). You have visited 64 locations (out of 134 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

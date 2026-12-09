@@ -1,0 +1,145 @@
+
+Loading game...
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+THE ARTISAN'S TOMB
+
+In the late evening hours, as you sit by your camp fire, you notice a single human figure approaching. It moves at a slow pace and does not appear to be attacking. You also become aware that any obstacles met by the figure are passed through as if they did not exist. Feeling any sort of retreat is futile, you wait for the figure to reach you.
+
+The visitor appears to be a small man, about 22 years old, dressed in clothing a bit fancier then that worn by the ordinary traveler. He begins to speak:
+
+"My name is Jutzuka, or at least it was when I walked the physical world. I stand before you as a spirit, withheld from the afterlife. Many years ago, I was a great artisan. My work was known throughout the land, and I was destined for a great life.
+
+"But things changed. I fell in love with a beautiful women, the greatest work of art that I'd ever seen. To win her heart, I created a gift: a vase. That vase was my greatest artistic accomplishment. I filled it with flowers and arranged it to be sent to her. But later, to my horror, I learned that she was already promised to another.
+
+"In shame and fear, I went to her house under the cloak of night, hoping to steal the vase back and destroy it. I was discovered and fled, but one of the guards of the house shot me with an arrow. The wound soon killed me.
+
+    "They buried my ashes in a tomb not far from here. Now I cannot
+pass on to the afterlife, not until the vase is destroyed. You must
+help me destroy the vase. I cannot do it myself; they have barred me
+from my own grave. I have wandered these lands, searching for someone
+to help me, but all who live here fear spirits. I have seen you. You
+are brave and honorable. I beg of you to follow me to my tomb, for my
+ashes lie within that very work of art that caused my death.
+          --- HIT ANY KEY ---
+
+[ Outside the Artisan's Tomb                              Score: 0  Moves: 0 ]
+You are standing outside the Artisan's Tomb; a steep, grass covered hill. A grave robber's tunnel leads east into the tomb.
+   You see a monolith.
+
+> read monolith
+[ Outside the Artisan's Tomb                              Score: 0  Moves: 1 ]
+    It's too dirty to read.
+
+> east
+[ East/West Tunnel                                        Score: 0  Moves: 2 ]
+You are in the middle of an east-west tunnel. The tunnel does not seem very stable, and it's obvious that anyone in full armour will have a difficult time crawling through.
+   You see a rusty pickax.
+   You see a scrap of cloth.
+
+> get pickax
+[ East/West Tunnel                                        Score: 0  Moves: 3 ]
+The hole to the east in the tunnel is a bit too small for a character of your stature. Looks like you'll have to dig some of the mortar away. You pick up the rusty pickax.
+
+> get cloth
+[ East/West Tunnel                                        Score: 0  Moves: 4 ]
+You pick up the scrap cloth.
+
+> west
+[ Outside the Artisan's Tomb                              Score: 0  Moves: 5 ]
+You are standing outside the Artisan's Tomb; a steep, grass covered hill. A grave robber's tunnel leads east into the tomb.
+   You see a monolith.
+
+> clean monolith
+[ Outside the Artisan's Tomb                              Score: 0  Moves: 6 ]
+    The dirt of ages past falls off the monolith.
+
+> read monolith
+[ Outside the Artisan's Tomb                              Score: 0  Moves: 7 ]
+The monolith is carved with Jutzuka's name and the date of his death, some 300 years ago.
+
+> east
+[ East/West Tunnel                                        Score: 0  Moves: 8 ]
+You are in the middle of an east-west tunnel. The tunnel does not seem very stable, and it's obvious that anyone in full armour will have a difficult time crawling through.
+
+> dig mortar
+[ East/West Tunnel                                        Score: 0  Moves: 9 ]
+You dig away the loose mortar and create an opening big enough to crawl through.
+
+> east
+[ Circular Chamber                                       Score: 5  Moves: 10 ]
+You are in a circular chamber, about 15' in diameter. The ceiling is quite high, about 12'. To either side of you stand clusters of large pottery jars. To the east, is a small staircase leading downward. A hole in the west wall of the chamber leads out into daylight.
+   You see a stone statue.
+
+> examine statue
+[ Circular Chamber                                       Score: 5  Moves: 11 ]
+Near the center of the chamber, atop a waist-high stone platform, is a stone statue of a warrior about 9 feet tall.
+
+> examine jars
+[ Circular Chamber                                      Score: 30  Moves: 12 ]
+    You find a small pouch.
+
+> get pouch
+[ Circular Chamber                                      Score: 30  Moves: 13 ]
+You pick up the small pouch.
+
+> push statue
+[ Circular Chamber                                      Score: 80  Moves: 14 ]
+You throw your weight against the statue and continue with a rocking motion until the statue tips from the platform. The statue crashes to the floor and breaks into pieces.
+
+> down
+[ Burial Chamber                                        Score: 90  Moves: 15 ]
+You are in the burial chamber. This lower chamber appears to be of similar proportions as the room to the west. In the center is a three-tiered dais about 3' high. Three very large tapestries hang on the walls.
+   You see chainmail armor.
+   You see a delicate porcelain vase.
+
+> examine tapestry
+[ Burial Chamber                                        Score: 90  Moves: 16 ]
+The three tapestries are very old and depict scenes of great floods.
+
+> get vase
+[ Burial Chamber                                        Score: 90  Moves: 17 ]
+You pick up the porcelain vase.
+
+> up
+[ Circular Chamber                                      Score: 90  Moves: 18 ]
+You are in a circular chamber, about 15' in diameter. The ceiling is quite high, about 12'. To either side of you stand clusters of large pottery jars. To the east, is a small staircase leading downward. A hole in the west wall of the chamber leads out into daylight.
+   You see large pieces of statue on the floor.
+
+> west
+[ East/West Tunnel                                      Score: 90  Moves: 19 ]
+You are in the middle of an east-west tunnel. The tunnel does not seem very stable, and it's obvious that anyone in full armour will have a difficult time crawling through.
+
+> west
+[ Outside the Artisan's Tomb                            Score: 90  Moves: 20 ]
+You are standing outside the Artisan's Tomb; a steep, grass covered hill. A grave robber's tunnel leads east into the tomb.
+   You see a monolith.
+   You see a giant werebear.
+
+> wait
+    The werebear begins to circle you looking for an opening in your
+defense. Suddenly, the werebear begins to twitch his nose in an
+irritated fashion as if some smell does not agree with it. With a roar
+of rage the werebear turns tail and quickly trots off into the nearby
+woods.
+          --- HIT ANY KEY ---
+
+[ ADVENTURE COMPLETED!                                 Score: 100  Moves: 20 ]
+Time passes...
+
+Jutzuka approaches you from the nearby forest. "I thank you for destroying the vase. You have done me a great service and I will be forever in your debt all my spirited life. Please accept my appologies for the werebear for he makes his home in the tomb. I did not believe him to be about this day." With those words Jutzuka turns and begins to walk into his final resting place.
+
+***** You have won! *****
+
+Your score is 100 (out of 100 possible). You have visited 5 locations (out of 6 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

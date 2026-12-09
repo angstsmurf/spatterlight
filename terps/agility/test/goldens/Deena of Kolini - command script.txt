@@ -1,0 +1,83 @@
+# WINS: 241/241. No command table (AGT 1.2): every puzzle is a room key/special exit or a creature weapon.
+# Weapons drop where the creature dies, so the sword and dagger are picked up again for their points;
+# the prince (in the locked chest) is the light source the last caves need. Flute opens the grill to Freedom.
+# Freedom is not an END room, so the closing q/y quits as the ending text asks.
+
+
+get torch
+light torch
+e
+turn body
+get key
+get parchment
+read parchment
+w
+turn key
+get poker
+kill master with poker
+look
+e
+get pendant
+read pendant
+w
+w
+u
+u
+u
+u
+u
+unlock cabinette with pendant
+open cabinette
+get sword
+get dagger
+d
+d
+e
+e
+turn key
+kill guard with sword
+get sword
+n
+w
+get bottle
+read bottle
+e
+s
+s
+e
+push throne
+d
+get flute
+get harp
+u
+u
+u
+kill maid with dagger
+get dagger
+e
+pull lever
+unlock chest with pendant
+open chest
+get prince
+n
+w
+w
+d
+w
+w
+n
+turn key
+e
+w
+d
+push mirror
+d
+d
+turn bottle
+n
+e
+e
+s
+play flute
+q
+y

@@ -1,0 +1,143 @@
+
+
+
+w
+get key
+w
+w
+get lamp
+clean lamp
+light lamp
+s
+get sword
+e
+kill spider with sword
+kill gallinipper with swatter
+clean lamp
+kill bildad with gold box
+get gold box
+get sword
+get cobwebs
+get box
+kill gallinipper with swatter
+clean lamp
+get gold key
+e
+e
+push button
+get eolith
+turn handle
+clean lamp
+get ruby box
+open ruby box
+score
+open door
+e
+get riffler
+open blue door
+get lute
+dance
+get lute
+score
+open red door
+u
+kill gallinipper with swatter
+kill bildad with gold box
+get gold box
+u
+get turquoise
+d
+w
+kill bildad with gold box
+get gold box
+kill gallinipper with swatter
+w
+n
+n
+get snake
+n
+kill gallinipper with swatter
+n
+get red jar
+get blue jar
+get green jar
+s
+d
+w
+attack isis with cobwebs
+e
+clean lamp
+u
+s
+e
+get tools
+get fid
+e
+w
+w
+d
+get all
+e
+get bloodstone
+w
+u
+s
+d
+get kex
+u
+w
+kill crocs with kex
+get kex
+w
+w
+get opal
+clean lamp
+s
+kill humgruffin with sword
+get sword
+get sandals
+e
+give sandals to thoth
+w
+n
+u
+e
+w
+d
+e
+e
+e
+e
+u
+u
+n
+drop oil
+get all
+clean lamp
+kill bildad with gold box
+get gold box
+drop oil
+s
+clean lamp
+d
+d
+kill gallinipper with swatter
+d
+open blue door
+e
+kill gillygalloo with snake
+get snake
+e
+get mirror
+w
+w
+open red door
+w
+w
+w
+w
+u
+w
+get pendant
+wear pendant
+read book

@@ -1,0 +1,58 @@
+# Title screen choice, then the intro's Press any key.
+
+
+d
+d
+s
+get bar
+sw
+kill rat with bar
+get key
+ne
+nw
+e
+unlock cupboard with key
+open cupboard
+get sword
+w
+n
+n
+w
+n
+w
+sw
+get scroll
+read scroll
+e
+# The picture gives SHAZAAM, which works only in a few rooms (here: back to the cavern).
+x picture
+shazaam
+n
+n
+w
+s
+w
+s
+get wand
+e
+s
+e
+# Room specials: wave (needs the wand) bridges the chasm; get rope lowers you; cut needs the axe.
+wave wand
+n
+get axe
+s
+s
+get rope
+d
+d
+shazaam
+e
+e
+cut tree
+n
+in
+kill droolig with sword
+w
+get jewels
+shazaam

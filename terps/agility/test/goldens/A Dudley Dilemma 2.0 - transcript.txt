@@ -1,0 +1,4363 @@
+
+Loading game...
+
+                 +----------------------------------------+
+                 |            A Dudley Dilemma            |
+                 |                                        |
+                 | An Illustrated, Musical Text Adventure |
+                 |             by Lane Barrow             |
+                 |                                        |
+                 |           Copyright (c)1998            |
+                 |              Version 2.0               |
+                 +----------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                                      oOo
+
+You are in a large bedroom lined with bookshelves. You haven't a clue how you got here, or even where "here" is! But you do sense that some great task is expected of you.  You have a vague recollection that you are a student at Dudley House, Harvard College, but even that fact seems fuzzy and uncertain.
+
+Outside a window, you can hear the sounds of honking horns and muffled curses, but when you try to open the window, it refuses to budge. Suddenly, you are seized with a desperate urge to find out where you are and why you are here!
+
+[Press any key...]
+
+[ Bedroom                                                 Score: 0  Moves: 0 ]
+
+Bedroom
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the south wall seems permanently sealed. There is an open door to the west and a dark opening to the north.
+
+You notice a slip of paper on the floor and bend down to pick it up.
+
+ What now?  west
+[ Living Room                                             Score: 0  Moves: 1 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Living Room
+You are in a large, nicely-furnished living room. As in the bedroom, there are numerous shelves here, stacked with many books. There are doors to the north and east.
+
+You look around for some clue as to who or where you are.
+
+   On the south wall, beside the large window, is an antique calendar.
+   There is a crystal decanter here.
+   On the west wall, between the many books, is a large fireplace.
+   There is a radio here, playing the old Drifter's hit "Up On The Roof."
+
+  Illustrations:   scene
+
+ What now?  north
+[ Entry                                                   Score: 0  Moves: 2 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Entry
+This is an entryway of some kind with exits in all directions.
+   There is a locked door to the north.
+
+ What now?  examine door
+[ Entry                                                   Score: 0  Moves: 3 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The door is locked, but there is no keyhole and no knob.  Carved into the door are the names of generations of Harvard students. The name ALI BABA catches your eye.
+
+ What now?  open sesame
+[ Entry                                                   Score: 5  Moves: 4 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+At the sound of your voice, the door gives a sudden quiver and springs open!
+
+ What now?  north
+[ Hallway                                                 Score: 5  Moves: 5 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hallway
+The hallway is dimly lit, but you can make out a stairwell to the east and an
+open doorway to the south.
+   There seems to be a shimmering curtain of some kind to the north.
+
+ What now?  examine curtain
+[ Hallway                                                 Score: 5  Moves: 6 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The curtain has an almost hypnotic affect on you.  You seem drawn toward it, even against your will. You reach out to touch it but pull back at the last second, sensing some danger.
+
+ What now?  touch it
+[ Rat's Alley                                             Score: 5  Moves: 7 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Rat's Alley
+
+As you touch the curtain, there is a sudden flash and you find yourself in a vast, fog-filled area, swept by cold winds and eerie noises.  Something unseen keeps singing over and over "twit twit twit, jug jug jug."
+
+Suddenly, you are confronted by a terrifying apparition: a headless ghost! You turn to flee, but the curtain has disappeared!  The ghostly figure turns slowly toward you and a disembodied voice intones,
+
+                  "I think we are in rat's alley
+                   Where the dead men lost their bones."
+
+You are in Rat's Alley. The bones of luckless adventurers litter the floor, mingled with sawdust, oyster shells, and castoff quotations.
+
+   There is a rechargeable flashlight here. ( in the ghost's hand )
+   There is a headless ghost here.
+
+ What now?  examine ghost
+[ Rat's Alley                                             Score: 5  Moves: 8 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The ghost is a terrible sight to behold.  His head (grown slightly bald) rests on a platter which he carries in his left hand.  He is wearing white flannel trousers, rolled at the bottom and plastered with seaweed.
+
+Two pale women emerge from the fog.  You call to them, but they are engaged in deep conversation and fail to notice you.  You hear one of them say "Michelangelo" before they fade into the distance.
+
+ What now?  examine light
+[ Rat's Alley                                             Score: 5  Moves: 9 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The flashlight is one of the rechargeable kind that never seems to work when you need it.  The ghost clearly resents your interest in it, and tries to conceal it behind his back.
+
+A pair of ragged claws scuttles out from the fog, bites you on the ankles, and disappears.
+
+ What now?  take light
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The ghost snatches the flashlight away from you and smiles hollowly. "If you want to walk in light," he intones, "answer me this:"
+
+ WHAT DID THE THUNDER SAY?
+
+da
+[ Hallway                                               Score: 15  Moves: 10 ]
+The ghost smiles grimly at your answer. He swells to twice your height and turns a vivid red, but after a second he merely waves his hand angrily in your direction and, with a 'POOF', you find yourself back in the hallway. A second later the flashlight comes sailing through the curtain and hits you on the head.
+
+Hallway
+The hallway is dimly lit, but you can make out a stairwell to the east and an
+open doorway to the south.
+   There is a rechargeable flashlight here.
+   There seems to be a shimmering curtain of some kind to the north.
+
+ What now?  take light
+[ Hallway                                               Score: 15  Moves: 11 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the black light.
+
+ What now?  south
+[ Entry                                                 Score: 15  Moves: 12 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Entry
+This is an entryway of some kind with exits in all directions.
+   There is an open doorway to the north.
+
+ What now?  south
+[ Living Room                                           Score: 15  Moves: 13 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Living Room
+You are in a large, nicely-furnished living room. As in the bedroom, there
+are numerous shelves here, stacked with many books. There are doors to the
+north and east.
+   On the south wall, beside the large window, is an antique calendar.
+   There is a crystal decanter here.
+   On the west wall, between the many books, is a large fireplace.
+   There is a radio here, playing the old Drifter's hit "Up On The Roof."
+
+  Illustrations:   scene
+
+ What now?  east
+[ Bedroom                                               Score: 15  Moves: 14 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bedroom
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the south wall seems permanently sealed. There is an open door to the west and a dark opening to the north.
+
+ What now?  north
+[ Closet                                                Score: 15  Moves: 15 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+It's pitch black. You can see nothing, not even your hands.
+
+ What now?  turn on light
+[ Closet                                                Score: 15  Moves: 16 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You turn the light on.
+
+ What now?  take slip
+[ Closet                                                Score: 15  Moves: 17 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You already have the paper slip!
+
+ What now?  read it
+[ Closet                                                Score: 15  Moves: 18 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+                       ---------------------------- 
+                       How To Play A DUDLEY DILEMMA 
+                       ----------------------------
+
+ THE COMMANDS AND VOCABULARY:
+
+The DUDLEY Adventure Game understands a wide variety of commands. However, it has only a limited vocabulary -- so it can get confused. If you give it a word it doesn't understand, it will tell you what word it doesn't know.  Try entering your command again using a different word in place of the one the game objected to. Your commands should generally be in the format:
+
+         verb phrase - noun phrase - preposition - noun phrase/object
+
+ For example:
+
+         PUT THE COIN IN THE SLOT
+         EXAMINE THE GUARD AND THE STATUE
+         EAT THE CONGEALED SOUP
+         HIT THE DEAN WITH THE FLASHLIGHT
+         IGNORE HIM  (HIM refers to last noun mentioned, e.g. the dean) GET THE KNIFE or TAKE THE KNIFE BORROW THE BOOK or RENEW THE BOOK READ IT (IT refers to last noun mentioned, e.g. the book) GET ALL or DROP ALL
+         UNLOCK THE DOOR WITH THE STEEL KEY
+         TURN ON THE FLASHLIGHT
+         DROP THE KEY AND THE BOTTLE
+         TALK TO (or TALK WITH) THE LIBRARIAN (ABOUT THE BOOK)
+
+Compound commands are created by connecting single commands with AND, THEN, or a comma or semicolon to connect two or more separate commands. However, end-of-sentence punctuation symbols like ".", "!" and "?" should not be used.  Below are a few examples of valid compound commands:
+
+         TURN THE DOORKNOB THEN ENTER THE BATHTUB
+         CLIMB THE FENCE THEN SOUTH, WEST AND NORTHWEST
+         OPEN THE DESK AND THEN EXAMINE IT; CLOSE THE DESK
+         DROP THE UMBRELLA AND THE COIN THEN UNLOCK THE DOOR AND THEN EXIT
+
+If the game understands all of the words in your command, but still seems confused by the command -- then try to say the same thing using fewer words and a simpler sentence.  When in doubt, simplify your input commands as much as possible.  This also saves typing effort.
+
+ Some GENERAL COMMANDS that can be of great help are:
+
+EXAMINE or READ <object>: Describes the <object> in detail. TAKE <object>: Adds the <object> to your inventory. DROP <object>: Removes the <object> from your inventory. OPEN or CLOSE <object>: Just what it says. LOCK or UNLOCK <object>: Just what it says. WEAR or REMOVE <object>: Some objects can be donned and doffed. EAT or DRINK <object>: Again, just what it says. WAIT or Z: Wastes a turn. Useful when standing in line, etc. VERSION: Displays the version and release date of this copy. AGAIN or G: Repeats last command.
+
+ You may address characters in the game in the following manner:
+
+         TALK TO <Character>
+         ASK <Character> ABOUT <Whatever>
+
+ SPECIAL COMMANDS:
+
+The game uses a number of special commands for various "housekeeping" chores.  These are all pretty standard for most adventure games, specifically:
+
+         HELP          May (or may not) give you a hint.
+
+         VIEW          Will allow you to view the various illustrations
+                       available at any location.  For example, VIEW
+                       SCENE will show a picture of the current location,
+                       VIEW DEAN will show a picture of the Dean, etc.
+
+         SCORE         Will summarize your progress, so far.
+
+         INVENTORY     Will display a list of the items you are carrying, and
+                       those items you are wearing.
+
+         BRIEF         Will cause location descriptions to be brief.
+
+         VERBOSE       Will cause location descriptions to be verbose.
+
+         LOOK          Will give you a full (verbose) description of
+                       your current location.
+
+         LIST EXITS    Will list the obvious (visible) exits from your current
+                       location.  There may be other ways to exit the location
+                       -- but they may not be obvious.
+
+         OOPS          Will allow you to edit (using the cursor keys, and the
+                       delete, insert and backspace keys) your previous
+                       input command.  For example, if you enter THORW ROPE by
+                       mistake, OOPS will enable you to edit this command and
+                       correct it to THROW ROPE.
+
+         SAVE          Will save the current game status on disk.
+
+         RESTORE       Will restore a previously saved game from disk.
+
+         SCRIPT        Causes output to go to both the screen and a printer
+                       (using the LP1 port).
+
+         UNSCRIPT      Causes output to go to the screen (only).
+
+         SOUND ON/OFF  SOUND OFF turns the sound off and SOUND ON turns it on.
+
+         NOTIFY        Will cause the game to notify the player whenever the
+                       player's score changes -- either up or down.
+
+         QUIT          Quits the current game session.  Always exit using QUIT
+                       -- so the game can erase some temporary data files and
+                       save disk space!
+
+ FUNCTION AND ALT-CURSOR KEYS:
+
+The combination of the ALT key and the cursor keys have all been programmed to create an input command corresponding to their respective movement or compass directions, i.e., the ALT key and the up-arrow key causes a NORTH command to be generated, the ALT key and the home key causes a NORTHWEST command to be generated, etc.
+
+Similarly, the function keys have been predefined to stand for several of the most frequently used commands.  Further, by giving the command DEFINE, you may re-define any of the function keys to give any command you wish.  For example, in this game you might find it useful to define one of the function keys to give the command KILL YOUTH WITH KNIFE or GIVE CARD TO PAUL.
+
+Hitting the '?' key (during the game) will display a diagram of keys and their current definitions.
+
+ "LOOK-AND-FEEL" OPTIONS:
+
+This particular game allows the user to  customize the manner in which the game's general interface is defined and to specify the game's overall look-and-feel. The user may define color schemes, status line options, command input method, size and layout of the screen, etc.  Once the player has a set of look-and-feel options he or she likes, these options may be saved as the standard default for this game and any other AGT game the user plays.
+
+One of the options available is a unique "menu-driven" input option that allows the player to enter game commands by selecting words from a menu. This option is particularly helpful for players who are often frustrated by their inability to figure out an adventure game's vocabulary -- since the menu always displays a list of feasible (though not always smart or even appropriate) commands from which the player may make a selection.
+
+The "look-and-feel" options are accessed by hitting the ESC key during the game.
+
+ What now?  open dresser
+[ Closet                                                Score: 15  Moves: 19 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The wooden dresser is now open.
+Inside, you see the following:
+   There is a tattered umbrella here.
+
+ What now?  look
+[ Closet                                                Score: 15  Moves: 20 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Closet
+You are standing in a small, walk-in closet.  There are clothes hanging
+everywhere. You can exit to the south.
+   There is a wooden dresser here, piled with odds and ends.
+      There is a tattered umbrella here.
+
+ What now?  take umbrella
+[ Closet                                                Score: 15  Moves: 21 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the tattered umbrella.
+
+ What now?  south
+[ Bedroom                                               Score: 15  Moves: 22 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bedroom
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the south wall seems permanently sealed. There is an open door to the west and a dark opening to the north.
+
+ What now?  west
+[ Living Room                                           Score: 15  Moves: 23 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Living Room
+You are in a large, nicely-furnished living room. As in the bedroom, there
+are numerous shelves here, stacked with many books. There are doors to the
+north and east.
+   On the south wall, beside the large window, is an antique calendar.
+   There is a crystal decanter here.
+   On the west wall, between the many books, is a large fireplace.
+   There is a radio here, playing the old Drifter's hit "Up On The Roof."
+
+  Illustrations:   scene
+
+ What now?  take decanter
+[ Living Room                                           Score: 15  Moves: 24 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the crystal decanter.
+
+ What now?  open it
+[ Living Room                                           Score: 15  Moves: 25 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The crystal decanter is now open.
+Inside, you see the following:
+   Sherry wine
+
+ What now?  examine it
+[ Living Room                                           Score: 15  Moves: 26 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The decanter is exquisitely crafted from cut crystal. There is something
+inside.
+Which contains:
+   Sherry wine
+
+ What now?  examine radio
+[ Living Room                                           Score: 15  Moves: 27 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The radio is an antique RCA, with a circular dial and a cloth grill.
+
+ What now?  examine calendar
+[ Living Room                                           Score: 15  Moves: 28 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are suddenly distracted by a loud flapping noise coming from the fireplace. A cloud of soot billows into the room, followed by the scruffiest looking pigeon you've ever seen. It is covered with soot, and seems pathetically glad to see you. It gazes at you with soft eyes and coos hungrily. Occasionally it delivers a mighty FLAP, scattering soot everywhere.
+
+You stare dumbfounded at the scruffy pigeon for several seconds, then turn your attention back to the calendar.
+
+The calendar, a promo from Tommy's Lunch, is several years old. It shows a winter scene in Harvard Yard in which a group of students dressed like elves are vandalizing the statue of John Harvard.  December 25th is circled in red.
+
+ What now?  examine pigeon
+[ Living Room                                           Score: 15  Moves: 29 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The pigeon is covered with soot. It gazes at you with soft eyes and coos hungrily. Occasionally it delivers a mighty FLAP, scattering soot everywhere.
+
+ What now?  examine fireplace
+[ Living Room                                           Score: 15  Moves: 30 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The fireplace is filled with cinders and soot.  It seems large enough for a tall man to stand upright in.
+
+ What now?  west
+[ Fireplace                                             Score: 15  Moves: 31 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Fireplace
+The fireplace is a tight squeeze, but there may be room to go up. The living
+room is to the east.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  up
+[ Chimney                                               Score: 15  Moves: 32 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The pigeon wants no part of that chimney again!  It coos sadly after you as you climb upwards.
+
+Chimney
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The fireplace is below you, and there is a dim light coming from the northeast.
+
+ What now?  northeast
+[ Chimney                                               Score: 15  Moves: 33 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Chimney
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The chimney bends downward to the southwest, and there is a dim light coming from the northwest.
+
+ What now?  northwest
+[ Chimney                                               Score: 15  Moves: 34 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Chimney
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The chimney bends downward to the southeast, and there is a dim light coming from above.
+
+ What now?  up
+[ Roof                                                  Score: 15  Moves: 35 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Roof
+
+You are on the roof of Apley Court, where the tutorial staff of Dudley House is sunbathing in the nude. You are, of course, covered with soot and unrecognizable, so the tutors all ignore you completely.
+
+There is a fine view of Harvard Yard to the north.
+
+   There is a small brown bottle here.
+   There are nude tutors here.
+
+  Illustrations:   scene
+
+ What now?  take bottle
+[ Roof                                                  Score: 15  Moves: 36 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the brown bottle.
+
+ What now?  open it
+[ Roof                                                  Score: 15  Moves: 37 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The brown bottle is now open.
+Inside, you see the following:
+   Suntan lotion
+
+ What now?  examine it
+[ Roof                                                  Score: 15  Moves: 38 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This is a bottle of Bain de Soleil, sunblock #99 (supernova protection).
+Which contains:
+   Suntan lotion
+
+ What now?  examine tutors
+[ Roof                                                  Score: 15  Moves: 39 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The tutors do their best to ignore your pointed stares, though you hear murmurs such as 'How rude' and 'Take a bath'.
+
+ What now?  down
+[ Chimney                                               Score: 15  Moves: 40 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Chimney
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The chimney bends downward to the southeast, and there is a dim light coming from above.
+
+ What now?  southeast
+[ Chimney                                               Score: 15  Moves: 41 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Chimney
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The chimney bends downward to the southwest, and there is a dim light coming from the northwest.
+
+ What now?  southwest
+[ Chimney                                               Score: 15  Moves: 42 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Chimney
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The fireplace is below you, and there is a dim light coming from the northeast.
+
+ What now?  down
+[ Fireplace                                             Score: 15  Moves: 43 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The faithful pigeon is still here, waiting for you.  It coos happily to see you again.
+
+Fireplace
+The fireplace is a tight squeeze, but there may be room to go up. The living
+room is to the east.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  east
+[ Living Room                                           Score: 15  Moves: 44 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Living Room
+You are in a large, nicely-furnished living room. As in the bedroom, there
+are numerous shelves here, stacked with many books. There are doors to the
+north and east.
+   On the south wall, beside the large window, is an antique calendar.
+   On the west wall, between the many books, is a large fireplace.
+   There is a radio here, playing the old Drifter's hit "Up On The Roof."
+   There is a rather scruffy-looking pigeon here.
+
+  Illustrations:   scene
+
+ What now?  north
+[ Entry                                                 Score: 15  Moves: 45 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Entry
+This is an entryway of some kind with exits in all directions.
+   There is an open doorway to the north.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  east
+[ Closet                                                Score: 15  Moves: 46 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Closet
+This is a small coat closet that has been converted to a kitchenette.  There
+are all manner of appliances here, most of which could use a good cleaning.
+You can exit to the west.
+   There is a sharp knife here.
+   There is a small Japanese refrigerator here.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  take knife
+[ Closet                                                Score: 15  Moves: 47 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the sharp knife.
+
+ What now?  open fridge
+[ Closet                                                Score: 15  Moves: 48 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The small fridge is now open.
+Inside, you see the following:
+   There is a congealed mass of hot and sour soup here.
+
+ What now?  take soup
+[ Closet                                                Score: 15  Moves: 49 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the congealed soup.
+
+ What now?  examine it
+[ Closet                                                Score: 15  Moves: 50 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This stuff looks truly revolting. It quivers like jello when you shake it. I wouldn't eat it if you paid me!
+
+ What now?  smell it
+[ Closet                                                Score: 15  Moves: 51 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Phew!!  The odor is enough to gag a camel!
+
+ What now?  west
+[ Entry                                                 Score: 15  Moves: 52 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Entry
+This is an entryway of some kind with exits in all directions.
+   There is an open doorway to the north.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  west
+[ Bathroom                                              Score: 15  Moves: 53 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bathroom
+You are in a large, marble bathroom with antique fixtures.  You can tell that
+this place has seen better days. There is a door to the east.
+   There is a bathtub here, against the west wall.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  examine tub
+[ Bathroom                                              Score: 15  Moves: 54 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+It is difficult to examine the tub from here. Perhaps you should climb into it.
+
+ What now?  enter tub
+[ Bathtub                                               Score: 15  Moves: 55 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bathtub
+You are in an old-fashioned claw-footed bathtub.  The ground-in grime and
+ancient rust stains tell a sordid story.  You imagine all sorts of horrid
+things that might have gone on here.  Even the soap and shampoo look dingy.
+   There is a faucet here.
+   There is a matted hairball here.  It seems to have a life of its own.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  examine faucet
+[ Bathtub                                               Score: 15  Moves: 56 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This is the knob that controls the water flow, dummy!
+
+ What now?  open umbrella
+[ Bathtub                                               Score: 15  Moves: 57 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You open the umbrella.
+
+ What now?  turn faucet
+[ Bathtub                                               Score: 18  Moves: 58 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You turn the faucet on, but nothing happens at first. Then with a loud THUMP, something strikes the umbrella and lands at your feet, followed by a cascade of filthy scalding water that runs harmlessly off the umbrella and down the drain. You fumble to turn off the faucet, and after a few seconds the water trickles to a halt. You give the faucet a powerful twist to make sure it stays off.
+
+You glance down to see what struck the umbrella just in time to see the object disappear inside the hairball!
+
+ What now?  look
+[ Bathtub                                               Score: 18  Moves: 59 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bathtub
+You are in an old-fashioned claw-footed bathtub.  The ground-in grime and
+ancient rust stains tell a sordid story.  You imagine all sorts of horrid
+things that might have gone on here.  Even the soap and shampoo look dingy.
+   There is a faucet here.
+   There is a matted hairball here.  It seems to have a life of its own.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  clean hairball
+[ Bathtub                                               Score: 20  Moves: 60 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You clean the hairball until it shines!
+
+ What now?  take brass key
+[ Bathtub                                               Score: 20  Moves: 61 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the brass key.
+
+ What now?  examine it
+[ Bathtub                                               Score: 20  Moves: 62 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This is a skeleton key made of sturdy brass. It looks pretty much like any other skeleton key.
+
+ What now?  exit
+[ Bathroom                                              Score: 20  Moves: 63 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bathroom
+You are in a large, marble bathroom with antique fixtures.  You can tell that
+this place has seen better days. There is a door to the east.
+   There is a bathtub here, against the west wall.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  east
+[ Entry                                                 Score: 20  Moves: 64 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Entry
+This is an entryway of some kind with exits in all directions.
+   There is an open doorway to the north.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  north
+[ Hallway                                               Score: 20  Moves: 65 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hallway
+The hallway is dimly lit, but you can make out a stairwell to the east and an
+open doorway to the south.
+   There seems to be a shimmering curtain of some kind to the north.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  east
+[ Stairwell                                             Score: 20  Moves: 66 ]
+ ** The flashlight seems to be getting dimmer! **
+
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Stairwell
+This is a large stairwell with steps leading down.
+There is a hallway to the west.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  down
+[ Stairwell                                             Score: 20  Moves: 67 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Stairwell
+This is a large stairwell with steps leading up and down.
+There is a hallway to the west.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  west
+[ Hallway                                               Score: 20  Moves: 68 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hallway
+The hallway is dimly lit, but you can make out a stairwell to the east.
+There is an open doorway to the north.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  north
+[ Cozy Room                                             Score: 20  Moves: 69 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Cozy Room
+This is a pleasant room, carpeted with oriental rugs and comfortably
+furnished.  Sun streams in the curtained windows, and although there is
+a nice fire crackling on the hearth, no one seems to be at home.
+There are doorways to the east, west and south.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  east
+[ Bathroom                                              Score: 20  Moves: 70 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bathroom
+You are in a large, marble bathroom with antique fixtures.  You can tell that
+this place has seen better days. The sink leaks constantly.
+The door is to the west.
+   There is a glass here.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  take glass
+[ Bathroom                                              Score: 20  Moves: 71 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the empty glass.
+
+ What now?  fill glass with water
+[ Bathroom                                              Score: 20  Moves: 72 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You hold the glass under the drip until it is full.
+
+ What now?  west
+[ Cozy Room                                             Score: 20  Moves: 73 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Cozy Room
+This is a pleasant room, carpeted with oriental rugs and comfortably
+furnished.  Sun streams in the curtained windows, and although there is
+a nice fire crackling on the hearth, no one seems to be at home.
+There are doorways to the east, west and south.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  west
+[ Bedroom                                               Score: 20  Moves: 74 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bedroom
+This is the bedroom. There are many bookshelves crammed with assorted junk.
+A window on the north wall seems permanently sealed, but there is an open
+door to the east.
+   There is a dead flower here. ( on the plant )
+   There is a dying plant here.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  water plant
+[ Bedroom                                               Score: 25  Moves: 75 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You pour the water on the rosebush.  Suddenly, the plant begins to shudder and shake, while a distinct green tinge sweeps over it.  Within minutes a grateful green plant stands before you!
+
+ What now?  look
+[ Bedroom                                               Score: 25  Moves: 76 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bedroom
+This is the bedroom. There are many bookshelves crammed with assorted junk.
+A window on the north wall seems permanently sealed, but there is an open
+door to the east.
+   There is a happy, thriving plant here.
+   There is a fragrant flower here.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  take fragrant flower
+[ Bedroom                                               Score: 25  Moves: 77 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the fragrant flower.
+
+ What now?  east
+[ Cozy Room                                             Score: 25  Moves: 78 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Cozy Room
+This is a pleasant room, carpeted with oriental rugs and comfortably
+furnished.  Sun streams in the curtained windows, and although there is
+a nice fire crackling on the hearth, no one seems to be at home.
+There are doorways to the east, west and south.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  east
+[ Bathroom                                              Score: 25  Moves: 79 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bathroom
+You are in a large, marble bathroom with antique fixtures.  You can tell that
+this place has seen better days. The sink leaks constantly.
+The door is to the west.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  fill glass with water
+[ Bathroom                                              Score: 25  Moves: 80 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You hold the glass under the drip until it is full.
+
+ What now?  west
+[ Cozy Room                                             Score: 25  Moves: 81 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Cozy Room
+This is a pleasant room, carpeted with oriental rugs and comfortably
+furnished.  Sun streams in the curtained windows, and although there is
+a nice fire crackling on the hearth, no one seems to be at home.
+There are doorways to the east, west and south.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  south
+[ Hallway                                               Score: 25  Moves: 82 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hallway
+The hallway is dimly lit, but you can make out a stairwell to the east.
+There is an open doorway to the north.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  east
+[ Stairwell                                             Score: 25  Moves: 83 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Stairwell
+This is a large stairwell with steps leading up and down.
+There is a hallway to the west.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  down
+[ Lobby                                                 Score: 25  Moves: 84 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lobby
+This is the lobby of Apley Court.  There is a large stairway leading up,
+a smaller one leading down, and a locked door to the south.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  down
+[ Basement                                              Score: 25  Moves: 85 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Basement
+This is a dank, creepy basement.  There is a stairway leading up and a
+foreboding opening to the south.
+   There is a rather scruffy-looking pigeon here.
+
+You stop dead in your tracks as you see an enormous silverfish crouched in the shadows of the basement.  It must be someone's experiment gone awry. It is the size of a large doberman with fangs to match.  It looks at you with distinct interest, the way you might view a nice medium-rare sirloin. I'd get out of here if I were you!
+
+ What now?  examine silverfish
+[ Basement                                              Score: 25  Moves: 86 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The pigeon suddenly spots the giant silverfish.  With a terrified squawk, it leaps into your arms and hides there, shivering uncontrollably.
+
+ What now?  feed soup to silverfish
+[ Basement                                              Score: 30  Moves: 87 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The silverfish sniffs cautiously at the revolting mess, but seems to find it acceptable.  Quickly the huge bug slurps down the soup, then turns its attention back to the main course (you).
+
+Suddenly, its entire body goes rigid and begins to smoke.  Within seconds the silverfish bursts into flame and is consumed completely!  You shake your head, remembering your own experience with Chinese peppers.
+
+ What now?  south
+[ Basement                                              Score: 30  Moves: 88 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The pigeon, emboldened by your success, flutters down from your arms and struts around the room, flapping its wings and cooing loudly.
+
+ What now?  south
+[ Steam Tunnel                                          Score: 30  Moves: 89 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Steam Tunnel
+You are in a maze of steam tunnels.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  southwest
+[ Steam Tunnel                                          Score: 30  Moves: 90 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Steam Tunnel
+You are in a maze of steam tunnels.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  down
+[ Steam Tunnel                                          Score: 30  Moves: 91 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Steam Tunnel
+You are in a maze of steam tunnels.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  southwest
+[ Steam Tunnel                                          Score: 30  Moves: 92 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Steam Tunnel
+You are in a maze of steam tunnels.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  west
+[ Alcove                                                Score: 30  Moves: 93 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Alcove
+You are in an alcove in a maze of steam tunnels.  This is obviously the den
+of some huge animal.  The stench is awful, and it is much too quiet here.
+   There is a matted nest in one corner.
+   There is a battered skeleton here.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  examine nest
+[ Alcove                                                Score: 30  Moves: 94 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This must be the silverfish's nest!  It is matted together with hair, string, old socks, paper, and whatever else the loathsome bug could scrounge together.  There is an old record album on the bottom of the nest. There are also large rat tracks everywhere.  This is not a safe place!
+
+ What now?  examine skeleton
+[ Alcove                                                Score: 30  Moves: 95 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The skeleton is all that remains of some poor adventurer who wandered into the tunnels before you.  The bones are gnawed clean, and many of them are damaged beyond recognition. There is something locked in the skeleton's hand.
+
+You hear a low, sliding sound off in the darkness!
+
+ What now?  open hand with key
+[ Alcove                                                Score: 30  Moves: 96 ]
+ ** The flashlight is definitely much dimmer now. **
+
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You have opened the hand with the key.
+Inside, you see the following:
+   There is a map here.
+
+ What now?  look
+[ Alcove                                                Score: 30  Moves: 97 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Alcove
+You are in an alcove in a maze of steam tunnels.  This is obviously the den
+of some huge animal.  The stench is awful, and it is much too quiet here.
+   There is a matted nest in one corner.
+   There is a battered skeleton here.
+      There is a map here.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  take map
+[ Alcove                                                Score: 35  Moves: 98 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+As you pry the map from the dead fingers, the skeleton crumbles to dust!
+
+ What now?  examine map
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+                    ┌──────────┐
+    N               │ MAZE MAP │                      EXIT  
+                   └──────────┘                            ░
+  W─·─E                                                      \
+                                                         ░───░   █  HERE
+    S                                                    /        │
+                                                        ░───░     ░
+                                                            │    /│
+                                                    ░───────░───░ │
+                                                   /│            \│
+                                                  / ░             ░
+                                                 ░
+                                   ░              \        ░───░
+                                  /│      ░        ░      /│   │\
+                                 / │     /│        │\    / │   ░ ░
+                         HERE  █  ░────░ ░        ░─░──░  ░    \│
+                                         / \                     ░
+                                 ░──░   /   ░                    │
+                                     \ /    │                    │
+                               ░──────░─────░────────────────────░
+                                             ENTER
+          --- HIT ANY KEY ---
+
+n
+
+[ Alcove                                                Score: 35  Moves: 99 ]
+
+ What now?  north
+[ Basement                                             Score: 35  Moves: 100 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Basement
+This is a dark, eerie basement. There is a closed door to the north and a forbidding opening to the south.
+
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  examine door
+[ Basement                                             Score: 35  Moves: 101 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This is an elevator door.  There is a button beside it.
+
+ What now?  push button
+[ Elevator                                             Score: 35  Moves: 102 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+Elevator
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  turn off light
+[ Elevator                                             Score: 35  Moves: 103 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You turn the light off.
+
+ What now?  push 2
+[ Lobby                                                Score: 35  Moves: 104 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator bumps and jerks you to level 2, and you step gratefully through the doors.
+
+Lobby
+You are in the lobby of Lehman Hall. There are exits to the north, south, and
+west, and there is an elevator button against the east wall.
+   There is a rather scruffy-looking pigeon here.
+
+ What now?  south
+[ Harvard Yard                                         Score: 35  Moves: 105 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
+
+   There is a rather scruffy-looking pigeon here.
+   There is a strange woman dressed in black, standing near you.
+
+  Illustrations:   scene
+
+ What now?  examine woman
+[ Harvard Yard                                         Score: 35  Moves: 106 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are distracted by loud, contented cooing. The pigeon is overjoyed to be outside again. Suddenly it sees the statue of John Harvard! It gives a joyful squawk and darts between your legs, flapping its wings mightily.  With a farewell glance in your direction, it soars into the air and glides off to join its feathered friends.  A lone feather drifts down to the ground, the only memento of your erstwhile companion.
+
+ What now?  talk to woman
+[ Harvard Yard                                         Score: 35  Moves: 107 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The woman interprets your attempts at friendly conversation as the rudest form of personal familiarity.  She flaps her newspaper furiously and snarls "Vile spawn of Satan, I rebuke thee!"
+
+ What now?  ignore woman
+[ Harvard Yard                                         Score: 40  Moves: 108 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+As you carefully ignore the woman's existence, she begins to calm down. After a few minutes she walks away, flapping at students who pass too close to her.
+
+ What now?  south
+[ Harvard Yard                                         Score: 40  Moves: 109 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  examine statue
+[ Harvard Yard                                         Score: 40  Moves: 110 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The statue is covered with pigeon droppings.  Quod pretium veritas?
+
+ What now?  west
+[ Bureaucracy                                          Score: 40  Moves: 111 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bureaucracy
+You are in a bureaucratic maze.
+   There is an iron key here.
+
+ What now?  take iron key
+[ Bureaucracy                                          Score: 40  Moves: 112 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the iron key.
+
+ What now?  examine it
+[ Bureaucracy                                          Score: 40  Moves: 113 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This is a plain iron key.  You have no idea what it might unlock.
+
+ What now?  north
+[ Bureaucracy                                          Score: 40  Moves: 114 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Suddenly you stumble into the office of a busy administrator. He is a rather frightening individual with a bad haircut.  The name plate on his desk says 'Frank.' He is playing with a large roll of red tape.
+
+ What now?  north
+[ Bureaucracy                                          Score: 40  Moves: 115 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The administrator blocks your way and will not let you leave!
+
+ What now?  north
+[ Bureaucracy                                          Score: 40  Moves: 116 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The administrator blocks your way and will not let you leave!
+
+ What now?  examine administrator
+[ Bureaucracy                                          Score: 40  Moves: 117 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This administrator looks pretty much like any other administrator.  The name plate on his desk says 'Frank.' He is playing with a large roll of red tape.
+
+ What now?  talk to administrator
+[ Bureaucracy                                          Score: 40  Moves: 118 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The administrator is too busy applying red tape to his paperwork to pay any attention to you.
+
+ What now?  cut red tape
+[ Harvard Yard                                         Score: 40  Moves: 119 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You hoist the knife, but as you try to cut through the mountain of red tape, the administrator looks at you in horror.  He then grabs you firmly by the arm and rushes you out of the building without a second glance!
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  north
+[ Harvard Yard                                         Score: 40  Moves: 120 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
+
+   There is a pigeon feather here.
+
+  Illustrations:   scene
+
+ What now?  examine gate
+[ Harvard Yard                                         Score: 40  Moves: 121 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The gate is locked, but you can see a small garden beyond the bars.
+
+ What now?  open gate with iron key
+[ Harvard Yard                                         Score: 40  Moves: 122 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+As you open the gate, the iron key crumbles to powder!
+
+ What now?  northwest
+[ Dudley Garden                                        Score: 40  Moves: 123 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Dudley Garden
+This is a small, enclosed garden.  There is a wooden bench here and a broken sundial.  The exit is southeast.
+
+  Illustrations:   scene
+
+ What now?  examine sundial
+[ Dudley Garden                                        Score: 40  Moves: 124 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The sundial is old and weathered and, as usual, is numbered from 1 to 12. The gnomon is broken but looks as if you could turn it to any number.
+
+ What now?  turn gnomon to 8
+[ Dudley Garden                                        Score: 45  Moves: 125 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+There is a sharp CLICK, and something slides out of the dial at your feet!
+
+ What now?  look
+[ Dudley Garden                                        Score: 45  Moves: 126 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Dudley Garden
+This is a small, enclosed garden.  There is a wooden bench here
+and a broken sundial.  The exit is southeast.
+   There is an ID Card here.
+
+  Illustrations:   scene
+
+ What now?  drop slip
+[ Dudley Garden                                        Score: 45  Moves: 127 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop the paper slip.
+
+ What now?  drop iron key
+[ Dudley Garden                                        Score: 45  Moves: 128 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+What key?  There is no key here to drop.
+
+ What now?  drop decanter
+[ Dudley Garden                                        Score: 45  Moves: 129 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop the crystal decanter.
+
+ What now?  take id card
+[ Dudley Garden                                        Score: 45  Moves: 130 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the id card.
+
+ What now?  southeast
+[ Harvard Yard                                         Score: 45  Moves: 131 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
+
+   There is a pigeon feather here.
+
+  Illustrations:   scene
+
+ What now?  take feather
+[ Harvard Yard                                         Score: 45  Moves: 132 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the pigeon feather.
+
+ What now?  south
+[ Harvard Yard                                         Score: 45  Moves: 133 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  south
+[ Harvard Yard                                         Score: 45  Moves: 134 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+ What now?  south
+[ Science Center                                       Score: 45  Moves: 135 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Science Center
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+
+ What now?  east
+[ Lecture Hall B                                       Score: 45  Moves: 136 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lecture Hall B
+
+This is a crowded lecture hall.  Sshhh!  A class is in progress.  There is a tweedy professor at the lectern, explaining Hellenic warrior culture to a rapt audience of large young men with no necks. You vaguely recall hearing of a no-brainer course called Heroes for Zeros and deduce that this must be it.
+
+   There is a total zero here.
+
+ What now?  take zero
+[ Lecture Hall B                                       Score: 45  Moves: 137 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the total zero.
+
+ What now?  examine it
+[ Lecture Hall B                                       Score: 45  Moves: 138 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This is a nothing, a naught, a null, a void, an absence.  It is difficult to look directly at it.
+
+ What now?  west
+[ Science Center                                       Score: 45  Moves: 139 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Science Center
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+
+ What now?  down
+[ Computer Room                                        Score: 45  Moves: 140 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Computer Room
+This room is filled with computer terminals, and with bleary-eyed students
+discovering the joys of unspecified object modules.
+   There is a MacAPPLE computer here.
+
+ What now?  examine computer
+[ Computer Room                                        Score: 45  Moves: 141 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The computer is permanently on.  There is a port on the side where you can plug in a mouse.
+
+ What now?  up
+[ Science Center                                       Score: 45  Moves: 142 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Science Center
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+
+ What now?  north
+[ Harvard Yard                                         Score: 45  Moves: 143 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+ What now?  north
+[ Harvard Yard                                         Score: 45  Moves: 144 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  north
+[ Harvard Yard                                         Score: 45  Moves: 145 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
+
+  Illustrations:   scene
+
+ What now?  north
+[ Lobby                                                Score: 45  Moves: 146 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lobby
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+ What now?  west
+[ Senior Common Room                                   Score: 45  Moves: 147 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Senior Common Room
+This is a cozy, comfortable room, with overstuffed furniture and a large fireplace on the west wall. Hanging on the other walls are several portraits of old and venerable pillars of the community. There are exits to the north and east.
+
+ What now?  north
+[ Private Dining Room                                  Score: 45  Moves: 148 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Private Dining Room
+This is a small, private dining room. There are several tables of students here, talking and eating. You can leave through doors to the south and east.
+
+ What now?  east
+[ Private Dining Room                                  Score: 45  Moves: 149 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+A security guard suddenly enters the room.  He eyes you suspiciously and asks to see your Dudley House ID.
+
+ What now?  show card to guard
+[ Private Dining Room                                  Score: 50  Moves: 150 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mike looks at the ID and then stares at you intently.  It's obvious that he suspects something, but he finally hands the ID back to you and leaves the room muttering.
+
+ What now?  east
+[ Dining Hall                                          Score: 50  Moves: 151 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Dining Hall
+You are in a large, busy dining hall. The tables are full of people eating
+and talking.  No one seems to notice you, so you explore the room carefully.
+There are exits to the east, west, and south.
+   There is a large wooden statue in one corner of the hall.
+
+ What now?  east
+[ Grill                                                Score: 50  Moves: 152 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Grill
+You are in a small grill area, crammed with people buying food.  It is
+difficult even to move in such tight quarters.
+The door is to the west (if you can get to it).
+   There is an ancient alumnus here, hogging the line.
+
+ What now?  examine alumnus
+[ Grill                                                Score: 50  Moves: 153 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The alumnus is extremely irritable, and seems intent on sharing his mood with all those around him.  He is arguing with Helen, the manager, about the plastic utensils, while the line has backed up nearly to the door.  You can almost hear what they are saying.
+
+ What now?  listen
+[ Grill                                                Score: 50  Moves: 154 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+ALUMNUS: "How can I cut my steak with these useless plastic knives?!  Why
+          don't you get some decent silverware around this place?"
+
+HELEN: "Sorry dear, but that's all we have."
+
+ALUMNUS: "Well it's not good enough!"
+
+HELEN: "So get yourself a Boy Scout kit.  Now, let's be a nice man and move
+        along.  There are people in line behind you."
+
+ALUMNUS:  "I'm not budging until I get some decent silverware, and neither is
+           anyone else!!"
+
+ What now?  give knife to alumnus
+[ Grill                                                Score: 55  Moves: 155 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You reach over and hand the sharp knife to the alumnus.  He looks at you with surprise, and then smiles warmly.  He uses the knife to slice his steak into two portions, and gives you the larger half.  You refuse at first, but he insists! He then pays for his meal and wanders off into the dining hall.
+
+Helen gives you the thumbs up, as the line resumes its sluggish pace.
+
+ What now?  inventory
+[ Grill                                                Score: 55  Moves: 156 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are carrying the following:
+   Black flashlight
+   Brown bottle
+      There is some suntan lotion here.
+   Full glass
+   Fragrant flower
+   Tattered umbrella
+   Brass key
+   Id card
+   Pigeon feather
+   Rare steak
+   Total zero
+   Maze map
+
+ What now?  examine steak
+[ Grill                                                Score: 55  Moves: 157 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This is a large (16 oz), undercooked lump of sirloin steak. You can't imagine why the alumnus would give it to you.
+
+ What now?  west
+[ Grill                                                Score: 55  Moves: 158 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Cynthia Hanson enters the room and says hello.
+
+ What now?  west
+[ Dining Hall                                          Score: 55  Moves: 159 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Dining Hall
+You are in a large, busy dining hall. The tables are full of people eating
+and talking.  No one seems to notice you, so you explore the room carefully.
+There are exits to the east, west, and south.
+   There is a large wooden statue in one corner of the hall.
+
+ What now?  examine statue
+[ Dining Hall                                          Score: 55  Moves: 160 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The statue depicts a tall man (grown more than slightly bald) in an embarrassingly noble pose.  It would look more appropriate on the windswept prow of a ship.  There is something written on the base.
+
+ What now?  read base
+[ Dining Hall                                          Score: 55  Moves: 161 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+                  DELMAR LEIGHTON
+              Master of Dudley House
+                     1958-1963
+
+      "My aim is to touch and be touched by all."
+
+ What now?  south
+[ Dining Hall                                          Score: 55  Moves: 162 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Cynthia Hanson enters the room and says hello.
+
+ What now?  south
+[ Lobby                                                Score: 55  Moves: 163 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lobby
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+ What now?  push button
+[ Lobby                                                Score: 55  Moves: 164 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Paul Hanson enters the room and nods to you.
+
+ What now?  push button
+[ Elevator                                             Score: 55  Moves: 165 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+Elevator
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+ What now?  push 3
+[ Mezzanine                                            Score: 55  Moves: 166 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator bumps and jerks you to level 3, and you step gratefully through the doors.
+
+Mezzanine
+You are on the mezzanine.  From here you can look down on the dining hall to the north, where you see a security guard making his rounds. There is an elevator button on the east wall and an open door to the west.
+
+ What now?  examine art
+I don't understand the word 'art' as a noun.
+
+ What now?  west
+[ Junior Common Room                                   Score: 55  Moves: 167 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Junior Common Room
+You are in a spacious, sunny area filled with plants and clustered with chairs
+and tables.  Here and there, people are reading or napping in the sun.  There
+is an exit to the east.
+   Against the north wall is a fine old grand piano.
+
+ What now?  examine piano
+[ Junior Common Room                                   Score: 55  Moves: 168 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This is a Charles Berry piano!  You remember the long hours you spent as a child, practicing on just such an instrument in the hopes that maybe someday your name would be in lights.  You stretch your fingers in anticipation.
+
+ What now?  play it
+[ Junior Common Room                                   Score: 55  Moves: 169 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Your sound option is OFF -- so you can't hear anything.  To turn it back on, give the command SOUND ON.
+
+ What now?  east
+[ Mezzanine                                            Score: 55  Moves: 170 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mezzanine
+You are on the mezzanine.  From here you can look down on the dining hall to the north, where you see a security guard making his rounds. There is an elevator button on the east wall and an open door to the west.
+
+ What now?  push button
+[ Elevator                                             Score: 55  Moves: 171 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+Elevator
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+ What now?  push 4
+[ Top Floor                                            Score: 55  Moves: 172 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator bumps and jerks you to level 4, and you step gratefully through the doors.
+
+Top Floor
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+ What now?  west
+[ Lounge                                               Score: 55  Moves: 173 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a washroom door to the northwest.
+
+ What now?  north
+[ House Office                                         Score: 55  Moves: 174 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+House Office
+
+This is a busy office, clearly the hub of house activity -- papers piled everywhere, phones ringing, people bustling in and out.  The exit is south.
+
+Several students are handing small gifts to the two administrative assistants. A chorus of voices join in wishing them a happy Secretary's Day.
+
+   There is a white-haired woman (Mrs J) seated here.
+   There is a dark-haired woman (Mrs Handy) seated here.
+
+ What now?  give flower to mrs j
+[ House Office                                         Score: 60  Moves: 175 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+As you hold out the flower, Mrs J and Mrs Handy both stop what they are doing and admire it gratefully.  They fetch a vase from the closet, and soon your gift is resting on the window sill, cheering up the room considerably.
+
+Mrs Handy gives you a hug. Mrs J pats your hand and gives you a small steel key, which she says "may be useful."  Almost immediately, the office fills with students, and they settle back to work.
+
+ What now?  south
+[ Lounge                                               Score: 60  Moves: 176 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a washroom door to the northwest.
+
+ What now?  west
+[ Lounge                                               Score: 60  Moves: 177 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Paul Hanson enters the room and nods to you.
+
+ What now?  west
+[ Game Room                                            Score: 60  Moves: 178 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Game Room
+You are in the game room.  There are a few people here, watching TV and
+relaxing.  You can exit to the east.
+   There is a librarian here, holding a pool cue and looking suspiciously at
+you.
+
+ What now?  east
+[ Game Room                                            Score: 60  Moves: 179 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Cynthia Hanson enters the room and says hello.
+
+ What now?  east
+[ Lounge                                               Score: 60  Moves: 180 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The only door is to the east, so you wander back to the lounge.
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a washroom door to the northwest.
+
+ What now?  southeast
+[ Lounge                                               Score: 60  Moves: 181 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+As you begin to enter the door, one of the students yells at you, "Hey!  I'm next!  Wait your turn."
+
+ What now?  northwest
+[ Lounge                                               Score: 60  Moves: 182 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You can't go northwest from here!
+
+ What now?  open door with steel key
+[ Lounge                                               Score: 60  Moves: 183 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Cynthia Hanson enters the room and says hello.
+
+ What now?  open door with steel key
+[ Lounge                                               Score: 60  Moves: 184 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You open the door with the steel key.
+
+ What now?  drop steel key
+[ Lounge                                               Score: 60  Moves: 185 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop the steel key.
+
+ What now?  drop map
+[ Lounge                                               Score: 60  Moves: 186 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop the maze map.
+
+ What now?  northwest
+[ Bathroom                                             Score: 60  Moves: 187 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bathroom
+This is a large bathroom with a single exit to the southeast.
+   There is a conundrum machine here.
+
+ What now?  examine machine
+[ Bathroom                                             Score: 60  Moves: 188 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This is one of those machines that dispenses conundrums.  You must have seen them!  There is a coin slot on the side.
+
+ What now?  southeast
+[ Lounge                                               Score: 60  Moves: 189 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+ What now?  southwest
+[ Master's Office                                      Score: 60  Moves: 190 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Master's Office
+
+You are in the Master's office.  The room is spacious and cheerful, with numerous plants and a nice view of the yard.  Out the window you can see a woman in black flapping a small piece of newspaper at anyone who comes near her. You can exit to the northeast.
+
+   There is a large, ornate desk here.
+
+ What now?  open desk with brass key
+[ Master's Office                                      Score: 60  Moves: 191 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You have opened the desk with the key.
+Inside, you see the following:
+   There is a small coin here.
+
+ What now?  take coin
+[ Master's Office                                      Score: 60  Moves: 192 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the small coin.
+
+ What now?  drop brass key
+[ Master's Office                                      Score: 60  Moves: 193 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Paul Hanson enters the room and frowns at you.  He obviously wonders what you are doing in his office without permission.  Perhaps you'd better leave.
+
+ What now?  northeast
+[ Lounge                                               Score: 60  Moves: 194 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+ What now?  northwest
+[ Bathroom                                             Score: 60  Moves: 195 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bathroom
+This is a large bathroom with a single exit to the southeast.
+   There is a conundrum machine here.
+
+ What now?  put coin in slot
+[ Bathroom                                             Score: 60  Moves: 196 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop the coin in the slot and a small conundrum rolls out.
+
+ What now?  take conundrum
+[ Bathroom                                             Score: 60  Moves: 197 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the small conundrum.
+
+ What now?  read conundrum
+[ Bathroom                                             Score: 60  Moves: 198 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The conundrum says,
+
+QUESTION:  What do the Olympics and Boston have in common? ANSWER:  Baseball is an exhibition sport in both venues.
+
+ What now?  southeast
+[ Lounge                                               Score: 60  Moves: 199 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+ What now?  z
+[z -> wait]
+[ Lounge                                               Score: 60  Moves: 200 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Lounge                                               Score: 60  Moves: 201 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Lounge                                               Score: 60  Moves: 202 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Lounge                                               Score: 60  Moves: 203 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Lounge                                               Score: 60  Moves: 204 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Lounge                                               Score: 60  Moves: 205 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Cynthia Hanson enters the room and says hello.
+
+ What now?  give conundrum to co-master
+[ Lounge                                               Score: 65  Moves: 206 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Cynthia takes the conundrum and reads it several times.  She seems rapt by its flexibility and wisdom.
+
+She thanks you distractedly and wanders off, calling to her co-Master, "Paul, come look at this!"
+
+ What now?  east
+[ Top Floor                                            Score: 65  Moves: 207 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Top Floor
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+ What now?  east
+[ Library                                              Score: 65  Moves: 208 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Library
+Sshhh!!  You are in the library.  There are books and magazines everywhere.
+There are several students here, reading and studying, and one senior (who
+looks a bit like you) is playing some sort of a Harvard adventure game on the
+library computer.
+   There is a computer here.
+   There is a small green book here.
+   There is a large red book here.
+
+ What now?  look
+[ Library                                              Score: 65  Moves: 209 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Library
+Sshhh!!  You are in the library.  There are books and magazines everywhere.
+There are several students here, reading and studying, and one senior (who
+looks a bit like you) is playing some sort of a Harvard adventure game on the
+library computer.
+   There is a computer here.
+   There is a small green book here.
+   There is a large red book here.
+
+ What now?  examine red book
+[ Library                                              Score: 65  Moves: 210 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The title of the book is "The Hedge Maze Guide". You flip through it and pause to READ a few passages.
+
+ What now?  read red book
+[ Library                                              Score: 65  Moves: 211 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+A curious passage catches your eye:
+
+"The maze is a fearful place. In order to progress without danger, you must WHISTLE every 5 paces to frighten away the vampire bats, and STOMP every 7 paces to keep the wild ram at bay."
+
+ What now?  examine green book
+[ Library                                              Score: 65  Moves: 212 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The book is "The History of Boston Harbor" by George Bush. You flip through it and pause to READ a few passages.
+
+ What now?  examine computer
+[ Library                                              Score: 65  Moves: 213 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+This is an IBM desktop with all the bells and whistles. There is a senior playing a text-adventure game on it at present.
+
+ What now?  west
+[ Top Floor                                            Score: 65  Moves: 214 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Top Floor
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+ What now?  push button
+[ Elevator                                             Score: 65  Moves: 215 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+Elevator
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+ What now?  push 2
+[ Lobby                                                Score: 65  Moves: 216 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator bumps and jerks you to level 2, and you step gratefully through the doors.
+
+Lobby
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+ What now?  north
+[ Dining Hall                                          Score: 65  Moves: 217 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Dining Hall
+You are in a large, busy dining hall. The tables are full of people eating
+and talking.  No one seems to notice you, so you explore the room carefully.
+There are exits to the east, west, and south.
+   There is a large wooden statue in one corner of the hall.
+
+ What now?  touch statue
+[ Dining Hall                                          Score: 65  Moves: 218 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are rewarded with a soft 'CREEAAK' from behind the statue!
+
+Glancing around to make sure no one is watching, you squeeze yourself into the corner between the statue and the wall and discover that a panel in the pedestal has opened, revealing a dark stairway leading down!
+
+ What now?  down
+[ Chamber                                              Score: 65  Moves: 219 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+It's pitch black. You can see nothing, not even your hands.
+
+ What now?  turn on light
+[ Chamber                                              Score: 65  Moves: 220 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You turn the light on.
+
+ What now?  north
+[ Round Room                                           Score: 65  Moves: 221 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Round Room
+This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy. There is an electrical outlet here.
+
+ What now?  charge light
+[ Round Room                                           Score: 65  Moves: 222 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You plug the flashlight in and recharge it.
+
+ What now?  z
+[z -> wait]
+[ Round Room                                           Score: 65  Moves: 223 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Round Room                                           Score: 65  Moves: 224 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Round Room                                           Score: 65  Moves: 225 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Round Room                                           Score: 65  Moves: 226 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  west
+[ Basement                                             Score: 65  Moves: 227 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You stagger slightly from the fumes and wander about aimlessly for a while until your head clears.
+
+Basement
+This is a dark, creepy basement.  There is a stairway leading up and a narrow opening to the east.  There is a strange aroma coming from the opening.
+
+ What now?  up
+[ Corridor                                             Score: 65  Moves: 228 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Corridor
+You are in a long, dark corridor with a stairway at the end.  There are doors all around you. Most of them are locked, but the door to the north is ajar. There is an exit to the east.
+
+ What now?  north
+[ Animal House                                         Score: 65  Moves: 229 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Animal House
+Oh, no!!  You have stumbled into a den of iniquity!  You are surrounded by funky music and cheap beer. There is a hard-core party animal here.
+
+ What now?  examine party animal
+[ Animal House                                         Score: 65  Moves: 230 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Basically nocturnal, this boorish troglodyte corners its unsuspecting victims in dim, smoke-filled areas and destroys their senses with boring music and inane chatter.
+
+There is a subway token in the party animal's hand.
+
+ What now?  take token
+[ Animal House                                         Score: 65  Moves: 231 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The party animal notices the attention you're giving the subway token and sidles over to you, flipping it in the air. You'd better leave before he bores you to death!
+
+ What now?  z
+[z -> wait]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The party animal wags the token in your face and says, "You want this, huh? I'll give it to you if you can tell me the name of the guy who got stuck on the MTA.  You know, the Man Who Never Returned?"
+
+He taps his feet as you try to recall.
+
+[Press any key...]
+
+  "WELL!?"
+
+charley
+[ Animal House                                         Score: 70  Moves: 232 ]
+The party animal shouts, "RIGHT!  Great song!  The Kingston Trio was my most favorite group for years, but then I got into Milli Vanilli and..."
+
+He goes on talking for so long that your eyes begin to cross. When you re-focus, he has wandered off in search of another victim, but the token is now in your hand.
+
+ What now?  south
+[ Corridor                                             Score: 70  Moves: 233 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Corridor
+You are in a long, dark corridor with a stairway at the end.  There are doors all around you. Most of them are locked, but the door to the north is ajar. There is an exit to the east.
+
+ What now?  east
+[ Peabody Terrace                                      Score: 70  Moves: 234 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Peabody Terrace
+You are standing in a grassy lot, surrounded on three sides by a chain-link fence.  Through the fence to the north you can see the Charles River and, beyond that, the red brick buildings of the Harvard Business School. There is an open door to the west.
+
+ What now?  climb fence
+[ River Bank                                           Score: 70  Moves: 235 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You scramble over the fence.
+
+River Bank
+You are on the banks of the Charles River, which flows by to the north.  The river continues on to the west, while off to the east you can see Harvard Square.  The roofs of Harvard Business School are visible across the river. Peabody Terrace lies behind a fence to your south.
+
+  Illustrations:   scene
+
+ What now?  east
+[ Harvard Square                                       Score: 70  Moves: 236 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Square
+You are in the middle of Harvard Square, surrounded by crowds of people.
+Harvard Yard lies to your west, and there is a subway entrance leading down.
+   Brother Blue is here, telling his stories.
+
+ What now?  down
+[ Subway Platform                                      Score: 70  Moves: 237 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop your token in the turnstile, and descend the stairs. Almost immediately the token magically reappears in your pocket!
+
+Subway Platform
+This is a crowded subway platform.  There are hundreds of people here, milling about waiting for the train, and listening to some street musicians. The exit is up.
+
+ What now?  z
+[z -> wait]
+[ Red Line                                             Score: 70  Moves: 238 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+With an ear-splitting screech, the Red Line arrives, and you step into the first car.
+
+Red Line
+You are on the Red Line, crammed in like a sardine.
+   There is a dirty panhandler here.
+
+ What now?  give token to panhandler
+[ Subway Platform                                      Score: 75  Moves: 239 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give the token to the panhandler, and his face lights up.  He wrings your hand gratefully and stammers incoherent thanks.
+
+Seconds later the train pulls to a halt, and he disappears through the open door.  You exit a moment later, but he is already gone.  The doors close behind you and the Red Line car squeals out of the station.
+
+Subway Platform
+
+This is a subway platform. There are a few people milling about waiting for the next car. The exit is up.
+
+ What now?  up
+[ Kendall Square                                       Score: 75  Moves: 240 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Kendall Square
+This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north. Several roads lead off in other directions.
+
+  Illustrations:   scene
+
+ What now?  z
+[z -> wait]
+[ Kendall Square                                       Score: 75  Moves: 241 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Kendall Square                                       Score: 75  Moves: 242 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  east
+[ Mean Streets                                         Score: 75  Moves: 243 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  attack youth with zero
+[ Mean Streets                                         Score: 75  Moves: 244 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Suddenly a tough-looking punk rounds the corner and saunters toward you. When you try to cross the street, the youth blocks your way and smiles nastily.
+
+"Who the hell are you?" he sneers.  When you tense up, he moves closer. "No place to run!  NOTHING can save you now."
+
+ What now?  attack youth with zero
+[ Mean Streets                                         Score: 80  Moves: 245 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You hurl the zero at the youth.  As soon as it touches him, he begins to change!  His body shrinks and smokes, and he rapidly dwindles away as he whines, "Bummer, man!!"  Soon all that's left is a smudge on the pavement.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 246 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 247 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 248 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 249 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 250 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 251 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 252 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 253 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 254 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 255 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 256 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 257 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 258 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 259 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 260 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ Mean Streets                                         Score: 80  Moves: 261 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  north
+[ M.I.T.                                               Score: 80  Moves: 262 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You finally wander into a nicer area and enter a large, domed building.
+
+M.I.T.
+This is the main building at M.I.T.  Above you, the sun streams through the domed roof, while hallways stretch off in many directions. The exit is east.
+
+  Illustrations:   scene
+
+ What now?  northwest
+[ Deserted Laboratory                                  Score: 80  Moves: 263 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Deserted Laboratory
+
+This is a deserted laboratory.  The slate counters are crowded with diodes, circuit boards, silicon chips, and solder.  There is the strong scent of burnt insulation in the air.  There is a button on the wall.
+
+ What now?  take token
+[ Deserted Laboratory                                  Score: 80  Moves: 264 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the subway token.
+
+ What now?  push button
+[ Deserted Laboratory                                  Score: 80  Moves: 265 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+A strange blue light emanates from one corner of the lab, and suddenly a complicated doohicky appears!
+
+ What now?  take doohicky
+[ Deserted Laboratory                                  Score: 80  Moves: 266 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the complex doohicky.
+
+ What now?  wear lotion
+[ Deserted Laboratory                                  Score: 80  Moves: 267 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now wearing the suntan lotion.
+
+ What now?  turn knob to 2
+[ Garden Street                                        Score: 80  Moves: 268 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You turn the knob to 2, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+Garden Street
+You are standing on a quiet residential street.  A nearby sign tells you that this is Garden Street, which seems appropriate since you can see a small patch of corn off to your north.  The Harvard Police Department is to your east, but a notice on the front door says 'CLOSED FOR REPAIRS.'
+
+To your south is the entrance to an odd-looking hotel. A young boy is furtively rearranging the letters on the hotel sign.
+
+ What now?  north
+[ Corn Patch                                           Score: 80  Moves: 269 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Corn Patch
+This is a small patch of corn that someone has tended lovingly.  There are
+no houses adjacent, so the gardener has taken the obvious precaution against
+marauding birds:
+   There is a tired-looking scarecrow here.
+
+ What now?  examine scarecrow
+[ Corn Patch                                           Score: 80  Moves: 270 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The scarecrow has seen better days.  It has clearly been in this garden for many months, keeping the birds at bay.  Its clothes have been weathered by sun and rain, and tufts of straw are sticking out of it everywhere.
+
+Suddenly, the scarecrow moves!  It looks at you with sad button eyes and says hello. I have a feeling we're not in Kansas anymore!
+
+ What now?  give umbrella to scarecrow
+[ Corn Patch                                           Score: 85  Moves: 271 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You adjust the umbrella above the scarecrow's head, and he clamps down on it with his arm.
+
+"Say, this is the life!" he says.  "Thanks so much."  He pauses for a moment, then looks sheepish.
+
+"You've been so nice, I hate to ask...but do you think you could get me a drink of water?  It's been ages since it rained, and I'm parched."
+
+ What now?  give water to scarecrow
+[ Corn Patch                                           Score: 90  Moves: 272 ]
+ ** The flashlight seems to be getting dimmer! **
+
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give the glass to the scarecrow.  He thanks you profusely, and then drinks the water down in a single gulp.  He cries "Mazeltov!" and hurls the glass to the ground where it smashes into a thousand pieces.  When you stare at the remains, he clears his throat.  "Family custom," he explains.
+
+He then plucks the largest, plumpest ear of corn within reach and presents it to you with a flourish.  "A gift for all your kindnesses.  Live long and may your path be ever free from crows."
+
+ What now?  turn knob to 1
+[ Deserted Laboratory                                  Score: 90  Moves: 273 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You turn the knob to 1, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+Deserted Laboratory
+This is a deserted laboratory.  There is a button on the wall.
+
+ What now?  southeast
+[ M.I.T.                                               Score: 90  Moves: 274 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+M.I.T.
+This is the main building at M.I.T.  Above you, the sun streams through the domed roof, while hallways stretch off in many directions. The exit is east.
+
+  Illustrations:   scene
+
+ What now?  east
+[ Mean Streets                                         Score: 90  Moves: 275 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  east
+[ Mean Streets                                         Score: 90  Moves: 276 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  east
+[ Kendall Square                                       Score: 90  Moves: 277 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You finally wander into a nicer area.
+
+Kendall Square
+This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north. Several roads lead off in other directions.
+
+  Illustrations:   scene
+
+ What now?  down
+[ Subway Platform                                      Score: 90  Moves: 278 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop your token in the turnstile, and descend the stairs. Almost immediately the token magically reappears in your pocket!
+
+Subway Platform
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+
+ What now?  z
+[z -> wait]
+[ Subway Platform                                      Score: 90  Moves: 279 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Subway Platform                                      Score: 90  Moves: 280 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Subway Platform                                      Score: 90  Moves: 281 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+With an ear-splitting screech, the Red Line arrives, and you step into the first car.  After several minutes of jolting and swaying, the train pulls to a halt, and you exit.  The doors close behind you and the Red Line squeals out of the station.
+
+Subway Platform
+This is a crowded subway platform.  There are hundreds of people here, milling about waiting for the train, and listening to some street musicians. The exit is up.
+
+ What now?  up
+[ Harvard Square                                       Score: 90  Moves: 282 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Square
+You are in the middle of Harvard Square, surrounded by crowds of people.
+Harvard Yard lies to your west, and there is a subway entrance leading down.
+   Brother Blue is here, telling his stories.
+
+ What now?  west
+[ Harvard Yard                                         Score: 90  Moves: 283 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  north
+[ Harvard Yard                                         Score: 90  Moves: 284 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
+
+  Illustrations:   scene
+
+ What now?  north
+[ Lobby                                                Score: 90  Moves: 285 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lobby
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+ What now?  north
+[ Dining Hall                                          Score: 90  Moves: 286 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Dining Hall
+You are in a large, busy dining hall. The tables are full of people eating
+and talking.  No one seems to notice you, so you explore the room carefully.
+There are exits to the east, west, and south.
+   There is a large wooden statue in one corner of the hall.
+   There is a secret stairway here (behind the statue).
+
+ What now?  down
+[ Chamber                                              Score: 90  Moves: 287 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Chamber
+This is a small, bare chamber with a stairway leading up and a narrow opening to the north. There is a strange aroma coming from the opening.
+
+ What now?  north
+[ Round Room                                           Score: 90  Moves: 288 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Round Room
+This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy. There is an electrical outlet here.
+
+ What now?  z
+[z -> wait]
+[ Round Room                                           Score: 90  Moves: 289 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Round Room                                           Score: 90  Moves: 290 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  east
+[ Basement                                             Score: 90  Moves: 291 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You stagger slightly from the fumes and wander about aimlessly for a while until your head clears.
+
+Basement
+This is a dark, creepy basement.  There is a stairway leading up and a narrow opening to the west.  There is a strange aroma coming from the opening.
+
+ What now?  up
+[ Kitchen                                              Score: 90  Moves: 292 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Kitchen
+This is a spacious kitchen.  Judging by the disarray, a sizable meal was prepared here recently. There is a stairway leading down and a door to the east.
+
+ What now?  east
+[ Dining Room                                          Score: 90  Moves: 293 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Dining Room
+There is a pot-luck dinner in progress, with 10 or 15 students eating and chatting.  You see a sign through an open window informing you that you have wandered into the "CENTER FOR HIGH-ENERGY METAPHYSICS."
+
+ What now?  give corn to students
+[ Dining Room                                         Score: 100  Moves: 294 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You hand the corn to one student, and he quickly prepares it. After toasting your health, they serve you a heaping plate of salad and steamed vegetables, which you enjoy immensely.  All this running around has left you famished!
+
+The dinner conversation turns quickly to the Olympics, and the recent gold medal in swimming won by one of the residents.  Later, someone tells you about Damon Paine, who dropped by for Thanksgiving dinner and stayed for twelve years.  You promise to leave right after the meal, which seems to make everyone happier, and one by one they drift away, leaving you alone amid the dirty dishes and debris.
+
+Dining Room
+You see a sign through an open window informing you that you are in the
+"CENTER FOR HIGH-ENERGY METAPHYSICS."  Although the room is empty at the
+moment, there is a table piled high with the remains of a recent meal.
+   There is a swimmer's nose plug here.
+   There is a tassel here.
+
+ What now?  take all
+[ Dining Room                                         Score: 100  Moves: 295 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the nose plug.
+You are now carrying the yellow tassel.
+
+ What now?  wear plug
+[ Dining Room                                         Score: 100  Moves: 296 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now wearing the nose plug.
+
+ What now?  west
+[ Kitchen                                             Score: 100  Moves: 297 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Kitchen
+This is a spacious kitchen.  Judging by the disarray, a sizable meal was prepared here recently. There is a stairway leading down and a door to the east.
+
+ What now?  down
+[ Basement                                            Score: 100  Moves: 298 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Basement
+This is a dark, creepy basement.  There is a stairway leading up and a narrow opening to the west.  There is a strange aroma coming from the opening.
+
+ What now?  west
+[ Round Room                                          Score: 100  Moves: 299 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Round Room
+This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy. There is an electrical outlet here.
+
+ What now?  charge light
+[ Round Room                                          Score: 100  Moves: 300 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The flashlight doesn't need to be recharged (yet).
+
+ What now?  west
+[ Basement                                            Score: 100  Moves: 301 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The nose plug filters out just enough of the fumes to keep your head from spinning, and you walk swiftly to the west.
+
+Basement
+This is a dark, creepy basement.  There is a stairway leading up and a narrow opening to the east.  There is a strange aroma coming from the opening.
+
+ What now?  up
+[ Corridor                                            Score: 100  Moves: 302 ]
+ ** The flashlight is definitely much dimmer now. **
+
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Corridor
+You are in a long, dark corridor with a stairway at the end.  There are doors all around you. Most of them are locked, but the door to the north is ajar. There is an exit to the east.
+
+ What now?  east
+[ Peabody Terrace                                     Score: 100  Moves: 303 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Peabody Terrace
+You are standing in a grassy lot, surrounded on three sides by a chain-link fence.  Through the fence to the north you can see the Charles River and, beyond that, the red brick buildings of the Harvard Business School. There is an open door to the west.
+
+ What now?  climb fence
+[ River Bank                                          Score: 100  Moves: 304 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You scramble over the fence.
+
+River Bank
+You are on the banks of the Charles River, which flows by to the north.  The river continues on to the west, while off to the east you can see Harvard Square.  The roofs of Harvard Business School are visible across the river. Peabody Terrace lies behind a fence to your south.
+
+  Illustrations:   scene
+
+ What now?  drop all
+[ River Bank                                          Score: 100  Moves: 305 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop the black flashlight.
+You drop the brown bottle.
+You drop the brass key.
+You drop the id card.
+You drop the pigeon feather.
+You drop the rare steak.
+You drop the subway token.
+You drop the complex doohicky.
+You drop the yellow tassel.
+
+ What now?  swim
+[ Charles River                                       Score: 100  Moves: 306 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Splash!!  You dive into the Charles River.  Fortunately the nose plug closes immediately and you avoid inhaling any water.
+
+Charles River
+You are floating in the Charles River.  The current is slow here, and though the water is fairly clear, you recall stories of toxic bacteria. You can't touch bottom with your feet, but you can almost see the riverbed. The bank is to the south.
+
+ What now?  down
+[ Underwater                                          Score: 100  Moves: 307 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You take a deep breath through your mouth and plunge beneath the surface.
+
+Underwater
+Light from above streams down to the very bottom here.  There is an amazing amount of water-logged debris on the riverbed, scattered among the weeds.
+
+A sickly-looking fish swims by and blinks at you.
+   There are some bass tracks here. ( among the weeds )
+
+ What now?  take tracks
+[ Underwater                                          Score: 100  Moves: 308 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the bass tracks.
+
+ What now?  take tracks
+[ Underwater                                          Score: 100  Moves: 309 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You already have the bass tracks!
+
+ What now?  up
+[ Charles River                                       Score: 100  Moves: 310 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Charles River
+You are floating in the Charles River.  The current is slow here, and though the water is fairly clear, you recall stories of toxic bacteria. You can't touch bottom with your feet, but you can almost see the riverbed. The bank is to the south.
+
+ What now?  south
+[ River Bank                                          Score: 100  Moves: 311 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+River Bank
+You are on the banks of the Charles River, which flows by to the north.  The
+river continues on to the west, while off to the east you can see Harvard
+Square.  The roofs of Harvard Business School are visible across the river.
+Peabody Terrace lies behind a fence to your south.
+   There is a rechargeable flashlight here. (Providing light)
+   There is a small brown bottle here.
+   There is a brass key here.
+   There is an ID Card here.
+   There is a pigeon feather here.
+   There is a lump of rare steak here.
+   There is a subway token here.
+   There is a complicated doohicky here.
+   There is a tassel here.
+
+  Illustrations:   scene
+
+ What now?  take all
+[ River Bank                                          Score: 100  Moves: 312 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the black flashlight. You are now carrying the brown bottle. You are now carrying the brass key. You are now carrying the id card. You are now carrying the pigeon feather. You are now carrying the rare steak. You are now carrying the subway token. You are now carrying the complex doohicky. You are now carrying the yellow tassel.
+
+ What now?  turn off flashlight
+[ River Bank                                          Score: 100  Moves: 313 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You turn the flashlight off.
+
+ What now?  turn knob to 4
+[ Botanic Gardens                                     Score: 100  Moves: 314 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You turn the knob to 4, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+Botanic Gardens
+You find yourself in a large Botanic Gardens.  There is a profusion of plants and flowers here, and several paths lead off in northerly directions.
+
+ What now?  north
+[ Flower Beds                                         Score: 100  Moves: 315 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Flower Beds
+You are in the midst of a large flower garden. There are paths winding through
+the various beds of roses and chrysanthemums, and you see several large bats
+swooping above a nearby hedge maze.
+   There is a big-horn ram here, grazing on the flowers.
+
+ What now?  enter maze
+[ Hedge Maze                                          Score: 100  Moves: 316 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Be careful!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  north
+[ Hedge Maze                                          Score: 100  Moves: 317 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  northwest
+[ Hedge Maze                                          Score: 100  Moves: 318 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 319 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 320 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  north
+[ Hedge Maze                                          Score: 100  Moves: 321 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  southwest
+[ Hedge Maze                                          Score: 100  Moves: 322 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 323 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 324 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  west
+[ Hedge Maze                                          Score: 100  Moves: 325 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  north
+[ Hedge Maze                                          Score: 100  Moves: 326 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 327 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 328 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  southwest
+[ Hedge Maze                                          Score: 100  Moves: 329 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+   There is a mouse here.
+
+ What now?  take mouse
+[ Hedge Maze                                          Score: 100  Moves: 330 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the small mouse.
+
+ What now?  northeast
+[ Hedge Maze                                          Score: 100  Moves: 331 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 332 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 333 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  south
+[ Hedge Maze                                          Score: 100  Moves: 334 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  east
+[ Hedge Maze                                          Score: 100  Moves: 335 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 336 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 337 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  northeast
+[ Hedge Maze                                          Score: 100  Moves: 338 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  south
+[ Hedge Maze                                          Score: 100  Moves: 339 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 340 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 341 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  southeast
+[ Hedge Maze                                          Score: 100  Moves: 342 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  south
+[ Hedge Maze                                          Score: 100  Moves: 343 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 344 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 345 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  east
+[ Hedge Maze                                          Score: 100  Moves: 346 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  north
+[ Hedge Maze                                          Score: 100  Moves: 347 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 348 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 349 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  north
+[ Hedge Maze                                          Score: 100  Moves: 350 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  northwest
+[ Hedge Maze                                          Score: 100  Moves: 351 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 352 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 353 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  west
+[ Hedge Maze                                          Score: 100  Moves: 354 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  southwest
+[ Hedge Maze                                          Score: 100  Moves: 355 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 356 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 357 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  west
+[ Hedge Maze                                          Score: 100  Moves: 358 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  northwest
+[ Hedge Maze                                          Score: 100  Moves: 359 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 360 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 361 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  northwest
+[ Hedge Maze                                          Score: 100  Moves: 362 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  northeast
+[ Hedge Maze                                          Score: 100  Moves: 363 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 364 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 365 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  east
+[ Hedge Maze                                          Score: 100  Moves: 366 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  east
+[ Hedge Maze                                          Score: 100  Moves: 367 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 368 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 369 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  northeast
+[ Hedge Maze                                          Score: 100  Moves: 370 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  north
+[ Hedge Maze                                          Score: 100  Moves: 371 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+   There is a piece of old sheepskin here.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 372 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 373 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  take sheepskin
+[ Hedge Maze                                          Score: 100  Moves: 374 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the old sheepskin.
+
+ What now?  south
+[ Hedge Maze                                          Score: 100  Moves: 375 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  southwest
+[ Hedge Maze                                          Score: 100  Moves: 376 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 377 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 378 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  west
+[ Hedge Maze                                          Score: 100  Moves: 379 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  north
+[ Hedge Maze                                          Score: 100  Moves: 380 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 381 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 382 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  west
+[ Hedge Maze                                          Score: 100  Moves: 383 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  northeast
+[ Hedge Maze                                          Score: 100  Moves: 384 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 385 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 386 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  east
+[ Hedge Maze                                          Score: 100  Moves: 387 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze.
+
+ What now?  northwest
+[ Hedge Maze                                          Score: 100  Moves: 388 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Hedge Maze
+You are in a hedge maze. There is an EXIT here.
+
+ What now?  whistle
+[ Hedge Maze                                          Score: 100  Moves: 389 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a WHISTLE!
+
+ What now?  stomp
+[ Hedge Maze                                          Score: 100  Moves: 390 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give a STOMP!
+
+ What now?  exit
+[ Flower Beds                                         Score: 110  Moves: 391 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Flower Beds
+You are in the midst of a small flower garden. There are paths winding through the various beds of roses and chrysanthemums, and there is a large hedge maze here.
+
+ What now?  south
+[ Flower Beds                                         Score: 110  Moves: 392 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Flower Beds
+You are in the midst of a small flower garden. There are paths winding through the various beds of roses and chrysanthemums, and there is a large hedge maze here.
+
+ What now?  turn knob to 1
+[ Deserted Laboratory                                 Score: 110  Moves: 393 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You turn the knob to 1, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+Deserted Laboratory
+This is a deserted laboratory.  There is a button on the wall.
+
+ What now?  southeast
+[ M.I.T.                                              Score: 110  Moves: 394 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+M.I.T.
+This is the main building at M.I.T.  Above you, the sun streams through the domed roof, while hallways stretch off in many directions. The exit is east.
+
+  Illustrations:   scene
+
+ What now?  east
+[ Mean Streets                                        Score: 110  Moves: 395 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  east
+[ Kendall Square                                      Score: 110  Moves: 396 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You finally wander into a nicer area.
+
+Kendall Square
+This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north. Several roads lead off in other directions.
+
+  Illustrations:   scene
+
+ What now?  down
+[ Subway Platform                                     Score: 110  Moves: 397 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop your token in the turnstile, and descend the stairs. Almost immediately the token magically reappears in your pocket!
+
+Subway Platform
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+
+ What now?  z
+[z -> wait]
+[ Subway Platform                                     Score: 110  Moves: 398 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Subway Platform                                     Score: 110  Moves: 399 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Subway Platform                                     Score: 110  Moves: 400 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+With an ear-splitting screech, the Red Line arrives, and you step into the first car.  After several minutes of jolting and swaying, the train pulls to a halt, and you exit.  The doors close behind you and the Red Line squeals out of the station.
+
+Subway Platform
+This is a crowded subway platform.  There are hundreds of people here, milling about waiting for the train, and listening to some street musicians. The exit is up.
+
+ What now?  up
+[ Harvard Square                                      Score: 110  Moves: 401 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Square
+You are in the middle of Harvard Square, surrounded by crowds of people.
+Harvard Yard lies to your west, and there is a subway entrance leading down.
+   Brother Blue is here, telling his stories.
+
+ What now?  west
+[ Harvard Yard                                        Score: 110  Moves: 402 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  south
+[ Harvard Yard                                        Score: 110  Moves: 403 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+ What now?  south
+[ Science Center                                      Score: 110  Moves: 404 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Science Center
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+
+ What now?  down
+[ Computer Room                                       Score: 110  Moves: 405 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Computer Room
+This room is filled with computer terminals, and with bleary-eyed students
+discovering the joys of unspecified object modules.
+   There is a MacAPPLE computer here.
+
+ What now?  insert mouse
+[ Computer Room                                       Score: 110  Moves: 406 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+ What now?  drop mouse
+[ Computer Room                                       Score: 110  Moves: 407 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop the small mouse.
+
+ What now?  drop old sheepskin
+[ Computer Room                                       Score: 110  Moves: 408 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop the old sheepskin.
+
+ What now?  up
+[ Science Center                                      Score: 110  Moves: 409 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Science Center
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+
+ What now?  north
+[ Harvard Yard                                        Score: 110  Moves: 410 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+ What now?  east
+[ Law School                                          Score: 110  Moves: 411 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Law School
+You are in the Law School quad.  There are lawyers EVERYwhere!!
+   There is a slip of paper here.
+
+ What now?  take slip
+[ Law School                                          Score: 110  Moves: 412 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the appointment slip.
+
+ What now?  turn knob to 1
+[ Deserted Laboratory                                 Score: 110  Moves: 413 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You turn the knob to 1, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+Deserted Laboratory
+This is a deserted laboratory.  There is a button on the wall.
+
+ What now?  southeast
+[ M.I.T.                                              Score: 110  Moves: 414 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+M.I.T.
+This is the main building at M.I.T.  Above you, the sun streams through the domed roof, while hallways stretch off in many directions. The exit is east.
+
+  Illustrations:   scene
+
+ What now?  east
+[ Mean Streets                                        Score: 110  Moves: 415 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  east
+[ Mean Streets                                        Score: 110  Moves: 416 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  east
+[ Mean Streets                                        Score: 110  Moves: 417 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  east
+[ Mean Streets                                        Score: 110  Moves: 418 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  east
+[ Mean Streets                                        Score: 110  Moves: 419 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  east
+[ Mean Streets                                        Score: 110  Moves: 420 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  east
+[ Mean Streets                                        Score: 110  Moves: 421 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  east
+[ Mean Streets                                        Score: 110  Moves: 422 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Mean Streets
+You are in the mean streets.  Just keep walking.
+
+ What now?  east
+[ Kendall Square                                      Score: 110  Moves: 423 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You finally wander into a nicer area.
+
+Kendall Square
+This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north. Several roads lead off in other directions.
+
+  Illustrations:   scene
+
+ What now?  down
+[ Subway Platform                                     Score: 110  Moves: 424 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop your token in the turnstile, and descend the stairs. Almost immediately the token magically reappears in your pocket!
+
+Subway Platform
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+
+ What now?  z
+[z -> wait]
+[ Subway Platform                                     Score: 110  Moves: 425 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Subway Platform                                     Score: 110  Moves: 426 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+With an ear-splitting screech, the Red Line arrives, and you step into the first car.  After several minutes of jolting and swaying, the train pulls to a halt, and you exit.  The doors close behind you and the Red Line squeals out of the station.
+
+Subway Platform
+This is a crowded subway platform.  There are hundreds of people here, milling about waiting for the train, and listening to some street musicians. The exit is up.
+
+ What now?  up
+[ Harvard Square                                      Score: 110  Moves: 427 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Square
+You are in the middle of Harvard Square, surrounded by crowds of people.
+Harvard Yard lies to your west, and there is a subway entrance leading down.
+   Brother Blue is here, telling his stories.
+
+ What now?  west
+[ Harvard Yard                                        Score: 110  Moves: 428 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  north
+[ Harvard Yard                                        Score: 110  Moves: 429 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
+
+  Illustrations:   scene
+
+ What now?  north
+[ Lobby                                               Score: 110  Moves: 430 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lobby
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+ What now?  push button
+[ Elevator                                            Score: 110  Moves: 431 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+Elevator
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+ What now?  push 4
+[ Top Floor                                           Score: 110  Moves: 432 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator bumps and jerks you to level 4, and you step gratefully through the doors.
+
+Top Floor
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+ What now?  west
+[ Lounge                                              Score: 110  Moves: 433 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+ What now?  southeast
+[ Senior Tutor's Office                               Score: 110  Moves: 434 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+As you begin to enter the door, one of the students yells at you, "Hey!  I'm next!  Wait your turn."  When you show him the appointment slip, he looks at it with surprise, and then sits down muttering under his breath. You open the door and enter.
+
+Senior Tutor's Office
+This room is a jumble of papers, files, and cardboard boxes. There are several bottles of wine occupying a wire rack on the east wall, and numerous back issues of the Harvard Lampoon lie scattered about.  On the desk are a phone, a lamp, and an inkwell. There is a door to the northwest.
+
+   John Marquand is here, working at his desk.
+
+ What now?  talk to tutor
+[ Lounge                                              Score: 110  Moves: 435 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You tell John that you're not really sure what you're doing here.  He nods and reassures you that neither does anyone else!   He then asks to see your study card.  When you can't produce one, he reminds you that today is the deadline. "Go to University Hall and get a study card," he says. "It has to be turned in today at Mem Hall."  You find yourself ushered out the door.
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+ What now?  east
+[ Top Floor                                           Score: 110  Moves: 436 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Top Floor
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+ What now?  push button
+[ Elevator                                            Score: 110  Moves: 437 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+Elevator
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+ What now?  push 2
+[ Lobby                                               Score: 110  Moves: 438 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator bumps and jerks you to level 2, and you step gratefully through the doors.
+
+Lobby
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+ What now?  south
+[ Harvard Yard                                        Score: 110  Moves: 439 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
+
+  Illustrations:   scene
+
+ What now?  south
+[ Harvard Yard                                        Score: 110  Moves: 440 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  west
+[ Bureaucracy                                         Score: 110  Moves: 441 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bureaucracy
+You are in a bureaucratic maze.
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 442 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bureaucracy
+You are in a bureaucratic maze.
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 443 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bureaucracy
+You are in a bureaucratic maze.
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 444 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You wander into the administrator's office again.
+
+ What now?  z
+[z -> wait]
+[ Harvard Yard                                        Score: 110  Moves: 445 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You finally get on the administrator's nerves.
+
+He stares pointedly at the door until you depart.
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  west
+[ Bureaucracy                                         Score: 110  Moves: 446 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bureaucracy
+You are in a bureaucratic maze.
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 447 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bureaucracy
+You are in a bureaucratic maze.
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 448 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bureaucracy
+You are in a bureaucratic maze.
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 449 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bureaucracy
+You are in a bureaucratic maze.
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 450 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bureaucracy
+You are in a bureaucratic maze.
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 451 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bureaucracy
+You are in a bureaucratic maze.
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 452 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bureaucracy
+You are in a bureaucratic maze.
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 453 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You wander into the administrator's office again.
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 454 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You notice a study card in the administrator's hand.
+
+The administrator blocks your way and will not let you leave!
+
+ What now?  north
+[ Bureaucracy                                         Score: 110  Moves: 455 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The administrator blocks your way and will not let you leave!
+
+ What now?  give steak to administrator
+[ Harvard Yard                                        Score: 120  Moves: 456 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give the pound of flesh to the administrator, who weighs it carefully and files it away in a cabinet. He hands you the study card, escorts you to the front door, and waves goodbye as you leave.
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  z
+[z -> wait]
+[ Harvard Yard                                        Score: 120  Moves: 457 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+A queer old Dean walks up to you and stares at you intently.
+
+You bump into a kindly looking Dean, with thinning white hair and a befuddled manner.  He peers at you myopically and appears to gather his thoughts.  He obviously wants you to speak to him.
+
+ What now?  show study card to dean
+[ Harvard Yard                                        Score: 120  Moves: 458 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You hand the study card to the Dean.  He looks it over and mumbles "Heroes for Zeros. Is THAT course still popular?!"  He shakes his head.
+
+After turning the study card over a few times, he hands it back to you. "Interesting selection," he says. "I'm glad to see that you aren't tasting your entire worm like some students.  Well, I must be off."  He shuffles out of sight as you stare speechless at his retreating form.
+
+ What now?  north
+[ Harvard Yard                                        Score: 120  Moves: 459 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
+
+  Illustrations:   scene
+
+ What now?  north
+[ Lobby                                               Score: 120  Moves: 460 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lobby
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+ What now?  push button
+[ Elevator                                            Score: 120  Moves: 461 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+Elevator
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+ What now?  push 4
+[ Top Floor                                           Score: 120  Moves: 462 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator bumps and jerks you to level 4, and you step gratefully through the doors.
+
+Top Floor
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+ What now?  west
+[ Lounge                                              Score: 120  Moves: 463 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+ What now?  southeast
+[ Senior Tutor's Office                               Score: 120  Moves: 464 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+As you begin to enter the door, one of the students yells at you, "Hey!  I'm next!  Wait your turn."  When you show him the appointment slip, he looks at it with surprise, and then sits down muttering under his breath. You open the door and enter.
+
+Senior Tutor's Office
+This room is a jumble of papers, files, and cardboard boxes. There are several bottles of wine occupying a wire rack on the east wall, and numerous back issues of the Harvard Lampoon lie scattered about.  On the desk are a phone, a lamp, and an inkwell. There is a door to the northwest.
+
+   John Marquand is here, working at his desk.
+
+ What now?  show card to tutor
+[ Lounge                                              Score: 120  Moves: 465 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+John glances at the object in your hand and gives a puzzled blink.
+
+"I'm not sure what that is, but it is certainly NOT a study card," he says. "Reminds me a bit of something I saw once at old Dean Spooner's house."
+
+He waves you out of his office with an admonition to bring him a REAL card next time.
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+ What now?  east
+[ Top Floor                                           Score: 120  Moves: 466 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Top Floor
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+ What now?  push button
+[ Elevator                                            Score: 120  Moves: 467 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+Elevator
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+ What now?  push 2
+[ Lobby                                               Score: 120  Moves: 468 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator bumps and jerks you to level 2, and you step gratefully through the doors.
+
+Lobby
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+ What now?  south
+[ Harvard Yard                                        Score: 120  Moves: 469 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
+
+  Illustrations:   scene
+
+ What now?  south
+[ Harvard Yard                                        Score: 120  Moves: 470 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  south
+[ Harvard Yard                                        Score: 120  Moves: 471 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+ What now?  z
+[z -> wait]
+[ Harvard Yard                                        Score: 120  Moves: 472 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+A queer old Dean wanders by and nods to you.
+
+The old Dean peers at you myopically, but can't seem to remember what you were talking about earlier.
+
+ What now?  show cad to dean
+[ Harvard Yard                                        Score: 120  Moves: 473 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You touch the Dean on the sleeve and show him the sturdy cad.  He peers from it to you several times and then apologizes profusely.  "So sorry!  I don't know what to do about this little problem of mine. It's gone beyond the merely verbal and now seems to affect even the objects I touch.  It's really quite distressing! A rare hazing exp...I mean, a hair raising experience! Here, let me see if I can set things right."
+
+He takes the sturdy cad and manipulates it for a full minute. When he hands it back to you it has once more become a study card.  He walks off mumbling to himself.
+
+ What now?  z
+[z -> wait]
+[ Harvard Yard                                        Score: 120  Moves: 474 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+A queer old Dean wanders by and nods to you.
+
+ What now?  show tracks to dean
+[ Harvard Yard                                        Score: 125  Moves: 475 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You hand the bass tracks to the Dean, and he looks at them with interest. "Most curious.  Obviously the spoor of a low-bellied Centrarchidae.  Haven't seen such a specimen for years."
+
+He gazes at them intently for a few seconds and then hands them back to you.
+
+"Well, enjoy your time at Harvard.  Don't spend ALL your time studying. Some of the professors here are virtual slave drivers you know, regular tons of soil...er, sons of toil."  He waves good-bye, and strolls away.
+
+ What now?  north
+[ Harvard Yard                                        Score: 125  Moves: 476 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  north
+[ Harvard Yard                                        Score: 125  Moves: 477 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
+
+  Illustrations:   scene
+
+ What now?  north
+[ Lobby                                               Score: 125  Moves: 478 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lobby
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+ What now?  push button
+[ Elevator                                            Score: 125  Moves: 479 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+Elevator
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+ What now?  push 4
+[ Top Floor                                           Score: 125  Moves: 480 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator bumps and jerks you to level 4, and you step gratefully through the doors.
+
+Top Floor
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+ What now?  west
+[ Lounge                                              Score: 125  Moves: 481 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+ What now?  southeast
+[ Senior Tutor's Office                               Score: 125  Moves: 482 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+As you begin to enter the door, one of the students yells at you, "Hey!  I'm next!  Wait your turn."  When you show him the appointment slip, he looks at it with surprise, and then sits down muttering under his breath. You open the door and enter.
+
+Senior Tutor's Office
+This room is a jumble of papers, files, and cardboard boxes. There are several bottles of wine occupying a wire rack on the east wall, and numerous back issues of the Harvard Lampoon lie scattered about.  On the desk are a phone, a lamp, and an inkwell. There is a door to the northwest.
+
+   John Marquand is here, working at his desk.
+
+ What now?  dip feather in ink
+[ Senior Tutor's Office                               Score: 125  Moves: 483 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You dip the feather into the bottle of ink.
+
+ What now?  give feather to tutor
+[ Lounge                                              Score: 135  Moves: 484 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+John smiles at your ingenuity and then takes the quill and signs your study card with a flourish.  He hands you the card and the quill and then sees you to the door.  As you leave, he takes the appointment slip:  "You won't be needing this anymore.  Now take your card to Mem Hall before you forget."
+
+Lounge
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+ What now?  east
+[ Top Floor                                           Score: 135  Moves: 485 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Top Floor
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+ What now?  east
+[ Library                                             Score: 135  Moves: 486 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Library
+Sshhh!!  You are in the library.  There are books and magazines everywhere.
+There are several students here, reading and studying, and one senior (who
+looks a bit like you) is playing some sort of a Harvard adventure game on the
+library computer.
+   There is a computer here.
+   There is a small green book here.
+   There is a large red book here.
+
+ What now?  take red book
+[ Library                                             Score: 135  Moves: 487 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Suddenly the door opens and the librarian walks in, carrying a pool cue.
+
+You are now carrying the red book.
+
+ What now?  borrow red book
+[ Library                                             Score: 135  Moves: 488 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You get the librarian's attention and ask to borrow the book.  After checking your ID, he signs the book out to you, smudging it with billiard chalk in the process and then, shouldering his pool cue, ambles out the door and back to his true vocation.
+
+ What now?  west
+[ Top Floor                                           Score: 135  Moves: 489 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Top Floor
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+ What now?  push button
+[ Elevator                                            Score: 135  Moves: 490 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+Elevator
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+ What now?  push 2
+[ Lobby                                               Score: 135  Moves: 491 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The elevator bumps and jerks you to level 2, and you step gratefully through the doors.
+
+Lobby
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+ What now?  south
+[ Harvard Yard                                        Score: 135  Moves: 492 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
+
+  Illustrations:   scene
+
+ What now?  west
+[ Harvard Yard                                        Score: 135  Moves: 493 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in the main quad, in front of Widener Library.  The library is closed, but late books can be dropped through the slot in the front door.  Off to the east, you can see Lehman Hall, and University Hall is to the southeast.
+
+  Illustrations:   scene
+
+ What now?  put book in slot
+[ Harvard Yard                                        Score: 145  Moves: 494 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You drop the book into the slot.
+
+You hear a voice from inside the library: "Hey, here's that damn book I told you to get rid of.  Now we'll have to take it off the 'MISSING' list."
+
+Another voice replies, "No way!  Just shelve it under Legal Ethics.  No-one ever looks in there."
+
+ What now?  southeast
+[ Harvard Yard                                        Score: 145  Moves: 495 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+  Illustrations:   scene
+
+ What now?  south
+[ Harvard Yard                                        Score: 145  Moves: 496 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+ What now?  west
+[ Harvard Yard                                        Score: 145  Moves: 497 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Harvard Yard
+There is a large, gothic building to your south, with a constant stream of people passing in and out.  A huge, modern building is off to your east.
+
+  Illustrations:   scene
+
+ What now?  south
+[ Memorial Hall                                       Score: 145  Moves: 498 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Memorial Hall
+You are in Memorial Hall.  The stained-glass windows and crumbling statuary lend a medieval atmosphere to this building.  In fact, a scene of ancient torture is unfolding in front of you: a LONG line of students (study cards in hand) is waiting to see the registrar.
+
+There is a scowling registrar here.
+
+ What now?  enter line
+[ Memorial Hall                                       Score: 145  Moves: 499 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You enter the line. All you can do is WAIT.
+
+ What now?  z
+[z -> wait]
+[ Memorial Hall                                       Score: 145  Moves: 500 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+Somewhere near the front of the line you hear a muffled scream.  You strain to see what has happened, but too many people are in your way.  Soon the word drifts back, "unsigned card."  You cringe in sympathy.
+
+ What now?  z
+[z -> wait]
+[ Memorial Hall                                       Score: 145  Moves: 501 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+A cheer goes up!  Someone made it!!  "Only her third try," says an amazed voice.
+
+ What now?  z
+[z -> wait]
+[ Memorial Hall                                       Score: 145  Moves: 502 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+A scuffle breaks out ahead of you.  Someone who tried to cut in line is beaten severely and cast out of the building.
+
+ What now?  z
+[z -> wait]
+[ Harvard Yard                                        Score: 155  Moves: 503 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You have arrived!  The registrar looks at your card and then files it in a large box.  You breathe a sigh of relief.  As you leave the building, you hear another chorus of groans from behind you.
+
+Harvard Yard
+There is a large, gothic building to your south, with a constant stream of people passing in and out.  A huge, modern building is off to your east.
+
+  Illustrations:   scene
+
+ What now?  turn knob to 3
+[ Banks Street                                        Score: 155  Moves: 504 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You turn the knob to 3, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+Banks Street
+You are standing on a busy residential corner.  The traffic roars by, creating an impassible barrier to your north, and you are blocked in on the south and west by heavy construction equipment.  The building to your east is under renovation, and several workmen are hurrying in and out with lumber, plaster, carpeting, and paint.
+
+ What now?  east
+[ Room 404                                            Score: 155  Moves: 505 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Room 404
+This room is in total disarray.  The wiring hasn't been completed, the windows
+aren't fully installed, only two walls are plastered, and the carpeting is
+still in rolls.
+   There is a busy workman here, laying carpet.
+
+ What now?  examine workman
+[ Room 404                                            Score: 155  Moves: 506 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The workman is wielding a hammer and is presently tacking down one end of a large wall-to-wall carpet. He suddenly calls out to someone in the next room, "Hey Manny!  You got the brass tacks in there?"  After a few seconds, a voice answers, "Nope. None in here."
+
+The workman notices you and says, "You don't look busy.  See if you can round up some brass tacks for me, would you?  I've gotta finish this carpeting today or the boss'll have my head."
+
+ What now?  give tacks to workman
+[ Room 404                                            Score: 160  Moves: 507 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You give the brass tacks to the workman, and he thanks you.  He then calls out to his friend, "Manny!  C'mere and give me a hand with this carpet."
+
+Manny strolls into the room carrying a mortarboard full of wet plaster and starts to set it on the floor.  The workman immediately yells, "HEY! Don't set that down here. We're gonna be covering that area in a few minutes."
+
+Manny then hands the plaster to you and turns to help his friend.  A second later, someone outside yells, "Coffee break!"  and the two disappear like magic.
+
+ What now?  z
+[z -> wait]
+[ Room 404                                            Score: 161  Moves: 508 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Room 404                                            Score: 161  Moves: 509 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Room 404                                            Score: 161  Moves: 510 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Time passes...
+
+ What now?  z
+[z -> wait]
+[ Bedroom                                             Score: 161  Moves: 511 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+The sharp sound of your telephone penetrates your consciousness, jolting you out of a deep sleep.  You lie in bed for a moment trying to recapture the dream you just had, but the harder you try, the quicker it fades away.
+
+Suddenly you sit upright as you remember something else!  This is graduation day!  You hear your roommate hang up the phone and call out to you, "OK, the bathroom's all yours.  Time to shake a tower...oops, take a shower." For a moment your dream almost comes back, but it fades again as you run for the bathroom.
+
+You shower in record time and pull on your clothes.  Your roommate has already left, wearing a rented cap and gown.  You look around for yours.
+
+Bedroom
+You are in a large carpeted bedroom lined with bookshelves.  There is a door
+to the east.
+   There is a tassel here.
+   There is a dirty mortarboard here.
+   There is a black gown here.
+
+ What now?  take tassel
+[ Bedroom                                             Score: 161  Moves: 512 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the yellow tassel.
+
+ What now?  take mortarboard
+[ Bedroom                                             Score: 161  Moves: 513 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the dirty mortarboard.
+
+ What now?  take gown
+[ Bedroom                                             Score: 161  Moves: 514 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now carrying the black gown.
+
+ What now?  wear gown
+[ Bedroom                                             Score: 161  Moves: 515 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now wearing the black gown.
+
+ What now?  east
+[ Bathroom                                            Score: 161  Moves: 516 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+Bathroom
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly. The door is to the west.
+
+ What now?  clean mortarboard
+[ Bathroom                                            Score: 170  Moves: 517 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You hold the mortarboard under the drip and scrub for several minutes. Finally a black rental cap emerges from under the plaster.  With more scrubbing, the entire cap is soon clean and presentable.
+
+ What now?  hook tassel to mortarboard
+[ Bathroom                                            Score: 180  Moves: 518 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You hook the yellow tassel to the mortarboard.
+
+ What now?  wear mortarboard
+[ Bathroom                                            Score: 180  Moves: 519 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You are now wearing the tasseled mortarboard.
+
+ What now?  z
+[z -> wait]
+[ Stage                                               Score: 180  Moves: 520 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You adjust your cap and gown and rush out the door.  As you walk through the yard, you notice a woman in black flapping a newspaper at passing graduates. She winks at you as you walk by and then turns to chat with an ancient alumnus who is here for the ceremony.  They seem to be laughing at the sight of a scruffy, soot-covered pigeon perched atop the statue of John Harvard.
+
+You arrive at the ceremony just in time and take your seat as the Hansons begin giving out diplomas. Soon your name is called and you step to the stage.
+
+Stage
+You are standing on stage, dressed in your cap and gown.
+   There is a piece of old sheepskin here. ( in the master's hand )
+   The Hansons are here, handing out diplomas.
+
+ What now?  take sheepskin
+[ Stage                                               Score: 190  Moves: 521 ]
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+You take the sheepskin from the masters and shake their hands.  You nod to everyone on stage as you walk slowly to the side.  Everyone is applauding, and a few people are whistling and stomping!
+
+ What now?  read sheepskin
+ Really now. How can you enjoy the game with SOUND OFF?!
+
+                      ▓░▓ VNIVERSITAS HARVARDIANA ▓░▓
+
+       Whereas,
+       by diligent study and a distinguished display of skill, you have survived the Dudley Dilemma, you are hereby granted the degree of Master of Games and all the rights and honors pertaining to that rank.
+
+In testimony whereof the official seal has been appended to these letters on this day.
+
+                                                        █▀▀▀▀▀█
+                                                        █ +++ █
+                                                        \\ + //
+                                                         \\_//
+                                                          \_/
+
+[Press any key...]
+
+[ Stage                                               Score: 200  Moves: 521 ]
+*** Congratulations.  You have won the game. ***
+
+Your score is 200 (out of 200 possible). You have visited 114 locations (out of 127 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

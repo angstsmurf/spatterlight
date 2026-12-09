@@ -16,7 +16,10 @@
 # .HNT, or a single GAME.AGX) -- installed into games/<archive>/.  The member
 # column names the file inside the archive.  "OUTER|inner" means the archive
 # holds a self-extracting DOS executable (OUTER) that has to be unpacked in
-# turn; "-" means the source URL is the file itself.
+# turn; "st:PATH" means the archive is an Atari ST floppy image (.msa or .st,
+# or a zip holding one, as AtariMania ships them) and PATH the file on the
+# disk, read by harness/stdisk.py; "-" means the source URL is the file
+# itself.
 #
 # fetch never installs a file whose sha256 does not match the manifest, and
 # verify fails on a mismatch (but not on a missing file -- an absent corpus is a
@@ -48,8 +51,17 @@ fi
 
 short() { echo "$1" | cut -c1-8; }
 
+# Archives are cached under their file name.  Internet Archive items reuse
+# names (two items hold a HUGECAVE.zip, and CAVE.zip would clash with the
+# Archive's cave.zip on a case-insensitive disk), so those get the item id in
+# front: https://archive.org/download/ID/FILE -> ID__FILE.
 cache_path() {
   _base=$(basename "$1" | sed 's/%20/ /g')
+  case "$1" in
+    https://archive.org/download/*)
+      _id=${1#https://archive.org/download/}; _id=${_id%%/*}
+      _base="${_id}__$_base" ;;
+  esac
   echo "$cache/$_base"
 }
 
@@ -59,7 +71,11 @@ download() {                            # download URL -> cache, echo the path
   mkdir -p "$cache" || return 1
   # -L is not optional for ifarchive.org: it 302s every file URL to
   # ukrestrict.ifarchive.org, and without it curl saves the redirect stub.
-  if curl -fsSL --retry 2 --max-time 900 -o "$_dst.part" "$1" < /dev/null; then
+  # The Internet Archive is asked for one file at a time, with a pause after
+  # each, rather than in a burst.
+  case "$1" in https://archive.org/*) sleep 3 ;; esac
+  # -g: AtariMania's file names have brackets, which curl would glob.
+  if curl -gfsSL --retry 2 --max-time 900 -o "$_dst.part" "$1" < /dev/null; then
     mv "$_dst.part" "$_dst"; echo "$_dst"; return 0
   fi
   rm -f "$_dst.part"
@@ -89,6 +105,10 @@ locate() {
 
 extract() {                             # extract ARCHIVE MEMBER -> DEST
   case "$2" in
+    st:*)
+      python3 -I "$here/harness/stdisk.py" extract "$1" "${2#st:}" "$3" \
+        < /dev/null && return 0          # may be empty: RAPTURE.DA3 is
+      ;;
     *'|'*)
       _outer=${2%%|*}; _inner=${2#*|}
       _d=$(unpack "$1") || return 1

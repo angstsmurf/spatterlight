@@ -101,14 +101,17 @@ patched() {
     done
 }
 
-# play  <label>  <game file under games/, or an absolute path>  <title>  <win marker>  <status>
+# play  <label>  <game file under games/, or an absolute path>  <title>  <win marker>  <status>  [<script title>]
+# The optional <script title> plays another game's command script: another
+# release of the same game that the same commands win.  The transcript is
+# still the release's own, "<title> - transcript.txt".
 play() {
-    label=$1; game=$2; title=$3; marker=$4; status=$5
+    label=$1; game=$2; title=$3; marker=$4; status=$5; script=${6:-$3}
     case $status in
         WON|WON\ *|PARTIAL|PARTIAL\ *|NOWIN|NOWIN\ *) ;;
         *) printf '%-14s FAIL (bad status field: %s)\n' "$label" "$status"; fail=$((fail+1)); return ;;
     esac
-    wtfile="$GOLD/$title - command script.txt"
+    wtfile="$GOLD/$script - command script.txt"
     golden="$GOLD/$title - transcript.txt"
     selected "$label" || return
     case $game in /*) ;; *) game=$G/$game ;; esac   # patched copies are absolute

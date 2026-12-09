@@ -39,6 +39,39 @@ static integer MAX_CMD_SIZE;
 
 static rbool encrypt_desc=1; /* Are descriptions encrypted? */
 
+/* Atari ST AGT (The Artisan's Tomb, AGT 1.3) writes the same records as
+   DOS AGT, but its 68000 Pascal pads every string field to an even
+   length, stores every integer big-endian, and stores booleans as
+   16-bit words.  Description lines are 82 bytes instead of 81.  The
+   readers below go through these helpers so both layouts read alike. */
+static rbool st_agt=0;
+#define DESC_REC (st_agt ? 82 : 81)
+#define FLD(leng) (st_agt ? (((leng)+1)&~1) : (leng))
+#define BSZ (st_agt ? 2 : 1)
+
+static long get16(const uchar *p)  /* unsigned */
+{
+  return st_agt ? (p[1] | (p[0]<<8)) : (p[0] | (p[1]<<8));
+}
+
+static integer sget16(const uchar *p)  /* signed */
+{
+  return st_agt ? fixsign16(p[1],p[0]) : fixsign16(p[0],p[1]);
+}
+
+static uchar getb(const uchar *p)
+{
+  return st_agt ? p[1] : p[0];
+}
+
+/* Repack ST description lines (82 bytes) into the DOS stride (81) */
+static void st_repack(uchar *buff, long nrec)
+{
+  long i;
+  for(i=1;i<nrec;i++)
+    memmove(buff+i*81,buff+i*82,81);
+}
+
 
 /* This translates v1.8 status mode codes into ME statue mode codes */
 const uchar agt18_statmode[]={0,4,3,1};
@@ -115,6 +148,44 @@ static slist add_slist(uchar *buff)
 /* The memory-based stuff is not done yet */
 
 
+/* Count a few common English words in the first lines of the description
+   file, read as plain text (*wp) and as encrypted (*we). */
+static void count_descr_words(int *wp, int *we)
+{
+  static const char *const words[]={"the","you","and","of","to","is","a",
+				     "in","are","it",NULL};
+  uchar b[82];
+  char dec[2][82];
+  char *errstr=NULL;
+  int line,k,j,n,w;
+
+  *wp=*we=0;
+  binseek(fd_desc,DESC_REC);
+  for(line=0;line<400;line++) {
+    if (!binread(fd_desc,b,DESC_REC,1,&errstr)) break;
+    n=b[0];
+    if (n>80) continue;
+    for(j=0;j<n;j++) {
+      dec[0][j]=tolower(b[j+1]);
+      dec[1][j]=(b[j+1]==' ') ? ' ' : tolower((b[j+1]-(j+1))&0xFF);
+    }
+    dec[0][n]=dec[1][n]=0;
+    for(k=0;k<2;k++)
+      for(j=0;j<n;j++) {
+	if (j>0 && isalpha((uchar)dec[k][j-1])) continue;
+	for(w=0;words[w]!=NULL;w++) {
+	  int len=strlen(words[w]);
+	  if (strncmp(dec[k]+j,words[w],len)==0
+	      && !isalpha((uchar)dec[k][j+len])) {
+	    if (k==0) (*wp)++; else (*we)++;
+	    break;
+	  }
+	}
+      }
+  }
+  if (errstr!=NULL) rfree(errstr);
+}
+
 void convert_agt_descr(uchar *s)
      /* Convert encrypted pascal string into plaintext C string */
 {
@@ -144,7 +215,8 @@ void open_descr(fc_type fc)
   char *errstr;
   long i;
   int alpha,cnt;
-  tline buff;
+  char buff[82];  /* signed, as the tline it replaces: the test below
+		     skips lines with high-bit bytes */
 
   fd_desc=readopen(fc,fDSS,&errstr);
   if (errstr!=NULL)  fatal(errstr);
@@ -162,10 +234,10 @@ void open_descr(fc_type fc)
   if (aver>AGT135 || aver==AGTCOS)
     encrypt_desc=1;
   else {
-    binread(fd_desc,buff,81,1,&errstr); /* Throw away first line */
+    binread(fd_desc,buff,DESC_REC,1,&errstr); /* Throw away first line */
     while(cnt<300)
       {
-	if (!binread(fd_desc,buff,81,1,&errstr)) /* EOF */
+	if (!binread(fd_desc,buff,DESC_REC,1,&errstr)) /* EOF */
 	  {
 	    writeln("");
 	    agtwarn("EOF while analyzing descriptions",0);
@@ -182,7 +254,17 @@ void open_descr(fc_type fc)
 	      }
 	  }
       }
-    if (3*cnt<4*alpha) {
+    {
+      /* Position-shifted letters are mostly still letters, so the count
+	 above can go either way: it takes The Tomb of the Ancient Pharaohs
+	 for plain text and the Atari ST Sir Ramic Hobbs for encrypted.
+	 Common English words under each reading settle it when they can. */
+      int wp, we;
+      count_descr_words(&wp,&we);
+      if (wp!=we) { alpha=(wp>we); cnt=0; }
+      else alpha=(3*cnt<4*alpha);
+    }
+    if (alpha) {
       encrypt_desc=0;
       if (aver==AGT135) aver=AGT12;
     }
@@ -201,6 +283,11 @@ void open_descr(fc_type fc)
     /* Read in the whole file */
     binread(fd_desc,mem_descr,desc_size,1,&errstr);
     if (errstr!=NULL) fatal(errstr);
+    if (st_agt) {
+      desc_size=desc_size/82;
+      st_repack((uchar*)mem_descr,desc_size);
+      desc_size*=sizeof(tline);
+    }
     for(i=0;i<desc_size;i+=sizeof(tline)) 
       convert_agt_descr((uchar*)(mem_descr+i)); 
     /* Decode and convert to C string */
@@ -234,10 +321,11 @@ descr_line *agt_read_descr(long start,long len)
     for(i=0;i<len;i++)
       lines[i]=(char*)(d+i);
   } else {
-    d=rmalloc(sizeof(tline)*len);
-    binseek(fd_desc,start*sizeof(tline));
-    binread(fd_desc,d,sizeof(tline),len,&errstr);
+    d=rmalloc(DESC_REC*len);
+    binseek(fd_desc,start*DESC_REC);
+    binread(fd_desc,d,DESC_REC,len,&errstr);
     if (errstr!=NULL) fatal(errstr);
+    if (st_agt) st_repack((uchar*)d,len);
     for(i=0;i<len;i++) {
       lines[i]=(char*)(d+i);
       convert_agt_descr((uchar*)(d+i));
@@ -254,14 +342,14 @@ descr_line *agt_read_descr(long start,long len)
 /*-------------------------------------------------------------------------*/
 
 
-#define seti(a) (room[i].a=buff[bp] | (buff[bp+1]<<8),bp+=2)
+#define seti(a) (room[i].a=get16(buff+bp),bp+=2)
 #define set32(a) (room[i].a=buff[bp] | (buff[bp+1]<<8) | (buff[bp+2]<<16)|\
 		    (buff[bp+3]<<24), bp+=4)
-#define setb(a) (room[i].a=buff[bp],bp++)
+#define setb(a) (room[i].a=getb(buff+bp),bp+=BSZ)
 
-#define setstr(leng) (bp+=(leng),new_str((char*)buff+bp-(leng),(leng),1))
-#define setd(leng) (bp+=(leng),add_dic1(buff+bp-(leng),(leng)))
-#define setsl() (bp+=sizeof(tline),add_slist(buff+bp-sizeof(tline)))
+#define setstr(leng) (bp+=FLD(leng),new_str((char*)buff+bp-FLD(leng),(leng),1))
+#define setd(leng) (bp+=FLD(leng),add_dic1(buff+bp-FLD(leng),(leng)))
+#define setsl() (bp+=FLD(sizeof(tline)),add_slist(buff+bp-FLD(sizeof(tline))))
 #define nonecheck(leng) (memcmp(buff+bp,nonestr,5)==0)
 
 
@@ -315,7 +403,7 @@ static void read_da2(fc_type fc)
 	seti(light);
       } else {
 	if (room_inside!=NULL) 
-	  room_inside[i]=fixsign16(buff[bp],buff[bp+1]);
+	  room_inside[i]=sget16(buff+bp);
 	bp+=2;   /* Skip # of nouns in this room */
 	seti(points);seti(light);
       }
@@ -347,8 +435,8 @@ static void read_da2(fc_type fc)
 
 #undef seti
 #undef setb
-#define seti(a) (noun[i].a=buff[bp] | (buff[bp+1]<<8),bp+=2)
-#define setb(a) (noun[i].a=buff[bp],bp++)
+#define seti(a) (noun[i].a=get16(buff+bp),bp+=2)
+#define setb(a) (noun[i].a=getb(buff+bp),bp+=BSZ)
 
 static void read_da3(fc_type fc)
 {
@@ -371,7 +459,7 @@ static void read_da3(fc_type fc)
       buff=buffread(i);
       bp=0;
       if (nonecheck(SL_NAME)) {
-	bp+=SL_NAME;
+	bp+=FLD(SL_NAME);
 	noun[i].name=0;
 	noun[i].unused=1;
       } else {
@@ -406,7 +494,7 @@ static void read_da3(fc_type fc)
       setb(poisonous);setb(movable);setb(light);setb(shootable);
       seti(num_shots);seti(points);
       if (noun_inside!=NULL) 
-	noun_inside[i]=fixsign16(buff[bp],buff[bp+1]);
+	noun_inside[i]=sget16(buff+bp);
       bp+=2;   /* Skip # of nouns contained in this one */
       setb(win);
       if (ver==3) seti(pict);
@@ -425,8 +513,8 @@ static void read_da3(fc_type fc)
 
 #undef seti
 #undef setb
-#define seti(a) (creature[i].a=buff[bp] | (buff[bp+1]<<8),bp+=2)
-#define setb(a) (creature[i].a=buff[bp],bp++)
+#define seti(a) (creature[i].a=get16(buff+bp),bp+=2)
+#define setb(a) (creature[i].a=getb(buff+bp),bp+=BSZ)
 
 
 
@@ -452,7 +540,7 @@ static void read_da4(fc_type fc)
       buff=buffread(i);
       bp=0;
       if (nonecheck(SL_NAME)) {
-	bp+=SL_NAME;
+	bp+=FLD(SL_NAME);
 	creature[i].name=0;
 	creature[i].unused=1;
       } else {
@@ -470,7 +558,7 @@ static void read_da4(fc_type fc)
       setb(hostile);
       seti(points);
       if (creat_inside!=NULL) 
-	creat_inside[i]=fixsign16(buff[bp],buff[bp+1]);
+	creat_inside[i]=sget16(buff+bp);
       bp+=2;  /* Skip # of nouns the creature is carrying */
       seti(counter);seti(threshold);seti(timethresh);seti(timecounter);
       setb(gender);
@@ -575,7 +663,7 @@ static void read_da5(fc_type fc)
   for(i=0;i<last_cmd;i++)
     {
       buff=buffread(i);
-      command[i].actor=translate_vnum(buff[0]+(buff[1]<<8));
+      command[i].actor=translate_vnum(get16(buff));
       bp=2;
       command[i].verbcmd=setd(SL_WORD);
       command[i].nouncmd=setd(SL_WORD);
@@ -588,12 +676,12 @@ static void read_da5(fc_type fc)
       if (aver<AGT15F) {
 	command[i].data=rmalloc(MAX_CMD_SIZE*sizeof(integer));
 	for(j=0;j<MAX_CMD_SIZE;j++)
-	  command[i].data[j]=fixsign16(buff[bp+2*j],buff[bp+2*j+1]);
+	  command[i].data[j]=sget16(buff+bp+2*j);
 	bp+=2*MAX_CMD_SIZE;
 	command[i].cmdsize=MAX_CMD_SIZE;
       }
       else {
-	cmd_ptr[i]=(long)buff[bp]+(((long)buff[bp+1])<<8);
+	cmd_ptr[i]=get16(buff+bp);
 	bp+=2;
       }
     }
@@ -686,7 +774,7 @@ static void read_da6(fc_type fc)
 	endp=cmdend-frame;    
 	if (endp>cbuf_size) endp=cbuf_size;
 	for(;bp<endp;ip++,bp++)
-	  command[i].data[ip]=fixsign16(cbuf[bp*2L],cbuf[bp*2L+1]);
+	  command[i].data[ip]=sget16(cbuf+bp*2L);
       }
     }
     else { 
@@ -1709,6 +1797,31 @@ void free_all_agtread(void)
      dictionary data structures */
 }
 
+/* An Atari ST description file is a whole number of 82-byte lines, the
+   first being the same 46-character banner as on DOS.  DOS files are
+   81-byte lines; for one that is a multiple of both, the ST layout would
+   put the second line's length byte at 82, and DOS at 81. */
+static rbool detect_st(fc_type fc)
+{
+  genfile fd;
+  char *errstr;
+  long size;
+  uchar b[83];
+  rbool st=0;
+
+  fd=readopen(fc,fDSS,&errstr);
+  if (errstr!=NULL) { rfree(errstr); return 0; }
+  size=binsize(fd);
+  if (size>=164 && size%82==0) {
+    if (size%81!=0) st=1;
+    else if (binread(fd,b,83,1,&errstr))
+      st=(b[81]>80 && b[82]<=80);
+    else rfree(errstr);
+  }
+  readclose(fd);
+  return st;
+}
+
 rbool readagt(fc_type fc, rbool diag)
 /* If diag==1, then extra diagnostic information is preserved */
 {
@@ -1716,6 +1829,7 @@ rbool readagt(fc_type fc, rbool diag)
   mem_descr=NULL;
   build_fixchar();
   init_dict(); 
+  st_agt=detect_st(fc);
   if (!read_da1(fc,diag)) return 0; /* Couldn't open DA1 file */
   read_da2(fc);
   read_da3(fc); 

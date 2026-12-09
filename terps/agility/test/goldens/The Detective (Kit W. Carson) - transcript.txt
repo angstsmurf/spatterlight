@@ -1,0 +1,1325 @@
+
+Loading game...
+
+                               The Detective
+                                     by
+                               Kit W. Carson
+                              12634 Harder Rd.
+                           Three Rivers Mi. 49093
+                                     -oOo-
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+             A donation of $5.00 would be appreciated.
+                    Send to Kit w. Carson
+                      12634 Harder Rd.
+                    Three Rivers Mi. 49093
+
+                        The Detective
+  You are detective John L. Bloom.  You run the John L. Bloom
+Detective Agency.  Your office is located in Detroit Michigan.
+At 101 Short St. #204.
+  You are setting at your desk.  An attractive thirty five year old
+women has just left your office.  You are thinking about the case she
+has hired you to handle.  Her husband Bob Wilkes has been missing for
+four days.  It has been unlike him to do this.  Though lately he has
+been acting unlike himself.  He has an office on the same floor as
+your office.  He owns and operates the Wilkes Gas Co. in office #201.
+  You have a feeling this case will take all your expertise as a
+detective.  You hope it's not to hard, you're not known as the best
+detective around.  Though you occasionally bring a glimmer of
+brilliance to the world of detecting.  You wish yourself luck as you
+as you decide what to do.  Well lets get up and at it.
+          --- HIT ANY KEY ---
+
+[ Your office 204                                         Score: 5  Moves: 0 ]
+You are in your office. It isn't the best office you've ever seen.
+You haven't much for furniture.  Business has been slow.
+Besides your not the best investigator there ever was.  There is a
+coat tree in the corner, a plant stand by the window with a potted
+plant on it.  A nice office desk chair very well padded with a high
+back.  Your office door is to the west.
+   A long drawer is here(in front of desk)
+   A file cabinet is here.
+   A phone on the desk.
+   Your top coat is hanging on the rack.
+
+> open cabinet
+[ Your office 204                                        Score: 90  Moves: 1 ]
+You have opened the cabinet.
+Inside, you see the following:
+   A silver key.
+   A brass key.
+   Brass knuckles are here.
+
+> get silver key
+[ Your office 204                                        Score: 90  Moves: 2 ]
+You pick up the silver key.
+
+> get brass key
+[ Your office 204                                        Score: 90  Moves: 3 ]
+You pick up the brass key.
+
+> get knuckles
+[ Your office 204                                        Score: 90  Moves: 4 ]
+You pick up the brass knuckles.
+
+> unlock drawer with silver key
+[ Your office 204                                        Score: 90  Moves: 5 ]
+You unlock the drawer with the key.
+
+> open drawer
+[ Your office 204                                       Score: 150  Moves: 6 ]
+You have opened the drawer.
+Inside, you see the following:
+   There is a pistol here.
+   A coin is here.
+   A small case is here.
+
+> get gun
+[ Your office 204                                       Score: 150  Moves: 7 ]
+You pick up the .357 gun.
+
+> get coin
+[ Your office 204                                       Score: 150  Moves: 8 ]
+You pick up the silver coin.
+
+> get case
+[ Your office 204                                       Score: 150  Moves: 9 ]
+You pick up the small case.
+
+> open case
+[ Your office 204                                      Score: 160  Moves: 10 ]
+You have opened the case.
+Inside, you see the following:
+   steel pick
+
+> get pick
+[ Your office 204                                      Score: 160  Moves: 11 ]
+You pick up the steel pick.
+
+> get coat
+[ Your office 204                                      Score: 160  Moves: 12 ]
+You pick up the top coat.
+
+> open coat
+[ Your office 204                                      Score: 160  Moves: 13 ]
+You have opened the coat.
+Inside, you see the following:
+   small pocket
+
+> open pocket
+[ Your office 204                                      Score: 200  Moves: 14 ]
+You have opened the pocket.
+Inside, you see the following:
+   .38 gun
+   special key
+
+> get .38 gun
+[ Your office 204                                      Score: 200  Moves: 15 ]
+You pick up the .38 gun.
+
+> get special key
+[ Your office 204                                      Score: 200  Moves: 16 ]
+You pick up the special key.
+
+> wear coat
+[ Your office 204                                      Score: 200  Moves: 17 ]
+You put on the coat.
+
+> wear knuckles
+[ Your office 204                                      Score: 200  Moves: 18 ]
+You put on the knuckles.
+
+> west
+[ Hall 2nd. floor                                      Score: 205  Moves: 19 ]
+You are in the hall on the 2nd. floor.  The hall goes to the north and
+south. Office 204 is on the east.  The office door is solid oak.
+                  It has words on it which read:
+                   ***Bloom Detective Agency***
+   A lock is here in the door.
+
+> north
+[ Hall 2nd. floor                                      Score: 210  Moves: 20 ]
+You are in the hall on the 2nd. floor.  The hall goes to the north and
+south.  You are in front of a solid oak office door.
+     There are words painted on the door.  The words are:
+                            202
+                   ***Davis Cattle Co.***
+                         Wholesalers
+   A lock is here in the door.
+
+> pick lock with pick
+[ Office 202                                           Score: 215  Moves: 21 ]
+You PICK the LARGE LOCK, you hear a click.
+ Handy little thing this lock pick.
+ You open the door and enter the office.
+
+You are in office 202.  You can exit west to the hallway.
+The office is empty.  These guys are out of business.
+   A candy bar is here.
+   A small bar is here.
+
+> get candy
+[ Office 202                                           Score: 215  Moves: 22 ]
+You pick up the bar candy.
+
+> exit
+[ Hall 2nd. floor                                      Score: 215  Moves: 23 ]
+You are in the hall on the 2nd. floor.  The hall goes to the north and
+south.  You are in front of a solid oak office door.
+     There are words painted on the door.  The words are:
+                            202
+                   ***Davis Cattle Co.***
+                         Wholesalers
+   An unlocked lock is here.
+
+> north
+[ Hall 2nd floor north                                 Score: 220  Moves: 24 ]
+You are in the 2nd floor hall of your office building.
+Down the hall north from your office.  There is an office on the left.
+Office 201.  Elevator doors with a button beside them.
+   A button is here.
+
+> west
+[ Office 201                                           Score: 225  Moves: 25 ]
+You are in office 201.  The office of the Wilkes Gas Co.
+The place is a mess.  All the furniture is overturned, papers and
+other things spread over the floor.  It looks like a big fight went on here.
+There is some blood on the chair and on the desk.  But there doesn't seem
+to be anything to help you out here.  But as you look around you see
+one of the company's ledgers laying on the floor.
+You can exit east to the hallway.
+   A small closet is here.
+   A ledger on the floor.
+   A deck of cards.
+
+> get ledger
+[ Office 201                                           Score: 225  Moves: 26 ]
+You pick up the company ledger.
+
+> open ledger
+[ Office 201                                           Score: 245  Moves: 27 ]
+You have opened the ledger.
+Inside, you see the following:
+   steel key
+
+> get steel key
+[ Office 201                                           Score: 245  Moves: 28 ]
+You pick up the steel key.
+
+> east
+[ Hall 2nd floor north                                 Score: 245  Moves: 29 ]
+You are in the 2nd floor hall of your office building.
+Down the hall north from your office.  There is an office on the left.
+Office 201.  Elevator doors with a button beside them.
+   A button is here.
+
+> south
+[ Hall 2nd. floor                                      Score: 245  Moves: 30 ]
+You are in the hall on the 2nd. floor.  The hall goes to the north and
+south.  You are in front of a solid oak office door.
+     There are words painted on the door.  The words are:
+                            202
+                   ***Davis Cattle Co.***
+                         Wholesalers
+   An unlocked lock is here.
+
+> south
+[ Hall 2nd. floor                                      Score: 245  Moves: 31 ]
+You are in the hall on the 2nd. floor.  The hall goes to the north and
+south. Office 204 is on the east.  The office door is solid oak.
+                  It has words on it which read:
+                   ***Bloom Detective Agency***
+   A lock is here in the door.
+
+> south
+[ 2nd. floor hall                                      Score: 250  Moves: 32 ]
+You are in the 2nd. floor hall.  There is an office on the west.
+The door to the office 203 is made of solid oak.  The door could be locked.
+There are words painted on the door.  The hall goes to the north and south.
+The words on the door are:
+                              - 203 -
+                     -  United Insurance Co. -
+   A lock is here in the door.
+
+> pick lock with pick
+[ Office 203                                           Score: 255  Moves: 33 ]
+You PICK the LARGE LOCK, you hear a click.
+ Handy little thing this lock pick.
+ You open the door and enter the office.
+
+You are in office 203.  You can exit east to the hallway.
+There is nothing here of much interest to you.  Nice office.
+A little to clean to suit you.
+   A man with a mean look is coming toward you.
+
+> punch man
+[ Office 203                                           Score: 255  Moves: 34 ]
+You PUNCH the MAN he lays on the floor.  As he falls somthing flies from his shirt pocket.  There is a little blood, but not much.  You havn't killed him but he won't be bothering you at least for the rest of the day.  You wonder what got into him.  There doesn't seem to be anything worth it in here.
+
+You are in office 203.  You can exit east to the hallway.
+There is nothing here of much interest to you.  Nice office.
+A little to clean to suit you.
+   Man laying on the floor.
+   A wrist watch is laying by the closet door.
+
+> get watch
+[ Office 203                                           Score: 255  Moves: 35 ]
+You pick up the wrist watch.
+
+> exit
+[ 2nd. floor hall                                      Score: 255  Moves: 36 ]
+You are in the 2nd. floor hall.  There is an office on the west.
+The door to the office 203 is made of solid oak.  The door could be locked.
+There are words painted on the door.  The hall goes to the north and south.
+The words on the door are:
+                              - 203 -
+                     -  United Insurance Co. -
+   An unlocked lock is here.
+
+> south
+[ Hall 2nd. floor                                      Score: 260  Moves: 37 ]
+You are in the hall on the 2nd. floor.  The hall goes to the north and
+south. Office 206 is on the east.  It has a office door with a window.
+The door is locked. There are words painted on the window.
+The words are:         ACME******COMPANY
+                           \TOOL/
+   A lock is here in the door.
+
+> pick lock with pick
+[ Office 206                                           Score: 275  Moves: 38 ]
+You PICK the LARGE LOCK, you hear a click.
+ Handy little thing this lock pick.
+ You open the door and enter the office.
+
+You are in office 206.  You can exit west to the hallway.
+Looks like the typical tool company office.  A lot of tools and boxes
+setting around in various places.  A desk, chair and other office
+things are also here.
+   A hammer(on the counter)
+   A wrench(on the counter)
+   A closet is here.
+
+> get hammer
+[ Office 206                                           Score: 275  Moves: 39 ]
+You pick up the ballpean hammer.
+
+> get wrench
+[ Office 206                                           Score: 275  Moves: 40 ]
+You pick up the adjustable wrench.
+
+> unlock closet with special key
+[ Office 206                                           Score: 275  Moves: 41 ]
+You unlock the closet with the key.
+
+> open closet
+[ Office 206                                           Score: 285  Moves: 42 ]
+You have opened the closet.
+Inside, you see the following:
+   A black box is here.
+
+> get box
+[ Office 206                                           Score: 285  Moves: 43 ]
+You pick up the thin box.
+
+> open box
+[ Office 206                                           Score: 290  Moves: 44 ]
+You have opened the box.
+Inside, you see the following:
+   diamond ring
+
+> get ring
+[ Office 206                                           Score: 290  Moves: 45 ]
+You pick up the diamond ring.
+
+> exit
+[ Hall 2nd. floor                                      Score: 290  Moves: 46 ]
+You are in the hall on the 2nd. floor.  The hall goes to the north and
+south. Office 206 is on the east.  It has a office door with a window.
+The door is locked. There are words painted on the window.
+The words are:         ACME******COMPANY
+                           \TOOL/
+   An unlocked lock is here.
+
+> south
+[ Hall 2nd floor south                                 Score: 295  Moves: 47 ]
+You are in the hall south of your 2nd floor office.  The hall goes north.
+There is a solid oak office door.  The door is locked, of course.
+There are words painted on the door.  The words are:
+                                205
+                        United Container Co.
+   A lock is here in the door.
+
+> unlock lock with special key
+[ Office 205                                           Score: 300  Moves: 48 ]
+You unlock the lock using the KEY.
+It wasn't to bad of an idea when lifted this key.
+ You open the door and enter the office.
+
+You are in office 205.  You can exit east to the hallway.
+   A large closet is here.
+
+> unlock closet with pick
+[ Office 205                                           Score: 300  Moves: 49 ]
+You unlock the closet with the pick.
+
+> open closet
+[ Office 205                                           Score: 321  Moves: 50 ]
+You have opened the closet.
+Inside, you see the following:
+   A hat hanging.
+   A shotgun standing in the corner.
+
+> get hat
+[ Office 205                                           Score: 321  Moves: 51 ]
+You pick up the black hat.
+
+> get shotgun
+[ Office 205                                           Score: 321  Moves: 52 ]
+You pick up the pump shotgun.
+
+> exit
+[ Hall 2nd floor south                                 Score: 321  Moves: 53 ]
+You are in the hall south of your 2nd floor office.  The hall goes north.
+There is a solid oak office door.  The door is locked, of course.
+There are words painted on the door.  The words are:
+                                205
+                        United Container Co.
+   An unlocked lock is here.
+
+> north
+[ Hall 2nd. floor                                      Score: 321  Moves: 54 ]
+You are in the hall on the 2nd. floor.  The hall goes to the north and
+south. Office 206 is on the east.  It has a office door with a window.
+The door is locked. There are words painted on the window.
+The words are:         ACME******COMPANY
+                           \TOOL/
+   An unlocked lock is here.
+
+> north
+[ 2nd. floor hall                                      Score: 321  Moves: 55 ]
+You are in the 2nd. floor hall.  There is an office on the west.
+The door to the office 203 is made of solid oak.  The door could be locked.
+There are words painted on the door.  The hall goes to the north and south.
+The words on the door are:
+                              - 203 -
+                     -  United Insurance Co. -
+   An unlocked lock is here.
+
+> north
+[ Hall 2nd. floor                                      Score: 321  Moves: 56 ]
+You are in the hall on the 2nd. floor.  The hall goes to the north and
+south. Office 204 is on the east.  The office door is solid oak.
+                  It has words on it which read:
+                   ***Bloom Detective Agency***
+   A lock is here in the door.
+
+> north
+[ Hall 2nd. floor                                      Score: 321  Moves: 57 ]
+You are in the hall on the 2nd. floor.  The hall goes to the north and
+south.  You are in front of a solid oak office door.
+     There are words painted on the door.  The words are:
+                            202
+                   ***Davis Cattle Co.***
+                         Wholesalers
+   An unlocked lock is here.
+
+> north
+[ Hall 2nd floor north                                 Score: 321  Moves: 58 ]
+You are in the 2nd floor hall of your office building.
+Down the hall north from your office.  There is an office on the left.
+Office 201.  Elevator doors with a button beside them.
+   A button is here.
+
+> push button
+[ Hall 1st floor north                                 Score: 346  Moves: 59 ]
+You press the button and enter the elevator.  You press the down button.  The elevator hums for a minute, stops and the doors open. You step out of the elevator.
+
+You are in the 1st floor hall of your office building.  There is a
+office on the west. Office 101.  A sign in the door window reads:
+                -----------------------
+                      "VACANCY"
+                "see building manager"
+                -----------------------
+The hall goes to the south.
+Elevator doors with a button beside them.
+   A button is here.
+   A janitor closet is here.
+
+> open closet
+[ Hall 1st floor north                                 Score: 401  Moves: 60 ]
+You have opened the closet.
+Inside, you see the following:
+   A scabbard is here.
+   A bar is standing in the corner.
+   A screw driver in the corner.
+   A clipboard hanging on a nail.
+
+> get scabbard
+[ Hall 1st floor north                                 Score: 401  Moves: 61 ]
+You pick up the leather scabbard.
+
+> open scabbard
+[ Hall 1st floor north                                 Score: 421  Moves: 62 ]
+You have opened the scabbard.
+Inside, you see the following:
+   long sword
+
+> get bar
+[ Hall 1st floor north                                 Score: 421  Moves: 63 ]
+You pick up the rusty bar.
+
+> get screwdriver
+[ Hall 1st floor north                                 Score: 421  Moves: 64 ]
+You pick up the long screwdriver.
+
+> get clipboard
+[ Hall 1st floor north                                 Score: 421  Moves: 65 ]
+You pick up the large clipboard.
+
+> west
+[ Office 101                                           Score: 426  Moves: 66 ]
+You are in office 101.  There is no furniture or other furnishings
+here.  After all the sign said vacancy.
+You can exit east to the hallway.
+   There is a large dog here.
+
+> shoot dog with .357 gun
+[ Office 101                                           Score: 426  Moves: 67 ]
+The shot hits the dog in the center of the chest.  He howls in pain, then drops to the floor.  He kicks a few times blood running from his wound, then lays still.
+
+You are in office 101.  There is no furniture or other furnishings
+here.  After all the sign said vacancy.
+You can exit east to the hallway.
+   A dead dog is in the corner.
+
+> east
+[ Hall 1st floor north                                 Score: 426  Moves: 68 ]
+You are in the 1st floor hall of your office building.  There is a
+office on the west. Office 101.  A sign in the door window reads:
+                -----------------------
+                      "VACANCY"
+                "see building manager"
+                -----------------------
+The hall goes to the south.
+Elevator doors with a button beside them.
+   A button is here.
+   A janitor closet is here.
+
+> south
+[ Hall 1st floor                                       Score: 431  Moves: 69 ]
+You are at the south end of the 1st floor.  The hall goes to the north.
+You can go south to the sidewalk outside.
+A locked solid oak office door is here.  There are words painted on the door.
+The words are:                      102
+                         ***United Iron Men's-Union***
+   A lock is here in the door.
+
+> unlock lock with special key
+[ Office 102                                           Score: 436  Moves: 70 ]
+You unlock the lock using the KEY.
+It wasn't to bad of an idea when lifted this key.
+ You open the door and enter the office.
+
+You are in office 102.  You can exit west to the hallway.
+   A small closet is here.
+
+> unlock closet with pick
+[ Office 102                                           Score: 436  Moves: 71 ]
+You unlock the closet with the pick.
+
+> open closet
+[ Office 102                                           Score: 436  Moves: 72 ]
+You have opened the closet.
+Inside, you see the following:
+   There is a box here.
+
+> open brown box
+[ Office 102                                           Score: 436  Moves: 73 ]
+You have opened the box.
+Inside, you see the following:
+   A large number of baseball cards.
+
+> exit
+[ Hall 1st floor                                       Score: 436  Moves: 74 ]
+You are at the south end of the 1st floor.  The hall goes to the north.
+You can go south to the sidewalk outside.
+A locked solid oak office door is here.  There are words painted on the door.
+The words are:                      102
+                         ***United Iron Men's-Union***
+   An unlocked lock is here.
+
+> south
+[ Hall 1st. floor                                      Score: 441  Moves: 75 ]
+You are in the 1st floor hall.  The hall goes to the north and south.
+There is a oak office door in front of you.  There is a window in the
+door.
+There are words painted on the window.   The words are:
+                                    104
+                              ***Super Pets***
+   A lock is here in the door.
+
+> pick lock with pick
+[ Office 104                                           Score: 446  Moves: 76 ]
+You PICK the LARGE LOCK, you hear a click.
+ Handy little thing this lock pick.
+ You open the door and enter the office.
+
+You are in office 104.  You can exit west to the hallway.
+   An aquarium is here.
+   The aquarium lid.
+   A closet is here.
+   A parrot in a cage.
+   A chimp in a cage.
+   A dog is laying in the corner.
+
+> unlock closet with pick
+[ Office 104                                           Score: 446  Moves: 77 ]
+You unlock the closet with the pick.
+
+> open closet
+[ Office 104                                           Score: 446  Moves: 78 ]
+You have opened the closet.
+Inside, you see the following:
+   A large box of animal food.
+
+> lift lid
+[ Office 104                                           Score: 446  Moves: 79 ]
+You LIFT the lid from the aquarium.  A huge cobra lifts his head above the edge of the aquarium.  You drop the lid.  What to use to kill this monster?
+
+You are in office 104.  You can exit west to the hallway.
+   An aquarium is here.
+   The aquarium lid.
+   A closet is here.
+      A large box of animal food. (in the closet)
+   A cobra is here.
+   A parrot in a cage.
+   A chimp in a cage.
+   A dog is laying in the corner.
+
+> shoot cobra with shotgun
+[ Office 104                                           Score: 446  Moves: 80 ]
+The shotgun blast almost tears the head off the snake.  The cobra is slammed against the wall, its body coiling around itself.  Who would want a thing like that for a pet?
+
+You are in office 104.  You can exit west to the hallway.
+   An aquarium is here.
+   The aquarium lid.
+   A closet is here.
+      A large box of animal food. (in the closet)
+   A frantic parrot in a cage.
+   A screeching chimp in a cage.
+   A barking dog is in the corner.
+   A dead cobra is here.
+
+> exit
+[ Hall 1st. floor                                      Score: 446  Moves: 81 ]
+You are in the 1st floor hall.  The hall goes to the north and south.
+There is a oak office door in front of you.  There is a window in the
+door.
+There are words painted on the window.   The words are:
+                                    104
+                              ***Super Pets***
+   An unlocked lock is here.
+
+> south
+[ Hall 1st floor.                                      Score: 451  Moves: 82 ]
+You are in the 1st floor hall.  The hall goes to the north and south.
+You are in front of a locked oak office door with a window in it.
+There are words painted on the doors window.  The words are:
+                                103
+                         ***Big Bets Inc.***
+   A lock is here in the door.
+
+> pry lock with bar
+[ Office 103                                           Score: 456  Moves: 83 ]
+You PRY the lock with the BAR, sometimes brute force is just as good as tricks.  As long as it works.  You look up and down the hall, hope no one heard.  The door swings open and you enter.
+
+You are in office 103.  You can exit east to the hallway.
+   There is a computer work station here.
+   A large closet is here.
+
+> unlock closet with pick
+[ Office 103                                           Score: 456  Moves: 84 ]
+You unlock the closet with the pick.
+
+> open closet
+[ Office 103                                           Score: 456  Moves: 85 ]
+You have opened the closet.
+Inside, you see the following:
+   A file cabinet is here.
+   A safe is here.
+
+> unlock cabinet with steel key
+[ Office 103                                           Score: 456  Moves: 86 ]
+You unlock the cabinet with the key.
+
+> open cabinet
+[ Office 103                                           Score: 456  Moves: 87 ]
+You have opened the cabinet.
+Inside, you see the following:
+   Files.
+
+> unlock safe with steel key
+[ Office 103                                           Score: 456  Moves: 88 ]
+You unlock the safe with the key.
+
+> open safe
+[ Office 103                                           Score: 486  Moves: 89 ]
+You have opened the safe.
+Inside, you see the following:
+   There is money here.
+   A book is here.
+
+> get black book
+[ Office 103                                           Score: 486  Moves: 90 ]
+You pick up the black book.
+
+> open black book
+[ Office 103                                           Score: 496  Moves: 91 ]
+You have opened the book.
+Inside, you see the following:
+   piece paper
+   sixteen page
+
+> get paper
+[ Office 103                                           Score: 496  Moves: 92 ]
+You pick up the piece paper.
+
+> exit
+[ Hall 1st floor.                                      Score: 496  Moves: 93 ]
+You are in the 1st floor hall.  The hall goes to the north and south.
+You are in front of a locked oak office door with a window in it.
+There are words painted on the doors window.  The words are:
+                                103
+                         ***Big Bets Inc.***
+   A broken lock is here.
+
+> south
+[ SIDEWALK                                             Score: 496  Moves: 94 ]
+You are on the sidewalk outside the south end of your office building.
+Under the overhanging offices 205 and 206.  To the north is the door to the
+office building.  South is the back door to Amy's Bar and Grill.
+ To the east is an alley.  To the west is the sidewalk.
+There is a sign in the bar door window.
+   A pay phone is here.
+   A new brown trash can is here.
+   A bent trash can is here.
+   There is a sign in the Amy's bar door window.
+   A young punk is leaning against the wall.
+
+> open brown can
+[ SIDEWALK                                             Score: 496  Moves: 95 ]
+You have opened the can.
+Inside, you see the following:
+   A lot of beer cans are here.
+   A wad of newspaper is here.
+   A bottle is here.
+   There is a little bit of garbage.
+
+> get newspaper
+[ SIDEWALK                                             Score: 496  Moves: 96 ]
+You pick up the wad newspaper.
+
+> open newspaper
+[ SIDEWALK                                             Score: 506  Moves: 97 ]
+You have opened the newspaper.
+Inside, you see the following:
+   bloody rag
+
+> get rag
+[ SIDEWALK                                             Score: 506  Moves: 98 ]
+You pick up the bloody rag.
+
+> open bent can
+[ SIDEWALK                                             Score: 506  Moves: 99 ]
+You have opened the can.
+Inside, you see the following:
+   There is some bad smelling garbage.
+
+> open bad garbage
+[ SIDEWALK                                            Score: 516  Moves: 100 ]
+You have opened the garbage.
+Inside, you see the following:
+   A stubby key is here.
+   Some maggots
+
+> get stubby key
+[ SIDEWALK                                            Score: 516  Moves: 101 ]
+You pick up the stubby key.
+
+> north
+[ Hall 1st floor.                                     Score: 516  Moves: 102 ]
+You are in the 1st floor hall.  The hall goes to the north and south.
+You are in front of a locked oak office door with a window in it.
+There are words painted on the doors window.  The words are:
+                                103
+                         ***Big Bets Inc.***
+   A broken lock is here.
+
+> north
+[ Hall 1st. floor                                     Score: 516  Moves: 103 ]
+You are in the 1st floor hall.  The hall goes to the north and south.
+There is a oak office door in front of you.  There is a window in the
+door.
+There are words painted on the window.   The words are:
+                                    104
+                              ***Super Pets***
+   An unlocked lock is here.
+
+> north
+[ Hall 1st floor                                      Score: 516  Moves: 104 ]
+You are at the south end of the 1st floor.  The hall goes to the north.
+You can go south to the sidewalk outside.
+A locked solid oak office door is here.  There are words painted on the door.
+The words are:                      102
+                         ***United Iron Men's-Union***
+   An unlocked lock is here.
+
+> north
+[ Hall 1st floor north                                Score: 516  Moves: 105 ]
+You are in the 1st floor hall of your office building.  There is a
+office on the west. Office 101.  A sign in the door window reads:
+                -----------------------
+                      "VACANCY"
+                "see building manager"
+                -----------------------
+The hall goes to the south.
+Elevator doors with a button beside them.
+   A button is here.
+   A janitor closet is here.
+
+> push button
+[ Hall 2nd floor north                                Score: 516  Moves: 106 ]
+You press the up button, enter the elevator.  The doors close. You press the up button. The elevator hums.  You can feel it moving. The doors open. You step from the elevator.
+
+You are in the 2nd floor hall of your office building.
+Down the hall north from your office.  There is an office on the left.
+Office 201.  Elevator doors with a button beside them.
+   A button is here.
+
+> west
+[ Office 201                                          Score: 516  Moves: 107 ]
+You are in office 201.  The office of the Wilkes Gas Co.
+The place is a mess.  All the furniture is overturned, papers and
+other things spread over the floor.  It looks like a big fight went on here.
+There is some blood on the chair and on the desk.  But there doesn't seem
+to be anything to help you out here.  But as you look around you see
+one of the company's ledgers laying on the floor.
+You can exit east to the hallway.
+   A small closet is here.
+   A deck of cards.
+
+> unlock closet with stubby key
+[ Office 201                                          Score: 516  Moves: 108 ]
+You unlock the closet with the key.
+
+> open closet
+[ Office 201                                          Score: 516  Moves: 109 ]
+You have opened the closet.
+Inside, you see the following:
+   A trunk is here.
+
+> open trunk with bar
+[ Office 201                                          Score: 516  Moves: 110 ]
+You open the trunk with the bar.  You stagger back as the overpowering smell hits you in the face.
+
+Man is this terrible!!
+
+You are in office 201.  The office of the Wilkes Gas Co.
+The place is a mess.  All the furniture is overturned, papers and
+other things spread over the floor.  It looks like a big fight went on here.
+There is some blood on the chair and on the desk.  But there doesn't seem
+to be anything to help you out here.  But as you look around you see
+one of the company's ledgers laying on the floor.
+You can exit east to the hallway.
+   A small closet is here.
+      A trunk is here. (in the closet)
+         A dead body is here. (in the trunk)
+         A suit on the body (in the trunk)
+         A hammer. (in the trunk)
+         Glasses are here (in the trunk)
+   A deck of cards.
+
+> open suit
+[ Office 201                                          Score: 516  Moves: 111 ]
+You have opened the suit.
+Inside, you see the following:
+   A pocket is here.
+
+> open inside pocket
+[ Office 201                                          Score: 546  Moves: 112 ]
+You have opened the pocket.
+Inside, you see the following:
+   An envelope is here.
+   A wallet is here.
+
+> eat candy
+[ Office 201                                          Score: 546  Moves: 113 ]
+You eat the bar candy.
+
+> drop watch
+[ Office 201                                          Score: 546  Moves: 114 ]
+You drop the watch.
+
+> drop newspaper
+[ Office 201                                          Score: 546  Moves: 115 ]
+You drop the newspaper.
+
+> drop ledger
+[ Office 201                                          Score: 546  Moves: 116 ]
+You drop the ledger.
+
+> wear hat
+[ Office 201                                          Score: 546  Moves: 117 ]
+You put on the hat.
+
+> wear ring
+[ Office 201                                          Score: 546  Moves: 118 ]
+You put on the ring.
+
+> wear scabbard
+[ Office 201                                          Score: 546  Moves: 119 ]
+You put on the scabbard.
+
+> get envelope
+[ Office 201                                          Score: 546  Moves: 120 ]
+You pick up the long envelope.
+
+> get wallet
+[ Office 201                                          Score: 546  Moves: 121 ]
+You pick up the leather wallet.
+
+> open envelope
+[ Office 201                                          Score: 566  Moves: 122 ]
+You have opened the envelope.
+Inside, you see the following:
+   short letter
+
+> get letter
+[ Office 201                                          Score: 566  Moves: 123 ]
+You pick up the short letter.
+
+> open wallet
+[ Office 201                                          Score: 586  Moves: 124 ]
+You have opened the wallet.
+Inside, you see the following:
+   card id
+
+> get card
+[ Office 201                                          Score: 586  Moves: 125 ]
+You pick up the card id.
+
+> east
+[ Hall 2nd floor north                                Score: 586  Moves: 126 ]
+You are in the 2nd floor hall of your office building.
+Down the hall north from your office.  There is an office on the left.
+Office 201.  Elevator doors with a button beside them.
+   A button is here.
+
+> push button
+[ Hall 1st floor north                                Score: 586  Moves: 127 ]
+You press the button and enter the elevator.  You press the down button.  The elevator hums for a minute, stops and the doors open. You step out of the elevator.
+
+You are in the 1st floor hall of your office building.  There is a
+office on the west. Office 101.  A sign in the door window reads:
+                -----------------------
+                      "VACANCY"
+                "see building manager"
+                -----------------------
+The hall goes to the south.
+Elevator doors with a button beside them.
+   A button is here.
+   A janitor closet is here.
+
+> south
+[ Hall 1st floor                                      Score: 586  Moves: 128 ]
+You are at the south end of the 1st floor.  The hall goes to the north.
+You can go south to the sidewalk outside.
+A locked solid oak office door is here.  There are words painted on the door.
+The words are:                      102
+                         ***United Iron Men's-Union***
+   An unlocked lock is here.
+
+> south
+[ Hall 1st. floor                                     Score: 586  Moves: 129 ]
+You are in the 1st floor hall.  The hall goes to the north and south.
+There is a oak office door in front of you.  There is a window in the
+door.
+There are words painted on the window.   The words are:
+                                    104
+                              ***Super Pets***
+   An unlocked lock is here.
+
+> south
+[ Hall 1st floor.                                     Score: 586  Moves: 130 ]
+You are in the 1st floor hall.  The hall goes to the north and south.
+You are in front of a locked oak office door with a window in it.
+There are words painted on the doors window.  The words are:
+                                103
+                         ***Big Bets Inc.***
+   A broken lock is here.
+
+> south
+[ SIDEWALK                                            Score: 586  Moves: 131 ]
+You are on the sidewalk outside the south end of your office building.
+Under the overhanging offices 205 and 206.  To the north is the door to the
+office building.  South is the back door to Amy's Bar and Grill.
+ To the east is an alley.  To the west is the sidewalk.
+There is a sign in the bar door window.
+   A pay phone is here.
+   A new brown trash can is here.
+      A lot of beer cans are here. (in the can)
+      A bottle is here. (in the can)
+      There is a little bit of garbage. (in the can)
+   A bent trash can is here.
+      There is some bad smelling garbage. (in the can)
+         Some maggots (in the garbage)
+   There is a sign in the Amy's bar door window.
+   A young punk is leaning against the wall.
+
+> south
+[ Tavern                                              Score: 596  Moves: 132 ]
+You are in Amy's Bar.  There is a long bar the length of the room.
+A small kitchen off to one side.  Amy is behind the bar.
+You have tried to date her before but she always says no, she doesn't
+date customers.  Some times you feel you should stop being a customer.
+             You think you might have a beer.
+                   Or maybe a burger.
+   A bowl of chips on the bar.
+   Amy, is here.  Behind the bar.
+
+> get chips
+[ Tavern                                              Score: 596  Moves: 133 ]
+You pick up the potato chips.
+
+> buy beer
+[ Tavern                                              Score: 596  Moves: 134 ]
+Amy sets your BEER on the bar.  "Your hitting it kind of early."  She says as she goes into the kitchen.  "Oh well its your stomach.  If you want anything else give me a shout." she gives as a parting shot, over her shoulder, as she goes to the kitchen.
+
+You are in Amy's Bar.  There is a long bar the length of the room.
+A small kitchen off to one side.  Amy is behind the bar.
+You have tried to date her before but she always says no, she doesn't
+date customers.  Some times you feel you should stop being a customer.
+             You think you might have a beer.
+                   Or maybe a burger.
+   The beer is in a mug with ice on the sides of it.
+   Amy, is here.  Behind the bar.
+
+> drink beer
+[ Tavern                                              Score: 601  Moves: 135 ]
+Amy heres your beer mug hit the bar.  She comes in from the kitchen.
+  "Want anything else" she asks.
+
+   You are in Amy's Bar.
+        There is a long bar the length of the room.
+             A small kitchen off to one one side.
+                   You think you might have a beer.
+                         Or maybe a burger.
+
+   Amy, is here.  Behind the bar.
+
+> buy beer
+[ Tavern                                              Score: 601  Moves: 136 ]
+Amy sets your BEER on the bar.  "Your hitting it kind of early."  She says as she goes into the kitchen.  "Oh well its your stomach.  If you want anything else give me a shout." she gives as a parting shot, over her shoulder, as she goes to the kitchen.
+
+   You are in Amy's Bar.
+        There is a long bar the length of the room.
+             A small kitchen off to one one side.
+                   You think you might have a beer.
+                         Or maybe a burger.
+
+   The beer is in a mug with ice on the sides of it.
+   Amy, is here.  Behind the bar.
+
+> drink beer
+[ Tavern                                              Score: 606  Moves: 137 ]
+Amy heres your beer mug hit the bar.  She comes in from the kitchen.
+  "Want anything else" she asks.
+
+                        You are in Amy's Bar.
+                  A long bar the length of the room.
+                 A small kitchen off to one one side.
+                   You think you might have a beer.
+                          Or maybe a burger.
+
+   Amy, is here.  Behind the bar.
+
+> north
+[ SIDEWALK                                            Score: 606  Moves: 138 ]
+You are on the sidewalk outside the south end of your office building.
+Under the overhanging offices 205 and 206.  To the north is the door to the
+office building.  South is the back door to Amy's Bar and Grill.
+ To the east is an alley.  To the west is the sidewalk.
+There is a sign in the bar door window.
+   A pay phone is here.
+   A new brown trash can is here.
+      A lot of beer cans are here. (in the can)
+      A bottle is here. (in the can)
+      There is a little bit of garbage. (in the can)
+   A bent trash can is here.
+      There is some bad smelling garbage. (in the can)
+         Some maggots (in the garbage)
+   There is a sign in the Amy's bar door window.
+   A young punk is leaning against the wall.
+   Amy, is here.  Behind the bar.
+
+> east
+[ ALLEY                                               Score: 611  Moves: 139 ]
+You are in the alley behind Amy's bar.  The alley goes south.
+The sidewalk is to the north.
+   A cat
+   Amy, is here.  Behind the bar.
+
+> south
+[ Alley                                               Score: 616  Moves: 140 ]
+You are in an alley.
+   Amy, is here.  Behind the bar.
+
+> south
+[ Alley                                               Score: 621  Moves: 141 ]
+You are in an alley.
+   A small bar is here.
+   Amy, is here.  Behind the bar.
+
+> south
+[ Alley                                               Score: 626  Moves: 142 ]
+You are in an alley.
+   Amy, is here.  Behind the bar.
+
+> south
+[ Alley                                               Score: 641  Moves: 143 ]
+You are at the end of the alley.  There is a locked door here.  I'm
+afraid this is a dead end.
+   A mugger with a club is here.
+   Amy, is here.  Behind the bar.
+
+> shoot mugger with .357 gun
+[ Alley                                               Score: 631  Moves: 144 ]
+You aim the gun right between the muggers eyes and tell him to stop. He hesitates for a second, then jumps for you.  You pull the trigger. The bullet enters his head just above eye level.  The mugger is thrown back by the impact.  He is dead instantly.
+
+You are at the end of the alley.  There is a locked door here.  I'm
+afraid this is a dead end.
+   Amy, is here.  Behind the bar.
+   A dead mugger is laying on the ground.
+
+> north
+[ Alley                                               Score: 631  Moves: 145 ]
+You are in an alley.
+   Amy, is here.  Behind the bar.
+
+> north
+[ Alley                                               Score: 631  Moves: 146 ]
+You are in an alley.
+   A small bar is here.
+   Amy, is here.  Behind the bar.
+
+> north
+[ Alley                                               Score: 631  Moves: 147 ]
+You are in an alley.
+   Amy, is here.  Behind the bar.
+
+> north
+[ ALLEY                                               Score: 631  Moves: 148 ]
+You are in the alley behind Amy's bar.  The alley goes south.
+The sidewalk is to the north.
+   A cat
+   Amy, is here.  Behind the bar.
+
+> north
+[ SIDEWALK                                            Score: 631  Moves: 149 ]
+You are on the sidewalk outside the south end of your office building.
+Under the overhanging offices 205 and 206.  To the north is the door to the
+office building.  South is the back door to Amy's Bar and Grill.
+ To the east is an alley.  To the west is the sidewalk.
+There is a sign in the bar door window.
+   A pay phone is here.
+   A new brown trash can is here.
+      A lot of beer cans are here. (in the can)
+      A bottle is here. (in the can)
+      There is a little bit of garbage. (in the can)
+   A bent trash can is here.
+      There is some bad smelling garbage. (in the can)
+         Some maggots (in the garbage)
+   There is a sign in the Amy's bar door window.
+   A young punk is leaning against the wall.
+   Amy, is here.  Behind the bar.
+
+> west
+[ Sidewalk                                            Score: 636  Moves: 150 ]
+You are on the sidewalk across the street from your office building.
+The street goes north.
+   Amy, is here.  Behind the bar.
+
+> north
+[ Street                                              Score: 641  Moves: 151 ]
+You are on the street one block from your office building.
+The street goes north and south.
+   Amy, is here.  Behind the bar.
+
+> north
+[ Street                                              Score: 646  Moves: 152 ]
+You are on the street.  It is a cross street.
+The streets goes north, south, east and west.
+Be careful crossing.
+   Amy, is here.  Behind the bar.
+
+> east
+[ Street                                              Score: 651  Moves: 153 ]
+You are on a street.  Looks like a nice quiet street.
+   Amy, is here.  Behind the bar.
+
+> north
+[ Street                                              Score: 666  Moves: 154 ]
+You are on a street looks like a bad place. What are you doing in
+a place like this.  Run down hotels and bars are on both sides.
+Very few people on the street most of them are in the bars.
+   A mean looking mugger is blocking your way.
+   Amy, is here.  Behind the bar.
+
+> shoot mugger with .38 gun
+[ Street                                              Score: 656  Moves: 155 ]
+As the mugger starts for you bring the gun up and pull the trigger. He is hit square in the chest.  The bullet knocks him to the ground. He won't be mugging anyone else, ever.
+
+You are on a street looks like a bad place. What are you doing in
+a place like this.  Run down hotels and bars are on both sides.
+Very few people on the street most of them are in the bars.
+   Amy, is here.  Behind the bar.
+   A dead mugger is laying by a doorway.
+
+> west
+[ Street                                              Score: 661  Moves: 156 ]
+You are on a street looks like a bad place.
+The streets go west and  east.
+   An old bag lady is rolling her cart down the street.
+   A bum is standing by a doorway.
+   A prostitute walking up the street.
+   Amy, is here.  Behind the bar.
+
+> west
+[ Street                                              Score: 666  Moves: 157 ]
+You are on a street looks like a bad place.  It is a T street.
+The streets go west,  east and south.
+   Amy, is here.  Behind the bar.
+
+> west
+[ Street                                              Score: 671  Moves: 158 ]
+You are on a street.  Looks like a nice quiet street.  The houses
+look a little run down.
+   A little boy riding his bike.
+   Amy, is here.  Behind the bar.
+   A small dog is in here running after the boy.
+
+> west
+[ Street                                              Score: 676  Moves: 159 ]
+You are walking in a new subdivision.  Looks like it took some money
+to build these houses.
+   A little girl is here playing hop scotch.
+   Amy, is here.  Behind the bar.
+   A small dog is in here running after the girl.
+
+> south
+[ Street                                              Score: 681  Moves: 160 ]
+You are on a street.  Looks like a nice quiet street.  Trees line the
+street.  Well kept older homes with well shaded yards are on both
+sides.
+   A kitten setting on the steps by a front door.
+   Amy, is here.  Behind the bar.
+
+> east
+[ Street                                              Score: 681  Moves: 161 ]
+You are on the street.  It is a cross street.
+The streets goes north, south, east and west.
+Be careful crossing.
+   Amy, is here.  Behind the bar.
+
+> north
+[ Street                                              Score: 686  Moves: 162 ]
+You are on the street aways from your office building.
+The street goes north and south.
+   Amy, is here.  Behind the bar.
+
+> south
+[ Street                                              Score: 686  Moves: 163 ]
+You are on the street.  It is a cross street.
+The streets goes north, south, east and west.
+Be careful crossing.
+   Amy, is here.  Behind the bar.
+
+> south
+[ Street                                              Score: 686  Moves: 164 ]
+You are on the street one block from your office building.
+The street goes north and south.
+   Amy, is here.  Behind the bar.
+
+> south
+[ Sidewalk                                            Score: 686  Moves: 165 ]
+You are on the sidewalk across the street from your office building.
+The street goes north.
+   Amy, is here.  Behind the bar.
+
+> east
+[ SIDEWALK                                            Score: 686  Moves: 166 ]
+You are on the sidewalk outside the south end of your office building.
+Under the overhanging offices 205 and 206.  To the north is the door to the
+office building.  South is the back door to Amy's Bar and Grill.
+ To the east is an alley.  To the west is the sidewalk.
+There is a sign in the bar door window.
+   A pay phone is here.
+   A new brown trash can is here.
+      A lot of beer cans are here. (in the can)
+      A bottle is here. (in the can)
+      There is a little bit of garbage. (in the can)
+   A bent trash can is here.
+      There is some bad smelling garbage. (in the can)
+         Some maggots (in the garbage)
+   There is a sign in the Amy's bar door window.
+   A young punk is leaning against the wall.
+   Amy, is here.  Behind the bar.
+
+> put coin in phone
+[ SIDEWALK                                            Score: 696  Moves: 167 ]
+You put the coin in the slot in the phone.
+
+The operator asks "What number, please".
+
+You are on the sidewalk outside the south end of your office building.
+Under the overhanging offices 205 and 206.  To the north is the door to the
+office building.  South is the back door to Amy's Bar and Grill.
+ To the east is an alley.  To the west is the sidewalk.
+There is a sign in the bar door window.
+   There is a sign in the Amy's bar door window.
+   Amy, is here.  Behind the bar.
+
+> 279-5972
+[ Police car                                          Score: 696  Moves: 168 ]
+You tell the operator 279-5972.
+
+You are in a police car.  Police Detective Sergeant George Washburn is
+is behind the wheel.
+   The Detective Sergeant holds out his hand for the evidence.
+   Amy, is here.  Behind the bar.
+
+> put letter in hand
+[ Police car                                          Score: 796  Moves: 168 ]
+You PUT the LETTER in the Detective's hand. He slaps you on the back for a job well done.
+
+You tell the police about all the evidence you have and where to find
+it.  They thank you for your help.  You feel very good about yourself.
+Who said you were not a good detective.  To bad you didn't get any money
+for this job.  Your phone is still disconnected.
+   Amy, is here.  Behind the bar.
+
+***** You have won! *****
+
+Your score is 796 (out of 816 possible). You have visited 43 locations (out of 43 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

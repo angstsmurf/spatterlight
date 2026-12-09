@@ -1,0 +1,280 @@
+
+Loading game...
+
+                 ╔═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╗            
+                 ╠═╬═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╬═╣            
+                 ╠═╣  AROUND THE WORLD IN EIGHTY DAYS  ╠═╣            
+                 ╠═╣                                   ╠═╣            
+                 ╠═╣                 by                ╠═╣            
+                 ╠═╣                                   ╠═╣            
+                 ╠═╣        (c) Lloyd Holliday         ╠═╣            
+                 ╠═╣            version 1.1            ╠═╣            
+                 ╠═╬═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╦═╬═╣            
+                 ╚═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╩═╝            
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+Your friends and you have recently read Jules Verne's story, "Around the World in Eighty Days".  You claim that nowadays it is possible to go around the world in much less time than Phineas Fogg and Passepartout took in the story because air travel was not available to them a hundred years ago.  Your friends laugh at you and bet you a million dollars that if you left London immediately without making any travel arrangements in advance, you still would not be able to complete a journey around the world in eighty days.
+
+You accept the bet and set out from London immediately that very day.  You intend to travel around the world in roughly an easterly direction.
+
+Instructions to play this game: In order to move from one place to the next all you have to do is type the direction you want to travel in and press <Enter>.  The directions available are: North, South, East, West, Northeast, Northwest, Southeast, and Southwest.  You may abbreviate these to: N, S, E, W, NE, NW, SE, and SW.  You can also read things mentioned by typing: READ [the thing to be read].  If it has two parts, use _ to join.  If you go to the same place twice, the second time round the place description is short.  To see the full description again, type LOOK.  Some directions are not possible from a given place, but there are many ways or routes by which you can make your journey.
+
+                  GOOD LUCK ON YOUR TRIP AROUND THE WORLD!
+          --- HIT ANY KEY ---
+
+[ London                                                  Score: 0  Moves: 0 ]
+You are about to set out on your voyage around the world in eighty days. You are at Charing Cross Station in London.
+
+> s
+[ Paris                                                   Score: 1  Moves: 1 ]
+You have arrived in Paris at the Gare du Nord railway station.  You see a
+sign_board at the entrance to the Paris Metro.
+                     A sign_board at the entrance to the Paris Metro.
+
+> ne
+[ Amsterdam                                               Score: 2  Moves: 2 ]
+You have arrived in Amsterdam.  You have to choose whether to take the train back to Paris because the weather reports are bad, or risk taking a flight either to Stockholm in the north or Frankfurt to the south.
+
+> s
+[ Frankfurt                                               Score: 3  Moves: 3 ]
+You are at Frankfurt International Airport.  Flights are immediately available to Amsterdam, Berlin or Athens.  All other flights are fully booked.
+
+> ne
+[ West Berlin                                             Score: 4  Moves: 4 ]
+You have arrived in West Berlin.  You are wondering which way to travel next
+when you spot a travel_magazine.  You have heard that there might be problems
+in crossing the Berlin Wall in order to travel further East, although this
+would considerably shorten your route around the world.
+                     An English travel_magazine with tips for world-wide travel.
+
+> sw
+[ Frankfurt                                               Score: 4  Moves: 5 ]
+You are at Frankfurt International Airport.  Flights are immediately available to Amsterdam, Berlin or Athens.  All other flights are fully booked.
+
+> s
+[ Athens                                                  Score: 5  Moves: 6 ]
+You have arrived in Athens.
+
+> w
+[ Brindisi                                                Score: 6  Moves: 7 ]
+You have arrived at the seaport of Brindisi from where a ferry service operates to Athens and steamers depart for India via the Suez Canal.
+
+> n
+[ Rome                                                    Score: 7  Moves: 8 ]
+You have arrived at Rome Central Station.  You see a newspaper lying on a
+bench in the waiting room.
+                     A discarded newspaper lying on a bench in the waiting room.
+
+> s
+[ Brindisi                                                Score: 7  Moves: 9 ]
+You have arrived at the seaport of Brindisi from where a ferry service operates to Athens and steamers depart for India via the Suez Canal.
+
+> se
+[ Outside Suez                                           Score: 8  Moves: 10 ]
+Your ship has arrived off the coast of Egypt at the entrance to the Suez Canal, but the captain informs you that a war has broken out between Israel and Egypt rendering the Suez Canal impassable.  You have to decide whether to return to the port you came from or whether to head in a new direction.
+
+> n
+[ Athens                                                 Score: 8  Moves: 11 ]
+You have arrived in Athens.
+
+> e
+[ Karachi                                               Score: 10  Moves: 12 ]
+You have arrived at Karachi International Airport in the hope of taking a connecting flight onwards.  It is very hot in Pakistan and you don't really want to stay over here longer than is necessary.
+
+> n
+[ Moscow                                                Score: 11  Moves: 13 ]
+The Red Square in Moscow is fascinating.  You visit the Kremlin with its famous buildings, such as St Basil's Cathedral.  You also see Lenin's tomb. But now you have to hurry on to complete your journey in the required time of 80 days.
+
+> e
+[ Krasnoyarsk                                           Score: 13  Moves: 14 ]
+You are at a railway junction on the Trans-Siberian rail route.  You can see that the options are to go North, Southeast, East or West, but because you cannot understand Russian you do not know what lies at the end of these various branch lines.
+
+> e
+[ Vladivostok                                           Score: 15  Moves: 15 ]
+You have reached the terminus of the Trans-Siberian Railway line. Unfortunately the Russian officials will not allow you to continue East from here and you are forced to retrace your steps.
+
+> w
+[ Krasnoyarsk                                           Score: 15  Moves: 16 ]
+You are at a railway junction on the Trans-Siberian rail route.  You can see that the options are to go North, Southeast, East or West, but because you cannot understand Russian you do not know what lies at the end of these various branch lines.
+
+> se
+[ Beijing                                               Score: 17  Moves: 17 ]
+You have arrived in Beijing, capital of The People's Republic of China.  To the west a long railway line extends towards Russia.  South lies Hong Kong and to the northeast is Seoul.  You are tempted to fly to Seoul in order to catch a connecting flight to Tokyo, but you are worried as to whether the recent riots in the streets of Seoul will not have caused delays in air traffic.
+
+> ne
+[ Seoul                                                 Score: 18  Moves: 18 ]
+There is no trouble in Seoul and all flights are operating normally to Beijing and Tokyo.
+
+> sw
+[ Beijing                                               Score: 18  Moves: 19 ]
+You have arrived in Beijing, capital of The People's Republic of China.  To the west a long railway line extends towards Russia.  South lies Hong Kong and to the northeast is Seoul.  You are tempted to fly to Seoul in order to catch a connecting flight to Tokyo, but you are worried as to whether the recent riots in the streets of Seoul will not have caused delays in air traffic.
+
+> s
+[ Hong Kong                                             Score: 20  Moves: 20 ]
+The tall skyscrapers of Hong Kong gleam in the dark as you land at Kai Tak Airport.  You are determined to spend at least one day sight-seeing in Hong Kong even though this will add an extra day to your tight schedule of 80 days in which to get around the world.
+
+> w
+[ Singapore                                             Score: 21  Moves: 21 ]
+In the international seaport of Singapore you can observe a blend of Oriental
+and European traditions.  You are relieved to find that almost everybody
+speaks English so that asking for travel information is no problem.  However,
+everyone offers a different opinion as to which direction you should take
+next.  You have managed to lay your hands on several travel_brochures from
+competing airlines.
+                     Travel_brochures from competing airlines
+
+> w
+[ Calcutta                                              Score: 22  Moves: 22 ]
+Calcutta is an enormous city.  To the west lie the great Indian cities of Bombay and New Delhi.  North lies the impenetrable forests of Bangladesh. Towards the East the true Orient beckons.
+
+> w
+[ Bombay                                                Score: 23  Moves: 23 ]
+In Bombay you have a meal of ferociously hot curry which makes you feel quite ill.  Consequently  you have to rest for one day before continuing on your journey.
+
+> ne
+[ New Delhi                                             Score: 24  Moves: 24 ]
+Everybody in New Delhi, the capital of India is bustling about you.  At your
+hotel you see a copy of last week's Sunday_Times.  You feel hot and bothered
+and wonder if you will ever accomplish your journey.  However, the 1 million
+dollars prize money is too tempting to give up, so you decide to continue.
+                     In your hotel there is a copy of last week's Sunday_Times.
+
+> se
+[ Calcutta                                              Score: 24  Moves: 25 ]
+Calcutta is an enormous city.  To the west lie the great Indian cities of Bombay and New Delhi.  North lies the impenetrable forests of Bangladesh. Towards the East the true Orient beckons.
+
+> se
+[ Singapore                                             Score: 24  Moves: 26 ]
+In the international seaport of Singapore you can observe a blend of Oriental
+and European traditions.  You are relieved to find that almost everybody
+speaks English so that asking for travel information is no problem.  However,
+everyone offers a different opinion as to which direction you should take
+next.  You have managed to lay your hands on several travel_brochures from
+competing airlines.
+                     Travel_brochures from competing airlines
+
+> n
+[ Kuala Lumpur                                          Score: 25  Moves: 27 ]
+You have arrived in Kuala Lumpur.  It is late  evening and there are only two more flights left for the day, one to Bangkok and one to Singapore.
+
+> n
+[ Bangkok                                               Score: 26  Moves: 28 ]
+You have arrived in the hot and humid city of Bangkok late at night and have to stay over until the next day as there are no further flights that night.
+
+> e
+[ Saigon                                                Score: 27  Moves: 29 ]
+When you arrive in Saigon you discover that the only flights available are between Saigon and Bangkok.
+
+> w
+[ Bangkok                                               Score: 27  Moves: 30 ]
+You have arrived in the hot and humid city of Bangkok late at night and have to stay over until the next day as there are no further flights that night.
+
+> s
+[ Kuala Lumpur                                          Score: 27  Moves: 31 ]
+You have arrived in Kuala Lumpur.  It is late  evening and there are only two more flights left for the day, one to Bangkok and one to Singapore.
+
+> s
+[ Singapore                                             Score: 27  Moves: 32 ]
+In the international seaport of Singapore you can observe a blend of Oriental
+and European traditions.  You are relieved to find that almost everybody
+speaks English so that asking for travel information is no problem.  However,
+everyone offers a different opinion as to which direction you should take
+next.  You have managed to lay your hands on several travel_brochures from
+competing airlines.
+                     Travel_brochures from competing airlines
+
+> s
+[ Djakarta                                              Score: 28  Moves: 33 ]
+Djakarta, the capital of Indonesia lies south of Singapore.  You are tempted to take a local flight to visit the island of Bali a renowned tourist spot, but you resist the temptation as you must get on with your voyage around the world.
+
+> se
+[ Sydney                                                Score: 30  Moves: 34 ]
+In Sydney you visit the famous Opera house and the Sydney Harbour Bridge.  You have to decide now whether to take a steamer across the Pacific Ocean to America or whether it would be quicker to try and take a connecting flight further north or west.
+
+> n
+[ Hong Kong                                             Score: 30  Moves: 35 ]
+The tall skyscrapers of Hong Kong gleam in the dark as you land at Kai Tak Airport.  You are determined to spend at least one day sight-seeing in Hong Kong even though this will add an extra day to your tight schedule of 80 days in which to get around the world.
+
+> e
+[ Manila                                                Score: 31  Moves: 36 ]
+The people in Manila are very friendly and try to persuade you to stay on there instead of continuing on your foolish trip around the world.
+
+> n
+[ Tokyo                                                 Score: 32  Moves: 37 ]
+At last you have arrived in Tokyo and now you are feeling confident that you will be able to complete your trip around the world in time to collect the money.
+
+> e
+[ Seattle                                               Score: 34  Moves: 38 ]
+You are in Seattle, North America, with only a couple of days left in which to get back to London within the prescribed limit of 80 days in order to win your bet.  Unfortunately there are no means of travelling East from here.
+
+> n
+[ Vancouver                                             Score: 35  Moves: 39 ]
+You have arrived in Vancouver and wonder if you aren't too far north to fly towards London or whether going directly east across Canada is possible.
+
+> e
+[ Ottawa                                                Score: 36  Moves: 40 ]
+In Ottawa you have to decide whether to fly northeast via Iceland to London or whether to fly south to New York's John F. Kennedy Airport to catch a connecting flight to London.  The first route is quicker but if the weather turns bad flights are apt to be delayed.  On the other hand flights from JFK are usually heavily booked and you may have to wait for a seat to become available as you have not reserved a seat in advance.
+
+> s
+[ New York                                              Score: 37  Moves: 41 ]
+Finally you are in New York.  There's not much time left to complete your trip around the world in 80 days.
+
+> s
+[ New Orleans                                           Score: 38  Moves: 42 ]
+In your haste you misread the Boarding pass the airline clerk handed you and find you are in New Orleans instead of New York.  You hasten to correct your error as time is running out if you want to win your bet.
+
+> w
+[ San Francisco                                         Score: 39  Moves: 43 ]
+You have spotted the Golden Gate Bridge at the entrance to San Francisco.  The bay area is shrouded in fog and you are a little worried about landing safely, but the pilot is skilled and you touch ground safely.  After this slightly frightening experience you are not sure whether to risk a flight east to New York or whether to make a slight detour South or north.
+
+> s
+[ Los Angeles                                           Score: 40  Moves: 44 ]
+In Los Angeles you realize that the weather has cleared.  You wonder whether you should go north to San Francisco or take a flight eastward to New York.
+
+> e
+[ Santiago                                              Score: 42  Moves: 45 ]
+Oh Dear!  Your flight was hijacked and after spending two exhausting days locked up in the plane, you are rescued to find that you are in Chile.   You do not know whether to choose to go north to Los Angeles or east to Argentina.
+
+> e
+[ Buenos Aires                                          Score: 43  Moves: 46 ]
+You are in Buenos Aires, Argentina.  There are flights east to Cape Town, South Africa from where you may be able to get a direct flight to London. Otherwise there are flights west to Chile or north to Rio de Janeiro.
+
+> e
+[ Cape Town                                             Score: 45  Moves: 47 ]
+You arrive in Cape Town at the tip of the African continent in the hope of finding a direct flight to London.  Unfortunately owing to the policy of sanctions against South Africa all flights North have become impossible and the only flights available are to Buenos Aires or Rio de Janeiro.
+
+> nw
+[ Rio De Janeiro                                        Score: 46  Moves: 48 ]
+The golden beaches of Rio are extremely inviting, but your deadline for reaching London on time is fast approaching and you have to hurry if you are going to win your bet.
+
+> n
+[ MIAMI                                                 Score: 47  Moves: 49 ]
+You are now in a tearing hurry to reach London on time.
+
+> n
+[ New Orleans                                           Score: 47  Moves: 50 ]
+In your haste you misread the Boarding pass the airline clerk handed you and find you are in New Orleans instead of New York.  You hasten to correct your error as time is running out if you want to win your bet.
+
+> n
+[ New York                                              Score: 47  Moves: 51 ]
+Finally you are in New York.  There's not much time left to complete your trip around the world in 80 days.
+
+> e
+[ London                                                Score: 48  Moves: 51 ]
+You made it to London in one piece.  Congratulations!  The number of points you have will tell you how many days it took you to complete the journey.
+
+***** You have won! *****
+
+Your score is 48 (out of 55 possible).
+You have visited 40 locations (out of 49 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

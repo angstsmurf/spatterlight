@@ -1,0 +1,51 @@
+# title screen key
+p
+open book
+get book
+push computer
+n
+e
+open drawer
+get key
+get card
+e
+turn key
+kill wolf with sword
+# the weapon falls to the floor after a kill; take it back for its points
+get sword
+w
+w
+n
+get rod
+s
+w
+w
+get scepter
+w
+# the scepter must be in the room, not carried, and it is too heavy to keep
+drop scepter
+turn scepter
+get coin
+turn diamond
+kill snake with rod
+get rod
+get staff
+get sling
+push stone
+light lamp
+d
+kill bat with coin
+get coin
+d
+e
+push card
+w
+# points are for treasures carried at the end
+get newspaper
+get magazine
+w
+n
+kill lion with staff
+get staff
+n
+d

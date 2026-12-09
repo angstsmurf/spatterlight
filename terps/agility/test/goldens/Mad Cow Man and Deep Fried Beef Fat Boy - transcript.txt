@@ -1,0 +1,198 @@
+
+Loading game...
+
+ /Users/administrator/spatterlight/terps/agility/test/harness/../games/madcow/B
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+The alarm goes off. In your state of half sleep, it seems to be saying "we don't like to hear the word vampire around here; trying to improooove our public image." In fact, it's only saying "beep beep beep beep."
+
+You wipe the sleep from your eyes and look around.
+
+You can't place where you are, can't figure out what on earth you're wearing, and aren't sure whether it's Wednesday or Thursday. You neck hurts because it seems you went to sleep wearing a hat with horns.
+
+You awake to sunlight streaming in through the blinds, illuminating the dirty laundry on your floor. Slowly, you begin to wake up.
+
+Man, what a hangover!
+
+[Press any key...]
+
+[ Shabby Flat                                             Score: 0  Moves: 0 ]
+This is your flat.  It contains such various and sundry items as
+week-old newspapers, offtrack betting slips, a pile of dirty laundry,
+one half bottle of ketchup (in refridgerator) and one broken reading
+lamp (Strangely enough, also in the refridgerator).  There is a bed next
+to the window and a television that only receives BBC2 and then only on
+Sundays.  All in all, a dreary mess. The door leads south.
+   There is an empty bottle of Ribena here, trying very hard to be not noticed.
+   There is a Tube schedule on the floor, nestled between disused pairs of
+undies.
+
+> s
+[ Outside the Shabby Flat                                 Score: 0  Moves: 1 ]
+Out on the sidewalk in front of your flat, you notice a small boy sitting on the ground picking his nose.  He frowns at you. Unlikable little git, isn't he.  Your flat is close by to the north, and a tube entrance beckons to the south.  Some other buildings are barely visible to the west.
+
+> w
+[ Outside Duffy's Donuts                                  Score: 0  Moves: 2 ]
+A large stained yellow banner proclaims your location as to be outside North America's greatest donut emporium.  The fact that you're in England doesn't seem to faze its enthusiasm in the foggiest. Outside your flat is back to the east and the entrance is to the north.  A great noise is coming from the south.
+
+> n
+[ Duffy's Donuts                                          Score: 0  Moves: 3 ]
+This is the (in)famous Duffy's Donuts, home of the Deep Fried Maple Bar Munchie, which when first unveiled in 1972 caused two people to faint outright, one person to expel their breakfast onto the table, and a man of the cloth to curse the creator in such an inventive way that he left the clergy and went straight into lorry driving.  Duffy is sitting behind the counter on an old pub stool, polishing the counter glass. They don't call him Duffy because he stands, you know. On several ingenious apparatuses are hung donuts which obviously underwent some kind of torture during the Spanish Inquisition. There is a bathroom to the east and a booth to the west.  You can exit to the south.
+
+> w
+[ Booth                                                   Score: 0  Moves: 4 ]
+This booth is well worn from the buttocks of many a foolhardy soul.  The
+only thing special about it is the small lightbulb above it and a
+somewhat lingering smell of hamburgers.
+   The table groans in protest beneath the weight of a large round of cheese.
+
+> get cheese
+[ Booth                                                   Score: 0  Moves: 5 ]
+You pick up the great big cheese.
+
+> e
+[ Duffy's Donuts                                          Score: 0  Moves: 6 ]
+This is the (in)famous Duffy's Donuts, home of the Deep Fried Maple Bar Munchie, which when first unveiled in 1972 caused two people to faint outright, one person to expel their breakfast onto the table, and a man of the cloth to curse the creator in such an inventive way that he left the clergy and went straight into lorry driving.  Duffy is sitting behind the counter on an old pub stool, polishing the counter glass. They don't call him Duffy because he stands, you know. On several ingenious apparatuses are hung donuts which obviously underwent some kind of torture during the Spanish Inquisition. There is a bathroom to the east and a booth to the west.  You can exit to the south.
+
+> e
+[ W.C.                                                    Score: 0  Moves: 7 ]
+Duffy's washroom is even more reviled than the contents of the various
+filled puff pasteries to be found in the roating dais next to the till.
+One entire corner seems to have had inflicted upon it a sort of
+fungus that Duffy once attempted to kill with battery acid and a sharp
+stick.  It survived and has spent most of it's time seething.  The bowl
+is encrusted with a different colored fungus that has been there at
+least since the Roman occupation.  The safest thing to use is the sink,
+and even then it usually sprays a litre of water onto your crotch.
+It's a loo.  It really stinks in here. You can return to the Duffy's to the
+west.
+   There is a toilet plunger hiding behind the bog.
+   On the wall is inscribed, "For a beefy time, call 155899817.
+
+> get plunger
+[ W.C.                                                    Score: 0  Moves: 8 ]
+You pick up the toilet plunger.
+
+> read number
+[ W.C.                                                    Score: 0  Moves: 9 ]
+You can't read the number, so instead you just examine it. On the wall is inscribed, "For a beefy time, call 155899817.
+
+> w
+[ Duffy's Donuts                                         Score: 0  Moves: 10 ]
+This is the (in)famous Duffy's Donuts, home of the Deep Fried Maple Bar Munchie, which when first unveiled in 1972 caused two people to faint outright, one person to expel their breakfast onto the table, and a man of the cloth to curse the creator in such an inventive way that he left the clergy and went straight into lorry driving.  Duffy is sitting behind the counter on an old pub stool, polishing the counter glass. They don't call him Duffy because he stands, you know. On several ingenious apparatuses are hung donuts which obviously underwent some kind of torture during the Spanish Inquisition. There is a bathroom to the east and a booth to the west.  You can exit to the south.
+
+> s
+[ Outside Duffy's Donuts                                 Score: 0  Moves: 11 ]
+A large stained yellow banner proclaims your location as to be outside North America's greatest donut emporium.  The fact that you're in England doesn't seem to faze its enthusiasm in the foggiest. Outside your flat is back to the east and the entrance is to the north.  A great noise is coming from the south.
+
+> s
+[ Picadilly Circus                                       Score: 0  Moves: 12 ]
+Great neon signs loom above you as you try to press your way through the crowds of Picadilly Circus. As you walk past the Trocadero you notice an anomoly south of you, next to the Rock Circus: a coin-op telephone! This surely must be your destination. The tube station is back to the east, and a distinctly donut-y smell can be scented to the north.
+
+> s
+[ TARDIS                                                 Score: 0  Moves: 13 ]
+The phone booth could best be described as sterile.  For some reason it seems like the civic cleaners took extra time on this one; all of the fittings are spit shined, and there isn't a speck of grafitti anywhere. You lift the handset and notice that the dial isn't rotary as would befit an older phone booth; it has green illuminated touch-tone buttons. How very strange.  If you want to enter a number, just type it.
+
+> 155899817
+[ Sewer                                                  Score: 0  Moves: 14 ]
+As you punch in the numbers, you hear a grating sound from beneath.  You look down and discover, to your dismay, that the floor is giving way.  The last thought that enters your mind before you fall and pitch into the looming darkness is that you will need to change your trousers.
+
+You nearly keel over as the smell hits you.  Then you look around.  Yes, the nose was telling the truth; you are in fact in a sewer.  There's an open grate that leads to the south.
+
+> s
+[ Rat Room                                               Score: 0  Moves: 15 ]
+You turn the corner and almost trip over a boa constrictor. A pair of evil beady eyes illuminates the tunnel with a malevolent red glow, and you quickly realize that the boa constrictor isn't actually a boa constrictor at all, but a tail belonging to the hideous monstrosity looming in the shadows before you, whose rotting yellow teeth extend into a leer. You are paralyzed with fear. As the grining beast draws its head towards you, you breath a sigh of relief as you realize it isn't, in fact, a fraggle, just a giant, rabid, ravenous rat with PMS.
+
+Your mind flashes back to the word association test you had as part of the psychiactric exam you were given before becoming a secret agent:
+
+Terrorism ... Amway;
+Unabomber ... Gary Coleman;
+Gorilla ... Fellatio;
+Rodent ... Cheese!
+
+> use cheese
+[ Rat Room                                               Score: 0  Moves: 16 ]
+You pull out your cheese and, knowing it to be part of your civic duty in preventing the spread of bubonic plague, bludgeon the giant rat to death with it. Thanks to extensive brainwashing by Captain Hygene during your kindergarten years, you don't feel an ounce of remorse over your desperately violent act.
+
+There is a large drowned rat here.
+It is large.
+It is drowned.
+It is also thoroughly cheesed.
+There is also a door to the south.
+
+> s
+[ Alligator Room                                         Score: 0  Moves: 17 ]
+There is a vicious alligator here.  It growls fiercely.   GRR. GRRRRRR.
+
+> use plunger
+[ Alligator Room                                         Score: 0  Moves: 18 ]
+One of the benefits of being a super-secret super-hero sidekick, other than an endless supply of Bat-Aphrodesiacs, is extensive combat training in exciting and exotic locales around the world. You are proficient in every discipline from Felch-Jitsu to using dental hygene products as improvised weapons. Thanks to endless hours of Whak-A-Gator, you predict that dispatching this betoothed menace should pose no great difficulty.
+
+With the grace of even the most journeyed of plumbers, you draw your plunger and drop into a low 3/4 stance, favoured for attacking opponents of low stature and replacing urinal cakes.
+
+The pale white aligator blinks lazily and shuffles its bum in what could be interpreted as a threatening fashion.
+
+You don't wait for it to make the first move and lunge at it before it can pop back down into its hole. Bop! You hit! You go for a combination whack, but find the plunger, like a suction cup, has stuck to the end of the aligator's nose. The aligator peers down its snout at the lethal weapon, blinks lazily twice more, and shifts its posterior again. Threateningly. Then it rolls over and dies.
+
+Relieved that you have survived this life-threatening ordeal, you congratulate yourself with a wine gum.
+
+---
+
+You turn your attention now to the blockage hindering further progress in the direction you happen to favour. Close examination reveals it to be a wet, cemented mass of hair. It appears to be the alligator's toupee collection transformed into a hairball of apocalyptic (well, almost) dimensions. If only you had a plunger to unclog the drain....
+
+---
+
+Forget it. It's stuck forever. Lucky for you, however, the biohazardous nature of English food happens to produce some very potent English excrement with interesting mutagenic properties. Thanks to a steady diet of this sewage, the enormous hairball, in a Darwin-defying feat of ingenuity, has developed a relatively advanced, if eccentric, consciousness.
+
+"Well, pilgrim, so ya want through, do ya?" the hairball greets you with a familiar drawl that would amaze most linguists.
+
+"Tell ya what, pardner, I'll let you through if you can git me... a shrubbery. A red-blooded American shrubbery. With maybe a little white fence to put around it."
+
+---
+
+Reluctantly, you hand over your shrubbery to The Duke, as the hairball insists on being called, who then reminds you to "fuck communism" and lets you through with a warning to watch out "for them Pawnee."
+
+---
+
+There is an alligator here, with a plunger gently quivering on its muzzel. The blockage is clear.  You can proceed to the south.
+
+> s
+[ Sewer                                                  Score: 0  Moves: 19 ]
+this is also a sewer.  it also proceeds to the south.
+
+> s
+[ Mad Cow Man's Hideout!                                 Score: 0  Moves: 20 ]
+You are in the top secret head-quarters of the empire's greatest crime-fighter, Mad Cow Man. Mad Cow Man himself is lounging in his recliner, contemplating the current state of emergency. His stalwart and courageous side-kick, Deep Fried Beef Fat Boy, is nowhere in sight.
+
+"Deep Fried Beef Fat Boy!" Mad Cow Man turns and greets you. "There's a current state of emergency, and we have to do something. It threatens everything British, and the clock is ticking!
+
+"It will prove more trying and more vital than the time we had to stop Playboy from publishing the Queen Mum pictures, or help Prince Charles escape from the Adelaide Koala Zoo after an unfortunate case of mistaken identity.
+
+"The Crown Jewels have been stolen! I'm going to contact the Ancients of Mumu for guidance. I suggest you go search the tower for clues. There's no time to waste!"
+
+He pushes a button opening a trap door in the ceiling through which a party of tourists tumble.
+
+Mad Cow Man is sitting in the corner, meditating blissfully. There is a dart board with kd lang's face on it on the wall.
+
+   A desperately flailing family of tourists are here.
+
+> u
+[ Tower of London                                        Score: 0  Moves: 20 ]
+   fatty and beefy.
+   greasy as heck
+   greasy as all getout
+
+***** You have won! *****
+
+Your score is 0 (out of 0 possible).
+You have visited 16 locations (out of 26 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

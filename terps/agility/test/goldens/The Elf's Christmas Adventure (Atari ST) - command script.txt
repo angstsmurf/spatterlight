@@ -1,0 +1,108 @@
+# The Elf's Christmas Adventure, Atari ST release (ELF.D$$): full route, 250/250
+# Title screen choice, then the intro key wait
+
+
+
+w
+open top drawer
+get lantern
+light lantern
+s
+get parka
+wear parka
+n
+extinguish lantern
+search right pocket
+get brass key
+search left pocket
+get gold key
+unlock bottom drawer with brass key
+open bottom drawer
+get mittens
+untie mittens
+enter mirror
+# Antarctica: the parka must be worn here. The ice door opens with OPEN DOOR
+d
+open door
+d
+sw
+sw
+light lantern
+ne
+ne
+extinguish lantern
+u
+open door
+u
+# The ice floes: to the crystal garden, then the great ice hall for the hat
+n
+n
+se
+se
+ne
+n
+nw
+se
+se
+se
+se
+get hat
+nw
+nw
+n
+ne
+ne
+n
+enter mirror
+# Back at the North Pole
+w
+w
+get cooler
+e
+s
+get poinsettia
+n
+n
+n
+n
+n
+s
+s
+s
+w
+s
+w
+w
+w
+make snowman
+give hat to snowman
+give poinsettia to snowman
+e
+e
+e
+s
+e
+s
+get thermometer
+s
+give string to santa
+put poinsettia in blender
+get blender
+n
+n
+w
+n
+w
+n
+light lantern
+open cooler
+get beer
+drink beer
+put thermometer in cooler
+drop cooler
+# The snowflake forms in the barn a couple of turns after the thermometer goes in
+z
+get flake
+put flake in blender
+ne
+give juice to reindeer

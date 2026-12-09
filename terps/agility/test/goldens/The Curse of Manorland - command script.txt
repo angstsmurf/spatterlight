@@ -1,0 +1,251 @@
+# The Curse of Manorland (IFComp 2003 AGT, James King) - WON 218 (header says 35; the game itself jokes 'out of 200').
+# Follows the game's own 'view solution' text. Route is tied to the seed-1234 RNG: until the red sweater is
+# worn, 'It is very cold' / 'You are freezing!' (Chance) eats commands, so many commands are repeated on purpose.
+# Carry limit is tight, so spare items are dropped along the way.
+
+
+examine mirror
+get sheets
+get mattress
+throw mattress out window
+south
+west
+talk to jacob
+west
+kick football
+west
+examine garage
+get key
+unlock garage with key
+north
+ride kart
+ride kart
+examine walls
+down
+creep mode
+creep mode
+creep mode
+creep mode
+creep mode
+get castle key
+get castle key
+get castle key
+get axe
+unlock entrance with castle key
+unlock entrance with castle key
+unlock entrance with castle key
+south
+talk to king
+north
+north
+walk mode
+north
+chop tree with axe
+east
+east
+east
+break alarm
+break alarm
+examine counter
+examine counter
+get window key
+west
+west
+northeast
+northeast
+unlock window with window key
+unlock window with window key
+unlock window with window key
+open window
+get rope
+southwest
+west
+west
+knock hut
+talk to dwarf
+tie rope to tree
+up
+wait
+down
+east
+east
+talk to picnickers
+west
+west
+get handbag
+open handbag
+get cash
+drop sheets
+drop garage key
+drop window key
+drop window key
+drop axe
+drop mattress
+east
+east
+east
+east
+east
+east
+east
+east
+get sweater
+wear sweater
+get jacket
+wear jacket
+get flash light
+west
+west
+west
+up
+wait
+get diamond
+down
+give diamond to dwarf
+east
+north
+examine dirt
+get knife
+sharpen knife with rock
+chop rope with knife
+# answer to 'large rope or lengthy rope?'
+lengthy
+tie rope to rope
+# two prompts: noun, then object
+large
+lengthy
+north
+tie rope to branch
+down
+north
+turn gauge
+east
+get fan
+west
+plug fan in socket
+wait
+up
+west
+get bucket
+open bucket
+east
+down
+drop fan
+drop handbag
+south
+northwest
+put water in bucket
+get map
+southwest
+north
+up
+east
+throw bucket in bath
+drop bucket
+west
+talk to janitor
+north
+get pillow
+drop pillow
+get post
+get small key
+unlock drawer with small key
+open drawer
+drop small key
+get tiny key
+south
+down
+south
+up
+south
+examine stump
+unlock stump with tiny key
+drop tiny key
+drop map
+down
+# cavern maze, from the boy's map
+s
+s
+s
+e
+e
+e
+s
+s
+w
+w
+w
+s
+s
+s
+e
+e
+e
+e
+throw post at diamond
+up
+north
+down
+northwest
+northeast
+talk to man
+talk to woman
+give cash to man
+give cash to woman
+drop flash light
+north
+north
+# the anchor falls after 4 waits; the extra waits only line up the RNG so the third lunge hits (Chance 20, 4 lunges before death)
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+up
+scrape knife at wall
+west
+stand jacob
+up
+# the pirate grabs you this turn
+wait
+wedge post in walls
+run mode
+north
+lunge sword
+lunge sword
+lunge sword
+pierce eye with diamond
+# answer to 'left eye or right eye?'
+left
+drop sword
+drop knife
+drop post
+drop bag
+get skull
+get jet pack
+south
+# the cabin door walls itself up this turn
+look
+get preserver
+give preserver to jacob
+east
+south
+south
+southwest
+southwest
+up
+south
+wear pack
+south
+south
+south
+unlock entrance with castle key
+south
+give diamond to king
+give skull to king

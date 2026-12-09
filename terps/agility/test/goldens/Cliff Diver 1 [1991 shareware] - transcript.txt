@@ -1,0 +1,1535 @@
+
+Loading game...
+
+                  ╓──────────────────────────────────────╖
+                  ║╒════════════════════════════════════╕║
+                  ║│ Cliff Diver: Investigator For Hire │║
+                  ║╞════════════════════════════════════╡║
+                  ║│·∙·∙· Crime to the Ninth Power ·∙·∙·│║
+                  ║╞════════════════════════════════════╡║
+                  ║│ ≡≡ Game Data Copyright (c) 1991 ≡≡ │║
+                  ║│  Game Data Author: Patrick Farley  │║
+                  ║╘════════════════════════════════════╛║
+                  ╙──────────────────────────────────────╜
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+  Cliff Diver: 681 Market St.  Rm. 210  San Francisco, Calif.  Fri, 6/10/1988
+
+I had been investigating a lead on a murder over in the Sunset district and by ten-thirty I was about as worn-down as Milli LeMuir's welcome mat. After running halfway around the Mission district, I figured it a nice gesture to show up at my office and catch up on some paperwork. I was just locking the files when I noticed a faded folder laying off by itself. I was so tired, I didn't even remember setting it on the desk. The label on the cover read:
+
+  ╔═════════════════════════════════════════════════════════════════════════╗
+  ║ Ricardo Zamboni & The Zamboni Corporation:  Current Investigation: OPEN ║
+  ╚═════════════════════════════════════════════════════════════════════════╝
+
+With Barbera in her holster and my butt in its chair, I quietly flipped the folder open to the first set of reports. Like a child reading Dick Tracy by flashlight after everybody in the house fell asleep, I read newspaper clippings and police reports under the harsh glare of my desklamp. One hour and a half-dozen reports later, old case memories began to rise to the surface.
+
+Ricardo Zamboni was the patriarch of a powerful business family, with major world-wide companies; each tied to a central headquarters building, located somewhere within the city's financial district. In order to remain close to his business, Ricardo moved his entire family into his company's penthouse.
+
+Ricardo invested millions into the building's design, insisting that it not look like a major business building, but like any other building. After ten months of extensive renovation it looked so much like most other buildings, people began to believe the Zamboni headquarters had been destroyed. No one had a clue as to what was going on inside. Anyone entering without permission, or "invited" to visit the building, quickly learned what was going on. Federal officials had nothing on Zamboni, not even so much as an address.
+
+Ricardo ran his "operation" for fifty years, until his death in 1985. Three days after a lavish and expensive funeral, Joseph Zamboni, Ricardo's oldest son, claimed command of the company in a lengthy and expensive court battle and sent the business world spinning by announcing there was no "operation" connected with the name Zamboni. In a public media/press appearance, Joseph read from prepared statements, telling the roomful of reporters that he was prepared to fight to clear Zamboni's good name of any illegal connections.
+
+Joseph informed the media that the corporation would retain the building as a private family residence, and that its address would remain secret in the interest of the family. Afterwards, as the reporters made a mad dash to the telephones, a young news reporter spoke up, asking about an unsubstantiated rumor concerning Ricardo. The question never received an answer, as Joseph, surrounded by several guards dressed in jet-black overcoats, stepped down a backstage ramp and into a waiting limousine. The black car drove off, dissappearing without a trace into the night. The reporters knew better than to try and follow the elusive dark limousine to its secret underground garage.
+
+I happened to be on a case that evening and found myself in the hotel where Joseph's conference was taking place. While everything he said sounded good on paper to the reporters, the former cop inside me had its doubts.
+
+That was why I had kept the case open all this time, filing the notes I had collected. Something was happening at Zamboni Central. Something illegal. I knew it was just a matter of time before the Zamboni family grew careless.
+
+I was so caught up in the memory of the case, I didn't notice the two black overcoats that ambled into my office. Catching a whiff of cheap aftershave, I looked up - into the barrel of a .357 Magnum. In this business a gun is a heater is a gat; there's no difference. I leaned back. Odd, my chair didn't rock as far as it used to (probably bumping against the wall). I raised the brim of my faded fedora and looked the owner right in the belt buckle. This wall of muscles wasn't going to be any problem. I knew how to handle him.
+
+"What can I do for you," I asked, expecting nothing from the neanderthal in front of me. I was shocked by his vocal resonance. His cultured audio tones seemed to issue from an area above, below and behind me.
+
+  "Mr. Zamboni requests the pleasure of your company at his residence, sir."
+
+  I leaned forward; eyebrow raised. "And if I should choose to refuse, sir?"
+
+The only other time I'd seen so many stars in one place was during the show at the Planetarium in Golden Gate Park. Later, after I came to, I felt back behind my neck. Yep, there it was, just where I expected it to be; one lump about the size of a peach pit and the shape of a leather blackjack (ow!).
+
+[Press any key...]
+
+[ Ninth Floor: Hall                                       Score: 0  Moves: 0 ]
+I'm in the middle of a long hallway that runs from east to west. There's what looks like an open doorway just off to the south.
+
+> look
+[ Ninth Floor: Hall                                       Score: 0  Moves: 1 ]
+Whoa, hold it! (ow!)  The room's spinning. Give me a second, will you?
+
+I'm in the middle of a long hallway that runs from east to west. There's what looks like an open doorway just off to the south.
+
+> look
+[ Ninth Floor: Hall                                       Score: 0  Moves: 2 ]
+FOR CRYIN' OUT LOUD! (ouch!)  I SAID GIVE ME A SECOND!  YOU STUPID...
+
+Hey listen, pal... I'm real sorry. It's just that my head's pounding like a jackhammer. I'll be all right as soon as I get down off this floor. Sorry...
+
+I'm in the middle of a long hallway that runs from east to west. There's what looks like an open doorway just off to the south.
+
+> w
+[ Ninth Floor: Hall                                       Score: 0  Moves: 3 ]
+An intersection. The hallway continues along to the west. There's an open area to the north and a room off to the south.
+
+> n
+[ Ninth Floor: Security                                   Score: 0  Moves: 4 ]
+A security area. Not surprising, considering who's building this is.
+
+Ricardo may never have read one book about architecture, but he could speak volumes about security. I'll bet he has security checks run on every person going into or out of this place.
+
+Whatever Zamboni wanted to secure must be in that room off to the west.
+
+   There's a metal key hanging on the east wall.
+   There's a folding chair over near the north wall.
+
+> get key
+[ Ninth Floor: Security                                   Score: 0  Moves: 5 ]
+Get the KEY?  Ok, I reach over and pick up the KEY.
+
+> get chair
+[ Ninth Floor: Security                                   Score: 0  Moves: 6 ]
+Get the CHAIR?  Ok, I reach over and pick up the CHAIR.
+
+> s
+[ Ninth Floor: Hall                                       Score: 0  Moves: 7 ]
+An intersection. The hallway continues along to the west. There's an open area to the north and a room off to the south.
+
+> e
+[ Ninth Floor: Hall                                       Score: 0  Moves: 8 ]
+I'm in the middle of a long hallway that runs from east to west. There's what looks like an open doorway just off to the south.
+
+> s
+[ Ninth Floor: Reception Room                             Score: 0  Moves: 9 ]
+This looks like a waiting room outside someone's office. If it is, the office should be through that east door, over there.
+
+> e
+[ Ninth Floor: South Office                              Score: 0  Moves: 10 ]
+Whoever works in here enjoys the outdoors, going off and leaving that south window open. There's a ledge outside, but not a whole lot of ledge. In fact, what little ledge there is barely covers the width of the window.
+
+Boy, it's cold out there tonight.
+
+   There's an executive desk over there, along that east wall.
+      There's a wooden drawer. (in the desk)
+
+> open drawer
+[ Ninth Floor: South Office                              Score: 0  Moves: 11 ]
+You have opened the drawer.
+Inside, you see the following:
+   There's one of those aluminum flashlights.
+
+> get flashlight
+[ Ninth Floor: South Office                              Score: 0  Moves: 12 ]
+Get the FLASHLIGHT?  Ok, I reach over and pick up the FLASHLIGHT.
+
+> w
+[ Ninth Floor: Reception Room                            Score: 0  Moves: 13 ]
+This looks like a waiting room outside someone's office. If it is, the office should be through that east door, over there.
+
+> n
+[ Ninth Floor: Hall                                      Score: 0  Moves: 14 ]
+I'm in the middle of a long hallway that runs from east to west. There's what looks like an open doorway just off to the south.
+
+> e
+[ Ninth Floor: Hall                                      Score: 0  Moves: 15 ]
+The hallway continues to the east. There's an open doorway to the north.
+
+> e
+[ Ninth Floor: East Hall                                 Score: 0  Moves: 16 ]
+End of the road. This is as far east as this hallway can go. There's a doorway
+just off to the south.
+   There's a two-piece metal door set into the north wall.
+
+> s
+[ Ninth Floor: Maintenance                               Score: 0  Moves: 17 ]
+All the janitors, plumbers and electricians store their supplies in here.
+   There's a metal locker standing against the south wall.
+
+> unlock locker with key
+[ Ninth Floor: Maintenance                               Score: 0  Moves: 18 ]
+You unlock the locker with the key.
+
+> open locker
+[ Ninth Floor: Maintenance                               Score: 0  Moves: 19 ]
+You have opened the locker.
+Inside, you see the following:
+   There's a roll of black plastic tape on the shelf.
+
+> get tape
+[ Ninth Floor: Maintenance                               Score: 0  Moves: 20 ]
+Get the TAPE?  Ok, I reach over and pick up the TAPE.
+
+> n
+[ Ninth Floor: East Hall                                 Score: 0  Moves: 21 ]
+End of the road. This is as far east as this hallway can go. There's a doorway
+just off to the south.
+   There's a two-piece metal door set into the north wall.
+
+> push door
+
+A sensor causes hydraulic valves to open overhead. The door vibrates slightly
+before opening down the middle, sliding into left and right wall pockets.
+          --- HIT ANY KEY ---
+
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 21 ]
+As I step through, keeping an eye on the panels, more valves open overhead.
+With a collective sigh all the valves reset as the door closes.
+          --- HIT ANY KEY ---
+
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 22 ]
+I personally don't care much for elevators.
+
+You know those glass ones that crawl along the outside of a building?  Keep em' Give me a sturdy flight of stairs any day.
+
+   There's a brass button built into the east wall.
+   There's a wooden hatch up in the ceiling.
+   There's a two-piece metal door set into the south wall.
+
+> drop chair
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 23 ]
+You drop the chair.
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 24 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 25 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 26 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 27 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 28 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 29 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 30 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 31 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 32 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 33 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 34 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 35 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 36 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 37 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 38 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 39 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 40 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 41 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 42 ]
+Time passes...
+
+> z
+[z -> wait]
+
+[ Ninth Floor:                                           Score: 0  Moves: 43 ]
+The lights have gone out. I can't see a thing in here.  Nothin' at all.
+
+> light flashlight
+
+[ Ninth Floor: Hall                                      Score: 0  Moves: 44 ]
+There, I can see. Not a whole heck of a lot, but I can tell where I am now.
+
+I'm in the middle of a long hallway that runs from east to west. There's what looks like an open doorway just off to the south.
+
+> e
+[ Ninth Floor: Hall                                      Score: 0  Moves: 45 ]
+The hallway continues to the east. There's an open doorway to the north.
+
+> e
+[ Ninth Floor: East Hall                                 Score: 0  Moves: 46 ]
+End of the road. This is as far east as this hallway can go. There's a doorway
+just off to the south.
+   There's a two-piece metal door set into the north wall.
+
+> push door
+
+A sensor causes hydraulic valves to open overhead. The door vibrates slightly
+before opening down the middle, sliding into left and right wall pockets.
+          --- HIT ANY KEY ---
+
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 46 ]
+As I step through, keeping an eye on the panels, more valves open overhead.
+With a collective sigh all the valves reset as the door closes.
+          --- HIT ANY KEY ---
+
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 47 ]
+I personally don't care much for elevators.
+
+You know those glass ones that crawl along the outside of a building?  Keep em' Give me a sturdy flight of stairs any day.
+
+   There's a folding chair over near the north wall.
+   There's a brass button built into the east wall.
+   There's a wooden hatch up in the ceiling.
+   There's a two-piece metal door set into the south wall.
+
+> climb on chair
+
+These chairs are rather shaky and unstable, but I can manage. From here I can just reach the handle on the hatch and slide it open.
+
+There, that's got it. It's open. Now I can climb up into the elevator shaft.
+          --- HIT ANY KEY ---
+
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 48 ]
+For cryin' out loud!  Now I know how poor old Geppetto must have felt after being swallowed by that whale.
+
+   There are two clipped wires hanging beside the elevator cables.
+
+> tape wires
+
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 49 ]
+I reach out to take hold of the wires and pull them toward me. After twisting them together, I tape the twist to secure it.
+
+Like a surgeon setting a broken bone, I gently release the wire and watch it settle down next to the other cables.
+
+The only thing that would set it apart from the others is that bulge where the two wires were joined. Black plastic tape covers the joint.
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 50 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 51 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 52 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 53 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 54 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 55 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 56 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 57 ]
+Hey, look at that. The power and lights are back on. Somebody paid their bill.
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 58 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 59 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 60 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 61 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 62 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Ninth Floor: (above elevator)                          Score: 0  Moves: 63 ]
+Time passes...
+
+> d
+[ Ninth Floor: Elevator                                  Score: 0  Moves: 64 ]
+I personally don't care much for elevators.
+
+You know those glass ones that crawl along the outside of a building?  Keep em' Give me a sturdy flight of stairs any day.
+
+   There's a folding chair over near the north wall.
+   There's a brass button built into the east wall.
+   There's a wooden hatch up in the ceiling.
+   There's a two-piece metal door set into the south wall.
+
+> push button
+
+With a short downward lurch, the elevator begins its descent. As quickly as it started, the trip comes to a halt just one floor down. The doors quietly open and I step out to give the place the once-over. All that travel ... for this.
+
+Well, perhaps what I gathered together upstairs will come in handy down here.
+
+Before I can turn around and inventory what I have, the doors close. Overhead all the valves open, dumping the valuable air supply they had built up. Something tells me this door won't open, no matter how hard I try.
+
+Swell.
+          --- HIT ANY KEY ---
+
+[ Eighth Floor: East Lobby                              Score: 10  Moves: 65 ]
+If I didn't know better, I'd swear I was standing in the old Egyptian theater.
+
+That old movie palace had a lobby that would have made Mark Anthony homesick. Plush ruby-red carpets, spot lighting in the corners. And the popcorn... made by a true theater gourmet. Melted butter, every kernal popped and not a single puff burnt. Ah, my cinematic friend, those were, indeed, the days.
+
+There's more of this to the west and a dimly-lit room off to the south.
+
+> w
+[ Eighth Floor: West Lobby                              Score: 10  Moves: 66 ]
+Zamboni and his business associates would relax down here after business. This lobby opens out onto a cocktail, dinner and dance floor. Nothing but polished floorboards to the west and on up to the north.
+
+There's an open doorway just off to the immediate north.
+
+> n
+[ Eighth Floor: Coat Check                              Score: 10  Moves: 67 ]
+It's just a hunch, but by the lingering scent and the way the power and phone outlets are grouped, I'd say two gals ran this operation; a great set of legs out front and a smart set of grey cells back here. The smart one would have a cordless phone and data terminal tied into one of the city larger banks.
+
+While Beauty checked in your fur, Brain checked out your credit limit.
+
+   There's some nylon rope coiled up over in the corner.
+
+> get rope
+[ Eighth Floor: Coat Check                              Score: 10  Moves: 68 ]
+Get the ROPE?  Ok, I reach over and pick up the ROPE.
+
+> s
+[ Eighth Floor: West Lobby                              Score: 10  Moves: 69 ]
+Zamboni and his business associates would relax down here after business. This lobby opens out onto a cocktail, dinner and dance floor. Nothing but polished floorboards to the west and on up to the north.
+
+There's an open doorway just off to the immediate north.
+
+> w
+[ Eighth Floor: S-E Ballroom                            Score: 10  Moves: 70 ]
+Whoever has the cleaning contract for this room could retire after five or ten buffings, eight build-up removals and a dozen baseboard touch-up jobs.
+
+This place is more open and far more fancy than that lobby.
+
+> w
+[ Eighth Floor: S-W Ballroom                            Score: 10  Moves: 71 ]
+You could pack 100-- no wait... 200 people on this dance floor-- all dancing, and not hear one person complain of elbow bumping. That's how big this dance hall layout is.
+
+There's an open doorway just off to the south.
+
+> w
+[ Eighth Floor: Bandstand-S.                            Score: 10  Moves: 72 ]
+Woody Herman's entire orchestra could fit up here and still have room for one grand piano, two soloists and three back-up singers (doo-wah doo-wah doo-wah).
+
+There's more of this to the north and an open area off to the south.
+
+> s
+[ Eighth Floor: Storage Area                            Score: 10  Moves: 73 ]
+Musicians store instrument cases, folding chairs and music stands back here.
+
+This place has certainly seen its share of band members who sat out, or more than likely slept off, one or two music sessions.
+
+   There's a large orange bottle laying on the floor.
+   There's a small pill here.
+
+> get pill
+[ Eighth Floor: Storage Area                            Score: 10  Moves: 74 ]
+Get the PILL?  Ok, I reach over and pick up the PILL.
+
+> n
+[ Eighth Floor: Bandstand-S.                            Score: 10  Moves: 75 ]
+Woody Herman's entire orchestra could fit up here and still have room for one grand piano, two soloists and three back-up singers (doo-wah doo-wah doo-wah).
+
+There's more of this to the north and an open area off to the south.
+
+> ne
+[ Eighth Floor: N-W Ballroom                            Score: 10  Moves: 76 ]
+This ballroom makes Das Rhineskeller in Berlin's Frauhauffer Hotel look like the banquet hall at The Alameda Inn. If Joseph had his 16th birthday party here, and he spied a good looking babe across the room, over there, he'd be 17 by the time he got to her table.
+
+I'll lay you odds the silverware's put away under armed guard.
+
+   There's a large aquarium standing in front of the north windows.
+   For cryin' out loud!  That's a deadly piranha.
+
+> drop pill
+
+[ Eighth Floor: N-W Ballroom                            Score: 10  Moves: 77 ]
+Gotcha (wink!).
+
+Standing by the window, I look out at the marina, softly whistling the theme from Gilligan's Island and watching the piranha out the corner of my eye. When he turns to look out the window, I drop the pill into the water and turn away, cupping my hand over my mouth.
+
+"There goes my hat, little buddy."  [HIGHER VOICE]  "I'll get it, Skipper"
+
+He fell for it. When the pill hit the water, he spun around, opened that yap of his, and it dissappeared like a quarter down a sewer. This fish may be a maneater, but he and his whole family are about as bright as a pack of burnt-out lightbulbs.
+
+Drowsy?, somnolent?, lethargic?, soporific?, hypnotic?, dreamy?  Yeah, I guess that pretty much describes his condition.
+
+> get piranha
+[ Eighth Floor: N-W Ballroom                            Score: 10  Moves: 78 ]
+Ok - ok. I roll up my sleeves and (yeach...) get the piranha.
+
+> s
+[ Eighth Floor: S-W Ballroom                            Score: 10  Moves: 79 ]
+You could pack 100-- no wait... 200 people on this dance floor-- all dancing, and not hear one person complain of elbow bumping. That's how big this dance hall layout is.
+
+There's an open doorway just off to the south.
+
+> s
+[ Eighth Floor: Reception Room                          Score: 10  Moves: 80 ]
+This looks like another waiting room outside somebody's office. If it is, the office should be through that east doorway, over there.
+
+   A snarling doberman stands between me and the door.
+
+> throw piranha at doberman
+
+[ Eighth Floor: Reception Room                          Score: 10  Moves: 81 ]
+I remember an article in The National Geographic saying:
+
+  "The late Dr. Alexander Motham discovered an interesting characteristic of
+   the South American piranha when his partner, Prof. Richard Wallerton dis-
+   covered the fish in his sleeping bag. Wallerton reached in, grabbed the
+   piranha, and threw it; discovering two additional facts. (1), he had just
+   thrown the piranha at Motham and, (2), piranhas hate being thrown about."
+
+This fish was no exception to the latter and, spinning about in mid-air, went directly for the throat of the huge dog. Even half asleep, the piranha went at it tooth and ... tooth. The doberman had no chance to escape being eaten alive, and could only yip once as he died in a flurry of flashing scales. The piranha, on the other hand, belched four times, crawled into a corner and fell asleep.
+
+> e
+[ Eighth Floor: South Office                            Score: 10  Moves: 82 ]
+The layout of this office is exactly the same as the one upstairs. These two people might just be related. They really seem to enjoy the great outdoors.
+
+This person also went off and left that south window open. Boy, it's cold out there tonight.
+
+   There's another executive desk along the west wall.
+
+> tie rope to desk
+[ Eighth Floor: South Office                            Score: 10  Moves: 83 ]
+I tie one end of the rope around the leg of the desk. That should secure it. Let's face it, if I paid $4,000 for a desk I'd want it to stay put.
+
+Uncoiling the rope and checking it for breaks and tears, I drop the other end out the open window.
+
+Boy, it's cold out there tonight.
+
+> climb rope
+
+This takes me back to my high school days; physical education, early morning class. We would warm-up by climbing ropes in the gym. Coach made it mandatory by sticking our gym shorts to the top of the rope. By the time I graduated I could climb up, get dressed and be back down in a little under twenty seconds.
+
+Of course, back then I only had a few feet to drop, not eight stories.
+
+There's just enough rope that I can make it down one story to what looks like an open window on the next floor.
+
+Boy, it's cold out here tonight.
+          --- HIT ANY KEY ---
+
+[ Seventh Floor: South Hall                             Score: 30  Moves: 84 ]
+MADE IT!  I'm on the seventh floor-- and without one single piece of inventory from upstairs ... again!
+
+Well, no time to go back up and get supplies. I better find out where I am.
+
+What a change in the atmosphere. Upstairs it was personable; the air was clean and fresh. Down here it's technological. The smell of machine oil and cleaning solvents hang in the air like the stench of a landfill on a hot afternoon.
+
+There's a hallway ahead of me to the north and an open doorway to the east.
+
+> n
+[ Seventh Floor: West Hall                              Score: 30  Moves: 85 ]
+The hallway turns a corner here and continues on to the east. There's an open doorway to the north and to the west.
+
+Although there's light coming from the room off to the west, it doesn't look too inviting.
+
+> n
+[ Seventh Floor: North Office                           Score: 30  Moves: 86 ]
+This looks like a workshop. There are a number of machines here, each capable of performing a specialized operation on different types of material. These controls appear to be marked off in metric units.
+
+   There's a key machine over against that east wall.
+      There's a copper sheet here. (in the machine)
+      There's a black button. (in the machine)
+      There's a clear plastic key form. (in the machine)
+
+> push button
+
+[ Seventh Floor: North Office                           Score: 30  Moves: 87 ]
+The button starts a heavy-duty motor connected to a screw drive that runs the length of the machine. The drive pulls the form along under the reading guide. That guide is connected to the blade by a metal arm.
+
+The blade cuts a duplicate of the key form into the copper sheet. As the guide reaches the end of the form, the machine flips both form and sheet over. The machine then reverses the drive and cuts the other side of the key.
+
+When the operation's finished, the button pops back out into its OFF position.
+
+> get key
+[ Seventh Floor: North Office                           Score: 30  Moves: 88 ]
+Get the KEY?  Ok, I reach over and pick up the KEY.
+
+> s
+[ Seventh Floor: West Hall                              Score: 30  Moves: 89 ]
+The hallway turns a corner here and continues on to the east. There's an open doorway to the north and to the west.
+
+Although there's light coming from the room off to the west, it doesn't look too inviting.
+
+> w
+[ Seventh Floor: Tool Locker                            Score: 30  Moves: 90 ]
+This is a large tool locker. A fellow could get lost in here.
+
+> s
+[ Seventh Floor: Tool Locker                            Score: 30  Moves: 91 ]
+This is a large tool locker. A fellow could get lost in here.
+   There's a large bottle sitting on the floor.
+
+> get bottle
+[ Seventh Floor: Tool Locker                            Score: 30  Moves: 92 ]
+Get the BOTTLE?  Ok, I reach over and pick up the BOTTLE.
+
+> n
+[ Seventh Floor: Tool Locker                            Score: 30  Moves: 93 ]
+This is a large tool locker. A fellow could get lost in here.
+
+> nw
+[ Seventh Floor: Tool Locker                            Score: 30  Moves: 94 ]
+This is a large tool locker. A fellow could get lost in here.
+   There's a wooden step laying on the floor.
+
+> get step
+[ Seventh Floor: Tool Locker                            Score: 30  Moves: 95 ]
+Get the STEP?  Ok, I reach over and pick up the STEP.
+
+> se
+[ Seventh Floor: Tool Locker                            Score: 30  Moves: 96 ]
+This is a large tool locker. A fellow could get lost in here.
+
+> e
+[ Seventh Floor: West Hall                              Score: 30  Moves: 97 ]
+The hallway turns a corner here and continues on to the east. There's an open doorway to the north and to the west.
+
+Although there's light coming from the room off to the west, it doesn't look too inviting.
+
+> e
+[ Seventh Floor: Hall                                   Score: 30  Moves: 98 ]
+End of the line. This is the east end of the hallway.
+
+   There's a wooden door here, set into the east wall.
+
+> unlock door with key
+[ Seventh Floor: Hall                                   Score: 30  Moves: 99 ]
+I didn't get a chance to polish the key, so it takes a couple tries to slip it into the lock. After unlocking it, the solid oak door opens on well-balanced hinges. It opens all the way to the east wall, where a latch contacts a hook near the top of the door.
+
+Through the door, to the east, is another section of hallway.
+
+> e
+[ Seventh Floor: East Hall                             Score: 30  Moves: 100 ]
+This hallway runs a short distance off to the north.
+
+> n
+[ Seventh Floor: North Hall                            Score: 30  Moves: 101 ]
+This is the north end of the hallway.
+
+I hear a whistling sound and feel a breeze blowing from the west.
+
+> w
+[ Seventh Floor: Stairwell                             Score: 30  Moves: 102 ]
+I'm at the top of a flight of wooden stairs that head down and to the south.
+
+There was a light fixture hanging overhead, but it was either burnt out or hit
+by something. The only light here is what's filtering up from down below.
+   There's an empty riser here, just ahead.
+
+> spread bottle on step
+[ Seventh Floor: Stairwell                             Score: 30  Moves: 103 ]
+This adhesive runs like molasses in January, but after a while the applicator top spreads the glue over the surface of the step in one thin coat.
+
+> put step in riser
+
+Taking each step one at a time (not knowing how many other steps might be rotten), I make my way down toward the empty riser. Kneeling down on the stair above the opening, I reach down to set the step in place.
+
+A blast of air shoots up from down below the stairwell, blowing dust into my face. Blinking my eyes, I wait for the blast to subside before I set the step into place again. The bond takes hold almost at once, putting a seal between the stairwell and that black hole down below. With the stairway repaired I continue on down.
+
+Halfway down, the stairs turn to the left. From the landing, I can see down to
+the next floor.
+          --- HIT ANY KEY ---
+
+[ Sixth Floor: Hall                                    Score: 60  Moves: 104 ]
+Stepping onto the next floor, I look around. The coast is clear-- and so is my inventory!  RATS!  I forgot to hang on to what I had upstairs. This is getting to be a habit.
+
+Ok-ok, enough about that. Where am I now?
+
+Ever walk past a freshly mowed lawn?  Or past a flower stand that just opened? That's the same feeling I get standing here.
+
+This hall runs from east to west with an open doorway just off to the south.
+
+> look
+[ Sixth Floor: Hall                                    Score: 60  Moves: 105 ]
+Ever walk past a freshly mowed lawn?  Or past a flower stand that just opened? That's the same feeling I get standing here.
+
+This hall runs from east to west with an open doorway just off to the south.
+
+> s
+[ Sixth Floor: Security                                Score: 60  Moves: 106 ]
+Except for one metal shelf built into the west wall, this room's empty.
+   There's a metal door here.
+   There's a chrome revolver on the shelf.
+
+> get revolver
+[ Sixth Floor: Security                                Score: 60  Moves: 107 ]
+Get the REVOLVER?  Ok, I reach over and pick up the REVOLVER.
+
+> n
+[ Sixth Floor: Hall                                    Score: 60  Moves: 108 ]
+Ever walk past a freshly mowed lawn?  Or past a flower stand that just opened? That's the same feeling I get standing here.
+
+This hall runs from east to west with an open doorway just off to the south.
+
+> w
+[ Sixth Floor: West Hall                               Score: 60  Moves: 109 ]
+End of the line. This is the west end of the hall.
+
+There are open doorways to the north and to the west, and hallway to the east.
+
+> w
+[ Sixth floor: Atrium                                  Score: 60  Moves: 110 ]
+The west half of the room is planting area, with several rows of plants seeded in a moist soil. The plants range from four to twenty feet in height, growing small four-fingered, finely toothed leaves, and greenish-yellow flowers. ┌───────────────────────────────────────────────────────────────┐ │ Cannabis sativa (Annual) ∙ Family: Mulberry ∙ Origin: Siberia │ (plant label) └───────────────────────────────────────────────────────────────┘ Holy Mother of Maui!  This is the illegal connection I've been searching for. Zamboni's been cultivating profits from a successful gardening business; providing the world's street-nurseries with home-grown marijuana.
+
+> s
+[ Sixth floor: Atrium, South                           Score: 60  Moves: 111 ]
+This planting area uses a lot of water, but I can't see any overhead pipes or faucets. Where's it coming from?
+
+I see a wide ledge outside an open south window. Boy, it's cold out there tonight.
+
+> s
+[ Sixth floor: Ledge (west end)                        Score: 60  Moves: 112 ]
+I'm on a ledge that runs across the building. There's what looks like an open
+window just a few steps to the east. Boy, it's cold out here tonight.
+   You know, I'm surprised. This ledge is really quite sturdy.
+
+> e
+[ Sixth floor: Ledge (east end)                        Score: 60  Moves: 113 ]
+This ledge is wide enough that I can move around without any problems. I can step to the north and into the next room through this open window.
+
+Boy, it's cold out here tonight.
+
+> n
+[ Sixth Floor: Vault                                   Score: 60  Moves: 114 ]
+For cryin' out loud!  This is Zamboni's vault. I'm up to my ankles in Washingtons, Jacksons, Franklins, Clevelands and Madisons (what? ... no Jeffersons?).
+
+There's an open window off to the south. Boy, it's cold out there tonight.
+
+   There's a dollar bill laying off by itself on the table.
+   There's a metal door in the east wall.
+   Joseph's guard, the huge, silent one, is in the room.
+
+> get bill
+
+[ Sixth Floor: Vault                                   Score: 60  Moves: 115 ]
+As I reach for the bill, Bonzo starts to reach for me. But before he can grab my wrist, a burst of light flashes off the barrel of the .357 Magnum.
+
+Like Superman opening a lead box only to discover a chuck of Kryptonite, Bonzo quickly pulls his hand back away from mine. One eyebrow is raised slightly as he watches me reach over and take the dollar bill from the table.
+
+Curling his upper lip and making a low grunting sound, Bonzo doesn't move as I slowly step back and away from the table.
+
+> e
+[ Sixth Floor: Security                                Score: 60  Moves: 116 ]
+Except for one metal shelf built into the west wall, this room's empty.
+   There's a metal door here.
+
+> n
+[ Sixth Floor: Hall                                    Score: 60  Moves: 117 ]
+Ever walk past a freshly mowed lawn?  Or past a flower stand that just opened? That's the same feeling I get standing here.
+
+This hall runs from east to west with an open doorway just off to the south.
+
+> w
+[ Sixth Floor: West Hall                               Score: 60  Moves: 118 ]
+End of the line. This is the west end of the hall.
+
+There are open doorways to the north and to the west, and hallway to the east.
+
+> n
+[ Sixth Floor: North Storage                           Score: 60  Moves: 119 ]
+There are several wooden cabinets in here, each with a stamped metal label. ┌─────────────┐┌─────────────┐┌─────────────┐┌─────────────┐┌─────────────┐
+│∙CNVAS FABRC∙││∙GRDEN TOOLS∙││∙SWING EQUIP∙││∙PTTNG MXTUR∙││∙SPRNK HEADS∙│
+└─────────────┘└─────────────┘└─────────────┘└─────────────┘└─────────────┘ We'll have to trust the labels. Everything in here's locked up tight.
+
+   There's a vending machine built into the north wall.
+      There's a bill slot. (in the machine)
+   There's a metal sign here.
+
+> put bill in slot
+[ Sixth Floor: North Storage                           Score: 60  Moves: 120 ]
+The bill trips a switch inside the machine. I feel it shake slightly as a door opens up inside. Seconds later a ball of cotton string pops out into my hand.
+
+> s
+[ Sixth Floor: West Hall                               Score: 60  Moves: 121 ]
+End of the line. This is the west end of the hall.
+
+There are open doorways to the north and to the west, and hallway to the east.
+
+> e
+[ Sixth Floor: Hall                                    Score: 60  Moves: 122 ]
+Ever walk past a freshly mowed lawn?  Or past a flower stand that just opened? That's the same feeling I get standing here.
+
+This hall runs from east to west with an open doorway just off to the south.
+
+> e
+[ Sixth Floor: East Hall                               Score: 60  Moves: 123 ]
+End of the road. This is the east end of the hall.
+
+There are open doorways on either side - north and south - and hallway off to the west.
+
+> s
+[ Sixth Floor: South Storage                           Score: 60  Moves: 124 ]
+This room has several shelves containing large storage cubicles. All empty.
+   There's a deflated canvas balloon here.
+
+> get balloon
+[ Sixth Floor: South Storage                           Score: 60  Moves: 125 ]
+Get the BALLOON?  Ok, I reach over and pick up the BALLOON.
+
+> n
+[ Sixth Floor: East Hall                               Score: 60  Moves: 126 ]
+End of the road. This is the east end of the hall.
+
+There are open doorways on either side - north and south - and hallway off to the west.
+
+> n
+[ Sixth Floor: North Office                            Score: 60  Moves: 127 ]
+The door reads: Product Research and Testing. These desk jockeys must compile and issue several dozen reports a week.
+
+There's a small open room to the north.
+
+> n
+[ Sixth Floor: Office Closet                           Score: 60  Moves: 128 ]
+Holy Fibber McGee!  What a mess. I don't gather this much garbage in a week. This slob isn't kidding when he tells you, "Just tosset in the closset."
+
+   In the midst of all this clutter, there's a pressurized metal tank.
+
+> inflate balloon
+[ Sixth Floor: Office Closet                           Score: 60  Moves: 129 ]
+Like a vendor at a carnival, I attach the stem of the balloon to the nozzle of the tank and open the valve. But unlike a carnival balloon, this one's going to take all the gas this tank contains. The balloon fills to its capacity seconds before the tank gives out.
+
+You know, this oversized beachball is putting a tremendous amount of strain on my fingers. It might just be a good idea to tie it off.
+
+> s
+[ Sixth Floor: North Office                            Score: 60  Moves: 130 ]
+The door reads: Product Research and Testing. These desk jockeys must compile and issue several dozen reports a week.
+
+There's a small open room to the north.
+
+> s
+[ Sixth Floor: East Hall                               Score: 60  Moves: 131 ]
+End of the road. This is the east end of the hall.
+
+There are open doorways on either side - north and south - and hallway off to the west.
+
+> w
+[ Sixth Floor: Hall                                    Score: 60  Moves: 132 ]
+Ever walk past a freshly mowed lawn?  Or past a flower stand that just opened? That's the same feeling I get standing here.
+
+This hall runs from east to west with an open doorway just off to the south.
+
+> w
+[ Sixth Floor: West Hall                               Score: 60  Moves: 133 ]
+End of the line. This is the west end of the hall.
+
+There are open doorways to the north and to the west, and hallway to the east.
+
+> w
+[ Sixth floor: Atrium                                  Score: 60  Moves: 134 ]
+The west half of the room is planting area, with several rows of plants seeded in a moist soil. The plants range from four to twenty feet in height, growing small four-fingered, finely toothed leaves, and greenish-yellow flowers. ┌───────────────────────────────────────────────────────────────┐ │ Cannabis sativa (Annual) ∙ Family: Mulberry ∙ Origin: Siberia │ (plant label) └───────────────────────────────────────────────────────────────┘ Holy Mother of Maui!  This is the illegal connection I've been searching for. Zamboni's been cultivating profits from a successful gardening business; providing the world's street-nurseries with home-grown marijuana.
+
+> s
+[ Sixth floor: Atrium, South                           Score: 60  Moves: 135 ]
+This planting area uses a lot of water, but I can't see any overhead pipes or faucets. Where's it coming from?
+
+I see a wide ledge outside an open south window. Boy, it's cold out there tonight.
+
+> s
+[ Sixth floor: Ledge (west end)                        Score: 60  Moves: 136 ]
+I'm on a ledge that runs across the building. There's what looks like an open
+window just a few steps to the east. Boy, it's cold out here tonight.
+   You know, I'm surprised. This ledge is really quite sturdy.
+
+> tie string to balloon
+[ Sixth floor: Ledge (west end)                        Score: 60  Moves: 137 ]
+I tie the string around the stem of the balloon to close it off, loop the stem back on itself and wrap the string tightly around the upper stem to secure it. That leaves me about a foot and a half of string to hold on to.
+
+> step on ledge
+
+Stepping off of the ledge, I'm lifted slightly by the balloon. I rise a couple of inches before my weight takes over and I begin to slowly float down toward the next floor. I can see an open window directly below me.
+
+Without trying to increase my decent, I begin to swing my legs back and forth.
+          --- HIT ANY KEY ---
+
+[ Fifth Floor: South Hall                             Score: 100  Moves: 138 ]
+MADE IT!  I timed my swing to send me feet-first through the open window. I had to turn loose of the balloon to break my fall, so I lost that-- along with anything else I had from upstairs ... AGAIN!
+
+Oh well, another floor ... another challenge. So, where am I now?
+
+This is a short hallway, heading north.
+
+Hang on a second... I can hear something on the other side of this west wall. Sounds like someone left the water running, upstairs as well as downstairs.
+
+> n
+[ Fifth Floor: West Hall                              Score: 100  Moves: 139 ]
+The hallway turns a corner here and continues to the east.
+   There a wooden door here, to the north.
+
+> e
+[ Fifth Floor: Hall                                   Score: 100  Moves: 140 ]
+This hall reminds me of the Burlington on Geary, between Powell and Stockton. It was a sleazy roach farm I stayed at when I first arrived in San Francisco.
+
+Sorry, I was distracted... There are rooms to the north and to the south.
+
+> n
+[ Fifth Floor: Luciana's                              Score: 100  Moves: 141 ]
+This is someone's bedroom. The floor's covered in a red, deep-pile carpet.
+   There's a large skein, or coil, of purple yarn on the floor.
+
+> get yarn
+[ Fifth Floor: Luciana's                              Score: 100  Moves: 142 ]
+Get the YARN?  Ok, I reach over and pick up the YARN.
+
+> s
+[ Fifth Floor: Hall                                   Score: 100  Moves: 143 ]
+This hall reminds me of the Burlington on Geary, between Powell and Stockton. It was a sleazy roach farm I stayed at when I first arrived in San Francisco.
+
+Sorry, I was distracted... There are rooms to the north and to the south.
+
+> s
+[ Fifth Floor: Mariana's                              Score: 100  Moves: 144 ]
+This is someone's bedroom. The floor's covered in a blue, deep-pile carpet.
+   There's a knitting machine over in the corner.
+      There's a black button here. (in the machine)
+
+> feed yarn to machine
+[ Fifth Floor: Mariana's                              Score: 100  Moves: 145 ]
+I wrap one end of the yarn around a small metal cone and lower it down into the top of the machine. I drop the rest of the yarn ball onto the floor.
+
+> push button
+
+[ Fifth Floor: Mariana's                              Score: 100  Moves: 146 ]
+The machine goes to work, pulling yarn in through the top and feeding it past several needles in the front. The needles work at an incredible rate.
+
+Inside, through a window, I see a computer disk. It's labeled: Digital MensWare Products; San Diego, California. Well, that's certainly more than encouraging.
+
+When the operation's finished, the button pops back out into its OFF position.
+
+> get bathrobe
+[ Fifth Floor: Mariana's                              Score: 100  Moves: 147 ]
+Get the BATHROBE?  Ok, I reach over and pick up the BATHROBE.
+
+[PUTTING THE ROBE ON]  It's a little snug around the waist, but it's not that uncomfortable. I can't see myself putting one of these on and taking it off again and again and again.
+
+> n
+[ Fifth Floor: Hall                                   Score: 100  Moves: 148 ]
+This hall reminds me of the Burlington on Geary, between Powell and Stockton. It was a sleazy roach farm I stayed at when I first arrived in San Francisco.
+
+Sorry, I was distracted... There are rooms to the north and to the south.
+
+> e
+[ Fifth Floor: Hall                                   Score: 100  Moves: 149 ]
+I'm a little more than halfway along the hall.
+
+> e
+[ Fifth Floor: East Hall                              Score: 100  Moves: 150 ]
+End of the trail. This is the east end of the hall.
+   For cryin' out loud!  There's a blazing fire ring to the north.
+
+> s
+[ Fifth Floor: Adriana's                              Score: 100  Moves: 151 ]
+This is someone's bedroom. The floor's covered in a green, deep-pile carpet.
+   There's a red button mounted on the north wall.
+
+> push button
+
+I'm hit with gallons of water; not in a fan or a spray, but a direct deluge of San Francisco tap water (at about 50° fahrenheit). That's just swell!
+
+[ENTERING EAST HALL]  The bad news: my trenchcoat  [REMOVING TRENCHCOAT]  and my outfit  [REMOVING OUTFIT]  are RUINED!  The good news: the water destroyed the fire ring. Now I can enter that north room off the east hall.
+
+[ENTERING ROOM]  Hmmm, this is someone's bedroom. The floor's covered with a white, deep-pile carpet.
+
+Four women, dressed in red, blue, green, and white robes, are sleeping on the carpet. The woman in the white robe wears a chain around her neck with a small gold key hanging from it.
+
+Discovering that I'm less than fully dressed for introductions, I leave the
+room the same way I came in, not making a sound. (phew!) That was close!
+          --- HIT ANY KEY ---
+
+[ Fifth Floor: East Hall                              Score: 100  Moves: 152 ]
+End of the trail. This is the east end of the hall.
+
+> n
+[ Fifth Floor: Tatiana's                              Score: 100  Moves: 153 ]
+This is someone's bedroom. The floor's covered in a white, deep-pile carpet.
+
+The four women are sitting up; yawning, stretching and rubbing their eyes.
+   Tatiana, smiling, is holding the gold key out to me in her fingers.
+
+> get key
+[ Fifth Floor: Tatiana's                              Score: 100  Moves: 154 ]
+Get the KEY?  Ok, I reach over and pick up the KEY.
+
+> s
+[ Fifth Floor: East Hall                              Score: 100  Moves: 155 ]
+End of the trail. This is the east end of the hall.
+
+> w
+[ Fifth Floor: Hall                                   Score: 100  Moves: 156 ]
+I'm a little more than halfway along the hall.
+
+> w
+[ Fifth Floor: Hall                                   Score: 100  Moves: 157 ]
+This hall reminds me of the Burlington on Geary, between Powell and Stockton. It was a sleazy roach farm I stayed at when I first arrived in San Francisco.
+
+Sorry, I was distracted... There are rooms to the north and to the south.
+
+> w
+[ Fifth Floor: West Hall                              Score: 100  Moves: 158 ]
+The hallway turns a corner here and continues to the east.
+   There a wooden door here, to the north.
+
+> unlock door with key
+
+[ Fifth Floor: West Hall                              Score: 100  Moves: 159 ]
+Before opening the door, I look up to see Tatiana and the other women standing in the hall. Tatiana smiles as she shakes her beautiful blonde hair. Looking directly at me, she whispers to me in a light European accent.
+
+ "I could tell you were in a hurry, darling. You needed the key, and my sis-
+  ters and I were just too tired to keep you from it. Do not worry, darling.
+  You are headed in the right direction. Go through that door and down the
+  hall. The stairs will take you down to the next floor."
+
+As the women turn and start back up the hall, Tatiana pauses to look back over her shoulder. Slowly, she takes one last, long look at me.
+
+ "May I tell you, my beautiful stranger, I love that outfit you are wearing."
+
+The four captivating women dissappear up the hall and into Tatiana's bedroom.
+
+There's a short hallway on the other side of the open door, to the north.
+
+> n
+[ Fifth Floor: Northeast Hall                         Score: 100  Moves: 160 ]
+This is the east end of a short hallway running east-to-west.
+
+> w
+[ Fifth Floor: Northwest Hall                         Score: 100  Moves: 161 ]
+This is the west end of a short hallway running west-to-east.
+
+I can see dancing lights coming from an area off to the south.
+
+> s
+[ Fifth Floor: Stairwell                              Score: 100  Moves: 162 ]
+I'm at the top of a flight of stairs that go down and turn to the south.
+
+There it is again. I distinctly hear water running. The sound's coming from an
+area behind the wall just in front of me, downstairs.
+   Speaking of which, these metal stairs are far more substantial than wood.
+
+> climb stairs
+
+As I make my way down from the floor above, the sound grows as I approach the corner landing. It follows the stairs down and around the corner. I start to put my hands in my pockets. That's when I discover that this bathrobe has no pockets -- I heard that!  SHUT-UP!  I made a mistake and forgot to bring something with me. Lighten up, for crying out loud.
+
+I can't go back upstairs, I wouldn't know what to say if I ran into Tatiana.
+I better head downstairs ... find out what I'm getting into.
+          --- HIT ANY KEY ---
+
+[ Fourth Floor: Pool Lobby                            Score: 150  Moves: 163 ]
+I see women like her every day. Why should ... she be ... any different?
+
+I'm in a white lobby where spots of light dance on the walls. The floor's made of blue and white tiles laid out in a checkerboard pattern. Every other tile has a rough strip running down the middle of it to keeps you from slipping.
+
+There are open doorways to the north and south and an open area to the east.
+
+> n
+[ Fourth Floor: Pool Office                           Score: 150  Moves: 164 ]
+This looks like it might be a swimming coach's office. The walls are filled with photos of swimmers receiving trophies, teams posing by the pool, autographed pictures of famous celebrities both in and out of the pool and newspaper clippings of world-class watersport events.
+
+A bookshelf along the north wall contains several current swimming magazines including Volley, the world's only "read-it-while-you-you-play-it" bi-weekly.
+
+   There's a digital vcr sitting on one of the shelves.
+
+> play vcr
+
+[ Fourth Floor: Pool Office                           Score: 150  Moves: 165 ]
+After the customary FBI warnings and a reminder that breathing is very important in these lessons, chapter one begins with Diving Fun-damentals.
+
+ "...there's no need to be afraid of the water. The water is there to support
+  you, not insult you. We're almost 98% water, so you shouldn't really have
+  any trouble introducing yourself. Now, take a deep breath, bend your knees,
+  and dive straight into that friend of yours."
+
+You know, as stupid as this guy looks (that suit he's almost wearing is about one size too small for him), he's right about diving. It's merely a matter of mental conditioning.
+
+Hang on a second. I want to see this next part. He's going to demonstrate the proper way to climb out of a pool without losing your swimsuit.
+
+> s
+[ Fourth Floor: Pool Lobby                            Score: 150  Moves: 166 ]
+I'm in a white lobby where spots of light dance on the walls. The floor's made of blue and white tiles laid out in a checkerboard pattern. Every other tile has a rough strip running down the middle of it to keeps you from slipping.
+
+There are open doorways to the north and south and an open area to the east.
+
+> s
+[ Fourth Floor: Pump House                            Score: 150  Moves: 167 ]
+This room is a jungle of different size pipes going off in different directions. All the pipes converge on a large pump in the center of the room.
+
+It doesn't take long to see where the sound of rushing water came from. There are twelve pipes coming out the back of the pump, heading straight up into a dark shaft. Six pipes are labeled FEED, the others are labeled RETURN. Those RETURN pipes have individual filters on them, installed ahead of the pump. After what I witnessed upstairs, I have a good idea what's in those filters.
+
+   There's a black button mounted on the east wall.
+
+> push button
+[ Fourth Floor: Pump House                            Score: 150  Moves: 168 ]
+The pump, which has been running like a Swiss clock, slows down as if working under an increased load. I hear relays click inside the pump, causing several of the pipes in the front to begin to shake. I step back as the motor returns to its former level of performance.
+
+> n
+[ Fourth Floor: Pool Lobby                            Score: 150  Moves: 169 ]
+I'm in a white lobby where spots of light dance on the walls. The floor's made of blue and white tiles laid out in a checkerboard pattern. Every other tile has a rough strip running down the middle of it to keeps you from slipping.
+
+There are open doorways to the north and south and an open area to the east.
+
+> e
+[ Fourth Floor: Pool, West                            Score: 150  Moves: 170 ]
+This room opens onto the largest, privately-owned, olympic-size pool I've ever
+seen. The pool runs from the north side of the building to the south and pro-
+vides eight regulation swimming lanes.
+                                                                ┌───────┐
+The only depth marker along the edge of the pool is right here: │ 10 Ft │
+    (it's part of the floor, made out of small black tiles)     └───────┘
+
+   The pool's filled with water. Cool, wet water.
+
+> dive into pool
+[ Fourth Floor: Pool, East                            Score: 150  Moves: 171 ]
+[DIVING INTO POOL]  Hey, you know, once you're in, it's not really that bad. In fact, it's kind of refreshing. Hey look at me, everybody. I'm swimming!
+
+[CLIMBING OUT ON THE OTHER SIDE]
+
+The ceramic tiles that graced the lobby over there on the west side have been replaced by a beige short-pile carpet with a little more relaxed pattern.
+
+There's an open doorway to the north and a hallway that runs to the east.
+
+> e
+[ Fourth Floor: Cafe Lobby                            Score: 150  Moves: 172 ]
+This is the lobby of a little coffee and salad bar, designed to look like a Paris street cafe (through that door off to the south).
+
+My guess is Zamboni asks his guests to stop diving into the pool for a moment and dive into a Chef's Salad with a glass of wine. The idea is helped along by turning off the underwater pool music and providing entertainment from a threepiece jazz band. A few of the hotels I've been in could use an idea like this.
+
+I can see a wide ledge outside an open window to the east. Boy, it's cold out there tonight.
+
+   There's a black umbrella here.
+
+> get umbrella
+[ Fourth Floor: Cafe Lobby                            Score: 150  Moves: 173 ]
+Get the UMBRELLA?  Ok, I reach over and pick up the UMBRELLA.
+
+> e
+[ Fourth Floor: Ledge                                 Score: 150  Moves: 174 ]
+This ledge runs across the east side of the buidling. Boy, it's cold out here tonight.
+
+   Care to dance?  I could dance on this without any worry.
+
+> step off ledge
+
+Watching that video tape on diving was worth it. I learned how to turn around and stand with my toes at the very edge of the board-- ah, I mean the ledge.
+
+Stepping off and making a short upward motion with the handle, I drop several inches before the umbrella opens and begins to slow my descent. Facing toward the building, I'm able to guide myself by slightly twisting the handle.
+
+Guaging my speed (which is increasing), I let go at just the right moment...
+          --- HIT ANY KEY ---
+
+[ Third Floor: East Hall                              Score: 210  Moves: 175 ]
+...to REACH OUT and GRAB HOLD of the windowsill on the next floor.
+
+Pausing to catch my breath, I pull myself up and in through the open window. My arms ache as I stand up and brush off the dirt I picked up from outside.
+
+Don't look at me like that. It took every ounce of faith I had to trust that umbrella and every ounce of courage I had to step off the ledge. You know I didn't bring anything with me from upstairs. I ... had my hands full. Yeah!
+
+Now that we have that issue out of the way, where am I?
+
+I'm at the east end of a very long hallway running east to west. The floor is covered in that grey, kind of short-pile carpeting you find in banks, schools and larger hospitals.
+
+There are doorways to the north and south.
+
+> w
+[ Third Floor: Hall                                   Score: 210  Moves: 176 ]
+The atmosphere's becoming a little stronger; moving a little further along the scale from "mildly tolerable" to "downright offensive".
+
+It's antiseptic, as in laboratory antiseptic.
+
+> w
+[ Third Floor: Hall                                   Score: 210  Moves: 177 ]
+Remember your college days?  Remember the science department?  Students would direct someone there by just telling them, "Follow your nose."  That distinct labortory smell was everywhere.
+
+I'm half expecting some geek in a plastic suit to come running up behind me, disinfecting the carpet where I've been walking.
+
+> w
+[ Third Floor: Hall                                   Score: 210  Moves: 178 ]
+Found it!  The source of the smell. It's a conflicting kind of stink.
+
+On the north side of the hall is an open doorway. That sharp scientific smell is pouring out of there like a breeding farm stable on a hot afternoon.
+
+From the south side of the hall comes the faint aroma of that cheap lemonade drink you buy in those big drums and water down beyond all taste.
+
+   There's a wooden door on the south side of the hall.
+
+> n
+[ Third Floor: Main Laboratory                        Score: 210  Moves: 179 ]
+Seeing these centrifuges, decantation flasks, microscopes, distillation units, bell jars and balances-- I feel like I've stepped into an antique car owner's garage.
+
+Whoever's in charge of this place takes pride in their equipment.
+
+> e
+[ Third Floor: Main Lab, East                         Score: 210  Moves: 180 ]
+Storage shelves hold thousands of test tubes, beakers, and flasks, locked away behind doors of thick glass and solid wood.
+
+   There's a strange yellow liquid over here, in a flask.
+
+> get liquid
+[ Third Floor: Main Lab, East                         Score: 210  Moves: 181 ]
+Get the LIQUID?  Ok, I reach over and pick up the LIQUID.
+
+> drink liquid
+
+[ Third Floor: Main Lab, East                         Score: 210  Moves: 182 ]
+Seconds after drinking the liquid, a warm sensation develops in the pit of my stomach. Warmth radiates down through my legs and up my back, where it spills over my shoulders and down into my chest. Warmth becomes heat in my feet and hands, making me shift my weight and shake my fingers. I feel a sense of wellbeing and an increase in my strength and stamina. And no bitter aftertaste, either. Taking a step, I look down to see that I've left a large print in the floor of the lab. Looking around, I see I've left several prints. Leaning on the table leaves a deep depression in the surface where my elbow was.
+
+So, that stuff increases your strength. I wonder if Sutter St. Deli can order me a case of it?
+
+> w
+[ Third Floor: Main Laboratory                        Score: 210  Moves: 183 ]
+Seeing these centrifuges, decantation flasks, microscopes, distillation units, bell jars and balances-- I feel like I've stepped into an antique car owner's garage.
+
+Whoever's in charge of this place takes pride in their equipment.
+
+> s
+[ Third Floor: Hall                                   Score: 210  Moves: 184 ]
+Found it!  The source of the smell. It's a conflicting kind of stink.
+
+On the north side of the hall is an open doorway. That sharp scientific smell is pouring out of there like a breeding farm stable on a hot afternoon.
+
+From the south side of the hall comes the faint aroma of that cheap lemonade drink you buy in those big drums and water down beyond all taste.
+
+   There's a wooden door on the south side of the hall.
+
+> open door
+[ Third Floor: Hall                                   Score: 210  Moves: 185 ]
+I reach out and take hold of the doorknob. Now at first, I intend to rotate the knob and open the door. But the knob refuses to turn and I WIND UP RIPPING THE
+SOLID OAK DOOR CLEAN OFF ITS HINGES!!  MY POWER-CHARGED MIND TELLS ME TO THROW
+THE DOOR DOWN THE HALL AND SCREAM AT THE TOP OF MY LUNGS... but I decide to just set what's left of the door over against the wall, nice and quiet-like.
+
+> s
+[ Third Floor: Zami's Day Care                        Score: 210  Moves: 186 ]
+(hawouf!) The smell of modeling clay, scented coloring markers and those premoistened mop-up towelettes is enough to put anyone out.
+
+Everything in here is scaled down for children between the age of two and that age when they're placed on the endangered species list by the sweet little old ladies who manage these places.
+
+> e
+[ Third Floor: Zami's Day Care                        Score: 210  Moves: 187 ]
+That's odd. The warm feeling is fading. I don't feel as powerful.
+
+I'm not surprised. Two beers do exactly the same thing to me.
+
+> e
+[ Third Floor: Day Care East                          Score: 210  Moves: 188 ]
+This section is designed for hearty childhood playtime. There's a swing set, a jungle gym, a fully lighted aerobic dance floor, a weight room and a juice bar with twin hot tubs and a Finnish sauna. What, no singles chocolate bar?
+
+(Hah!) I'm sorry!  Hey, it just came out that way. I really ... sorry.
+
+   There's a metal slide over by one of the hot tubs.
+
+> slide down slide
+
+As I clear the top of the ladder and start my way down, I break the beam of a
+security sensor built into the slide. That triggers a trap door in the floor
+directly under the end of the slide. The metal is bonded with some non-stick
+coating, so I can't stop myself. My speed increases as I head for the opening.
+I sail off the end of the slide, drop a couple of inches through the hole...
+          --- HIT ANY KEY ---
+
+[ Second Floor: South Hall                            Score: 280  Moves: 189 ]
+...and straight down to the next floor.
+
+It was only eight or ten feet, but the darkness made it seem like more. It was truly a life-threatening experience. That's the best excuse I can come up with for not bringing anything with me.
+
+Picking myself up off the floor, I look around to get my bearings.
+
+This hallway looks like it belongs in one of those fancy cocktail lounges. You know what I'm talking about; that little hall just off the main seating area, with the pay phones, the cigarette machine, and the restrooms.
+
+This hallway goes off to the north.
+
+> n
+[ Second Floor: Lounge Lobby                          Score: 280  Moves: 190 ]
+I may have spoken too soon. This is the lobby of a fancy cocktail lounge (it's through that open doorway, to the west).
+
+The topic on any given evening must be art appreciation, since the walls are filled with various works. There are paintings of every description here, all safely tucked away in illuminated wall recesses.
+
+To the east, on the other side of a full-length plate glass window, I can see what looks like a flight of stairs.
+
+> w
+[ Second Floor: Art Lounge                            Score: 280  Moves: 191 ]
+This room's fitted out like so many other lounges, with about 15 to 20 tables sprinkled around a sizable dance floor. The walls are full-length plate glass windows. Patrons can enjoy an ever-changing panorama of city lights dancing against the buildings in the financial district.
+
+Boy, it looks cold out there tonight.
+   Someone left a drinking glass on one of the tables.
+
+> get glass
+[ Second Floor: Art Lounge                            Score: 280  Moves: 192 ]
+Get the GLASS?  Ok, I reach over and pick up the GLASS.
+
+> s
+[ Second Floor: Bandstand                             Score: 280  Moves: 193 ]
+An allergy to tropical plants would be a disadvantage to the musician who had
+to sit in on a session. All these plants give new meaning to the phrase, "Hey,
+it's a jungle out there."
+   Some jazz musician left his flute here.
+   There's a compressed tree near the back of the bandstand.
+   There's an air register directly overhead, in the ceiling.
+
+> get flute
+[ Second Floor: Bandstand                             Score: 280  Moves: 194 ]
+Get the FLUTE?  Ok, I reach over and pick up the FLUTE.
+
+> put glass in tree
+[ Second Floor: Bandstand                             Score: 280  Moves: 195 ]
+I turn the glass over and wait for what seems like a lifetime while one drop forms along the bottom and sides, then I set it down on the disk...
+
+...the drop runs down the inside of the glass to the lip, where it comes in contacts the tree ... and we have LIFT-OFF!  EVERYBODY STAND BACK!
+
+> climb tree
+
+The natives of Ohmigoli Island run up and down these things like they were step
+ladders. It's takes a while, but soon I get the hang of it. I can reach the air
+register in the ceiling. Just one more push and-- there, I got it off.
+          --- HIT ANY KEY ---
+
+[ Second Floor: Air Duct, West                        Score: 280  Moves: 196 ]
+This is the west end of an aluminum air duct. It's built in three sections that continue along to the east.
+
+> e
+[ Second Floor: Air Duct                              Score: 280  Moves: 197 ]
+This is the middle section of the air duct. There's a section to the west and a matching section to the east.
+
+> e
+[ Second Floor: Air Duct, East                        Score: 280  Moves: 198 ]
+This is the east end of the air duct.
+   There's an air register on the floor of the air duct.
+   From up here I can see a thick rope coiled on the floor below.
+
+> play flute
+[ Second Floor: Air Duct, East                        Score: 280  Moves: 199 ]
+The only tune I ever learned how to play was "The Whistler and His Dog"
+
+It doesn't make any difference. The rope's reacting to the flute and beginning to uncoil. In a scene out of a Hope/Crosby road picture, the rope plants one end on the floor and shoots straight up toward me. When it reaches its full height (length?) it stops, standing perfectly still as if in a trance.
+
+> climb rope
+[ Second Floor: East Hall                             Score: 280  Moves: 200 ]
+Easy, big fella. All I'm going to do is reach out, put my arms around you, and climb down to the floor.
+
+Will you listen to this?  I'm talking to a rope.  [CLIMBING DOWN THE ROPE]
+
+This is more of a landing than a hallway. To the west is that full-length win-
+dow I was looking through. That flight of stairs is just off to the east.
+   The rope's hanging, uncoiled, between the air duct and the floor.
+
+> e
+[ Second Floor: Stairwell                             Score: 280  Moves: 201 ]
+I'm at the top of a flight of stairs that head down to the east. Up here I can
+see where they make a sharp u-turn about halfway along, continuing on down.
+   Good, there's more of those substanstial metal stairs.
+
+> climb stairs
+
+[ First Floor: Gallery Core                           Score: 360  Moves: 202 ]
+As I make my way down, I begin to hear music. Circus music. It grows louder as I continue on down. Turning the corner, I begin to see colorful lights dancing along the floor. The music is drawing me. Forget about the fact that I didn't bring anything with me, just take a good look at what's down here...
+
+This is the central exhibit area of the east gallery.
+
+Displayed inside a glass case are three beautiful, life-size, carousel horses. One, carved entirely out of mahogany, stands in a classic equestrian pose while another, a little more high-spirited, wears a fine hand-stitched leather saddle valued at well over $25,000. A third, crafted in rare black Spanish porcelain, proudly displays his golden mane, set ablaze with a sparkle from over 200 tiny diamonds. Overhead lights shine down onto his solid gold hooves.
+
+> n
+[ First Floor: East Gallery                           Score: 360  Moves: 203 ]
+This is the northern portion of the east gallery.
+
+Several examples of circus advertising are displayed behind protective glass. There are posters ranging from slightly faded ones of General Tom Thumb to the more recent posters of well known circus performers. Standing alone in a place of honor along the north wall is a rare, autographed, poster of Emmett Kelly, the world-famous circus clown.
+
+   One of Emmett Kelly's clown costumes is displayed on a mannequin.
+
+> open costume
+[ First Floor: East Gallery                           Score: 360  Moves: 204 ]
+You have opened the costume.
+Inside, you see the following:
+   One of Emmett Kelly's old red vests is inside.
+
+> open vest
+[ First Floor: East Gallery                           Score: 360  Moves: 205 ]
+You have opened the vest.
+Inside, you see the following:
+   There's a silver key here.
+
+> get key
+[ First Floor: East Gallery                           Score: 360  Moves: 206 ]
+Get the KEY?  Ok, I reach over and pick up the KEY.
+
+> s
+[ First Floor: Gallery Core                           Score: 360  Moves: 207 ]
+This is the central exhibit area of the east gallery.
+
+Displayed inside a glass case are three beautiful, life-size, carousel horses. One, carved entirely out of mahogany, stands in a classic equestrian pose while another, a little more high-spirited, wears a fine hand-stitched leather saddle valued at well over $25,000. A third, crafted in rare black Spanish porcelain, proudly displays his golden mane, set ablaze with a sparkle from over 200 tiny diamonds. Overhead lights shine down onto his solid gold hooves.
+
+> w
+[ First Floor: Gallery Lobby                          Score: 360  Moves: 208 ]
+This is the gallery's main lobby and reception area.
+
+This is how Ricardo Zamboni disguised his million dollar business building. He made it appear to be a contemporary art gallery, with his personal art pieces on display. People can browse the collection to their heart's content. But if they ask too many questions, Zamboni has them taken upstairs.
+
+There's more gallery to the north and to the south.
+   There's a metal panel set into the floor.
+   Looking across the panel, I can see a metal hook.
+
+> s
+[ First Floor: West Gallery                           Score: 360  Moves: 209 ]
+This is the southern portion of the west gallery.
+
+An extensive collection of circus props from around the world are on display along the south wall. From Holland, there's the wirewalking equipment of Karl Lodeska; considered to be Europe's most popular high wire performer. And from Spain, there are the razor-sharp knives of Andrè, the man who can accurately throw twelve knives around a young lady tied to a spinning wheel while he is also tied to a similar wheel spinning in the opposite direction.
+
+   A coil of Karl's highwire rope is laying on the floor.
+
+> get rope
+[ First Floor: West Gallery                           Score: 360  Moves: 210 ]
+You pick up the highwire rope.
+
+> n
+[ First Floor: Gallery Lobby                          Score: 360  Moves: 211 ]
+This is the gallery's main lobby and reception area.
+
+This is how Ricardo Zamboni disguised his million dollar business building. He made it appear to be a contemporary art gallery, with his personal art pieces on display. People can browse the collection to their heart's content. But if they ask too many questions, Zamboni has them taken upstairs.
+
+There's more gallery to the north and to the south.
+   There's a metal panel set into the floor.
+   Looking across the panel, I can see a metal hook.
+
+> n
+[ First Floor: West Gallery                           Score: 360  Moves: 212 ]
+This is the northern portion of the west gallery.
+
+Circus stars from around the world are paid tribute in a video exhibit of their performances. A wall of video monitors highlight the efforts of Tony Giomaldi and his performing llamas, Jeanette Bishop and her death-defying "Walk On The Wild Side", and Col. Martin "Boomer" Anderson performing his human cannonball act before a Standing Room Only crowd in Orlando, Florida.
+
+   There's a digital vcr here.
+
+> play vcr
+
+[ First Floor: West Gallery                           Score: 360  Moves: 213 ]
+That's Miss Bishop, preparing for her performance. She's a beautiful lady, in her early thirties. An off-camera voice asks her how she prepares herself for a tightrope walk over an open pit filled with alligators, performance after performance. She laughs lightly as she turns to face the camera.
+
+  "...there's no need for extensive preparation before an act like this. I
+   simply condition myself to believe that I'm walking on a sidewalk. I'll
+   be quite frank with you, Bob, I'm more worried about walking down a real
+   sidewalk than when I have to go out there and walk the rope."
+
+There's a crash of cymbals as the band begins to play. Miss Bishop waves to the camera and runs out through the open curtain, into the spotlight.
+
+What a beautiful and talented young lady.
+
+> s
+[ First Floor: Gallery Lobby                          Score: 360  Moves: 214 ]
+This is the gallery's main lobby and reception area.
+
+This is how Ricardo Zamboni disguised his million dollar business building. He made it appear to be a contemporary art gallery, with his personal art pieces on display. People can browse the collection to their heart's content. But if they ask too many questions, Zamboni has them taken upstairs.
+
+There's more gallery to the north and to the south.
+   There's a metal panel set into the floor.
+   Looking across the panel, I can see a metal hook.
+
+> throw rope at hook
+[ First Floor: Gallery Lobby                          Score: 360  Moves: 215 ]
+In the circus, ropes like this are tossed around like rice at a wedding - with little regard about hitting a target. All I have to do here is latch the loop onto a hook on the other side of an electrical plate. Oh, why didn't I run off and join the circus when I was fifteen?
+
+I hold the rope rodeo style, take aim, start it swinging, give it a low toss-- AND IT CATCHES ON THE METAL HOOK!  Before it has a chance to slack up, I tie the other end to one of the support columns in the middle of the gallery.
+
+> step on rope
+[ First Floor: Main Entrance                          Score: 360  Moves: 216 ]
+Taking one step at a time, I start to walk across. As I approach midpoint, the rope sags dangerously close to the charged panel. Taking a breath, I retain my balance and continue on until I reach the other side.
+
+[STEPPING OFF THE ROPE]
+
+This is the front door; the entrance to Ricardo Zamboni's empire.
+
+   There's a large glass door here.
+   There's a rope here, stretched tight.
+
+> unlock door with key
+
+[ Jackson Street, 200 block.                          Score: 450  Moves: 216 ]
+I'm outside the entrance to Zamboni's Building. Ricardo did an outstanding job of making this building look like the others. It looks just like that savings and loan building over there. Wait, that's not the savings and loan, that's an insurance company. There's the savings and-- No wait, that's an embassy building. There's the insurance company, back over there. No wait, that's a restaurant. There's a-- HOLD IT!  I'M CONFUSED!  I'm confused ... as much as anyone. And if Ricardo became so absorbed in making his building look so much like the others, he would get confused - and put his address RIGHT OVER HIS FRONT DOOR! Ricardo, you confused fool, that's where you slipped up. "YO, TAXI!" (whistle)
+
+Let's see, first over to the office to change into fresh clothes, then over to District Attorney Henson's office. Have I got a folder full of news for her.
+"WHAT ARE YOU STARING AT, PAL?  AIN'T YOU EVER SEEN A PURPLE BATHROBE BEFORE?"
+
+***** You have won! *****
+
+Your score is 450 (out of 450 possible). You have visited 87 locations (out of 113 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

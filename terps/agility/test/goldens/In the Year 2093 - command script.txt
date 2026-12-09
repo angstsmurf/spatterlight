@@ -1,0 +1,28 @@
+
+get crowbar
+get flashlight
+turn on flashlight
+w
+kill wolf with crowbar
+# the kill drops the crowbar; it is the only light in the corridor
+get crowbar
+w
+n
+n
+e
+get module
+w
+x desk
+open drawer
+get key
+s
+s
+s
+s
+push square
+s
+s
+turn key
+w
+insert module
+e

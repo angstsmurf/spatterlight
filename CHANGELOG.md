@@ -98,6 +98,9 @@
 - Spectrum tapes whose loader points CHARS at a font of its own (POKE 23606/23607) use that font, and symbols the font redraws as accented letters or quotation marks print as them: *24 Horas*'s á é ó ç, *99Y*'s Å Ä Ö Ü, *La Princesa*'s á é ó ú, and the opening quotes of *Fortress of Keler* and *Helm*.
 
 ### AGiliTy
+- Games made with the Atari ST version of AGT can be played, such as *The Artisan's Tomb*. They used to fail with "Invalid game file format".
+- *The Tomb of the Ancient Pharaohs* shows its room descriptions as text instead of garbage.
+- Examining a container that is not open no longer lists what is inside it, as the original interpreter didn't. This used to give away items before the game revealed them.
 - The 1997 release of *CosmoServe* types its title into the title box letter by letter, as its own interpreter did, when the Delays setting is on. Any key skips the typing. With the setting off the finished title is shown; the box used to be empty.
 - The 1997 release of *Shades of Gray* shows the credits of its own interpreter on the title screen: plain names, Liz Ellison in place of Belisana, and Hercules on a line of his own. In both releases the names start one line lower, as in the originals.
 

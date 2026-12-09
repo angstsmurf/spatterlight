@@ -17,6 +17,49 @@ there; NOWIN games have no reachable win.
 | Whatever We Decide to Call This Game (fixed) | WON | 50/50 | The shipped files with the eight CHOP BUSHES commands patched to open the Shrine (room 25), done by the harness on a copy; 202 moves. |
 | The Rift | NOWIN | 12/39 | Shareware trial: CMD 24 EndGame on entering room 21 (Hallway), which is the only way to the shuttle (WinGame CMD 49 unreachable) |
 | Dragons in Chocolate Land | PARTIAL | 275/319 | Every PlusScore event collected. No WinGame: the Council Room is unreachable and the only EndGame is refusing the Council; the other 50 are Eclipse presence points. |
+| Bajoran Mercenary Adventure | PARTIAL | 270/350 | Colossal Cave retitled by replacing "Treasure" with "'orbs'" in the source (the release's BAJORAN.CMD), which broke IsCarryingTreasure and SendTreasuresToRoom: the pirate never steals and the chest never appears. The treasure room is 3000, which does not exist, so treasures score only while in view; the release's own RUN.EXE (AGT 1.5) also gives 270 in the building and 60 outside (checked 2026-12-09 from a `#classicsave`). The closing needs more than 271. |
+
+## Internet Archive and other releases (2026-12-09)
+
+Releases added from outside `games/agt/` (see GAMES.md).  Those whose data
+matches a corpus game play that game's command script (the sixth `play`
+argument): the three 1988 AGT disk samples (Alice, Crusade, Cave), Cave and
+Humongous Cave from archive.org, Hurry! Hurry! Hurry!! 1993, Cliff Diver 1
+(1991 shareware) and The Pyramid of Muna 1.37.  The rest have their own
+scripts:
+
+| Game | Result | Notes |
+|---|---|---|
+| Adventureland (Master's Edition) | WON 100/108 | Compiled with MCOMPILE. The hot and cold firestone are two 8-point nouns and only one exists. |
+| Pirate Adventure (Master's Edition) | WON 100/100 | Compiled with MCOMPILE. The parrot's cut lines (`check the chest!"`) are MCOMPILE's: a quote in a `PrintMessage [label]` starts inline text. MRUN 1.56 prints the same. |
+| Adventure in Humongous Cave (1990 shareware) | WON 990/1000 | Classic runtime: no PRINT FORM (10). CMD 678 `feed bear` destroys the red apple even when stored, so `throw food`. |
+| Windows Humongous Cave | WON 990/1000 | Same game renumbered with joke rooms; no PRINT FORM. |
+| A Dudley Dilemma 2.0 | WON 200/200 | The 1.2 route with 2.0's changed puzzles. |
+| Bajoran Mercenary Adventure | PARTIAL 270/350 | See "Not won yet". |
+| In the Year 2093 (1988 AGT disk SAMPLE) | WON 15/15 | The wolf's death drops the crowbar, the light in room 4. |
+| Kithe #14 | WON 0/0 | No score; the win is room 99, reached through the issue's menu room. |
+| Mad Cow Man and Deep Fried Beef Fat Boy | WON 0/0 | No score. The compiler dropped the win rooms' descriptions, so only the win line prints. |
+| E-mailbox | WON 0/0 | The "read real mail" ending, the only good one of seven. |
+| Mission's End | WON 137/137 | |
+| Cruising the Strip | WON 50/50 | |
+| Void: Corporation | WON 7701/8001 | The large fan (300) has to stay in the Electronics Room, and the win room has no way back. |
+| The Detective (Kit W. Carson) | WON 796/816 | Compiled from source. The two muggers count only while alive and in view. |
+| The Curse of Manorland | WON 218/35 | The game's VIEW SOLUTION route; the header maximum is wrong (the death text says 200). |
+| The Stolen -- Landmark?! -- of Delos 1.2 | WON 0/0 | The 6-star ending (blue bowl with Duella present). |
+| The Artisan's Tomb (Atari ST) | WON 100/100 | Loaded since 2026-12-09 (`st_agt` in agtread.c): ST AGT 1.3 stores integers big-endian, booleans as 16-bit words and pads strings to even lengths; its .TTL is a compiler scratch file and is ignored. |
+| The Tomb of the Ancient Pharaohs 3.1 | WON 616/785 | Its text is encrypted but was read as plain until 2026-12-09, when `open_descr` began counting common words under both readings. Random gallinippers each cost 15 points. |
+| Atari ST releases from AtariMania (`st-*` rows) | as the DOS release | Crusade, Colossal Cave, A Fable, Odieus's Quest, Tark Simmons, Sir Ramic Hobbs, Love's Fiery Rapture, Susan, An Underground Adventure and A Dudley Dilemma play the DOS scripts. |
+| Around the World in Eighty Days (Atari ST) | WON 48/55 | v1.1, earlier than DOS and with no commands; the 7 points missed are in rooms that end the game. |
+| The Elf's Christmas Adventure (Atari ST) | WON 250/250 | Earlier than DOS 2.0: OPEN DOOR at the ice door, and the mirror brings you back. |
+| Christian Text Adventure (Atari ST) | WON 40/40 | |
+| Deena of Kolini (Atari ST) | WON 241/241 | Freedom asks for Q; the script quits there. |
+| Dragonslayer (Atari ST) | WON 247/258 | Torch (1) left behind for weight. The magical sword (10) is in a stone that is neither open nor closable; the original ST RUN.TTP (run in Hatari) also answers "There is no sword here." and doesn't list it under EXAMINE STONE; the scroll says the prize is for those who cheat. |
+| Droolig and the King's Gold (Atari ST) | WON 0/0 | No score. Its room synonym fields hold compiler leftovers (`HANGE_LOCATION`, `BOA\x10CHAN`), read as stored. |
+
+The original runtimes do not take bare `OUT`, `IN` or `GO OUT` (RUN.EXE 1.5
+has EXIT, LEAVE, ENTER and GO IN).  AGiliTy's built-in synonyms are kept as a
+convenience: a game's own synonyms win over them (Little Shop of Horrors
+Mansion's OUT is EXTINGUISH, Easter's a douse verb).
 
 ## Compiled from source (2026-12-08)
 

@@ -1,0 +1,1047 @@
+
+Loading game...
+
+                            THE PYRAMID OF MUNA
+                                    an
+                       Interactive Fiction Adventure
+                                 Based On
+                         Elements of the Cosmology
+                                    of
+                               The Builders
+                       Game and Text Copyright 1990
+                             Alfred W.King II
+                               version 1.37
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+                      NOTICE FOR VERSION 1.36
+
+Version 1.36 of "The Pyramid of Muna" was submitted to Softworks for consideration in its third annual contest for computer text adventures. It was not originally intended for public distribution, although it is a complete and playable adventure.  A finished version of the adventure is expected to be complete by the end of June, 1990.  It will be available for distribution to the public at this time.
+
+As version 1.36 was intended for the AGT contest judges, it does not have a set of instructions specific to it.  Anyone familiar with AGT should have no problem with it, though: the general AGT instructions are adequate for this adventure.  More specific instructions will be included in the long version.
+
+"The Pyramid Of Muna" was intended to be an entry level game: easily playable by anyone, even if they have never played another interactive adventure.  For that reason, it has many helpful "Help" messages and clues. Even inexperienced adventurers should have little difficulty completing this game if the HELP command is used.  The difficulty of play may be increased by refraining from using the HELP commands.
+
+Version 2 of "The Pyramid of Muna" has more rooms, characters, nouns and puzzles.  It is intended to be used in conjunction with printed maps and a clue or hint book.  It will not have as many on screen helps as version 1.36.  It is a fuller and more interesting adventure.  Please note that the data files for version 2 of Muna are so large that if 5.25" disks are used two drives will be necessary.  The data files and run file will not fit on one 5.25" disk.
+
+ COPYRIGHT:
+     The Pyramid of Muna is a copyrighted work, just like a book.  It is protected by United States copyright law and by applicable international treaty provisions.  The text and data files are copyright 1990 by Alfred W. King II.  The program, and source code files on disk(s) are copyright 1987 and 1988 by Mark J. Welch and David R. Malmberg.  Portions of the source code are copyright 1985 and 1986 by Mark J. Welch.
+
+ LICENSE TERMS (Shareware Rules)
+
+The Pyramid of Muna (Muna) is NOT public domain or free software, but is being distributed as "Shareware".  This means that if you are a user of Muna, you should pay for your copy and become a registered user. Only from the income from your registration fees can the author continue to provide product support, make enhancements to Muna, and stay in business.
+
+Non-registered users of this software are granted a limited license to make an evaluation copy for trial use on a private non-commercial basis, for the express purpose of determining whether Muna is suitable for their needs. At the end of this trial period, the user should either register his/her copy  of Muna or discontinue using it.
+
+Registered users of Muna may use Muna on any computer, provided that Muna is used on only one computer at a time, and that the copy is not routinely used on that computer by other people.  If other people use the copy of Muna routinely, they should become registered users themselves. Registered Muna users may make archival and working copies of the Muna program disk(s) to back up their software and protect their investment. They may also make evaluation copies of Muna for trial use by nonregistered users, subject to the terms outlined above.
+
+              PYRAMID OF MUNA REGISTRATION/ORDER FORM
+
+ Remit to:
+     King Enterprises
+     P. O. Box 2121
+     Oasis, Nevada 89835
+
+Due to a new bank policy (you'll probably see more of this as time goes on) we are not able to take telephone or mail order credit card orders, at this time.  We will take checks or postal money orders.
+
+____ Registration of The Pyramid of Muna (v. 1.36) @ $5.00 ea......$ ______
+     (This is if you have received the disk from another source.)
+     The registration fee for version 1.36 will be applied to the
+     expanded version 2.0, if the registrant purchases or registers
+     this version.  This translates to $5.00 off of the purchase
+     price or registration fee for the expanded version of Muna.
+     Registered users will be notified when version 2.0 is available.
+     As a registered user you will also know that you are supporting
+     a great alternative marketing method (the Shareware concept) and
+     are helping to keep a game author in business.
+
+____ Complete registered version of Muna 1.36 (includes disk)
+                                                  @ $10.00 ea.......$ _____
+
+  Orders are normally shipped by US mail at no additional charge.
+
+  For UPS shipment, please add $2.00..................@ $ 2.00 ea  $ ______
+
+  For shipments outside the United States, please add @ $ 8.00 ea  $ ______
+
+                                                  Subtotal           ______
+
+     (Nevada residents please add 5.75% sales tax)           Tax     ______
+
+                                                             Total $ ______
+
+    Name: ____________________________________________________________
+
+ Company: ____________________________________________________________
+
+ Address: ____________________________________________________________
+
+        : ____________________________________________________________
+
+   State: ___________________________ Zip:____________________________
+
+ Day Phone: _________________________ Eve: ___________________________
+
+                     King Enterprises
+                     P. O. Box 2121
+                     Oasis, Nevada 89835
+
+                     (702) 478-5112
+
+  After years of research you have pieced together an incredible story.
+You have been studying the Mayan Pyramids in the state of Yucatan in Mexico
+and have come across information that leads you to believe that there are
+other much older ruins in the area that may predate the Mayan civilization.
+Information you have gathered indicates that these older pyramids were
+centers of knowledge and great power.  You have in your possession an
+artifact that was found in one of the Mayan pyramids that is unlike anything
+else from the Mayan period.  It is a stone six pointed star with precious
+gems embedded in it.  Writings in the pyramid seem to indicate that this
+star may be a key to unlocking the secrets of the older ruins.
+     You have also recently made arrangements to meet a Chicelero from the
+area whom you have heard tells of a pyramid near the town of Muna that has
+not yet been excavated by archaeologists.  He says that there has been
+digging by treasure hunters, but that it doesn't look like anyone has
+succeeded in entering the pyramid.
+     Today is the day that you are supposed to meet the Chicelero in Muna.
+He has promised to take you to the ruin, for a price.  Are you ready?
+          --- HIT ANY KEY ---
+
+g
+
+[ Hotel Room                                             Score: 15  Moves: 0 ]
+  You look around the room and see the same things you have seen every time
+you have looked at it: a simple, inexpensive Mexican hotel room.  A few of
+your things are in the room with you.  You remember that when you leave you
+must ask the first person you see about the bus to Muna.
+     Your leather wallet is here.
+     Your trusty flashlight is here.
+     There is an obviously ancient stone star here.
+     There is an assortment of Mexican coins or change here.
+     The door to the room is in the south wall.
+     Your back pack is here.
+
+> get all
+[ Hotel Room                                             Score: 15  Moves: 1 ]
+You pick up the leather wallet.
+You pick up the trusty flashlight.
+You pick up the stone star.
+You pick up the mexican coins.
+You pick up the back pack.
+
+> south
+[ Lobby                                                  Score: 15  Moves: 2 ]
+    You are in the lobby of the hotel.  Its not a fancy hotel, but what the
+heck, this is an adventure.  You look around and the only person you see
+is the hotel desk clerk.
+     To the north you can see the hall leading to your room.  To the east is
+the door leading from the lobby to the street.
+     The hotel desk clerk here appears to be a friendly fellow.
+     There is a piece of yellow paper here.
+     It is a beautiful day outside today.
+
+> ask clerk about bus
+[ Bus Stop                                               Score: 15  Moves: 3 ]
+You asked the clerk how to catch the bus to Muna.  He was happy to tell you.  The bus stop is on the street right out the main door of the Hotel. You thank the clerk, exit the hotel lobby, and see the bus to Muna approaching.
+
+You are on the street in front of the Hotel when the bus to Muna pulls up and stops.  You are the only one there at the time.  The bus door opens and the driver beckons you to board the bus.  You have several choices at this point.  You may proceed with your plans to get to Muna and find the Chicelero who promised to guide you to the pyramid; you may go back in the hotel and think about it for awhile; or you may wander around town.
+
+> board bus
+[ Bus to Muna                                            Score: 15  Moves: 4 ]
+   Well, you have made it onto the bus.  You step up next to the driver and
+he looks at you expectantly.  Every one else on the bus is looking at you
+as well.
+     The bus driver at the wheel is a no-nonsense but friendly looking fellow.
+
+> give coins to driver
+[ Under Way to Muna                                      Score: 25  Moves: 5 ]
+The driver takes the coins and smiles.  You make your way down the aisle and take an empty seat.  The bus pulls away from the bus stop and heads out of town.  Once out of Merida the bus bumps along the narrow winding road passing through an occasional town or village where it stops and lets off a few passengers and takes on a few more.  You observe flat farmlands in open countryside.  Off in the distance the rich green rainforest beckons to you, its mysteries yet unsolved.  After about an hour or so the bus approaches the town of Muna.  Your excitement increases.  It pulls up to the town square and stops.  Out the window you see a few people standing near the door of the bus.
+
+> exit bus
+[ Muna Town Square                                       Score: 25  Moves: 6 ]
+You are in the town square of Muna.  The town extends out from the square in all directions.  The trail to the pyramid is to the east.
+
+     The old chicelero, Jose, is here.
+
+> east
+[ Rain Forest Trail                                      Score: 25  Moves: 7 ]
+   You are on a primitive trail in the rain forest.  To the west is the town
+of Muna.  To the east is the pyramid.  The trail is canopied with high
+branches and is about 10 miles long.  It is quite easy to follow on the Muna
+end, but it becomes nearly nonexistent on the end near the pyramid.  It
+doesn't seem like it would be a good idea to stray from the trail.  The tall
+trees make it difficult to determine the position of the sun to get your
+bearings.  The dense vegetation all looks about the same.
+     The old chicelero, Jose, is here.
+
+> east
+[ West Side of Pyramid                                   Score: 25  Moves: 8 ]
+Jose: "I have brought you to the pyramid as promised.  As you can see, there has been little activity here.  It is relatively undisturbed.  I would like to be paid now."  Two hundred dollars would be just fine.
+
+As you look east, you are facing the west side of what appears to be a large pyramid.  The trees and plants of the rain forest have covered it very well.  One has to look carefully to distinguish the stepped edges.  It looks very much on first glance like a steep hill.  Trees have grown up all around it and many seem to have taken root on the pyramid itself.  What once were smooth stone surfaces are all grown over with moss and lichen.
+
+   To the north and south you see nothing but rain forest.  Going northeast
+will take you to the north side of the pyramid.  Going southeast will take
+you to the south side of the pyramid.  The trail back to Muna is to the
+west.
+     With close inspection a rough place can be seen in the middle of the wall.
+     There is moss and lichen covering the wall of the pyramid.
+     The old chicelero, Jose, is here.
+
+> open wallet
+[ West Side of Pyramid                                   Score: 25  Moves: 9 ]
+You have opened the wallet.
+Inside, you see the following:
+   american currency
+
+> pay jose with bills
+[ West Side of Pyramid                                  Score: 25  Moves: 10 ]
+After you pay Jose, he thanks you.  You hear something that attracts your attention and turn to see what it is.  You see nothing and when you turn back to Jose he is gone.
+
+> remove moss
+[ West Side of Pyramid                                  Score: 25  Moves: 11 ]
+Once the moss and lichen has been removed from the wall, you see a beautiful carved image.  The image is so notable that you realize you should spend some time studying it after you complete your initial examination.
+
+> read bull
+[ West Side of Pyramid                                  Score: 35  Moves: 12 ]
+As you study the image of the bull, you begin to develop a feeling about it.  You sense the element of the earth as well as a feeling of patience. It's a bit difficult to discern, but the image seems to have a reddish tint to it.  Something tells you that this image will help you with what lies ahead.
+
+> northeast
+[ North Side of Pyramid                                 Score: 35  Moves: 13 ]
+   You are on the north side of the pyramid.  As you stand facing south you
+are looking at its north wall.  The trees and plants of the rain forest have
+covered it very well.  One has to look carefully to distinguish the stepped
+edges.  It looks very much on first glance like a steep hill.  Trees have
+grown up all around it and many seem to have taken root on the pyramid
+itself.  What once were smooth stone surfaces are all grown over with moss
+and lichen.
+    To the north, east, and west you see nothing but rain forest.  Going
+southwest will take you to the west side of the pyramid.  Going southeast
+will take you to the east side of the pyramid.
+     With close inspection a rough spot can be seen in the center of the wall.
+     There is moss and lichen covering the wall of the pyramid.
+
+> remove moss
+[ North Side of Pyramid                                 Score: 35  Moves: 14 ]
+Once the moss and lichen has been removed from the wall, you see a beautiful carved image.  The image is so notable that you realize you should spend some time studying it after you complete your initial examination.
+
+> read man
+[ North Side of Pyramid                                 Score: 45  Moves: 15 ]
+As you study the carved image of the face of a man you begin to develop a deep sense about it.  Its more of a feeling than a thought.  You become acutely aware of the air.  You notice a breeze and at the same time feel a great sense of Charity.  Although its difficult to discern, the image seems whiter than the surrounding stone.  You sense that what you see here will have a great significance as time goes on.
+
+> southeast
+[ East Side of Pyramid                                  Score: 45  Moves: 16 ]
+As you look to the west, you are facing the east side of what appears to be a large pyramid.  The trees and plants of the rain forest have covered it very well.  One has to look carefully to distinguish the stepped edges.  It looks very much on first glance like a steep hill.  Trees have grown up all around it and many seem to have taken root on the pyramid itself.  What once were smooth stone surfaces are all grown over with moss and lichen.
+
+   To the north, east, and south you see nothing but rain forest.  Going
+northwest will take you to the north side of the pyramid.  Going southwest
+will take you to the south side of the pyramid.
+     With close inspection an irregular spot can be seen on the wall.
+     There is moss and lichen covering the wall of the pyramid.
+     There are lines in the wall that might indicate a door here.
+     There is a star-shaped recess just to the right of the door.
+
+> remove moss
+[ East Side of Pyramid                                  Score: 45  Moves: 17 ]
+Once the moss and lichen has been removed from the wall, you see a beautiful carved image.  The image is so notable that you realize you should spend some time studying it after you complete your initial examination.
+
+> read eagle
+[ East Side of Pyramid                                  Score: 55  Moves: 18 ]
+As you study the chiseled image of the eagle, a sense of Courage comes to you.  A sense of water and its importance to all life on the planet comes to you as well.  You take note that the image seems to have a yellow cast. You sense that what you are seeing and feeling here will have a great significance as time goes on.
+
+> southwest
+[ South Side of Pyramid                                 Score: 55  Moves: 19 ]
+You are on the south side of the pyramid.  As you stand facing north, you see the south wall of the pyramid in front of you.  The trees and plants of the rain forest have covered it very well.  One has to look carefully to distinguish the stepped edges.  It looks very much at first glance like a steep hill.  Trees have grown up all around it and many seem to have taken root on the pyramid itself.  What once were smooth stone surfaces are all grown over with moss and lichen.
+
+   Looking south, east, and west all you see is rainforest.  Going northeast
+will take you to the east side of the pyramid.  Going northwest will take
+you to the west side of the pyramid
+     With close inspection an irregular place can be seen on the wall.
+     There is moss and lichen covering the wall of the pyramid.
+
+> remove moss
+[ South Side of Pyramid                                 Score: 55  Moves: 20 ]
+Once the moss and lichen has been removed from the wall, you see a beautiful carved image.  The image is so notable that you realize you should spend some time studying it after you complete your initial examination.
+
+> read lion
+[ South Side of Pyramid                                 Score: 65  Moves: 21 ]
+As you study the hewn image of the lion, you have a sense of fire and the electromagnetic forces.  It's as if you are experiencing the forces that are holding the atoms of your very body together.  At the same time you feel a great sense of Compassion.  Surprisingly, the image seems to have a bluish cast to it.  You sense that what you are seeing and feeling here will have a great significance as time goes on.
+
+> northeast
+[ East Side of Pyramid                                  Score: 65  Moves: 22 ]
+As you look to the west, you are facing the east side of what appears to be a large pyramid.  The trees and plants of the rain forest have covered it very well.  One has to look carefully to distinguish the stepped edges.  It looks very much on first glance like a steep hill.  Trees have grown up all around it and many seem to have taken root on the pyramid itself.  What once were smooth stone surfaces are all grown over with moss and lichen.
+
+   To the north, east, and south you see nothing but rain forest.  Going
+northwest will take you to the north side of the pyramid.  Going southwest
+will take you to the south side of the pyramid.
+     With close inspection an irregular spot can be seen on the wall.
+        The chiseled image of an eagle is now visible where the moss was. (in
+the spot)
+     There are lines in the wall that might indicate a door here.
+     There is a star-shaped recess just to the right of the door.
+
+> put star in recess
+[ East Side of Pyramid                                  Score: 65  Moves: 23 ]
+You press the stone star into the star-shaped recess.  At first nothing seems to happen.  You step back and watch amazed as the crack that outlined the door begins to change.  The door begins to open.  It is made of a single huge stone about twenty feet tall, eight feet wide, and four feet thick.  It must weigh tons.  It pivots on a horizontal axis running through it's center, halfway up its face.  The top of the monolith recedes into the wall of the pyramid and the bottom swings up and out.  This action is virtually silent considering the huge mass of stone that is moving.  The huge block comes to rest in a horizontal position leaving an opening eight feet square at ground level and another similar opening above the horizontal slab.  You peer inside but the light only penetrates the darkness for a short distance revealing only smooth stone walls about the same distance apart as the width of the doorway.  You suddenly remember the stone star in the recess.  You might need it later. You place the star in the recess.
+
+    To your west the door to the pyramid is standing open.
+    To the north, east, and south you see nothing but rain forest.  Going
+northwest will take you to the north side of the pyramid.  Going southwest
+will take you to the south side of the pyramid.
+     There is a star-shaped recess just to the right of the door.
+        There is an obviously ancient stone star here. (in the recess)
+
+> get star
+[ East Side of Pyramid                                  Score: 65  Moves: 24 ]
+You pick up the stone star.
+
+> west
+[ Entrance Chamber                                      Score: 75  Moves: 25 ]
+  You are in the entrance chamber of the pyramid.  The door to the outside
+is open at this time.  Looking to the east you can see the rain forest
+outside.  Looking to the west you can barely see the passage that goes on
+into the depths of the pyramid.  The walls of the chamber are twenty feet
+tall and made of stone.  There are no distinguishable markings on them.
+     There is a star-shaped recess just to the right of the door.
+
+> light flashlight
+[ Entrance Chamber                                      Score: 75  Moves: 26 ]
+The flashlight is now lit.
+
+> west
+[ Short East-West Passage                               Score: 75  Moves: 27 ]
+You are in a short passage that runs in an east-west direction. Both east and west exits open into chambers.
+
+> west
+[ Instruction Chamber                                   Score: 75  Moves: 28 ]
+    You are in a square chamber about twenty feet across.  The walls of the
+chamber are of stone and are featureless.  There are four exits from the
+room: north, south, east, and west.  They all seem to open into passages.
+     There is a large chair made of stone in the center of the chamber.
+     You feel a presence in the room and notice a figure looking at you.
+
+> sit in chair
+The robed figure speaks to you, or so it seems.  You are not sure that you actually hear any sound.
+
+You think to yourself: "Maybe this is what's known as `Audible Thought Transference'."
+
+"Welcome to the pyramid of the four primary forces of creation.  It has been many years since the door to the pyramid has been opened, although many have tried in vain.  The key and its use has been a well kept secret.  You have entered with a sense of adventure and curiosity.  This pyramid is very old: much older than the Mayan civilization.  It was built as a temple of instruction and initiation.  I trust that you are prepared to partake of the knowledge of the ancients in the time that you will spend in the pyramid. If you are not, you might as well leave now as your time here will have been wasted.  There are many treasures in the pyramid.  Do not try to remove them.  Others have tried: none have been successfull.  Are you prepared to continue your education?"
+
+  Answer yes or no.
+
+Yes or no?  y
+[ Instruction Chamber                                   Score: 85  Moves: 29 ]
+"That is good.  Your ultimate destination in the pyramid is the Chamber of Initiation located in the pyramid's upper regions.  If you are successful in properly preparing youself you will be granted initiation by the four primary forces of creation."
+
+"If you decide to proceed with your exploration of the pyramid you will encounter a number of tests which you must successfully pass before you will be granted the initiation.  You must also find and take with you the four crystal spheres representing the four primary forces.  These spheres are both ancient and special.  Treat them with respect."
+
+"There are four colors of crystal spheres.  Each represents one of the four primary forces of creation.  You must pay close attention to the relationships between colors, directions, symbols and vibrations.  The four images carved on the four exterior walls of the pyramid hold some of the knowledge that you will need to obtain these crystal spheres."
+
+"You should also be warned: not all of the creatures and spirits that you may encounter here want you to succeed.  Some may give you half truths out of their own ignorance or lack of respect for the truth.  Others may purposely attempt to lead you astray."
+
+"Go now, and make your way through the pyramid with care and respect. Again, pay close attention to the relationships that you will find in the images and objects that you will encounter."
+
+The pyramid guardian disappears leaving you alone in the chamber.  You become aware that once again you can only see what is in the beam of your flashlight.
+
+> north
+[ Passage Exiting South & West                          Score: 85  Moves: 30 ]
+You are in a relatively long passage.  It curves so you can't see both ends at the same time.  One exit is to the south.  The other exit is to the west.  Each end of the passage opens into a chamber.
+
+> west
+[ Chamber with the Large Gem                           Score: 100  Moves: 31 ]
+    You are in a square chamber about twenty feet across.  The walls of the
+chamber are of stone and are featureless.  There are three exits from the
+room: west, south, and east.  They all seem to open into passages.
+     There is a pedestal standing in the center of the chamber.
+     There is a very large green gem here. ( on the pedestal )
+
+> get emerald
+[ Chamber with the Large Gem                           Score: 100  Moves: 32 ]
+You pick up the large emerald.
+
+> put emerald on pedestal
+[ Chamber with the Large Gem                           Score: 110  Moves: 33 ]
+The large gem is now back on the pedestal where it belongs. You hear the words, "Thank you!" echo inside your head.  It seems you also experience a collective sigh of relief from what must be spirits or entities who you were unaware were present. You place the emerald on the pedestal.
+
+> south
+[ Short North-South Passage                             Score: 95  Moves: 34 ]
+  You are in a short passage that runs in a north-south direction.
+Running along each wall you see a narrow band of carvings.
+     There is a narrow band of carvings on both walls of the passage.
+
+> rub carvings
+[ Short North-South Passage                            Score: 105  Moves: 35 ]
+As you RUB the carvings on the wall you are compelled to draw closer to them.  You press your forehead against one of the pyramids.  Images begin to flood your consciousness.
+
+First, you see the circle with the dot in its center.  It then begins to change.  It transforms into a blazing sun.  You perceive that this sun symbolizes the creator and giver of life.  The words "Father-Creator" enter your consciousness, and you realize this is the symbolic meaning of the circle with the dot in its center.
+
+Next you see the square with the ancient four-armed power symbol in it. The meaning of the square floods your consciousness.  The four corners of the square become the "four corners of the earth."  The words "Mother-Earth" form in you mind.
+
+The four arms of the central power symbol become the four primary forces of the creation as they manifest on this earth.  The upper arm manifests as the air.  The left as the elements of the earth.  The bottom as the fires and electromagnetic forces.  The right arm manifests as the waters.
+
+You realize that together the circle and the square symbolize the dual aspects of God as the creator and the creation.  This symbol serves as a reminder of the Father-Creator and the Mother-Earth.
+
+As the involuntary images begin to fade away you think, "what about the pyramid."  A thought comes: "You are in it."
+
+You want to know more, but the feelings, thoughts, and images continue to fade .  The last thought you receive is that there is more to learn, but you must continue your exploration of the pyramid.
+
+> south
+[ Half Sphere Chamber                                  Score: 105  Moves: 36 ]
+You are in a chamber shaped like half a sphere.  The ceiling vaults high over your head.  There are four exits to the chamber: north, south, east, and west.  There is a circular hole in the ceiling of the room that apears to be the same diameter as the circular platform on the floor which is situated directly under it.  There is no visible means to reach this hole from which a soft glow emanates.
+
+     There is a circular platform in the center of the chamber.
+        There is a circular recess here. (in the platform)
+        There is a square recess here. (in the platform)
+
+> west
+[ Short East-West Passage                              Score: 105  Moves: 37 ]
+You are in a short passage that runs in an east-west direction. Both east and west exits open into chambers.
+
+     There is a narrow band of carvings on both walls of the passage.
+
+> west
+[ Chamber with the Stone Box                           Score: 115  Moves: 38 ]
+    You are in a square chamber about twenty feet across.  The walls of the
+chamber are of stone and are featureless.  There are three exits from the
+room: north, south, and east.  They all seem to open into passages.
+     There is a carved stone box in the center of the room.
+
+> open box
+[ Chamber with the Stone Box                           Score: 145  Moves: 39 ]
+You have opened the box.
+Inside, you see the following:
+     There is a stone circle here that is about 6 inches in diameter.
+     There is a stone square here that is about six inches on a side.
+     There is an ancient parchment here.
+
+> get circle
+[ Chamber with the Stone Box                           Score: 145  Moves: 40 ]
+You pick up the stone circle.
+
+> get square
+[ Chamber with the Stone Box                           Score: 145  Moves: 41 ]
+You pick up the stone square.
+
+> get parchment
+[ Chamber with the Stone Box                           Score: 145  Moves: 42 ]
+You pick up the ancient parchment.
+
+> east
+[ Short East-West Passage                              Score: 145  Moves: 43 ]
+All of a sudden you remember that you left the lid of the stone box open. You wonder why you thought of this now.  "Is it significant?" you think to yourself.
+
+You are in a short passage that runs in an east-west direction. Both east and west exits open into chambers.
+
+     There is a narrow band of carvings on both walls of the passage.
+
+> east
+[ Half Sphere Chamber                                  Score: 145  Moves: 44 ]
+You are in a chamber shaped like half a sphere.  The ceiling vaults high over your head.  There are four exits to the chamber: north, south, east, and west.  There is a circular hole in the ceiling of the room that apears to be the same diameter as the circular platform on the floor which is situated directly under it.  There is no visible means to reach this hole from which a soft glow emanates.
+
+     There is a circular platform in the center of the chamber.
+        There is a circular recess here. (in the platform)
+        There is a square recess here. (in the platform)
+
+> stand on platform
+[ Half Sphere Chamber                                  Score: 145  Moves: 45 ]
+  You STAND up on the raised circular platform.
+
+> put square in square recess
+[ Lower Level Central Chamber                          Score: 155  Moves: 46 ]
+You PUT the stone square into the square recess in the surface of the circular platform on which you are standing.  After a brief moment the platform begins to slowly sink.  You watch as it continues to go down: you are soon in a vertical tube surrounded by a smooth circular stone wall. The beam of your flashlight traces your downward progress on the wall and you estimate that you have passed through 30 feet of solid rock when you see space appear at the bottom of the tube.  Soon you see that you are on the top of a column of rock way above the floor.  You think to yourself, "This thing should have a handrail around it.  If I fell off, it's an awful long way down to the stone floor at this point.  Whoever built this thing could really get into some trouble with OSHA."  The column keeps descending until it again looks like a raised platform about four inches off the floor. You place the square in the recess.
+
+  You are in the middle of an eight walled chamber with a high vaulted
+ceiling.  The walls are of stone: the workmanship, like that in the rest of
+the pyramid, is exceptional.  There are four stone doors that appear to
+exit the room: one to the north, one to the south, one to the east and one
+to the west.  The doors are all closed at this time.  There is a circular
+hole in the ceiling of the room that apears to be the same diameter as the
+circular platform situated directly below it on the floor of the chamber.
+     There is a circular platform in the center of the chamber.
+        There is a circular recess here. (in the platform)
+        There is a square recess here. (in the platform)
+           There is a stone square here that is about six inches on a side. (in
+the recess)
+
+> get square
+[ Lower Level Central Chamber                          Score: 155  Moves: 47 ]
+You pick up the stone square.
+
+> north
+[ Standing by the North Door                           Score: 155  Moves: 48 ]
+  You are in an eight walled chamber with a high vaulted ceiling.  The
+walls of the chamber are stone.  You are standing by a closed door to the
+north of you.  To the south is a raised platform in the middle of the
+chamber.  There are three other doors to the chamber which are all closed
+at this time.
+     There is a door made of polished white marble in the wall.
+
+> ra
+[ Standing by the North Door                           Score: 155  Moves: 49 ]
+After a moment, the door begins to rotate.  It is pivoted in the center; it is a revolving door.  A few seconds later it stops moving, completing a ninety degree rotation.  You are now looking at the edge of the door.  The marble block is twenty one inches thick leaving a passage on each side of about 30 inches.  Light pours forth from the door openings and you realize that once you pass through the door you can turn off your flashlight.  This is somewhat of a relief as you aren't sure how much longer the batteries will last.
+
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by an open door which is to the north of you.  To the south is a raised platform in the middle of the chamber.  There are three other doors in the chamber which are all closed at this time.
+
+> north
+[ Entrance Chamber: Domain of Ra                       Score: 165  Moves: 50 ]
+  The stone chamber that you are in is much like the other chambers that you
+have seen, except that it is well lighted and having your flashlight on is
+unnecessary.  It is square; about fifteen feet from side to side and the
+ceiling is about ten feet from the floor.  There is a white marble door to
+the south which is open.  There is also an open doorway to the north.
+     There is a door made of polished white marble in the wall.
+
+> extinguish flashlight
+[ Entrance Chamber: Domain of Ra                       Score: 165  Moves: 51 ]
+The flashlight is no longer lit.
+
+> north
+[ Domain of Ra                                         Score: 165  Moves: 52 ]
+As you step through the door you stare in amazment.  Its difficult to believe what you are seeing and experiencing.  Its incomprehensible that you are, or think you are, underground in a stone pyramid.
+
+All around you, you see sky; you feel the gentle movement of air.  To the south is a stone wall with an open doorway in it with light coming through. To the east and west you see only sky: blue sky and clouds.  Directly to the north you see a man sitting in what appears to be a throne.  You can't distinguish between the ground and the air: it all appears to be air.  It looks like you are walking on air, yet it has the feel of solid ground.  It is all a bit confusing and disorienting.
+
+> north
+[ Presence of Aquarius                                 Score: 165  Moves: 53 ]
+  The wall with the open door to the south seems quite distant now.  To the
+east and west all you see is sky, and for that matter above and below you.
+Your attention is drawn directly ahead of you to the north.
+     There is a large man sitting in a huge chair north of you.
+
+> talk to man
+  "Greetings from the domain of Ra.
+  We have been watching your progress.  It is good that you are here.  I have something to give you, but first an introduction. I am not Ra, but its representitive.  Ra is the name given by some to one of the four primary forces of the creation.  Ra is the element of air.  It is represented in the direction north.  It is likewise associated with the air signs of the zodiac: Gemeni, Libra, and Aquarius.  I am Aquarius. Before I can give you the item you seek, you must first answer a question. On the outside of the pyramid there are four carved images.  On the north side the image contains my likeness.  When it is studied, the observer is given to feel one of the twelve great virtues: the one which I am associated with."
+ WHAT IS THE VIRTUE THAT I AM ASSOCIATED WITH?
+
+charity
+[ Presence of Aquarius                                 Score: 195  Moves: 54 ]
+  "Your answer is correct."
+  The man, Aquarius, pauses for a moment and then reaches out his hand toward you.  In it is a white crystal sphere about three inches in diameter. "Take this.  You will need it in order to recieve the final gift that this pyramid has to offer.  Treat it with all the respect that is due the great force Ra."
+
+> get white sphere
+[ Presence of Aquarius                                 Score: 195  Moves: 55 ]
+You take the white crystal sphere from the outstreached hand of Aquarius, and he says to you: "You may go on now and continue your quest."
+
+> south
+[ Domain of Ra                                         Score: 195  Moves: 56 ]
+All around you, you see sky; you feel the gentle movement of air.  To the south is a stone wall with an open doorway in it with light coming through. To the east and west you see only sky: blue sky and clouds.  Directly to the north you see a man sitting in what appears to be a throne.  You can't distinguish between the ground and the air: it all appears to be air.  It looks like you are walking on air, yet it has the feel of solid ground.  It is all a bit confusing and disorienting.
+
+> south
+[ Entrance Chamber: Domain of Ra                       Score: 195  Moves: 57 ]
+  The stone chamber that you are in is much like the other chambers that you
+have seen, except that it is well lighted and having your flashlight on is
+unnecessary.  It is square; about fifteen feet from side to side and the
+ceiling is about ten feet from the floor.  There is a white marble door to
+the south, which is closed.  There is also an open doorway to the north.
+     There is a door made of polished white marble in the wall.
+
+> push door
+[ Entrance Chamber: Domain of Ra                       Score: 195  Moves: 58 ]
+You give the door a gentle push on its right edge.  To your surprise, the marble block responds and rotates to the open position.  The block of marble must weigh ten tons, yet it rotates with the push of a finger.
+
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about ten feet from the floor.  There is a white marble door to the south which is open.  There is also an open doorway to the north.
+
+> light flashlight
+[ Entrance Chamber: Domain of Ra                       Score: 195  Moves: 59 ]
+The flashlight is now lit.
+
+> south
+[ Standing by the North Door                           Score: 195  Moves: 60 ]
+  You are in an eight walled chamber with a high vaulted ceiling.  The
+walls of the chamber are stone.  You are standing by an open door which is
+to the north of you.  To the south is a raised platform in the middle of
+the chamber.  There are three other doors in the chamber which are all
+closed at this time.
+     There is a door made of polished white marble in the wall.
+
+> southwest
+[ Standing by the West Door                            Score: 195  Moves: 61 ]
+  You are in an eight walled chamber with a high vaulted ceiling.  The
+walls of the chamber are stone.  You are standing by a closed door to the
+west of you.  To the east is a raised platform in the middle of the chamber.
+There are three other doors to the chamber which are all closed at this
+time.
+     There is a door made of polished red jasper in the wall.
+
+> mu
+[ Standing by the West Door                            Score: 195  Moves: 62 ]
+After a moment, the door begins to rotate.  It is pivoted in the center; it is a revolving door.  A few seconds later it stops moving, completing a ninety degree rotation.  You are now looking at the edge of the door.  The highly polished red jasper block is twenty one inches thick leaving a passage on each side of about 30 inches.  Light pours forth from the door openings and you realize that once you pass through the door you can turn off your flashlight, which should really save on the batteries.
+
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by a an open door to the west of you.  To the east is a raised platform in the middle of the chamber. There are three other doors to the chamber which are all closed at this time.
+
+> west
+[ Entrance Chamber: Domain of Mu                       Score: 205  Moves: 63 ]
+  The stone chamber that you are in is much like the other chambers that you
+have seen, except that it is well lighted and having your flashlight on is
+unnecessary.  It is square; about fifteen feet from side to side and the
+ceiling is about 10 feet from the floor.  There is a door made of red jasper
+which is open to the east.  There is also an open doorway to the west.
+     There is a door made of polished red jasper in the wall.
+
+> west
+[ Domain of Mu                                         Score: 205  Moves: 64 ]
+You are now on the top of a low hill.  The sun is shining brightly and the gentle breeze is warm.  You see that you are in a long valley between two mountain ranges running in an east-west direction.  The valley has a river winding through the middle of it.  The mountainsides are covered with forests of trees.  The valley bottom is relatively open: it is vegetated by a mixture of grassy meadows and thickets of willows.  Behind you to the east is a stone wall with an open doorway in it.  There is a grassy meadow to the west at the foot of the low hill upon which you find yourself.
+
+> west
+[ Grassy Meadow                                        Score: 205  Moves: 65 ]
+You stroll down the gentle slope of the low hill toward the grassy meadow. It is a beautiful day here, wherever here is.  As you approach the meadow you notice a dark form which looks like a large animal that you weren't aware of when looking down from the hilltop before.
+
+  You are in the middle of a grassy meadow.  There is a low hill with a
+stone wall on top of it to the east.  To the northwest is a river that cuts
+through the meadow.  To the south is a steep forested hillside.  Otherwise,
+the meadow is bounded by thick willows.
+     There is a small hole in the hillside at the south edge of the meadow.
+     Running down the center of the valley is a swift river.
+     You are sharing the meadow with a rather imposing bull
+
+> talk to bull
+You greet the Bull with your customary, "Hi". The Bull looks up and appears to size you up for a tense moment or two. He then returns your salutation:  "Greetings.  Welcome to the Domain of Mu. We have been watching your progress with interest." "I am Taurus.  I represent the fixed astrological sign that is associated with the elements of the earth.  The other signs that also represent the earth are Virgo and Capricorn." "The ancient Lemurians assigned the name of Mu to the elements of the earth.  It is the Domain of Mu or the Earth elements that you are now in." "The color associated with the elements of the earth is red.  This is the color of the Crystal Sphere which you seek in this domain.  Before I will tell you where this Crystal Sphere is located you must first answer a question." "There are four passages that approach the Half Sphere Chamber on the ground level of the Pyramid from the four primary directions.  On the walls of these passages are bands of carvings.  One of the symbols in these bands of carvings is a circle with a dot in the center of it.  I am looking for a dual name for that which this symbol represents."
+ WHAT DOES THE CIRCLE WITH THE DOT IN THE CENTER REPRESENT?
+
+father-creator
+[ Grassy Meadow                                        Score: 205  Moves: 66 ]
+"Your answer is correct.  The Red Crystal Sphere is located in a cave directly south of this meadow.  The entrance to the cave is a small hole in the hillside.  You may now proceed and take this sphere.  May the rest of your experience in the Pyramid of the Four Forces go well."
+
+Taurus turns from you and walks toward the river.  He strides right into the water and walks on across to the other side, where he returns to grazing.
+
+> south
+[ Open Chamber of Cave                                 Score: 225  Moves: 67 ]
+You crouch down and crawl through the small opening, pushing your pack in front of you.  About ten feet in you realize it is getting much darker and not getting any larger.  Suddenly it opens up.  You emerge from the hole and shine the beam of the flashlight around you.
+
+You are in an open chamber in a limestone cave.  There are stalactites,
+stalagmites, and various other cave formations all around the walls of the
+chamber.  You hear the sound of dripping water and see several pools around
+the perimeter of the room with water dripping into them from the formations
+above.  In the center of the room are a stalactite growing down from the
+ceiling and a flat-topped stalagmite directly below it.  You only see one
+exit from the room: a small hole in the north wall with light from the
+outside coming in through it.
+     There is a red crystal sphere here.
+     In the center of the open cave chamber is a flat-topped stalagmite.
+
+> get red sphere
+[ Open Chamber of Cave                                 Score: 225  Moves: 68 ]
+You pick up the red sphere.
+
+> north
+[ Grassy Meadow                                        Score: 225  Moves: 69 ]
+As you enter the meadow you look across the river and see the bull contentedly grazing.  He looks up at you and returns to eating.
+
+  You are in the middle of a grassy meadow.  There is a low hill with a
+stone wall on top of it to the east.  To the northwest is a river that cuts
+through the meadow.  To the south is a steep forested hillside.  Otherwise,
+the meadow is bounded by thick willows.
+     There is a small hole in the hillside at the south edge of the meadow.
+     Running down the center of the valley is a swift river.
+
+> east
+[ Domain of Mu                                         Score: 225  Moves: 70 ]
+You are now on the top of a low hill.  The sun is shining brightly and the gentle breeze is warm.  You see that you are in a long valley between two mountain ranges running in an east-west direction.  The valley has a river winding through the middle of it.  The mountainsides are covered with forests of trees.  The valley bottom is relatively open: it is vegetated by a mixture of grassy meadows and thickets of willows.  Behind you to the east is a stone wall with an open doorway in it.  There is a grassy meadow to the west at the foot of the low hill upon which you find yourself.
+
+> east
+[ Entrance Chamber: Domain of Mu                       Score: 225  Moves: 71 ]
+  The stone chamber that you are in is much like the other chambers that you
+have seen, except that it is well lighted and having your flashlight on is
+unnecessary.  It is square; about fifteen feet from side to side and the
+ceiling is about ten feet from the floor.  There is a red jasper door to
+the east, which is closed.  There is also an open doorway to the west.
+     There is a door made of polished red jasper in the wall.
+
+> push door
+[ Entrance Chamber: Domain of Mu                       Score: 225  Moves: 72 ]
+You give the door a gentle push on its right edge.  To your surprise, the jasper block responds and rotates to the open position.  The block of jasper must weigh ten tons, yet it rotates with the push of a finger.
+
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about 10 feet from the floor.  There is a door made of red jasper which is open to the east.  There is also an open doorway to the west.
+
+> east
+[ Standing by the West Door                            Score: 225  Moves: 73 ]
+  You are in an eight walled chamber with a high vaulted ceiling.  The
+walls of the chamber are stone.  You are standing by a an open door to the
+west of you.  To the east is a raised platform in the middle of the chamber.
+There are three other doors to the chamber which are all closed at this
+time.
+     There is a door made of polished red jasper in the wall.
+
+> southeast
+[ Standing by the South Door                           Score: 225  Moves: 74 ]
+  You are in an eight walled chamber with a high vaulted ceiling.  The
+walls of the chamber are stone.  You are standing by a closed door to the
+south of you.  To the north is a raised platform in the middle of the
+chamber.  there are three other doors to the chamber which are all closed
+at this time.
+     There is a door made of polished blue chrysocolla in the wall.
+
+> ta
+[ Standing by the South Door                           Score: 225  Moves: 75 ]
+After a moment, the door begins to rotate.  It is pivoted in the center; it is a revolving door.  A few seconds later it stops moving, completing a ninety degree rotation.  You are now looking at the edge of the door.  The highly polished blue chrysocolla block is twenty one inches thick leaving a passage on each side of about 30 inches.  Light pours forth from the door openings and you realize that once you pass through the door you can turn off your flashlight.  That should help the batteries last longer.
+
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by an open door to the south of you.  To the north is a raised platform in the middle of the chamber.  there are three other doors to the chamber which are all closed at this time.
+
+> south
+[ Entrance Chamber: Domain of Ta                       Score: 235  Moves: 76 ]
+  The stone chamber that you are in is much like the other chambers that you
+have seen, except that it is well lighted and having your flashlight on is
+unnecessary.  It is square; about fifteen feet from side to side and the
+ceiling is about 10 feet from the floor.  There is a door made of blue
+chrysocolla to the north , which is open.  There is also an open doorway to
+the south.
+     There is a door made of polished blue chrysocolla in the wall.
+
+> south
+[ Intersection: Light Ribbons                          Score: 235  Moves: 77 ]
+You rush through the doorway anxious to see what lies beyond.  After a few steps your senses rebel and you freeze, not at all sure of where you are.  You were walking on what appears to be a very thin ribbon of light. All about you is darkness: yet you seem to be able to see quite clearly. Tentatively, you take another step, and then another.  The light ribbon seems to be supporting you quite well.
+
+You look ahead to the south in the direction of the light ribbon to see where you are heading.  You make out what looks like another light ribbon intersecting the one you are on.  Everything here seems to be hanging in empty space.
+
+You walk along the ribbon to the SOUTH.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
+
+  It appears that all around you is empty space.  There is no sky or ground,
+only a darkness.  All objects that you see are illuminated from all sides,
+as if the light source is coming from all directions.  There are no shadows.
+You are standing on what appears to be the intersection of two ribbons of
+light.  A ribbon of light extends to the north to an open doorway in a stone
+wall that seems to hang in space.  To the east a ribbon of light leads to a
+golden disk that seems to hang in space.  It appears as if there is a figure
+of some sort on the disk, but it is too far away to be sure.  To the south
+the ribbon of light leads to the intersection of three light columns that
+seem to streach out to infinity.  Another ribbon of light leads to the west
+but appears to fade away.
+     There are light ribbons here
+
+> east
+[ Golden Disk                                          Score: 235  Moves: 78 ]
+You walk along the ribbon to the EAST.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
+
+  You are standing on a golden disk suspended in space with nothing around
+it.  A ribbon of light leads off to the west.
+     The golden disk upon which you are standing is highly polished.
+     There is a regal lion here on the golden disk with you.
+
+> talk to lion
+You address the regal lion.  He looks you over and speaks: "Greetings and a welcome from the Domain of Ta.  You seem to be progressing well in your quest.  You have made it this far anyway."
+
+"I am Leo, the Lion.  I am the fixed fire sign of the Zodiac.  I have been chosen as the representative of the element of fire.  The Domain of Ta is the domain of the primary force or elements of fire."
+
+"The elements of fire include not only the heat and flames that you are accustomed to think of as fire, but also the forces that hold together the physical universe that you perceive yourself to be a part of.  The forces that the physicists of your world call the weak and strong nuclear forces as well as the force of gravity are among these."
+
+"I perceive that you are interested in obtaining the crystaline blue sphere.  It is suspended at the intersection of the three light columns southwest of here.  In your present state of evolution you are unable to release the sphere from the energy of these columns of light.  If you correctly answer my question I will change the resonance of the atoms of your body so that they are compatable with the energy of the light columns. You will then be able to take the sphere."
+
+"On the outside of the pyramid are four carvings.  The one on the south side of the pyramid has a likeness of me carved in it.  If you studied the carving you will have experienced another form of the element of fire than I have mentioned here.  It is another type of force."
+ WHAT IS THE FORCE YOU FEEL WHEN YOU STUDY THE HEWN LION?
+
+electromagnetic
+[ Golden Disk                                          Score: 235  Moves: 79 ]
+The lion looks at you as if he were surprised that you could give him the correct answer and says: "Very good."
+
+He looks you right in the eyes.  Your gaze is locked to his: you cannot look anywhere but in his eyes.  You feel strange as if some transformation is occuring in your body.  After a few moments, you find that you can blink and the strange sensation ceases.  The lion speaks again: "You may now take the blue sphere from the light columns.  Remember, treat it with respect. It is very powerfull.  Do not misuse it.  Go now."
+
+  Suddenly the lion is gone.  You are alone on the golden disk.
+
+> west
+[ Intersection: Light Ribbons                          Score: 235  Moves: 80 ]
+You walk along the ribbon to the WEST.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
+
+  It appears that all around you is empty space.  There is no sky or ground,
+only a darkness.  All objects that you see are illuminated from all sides,
+as if the light source is coming from all directions.  There are no shadows.
+You are standing on what appears to be the intersection of two ribbons of
+light.  A ribbon of light extends to the north to an open doorway in a stone
+wall that seems to hang in space.  To the east a ribbon of light leads to a
+golden disk that seems to hang in space.  It appears as if there is a figure
+of some sort on the disk, but it is too far away to be sure.  To the south
+the ribbon of light leads to the intersection of three light columns that
+seem to streach out to infinity.  Another ribbon of light leads to the west
+but appears to fade away.
+     There are light ribbons here
+
+> south
+[ Columns of Light                                     Score: 255  Moves: 81 ]
+You walk along the ribbon to the SOUTH.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
+
+  You are standing at the south end of the light ribbon that extends north
+through the intersection of light ribbons on to the open doorway in the
+stone wall.  Before you at this end of the ribbon is the junction of three
+columns of light.
+     Three columns of light intersect here.
+        There is a blue crystal sphere here. (in the columns)
+
+> get blue sphere
+[ Columns of Light                                     Score: 255  Moves: 82 ]
+You very carefully move your hand up to the columns of light.  Cautiously, you probe one of the columns and find that your hand moves right into it as if it were not even there.  You feel no unusual sensation as your hand moves through it to the intersection of the columns where the blue crystal sphere seems to hang suspended.  You grasp the sphere and remove it from the cloumns.  To your relief, you detect no ill effects from reaching into the light columns. You pick up the blue sphere.
+
+> north
+[ Intersection: Light Ribbons                          Score: 255  Moves: 83 ]
+You walk along the ribbon to the NORTH.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
+
+  It appears that all around you is empty space.  There is no sky or ground,
+only a darkness.  All objects that you see are illuminated from all sides,
+as if the light source is coming from all directions.  There are no shadows.
+You are standing on what appears to be the intersection of two ribbons of
+light.  A ribbon of light extends to the north to an open doorway in a stone
+wall that seems to hang in space.  To the east a ribbon of light leads to a
+golden disk that seems to hang in space.  It appears as if there is a figure
+of some sort on the disk, but it is too far away to be sure.  To the south
+the ribbon of light leads to the intersection of three light columns that
+seem to streach out to infinity.  Another ribbon of light leads to the west
+but appears to fade away.
+     There are light ribbons here
+
+> north
+[ Entrance Chamber: Domain of Ta                       Score: 255  Moves: 84 ]
+You walk along the ribbon to the NORTH.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
+
+  The stone chamber that you are in is much like the other chambers that you
+have seen, except that it is well lighted and having your flashlight on is
+unnecessary.  It is square; about fifteen feet from side to side and the
+ceiling is about ten feet from the floor.  There is a blue chrysocolla door
+to the north, which is closed.  There is also an open doorway to the south.
+     There is a door made of polished blue chrysocolla in the wall.
+
+> push door
+[ Entrance Chamber: Domain of Ta                       Score: 255  Moves: 85 ]
+You give the door a gentle push on its right edge.  To your surprise, the blue stone block responds and rotates to the open position.  The block of chrysocolla must weigh ten tons, yet it rotates with the push of a finger.
+
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about 10 feet from the floor.  There is a door made of blue chrysocolla to the north , which is open.  There is also an open doorway to the south.
+
+> north
+[ Standing by the South Door                           Score: 255  Moves: 86 ]
+  You are in an eight walled chamber with a high vaulted ceiling.  The
+walls of the chamber are stone.  You are standing by an open door to the
+south of you.  To the north is a raised platform in the middle of the
+chamber.  there are three other doors to the chamber which are all closed
+at this time.
+     There is a door made of polished blue chrysocolla in the wall.
+
+> northeast
+[ Standing by the East Door                            Score: 255  Moves: 87 ]
+  You are in an eight walled chamber with a high vaulted ceiling.  The
+walls of the chamber are stone.  You are standing by a closed door to the
+east of you.  To the west is a raised platform in the middle of the chamber.
+There are three other doors to the chamber which are all closed at this
+time.
+     There is a door made of polished yellow jasper in the wall.
+
+> la
+[ Standing by the East Door                            Score: 255  Moves: 88 ]
+After a moment, the door begins to rotate.  It is pivoted in the center; it is a revolving door.  A few seconds later it stops moving, completing a ninety degree rotation.  You are now looking at the edge of the door.  The highly polished yellow jasper block is twenty one inches thick leaving a passage on each side of about 30 inches.  Light pours forth from the door openings and you realize that once you pass through the door you can turn off your flashlight.  That should help the batteries last longer.
+
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by an open door to the east of you.  To the west is a raised platform in the middle of the chamber. There are three other doors to the chamber which are all closed at this time.
+
+> east
+[ Entrance Chamber: Domain of La                       Score: 265  Moves: 89 ]
+  The stone chamber that you are in is much like the other chambers that you
+have seen, except that it is well lighted and having your flashlight on is
+unnecessary.  It is square; about fifteen feet from side to side and the
+ceiling is about 10 feet from the floor.  There is a door made of yellow
+jasper to the west, which is open.  There is also an open doorway to
+the east.
+     There is a door made of polished yellow jasper in the wall.
+
+> east
+[ Domain of La                                         Score: 265  Moves: 90 ]
+You walk through the doorway and out under an open sky.  Continuing east a short distance you stop at the top of a low bluff next to a cypress tree. An eagle is circling high in the air.  You pause near the tree to watch the eagle as it begins to descend.  Moments later he lands in the tree and looks right at you.
+
+  You are standing on a low bluff just above a long sandy beach.  As well
+as the low coastal shrubery and grass, there are scattered cypress trees
+along the bluff.  Behind you to the west is a stone wall with an open
+doorway in it.  The beach stretches as far as you can see to the north and
+south.  To the east is a great sea and the horizon.  You imagine that one
+could see beautiful sunrises from this bluff.
+     There is a wind sculptured cypress tree next to you on the bluff.
+     There is a great sea here, stretching to the east as far as one can see.
+     There is a magnificent eagle here.
+
+> talk to eagle
+  "Greetings from the domain of La."
+  "You are progressing well."
+  "I am the astrological representative of La, the primary element of water. La is the word that the ancient Lemurians gave to the element of water. Water is one of the four primary elements essential to life as you know it on this planet.  You must learn to respect the waters and to protect them." "You are looking for the Yellow Crystal Sphere.  I will tell you how to find it if you can answer this question."
+ WHAT IS THE ASTROLOGICAL SIGN I AM NAMED AFTER?
+
+scorpio
+[ Domain of La                                         Score: 275  Moves: 91 ]
+  "Your answer is correct."
+  "You will have to enter the sea to the east to get to the Yellow Sphere. It is located in a shallow grotto in the edge of a coral reef where the water is about twenty feet deep.  You may walk along the sandy bottom out to the reef.  Do not be concerned about breathing: you will be protected while you are in the Domain of La and will not have to breathe while in the sea." "Go now, and get the sphere." The eagle spreads his wings and rises into the sky.  He soars out over the sea and is soon out of sight.
+
+> enter sea
+[ Under Water: In the Sea                              Score: 295  Moves: 92 ]
+Resolutely, you wade out into the sea; the gentle breakers rolling by you a bit higher each time.  Involuntarily you take a deep breath just before your head goes under water.  With a few more steps you are completely submerged, and to your surprise you find no need to breathe.  Enjoying this new experience, you continue to walk deeper into the water.  The water is increadibly clear and your visibility must be at least a couple hundred feet.
+
+  You are on the sea floor in about twenty feet of water.  Surprisingly you
+are quite comfortable: for some unknown reason you have no need to breathe.
+You find that you may either walk along the floor of the sea or you may swim
+along to your objective.  The beach is to the west.  Directly in front of
+you is a coral reef.  There are beautiful tropical fish swimming all around
+you.  What a fascinating place.  You could stay here for hours exploring.
+You suddenly remember that you have a goal to accomplish and begin to look
+around.
+     There is a shallow grotto in the side of the coral reef here.
+        There is a yellow crystal sphere here. (in the grotto)
+     There is a spunky crab busily running around the sea floor here.
+
+> get yellow sphere
+[ Under Water: In the Sea                              Score: 295  Moves: 93 ]
+You pick up the yellow sphere.
+
+> exit sea
+[ Domain of La                                         Score: 295  Moves: 94 ]
+Thoroughly enjoying yourself, you begin to walk up the gentle sandy incline to the beach.  The colorful tropical fish swim along next to you and don't seem to mind your company at all.  Soon, your head breaks out of the water and suddenly you find you need to breath again.  For fun you catch a ride on a wave and body surf it in until you are in six inches of water. You then walk on up to the top of the bluff, completely refreshed.
+
+  You are standing on a low bluff just above a long sandy beach.  As well
+as the low coastal shrubery and grass, there are scattered cypress trees
+along the bluff.  Behind you to the west is a stone wall with an open
+doorway in it.  The beach stretches as far as you can see to the north and
+south.  To the east is a great sea and the horizon.  You imagine that one
+could see beautiful sunrises from this bluff.
+     There is a wind sculptured cypress tree next to you on the bluff.
+     There is a great sea here, stretching to the east as far as one can see.
+
+> west
+[ Entrance Chamber: Domain of La                       Score: 295  Moves: 95 ]
+  The stone chamber that you are in is much like the other chambers that you
+have seen, except that it is well lighted and having your flashlight on is
+unnecessary.  It is square; about fifteen feet from side to side and the
+ceiling is about ten feet from the floor.  There is a yellow jasper door
+to the west, which is closed.  There is also an open doorway to the east.
+     There is a door made of polished yellow jasper in the wall.
+
+> push door
+[ Entrance Chamber: Domain of La                       Score: 295  Moves: 96 ]
+You give the door a gentle push on its right edge.  To your surprise, the yellow jasper block responds and rotates to the open position.  The block of jasper must weigh ten tons, yet it rotates with the push of a finger.
+
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about 10 feet from the floor.  There is a door made of yellow jasper to the west, which is open.  There is also an open doorway to the east.
+
+> west
+[ Standing by the East Door                            Score: 295  Moves: 97 ]
+  You are in an eight walled chamber with a high vaulted ceiling.  The
+walls of the chamber are stone.  You are standing by an open door to the
+east of you.  To the west is a raised platform in the middle of the chamber.
+There are three other doors to the chamber which are all closed at this
+time.
+     There is a door made of polished yellow jasper in the wall.
+
+> west
+[ Lower Level Central Chamber                          Score: 295  Moves: 98 ]
+  You are in the middle of an eight walled chamber with a high vaulted
+ceiling.  The walls are of stone: the workmanship, like that in the rest of
+the pyramid, is exceptional.  There are four stone doors that appear to
+exit the room: one to the north, one to the south, one to the east and one
+to the west.  The doors are all closed at this time.  There is a circular
+hole in the ceiling of the room that apears to be the same diameter as the
+circular platform situated directly below it on the floor of the chamber.
+     There is a circular platform in the center of the chamber.
+        There is a circular recess here. (in the platform)
+        There is a square recess here. (in the platform)
+
+> stand on platform
+[ Lower Level Central Chamber                          Score: 295  Moves: 99 ]
+  You STAND up on the raised circular platform.
+
+> put circle in circular recess
+[ Half Sphere Chamber                                 Score: 295  Moves: 100 ]
+You PUT the stone circle into the circular recess in the surface of the circular platform on which you are standing.  You wait for a moment in anticipation of the movement of the column.  You are not dissappointed. The column begins to move up.  It is an awesome feeling to be moving on top of the stone column up toward the stone ceiling.  You think to yourself: "I sure hope this thing is lined up right.  It would spoil my whole day if the column doesn't hit the hole in the ceiling."  It does line up, and again you find yourself in the stone tube moving further upward.  Shortly you emerge into another chamber.  The column stops about four inches above the floor of the chamber.
+
+You are in a chamber shaped like half a sphere.  The ceiling vaults high over your head.  There are four exits to the chamber: north, south, east, and west.  There is a circular hole in the ceiling of the room that apears to be the same diameter as the circular platform on the floor which is situated directly under it.  There is no visible means to reach this hole from which a soft glow emanates.
+
+     There is a circular platform in the center of the chamber.
+        There is a circular recess here. (in the platform)
+           There is a stone circle here that is about 6 inches in diameter. (in
+the recess)
+        There is a square recess here. (in the platform)
+
+> north
+[ Short North-South Passage                           Score: 280  Moves: 101 ]
+  You are in a short passage that runs in a north-south direction.
+Running along each wall you see a narrow band of carvings.
+     There is a narrow band of carvings on both walls of the passage.
+
+> north
+[ Chamber with the Large Gem                          Score: 295  Moves: 102 ]
+    You are in a square chamber about twenty feet across.  The walls of the
+chamber are of stone and are featureless.  There are three exits from the
+room: west, south, and east.  They all seem to open into passages.
+     There is a pedestal standing in the center of the chamber.
+     There is a very large green gem here. (on the pedestal)
+
+> get emerald
+[ Chamber with the Large Gem                          Score: 295  Moves: 103 ]
+You pick up the large emerald.
+
+> south
+[ Short North-South Passage                           Score: 295  Moves: 104 ]
+  You are in a short passage that runs in a north-south direction.
+Running along each wall you see a narrow band of carvings.
+     There is a narrow band of carvings on both walls of the passage.
+
+> south
+[ Half Sphere Chamber                                 Score: 310  Moves: 105 ]
+You are in a chamber shaped like half a sphere.  The ceiling vaults high over your head.  There are four exits to the chamber: north, south, east, and west.  There is a circular hole in the ceiling of the room that apears to be the same diameter as the circular platform on the floor which is situated directly under it.  There is no visible means to reach this hole from which a soft glow emanates.
+
+     There is a circular platform in the center of the chamber.
+        There is a circular recess here. (in the platform)
+           There is a stone circle here that is about 6 inches in diameter. (in
+the recess)
+        There is a square recess here. (in the platform)
+
+> stand on platform
+[ Half Sphere Chamber                                 Score: 310  Moves: 106 ]
+  You STAND up on the raised circular platform.
+
+> push circle
+[ Upper Chamber of Initiation                         Score: 360  Moves: 106 ]
+You PUSH the stone circle into the circular recess in the surface of the stone platform on which you are standing.  You wait in anticipation for the movement of the column to begin.  Your excitement grows as the column begins to move upward toward the glow emanating from the hole in the ceiling.  Shortly, the elevating column rises into the hole and you again trace its upward progress as the stone sides of the tube move past you.
+
+The column emerges from the hole and stops about four inches above the surrounding floor.  You survey the room noting that it seems well lighted although there is no apparent source for the light.  The room is about 40 feet in diameter with bright, featureless walls.  A domed ceiling vaults high above your head.
+
+You look down at the floor and notice that the top of the elevating column now forms a low platform in the middle of a large circle that is inscribed in the floor.  The circle is divided into four equal portions like the pieces of a pie.  Each portion of the circle extends in one of the cardinal directions out away from the platform in the center.  In each of these divisions, equidistant from the platform and the outer edge of the circle, there is a receptacle that will hold one of the crystal spheres.
+
+As you are making these observations you hear the voice of the Guardian of the Pyramid: "You must now take the White Sphere and place it in the receptacle to the north."
+
+You step off the platform and proceed as directed.  As you straighten up from placing the crystal in the receptacle, you become aware of a sound similar to the wind blowing.  You listen intently and the sound becomes more clear and distinct: sounding now like a full chorus chanting "Ra".  At the same time you feel a spinning vortex of energy descend toward the pyramid floor from above.  It is descending next to your left ear.
+
+Again you hear the Guardian:  "Now, place the Red Sphere in the receptacle to the west."
+
+You hesitantly walk southwest to the west receptacle and gently place the Red Sphere into it.  The chanting sound now proclaims an earthly "Mu", accompanying the physical feeling of an energy vortex descending directly behind your head.  Your rational mind panics, but in some inner part of your being you are enjoying these new sensations.
+
+As the audible "Mu" begins to fade, you hear the Guardian's voice: "The Blue Sphere goes to the south."
+
+As if in a dream, you walk to the southeast and place the Blue Sphere in the southmost receptacle.
+
+It now sounds as if a fire is raging far away in the distance.  The sound approaches, growing louder until it becomes an audible "Ta".  Again you experience a spinning energy descending, this time next to your right ear. A warm fullness engulfs you.  You have never before experienced so fully the life which motivates every atom of your being.
+
+The voice of the Guardian instructs: "The east receptacle is awaiting the Yellow Sphere."
+
+Purposefully, you walk northeast to the east receptacle and set the Yellow Sphere in it.
+
+Far away unseen breakers rush toward an unknown shore.  A soothing "La" emerges from the depths of the watery sounds.  A new sensation overtakes you as again a vortex descends, this time right before your face.  Realizing that there are subtle counterparts to the physical senses, you are now seeing with other eyes and hearing with other ears.  You joyously embrace this new experience and knowledge.
+
+Steping back up on the platform, you sit in the center of it facing the direction of the rising sun.  You feel the four vortexes of energy spinning simultaneously on each side of your head as they descend from above. Absorbed in the feeling of excited anticipation which swells your heart, you find the easiest and most comfortable activity is the riveting of your attention to the top of your skull.  You feel your hair standing on end. The atmosphere is electric.  The sound of the four vortexes descending around you becomes like an enormous unearthly engine humming in the cosmos. Your very core vibrates intensely as the spinning increases.  You have unknowingly bought a ticket for the ride of your life.  You wonder if you will be disintegrated by the roaring sound that is engulfing you.  No matter.  This is more imprtant--to ride it out to the end--to know the meaning.  Out of the overwhelming rushing sound, you discern a single word, "Hun".  With a new inner wisdom you understand that this is the sound of creation.  All that exists in the world you know is manifest out of this sound of "Hun".  Ecstatic, you delight in this experience beyond the edge of time.  Tears of joy flow freely from your closed eyes.
+
+You are gratified at last to know your very source--to have experienced the well spring of creation.  You feel a new sense of purpose and importance in your life.  Yet, you are filled with humility, realizing all that exists came from this very same source.  You see yourself as a child, equal to but no better than any other creature.  You desire to be worthy of your precious place in the creation.  You resolve to live your life in the best way you can, remembering all the experiences and wisdom you have gained in the Temple of Muna.
+
+You look around the chamber once again, as if for reassurance that the pyramid is real.
+
+The room is lighted by a uniform glow that casts no shadows as your flashlight does: its source you cannot discern.
+
+  The top of the stone column upon which you are seated feels solid and
+cool to your touch.  The walls and dome shaped ceiling are of stone: like
+all the other chambers in the pyramid except those which appeared not to be
+in the pyramid at all.
+     There is a circular platform in the center of the chamber.
+        There is a circular recess here. (in the platform)
+           There is a stone circle here that is about 6 inches in diameter. (in
+the recess)
+        There is a square recess here. (in the platform)
+
+***** You have won! *****
+
+Your score is 360 (out of 365 possible). You have visited 49 locations (out of 65 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

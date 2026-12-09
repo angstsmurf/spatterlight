@@ -1,0 +1,82 @@
+
+
+s
+s
+s
+s
+ask about ankh
+y
+push shelf
+get phaser
+get book-box
+chase jonathan
+y
+y
+ask about noise
+y
+d
+revive jonathan
+nw
+e
+wait
+wait
+take shells
+throw rope
+1
+1
+1
+1
+w
+se
+e
+blast explosives
+ne
+ne
+fire phaser at mole
+sw
+sw
+n
+w
+wait
+wait
+y
+n
+examine grotto
+examine grotto
+get plant
+get can
+burn can
+get plant
+s
+get statue
+n
+n
+attack skeletons
+attack skeletons
+attack skeletons
+n
+w
+jonathan, call dog
+e
+n
+n
+ne
+put plant in violet niche
+jonathan, climb in white niche
+duella, climb in green niche
+mole, climb in brown niche
+liondog, climb in white-gold niche
+climb in golden niche
+nw
+put statue in keyhole
+get statue
+nw
+search corpse
+fire phaser at amulet
+ask mole about bowls
+y
+ask mole about bowls
+put statue in blue bowl
+y
+1
+3

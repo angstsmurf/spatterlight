@@ -428,6 +428,11 @@ descr_line *read_ttl(fc_type fc)
   i=0;
   while( NULL!=(buff[i]=readln(ttlfile,NULL,0)) ) {
     if (strncmp(buff[i],"END OF FILE",11)==0) break;
+    /* The Atari ST release of The Artisan's Tomb ships a .TTL that is a
+       binary scratch file of the compiler's, opening with the banner the
+       compiler writes to its data files; it holds no title. */
+    else if (i==0 && strstr(buff[i],">> Temporary data file of strings")!=NULL)
+      break;
     else if (agt_is_18x() && check_dollar(buff[i]))
       statusmode=4;
     else {

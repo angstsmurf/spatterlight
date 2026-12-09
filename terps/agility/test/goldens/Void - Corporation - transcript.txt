@@ -1,0 +1,896 @@
+
+Loading game...
+
+                             VOID: CORPORATION
+                             The Computer Game
+
+                     Designed by Jonathan Lim Sept 1998
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+VOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOIDVOI
+
+December, 2053.
+
+New Sydney. One of the two most powerful corporations in the world. The New Sydney corporation make Electric Hallucinations or EH, a virtual reality beamed into the brain centres, which are used in booths by people, for entertainment and information. This monopoly has made New Sydney immensely rich. They built a massive city - New Sydney -in the Australian desert, where everyone sleeps during the scorching day, and moves about during the freezing nights.
+
+Cue you, Dan Clayman, the toughest, fastest gunslinger in the Solar System. As a privateer, you get the meanest assignments doled out by the various power centres. And this one is MEAN.
+
+ You, Clayman, are to cheat your former bosses. The invincible Federal
+ Military Intelligence, or FMI, the black scarved proponents of realpolitik
+ in the Federation. You are to serve the almighty Mr Dansker in taking revenge
+for the FMI's refusal to purchase EH. A refusal, says Dansker, that you
+will pay back by somehow destroying their computer network. Well, no one
+said life was meant to be easy....
+  You stand in the palace like Ground floor of the immense New Sydney
+  Building, wondering what you're going to do.
+       All for Mr Dansker's revenge.....
+
+[Press any key...]
+
+[ Central Area                                            Score: 0  Moves: 0 ]
+The Central Area in the New Sydney Building is in the heart of the massive
+ Ground Floor. Around you, fountains, tinged aqua blue (New Sydney
+ Corporation's official colour) play, while executives far too busy to talk
+ to you bustle around. The floor of the Central Area is pure Italian marble.
+ Above you, like a great glowing vision, the New Sydney hologram spins ninety
+  floors above the central skylight.
+                                =
+ To your north is the Lobby.
+To the east is Conference Room One.
+To your south is Conference Room Two.
+And, to the west, the Souvenir shops await your hard earned cash.
+   There is a New Sydney Hologram high above.
+
+> w
+[ Souvenir Shop                                         Score: 200  Moves: 1 ]
+The Souvenir area is suitably plush for such a rich corporation. A brilliant,
+ clear light floods the white marble walls. All around, golden ornaments of
+ New Sydney Building and software for the Electric Hallucination booths line
+ the walls. People bustle back and forth, spending money and taking
+ photographs. In the centre of the room, a hologram pulses:
+ "NEW SYDNEY CORPORATION." then "WHO DO YOU WANT TO BE TODAY?", then the logo.
+ Then it repeats itself, spinning aqua blue in the middle of the room. People
+ walk through it, ignoring it after a while.
+                             =
+ To the southwest, a New Sydney Restaurant caters for all visitors to this
+mighty tower.
+To the northwest, a massive consensual cinema pulses, a hologrammatic version
+ of the old fashioned big screen.
+To the east is the main Central Area of the complex.
+   There is an odd black triangle here.
+   There are some overpriced souvenirs here
+   There are some dumb-looking tourists milling about.
+   There is a souvenir hologram spinning in the middle of the room
+
+> get triangle
+[ Souvenir Shop                                         Score: 200  Moves: 2 ]
+You pick up the black triangle.
+
+> e
+[ Central Area                                          Score: 200  Moves: 3 ]
+The Central Area in the New Sydney Building is in the heart of the massive
+ Ground Floor. Around you, fountains, tinged aqua blue (New Sydney
+ Corporation's official colour) play, while executives far too busy to talk
+ to you bustle around. The floor of the Central Area is pure Italian marble.
+ Above you, like a great glowing vision, the New Sydney hologram spins ninety
+  floors above the central skylight.
+                                =
+ To your north is the Lobby.
+To the east is Conference Room One.
+To your south is Conference Room Two.
+And, to the west, the Souvenir shops await your hard earned cash.
+   There is a New Sydney Hologram high above.
+
+> e
+[ Conference Room 1                                     Score: 500  Moves: 4 ]
+Conference Room One is a huge multilayered complex of dizzying height.
+The audience, or conferees, recline in a ring, under an incredibly massive
+Holodome (TM). Under the Holodome, a huge hologram of the current speaker
+spins, taking in the whole audience. Unfortunately, at the moment, it is
+empty.
+                              =
+ To the northeast is a storage unit
+To the southeast is a barracks for the New Sydney Corporation mercenaries.
+Going west would take you to the Central Area.
+   There is a small silver slab here.
+
+> get slab
+[ Conference Room 1                                     Score: 500  Moves: 5 ]
+You pick up the silver slab.
+
+> se
+[ Barracks                                             Score: 1100  Moves: 6 ]
+The Barracks is filled with bunks and bags belonging to the mercenaries
+working for the New Sydney Guild. The general atmosphere is humid and slightly
+stale. The lighting is muted and depressing.
+                                  =
+To the Northwest is the Conference Room One.
+   There is a blue software cube here.
+   There is a leaflet about tablets here.
+   There is a red genetic culture here.
+   There are some wooden bunks here
+   There is a sleeping soldier here.
+
+> get software
+[ Barracks                                             Score: 1100  Moves: 7 ]
+An FMI agent heads your way.
+
+You pick up the blue software.
+
+> fire agent with pistol
+[ Barracks                                             Score: 1100  Moves: 8 ]
+Well! Your old Privateer\soldier friend, Corporal Richard Farrier is here! Your recoilless pistol is also silenced. A light P-TING! is all that comes from your end. With a popping sound, your target falls down dead. All right!!
+
+> get leaflet
+[ Barracks                                             Score: 1100  Moves: 9 ]
+You pick up the tablet leaflet.
+
+> nw
+[ Conference Room 1                                   Score: 1100  Moves: 10 ]
+Conference Room One is a huge multilayered complex of dizzying height.
+The audience, or conferees, recline in a ring, under an incredibly massive
+Holodome (TM). Under the Holodome, a huge hologram of the current speaker
+spins, taking in the whole audience. Unfortunately, at the moment, it is
+empty.
+                              =
+ To the northeast is a storage unit
+To the southeast is a barracks for the New Sydney Corporation mercenaries.
+Going west would take you to the Central Area.
+
+> w
+[ Central Area                                        Score: 1100  Moves: 11 ]
+The Central Area in the New Sydney Building is in the heart of the massive
+ Ground Floor. Around you, fountains, tinged aqua blue (New Sydney
+ Corporation's official colour) play, while executives far too busy to talk
+ to you bustle around. The floor of the Central Area is pure Italian marble.
+ Above you, like a great glowing vision, the New Sydney hologram spins ninety
+  floors above the central skylight.
+                                =
+ To your north is the Lobby.
+To the east is Conference Room One.
+To your south is Conference Room Two.
+And, to the west, the Souvenir shops await your hard earned cash.
+   There is a New Sydney Hologram high above.
+
+> s
+[ Conference Room 2                                   Score: 1100  Moves: 12 ]
+The second conference room is more conservative in style. The businessmen sit
+ around a huge table and discuss things. This room is full at present.
+ Negotiators from New Beijing Corporation argue vigourously with their New
+ Sydney rivals, and are far too busy to take any notice of you.
+                               =
+ To the north, the Central Area awaits.
+To the southwest you see the entry to an EH booth for visitors.Its door is
+locked. It has a rectangular keyhole.
+To the southeast you see a Waterfall Room
+   There are a load of noisy executives here
+
+> se
+[ Waterfall Room                                      Score: 1400  Moves: 13 ]
+The Waterfall room is NOT full of waterfalls, but full of fountains of all
+types, a real luxury in the Australian desert! The fountains are lit aqua
+blue and pink, and every colour in between. This is a relaxation area for
+tired executives.  The walls are pure white marble, the roof a hologram sky.
+                                        =
+To the Northwest is Conference Room 2.
+   There is a mysterious matchbox here.
+   There are a myriad of amazing fountains here.
+   There are also many other people here.
+
+> get matchbox
+[ Waterfall Room                                      Score: 1400  Moves: 14 ]
+You pick up the mysterious matchbox.
+
+> open matchbox
+[ Waterfall Room                                      Score: 1900  Moves: 15 ]
+You have opened the matchbox.
+Inside, you see the following:
+   white software
+
+> get white software
+[ Waterfall Room                                      Score: 1900  Moves: 16 ]
+You pick up the white software.
+
+> nw
+[ Conference Room 2                                   Score: 1900  Moves: 17 ]
+The second conference room is more conservative in style. The businessmen sit
+ around a huge table and discuss things. This room is full at present.
+ Negotiators from New Beijing Corporation argue vigourously with their New
+ Sydney rivals, and are far too busy to take any notice of you.
+                               =
+ To the north, the Central Area awaits.
+To the southwest you see the entry to an EH booth for visitors.Its door is
+locked. It has a rectangular keyhole.
+To the southeast you see a Waterfall Room
+   There are a load of noisy executives here
+
+> n
+[ Central Area                                        Score: 1900  Moves: 18 ]
+The Central Area in the New Sydney Building is in the heart of the massive
+ Ground Floor. Around you, fountains, tinged aqua blue (New Sydney
+ Corporation's official colour) play, while executives far too busy to talk
+ to you bustle around. The floor of the Central Area is pure Italian marble.
+ Above you, like a great glowing vision, the New Sydney hologram spins ninety
+  floors above the central skylight.
+                                =
+ To your north is the Lobby.
+To the east is Conference Room One.
+To your south is Conference Room Two.
+And, to the west, the Souvenir shops await your hard earned cash.
+   There is a New Sydney Hologram high above.
+
+> n
+[ Lobby                                               Score: 1950  Moves: 19 ]
+The Lobby is a truly amazing building. In a massive Holodome(TM) above,
+a company logo spins and dances. The words "NEW SYDNEY CORPORATION" and
+"WHO DO YOU WANT TO BE TODAY?" appear at regular intervals.
+                                =
+To the south, the Central Area awaits.
+To the northeast, you see what seems to be an Electronics room. It is full of
+artificial fog, a common security measure.
+Northwest is the Exit, leading out to the streets of New Sydney.
+   There seems to be a pink tablet lying on the ground.
+
+> get tablet
+[ Lobby                                               Score: 1950  Moves: 20 ]
+You pick up the pink tablet.
+
+> nw
+[ On the Street                                       Score: 1950  Moves: 21 ]
+The streets of New Sydney stand in sharp contrast to the enormous, luxurious
+New Sydney Building to the southeast. Out here, the dark streets look and
+smell mean. Blue graffiti covers the grimy, damp walls of the apartments and
+alleys. The road is a swirl of black traffic. Above you, a monorail line
+silently drips oil. And, far, far up in the sky, dancing and rotating above
+the New Sydney Building, the aqua blue logo hologram of the New Sydney Corpo-
+ration seems to the impoverished Ground Dwellers of the city like an unat-
+tainable perfection, a miracle of holographic engineering. Yet, they hardly
+ever look up.
+                                   =
+To the north, you see a road
+Southeast leads into the Building itself.
+   There is some blue graffiti here.
+
+> n
+[ New Sydney Road West                                Score: 1950  Moves: 22 ]
+The west side of the New Sydney road is horrifying to behold. All around,
+gangs of "cyberpunks" in round sunglasses and Chameleoid jackets look for
+hi tech goods to steal. Police walk up and down the road ignoring them
+with great energy. The road is sun-scorched asphalt, with solar panels running
+down the centre. It is night - the only time to walk around - so it is cur-
+rently extremely cold. Even the streets are covered in graffiti -scrape marks
+may be seen where police have tried in vain to remove it. The surrounding
+structures loom menacingly.
+                                         =
+South is the New Sydney Building entrance.
+A particularly menacing structure looms to the west.
+Or, continue east along the road.
+   There are some obviously corrupt policemen here.
+   There are some dangerous looking cyberpunks here.
+
+> e
+[ New Sydney Road East                                Score: 1950  Moves: 23 ]
+ The east side of New Sydney Road is, if anything, worse than the West side.
+This area is nicknamed "Injun Country", and with good reason. The surrounding
+punks change colour to match their surroundings, making them tough meat.
+                                          =
+To the northeast, you see a shop advertising Torches.
+To the east you see the Road continue...
+   There is an odd silver tablet here.
+   There are some dangerous looking cyberpunks here.
+
+> get silver tablet
+[ New Sydney Road East                                Score: 1950  Moves: 24 ]
+You pick up the silver tablet.
+
+> ne
+[ Torch Shop                                          Score: 2450  Moves: 25 ]
+ The Torch shop is full of people bustling back and forth. In a nocturnal
+ city such as New Sydney, light is a prized commodity. Shelves dripping
+ with oil and graffiti hold racks of lamps, torches and bulbs.
+                                           =
+To the southwest is New Sydney Road East. To the southeast is a massive,
+white Monorail station.
+   There is a black torch here.
+
+> get torch
+[ Torch Shop                                          Score: 2450  Moves: 26 ]
+You pick up the black torch.
+
+> fire cyberpunk with pistol
+[ Torch Shop                                          Score: 2450  Moves: 27 ]
+Uh oh. There's a mean-looking cyberpunk here...
+
+Your recoilless pistol is also silenced. A light P-TING! is all that comes from your end. With a popping sound, your target falls down dead. All right!!
+
+> sw
+[ New Sydney Road East                                Score: 2450  Moves: 28 ]
+ The east side of New Sydney Road is, if anything, worse than the West side.
+This area is nicknamed "Injun Country", and with good reason. The surrounding
+punks change colour to match their surroundings, making them tough meat.
+                                          =
+To the northeast, you see a shop advertising Torches.
+To the east you see the Road continue...
+   There are some dangerous looking cyberpunks here.
+
+> w
+[ New Sydney Road West                                Score: 2450  Moves: 29 ]
+The west side of the New Sydney road is horrifying to behold. All around,
+gangs of "cyberpunks" in round sunglasses and Chameleoid jackets look for
+hi tech goods to steal. Police walk up and down the road ignoring them
+with great energy. The road is sun-scorched asphalt, with solar panels running
+down the centre. It is night - the only time to walk around - so it is cur-
+rently extremely cold. Even the streets are covered in graffiti -scrape marks
+may be seen where police have tried in vain to remove it. The surrounding
+structures loom menacingly.
+                                         =
+South is the New Sydney Building entrance.
+A particularly menacing structure looms to the west.
+Or, continue east along the road.
+   There are some obviously corrupt policemen here.
+   There are some dangerous looking cyberpunks here.
+
+> s
+[ On the Street                                       Score: 2450  Moves: 30 ]
+The streets of New Sydney stand in sharp contrast to the enormous, luxurious
+New Sydney Building to the southeast. Out here, the dark streets look and
+smell mean. Blue graffiti covers the grimy, damp walls of the apartments and
+alleys. The road is a swirl of black traffic. Above you, a monorail line
+silently drips oil. And, far, far up in the sky, dancing and rotating above
+the New Sydney Building, the aqua blue logo hologram of the New Sydney Corpo-
+ration seems to the impoverished Ground Dwellers of the city like an unat-
+tainable perfection, a miracle of holographic engineering. Yet, they hardly
+ever look up.
+                                   =
+To the north, you see a road
+Southeast leads into the Building itself.
+   There is some blue graffiti here.
+
+> se
+[ Lobby                                               Score: 2450  Moves: 31 ]
+Well! Look who's here! Mr Dansker himself??!
+
+The Lobby is a truly amazing building. In a massive Holodome(TM) above,
+a company logo spins and dances. The words "NEW SYDNEY CORPORATION" and
+"WHO DO YOU WANT TO BE TODAY?" appear at regular intervals.
+                                =
+To the south, the Central Area awaits.
+To the northeast, you see what seems to be an Electronics room. It is full of
+artificial fog, a common security measure.
+Northwest is the Exit, leading out to the streets of New Sydney.
+
+> s
+[ Central Area                                        Score: 2450  Moves: 32 ]
+The Central Area in the New Sydney Building is in the heart of the massive
+ Ground Floor. Around you, fountains, tinged aqua blue (New Sydney
+ Corporation's official colour) play, while executives far too busy to talk
+ to you bustle around. The floor of the Central Area is pure Italian marble.
+ Above you, like a great glowing vision, the New Sydney hologram spins ninety
+  floors above the central skylight.
+                                =
+ To your north is the Lobby.
+To the east is Conference Room One.
+To your south is Conference Room Two.
+And, to the west, the Souvenir shops await your hard earned cash.
+   There is a New Sydney Hologram high above.
+
+> e
+[ Conference Room 1                                   Score: 2450  Moves: 33 ]
+Conference Room One is a huge multilayered complex of dizzying height.
+The audience, or conferees, recline in a ring, under an incredibly massive
+Holodome (TM). Under the Holodome, a huge hologram of the current speaker
+spins, taking in the whole audience. Unfortunately, at the moment, it is
+empty.
+                              =
+ To the northeast is a storage unit
+To the southeast is a barracks for the New Sydney Corporation mercenaries.
+Going west would take you to the Central Area.
+
+> turn on torch
+[ Conference Room 1                                   Score: 2450  Moves: 34 ]
+The torch is now on.
+
+> ne
+[ Storage Room                                        Score: 2750  Moves: 35 ]
+ This storage room is filled with all sorts of equipment.
+                                 =
+To the southwest is Conference Room One.
+   There is a brochure here. It is about New Beijing's Genetic cultures.
+
+> get brochure
+[ Storage Room                                        Score: 2750  Moves: 36 ]
+You pick up the culture brochure.
+
+> sw
+[ Conference Room 1                                   Score: 2750  Moves: 37 ]
+Conference Room One is a huge multilayered complex of dizzying height.
+The audience, or conferees, recline in a ring, under an incredibly massive
+Holodome (TM). Under the Holodome, a huge hologram of the current speaker
+spins, taking in the whole audience. Unfortunately, at the moment, it is
+empty.
+                              =
+ To the northeast is a storage unit
+To the southeast is a barracks for the New Sydney Corporation mercenaries.
+Going west would take you to the Central Area.
+
+> w
+[ Central Area                                        Score: 2750  Moves: 38 ]
+The Central Area in the New Sydney Building is in the heart of the massive
+ Ground Floor. Around you, fountains, tinged aqua blue (New Sydney
+ Corporation's official colour) play, while executives far too busy to talk
+ to you bustle around. The floor of the Central Area is pure Italian marble.
+ Above you, like a great glowing vision, the New Sydney hologram spins ninety
+  floors above the central skylight.
+                                =
+ To your north is the Lobby.
+To the east is Conference Room One.
+To your south is Conference Room Two.
+And, to the west, the Souvenir shops await your hard earned cash.
+   There is a New Sydney Hologram high above.
+
+> n
+[ Lobby                                               Score: 2750  Moves: 39 ]
+The Lobby is a truly amazing building. In a massive Holodome(TM) above,
+a company logo spins and dances. The words "NEW SYDNEY CORPORATION" and
+"WHO DO YOU WANT TO BE TODAY?" appear at regular intervals.
+                                =
+To the south, the Central Area awaits.
+To the northeast, you see what seems to be an Electronics room. It is full of
+artificial fog, a common security measure.
+Northwest is the Exit, leading out to the streets of New Sydney.
+
+> drop all
+[ Lobby                                               Score: 2750  Moves: 40 ]
+You drop the triangle.
+You drop the slab.
+You drop the tablet.
+You drop the brochure.
+You drop the software.
+You drop the leaflet.
+You drop the matchbox.
+You drop the software.
+You drop the tablet.
+You drop the torch.
+You drop the pistol.
+
+> nw
+[ On the Street                                          Score: 0  Moves: 41 ]
+The streets of New Sydney stand in sharp contrast to the enormous, luxurious
+New Sydney Building to the southeast. Out here, the dark streets look and
+smell mean. Blue graffiti covers the grimy, damp walls of the apartments and
+alleys. The road is a swirl of black traffic. Above you, a monorail line
+silently drips oil. And, far, far up in the sky, dancing and rotating above
+the New Sydney Building, the aqua blue logo hologram of the New Sydney Corpo-
+ration seems to the impoverished Ground Dwellers of the city like an unat-
+tainable perfection, a miracle of holographic engineering. Yet, they hardly
+ever look up.
+                                   =
+To the north, you see a road
+Southeast leads into the Building itself.
+   There is some blue graffiti here.
+   Well! Mr Dansker, the Big Boss of New Sydney, is here.
+
+> n
+[ New Sydney Road West                                   Score: 0  Moves: 42 ]
+The west side of the New Sydney road is horrifying to behold. All around,
+gangs of "cyberpunks" in round sunglasses and Chameleoid jackets look for
+hi tech goods to steal. Police walk up and down the road ignoring them
+with great energy. The road is sun-scorched asphalt, with solar panels running
+down the centre. It is night - the only time to walk around - so it is cur-
+rently extremely cold. Even the streets are covered in graffiti -scrape marks
+may be seen where police have tried in vain to remove it. The surrounding
+structures loom menacingly.
+                                         =
+South is the New Sydney Building entrance.
+A particularly menacing structure looms to the west.
+Or, continue east along the road.
+   There are some obviously corrupt policemen here.
+   There are some dangerous looking cyberpunks here.
+
+> w
+[ Warehouse                                            Score: 500  Moves: 43 ]
+ The vast warehouse is almost certainly full of stolen goods Most are wrap-
+ped in brown tarpaulins. The warehouse is empty and huge. It creaks and
+hisses in the darkness.
+                                            =
+To the east is a road.
+   There is a large fan here
+   There is a small shotgun here.
+
+> get fan
+[ Warehouse                                            Score: 500  Moves: 44 ]
+You pick up the large fan.
+
+> e
+[ New Sydney Road West                                 Score: 300  Moves: 45 ]
+The west side of the New Sydney road is horrifying to behold. All around,
+gangs of "cyberpunks" in round sunglasses and Chameleoid jackets look for
+hi tech goods to steal. Police walk up and down the road ignoring them
+with great energy. The road is sun-scorched asphalt, with solar panels running
+down the centre. It is night - the only time to walk around - so it is cur-
+rently extremely cold. Even the streets are covered in graffiti -scrape marks
+may be seen where police have tried in vain to remove it. The surrounding
+structures loom menacingly.
+                                         =
+South is the New Sydney Building entrance.
+A particularly menacing structure looms to the west.
+Or, continue east along the road.
+   There are some obviously corrupt policemen here.
+   There are some dangerous looking cyberpunks here.
+
+> s
+[ On the Street                                        Score: 300  Moves: 46 ]
+The streets of New Sydney stand in sharp contrast to the enormous, luxurious
+New Sydney Building to the southeast. Out here, the dark streets look and
+smell mean. Blue graffiti covers the grimy, damp walls of the apartments and
+alleys. The road is a swirl of black traffic. Above you, a monorail line
+silently drips oil. And, far, far up in the sky, dancing and rotating above
+the New Sydney Building, the aqua blue logo hologram of the New Sydney Corpo-
+ration seems to the impoverished Ground Dwellers of the city like an unat-
+tainable perfection, a miracle of holographic engineering. Yet, they hardly
+ever look up.
+                                   =
+To the north, you see a road
+Southeast leads into the Building itself.
+   There is some blue graffiti here.
+   Well! Mr Dansker, the Big Boss of New Sydney, is here.
+
+> se
+[ Lobby                                               Score: 3050  Moves: 47 ]
+The Lobby is a truly amazing building. In a massive Holodome(TM) above,
+a company logo spins and dances. The words "NEW SYDNEY CORPORATION" and
+"WHO DO YOU WANT TO BE TODAY?" appear at regular intervals.
+                                =
+To the south, the Central Area awaits.
+To the northeast, you see what seems to be an Electronics room. It is full of
+artificial fog, a common security measure.
+Northwest is the Exit, leading out to the streets of New Sydney.
+   There is an odd black triangle here.
+   There is a small silver slab here.
+   There seems to be a pink tablet lying on the ground.
+   There is a brochure here. It is about New Beijing's Genetic cultures.
+   There is a blue software cube here.
+   There is a leaflet about tablets here.
+   There is a mysterious matchbox here.
+   There's a white software cube here
+   There is an odd silver tablet here.
+   There is a black torch here. (Providing light)
+   There is a Cory-600 Slug Pistol here.
+
+> ne
+[ Electronics Room                                     Score: 800  Moves: 48 ]
+ The fan certainly cleared things up! With the fog gone, you can now see
+ clearly.
+ The Electronics room houses a series of surveillance screens, which glow
+ quietly. No one else is in the room. It is cramped and dark.
+                                    =
+ To the southwest is the Lobby.
+   There is a black software cube here.
+   There are some surveillance screens here.
+
+> drop fan
+[ Electronics Room                                     Score: 800  Moves: 49 ]
+You drop the fan.
+
+> get black software
+[ Electronics Room                                     Score: 800  Moves: 50 ]
+You pick up the black software.
+
+> sw
+[ Lobby                                               Score: 3250  Moves: 51 ]
+The Lobby is a truly amazing building. In a massive Holodome(TM) above,
+a company logo spins and dances. The words "NEW SYDNEY CORPORATION" and
+"WHO DO YOU WANT TO BE TODAY?" appear at regular intervals.
+                                =
+To the south, the Central Area awaits.
+To the northeast, you see what seems to be an Electronics room. It is full of
+artificial fog, a common security measure.
+Northwest is the Exit, leading out to the streets of New Sydney.
+   There is an odd black triangle here.
+   There is a small silver slab here.
+   There seems to be a pink tablet lying on the ground.
+   There is a brochure here. It is about New Beijing's Genetic cultures.
+   There is a blue software cube here.
+   There is a leaflet about tablets here.
+   There is a mysterious matchbox here.
+   There's a white software cube here
+   There is an odd silver tablet here.
+   There is a black torch here. (Providing light)
+   There is a Cory-600 Slug Pistol here.
+
+> get all
+[ Lobby                                               Score: 3250  Moves: 52 ]
+You pick up the black triangle.
+You pick up the silver slab.
+You pick up the pink tablet.
+You pick up the culture brochure.
+You pick up the blue software.
+You pick up the tablet leaflet.
+You pick up the mysterious matchbox.
+You pick up the white software.
+You pick up the silver tablet.
+You pick up the black torch.
+You pick up the cory-600 pistol.
+
+> nw
+[ On the Street                                       Score: 3250  Moves: 53 ]
+The streets of New Sydney stand in sharp contrast to the enormous, luxurious
+New Sydney Building to the southeast. Out here, the dark streets look and
+smell mean. Blue graffiti covers the grimy, damp walls of the apartments and
+alleys. The road is a swirl of black traffic. Above you, a monorail line
+silently drips oil. And, far, far up in the sky, dancing and rotating above
+the New Sydney Building, the aqua blue logo hologram of the New Sydney Corpo-
+ration seems to the impoverished Ground Dwellers of the city like an unat-
+tainable perfection, a miracle of holographic engineering. Yet, they hardly
+ever look up.
+                                   =
+To the north, you see a road
+Southeast leads into the Building itself.
+   There is some blue graffiti here.
+   Well! Mr Dansker, the Big Boss of New Sydney, is here.
+
+> n
+[ New Sydney Road West                                Score: 3250  Moves: 54 ]
+The west side of the New Sydney road is horrifying to behold. All around,
+gangs of "cyberpunks" in round sunglasses and Chameleoid jackets look for
+hi tech goods to steal. Police walk up and down the road ignoring them
+with great energy. The road is sun-scorched asphalt, with solar panels running
+down the centre. It is night - the only time to walk around - so it is cur-
+rently extremely cold. Even the streets are covered in graffiti -scrape marks
+may be seen where police have tried in vain to remove it. The surrounding
+structures loom menacingly.
+                                         =
+South is the New Sydney Building entrance.
+A particularly menacing structure looms to the west.
+Or, continue east along the road.
+   There are some obviously corrupt policemen here.
+   There are some dangerous looking cyberpunks here.
+
+> w
+[ Warehouse                                           Score: 3450  Moves: 55 ]
+ The vast warehouse is almost certainly full of stolen goods Most are wrap-
+ped in brown tarpaulins. The warehouse is empty and huge. It creaks and
+hisses in the darkness.
+                                            =
+To the east is a road.
+   There is a small shotgun here.
+
+> get shotgun
+[ Warehouse                                           Score: 3450  Moves: 56 ]
+You pick up the small shotgun.
+
+> e
+[ New Sydney Road West                                Score: 3450  Moves: 57 ]
+The west side of the New Sydney road is horrifying to behold. All around,
+gangs of "cyberpunks" in round sunglasses and Chameleoid jackets look for
+hi tech goods to steal. Police walk up and down the road ignoring them
+with great energy. The road is sun-scorched asphalt, with solar panels running
+down the centre. It is night - the only time to walk around - so it is cur-
+rently extremely cold. Even the streets are covered in graffiti -scrape marks
+may be seen where police have tried in vain to remove it. The surrounding
+structures loom menacingly.
+                                         =
+South is the New Sydney Building entrance.
+A particularly menacing structure looms to the west.
+Or, continue east along the road.
+   There are some obviously corrupt policemen here.
+   There are some dangerous looking cyberpunks here.
+
+> e
+[ New Sydney Road East                                Score: 3450  Moves: 58 ]
+ The east side of New Sydney Road is, if anything, worse than the West side.
+This area is nicknamed "Injun Country", and with good reason. The surrounding
+punks change colour to match their surroundings, making them tough meat.
+                                          =
+To the northeast, you see a shop advertising Torches.
+To the east you see the Road continue...
+   There are some dangerous looking cyberpunks here.
+
+> ne
+[ Torch Shop                                          Score: 3450  Moves: 59 ]
+ The Torch shop is full of people bustling back and forth. In a nocturnal
+ city such as New Sydney, light is a prized commodity. Shelves dripping
+ with oil and graffiti hold racks of lamps, torches and bulbs.
+                                           =
+To the southwest is New Sydney Road East. To the southeast is a massive,
+white Monorail station.
+   There is a fresh corpse here.
+   There is a lead pipe here.
+
+> fire cyberpunk with shotgun
+[ Torch Shop                                          Score: 3450  Moves: 60 ]
+Uh-oh. Trouble's brewing. Again. A cruel-looking cyberpunk heads towards you.
+
+Your shotgun kicks like crazy as a large lead shell streaks through the air and smashes your target. He instantly falls dead, a million shattered lumps of slugshot stopping his major organs.
+
+> ne
+[ Torch Shop                                          Score: 3450  Moves: 61 ]
+You can't go that way.
+
+> se
+[ Tower Station                                       Score: 3650  Moves: 62 ]
+ Tower Station is for the long, white electric monorail that travels through
+ the city. All you have to do is gain permission to enter. The monorail is
+inert.
+                                           =
+To the west is New Sydney Road East.
+To the Northwest, a Torch Shop awaits.
+   There is a Monorail Brochure here.
+   There is a long, white monorail here.
+   There is a large platform computer here.
+
+> get monorail brochure
+[ Tower Station                                       Score: 3650  Moves: 63 ]
+You pick up the monorail brochure.
+
+> turn white software
+[ Lychee Station                                      Score: 3850  Moves: 64 ]
+You insert the white cube into the machine and the large tinted monorail door opens. You enter the monorail. It begins to accelerate up the black oily track. Soon, you are zipping up the line at top speed. Next stop - Lychee Station. The monorail slows down as it approaches the station. You get out and look around.
+
+ Lychee is an apt name for this area of New Sydney. The ground is covered
+ with graffiti. The smell of lychees and Chinese incense fills the air like
+a shroud. Chinese voices ring out like the sound of bells.
+                                            =
+To the south, a greengrocer's area is bustling.
+You are at a monorail station. Near you, the long, white monorail awaits.
+   There is a brochure on Lychee here.
+   There is a long, white monorail here.
+   There is a large platform computer here.
+
+> get lychee brochure
+[ Lychee Station                                      Score: 3850  Moves: 65 ]
+You pick up the lychee brochure.
+
+> s
+[ Greengrocer                                         Score: 3850  Moves: 66 ]
+ The greengrocer markets of Lychee are full of strong smells. The sharp tang
+of herbs mixes with squashed spinach leaves, bubblegum, lychees and garbage.
+The ground itself is scattered with the occasional shiny lychee stone, like
+wet cockroaches.
+                                             =
+To the south, you see a franchise of "Just Genes", a shop selling New Beijing
+Technologies' genetic culture.
+To the east, you see a tattoo shop.
+To the north, the huge, white monorail awaits.
+   There is a black tablet here
+   There are some lychee seeds here.
+
+> s
+[ Just Genes                                          Score: 3850  Moves: 67 ]
+The Just Genes outlet is a massive, bright dome, with a helical DNA hologram
+rotating in the centre of the room. All around, clients bargain the price
+of various genetically engineered cultures. One culture tube might cure
+some incurable disease, or provide the ability to temporarily think more
+clearly...or any one of a million different designs, from the brilliant minds
+at New Beijing Technologies, thousands of miles away.
+                                              =
+To the North is the Greengrocer area.
+To the east is an illegal EH booth...so it seems.
+To the south is the outside of the FMI building.
+   There is a creamy orange culture here.
+
+> s
+[ Outside FMI building                                Score: 3850  Moves: 68 ]
+The outside of the FMI offices is forbidding and grimy - surprising consider-
+ing what they are. On the front of the building is the Federal Military Inte-
+lligence motto: "FMI: WE REALLY WANT TO SERVE YOU WITH INTEGRITY" and a
+black triangle. A robot makes sure no spies get past. His electric eye views
+you with curiosity and caution...
+                                                   =
+To your north lies the Just Genes Outlet.
+   There is a security robot here.
+
+> push triangle
+[ FMI Entry                                           Score: 3850  Moves: 69 ]
+You push the black triangle badge that some FMI agent left lying around. The robot analyses the pink holgraphic info, then nods, and you walk up to the main entrance of the complex.
+
+The FMI entryway is filled with bustling executives.
+                                                    =
+The doorway lies to the east.
+To your west is the outside of the FMI complex.
+
+> u
+[ Roof of FMI building                                Score: 4451  Moves: 70 ]
+You stand atop the FMI building. You are astonished. All around, a dark,
+gothic city pulses. Far, far away, on the horizon, the New Sydney Building
+looms. Above it, like a massive glowing bird, the New Sydney logo hologram
+spins and dances. Occasionally the words "WHO DO YOU WANT TO BE TODAY?"
+appear.
+                                                     =
+Down below is the FMI entry area.
+   There is a gold slab here
+
+> get gold slab
+[ Roof of FMI building                                Score: 4451  Moves: 71 ]
+You pick up the gold slab.
+
+> d
+[ FMI Entry                                           Score: 4451  Moves: 72 ]
+The FMI entryway is filled with bustling executives.
+                                                    =
+The doorway lies to the east.
+To your west is the outside of the FMI complex.
+
+> e
+[ Hall                                                Score: 4451  Moves: 73 ]
+The hallway is long and lit by flickering fluorescence. To the east is a
+large locked door. The room is bustling with black-scarved agents. Some
+look at you in mild surprise.
+                                                      =
+There's a locked door to the east.
+
+> turn gold slab
+[ Office                                              Score: 4451  Moves: 74 ]
+The gold slab rotates automatically in the lock. You continue on your way.
+
+You enter the malignant centre of the FMI's New Sydney Branch. Holograms like twisted black trees cover the walls, showing the streets of New Sydney like a map of blood vessels. The roof swings up towards the rear in Gothic design, the walls covered in half-arches like the ribs of a massive skeleton. Covering a whole wall is a sleek, bright green computer. As you approach it changes colour from green to purple. Obviously, some kind of Chameleon fische. As you stand near it, it shocks you by changing colour so it resembles your face, staring massively along a whole wall. Your face distorts suddenly, and becomes a whole series of other faces, twisting and distorting, until it doesn't resemble any one face at any one time. Then the entire surface liquifies, displaying a square shaped socket which majestically emerges from the liquid surface. Hm. The man who runs this thing has odd taste. Nanotech material, that liquification. You wonder what to do next.
+
+> inventory
+[ Office                                              Score: 4451  Moves: 75 ]
+You're carrying:
+   black triangle
+   silver slab
+   pink tablet
+   culture brochure
+   blue software
+   tablet leaflet
+   black software
+   mysterious matchbox
+   white software
+   silver tablet
+   black torch (Providing light)
+   small shotgun
+   monorail brochure
+   lychee brochure
+   gold slab
+   cory-600 pistol
+
+> score
+Your score is 4451 (out of 8001 possible). You have visited 23 locations (out of 37 in the game)
+
+> turn black software
+[ Office                                              Score: 7701  Moves: 75 ]
+All RIGHT! Success! You rotate your black cube into the FMI network. Within nanoseconds, the liquid metal's virus code sweeps all across the solar system, causing untold desctruction to the Federal Military Intelligence! YOU HAVE WON THE GAME!!!! This is a stunning success for the New Sydney Corporation. Never has anyone succeeded in wreaking such havoc to the terrible Blackjacks. You are the winner! Although, whether you can escape or not is another matter....
+
+Well done, player. You have completed the most complex, hardest game to come from JPC Electronics.
+
+CREDITS:
+
+Original VOID concept: Jonathan and Julian Lim
+Design: Jonathan Lim
+Utility: AGT Copyright 1994
+Special thanks to: Ridley Scott, for inspiring us with "Blade Runner"
+                   William Gibson for inventing Cyberpunk
+                   Alex Proyas for making "Dark City"
+                   And Phillip K. Dick. May he go back in print some day!
+
+Note: Blade Runner is a trademark of the Blade Runner Partnership. All rights
+  Reserved. Just Jeans is not a genetic company.
+
+All characters in this game are purely fictional. Any resemblance to any persons or institutions alive, dead, or jacked into EH is purely coincidental.
+
+  "VOID: CORPORATION THE COMPUTER GAME" COPYRIGHT 1998 JPC ELECTRONICS
+
+  Read the comics by Jonathan Lim.
+  Some concepts used in this game appeared earlier in "The Expendable" Aug. 1998.
+
+THANK YOU FOR PLAYING THIS GAME. IT WAS FINISHED ON THE THIRD OF SEPTEMBER
+                              1998. (version 1.0)
+                              FOURTH SEPTEMBER (version 1.1)
+                              sixth september (version 1.2)
+                              Ninth Sep. (V 1.3)
+
+***** You have won! *****
+
+Your score is 7701 (out of 8001 possible). You have visited 24 locations (out of 37 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

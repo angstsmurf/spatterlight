@@ -1,0 +1,606 @@
+
+Loading game...
+
+                    +-------------------------------+              
+                         D R A G O N S L A Y E R                   
+                    +-------------------------------+              
+                                    *                              
+                       A G.A.G.S. Adventure game                   
+                         by E. L. (Ev) Cheney                      
+                                    *                              
+                             December 1985                         
+                                    *                              
+        Placed into the public domain for the free enjoyment of all
+                FANTASY FACTORY of PACIFICA BULLETIN BOARD         
+                             (415) 355-6047                        
+                                    *                              
+                                    *                              
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+Oh Scourge of a thousand women's tents!  Oh slayer of Monsters!
+Oh thief of Allah's treasures!  You have finally been brought to
+the Sultan's justice. Surrounded by a crowd of your betters you
+have been brought to the Palace of the Sultan to receive your
+judgement.  No escape shall you have, nor shall the evil Sultan
+do more than punish you justly for your crimes. Except to Kill
+you with the death of the 56 rooms.  Go now and receive your reward
+                         - o O o -
+          --- HIT ANY KEY ---
+
+[ Street of Beggers                                       Score: 1  Moves: 0 ]
+Ye standith on the street of the lowly beggers. Ye are not more than a
+begger yourself! The street is crowded with beggers, street urchin and those
+that would seek favor of the mighty Sultan. You stand in front of a great
+golden gate which is securely locked. Pounding upon the gate brings no
+response. The walls are unclimbable. The crowd prevents you from moving
+in any direction ......
+   A short bell cord is fixed to the wall
+   You see a Papyrus scroll here
+
+> get scroll
+[ Street of Beggers                                       Score: 1  Moves: 1 ]
+You pick up the papyrus scroll.
+
+> pull cord
+[ Gate house                                              Score: 1  Moves: 2 ]
+... A bell rings somewhere in the depths of the Palace ... B o n g ! ... and the great gate swings open long enough for you to slip, unnoticed, ... inside. ...
+
+The gate to the west is closed and locked. Eastward you see a Court Yard.
+   There is a trash can here
+
+> open can
+[ Gate house                                              Score: 1  Moves: 3 ]
+You have opened the can.
+Inside, you see the following:
+   There is a small piece of rotting meat here
+
+> get meat
+[ Gate house                                              Score: 1  Moves: 4 ]
+You pick up the rotting meat.
+
+> e
+[ Court Yard                                              Score: 6  Moves: 5 ]
+You stand in a beautiful court yard. As you look about you, you see an
+open grate just off the walkway and to the East an ornate doorway. West
+an closed portcullis stands ready to guard the castle against intruders.
+You notice there is a large, marble stone in the center of the courtyard.
+   A massive Marble stone catches your eye. There are words inscribed upon it.
+
+> e
+[ Throne room                                             Score: 6  Moves: 6 ]
+You have entered an ornate throne room. The throne itself is the central
+attraction while marble statues abound about the edges of the room. The
+room also has a magical air about it an fairly bristles with static
+electric sparks. Archways lead North, South, East and West.
+   The Evil Wizard waves his wand and bolts of lightning stab at you
+
+> attack wizard with scroll
+[ Throne room                                             Score: 6  Moves: 7 ]
+You kill the wizard; it vanishes in a cloud of red smoke.
+
+> get scroll
+[ Throne room                                             Score: 6  Moves: 8 ]
+You pick up the papyrus scroll.
+
+> s
+[ Art Gallery                                            Score: 16  Moves: 9 ]
+It is dark. You can't see anything.
+
+> n
+[ Throne room                                           Score: 16  Moves: 10 ]
+You have entered an ornate throne room. The throne itself is the central attraction while marble statues abound about the edges of the room. The room also has a magical air about it an fairly bristles with static electric sparks. Archways lead North, South, East and West.
+
+> n
+[ Turret room                                           Score: 16  Moves: 11 ]
+You are in a Turret room. A Spiral stone staircase descends into the gloom downwards while it also ascends into the light upwards.
+
+> d
+[ Dungeon Master's room                                 Score: 16  Moves: 12 ]
+You are in the Dungeon Master's room. East is the entrance to a Torture
+room. The Stone stairs ascend upward.
+   The Dungeon Master Holds a Brass Plaque
+   The Dungeon Master stands here watching you carefully
+
+> e
+[ Torture chamber                                       Score: 17  Moves: 13 ]
+The dismal room is lit with a number of smoky torches. Instruments of pain
+are scattered about the room.
+   A leather whip which looks recently used
+   A torch smokes and sputters (Providing light)
+   There is a torture rack near one wall
+   The is a heavy looking foot crusher in a corner
+
+> get torch
+[ Torture chamber                                       Score: 17  Moves: 14 ]
+You pick up the smoky torch.
+
+> s
+[ Dungeon                                               Score: 32  Moves: 15 ]
+The dungeon you are in has old straw on the stone floors. The barred
+door if the cell shows the scratches and dents of a fraustrated prisoner.
+   A small silver gong glints at you
+   A little golden chime is here. It has a bit of an inscription on it.
+
+> get gong
+[ Dungeon                                               Score: 32  Moves: 16 ]
+You pick up the silver gong.
+
+> get chime
+[ Dungeon                                               Score: 32  Moves: 17 ]
+You pick up the golden chime.
+
+> n
+[ Torture chamber                                       Score: 32  Moves: 18 ]
+The dismal room is lit with a number of smoky torches. Instruments of pain
+are scattered about the room.
+   A leather whip which looks recently used
+   There is a torture rack near one wall
+   The is a heavy looking foot crusher in a corner
+
+> e
+[ Dungeon                                               Score: 47  Moves: 19 ]
+You are in a darkened dungeon. The flame from the torch barely illuminates
+the interior. There is the smell of sweat, rotten flesh and decaying fecal
+matter here. Putrid water runs across the floor and disapears into the
+cracks between the rough stones in the floor.
+   A Rope pully is attached to the beams above
+   A leather bound drum is here
+   Iron Manicles are stapled to the wall
+   A incredibly old man is a prisoner here.
+
+> get drum
+[ Dungeon                                               Score: 47  Moves: 20 ]
+You pick up the leather drum.
+
+> w
+[ Torture chamber                                       Score: 47  Moves: 21 ]
+The dismal room is lit with a number of smoky torches. Instruments of pain
+are scattered about the room.
+   A leather whip which looks recently used
+   There is a torture rack near one wall
+   The is a heavy looking foot crusher in a corner
+
+> w
+[ Dungeon Master's room                                 Score: 47  Moves: 22 ]
+You are in the Dungeon Master's room. East is the entrance to a Torture
+room. The Stone stairs ascend upward.
+   The Dungeon Master Holds a Brass Plaque
+   The Dungeon Master stands here watching you carefully
+
+> u
+[ Turret room                                           Score: 47  Moves: 23 ]
+You are in a Turret room. A Spiral stone staircase descends into the gloom downwards while it also ascends into the light upwards.
+
+> u
+[ Stairwell landing                                     Score: 47  Moves: 24 ]
+The stone stairs continue arduously Higher and Lower. A room of some sort is on the North side of the landing.
+
+> n
+[ Armory                                                Score: 62  Moves: 25 ]
+You stand in a medieval Armory.
+   A sturdy Long spear is here
+   A metal Crossbow can fire deadly bolts.
+
+> get all
+[ Armory                                                Score: 62  Moves: 26 ]
+You pick up the long spear.
+You pick up the metal crossbow.
+
+> s
+[ Stairwell landing                                     Score: 62  Moves: 27 ]
+The stone stairs continue arduously Higher and Lower. A room of some sort is on the North side of the landing.
+
+> u
+[ Battlement                                            Score: 72  Moves: 28 ]
+You stand in an abandoned battlement. In the distance you see a volcano
+near a beautiful white sandy beach. The volcano is partially active but
+not violently so. Eastward you see an especially protected building
+within the Palace. It seems guards are everywhere around it. Below
+is a courtyard with a solitary stone in its center. Beyond the wall
+of the palace a crowd begins to gather. They are cheering for something.
+   A freshly polished old copper plate is here.
+
+> get plate
+[ Battlement                                            Score: 72  Moves: 29 ]
+You pick up the copper plate.
+
+> turn plate
+[ Battlement                                            Score: 72  Moves: 30 ]
+As you turn the Plate, freshly inscribed words become visable ... "The key to the Harem is contained in a musical instrument"
+
+Battlement
+
+> e
+[ Stairwell landing                                     Score: 72  Moves: 31 ]
+The stone stairs continue arduously Higher and Lower. A room of some sort is on the North side of the landing.
+
+> d
+[ Turret room                                           Score: 72  Moves: 32 ]
+You are in a Turret room. A Spiral stone staircase descends into the gloom downwards while it also ascends into the light upwards.
+
+> s
+[ Throne room                                           Score: 72  Moves: 33 ]
+You have entered an ornate throne room. The throne itself is the central attraction while marble statues abound about the edges of the room. The room also has a magical air about it an fairly bristles with static electric sparks. Archways lead North, South, East and West.
+
+> e
+[ Harem Entrance                                        Score: 72  Moves: 34 ]
+You stand in a foyer in the entrance to the Sultan's Harem. West is the
+Throne room and East is a tightly locked door. Thru the curtained and
+Barred door you catch a glimpse of a number of beautiful young women.
+   A Fierce looking Eunuch guards the entrance to the Harem
+
+> shoot crossbow at eunuch
+[ Harem Entrance                                        Score: 72  Moves: 35 ]
+You shoot the eunuch; it vanishes in a cloud of red smoke.
+
+> play gong
+[ Harem                                                 Score: 82  Moves: 36 ]
+
+                             G O N G !!!!!!
+The Gong rings out. Some unidentifiable force swings open the barred doors and you pass through them. The Barred doors slam shut behind you. The fact that you might be trapped doesn't ocurr to you. The sight before your eyes makes you forget all else .....
+
+A nearly naked girl stands enchantingly before you. You can't seem to look
+directly at her. What you CAN see however is her creamy white legs and Tummy.
+Her bosom heaves in anticipation and she says in a whisper ... "Go not thru
+the Northern curtain."  You try to look into her face to see the truth but ...
+   A sharp scimitar is here
+   A green Veil covers her face
+
+> get scimitar
+[ Harem                                                 Score: 82  Moves: 37 ]
+You pick up the sharp scimitar.
+
+> pull veil
+[ Harem                                                 Score: 82  Moves: 38 ]
+As the veil falls you see her young and pretty face. Her eyes ablaze with lust. "I am a virgin from the village of Derum," She says, "I was brought here to wed the Sultan. Rescue me and I shall be yours forever and treat you to unimaginable delights." Her lips shine strawberry red as she speaks. " Go not through the Northern curtain ... Stay and help me find the way to ecstasy", She adds.
+
+< HAREM >
+She dances away from you and grabs a pillow from the couch. She holds it
+between you and her keeping you at a distance. Your eyes steal away from
+her lush body long enough to note the curtained exit to the North. Looking
+back you see the promise of forbidden fruit as her gown momentarily slips
+from her shoulders.
+   She holds a silken pillow before her. Hiding her youthful innocence.
+
+> push pillow
+[ Harem                                                 Score: 87  Moves: 39 ]
+The pillow falls away and the force of your push knocks the girl back onto the couch.
+
+< HAREM >
+She Girl now lays face down upon the couch, once again hiding her charms and
+her face. As she fell you noted a tattoo on her breast, just above the nipple.
+You can't see it now. The Curtain to the north billows slightly. Someone is
+there. She notices your glance at the curtain and says to you, "Don't Go ...
+...Stay and play with me a while."
+   Her limp body faces away from you
+
+> turn body
+[ Harem                                                 Score: 87  Moves: 40 ]
+You forcefully turn her to face you again. Her transparent gown falls open to reveal her near naked body. Stretched over the couch inviting your inspection. Her lips tremble, then open to speak ....
+
+"Go not from me, sweet prince," She murmers. And again the Northern curtain
+moves slightly. You fall onto her body on the couch as she begins to unfasten
+your clothing. Her hands reaching into unfamilier places, exploring and
+wondering at mysteries she has never known. You move your hand over her
+naked legs and thighs then up her warm torso to her young, firm breasts.
+   Her firm breast is beneath your hand. There are words tattooed there.
+
+> play breast
+[ Harem                                                 Score: 97  Moves: 41 ]
+
+< HAREM >
+She nearly swoons in passion. "Take me and you will be my first", she whispers. She squirms about and re-positions her hips above yours. Her body otherwise pressed to yours ....
+
+You place your hands upon her now naked hips. She is poised above you
+ready for you to pull her down and thrust herself upon her desire. There
+is a definate noise coming from the Nothern curtains. You feel eyes upon
+you and the girl. You could quickly stand and gather your weapons if
+needed but the girl is demanding. Her body warm to the touch.
+   Your fingers press tightly into the flesh of her poised hips.
+
+> pull hips
+[ Harem                                                Score: 127  Moves: 42 ]
+You enter her body and she squeels with the momentary pain. She surly was a virgin. But no longer. Your combined passion explodes in a frenzy of love making and lust. Her eyes roll back in her head as her breath comes faster and faster. Her demands are great but you manage to satisfy her and then yourself. Later as you are both completely quenched. You stand and gather your things. You dress and begin to explore the room in greater detail. You note that she dresses also but she appears far more radiant than before ....
+
+< HAREM >
+You hear the timid words of the girl, "Don't leave me, take me with you"
+The noise behind the nothern curtain appears to be the sound of a chain,
+rattling softly against the stone. Westward the Barred door is no longer
+closed. You diligently search the room ...
+   The girl stands by your side. Her face is radiant. (Providing light)
+   There is a silver knob attached to the wall
+
+> get girl
+[ Harem                                                Score: 127  Moves: 43 ]
+You pick up the pretty girl.
+
+> w
+[ Harem Entrance                                       Score: 127  Moves: 44 ]
+You stand in a foyer in the entrance to the Sultan's Harem. West is the Throne room and East is a tightly locked door. Thru the curtained and Barred door you catch a glimpse of a number of beautiful young women.
+
+> w
+[ Throne room                                          Score: 127  Moves: 45 ]
+You have entered an ornate throne room. The throne itself is the central attraction while marble statues abound about the edges of the room. The room also has a magical air about it an fairly bristles with static electric sparks. Archways lead North, South, East and West.
+
+> w
+[ Court Yard                                           Score: 127  Moves: 46 ]
+You stand in a beautiful court yard. As you look about you, you see an
+open grate just off the walkway and to the East an ornate doorway. West
+an closed portcullis stands ready to guard the castle against intruders.
+You notice there is a large, marble stone in the center of the courtyard.
+   A massive Marble stone catches your eye. There are words inscribed upon it.
+
+> d
+[ Undergound river                                     Score: 127  Moves: 47 ]
+The Underground river you now wade waist deep in, is full of garbage,
+debris and small living things. The odor is terrible. The dirty river
+flows East to West, vanishing into a locked iron grating. At hand are
+steps carved into the stone walls that would allow you to climb to
+the court yard above.
+   An Iron Grating bars the way
+
+> e
+[ Underground river                                    Score: 127  Moves: 48 ]
+The Murky waters of the river is fed by three streams coming from the North, South and East. The Water tries to sweep you away toward the West. The filthy water comes half way to your shoulders now. The stink is worse.
+
+> s
+[ Underground river                                    Score: 127  Moves: 49 ]
+The river flows North around a Bend in the Cavern. You bravely battle the rapid current of the deepening waters. The water is a sickly Gray and filled with what appear to be small portions of animal carcasses. The water upwells here from an unseen source. The water swirls about your neck and it's only through your great determination that it doesn't suck you down into it.
+
+> d
+[ Deep beneath the Water                               Score: 127  Moves: 50 ]
+You plunge deeper and deeper into the greasy, grey water. Finally, nearly
+out of breath, you note something unusual in the depths.
+   There is Valve the the image of a dragonhead forged into it
+   A two headed slasher fish comes for you
+
+> throw meat at fish
+[ Deep beneath the Water                               Score: 127  Moves: 51 ]
+You kill the fish; it vanishes in a cloud of red smoke.
+
+> turn valve
+[ Well                                                 Score: 132  Moves: 52 ]
+Turning the valve causes the water to suddenly drain away, leaving muck and mire on the floor. In the muck many indistiguishable things aare revealed.
+
+You stand ankle deep in the mire. The stink that rises from it is not
+describable. The wall of the well are slick with ooze and unclimbable.
+   A muck covered dragon key gleams dully
+   A short, slimy, lever protrudes from the muck.
+
+> get key
+[ Well                                                 Score: 132  Moves: 53 ]
+You pick up the dragon key.
+
+> pull lever
+[ Deep beneath the Water                               Score: 132  Moves: 54 ]
+Pulling the lever causes the room to fill with the grey water as fast as it emptied. The sudden flow leaves you out of breath and swimming for you life.
+
+You plunge deeper and deeper into the greasy, grey water. Finally, nearly
+out of breath, you note something unusual in the depths.
+   There is Valve the the image of a dragonhead forged into it
+   There is a small piece of rotting meat here
+
+> u
+[ Underground river                                    Score: 132  Moves: 55 ]
+The river flows North around a Bend in the Cavern. You bravely battle the rapid current of the deepening waters. The water is a sickly Gray and filled with what appear to be small portions of animal carcasses. The water upwells here from an unseen source. The water swirls about your neck and it's only through your great determination that it doesn't suck you down into it.
+
+> n
+[ Underground river                                    Score: 132  Moves: 56 ]
+The Murky waters of the river is fed by three streams coming from the North, South and East. The Water tries to sweep you away toward the West. The filthy water comes half way to your shoulders now. The stink is worse.
+
+> w
+[ Undergound river                                     Score: 132  Moves: 57 ]
+The Underground river you now wade waist deep in, is full of garbage,
+debris and small living things. The odor is terrible. The dirty river
+flows East to West, vanishing into a locked iron grating. At hand are
+steps carved into the stone walls that would allow you to climb to
+the court yard above.
+   An Iron Grating bars the way
+
+> turn key
+[ Underground river                                    Score: 142  Moves: 58 ]
+The key turns in the dragon lock of the Iron Grate. The Grate opens and the river carries you bodily along with the rest of the effluvient.
+
+The river rushes West into the darkness. Behind you you hear the grate slam shut.
+
+> w
+[ Caverns                                              Score: 142  Moves: 59 ]
+You have entered an elaborate maze of tunnels in a Cavern. The river flows West to North. There are Tunnels running off in all directions.
+
+> w
+[ Caverns                                              Score: 142  Moves: 60 ]
+You stand on (more or less) dry ground. There are Tunnels running off in every direction.
+
+> w
+[ Caverns                                              Score: 142  Moves: 61 ]
+The river flows North to West. There are Tunnels running off in every direction.
+
+> w
+[ Caverns                                              Score: 142  Moves: 62 ]
+The river runs East to North. There are Tunnels running off in every direction.
+
+> n
+[ Cavern                                               Score: 142  Moves: 63 ]
+The river flows from South to West. There are Tunnels running off in every direction
+
+> w
+[ White Beach                                          Score: 152  Moves: 64 ]
+You stand on a pure white beach. The River flows from the caverns, in the East to the open sea in the West. South is more open beach.
+
+> s
+[ White Beach                                          Score: 172  Moves: 65 ]
+You stand on a pure white beach surrounded on the West and South sides
+by the open sea. North is more open Beach and East is an unclimbable
+cliff. The sun beats down unmercifully here  ...
+   There is a bleached out Human skeleton half buried in the sand
+   There is a shin bone here
+
+> get bone
+[ White Beach                                          Score: 172  Moves: 66 ]
+You pick up the shin bone.
+
+> turn bone
+[ White Beach                                          Score: 172  Moves: 67 ]
+As the bone turns (Like the television Soap Opera) A small mechanism is revealed. The bone only appears to be a bone. It is apparently something quite unexpected. But what?  There is a small hole in one end of it.
+
+> n
+[ White Beach                                          Score: 172  Moves: 68 ]
+You stand on a pure white beach. The River flows from the caverns, in the East to the open sea in the West. South is more open beach.
+
+> n
+[ White beach                                          Score: 172  Moves: 69 ]
+You stand on a pure white beach. North is a path with leads torward the top of an active volcano. South is more beach with a river running through its center. West is the open sea. East is an unclimbable cliff.
+
+> n
+[ Foot path                                            Score: 172  Moves: 70 ]
+The foot path slowly ascends the side of the volcano. Below you the beach reflects the bright sun shine.
+
+> u
+[ Foot path                                            Score: 172  Moves: 71 ]
+The path steepens. Above is a place to rest, below the Beach is but a small white patch. There is a mysterous rumbling from the volcano
+
+> u
+[ Foot Path                                            Score: 172  Moves: 72 ]
+The foot path steepens even more. You slowly and laboriously work your way toward the top of the volcano. Just East of the path is a place to rest.
+
+> u
+[ Foot path                                            Score: 172  Moves: 73 ]
+The foot path seems to continue. It as as steep as ever. The smoke from the volcano obscures your vison and makes you sneeze. Be very careful as it is a long way down.
+
+> push spear
+[ Foot path                                            Score: 182  Moves: 74 ]
+You cleverly extend the spear in front of you and find there is a large gap in the path where it has collapsed. You extend the spear further and touch the other side. Placing one end of the spear on the far side, and the other into a small crevice, you bravely step out over the precipice and onto the spear. Balancing your load you work your way across and soon reach the other side. You regain the spear and look about.
+
+The foot path levels somewhat and continues toward the top. Down you
+see the path has collapsed an there is a 10 foot gap leading stright down
+between where you are and the lower section of path.
+   An old tree trunck is alongside the path
+
+> u
+[ A ledge                                              Score: 182  Moves: 75 ]
+You stand now on a ledge which overhangs the volcano. The place is set
+for a ritual and the hungry flames in the inferno below seem to be
+licking at base of the Ledge. Anticipating a blood offering.
+   Golden chains inprision a beautiful princess
+   The huge dragon has come to feast on a Human sacrifice.
+
+> shoot bone at dragon
+[ A ledge                                              Score: 182  Moves: 76 ]
+You shoot the dragon; it vanishes in a cloud of red smoke.
+
+> push chains
+[ Ledge                                                Score: 243  Moves: 77 ]
+As you touch the chains the Pricess is released. She falls to her knees in gratitude before you.
+
+The volcano roars and flames shoot up hundreds of feet.
+   A dainty princess is at your side
+   A tiny note is here.
+
+> drop torch
+[ Ledge                                                Score: 243  Moves: 78 ]
+You drop the torch.
+
+> get princess
+[ Ledge                                                Score: 243  Moves: 79 ]
+You pick up the dainty princess.
+
+> get note
+[ Ledge                                                Score: 243  Moves: 80 ]
+You pick up the tiny note.
+
+> read note
+[ Ledge                                                Score: 243  Moves: 81 ]
+The note says," Take the Princess away from the volcano, and return to the courtyard where the quest will be almost complete. Touch not the princess until that time but keep thy darn hands to thyself! "
+
+> d
+[ Foot path                                            Score: 242  Moves: 82 ]
+The foot path levels somewhat and continues toward the top. Down you
+see the path has collapsed an there is a 10 foot gap leading stright down
+between where you are and the lower section of path.
+   An old tree trunck is alongside the path
+
+> push trunk
+[ Foot path                                            Score: 242  Moves: 83 ]
+You push the tree trunk across the gap and place it into a small crevice on either side. You now carefully cross the gap atop the trunk and safely reach the far side. As you do the trunk slips and crashes to the base of the cave in.  Had you been on the log you would have died.
+
+The foot path seems to continue. It as as steep as ever. The smoke from the volcano obscures your vison and makes you sneeze. Be very careful as it is a long way down.
+
+> d
+[ Foot Path                                            Score: 242  Moves: 84 ]
+The foot path steepens even more. You slowly and laboriously work your way toward the top of the volcano. Just East of the path is a place to rest.
+
+> d
+[ Foot path                                            Score: 242  Moves: 85 ]
+The path steepens. Above is a place to rest, below the Beach is but a small white patch. There is a mysterous rumbling from the volcano
+
+> d
+[ Foot path                                            Score: 242  Moves: 86 ]
+The foot path slowly ascends the side of the volcano. Below you the beach reflects the bright sun shine.
+
+> d
+[ White beach                                          Score: 242  Moves: 87 ]
+You stand on a pure white beach. North is a path with leads torward the top of an active volcano. South is more beach with a river running through its center. West is the open sea. East is an unclimbable cliff.
+
+> s
+[ White Beach                                          Score: 242  Moves: 88 ]
+You stand on a pure white beach. The River flows from the caverns, in the East to the open sea in the West. South is more open beach.
+
+> e
+[ Cavern                                               Score: 242  Moves: 89 ]
+The river flows from South to West. There are Tunnels running off in every direction
+
+> n
+[ Caverns                                              Score: 242  Moves: 90 ]
+You have left the river and stand on (more or less) dry ground. There are Tunnels running off in all directions
+
+> s
+[ Caverns                                              Score: 242  Moves: 91 ]
+The river flows from South to West. There are Tunnels running off in every direction.
+
+> s
+[ Caverns                                              Score: 242  Moves: 92 ]
+You have entered an elaborate maze of tunnels in a Cavern. The river flows West to North. There are Tunnels running off in all directions.
+
+> e
+[ Underground river                                    Score: 242  Moves: 93 ]
+The river rushes West into the darkness. Behind you you hear the grate slam shut.
+
+> e
+[ Undergound river                                     Score: 242  Moves: 94 ]
+The Underground river you now wade waist deep in, is full of garbage,
+debris and small living things. The odor is terrible. The dirty river
+flows East to West, vanishing into a locked iron grating. At hand are
+steps carved into the stone walls that would allow you to climb to
+the court yard above.
+   An Iron Grating bars the way
+
+> u
+[ Court Yard                                           Score: 242  Moves: 95 ]
+You stand in a beautiful court yard. As you look about you, you see an
+open grate just off the walkway and to the East an ornate doorway. West
+an closed portcullis stands ready to guard the castle against intruders.
+You notice there is a large, marble stone in the center of the courtyard.
+   A massive Marble stone catches your eye. There are words inscribed upon it.
+
+> push princess
+[ Gate house                                           Score: 247  Moves: 96 ]
+No sooner than you touch her, she runs to the Gatehouse. You follow trying to explain. She forgives you and presses a hidden button. Gates begin to open and close magically in front of your bewildered eyes.
+
+The great gate to the West stands open. A cheering throng awaits to give you a Hero's greeting. The East Portcullis slams shut behind you. Seems they are glad to be rid of you.
+
+> w
+[ Street of Beggers                                    Score: 247  Moves: 96 ]
+As you pass through the great gates they majestically close. The great locks slam shut. The throng of peasants surrounds your with greeting. They touch you and your treasures.  You have won the game! Unfortunately they become so enthusiastic that you are trampled in the melee! You die, however, with a broad smile on your face.
+
+Your score is 247 (out of 258 possible). You have visited 46 locations (out of 55 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

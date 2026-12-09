@@ -1,0 +1,1051 @@
+
+Loading game...
+
+        +----------------------------------------------------------+
+        |    W E L C O M E    T O    A D V E N T U R E L A N D     |
+        |                                                          |
+        |                      by Scott Adams                      |
+        |                                                          |
+        | Adapted for the Adventure Game Toolkit by David Malmberg |
+        |                                                          |
+        |                           ****                           |
+        +----------------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+[ In Thick Forest                                         Score: 0  Moves: 0 ]
+
+In Thick Forest
+You are in the middle of a thick forest.
+   There are tall trees all around you.
+
+> e
+[ Sunny Meadow                                            Score: 0  Moves: 1 ]
+
+Sunny Meadow
+You are in the middle of a sunny meadow.  There is a lake to the east and a
+swamp-like area to the south.
+   There is a small sign here.
+   A large dragon is asleep near the edge of the meadow.  It is snoring loudly.
+
+> e
+[ Shore of a Lake                                         Score: 8  Moves: 2 ]
+
+Shore of a Lake
+You are on the shore of a large lake.  To the west is a meadow.  A thick
+forest lies to the north.  To the south you can see a large hole.
+   The lake has clear blue water.
+   There is a wooden sign near the edge of the water.
+   There is a small golden fish here.
+   You see a rusty axe on the ground.
+
+> get axe
+[ Shore of a Lake                                         Score: 8  Moves: 3 ]
+You are now carrying the rusty axe.
+
+> n
+[ Quicksand Bog                                           Score: 7  Moves: 4 ]
+
+Quicksand Bog
+You are in the middle of a quicksand bog.  It is very dangerous here.
+   You see a statue of a small blue oxe.
+
+> get ox
+[ Quicksand Bog                                           Score: 7  Moves: 5 ]
+You are now carrying the blue ox.
+
+> bunyon
+[ Quicksand Bog                                           Score: 0  Moves: 6 ]
+Something you are holding vibrated and...
+
+> swim
+[ Shore of a Lake                                         Score: 8  Moves: 7 ]
+You struggle through the bog and finally reach the shore.
+
+Shore of a Lake
+You are on the shore of a large lake.  To the west is a meadow.  A thick
+forest lies to the north.  To the south you can see a large hole.
+   The lake has clear blue water.
+   There is a wooden sign near the edge of the water.
+   There is a small golden fish here.
+
+> s
+[ Edge of Bottomless Hole                                 Score: 0  Moves: 8 ]
+
+Edge of Bottomless Hole
+You are standing on the edge of a bottomless hole.  There is a small ledge a few feet below the top of the hole.
+
+> go ledge
+[ Ledge in Bottomless Hole                                Score: 0  Moves: 9 ]
+You carefully climb down to the ledge inside the hole.
+
+Ledge in Bottomless Hole
+You are perched precareiously on a small ledge near the top of the bottomless
+hole.  Be careful!
+   There is a flint and steel here.
+
+> get flint
+[ Ledge in Bottomless Hole                               Score: 0  Moves: 10 ]
+You are now carrying the flint.
+
+> u
+[ Edge of Bottomless Hole                                Score: 0  Moves: 11 ]
+
+Edge of Bottomless Hole
+You are standing on the edge of a bottomless hole.  There is a small ledge a few feet below the top of the hole.
+
+> w
+[ Dismal Swamp                                           Score: 0  Moves: 12 ]
+
+Dismal Swamp
+You are in the middle of a dismal swamp.  There is a meadow to the north.
+   A tall cypress tree stands at the edge of the swamp.
+   There is some evil-smelling mud here.
+   You can smell swamp gas all around you.
+   You see a floating patch of oily slime at the edge of the swamp.
+   The are pesky chiggers everywhere.
+
+> w
+[ Hidden Grove                                          Score: 14  Moves: 13 ]
+
+Hidden Grove
+You are in a hidden grove of trees.  It is very peaceful here.  There are
+trees all around you except to the east where you can see a swamp-like area.
+   A large sign says - PAUL'S PLACE
+   There is some jeweled fruit here.
+   You see a statue of a small blue oxe.
+   You see a rusty axe on the ground.
+
+> get axe
+[ Hidden Grove                                          Score: 14  Moves: 14 ]
+You are now carrying the rusty axe.
+
+> get ox
+[ Hidden Grove                                          Score: 14  Moves: 15 ]
+You are now carrying the blue ox.
+
+> get fruit
+[ Hidden Grove                                          Score: 14  Moves: 16 ]
+You are now carrying the jeweled fruit.
+
+> e
+[ Dismal Swamp                                          Score: 14  Moves: 17 ]
+
+Dismal Swamp
+You are in the middle of a dismal swamp.  There is a meadow to the north.
+   A tall cypress tree stands at the edge of the swamp.
+   There is some evil-smelling mud here.
+   You can smell swamp gas all around you.
+   You see a floating patch of oily slime at the edge of the swamp.
+   The are pesky chiggers everywhere.
+
+> climb tree
+[ Top of Cypress Tree                                   Score: 14  Moves: 18 ]
+You climb to the top of the old cypress tree.
+
+Top of Cypress Tree
+You are in the top of a tall cypress tree.  Below you is a dismal swamp.
+   There is a spider web among the tree branches.
+   There is a ring of skeleton keys here.
+
+> get keys
+[ Top of Cypress Tree                                   Score: 14  Moves: 19 ]
+You are now carrying the skeleton keys.
+
+> d
+[ Dismal Swamp                                          Score: 14  Moves: 20 ]
+
+Dismal Swamp
+You are in the middle of a dismal swamp.  There is a meadow to the north.
+   A tall cypress tree stands at the edge of the swamp.
+   There is some evil-smelling mud here.
+   You can smell swamp gas all around you.
+   You see a floating patch of oily slime at the edge of the swamp.
+   The are pesky chiggers everywhere.
+
+> chop tree
+[ Dismal Swamp                                          Score: 14  Moves: 21 ]
+TIMBER...  The tree crashes to the ground.
+
+> drop axe
+[ Dismal Swamp                                          Score: 14  Moves: 22 ]
+You drop the rusty axe.
+
+> get mud
+[ Dismal Swamp                                          Score: 14  Moves: 23 ]
+You are now carrying the smelly mud.
+
+> go stump
+[ In Large Hollow Stump                                 Score: 14  Moves: 24 ]
+You climb into the center of the hollow stump.
+
+In Large Hollow Stump
+You are in a large hollow stump in the middle of a dismal swamp.  There is a
+hole leading down into the darkness.
+   A large sign is nailed to the inside of the tree stump.
+   You see a dark hole leading downward.
+   There is a brass lamp here.
+   There is a bottle of water here.
+
+> drop ox
+[ In Large Hollow Stump                                 Score: 14  Moves: 25 ]
+You drop the blue ox.
+
+> drop fruit
+[ In Large Hollow Stump                                 Score: 14  Moves: 26 ]
+You drop the jeweled fruit.
+
+> d
+[ In Root Chamber                                       Score: 22  Moves: 27 ]
+
+In Root Chamber
+You are in a small root chamber under the stump.  A dark hole leads downward.
+   There is large pot of rubies here.
+
+> get rubies
+[ In Root Chamber                                       Score: 22  Moves: 28 ]
+You are now carrying the pot-of rubies.
+
+> u
+[ In Large Hollow Stump                                 Score: 22  Moves: 29 ]
+
+In Large Hollow Stump
+You are in a large hollow stump in the middle of a dismal swamp.  There is a
+hole leading down into the darkness.
+   There is some jeweled fruit here.
+   You see a statue of a small blue oxe.
+   A large sign is nailed to the inside of the tree stump.
+   You see a dark hole leading downward.
+   There is a brass lamp here.
+   There is a bottle of water here.
+
+> drop rubies
+[ In Large Hollow Stump                                 Score: 22  Moves: 30 ]
+You drop the pot-of rubies.
+
+> get lamp
+[ In Large Hollow Stump                                 Score: 22  Moves: 31 ]
+You are now carrying the brass lamp.
+
+> rub lamp
+[ In Large Hollow Stump                                 Score: 29  Moves: 32 ]
+As you rub the lamp, a glowing genie suddenly appears.  It drops something and then vanishes.
+
+> rub lamp
+[ In Large Hollow Stump                                 Score: 36  Moves: 33 ]
+As you rub the lamp, a glowing genie suddenly appears.  It drops something and then vanishes.
+
+> get bottle
+[ In Large Hollow Stump                                 Score: 36  Moves: 34 ]
+You are now carrying the water bottle.
+
+> u
+[ Dismal Swamp                                          Score: 36  Moves: 35 ]
+
+Dismal Swamp
+You are in the middle of a dismal swamp.  There is a meadow to the north.
+   You see a hollow stump and the remains of a felled tree.
+   You can smell swamp gas all around you.
+   You see a floating patch of oily slime at the edge of the swamp.
+   The are pesky chiggers everywhere.
+   You see a rusty axe on the ground.
+
+> put oil in lamp
+[ Dismal Swamp                                          Score: 36  Moves: 36 ]
+The "magic" oil attracts the magic lamp.  Your lamp is now full of oil.
+
+> go stump
+[ In Large Hollow Stump                                 Score: 36  Moves: 37 ]
+You climb into the center of the hollow stump.
+
+In Large Hollow Stump
+You are in a large hollow stump in the middle of a dismal swamp.  There is a
+hole leading down into the darkness.
+   There is some jeweled fruit here.
+   You see a statue of a small blue oxe.
+   A large sign is nailed to the inside of the tree stump.
+   You see a dark hole leading downward.
+   There is a beautiful ring here.  It has a large diamond.
+   There a diamond-studded bracelet here.
+   There is large pot of rubies here.
+
+> d
+[ In Root Chamber                                       Score: 36  Moves: 38 ]
+
+In Root Chamber
+You are in a small root chamber under the stump.  A dark hole leads downward.
+
+> d
+[ Semi-dark Hole                                        Score: 36  Moves: 39 ]
+
+Semi-dark Hole
+You are in a semi-dark hole below the root chamber.
+   There is small locked door at the end of the hole.
+
+> unlock door
+[ Semi-dark Hole                                        Score: 36  Moves: 40 ]
+You unlock the door and swing it open revealing a hallway beyond.
+
+> drop keys
+[ Semi-dark Hole                                        Score: 36  Moves: 41 ]
+You drop the skeleton keys.
+
+> light lamp
+[ Semi-dark Hole                                        Score: 36  Moves: 42 ]
+OK... you light the lamp.
+
+> go door
+[ Long Down-sloping Hallway                             Score: 36  Moves: 43 ]
+You go through the door and enter the hallway beyond.
+
+Long Down-sloping Hallway
+You are in a long hallway.  It slops downward into the darkness.
+
+> d
+[ Large Cavern                                          Score: 36  Moves: 44 ]
+
+Large Cavern
+You are in the middle of large cavern.  There are exits in all directions.
+
+> s
+[ Royal Anteroom                                        Score: 36  Moves: 45 ]
+
+Royal Anteroom
+You are in the Royal Anteroom.  A large cavern lies to the north.
+   A set of stone stairs lead upward into the darkness.
+   You see an empty wine bladder here.
+
+> get bladder
+[ Royal Anteroom                                        Score: 36  Moves: 46 ]
+You are now carrying the wine bladder.
+
+> n
+[ Large Cavern                                          Score: 36  Moves: 47 ]
+
+Large Cavern
+You are in the middle of large cavern.  There are exits in all directions.
+
+> u
+[ Long Down-sloping Hallway                             Score: 36  Moves: 48 ]
+
+Long Down-sloping Hallway
+You are in a long hallway.  It slops downward into the darkness.
+
+> u
+[ Semi-dark Hole                                        Score: 36  Moves: 49 ]
+
+Semi-dark Hole
+You are in a semi-dark hole below the root chamber.
+   There is a ring of skeleton keys here.
+   There is an open door with a hallway beyond.
+
+> extinguish lamp
+[ Semi-dark Hole                                        Score: 36  Moves: 50 ]
+OK... you extinguish the lamp.
+
+> u
+[ In Root Chamber                                       Score: 36  Moves: 51 ]
+
+In Root Chamber
+You are in a small root chamber under the stump.  A dark hole leads downward.
+
+> u
+[ In Large Hollow Stump                                 Score: 36  Moves: 52 ]
+
+In Large Hollow Stump
+You are in a large hollow stump in the middle of a dismal swamp.  There is a
+hole leading down into the darkness.
+   There is some jeweled fruit here.
+   You see a statue of a small blue oxe.
+   A large sign is nailed to the inside of the tree stump.
+   You see a dark hole leading downward.
+   There is a beautiful ring here.  It has a large diamond.
+   There a diamond-studded bracelet here.
+   There is large pot of rubies here.
+
+> drop mud
+[ In Large Hollow Stump                                 Score: 36  Moves: 53 ]
+You drop the smelly mud.
+
+> u
+[ Dismal Swamp                                          Score: 36  Moves: 54 ]
+
+Dismal Swamp
+You are in the middle of a dismal swamp.  There is a meadow to the north.
+   You see a hollow stump and the remains of a felled tree.
+   You can smell swamp gas all around you.
+   You see a floating patch of oily slime at the edge of the swamp.
+   The are pesky chiggers everywhere.
+   You see a rusty axe on the ground.
+
+> get gas
+[ Dismal Swamp                                          Score: 36  Moves: 55 ]
+You put some of the swamp gas in the bladder.
+
+> go stump
+[ In Large Hollow Stump                                 Score: 36  Moves: 56 ]
+You climb into the center of the hollow stump.
+
+In Large Hollow Stump
+You are in a large hollow stump in the middle of a dismal swamp.  There is a
+hole leading down into the darkness.
+   There is some jeweled fruit here.
+   There is some evil-smelling mud here.
+   You see a statue of a small blue oxe.
+   A large sign is nailed to the inside of the tree stump.
+   You see a dark hole leading downward.
+   There is a beautiful ring here.  It has a large diamond.
+   There a diamond-studded bracelet here.
+   There is large pot of rubies here.
+
+> d
+[ In Root Chamber                                       Score: 36  Moves: 57 ]
+
+In Root Chamber
+You are in a small root chamber under the stump.  A dark hole leads downward.
+
+> d
+[ Semi-dark Hole                                        Score: 36  Moves: 58 ]
+
+Semi-dark Hole
+You are in a semi-dark hole below the root chamber.
+   There is a ring of skeleton keys here.
+   There is an open door with a hallway beyond.
+
+> light lamp
+[ Semi-dark Hole                                        Score: 36  Moves: 59 ]
+OK... you light the lamp.
+
+> go door
+[ Long Down-sloping Hallway                             Score: 36  Moves: 60 ]
+You go through the door and enter the hallway beyond.
+
+Long Down-sloping Hallway
+You are in a long hallway.  It slops downward into the darkness.
+
+> d
+[ Large Cavern                                          Score: 36  Moves: 61 ]
+
+Large Cavern
+You are in the middle of large cavern.  There are exits in all directions.
+
+> s
+[ Royal Anteroom                                        Score: 36  Moves: 62 ]
+
+Royal Anteroom
+You are in the Royal Anteroom.  A large cavern lies to the north.
+   A set of stone stairs lead upward into the darkness.
+
+> u
+[ Royal Chamber                                         Score: 36  Moves: 63 ]
+
+Royal Chamber
+You are in the Royal Chamber.  Stairs lead downward.
+   There is a bricked-up window in the west wall.
+
+> drop bladder
+[ Royal Chamber                                         Score: 36  Moves: 64 ]
+You drop the gas bladder.
+
+> light bladder
+[ Royal Chamber                                         Score: 36  Moves: 65 ]
+The gas bladder blows up!  It blows a hole in the brick wall.
+
+> go hole
+[ On Narrow Ledge                                       Score: 36  Moves: 66 ]
+You carefully climb through the hole to the ledge beyond.
+
+On Narrow Ledge
+You are on a narrow ledge by a chasm.  Across the chasm is the Throne Room.
+
+> jump
+[ On Ledge                                              Score: 44  Moves: 67 ]
+You take a running leap and sail across the chasm.
+
+On Ledge
+You are on a ledge by the Throne Room.
+   There is a thin black bear roaming about the ledge area.
+   There is a magic mirror here.
+
+> scream
+[ On Ledge                                              Score: 44  Moves: 68 ]
+The bear is startled and falls off the ledge to the chasm far below!  There is no way that it could have survived that fall.
+
+> get mirror
+[ On Ledge                                              Score: 44  Moves: 69 ]
+You are now carrying the magic mirror.
+
+> go throne
+[ Throne Room                                           Score: 52  Moves: 70 ]
+You walk along the ledge to the East until you find it.
+
+Throne Room
+You are in the Throne Room.  There is a ledge to the west.
+   There is a marble throne against one wall.
+   There is a gold crown here.
+
+> get crown
+[ Throne Room                                           Score: 52  Moves: 71 ]
+You are now carrying the gold crown.
+
+> w
+[ On Ledge                                              Score: 52  Moves: 72 ]
+
+On Ledge
+You are on a ledge by the Throne Room.
+
+> jump
+[ On Narrow Ledge                                       Score: 52  Moves: 73 ]
+You take a running leap and sail across the chasm.
+
+On Narrow Ledge
+You are on a narrow ledge by a chasm.  Across the chasm is the Throne Room.
+
+> w
+[ Royal Chamber                                         Score: 52  Moves: 74 ]
+
+Royal Chamber
+You are in the Royal Chamber.  Stairs lead downward.
+   There is a hole in the middle of a bricked-up window in the west wall.
+   There are several loose fire bricks laying about.
+
+> get bricks
+[ Royal Chamber                                         Score: 52  Moves: 75 ]
+These suckers are heavy!!
+
+> d
+[ Royal Anteroom                                        Score: 52  Moves: 76 ]
+
+Royal Anteroom
+You are in the Royal Anteroom.  A large cavern lies to the north.
+   A set of stone stairs lead upward into the darkness.
+
+> n
+[ Large Cavern                                          Score: 52  Moves: 77 ]
+
+Large Cavern
+You are in the middle of large cavern.  There are exits in all directions.
+
+> d
+[ Maze of Pits                                          Score: 52  Moves: 78 ]
+
+Maze of Pits
+You are in a maze of pits.  Tunnels lead off in all directions.
+
+> d
+[ Maze of Pits                                          Score: 52  Moves: 79 ]
+
+Maze of Pits
+You are in a maze of pits.  Tunnels lead off in all directions.
+
+> w
+[ Maze of Pits                                          Score: 52  Moves: 80 ]
+
+Maze of Pits
+You are in a maze of pits.  Tunnels lead off in all directions.
+   There are some strange scratchings on the rock wall.
+
+> d
+[ Maze of Pits                                          Score: 60  Moves: 81 ]
+
+Maze of Pits
+You are in a maze of pits.  Tunnels lead off in all directions.
+   You see an arrow pointing down.
+   There is a thick Persian rug here.
+
+> get rug
+[ Maze of Pits                                          Score: 60  Moves: 82 ]
+You are now carrying the persian rug.
+
+> d
+[ Bottom of a Chasm                                     Score: 68  Moves: 83 ]
+
+Bottom of a Chasm
+You are at the bottom of a chasm.  Far above you are two ledges.  One ledge
+has a bricked-up window just above it.
+   The body of a bear lies to one side.  He is quite dead.
+   There is golden net here.
+   There is a large sign here.
+   There is a stream of lava flowing through the room.
+
+> build dam
+[ Bottom of a Chasm                                     Score: 76  Moves: 84 ]
+You build a dam across the lava.
+
+> drop bricks
+[ Bottom of a Chasm                                     Score: 76  Moves: 85 ]
+You drop the loose bricks.
+
+> pour water
+[ Bottom of a Chasm                                     Score: 76  Moves: 86 ]
+You pour the water on the firestone and it cools off.
+
+> get firestone
+[ Bottom of a Chasm                                     Score: 76  Moves: 87 ]
+You are now carrying the cold firestone.
+
+> u
+[ Maze of Pits                                          Score: 68  Moves: 88 ]
+
+Maze of Pits
+You are in a maze of pits.  Tunnels lead off in all directions.
+   You see an arrow pointing down.
+
+> away
+[ Semi-dark Hole                                        Score: 68  Moves: 89 ]
+You are magically wisked away on your carpet to...
+
+Semi-dark Hole
+You are in a semi-dark hole below the root chamber.
+   There is a ring of skeleton keys here.
+   There is an open door with a hallway beyond.
+
+> extinguish lamp
+[ Semi-dark Hole                                        Score: 68  Moves: 90 ]
+OK... you extinguish the lamp.
+
+> u
+[ In Root Chamber                                       Score: 68  Moves: 91 ]
+
+In Root Chamber
+You are in a small root chamber under the stump.  A dark hole leads downward.
+
+> u
+[ In Large Hollow Stump                                 Score: 68  Moves: 92 ]
+
+In Large Hollow Stump
+You are in a large hollow stump in the middle of a dismal swamp.  There is a
+hole leading down into the darkness.
+   There is some jeweled fruit here.
+   There is some evil-smelling mud here.
+   You see a statue of a small blue oxe.
+   A large sign is nailed to the inside of the tree stump.
+   You see a dark hole leading downward.
+   There is a beautiful ring here.  It has a large diamond.
+   There a diamond-studded bracelet here.
+   There is large pot of rubies here.
+
+> drop rug
+[ In Large Hollow Stump                                 Score: 68  Moves: 93 ]
+You drop the persian rug.
+
+> drop mirror
+[ In Large Hollow Stump                                 Score: 68  Moves: 94 ]
+Mirror lands softly on the rug - lights up and says: "DRAGON STINGS and fades." I don't get it - hope you do.
+
+> drop crown
+[ In Large Hollow Stump                                 Score: 68  Moves: 95 ]
+You drop the gold crown.
+
+> drop firestone
+[ In Large Hollow Stump                                 Score: 68  Moves: 96 ]
+You drop the cold firestone.
+
+> u
+[ Dismal Swamp                                          Score: 68  Moves: 97 ]
+
+Dismal Swamp
+You are in the middle of a dismal swamp.  There is a meadow to the north.
+   You see a hollow stump and the remains of a felled tree.
+   You can smell swamp gas all around you.
+   You see a floating patch of oily slime at the edge of the swamp.
+   The are pesky chiggers everywhere.
+   You see a rusty axe on the ground.
+
+> e
+[ Edge of Bottomless Hole                               Score: 68  Moves: 98 ]
+
+Edge of Bottomless Hole
+You are standing on the edge of a bottomless hole.  There is a small ledge a few feet below the top of the hole.
+
+> n
+[ Shore of a Lake                                       Score: 76  Moves: 99 ]
+
+Shore of a Lake
+You are on the shore of a large lake.  To the west is a meadow.  A thick
+forest lies to the north.  To the south you can see a large hole.
+   The lake has clear blue water.
+   There is a wooden sign near the edge of the water.
+   There is a small golden fish here.
+
+> get water
+[ Shore of a Lake                                      Score: 76  Moves: 100 ]
+The bottle is now full of sea water.
+
+> get fish
+[ Shore of a Lake                                      Score: 76  Moves: 101 ]
+You manage to catch the fish with your bare hands.
+
+> s
+[ Edge of Bottomless Hole                              Score: 76  Moves: 102 ]
+
+Edge of Bottomless Hole
+You are standing on the edge of a bottomless hole.  There is a small ledge a few feet below the top of the hole.
+
+> w
+[ Dismal Swamp                                         Score: 76  Moves: 103 ]
+
+Dismal Swamp
+You are in the middle of a dismal swamp.  There is a meadow to the north.
+   You see a hollow stump and the remains of a felled tree.
+   You can smell swamp gas all around you.
+   You see a floating patch of oily slime at the edge of the swamp.
+   The are pesky chiggers everywhere.
+   You see a rusty axe on the ground.
+
+> go stump
+[ In Large Hollow Stump                                Score: 76  Moves: 104 ]
+You climb into the center of the hollow stump.
+
+In Large Hollow Stump
+You are in a large hollow stump in the middle of a dismal swamp.  There is a
+hole leading down into the darkness.
+   There is some jeweled fruit here.
+   There is some evil-smelling mud here.
+   You see a statue of a small blue oxe.
+   A large sign is nailed to the inside of the tree stump.
+   You see a dark hole leading downward.
+   There is a beautiful ring here.  It has a large diamond.
+   There a diamond-studded bracelet here.
+   There is large pot of rubies here.
+   There is a magic mirror here.
+   There is a gold crown here.
+   There is a thick Persian rug here.
+   There is a beautiful firestone here.  It is now cold.
+
+> drop fish
+[ In Large Hollow Stump                                Score: 76  Moves: 105 ]
+You drop the golden fish.
+
+> get mud
+[ In Large Hollow Stump                                Score: 76  Moves: 106 ]
+You are now carrying the smelly mud.
+
+> get rug
+[ In Large Hollow Stump                                Score: 76  Moves: 107 ]
+You are now carrying the persian rug.
+
+> u
+[ Dismal Swamp                                         Score: 76  Moves: 108 ]
+
+Dismal Swamp
+You are in the middle of a dismal swamp.  There is a meadow to the north.
+   You see a hollow stump and the remains of a felled tree.
+   You can smell swamp gas all around you.
+   You see a floating patch of oily slime at the edge of the swamp.
+   The are pesky chiggers everywhere.
+   You see a rusty axe on the ground.
+
+> put oil in lamp
+[ Dismal Swamp                                         Score: 76  Moves: 109 ]
+You fill the lamp with oil.
+
+> go stump
+[ In Large Hollow Stump                                Score: 76  Moves: 110 ]
+You climb into the center of the hollow stump.
+
+In Large Hollow Stump
+You are in a large hollow stump in the middle of a dismal swamp.  There is a
+hole leading down into the darkness.
+   There is some jeweled fruit here.
+   You see a statue of a small blue oxe.
+   There is a small golden fish here.
+   A large sign is nailed to the inside of the tree stump.
+   You see a dark hole leading downward.
+   There is a beautiful ring here.  It has a large diamond.
+   There a diamond-studded bracelet here.
+   There is large pot of rubies here.
+   There is a magic mirror here.
+   There is a gold crown here.
+   There is a beautiful firestone here.  It is now cold.
+
+> d
+[ In Root Chamber                                      Score: 76  Moves: 111 ]
+
+In Root Chamber
+You are in a small root chamber under the stump.  A dark hole leads downward.
+
+> d
+[ Semi-dark Hole                                       Score: 76  Moves: 112 ]
+
+Semi-dark Hole
+You are in a semi-dark hole below the root chamber.
+   There is a ring of skeleton keys here.
+   There is an open door with a hallway beyond.
+
+> light lamp
+[ Semi-dark Hole                                       Score: 76  Moves: 113 ]
+OK... you light the lamp.
+
+> go door
+[ Long Down-sloping Hallway                            Score: 76  Moves: 114 ]
+You go through the door and enter the hallway beyond.
+
+Long Down-sloping Hallway
+You are in a long hallway.  It slops downward into the darkness.
+
+> d
+[ Large Cavern                                         Score: 76  Moves: 115 ]
+
+Large Cavern
+You are in the middle of large cavern.  There are exits in all directions.
+
+> d
+[ Maze of Pits                                         Score: 76  Moves: 116 ]
+
+Maze of Pits
+You are in a maze of pits.  Tunnels lead off in all directions.
+
+> d
+[ Maze of Pits                                         Score: 76  Moves: 117 ]
+
+Maze of Pits
+You are in a maze of pits.  Tunnels lead off in all directions.
+
+> w
+[ Maze of Pits                                         Score: 76  Moves: 118 ]
+
+Maze of Pits
+You are in a maze of pits.  Tunnels lead off in all directions.
+   There are some strange scratchings on the rock wall.
+
+> d
+[ Maze of Pits                                         Score: 76  Moves: 119 ]
+
+Maze of Pits
+You are in a maze of pits.  Tunnels lead off in all directions.
+   You see an arrow pointing down.
+
+> d
+[ Bottom of a Chasm                                    Score: 84  Moves: 120 ]
+
+Bottom of a Chasm
+You are at the bottom of a chasm.  Far above you are two ledges.  One ledge
+has a bricked-up window just above it.
+   There are several loose fire bricks laying about.
+   The body of a bear lies to one side.  He is quite dead.
+   There is golden net here.
+   There is a large sign here.
+   There is lava stream with a brick dam across it.
+
+> get net
+[ Bottom of a Chasm                                    Score: 84  Moves: 121 ]
+You are now carrying the golden net.
+
+> u
+[ Maze of Pits                                         Score: 84  Moves: 122 ]
+
+Maze of Pits
+You are in a maze of pits.  Tunnels lead off in all directions.
+   You see an arrow pointing down.
+
+> away
+[ Semi-dark Hole                                       Score: 84  Moves: 123 ]
+You are magically wisked away on your carpet to...
+
+Semi-dark Hole
+You are in a semi-dark hole below the root chamber.
+   There is a ring of skeleton keys here.
+   There is an open door with a hallway beyond.
+
+> go door
+[ Long Down-sloping Hallway                            Score: 84  Moves: 124 ]
+You go through the door and enter the hallway beyond.
+
+Long Down-sloping Hallway
+You are in a long hallway.  It slops downward into the darkness.
+
+> d
+[ Large Cavern                                         Score: 84  Moves: 125 ]
+
+Large Cavern
+You are in the middle of large cavern.  There are exits in all directions.
+
+> n
+[ Large Tunnel                                         Score: 84  Moves: 126 ]
+
+Large Tunnel
+You are in a large tunnel which runs north and south.
+
+> n
+[ Large 8-sided Room                                   Score: 92  Moves: 127 ]
+
+Large 8-sided Room
+You are in a large 8-sided room.  The only exit is to the south.
+   You see a large gob of royal honey.
+   A swarm of large African "killer" bees is buzzing around your head.
+
+> get honey
+[ Large 8-sided Room                                   Score: 92  Moves: 128 ]
+You are now carrying the royal honey.
+
+> pour water
+[ Large 8-sided Room                                   Score: 92  Moves: 129 ]
+Your bottle is empty and the ground is wet. Your feet are now wet.
+
+> get bees
+[ Large 8-sided Room                                   Score: 92  Moves: 130 ]
+You put the bees in the bottle.  They are not happy!
+
+> s
+[ Large Tunnel                                         Score: 92  Moves: 131 ]
+
+Large Tunnel
+You are in a large tunnel which runs north and south.
+
+> s
+[ Large Cavern                                         Score: 92  Moves: 132 ]
+
+Large Cavern
+You are in the middle of large cavern.  There are exits in all directions.
+
+> u
+[ Long Down-sloping Hallway                            Score: 92  Moves: 133 ]
+
+Long Down-sloping Hallway
+You are in a long hallway.  It slops downward into the darkness.
+
+> u
+[ Semi-dark Hole                                       Score: 92  Moves: 134 ]
+
+Semi-dark Hole
+You are in a semi-dark hole below the root chamber.
+   There is a ring of skeleton keys here.
+   There is an open door with a hallway beyond.
+
+> extinguish lamp
+[ Semi-dark Hole                                       Score: 92  Moves: 135 ]
+OK... you extinguish the lamp.
+
+> u
+[ In Root Chamber                                      Score: 92  Moves: 136 ]
+
+In Root Chamber
+You are in a small root chamber under the stump.  A dark hole leads downward.
+
+> u
+[ In Large Hollow Stump                                Score: 92  Moves: 137 ]
+
+In Large Hollow Stump
+You are in a large hollow stump in the middle of a dismal swamp.  There is a
+hole leading down into the darkness.
+   There is some jeweled fruit here.
+   You see a statue of a small blue oxe.
+   There is a small golden fish here.
+   A large sign is nailed to the inside of the tree stump.
+   You see a dark hole leading downward.
+   There is a beautiful ring here.  It has a large diamond.
+   There a diamond-studded bracelet here.
+   There is large pot of rubies here.
+   There is a magic mirror here.
+   There is a gold crown here.
+   There is a beautiful firestone here.  It is now cold.
+
+> drop honey
+[ In Large Hollow Stump                                Score: 92  Moves: 138 ]
+You drop the royal honey.
+
+> drop net
+[ In Large Hollow Stump                                Score: 92  Moves: 139 ]
+You drop the golden net.
+
+> drop rug
+[ In Large Hollow Stump                                Score: 92  Moves: 140 ]
+You drop the persian rug.
+
+> u
+[ Dismal Swamp                                         Score: 92  Moves: 141 ]
+
+Dismal Swamp
+You are in the middle of a dismal swamp.  There is a meadow to the north.
+   You see a hollow stump and the remains of a felled tree.
+   You can smell swamp gas all around you.
+   You see a floating patch of oily slime at the edge of the swamp.
+   The are pesky chiggers everywhere.
+   You see a rusty axe on the ground.
+
+> drop mud
+[ Dismal Swamp                                         Score: 92  Moves: 142 ]
+You drop the smelly mud.
+
+> n
+[ Sunny Meadow                                         Score: 92  Moves: 143 ]
+
+Sunny Meadow
+You are in the middle of a sunny meadow.  There is a lake to the east and a
+swamp-like area to the south.
+   There is a small sign here.
+   A large dragon is asleep near the edge of the meadow.  It is snoring loudly.
+
+> release bees
+[ Sunny Meadow                                        Score: 100  Moves: 144 ]
+The bees attack the dragon which gets up and flies away.  The bees chase the dragon into the western horizon until it disappears from sight.
+
+> get eggs
+[ Sunny Meadow                                        Score: 100  Moves: 145 ]
+You are now carrying the dragon eggs.
+
+> s
+[ Dismal Swamp                                        Score: 100  Moves: 146 ]
+
+Dismal Swamp
+You are in the middle of a dismal swamp.  There is a meadow to the north.
+   You see a hollow stump and the remains of a felled tree.
+   There is some evil-smelling mud here.
+   You can smell swamp gas all around you.
+   You see a floating patch of oily slime at the edge of the swamp.
+   The are pesky chiggers everywhere.
+   You see a rusty axe on the ground.
+
+> go stump
+[ In Large Hollow Stump                               Score: 100  Moves: 147 ]
+You climb into the center of the hollow stump.
+
+In Large Hollow Stump
+You are in a large hollow stump in the middle of a dismal swamp.  There is a
+hole leading down into the darkness.
+   There is some jeweled fruit here.
+   You see a statue of a small blue oxe.
+   There is a small golden fish here.
+   A large sign is nailed to the inside of the tree stump.
+   You see a dark hole leading downward.
+   There is a beautiful ring here.  It has a large diamond.
+   There a diamond-studded bracelet here.
+   There is large pot of rubies here.
+   You see a large gob of royal honey.
+   There is a magic mirror here.
+   There is a gold crown here.
+   There is a thick Persian rug here.
+   There is golden net here.
+   There is a beautiful firestone here.  It is now cold.
+
+> drop eggs
+[ In Large Hollow Stump                               Score: 100  Moves: 148 ]
+You drop the dragon eggs.
+
+> u
+[ Dismal Swamp                                        Score: 100  Moves: 149 ]
+
+Dismal Swamp
+You are in the middle of a dismal swamp.  There is a meadow to the north.
+   You see a hollow stump and the remains of a felled tree.
+   There is some evil-smelling mud here.
+   You can smell swamp gas all around you.
+   You see a floating patch of oily slime at the edge of the swamp.
+   The are pesky chiggers everywhere.
+   You see a rusty axe on the ground.
+
+> score
+You are a noble and brave adventurer!  You are also a winner!
+
+Your score is 100 (out of 108 possible). You have visited 26 locations (out of 32 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

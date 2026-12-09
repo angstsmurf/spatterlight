@@ -1,0 +1,64 @@
+
+
+# Around the World in Eighty Days (Atari ST, v1.1): no commands at all, the
+# score is the sum of the points of the cities visited (once each). This tour
+# visits every city that is not a dead end before flying home, for 48 of the
+# 55 points (London itself is the last); the other 7
+# belong to fatal rooms (Tahiti, Siberia, Reykjavik).
+# Europe: Paris, Amsterdam, Frankfurt, West Berlin, Athens, Brindisi, Rome, Suez
+s
+ne
+s
+ne
+sw
+s
+w
+n
+s
+se
+n
+# Karachi, then the Trans-Siberian railway and the Far East
+e
+n
+e
+e
+w
+se
+ne
+sw
+s
+# India and South-East Asia
+w
+w
+w
+ne
+se
+se
+n
+n
+e
+w
+s
+s
+s
+se
+n
+# Manila, Tokyo and across the Pacific
+e
+n
+e
+# North and South America, then home from New York
+n
+e
+s
+s
+w
+s
+e
+e
+e
+nw
+n
+n
+n
+e

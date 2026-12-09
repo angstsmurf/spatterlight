@@ -1,0 +1,24 @@
+
+
+s
+w
+n
+w
+get cheese
+e
+e
+get plunger
+read number
+w
+s
+s
+s
+# The phone booth's number is on the W.C. wall.
+155899817
+s
+use cheese
+s
+use plunger
+s
+s
+u

@@ -10,6 +10,11 @@
 # other (their rows have source "-"); the .TTL and .INS files come straight
 # from the source archive and are ordinary fetch rows.
 #
+# Two more games, Adventureland and Pirate Adventure, are the sample sources
+# of the AGT Master's Edition (programming/agt/agtmastr.zip).  They are single
+# .AGT files for its MCOMPILE.EXE, which also writes the .TTL, .INS and .VOC
+# from the source, so for these every installed file is compiled.
+#
 #   sh test/compile_games.sh          # build what is missing
 #   sh test/compile_games.sh cave     # just the folders named
 #   sh test/fetch_games.sh fetch      # then: the .TTL/.INS files, and verify
@@ -36,10 +41,13 @@ tools=https://ifarchive.org/if-archive/programming/agt
 #   std: COMPILE.EXE from agt135.zip (AGT 1.35)
 #   big: COMPILEB.EXE from agtbig.zip (the BIG version, 1.7), for sources
 #        numbered for it (nouns from 300, creatures from 500)
+#   master: MCOMPILE.EXE of the Master's Edition 1.56; the "archive" is the
+#        zip inside agtmastr.zip that holds GAME.AGT
 games='
 andkara   andkara.zip   ANDKARA   std
 bigdate   bigd-src.zip  BIGDATE   std
 cave      cave.zip      CAVE      std
+detectiv  detectiv.zip  DETECTIV  std
 fastlane  fastlane.zip  FASTLANE  std
 house     house.zip     HOUSE     std
 lady      lady.zip      LADY      std
@@ -56,6 +64,8 @@ undergnd  undergnd.zip  UNDERGND  std
 water     water.zip     WATER     std
 wpc       wpc.zip       WPC       std
 zimlab    zimlab.zip    ZIMLAB    std
+advland   ADVLAND.ZIP   ADVLAND   master
+pirate    PIRATE.ZIP    PIRATE    master
 '
 
 download() {                            # download URL -> cache, echo the path
@@ -101,6 +111,29 @@ echo "$games" | while read -r folder zip stem kind; do
   if [ -f "$dir/$folder/$stem.D\$\$" ]; then
     printf 'have     %s\n' "$folder"; continue
   fi
+  w="$work/$folder"; mkdir -p "$w/in" || exit 2
+  if [ "$kind" = master ]; then
+    # MCOMPILE reads GAME.AGT and, from the current directory, STDDEFS.AGT
+    # (#INCLUDEd), AGT.STD (the default messages, compiled into GAME.DA6)
+    # and AGT.VOC; all but the source are in the kit's MASTERS.ZIP.
+    if ! m=$(download "$tools/agtmastr.zip"); then
+      printf 'FAILED   %s: download failed\n' "$folder"; continue
+    fi
+    unzip -p "$m" MASTERS.ZIP > "$w/in/masters.zip" < /dev/null
+    unzip -p "$m" "$zip" > "$w/in/game.zip" < /dev/null
+    unzip -qqo "$w/in/masters.zip" MCOMPILE.EXE AGT.STD STDDEFS.AGT AGT.VOC -d "$w" < /dev/null
+    unzip -qqo "$w/in/game.zip" "$stem.AGT" -d "$w" < /dev/null
+    rm -rf "$w/in"
+    if ! compile "$w" MCOMPILE "$stem" || [ ! -s "$w/$stem.DA1" ]; then
+      printf 'FAILED   %s: the compiler did not finish\n' "$folder"; continue
+    fi
+    mkdir -p "$dir/$folder" || exit 2
+    for f in "$w/$stem.D\$\$" "$w/$stem".DA[1-6] "$w/$stem".TTL "$w/$stem".INS "$w/$stem".VOC; do
+      [ -f "$f" ] && cp "$f" "$dir/$folder/"
+    done
+    printf 'built    %s\n' "$folder"
+    continue
+  fi
   case "$kind" in
     big) tool=agtbig.zip exe=COMPILEB.EXE ;;
     *)   tool=agt135.zip exe=COMPILE.EXE ;;
@@ -108,7 +141,6 @@ echo "$games" | while read -r folder zip stem kind; do
   if ! a=$(download "$src/$zip") || ! t=$(download "$tools/$tool"); then
     printf 'FAILED   %s: download failed\n' "$folder"; continue
   fi
-  w="$work/$folder"; mkdir -p "$w/in" || exit 2
   unzip -qqo "$a" -d "$w/in" < /dev/null
   unzip -p "$t" "$exe" > "$w/$exe" < /dev/null
   for e in DAT CMD MSG TTL INS; do            # DOS wants upper-case 8.3 names

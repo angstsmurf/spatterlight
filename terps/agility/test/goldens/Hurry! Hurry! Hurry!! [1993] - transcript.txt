@@ -1,0 +1,2367 @@
+
+Loading game...
+
+           +---------------------------------------------------+
+           |              Hurry!  Hurry!  Hurry!               |
+           |                                                   |
+           |    Visit the Great Florian's Traveling Circus     |
+           | and Flourishing Florilegium of Flamboyant Wonders |
+           |                                                   |
+           |      An Illustrated, Musical Text Adventure       |
+           |                 By David Malmberg                 |
+           |                       ****                        |
+           +---------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+In this game, you play the role of Buzz Crusher, the Chief-of-Police of Midvale, Ohio.  Last night, two very valuable paintings were stolen from the Midvale Art Museum.  The stolen paintings were works by Wyeth and Renoir. When you studied the FBI's computerized crime records to see if similar crimes had been perpetrated elsewhere recently, you discovered that a total of four other art thefts had been done in four separate cities during the last four weeks.  The first theft was a Picasso painting in Washington DC, the second theft was a Seurat painting in Baltimore, the third was a rare Egyptian tapestry in Philadelphia, and the fourth was a Van Gogh painting in Pittsburgh.  These cities stretch from Washington to Midvale in a pattern that suggests the thief is moving slowly across the country.
+
+The next morning, over your first cup of coffee at your kitchen table, you are still puzzling of the pattern of the thefts when you happen to glance down at today's Midvale Gazette.  A banner headline from a full page ad jumps out at you:
+
+   "Direct From Smash Engagements In Washington DC, Baltimore, Philadelphia
+    and Pittsburgh ....
+
+The Great Florian's Traveling Circus and Flourishing Florilegium of Flamboyant Wonders ....
+
+    Today is the last day .... at the county fair grounds ...."
+
+A visit to the circus is in order -- and there is no time to waste.  You
+decide that you don't need your uniform or your gun, but your handcuffs will
+come in handy.  You throw on some old clothes, pin your badge to your shirt,
+grab a reference book from your bookcase, whistle for your faithful dog Rex
+and drive to the fair grounds south of town.
+          --- HIT ANY KEY ---
+
+[ Field                                                  Score: 0   10:15 am ]
+
+Field
+
+In this game you will get points for (1) recovering the stolen art works, (2) apprehending the thief, and (3) doing and/or seeing interesting and/or fun things.
+
+You are at the edge of a vast field of oak trees.  There is a large circus
+tent to the north.  You can hear calliope music in the distance.
+   There is a large sign here.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> print order form
+
+OK
+DIFFERENCES BETWEEN THE CLASSIC EDITION AND THE MASTER'S EDITION OF AGT
+
+The "Classic Edition" (i.e., the normal/old/regular version) of AGT is very simple to use and can be used by programming novices or even by non-programmer's to create very professional text adventures similar to those from firms like Infocom.  Versions of the "Classic Edition" are available for IBM, Macintosh, Atari ST and Amiga computers and games created on any of these computers can be re-compiled and played on any of the other computers.  The Classic Edition is still supported and available from Softworks as Shareware for only $20 (or $40 including a 223 page printed manual with lots and lots of detailed examples).
+
+The "Master's Edition" contains all the features and capabilities of the "Classic Edition" plus a whole lot more.  It is totally compatible with the Classic Edition and games originally developed for the Classic Edition can be easily converted to and used with the Master's Edition.  The Master's Edition is available only for IBM (or compatible) computers.  The Master's Edition is aimed at the more sophisticated and experienced programmer/game designer.  The Master's Edition allows you to create games that are approximately twice as large as those possible using the Classic Edition.  Plus, your games can have optional graphic illustrations, sound effects, music, "pop-up" hints, unique fonts (EGA or VGA screens only), and a customizeable "look-and-feel" user interface including a menu-driven player input option.
+
+The Master's Edition is available from Softworks for only $50.  This price includes the cost of six ZIPped disks with over 5 megabytes of goodies including complete documentation on disk, a bunch of game creation utilities, several brand new sample games including the complete AGT source code to HUMONGOUS CAVE (believed to be the largest text adventure game available on any microcomputer).  The Master's Edition package also includes the complete AGT source code to the game you are currently playing with all of its related files.
+
+Which version is right for you?  If you are a "power" gamer/programmer and know that you can use (or need) the full power of the Master's Edition, then by all means -- get the Master's Edition.  If you have less experience with programming or game design, then you should probably start with the Classic Edition.  If you select the Classic Edition, you can always upgrade later when you need the full power of the Master's Edition -- for a special "registered AGT user" upgrade price of only $35.
+
+           ADVENTURE GAME TOOLKIT (AGT) REGISTRATION/ORDER FORM
+
+Remit to:
+    Softworks 43064 Via Moraga Mission San Jose, California  94539-5748
+
+You can also order by phone using your Mastercard or VISA by dialing
+(510) 659-0533, 6:00 PM to 9:00 PM., PST ONLY, Monday to Thursday
+                9:00 AM to 5:00 PM., PST ONLY, Saturday and Sunday
+
+AGT Registration (Classic Edition)........................ $ 20.00     $ ______
+    includes: (1) Notice of future AGT upgrades, new AGT Adventures and
+    related AGT products.  (2) Latest version of the programs, sample
+    Adventure game source files (CAVE, CRUSADE, UNDERGND, ALICE and others),
+    and summary documentation on disk.  Over one and half megabyte of program
+    and data files -- ZIPped on two disks.  (3) Telephone support from 7 PM to
+    9 PM PST (M-Th) plus Weekends.  (4) The option to upgrade to the Master's
+    Edition of AGT at any time for only $ 35.
+
+Above with printed AGT manual (Classic Edition)........... $ 40.00     $ ______
+    includes: Above items plus printed manual (223 pages) with numerous
+    detailed examples on how to use the Adventure Game Toolkit to create very
+    professional and very clever Adventure games.  The printed AGT manual has
+    approximately 300% the amount of information as contained in the summary
+    disk documentation.
+
+Printed "Classic Edition" AGT manual (Only) .............. $ 25.00     $ ______
+
+Master's Edition AGT Purchase ............................ $ 50.00     $ ______
+    The Master's Edition of AGT is for the IBM only and is aimed at
+    more sophisticated programmers/game designers.  The package includes:
+    (1) Notice of future AGT upgrades, new AGT Adventures and related AGT
+    products.  (2) Latest version of the Master's Edition programs and
+    utilities, sample Adventure game source files (HUMONGOUS CAVE, HURRY,
+    PORK, SQUYNCH, PIRATE and others), and complete documentation on disk.
+    Over five megabyte of program and data files -- ZIPped on six disks.
+    (3) Telephone support from 7 PM to 9 PM PST (M-Th) plus Weekends.
+
+    Orders are normally shipped by US mail at no additional charge.
+    For UPS ground shipment, please add $5.00............. $ 5.00      $ ______
+
+    Shipments outside the United States are sent via Air Mail:
+      For shipments to Africa, Hong Kong, Japan, New Zealand
+         or Australia add ................................ $ 14.00     $ ______
+      For shipments to Canada or Mexico add............... $  6.00     $ ______
+      For shipments to Great Britain and Europe add....... $ 10.00     $ ______
+      For shipments elsewhere outside the USA add......... $ 12.00     $ ______
+
+                                                    Subtotal           $ ______
+
+    (California residents please add 8.25% sales tax)          Tax     $ ______
+
+               ******** U.S. Dollars ONLY!!! -------------->>> Total   $ ______
+
+Payment by:    ( ) Check    ( ) MasterCard    ( ) VISA    ( ) Cash
+       ADVENTURE GAME TOOLKIT (AGT) REGISTRATION/ORDER FORM -- PAGE 2
+
+   Name: ____________________________________________________________
+
+Company: ____________________________________________________________
+
+Address: ____________________________________________________________
+
+       : ____________________________________________________________
+
+  City : ____________________________________________________________
+
+  State: ___________________________ Zip:____________________________
+
+Country: ____________________________________________________________
+
+Day Phone: _________________________ Eve: ___________________________
+
+ Card #: _________________________________ Exp. Date: _______________
+
+Signature of cardholder: ____________________________________________
+
+AGT Version/Disk Size desired: ______ Macintosh  ______ Atari ST  ______ Amiga
+
+                               ______ IBM 5 1/4  ______ IBM 3 1/2
+
+Disk density desired: ______ High  ______ Low
+
+------------------------ User comments ------------------------------
+
+I heard about the Adventure Game Toolkit (AGT) from
+     [ ] - Friend                      [ ] - Disk Vendor
+     [ ] - Computer Club               [ ] - Computer Store
+     [ ] - CompuServe                  [ ] - BIX
+     [ ] - GEnie                       [ ] - Electronic Bulletin Board
+     [ ] - Other - Please Specify ________________________________
+
+We would also appreciate any input you would care to give concerning AGT.  If you have any ideas or comments that would make AGT a better system, then please let us know.
+
+We value your comments and/or suggestions:
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+[ Field                                                 Score: 10   10:15 am ]
+You just received 10 extra points for printing the order form.
+
+> s
+[ Field                                                 Score: 10   10:17 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> s
+[ Field                                                 Score: 10   10:19 am ]
+The calliope music in the distance suddenly stops.
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> view sky
+[ Field                                                 Score: 20   10:19 am ]
+It's the world famous AGT blimp (I've always wanted a blimp!)
+
+> e
+[ Field                                                 Score: 20   10:24 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> view sky
+[ Field                                                 Score: 30   10:25 am ]
+It's a solar eclipse!  Funny... you didn't hear it was expected.
+
+> e
+[ Field                                                 Score: 30   10:30 am ]
+
+Field
+You are in the middle of a vast field of oak trees.  Through the trees to the
+south you can see a large house.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  house  tree
+
+> view sky
+[ Field                                                 Score: 40   10:33 am ]
+It's a genuine UFO!
+
+> n
+[ Field                                                 Score: 40   10:36 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> u
+[ Tree Top                                              Score: 40   10:38 am ]
+
+Tree Top
+You are balanced precariously on a branch near the top of an oak tree gazing out upon a vast field of more oak trees.
+
+  Illustrations:   scene  sky  tree
+
+> view sky
+[ Tree Top                                              Score: 50   10:38 am ]
+It's a bird, it's a plane... it's Superman!!!
+
+> d
+[ Field                                                 Score: 50   10:38 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> n
+[ Field                                                 Score: 50   10:41 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> u
+[ Tree Top                                              Score: 50   10:45 am ]
+
+Tree Top
+You are balanced precariously on a branch near the top of an oak tree gazing out upon a vast field of more oak trees.
+
+  Illustrations:   scene  sky  tree
+
+> view sky
+[ Tree Top                                              Score: 60   10:45 am ]
+It's a very familiar space ship.
+
+> d
+[ Field                                                 Score: 60   10:46 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> e
+[ Field                                                 Score: 60   10:50 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> view sky
+[ Field                                                 Score: 70   10:53 am ]
+It's an air race.
+
+> s
+[ Field                                                 Score: 70   10:56 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> view sky
+[ Field                                                 Score: 80   10:57 am ]
+It's an eagle soaring above the trees.
+
+> s
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> view sky
+[ Field                                                 Score: 90   10:58 am ]
+It's an old biplane.
+
+> e
+[ Field                                                 Score: 90   11:00 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   There is a circle of massive rocks here.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  massive rocks  dog rex  sky  tree
+
+> view rocks
+[ Field                                                Score: 100   11:03 am ]
+The rocks look quite medieval and eerie.
+
+> n
+[ Field                                                Score: 100   11:06 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> view sky
+[ Field                                                Score: 110   11:09 am ]
+It's a bunch of hot air balloons.
+
+> n
+[ Field                                                Score: 110   11:13 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> e
+[ Field                                                Score: 110   11:16 am ]
+You can hear calliope music in the distance.
+
+Field
+You are at the edge of a vast field of oak trees.  There is a large circus
+tent to the north.  You can hear calliope music in the distance.
+   There is a large sign here.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> e
+[ Field                                                Score: 110   11:18 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> s
+[ Field                                                Score: 110   11:20 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> u
+[ Tree Top                                             Score: 110   11:23 am ]
+
+Tree Top
+You are balanced precariously on a branch near the top of an oak tree gazing out upon a vast field of more oak trees.
+
+  Illustrations:   scene  sky  tree
+
+> view sky
+[ Tree Top                                             Score: 120   11:25 am ]
+It's the moon rising over the horizon.  Perhaps a bit early.
+
+> d
+[ Field                                                Score: 120   11:29 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> n
+[ Field                                                Score: 120   11:30 am ]
+
+Field
+You are in the middle of a vast field of oak trees.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> w
+[ Field                                                Score: 120   11:35 am ]
+You can hear calliope music in the distance.
+
+Field
+You are at the edge of a vast field of oak trees.  There is a large circus
+tent to the north.  You can hear calliope music in the distance.
+   There is a large sign here.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  sky  tree
+
+> n
+[ Front Door                                           Score: 120   11:36 am ]
+
+Front Door
+You are standing by the front door of the circus.  There is an opening in the wall of canvas to the north.  People are buying tickets and pouring through this opening.
+
+A barker is making a passion-filled sales pitch.  A circus clown is standing beside the opening.
+
+As you step up to the ticket booth, you are accosted by the clown who looks a lot like Colonel Sanders.
+
+"Hello, Chief," says the man, recognizing the badge pinned to your shirt.
+
+"I'm the Great Florian, the owner of the show.  I want you to know that we don't have any grift in my show -- we're strictly legit.  Feel free to look around the show as my guest.  Here is a free pass.  Just show the pass to any of the ticket takers or barkers and they will admit you to any of the shows or exhibits."
+
+"Have fun and I hope you enjoy the show," Florian smiles.
+
+You reply, "Thanks, I'll just look around."
+   A barker is making a passion-filled sales pitch.
+   The owner of the circus, the Great Florian, is standing beside the opening.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  barker  great florian  dog rex  sky
+
+> show pass
+[ South End of the Midway                              Score: 120   11:38 am ]
+The calliope music in the distance suddenly stops.
+
+The barker glances at your pass and says, "Enjoy the show!"  You walk past him and through the opening in the canvas.
+
+South End of the Midway
+You are at the south end of the midway.  There is a shooting gallery to the
+east.  The menagerie is to the west.  The remainder of the midway is north.
+The main exit from the circus is south.
+   Your faithful dog Rex is here.
+
+  Illustrations:   dog rex
+
+> open wallet
+The leather wallet is now open.
+Inside, you see the following:
+   Id
+   Credit card
+   Money
+
+> view money
+[ South End of the Midway                              Score: 130   11:40 am ]
+
+> e
+[ Shooting Gallery                                     Score: 130   11:40 am ]
+
+Shooting Gallery
+You step up to the shooting gallery and show your pass to the carny working the booth.  He hands you one of the air rifles.
+
+You take aim at the most difficult of the moving targets and begin shooting. After twenty shots and twenty direct hits, the carny hands you a Teddy Bear and says, "You're really a crack shot.  I think I've had enough for a while ... I'm taking a break."
+
+He puts the air rifles away and quietly leaves the booth.
+   There is an obnoxious kid here shooting at the targets with a slingshot.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  obnoxious kid  dog rex
+
+> get slingshot
+[ Shooting Gallery                                     Score: 140   11:45 am ]
+You grab the slingshot from the obnoxious kid.  He struggles to keep it, but finally gives up.
+
+"Give me my slingshot, Dude!  It's mine!" he exclaims.
+
+You reply, "I'm the Chief of Police and shooting with a slingshot in a public place is a violation of section 125378.934.B article 12 of the state penal code.  You're lucky I don't run you in."
+
+The kid slinks away muttering something about "police brutality" under his breath.
+
+> w
+[ South End of the Midway                              Score: 140   11:48 am ]
+
+South End of the Midway
+You are at the south end of the midway.  There is a shooting gallery to the
+east.  The menagerie is to the west.  The remainder of the midway is north.
+The main exit from the circus is south.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  dog rex
+
+> w
+[ East End of Menagerie                                Score: 140   11:48 am ]
+
+East End of Menagerie
+A barker stands by the entrance to the menagerie ballyhooing the wonders to be found inside .... "You have ample time before the big show starts to inspect this amazing traveling menagerie with its priceless specimens from every clime, its strange and wonderful array of curious beasts and zoological wonders... Step right in... Hurry!  Hurry! Hurry! ..."
+
+The animal cages in wagons, parked end to end, line the interior of the menagerie.  They are not the great and gaudy gold-encrusted parade of wagons that you remember from your youth; but rather, simply painted, red and white trucks and trailers with bars on the sides.
+
+You are at the east end of the menagerie.  There are animals and cages all
+around you and even more to the west.  To the east is the midway.
+   There is a large cheeta here, pacing in its cage.
+   There is a beautiful striped tiger here in a large cage.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  large cheeta  striped tiger  dog rex
+
+> examine cage
+[ East End of Menagerie                                Score: 140   11:52 am ]
+As you get close to the wagon cage, the tiger suddenly jumps at the bars and scares you silly.  You jump back to safety.
+
+You see part of a long narrow pole sticking out from under the cage.
+
+> get pole
+[ East End of Menagerie                                Score: 150   11:55 am ]
+You are now carrying the fiberglass pole.
+
+> w
+[ West End of Menagerie                                Score: 150   11:57 am ]
+
+West End of Menagerie
+You are at the west end of the menagerie.  There are animals and cages all
+around you and even more to the east.
+   There is an obnoxious kid here leaning against a skate board.
+   There is a large gorilla, sitting peacefully in one end of its cage.
+   There is a very tall giraffe here behind a fenced off area.
+   Your faithful dog Rex is here.
+There are several large elephants chained to a post.
+
+A couple of roustabouts walk by carrying buckets of water in both hands.  They give the water to the elephants which drink it up eagerly.
+
+Illustrations:   teddy bear  obnoxious kid  large gorilla  giraffe  gray elephants  dog rex  sky  tree
+
+> e
+[ East End of Menagerie                                Score: 150   12:01 pm ]
+
+East End of Menagerie
+You are at the east end of the menagerie.  There are animals and cages all
+around you and even more to the west.  To the east is the midway.
+   There is a large cheeta here, pacing in its cage.
+   There is a beautiful striped tiger here in a large cage.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  large cheeta  striped tiger  dog rex
+
+> w
+[ West End of Menagerie                                Score: 150   12:03 pm ]
+Two roustabouts walk by carrying buckets of water in both hands.  You over hear one of them mention that the giraffe has a sore throat.
+
+West End of Menagerie
+You are at the west end of the menagerie.  There are animals and cages all
+around you and even more to the east.
+   There is an obnoxious kid here leaning against a skate board.
+   There is a large gorilla, sitting peacefully in one end of its cage.
+   There is a very tall giraffe here behind a fenced off area.
+   There are several large gray elephants chained to a post.
+   Your faithful dog Rex is here.
+
+Illustrations:   teddy bear  obnoxious kid  large gorilla  giraffe  gray elephants  dog rex  sky  tree
+
+> e
+[ East End of Menagerie                                Score: 150   12:05 pm ]
+
+East End of Menagerie
+You are at the east end of the menagerie.  There are animals and cages all
+around you and even more to the west.  To the east is the midway.
+   There is a large cheeta here, pacing in its cage.
+   There is a beautiful striped tiger here in a large cage.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  large cheeta  striped tiger  dog rex
+
+> e
+[ South End of the Midway                              Score: 150   12:06 pm ]
+
+South End of the Midway
+You are at the south end of the midway.  There is a shooting gallery to the
+east.  The menagerie is to the west.  The remainder of the midway is north.
+The main exit from the circus is south.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  dog rex
+
+> n
+[ Midway of the Midway                                 Score: 150   12:10 pm ]
+
+Midway of the Midway
+You are in the middle of the midway.  A barker can be seen and heard to the
+east outside the entrance to the sideshow.  To the west is the "White Wagon,"
+the circus' main office.  More of the midway can be found to the north and the
+south.
+   There is an organ-grinder here cranking away at a small hand organ.
+   Your faithful dog Rex is here.
+There is a small monkey here (sitting on top of the organ).
+You reach out to pet the monkey.  As you touch it, the monkey jumps up
+on the organ-grinder's head.  It then yawns, scratches itself, and
+climbs back down to sit on top of the organ.  The monkey decides to
+ignore you.
+
+  Illustrations:   teddy bear  small monkey  dog rex
+
+> w
+[ By White Wagon                                       Score: 150   12:14 pm ]
+
+By White Wagon
+As you walk up to the door of the "White Wagon," the circus' main office, a clown opens the door and sneaks out of the office.  He is acting very suspiciously.
+
+Seeing you, he says "I'm Boffo.  I was just looking for Florian, but he isn't inside."  The clown seems awfully nervous.
+
+   Boffo, the clown, is here.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  boffo  dog rex
+
+> push bell
+[ By White Wagon                                       Score: 160   12:16 pm ]
+You push the bell, but other than a loud buzz, nothing happens.
+
+> unlock door with card
+You manage to slip the plastic credit card under the latch of the door lock and push the lock back out of the door jam.  At the same time, you turn the handle and push the door open.
+
+You step in to the office and quietly close the door behind you.
+          --- HIT ANY KEY ---
+
+[ In Office                                            Score: 160   12:21 pm ]
+
+In Office
+You are in the private office of the Great Florian.  There is a hallway to the west.  The exit is east.
+
+There are the usual office-type pieces of furniture:
+   A bookcase occupies one corner of the room.
+   Along the wall is an old file cabinet.
+   In the corner, there is a wooden coat rack.
+   A nice rain coat is here. ( on the rack )
+      There is a pocket on the right side of the rain coat.
+      And, strangely enough, a pocket on the left side also.
+   Florian's large oak desk sits in the center of the room.
+   There is a cushy swivel chair. ( behind desk )
+   There is a pile of mail here.
+   There is a IBM 486 sitting on a table against the wall near the door.
+Above the computer, there is a map on the wall.
+Next to the map on the wall is a Marilyn Monroe calendar.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  teddy bear  ibm 486  us map  wall calendar  dog rex
+
+> open right pocket
+[ In Office                                            Score: 170   12:24 pm ]
+The right pocket is now open.
+Inside, you see the following:
+   There is a rabbit's foot here.
+
+> get foot
+You are now carrying the rabbit's foot.
+
+> examine foot
+[ In Office                                            Score: 180   12:28 pm ]
+You rub the rabbit's foot for luck.
+
+> open left pocket
+The left pocket is now open.
+Inside, you see the following:
+   There is a iron key here.
+
+> get key
+[ In Office                                            Score: 180   12:29 pm ]
+You are now carrying the iron key.
+
+> unlock desk with iron key
+You unlock the desk using the key.
+
+> open desk
+[ In Office                                            Score: 180   12:31 pm ]
+The oak desk is now open.
+Inside, you see the following:
+   There is a diary here.  It is quite old.
+
+> get diary
+[ In Office                                            Score: 180   12:36 pm ]
+You are now carrying the old diary.
+
+> read diary
+This game was created using the "Master's Edition" of the Adventure Game Toolkit (AGT).  The "Master's Edition" is the long-awaited and long-promised version 2.0 of AGT and represents the response to over five years of AGT user's requests for improvements and additional capabilities and features.
+
+The MASTER'S EDITION of ADVENTURE GAME TOOLKIT is designed to allow a game designer/writer to create and play his/her own high-quality text adventure games with optional graphic illustrations, sound effects and music.  Once created, these adventure games can be shared with and enjoyed by others -- even if they do not have a copy of the Adventure Game Toolkit themselves.
+
+FEATURES OF MASTER'S EDITION OF THE ADVENTURE GAME TOOLKIT
+
+The Master's Edition of AGT has a number of features that make it the most comprehensive text adventure game creation product currently available.  Some of these key features are:
+
+   *     Default "look-and-feel" of Infocom adventure games with similar
+         screen layout and standard vocabulary and routines.
+
+   *     Large standard vocabulary with potential to define many more words
+         unique to a specific adventure.  Typical games can have a vocabulary
+         of 1000 words or more.
+
+   *     Sophisticated parser that can understand (1) complex input commands
+         including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound
+         commands separated by AND or THEN or punctuation symbols, and (3)
+         commands addressed to characters within the game.  Here are a few
+         examples of commands AGT can handle with ease:
+
+              GET THE FLASH LIGHT AND THEN SWITCH IT ON
+              PUT ON THE CLOAK, THEN EXAMINE IT; READ ITS LABEL
+              PLACE THE GREEN ROCK AND THE SMALL PEBBLE BEHIND THE TREE
+              ENTER THE HOUSE; GET ALL; EXIT; SOUTH; SOUTH THEN DOWN
+              SULU, SET A COURSE FOR ALPHA 14
+              SCOTTY, BEAM DOWN A TRICORDER AND THE QWERTY MODULE
+              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH
+                   THE BRASS KEY AND THEN LEAVE
+
+   *     Function and cursor keys predefined to input frequently used commands
+         and move directions.  Function keys may also be redefined to input
+         frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE
+         TO BABY.
+
+   *     An OOPS feature that allows you to edit/correct your input commands.
+
+   *     SCRIPT and UNSCRIPT commands to echo game output to printer.
+
+   *     Optional graphic illustrations using PCX formatted pictures for
+         display on CGA, EGA or VGA screens.  The PCX format is the most
+         widely available of any picture format and is supported by most PAINT
+         and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is
+         available.
+
+   *     Optional animation using FLI files (produced by Autodesk Animator,
+         Animator Pro, 3D-Studio, PC-Animate, StrataVision 3D and other
+         animation packages) that can be displayed on VGA screens (only).  The
+         FLI format is the most widely used animation format.  Plus -- a great
+         deal of FLI animation "clip-art" is available.
+
+   *     Optional music and sound effects that can be played in the
+         "background" during the game.  These sound effects can either use the
+         PC's internal speaker or use an AdLib or SoundBlaster (or compatible)
+         "sound card" (if one is available).
+
+   *     Optional user-definable "look-and-feel" interface including a
+         menu-driven player input option that displays feasible commands for
+         the player to pick from.
+
+   *     Optional "pop-up" hints available when the <Alt> and <h> keys are
+         pressed at the same time.
+
+   *     Optional fonts (EGA and VGA monitors only) that can be changed to
+         suit the needs of the game.  The Master's Edition comes with over
+         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a
+         Font Editor is provided that allows you to create your own unique
+         fonts.
+
+   *     Totally "backward" compatible with all previous versions of AGT.
+
+WHAT THE REVIEWERS HAVE SAID ABOUT THE ADVENTURE GAME TOOLKIT
+
+"Using the Adventure Game Toolkit, anyone with an ounce of imagination can create a text adventure game ... similar in layout and sophistication to those made by Infocom and other commercial developers."
+
+        -- Donald B. Trivette in PC Magazine
+
+"The Adventure Game Toolkit (AGT) acts as a compiler which allows for creating remarkably complex and sophisticated games in a fairly simple way .... AGT's parser reminds me of Infocom's."
+
+        -- Scorpia in Computer Gaming World
+
+"If you have ever wondered what it is like to create your own adventure games, but didn't have the programming knowledge to do it, this product is for you .... The process is easy ... and you'll have hours of fun doing it."
+
+        -- Resul DeMaria in Public Domain Software & Shareware
+
+"The Adventure Game Toolkit from Softworks ... provides all the tools you need to build your own text based adventure games .... The Adventure Game Toolkit is an extremely powerful development package."
+
+        -- Bob Napp in "Big Blue Disk"
+
+The Adventure & Strategy Club (of England) recently selected the Adventure Game Toolkit as the Best Utility of 1992.
+
+DIFFERENCES BETWEEN THE CLASSIC EDITION AND THE MASTER'S EDITION OF AGT
+
+The "Classic Edition" (i.e., the normal/old/regular version) of AGT is very simple to use and can be used by programming novices or even by non-programmer's to create very professional text adventures similar to those from firms like Infocom.  Versions of the "Classic Edition" are available for IBM, Macintosh, Atari ST and Amiga computers and games created on any of these computers can be re-compiled and played on any of the other computers.  The Classic Edition is still supported and available from Softworks as Shareware for only $20 (or $40 including a 223 page printed manual with lots and lots of detailed examples).
+
+The "Master's Edition" contains all the features and capabilities of the "Classic Edition" plus a whole lot more.  It is totally compatible with the Classic Edition and games originally developed for the Classic Edition can be easily converted to and used with the Master's Edition.  The Master's Edition is available only for IBM (or compatible) computers.  The Master's Edition is aimed at the more sophisticated and experienced programmer/game designer.  The Master's Edition allows you to create games that are approximately twice as large as those possible using the Classic Edition.  Plus, your games can have optional graphic illustrations, sound effects, music, "pop-up" hints, unique fonts (EGA or VGA screens only), and a customizeable "look-and-feel" user interface including a menu-driven player input option.
+
+The Master's Edition is available from Softworks for only $50.  This price includes the cost of six ZIPped disks with over 5 megabytes of goodies including complete documentation on disk, a bunch of game creation utilities, several brand new sample games including the complete AGT source code to:
+
+    *    HUMONGOUS CAVE (believed to be the largest text adventure game
+         available on any microcomputer).  Based on the "Colassal Cave"
+         adventure, but expanded to 1000 points, 300 locations, hundreds of
+         objects, elves and other creatures, treasures and puzzles.
+
+    *    HURRY! HURRY! HURRY! -- an illustrated, musical text adventure about
+         a mystery in a traveling circus with all of the game's related font,
+         music, sound effects and pictures files.
+
+    *    SHERLOCK HOLMES -- a very unusual, menu-driven adventure where you
+         play the famous detective and try to solve a total of 18 separate
+         cases.  This adventure illustrates the Master's Edition's vastly
+         improved capability to handle questions and answers.
+
+    *    BRAINSCAPE -- an adventure that takes place inside the brain similar
+         to the novels (and movie) by Isaac Asimov "Fantastic Voyage" and
+         "Fantastic Voyage II: Destination Brain".
+
+    *    SQUYNCH -- a classic adventure in-the-style-of-Infocom in which you
+         challenge the evils and mysteries of the Land of Squynch. Very clever!
+
+    *    PORK -- a parody of the Infocom ZORK series of adventures.  If
+         you were frustrated by ZORK, play PORK and enjoy the sweet fruits of
+         revenge.
+
+    *    ADVENTURELAND and PIRATE'S ADVENTURE -- two true classic games by
+         Scott Adams converted to AGT.  See how a real master of the genre
+         does his magic!
+
+WHICH VERSION IS RIGHT FOR YOU?
+
+If you are a "power" gamer/programmer and know that you can use (or need) the full power of the Master's Edition, then by all means -- get the Master's Edition.  If you have less experience with programming or game design, then you should probably start with the Classic Edition.  If you select the Classic Edition, you can always upgrade later when you need the full power of the Master's Edition -- for a special "registered AGT user" upgrade price of only $35.
+
+To order either the Classic Edition or the Master's Edition, just write or call:
+
+    Softworks
+    43064 Via Moraga
+    Mission San Jose, California  94539
+
+VISA or MasterCard accepted for telephone orders (510) 659-0533   6:00 PM to 9:00 PM -- PST only!
+
+To get a printed order form, just enter the COMMAND: PRINT FORM
+
+Softworks is a member of the Association of Shareware Professionals -- your guarantee of quality in shareware software.
+
+                            ┌─────────┐
+                      ┌─────┴───┐     │              (tm)
+                   ───│         │O    │───────────────────
+                      │   ┌─────┴╨──┐ │   Association of
+                      │   │         ├─┘   Shareware
+                      └───┤    O    │     Professionals
+                   ───────│    ║    │─────────────────────
+                          └────╨────┘     MEMBER
+
+> read diary
+[ In Office                                            Score: 190   12:39 pm ]
+Reality is for people who can't face science fiction.
+
+> drop argot book
+You drop the argot book.
+
+> get book
+[ In Office                                            Score: 190   12:40 pm ]
+OK...You get the book.
+
+> get argot book
+[ In Office                                            Score: 190   12:42 pm ]
+OK...You get the book.
+
+> drop hint book
+[ In Office                                            Score: 190   12:46 pm ]
+You drop the hint book.
+
+> view rare book
+[ In Office                                            Score: 200   12:51 pm ]
+
+> w
+[ Bedroom                                              Score: 200   12:53 pm ]
+
+Bedroom
+The bedroom is quite messy.  The bed is unmade.  There is a night table
+next to the bed.  The doorway to the office is to the east.  A bathroom is to
+the south.
+Above the bed, an oil painting hangs somewhat askew.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  teddy bear  rare book  dali painting  dog rex
+
+> open drawer
+[ Bedroom                                              Score: 200   12:58 pm ]
+You find some keys in the drawer.
+
+> get painting
+[ Bedroom                                              Score: 200    1:02 pm ]
+You take the picture off the wall.
+
+> view painting
+[ Bedroom                                              Score: 210    1:03 pm ]
+
+> s
+[ Bathroom                                             Score: 210    1:04 pm ]
+
+Bathroom
+The bathroom is quite messy also.
+There is a half-full bottle of medicine sitting on the floor.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  teddy bear  rare book  dali painting  dog rex
+
+> get bottle
+[ Bathroom                                             Score: 210    1:05 pm ]
+You pick the bottle up off the floor.
+
+> drink bottle
+[ Bathroom                                             Score: 220    1:10 pm ]
+You feel the power of the medicine coursing through your body!
+
+> n
+[ Bedroom                                              Score: 220    1:10 pm ]
+
+Bedroom
+The bedroom is quite messy.  The bed is unmade.  There is a night table
+next to the bed.  The doorway to the office is to the east.  A bathroom is to
+the south.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  teddy bear  rare book  dali painting  dog rex
+
+> e
+[ In Office                                            Score: 220    1:13 pm ]
+
+In Office
+You are in the private office of the Great Florian.  There is a hallway to the west.  The exit is east.
+
+There are the usual office-type pieces of furniture:
+   There is a book entitled "Circus Argot" here.
+   A bookcase occupies one corner of the room.
+   You see a book of adventure game hints.
+   Along the wall is an old file cabinet.
+   In the corner, there is a wooden coat rack.
+   A nice rain coat is here. ( on the rack )
+      There is a pocket on the right side of the rain coat.
+      And, strangely enough, a pocket on the left side also.
+   Florian's large oak desk sits in the center of the room.
+   There is a cushy swivel chair. ( behind desk )
+   There is a pile of mail here.
+   There is a IBM 486 sitting on a table against the wall near the door.
+   There is a map of the United States here.
+   There is a Marilyn Monroe calendar here.
+   Your faithful dog Rex is here.
+
+Illustrations:   scene  teddy bear  rare book  dali painting  ibm 486  us map wall calendar  dog rex
+
+> e
+[ By White Wagon                                       Score: 220    1:15 pm ]
+
+By White Wagon
+You are by entrance door to the "White Wagon," the circus' main office.  There
+is a door bell just to the right of the door.  The midway can be found to the
+east.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  dog rex
+
+> e
+[ Midway of the Midway                                 Score: 220    1:17 pm ]
+
+Midway of the Midway
+You are in the middle of the midway.  A barker can be seen and heard to the
+east outside the entrance to the sideshow.  To the west is the "White Wagon,"
+the circus' main office.  More of the midway can be found to the north and the
+south.
+   There is an organ-grinder here cranking away at a small hand organ.
+   There is a small monkey here (sitting on top of the organ).
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  small monkey  dog rex
+
+> e
+[ Sideshow Entrance                                    Score: 220    1:21 pm ]
+
+Sideshow Entrance
+A barker is ballyhooing the side show with vigor and passion.
+
+" ... all of the human freaks and wonders just the way they are pictured, painted, and described along this long line of pictorial paintings.  Just cast your eyes on these oddities ...
+
+Ten big acts, all inside, all alive, and all for just one price...."
+
+You glance at the gaudy pictures showing the "acts" to be found inside and see
+a tattooed lady, a sword swallower, a beautiful jungle girl, a giant monster,
+a knife thrower, and others such as a bearded lady, a wild man from deepest
+Borneo, a human pin cushion, a "living doll" midget lady, a pair of Siamese
+twins, and a man on a bed of nails.
+   There are a row of gaudy paintings showing the "acts" to be found inside.
+   A barker is giving his sales pitch while pointing to various pictures.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  barker  dog rex
+
+> e
+[ Sideshow                                             Score: 220    1:24 pm ]
+The barker notices your badge and lets you enter the sideshow.
+
+Sideshow
+You are in the middle of the side show.  Various exhibits can be found to the
+north and south.  The exit is to the west.
+   Sheena, the Jungle Girl, is behind a chained-off area here.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  jungle sheena  dog rex
+
+> n
+[ Sideshow                                             Score: 220    1:29 pm ]
+
+Sideshow
+You are in the middle of the side show.  Various exhibits can be found to the
+north and south.
+   A tattooed lady is standing with her back to you..
+   A tall monster-like person/thing is standing next to the tattooed lady.
+   Your faithful dog Rex is here.
+
+Illustrations:   teddy bear  rare book  dali painting  tattooed lady  monster dog rex
+
+> n
+[ South Side Of Fat Lady                               Score: 220    1:29 pm ]
+
+South Side Of Fat Lady
+An enormous fat lady sits (though no chair is visible) breathtakingly to the
+north.  The lady literally fills your vision.  She smiles at you cheerfully
+and blows you a kiss and then blushes.  You blush as well (for some strange
+reason).  She laughs at your embarrassment.
+   There is a large wooden sign beside the fat lady.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  dog rex
+
+> give bear to tina
+[ South Side Of Fat Lady                               Score: 220    1:31 pm ]
+Tina says, "Well aren't you a sweetie!  Thanks for the Teddy Bear!  But, you may need it later in the game.  You should keep it."
+
+> get wooden chair
+[ South Side Of Fat Lady                               Score: 230    1:36 pm ]
+Tina hands you the chair and smiles sweetly at you.
+
+South Side Of Fat Lady
+The fat lady smiles at you cheerfully and blows you a kiss and then blushes.
+You blush as well (for some strange reason).  She laughs at your embarrassment.
+Paths around her lead to the northwest and northeast.  More of the midway
+can be found to the south.
+   There is a large wooden sign beside the fat lady.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  dog rex
+
+> s
+[ Sideshow                                             Score: 230    1:39 pm ]
+
+Sideshow
+You are in the middle of the side show.  Various exhibits can be found to the
+north and south.
+   A tattooed lady is standing with her back to you..
+   A tall monster-like person/thing is standing next to the tattooed lady.
+   Your faithful dog Rex is here.
+
+Illustrations:   teddy bear  rare book  dali painting  tattooed lady  monster dog rex
+
+> s
+[ Sideshow                                             Score: 230    1:42 pm ]
+
+Sideshow
+You are in the middle of the side show.  Various exhibits can be found to the
+north and south.  The exit is to the west.
+   Sheena, the Jungle Girl, is behind a chained-off area here.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  jungle sheena  dog rex
+
+> s
+
+Sideshow
+You are at the south end of the side show.  Various exhibits can be found to the north.
+
+   Your faithful dog Rex is here.
+As you step up to the roped-off area.  A sword swallower swings a hugh sword wildly about his head.  The end of the sword comes within six inches of your nose.  You duck ... and the sword swallower laughs fiendishly.
+
+You are not the only one to be frightened by the sword.  Around you, a crowd of spectators shrieks with terror at the sound and sight of the sword swing just inches away from their faces.
+
+The sword swallower then proceeds to slowly slide the sword down his throat about a foot.  You can actually see it slide down his throat, because sections of his throat bulge out as the sword pass through them.  Then just as carefully and slowly, he draws the sword back out.
+
+He then holds the sword out in front of himself and smiles menacingly.
+
+Illustrations:   teddy bear  rare book  dali painting  scared crowd  sword swallower  dog rex
+
+> get sword
+[ Sideshow                                             Score: 230    1:44 pm ]
+The sword swallower looks at your badge and smiles.  "Sure officer, go ahead and take it.  I have other swords.  You can take that one."
+
+> n
+
+Sideshow
+You are in the middle of the side show.  Various exhibits can be found to the
+north and south.  The exit is to the west.
+   Sheena, the Jungle Girl, is behind a chained-off area here.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  jungle sheena  dog rex
+
+> w
+[ Sideshow Entrance                                    Score: 230    1:49 pm ]
+
+Sideshow Entrance
+You are in front of the entrance to the sideshow.  The midway is to the east.
+   There are a row of gaudy paintings showing the "acts" to be found inside.
+   A barker is giving his sales pitch while pointing to various pictures.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  barker  dog rex
+
+> w
+[ Midway of the Midway                                 Score: 230    1:54 pm ]
+
+Midway of the Midway
+You are in the middle of the midway.  A barker can be seen and heard to the
+east outside the entrance to the sideshow.  To the west is the "White Wagon,"
+the circus' main office.  More of the midway can be found to the north and the
+south.
+   There is an organ-grinder here cranking away at a small hand organ.
+   There is a small monkey here (sitting on top of the organ).
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  small monkey  dog rex
+
+> s
+[ South End of the Midway                              Score: 230    1:57 pm ]
+
+South End of the Midway
+You are at the south end of the midway.  There is a shooting gallery to the
+east.  The menagerie is to the west.  The remainder of the midway is north.
+The main exit from the circus is south.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  dog rex
+
+> s
+[ Front Door                                           Score: 230    2:01 pm ]
+
+Front Door
+You are standing by the front door of the circus.  There is an opening in the
+wall of canvas to the north.  People are buying tickets and pouring through
+this opening.
+   A barker is making a passion-filled sales pitch.
+   Your faithful dog Rex is here.
+
+Illustrations:   scene  teddy bear  rare book  dali painting  barker  dog rex sky
+
+> s
+[ Field                                                Score: 230    2:03 pm ]
+You can hear calliope music in the distance.
+
+Field
+You are at the edge of a vast field of oak trees.  There is a large circus
+tent to the north.  You can hear calliope music in the distance.
+   There is a large sign here.
+   Your faithful dog Rex is here.
+
+Illustrations:   scene  teddy bear  rare book  dali painting  dog rex  sky tree
+
+> cut tree with sword
+[ Field                                                Score: 230    2:04 pm ]
+You cut a wooden stick off of one of the tree's branches.  It is about a foot long.  At the sight of the stick Rex wags his tail. You can hear calliope music in the distance.
+
+> throw stick
+[ Field                                                Score: 230    2:08 pm ]
+You throw the stick as far as you can.  It sails through the air in a high arc as Rex chases after it.  They both disappear out of sight.  After what seems like a long time, Rex prances back into view carrying a stick in his mouth. However, it is a different stick.  This stick has a brass key tied to one end as if the owner of the key wanted to make sure that he didn't misplace the key.
+
+Rex gives you the key (and its stick) and you scratch him behind his ears and gives him a few affectionate pats.  "Good dog," you praise. You can hear calliope music in the distance.
+
+> n
+[ Front Door                                           Score: 230    2:08 pm ]
+
+Front Door
+You are standing by the front door of the circus.  There is an opening in the
+wall of canvas to the north.  People are buying tickets and pouring through
+this opening.
+   A barker is making a passion-filled sales pitch.
+   Your faithful dog Rex is here.
+
+Illustrations:   scene  teddy bear  rare book  dali painting  barker  dog rex sky
+
+> show pass
+[ South End of the Midway                              Score: 230    2:08 pm ]
+The calliope music in the distance suddenly stops.
+
+The barker glances at your pass and says, "Enjoy the show!"  You walk past him and through the opening in the canvas.
+
+South End of the Midway
+You are at the south end of the midway.  There is a shooting gallery to the
+east.  The menagerie is to the west.  The remainder of the midway is north.
+The main exit from the circus is south.
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  dog rex
+
+> n
+[ Midway of the Midway                                 Score: 230    2:08 pm ]
+
+Midway of the Midway
+You are in the middle of the midway.  A barker can be seen and heard to the
+east outside the entrance to the sideshow.  To the west is the "White Wagon,"
+the circus' main office.  More of the midway can be found to the north and the
+south.
+   There is an organ-grinder here cranking away at a small hand organ.
+   There is a small monkey here (sitting on top of the organ).
+   Your faithful dog Rex is here.
+
+  Illustrations:   teddy bear  rare book  dali painting  small monkey  dog rex
+
+> n
+[ North End of the Midway                              Score: 230    2:10 pm ]
+
+North End of the Midway
+You are in the north end of the midway.  The rest of the midway can be found
+to the south.  The entrance to the "Big Top" is to the north.  A barker is
+loudly extolling the delights and pleasures to be found in the "Hoochie
+Coochie Show" to the west.
+   Your faithful dog Rex is here.
+
+The barker's mouth is a blur of motion as he ballyhoos the show...
+
+" ... you will not believe the little lady's graceful and astonishing exhibition of muscle control!  It is truly Amaaazzzing!
+
+Hurry!  Hurry!  Hurry!  Step right up and buy your ticket for our world famous 'Oriental Dancing Girl Review!'  They shake it in the east and the shake it in the west, and then they're going to shake it where shaking is the best.  If you can stand to hear the old cannon roar, smell the smoke, and see the flame, here's the place to go -- the show to see.  It'll clean and press your suit, curl up you toes, restore your hair, and put ants in your pants.
+
+Come on in gentlemen!  This is not a show for ladies, boys, girls or the faint of heart!  Real Men only!
+
+The show starts right away!  No waiting!  No delays!  Step right up to the ticket booths on either side.  Just $1 for men only.  A small price to pay for the truly Amaaazzzing sights to be found inside!
+
+Hurry!  Hurry!  Hurry!  Step right up ...."
+
+  Illustrations:   teddy bear  rare book  dali painting  barker  dog rex
+
+> n
+[ Big Top Entrance                                     Score: 230    2:13 pm ]
+
+Big Top Entrance
+You are standing in front of the entrance to the Big Top.  People are streaming
+through the entrance to the show to the north.  To the south is the midway.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  teddy bear  rare book  dali painting  dog rex
+
+> n
+[ Center Ring                                          Score: 230    2:15 pm ]
+
+Center Ring
+You are standing in the middle of hippodrome track near the center ring.  The
+number one ring is to the east and the number three ring is to the west.
+To the south is an exit from the Big Top.
+   Your faithful dog Rex is here.
+
+The Ring-Master waves his arms in the air and says, "Welcome to Florian's Flourishing Florilegium of Flamboyant Wonders -- the greatest circus in the universe.
+
+You are about to see the greatest international congress of wondrous sights which the management presents for your edification, mystification and amusement... to see the most amazing, Gargantuan, awe-inspiring, cataclysmic collection of thrilling and death defying acts, dazzling performers, and curious wonders ever assembled under one canvas.  Without further delay, let the show begin...."
+
+Illustrations:   scene  teddy bear  rare book  dali painting  ring-master  dog rex  crowd
+
+> watch ring-master
+As you watch Florian do his Ring-Master gig, he suddenly raises his arms far above his heads.... and his pants fall down around his ankles.  He really is a clown at heart.
+
+[Press any key...]
+
+[ Number Three Ring                                    Score: 230    2:16 pm ]
+Finally, he struggles to pull up his pants.
+
+You decide you have seen enough and wander away.
+
+Number Three Ring
+You are standing in the middle of hippodrome track near the number three ring.
+The "blues" are to the west.  The center ring is to the east.
+   There is a large bucket filled with water here.
+   Your faithful dog Rex is here.
+
+You hear the Ring-Master announce, "Now cast your eyes on the number three ring.  You are about to see Gonzo the Great do his death defying high dive into a tiny bucket of water.
+
+As Florian finishes speaking, a muscular man in a tight green swim suit walks into the center of the ring, bows, and climbs a ladder up to a small perch high above your head.  He bounces up and down a few times and poses in a position to dive into a small bucket filled with water far below him.
+
+Illustrations:   scene  teddy bear  rare book  dali painting  large bucket high diver  dog rex  crowd
+
+> watch diver
+Gonzo the Great takes one last bounce on the tiny platform and then executes a perfect swan dive.
+
+[Press any key...]
+
+[ Number Three Ring                                    Score: 230    2:19 pm ]
+After falling a 100 feet or more, Gonzo's perfect swan dive ends in the small bucket.  He disappears below the surface of the water.  Time passes.... and he doesn't re-appear.  The crowd is silent and worried.  Finally, the band strikes of a fanfare, and diver leaps out of the water.  The crowd breaks into a thunderous applause.
+
+The diver struts away and leaves through an exit behind the center ring.
+
+The Ring-Master waves his arms in the air and says, "Direct your attention to ring number three where you are about to be thrilled by a truly amazing display of daring.  I give you Casper, the Human Cannonball!"
+
+The band plays a drum role and Casper and his beautiful assistant enter through the Back Door, run to the center of the ring, both bow to the crowds, and Casper then climbs up a small ladder and is perched over the mouth of a large cannon.  Casper's assistant adds gunpowder to the cannon's mouth. Casper bows again.
+
+> drop rare book
+[ Number Three Ring                                    Score: 230    2:24 pm ]
+You drop the rare book.
+
+> drop foot
+You drop the rabbit's foot.
+
+> drop iron key
+[ Number Three Ring                                    Score: 230    2:26 pm ]
+You drop the iron key.
+
+> drop diary
+[ Number Three Ring                                    Score: 230    2:27 pm ]
+You drop the old diary.
+
+> drop dali painting
+[ Number Three Ring                                    Score: 230    2:30 pm ]
+You drop the dali painting.
+
+> drop bottle
+[ Number Three Ring                                    Score: 230    2:35 pm ]
+You drop the medicine bottle.
+
+> drop teddy bear
+You drop the teddy bear.
+
+> drop loose keys
+[ Number Three Ring                                    Score: 230    2:40 pm ]
+You drop the loose keys.
+
+> watch casper
+As you watch Casper, he finally stops bowing and climbs into the cannon's mouth.  His assistant pats him on the head and strikes a match.  She lights a short fuse on the cannon.  A drum role is sounded as the fuse burns down.
+
+There is a hugh explosion and Casper is thrown the air... up... up... He almost touches the top of the tent.  Finally, he begins to fall toward the ground.
+
+[Press any key...]
+
+[ Center Ring                                          Score: 230    2:45 pm ]
+He finally sails through the air and lands on a mound of pillows in the last ring.  He jumps up, bows again, and he and his assistant exit back through the Back Door.
+
+You shake your head in amazement.  That is another feat that you are glad you don't have to do for a living.
+
+You walk back to the center ring.
+
+Center Ring
+You are standing in the middle of hippodrome track near the center ring.  The
+number one ring is to the east and the number three ring is to the west.
+To the south is an exit from the Big Top.
+   Your faithful dog Rex is here.
+
+The Ring-Master waves his arms in the air and says, "And now for the moment in the show that you have all been waiting for...  Mindy the Magnificent, the greatest trapeze artist in the world...  The only woman flyer that does the hardest move on the trapeze, the death defying TRIPLE!!!
+
+Let's give her a big hand!" says the Ring-Master as the band begins some appropriate music.
+
+Florian claps vigorously as Mindy enters from the entrance at the rear of the Big Top.  Mindy prances into the center ring and quickly climbs to a tiny platform high above the center ring.
+
+Florian leaves through the "Back Door" as all eyes focus on Mindy.
+
+  Illustrations:   scene  magnificent mindy  dog rex  crowd
+
+> watch mindy
+As you watch Mindy, she suddenly raises the trapeze bar high above her head and she jumps into space.  She swings back and forth.  With each swing, she raises higher and higher in the air.  At last, she releases her hands and curls into a tight little ball and begins to spin...  1... 2... 3...
+
+Her "catcher" grabs her and they swing back and forth.
+
+She did it!  The Triple!  The crowd goes wild with applause.
+
+She lets go of the "catcher" and grabs her own bar and swings back towards her platform.
+
+[Press any key...]
+
+She lands on the platform, takes several bows as the audience continues to clap wildly.  She blows the crowd a kiss and climbs down the ladder.  At the foot of the ladder she takes another bow, blows the fans another kiss and quickly races out the Back Door.
+
+> e
+[ Number One Ring                                      Score: 230    2:47 pm ]
+
+Number One Ring
+You are standing in the middle of hippodrome track near the number one ring.
+The "blues" are to the east.  The center ring is to the west.
+   A clown is riding a unicycle and juggling in the middle of the ring.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  juggling clown  trained seal  dog rex  crowd
+
+> watch clown
+[ East "Blues"                                         Score: 230    2:50 pm ]
+The clown is a very good juggler.  He rides back and forth and all around the ring and juggles three balls at the same time.  Occasionally, he tosses one of the balls to a trained seal which balances the ball on its nose and then tosses it back to the clown.
+
+After a while, you begin to get bored and walk away.
+
+East "Blues"
+You are standing in the middle of hippodrome track near the east "blues."
+The number one ring is to the west.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  east bleachers  dog rex  crowd
+
+> w
+[ Number One Ring                                      Score: 230    2:55 pm ]
+
+Number One Ring
+You are standing in the middle of hippodrome track near the number one ring.
+The "blues" are to the east.  The center ring is to the west.
+   Your faithful dog Rex is here.
+
+The Ring-Master waves his arms in the air and says, "Direct your attention to ring number one where you are about to be thrilled by a truly amazing display of daring.  I give you Marco, the King of the Wire-Walker!"
+
+The band plays a drum role and Marco bursts through the Back Door, runs to the center of the ring, grabs a rope that is hanging down and climbs up to a small platform near the top of the tent.  He bows to the crowds, picks up a long bar and steps on the wire.  He stumbles and almost falls.  The crowd gasps in horror.
+
+Marco recovers his balance and scampers out on to the middle of the long wire above the ring.  You notice that there is no net.
+
+  Illustrations:   scene  tightrope walker  dog rex  crowd
+
+> examine walker
+Marco is now doing a dance (of sorts) on the wire.  After his dance, he rides a unicycle across the wire while juggling three balls.
+
+You notice that there is no net.
+
+You shudder at the very thought and think that they couldn't pay you enough to do that.  That is really scary!
+
+After a watching for a few more minutes, you become bored and decide to move on.
+
+[Press any key...]
+
+[ East "Blues"                                         Score: 230    2:55 pm ]
+[Press any key...]
+
+[ East "Blues"                                         Score: 230    2:59 pm ]
+At the end of this act, the band strikes up one final fanfare.  The Ring Master announces "Well ladies and gentlemen, boys and girls -- that concludes our show for this afternoon.  We all hope you enjoyed the show.  On behalf of all of the performers here at Florian's Traveling Circus and Flourishing Florilegium of Flamboyant Wonders, I want to thank you for joining us and sharing the thrills of the Big Top with us."
+
+"Please leave by the main entrance that you came in by."
+
+The crowds file out of the show as the calliope plays its best music.
+
+East "Blues"
+You are standing in the middle of hippodrome track near the east "blues." The number one ring is to the west.
+
+  Illustrations:   scene  east bleachers  crowd
+
+> crawl under bleachers
+[ Under East Bleachers                                 Score: 230    3:03 pm ]
+You crawl under the bleachers.
+
+Under East Bleachers
+You are standing between the underside of the bleachers and the side wall of
+the big top.  Not unexpectedly, the ground here is strewn with trash.  The
+only exit is west.
+   Your faithful dog Rex is here.
+
+  Illustrations:   dog rex
+
+> get trash
+[ Under East Bleachers                                 Score: 240    3:06 pm ]
+The trash is just worthless... candy wrappers, popcorn boxes, and the like. However, among the trash, you find a ticket to the circus.
+
+> cut tent with sword
+[ Behind Trailer                                       Score: 240    3:10 pm ]
+You cut a hole in the side-wall of the tent and climb thru.
+
+Behind Trailer
+You are in behind of an old, rather non-descript metal trailer.  The door to
+the trailer is to the north.  There is a high chain-link fence to the east and
+west.  The side-wall of the Big Top is to the south.
+   There is a large hole cut in the side-wall of the tent.
+   Your faithful dog Rex is here.
+
+  Illustrations:   dog rex
+
+> s
+[ Under East Bleachers                                 Score: 240    3:14 pm ]
+You climb through the hole in the side-wall of the tent.
+
+Under East Bleachers
+You are standing between the underside of the bleachers and the side wall of
+the big top.  Not unexpectedly, the ground here is strewn with trash.  The
+only exit is west.
+   There is a large hole cut in the side-wall of the tent.
+   Your faithful dog Rex is here.
+
+  Illustrations:   dog rex
+
+> w
+[ East "Blues"                                         Score: 240    3:14 pm ]
+
+East "Blues"
+You are standing in the middle of hippodrome track near the east "blues."
+The number one ring is to the west.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  east bleachers  dog rex  crowd
+
+> w
+[ Number One Ring                                      Score: 240    3:18 pm ]
+
+Number One Ring
+You are standing in the middle of hippodrome track near the number one ring.
+The "blues" are to the east.  The center ring is to the west.
+   A rope ladder dangles down from the tightrope platform just out of reach.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  crowd
+
+> drop chair
+[ Number One Ring                                      Score: 240    3:22 pm ]
+You drop the wooden chair.
+
+> stand on chair
+[ Number One Ring                                      Score: 240    3:26 pm ]
+
+OK
+
+You are standing on Tina's chair.
+
+> climb ladder
+[ East Platform                                        Score: 240    3:28 pm ]
+OK, you climb up the rope ladder to the platform above.
+
+East Platform
+You're standing on a small, unstable platform which is suspended high above the arena floor by guy wires converging on it from all directions.  A rope ladder dangles from the platform and the tightrope stretches west to the opposite platform.
+
+> w
+[ On the Tightrope                                     Score: 240    3:29 pm ]
+
+On the Tightrope
+You take a couple of tentative steps across the wire ...
+
+You are standing, poised high above the arena floor, a couple of baby steps across the tightrope.
+
+  Illustrations:   scene
+
+> w
+[ On the Tightrope                                     Score: 240    3:31 pm ]
+
+On the Tightrope
+You take a couple more tentative steps across the wire ...
+
+You are now standing, poised high above the arena floor, just part of the way across the tightrope.
+
+  Illustrations:   scene
+
+> w
+[ On the Tightrope                                     Score: 240    3:36 pm ]
+
+On the Tightrope
+You take a couple of tentative steps across the wire, reaching the halfway point ...
+
+You are now standing, poised high above the arena floor, about midway across the tightrope.
+
+  Illustrations:   scene
+
+> w
+[ On the Tightrope                                     Score: 240    3:41 pm ]
+
+On the Tightrope
+You take a couple of tentative steps across the wire ...
+
+You are standing, poised high above the arena floor, most of the way across the tightrope.
+
+  Illustrations:   scene
+
+> w
+[ On the Tightrope                                     Score: 240    3:44 pm ]
+
+On the Tightrope
+You take a couple of tentative steps across the wire ...
+
+You are standing, poised high above the arena floor, nearly all the way across the tightrope.
+
+  Illustrations:   scene
+
+> w
+[ West Platform                                        Score: 240    3:49 pm ]
+
+West Platform
+"Ta Daaaaaaaaaaa."  Those familiar notes from today's show reverberate through your body in triumph.
+
+You're standing on a small, unstable platform which is suspended high above
+the arena floor by guy wires converging on it from all directions.  The
+tightrope stretches east to the opposite platform.
+   There is an ancient Egyptian tapestry here.
+
+  Illustrations:   egyptian tapestry
+
+> get tapestry
+[ West Platform                                        Score: 260    3:50 pm ]
+You aren't strong enough to carry your current load plus the tapestry.
+
+> e
+[ On the Tightrope                                     Score: 260    3:54 pm ]
+
+On the Tightrope
+You are standing, poised high above the arena floor, nearly all the way across the tightrope.
+
+  Illustrations:   scene
+
+> e
+[ On the Tightrope                                     Score: 260    3:56 pm ]
+
+On the Tightrope
+You are standing, poised high above the arena floor, most of the way across the tightrope.
+
+  Illustrations:   scene
+
+> e
+[ On the Tightrope                                     Score: 260    3:58 pm ]
+
+On the Tightrope
+You are standing, poised high above the arena floor, about midway across the tightrope.
+
+  Illustrations:   scene
+
+> e
+[ On the Tightrope                                     Score: 260    4:03 pm ]
+You take a couple of tentative steps across the wire ...
+
+On the Tightrope
+You are standing, poised high above the arena floor, just part of the way across the tightrope.
+
+  Illustrations:   scene
+
+> e
+You take a couple of tentative steps across the wire, reaching the halfway point ...
+
+On the Tightrope
+You are standing, poised high above the arena floor, a couple of baby steps across the tightrope.
+
+  Illustrations:   scene
+
+> e
+[ East Platform                                        Score: 260    4:07 pm ]
+You take a couple of tentative steps across the wire ...
+
+East Platform
+You're standing on a small, unstable platform which is suspended high above the arena floor by guy wires converging on it from all directions.  A rope ladder dangles from the platform and the tightrope stretches west to the opposite platform.
+
+> drop pole
+[ East Platform                                        Score: 260    4:12 pm ]
+You drop the fiberglass pole.
+
+> d
+[ Number One Ring                                      Score: 260    4:13 pm ]
+You grasp the ladder firmly and climb down ...
+
+Number One Ring
+You are standing in the middle of hippodrome track near the number one ring.
+The "blues" are to the east.  The center ring is to the west.
+   There is a wooden chair here.
+   A rope ladder dangles down from the tightrope platform just out of reach.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  crowd
+
+> w
+[ Center Ring                                          Score: 260    4:14 pm ]
+
+Center Ring
+You are standing in the middle of hippodrome track near the center ring.  The
+number one ring is to the east and the number three ring is to the west.
+To the south is an exit from the Big Top.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  dog rex  crowd
+
+> w
+[ Number Three Ring                                    Score: 260    4:17 pm ]
+
+Number Three Ring
+You are standing in the middle of hippodrome track near the number three ring.
+The "blues" are to the west.  The center ring is to the east.
+   There are several loose keys here.
+   There is a large teddy bear here.
+   You see a rare 1st edition of Sir Arthur Conan Doyle.
+   There is a rabbit's foot here.
+   There is a iron key here.
+   There is a diary here.  It is quite old.
+   There is a Dali painting here.
+   There is a half-full bottle of medicine here.
+   There is a large bucket filled with water here.
+   Your faithful dog Rex is here.
+
+Illustrations:   scene  teddy bear  rare book  dali painting  bucket  dog rex crowd
+
+> get bucket
+[ Number Three Ring                                    Score: 260    4:20 pm ]
+You try, but it is too heavy.  Finally, you manage to empty out some of the water.  It is lighter now.
+
+> get bucket
+[ Number Three Ring                                    Score: 260    4:22 pm ]
+You are now carrying the water bucket.
+
+> w
+[ West "Blues"                                         Score: 260    4:22 pm ]
+
+West "Blues"
+You are standing in the middle of hippodrome track near the west "blues."
+The number three ring is to the east.
+   Your faithful dog Rex is here.
+
+  Illustrations:   scene  water bucket  west bleachers  dog rex  crowd
+
+> crawl under bleachers
+[ Under West Bleachers                                 Score: 260    4:23 pm ]
+You crawl under the bleachers.
+
+Under West Bleachers
+You are standing between the underside of the bleachers and the side wall of
+the big top.  Not unexpectedly, the ground here is strewn with trash.  The only
+exit is east.
+   Your faithful dog Rex is here.
+
+  Illustrations:   water bucket  dog rex
+
+> cut tent with sword
+[ Inside Prop Tent                                     Score: 260    4:27 pm ]
+You cut a hole in the side-wall of the tent and climb thru.
+
+Inside Prop Tent
+This dimly lighted tent houses a ragtag collection of outrageous props and
+wacky devices, including a midget automobile that's garaged in here.  To the
+shadowy north are the pleats of the canvas wall.
+   There is a large hole cut in the side-wall of the tent.
+   Lying here in a heap is a gorilla suit.
+   By the wall of the tent is a large trunk (or Keister in Circus lingo).
+   Your faithful dog Rex is here.
+
+  Illustrations:   water bucket  dog rex
+
+> open trunk with brass key
+[ Inside Prop Tent                                     Score: 260    4:28 pm ]
+You have opened the trunk with the key.
+Inside, you see the following:
+   There is a Renoir painting here.
+
+> get renoir painting
+[ Inside Prop Tent                                     Score: 280    4:33 pm ]
+You are now carrying the renoir painting.
+
+> get suit
+[ Inside Prop Tent                                     Score: 280    4:34 pm ]
+You are now carrying the gorilla suit.
+
+> wear suit
+[ Inside Prop Tent                                     Score: 290    4:34 pm ]
+You put the gorilla suit on over your other clothes.
+
+Rex takes one look at you in the Gorilla suit, whimpers loudly a couple of times, barks twice and finally runs away as fast as his four old legs will take him.
+
+> n
+[ By Prop Tent                                         Score: 290    4:39 pm ]
+
+By Prop Tent
+You are in front of a small tent.  The entrance to the tent is south.  The remainder of the Back Yard is to the east.
+
+  Illustrations:   water bucket  renoir painting
+
+> e
+[ West End of Back Yard                                Score: 290    4:40 pm ]
+
+West End of Back Yard
+You are at the west end of the Back Yard.  To the south is the Big Top.  A small tent is to the west.  The remainder of the Back Yard is to the east.
+
+  Illustrations:   water bucket  renoir painting
+
+> e
+[ In Back Yard                                         Score: 290    4:44 pm ]
+
+In Back Yard
+You are in the middle of the Back Yard.  Trailers are to the north and south. More of the Back Yard can be seen to the east and west.
+
+  Illustrations:   water bucket  renoir painting
+
+> n
+[ Inside Cook Tent                                     Score: 290    4:46 pm ]
+
+Inside Cook Tent
+You are in the middle of a large tent with many tables and benches.  There are the remains of many half-eaten meals on the tables.  This is obviously the Cook Tent.  There are exits to the north and south.
+
+  Illustrations:   water bucket  renoir painting
+
+> n
+[ Inside Kitchen                                       Score: 290    4:46 pm ]
+
+Inside Kitchen
+You are in the kitchen of the Cook Tent.  The dining area is to the south. There is food scattered all over the area.
+
+  Illustrations:   water bucket  renoir painting
+
+> get meat
+You pick up the nearest hunk of meat.
+
+> s
+[ Inside Cook Tent                                     Score: 290    4:51 pm ]
+
+Inside Cook Tent
+You are in the middle of a large tent with many tables and benches.  There are the remains of many half-eaten meals on the tables.  This is obviously the Cook Tent.  There are exits to the north and south.
+
+  Illustrations:   water bucket  renoir painting
+
+> s
+[ In Back Yard                                         Score: 290    4:56 pm ]
+
+In Back Yard
+You are in the middle of the Back Yard.  Trailers are to the north and south. More of the Back Yard can be seen to the east and west.
+
+  Illustrations:   water bucket  renoir painting
+
+> e
+[ In Back Yard                                         Score: 290    4:57 pm ]
+
+In Back Yard
+You are in the middle of the Back Yard.  Trailers are to the north and south. More of the Back Yard can be seen to the east and west.
+
+  Illustrations:   water bucket  renoir painting
+
+> e
+[ In Back Yard                                         Score: 290    5:02 pm ]
+
+In Back Yard
+You are in the middle of the Back Yard.  Trailers are to the north and south. More of the Back Yard can be seen to the east and west.
+
+  Illustrations:   water bucket  renoir painting
+
+> e
+
+In Back Yard
+You are in the east end of the Back Yard.  Trailers are to the north and south.  More of the Back Yard can be seen to the west.  There is a high chain-link fence to the east.
+
+  Illustrations:   water bucket  renoir painting
+
+> n
+[ By Trailer                                           Score: 290    5:02 pm ]
+
+By Trailer
+You are in front of an old, rather non-descript metal trailer.  The door to the trailer is locked.  The middle of the Back Yard is to the south.  There is a high chain-link fence behind the trailer.
+
+  Illustrations:   water bucket  renoir painting
+
+> examine trailer
+[ In Clown Alley                                       Score: 290    5:06 pm ]
+As you step up to the trailer to take a closer look at the door, a clown almost knocks you down in his hurry to get out of the trailer.  "Out of the way, geek!" he snarls and he is soon gone from view.  You think he is acting very suspiciously.
+
+You grab the door before it can close and step inside.
+
+In Clown Alley
+The gut of the trailer exposes the underside of circus life -- grungy costumes strewn about, crooked and cracked mirrors, the musty odor of fresh makeup mingled with clown sweat infusing the air.
+
+Against the wall is a row of cramped-looking bunks, and running from the floor
+to one upper bunk is a small ladder.
+   Chuckles the clown is leaning in front of a mirror, fixing his makeup.
+
+  Illustrations:   water bucket  renoir painting  chuckles
+
+> climb ladder
+[ In Top Bunk                                          Score: 290    5:10 pm ]
+You climb up the ladder to the top bunk.
+
+In Top Bunk
+You are in the top bunk.  This bed has not been made or the sheets changed in a very long time.  This is really gross.
+
+  Illustrations:   water bucket  renoir painting
+
+> examine sheets
+[ In Top Bunk                                          Score: 290    5:11 pm ]
+The sheets are filthy!  Ugh!
+
+> examine sheets
+[ In Top Bunk                                          Score: 310    5:15 pm ]
+Buried under the sheets at the very foot of the bed, you discover one of Seurat's most famous works.
+
+> climb ladder
+[ In Clown Alley                                       Score: 310    5:17 pm ]
+You climb down the ladder and are now standing in the middle of the room.
+
+In Clown Alley
+The gut of the trailer exposes the underside of circus life -- grungy costumes strewn about, crooked and cracked mirrors, the musty odor of fresh makeup mingled with clown sweat infusing the air.
+
+Against the wall is a row of cramped-looking bunks, and running from the floor
+to one upper bunk is a small ladder.
+   Chuckles the clown is leaning in front of a mirror, fixing his makeup.
+
+  Illustrations:   water bucket  renoir painting  chuckles
+
+> out
+[ By Trailer                                           Score: 310    5:19 pm ]
+
+By Trailer
+You are in front of an old, rather non-descript metal trailer.  The door to the trailer is locked.  The middle of the Back Yard is to the south.  There is a high chain-link fence behind the trailer.
+
+  Illustrations:   water bucket  renoir painting
+
+> s
+[ In Back Yard                                         Score: 310    5:23 pm ]
+
+In Back Yard
+You are in the east end of the Back Yard.  Trailers are to the north and south.  More of the Back Yard can be seen to the west.  There is a high chain-link fence to the east.
+
+  Illustrations:   water bucket  renoir painting
+
+> w
+[ In Back Yard                                         Score: 310    5:25 pm ]
+
+In Back Yard
+You are in the middle of the Back Yard.  Trailers are to the north and south. More of the Back Yard can be seen to the east and west.
+
+  Illustrations:   water bucket  renoir painting
+
+> w
+[ In Back Yard                                         Score: 310    5:29 pm ]
+
+In Back Yard
+You are in the middle of the Back Yard.  Trailers are to the north and south. More of the Back Yard can be seen to the east and west.
+
+  Illustrations:   water bucket  renoir painting
+
+> w
+[ In Back Yard                                         Score: 310    5:34 pm ]
+
+In Back Yard
+You are in the middle of the Back Yard.  Trailers are to the north and south. More of the Back Yard can be seen to the east and west.
+
+  Illustrations:   water bucket  renoir painting
+
+> w
+[ West End of Back Yard                                Score: 310    5:38 pm ]
+
+West End of Back Yard
+You are at the west end of the Back Yard.  To the south is the Big Top.  A small tent is to the west.  The remainder of the Back Yard is to the east.
+
+  Illustrations:   water bucket  renoir painting
+
+> s
+[ Back Door                                            Score: 310    5:42 pm ]
+The guard waves to you as you walk into the Big Top.
+
+Back Door
+You are at the "Back Door" of the Big Top.  An opening to the north leads to
+the area where the circus performers live, i.e., the circus' "Back Yard."
+Through the opening you can see a bunch of trailers and tents.  Several
+roustabouts and circus performers are walking between the trailers.
+   A hugh security guard stands with his arms folded across his massive chest.
+
+  Illustrations:   water bucket  renoir painting
+
+> s
+[ Hippodrome Track                                     Score: 310    5:43 pm ]
+
+Hippodrome Track
+You are standing in the middle of Hippodrome Track.  To the south is the center ring.  To the north is an exit from the Big Top.
+
+  Illustrations:   scene  water bucket  renoir painting  crowd
+
+> s
+[ Center Ring                                          Score: 310    5:47 pm ]
+
+Center Ring
+You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west. To the south is an exit from the Big Top.
+
+  Illustrations:   scene  water bucket  renoir painting  crowd
+
+> s
+[ Big Top Entrance                                     Score: 310    5:47 pm ]
+As you leave the show, the music fades in the distance.
+
+Big Top Entrance
+You are standing in front of the entrance to the Big Top.  People are streaming through the entrance to the show to the north.  To the south is the midway.
+
+  Illustrations:   scene  water bucket  renoir painting
+
+> s
+[ North End of the Midway                              Score: 310    5:52 pm ]
+
+North End of the Midway
+You are in the north end of the midway.  The rest of the midway can be found
+to the south.  The entrance to the "Big Top" is to the north.  A barker is
+loudly extolling the delights and pleasures to be found in the "Hoochie
+Coochie Show" to the west.
+   The barker's mouth is a blur of motion as he ballyhoos the show...
+
+  Illustrations:   water bucket  renoir painting  barker
+
+> s
+[ Midway of the Midway                                 Score: 310    5:53 pm ]
+
+Midway of the Midway
+You are in the middle of the midway.  A barker can be seen and heard to the
+east outside the entrance to the sideshow.  To the west is the "White Wagon,"
+the circus' main office.  More of the midway can be found to the north and the
+south.
+   There is an organ-grinder here cranking away at a small hand organ.
+   There is a small monkey here (sitting on top of the organ).
+
+  Illustrations:   water bucket  renoir painting  small monkey
+
+> s
+[ South End of the Midway                              Score: 310    5:53 pm ]
+
+South End of the Midway
+You are at the south end of the midway.  There is a shooting gallery to the east.  The menagerie is to the west.  The remainder of the midway is north. The main exit from the circus is south.
+
+  Illustrations:   water bucket  renoir painting
+
+> w
+[ East End of Menagerie                                Score: 310    5:55 pm ]
+
+East End of Menagerie
+You are at the east end of the menagerie.  There are animals and cages all
+around you and even more to the west.  To the east is the midway.
+   There is a large cheeta here, pacing in its cage.
+   There is a beautiful striped tiger here in a large cage.
+
+  Illustrations:   water bucket  renoir painting  large cheeta  striped tiger
+
+> z
+[z -> wait]
+[ East End of Menagerie                                Score: 310    5:58 pm ]
+Time passes...
+
+> open cage
+[ Inside Tiger's Cage                                  Score: 310    6:03 pm ]
+You unlock the tiger's cage, quickly step inside and lock the cage door behind you.  The tiger eyes you as if you were breakfast, lunch and dinner all wrapped into one.
+
+Inside Tiger's Cage
+You are inside the Tiger's cage at the east end of the menagerie.  There are
+bars on the door and the sides of the cage.  The floor is covered with straw.
+   The tiger paces back and forth and roars as it comes close to you.
+
+  Illustrations:   water bucket  renoir painting  striped tiger
+
+> drop meat
+[ Inside Tiger's Cage                                  Score: 310    6:08 pm ]
+The tiger begins to chew on the meat after you drop it.
+
+> examine straw
+[ Inside Tiger's Cage                                  Score: 330    6:08 pm ]
+Buried under the straw at the far end of the cage, you discover one of Picasso's most famous works.
+
+> open cage
+[ East End of Menagerie                                Score: 330    6:10 pm ]
+You unlock the cage door, quickly step outside and lock the door behind you.
+
+East End of Menagerie
+You are at the east end of the menagerie.  There are animals and cages all
+around you and even more to the west.  To the east is the midway.
+   There is a large cheeta here, pacing in its cage.
+   There is a beautiful striped tiger here in a large cage.
+
+  Illustrations:   water bucket  renoir painting  large cheeta  striped tiger
+
+> w
+[ West End of Menagerie                                Score: 330    6:13 pm ]
+
+West End of Menagerie
+You are at the west end of the menagerie.  There are animals and cages all
+around you and even more to the east.
+   There is an obnoxious kid here leaning against a skate board.
+   There is a large gorilla, sitting peacefully in one end of its cage.
+   There is a very tall giraffe here behind a fenced off area.
+   There are several large gray elephants chained to a post.
+
+Illustrations:   water bucket  renoir painting  obnoxious kid  large gorilla giraffe  gray elephants  sky  tree
+
+> drop bucket
+[ West End of Menagerie                                Score: 350    6:15 pm ]
+The elephants drink up the water from the bucket with great gusto!  They drink and drink and drink until it is all gone.
+
+After the water is gone, you notice a large water-tight tube at the bottom of the bucket.  You open the tube and extract one of the missing paintings, specifically, it is the Van Gogh.
+
+> e
+[ East End of Menagerie                                Score: 350    6:19 pm ]
+
+East End of Menagerie
+You are at the east end of the menagerie.  There are animals and cages all
+around you and even more to the west.  To the east is the midway.
+   There is a large cheeta here, pacing in its cage.
+   There is a beautiful striped tiger here in a large cage.
+
+Illustrations:   van-gogh painting  renoir painting  large cheeta  striped tiger
+
+> e
+[ South End of the Midway                              Score: 350    6:23 pm ]
+
+South End of the Midway
+You are at the south end of the midway.  There is a shooting gallery to the east.  The menagerie is to the west.  The remainder of the midway is north. The main exit from the circus is south.
+
+  Illustrations:   van-gogh painting  renoir painting
+
+> n
+[ Midway of the Midway                                 Score: 350    6:25 pm ]
+
+Midway of the Midway
+You are in the middle of the midway.  A barker can be seen and heard to the
+east outside the entrance to the sideshow.  To the west is the "White Wagon,"
+the circus' main office.  More of the midway can be found to the north and the
+south.
+   There is an organ-grinder here cranking away at a small hand organ.
+   There is a small monkey here (sitting on top of the organ).
+
+  Illustrations:   van-gogh painting  renoir painting  small monkey
+
+> n
+[ North End of the Midway                              Score: 350    6:28 pm ]
+
+North End of the Midway
+You are in the north end of the midway.  The rest of the midway can be found
+to the south.  The entrance to the "Big Top" is to the north.  A barker is
+loudly extolling the delights and pleasures to be found in the "Hoochie
+Coochie Show" to the west.
+   The barker's mouth is a blur of motion as he ballyhoos the show...
+
+  Illustrations:   van-gogh painting  renoir painting  barker
+
+> show ticket
+[ In Hoochie Coochie Show                              Score: 350    6:33 pm ]
+The organ grinder's music in the distance suddenly stops.
+
+The barker glances at your ticket and says, "Enjoy the show!"  You walk past him and through the opening in the canvas.
+
+In Hoochie Coochie Show
+You are in a smoke-filled room.  Loud music fills the air from a hidden PA system.  A small stage is at the end of the room.  The exit is to the east. After you make your way through the crowd to the edge of the stage, you can see a belly dancer shaking and shimmying a few feet away.
+
+For once, the barker didn't exaggerate -- it really is hard to believe the little lady's graceful and astonishing exhibition of muscle control!  It is truly Amaaazzzing!
+
+  Illustrations:   van-gogh painting  renoir painting  belly dancer
+
+> e
+[ North End of the Midway                              Score: 350    6:38 pm ]
+As you leave the show, the loud music fades in the distance.
+
+North End of the Midway
+You are in the north end of the midway.  The rest of the midway can be found
+to the south.  The entrance to the "Big Top" is to the north.  A barker is
+loudly extolling the delights and pleasures to be found in the "Hoochie
+Coochie Show" to the west.
+   The barker's mouth is a blur of motion as he ballyhoos the show...
+
+  Illustrations:   van-gogh painting  renoir painting  barker
+
+> w
+[ North End of the Midway                              Score: 350    6:40 pm ]
+"Hi, big guy!  Sorry, but you need a ticket to get in," shouts the barker.
+
+> show ticket
+[ In Hoochie Coochie Show                              Score: 350    6:42 pm ]
+The organ grinder's music in the distance suddenly stops.
+
+The barker glances at your ticket and says, "Enjoy the show!"  You walk past him and through the opening in the canvas.
+
+In Hoochie Coochie Show
+You are in a smoke-filled room.  Loud music fills the air from a hidden PA
+system.  A small stage is at the end of the room.  The exit is to the east.
+   A dancer shakes and shimmies on the edge of the stage.
+
+  Illustrations:   van-gogh painting  renoir painting  spanish dancer
+
+> get feather
+[ In Hoochie Coochie Show                              Score: 350    6:45 pm ]
+The dancer gives you one of her feathers.
+
+> e
+[ North End of the Midway                              Score: 350    6:49 pm ]
+As you leave the show, the loud music fades in the distance.
+
+North End of the Midway
+You are in the north end of the midway.  The rest of the midway can be found
+to the south.  The entrance to the "Big Top" is to the north.  A barker is
+loudly extolling the delights and pleasures to be found in the "Hoochie
+Coochie Show" to the west.
+   The barker's mouth is a blur of motion as he ballyhoos the show...
+
+  Illustrations:   van-gogh painting  renoir painting  barker
+
+> s
+[ Midway of the Midway                                 Score: 350    6:54 pm ]
+
+Midway of the Midway
+You are in the middle of the midway.  A barker can be seen and heard to the
+east outside the entrance to the sideshow.  To the west is the "White Wagon,"
+the circus' main office.  More of the midway can be found to the north and the
+south.
+   There is an organ-grinder here cranking away at a small hand organ.
+   There is a small monkey here (sitting on top of the organ).
+
+  Illustrations:   van-gogh painting  renoir painting  small monkey
+
+> s
+[ South End of the Midway                              Score: 350    6:58 pm ]
+
+South End of the Midway
+You are at the south end of the midway.  There is a shooting gallery to the east.  The menagerie is to the west.  The remainder of the midway is north. The main exit from the circus is south.
+
+  Illustrations:   van-gogh painting  renoir painting
+
+> w
+[ East End of Menagerie                                Score: 350    6:58 pm ]
+
+East End of Menagerie
+You are at the east end of the menagerie.  There are animals and cages all
+around you and even more to the west.  To the east is the midway.
+   There is a large cheeta here, pacing in its cage.
+   There is a beautiful striped tiger here in a large cage.
+
+Illustrations:   van-gogh painting  renoir painting  large cheeta  striped tiger
+
+> w
+[ West End of Menagerie                                Score: 350    7:02 pm ]
+
+West End of Menagerie
+You are at the west end of the menagerie.  There are animals and cages all
+around you and even more to the east.
+   There is a bucket with some water in it here.
+   There is an obnoxious kid here leaning against a skate board.
+   There is a large gorilla, sitting peacefully in one end of its cage.
+   There is a very tall giraffe here behind a fenced off area.
+   There are several large gray elephants chained to a post.
+
+Illustrations:   van-gogh painting  renoir painting  water bucket  obnoxious kid  large gorilla  giraffe  gray elephants  sky  tree
+
+> climb tree
+[ Top of Tree Near Menagerie                           Score: 350    7:04 pm ]
+With great difficulty, you manage to climb the tree.
+
+Top of Tree Near Menagerie
+You are at the west end of the menagerie.  There are animals and cages all
+around you and even more to the east.
+   A very tall giraffe has its head in the branches eating tree leaves.
+
+  Illustrations:   van-gogh painting  renoir painting  tall giraffe
+
+> examine giraffe
+[ Top of Tree Near Menagerie                           Score: 370    7:07 pm ]
+As you examine the giraffe's sore throat, you notice something deep inside its throat.  You use the dancer's feather to tickle the giraffe's throat and it coughs up a long tubular object.
+
+> look
+[ Top of Tree Near Menagerie                           Score: 370    7:12 pm ]
+
+Top of Tree Near Menagerie
+You are at the west end of the menagerie.  There are animals and cages all
+around you and even more to the east.
+   There is an Andrew Wyeth painting here.
+   A very tall giraffe has its head in the branches eating tree leaves.
+
+Illustrations:   van-gogh painting  renoir painting  wyeth painting  tall giraffe
+
+> d
+[ West End of Menagerie                                Score: 370    7:13 pm ]
+
+West End of Menagerie
+You are at the west end of the menagerie.  There are animals and cages all
+around you and even more to the east.
+   There is a bucket with some water in it here.
+   There is an obnoxious kid here leaning against a skate board.
+   There is a large gorilla, sitting peacefully in one end of its cage.
+   There is a very tall giraffe here behind a fenced off area.
+   There are several large gray elephants chained to a post.
+
+Illustrations:   van-gogh painting  renoir painting  water bucket  obnoxious kid  large gorilla  giraffe  gray elephants  sky  tree
+
+> e
+[ East End of Menagerie                                Score: 370    7:18 pm ]
+
+East End of Menagerie
+You are at the east end of the menagerie.  There are animals and cages all
+around you and even more to the west.  To the east is the midway.
+   There is a large cheeta here, pacing in its cage.
+   There is a beautiful striped tiger here in a large cage.
+
+Illustrations:   van-gogh painting  renoir painting  large cheeta  striped tiger
+
+> e
+[ South End of the Midway                              Score: 370    7:23 pm ]
+
+South End of the Midway
+You are at the south end of the midway.  There is a shooting gallery to the east.  The menagerie is to the west.  The remainder of the midway is north. The main exit from the circus is south.
+
+  Illustrations:   van-gogh painting  renoir painting
+
+> s
+[ Front Door                                           Score: 370    7:24 pm ]
+
+Front Door
+You are standing by the front door of the circus.  There is an opening in the
+wall of canvas to the north.  People are buying tickets and pouring through
+this opening.
+   A barker is making a passion-filled sales pitch.
+
+  Illustrations:   scene  van-gogh painting  renoir painting  barker  sky
+
+> s
+[ Field                                                Score: 370    7:29 pm ]
+You can hear calliope music in the distance.
+
+Field
+You are at the edge of a vast field of oak trees.  There is a large circus
+tent to the north.  You can hear calliope music in the distance.
+   There is a large sign here.
+
+  Illustrations:   scene  van-gogh painting  renoir painting  sky  tree
+
+> w
+[ Field                                                Score: 370    7:33 pm ]
+
+Field
+You are in the middle of a vast field of oak trees.
+
+  Illustrations:   scene  van-gogh painting  renoir painting  sky  tree
+
+> s
+[ Field                                                Score: 370    7:35 pm ]
+
+Field
+You are in the middle of a vast field of oak trees.
+
+  Illustrations:   scene  van-gogh painting  renoir painting  sky  tree
+
+> s
+
+Field
+You are in the middle of a vast field of oak trees.
+   There is a circle of massive rocks here.
+   There is a crumpled note on the ground.
+
+Illustrations:   scene  van-gogh painting  renoir painting  massive rocks  sky tree
+
+> cut rocks with sword
+[ Field                                                Score: 370    7:37 pm ]
+The sword chips off some smaller pieces of rock which fall to the ground.
+
+> get pebbles
+[ Field                                                Score: 370    7:38 pm ]
+You are now carrying the small pebbles.
+
+> view sky
+[ Field                                                Score: 370    7:39 pm ]
+It's Boffo escaping in the circus' balloon!
+
+> fire slingshot at balloon
+You pull the slingshot back with all your might, take aim at the balloon and let go.  The sharp pebble flies up, up, ... up and strikes the balloon with a loud thunk and rip.  You see the balloon begin to lose altitude as the hot air escapes from the hole created by the sharp pebble.
+
+Finally, the balloon comes to rest on the ground in front of you.
+
+Boffo climbs out of the basket and stands before you defiantly.
+
+> handcuff boffo
+As you slap the cuffs on Boffo, you can taste the sweet fruits of victory!
+
+Congratulations!  You have won the game.
+
+The game is now over and the final score is ....
+
+Your score is 440 (out of 450 possible). You have visited 68 locations.
+
+[Press any key...]
+
+[ Field                                                Score: 440    7:39 pm ]
+Your score is 440 (out of 450 possible). You have visited 68 locations.
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

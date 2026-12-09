@@ -1,0 +1,1225 @@
+
+Loading game...
+
+        +----------------------------------------------------------+
+        |           P I R A T E ' S   A D V E N T U R E            |
+        |                                                          |
+        |                by Scott and Alexis Adams                 |
+        |                                                          |
+        | Adapted for the Adventure Game Toolkit by David Malmberg |
+        |                                                          |
+        |                           ****                           |
+        +----------------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+[ London Apartment                                        Score: 0  Moves: 0 ]
+
+London Apartment
+You are in a London apartment.
+   A flight of stairs leads upward.
+   There is a large sign on the wall.
+   A small rug covers part of the floor.
+   There are some non-skid sneakers here.
+   There are some stale crackers here.
+   There is a small bottle of rum here.
+
+> get crackers
+[ London Apartment                                        Score: 0  Moves: 1 ]
+You are now carrying the stale crackers.
+
+> get rum
+[ London Apartment                                        Score: 0  Moves: 2 ]
+You are now carrying the bottle-of rum.
+
+> wear sneakers
+[ London Apartment                                        Score: 0  Moves: 3 ]
+You are now wearing the non-skid sneakers.
+
+> go stairs
+[ Alcove                                                  Score: 0  Moves: 4 ]
+You walk up the stairs to the room above.
+
+Alcove
+You are in an alcove at the top of some stairs.
+   There is an open window here.
+   A bookcase filled with classics covers the wall.
+      You see a large leather-bound book.
+
+> get book
+[ Alcove                                                  Score: 0  Moves: 5 ]
+The bookcase slides back to reveal a secret passage.
+
+> get book
+[ Alcove                                                  Score: 0  Moves: 6 ]
+You are now carrying the leather-bound book.
+
+> go passage
+[ Secret Passageway                                       Score: 0  Moves: 7 ]
+You go behind the bookcase and enter the secret passageway.
+
+Secret Passageway
+You are in a secret passageway.
+
+> e
+[ Musty Attic                                             Score: 0  Moves: 8 ]
+
+Musty Attic
+You are in a musty attic.
+   There is an unlit torch nearby.
+   You see large duffle bag.  It looks like the kind that pirates have.
+   There are some glass pieces of broken rum bottles.
+
+> get torch
+[ Musty Attic                                             Score: 0  Moves: 9 ]
+You are now carrying the unlit torch.
+
+> open bag
+[ Musty Attic                                            Score: 0  Moves: 10 ]
+The duffle bag is now open.
+Inside, you see the following:
+   There is a box of wooden matches.
+
+> get matches
+[ Musty Attic                                            Score: 0  Moves: 11 ]
+You are now carrying the wooden matches.
+
+> w
+[ Secret Passageway                                      Score: 0  Moves: 12 ]
+
+Secret Passageway
+You are in a secret passageway.
+
+> w
+[ Alcove                                                 Score: 0  Moves: 13 ]
+
+Alcove
+You are in an alcove at the top of some stairs.
+   There is an open window here.
+   A bookcase filled with classics covers the wall.
+   The bookcase has been moved, revealing a secret passage.
+
+> read book
+[ Alcove                                                 Score: 0  Moves: 14 ]
+There's a word engraved in the flyleaf - YOHO ... and a message - 'Long John Silver left 2 treasures on Treasure Island'.
+
+> go window
+[ Outside Window                                         Score: 0  Moves: 15 ]
+You climb out the window to the ledge outside.
+
+Outside Window
+You are on a ledge outside a window of a tall building.
+
+> yoho
+[ Sandy Beach                                            Score: 0  Moves: 16 ]
+Everything spins around and suddenly you are elsewhere...
+
+Sandy Beach
+You are on a sandy beach on a tropical isle.
+   There is a large lagoon to the west.
+   There is sand everywhere.
+   There is a small ship's keel and mast here.
+
+> drop book
+[ Sandy Beach                                            Score: 0  Moves: 17 ]
+You drop the leather-bound book.
+
+> e
+[ Meadow                                                 Score: 0  Moves: 18 ]
+
+Meadow
+You are in a meadow.  The beach is to the west.  A hill rises to the east.
+   You can see a grass shack to the south.
+   There is a small mongoose here.
+
+> go shack
+[ Grass Shack                                            Score: 0  Moves: 19 ]
+You walk south and enter the grass shack.
+
+Grass Shack
+You are in a grass shack.  There is an opening to the west.
+   You see a jewel-encrusted, golden treasure chest.
+   You see a small green parrot flying madly about.
+   There is a mean and wicked-looking pirate here.
+
+> give rum to pirate
+[ Grass Shack                                            Score: 0  Moves: 20 ]
+The parrot squawks -- 'Polly wants a cracker!!'
+
+check the chest!"
+
+The pirate grabs the rum and scuttles off chortling.
+
+> give crackers to parrot
+[ Grass Shack                                            Score: 0  Moves: 21 ]
+The parrot eats all the crackers and becomes your friend.
+
+> w
+[ Meadow                                                 Score: 0  Moves: 22 ]
+The parrot flies along behind you.
+
+Meadow
+You are in a meadow.  The beach is to the west.  A hill rises to the east.
+   You can see a grass shack to the south.
+   There is a small mongoose here.
+
+> e
+[ Foot of Hill                                           Score: 0  Moves: 23 ]
+The parrot flies along behind you.
+
+Foot of Hill
+You are at the foot of a small hill.  The hill is riddled with caves.  A path leads up to the top of the hill.  To the west is a meadow.
+
+> go path
+[ Top of Hill                                            Score: 0  Moves: 24 ]
+The parrot flies along behind you.
+
+You climb up the path to the top of the hill.
+
+Top of Hill
+You are on the top of small hill.  Below you is Pirate's Island.  A path
+leads down.
+   There is a rock wall with a narrow crack in it.
+
+> go crack
+[ Large Cavern                                           Score: 0  Moves: 25 ]
+The parrot flies along behind you.
+
+You just manage to squeeze through the crack to the other side.
+
+For some reason, you can't see anything here.
+
+> light torch
+[ Large Cavern                                           Score: 0  Moves: 26 ]
+You are stumbling around in the dark -- which could be quite dangerous!  You could easily break your neck. OK... you light the torch.
+
+> go shed
+[ Tool Shed                                              Score: 0  Moves: 27 ]
+The parrot flies along behind you.
+
+Tool Shed
+You are in a tool shed.  The door is to the north.
+   There is a large shovel here.
+   You see a big claw hammer.
+   There are some water wings here.
+
+> get hammer
+[ Tool Shed                                              Score: 0  Moves: 28 ]
+You are now carrying the claw hammer.
+
+> get wings
+[ Tool Shed                                              Score: 0  Moves: 29 ]
+check the chest!"
+
+You are now carrying the water wings.
+
+> n
+[ Large Cavern                                           Score: 0  Moves: 30 ]
+The parrot flies along behind you.
+
+check the chest!"
+
+Large Cavern
+You are in a large cavern.  There is a narrow crack with day-light shining
+through it.
+   There is a walk-in tool shed to the south.  Its door is open.
+   You see a large pile of sails here.
+   You see a some precut lumber here.
+
+> go crack
+[ Top of Hill                                            Score: 0  Moves: 31 ]
+The parrot flies along behind you.
+
+You just manage to squeeze through the crack to the other side.
+
+Top of Hill
+You are on the top of small hill.  Below you is Pirate's Island.  A path
+leads down.
+   There is a rock wall with a narrow crack in it.
+
+> extinguish torch
+[ Top of Hill                                            Score: 0  Moves: 32 ]
+the tide is changing, matey."
+
+OK... you extinguish the torch.
+
+> go path
+[ Foot of Hill                                           Score: 0  Moves: 33 ]
+The parrot flies along behind you.
+
+You climb down the path to the bottom of the hill.
+
+Foot of Hill
+You are at the foot of a small hill.  The hill is riddled with caves.  A path leads up to the top of the hill.  To the west is a meadow.
+
+> w
+[ Meadow                                                 Score: 0  Moves: 34 ]
+The parrot flies along behind you.
+
+Meadow
+You are in a meadow.  The beach is to the west.  A hill rises to the east.
+   You can see a grass shack to the south.
+   There is a small mongoose here.
+
+> w
+[ Sandy Beach                                            Score: 0  Moves: 35 ]
+The parrot flies along behind you.
+
+Sandy Beach
+You are on a sandy beach on a tropical isle.
+   You see a large leather-bound book.
+   There is a large lagoon to the west.
+   There is sand everywhere.
+   There is a small ship's keel and mast here.
+
+> drop wings
+[ Sandy Beach                                            Score: 0  Moves: 36 ]
+You drop the water wings.
+
+> drop torch
+[ Sandy Beach                                            Score: 0  Moves: 37 ]
+You drop the unlit torch.
+
+> drop matches
+[ Sandy Beach                                            Score: 0  Moves: 38 ]
+You drop the wooden matches.
+
+> get book
+[ Sandy Beach                                            Score: 0  Moves: 39 ]
+You are now carrying the leather-bound book.
+
+> yoho
+[ Outside Window                                         Score: 0  Moves: 40 ]
+Everything spins around and suddenly you are elsewhere...
+
+Outside Window
+You are on a ledge outside a window of a tall building.
+
+> enter
+[ Alcove                                                 Score: 0  Moves: 41 ]
+The parrot flies along behind you.
+
+Alcove
+You are in an alcove at the top of some stairs.
+   There is an open window here.
+   A bookcase filled with classics covers the wall.
+   The bookcase has been moved, revealing a secret passage.
+
+> go passage
+[ Secret Passageway                                      Score: 0  Moves: 42 ]
+The parrot flies along behind you.
+
+You go behind the bookcase and enter the secret passageway.
+
+Secret Passageway
+You are in a secret passageway.
+
+> e
+[ Musty Attic                                            Score: 0  Moves: 43 ]
+The parrot flies along behind you.
+
+check the chest!"
+
+Musty Attic
+You are in a musty attic.
+   There is a small bottle of rum here.
+   You see large duffle bag.  It looks like the kind that pirates have.
+   There are some glass pieces of broken rum bottles.
+   There is a sleeping pirate here.  He is snoring loudly.
+
+> get rum
+[ Musty Attic                                            Score: 0  Moves: 44 ]
+You are now carrying the bottle-of rum.
+
+> drink rum
+[ Musty Attic                                            Score: 0  Moves: 45 ]
+The bottle is now empty.
+
+Ugh!  This stuff is real rot-gut!  However, it is really potent -- about 150 proof -- at least!  Boy-Oh-Boy do you feel good!  Hee hee...
+
+> w
+[ Secret Passageway                                      Score: 0  Moves: 46 ]
+The parrot flies along behind you.
+
+Secret Passageway
+You are in a secret passageway.
+
+> w
+[ Alcove                                                 Score: 0  Moves: 47 ]
+The parrot flies along behind you.
+
+Alcove
+You are in an alcove at the top of some stairs.
+   There is an open window here.
+   A bookcase filled with classics covers the wall.
+   The bookcase has been moved, revealing a secret passage.
+
+> go stairs
+[ London Apartment                                       Score: 0  Moves: 48 ]
+The parrot flies along behind you.
+
+You walk down the stairs to the room below.
+
+London Apartment
+You are in a London apartment.
+   A flight of stairs leads upward.
+   There is a large sign on the wall.
+   A small rug covers part of the floor.
+
+> get nails
+[ London Apartment                                       Score: 0  Moves: 49 ]
+You pry the nails up with the clay hammer.
+
+> get rug
+[ London Apartment                                       Score: 0  Moves: 50 ]
+There is something under the rug.
+
+> drop rug
+[ London Apartment                                       Score: 0  Moves: 51 ]
+Sixteen men on a dead man's chest..."
+
+You drop the small rug.
+
+> get keys
+[ London Apartment                                       Score: 0  Moves: 52 ]
+check the chest!"
+
+You are now carrying the key keys.
+
+> go stairs
+[ Alcove                                                 Score: 0  Moves: 53 ]
+The parrot flies along behind you.
+
+You walk up the stairs to the room above.
+
+Alcove
+You are in an alcove at the top of some stairs.
+   There is an open window here.
+   A bookcase filled with classics covers the wall.
+   The bookcase has been moved, revealing a secret passage.
+
+> go window
+[ Outside Window                                         Score: 0  Moves: 54 ]
+the tide is changing, matey."
+
+The parrot flies along behind you.
+
+You climb out the window to the ledge outside.
+
+Outside Window
+You are on a ledge outside a window of a tall building.
+
+> yoho
+[ Sandy Beach                                            Score: 0  Moves: 55 ]
+Everything spins around and suddenly you are elsewhere...
+
+Sandy Beach
+You are on a sandy beach on a tropical isle.
+   There is an unlit torch nearby.
+   There is a box of wooden matches.
+   There is a large lagoon to the west.
+   There is sand everywhere.
+   There is a small ship's keel and mast here.
+   There are some water wings here.
+
+> drop book
+[ Sandy Beach                                            Score: 0  Moves: 56 ]
+You drop the leather-bound book.
+
+> drop hammer
+[ Sandy Beach                                            Score: 0  Moves: 57 ]
+the tide is changing, matey."
+
+pieces of eight."
+
+You drop the claw hammer.
+
+> drop nails
+[ Sandy Beach                                            Score: 0  Moves: 58 ]
+You drop the iron nails.
+
+> get wings
+[ Sandy Beach                                            Score: 0  Moves: 59 ]
+You are now carrying the water wings.
+
+> go lagoon
+[ Shallow Lagoon                                         Score: 0  Moves: 60 ]
+the tide is changing, matey."
+
+The parrot flies along behind you.
+
+You walk west down to the lagoon.
+
+Shallow Lagoon
+You are in a shallow lagoon.  There is beach to the south, east and west.
+   The ocean is to the north.  The tide is out.
+   There is a rusty anchor half-buried in the sand.
+
+> wait
+[ Shallow Lagoon                                         Score: 0  Moves: 61 ]
+the tide is changing, matey."
+
+> wait
+[ Shallow Lagoon                                         Score: 0  Moves: 62 ]
+The tide is coming in.  The waves are quite large and are breaking against the sand.
+
+the tide is changing, matey."
+
+> n
+[ In Ocean                                               Score: 0  Moves: 63 ]
+The parrot flies along behind you.
+
+In Ocean
+You are in the ocean.
+   You see several large fish swimming about in the water.
+
+> get water
+[ In Ocean                                               Score: 0  Moves: 64 ]
+The tide is coming in.  The waves are quite large and are breaking against the sand.
+
+The bottle is now full of sea water.
+
+> get fish
+[ In Ocean                                               Score: 0  Moves: 65 ]
+Sixteen men on a dead man's chest..."
+
+The tide is coming in.  The waves are quite large and are breaking against the sand.
+
+You manage to catch the fish with your bare hands.
+
+> s
+[ Shallow Lagoon                                         Score: 0  Moves: 66 ]
+The parrot flies along behind you.
+
+The tide is coming in.  The waves are quite large and are breaking against the sand.
+
+the tide is changing, matey."
+
+Shallow Lagoon
+You are in a shallow lagoon.  There is beach to the south, east and west.
+   The ocean is to the north.  The tide is coming in.
+   There is a flotsam and jetsam here.
+
+> s
+[ Sandy Beach                                            Score: 0  Moves: 67 ]
+The parrot flies along behind you.
+
+The tide is coming in.  The waves are quite large and are breaking against the sand.
+
+Sandy Beach
+You are on a sandy beach on a tropical isle.
+   There are a bunch of iron nails here.
+   You see a large leather-bound book.
+   There is an unlit torch nearby.
+   There is a box of wooden matches.
+   There is a large lagoon to the west.
+   There is sand everywhere.
+   There is a small ship's keel and mast here.
+   You see a big claw hammer.
+
+> drop wings
+[ Sandy Beach                                            Score: 0  Moves: 68 ]
+You drop the water wings.
+
+> get torch
+[ Sandy Beach                                            Score: 0  Moves: 69 ]
+You are now carrying the unlit torch.
+
+> get matches
+[ Sandy Beach                                            Score: 0  Moves: 70 ]
+You are now carrying the wooden matches.
+
+> e
+[ Meadow                                                 Score: 0  Moves: 71 ]
+The parrot flies along behind you.
+
+Meadow
+You are in a meadow.  The beach is to the west.  A hill rises to the east.
+   You can see a grass shack to the south.
+   There is a small mongoose here.
+
+> e
+[ Foot of Hill                                           Score: 0  Moves: 72 ]
+The parrot flies along behind you.
+
+Foot of Hill
+You are at the foot of a small hill.  The hill is riddled with caves.  A path leads up to the top of the hill.  To the west is a meadow.
+
+> light torch
+[ Foot of Hill                                           Score: 0  Moves: 73 ]
+OK... you light the torch.
+
+> go cave
+[ Maze of Caves 7                                        Score: 0  Moves: 74 ]
+The parrot flies along behind you.
+
+You climb up to one of the caves and enter it.
+
+Maze of Caves 7
+You are in a maze of caves.  There is a narrow opening to the west with a little day-light shinning through it.  Passages lead in all directions.
+
+> d
+[ In a Pit                                               Score: 0  Moves: 75 ]
+The parrot flies along behind you.
+
+In a Pit
+You are in a deep pit.
+   There is a locked door here.
+   You see several mean and hungry-looking crocodiles.
+
+> give fish to crocodiles
+[ In a Pit                                               Score: 0  Moves: 76 ]
+Sixteen men on a dead man's chest..."
+
+the tide is changing, matey."
+
+The crocodiles eat the fish and leave.
+
+> drop bottle
+[ In a Pit                                               Score: 0  Moves: 77 ]
+You drop the bottle-of bottle.
+
+> unlock door
+[ In a Pit                                               Score: 0  Moves: 78 ]
+You unlock the door and swing it open revealing a hallway beyond.
+
+> go hallway
+[ Long Hallway                                           Score: 0  Moves: 79 ]
+The parrot flies along behind you.
+
+You walk through the open door to the hallway beyond.
+
+Long Hallway
+You are in a long hallway.
+   Through an open doorway you can see a large pit.
+
+> e
+[ Large Cavern                                           Score: 0  Moves: 80 ]
+The parrot flies along behind you.
+
+the tide is changing, matey."
+
+Large Cavern
+You are in a large cavern.  There is a narrow crack with day-light shining
+through it.
+   There is a walk-in tool shed to the south.  Its door is open.
+   You see a large pile of sails here.
+   You see a some precut lumber here.
+
+> go shed
+[ Tool Shed                                              Score: 0  Moves: 81 ]
+The parrot flies along behind you.
+
+Tool Shed
+You are in a tool shed.  The door is to the north.
+   There is a large shovel here.
+
+> get shovel
+[ Tool Shed                                              Score: 0  Moves: 82 ]
+You are now carrying the large shovel.
+
+> n
+[ Large Cavern                                           Score: 0  Moves: 83 ]
+The parrot flies along behind you.
+
+Large Cavern
+You are in a large cavern.  There is a narrow crack with day-light shining
+through it.
+   There is a walk-in tool shed to the south.  Its door is open.
+   You see a large pile of sails here.
+   You see a some precut lumber here.
+
+> get lumber
+[ Large Cavern                                           Score: 0  Moves: 84 ]
+Sixteen men on a dead man's chest..."
+
+check the chest!"
+
+You are now carrying the precut lumber.
+
+> get sails
+[ Large Cavern                                           Score: 0  Moves: 85 ]
+You are now carrying the pile sails.
+
+> w
+[ Long Hallway                                           Score: 0  Moves: 86 ]
+The parrot flies along behind you.
+
+the tide is changing, matey."
+
+Long Hallway
+You are in a long hallway.
+   Through an open doorway you can see a large pit.
+
+> go pit
+[ In a Pit                                               Score: 0  Moves: 87 ]
+the tide is changing, matey."
+
+The parrot flies along behind you.
+
+You walk through the open door to the pit beyond.
+
+In a Pit
+You are in a deep pit.
+   There is a small bottle of sea water here.
+   Through an open doorway you can see a long hallway.
+
+> u
+[ Maze of Caves 7                                        Score: 0  Moves: 88 ]
+The parrot flies along behind you.
+
+the tide is changing, matey."
+
+Maze of Caves 7
+You are in a maze of caves.  There is a narrow opening to the west with a little day-light shinning through it.  Passages lead in all directions.
+
+> w
+[ Foot of Hill                                           Score: 0  Moves: 89 ]
+The parrot flies along behind you.
+
+Foot of Hill
+You are at the foot of a small hill.  The hill is riddled with caves.  A path leads up to the top of the hill.  To the west is a meadow.
+
+> extinguish torch
+[ Foot of Hill                                           Score: 0  Moves: 90 ]
+OK... you extinguish the torch.
+
+> w
+[ Meadow                                                 Score: 0  Moves: 91 ]
+The parrot flies along behind you.
+
+Meadow
+You are in a meadow.  The beach is to the west.  A hill rises to the east.
+   You can see a grass shack to the south.
+   There is a small mongoose here.
+
+> w
+[ Sandy Beach                                            Score: 0  Moves: 92 ]
+The parrot flies along behind you.
+
+Sandy Beach
+You are on a sandy beach on a tropical isle.
+   There are a bunch of iron nails here.
+   You see a large leather-bound book.
+   There is a large lagoon to the west.
+   There is sand everywhere.
+   There is a small ship's keel and mast here.
+   You see a big claw hammer.
+   There are some water wings here.
+
+> drop lumber
+[ Sandy Beach                                            Score: 0  Moves: 93 ]
+You drop the precut lumber.
+
+> drop sails
+[ Sandy Beach                                            Score: 0  Moves: 94 ]
+You drop the pile sails.
+
+> drop torch
+[ Sandy Beach                                            Score: 0  Moves: 95 ]
+You drop the unlit torch.
+
+> drop matches
+[ Sandy Beach                                            Score: 0  Moves: 96 ]
+You drop the wooden matches.
+
+> e
+[ Meadow                                                 Score: 0  Moves: 97 ]
+The parrot flies along behind you.
+
+Meadow
+You are in a meadow.  The beach is to the west.  A hill rises to the east.
+   You can see a grass shack to the south.
+   There is a small mongoose here.
+
+> go shack
+[ Grass Shack                                            Score: 0  Moves: 98 ]
+The parrot flies along behind you.
+
+You walk south and enter the grass shack.
+
+Grass Shack
+You are in a grass shack.  There is an opening to the west.
+   You see a jewel-encrusted, golden treasure chest.
+
+> unlock chest with keys
+[ Grass Shack                                            Score: 0  Moves: 99 ]
+You unlock the chest using the keys.
+
+> open chest
+[ Grass Shack                                           Score: 0  Moves: 100 ]
+check the chest!"
+
+The treasure chest is now open.
+Inside, you see the following:
+   You see a set of drawings.
+   There is a pirate's map here.
+
+> get map
+[ Grass Shack                                           Score: 0  Moves: 101 ]
+You are now carrying the pirate map.
+
+> get plans
+[ Grass Shack                                           Score: 0  Moves: 102 ]
+You are now carrying the set plans.
+
+> w
+[ Meadow                                                Score: 0  Moves: 103 ]
+The parrot flies along behind you.
+
+Meadow
+You are in a meadow.  The beach is to the west.  A hill rises to the east.
+   You can see a grass shack to the south.
+   There is a small mongoose here.
+
+> w
+[ Sandy Beach                                           Score: 0  Moves: 104 ]
+The parrot flies along behind you.
+
+Sandy Beach
+You are on a sandy beach on a tropical isle.
+   There are a bunch of iron nails here.
+   You see a large leather-bound book.
+   There is an unlit torch nearby.
+   There is a box of wooden matches.
+   There is a large lagoon to the west.
+   There is sand everywhere.
+   There is a small ship's keel and mast here.
+   You see a big claw hammer.
+   There are some water wings here.
+   You see a large pile of sails here.
+   You see a some precut lumber here.
+
+> get wings
+[ Sandy Beach                                           Score: 0  Moves: 105 ]
+the tide is changing, matey."
+
+You are now carrying the water wings.
+
+> go lagoon
+[ Shallow Lagoon                                        Score: 0  Moves: 106 ]
+the tide is changing, matey."
+
+The parrot flies along behind you.
+
+You walk west down to the lagoon.
+
+Shallow Lagoon
+You are in a shallow lagoon.  There is beach to the south, east and west.
+   The ocean is to the north.  The tide is out.
+   There is a rusty anchor half-buried in the sand.
+
+> dig
+[ Shallow Lagoon                                        Score: 0  Moves: 107 ]
+You manage to dig the anchor out of the sand.
+
+> s
+[ Sandy Beach                                           Score: 0  Moves: 108 ]
+The parrot flies along behind you.
+
+Sandy Beach
+You are on a sandy beach on a tropical isle.
+   There are a bunch of iron nails here.
+   You see a large leather-bound book.
+   There is an unlit torch nearby.
+   There is a box of wooden matches.
+   There is a large lagoon to the west.
+   There is sand everywhere.
+   There is a small ship's keel and mast here.
+   You see a big claw hammer.
+   You see a large pile of sails here.
+   You see a some precut lumber here.
+
+> drop all
+[ Sandy Beach                                           Score: 0  Moves: 109 ]
+You drop the key ring.
+You drop the set plans.
+You drop the pirate map.
+You drop the large shovel.
+You drop the water wings.
+You drop the rusty anchor.
+
+> build ship
+[ Sandy Beach                                           Score: 0  Moves: 110 ]
+You work like a fiend possessed with a lust for adventure and treasure. As you drive the last nail, the ship disappears -- like magic!
+
+Congratulations!  But your adventure isn't over yet.
+
+> get book
+[ Sandy Beach                                           Score: 0  Moves: 111 ]
+You are now carrying the leather-bound book.
+
+> yoho
+[ Outside Window                                        Score: 0  Moves: 112 ]
+Everything spins around and suddenly you are elsewhere...
+
+Outside Window
+You are on a ledge outside a window of a tall building.
+
+> enter
+[ Alcove                                                Score: 0  Moves: 113 ]
+The parrot flies along behind you.
+
+Alcove
+You are in an alcove at the top of some stairs.
+   There is an open window here.
+   A bookcase filled with classics covers the wall.
+   The bookcase has been moved, revealing a secret passage.
+
+> go passage
+[ Secret Passageway                                     Score: 0  Moves: 114 ]
+The parrot flies along behind you.
+
+You go behind the bookcase and enter the secret passageway.
+
+Secret Passageway
+You are in a secret passageway.
+
+> e
+[ Musty Attic                                           Score: 0  Moves: 115 ]
+The parrot flies along behind you.
+
+Musty Attic
+You are in a musty attic.
+   You see large duffle bag.  It looks like the kind that pirates have.
+   There are some glass pieces of broken rum bottles.
+   There is a sleeping pirate here.  He is snoring loudly.
+
+> wake pirate
+[ Musty Attic                                           Score: 0  Moves: 116 ]
+The pirate says - 'Aye matey, we be casting off soon."  He then runs away. Just as he disappears out of sight, he cries out - 'Hurry, matey, the tide is changing!"
+
+> w
+[ Secret Passageway                                     Score: 0  Moves: 117 ]
+The parrot flies along behind you.
+
+Secret Passageway
+You are in a secret passageway.
+
+> w
+[ Alcove                                                Score: 0  Moves: 118 ]
+The parrot flies along behind you.
+
+Alcove
+You are in an alcove at the top of some stairs.
+   There is an open window here.
+   A bookcase filled with classics covers the wall.
+   The bookcase has been moved, revealing a secret passage.
+
+> go window
+[ Outside Window                                        Score: 0  Moves: 119 ]
+The parrot flies along behind you.
+
+You climb out the window to the ledge outside.
+
+Outside Window
+You are on a ledge outside a window of a tall building.
+
+> yoho
+[ Sandy Beach                                           Score: 0  Moves: 120 ]
+Everything spins around and suddenly you are elsewhere...
+
+Sandy Beach
+You are on a sandy beach on a tropical isle.
+   There are a ring of keys here.
+   There is an unlit torch nearby.
+   There is a box of wooden matches.
+   There is a large lagoon to the west.
+   There is sand everywhere.
+   You see a set of drawings.
+   There is a pirate's map here.
+   There is a large shovel here.
+   You see a big claw hammer.
+   There are some water wings here.
+
+> drop book
+[ Sandy Beach                                           Score: 0  Moves: 121 ]
+You drop the leather-bound book.
+
+> get shovel
+[ Sandy Beach                                           Score: 0  Moves: 122 ]
+You are now carrying the large shovel.
+
+> get map
+[ Sandy Beach                                           Score: 0  Moves: 123 ]
+You are now carrying the pirate map.
+
+> get wings
+[ Sandy Beach                                           Score: 0  Moves: 124 ]
+You are now carrying the water wings.
+
+> get hammer
+[ Sandy Beach                                           Score: 0  Moves: 125 ]
+pieces of eight."
+
+You are now carrying the claw hammer.
+
+> go lagoon
+[ Shallow Lagoon                                        Score: 0  Moves: 126 ]
+The parrot flies along behind you.
+
+You walk west down to the lagoon.
+
+Shallow Lagoon
+You are in a shallow lagoon.  There is beach to the south, east and west.
+   A ship is anchored off-shore.  Its 'Jolly Roger' waves in the breeze.
+   The ocean is to the north.  The tide is out.
+
+> go ship
+[ On Pirate Ship                                        Score: 0  Moves: 127 ]
+The parrot flies along behind you.
+
+You swim out to the pirate ship.
+
+On Pirate Ship
+You are aboard a pirate ship anchored off-shore a small tropical island.
+   There is a mean and wicked-looking pirate here.
+
+> wait
+[ On Pirate Ship                                        Score: 0  Moves: 128 ]
+the tide is changing, matey."
+
+> set sail
+[ On Pirate Ship                                        Score: 0  Moves: 129 ]
+You sail for a couple of days.  Finally, you anchor off-shore of a tiny tropical island.
+
+> go ashore
+[ On Beach                                              Score: 0  Moves: 130 ]
+The parrot flies along behind you.
+
+You row your dinghy to the island.
+
+On Beach
+You are on the beach at treasure island.  Your ship is anchored off-shore.
+There is a graveyard to the south.
+   There is a mean and wicked-looking pirate here.
+   Your dinghy is on the beach.  Half in and half out of the water.
+
+> dig
+[ On Beach                                              Score: 0  Moves: 131 ]
+You dig up a bottle of rum.
+
+> look
+[ On Beach                                              Score: 0  Moves: 132 ]
+The pirate grabs the rum and scuttles off chortling.
+
+On Beach
+You are on the beach at treasure island.  Your ship is anchored off-shore.
+There is a graveyard to the south.
+   You see a small green parrot flying madly about.
+   Your dinghy is on the beach.  Half in and half out of the water.
+
+> s
+[ Graveyard                                             Score: 0  Moves: 133 ]
+The parrot flies along behind you.
+
+Graveyard
+You are in a spooky graveyard.  It is full of empty and broken rum bottles.
+   There is a small bottle of rum here.
+   There is a sleeping pirate here.  He is snoring loudly.
+
+> e
+[ Barren Field                                          Score: 0  Moves: 134 ]
+The parrot flies along behind you.
+
+Barren Field
+You are in a large barren field.  There is a graveyard to the west.
+   And there is a Monastery to the north.
+
+> go 30
+[ Barren Field                                          Score: 0  Moves: 135 ]
+The parrot flies along behind you.
+
+You walk off 30 paces.
+
+> dig
+[ Barren Field                                          Score: 0  Moves: 136 ]
+You dig up a small wooden box.
+
+> get box
+[ Barren Field                                          Score: 0  Moves: 137 ]
+You are now carrying the wooden box.
+
+> drop shovel
+[ Barren Field                                          Score: 0  Moves: 138 ]
+pieces of eight."
+
+You drop the large shovel.
+
+> n
+[ Monastery                                            Score: 50  Moves: 139 ]
+The parrot flies along behind you.
+
+Sixteen men on a dead man's chest..."
+
+Monastery
+You are in a sacked and deserted monastery.
+   The ground is covered by deadly mamba snakes.  They are everywhere.
+   There are a bunch of gold doubloons here.
+
+> wait
+[ Monastery                                            Score: 50  Moves: 140 ]
+the tide is changing, matey."
+
+pieces of eight."
+
+The parrot attacks the deadly mamba snakes and drives them off.
+
+> get doubloons
+[ Monastery                                            Score: 50  Moves: 141 ]
+You are now carrying the gold doubloons.
+
+> s
+[ Barren Field                                         Score: 50  Moves: 142 ]
+The parrot flies along behind you.
+
+Barren Field
+You are in a large barren field.  There is a graveyard to the west.
+   There is a large shovel here.
+   And there is a Monastery to the north.
+
+> w
+[ Graveyard                                            Score: 50  Moves: 143 ]
+The parrot flies along behind you.
+
+Graveyard
+You are in a spooky graveyard.  It is full of empty and broken rum bottles.
+   There is a small bottle of rum here.
+   There is a sleeping pirate here.  He is snoring loudly.
+
+> wake pirate
+[ Graveyard                                            Score: 50  Moves: 144 ]
+The pirate says - 'Aye matey, we be casting off soon."  He then runs away. Just as he disappears out of sight, he cries out - 'Hurry, matey, the tide is changing!"
+
+> n
+[ On Beach                                             Score: 50  Moves: 145 ]
+The parrot flies along behind you.
+
+On Beach
+You are on the beach at treasure island.  Your ship is anchored off-shore.
+There is a graveyard to the south.
+   Your dinghy is on the beach.  Half in and half out of the water.
+
+> go dinghy
+[ On Pirate Ship                                       Score: 50  Moves: 146 ]
+The parrot flies along behind you.
+
+You row your dinghy out to the pirate ship.
+
+On Pirate Ship
+You are aboard a pirate ship anchored off-shore a small tropical island.
+   There is a mean and wicked-looking pirate here.
+
+> set sail
+[ On Pirate Ship                                       Score: 50  Moves: 147 ]
+The pirate says - ' Aye matey, we be waiting for the tide to come in.'
+
+> wait
+[ On Pirate Ship                                       Score: 50  Moves: 148 ]
+the tide is changing, matey."
+
+> set sail
+[ On Pirate Ship                                       Score: 50  Moves: 149 ]
+You sail for a couple of days.  Finally, you anchor off-shore of a tiny tropical island.
+
+> go ashore
+[ Shallow Lagoon                                       Score: 50  Moves: 150 ]
+The parrot flies along behind you.
+
+You row your dinghy to the island.
+
+Shallow Lagoon
+You are in a shallow lagoon.  There is beach to the south, east and west.
+   A ship is anchored off-shore.  Its 'Jolly Roger' waves in the breeze.
+   Your dinghy is on the beach.  Half in and half out of the water.
+   The ocean is to the north.  The tide is coming in.
+
+> s
+[ Sandy Beach                                          Score: 50  Moves: 151 ]
+The parrot flies along behind you.
+
+Sandy Beach
+You are on a sandy beach on a tropical isle.
+   There are a ring of keys here.
+   You see a large leather-bound book.
+   There is an unlit torch nearby.
+   There is a box of wooden matches.
+   There is a large lagoon to the west.
+   There is sand everywhere.
+   You see a set of drawings.
+
+> open box
+[ Sandy Beach                                          Score: 50  Moves: 152 ]
+You pry the nails out of the box's lid.
+
+> open box
+[ Sandy Beach                                         Score: 100  Moves: 153 ]
+You open the box by lifting the lid.
+
+> get stamps
+[ Sandy Beach                                         Score: 100  Moves: 154 ]
+You are now carrying the priceless stamps.
+
+> drop box
+[ Sandy Beach                                         Score: 100  Moves: 155 ]
+You drop the wooden box.
+
+> drop hammer
+[ Sandy Beach                                         Score: 100  Moves: 156 ]
+You drop the claw hammer.
+
+> get book
+[ Sandy Beach                                         Score: 100  Moves: 157 ]
+You are now carrying the leather-bound book.
+
+> yoho
+[ Outside Window                                      Score: 100  Moves: 158 ]
+Everything spins around and suddenly you are elsewhere...
+
+Outside Window
+You are on a ledge outside a window of a tall building.
+
+> enter
+[ Alcove                                              Score: 100  Moves: 159 ]
+The parrot flies along behind you.
+
+Alcove
+You are in an alcove at the top of some stairs.
+   There is an open window here.
+   A bookcase filled with classics covers the wall.
+   The bookcase has been moved, revealing a secret passage.
+
+> go stairs
+[ London Apartment                                    Score: 100  Moves: 160 ]
+The parrot flies along behind you.
+
+You walk down the stairs to the room below.
+
+London Apartment
+You are in a London apartment.
+   A flight of stairs leads upward.
+   There is a large sign on the wall.
+   A small rug covers part of the floor.
+
+> drop stamps
+[ London Apartment                                    Score: 100  Moves: 161 ]
+You drop the priceless stamps.
+
+> drop doubloons
+[ London Apartment                                    Score: 100  Moves: 162 ]
+You drop the gold doubloons.
+
+> score
+You are a noble and brave adventurer!  You are also a winner!
+
+Your score is 100 (out of 100 possible). You have visited 22 locations (out of 26 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

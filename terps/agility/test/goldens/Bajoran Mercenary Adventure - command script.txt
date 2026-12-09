@@ -1,0 +1,234 @@
+# Bajoran Mercenary Adventure (AGT, 1993; retitled copy of Malmberg's Colossal Cave) - PARTIAL 270/350.
+# The game data breaks the 350 ending: the treasure room is 3000 (no such room), so treasures only score
+# while visible; the pirate's theft test reads IsCarrying <5:Forest> (never true) and lost its
+# SendTreasuresToRoom, so the chest ('orbs') never appears.  14 treasures (210) + all 60 one-time
+# event points = 270, but the cave only closes at ScoreGT 271, so the endgame cannot start.
+# Route = the Cave route minus the pirate, all 14 treasures piled in the building.
+# "attack dwarf" + "n" (not with bare hands) kills a blocking dwarf; Witt's end exits east only by chance.
+
+
+e
+get lamp
+get cloak
+wear cloak
+xyzzy
+light lamp
+e
+get cage
+w
+w
+w
+get bird
+w
+d
+s
+get nugget
+get nugget
+n
+d
+release bird
+drop cage
+s
+get jewelry
+n
+w
+get coins
+attack dwarf
+n
+e
+n
+get bars
+attack dwarf
+n
+n
+plover
+ne
+get pyramid
+s
+plover
+plugh
+drop pyramid
+drop nugget
+drop bars
+drop jewelry
+drop coins
+get keys
+get food
+get bottle
+plugh
+bedquilt
+d
+get magazine
+e
+drop magazine
+e
+e
+attack dwarf
+n
+e
+e
+e
+e
+e
+e
+e
+e
+w
+w
+w
+w
+d
+pour water
+u
+w
+u
+n
+attack dwarf
+n
+n
+fill bottle
+s
+s
+d
+s
+d
+pour water
+u
+e
+d
+fill bottle
+u
+w
+d
+climb plant
+w
+get eggs
+n
+pour oil
+attack dwarf
+n
+n
+get trident
+w
+d
+sw
+sw
+ne
+throw eggs
+ne
+barren
+throw food
+unlock chain with keys
+unlock chain with keys
+get bear
+get chain
+w
+n
+n
+ne
+e
+get spices
+w
+s
+w
+w
+sw
+throw bear
+sw
+sw
+d
+fee
+fie
+foe
+foo
+oriental
+n
+w
+drop all
+e
+get emerald
+w
+get lamp
+get trident
+get spices
+get chain
+attack dwarf
+n
+nw
+s
+get vase
+se
+e
+get pillow
+n
+s
+turbo
+drop pillow
+drop vase
+drop spices
+drop chain
+drop emerald
+turbo
+s
+w
+w
+w
+d
+climb plant
+w
+get eggs
+s
+d
+u
+w
+n
+e
+n
+open clam
+d
+attack dwarf
+n
+d
+get pearl
+u
+u
+s
+slab
+u
+s
+attack dragon
+y
+get rug
+e
+e
+n
+n
+plugh
+drop trident
+drop eggs
+drop pearl
+drop rug
+xyzzy
+get rod
+w
+w
+w
+d
+w
+wave rod
+w
+get diamonds
+drop rod
+e
+e
+u
+e
+e
+e
+xyzzy
+drop diamonds
+look
+wait
+wait
+wait
+score

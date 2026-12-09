@@ -1,0 +1,1541 @@
+
+Loading game...
+
+              +---------------------------------------------+
+              |                                             |
+              |           The curse of Manorland            |
+              |          By James King Version 0.1          |
+              | Please read Instructions for specific info. |
+              |                                             |
+              +---------------------------------------------+
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Your Mum has you by the arm and leads you to your room kicking and screaming
+"you are not to watch anything higher than a PG certificate young lady"
+she shouts. She shuts the door "You are not to leave your room unless to
+go to school or the bathroom you hear"
+"yes mum" you reply - bored
+You hear the stairs creak as she goes downstairs
+"hi IÆm Christina or Chrissy - IÆm 11 years old - I like rock music.
+Today IÆm wearing baggy jeans and "A Metal Monks" T-shirt - there my
+favourite band - IÆm in a band with some friends at school. I start
+secondary school in September - it's now august - IÆm 12 in January.
+Look around my room to find out more about me"
+          --- HIT ANY KEY ---
+
+[ Chrissy's room                                          Score: 0  Moves: 0 ]
+
+Chrissy's room
+Your room is covered in rock posters but has Rupert the bear bed sheets there is a full length closet mirror on the east wall. On the south is a window. The carpet is bright pink
+
+> examine mirror
+[ Chrissy's room                                          Score: 1  Moves: 1 ]
+You look at your figure in the mirror. You see a little slim 11 year old girl with blonde hair half way down her back. you are about 4 foot 9 in height. You were allowed to get your ears pierced earlier in the year - today you wear small silver studs in each ear.
+
+> get sheets
+[ Chrissy's room                                          Score: 3  Moves: 2 ]
+You take the sheets off your bed, revealing the bare mattress
+
+> get mattress
+[ Chrissy's room                                          Score: 3  Moves: 3 ]
+You pick up the bed mattress.
+
+> throw mattress out window
+[ back garden                                             Score: 6  Moves: 4 ]
+You realise this is a very naughty thing to do but you want to see your friend Jacob next door. You are running away. You grab your sleeping bag and throw the mattress out the window and jump. You land with a thud in your back garden. It hurts - you'll never do that again
+
+back garden
+The garden is full of flowers and grass. a gate to the south leads to an alley leading to the front garden. There is a locked door to the west leading to the garage
+
+> south
+[ Front garden                                            Score: 6  Moves: 5 ]
+
+Front garden
+This garden is plainer than the back - just a flock of grass. To the south is a gate leading to your back garden - to the west is your Friend Jacobs house
+
+> west
+[ Outside Jacobs house                                    Score: 6  Moves: 6 ]
+
+Outside Jacobs house
+You are on JacobsÆs front patio. The door to his house is in front of you and
+a window partly open is next to you. To the west is the park you regularly
+play. To the east is your place
+   Jacob is with you
+
+> talk to jacob
+[ Outside Jacobs house                                    Score: 6  Moves: 7 ]
+You talk to Jacob about random stuff for a while "so what do you want to do" You say "errr - oh can we play on the Go Karts" Jacob says excitedly You shrug "ok"
+
+> west
+[ Park                                                    Score: 6  Moves: 8 ]
+A stray strand of blonde hair falls into your vision. You push it away
+
+Park
+The park is a large green space with a golf course, and climbing frames.
+You have enjoyed many a times with Jacob here, you remember a time
+when a bunch of older teenagers had climbed the frames and you had ran
+for your life thinking they were going to hurt you.
+   Richard Divey is here
+   Jacob is with you
+
+> kick football
+[ Park                                                    Score: 8  Moves: 9 ]
+You kick the football and it sails on top of the climbing bars - Richard snarls "ill get you for this" and runs after it.
+
+> west
+[ garages                                                Score: 8  Moves: 10 ]
+
+garages
+The garage block is full of garages including your garage to the north.
+east is the park
+   Jacob is with you
+
+> examine garage
+[ garages                                                Score: 9  Moves: 11 ]
+The key is under the garage - not a very good hiding place! It's painted blue.
+
+> get key
+[ garages                                                Score: 9  Moves: 12 ]
+You pick up the garage key.
+
+> unlock garage with key
+[ garages                                               Score: 10  Moves: 13 ]
+The suns begin to set, revealing an orangey, red glow A light rain begins to fall The garage unlocks with a click
+
+> north
+[ Your garage                                           Score: 11  Moves: 14 ]
+
+Your garage
+The garage is full of tools, you can barely move, the exit is south
+   Your go kart is here
+   Jacob is with you
+
+> ride kart
+[ Your garage                                           Score: 11  Moves: 15 ]
+It is very cold - you could use something to warm you up
+
+> ride kart
+[ top of castle                                         Score: 14  Moves: 16 ]
+"weeee" you scream on the go kart riding down the pavement. "yow Chrissy - these are great" "yeah this is fun" you shout, laughing. going round a corner you see a puddle up ahead " avoid the puddle" you shout but Jacob was a bit up ahead, he runs straight into the puddle and disappears, you are unable to avoid the puddle "Jacob" you shout and go straight into the puddle with a splash. You find yourself dropping, there is a flash of light and you find yourself in the air. screaming you drop and drop until you land on top of a big castle, Jacob is nowhere in site. You are scared "Jacob you shout. You are still sitting on your go Kart and you look around.
+
+top of castle
+You see before you great skyÆs above and two suns above you, the castle ceiling
+is gold with silver stripes, there are turrets in each corner, obviously
+you think there must be walls on the edges.
+   Your go kart is here
+
+> examine walls
+[ top of castle                                         Score: 15  Moves: 17 ]
+You peek over the edge careful not to fall. you spot a ladder going down to the courtyard!
+
+> down
+[ castle courtyard                                      Score: 16  Moves: 18 ]
+
+castle courtyard
+You are standing on a big, shiny, grey circular space, to the south of you
+is the castle with an entranceway there is a forest to the north which you
+are scared to see his on fire.
+   A guard sleeps by the castle entrance
+
+> creep mode
+[ castle courtyard                                      Score: 16  Moves: 19 ]
+It is very cold - you could use something to warm you up
+
+> creep mode
+[ castle courtyard                                      Score: 16  Moves: 20 ]
+It is very cold - you could use something to warm you up
+
+> creep mode
+[ castle courtyard                                      Score: 16  Moves: 21 ]
+It is very cold - you could use something to warm you up
+
+> creep mode
+[ castle courtyard                                      Score: 16  Moves: 22 ]
+It is very cold - you could use something to warm you up
+
+> creep mode
+[ castle courtyard                                      Score: 16  Moves: 23 ]
+The sun has now set and darkness befalls you The rain begins to fall harder and you hear thunder, then a crack of lightning you crouch low and prepare to creep
+
+> get castle key
+[ castle courtyard                                      Score: 16  Moves: 24 ]
+It is very cold - you could use something to warm you up
+
+> get castle key
+[ castle courtyard                                      Score: 16  Moves: 25 ]
+It is very cold - you could use something to warm you up
+
+> get castle key
+[ castle courtyard                                      Score: 18  Moves: 26 ]
+moving as silently as a mouse, you take the key from around the guardÆs neck
+
+> get axe
+[ castle courtyard                                      Score: 20  Moves: 27 ]
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed You silently take the axe from beside the guard
+
+> unlock entrance with castle key
+[ castle courtyard                                      Score: 20  Moves: 28 ]
+It is very cold - you could use something to warm you up
+
+> unlock entrance with castle key
+[ castle courtyard                                      Score: 20  Moves: 29 ]
+It is very cold - you could use something to warm you up
+
+> unlock entrance with castle key
+[ castle hall                                           Score: 22  Moves: 30 ]
+You take out the key and quickly unlock the castle entrance and step inside
+
+castle hall
+The hall has a red carpet going to some double doors, surrounded by gold tiles, a chandelier is above you
+
+> south
+[ Kings room                                            Score: 22  Moves: 31 ]
+
+Kings room
+The kingÆs room is probably about twice as large as your whole house back home,
+You marvel and the red carpet leading to the ornate throne. The walls sparkle
+gold with silver studs lining the walls. You marvel at its beauty
+   princess Sarah sits to the right of the king
+   prince Phil sits to the left of the king
+   The king sits on a throne opposite you
+
+> talk to king
+[ Kings room                                            Score: 23  Moves: 32 ]
+A bit scared at first you approach the king "where am I" you stammer "you have been chosen" The king says, the princess, Sarah to the left and the young prince Phil to the right nod "chosen for what" you say "to save the world" "huh" you reply "manorland land is being taken over by the evil Rogerover - a pirate. In order to fully gain power however he needs the diamond of contrand" "where is this diamond" you say "IÆm not sure exactly - somewhere north of here - you must find this diamond and bring it to me, then you must seek out rogerover and put a final stop to his plans" You feel a tingling sensation through your stomach "then will I get to go home?" "yes the king replied" you nod "now leave" You realise you must stop this evil pirate and find Jacob before going home
+
+> north
+[ castle hall                                           Score: 23  Moves: 33 ]
+
+castle hall
+The hall has a red carpet going to some double doors, surrounded by gold tiles, a chandelier is above you
+
+> north
+[ castle courtyard                                      Score: 23  Moves: 34 ]
+
+castle courtyard
+You are standing on a big, shiny, grey circular space, to the south of you
+is the castle with an entranceway there is a forest to the north which you
+are scared to see his on fire.
+   A guard sleeps by the castle entrance
+
+> walk mode
+[ castle courtyard                                      Score: 23  Moves: 35 ]
+you start to walk normally
+
+> north
+[ fire forest                                           Score: 23  Moves: 36 ]
+The suns begin to set, revealing an orangey, red glow
+
+fire forest
+The forest rather than covered with dirt is on fire, you cower a few metres
+away and cannot cross, south leads back to the courtyard
+   a large tree is in front of you
+
+> chop tree with axe
+[ field                                                 Score: 26  Moves: 37 ]
+You bring the axe down to the tree, it topples down into the fire creating a bridge, you walk across it.
+
+MEANWHILE
+
+Jacob is sitting scared rigid at the other side of the forest. A family approach him "are you ok" A girl about his age with long brown hair says he doesn't respond, they eventually walk off. He gets up and starts towards the forest before him, looking for something to eat. He is hungry
+
+field
+You are standing in a large field or finely cropped grass,
+ - you see a forest not on fire to the north
+to the east is a small shop, to the west you see a little wooden hut,
+to the south is the fire forest
+
+> east
+[ outside shop                                          Score: 26  Moves: 38 ]
+
+outside shop
+You are standing outside a small ramshackle shop made of un-painted bricks,
+to the east is the entrance
+to the northeast there is an alley leading to the back
+back to the west is the middle of the field.
+   A small leather handbag is by one of the picnickers
+   A group of picnickers are sitting eating in front of the store
+
+> east
+[ outside shop                                          Score: 26  Moves: 39 ]
+It is very cold - you could use something to warm you up
+
+> east
+[ inside shop                                           Score: 26  Moves: 40 ]
+
+inside shop
+The shop is a small cubic building. Various wooden shelves line the walls,
+plain, dank, with no passion. They are stocked with assortments of pure
+junk. You look around in disgust.
+   a brown rope lies on a table at the back of the shop
+   A comfy looking red sweater lies on one of the shelves
+   A blue jacket is here
+   A powerful flashlight sits on the shelf in the corner
+   A fire alarm lies at the far end of the shop, out of view of the counter.
+   The front counter is in the far corner
+
+> break alarm
+[ inside shop                                           Score: 26  Moves: 41 ]
+It is very cold - you could use something to warm you up
+
+> break alarm
+[ inside shop                                           Score: 28  Moves: 42 ]
+Realising this is a very bad idea and you would never do anything like this in the real world you break the alarm glass, setting it off. The man at the counter walks over scalding you and starts working at turning it off.
+
+> examine counter
+[ inside shop                                           Score: 28  Moves: 43 ]
+It is very cold - you could use something to warm you up
+
+> examine counter
+[ inside shop                                           Score: 29  Moves: 44 ]
+You scoot to the back of the counter and spot a small key with the word "window" etched on it
+
+> get window key
+[ inside shop                                           Score: 31  Moves: 45 ]
+You grab the window key while the keeper is distracted
+
+> west
+[ inside shop                                           Score: 31  Moves: 46 ]
+The sun has now set and darkness befalls you It is very cold - you could use something to warm you up
+
+> west
+[ outside shop                                          Score: 31  Moves: 47 ]
+
+outside shop
+You are standing outside a small ramshackle shop made of un-painted bricks,
+to the east is the entrance
+to the northeast there is an alley leading to the back
+back to the west is the middle of the field.
+   A small leather handbag is by one of the picnickers
+   A group of picnickers are sitting eating in front of the store
+
+> northeast
+[ outside shop                                          Score: 31  Moves: 48 ]
+It is very cold - you could use something to warm you up
+
+> northeast
+[ back of shop                                          Score: 31  Moves: 49 ]
+
+back of shop
+You are standing at the back of the shop, it is surrounded by thorny rose
+bushes and you can hardly walk round the back without getting pricked
+   A window lies in the middle of the wall
+
+> unlock window with window key
+[ back of shop                                          Score: 31  Moves: 50 ]
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed It is very cold - you could use something to warm you up
+
+> unlock window with window key
+[ back of shop                                          Score: 31  Moves: 51 ]
+It is very cold - you could use something to warm you up
+
+> unlock window with window key
+[ back of shop                                          Score: 31  Moves: 52 ]
+You unlock the window with the key.
+
+> open window
+[ back of shop                                          Score: 33  Moves: 53 ]
+The rain lets up and the sun pokes through
+You have opened the window.
+Inside, you see the following:
+   A large piece of rope is here
+
+> get rope
+[ back of shop                                          Score: 33  Moves: 54 ]
+You pick up the large rope.
+
+> southwest
+[ outside shop                                          Score: 33  Moves: 55 ]
+
+outside shop
+You are standing outside a small ramshackle shop made of un-painted bricks,
+to the east is the entrance
+to the northeast there is an alley leading to the back
+back to the west is the middle of the field.
+   A small leather handbag is by one of the picnickers
+   A group of picnickers are sitting eating in front of the store
+
+> west
+[ field                                                 Score: 33  Moves: 56 ]
+
+field
+You are standing in a large field or finely cropped grass,
+ - you see a forest not on fire to the north
+to the east is a small shop, to the west you see a little wooden hut,
+to the south is the fire forest
+
+> west
+[ outside hut                                           Score: 33  Moves: 57 ]
+
+outside hut
+You are outside a little wooden hut, it is made up of wooden planks, unvarnished, east leads back to the middle of the field.
+
+> knock hut
+[ outside hut                                           Score: 34  Moves: 58 ]
+You knock on the door and a small Dwarf answers, he has a baled head with a grey moustache and beard "what do you want" he says gruffly "I wonder if you can help me" you describe Jacob "aint seen him" "well can you help me across the mine field" you ask "well I could - but I cant not until I find the diamond"  with that he ignores you.
+
+> talk to dwarf
+[ outside hut                                           Score: 35  Moves: 59 ]
+The suns begin to set, revealing an orangey, red glow "Have you found the diamond yet" you shake your head "no" "come back when you've found the diamond"
+
+> tie rope to tree
+[ outside hut                                           Score: 37  Moves: 60 ]
+You tie the rope to the tree
+
+> up
+[ Nest                                                  Score: 40  Moves: 61 ]
+With all your strength you climb to the top of the tree. You collapse panting loudly for a minute. You head breaks out in sweat.
+
+Nest
+You are standing in a very large nest, the suns blind you and you shield
+your eyes, it is a long climb down to the field.
+   A large sparkling blue diamond, larger than your hand lies here
+
+> wait
+[ Nest                                                  Score: 41  Moves: 62 ]
+In the distance you see the outline of something coming toward you
+
+> down
+[ outside hut                                           Score: 39  Moves: 63 ]
+
+outside hut
+You are outside a little wooden hut, it is made up of wooden planks,
+unvarnished, east leads back to the middle of the field.
+   A Dwarf is standing here
+
+> east
+[ field                                                 Score: 39  Moves: 64 ]
+
+field
+You are standing in a large field or finely cropped grass,
+ - you see a forest not on fire to the north
+to the east is a small shop, to the west you see a little wooden hut,
+to the south is the fire forest
+
+> east
+[ outside shop                                          Score: 39  Moves: 65 ]
+
+outside shop
+You are standing outside a small ramshackle shop made of un-painted bricks,
+to the east is the entrance
+to the northeast there is an alley leading to the back
+back to the west is the middle of the field.
+   A small leather handbag is by one of the picnickers
+   A group of picnickers are sitting eating in front of the store
+
+> talk to picnickers
+[ outside shop                                          Score: 41  Moves: 66 ]
+"excuse me" you run over pretending to be breathless "I just saw a giant vulture - you have to move" you pant. "oh no" the father gasps "quick people" they gather up their things and move
+
+MEANWHILE
+
+Jacob is at a beach, looking out a the water at a pirate ship in the dense fog. Suddenly out of nowhere, a spectral grabs him "heeeeeeeeellllp" he shouts It takes him across the water to the ship
+
+> west
+[ field                                                 Score: 41  Moves: 67 ]
+
+field
+You are standing in a large field or finely cropped grass,
+ - you see a forest not on fire to the north
+to the east is a small shop, to the west you see a little wooden hut,
+to the south is the fire forest
+
+> west
+[ outside hut                                           Score: 41  Moves: 68 ]
+
+outside hut
+You are outside a little wooden hut, it is made up of wooden planks,
+unvarnished, east leads back to the middle of the field.
+   A small leather handbag is by one of the picnickers
+   A Dwarf is standing here
+   A group of picnickers are sitting eating in front of the store
+
+> get handbag
+[ outside hut                                           Score: 43  Moves: 69 ]
+The sun has now set and darkness befalls you While The picnickers look for the vulture you grab the handbag - easy!
+
+> open handbag
+[ outside hut                                           Score: 43  Moves: 70 ]
+You have opened the handbag.
+Inside, you see the following:
+   Loadsa cash
+
+> get cash
+[ outside hut                                           Score: 43  Moves: 71 ]
+You pick up the loadsa cash.
+
+> drop sheets
+[ outside hut                                           Score: 43  Moves: 72 ]
+You drop the sheets.
+
+> drop garage key
+[ outside hut                                           Score: 43  Moves: 73 ]
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed Snow flakes begin to fall You drop the key.
+
+> drop window key
+[ outside hut                                           Score: 43  Moves: 74 ]
+You are freezing!
+
+> drop window key
+[ outside hut                                           Score: 43  Moves: 75 ]
+You drop the key.
+
+> drop axe
+[ outside hut                                           Score: 43  Moves: 76 ]
+You drop the axe.
+
+> drop mattress
+[ outside hut                                           Score: 43  Moves: 77 ]
+You drop the mattress.
+
+> east
+[ field                                                 Score: 42  Moves: 78 ]
+
+field
+You are standing in a large field or finely cropped grass,
+ - you see a forest not on fire to the north
+to the east is a small shop, to the west you see a little wooden hut,
+to the south is the fire forest
+
+> east
+[ outside shop                                          Score: 42  Moves: 79 ]
+
+outside shop
+You are standing outside a small ramshackle shop made of un-painted bricks, to the east is the entrance to the northeast there is an alley leading to the back back to the west is the middle of the field.
+
+> east
+[ outside shop                                          Score: 42  Moves: 80 ]
+You are freezing!
+
+> east
+[ outside shop                                          Score: 42  Moves: 81 ]
+You are freezing!
+
+> east
+[ outside shop                                          Score: 42  Moves: 82 ]
+The suns begin to set, revealing an orangey, red glow You are freezing!
+
+> east
+[ outside shop                                          Score: 42  Moves: 83 ]
+You are freezing!
+
+> east
+[ outside shop                                          Score: 42  Moves: 84 ]
+You are freezing!
+
+> east
+[ inside shop                                           Score: 42  Moves: 85 ]
+
+inside shop
+The shop is a small cubic building. Various wooden shelves line the walls,
+plain, dank, with no passion. They are stocked with assortments of pure
+junk. You look around in disgust.
+   a brown rope lies on a table at the back of the shop
+   A comfy looking red sweater lies on one of the shelves
+   A blue jacket is here
+   A powerful flashlight sits on the shelf in the corner
+   A fire alarm lies at the far end of the shop, out of view of the counter.
+   The front counter is in the far corner
+
+> get sweater
+[ inside shop                                           Score: 44  Moves: 86 ]
+You purchase the item with your cash "thank you" the cashier says You pick up the red sweater.
+
+> wear sweater
+[ inside shop                                           Score: 44  Moves: 87 ]
+You put on the sweater.
+
+> get jacket
+[ inside shop                                           Score: 46  Moves: 88 ]
+You purchase the item with your cash "thank you" the cashier says You pick up the blue jacket.
+
+> wear jacket
+[ inside shop                                           Score: 46  Moves: 89 ]
+You put on the jacket.
+
+> get flash light
+[ inside shop                                           Score: 48  Moves: 90 ]
+You purchase the item with your cash "thank you" the cashier says You pick up the flash light.
+
+> west
+[ outside shop                                          Score: 48  Moves: 91 ]
+
+outside shop
+You are standing outside a small ramshackle shop made of un-painted bricks, to the east is the entrance to the northeast there is an alley leading to the back back to the west is the middle of the field.
+
+> west
+[ field                                                 Score: 48  Moves: 92 ]
+The sun has now set and darkness befalls you
+
+field
+You are standing in a large field or finely cropped grass,
+ - you see a forest not on fire to the north
+to the east is a small shop, to the west you see a little wooden hut,
+to the south is the fire forest
+
+> west
+[ outside hut                                           Score: 49  Moves: 93 ]
+The snow lets up and sun pokes through the clouds
+
+outside hut
+You are outside a little wooden hut, it is made up of wooden planks,
+unvarnished, east leads back to the middle of the field.
+   A mattress is here
+   A Dwarf is standing here
+   A group of picnickers are sitting eating in front of the store
+
+> up
+[ Nest                                                  Score: 50  Moves: 94 ]
+With all your strength you climb to the top of the tree. You collapse panting loudly for a minute. You head breaks out in sweat.
+
+Nest
+You are standing in a very large nest, the suns blind you and you shield
+your eyes, it is a long climb down to the field.
+   A large sparkling blue diamond, larger than your hand lies here
+
+> wait
+[ Nest                                                  Score: 51  Moves: 95 ]
+In the distance you see the outline of something coming toward you
+
+> get diamond
+[ Nest                                                  Score: 51  Moves: 96 ]
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed You pick up the fake diamond.
+
+> down
+[ outside hut                                           Score: 52  Moves: 97 ]
+
+outside hut
+You are outside a little wooden hut, it is made up of wooden planks,
+unvarnished, east leads back to the middle of the field.
+   A mattress is here
+   A Dwarf is standing here
+   A group of picnickers are sitting eating in front of the store
+
+> give diamond to dwarf
+[ outside hut                                           Score: 52  Moves: 98 ]
+You hand the diamond over to the dwarf. He yipps with joy, "the diamond of contrand - I can now rule the world" "the mine field" you say "oh sure, sure" IÆll turn off MY field - so you can cross" "I don't know why your so bothered about people walking over your field" you retort.
+
+MEANWHILE BACK AT THE CASTLE
+
+13 year old Prince phil looks at his father, "father she'd be perfect" "yes maybe" he nods Princess sarah looks back shocked "sheÆs not from here - she wants to go home" "But I like her" Phil retorts" "then it shall be Christina will be the new princess"
+
+> east
+[ field                                                 Score: 51  Moves: 99 ]
+
+field
+You are standing in a large field or finely cropped grass,
+ - you see a forest not on fire to the north
+to the east is a small shop, to the west you see a little wooden hut,
+to the south is the fire forest
+
+> north
+[ Normal Forest                                        Score: 53  Moves: 100 ]
+
+Normal Forest
+The forest is fairly large you see. Sounds of twittering birds invade your
+ears, it reminds you of the junior school woods, you used to play in
+before leaving last year. The dirt feels soft under your feet
+   A wooden stump is here
+   A Lengthy rope is tied to a large rock, flung over a branch
+   A large rock is here
+
+> examine dirt
+[ Normal Forest                                        Score: 55  Moves: 101 ]
+You swish your Nike trainers around in the dirt and you see a blunt Knife hidden in the dirt.
+
+> get knife
+[ Normal Forest                                        Score: 55  Moves: 102 ]
+A light rain begins to fall
+You pick up the blunt knife.
+
+> sharpen knife with rock
+[ Normal Forest                                        Score: 57  Moves: 103 ]
+You bend down and scrape the knife on the rock, it has now been sharpened
+
+> chop rope with knife
+Do you mean the large rope or the lengthy rope?
+
+> lengthy
+[ Normal Forest                                        Score: 59  Moves: 104 ]
+You cut through the rope releasing it from the rock, the tree house comes crashing down to the dirt, and the rope unties easily.
+
+> tie rope to rope
+Do you mean the large rope or the lengthy rope?
+
+> large
+Do you mean the large rope or the lengthy rope?
+
+> lengthy
+[ Normal Forest                                        Score: 59  Moves: 105 ]
+The suns begin to set, revealing an orangey, red glow You tie the ropes together creating a huge rope
+
+> north
+[ edge of cliff                                        Score: 59  Moves: 106 ]
+
+edge of cliff
+You are standing at the edge of a very tall cliff, south leads to the forest.
+You see a large building at the bottom, plus a beach up ahead.
+   A branch hangs over the cliff
+
+> tie rope to branch
+[ edge of cliff                                        Score: 61  Moves: 107 ]
+The rope is just about long enough when tied to the branch to climb DOWN to the bottom of the cliff. You tie the rope to the branch
+
+> down
+[ outside hotel                                        Score: 62  Moves: 108 ]
+
+outside hotel
+You are standing at the bottom of the cliff outside a large building, painted white - a sign reads "Manor Hotel". The entrance is to the north. To the northwest there is a side alley, and a rope behind you enables you to climb UP the cliff
+
+> north
+[ Hotel Lobby                                          Score: 62  Moves: 109 ]
+
+Hotel Lobby
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet
+and white wallpaper and doors. To the west is a door with a 1 on it.
+east is a door labelled "Dinning room" There is also a set of stairs leading
+up. South is the exit.
+   A plug Socket is against the east wall
+   A heat gauge is here
+
+> turn gauge
+[ Hotel Lobby                                          Score: 64  Moves: 110 ]
+You turn the heat gauge right up past 35, really hot!
+
+> east
+[ Dinning room                                         Score: 64  Moves: 111 ]
+
+Dinning room
+The dinning room is large with various tables and people sit around them
+in general chatter. Several landscape paintings line the wall.
+West is the door to the lobby
+   A portable fan lies here
+
+> get fan
+[ Dinning room                                         Score: 64  Moves: 112 ]
+The rain begins to fall harder and you hear thunder, then a crack of lightning You pick up the air fan.
+
+> west
+[ Hotel Lobby                                          Score: 64  Moves: 113 ]
+
+Hotel Lobby
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet
+and white wallpaper and doors. To the west is a door with a 1 on it.
+east is a door labelled "Dinning room" There is also a set of stairs leading
+up. South is the exit.
+   A plug Socket is against the east wall
+   A heat gauge is here
+
+> plug fan in socket
+[ Hotel Lobby                                          Score: 66  Moves: 114 ]
+You plug the fan into the socket and turn it on, and point it toward room 1
+
+> wait
+[ Hotel Lobby                                          Score: 66  Moves: 115 ]
+The sun has now set and darkness befalls you You look over to room 1 as the boy drawing opens the window from the heat and the fan blows the thing he is drawing out of the window. He starts to cry
+
+> up
+[ upstairs hall                                        Score: 66  Moves: 116 ]
+
+upstairs hall
+You are standing in the upstairs hall, a blue carpet is under you and white
+walls are again peeling and cracking around you.
+To the north is a room labelled 6.
+to the east is a room labelled "bathroom"
+To the west is a door labelled "janitors closet"
+alternatively the stairs lead back down to the lobby
+   A Janitor hoovers next to you
+
+> west
+[ Janitors Closet                                      Score: 66  Moves: 117 ]
+
+Janitors Closet
+You are standing in a cramped closet, it is virtually pitch black but
+as your eyes adjust you make out a few supplies like a mop bucket, scrubbing
+brushes etc
+   A bucket with a lid sits here
+
+> get bucket
+[ Janitors Closet                                      Score: 66  Moves: 118 ]
+You pick up the lidded bucket.
+
+> open bucket
+[ Janitors Closet                                      Score: 66  Moves: 119 ]
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed You have opened the bucket.
+
+> east
+[ upstairs hall                                        Score: 66  Moves: 120 ]
+
+upstairs hall
+You are standing in the upstairs hall, a blue carpet is under you and white
+walls are again peeling and cracking around you.
+To the north is a room labelled 6.
+to the east is a room labelled "bathroom"
+To the west is a door labelled "janitors closet"
+alternatively the stairs lead back down to the lobby
+   A Janitor hoovers next to you
+
+> down
+[ Hotel Lobby                                          Score: 66  Moves: 121 ]
+
+Hotel Lobby
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet
+and white wallpaper and doors. To the west is a door with a 1 on it.
+east is a door labelled "Dinning room" There is also a set of stairs leading
+up. South is the exit.
+   A plug Socket is against the east wall
+   A heat gauge is here
+
+> drop fan
+[ Hotel Lobby                                          Score: 66  Moves: 122 ]
+You drop the fan.
+
+> drop handbag
+[ Hotel Lobby                                          Score: 66  Moves: 123 ]
+You drop the handbag.
+
+> south
+[ outside hotel                                        Score: 66  Moves: 124 ]
+
+outside hotel
+You are standing at the bottom of the cliff outside a large building, painted white - a sign reads "Manor Hotel". The entrance is to the north. To the northwest there is a side alley, and a rope behind you enables you to climb UP the cliff
+
+> northwest
+[ side of hotel                                        Score: 66  Moves: 125 ]
+
+side of hotel
+The side of the hotel is dark where there is no sun, there is a window
+on the wall, and the ground is wet under your feet, the front of the hotel
+is to the southwest. You see a beach to the northeast
+   A map lies here
+   Muddy water is here
+
+> put water in bucket
+[ side of hotel                                        Score: 66  Moves: 126 ]
+You place the water in the bucket.
+
+> get map
+[ side of hotel                                        Score: 66  Moves: 127 ]
+You pick up the underground map.
+
+> southwest
+[ outside hotel                                        Score: 66  Moves: 128 ]
+The suns begin to set, revealing an orangey, red glow
+
+outside hotel
+You are standing at the bottom of the cliff outside a large building, painted white - a sign reads "Manor Hotel". The entrance is to the north. To the northwest there is a side alley, and a rope behind you enables you to climb UP the cliff
+
+> north
+[ Hotel Lobby                                          Score: 66  Moves: 129 ]
+
+Hotel Lobby
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet
+and white wallpaper and doors. To the west is a door with a 1 on it.
+east is a door labelled "Dinning room" There is also a set of stairs leading
+up. South is the exit.
+   A small leather handbag is by one of the picnickers
+   A plug Socket is against the east wall
+   A portable fan lies here
+   A heat gauge is here
+
+> up
+[ upstairs hall                                        Score: 66  Moves: 130 ]
+
+upstairs hall
+You are standing in the upstairs hall, a blue carpet is under you and white
+walls are again peeling and cracking around you.
+To the north is a room labelled 6.
+to the east is a room labelled "bathroom"
+To the west is a door labelled "janitors closet"
+alternatively the stairs lead back down to the lobby
+   A Janitor hoovers next to you
+
+> east
+[ bathroom                                             Score: 66  Moves: 131 ]
+
+bathroom
+The bathroom is the usual plain grubby hotel toilet, sink and bath.
+A spider web lies in the corner. Good job you're not like most girls or
+you would have ran screaming!
+   A Bath is here against the east wall
+
+> throw bucket in bath
+[ bathroom                                             Score: 68  Moves: 132 ]
+You chuck the bucket on the outside of the bath - it stinks!
+
+> drop bucket
+[ bathroom                                             Score: 68  Moves: 133 ]
+You drop the bucket.
+
+> west
+[ upstairs hall                                        Score: 68  Moves: 134 ]
+
+upstairs hall
+You are standing in the upstairs hall, a blue carpet is under you and white
+walls are again peeling and cracking around you.
+To the north is a room labelled 6.
+to the east is a room labelled "bathroom"
+To the west is a door labelled "janitors closet"
+alternatively the stairs lead back down to the lobby
+   A Janitor hoovers next to you
+
+> talk to janitor
+[ upstairs hall                                        Score: 70  Moves: 135 ]
+"excuse me" you say sweetly
+The janitor looks up, unimpressed "what" "someone made a mess in the bathroom" you say a slight whine in your voice The janitor sighs and goes toward the bathroom
+
+> north
+[ Room 6                                               Score: 71  Moves: 136 ]
+
+Room 6
+The room has two bunk beds on the north and east walls, and a window on
+the west wall, overlooking deep forest. The walls are stained various shades
+of grey.
+   A wooden desk lies on the south wall
+   A fluffy pillow is here
+   A wooden post is here sawn off from a bunk bed
+
+> get pillow
+[ Room 6                                               Score: 73  Moves: 137 ]
+There is a key under the pillow
+
+> drop pillow
+[ Room 6                                               Score: 73  Moves: 138 ]
+The sun has now set and darkness befalls you You drop the pillow.
+
+> get post
+[ Room 6                                               Score: 73  Moves: 139 ]
+You pick up the wooden post.
+
+> get small key
+[ Room 6                                               Score: 73  Moves: 140 ]
+You pick up the small key.
+
+> unlock drawer with small key
+[ Room 6                                               Score: 73  Moves: 141 ]
+You unlock the drawer with the key.
+
+> open drawer
+[ Room 6                                               Score: 73  Moves: 142 ]
+It is getting late, you put your sleeping bag on the floor and go to sleep.
+You awake feeling refreshed
+The rain lets up and the sun pokes through
+You have opened the drawer.
+Inside, you see the following:
+   A tiny key lies here (Inside desk drawer)
+
+> drop small key
+[ Room 6                                               Score: 73  Moves: 143 ]
+You drop the key.
+
+> get tiny key
+[ Room 6                                               Score: 73  Moves: 144 ]
+You pick up the tiny key.
+
+> south
+[ upstairs hall                                        Score: 73  Moves: 145 ]
+
+upstairs hall
+You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you. To the north is a room labelled 6. to the east is a room labelled "bathroom" To the west is a door labelled "janitors closet" alternatively the stairs lead back down to the lobby
+
+> down
+[ Hotel Lobby                                          Score: 73  Moves: 146 ]
+
+Hotel Lobby
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet
+and white wallpaper and doors. To the west is a door with a 1 on it.
+east is a door labelled "Dinning room" There is also a set of stairs leading
+up. South is the exit.
+   A small leather handbag is by one of the picnickers
+   A plug Socket is against the east wall
+   A portable fan lies here
+   A heat gauge is here
+
+> south
+[ outside hotel                                        Score: 73  Moves: 147 ]
+
+outside hotel
+You are standing at the bottom of the cliff outside a large building, painted white - a sign reads "Manor Hotel". The entrance is to the north. To the northwest there is a side alley, and a rope behind you enables you to climb UP the cliff
+
+> up
+[ edge of cliff                                        Score: 73  Moves: 148 ]
+
+edge of cliff
+You are standing at the edge of a very tall cliff, south leads to the forest.
+You see a large building at the bottom, plus a beach up ahead.
+   A branch hangs over the cliff
+
+> south
+[ Normal Forest                                        Score: 73  Moves: 149 ]
+
+Normal Forest
+The forest is fairly large you see. Sounds of twittering birds invade your
+ears, it reminds you of the junior school woods, you used to play in
+before leaving last year. The dirt feels soft under your feet
+   A wooden stump is here
+   A large rock is here
+
+> examine stump
+[ Normal Forest                                        Score: 73  Moves: 150 ]
+On closer examination of the stump, you see a tiny keyhole! on the surface
+
+> unlock stump with tiny key
+[ Normal Forest                                        Score: 75  Moves: 151 ]
+The suns begin to set, revealing an orangey, red glow You put the tiny key in the keyhole and it turns with a barely audible click The top of the stump swings down revealing a dark staircase.
+
+> drop tiny key
+[ Normal Forest                                        Score: 75  Moves: 152 ]
+You drop the key.
+
+> drop map
+[ Normal Forest                                        Score: 75  Moves: 153 ]
+You drop the map.
+
+> down
+[ Cavern                                               Score: 75  Moves: 154 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> s
+[ Cavern                                               Score: 75  Moves: 155 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> s
+[ Cavern                                               Score: 75  Moves: 156 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> s
+[ Cavern                                               Score: 75  Moves: 157 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> e
+[ Cavern                                               Score: 75  Moves: 158 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> e
+[ Cavern                                               Score: 75  Moves: 159 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> e
+[ Cavern                                               Score: 75  Moves: 160 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> s
+[ Cavern                                               Score: 75  Moves: 161 ]
+The sun has now set and darkness befalls you
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> s
+[ Cavern                                               Score: 75  Moves: 162 ]
+Snow flakes begin to fall
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> w
+[ Cavern                                               Score: 75  Moves: 163 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> w
+[ Cavern                                               Score: 75  Moves: 164 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> w
+[ Cavern                                               Score: 75  Moves: 165 ]
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> s
+[ Cavern                                               Score: 75  Moves: 166 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> s
+[ Cavern                                               Score: 75  Moves: 167 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> s
+[ Cavern                                               Score: 75  Moves: 168 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> e
+[ Cavern                                               Score: 75  Moves: 169 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> e
+[ Cavern                                               Score: 75  Moves: 170 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> e
+[ Cavern                                               Score: 75  Moves: 171 ]
+
+Cavern
+You are standing in a large twisted cavern, paths branch north, east, south and west. Everywhere you turn looks the same
+
+> e
+[ Cavern                                               Score: 95  Moves: 172 ]
+
+Cavern
+You are standing in a circular chamber. various ants and spiders, poke through
+the cracks. There is a podium in the centre of
+the room and a set of stairs in the north wall leading up.
+   The great centrand diamond lies here
+
+> throw post at diamond
+[ Cavern                                               Score: 97  Moves: 173 ]
+You throw the post at the diamond knocking it off the podium - you take the diamond from the floor. A surge of power comes over you in a flash
+
+> up
+[ Normal Forest                                        Score: 97  Moves: 174 ]
+The suns begin to set, revealing an orangey, red glow
+
+Normal Forest
+The forest is fairly large you see. Sounds of twittering birds invade your
+ears, it reminds you of the junior school woods, you used to play in
+before leaving last year. The dirt feels soft under your feet
+   A wooden stump is here
+   A large rock is here
+   A map lies here
+   A tiny key lies here
+
+> north
+[ edge of cliff                                        Score: 97  Moves: 175 ]
+
+edge of cliff
+You are standing at the edge of a very tall cliff, south leads to the forest.
+You see a large building at the bottom, plus a beach up ahead.
+   A branch hangs over the cliff
+
+> down
+[ outside hotel                                        Score: 97  Moves: 176 ]
+
+outside hotel
+You are standing at the bottom of the cliff outside a large building, painted white - a sign reads "Manor Hotel". The entrance is to the north. To the northwest there is a side alley, and a rope behind you enables you to climb UP the cliff
+
+> northwest
+[ side of hotel                                        Score: 97  Moves: 177 ]
+
+side of hotel
+The side of the hotel is dark where there is no sun, there is a window on the wall, and the ground is wet under your feet, the front of the hotel is to the southwest. You see a beach to the northeast
+
+> northeast
+[ Beach                                                Score: 97  Moves: 178 ]
+
+Beach
+The beach consists of layers of golden sand, to the south east leads round
+the side of the hotel, to the north you see he hazy outline of Rogeroves
+pirate ship in the distance, out at sea
+   A wooden sign sits here
+   A fat man stands next to a small rowboat
+   A woman in a bikini top swims a small way out to sea
+
+> talk to man
+[ Beach                                                Score: 97  Moves: 179 ]
+"hi" you say
+The man nods in response "wanna charter my boat? sort me out with some cash and it's yours" You ask about Rogerover "yeah his cronies come up here eventually" he puts a hand through his hair "he takes people back there - you don't see them for days" "huh" "you see them again, with there insides on the outside and there jaws wired shut" You shiver
+
+> talk to woman
+[ Beach                                                Score: 97  Moves: 180 ]
+"excuse me" you shout
+The woman swims to shore and gets out dripping wet, she slicks her hair back with one fluid motion "hi - sort me out with some cash and IÆll give you a swimming lesson" With that she runs back to the water.
+
+> give cash to man
+[ Beach                                                Score: 99  Moves: 181 ]
+"congratulations" The man says smiling "you got yourself a boat"
+
+> give cash to woman
+[ Beach                                               Score: 101  Moves: 182 ]
+The snow lets up and sun pokes through the clouds You hand the cash to the woman and half an hour later you can do the doggy paddle
+
+> drop flash light
+[ Beach                                               Score: 101  Moves: 183 ]
+You drop the light.
+
+> north
+[ out at sea                                          Score: 101  Moves: 184 ]
+The sun has now set and darkness befalls you
+
+out at sea
+You are sitting on the small sail boat. You can see Rogerovers ship a short distance north but you do not want to row any further. You see the beach to the south
+
+> north
+[ edge of ship                                        Score: 101  Moves: 185 ]
+
+edge of ship
+You are treading water by the ship, waves lap against the solid wooden planks that make up the ships smooth surface. You crane your neck to see the top a flag with A jolly Roger waves in the wind
+
+> wait
+[ edge of ship                                        Score: 101  Moves: 186 ]
+Time passes...
+
+> wait
+[ edge of ship                                        Score: 101  Moves: 187 ]
+Time passes...
+
+> wait
+[ edge of ship                                        Score: 101  Moves: 188 ]
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed Time passes...
+
+> wait
+[ edge of ship                                        Score: 106  Moves: 189 ]
+The anchor above you falls down to the sea
+
+> wait
+[ edge of ship                                        Score: 106  Moves: 190 ]
+Time passes...
+
+> wait
+[ edge of ship                                        Score: 106  Moves: 191 ]
+A light rain begins to fall
+Time passes...
+
+> wait
+[ edge of ship                                        Score: 106  Moves: 192 ]
+Time passes...
+
+> wait
+[ edge of ship                                        Score: 106  Moves: 193 ]
+Time passes...
+
+> wait
+[ edge of ship                                        Score: 106  Moves: 194 ]
+Time passes...
+
+> wait
+[ edge of ship                                        Score: 106  Moves: 195 ]
+Time passes...
+
+> wait
+[ edge of ship                                        Score: 106  Moves: 196 ]
+Time passes...
+
+> up
+[ Cell 1                                              Score: 107  Moves: 197 ]
+The suns begin to set, revealing an orangey, red glow You climb the anchor, using all your strength learnt from gym class and you eventually reach the top, only to find yourself face to face with a pirate. He grabs you "off to the cells girl" he snarls he takes you down a hatch on some very steep steps and you find yourself in a row of cells - you catch a glimpse of Jacob in a cell. "Chrissy" he shouts, some hope glimpsing on his tear stained face. The pirate stops at the cell next to his, unlocks it and throws you in -"that'll teach you" he scratches his virtually bald head and picks his nose as he slams the cell shut "executions tomorrow" With that he saunters off with a small limp "Jacob" you shout "chrissy" comes the muffled reply "there gonna kill us - you gotta get us outa here" his voice is terrified, you hear muffled sobs from the cell to the west
+
+Cell 1
+You are in a small cubed room, with grey bricks surrounding you. dirt is scattered at random intervals around the floor and the occasional rat pokes his head out from the small cracks
+
+> scrape knife at wall
+[ Cell 1                                              Score: 112  Moves: 198 ]
+You get out the sharp knife and scrape out the bricks that share Jacobs cell eventually one comes loose and you push it, clattering to the floor. Jacob looks through the hole "way to go chrissy - keep going" You continue working and eventually you have made a big enough hole to the west cell.
+
+> west
+[ cell 2                                              Score: 112  Moves: 199 ]
+
+cell 2
+You are in a small, identical to your cell,
+cubed room, with grey bricks surrounding you. dirt is
+scattered at random intervals around the floor and the occasional rat pokes
+his head out from the small cracks. There is a hole leading east to the
+other cell. A clear skylight leads up.
+   Jacob is with you
+
+> stand jacob
+[ cell 2                                              Score: 114  Moves: 200 ]
+"hey we can get out by that skylight" You tell Jacob excited "but we cant reach it" Jacob says, looking up, His brown mop haircut has seen better days. "Here give me a boost" you say "huh" "oh come on, stupid bend down" Jacob does so and you stand on his shoulder "now slowly lift me up - hold onto my legs" Jacob slowly rises and you are now able to reach up to the skylight
+
+> up
+[ up on deck                                          Score: 114  Moves: 201 ]
+The rain begins to fall harder and you hear thunder, then a crack of lightning
+
+up on deck
+It is a plain wooden deck, the hatch below you leads down to the cells
+while east you see the anchor, which you can climb off the ship. North you
+see a large set of double doors
+   a life preserver lies here
+   Jacob is with you
+   A pirate stands with a large sword watching you
+
+> wait
+[ Execution Chamber                                   Score: 114  Moves: 202 ]
+The pirate catches you and Jacob - "to the execution chamber har har har"
+
+Execution Chamber
+You are standing in a room with only a locked door and a screaming Jacob
+for company. On either side of you is a wall full of spikes, slowly closing
+in on you
+   Jacob is with you
+
+> wedge post in walls
+[ up on deck                                          Score: 119  Moves: 203 ]
+You wedge the post between the walls. It is strong enough to stop the walls from closing in on you. "Jacob" you shout - It takes him a while t stop screaming "were saved" you say through his whimpers. "we are?" "come on" you take his hand and lead him to the door, which has unlocked itself. After a few flights of stairs, you find yourself up on deck once more. unfortunately another pirate is up on deck waiting for you.
+
+up on deck
+It is a plain wooden deck, the hatch below you leads down to the cells
+while east you see the anchor, which you can climb off the ship. North you
+see a large set of double doors
+   a life preserver lies here
+   Jacob is with you
+
+> run mode
+[ up on deck                                          Score: 119  Moves: 204 ]
+you brace yourself to run
+
+> north
+[ Rogerovers Cabin                                    Score: 121  Moves: 205 ]
+"run" you say. You and Jacob make a run for the double doors. You shut the door behind you just as the pirates sword penetrates the wood. You are breathing heavily. You see Rogerover standing before you his face is hideously deformed. He grins, one side of his face is skin, the other is bone, his left eye glows red, his right eye is just a deep hole. His clothes lie in tatters over his bones, drops of flesh, are visible through the gaps. "give me the diamond" He rasps "never" you say. Jacob cowers next to you. "ok - ill fight you for it" He walks over to his desk, one of his legs dragging after the other one. He takes two swords and gives you one "lunge me" he rasps
+
+Rogerovers Cabin
+You are in a smartly furnished cabin with gold linning walls. A door leads
+south
+   A jet pack lies here
+   Jacob is with you
+   The Evil Pirate Rogerover is here
+
+> lunge sword
+[ Rogerovers Cabin                                    Score: 121  Moves: 206 ]
+You lunge your sword at Rogerover, Jacob cowers watching you against the door Rogerover makes a move - you block. Don't know how to lunge here...
+
+> lunge sword
+[ Rogerovers Cabin                                    Score: 121  Moves: 207 ]
+The sun has now set and darkness befalls you You lunge your sword at Rogerover, Jacob cowers watching you against the door Rogerover makes a move - you block. Don't know how to lunge here...
+
+> lunge sword
+[ Rogerovers Cabin                                    Score: 131  Moves: 208 ]
+You lunge your sword at Rogerover, Jacob cowers watching you against the door Rogerover makes a move - you block. Your sword hits Rogerover. He topples to the floor - "you haven't defeated me not yet" he croaks
+
+> pierce eye with diamond
+Do you mean the left eye or the right eye?
+
+> left
+[ Rogerovers Cabin                                    Score: 151  Moves: 209 ]
+You take the diamond and pierce his left eye. Rogerover lets out a piercing scream and you turn away to see his remaining skin drop off, and his skeleton fall to dust. You turn back to see a pile of rubble where her used to be
+
+> drop sword
+[ Rogerovers Cabin                                    Score: 151  Moves: 210 ]
+You drop the sword.
+
+> drop knife
+[ Rogerovers Cabin                                    Score: 151  Moves: 211 ]
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed You drop the knife.
+
+> drop post
+[ Rogerovers Cabin                                    Score: 151  Moves: 212 ]
+You drop the post.
+
+> drop bag
+[ Rogerovers Cabin                                    Score: 151  Moves: 213 ]
+You should keep this
+You drop the bag.
+
+> get skull
+[ Rogerovers Cabin                                    Score: 151  Moves: 214 ]
+You pick up the rogerovers skull.
+
+> get jet pack
+[ Rogerovers Cabin                                    Score: 151  Moves: 215 ]
+You pick up the jet pack.
+
+> south
+[ up on deck                                          Score: 151  Moves: 216 ]
+
+up on deck
+It is a plain wooden deck, the hatch below you leads down to the cells
+while east you see the anchor, which you can climb off the ship. North you
+see a large set of double doors
+   a life preserver lies here
+   Jacob is with you
+
+> look
+[ up on deck                                          Score: 151  Moves: 217 ]
+Rogerovers cabin door walls itself up so you can no longer enter
+
+up on deck
+It is a plain wooden deck, the hatch below you leads down to the cells
+while east you see the anchor, which you can climb off the ship. North you
+see a large set of double doors
+   a life preserver lies here
+   Jacob is with you
+
+> get preserver
+[ up on deck                                          Score: 151  Moves: 218 ]
+You pick up the life preserver.
+
+> give preserver to jacob
+[ up on deck                                          Score: 153  Moves: 219 ]
+"Jacob take this you can't swim"
+"err no - thanks Chrissy" He takes the life preserver and puts it on
+
+> east
+[ edge of ship                                        Score: 153  Moves: 220 ]
+The suns begin to set, revealing an orangey, red glow
+
+edge of ship
+You are treading water by the ship, waves lap against the solid wooden planks
+that make up the ships smooth surface. You crane your neck to see the top
+a flag with A jolly Roger waves in the wind
+   Jacob is with you
+
+> south
+[ out at sea                                          Score: 153  Moves: 221 ]
+
+out at sea
+You are sitting on the small sail boat. You can see Rogerovers ship a short
+distance north but you do not want to row any further. You see the beach
+to the south
+   Jacob is with you
+
+> south
+[ Beach                                               Score: 153  Moves: 222 ]
+
+Beach
+The beach consists of layers of golden sand, to the south east leads round
+the side of the hotel, to the north you see he hazy outline of Rogeroves
+pirate ship in the distance, out at sea
+   A powerful flashlight sits on the shelf in the corner
+   A wooden sign sits here
+   A fat man stands next to a small rowboat
+   A woman in a bikini top swims a small way out to sea
+   Jacob is with you
+
+> southwest
+[ side of hotel                                       Score: 153  Moves: 223 ]
+
+side of hotel
+The side of the hotel is dark where there is no sun, there is a window
+on the wall, and the ground is wet under your feet, the front of the hotel
+is to the southwest. You see a beach to the northeast
+   Jacob is with you
+
+> southwest
+[ outside hotel                                       Score: 153  Moves: 224 ]
+
+outside hotel
+You are standing at the bottom of the cliff outside a large building, painted
+white - a sign
+reads "Manor Hotel". The entrance is to the north. To the northwest there is
+a side alley, and a rope behind you enables you to climb UP the cliff
+   Jacob is with you
+
+> up
+[ edge of cliff                                       Score: 153  Moves: 225 ]
+
+edge of cliff
+You are standing at the edge of a very tall cliff, south leads to the forest.
+You see a large building at the bottom, plus a beach up ahead.
+   A branch hangs over the cliff
+   Jacob is with you
+
+> south
+[ Normal Forest                                       Score: 153  Moves: 226 ]
+
+Normal Forest
+The forest is fairly large you see. Sounds of twittering birds invade your
+ears, it reminds you of the junior school woods, you used to play in
+before leaving last year. The dirt feels soft under your feet
+   A wooden stump is here
+   A large rock is here
+   A map lies here
+   A tiny key lies here
+   Jacob is with you
+
+> wear pack
+[ Normal Forest                                       Score: 155  Moves: 227 ]
+You put on the jet pack "Jacob come here" You hold him tight "this should get us across"
+
+> south
+[ field                                               Score: 155  Moves: 228 ]
+
+field
+You are standing in a large field or finely cropped grass,
+ - you see a forest not on fire to the north
+to the east is a small shop, to the west you see a little wooden hut,
+to the south is the fire forest
+   Jacob is with you
+
+> south
+[ fire forest                                         Score: 155  Moves: 229 ]
+
+fire forest
+The forest rather than covered with dirt is on fire, you cower a few metres
+away and cannot cross, south leads back to the courtyard
+   a large tree is in front of you
+   Jacob is with you
+
+> south
+[ castle courtyard                                    Score: 155  Moves: 230 ]
+The sun has now set and darkness befalls you
+
+castle courtyard
+You are standing on a big, shiny, grey circular space, to the south of you
+is the castle with an entranceway there is a forest to the north which you
+are scared to see his on fire.
+   A guard sleeps by the castle entrance
+   Jacob is with you
+
+> unlock entrance with castle key
+[ castle hall                                         Score: 157  Moves: 231 ]
+The rain lets up and the sun pokes through You take out the key and quickly unlock the castle entrance and step inside
+
+castle hall
+The hall has a red carpet going to some double doors, surrounded by gold
+tiles, a chandelier is above you
+   Jacob is with you
+
+> south
+[ Kings room                                          Score: 157  Moves: 232 ]
+
+Kings room
+The kingÆs room is probably about twice as large as your whole house back home,
+You marvel and the red carpet leading to the ornate throne. The walls sparkle
+gold with silver studs lining the walls. You marvel at its beauty
+   princess Sarah sits to the right of the king
+   prince Phil sits to the left of the king
+   The king sits on a throne opposite you
+   Jacob is with you
+
+> give diamond to king
+[ Kings room                                          Score: 158  Moves: 233 ]
+You produce the diamond to the king "excellent - you will need this to destroy Rogerover - pierce his eye with it while he is lying down - however be quick - Rogerover has much Strength" "euuuu" you say "will there be blood" "plenty" the king replies" you start to panic "I cant" "you can - to prove your success - you must bring back his skull" You quiver "skull wont he have - skin" "probably not" You turn away, your legs shake violently. You stand there for a minute to calm down.
+
+> give skull to king
+[ Kings room                                          Score: 218  Moves: 233 ]
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed You hand the skull to King Centrall "Excellent - we are saved - and I see you found your friend" "hi" Jacob says feeling awkward Prince phil looks at his father "the queen is dying" The King says, we need a new princess as Sarah is being promoted to Queen. Phil was saying he'd be proud to have your hand in marriage" The king looks at you. You blush "thanks f-for the author" you stammer "but please take us home" "very well - IÆll call you again near your 12th birthday we'll talk about it then" "no I" the king cuts you off "walk through the door" "goodbye" Princess Sarah says, Price phil says nothing. "huh" you say confused "walk through the door" You take Jacobs hand and walk slowly to the door and open it - a flash of bright light makes you shield your eyes. You smile at Jacob "we're going home" You both jump through the light.
+
+You find yourself next to Jacob by your house "never speak of it - theyÆll have us in a special school" Jacob nods "will you -" "huh" "become princess - youÆll make an excellent Princess" "I don't want to leave behind my family and friends" you say "I understand" Jacob kisses you lightly on the lips "don't ever speak of that either - I'll be your prince" With that he walks toward his house next door. You watch him go inside. You stand there for a minute but can't get the kings words out of your head -
+"ON YOUR 12TH BIRTHDAY"
+
+***** You have won! *****
+
+Your score is 218 (out of 35 possible).
+You have visited 55 locations (out of 56 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

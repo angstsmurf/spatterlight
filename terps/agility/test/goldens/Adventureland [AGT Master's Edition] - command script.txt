@@ -1,0 +1,156 @@
+
+e
+e
+get axe
+n
+get ox
+bunyon
+swim
+s
+go ledge
+get flint
+u
+w
+w
+get axe
+get ox
+get fruit
+e
+climb tree
+get keys
+d
+chop tree
+drop axe
+get mud
+go stump
+drop ox
+drop fruit
+d
+get rubies
+u
+drop rubies
+get lamp
+rub lamp
+rub lamp
+get bottle
+u
+# The lamp starts empty; it can only be filled here in the swamp.
+put oil in lamp
+go stump
+d
+d
+unlock door
+drop keys
+light lamp
+go door
+d
+s
+get bladder
+n
+u
+u
+extinguish lamp
+u
+u
+drop mud
+u
+get gas
+go stump
+d
+d
+light lamp
+go door
+d
+s
+u
+drop bladder
+# Not "light gas": an earlier generic LIGHT GAS rule just pops the bladder.
+light bladder
+go hole
+jump
+scream
+get mirror
+go throne
+get crown
+w
+jump
+w
+get bricks
+d
+n
+d
+d
+w
+d
+# Seven items is the carrying limit, so the net waits for a second trip.
+get rug
+d
+build dam
+drop bricks
+pour water
+get firestone
+u
+away
+extinguish lamp
+u
+u
+drop rug
+drop mirror
+drop crown
+drop firestone
+u
+e
+n
+get water
+get fish
+s
+w
+go stump
+drop fish
+get mud
+get rug
+u
+put oil in lamp
+go stump
+d
+d
+# AWAY from the semi-dark hole always goes to the meadow, so walk the maze again.
+light lamp
+go door
+d
+d
+d
+w
+d
+d
+get net
+u
+away
+go door
+d
+n
+n
+get honey
+pour water
+get bees
+s
+s
+u
+u
+extinguish lamp
+u
+u
+drop honey
+drop net
+drop rug
+u
+drop mud
+n
+release bees
+get eggs
+s
+go stump
+drop eggs
+# The winning SCORE check only fires in the Dismal Swamp, at 100 points.
+u
+score

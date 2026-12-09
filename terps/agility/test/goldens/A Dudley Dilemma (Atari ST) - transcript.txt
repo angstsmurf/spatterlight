@@ -1,0 +1,2767 @@
+
+Loading game...
+
+                     ╔═══════════════════════════════╗ 
+                     ║                               ║ 
+                     ║        A Dudley Dilemma       ║ 
+                     ║                               ║ 
+                     ║         by Lane Barrow        ║ 
+                     ║                               ║ 
+                     ║       Copyright (c) 1988      ║ 
+                     ║                               ║ 
+                     ╚═══════════════════════════════╝ 
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                                 -oOo-
+
+You are in a large carpeted bedroom lined with bookshelves.  You haven't a clue as to how you got here, or even where "here" is!   But you do sense that some great task is expected of you.  You have a vague recollection that you are a student at Dudley House, Harvard College, but even that fact seems fuzzy and uncertain.
+
+Outside a window on the south wall, you can hear the sounds of honking horns and muffled curses, but when you try to open the window, it refuses to budge. Suddenly, you are seized with a desperate urge to find out where you are and why you are here!
+
+    ##--#
+    ##  #
+    ##--#
+
+           ##--_  #   #  ##--_   ##    ##--  -_    _-
+           ##  #  #   #  ##  #   ##    ##_     -__-
+           ##__-  -___-  ##__-   ##__  ##__     ##
+
+                             ##--_  ##  ##    ##--  #-_ _-#  #-_ _-#  ##--#
+                             ##  #  ##  ##    ##_   #  -  #  #  -  #  ##  #
+                             ##__-  ##  ##__  ##__  #     #  #     #  ##--#
+
+[Press any key...]
+
+[ Bedroom                                                 Score: 0  Moves: 0 ]
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the south wall seems permanently sealed. There is an open door to the west and a curtain to the north which conceals a dark opening.
+
+> west
+[ Living Room                                             Score: 0  Moves: 1 ]
+You are in a large, nicely-furnished living room. As in the bedroom, there are
+numerous shelves here, stacked with books and other interesting items.  You
+can exit to the north and east.
+  A radio is playing one of your favorite oldies.
+   On the western wall, above the large fireplace, is an antique calendar.
+   There is a crystal decanter here.
+
+> north
+[ Entry                                                   Score: 0  Moves: 2 ]
+This is an entryway of some kind with exits in all directions.
+   There is a locked door to the north.
+
+> examine door
+[ Entry                                                   Score: 0  Moves: 3 ]
+The door is locked, but there is no keyhole and no knob.  Carved into the door is the name ALI BABA.
+
+> open sesame
+[ Entry                                                   Score: 5  Moves: 4 ]
+At the sound of your voice, the door gives a sudden quiver and springs open!
+
+> north
+[ Hallway                                                 Score: 5  Moves: 5 ]
+The hallway is dimly lit, but you can make out a stairwell to the east and an
+open doorway to the south.
+   There seems to be a shimmering curtain of some kind to the north.
+
+> examine curtain
+[ Hallway                                                 Score: 5  Moves: 6 ]
+The curtain has an almost hypnotic affect on you.  You seem drawn toward it, even against your will. You reach out to touch it but pull back at the last second, sensing some danger.
+
+> touch it
+[ Rat's Alley                                             Score: 5  Moves: 7 ]
+As you TOUCH the curtain, there is a sudden flash and you find yourself in a vast, fog-filled area, swept by cold winds and eerie noises.  Something unseen keeps singing over and over "twit twit twit, jug jug jug."
+
+Suddenly, you are confronted by a terrifying apparition: a headless ghost! You turn to flee, but the curtain has disappeared!  The ghostly figure turns slowly toward you and a disembodied voice intones,
+
+                  "I think we are in rat's alley
+                   Where the dead men lost their bones."
+
+You are in Rat's Alley. The bones of luckless adventurers litter the floor,
+mingled with sawdust, oyster shells, and castoff quotations.
+   There is a rechargeable flashlight here. ( in the ghost's hand )
+   There is a ghost writer here.
+
+> examine ghost
+[ Rat's Alley                                             Score: 5  Moves: 8 ]
+The ghost is a terrible sight to behold.  His head (grown slightly bald) rests on a platter which he carries in his left hand.  He is wearing white flannel trousers, rolled at the bottom and plastered with seaweed.
+
+Two pale women emerge from the fog.  You call to them, but they are engaged in deep conversation and fail to notice you.  You hear one of them say "Michelangelo" before they fade into the distance.
+
+> examine light
+[ Rat's Alley                                             Score: 5  Moves: 9 ]
+The flashlight is one of the rechargeable kind that never seems to work when you need it.  The ghost clearly resents your interest in it, and tries to conceal it behind his back.
+
+A pair of ragged claws scuttles out from the fog, bites you on the ankles, and disappears.
+
+> take light
+[ Rat's Alley                                            Score: 5  Moves: 10 ]
+The ghost snatches the flashlight away from you and smiles hollowly. "If you want to walk in light," he intones, "answer me this: What did the Thunder say?"
+
+> da
+[ Hallway                                               Score: 15  Moves: 11 ]
+The ghost smiles grimly at your answer. He swells to twice your height and turns a vivid red, but after a second he merely waves his hand angrily in your direction and, with a 'POOF', you find yourself back in the hallway. A second later the flashlight comes sailing through the curtain and hits you on the head.
+
+The hallway is dimly lit, but you can make out a stairwell to the east and an
+open doorway to the south.
+   There is a rechargeable flashlight here.
+   There seems to be a shimmering curtain of some kind to the north.
+
+> take light
+[ Hallway                                               Score: 15  Moves: 12 ]
+You pick up the black light.
+
+> south
+[ Entry                                                 Score: 15  Moves: 13 ]
+This is an entryway of some kind with exits in all directions.
+   There is an open doorway to the north.
+
+> south
+[ Living Room                                           Score: 15  Moves: 14 ]
+You are in a large, nicely-furnished living room. As in the bedroom, there are
+numerous shelves here, stacked with books and other interesting items.  You
+can exit to the north and east.
+  A radio is playing one of your favorite oldies.
+   On the western wall, above the large fireplace, is an antique calendar.
+   There is a crystal decanter here.
+
+> east
+[ Bedroom                                               Score: 15  Moves: 15 ]
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the south wall seems permanently sealed. There is an open door to the west and a curtain to the north which conceals a dark opening.
+
+> north
+[ Closet                                                Score: 15  Moves: 16 ]
+It is dark. You can't see anything.
+
+> turn on light
+[ Closet                                                Score: 15  Moves: 17 ]
+You turn the LIGHT on.
+
+> take slip
+[ Closet                                                Score: 15  Moves: 18 ]
+You pick up the paper slip.
+
+> read it
+[ Closet                                                Score: 15  Moves: 19 ]
+
+                        A DUDLEY DILEMMA
+                  Copr (c) 1988 by Lane Barrow
+
+Any similarity between characters in this game and actual persons is completely and willfully intentional.
+
+                             Enjoy!
+
+> open dresser
+[ Closet                                                Score: 15  Moves: 20 ]
+You have opened the dresser.
+Inside, you see the following:
+   There is a tattered umbrella here.
+
+> look
+[ Closet                                                Score: 15  Moves: 21 ]
+You are standing in a small, walk-in closet.  There are clothes hanging
+everywhere. You can exit to the south.
+   There is a wooden dresser here, piled with odds and ends.
+      There is a tattered umbrella here. (in the dresser)
+
+> take umbrella
+[ Closet                                                Score: 15  Moves: 22 ]
+You pick up the tattered umbrella.
+
+> south
+[ Bedroom                                               Score: 15  Moves: 23 ]
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the south wall seems permanently sealed. There is an open door to the west and a curtain to the north which conceals a dark opening.
+
+> west
+[ Living Room                                           Score: 15  Moves: 24 ]
+You are in a large, nicely-furnished living room. As in the bedroom, there are
+numerous shelves here, stacked with books and other interesting items.  You
+can exit to the north and east.
+  A radio is playing one of your favorite oldies.
+   On the western wall, above the large fireplace, is an antique calendar.
+   There is a crystal decanter here.
+
+> take decanter
+[ Living Room                                           Score: 15  Moves: 25 ]
+You pick up the crystal decanter.
+
+> open it
+[ Living Room                                           Score: 15  Moves: 26 ]
+You have opened the decanter.
+Inside, you see the following:
+   sherry wine
+
+> examine it
+[ Living Room                                           Score: 15  Moves: 27 ]
+The decanter is exquisitely crafted from cut crystal.
+      There is some fine sherry here. (in the decanter)
+
+> examine radio
+[ Living Room                                           Score: 15  Moves: 28 ]
+The radio is playing the old Drifters hit, "Up On The Roof."
+
+> examine calendar
+[ Living Room                                           Score: 15  Moves: 29 ]
+You begin to EXAMINE the CALENDAR, but you are suddenly distracted by a loud flapping noise coming from the fireplace. A cloud of soot billows into the room, followed by the scruffiest looking pigeon you've ever seen.
+
+> examine pigeon
+[ Living Room                                           Score: 15  Moves: 30 ]
+This poor bird looks somewhat befuddled by its trip down the chimney. It is covered with soot and seems pathetically glad to see you. It gazes at you with soft eyes and coos hungrily.  Occasionally it delivers a mighty FLAP, scattering soot everywhere.
+
+> examine fireplace
+[ Living Room                                           Score: 15  Moves: 31 ]
+The fireplace is filled with cinders and soot.  It seems large enough for a tall man to stand upright in.
+
+> west
+[ Fireplace                                             Score: 15  Moves: 32 ]
+The fireplace is a tight squeeze, but there may be room to go up. The living
+room is to the east.
+   There is a rather scruffy-looking pigeon here.
+
+> up
+[ Chimney                                               Score: 15  Moves: 33 ]
+The pigeon wants no part of that chimney again!  It coos sadly after you as you climb upwards.
+
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The fireplace is below you, and there is a dim light coming from the northeast.
+
+> northeast
+[ Chimney                                               Score: 15  Moves: 34 ]
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The chimney bends downward to the southwest, and there is a dim light coming from the northwest.
+
+> northwest
+[ Chimney                                               Score: 15  Moves: 35 ]
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The chimney bends downward to the southeast, and there is a dim light coming from above.
+
+> up
+[ Roof                                                  Score: 15  Moves: 36 ]
+You are on the roof of Apley Court, where the tutorial staff of Dudley House
+is sunbathing in the nude. You are, of course, covered with soot and
+unrecognizable, so the tutors all ignore you completely.
+   There is a small brown bottle here.
+   There are nude tutors here.
+
+> take bottle
+[ Roof                                                  Score: 15  Moves: 37 ]
+You pick up the brown bottle.
+
+> open it
+[ Roof                                                  Score: 15  Moves: 38 ]
+You have opened the bottle.
+Inside, you see the following:
+   suntan lotion
+
+> examine it
+[ Roof                                                  Score: 15  Moves: 39 ]
+This is a bottle of Bain de Soleil, sunblock #99 (supernova protection).
+      There is some suntan lotion here. (in the bottle)
+
+> examine tutors
+[ Roof                                                  Score: 15  Moves: 40 ]
+The tutors do their best to ignore your pointed stares, though you hear murmurs such as 'How rude' and 'Take a bath'.
+
+> down
+[ Chimney                                               Score: 15  Moves: 41 ]
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The chimney bends downward to the southeast, and there is a dim light coming from above.
+
+> southeast
+[ Chimney                                               Score: 15  Moves: 42 ]
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The chimney bends downward to the southwest, and there is a dim light coming from the northwest.
+
+> southwest
+[ Chimney                                               Score: 15  Moves: 43 ]
+You can hardly breathe in here.  Your claustrophobia seems to be getting the better of you. The fireplace is below you, and there is a dim light coming from the northeast.
+
+> down
+[ Fireplace                                             Score: 15  Moves: 44 ]
+The faithful pigeon is still here, waiting for you.  It coos happily to see you again.
+
+The fireplace is a tight squeeze, but there may be room to go up. The living
+room is to the east.
+   There is a rather scruffy-looking pigeon here.
+
+> east
+[ Living Room                                           Score: 15  Moves: 45 ]
+You are in a large, nicely-furnished living room. As in the bedroom, there are
+numerous shelves here, stacked with books and other interesting items.  You
+can exit to the north and east.
+  A radio is playing one of your favorite oldies.
+   On the western wall, above the large fireplace, is an antique calendar.
+
+   There is a rather scruffy-looking pigeon here.
+
+> north
+[ Entry                                                 Score: 15  Moves: 46 ]
+This is an entryway of some kind with exits in all directions.
+   There is an open doorway to the north.
+   There is a rather scruffy-looking pigeon here.
+
+> east
+[ Closet                                                Score: 15  Moves: 47 ]
+This is a small coat closet which has been converted to a kitchenette.  There
+are all manner of appliances here, most of which could use a good cleaning.
+You can exit to the west.
+   There is a sharp knife here.
+   There is a small Japanese refrigerator here.
+   There is a rather scruffy-looking pigeon here.
+
+> take knife
+[ Closet                                                Score: 15  Moves: 48 ]
+You pick up the sharp knife.
+
+> open fridge
+[ Closet                                                Score: 15  Moves: 49 ]
+You have opened the fridge.
+Inside, you see the following:
+   There is a congealed mass of hot and sour soup here.
+
+> take soup
+[ Closet                                                Score: 15  Moves: 50 ]
+You pick up the congealed soup.
+
+> examine it
+[ Closet                                                Score: 15  Moves: 51 ]
+This stuff looks truly revolting. I wouldn't eat it if you paid me!
+
+> smell it
+[ Closet                                                Score: 15  Moves: 52 ]
+Phew!!  The odor is enough to gag a camel!
+
+> west
+[ Entry                                                 Score: 15  Moves: 53 ]
+This is an entryway of some kind with exits in all directions.
+   There is an open doorway to the north.
+   There is a rather scruffy-looking pigeon here.
+
+> west
+[ Bathroom                                              Score: 15  Moves: 54 ]
+You are in a large, marble bathroom with antique fixtures.  You can tell that
+this place has seen better days.
+There is a door to the east.
+   There is a bathtub here, against the west wall.
+   There is a hairball here.  It seems to have a life of its own.
+   There is a rather scruffy-looking pigeon here.
+
+> examine tub
+[ Bathroom                                              Score: 15  Moves: 55 ]
+It is difficult to examine the tub from here. Perhaps you should climb into it.
+
+> enter tub
+[ Bathtub                                               Score: 15  Moves: 56 ]
+You are in an old-fashioned claw-footed bathtub.  The ground-in grime and
+ancient rust stains tell a sordid story.  You imagine all sorts of horrid
+things that might have gone on here.
+   There is a faucet here.
+   There is a rather scruffy-looking pigeon here.
+
+> examine faucet
+[ Bathtub                                               Score: 15  Moves: 57 ]
+This is the knob which controls the water flow, dummy!
+
+> open umbrella
+[ Bathtub                                               Score: 15  Moves: 58 ]
+You open the umbrella.
+
+> turn faucet
+[ Bathtub                                               Score: 20  Moves: 59 ]
+You turn the faucet on, but nothing happens at first. Then with a loud THUMP, something strikes the umbrella and lands at your feet, followed by a cascade of filthy scalding water which runs harmlessly off the umbrella and down the drain. You fumble to turn off the faucet, and after a few seconds the water trickles to a halt. You give the faucet a powerful twist to make sure it stays off.
+
+> look
+[ Bathtub                                               Score: 20  Moves: 60 ]
+You are in an old-fashioned claw-footed bathtub.  The ground-in grime and
+ancient rust stains tell a sordid story.  You imagine all sorts of horrid
+things that might have gone on here.
+   There is a faucet here.
+   There is a brass key here.
+   There is a rather scruffy-looking pigeon here.
+
+> take brass key
+[ Bathtub                                               Score: 20  Moves: 61 ]
+You pick up the brass key.
+
+> examine it
+[ Bathtub                                               Score: 20  Moves: 62 ]
+This is a skeleton key made of sturdy brass. It looks pretty much like any other skeleton key.
+
+> exit
+[ Bathroom                                              Score: 20  Moves: 63 ]
+You are in a large, marble bathroom with antique fixtures.  You can tell that
+this place has seen better days.
+There is a door to the east.
+   There is a bathtub here, against the west wall.
+   There is a hairball here.  It seems to have a life of its own.
+   There is a rather scruffy-looking pigeon here.
+
+> east
+[ Entry                                                 Score: 20  Moves: 64 ]
+This is an entryway of some kind with exits in all directions.
+   There is an open doorway to the north.
+   There is a rather scruffy-looking pigeon here.
+
+> north
+[ Hallway                                               Score: 20  Moves: 65 ]
+The hallway is dimly lit, but you can make out a stairwell to the east and an
+open doorway to the south.
+   There seems to be a shimmering curtain of some kind to the north.
+   There is a rather scruffy-looking pigeon here.
+
+> east
+[ Stairwell                                             Score: 20  Moves: 66 ]
+This is a large stairwell with steps leading down.
+There is a hallway to the west.
+   There is a rather scruffy-looking pigeon here.
+
+> down
+[ Stairwell                                             Score: 20  Moves: 67 ]
+** The flashlight seems to be getting dimmer! **
+
+This is a large stairwell with steps leading up and down.
+There is a hallway to the west.
+   There is a rather scruffy-looking pigeon here.
+
+> west
+[ Hallway                                               Score: 20  Moves: 68 ]
+The hallway is dimly lit, but you can make out a stairwell to the east.
+There is an open doorway to the north.
+   There is a rather scruffy-looking pigeon here.
+
+> north
+[ Cozy Room                                             Score: 20  Moves: 69 ]
+This is a pleasant room, carpeted with oriental rugs and comfortably
+furnished.  Sun streams in the curtained windows, and although there is
+music coming from the stereo, no one seems to be at home.  There are
+doorways to the east, west and south.
+   There is a rather scruffy-looking pigeon here.
+
+> east
+[ Bathroom                                              Score: 20  Moves: 70 ]
+You are in a large, marble bathroom with antique fixtures.  You can tell that
+this place has seen better days. The sink leaks constantly.
+The door is to the west.
+   There is a glass here.
+   There is a rather scruffy-looking pigeon here.
+
+> take glass
+[ Bathroom                                              Score: 20  Moves: 71 ]
+You pick up the empty glass.
+
+> fill glass with water
+[ Bathroom                                              Score: 20  Moves: 72 ]
+You hold the glass under the drip until it is full.
+
+> west
+[ Cozy Room                                             Score: 20  Moves: 73 ]
+This is a pleasant room, carpeted with oriental rugs and comfortably
+furnished.  Sun streams in the curtained windows, and although there is
+music coming from the stereo, no one seems to be at home.  There are
+doorways to the east, west and south.
+   There is a rather scruffy-looking pigeon here.
+
+> west
+[ Bedroom                                               Score: 20  Moves: 74 ]
+This is the bedroom. There are many bookshelves crammed with assorted junk.
+A window on the north wall seems permanently sealed, but there is an open
+door to the east.
+   There is a dead flower here. ( on the plant )
+   There is a rather scruffy-looking pigeon here.
+   There is a dying plant here.
+
+> water plant
+[ Bedroom                                               Score: 25  Moves: 75 ]
+You pour the water on the begonia.  Suddenly, the plant begins to shudder and shake, while a distinct green tinge sweeps over it.  Within minutes a grateful green plant stands before you!
+
+> look
+[ Bedroom                                               Score: 25  Moves: 76 ]
+This is the bedroom. There are many bookshelves crammed with assorted junk.
+A window on the north wall seems permanently sealed, but there is an open
+door to the east.
+   There is a happy, thriving plant here.
+   There is a fragrant flower here.
+   There is a rather scruffy-looking pigeon here.
+
+> take fragrant flower
+[ Bedroom                                               Score: 25  Moves: 77 ]
+You pick up the fragrant flower.
+
+> east
+[ Cozy Room                                             Score: 25  Moves: 78 ]
+This is a pleasant room, carpeted with oriental rugs and comfortably
+furnished.  Sun streams in the curtained windows, and although there is
+music coming from the stereo, no one seems to be at home.  There are
+doorways to the east, west and south.
+   There is a rather scruffy-looking pigeon here.
+
+> east
+[ Bathroom                                              Score: 25  Moves: 79 ]
+You are in a large, marble bathroom with antique fixtures.  You can tell that
+this place has seen better days. The sink leaks constantly.
+The door is to the west.
+   There is a rather scruffy-looking pigeon here.
+
+> fill glass with water
+[ Bathroom                                              Score: 25  Moves: 80 ]
+You hold the glass under the drip until it is full.
+
+> west
+[ Cozy Room                                             Score: 25  Moves: 81 ]
+This is a pleasant room, carpeted with oriental rugs and comfortably
+furnished.  Sun streams in the curtained windows, and although there is
+music coming from the stereo, no one seems to be at home.  There are
+doorways to the east, west and south.
+   There is a rather scruffy-looking pigeon here.
+
+> south
+[ Hallway                                               Score: 25  Moves: 82 ]
+The hallway is dimly lit, but you can make out a stairwell to the east.
+There is an open doorway to the north.
+   There is a rather scruffy-looking pigeon here.
+
+> east
+[ Stairwell                                             Score: 25  Moves: 83 ]
+This is a large stairwell with steps leading up and down.
+There is a hallway to the west.
+   There is a rather scruffy-looking pigeon here.
+
+> down
+[ Lobby                                                 Score: 25  Moves: 84 ]
+This is the lobby of Apley Court.  There is a large stairway leading up,
+a smaller one leading down, and a locked door to the south.
+   There is a rather scruffy-looking pigeon here.
+
+> down
+[ Basement                                              Score: 25  Moves: 85 ]
+This is a dank, creepy basement.  There is a stairway leading up and a
+foreboding opening to the south.
+   There is an enormous silverfish here, looking rather irritated.
+   There is a rather scruffy-looking pigeon here.
+
+> examine silverfish
+[ Basement                                              Score: 25  Moves: 86 ]
+The pigeon suddenly spots the giant silverfish.  With a terrified squawk, it leaps into your arms and hides there, shivering uncontrollably.
+
+> feed soup to silverfish
+[ Basement                                              Score: 30  Moves: 87 ]
+The silverfish sniffs cautiously at the revolting mess, but seems to find it acceptable.  Quickly the huge bug slurps down the soup, then turns its attention back to the main course (you).
+
+Suddenly, its entire body goes rigid and begins to smoke.  Within seconds the silverfish bursts into flame and is consumed completely!  You shake your head, remembering your own experience with Chinese peppers.
+
+> south
+[ Basement                                              Score: 30  Moves: 88 ]
+The pigeon, emboldened by your success, flutters down from your arms and struts around the room, flapping its wings and cooing loudly.
+
+> south
+[ Steam Tunnel                                          Score: 30  Moves: 89 ]
+You are in a maze of steam tunnels.
+   There is a rather scruffy-looking pigeon here.
+
+> southwest
+[ Steam Tunnel                                          Score: 30  Moves: 90 ]
+You are in a maze of steam tunnels.
+   There is a rather scruffy-looking pigeon here.
+
+> down
+[ Steam Tunnel                                          Score: 30  Moves: 91 ]
+You are in a maze of steam tunnels.
+   There is a rather scruffy-looking pigeon here.
+
+> southwest
+[ Steam Tunnel                                          Score: 30  Moves: 92 ]
+You are in a maze of steam tunnels.
+   There is a rather scruffy-looking pigeon here.
+
+> west
+[ Dead End                                              Score: 30  Moves: 93 ]
+You are at a dead end in a maze of steam tunnels.  This is obviously the den
+of some huge animal.  The stench is awful, and it is much too quiet here.
+   There is a matted nest in one corner.
+   There is a battered skeleton here. ( in the nest )
+   There is a rather scruffy-looking pigeon here.
+
+> examine nest
+[ Dead End                                              Score: 30  Moves: 94 ]
+This must have been the silverfish's nest!  It is matted together with hair, string, old socks, paper, and whatever else the loathsome bug could scrounge together.  There are also large rat tracks everywhere.  This is not a safe place!
+
+> examine skeleton
+[ Dead End                                              Score: 30  Moves: 95 ]
+The skeleton is all that remains of some poor adventurer who wandered into the tunnels before you.  The bones are gnawed clean,  and many of them are damaged beyond recognition. There is something locked in the skeleton's hand.
+
+You hear a low, sliding sound off in the darkness!
+
+> open hand with key
+[ Dead End                                              Score: 30  Moves: 96 ]
+You have opened the hand with the key.
+Inside, you see the following:
+   There is a map here.
+
+> look
+[ Dead End                                              Score: 30  Moves: 97 ]
+** The flashlight is definitely much dimmer now. **
+
+You are at a dead end in a maze of steam tunnels.  This is obviously the den
+of some huge animal.  The stench is awful, and it is much too quiet here.
+   There is a matted nest in one corner.
+   There is a battered skeleton here. ( in the nest )
+      There is a map here. (in the skeleton)
+   There is a rather scruffy-looking pigeon here.
+
+> take map
+[ Dead End                                              Score: 35  Moves: 98 ]
+As you pry the MAP from the dead fingers, the skeleton crumbles to dust!
+
+> examine map
+
+[ Dead End                                              Score: 35  Moves: 99 ]
+                    +----------+
+    N               | MAZE MAP |                      EXIT  
+                   +----------+                            ≡
+  W-·-E                                                      \
+                                                         ≡---≡   #  HERE
+    S                                                    /        |
+                                                        ≡---≡     ≡
+                                                            |    /|
+                                                    ≡-------≡---≡ |
+                                                   /|            \|
+                                                  / ≡             ≡
+                                                 ≡
+                                   ≡              \        ≡---≡
+                                  /|      ≡        ≡      /|   |\
+                                 / |     /|        |\    / |   ≡ ≡
+                         HERE  #  ≡----≡ ≡        ≡-≡--≡  ≡    \|
+                                         / \                     ≡
+                                 ≡--≡   /   ≡                    |
+                                     \ /    |                    |
+                               ≡------≡-----≡--------------------≡
+                                             ENTER
+
+> east
+[ Steam Tunnel                                         Score: 35  Moves: 100 ]
+You are in a maze of steam tunnels.
+   There is a rather scruffy-looking pigeon here.
+
+> down
+[ Steam Tunnel                                         Score: 35  Moves: 101 ]
+You are in a maze of steam tunnels.
+   There is a rather scruffy-looking pigeon here.
+
+> southwest
+[ Steam Tunnel                                         Score: 35  Moves: 102 ]
+You are in a maze of steam tunnels.
+   There is a rather scruffy-looking pigeon here.
+
+> northwest
+[ Basement                                             Score: 35  Moves: 103 ]
+This is a dark, eerie basement. There is a closed door to the north and a forbidding opening to the south.
+
+   There is a rather scruffy-looking pigeon here.
+
+> examine door
+[ Basement                                             Score: 35  Moves: 104 ]
+This is an elevator door.  There is a button beside it.
+
+> push button
+[ Elevator                                             Score: 35  Moves: 105 ]
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+   There is a rather scruffy-looking pigeon here.
+
+> turn off light
+[ Elevator                                             Score: 35  Moves: 106 ]
+You turn the LIGHT off.
+
+> push 2
+[ Lobby                                                Score: 35  Moves: 107 ]
+The light next to button 2 lights up, and you step through the doors.
+
+You are in the lobby of Lehman Hall. There are exits to the north, south, and
+west, and there is an elevator button against the east wall.
+   There is a rather scruffy-looking pigeon here.
+
+> south
+[ Harvard Yard                                         Score: 35  Moves: 108 ]
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to several pigeons.
+
+   There is a rather scruffy-looking pigeon here.
+   There is a strange woman dressed in black, standing near you.
+
+> examine woman
+[ Harvard Yard                                         Score: 35  Moves: 109 ]
+You are distracted by loud, contented cooing. The pigeon is overjoyed to be outside again. Suddenly it sees the statue of John Harvard! It gives a joyful squawk and darts between your legs, flapping its wings mightily.  With a farewell glance in your direction, it soars into the air and glides off to join its feathered friends.  A lone feather drifts down to the ground, the only memento of your erstwhile companion.
+
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to several pigeons.
+
+   There is a pigeon feather here.
+   There is a strange woman dressed in black, standing near you.
+
+> talk to woman
+[ Harvard Yard                                         Score: 35  Moves: 110 ]
+The woman interprets your attempts at friendly conversation as the rudest form of personal familiarity.  She flaps her newspaper furiously and snarls "Eat worms and die, dirtball!"
+
+> ignore woman
+[ Harvard Yard                                         Score: 40  Moves: 111 ]
+As you carefully ignore the woman's existence, she begins to calm down. After a few minutes she walks away, flapping at students who pass too close to her.
+
+> south
+[ Harvard Yard                                         Score: 40  Moves: 112 ]
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+> examine statue
+[ Harvard Yard                                         Score: 40  Moves: 113 ]
+The statue is covered with pigeon droppings.  Quod pretium veritas?
+
+> west
+[ Bureaucracy                                          Score: 40  Moves: 114 ]
+You are in a bureaucratic maze.
+   There is an iron key here.
+
+> take iron key
+[ Bureaucracy                                          Score: 40  Moves: 115 ]
+You pick up the iron key.
+
+> examine it
+[ Bureaucracy                                          Score: 40  Moves: 116 ]
+This is a plain iron key.  You have no idea what it might unlock.
+
+> north
+[ Bureaucracy                                          Score: 40  Moves: 117 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                          Score: 40  Moves: 118 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                          Score: 40  Moves: 119 ]
+You are in a bureaucratic maze.  There is an administrator here, being busy.
+
+> examine administrator
+[ Bureaucracy                                          Score: 40  Moves: 120 ]
+This administrator looks pretty much like any other administrator.  He is playing with a large roll of red tape.
+
+> talk to administrator
+[ Bureaucracy                                          Score: 40  Moves: 121 ]
+The administrator is too busy applying red tape to his paperwork to pay any attention to you.
+
+> cut red tape
+[ Harvard Yard                                         Score: 40  Moves: 122 ]
+You hoist the knife, but as you try to cut through the mountain of red tape, the administrator looks at you in horror.  He then grabs you firmly by the arm and pitches you out of the building!
+
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+> north
+[ Harvard Yard                                         Score: 40  Moves: 123 ]
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to several pigeons.
+
+   There is a pigeon feather here.
+
+> examine gate
+[ Harvard Yard                                         Score: 40  Moves: 124 ]
+The gate is locked, but you can see a small garden beyond the bars.
+
+> open gate with iron key
+[ Harvard Yard                                         Score: 40  Moves: 125 ]
+You OPEN the gate with the iron key.
+
+> northwest
+[ Dudley Garden                                        Score: 40  Moves: 126 ]
+This is a small, enclosed garden.  There are two curved stone benches here and a broken sundial.  The exit is southeast.
+
+> examine sundial
+[ Dudley Garden                                        Score: 40  Moves: 127 ]
+The sundial is old and weathered and, as usual, is numbered from 1 to 12. The gnomon is broken but looks as if you could turn it to any number.
+
+> turn gnomon to 8
+[ Dudley Garden                                        Score: 45  Moves: 128 ]
+You turn the GNOMON to 8.  There is a sharp CLICK, and something slides out of the dial, landing at your feet!
+
+> look
+[ Dudley Garden                                        Score: 45  Moves: 129 ]
+This is a small, enclosed garden.  There are two curved stone benches here
+and a broken sundial.  The exit is southeast.
+   There is an ID Card here.
+
+> drop slip
+[ Dudley Garden                                        Score: 45  Moves: 130 ]
+You drop the slip.
+
+> drop iron key
+[ Dudley Garden                                        Score: 45  Moves: 131 ]
+You drop the key.
+
+> drop decanter
+[ Dudley Garden                                        Score: 45  Moves: 132 ]
+You drop the decanter.
+
+> take id card
+[ Dudley Garden                                        Score: 45  Moves: 133 ]
+You pick up the id card.
+
+> southeast
+[ Harvard Yard                                         Score: 45  Moves: 134 ]
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to several pigeons.
+
+   There is a pigeon feather here.
+
+> take feather
+[ Harvard Yard                                         Score: 45  Moves: 135 ]
+You pick up the pigeon feather.
+
+> south
+[ Harvard Yard                                         Score: 45  Moves: 136 ]
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+> south
+[ Harvard Yard                                         Score: 45  Moves: 137 ]
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+> south
+[ Science Center                                       Score: 45  Moves: 138 ]
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+
+> east
+[ Lecture Hall B                                       Score: 45  Moves: 139 ]
+This is a crowded lecture hall.  Sshhh!  A class is in progress.  There is a
+tweedy professor at the lectern, explaining Hellenic warrior culture to a rapt
+audience of large young men with no necks.
+   There is a total zero here.
+
+> take zero
+[ Lecture Hall B                                       Score: 45  Moves: 140 ]
+You pick up the total zero.
+
+> examine it
+[ Lecture Hall B                                       Score: 45  Moves: 141 ]
+This is a nothing, a naught, a null, a void, an absence.  It is difficult to look directly at it.
+
+> west
+[ Science Center                                       Score: 45  Moves: 142 ]
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+
+> down
+[ Computer Room                                        Score: 45  Moves: 143 ]
+This room is filled with computer terminals, and with bleary-eyed students
+discovering the joys of unspecified object modules.
+   There is a MacAPPLE computer here.
+
+> examine computer
+[ Computer Room                                        Score: 45  Moves: 144 ]
+The MacAPPLE is permanently on.  There is a port on the side where you can plug in a MacMouse.
+
+> up
+[ Science Center                                       Score: 45  Moves: 145 ]
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+
+> north
+[ Harvard Yard                                         Score: 45  Moves: 146 ]
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+> north
+[ Harvard Yard                                         Score: 45  Moves: 147 ]
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+> north
+[ Harvard Yard                                         Score: 45  Moves: 148 ]
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to several pigeons.
+
+> north
+[ Lobby                                                Score: 45  Moves: 149 ]
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+> west
+[ Senior Common Room                                   Score: 45  Moves: 150 ]
+This is a cozy, comfortable room, with overstuffed furniture and a large fireplace on the west wall. Hanging on the other walls are several portraits of old and venerable pillars of the community. There are exits to the north and east.
+
+> north
+[ Private Dining Room                                  Score: 45  Moves: 151 ]
+This is a small, private dining room. There are several tables of students here, talking and eating. You can leave through doors to the south and east.
+
+> east
+[ Dining Hall                                          Score: 45  Moves: 152 ]
+You are in a large, busy dining hall. The tables are full of people eating
+and talking.  No one seems to notice you, so you explore the room carefully.
+There are exits to the east, west, and south.
+   There is a large wooden statue in one corner of the hall.
+
+> east
+[ Dining Hall                                          Score: 45  Moves: 153 ]
+A security guard suddenly enters the room.  He eyes you suspiciously and asks to see your Dudley House ID card.
+
+> show card to guard
+[ Dining Hall                                          Score: 50  Moves: 154 ]
+Mike looks at the card and then stares at you intently.  It's obvious that he suspects something, but he finally hands the card back to you and leaves the room muttering.
+
+> east
+[ Grill                                                Score: 50  Moves: 155 ]
+You are in a small grill area, crammed with people buying food.  It is
+difficult even to move in such tight quarters.
+The door is to the west (if you can get to it).
+   There is an ancient alumnus here, hogging the line.
+
+> examine alumnus
+[ Grill                                                Score: 50  Moves: 156 ]
+The alumnus is extremely irritable, and seems intent on sharing his mood with all those around him.  He is arguing with Helen, the manager, about the plastic utensils, while the line has backed up nearly to the door.  You can almost hear what they are saying.
+
+> listen
+[ Grill                                                Score: 50  Moves: 157 ]
+ALUMNUS: "How can I cut my steak with these useless plastic knives?!  Why
+          don't you get some decent silverware around this place?"
+
+HELEN: "Sorry dear, but that's all we have."
+
+ALUMNUS: "Well it's not good enough!"
+
+HELEN: "So get yourself a Boy Scout kit.  Now, let's be a nice man and move
+        along.  There are people in line behind you."
+
+ALUMNUS:  "I'm not budging until I get some decent silverware, and neither is
+           anyone else!!"
+
+> give knife to alumnus
+[ Grill                                                Score: 55  Moves: 158 ]
+You reach over and hand the sharp knife to the alumnus.  He looks at you with surprise, and then smiles warmly.  He uses the knife to slice his steak into two portions, and gives you the larger half.  You refuse at first, but he insists! He then pays for his meal and wanders off into the dining hall.
+
+Helen gives you the thumbs up, as the line resumes its sluggish pace.
+
+> inventory
+[ Grill                                                Score: 55  Moves: 159 ]
+You're carrying:
+   black flashlight
+   brown bottle
+      There is some suntan lotion here. (in the bottle)
+   full glass
+   fragrant flower
+   tattered umbrella
+   brass key
+   id card
+   pigeon feather
+   rare steak
+   total zero
+   maze map
+
+> examine steak
+[ Grill                                                Score: 55  Moves: 160 ]
+This is a large (16 oz), undercooked lump of sirloin steak. You can't imagine why the alumnus would give it to you.
+
+> west
+[ Dining Hall                                          Score: 55  Moves: 161 ]
+You are in a large, busy dining hall. The tables are full of people eating
+and talking.  No one seems to notice you, so you explore the room carefully.
+There are exits to the east, west, and south.
+   There is a large wooden statue in one corner of the hall.
+
+> examine statue
+[ Dining Hall                                          Score: 55  Moves: 162 ]
+The statue depicts a tall man (grown more than slightly bald) in an embarrassingly noble pose.  It would look more appropriate on the windswept prow of a ship.  There is something written on the base.
+
+> read base
+[ Dining Hall                                          Score: 55  Moves: 163 ]
+
+                  DELMAR LEIGHTON
+              Master of Dudley House
+                     1958-1963
+
+      "My aim is to touch and be touched by all."
+
+> touch statue
+[ Dining Hall                                          Score: 55  Moves: 164 ]
+You are rewarded with a soft 'CREEAAK' from behind the statue!
+
+Glancing around to make sure no one is watching, you squeeze yourself into the corner between the statue and the wall and discover that a panel in the pedestal has opened, revealing a dark stairway leading down!
+
+> south
+[ Lobby                                                Score: 55  Moves: 165 ]
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+> push button
+[ Elevator                                             Score: 55  Moves: 166 ]
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+> push 3
+[ Mezzanine                                            Score: 55  Moves: 167 ]
+The light next to button 3 lights up, and you step through the doors.
+
+You are on the mezzanine.  From here you can look down on the dining hall
+to the north, where you see a security guard making his rounds.
+There is an elevator button on the east wall and an open door to the west.
+   On the south wall is a display of modern artwork.
+
+> examine art
+[ Mezzanine                                            Score: 55  Moves: 168 ]
+One picture in particular catches your eye.  It shows an overlapping mosaic of brightly colored rectangles floating over a pit of leaping flames.  It is titled "Lulu's Back in Town", and you pause a moment in quiet contemplation of the deeper mysteries of life.
+
+> west
+[ Junior Common Room                                   Score: 55  Moves: 169 ]
+Paul Hanson enters the room and nods to you.
+
+You are in a spacious, sunny area filled with plants and clustered with chairs
+and tables.  Here and there, people are reading or napping in the sun.  There
+is an exit to the east.
+   Against the north wall is a fine old grand piano.
+
+> examine piano
+[ Junior Common Room                                   Score: 55  Moves: 170 ]
+This is a Charles Berry piano!  You remember the long hours you spent as a child, practicing on just such an instrument in the hopes that maybe someday your name would be in lights.  You stretch your fingers in anticipation.
+
+> play it
+[ Junior Common Room                                   Score: 55  Moves: 171 ]
+You quickly dash off a spirited rendition of Beethoven's fifth, and blush at the enthusiastic round of applause from the listeners.
+
+> east
+[ Mezzanine                                            Score: 55  Moves: 172 ]
+You are on the mezzanine.  From here you can look down on the dining hall
+to the north, where you see a security guard making his rounds.
+There is an elevator button on the east wall and an open door to the west.
+   On the south wall is a display of modern artwork.
+
+> push button
+[ Elevator                                             Score: 55  Moves: 173 ]
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+> push 4
+[ Top Floor                                            Score: 55  Moves: 174 ]
+The light next to button 4 lights up, and you step through the doors.
+
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+> west
+[ Lounge                                               Score: 55  Moves: 175 ]
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a washroom door to the northwest.
+
+> north
+[ House Office                                         Score: 55  Moves: 176 ]
+This is a busy office, clearly the hub of house activity -- papers piled
+everywhere, phones ringing, people bustling in and out.  The exit is south.
+   There is a white-haired woman (Mrs J) seated here.
+   There is a dark-haired woman (Mrs Handy) seated here.
+
+> give flower to mrs j
+[ House Office                                         Score: 60  Moves: 177 ]
+As you hold out the flower, Mrs J and Mrs Handy both stop what they are doing and admire it gratefully.  They fetch a vase from the closet, and soon your gift is resting on the window sill, cheering up the room considerably.
+
+Mrs Handy gives you a hug. Mrs J pats your hand and gives you a small steel key, which she says "may be useful."  Almost immediately, the phones start ringing off the hook, and they settle back to work.
+
+> south
+[ Lounge                                               Score: 60  Moves: 178 ]
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a washroom door to the northwest.
+
+> west
+[ Game Room                                            Score: 60  Moves: 179 ]
+You are in the game room.  There are a few people here, watching TV and
+relaxing.  You can exit to the east.
+   There is a librarian here. ( shooting pool )
+
+> east
+[ Lounge                                               Score: 60  Moves: 180 ]
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a washroom door to the northwest.
+
+> southeast
+[ Lounge                                               Score: 60  Moves: 181 ]
+As you begin to enter the door, one of the students yells at you, "Hey!  I'm next!  Wait your turn."
+
+> northwest
+[ Lounge                                               Score: 60  Moves: 182 ]
+You can't go that way.
+
+> open door with steel key
+[ Lounge                                               Score: 60  Moves: 183 ]
+You OPEN the door with the steel key.
+
+> drop steel key
+[ Lounge                                               Score: 60  Moves: 184 ]
+You drop the key.
+
+> drop map
+[ Lounge                                               Score: 60  Moves: 185 ]
+You drop the map.
+
+> northwest
+[ Bathroom                                             Score: 60  Moves: 186 ]
+This is a large bathroom with a single exit to the southeast.
+   There is a conundrum machine here.
+
+> examine machine
+[ Bathroom                                             Score: 60  Moves: 187 ]
+This is one of those machines which dispenses conundrums.  You must have seen them!  There is a coin slot on the side.
+
+> southeast
+[ Lounge                                               Score: 60  Moves: 188 ]
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+> southwest
+[ Master's Office                                      Score: 60  Moves: 189 ]
+You are in the Master's office.  The room is spacious and cheerful, with
+numerous plants and a nice view of the yard.  Out the window you can see
+a woman in black flapping a small piece of newspaper at anyone who comes
+near her. You can exit to the northeast.
+   There is a large, ornate desk here.
+
+> examine desk
+[ Master's Office                                      Score: 60  Moves: 190 ]
+The desk is one massive slab of oak and has numerous papers and files piled on top. You glance briefly through them but find nothing of interest.  There is a drawer in the desk, however.
+
+> open desk with brass key
+[ Master's Office                                      Score: 60  Moves: 191 ]
+You have opened the desk with the key.
+Inside, you see the following:
+   There is a small coin here.
+
+> look
+[ Master's Office                                      Score: 60  Moves: 192 ]
+You are in the Master's office.  The room is spacious and cheerful, with
+numerous plants and a nice view of the yard.  Out the window you can see
+a woman in black flapping a small piece of newspaper at anyone who comes
+near her. You can exit to the northeast.
+   There is a large, ornate desk here.
+      There is a small coin here. (in the desk)
+
+> take coin
+[ Master's Office                                      Score: 60  Moves: 193 ]
+You pick up the small coin.
+
+> drop brass key
+[ Master's Office                                      Score: 60  Moves: 194 ]
+You drop the key.
+
+> northeast
+[ Lounge                                               Score: 60  Moves: 195 ]
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+> northwest
+[ Bathroom                                             Score: 60  Moves: 196 ]
+This is a large bathroom with a single exit to the southeast.
+   There is a conundrum machine here.
+
+> put coin in slot
+[ Bathroom                                             Score: 65  Moves: 197 ]
+You drop the coin in the slot and a small conundrum rolls out.
+
+> read conundrum
+[ Bathroom                                             Score: 65  Moves: 198 ]
+The conundrum says,
+QUESTION:  What goes on 4 legs at dawn, 2 legs at noon, 3 legs at dusk? ANSWER: A man.
+
+> southeast
+[ Lounge                                               Score: 65  Moves: 199 ]
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+> east
+[ Top Floor                                            Score: 65  Moves: 200 ]
+Paul Hanson enters the room and nods to you.
+
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+> east
+[ Library                                              Score: 65  Moves: 201 ]
+Sshhh!!  You are in the library.  There are books and magazines everywhere.
+There are several students here, reading and studying, and one student (who
+looks a bit like you) is playing some sort of a Harvard adventure game on the
+library computer.
+   There is a computer here.
+   There is a small green book here.
+   There is a large red book here.
+
+> look
+[ Library                                              Score: 65  Moves: 202 ]
+Sshhh!!  You are in the library.  There are books and magazines everywhere.
+There are several students here, reading and studying, and one student (who
+looks a bit like you) is playing some sort of a Harvard adventure game on the
+library computer.
+   There is a computer here.
+   There is a small green book here.
+   There is a large red book here.
+
+> examine red book
+[ Library                                              Score: 65  Moves: 203 ]
+The title of the book is "The Hedge Hunter's Guide".  You flip through it and pause to read a few passages.
+
+> read red book
+[ Library                                              Score: 65  Moves: 204 ]
+A curious passage catches your eye:
+
+"...is a fearful place. In order to progress without danger, you must WHISTLE every 5 minutes to frighten away the vampire bats, and STOMP every 7 minutes to keep the wild ram at bay."
+
+> examine green book
+[ Library                                              Score: 65  Moves: 205 ]
+The book is "The History of Boston Harbor" by George Bush.  All the pages are stuck together.
+
+> examine computer
+[ Library                                              Score: 65  Moves: 206 ]
+This is a sleek new Trailing Edge Multiphase Plus computer, with all the bells and whistles that modern science can provide.  It must have cost WAY too much! There is an ON/OFF switch on the side.
+
+> west
+[ Top Floor                                            Score: 65  Moves: 207 ]
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+> push button
+[ Elevator                                             Score: 65  Moves: 208 ]
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+> push 2
+[ Lobby                                                Score: 65  Moves: 209 ]
+The light next to button 2 lights up, and you step through the doors.
+
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+> north
+[ Dining Hall                                          Score: 65  Moves: 210 ]
+You are in a large, busy dining hall. The tables are full of people eating
+and talking.  No one seems to notice you, so you explore the room carefully.
+There are exits to the east, west, and south.
+   There is a large wooden statue in one corner of the hall.
+   There is a secret stairway here.
+
+> down
+[ Chamber                                              Score: 65  Moves: 211 ]
+It is dark. You can't see anything.
+
+> turn on light
+[ Chamber                                              Score: 65  Moves: 212 ]
+You turn the LIGHT on.
+
+> north
+[ Round Room                                           Score: 65  Moves: 213 ]
+This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy. There is an electrical outlet here.
+
+> charge light
+[ Round Room                                           Score: 65  Moves: 214 ]
+You plug the flashlight in and recharge it.
+
+> west
+[ Basement                                             Score: 65  Moves: 215 ]
+You stagger slightly from the fumes and wander about aimlessly for a while until your head clears.
+
+This is a dark, creepy basement.  There is a stairway leading up and a narrow opening to the west.  There is a strange aroma coming from the opening.
+
+> up
+[ Kitchen                                              Score: 65  Moves: 216 ]
+This is a spacious kitchen.  Judging by the disarray, a sizable meal was prepared here recently. There is a stairway leading down and a door to the east.
+
+> east
+[ Dining Room                                          Score: 65  Moves: 217 ]
+There is a pot-luck dinner in progress, with 10 or 15 students eating and chatting.  You see a sign through an open window which informs you that you have wandered into the "CENTER FOR HIGH-ENERGY METAPHYSICS."
+
+> examine students
+[ Dining Room                                          Score: 65  Moves: 218 ]
+The students notice you and invite you to join their pot-luck.  You quickly check your possessions to see if you have anything to contribute to the meal.
+
+> west
+[ Kitchen                                              Score: 65  Moves: 219 ]
+This is a spacious kitchen.  Judging by the disarray, a sizable meal was prepared here recently. There is a stairway leading down and a door to the east.
+
+> down
+[ Basement                                             Score: 65  Moves: 220 ]
+This is a dark, creepy basement.  There is a stairway leading up and a narrow opening to the west.  There is a strange aroma coming from the opening.
+
+> z
+[z -> wait]
+[ Basement                                             Score: 65  Moves: 221 ]
+Time passes...
+
+> west
+[ Round Room                                           Score: 65  Moves: 222 ]
+This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy. There is an electrical outlet here.
+
+> west
+[ Basement                                             Score: 65  Moves: 223 ]
+You stagger slightly from the fumes and wander about aimlessly for a while until your head clears.
+
+This is a dark, creepy basement.  There is a stairway leading up and a narrow opening to the east.  There is a strange aroma coming from the opening.
+
+> up
+[ Corridor                                             Score: 65  Moves: 224 ]
+You are in a long, dark corridor with a stairway at the end.  There are doors all around you. Most of them are locked, but the door to the north is ajar. There is an exit to the east.
+
+> north
+[ Animal House                                         Score: 65  Moves: 225 ]
+Oh, no!!  You have stumbled into a den of iniquity!  You are surrounded by
+loud music and cheap beer.
+   There is an MBTA pass here.
+   There is a hard-core party animal here.
+
+> examine party animal
+[ Animal House                                         Score: 65  Moves: 226 ]
+Basically nocturnal, this creature corners its unsuspecting victims in dim, smoke-filled areas and destroys their senses with ear-splitting noise and inane chatter.
+
+> examine pass
+[ Animal House                                         Score: 65  Moves: 227 ]
+The pass is good for this month only.
+
+> take pass
+[ Animal House                                         Score: 65  Moves: 228 ]
+The party animal spots the pass a second before you, and says, "Far out!  A subway pass!  Hey, do you like trivia??  What was the name of the guy who got stuck on the MTA?  You know, the Man Who Never Returned?"
+
+> charley, speak
+[ Animal House                                         Score: 70  Moves: 229 ]
+The party animal shouts, "RIGHT!  Great song!  The Kingston Trio was my most favorite group for years, but then I got into the Troggs and..." He goes on talking for so long that your eyes begin to cross.
+
+When you re-focus, he has wandered off in search of another victim, but the pass is on the floor at your feet.
+
+> take pass
+[ Animal House                                         Score: 70  Moves: 230 ]
+You pick up the subway pass.
+
+> south
+[ Corridor                                             Score: 70  Moves: 231 ]
+You are in a long, dark corridor with a stairway at the end.  There are doors all around you. Most of them are locked, but the door to the north is ajar. There is an exit to the east.
+
+> east
+[ Peabody Terrace                                      Score: 70  Moves: 232 ]
+You are standing in a grassy lot, surrounded on three sides by a chain-link fence.  Through the fence to the north you can see the Charles River and, beyond that, the red brick buildings of the Harvard Business School. There is an open door to the west.
+
+> climb fence
+[ River Bank                                           Score: 70  Moves: 233 ]
+You scramble over the fence.
+
+You are on the banks of the Charles River which flows by to the north.  The river continues on to the west, while off to the east you can see Harvard Square.  Peabody Terrace lies behind a fence to your south.
+
+> east
+[ Harvard Square                                       Score: 70  Moves: 234 ]
+You are in the middle of Harvard Square, surrounded by crowds of people.
+Harvard Yard lies to your west, and there is a subway entrance leading down.
+   Brother Blue is here, telling his stories.
+
+> down
+[ Subway Platform                                      Score: 70  Moves: 235 ]
+You show your pass to the guard, and descend the stairs.
+
+This is a crowded subway platform.  There are hundreds of people here, milling about waiting for the train, and listening to a street musician. The exit is up.
+
+> z
+[z -> wait]
+[ Red Line                                             Score: 70  Moves: 236 ]
+With an ear-splitting screech, the Red Line arrives, and you step into the first car.
+
+You are on the Red Line, crammed in like a sardine.
+   There is a dirty panhandler here.
+
+> give pass to charley
+[ Subway Platform                                      Score: 75  Moves: 237 ]
+You give the PASS to the panhandler, and his face lights up.  He wrings your hand gratefully and stammers incoherent thanks.
+
+Seconds later the train pulls to a halt, and he disappears through the open door.  You exit a moment later, but he is already gone.  The doors close behind you and the Red Line car squeals out of the station.
+
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+
+> up
+[ Kendall Square                                       Score: 75  Moves: 238 ]
+This is Kendall Square.  The mean streets of Cambridge are all around you. The subway platform is down.
+
+> north
+[ Mean Streets                                         Score: 75  Moves: 239 ]
+You are in the mean streets.  Just keep walking.
+
+> north
+[ Mean Streets                                         Score: 75  Moves: 240 ]
+Uh oh!  A mean-looking skinhead steps out of an alley in front of you.
+
+> kill skinhead with zero
+[ Mean Streets                                         Score: 80  Moves: 241 ]
+You hurl the zero at the skinhead.  As soon as it touches him, he begins to change!  His body shrinks and smokes, and he rapidly dwindles away as he whines, "Aaahhh!!  I'm melting!  I'm melting!"  Soon all that's left is a smudge on the pavement.
+
+> north
+[ Mean Streets                                         Score: 80  Moves: 242 ]
+You are in the mean streets.  Just keep walking.
+
+> north
+[ M.I.T.                                               Score: 80  Moves: 243 ]
+You finally wander into a nicer area and enter a large, domed building.
+
+This is the main building at M.I.T.  Above you, the sun streams through the domed roof, while hallways stretch off in many directions. The exit is east.
+
+> northwest
+[ Deserted Laboratory                                  Score: 80  Moves: 244 ]
+This is a deserted laboratory.  The slate counters are crowded with diodes,
+circuit boards, silicon chips, and solder.  There is the strong scent of
+burnt insulation in the air.  There is a button on the wall.
+   There is an MBTA pass here.
+
+> take pass
+[ Deserted Laboratory                                  Score: 80  Moves: 245 ]
+You pick up the subway pass.
+
+> push button
+[ Deserted Laboratory                                  Score: 80  Moves: 246 ]
+A strange blue light emanates from one corner of the lab, and suddenly a complicated doohickey appears!
+
+> take doohickey
+[ Deserted Laboratory                                  Score: 80  Moves: 247 ]
+You pick up the complex doohickey.
+
+> wear lotion
+[ Deserted Laboratory                                  Score: 80  Moves: 248 ]
+You put on the lotion.
+
+> turn knob to 2
+[ Garden Street                                        Score: 80  Moves: 249 ]
+You TURN the knob to 2, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+You are standing on a quiet residential street.  A nearby sign tells you that this is Garden Street, which seems appropriate since you can see a small patch of corn off to your north.  The Harvard Police Department is to your south, but a sign on the front door says 'CLOSED FOR REPAIRS.'
+
+> north
+[ Corn Patch                                           Score: 80  Moves: 250 ]
+This is a small patch of corn which someone has tended lovingly.  There are
+no houses adjacent, so the gardener has taken the obvious precaution against
+marauding birds:
+   There is a tired-looking scarecrow here.
+
+> examine scarecrow
+[ Corn Patch                                           Score: 80  Moves: 251 ]
+The scarecrow has seen better days.  It has clearly been in this garden for many months, keeping the birds at bay.  Its clothes have been weathered by sun and rain, and tufts of straw are sticking out of it everywhere.
+
+Suddenly, the scarecrow moves!  It looks at you with sad button eyes and says hello.   I have a feeling we're not in Kansas anymore!
+
+> give umbrella to scarecrow
+[ Corn Patch                                           Score: 85  Moves: 252 ]
+You adjust the umbrella above the scarecrow's head, and he clamps down on it with his arm.
+
+"Say, this is the life!" he says.  "Thanks so much."  He pauses for a moment, then looks sheepish.
+
+"You've been so nice, I hate to ask...but do you think you could get me a drink of water?  It's been ages since it rained, and I'm parched."
+
+> give water to scarecrow
+[ Corn Patch                                           Score: 90  Moves: 253 ]
+You give the glass to the scarecrow.  He thanks you profusely, and then drinks the water down in a single gulp.  He cries "Mazeltov!" and hurls the glass to the ground where it smashes into a thousand pieces.  When you stare at the remains, he clears his throat.  "Family custom," he explains.
+
+He then plucks the largest, plumpest ear of corn within reach and presents it to you with a flourish.  "A gift for all your kindnesses.  Live long and may your path be ever free from pigeons."
+
+> turn knob to 1
+[ Deserted Laboratory                                  Score: 90  Moves: 254 ]
+You TURN the knob to 1, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+This is a deserted laboratory.  The slate counters are crowded with diodes, circuit boards, silicon chips, and solder.  There is the strong scent of burnt insulation in the air.  There is a button on the wall.
+
+> southeast
+[ M.I.T.                                               Score: 90  Moves: 255 ]
+This is the main building at M.I.T.  Above you, the sun streams through the domed roof, while hallways stretch off in many directions. The exit is east.
+
+> east
+[ Mean Streets                                         Score: 90  Moves: 256 ]
+You are in the mean streets.  Just keep walking.
+
+> east
+[ Kendall Square                                       Score: 90  Moves: 257 ]
+You finally wander into a nicer area.
+
+This is Kendall Square.  The mean streets of Cambridge are all around you. The subway platform is down.
+
+> down
+[ Subway Platform                                      Score: 90  Moves: 258 ]
+You show your pass to the guard, and descend the stairs.
+
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+
+> z
+[z -> wait]
+[ Subway Platform                                      Score: 90  Moves: 259 ]
+With an ear-splitting screech, the Red Line arrives, and you step into the first car.  After several minutes of jolting and swaying, the train pulls to a halt, and you exit.  The doors close behind you and the Red Line squeals out of the station.
+
+This is a crowded subway platform.  There are hundreds of people here, milling about waiting for the train, and listening to a street musician. The exit is up.
+
+> up
+[ Harvard Square                                       Score: 90  Moves: 260 ]
+You are in the middle of Harvard Square, surrounded by crowds of people.
+Harvard Yard lies to your west, and there is a subway entrance leading down.
+   Brother Blue is here, telling his stories.
+
+> west
+[ Harvard Yard                                         Score: 90  Moves: 261 ]
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+> north
+[ Harvard Yard                                         Score: 90  Moves: 262 ]
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to several pigeons.
+
+> north
+[ Lobby                                                Score: 90  Moves: 263 ]
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+> north
+[ Dining Hall                                          Score: 90  Moves: 264 ]
+** The flashlight seems to be getting dimmer! **
+
+You are in a large, busy dining hall. The tables are full of people eating
+and talking.  No one seems to notice you, so you explore the room carefully.
+There are exits to the east, west, and south.
+   There is a large wooden statue in one corner of the hall.
+   There is a secret stairway here.
+
+> down
+[ Chamber                                              Score: 90  Moves: 265 ]
+Paul Hanson enters the room and nods to you.
+
+This is a small, bare chamber with a stairway leading up and a narrow opening to the north. There is a strange aroma coming from the opening.
+
+> north
+[ Round Room                                           Score: 90  Moves: 266 ]
+This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy. There is an electrical outlet here.
+
+> charge light
+[ Round Room                                           Score: 90  Moves: 267 ]
+The flashlight doesn't need to be recharged (yet).
+
+> z
+[z -> wait]
+[ Round Room                                           Score: 90  Moves: 268 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Round Room                                           Score: 90  Moves: 269 ]
+Time passes...
+
+> west
+[ Basement                                             Score: 90  Moves: 270 ]
+You stagger slightly from the fumes and wander about aimlessly for a while until your head clears.
+
+This is a dark, creepy basement.  There is a stairway leading up and a narrow opening to the west.  There is a strange aroma coming from the opening.
+
+> up
+[ Kitchen                                              Score: 90  Moves: 271 ]
+This is a spacious kitchen.  Judging by the disarray, a sizable meal was prepared here recently. There is a stairway leading down and a door to the east.
+
+> east
+[ Dining Room                                          Score: 90  Moves: 272 ]
+There is a pot-luck dinner in progress, with 10 or 15 students eating and chatting.  You see a sign through an open window which informs you that you have wandered into the "CENTER FOR HIGH-ENERGY METAPHYSICS."
+
+> give corn to students
+[ Dining Room                                         Score: 100  Moves: 273 ]
+You hand the corn to one student, and he quickly prepares it. After toasting your health, they serve you a heaping plate of salad and steamed vegetables, which you enjoy immensely.  All this running around has left you famished!
+
+The dinner conversation turns quickly to the Olympics, and the recent gold medal in swimming won by one of the residents.  Later, someone tells you about Damon Paine, who dropped into the Co-op for Thanksgiving dinner and stayed for twelve years.  You promise to leave right after the meal, which seems to make everyone happier, and one by one they drift away, leaving you alone amid the dirty dishes and debris.
+
+You see a sign through an open window which informs you that you are in the
+"CENTER FOR HIGH-ENERGY METAPHYSICS."  Although the room is empty at the
+moment, there is a table piled high with the remains of a recent meal.
+   There is a swimmer's nose plug here.
+   There is a tassel here.
+
+> take all
+[ Dining Room                                         Score: 100  Moves: 274 ]
+You pick up the nose plug.
+You pick up the yellow tassel.
+
+> wear plug
+[ Dining Room                                         Score: 100  Moves: 275 ]
+You put on the plug.
+
+> west
+[ Kitchen                                             Score: 100  Moves: 276 ]
+This is a spacious kitchen.  Judging by the disarray, a sizable meal was prepared here recently. There is a stairway leading down and a door to the east.
+
+> down
+[ Basement                                            Score: 100  Moves: 277 ]
+This is a dark, creepy basement.  There is a stairway leading up and a narrow opening to the west.  There is a strange aroma coming from the opening.
+
+> west
+[ Round Room                                          Score: 100  Moves: 278 ]
+This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy. There is an electrical outlet here.
+
+> charge light
+[ Round Room                                          Score: 100  Moves: 279 ]
+The flashlight doesn't need to be recharged (yet).
+
+> west
+[ Basement                                            Score: 100  Moves: 280 ]
+The nose plug filters out just enough of the fumes to keep your head from spinning, and you walk swiftly to the WEST.
+
+This is a dark, creepy basement.  There is a stairway leading up and a narrow opening to the east.  There is a strange aroma coming from the opening.
+
+> up
+[ Corridor                                            Score: 100  Moves: 281 ]
+You are in a long, dark corridor with a stairway at the end.  There are doors all around you. Most of them are locked, but the door to the north is ajar. There is an exit to the east.
+
+> east
+[ Peabody Terrace                                     Score: 100  Moves: 282 ]
+You are standing in a grassy lot, surrounded on three sides by a chain-link fence.  Through the fence to the north you can see the Charles River and, beyond that, the red brick buildings of the Harvard Business School. There is an open door to the west.
+
+> climb fence
+[ River Bank                                          Score: 100  Moves: 283 ]
+You scramble over the fence.
+
+You are on the banks of the Charles River which flows by to the north.  The river continues on to the west, while off to the east you can see Harvard Square.  Peabody Terrace lies behind a fence to your south.
+
+> drop all
+[ River Bank                                          Score: 100  Moves: 284 ]
+You drop the flashlight.
+You drop the bottle.
+You drop the card.
+You drop the feather.
+You drop the steak.
+You drop the pass.
+You drop the doohickey.
+You drop the tassel.
+
+> swim
+[ Charles River                                       Score: 100  Moves: 285 ]
+Splash!!  You dive into the Charles River.  Fortunately the nose plug closes immediately and you avoid inhaling any water.
+
+You are floating in the Charles River.  The current is slow here, though the water is fairly clear.  You can't touch bottom with your feet, but you can almost see the riverbed.  The bank is to the south.
+
+> down
+[ Underwater                                          Score: 100  Moves: 286 ]
+You take a deep breath through your mouth and plunge beneath the surface.
+
+Light from above streams down to the very bottom here.  There is an amazing amount of water-logged debris on the riverbed, scattered among the weeds.
+
+A sickly-looking fish swims by and blinks at you.
+   There are some bass tracks here. ( among the weeds )
+
+> take tracks
+[ Underwater                                          Score: 100  Moves: 287 ]
+You try to TAKE the TRACKS, but it slips from your fingers in the ooze.
+
+> take tracks
+[ Underwater                                          Score: 100  Moves: 288 ]
+You pick up the bass tracks.
+
+> up
+[ Charles River                                       Score: 100  Moves: 289 ]
+You are floating in the Charles River.  The current is slow here, though the water is fairly clear.  You can't touch bottom with your feet, but you can almost see the riverbed.  The bank is to the south.
+
+> south
+[ River Bank                                          Score: 100  Moves: 290 ]
+You are on the banks of the Charles River which flows by to the north.  The
+river continues on to the west, while off to the east you can see Harvard
+Square.  Peabody Terrace lies behind a fence to your south.
+   There is a rechargeable flashlight here. (Providing light)
+   There is a small brown bottle here.
+   There is an ID Card here.
+   There is a pigeon feather here.
+   There is a lump of rare steak here.
+   There is an MBTA pass here.
+   There is a complicated doohickey here.
+   There is a tassel here.
+
+> take all
+[ River Bank                                          Score: 100  Moves: 291 ]
+You pick up the black flashlight.
+You pick up the brown bottle.
+You pick up the id card.
+You pick up the pigeon feather.
+You pick up the rare steak.
+You pick up the subway pass.
+You pick up the complex doohickey.
+You pick up the yellow tassel.
+
+> turn knob to 4
+[ Botanic Gardens                                     Score: 100  Moves: 292 ]
+You TURN the knob to 4, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+You find yourself in a large Botanic Gardens.  There is a profusion of plants and flowers here, and several paths lead off in northerly directions.
+
+> north
+[ Flower Beds                                         Score: 100  Moves: 293 ]
+You are in the midst of a large flower garden. There are paths winding through
+the various beds of roses and chrysanthemums, and you see several large bats
+swooping above a nearby hedge maze.
+   There is a big-horn ram here, grazing on the flowers.
+
+> enter maze
+[ Hedge Maze                                          Score: 100  Moves: 294 ]
+** The flashlight is definitely much dimmer now. **
+
+You duck into the hedge maze but the ram is close behind you.
+
+You are in a hedge maze.
+
+> north
+[ Hedge Maze                                          Score: 100  Moves: 295 ]
+You are in a hedge maze.
+
+> northwest
+[ Hedge Maze                                          Score: 100  Moves: 296 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 297 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 298 ]
+You give a STOMP!
+
+> north
+[ Hedge Maze                                          Score: 100  Moves: 299 ]
+You are in a hedge maze.
+
+> southwest
+[ Hedge Maze                                          Score: 100  Moves: 300 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 301 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 302 ]
+You give a STOMP!
+
+> west
+[ Hedge Maze                                          Score: 100  Moves: 303 ]
+You are in a hedge maze.
+
+> north
+[ Hedge Maze                                          Score: 100  Moves: 304 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 305 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 306 ]
+You give a STOMP!
+
+> southwest
+[ Hedge Maze                                          Score: 100  Moves: 307 ]
+You are in a hedge maze.
+   There is a MacMouse here.
+
+> take mouse
+[ Hedge Maze                                          Score: 100  Moves: 308 ]
+You pick up the small mouse.
+
+> northeast
+[ Hedge Maze                                          Score: 100  Moves: 309 ]
+** The flashlight fades to a dull orange. **
+
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 310 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 311 ]
+You give a STOMP!
+
+> south
+[ Hedge Maze                                          Score: 100  Moves: 312 ]
+You are in a hedge maze.
+
+> east
+[ Hedge Maze                                          Score: 100  Moves: 313 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 314 ]
+** The flashlight sputters and goes out! **
+
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 315 ]
+You give a STOMP!
+
+> northeast
+[ Hedge Maze                                          Score: 100  Moves: 316 ]
+You are in a hedge maze.
+
+> south
+[ Hedge Maze                                          Score: 100  Moves: 317 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 318 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 319 ]
+You give a STOMP!
+
+> southeast
+[ Hedge Maze                                          Score: 100  Moves: 320 ]
+You are in a hedge maze.
+
+> south
+[ Hedge Maze                                          Score: 100  Moves: 321 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 322 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 323 ]
+You give a STOMP!
+
+> east
+[ Hedge Maze                                          Score: 100  Moves: 324 ]
+You are in a hedge maze.
+
+> north
+[ Hedge Maze                                          Score: 100  Moves: 325 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 326 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 327 ]
+You give a STOMP!
+
+> north
+[ Hedge Maze                                          Score: 100  Moves: 328 ]
+You are in a hedge maze.
+
+> northwest
+[ Hedge Maze                                          Score: 100  Moves: 329 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 330 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 331 ]
+You give a STOMP!
+
+> west
+[ Hedge Maze                                          Score: 100  Moves: 332 ]
+You are in a hedge maze.
+
+> southwest
+[ Hedge Maze                                          Score: 100  Moves: 333 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 334 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 335 ]
+You give a STOMP!
+
+> west
+[ Hedge Maze                                          Score: 100  Moves: 336 ]
+You are in a hedge maze.
+
+> northwest
+[ Hedge Maze                                          Score: 100  Moves: 337 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 338 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 339 ]
+You give a STOMP!
+
+> northwest
+[ Hedge Maze                                          Score: 100  Moves: 340 ]
+You are in a hedge maze.
+
+> northeast
+[ Hedge Maze                                          Score: 100  Moves: 341 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 342 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 343 ]
+You give a STOMP!
+
+> east
+[ Hedge Maze                                          Score: 100  Moves: 344 ]
+You are in a hedge maze.
+
+> east
+[ Hedge Maze                                          Score: 100  Moves: 345 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 346 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 347 ]
+You give a STOMP!
+
+> northeast
+[ Hedge Maze                                          Score: 100  Moves: 348 ]
+You are in a hedge maze.
+
+> north
+[ Hedge Maze                                          Score: 100  Moves: 349 ]
+You are in a hedge maze.
+   There is a piece of old sheepskin here.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 350 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 351 ]
+You give a STOMP!
+
+> take sheepskin
+[ Hedge Maze                                          Score: 100  Moves: 352 ]
+You pick up the old sheepskin.
+
+> south
+[ Hedge Maze                                          Score: 100  Moves: 353 ]
+You are in a hedge maze.
+
+> southwest
+[ Hedge Maze                                          Score: 100  Moves: 354 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 355 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 356 ]
+You give a STOMP!
+
+> west
+[ Hedge Maze                                          Score: 100  Moves: 357 ]
+You are in a hedge maze.
+
+> north
+[ Hedge Maze                                          Score: 100  Moves: 358 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 359 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 360 ]
+You give a STOMP!
+
+> west
+[ Hedge Maze                                          Score: 100  Moves: 361 ]
+You are in a hedge maze.
+
+> northeast
+[ Hedge Maze                                          Score: 100  Moves: 362 ]
+You are in a hedge maze.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 363 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 364 ]
+You give a STOMP!
+
+> east
+[ Hedge Maze                                          Score: 100  Moves: 365 ]
+You are in a hedge maze.
+
+> northwest
+[ Hedge Maze                                          Score: 100  Moves: 366 ]
+You are in a hedge maze.  You can exit here.
+
+> whistle
+[ Hedge Maze                                          Score: 100  Moves: 367 ]
+You give a WHISTLE!
+
+> stomp
+[ Hedge Maze                                          Score: 100  Moves: 368 ]
+You give a STOMP!
+
+> exit
+[ Flower Beds                                         Score: 110  Moves: 369 ]
+You are in the midst of a large flower garden. There are paths winding through the various beds of roses and chrysanthemums, and you see several large bats swooping above a nearby hedge maze.
+
+> south
+[ Botanic Gardens                                     Score: 110  Moves: 370 ]
+You find yourself in a large Botanic Gardens.  There is a profusion of plants and flowers here, and several paths lead off in northerly directions.
+
+> turn knob to 1
+[ Deserted Laboratory                                 Score: 110  Moves: 371 ]
+You TURN the knob to 1, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+This is a deserted laboratory.  The slate counters are crowded with diodes, circuit boards, silicon chips, and solder.  There is the strong scent of burnt insulation in the air.  There is a button on the wall.
+
+> southeast
+[ M.I.T.                                              Score: 110  Moves: 372 ]
+This is the main building at M.I.T.  Above you, the sun streams through the domed roof, while hallways stretch off in many directions. The exit is east.
+
+> east
+[ Mean Streets                                        Score: 110  Moves: 373 ]
+You are in the mean streets.  Just keep walking.
+
+> east
+[ Mean Streets                                        Score: 110  Moves: 374 ]
+You are in the mean streets.  Just keep walking.
+
+> east
+[ Mean Streets                                        Score: 110  Moves: 375 ]
+You are in the mean streets.  Just keep walking.
+
+> east
+[ Mean Streets                                        Score: 110  Moves: 376 ]
+You are in the mean streets.  Just keep walking.
+
+> east
+[ Mean Streets                                        Score: 110  Moves: 377 ]
+You are in the mean streets.  Just keep walking.
+
+> east
+[ Mean Streets                                        Score: 110  Moves: 378 ]
+You are in the mean streets.  Just keep walking.
+
+> east
+[ Mean Streets                                        Score: 110  Moves: 379 ]
+You are in the mean streets.  Just keep walking.
+
+> east
+[ Kendall Square                                      Score: 110  Moves: 380 ]
+You finally wander into a nicer area.
+
+This is Kendall Square.  The mean streets of Cambridge are all around you. The subway platform is down.
+
+> down
+[ Subway Platform                                     Score: 110  Moves: 381 ]
+You show your pass to the guard, and descend the stairs.
+
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+
+> z
+[z -> wait]
+[ Subway Platform                                     Score: 110  Moves: 382 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Subway Platform                                     Score: 110  Moves: 383 ]
+With an ear-splitting screech, the Red Line arrives, and you step into the first car.  After several minutes of jolting and swaying, the train pulls to a halt, and you exit.  The doors close behind you and the Red Line squeals out of the station.
+
+This is a crowded subway platform.  There are hundreds of people here, milling about waiting for the train, and listening to a street musician. The exit is up.
+
+> up
+[ Harvard Square                                      Score: 110  Moves: 384 ]
+You are in the middle of Harvard Square, surrounded by crowds of people.
+Harvard Yard lies to your west, and there is a subway entrance leading down.
+   Brother Blue is here, telling his stories.
+
+> west
+[ Harvard Yard                                        Score: 110  Moves: 385 ]
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+> south
+[ Harvard Yard                                        Score: 110  Moves: 386 ]
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+> south
+[ Science Center                                      Score: 110  Moves: 387 ]
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+
+> down
+[ Computer Room                                       Score: 110  Moves: 388 ]
+This room is filled with computer terminals, and with bleary-eyed students
+discovering the joys of unspecified object modules.
+   There is a MacAPPLE computer here.
+
+> insert mouse
+
+[ Computer Room                                       Score: 110  Moves: 389 ]
+------------------------------------------------------------------------------
+ δ  File       Edit       View       Options
+---------------------------------------------------------------------------+--
+                                                                           |
+                                                                           +--
+                                                                           |##
+                                                                           |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+                             +-----------+                                 |≡≡
+                             |Click Mouse|                                 |≡≡
+                             | To Begin  |                                 |≡≡
+                             +-----------+                                 |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+                                                                           +--
+                                                                           |
+---------------------------------------------------------------------------+--
+
+> click mouse
+
+[ Computer Room                                       Score: 110  Moves: 390 ]
+------------------------------------------------------------------------------
+ δ  File       Edit       View       Options
+---------------------------------------------------------------------------+--
+≡≡##≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡ Modem Dialer ≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡|
+                                                                           +--
+                                                                           |≡≡
+                                                                           |≡≡
+       Dialing HOLLIS...                                                   |≡≡
+                                                                           |≡≡
+                                                                           |##
+                                                                           |≡≡
+       Connected at 1200 baud...                                           |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+                     +-----------------------+                             |≡≡
+                     |Click Mouse To Continue|                             |≡≡
+                     +-----------------------+                             +--
+                                                                           |
+---------------------------------------------------------------------------+--
+
+> click mouse
+
+[ Computer Room                                       Score: 110  Moves: 391 ]
+------------------------------------------------------------------------------
+ δ  File       Edit       View       Options
+---------------------------------------------------------------------------+--
+≡≡##≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡ Modem Dialer ≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡|
+                                                                           +--
+                                                                           |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+      TITLE SEARCH:   The Hedge Hunter's Guide                             |≡≡
+                           by T.L. Barrow                                  |≡≡
+                                                                           |≡≡
+                 Searching...                                              |≡≡
+                                                                           |##
+                                                                           |≡≡
+                                                                           |≡≡
+                     +-----------------------+                             |≡≡
+                     |Click Mouse To Continue|                             |≡≡
+                     +-----------------------+                             +--
+                                                                           |
+---------------------------------------------------------------------------+--
+
+> click mouse
+
+[ Computer Room                                       Score: 110  Moves: 392 ]
+------------------------------------------------------------------------------
+ δ  File       Edit       View       Options
+---------------------------------------------------------------------------+--
+≡≡##≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡ Modem Dialer ≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡≡|
+                                                                           +--
+                                                                           |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+          Search result: BOOK MISSING FROM WIDENER                         |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+          HOLLIS MEMO: You have exceeded your on-line time for             |≡≡
+                       this month!  You may call again when the            |≡≡
+                       next account period begins.  Thank you.             |≡≡
+                                                                           |≡≡
+                                                                           |≡≡
+                       +------------------+                                |≡≡
+                       |Click Mouse To End|                                |##
+                       +------------------+                                +--
+                                                                           |
+---------------------------------------------------------------------------+--
+
+> click mouse
+
+[ Computer Room                                       Score: 110  Moves: 393 ]
+The screen goes blank.
+
+> up
+[ Science Center                                      Score: 110  Moves: 394 ]
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+
+> north
+[ Harvard Yard                                        Score: 110  Moves: 395 ]
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+> east
+[ Law School                                          Score: 110  Moves: 396 ]
+You are in the Law School quad.  There are lawyers EVERYwhere!!
+   There is a slip of paper here.
+
+> take slip
+[ Law School                                          Score: 110  Moves: 397 ]
+You pick up the appointment slip.
+
+> turn knob to 1
+[ Deserted Laboratory                                 Score: 110  Moves: 398 ]
+You TURN the knob to 1, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+This is a deserted laboratory.  The slate counters are crowded with diodes, circuit boards, silicon chips, and solder.  There is the strong scent of burnt insulation in the air.  There is a button on the wall.
+
+> southeast
+[ M.I.T.                                              Score: 110  Moves: 399 ]
+This is the main building at M.I.T.  Above you, the sun streams through the domed roof, while hallways stretch off in many directions. The exit is east.
+
+> east
+[ Mean Streets                                        Score: 110  Moves: 400 ]
+You are in the mean streets.  Just keep walking.
+
+> east
+[ Mean Streets                                        Score: 110  Moves: 401 ]
+You are in the mean streets.  Just keep walking.
+
+> east
+[ Kendall Square                                      Score: 110  Moves: 402 ]
+You finally wander into a nicer area.
+
+This is Kendall Square.  The mean streets of Cambridge are all around you. The subway platform is down.
+
+> down
+[ Subway Platform                                     Score: 110  Moves: 403 ]
+You show your pass to the guard, and descend the stairs.
+
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+
+> z
+[z -> wait]
+[ Subway Platform                                     Score: 110  Moves: 404 ]
+With an ear-splitting screech, the Red Line arrives, and you step into the first car.  After several minutes of jolting and swaying, the train pulls to a halt, and you exit.  The doors close behind you and the Red Line squeals out of the station.
+
+This is a crowded subway platform.  There are hundreds of people here, milling about waiting for the train, and listening to a street musician. The exit is up.
+
+> up
+[ Harvard Square                                      Score: 110  Moves: 405 ]
+You are in the middle of Harvard Square, surrounded by crowds of people.
+Harvard Yard lies to your west, and there is a subway entrance leading down.
+   Brother Blue is here, telling his stories.
+
+> west
+[ Harvard Yard                                        Score: 110  Moves: 406 ]
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+> north
+[ Harvard Yard                                        Score: 110  Moves: 407 ]
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to several pigeons.
+
+> north
+[ Lobby                                               Score: 110  Moves: 408 ]
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+> push button
+[ Elevator                                            Score: 110  Moves: 409 ]
+Paul Hanson enters the room and nods to you.
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+> push 4
+[ Top Floor                                           Score: 110  Moves: 410 ]
+The light next to button 4 lights up, and you step through the doors.
+
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+> west
+[ Lounge                                              Score: 110  Moves: 411 ]
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+> southeast
+[ Senior Tutor's Office                               Score: 110  Moves: 412 ]
+As you begin to enter the door, one of the students yells at you, "Hey!  I'm next!  Wait your turn."  When you show him the appointment slip, he looks at it with surprise, and then sits down muttering under his breath. You open the door and enter.
+
+This room is a jumble of papers, files, and cardboard boxes. There are several bottles of wine occupying a wire rack on the east wall, and numerous back issues of the Lampoon lay scattered about.  On the desk are a phone, a lamp, and an inkwell. There is a door to the northwest.
+
+   John Marquand is here, working at his desk.
+
+> talk to tutor
+[ Lounge                                              Score: 110  Moves: 413 ]
+You tell John that you're not really sure what you're doing here.  He nods and reassures you that neither does anyone else!   He then asks to see your study card.  When you can't produce one, he reminds you that today is the deadline. "Go to University Hall and get a study card," he says. "It has to be turned in today at Mem Hall."  You find yourself ushered out the door.
+
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+> east
+[ Top Floor                                           Score: 110  Moves: 414 ]
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+> push button
+[ Elevator                                            Score: 110  Moves: 415 ]
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+> push 2
+[ Lobby                                               Score: 110  Moves: 416 ]
+The light next to button 2 lights up, and you step through the doors.
+
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+> south
+[ Harvard Yard                                        Score: 110  Moves: 417 ]
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to several pigeons.
+
+> south
+[ Harvard Yard                                        Score: 110  Moves: 418 ]
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+> west
+[ Bureaucracy                                         Score: 110  Moves: 419 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 420 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 421 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 422 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 423 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 424 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 425 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 426 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 427 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 428 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 429 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 430 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 431 ]
+You are in a bureaucratic maze.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 432 ]
+You are in a bureaucratic maze.  There is an administrator here, being busy.
+
+> north
+[ Bureaucracy                                         Score: 110  Moves: 433 ]
+You notice a study card in the administrator's hand.
+
+The administrator blocks your way.
+
+> give steak to administrator
+[ Harvard Yard                                        Score: 120  Moves: 434 ]
+You give the pound of flesh to the administrator, who weighs it carefully and files it away in a cabinet. He hands you the study card, escorts you to the front door, and waves goodbye as you leave.
+
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+> look
+[ Harvard Yard                                        Score: 120  Moves: 435 ]
+A queer old Dean walks up to you and stares at you intently.
+
+You are standing in front of the statue of John Harvard.  The pigeons fly off
+at your approach, but there are flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east,
+and University Hall lies to the west.
+   There is a queer old Dean standing here.
+
+> show study card to dean
+[ Harvard Yard                                        Score: 120  Moves: 436 ]
+You hand the study card to the Dean.  He looks it over and mumbles "Heroes for Zeros. Is THAT course still popular?!"  He shakes his head.
+
+After turning the study card over a few times, he hands it back to you. "Interesting selection," he says. "I'm glad to see that you aren't tasting your entire worm like some students.  Well, I must be off."  He shuffles out of sight as you stare speechless at his retreating form.
+
+> south
+[ Harvard Yard                                        Score: 120  Moves: 437 ]
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+> z
+[z -> wait]
+[ Harvard Yard                                        Score: 120  Moves: 438 ]
+A queer old Dean wanders by and nods to you.
+
+> show cad to dean
+[ Harvard Yard                                        Score: 120  Moves: 439 ]
+You touch the Dean on the sleeve and show him the sturdy cad.  He peers from it to you several times and then apologizes profusely.  "So sorry!  I don't know what to do about this little problem of mine. It's gone beyond the merely verbal and now seems to affect even the objects I touch.  It's really quite distressing! A rare hazing exp...I mean, a hair raising experience!  Here, let me see if I can set things right."
+
+He takes the sturdy cad and manipulates it for a full minute. When he hands it back to you it has once more become a study card.  He walks off mumbling to himself.
+
+> z
+[z -> wait]
+[ Harvard Yard                                        Score: 120  Moves: 440 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Harvard Yard                                        Score: 120  Moves: 441 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Harvard Yard                                        Score: 120  Moves: 442 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Harvard Yard                                        Score: 120  Moves: 443 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Harvard Yard                                        Score: 120  Moves: 444 ]
+A queer old Dean wanders by and nods to you.
+
+> show tracks to dean
+[ Harvard Yard                                        Score: 125  Moves: 445 ]
+You hand the bass tracks to the Dean, and he looks at them with interest. "Most curious.  Obviously the spoor of a low-bellied Centrarchidae.  Haven't seen such a specimen for years."
+
+He gazes at them intently for a few seconds and then hands them back to you.
+
+"Well, enjoy your time at Harvard.  Don't spend ALL your time studying. Some of the professors here are virtual slave drivers you know, regular tons of soil...er, sons of toil."  He waves good-bye, and strolls away.
+
+> north
+[ Harvard Yard                                        Score: 125  Moves: 446 ]
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+> north
+[ Harvard Yard                                        Score: 125  Moves: 447 ]
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to several pigeons.
+
+> north
+[ Lobby                                               Score: 125  Moves: 448 ]
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+> push button
+[ Elevator                                            Score: 125  Moves: 449 ]
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+> push 4
+[ Top Floor                                           Score: 125  Moves: 450 ]
+The light next to button 4 lights up, and you step through the doors.
+
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+> west
+[ Lounge                                              Score: 125  Moves: 451 ]
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+> southeast
+[ Senior Tutor's Office                               Score: 125  Moves: 452 ]
+As you begin to enter the door, one of the students yells at you, "Hey!  I'm next!  Wait your turn."  When you show him the appointment slip, he looks at it with surprise, and then sits down muttering under his breath. You open the door and enter.
+
+This room is a jumble of papers, files, and cardboard boxes. There are several bottles of wine occupying a wire rack on the east wall, and numerous back issues of the Lampoon lay scattered about.  On the desk are a phone, a lamp, and an inkwell. There is a door to the northwest.
+
+   John Marquand is here, working at his desk.
+
+> dip feather in ink
+[ Senior Tutor's Office                               Score: 125  Moves: 453 ]
+You dip the feather into the bottle of ink.
+
+> give feather to tutor
+[ Lounge                                              Score: 135  Moves: 454 ]
+John smiles at your ingenuity and then takes the quill and signs your study card with a flourish.  He hands you the card and the quill and then sees you to the door.  As you leave, he takes the appointment slip:  "You won't be needing this anymore.  Now take your card to Mem Hall before you forget."
+
+This is the lounge.  There are several students sitting here, waiting to see
+the Senior Tutor.
+  There are large doors to the north, east, west, southwest, and southeast.
+   There is a small steel key here.
+   There is a small door to the northwest.
+   There is a map here.
+
+> east
+[ Top Floor                                           Score: 135  Moves: 455 ]
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+> east
+[ Library                                             Score: 135  Moves: 456 ]
+Sshhh!!  You are in the library.  There are books and magazines everywhere.
+There are several students here, reading and studying, and one student (who
+looks a bit like you) is playing some sort of a Harvard adventure game on the
+library computer.
+   There is a computer here.
+   There is a small green book here.
+   There is a large red book here.
+
+> take red book
+[ Library                                             Score: 135  Moves: 457 ]
+Suddenly the door opens and the librarian walks in, carrying a pool cue.
+
+You pick up the red book.
+
+> borrow red book
+[ Library                                             Score: 135  Moves: 458 ]
+You get the librarian's attention and ask to borrow the book.  After checking your ID, he signs the book out to you, smudging it with billiard chalk in the process and then, shouldering his pool cue, ambles out the door and back to his true vocation.
+
+> west
+[ Top Floor                                           Score: 135  Moves: 459 ]
+You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+
+> push button
+[ Elevator                                            Score: 135  Moves: 460 ]
+Cynthia Hanson enters the room and says hello.
+
+The elevator doors slide open, and you step in. The doors slide shut behind you.
+
+You are in a small elevator.  On the wall are buttons numbered 1 to 4.
+
+> push 2
+[ Lobby                                               Score: 135  Moves: 461 ]
+The light next to button 2 lights up, and you step through the doors.
+
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
+
+> south
+[ Harvard Yard                                        Score: 135  Moves: 462 ]
+You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and there is an iron gate to the northwest. To the south you can see the statue of John Harvard, playing host to several pigeons.
+
+> west
+[ Harvard Yard                                        Score: 135  Moves: 463 ]
+You are in the main quad, in front of Widener Library.  The library is closed, but late books can be returned through the slot in the front door.  Off to the east, you can see Lehman Hall, and University Hall is to the southeast.
+
+> put book in slot
+[ Harvard Yard                                        Score: 145  Moves: 464 ]
+You drop the BOOK into the slot.
+You hear a voice from inside the library: "Hey, here's that damn book I told you to get rid of.  Now we'll have to take it off the 'MISSING' list." Another voice replies, "No way!  Just shelve it under Abnormal Psychology."
+
+> southeast
+[ Harvard Yard                                        Score: 145  Moves: 465 ]
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+
+> south
+[ Harvard Yard                                        Score: 145  Moves: 466 ]
+You are in the midst of a large number of students with calculators and bloodshot eyes.  They seem to be coming from a sprawling modern building to the south. There is an east/west path here.
+
+> west
+[ Harvard Yard                                        Score: 145  Moves: 467 ]
+There is a large, gothic building to your south, with a constant stream of people passing in and out.  A huge, modern building is off to your east.
+
+> south
+[ Memorial Hall                                       Score: 145  Moves: 468 ]
+You are in Memorial Hall.  The stained-glass windows and crumbling statuary
+lend a medieval atmosphere to this building.  In fact, a scene of ancient
+torture is unfolding in front of you: a LONG line of students (study cards in
+hand) is waiting to see the registrar.
+   There is a scowling registrar here.
+
+> enter line
+[ Memorial Hall                                       Score: 145  Moves: 469 ]
+You enter the line.  It seems a mile long.
+
+> z
+[z -> wait]
+[ Memorial Hall                                       Score: 145  Moves: 470 ]
+Time passes...
+Somewhere near the front of the line you hear a muffled scream.  You strain to see what has happened, but too many people are in your way.  Soon the word drifts back, "unsigned card."  You cringe in sympathy.
+
+> z
+[z -> wait]
+[ Memorial Hall                                       Score: 145  Moves: 471 ]
+Time passes...
+A cheer goes up!  Someone made it!!  "Only her third try," says an amazed voice.
+
+> z
+[z -> wait]
+[ Memorial Hall                                       Score: 145  Moves: 472 ]
+Time passes...
+A scuffle breaks out ahead of you.  Someone who tried to cut in line is beaten severely and cast out of the building.
+
+> z
+[z -> wait]
+[ Harvard Yard                                        Score: 155  Moves: 473 ]
+You have arrived!  The registrar looks at your card and then files it in a large box.  You breathe a sigh of relief.  As you leave the building, you hear another chorus of groans from behind you.
+
+There is a large, gothic building to your south, with a constant stream of people passing in and out.  A huge, modern building is off to your east.
+
+> score
+Your score is 155 (out of 200 possible). You have visited 108 locations (out of 124 in the game)
+
+> turn knob to 3
+[ Banks Street                                        Score: 155  Moves: 474 ]
+You TURN the knob to 3, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+
+You are standing on a busy residential corner.  The traffic roars by, creating an impassible barrier to your north, and you are blocked in on the south and west by heavy construction equipment.  The building to your east is under renovation, and several workmen are hurrying in and out with lumber, plaster, carpeting, and paint.
+
+> east
+[ Room 404                                            Score: 155  Moves: 475 ]
+This room is in total disarray.  The wiring hasn't been completed, the windows
+aren't fully installed, only two walls are plastered, and the carpeting is
+still in rolls.
+   There is a busy workman here, laying carpet.
+
+> examine workman
+[ Room 404                                            Score: 155  Moves: 476 ]
+The workman is wielding a hammer and is presently tacking down one end of a large wall-to-wall carpet. He suddenly calls out to someone in the next room, "Hey Manny!  You got the brass tacks in there?"  After a few seconds, a voice answers, "Nope. None in here."
+
+The workman notices you and says, "You don't look busy.  See if you can round up some brass tacks for me, would you?  I've gotta finish this carpeting today or the boss'll have my head."
+
+> give tacks to workman
+[ Room 404                                            Score: 160  Moves: 477 ]
+You give the brass tacks to the workman, and he thanks you.  He then calls out to his friend, "Manny!  C'mere and give me a hand with this carpet."
+
+Manny strolls into the room carrying a mortarboard full of wet plaster and starts to set it on the floor.  The workman immediately yells, "HEY! Don't set that down here. We're gonna be covering that area in a few minutes."
+
+Manny then hands the plaster to you and turns to help his friend.  A second later, someone outside yells, "Coffee break!"  and the two disappear like magic.
+
+> score
+[ Room 404                                            Score: 161  Moves: 477 ]
+Your score is 161 (out of 200 possible). You have visited 110 locations (out of 124 in the game)
+
+> z
+[z -> wait]
+[ Room 404                                            Score: 161  Moves: 478 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Room 404                                            Score: 161  Moves: 479 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bedroom                                             Score: 161  Moves: 480 ]
+The sharp sound of your alarm clock penetrates your consciousness, jolting you out of a deep sleep.  You lay in bed for a moment trying to recapture the dream you just had, but the harder you try, the quicker it fades away.
+
+Suddenly you sit upright as you remember something else!  This is graduation day!  You roll out of bed just as your roommate's voice calls out, "OK, the bathroom's all yours.  Time to shake a tower...oops, take a shower." For a moment your dream almost comes back, but it fades again as you run for the bathroom.
+
+You shower in record time and pull on your clothes.  Your roommate has already left, wearing a rented cap and gown.  You look around for yours.
+
+You are in a large carpeted bedroom lined with bookshelves.  There is a door
+to the east.
+   There is a tassel here.
+   There is a dirty mortarboard here.
+   There is a black gown here.
+
+> take tassel
+[ Bedroom                                             Score: 161  Moves: 481 ]
+You pick up the yellow tassel.
+
+> take mortarboard
+[ Bedroom                                             Score: 161  Moves: 482 ]
+You pick up the dirty mortarboard.
+
+> take gown
+[ Bedroom                                             Score: 161  Moves: 483 ]
+You pick up the black gown.
+
+> examine mortarboard
+[ Bedroom                                             Score: 161  Moves: 484 ]
+This must be your rental cap, but somehow it has gotten covered with plaster! What a mess!
+
+> wear gown
+[ Bedroom                                             Score: 161  Moves: 485 ]
+You put on the gown.
+
+> east
+[ Bathroom                                            Score: 161  Moves: 486 ]
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly. The door is to the west.
+
+> clean mortarboard
+[ Bathroom                                            Score: 170  Moves: 487 ]
+You hold the mortarboard under the drip and scrub for several minutes. Finally a black rental cap emerges from under the plaster.  With more scrubbing, the entire cap is soon clean and presentable.
+
+> hook tassel to mortarboard
+[ Bathroom                                            Score: 180  Moves: 488 ]
+You hook the yellow tassel to the mortarboard.
+
+> wear mortarboard
+[ Bathroom                                            Score: 180  Moves: 489 ]
+You put on the mortarboard.
+
+> z
+[z -> wait]
+[ Stage                                               Score: 180  Moves: 490 ]
+You adjust your cap and gown and rush out the door.  As you walk through the yard, you notice a woman in black flapping a newspaper at passing graduates. She winks at you as you walk by and then turns to chat with an ancient alumnus who is here for the ceremony.  They seem to be laughing at the sight of a scruffy, soot-covered pigeon perched atop the statue of John Harvard.
+
+You arrive at the ceremony just in time and take your seat as the Hansons begin giving out diplomas. Soon your name is called and you step to the stage.
+
+You are standing on stage, dressed in your cap and gown.
+   There is a piece of old sheepskin here. ( in the master's hand )
+   The Hansons are here, handing out diplomas.
+
+> take sheepskin
+[ Stage                                               Score: 190  Moves: 491 ]
+You take the sheepskin from the masters and shake their hands.  You nod to everyone on stage as you walk slowly to the side.  Everyone is applauding, and a few people are whistling and stomping!
+
+> read sheepskin
+
+                      #≡# VNIVERSITAS HARVARDIANA #≡#
+
+       Whereas,
+       by diligent study and a distinguished display of skill, you have survived the Dudley Dilemma, you are hereby granted the degree of Master of Games and all the rights and honors pertaining to that rank.
+
+In testimony whereof the official seal has been appended to these letters on this day.
+
+                                                        #-----#
+                                                        # +++ #
+                                                        \\ + //
+                                                         \\_//
+                                                          \_/
+
+[Press any key...]
+
+[ Stage                                               Score: 200  Moves: 491 ]
+***** You have won! *****
+
+Your score is 200 (out of 200 possible). You have visited 113 locations (out of 124 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

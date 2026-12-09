@@ -3682,7 +3682,6 @@ ademt een luxueuze en comfortabele sfeer.
 Wat ga je nu doen? > onderzoek tafel
 [ in woongedeelte kasteel                              Score: 95  Moves: 618 ]
 Het is een zeer massieve en vrijwel lege mahoniehouten tafel.
-      Je ziet een verkreukeld dokument liggen. (in the tafel)
    Je ziet een verkreukeld dokument liggen.
 
 Wat ga je nu doen? > lees dokument

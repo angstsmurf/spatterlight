@@ -190,7 +190,7 @@ out of sight of the boss, if they are goofing off).
 You can leave here by going up.
    You see a $20 bill that someone dropped.
 
-> get $20 bill
+> get bill
 [ Under Lumber                                          Score: 10  Moves: 33 ]
 You pick up the $20 bill.
 

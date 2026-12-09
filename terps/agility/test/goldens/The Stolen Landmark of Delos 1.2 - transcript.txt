@@ -1,0 +1,802 @@
+
+Loading game...
+
+   +--------------------------------------------------------------------+
+   |                                                                    |
+   |                THE STOLEN -- LANDMARK?! -- OF DELOS                |
+   |                                                                    |
+   |                          by M. M. Ezzell                           |
+   |                                                                    |
+   |    Copyrighted material used by permission of DRAGON TREE PRESS    |
+   |            Game and Text Copyright 1993 by M. M. Ezzell            |
+   |                                                                    |
+   |                       VERSION 1.2, DEC 1993                        |
+   | Okay to copy for friends. Shareware companies, professional BBS's, |
+   |      and reviewers, please contact me for the latest version.      |
+   |                                                                    |
+   +--------------------------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+"The bargain is agreed!" Your new employer, Sir Invers, has hastily granted your requests for expenses, equipment, and eventual reward. Now he slides a heavy purse toward you across his beaten-gold desk-top. "Enough of this talk! My augarists say you must be off at once. The worst threat to the holy Great Ankh is happening even now --"
+
+"Sir--" a timid old magician interrupts, giving you two rings still warm from forging "-- more news, and worse. Augaries now say there may be difficulty in identifying the true Ankh. So we have prepared this Ring of Truth. And also--"
+
+    "Enough, enough!" Sir Invers waves him away. "Your horse is ready,
+just follow the main road south to Shadowvillage, go now!" He gives
+you a searching look. "Unless you have -- important questions."
+          --- HIT ANY KEY ---
+
+[ < Sir Inver's office >                                  Score: 0  Moves: 0 ]
+
+< Sir Inver's office >
+
+( To read instructions, type READ INSTRUCTIONS at any time. ) ( For help in any room, type HELP or press F10. )
+
+  Can go: W, S, EXIT
+  You are in Sir Invers' mansion at the east coast of the city.
+   The window overlooks a peninsula jutting into the bay.
+   Old Sir Invers is impatient for you to leave.
+
+> s
+[ < Ankview Inn courtyard >                               Score: 0  Moves: 1 ]
+You're proceeding directly to Shadowvillage, I presume? I hope so, because in this Alpha test version, the surrounding countryside has not yet been populated with red herrings and boondoggles. Ah well, at least you can't get lost. Just figure the horse knows the way. After a two days' ride through ridiculously heavy rain and mist, he brings you to the Ankhview Inn, just a few miles north of Shadowvillage.
+
+< Ankview Inn courtyard >
+  Obvious exits: N, S, W, ENTER
+  You are outside Ankhview Inn, among a clutter of shabby outbuildings. Everything is shrouded in heavy mist, visibility is only 25' in any direction. From the inn, to the west, comes good smells, music, and best of all, a draft of warm, dry air!
+
+> s
+[ < road south of Ankhview Inn >                          Score: 0  Moves: 2 ]
+
+< road south of Ankhview Inn >
+  Obvious exits: S, N, SW
+  This is the road which leads south to Shadowvillage and north to Ankhview Inn. It is a continuation of the main road which led you south from the city. A couple of miles north of Shadowvillage there is a branch road leading southwest -- probably a direct route up the gentle slope of the mesa. The road is just being built through dense virgin Old Growth forest. Large trees lie freshly cut, their foliage just beginning to wilt.
+
+> s
+[ < Shadowvillage >                                       Score: 0  Moves: 3 ]
+
+< Shadowvillage >
+  Can go: W, S, N
+  This is a tiny village at the foot of the mesa. West is a steep trail
+up to the mesa. South, a large monastery.
+  The village is covered with fog.
+   Villagers shuffle through the mud, blank-eyed, mumbling.
+
+> s
+[ < Monastery >                                           Score: 0  Moves: 4 ]
+
+< Monastery >
+  Obvious exits: N, S, W
+  This is a large gothic-style monastery -- much too large for the tiny
+village. On every roof-peak and door is the sign of the ankh.
+   The place seems temporarily deserted.
+   A young black-robed scholar is here.
+
+> ask about ankh
+He smiles grimly. "What Ankh? There is no Ankh here. -- In fact, any Ankh is a symbol of healing energies. It is charged with power by the practices of monks. It becomes a great source of power -- but not the only source..... If the Great Ankh is in fact more powerful than we, doubtless it can protect itself....
+
+....Would you like to know more? Are you a potential convert? I could show you the monastery Librarium...?"
+
+Yes or no?  y
+[ < Librarium >                                           Score: 0  Moves: 5 ]
+"Let's go to the Librarium, I'll try an Index Augary. By the way, my name's Jonathan."
+
+The boy leads you through peaceful, austere halls to the Monastery Libriarium, which seems to be in total disorder. Undismayed, he takes a much-used scroll from a shelf by the door, reads a spell from it, and charcoals in a few words.
+
+Immediately a glowing green line forms on the floor, leading from the scroll to a storeroom -- then up an overloaded shelf till it encircles a small book-box overflowing with crumbling parchments. Jonathan reaches for the box--
+
+"WHAT ARE YOU TWO DOING HERE?" From the back of the storeroom  emerges a heavy, scowling man dressed in merchant's furs. Several priests follow him, looking upset but keeping quiet.
+
+Jonathan looks puzzled. "Sir Mayor? We -- I was just--" The Mayor draws a weapon and points it at both of you. You recognize it as a techno phaser -- prohibited on your world. "Stand back, good Fathers," he commands the priests. "These two have, er, sinned and must be eliminated."
+
+< Librarium >
+  You are in the Librarium.
+  One door is accessible: tall, arched, and labeled in Olde Englishe
+letters: EXIT.
+   Teetering, overloaded bookshelves crowd close on every side.
+   The book-box glows faintly magical green.
+   A young black-robed scholar is here.
+   There is an angry Mayor here.
+
+> push shelf
+[ < Librarium >                                           Score: 0  Moves: 6 ]
+The shelf teeters further, spilling its dusty manuscripts -- then crashes down on top of the Mayor!
+
+Another shelf tilts wildly, blocking the priests' way. All is confusion!
+
+  The Mayor's phaser slides across the floor.
+
+> get phaser
+[ < Librarium >                                           Score: 0  Moves: 7 ]
+"Novice Jonathan." The quiet voice of the elder priest cuts through the chaos.
+
+"Yes, Archdeacon?" With difficulty, Jonathan matches his calm. "Novice Jonathan, you are excommunicated from this monastery. Your possessions are forfeit to the Abbey. Leave this minute. Never set foot on the topsoil of this province again. Never communicate with any citizen of this province again. Take your friend with you. RUN! NOW!" "Selah, Archdeacon." Expressionless, Novice Jonathan makes the sign of the ankh, turns and -- in his calm manner -- runs through the door marked EXIT. "Follow me," he calls back to you. You are now carrying the techno phaser.
+
+> get book-box
+[ < Librarium >                                           Score: 0  Moves: 8 ]
+You are now carrying the dusty book-box.
+
+> chase jonathan
+[ < south trail >                                         Score: 0  Moves: 8 ]
+Stumbling into the courtyard, you see Jonathan waving from the heavy woods to the south.
+
+Jonathan leads you along an obscure trail winding south, then west. Finally, sure that you have outdistanced any pursuit, he stops, panting for breath. "It seems ... that something ... unlawful ... is going on here. I'm prohibited from setting foot ON the topsoil of this province, but I know of an old Druid cave UNDER the soil. --Shall I take you there?"
+
+Yes or no?  y
+[ < cave entrance >                                       Score: 0  Moves: 8 ]
+Less hurried, the two of you proceed along the trail as it winds west, then up the side of the mesa. Suddenly Jonathan seems to disappear into a clump of thorn-bushes -- but following, you find a very small opening into a large cave.
+
+Staying out of sight of the yeomen guarding the top opening of this cave, Jonathan heads for a small cavern passage leading southwest. "This goes to my special hide-out," he says. "None of them will find us there. Come on."
+
+   Do you follow him?
+
+Yes or no?  y
+[ < hideout >                                             Score: 0  Moves: 9 ]
+Jonathan leads you from the large, open cave into a narrow, unused cavern passage leading southwest  ... through a pitch-black maze of little twisty narrow passages ... into a dark chamber where you hear water dripping ... then strikes a light.
+
+< hideout >
+  Obvious exits: NE, SW
+  Southwest from the entrance cave, hidden among many narrow twisty mazy
+passages, this is a small cave with a waterfall at the low end. One straight
+passage, along a natural fault in the rock, leads on southwest from here.
+  The upper, dry end of the cave has been comfortably 'furnished' with
+discarded meditation cushions, books, food, etc -- obviously a well-cared-for
+and much-used 'hideout'.
+   A very faint, slow, rhythmic noise can be heard here.
+   Jonathan is here, looking thoughtful.
+
+> ask about noise
+Jonathan listens intently. "Mn, I don't know. I've never heard anything like that before. This fault-passage leads deep north under the mesa. --Shall we investigate?"
+
+Yes or no?  y
+[ < above sinkhole >                                     Score: 0  Moves: 10 ]
+You proceed together into the fault-passage, which goes south-west for a short distance, then dead-ends in a larger fault going north.
+
+"Odd," says Jonathan. "A lot of water has run down this passage lately. It used to stay pretty dry." Obviously familiar with the place, he takes the lead and strides along confidently. Nervously, you try to keep up.
+
+Suddenly, with a sickening slurrrrping sound, a sinkhole opens in the mud floor under Jonathan's weight. His light goes out with a hiss as he is sucked into the draining black goo.
+
+Cautiously you approach the sinkhole and peer over the edge, but your light shows nothing but semi-liquid mud, deep below.
+
+You hear no sound from Jonathan. Only, coming from the north at that lower level, a slow rhythmic pooomph, Pooomph....
+
+< above sinkhole >
+  Obvious exits: S, DOWN
+  This is the north end of a natural fault-passage running N-S. Here the floor of the fault-passage ends in a dark muddy gooey sinkhole. Once down, there would be no returning this way! (Unless you can fly, or something....) Beyond, the roof of the tunnel abruptly descends, pinching the tunnel closed.  Cracks and leaks show that this is a recent change. It seems the only choices are to take your chance in the sinkhole, or return south.
+
+> d
+[ < below sinkhole >                                     Score: 0  Moves: 11 ]
+
+< below sinkhole >
+  Obvious exits: NW, E, SE, ( UP, S )
+  This is an intersection of tunnels freshly-dug through wet mud.
+Above is a sink-hole which has just collapsed from a rock-fault passage;
+unfortunately unreachable.
+       BOOM-BOOM-BOOM-BOOOOOOOM-BOOOOOOOM-BOOOOOOOM-BOOM-BOOM-BOOM!
+   Jonathan is lying unconscious -- at least, you HOPE he's just unconscious.
+
+> revive jonathan
+[ < below sinkhole >                                     Score: 0  Moves: 12 ]
+  After a few minutes, Jonathan seems okay.
+
+> nw
+[ < boom tunnel >                                        Score: 0  Moves: 13 ]
+
+< boom tunnel >
+  Obvious exits: SE, NW, E
+  This is a tunnel freshly dug through wet mud, running NW-SE. There is
+one branch running E.
+        BOOM-BOOM-BOOM-BOOOOOOOM-BOOOOOOOM-BOOOOOOOM-BOOM-BOOM-BOOM!
+   Jonathan is here, looking thoughtful.
+
+> e
+[ < girl's cell >                                        Score: 0  Moves: 14 ]
+You go east along the tunnel branch, it bends south -- and you stop just in time!  Here the tunnel slopes abruptly downwards. Steep and slippery, it forms a trap. There would be no climbing back up without help!
+
+Acrid smoke wafts up from below, stinging your eyes. "Boom, boom?" says a female voice. "Er, I mean, hello?"
+
+< girl's cell >
+  Obvious exit: W
+  This is a branch from the long NW-SE mud tunnel. It branches East, then
+abruptly turns downward in a muddy slippery slope. At the bottom it dead-ends
+against a gray stone wall. The slope is so steep that no one could climb back
+up without help.
+  It effectively forms a prison cell!
+   A stack of muddy brass explosive shells is here.
+   Jonathan is here, looking thoughtful.
+
+> wait
+[ < girl's cell >                                        Score: 0  Moves: 15 ]
+"Stay back," the voice hisses. "This place could blow any minute." Your eyes adjust to the darkness in the 'cell'. Then you see a pale-green glowing circle form. It shapes itself into a bracelet. By its light you can see it is worn by a skinny girl about your own age, hunched against a stone wall at the back of a mud chamber. Her arms and face are smudged with smoke, her hair is singed. On the stone wall are marks of several small explosions. On the floor are several empty explosive shells. At the front of the chamber, reaching to the ceiling and almost blocking the entrance, is a stack of fresh explosive shells -- stacked VERY CAREFULLY. Time passes...
+
+> wait
+[ < girl's cell >                                        Score: 0  Moves: 16 ]
+"Careful," she says. "Could you throw me a rope or something?" Time passes...
+
+> take shells
+[ < girl's cell >                                        Score: 0  Moves: 17 ]
+You are now carrying the explosive shells.
+
+> throw rope
+With your help, she scrambles past the stack of explosives, into the level part of the tunnel. "Thank you for freeing me! And thanks for following my signal! I was getting scared I'd blow myself up before anyone heard me." She smiles. "But what are you doing here? Would you like to explore together?"
+
+1 Tell her YES   2 Tell her NO   3 Discuss
+
+Enter a number: 1
+[ < girl's cell >                                        Score: 0  Moves: 18 ]
+"Great!" she says. "I'm Duella. You can lead for a while, I haven't been doing so well, obviously. But I can tell you that the NW tunnel is a waste of time, it's caved in."
+
+> 1
+Suddenly Duella stares at Jonathan -- who is standing back warily. She also steps back defensively, looking from you to Jonathan.
+
+After a moment you realize what the problem is. His ankh-monk's robes -- and she is wearing druid's garb.
+
+  These two are on opposite sides!
+  She considers. "I'm looking for my Uncle and his friends, you're looking for the Ankh, we're both suspicious of the visiting druids. --Should we try to explore together? It could get sticky honor-wise if we find the Ankh. You'd want to rescue it and I'd want to steal it!"
+
+1 Continue discussing alliance   2 "Go now, talk later!"
+
+Enter a number: 1
+You think about it. "You might want to rescue the Ankh too -- if the visiting druids were really about to destroy it."
+
+"Mm. Rescue it from them, maybe. Steal it from them! But not give it back to the Followers -- till our trees are safe."
+
+You recall your agreement with Sir Invers. "I'm supposed to protect the Ankh. I don't think anything was said about helping the Followers. There might be some room for negotiation there."
+
+Her eyes gleam. "Right! Obviously the Ankh would not be safe in the hands of these local Followers -- as long as they're cutting trees. They make the Ankh a target for terrorism."
+
+Something seems odd about that logic, but.... But there is a more important issue. "Still, Jonathan is my friend -- and he IS a Follower!" Jonathan steps forward and says quietly: "Not any more. I was excommunicated. By the Archdeacon himself." "But your loyalty--" "I am forbidden to communicate with any local members." His tone shuts off further questions. "Great!" Duella says impatiently. "Let's explore together now, and worry about what to do with the Ankh when we find it. IF we find it! Cheer up, we may not find it at all, if all these powerful guys have hidden it, we may not have a chance!"
+
+1  Agree to team with D and J     2  Team with J only, not D
+3  Team with D only, not J        4  Work alone
+
+< In this   version, # 2 and # 3 are only partially supported. >
+
+Enter a number: 1
+[ < girl's cell >                                        Score: 0  Moves: 19 ]
+  "Okay," you say, "let's all three team, and hope for the, er, best."
+
+> w
+[ < boom tunnel >                                        Score: 0  Moves: 20 ]
+
+< boom tunnel >
+  Obvious exits: SE, NW, E
+  This is a tunnel freshly dug through wet mud, running NW-SE. There is
+one branch running E.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> se
+[ < below sinkhole >                                     Score: 0  Moves: 21 ]
+
+< below sinkhole >
+  Obvious exits: NW, E, SE, ( UP, S )
+  This is an intersection of tunnels freshly-dug through wet mud.
+Above is a sink-hole which has just collapsed from a rock-fault passage;
+unfortunately unreachable.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> e
+[ < large irregular cavern >                             Score: 0  Moves: 22 ]
+
+< large irregular cavern >
+  Obvious exits: SW, S, NE, N, W
+  This is a large, irregular-shaped mud cavern. The floor shows tracks
+of heavy recent usage and some odd prints.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> blast explosives
+[ < large irregular cavern >                             Score: 0  Moves: 23 ]
+     BOOOOOMMMMM!!!!!! The earth shakes, mud falls....
+
+> ne
+[ < long mud tunnel NE-SW >                              Score: 0  Moves: 24 ]
+
+< long mud tunnel NE-SW >
+  Long tunnel NE-SW. Can go: SW, W, NW, NE.
+  This is  a recently-dug tunnel through wet mud.
+  SW, this tunnel opens into the large irregularly-shaped mud cavern.
+  About 50 feet NE of the cavern, a branch leads W.
+  After another 50 feet, a branch leads NW.
+  Near the south opening is the remains of a mud-slide: a hump of mud on
+the floor, and a very new, still dripping, dome-shaped cavity in the
+ceiling which permits climbing over the hump.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> ne
+[ < mole's lair >                                        Score: 0  Moves: 25 ]
+
+< mole's lair >
+  Obvious exits: SW, NW
+  This is a bend in the long mud tunnel. One end goes SW, back to the
+large irregular cavern, the other goes NW. A rock grotto makes a dry
+space here, which a giant mole has been sleeping in.
+   A giant mole blocks the way northwest. He appears sleepy.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> fire phaser at mole
+[ < mole's lair >                                        Score: 0  Moves: 26 ]
+A dull-colored beam of common daylight shoots from the phaser to surround the giant mole.
+
+   The mole glows green.
+   Clouds of greenish-purple particles begin to steam out of the mole and the daylight beam sucks them into the phaser. "GGGGGGGRRRRRRrrrrreeeeeeeiiiiii....!" The mole looks upset, panicky -- then vanishes!
+
+> sw
+[ < long mud tunnel NE-SW >                              Score: 0  Moves: 27 ]
+
+< long mud tunnel NE-SW >
+  Long tunnel NE-SW. Can go: SW, W, NW, NE.
+  This is  a recently-dug tunnel through wet mud.
+  SW, this tunnel opens into the large irregularly-shaped mud cavern.
+  About 50 feet NE of the cavern, a branch leads W.
+  After another 50 feet, a branch leads NW.
+  Near the south opening is the remains of a mud-slide: a hump of mud on
+the floor, and a very new, still dripping, dome-shaped cavity in the
+ceiling which permits climbing over the hump.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> sw
+[ < large irregular cavern >                             Score: 0  Moves: 28 ]
+
+< large irregular cavern >
+  Obvious exits: SW, S, NE, N, W
+  This is a large, irregular-shaped mud cavern. The floor shows tracks
+of heavy recent usage and some odd prints.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> n
+[ < oak door >                                           Score: 0  Moves: 29 ]
+
+< oak door >
+  Obvious exits: S, W
+  This is a short, freshly-dug tunnel running N-S. The south end opens
+into a large irregularly-shaped mud cavern. This end was recently caved
+in but has just been cleared by a jolt which settled the collapsed mud.
+  The north end dead-ends in a small round area with one straight stone
+wall on the west side -- made of skillfully-hewn gray granite blocks.
+   A heavy, well-carved oaken door stands ajar in the west wall.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> w
+[ < coffin room >                                        Score: 0  Moves: 30 ]
+
+< coffin room >
+  Obvious exits: E, N
+  This is a large rectangular room with walls, floor, and ceiling made
+of gray stone blocks.
+   A row of upright coffins stands against the south wall.
+   At the SW corner is an ankh-shaped object.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> wait
+[ < coffin room >                                        Score: 0  Moves: 31 ]
+Suddenly the doors of the coffins open! A strong odor comes out, making breathing difficult.
+
+From each coffin, a menacing figure emerges and comes toward you. They shuffle mindlessly, dragging bandages. Now you see that they are wrapped in bandages all over.
+
+  They are mummies!
+  The mummies are coming closer! 1
+
+> wait
+Time passes...
+  "I'll save my 'turn undead' power for later." Jonathan brandishes his torch at the horrible figures. "According to my studies, mummies are very vulnerable to fire."
+
+Coughing, Duella runs for the door. "I can't take the fumes ... worse than kerosene with lead additives ... Run!"
+
+  Do you let Jonathan proceed?
+
+Yes or no?  y
+[ < coffin room >                                        Score: 0  Moves: 32 ]
+  Jonathan thrusts his torch at the closest mummy
+          ... and it explodes!
+  The explosion ignites the next mummy ... and the next ....!
+
+> n
+[ < grotto room >                                        Score: 0  Moves: 33 ]
+Your sudden dash confuses the exploding mummies, and you plunge through the door to safety.
+
+Behind you, you hear the BOOMB ... BOOMB .... BOOOMB ... BOOMBBOOMBBOOMBBOOOOMB as the remaining mummies explode.
+
+< grotto room >
+  Obvious exits: S, N
+  This empty room is lit by a faint, pale golden glow coming from a grotto
+in the south wall. Like all the rooms here, the walls are leaky and wet,
+the air humid.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> examine grotto
+[ < grotto room >                                        Score: 0  Moves: 34 ]
+PLOP! A drop of water just hit you from the leaky ceiling. Or condensation from the high humidity?
+
+> examine grotto
+[ < grotto room >                                        Score: 0  Moves: 35 ]
+  In the grotto are a wilted plant and a water can.
+
+The grotto is lined with pale yellow crystal -- it is the inside of a geode. Diffuse flourescent light shines from the crystal.
+
+> get plant
+[ < grotto room >                                        Score: 0  Moves: 36 ]
+PLOP! A drop of water just hit you from the leaky ceiling. Or condensation from the high humidity? You are now carrying the wilted plant.
+
+> get can
+[ < grotto room >                                        Score: 0  Moves: 37 ]
+You are now carrying the water can.
+
+> burn can
+[ < grotto room >                                        Score: 0  Moves: 38 ]
+At first the water can just shrinks and melts instead of burning. But finally, after it has melted down into a lump, it bursts into flame and burns warmly for a long time.
+
+The plant soaks up the warmth, its leaves straighten and brighten. "Thanks, I needed that!"
+
+> get plant
+[ < grotto room >                                        Score: 0  Moves: 39 ]
+You are now carrying the healthy plant.
+
+> s
+[ < coffin room >                                        Score: 0  Moves: 40 ]
+
+< coffin room >
+  Obvious exits: E, N
+  This is a large rectangular room with walls, floor, and ceiling made
+of gray stone blocks.
+   A row of upright coffins stands against the south wall.
+   The room is black and greasy with the remains of exploded mummies.
+   A small statue is here, shaped like an ankh.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> get statue
+[ < coffin room >                                        Score: 0  Moves: 41 ]
+You are now carrying the ankh-like statue.
+
+> n
+[ < grotto room >                                        Score: 0  Moves: 42 ]
+
+< grotto room >
+  Obvious exits: S, N
+  This empty room is lit by a faint, pale golden glow coming from a grotto
+in the south wall. Like all the rooms here, the walls are leaky and wet,
+the air humid.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> n
+[ < skeleton room >                                      Score: 0  Moves: 43 ]
+
+< skeleton room >
+  Obvious exits: N, S
+  This is a dimly-lit gray granite room with two doors: one in the south wall,
+one in the north wall.
+   Many skeletons are advancing toward you menacingly.
+  Behind the skeletons there is a rolled-up scroll.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> attack skeletons
+[ < skeleton room >                                      Score: 0  Moves: 44 ]
+At your blow, the skeleton's arm shatters -- as if it were normal dry bone. You strike again and again, smashing this skeleton to pieces -- and the next skeleton as well!
+
+The other skeletons back off as if in fear ... then slowly begin advancing again.
+
+Jonathan steps in front of the advancing skeletons and authoritatively waves his hand in the sign of the ankh.  "Undead creature, unholy creature, turn aside!"
+
+The skeletons keep coming, unaffected. Jonathan stares, his face growing white with shock, his arm still outstretched in prohibition.
+
+Unheeding, a skeleton brushes him aside. Jonathan doubles over as if in agony.
+
+> attack skeletons
+[ < skeleton room >                                      Score: 0  Moves: 45 ]
+At your blow, the skeleton's arm shatters -- as if it were normal dry bone. You strike again and again, smashing this skeleton to pieces -- and the next skeleton as well!
+
+The other skeletons back off as if in fear ... then slowly begin advancing again.
+
+Duella puts an arm around Jonathan, giving him herbs to smell. "I don't think he's injured, it seems to be emotional shock." She speaks to him very gently. "Jonathan, can you tell us ... we need to know...."
+
+Jonathan sobs in dry gasps. "I couldn't turn the skeletons! My cleric skill to Turn Undead -- did I lose that too, when the Archdeacon excommunicated me? The monastery ... my teachers ... AND my powers?" He stifles his sobs, becoming quiet and cold.
+
+  The skeletons grab at your face!  1
+
+> attack skeletons
+[ < skeleton room >                                      Score: 0  Moves: 46 ]
+A skeleton brushes your face! Suddenly strong with anger, you swing blows in all directions, sweeping skeletons aside as though they were dried weeds.
+
+Only when you have smashed all the frightening things to shattered fragments of bone does your anger abate.
+
+Duella focuses on Jonathan, one cleric to another. "What about your other cleric powers? Can you still detect evil?"
+
+Jonathan casts his Detect Evil spell in the direction of the skeletons. "No." He buries his head in his hands. "I can't feel anything! No evil, no good, no life, no un-death! It just feels like some -- machines, or something."
+
+> n
+[ < 4 door room >                                        Score: 0  Moves: 47 ]
+
+< 4 door room >
+  Obvious exits: N, S, E, W
+  This is a square room with one door in each wall. It is decorated with
+massive whole logs as rafters and pillars. They are polished and carved
+with pleasing geometrical designs.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> w
+[ < pentagram room >                                     Score: 0  Moves: 48 ]
+
+< pentagram room >
+  Obvious exit: E
+  This is a rectangular room with the long sides running E-W. It is
+panelled all over with beautiful wood carved in pleasing medallion
+designs, even the ceiling and floor.
+   At the NW corner, a large pentagram has been hastily drawn on the floor.
+   "W-W-WU-WOOF-WOOFWOOFWOOF!" A little dog yaps fiercely from the pentagram!
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+
+> jonathan, call dog
+[ < pentagram room >                                     Score: 0  Moves: 49 ]
+"--Me?" Absently, Jonathan fingers the ankh symbol he still wears around his neck. "Because he asked about the Ankh?" He sighs -- then his mouth twitches wryly. "Well, I guess he ISN'T a man of this parish.... Heeerre, doggy, good doggy!"
+
+Wagging his whole body, the little dog bounds out of the pentagram and runs to Jonathan. "W-woof! Not dog, liondog, hello hello hello!"
+
+> e
+[ < 4 door room >                                        Score: 0  Moves: 50 ]
+
+< 4 door room >
+  Obvious exits: N, S, E, W
+  This is a square room with one door in each wall. It is decorated with
+massive whole logs as rafters and pillars. They are polished and carved
+with pleasing geometrical designs.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+   A little liondog is here, sniffing the air nobly.
+
+> n
+[ < empty room >                                         Score: 0  Moves: 51 ]
+
+< empty room >
+  Obvious exits: N, S
+  This is a square room with one door in the north wall and one in the
+south wall.
+  Like the adjoining room, it is decorated with logs carved with pleasing
+designs.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+   A little liondog is here, sniffing the air nobly.
+
+> n
+[ < empty mount room >                                   Score: 0  Moves: 52 ]
+
+< empty mount room >
+  Obvious exits: NW, NE, S
+  This is a large wedge-shaped room with the long wall on the south side
+and the short wall on the north side.
+   In the center of the south wall is the remains of a generator mount.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+   A little liondog is here, sniffing the air nobly.
+
+> ne
+[ < niche room >                                         Score: 0  Moves: 53 ]
+
+< niche room >
+  Obvious exits: SW, NW
+  This is a large wedge-shaped room with the long wall on the east side
+and the short wall on the west side.
+   One tall niche in the east wall is full of green light.
+   One tall niche  in the east wall is full of gentle golden light.
+   One tall niche on the east wall is full of white light.
+   One small niche on the east wall is full of red-brown light.
+   One small niche on the east wall is full of violet light.
+   One small niche on the east wall is full of warm white-gold light.
+   A tangled mass of chains drape the NW door, perhaps holding it closed.
+   By the NW door is a multicolored cable.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+   A little liondog is here, sniffing the air nobly.
+
+> put plant in violet niche
+[ < niche room >                                         Score: 0  Moves: 54 ]
+As you move the plant near the east wall, the violet force-field reaches out and draws the plant into the violet niche.
+
+The plant opens its leaves to the violet radiance, sighing with pleasure. The violet chain on the NW door jangles loose.
+
+> jonathan, climb in white niche
+[ < niche room >                                         Score: 0  Moves: 55 ]
+Jonathan steps into the white niche. The white force field welcomes him. The white chain jangles and hangs loose.
+
+> duella, climb in green niche
+[ < niche room >                                         Score: 0  Moves: 56 ]
+Duella steps into the green niche. The green force field welcomes her. The green chain jangles and hangs loose.
+
+> mole, climb in brown niche
+[ < niche room >                                         Score: 0  Moves: 57 ]
+  The brown forcefield welcomes the little mole. //
+
+> liondog, climb in white-gold niche
+[ < niche room >                                         Score: 0  Moves: 58 ]
+  The white-gold forcefield welcomes the little liondog. //
+
+> climb in golden niche
+[ < niche room >                                         Score: 0  Moves: 59 ]
+The golden forcefield draws you into the niche with a welcoming sensation, and guides your feet to stand on the two gold circles. You feel a warm nurturing energy flowing around and through your whole body.
+
+Now you are standing facing the inner wall of the niche, you can see that the veins of the marble are carved with minute intricate patterns.
+
+From the NW wall of the room behind you, you hear a sort of chime or musical click, then a short musical jangling sound.
+
+> nw
+[ < airlock >                                            Score: 0  Moves: 60 ]
+  The chains jangle musically as you go through.
+
+< airlock >
+  Obvious exits: NW, SE
+  This is a very small empty room lined with techno material. It has one
+tight-fitting, techno-metal door in the NW, with a large square keyhole. The
+SE door is a normal heavy wooden door (with many chains on the other side),
+but lined with techno material on this side.
+   An inscription has been etched into the NW door in techno letters.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+   A little liondog is here, sniffing the air nobly.
+
+> put statue in keyhole
+[ < airlock >                                            Score: 0  Moves: 61 ]
+  You hear the techno door unlock.
+
+> get statue
+[ < airlock >                                            Score: 0  Moves: 62 ]
+You are now carrying the ankh-like statue.
+
+> nw
+[ < control room >                                       Score: 0  Moves: 63 ]
+  As you exit NW, the techno door opens and shuts with a whooosssh.
+
+< control room >
+  Obvious exits: SE, SW
+  This is a large room full of flourescent light, potted plants, no
+roof leaks, and warm dry air!!!! There is also a counter set with steaming
+bitter beveredge and sweet pastries.
+  A central table has several bowls mounted on it, each about 18-inches
+diameter.
+   A twisted, contorted corpse is here.
+   A broken cup is here.
+   Against the south wall is a very large, warm, humming device.
+   A large blue bowl is mounted on the table.
+   A large green bowl is mounted on the table.
+   A large yellow bowl is mounted on the table.
+   A large red bowl is mounted on the table.
+   A very small mole is here -- timid and ready to hide.
+   Jonathan is here, looking thoughtful.
+   Duella is here -- peering around curiously.
+   A little liondog is here, sniffing the air nobly.
+
+> search corpse
+[ < control room >                                       Score: 0  Moves: 64 ]
+  Searching the corpse, you find an amulet and a scroll.
+
+> fire phaser at amulet
+[ < control room >                                       Score: 0  Moves: 65 ]
+  The amulet crumbles to dust -- then vanishes in orange smoke!
+
+> ask mole about bowls
+  "Would you please set me in the blue bowl?" the mole requests.
+
+Yes or no?  y
+[ < control room >                                       Score: 0  Moves: 66 ]
+You set the mole in the bottom of the bowl. The hologram figures continue their movement undisturbed
+
+The mole squints, sniffs, examines the ground close-up. Gradually his movements slow, become sleepy. He growls, cuffs at the hologram figures. "Better get me qoutiem mbalkjpeoif lijgoewj grruppptptRRRFFF!"
+
+Hastily Duella removes him from the bowl. He growls, cuffs her fingers -- then blinks and comes back to normal.
+
+"Qluteoi mobiaerpf oh good grief what was I doing? --Of course, in the bowl I was a Giant Mole, now that I'm smart again I understand. --I'm sorry, did I hurt you?"
+
+Laughing, Duella assures him that she was not hurt this time. The mole says: "Use the blue bowl, the peninsula." "Why?" "Giants can run, new land, clean pearl, Sir Invers!" he explains patiently. "Oh."
+
+> ask mole about bowls
+[ < control room >                                       Score: 0  Moves: 67 ]
+The mole says: "Use the blue bowl, the peninsula." "Why?" "Giants can run, new land, clean pearl, Sir Invers!" he explains patiently. "Oh."
+
+> put statue in blue bowl
+As you lift the statue over the table, a strong force field seems to grab it and try to pull it into the nearest bowl. Automatically you resist. As you shift position and move the statue about, you find that all the bowls seem to have an equal pull.
+
+You wrench the statue back, set it on the floor, catch your breath. The pull is so strong, that once you set the statue into a bowl, your choice would be permanent.
+
+  As with the rings -- you have to be right the first time!
+
+  Do you proceed?
+
+Yes or no?  y
+  Which bowl are you placing the statue in?
+
+1 blue bowl   2 green bowl   3 red bowl   4 yellow bowl    5 - abort
+
+Enter a number: 1
+[ .....                                                  Score: 0  Moves: 68 ]
+Passing through the holograms without affect, the statue THUDDDDs into place, upright in the center of the bowl  -- then vanishes. For the moment, the tiny holograms in the bowl continue their movement undisturbed.
+
+HrrruuuummMMMMMM. The large device in the south side of this room begins revving. The room shakes, the strong gray stone walls bow but hold together. The SE door swings wildly open and shut -- through it you see that the rooms beyond are moving with this room.
+
+With a tearing, sllurrrppping sound, you feel the whole dungeon tear itself from the mud, moving north, then turning west, then south, then upwards.
+
+Suddenly resistance ceases, the building pops upward quickly, tilts 90%. The floor has become a wall, the south wall has become the floor.
+
+The building pauses as if floating -- then, with a shudder of revulsion and relief, the flying dungeon shakes itself like a wet dog!
+
+Everything in the room which wasn't attached shakes and slides down and away.
+
+Holding onto the table to steady yourself, you see a strange sight in the red bowl. Along with the tiny hologram raindrops falling onto the 'mesa' from the sky which must be above it -- now tiny holograms of solid objects are falling too: coffins, skeleton bones, people clothed in black robes, in green robes....
+
+Explosive shells and globs of mud fall too: some detonate harmlessly in the air, some FITTTZZZZ! as they hit the wet muddy mesa.
+
+The tiny villagers on the mesa look up, point, smile.... A group of Ankh-monks cast a spell on a falling black-robed figure, slowing his fall, gather round him in welcome.
+
+Then smiles fade -- as a giant shadow shaped like an Ankh floats over the mesa and away without stopping.
+
+Wildly gesturing upwards, the Mayor chases across the mesa shouting: "Stop, thief!!!"
+
+In the wall which was formerly the ceiling, gray stones slide apart, revealing a giant window. Outside you see clearing stormclouds and a view of the mesa below.
+
+You have a smooth flight to Upton. The Great Ankh flies straight to the peninsula, floats down toward the ball-field....
+
+The ball-players and spectators look up, run away.... (A few of them rub their eyes, roll dice, look again.... THEN run away!) The Great Ankh settles directly on the ball-field, massively CLICCKKKING into place. The ground shivers, then calms as if in relief and welcome. Sir Invers rushes out of his mansion, followed by a very elderly, black-robed Father of the Ankh. Years of stress seem to fall away from the Father as the city people gather round the Great Ankh. The crowd begins kneel to him and he blesses them -- but his main attention is focussed toward you. "Ah, my child! How wonderfully you have served us all!" The Father hugs your shoulders. "The Great Ankh is safe, it can benefit so many people here, and we are free from the karma of causing damage to the forest--." Staring up at the gigantic Great Ankh, Sir Invers stammers: "Holy Father--. My pardon. I -- my uncle's will, my dreams--. But this Ankh is a holy relic, now I can feel its power. My pardon for having thought of, er, commercializing it. But it is sitting on my land, so, er--" The Father beams at him. "Even commercialization can be turned to good -- by the power of the Great Ankh. To build a great lodging house in the shadow of the Great Ankh is a good thing. Many can come and feel its influence, great councils can find safety from undead. My priests can study and practice in the libraries of the capitol. And to great good use we will put the percentage of profit which you will doubtless donate us--" "Ah, er, of course. Well--" Sir Invers turns to you and says heartily. "Young man, you have served me beyond all expectations. Your reward will be increased five-fold, and I will see that you never lack suitable heroic employment." He thumps you on the back and hands you an embroidered purse heavy with gold. "See me tomorrow for the details, but now -- be off and celebrate!"
+
+"Come on!" Duella takes your hand and draws you away from the crowd, toward a small park where neat flowerbeds surround a blossoming chestnut tree. "All is well, this is wonderful! We have got those fools out of the forest forever, good riddance!"
+
+She casts a spell, knocks on the bark of the tree, and a door opens in its side: a magic portal into the ferny, mossy banks of Broceliande.
+
+"We'll tell the Druids of the Glade, they'll send word to Jonathan and the village Fathers that the feud is over!" She grins -- looking very pretty now that the stress is over. "Come on -- let's go home and relax!"
+
+                               * * * * * *
+             Congratulations! You have won the 6-star ending!
+
+Your score is 0 (out of 0 possible).
+You have visited 27 locations (out of 56 in the game)
+
+.....
+
+  This game is over ....
+  More adventures in the World Of Delos are possible (and maybe Arduin).
+  Please enter the number of your choice:
+      1  Read registration info
+      2  Read DragonTree catalog
+      3  Exit (to America, DOS, or whatever you call it)
+
+> 3
+  Farewell! .... May the gods speed your return to Delos!
+
+Your score is 0 (out of 0 possible).
+You have visited 28 locations (out of 56 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

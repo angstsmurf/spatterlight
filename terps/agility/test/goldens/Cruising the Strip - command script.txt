@@ -1,0 +1,42 @@
+# The cab only comes once you wear exactly the leather outfit and hold the wallet.
+wear whip
+wear leather jacket
+wear blue jeans
+wear white tshirt
+get wallet
+look
+# The bars only take money you carry loose, not inside the wallet.
+open wallet
+get money
+n
+nw
+w
+w
+w
+get lighter
+e
+e
+e
+se
+s
+buy cigarettes
+n
+nw
+w
+w
+buy drink
+# The groupie in the Renegades restroom is worth 50 points and tags along.
+s
+n
+w
+s
+s
+buy drink
+n
+n
+n
+e
+nw
+light cigarette
+look
+quit

@@ -1,0 +1,303 @@
+
+Loading game...
+
+                     ╔═══════════════════════════════╗
+                     ║                               ║
+                     ║   CHRISTIAN TEXT ADVENTURE    ║
+                     ║         by Bob Nance          ║
+                     ║                               ║
+                     ║  (C) 1986 NEWLIFE SOFTWARE    ║
+                     ║  NEWLIFE BBS    601-627-5582  ║
+                     ╚═══════════════════════════════╝
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the gamep
+
+You find yourself in a bright white room, alone.  The only sound you hear is the sound of your own breathing, which is now much faster than normal. You find that you are wearing armor, which is light and makes no noise when you move.  The helment and breastplate seem unusually well-made and ageless!  Someone probably paid a very high price for this stuff!  You almost feel invincible, but you are still unsure of your surroundings.
+
+There is only one door, but there is no doorknob!  There is a clear panel on the floor in front of the door.   The door extends all the way to the ceiling, which looks about 20 feet up.  The door seems to be made of something very strong, but of a material that you have never seen before.
+
+As you cautiously step forward onto the panel, you wonder why the door does not open when suddenly, there appears in front of you a large leather bound book.  It is much larger than any book that you have ever seen, in fact, everything here seems larger than usual!
+
+[Press any key...]
+o
+
+[ WHITE ROOM                                              Score: 1  Moves: 0 ]
+You are in a bright white room.  There is a door at the north end.
+       There is a gold plaque on the wall by the door.
+       There is a soft leather book here.
+       There is a computer here.
+
+> open book
+[ WHITE ROOM                                              Score: 4  Moves: 1 ]
+You have opened the book.
+Inside, you see the following:
+       The Sword (of the Spirit) is here.
+       The Shield (of Faith) is here.
+       There is a Lamp here.
+
+> get book
+[ WHITE ROOM                                              Score: 4  Moves: 2 ]
+You pick up the leather book.
+
+> push computer
+[ S END OF CORRIDOR                                       Score: 4  Moves: 3 ]
+As soon as your finger touches the keyboard, the door on the north wall slides upward into the ceiling.  As you step through onto the glass panel on the other side, the door closes behind you noiselessly, and locks.
+
+You are at the South end of a long white corridor.  At the north end of the corridor is an intense white light.  South of you is a white door.  You are standing on a clear panel.
+
+> n
+[ MIDDLE OF CORRIDOR                                      Score: 4  Moves: 4 ]
+You are in the middle of a well-lit corridor, leading north and south. Ahead you see a very bright light.  The light at the north end of the hall is emitting a pleasant warmth.  There is are exits to the north, south, and east.
+
+> e
+[ STUDY                                                  Score: 10  Moves: 5 ]
+You are in a room just east of the north-south corridor.  There is a desk
+in the corner of the room.  There is an exit to the east and to the west.
+       There is a wooden desk here.
+          There is a drawer here. (in the desk)
+       There is an old newspaper here.
+       There is an old magazine here.
+
+> open drawer
+[ STUDY                                                  Score: 10  Moves: 6 ]
+You have opened the drawer.
+Inside, you see the following:
+       There is a small ivory key here.
+       There is a small black card here.
+
+> get key
+[ STUDY                                                  Score: 10  Moves: 7 ]
+You pick up the white key.
+
+> get card
+[ STUDY                                                  Score: 10  Moves: 8 ]
+You pick up the black card.
+
+> e
+[ WHITE ACCESS ROOM                                       Score: 4  Moves: 9 ]
+This room is very spacious.  At one end is a white access transporter.
+Beside the transporter is a round pad.  There is one exit to the west.
+       There is a white access transporter here.
+
+> turn key
+[ GREY STONE ROOM                                        Score: 4  Moves: 10 ]
+The circular pad that you are standing on is showered with bright light from above for a few seconds.  There is a low droning sound from the pad itself for a brief moment, then suddenly the light disappears and there is complete silence.  You realize that you are in a different room because the walls are now grey!  In addition, you seem to have gone back in time, because the appearance of the room, except for the transporter, seems to be very old.
+
+You are in a large grey room.  The walls appear to be made with large
+grey stones, similar to what you might find in a castle.  At one end
+is a round pad. There is one exit to the west.
+     A large wolf is here, growling. The light reflects a tag below his neck.
+
+> kill wolf with sword
+[ GREY STONE ROOM                                        Score: 4  Moves: 11 ]
+You kill the wolf; it vanishes in a cloud of red smoke.
+
+> get sword
+[ GREY STONE ROOM                                        Score: 4  Moves: 12 ]
+You pick up the golden sword.
+
+> w
+[ TABLE ROOM                                             Score: 4  Moves: 13 ]
+This is a room completely built of wood.  The walls are carved with
+detailed scenes of chivalry... of Knights in battle, of damsels in
+distress, of slain dragons. Obviously, this room was once, and perhaps
+still is, very important.
+       There is a large table here.
+       A suit of armor is standing by the door.
+       In one hand of the suit of armor is a huge axe.
+       The suit of armor has a silver facemask.
+
+> w
+[ CASTLE JUNCTION                                        Score: 4  Moves: 14 ]
+You are in the middle of a North South Corridor.  There are exits to the north, south, east, and west.
+
+> n
+[ NORTH CASTLE CORRIDOR                                  Score: 9  Moves: 15 ]
+You are at the North end of a North South Corridor.  The only exit is to
+the South.
+       The silver Rod (of Truth) is here.
+
+> get rod
+[ NORTH CASTLE CORRIDOR                                  Score: 9  Moves: 16 ]
+You pick up the silver rod.
+
+> s
+[ CASTLE JUNCTION                                        Score: 9  Moves: 17 ]
+You are in the middle of a North South Corridor.  There are exits to the north, south, east, and west.
+
+> w
+[ ENTRANCE HALL                                          Score: 9  Moves: 18 ]
+You are in the Throne Room entrance hall, just west of the North South Corridor. There are exits to the east and to the west.  This room was apparently used as a waiting area.  There is a red carpet across the floor from the east door to the west door.  There are some comfortable looking pillows around the room.
+
+> w
+[ THRONE ROOM                                            Score: 9  Moves: 19 ]
+You are in a throne room.  It is adorned with a red carpet up to the throne
+which is made of old oak and padded in royal blue.  The walls are made of
+oak and are carved with intricate scenes of knights in battle, apparently
+during the Crusade.  Behind the throne, you notice an exit to the west.
+       There is a gold scepter here.
+
+> get scepter
+[ THRONE ROOM                                            Score: 9  Moves: 20 ]
+You pick up the royal scepter.
+
+> w
+[ DARK STONE ROOM                                        Score: 9  Moves: 21 ]
+This room, just west of the Throne Room, is made of huge stones.  There
+is a door to the west.  In front of the door, there is a small hole in the
+floor.
+       There is a small hole in front of the door.
+
+> drop scepter
+[ DARK STONE ROOM                                        Score: 9  Moves: 22 ]
+You drop the scepter.
+
+> turn scepter
+[ MIRROR ROOM                                           Score: 17  Moves: 23 ]
+As you turn the scepter so that the lion's head faces the door, the door slides into the ceiling.  As you step over to the other side of the door, it closes behind you silently.
+
+This room is unusual, it looks completely covered with mirrors... on each
+wall, on the ceiling and on the floor.  There is a pedistal in the middle
+of the room.  The door you came through to the east appears to be the only
+door in the room.
+       A small coin is here.  It has writing on it.
+       There is a huge diamond here.
+
+> get coin
+[ MIRROR ROOM                                           Score: 17  Moves: 24 ]
+You pick up the small coin.
+
+> turn diamond
+[ HIDDEN ROOM                                           Score: 34  Moves: 25 ]
+When you turn the diamond, a hidden door on the west wall of the room opens slowly.  You enter the room cautiously until your eyes become accustomed to the change in light.  This room appears to be a secret room, obviously used for hiding, or escape, but from what?
+
+This is a small dark room.  There are baskets and a couple of poles near
+one wall.
+       There is a heavy stone here.
+       The Staff (of Righteousness) is here.
+       The Sling (of David) is here.
+       There is an open basket lying on the floor to the right.
+       A hissing snake is near the basket, about to strike you.
+
+> kill snake with rod
+[ HIDDEN ROOM                                           Score: 34  Moves: 26 ]
+You kill the snake; it vanishes in a cloud of red smoke.
+
+> get rod
+[ HIDDEN ROOM                                           Score: 34  Moves: 27 ]
+You pick up the silver rod.
+
+> get staff
+[ HIDDEN ROOM                                           Score: 34  Moves: 28 ]
+You pick up the wooden staff.
+
+> get sling
+[ HIDDEN ROOM                                           Score: 34  Moves: 29 ]
+You pick up the leather sling.
+
+> push stone
+[ TOP OF STAIRS                                         Score: 34  Moves: 30 ]
+You start to push the stone over to see if there is anything under it, but as soon as you touch it, you hear a door slowly creak open to the west of you.  The door that opened had not been visible to you before.  As you step through it, it slams behind you with a heavy (and final sounding) thud.
+
+It is dark. You can't see anything.
+
+> light lamp
+[ TOP OF STAIRS                                         Score: 34  Moves: 31 ]
+The lamp is now lit.
+
+> d
+[ MIDDLE OF STAIRS                                      Score: 34  Moves: 32 ]
+You are somewhere in the middle of a winding stairway.  This stairway has
+been here a long time and some of the steps crumble as you step on them.
+The steps are narrow, so you must watch closely.
+       A black bat hits you, trying to make you fall to your death.
+
+> kill bat with coin
+[ MIDDLE OF STAIRS                                      Score: 34  Moves: 33 ]
+You kill the bat; it vanishes in a cloud of red smoke.
+
+> get coin
+[ MIDDLE OF STAIRS                                      Score: 34  Moves: 34 ]
+You pick up the small coin.
+
+> d
+[ BOTTOM OF STAIRS                                      Score: 34  Moves: 35 ]
+You are at the bottom of a winding stairway which leads upward.  There is an exit to the east.
+
+> e
+[ BLACK ACCESS ROOM                                     Score: 34  Moves: 36 ]
+You are in a room with black walls.  At one end is a white circular pad.
+Next to the pad is a black access module which seems to be surrounded by
+a blue glow about one inch from the surface, as if it contained a
+tremendous amount of energy. There is one exit to the west.
+       There is a black access module here.
+
+> push card
+[ WHITE ACCESS ROOM                                     Score: 34  Moves: 37 ]
+You are surrounded with blue light from above for about 5 seconds. A low sound vibrates the pad beneath your feet and then suddenly all is quiet and the light disappears.  You are now in a different room and the black access module is gone.  The walls of this room are white.  This room looks identical to the white transporter room that you used earlier, with one very important exception, it is much SMALLER.  But, of course, the other alternative is that you have GROWN since you have been here!!!
+
+This room is very spacious.  At one end is a white access transporter.
+Beside the transporter is a round pad.  There is one exit to the west.
+       There is a white access transporter here.
+
+> w
+[ STUDY                                                 Score: 40  Moves: 38 ]
+You are in a room just east of the north-south corridor.  There is a desk
+in the corner of the room.  There is an exit to the east and to the west.
+       There is a wooden desk here.
+          There is a drawer here. (in the desk)
+       There is an old newspaper here.
+       There is an old magazine here.
+
+> get newspaper
+[ STUDY                                                 Score: 40  Moves: 39 ]
+You pick up the old newspaper.
+
+> get magazine
+[ STUDY                                                 Score: 40  Moves: 40 ]
+You pick up the old magazine.
+
+> w
+[ MIDDLE OF CORRIDOR                                    Score: 40  Moves: 41 ]
+You are in the middle of a well-lit corridor, leading north and south. Ahead you see a very bright light.  The light at the north end of the hall is emitting a pleasant warmth.  There is are exits to the north, south, and east.
+
+> n
+[ N END OF CORRIDOR                                     Score: 40  Moves: 42 ]
+This is the north end of a long corridor. You have come to an archway through
+which you see nothing but light.  You cannot even see the floor on the other
+side of the arch.
+       Over the arch is an ancient sign.
+       A roaring lion is here, about to kill you.
+
+> kill lion with staff
+[ N END OF CORRIDOR                                     Score: 40  Moves: 43 ]
+You kill the lion; it vanishes in a cloud of red smoke.
+
+> get staff
+[ N END OF CORRIDOR                                     Score: 40  Moves: 44 ]
+You pick up the wooden staff.
+
+> n
+[ CLOUD                                                 Score: 40  Moves: 45 ]
+You are FALLING!!!  Time stands still, as each moment seems to last an
+eternity.
+       There is an angel here, smiling at you.
+
+> d
+[ THE_END                                               Score: 40  Moves: 45 ]
+Finally, your eyes open, and you realize you have been dreaming at the computer again.
+
+***** You have won! *****
+
+Your score is 40 (out of 40 possible).
+You have visited 21 locations (out of 24 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>
