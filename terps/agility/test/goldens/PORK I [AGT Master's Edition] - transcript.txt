@@ -1,0 +1,2450 @@
+
+Loading game...
+
+        +---------------------------------------------------------+
+        |       PORK I: The Great Underground Sewer System        |
+        |                                                         |
+        |             Copywronged 1988, Version -4.26             |
+        |                                                         |
+        |               Original author is Unknown                |
+        |                                                         |
+        | Converted to AGT and greatly expanded by David Malmberg |
+        +---------------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+This game is being executed by:
+
+    AGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2
+    Copyright (C) 1996-1999,2001 by Robert Masenten
+    Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+This adventure, PORK I, is a parody of ZORK I, THE GREAT UNDERGROUND EMPIRE which was written by 'Diabolical' Dave Lebling and 'Maniacal' Marc Blank and originally published by Infocom in 1981.  ZORK I has sold more copies than any other adventure game (and probably more copies than any other program -- period).  It is truly a classic!  In writing PORK, I have tried to retain some of the cleverness, low cunning, and humor of ZORK -- while poking a little good-natured fun at it.
+
+You do not need to have played ZORK to enjoy PORK.  However, previous experience with ZORK may give you some clues for solving some of PORK's puzzles -- then again, it may not.
+
+[Press any key...]
+
+[ West of House                                           Score: 0  Moves: 0 ]
+
+West of House
+You are west of the house.  The house has a boarded front door.  Paths lead
+north and south.
+   A mailbox without a lid (which probably was take by vandals) is here.
+      There is a letter addressed to you.
+
+> south
+[ South of House                                          Score: 0  Moves: 1 ]
+
+South of House
+You are south of the house.  There is nothing of interest here, except for the house and trails leading east, west and south.
+
+In the distance, you can hear the chirping of a song bird.
+
+> south
+[ Thick woods                                             Score: 0  Moves: 2 ]
+
+Thick woods
+You are in the midst of a thick woods.  The ground is damp with dew.  The
+air is chilly and you shiver from the cold.  The only path leads north --
+back the way you came.
+   There are large trees here.
+   There are a lot of leaves on the ground all around you.
+
+> climb tree
+[ Top of Tree                                            Score: 10  Moves: 3 ]
+You struggle up branch by branch till you reach the tallest part of the tree.
+
+Top of Tree
+You are perched somewhat precariously on a limb near the top of a tall tree.
+   There is a bird's nest here.
+      You see a golden egg.
+
+> get egg
+[ Top of Tree                                            Score: 10  Moves: 4 ]
+You are now carrying the golden egg.
+
+> down
+[ Thick woods                                            Score: 10  Moves: 5 ]
+
+Thick woods
+You are in the midst of a thick woods.  The ground is damp with dew.  The
+air is chilly and you shiver from the cold.  The only path leads north --
+back the way you came.
+   There are large trees here.
+   There are a lot of leaves on the ground all around you.
+
+> north
+[ South of House                                         Score: 10  Moves: 6 ]
+
+South of House
+You are south of the house.  There is nothing of interest here, except for the house and trails leading east, west and south.
+
+In the distance, you can hear the chirping of a song bird.
+
+> east
+[ East of House                                          Score: 10  Moves: 7 ]
+
+East of House
+You are east of the house.  There is a house to the west (with a broken window smashed by a baseball leading in), and paths to the north, south, and east.
+
+> west
+[ Inside House                                           Score: 10  Moves: 8 ]
+
+Inside House
+You are inside of the house, which seems very beaten down.  There is a smashed
+window leading to the east (probably broken by a baseball).
+   There is a closed trapped door here.
+   There is an open bank vault here.
+      You see a book entitled "PORK Guidebook".
+   There is a wooden table against one wall.
+   There is a hand gun here. ( on the table )
+   You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
+   There is a giant rabbit's foot here. ( on the table )
+
+> put egg in vault
+[ Inside House                                           Score: 10  Moves: 9 ]
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 1 treasure(s) so far out of a total of  13.'
+
+> open trap door
+[ Inside House                                          Score: 10  Moves: 10 ]
+Oh, sorry about that -- I meant to say 'trap' door!  Anyway, it opens revealing a plush carpeted stairway leading down into a smelly cellar.
+
+> down
+[ Smelly Cellar                                         Score: 10  Moves: 11 ]
+You hear the sound of the door slamming shut behind you and the bolt being locked in place.  You are now trapped in the smelly cellar.  No wonder, it was called a 'trapped door'.
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are
+bare.  There is a passage leading north (where the reek is coming from).
+Besides smelling awful, the northern passage looks quite dark and foreboding.
+Stairs lead up to a 'trapped' door.
+   There is a shiny brass lamp nearby.  It is off.
+
+> get lamp
+[ Smelly Cellar                                         Score: 10  Moves: 12 ]
+You are now carrying the brass lamp.
+
+> turn on lamp
+[ Smelly Cellar                                         Score: 10  Moves: 13 ]
+Your lamp is now shining brightly!
+
+> north
+[ Smelly Corridor                                       Score: 10  Moves: 14 ]
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south. The passage to the north leads into darkness.  A very strong odor is coming from the north.
+
+> north
+[ Sumo Room                                             Score: 10  Moves: 15 ]
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   There is a huge (10000 pound) sumo wrestler here!
+
+> z
+[z -> wait]
+[ Sumo Room                                             Score: 10  Moves: 16 ]
+Time passes...
+
+> kill sumo
+[ Sumo Room                                             Score: 10  Moves: 17 ]
+Attacking with your bare hands is worse than not doing anything at all - you can slip and fall under the sumo.  Bring a weapon next game, jerk.
+
+The sumo looks at you.  You scream in agony, and bash your head against a wall.
+
+> kill sumo
+[ Sumo Room                                             Score: 10  Moves: 18 ]
+Attacking with your bare hands is worse than not doing anything at all - you can slip and fall under the sumo.  Bring a weapon next game, jerk.
+
+The sumo, trying to avoid looking at your face, doesn't attack.
+
+> kill sumo
+[ Sumo Room                                             Score: 10  Moves: 19 ]
+The sumo, in a great rage, accidentally sits on himself.  Needless to say, he dies.  Nice work.
+
+> east
+[ E-W Passage                                           Score: 10  Moves: 20 ]
+
+E-W Passage
+You are in an East-West passage.  There is a large sign here that says `Get a
+piece of the rock' - but you, puzzled, can't see any rock here.
+   There are some dead batteries here.  They look very old and are corroded.
+
+> east
+[ Junction                                              Score: 10  Moves: 21 ]
+
+Junction
+You are at the junction of four corridors.  An ad on the wall reads `Buy your
+new solar powered lantern today!  Never need batteries again!'  There are
+passages leading north, south, east, and west.  There seems to be a VERY long
+corridor to the south, and from the east you can hear a horrible noise, like
+someone torturing a cow.
+   There are some matches here.
+
+> east
+[ Loud Room                                             Score: 10  Moves: 22 ]
+
+Loud Room
+You are in the loud room.  There is a heavy metal band playing here. You notice one of them has an electric guitar.  There is a huge speaker in the corner.
+
+> pull plug
+[ Loud Room                                             Score: 20  Moves: 23 ]
+You do it, and the heavy metal band goes into shock because their music is not blaring.  They all drop what they are carrying and run away frantically.
+
+Loud Room
+You are in the loud room.  You can see the set-up of a heavy metal band here,
+but they are not in sight.  There is a huge speaker in the corner of the room.
+There are exits to the east and to the west.
+   There is an electric guitar here.
+
+> get guitar
+[ Loud Room                                             Score: 20  Moves: 24 ]
+You are now carrying the electric guitar.
+
+> east
+[ Loud Room                                             Score: 10  Moves: 25 ]
+A mean, cruel, small, sadistic, and all around bad-kind-of-guy tax collector walks into the room, and taxes you on paying taxes.  He carries off all your valuables in exchange for not being taxed.
+
+> east
+[ Triangular Room                                       Score: 10  Moves: 26 ]
+
+Triangular Room
+This is a strange triangular shaped room with passages leading off in all directions.  Several of them have unfortunately been blocked by a recent cave-in.  At a point equal-distant from the room's vertices, there is a triangular staircase leading down.  Even though you shine your lantern down the stairwell you are unable to see the bottom.
+
+> down
+[ On the Stairs                                         Score: 10  Moves: 27 ]
+You step on to the staircase and begin to climb down.  You climb down for a long, long time.  You are getting warmer and quite tired.  You pause to rest.
+
+On the Stairs
+You are on the stairs.  You can see a room far above you.
+
+> down
+[ On the Stairs                                         Score: 10  Moves: 28 ]
+You resume your climb down.  Down and down you go, round and round you go, in a spin, lovin the spin your in, under that old black magic ... called love, etc....
+
+It is quite warm here.  Once again, you pause to rest.
+
+On the Stairs
+You are on the stairs.  The stairs seems to go on endlessly both above and below you.
+
+> down
+[ On the Stairs                                         Score: 10  Moves: 29 ]
+You resume your climb down.  It is really getting hot here.  Once again, you pause to rest.
+
+On the Stairs
+You are on the stairs.  The stairs seems to go on endlessly both above and below you.
+
+> down
+[ On the Stairs                                         Score: 10  Moves: 30 ]
+You resume your climb down.  It is really getting hot here.  Once again, you pause to rest.
+
+On the Stairs
+You are on the stairs.  The stairs seems to go on endlessly above you.  Far below, you can just make out a room where the stairs end.
+
+> down
+[ Gates of Hell                                         Score: 10  Moves: 31 ]
+With the end in sight, you make one last effort to finish these !@#$%^&ing stairs.  You can hardly stand the heat.  Finally, you reach the bottom.
+
+Gates of Hell
+You are outside a large gateway.  Above the gateway there is a large plaque which is inscribed:
+
+   Abandon every HELP all ye who enter here!
+
+The gate is closed.  Through it you can see flames and hear cries of great
+pain and agony.  It is incredibly hot!  The heat seems to be coming from
+beyond the gate.  Stairs lead up.
+   There is an old rusty bell here.
+
+> ring bell
+[ Gates of Hell                                         Score: 25  Moves: 32 ]
+A few moments after you ring the bell, you hear a voice cry out, "Hold your
+horses, I'm coming........damn tourists..."  A little old man in a red velvet
+suit appears on the other side of the gates.  He produces a key from a pocket
+of his coat and unlocks the gate.
+
+"Welcome to the 12592nd level of Hell.  My name is Fred and I will be your guide for today's tour", he says.
+
+"This level of Hell is reserved for Adventure game writers.  Here, we specialize in giving these cruel people some of the same kind of torment that they gave to those unfortunates that played their fiendish creations.  It doesn't matter that the game players played willingly -- in their quest for masochistic pleasures.  No!  No!  No!  Just because the victim is foolish enough to think he or she is enjoying the experience, doesn't make the crime any less heinous.  These wicked Adventure game writers were no better than drug pushers preying on the mental weaknesses of Adventure junkies."
+
+"Remember, as you tour this level of Hell that these people deserve their eternal torment!  They are just being repaid for the misery they have give to others.  Do not pity them.  Save you pity for their unfortunate victims!"
+
+With that introduction finished, Fred begins the tour.  You follow him down a long winding path.  You finally stop by the edge of a cliff.  In the distance below you is a dark labyrinth of high thorny hedges.  In the middle of the labyrinth, you can see two figures groping along the hedge walls.  As they reach out to touch the hedges, they recoil in pain from touching the thorns.
+
+Fred chuckles.  "That is Will Crowther and Don Woods.  They started it all by writing the first Adventure game -- called simply ADVENTURE.  They are now doomed to search in the dark through a maze of twisty little passages.  They are trying to find the vending machine to buy some batteries for their lantern.  They will search forever -- in vain.  A fitting punishment, don't you agree?"
+
+Fred chuckles again and wanders down the path to the north.  After a few minutes you arrive at a pleasant sunny meadow.  Off to the south at the edge of the meadow is a swampy area.  In the middle of the swamp, buried in the mud is a very strange sight.  A bearded man is trapped under a sleeping dragon. He alternates between trying to wake the dragon and trying to dig himself free in the mud.  He continues to struggle, but to no avail.
+
+Fred explains, "That is Scott Adams.  He wrote ADVENTURELAND, PIRATE ADVENTURE and many, many others.  His Adventure games were the first written for microcomputers.  Now, he is getting a taste of his own medicine."
+
+"Let's move on."  Fred proceeds to walk to the east.  The ground rises gently until you find yourself overlooking a deep chasm.  On one side of the chasm you see a man.  Directly across from him is a woman.  Both are shouting secret words with very hoarse voices.  They continue to shout out every silly word imaginable.  There doesn't seem to be any result from their efforts except their voices get hoarser.
+
+"Ken and Roberta Williams.  They wrote THE WIZARD AND THE PRINCESS, and KING'S QUEST I, II, III, IV, V, VI, VII, VIII, etc." explains Fred.  "After they discover the correct secret word, Artichoke, they will get to ride in a leaky boat with no way to fix the leak."  He chuckles again.
+
+You follow Fred as he continues on the path to the south.  You finally come to an old house and enter through a broken window (sound familiar?).  Fred lifts a rug, brush aside some leaves and you both peek into a dark room through a small grate.  Below, you see two men trapped in a brick-walled room.  There are no doors or windows in the room.  The only exit is the grate and it is locked on the outside.  However, even if the grate was unlocked it would do no good, as both men are too big to fit through the grate.
+
+"The only way out of the room is by saying the word 'Ahriman'.  Ahriman was one of the gods of Zoroastrian mythology", Fred whispers.  "After they figure that one out, we have some really hard puzzles for them.  They are Dave Lebling and Marc Blank.  They wrote the ZORK series.  You know those, of course, -- ZORK I, ZORK II, ZORK III, ZORK ZERO, BEYOND ZORK, INSIDE ZORK,
+OUTSIDE ZORK, UNDER ZORK, SON OF ZORK, RETURN TO ZORK, BRIDE OF ZORK, 2ND
+COUSIN OF ZORK, ZORK MINUS 47, IN SEARCH OF ZORK, ZORK'S REVENGE, ZORK -- THE
+SEQUEL, THE HITCHHIKER'S GUIDE TO ZORK, NIGHT OF THE LIVING ZORK, THE
+ESSENTIAL ZORK, THE NON-ESSENTIAL ZORK, ZORK TRIVIA, ZORK CONFIDENTIAL, THE
+VALLEY OF ZORK, IT CAME FROM ZORK, TALES OF ZORK, THE CREATURE FROM ZORK, ZORK
+UNCHAINED, ZORK OBSERVED, THE COMPLEAT ZORK, et al.  For all the pain they have caused Adventure game players, these two deserve some really terrible punishment, but there are some things that are even too nasty and gross for Hell."
+
+Fred puts the leaves back over the grate, puts the rug over the leaves, and then leads you outside the house.  You continue the tour for the remainder of the afternoon.  Finally, exhausted, you return to the entrance gate.
+
+"Well, I hope you have enjoyed the tour of level 12592 of Hell.  And remember, those fiends deserve their fate or worse.  Don't pity them.  Instead, pity their victims -- those poor misguided Adventure game players who can't kick their evil habits!", Fred concludes.
+
+He shakes your hand, says good bye, opens the gate for you to leave and then locks it behind you.  You find yourself back outside the gate to Hell.  Fred disappears down the path on the other side.
+
+> up
+[ Triangular Room                                       Score: 25  Moves: 33 ]
+You step on to the stairs and begin to climb up.  It seems like a very easy climb and you don't even have to pause to rest.  You notice that it seems to get cooler as you climb.  Finally, you reach the top of the stairs almost refreshed for your little bout of exercise.  (One of the wonders of Adventure Games is that they need not be logical, consistent or fair.  Sometimes, this works to the player's advantage -- like now.)
+
+Triangular Room
+This is a strange triangular shaped room with passages leading off in all directions.  Several of them have unfortunately been blocked by a recent cave-in.  At a point equal-distant from the room's vertices, there is a triangular staircase leading down.  Even though you shine your lantern down the stairwell you are unable to see the bottom.
+
+> west
+[ Loud Room                                             Score: 25  Moves: 34 ]
+
+Loud Room
+You are in the loud room.  You can see the set-up of a heavy metal band here, but they are not in sight.  There is a huge speaker in the corner of the room. There are exits to the east and to the west.
+
+> west
+[ Junction                                              Score: 25  Moves: 35 ]
+
+Junction
+You are at the junction of four corridors.  An ad on the wall reads `Buy your
+new solar powered lantern today!  Never need batteries again!'  There are
+passages leading north, south, east, and west.  There seems to be a VERY long
+corridor to the south, and from the east you can hear a horrible noise, like
+someone torturing a cow.
+   There are some matches here.
+
+> south
+[ LONG Corridor                                         Score: 25  Moves: 36 ]
+
+LONG Corridor
+You are at the north end of a long corridor.  The end is not visible to the south.  You can go south, further into the corridor, or north to the junction.
+
+> south
+[ LONG Corridor                                         Score: 25  Moves: 37 ]
+You set off on the long journey south, and walk for about an hour.
+
+LONG Corridor
+You are in the middle of an extremely long corridor.  It extends forever to the north and to the south.  Besides that, this place is pretty boring.
+
+> south
+[ LONG Corridor                                         Score: 25  Moves: 38 ]
+After a brief pause for rest, you set off to the south and travel for a while.
+
+LONG Corridor
+You are at the south end of the monstrous corridor.  This is a really boring
+place, because hardly anyone has the persistence necessary to walk the entire
+corridor.  The corridor looms to the north, and a room lies to the south.
+   There are some old, ugly, dirty tennis shoes here.
+
+> wear tennis shoes
+[ LONG Corridor                                         Score: 25  Moves: 39 ]
+You are now wearing the tennis shoes.
+
+> south
+[ Mirror Room                                           Score: 25  Moves: 40 ]
+
+Mirror Room
+You are in a room, with a huge mirror covering the south wall. It is really nice and shiny.  There are passages to the north, the end not visible, and to the east.
+
+> east
+[ Worship Room                                          Score: 35  Moves: 41 ]
+
+Worship Room
+You are in what is obviously a place of worship.  There are idols of his royal beingness Joel Berez and one large statue of him about the room.  A very, very religious aura seems to linger in the air.  You'd have to pay me to come here. You can leave this icky place by way of two passages, to the west and to the south.
+
+There is a large sign on the north wall.
+   There is a prayer book here.
+   There are some wax candles here.
+
+> get prayer book
+[ Worship Room                                          Score: 35  Moves: 42 ]
+You are now carrying the prayer book.
+
+> south
+[ Worship Room                                          Score: 25  Moves: 43 ]
+A mean, cruel, small, sadistic, and all around bad-kind-of-guy tax collector walks into the room, and taxes you on paying taxes.  He carries off all your valuables in exchange for not being taxed.
+
+> south
+[ Tomb                                                  Score: 35  Moves: 44 ]
+
+Tomb
+You are in the tomb of an Egyptian slave.  In other words, there isn't anything
+of any value.  Even the body has been stolen.  I guess you aren't the first one
+here, buddy.
+   There is a $500 dollar bill here.
+   There is a long-handled shovel here.
+
+> get money and shovel
+[ Tomb                                                  Score: 35  Moves: 46 ]
+You are now carrying the paper money.
+You are now carrying the long-handled shovel.
+
+> north
+[ Worship Room                                          Score: 35  Moves: 47 ]
+
+Worship Room
+You are in what is obviously a place of worship.  There are idols of his royal beingness Joel Berez and one large statue of him about the room.  A very, very religious aura seems to linger in the air.  You'd have to pay me to come here. You can leave this icky place by way of two passages, to the west and to the south.
+
+There is a large sign on the north wall.
+   There are some wax candles here.
+
+> west
+[ Mirror Room                                           Score: 35  Moves: 48 ]
+
+Mirror Room
+You are in a room, with a huge mirror covering the south wall. It is really nice and shiny.  There are passages to the north, the end not visible, and to the east.
+
+> look in mirror
+[ Mirror Room                                           Score: 35  Moves: 49 ]
+As you look into the mirror, the mirror shatters into a zillion pieces.  Behind the biggest pieces, you can see a passage to the south.
+
+> south
+[ Small Room                                            Score: 35  Moves: 50 ]
+
+Small Room
+You are in an empty, small room.  The shattered mirror passage leads to the north, and another rooms lie to the east and west.
+
+> east
+[ Bat Room                                              Score: 45  Moves: 51 ]
+
+Bat Room
+You are in the bat room.  Pictures of famous bats are hung in the room.  There
+is a passage to the west, but to the south it smells strongly of gas (not
+fuel -- the other kind.)
+   There is a large baseball bat here.  It is autographed.
+
+> get bat
+[ Bat Room                                              Score: 45  Moves: 52 ]
+You are now carrying the baseball bat.
+
+> south
+[ Smelly Room                                           Score: 45  Moves: 53 ]
+
+Smelly Room
+You are in a small room, which smells amazingly bad.  You can go north, or descend to the source of the smell.
+
+There is a large sign nailed to the east wall.
+
+> down
+[ Chili Contest                                         Score: 55  Moves: 54 ]
+
+Chili Contest
+You are in the middle of a chili cooking and eating contest.  There is a large
+sign nailed to the west wall.  There is a passage leading to the east.
+   There are people milling around in small groups with bowls in their hands.
+   There is huge pot of bubbling chili in the center of the room.
+
+> east
+[ Wine Tasting Room                                     Score: 55  Moves: 55 ]
+
+Wine Tasting Room
+You are in the wine tasting room.  However, you notice that most of the
+bottles are cheap, and aren't really that tasty.  The only exit is to the west.
+   There are some bottles of some cheap wine here.
+
+> get wine
+[ Wine Tasting Room                                     Score: 55  Moves: 56 ]
+You are now carrying the cheap wine.
+
+> west
+[ Chili Contest                                         Score: 65  Moves: 57 ]
+
+Chili Contest
+You are in the middle of a chili cooking and eating contest.  There is a large
+sign nailed to the west wall.  There is a passage leading to the east.
+   There are people milling around in small groups with bowls in their hands.
+   There is huge pot of bubbling chili in the center of the room.
+
+> up
+[ Smelly Room                                           Score: 55  Moves: 58 ]
+
+Smelly Room
+You are in a small room, which smells amazingly bad.  You can go north, or descend to the source of the smell.
+
+There is a large sign nailed to the east wall.
+
+> north
+[ Bat Room                                              Score: 55  Moves: 59 ]
+
+Bat Room
+You are in the bat room.  Pictures of famous bats are hung in the room.  There is a passage to the west, but to the south it smells strongly of gas (not fuel -- the other kind.)
+
+> west
+[ Small Room                                            Score: 55  Moves: 60 ]
+
+Small Room
+You are in an empty, small room.  The shattered mirror passage leads to the north, and another rooms lie to the east and west.
+
+> north
+[ Mirror Room                                           Score: 55  Moves: 61 ]
+
+Mirror Room
+You are in a room, with a huge mirror covering the south wall. It is really
+nice and shiny.  There are passages to the north, the end not visible, and to
+the east.
+   The mirror is shattered, revealing a southern passage behind it.
+
+> north
+[ LONG Corridor                                         Score: 55  Moves: 62 ]
+
+LONG Corridor
+You are at the south end of the monstrous corridor.  This is a really boring place, because hardly anyone has the persistence necessary to walk the entire corridor.  The corridor looms to the north, and a room lies to the south.
+
+> north
+[ LONG Corridor                                         Score: 55  Moves: 63 ]
+You muster up all the strength you have, and begin the long journey to the north.
+
+LONG Corridor
+You are in the middle of an extremely long corridor.  It extends forever to the north and to the south.  Besides that, this place is pretty boring.
+
+> north
+[ LONG Corridor                                         Score: 55  Moves: 64 ]
+After a brief pause for rest, you set off to the north and travel for a while.
+
+LONG Corridor
+You are at the north end of a long corridor.  The end is not visible to the south.  You can go south, further into the corridor, or north to the junction.
+
+> north
+[ Junction                                              Score: 55  Moves: 65 ]
+
+Junction
+You are at the junction of four corridors.  An ad on the wall reads `Buy your
+new solar powered lantern today!  Never need batteries again!'  There are
+passages leading north, south, east, and west.  There seems to be a VERY long
+corridor to the south, and from the east you can hear a horrible noise, like
+someone torturing a cow.
+   There are some matches here.
+
+> drop bat
+[ Junction                                              Score: 55  Moves: 66 ]
+You drop the baseball bat.
+
+> drop shovel
+[ Junction                                              Score: 55  Moves: 67 ]
+You drop the long-handled shovel.
+
+> drop wine
+[ Junction                                              Score: 55  Moves: 68 ]
+You drop the cheap wine.
+
+> west
+[ E-W Passage                                           Score: 35  Moves: 69 ]
+
+E-W Passage
+You are in an East-West passage.  There is a large sign here that says `Get a
+piece of the rock' - but you, puzzled, can't see any rock here.
+   There are some dead batteries here.  They look very old and are corroded.
+
+> west
+[ Sumo Room                                             Score: 35  Moves: 70 ]
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   In the corner, the sumo is sitting on himself.  He is quite dead.
+
+> south
+[ Smelly Corridor                                       Score: 35  Moves: 71 ]
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south. The passage to the north leads into darkness.  A very strong odor is coming from the north.
+
+> south
+[ Smelly Cellar                                         Score: 35  Moves: 72 ]
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are bare.  There is a passage leading north (where the reek is coming from). Besides smelling awful, the northern passage looks quite dark and foreboding. Stairs lead up to a 'trapped' door.
+
+> up
+[ Inside House                                          Score: 35  Moves: 73 ]
+You race up the stairs at top speed.  Using you head as a battering ram, you finally break open the trap door.  However, bashing your head against the door has given you Excedrin headache #47.
+
+Inside House
+You are inside of the house, which seems very beaten down.  There is a smashed
+window leading to the east (probably broken by a baseball).
+   There is a open trap door here, which leads down to a smelly cellar.
+   There is an open bank vault here.
+      You see a book entitled "PORK Guidebook".
+      You see a golden egg.
+   There is a wooden table against one wall.
+   There is a hand gun here. ( on the table )
+   You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
+   There is a giant rabbit's foot here. ( on the table )
+
+> east
+[ East of House                                         Score: 35  Moves: 74 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+East of House
+You are east of the house.  There is a house to the west (with a broken window smashed by a baseball leading in), and paths to the north, south, and east.
+
+> east
+[ Clearing                                              Score: 35  Moves: 75 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+Clearing
+You are in a clearing in a petrified forest.  Petrified trees stand all around.  You know, these trees had a wild party this morning, and now they're all stoned, along with my pet rock.  You really should have been there.
+
+> south
+[ Dangerous Cliff                                       Score: 35  Moves: 76 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+Dangerous Cliff
+You are at the top of a huge cliff, almost a whole 1000000000*10^.0000000001 feet down!  Below, you can see the luscious canyon, with all of its wildlife dying off because of adventurer pollution.  You can go to the north, or scramble down the cliff with massive effort.
+
+> down
+[ Beautiful Canyon                                      Score: 35  Moves: 77 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+Beautiful Canyon
+You are at the bottom of the cliff, in a beautiful canyon.  However, when you arrive, all the dead animals flee from your horrid face.  This makes you sad, for you were in the mood for some good cruelty to animals.  You can scramble backup the cliff, or go north to see a rainbow.  There is something shining in the sun light at the end of the rainbow.  It looks like a pot of some kind.
+
+> wave money
+[ Beautiful Canyon                                      Score: 45  Moves: 78 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you wave the bill, a man in a trench coat walks up to you and sets down a pot of pot.  He says for you to pay him later.  Before you can ask any questions, he disappears into a crowd (don't ask me how!)
+
+> get pot
+[ Beautiful Canyon                                      Score: 45  Moves: 79 ]
+You are now carrying the fine pot.
+
+> up
+[ Dangerous Cliff                                       Score: 50  Moves: 80 ]
+I am really glad you decided to leave the rainbow alone.  We all know how sissy they are (oops - bad choice of words.  Sorry if I offended you.) Anyway, I'm giving you 5 points because you avoided the rainbow!
+
+Dangerous Cliff
+You are at the top of a huge cliff, almost a whole 1000000000*10^.0000000001 feet down!  Below, you can see the luscious canyon, with all of its wildlife dying off because of adventurer pollution.  You can go to the north, or scramble down the cliff with massive effort.
+
+> north
+[ Clearing                                              Score: 50  Moves: 81 ]
+
+Clearing
+You are in a clearing in a petrified forest.  Petrified trees stand all around.  You know, these trees had a wild party this morning, and now they're all stoned, along with my pet rock.  You really should have been there.
+
+> west
+[ East of House                                         Score: 50  Moves: 82 ]
+
+East of House
+You are east of the house.  There is a house to the west (with a broken window smashed by a baseball leading in), and paths to the north, south, and east.
+
+> west
+[ Inside House                                          Score: 50  Moves: 83 ]
+
+Inside House
+You are inside of the house, which seems very beaten down.  There is a smashed
+window leading to the east (probably broken by a baseball).
+   There is a open trap door here, which leads down to a smelly cellar.
+   There is an open bank vault here.
+      You see a book entitled "PORK Guidebook".
+      You see a golden egg.
+   There is a wooden table against one wall.
+   There is a hand gun here. ( on the table )
+   You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
+   There is a giant rabbit's foot here. ( on the table )
+
+> put money in vault
+[ Inside House                                          Score: 50  Moves: 84 ]
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 2 treasure(s) so far out of a total of  13.'
+
+> down
+[ Smelly Cellar                                         Score: 50  Moves: 85 ]
+You hear the sound of the door slamming shut behind you and the bolt being locked in place.  You are now trapped in the smelly cellar.  No wonder, it was called a 'trapped door'.
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are bare.  There is a passage leading north (where the reek is coming from). Besides smelling awful, the northern passage looks quite dark and foreboding. Stairs lead up to a 'trapped' door.
+
+> north
+[ Smelly Corridor                                       Score: 50  Moves: 86 ]
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south. The passage to the north leads into darkness.  A very strong odor is coming from the north.
+
+> north
+[ Sumo Room                                             Score: 50  Moves: 87 ]
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   In the corner, the sumo is sitting on himself.  He is quite dead.
+
+> west
+[ Start of Polish Maze                                  Score: 50  Moves: 88 ]
+
+Start of Polish Maze
+You are in the beginning room in a Polish Maze.  There is a passage to the east (chicken!), a large passage to the north, and small crawlways leading in all the other directions.  A big sign over the north passage says, `Go this way!  Don't go anywhere else!  Please!  Go this way!'
+
+Also, beyond the sign in the next room is a large greeting party, just waiting for you to go north!!!  Besides, the little crawlways look icky and ugly to boot.
+
+> north
+[ Hippy Room                                            Score: 50  Moves: 89 ]
+As you wisely decide to travel north, many telegrams from well wishers all over the planet congratulate you on getting out of the Polish Maze.  It's taken more lives than the Royal Puzzle.  Nice job.
+
+Hippy Room
+You are in a room with wild paintings on the wall, filled with flowers.  The
+atmosphere is very free and wild.  There are stairs leading up, and a passage
+that goes south into a huge maze.
+   There is a hippy guarding the stairway, who constantly chants "Peace!"
+
+> give pot to hippy
+[ Hippy Room                                            Score: 50  Moves: 90 ]
+The hippy gratefully takes the pot, and starts to smoke it.
+
+> up
+[ Tax Collector's Lair                                  Score: 80  Moves: 91 ]
+
+Tax Collector's Lair
+You are in the lair of a bad-breath breathing tax collector.  Lying around the
+room are huge piles of papers, bills, and old tax forms.  You can leave by
+going down.
+   There is a `One-Hour Tax exemption' form here.
+   There is a prayer book here.
+   There is an electric guitar here.
+   There is a mean, cruel, sadistic tax collector here!
+
+> kill tax collector
+[ Tax Collector's Lair                                  Score: 80  Moves: 92 ]
+Attacking with your bare hands is worse than not doing anything at all - you can slip and he can tax you on that.  Bring a weapon next game, jerk.
+
+The collector, organizing his forms, doesn't attack.
+
+> kill tax collector
+[ Tax Collector's Lair                                  Score: 80  Moves: 93 ]
+Attacking with your bare hands is worse than not doing anything at all - you can slip and he can tax you on that.  Bring a weapon next game, jerk.
+
+The collector pushes over a stack of papers.  They land on you.  Painful.
+
+> kill tax collector
+[ Tax Collector's Lair                                  Score: 80  Moves: 94 ]
+The collector has a fit when he doesn't have anything to tax.  He compulsively taxes himself, and has a major heart attack.  He was a nice fellow away from the job, too.
+
+> look
+[ Tax Collector's Lair                                  Score: 80  Moves: 95 ]
+
+Tax Collector's Lair
+You are in the lair of a bad-breath breathing tax collector.  Lying around the
+room are huge piles of papers, bills, and old tax forms.  You can leave by
+going down.
+   There is a `One-Hour Tax exemption' form here.
+   There is a prayer book here.
+   There is an electric guitar here.
+   The body of the mean tax collector is buried under a huge pile of papers.
+
+> get book and form
+[ Tax Collector's Lair                                  Score: 80  Moves: 97 ]
+You are now carrying the prayer book.
+You are now carrying the exemption form.
+
+> down
+[ Hippy Room                                            Score: 70  Moves: 98 ]
+
+Hippy Room
+You are in a room with wild paintings on the wall, filled with flowers.  The
+atmosphere is very free and wild.  There are stairs leading up, and a passage
+that goes south into a huge maze.
+   There is a hippy here, who is really wasted and can't even say "Peace!"
+
+> south
+[ Start of Polish Maze                                  Score: 70  Moves: 99 ]
+
+Start of Polish Maze
+You are in the beginning room in a Polish Maze.  There is a passage to the east (chicken!), a large passage to the north, and small crawlways leading in all the other directions.  A big sign over the north passage says, `Go this way!  Don't go anywhere else!  Please!  Go this way!'
+
+Also, beyond the sign in the next room is a large greeting party, just waiting for you to go north!!!  Besides, the little crawlways look icky and ugly to boot.
+
+> east
+[ Sumo Room                                            Score: 70  Moves: 100 ]
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   In the corner, the sumo is sitting on himself.  He is quite dead.
+
+> south
+[ Smelly Corridor                                      Score: 70  Moves: 101 ]
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south. The passage to the north leads into darkness.  A very strong odor is coming from the north.
+
+> south
+[ Smelly Cellar                                        Score: 70  Moves: 102 ]
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are bare.  There is a passage leading north (where the reek is coming from). Besides smelling awful, the northern passage looks quite dark and foreboding. Stairs lead up to a 'trapped' door.
+
+> up
+[ Inside House                                         Score: 70  Moves: 103 ]
+You race up the stairs at top speed.  Using you head as a battering ram, you finally break open the trap door.  However, bashing your head against the door has given you Excedrin headache #47.
+
+Inside House
+You are inside of the house, which seems very beaten down.  There is a smashed
+window leading to the east (probably broken by a baseball).
+   There is a open trap door here, which leads down to a smelly cellar.
+   There is an open bank vault here.
+      You see a book entitled "PORK Guidebook".
+      You see a golden egg.
+      There is a $500 dollar bill here.
+   There is a wooden table against one wall.
+   There is a hand gun here. ( on the table )
+   You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
+   There is a giant rabbit's foot here. ( on the table )
+
+> put form in vault
+[ Inside House                                         Score: 70  Moves: 104 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 3 treasure(s) so far out of a total of  13.'
+
+> put pot in vault
+[ Inside House                                         Score: 70  Moves: 105 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 4 treasure(s) so far out of a total of  13.'
+
+> put prayer book in vault
+[ Inside House                                         Score: 70  Moves: 106 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 5 treasure(s) so far out of a total of  13.'
+
+> down
+[ Smelly Cellar                                        Score: 70  Moves: 107 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+You hear the sound of the door slamming shut behind you and the bolt being locked in place.  You are now trapped in the smelly cellar.  No wonder, it was called a 'trapped door'.
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are bare.  There is a passage leading north (where the reek is coming from). Besides smelling awful, the northern passage looks quite dark and foreboding. Stairs lead up to a 'trapped' door.
+
+> north
+[ Smelly Corridor                                      Score: 70  Moves: 108 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south. The passage to the north leads into darkness.  A very strong odor is coming from the north.
+
+> north
+[ Sumo Room                                            Score: 70  Moves: 109 ]
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   In the corner, the sumo is sitting on himself.  He is quite dead.
+
+> west
+[ Start of Polish Maze                                 Score: 70  Moves: 110 ]
+
+Start of Polish Maze
+You are in the beginning room in a Polish Maze.  There is a passage to the east (chicken!), a large passage to the north, and small crawlways leading in all the other directions.  A big sign over the north passage says, `Go this way!  Don't go anywhere else!  Please!  Go this way!'
+
+Also, beyond the sign in the next room is a large greeting party, just waiting for you to go north!!!  Besides, the little crawlways look icky and ugly to boot.
+
+> north
+[ Hippy Room                                           Score: 70  Moves: 111 ]
+As you wisely decide to travel north, many telegrams from well wishers all over the planet congratulate you on getting out of the Polish Maze.  It's taken more lives than the Royal Puzzle.  Nice job.
+
+Hippy Room
+You are in a room with wild paintings on the wall, filled with flowers.  The
+atmosphere is very free and wild.  There are stairs leading up, and a passage
+that goes south into a huge maze.
+   There is a hippy here, who is really wasted and can't even say "Peace!"
+
+> up
+[ Tax Collector's Lair                                 Score: 80  Moves: 112 ]
+
+Tax Collector's Lair
+You are in the lair of a bad-breath breathing tax collector.  Lying around the
+room are huge piles of papers, bills, and old tax forms.  You can leave by
+going down.
+   There is an electric guitar here.
+   The body of the mean tax collector is buried under a huge pile of papers.
+
+> get guitar
+[ Tax Collector's Lair                                 Score: 80  Moves: 113 ]
+You are now carrying the electric guitar.
+
+> down
+[ Hippy Room                                           Score: 80  Moves: 114 ]
+
+Hippy Room
+You are in a room with wild paintings on the wall, filled with flowers.  The
+atmosphere is very free and wild.  There are stairs leading up, and a passage
+that goes south into a huge maze.
+   There is a hippy here, who is really wasted and can't even say "Peace!"
+
+> south
+[ Start of Polish Maze                                 Score: 80  Moves: 115 ]
+
+Start of Polish Maze
+You are in the beginning room in a Polish Maze.  There is a passage to the east (chicken!), a large passage to the north, and small crawlways leading in all the other directions.  A big sign over the north passage says, `Go this way!  Don't go anywhere else!  Please!  Go this way!'
+
+Also, beyond the sign in the next room is a large greeting party, just waiting for you to go north!!!  Besides, the little crawlways look icky and ugly to boot.
+
+> east
+[ Sumo Room                                            Score: 80  Moves: 116 ]
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   In the corner, the sumo is sitting on himself.  He is quite dead.
+
+> south
+[ Smelly Corridor                                      Score: 80  Moves: 117 ]
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south. The passage to the north leads into darkness.  A very strong odor is coming from the north.
+
+> south
+[ Smelly Cellar                                        Score: 80  Moves: 118 ]
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are bare.  There is a passage leading north (where the reek is coming from). Besides smelling awful, the northern passage looks quite dark and foreboding. Stairs lead up to a 'trapped' door.
+
+> up
+[ Inside House                                         Score: 80  Moves: 119 ]
+You race up the stairs at top speed.  Using you head as a battering ram, you finally break open the trap door.  However, bashing your head against the door has given you Excedrin headache #47.
+
+Inside House
+You are inside of the house, which seems very beaten down.  There is a smashed
+window leading to the east (probably broken by a baseball).
+   There is a open trap door here, which leads down to a smelly cellar.
+   There is an open bank vault here.
+      You see a book entitled "PORK Guidebook".
+      You see a golden egg.
+      There is a pot full of pot here.  It looks mighty fine.
+      There is a `One-Hour Tax exemption' form here.
+      There is a prayer book here.
+      There is a $500 dollar bill here.
+   There is a wooden table against one wall.
+   There is a hand gun here. ( on the table )
+   You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
+   There is a giant rabbit's foot here. ( on the table )
+
+> put guitar in vault
+[ Inside House                                         Score: 80  Moves: 120 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 6 treasure(s) so far out of a total of  13.'
+
+> down
+[ Smelly Cellar                                        Score: 80  Moves: 121 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+You hear the sound of the door slamming shut behind you and the bolt being locked in place.  You are now trapped in the smelly cellar.  No wonder, it was called a 'trapped door'.
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are bare.  There is a passage leading north (where the reek is coming from). Besides smelling awful, the northern passage looks quite dark and foreboding. Stairs lead up to a 'trapped' door.
+
+> north
+[ Smelly Corridor                                      Score: 80  Moves: 122 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south. The passage to the north leads into darkness.  A very strong odor is coming from the north.
+
+> north
+[ Sumo Room                                            Score: 80  Moves: 123 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   In the corner, the sumo is sitting on himself.  He is quite dead.
+
+> east
+[ E-W Passage                                          Score: 80  Moves: 124 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+E-W Passage
+You are in an East-West passage.  There is a large sign here that says `Get a
+piece of the rock' - but you, puzzled, can't see any rock here.
+   There are some dead batteries here.  They look very old and are corroded.
+
+> east
+[ Junction                                            Score: 100  Moves: 125 ]
+
+Junction
+You are at the junction of four corridors.  An ad on the wall reads `Buy your
+new solar powered lantern today!  Never need batteries again!'  There are
+passages leading north, south, east, and west.  There seems to be a VERY long
+corridor to the south, and from the east you can hear a horrible noise, like
+someone torturing a cow.
+   There are some matches here.
+   There is a large baseball bat here.  It is autographed.
+   There are some bottles of some cheap wine here.
+   There is a long-handled shovel here.
+
+> get bat and shovel
+[ Junction                                            Score: 100  Moves: 127 ]
+You are now carrying the baseball bat.
+You are now carrying the long-handled shovel.
+
+> north
+[ Lake Shore                                           Score: 90  Moves: 128 ]
+
+Lake Shore
+You are at a dock along a beautiful, but polluted, lake.  Tied up to the dock is a boat.  You may enter the boat and cross the lake to the east (just use E or EAST).  To the south is a large room.  To the west you see the entrance to complex maze.  There is a sandy beach to the north.
+
+> drop shovel
+[ Lake Shore                                           Score: 90  Moves: 129 ]
+You drop the long-handled shovel.
+
+> east
+[ Pitcher's Room                                       Score: 90  Moves: 130 ]
+You get in the boat and peacefully sail across the lake.
+
+Pitcher's Room
+You are in a room occupied by a crazed baseball pitcher.  He is always throwing the ball around, and you have no hope of getting to the north passage without getting rid of him first.  However, he is not that great of a pitcher and even you can probably get a hit off of him easily.  There is also a passage to the west.
+
+> swing bat
+[ Pitcher's Room                                       Score: 90  Moves: 131 ]
+You swing at the ball, and hit it solidly.  The line drive smashes the pitcher's skull, and he slumps to the ground.  Try to be a little more accurate next time.
+
+Pitcher's Room
+You are in a room, which used to home an insane baseball pitcher.  He is lying dead on the ground after some jerk hit the ball, and it killed him.  You can go to the west or to the north.
+
+> north
+[ Loser's Hall of Fame                                Score: 100  Moves: 132 ]
+
+Loser's Hall of Fame
+You are in the Losers' Hall of Fame.  There are pictures of great losers
+everywhere, and you feel proud to be a loser.  The only exit is back to the
+south.
+   Your portrait is here.
+
+> get picture
+[ Loser's Hall of Fame                                Score: 100  Moves: 133 ]
+You are now carrying the your picture.
+
+> south
+[ Pitcher's Room                                      Score: 100  Moves: 134 ]
+
+Pitcher's Room
+You are in a room, which used to home an insane baseball pitcher.  He is lying dead on the ground after some jerk hit the ball, and it killed him.  You can go to the west or to the north.
+
+> west
+[ Lake Shore                                          Score: 100  Moves: 135 ]
+You get in the boat and peacefully sail across the lake.
+
+Lake Shore
+You are at a dock along a beautiful, but polluted, lake.  Tied up to the dock
+is a boat.  You may enter the boat and cross the lake to the east (just use
+E or EAST).  To the south is a large room.  To the west you see the entrance to
+complex maze.  There is a sandy beach to the north.
+   There is a long-handled shovel here.
+
+> drop bat
+[ Lake Shore                                          Score: 100  Moves: 136 ]
+You drop the baseball bat.
+
+> drop picture
+[ Lake Shore                                          Score: 100  Moves: 137 ]
+Your lamp is getting dim.  You'd best start wrapping this up, unless you can find some fresh batteries.  I seem to recall there's a vending machine in the maze.  Bring some coins with you.
+
+You drop the your picture.
+
+> west
+[ Entrance to Diamond Mine                             Score: 80  Moves: 138 ]
+The batteries in your lamp are growing weaker.  They will only last for 25 more turns!
+
+Entrance to Diamond Mine
+You are near a hillside.  There is a sign that says: 'Diamond Mine Entrance'. There is also an arrow on the sign that points to a hole going north into the hillside.  To the east you can see a boat by a lake.
+
+> north
+[ Inside Diamond Mine                                  Score: 80  Moves: 139 ]
+The batteries in your lamp are growing weaker.  They will only last for 24 more turns!
+
+Inside Diamond Mine
+You are lost in a maze of twisty little passages, all alike.  However, you can just make out some light seeping through the end of the tunnel to the north
+(HINT HINT).
+
+> north
+[ Inside Diamond Mine                                  Score: 80  Moves: 140 ]
+The batteries in your lamp are growing weaker.  They will only last for 23 more turns!
+
+Inside Diamond Mine
+You are lost in a maze of twisty little passages, all alike.  However, you can
+just make out some light seeping through the end of the tunnel to the north
+(HINT HINT).  There is also an interesting-looking passage to the east.
+   There is a huge diamond here.
+
+> get diamond
+[ Inside Diamond Mine                                  Score: 80  Moves: 141 ]
+The batteries in your lamp are growing weaker.  They will only last for 22 more turns!
+
+You are now carrying the huge diamond.
+
+> east
+[ Royal Chamber                                        Score: 90  Moves: 142 ]
+The batteries in your lamp are growing weaker.  They will only last for 21 more turns!
+
+Royal Chamber
+You are small room that is richly decorated with beautiful golden furniture.
+There is a passage to the west -- back the way you came.
+   There is a golden throne-like chair in the center of the room.
+   There is a beautiful Persian carpet on the floor.
+   There is a small green frog hopping about the room.
+
+> get rug
+[ Royal Chamber                                        Score: 90  Moves: 143 ]
+The batteries in your lamp are growing weaker.  They will only last for 20 more turns!
+
+There is nothing under the carpet.  No trap doors!  No secret passageways!  No treasures!  Nothing!  How unimaginative!!  How dull!!
+
+You are now carrying the persian rug.
+
+> west
+[ Inside Diamond Mine                                  Score: 90  Moves: 144 ]
+The batteries in your lamp are growing weaker.  They will only last for 19 more turns!
+
+The little green frog hops along behind you.
+
+Inside Diamond Mine
+You are lost in a maze of twisty little passages, all alike.  However, you can
+just make out some light seeping through the end of the tunnel to the north
+(HINT HINT).  There is also an interesting-looking passage to the east.
+   There is a small green frog hopping about the room.
+
+> north
+[ Inside Diamond Mine                                  Score: 90  Moves: 145 ]
+The batteries in your lamp are growing weaker.  They will only last for 18 more turns!
+
+The little green frog hops along behind you.
+
+Inside Diamond Mine
+You are lost in a maze of twisty little passages, all alike.  However, you can
+just make out some light seeping through the end of the tunnel to the north
+(HINT HINT).
+   There is a small green frog hopping about the room.
+
+> north
+[ Inside Diamond Mine                                  Score: 90  Moves: 146 ]
+The batteries in your lamp are growing weaker.  They will only last for 17 more turns!
+
+The little green frog hops along behind you.
+
+Inside Diamond Mine
+You are lost in a maze of twisty little passages, all alike.  However, you can
+just make out some light seeping through the end of the tunnel to the north
+(HINT HINT).
+   A skeleton (probably a luckless adventurer) lies here.
+   You see a ring of skeleton keys. ( next to skeleton )
+   There is a small green frog hopping about the room.
+
+> north
+[ Inside Diamond Mine                                  Score: 90  Moves: 147 ]
+The batteries in your lamp are growing weaker.  They will only last for 16 more turns!
+
+The little green frog hops along behind you.
+
+Inside Diamond Mine
+You are lost in a maze of twisty little passages, all alike.  However, you can just make out some light seeping through the end of the tunnel to the north
+(HINT HINT).
+
+There is a sign over a tunnel leading west that says 'DEAD END'.
+   There is a small green frog hopping about the room.
+
+> north
+[ Outside Diamond Mine                                 Score: 90  Moves: 148 ]
+The batteries in your lamp are growing weaker.  They will only last for 15 more turns!
+
+The little green frog hops along behind you.
+
+Outside Diamond Mine
+You finally stumble out of the mine.  You see the mine entrance to the north
+and the lake shore to the east.
+   There is a small green frog hopping about the room.
+
+> east
+[ Lake Shore                                          Score: 110  Moves: 149 ]
+The batteries in your lamp are growing weaker.  They will only last for 14 more turns!
+
+The little green frog hops along behind you.
+
+Lake Shore
+You are at a dock along a beautiful, but polluted, lake.  Tied up to the dock
+is a boat.  You may enter the boat and cross the lake to the east (just use
+E or EAST).  To the south is a large room.  To the west you see the entrance to
+complex maze.  There is a sandy beach to the north.
+   There is a large baseball bat here.  It is autographed.
+   There is a long-handled shovel here.
+   Your portrait is here.
+   There is a small green frog hopping about the room.
+
+> drop carpet
+[ Lake Shore                                          Score: 110  Moves: 150 ]
+The batteries in your lamp are growing weaker.  They will only last for 13 more turns!
+
+You drop the persian carpet.
+
+> south
+[ Junction                                             Score: 90  Moves: 151 ]
+The batteries in your lamp are growing weaker.  They will only last for 12 more turns!
+
+The little green frog hops along behind you.
+
+Junction
+You are at the junction of four corridors.  An ad on the wall reads `Buy your
+new solar powered lantern today!  Never need batteries again!'  There are
+passages leading north, south, east, and west.  There seems to be a VERY long
+corridor to the south, and from the east you can hear a horrible noise, like
+someone torturing a cow.
+   There are some matches here.
+   There are some bottles of some cheap wine here.
+   There is a small green frog hopping about the room.
+
+> get wine
+[ Junction                                             Score: 90  Moves: 152 ]
+The batteries in your lamp are growing weaker.  They will only last for 11 more turns!
+
+You are now carrying the cheap wine.
+
+> south
+[ LONG Corridor                                        Score: 90  Moves: 153 ]
+The batteries in your lamp are growing weaker.  They will only last for 10 more turns!
+
+The little green frog hops along behind you.
+
+LONG Corridor
+You are at the north end of a long corridor.  The end is not visible to the
+south.  You can go south, further into the corridor, or north to the junction.
+   There is a small green frog hopping about the room.
+
+> south
+[ LONG Corridor                                        Score: 90  Moves: 154 ]
+The batteries in your lamp are growing weaker.  They will only last for 9 more turns!
+
+The little green frog hops along behind you.
+
+You set off on the long journey south, and walk for about an hour.
+
+LONG Corridor
+You are in the middle of an extremely long corridor.  It extends forever to
+the north and to the south.  Besides that, this place is pretty boring.
+   There is a small green frog hopping about the room.
+
+> z
+[z -> wait]
+[ LONG Corridor                                        Score: 90  Moves: 155 ]
+The batteries in your lamp are growing weaker.  They will only last for 8 more turns!
+
+Time passes...
+
+> z
+[z -> wait]
+[ LONG Corridor                                        Score: 90  Moves: 156 ]
+The batteries in your lamp are growing weaker.  They will only last for 7 more turns!
+
+Time passes...
+
+> z
+[z -> wait]
+[ LONG Corridor                                        Score: 90  Moves: 157 ]
+The batteries in your lamp are growing weaker.  They will only last for 6 more turns!
+
+Time passes...
+
+> z
+[z -> wait]
+[ LONG Corridor                                        Score: 90  Moves: 158 ]
+The batteries in your lamp are growing weaker.  They will only last for 5 more turns!
+
+Time passes...
+
+> z
+[z -> wait]
+[ LONG Corridor                                        Score: 90  Moves: 159 ]
+The batteries in your lamp are growing weaker.  They will only last for 4 more turns!
+
+Time passes...
+
+> z
+[z -> wait]
+[ LONG Corridor                                        Score: 90  Moves: 160 ]
+The batteries in your lamp are growing weaker.  They will only last for 3 more turns!
+
+Time passes...
+
+> z
+[z -> wait]
+[ LONG Corridor                                        Score: 90  Moves: 161 ]
+The batteries in your lamp are growing weaker.  They will only last for 2 more turns!
+
+Time passes...
+
+> z
+[z -> wait]
+[ LONG Corridor                                        Score: 90  Moves: 162 ]
+The batteries in your lamp are growing weaker.  They will only last for 1 more turns!
+
+Time passes...
+
+> z
+[z -> wait]
+[ Grue's Lair                                          Score: 90  Moves: 163 ]
+Your lamp has just gone out.
+
+It is pitch black.  You can't see your hand in front of your face. In the dark you are likely to be eaten by a gruesome Grue. You hear a rustling sound behind you.  Then you are grabbed from behind and lifted off your feet.  You fight back -- but without success.
+
+AAAaaaaaaaaaaaaarrrrrrrrrrrggggggghhhhhh!!!!
+
+You are being carried off by a Grue.  Your life will soon be over.  What a terrible way to die -- eaten by a Grue!  You finally pass out from fear.
+
+Time passes.....and passes.....and passes...................................
+
+You finally awake and when you recover your senses, you find the Grue has just lifted your arm up to his mouth and he is licking your hand.  Perhaps this is his way of preparing his food.  He licks some more and then begins to make a purring-like sound.
+
+Grue's Lair
+You are in the lair of the infamous Grue.  The walls of the room have a
+strange iridescent glow.   The only exit is to the south.
+   There is a lamp shining nearby.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> z
+[z -> wait]
+[ Grue's Lair                                          Score: 90  Moves: 164 ]
+Time passes...
+
+> befriend grue
+[ Grue's Lair                                         Score: 100  Moves: 165 ]
+For displaying such kindness to the infamous Grue, you get a 10 point bonus. As you BEFRIEND the Grue, he purrs softly and licks your hand.
+
+> get lamp
+[ Grue's Lair                                         Score: 100  Moves: 166 ]
+You are now carrying the shining lamp.
+
+> south
+[ Wash Room                                           Score: 100  Moves: 167 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Wash Room
+You are in the 'Wash' room.  There is a passage to the north and stairs
+leading down.
+   Against the wall, there is a washing machine.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> put diamond in washer
+[ Wash Room                                           Score: 100  Moves: 168 ]
+You have put the diamond in the washer.
+
+> wash diamond
+[ Wash Room                                           Score: 110  Moves: 169 ]
+You finally manage to turn on the washing machine.  It wheerrs, bangs, bumps and belches for a few moments and the diamond finally disappears from sight. However, out of the bottom of the washing machine pops a lump of black coal. The coal is quite shiny.
+
+> get coal
+[ Wash Room                                           Score: 110  Moves: 170 ]
+You are now carrying the black coal.
+
+> down
+[ Cyclops Room                                        Score: 110  Moves: 171 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Cyclops Room
+This is a very messy room.  There are bloodstains on the walls.  There is an
+exit to the east and stairs leading up.
+   There is a large bloodstained sign on the west wall.
+   There is a mutant cyclops in the center of the room.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> give wine to cyclops
+[ Cyclops Room                                        Score: 110  Moves: 172 ]
+As everyone knows from Greek mythology or from reading Homer's Odyssey, the original cyclops was killed by Ulysses.  The way that Ulysses killed the cyclops was to give him wine to get him drunk and then he poked out the cyclops' eye.  You are not that violent, you just intended to get him drunk.
+
+The cyclops sucks up some of the juice of the grape and then crawls over into the corner of the room and goes to sleep,
+
+> east
+[ Small Room                                          Score: 110  Moves: 173 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Small Room
+You are in an empty, small room.  The shattered mirror passage leads to the
+north, and another rooms lie to the east and west.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Mirror Room                                         Score: 110  Moves: 174 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Mirror Room
+You are in a room, with a huge mirror covering the south wall. It is really
+nice and shiny.  There are passages to the north, the end not visible, and to
+the east.
+   The mirror is shattered, revealing a southern passage behind it.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ LONG Corridor                                       Score: 110  Moves: 175 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+LONG Corridor
+You are at the south end of the monstrous corridor.  This is a really boring
+place, because hardly anyone has the persistence necessary to walk the entire
+corridor.  The corridor looms to the north, and a room lies to the south.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ LONG Corridor                                       Score: 110  Moves: 176 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+You muster up all the strength you have, and begin the long journey to the north.
+
+LONG Corridor
+You are in the middle of an extremely long corridor.  It extends forever to
+the north and to the south.  Besides that, this place is pretty boring.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ LONG Corridor                                       Score: 110  Moves: 177 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+After a brief pause for rest, you set off to the north and travel for a while.
+
+LONG Corridor
+You are at the north end of a long corridor.  The end is not visible to the
+south.  You can go south, further into the corridor, or north to the junction.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Junction                                            Score: 110  Moves: 178 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Junction
+You are at the junction of four corridors.  An ad on the wall reads `Buy your
+new solar powered lantern today!  Never need batteries again!'  There are
+passages leading north, south, east, and west.  There seems to be a VERY long
+corridor to the south, and from the east you can hear a horrible noise, like
+someone torturing a cow.
+   There are some matches here.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Lake Shore                                          Score: 140  Moves: 179 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Lake Shore
+You are at a dock along a beautiful, but polluted, lake.  Tied up to the dock
+is a boat.  You may enter the boat and cross the lake to the east (just use
+E or EAST).  To the south is a large room.  To the west you see the entrance to
+complex maze.  There is a sandy beach to the north.
+   There is a large baseball bat here.  It is autographed.
+   There is a long-handled shovel here.
+   Your portrait is here.
+   There is a beautiful Persian carpet on the floor.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> get bat, picture and rug
+[ Lake Shore                                          Score: 140  Moves: 182 ]
+You are now carrying the baseball bat.
+You are now carrying the your picture.
+There is nothing under the carpet.  No trap doors!  No secret passageways!  No treasures!  Nothing!  How unimaginative!!  How dull!!
+
+You are now carrying the persian rug.
+
+> look
+[ Lake Shore                                          Score: 140  Moves: 183 ]
+
+Lake Shore
+You are at a dock along a beautiful, but polluted, lake.  Tied up to the dock
+is a boat.  You may enter the boat and cross the lake to the east (just use
+E or EAST).  To the south is a large room.  To the west you see the entrance to
+complex maze.  There is a sandy beach to the north.
+   There is a long-handled shovel here.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ Junction                                            Score: 140  Moves: 184 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Junction
+You are at the junction of four corridors.  An ad on the wall reads `Buy your
+new solar powered lantern today!  Never need batteries again!'  There are
+passages leading north, south, east, and west.  There seems to be a VERY long
+corridor to the south, and from the east you can hear a horrible noise, like
+someone torturing a cow.
+   There are some matches here.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> west
+[ E-W Passage                                         Score: 140  Moves: 185 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+E-W Passage
+You are in an East-West passage.  There is a large sign here that says `Get a
+piece of the rock' - but you, puzzled, can't see any rock here.
+   There are some dead batteries here.  They look very old and are corroded.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> west
+[ Sumo Room                                           Score: 140  Moves: 186 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   In the corner, the sumo is sitting on himself.  He is quite dead.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ Smelly Corridor                                     Score: 140  Moves: 187 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south.
+The passage to the north leads into darkness.  A very strong odor is coming
+from the north.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ Smelly Cellar                                       Score: 140  Moves: 188 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are
+bare.  There is a passage leading north (where the reek is coming from).
+Besides smelling awful, the northern passage looks quite dark and foreboding.
+Stairs lead up to a 'trapped' door.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> up
+[ Inside House                                        Score: 140  Moves: 189 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+You race up the stairs at top speed.  Using you head as a battering ram, you finally break open the trap door.  However, bashing your head against the door has given you Excedrin headache #47.
+
+Inside House
+You are inside of the house, which seems very beaten down.  There is a smashed
+window leading to the east (probably broken by a baseball).
+   There is a open trap door here, which leads down to a smelly cellar.
+   There is an open bank vault here.
+      You see a book entitled "PORK Guidebook".
+      You see a golden egg.
+      There is a pot full of pot here.  It looks mighty fine.
+      There is a `One-Hour Tax exemption' form here.
+      There is a prayer book here.
+      There is a $500 dollar bill here.
+      There is an electric guitar here.
+   There is a wooden table against one wall.
+   There is a hand gun here. ( on the table )
+   You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
+   There is a giant rabbit's foot here. ( on the table )
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> put coal in vault
+[ Inside House                                        Score: 140  Moves: 190 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 7 treasure(s) so far out of a total of  13.'
+
+> put bat in vault
+[ Inside House                                        Score: 140  Moves: 191 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 8 treasure(s) so far out of a total of  13.'
+
+> put wine in vault
+[ Inside House                                        Score: 140  Moves: 192 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 9 treasure(s) so far out of a total of  13.'
+
+> put picture in vault
+[ Inside House                                        Score: 140  Moves: 193 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 10 treasure(s) so far out of a total of  13.'
+
+> put rug in vault
+[ Inside House                                        Score: 140  Moves: 194 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 11 treasure(s) so far out of a total of  13.'
+
+> get foot
+[ Inside House                                        Score: 140  Moves: 195 ]
+You are now carrying the rabbit's foot.
+
+> down
+[ Smelly Cellar                                       Score: 140  Moves: 196 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+You hear the sound of the door slamming shut behind you and the bolt being locked in place.  You are now trapped in the smelly cellar.  No wonder, it was called a 'trapped door'.
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are
+bare.  There is a passage leading north (where the reek is coming from).
+Besides smelling awful, the northern passage looks quite dark and foreboding.
+Stairs lead up to a 'trapped' door.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Smelly Corridor                                     Score: 140  Moves: 197 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south.
+The passage to the north leads into darkness.  A very strong odor is coming
+from the north.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Sumo Room                                           Score: 140  Moves: 198 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   In the corner, the sumo is sitting on himself.  He is quite dead.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> east
+[ E-W Passage                                         Score: 140  Moves: 199 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+E-W Passage
+You are in an East-West passage.  There is a large sign here that says `Get a
+piece of the rock' - but you, puzzled, can't see any rock here.
+   There are some dead batteries here.  They look very old and are corroded.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> east
+[ Junction                                            Score: 140  Moves: 200 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Junction
+You are at the junction of four corridors.  An ad on the wall reads `Buy your
+new solar powered lantern today!  Never need batteries again!'  There are
+passages leading north, south, east, and west.  There seems to be a VERY long
+corridor to the south, and from the east you can hear a horrible noise, like
+someone torturing a cow.
+   There are some matches here.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Lake Shore                                          Score: 140  Moves: 201 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Lake Shore
+You are at a dock along a beautiful, but polluted, lake.  Tied up to the dock
+is a boat.  You may enter the boat and cross the lake to the east (just use
+E or EAST).  To the south is a large room.  To the west you see the entrance to
+complex maze.  There is a sandy beach to the north.
+   There is a long-handled shovel here.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> get shovel
+[ Lake Shore                                          Score: 140  Moves: 202 ]
+You are now carrying the long-handled shovel.
+
+> north
+[ Sandy Beach                                         Score: 140  Moves: 203 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Sandy Beach
+You are on a large sandy beach.  A path leads south to the lake shore.
+   There is a large X painted on a spot in the sand.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> dig x with shovel
+[ Sandy Beach                                         Score: 140  Moves: 204 ]
+You manage to dig a small hole where the X was.
+
+> dig hole with shovel
+[ Sandy Beach                                         Score: 140  Moves: 205 ]
+The hole is now considerably bigger.
+
+> dig hole with shovel
+[ Sandy Beach                                         Score: 140  Moves: 206 ]
+The hole is now gigantic.
+
+> dig hole with shovel
+[ Bottom of Hole                                      Score: 140  Moves: 207 ]
+The sandy is very unstable and you lose your footing and tumble head over heels to the bottom of the hole.  You will never be able to climb back up out of the hole.
+
+Bottom of Hole
+You are at the bottom of a very deep hole.  The walls of the hole are loose
+sand.  It is impossible to climb out of the hole.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> dig hole with shovel
+[ Shaft Room                                          Score: 140  Moves: 208 ]
+You begin to dig furiously in the sand.  All of a sudden, your shovel breaks through into empty space.  The sand crumbles around the sides of the hole and you fall into the hole.  Fortunately, enough sand fell before you did to cushion your fall as you land on a mound of sand.
+
+Shaft Room
+You are standing on a mound of sand in the middle of a large cavernous room.
+Far above, you can see a hole in the roof of the room, but it is too high
+above you to reach.  In the middle of the room is large shaft descending
+through the floor into the darkness below.  In the middle of that shaft is
+another kind of shaft -- sort of like a 'Fire-house pole' -- that also
+disappears into the darkness.  The shaft appears to be the only exit from the
+room.
+   There is a shaft going down.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> climb down pole
+[ Ladder Top                                          Score: 140  Moves: 209 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Ladder Top
+This is a very small room.  In the corner is a rickety wooden ladder, leading
+downward.  It might be safe to descend.  In the other corner is a brass shaft
+which disappears into the darkness above..
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> down
+[ Ladder Bottom                                       Score: 140  Moves: 210 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Ladder Bottom
+This is a rather wide room.  In the corner is a rickety wooden ladder, leading
+upward.  To the east and west are passages leaving the room.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> east
+[ Grating Room                                        Score: 140  Moves: 211 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Grating Room
+This appears to be a dead end.  The only exit is west, back the way you came.
+   Above you is an iron grate locked with a skull-and-crossbones lock.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> west
+[ Ladder Bottom                                       Score: 140  Moves: 212 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Ladder Bottom
+This is a rather wide room.  In the corner is a rickety wooden ladder, leading
+upward.  To the east and west are passages leaving the room.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> west
+[ Rabbit's Warren                                     Score: 140  Moves: 213 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Rabbit's Warren
+You are in a small room.  There are two exits.  To the east and to the north.
+Above the north exit is a sign that reads 'Rabbit's Warren'.  It sounds like
+another one of those !@#$%^&*ing mazes.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a very angry, gigantic rabbit blocking the exit to the north.
+   There is a small green frog hopping about the room.
+
+> give foot to rabbit
+[ Rabbit's Warren                                     Score: 150  Moves: 214 ]
+The rabbit is delighted that you have returned his foot.  He puts it back on to his hind leg and hops off into his warren.  He leaves his cane behind.
+
+> get cane
+[ Rabbit's Warren                                     Score: 150  Moves: 215 ]
+You are now carrying the jeweled cane.
+
+> north
+[ Inside Diamond Mine                                 Score: 150  Moves: 216 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Inside Diamond Mine
+You are lost in a maze of twisty little passages, all alike.  However, you can
+just make out some light seeping through the end of the tunnel to the north
+(HINT HINT).
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Inside Diamond Mine                                 Score: 150  Moves: 217 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Inside Diamond Mine
+You are lost in a maze of twisty little passages, all alike.  However, you can
+just make out some light seeping through the end of the tunnel to the north
+(HINT HINT).  There is also an interesting-looking passage to the east.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Inside Diamond Mine                                 Score: 150  Moves: 218 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Inside Diamond Mine
+You are lost in a maze of twisty little passages, all alike.  However, you can
+just make out some light seeping through the end of the tunnel to the north
+(HINT HINT).
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Inside Diamond Mine                                 Score: 150  Moves: 219 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Inside Diamond Mine
+You are lost in a maze of twisty little passages, all alike.  However, you can
+just make out some light seeping through the end of the tunnel to the north
+(HINT HINT).
+   A skeleton (probably a luckless adventurer) lies here.
+   You see a ring of skeleton keys. ( next to skeleton )
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Inside Diamond Mine                                 Score: 150  Moves: 220 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Inside Diamond Mine
+You are lost in a maze of twisty little passages, all alike.  However, you can just make out some light seeping through the end of the tunnel to the north
+(HINT HINT).
+
+There is a sign over a tunnel leading west that says 'DEAD END'.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Outside Diamond Mine                                Score: 150  Moves: 221 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Outside Diamond Mine
+You finally stumble out of the mine.  You see the mine entrance to the north
+and the lake shore to the east.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> east
+[ Lake Shore                                          Score: 150  Moves: 222 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Lake Shore
+You are at a dock along a beautiful, but polluted, lake.  Tied up to the dock
+is a boat.  You may enter the boat and cross the lake to the east (just use
+E or EAST).  To the south is a large room.  To the west you see the entrance to
+complex maze.  There is a sandy beach to the north.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ Junction                                            Score: 150  Moves: 223 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Junction
+You are at the junction of four corridors.  An ad on the wall reads `Buy your
+new solar powered lantern today!  Never need batteries again!'  There are
+passages leading north, south, east, and west.  There seems to be a VERY long
+corridor to the south, and from the east you can hear a horrible noise, like
+someone torturing a cow.
+   There are some matches here.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> west
+[ E-W Passage                                         Score: 150  Moves: 224 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+E-W Passage
+You are in an East-West passage.  There is a large sign here that says `Get a
+piece of the rock' - but you, puzzled, can't see any rock here.
+   There are some dead batteries here.  They look very old and are corroded.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> west
+[ Sumo Room                                           Score: 150  Moves: 225 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   In the corner, the sumo is sitting on himself.  He is quite dead.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ Smelly Corridor                                     Score: 150  Moves: 226 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south.
+The passage to the north leads into darkness.  A very strong odor is coming
+from the north.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ Smelly Cellar                                       Score: 150  Moves: 227 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are
+bare.  There is a passage leading north (where the reek is coming from).
+Besides smelling awful, the northern passage looks quite dark and foreboding.
+Stairs lead up to a 'trapped' door.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> up
+[ Inside House                                        Score: 150  Moves: 228 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+You race up the stairs at top speed.  Using you head as a battering ram, you finally break open the trap door.  However, bashing your head against the door has given you Excedrin headache #47.
+
+Inside House
+You are inside of the house, which seems very beaten down.  There is a smashed
+window leading to the east (probably broken by a baseball).
+   There is a open trap door here, which leads down to a smelly cellar.
+   There is an open bank vault here.
+      You see a book entitled "PORK Guidebook".
+      You see a golden egg.
+      There is a pot full of pot here.  It looks mighty fine.
+      There is a `One-Hour Tax exemption' form here.
+      You see a piece of black coal here.
+      There is a large baseball bat here.  It is autographed.
+      There are some bottles of some cheap wine here.
+      There is a prayer book here.
+      There is a $500 dollar bill here.
+      Your portrait is here.
+      There is a beautiful Persian carpet on the floor.
+      There is an electric guitar here.
+   There is a wooden table against one wall.
+   There is a hand gun here. ( on the table )
+   You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> put cane in vault
+[ Inside House                                        Score: 150  Moves: 229 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you put the treasure in the bank vault, a voice booms out: `Well done! You have collected 12 treasure(s) so far out of a total of  13.'
+
+> drop shovel
+[ Inside House                                        Score: 150  Moves: 230 ]
+Oh .... oh.... your head hurts....what a terrible headache....
+
+You drop the long-handled shovel.
+
+> down
+[ Smelly Cellar                                       Score: 150  Moves: 231 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Oh .... oh.... your head hurts....what a terrible headache....
+
+You hear the sound of the door slamming shut behind you and the bolt being locked in place.  You are now trapped in the smelly cellar.  No wonder, it was called a 'trapped door'.
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are
+bare.  There is a passage leading north (where the reek is coming from).
+Besides smelling awful, the northern passage looks quite dark and foreboding.
+Stairs lead up to a 'trapped' door.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Smelly Corridor                                     Score: 150  Moves: 232 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Oh .... oh.... your head hurts....what a terrible headache....
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south.
+The passage to the north leads into darkness.  A very strong odor is coming
+from the north.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Sumo Room                                           Score: 150  Moves: 233 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Oh .... oh.... your head hurts....what a terrible headache....
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   In the corner, the sumo is sitting on himself.  He is quite dead.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> east
+[ E-W Passage                                         Score: 150  Moves: 234 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+E-W Passage
+You are in an East-West passage.  There is a large sign here that says `Get a
+piece of the rock' - but you, puzzled, can't see any rock here.
+   There are some dead batteries here.  They look very old and are corroded.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> east
+[ Junction                                            Score: 150  Moves: 235 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Junction
+You are at the junction of four corridors.  An ad on the wall reads `Buy your
+new solar powered lantern today!  Never need batteries again!'  There are
+passages leading north, south, east, and west.  There seems to be a VERY long
+corridor to the south, and from the east you can hear a horrible noise, like
+someone torturing a cow.
+   There are some matches here.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ LONG Corridor                                       Score: 150  Moves: 236 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+LONG Corridor
+You are at the north end of a long corridor.  The end is not visible to the
+south.  You can go south, further into the corridor, or north to the junction.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ LONG Corridor                                       Score: 150  Moves: 237 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+You set off on the long journey south, and walk for about an hour.
+
+LONG Corridor
+You are in the middle of an extremely long corridor.  It extends forever to
+the north and to the south.  Besides that, this place is pretty boring.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ LONG Corridor                                       Score: 150  Moves: 238 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+After a brief pause for rest, you set off to the south and travel for a while.
+
+LONG Corridor
+You are at the south end of the monstrous corridor.  This is a really boring
+place, because hardly anyone has the persistence necessary to walk the entire
+corridor.  The corridor looms to the north, and a room lies to the south.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ Mirror Room                                         Score: 150  Moves: 239 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Mirror Room
+You are in a room, with a huge mirror covering the south wall. It is really
+nice and shiny.  There are passages to the north, the end not visible, and to
+the east.
+   The mirror is shattered, revealing a southern passage behind it.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ Small Room                                          Score: 150  Moves: 240 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Small Room
+You are in an empty, small room.  The shattered mirror passage leads to the
+north, and another rooms lie to the east and west.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> east
+[ Bat Room                                            Score: 150  Moves: 241 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Bat Room
+You are in the bat room.  Pictures of famous bats are hung in the room.  There
+is a passage to the west, but to the south it smells strongly of gas (not
+fuel -- the other kind.)
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ Smelly Room                                         Score: 150  Moves: 242 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Smelly Room
+You are in a small room, which smells amazingly bad.  You can go north, or descend to the source of the smell.
+
+There is a large sign nailed to the east wall.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> down
+[ Chili Contest                                       Score: 160  Moves: 243 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Chili Contest
+You are in the middle of a chili cooking and eating contest.  There is a large
+sign nailed to the west wall.  There is a passage leading to the east.
+   There are people milling around in small groups with bowls in their hands.
+   There is huge pot of bubbling chili in the center of the room.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> get chili
+[ Chili Contest                                       Score: 160  Moves: 244 ]
+You are now carrying the hot chili.
+
+> up
+[ Smelly Room                                         Score: 160  Moves: 245 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Smelly Room
+You are in a small room, which smells amazingly bad.  You can go north, or descend to the source of the smell.
+
+There is a large sign nailed to the east wall.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Bat Room                                            Score: 160  Moves: 246 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Bat Room
+You are in the bat room.  Pictures of famous bats are hung in the room.  There
+is a passage to the west, but to the south it smells strongly of gas (not
+fuel -- the other kind.)
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> west
+[ Small Room                                          Score: 160  Moves: 247 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Small Room
+You are in an empty, small room.  The shattered mirror passage leads to the
+north, and another rooms lie to the east and west.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Mirror Room                                         Score: 160  Moves: 248 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Mirror Room
+You are in a room, with a huge mirror covering the south wall. It is really
+nice and shiny.  There are passages to the north, the end not visible, and to
+the east.
+   The mirror is shattered, revealing a southern passage behind it.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ LONG Corridor                                       Score: 160  Moves: 249 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+LONG Corridor
+You are at the south end of the monstrous corridor.  This is a really boring
+place, because hardly anyone has the persistence necessary to walk the entire
+corridor.  The corridor looms to the north, and a room lies to the south.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ LONG Corridor                                       Score: 160  Moves: 250 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+You muster up all the strength you have, and begin the long journey to the north.
+
+LONG Corridor
+You are in the middle of an extremely long corridor.  It extends forever to
+the north and to the south.  Besides that, this place is pretty boring.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ LONG Corridor                                       Score: 160  Moves: 251 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+After a brief pause for rest, you set off to the north and travel for a while.
+
+LONG Corridor
+You are at the north end of a long corridor.  The end is not visible to the
+south.  You can go south, further into the corridor, or north to the junction.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> north
+[ Junction                                            Score: 160  Moves: 252 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Junction
+You are at the junction of four corridors.  An ad on the wall reads `Buy your
+new solar powered lantern today!  Never need batteries again!'  There are
+passages leading north, south, east, and west.  There seems to be a VERY long
+corridor to the south, and from the east you can hear a horrible noise, like
+someone torturing a cow.
+   There are some matches here.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> west
+[ E-W Passage                                         Score: 160  Moves: 253 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+E-W Passage
+You are in an East-West passage.  There is a large sign here that says `Get a
+piece of the rock' - but you, puzzled, can't see any rock here.
+   There are some dead batteries here.  They look very old and are corroded.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> west
+[ Sumo Room                                           Score: 160  Moves: 254 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Sumo Room
+You are in a large room that has pot holes all over it from a giant's
+foot-steps.  Besides a horrible reek of you here, there are passages leading
+south, east and west.
+   In the corner, the sumo is sitting on himself.  He is quite dead.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ Smelly Corridor                                     Score: 160  Moves: 255 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Smelly Corridor
+You are in a smelly corridor.  You see a faint light behind you to the south.
+The passage to the north leads into darkness.  A very strong odor is coming
+from the north.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> south
+[ Smelly Cellar                                       Score: 160  Moves: 256 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+Smelly Cellar
+You are in the cellar of the house.  It really reeks down here. The walls are
+bare.  There is a passage leading north (where the reek is coming from).
+Besides smelling awful, the northern passage looks quite dark and foreboding.
+Stairs lead up to a 'trapped' door.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> up
+[ Inside House                                        Score: 160  Moves: 257 ]
+The infamous Grue scurries along close at your heels.
+
+The little green frog hops along behind you.
+
+You race up the stairs at top speed.  Using you head as a battering ram, you finally break open the trap door.  However, bashing your head against the door has given you Excedrin headache #47.
+
+Inside House
+You are inside of the house, which seems very beaten down.  There is a smashed
+window leading to the east (probably broken by a baseball).
+   There is a open trap door here, which leads down to a smelly cellar.
+   There is an open bank vault here.
+      You see a book entitled "PORK Guidebook".
+      You see a golden egg.
+      There is a pot full of pot here.  It looks mighty fine.
+      There is a `One-Hour Tax exemption' form here.
+      You see a piece of black coal here.
+      There is a large baseball bat here.  It is autographed.
+      There are some bottles of some cheap wine here.
+      There is a prayer book here.
+      There is a $500 dollar bill here.
+      There is a jeweled cane here.
+      Your portrait is here.
+      There is a beautiful Persian carpet on the floor.
+      There is an electric guitar here.
+   There is a wooden table against one wall.
+   There is a hand gun here. ( on the table )
+   You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
+   There is a long-handled shovel here.
+   The infamous Grue is here.  He seems rather timid, actually.
+   There is a small green frog hopping about the room.
+
+> put chili in vault
+Oh .... oh.... your head hurts....what a terrible headache....
+
+As you put the last treasure in the bank vault, it closes and disappears behind a painting.  Just then, a booming voice says: `You have completed your quest in PORK I, worthy one!
+
+However, because this voice is so amazingly loud, it starts an earthquake. A crack opens up in the earth, and you fall into the land of PORK II !!!
+
+Your score qualifies you to the title of 'Master PORKer'.
+
+*** Congratulations.  You have won the game. ***
+
+Your score is 160 (out of 160 possible). You have visited 58 locations (out of 64 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

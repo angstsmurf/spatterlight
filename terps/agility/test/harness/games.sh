@@ -734,6 +734,32 @@ play pirate 'pirate/PIRATE.D$$' "Pirate Adventure [AGT Master's Edition]" 'You a
 # exists. SCORE typed in the swamp at 100 ends it
 play advland 'advland/ADVLAND.D$$' "Adventureland [AGT Master's Edition]" 'You are also a winner!' 'WON 100/108'
 
+# Brainscape! (Wilson & Ostergren 1985), the Master's Edition sample, compiled
+# here with MCOMPILE 1.56 (route from BRAIN.AGT). All 55 rooms; each treasure
+# is carried in a short hop to a ventricle (DROP there washes it to the
+# Foramen) because Golgi's ghost steals at 10%/turn while one is held and then
+# blocks the Accumbens for good; all collected at the Foramen at the end with
+# the hormone and pill eaten. The ghost throw (+100) cannot score: it needs the
+# vial AND the stain, and READ LABEL turns one into the other; the hormone's
+# +100 still makes 1150. RNG: one 2-wait steer at the Raphe
+play brain 'brain/BRAIN.D$$' 'Brainscape!' 'You found the growth hormone! Now you can return to your normal size!' 'WON 1150/1150'
+
+# The Master's Edition kit's HURRY.AGT (May 1993), compiled here with MCOMPILE
+# 1.56: same sizes as hurry93's files, different bytes. The base route wins
+# unchanged at the same 440 (see hurry)
+play hurry_me 'hurry_me/HURRY.D$$' "Hurry! Hurry! Hurry!! [AGT Master's Edition]" 'Congratulations!  You have won the game.' 'WON 440/450' 'Hurry! Hurry! Hurry!!'
+
+# The Master's Edition kit's PORK.AGT, compiled here with MCOMPILE 1.56: an
+# earlier revision than pork (no UNPLUG verb: "pull plug" silences the band).
+# The 1991 PORK.SOL route, adapted: one "z" before the bare-handed sumo fight
+# makes the third "kill sumo" win; the tax collector dies on the third attack
+# with no steering. 10 z's to let the lamp die
+play pork_me 'pork_me/PORK.D$$' "PORK I [AGT Master's Edition]" 'You have completed your quest in PORK I' 'WON 160/160'
+
+# The Master's Edition kit's SQUYNCH.AGT (Oct 1992), compiled here with
+# MCOMPILE 1.56; the 1.5 route wins unchanged at full score
+play squyn_me 'squyn_me/SQUYNCH.D$$' "The Squynchia Adventure [AGT Master's Edition]" 'You have been Squynched.' 'WON 250/250' 'The Squynchia Adventure'
+
 # archive.org shareware release (Classic runtime): same map and treasures as
 # the IF Archive release, own script. No PRINT FORM in this runtime (its 10
 # points are the gap); Witt's end east needs two tries under the seed; CMD 678

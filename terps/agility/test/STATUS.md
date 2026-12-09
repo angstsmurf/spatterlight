@@ -25,13 +25,17 @@ Releases added from outside `games/agt/` (see GAMES.md).  Those whose data
 matches a corpus game play that game's command script (the sixth `play`
 argument): the three 1988 AGT disk samples (Alice, Crusade, Cave), Cave and
 Humongous Cave from archive.org, Hurry! Hurry! Hurry!! 1993, Cliff Diver 1
-(1991 shareware) and The Pyramid of Muna 1.37.  The rest have their own
+(1991 shareware), The Pyramid of Muna 1.37, and the Master's Edition kit's
+own builds of Hurry! Hurry! Hurry!! and Squynchia (`hurry_me`, `squyn_me`).
+The rest have their own
 scripts:
 
 | Game | Result | Notes |
 |---|---|---|
 | Adventureland (Master's Edition) | WON 100/108 | Compiled with MCOMPILE. The hot and cold firestone are two 8-point nouns and only one exists. |
 | Pirate Adventure (Master's Edition) | WON 100/100 | Compiled with MCOMPILE. The parrot's cut lines (`check the chest!"`) are MCOMPILE's: a quote in a `PrintMessage [label]` starts inline text. MRUN 1.56 prints the same. |
+| Brainscape! (Master's Edition) | WON 1150/1150 | Compiled with MCOMPILE. The ghost throw (+100) cannot score: it needs the vial and the stain together, and READ LABEL turns one into the other; the hormone's +100 still makes 1150. Treasures carried in short hops (the ghost steals 10%/turn). |
+| PORK I (Master's Edition) | WON 160/160 | Compiled with MCOMPILE; an earlier revision than `pork` (no UNPLUG verb, `pull plug`). Sumo and tax-collector fights won bare-handed, one wait steers the sumo. |
 | Adventure in Humongous Cave (1990 shareware) | WON 990/1000 | Classic runtime: no PRINT FORM (10). CMD 678 `feed bear` destroys the red apple even when stored, so `throw food`. |
 | Windows Humongous Cave | WON 990/1000 | Same game renumbered with joke rooms; no PRINT FORM. |
 | A Dudley Dilemma 2.0 | WON 200/200 | The 1.2 route with 2.0's changed puzzles. |

@@ -10,8 +10,9 @@
 # other (their rows have source "-"); the .TTL and .INS files come straight
 # from the source archive and are ordinary fetch rows.
 #
-# Two more games, Adventureland and Pirate Adventure, are the sample sources
-# of the AGT Master's Edition (programming/agt/agtmastr.zip).  They are single
+# Six more games are the sample sources of the AGT Master's Edition
+# (programming/agt/agtmastr.zip): Adventureland, Pirate Adventure, Brainscape,
+# and the kit's own later builds of Hurry!, PORK I and Squynchia.  They are single
 # .AGT files for its MCOMPILE.EXE, which also writes the .TTL, .INS and .VOC
 # from the source, so for these every installed file is compiled.
 #
@@ -66,6 +67,10 @@ wpc       wpc.zip       WPC       std
 zimlab    zimlab.zip    ZIMLAB    std
 advland   ADVLAND.ZIP   ADVLAND   master
 pirate    PIRATE.ZIP    PIRATE    master
+brain     BRAIN.ZIP     BRAIN     master
+hurry_me  HURRY.ZIP     HURRY     master
+pork_me   PORK.ZIP      PORK      master
+squyn_me  SQUYNCH.ZIP   SQUYNCH   master
 '
 
 download() {                            # download URL -> cache, echo the path

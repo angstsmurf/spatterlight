@@ -1,0 +1,1599 @@
+
+Loading game...
+
+             +------------------------------------------------+
+             |              B R A I N S C A P E               |
+             |                                                |
+             |          An Adventure in Neuroanatomy          |
+             |                                                |
+             |     by W. Jeffrey Wilson & Lynne Ostergren     |
+             | Copyrighted 1985 by Purdue Research Foundation |
+             |    Adapted to AGT by David Malmberg in 1992    |
+             +------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+This game is being executed by:
+
+    AGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2
+    Copyright (C) 1996-1999,2001 by Robert Masenten
+    Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamen
+
+Having wolfed down a pepperoni pizza and a pitcher of beer earlier in the evening, you are sleeping very fitfully.  You thrash the pillow and turn over and turn over again in the bed.  The sheets are wadded around you like ropes. Your mind is filled with strange dreams....
+
+[Press any key...]
+
+[ Lateral Ventricle                                       Score: 0  Moves: 0 ]
+
+Lateral Ventricle
+This cavernous space is filled with cerebrospinal fluid, flowing medially toward a small opening.  As you are carried by this flow, you notice a dorsal passage that looks promising.
+
+> do
+[ Cingulate Gyrus                                        Score: 20  Moves: 1 ]
+
+Cingulate Gyrus
+This band of limbic cortex allows passage in all directions except medially and caudally.
+
+> ro
+[ Frontal Lobe                                           Score: 30  Moves: 2 ]
+
+Frontal Lobe
+This region of the cortex is concerned primarily with motor control, speech and planning, but is also implicated in various aspects of that nebulous feature of us all, our personality.  You can move both caudally and medially.
+
+> ca
+[ Motor Strip                                            Score: 90  Moves: 3 ]
+
+Motor Strip
+Voluntary motor control resides here, exerting its influence via the bundle of
+fibers descending ventrally below you.  You can move in all directions except
+dorsally.
+   There is a pyramidal cell here.
+
+> get pyramidal cell
+[ Motor Strip                                            Score: 90  Moves: 4 ]
+You are now carrying the pyramidal cell.
+
+> me
+[ Cingulate Gyrus                                        Score: 90  Moves: 5 ]
+
+Cingulate Gyrus
+This band of limbic cortex allows passage in all directions except medially and caudally.
+
+> ve
+[ Lateral Ventricle                                      Score: 90  Moves: 6 ]
+
+Lateral Ventricle
+This cavernous space is filled with cerebrospinal fluid, flowing medially toward a small opening.  As you are carried by this flow, you notice a dorsal passage that looks promising.
+
+> drop pyramidal cell
+[ Lateral Ventricle                                      Score: 40  Moves: 7 ]
+Dropped ...And carried away by the flow of the cerebrospinal fluid!
+
+> do
+[ Cingulate Gyrus                                        Score: 40  Moves: 8 ]
+
+Cingulate Gyrus
+This band of limbic cortex allows passage in all directions except medially and caudally.
+
+> la
+[ Sensory Strip                                          Score: 50  Moves: 9 ]
+
+Sensory Strip
+Shocks race through you, fingers caress you, pins prick at you, and feathers
+brush your skin here in the cortical area that mediates somatosensation. There
+is some movement rostrally, and the terrain slopes downward medially. In the
+caudal direction, things are somewhat hazy.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Motor Strip                                           Score: 50  Moves: 10 ]
+
+Motor Strip
+Voluntary motor control resides here, exerting its influence via the bundle of
+fibers descending ventrally below you.  You can move in all directions except
+dorsally.
+   The Homunculus is eyeing you with interest.
+
+> la
+[ Broca's Area                                          Score: 60  Moves: 11 ]
+You feel somehow less protected than you did a moment ago!!!
+
+Broca's Area
+This area of the frontal lobe plays an important role in speech production.
+Faint sounds originate ventrally, and you sense movement medially.  An
+important area seems to lie caudal to this, but its name escapes you.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Wernicke's Area                                       Score: 70  Moves: 12 ]
+
+Wernicke's Area
+You know what this place is, but you cannot find the words to name it.  It is
+involved in speech, you think.  Several passageways lead out of this area, but
+you cannot think of the names of the directions in which they lead.
+   There is a vesicle for GABA here.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Auditory Cortex                                       Score: 80  Moves: 13 ]
+
+Auditory Cortex
+Whirr - TICKTOCK - Meeoowwww - TraLaLaLa - CRASH - "Fourscore and seven years"
+Voices, music, and every imaginable sound envelope you.  Words seem quite loud
+in both the dorsal and caudal direction, and a bundle of fibers extends
+medially.  The landscape is hazy in the rostral direction.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Medial Geniculate Nucleus                             Score: 90  Moves: 14 ]
+
+Medial Geniculate Nucleus
+This auditory relay nucleus is located at the caudal end of the thalamus.  A
+path radiates laterally from this point, and a small hill can be seen caudally
+in the distance.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Inferior Colliculus                                  Score: 100  Moves: 15 ]
+
+Inferior Colliculus
+You are on a small hill in the auditory system.  This structure forms part of
+the tectum, the roof of the mesencephalon.  You can move rostrally, caudally,
+or ventrally.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Lateral Lemniscus                                    Score: 110  Moves: 16 ]
+
+Lateral Lemniscus
+These myelinated fibers form part of the auditory pathway.  You hear sounds
+that seem to originate in a medial direction.  A small hill rises on the
+rostral horizon.  A narrow pathway leads caudally.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Fourth Ventricle                                     Score: 120  Moves: 17 ]
+
+Fourth Ventricle
+This is a large space filled with cerebrospinal fluid.  The cerebellum towers
+above you, and several structures are apparent ventrally.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Cerebellum                                           Score: 180  Moves: 18 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Cerebellum
+You are in the Cerebellum which governs muscle coordination and the learning
+of rote movements.  This delicately structured "small brain" sits atop your
+brainstem, and controls coordinated movements.  It may also play a role in
+learning.  The sound of flowing liquid is quite loud ventrally.
+   There is a Purkinje cell here.
+   The Homunculus is eyeing you with interest.
+
+> get purkinje cell
+[ Cerebellum                                           Score: 180  Moves: 19 ]
+You are now carrying the purkinje cell.
+
+> ve
+[ Fourth Ventricle                                     Score: 180  Moves: 20 ]
+
+Fourth Ventricle
+This is a large space filled with cerebrospinal fluid.  The cerebellum towers
+above you, and several structures are apparent ventrally.
+   The Homunculus is eyeing you with interest.
+
+> drop purkinje cell
+[ Fourth Ventricle                                     Score: 130  Moves: 21 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Dropped ...And carried away by the flow of the cerebrospinal fluid!
+
+> ve
+[ Medulla                                              Score: 140  Moves: 22 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Medulla
+This primitive part of the brain, in the myelencephalon, controls vegetative
+processes essential to life.  The sound of running water is quite strong
+dorsally.  This region nears the end of a long rostral-caudal highway, and you
+can see some fibers decussating caudally.  A passage leads medially.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Pons                                                 Score: 200  Moves: 23 ]
+
+Pons
+This mesencephalic landmark contains many groups of cell bodies, as well as
+fibers that extend to the cerebellum.  The corticospinal fibers that make up
+the cerebral peduncles rostrally continue through the pons and extend
+caudally.  A narrow bundle of fibers extends dorsally, and you can see a group
+of cells in the medial direction.
+   There is some norepinephrine here.
+   The Homunculus is eyeing you with interest.
+
+> get norepinephrine
+[ Pons                                                 Score: 200  Moves: 24 ]
+You are now carrying the norepinephrine.
+
+> ca
+[ Medulla                                              Score: 200  Moves: 25 ]
+
+Medulla
+This primitive part of the brain, in the myelencephalon, controls vegetative
+processes essential to life.  The sound of running water is quite strong
+dorsally.  This region nears the end of a long rostral-caudal highway, and you
+can see some fibers decussating caudally.  A passage leads medially.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Fourth Ventricle                                     Score: 200  Moves: 26 ]
+
+Fourth Ventricle
+This is a large space filled with cerebrospinal fluid.  The cerebellum towers
+above you, and several structures are apparent ventrally.
+   The Homunculus is eyeing you with interest.
+
+> drop norepinephrine
+[ Fourth Ventricle                                     Score: 150  Moves: 27 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Dropped ...And carried away by the flow of the cerebrospinal fluid!
+
+> ve
+[ Medulla                                              Score: 150  Moves: 28 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Medulla
+This primitive part of the brain, in the myelencephalon, controls vegetative
+processes essential to life.  The sound of running water is quite strong
+dorsally.  This region nears the end of a long rostral-caudal highway, and you
+can see some fibers decussating caudally.  A passage leads medially.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Raphe Nuclei                                         Score: 210  Moves: 29 ]
+
+Raphe Nuclei
+This midline group of cell bodies forms the core of both the pons and the
+medulla.  For some reason, you feel quite drowsy.
+   There is some serotonin here.
+   The Homunculus is eyeing you with interest.
+
+> wait
+[ Raphe Nuclei                                         Score: 210  Moves: 30 ]
+Time passes...
+
+> wait
+[ Raphe Nuclei                                         Score: 210  Moves: 31 ]
+Time passes...
+
+> get serotonin
+[ Raphe Nuclei                                         Score: 210  Moves: 32 ]
+You are now carrying the serotonin.
+
+> la
+[ Medulla                                              Score: 210  Moves: 33 ]
+
+Medulla
+This primitive part of the brain, in the myelencephalon, controls vegetative
+processes essential to life.  The sound of running water is quite strong
+dorsally.  This region nears the end of a long rostral-caudal highway, and you
+can see some fibers decussating caudally.  A passage leads medially.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Fourth Ventricle                                     Score: 210  Moves: 34 ]
+
+Fourth Ventricle
+This is a large space filled with cerebrospinal fluid.  The cerebellum towers
+above you, and several structures are apparent ventrally.
+   The Homunculus is eyeing you with interest.
+
+> drop serotonin
+[ Fourth Ventricle                                     Score: 160  Moves: 35 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Dropped ...And carried away by the flow of the cerebrospinal fluid!
+
+> ve
+[ Medulla                                              Score: 160  Moves: 36 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Medulla
+This primitive part of the brain, in the myelencephalon, controls vegetative
+processes essential to life.  The sound of running water is quite strong
+dorsally.  This region nears the end of a long rostral-caudal highway, and you
+can see some fibers decussating caudally.  A passage leads medially.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Pons                                                 Score: 160  Moves: 37 ]
+
+Pons
+This mesencephalic landmark contains many groups of cell bodies, as well as
+fibers that extend to the cerebellum.  The corticospinal fibers that make up
+the cerebral peduncles rostrally continue through the pons and extend
+caudally.  A narrow bundle of fibers extends dorsally, and you can see a group
+of cells in the medial direction.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Ventral Noradrenergic Bundle                         Score: 170  Moves: 38 ]
+
+Ventral Noradrenergic Bundle
+This caudal-rostral pathway consists of noradrenergic fibers that lead from
+the locus coeruleus in the pons to the forebrain.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Pons                                                 Score: 170  Moves: 39 ]
+
+Pons
+This mesencephalic landmark contains many groups of cell bodies, as well as
+fibers that extend to the cerebellum.  The corticospinal fibers that make up
+the cerebral peduncles rostrally continue through the pons and extend
+caudally.  A narrow bundle of fibers extends dorsally, and you can see a group
+of cells in the medial direction.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Cerebral Peduncle                                    Score: 230  Moves: 40 ]
+
+Cerebral Peduncle
+The heavily myelinated highway that you find yourself on extends both
+rostrally and caudally.  A dark cluster of cell bodies is apparent dorsally.
+   There is a large oligodendrocyte here.
+   The Homunculus is eyeing you with interest.
+
+> get oligodendrocyte
+[ Cerebral Peduncle                                    Score: 230  Moves: 41 ]
+You are now carrying the large oligodendrocyte.
+
+> ca
+[ Pons                                                 Score: 230  Moves: 42 ]
+
+Pons
+This mesencephalic landmark contains many groups of cell bodies, as well as
+fibers that extend to the cerebellum.  The corticospinal fibers that make up
+the cerebral peduncles rostrally continue through the pons and extend
+caudally.  A narrow bundle of fibers extends dorsally, and you can see a group
+of cells in the medial direction.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Medulla                                              Score: 230  Moves: 43 ]
+
+Medulla
+This primitive part of the brain, in the myelencephalon, controls vegetative
+processes essential to life.  The sound of running water is quite strong
+dorsally.  This region nears the end of a long rostral-caudal highway, and you
+can see some fibers decussating caudally.  A passage leads medially.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Fourth Ventricle                                     Score: 230  Moves: 44 ]
+
+Fourth Ventricle
+This is a large space filled with cerebrospinal fluid.  The cerebellum towers
+above you, and several structures are apparent ventrally.
+   The Homunculus is eyeing you with interest.
+
+> drop oligodendrocyte
+[ Fourth Ventricle                                     Score: 180  Moves: 45 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Dropped ...And carried away by the flow of the cerebrospinal fluid!
+
+> ve
+[ Medulla                                              Score: 180  Moves: 46 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Medulla
+This primitive part of the brain, in the myelencephalon, controls vegetative
+processes essential to life.  The sound of running water is quite strong
+dorsally.  This region nears the end of a long rostral-caudal highway, and you
+can see some fibers decussating caudally.  A passage leads medially.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Pons                                                 Score: 180  Moves: 47 ]
+
+Pons
+This mesencephalic landmark contains many groups of cell bodies, as well as
+fibers that extend to the cerebellum.  The corticospinal fibers that make up
+the cerebral peduncles rostrally continue through the pons and extend
+caudally.  A narrow bundle of fibers extends dorsally, and you can see a group
+of cells in the medial direction.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Cerebral Peduncle                                    Score: 180  Moves: 48 ]
+
+Cerebral Peduncle
+The heavily myelinated highway that you find yourself on extends both
+rostrally and caudally.  A dark cluster of cell bodies is apparent dorsally.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Substantia Nigra                                     Score: 240  Moves: 49 ]
+
+Substantia Nigra
+This darkly pigmented area produces much of the dopamine found in the brain. A
+long, twisting passageway leads in a rostral direction, and you can see a
+myelinated highway ventral to your current location.  A wet, gray region lies
+dorsal to you.
+   There is some dopamine here.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ PeriAqueductal Grey Matter                           Score: 200  Moves: 50 ]
+
+PeriAqueductal Grey Matter
+This region surrounding the cerebral aqueduct plays a role in the modulation
+of pain.  Electrical stimulation of this area produces profound analgesia. A
+large hill rises rostrally, a small hill dorsally, a dark group of cells lies
+ventrally, and a path leads caudally.  You hear rapidly flowing fluid in the
+medial direction.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Superior Colliculus                                  Score: 210  Moves: 51 ]
+
+Superior Colliculus
+This large hill, together with the inferior colliculus, forms the tectum, the
+roof of the mesencephalon.  The superior colliculus is involved in visual
+tracking and reflexive eye movements.  A steep path descends ventrally into a
+nondescript, gray region.  Other passages lead both dorsally and rostrally.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Optic Tract                                          Score: 220  Moves: 52 ]
+
+Optic Tract
+This bundle of fibers carries visual infomation caudally to the lateral
+geniculate nucleus in the thalamus.  The fibers appear to decussate somewhat
+rostrally to here.  A large hill is barely visible in the ventral distance.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Optic Chiasm                                         Score: 230  Moves: 53 ]
+
+Optic Chiasm
+Optic nerve fibers from the nasal half of each retina cross here on their way
+to the lateral geniculate nucleus via the optic tracts.  A large bundle of
+fibers extends caudally, and a small path leads dorsally.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Suprachiasmatic Nucleus                              Score: 240  Moves: 54 ]
+
+Suprachiasmatic Nucleus
+This small structure is thought to be involved in the regulation of circadian
+rhythms.  You can see the optic chiasm ventrally.
+   There is a vesicle that once contained dopamine here.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Optic Chiasm                                         Score: 240  Moves: 55 ]
+
+Optic Chiasm
+Optic nerve fibers from the nasal half of each retina cross here on their way
+to the lateral geniculate nucleus via the optic tracts.  A large bundle of
+fibers extends caudally, and a small path leads dorsally.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Optic Tract                                          Score: 240  Moves: 56 ]
+
+Optic Tract
+This bundle of fibers carries visual infomation caudally to the lateral
+geniculate nucleus in the thalamus.  The fibers appear to decussate somewhat
+rostrally to here.  A large hill is barely visible in the ventral distance.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Lateral Geniculate Nucleus                           Score: 250  Moves: 57 ]
+
+Lateral Geniculate Nucleus
+Visual information is relayed caudally from this point to the occipital lobe
+of the cortex.  The optic tract enters from a rostral direction, and the rest
+of the thalamus lies medial to your current position.  A large hill is just
+apparent in a ventral direction.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Thalamus                                             Score: 260  Moves: 58 ]
+
+Thalamus
+Welcome to a major relay station of your brain, the Thalamus, which takes
+sensory information and relays it to the cortex.  Afferent pathways on their
+way to the cortex synapse here, as do efferent fibers leaving the cortex.
+Passages extend away from you in all directions except dorsally and rostrally.
+   There is a serotonergic vesicle here.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Lateral Hypothalamic Area                            Score: 270  Moves: 59 ]
+
+Lateral Hypothalamic Area
+Severe hunger grips you here, but it seems to subside as you approach a medial
+passage.  A large structure looms above you, and a passageway leads caudally.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Ventromedial Nucleus of the Hy                       Score: 280  Moves: 60 ]
+
+Ventromedial Nucleus of the Hy
+You feel quite satiated within this hypothalamic nucleus, felt to play a role
+in the inhibition of food intake.  Moving laterally gives rise to feelings of
+hunger, while ventral movement gets your hormones flowing.
+   There is a noradrenergic vesicle here.
+   The Homunculus is eyeing you with interest.
+
+> la
+[ Lateral Hypothalamic Area                            Score: 280  Moves: 61 ]
+
+Lateral Hypothalamic Area
+Severe hunger grips you here, but it seems to subside as you approach a medial
+passage.  A large structure looms above you, and a passageway leads caudally.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Mammillary Body                                      Score: 290  Moves: 62 ]
+
+Mammillary Body
+This hypothalamic region is implicated in both emotionality and sexual
+behavior.  An intriguing road lies dorsally, and a narrow path rostrally.
+Moving medially causes intense hunger pangs.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Fornix                                               Score: 300  Moves: 63 ]
+
+Fornix
+This band of fibers interconnects the hippocampus, septal area, and
+mammillary bodies of the hypothalamus.  The fibers extend ventrally,
+rostrally, and laterally.
+   The Homunculus is eyeing you with interest.
+
+> la
+[ Hippocampus                                          Score: 310  Moves: 64 ]
+
+Hippocampus
+The Hippocampus consolidates recently acquired information, somehow turning
+short-term memory into long term.  Memories well up within you in this
+structure that is thought to play a role in memory consolidation.  A
+myelinated pathway leads medially, and a small passageway leaves in a rostral
+direction.
+   There is a vesicle with traces of acetylcholine on it here.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Fornix                                               Score: 310  Moves: 65 ]
+
+Fornix
+This band of fibers interconnects the hippocampus, septal area, and
+mammillary bodies of the hypothalamus.  The fibers extend ventrally,
+rostrally, and laterally.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Septum                                               Score: 320  Moves: 66 ]
+
+Septum
+This limbic system structure seems to inhibit rage or emotionality, for
+lesioning it produces the "septal rage" phenomenon in rats.  A tunnel leads
+laterally, and other paths lead dorsally and caudally.
+   There is a scrap of paper here.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Mammillary Body                                      Score: 320  Moves: 67 ]
+
+Mammillary Body
+This hypothalamic region is implicated in both emotionality and sexual
+behavior.  An intriguing road lies dorsally, and a narrow path rostrally.
+Moving medially causes intense hunger pangs.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Lateral Hypothalamic Area                            Score: 320  Moves: 68 ]
+
+Lateral Hypothalamic Area
+Severe hunger grips you here, but it seems to subside as you approach a medial
+passage.  A large structure looms above you, and a passageway leads caudally.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Thalamus                                             Score: 320  Moves: 69 ]
+
+Thalamus
+Welcome to a major relay station of your brain, the Thalamus, which takes
+sensory information and relays it to the cortex.  Afferent pathways on their
+way to the cortex synapse here, as do efferent fibers leaving the cortex.
+Passages extend away from you in all directions except dorsally and rostrally.
+   There is a serotonergic vesicle here.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Third Ventricle                                      Score: 330  Moves: 70 ]
+
+Third Ventricle
+In this narrow fluid-filled chamber you are being carried rapidly in a caudal
+direction.  The thalamus looms large on either side of you, while ventrally
+you can make out nuclei of the hypothalamus.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Cerebral Aqueduct                                    Score: 340  Moves: 71 ]
+
+Cerebral Aqueduct
+This is a narrow passageway connecting the third and fourth ventricles. The
+flow of cerebrospinal fluid is carrying you caudally quite rapidly! You are
+surrounded by a gray region.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ PeriAqueductal Grey Matter                           Score: 340  Moves: 72 ]
+
+PeriAqueductal Grey Matter
+This region surrounding the cerebral aqueduct plays a role in the modulation
+of pain.  Electrical stimulation of this area produces profound analgesia. A
+large hill rises rostrally, a small hill dorsally, a dark group of cells lies
+ventrally, and a path leads caudally.  You hear rapidly flowing fluid in the
+medial direction.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Substantia Nigra                                     Score: 390  Moves: 73 ]
+
+Substantia Nigra
+This darkly pigmented area produces much of the dopamine found in the brain. A
+long, twisting passageway leads in a rostral direction, and you can see a
+myelinated highway ventral to your current location.  A wet, gray region lies
+dorsal to you.
+   There is some dopamine here.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Cerebral Peduncle                                    Score: 340  Moves: 74 ]
+
+Cerebral Peduncle
+The heavily myelinated highway that you find yourself on extends both
+rostrally and caudally.  A dark cluster of cell bodies is apparent dorsally.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Internal Capsule                                     Score: 350  Moves: 75 ]
+
+Internal Capsule
+You are on a heavily myelinated highway that originates somewhere dorsal to
+your present position, and extends caudally as far as you can see.  Passages
+extend laterally and ventrally.
+   The Homunculus is eyeing you with interest.
+
+> la
+[ Putamen                                              Score: 360  Moves: 76 ]
+
+Putamen
+The putamen is a component of the corpus striatum and the lentiform nucleus. A
+large number of myelinated fibers make up the roof, and provide easy handholds
+for an exit in that direction.  A soft white glow enters the room from the
+medial direction.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Globus Pallidus                                      Score: 420  Moves: 77 ]
+
+Globus Pallidus
+This extrapyramidal structure, together with the more lateral putamen, makes
+up the lentiform nucleus.  The lentiform nucleus and corpus striatum together
+make up the major telencephalic component of the basal ganglia.  The ceiling
+here is composed of large myelinated fibers, perfect for climbing.  A small,
+almost invisible passage leads in a medial direction.
+   There is some GABA here.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Nucleus Accumbens                                    Score: 380  Moves: 78 ]
+
+Nucleus Accumbens
+This region, poised between the limbic system and the basal ganglia, is
+thought to allow emotions to gain access to the motor system.  The only way
+out is laterally, the way you came in.
+   There is an old wooden chest attached to the wall here.  It is closed.
+   The Homunculus is eyeing you with interest.
+
+> la
+[ Globus Pallidus                                      Score: 430  Moves: 79 ]
+
+Globus Pallidus
+This extrapyramidal structure, together with the more lateral putamen, makes
+up the lentiform nucleus.  The lentiform nucleus and corpus striatum together
+make up the major telencephalic component of the basal ganglia.  The ceiling
+here is composed of large myelinated fibers, perfect for climbing.  A small,
+almost invisible passage leads in a medial direction.
+   There is some GABA here.
+   The Homunculus is eyeing you with interest.
+
+> get gaba
+[ Globus Pallidus                                      Score: 430  Moves: 80 ]
+You are now carrying the gaba.
+
+> do
+[ Internal Capsule                                     Score: 430  Moves: 81 ]
+
+Internal Capsule
+You are on a heavily myelinated highway that originates somewhere dorsal to
+your present position, and extends caudally as far as you can see.  Passages
+extend laterally and ventrally.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Motor Strip                                          Score: 430  Moves: 82 ]
+
+Motor Strip
+Voluntary motor control resides here, exerting its influence via the bundle of
+fibers descending ventrally below you.  You can move in all directions except
+dorsally.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Cingulate Gyrus                                      Score: 430  Moves: 83 ]
+
+Cingulate Gyrus
+This band of limbic cortex allows passage in all directions except medially
+and caudally.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Lateral Ventricle                                    Score: 430  Moves: 84 ]
+
+Lateral Ventricle
+This cavernous space is filled with cerebrospinal fluid, flowing medially
+toward a small opening.  As you are carried by this flow, you notice a dorsal
+passage that looks promising.
+   The Homunculus is eyeing you with interest.
+
+> drop gaba
+[ Lateral Ventricle                                    Score: 380  Moves: 85 ]
+Dropped ...And carried away by the flow of the cerebrospinal fluid!
+
+> do
+[ Cingulate Gyrus                                      Score: 380  Moves: 86 ]
+
+Cingulate Gyrus
+This band of limbic cortex allows passage in all directions except medially
+and caudally.
+   The Homunculus is eyeing you with interest.
+
+> la
+[ Sensory Strip                                        Score: 380  Moves: 87 ]
+
+Sensory Strip
+Shocks race through you, fingers caress you, pins prick at you, and feathers
+brush your skin here in the cortical area that mediates somatosensation. There
+is some movement rostrally, and the terrain slopes downward medially. In the
+caudal direction, things are somewhat hazy.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Association Cortex                                   Score: 390  Moves: 88 ]
+
+Association Cortex
+Recollections dance around you here.  You hear music that reminds you of a
+place that you once visited.  You met someone there, and can see her face.
+The way out is none too clear, and your memories haunt you.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Association Cortex                                   Score: 400  Moves: 89 ]
+
+Association Cortex
+
+This is a different region of the association cortex.
+   The Homunculus is eyeing you with interest.
+
+> la
+[ Association Cortex                                   Score: 410  Moves: 90 ]
+
+Association Cortex
+
+You seem to be free associating.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Association Cortex                                   Score: 420  Moves: 91 ]
+
+Association Cortex
+
+You must like this part of your brain.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Association Cortex                                   Score: 430  Moves: 92 ]
+
+Association Cortex
+
+This part of the association cortex is different from the one you just left.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Association Cortex                                   Score: 440  Moves: 93 ]
+
+Association Cortex
+
+Association cortex all looks alike, yet this looks different somehow.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Association Cortex                                   Score: 440  Moves: 94 ]
+
+Association Cortex
+
+You seem to be free associating.
+   The Homunculus is eyeing you with interest.
+
+> la
+[ Frontal Lobe                                         Score: 440  Moves: 95 ]
+
+Frontal Lobe
+This region of the cortex is concerned primarily with motor control, speech
+and planning, but is also implicated in various aspects of that nebulous
+feature of us all, our personality.  You can move both caudally and medially.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Motor Strip                                          Score: 440  Moves: 96 ]
+
+Motor Strip
+Voluntary motor control resides here, exerting its influence via the bundle of
+fibers descending ventrally below you.  You can move in all directions except
+dorsally.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Internal Capsule                                     Score: 440  Moves: 97 ]
+
+Internal Capsule
+You are on a heavily myelinated highway that originates somewhere dorsal to
+your present position, and extends caudally as far as you can see.  Passages
+extend laterally and ventrally.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Cerebral Peduncle                                    Score: 440  Moves: 98 ]
+
+Cerebral Peduncle
+The heavily myelinated highway that you find yourself on extends both
+rostrally and caudally.  A dark cluster of cell bodies is apparent dorsally.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Pons                                                 Score: 440  Moves: 99 ]
+
+Pons
+This mesencephalic landmark contains many groups of cell bodies, as well as
+fibers that extend to the cerebellum.  The corticospinal fibers that make up
+the cerebral peduncles rostrally continue through the pons and extend
+caudally.  A narrow bundle of fibers extends dorsally, and you can see a group
+of cells in the medial direction.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Medulla                                             Score: 440  Moves: 100 ]
+
+Medulla
+This primitive part of the brain, in the myelencephalon, controls vegetative
+processes essential to life.  The sound of running water is quite strong
+dorsally.  This region nears the end of a long rostral-caudal highway, and you
+can see some fibers decussating caudally.  A passage leads medially.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Pyramids                                            Score: 450  Moves: 101 ]
+
+Pyramids
+Here fibers of the corticospinal tract cross to opposite sides of the
+brainstem before descending to terminate in the spinal cord.  There is no
+obvious way out.
+   There is a rusty key here.
+   The Homunculus is eyeing you with interest.
+
+> get key
+[ Pyramids                                            Score: 450  Moves: 102 ]
+You are now carrying the rusty key.
+
+> ca
+You have reached the end of the road, so to speak, and must answer a question to leave this area.  Do NOT answer incorrectly!
+
+What basal ganglion structure, along with the globus pallidus, makes up the lentiform or lenticular nucleus?
+
+    1.  Cortex Ganglion
+    2.  Putamen
+    3.  Arterial Ganglion
+    4.  Suprachiasmatica
+    5.  Corpus Callosum
+
+Enter a number from 1 to 5: 2
+[ Mammillary Body                                     Score: 450  Moves: 103 ]
+That is absolutely correct!  Because you knew the answer, you will be transported to...
+
+Mammillary Body
+This hypothalamic region is implicated in both emotionality and sexual
+behavior.  An intriguing road lies dorsally, and a narrow path rostrally.
+Moving medially causes intense hunger pangs.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Lateral Hypothalamic Area                           Score: 450  Moves: 104 ]
+
+Lateral Hypothalamic Area
+Severe hunger grips you here, but it seems to subside as you approach a medial
+passage.  A large structure looms above you, and a passageway leads caudally.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Thalamus                                            Score: 450  Moves: 105 ]
+
+Thalamus
+Welcome to a major relay station of your brain, the Thalamus, which takes
+sensory information and relays it to the cortex.  Afferent pathways on their
+way to the cortex synapse here, as do efferent fibers leaving the cortex.
+Passages extend away from you in all directions except dorsally and rostrally.
+   There is a serotonergic vesicle here.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Third Ventricle                                     Score: 450  Moves: 106 ]
+
+Third Ventricle
+In this narrow fluid-filled chamber you are being carried rapidly in a caudal
+direction.  The thalamus looms large on either side of you, while ventrally
+you can make out nuclei of the hypothalamus.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Cerebral Aqueduct                                   Score: 450  Moves: 107 ]
+
+Cerebral Aqueduct
+This is a narrow passageway connecting the third and fourth ventricles. The
+flow of cerebrospinal fluid is carrying you caudally quite rapidly! You are
+surrounded by a gray region.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ PeriAqueductal Grey Matter                          Score: 450  Moves: 108 ]
+
+PeriAqueductal Grey Matter
+This region surrounding the cerebral aqueduct plays a role in the modulation
+of pain.  Electrical stimulation of this area produces profound analgesia. A
+large hill rises rostrally, a small hill dorsally, a dark group of cells lies
+ventrally, and a path leads caudally.  You hear rapidly flowing fluid in the
+medial direction.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Substantia Nigra                                    Score: 500  Moves: 109 ]
+
+Substantia Nigra
+This darkly pigmented area produces much of the dopamine found in the brain. A
+long, twisting passageway leads in a rostral direction, and you can see a
+myelinated highway ventral to your current location.  A wet, gray region lies
+dorsal to you.
+   There is some dopamine here.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Cerebral Peduncle                                   Score: 450  Moves: 110 ]
+
+Cerebral Peduncle
+The heavily myelinated highway that you find yourself on extends both
+rostrally and caudally.  A dark cluster of cell bodies is apparent dorsally.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Internal Capsule                                    Score: 450  Moves: 111 ]
+
+Internal Capsule
+You are on a heavily myelinated highway that originates somewhere dorsal to
+your present position, and extends caudally as far as you can see.  Passages
+extend laterally and ventrally.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Globus Pallidus                                     Score: 450  Moves: 112 ]
+
+Globus Pallidus
+This extrapyramidal structure, together with the more lateral putamen, makes
+up the lentiform nucleus.  The lentiform nucleus and corpus striatum together
+make up the major telencephalic component of the basal ganglia.  The ceiling
+here is composed of large myelinated fibers, perfect for climbing.  A small,
+almost invisible passage leads in a medial direction.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Nucleus Accumbens                                   Score: 450  Moves: 113 ]
+
+Nucleus Accumbens
+This region, poised between the limbic system and the basal ganglia, is
+thought to allow emotions to gain access to the motor system.  The only way
+out is laterally, the way you came in.
+   There is an old wooden chest attached to the wall here.  It is closed.
+   The Homunculus is eyeing you with interest.
+
+> unlock chest
+[ Nucleus Accumbens                                   Score: 450  Moves: 114 ]
+The padlock opens readily with your key!  You open the chest and find a vial, with any old and yellowed label.
+
+> get vial
+[ Nucleus Accumbens                                   Score: 450  Moves: 115 ]
+You are now carrying the crystal vial.
+
+> la
+[ Globus Pallidus                                     Score: 450  Moves: 116 ]
+
+Globus Pallidus
+This extrapyramidal structure, together with the more lateral putamen, makes
+up the lentiform nucleus.  The lentiform nucleus and corpus striatum together
+make up the major telencephalic component of the basal ganglia.  The ceiling
+here is composed of large myelinated fibers, perfect for climbing.  A small,
+almost invisible passage leads in a medial direction.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Internal Capsule                                    Score: 450  Moves: 117 ]
+
+Internal Capsule
+You are on a heavily myelinated highway that originates somewhere dorsal to
+your present position, and extends caudally as far as you can see.  Passages
+extend laterally and ventrally.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Cerebral Peduncle                                   Score: 450  Moves: 118 ]
+
+Cerebral Peduncle
+The heavily myelinated highway that you find yourself on extends both
+rostrally and caudally.  A dark cluster of cell bodies is apparent dorsally.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Substantia Nigra                                    Score: 500  Moves: 119 ]
+
+Substantia Nigra
+This darkly pigmented area produces much of the dopamine found in the brain. A
+long, twisting passageway leads in a rostral direction, and you can see a
+myelinated highway ventral to your current location.  A wet, gray region lies
+dorsal to you.
+   There is some dopamine here.
+   The Homunculus is eyeing you with interest.
+
+> get dopamine
+[ Substantia Nigra                                    Score: 500  Moves: 120 ]
+You are now carrying the dopamine.
+
+> ro
+[ Nigrostriatal Bundle                                Score: 510  Moves: 121 ]
+
+Nigrostriatal Bundle
+This caudal-rostral pathway runs from the substantia nigra to the caudate
+nucleus, bringing dopaminergic fibers from the midbrain to the forebrain.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Head of the Caudate Nucleus                         Score: 570  Moves: 122 ]
+
+Head of the Caudate Nucleus
+This large forebrain structure is a major component of the extrapyramidal
+motor system and, with the putamen, makes up the corpus striatum.  You were
+able to enter the caudate by way of the nigrostriatal bundle because you were
+carrying dopamine.  The structure narrows considerably in the caudal
+direction, but there appears to be an opening there.
+   There is some acetylcholine here.
+   The Homunculus is eyeing you with interest.
+
+> get acetylcholine
+[ Head of the Caudate Nucleus                         Score: 570  Moves: 123 ]
+You are now carrying the acetylcholine.
+
+> ca
+[ Tail of the Caudate Nucleus                         Score: 580  Moves: 124 ]
+
+Tail of the Caudate Nucleus
+This narrow tail of the caudate is quite slippery, and the footing is very
+treacherous.  The tail curves laterally and ventrally out of view in a caudal
+direction.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Amygdala                                            Score: 590  Moves: 125 ]
+You have lost your footing, and are slipping down the long, twisting tail of the caudate nucleus....
+
+Amygdala
+The Amygdala generates emotiuons from perceptions and thoughts.  This
+structure is often grouped with both the basal ganglia and the limbic system.
+It probably subserves aggression or rage.  Passages lead caudally and
+medially.
+   The Homunculus is eyeing you with interest.
+
+> me
+To pass in that direction, you must answer a question.  Once the question has been answered correctly, you will have free access between the amygdala and the limbic system.
+
+Name one of the two people credited with the theory of emotion that states that emotions arise as a result of our perception of bodily responses.
+
+    1.  Sigmund Freud
+    2.  Karl Jung
+    3.  William James
+    4.  Fredrick Sneed
+    5.  Carl Lange
+
+Enter a number from 1 to 5: 3
+[ Amygdala                                            Score: 590  Moves: 126 ]
+You are absolutely correct!  This answer has opened the limbic system to you. Try your direction again and the path will be open.
+
+> me
+[ Septum                                              Score: 590  Moves: 127 ]
+
+Septum
+This limbic system structure seems to inhibit rage or emotionality, for
+lesioning it produces the "septal rage" phenomenon in rats.  A tunnel leads
+laterally, and other paths lead dorsally and caudally.
+   There is a scrap of paper here.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Mammillary Body                                     Score: 590  Moves: 128 ]
+
+Mammillary Body
+This hypothalamic region is implicated in both emotionality and sexual
+behavior.  An intriguing road lies dorsally, and a narrow path rostrally.
+Moving medially causes intense hunger pangs.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Lateral Hypothalamic Area                           Score: 590  Moves: 129 ]
+
+Lateral Hypothalamic Area
+Severe hunger grips you here, but it seems to subside as you approach a medial
+passage.  A large structure looms above you, and a passageway leads caudally.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Thalamus                                            Score: 590  Moves: 130 ]
+
+Thalamus
+Welcome to a major relay station of your brain, the Thalamus, which takes
+sensory information and relays it to the cortex.  Afferent pathways on their
+way to the cortex synapse here, as do efferent fibers leaving the cortex.
+Passages extend away from you in all directions except dorsally and rostrally.
+   There is a serotonergic vesicle here.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Third Ventricle                                     Score: 590  Moves: 131 ]
+
+Third Ventricle
+In this narrow fluid-filled chamber you are being carried rapidly in a caudal
+direction.  The thalamus looms large on either side of you, while ventrally
+you can make out nuclei of the hypothalamus.
+   The Homunculus is eyeing you with interest.
+
+> drop dopamine
+[ Third Ventricle                                     Score: 540  Moves: 132 ]
+Dropped ...And carried away by the flow of the cerebrospinal fluid!
+
+> drop acetylcholine
+[ Third Ventricle                                     Score: 490  Moves: 133 ]
+Dropped ...And carried away by the flow of the cerebrospinal fluid!
+
+> la
+[ Thalamus                                            Score: 490  Moves: 134 ]
+
+Thalamus
+Welcome to a major relay station of your brain, the Thalamus, which takes
+sensory information and relays it to the cortex.  Afferent pathways on their
+way to the cortex synapse here, as do efferent fibers leaving the cortex.
+Passages extend away from you in all directions except dorsally and rostrally.
+   There is a serotonergic vesicle here.
+   The Homunculus is eyeing you with interest.
+
+> la
+[ Lateral Geniculate Nucleus                          Score: 490  Moves: 135 ]
+
+Lateral Geniculate Nucleus
+Visual information is relayed caudally from this point to the occipital lobe
+of the cortex.  The optic tract enters from a rostral direction, and the rest
+of the thalamus lies medial to your current position.  A large hill is just
+apparent in a ventral direction.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Optic Radiation                                     Score: 500  Moves: 136 ]
+
+Optic Radiation
+This pathway conveys visual information from the lateral geniculate nucleus to
+the visual cortex in the occipital lobe.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Visual Cortex                                       Score: 510  Moves: 137 ]
+
+Visual Cortex
+Lights, colors, forms, shapes and patterns of every conceivable shade, hue and
+brightness dance around you.  This is the cortical area concerned with visual
+information processing.  There is no obvious way out.
+   The Homunculus is eyeing you with interest.
+
+> ca
+To leave the striate cortex you must answer a question.  If you answer correctly, you will be transported to a random location elsewhere in the brain.  Dire consequences await you if your answer is incorrect!
+
+Name one of the three people who received the Nobel prize in medicine for their work on visual system physiology.
+
+    1.  Freud
+    2.  Jung
+    3.  Hubel
+    4.  Sneed
+    5.  Weisel
+    6.  Sperry
+    7.  Fredricks
+    8.  Smithson
+    9.  Seelenfreund
+    10. Malson
+
+Enter a number from 1 to 10: 3
+[ Putamen                                             Score: 510  Moves: 138 ]
+That is absolutely correct!  Because you knew the answer, you will be transported to...
+
+Putamen
+The putamen is a component of the corpus striatum and the lentiform nucleus. A
+large number of myelinated fibers make up the roof, and provide easy handholds
+for an exit in that direction.  A soft white glow enters the room from the
+medial direction.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Internal Capsule                                    Score: 510  Moves: 139 ]
+
+Internal Capsule
+You are on a heavily myelinated highway that originates somewhere dorsal to
+your present position, and extends caudally as far as you can see.  Passages
+extend laterally and ventrally.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Cerebral Peduncle                                   Score: 510  Moves: 140 ]
+
+Cerebral Peduncle
+The heavily myelinated highway that you find yourself on extends both
+rostrally and caudally.  A dark cluster of cell bodies is apparent dorsally.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Pons                                                Score: 510  Moves: 141 ]
+
+Pons
+This mesencephalic landmark contains many groups of cell bodies, as well as
+fibers that extend to the cerebellum.  The corticospinal fibers that make up
+the cerebral peduncles rostrally continue through the pons and extend
+caudally.  A narrow bundle of fibers extends dorsally, and you can see a group
+of cells in the medial direction.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Medulla                                             Score: 510  Moves: 142 ]
+
+Medulla
+This primitive part of the brain, in the myelencephalon, controls vegetative
+processes essential to life.  The sound of running water is quite strong
+dorsally.  This region nears the end of a long rostral-caudal highway, and you
+can see some fibers decussating caudally.  A passage leads medially.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Fourth Ventricle                                    Score: 510  Moves: 143 ]
+
+Fourth Ventricle
+This is a large space filled with cerebrospinal fluid.  The cerebellum towers
+above you, and several structures are apparent ventrally.
+   The Homunculus is eyeing you with interest.
+
+> la
+[ Lateral Lemniscus                                   Score: 510  Moves: 144 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Lateral Lemniscus
+These myelinated fibers form part of the auditory pathway.  You hear sounds
+that seem to originate in a medial direction.  A small hill rises on the
+rostral horizon.  A narrow pathway leads caudally.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Trapezoid Body                                      Score: 520  Moves: 145 ]
+
+Trapezoid Body
+This brainstem nucleus is the most peripheral part of the auditory system that
+you can enter.  There is no obvious exit.
+   The Homunculus is eyeing you with interest.
+
+> ca
+To leave this brainstem auditory nucleus, you must answer a question.  A correct answer will send you to another region of the brain.  An incorrect answer will be dealt with severely!
+
+What is the name of the largest band of fibers interconnecting the two hemispheres of the brain?
+
+    1.  Cortex Nucleus
+    2.  Chiasma Corpus
+    3.  Arterial Axons
+    4.  Suprachiasmatic Fibers
+    5.  Corpus Callosum
+
+Enter a number from 1 to 5: 5
+[ Ventral Noradrenergic Bundle                        Score: 520  Moves: 146 ]
+That is absolutely correct!  Because you knew the answer, you will be transported to...
+
+Ventral Noradrenergic Bundle
+This caudal-rostral pathway consists of noradrenergic fibers that lead from
+the locus coeruleus in the pons to the forebrain.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Pons                                                Score: 520  Moves: 147 ]
+
+Pons
+This mesencephalic landmark contains many groups of cell bodies, as well as
+fibers that extend to the cerebellum.  The corticospinal fibers that make up
+the cerebral peduncles rostrally continue through the pons and extend
+caudally.  A narrow bundle of fibers extends dorsally, and you can see a group
+of cells in the medial direction.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Medulla                                             Score: 520  Moves: 148 ]
+
+Medulla
+This primitive part of the brain, in the myelencephalon, controls vegetative
+processes essential to life.  The sound of running water is quite strong
+dorsally.  This region nears the end of a long rostral-caudal highway, and you
+can see some fibers decussating caudally.  A passage leads medially.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Fourth Ventricle                                    Score: 520  Moves: 149 ]
+
+Fourth Ventricle
+This is a large space filled with cerebrospinal fluid.  The cerebellum towers
+above you, and several structures are apparent ventrally.
+   The Homunculus is eyeing you with interest.
+
+> la
+[ Lateral Lemniscus                                   Score: 520  Moves: 150 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Lateral Lemniscus
+These myelinated fibers form part of the auditory pathway.  You hear sounds
+that seem to originate in a medial direction.  A small hill rises on the
+rostral horizon.  A narrow pathway leads caudally.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Inferior Colliculus                                 Score: 520  Moves: 151 ]
+
+Inferior Colliculus
+You are on a small hill in the auditory system.  This structure forms part of
+the tectum, the roof of the mesencephalon.  You can move rostrally, caudally,
+or ventrally.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Medial Geniculate Nucleus                           Score: 520  Moves: 152 ]
+
+Medial Geniculate Nucleus
+This auditory relay nucleus is located at the caudal end of the thalamus.  A
+path radiates laterally from this point, and a small hill can be seen caudally
+in the distance.
+   The Homunculus is eyeing you with interest.
+
+> ro
+[ Thalamus                                            Score: 520  Moves: 153 ]
+
+Thalamus
+Welcome to a major relay station of your brain, the Thalamus, which takes
+sensory information and relays it to the cortex.  Afferent pathways on their
+way to the cortex synapse here, as do efferent fibers leaving the cortex.
+Passages extend away from you in all directions except dorsally and rostrally.
+   There is a serotonergic vesicle here.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Lateral Hypothalamic Area                           Score: 520  Moves: 154 ]
+
+Lateral Hypothalamic Area
+Severe hunger grips you here, but it seems to subside as you approach a medial
+passage.  A large structure looms above you, and a passageway leads caudally.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Ventromedial Nucleus of the Hy                      Score: 520  Moves: 155 ]
+
+Ventromedial Nucleus of the Hy
+You feel quite satiated within this hypothalamic nucleus, felt to play a role
+in the inhibition of food intake.  Moving laterally gives rise to feelings of
+hunger, while ventral movement gets your hormones flowing.
+   There is a noradrenergic vesicle here.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Pituitary Gland                                     Score: 580  Moves: 156 ]
+
+Pituitary Gland
+Also known as the hypophysis, this endocrine organ is often called the "master
+gland" of the body.  Under the control of the hypothalamus, it secretes a
+variety of hormones.  There is no obvious way out.
+   There is a bottle labeled "Growth Hormone: Promotes growth and strength."
+   The Homunculus is eyeing you with interest.
+
+> get hormone
+[ Pituitary Gland                                     Score: 580  Moves: 157 ]
+You are now carrying the growth hormone.
+
+> ca
+A question must be answered correctly in order to leave the pituitary.  A correct answer will send you randomly to another part of the brain.  For your own sake, do NOT answer incorrectly!
+
+What diencephalic structure controls the release of hormones from the pituitary?
+
+    1.  Diencephalic 2
+    2.  Chiasmathalmus
+    3.  Pituitary Axons
+    4.  Suprachiasmatica
+    5.  Hypothalamus
+
+Enter a number from 1 to 5: 5
+[ Putamen                                             Score: 580  Moves: 158 ]
+That is absolutely correct!  Because you knew the answer, you will be transported to...
+
+Putamen
+The putamen is a component of the corpus striatum and the lentiform nucleus. A
+large number of myelinated fibers make up the roof, and provide easy handholds
+for an exit in that direction.  A soft white glow enters the room from the
+medial direction.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Internal Capsule                                    Score: 580  Moves: 159 ]
+
+Internal Capsule
+You are on a heavily myelinated highway that originates somewhere dorsal to
+your present position, and extends caudally as far as you can see.  Passages
+extend laterally and ventrally.
+   The Homunculus is eyeing you with interest.
+
+> do
+[ Motor Strip                                         Score: 580  Moves: 160 ]
+
+Motor Strip
+Voluntary motor control resides here, exerting its influence via the bundle of
+fibers descending ventrally below you.  You can move in all directions except
+dorsally.
+   The Homunculus is eyeing you with interest.
+
+> me
+[ Cingulate Gyrus                                     Score: 580  Moves: 161 ]
+
+Cingulate Gyrus
+This band of limbic cortex allows passage in all directions except medially
+and caudally.
+   The Homunculus is eyeing you with interest.
+
+> ve
+[ Lateral Ventricle                                   Score: 580  Moves: 162 ]
+
+Lateral Ventricle
+This cavernous space is filled with cerebrospinal fluid, flowing medially
+toward a small opening.  As you are carried by this flow, you notice a dorsal
+passage that looks promising.
+   The Homunculus is eyeing you with interest.
+
+> drop hormone
+[ Lateral Ventricle                                   Score: 530  Moves: 163 ]
+Dropped ...And carried away by the flow of the cerebrospinal fluid!
+
+> me
+[ Third Ventricle                                     Score: 530  Moves: 164 ]
+
+Third Ventricle
+In this narrow fluid-filled chamber you are being carried rapidly in a caudal
+direction.  The thalamus looms large on either side of you, while ventrally
+you can make out nuclei of the hypothalamus.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Cerebral Aqueduct                                   Score: 530  Moves: 165 ]
+
+Cerebral Aqueduct
+This is a narrow passageway connecting the third and fourth ventricles. The
+flow of cerebrospinal fluid is carrying you caudally quite rapidly! You are
+surrounded by a gray region.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Fourth Ventricle                                    Score: 530  Moves: 166 ]
+
+Fourth Ventricle
+This is a large space filled with cerebrospinal fluid.  The cerebellum towers
+above you, and several structures are apparent ventrally.
+   The Homunculus is eyeing you with interest.
+
+> ca
+[ Foramen of Magendie                                 Score: 990  Moves: 167 ]
+WARNING!  WARNING!  You are in the fourth ventricle!  Do not proceed caudally without your anti-immune system pill.  Without it, you will be devoured by the phagocytes and white blood cells of the immune system!
+
+Foramen of Magendie
+The cerebrospinal fluid is surging through this small opening into the
+subarachnoid space.  You will soon begin your journey back to the heart.
+   There is some acetylcholine here.
+   There is some GABA here.
+   There is some dopamine here.
+   There is a large oligodendrocyte here.
+   There is some norepinephrine here.
+   There is some serotonin here.
+   There is a bottle labeled "Growth Hormone: Promotes growth and strength."
+   There is a pyramidal cell here.
+   There is a Purkinje cell here.
+   The Homunculus is eyeing you with interest.
+
+> eat hormone
+[ Foramen of Magendie                                Score: 1040  Moves: 168 ]
+DANGER!  DANGER!  You must take an anti-immune system pill NOW!
+
+Mmmm... you suddenly feel quite a bit stronger.
+
+> eat pill
+[ Foramen of Magendie                                Score: 1040  Moves: 169 ]
+DANGER!  DANGER!  You must take an anti-immune system pill NOW!
+
+Mmmm... Suddenly you feel very protected.
+
+> get all
+[ Foramen of Magendie                                Score: 1040  Moves: 170 ]
+You are now carrying the acetylcholine.
+You are now carrying the gaba. You are now carrying the dopamine. You are now carrying the large oligodendrocyte. You are now carrying the norepinephrine. You are now carrying the serotonin. You are now carrying the pyramidal cell. You are now carrying the purkinje cell.
+
+> read label
+[ Foramen of Magendie                                Score: 1090  Moves: 171 ]
+Things are happening inside of you.  You are feeling much stronger, and could carry more!
+
+You can barely make out the faded characters.
+             "ACME Golgi Stain
+      for silver impregnation of cells
+         (and cantankerous ghosts!)"
+
+> ca
+[ Subarachnoid Space                                 Score: 1100  Moves: 172 ]
+
+Subarachnoid Space
+You are being swept forcefully toward an arachnoid villus, and a reunion with
+the blood supply.
+   The Homunculus is eyeing you with interest.
+
+> score
+From the Subarachnoid space you are swept through an arachnoid granulation and into the venous system through which blood leaves the brain.
+
+White blood cells gather hungrily around you, but you are protected from them by the powerful medication provided by Descartes.
+
+You find yourself in the jugular vein, leaving the head and coursing back toward the heart.  Fear grips you as you wonder whether or not you will be rescued by Descartes before the contractions of the heart crush you.
+
+Descartes appears, just in time to save you.
+
+"Marvelous!  You found the growth hormone! Now you can return to your normal size!" Descartes cries with relief. Are you sure you want to quit?
+
+Yes or no?  y
+[ Subarachnoid Space                                 Score: 1150  Moves: 172 ]
+Thank you for playing BRAINSCAPE!!
+
+Your score is 1150 (out of 1150 possible). You have visited 55 locations (out of 56 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

@@ -1,0 +1,258 @@
+
+
+south
+south
+climb tree
+get egg
+down
+north
+east
+west
+put egg in vault
+open trap door
+down
+get lamp
+turn on lamp
+north
+north
+# one wait steers the RNG so the third bare-handed attack kills the sumo
+z
+kill sumo
+kill sumo
+kill sumo
+east
+east
+east
+pull plug
+get guitar
+east
+east
+down
+down
+down
+down
+down
+ring bell
+up
+west
+west
+south
+south
+south
+wear tennis shoes
+south
+east
+get prayer book
+south
+south
+get money and shovel
+north
+west
+look in mirror
+south
+east
+get bat
+south
+down
+east
+get wine
+west
+up
+north
+west
+north
+north
+north
+north
+north
+drop bat
+drop shovel
+drop wine
+west
+west
+south
+south
+up
+east
+east
+south
+down
+wave money
+get pot
+up
+north
+west
+west
+put money in vault
+down
+north
+north
+west
+north
+give pot to hippy
+up
+# no steering needed here: the third bare-handed attack kills the collector
+kill tax collector
+kill tax collector
+kill tax collector
+look
+get book and form
+down
+south
+east
+south
+south
+up
+put form in vault
+put pot in vault
+put prayer book in vault
+down
+north
+north
+west
+north
+up
+get guitar
+down
+south
+east
+south
+south
+up
+put guitar in vault
+down
+north
+north
+east
+east
+get bat and shovel
+north
+drop shovel
+east
+swing bat
+north
+get picture
+south
+west
+drop bat
+drop picture
+west
+north
+north
+get diamond
+east
+get rug
+west
+north
+north
+north
+north
+east
+drop carpet
+south
+get wine
+south
+south
+# wait for the lamp to die
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+befriend grue
+get lamp
+south
+put diamond in washer
+wash diamond
+get coal
+down
+give wine to cyclops
+east
+north
+north
+north
+north
+north
+north
+get bat, picture and rug
+look
+south
+west
+west
+south
+south
+up
+put coal in vault
+put bat in vault
+put wine in vault
+put picture in vault
+put rug in vault
+get foot
+down
+north
+north
+east
+east
+north
+get shovel
+north
+dig x with shovel
+dig hole with shovel
+dig hole with shovel
+dig hole with shovel
+dig hole with shovel
+climb down pole
+down
+east
+west
+west
+give foot to rabbit
+get cane
+north
+north
+north
+north
+north
+north
+east
+south
+west
+west
+south
+south
+up
+put cane in vault
+drop shovel
+down
+north
+north
+east
+east
+south
+south
+south
+south
+south
+east
+south
+down
+get chili
+up
+north
+west
+north
+north
+north
+north
+north
+west
+west
+south
+south
+up
+put chili in vault

@@ -1,0 +1,185 @@
+# Brainscape! (AGT ME): visit all 55 rooms; carry each treasure in a short hop to a
+# ventricle, where DROP sends it to the Foramen; Golgi's ghost (10%/turn while a
+# treasure is carried) must never strike: it blocks the only exit of Accumbens forever.
+n
+
+do
+ro
+ca
+get pyramidal cell
+me
+ve
+drop pyramidal cell
+do
+la
+ro
+la
+ca
+ro
+me
+ca
+ca
+me
+do
+get purkinje cell
+ve
+drop purkinje cell
+ve
+ro
+get norepinephrine
+ca
+do
+drop norepinephrine
+ve
+me
+# 2 waits: steer the RNG so the ghost does not strike while the serotonin is carried
+wait
+wait
+get serotonin
+la
+do
+drop serotonin
+ve
+ro
+do
+ca
+ro
+get oligodendrocyte
+ca
+ca
+do
+drop oligodendrocyte
+ve
+ro
+ro
+do
+do
+ro
+ro
+ro
+do
+ve
+ca
+ca
+me
+ve
+me
+la
+ca
+do
+la
+me
+ro
+ca
+me
+do
+me
+ca
+me
+ve
+ve
+ro
+la
+me
+me
+la
+get gaba
+do
+do
+me
+ve
+drop gaba
+do
+la
+ca
+do
+la
+do
+ve
+do
+ro
+la
+ca
+ve
+ca
+ca
+ca
+ca
+get key
+ca
+2
+me
+do
+me
+ca
+me
+ve
+ve
+ro
+ve
+me
+unlock chest
+get vial
+la
+do
+ca
+do
+get dopamine
+ro
+ro
+get acetylcholine
+ca
+ca
+me
+3
+me
+ca
+me
+do
+me
+drop dopamine
+drop acetylcholine
+la
+la
+ca
+ca
+ca
+3
+do
+ca
+ca
+ca
+do
+la
+ca
+ca
+5
+ca
+ca
+do
+la
+ro
+ro
+ro
+ve
+me
+ve
+get hormone
+ca
+5
+do
+do
+me
+ve
+drop hormone
+me
+ca
+ca
+ca
+eat hormone
+eat pill
+get all
+read label
+ca
+score
+y

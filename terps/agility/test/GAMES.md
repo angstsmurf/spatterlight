@@ -55,7 +55,8 @@ One folder per release, named after the IF Archive file it came from
 (lower-cased, extension dropped): `games/cosmosrv/`, `games/soggy97/`, ...
 Folders for the Internet Archive's releases are named after the game, with a
 suffix where the IF Archive already has a release of it (`cave_ia`,
-`hugecave_sw`, `hurry93`).
+`hugecave_sw`, `hurry93`); the Master's Edition kit's builds of corpus games
+have `_me` (`hurry_me`, `pork_me`, `squyn_me`).
 Each holds only the game's own data files -- everything sharing the game's
 stem with an extension AGiliTy reads (`.D$$`, `.DA1`-`.DA6`, `.TTL`, `.INS`,
 `.VOC`, `.OPT`, `.CFG`, `.HNT`, `.STD`, or a single `.AGX`).  Runtimes,
@@ -76,7 +77,9 @@ keeps them all, each with its own walkthrough:
 | `dudley`, `dudley3`, `dudley2` | A Dudley Dilemma 1.2, 3.0 and 2.0 |
 | `cave`, `cave_ia`, `agtk1988` | AGT Colossal Cave: compiled from source, the Internet Archive's, and the 1988 AGT disk's |
 | `hugecave`, `hugecave_ia`, `hugecave_sw`, `wincave` | Adventure in Humongous Cave, two other releases, and the Windows AGT release |
-| `hurry`, `hurry93` | Hurry! Hurry! Hurry!!, and the 1993 release |
+| `hurry`, `hurry93`, `hurry_me` | Hurry! Hurry! Hurry!!, the 1993 release, and the Master's Edition kit's source (May 1993) |
+| `pork`, `pork_me` | PORK I, and the Master's Edition kit's source (a different revision) |
+| `squyn15`, `squyn_me` | The Squynchia Adventure 1.5, and the Master's Edition kit's source (Oct 1992) |
 | `cliff`, `cdadvt` | Cliff Diver, and the 1991 shareware release |
 | `muna`, `muna137` | The Pyramid of Muna, compiled from source, and the author's 1.37 |
 
@@ -135,11 +138,15 @@ four ChangePassageway room numbers into the comment's semicolon.  The script
 restores both; as shipped, Mansion compiles into a game that cannot be won.
 
 *Adventureland* (`advland`) and *Pirate Adventure* (`pirate`), David
-Malmberg's transcriptions of the Scott Adams games, are the sample sources of
+Malmberg's transcriptions of the Scott Adams games, are sample sources of
 the AGT Master's Edition kit (`programming/agt/agtmastr.zip`; the Pegasus 5.0
-CD's `AGTM1`-`AGTM4.ZIP` hold the same files).  Each is one `.AGT` file for
+CD's `AGTM1`-`AGTM4.ZIP` hold the same files).  So are *Brainscape!*
+(`brain`, Wilson and Ostergren's 1985 neuroanatomy adventure, not on the
+Archive in any other form) and the kit's own builds of three corpus games,
+`hurry_me`, `pork_me` and `squyn_me`, which differ from the released
+compiled games.  Each is one `.AGT` file for
 the kit's own `MCOMPILE.EXE` (1.56), which writes the `.TTL`, `.INS` and `.VOC`
-as well as the game, so every file in those two folders is a compiled row;
+as well as the game, so every file in those folders is a compiled row;
 it reads `STDDEFS.AGT`, `AGT.STD` and `AGT.VOC` from the kit's `MASTERS.ZIP`.
 MCOMPILE's output, too, is the same on every run.
 
