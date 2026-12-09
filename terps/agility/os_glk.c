@@ -283,104 +283,90 @@ static int gagt_clean_exit_test = FALSE;
 
 
 /*
+ * GAGT_OPTIONS
+ *
+ * The command line options, once: the option without its "-", its help
+ * line, and what it sets.  This list builds both gagt_parse_option() and
+ * glkunix_arguments[] below.  Spatterlight passes no options; Gargoyle
+ * and the CheapGlk test build can.
+ */
+#define GAGT_OPTIONS(X) \
+  X ("gf", "-gf        Force Glk to use only a fixed width font", \
+     gagt_font_mode = FONT_FIXED_WIDTH) \
+  X ("gp", "-gp        Allow Glk to use only a proportional font", \
+     gagt_font_mode = FONT_PROPORTIONAL) \
+  X ("ga", "-ga        Try to use a suitable Glk font automatically", \
+     gagt_font_mode = FONT_AUTOMATIC) \
+  X ("gd", "-gd        Delay for the full period in Glk", \
+     gagt_delay_mode = DELAY_FULL) \
+  X ("gh", "-gh        Delay for approximately half the period in Glk", \
+     gagt_delay_mode = DELAY_SHORT) \
+  X ("gn", "-gn        Turn off all game delays in Glk", \
+     gagt_delay_mode = DELAY_OFF) \
+  X ("gr", "-gr        Turn off Glk text replacement", \
+     gagt_replacement_enabled = FALSE) \
+  X ("gx", "-gx        Turn off Glk abbreviation expansions", \
+     gagt_abbreviations_enabled = FALSE) \
+  X ("gs", "-gs        Display a short status window in Glk", \
+     gagt_extended_status_enabled = FALSE) \
+  X ("gl", "-gl        Display an extended status window in Glk", \
+     gagt_extended_status_enabled = TRUE) \
+  X ("gc", "-gc        Turn off Glk command escapes in games", \
+     gagt_commands_enabled = FALSE) \
+  X ("gD", "-gD        Turn on Glk port module debug tracing", \
+     DEBUG_OUT = TRUE) \
+  X ("g#", "-g#        Test for clean exit (Glk module debugging only)", \
+     gagt_clean_exit_test = TRUE) \
+  X ("1", "-1         IRUN Mode: Print messages in first person", \
+     irun_mode = TRUE) \
+  X ("d", "-d         Debug metacommand execution", \
+     DEBUG_AGT_CMD = TRUE) \
+  X ("t", "-t         Test mode", \
+     BATCH_MODE = TRUE) \
+  X ("c", "-c         Create test file", \
+     make_test = TRUE) \
+  X ("m", "-m         Force descriptions to be loaded from disk", \
+     descr_maxmem = 0) \
+  X ("p", "-p         Debug parser", \
+     debug_parse = TRUE) \
+  X ("x", "-x         Debug verb execution loop", \
+     DEBUG_EXEC_VERB = TRUE) \
+  X ("a", "-a         Debug disambiguation system", \
+     DEBUG_DISAMBIG = TRUE) \
+  X ("s", "-s         Debug STANDARD message handler", \
+     DEBUG_SMSG = TRUE)
+
+
+/*
  * gagt_parse_option()
  *
- * Glk-ified version of AGiliTy's parse_options() function.  In practice,
- * because Glk has got to them first, most options that come in here are
- * probably going to be single-character ones, since this is what we told
- * Glk in the arguments structure above.  The Glk font control and other
- * special tweaky flags will probably be the only multiple-character ones.
+ * Glk-ified version of AGiliTy's parse_options() function.  Options may be
+ * run together after one "-", as in "-gfgn" or "-pd".  Returns FALSE for
+ * an option that GAGT_OPTIONS does not list.
+ *
+ * Until 2026-12 "-gs" turned the extended status line on and "-gl" turned
+ * it off, the reverse of their help lines and of the STATUS command.
  */
 static int
 gagt_parse_option (const char *option)
 {
-  unsigned int index;
+  const char *rest;
   assert (option);
 
   assert (option[0] == '-');
-  for (index = 1; option[index]; index++)
+  for (rest = option + 1; *rest;)
     {
-      switch (option[index])
-        {
-        case 'g':
-          switch (option[++index])
-            {
-            case 'f':
-              gagt_font_mode = FONT_FIXED_WIDTH;
-              break;
-            case 'p':
-              gagt_font_mode = FONT_PROPORTIONAL;
-              break;
-            case 'a':
-              gagt_font_mode = FONT_AUTOMATIC;
-              break;
-            case 'd':
-              gagt_delay_mode = DELAY_FULL;
-              break;
-            case 'h':
-              gagt_delay_mode = DELAY_SHORT;
-              break;
-            case 'n':
-              gagt_delay_mode = DELAY_OFF;
-              break;
-            case 'r':
-              gagt_replacement_enabled = FALSE;
-              break;
-            case 'x':
-              gagt_abbreviations_enabled = FALSE;
-              break;
-            case 's':
-              gagt_extended_status_enabled = TRUE;
-              break;
-            case 'l':
-              gagt_extended_status_enabled = FALSE;
-              break;
-            case 'c':
-              gagt_commands_enabled = FALSE;
-              break;
-            case 'D':
-              DEBUG_OUT = TRUE;
-              break;
-            case '#':
-              gagt_clean_exit_test = TRUE;
-              break;
-            default:
-              return FALSE;
-            }
-          break;
-
-        case 'p':
-          debug_parse = TRUE;
-          break;
-        case 'a':
-          DEBUG_DISAMBIG = TRUE;
-          break;
-        case 'd':
-          DEBUG_AGT_CMD = TRUE;
-          break;
-        case 'x':
-          DEBUG_EXEC_VERB = TRUE;
-          break;
-        case 's':
-          DEBUG_SMSG = TRUE;
-          break;
-        case 'm':
-          descr_maxmem = 0;
-          break;
-        case 't':
-          BATCH_MODE = TRUE;
-          break;
-        case 'c':
-          make_test = TRUE;
-          break;
-        case '1':
-          irun_mode = TRUE;
-          break;
-
-        case '?':
-        default:
-          return FALSE;
+#define GAGT_TRY_OPTION(name, help, action)                     \
+      if (strncmp (rest, name, sizeof (name) - 1) == 0)         \
+        {                                                       \
+          action;                                               \
+          rest += sizeof (name) - 1;                            \
+          continue;                                             \
         }
+      GAGT_OPTIONS (GAGT_TRY_OPTION)
+#undef GAGT_TRY_OPTION
+
+      return FALSE;
     }
 
   return TRUE;
@@ -734,55 +720,17 @@ glk_main (void)
 /*
  * Glk arguments for UNIX versions of the Glk interpreter.
  */
+#define GAGT_GLKUNIX_ARGUMENT(name, help, action) \
+  {(char *) "-" name, glkunix_arg_NoValue, (char *) help},
+
 glkunix_argumentlist_t glkunix_arguments[] = {
-  {(char *) "-gf", glkunix_arg_NoValue,
-   (char *) "-gf        Force Glk to use only a fixed width font"},
-  {(char *) "-gp", glkunix_arg_NoValue,
-   (char *) "-gp        Allow Glk to use only a proportional font"},
-  {(char *) "-ga", glkunix_arg_NoValue,
-   (char *) "-ga        Try to use a suitable Glk font automatically"},
-  {(char *) "-gd", glkunix_arg_NoValue,
-   (char *) "-gd        Delay for the full period in Glk"},
-  {(char *) "-gh", glkunix_arg_NoValue,
-   (char *) "-gh        Delay for approximately half the period in Glk"},
-  {(char *) "-gn", glkunix_arg_NoValue,
-   (char *) "-gn        Turn off all game delays in Glk"},
-  {(char *) "-gr", glkunix_arg_NoValue,
-   (char *) "-gr        Turn off Glk text replacement"},
-  {(char *) "-gx", glkunix_arg_NoValue,
-   (char *) "-gx        Turn off Glk abbreviation expansions"},
-  {(char *) "-gs", glkunix_arg_NoValue,
-   (char *) "-gs        Display a short status window in Glk"},
-  {(char *) "-gl", glkunix_arg_NoValue,
-   (char *) "-gl        Display an extended status window in Glk"},
-  {(char *) "-gc", glkunix_arg_NoValue,
-   (char *) "-gc        Turn off Glk command escapes in games"},
-  {(char *) "-gD", glkunix_arg_NoValue,
-   (char *) "-gD        Turn on Glk port module debug tracing"},
-  {(char *) "-g#", glkunix_arg_NoValue,
-   (char *) "-g#        Test for clean exit (Glk module debugging only)"},
-  {(char *) "-1", glkunix_arg_NoValue,
-   (char *) "-1         IRUN Mode: Print messages in first person"},
-  {(char *) "-d", glkunix_arg_NoValue,
-   (char *) "-d         Debug metacommand execution"},
-  {(char *) "-t", glkunix_arg_NoValue,
-   (char *) "-t         Test mode"},
-  {(char *) "-c", glkunix_arg_NoValue,
-   (char *) "-c         Create test file"},
-  {(char *) "-m", glkunix_arg_NoValue,
-   (char *) "-m         Force descriptions to be loaded from disk"},
-  {(char *) "-p", glkunix_arg_NoValue,
-   (char *) "-p         Debug parser"},
-  {(char *) "-x", glkunix_arg_NoValue,
-   (char *) "-x         Debug verb execution loop"},
-  {(char *) "-a", glkunix_arg_NoValue,
-   (char *) "-a         Debug disambiguation system"},
-  {(char *) "-s", glkunix_arg_NoValue,
-   (char *) "-s         Debug STANDARD message handler"},
+  GAGT_OPTIONS (GAGT_GLKUNIX_ARGUMENT)
   {(char *) "", glkunix_arg_ValueCanFollow,
    (char *) "filename   game to run"},
   {NULL, glkunix_arg_End, NULL}
 };
+
+#undef GAGT_GLKUNIX_ARGUMENT
 
 
 /*
