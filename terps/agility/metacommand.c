@@ -198,8 +198,8 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
     oprec->errmsg="GAME ERROR: Negative token found.";
     return 1;
   }
-  oprec->optype=optype=op/2048; /* Split op into operand proper and optype */
-  oprec->op=op=op%2048;
+  oprec->optype=optype=OP_TYPE(op); /* Split op into operand proper and optype */
+  oprec->op=op=OP_CODE(op);
   oprec->opdata=get_opdef(op);
 
   if (oprec->opdata==&illegal_def) {
@@ -295,7 +295,7 @@ static rbool decode_args(int ip,op_rec *oprec)
   }
   if (DEBUG_AGT_CMD && !supress_debug) {
     if (oprec->negate) { /* Output NOT */
-      debug_cmd_out(ip,108,0,0,0);
+      debug_cmd_out(ip,COND_NOT,0,0,0);
       ip++;
     }
   }

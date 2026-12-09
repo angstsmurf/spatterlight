@@ -480,8 +480,8 @@ void cmd_codes_out(integer *clist,int cnt)
   save_dbg_nomsg=0;  /* Just to silence compiler warnings */
   while(ip<cnt && !endflag) {
     printf("  %2d:",ip);
-    op=clist[ip]%2048;
-    optype=clist[ip]/2048;
+    op=OP_CODE(clist[ip]);
+    optype=OP_TYPE(clist[ip]);
     opdata=get_opdef(op);
     ip++;
     if (opdata==&illegal_def) 

@@ -1192,7 +1192,7 @@ void cmds_syns_canon(void)
 /* Returns the opdef structure associated with an opcode */
 const opdef *get_opdef(integer op)
 {
-  op=op%2048;  /* Strip operand information */
+  op=OP_CODE(op);  /* Strip operand information */
   if (op<0 || (op>MAX_COND && op<START_ACT) || (op>PREWIN_ACT && op<WIN_ACT)
       || (op>MAX_ACT) ) {
     return &illegal_def;

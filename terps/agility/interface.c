@@ -176,13 +176,13 @@ char *agt_readline(int in_type)
 {
   char *s;
 
-  if (PURE_INPUT) agt_textcolor(-1);
+  if (PURE_INPUT) agt_textcolor(AGT_EMPHASIS);
   if (logflag&2) {
     s=get_log();
     agt_newline();
   } else  
     s=agt_input(in_type);
-  if (PURE_INPUT) agt_textcolor(-2);
+  if (PURE_INPUT) agt_textcolor(AGT_DE_EMPHASIS);
 
   if (logflag&1)
     put_log(s);
@@ -194,14 +194,14 @@ char agt_getchar(void)
 {
   char c, *s, buff[2];
 
-  if (PURE_INPUT) agt_textcolor(-1);
+  if (PURE_INPUT) agt_textcolor(AGT_EMPHASIS);
   if (logflag&2) {
     s=get_log();
     c=s[0];
     rfree(s);
   } else 
     c=agt_getkey(1);
-  if (PURE_INPUT) agt_textcolor(-2);
+  if (PURE_INPUT) agt_textcolor(AGT_DE_EMPHASIS);
   if (logflag&1) {
     buff[0]=c;buff[1]=0;
     put_log(buff);
@@ -253,7 +253,7 @@ static uchar xlat_format_code(uchar c)
 static void run_format_code(uchar c)
 {
   if (c<FMT_CODE_CNT) 
-    agt_textcolor(c-3);
+    agt_textcolor(c-3);  /* \r code c is agt_textcolor value c-3 */
 }
 
 #define format_code(c) ((c>0 && c<=LAST_TEXTCODE)||((uchar)c==FORMAT_CODE))  
@@ -350,12 +350,12 @@ void writestr(const char *s)
       if (bold_mode)  /* Translate as BOLD toggle */
 	{
 	  if (textbold)
-	    agt_textcolor(-2);  /* Turn bold off */
-	  else agt_textcolor(-1); /* Turn bold on */
+	    agt_textcolor(AGT_DE_EMPHASIS);  /* Turn bold off */
+	  else agt_textcolor(AGT_EMPHASIS); /* Turn bold on */
 	  textbold=!textbold;
 	}
       else /* translate as BLACK */
-	agt_textcolor(0);
+	agt_textcolor(AGT_BLACK);
     }
     else if (s[i]>0 && s[i]<=LAST_TEXTCODE) 
       agt_textcolor(s[i++]);
@@ -478,9 +478,9 @@ void textbox(char *(txt[]),int len,unsigned long flags)
   int i, width, padwidth;
   int *linewidth;
 
-  agt_textcolor(7);
-  if (flags & TB_BOLD) agt_textcolor(-1);
-  else agt_textcolor(-2);
+  agt_textcolor(AGT_NORMAL);
+  if (flags & TB_BOLD) agt_textcolor(AGT_EMPHASIS);
+  else agt_textcolor(AGT_DE_EMPHASIS);
 
   linewidth=rmalloc(len*sizeof(int));
 
@@ -505,7 +505,7 @@ void textbox(char *(txt[]),int len,unsigned long flags)
   quotemode=0; /* Back to normal */
   rfree(linewidth);
 
-  agt_textcolor(7);
+  agt_textcolor(AGT_NORMAL);
   textbold=0;
 }
 
@@ -561,7 +561,7 @@ int agt_menu(char *header,int size,int width,menuentry *menu,char **typed)
     i=(n>=1 && n<=size) ? (int)(n-1) : -1;
     if (i<0) 
       writeln("Please choose an option from the menu.");
-  } while (!quitflag && !doing_restore && i<0);
+  } while (!quitflag && !pending && i<0);
   return i;
 }
 
@@ -572,14 +572,14 @@ void prompt_out(int n)
 /* n=1 standard prompt
    n=2 question prompt */
 {
-  agt_textcolor(7);
-  if (PURE_INPUT && n==1) agt_textcolor(-1);
+  agt_textcolor(AGT_NORMAL);
+  if (PURE_INPUT && n==1) agt_textcolor(AGT_EMPHASIS);
   if (n==1) {
     agt_newline();
     gen_sysmsg(1,">",MSG_MAIN,NULL);
   }
   if (n==2) agt_puts("? ");
-  agt_textcolor(7);
+  agt_textcolor(AGT_NORMAL);
 }
 
 void agt_waitkey(void)
@@ -682,7 +682,7 @@ void replay(int delay)
 
 void agt_quit(void)
 {
-  doing_restore=4;
+  pending=PENDING_QUIT;
 }
 
 
@@ -697,7 +697,7 @@ fc_type new_game(void)
 void agt_newgame(fc_type fc)
 {
   newgame_fc=fc;
-  doing_restore=3;
+  pending=PENDING_NEWGAME;
 }
 
 void set_default_options(void)

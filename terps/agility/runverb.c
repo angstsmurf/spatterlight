@@ -1343,7 +1343,7 @@ static rbool run_builtin_verb(rbool objswap, int redir_flag)
 		  " printed every time you enter a room)]");
 	  break;
 	case VERB_SAVE: cmd_saveable=0;savegame();break;
-	case VERB_RESTORE: cmd_saveable=0;doing_restore=1; return 0;
+	case VERB_RESTORE: cmd_saveable=0;pending=PENDING_RESTORE; return 0;
 	case VERB_SCRIPT: cmd_saveable=0;script(1);break;
 	case VERB_UNSCRIPT: cmd_saveable=0;script(0);break;
 	case VERB_INSTRUCTIONS:         /* INSTRUCTIONS */
@@ -1354,7 +1354,7 @@ static rbool run_builtin_verb(rbool objswap, int redir_flag)
 	case VERB_RESTART: cmd_saveable=0; /* RESTART */
 	  if (restart_state==NULL) 
 	   writeln("Sorry, too little memory to support RESTART.");
-	  else {doing_restore=2;return 0;}
+	  else {pending=PENDING_RESTART;return 0;}
 	  break;
 	case VERB_NOTIFY: cmd_saveable=0;    /* NOTIFY */
 	  notify_flag=!notify_flag; 
@@ -1422,7 +1422,7 @@ static void finish_turn(int save_vb, rbool turndone, int *p_redir_flag)
 {
   compute_seen();
 
-  if (!PURE_AFTER && !doing_restore && end_of_turn)
+  if (!PURE_AFTER && !pending && end_of_turn)
     increment_turn();
 
   beforecmd=0; 

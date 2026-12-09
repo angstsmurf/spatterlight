@@ -1590,7 +1590,7 @@ char *menu_cmd(void)
   /* Get verb+prep */
   choice=agt_menu("",vm_size,vm_width,verbmenu,&typed);
   if (choice==MENU_TYPED) return typed;
-  if (choice==-1 || doing_restore) return NULL; 
+  if (choice==-1 || pending) return NULL; 
 
   verbword=verbinfo[choice].verb;
   prep=verbinfo[choice].prep;
@@ -1639,7 +1639,7 @@ char *menu_cmd(void)
 
     choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu,&typed);
     rfree(curr_cmd);
-    if (choice<0 || doing_restore) 
+    if (choice<0 || pending) 
       {rfree(nounmenu);rfree(nounval);rfree(lnoun);return typed;}
 
     n=strlen(echo);
@@ -1660,7 +1660,7 @@ char *menu_cmd(void)
 
     choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu,&typed);
     rfree(curr_cmd);
-    if (choice<0 || doing_restore) 
+    if (choice<0 || pending) 
       {rfree(lnoun);rfree(nounmenu);rfree(nounval);return typed;}
 
     menu_noun_rec(nounval[choice],&mobj);

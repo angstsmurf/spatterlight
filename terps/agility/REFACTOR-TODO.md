@@ -18,7 +18,7 @@ Order of the sections is the suggested order of work.
 and so is the menu mode fix that came out of 4.4. Line numbers in those
 sections are from the audit and are now out of date. Sections 8-12 are a
 second audit, at f40b7788e (2026-12-09), with that commit's line numbers;
-sections 8 and 9 are done.
+sections 8 to 10 are done.
 Fixes made along the way:
 - Querido (the Dutch AGT 1.2 runtime) has 170-byte room records with no noun
   count and no points; `light` follows `locked_door`. We read the English
@@ -661,7 +661,7 @@ prototype now matches.
 
 ## 10. Bare numbers that have names elsewhere
 
-- [ ] **Text attributes.** `agt_textcolor()` takes 0-11, -1 and -2. The
+- [x] **Text attributes.** `agt_textcolor()` takes 0-11, -1 and -2. The
   names (`AGT_NORMAL`, `AGT_EMPHASIS`, `AGT_DE_EMPHASIS`,
   `AGT_FIXED_FONT`, ...) are a private enum in `os_glk_style.c:37-51`,
   while the engine passes 30 bare numbers: `agil.c` (7), `interface.c`
@@ -669,16 +669,22 @@ prototype now matches.
   `os_glk_style.c` for the meaning). `run_format_code`
   (`interface.c:319`) passes `c-3`. Move the enum to `interp.h` next to
   the prototype and use it.
-- [ ] **`doing_restore`** (`interp.h:100`) is a `char` holding 0-4: 1 restore,
+  *Done.* `c-3` and the raw text codes (`agt_textcolor(s[i++])`) stay
+  numbers, with a comment.
+- [x] **`doing_restore`** (`interp.h:100`) is a `char` holding 0-4: 1 restore,
   2 restart, 3 new game, 4 quit. Set at `runverb.c:1346`, `1357` and
   `interface.c:970-995`, tested at `agil.c:633-638`, `1027-1046` and in five
   "any pending" checks. An enum (`PENDING_NONE`, `PENDING_RESTORE`, ...).
   The name is also wrong for three of the four values.
-- [ ] **Metacommand opcode words.** `op/2048` and `op%2048` split an
+  *Done:* `pending`, of type `pending_action` (`PENDING_NONE`,
+  `_RESTORE`, `_RESTART`, `_NEWGAME`, `_QUIT`), in `interp.h`.
+- [x] **Metacommand opcode words.** `op/2048` and `op%2048` split an
   operand type from an opcode in `metacommand.c:201-202`,
   `gamedata.c:1201` and `agtout.c:483-484`; `debug_cmd_out(ip,108,...)`
   (`metacommand.c:298`) means `COND_NOT`. Two macros in `opcodes.h` and
   the enum name.
+  *Done:* `OP_CODE()`, `OP_TYPE()` and `OP_TOKEN_SPLIT` in `opcodes.h`;
+  `COND_NOT` is 108.
 
 
 ## 11. The Glk port (`os_glk_*.c`, Baldwin's code plus ours)

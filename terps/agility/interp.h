@@ -93,7 +93,16 @@ global rbool can_undo;  /* Can we UNDO the last turn? */
 
 global uchar *restart_state, *undo_state; /* Store old game states for 
 				     RESTART and UNDO */
-global char doing_restore; /* Have we been asked to RESTORE? */
+/* What the main loop has been asked to do once the current command is
+   over.  Anything but PENDING_NONE also cuts the command short. */
+typedef enum {
+  PENDING_NONE = 0,
+  PENDING_RESTORE,   /* RESTORE */
+  PENDING_RESTART,   /* RESTART */
+  PENDING_NEWGAME,   /* agt_newgame(): run another game (Klaustrophobia) */
+  PENDING_QUIT       /* agt_quit() */
+} pending_action;
+global pending_action pending;
 
 global rbool do_look;  /* True if we should print a room description */
 global rbool do_autoverb; /* True if we should run the autoexec verb 
@@ -430,6 +439,25 @@ void close_interface(void);
 char *agt_input(int in_type); /* read line, return malloc'd string */ 
 char agt_getkey(rbool echo_char); 
 void agt_clrscr(void);
+/* The values agt_textcolor() takes: a colour (0-9; 7 is normal text), a
+   font, or bold on and off.  Format codes in game text are these numbers
+   plus 3 (interface.c run_format_code). */
+enum {
+  AGT_BLACK = 0,
+  AGT_BLUE = 1,
+  AGT_GREEN = 2,
+  AGT_CYAN = 3,
+  AGT_RED = 4,
+  AGT_MAGENTA = 5,
+  AGT_BROWN = 6,
+  AGT_NORMAL = 7,
+  AGT_BLINKING = 8,
+  AGT_WHITE = 9,
+  AGT_FIXED_FONT = 10,
+  AGT_VARIABLE_FONT = 11,
+  AGT_EMPHASIS = -1,
+  AGT_DE_EMPHASIS = -2
+};
 void agt_textcolor(int c);
 void agt_delay(int n); /* n in seconds */
 int agt_rand(int a,int b); /* Return random number from a to b, inclusive */

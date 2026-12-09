@@ -15,6 +15,12 @@
 #ifndef AGIL_OPCODES_H
 #define AGIL_OPCODES_H
 
+/* A token in a command's code is OP_TOKEN_SPLIT times its operand-type
+   bits plus the opcode. */
+#define OP_TOKEN_SPLIT 2048
+#define OP_CODE(tok) ((tok)%OP_TOKEN_SPLIT)
+#define OP_TYPE(tok) ((tok)/OP_TOKEN_SPLIT)
+
 #define AGT_COND_OPS(a,b,c) \
   b(AtLocation,r),b(AtLocationGT,n), b(AtLocationLT,n),                         \
     a(SongPlaying),a(SoundIsOn),a(DirectionOK),b(DirectionIs,AGT_DIR),          \

@@ -150,9 +150,9 @@ static void print_title(fc_type fc)
     if (s!=NULL) {
       s[0]=toupper(s[0]);
       agt_center(1);
-      agt_textcolor(-1);
+      agt_textcolor(AGT_EMPHASIS);
       writeln(s);
-      agt_textcolor(-2);
+      agt_textcolor(AGT_DE_EMPHASIS);
       agt_center(0);
       rfree(s);
     }
@@ -184,12 +184,12 @@ static void print_title(fc_type fc)
       if (center_mode<=0) center_mode=TB_CENTER;
       else center_mode=TB_NOCENT;
     
-    if (!bold_mode) agt_textcolor(-1);
+    if (!bold_mode) agt_textcolor(AGT_EMPHASIS);
     agt_clrscr();
     textbox(buff+skip_line,height-skip_line,center_mode|
 	    ( bold_mode ? 0: TB_BOLD) | TB_TTL |
 	    ( box_title ? TB_BORDER : 0));
-    if (!bold_mode) agt_textcolor(-2); /* Bold off */
+    if (!bold_mode) agt_textcolor(AGT_DE_EMPHASIS); /* Bold off */
   }  /* End printing of title proper */
 
   if (agx_file)
@@ -197,7 +197,7 @@ static void print_title(fc_type fc)
   else 
     free_ttl(buff);
 
-  agt_textcolor(7);
+  agt_textcolor(AGT_NORMAL);
   agt_center(1);
   if (buff!=NULL) {
     if (aver<AGX00 && height<=screen_height-6) 
@@ -205,7 +205,7 @@ static void print_title(fc_type fc)
     if (height<=screen_height-9) writeln("");
     if (height<=screen_height-5) writeln("This game is being executed by");
   }
-  agt_textcolor(-1);
+  agt_textcolor(AGT_EMPHASIS);
   s=rmalloc(80);
   if (height<=screen_height-5)
     snprintf(s,80,"AGiliTy: "
@@ -216,7 +216,7 @@ static void print_title(fc_type fc)
 	    version_str);
   writeln(s);
   rfree(s);
-  agt_textcolor(-2);
+  agt_textcolor(AGT_DE_EMPHASIS);
   if (height<=screen_height-5)
     writeln("Copyright (C) 1996-99,2001 by Robert Masenten"); 
   if (height<=screen_height-3) writeln(portstr);
@@ -511,7 +511,7 @@ static void parse_loop(void)
 {
   for(ip=0;ip>=0 && ip<MAXINPUT && input[ip]!=-1; ) {
     if (!parse() || quitflag || winflag || deadflag ||endflag) break;
-    if (doing_restore) break;
+    if (pending) break;
     if (ip>=0 && ip<MAXINPUT && input[ip]!=-1)
       writeln(""); /* Insert blank lines between commands when dealing
 		      with THEN lists */
@@ -600,7 +600,7 @@ static void mainloop(void)
 {
   char *s;
 
-  doing_restore=0;
+  pending=PENDING_NONE;
   while(!quitflag)
     {
       prompt_out(1);  /* In menu mode the menu follows the prompt */
@@ -609,21 +609,21 @@ static void mainloop(void)
       else
 	s=agt_readline(0);
       if (s!=NULL) {
-	if (dutch_agt && !doing_restore) dutch_split_verbs(s);
-	if (!doing_restore && print_order_form(s)) {
+	if (dutch_agt && !pending) dutch_split_verbs(s);
+	if (!pending && print_order_form(s)) {
 	  rfree(s);
 	  continue;
 	}
-	if (!doing_restore) tokenise(s);   /* Tokenizes into input */
+	if (!pending) tokenise(s);   /* Tokenizes into input */
 	rfree(s);
-	if (!doing_restore) parse_loop();
+	if (!pending) parse_loop();
       } 
-      if (doing_restore) {
-	if (doing_restore==1) loadgame();
-	else if (doing_restore==2) restart_game();
-	else if (doing_restore==3 || doing_restore==4) 
+      if (pending) {
+	if (pending==PENDING_RESTORE) loadgame();
+	else if (pending==PENDING_RESTART) restart_game();
+	else if (pending==PENDING_NEWGAME || pending==PENDING_QUIT) 
 	  return; /* Quit or New game requested */
-	doing_restore=0;	
+	pending=PENDING_NONE;	
       }
       if (winflag || deadflag || endflag || quitflag) 
 	game_end(); 
@@ -996,24 +996,24 @@ void run_game(fc_type fc)
 {
   fc_type next=NULL;
 
-  doing_restore=0;
+  pending=PENDING_NONE;
   rm_acct=1;rm_trap=1;  
   ralloc_cnt=rfree_cnt=0;
   read_config(agt_globalfile(0),1);   /* Global configuration file */
   do {
-    if (doing_restore==3) {
+    if (pending==PENDING_NEWGAME) {
       release_file_context(&fc);
       if (next!=NULL)
 	reset_random();  /* Klaustrophobia: as if the next part were a new run */
       fc=setup_game(new_game());
     }
     else setup_game(fc);
-    doing_restore=0;
+    pending=PENDING_NONE;
     mainloop();
     next=klaus_next_part();  /* Klaustrophobia goes on to its next part */
     close_game();
     if (next!=NULL) agt_newgame(next);
-  } while (doing_restore==3);
+  } while (pending==PENDING_NEWGAME);
   release_file_context(&fc);
 }
 

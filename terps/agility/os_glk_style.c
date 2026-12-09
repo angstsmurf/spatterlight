@@ -30,27 +30,6 @@
 /*  Glk port color and text attribute handling                         */
 /*---------------------------------------------------------------------*/
 
-/*
- * AGT color and character attribute definitions.  This is the range of
- * values passed in to agt_textcolor().
- */
-enum {
-  AGT_BLACK = 0,
-  AGT_BLUE = 1,
-  AGT_GREEN = 2,
-  AGT_CYAN = 3,
-  AGT_RED = 4,
-  AGT_MAGENTA = 5,
-  AGT_BROWN = 6,
-  AGT_NORMAL = 7,
-  AGT_BLINKING = 8,
-  AGT_WHITE = 9,
-  AGT_FIXED_FONT = 10,
-  AGT_VARIABLE_FONT = 11,
-  AGT_EMPHASIS = -1,
-  AGT_DE_EMPHASIS = -2
-};
-
 
 /*
  * Attributes as currently set by AGiliTy.  The default values set up here

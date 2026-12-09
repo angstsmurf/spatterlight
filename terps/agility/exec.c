@@ -583,7 +583,7 @@ static void gen_print_descr(descr_ptr dp,rbool nl,
   int j;
   descr_line *txt;
 
-  agt_textcolor(7);
+  agt_textcolor(AGT_NORMAL);
   textbold=0;
   agt_par(1);
   txt=read_descr(dp.start,dp.size);
@@ -592,7 +592,7 @@ static void gen_print_descr(descr_ptr dp,rbool nl,
       lineout(txt[j], nl || (txt[j+1]!=NULL), context,pword);
   free_descr(txt);
   agt_par(0);
-  agt_textcolor(7);
+  agt_textcolor(AGT_NORMAL);
   textbold=0;
 }
 
@@ -977,9 +977,9 @@ void look_room(void)
     if (room[loc].name!=NULL && room[loc].name[0]!=0 && 
 	(!PURE_ROOMTITLE) ) 
       {
-	agt_textcolor(-1);  /* Emphasized text on */
+	agt_textcolor(AGT_EMPHASIS);  /* Emphasized text on */
 	writestr(room[loc].name);
-	agt_textcolor(-2);
+	agt_textcolor(AGT_DE_EMPHASIS);
 	writeln("");
       }  /* Emphasized text off */
     if (room_firstdesc && room[loc].initdesc!=0) 
@@ -1215,7 +1215,7 @@ static void exec_increment_turn(void)
 
 static void end_turn(void)
 {
-  if (textbold) agt_textcolor(-2);
+  if (textbold) agt_textcolor(AGT_DE_EMPHASIS);
   textbold=0;
   set_statline();
 
@@ -1286,7 +1286,7 @@ static void runverbs(parse_rec *actor0,int vnum,
   if (lnoun[0].info==D_END || lnoun[0].info==D_ALL) {
     end_of_turn=1;
     exec_verb();
-    if (doing_restore) {free_all_parserec();return;}
+    if (pending) {free_all_parserec();return;}
     if (PURE_AND) exec_increment_turn();
   }
   else for(currnoun=lnoun;currnoun->info!=D_END;currnoun++)
@@ -1302,7 +1302,7 @@ static void runverbs(parse_rec *actor0,int vnum,
       iobj_rec=copy_parserec(iobj0);
       set_pronoun(dobj);
       exec_verb();
-      if (doing_restore) return;
+      if (pending) return;
       if (PURE_AND) 
 	exec_increment_turn();
       else 
