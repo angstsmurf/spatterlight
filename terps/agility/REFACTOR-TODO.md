@@ -18,7 +18,7 @@ Order of the sections is the suggested order of work.
 and so is the menu mode fix that came out of 4.4. Line numbers in those
 sections are from the audit and are now out of date. Sections 8-12 are a
 second audit, at f40b7788e (2026-12-09), with that commit's line numbers;
-section 8 is done.
+sections 8 and 9 are done.
 Fixes made along the way:
 - Querido (the Dutch AGT 1.2 runtime) has 170-byte room records with no noun
   count and no points; `light` follows `locked_door`. We read the English
@@ -558,7 +558,7 @@ source.
 Section 5 removed the DOS/Amiga/NeXT arms. What is left is still dead in
 every build here:
 
-- [ ] **`UNIX` and `UNIX_IO` are never defined.** `config.h` defines
+- [x] **`UNIX` and `UNIX_IO` are never defined.** `config.h` defines
   `UNIX` only in the `LINUX` arm or under `__POSIX__`, neither of which the
   Glk builds set (`__unix` is not `UNIX`). So the pipe support
   (`try_open_pipe`, `closepipe`, `fc->special`, `filename.c:324-343`,
@@ -566,7 +566,8 @@ every build here:
   fast path (`UNIX_IO`, nine sites) and `interface.c`'s `<dirent.h>` file
   lister are all compiled out. `fc->special` survives as a field that is
   always 0 and is still tested in `fileexist` (`filename.c:526`).
-- [ ] **`LINUX`, `_WIN32` and `PLAIN` arms of `config.h`** (`config.h:94-130`,
+  *Done:* gone, with `fc->special`.
+- [x] **`LINUX`, `_WIN32` and `PLAIN` arms of `config.h`** (`config.h:94-130`,
   `174-185`): `_WIN32` is `#undef`ed at `config.h:20`; `PLAIN` is defined at
   line 28 only to be `#undef`ed by the GLK arm; `LINUX` belongs to
   `upstream/os_linux.c`. With them go `NEED_STR_CMP`/`NEED_STRN_CMP` and
@@ -575,7 +576,9 @@ every build here:
   `OPEN_AS_TEXT` / `OPEN_FILE_AS_TEXT` (13 sites, including the `-b`
   options in `os_glk.c`), `PREFIX_EXT` and the four `#if 0` blocks in
   `config.h`.
-- [ ] **`PATH_SEP` is undefined in the Glk build**, so `path_sep` is NULL
+  *Done:* `config.h` keeps the GLK arm and the defaults; `rstrdup` uses
+  `strdup`. Also gone: `INBUFF_SIZE` and `fnamencmp`, which nothing used.
+- [x] **`PATH_SEP` is undefined in the Glk build**, so `path_sep` is NULL
   and `find_path_sep()` always returns -1 (`filename.c:48-52`, `154-163`);
   `test_file`/`fix_path` (`filename.c:276-304`) are compiled out and
   `absolute_path()` always says yes. The folder handling that actually
@@ -585,7 +588,10 @@ every build here:
   path splitters, one of them dead. The comment at `filename.c:729` says
   "Without PATH_SEP (the Unix and Glk builds)", but the Unix arm does
   define it.
-- [ ] **`MEM_INFO`, `DEBUG_SEEK`, `DEBUG_BELLS_AND_WHISTLES`,
+  *Done:* the upstream half is deleted. `file_context_rec` lost `path`
+  (always NULL) and `special`; the folder stays in `shortname`, as before.
+  `fix_file_context` (empty) went too.
+- [x] **`MEM_INFO`, `DEBUG_SEEK`, `DEBUG_BELLS_AND_WHISTLES`,
   `PROFILE_SUPPORT`, `PROFILE`, `SORT_META`, `REPLACE_BNW`, `REPLACE_FC`,
   `DEVEL_TEST`** (`interface.c`, `util.c`, `agil.c`, `gamedata.c`,
   `os_glk.c`) are never defined. `MEM_INFO` costs at run time: with it off,
@@ -594,29 +600,38 @@ every build here:
   `unifdef` with the Glk defines takes about 780 lines out of `filename.c`
   (164), `interface.c` (312, including the `REPLACE_*` code in 9.2),
   `util.c` (122), `gamedata.c` (147), `agility.h` (30) and `agil.c` (7).
+  *Done* with `unifdef`. `SORT_META` is `#define`d inside `gamedata.c`, so
+  it was kept as defined and the define dropped. `get_rm_size`,
+  `get_rm_freesize`, `rm_size`, `rm_freesize` and `DEBUG_MEM` (which
+  nothing set once `-M` went) are gone; `ralloc_cnt`/`rfree_cnt` stay.
 
 ### 9.2 Functions with no caller
 
-- [ ] **`interface.c:711-917`, the stdio `get_user_file` and its helpers**,
+- [x] **`interface.c:711-917`, the stdio `get_user_file` and its helpers**,
   and **`main`, `helpmsg`, `parse_options` (`interface.c:1011-1116`)**: the
   GLK arm defines `REPLACE_GETFILE` and `REPLACE_MAIN`; `os_glk_files.c`
   and `os_glk.c` supply both. About 300 lines, a third of the file.
   `set_default_options` (`interface.c:1000`) is the one function there the
   Glk port still calls, through a stray `extern` at `os_glk.c:341`; give it
   a prototype in `interp.h`.
-- [ ] **`agt_save`, `agt_restore`, `agt_restart`, `agt_quit`**
+  *Done.*
+- [x] **`agt_save`, `agt_restore`, `agt_restart`, `agt_quit`**
   (`interface.c:963-985`): "They're never called from the rest of the
   code", and the Glk port does not call them either.
-- [ ] **`patch_08` and `agx_wabort`** (`agxfile.c:1172`, `1495`): no caller
+  *Done:* `agt_quit` stays (the replay code calls it); the other three are
+  gone.
+- [x] **`patch_08` and `agx_wabort`** (`agxfile.c:1172`, `1495`): no caller
   in the interpreter or `agt2agx`.
-- [ ] **`__wrap_toupper` / `__wrap_tolower`** (`os_glk.c:299-333`): meant
+  *Done*, and with them `set_endrec`, `bw_abort` and `binremove`.
+- [x] **`__wrap_toupper` / `__wrap_tolower`** (`os_glk.c:299-333`): meant
   for GNU ld's `--wrap`; Apple's linker has no such option and nothing
-  passes it.
+  passes it. *Done.*
 - [ ] **`glkunix_arguments[]` and `gagt_parse_option()`**
   (`os_glk.c:370-470`, `816-880`) list the same 25 options twice, by hand,
   with matching `#ifdef`s. Spatterlight never passes options. Either keep
   them (Gargoyle compatibility) and generate one from the other, or cut
   both to the file name. Low priority.
+  *Left as is* for Gargoyle; the harness passes only CheapGlk's `-u`.
 
 ### 9.3 Exported but used in one file
 
@@ -638,6 +653,10 @@ from `classicsave.h`), `strcmp_uni` (`os_glk_status.c`),
 `debug_head`/`debug_cmd_out`/`debug_newline` without including
 `interp.h`, which declares them; include it so a signature change is
 caught.
+
+*Done.* Including `interp.h` caught one at once: the prototype said
+`debug_cmd_out(int,int,...)`, the definition takes `integer op`. The
+prototype now matches.
 
 
 ## 10. Bare numbers that have names elsewhere

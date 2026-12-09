@@ -259,7 +259,6 @@ void gagt_status_redraw (void);
 void gagt_status_in_delay (int inside_delay);
 void gagt_status_cleanup (void);
 glui32 strlen_uni (glui32 *s);
-glsi32 strcmp_uni (glui32 *s1, glui32 *s2);
 
 /* os_glk_style.c */
 void gagt_coerce_fixed_font (int coerce);
@@ -307,7 +306,6 @@ void gagt_title_collapse (void);
 int gagt_command_escape (const char *string);
 
 /* os_glk_input.c */
-void gagt_event_wait (glui32 wait_type, event_t *event);
 void gagt_event_wait_2 (glui32 wait_type_1, glui32 wait_type_2, event_t *event);
 int gagt_event_in_glk_select (void);
 

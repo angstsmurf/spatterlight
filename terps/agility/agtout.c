@@ -805,9 +805,6 @@ void parse_options(char *opt,char *next)
 	  if (RAW_CMD_OUT) interp_arg=0;
 	  break;
 	case 'u': sortflag=!setarg(&opt);break;
-#ifdef OPEN_FILE_AS_TEXT
-      case 'b': open_as_binary=setarg(&opt);break;
-#endif
 	default:printf("Do not recognize option %c\n",*opt);
 	  helpmsg();
 	  exit(EXIT_FAILURE);
@@ -851,10 +848,8 @@ int main(int argc,char *argv[])
   fc=init_file_context(gamefile,fDA1);
   if (!read_agx(fc,1) && !readagt(fc,1))
     fatal("Unable to open game file.");
-#ifndef DEVEL_TEST
   if (!debug_mode) 
     fatal("Disassembly blocked by game author.");
-#endif
 
   if (sortflag && !agx_file) sort_cmd();
   if (!agx_file)

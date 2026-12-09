@@ -596,9 +596,6 @@ static rbool print_order_form(const char *s)
 }
 
 
-static long rm_start_size;
-static char memstr[100];
-
 static void mainloop(void)
 {
   char *s;
@@ -606,15 +603,6 @@ static void mainloop(void)
   doing_restore=0;
   while(!quitflag)
     {
-      if (DEBUG_MEM) {
-	snprintf(memstr, sizeof(memstr),
-          "A:%ld F:%ld  Delta:%ld   Size:%ld+%ld=%ld (%ld left)\n",
-		ralloc_cnt,rfree_cnt,ralloc_cnt-rfree_cnt,
-		rm_start_size,rm_size-rm_start_size,rm_size,
-		rm_freesize);
-	writeln(memstr);}
-      rm_size=0;  /* Reset it to zero */
-      rm_freesize=get_rm_freesize();
       prompt_out(1);  /* In menu mode the menu follows the prompt */
       if (menu_mode) 
 	s=menu_cmd();  /* NULL unless a command was typed at the menu */
@@ -720,8 +708,6 @@ static int init(void)
 
   rfree(tmp1);
   rfree(tmp2);
-  rm_start_size=get_rm_size();
-  rm_freesize=get_rm_freesize();
   return can_save;
 }
 
@@ -885,8 +871,7 @@ static void fix_prompt(void)
 }
 
 
-
-void close_game(void); /* Called by setup_game, and so needs
+static void close_game(void); /* Called by setup_game, and so needs
 				 to be defined here. */
 
 static fc_type setup_game(fc_type fc)
@@ -898,7 +883,7 @@ static fc_type setup_game(fc_type fc)
 
   bold_mode=0;
   rm_acct=1;rm_trap=1;  
-  rm_size=ralloc_cnt=rfree_cnt=0;
+  ralloc_cnt=rfree_cnt=0;
   mars_fix=0; no_auxsyn=0;
   debug_disambig=0;debug_any=1;
   dbg_nomsg=1; /* Supress output of MSG arguments to metacommands */
@@ -913,22 +898,13 @@ static fc_type setup_game(fc_type fc)
   init_stack();
   read_config(agt_globalfile(0),1);   /* Global configuration file */
 
-  /* Now that we *have* PATH information, go looking for the games */
-  /* At the very least, it creates an rmalloc'd copy of game_name */
   read_config(openfile(fc,fCFG,NULL,0),0); 
   text_file=0;
     /* First pass through game specific config file */
   build_trans_ascii();
-#ifdef PROFILE
-  resetwatch();
-#endif
   writeln("Loading game...");
   if (!read_agx(fc,0) && !readagt(fc,0)) 
     fatal("Unable to load game.");
-#ifdef PROFILE
-  writeln(stopwatch());
-  agt_waitkey();
-#endif
   if (have_opt) 
     menu_mode=opt_data[5];   /* See agtread.c for discussion of OPT file
 				format */
@@ -994,7 +970,7 @@ static fc_type setup_game(fc_type fc)
 }
 
 
-void close_game(void)
+static void close_game(void)
 {
   if (agx_file)
     agx_close_descr();
@@ -1013,10 +989,6 @@ void close_game(void)
   rfree(agt_counter);rfree(agt_var);
   free_creat_fix();
   flag=rrealloc(flag,sizeof(rbool)); /* Preserve the debugging flag */
-
-  if (DEBUG_MEM)
-    printf("\n\nAlloc:%ld  Freed:%ld  Difference:%ld\n",ralloc_cnt,
-	   rfree_cnt,ralloc_cnt-rfree_cnt);
 }
 
 
@@ -1026,10 +998,8 @@ void run_game(fc_type fc)
 
   doing_restore=0;
   rm_acct=1;rm_trap=1;  
-  rm_size=ralloc_cnt=rfree_cnt=0;
-  read_config(agt_globalfile(0),1);   /* Global configuration file:
-  				         get PATH information*/
-  fix_file_context(fc,fDA1);
+  ralloc_cnt=rfree_cnt=0;
+  read_config(agt_globalfile(0),1);   /* Global configuration file */
   do {
     if (doing_restore==3) {
       release_file_context(&fc);

@@ -17,34 +17,16 @@
     in interface.c or the memory-allocation code in util.c.  If you
     find yourself needing to do more than that, get in touch with me.)  */
 
-#undef _WIN32 /* GARGLK */
-
-
-/* Default to PLAIN platform */
-/* At the moment, you can replace this with LINUX or GLK.  (The      */
-/*   MS-DOS, Amiga, HP-UX, SunOS and NeXT configurations are gone.) */
-/* The actual platform specific defines don't start until a few     */
-/*   lines down, past the #includes and the definition of global    */
-#ifndef PLAIN 
-#define PLAIN
-#endif
-
-
 /* ------------------------------------------------------------------- */
 /* PLATFORM SPECIFIC DEFINITIONS, ETC. */
-/*  See agility.doc or porting.txt for more information. */
+/*  See porting.txt for more information.  Every build in this      */
+/*  repository (the interpreter, the app's importer and the tools in */
+/*  Makefile.tools) defines GLK; the other platforms' arms are gone. */
 /* Things you can currently define: */
 /*    fix_ascii: 1=translate IBM character set, 0=don't */
-/*    NEED_STR_CMP: define if strcasecmp() not defined on your system */
-/*    NEED_STRN_CMP: define if strncasecmp() not defined on your system */
-/*    HAVE_STRDUP: define if strdup() exists on your system */
-/*    REPLACE_GETFILE: define if you replace the default get_user_file(). */
 /*    REPLACE_MENU if you replace agt_menu().                 */
-/*    REPLACE_MAIN: define if you replace the default main(). */
-/*  (replacements should be defined in the relevant os_<platform>.c file) */
 /*    DA1,DA2,...DA6,DSS,pTTL: file name extensions for the various AGT 
             files */
-/*   HAVE_SLEEP if your platform has the sleep() function */
 /*   BUFF_SIZE is the maximum size of the buffer to use when reading
        in files. Regardless, it will be made no bigger than the file 
        being read in and no smaller than the record size; thus setting
@@ -70,64 +52,9 @@
        require any structures bigger than about 30K.  */
 /*   PORTSTR Is the string describing this particular port.
         e.g. #define PORTSTR "OrfDOS Port by R.J. Wright" */ 
-/*   UNIX_IO  if you have Unix-like low level file I/O functions.
-       (MS-DOS, for example, does). This speeds up the reading
-       of the large game data files on some platforms. If this is 
-       defined, READFLAG, WRITEFLAG, and FILE_PERM also need to
-       be defined. (Giving the flags needed for opening a file for
-       reading or writing, and the file permissions to be given to newly
-       created files. */  
-/*   OPEN_AS_TEXT  Define to cause text files to be opened as text files. */
-/*   PREFIX_EXT  Add filename extensions at the beginning of the name, 
-       rather than at the end. */
-/*   PATH_SEP, if defined, is a string containing all characters which
-       can be used to separate the path from the filename. */
-/*   pathtest(s) is a macro that should check whether the given string
-        is an absolute path.  If this is left undefined, then _all_
-        paths will be treated as absolute. You don't need to define
-        this if you are replacing filename.c.  */
 /* ------------------------------------------------------------------- */
 
 #define DOHASH
-
-
-#ifdef LINUX
-#define LINUX_COLOR
-#define fix_ascii 1  
-/* #define HAVE_TPARAM */
-#define UNIX
-#define HAVE_STRDUP
-#define BUFF_SIZE (1024L*1024L) 
-#define INBUFF_SIZE (8*1024)     /* Used by Magx */
-#define MAXSTRUC (4*1024L*1024L) /* If we're asking for over 4 MB, something
-				  is wrong. */
-#define DESCR_BUFFSIZE (4*1025L*1024L)
-#define CBUF_SIZE (20000L)
-/* If you're compiling for a 32-bit platform, you can uncomment the following
-   for a modest performance increase. */
-/* #define FAST_FIXSIGN */
-#define PORTSTR "Linux Version"
-#define REPLACE_BNW
-#undef PLAIN
-#endif
-
-
-/* For David Kinder's Windows port; you will also need his source files */
-#ifdef _WIN32
-#define NEED_STR_CMP
-#define NEED_STRN_CMP
-#undef HAVE_STRDUP
-#define REPLACE_GETFILE
-#define FAST_FIXSIGN
-#define BUFF_SIZE (256L*1024L)
-#define CBUF_SIZE (20000L)
-#define UNIX_IO
-#define PORTSTR "Windows Version by David Kinder"
-#define READFLAG O_RDONLY
-#define WRITEFLAG (O_WRONLY|O_CREAT|O_TRUNC)
-#define FILE_PERM 0
-#undef PLAIN
-#endif
 
 
 /*
@@ -137,82 +64,23 @@
  * Latin-1, which can offer slightly closer translation of the IBM
  * code page 437 characters that the simpler mappings in the core
  * AGiliTy code.  The Glk port (os_glk_charset.c) handles the translations.
+ * strcasecmp(), strncasecmp() and strdup() are POSIX, so can be assumed
+ * to exist.
  */
 #ifdef GLK  
-/*
- * Gargoyle expects a Unix-like system (including Windows with MinGW);
- * strcasecmp() and strncasecmp() are POSIX, so can be assumed to exist.
- */
-#if 0
-#define NEED_STR_CMP			/* Inherited from PLAIN. */
-#define NEED_STRN_CMP			/* Inherited from PLAIN. */
-#endif
-#define BUFF_SIZE	0		/* Inherited from PLAIN. */
-#define CBUF_SIZE	(5000L)		/* Inherited from PLAIN. */
-#define INBUFF_SIZE	(1024)		/* Inherited from PLAIN. */
+#define BUFF_SIZE	0
+#define CBUF_SIZE	(5000L)
 #define fix_ascii	0		/* os_glk_charset.c does translations. */
-#define MAXSTRUC	(1024L*1024L)	/* 32Kb from PLAIN is too small for
-					   several games (including Soggy). */
+#define MAXSTRUC	(1024L*1024L)	/* 32Kb is too small for several
+					   games (including Soggy). */
 #define PORTSTR		"Glk version"	/* Identify ourselves discreetly. */
-#define REPLACE_GETFILE			/* Override get_user_file. */
-#define REPLACE_MAIN			/* Override main. */
 #define fnamecmp	strcasecmp	/* Case insensitive filename compare. */
-#undef PLAIN
-
-#if 0
-#ifdef __APPLE__
-#undef NEED_STR_CMP
-#undef NEED_STRN_CMP
-#endif /* __APPLE__ */
-#endif
-
-#endif
-
-
-/* PLAIN should always come last, giving everyone else a chance
- to #undef it. */
-#ifdef PLAIN  /* This should work if nothing else does */
-#define NEED_STR_CMP
-#define NEED_STRN_CMP
-#define BUFF_SIZE 0    
-#define CBUF_SIZE (5000L)
-#define INBUFF_SIZE (1024)     /* Used by Magx */
-#ifndef MAXSTRUC
-#define MAXSTRUC (32L*1024L) /* IIRC, 32K is the minimum required by
-				the ANSI standard */
-#endif
-#define PORTSTR "Pure ANSI C version"
 #endif
 
 
 /* ------------------------------------------------------------------- */
 /* DEFAULTS FOR "PLATFORM SPECIFIC" DEFINES */
 /* ------------------------------------------------------------------- */
-
-#ifdef __POSIX__
-#ifndef UNIX
-#define UNIX
-#endif
-#endif
-
-#ifdef UNIX
-#define HAVE_SLEEP
-#define UNIX_IO
-#define READFLAG O_RDONLY
-#define WRITEFLAG (O_WRONLY|O_CREAT|O_TRUNC)
-#define FILE_PERM (S_IRUSR | S_IWUSR | S_IRGRP | S_IROTH)
-#define PATH_SEP "/"
-#define pathtest(s) (s[0]=='/');
-#include <unistd.h>
-#endif
-
-#if 0
-#ifdef __STRICT_ANSI__
-#define NEED_STR_CMP
-#define NEED_STRN_CMP
-#undef HAVE_STRDUP
-#endif
-#endif
 
 #ifndef fix_ascii
 #define fix_ascii 1  /* Translate IBM character set by default */
@@ -236,10 +104,6 @@
  
 #ifndef fnamecmp   /* Used to compare filenames */
 #define fnamecmp strcmp
-#endif
-
-#ifndef fnamencmp  /* Also used to compare filenames */
-#define fnamencmp strncmp
 #endif
 
 
@@ -312,12 +176,4 @@ typedef char* file_id_type;  /* i.e. the filename */
 #define texteof(f) feof(f)
 #define textputs(f,s) fputs(s,f)
 
-
-#if 0
-int textgetc(genfile f);
-void textungetc(genfile f, char c);
-int texteof(genfile f);
-void textgets(genfile f, char *buff, long leng);
-void textputs(genfile f, const char *s);
-#endif
 

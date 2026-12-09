@@ -544,14 +544,6 @@ static file_info fi_flagrec[]={  /* Ext R2-R2 */
 #undef i16
 #undef dptype
 
-static void set_endrec(file_info *fi,int index)
-{
-  fi[index].ftype=FT_END;
-  fi[index].dtype=0;
-  fi[index].ptr=NULL;
-  fi[index].offset=0;
-}
-
 /* ------------------------------------------------------------- */
 
 /* If <to_intern> is true, convert "0" string ptrs to "yes/no" ptrs.
@@ -1167,20 +1159,9 @@ int read_agx(fc_type fc, rbool diag)
 static index_rec *gindex;
 
 
-/* This patches the block descriptions to create AGiliTy-0.8
-   compatible files. This is just a quick hack to solve a short-term
-   problem. */
-void patch_08(void)
-{
-  set_endrec(fi_gameinfo,48); /* Should give size of 83 */
-  set_endrec(fi_noun,45);
-  set_endrec(fi_creat,23);
-}
-
-
 /* This writes the file header; it needs to be called near the 
    end */
-void write_header(void)
+static void write_header(void)
 {
   int i;
   rbool simple;
@@ -1492,9 +1473,3 @@ void agx_wclose(void)
   rfree(gindex);
 }
 
-
-void agx_wabort(void)
-{
-  bw_abort();
-  rfree(gindex);
-}

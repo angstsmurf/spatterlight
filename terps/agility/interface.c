@@ -14,7 +14,6 @@
 /* --Hooks for sound, pictures, and fonts.  */
 /* --yesno() and wait_return() */
 /* --Some lower level file stuff */
-/* --main() and command line parseing stuff */
 
 #include <stdlib.h>
 #include <ctype.h>
@@ -27,39 +26,11 @@
 #include "klaus.h"
 
 
-#ifndef REPLACE_GETFILE
-#ifdef UNIX_IO
-#include <dirent.h>
-#endif 
-#endif
-
-
-#ifdef UNIX
- /* Needed because we are compiling with ANSI set */
-FILE *popen(const char*,const char*);
-int pclose(FILE*);
-#endif
-
-#ifndef REPLACE_BNW
-
-/* #define DEBUG_BELLS_AND_WHISTLES */
-
 /* Warning for fontcmd, pictcmd, musiccmd:
   These all extract filenames from fontlist, pictlist, pixlist, songlist.
  Any of these are allowed to be NULL and this should be checked
  before accessing them.  */
 
-#ifdef DEBUG_BELLS_AND_WHISTLES
-void bnw_report(char *cmdstr,filename *list,int index)
-{
-  writeln("");
-  writestr(">** ");writestr(cmdstr);writestr(" ");
-  if (list!=NULL) {
-    writestr(list[index]);
-    writestr(" ");}
-  writeln("**<");
-}
-#endif /* DEBUG_BELLS_AND_WHISTLES */
 
 void fontcmd(int cmd,int font)
 /* 0=Load font, name is fontlist[font]  
@@ -67,10 +38,6 @@ void fontcmd(int cmd,int font)
    2=Set startup font. (<gamename>.FNT)
 */
 {
-#ifdef DEBUG_BELLS_AND_WHISTLES
-  if (cmd==0) bnw_report("Loading Font",fontlist,font);
-  else if (cmd==1) bnw_report("Restoring original font",NULL,0);
-#endif
   return;
 }
 
@@ -80,11 +47,6 @@ void pictcmd(int cmd,int pict)
    3=show startup picture <gamename>.P..  
   */
 {
-#ifdef DEBUG_BELLS_AND_WHISTLES
-  if (cmd==1) bnw_report("Showing picture",pictlist,pict);
-  else if (cmd==2) bnw_report("Showing pix",pixlist,pict);
-  agt_waitkey();
-#endif
    return;
 }
 
@@ -107,35 +69,15 @@ int musiccmd(int cmd,int song)
 {
   if (cmd==8) sound_on=1;
   else if (cmd==9) sound_on=0;
-#ifdef DEBUG_BELLS_AND_WHISTLES
-  switch (cmd) {
-     case 1:bnw_report("Play song",songlist,song);break;
-     case 2:bnw_report("Repeat song",songlist,song);break;
-     case 3:bnw_report("End repeat",NULL,0);break;
-     case 4:bnw_report("End song",NULL,0);break;
-     case 5:bnw_report("Suspend song",NULL,0);break;
-     case 6:bnw_report("Resume song",NULL,0);break;
-     case 7:bnw_report("Clean up",NULL,0);break;
-     case 8:bnw_report("Sound On",NULL,0);break;
-     case 9:bnw_report("Sound Off",NULL,0);break;
-     case -1:return yesno("Is song playing?");
-     case -2:return 1;
-     }
-#endif
   return 0;
 }
 
-#endif /* REPLACE_BNW */
 
 static char linebuff[100];
 static int lp;  /* Line pointer */
 static rbool savenl=0;
 static rbool needfill; /* Used for paragraph filling */
 static rbool quotemode=0; 
-
-#ifdef UNIX
-static rbool ispipe[3]={0,0,0}; /* script, log_in, log_out */
-#endif
 
 
 void debugout(const char *s)
@@ -173,14 +115,6 @@ void debugout(const char *s)
 int close_pfile(genfile f, int ft)
      /* ft=0 for script, 4 for log_in, 5 for log_out */
 {
-#ifdef UNIX
-  if (ft>=4) ft-=3;
-  if (ispipe[ft]) {
-    ispipe[ft]=0;
-    pclose(f);
-    return 0;
-  }
-#endif   
   if (ft==4)
     writeclose(f,NO_FILE_ID);
   else 
@@ -708,215 +642,6 @@ void set_test_mode(fc_type fc)
 }
 
 
-#ifndef REPLACE_GETFILE
-
-
-#ifdef UNIX_IO
-
-static rbool check_fname(char *name, filetype ext)
-{
-  return 0==strcmp(name+strlen(name)-strlen(extname[ext]),extname[ext]);
-}
-
-
-static void list_files(char *type, filetype ext)
-{
-  DIR *currdir;
-  struct dirent *entry;
-  char **filelist;
-  int filecnt, listsize;
-  int maxleng; /* Longest filename; used for formatting */
-  int i,j;
-  int numcols, height;
-  
-  filelist=NULL; filecnt=listsize=0; maxleng=0;
-  currdir=opendir(".");
-  if (currdir==NULL) return; /* Nothing we can do except give up */
-  do {
-    entry=readdir(currdir);
-    if ( entry!=NULL && check_fname(entry->d_name,ext) ) {
-      /* It has the right extension; add it to our list of files */
-      if (filecnt>=listsize) {
-	listsize+=5;
-	filelist=rrealloc(filelist,listsize*sizeof(char*));
-      }
-      filelist[filecnt]=rstrdup(entry->d_name);      
-      i=strlen(entry->d_name);
-      if (i>screen_width-1) {
-	filelist[filecnt][screen_width-1]=0;
-	i=screen_width-1;
-      }
-      if (i>maxleng) maxleng=i;
-      filecnt++;
-    }
-  } while (entry!=NULL);
-  closedir(currdir);
-  if (filecnt==0) return; /* No files */
-  
-  numcols=(screen_width-1)/(maxleng+2); /* Two spaces between columns */
-  if (numcols<1)
-    numcols=1;
-  height=(filecnt+numcols-1)/numcols; /* Height, rounded up. */
-
-  writeln("");
-  writestr("Existing ");writestr(type);writestr("files:");
-  for(i=0;i<height;i++) {
-    writeln("");
-    for(j=0;j<numcols;j++) 
-      if (i+j*height < filecnt) {
-	if (maxleng+2<=screen_width-1) writestr("  ");
-	writestr(filelist[i+j*height]);
-	padout(maxleng-strlen(filelist[i+j*height]));
-	rfree(filelist[i+j*height]);
-    }
-  }
-  writeln("");
-  rfree(filelist);
-}
-#endif /* UNIX_IO */
-
-
-/* This opens the file refered to by fname and returns it */
-static genfile uf_open(fc_type fc, filetype ext, rbool rw)
-{
-  char *errstr;
-  genfile f;
-
-  if (rw) { /* Check to see if we are overwriting... */
-#ifdef UNIX
-    if (fc->special) 
-      f=writeopen(fc,ext,NULL,&errstr);
-    else 
-#endif
-      {
-	if (fileexist(fc,ext) && ext!=fSCR) {
-	  if (!yesno("This file already exists; overwrite?")) 
-	    /* That is, DON'T overwrite */
-	    return badfile(ext);
-	}
-	f=writeopen(fc,ext,NULL,&errstr);
-      }
-  } else 
-    f=readopen(fc,ext,&errstr);
-  if (errstr!=NULL) writeln(errstr);
-  return f;
-}
-
-static fc_type last_save=NULL;
-static fc_type last_log=NULL;
-static fc_type last_script=NULL;
-
-
-genfile get_user_file(int ft)
-/* ft= 0:script, 1:save 2:restore, 3:log(read) 4:log(write)  */
-/* Should return file in open state, ready to be read or written to,
-   as the case may be */
-{
-  /* int extlen;*/
-  rbool rw;  /* True if writing, false if reading */
-  filetype ext;
-  genfile fd;
-  fc_type def_fc, fc;
-  char *fname;
-  char *ftype;
-  char *p,*q;
-
-  switch (ft) {
-    case 0: ftype="script ";
-      def_fc=last_script;
-      rw=1;ext=fSCR; break;
-    case 1: ftype="save ";
-      def_fc=last_save;
-      rw=1;ext=fSAV;break;
-    case 2: ftype="restore ";
-      def_fc=last_save;
-      rw=0;ext=fSAV;break;
-    case 3: ftype="log ";
-      def_fc=last_log;
-      rw=0;ext=fLOG;break;
-    case 4: ftype="log ";
-      def_fc=last_log;
-      rw=1;ext=fLOG;break;
-    default: writeln("<INTERNAL ERROR: invalid file type>");
-      return badfile(fSAV);
-    }
-#ifdef UNIX_IO
-  if (!rw) { /* List available files. */
-    list_files(ftype,ext);
-    ftype=NULL;
-  } else
-#else
-    writestr(" ");
-#endif
-  writestr("Enter ");
-  if (ftype!=NULL) writestr(ftype);
-  writestr("file name");
-  if (def_fc!=NULL) {
-    char *s;
-    s=formal_name(def_fc,ext);
-    writestr(" (");
-    writestr(s);
-    writestr(")");
-    rfree(s);
-  }
-  writestr(": ");
-
-  if (PURE_INPUT) agt_textcolor(-1);
-  fname=agt_input(4);
-  if (PURE_INPUT) agt_textcolor(-2);
-
-  /* Delete whitespace before and after the file name. */
-  for(p=fname;isspace(*p);p++);
-  if (*p==0) { /* Line is all whitespace; use default if there is one */
-    if (def_fc==NULL) {
-      writeln("Never mind.");
-      rfree(fname);
-      return badfile(ext);}
-    else {
-      rfree(fname);
-      fc=def_fc;
-    }
-  } else {   /* Line is _not_ all whitespace: we have a file name */
-    for(q=fname;*p!=0;p++,q++) 
-      *q=*p;
-    q--;
-    while(isspace(*q)) q--;
-    q++;
-    *q=0;
-    fc=init_file_context(fname,ext);
-  } 
-
-  fd=uf_open(fc,ext,rw);
-
-  if (!filevalid(fd,ext)) {
-    if (fc!=def_fc) release_file_context(&fc);
-    return fd;
-  }
-
-  switch(ft) 
-    {
-    case 0: last_script=fc;break;
-    case 1: last_save=fc; break;
-    case 2: last_save=fc; break;
-    case 3: last_log=fc; break;
-    case 4: last_log=fc; break;
-    }
-  if (fc!=def_fc) release_file_context(&def_fc);
-  return fd;
-}
-
-
-void set_default_filenames(fc_type fc)
-{
-  last_save=convert_file_context(fc,fSAV,NULL);
-  last_log=convert_file_context(fc,fLOG,NULL);
-  last_script=convert_file_context(fc,fSCR,NULL);
-}
-
-
-#endif  /* REPLACE_GETFILE */
-
-
 void script(uchar onp)
 {
   if (onp==script_on)
@@ -955,26 +680,6 @@ void replay(int delay)
 }
 
 
-/* These two are intended to be called by the platform-dependent
-   interface (e.g. if the user had chosen these from some general purpose
-   menu) */
-/* They're never called from the rest of the code */
-
-void agt_save(void)
-{
-  savegame();
-}
-
-void agt_restore(void)
-{
-  doing_restore=1;
-}
-
-void agt_restart(void)
-{
-  doing_restore=2;
-}
-
 void agt_quit(void)
 {
   doing_restore=4;
@@ -995,8 +700,6 @@ void agt_newgame(fc_type fc)
   doing_restore=3;
 }
 
-static rbool end_cmd_options;
-
 void set_default_options(void)
 {
   init_flags();
@@ -1007,112 +710,3 @@ void set_default_options(void)
   DEBUG_DISAMBIG=0;
   DEBUG_SMSG=0;
 }
-
-void helpmsg(void)
-{
-  printf("AGiliTy: "
-	 "The (Mostly) Universal AGT Interpreter, ");
-  printf("%s\n",version_str);
-  printf("  Copyright (C) 1996-1999,2001 Robert Masenten\n");
-  printf("[%s]\n",portstr);
-  printf("Syntax: agil <options> <game name>\n");
-  printf("Options:\n");
-  printf("(all of these can be turned off by putting a - after the option)\n");
-  printf(" -i Try to use IBM character set.\n");
-  printf(" -1 IRUN Mode: Print messages in first person\n");
-  printf(" -h Print out this message\n");
-  printf(" -d Debug metacommand execution\n");
-  printf(" -t Test mode; see accompanying documentation. Implies -r.\n");
-  printf(" -c Create test file.\n");
-  printf(" -m Force descriptions to be loaded from disk.\n");
-#ifdef OPEN_AS_TEXT
-  printf(" -b Open data files as binary files.\n");
-#endif
-  printf("\nTechnical options (intended for debugging AGiliTy itself).\n");
-  printf(" -p Debug parser\n");
-  printf(" -x Debug verb execution loop\n");
-  printf(" -a Debug disambiguation system\n");
-  printf(" -s Debug STANDARD message handler\n");
-#ifdef MEM_INFO
-  printf(" -M Debug memory allocation\n");
-#endif
-}
-
-
-static rbool setarg(char **optptr)
-{
-  if ( (*optptr)[1]=='+') {(*optptr)++;return 1;}
-  if ( (*optptr)[1]=='-') {(*optptr)++;return 0;}
-  return 1;
-}
-
-#ifdef UNIX
-#define fixcase(c) (c)
-#else
-#define fixcase(c) tolower(c)
-#endif
-
-void parse_options(char *opt,char *next)
-{
-  if (opt[0]=='-' && opt[1]==0)   /* -- */
-    {end_cmd_options=1;return;}
-  for(;*opt!=0;opt++)
-    switch(fixcase(*opt)) 
-      {
-      case '?': case 'h':
-	helpmsg();
-	exit(EXIT_SUCCESS);
-      case 'p': debug_parse=setarg(&opt);break; 
-      case 'a': DEBUG_DISAMBIG=setarg(&opt);break;
-      case 'd': DEBUG_AGT_CMD=setarg(&opt);break;
-      case 'x':DEBUG_EXEC_VERB=setarg(&opt);break;
-      case 's':DEBUG_SMSG=setarg(&opt);break;
-#ifdef MEM_INFO
-      case 'M': DEBUG_MEM=setarg(&opt);break;
-#endif
-      case 'm': descr_maxmem=0; break;
-      case 'i': fix_ascii_flag=!setarg(&opt);break;
-      case 't': BATCH_MODE=setarg(&opt); break;
-      case 'c': make_test=setarg(&opt); break;
-      case '1': irun_mode=setarg(&opt);break;
-#ifdef OPEN_FILE_AS_TEXT
-      case 'b': open_as_binary=setarg(&opt);break;
-#endif
-      default:printf("Do not recognize option %c\n",*opt);
-	helpmsg();
-	exit(EXIT_FAILURE);
-      }
-}
-
-
-#ifndef REPLACE_MAIN
-
-int main(int argc,char *argv[])
-{
-  int i;
-  char *gamefile; 
-
-  set_default_options();
-  end_cmd_options=0;
-  gamefile=NULL;
-  for(i=1;i<argc;i++)
-    if (argv[i][0]=='-' && !end_cmd_options)
-      parse_options(argv[i]+1,argv[i+1]);
-    else if (gamefile==NULL)
-      gamefile=argv[i];
-    else fatal("Please specify only one game\n");
-  if (gamefile==NULL)  {
-    helpmsg();
-    exit(EXIT_FAILURE);}
-
-  init_interface(argc,argv);
- /* From this point on, MUST use writestr/writeln or may
-    cause problems w/ the interfaces on some platforms
-    that have to keep track of cursor position */
-  run_game(init_file_context(gamefile,fDA1));
-  return EXIT_SUCCESS;
-}
-
-#endif /* REPLACE_MAIN */
-
-

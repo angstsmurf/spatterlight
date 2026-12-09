@@ -105,9 +105,6 @@ rbool is_within(integer obj1, integer obj2, rbool stop_if_closed);
 
 integer it_room(int item); /* Returns the room that the item is in */
 
-int lightcheck(int parent,int roomlight,rbool active);
-/* If active is false, we don't care if the light is actually working. */
-
 #define it_move(a,b) it_reposition(a,b,0)
 #define it_destroy(item) it_move(item,0)
 #define get_obj(dobj) it_move(dobj,1)

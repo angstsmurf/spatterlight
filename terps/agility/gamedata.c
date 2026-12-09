@@ -539,7 +539,7 @@ static rbool no_syn;
    the dictionary and to a growing synonym list, which it marks the end of. 
    It returns a pointer to the beginning of this list.
    If there are no spaces, it doesn't do anything and returns 0. */
-slist add_multi_word(word w)
+static slist add_multi_word(word w)
 {
   slist start_list;
   rbool end_found;
@@ -674,7 +674,7 @@ void build_verblist(void)
 }
 
 
-void set_verbflag(void)
+static void set_verbflag(void)
 {
   verbflag[VERB_THROW]|=VERB_MULTI;  /* throw */
   verbflag[VERB_PUT]|=VERB_MULTI;  /* put */
@@ -946,9 +946,6 @@ char *objname(int i)  /* returns malloc'd name string of object i */
 /*  Routines to sort the command array and construct verbptr           */ 
 /* ------------------------------------------------------------------- */
 
-#define SORT_META
-
-#ifdef SORT_META
 
 #define ch1 ((const cmd_rec*)cmd1)
 #define ch2 ((const cmd_rec*)cmd2)
@@ -1062,7 +1059,6 @@ static void rsort(void)
   rfree(save_verb);
 }
 
-#endif
 
 void sort_cmd(void)
 {
@@ -1080,7 +1076,6 @@ void sort_cmd(void)
     return;
   }
 
-#ifdef SORT_META
   /* Classic AGT (1.0 through 1.83) leaves the commands in file order:
      each verb is scanned from its first to its last command, and ANY
      commands in that range run there too (AGT 1.7 PERFORM_Special_CMDS;
@@ -1090,7 +1085,6 @@ void sort_cmd(void)
      turn before the next lever command can close them again. */
   if (!agt_pre_15())
     rsort();
-#endif
 
   if (no_auxsyn) return; /* Used by agt2agx */
 
@@ -1334,7 +1328,7 @@ int num_oattrs(int t, rbool isflag)
     }
 }
 
-rbool op_simpflag(uchar *pf, char ofs, int op)
+static rbool op_simpflag(uchar *pf, char ofs, int op)
      /* op: 0=clear, 1=set, 2=nop, 3=toggle    two bits: <ab> */
 {
   unsigned char mask, amask, bmask;
@@ -1505,13 +1499,7 @@ void init_flags(void)
   dbgcntptr=NULL;
   no_auxsyn=0;
   text_file=0;
-#ifdef PATH_SEP
-  gamepath=NULL;
-#endif
   BATCH_MODE=make_test=0;
   font_status=0;
-#ifdef OPEN_AS_TEXT
-  open_as_binary=0;
-#endif
 }
 

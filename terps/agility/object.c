@@ -516,7 +516,7 @@ static int good_light(int obj,int roomlight,rbool active)
   return 1;
 }
 
-int lightcheck(int parent,int roomlight,rbool active)
+static int lightcheck(int parent,int roomlight,rbool active)
      /* This checks to see if anything contained in parent is a valid 
 	room light */
      /* active=1 means that we only want active lights; 

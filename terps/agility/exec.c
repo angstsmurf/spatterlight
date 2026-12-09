@@ -1050,7 +1050,7 @@ static void creat_initdesc(void)
 /* Print out picture names, remember to put intro before first one. */
 /* This should be called with s==NULL before and after:
    before to reset it, after to put the trailing newline on. */
-void listpictname(char *s)
+static void listpictname(char *s)
 {
   static rbool first_pict=1; /* True until we output first picture */
 
@@ -1069,7 +1069,7 @@ void listpictname(char *s)
 }
 
 
-void listpict(int obj)
+static void listpict(int obj)
 {
   char *s;
 
@@ -1081,7 +1081,7 @@ void listpict(int obj)
 }
 
 
-void list_viewable(void)
+static void list_viewable(void)
      /* List pictures that can be viewed, if any */
 {
   int i;

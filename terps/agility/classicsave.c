@@ -104,7 +104,7 @@ static int count_at(int where)
    adjustment plus the points of the rooms seen and of the visible nouns and
    creatures (execsubs.pa4 ScoreValue); AGiliTy's tscore holds all three,
    and objscore is the object part. */
-long classic_score_adjustment(void)
+static long classic_score_adjustment(void)
 {
   long adj;
   int i;

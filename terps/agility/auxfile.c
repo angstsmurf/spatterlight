@@ -205,7 +205,7 @@ static void cfg_option(int optnum,char *optstr[], rbool lastpass)
 #undef opt
 
 /* Returns false if it there are too many tokens on the line */
-rbool parse_config_line(char *buff, rbool lastpass)
+static rbool parse_config_line(char *buff, rbool lastpass)
 {
   char *opt[50], *p;
   int optc;
@@ -477,7 +477,7 @@ void free_ttl(descr_line *title)
 static char *newvoc[]={"1 Menu","1 Restart","1 Undo"};
 static int newindex=0; /* Points into newvoc */
 
-void add_verbrec(char *verbline,rbool addnew)
+static void add_verbrec(char *verbline,rbool addnew)
 {
   char s[3],*p;
 
@@ -517,7 +517,7 @@ void add_verbrec(char *verbline,rbool addnew)
   vm_size++;
 }
 
-void init_verbrec(void)
+static void init_verbrec(void)
 /* Need to insert special verbs into verbinfo */
 /* Fill in vnum field */
 /* UNDO, RESTART, MENU  */
@@ -529,7 +529,7 @@ void init_verbrec(void)
 				   use it. */
 }
 
-void finish_verbrec(void)
+static void finish_verbrec(void)
 {
   for(;newindex<3;newindex++) add_verbrec(newvoc[newindex],1);
 }

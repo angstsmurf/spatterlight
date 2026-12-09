@@ -297,48 +297,8 @@ init_interface (int argc, char *argv[])
 
 
 /*---------------------------------------------------------------------*/
-/*  Functions intercepted by link-time wrappers                        */
-/*---------------------------------------------------------------------*/
-
-/*
- * __wrap_toupper()
- * __wrap_tolower()
- *
- * Wrapper functions around toupper(), tolower(), and fatal().  The Linux
- * linker's --wrap option will convert calls to mumble() to __wrap_mumble()
- * if we give it the right options.  We'll use this feature to translate
- * all toupper() and tolower() calls in the interpreter code into calls to
- * Glk's versions of these functions.
- *
- * It's not critical that we do this.  If a linker, say a non-Linux one,
- * won't do --wrap, then just do without it.  It's unlikely that there
- * will be much noticeable difference.
- */
-int
-__wrap_toupper (int ch)
-{
-  unsigned char uch;
-
-  uch = glk_char_to_upper ((unsigned char) ch);
-  return (int) uch;
-}
-
-int
-__wrap_tolower (int ch)
-{
-  unsigned char lch;
-
-  lch = glk_char_to_lower ((unsigned char) ch);
-  return (int) lch;
-}
-
-
-/*---------------------------------------------------------------------*/
 /*  Replacements for AGiliTy main() and options parsing                */
 /*---------------------------------------------------------------------*/
-
-/* External declaration of interface.c's set default options function. */
-extern void set_default_options (void);
 
 /*
  * The following values need to be passed between the startup_code and main
@@ -439,11 +399,6 @@ gagt_parse_option (const char *option)
         case 's':
           DEBUG_SMSG = TRUE;
           break;
-#ifdef MEM_INFO
-        case 'M':
-          DEBUG_MEM = TRUE;
-          break;
-#endif
         case 'm':
           descr_maxmem = 0;
           break;
@@ -456,11 +411,6 @@ gagt_parse_option (const char *option)
         case '1':
           irun_mode = TRUE;
           break;
-#ifdef OPEN_FILE_AS_TEXT
-        case 'b':
-          open_as_binary = TRUE;
-          break;
-#endif
 
         case '?':
         default:
@@ -857,10 +807,6 @@ glkunix_argumentlist_t glkunix_arguments[] = {
    (char *) "-c         Create test file"},
   {(char *) "-m", glkunix_arg_NoValue,
    (char *) "-m         Force descriptions to be loaded from disk"},
-#ifdef OPEN_AS_TEXT
-  {(char *) "-b", glkunix_arg_NoValue,
-   (char *) "-b         Open data files as binary files"},
-#endif
   {(char *) "-p", glkunix_arg_NoValue,
    (char *) "-p         Debug parser"},
   {(char *) "-x", glkunix_arg_NoValue,
@@ -869,10 +815,6 @@ glkunix_argumentlist_t glkunix_arguments[] = {
    (char *) "-a         Debug disambiguation system"},
   {(char *) "-s", glkunix_arg_NoValue,
    (char *) "-s         Debug STANDARD message handler"},
-#ifdef MEM_INFO
-  {(char *) "-M", glkunix_arg_NoValue,
-   (char *) "-M         Debug memory allocation"},
-#endif
   {(char *) "", glkunix_arg_ValueCanFollow,
    (char *) "filename   game to run"},
   {NULL, glkunix_arg_End, NULL}

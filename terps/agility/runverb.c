@@ -1185,7 +1185,7 @@ static void exec_verb_info(void)
 
 
 /* Returns true if the turn is done. */
-rbool metacommand_cycle(int save_vb, int *p_redir_flag)
+static rbool metacommand_cycle(int save_vb, int *p_redir_flag)
 {
      if (!have_meta) return 0;
 
@@ -1518,7 +1518,7 @@ void exec_verb(void)
   */
 
 
-int objcheck_cycle(rbool *success, parse_rec *act, int verbid, 
+static int objcheck_cycle(rbool *success, parse_rec *act, int verbid, 
 		   parse_rec *dorec, word prep, parse_rec *iorec)
 {
   meta_result result;

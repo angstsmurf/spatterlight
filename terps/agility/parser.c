@@ -496,7 +496,7 @@ static void add_words_to_rec(parse_rec *nrec, word w, int tmp)
 /* This updates nrec with the information in newobj; this routine
    is called while adding disambiguation information; newobj is from
    what the player just typed in to clarify the ambiguity */
-void update_rec_words(parse_rec *nrec, parse_rec *newobj)
+static void update_rec_words(parse_rec *nrec, parse_rec *newobj)
 {
   int tmp;
 
@@ -1148,7 +1148,7 @@ static parse_rec *parse_noun(int and_ok,int is_actor)
  }
 
 
-parse_rec *parse_disambig_answer(void)
+static parse_rec *parse_disambig_answer(void)
 {
   parse_rec *temp;
 

@@ -25,6 +25,8 @@
 
 #include "os_glk_internal.h"
 
+static void gagt_event_wait (glui32 wait_type, event_t *event);
+
 
 /*---------------------------------------------------------------------*/
 /*  Glk port input functions                                           */
@@ -422,7 +424,7 @@ gagt_event_wait_2 (glui32 wait_type_1, glui32 wait_type_2, event_t * event)
   while (!(event->type == wait_type_1 || event->type == wait_type_2));
 }
 
-void
+static void
 gagt_event_wait (glui32 wait_type, event_t * event)
 {
   assert (event);

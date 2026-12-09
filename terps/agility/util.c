@@ -26,15 +26,6 @@
 #include "agility.h"
 
 
-#ifdef PROFILE_SUPPORT
-#include <sys/times.h>
-#endif
-
-#ifdef MEM_INFO
-#include <malloc.h>
-#endif
-
-
 long rangefix(long n)
 {
   if (n>0) return n;
@@ -46,7 +37,6 @@ long rangefix(long n)
 /* out of their component bytes.                                     */
 /*-------------------------------------------------------------------*/
 
-#ifndef FAST_FIXSIGN
 short fixsign16(uchar n1,uchar n2)
 {
   rbool sflag;
@@ -60,7 +50,7 @@ short fixsign16(uchar n1,uchar n2)
   return n;
 }
 
-long fixsign32(uchar n1,uchar n2,uchar n3,uchar n4)
+static long fixsign32(uchar n1,uchar n2,uchar n3,uchar n4)
 {
   rbool sflag;
   long n;
@@ -72,7 +62,6 @@ long fixsign32(uchar n1,uchar n2,uchar n3,uchar n4)
   if (sflag) n=n-0x7fffffffL-1L;
   return n;
 }
-#endif
 
 
 /*----------------------------------------------------------------------*/
@@ -109,30 +98,6 @@ void rprintf(const char *fmt, ...)
 
 rbool rm_trap=1;
  
-long get_rm_size(void)
-/* Return the amount of space being used by dynamically allocated things */
-{
-#ifdef MEM_INFO
-  struct mstats memdata;
-
-  memdata=mstats();
-  return memdata.bytes_used;
-#endif
-  return 0;
-}
-
-long get_rm_freesize(void)
-/* Return estimate of amount of space left */
-{
-#ifdef MEM_INFO
-  struct mstats memdata;
-
-  memdata=mstats();
-  return memdata.bytes_free;
-#endif
-  return 0;
-}
-
 
 void *rmalloc(long size)
 {
@@ -176,16 +141,9 @@ void *rrealloc(void *old,long size)
 char *rstrdup(const char *s)
 {
   char *t;
-#ifndef HAVE_STRDUP
-  int i;
-#endif
 
   if (s==NULL) return NULL;
-#ifdef HAVE_STRDUP
   t=strdup(s);
-#else
-  t=malloc((strlen(s)+1)*sizeof(char));
-#endif
   if (t==NULL)
     {
       if (rm_trap)
@@ -196,25 +154,12 @@ char *rstrdup(const char *s)
         return NULL;
     }
   if (rm_acct) ralloc_cnt++;
-#ifndef HAVE_STRDUP
-  for(i=0;s[i]!=0;i++)
-    t[i]=s[i];
-  t[i]=0;
-#endif
   return t;
 }
 
 void r_free(void *p)
 {
-  int tmp;
-
   if (p==NULL) return;
-
-  tmp=get_rm_size();              /* Take worst case in all cases */
-  if (tmp>rm_size) rm_size=tmp; 
-  tmp=get_rm_freesize();
-  if (tmp<rm_freesize) rm_freesize=tmp;
-
   if (rm_acct) rfree_cnt++;
   free(p);
 }
@@ -280,37 +225,6 @@ char *concdup(const char *s1,const char *s2)
   If they are, use the local functions since they'll probably be faster
   and more efficiant. */
 
-#ifdef NEED_STR_CMP
-int strcasecmp(const char *s1,const char *s2)
-/* Compare strings s1 and s2, case insensitive; */
-/* If equal, return 0. Otherwise return nonzero. */
-{
-  int i;
-
-  for(i=0;tolower(s1[i])==tolower(s2[i]) && s1[i]!=0;i++);
-  if (tolower(s1[i])==tolower(s2[i])) return 0;
-  if (s1[i]==0) return -1;
-  if (s2[i]==0) return 1;
-  if (tolower(s1[i])<tolower(s2[i])) return -1;
-  return 1;
-}
-#endif /* NEED_STR_CMP */
-
-#ifdef NEED_STRN_CMP
-int strncasecmp(const char *s1,const char *s2,size_t n)
-/* Compare first n letters of strings s1 and s2, case insensitive; */
-/* If equal, return 0. Otherwise return nonzero. */
-{
-  size_t i;
-
-  for(i=0;i<n && tolower(s1[i])==tolower(s2[i]) && s1[i]!=0;i++);
-  if (i==n || tolower(s1[i])==tolower(s2[i])) return 0;
-  if (s1[i]==0) return -1;
-  if (s2[i]==0) return 1;
-  if (tolower(s1[i])<tolower(s2[i])) return -1;
-  return 1;
-}
-#endif /* NEED_STRN_CMP */
 
 /*----------------------------------------------------------------------*/
 /* Character utilities: Do character translation                        */
@@ -330,7 +244,7 @@ void build_trans_ascii(void)
 /* File utilities: Utilities to manipulate files.                       */
 /*----------------------------------------------------------------------*/
 
-void print_error(char *fname, filetype ext, char *err, rbool ferr)
+static void print_error(char *fname, filetype ext, char *err, rbool ferr)
 {
   char *estring; /* Hold error string */
   size_t estrLen = strlen(err)+strlen(fname)+2;
@@ -658,15 +572,11 @@ static void buffreopen(long f_ofs, long file_recsize, long recnum,
 /*  concurrently                                                           */
 /*-------------------------------------------------------------------------*/
 
-/* #define DEBUG_SEEK*/  /* Debug seek beyond EOF problem */
 
 static long bw_first,bw_last;  /* First and last record in buffer written to. 
 				 This is relative to the beginning of the 
 				 buffer bw_last points just beyond the last 
 				 one written to */
-#ifdef DEBUG_SEEK
-static long bw_fileleng;  /* Current file length */
-#endif /* DEBUG_SEEK */
 file_id_type bw_fileid;
 
 /* Unlike is reading counterpart, this doesn't actually allocate
@@ -683,16 +593,10 @@ void bw_open(fc_type fc,filetype ext)
   bw_last=0;
   buffsize=0;
   buffer=NULL;
-#ifdef DEBUG_SEEK
-  bw_fileleng=0;
-#endif
 }
 
 static void bw_seek(long offset)
 {
-#ifdef DEBUG_SEEK
-  assert(offset<=bw_fileleng);
-#endif
   binseek(bfile,offset);
 }
 
@@ -704,10 +608,6 @@ static void bw_flush(void)
   bw_last+=buff_frame;
   bw_seek(block_offset+bw_first*record_size);
   binwrite(bfile,buffer,record_size,bw_last-bw_first,1);
-#ifdef DEBUG_SEEK
-  if (block_offset+bw_last*record_size>bw_fileleng)
-    bw_fileleng=block_offset+bw_last*record_size;
-#endif
   bw_first=bw_last=0;
 }
 
@@ -758,11 +658,6 @@ void bw_close(void)
   bw_flush();
   rfree(buffer);
   writeclose(bfile,bw_fileid);
-}
-
-void bw_abort(void)
-{
-  binremove(bfile,bw_fileid);
 }
 
 
@@ -819,9 +714,6 @@ static void bw_blockwrite(char *buff,long size,long offset)
     bw_flush();
     bw_seek(offset);
     binwrite(bfile,buff,size,1,1);
-#ifdef DEBUG_SEEK
-    if (offset+size>bw_fileleng) bw_fileleng=offset+size;
-#endif
   }
 }
 
@@ -1339,54 +1231,5 @@ long write_recblock(void *base,int ftype,long numrec, long offset)
 /* "Profiling" functions             */
 /* Routines for timing code execution */
 /* These will only work on POSIX systems */
-
-#ifdef PROFILE_SUPPORT 
-
-static struct tms start;
-clock_t start_realtime;
-static struct tms delta;
-clock_t delta_realtime;
-
-void resetwatch(void)
-{
-  delta.tms_utime=delta.tms_stime=delta.tms_cutime=delta.tms_cstime=0;
-  delta_realtime=0;
-  start_realtime=times(&start);
-}
-
-void startwatch(void)
-{
-  start_realtime=times(&start);
-}
-
-static char watchbuff[81];
-char *timestring(void)
-{
-  sprintf(watchbuff,"User:%ld.%02ld   Sys:%ld.%02ld   Total:%ld.%02ld"
-	  "   Real:%ld.%02ld",
-	  delta.tms_utime/100, delta.tms_utime%100,
-	  delta.tms_stime/100, delta.tms_stime%100,
-	  (delta.tms_utime+delta.tms_stime)/100,
-	  (delta.tms_utime+delta.tms_stime)%100,  
-	  delta_realtime/100, delta_realtime%100
-	  );
-  return watchbuff;
-}
-
-char *stopwatch(void)
-{
-  struct tms curr;
-
-  delta_realtime+=times(&curr)-start_realtime;
-  delta.tms_utime+=(curr.tms_utime-start.tms_utime);
-  delta.tms_stime+=(curr.tms_stime-start.tms_stime);
-  delta.tms_cutime+=(curr.tms_cutime-start.tms_cutime);
-  delta.tms_cstime+=(curr.tms_cstime-start.tms_cstime);
-  return timestring();
-}
-
-/* 5+7+9+8+4*3+4*?? = 41+?? */
-
-#endif /* PROFILE_SUPPORT */
 
 

@@ -284,7 +284,7 @@ static int writedir(int index,int dir,int obj)
   return strlen(sbuff);
 }
 
-void writenum(char *propname,int n)
+static void writenum(char *propname,int n)
 {
   char sbuff[20];
 

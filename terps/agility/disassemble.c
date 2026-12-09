@@ -11,6 +11,7 @@
 #include <stdarg.h>
 #include <ctype.h>
 #include "agility.h"
+#include "interp.h"
 
 
 void dbgprintf(const char *fmt,...)

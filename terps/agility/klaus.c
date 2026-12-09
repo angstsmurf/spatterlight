@@ -38,9 +38,7 @@
 #include "classicsave.h"
 #include "klaus.h"
 
-#ifdef GLK
 #include "glk.h"
-#endif
 
 /* The .D$$ size of each part in 81-byte records, which every save of the
    part repeats on line 2.  INTER does not check it; the runtime does. */
@@ -145,7 +143,6 @@ static void part_file_name(char *buf, size_t cap)
 static rbool part_write(const char *text, long len)
 {
   char name[40];
-#ifdef GLK
   frefid_t fref;
   strid_t str;
 
@@ -159,16 +156,6 @@ static rbool part_write(const char *text, long len)
   glk_put_buffer_stream(str, (char *)text, (glui32)len);
   glk_stream_close(str, NULL);
   return 1;
-#else
-  FILE *f;
-
-  part_file_name(name, sizeof name);
-  f = fopen(name, "wb");
-  if (f == NULL) return 0;
-  fwrite(text, 1, len, f);
-  fclose(f);
-  return 1;
-#endif
 }
 
 /* The part file's bytes, rmalloc'd, or NULL if there is none. */
@@ -176,7 +163,6 @@ static char *part_read(long *len)
 {
   char name[40];
   char *buf = NULL;
-#ifdef GLK
   long n = 0, cap = 0;
   frefid_t fref;
   strid_t str;
@@ -205,16 +191,6 @@ static char *part_read(long *len)
   glk_stream_close(str, NULL);
   *len = n;
   return buf;
-#else
-  FILE *f;
-
-  part_file_name(name, sizeof name);
-  f = fopen(name, "rb");
-  if (f == NULL) return NULL;
-  buf = read_whole_file(f, 0x100000, len);
-  fclose(f);
-  return buf;
-#endif
 }
 
 /*-------------------------------------------------------------------*/

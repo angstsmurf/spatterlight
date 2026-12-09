@@ -454,19 +454,14 @@ typedef struct {
 
 
 /* This contains all of the information needed to find files. */
-#ifndef REPLACE_FC
 typedef struct {
   char *gamename;   /* Name as entered by user */
-  char *path;       /* The path */
-  char *shortname;  /* The filename w/o directory information */
-  char *ext;        /* The preexisting extension/prefix */
+  char *shortname;  /* The filename w/o extension; the folder stays in it */
+  char *ext;        /* The preexisting extension */
   filetype ft;      /* The filetype corresponding to ext */
-  int special;      /* Used to mark special files, such as UNIX pipes */
 } file_context_rec;
 
 typedef file_context_rec *fc_type;
-
-#endif
 
 
 /* ------------------------------------------------------------------- */
@@ -648,9 +643,6 @@ global uchar *verbflag;  /* [TOTAL_VERB]  Verb flags; see below */
 global slist *auxcomb; /* Built-in combination lists (for multi-word
 			  verbs) */
 
-#ifdef PATH_SEP
-global char **gamepath;
-#endif
 
 /* ------------------------------------------------------------------- */
 /*  Description Pointers   */
@@ -714,9 +706,6 @@ global integer *room_inside, *noun_inside, *creat_inside;
 global uchar fixchar[256];
 
 global rbool text_file;  /* Set if we are currently opening a binary file. */
-#ifdef OPEN_AS_TEXT
-global rbool open_as_binary;  /* Open text files as binary, anyhow. */
-#endif
 
 
 /* ------------------------------------------------------------------ */
@@ -915,7 +904,6 @@ int verb_code(word);
 int verb_builtin(word);
 int verb_authorsyn(word);
 void addsyn(word);
-slist add_multi_word(word);
 
 /* Commands to manipulate object flags */
 long objextsize(char op);
@@ -925,8 +913,6 @@ long lookup_objflag(int id, int t, char *ofs);
 long lookup_objprop(int id, int t);
 rbool have_objattr(rbool prop,integer obj,int id);
 int num_oattrs(int t, rbool isflag);
-rbool op_simpflag(uchar *flag, char ofs, int op);
-     /* op: 0=clear, 1=set, 2=nop, 3=toggle    two bits: <ab> */
 const char *get_objattr_str(int dtype,int id,long val);
     
 
@@ -1001,7 +987,6 @@ void agx_create(fc_type fc);
 void write_descr(descr_ptr *dp,descr_line *txt);
 void agx_write(void);
 void agx_wclose(void);
-void agx_wabort(void);
 
 /* ------------------------------------------------------------------- */
 /*  In AUXFILE.C                                                       */
@@ -1009,7 +994,6 @@ void agx_wabort(void);
 /* ------------------------------------------------------------------- */
 void read_opt(fc_type fc);
 void read_config(genfile cfgfile, rbool lastpass);
-rbool parse_config_line(char *s, rbool lastpass);
 
 descr_line *read_ttl(fc_type fc); /* This returns the title. The return string
 				      must be freed with free_ttl() and not
@@ -1017,9 +1001,6 @@ descr_line *read_ttl(fc_type fc); /* This returns the title. The return string
 void free_ttl(descr_line *title);
 
 void read_voc(fc_type fc);
-void init_verbrec(void);
-void add_verbrec(char *verbline,rbool addnew); /* addnew should be 0 */
-void finish_verbrec(void);
 
 descr_line *read_ins(fc_type fc);
 void free_ins(descr_line *instr);
@@ -1086,10 +1067,6 @@ void rprintf(const char *fmt, ...); /* General output routine, mainly used
 extern rbool rm_trap; /* Trap memory allocation failures? */
 global rbool rm_acct; /* Turn on rmem accounting, to locate memory leaks */
 global long rfree_cnt, ralloc_cnt; /* # of allocs/frees since acct turned on */
-global long rm_size, rm_freesize; /* These hold worst case values */
-
-long get_rm_size(void);   /* These get the current values */
-long get_rm_freesize(void);
 void *rmalloc(long size);
 void r_free(void *p);
 #define rfree(p) (r_free(p),p=NULL) /* Traps errors & catch memory leaks */
@@ -1104,24 +1081,10 @@ char *rstrncpy(char *dest,const char *src,int max);
   /* Copy at most max-1 characters */
 rbool match_str(const char **pstr,const char *match);
 
-#ifdef NEED_STR_CMP
-int strcasecmp(const char *s1,const char *s2);
-#endif
-#ifdef NEED_STRN_CMP
-int strncasecmp(const char *s1,const char *s2,size_t n);
-#endif
-
 
 /* The fixsign.. routines put together unsigned bytes to form signed ints */
 
-#ifndef FAST_FIXSIGN
 short fixsign16(uchar n1,uchar n2);
-long fixsign32(uchar n1,uchar n2,uchar n3,uchar n4);
-#else 
-#define fixsign16(u1,u2) ( (u1) | ((u2)<<8) )
-#define fixsign32(u1,u2,u3,u4)  ( ((long)u1) | (((long)u2)<<8) | \
-				 (((long)u3)<<16) | (((long)u4)<<24) )
-#endif
 
 
 /* Miscellaneous */
@@ -1147,7 +1110,6 @@ void buffclose(void); /* Close the current file */
 
 void bw_open(fc_type fc,filetype ext); /* Open buffered file for writing */
 void bw_close(void); /* Close buffered file */
-void bw_abort(void); /* Close and delete buffered file */
 
 /* "Universal" file routines */
 extern const size_t ft_leng[FT_COUNT];  /* File lengths of the data types */
@@ -1170,18 +1132,7 @@ void set_internal_buffer(void *p);
 /* Causes all of the above routines to write to the block of memory pointed 
    at by p instead of to a file */
 
-#ifdef PROFILE_SUPPORT
-/* These are functions to do quick-and-dirty timing of routines;
-   I added them to check the performance of the AGX code. 
-   They aren't likely to work on anything other than a *nix box */
-void resetwatch(void);
-void startwatch(void);
-char *stopwatch(void);
-char *timestring(void);
-#define runwatch(cmd) do{resetwatch();cmd;printf("%s\n",stopwatch());}while(0)
-#else
 #define runwatch(cmd) cmd
-#endif
 
 
 /* ------------------------------------------------------------------- */
@@ -1199,7 +1150,6 @@ fc_type init_file_context(const char *game_name, filetype ft);
 /* ft indicates the file type class. At the moment, it can be
    fAGX, fSAV, fSCR, fLOG
       */
-void fix_file_context(fc_type fc, filetype ft); 
 fc_type convert_file_context(fc_type fc,filetype ft, const char *name);
 void release_file_context(fc_type *pfc);
 
@@ -1215,17 +1165,13 @@ rbool filevalid(genfile f, filetype ft);
 void readclose(genfile f);
 void writeclose(genfile f, file_id_type fileid);
 
-void binremove(genfile f, file_id_type fileid);
 void binseek(genfile f, long offset);
 rbool binread(genfile f, void *buff, long recsize, long recnum, char **errstr);
-long varread(genfile f, void *buff, long recsize, long recnum, char **errstr);
 rbool binwrite(genfile f, void *buff, long recsize, long recnum, rbool ferr);
 long binsize(genfile f); /* Size of an open binary file */
 
 rbool textrewind(genfile f);
 
-char *assemble_filename(const char *path, const char *root, 
-			       const char *ext);
 
 const char *game_base(fc_type fc);   /* File name, no folder or extension */
 const char *game_folder(fc_type fc); /* Folder with separator; static */

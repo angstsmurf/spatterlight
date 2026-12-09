@@ -27,8 +27,6 @@ global rbool stable_random;
       /* --Force random numbers to be repeatable. */
 
 
-global rbool DEBUG_MEM; /* prints out information on memory allocation */
-
 global rbool debug_parse; /* Prints out long parse diagnostic information
 		     after the sentence has been parse but before
 		     disambiguation */
@@ -48,8 +46,6 @@ global rbool debug_disambig, debug_any;
 global rbool DEBUG_OUT; /* True if debugging output is redirected somewhere
 			other than the screen */
 global FILE *debugfile; /* Where debugging output should be sent */
-
-#define def_DEBUG_MEM 1    /* parser.c */
 
 
 /* --------------------------------------------------------------------	*/
@@ -403,7 +399,7 @@ int check_obj(parse_rec *act, int verbid,
 /* --------------------------------------------------------------------	*/
 /* In AGTDBG.C 								*/
 /* --------------------------------------------------------------------	*/
-void debug_cmd_out(int,int,int,int,int);
+void debug_cmd_out(int ip,integer op,int arg1,int arg2,int optype);
 void debug_head(int);
 void debug_newline(integer op, rbool first_nl);
 
@@ -494,11 +490,9 @@ void set_test_mode(fc_type fc);
 /* These are intended to be called by the os layer */
 void print_statline(void); 
 
-void agt_save(void);
-void agt_restore(void);
-void agt_restart(void);
 void agt_quit(void);
 void agt_newgame(fc_type fc);
+void set_default_options(void); /* Mandatory first call */
 
 /* --------------------------------------------------------------------	*/
 /* Object manipulation macros 						*/

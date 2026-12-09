@@ -184,9 +184,6 @@ void helpmsg(void)
   printf("(all of these can be turned off by putting a - after the option)\n");
   printf("-h  Print this help message.\n");
   printf("-o <filename>  Specify output file root.\n");
-#ifdef OPEN_AS_TEXT
-  printf(" -b Open data files as binary files.\n");
-#endif
 }
 
 char *outname; /* Name of output file */
@@ -206,13 +203,6 @@ int parse_options(char *opt,char *next)
 	else if (opt[1]=='+') {DIAG=1;opt++;}
 	else DIAG=1;
       break;
-#ifdef OPEN_FILE_AS_TEXT
-      case 'b': 
-	if (opt[1]=='-') {open_as_binary=0;opt++;}
-	else if (opt[1]=='+') {open_as_binary=1;opt++;}
-	else open_as_binary=1;
-	break;
-#endif
       case 'o':
 	if (opt[1]!=0 || next!=NULL) {
 	  if (opt[1]!=0) outname=opt+1;

@@ -186,7 +186,7 @@ static void count_descr_words(int *wp, int *we)
   if (errstr!=NULL) rfree(errstr);
 }
 
-void convert_agt_descr(uchar *s)
+static void convert_agt_descr(uchar *s)
      /* Convert encrypted pascal string into plaintext C string */
 {
   int j,n;

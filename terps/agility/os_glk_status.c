@@ -125,7 +125,7 @@ glui32 strlen_uni(glui32 *s)
   return length;
 }
 
-glsi32 strcmp_uni(glui32 *s1, glui32 *s2)
+static glsi32 strcmp_uni(glui32 *s1, glui32 *s2)
 {
   glui32 length1 = strlen_uni(s1);
   glui32 length2 = strlen_uni(s2);

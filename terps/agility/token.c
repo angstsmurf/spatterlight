@@ -23,14 +23,12 @@
 #include "interp.h"
 #include "exec.h"
 
-#ifdef GLK
 /* In the Spatterlight (Glk) build all game randomness draws from the shared
    erkyrath_random() (terps/common_utils/randomness.c), the same RNG used by
    the Scott, TaylorMade, Plus and Comprehend ports. */
 #include "glk.h"
 #include "randomness.h"
 extern glui32 gli_determinism;
-#endif
 
 
 /* The turn number the TurnsEquals/GT/LT conditions test.  AGT 1.7's main
@@ -151,7 +149,7 @@ static void setcase(char *s, rbool up)
 }
 
 
-void move_in_dir(int obj, int dir)
+static void move_in_dir(int obj, int dir)
 {
   int r;
 
@@ -803,7 +801,6 @@ int exec_instr(op_rec *oprec)
     }
 }
 
-#ifdef GLK
 
 /* Fixed seed used whenever reproducible randomness is requested: the AGT
    `stable_random' option (set in batch/test mode), or the user's Spatterlight
@@ -834,23 +831,3 @@ int get_random(int a, int b)
   return a + (int)(erkyrath_random() % (uint32_t)(b - a + 1));
 }
 
-#else /* non-Glk builds keep the self-contained reproducible generator */
-
-static unsigned int rand_gen = 1234;
-
-void reset_random(void)
-{
-  rand_gen = 1234;
-}
-
-int get_random(int a, int b)
-{
-  if (stable_random) {
-    rand_gen = rand_gen * 214013 + 2531011;
-    unsigned int rand_num = (rand_gen >> 16) & 0xFFFF;
-    return a + (rand_num % (b-a+1));
-  } else
-    return agt_rand(a,b);
-}
-
-#endif
