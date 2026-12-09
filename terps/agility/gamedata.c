@@ -758,7 +758,7 @@ void reinit_dict(void)
 
 void free_dict(void)
 {
-  rfree(dict);rfree(verblist);rfree(syntbl);
+  rfree(dict);rfree(dictstr);rfree(verblist);rfree(syntbl);
   rfree(auxsyn);rfree(preplist);rfree(verbflag);
 }
 

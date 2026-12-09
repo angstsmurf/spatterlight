@@ -339,7 +339,12 @@ rbool is_within(integer obj1, integer obj2, rbool stop_if_closed)
   for(i=obj1, cnt=0;
       i!=obj2 && i>=maxroom && i!=LOC_WORN && cnt<40000L;
       cnt++) {
-    i=it_loc(i);
+    integer next=it_loc(i);
+    /* An object that is its own location (Klaustrophobia has one) is in
+       nothing else; without this the loop spins to its limit and then
+       gives the same answer. */
+    if (next==i) return 0;
+    i=next;
     if (stop_if_closed && !it_open(i)) break;
   }
   if (cnt>=40000L) {

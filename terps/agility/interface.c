@@ -486,11 +486,11 @@ void print_statline(void)
   char *s, *t;
   static rbool lastline=0; /* Was a non-empty status line printed  last time? */
 
-  s=rmalloc((status_width+1)*sizeof(char));
-
   /* If both strings empty, don't print the status line */
   if (l_stat[0]==0 && r_stat[0]==0 && !lastline) return;
   lastline=(l_stat[0] || r_stat[0]);
+
+  s=rmalloc((status_width+1)*sizeof(char));
 
   i=status_width-strlen(l_stat)-strlen(r_stat);
 
@@ -569,6 +569,7 @@ void textbox(char *(txt[]),int len,unsigned long flags)
   }
   agt_endbox();
   quotemode=0; /* Back to normal */
+  rfree(linewidth);
 
   agt_textcolor(7);
   textbold=0;

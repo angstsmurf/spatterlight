@@ -1452,5 +1452,6 @@ gagt_display_special (const gagt_specialref_t special, glui32 current_style)
   if (marker < length)
     glk_put_buffer_uni ((glui32 *) string + marker, length - marker);
 
+  free (string);
   return set_style;
 }

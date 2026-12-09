@@ -616,6 +616,7 @@ void quote(int msgnum)
       qptr[i]=format_line(txt[i],MSG_DESC,NULL); 
     free_descr(txt);
     textbox(qptr,len,TB_BORDER|TB_CENTER);
+    for(i=0;i<len;i++) rfree(qptr[i]);
     rfree(qptr);
   }
 }
