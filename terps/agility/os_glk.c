@@ -69,41 +69,6 @@ int gagt_replacement_enabled = TRUE,
     gagt_commands_enabled = TRUE;
 
 /*---------------------------------------------------------------------*/
-/*  Workrounds for bugs in core AGiliTy.                               */
-/*---------------------------------------------------------------------*/
-
-/*
- * gagt_workround_fileexist()
- *
- * This function verifies that the game file can be opened, in effect second-
- * guessing run_game().
- *
- * AGiliTy's fileexist() has in it either a bug, or a misfeature.  It always
- * passes a nofix value of 1 into try_open_file(), which defeats the code to
- * retry with both upper and lower cased filenames.  So here we have to go
- * round the houses, with readopen()/readclose().  (Still so: filename.c's
- * fileexist() passes nofix=1.)
- */
-static int
-gagt_workround_fileexist (fc_type fc, filetype ft)
-{
-  genfile file;
-  char *errstr;
-
-  errstr = NULL;
-  file = readopen (fc, ft, &errstr);
-  free (errstr);
-
-  if (file)
-    {
-      readclose (file);
-      return TRUE;
-    }
-  return FALSE;
-}
-
-
-/*---------------------------------------------------------------------*/
 /*  I/O interface start and stop functions.                            */
 /*---------------------------------------------------------------------*/
 
@@ -553,8 +518,7 @@ gagt_main (void)
    */
   fc = init_file_context (gagt_gamefile, fDA1);
   errno = 0;
-  if (!(gagt_workround_fileexist (fc, fAGX)
-        || gagt_workround_fileexist (fc, fDA1)))
+  if (!(fileexist (fc, fAGX) || fileexist (fc, fDA1)))
     {
       if (gagt_status_window)
         glk_window_close (gagt_status_window, NULL);

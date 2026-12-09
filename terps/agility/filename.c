@@ -247,21 +247,34 @@ void release_file_context(fc_type *pfc)
 /*----------------------------------------------------------------------*/
 
 
-static genfile try_open_file(const char *path, const char *root, 
-			     const char *ext, const char *how,
-			     rbool nofix)
+/* Open name, a path the caller may change, as it is or with its last
+   component (not its folders) in upper case, then in lower case: DOS
+   games name their files in either, and a case-sensitive volume cares. */
+static FILE *fopen_any_case(char *name, const char *how)
+{
+  FILE *f;
+  char *leaf, *s;
+  int pass;
+
+  f=fopen(name,how);
+  leaf=strrchr(name,'/');
+  leaf=(leaf==NULL) ? name : leaf+1;
+  for(pass=0;f==NULL && pass<2;pass++) {
+    for(s=leaf;*s!=0;s++)
+      *s=(pass==0) ? toupper((uchar)*s) : tolower((uchar)*s);
+    f=fopen(name,how);
+  }
+  return f;
+}
+
+static genfile try_open_file(const char *root, const char *ext,
+			     const char *how)
 {
   char *name;
   FILE *f;
 
-  name=assemble_filename(path,root,ext);
-  f=fopen(name,how);
-  if (f==NULL && !nofix) { /* Try uppercasing it. */
-    char *s;
-    for(s=name;*s!=0;s++)
-      *s=toupper(*s);
-    f=fopen(name,how);
-  }
+  name=assemble_filename(NULL,root,ext);
+  f=fopen_any_case(name,how);
   rfree(name);
   return f;
 }
@@ -274,13 +287,13 @@ static genfile findread(file_context_rec *fc, filetype ft)
   f=NULL;
 
   if (ft==fAGT_STD) {
-    f=try_open_file(NULL,AGTpSTD,"",filetype_info(ft,0),0);
+    f=try_open_file(AGTpSTD,"",filetype_info(ft,0));
     return f;
   }
   if (ft==fAGX || ft==fNONE)  /* Try opening w/o added extension */
-    f=try_open_file(NULL,fc->shortname,fc->ext,filetype_info(ft,0),0);
+    f=try_open_file(fc->shortname,fc->ext,filetype_info(ft,0));
   if (f==NULL)
-    f=try_open_file(NULL,fc->shortname,extname[ft],filetype_info(ft,0),0);
+    f=try_open_file(fc->shortname,extname[ft],filetype_info(ft,0));
   return f;
 }
 
@@ -307,10 +320,11 @@ genfile readopen(fc_type fc, filetype ft, char **errstr)
 }
 
 rbool fileexist(fc_type fc, filetype ft)
+/* Whether readopen() would find the file; errno says why not. */
 {
   genfile f;
 
-  f=try_open_file(NULL,fc->shortname,extname[ft],filetype_info(ft,0),1);
+  f=findread(fc,ft);
   if (f!=NULL) { /* File already exists */
     readclose(f);
     return 1;
@@ -493,25 +507,17 @@ char *read_whole_file(FILE *f, long max, long *len)
   return buf;
 }
 
-/* A file in the game's folder, as it is named or in lower case: its bytes,
-   rmalloc'd, or NULL.  Klaustrophobia reads its KEEPME saves and
+/* A file in the game's folder, in any case fopen_any_case() tries: its
+   bytes, rmalloc'd, or NULL.  Klaustrophobia reads its KEEPME saves and
    ENDGAME.EXE this way, and PRINT ORDER FORM the folder's ORDERFRM.AGT. */
 char *game_folder_read(fc_type fc, const char *file, long *len)
 {
-  char path[1024], lower[64];
+  char path[1024];
   FILE *f;
   char *buf;
-  int i;
 
   snprintf(path, sizeof path, "%s%s", game_folder(fc), file);
-  f = fopen(path, "rb");
-  if (f == NULL) {
-    for (i = 0; file[i] && i < (int)sizeof lower - 1; i++)
-      lower[i] = tolower((uchar)file[i]);
-    lower[i] = 0;
-    snprintf(path, sizeof path, "%s%s", game_folder(fc), lower);
-    f = fopen(path, "rb");
-  }
+  f = fopen_any_case(path, "rb");
   if (f == NULL) return NULL;
   buf = read_whole_file(f, 0x100000, len);
   fclose(f);

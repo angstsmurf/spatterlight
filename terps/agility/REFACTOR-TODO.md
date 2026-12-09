@@ -18,7 +18,7 @@ Order of the sections is the suggested order of work.
 and so is the menu mode fix that came out of 4.4. Line numbers in those
 sections are from the audit and are now out of date. Sections 8-12 are a
 second audit, at f40b7788e (2026-12-09), with that commit's line numbers;
-sections 8 to 10 are done.
+sections 8 to 11 are done.
 Fixes made along the way:
 - Querido (the Dutch AGT 1.2 runtime) has 170-byte room records with no noun
   count and no points; `light` follows `locked_door`. We read the English
@@ -689,7 +689,7 @@ prototype now matches.
 
 ## 11. The Glk port (`os_glk_*.c`, Baldwin's code plus ours)
 
-- [ ] **`agt_input` and `agt_getkey` share most of their bodies**
+- [x] **`agt_input` and `agt_getkey` share most of their bodies**
   (`os_glk_input.c:123-263`, `282-380`): the same four-line prologue
   (status, flush, delay resume, `curr_x=0`), the same read-log block, the
   same ISO-to-cp437 and script epilogue. Factor `gagt_input_prologue()`,
@@ -697,7 +697,10 @@ prototype now matches.
   from a read log keeps its `'\n'`, skips abbreviation expansion and `glk`
   commands, and is not copied to an input log, where a typed line gets
   all three. Decide whether that is intended and say so.
-- [ ] **On/off and mode commands are written out six times.**
+  *Done.* The three helpers are in `os_glk_input.c`. The read-log
+  behaviour is kept and explained above `agt_input`: a logged line was
+  already expanded, and an input log records what was typed this time.
+- [x] **On/off and mode commands are written out six times.**
   `gagt_command_script`, `_inputlog`, `_readlog`, `_abbreviations`,
   `_replacements`, `_commands`, `_statusline`, `_delays`, `_fonts`
   (`os_glk_commands.c:41-670`) each spell out "already on", "now on",
@@ -706,30 +709,46 @@ prototype now matches.
   would remove most of 600 lines; the user-visible text should stay as
   is, except that "Glk input log is now off" (`os_glk_commands.c:164`)
   becomes "input logging" like its neighbours.
-- [ ] **Two transcript and two input-log systems.** The engine's
+  *Done:* `gagt_command_setting()` and a `gagt_setting_t` per command
+  (subject, verb, values with aliases, get/set). An A/B run of 66 `glk`
+  commands, with the timer and status-window checks forced on, prints the
+  same text apart from that one message.
+- [x] **Two transcript and two input-log systems.** The engine's
   SCRIPT/UNSCRIPT and LOG/REPLAY (`interface.c:920-960`, `scriptfile`,
   `script_on`, `logon`, `replay`) and the port's `glk script`,
   `glk inputlog`, `glk readlog` do the same jobs, and `agt_input` serves
   both. Not a code fix so much as a decision: document which one
   Spatterlight users should use, or make the `glk` ones call the engine's.
-- [ ] **`gagt_strcasecmp` / `gagt_strncasecmp`** (`os_glk_util.c:119-175`,
+  *Done:* documented above `gagt_command_script()`. They record different
+  things (cp 437 text against the window's Unicode, every line against
+  typed lines only), so both stay.
+- [x] **`gagt_strcasecmp` / `gagt_strncasecmp`** (`os_glk_util.c:119-175`,
   37 uses) reimplement libc, which the engine already uses directly.
   `gagt_strncasecmpuni` is the only one with a reason to exist.
-- [ ] **Two allocators.** The port allocates with `gagt_malloc` (abort on
+  *Done:* eight uses were left after the settings helper; they use libc.
+- [x] **Two allocators.** The port allocates with `gagt_malloc` (abort on
   failure) and the engine frees the result of `agt_input` with `rfree`,
   so `ralloc_cnt`/`rfree_cnt` (`agil.c:1018`) never balance. Use `rmalloc`
   for buffers handed to the engine.
-- [ ] `gagt_workround_fileexist` (`os_glk.c:88-103`) exists because
+  *Done:* `agt_input` uses `rmalloc`. It is the only port buffer the
+  engine frees. Nothing reads the counts; they are only reset.
+- [x] `gagt_workround_fileexist` (`os_glk.c:88-103`) exists because
   `fileexist()` (`filename.c:522`) passes `nofix=1`. With 9.1 done,
   `fileexist` has one caller in the engine (`interface.c:792`, itself dead
   under `REPLACE_GETFILE`) and one in the port; give `fileexist` the
   case retry and drop the workround.
-- [ ] **Two case-fallback rules for opening game files.**
+  *Done:* `fileexist` is `findread` plus close, so it has `readopen`'s
+  lookup (including the AGX name without an added extension).
+- [x] **Two case-fallback rules for opening game files.**
   `try_open_file` (`filename.c:451-467`) retries with the whole path
   upper-cased, folders included, which only works on a case-insensitive
   volume; `game_folder_read` (`filename.c:783-803`) retries with the file
   name alone lower-cased. One helper that retries the leaf name in both
   cases, and leaves the folder alone.
+  *Done:* `fopen_any_case()`: as named, then the leaf upper-cased, then
+  lower-cased. `try_open_file` lost its always-NULL `path` and
+  always-0 `nofix`. On a case-sensitive volume, lower-case files in
+  `MyGames/` now load as `MyGames/ADVLAND`; HEAD could not open them.
 
 
 ## 12. Engine style and smaller items **[upstream]**

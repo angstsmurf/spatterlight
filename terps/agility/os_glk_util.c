@@ -109,29 +109,11 @@ gagt_realloc (void *ptr, size_t size)
 
 
 /*
- * gagt_strncasecmp()
- * gagt_strcasecmp()
+ * gagt_strncasecmpuni()
  *
- * Strncasecmp and strcasecmp are not ANSI functions, so here are local
- * definitions to do the same jobs.
+ * strncasecmp() for a Glk Unicode buffer against a char string, comparing
+ * the low byte of each character with Glk's Latin-1 case folding.
  */
-int
-gagt_strncasecmp (const char *s1, const char *s2, size_t n)
-{
-  size_t index;
-
-  for (index = 0; index < n; index++)
-    {
-      int diff;
-
-      diff = glk_char_to_lower (s1[index]) - glk_char_to_lower (s2[index]);
-      if (diff < 0 || diff > 0)
-        return diff < 0 ? -1 : 1;
-    }
-
-  return 0;
-}
-
 int
 gagt_strncasecmpuni (const glui32 *s1, const char *s2, size_t n)
 {
@@ -150,23 +132,6 @@ gagt_strncasecmpuni (const glui32 *s1, const char *s2, size_t n)
 
   return 0;
 }
-
-int
-gagt_strcasecmp (const char *s1, const char *s2)
-{
-  size_t s1len, s2len;
-  int result;
-
-  s1len = strlen (s1);
-  s2len = strlen (s2);
-
-  result = gagt_strncasecmp (s1, s2, s1len < s2len ? s1len : s2len);
-  if (result < 0 || result > 0)
-    return result;
-  else
-    return s1len < s2len ? -1 : s1len > s2len ? 1 : 0;
-}
-
 
 /*
  * gagt_debug()

@@ -240,9 +240,7 @@ extern int gagt_replacement_enabled,
 void gagt_fatal (const char *string);
 void *gagt_malloc (size_t size);
 void *gagt_realloc (void *ptr, size_t size);
-int gagt_strncasecmp (const char *s1, const char *s2, size_t n);
 int gagt_strncasecmpuni (const glui32 *s1, const char *s2, size_t n);
-int gagt_strcasecmp (const char *s1, const char *s2);
 void gagt_debug (const char *function, const char *format, ...);
 
 /* os_glk.c */

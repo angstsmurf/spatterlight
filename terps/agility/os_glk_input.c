@@ -106,6 +106,61 @@ gagt_expand_abbreviations (char *buffer, int size)
 
 
 /*
+ * gagt_input_prologue()
+ * gagt_readlog_next_line()
+ * gagt_input_finish()
+ *
+ * The parts agt_input() and agt_getkey() share.  The prologue updates the
+ * status line, flushes buffered output, releases any suspension of delays,
+ * and resets curr_x, as input implies a newline.
+ *
+ * gagt_readlog_next_line() reads the next line of an open read log into
+ * buffer, '\n' included, and returns its length; at the end of the log it
+ * closes the stream and returns 0, so that input goes back to Glk.
+ *
+ * gagt_input_finish() converts what was read from Glk's ISO 8859 Latin-1
+ * to IBM cp 437 and adds it to any script, with a newline if asked.
+ */
+static void
+gagt_input_prologue (void)
+{
+  gagt_status_notify ();
+  gagt_output_flush ();
+  gagt_delay_resume ();
+  curr_x = 0;
+}
+
+static glui32
+gagt_readlog_next_line (char *buffer, glui32 length)
+{
+  glui32 chars;
+
+  if (!gagt_readlog_stream)
+    return 0;
+
+  chars = glk_get_line_stream (gagt_readlog_stream, buffer, length);
+  if (chars > 0)
+    return chars;
+
+  glk_stream_close (gagt_readlog_stream, NULL);
+  gagt_readlog_stream = NULL;
+  return 0;
+}
+
+static void
+gagt_input_finish (char *buffer, int add_newline)
+{
+  gagt_iso_to_cp ((unsigned char *)buffer, (unsigned char *)buffer);
+  if (script_on)
+    {
+      textputs (scriptfile, buffer);
+      if (add_newline)
+        textputs (scriptfile, "\n");
+    }
+}
+
+
+/*
  * agt_input()
  *
  * Read a line from the keyboard, allocating space for it using malloc.
@@ -119,6 +174,11 @@ gagt_expand_abbreviations (char *buffer, int size)
  * Since it's unclear what use we can make of this information in Glk,
  * for the moment the argument is ignored.  It seems that no-one else
  * uses it, either.
+ *
+ * A line from a read log is used as it is: it was written by an input log
+ * after abbreviation expansion and without glk commands, so it is not
+ * expanded or checked for glk commands again, and it is not copied to an
+ * input log open at the same time.  It keeps its '\n', as it always has.
  */
 char *
 agt_input (int in_type)
@@ -126,57 +186,25 @@ agt_input (int in_type)
   event_t event;
   int length;
   char *buffer;
+  glui32 chars;
+
+  gagt_input_prologue ();
 
   /*
-   * Update the current status line display, and flush any pending buffered
-   * output.  Release any suspension of delays.
+   * Allocate a line input buffer, allowing 256 characters and a NUL.  The
+   * engine frees it with rfree(), so it comes from rmalloc().
    */
-  gagt_status_notify ();
-  gagt_output_flush ();
-  gagt_delay_resume ();
-
-  /* Reset current x, as line input implies a newline. */
-  curr_x = 0;
-
-  /* Allocate a line input buffer, allowing 256 characters and a NUL. */
   length = GAGT_INPUTBUFFER_LENGTH + 1;
-  buffer = gagt_malloc (length);
+  buffer = rmalloc (length);
 
-  /*
-   * If we have an input log to read from, use that until it is exhausted.
-   * On end of file, close the stream and resume input from line requests.
-   */
-  if (gagt_readlog_stream)
+  /* If we have an input log to read from, use that until it is exhausted. */
+  chars = gagt_readlog_next_line (buffer, length);
+  if (chars > 0)
     {
-      glui32 chars;
-
-      /* Get the next line from the log stream. */
-      chars = glk_get_line_stream (gagt_readlog_stream, buffer, length);
-      if (chars > 0)
-        {
-          /* Echo the line just read in input style. */
-          char *message = gagt_malloc(chars + 1);
-          memcpy(message, buffer, chars);
-          message[chars] = '\0';
-          gagt_styled_string(style_Input, message);
-          free(message);
-
-          /*
-           * Convert the string from Glk's ISO 8859 Latin-1 to IBM cp 437,
-           * add to any script, and return it.
-           */
-          gagt_iso_to_cp ((unsigned char *)buffer, (unsigned char *)buffer);
-          if (script_on)
-            textputs (scriptfile, buffer);
-          return buffer;
-        }
-
-      /*
-       * We're at the end of the log stream.  Close it, and then continue
-       * on to request a line from Glk.
-       */
-      glk_stream_close (gagt_readlog_stream, NULL);
-      gagt_readlog_stream = NULL;
+      /* Echo the line just read in input style. */
+      gagt_styled_string (style_Input, buffer);
+      gagt_input_finish (buffer, FALSE);
+      return buffer;
     }
 
   /* Set this up as a read buffer for the main window, and wait. */
@@ -222,7 +250,7 @@ agt_input (int in_type)
               int posn;
 
               posn = strspn (buffer, "\t ");
-              if (gagt_strncasecmp (buffer + posn, "help", strlen ("help"))== 0)
+              if (strncasecmp (buffer + posn, "help", strlen ("help"))== 0)
                 {
                   if (strspn (buffer + posn + strlen ("help"), "\t ")
                       == strlen (buffer + posn + strlen ("help")))
@@ -252,14 +280,7 @@ agt_input (int in_type)
       glk_put_char_stream (gagt_inputlog_stream, '\n');
     }
 
-  /*
-   * Convert from Glk's ISO 8859 Latin-1 to IBM cp 437, and add to any script.
-   */
-  gagt_iso_to_cp ((unsigned char *)buffer, (unsigned char *)buffer);
-  if (script_on) {
-    textputs (scriptfile, buffer);
-    textputs (scriptfile, "\n");
-  }
+  gagt_input_finish (buffer, TRUE);
 
   gagt_debug ("agt_input", "in_type=%d -> '%s'", in_type, buffer);
   return buffer;
@@ -284,57 +305,26 @@ agt_getkey (rbool echo_char)
 {
   event_t event;
   char buffer[3];
+  char logbuffer[GAGT_INPUTBUFFER_LENGTH + 1];
   assert (glk_stream_get_current ());
 
-  /*
-   * Update the current status line display, and flush any pending buffered
-   * output.  Release any suspension of delays.
-   */
-  gagt_status_notify ();
-  gagt_output_flush ();
-  gagt_delay_resume ();
-
-  /* Reset current x, as echoed character input implies a newline. */
-  curr_x = 0;
+  gagt_input_prologue ();
 
   /*
    * If we have an input log to read from, use that as above until it is
-   * exhausted.  We take just the first character of a given line.
+   * exhausted.  We take just the first character of a given line, adding
+   * a newline if necessary.
    */
-  if (gagt_readlog_stream)
+  if (gagt_readlog_next_line (logbuffer, sizeof (logbuffer)) > 0)
     {
-      glui32 chars;
-      char logbuffer[GAGT_INPUTBUFFER_LENGTH + 1];
+      buffer[0] = logbuffer[0];
+      buffer[1] = buffer[0] == '\n' ? '\0' : '\n';
+      buffer[2] = '\0';
 
-      /* Get the next line from the log stream. */
-      chars = glk_get_line_stream (gagt_readlog_stream,
-                                   logbuffer, sizeof (logbuffer));
-      if (chars > 0)
-        {
-          /* Take just the first character, adding a newline if necessary. */
-          buffer[0] = logbuffer[0];
-          buffer[1] = buffer[0] == '\n' ? '\0' : '\n';
-          buffer[2] = '\0';
-
-          /* Echo the character just read in input style. */
-          gagt_styled_string(style_Input, buffer);
-
-          /*
-           * Convert from Glk's ISO 8859 Latin-1 to IBM cp 437, add to any
-           * script, and return the character.
-           */
-          gagt_iso_to_cp ((unsigned char *)buffer, (unsigned char *)buffer);
-          if (script_on)
-            textputs (scriptfile, buffer);
-          return buffer[0];
-        }
-
-      /*
-       * We're at the end of the log stream.  Close it, and then continue
-       * on to request a character from Glk.
-       */
-      glk_stream_close (gagt_readlog_stream, NULL);
-      gagt_readlog_stream = NULL;
+      /* Echo the character just read in input style. */
+      gagt_styled_string (style_Input, buffer);
+      gagt_input_finish (buffer, FALSE);
+      return buffer[0];
     }
 
   /*
@@ -368,14 +358,7 @@ agt_getkey (rbool echo_char)
    * the "Yes/No" confirmation of the QUIT command)...
    */
   gagt_styled_string(style_Input, buffer);
-
-  /*
-   * Convert from Glk's ISO 8859 Latin-1 to IBM cp 437, and add to any
-   * script.
-   */
-  gagt_iso_to_cp ((unsigned char *)buffer, (unsigned char *)buffer);
-  if (script_on)
-    textputs (scriptfile, buffer);
+  gagt_input_finish (buffer, FALSE);
 
   gagt_debug ("agt_getkey", "echo_char=%d -> '%c'",
                echo_char, buffer[0] == '\n' ? '$' : buffer[0]);

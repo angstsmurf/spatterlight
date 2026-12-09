@@ -33,79 +33,188 @@ static const glui32 GAGT_PORT_VERSION = 0x00010701;
 /*---------------------------------------------------------------------*/
 
 /*
+ * gagt_choice_t
+ * gagt_setting_t
+ * gagt_command_setting()
+ *
+ * The settings commands (script, inputlog, readlog, abbreviations, fonts,
+ * delays, replacements, statusline, commands) all read the same way.
+ *
+ * A setting names its subject ("Glk transcript"), the verb that goes with
+ * it ("is" or "are"), and its values, each with up to two other words the
+ * user may type for it.  An on/off setting prints its value bare; a mode
+ * prints it quoted, and is reported "set to" it.  Only the first `listed'
+ * values are offered in the usage line.  get() returns the current value;
+ * set() changes it and returns TRUE, or prints why it could not and
+ * returns FALSE.
+ */
+typedef struct {
+  const char *name;
+  const char *alias1, *alias2;
+  int value;
+} gagt_choice_t;
+
+typedef struct {
+  const char *subject;
+  const char *usage_subject;   /* Subject of "... can be", if different */
+  const char *verb;
+  int is_mode;
+  const gagt_choice_t *choices;
+  int listed;
+  int (*get) (void);
+  int (*set) (int value);
+} gagt_setting_t;
+
+static const gagt_choice_t GAGT_ON_OFF[] = {
+  {"on", NULL, NULL, TRUE}, {"off", NULL, NULL, FALSE}, {NULL, NULL, NULL, 0}
+};
+
+static int
+gagt_choice_matches (const gagt_choice_t *choice, const char *argument)
+{
+  return strcasecmp (argument, choice->name) == 0
+         || (choice->alias1 && strcasecmp (argument, choice->alias1) == 0)
+         || (choice->alias2 && strcasecmp (argument, choice->alias2) == 0);
+}
+
+static void
+gagt_setting_report (const gagt_setting_t *setting,
+                     const char *state, const char *name)
+{
+  gagt_normal_string (setting->subject);
+  gagt_normal_char (' ');
+  gagt_normal_string (setting->verb);
+  gagt_normal_string (state);
+  if (setting->is_mode)
+    gagt_normal_char ('\'');
+  gagt_normal_string (name);
+  if (setting->is_mode)
+    gagt_normal_char ('\'');
+  gagt_normal_string (".\n");
+}
+
+static void
+gagt_command_setting (const gagt_setting_t *setting, const char *argument)
+{
+  const gagt_choice_t *choice;
+  int current, index;
+  assert (argument);
+
+  current = setting->get ();
+
+  if (strlen (argument) == 0)
+    {
+      for (choice = setting->choices; choice->name; choice++)
+        {
+          if (choice->value == current)
+            break;
+        }
+      if (!choice->name)
+        {
+          gagt_fatal ("GLK: Invalid setting value encountered");
+          gagt_exit ();
+        }
+      gagt_setting_report (setting,
+                           setting->is_mode ? " set to " : " ", choice->name);
+      return;
+    }
+
+  for (choice = setting->choices; choice->name; choice++)
+    {
+      if (gagt_choice_matches (choice, argument))
+        break;
+    }
+
+  if (!choice->name)
+    {
+      gagt_normal_string (setting->usage_subject
+                          ? setting->usage_subject : setting->subject);
+      gagt_normal_string (" can be ");
+      for (index = 0; index < setting->listed; index++)
+        {
+          if (index > 0)
+            gagt_normal_string (index == setting->listed - 1 ? ", or " : ", ");
+          gagt_standout_string (setting->choices[index].name);
+        }
+      gagt_normal_string (".\n");
+    }
+  else if (current == choice->value)
+    gagt_setting_report (setting, " already ", choice->name);
+  else if (setting->set (choice->value))
+    gagt_setting_report (setting, " now ", choice->name);
+}
+
+
+/*
  * gagt_command_script()
  *
  * Turn game output scripting (logging) on and off.
+ *
+ * The engine has its own transcript and input logs, and both pairs work
+ * at once:
+ *
+ *   SCRIPT/UNSCRIPT  (interface.c script()) writes the game's text and the
+ *                    player's input to scriptfile, in the game's IBM cp 437,
+ *                    through textputs().  "glk script" instead echoes the
+ *                    main window to a Glk stream, so it sees exactly what
+ *                    the window got, in Unicode, status line excluded.
+ *   LOG/REPLAY       (logon(), replay()) work in agt_readline() and
+ *                    agt_getchar(), above this port, so they record or
+ *                    replay every line, including those from a "glk
+ *                    readlog".  "glk inputlog" and "glk readlog" work in
+ *                    agt_input() and agt_getkey(): they record lines after
+ *                    abbreviation expansion, and never glk commands.
+ *
+ * On Spatterlight, saving the scrollback and running a command script
+ * (CommandScriptHandler) cover most of this from the application; the
+ * glk commands remain for Gargoyle and other Glk libraries.
  */
-static void
-gagt_command_script (const char *argument)
+static int
+gagt_script_get (void)
 {
-  assert (argument);
+  return gagt_transcript_stream != NULL;
+}
 
-  if (gagt_strcasecmp (argument, "on") == 0)
+static int
+gagt_script_set (int value)
+{
+  frefid_t fileref;
+
+  if (!value)
     {
-      frefid_t fileref;
+      glk_stream_close (gagt_transcript_stream, NULL);
+      gagt_transcript_stream = NULL;
+      glk_window_set_echo_stream (gagt_main_window, NULL);
+      return TRUE;
+    }
 
-      if (gagt_transcript_stream)
-        {
-          gagt_normal_string ("Glk transcript is already on.\n");
-          return;
-        }
-
-      fileref = glk_fileref_create_by_prompt (fileusage_Transcript
-                                              | fileusage_TextMode,
-                                              filemode_WriteAppend, 0);
-      if (!fileref)
-        {
-          gagt_standout_string ("Glk transcript failed.\n");
-          return;
-        }
-
+  fileref = glk_fileref_create_by_prompt (fileusage_Transcript
+                                          | fileusage_TextMode,
+                                          filemode_WriteAppend, 0);
+  if (fileref)
+    {
       gagt_transcript_stream = glk_stream_open_file_uni (fileref,
                                                      filemode_WriteAppend, 0);
       glk_fileref_destroy (fileref);
-      if (!gagt_transcript_stream)
-        {
-          gagt_standout_string ("Glk transcript failed.\n");
-          return;
-        }
-
-      glk_window_set_echo_stream (gagt_main_window, gagt_transcript_stream);
-
-      gagt_normal_string ("Glk transcript is now on.\n");
     }
-
-  else if (gagt_strcasecmp (argument, "off") == 0)
+  if (!gagt_transcript_stream)
     {
-      if (!gagt_transcript_stream)
-        {
-          gagt_normal_string ("Glk transcript is already off.\n");
-          return;
-        }
-
-      glk_stream_close (gagt_transcript_stream, NULL);
-      gagt_transcript_stream = NULL;
-
-      glk_window_set_echo_stream (gagt_main_window, NULL);
-
-      gagt_normal_string ("Glk transcript is now off.\n");
+      gagt_standout_string ("Glk transcript failed.\n");
+      return FALSE;
     }
 
-  else if (strlen (argument) == 0)
-    {
-      gagt_normal_string ("Glk transcript is ");
-      gagt_normal_string (gagt_transcript_stream ? "on" : "off");
-      gagt_normal_string (".\n");
-    }
+  glk_window_set_echo_stream (gagt_main_window, gagt_transcript_stream);
+  return TRUE;
+}
 
-  else
-    {
-      gagt_normal_string ("Glk transcript can be ");
-      gagt_standout_string ("on");
-      gagt_normal_string (", or ");
-      gagt_standout_string ("off");
-      gagt_normal_string (".\n");
-    }
+static void
+gagt_command_script (const char *argument)
+{
+  static const gagt_setting_t setting = {
+    "Glk transcript", NULL, "is", FALSE, GAGT_ON_OFF, 2,
+    gagt_script_get, gagt_script_set
+  };
+  gagt_command_setting (&setting, argument);
 }
 
 
@@ -114,71 +223,49 @@ gagt_command_script (const char *argument)
  *
  * Turn game input logging on and off.
  */
-static void
-gagt_command_inputlog (const char *argument)
+static int
+gagt_inputlog_get (void)
 {
-  assert (argument);
+  return gagt_inputlog_stream != NULL;
+}
 
-  if (gagt_strcasecmp (argument, "on") == 0)
+static int
+gagt_inputlog_set (int value)
+{
+  frefid_t fileref;
+
+  if (!value)
     {
-      frefid_t fileref;
+      glk_stream_close (gagt_inputlog_stream, NULL);
+      gagt_inputlog_stream = NULL;
+      return TRUE;
+    }
 
-      if (gagt_inputlog_stream)
-        {
-          gagt_normal_string ("Glk input logging is already on.\n");
-          return;
-        }
-
-      fileref = glk_fileref_create_by_prompt (fileusage_InputRecord
-                                              | fileusage_BinaryMode,
-                                              filemode_WriteAppend, 0);
-      if (!fileref)
-        {
-          gagt_standout_string ("Glk input logging failed.\n");
-          return;
-        }
-
+  fileref = glk_fileref_create_by_prompt (fileusage_InputRecord
+                                          | fileusage_BinaryMode,
+                                          filemode_WriteAppend, 0);
+  if (fileref)
+    {
       gagt_inputlog_stream = glk_stream_open_file (fileref,
                                                    filemode_WriteAppend, 0);
       glk_fileref_destroy (fileref);
-      if (!gagt_inputlog_stream)
-        {
-          gagt_standout_string ("Glk input logging failed.\n");
-          return;
-        }
-
-      gagt_normal_string ("Glk input logging is now on.\n");
     }
-
-  else if (gagt_strcasecmp (argument, "off") == 0)
+  if (!gagt_inputlog_stream)
     {
-      if (!gagt_inputlog_stream)
-        {
-          gagt_normal_string ("Glk input logging is already off.\n");
-          return;
-        }
-
-      glk_stream_close (gagt_inputlog_stream, NULL);
-      gagt_inputlog_stream = NULL;
-
-      gagt_normal_string ("Glk input log is now off.\n");
+      gagt_standout_string ("Glk input logging failed.\n");
+      return FALSE;
     }
+  return TRUE;
+}
 
-  else if (strlen (argument) == 0)
-    {
-      gagt_normal_string ("Glk input logging is ");
-      gagt_normal_string (gagt_inputlog_stream ? "on" : "off");
-      gagt_normal_string (".\n");
-    }
-
-  else
-    {
-      gagt_normal_string ("Glk input logging can be ");
-      gagt_standout_string ("on");
-      gagt_normal_string (", or ");
-      gagt_standout_string ("off");
-      gagt_normal_string (".\n");
-    }
+static void
+gagt_command_inputlog (const char *argument)
+{
+  static const gagt_setting_t setting = {
+    "Glk input logging", NULL, "is", FALSE, GAGT_ON_OFF, 2,
+    gagt_inputlog_get, gagt_inputlog_set
+  };
+  gagt_command_setting (&setting, argument);
 }
 
 
@@ -187,77 +274,49 @@ gagt_command_inputlog (const char *argument)
  *
  * Set the game input log, to read input from a file.
  */
+static int
+gagt_readlog_get (void)
+{
+  return gagt_readlog_stream != NULL;
+}
+
+static int
+gagt_readlog_set (int value)
+{
+  frefid_t fileref;
+
+  if (!value)
+    {
+      glk_stream_close (gagt_readlog_stream, NULL);
+      gagt_readlog_stream = NULL;
+      return TRUE;
+    }
+
+  fileref = glk_fileref_create_by_prompt (fileusage_InputRecord
+                                          | fileusage_BinaryMode,
+                                          filemode_Read, 0);
+  if (fileref)
+    {
+      if (glk_fileref_does_file_exist (fileref))
+        gagt_readlog_stream = glk_stream_open_file (fileref, filemode_Read, 0);
+      glk_fileref_destroy (fileref);
+    }
+  if (!gagt_readlog_stream)
+    {
+      gagt_standout_string ("Glk read log failed.\n");
+      return FALSE;
+    }
+  return TRUE;
+}
+
 static void
 gagt_command_readlog (const char *argument)
 {
-  assert (argument);
-
-  if (gagt_strcasecmp (argument, "on") == 0)
-    {
-      frefid_t fileref;
-
-      if (gagt_readlog_stream)
-        {
-          gagt_normal_string ("Glk read log is already on.\n");
-          return;
-        }
-
-      fileref = glk_fileref_create_by_prompt (fileusage_InputRecord
-                                              | fileusage_BinaryMode,
-                                              filemode_Read, 0);
-      if (!fileref)
-        {
-          gagt_standout_string ("Glk read log failed.\n");
-          return;
-        }
-
-      if (!glk_fileref_does_file_exist (fileref))
-        {
-          glk_fileref_destroy (fileref);
-          gagt_standout_string ("Glk read log failed.\n");
-          return;
-        }
-
-      gagt_readlog_stream = glk_stream_open_file (fileref, filemode_Read, 0);
-      glk_fileref_destroy (fileref);
-      if (!gagt_readlog_stream)
-        {
-          gagt_standout_string ("Glk read log failed.\n");
-          return;
-        }
-
-      gagt_normal_string ("Glk read log is now on.\n");
-    }
-
-  else if (gagt_strcasecmp (argument, "off") == 0)
-    {
-      if (!gagt_readlog_stream)
-        {
-          gagt_normal_string ("Glk read log is already off.\n");
-          return;
-        }
-
-      glk_stream_close (gagt_readlog_stream, NULL);
-      gagt_readlog_stream = NULL;
-
-      gagt_normal_string ("Glk read log is now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gagt_normal_string ("Glk read log is ");
-      gagt_normal_string (gagt_readlog_stream ? "on" : "off");
-      gagt_normal_string (".\n");
-    }
-
-  else
-    {
-      gagt_normal_string ("Glk read log can be ");
-      gagt_standout_string ("on");
-      gagt_normal_string (", or ");
-      gagt_standout_string ("off");
-      gagt_normal_string (".\n");
-    }
+  static const gagt_setting_t setting = {
+    "Glk read log", NULL, "is", FALSE, GAGT_ON_OFF, 2,
+    gagt_readlog_get, gagt_readlog_set
+  };
+  gagt_command_setting (&setting, argument);
 }
 
 
@@ -266,50 +325,27 @@ gagt_command_readlog (const char *argument)
  *
  * Turn abbreviation expansions on and off.
  */
+static int
+gagt_abbreviations_get (void)
+{
+  return gagt_abbreviations_enabled;
+}
+
+static int
+gagt_abbreviations_set (int value)
+{
+  gagt_abbreviations_enabled = value;
+  return TRUE;
+}
+
 static void
 gagt_command_abbreviations (const char *argument)
 {
-  assert (argument);
-
-  if (gagt_strcasecmp (argument, "on") == 0)
-    {
-      if (gagt_abbreviations_enabled)
-        {
-          gagt_normal_string ("Glk abbreviation expansions are already on.\n");
-          return;
-        }
-
-      gagt_abbreviations_enabled = TRUE;
-      gagt_normal_string ("Glk abbreviation expansions are now on.\n");
-    }
-
-  else if (gagt_strcasecmp (argument, "off") == 0)
-    {
-      if (!gagt_abbreviations_enabled)
-        {
-          gagt_normal_string ("Glk abbreviation expansions are already off.\n");
-          return;
-        }
-
-      gagt_abbreviations_enabled = FALSE;
-      gagt_normal_string ("Glk abbreviation expansions are now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gagt_normal_string ("Glk abbreviation expansions are ");
-      gagt_normal_string (gagt_abbreviations_enabled ? "on" : "off");
-      gagt_normal_string (".\n");
-    }
-
-  else
-    {
-      gagt_normal_string ("Glk abbreviation expansions can be ");
-      gagt_standout_string ("on");
-      gagt_normal_string (", or ");
-      gagt_standout_string ("off");
-      gagt_normal_string (".\n");
-    }
+  static const gagt_setting_t setting = {
+    "Glk abbreviation expansions", NULL, "are", FALSE, GAGT_ON_OFF, 2,
+    gagt_abbreviations_get, gagt_abbreviations_set
+  };
+  gagt_command_setting (&setting, argument);
 }
 
 
@@ -322,100 +358,35 @@ gagt_command_abbreviations (const char *argument)
  * Despite our best efforts, font control may still be wrong in some games.
  * This command gives us a chance to correct that.
  */
+static int
+gagt_fonts_get (void)
+{
+  return gagt_font_mode;
+}
+
+static int
+gagt_fonts_set (int value)
+{
+  gagt_font_mode = (gagt_font_mode_t) value;
+  return TRUE;
+}
+
 static void
 gagt_command_fonts (const char *argument)
 {
-  assert (argument);
-
-  if (gagt_strcasecmp (argument, "fixed") == 0)
-    {
-      if (gagt_font_mode == FONT_FIXED_WIDTH)
-        {
-          gagt_normal_string ("Glk font control is already 'fixed'.\n");
-          return;
-        }
-
-      gagt_font_mode = FONT_FIXED_WIDTH;
-      gagt_normal_string ("Glk font control is now 'fixed'.\n");
-    }
-
-  else if (gagt_strcasecmp (argument, "variable") == 0
-           || gagt_strcasecmp (argument, "proportional") == 0)
-    {
-      if (gagt_font_mode == FONT_PROPORTIONAL)
-        {
-          gagt_normal_string ("Glk font control is already 'proportional'.\n");
-        return;
-      }
-
-      gagt_font_mode = FONT_PROPORTIONAL;
-      gagt_normal_string ("Glk font control is now 'proportional'.\n");
-    }
-
-  else if (gagt_strcasecmp (argument, "auto") == 0
-           || gagt_strcasecmp (argument, "automatic") == 0)
-    {
-      if (gagt_font_mode == FONT_AUTOMATIC)
-        {
-          gagt_normal_string ("Glk font control is already 'automatic'.\n");
-          return;
-        }
-
-      gagt_font_mode = FONT_AUTOMATIC;
-      gagt_normal_string ("Glk font control is now 'automatic'.\n");
-    }
-
-  else if (gagt_strcasecmp (argument, "debug") == 0)
-    {
-      if (gagt_font_mode == FONT_DEBUG)
-        {
-          gagt_normal_string ("Glk font control is already 'debug'.\n");
-          return;
-        }
-
-      gagt_font_mode = FONT_DEBUG;
-      gagt_normal_string ("Glk font control is now 'debug'.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gagt_normal_string ("Glk font control is set to '");
-      switch (gagt_font_mode)
-        {
-        case FONT_AUTOMATIC:
-          gagt_normal_string ("automatic");
-          break;
-
-        case FONT_FIXED_WIDTH:
-          gagt_normal_string ("fixed");
-          break;
-
-        case FONT_PROPORTIONAL:
-          gagt_normal_string ("proportional");
-          break;
-
-        case FONT_DEBUG:
-          gagt_normal_string ("debug");
-          break;
-
-        default:
-          gagt_fatal ("GLK: Invalid font mode encountered");
-          gagt_exit ();
-        }
-      gagt_normal_string ("'.\n");
-    }
-
-  else
-    {
-      /* Avoid mentioning the debug setting. */
-      gagt_normal_string ("Glk font control can be ");
-      gagt_standout_string ("fixed");
-      gagt_normal_string (", ");
-      gagt_standout_string ("proportional");
-      gagt_normal_string (", or ");
-      gagt_standout_string ("automatic");
-      gagt_normal_string (".\n");
-    }
+  /* The usage line avoids mentioning the debug setting. */
+  static const gagt_choice_t choices[] = {
+    {"fixed", NULL, NULL, FONT_FIXED_WIDTH},
+    {"proportional", "variable", NULL, FONT_PROPORTIONAL},
+    {"automatic", "auto", NULL, FONT_AUTOMATIC},
+    {"debug", NULL, NULL, FONT_DEBUG},
+    {NULL, NULL, NULL, 0}
+  };
+  static const gagt_setting_t setting = {
+    "Glk font control", NULL, "is", TRUE, choices, 3,
+    gagt_fonts_get, gagt_fonts_set
+  };
+  gagt_command_setting (&setting, argument);
 }
 
 
@@ -425,90 +396,142 @@ gagt_command_fonts (const char *argument)
  * Set a value for gagt_delay_mode depending on the argument from
  * the user's command escape.
  */
+static int
+gagt_delays_get (void)
+{
+  return gagt_delay_mode;
+}
+
+static int
+gagt_delays_set (int value)
+{
+  gagt_delay_mode = (gagt_delay_mode_t) value;
+  return TRUE;
+}
+
 static void
 gagt_command_delays (const char *argument)
 {
-  assert (argument);
+  static const gagt_choice_t choices[] = {
+    {"full", "on", NULL, DELAY_FULL},
+    {"short", "half", NULL, DELAY_SHORT},
+    {"none", "off", NULL, DELAY_OFF},
+    {NULL, NULL, NULL, 0}
+  };
+  static const gagt_setting_t setting = {
+    "Glk delay mode", NULL, "is", TRUE, choices, 3,
+    gagt_delays_get, gagt_delays_set
+  };
 
   if (!glk_gestalt (gestalt_Timer, 0))
     {
       gagt_normal_string ("Glk delays are not available.\n");
       return;
     }
+  gagt_command_setting (&setting, argument);
+}
 
-  if (gagt_strcasecmp (argument, "full") == 0
-      || gagt_strcasecmp (argument, "on") == 0)
+
+/*
+ * gagt_command_replacements()
+ *
+ * Turn Glk special paragraph replacement on and off.
+ */
+static int
+gagt_replacements_get (void)
+{
+  return gagt_replacement_enabled;
+}
+
+static int
+gagt_replacements_set (int value)
+{
+  gagt_replacement_enabled = value;
+  return TRUE;
+}
+
+static void
+gagt_command_replacements (const char *argument)
+{
+  static const gagt_setting_t setting = {
+    "Glk replacements", NULL, "are", FALSE, GAGT_ON_OFF, 2,
+    gagt_replacements_get, gagt_replacements_set
+  };
+  gagt_command_setting (&setting, argument);
+}
+
+
+/*
+ * gagt_command_statusline()
+ *
+ * Turn the extended status line on and off.
+ */
+static int
+gagt_statusline_get (void)
+{
+  return gagt_extended_status_enabled;
+}
+
+static int
+gagt_statusline_set (int value)
+{
+  /* Expand the status window to a second line, or shrink it to one. */
+  glk_window_set_arrangement (glk_window_get_parent (gagt_status_window),
+                              winmethod_Above | winmethod_Fixed,
+                              value ? 2 : 1, NULL);
+  gagt_extended_status_enabled = value;
+  return TRUE;
+}
+
+static void
+gagt_command_statusline (const char *argument)
+{
+  static const gagt_choice_t choices[] = {
+    {"extended", "full", NULL, TRUE},
+    {"short", "normal", NULL, FALSE},
+    {NULL, NULL, NULL, 0}
+  };
+  static const gagt_setting_t setting = {
+    "Glk status line mode", "Glk status line", "is", TRUE, choices, 2,
+    gagt_statusline_get, gagt_statusline_set
+  };
+
+  if (!gagt_status_window)
     {
-      if (gagt_delay_mode == DELAY_FULL)
-        {
-          gagt_normal_string ("Glk delay mode is already 'full'.\n");
-          return;
-        }
-
-      gagt_delay_mode = DELAY_FULL;
-      gagt_normal_string ("Glk delay mode is now 'full'.\n");
+      gagt_normal_string ("Glk status window is not available.\n");
+      return;
     }
+  gagt_command_setting (&setting, argument);
+}
 
-  else if (gagt_strcasecmp (argument, "short") == 0
-           || gagt_strcasecmp (argument, "half") == 0)
-    {
-      if (gagt_delay_mode == DELAY_SHORT)
-        {
-          gagt_normal_string ("Glk delay mode is already 'short'.\n");
-          return;
-        }
 
-      gagt_delay_mode = DELAY_SHORT;
-      gagt_normal_string ("Glk delay mode is now 'short'.\n");
-    }
+/*
+ * gagt_command_commands()
+ *
+ * Turn command escapes off.  Once off, there's no way to turn them back on.
+ * Commands must be on already to enter this function.
+ */
+static int
+gagt_commands_get (void)
+{
+  return gagt_commands_enabled;
+}
 
-  else if (gagt_strcasecmp (argument, "none") == 0
-           || gagt_strcasecmp (argument, "off") == 0)
-    {
-      if (gagt_delay_mode == DELAY_OFF)
-        {
-          gagt_normal_string ("Glk delay mode is already 'none'.\n");
-          return;
-        }
+static int
+gagt_commands_set (int value)
+{
+  gagt_commands_enabled = value;
+  return TRUE;
+}
 
-      gagt_delay_mode = DELAY_OFF;
-      gagt_normal_string ("Glk delay mode is now 'none'.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gagt_normal_string ("Glk delay mode is set to '");
-      switch (gagt_delay_mode)
-        {
-        case DELAY_FULL:
-          gagt_normal_string ("full");
-          break;
-
-        case DELAY_SHORT:
-          gagt_normal_string ("short");
-          break;
-
-        case DELAY_OFF:
-          gagt_normal_string ("none");
-          break;
-
-        default:
-          gagt_fatal ("GLK: Invalid delay mode encountered");
-          gagt_exit ();
-        }
-      gagt_normal_string ("'.\n");
-    }
-
-  else
-    {
-      gagt_normal_string ("Glk delay mode can be ");
-      gagt_standout_string ("full");
-      gagt_normal_string (", ");
-      gagt_standout_string ("short");
-      gagt_normal_string (", or ");
-      gagt_standout_string ("none");
-      gagt_normal_string (".\n");
-    }
+static void
+gagt_command_commands (const char *argument)
+{
+  static const gagt_setting_t setting = {
+    "Glk commands", NULL, "are", FALSE, GAGT_ON_OFF, 2,
+    gagt_commands_get, gagt_commands_set
+  };
+  gagt_command_setting (&setting, argument);
 }
 
 
@@ -547,126 +570,6 @@ gagt_command_width (const char *argument)
 
 
 /*
- * gagt_command_replacements()
- *
- * Turn Glk special paragraph replacement on and off.
- */
-static void
-gagt_command_replacements (const char *argument)
-{
-  assert (argument);
-
-  if (gagt_strcasecmp (argument, "on") == 0)
-    {
-      if (gagt_replacement_enabled)
-        {
-          gagt_normal_string ("Glk replacements are already on.\n");
-          return;
-        }
-
-      gagt_replacement_enabled = TRUE;
-      gagt_normal_string ("Glk replacements are now on.\n");
-    }
-
-  else if (gagt_strcasecmp (argument, "off") == 0)
-    {
-      if (!gagt_replacement_enabled)
-        {
-          gagt_normal_string ("Glk replacements are already off.\n");
-          return;
-        }
-
-      gagt_replacement_enabled = FALSE;
-      gagt_normal_string ("Glk replacements are now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gagt_normal_string ("Glk replacements are ");
-      gagt_normal_string (gagt_replacement_enabled ? "on" : "off");
-      gagt_normal_string (".\n");
-    }
-
-  else
-    {
-      gagt_normal_string ("Glk replacements can be ");
-      gagt_standout_string ("on");
-      gagt_normal_string (", or ");
-      gagt_standout_string ("off");
-      gagt_normal_string (".\n");
-    }
-}
-
-
-/*
- * gagt_command_statusline()
- *
- * Turn the extended status line on and off.
- */
-static void
-gagt_command_statusline (const char *argument)
-{
-  assert (argument);
-
-  if (!gagt_status_window)
-    {
-      gagt_normal_string ("Glk status window is not available.\n");
-      return;
-    }
-
-  if (gagt_strcasecmp (argument, "extended") == 0
-      || gagt_strcasecmp (argument, "full") == 0)
-    {
-      if (gagt_extended_status_enabled)
-        {
-          gagt_normal_string ("Glk status line mode is already 'extended'.\n");
-          return;
-        }
-
-      /* Expand the status window down to a second line. */
-      glk_window_set_arrangement (glk_window_get_parent (gagt_status_window),
-                                  winmethod_Above | winmethod_Fixed, 2, NULL);
-      gagt_extended_status_enabled = TRUE;
-
-      gagt_normal_string ("Glk status line mode is now 'extended'.\n");
-    }
-
-  else if (gagt_strcasecmp (argument, "short") == 0
-           || gagt_strcasecmp (argument, "normal") == 0)
-    {
-      if (!gagt_extended_status_enabled)
-        {
-          gagt_normal_string ("Glk status line mode is already 'short'.\n");
-          return;
-        }
-
-      /* Shrink the status window down to one line. */
-      glk_window_set_arrangement (glk_window_get_parent (gagt_status_window),
-                                  winmethod_Above | winmethod_Fixed, 1, NULL);
-      gagt_extended_status_enabled = FALSE;
-
-      gagt_normal_string ("Glk status line mode is now 'short'.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gagt_normal_string ("Glk status line mode is set to '");
-      gagt_normal_string (gagt_extended_status_enabled ? "extended" : "short");
-      gagt_normal_string ("'.\n");
-    }
-
-  else
-    {
-      gagt_normal_string ("Glk status line can be ");
-      gagt_standout_string ("extended");
-      gagt_normal_string (", or ");
-      gagt_standout_string ("short");
-      gagt_normal_string (".\n");
-    }
-}
-
-
-/*
  * gagt_command_print_version_number()
  * gagt_command_version()
  *
@@ -696,46 +599,6 @@ gagt_command_version (const char *argument)
   gagt_normal_string ("The Glk library version is ");
   gagt_command_print_version_number (version);
   gagt_normal_string (".\n");
-}
-
-
-/*
- * gagt_command_commands()
- *
- * Turn command escapes off.  Once off, there's no way to turn them back on.
- * Commands must be on already to enter this function.
- */
-static void
-gagt_command_commands (const char *argument)
-{
-  assert (argument);
-
-  if (gagt_strcasecmp (argument, "on") == 0)
-    {
-      gagt_normal_string ("Glk commands are already on.\n");
-    }
-
-  else if (gagt_strcasecmp (argument, "off") == 0)
-    {
-      gagt_commands_enabled = FALSE;
-      gagt_normal_string ("Glk commands are now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gagt_normal_string ("Glk commands are ");
-      gagt_normal_string (gagt_commands_enabled ? "on" : "off");
-      gagt_normal_string (".\n");
-    }
-
-  else
-    {
-      gagt_normal_string ("Glk commands can be ");
-      gagt_standout_string ("on");
-      gagt_normal_string (", or ");
-      gagt_standout_string ("off");
-      gagt_normal_string (".\n");
-    }
 }
 
 
@@ -951,7 +814,7 @@ gagt_command_help (const char *command)
   matched = NULL;
   for (entry = GAGT_COMMAND_TABLE; entry->command; entry++)
     {
-      if (gagt_strncasecmp (command, entry->command, strlen (command)) == 0)
+      if (strncasecmp (command, entry->command, strlen (command)) == 0)
         {
           if (matched)
             {
@@ -1003,7 +866,7 @@ gagt_command_escape (const char *string)
    * introducer.
    */
   posn = strspn (string, "\t ");
-  if (gagt_strncasecmp (string + posn, "glk", strlen ("glk")) != 0)
+  if (strncasecmp (string + posn, "glk", strlen ("glk")) != 0)
     return FALSE;
 
   /* Take a copy of the string, without any leading space or introducer. */
@@ -1048,7 +911,7 @@ gagt_command_escape (const char *string)
       matched = NULL;
       for (entry = GAGT_COMMAND_TABLE; entry->command; entry++)
         {
-          if (gagt_strncasecmp (command, entry->command, strlen (command)) == 0)
+          if (strncasecmp (command, entry->command, strlen (command)) == 0)
             {
               matches++;
               matched = entry;
