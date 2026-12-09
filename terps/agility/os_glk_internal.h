@@ -58,17 +58,29 @@
 
 #include "glk.h"
 
+#ifdef SPATTERLIGHT
 /* Spatterlight's glk.h declares these; CheapGlk's, for the tests, does not. */
 extern char *glkunix_fileref_get_filename (frefid_t fref);
 extern void garglk_set_program_name (const char *name);
 extern void garglk_set_program_info (const char *info);
 extern void garglk_set_story_name (const char *name);
 
-extern glui32 gli_determinism;
-extern int gli_sa_delays;
+extern glui32 gli_determinism;  /* testing mode: dice and clock repeat */
+extern int gli_sa_delays;       /* the "delays" option: pauses are on */
 
 /* Synthesised square-wave tone (glkimp/connect.c); used by agt_tone(). */
 extern void win_beep_freq(int frequency, int millisecs);
+#else
+/*
+ * Gargoyle: glkstart.h declares glkunix_fileref_get_filename() and glk.h
+ * the garglk_* calls.  There is no testing mode, no delays option (pauses
+ * are always on) and no tone.
+ */
+# include "glkstart.h"
+# define gli_determinism 0
+# define gli_sa_delays 1
+# define win_beep_freq(frequency, millisecs) ((void) (frequency), (void) (millisecs))
+#endif
 
 /*
  * True and false definitions -- usually defined in glkstart.h, but we need

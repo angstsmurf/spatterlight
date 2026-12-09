@@ -1816,7 +1816,7 @@ You pick up the heavy parka.
 
 > wear parka
 [ Witt's Private Office                               Score: 435  Moves: 299 ]
-You're already loaded down with too much weight as it is.The parka is too big and bulky to wear.
+You're already loaded down with too much weight as it is.
 
 > open left pocket
 [ Witt's Private Office                               Score: 450  Moves: 300 ]

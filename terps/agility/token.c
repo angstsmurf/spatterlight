@@ -28,7 +28,11 @@
    the Scott, TaylorMade, Plus and Comprehend ports. */
 #include "glk.h"
 #include "randomness.h"
+#ifdef SPATTERLIGHT
 extern glui32 gli_determinism;
+#else
+#define gli_determinism 0  /* Gargoyle has no testing mode */
+#endif
 
 
 /* The turn number the TurnsEquals/GT/LT conditions test.  AGT 1.7's main

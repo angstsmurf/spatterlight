@@ -21,7 +21,7 @@ CHEAP    = ../../cheapglk
 COMMON   = ../../common_utils
 B        = build
 
-DEFS     = -DGLK -D__unix -DGARGLK
+DEFS     = -DGLK -D__unix -DGARGLK -DSPATTERLIGHT
 INCS     = -I$(AGT) -I$(CHEAP) -I$(COMMON)
 CFLAGS  ?= -O2
 WARN     = -w
