@@ -1,5 +1,8 @@
 # The Lost Stone Mansion 1.1 -- derived from the game database (CMD 45-52, 17-22 win chain).
 # Leopards respawn at random: shoot with 'fire crossbow to leopard' (the 'at' form hits the built-in kill, no points).
+# Gold ducats (wt 50): open and wear the rucksack, then put them in it -- worn things and their contents
+# are not weighed (classic AGT).  The four Art-room turns replace four idle ones of the old route
+# (read message, look in safe, examine tray, drop water), so the turn count and random draws are unchanged.
 
 
 get flashlight
@@ -42,17 +45,17 @@ get needle
 n
 n
 look
-read message
+open rucksack
 unlock safe with black key
 open safe
-look in safe
+wear rucksack
 unlock chest with needle
 open chest
 search chest
 put marble in cylinder
-examine tray
+get ducats
 get all
-drop water
+put ducats in rucksack
 get long key
 n
 get crossbow

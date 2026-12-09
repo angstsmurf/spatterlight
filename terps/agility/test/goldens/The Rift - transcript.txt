@@ -191,8 +191,12 @@ Inside, you see the following:
 [ North Section of Opening                              Score: 12  Moves: 26 ]
 You get the bottle
 
+> turn flashlight
+[ North Section of Opening                              Score: 13  Moves: 27 ]
+You turn off the flashlight.
+
 > s
-[ South Section of Large Opening                        Score: 12  Moves: 27 ]
+[ South Section of Large Opening                        Score: 13  Moves: 28 ]
 This is the southern section of this large opening.  There is an exit to
 the south.  As you look around, there is a skeleton of a man lying
 partially in the snow and against the wall.  It is very decomposed and
@@ -201,9 +205,67 @@ sign that there were some cololist left here for a while.
    There is a brown wallet here.
    There is a skeleton of a very dead man lying in the snow here.
 
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 29 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 30 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 31 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 32 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 33 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 34 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 35 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 36 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 37 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 38 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 39 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 40 ]
+Time passes...
+
+> wait
+[ South Section of Large Opening                        Score: 13  Moves: 41 ]
+Time passes...
+
+> throw bottle at creature
+[ South Section of Large Opening                        Score: 22  Moves: 42 ]
+Without any warning, a creature appears in front of you, it looks like a big green cloud and is hovering 10 feet in front of you.  It moves around you a bit, as if it was checking you out.  It looks similar to the rift creature you saw in space.
+
+You hurl the waste bottle at the Rift Creature.  It tries to move out of the way but you seem to have hit it right in the middle.  The bottle breaks as it hits the wall behind it and all of the waste is sprayed all over the creature. You can hear its version of a scream as it dissolves into nothing before you very eyes withing about 5 seconds. It's is dead, and you are safe.
+
 > s
-[ Hallway                                               Score: 12  Moves: 28 ]
-This appears to be a hallway of some sort.  There's nothing much to see here, just it's bare walls.  There's a door to the east, and to the south is a small hole in the wall.  To the north is a larger hole, but pretty much the same.
+[ Hallway                                               Score: 22  Moves: 43 ]
+It is dark. You can't see anything.
 
 > quit
 
@@ -215,5 +277,5 @@ This appears to be a hallway of some sort.  There's nothing much to see here, ju
 ==============================================================================
 THIS GAME NEEDS TO BE REGISTERED
 
-Your score is 12 (out of 39 possible).
+Your score is 22 (out of 39 possible).
 You have visited 18 locations (out of 37 in the game)

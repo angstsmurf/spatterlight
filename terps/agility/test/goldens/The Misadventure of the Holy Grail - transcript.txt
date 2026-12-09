@@ -232,8 +232,18 @@ You come to another intersection; this one a 't' that leads to the east and also
    The addled Sir Bedivere is here.
    King Arthur is here.
 
+> z
+[z -> wait]
+[ At the evergreens                                     Score: 25  Moves: 17 ]
+Time passes...
+
+> z
+[z -> wait]
+[ At the evergreens                                     Score: 24  Moves: 18 ]
+Time passes...
+
 > n
-[ 4-way stop                                            Score: 25  Moves: 17 ]
+[ 4-way stop                                            Score: 23  Moves: 19 ]
 You see a grotesque old troll sitting on a caribou.  He cackles wildly and says in a croaking voice, 'You seek the Holy Grail?  Find the wizard beyond the frozen waste.  He knows of a cave where there is much danger!  Beyond the cave lies your goal!  Seek ... the Creek of Doom!  But be prepared for death many times in your travels, and do not let this discourage you.  They who do not go through the veil of death to the other side shall not attain the goal.' Cackling, the old troll kicks the caribou in the ribs several times, shouts 'Hiyo Silver, awaaayyyyy!' and disappears down the trail.
 
 You are at a four-way intersection of sorts.  The east-west road is spacious and open, as is the route south.  But the road north is not much more than a path and leads into the dark forest of Velveeta.
@@ -242,14 +252,14 @@ You are at a four-way intersection of sorts.  The east-west road is spacious and
    King Arthur is here.
 
 > e
-[ On a pleasant stretch of road                         Score: 24  Moves: 18 ]
+[ On a pleasant stretch of road                         Score: 22  Moves: 20 ]
 This stretch of road is quite pleasant.  Birds sing in the trees and the sun doth shine.  To the east, a castle can be seen and to the west the road leads over a slight incline.
 
    The addled Sir Bedivere is here.
    King Arthur is here.
 
 > e
-[ At the Scottish Castle                                Score: 23  Moves: 19 ]
+[ At the Scottish Castle                                Score: 26  Moves: 21 ]
 A huge castle looms just off the road to the east.  It is solidly built and looks impossible to storm.  The road leads to the west and south and a less-used path leads north into dense foliage--the dark forest of Velveeta.
 
    The addled Sir Bedivere is here.
@@ -257,22 +267,10 @@ A huge castle looms just off the road to the east.  It is solidly built and look
 
 > z
 [z -> wait]
-[ At the Scottish Castle                                Score: 22  Moves: 20 ]
+[ At the Scottish Castle                                Score: 23  Moves: 22 ]
 Before you can leave, a head pokes over a wall and says in a thick Scottish accent, 'Sooo... another greedy adventurer-type chasing after the Grail!  Scoop potatoes, you hollow-headed animal product shoveller!  Your mother was a gerbil, and your father drank the Diet Pepsi!  Go away from here, you stupid computer adventurrrrrrer with the brains of a frog, eh?  Hang around here any longer and just see what happens!'  The head then vanishes back behind the wall of the castle.
 
 You think for a few moments, but can't come up with anything better than screaming 'Oh, yeah?'.
-
-> z
-[z -> wait]
-[ At the Scottish Castle                                Score: 26  Moves: 21 ]
-Time passes...
-
-> z
-[z -> wait]
-[ At the Scottish Castle                                Score: 23  Moves: 22 ]
-You hear the loud twanging noise of a catapult, accompanied by the shouts and insults of the Scottish soldiers on the parapet.  Dozens of objects descend upon you from the sky.  Most of them are squawking and angry, and fly or crawl away.
-
-Time passes...
 
 > z
 [z -> wait]
@@ -286,19 +284,31 @@ You hear the loud twanging noise of a catapult, accompanied by the shouts and in
 
 Time passes...
 
-> get seed
+> z
+[z -> wait]
 [ At the Scottish Castle                                Score: 25  Moves: 25 ]
+Time passes...
+
+> z
+[z -> wait]
+[ At the Scottish Castle                                Score: 27  Moves: 26 ]
+You hear the loud twanging noise of a catapult, accompanied by the shouts and insults of the Scottish soldiers on the parapet.  Dozens of objects descend upon you from the sky.  Most of them are squawking and angry, and fly or crawl away.
+
+Time passes...
+
+> get seed
+[ At the Scottish Castle                                Score: 24  Moves: 27 ]
 You pick up the bird seed.
 
 > n
-[ In the dark forest of Velveeta                        Score: 27  Moves: 26 ]
+[ In the dark forest of Velveeta                        Score: 30  Moves: 28 ]
 The forest here is extremely dense and it is difficult to see very far.  The gloom here gives you an ominous feeling of dread.  You can continue only north or south.
 
    The addled Sir Bedivere is here.
    King Arthur is here.
 
 > n
-[ In more of the dark forest                            Score: 24  Moves: 27 ]
+[ In more of the dark forest                            Score: 29  Moves: 29 ]
 You see that there are already several people at this spot in the Velveeta Forest.  They pause briefly, see that you are making no overtly hostile moves, and continue.
 
 The minstrel opens his mouth, clears his throat several times, strums his lute, and breaks a string.  He says "Mil Diabloj!" in annoyance, and rummages around in his pack to find a replacement.  He doesn't.
@@ -313,7 +323,7 @@ Your only choices here are to go to the north or south, as the undergrowth (and 
    Sir Wren's favorite minstrel is here.
 
 > n
-[ On a path with impaled knights                        Score: 30  Moves: 28 ]
+[ On a path with impaled knights                        Score: 28  Moves: 30 ]
 You are still on a north-south road that is lined with thick forest.  It is rather pretty here, so that you could almost overlook the two knights impaled on a large sword sticking out of an oak tree to your right.
 
    Sir Wren is here.
@@ -322,7 +332,7 @@ You are still on a north-south road that is lined with thick forest.  It is rath
    Sir Wren's favorite minstrel is here.
 
 > n
-[ On a road with a signpost                             Score: 29  Moves: 29 ]
+[ On a road with a signpost                             Score: 30  Moves: 31 ]
 The forest is still very thick here, but you see a signpost off to the side of the road!
 
    There is a sign here.
@@ -332,7 +342,7 @@ The forest is still very thick here, but you see a signpost off to the side of t
    Sir Wren's favorite minstrel is here.
 
 > n
-[ At a dead end                                         Score: 28  Moves: 30 ]
+[ At a dead end                                         Score: 32  Moves: 32 ]
 You are in a clearing, but it is a dead end.  You can only return south.  You may want to do so, too, because the area is littered with bones, bodies and weapons.
 
    There is a jewel chest here.
@@ -343,21 +353,17 @@ You are in a clearing, but it is a dead end.  You can only return south.  You ma
    Sir Wren's favorite minstrel is here.
 
 > attack knight
-[ At a dead end                                         Score: 30  Moves: 31 ]
+[ At a dead end                                         Score: 15  Moves: 33 ]
 The minstrel yells in panic (but with perfect pitch), and rushes off.
 
-You swing wildly at the 4-Headed Knight, and miss by a mile. The enemy viciously returns your attack.
-
-> attack knight
-[ At a dead end                                         Score: 32  Moves: 32 ]
 You swing your pitiful little sword at the 4-Headed Knight, and by some incredible chance, you connect in a vital spot.  The enemy falls, and you have to scramble to avoid the toppling figure.
 
 > get chest
-[ At a dead end                                         Score: 38  Moves: 33 ]
+[ At a dead end                                         Score: 14  Moves: 34 ]
 You pick up the jewel chest.
 
 > s
-[ On a road with a signpost                             Score: 40  Moves: 34 ]
+[ On a road with a signpost                             Score: 13  Moves: 35 ]
 The forest is still very thick here, but you see a signpost off to the side of the road!
 
    There is a sign here.
@@ -366,7 +372,7 @@ The forest is still very thick here, but you see a signpost off to the side of t
    King Arthur is here.
 
 > s
-[ On a path with impaled knights                        Score: 40  Moves: 35 ]
+[ On a path with impaled knights                        Score: 10  Moves: 36 ]
 You are still on a north-south road that is lined with thick forest.  It is rather pretty here, so that you could almost overlook the two knights impaled on a large sword sticking out of an oak tree to your right.
 
    Sir Wren is here.
@@ -374,7 +380,7 @@ You are still on a north-south road that is lined with thick forest.  It is rath
    King Arthur is here.
 
 > s
-[ In more of the dark forest                            Score: 39  Moves: 36 ]
+[ In more of the dark forest                             Score: 9  Moves: 37 ]
 Your only choices here are to go to the north or south, as the undergrowth (and overgrowth for that matter) prevents all other movement.
 
    Sir Wren is here.
@@ -382,7 +388,7 @@ Your only choices here are to go to the north or south, as the undergrowth (and 
    King Arthur is here.
 
 > s
-[ In the dark forest of Velveeta                        Score: 38  Moves: 37 ]
+[ In the dark forest of Velveeta                         Score: 8  Moves: 38 ]
 The forest here is extremely dense and it is difficult to see very far.  The gloom here gives you an ominous feeling of dread.  You can continue only north or south.
 
    Sir Wren is here.
@@ -390,7 +396,7 @@ The forest here is extremely dense and it is difficult to see very far.  The glo
    King Arthur is here.
 
 > s
-[ At the Scottish Castle                                Score: 12  Moves: 38 ]
+[ At the Scottish Castle                                 Score: 7  Moves: 39 ]
 A huge castle looms just off the road to the east.  It is solidly built and looks impossible to storm.  The road leads to the west and south and a less-used path leads north into dense foliage--the dark forest of Velveeta.
 
    There is a dead pig here.
@@ -399,7 +405,7 @@ A huge castle looms just off the road to the east.  It is solidly built and look
    King Arthur is here.
 
 > w
-[ On a pleasant stretch of road                          Score: 9  Moves: 39 ]
+[ On a pleasant stretch of road                          Score: 9  Moves: 40 ]
 This stretch of road is quite pleasant.  Birds sing in the trees and the sun doth shine.  To the east, a castle can be seen and to the west the road leads over a slight incline.
 
    Sir Wren is here.
@@ -407,7 +413,7 @@ This stretch of road is quite pleasant.  Birds sing in the trees and the sun dot
    King Arthur is here.
 
 > w
-[ 4-way stop                                             Score: 6  Moves: 40 ]
+[ 4-way stop                                             Score: 8  Moves: 41 ]
 You are at a four-way intersection of sorts.  The east-west road is spacious and open, as is the route south.  But the road north is not much more than a path and leads into the dark forest of Velveeta.
 
    Sir Wren is here.
@@ -415,7 +421,7 @@ You are at a four-way intersection of sorts.  The east-west road is spacious and
    King Arthur is here.
 
 > w
-[ On a well-travelled road                              Score: 12  Moves: 41 ]
+[ On a well-travelled road                              Score: 10  Moves: 42 ]
 You can see a small village off to the west.  Though you cannot see it very well, you can smell it distinctly!  The road is quite wide and well-packed and leads east and west.
 
    Sir Wren is here.
@@ -423,7 +429,7 @@ You can see a small village off to the west.  Though you cannot see it very well
    King Arthur is here.
 
 > w
-[ In a small village                                    Score: 11  Moves: 42 ]
+[ In a small village                                    Score: 10  Moves: 43 ]
 You are in a small village.  The stench is horrendous and there is sewage all about.  The only structure of interest is a stable to the north.  The road goes off to the east.
 
    Sir Wren is here.
@@ -432,11 +438,11 @@ You are in a small village.  The stench is horrendous and there is sewage all ab
    Howie the Potter is here.
 
 > buy pottery
-[ In a small village                                     Score: 8  Moves: 43 ]
+[ In a small village                                     Score: 9  Moves: 44 ]
 Howie considers the matter carefully, nods slowly, and say, 'I think I may have something that will do the job.'  He reaches around to the back of the cart and pulls out a beautiful pot.  He looks at your inventory and says, 'That little chest should cover the cost, including VAT.' He nimbly relieves you of the jewel chest, placing the pot in your hands. He drives away rapidly, leaving you coughing in the dust.
 
 > e
-[ On a well-travelled road                              Score: 10  Moves: 44 ]
+[ On a well-travelled road                              Score: 15  Moves: 45 ]
 You can see a small village off to the west.  Though you cannot see it very well, you can smell it distinctly!  The road is quite wide and well-packed and leads east and west.
 
    Sir Wren is here.
@@ -444,7 +450,7 @@ You can see a small village off to the west.  Though you cannot see it very well
    King Arthur is here.
 
 > e
-[ 4-way stop                                             Score: 9  Moves: 45 ]
+[ 4-way stop                                            Score: 21  Moves: 46 ]
 You are at a four-way intersection of sorts.  The east-west road is spacious and open, as is the route south.  But the road north is not much more than a path and leads into the dark forest of Velveeta.
 
    Sir Wren is here.
@@ -452,7 +458,7 @@ You are at a four-way intersection of sorts.  The east-west road is spacious and
    King Arthur is here.
 
 > n
-[ In the dark forest of Velveeta                        Score: 11  Moves: 46 ]
+[ In the dark forest of Velveeta                        Score: 20  Moves: 47 ]
 You are in an area thickly overgrown with trees and bushes.  Visibility is only a few feet, and it is very dark.  You can travel only north or south.
 
    Sir Wren is here.
@@ -460,11 +466,11 @@ You are in an area thickly overgrown with trees and bushes.  Visibility is only 
    King Arthur is here.
 
 > n
-[ In the dark forest of Velveeta                       Score: -13  Moves: 47 ]
+[ In the dark forest of Velveeta                        Score: -6  Moves: 48 ]
 Before you can leave, you hear a swishing sound, and a shape comes arcing through the air, to bury itself in the ground at your feet.  You jump back a few paces in alarm, and look around suspiciously.  Nothing else happens. There is now a crossbow bolt here, with a note tied to it.
 
 > n
-[ In more of the dark forest                           Score: -16  Moves: 48 ]
+[ In more of the dark forest                            Score: -9  Moves: 49 ]
 The north-south route here is almost a jungle.  It is very dark and very ominous and you are gripped with fear.  This mood is heightened when you think you see movement in the trees along the road.
 
    Sir Wren is here.
@@ -472,7 +478,7 @@ The north-south route here is almost a jungle.  It is very dark and very ominous
    King Arthur is here.
 
 > n
-[ Shrine of the Knights of Boo                         Score: -16  Moves: 49 ]
+[ Shrine of the Knights of Boo                          Score: -7  Moves: 50 ]
 You are at a four-way intersection that is remarkably free of the dense growth of the forest.  It appears to be a place of religious significance for some strange cult.
 
    Sir Wren is here.
@@ -486,17 +492,17 @@ You are at a four-way intersection that is remarkably free of the dense growth o
    The Sixth Knight of Boo is here.
 
 > say boo
-[ Shrine of the Knights of Boo                         Score: -17  Moves: 50 ]
+[ Shrine of the Knights of Boo                         Score: -10  Moves: 51 ]
 The Head Knight of Boo spots the pottery and gleefully tears it from your grasp.
 
 The Knights of Boo admire the lovely pottery, and make appreciative noises.  Finally, the Head Knight of Boo turns to you and says, 'This pottery is perfect.  We want.......  another pot!'  The Knights of Boo cavort merrily about, laughing themselves sillier.
 
 > say boo
-[ Shrine of the Knights of Boo                         Score: -20  Moves: 51 ]
+[ Shrine of the Knights of Boo                         Score: -13  Moves: 52 ]
 The Knights of Boo shriek in panic at someone using their own weapon against them.  They run in all directions and soon disappear from sight, although the sounds of thrashing about in the forest continue for a while.
 
 > w
-[ At a n/e bend in the road                            Score: -23  Moves: 52 ]
+[ At a n/e bend in the road                            Score: -14  Moves: 53 ]
 You see that the forest thins out here to a great deal.  The road curves to the north and leads back into the forest to the east.
 
    Sir Wren is here.
@@ -504,7 +510,7 @@ You see that the forest thins out here to a great deal.  The road curves to the 
    King Arthur is here.
 
 > n
-[ In an idyllic scene                                  Score: -21  Moves: 53 ]
+[ In an idyllic scene                                  Score: -15  Moves: 54 ]
 You see here that the forest has thinned out to normal proportions.  It is quite an idyllic scene.  The road forms a 't' to the north, south and east and a small stream babbles lazily.  A castle lies to the north.
 
    Sir Wren is here.
@@ -512,7 +518,7 @@ You see here that the forest has thinned out to normal proportions.  It is quite
    King Arthur is here.
 
 > n
-[ At Damp Castle                                       Score: -12  Moves: 54 ]
+[ At Damp Castle                                       Score: -15  Moves: 55 ]
 Damp Castle looms out of a bog to the west.  It appears to be built on the remnants of other castles that have sunk before it.  You can head south or east if you do not enter the castle.
 
    Sir Wren is here.
@@ -520,7 +526,7 @@ Damp Castle looms out of a bog to the west.  It appears to be built on the remna
    King Arthur is here.
 
 > e
-[ In a colder area                                     Score: -13  Moves: 55 ]
+[ In a colder area                                     Score: -16  Moves: 56 ]
 As you leave the swamp you notice that it has become much colder.  The trees in the area are much fewer in number.  Damp Castle is to the west, or you can go north or east.
 
    Sir Wren is here.
@@ -528,7 +534,7 @@ As you leave the swamp you notice that it has become much colder.  The trees in 
    King Arthur is here.
 
 > n
-[ In the frozen land of Foobar                         Score: -16  Moves: 56 ]
+[ In the frozen land of Foobar                         Score: -16  Moves: 57 ]
 The path you are on runs north and south and also to the east.  There are large snow drifts and ice formations all about you, and it is colder than a ..... well, let's just say it's cold...
 
    Sir Wren is here.
@@ -536,7 +542,7 @@ The path you are on runs north and south and also to the east.  There are large 
    King Arthur is here.
 
 > n
-[ In the frozen land of Foobar                         Score: -14  Moves: 57 ]
+[ In the frozen land of Foobar                         Score: -17  Moves: 58 ]
 The path now forms a t-intersection with an east-west route and a dog-leg to the south.  There is snow and ice all about you.
 
    Sir Wren is here.
@@ -544,7 +550,7 @@ The path now forms a t-intersection with an east-west route and a dog-leg to the
    King Arthur is here.
 
 > e
-[ In the frozen land of Foobar                         Score: -17  Moves: 58 ]
+[ In the frozen land of Foobar                         Score: -20  Moves: 59 ]
 Here the path branches to the north, west and south.  The wind is picking up snow and blowing it around, making it very difficult to see.
 
    Sir Wren is here.
@@ -552,15 +558,15 @@ Here the path branches to the north, west and south.  The wind is picking up sno
    King Arthur is here.
 
 > n
-[ In the frozen land of Foobar                         Score: -18  Moves: 59 ]
+[ In the frozen land of Foobar                         Score: -11  Moves: 60 ]
 You are surprised by a gigantic turkey, who flaps his wings and makes loud turkey noises.  It seems to be looking for food.
 
 > drop seed
-[ In the frozen land of Foobar                         Score: -41  Moves: 60 ]
+[ In the frozen land of Foobar                         Score: -12  Moves: 61 ]
 You throw the feed sack to the ground, where it bursts open, spilling the delicious seed upon the snow.  The turkey leaps upon the seed, consumes most of it rapidly, and wanders off to find a place for a siesta.
 
 > n
-[ In the frozen land of Foobar                         Score: -42  Moves: 61 ]
+[ In the frozen land of Foobar                         Score: -15  Moves: 62 ]
 The path curves from the south to the west and there is much less snow here. You seem to be able to see some trees over to the west.
 
    Sir Wren is here.
@@ -568,7 +574,7 @@ The path curves from the south to the west and there is much less snow here. You
    King Arthur is here.
 
 > w
-[ On a ravine path                                     Score: -40  Moves: 62 ]
+[ On a ravine path                                     Score: -18  Moves: 63 ]
 Uh, oh!  It looks as if you've found Don the Wizard, the one the fellow at the 4-way stop told you about.  And he's seen you!
 
 Don gestures dramatically and says, 'You seek the Holy Grail? To the north lies a cave, wherein carvings made in the very rock describe the last resting place of the Holy Grrrrail!'  He adds savagely, 'But if you are in doubt of your courage or your strength you'd better turn back now!  For there is death waiting ahead, and you don't look like you can handle a vicious gnat!'
@@ -582,7 +588,7 @@ There is only snow in patches here.  The sun is out and there are clumps of gras
    King Arthur is here.
 
 > n
-[ At the entrance to a cave                            Score: -61  Moves: 63 ]
+[ At the entrance to a cave                            Score: -21  Moves: 64 ]
 You are at the entrance to a cave.  You cannot count the bones strewn about the area and you see a number of broken weapons and pieces of armor.  You can go down into the cave or to the south.
 
    Sir Wren is here.
@@ -591,15 +597,15 @@ You are at the entrance to a cave.  You cannot count the bones strewn about the 
    There is a cute little armadillo here.
 
 > count to four
-[ At the entrance to a cave                            Score: -62  Moves: 64 ]
+[ At the entrance to a cave                            Score: -19  Moves: 65 ]
 OK, you count to four.
 
 > throw stick at armadillo
-[ At the entrance to a cave                            Score: -60  Moves: 65 ]
+[ At the entrance to a cave                            Score: -17  Moves: 66 ]
 You throw the Sacred Stick of Dynamite at the poor little creature.  The stick arcs through the air, twirling slightly, with the sunlight reflecting off the baroque decorations on the sides.  The armadillo tries to escape, but to no avail.  BOOM!  The dynamite explodes almost right on top of the fleeing shape.
 
 > d
-[ In the cave                                          Score: -61  Moves: 66 ]
+[ In the cave                                           Score: -8  Moves: 67 ]
 You are in a narrow passage inside of the cave.  It twists off to the east, or you can go up out of the cave.
 
    Sir Wren is here.
@@ -607,7 +613,7 @@ You are in a narrow passage inside of the cave.  It twists off to the east, or y
    King Arthur is here.
 
 > e
-[ In a finished passage                                Score: -61  Moves: 67 ]
+[ In a finished passage                                 Score: -6  Moves: 68 ]
 The passage opens up and it is easier to move.  The smooth cave walls look as though they have been finished with hand tools.  You can go east, north or west.
 
    Sir Wren is here.
@@ -615,7 +621,7 @@ The passage opens up and it is easier to move.  The smooth cave walls look as th
    King Arthur is here.
 
 > n
-[ At a t-intersection                                  Score: -55  Moves: 68 ]
+[ At a t-intersection                                   Score: -9  Moves: 69 ]
 The passage branches out west, south and east.  A rapid choice would be advisable because some of the rocks look like they are about to come loose and collapse the passage!
 
    Sir Wren is here.
@@ -623,7 +629,7 @@ The passage branches out west, south and east.  A rapid choice would be advisabl
    King Arthur is here.
 
 > w
-[ In a large chamber                                   Score: -56  Moves: 69 ]
+[ In a large chamber                                   Score: -12  Moves: 70 ]
 Aaaaiiieeee!  You've found the Yellow Beast of Oops!  A whimper escapes your lips as you are too terrified to Run Away!  You close your eyes and wait for death.  After a few moments, it occurs to you that nothing fatal has occurred, so you cautiously open one eye.  You see the Yellow Beast sitting calmly a few feet away, regarding you with most of its eyes.
 
 It speaks slowly: 'I have been charged by the Cavemaster with the responsibility of making sure that only those suitable pass farther into the cave.  You must speak The Secret Word before you may continue.  You only get one try.' It seems to settle down for a long stay, and looks at you expectantly.
@@ -636,11 +642,11 @@ Here you find the passage leads off to the north as well as to the east and on w
    The Yellow beast is here.
 
 > say dostoevski
-[ In a large chamber                                   Score: -57  Moves: 70 ]
+[ In a large chamber                                   Score: -13  Moves: 71 ]
 The Yellow Beast blinks in astonishment (and it's some sight, what with 42 eyes).  'You are correct!', it says.  'You may now pass.  I'm going to lunch.'  It waddles off singing to itself.
 
 > n
-[ In a cramped passage                                 Score: -58  Moves: 71 ]
+[ In a cramped passage                                 Score: -14  Moves: 72 ]
 The passage here is rather low, but it is quite wide.  You can get through easily on all fours.  Directions are west and south.
 
    Sir Wren is here.
@@ -648,7 +654,7 @@ The passage here is rather low, but it is quite wide.  You can get through easil
    King Arthur is here.
 
 > w
-[ At a 4-way intersection                              Score: -54  Moves: 72 ]
+[ At a 4-way intersection                              Score: -15  Moves: 73 ]
 You are surprised by two figures, one looking fairly ordinary, the other looking exactly like an extra large squirrel.
 
 The human-looking one turns to the other and says, 'I don't know, Daar, I sure thought it was around here somewhere.  It's hard to lose a Gate.  We'll just have to keep searching.'
@@ -664,7 +670,7 @@ Passageways lead off in all directions from here.  Your footsteps echo as you wa
    King Arthur is here.
 
 > n
-[ At the exit to the cave                              Score: -57  Moves: 73 ]
+[ At the exit to the cave                              Score: -16  Moves: 74 ]
 You can see light up to the east!  Other than to the south, that is the only way you can go.
 
    Sir Wren is here.
@@ -672,7 +678,7 @@ You can see light up to the east!  Other than to the south, that is the only way
    King Arthur is here.
 
 > u
-[ On a grassy path                                     Score: -55  Moves: 74 ]
+[ On a grassy path                                     Score: -17  Moves: 75 ]
 You are on a grassy path that leads east and west.  Actually, you'd have to go down to go west... you cannot see what lies east... your vision is obscured by a thick smoke or fog.
 
    Sir Wren is here.
@@ -680,7 +686,7 @@ You are on a grassy path that leads east and west.  Actually, you'd have to go d
    King Arthur is here.
 
 > e
-[ At the Creek of Doom!                                Score: -53  Moves: 75 ]
+[ At the Creek of Doom!                                Score: -18  Moves: 76 ]
 There, before you, still cackling, is the old troll from the 4-way stop.
 
 'Halt!', he cries.  'He who would cross the Creek of Doom must answer three questions, before you may attain the other side!'
@@ -699,7 +705,7 @@ You are at the Creek of Doom!  It is a controlled access affair, and the only wa
  WHAT IS YOUR NAME?
 
 delbert
-[ At the Creek of Doom!                                Score: -56  Moves: 76 ]
+[ At the Creek of Doom!                                Score: -16  Moves: 77 ]
 The old troll raises one eyebrow slightly, as if surprised you knew the answer.  'Correct!', he bellows.
 
 'Are ye ready for the second question?"
@@ -709,7 +715,7 @@ The old troll raises one eyebrow slightly, as if surprised you knew the answer. 
  WHAT IS THE OBJECT OF YOUR QUEST?
 
 grail
-[ At the Creek of Doom!                                Score: -54  Moves: 77 ]
+[ At the Creek of Doom!                                Score: -17  Moves: 78 ]
 The old troll is apparently innured to nasty shocks, for he doesn't even look surprised when you get this one correct.  'Correct!', he proclaims.
 
 'Are ye ready for the third question?'
@@ -719,13 +725,13 @@ The old troll is apparently innured to nasty shocks, for he doesn't even look su
  WHAT IS YOUR FAVORITE COLOR?
 
 green
-[ At the Creek of Doom!                                Score: -55  Moves: 78 ]
+[ At the Creek of Doom!                                Score: -18  Moves: 79 ]
 The old troll looks disgusted.  'Well, shoot!  Things are no fun around here anymore.  I'm going to the Creek of Doom up near Dunston Woods.' He looks at you with an evil grin.  'Come up and see me sometime!'
 
 The old troll hobbles off to the west.
 
 > n
-[ Top of Small Hill                                    Score: -55  Moves: 79 ]
+[ Top of Small Hill                                    Score: -21  Moves: 80 ]
 You are at the top of a small hill.  To the south you can see a valley filled with smoke.  Downwards in the distance, you see a lake.
 
    Sir Wren is here.
@@ -733,7 +739,7 @@ You are at the top of a small hill.  To the south you can see a valley filled wi
    King Arthur is here.
 
 > d
-[ Bottom of the Hill                                   Score: -56  Moves: 80 ]
+[ Bottom of the Hill                                   Score: -19  Moves: 81 ]
 You are at the bottom of the hill, and at the shore of a large lake.  In the center of the lake, you see an ominous castle.
 
    Sir Wren is here.
@@ -742,21 +748,21 @@ You are at the bottom of the hill, and at the shore of a large lake.  In the cen
 
 > z
 [z -> wait]
-[ Bottom of the Hill                                   Score: -57  Moves: 81 ]
+[ Bottom of the Hill                                   Score: -20  Moves: 82 ]
 There is a small boat approaching you.
 
 > z
 [z -> wait]
-[ Bottom of the Hill                                   Score: -58  Moves: 82 ]
+[ Bottom of the Hill                                   Score: -23  Moves: 83 ]
 The small boat comes up beside you in the shallows (to the north).  There is no one on board!
 
 > z
 [z -> wait]
-[ Bottom of the Hill                                   Score: -59  Moves: 83 ]
+[ Bottom of the Hill                                   Score: -24  Moves: 84 ]
 Time passes...
 
 > enter boat
-[ In the Mystical Boat                                 Score: -60  Moves: 84 ]
+[ In the Mystical Boat                                 Score: -15  Moves: 85 ]
 You wade out to investigate, and enter the boat.  You companions hang back, fearful of any loose magic.  Suddenly, with a wailing noise louder than a banshee, a mysterious white vehicle carrying a number of white-clad people screaming things such as: 'Hey, you people, halt! Stop!', and "I don't have the strait-jackets, I thought YOU had them!"
 
 An even larger vehicle screams to a stop, and your companions are all forced inside.  The demons see you and start yelling, 'You there, you are under arrest!'.  You can't oblige them, however, as the boat seems to be pulling away of its own volition.  All too soon, it covers the distance to the island whereupon the Castle of Oops! lies.  It stops at a shabby dock. You may exit to the east, or sit here and starve.
@@ -764,17 +770,17 @@ An even larger vehicle screams to a stop, and your companions are all forced ins
 You are in the Mystical Boat.  It must be a Mystical Boat, because no one is driving!  There is a rather decrepit dock to the east.
 
 > e
-[ On the Shabby Dock                                   Score: -60  Moves: 85 ]
+[ On the Shabby Dock                                   Score: -16  Moves: 86 ]
 This is a very poorly-maintained dock.  It sags a lot, and most of the boards seem to be pretty rotten.  There is a way to the north, and there is a boat to the west.
 
    There is a mystical boat here.
 
 > n
-[ At the Castle Oops                                   Score: -63  Moves: 86 ]
+[ At the Castle Oops                                   Score: -16  Moves: 87 ]
 You are standing outside of the Castle of Oops!  The gate to the north is ajar and it appears to be the only entrance.  There is a dock to the south.
 
 > n
-[ Inside the Castle Oops                              Score: 9934  Moves: 87 ]
+[ Inside the Castle Oops                              Score: 9981  Moves: 88 ]
 There, on a small table made of olive wood, is the Holy Grail!  An appropriate heavenly chorus sings a few bars as you spot it.
 
 There is a rattling and clanking as several knights walk out of the darkness at the other end of the hall.
@@ -791,25 +797,30 @@ You are inside the Castle of Oops.  It looks very old, but even the courtyard is
    The fifth Scottish Knight is here.
 
 > attack knight
-[ Inside the Castle Oops                              Score: 9933  Moves: 88 ]
+[ Inside the Castle Oops                              Score: 9980  Moves: 89 ]
 You scream and attack the Scottish knights like a mad-man.  Two of the knights are so unnerved by your shout, that they fail to defend themselves, and are dispatched quickly.  The others dance out of the way, bumping into one another.
 
 > attack knight
-[ Inside the Castle Oops                              Score: 9930  Moves: 89 ]
+[ Inside the Castle Oops                              Score: 9979  Moves: 90 ]
 You try the scream again!  Unfortunately, your throat is so hoarse from the last one that all that comes out is a strangled high-pitched whine. The Scottish Knights start yelling, 'Mosquitos!  Mosquitos!  Help! Arrrr!', and two of remaining soldiers succeed in taking themselves out of the fray as they wave their weapons about madly, trying to swat non-existent insects.
 
 > attack knight
-[ Inside the Castle Oops                              Score: 9927  Moves: 90 ]
+[ Inside the Castle Oops                              Score: 9978  Moves: 91 ]
 The Head Scottish Knight raises his sword to do battle, and suddenly stops when a voice from the back of the hall says, 'Lunch break, everybody!'. All the knights on the ground get up, dust themselves off, and walk to the back of the hall, where they disappear through a small doorway.  The Head Scottish Knight grins at you and in a voice with a pronounced Bronx accent says, 'Nice footwork.", and also disappears through the doorway.
 
 You look around.  It's just you and the Holy Grail.
 
+> z
+[z -> wait]
+[ Inside the Castle Oops                              Score: 9980  Moves: 92 ]
+Time passes...
+
 > get grail
-[ Inside the Castle Oops                              Score: 9926  Moves: 91 ]
+[ Inside the Castle Oops                              Score: 9986  Moves: 93 ]
 You pick up the holy grail.
 
 > s
-[ Swirling Mist                                       Score: 9928  Moves: 91 ]
+[ Swirling Mist                                       Score: 9992  Moves: 93 ]
 You walk out the door of the castle, carrying the Holy Grail. There is a curious fog surrounding the place now.  It sure wasn't here before.  You raise your sword in case there are more enemies outside, and the blade falls right off.  You see a few fragments of some clear tape in the socket where the blade went.  You look stupidly at them for a few moments and sit down, your brain spinning.  You hear a voice in the distance say 'Pat!  Where's that Prop Person?'.  A few moments later the insistent voice says loudly, 'Pat, where are you?'.  You can't see where the voice is coming from.
 
 'AH HA!' the voice shrieks, a hand clamping on your shoulder.  You jump to your feet and whirl to face the new-comer, dropping the sword handle as you do.
@@ -820,7 +831,7 @@ Oh, well......
 
 ***** You have won! *****
 
-Your score is 9928 (out of 10000 possible). You have visited 47 locations (out of 74 in the game)
+Your score is 9992 (out of 10000 possible). You have visited 47 locations (out of 74 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

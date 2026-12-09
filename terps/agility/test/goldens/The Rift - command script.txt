@@ -1,6 +1,10 @@
 
 
 # Shareware release: entering the south Hallway (room 21) ends the game
+# The flashlight is a 1-point noun only while off (the lit one is another noun), so it is
+# switched off once out of the dark rooms. The Rift Creature (+10, the bottle -1) comes at
+# random past room 17 and kills at random; these 13 waits make it appear on the turn the
+# bottle is thrown.
 x shuttle
 get flashlight
 turn flashlight
@@ -27,6 +31,21 @@ press up button
 n
 open crate
 get bottle
+turn flashlight
 s
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+throw bottle at creature
 s
 quit

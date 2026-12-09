@@ -1,15 +1,26 @@
-# Collects the scoring items within reach of the direct route and keeps Broohilda
-# alive to the Operations Room. Giant insects attack outdoors after turn 120, so the
-# route stays short; drink water at the river bank stands in for food.
+# Toho Academy - 406 points, won.  One-off awards only: every scoring object
+# is carried or worn into the Operations room, the robot, Broohilda, the
+# Chaos servitor and the bear are in the group, the bear is fed (+20), the
+# centaur is healed (+20) and delivered to the beached transport (+50).
+# Load limit is 100 carried (worn things don't count), so the robot's cargo
+# deck carries the panzerfaust/sledgehammer for a while, and the talisman
+# past the Hangar defences (it summons the Inquisitor there).
+# 'fire insect/crab with pistol' lines answer random encounters; the route
+# is RNG-sensitive, so any edit needs those re-derived.
 x
 
 open locker
 get uniform
+wear uniform
 get databook
 open databook
 get old batteries
 drop old batteries
+get card
 e
+e
+get toolkit
+w
 n
 e
 open fridge
@@ -19,18 +30,20 @@ w
 n
 e
 get towel
+wear towel
 w
 u
 w
 get rucksack
 wear rucksack
 get shirt
+wear shirt
 open radio
 get new batteries
-put new batteries in databook
 e
 e
 get kit
+wear kit
 w
 s
 get extinguisher
@@ -38,17 +51,46 @@ w
 open wardrobe
 get pass
 e
+s
+e
+get magazine
+w
+n
 n
 d
 s
 s
 s
+s
+s
+s
+w
+show pass to officer
+s
+get pistol
+get helmet
+wear helmet
+n
+e
+se
+buy bread
+eat bread
+out
+n
+n
+n
 nw
 n
+nw
+w
+ask frogbeast about servitor
+u
+out
 n
 n
 e
 get glasses
+wear glasses
 w
 w
 get pamphlet
@@ -66,6 +108,26 @@ wear jacket
 w
 d
 w
+put new batteries in databook
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
 drink water
 drink water
 drink water
@@ -77,12 +139,67 @@ dry self with towel
 w
 n
 n
+n
+pull robot
+s
 u
 get sledgehammer
 u
+s
+attack smurfs with sledgehammer
+get sledgehammer
+e
+get gloves
+wear gloves
+open cupboard
+get lunchpack
+give lunchpack to broohilda
+w
 n
-attack monster with extinguisher
+drop sledgehammer
+drop panzerfaust
+drop red extinguisher
+drop toolkit
+drop shield
+drop pistol
+remove jacket
+drop jacket
+drop databook
+e
+u
+e
+ne
+e
+get bamboo
+give bamboo to bear
+w
+sw
+w
+d
+w
+give sledgehammer to robot
+give panzerfaust to robot
 get red extinguisher
+get toolkit
+get shield
+get pistol
+get jacket
+wear jacket
+get databook
+n
+attack monster with red extinguisher
+get red extinguisher
+w
+get talisman
+wear talisman
+e
+e
+buy torch
+buy compass
+get compass
+get torch
+give card to robot
+w
 n
 n
 e
@@ -97,9 +214,16 @@ get black extinguisher
 w
 n
 n
+fire insect with pistol
+n
+get panzerfaust from robot
+get panzerfaust
 n
 arm panzerfaust
+fire insect with pistol
 fire beetle with panzerfaust
+get sledgehammer from robot
+get sledgehammer
 e
 n
 n
@@ -110,12 +234,29 @@ n
 d
 n
 n
+nw
+nw
+w
+heal centaur
+fire crab with pistol
+heal centaur
+heal centaur
+e
+e
+in
+out
+w
+se
+se
+remove talisman
+give talisman to robot
 e
 e
 drop black extinguisher
 drop red extinguisher
 drop sledgehammer
 drop shield
+drop databook
 get hose
 put hose in squarefuelport
 drop hose
@@ -124,5 +265,9 @@ get black extinguisher
 get red extinguisher
 get sledgehammer
 get shield
+get databook
 n
+get talisman from robot
+get talisman
+wear talisman
 push key

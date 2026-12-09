@@ -17,9 +17,11 @@ play soggy97 'soggy97/SHADES.D$$' 'Shades of Gray 1997' 'YOU HAVE WON THE GAME' 
 # rooms)
 play abloodylife 'abloodylife/BLOODY.D$$' 'A Bloody Life' 'Saved the hospital, saved three patients' 'WON 1070/1020'
 
-# shareware build: CMD 12 forces EndGame at turn 30 (TurnsEquals 30); win
-# (love alandria at
-play aland_sw 'aland_sw/ALANDRIA.D$$' 'The Search for Princess Alandria' 'this is a shareware copy of this game' 'NOWIN 40/200'
+# shareware build: CMD 106 ends the game on the 30th command (TurnsEquals 30).
+# 70 in 29 commands: crucifix from the oak tree (10), snake (10), circle and
+# square (20), shovel fetched for the three snake pit digs (30); the pastor
+# (10) would need a third spare command and his random arrival
+play aland_sw 'aland_sw/ALANDRIA.D$$' 'The Search for Princess Alandria' 'this is a shareware copy of this game' 'NOWIN 70/200'
 
 # Weapons drop on kill (AGT rule) so re-take them for full score; key-object
 # room specials (
@@ -152,13 +154,15 @@ play gothic 'gothic/GOTHIC.D$$' 'New England Gothic' '***** You have won! *****'
 
 # Grail=10000; CMDs 2-5 add/subtract random points every turn, so final score
 # is a determini
-play grail 'grail/GRAIL.D$$' 'The Misadventure of the Holy Grail' '***** You have won! *****' 'WON 9928/10000'
+play grail 'grail/GRAIL.D$$' 'The Misadventure of the Holy Grail' '***** You have won! *****' 'WON 9992/10000'
 
-# Annoyware joke game with no WinGame; every route dead-ends (tiger pit locked
-# behind you, CMD 44/88; the dig is one-way, CMD 34/194/195; the fog area's
-# trapdoors have Key=0). Best 80 (dig route; tiger route 65); random 1%/turn
-# deaths after turn 30.
-play hardest 'hardest/HARDEST.D$$' 'The World'\''s Hardest Adventure' 'Thank you for playing THE WORLD'\''S HARDEST ADVENTURE!' 'NOWIN 80/450'
+# Annoyware joke game with no WinGame; the data holds only 100 points (nouns
+# 45, PlusScore 55) and THROW/FEED SANDWICH (10 each) share the one sandwich,
+# so 90 is the ceiling. The dig and the tiger pit are both one-way; the route
+# joins them by dying non-final deaths (10 lives, resurrection in room 3 with
+# the inventory): groping for the cane in the dark, then two of the random
+# 1%-a-turn deaths, which follow the turn number under the seed.
+play hardest 'hardest/HARDEST.D$$' 'The World'\''s Hardest Adventure' 'Thank you for playing THE WORLD'\''S HARDEST ADVENTURE!' 'NOWIN 90/450'
 
 # All seven snooker balls on the table turn it into the altar (win fires on
 # the turn after t
@@ -235,10 +239,13 @@ play lottery 'lottery/LOTTERY.D$$' 'Lottery' 'YOU ARE RICH!' 'WON 109/115'
 play lsmansion 'lsmansion/MANSION.D$$' 'The Lost Stone Mansion (demo)' '***** You have won! *****' 'WON 698/888'
 
 # WinGame via vault pyramid; leopard respawns randomly and blocks, shoot with
-# "fire crossbow to leopard" (+100 each, only when it blocks); carries coins,
-# stone, stick, sword, rucksack, parchment; Vacuum via Crazy crawlway; gold
-# ducats (100) too heavy to carry out (wt 50 of 100)
-play lsmansion11 'lsmansion11/MANSION.D$$' 'The Lost Stone Mansion 1.1' '***** You have won! *****' 'WON 10420/12000'
+# "fire crossbow to leopard" (+100 each, only when it blocks). The ducats ride
+# in the worn, opened rucksack: worn things and their contents are not weighed
+# (AGT 1.7 SPCTOOLS.PA4 Load_Weight counts Room_Location = Player only). Left
+# out: cylinder (1000), gauze/bandage/bleeding Gunther (300), small torch (10)
+# are used up by the win chain; tray (500, wt 200); safe/chest/mirror/trapdoor
+# (210) fixed. The rest of 12000 is repeatable only (respawns, "push door")
+play lsmansion11 'lsmansion11/MANSION.D$$' 'The Lost Stone Mansion 1.1' '***** You have won! *****' 'WON 10520/12000'
 
 # Shareware v1.55 has no scoring (Max Score 0); its end is END room 100
 # "CONGRATULATIONS". B
@@ -281,12 +288,14 @@ play ovanpelt 'ovanpelt/VANPELT.D$$' 'Orientation to Van Pelt Library' '***** Yo
 # result so hostile
 play patzer1 'patzer1/patzer.agx' 'The Adventures of Peter Patzer' 'YOU WON THE GAME !!' 'WON 215/215'
 
-# Classic file-order scan runs the clock rules twice on get/put/read/turn, so
-# the route dies once at the volcano (ash) and falls into the Coral Formation
-# after the pearl to catch the 8 pm helicopter. Magic words
-# (ykkviz/xanord/wresto/zivkky) never fire their CMDs in AGiliTy (all on
-# DUMMY_V
-play pearl 'pearl/PEARL.D$$' 'Quest for the Black Pearl' '***** You have won! *****' 'WON 385/400'
+# Three planned deaths (the classic runtime resurrects MAX_LIVES = 3 times):
+# a jump from the Top of Cliff onto the Ocean Rocks (+10), the volcano for
+# the ash, and the fall east of Warm Sand into the Coral Formation (+10).
+# Left out: Volcano Rim (+5) - the eruption rule allows two turns in the
+# crater, ash or Rim but not both, and a fourth death is final. Smythe's +20
+# (CMD 122) is outside the 400: it needs the gun gone, and the magic words
+# are dead game data (CMD 93 answers first).
+play pearl 'pearl/PEARL.D$$' 'Quest for the Black Pearl' '***** You have won! *****' 'WON 395/400'
 
 # Two-death route: scroll gives resurrection; self-impale with sword frees
 # Cindy; blend 7 in
@@ -313,9 +322,12 @@ play portal 'portal/PORTAL.D$$' 'The Star Portal' '***** You have won! *****' 'W
 # because CMD 236 re-
 play pp20 'pp20/PASTOR.D$$' 'Pastoral Pitfalls' '***** You have won! *****' 'WON 505/500'
 
-# win triggers when score reaches 150 (halo seen in Heaven); final tally then
-# prints 140/150
-play property 'property/SCHOOL.D$$' 'Lost Property' 'allows you to leave school 4329 microseconds early' 'WON 140/150'
+# The win fires the turn after the score reaches 150 (CMD 8) and leaves behind
+# any treasure not carried, and a treasure scores as soon as it is in sight.
+# So the last one must arrive straight in the hands: carry the beaten-up
+# flute and PLAY FLUTE after the halo, when Pan hands over the gold one.
+# (Nothing fits in the purse: every noun is size 1.)
+play property 'property/SCHOOL.D$$' 'Lost Property' 'allows you to leave school 4329 microseconds early' 'WON 150/150'
 
 # No WinGame; end is the Road room description. Golden mirror (120) must be
 # carried from Mountain Pass; do not "get all" the rowboat at the Dock
@@ -329,10 +341,11 @@ play reruns 'reruns/RERUNS.D$$' 'Reruns Again' '***** You have won! *****' 'WON 
 # max score
 play ring 'ring/RING.D$$' 'Der Ring des Nibelungen' '***** You have won! *****' 'WON 315/315'
 
-# Win via turn dial (CMD 25) after "sign name" (header-only noun fix). 217 is
-# the ceiling: 37 pts sit on items the route must consume (tickets, money,
-# battery, soda, fish)
-play spatent 'spatent/SPA.D$$' 'The Spatent Obstruction' 'YOU HAVE WON THE GAME. Congrats' 'WON 217/254'
+# Win via turn dial (CMD 25) after "sign name" (header-only noun fix). 219 is
+# the ceiling: a second "open mailbox" after "read ticket" puts ticket 207
+# (2) back (CMD 0); 35 pts sit on items the route must destroy (punched
+# ticket 15, money 3, battery 10, soda 5, fish 2).
+play spatent 'spatent/SPA.D$$' 'The Spatent Obstruction' 'YOU HAVE WON THE GAME. Congrats' 'WON 219/254'
 
 # Full score. Uses the original "climb up the tree" / "climb down tree"
 # (needed the pre-Magx verb-prep reparse fix in parser.c)
@@ -368,8 +381,11 @@ selected the-gamefix && patched the-game THE-GAME.DA5 23409 23540 23671 23802 24
 play the-gamefix "$chain/the-game-fixed/THE-GAME.D\$\$" 'Whatever We Decide to Call This Game (fixed)' 'Your score is 50 (out of 50 possible)' 'WON 50/50'
 
 # Shareware trial: CMD 24 EndGame on entering room 21 (Hallway), which is the
-# only way to th
-play therift 'therift/RIFT.D$$' 'The Rift' 'THIS GAME NEEDS TO BE REGISTERED' 'NOWIN 12/39'
+# only way to the shuttle (WinGame CMD 49 unreachable). 22 is all that lies
+# before it: 7 rooms, 5 nouns (the flashlight switched off again, since the
+# lit one is a 0-point noun) and the Rift Creature killed with the waste
+# bottle (+10, the bottle's 1 lost)
+play therift 'therift/RIFT.D$$' 'The Rift' 'THIS GAME NEEDS TO BE REGISTERED' 'NOWIN 22/39'
 
 # Parody re-skin of lostinsp; same command script wins unchanged
 play tossed 'tossed/TOSSED.D$$' 'Tossed into Space' '***** You have won! *****' 'WON 1/1'
@@ -487,14 +503,15 @@ play clause 'clause/CLAUSE.D$$' 'Sanity Clause' 'out getting a bologna sandwich'
 # max score
 play library 'library/LIBRARY.D$$' 'Library' '***** You have won! *****' 'WON 300/300'
 
-# dorm items, working databook (+25), Broohilda rescued and fed and kept alive
-# to the end, both extinguishers re-taken after use, aircraft fire put out.
-# Left out: grey talisman (summons the Neo Inquisitor at the hangar), town,
-# hills and caverns (giant insects attack outdoors after turn 120, so the
-# route must stay short); 'view <thing>' and lingering in the Smashed building
-# are repeatable +5/+10 loops and are not farmed. RNG-sensitive: any edit
-# needs the wait/drink counts re-searched
-play toho 'toho/TOHO.D$$' 'Toho Academy' 'Congratulations.  You have won the game.' 'WON 180/333'
+# Score is awards plus every scoring noun and creature in sight at the end, so
+# it passes the listed 333. Brings every scoring object bar the mecha fuel
+# (explodes when you are hit) to the Operations Room with the robot,
+# Broohilda, servitor and bear; feeds the bear, heals and delivers the
+# centaur. Left out: captive mousegirl (50, only counts in her cavern),
+# healing Broohilda, and the repeatable 'view' / Smashed-building awards.
+# RNG-sensitive: the pistol lines answer random monsters, and even a no-op
+# line removed breaks the route
+play toho 'toho/TOHO.D$$' 'Toho Academy' 'Congratulations.  You have won the game.' 'WON 406/333'
 
 # Script has timing-sensitive waits for random events; three "score" commands
 # shift RNG so a random event takes turn 30, the shareware cutoff. The pool
@@ -806,11 +823,14 @@ play delos 'delos/land.agx' 'The Stolen Landmark of Delos 1.2' 'You have won the
 play artisan 'artisan/ARTISAN.D$$' "The Artisan's Tomb" '***** You have won! *****' 'WON 100/100'
 
 # The Tomb of the Ancient Pharaohs 3.1: its .D$$ text is encrypted, which
-# the old letter count took for plain (see count_descr_words). A gallinipper
-# turns up at random; swatting it costs 15 points and drops the lamp in the
-# dirt, and cleaning the lamp gives 5 back, hence the repeated pairs. The
-# route wins with 616 of 785.
-play tomb 'tomb/TOMB.D$$' 'The Tomb of the Ancient Pharaohs 3.1' '***** You have won! *****' 'WON 616/785'
+# the old letter count took for plain (see count_descr_words). The score is
+# rooms + what is carried at the win + PlusScores; the 785 also counts every
+# creature (lost when killed), fixed scenery, both copies of the book and
+# lamp, and two rooms nothing leads to, so 537 is the fixed ceiling. Each
+# random gallinipper swatted adds 15 (CMD 10; they come at 5% a turn, without
+# limit, so anything over 537 is luck); the route's seven "smile" turns shift
+# the seeded draws to nine of them and a nobbler-free last leg.
+play tomb 'tomb/TOMB.D$$' 'The Tomb of the Ancient Pharaohs 3.1' '***** You have won! *****' 'WON 672/785'
 
 # Atari ST releases from AtariMania (st_* folders; see GAMES.md), played
 # with the DOS releases' scripts. ST Susan has no '$20' noun, so the shared

@@ -277,9 +277,6 @@ You pick up the ruby box.
 [ DAMP DUNGEON                                         Score: 140  Moves: 29 ]
 Nothing happens.
 
-> score
-Your score is 140 (out of 785 possible). You have visited 10 locations (out of 49 in the game)
-
 > open door
 [ SMALL ROOM                                           Score: 155  Moves: 30 ]
 
@@ -337,11 +334,70 @@ TIRE OF DANCING AND DROP THE LUTE.
 [ AMON RE'S ROOM.                                      Score: 253  Moves: 36 ]
 You pick up the beautiful lute.
 
-> score
-Your score is 253 (out of 785 possible). You have visited 13 locations (out of 49 in the game)
+> smile
+[ AMON RE'S ROOM.                                      Score: 253  Moves: 37 ]
+
+SUDDENLY A HUGE GRIN CREEPS ONTO YOUR FACE. YOU SMILE FOR AWHILE AND YOUR
+CHEEKS BEGIN TO ACHE, SO YOU STOP.
+
+> smile
+[ AMON RE'S ROOM.                                      Score: 253  Moves: 38 ]
+
+SUDDENLY A HUGE GRIN CREEPS ONTO YOUR FACE. YOU SMILE FOR AWHILE AND YOUR
+CHEEKS BEGIN TO ACHE, SO YOU STOP.
+
+> smile
+[ AMON RE'S ROOM.                                      Score: 253  Moves: 39 ]
+
+SUDDENLY A HUGE GRIN CREEPS ONTO YOUR FACE. YOU SMILE FOR AWHILE AND YOUR
+CHEEKS BEGIN TO ACHE, SO YOU STOP.
+
+> smile
+[ AMON RE'S ROOM.                                      Score: 278  Moves: 40 ]
+
+SUDDENLY A HORRISONANT GALLINIPPER COMES BUZZING INTO THE ROOM.  IT WILL NOT
+LEAVE YOU ALONE, JUST KEEPS BUZZING AROUND YOUR HEAD.
+SUDDENLY A HUGE GRIN CREEPS ONTO YOUR FACE. YOU SMILE FOR AWHILE AND YOUR
+CHEEKS BEGIN TO ACHE, SO YOU STOP.
+
+> kill gallinipper with swatter
+[ AMON RE'S ROOM.                                      Score: 268  Moves: 41 ]
+
+A BILDAD HOPS INTO THE ROOM BEHIND YOU. HE LOOKS RATHER HUNGRY.
+YOU SWAT AT THE BUG WITH YOUR TRUSTY FLY SWATTER, MISSING IT.  IT DIVES
+AND ZOOMS AROUND YOUR HEAD MAKING LOUD BUZZING NOISES.  IT'S VERY DEAFENING.
+IT PERCHES ITSELF ON THE WALL JUST ABOVE YOUR HEAD.  AHA!! FINALLY YOU GET
+A CHANCE AT THE THING AND SWAT IT WITH THE FLY SWATTER.  ITS GUTS ARE NOW
+RUNNING DOWN THE WALL. THAT THING SURE HAD A LOT OF GUTS.
+
+> kill bildad with gold box
+[ AMON RE'S ROOM.                                      Score: 268  Moves: 42 ]
+You kill the bildad; it vanishes in a cloud of red smoke.
+
+> get gold box
+[ AMON RE'S ROOM.                                      Score: 268  Moves: 43 ]
+You pick up the gold box.
+
+> smile
+[ AMON RE'S ROOM.                                      Score: 268  Moves: 44 ]
+
+SUDDENLY A HUGE GRIN CREEPS ONTO YOUR FACE. YOU SMILE FOR AWHILE AND YOUR
+CHEEKS BEGIN TO ACHE, SO YOU STOP.
+
+> smile
+[ AMON RE'S ROOM.                                      Score: 268  Moves: 45 ]
+
+SUDDENLY A HUGE GRIN CREEPS ONTO YOUR FACE. YOU SMILE FOR AWHILE AND YOUR
+CHEEKS BEGIN TO ACHE, SO YOU STOP.
+
+> smile
+[ AMON RE'S ROOM.                                      Score: 268  Moves: 46 ]
+
+SUDDENLY A HUGE GRIN CREEPS ONTO YOUR FACE. YOU SMILE FOR AWHILE AND YOUR
+CHEEKS BEGIN TO ACHE, SO YOU STOP.
 
 > open red door
-[ BOTTOM OF STAIRS                                     Score: 250  Moves: 37 ]
+[ BOTTOM OF STAIRS                                     Score: 265  Moves: 47 ]
 
 THE RED DOOR SWINGS OPEN SOUNDLESSLY AND YOU PASS THROUGH INTO THE NEXT ROOM.
 THE DOOR CLOSES SWIFTLY BEHIND YOU.
@@ -351,32 +407,29 @@ YOU ARE AT THE BOTTOM OF A SET OF NARROW STAIRS. THEY LOOK VERY STEEP.
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
 > u
-[ BOTTOM OF STAIRS                                     Score: 275  Moves: 38 ]
+[ BOTTOM OF STAIRS                                     Score: 285  Moves: 48 ]
 
+YOU'VE DROPPED YOUR LAMP ON THE GROUND.  NOW IT'S ALL FULL OF DIRT AND DUST.
 SUDDENLY A HORRISONANT GALLINIPPER COMES BUZZING INTO THE ROOM.  IT WILL NOT
 LEAVE YOU ALONE, JUST KEEPS BUZZING AROUND YOUR HEAD.
 The gallinipper blocks your way.
 
 > kill gallinipper with swatter
-[ BOTTOM OF STAIRS                                     Score: 265  Moves: 39 ]
+[ BOTTOM OF STAIRS                                     Score: 275  Moves: 49 ]
 
-A BILDAD HOPS INTO THE ROOM BEHIND YOU. HE LOOKS RATHER HUNGRY.
 YOU SWAT AT THE BUG WITH YOUR TRUSTY FLY SWATTER, MISSING IT.  IT DIVES
 AND ZOOMS AROUND YOUR HEAD MAKING LOUD BUZZING NOISES.  IT'S VERY DEAFENING.
 IT PERCHES ITSELF ON THE WALL JUST ABOVE YOUR HEAD.  AHA!! FINALLY YOU GET
 A CHANCE AT THE THING AND SWAT IT WITH THE FLY SWATTER.  ITS GUTS ARE NOW
 RUNNING DOWN THE WALL. THAT THING SURE HAD A LOT OF GUTS.
 
-> kill bildad with gold box
-[ BOTTOM OF STAIRS                                     Score: 265  Moves: 40 ]
-You kill the bildad; it vanishes in a cloud of red smoke.
+> clean lamp
+[ BOTTOM OF STAIRS                                     Score: 280  Moves: 50 ]
 
-> get gold box
-[ BOTTOM OF STAIRS                                     Score: 265  Moves: 41 ]
-You pick up the gold box.
+YOU CLEAN THE LAMP TIL IT SHINES.
 
 > u
-[ MIDDLE OF STAIRS                                     Score: 275  Moves: 42 ]
+[ MIDDLE OF STAIRS                                     Score: 290  Moves: 51 ]
 
 THE STAIRS GO UP AND DOWN FROM HERE.
    THERE IS A SMALL GREEN DOOR IN THE EASTERN WALL.
@@ -384,43 +437,18 @@ THE STAIRS GO UP AND DOWN FROM HERE.
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
 > get turquoise
-[ MIDDLE OF STAIRS                                     Score: 275  Moves: 43 ]
+[ MIDDLE OF STAIRS                                     Score: 290  Moves: 52 ]
 You pick up the large turquoise.
 
 > d
-[ BOTTOM OF STAIRS                                     Score: 275  Moves: 44 ]
+[ BOTTOM OF STAIRS                                     Score: 290  Moves: 53 ]
 
 YOU ARE AT THE BOTTOM OF A SET OF NARROW STAIRS. THEY LOOK VERY STEEP.
    THERE IS A BLUE DOOR ON THE EAST WALL.
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
 > w
-[ BOTTOM OF STAIRS                                     Score: 300  Moves: 45 ]
-
-SUDDENLY A HORRISONANT GALLINIPPER COMES BUZZING INTO THE ROOM.  IT WILL NOT
-LEAVE YOU ALONE, JUST KEEPS BUZZING AROUND YOUR HEAD.
-A BILDAD HOPS INTO THE ROOM BEHIND YOU. HE LOOKS RATHER HUNGRY.
-The gallinipper blocks your way.
-
-> kill bildad with gold box
-[ BOTTOM OF STAIRS                                     Score: 300  Moves: 46 ]
-You kill the bildad; it vanishes in a cloud of red smoke.
-
-> get gold box
-[ BOTTOM OF STAIRS                                     Score: 300  Moves: 47 ]
-You pick up the gold box.
-
-> kill gallinipper with swatter
-[ BOTTOM OF STAIRS                                     Score: 290  Moves: 48 ]
-
-YOU SWAT AT THE BUG WITH YOUR TRUSTY FLY SWATTER, MISSING IT.  IT DIVES
-AND ZOOMS AROUND YOUR HEAD MAKING LOUD BUZZING NOISES.  IT'S VERY DEAFENING.
-IT PERCHES ITSELF ON THE WALL JUST ABOVE YOUR HEAD.  AHA!! FINALLY YOU GET
-A CHANCE AT THE THING AND SWAT IT WITH THE FLY SWATTER.  ITS GUTS ARE NOW
-RUNNING DOWN THE WALL. THAT THING SURE HAD A LOT OF GUTS.
-
-> w
-[ SMALL ROOM                                           Score: 295  Moves: 49 ]
+[ SMALL ROOM                                           Score: 295  Moves: 54 ]
 
 THIS ROOM IS RATHER SMALL.  IN THE CORNER THERE IS WATER RUNNING DOWN THE WALL
 INTO A SMALL POOL. THERE IS A BIG HOLE HERE, IT SOUNDS LIKE SOMETHING IS DOWN
@@ -430,7 +458,7 @@ THERE IN THE DARK.
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
 > n
-[ ANTECHAMBER                                          Score: 292  Moves: 50 ]
+[ ANTECHAMBER                                          Score: 292  Moves: 55 ]
 
 YOU ARE IN THE ANTECHAMBER.  YOU CAN SEE THE ENTRANCE TO THE KING'S BURIAL
 CHAMBER AHEAD OF YOU.
@@ -438,7 +466,23 @@ CHAMBER AHEAD OF YOU.
    THERE ARE TWO PHARAOH HOUNDS HERE.
 
 > n
-[ TOMB ENTRANCE                                        Score: 315  Moves: 51 ]
+[ TOMB ENTRANCE                                        Score: 261  Moves: 56 ]
+
+SUDDENLY A NOBBLER SLIPS UP BEHIND YOU AND TAKES SOME OF YOUR THINGS.  HE RUNS
+OFF INTO THE DARK LAUGHING AND DISAPPEARS WITH YOUR TREASURES.
+YOU ARE NOW LEFT WITH ONLY THESE THINGS:
+
+You're carrying:
+   silver sword
+   dusty cobwebs
+   gold box
+   gold key
+   old eolith
+   beautiful lute
+   shiny brass lamp (Providing light)
+   green key
+   large turquoise
+   fly swatter
 
 THE DOORWAY IS SURROUNDED BY GOLD AND BRASS SCROLLWORK AND PICTURES OF THE
 ANCIENT PHARAOHS AND VARIOUS BRAVE DEEDS DONE DURING THEIR LIFETIMES.
@@ -446,18 +490,89 @@ ANCIENT PHARAOHS AND VARIOUS BRAVE DEEDS DONE DURING THEIR LIFETIMES.
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
 > get snake
-[ TOMB ENTRANCE                                        Score: 315  Moves: 52 ]
+[ TOMB ENTRANCE                                        Score: 261  Moves: 57 ]
 You pick up the dead snake.
 
-> n
-[ TOMB ENTRANCE                                        Score: 340  Moves: 53 ]
+> e
+[ ANNEX                                                Score: 318  Moves: 58 ]
 
+THE ANNEX IS A VERY SMALL ROOM. IT IS PAINTED WITH PICTURES OF THE KING'S
+GARDENS.
+   THE KING'S THRONE IS HERE. (  near the far wall )
+   THERE IS AN ALABASTER CUP HERE.
+   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
+   THERE IS A LARGE STONE LION HERE.
+   THERE IS A SECOND STONE LION HERE.
+
+> kill stone lion with eolith
+[ ANNEX                                                Score: 293  Moves: 59 ]
+You kill the lion; it vanishes in a cloud of red smoke.
+
+> get eolith
+[ ANNEX                                                Score: 293  Moves: 60 ]
+You pick up the old eolith.
+
+> kill second lion with eolith
+[ ANNEX                                                Score: 268  Moves: 61 ]
+You kill the lion; it vanishes in a cloud of red smoke.
+
+> get eolith
+[ ANNEX                                                Score: 268  Moves: 62 ]
+You pick up the old eolith.
+
+> get cup
+[ ANNEX                                                Score: 268  Moves: 63 ]
+You pick up the alabaster cup.
+
+> w
+[ TOMB ENTRANCE                                        Score: 243  Moves: 64 ]
+
+SUDDENLY A NOBBLER SLIPS UP BEHIND YOU AND TAKES SOME OF YOUR THINGS.  HE RUNS
+OFF INTO THE DARK LAUGHING AND DISAPPEARS WITH YOUR TREASURES.
+YOU ARE NOW LEFT WITH ONLY THESE THINGS:
+
+You're carrying:
+   silver sword
+   dusty cobwebs
+   gold box
+   gold key
+   old eolith
+   beautiful lute
+   alabaster cup
+   shiny brass lamp (Providing light)
+   green key
+   large turquoise
+   fly swatter
+
+THE DOORWAY IS SURROUNDED BY GOLD AND BRASS SCROLLWORK AND PICTURES OF THE
+ANCIENT PHARAOHS AND VARIOUS BRAVE DEEDS DONE DURING THEIR LIFETIMES.
+   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
+
+> n
+[ TOMB ENTRANCE                                        Score: 268  Moves: 65 ]
+
+SUDDENLY A NOBBLER SLIPS UP BEHIND YOU AND TAKES SOME OF YOUR THINGS.  HE RUNS
+OFF INTO THE DARK LAUGHING AND DISAPPEARS WITH YOUR TREASURES.
+YOU ARE NOW LEFT WITH ONLY THESE THINGS:
+
+You're carrying:
+   silver sword
+   dusty cobwebs
+   gold box
+   gold key
+   old eolith
+   beautiful lute
+   alabaster cup
+   shiny brass lamp (Providing light)
+   green key
+   large turquoise
+   fly swatter
 SUDDENLY A HORRISONANT GALLINIPPER COMES BUZZING INTO THE ROOM.  IT WILL NOT
 LEAVE YOU ALONE, JUST KEEPS BUZZING AROUND YOUR HEAD.
 The gallinipper blocks your way.
 
 > kill gallinipper with swatter
-[ TOMB ENTRANCE                                        Score: 330  Moves: 54 ]
+[ TOMB ENTRANCE                                        Score: 258  Moves: 66 ]
 
 YOU SWAT AT THE BUG WITH YOUR TRUSTY FLY SWATTER, MISSING IT.  IT DIVES
 AND ZOOMS AROUND YOUR HEAD MAKING LOUD BUZZING NOISES.  IT'S VERY DEAFENING.
@@ -466,7 +581,7 @@ A CHANCE AT THE THING AND SWAT IT WITH THE FLY SWATTER.  ITS GUTS ARE NOW
 RUNNING DOWN THE WALL. THAT THING SURE HAD A LOT OF GUTS.
 
 > n
-[ BURIAL CHAMBER                                       Score: 402  Moves: 55 ]
+[ BURIAL CHAMBER                                       Score: 330  Moves: 67 ]
 
 THIS IS WHERE KING RURONUN KUKEDUDINUNINUNGUG WAS INTERRED.  THE ROOM IS
 LAVISHLY FURNISHED IN THE STYLE OF THE TIME.
@@ -483,93 +598,26 @@ LAVISHLY FURNISHED IN THE STYLE OF THE TIME.
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
 > get red jar
-[ BURIAL CHAMBER                                       Score: 402  Moves: 56 ]
+[ BURIAL CHAMBER                                       Score: 330  Moves: 68 ]
 You pick up the red jar.
 
 > get blue jar
-[ BURIAL CHAMBER                                       Score: 402  Moves: 57 ]
+[ BURIAL CHAMBER                                       Score: 330  Moves: 69 ]
 You pick up the blue jar.
 
 > get green jar
-[ BURIAL CHAMBER                                       Score: 402  Moves: 58 ]
+[ BURIAL CHAMBER                                       Score: 330  Moves: 70 ]
 You pick up the green jar.
 
 > s
-[ TOMB ENTRANCE                                        Score: 370  Moves: 59 ]
+[ TOMB ENTRANCE                                        Score: 298  Moves: 71 ]
 
 THE DOORWAY IS SURROUNDED BY GOLD AND BRASS SCROLLWORK AND PICTURES OF THE
 ANCIENT PHARAOHS AND VARIOUS BRAVE DEEDS DONE DURING THEIR LIFETIMES.
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
 > d
-[ GAME ROOM                                            Score: 377  Moves: 60 ]
-
-THIS WAS THE GAME ROOM.  THERE ARE PAINTINGS OF THE KING AND QUEEN PLAYING
-VARIOUS GAMES ON THE WALLS.
-   THERE IS A SENET GAME HERE.
-   THERE IS A SKELETON HERE. HIS TEETH ARE CHATTERING.
-   THERE ARE SOME GAME PIECES HERE. (  on the table )
-   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-
-> w
-[ DINING ROOM                                          Score: 378  Moves: 61 ]
-
-IT IS LIKE ANY OTHER LARGE DINING ROOM.
-   THERE IS SOME WINE HERE. (  on the table )
-   THERE IS SOME FOOD HERE. (  on the table )
-   THERE IS A WOODEN TABLE HERE.
-   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-   THE BEAUTIFUL ISIS IS HERE.
-
-> attack isis with cobwebs
-[ DINING ROOM                                          Score: 398  Moves: 62 ]
-
-YOU THROW THE COBWEBS OVER ISIS AND THEY ENFOLD HER AND SPIN AROUND TIL THERE
-IS NOTHING LEFT BUT A FEW WISPS OF BLUE SMOKE WHICH QUICKLY DISAPPEAR.
-
-> e
-[ GAME ROOM                                            Score: 400  Moves: 63 ]
-
-YOU'VE DROPPED YOUR LAMP ON THE GROUND.  NOW IT'S ALL FULL OF DIRT AND DUST.
-
-It is dark. You can't see anything.
-
-> clean lamp
-[ GAME ROOM                                            Score: 405  Moves: 64 ]
-
-YOU CLEAN THE LAMP TIL IT SHINES.
-
-> u
-[ TOMB ENTRANCE                                        Score: 398  Moves: 65 ]
-
-THE DOORWAY IS SURROUNDED BY GOLD AND BRASS SCROLLWORK AND PICTURES OF THE
-ANCIENT PHARAOHS AND VARIOUS BRAVE DEEDS DONE DURING THEIR LIFETIMES.
-   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-
-> s
-[ ANTECHAMBER                                          Score: 400  Moves: 66 ]
-
-YOU ARE IN THE ANTECHAMBER.  YOU CAN SEE THE ENTRANCE TO THE KING'S BURIAL
-CHAMBER AHEAD OF YOU.
-   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-   THERE ARE TWO PHARAOH HOUNDS HERE.
-
-> e
-[ EMBALMING CHAMBER                                    Score: 404  Moves: 67 ]
-
-IT LOOKS LIKE ANY OTHER MORGUE.  THERE IS A STAIRWAY HERE. THERE IS LIGHT AT
-THE TOP.
-   THE EMBALMING TABLE IS HERE (  center of the room )
-   THERE ARE SOME EMBALMING TOOLS HERE. (  on the table )
-   THERE IS A SHARP FID HERE (  on the table )
-   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-
-> get tools
-[ EMBALMING CHAMBER                                    Score: 404  Moves: 68 ]
-You pick up the embalming tools.
-
-> get fid
-[ EMBALMING CHAMBER                                    Score: 325  Moves: 69 ]
+[ GAME ROOM                                            Score: 305  Moves: 72 ]
 
 SUDDENLY A NOBBLER SLIPS UP BEHIND YOU AND TAKES SOME OF YOUR THINGS.  HE RUNS
 OFF INTO THE DARK LAUGHING AND DISAPPEARS WITH YOUR TREASURES.
@@ -582,36 +630,105 @@ You're carrying:
    gold key
    old eolith
    beautiful lute
-   embalming tools
    red jar
       THE KING'S BRAINS ARE HERE. (in the jar)
    blue jar
       THE KING'S HEART IS HERE. (in the jar)
    green jar
       THE KING'S LUNGS ARE HERE. (in the jar)
+   alabaster cup
    shiny brass lamp (Providing light)
    green key
    large turquoise
    fly swatter
-You pick up the sharp fid.
 
-> e
-[ CAT ROOM                                             Score: 328  Moves: 70 ]
-
-THIS ROOM HAS THE SMELL OF CATS.  IT MAKES YOU SNEEZE.
+THIS WAS THE GAME ROOM.  THERE ARE PAINTINGS OF THE KING AND QUEEN PLAYING
+VARIOUS GAMES ON THE WALLS.
+   THERE IS A SENET GAME HERE.
+   THERE IS A SKELETON HERE. HIS TEETH ARE CHATTERING.
+   THERE ARE SOME GAME PIECES HERE. (  on the table )
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-   THERE ARE A LOT OF BLACK CATS IN HERE.
+
+> get pieces
+[ GAME ROOM                                            Score: 305  Moves: 73 ]
+You pick up the game pieces.
 
 > w
-[ EMBALMING CHAMBER                                    Score: 325  Moves: 71 ]
+[ DINING ROOM                                          Score: 310  Moves: 74 ]
+
+IT IS LIKE ANY OTHER LARGE DINING ROOM.
+   THERE IS SOME WINE HERE. (  on the table )
+   THERE IS SOME FOOD HERE. (  on the table )
+   THERE IS A WOODEN TABLE HERE.
+   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
+   THE BEAUTIFUL ISIS IS HERE.
+
+> attack isis with cobwebs
+[ DINING ROOM                                          Score: 330  Moves: 75 ]
+
+YOU THROW THE COBWEBS OVER ISIS AND THEY ENFOLD HER AND SPIN AROUND TIL THERE
+IS NOTHING LEFT BUT A FEW WISPS OF BLUE SMOKE WHICH QUICKLY DISAPPEAR.
+
+> e
+[ GAME ROOM                                            Score: 333  Moves: 76 ]
+
+THIS WAS THE GAME ROOM.  THERE ARE PAINTINGS OF THE KING AND QUEEN PLAYING
+VARIOUS GAMES ON THE WALLS.
+   THERE IS A SENET GAME HERE.
+   THERE IS A SKELETON HERE. HIS TEETH ARE CHATTERING.
+   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
+
+> u
+[ TOMB ENTRANCE                                        Score: 330  Moves: 77 ]
+
+THE DOORWAY IS SURROUNDED BY GOLD AND BRASS SCROLLWORK AND PICTURES OF THE
+ANCIENT PHARAOHS AND VARIOUS BRAVE DEEDS DONE DURING THEIR LIFETIMES.
+   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
+
+> s
+[ ANTECHAMBER                                          Score: 327  Moves: 78 ]
+
+YOU'VE DROPPED YOUR LAMP ON THE GROUND.  NOW IT'S ALL FULL OF DIRT AND DUST.
+
+It is dark. You can't see anything.
+
+> clean lamp
+[ ANTECHAMBER                                          Score: 332  Moves: 79 ]
+
+YOU CLEAN THE LAMP TIL IT SHINES.
+
+> e
+[ EMBALMING CHAMBER                                    Score: 336  Moves: 80 ]
 
 IT LOOKS LIKE ANY OTHER MORGUE.  THERE IS A STAIRWAY HERE. THERE IS LIGHT AT
 THE TOP.
    THE EMBALMING TABLE IS HERE (  center of the room )
+   THERE ARE SOME EMBALMING TOOLS HERE. (  on the table )
+   THERE IS A SHARP FID HERE (  on the table )
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
+> get tools
+[ EMBALMING CHAMBER                                    Score: 361  Moves: 81 ]
+
+SUDDENLY A HORRISONANT GALLINIPPER COMES BUZZING INTO THE ROOM.  IT WILL NOT
+LEAVE YOU ALONE, JUST KEEPS BUZZING AROUND YOUR HEAD.
+You pick up the embalming tools.
+
+> kill gallinipper with swatter
+[ EMBALMING CHAMBER                                    Score: 351  Moves: 82 ]
+
+YOU SWAT AT THE BUG WITH YOUR TRUSTY FLY SWATTER, MISSING IT.  IT DIVES
+AND ZOOMS AROUND YOUR HEAD MAKING LOUD BUZZING NOISES.  IT'S VERY DEAFENING.
+IT PERCHES ITSELF ON THE WALL JUST ABOVE YOUR HEAD.  AHA!! FINALLY YOU GET
+A CHANCE AT THE THING AND SWAT IT WITH THE FLY SWATTER.  ITS GUTS ARE NOW
+RUNNING DOWN THE WALL. THAT THING SURE HAD A LOT OF GUTS.
+
+> get fid
+[ EMBALMING CHAMBER                                    Score: 351  Moves: 83 ]
+You pick up the sharp fid.
+
 > w
-[ ANTECHAMBER                                          Score: 327  Moves: 72 ]
+[ ANTECHAMBER                                          Score: 353  Moves: 84 ]
 
 YOU ARE IN THE ANTECHAMBER.  YOU CAN SEE THE ENTRANCE TO THE KING'S BURIAL
 CHAMBER AHEAD OF YOU.
@@ -619,18 +736,14 @@ CHAMBER AHEAD OF YOU.
    THERE ARE TWO PHARAOH HOUNDS HERE.
 
 > d
-[ NARROW CHAMBER                                       Score: 325  Moves: 73 ]
+[ NARROW CHAMBER                                       Score: 351  Moves: 85 ]
 
 THIS NARROW CHAMBER IS AT THE END OF A HALLWAY.
    THERE IS A FLASK OF OIL HERE. (  in front of you )
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
-> get all
-[ NARROW CHAMBER                                       Score: 325  Moves: 74 ]
-You pick up the fragrant oil.
-
 > e
-[ NARROW LEDGE                                         Score: 337  Moves: 75 ]
+[ NARROW LEDGE                                         Score: 363  Moves: 86 ]
 
 YOU ARE STANDING ON A VERY NARROW LEDGE. BEYOND THE LEDGE THERE IS A CHASM
 ABOUT FOUR FEET ACROSS.  ON THE OTHER SIDE OF THE CHASM THERE IS FAINT LIGHT,
@@ -641,42 +754,18 @@ FALSE MOVE AND YOU FALL INTO THE DARKNESS BELOW.
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
 > get bloodstone
-[ NARROW LEDGE                                         Score: 337  Moves: 76 ]
-
-SUDDENLY A NOBBLER SLIPS UP BEHIND YOU AND TAKES SOME OF YOUR THINGS.  HE RUNS
-OFF INTO THE DARK LAUGHING AND DISAPPEARS WITH YOUR TREASURES.
-YOU ARE NOW LEFT WITH ONLY THESE THINGS:
-
-You're carrying:
-   silver sword
-   dusty cobwebs
-   gold box
-   gold key
-   old eolith
-   beautiful lute
-   embalming tools
-   sharp fid
-   red jar
-      THE KING'S BRAINS ARE HERE. (in the jar)
-   blue jar
-      THE KING'S HEART IS HERE. (in the jar)
-   green jar
-      THE KING'S LUNGS ARE HERE. (in the jar)
-   shiny brass lamp (Providing light)
-   fragrant oil
-   green key
-   large turquoise
-   fly swatter
+[ NARROW LEDGE                                         Score: 363  Moves: 87 ]
 You pick up the small bloodstone.
 
 > w
-[ NARROW CHAMBER                                       Score: 337  Moves: 77 ]
+[ NARROW CHAMBER                                       Score: 363  Moves: 88 ]
 
 THIS NARROW CHAMBER IS AT THE END OF A HALLWAY.
+   THERE IS A FLASK OF OIL HERE. (  in front of you )
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
 > u
-[ ANTECHAMBER                                          Score: 339  Moves: 78 ]
+[ ANTECHAMBER                                          Score: 365  Moves: 89 ]
 
 YOU ARE IN THE ANTECHAMBER.  YOU CAN SEE THE ENTRANCE TO THE KING'S BURIAL
 CHAMBER AHEAD OF YOU.
@@ -684,33 +773,23 @@ CHAMBER AHEAD OF YOU.
    THERE ARE TWO PHARAOH HOUNDS HERE.
 
 > s
-[ SMALL ROOM                                           Score: 342  Moves: 79 ]
+[ ANTECHAMBER                                          Score: 390  Moves: 90 ]
 
-SUDDENLY A NOBBLER SLIPS UP BEHIND YOU AND TAKES SOME OF YOUR THINGS.  HE RUNS
-OFF INTO THE DARK LAUGHING AND DISAPPEARS WITH YOUR TREASURES.
-YOU ARE NOW LEFT WITH ONLY THESE THINGS:
+SUDDENLY A HORRISONANT GALLINIPPER COMES BUZZING INTO THE ROOM.  IT WILL NOT
+LEAVE YOU ALONE, JUST KEEPS BUZZING AROUND YOUR HEAD.
+The gallinipper blocks your way.
 
-You're carrying:
-   silver sword
-   dusty cobwebs
-   gold box
-   gold key
-   old eolith
-   beautiful lute
-   embalming tools
-   sharp fid
-   red jar
-      THE KING'S BRAINS ARE HERE. (in the jar)
-   blue jar
-      THE KING'S HEART IS HERE. (in the jar)
-   green jar
-      THE KING'S LUNGS ARE HERE. (in the jar)
-   shiny brass lamp (Providing light)
-   fragrant oil
-   green key
-   large turquoise
-   small bloodstone
-   fly swatter
+> kill gallinipper with swatter
+[ ANTECHAMBER                                          Score: 380  Moves: 91 ]
+
+YOU SWAT AT THE BUG WITH YOUR TRUSTY FLY SWATTER, MISSING IT.  IT DIVES
+AND ZOOMS AROUND YOUR HEAD MAKING LOUD BUZZING NOISES.  IT'S VERY DEAFENING.
+IT PERCHES ITSELF ON THE WALL JUST ABOVE YOUR HEAD.  AHA!! FINALLY YOU GET
+A CHANCE AT THE THING AND SWAT IT WITH THE FLY SWATTER.  ITS GUTS ARE NOW
+RUNNING DOWN THE WALL. THAT THING SURE HAD A LOT OF GUTS.
+
+> s
+[ SMALL ROOM                                           Score: 383  Moves: 92 ]
 
 THIS ROOM IS RATHER SMALL.  IN THE CORNER THERE IS WATER RUNNING DOWN THE WALL
 INTO A SMALL POOL. THERE IS A BIG HOLE HERE, IT SOUNDS LIKE SOMETHING IS DOWN
@@ -720,7 +799,7 @@ THERE IN THE DARK.
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
 
 > d
-[ SOWIE                                                Score: 370  Moves: 80 ]
+[ SOWIE                                                Score: 411  Moves: 93 ]
 
 THIS PLACE ALMOST LOOKS LIKE THE OLD BASEMENT UNDER YOUR GRANDMOTHER'S PORCH.
 SO... NOW THAT YOU'VE CRAWLED DOWN HERE, WHAT ARE YOU GOING TO DO?
@@ -729,11 +808,11 @@ SO... NOW THAT YOU'VE CRAWLED DOWN HERE, WHAT ARE YOU GOING TO DO?
    LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
 
 > get kex
-[ SOWIE                                                Score: 370  Moves: 81 ]
+[ SOWIE                                                Score: 411  Moves: 94 ]
 You pick up the dried kex.
 
 > u
-[ SMALL ROOM                                           Score: 375  Moves: 82 ]
+[ SMALL ROOM                                           Score: 416  Moves: 95 ]
 
 THIS ROOM IS RATHER SMALL.  IN THE CORNER THERE IS WATER RUNNING DOWN THE WALL
 INTO A SMALL POOL. THERE IS A BIG HOLE HERE, IT SOUNDS LIKE SOMETHING IS DOWN
@@ -744,7 +823,7 @@ THERE IN THE DARK.
    LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
 
 > w
-[ WET HALLWAY                                          Score: 397  Moves: 83 ]
+[ WET HALLWAY                                          Score: 438  Moves: 96 ]
 
 YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
 15 INCHES OF WATER HERE.
@@ -753,15 +832,15 @@ YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
    THERE ARE SOME MINUSCULE CROCODILES HERE SNAPPING AT YOUR ANKLES.
 
 > kill crocs with kex
-[ WET HALLWAY                                          Score: 372  Moves: 84 ]
+[ WET HALLWAY                                          Score: 413  Moves: 97 ]
 You kill the crocs; it vanishes in a cloud of red smoke.
 
 > get kex
-[ WET HALLWAY                                          Score: 372  Moves: 85 ]
+[ WET HALLWAY                                          Score: 413  Moves: 98 ]
 You pick up the dried kex.
 
 > w
-[ WET HALLWAY                                          Score: 374  Moves: 86 ]
+[ WET HALLWAY                                          Score: 415  Moves: 99 ]
 
 YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
 15 INCHES OF WATER HERE.
@@ -769,33 +848,7 @@ YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
    LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
 
 > w
-[ BOTTOM OF LADDER                                     Score: 379  Moves: 87 ]
-
-SUDDENLY A NOBBLER SLIPS UP BEHIND YOU AND TAKES SOME OF YOUR THINGS.  HE RUNS
-OFF INTO THE DARK LAUGHING AND DISAPPEARS WITH YOUR TREASURES.
-YOU ARE NOW LEFT WITH ONLY THESE THINGS:
-
-You're carrying:
-   silver sword
-   dusty cobwebs
-   gold box
-   gold key
-   old eolith
-   beautiful lute
-   embalming tools
-   sharp fid
-   red jar
-      THE KING'S BRAINS ARE HERE. (in the jar)
-   blue jar
-      THE KING'S HEART IS HERE. (in the jar)
-   green jar
-      THE KING'S LUNGS ARE HERE. (in the jar)
-   shiny brass lamp (Providing light)
-   fragrant oil
-   green key
-   large turquoise
-   small bloodstone
-   fly swatter
+[ BOTTOM OF LADDER                                    Score: 440  Moves: 100 ]
 
 YOU ARE AT THE BOTTOM OF A LONG LADDER.  IS GOES UP INTO A VERY NARROW
 SHAFT.  DIM LIGHT CAN BE SEEM AT THE TOP.
@@ -804,18 +857,11 @@ SHAFT.  DIM LIGHT CAN BE SEEM AT THE TOP.
    LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
 
 > get opal
-[ BOTTOM OF LADDER                                     Score: 374  Moves: 88 ]
-
-YOU'VE DROPPED YOUR LAMP ON THE GROUND.  NOW IT'S ALL FULL OF DIRT AND DUST.
+[ BOTTOM OF LADDER                                    Score: 440  Moves: 101 ]
 You pick up the beautiful opal.
 
-> clean lamp
-[ BOTTOM OF LADDER                                     Score: 379  Moves: 89 ]
-
-YOU CLEAN THE LAMP TIL IT SHINES.
-
 > s
-[ DOORWAY                                              Score: 407  Moves: 90 ]
+[ DOORWAY                                             Score: 468  Moves: 102 ]
 
 IT IS THE LIBRARY DOORWAY.
    THERE ARE SOME OLD SANDALS HERE. (  in the doorway )
@@ -824,74 +870,7 @@ IT IS THE LIBRARY DOORWAY.
    THERE IS A SQUAMOUS HUMGRUFFIN HERE.
 
 > kill humgruffin with sword
-[ DOORWAY                                              Score: 382  Moves: 91 ]
-You kill the humgruffin; it vanishes in a cloud of red smoke.
-
-> get sword
-[ DOORWAY                                              Score: 382  Moves: 92 ]
-You pick up the silver sword.
-
-> get sandals
-[ DOORWAY                                              Score: 382  Moves: 93 ]
-You pick up the old sandals.
-
-> e
-[ LIBRARY                                              Score: 437  Moves: 94 ]
-
-YOU ARE IN WHAT WAS ONCE THE ROYAL HIGH PRIEST'S LIBRARY.
-   THERE IS AN OLD BOOK HERE. (  in thoth's hand )
-   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
-   THOTH IS HERE.
-
-> give sandals to thoth
-[ LIBRARY                                              Score: 464  Moves: 95 ]
-
-YOU GIVE THE SANDALS TO THOTH.  HE PUTS THEM ON HIS BARE FEET AND SMILES.
-THOTH GIVES YOU THE BOOK AS A GESTURE OF THANKS.
-
-> w
-[ DOORWAY                                              Score: 464  Moves: 96 ]
-
-IT IS THE LIBRARY DOORWAY.
-   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
-
-> n
-[ BOTTOM OF LADDER                                     Score: 464  Moves: 97 ]
-
-YOU ARE AT THE BOTTOM OF A LONG LADDER.  IS GOES UP INTO A VERY NARROW
-SHAFT.  DIM LIGHT CAN BE SEEM AT THE TOP.
-   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
-
-> u
-[ TOP OF LADDER                                        Score: 465  Moves: 98 ]
-
-YOU ARE AT THE TOP OF THE LADDER.  IT IS LIGHT HERE.
-   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
-   THERE IS A BABY MONKEY HERE
-
-> e
-[ CHEST ROOM                                           Score: 472  Moves: 99 ]
-
-THIS ROOM IS VERY PLAIN.
-   THERE IS A GREEN CHEST HERE.
-   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
-   THERE IS A BABY MONKEY HERE
-
-> w
-[ TOP OF LADDER                                       Score: 467  Moves: 100 ]
-
-YOU ARE AT THE TOP OF THE LADDER.  IT IS LIGHT HERE.
-   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
-   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
-   THERE IS A BABY MONKEY HERE
-
-> d
-[ BOTTOM OF LADDER                                    Score: 407  Moves: 101 ]
+[ DOORWAY                                             Score: 408  Moves: 103 ]
 
 SUDDENLY A NOBBLER SLIPS UP BEHIND YOU AND TAKES SOME OF YOUR THINGS.  HE RUNS
 OFF INTO THE DARK LAUGHING AND DISAPPEARS WITH YOUR TREASURES.
@@ -912,12 +891,98 @@ You're carrying:
       THE KING'S HEART IS HERE. (in the jar)
    green jar
       THE KING'S LUNGS ARE HERE. (in the jar)
+   alabaster cup
    shiny brass lamp (Providing light)
-   fragrant oil
    green key
+   game pieces
    large turquoise
    small bloodstone
    fly swatter
+You kill the humgruffin; it vanishes in a cloud of red smoke.
+
+> get sword
+[ DOORWAY                                             Score: 408  Moves: 104 ]
+You pick up the silver sword.
+
+> get sandals
+[ DOORWAY                                             Score: 408  Moves: 105 ]
+You pick up the old sandals.
+
+> e
+[ LIBRARY                                             Score: 463  Moves: 106 ]
+
+YOU ARE IN WHAT WAS ONCE THE ROYAL HIGH PRIEST'S LIBRARY.
+   THERE IS AN OLD BOOK HERE. (  in thoth's hand )
+   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
+   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
+   THOTH IS HERE.
+
+> give sandals to thoth
+[ LIBRARY                                             Score: 490  Moves: 107 ]
+
+YOU GIVE THE SANDALS TO THOTH.  HE PUTS THEM ON HIS BARE FEET AND SMILES.
+THOTH GIVES YOU THE BOOK AS A GESTURE OF THANKS.
+
+> w
+[ DOORWAY                                             Score: 490  Moves: 108 ]
+
+IT IS THE LIBRARY DOORWAY.
+   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
+   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
+
+> n
+[ BOTTOM OF LADDER                                    Score: 490  Moves: 109 ]
+
+YOU ARE AT THE BOTTOM OF A LONG LADDER.  IS GOES UP INTO A VERY NARROW
+SHAFT.  DIM LIGHT CAN BE SEEM AT THE TOP.
+   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
+   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
+
+> u
+[ TOP OF LADDER                                       Score: 491  Moves: 110 ]
+
+YOU ARE AT THE TOP OF THE LADDER.  IT IS LIGHT HERE.
+   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
+   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
+   THERE IS A BABY MONKEY HERE
+
+> e
+[ CHEST ROOM                                          Score: 498  Moves: 111 ]
+
+THIS ROOM IS VERY PLAIN.
+   THERE IS A GREEN CHEST HERE.
+   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
+   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
+   THERE IS A BABY MONKEY HERE
+
+> w
+[ CHEST ROOM                                          Score: 498  Moves: 112 ]
+
+A BILDAD HOPS INTO THE ROOM BEHIND YOU. HE LOOKS RATHER HUNGRY.
+The bildad blocks your way.
+
+> kill bildad with gold box
+[ CHEST ROOM                                          Score: 498  Moves: 113 ]
+You kill the bildad; it vanishes in a cloud of red smoke.
+
+> get gold box
+[ CHEST ROOM                                          Score: 498  Moves: 114 ]
+You pick up the gold box.
+
+> w
+[ TOP OF LADDER                                       Score: 488  Moves: 115 ]
+
+YOU'VE DROPPED YOUR LAMP ON THE GROUND.  NOW IT'S ALL FULL OF DIRT AND DUST.
+
+It is dark. You can't see anything.
+
+> clean lamp
+[ TOP OF LADDER                                       Score: 493  Moves: 116 ]
+
+YOU CLEAN THE LAMP TIL IT SHINES.
+
+> d
+[ BOTTOM OF LADDER                                    Score: 493  Moves: 117 ]
 
 YOU ARE AT THE BOTTOM OF A LONG LADDER.  IS GOES UP INTO A VERY NARROW
 SHAFT.  DIM LIGHT CAN BE SEEM AT THE TOP.
@@ -926,7 +991,34 @@ SHAFT.  DIM LIGHT CAN BE SEEM AT THE TOP.
    THERE IS A BABY MONKEY HERE
 
 > e
-[ WET HALLWAY                                         Score: 407  Moves: 102 ]
+[ WET HALLWAY                                         Score: 448  Moves: 118 ]
+
+SUDDENLY A NOBBLER SLIPS UP BEHIND YOU AND TAKES SOME OF YOUR THINGS.  HE RUNS
+OFF INTO THE DARK LAUGHING AND DISAPPEARS WITH YOUR TREASURES.
+YOU ARE NOW LEFT WITH ONLY THESE THINGS:
+
+You're carrying:
+   silver sword
+   dusty cobwebs
+   gold box
+   gold key
+   old eolith
+   beautiful lute
+   embalming tools
+   sharp fid
+   red jar
+      THE KING'S BRAINS ARE HERE. (in the jar)
+   blue jar
+      THE KING'S HEART IS HERE. (in the jar)
+   green jar
+      THE KING'S LUNGS ARE HERE. (in the jar)
+   alabaster cup
+   shiny brass lamp (Providing light)
+   green key
+   game pieces
+   large turquoise
+   small bloodstone
+   fly swatter
 
 YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
 15 INCHES OF WATER HERE.
@@ -935,7 +1027,7 @@ YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
    THERE IS A BABY MONKEY HERE
 
 > e
-[ WET HALLWAY                                         Score: 407  Moves: 103 ]
+[ WET HALLWAY                                         Score: 448  Moves: 119 ]
 
 YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
 15 INCHES OF WATER HERE.
@@ -944,7 +1036,7 @@ YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
    THERE IS A BABY MONKEY HERE
 
 > e
-[ SMALL ROOM                                          Score: 412  Moves: 104 ]
+[ SMALL ROOM                                          Score: 453  Moves: 120 ]
 
 THIS ROOM IS RATHER SMALL.  IN THE CORNER THERE IS WATER RUNNING DOWN THE WALL
 INTO A SMALL POOL. THERE IS A BIG HOLE HERE, IT SOUNDS LIKE SOMETHING IS DOWN
@@ -956,7 +1048,7 @@ THERE IN THE DARK.
    THERE IS A BABY MONKEY HERE
 
 > e
-[ BOTTOM OF STAIRS                                    Score: 407  Moves: 105 ]
+[ BOTTOM OF STAIRS                                    Score: 448  Moves: 121 ]
 
 YOU ARE AT THE BOTTOM OF A SET OF NARROW STAIRS. THEY LOOK VERY STEEP.
    THERE IS A BLUE DOOR ON THE EAST WALL.
@@ -965,7 +1057,7 @@ YOU ARE AT THE BOTTOM OF A SET OF NARROW STAIRS. THEY LOOK VERY STEEP.
    THERE IS A BABY MONKEY HERE
 
 > u
-[ MIDDLE OF STAIRS                                    Score: 407  Moves: 106 ]
+[ MIDDLE OF STAIRS                                    Score: 448  Moves: 122 ]
 
 THE STAIRS GO UP AND DOWN FROM HERE.
    THERE IS A SMALL GREEN DOOR IN THE EASTERN WALL.
@@ -974,7 +1066,7 @@ THE STAIRS GO UP AND DOWN FROM HERE.
    THERE IS A BABY MONKEY HERE
 
 > u
-[ TOP OF STAIRS                                       Score: 407  Moves: 107 ]
+[ TOP OF STAIRS                                       Score: 448  Moves: 123 ]
 
 THIS IS A JUNCTION IN THE HALL.  THERE IS A PASSAGEWAY TO THE EAST,  AND A
 STAIRWAY GOES DOWN INTO THE DARKNESS.
@@ -983,7 +1075,7 @@ STAIRWAY GOES DOWN INTO THE DARKNESS.
    THERE IS A BABY MONKEY HERE
 
 > n
-[ FOYER                                               Score: 566  Moves: 108 ]
+[ FOYER                                               Score: 607  Moves: 124 ]
 
 YOU ARE IN THE FOYER.  THERE IS ONLY ONE EXIT; A DOOR TO THE SOUTH.
    THERE IS A JEWELED RUBY BOX SITTING HERE.
@@ -997,54 +1089,26 @@ YOU ARE IN THE FOYER.  THERE IS ONLY ONE EXIT; A DOOR TO THE SOUTH.
    LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
    THERE IS A BABY MONKEY HERE
 
-> drop oil
-[ FOYER                                               Score: 566  Moves: 109 ]
-You drop the oil.
-
 > get all
-[ FOYER                                               Score: 561  Moves: 110 ]
-
-YOU'VE DROPPED YOUR LAMP ON THE GROUND.  NOW IT'S ALL FULL OF DIRT AND DUST.
+[ FOYER                                               Score: 607  Moves: 125 ]
 You pick up the ruby box.
 You pick up the small riffler.
 You pick up the dried kex.
 You pick up the dead snake.
-You pick up the fragrant oil.
 You pick up the beautiful opal.
 You pick up the ancient book.
 
-> clean lamp
-[ FOYER                                               Score: 566  Moves: 111 ]
-
-A BILDAD HOPS INTO THE ROOM BEHIND YOU. HE LOOKS RATHER HUNGRY.
-YOU CLEAN THE LAMP TIL IT SHINES.
-
-> kill bildad with gold box
-[ FOYER                                               Score: 566  Moves: 112 ]
-You kill the bildad; it vanishes in a cloud of red smoke.
-
-> get gold box
-[ FOYER                                               Score: 566  Moves: 113 ]
-You pick up the gold box.
-
-> drop oil
-[ FOYER                                               Score: 566  Moves: 114 ]
-You drop the oil.
-
 > s
-[ TOP OF STAIRS                                       Score: 561  Moves: 115 ]
+[ TOP OF STAIRS                                       Score: 607  Moves: 126 ]
 
-YOU'VE DROPPED YOUR LAMP ON THE GROUND.  NOW IT'S ALL FULL OF DIRT AND DUST.
-
-It is dark. You can't see anything.
-
-> clean lamp
-[ TOP OF STAIRS                                       Score: 566  Moves: 116 ]
-
-YOU CLEAN THE LAMP TIL IT SHINES.
+THIS IS A JUNCTION IN THE HALL.  THERE IS A PASSAGEWAY TO THE EAST,  AND A
+STAIRWAY GOES DOWN INTO THE DARKNESS.
+   GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
+   LADY-BUGS ARE CRAWLING ALL OVER YOUR LEFT LEG.
+   THERE IS A BABY MONKEY HERE
 
 > d
-[ MIDDLE OF STAIRS                                    Score: 566  Moves: 117 ]
+[ MIDDLE OF STAIRS                                    Score: 607  Moves: 127 ]
 
 THE STAIRS GO UP AND DOWN FROM HERE.
    THERE IS A SMALL GREEN DOOR IN THE EASTERN WALL.
@@ -1053,23 +1117,7 @@ THE STAIRS GO UP AND DOWN FROM HERE.
    THERE IS A BABY MONKEY HERE
 
 > d
-[ MIDDLE OF STAIRS                                    Score: 591  Moves: 118 ]
-
-SUDDENLY A HORRISONANT GALLINIPPER COMES BUZZING INTO THE ROOM.  IT WILL NOT
-LEAVE YOU ALONE, JUST KEEPS BUZZING AROUND YOUR HEAD.
-The gallinipper blocks your way.
-
-> kill gallinipper with swatter
-[ MIDDLE OF STAIRS                                    Score: 581  Moves: 119 ]
-
-YOU SWAT AT THE BUG WITH YOUR TRUSTY FLY SWATTER, MISSING IT.  IT DIVES
-AND ZOOMS AROUND YOUR HEAD MAKING LOUD BUZZING NOISES.  IT'S VERY DEAFENING.
-IT PERCHES ITSELF ON THE WALL JUST ABOVE YOUR HEAD.  AHA!! FINALLY YOU GET
-A CHANCE AT THE THING AND SWAT IT WITH THE FLY SWATTER.  ITS GUTS ARE NOW
-RUNNING DOWN THE WALL. THAT THING SURE HAD A LOT OF GUTS.
-
-> d
-[ BOTTOM OF STAIRS                                    Score: 581  Moves: 120 ]
+[ BOTTOM OF STAIRS                                    Score: 607  Moves: 128 ]
 
 YOU ARE AT THE BOTTOM OF A SET OF NARROW STAIRS. THEY LOOK VERY STEEP.
    THERE IS A BLUE DOOR ON THE EAST WALL.
@@ -1078,7 +1126,7 @@ YOU ARE AT THE BOTTOM OF A SET OF NARROW STAIRS. THEY LOOK VERY STEEP.
    THERE IS A BABY MONKEY HERE
 
 > open blue door
-[ AMON RE'S ROOM.                                     Score: 584  Moves: 121 ]
+[ AMON RE'S ROOM.                                     Score: 610  Moves: 129 ]
 
 THE BLUE DOOR SWINGS OPEN SOUNDLESSLY AND YOU PASS THROUGH INTO THE NEXT ROOM.
 THE DOOR CLOSES SWIFTLY BEHIND YOU.
@@ -1092,7 +1140,7 @@ YOU ARE IN AMON RE'S ROOM.
    THERE IS A BABY MONKEY HERE
 
 > e
-[ SPICE KITCHEN                                       Score: 606  Moves: 122 ]
+[ SPICE KITCHEN                                       Score: 632  Moves: 130 ]
 
 YOU ARE IN THE SPICE KITCHEN.  IT SMELLS WONDERFUL.  YOU BEGIN TO FEEL HUNGRY
 JUST FROM THE SMELL.
@@ -1104,15 +1152,15 @@ JUST FROM THE SMELL.
    THERE IS A POLYOMMATOUS GILLYGALLOO FLYING OVERHEAD.
 
 > kill gillygalloo with snake
-[ SPICE KITCHEN                                       Score: 581  Moves: 123 ]
+[ SPICE KITCHEN                                       Score: 607  Moves: 131 ]
 You kill the gillygalloo; she vanishes in a cloud of red smoke.
 
 > get snake
-[ SPICE KITCHEN                                       Score: 581  Moves: 124 ]
+[ SPICE KITCHEN                                       Score: 607  Moves: 132 ]
 You pick up the dead snake.
 
 > e
-[ STORAGE ROOM                                        Score: 591  Moves: 125 ]
+[ STORAGE ROOM                                        Score: 617  Moves: 133 ]
 
 YOU ARE IN WHAT WAS ONCE A SMALL STORAGE ROOM.
    THERE IS A SMALL MIRROR HERE.
@@ -1121,11 +1169,27 @@ YOU ARE IN WHAT WAS ONCE A SMALL STORAGE ROOM.
    THERE IS A BABY MONKEY HERE
 
 > get mirror
-[ STORAGE ROOM                                        Score: 591  Moves: 126 ]
+[ STORAGE ROOM                                        Score: 617  Moves: 134 ]
 You pick up the small mirror.
 
 > w
-[ SPICE KITCHEN                                       Score: 591  Moves: 127 ]
+[ STORAGE ROOM                                        Score: 642  Moves: 135 ]
+
+SUDDENLY A HORRISONANT GALLINIPPER COMES BUZZING INTO THE ROOM.  IT WILL NOT
+LEAVE YOU ALONE, JUST KEEPS BUZZING AROUND YOUR HEAD.
+The gallinipper blocks your way.
+
+> kill gallinipper with swatter
+[ STORAGE ROOM                                        Score: 632  Moves: 136 ]
+
+YOU SWAT AT THE BUG WITH YOUR TRUSTY FLY SWATTER, MISSING IT.  IT DIVES
+AND ZOOMS AROUND YOUR HEAD MAKING LOUD BUZZING NOISES.  IT'S VERY DEAFENING.
+IT PERCHES ITSELF ON THE WALL JUST ABOVE YOUR HEAD.  AHA!! FINALLY YOU GET
+A CHANCE AT THE THING AND SWAT IT WITH THE FLY SWATTER.  ITS GUTS ARE NOW
+RUNNING DOWN THE WALL. THAT THING SURE HAD A LOT OF GUTS.
+
+> w
+[ SPICE KITCHEN                                       Score: 632  Moves: 137 ]
 
 YOU ARE IN THE SPICE KITCHEN.  IT SMELLS WONDERFUL.  YOU BEGIN TO FEEL HUNGRY
 JUST FROM THE SMELL.
@@ -1136,7 +1200,7 @@ JUST FROM THE SMELL.
    THERE IS A BABY MONKEY HERE
 
 > w
-[ AMON RE'S ROOM.                                     Score: 594  Moves: 128 ]
+[ AMON RE'S ROOM.                                     Score: 635  Moves: 138 ]
 
 YOU ARE IN AMON RE'S ROOM.
    THERE IS A RED DOOR ON THE WEST WALL.
@@ -1147,7 +1211,7 @@ YOU ARE IN AMON RE'S ROOM.
    THERE IS A BABY MONKEY HERE
 
 > open red door
-[ BOTTOM OF STAIRS                                    Score: 591  Moves: 129 ]
+[ BOTTOM OF STAIRS                                    Score: 632  Moves: 139 ]
 
 THE RED DOOR SWINGS OPEN SOUNDLESSLY AND YOU PASS THROUGH INTO THE NEXT ROOM.
 THE DOOR CLOSES SWIFTLY BEHIND YOU.
@@ -1159,7 +1223,7 @@ YOU ARE AT THE BOTTOM OF A SET OF NARROW STAIRS. THEY LOOK VERY STEEP.
    THERE IS A BABY MONKEY HERE
 
 > w
-[ SMALL ROOM                                          Score: 596  Moves: 130 ]
+[ SMALL ROOM                                          Score: 637  Moves: 140 ]
 
 THIS ROOM IS RATHER SMALL.  IN THE CORNER THERE IS WATER RUNNING DOWN THE WALL
 INTO A SMALL POOL. THERE IS A BIG HOLE HERE, IT SOUNDS LIKE SOMETHING IS DOWN
@@ -1171,7 +1235,7 @@ THERE IN THE DARK.
    THERE IS A BABY MONKEY HERE
 
 > w
-[ WET HALLWAY                                         Score: 591  Moves: 131 ]
+[ WET HALLWAY                                         Score: 632  Moves: 141 ]
 
 YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
 15 INCHES OF WATER HERE.
@@ -1180,7 +1244,7 @@ YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
    THERE IS A BABY MONKEY HERE
 
 > w
-[ WET HALLWAY                                         Score: 591  Moves: 132 ]
+[ WET HALLWAY                                         Score: 632  Moves: 142 ]
 
 YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
 15 INCHES OF WATER HERE.
@@ -1189,7 +1253,7 @@ YOU ARE IN A HALLWAY, THE FLOOR IS VERY WET.  IN FACT, THERE SEEMS TO BE ABOUT
    THERE IS A BABY MONKEY HERE
 
 > w
-[ BOTTOM OF LADDER                                    Score: 591  Moves: 133 ]
+[ BOTTOM OF LADDER                                    Score: 632  Moves: 143 ]
 
 YOU ARE AT THE BOTTOM OF A LONG LADDER.  IS GOES UP INTO A VERY NARROW
 SHAFT.  DIM LIGHT CAN BE SEEM AT THE TOP.
@@ -1198,7 +1262,23 @@ SHAFT.  DIM LIGHT CAN BE SEEM AT THE TOP.
    THERE IS A BABY MONKEY HERE
 
 > u
-[ TOP OF LADDER                                       Score: 591  Moves: 134 ]
+[ BOTTOM OF LADDER                                    Score: 657  Moves: 144 ]
+
+SUDDENLY A HORRISONANT GALLINIPPER COMES BUZZING INTO THE ROOM.  IT WILL NOT
+LEAVE YOU ALONE, JUST KEEPS BUZZING AROUND YOUR HEAD.
+The gallinipper blocks your way.
+
+> kill gallinipper with swatter
+[ BOTTOM OF LADDER                                    Score: 647  Moves: 145 ]
+
+YOU SWAT AT THE BUG WITH YOUR TRUSTY FLY SWATTER, MISSING IT.  IT DIVES
+AND ZOOMS AROUND YOUR HEAD MAKING LOUD BUZZING NOISES.  IT'S VERY DEAFENING.
+IT PERCHES ITSELF ON THE WALL JUST ABOVE YOUR HEAD.  AHA!! FINALLY YOU GET
+A CHANCE AT THE THING AND SWAT IT WITH THE FLY SWATTER.  ITS GUTS ARE NOW
+RUNNING DOWN THE WALL. THAT THING SURE HAD A LOT OF GUTS.
+
+> u
+[ TOP OF LADDER                                       Score: 647  Moves: 146 ]
 
 YOU ARE AT THE TOP OF THE LADDER.  IT IS LIGHT HERE.
    GRINNING SKULLS ARE FLOATING IN THE AIR BEHIND YOU.
@@ -1206,7 +1286,7 @@ YOU ARE AT THE TOP OF THE LADDER.  IT IS LIGHT HERE.
    THERE IS A BABY MONKEY HERE
 
 > w
-[ BLUE ROOM                                           Score: 606  Moves: 135 ]
+[ BLUE ROOM                                           Score: 662  Moves: 147 ]
 
 THE ENTIRE ROOM IS PAINTED PEACOCK BLUE.
    THERE IS A PIECE OF JEWELRY HERE.
@@ -1215,11 +1295,11 @@ THE ENTIRE ROOM IS PAINTED PEACOCK BLUE.
    THERE IS A BABY MONKEY HERE
 
 > get pendant
-[ BLUE ROOM                                           Score: 606  Moves: 136 ]
+[ BLUE ROOM                                           Score: 662  Moves: 148 ]
 You pick up the golden pendant.
 
 > wear pendant
-[ RAMP                                                Score: 616  Moves: 137 ]
+[ RAMP                                                Score: 672  Moves: 149 ]
 
 YOU PUT ON THE PENDANT AND FEEL YOURSELF BEING TRANSPORTED TO DIFFERENT
 SURROUNDINGS.
@@ -1233,7 +1313,7 @@ ABOVE.
    THERE IS A BABY MONKEY HERE
 
 > read book
-[ POINTS 50                                           Score: 616  Moves: 137 ]
+[ POINTS 50                                           Score: 672  Moves: 149 ]
 
 THE TOMB SHAKES AND MOANS... PART OF THE WALL CRUMBLES TO ALLOW YOU TO EXIT
 THE TOMB.  YOU STEP OUT INTO THE BRIGHT SUNLIGHT AND THE TOMB COLLAPSES
@@ -1246,7 +1326,7 @@ CONGRATULATIONS, OH FOOLISH ONE.  YOU HAVE MANAGED TO EXIT THE TOMB ALIVE.
 
 ***** You have won! *****
 
-Your score is 616 (out of 785 possible). You have visited 36 locations (out of 49 in the game)
+Your score is 672 (out of 785 possible). You have visited 36 locations (out of 49 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

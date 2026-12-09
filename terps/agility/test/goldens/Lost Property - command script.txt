@@ -6,6 +6,7 @@ w
 s
 open purse
 get key
+get purse
 n
 w
 n
@@ -13,7 +14,7 @@ s
 e
 e
 n
-play flute
+get flute
 s
 s
 s
@@ -53,7 +54,6 @@ e
 feed pie to lion
 s
 w
-drop gold flute
 drop fish
 drop bracelet
 drop ring
@@ -106,3 +106,5 @@ open box
 get brooch
 u
 get halo
+play flute
+look

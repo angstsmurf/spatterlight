@@ -1,3 +1,6 @@
+# The World's Hardest Adventure: no WinGame. 90 = every point in the data that can be held at once:
+# rug, key, painting, cane (45), rain on cups, Hell bell, dig, sandwich to the tiger.
+# The dig and the tiger pit are both one-way; a non-final death (10 lives) joins them.
 
 
 look
@@ -55,6 +58,7 @@ s
 s
 w
 u
+# all dig-route points banked (80): die a resurrectable death (groping in the dark, CMD 53)
 extinguish lantern
 e
 get persian rug
@@ -89,6 +93,46 @@ get cane
 score
 e
 u
+score
+extinguish lantern
+get cane
+y
+# resurrected at the start with inventory and score; head for the house
+# (the PC-ROMs random death hits at 'sw': resurrect again and redo the walk)
+e
+n
+n
+w
+n
+n
+w
+sw
+y
+e
+n
+n
+w
+n
+n
+w
+sw
+# kitchen: sandwich from the paper sack, then the tiger pit (one-way) for the last 10
+enter window
+open sack
+get sandwich
+exit
+e
+e
+n
+s
+s
+unlock grate with gold key
+open grate
+d
+feed sandwich to tiger
+# the wizard's random death lands on the next turn: resurrect, then quit
+score
+y
 score
 quit
 y

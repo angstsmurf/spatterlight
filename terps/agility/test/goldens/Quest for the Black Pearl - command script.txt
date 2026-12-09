@@ -1,4 +1,4 @@
-# Own route from the game data. 385/400: the magic words never work here, so Smythe dies by a thrown knife (no +20). Re-derived for the pre-1.5 file-order command scan (gets/puts tick the clock twice): one planned volcano death for the ash (Rim skipped, -5), then a planned fall east of Warm Sand into the Coral Formation (+10) resurrects us at the Clearing with the pearl before the helicopter.
+# Own route from the game data. 395/400. Three planned deaths (the classic runtime resurrects MAX_LIVES = 3 times): a jump off the Top of Cliff onto the Ocean Rocks (+10) at the start, the volcano for the ash, and the fall east of Warm Sand into the Coral Formation (+10) with the pearl. Left out: Volcano Rim (+5), which would take a fourth death (the eruption rule allows two turns inside the crater: ash or Rim, never both), and the +20 for stabbing Smythe, which needs the gun gone (magic words are dead game data).
 get tube
 n
 sw
@@ -8,7 +8,9 @@ n
 ne
 ne
 sw
-w
+nw
+d
+y
 s
 s
 enter pool
@@ -77,10 +79,10 @@ z
 z
 z
 z
-z
 w
 u
 get ash
+u
 z
 y
 s

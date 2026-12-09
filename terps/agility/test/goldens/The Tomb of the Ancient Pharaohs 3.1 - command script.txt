@@ -1,3 +1,8 @@
+# The Tomb of the Ancient Pharaohs 3.1 - 672/785 (fixed part 537 + 9 gallinippers x 15)
+# Score = room points + PlusScore (dance 50, Thoth 30, Isis 25, 15 per gallinipper swatted)
+#       + points of what is carried at the win + group creatures following (lady bugs 3, monkey 1).
+# Over the old route: Annex (3), alabaster cup (4, both lions fall to the eolith), game pieces (4).
+# The 7 "smile" turns only shift the seeded random events (see report).
 
 
 
@@ -30,7 +35,6 @@ turn handle
 clean lamp
 get ruby box
 open ruby box
-score
 open door
 e
 get riffler
@@ -38,23 +42,34 @@ open blue door
 get lute
 dance
 get lute
-score
-open red door
-u
+smile
+smile
+smile
+smile
 kill gallinipper with swatter
 kill bildad with gold box
 get gold box
+smile
+smile
+smile
+open red door
+u
+kill gallinipper with swatter
+clean lamp
 u
 get turquoise
 d
 w
-kill bildad with gold box
-get gold box
-kill gallinipper with swatter
-w
 n
 n
 get snake
+e
+kill stone lion with eolith
+get eolith
+kill second lion with eolith
+get eolith
+get cup
+w
 n
 kill gallinipper with swatter
 n
@@ -63,24 +78,25 @@ get blue jar
 get green jar
 s
 d
+get pieces
 w
 attack isis with cobwebs
 e
-clean lamp
 u
 s
+clean lamp
 e
 get tools
+kill gallinipper with swatter
 get fid
-e
-w
 w
 d
-get all
 e
 get bloodstone
 w
 u
+s
+kill gallinipper with swatter
 s
 d
 get kex
@@ -91,7 +107,6 @@ get kex
 w
 w
 get opal
-clean lamp
 s
 kill humgruffin with sword
 get sword
@@ -103,6 +118,10 @@ n
 u
 e
 w
+kill bildad with gold box
+get gold box
+w
+clean lamp
 d
 e
 e
@@ -111,17 +130,9 @@ e
 u
 u
 n
-drop oil
 get all
-clean lamp
-kill bildad with gold box
-get gold box
-drop oil
 s
-clean lamp
 d
-d
-kill gallinipper with swatter
 d
 open blue door
 e
@@ -130,12 +141,16 @@ get snake
 e
 get mirror
 w
+kill gallinipper with swatter
+w
 w
 open red door
 w
 w
 w
 w
+u
+kill gallinipper with swatter
 u
 w
 get pendant

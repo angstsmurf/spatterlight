@@ -398,6 +398,13 @@ int check_fit(int obj1, int obj2)
 
   net=noun[obj1-first_noun].size;
   if (net>size) return FIT_SIZE;
+  /* The classic Put turns away a thing as large as the container, too
+     (AGT 1.7 EXECSUBS.PA4: "IF N[num]^.size >= N[dest]^.size ... won't
+     fit"); only the player's own load is tested with ">".  Checked in
+     DOSBox with Klaustrophobia's RUNB.EXE (BIG 1.35): "The checkbook
+     won't fit in the bucket!" */
+  if (obj2!=LOC_PLAYER && net==size && agt_is_classic_runtime())
+    return FIT_SIZE;
 
   if (obj2==LOC_PLAYER && !PURE_SIZE) return FIT_OK;
 

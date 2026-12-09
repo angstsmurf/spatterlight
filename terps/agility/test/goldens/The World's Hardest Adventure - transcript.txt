@@ -725,13 +725,311 @@ You are obviously a rank amateur.  Better luck next time.
 Your score is 80 (out of 450 possible).
 You have visited 41 locations.
 
-> quit
+> extinguish lantern
+[ Small Low Room                                        Score: 80    1:40 pm ]
 The batteries in your lamp are growing weaker.  They will only last for 11 more turns!
 
+Your lamp is now off.
+
+> get cane
+[ Dead                                                  Score: 80    1:40 pm ]
+It is pitch black.  You can't see your hand in front of your face.
+
+In the dark you are likely to be eaten by a gruesome Grue.
+It is too dangerous to move around in the dark!
+Hmmph - you're not asking for much, are you - it's pitch dark in here!  Well,
+I'll grope around and try to find the cane..... {hunt}    {hunt}
+{rummage}    {trip}   Aiiieeeee...  >SPLAT!<
+
+You stumbled into a pit and broke your back!
+
+Dead
+You are quite dead!
+
+*** You are dead. ***
+
+Oh dear, you seem to have gotten yourself killed.
+
+Would you like me to try to get you resurrected?
+
+?  y
+[ Next to stone wall                                    Score: 80    1:40 pm ]
+I'll try...but don't blame me if something goes wr@#%&&
+
+                 ---- POOF----
+
+You are engulfed in a cloud of thick orange smoke, and you emerge coughing and gasping, and find that you must start all over ...
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads east and west.
+
+It begins to rain.  You're getting cold standing here.
+
+> e
+[ At corner next to stone wall                          Score: 80    1:40 pm ]
+
+At corner next to stone wall
+You are standing beside the corner of a high stone wall.  The brick pathway continues to the north and west.
+
+> n
+[ Next to stone wall                                    Score: 80    1:45 pm ]
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads north and south.
+
+> n
+[ At corner next to stone wall                          Score: 80    1:48 pm ]
+
+At corner next to stone wall
+You are standing beside the corner of a high stone wall.  The brick pathway continues to the south and west.
+
+> w
+[ Next to stone wall                                    Score: 80    1:49 pm ]
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads east and west. Another path leads into the woods to the north.
+
+Just over the wall, you can make out the back of the dark, sinister mansion.
+   A gigantic hole has been dug in the dirt.
+
+> n
+[ Thick woods                                           Score: 80    1:52 pm ]
+
+Thick woods
+You are in the midst of a thick woods.  The ground is damp with dew.  The air
+is chilly and you shiver from the cold.  The path leads both north and south.
+   There is a very large tree here.
+   There are a lot of leaves on the ground all around you.
+
+> n
+[ Hill by road                                          Score: 80    1:56 pm ]
+
+Hill by road
+You have walked up a hill, still in the forest.  A road slopes down the side of the hill to the east.  There is a small brick building in the distance at the end of the road.
+
+A path leads down into a heavily-wooded valley to the west.
+
+> w
+[ Clearing                                              Score: 80    1:57 pm ]
+
+Clearing
+You are in a clearing, with a forest surrounding you on the west and south.
+
+> sw
+[ PC ROMs                                               Score: 80    1:57 pm ]
+You see smoke rising from the back of your PC.  Your disk drive is making a very strange grating sound.  The bugs in this program are starting to overcome the good intentions of the programmer.  Finally, your cursor begins to fade and flicker...then it disappears altogether and you find yourself...
+
+PC ROMs
+You are lost in your PC's ROMs.  Above you can see the ROM-BIOS.  In the distance, you can see Peter Norton disassembling some of the ROM routines. He seems quite busy and ignores your pleas for help.  Finally, you resign yourself to your fate.
+
+*** You are dead. ***
+
+Oh you clumsy oaf, you've gone and done it again!  I don't know how long I can keep patching you up....
+
+Would you like me to try to get you resurrected again?
+
+?  y
+[ Next to stone wall                                    Score: 80    1:57 pm ]
+I'll try...but don't blame me if something goes wr@#%&&
+
+                 ---- POOF----
+
+You are engulfed in a cloud of thick orange smoke, and you emerge coughing and gasping, and find that you must start all over ...
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads east and west.
+
+It begins to rain.  You're getting cold standing here.
+
+> e
+[ At corner next to stone wall                          Score: 80    2:02 pm ]
+
+At corner next to stone wall
+You are standing beside the corner of a high stone wall.  The brick pathway continues to the north and west.
+
+> n
+[ Next to stone wall                                    Score: 80    2:05 pm ]
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads north and south.
+
+> n
+[ At corner next to stone wall                          Score: 80    2:07 pm ]
+
+At corner next to stone wall
+You are standing beside the corner of a high stone wall.  The brick pathway continues to the south and west.
+
+> w
+[ Next to stone wall                                    Score: 80    2:08 pm ]
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads east and west. Another path leads into the woods to the north.
+
+Just over the wall, you can make out the back of the dark, sinister mansion.
+   A gigantic hole has been dug in the dirt.
+
+> n
+[ Thick woods                                           Score: 80    2:13 pm ]
+
+Thick woods
+You are in the midst of a thick woods.  The ground is damp with dew.  The air
+is chilly and you shiver from the cold.  The path leads both north and south.
+   There is a very large tree here.
+   There are a lot of leaves on the ground all around you.
+
+> n
+[ Hill by road                                          Score: 80    2:17 pm ]
+
+Hill by road
+You have walked up a hill, still in the forest.  A road slopes down the side of the hill to the east.  There is a small brick building in the distance at the end of the road.
+
+A path leads down into a heavily-wooded valley to the west.
+
+> w
+[ Clearing                                              Score: 80    2:20 pm ]
+
+Clearing
+You are in a clearing, with a forest surrounding you on the west and south.
+
+> sw
+[ Behind House                                          Score: 80    2:23 pm ]
+
+Behind House
+You are behind the white house.
+   In one corner of the house, there is a window which is open.
+
+> enter window
+[ Kitchen                                               Score: 80    2:23 pm ]
+You climb through the window.
+
+Kitchen
+You are in the kitchen of the white house.  A passage leads to the west, and a
+dark staircase can be seen leading upward.
+   In one corner of the room, there is a window which is open.
+   A table seems to have been used recently for the preparation of food.
+   There is a plain brown paper sack here. ( on the table )
+   You see a bottle of Catsup (or Ketchup -- if you prefer). ( on the table )
+
+> open sack
+[ Kitchen                                               Score: 80    2:27 pm ]
+A little man wearing a derby shambles up and hands you a note.
+
+The paper sack is now open.
+Inside, you see the following:
+   There is a clove of garlic here.
+   There is a hot pepper sandwich here.
+
+> get sandwich
+You are now carrying the pepper sandwich.
+
+> exit
+[ Behind House                                          Score: 80    2:30 pm ]
+You climb through the window.
+
+Behind House
+You are behind the white house.
+   In one corner of the house, there is a window which is open.
+
+> e
+[ Clearing                                              Score: 80    2:33 pm ]
+
+Clearing
+You are in a clearing, with a forest surrounding you on the west and south.
+
+> e
+[ Hill by road                                          Score: 80    2:33 pm ]
+
+Hill by road
+You have walked up a hill, still in the forest.  A road slopes down the side of the hill to the east.  There is a small brick building in the distance at the end of the road.
+
+A path leads down into a heavily-wooded valley to the west.
+
+> n
+[ Valley                                                Score: 80    2:37 pm ]
+
+Valley
+You are in a valley in the forest beside a stream tumbling along a rocky bed.
+
+> s
+[ Slit in streambed                                     Score: 80    2:41 pm ]
+
+Slit in streambed
+At your feet all the water of the stream splashes into a 2-inch slit in the rock.  Downstream the streambed is bare rock.
+
+> s
+[ Outside grate                                         Score: 80    2:45 pm ]
+
+Outside grate
+You are in a 20-foot depression floored with bare dirt.  Set into the dirt is
+a strong steel grate mounted in concrete.  A dry streambed leads into the
+depression.
+   An iron grate covers a hole in the pit.
+   Next to the grate is a small sign.
+
+> unlock grate with gold key
+[ Outside grate                                         Score: 80    2:47 pm ]
+The grate is now unlocked and ready to open.
+
+> open grate
+The iron grate is now open.
+
+> d
+[ Tiger Pit                                             Score: 80    2:51 pm ]
+As you enter the pit, the grate lock snaps shut behind you.
+
+Tiger Pit
+You are in a small square pit.  It smells awful in here.  The only exit is
+through the grate above you.
+   You see a large coil of sturdy rope. ( beside the tiger )
+   There is a ferocious tiger eyeing you from the far end of the room!
+
+> feed sandwich to tiger
+[ Tiger Pit                                             Score: 90    2:55 pm ]
+The tiger lets out a mighty roar and you back away carefully.
+
+The tiger eagerly wolfs down your food, after which he seems to calm down considerably, and even becomes rather friendly.
+
+You get 10 points for an excellent try.  However, the tiger is still hungry and continues to pace back and forth and look at you as if you were dinner.
+
+> score
+[ Dead                                                  Score: 90    2:55 pm ]
+A large cloud of green smoke appears in front of you.  It clears away to reveal a tall wizard, clothed in gray.  He fixes you with a steely glare and declares, "This adventure has lasted too long."  With that he makes a single pass over you with his hands, and everything around you fades away into a gray nothingness.
+
+Dead
+You are quite dead!
+
+*** You are dead. ***
+
+Oh you clumsy oaf, you've gone and done it again!  I don't know how long I can keep patching you up....
+
+Would you like me to try to get you resurrected again?
+
+?  y
+[ Next to stone wall                                    Score: 90    2:55 pm ]
+I'll try...but don't blame me if something goes wr@#%&&
+
+                 ---- POOF----
+
+You are engulfed in a cloud of thick orange smoke, and you emerge coughing and gasping, and find that you must start all over ...
+
+Next to stone wall
+You are standing beside a high stone wall on a path that leads east and west.
+
+It begins to rain.  You're getting cold standing here.
+
+> score
+There is a rumbling sound deep within the earth.
+
+You are obviously a rank amateur.  Better luck next time.
+
+Your score is 90 (out of 450 possible).
+You have visited 47 locations.
+
+> quit
 Listen friend, this is really a fantastic adventure so I'll give you another chance.  Do you really really really really want to quit?
 
 Yes or no?  y
 Thank you for playing THE WORLD'S HARDEST ADVENTURE!
 
-Your score is 80 (out of 450 possible).
-You have visited 41 locations.
+Your score is 90 (out of 450 possible).
+You have visited 47 locations.

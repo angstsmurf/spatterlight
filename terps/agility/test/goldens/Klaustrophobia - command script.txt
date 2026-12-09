@@ -1432,8 +1432,6 @@ put stamper in bucket
 put badge in bucket
 put permit in bucket
 put wallet in bucket
-put checkbook in bucket
-put bag in bucket
 put bucket in safe
 look in safe
 remove attire

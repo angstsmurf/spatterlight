@@ -77,8 +77,11 @@ Examining the uniform, you notice it does have some small pockets.
 [ Suzuko's room                                          Score: 4    2:36 pm ]
 You are now carrying the uniform clothing.
 
-> get databook
+> wear uniform
 [ Suzuko's room                                          Score: 4    2:38 pm ]
+You are now wearing the uniform clothing.
+
+> get databook
 You are now carrying the inactive databook.
 
 > open databook
@@ -92,24 +95,50 @@ You are now carrying the old batteries.
 > drop old batteries
 You drop the old batteries.
 
+> get card
+[ Suzuko's room                                          Score: 4    2:39 pm ]
+You are now carrying the credit card.
+
 > e
 [ South end of corridor                                  Score: 4    2:39 pm ]
 
 South end of corridor
 This is the outer end of the corridor. South are a pair of glass doors leading onto a porch outside. North, the corridor passes more doors before ending at a flight of stairs. East is a blank door; West is a door with "S.Hoki" on the nameplate.
 
-  Illustrations:   inactive databook
+  Illustrations:   inactive databook  credit card
+
+> e
+[ SE corner room                                         Score: 6    2:39 pm ]
+
+SE corner room
+It looks like nobody is using this room. There are faint traces on the
+walls and floor of a particularly messy end-of-term party. One of the
+windows has just been fixed.
+   A small toolkit ( in the corner. )
+
+  Illustrations:   inactive databook  credit card
+
+> get toolkit
+You are now carrying the small toolkit.
+
+> w
+[ South end of corridor                                  Score: 6    2:40 pm ]
+
+South end of corridor
+This is the outer end of the corridor. South are a pair of glass doors leading onto a porch outside. North, the corridor passes more doors before ending at a flight of stairs. East is a blank door; West is a door with "S.Hoki" on the nameplate.
+
+  Illustrations:   inactive databook  credit card
 
 > n
-[ Middle of corridor                                     Score: 4    2:39 pm ]
+[ Middle of corridor                                     Score: 6    2:42 pm ]
 
 Middle of corridor
 You are in the middle of a corridor. To the South you see a pair of doors leading outside; North are a flight of stairs going up. To the West is a door labelled "H.R.H. Ctuline"; to the East the door is marked "Kitchen".
 
-  Illustrations:   inactive databook
+  Illustrations:   inactive databook  credit card
 
 > e
-[ The ground-floor kitchen.                              Score: 4    2:40 pm ]
+[ The ground-floor kitchen.                              Score: 6    2:42 pm ]
 
 The ground-floor kitchen.
 As you enter, there is a quiet bubbling from a large urn.
@@ -118,7 +147,7 @@ you'd had a pint of it rather than the last bottle of Saki last
 night...."
    A small white refrigerator.
 
-  Illustrations:   inactive databook
+  Illustrations:   inactive databook  credit card
 
 > open fridge
 The resident's fridge is now open.
@@ -129,31 +158,30 @@ Inside, you see the following:
    why it's sealed in like that....
 
 > eat curry
-[ The ground-floor kitchen.                              Score: 4    2:41 pm ]
 Yow ! The curry is red-hot ! Suddenly you get the impression that K.Leclerc must be one of the human Manga subspecies without noses. But after awhile, you feel stronger for it.
 
 > get durian
-[ The ground-floor kitchen.                              Score: 4    2:42 pm ]
+[ The ground-floor kitchen.                              Score: 6    2:44 pm ]
 You are now carrying the ripe durian.
 
 > w
-[ Middle of corridor                                     Score: 4    2:44 pm ]
+[ Middle of corridor                                     Score: 6    2:44 pm ]
 
 Middle of corridor
 You are in the middle of a corridor. To the South you see a pair of doors leading outside; North are a flight of stairs going up. To the West is a door labelled "H.R.H. Ctuline"; to the East the door is marked "Kitchen".
 
-  Illustrations:   inactive databook
+  Illustrations:   inactive databook  credit card
 
 > n
-[ North Corridor                                         Score: 4    2:44 pm ]
+[ North Corridor                                         Score: 6    2:46 pm ]
 
 North Corridor
 You are at the end of a carpeted corridor. Stairs lead upwards, while to the South the passage ends at a pair of doors. To the West is a blank door; the door to the East is labelled "Bathroom".
 
-  Illustrations:   inactive databook
+  Illustrations:   inactive databook  credit card
 
 > e
-[ The ground-floor Bathroom.                             Score: 9    2:44 pm ]
+[ The ground-floor Bathroom.                            Score: 11    2:47 pm ]
 
 The ground-floor Bathroom.
 A room which shows more evidence of hard use than hard cleaning.
@@ -165,30 +193,34 @@ wall, and some shower cubicles are behind you.
   ordinary, apart from heavily reinforced seams - and one corner that
   seems to have been dipped in some sort of nourishing soup.
 
-  Illustrations:   inactive databook  medicine cabinet
+  Illustrations:   inactive databook  credit card  medicine cabinet
 
 > get towel
-[ The ground-floor Bathroom.                             Score: 9    2:45 pm ]
-You are now carrying the dry towel.
+[ The ground-floor Bathroom.                            Score: 11    2:49 pm ]
+You try to pick up the Towel, but your paws are already too full ! Maybe you should reccomend they put bigger pockets in this uniform.
+
+> wear towel
+[ The ground-floor Bathroom.                            Score: 11    2:51 pm ]
+You are now wearing the dry towel.
 
 > w
-[ North Corridor                                         Score: 9    2:45 pm ]
+[ North Corridor                                        Score: 11    2:51 pm ]
 
 North Corridor
 You are at the end of a carpeted corridor. Stairs lead upwards, while to the South the passage ends at a pair of doors. To the West is a blank door; the door to the East is labelled "Bathroom".
 
-  Illustrations:   inactive databook
+  Illustrations:   inactive databook  credit card
 
 > u
-[ Upper corridor                                         Score: 9    2:47 pm ]
+[ Upper corridor                                        Score: 11    2:53 pm ]
 
 Upper corridor
 You are at the end of a tiled corridor with some steps leading downwards. To the South the passage ends at a pair of glass doors. The door to the West is labelled "H.Graben / M.Kohaki", and opposite is another door labelled "BATHROOM".
 
-  Illustrations:   inactive databook
+  Illustrations:   inactive databook  credit card
 
 > w
-[ Horst & Mangana's room.                               Score: 14    2:49 pm ]
+[ Horst & Mangana's room.                               Score: 16    2:53 pm ]
 
 Horst & Mangana's room.
 This is a neatly kept room with a double-sized mattress rolled up
@@ -197,49 +229,45 @@ against one wall. The windows are shuttered.
    A small portable radio
    A trendy "programmable" shirt ( behind the door )
 
-  Illustrations:   inactive databook
+  Illustrations:   inactive databook  credit card
 
 > get rucksack
-[ Horst & Mangana's room.                               Score: 14    2:50 pm ]
-You are now carrying the large rucksack.
+You try to pick up the Rucksack, but your paws are already too full ! Maybe you should reccomend they put bigger pockets in this uniform.
 
 > wear rucksack
-[ Horst & Mangana's room.                               Score: 14    2:51 pm ]
+[ Horst & Mangana's room.                               Score: 16    2:54 pm ]
+The shirt suddenly changes colour. Now it says: ''Mercenaries Never Die - they just go to Hell and Regroup !''
+
 You are now wearing the large rucksack.
 
 > get shirt
-[ Horst & Mangana's room.                               Score: 14    2:53 pm ]
+[ Horst & Mangana's room.                               Score: 16    2:55 pm ]
 You are now carrying the programmable shirt.
 
-> open radio
-[ Horst & Mangana's room.                               Score: 19    2:53 pm ]
-The shirt suddenly changes colour. Now it says: ''BAVARIAN ILLUMINATI, 250th ANNIVERSARY. (But don't tell anyone....)''
+> wear shirt
+[ Horst & Mangana's room.                               Score: 16    2:57 pm ]
+You are now wearing the programmable shirt.
 
+> open radio
+[ Horst & Mangana's room.                               Score: 21    2:57 pm ]
 The small radio is now open.
 Inside, you see the following:
    A set of shiny new batteries ( inside the clock. )
 
 > get new batteries
-[ Horst & Mangana's room.                               Score: 19    2:54 pm ]
-The shirt suddenly changes colour. Now it says: ''Mercenaries Never Die - they just go to Hell and Regroup !''
-
+[ Horst & Mangana's room.                               Score: 21    2:58 pm ]
 You are now carrying the new batteries.
 
-> put new batteries in databook
-[ Horst & Mangana's room.                               Score: 57    2:55 pm ]
-The screen of the databook comes to life !
-               You see an index displayed.
-
 > e
-[ Upper corridor                                        Score: 57    2:56 pm ]
+[ Upper corridor                                        Score: 21    2:58 pm ]
 
 Upper corridor
 You are at the end of a tiled corridor with some steps leading downwards. To the South the passage ends at a pair of glass doors. The door to the West is labelled "H.Graben / M.Kohaki", and opposite is another door labelled "BATHROOM".
 
-  Illustrations:   working databook
+  Illustrations:   inactive databook  credit card
 
 > e
-[ Upstairs bathroom                                     Score: 62    2:57 pm ]
+[ Upstairs bathroom                                     Score: 26    3:00 pm ]
 
 Upstairs bathroom
 You enter another bathroom. Testing the taps, you discover there is
@@ -247,35 +275,40 @@ running water still.
    A first-aid kit ( on the wall. )
    A standard pan-species "loo".
 
-  Illustrations:   working databook  first-aid kit
+  Illustrations:   inactive databook  credit card  first-aid kit
 
 > get kit
+[ Upstairs bathroom                                     Score: 26    3:01 pm ]
 You are now carrying the first-aid kit.
 
+> wear kit
+[ Upstairs bathroom                                     Score: 26    3:03 pm ]
+The shirt suddenly changes colour. Now it says: ''Be Alert, JAPAN ! (Japan needs more lerts.)''
+
+You are now wearing the first-aid kit.
+
 > w
-[ Upper corridor                                        Score: 62    2:57 pm ]
+[ Upper corridor                                        Score: 26    3:04 pm ]
 
 Upper corridor
 You are at the end of a tiled corridor with some steps leading downwards. To the South the passage ends at a pair of glass doors. The door to the West is labelled "H.Graben / M.Kohaki", and opposite is another door labelled "BATHROOM".
 
-  Illustrations:   first-aid kit  working databook
+  Illustrations:   inactive databook  credit card  first-aid kit
 
 > s
-[ Middle upper corridor                                 Score: 72    2:58 pm ]
+[ Middle upper corridor                                 Score: 36    3:06 pm ]
 
 Middle upper corridor
 You are in the middle of a clean tiled corridor. (Perfect for skating on. Wheee !. Don't skate North; there's steps going down, but to the South you've only a pair of fragile glass doors with a big drop below to worry about.) To the East is a blank room; the door on the West side reads "K.Leclerc. Knock before entering!" A red fire Extinguisher is on a hook by Kazuko's doorway.
 
-  Illustrations:   first-aid kit  working databook
+  Illustrations:   inactive databook  credit card  first-aid kit
 
 > get extinguisher
-[ Middle upper corridor                                 Score: 72    3:00 pm ]
-The shirt suddenly changes colour. Now it says: ''Be Alert, JAPAN ! (Japan needs more lerts.)''
-
+[ Middle upper corridor                                 Score: 36    3:07 pm ]
 You are now carrying the red extinguisher.
 
 > w
-[ Kazuko's room                                         Score: 72    3:02 pm ]
+[ Kazuko's room                                         Score: 36    3:08 pm ]
 
 Kazuko's room
 This room has been "Modified" a bit ! The floor is covered in some
@@ -288,61 +321,102 @@ in the air.
 It looks as if the early alarm this morning disturbed something; not ALL
 of the clothing on the floor is built to fit females......
 
-  Illustrations:   first-aid kit  working databook
+  Illustrations:   inactive databook  credit card  first-aid kit
 
 > open wardrobe
-[ Kazuko's room                                         Score: 87    3:02 pm ]
+[ Kazuko's room                                         Score: 51    3:08 pm ]
 The full-sized wardrobe is now open.
 Inside, you see the following:
    A red security pass ( in the wardrobe. )
    A classic military issue respirator ( in the wardrobe )
 
 > get pass
-[ Kazuko's room                                         Score: 87    3:04 pm ]
+[ Kazuko's room                                         Score: 51    3:10 pm ]
 You are now carrying the security pass.
 
 > e
-[ Middle upper corridor                                 Score: 87    3:06 pm ]
+[ Middle upper corridor                                 Score: 51    3:10 pm ]
 
 Middle upper corridor
 You are in the middle of a clean tiled corridor. (Perfect for skating on. Wheee !. Don't skate North; there's steps going down, but to the South you've only a pair of fragile glass doors with a big drop below to worry about.) To the East is a blank room; the door on the West side reads "K.Leclerc. Knock before entering!"
 
-  Illustrations:   first-aid kit  working databook
+  Illustrations:   inactive databook  credit card  first-aid kit
+
+> s
+[ Sunny end of corridor                                 Score: 51    3:10 pm ]
+
+Sunny end of corridor
+It looks a nice sunny morning outside. Very quiet, though.
+
+  Illustrations:   inactive databook  credit card  first-aid kit
+
+> e
+[ Shiitake's room                                       Score: 56    3:12 pm ]
+
+Shiitake's room
+You are in a student's room. The walls are bare and austere, except
+for a large poster and a bookcase. On the floor is a thin mattress,
+hastily vacated.
+   A stirringly militaristic poster fixed to the wall. ( on the wall )
+   A hard, under-stuffed cotton mattress. Hastily vacated. ( on the floor. )
+   A hardcopy Newspaper ( on a table. )
+   A fascinating magazine of Genemeld exotics ( under the mattress. )
+
+  Illustrations:   inactive databook  credit card  first-aid kit
+
+> get magazine
+You are now carrying the artistic magazine.
+
+> w
+[ Sunny end of corridor                                 Score: 56    3:12 pm ]
+
+Sunny end of corridor
+You are at the end of a corridor. Southwards the glass doors open onto a wide verandah. Northwards are the stairs you came up. To the West is a blank room, but opposite the door reads "S.Tabi".
+
+  Illustrations:   inactive databook  credit card  first-aid kit
 
 > n
-[ Upper corridor                                        Score: 87    3:08 pm ]
+[ Middle upper corridor                                 Score: 56    3:14 pm ]
+
+Middle upper corridor
+You are in the middle of a clean tiled corridor. (Perfect for skating on. Wheee !. Don't skate North; there's steps going down, but to the South you've only a pair of fragile glass doors with a big drop below to worry about.) To the East is a blank room; the door on the West side reads "K.Leclerc. Knock before entering!"
+
+  Illustrations:   inactive databook  credit card  first-aid kit
+
+> n
+[ Upper corridor                                        Score: 56    3:15 pm ]
 
 Upper corridor
 You are at the end of a tiled corridor with some steps leading downwards. To the South the passage ends at a pair of glass doors. The door to the West is labelled "H.Graben / M.Kohaki", and opposite is another door labelled "BATHROOM".
 
-  Illustrations:   first-aid kit  working databook
+  Illustrations:   inactive databook  credit card  first-aid kit
 
 > d
-[ North Corridor                                        Score: 87    3:09 pm ]
+[ North Corridor                                        Score: 56    3:16 pm ]
 
 North Corridor
 You are at the end of a carpeted corridor. Stairs lead upwards, while to the South the passage ends at a pair of doors. To the West is a blank door; the door to the East is labelled "Bathroom".
 
-  Illustrations:   first-aid kit  working databook
+  Illustrations:   inactive databook  credit card  first-aid kit
 
 > s
-[ Middle of corridor                                    Score: 87    3:10 pm ]
+[ Middle of corridor                                    Score: 56    3:16 pm ]
 
 Middle of corridor
 You are in the middle of a corridor. To the South you see a pair of doors leading outside; North are a flight of stairs going up. To the West is a door labelled "H.R.H. Ctuline"; to the East the door is marked "Kitchen".
 
-  Illustrations:   first-aid kit  working databook
+  Illustrations:   inactive databook  credit card  first-aid kit
 
 > s
-[ South end of corridor                                 Score: 87    3:10 pm ]
+[ South end of corridor                                 Score: 56    3:16 pm ]
 
 South end of corridor
 This is the outer end of the corridor. South are a pair of glass doors leading onto a porch outside. North, the corridor passes more doors before ending at a flight of stairs. East is a blank door; West is a door with "S.Hoki" on the nameplate.
 
-  Illustrations:   first-aid kit  working databook
+  Illustrations:   inactive databook  credit card  first-aid kit
 
 > s
-[ Porch                                                 Score: 87    3:12 pm ]
+[ Porch                                                 Score: 56    3:16 pm ]
 
 Porch
 You are standing in a porch outside the dormitory . To the North you
@@ -351,42 +425,261 @@ path leads towards a wide road leading through the main Academy
 complex. Southwards the road winds out of sight along the beach.
    A bulletin board with several notices ( in a plexiglass case )
 
-  Illustrations:   first-aid kit  working databook
+  Illustrations:   inactive databook  credit card  first-aid kit
+
+> s
+[ The road towards the town.                            Score: 56    3:16 pm ]
+
+The road towards the town.
+You are on the road running along the beach. To the West you can see
+the waters of the lagoon: to the North the road leads past a two-
+storey building with glass doors. Southwards there are buildings in
+the far distance.
+   A multi-lingual signpost.
+
+  Illustrations:   inactive databook  credit card  first-aid kit
+
+> s
+[ The approach to town.                                 Score: 56   12:12 am ]
+
+The approach to town.
+You are on the long road between Toho Academy and the town. To the South, you see the town buildings a hundred metres or so away. To the North, you can just see the Academy - and in the far distance, trails of smoke on the horizon.
+
+  Illustrations:   inactive databook  credit card  first-aid kit
+
+> s
+[ The town square                                       Score: 56   12:17 am ]
+
+The town square
+You are standing in the town square. There are buildings all around you except to the North and South, where the road goes through. To the Northwest you can see a concrete building with the sign "MECHA BAR"; to the West is the JSDF Headquarters. To the East is a strange traditional style building, and SouthEast is a food shop.
+
+  Illustrations:   inactive databook  credit card  first-aid kit
+
+> w
+[ The J.D.S.F. Headquarters.                            Score: 56   12:22 am ]
+Your stomach begins to rumble. You realise you're going to need a LOT of food to get through a day like this one promises to be.
+
+The J.D.S.F. Headquarters.
+This is the (small) office of the Japanese Self-Defence Force on the
+island. You see a desk and some posters on the wall. To the South is a
+heavy steel door marked "armoury".
+   An office desk piled with papers.
+   Various recruiting posters ( on the wall. )
+   A worried-looking officer of the Japanese Self-Defence Force.
+
+  Illustrations:   inactive databook  credit card  first-aid kit
+
+> show pass to officer
+Your stomach begins to rumble. You realise you're going to need a LOT of food to get through a day like this one promises to be.
+
+The officer looks very pleased to see you. 'You'd better take some weapons - it's dangerous out there !' He says, and pushes a button. A door slides open to the South.
+
+> s
+[ The JSDF armoury                                      Score: 76   12:23 am ]
+''Oh, and a few words of advice', the officer calls out after you. 'You'll need all the armour you can find out there. The main spots we're defending are the airfield, and the river bridge. ''
+
+The JSDF armoury
+The room is mostly lined with empty racks - it looks like almost
+everything is out being used right now.
+   A baby-blue machine pistol ( on the racks )
+   A standard military helmet ( on the floor. )
+   A big phosphorus grenade ( under a bench )
+
+Illustrations:   inactive databook  credit card  first-aid kit  auto pistol phosphorus grenade
+
+> get pistol
+[ The JSDF armoury                                      Score: 76   12:24 am ]
+You are now carrying the auto pistol.
+
+> get helmet
+[ The JSDF armoury                                      Score: 76   12:25 am ]
+You are now carrying the titanium helmet.
+
+> wear helmet
+[ The JSDF armoury                                      Score: 76   12:26 am ]
+The shirt suddenly changes colour. Now it says: ''BAVARIAN ILLUMINATI, 250th ANNIVERSARY. (But don't tell anyone....)''
+
+You are now wearing the titanium helmet.
+
+> n
+[ The J.D.S.F. Headquarters.                            Score: 76   12:28 am ]
+
+The J.D.S.F. Headquarters.
+This is the (small) office of the Japanese Self-Defence Force on the
+island. You see a desk and some posters on the wall. To the South is a
+heavy steel door marked "armoury".
+   An office desk piled with papers.
+   Various recruiting posters ( on the wall. )
+   A worried-looking officer of the Japanese Self-Defence Force.
+
+  Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
+
+> e
+[ The town square                                       Score: 76   12:28 am ]
+
+The town square
+You are standing in the town square. There are buildings all around you except to the North and South, where the road goes through. To the Northwest you can see a concrete building with the sign "MECHA BAR"; to the West is the JSDF Headquarters. To the East is a strange traditional style building, and SouthEast is a food shop.
+
+  Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
+
+> se
+[ Russian supermarket                                   Score: 76   12:32 am ]
+
+Russian supermarket
+The world's cheapest supermarket chain ! This is a "Gulag Extramart",
+well known for low prices and low .... well, almost everything else,
+actually. There are hundreds of metres of gleaming shelves.... and in
+this branch, there is actually something on them !
+   A hard loaf of black bread ( on the 54th shelf )
+   A catering-sized tin of cabbage (red, of course). ( on the 117th shelf. )
+
+  Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
+
+> buy bread
+Using your credit card, you buy the Bread. A loaf of solid black ryebread, that may or may not have been on the shelf since last term. It's sort of hard to tell.
+
+> eat bread
+[ Russian supermarket                                   Score: 76   12:33 am ]
+The Bread isn't too bad - in fact, it tastes rather pleasant....
+
+> out
+[ The town square                                       Score: 76   12:35 am ]
+
+The town square
+You are standing in the town square. There are buildings all around you except to the North and South, where the road goes through. To the Northwest you can see a concrete building with the sign "MECHA BAR"; to the West is the JSDF Headquarters. To the East is a strange traditional style building, and SouthEast is a food shop.
+
+  Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
+
+> n
+[ The approach to town.                                 Score: 76   12:39 am ]
+
+The approach to town.
+You are on the long road between Toho Academy and the town. To the South, you see the town buildings a hundred metres or so away. To the North, you can just see the Academy - and in the far distance, trails of smoke on the horizon.
+
+  Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
+
+> n
+[ The road towards the town.                            Score: 76   12:40 am ]
+
+The road towards the town.
+You are on the road running along the beach. To the West you can see
+the waters of the lagoon: to the North the road leads past a two-
+storey building with glass doors. Southwards there are buildings in
+the far distance.
+   A multi-lingual signpost.
+
+  Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
+
+> n
+[ Porch                                                 Score: 76   12:11 am ]
+
+Porch
+You are standing in a porch outside the dormitory . To the North you
+can see a corridor leading away inside the building. To the NW, the
+path leads towards a wide road leading through the main Academy
+complex. Southwards the road winds out of sight along the beach.
+   A bulletin board with several notices ( in a plexiglass case )
+
+  Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
 
 > nw
-[ Road between dorm and Academy                         Score: 87    3:12 pm ]
+[ Road between dorm and Academy                         Score: 76   12:11 am ]
 
 Road between dorm and Academy
 The road bends due North to the Academy buildings, and Southeast to a two-storey building with glass-fronted doors.
 
-  Illustrations:   first-aid kit  working databook
+  Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
 
 > n
-[ Toho-San Street S                                     Score: 87    3:14 pm ]
+[ Toho-San Street S                                     Score: 76   12:16 am ]
+Your stomach begins to rumble. You realise you're going to need a LOT of food to get through a day like this one promises to be.
 
 Toho-San Street S
 The sturdy buildings of the Academy surround you, scarred with generations of assaults (by things with huge claws, by the signs). To your East you see a white building with steel shutters pulled tight over the windows, and to the NW there is a featureless grey concrete pyramid.
 
-  Illustrations:   first-aid kit  working databook
+  Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
+
+> nw
+[ Naval Engineering pens                                Score: 76   12:16 am ]
+
+Naval Engineering pens
+Inside the vaulted concrete structure you see a large room with a
+complex of heavy engineering equipment. To the West, there is a
+shallow dry dock bordered to its North and South by narrow
+walkways.
+   A big hydraulic Jack ( in the corner )
+
+  Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
+
+> w
+[ (Not very) Dry Dock                                   Score: 76   12:17 am ]
+
+(Not very) Dry Dock
+Splash ! You tumble into seawater just deep enough to break your fall, and nothing more painful.
+
+  Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
+
+> ask frogbeast about servitor
+[ (Not very) Dry Dock                                   Score: 96   12:18 am ]
+The frogbeast is pleased to talk to someone - it came up to help its
+friends at the Academy, and you're the first person it's seen !
+   'I've brought you this to help.' It points to a strange entity
+floating in the air above it. 'Bye now ! Don't you go into the lagoon,
+you wouldn't last a minute there today.' It dives back underwater.
+
+> u
+[ Naval Engineering pens                                Score: 96   12:20 am ]
+
+Naval Engineering pens
+Inside the vaulted concrete structure you see a large room with a
+complex of heavy engineering equipment. To the West, there is a
+shallow dry dock bordered to its North and South by narrow
+walkways.
+   A big hydraulic Jack ( in the corner )
+   A flying Chaos servitor
+
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chaos servitor
+
+> out
+[ Toho-San Street S                                     Score: 96   12:22 am ]
+
+Toho-San Street S
+The sturdy buildings of the Academy surround you, scarred with
+generations of assaults (by things with huge claws, by the signs).
+To your East you see a white building with steel shutters pulled
+tight over the windows, and to the NW there is a featureless grey
+concrete pyramid.
+   A flying Chaos servitor
+
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chaos servitor
 
 > n
-[ Toho-San Street C                                     Score: 87    3:17 pm ]
+[ Toho-San Street C                                     Score: 96   12:26 am ]
 
 Toho-San Street C
-The buildings open out with large gaps where weathered ruins tell of earlier structures that something "happened to". Fine coral sand blows in the wind from the lagoon. To the East is a battered wooden building. You can barely make out "In...ive Hi..ry De...ent" over the door.
+The buildings open out with large gaps where weathered ruins tell of
+earlier structures that something "happened to". Fine coral sand blows
+in the wind from the lagoon. To the East is a battered wooden building.
+You can barely make out "In...ive Hi..ry De...ent" over the door.
+   A flying Chaos servitor
 
-  Illustrations:   first-aid kit  working databook
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chaos servitor
 
 > n
-[ Toho-San Street N                                     Score: 87    3:17 pm ]
+[ Toho-San Street N                                     Score: 96   12:30 am ]
 
 Toho-San Street N
-As you stand here, you can see that the Academy is divided by a deep ravine that comes out of the central hills to the East. To the North is a bridge; to the North-East is a low concrete structure with a heavy metal door. To the West is a plain building with a red cross over the door, and East is a glass cube labelled "Mathematics Dept."
+As you stand here, you can see that the Academy is divided by a deep
+ravine that comes out of the central hills to the East. To the North
+is a bridge; to the North-East is a low concrete structure with a
+heavy metal door. To the West is a plain building with a red cross
+over the door, and East is a glass cube labelled "Mathematics Dept."
+   A flying Chaos servitor
 
-  Illustrations:   first-aid kit  working databook
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chaos servitor
 
 > e
-[ Experimental Mathematics Dept.                        Score: 97    3:20 pm ]
+[ Experimental Mathematics Dept.                       Score: 106   12:31 am ]
 
 Experimental Mathematics Dept.
 The Experimental Mathematics Department is a large building with
@@ -405,23 +698,33 @@ carved from Fegenbaum Trees.
            <<   NOT cover this. SO BE WARNED "               >>
 
    A pair of three-D glasses ( on the moebius shelving )
+   A flying Chaos servitor
 
-  Illustrations:   first-aid kit  working databook
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chaos servitor
 
 > get glasses
-[ Experimental Mathematics Dept.                        Score: 97    3:21 pm ]
 You are now carrying the three-d glasses.
 
+> wear glasses
+The shirt suddenly changes colour. Now it says: ''Fu Manchu, saviour of the East. Join the Si-Fan Club.''
+
+You are now wearing the three-d glasses.
+
 > w
-[ Toho-San Street N                                     Score: 97    3:21 pm ]
+[ Toho-San Street N                                    Score: 106   12:31 am ]
 
 Toho-San Street N
-As you stand here, you can see that the Academy is divided by a deep ravine that comes out of the central hills to the East. To the North is a bridge; to the North-East is a low concrete structure with a heavy metal door. To the West is a plain building with a red cross over the door, and East is a glass cube labelled "Mathematics Dept."
+As you stand here, you can see that the Academy is divided by a deep
+ravine that comes out of the central hills to the East. To the North
+is a bridge; to the North-East is a low concrete structure with a
+heavy metal door. To the West is a plain building with a red cross
+over the door, and East is a glass cube labelled "Mathematics Dept."
+   A flying Chaos servitor
 
-  Illustrations:   first-aid kit  working databook
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chaos servitor
 
 > w
-[ Hospital Reception                                    Score: 98    3:23 pm ]
+[ Hospital Reception                                   Score: 107   12:35 am ]
 
 Hospital Reception
 This is a waiting room. At one end is a medical computer, quietly
@@ -430,21 +733,20 @@ From the amount of activity, you suspect it's running an Artificial
 Hypochondria program....
    A benchtop Cray 50-50 Computer ( on the wall )
    A free advice pamphlet ( on the desk. )
+   A flying Chaos servitor
 
-  Illustrations:   first-aid kit  working databook
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chaos servitor
 
 > get pamphlet
-[ Hospital Reception                                   Score: 118    3:24 pm ]
+[ Hospital Reception                                   Score: 127   12:37 am ]
 A friendly figure approaches. She appears to be one of the muchdespised Genemeld hybrids, but wears an Academy uniform. '   'Oh, my'... she says 'you got cut off too ? When they arrived this morning, we were meant to get to the airfield.. but then the bridge broke down. Can I come with you ? I can't fight, but I can heal you. You look like you need it.'' You are now carrying the medical pamphlet.
 
 > give durian to broohilda
-[ Hospital Reception                                   Score: 128    3:26 pm ]
-The shirt suddenly changes colour. Now it says: ''How do you tell a male from a female ermine ? Make a guess - and if your head's still on 2 seconds later - you were right.''
-
+[ Hospital Reception                                   Score: 137   12:39 am ]
 ''Thank you !' Broohilda gratefully accepts the Durian, and hungrily eats it. You can see she looks much better for that.'
 
 > e
-[ Toho-San Street N                                    Score: 128    3:26 pm ]
+[ Toho-San Street N                                    Score: 137   12:41 am ]
 
 Toho-San Street N
 As you stand here, you can see that the Academy is divided by a deep
@@ -453,25 +755,28 @@ is a bridge; to the North-East is a low concrete structure with a
 heavy metal door. To the West is a plain building with a red cross
 over the door, and East is a glass cube labelled "Mathematics Dept."
    Broohilda Marn
+   A flying Chaos servitor
 
-  Illustrations:   first-aid kit  working databook  sweet broohilda
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit sweet broohilda  chaos servitor
 
 > ne
-[ The security office.                                 Score: 133    3:31 pm ]
+[ The security office.                                 Score: 142   12:43 am ]
 
 The security office.
 This is the office temporarily used by the security guards.
    A full-length riot shield ( behind the door )
    Broohilda Marn
+   A flying Chaos servitor
 
-  Illustrations:   first-aid kit  working databook  sweet broohilda
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit sweet broohilda  chaos servitor
 
 > get shield
-[ The security office.                                 Score: 133    3:33 pm ]
+[ The security office.                                 Score: 142   12:44 am ]
 You are now carrying the riot shield.
 
 > sw
-[ Toho-San Street N                                    Score: 133    3:34 pm ]
+[ Toho-San Street N                                    Score: 142   12:46 am ]
+''I didn't manage to get any breakfast,' Broohilda mentions shyly 'Do you think we could try and find some ?''
 
 Toho-San Street N
 As you stand here, you can see that the Academy is divided by a deep
@@ -480,11 +785,12 @@ is a bridge; to the North-East is a low concrete structure with a
 heavy metal door. To the West is a plain building with a red cross
 over the door, and East is a glass cube labelled "Mathematics Dept."
    Broohilda Marn
+   A flying Chaos servitor
 
-  Illustrations:   first-aid kit  working databook  sweet broohilda
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit sweet broohilda  chaos servitor
 
 > n
-[ Remains of bridge                                    Score: 133    3:38 pm ]
+[ Remains of bridge                                    Score: 142   12:47 am ]
 
 Remains of bridge
 From the distance you couldn't see that the central span of the bridge
@@ -493,11 +799,12 @@ battle; ammunition cases and scorch marks show where this crossing was
 held for awhile. Across the gap you can see the main Academy
 buildings, while by the ravine is a hastily sandbagged bunker.
    Broohilda Marn
+   A flying Chaos servitor
 
-  Illustrations:   first-aid kit  working databook  sweet broohilda
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit sweet broohilda  chaos servitor
 
 > e
-[ Abandoned bunker                                     Score: 138    3:42 pm ]
+[ Abandoned bunker                                     Score: 147   12:49 am ]
 
 Abandoned bunker
 This is a concrete pit looking out over the bridge and the swirling
@@ -506,30 +813,29 @@ the place needs constant (occasional) use over the years.
    A roughly finished wooden crate ( in the corner. )
    A kevlar armoured jacket ( on a hook. )
    Broohilda Marn
+   A flying Chaos servitor
 
-Illustrations:   first-aid kit  working databook  armoured jacket  sweet broohilda
+Illustrations:   inactive databook  credit card  auto pistol  first-aid kit armoured jacket  sweet broohilda  chaos servitor
 
 > open crate
-[ Abandoned bunker                                     Score: 138    3:44 pm ]
-The shirt suddenly changes colour. Now it says: ''BAVARIAN ILLUMINATI, 250th ANNIVERSARY. (But don't tell anyone....)''
-
+[ Abandoned bunker                                     Score: 147   12:51 am ]
 The wooden crate is now open.
 Inside, you see the following:
    An antique Panzerfaust ( in the crate )
 
 > get panzerfaust
+[ Abandoned bunker                                     Score: 147   12:53 am ]
 You are now carrying the replica panzerfaust.
 
 > get jacket
-[ Abandoned bunker                                     Score: 138    3:45 pm ]
+[ Abandoned bunker                                     Score: 147   12:55 am ]
 You are now carrying the armoured jacket.
 
 > wear jacket
-[ Abandoned bunker                                     Score: 138    3:47 pm ]
 You are now wearing the armoured jacket.
 
 > w
-[ Remains of bridge                                    Score: 138    3:48 pm ]
+[ Remains of bridge                                    Score: 147   12:56 am ]
 
 Remains of bridge
 From the distance you couldn't see that the central span of the bridge
@@ -538,68 +844,154 @@ battle; ammunition cases and scorch marks show where this crossing was
 held for awhile. Across the gap you can see the main Academy
 buildings, while by the ravine is a hastily sandbagged bunker.
    Broohilda Marn
+   A flying Chaos servitor
 
-Illustrations:   first-aid kit  replica panzerfaust  working databook armoured jacket  sweet broohilda
+Illustrations:   inactive databook  credit card  auto pistol  replica panzerfaust  first-aid kit  armoured jacket  sweet broohilda  chaos servitor
 
 > d
-[ The river !                                          Score: 138    3:51 pm ]
+[ The river !                                          Score: 147    1:01 am ]
 
 The river !
 As you try and get down from the bridge, you slip and go tumbling
 into the ravine ! The swift current sweeps you away downstream
 several hundred metres, until the ravine opens out by the beach.
    Broohilda Marn
+   A flying Chaos servitor
 
-Illustrations:   first-aid kit  replica panzerfaust  working databook armoured jacket  sweet broohilda
+Illustrations:   inactive databook  credit card  auto pistol  replica panzerfaust  first-aid kit  armoured jacket  sweet broohilda  chaos servitor
 
 > w
-[ River bank                                           Score: 120    3:51 pm ]
+[ River bank                                           Score: 147    1:06 am ]
 As you are hurled down the ravine by the force of water, you are swept against rocks and tree roots. It Hurts....
 
-As the water reaches the databook, you hear an alarming hiss and
-fizzing noise......
+Your fur eventually is dry. Ahhhh - that feels better.
 OWWWWWW ! That Hurt........
+The same thing hits Broohilda, standing at your side.... she
+collapses, but slowly gets to her feet, trying to staunch her wound.
 
 River bank
 There is a low bank of shingle cast up where the river comes
 out of a sharply cut ravine inland. West is a beach where the
 river spills out into the Lagoon.
    Broohilda Marn
+   A flying Chaos servitor
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust armoured jacket  sweet broohilda
+Illustrations:   inactive databook  credit card  auto pistol  replica panzerfaust  first-aid kit  armoured jacket  sweet broohilda  chaos servitor
+
+> put new batteries in databook
+[ River bank                                           Score: 185    1:08 am ]
+The screen of the databook comes to life !
+               You see an index displayed.
 
 > drink water
-[ River bank                                           Score: 120    3:55 pm ]
+[ River bank                                           Score: 185    1:11 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:14 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:16 am ]
 The water is cold but refreshing.
 
 > drink water
 The water is cold but refreshing.
 
 > drink water
-[ River bank                                           Score: 120    3:56 pm ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:21 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:22 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:25 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:28 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:29 am ]
+The shirt suddenly changes colour. Now it says: ''Fu Manchu, saviour of the East. Join the Si-Fan Club.''
+
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:30 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:33 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:35 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:36 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:38 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:40 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:44 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:47 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:52 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:55 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    1:59 am ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 185    2:02 am ]
 The water is cold but refreshing.
 
 > drink water
 The water is cold but refreshing.
 
 > drink water
-[ River bank                                           Score: 120    3:57 pm ]
+[ River bank                                           Score: 185    2:03 am ]
 The water is cold but refreshing.
 
 > drink water
-[ River bank                                           Score: 120    3:59 pm ]
+[ River bank                                           Score: 185    2:07 am ]
 The water is cold but refreshing.
 
 > drink water
-[ River bank                                           Score: 120    4:03 pm ]
+[ River bank                                           Score: 185    2:11 am ]
 The water is cold but refreshing.
 
 > dry self with towel
-[ River bank                                           Score: 120    4:07 pm ]
-Your fur eventually is dry. Ahhhh - that feels better.
+[ River bank                                           Score: 185    2:16 am ]
+How are you going to do that, when you're not wet ?
 
 > w
-[ Beach North of river                                 Score: 120    4:07 pm ]
+[ Beach North of river                                 Score: 185    2:20 am ]
 
 Beach North of river
 You stand on the bank of a rushing torrent to the South. It doesn't
@@ -607,11 +999,12 @@ look very inviting - and neither does the churned waters to the West !
 Northwards the beach continues, trapped by unbroken backs of tall
 buildings. Eastwards is a shingle bank on the river itself.
    Broohilda Marn
+   A flying Chaos servitor
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust armoured jacket  sweet broohilda
+Illustrations:   credit card  auto pistol  replica panzerfaust  working databook  first-aid kit  armoured jacket  sweet broohilda  chaos servitor
 
 > n
-[ Beach behind Academy                                 Score: 120    4:07 pm ]
+[ Beach behind Academy                                 Score: 185    2:24 am ]
 
 Beach behind Academy
 You stand on a narrow sand beach North of a river mouth. To the West
@@ -620,13 +1013,12 @@ of the Academy buildings. To the North you see the sand spit continue
 into the distance, after passing a break in the buildings.
    A pretty sea shell ( in the sand )
    Broohilda Marn
+   A flying Chaos servitor
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust armoured jacket  sweet broohilda
+Illustrations:   credit card  auto pistol  replica panzerfaust  working databook  first-aid kit  armoured jacket  sweet broohilda  chaos servitor
 
 > n
-[ Beach behind Academy N                               Score: 120    4:10 pm ]
-'I've heard there's a Teleport working in one of the Academy buildings,' Broohilda mentions 'though I think they had some trouble with it.'
-
+[ Beach behind Academy N                               Score: 185    2:27 am ]
 As you look up, you see a huge explosion blossom where an aircraft has opened up on one of the flying monsters. Unfortunately, redhot shrapnel now rains down on you !
 
 Beach behind Academy N
@@ -635,262 +1027,837 @@ lagoon, turning it into a long sand spit. You can see some sort of
 movement at the far end. There is a break in the buildings here, and
 you see a flight of steps leading up through an archway.
    Broohilda Marn
+   A flying Chaos servitor
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust armoured jacket  sweet broohilda
+Illustrations:   credit card  auto pistol  replica panzerfaust  working databook  first-aid kit  armoured jacket  sweet broohilda  chaos servitor
+
+> n
+[ Sand spit S                                          Score: 185    2:32 am ]
+
+Sand spit S
+The sand spit is bordered to the East and West by the waters of the
+lagoon. To the South, you see a break in the buildings, and to the
+North there is a disturbance of some kind. You can hear distant noises
+of what sounds like battle.
+A set of small tracks coming from the North end here - where a small
+tank-like robot is stuck in a patch of soft sand. One red light glows
+tiredly on the control panel.
+   Broohilda Marn
+   A flying Chaos servitor
+
+Illustrations:   credit card  auto pistol  replica panzerfaust  working databook  first-aid kit  armoured jacket  sweet broohilda  chaos servitor
+
+> pull robot
+[ Sand spit S                                          Score: 205    2:32 am ]
+With a loud sucking noise, it comes out. Extremely messy. There is a green and brown robot, looking like an original WW1 tank, scaled down to a couple of metres. On its flat deck there are cargo straps. The words "G.L.R.  Mech. Tr. 117 Luft." are stencilled on its side. As you move, it follows you obediently. What robot?  There is no robot here to pull.
+
+> s
+[ Beach behind Academy N                               Score: 205    2:33 am ]
+As you move off, you stagger slightly under the weight of your load.
+
+Beach behind Academy N
+The beach to the North is separated from the Academy by an arm of the
+lagoon, turning it into a long sand spit. You can see some sort of
+movement at the far end. There is a break in the buildings here, and
+you see a flight of steps leading up through an archway.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+
+Illustrations:   credit card  auto pistol  replica panzerfaust  working databook  first-aid kit  armoured jacket  active robot  sweet broohilda  chaos servitor
 
 > u
-[ Stairs to main Academy                               Score: 125    4:13 pm ]
+[ Stairs to main Academy                               Score: 210    2:34 am ]
 
 Stairs to main Academy
 The stairs lead from the beach towards the main Northern block of
 the Academy buildings.
    A large and heavy sledgehammer ( next to the boar )
+   A small tracked robot
    Broohilda Marn
    A grey boar in field mecha
+   A flying Chaos servitor
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust armoured jacket  huge sledgehammer  sweet broohilda  grey boar
+Illustrations:   credit card  auto pistol  replica panzerfaust  working databook  first-aid kit  armoured jacket  huge sledgehammer  active robot  sweet broohilda  grey boar  chaos servitor
 
 > get sledgehammer
-[ Stairs to main Academy                               Score: 125    4:15 pm ]
+[ Stairs to main Academy                               Score: 210    2:39 am ]
 ''Hello there !' The boar seems surprised to see you. 'Afraid it's not as much fun round here as last night.' (Your ears flush as you remember him from last night's party...). 'In fact, we've got a major vermin problem in there. You might need this.' He hands you the sledgehammer.' You are now carrying the huge sledgehammer.
 
 > u
-[ Crossroads                                           Score: 125    4:19 pm ]
+[ Crossroads                                           Score: 210    2:44 am ]
 
 Crossroads
 A major crossroad is here, with the main N-S street cut by a smaller
 one. Off to the North, what looks like a living ball of flame touches
 down as you watch.
 A battered road sign creaks in the wind.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   credit card  auto pistol  replica panzerfaust  huge sledgehammer  working databook  first-aid kit  armoured jacket  active robot sweet broohilda  chaos servitor
+
+> s
+[ Toho-San Street S                                    Score: 210    2:47 am ]
+
+Toho-San Street S
+On each side of you buildings soar four storeys high. To the South
+you see the shattered bridge, and the other buildings across the
+ravine. East is a shuttered building labelled "Domestic Crafts",
+while West is a long low building with windows near the roof. It
+looks like a gym.
+   A small tracked robot
+   Broohilda Marn
+   A horde of small blue creatures
+   A flying Chaos servitor
+
+Illustrations:   credit card  auto pistol  replica panzerfaust  huge sledgehammer  working databook  first-aid kit  armoured jacket  active robot sweet broohilda  chaos servitor
+
+> attack smurfs with sledgehammer
+[ Toho-San Street S                                    Score: 210    2:49 am ]
+The sledgehammer soars through the air toward the smurfs.  It's a direct hit! The smurfs screeches angrily and writhes in agony as it fades away in a cloud of green smoke.
+
+> get sledgehammer
+[ Toho-San Street S                                    Score: 210    2:52 am ]
+OWWWWWW ! That Hurt........
+You are now carrying the huge sledgehammer.
+
+> e
+[ Domestic Science Department.                         Score: 215    2:54 am ]
+
+Domestic Science Department.
+Here is where the students of Toho come to learn the almost lost arts
+of producing edible food without a Cuisine-O-Matic Mk. 77 Autochef
+robot. Your stomach growls; it seems a long time since you ate anything
+but soybean or Spam substitutes.....
+   A closed green cupboard ( on the wall. )
+   White heat-resistant gloves ( by the cookers )
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+
+Illustrations:   credit card  auto pistol  replica panzerfaust  huge sledgehammer  working databook  first-aid kit  armoured jacket  active robot sweet broohilda  chaos servitor
+
+> get gloves
+[ Domestic Science Department.                         Score: 215    2:55 am ]
+You are now carrying the fireproof gloves.
+
+> wear gloves
+You are now wearing the fireproof gloves.
+
+> open cupboard
+[ Domestic Science Department.                         Score: 215    2:56 am ]
+The green cupboard is now open.
+Inside, you see the following:
+   A freshly prepared lunchpack ( on the shelf )
+
+> get lunchpack
+[ Domestic Science Department.                         Score: 215    2:58 am ]
+You are now carrying the fresh lunchpack.
+
+> give lunchpack to broohilda
+[ Domestic Science Department.                         Score: 225    3:00 am ]
+''Thank you !' Broohilda gratefully accepts the Lunchpack, and hungrily eats it. You can see she looks much better for that.'
+
+> w
+[ Toho-San Street S                                    Score: 225    3:00 am ]
+
+Toho-San Street S
+On each side of you buildings soar four storeys high. To the South
+you see the shattered bridge, and the other buildings across the
+ravine. East is a shuttered building labelled "Domestic Crafts",
+while West is a long low building with windows near the roof. It
+looks like a gym.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+
+Illustrations:   credit card  auto pistol  replica panzerfaust  huge sledgehammer  working databook  first-aid kit  armoured jacket  active robot sweet broohilda  chaos servitor
 
 > n
-[ Zero-san Street s.                                   Score: 125    4:23 pm ]
+[ Crossroads                                           Score: 225    3:03 am ]
+
+Crossroads
+The main street of the Academy runs roughly N-S paralell to the
+beach. To the East, a narrow alley winds between buildings into the
+hills of the interior. Southwards, you can see the pillars of the
+bridge over the river.
+   A battered road sign ( on the southeast side )
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+
+Illustrations:   credit card  auto pistol  replica panzerfaust  huge sledgehammer  working databook  first-aid kit  armoured jacket  active robot sweet broohilda  chaos servitor
+
+> drop sledgehammer
+You drop the huge sledgehammer.
+
+> drop panzerfaust
+[ Crossroads                                           Score: 225    3:08 am ]
+You drop the replica panzerfaust.
+
+> drop red extinguisher
+[ Crossroads                                           Score: 225    3:13 am ]
+You drop the red extinguisher.
+
+> drop toolkit
+[ Crossroads                                           Score: 225    3:15 am ]
+You drop the small toolkit.
+
+> drop shield
+You drop the riot shield.
+
+> drop pistol
+[ Crossroads                                           Score: 225    3:16 am ]
+You drop the auto pistol.
+
+> remove jacket
+You remove the armoured jacket.
+
+> drop jacket
+You don't seem to have the armoured jacket.
+
+> drop databook
+[ Crossroads                                           Score: 225    3:18 am ]
+You drop the working databook.
+
+> e
+[ The road to the hills                                Score: 163    3:20 am ]
+
+The road to the hills
+There is a narrow track that leaves the Academy and winds into the
+hills; far above you can see it cutting through the bamboo groves.
+It looks as if it is much older than the other roads you've seen, and
+vanishes from view in a flight of steps going uphill.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+
+Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos servitor
+
+> u
+[ Steps on hillside                                    Score: 163    3:23 am ]
+
+Steps on hillside
+The long flight of steps wins up the hillside. You look out on the
+Academy buildings below, and the furious battle raging on the North
+end of the island. The track carries on Eastwards, and a narrow path
+leads off into the woods North-Eastwards.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+
+Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos servitor
+
+> e
+[ Hillside track facing South                          Score: 163    3:23 am ]
+With a grating sound, the little robot's tracks slip for an instant as it follows you.
+
+Hillside track facing South
+The track climbs up the South side of the island for a few hundred
+metres, and begins to turn Northeast.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+
+Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos servitor
+
+> ne
+[ Hillside track                                       Score: 163    3:25 am ]
+
+Hillside track
+You are high on the hill now, looking over to the town and harbour in
+the distance. Stairs lead upwards to the hilltop, and there is a
+clearing off the path to the East. The Academy is now more than a
+kilometer to the SW of you.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+
+Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos servitor
+
+> e
+[ Forest Clearing                                      Score: 163    3:28 am ]
+
+Forest Clearing
+There is an almost circular clearing off to the side of the path, where
+the bamboo has been cut back some months ago. In the centre of the
+clearing is the remains of a bonfire, with some scattered bones.
+   The sprouting stalks of young bamboo. ( around the edge )
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+A wild bear is in the clearing. It leaves off eating bamboo and comes
+towards you, snuffling loudly.
+
+Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos servitor
+
+> get bamboo
+[ Forest Clearing                                      Score: 163    3:29 am ]
+You are now carrying the young bamboo.
+
+> give bamboo to bear
+[ Forest Clearing                                      Score: 198    3:34 am ]
+The robot takes the wrong turn for a few metres, before rediscovering where you've gone to.
+
+He seems to recognise a fellow vegetarian. It snuffles you all over, scenting food. You scratch him behind the ears, and he snorts contentedly. As you move, he pads along behind. The bear takes the food and happily crunches it. You have made a friend here.
+
+> w
+[ Hillside track                                       Score: 198    3:37 am ]
+
+Hillside track
+You are high on the hill now, looking over to the town and harbour in
+the distance. Stairs lead upwards to the hilltop, and there is a
+clearing off the path to the East. The Academy is now more than a
+kilometer to the SW of you.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos servitor
+
+> sw
+[ Hillside track facing South                          Score: 198    3:40 am ]
+
+Hillside track facing South
+The track climbs up the South side of the island for a few hundred
+metres, and begins to turn Northeast.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos servitor
+
+> w
+[ Steps on hillside                                    Score: 198    3:40 am ]
+
+Steps on hillside
+The long flight of steps wins up the hillside. You look out on the
+Academy buildings below, and the furious battle raging on the North
+end of the island. The track carries on Eastwards, and a narrow path
+leads off into the woods North-Eastwards.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos servitor
+
+> d
+[ The road to the hills                                Score: 198    3:45 am ]
+The robot takes the wrong turn for a few metres, before rediscovering where you've gone to.
+
+The road to the hills
+There is a narrow track that leaves the Academy and winds into the
+hills; far above you can see it cutting through the bamboo groves.
+It looks as if it is much older than the other roads you've seen, and
+vanishes from view in a flight of steps going uphill.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos servitor
+
+> w
+[ Crossroads                                           Score: 260    3:48 am ]
+With a grating sound, the little robot's tracks slip for an instant as it follows you.
+
+Crossroads
+The main street of the Academy runs roughly N-S paralell to the
+beach. To the East, a narrow alley winds between buildings into the
+hills of the interior. Southwards, you can see the pillars of the
+bridge over the river.
+   A small toolkit
+   A red fire extinguisher
+   A baby-blue machine pistol
+   An antique Panzerfaust
+   A kevlar armoured jacket
+   A full-length riot shield
+   A large and heavy sledgehammer
+   A battered road sign ( on the southeast side )
+   A databook with the "ready" prompt flashing.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   credit card  first-aid kit  auto pistol  replica panzerfaust armoured jacket  huge sledgehammer  working databook  active robot  sweet broohilda  chaos servitor
+
+> give sledgehammer to robot
+[ Crossroads                                           Score: 255    3:52 am ]
+You strap the Sledgehammer securely onto the robot's cargo deck.
+
+> give panzerfaust to robot
+[ Crossroads                                           Score: 255    3:55 am ]
+You strap the Panzerfaust securely onto the robot's cargo deck.
+
+> get red extinguisher
+[ Crossroads                                           Score: 255    3:58 am ]
+You are now carrying the red extinguisher.
+
+> get toolkit
+[ Crossroads                                           Score: 255    4:02 am ]
+You feel the bear's wet nose eagerly nudging your tail. It could be he's Omnivorous in other ways than diet.......
+
+You are now carrying the small toolkit.
+
+> get shield
+You are now carrying the riot shield.
+
+> get pistol
+You are now carrying the auto pistol.
+
+> get jacket
+You are now carrying the armoured jacket.
+
+> wear jacket
+[ Crossroads                                           Score: 255    4:05 am ]
+You are now wearing the armoured jacket.
+
+> get databook
+[ Crossroads                                           Score: 255    4:10 am ]
+You are now carrying the working databook.
+
+> n
+[ Zero-san Street s.                                   Score: 255    4:14 am ]
 
 Zero-san Street s.
 The street runs Northwards. To the East, there are shuttered shops,
 while to the West is one of the academy buildings ... it looks like
 somebody had a desperate attempt to spell "Archaelogy".
+   A small tracked robot
    Broohilda Marn
    A flaming alien space monster
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   credit card  auto pistol  working databook  first-aid kit armoured jacket  active robot  sweet broohilda  chaos servitor
 
-> attack monster with extinguisher
-[ Zero-san Street s.                                   Score: 125    4:28 pm ]
+> attack monster with red extinguisher
+[ Zero-san Street s.                                   Score: 255    4:16 am ]
 The extinguisher soars through the air toward the monster.  It's a direct hit! The monster screeches angrily and writhes in agony as it fades away in a cloud of green smoke.
 
 > get red extinguisher
-[ Zero-san Street s.                                   Score: 125    4:29 pm ]
-You are now carrying the red extinguisher.
+[ Zero-san Street s.                                   Score: 255    4:18 am ]
+As a large lizard flies overhead, the bear snarls up at it. You get the idea he'll be on your side in a fight.
+
+The servitor extends part of its hyperspatial warp, and deflects some of the damage from you. You are now carrying the red extinguisher.
+
+> w
+[ Arcaneology Dept.                                    Score: 261    4:22 am ]
+
+Arcaneology Dept.
+The Arcaneology Department. This is one of the Academy's more
+(in)famous areas, where they study some of the planet's more Senior
+Entities. According to the various posters and books lying around,
+a lot of the coursework is in the form of field trips and personal
+interviews....
+   An informational poster ( on the wall )
+   A pendant talisman of grey stone ( on the desk )
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   credit card  auto pistol  working databook  first-aid kit armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> get talisman
+[ Arcaneology Dept.                                    Score: 261    4:24 am ]
+You are now carrying the grey talisman.
+
+> wear talisman
+You are now wearing the grey talisman.
+
+> e
+[ Zero-san Street s.                                   Score: 261    4:25 am ]
+
+Zero-san Street s.
+The street runs Northwards. To the East, there are shuttered shops,
+while to the West is one of the academy buildings ... it looks like
+somebody had a desperate attempt to spell "Archaelogy".
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   credit card  auto pistol  working databook  first-aid kit armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> e
+[ Sports Shop                                          Score: 261    4:26 am ]
+As you move off, you stagger slightly under the weight of your load.
+
+Sports Shop
+The island's only sports shop. There are only posters up advertising
+the wonderful goods that will be arriving next week.... it seems the
+stock arrives on the same plane as the rest of the students. There is
+a counter with various odds and ends left behind: you see a Torch, a
+Compass and a Skijacket on sale.
+   A small tracked robot
+   Broohilda Marn
+   The Sports Shopkeeper
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   credit card  auto pistol  working databook  first-aid kit armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> buy torch
+[ Sports Shop                                          Score: 271    4:27 am ]
+Using your credit card, you buy the Torch. A rugged emergency torch, looks useful.
+
+> buy compass
+[ Sports Shop                                          Score: 276    4:28 am ]
+You feel the bear's wet nose eagerly nudging your tail. It could be he's Omnivorous in other ways than diet.......
+
+Using your credit card, you buy the Compass. The compass is a compact, but finely made piece of equipment. It is tritium-lit, and will even point the direction in the dark. Handy !
+
+> get compass
+[ Sports Shop                                          Score: 276    4:29 am ]
+You are now carrying the prismatic compass.
+
+> get torch
+You feel the bear's wet nose eagerly nudging your tail. It could be he's Omnivorous in other ways than diet.......
+
+You already have the emergency torch!
+
+> give card to robot
+[ Sports Shop                                          Score: 276    4:31 am ]
+You strap the Card securely onto the robot's cargo deck.
+
+> w
+[ Zero-san Street s.                                   Score: 276    4:31 am ]
+
+Zero-san Street s.
+The street runs Northwards. To the East, there are shuttered shops,
+while to the West is one of the academy buildings ... it looks like
+somebody had a desperate attempt to spell "Archaelogy".
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
 > n
-[ Zero-San Street C.                                   Score: 125    4:31 pm ]
+[ Zero-San Street C.                                   Score: 276    4:31 am ]
+Broohilda tugs at your sleeve. 'I think we ought to get to the hangars as soon as possible,' she warns.
+
+The bear gives a low growl as it catches an unfamiliar scent.
 
 Zero-San Street C.
 You can see the Northern end of the Academy from here. To the East
 are more shops, while to the West is a commercial building labelled
 "PacZone Travel Centre."
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
 > n
-[ Zero-San Street N.                                   Score: 125    4:33 pm ]
+[ Zero-San Street N.                                   Score: 276    4:34 am ]
 
 Zero-San Street N.
 The street stretches North to South. To the West is a building
 looking vaguely like a temple, and to the East a large industrial
 complex sprawls, with old-fashioned cranes and chimneys.
 To the North, the buildings open out to a wide open area.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
 > e
-[ Historical Engineering                               Score: 125    4:37 pm ]
+[ Historical Engineering                               Score: 276    4:35 am ]
 
 Historical Engineering
 This is a huge lattice-roofed building, crowded with old-fashioned
 assembly jigs. You can't see a robot in the whole place ! Various
 vehicles are being assembled here. There is a small door to the East.
    A half-finished classic tank ( on assembly jigs )
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
 > e
-[ Contemporary repair shop                             Score: 130    4:39 pm ]
+[ Contemporary repair shop                             Score: 281    4:37 am ]
 
 Contemporary repair shop
 This is more like it ! You realise this must be where the aircraft
 you have seen overhead get repaired and rebuilt. There are some
 decent modern pieces of kit here.
    A black fire extinguisher ( on the floor. )
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
 > get black extinguisher
-[ Contemporary repair shop                             Score: 130    4:40 pm ]
 You are now carrying the black extinguisher.
 
 > w
-[ Historical Engineering                               Score: 130    4:41 pm ]
+[ Historical Engineering                               Score: 281    4:37 am ]
 
 Historical Engineering
 This is a huge lattice-roofed building, crowded with old-fashioned
 assembly jigs. You can't see a robot in the whole place ! Various
 vehicles are being assembled here. There is a small door to the East.
    A half-finished classic tank ( on assembly jigs )
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
 > w
-[ Zero-San Street N.                                   Score: 130    4:43 pm ]
+[ Zero-San Street N.                                   Score: 281    4:38 am ]
+As a large lizard flies overhead, the bear snarls up at it. You get the idea he'll be on your side in a fight.
 
 Zero-San Street N.
 The street stretches North to South. To the West is a building
 looking vaguely like a temple, and to the East a large industrial
 complex sprawls, with old-fashioned cranes and chimneys.
 To the North, the buildings open out to a wide open area.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
 > n
-[ Zero-San Street end.                                 Score: 130    4:46 pm ]
+[ Zero-San Street end.                                 Score: 281    4:43 am ]
 
 Zero-San Street end.
 The road opens out to a wide expanse to the North; through the smoke you
 can see an airfield, where various huge shapes are stomping around. To
 the West is a large building in corporate colours, while to the East is
 the rubble of a demolished building.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
 > e
-[ Smashed building                                     Score: 130    4:48 pm ]
-Broohilda jumps at some sound behind you. You turn round - but there's nothing there you can see.
+[ Smashed building                                     Score: 281    4:43 am ]
 
 Smashed building
 You can't see what this building was yesterday - something seems
 to have hit it RATHER hard.
    An aircraft, its shape wreathed in flame ! ( crashed into building. )
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 The smell of spilled fuel suddenly turns to the scent of burning from
 all around the crash site. Oh, oh....
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
 > attack fire with black extinguisher
-[ Smashed building                                     Score: 130    4:52 pm ]
-The extinguisher soars through the air toward the fire.  It's a direct hit! The fire screeches angrily and writhes in agony as it fades away in a cloud of green smoke.
+[ Smashed building                                     Score: 281    4:48 am ]
+The servitor extends part of its hyperspatial warp, and deflects some of the damage from you. The extinguisher soars through the air toward the fire.  It's a direct hit! The fire screeches angrily and writhes in agony as it fades away in a cloud of green smoke.
 
 > get black extinguisher
-[ Smashed building                                     Score: 140    4:52 pm ]
-You are now carrying the black extinguisher.
+[ Smashed building                                     Score: 291    4:48 am ]
+The servitor extends part of its hyperspatial warp, and deflects some of the damage from you. You are now carrying the black extinguisher.
 
 > w
-[ Zero-San Street end.                                 Score: 150    4:52 pm ]
-As you move off, you stagger slightly under the weight of your load.
+[ Zero-San Street end.                                 Score: 301    4:49 am ]
+The gas gradually disperses, and you can breathe again. As you move, you discover the surface underfoot is slippery - as if a giant slug had been here.
+
+OWWWWWW ! That Hurt........
 
 Zero-San Street end.
 The road opens out to a wide expanse to the North; through the smoke you
 can see an airfield, where various huge shapes are stomping around. To
 the West is a large building in corporate colours, while to the East is
 the rubble of a demolished building.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
 > n
-[ E.side of runway                                     Score: 150    4:52 pm ]
+[ E.side of runway                                     Score: 301    4:50 am ]
+The robot beeps randomly at you.
 
 E.side of runway
 The main runway is half obscured by smoke ahead of you. Bursts of
 cannon shells rip at random out of the distance !
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
 > n
-[ S.E. verge of runway                                 Score: 150    4:57 pm ]
-Beside you, Broohilda looks up at the sky nervously.
+[ E.side of runway                                     Score: 301    4:53 am ]
+With a rushing of wings, a colossal insect dives on you. The giant insect looks you up and down with cold jewelled eyes. Its razor-edged mandibles rasp as it scuttles to attack.
+
+The insect blocks your way and will not let you leave! With a whirring of wings, a biologically improbable giant insect lands right beside you !
+
+> fire insect with pistol
+[ E.side of runway                                     Score: 301    4:54 am ]
+The bear trots off and sniffs at some interesting pawprints for a minute before rejoining you.
+
+You aim the pistol at the insect and pull the trigger.  It's a direct hit!  The insect screeches angrily, and writhes in agony and fades away in a cloud of green smoke.
+
+> n
+[ S.E. verge of runway                                 Score: 301    4:55 am ]
+As you move off, you stagger slightly under the weight of your load.
 
 S.E. verge of runway
 The edge of the runway is beneath your paws. To the North, you can
 see maybe two kilometers of concrete being desperately fought over by
 large, agile monsters and heavily armed defenders. It is wide open
 land without a scrap of cover.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
+
+> get panzerfaust from robot
+[ S.E. verge of runway                                 Score: 301    4:56 am ]
+
+S.E. verge of runway
+The edge of the runway is beneath your paws. To the North, you can
+see maybe two kilometers of concrete being desperately fought over by
+large, agile monsters and heavily armed defenders. It is wide open
+land without a scrap of cover.
+   An antique Panzerfaust
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+> get panzerfaust
+[ S.E. verge of runway                                 Score: 301    4:58 am ]
+You are now carrying the replica panzerfaust.
 
 > n
-[ S.E. runway concrete                                 Score: 150    4:58 pm ]
-'I've heard there's a Teleport working in one of the Academy buildings,' Broohilda mentions 'though I think they had some trouble with it.'
+[ S.E. runway concrete                                 Score: 301    5:01 am ]
 
 S.E. runway concrete
 This is the end of the runway, which runs SW - NE. Smoke and flame
 obscure parts of the area, but to the NE you see a pool of fuming
 liquid spreading across the runway. East is the grass verge of the
 strip.
+   A small tracked robot
    Broohilda Marn
    A colossal mutant beetle
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  replica panzerfaust  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
 
 > arm panzerfaust
-[ S.E. runway concrete                                 Score: 150    5:00 pm ]
+[ S.E. runway concrete                                 Score: 301    5:03 am ]
+With a rushing of wings, a colossal insect dives on you. The giant insect looks you up and down with cold jewelled eyes. Its razor-edged mandibles rasp as it scuttles to attack.
+
 The Panzerfaust is now ready to use at any time.
 
 The beetle seems to be getting angrier!
 
+> fire insect with pistol
+[ S.E. runway concrete                                 Score: 301    5:07 am ]
+You aim the pistol at the insect and pull the trigger.  It's a direct hit!  The insect screeches angrily, and writhes in agony and fades away in a cloud of green smoke.
+
+The beetle seems to be getting angrier!
+
 > fire beetle with panzerfaust
-[ S.E. runway concrete                                 Score: 150    5:02 pm ]
+[ S.E. runway concrete                                 Score: 301    5:11 am ]
 You sight through the trigger guard along the curve of the bomb, and press the trigger stud. WHOMP ! Your ears ring as the recoilless charge fires - then a spit second later, three kilos of cyclonite blow the Beetle all over the landscape !
 
+> get sledgehammer from robot
+[ S.E. runway concrete                                 Score: 306    5:14 am ]
+As a large lizard flies overhead, the bear snarls up at it. You get the idea he'll be on your side in a fight.
+
+With a great rushing of wings, some huge flying beast hurtles across the sky above you - hotly pursued by the kind of aircraft you've only seen in history vids ......
+
+S.E. runway concrete
+This is the end of the runway, which runs SW - NE. Smoke and flame
+obscure parts of the area, but to the NE you see a pool of fuming
+liquid spreading across the runway. East is the grass verge of the
+strip.
+   A large and heavy sledgehammer
+   An empty launch tube
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+> get sledgehammer
+Beside you, you hear a loud rumbling. Broohilda seems hungry. The robot beeps randomly at you.
+
+You are now carrying the huge sledgehammer.
+
 > e
-[ SE grass verge                                       Score: 150    5:04 pm ]
+[ SE grass verge                                       Score: 306    5:19 am ]
 
 SE grass verge
 You stand on a grass verge at the SE corner of the airfield. To the
 NW you can see the grass at the edge of the concrete starting to burn
 as the spilled liquid touches it. The verge continues Northwards, while
 off to the East is a mysterious rift in the ground.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
 
 > n
-[ South C. grass verge                                 Score: 150    5:08 pm ]
+[ South C. grass verge                                 Score: 306    5:23 am ]
+With a great rushing of wings, some huge flying beast hurtles across the sky above you - hotly pursued by the kind of aircraft you've only seen in history vids ......
 
 South C. grass verge
 The grass verge runs N-S between the runway and the secure perimeter
 fence.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
 
 > n
-[ Central Grass verge                                  Score: 150    5:12 pm ]
+[ Central Grass verge                                  Score: 306    5:26 am ]
+Your stomach begins to rumble. You realise you're going to need a LOT of food to get through a day like this one promises to be.
 
 Central Grass verge
 The verge ends where the fence closes on the runway. To the North,
 you can see the airfield buildings some distance away through the
 smoke: there is clear runway to the West. Above you, Insects and
 reptiles dive and wheel between the lines of flak.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
 
 > w
-[ Runway Central                                       Score: 150    5:16 pm ]
+[ Runway Central                                       Score: 306    5:26 am ]
 
 Runway Central
 You stand in the middle of the runway. To the NE is the centre of
@@ -898,77 +1865,292 @@ resistance on the island; it is absolutely SWARMING with monsters !
 As you watch, some way to the North, a huge lizard overshoots its
 breath weapon, and sears the runway. The concrete glows brightly.
 To the South is a slick of fuming liquid.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
 
 > n
-[ Runway Central North                                 Score: 150    5:20 pm ]
-There is a large robotic tanker wandering aimlessly, trying (you think) to find a customer for its several hundred litres of aviation fuel. The tanker seems to see something in the distance that takes its interest. With a rattle of tracks, it moves away from you. (Phew. It could have got dangerous standing out here next to so much fuel....)
-
+[ Runway Central North                                 Score: 306    5:26 am ]
 A gust of wind blows fumes from the fuel spill over you. You feel your eyes and nose stinging.
 
 Runway Central North
 You stand in the middle of the runway, in sight of the main buildings
 (and everyone for miles). To the North the concrete glows brightly.
 To the Northwest is a smoking crater.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
 
 > nw
-[ Crater rim                                           Score: 150    5:24 pm ]
-A gust of wind blows fumes from the fuel spill over you. You feel your eyes and nose stinging.
+[ Crater rim                                           Score: 306    5:28 am ]
+There is a large robotic tanker wandering aimlessly, trying (you think) to find a customer for its several hundred litres of aviation fuel.
 
 Crater rim
 The grass is torn apart in a huge crater, twelve metres across by
 five deep. At the bottom is a deeper hole, as if it had cut into a
 tunnel system below.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
 
 > n
-[ Auxiliary runway                                     Score: 150    5:27 pm ]
+[ Auxiliary runway                                     Score: 306    5:28 am ]
 
 Auxiliary runway
 You stand on the auxiliary runway, that runs NW-SE. To the North
 you can see a furious barrage as something VERY large and scaly
 fights its way towards the hangars. At your feet is an open manhole
 (morphhole ?), its cover blown away by the blast.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
 
 > d
-[ Storm drain                                          Score: 130    5:29 pm ]
-It is pitch black.  You can see nothing, not even your hands.
-
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
-
-> n
-[ Centre of Northern drain                             Score: 130    5:29 pm ]
-You are now seriously hungry. If you don't eat soon you'll have difficulty keeping your strength up (that's one of the problems of being a sheep - you just HAVE to snack..)
+[ Storm drain                                          Score: 231    5:28 am ]
+As you sniff the air, your nose and eyes start to sting with some unpleasant vapours. You try to hold your breath....
 
 It is pitch black.  You can see nothing, not even your hands.
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
 
 > n
-[ Northern end of drain                                Score: 150    5:29 pm ]
+[ Centre of Northern drain                             Score: 231    5:30 am ]
+It is pitch black.  You can see nothing, not even your hands.
+
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> n
+[ Northern end of drain                                Score: 306    5:31 am ]
 
 Northern end of drain
 The drain opens out inside the defences of the airfield - you've
 made it ! To the North-West the concrete follows a road to the beach;
 something VERY large is moving offshore. To the East is the first of
 a row of hangars.
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> nw
+[ Concrete ramp to beach                               Score: 306    5:31 am ]
+Broohilda scans the way ahead cautiously.
+
+As a large lizard flies overhead, the bear snarls up at it. You get the idea he'll be on your side in a fight.
+
+Concrete ramp to beach
+The ramp leads down to the beach from the hangars; you realise this
+is how they pull the seaplanes up for servicing. Catching a glimpse
+of the beach, you see that some large craft is there right now... it
+looks rather like a flying boat.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> nw
+[ N. coast beach                                       Score: 306    5:33 am ]
+
+N. coast beach
+You have arrived at the beach. The water to the North almost seems to
+boil with life - you get the impression that something unpleasant is
+liable to be emerging before too long.......
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> w
+[ West edge of bay                                     Score: 306    5:35 am ]
+''I'll be glad when we're out of this,' Broohilda says 'I've never been to a Survivor's Party - but Suki says they're great.''
+
+West edge of bay
+Straining your ears, you hear a faint groaning sound from nearby.
+   A giant crab claw ( in the sand )
+   A small tracked robot
+   Broohilda Marn
+   A wounded centaur in field mecha.
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> heal centaur
+[ West edge of bay                                     Score: 306    5:36 am ]
+The bear nudges you insistantly. Maybe he's hungry.
+
+A giant Crab from the depths has come up to go big-game fishing - and you're the catch ! Pincers click horribly as it prepares to grab you.
+
+Though you try hard, you can't manage to Heal Centaur yet. But it doesn't look impossible. There is a horrible scuttling sound, as something large heaves out of the water.
+
+> fire crab with pistol
+[ West edge of bay                                     Score: 306    5:37 am ]
+You aim the pistol at the crab and pull the trigger.  It's a direct hit!  The crab screeches angrily, and writhes in agony and fades away in a cloud of green smoke.
+
+> heal centaur
+[ West edge of bay                                     Score: 306    5:39 am ]
+Though you try hard, you can't manage to Heal Centaur yet. But it doesn't look impossible.
+
+> heal centaur
+[ West edge of bay                                     Score: 346   12:10 am ]
+You manage to staunch the worst of the centaur's wounds. In a few minutes, he stirs and struggles to his feet.
+
+The centaur seems to be a quadruped fox/equine cross, evidently one
+of the Genemeld hybrids who feature so largely in the Species Purity
+shows back home. He looks very battered despite your healing him, but
+handsome enough even in the full-coverage mecha.
+    Where a saddle would be on his mechsuit, he wears a pair of what
+look like large calibre aircraft cannon, that swing around as his head
+moves. Helmet-mounted sights - way neat !
+As you move, the centaur follows you. But he is strangely silent.
 
 > e
-[ Hangar defences                                      Score: 150    5:30 pm ]
-As you move off, you stagger slightly under the weight of your load.
+[ N. coast beach                                       Score: 346   12:11 am ]
+Broohilda scans the way ahead cautiously.
+
+N. coast beach
+You are on the Northern corner of the island. The bay runs roughly E-W,
+ending in steep cliffs at each side. To the West, you can see a plume of
+smoke rising from behind a dune; to the East is a large craft beached on
+the sand. Its markings are certainly not Japanese.
+   A small tracked robot
+   Broohilda Marn
+   A centaur in field mecha, well bandaged.
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> e
+[ East edge of bay                                     Score: 346   12:11 am ]
+Broohilda tugs at your sleeve. 'I think we ought to get to the hangars as soon as possible,' she warns.
+
+You feel the bear's wet nose eagerly nudging your tail. It could be he's Omnivorous in other ways than diet.......
+
+East edge of bay
+The beach has visitors. Drawn up to the North is a large ground-effect
+transport in military colours. Further East is more beach, with a
+scurry of activity taking place around a small vehicle.
+   A small tracked robot
+   Broohilda Marn
+   A centaur in field mecha, well bandaged.
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> in
+[ Beached transport                                    Score: 346   12:11 am ]
+
+Beached transport
+The cargo bay of the transport is huge and echoing - as if it was
+built for people much larger than you. Looking at the inhabitants, you
+can see that it certainly was !
+   A small tracked robot
+   Broohilda Marn
+   A centaur in field mecha, well bandaged.
+   A squad of mecha quads
+   The quadruped commander
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> out
+[ East edge of bay                                     Score: 376   12:13 am ]
+The commander is delighted to see you and his comrade alive ! He congratulates you in broken Japanese, and explains that not all his crew are full sapients. The centaur you rescued whinnies affectionately and returns to his herd in the transport.
+
+East edge of bay
+The beach has visitors. Drawn up to the North is a large ground-effect
+transport in military colours. Further East is more beach, with a
+scurry of activity taking place around a small vehicle.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> w
+[ N. coast beach                                       Score: 376   12:14 am ]
+''I'll be glad when we're out of this,' Broohilda says 'I've never been to a Survivor's Party - but Suki says they're great.''
+
+N. coast beach
+You are on the Northern corner of the island. The bay runs roughly E-W,
+ending in steep cliffs at each side. To the West, you can see a plume of
+smoke rising from behind a dune; to the East is a large craft beached on
+the sand. Its markings are certainly not Japanese.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> se
+[ Concrete ramp to beach                               Score: 376   12:16 am ]
+The robot's lights flash off and on for no obvious reason.
+
+From the North, a distant thunder of high explosives shakes the air.
+
+Concrete ramp to beach
+The ramp leads down to the beach from the hangars; you realise this
+is how they pull the seaplanes up for servicing. Catching a glimpse
+of the beach, you see that some large craft is there right now... it
+looks rather like a flying boat.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> se
+[ Northern end of drain                                Score: 376   12:18 am ]
+''I'll be glad when we're out of this,' Broohilda says 'I've never been to a Survivor's Party - but Suki says they're great.''
+
+The bear gives a low growl as it catches an unfamiliar scent.
+
+Northern end of drain
+The drain opens out inside the defences of the airfield - you've
+made it ! To the North-West the concrete follows a road to the beach;
+something VERY large is moving offshore. To the East is the first of
+a row of hangars.
+   A small tracked robot
+   Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  chaos servitor
+
+> remove talisman
+[ Northern end of drain                                Score: 376   12:20 am ]
+You remove the grey talisman.
+
+> give talisman to robot
+[ Northern end of drain                                Score: 370   12:22 am ]
+You strap the Talisman securely onto the robot's cargo deck.
+
+> e
+[ Hangar defences                                      Score: 370   12:23 am ]
 
 Hangar defences
 You stand behind the sandbagged defences of the hangar complex. The
@@ -976,13 +2158,16 @@ noise is deafening as about a dozen autocannon try and keep the
 runway clear for the defending aircraft ! To the East you see a small
 aircraft on the pad. To the West is a storm drain opening out to the
 harbour.
+   A small tracked robot
    Broohilda Marn
    A hard-pressed defending team
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  active robot  sweet broohilda  chaos servitor
 
 > e
-[ Hangar forecourt                                     Score: 150    5:32 pm ]
+[ Hangar forecourt                                     Score: 370   12:25 am ]
 
 Hangar forecourt
 A wide apron of concrete stands in front of the hangars, marred with
@@ -992,10 +2177,13 @@ and a hose emerging from one end.
       A squareFuelPort ( on the left side )
       A roundFuelPort ( on the right side )
    A refuelling hose ( attatched to bowser )
+   A small tracked robot
    Broohilda Marn
    In the cockpit is Mangana.
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  active robot  sweet broohilda  chaos servitor
 
 > drop black extinguisher
 You drop the black extinguisher.
@@ -1004,19 +2192,23 @@ You drop the black extinguisher.
 You drop the red extinguisher.
 
 > drop sledgehammer
-[ Hangar forecourt                                     Score: 150    5:34 pm ]
+[ Hangar forecourt                                     Score: 370   12:26 am ]
 You drop the huge sledgehammer.
 
 > drop shield
-[ Hangar forecourt                                     Score: 150    5:35 pm ]
+[ Hangar forecourt                                     Score: 370   12:27 am ]
 You drop the riot shield.
 
+> drop databook
+[ Hangar forecourt                                     Score: 370   12:28 am ]
+You drop the working databook.
+
 > get hose
-[ Hangar forecourt                                     Score: 150    5:36 pm ]
+[ Hangar forecourt                                     Score: 370   12:30 am ]
 You are now carrying the refuelling hose.
 
 > put hose in squarefuelport
-[ Hangar forecourt                                     Score: 170    5:36 pm ]
+[ Hangar forecourt                                     Score: 390   12:30 am ]
 You put the hose into the oxidant tank, and in a couple of minutes the tank is full. 'Thanks a lot !' Mangana shouts back 'oh, and you'll need this in the hangar.' She throws you something before closing the canopy. A metal card key, its surface glittering with holographic printing.
 
 You stand well clear as the Walter motor ignites and the Komet screams
@@ -1025,28 +2217,38 @@ the skies on a pillar of flame - you're glad it's on Your side !
           There doesn't seem to be many of the invaders left now.
 
 > drop hose
+The shirt suddenly changes colour. Now it says: ''Mercenaries Never Die - they just go to Hell and Regroup !''
+
 You drop the refuelling hose.
 
 > get key
+[ Hangar forecourt                                     Score: 390   12:31 am ]
+The shirt suddenly changes colour. Now it says: ''Mercenaries Never Die - they just go to Hell and Regroup !''
+
 You are now carrying the hangar key.
 
 > get black extinguisher
-[ Hangar forecourt                                     Score: 170    5:38 pm ]
+[ Hangar forecourt                                     Score: 390   12:32 am ]
 You are now carrying the black extinguisher.
 
 > get red extinguisher
+[ Hangar forecourt                                     Score: 390   12:34 am ]
 You are now carrying the red extinguisher.
 
 > get sledgehammer
-[ Hangar forecourt                                     Score: 170    5:39 pm ]
+[ Hangar forecourt                                     Score: 390   12:36 am ]
 You are now carrying the huge sledgehammer.
 
 > get shield
-[ Hangar forecourt                                     Score: 170    5:41 pm ]
+[ Hangar forecourt                                     Score: 390   12:37 am ]
 You are now carrying the riot shield.
 
+> get databook
+[ Hangar forecourt                                     Score: 390   12:39 am ]
+You are now carrying the working databook.
+
 > n
-[ Hangar                                               Score: 170    5:43 pm ]
+[ Hangar                                               Score: 390   12:41 am ]
 
 Hangar
 The hangar is a vast arched structure of reinforced concrete. All the
@@ -1054,12 +2256,39 @@ aircraft seem to be busy elsewhere right now (idly, you wonder why...)
 There are various tools, fuel drums and ammunition crates piled around
 the corners of the huge structure. At the North end is a heavily
 sealed steel door, marked "Key Holders Only: Operations Room".
+   A small tracked robot
    Broohilda Marn
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  active robot  sweet broohilda  chaos servitor
+
+> get talisman from robot
+[ Hangar                                               Score: 406   12:41 am ]
+
+Hangar
+The hangar is a vast arched structure of reinforced concrete. All the
+aircraft seem to be busy elsewhere right now (idly, you wonder why...)
+There are various tools, fuel drums and ammunition crates piled around
+the corners of the huge structure. At the North end is a heavily
+sealed steel door, marked "Key Holders Only: Operations Room".
+   A pendant talisman of grey stone
+   A small tracked robot
+   Broohilda Marn
+   A friendly Psychic kitten
+   A flying Chaos servitor
+   A friendly Wild Bear
+
+> get talisman
+[ Hangar                                               Score: 406   12:42 am ]
+You are now carrying the grey talisman.
+
+> wear talisman
+[ Hangar                                               Score: 406   12:43 am ]
+You are now wearing the grey talisman.
 
 > push key
-[ Operations room (at last)                            Score: 180    5:43 pm ]
+[ Operations room (at last)                            Score: 406   12:43 am ]
 As you push the key in the door, it swings open on huge hydraulic rams. Inside, you see a crowded room - most of them you recognise from last night. A ragged cheer goes up as they cluster round a display screen. "That's the last of them ! " somebody shouts. Then they see you standing there.
 
 Operations room (at last)
@@ -1069,14 +2298,19 @@ the last of the Neighbours driven off - what a party we'll have
 tonight ! ". After a few hours cleaning up, you return with them to
 find the dorm intact - and you have survived your first day at TOHO
 ACADEMY.  ( But see what awaits tomorrow.......)
+   A small tracked robot
    Broohilda Marn
    A friendly Psychic kitten
+   A flying Chaos servitor
+   A friendly Wild Bear
 
-Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda  friendly mae
+Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit  armoured jacket  grey talisman  active robot  sweet broohilda  friendly mae
+
+  chaos servitor
 
 *** Congratulations.  You have won the game. ***
 
-Your score is 180 (out of 333 possible). You have visited 52 locations (out of 159 in the game)
+Your score is 406 (out of 333 possible). You have visited 78 locations (out of 159 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

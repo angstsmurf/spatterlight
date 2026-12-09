@@ -1,33 +1,37 @@
 
 
-
+# Shareware build: the 30th command ends the game (CMD 106, TurnsEquals 30). 70 in 29
+# commands: the silver crucifix from the oak tree's nest (10, carried), the snake (10),
+# circle and square (20), and the shovel from the north beach brought back for the three
+# snake pit digs (30). The pastor (10) needs three commands besides his random arrival,
+# and only two are left.
+climb tree
+get crucifix
+d
 e
 get stone
 s
 attack snake
-get snake
 n
 n
 touch circle
 touch square
 n
-d
-get hammer
-u
-w
-wait
-wait
-wait
-wait
-tell pastor
-e
 e
 e
 n
 get shovel
 s
+w
+w
 s
-drop stone
-n
+s
+s
 w
-w
+s
+dig
+dig
+dig
+wait
+wait
+wait

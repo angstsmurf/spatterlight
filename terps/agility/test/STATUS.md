@@ -10,12 +10,12 @@ there; NOWIN games have no reachable win.
 
 | game | status | score | why |
 | --- | --- | --- | --- |
-| The Search for Princess Alandria | NOWIN | 40/200 | shareware build: CMD 12 forces EndGame at turn 30 (TurnsEquals 30); win (love alandria at forest, room 36) needs far more turns. Script plays 30 useful turns (snake, door symbols, hammer, pastor/torch, shovel) to the shareware end |
+| The Search for Princess Alandria | NOWIN | 70/200 | Shareware build: CMD 106 ends the game on the 30th command (TurnsEquals 30); the win (love alandria at the forest) needs far more. The 29 commands take the crucifix from the oak tree's nest (10), kill the snake (10), touch circle and square (20) and bring the shovel from the north beach for the three snake pit digs (30). The pastor (10) would need one more command than is left, plus his random arrival |
 | Grassy Knoll | PARTIAL | 700/715 | No WinGame; best ending (theater + jail with Dana) plus the hankerchief and the woman's name. The hospital branch loses the theater's 500 and the cooler swaps with Dana, so 715 (the sum of all point sources) is not reachable in one game. |
-| The World's Hardest Adventure | NOWIN | 80/450 | Annoyware joke game with no WinGame; every route dead-ends (tiger pit or dig/fog area, trapdoor in Small Low Room has no key). Best 80 = rug, key, painting, cane, rain-on-cups, dig, Hell bell; ends with quit. Random 1%/turn deaths after turn 30 dodged with 3 opening looks |
+| The World's Hardest Adventure | NOWIN | 90/450 | Annoyware joke game with no WinGame. The data holds 100 points, and THROW and FEED SANDWICH (10 each) share the one sandwich, so 90 is the ceiling. The dig and the tiger pit are both one-way; the route joins them through three non-final deaths (10 lives, resurrection with the inventory) |
 | Whatever We Decide to Call This Game | PARTIAL | 37/50 | No solution file; derived from dump. Win needs 50 points, but the Shrine (pot plant -> dried leaves -> toilet guard -> brass key -> car-park door/Volvo/sticker, 13 pts) is unreachable: all 8 "chop bushes" ChangePassageway commands have destination room 0 in the game data, so the passage is closed instead of opened. Game data: the original RUN.EXE also says "You can't go west from here!" after the chop (checked 2026-12-08) |
 | Whatever We Decide to Call This Game (fixed) | WON | 50/50 | The shipped files with the eight CHOP BUSHES commands patched to open the Shrine (room 25), done by the harness on a copy; 202 moves. |
-| The Rift | NOWIN | 12/39 | Shareware trial: CMD 24 EndGame on entering room 21 (Hallway), which is the only way to the shuttle (WinGame CMD 49 unreachable) |
+| The Rift | NOWIN | 22/39 | Shareware trial: CMD 24 EndGame on entering room 21 (Hallway), which is the only way to the shuttle (WinGame CMD 49 unreachable). 22 is everything before it: the flashlight switched off again (the lit one is a 0-point noun) and the Rift Creature killed with the waste bottle (+10, the bottle -1), timed with waits since it appears and kills at random |
 | Dragons in Chocolate Land | PARTIAL | 275/319 | Every PlusScore event collected. No WinGame: the Council Room is unreachable and the only EndGame is refusing the Council; the other 50 are Eclipse presence points. |
 | Bajoran Mercenary Adventure | PARTIAL | 270/350 | Colossal Cave retitled by replacing "Treasure" with "'orbs'" in the source (the release's BAJORAN.CMD), which broke IsCarryingTreasure and SendTreasuresToRoom: the pirate never steals and the chest never appears. The treasure room is 3000, which does not exist, so treasures score only while in view; the release's own RUN.EXE (AGT 1.5) also gives 270 in the building and 60 outside (checked 2026-12-09 from a `#classicsave`). The closing needs more than 271. |
 
@@ -47,7 +47,7 @@ scripts:
 | The Curse of Manorland | WON 218/35 | The game's VIEW SOLUTION route; the header maximum is wrong (the death text says 200). |
 | The Stolen -- Landmark?! -- of Delos 1.2 | WON 0/0 | The 6-star ending (blue bowl with Duella present). |
 | The Artisan's Tomb (Atari ST) | WON 100/100 | Loaded since 2026-12-09 (`st_agt` in agtread.c): ST AGT 1.3 stores integers big-endian, booleans as 16-bit words and pads strings to even lengths; its .TTL is a compiler scratch file and is ignored. |
-| The Tomb of the Ancient Pharaohs 3.1 | WON 616/785 | Its text is encrypted but was read as plain until 2026-12-09, when `open_descr` began counting common words under both readings. Random gallinippers each cost 15 points. |
+| The Tomb of the Ancient Pharaohs 3.1 | WON 672/785 | Its text is encrypted but was read as plain until 2026-12-09, when `open_descr` began counting common words under both readings. 537 is the fixed ceiling; each random gallinipper swatted adds 15, nine in this run. |
 | Atari ST releases from AtariMania (`st-*` rows) | as the DOS release | Crusade, Colossal Cave, A Fable, Odieus's Quest, Tark Simmons, Sir Ramic Hobbs, Love's Fiery Rapture, Susan, An Underground Adventure and A Dudley Dilemma play the DOS scripts. |
 | Around the World in Eighty Days (Atari ST) | WON 48/55 | v1.1, earlier than DOS and with no commands; the 7 points missed are in rooms that end the game. |
 | The Elf's Christmas Adventure (Atari ST) | WON 250/250 | Earlier than DOS 2.0: OPEN DOOR at the ice door, and the mirror brings you back. |
@@ -261,6 +261,38 @@ A pass over every won game whose script ended short of the header's maximum. The
 | Orientation to Van Pelt Library | 20/100 | 30/100 | Only three point nouns can be moved. |
 
 Checked and left at their ceiling: Elf Quest 2290, Crusade 400, Vita 215, Hurry 440 (430 from the game's commands, 10 from the runtime for PRINT ORDER FORM; the author's solution claims 450, counting 10 for PLAY WITH REX, which nothing awards). Apprentice went from 3 to 83/83 with a route derived from the game data: the grand ending (two healings, the broken mirror, the blue flower brought out of the dream, SAY DARDHAD on the carpet), keeping the tamed camel and every treasure to the last turn. Not improved: Gothic, Ghost Town, Lottery, Property, Pearl.
+
+## Second score pass (2026-12-09)
+
+| game | before | now | what stops it |
+|---|---|---|---|
+| Lost Property | 140/150 | 150/150 | Full score. The win fires the turn after the score reaches 150 and leaves behind whatever is not carried, and a treasure scores as soon as it is in sight, so the last one has to arrive straight in the hands: the beaten-up flute is carried and played after the halo, when Pan hands over the gold one. |
+| Quest for the Black Pearl | 385/400 | 395/400 | A third planned death (the cliff jump onto the Ocean Rocks, +10). The Volcano Rim (+5) would need a fourth, which is final. |
+| The Spatent Obstruction | 217/254 | 219/254 | A second OPEN MAILBOX after READ TICKET puts the first ticket (2) back. The other 35 are on items the route destroys. |
+| The World's Hardest Adventure | 80/450 | 90/450 | See "Not won yet". |
+| The Tomb of the Ancient Pharaohs 3.1 | 616/785 | 672/785 | Fixed part 526 to 537 (Annex, alabaster cup, game pieces), which is the ceiling for what can be held at the win. The rest is 15 for each gallinipper swatted: they come at random, 5% a turn and without limit, and seven filler turns move the seeded draws from six of them to nine. |
+
+Checked and left: New England Gothic 255 (`open chest` always meets CMD 96, which also gives its +30 every time; taken once), Lottery 109 (sign and train button are fixed, and four 1-point things stay behind for weight), Still Laughing at My Cardigan 59 (every skipped award excludes one taken), Mineral Water 4398 (the missing 484 are SITON CHAIR).
+
+Ghost Town stays at 284/296. A 296 route exists in AGiliTy (gun, postcard, dust and shotgun put in the money bags, which are picked up last: a container is weighed without its contents), but it leans on a difference from the original: AGT 1.7's Put refuses a thing as large as the container (`EXECSUBS.PA4`: `IF N[num]^.size >= N[dest]^.size`), where `check_fit` in `object.c` refuses only a larger one. The gun, postcard and shotgun are size 10, the bags too. Checked in DOSBox with Klaustrophobia's own RUNB.EXE (BIG 1.35), from a `#classicsave` made just before the two commands: "The checkbook won't fit in the bucket!", "The bag won't fit in the bucket!", while the key goes in. `check_fit` now refuses an equal size for the classic runtimes, and the two refused commands are gone from Klaustrophobia's script (still 1500/1500). The 284 route stands.
+
+The Lost Stone Mansion 1.1 went from 10420 to 10520/12000: the gold ducats (weight 50) come out in the rucksack, opened and worn first, since worn things and what they hold are not weighed (AGT 1.7 `SPCTOOLS.PA4`, `Load_Weight`: only `Room_Location(i) = Player`; not run in an original runtime). The four turns replace four idle ones, so the random draws are the same. What is left is used up by the win chain (cylinder 1000, gauze, bandage and bleeding Gunther 300, small torch 10), too heavy (tray 500) or fixed (210); the rest of 12000 is repeatable only. The demo holds at 698/888: marble and zombie are never placed, the leopard cannot be in the end room, candle, mirror and trapdoor do not move.
+
+Toho Academy went from 180 to 406/333. The score is the awards plus every scoring noun and creature in sight at the end, so the listed 333 (the object points alone) is no ceiling. The route now goes through the town, hills and caverns, shooting the insects as they come, and brings every scoring object but the mecha fuel to the Operations Room, with the robot, Broohilda, the Chaos servitor and the bear in the group; it feeds the bear (+20), heals the centaur (+20) and delivers him to the beached transport (+50). It gives Broohilda a second food item, the lunchpack (+10 per edible thing given, the durian being the first): each item is unique, so it is counted as one-off. `view` and waiting in the Smashed building are still not farmed. Left out: the captive mousegirl (50, counts only in her cavern) and healing Broohilda. Very RNG-sensitive: removing even a no-op line breaks it.
+
+The Misadventure of the Holy Grail went from 9928 to 9992/10000 by moving three waits: its score is random noise around 10000, and the gain says nothing about the game.
+
+## Third score pass (2026-12-09)
+
+The Rift went from 12 to 22/39 and The Search for Princess Alandria from 40 to
+70/200 (see "Not won yet"); both are shareware cut-offs, so these are the most
+that can be reached before the trial ends.
+
+Checked and left: Betty Carlson's Big Date 160 (the win requires the diamond
+to have gone to the BLANK room, CMD 0), Zim Greenleaf's Laboratory 1821 (every
+room and noun; the other 50 are the two hostile creatures), Dragons in
+Chocolate Land 275 (no exit leads back from the Glass Forest to Eclipse's
+Perch).
 
 ## Open questions
 

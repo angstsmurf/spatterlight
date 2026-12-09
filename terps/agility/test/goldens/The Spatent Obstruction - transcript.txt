@@ -46,12 +46,8 @@ You walk to the mailbox and try to figure out if you got your mail yet today. Yo
 [ Front Of House                                          Score: 6  Moves: 2 ]
 You pick up the airplane ticket.
 
-> get letter
-[ Front Of House                                          Score: 6  Moves: 3 ]
-You pick up the fran-tastic letter.
-
 > read ticket
-[ Front Of House                                         Score: 19  Moves: 4 ]
+[ Front Of House                                         Score: 19  Moves: 3 ]
 You flip the ticket over and read the back:
  Yellow cab service.
  202 Lexington Drive.
@@ -63,8 +59,21 @@ You flip the ticket over and read the back:
   car out because mine ran outta gas. If ya need a ride call me!
    -Johnny
 
+> open mailbox
+[ Front Of House                                         Score: 21  Moves: 4 ]
+You walk to the mailbox and try to figure out if you got your mail yet today. You figure it wouldn't be all that hard to look inside so you do. You find a ticket and a letter. You grab the mailbox and put up the flag, even though there is no mail in there. It's just a mean trick you play on the mailman every now and then.
+
+> get ticket
+[ Front Of House                                         Score: 21  Moves: 5 ]
+(Picking one at random)
+You pick up the airplane ticket.
+
+> get letter
+[ Front Of House                                         Score: 21  Moves: 6 ]
+You pick up the fran-tastic letter.
+
 > ne
-[ Back Yard                                              Score: 54  Moves: 5 ]
+[ Back Yard                                              Score: 56  Moves: 7 ]
 This is your back yard. You are totally surrounded by woods, which makes this
 an appealing sight. Green light plays through the leaves of the surrounding
 trees. A small deck and barn are the only real things that mark the otherwise
@@ -73,11 +82,11 @@ invisible, path you came from.
    There is an oil lamp here.
 
 > get lamp
-[ Back Yard                                              Score: 54  Moves: 6 ]
+[ Back Yard                                              Score: 56  Moves: 8 ]
 You pick up the oil lamp.
 
 > sw
-[ Front Of House                                         Score: 54  Moves: 7 ]
+[ Front Of House                                         Score: 56  Moves: 9 ]
 Standing in front of your house you see small birds flying above the already
 rising sun. The house looms above. Funny, looked smaller yesterday. A few too
 many to drink does this sort of thing to people. Coming from the house is a
@@ -90,13 +99,13 @@ wondering where your car is. Maybe the guys took it for a spin after the party.
    There is a gold doorknob on the door.
 
 > turn doorknob
-[ Kitchen                                                Score: 56  Moves: 8 ]
+[ Kitchen                                               Score: 58  Moves: 10 ]
 You turn the gold doorknob and the door swings open, allowing you to enter your house.
 
 Ahhh, the kitchen. Its beautiful plastic floors and wooden cabinets make it look so beautiful. You remember late night snacks and reading the paper on the kitchen table. It is a very beautiful place indeed!
 
 > e
-[ Dining room                                            Score: 61  Moves: 9 ]
+[ Dining room                                           Score: 63  Moves: 11 ]
 This is your dining room. A table here, set with plates and a drape, sits in
 the center of this room. On the walls hand various painting, all of very good
 quality. The walls are painted a very plain white. In one corner of the room is
@@ -105,19 +114,19 @@ it.
    There is a tight wad of wrapped money.
 
 > get money
-[ Dining room                                           Score: 61  Moves: 10 ]
+[ Dining room                                           Score: 63  Moves: 12 ]
 You pick up the wrapped money.
 
 > w
-[ Kitchen                                               Score: 61  Moves: 11 ]
+[ Kitchen                                               Score: 63  Moves: 13 ]
 Ahhh, the kitchen. Its beautiful plastic floors and wooden cabinets make it look so beautiful. You remember late night snacks and reading the paper on the kitchen table. It is a very beautiful place indeed!
 
 > w
-[ Family Room                                           Score: 61  Moves: 12 ]
+[ Family Room                                           Score: 63  Moves: 14 ]
 It is dark. You can't see anything.
 
 > dial phone
-[ Inside Cab                                            Score: 66  Moves: 13 ]
+[ Inside Cab                                            Score: 68  Moves: 15 ]
 You pick up the phone and wait for a dial tone. You dial Johnny's number,
 straining to remember it. The phone rings.
   "Hello?" You hear come from the other end.
@@ -143,13 +152,14 @@ you, expecting you to say something, then turns back.
    There is a driver in here with you.
 
 > give driver money
-[ Inside Cab                                            Score: 63  Moves: 14 ]
+[ Inside Cab                                            Score: 65  Moves: 16 ]
 You give the driver your wad of money and he looks back and smiles. You watch him peel off a good $20.00 and then another $5.00 as he points to another sign that says:
 PLEASE TIP YOUR DRIVER!
 You understand he must have taken the $5.00 for himself and you figure he is nice enough (and silent enough) to deserve it.
 
 > show ticket
-[ Airport                                               Score: 78  Moves: 15 ]
+[ Airport                                               Score: 80  Moves: 17 ]
+(Picking one at random)
 You give the ticket to your driver and he flips it around in his hand, giving you a confused look. Suddenly, as if God himself has just led the driver, he looks the the 220 Lexington Drive printed on the back and points to it. You tell him that's what you want and he drives you there. After a five minute drive you thank him and step out onto the airport parking lot.
 
 CHAPTER 2: CONVERT FROM REALITY
@@ -162,7 +172,7 @@ the leaving and coming planes.
    There is a small letter here, laying on the ground.
 
 > n
-[ Airportal                                             Score: 81  Moves: 16 ]
+[ Airportal                                             Score: 83  Moves: 18 ]
 You are in an Airportal. Reall, it's just sort of a technical name the people
 here give for a hall. People walk by in all directions while the sound of
 mixed conversations are heard from all around you. To the south you see a door
@@ -171,47 +181,48 @@ few other doors mark the halls but nothing of major interest.
    There is an orange sign hanging on the west wall.
 
 > ne
-[ Maze Of Halls                                         Score: 84  Moves: 17 ]
+[ Maze Of Halls                                         Score: 86  Moves: 19 ]
 This is a maze of halls. It looks very easy to get lost in here since all the
 rooms look the same.
    There is a purple sign, boarded with yellow flashing lights, posted here.
 
 > n
-[ Maze Of Halls                                         Score: 89  Moves: 18 ]
+[ Maze Of Halls                                         Score: 91  Moves: 20 ]
 This is a maze of halls. It looks very easy to get lost in here since all the rooms look the same.
 
 > e
-[ Maze Of Halls                                         Score: 94  Moves: 19 ]
+[ Maze Of Halls                                         Score: 96  Moves: 21 ]
 This is a maze of halls. It looks very easy to get lost in here since all the rooms look the same.
 
 > s
-[ Maze Of Halls                                         Score: 94  Moves: 20 ]
+[ Maze Of Halls                                         Score: 96  Moves: 22 ]
 This is a maze of halls. It looks very easy to get lost in here since all the rooms look the same.
 
 > e
-[ Maze Of Halls                                         Score: 94  Moves: 21 ]
+[ Maze Of Halls                                         Score: 96  Moves: 23 ]
 This is a maze of halls. It looks very easy to get lost in here since all the rooms look the same.
 
 > n
-[ Maze Of Halls                                         Score: 94  Moves: 22 ]
+[ Maze Of Halls                                         Score: 96  Moves: 24 ]
 This is a maze of halls. It looks very easy to get lost in here since all the rooms look the same.
 
 > n
-[ PRIVATE AREA                                         Score: 112  Moves: 23 ]
+[ PRIVATE AREA                                         Score: 114  Moves: 25 ]
 This is a maze of halls. It looks very easy to get lost in here since all the
 rooms look the same.
    There is a hole puncher here.
 
 > get puncher
-[ PRIVATE AREA                                         Score: 112  Moves: 24 ]
+[ PRIVATE AREA                                         Score: 114  Moves: 26 ]
 You pick up the hole puncher.
 
 > punch ticket
-[ PRIVATE AREA                                          Score: 97  Moves: 25 ]
+[ PRIVATE AREA                                          Score: 99  Moves: 27 ]
+(Picking one at random)
 You insert the ticket between the metal arms and squeeze it. A piece of your ticket falls into the hole puncher and you remove it from the metal arms. Your ticket now has a perfect hole in it. Are you happy?
 
 > n
-[ Airportal                                             Score: 97  Moves: 26 ]
+[ Airportal                                             Score: 99  Moves: 28 ]
 You are in an Airportal. Reall, it's just sort of a technical name the people
 here give for a hall. People walk by in all directions while the sound of
 mixed conversations are heard from all around you. To the south you see a door
@@ -220,7 +231,7 @@ few other doors mark the halls but nothing of major interest.
    There is an orange sign hanging on the west wall.
 
 > w
-[ Machine area                                         Score: 100  Moves: 27 ]
+[ Machine area                                         Score: 102  Moves: 29 ]
 This is the main desk to Fran-Tastic Airways. Funny, though, there is noboby
 hanging around in this area. Signs hang on all the walls showing people hanging
 around the various places in France. You stop, thinking about how nice it will
@@ -231,11 +242,12 @@ nothing.
    There is a metal lever attached to the machine.
 
 > insert ticket
-[ Machine area                                         Score: 110  Moves: 28 ]
+[ Machine area                                         Score: 112  Moves: 30 ]
+(Picking one at random)
 You insert the ticket into the slot. Saying your final goodbyes, the ticket exits into the slot, never to be seen again. A receipt pops out the same slot you put your ticket in and you take it, shoving it into your pocket.
 
 > pull lever
-[ Inside plane                                         Score: 120  Moves: 29 ]
+[ Inside plane                                         Score: 122  Moves: 31 ]
 You pull the lever and a loud alarm is heard. For a split second you think you
 might have made a mistake until a Fran-Tastic Rep. walks up to you.
  "Ahh, I see you have been using our newest addition," She says, patting the
@@ -257,15 +269,16 @@ This is the inside of the plane. It looks much like any other plane. The walls a
 
 > i
 [i -> inventory]
-[ Inside plane                                         Score: 120  Moves: 30 ]
+[ Inside plane                                         Score: 122  Moves: 32 ]
 You're carrying:
    fran-tastic letter
+   airplane ticket
    oil lamp
    hole puncher
    ticket receipt
 
 > e
-[ Seating                                              Score: 123  Moves: 31 ]
+[ Seating                                              Score: 125  Moves: 33 ]
 This is the seating section for the passengers of the plane. Some people have
 already started seating and a few are even seated. Besides the seats, this
 looks much like the other room, both covered with the same brown material for
@@ -273,12 +286,12 @@ the walls and various compartments cover what little space there is.
    An airline attendant walks around greeting people.
 
 > give attendant
-[ Seating                                              Score: 128  Moves: 32 ]
+[ Seating                                              Score: 130  Moves: 34 ]
 You walk up to here and begin to speak.
  "I'll take a drink," You say. "How nice." Is her only reply. You hand her your wad of money and she takes off $15.00. She hands you a bottle of soda. "$15.00 for this?" You ask. "Yep, inflation does wonders." "Well, this had better be the best damn soda I have ever had." "Don't count on it," She says. You begin to walk away and let her continue when she begins talking again. "Hey, maybe when this trip is over we could go out or something?" "Sure." The 4 step plan never fails.
 
 > ne
-[ Bathroom                                             Score: 141  Moves: 33 ]
+[ Bathroom                                             Score: 143  Moves: 35 ]
 This is the bathroom to the plane. It looks like many of the sythetic batrooms
 all planes seem to have. Dim light flows from the ceiling while the soft
 humming of the plane can be heard. A toilet, which seems almost too big to be
@@ -287,31 +300,31 @@ right, under which stands a sink.
    Someone seems to have left a 9-volt battery here.
 
 > get battery
-[ Bathroom                                             Score: 141  Moves: 34 ]
+[ Bathroom                                             Score: 143  Moves: 36 ]
 You pick up the 9-volt battery.
 
 > z
 [z -> wait]
-[ Bathroom                                             Score: 141  Moves: 35 ]
+[ Bathroom                                             Score: 143  Moves: 37 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Bathroom                                             Score: 141  Moves: 36 ]
+[ Bathroom                                             Score: 143  Moves: 38 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Bathroom                                             Score: 141  Moves: 37 ]
+[ Bathroom                                             Score: 143  Moves: 39 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Bathroom                                             Score: 141  Moves: 38 ]
+[ Bathroom                                             Score: 143  Moves: 40 ]
 Time passes...
 
 > fix robot
-[ Red Room                                             Score: 141  Moves: 39 ]
+[ Red Room                                             Score: 143  Moves: 41 ]
 Suddenly, the wall of the airplane just vanishes. You look around, seeing if
 anyone else notices this. Your first thought is that something plowed through
 the side of the plane but that is quickly forgotten when you notice there are
@@ -350,7 +363,7 @@ walls or any borders to this room.
    Lexter the robot is here.
 
 > look
-[ Red Room                                             Score: 141  Moves: 40 ]
+[ Red Room                                             Score: 143  Moves: 42 ]
 The room seems to be flooded with a red light. Its almost blinding and your not
 really sure if that's the reason for not being able to see the walls. There is
 no way to tell exits to this room because the room has no walls. It just
@@ -359,7 +372,7 @@ walls or any borders to this room.
    Lexter the robot is here.
 
 > n
-[ Blue Room                                            Score: 144  Moves: 41 ]
+[ Blue Room                                            Score: 146  Moves: 43 ]
 This room is almost the same to the red room except this room is flooded with a
 hue of blue light. Unlike the red room, this room seems to contain shadows and
 bits of black areas. If only you had a camera. The walls of this room look much
@@ -369,27 +382,27 @@ like a painting, with dancing lights and shades of blue, black, and white.
 
 > z
 [z -> wait]
-[ Blue Room                                            Score: 144  Moves: 42 ]
+[ Blue Room                                            Score: 146  Moves: 44 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Blue Room                                            Score: 144  Moves: 43 ]
+[ Blue Room                                            Score: 146  Moves: 45 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Blue Room                                            Score: 144  Moves: 44 ]
+[ Blue Room                                            Score: 146  Moves: 46 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Blue Room                                            Score: 144  Moves: 45 ]
+[ Blue Room                                            Score: 146  Moves: 47 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Lab                                                  Score: 154  Moves: 46 ]
+[ Lab                                                  Score: 156  Moves: 48 ]
 Lexter seems to move his head to the ceiling and he begins to look at the hole in the ceiling. His eyes move to you and then back to the hole.
 
 "We can make it through that hole, sir." Lexter says. "Too bad we have no way of getting up there." "But, sir, you do realize I am a robot and capable of reaching such places." "Great, let's go for it." Lexter looks at the hole and then at you. He grabs you under your legs and for a second his grip almost hurts to the point where you want to tell him to forget the whole idea. But, then you begin to rise and you look down to notice Lexter's arms are growing in length and he is actually lifting you to the hole. Before you realize what is happening you are at the top and pulling yourself through the hole. "Sir, please grip my hands to the ledge," You hear Lexter yelling from below. You grab his hands and attach them to the edge of the hole. Lexter continues by lifting himself up and through the hole.
@@ -406,7 +419,7 @@ to be, science related objects.
    Lexter the robot is here.
 
 > talk scientist
-[ Planet Top                                           Score: 154  Moves: 47 ]
+[ Planet Top                                           Score: 156  Moves: 49 ]
 The scientist stops what he is doing and looks at you. "My god, this had better not be what I think it is," He says. "Well, sir, if you are referring to me, I am a model 7 synthesis robotic structure," Lexter says. "I was speaking to your friend there," He says, looking at you. "Well, I'm human, if that's what you mean." "No, you aren't the test subject are you?" "Test subject? I really have no idea what you are speaking of." "God damn those people. You were supposed to be told before you fell through the rip," The scientist says, fixing his glasses. "I think you had better explain in as much detail as you possible could." "Fine. I guess we owe you that much. You see, umm..." "Aber, Aber Johnson." "Well, you see Mr. Aber Johnson, you are currently in the year 2050. For years research has been going on and they are all related to time travel. But, time travel is not as you see it. You people consider time travel a machine which brings you forward and backward in time. Well, this can never exist, that was proven years ago. Thus, time travel can only be done through a natural happening. Are you following me so far?" "Yes, kind of. Are you saying you brought me forward in time?" "In some sense, yes. But, you see, it is not us who brought you forward, it was this natural happening that did. We simply predicted around when it would happen and directed it to some form of metal alloy frame that had a large population of people." "The plane?" "Well, we had no idea what the structure would be. But, I guess it was the plane. What was supposed to happen was this: We predicted the when this natural happening would happen, we were then to be at the exact point where you would enter our time and give you a choice of entering or staying where you were." "I had no such choice. By the way, what is this natural happening you speak of?" "First, we call the natural happening a time rip because that is direct and to the point. It's something that is near impossible to predict and, even when predicted, rips only happen where no living matter is found. We have perfected both the time the rip will happen and how to direct it." "How often do these rips happen?" "About once ever 28.4 years," Lexter says, speaking finally. "I'm afraid that's correct," The scientist agrees. "So, are you saying I'm stuck here?" "Well, yes in a way. But I've heard of such a device named the Spatent Obstruction that is supposed to hold a rip in it's active mode for any amount of time. But this is very dangerous." "Plus, what good is it to me? If one rip comes every 28 years then what is the use in holding it when I still have to wait the 28 years for it?" "One is being held as we speak." "Great. Send me back!" "I'm afraid it's not all that easy. Besides being dangerous to travel through, it is also dangerous for someone to hold one open. This device, the Spatent Obstruction, is illegal and I'm afraid it won't be me who sends you back." "Then direct me to the person who has this device." "I don't know where or whom holds it. The absolute best I can do is send you to the planet top so you may search for him." "Then do it." "I shall go also," Lexter says. "Very well. All I can do is wish you good luck." You thank the scientist and follow him through a few passages to the planet's top.
 
 This is the actual top of the planet. As far as you can see there is no animals
@@ -417,7 +430,7 @@ to the far east.
    Lexter the robot is here.
 
 > s
-[ Desert                                               Score: 154  Moves: 48 ]
+[ Desert                                               Score: 156  Moves: 50 ]
 This is a desert. Sand, or what seems to be sand, is everywhere. There are no
 features to this place. Everything is a simple brown tint which causes great
 strain on your eyes.
@@ -425,11 +438,11 @@ strain on your eyes.
    Lexter the robot is here.
 
 > dig sand
-[ Desert                                               Score: 164  Moves: 49 ]
+[ Desert                                               Score: 166  Moves: 51 ]
 You walk around, kicking sand, until you decide to give up. Finally, you trip over what seems to be a metal pipe. You take it, noticing it's a flute.
 
 > e
-[ Tree Span                                            Score: 164  Moves: 50 ]
+[ Tree Span                                            Score: 166  Moves: 52 ]
 This whole area is filled with trees. It's almost a forest of lush green ivory.
 These plants seem normal and almost exact to the type seen on Earth. But, one
 thing seems strange. Each and every tree is planted at the exact same distance
@@ -441,11 +454,11 @@ regain control.
    Lexter the robot is here.
 
 > climb tree
-[ Tree Span                                            Score: 164  Moves: 51 ]
+[ Tree Span                                            Score: 166  Moves: 53 ]
 You pick a tree that looks like you would be able to climb it and you do. You notice you are only able to climb a few feet above the ground before the branches get too small to step on. Something falls to the ground and when you climb back down you find it was a book of matches. You pick it up and shove it in your pocket.
 
 > w
-[ Desert                                               Score: 164  Moves: 52 ]
+[ Desert                                               Score: 166  Moves: 54 ]
 This is a desert. Sand, or what seems to be sand, is everywhere. There are no
 features to this place. Everything is a simple brown tint which causes great
 strain on your eyes.
@@ -453,7 +466,7 @@ strain on your eyes.
    Lexter the robot is here.
 
 > n
-[ Planet Top                                           Score: 164  Moves: 53 ]
+[ Planet Top                                           Score: 166  Moves: 55 ]
 This is the actual top of the planet. As far as you can see there is no animals
 or signs of life. There are various shaped rocks, all of different shades of
 brown and black. A desert can be seen is the distence and a few cliffs are seen
@@ -462,7 +475,7 @@ to the far east.
    Lexter the robot is here.
 
 > e
-[ Cliff Edge                                           Score: 164  Moves: 54 ]
+[ Cliff Edge                                           Score: 166  Moves: 56 ]
 This is the edge of a cliff. It seems that this planet has vast underground
 tunnels. If you peer over the edge of the cliff you can see noth but darkness
 below. You decide against standing on the edge. The first signs of plant life
@@ -475,7 +488,7 @@ deformed mouth. You change your field of view to the west and see nothingness.
    Lexter the robot is here.
 
 > d
-[ Cliff Bottom                                         Score: 173  Moves: 55 ]
+[ Cliff Bottom                                         Score: 175  Moves: 57 ]
 This is the bottom of the cliff you were just standing on. If you look up you
 can various holes in the cliff wall. You see the point you were just standing
 on, on the top lever of the cliff. You look on all sides and notice this whole
@@ -485,15 +498,15 @@ place is simple a hole. There is no way to go but back the way you came.
    Lexter the robot is here.
 
 > get fish
-[ Cliff Bottom                                         Score: 173  Moves: 56 ]
+[ Cliff Bottom                                         Score: 175  Moves: 58 ]
 You pick up the dead fish.
 
 > get knife
-[ Cliff Bottom                                         Score: 173  Moves: 57 ]
+[ Cliff Bottom                                         Score: 175  Moves: 59 ]
 You pick up the rusty knife.
 
 > u
-[ Cliff Edge                                           Score: 173  Moves: 58 ]
+[ Cliff Edge                                           Score: 175  Moves: 60 ]
 This is the edge of a cliff. It seems that this planet has vast underground
 tunnels. If you peer over the edge of the cliff you can see noth but darkness
 below. You decide against standing on the edge. The first signs of plant life
@@ -506,7 +519,7 @@ deformed mouth. You change your field of view to the west and see nothingness.
    Lexter the robot is here.
 
 > w
-[ Planet Top                                           Score: 173  Moves: 59 ]
+[ Planet Top                                           Score: 175  Moves: 61 ]
 This is the actual top of the planet. As far as you can see there is no animals
 or signs of life. There are various shaped rocks, all of different shades of
 brown and black. A desert can be seen is the distence and a few cliffs are seen
@@ -515,7 +528,7 @@ to the far east.
    Lexter the robot is here.
 
 > move rock
-[ Planet Top                                           Score: 178  Moves: 60 ]
+[ Planet Top                                           Score: 180  Moves: 62 ]
 You move the rock, pushing with all your strength, and you notice the rock was covering a hole. As you finish pushing the rock it falls into the hole and lands with a thud at the bottom.
 
 This is the actual top of the planet. As far as you can see there is no animals
@@ -526,7 +539,7 @@ to the far east.
    Lexter the robot is here.
 
 > d
-[ Ice Cavern                                           Score: 183  Moves: 61 ]
+[ Ice Cavern                                           Score: 185  Moves: 63 ]
 This cavern is total ice. The walls are ice and the ceiling is a perfect dome
 of ice. Your feet make neat prints in the snow that covers the floor of this
 cavern. It's very cold in here and there seems to be no life or signs of life
@@ -535,7 +548,7 @@ everything elce in here, are white.
    Lexter the robot is here.
 
 > light match
-[ Fire Cavern                                          Score: 188  Moves: 62 ]
+[ Fire Cavern                                          Score: 190  Moves: 64 ]
 You open the book of matches and pull out one match. You light and and watch the colors play off the ice walls. The flame reaches your fingers and you scream in pain. The match goes flying through the air and hits a snow bank on the east wall. To your surprise the match melts right through the wall. You walk over, noticing the wall is very thin and you break through it, entering another room.
 
 This cavern contains natural fires. You've read about such things back on Earth
@@ -550,11 +563,11 @@ spend too much time in here, it's possible you could die of dehydration.
    Lexter the robot is here.
 
 > drink soda
-[ Fire Cavern                                          Score: 183  Moves: 63 ]
+[ Fire Cavern                                          Score: 185  Moves: 65 ]
 You guzzle the soda and realize that it is probably the worst you have ever tasted.
 
 > n
-[ Fire Hall                                            Score: 185  Moves: 64 ]
+[ Fire Hall                                            Score: 187  Moves: 66 ]
 This is just a simple hallway. Small flames of fire can be seen coming out of
 the walls. It seems to be getting real hot, almost to the point where you feel
 like resting or running out of the room. No smoke is produced by these little
@@ -562,7 +575,7 @@ fires but the seems to be giving off an excess of heat.
    Lexter the robot is here.
 
 > n
-[ Fire Ring                                            Score: 187  Moves: 65 ]
+[ Fire Ring                                            Score: 189  Moves: 67 ]
 This room is totally empty. The only things in here are two exit. The walls are
 solid rock and there are 12 small fires in the center of this room, forming a
 ring. You haveno chance of burning yourself since these fires seem to be under
@@ -571,7 +584,7 @@ longer.
    Lexter the robot is here.
 
 > e
-[ Fire Walk                                            Score: 189  Moves: 66 ]
+[ Fire Walk                                            Score: 191  Moves: 68 ]
 Fis is a fire bridge. A small slab of stone serves as a bringe across a large
 pool of lave. The heat is getting almost to the point where you feel like your
 going to pass out. Lava boils under you shooting small blobs of lava up to
@@ -581,7 +594,7 @@ up in flames.
    Lexter the robot is here.
 
 > s
-[ Fire Exit                                            Score: 194  Moves: 67 ]
+[ Fire Exit                                            Score: 196  Moves: 69 ]
 This room actually seems to be the exit. You can actually feel a breeze coming
 from the south.It seems like you are going to make it out of this hell you are
 in. There are no lille fires in this room and no lava flows under your feat.
@@ -590,7 +603,7 @@ feelings of heat you are getting and you stop a moment to catch your breath.
    Lexter the robot is here.
 
 > s
-[ Wind Cavern                                          Score: 199  Moves: 68 ]
+[ Wind Cavern                                          Score: 201  Moves: 70 ]
 This cavern has high holes in the ceiling. It's obvious these holes must lead
 to a windy chamber because air speeds through these natural holes and fills
 this whole room with wind. The wind is so strong, in fact, that you have to
@@ -603,7 +616,7 @@ enough to knock you over.
    Lexter the robot is here.
 
 > play flute
-[ Water Cavern                                         Score: 204  Moves: 69 ]
+[ Water Cavern                                         Score: 206  Moves: 71 ]
 You pull the flute out and study it for a few seconds before rising it to your mouth. You blow into the small opening and press a few keys. Considering the way your using the thing, it should sound terrible. But, to your surprise, beautiful music comes from the flute. The entire flute starts to glow and the music starts to get faster even though you are blowing at the same rate. Suddenly, the wind that is being blown from the small holes, in the cavern ceiling, stops. The wind picks up again but this time it matches every note you produce on the flute. The entire cavern is filled with beautiful music. You stop playing, realizing this isn't getting you anywhere, and a hole in the hall opens to reveal a passage way. You follow it, knowing you have no other choice.
 
 This cavern is filled with three beautiful lakes. One of these lakes look like
@@ -617,7 +630,7 @@ with the pink liakes and color changing creatures.
    Lexter the robot is here.
 
 > drop fish
-[ Metan's Lair                                         Score: 212  Moves: 70 ]
+[ Metan's Lair                                         Score: 214  Moves: 72 ]
 You drop the fish and he lands in a pile of the water. You watch him float there
 for a few seconds and then he springs to life.
  "Well, thank you for bringing me to the springs of like," The fish says.
@@ -655,15 +668,15 @@ and the floor seems to be made of a black marble.
    There is a huge Metan here.
 
 > kill metan with knife
-[ Metan's Lair                                         Score: 212  Moves: 71 ]
+[ Metan's Lair                                         Score: 214  Moves: 73 ]
 You kill the metan; it vanishes in a cloud of red smoke.
 
 > get knife
-[ Metan's Lair                                         Score: 212  Moves: 72 ]
+[ Metan's Lair                                         Score: 214  Moves: 74 ]
 You pick up the rusty knife.
 
 > ne
-[ Scientist's Domain                                   Score: 217  Moves: 73 ]
+[ Scientist's Domain                                   Score: 219  Moves: 75 ]
 This is another lab like the one you were in about 3 hours ago. But this one
 should be called a domain. It looks like it was dug right into a wall of a
 cliff and the natural shelfs contain various electric equipment that is beyond
@@ -676,7 +689,7 @@ imagination, Aber.
    There is an old man sitting here.
 
 > talk man
-[ Ship's Main Deck                                     Score: 217  Moves: 74 ]
+[ Ship's Main Deck                                     Score: 219  Moves: 76 ]
  The old man lifts his head.
  "Well, seems like somebody finally beat my guard." "You mean the Metan?" You ask. "Yep, that old guy promised to keep everybody out of my room here." "Well, I'm on a very important mission." "What might that be?" The old man says, trying to get off the chair but giving up. "I need to find the Spatent Obstruction." The old man's eyes open real wide for a second. "Sorry, I got rid of that." "What do you mean?" "Well, I am the first creator of the Spatent Obstruction." "First creator?" "That's right. There was a two man team. Myself and a man by the name of Dr. Lexter." "Wait a second, I know a robot named Lexter." The old man lets out a very loud laugh. "You found that old guy? My god, he was a poor example of a robot. Anyway, Dr. Lexter, the creator of your robot friend, was my helper in the making of the Spatent Device. We realized this thing was far too powerful for the human race. You must realize the danger involved in time travel." "Yes, but I was brought here in a time rip. The only was I can get back is with this Spatent Device." "I'm sorry, it was sold to an Amigian Slug. He's probably on the other side of the universe. Plus, he probaby ate the damn thing." "Well, can you make another?" "A Spatent Device? Forget it. That thing was 30 years in the making. Just finding those parts took many of those years." "Well, I don't feel like staying here. I have friends back home." "I wish I could....wait...Dr. Lexter took many of the extra parts we were using and all the notes. If you can find him then it's possible he can make a replica of the Spatent Device." "Do you know where he is?" "Yes, I do. But I'm afraid he is living in a very dangerous part of the universe. If you arecrazy enough to travel there than I will go as far at letting to take a battle ship. You do realize you will travel alone, with no knowledge of anything around you or any knowledge of the ship. I suggest you just stay in this year. It's much easier." "No. I will take your ship and do my best." "O.K. Ill program the coordinates of the planet he is living on and it will be a simple matter of you just letting the ship take you there. But, I must warn you, death is a very possible." "Thank you, sir."
 
@@ -685,7 +698,7 @@ CHAPTER 4: SEEK THE CREATOR
 This is the ship's main deck. This is where most of all the work would be done if it was your job to do it. But, the ship is on auto so you can just sit back and relax. This room looks nothing like what you would think a main deck to look like. Your used to seeing a captains chair, many computers, etc. That's what TV and the old Star Trek shows said it should be. But this room is empty. A small grid is the only thing located on the ceiling of the ship. But, even that is hardly visible because it seems to be painted with the same color as the room. Your surprised to find there is not even a place to sit.
 
 > n
-[ Enemy Computer Room                                  Score: 217  Moves: 75 ]
+[ Enemy Computer Room                                  Score: 219  Moves: 77 ]
 This room, as it is labeled from a sign, is the enemy computer room. The best
 guess you can make is that this is the room your supposed to run to if an enemy
 attacks. You just better hope against that because you have no idea what
@@ -697,7 +710,7 @@ by itself.
    There is a red button on the enemy computer, flashing red.
 
 > w
-[ Ship's Engine Room                                   Score: 217  Moves: 76 ]
+[ Ship's Engine Room                                   Score: 219  Moves: 78 ]
 This is the engine room. A large beam of light reaches the ceiling and
 continues to the floor. The beam itself is really hard to describe because you
 can only look at it for a second before your eyes feel like they should be
@@ -707,11 +720,11 @@ by itself without any help.
    There is a gun here.
 
 > get gun
-[ Ship's Engine Room                                   Score: 217  Moves: 77 ]
+[ Ship's Engine Room                                   Score: 219  Moves: 79 ]
 You pick up the lazer gun.
 
 > e
-[ Enemy Computer Room                                  Score: 217  Moves: 78 ]
+[ Enemy Computer Room                                  Score: 219  Moves: 80 ]
 This room, as it is labeled from a sign, is the enemy computer room. The best
 guess you can make is that this is the room your supposed to run to if an enemy
 attacks. You just better hope against that because you have no idea what
@@ -723,11 +736,11 @@ by itself.
    There is a red button on the enemy computer, flashing red.
 
 > e
-[ Ship's Kitchen                                       Score: 217  Moves: 79 ]
+[ Ship's Kitchen                                       Score: 219  Moves: 81 ]
 This is the kitchen. If you felt like eating something this would probably be the place to go. Again, this is nothing out of a Star Trek show. There is no food systhesis machine or anything of the sort. Instead, there are counters, and forks, and spoons, and dishes. The only thing that makes this look even a little advanced is the oven. It looks more like a washing machine than anything. Hell, maybe it is!
 
 > n
-[ Ship's Sleeping Quarters                             Score: 217  Moves: 80 ]
+[ Ship's Sleeping Quarters                             Score: 219  Moves: 82 ]
 Suddenly, out of a small grate in the room, a computerized voice is heard:
 
 "I welcome you to my ship. I am the main computer, otherwise known as MIC. Can I have you name so I know what to call you?"
@@ -738,7 +751,7 @@ Suddenly, out of a small grate in the room, a computerized voice is heard:
 This is the sleeping quarters. Small cots, about 10 of them, fill the room. In one corner of the room is a huge stack of clothes, blankets, and pillows. It's nothing special but it's a place to sleep.
 
 > n
-[ Ship's Bathroom                                      Score: 217  Moves: 81 ]
+[ Ship's Bathroom                                      Score: 219  Moves: 83 ]
 This is the bathroom. You figure they do it the same way here as you did back
 home. A toilet and sink are the only items in this room. There is nothing odd
 about them and it looks much like a bathroom that would be locted on an
@@ -746,16 +759,16 @@ airplane or train back on Earth.
    There is a business card laying on the ground.
 
 > get card
-[ Ship's Bathroom                                      Score: 217  Moves: 82 ]
+[ Ship's Bathroom                                      Score: 219  Moves: 84 ]
 You pick up the business card.
 
 > read card
-[ Ship's Bathroom                                      Score: 217  Moves: 83 ]
+[ Ship's Bathroom                                      Score: 219  Moves: 85 ]
 The Matapola Co.
 Leading in HoloDeck Entertainment. Call us at: Magawyrdy Only from location of preplaced business card does this calling apply.
 
 > magawyrdy
-[ HoloDeck Entertainment Co.                           Score: 217  Moves: 84 ]
+[ HoloDeck Entertainment Co.                           Score: 219  Moves: 86 ]
 Refering to the business card you yell into the air the word "MAGAWYRDY" and you watch as your hands and arms disappear. You find yourself in a room, not knowing if it's on your ship or not.
 
 This is the HoloDeck Entertainment Company. A robot sits in the center of the
@@ -768,7 +781,7 @@ room even the least bit interesting.
    There is a Droid mounted in the center of this room.
 
 > talk droid
-[ HoloDeck Entertainment Co.                           Score: 217  Moves: 85 ]
+[ HoloDeck Entertainment Co.                           Score: 219  Moves: 87 ]
 The robot finally begins to speak.
  "Well, so you are an interested customer are you. Well, well, well, have I got one hell of a deal for you, my fine human friend. How many times have you wanted to go play in a HoloDeck? How many times have you wanted to go out with theat cutie from accounting? How many times have you wanted to win the interstellar lotto? Well, now it's all possible with the new HoloDeck 8000. With this little beauty you can progran any living creature, and location, and any weather! That's right, the HoloDeck 8000 IS the HoloDeck for you. With it's added Brap17 chip the HoloDeck will understand 170,000 languages! What does this beauty cost you? Well, act now and you can get it for only 1 million! Plus, we will install it, withing 2 weeks, on your ship. Any make and any model ship will work!"
 
@@ -776,13 +789,13 @@ The robot finally begins to speak.
  "I don't think i'm interested," You say. "Well, think about it. Here is a pen just for attending." He hands you a pen and you tuck it into your pocket.
 
 > magawyrdy
-[ Ship's Bathroom                                      Score: 217  Moves: 86 ]
+[ Ship's Bathroom                                      Score: 219  Moves: 88 ]
 Saying the magic word once again you are transported back to your ship.
 
 This is the bathroom. You figure they do it the same way here as you did back home. A toilet and sink are the only items in this room. There is nothing odd about them and it looks much like a bathroom that would be locted on an airplane or train back on Earth.
 
 > s
-[ Ship's Sleeping Quarters                             Score: 217  Moves: 87 ]
+[ Ship's Sleeping Quarters                             Score: 219  Moves: 89 ]
 Suddenly, out of a small grate in the room, a computerized voice is heard:
 
  "Ahhh, I see you've been looking around my ship. What do you think?"
@@ -801,11 +814,11 @@ travel?"
 This is the sleeping quarters. Small cots, about 10 of them, fill the room. In one corner of the room is a huge stack of clothes, blankets, and pillows. It's nothing special but it's a place to sleep.
 
 > s
-[ Ship's Kitchen                                       Score: 217  Moves: 88 ]
+[ Ship's Kitchen                                       Score: 219  Moves: 90 ]
 This is the kitchen. If you felt like eating something this would probably be the place to go. Again, this is nothing out of a Star Trek show. There is no food systhesis machine or anything of the sort. Instead, there are counters, and forks, and spoons, and dishes. The only thing that makes this look even a little advanced is the oven. It looks more like a washing machine than anything. Hell, maybe it is!
 
 > w
-[ Enemy Computer Room                                  Score: 217  Moves: 89 ]
+[ Enemy Computer Room                                  Score: 219  Moves: 91 ]
 This room, as it is labeled from a sign, is the enemy computer room. The best
 guess you can make is that this is the room your supposed to run to if an enemy
 attacks. You just better hope against that because you have no idea what
@@ -818,42 +831,42 @@ by itself.
 
 > z
 [z -> wait]
-[ Enemy Computer Room                                  Score: 217  Moves: 90 ]
+[ Enemy Computer Room                                  Score: 219  Moves: 92 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Enemy Computer Room                                  Score: 217  Moves: 91 ]
+[ Enemy Computer Room                                  Score: 219  Moves: 93 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Enemy Computer Room                                  Score: 217  Moves: 92 ]
+[ Enemy Computer Room                                  Score: 219  Moves: 94 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Enemy Computer Room                                  Score: 217  Moves: 93 ]
+[ Enemy Computer Room                                  Score: 219  Moves: 95 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Enemy Computer Room                                  Score: 217  Moves: 94 ]
+[ Enemy Computer Room                                  Score: 219  Moves: 96 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Enemy Computer Room                                  Score: 217  Moves: 95 ]
+[ Enemy Computer Room                                  Score: 219  Moves: 97 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Enemy Computer Room                                  Score: 217  Moves: 96 ]
+[ Enemy Computer Room                                  Score: 219  Moves: 98 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Enemy Computer Room                                  Score: 217  Moves: 97 ]
+[ Enemy Computer Room                                  Score: 219  Moves: 99 ]
 Suddenly, out of a small grate in the room, a computerized voice is heard:
 
 "Sir, I'm sorry to say we have a problem. The enemy computer has warned me that out ship is being scanned. I have compared the ships to my data and found it to be a Promethian Slug ship."
@@ -863,11 +876,11 @@ Suddenly, out of a small grate in the room, a computerized voice is heard:
 
 > z
 [z -> wait]
-[ Enemy Computer Room                                  Score: 217  Moves: 98 ]
+[ Enemy Computer Room                                 Score: 219  Moves: 100 ]
 Time passes...
 
 > push button
-[ Enemy Computer Room                                  Score: 217  Moves: 99 ]
+[ Enemy Computer Room                                 Score: 219  Moves: 101 ]
 You push the button and a display lights up reading:
 SHIP IS UNDER ATTACK!
 
@@ -875,15 +888,15 @@ That really doesn't help you at all, but at least it's offical. After you start 
 READ IT!
 
 > e
-[ Ship's Kitchen                                      Score: 217  Moves: 100 ]
+[ Ship's Kitchen                                      Score: 219  Moves: 102 ]
 This is the kitchen. If you felt like eating something this would probably be the place to go. Again, this is nothing out of a Star Trek show. There is no food systhesis machine or anything of the sort. Instead, there are counters, and forks, and spoons, and dishes. The only thing that makes this look even a little advanced is the oven. It looks more like a washing machine than anything. Hell, maybe it is!
 
 > n
-[ Ship's Sleeping Quarters                            Score: 217  Moves: 101 ]
+[ Ship's Sleeping Quarters                            Score: 219  Moves: 103 ]
 This is the sleeping quarters. Small cots, about 10 of them, fill the room. In one corner of the room is a huge stack of clothes, blankets, and pillows. It's nothing special but it's a place to sleep.
 
 > sleep
-[ Ship's Sleeping Quarters                            Score: 217  Moves: 102 ]
+[ Ship's Sleeping Quarters                            Score: 219  Moves: 104 ]
 You get into a cot and notice a glass dome slowly starts to cover you. As you look put through the dome you see a slug come running in the room and up to you glass dome. He starts banging on the dome when you pass out from a green gas that begins to pump into your dome.
 
 Time passes...
@@ -898,27 +911,27 @@ You slowly wake and the dome opens. You stand up and remember the slug. He seems
 
 > z
 [z -> wait]
-[ Ship's Sleeping Quarters                            Score: 217  Moves: 103 ]
+[ Ship's Sleeping Quarters                            Score: 219  Moves: 105 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Ship's Sleeping Quarters                            Score: 217  Moves: 104 ]
+[ Ship's Sleeping Quarters                            Score: 219  Moves: 106 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Ship's Sleeping Quarters                            Score: 217  Moves: 105 ]
+[ Ship's Sleeping Quarters                            Score: 219  Moves: 107 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Ship's Sleeping Quarters                            Score: 217  Moves: 106 ]
+[ Ship's Sleeping Quarters                            Score: 219  Moves: 108 ]
 Time passes...
 
 > z
 [z -> wait]
-[ Planet Eukaria                                      Score: 217  Moves: 107 ]
+[ Planet Eukaria                                      Score: 219  Moves: 109 ]
 The computer begins to speak:
  "Sir, I'm informing you that we have reached orbit around planet Eukaria. I am ready to beam you down on your request."
 
@@ -928,11 +941,11 @@ The computer begins to speak:
 This is planet Eukaria. Somewhere on this planet is said to live Dr. Lexter, the creator of the robot and holder of the Spatent Obstruction. There are no real features to this part of the planet. That's probably a good reason why MIC beamed you down here. Things seem to get less interesting to the east, where no detail cen be seen at all.
 
 > e
-[ Nothingness                                         Score: 217  Moves: 108 ]
+[ Nothingness                                         Score: 219  Moves: 110 ]
 This part of the planet is tatally empty. The ground is totally flat and there is no sand, no rocks, no nothing. It's almost like you are walking on a smooth black sheet of glass. When you look up, the sky is a light pink color but there are no clouds or anything that would make it look at all like a sky should. The only detail you see at all is a lake far in the distance to the east and some scattered sand to the north.
 
 > e
-[ Natural Lake                                        Score: 217  Moves: 109 ]
+[ Natural Lake                                        Score: 219  Moves: 111 ]
 This, unlike to the west, contains great detail. There is a beautiful round
 lake with crystal clear water. Various plants and grass are covering the edges
 of the lake and the sky contains the detail you would expect the sky to
@@ -942,15 +955,15 @@ many flat stones standing on their edge.
    There is a big ugly dog here.
 
 > kill dog with knife
-[ Natural Lake                                        Score: 217  Moves: 110 ]
+[ Natural Lake                                        Score: 219  Moves: 112 ]
 You kill the dog; it vanishes in a cloud of red smoke.
 
 > get knife
-[ Natural Lake                                        Score: 217  Moves: 111 ]
+[ Natural Lake                                        Score: 219  Moves: 113 ]
 You pick up the rusty knife.
 
 > e
-[ Burial Grounds                                      Score: 217  Moves: 112 ]
+[ Burial Grounds                                      Score: 219  Moves: 114 ]
 The ground here is dirt, just like the stuff that comes from back home. But, no
 plants cover this area and about a dozen flat stones cover the area. It's
 obvious there was a mass burial here because all the stones contain the same
@@ -959,7 +972,7 @@ but you figure they probably mean something totally different.
    There is a keycard here.
 
 > get keycard
-[ Burial Grounds                                      Score: 217  Moves: 113 ]
+[ Burial Grounds                                      Score: 219  Moves: 115 ]
 You take the keycard and hear bells in the distance. Suddeny a ghost appears
 out of the sky.
  "Nobody takes my property and lives!"
@@ -967,23 +980,23 @@ out of the sky.
 The ghost seems to be getting angrier.
 
 > kill ghost with gun
-[ Burial Grounds                                      Score: 217  Moves: 114 ]
+[ Burial Grounds                                      Score: 219  Moves: 116 ]
 You kill the ghost; it vanishes in a cloud of red smoke.
 
 > get gun
-[ Burial Grounds                                      Score: 217  Moves: 115 ]
+[ Burial Grounds                                      Score: 219  Moves: 117 ]
 You pick up the lazer gun.
 
 > w
-[ Natural Lake                                        Score: 217  Moves: 116 ]
+[ Natural Lake                                        Score: 219  Moves: 118 ]
 This, unlike to the west, contains great detail. There is a beautiful round lake with crystal clear water. Various plants and grass are covering the edges of the lake and the sky contains the detail you would expect the sky to contain. Floating clouds and small blue and yellow birds fill the sky. The grass stops to the east and in the eastern distance you see what seems to be many flat stones standing on their edge.
 
 > w
-[ Nothingness                                         Score: 217  Moves: 117 ]
+[ Nothingness                                         Score: 219  Moves: 119 ]
 This part of the planet is tatally empty. The ground is totally flat and there is no sand, no rocks, no nothing. It's almost like you are walking on a smooth black sheet of glass. When you look up, the sky is a light pink color but there are no clouds or anything that would make it look at all like a sky should. The only detail you see at all is a lake far in the distance to the east and some scattered sand to the north.
 
 > n
-[ Desert Strip                                        Score: 217  Moves: 118 ]
+[ Desert Strip                                        Score: 219  Moves: 120 ]
 This part of the planet seems to be much desert. A few small plants grw here
 and there but nothing too exciting. In the background mountains and a small
 river is seen. To the naked eye, everything looks almost the same to earth
@@ -991,13 +1004,13 @@ except for the light pink sky that is around you.
    There is a wooden sign bolted into the ground here.
 
 > sign name
-[ Underground Cavern                                  Score: 217  Moves: 119 ]
+[ Underground Cavern                                  Score: 219  Moves: 121 ]
 You take the HoloDeck pen and sign your name across the wood plate. You step back, thinking that was a pretty stupid idea, and wait. After a few seconds the board is blasted into the air, leaving a hole in the ground. You look down, seeing an underground cavern, and enter it.
 
 This is some sort of secret underground cavern. If you look up you see the hole you came down to, leading to the desert. You are hardly able to see in here but it's enough to get by. Squeeking is heard from above and you figure it's probably just a bunch of bats. Light enters the cavern from the east and through the hole you came through. Other than that, it's really much to dark to make out details.
 
 > sw
-[ Cliff Cavern                                        Score: 217  Moves: 120 ]
+[ Cliff Cavern                                        Score: 219  Moves: 122 ]
 This cavern looks like a cavern should. You can only move a little bit in any
 direction because the cavern drops off to a deep cliff. If you look over the
 cliff water is seen below but it's too big a drop to try jumping it and even if
@@ -1006,15 +1019,15 @@ move anywhere but back the way you came because the cliff surrounds you.
    There is a huge heavy axe here.
 
 > get axe
-[ Cliff Cavern                                        Score: 217  Moves: 121 ]
+[ Cliff Cavern                                        Score: 219  Moves: 123 ]
 You pick up the heavy axe.
 
 > ne
-[ Underground Cavern                                  Score: 217  Moves: 122 ]
+[ Underground Cavern                                  Score: 219  Moves: 124 ]
 This is some sort of secret underground cavern. If you look up you see the hole you came down to, leading to the desert. You are hardly able to see in here but it's enough to get by. Squeeking is heard from above and you figure it's probably just a bunch of bats. Light enters the cavern from the east and through the hole you came through. Other than that, it's really much to dark to make out details.
 
 > e
-[ White Cavern                                        Score: 217  Moves: 123 ]
+[ White Cavern                                        Score: 219  Moves: 125 ]
 This part of the cavern is totally white. It seems like somebody painted a
 regular cave with white paint. But, close examination shows that the stone that
 makes the walls is white in color. The change from darkness to light gives you
@@ -1022,13 +1035,13 @@ a headache but the pure white cavern is really a sight of beauty.
    There is a pile of wood here.
 
 > chop wood
-[ Secret Cavern                                       Score: 217  Moves: 124 ]
+[ Secret Cavern                                       Score: 219  Moves: 126 ]
 You raise the axe above your head and come down upon the wood. To your surprise it chops easily. Wood flys in all directions. Finally, after you are done, you find that the wood was ocvering a small hole. You climb through it.
 
 This part of the caverns were hidden. It looks much like the other parts of the cavern and has no real features that would make it stand out except for the fact that it is a bit larger than the other parts of the cave. The brown walls are covered with small hols and little cliffs and the ceiling can't be seen from down here. As far as you can tell there is no way out of this room and you might end up dying of starvation.
 
 > se
-[ Metal Cavern                                        Score: 217  Moves: 125 ]
+[ Metal Cavern                                        Score: 219  Moves: 127 ]
 This Cavern seems to have been built. Unlike the other caverns, this one has no
 features. Its simply a "metal box". This could possibly be a trap to visiters
 because there seems to be no way out. Metal bols hold the room together. Forget
@@ -1039,7 +1052,7 @@ walls are smooth and reflect the little light there is in here.
    There is a huge metal door on the east wall.
 
 > insert keycard
-[ Spatent Hall                                        Score: 217  Moves: 126 ]
+[ Spatent Hall                                        Score: 219  Moves: 128 ]
 You insert the keycard into the door and you hear a click the door opens and
 you hear the doctor yell, as you walk through:
  "GOOD LUCK!"
@@ -1049,7 +1062,7 @@ CHAPTER 5: THE SPATENT OBSTRUCTION
 This is just a simple hall. There are really no features worth talking about except for the fact that you hear a loud, almost pumping, noise. You have a feeling that the Spatent Obstruction is near.
 
 > s
-[ Spatent Room                                        Score: 217  Moves: 127 ]
+[ Spatent Room                                        Score: 219  Moves: 129 ]
 This is the Spatent room. The walls have been painted black, probably so that
 light does not enter the room. A large machine, that looks very similar to a
 huge pump, sits in the center of the room. It's running and large pistons and
@@ -1084,7 +1097,7 @@ SPATENT II: ABER'S FIVE YEARS.
 Thank you for playing The Spatent Obstruction.
           --- HIT ANY KEY ---
 
-Your score is 217 (out of 254 possible). You have visited 57 locations (out of 67 in the game)
+Your score is 219 (out of 254 possible). You have visited 57 locations (out of 67 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

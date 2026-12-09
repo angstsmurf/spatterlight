@@ -25,6 +25,8 @@ get stick
 n
 e
 n
+z
+z
 n
 e
 e
@@ -39,7 +41,6 @@ n
 n
 n
 n
-attack knight
 attack knight
 get chest
 s
@@ -102,6 +103,7 @@ n
 attack knight
 attack knight
 attack knight
+z
 get grail
 s
 q

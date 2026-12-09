@@ -1,12 +1,16 @@
-# WON at 217/254, the most this game allows. Score is dynamic: noun points only count while the
-# item is in scope, and six point items must be used up on the way (ticket 207 -2, punched ticket
-# 208 -15, money -3, battery -10, soda -5 (heat death without it), fish -2 = 37).
+# WON at 219/254. Score is dynamic: noun points count only while the item is in scope. The
+# mailbox is opened a second time after READ TICKET (CMD 0 only asks that neither letter nor
+# ticket 207 is carried), which puts ticket 207 (2) back; it is kept unread to the end. Five
+# point items must still be destroyed on the way: punched ticket 208 -15, money -3, battery -10,
+# soda -5 (heat death without it), fish -2 = 35.
 
 
 open mailbox
 get ticket
-get letter
 read ticket
+open mailbox
+get ticket
+get letter
 ne
 get lamp
 sw
