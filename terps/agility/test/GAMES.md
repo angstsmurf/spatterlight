@@ -206,6 +206,34 @@ two games where the old letter-count guess at whether `.D$$` text is
 encrypted got it wrong. `open_descr` now counts common English words under
 both readings first.
 
+## Amiga releases
+
+Three games in the Amiga AGT 1.3 layout (Callesis Software's conversion;
+read since 2026-12-10, `am_agt` in agtread.c). Its `.D$$` holds 80-byte
+records of complemented C strings; `.DA2`-`.DA5` keep the DOS field order as
+big-endian C structs, each string one byte shorter than the DOS Pascal field
+and every string and integer on an even offset; `.DA1` adds two built-in verb
+synonym lines and lists 48 dummy verbs instead of 50.
+
+| folder | game |
+| --- | --- |
+| `am_crusade` | Crusade, compiled here (below) |
+| `am_hugecave` | Adventure in Humongous Cave, the 1992 Amiga release (`games/amiga/hugecave.lzh`) |
+| `am_oklib` | Oklib's Revenge, the Public Domain version: the TOSEC Commodore Amiga PD disk image on the Internet Archive (`commodore-amiga-games-public-domain-adf`); `fetch_games.sh` unpacks the `.adf` with unar |
+
+No Amiga build of Crusade is online. `am_crusade` is the CRUSADE sample
+source from `programming/agt/agtamdoc.lzh`, compiled with the `Compile` in
+`programming/agt/agtamiga.lzh` under FS-UAE (A1200, Kickstart 3.1, the
+source and compiler in a folder mounted as a hard drive, `Compile CRUSADE`
+from the startup-sequence). Its rows are manual; the `.TTL` and `.INS` come
+straight from `agtamdoc.lzh`. Its transcript is identical to the DOS
+release's.
+
+These are the only Amiga-compiled AGT games found online. Aminet's
+sixteen "(AGT)" uploads in `game/text` ship DOS-compiled data that the
+corpus already has, or that differs only in Pascal-string padding. The
+SynTax PD library's Amiga AGT disks are not online.
+
 ## Not in the corpus
 
 - `mst2snds.zip` is only the sound package for `mst3k2`; `competition95/mst3k1.zip`

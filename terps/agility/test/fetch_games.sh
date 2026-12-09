@@ -97,9 +97,12 @@ unpack() {
 # locate DIR MEMBER -> echo the unpacked file whose path ends in MEMBER.  unar
 # wraps the output in a folder named after the archive only when the archive
 # has more than one top-level entry, so match on the tail of the path.
+# MEMBER is matched literally: TOSEC names such as "...(SW)[AGT].adf" carry
+# brackets, which find would read as a character class.
 locate() {
-  _hit=$(find "$1" -type f -path "*/$2" 2>/dev/null | head -n 1)
-  [ -n "$_hit" ] || _hit=$(find "$1" -type f -name "$(basename "$2")" 2>/dev/null | head -n 1)
+  _pat=$(printf '%s' "$2" | sed 's/[][*?]/\\&/g')
+  _hit=$(find "$1" -type f -path "*/$_pat" 2>/dev/null | head -n 1)
+  [ -n "$_hit" ] || _hit=$(find "$1" -type f -name "$(basename "$_pat")" 2>/dev/null | head -n 1)
   [ -n "$_hit" ] && echo "$_hit"
 }
 

@@ -903,3 +903,15 @@ play st-dragons 'st_dslayer/DRAGONS.D$$' 'Dragonslayer' 'You have won the game!'
 # Droolig and the King's Gold: no score. SHAZAAM, read off the wizard's
 # picture, carries you on; the coins and ruby are optional.
 play st-droolig 'st_droolig/DROOLIG.D$$' "Droolig and the King's Gold" "Married a beautiful princess and got the king's gold" 'WON 0/0'
+
+# Amiga releases (am_* folders; see GAMES.md), AGT 1.3 for the Amiga,
+# played with the DOS releases' scripts. Crusade is the Amiga kit's sample,
+# compiled with its Compile under FS-UAE; its transcript matches the DOS
+# build's. Humongous Cave is the 1992 Amiga release; the 1990 shareware
+# script fits it (the 990 ceiling: no 'print form'). The Amiga compiler
+# drops a room name's leading quote, so the status line reads 'Y2"'.
+play am-crusade 'am_crusade/CRUSADE.D$$' 'Crusade (Amiga)' 'You marry the princess and live happily ever after' 'WON 400/1000' 'Crusade'
+play am-hugecave 'am_hugecave/HUGECAVE.D$$' 'Adventure in Humongous Cave (Amiga)' 'You have now completed your quest for treasure!' 'WON 990/1000' 'Adventure in Humongous Cave [1990 shareware]'
+# Oklib's Revenge PD: the public domain version ends the game after the
+# brambles, at 50 of 100 points, so it has a script of its own.
+play am-oklib 'am_oklib/OKLIBPD.D$$' "Oklib's Revenge (Amiga PD)" '***** You have won! *****' 'WON 50/100'

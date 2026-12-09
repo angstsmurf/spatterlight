@@ -139,3 +139,29 @@ Open question found this way: RUNF 1.5F scores an object only while it is carrie
 Menu mode (a game with a `.VOC` file; `MENU`, or an `.OPT` file that starts the game in it) was switched off in the Glk port because `menu_cmd()` crashed. Its noun records left `noun` and `adj` unset, which `num_name_func()` used as `dict[]` indexes, and it gave global and flag nouns D_NOUN with a negative number, which `genvisible()` stops on with `fatal()`. `menu_cmd()` now builds each record as the parser would for the same word: objects through `make_parserec()`, globals as D_GLOBAL and flag nouns as D_FLAG, and D_END for an empty actor or object slot. Checked under ASan by choosing every noun on the Examine and Take menus of the 19 games with a `.VOC` file. The menu choice gives the same text as the typed command, global and flag nouns included (Toho's "ground", Huge Cave's "stream", Holmes's "221b").
 
 Holmes's `.OPT` starts it in menu mode, and its verb menu has no Menu entry to leave by. So `agt_menu()` now takes a line that is not a number as a command and runs it like one typed at the prompt. The walkthrough is unchanged, but its golden now shows the verb menu where the "What now, Sherlock?" prompt was. Checked against MRUN.EXE (the archive's own runtime) in DOSBox-X, case 1. The original keeps the "What now, Sherlock?" prompt and draws the menu in a box below it. You move with the arrow keys or jump with an entry's first letter, then press Enter; there is no way to type a command. The choice is echoed after the prompt ("WALK TO SCOTLAND_YARD"), with nouns spelled as dictionary words, underscores included. Escape at the verb menu prints "Eh?"; at a noun menu it sends the word ESC ("I don't understand ESC as the object of a preposition."). Both use up a turn. The verb menu has the 13 `.VOC` entries. AGiliTy adds Restart and Undo itself (`init_verbrec()`, upstream design), and leaves out Menu because the game is frozen in menu mode. So AGiliTy's numbered menu, "Choice:" prompt and typed fallback are its own way of presenting the same menu as a line-input Glk window, not a copy of the original. Following the original, AGiliTy now prints the game's prompt above the verb menu and echoes the command the choices add up to ("walk to cab_company") before running it; the Holmes golden was re-blessed for the prompt line.
+
+## Amiga AGT (2026-12-10)
+
+The Amiga port of AGT 1.3 (Harry L. Callesis, 12/91) writes its data files
+as 68000 C structs. agtread.c reads them since this date (`am_agt`). Each
+finding came from comparing an Amiga compile of Crusade (the Amiga kit's
+`Compile` under FS-UAE) against the DOS compile of the same source:
+
+- `.D$$`: 80-byte lines, 79 characters and a NUL, complemented and padded
+  with `~' '`. A few lines are plain text: the banner, "END OF FILE", and two
+  more in Oklib's Revenge. A line that starts with a complemented £ looks
+  plain by its first byte, so each line is judged by how many of its bytes
+  have the high bit set.
+- `.DA2`-`.DA4`: the DOS field order. Each string is a C string one byte
+  shorter than the DOS Pascal field, integers are big-endian, and strings
+  and integers start at even offsets (a pad byte follows a lone boolean).
+- `.DA5`: Crusade's commands have 30 tokens (128-byte records). Oklib's
+  Revenge and Humongous Cave have 100 (268 bytes); the record size tells
+  them apart.
+- `.DA1`: two more built-in verb synonym lines after the 56 (all "none" in
+  every game seen), and 48 dummy verbs, listed in pairs (i+1, i+25). Before
+  this was found, "go rope" parsed as a dummy verb.
+
+With these, Crusade's Amiga transcript is byte-identical to the DOS one.
+The Amiga compiler drops the leading quote of a quoted room name (Humongous
+Cave's `"Y2"` is stored as `Y2"`), so that is read as stored.

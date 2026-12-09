@@ -45,23 +45,72 @@ static rbool encrypt_desc=1; /* Are descriptions encrypted? */
    16-bit words.  Description lines are 82 bytes instead of 81.  The
    readers below go through these helpers so both layouts read alike. */
 static rbool st_agt=0;
-#define DESC_REC (st_agt ? 82 : 81)
-#define FLD(leng) (st_agt ? (((leng)+1)&~1) : (leng))
+
+/* Amiga AGT 1.3 (Harry L. Callesis's 1991 conversion) writes C structs
+   from a 68000 C compiler: every string field is a NUL-terminated C
+   string one byte shorter than the DOS Pascal string (no length byte),
+   integers are big-endian, and both strings and integers start at an
+   even offset, so a lone boolean before one is followed by a pad byte.
+   Description lines are 80 bytes: a 79-character line and a NUL, the
+   text complemented.  A few lines are plain text instead (the banner
+   that opens the file, the "END OF FILE" that closes it, and in
+   Oklib's Revenge two more), so am_repack decides line by line.  DA1
+   is the DOS text with LF line ends. */
+static rbool am_agt=0;
+#define BIGEND (st_agt || am_agt)
+#define DESC_REC (st_agt ? 82 : am_agt ? 80 : 81)
+#define FLD(leng) (st_agt ? (((leng)+1)&~1) : am_agt ? (leng)-1 : (leng))
 #define BSZ (st_agt ? 2 : 1)
+/* Step bp to the even offset where an Amiga string or integer starts */
+#define AL() (bp+=(am_agt && (bp&1)))
 
 static long get16(const uchar *p)  /* unsigned */
 {
-  return st_agt ? (p[1] | (p[0]<<8)) : (p[0] | (p[1]<<8));
+  return BIGEND ? (p[1] | (p[0]<<8)) : (p[0] | (p[1]<<8));
 }
 
 static integer sget16(const uchar *p)  /* signed */
 {
-  return st_agt ? fixsign16(p[1],p[0]) : fixsign16(p[0],p[1]);
+  return BIGEND ? fixsign16(p[1],p[0]) : fixsign16(p[0],p[1]);
+}
+
+/* A string field as the Pascal string the readers expect: the field
+   itself, or for Amiga AGT its C string copied behind a length byte */
+static uchar *pfld(uchar *p, int leng)
+{
+  static uchar pb[82];
+  int n;
+  if (!am_agt) return p;
+  for(n=0;n<leng-1 && n<81 && p[n]!=0;n++) pb[n+1]=p[n];
+  pb[0]=n;
+  return pb;
 }
 
 static uchar getb(const uchar *p)
 {
   return st_agt ? p[1] : p[0];
+}
+
+/* Turn nrec Amiga description lines (80 bytes, see am_agt) into DOS
+   Pascal lines at the 81-byte stride, in place: buff must have room
+   for nrec*81 bytes.  Works backwards since the lines grow. */
+static void am_repack(uchar *buff, long nrec)
+{
+  long i;
+  int j,n,hi;
+  uchar *d;
+  for(i=nrec-1;i>=0;i--) {
+    d=buff+i*81;
+    memmove(d+1,buff+i*80,80);
+    /* Complemented lines are padded with ~' ', plain ones with spaces,
+       so most of a complemented line has the high bit set.  (Its first
+       byte alone is no guide: a line may start with a complemented £.) */
+    for(hi=0,j=1;j<=79;j++) hi+=(d[j]>=0x80);
+    if (2*hi>79)
+      for(j=1;j<=79;j++) d[j]=~d[j];
+    for(n=0;n<79 && d[n+1]!=0;n++);
+    d[0]=n;
+  }
 }
 
 /* Repack ST description lines (82 bytes) into the DOS stride (81) */
@@ -231,7 +280,9 @@ void open_descr(fc_type fc)
 /* <Sigh> Now need to figure out if the input is encoded. Do this by
      reading a few random lines and seeing if they "look" encoded */
   alpha=cnt=0; 
-  if (aver>AGT135 || aver==AGTCOS)
+  if (am_agt)
+    encrypt_desc=0;  /* Complemented, not encrypted; am_repack undoes it */
+  else if (aver>AGT135 || aver==AGTCOS)
     encrypt_desc=1;
   else {
     binread(fd_desc,buff,DESC_REC,1,&errstr); /* Throw away first line */
@@ -279,10 +330,15 @@ void open_descr(fc_type fc)
     /* This is where we need to read the data in and convert it:
        encrypted Pascal strings --> plaintext C strings */   
     binseek(fd_desc,0);
-    mem_descr=rmalloc(desc_size);
+    mem_descr=rmalloc(am_agt ? desc_size/80*81 : desc_size);
     /* Read in the whole file */
     binread(fd_desc,mem_descr,desc_size,1,&errstr);
     if (errstr!=NULL) fatal(errstr);
+    if (am_agt) {
+      desc_size=desc_size/80;
+      am_repack((uchar*)mem_descr,desc_size);
+      desc_size*=sizeof(tline);
+    }
     if (st_agt) {
       desc_size=desc_size/82;
       st_repack((uchar*)mem_descr,desc_size);
@@ -321,11 +377,13 @@ descr_line *agt_read_descr(long start,long len)
     for(i=0;i<len;i++)
       lines[i]=(char*)(d+i);
   } else {
-    d=rmalloc(DESC_REC*len);
+    d=rmalloc(82*len);  /* Room for the widest (ST) line, and for
+			    Amiga lines once am_repack has grown them */
     binseek(fd_desc,start*DESC_REC);
     binread(fd_desc,d,DESC_REC,len,&errstr);
     if (errstr!=NULL) fatal(errstr);
     if (st_agt) st_repack((uchar*)d,len);
+    if (am_agt) am_repack((uchar*)d,len);
     for(i=0;i<len;i++) {
       lines[i]=(char*)(d+i);
       convert_agt_descr((uchar*)(d+i));
@@ -342,15 +400,18 @@ descr_line *agt_read_descr(long start,long len)
 /*-------------------------------------------------------------------------*/
 
 
-#define seti(a) (room[i].a=get16(buff+bp),bp+=2)
+#define seti(a) (AL(),room[i].a=get16(buff+bp),bp+=2)
 #define set32(a) (room[i].a=buff[bp] | (buff[bp+1]<<8) | (buff[bp+2]<<16)|\
 		    (buff[bp+3]<<24), bp+=4)
 #define setb(a) (room[i].a=getb(buff+bp),bp+=BSZ)
 
-#define setstr(leng) (bp+=FLD(leng),new_str((char*)buff+bp-FLD(leng),(leng),1))
-#define setd(leng) (bp+=FLD(leng),add_dic1(buff+bp-FLD(leng),(leng)))
-#define setsl() (bp+=FLD(sizeof(tline)),add_slist(buff+bp-FLD(sizeof(tline))))
-#define nonecheck(leng) (memcmp(buff+bp,nonestr,5)==0)
+#define setstr(leng) (AL(),bp+=FLD(leng),\
+		      new_str((char*)pfld(buff+bp-FLD(leng),(leng)),(leng),1))
+#define setd(leng) (AL(),bp+=FLD(leng),\
+		    add_dic1(pfld(buff+bp-FLD(leng),(leng)),(leng)))
+#define setsl() (AL(),bp+=FLD(sizeof(tline)),\
+		 add_slist(pfld(buff+bp-FLD(sizeof(tline)),sizeof(tline))))
+#define nonecheck(leng) (memcmp(pfld(buff+bp,(leng)),nonestr,5)==0)
 
 
 static void read_da2(fc_type fc)
@@ -402,6 +463,7 @@ static void read_da2(fc_type fc)
 	room[i].points=0;
 	seti(light);
       } else {
+	AL();
 	if (room_inside!=NULL) 
 	  room_inside[i]=sget16(buff+bp);
 	bp+=2;   /* Skip # of nouns in this room */
@@ -435,7 +497,7 @@ static void read_da2(fc_type fc)
 
 #undef seti
 #undef setb
-#define seti(a) (noun[i].a=get16(buff+bp),bp+=2)
+#define seti(a) (AL(),noun[i].a=get16(buff+bp),bp+=2)
 #define setb(a) (noun[i].a=getb(buff+bp),bp+=BSZ)
 
 static void read_da3(fc_type fc)
@@ -493,6 +555,7 @@ static void read_da3(fc_type fc)
       setb(locked);setb(edible);setb(wearable);setb(drinkable);
       setb(poisonous);setb(movable);setb(light);setb(shootable);
       seti(num_shots);seti(points);
+      AL();
       if (noun_inside!=NULL) 
 	noun_inside[i]=sget16(buff+bp);
       bp+=2;   /* Skip # of nouns contained in this one */
@@ -513,7 +576,7 @@ static void read_da3(fc_type fc)
 
 #undef seti
 #undef setb
-#define seti(a) (creature[i].a=get16(buff+bp),bp+=2)
+#define seti(a) (AL(),creature[i].a=get16(buff+bp),bp+=2)
 #define setb(a) (creature[i].a=getb(buff+bp),bp+=BSZ)
 
 
@@ -557,6 +620,7 @@ static void read_da4(fc_type fc)
       seti(location);seti(weapon);
       setb(hostile);
       seti(points);
+      AL();
       if (creat_inside!=NULL) 
 	creat_inside[i]=sget16(buff+bp);
       bp+=2;  /* Skip # of nouns the creature is carrying */
@@ -654,6 +718,14 @@ static void read_da5(fc_type fc)
   if (last_cmd<=0)
     fatal("Bogus last_cmd");
 
+  if (am_agt) {
+    /* Amiga commands come in two sizes: 30 tokens (128-byte records,
+       as Crusade's Compile writes) or 100 (268 bytes, as Oklib's
+       Revenge and Humongous Cave have).  The record size tells. */
+    long recsize=buffopen(fc,fDA5,2+3*FLD(SL_WORD)+2*100,"command",last_cmd);
+    MAX_CMD_SIZE=(recsize-2-3*FLD(SL_WORD))/2;
+    if (MAX_CMD_SIZE>100) MAX_CMD_SIZE=100;
+  } else
   buffopen(fc,fDA5,CREC_SIZE,"command",last_cmd);
 
   if (aver>=AGT15F) cmd_ptr=rmalloc(sizeof(long)*last_cmd);
@@ -673,6 +745,7 @@ static void read_da5(fc_type fc)
       command[i].objcmd=setd(SL_WORD);
       command[i].noun_adj=command[i].obj_adj=0; 
       command[i].noun_obj=command[i].obj_obj=0;
+      AL();
       if (aver<AGT15F) {
 	command[i].data=rmalloc(MAX_CMD_SIZE*sizeof(integer));
 	for(j=0;j<MAX_CMD_SIZE;j++)
@@ -1451,7 +1524,24 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     addsyn(-1);
   }
 
+  if (am_agt) {
+    /* Amiga AGT has two more built-in verbs after these, numbered 56
+       and 57 in DA5 (which therefore numbers DUMMY_VERB1 58, not 56),
+       and two fewer dummy verbs.  What the two are is unknown: every
+       Amiga game seen leaves their synonym lines "none". */
+    readjunk(fda1);
+    readjunk(fda1);
+  }
+
   report("Starting dummy verbs",fda1); 
+  if (am_agt) {
+    /* 48 dummy verbs, listed in pairs (DUMMY_VERBi+1, DUMMY_VERBi+25);
+       DUMMY_VERB49 and 50 keep the empty list. */
+    for(i=0;i<24;i++) {
+      synlist[i+BASE_VERB]=readslist(fda1);
+      synlist[i+BASE_VERB+24]=readslist(fda1);
+    }
+  } else
   for(i=0;i<25;i++) {
     if (i!=0 || aver<AGTME10) 
       synlist[i+BASE_VERB]=readslist(fda1);
@@ -1822,6 +1912,29 @@ static rbool detect_st(fc_type fc)
   return st;
 }
 
+/* An Amiga description file is a whole number of 80-byte lines, the
+   first being the banner " >> Temporary data file ..." in plain text
+   with no length byte before it (DOS starts with the length, 46). */
+static rbool detect_am(fc_type fc)
+{
+  genfile fd;
+  char *errstr;
+  long size;
+  uchar b[80];
+  rbool am=0;
+
+  fd=readopen(fc,fDSS,&errstr);
+  if (errstr!=NULL) { rfree(errstr); return 0; }
+  size=binsize(fd);
+  if (size>=160 && size%80==0) {
+    if (binread(fd,b,80,1,&errstr))
+      am=(memcmp(b," >> ",4)==0 && b[79]==0);
+    else rfree(errstr);
+  }
+  readclose(fd);
+  return am;
+}
+
 rbool readagt(fc_type fc, rbool diag)
 /* If diag==1, then extra diagnostic information is preserved */
 {
@@ -1830,6 +1943,7 @@ rbool readagt(fc_type fc, rbool diag)
   build_fixchar();
   init_dict(); 
   st_agt=detect_st(fc);
+  am_agt=!st_agt && detect_am(fc);
   if (!read_da1(fc,diag)) return 0; /* Couldn't open DA1 file */
   read_da2(fc);
   read_da3(fc); 

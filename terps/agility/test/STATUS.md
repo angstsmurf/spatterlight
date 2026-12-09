@@ -59,6 +59,8 @@ scripts:
 | Deena of Kolini (Atari ST) | WON 241/241 | Freedom asks for Q; the script quits there. |
 | Dragonslayer (Atari ST) | WON 247/258 | Torch (1) left behind for weight. The magical sword (10) is in a stone that is neither open nor closable; the original ST RUN.TTP (run in Hatari) also answers "There is no sword here." and doesn't list it under EXAMINE STONE; the scroll says the prize is for those who cheat. |
 | Droolig and the King's Gold (Atari ST) | WON 0/0 | No score. Its room synonym fields hold compiler leftovers (`HANGE_LOCATION`, `BOA\x10CHAN`), read as stored. |
+| Amiga releases (`am-*` rows) | as the DOS release | Loaded since 2026-12-10 (`am_agt` in agtread.c). Crusade (compiled here) plays the DOS script, and its transcript is identical to DOS. Humongous Cave (1992 Amiga) plays the 1990 shareware script to WON 990/1000. Its compiler dropped the leading quote of `"Y2"` and `"Carpal Tunnel"`. |
+| Oklib's Revenge (Amiga PD) | WON 50/100 | The Public Domain version ends the game after the brambles; the script is the full game's up to there. |
 
 The original runtimes do not take bare `OUT`, `IN` or `GO OUT` (RUN.EXE 1.5
 has EXIT, LEAVE, ENTER and GO IN).  AGiliTy's built-in synonyms are kept as a
