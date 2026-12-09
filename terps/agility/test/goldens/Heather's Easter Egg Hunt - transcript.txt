@@ -24,8 +24,11 @@ Loading game...
           ALLOWANCE--but not more than $5.--to the game's authors.
                                     ***                           
 
-Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001 Robert Masenten
-                                  Glk version
+This game is being executed by:
+
+    AGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2
+    Copyright (C) 1996-1999,2001 by Robert Masenten
+    Glk version
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 

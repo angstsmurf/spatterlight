@@ -19,7 +19,7 @@
  */
 
 /*
- * Glk interface for AGiliTy 1.1.1.1
+ * Glk interface for AGiliTy 1.1.2
  * -------------------------------
  *
  * This module contains the the Glk porting layer for AGiliTy.  It
@@ -799,9 +799,9 @@ glkunix_startup_code (glkunix_startup_t * data)
   gagt_startup_called = TRUE;
 
 #ifdef GARGLK
-  garglk_set_program_name("Agility 1.1.1.1");
+  garglk_set_program_name("Agility 1.1.2");
   garglk_set_program_info(
-                  "AGiliTy 1.1.1.1 by Robert Masenten\n"
+                  "AGiliTy 1.1.2 by Robert Masenten\n"
                   "Glk port by Simon Baldwin\n"
   );
 #endif /* GARGLK */
