@@ -231,7 +231,7 @@ static void dump_attr(int t, int objnum)
   int i, line;
   char ofs;
 
-  if (num_oattrs(t,0)>0) { /* List flags */
+  if (num_oattrs(t,1)>0) { /* List flags */
     printf("  FLAGS:\n");
     line=0;
     for(i=0;i<oflag_cnt;i++) 
@@ -245,7 +245,7 @@ static void dump_attr(int t, int objnum)
       }
     if (line!=0) printf("\n");
   }
-  if (num_oattrs(t,1)>0) { /* List properties */
+  if (num_oattrs(t,0)>0) { /* List properties */
     printf("  PROPS:\n");
     line=0;
     for(i=0;i<oprop_cnt;i++)
