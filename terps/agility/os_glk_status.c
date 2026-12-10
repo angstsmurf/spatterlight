@@ -125,17 +125,13 @@ glui32 strlen_uni(glui32 *s)
   return length;
 }
 
-static glsi32 strcmp_uni(glui32 *s1, glui32 *s2)
+static glsi32 strcmp_uni(const glui32 *s1, const glui32 *s2)
 {
-  glui32 length1 = strlen_uni(s1);
-  glui32 length2 = strlen_uni(s2);
-  glui32 length = ((length2 > length1) ? length1 : length2);
-  for (int i = 0; i < length; i++) {
-    if (s1[i] != s2[i]) {
-      return ((s1[i] > s2[i]) ? 1 : -1);
-    }
-  }
-  return 0;
+  /* Compares the terminators too, so "ABC" and "ABCD" differ. */
+  for (; *s1 == *s2; s1++, s2++)
+    if (*s1 == 0)
+      return 0;
+  return *s1 > *s2 ? 1 : -1;
 }
 
 
