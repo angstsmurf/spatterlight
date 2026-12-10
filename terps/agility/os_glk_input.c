@@ -401,6 +401,7 @@ gagt_event_wait_2 (glui32 wait_type_1, glui32 wait_type_2, event_t * event)
         case evtype_Arrange:
         case evtype_Redraw:
           gagt_status_redraw ();
+          gagt_pictures_redraw ();
           break;
         }
     }

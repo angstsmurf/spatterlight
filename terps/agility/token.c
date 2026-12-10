@@ -526,12 +526,12 @@ static void exec_action(int opc,int arg1,int arg2)
     case ACT_LoadFont:fontcmd(0,arg1-1);break;  /* Load font */
     case ACT_ShowPicture:pictcmd(1,pictable[arg1-1]);break;  /* Show picture */
     case ACT_ChangePicture:changepict(arg1,arg2);break;
-    case ACT_IfYShowPicture: if (PICT_SUPPORT && 
+    case ACT_IfYShowPicture: if (agt_picture_available(1,pictable[arg1-1]) && 
 		     yesno("Would you like to see the picture?"))
       pictcmd(1,pictable[arg1-1]);
       break;
     case ACT_ShowRoom_Pix:pictcmd(2,arg1-1);break;  /* Show room pix */
-    case ACT_IfYShowRoom_Pix: if (PICT_SUPPORT && 
+    case ACT_IfYShowRoom_Pix: if (agt_picture_available(2,arg1-1) && 
 		   yesno("Would you like to see the picture?"))
       pictcmd(2,arg1-1);
       break;

@@ -41,14 +41,7 @@ void fontcmd(int cmd,int font)
   return;
 }
 
-void pictcmd(int cmd,int pict)
-/* 1=show global picture, name is pictlist[pict]
-   2=show room picture, name is pixlist[pict]
-   3=show startup picture <gamename>.P..  
-  */
-{
-   return;
-}
+/* pictcmd() and agt_picture_available() are in os_glk_pictures.c */
 
 
 int musiccmd(int cmd,int song)

@@ -35,6 +35,7 @@
  *   os_glk_commands.c  "glk ..." command escapes and abbreviations
  *   os_glk_input.c     agt_input, agt_getkey and the event wait loop
  *   os_glk_files.c     the file prompts (get_user_file)
+ *   os_glk_pictures.c  Master's Edition pictures (pictcmd), Spatterlight only
  *
  * Everything not declared here is static to its file.
  */
@@ -70,6 +71,15 @@ extern int gli_sa_delays;       /* the "delays" option: pauses are on */
 
 /* Synthesised square-wave tone (glkimp/connect.c); used by agt_tone(). */
 extern void win_beep_freq(int frequency, int millisecs);
+
+/* A picture file for the glk_image_* calls (glkimp/fileresource.c); used
+   by os_glk_pictures.c. */
+extern glui32 gli_add_resource_from_path(glui32 usage, const char *path,
+                                         glui32 offset, glui32 length);
+/* glkimp's per-session temp folder (glkimp/fileref.m), removed with
+   everything in it at glk_exit(); "" until gettempdir() has made it. */
+extern char tempdir[];
+extern void gettempdir(void);
 #else
 /*
  * Gargoyle: glkstart.h declares glkunix_fileref_get_filename() and glk.h
@@ -318,5 +328,8 @@ int gagt_command_escape (const char *string);
 /* os_glk_input.c */
 void gagt_event_wait_2 (glui32 wait_type_1, glui32 wait_type_2, event_t *event);
 int gagt_event_in_glk_select (void);
+
+/* os_glk_pictures.c */
+void gagt_pictures_redraw (void);
 
 #endif /* OS_GLK_INTERNAL_H */

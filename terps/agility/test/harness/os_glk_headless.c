@@ -40,6 +40,19 @@ void win_beep_freq(int frequency, int millisecs)
     (void)frequency; (void)millisecs;
 }
 
+/* glkimp's picture registration.  Never reached: CheapGlk cannot draw, so
+   os_glk_pictures.c looks for no picture at all. */
+glui32 gli_add_resource_from_path(glui32 usage, const char *path,
+                                  glui32 offset, glui32 length)
+{
+    (void)usage; (void)path; (void)offset; (void)length;
+    return 0;
+}
+
+/* glkimp's session temp folder: none here. */
+char tempdir[1024] = "";
+void gettempdir(void) {}
+
 /* glui32 to match os_glk_internal.h's declaration; CheapGlk defines it int, the
    same width, so the two link. */
 extern glui32 gli_determinism;

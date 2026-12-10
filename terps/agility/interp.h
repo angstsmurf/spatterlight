@@ -75,7 +75,6 @@ global rbool PURE_DOT; /* Treats period as a letter-character and not
 
 #define MEM_MARGIN (16*1024) /* 16K should be enough (SOGGY, the largest AGT
 				game, uses around 12K) */
-#define PICT_SUPPORT 0  /* Graphics not supported */
 #define TAB_SIZE 3     /* Number of spaces in a tab */
 
 
@@ -471,10 +470,11 @@ void agt_endbox(void);
 genfile agt_globalfile(int fid); /* When fid=0, return global config file */
 rbool agt_option(int optnum,char *optstr[],rbool setflag);
 
-/* These have stubs defined in interface.c that would ened to be
-	commented out if you actually wanted to support these */
+/* fontcmd and musiccmd are stubs in interface.c; pictcmd is in
+   os_glk_pictures.c */
 void fontcmd(int cmd,int font); /* fontlist[font] */
 void pictcmd(int cmd,int pict); /* pictlist[pict] or pixlist[pict] */
+rbool agt_picture_available(int cmd,int pict); /* pictcmd() would show it */
 int musiccmd(int cmd,int song); /* songlist[song] */
 
 
