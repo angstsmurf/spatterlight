@@ -17,7 +17,6 @@
 
 #include <stdlib.h>
 #include <ctype.h>
-#include <errno.h>
 #include <assert.h>
 
 #include "agility.h"
@@ -74,14 +73,13 @@ void debugout(const char *s)
 }
 
 
-int close_pfile(genfile f, int ft)
+void close_pfile(genfile f, int ft)
      /* ft is the agt_file_kind f was opened as */
 {
   if (ft==AGT_SCRIPT || ft==AGT_LOG_WRITE)
     writeclose(f,NO_FILE_ID);
   else 
     readclose(f);
-  return 0;
 }
 
 
@@ -610,8 +608,7 @@ void script(uchar onp)
     scriptfile=get_user_file(AGT_SCRIPT);
     if (filevalid(scriptfile,fSCR)) script_on=1;
   } else if (filevalid(scriptfile,fSCR)) {    
-    if (close_pfile(scriptfile,AGT_SCRIPT))
-      rprintf("Script file: %s",strerror(errno));
+    close_pfile(scriptfile,AGT_SCRIPT);
     scriptfile=BAD_TEXTFILE;
     script_on=0;
   }

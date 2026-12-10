@@ -119,7 +119,7 @@ static void print_nlist(parse_rec *n)
 
 /* Output the parser's analysis of the current input line; used
    for debugging */
-static int parse_out(parse_rec *actrec,int v,parse_rec *nounrec,int prp,
+static void parse_out(parse_rec *actrec,int v,parse_rec *nounrec,int prp,
 	      parse_rec *objrec) 
 {
   writeln("ANALYSIS:");
@@ -129,7 +129,6 @@ static int parse_out(parse_rec *actrec,int v,parse_rec *nounrec,int prp,
   writestr("Prep: ");
   if (prp!=0) writeln(dict[prp]); else writeln("---");
   writestr("IObj: ");print_nlist(objrec); 
-  return 0;
 }
 
 

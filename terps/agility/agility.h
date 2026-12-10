@@ -1178,7 +1178,7 @@ rbool binread(genfile f, void *buff, long recsize, long recnum, char **errstr);
 rbool binwrite(genfile f, void *buff, long recsize, long recnum, rbool ferr);
 long binsize(genfile f); /* Size of an open binary file */
 
-rbool textrewind(genfile f);
+void textrewind(genfile f);
 
 
 const char *game_base(fc_type fc);   /* File name, no folder or extension */

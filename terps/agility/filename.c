@@ -436,11 +436,10 @@ long binsize(genfile f)
   return leng;
 }
 
-rbool textrewind(genfile f)
+void textrewind(genfile f)
 {
   assert(f!=NULL);
   rewind(f);
-  return 0;
 }
 
 

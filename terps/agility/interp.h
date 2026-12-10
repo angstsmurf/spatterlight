@@ -511,7 +511,7 @@ genfile get_user_file(int ft); /* an agt_file_kind */
 void set_default_filenames(fc_type fc);
 void script(uchar); /* 0=turn off, 1=turn on */
 void logon(void);  /* Turn on logging */
-int close_pfile(genfile f, int ft); /* an agt_file_kind */
+void close_pfile(genfile f, int ft); /* an agt_file_kind */
 void replay(int delay); /* REPLAY */
 rbool yesno(const char*);
 void textbox(char *(txt[]),int len,unsigned long flags);
