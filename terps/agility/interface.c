@@ -484,8 +484,6 @@ void textbox(char *(txt[]),int len,unsigned long flags)
 }
 
 
-#ifndef REPLACE_MENU
-
 int agt_menu(char *header,int size,int width,menuentry *menu,char **typed)
 /* This is _very_ minimal as it stands.  Returns the entry chosen, -1 if
    nothing was, or MENU_TYPED with *typed set to the (malloc'd) line when
@@ -539,7 +537,6 @@ int agt_menu(char *header,int size,int width,menuentry *menu,char **typed)
   return i;
 }
 
-#endif /* REPLACE_MENU */
 
 
 void prompt_out(int n)

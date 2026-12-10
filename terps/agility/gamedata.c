@@ -395,9 +395,7 @@ char *old_agt_verb_str[]={
 #define HASHSIZE (1<<HASHBITS)
 #define HASHMASK (HASHSIZE-1)
 
-#ifdef DOHASH
 static word hash[HASHSIZE];
-#endif
 
 static int hashfunc(const char *s)
 {
@@ -417,16 +415,10 @@ static word search0_dict(const char *s)
 {
   int i;
 
-#ifdef DOHASH
   for(i=hashfunc(s);
       hash[i]!=-1 && strcmp(s,dict[hash[i]])!=0;
       i=(i+1)&HASHMASK);
   return hash[i];
-#else
-  for(i=0; strcmp(s,dict[i])!=0 && i<dp; i++);
-  if (i<dp) return i;
-  return -1;
-#endif
 }
 
 word search_dict(const char *s)	    
@@ -471,15 +463,12 @@ static word add0_dict(const char *s)
   dict[dp]=dictstr+dictstrptr;
   dictstrptr=newptr;
 
-#ifdef DOHASH  /* Need to update the hash table */
+  /* Update the hash table */
   if (dp>HASHSIZE) fatal("Hash table overflow");
   for(i=hashfunc(s);hash[i]!=-1;i=(i+1)&HASHMASK);
   hash[i]=dp;
-#endif
   return dp++;
 }
-
-#ifdef DOHASH
 
 static void init_hash(void)
 {
@@ -504,17 +493,14 @@ static void rebuild_hash(void)
     hash[j]=i;    
   }
 }
-#endif
 
 
 static void init0_dict(void)
 /* This sets up the basic data structures associated with the dictionary */
 /* (It's called by init_dict, which also adds the basic verbs) */
 {
-#ifdef DOHASH
   init_hash();
   hash[hashfunc("any")]=0;
-#endif
 
   dict=rmalloc(sizeof(char*));
   dictstr=rmalloc(DICT_GRAN);
@@ -658,21 +644,6 @@ void build_verblist(void)
     strncpy(verblist[i],dict[syntbl[auxsyn[i]]],sizeof(words));
     verblist[i][sizeof(words)-1]=0;
   }
-#ifdef DUMP_VLIST
-  { 
-    int j;
-    rprintf("VERB LIST:\n");
-    for(i=0;i<TOTAL_VERB;i++) {
-      rprintf("%2d %s:",i,verblist[i]);
-      for(j=auxsyn[i];syntbl[j]!=0;j++)
-	rprintf(" %s",dict[syntbl[auxsyn[i]]]);
-      rprintf(" ==> ");
-      for(j=preplist[i];syntbl[j]!=0;j++)
-	rprintf(" %s",dict[ syntbl[preplist[i]]] );
-      writeln("");
-    }
-  }
-#endif
 }
 
 
@@ -705,10 +676,8 @@ void reinit_dict(void)
 
   if (!agx_file) 
     init0_dict();
-#ifdef DOHASH
   else 
     rebuild_hash();
-#endif
 
   for(i=0;i<TOTAL_VERB;i++)
     verbflag[i]=0;

@@ -104,9 +104,6 @@ typedef enum {fNONE,
 /* Many of the following should be made into command line options      */
 /* ------------------------------------------------------------------- */
 
-/* #define AGT_16BIT */ /* Force interpreter to use 16-bit quantities */
-/* #define DUMP_VLIST  */ /* Dump out the verb list info */
-/* #define USE_CMD_INDEX */  /* Read in metacommand index data for objects */
 
 
 #define SS_GRAIN 1024  /* Granularity of size request for static string
@@ -940,9 +937,6 @@ void agtnwarn(const char*,int,int elev);
 
 void init_flags(void);
 
-#ifdef ZIP
-#define fatal agil_fatal
-#endif
 void fatal(const char*);
 
 #include <setjmp.h>

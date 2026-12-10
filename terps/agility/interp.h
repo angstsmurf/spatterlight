@@ -159,11 +159,7 @@ global integer curr_time;   /* The time in the game; in the format
 
 global rbool *flag; /* AGT Flags */
 global short *agt_counter; /* AGT counters */
-#ifdef AGT_16BIT
-global short *agt_var; /*AGT variables */
-#else 
-global long *agt_var;
-#endif
+global long *agt_var; /* AGT variables */
 
 global long agt_number; /* The number entered by the player */
 global rbool agt_answer; /* Did the player get the answer to the last question

@@ -5,8 +5,6 @@
 /*                                                        */
 /* This is part of the source for AGiliTy                 */
 
-#define SAVE_UNDO
-
 #include <assert.h>
 #include <stdio.h>
 #include <stddef.h>
@@ -15,8 +13,6 @@
 #include "interp.h"
 #include "exec.h"
 #include "klaus.h"
-
-#define DEBUG_SAVE_SIZE 0
 
 long state_size;
 
@@ -332,11 +328,7 @@ void savegame(void)
   long size;
 
   if (klaus_save()) return;  /* Kept for Klaustrophobia's next part */
-#ifndef UNDO_SAVE
   gs=getstate(NULL);
-#else
-  gs=undo_state;
-#endif
   if (gs==NULL) {
     writeln("Insufficiant memory to support SAVE.");
     return;
@@ -349,9 +341,7 @@ void savegame(void)
   size=gs[0]+(((long)gs[1])<<8)+(((long)gs[2])<<16)+(((long)gs[3])<<24); 
   if (!binwrite(savefile,gs,size,1,0))
     writeln("Error writing save file.");
-#ifndef UNDO_SAVE
   rfree(gs);
-#endif
   writeclose(savefile,NO_FILE_ID);
 }
 

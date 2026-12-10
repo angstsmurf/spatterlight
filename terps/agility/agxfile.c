@@ -7,8 +7,6 @@
 /* This is part of the source for both AGiliTy: the (Mostly) Universal */
 /*       AGT Interpreter and for the Magx adventure game compiler.    */
 
-/* #define DEBUG_AGX */
-
 
 
 /* NOTES ON CHANGING THE AGX FILE FORMAT 
@@ -887,9 +885,6 @@ int read_agx(fc_type fc, rbool diag)
     fatal("File header corrupted.");
 
   for(i=0;i<AGX_NUMBLOCK;i++) { /* Error checking */
-#ifdef DEBUG_AGX
-    rprintf("  Verifying block %d...\n",i);
-#endif
     if (index[i].recsize*index[i].numrec!=index[i].blocksize)
       fatal("File header corrupted.");
     if (index[i].file_offset+index[i].blocksize>fsize)

@@ -24,7 +24,6 @@
 /*  Makefile.tools) defines GLK; the other platforms' arms are gone. */
 /* Things you can currently define: */
 /*    fix_ascii: 1=translate IBM character set, 0=don't */
-/*    REPLACE_MENU if you replace agt_menu().                 */
 /*    DA1,DA2,...DA6,DSS,pTTL: file name extensions for the various AGT 
             files */
 /*   BUFF_SIZE is the maximum size of the buffer to use when reading
@@ -40,8 +39,6 @@
        the interpreter will read it from disk rather than storing it in 
        memory during play. At the moment this only affects AGX games;
        original AGT games always use the disk. */
-/*   DOHASH to use a hash table for dictionary searches; the only 
-       reason not to have this would be memory */
 /*   HASHBITS determines the size of the hash table: (2^HASHBITS)*sizeof(word);
        the hash table must be at least as large as the dictionary.
        In practice this means HASHBITS should be at least 12;
@@ -53,8 +50,6 @@
 /*   PORTSTR Is the string describing this particular port.
         e.g. #define PORTSTR "OrfDOS Port by R.J. Wright" */ 
 /* ------------------------------------------------------------------- */
-
-#define DOHASH
 
 
 /*

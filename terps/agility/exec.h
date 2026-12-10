@@ -251,20 +251,9 @@ void get_debugcmd(void);  /* Get and execute debugging commands */
 #define it_canmove(item) (!tnoun(item) || noun[(item)-first_noun].movable)
 
 
-#ifdef IT_MACRO
-#define it_contents(item) objattr2(item,contents,\
-				   roomattr2(item,contents,\
-					     (item==1) ? player_contents : \
-					     (item==1000) ? player_worn : 0))
-#define it_lockable(item)  nounattr2(item,lockable, (tdoor(item) ? 1 : 0) )
-#define it_locked(item,name) nounattr2(item,locked,\
-				  (tdoor(item) && room[loc].locked_door ? \
-				   1 : 0))
-#else
 int it_contents(integer obj);
 rbool it_lockable(integer obj,word noun);
 rbool it_locked(integer obj, word noun);
-#endif
 
 
 #ifdef global_defined_exec

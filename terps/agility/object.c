@@ -1172,7 +1172,6 @@ void free_creat_fix(void)
 
 /* ------------------------------------------------------------------- */
 
-#ifndef IT_MACRO
 int it_contents(integer obj)
 {
   if (tnoun(obj)) return noun[obj-first_noun].contents;
@@ -1197,7 +1196,6 @@ rbool it_locked(integer obj, word nword)
   else return 0;
 }
 
-#endif
 
 
 
