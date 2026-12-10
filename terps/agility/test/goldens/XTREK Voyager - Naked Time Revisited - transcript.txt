@@ -1,0 +1,650 @@
+
+Loading game...
+
++-----------------------------------------------------------------------------+
+|                                                                             |
+|                      Welcome to XTREK VOYAGER : N T R                       |
+|                                                                             |
+|              (Inspired by the original XTrek games by BADMAN)               |
+|                                                                             |
+|                               Game by Tenhawk                               |
+|                                                                             |
+| This version proggrammed using the Adventure Game Toolkit by David Malmberg |
++-----------------------------------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+This game is being executed by:
+
+    AGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2
+    Copyright (C) 1996-1999,2001 by Robert Masenten
+    Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+[ Bridge                                                  Score: 0  Moves: 0 ]
+
+Bridge
+This is Voyagers bridge, the various stations that surround you control the
+ships movement and various internal systems.  The main viewscreen is mounted
+on the wall in front of you.  To the South is a Turbolift.  The Captains
+Ready Room is SouthWest of here and The Wardroom is to the SouthEast.
+   Ensign Harry Kim is here.
+   Commander Chakotay is here
+   Captain Kathryn Janeway is here
+
+> z
+[z -> wait]
+[ Bridge                                                  Score: 0  Moves: 1 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                  Score: 0  Moves: 2 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                  Score: 0  Moves: 3 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                  Score: 0  Moves: 4 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                  Score: 0  Moves: 5 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                  Score: 0  Moves: 6 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                  Score: 0  Moves: 7 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                  Score: 0  Moves: 8 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                  Score: 0  Moves: 9 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 10 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 11 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 12 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 13 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 14 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 15 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 16 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 17 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 18 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 19 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 20 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 21 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 22 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 23 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 24 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 25 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 26 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 27 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 28 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 29 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 30 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 31 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 32 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 33 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 34 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 35 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 36 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 37 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 38 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 39 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 40 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 41 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 42 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 43 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 44 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 45 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 46 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 47 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 48 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 49 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 50 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 51 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 52 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 53 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 54 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 55 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 56 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 57 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 58 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 59 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 60 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 61 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 62 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 63 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 64 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 65 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 66 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 67 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 68 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 69 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 70 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 71 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 72 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 73 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 74 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 75 ]
+Time passes...
+
+> z
+[z -> wait]
+You hear the Captain's voice come over the Comm System, "All senior staff report to the bridge Immediately, Repeat All Senior staff are to report to the Bridge without delay. That is all."
+
+Guess that means you...
+
+[Press any key...]
+
+[ Bridge                                                 Score: 0  Moves: 76 ]
+
+> set course
+[ Bridge                                                 Score: 0  Moves: 77 ]
+On the ships Viewer You see a flicker of light as something begins to happen ahead of Voyager.  You quickly take your post as you hear Harry call out from behind you, "Heavy Neutrino surge Captain! Looks like a wormhole is opening up!" Ahead of Voyager the deep purple flower of the wormhole blossoms into view. "Captain! Something's coming through..." The entire bridge seems focused on the growing speck at the center of the blossoming flower, a few moments later the object becomes clearer. "Its a comet captain... scanning it now.  Hmmm, heavy deuterium deposits, looks promising.  Uh, its on an intercept course captain." Captain Janeway barks an order to you, "Tom plot an evasive course. take us out of its way. You smoothly swing Voyager away from the path of the hurtling ice berg. The captain speaks up behind you, "Plot us a new course Tom, Take to a stable viewing range of the wormhole.
+
+> set course
+[ Bridge                                                 Score: 0  Moves: 78 ]
+You swing Voyager around and 'park' the ship within a hundred thousand kilometers of the, apparently unstable, wormhole.
+
+> z
+[z -> wait]
+[ Bridge                                                 Score: 0  Moves: 79 ]
+After a moments conference on the bridge the Captain turns to you and says, "Mr. Paris, I want you and Lt. Torres to take a shuttle craft to the Comet and proceed with Deuterium mining while Voyager maps the path of the Wormhole."
+
+> s
+[ Turbolift                                              Score: 0  Moves: 80 ]
+
+Turbolift
+The Turbolift will take you to other decks, its waiting for a command.
+
+> deck 6
+[ Turbolift                                              Score: 0  Moves: 81 ]
+The Turbolift whirs off, a few moments later it smoothly slides to a halt and the doors open.
+
+Turbolift
+The Turbolift Opens on Deck 6, you can exit to the south.
+
+> s
+[ Cooridor                                               Score: 0  Moves: 82 ]
+
+Cooridor
+Another of Voyagers seemingly endless cooridors.  The ships Aeroponics bay is East of here, Stellar Cartography is to the west.  A hallway is to the south.
+
+> s
+[ Cooridor                                               Score: 0  Moves: 83 ]
+
+Cooridor
+Yet another cooridor... yeesh.
+There is a cooridor to the North and the Primary Shuttlebay is south of here.
+
+> s
+[ ShuttleBay                                             Score: 0  Moves: 84 ]
+
+ShuttleBay
+The ship's primary shuttlebay is a immense  room compared to most of the ship.
+It extends several hundred feet in all directions, with room for several
+shuttles, shuttlepods, and even larger vessels such as Neelix's ship.
+   There is a Shuttle here.
+
+> enter shuttle
+[ Shuttle                                                Score: 0  Moves: 85 ]
+You Board the shuttle.
+
+Shuttle
+The shuttle's interior is relativly spartan compared to Voyagers, but the
+little ship is sturdy enough to do a surprislingly large number of jobs. A
+large number of controls, readouts, and displays are available to the pilot.
+   B'elanna Torres, Voyagers Chief Engineer is here.
+
+> turn power on
+[ Shuttle                                                Score: 0  Moves: 86 ]
+You enter the powerup sequence, feeling the thrum of the power as it runs through the shuttles systems.
+
+> open doors
+[ Shuttle                                                Score: 0  Moves: 87 ]
+You key in a few commands and feel the rumbling vibrations through the deck as the massive doors lumber open.
+
+> pilot shuttle
+[ Shuttle                                                Score: 0  Moves: 88 ]
+You nimbly manipulate the controls and swing the shuttle out through the open shuttle bay doors.  Moments later you clear the influence of Voyager's Warp field and are ready to set a new course. Where would you like to go?
+
+> plot course to comet
+[ Shuttle                                                Score: 0  Moves: 89 ]
+Your fingers run rapidly over the controls as you plot a course to the comet
+
+> engage
+[ Shuttle                                                Score: 0  Moves: 90 ]
+The shuttle smoothly accelerates away from Voyager toward the hurtling comet. Since the comet has a fair lead on you it will take some time to arrive. You estimate arrival in 25 minutes.
+
+> z
+[z -> wait]
+[ Shuttle                                                Score: 0  Moves: 91 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                                Score: 0  Moves: 92 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                                Score: 0  Moves: 93 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                                Score: 0  Moves: 94 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                                Score: 0  Moves: 95 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                                Score: 0  Moves: 96 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                                Score: 0  Moves: 97 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                                Score: 0  Moves: 98 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                                Score: 0  Moves: 99 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 100 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 101 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 102 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 103 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 104 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 105 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 106 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 107 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 108 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 109 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 110 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 111 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 112 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 113 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 114 ]
+The shuttle's proximity alarm goes off as it approaches the comet, your fingers fly over the controls bringing the shuttle into a synchronous position with the hurtling iceberg. Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 115 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Shuttle                                               Score: 0  Moves: 116 ]
+Time passes...
+
+> scan comet
+[ Shuttle                                               Score: 0  Moves: 117 ]
+Sliding your fingers over the shuttles controls you activate the sensor array and scan the comet for a suitable deuterium sample.  Within moments you find a sizable pocket and lock the necessary coordinates for transport.
+
+> beam sample
+[ Shuttle                                               Score: 0  Moves: 118 ]
+At your spoken command the computer activates the Transporter and beams the sample directly to a container that B'elanna has setup in the rear of the shuttle.
+
+> plot course to voyager
+[ Shuttle                                               Score: 0  Moves: 119 ]
+The ships computer responds to your verbal command instantly, the familiar voice ringing out, 'Course Plotted', almost immediately.
+
+> engage
+The shuttle smoothly accelerates away from the comet, heading back toward Voyager as B'elanna starts preliminary tests on the deuterium sample.  As the little vessel closes on the wormhole a gravimetric disturbance rocks the shuttle roughly, spilling a portion of the deuterium sample across B'elanna's hand as she steadies the container.  A viscious curse rings out in Klingon, a l "I'm ok, the deuterium isn't dangerous in this form. Itches though." Turning back to the helm you try to adjust for the growing turbulence generated by the instabilities in the wormhole.  Voyager is looming in sight as the shuttle heaves one last time, throwing you from your seat.  As you Struggle back to your post the shuttle's flight smoothes out dramatically, when you look at your board you find the reason why.  Voyager has locked a tractor beam on you and is guiding you in.  Relieved you turn back to B'elanna, and are shocked to see her on the floor.  You rush to her, and finding her unconscious with a growing bump on her head you  immediately call to Voyager for an emergency transport. The beam engulfs you, tingling along your body as the interior of the shuttle f
+
+[Press any key...]
+
+Your score is 0 (out of 0 possible).
+You have visited 7 locations (out of 76 in the game)
+
+Would you like to restart, restore, undo, or quit? q
+[q -> quit]

@@ -267,6 +267,12 @@ terps/agility/test/games/
 terps/agility/test/.game-cache/
 terps/agility/test/build/
 terps/agility/build/
+# Sexually explicit walkthroughs and transcripts stay local; the suite
+# skips these games where they are missing (terps/agility/test/STATUS.md)
+terps/agility/test/goldens/ST-NG (X-Trek) - *.txt
+terps/agility/test/goldens/ST-NG A Night with Troi - *.txt
+terps/agility/test/goldens/Getting Laid in All the Wrong Places - *.txt
+terps/agility/test/goldens/Luola 1.2 - *.txt
 
 # Scarier build artifacts (both Makefiles now build under build/, which is
 # ignored above; these catch objects left by older builds.  The test

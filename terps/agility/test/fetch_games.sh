@@ -73,7 +73,7 @@ download() {                            # download URL -> cache, echo the path
   # ukrestrict.ifarchive.org, and without it curl saves the redirect stub.
   # The Internet Archive is asked for one file at a time, with a pause after
   # each, rather than in a burst.
-  case "$1" in https://archive.org/*) sleep 3 ;; esac
+  case "$1" in https://archive.org/*|https://web.archive.org/*) sleep 3 ;; esac
   # -g: AtariMania's file names have brackets, which curl would glob.
   if curl -gfsSL --retry 2 --max-time 900 -o "$_dst.part" "$1" < /dev/null; then
     mv "$_dst.part" "$_dst"; echo "$_dst"; return 0

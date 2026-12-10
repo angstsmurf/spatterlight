@@ -1,0 +1,136 @@
+# XTREK Voyager - Naked Time Revisited (NTR.D$$).  No score (max 0) and no
+# WinGame: the game is unfinished and the last scene, CMD 178 (engage back
+# to Voyager with Flg13), ends in EndGame.  The holodeck scenes are not on
+# this route and are left out.
+# (title screen)
+
+# Janeway calls the senior staff at turn 75 (CMD 2/3); wait on the Bridge.
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+# (Press any key)
+
+# CMD 147 and 148 (set course); then report to the shuttle bay
+set course
+set course
+z
+s
+deck 6
+s
+s
+s
+# Shuttle: Torres boards (CMD 1); power up (CMD 172), doors (CMD 15), pilot (CMD 173)
+enter shuttle
+turn power on
+open doors
+pilot shuttle
+plot course to comet
+engage
+# The comet is reached when Cnt4 hits 25 (CMD 0)
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+# CMD 231 scan, CMD 236 sample, CMD 155 course home, CMD 178 EndGame
+scan comet
+beam sample
+plot course to voyager
+engage
+# (Press any key)
+
+q

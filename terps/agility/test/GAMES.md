@@ -10,8 +10,9 @@ here, with the two sample games of the AGT Master's Edition kit (see
 disk, the only game here compiled with 1.0.  It also has three IFComp games
 that sit outside `games/agt/` (*Void: Corporation*, *The Curse of Manorland*,
 *E-mailbox*), and the AGT games and releases that only the Internet Archive
-has (see "From the Internet Archive" below).  That is 166 releases in 1322
-files.  The games are third-party and copyrighted,
+has (see "From the Internet Archive" below), and five games from the AIF
+Community's archive (see "From the AIF Community archive" below).  That is
+185 folders (some hold a whole disk of games) in 1527 files.  The games are third-party and copyrighted,
 so they are **not** committed: `games/` is gitignored, and the harness skips
 when it is absent.
 
@@ -179,6 +180,35 @@ Barringer, `detect13`) is on archive.org compiled by its uploader
 (`agt_detectiv/detective-compiled.zip`); the corpus compiles the IF Archive
 source instead, and the two compiles differ in every file but `.DA1`.
 
+## From the AIF Community archive
+
+Five adult AGT games from `aifcommunity.org/games/agt/`, the AIF Community's
+archive (it began as the "aifarchive" Yahoo group). The site is gone; the
+zips are on the Wayback Machine, byte-identical to a copy saved from the
+group, and the rows download them from there
+(`https://web.archive.org/web/TIMESTAMPid_/...`; the `id_` asks for the file
+as captured).
+
+| folder | game |
+| --- | --- |
+| `xtrek` | ST-NG (X-Trek), Badman, 1991: the first "XTREK" game |
+| `troi` | ST-NG A Night with Troi, Badman |
+| `ntr` | XTREK Voyager: Naked Time Revisited, Tenhawk |
+| `gettinglaid` | Getting Laid in All the Wrong Places |
+| `luola` | Luola 1.2 |
+
+The archive's other AGT games are left out of the corpus on content grounds:
+their routes depend on sexual content involving minors, or characters
+whose age is not made clear, or without consent.
+They are *Crusin'* (the AGT port of *Drive-In*), *An Afternoon Visit*, *Emy Discovers Life*, *The Smut City
+Adventure*, *The Baby Sitter*, *Project Velvet*, *Casanova Captain Kirk*,
+*Star Trek TNG: Close Contact*, *Star Trek: The Sexed Generation*, *XTREK:
+Boffing Both Generations*, *XTREK Deep Space Nine* and *The Second Coming*,
+*Docked at Deep Space Nine* and its *Dax*, and *XTREK Voyager: P/T 2* and
+*The Body Snatcher*. The same folder has two AGT games the corpus already
+had, byte for byte (`highe`, `susan`), and its *Pork 2* is `pork2a`. *Camp
+Windy Lake* (`windy1.zip`, `Camp_Windy_Lake_Modded.zip`) is ADRIFT, not AGT.
+
 ## Atari ST disks from AtariMania
 
 Seven floppy dumps from `https://www.atarimania.com/st/dumps/` (zipped
@@ -241,3 +271,10 @@ SynTax PD library's Amiga AGT disks are not online.
 - The other archives in the IF Archive's `games/source/agt/` are sources of
   games the corpus already has compiled by their authors.
 - The Pegasus CD's `CTA.ZIP` is GAGS, AGT's predecessor, not AGT.
+- MobyGames' "GAGS / AGT games" group (56 entries, checked 2026-12-10) is
+  all in the corpus except *Cloak of Darkness* (IFWiki lists an AGT port by
+  Al Golden, 1999, but no copy has turned up) and *Drive-In*, whose AGT port
+  *Crusin'* is left out (see "From the AIF Community archive"). MobyGames'
+  *Love's Fiery Imbroglio* is `rapture`, *Purchased Sight Unseen* is
+  `cliff2`, *Xtrek* is `xtrek`, and the *Adventure Game Toolkit* entry is
+  the kit (`agtk1988`).

@@ -915,3 +915,33 @@ play am-hugecave 'am_hugecave/HUGECAVE.D$$' 'Adventure in Humongous Cave (Amiga)
 # Oklib's Revenge PD: the public domain version ends the game after the
 # brambles, at 50 of 100 points, so it has a script of its own.
 play am-oklib 'am_oklib/OKLIBPD.D$$' "Oklib's Revenge (Amiga PD)" '***** You have won! *****' 'WON 50/100'
+
+# --- AIF Community archive games (2026-12-10) ---
+# The goldens of xtrek, troi, gettinglaid and luola are sexually explicit and
+# kept out of git (.gitignore), so these SKIP on a fresh checkout.
+
+# Win at 150 of 160: the security holodisk (+10) is reachable only through a
+# scene the suite leaves out (see STATUS.md). Tasha Yar's random visits (CMD
+# 73) eat a command, which is sent again.
+play xtrek 'xtrek/Xtrek.d$$' 'ST-NG (X-Trek)' '***** You have won! *****' 'WON 150/160'
+
+# No win and no score (Max Score 0, no WinGame/EndGame): a tour of the scenes
+# that ends in the shower.
+play troi 'troi/Troi.d$$' 'ST-NG A Night with Troi' 'the shower spraying you merrily' 'NOWIN 0/0'
+
+# Unfinished game with no score and no WinGame: the last scene (CMD 178,
+# engage back to Voyager with Flg13) ends in EndGame. Wait on the Bridge for
+# the turn-75 summons (CMD 2/3), set course twice, take the shuttle with
+# Torres to the comet (25 turns, CMD 0), scan, beam the sample and engage home.
+play ntr 'ntr/NTR.D$$' 'XTREK Voyager - Naked Time Revisited' 'Voyager has locked a tractor beam on you' 'NOWIN 0/0'
+
+# 263 = 3 one-point reads + 16 pickups x5 + 18 partners x10. The front door
+# opens at score >= 260 (CMD 1/2). The basement east wall opens on
+# "fishfilet" while carrying the rubber (CMD 187). Used items stay in the
+# inventory, so each is dropped to stay under the 4-item carry limit.
+play gettinglaid 'gettinglaid/TRY.D$$' 'Getting Laid in All the Wrong Places' '***** You have won! *****' 'WON 263/263'
+
+# Max Score 0 and no WinGame or EndGame: a sandbox with no win. The route
+# says the office magic word "car", tours the caves with Ann and ends on
+# CMD 42, the marker.
+play luola 'luola/LUOLA.D$$' 'Luola 1.2' 'enjoy the sight of her face twisting in pleasure' 'NOWIN'

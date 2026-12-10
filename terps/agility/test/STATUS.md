@@ -300,6 +300,23 @@ room and noun; the other 50 are the two hostile creatures), Dragons in
 Chocolate Land 275 (no exit leads back from the Glass Forest to Eclipse's
 Perch).
 
+## AIF Community archive games (2026-12-10)
+
+Five games from the AIF Community's archive (GAMES.md). The routes keep to
+consensual scenes between adults; where a game also has other scenes, the
+route avoids them. The command scripts and transcripts of all but *Naked Time
+Revisited* are sexually explicit, so they are ignored by git and stay on this
+machine only; without them the suite reports those four as SKIP (missing
+files).
+
+| Game | Result | Notes |
+|---|---|---|
+| ST-NG (X-Trek) | WON 150/160 | The security holodisk (+10) is reachable only through a scene involving a teenage character, which the suite leaves out; the win (CMD 65) needs only the replicated diary. |
+| ST-NG A Night with Troi | NOWIN 0/0 | No score, no WinGame or EndGame; ends in the shower. |
+| XTREK Voyager - Naked Time Revisited | NOWIN 0/0 | Unfinished: no score and no WinGame; CMD 178 ends it in EndGame mid-sentence (the text is cut short in the game data too). The holodeck scenes are off the route. |
+| Getting Laid in All the Wrong Places | WON 263/263 | The published walkthrough is for a later, expanded version (360+ points); this one scores 3 reads, 16 pickups and 18 partners. |
+| Luola 1.2 | NOWIN | Max Score 0 and no WinGame or EndGame; the forced scenes (CMDs 0-4, 6-8, 10-12, 20, 34, 46, 48-51, 57) are off the route. |
+
 ## Open questions
 
 Each points to the section with the details: in [LOG.md](LOG.md), or above.
