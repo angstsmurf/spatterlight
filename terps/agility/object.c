@@ -802,12 +802,8 @@ void goto_room(int newroom)
     if (it_group(i)) 
       it_move(i,newroom+first_room);
 
-#if 0  /* -- this has been moved to v_go*/
-  if (loc!=newroom)
-    oldloc=loc;  /* Save old location for NO_BLOCK_HOSTILE purposes */
-#endif
-  loc=newroom;  
-  if (loc!=newroom) oldloc=loc; /* No backtracking unless v_go allows it */
+  /* v_go sets oldloc, for NO_BLOCK_HOSTILE. */
+  loc=newroom;
   if (!room[loc].seen) {
     room[loc].seen=1;
     tscore+=room[loc].points;
