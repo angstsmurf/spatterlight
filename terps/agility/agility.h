@@ -153,6 +153,12 @@ typedef enum {fNONE,
 #define DIR_ADDR_CODE VERB_DIR_ADDR  /* Verb ID used for direct address */
 #define AUX_VERB 18    /* Additional verbs supported by the interpreter */
 #define BASE_VERB (OLD_VERB+AUX_VERB)  /* Total number of built-in verbs */
+/* A game file lists AGT_DUMMY_VERBS dummy verbs (Amiga AGT
+   AM_AGT_DUMMY_VERBS) and, from the Master's Edition on, AGT_SUBROUTINES
+   subroutines */
+#define AGT_DUMMY_VERBS 50
+#define AM_AGT_DUMMY_VERBS 48
+#define AGT_SUBROUTINES 15
 #define DUMB_VERB (DVERB+MAX_SUB)  /* Number of dummy verbs and subroutines */
 #define TOTAL_VERB (BASE_VERB+DUMB_VERB)  /* Total count of verbs */
 
@@ -174,6 +180,13 @@ typedef enum {
   VERB_LOGOFF, VERB_REPLAY, VERB_REPLAY_STEP, VERB_MENU, VERB_REPLAY_FAST,
   VERB_SOUND_ON, VERB_SOUND_OFF, VERB_INTRODUCTION, VERB_DIR_ADDR
 } verb_id;
+
+/* A room's exits: path[d] leads the way of the direction verb
+   VERB_NORTH+d, north through exit, and path[DIR_SPECIAL] is SPECIAL */
+#define NUM_DIRS 12
+#define DIR_ENTER (VERB_ENTER-VERB_NORTH)
+#define DIR_EXIT (VERB_EXIT-VERB_NORTH)
+#define DIR_SPECIAL (VERB_SPECIAL-VERB_NORTH)
 
 
 /* The following numbers refer to the ideal code we are translating into,
@@ -261,7 +274,7 @@ typedef struct {
   slist replacing_word;  /* List of words to be replaced */
   word replace_word;   /* Word that does replacing */
   word autoverb;     /* Verb automatically executed on entry to room */
-  integer path[13];
+  integer path[NUM_DIRS+1];
   integer key;
   integer contents;   /* Used internally by the interpreter; not read in
 			 from the game file */
@@ -547,8 +560,9 @@ extern rbool MASTERS_OR;
 
 global integer FLAG_NUM, CNT_NUM, VAR_NUM;  /* (255, 50, 50) */
 global integer MAX_USTR;  /* Maximum number of user strings (25)  */
-global integer MAX_SUB;   /* Number of subroutines (15) */
-global integer DVERB;     /* Number of real dummy_verbs (50) */
+global integer MAX_SUB;   /* Number of subroutines (AGT_SUBROUTINES) */
+global integer DVERB;     /* Number of real dummy_verbs (AGT_DUMMY_VERBS,
+			     more in Dutch games) */
 global integer NUM_ERR;  /* For ME is 185 */
 
 /* Number of objflags and objprops for each type of object */
@@ -980,7 +994,7 @@ extern const prop_struct attrlist[NUM_ATTR];
 
 global words *verblist; /* List of prexisting words, intialized by init_dict */
 extern const fix_array FIX_LIST[];
-extern const char *exitname[13];
+extern const char *exitname[NUM_DIRS+1];
 extern const char *verstr[], *averstr[];
 extern const char *version_str,*portstr;
 

@@ -438,7 +438,7 @@ static void read_da2(fc_type fc)
       room_name[i]=setstr(SL_ROOM);
       room[i].replace_word=setd(SL_WORD);
       room[i].replacing_word=setsl();
-      for(j=0;j<12;j++) seti(path[j]);
+      for(j=0;j<NUM_DIRS;j++) seti(path[j]);
    
       if (aver>=AGT15) set32(flag_noun_bits); /* Menu flags */
       else room[i].flag_noun_bits=0;
@@ -446,7 +446,7 @@ static void read_da2(fc_type fc)
       if (aver>=AGTME10) set32(PIX_bits); /* PIX bits */
       else room[i].PIX_bits=0;
 
-      seti(path[12]); /* Special */
+      seti(path[DIR_SPECIAL]);
 
       /* There's a small possibility that the 1.5/Hotel flag_noun_bits
 	 goes here, rather than above; 1.5/F is known to go above */
@@ -1263,7 +1263,7 @@ static void deduce_sizes(fc_type fc, rbool diag)
 
   if (aver>=AGTME10) {
     MAX_USTR=25;
-    MAX_SUB=15;
+    MAX_SUB=AGT_SUBROUTINES;
   }
   else MAX_SUB=MAX_USTR=0;
 
@@ -1272,7 +1272,7 @@ static void deduce_sizes(fc_type fc, rbool diag)
   else 
     NUM_ERR=0;
 
-  DVERB=50;
+  DVERB=AGT_DUMMY_VERBS;
   if (dutch_agt) DVERB+=DUTCH_EXTRA_VERBS;
   FLAG_NUM=255;
   CNT_NUM=VAR_NUM=50;
@@ -1505,21 +1505,21 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     synlist[i]=synptr;  /* Is this correct? */
   addsyn(-1); /* Put an end-of-list marker in place */
 
-  for(i=0;i<56;i++) 
+  for(i=0;i<VERB_VIEW;i++)
     synlist[i]=readslist(fda1);   /* May read <none> */
 
   if (aver>=AGTME10) { /* Unknown verbs */
-    synlist[56]=readslist(fda1);  /* VIEW */
-    synlist[57]=synlist[14];      /* AFTER */
-    synlist[14]=readslist(fda1);  /* THROW */
+    synlist[VERB_VIEW]=readslist(fda1);
+    synlist[VERB_AFTER]=synlist[VERB_THROW];
+    synlist[VERB_THROW]=readslist(fda1);
   }
 
   if (aver==AGT183) {
     /* Eliminate LIST_EXITS and add INSTRUCTIONS */
-    synlist[58]=synlist[52];  
-       /* Move 'REMOVE'-- the last thing before INS in 1.83 verblist --
-	  up to INSTRUCTIONS where it belongs */
-    for(i=52;i>42;i--)  /* i:=Remove to Brief (above List Exits) */
+    synlist[VERB_INSTRUCTIONS]=synlist[VERB_REMOVE];
+       /* 1.83 lists INSTRUCTIONS where we have REMOVE; move it up
+	  to where it belongs */
+    for(i=VERB_REMOVE;i>VERB_LISTEXIT;i--)  /* REMOVE down to BRIEF */
       synlist[i]=synlist[i-1];
     synlist[VERB_LISTEXIT]=synptr;  /* LIST_EXITS, which doesn't exist
 				      in 1.83 and so can't have synonyms */
@@ -1539,26 +1539,26 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
   if (am_agt) {
     /* 48 dummy verbs, listed in pairs (DUMMY_VERBi+1, DUMMY_VERBi+25);
        DUMMY_VERB49 and 50 keep the empty list. */
-    for(i=0;i<24;i++) {
+    for(i=0;i<AM_AGT_DUMMY_VERBS/2;i++) {
       synlist[i+BASE_VERB]=readslist(fda1);
-      synlist[i+BASE_VERB+24]=readslist(fda1);
+      synlist[i+BASE_VERB+AM_AGT_DUMMY_VERBS/2]=readslist(fda1);
     }
   } else
-  for(i=0;i<25;i++) {
+  for(i=0;i<AGT_DUMMY_VERBS/2;i++) {
     if (i!=0 || aver<AGTME10) 
       synlist[i+BASE_VERB]=readslist(fda1);
-    synlist[i+BASE_VERB+25]=readslist(fda1);
+    synlist[i+BASE_VERB+AGT_DUMMY_VERBS/2]=readslist(fda1);
     }
   if (aver>=AGTME10) {
     synlist[BASE_VERB]=readslist(fda1);
-    for(i=0;i<15;i++)   /* Subroutines */
-      synlist[i+BASE_VERB+50]=readslist(fda1);
+    for(i=0;i<AGT_SUBROUTINES;i++)
+      synlist[i+BASE_VERB+AGT_DUMMY_VERBS]=readslist(fda1);
   }
   /* The Dutch runtime has extra verbs here, where the description pointers
      (all numbers) would otherwise start.  Start over if we find them. */
   if (dutch_agt)
     for(i=0;i<DUTCH_EXTRA_VERBS;i++)
-      synlist[i+BASE_VERB+50]=readslist(fda1);
+      synlist[i+BASE_VERB+AGT_DUMMY_VERBS]=readslist(fda1);
   else if (aver<AGT15) {
     read_line(fda1,NULL);
     bhold=1;

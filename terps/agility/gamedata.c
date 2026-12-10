@@ -319,7 +319,7 @@ static const char NONEstr[5]={4,'N','O','N','E'};
 
 
 /* Names of exits */
-const char* exitname[13]=
+const char* exitname[NUM_DIRS+1]=
         {"N","S","E","W","NE","NW","SE","SW","U","D","IN","OUT","SPC"};
 
 
@@ -693,8 +693,8 @@ void reinit_dict(void)
 
   for(i=0;i<DVERB;i++)
     {
-      if (dutch_agt && i>=50)
-	snprintf(buff,sizeof(buff),"%s",dutch_extra_verb[i-50]);
+      if (dutch_agt && i>=AGT_DUMMY_VERBS)
+	snprintf(buff,sizeof(buff),"%s",dutch_extra_verb[i-AGT_DUMMY_VERBS]);
       else snprintf(buff,sizeof(buff),"dummy_verb%d",i+1);
       auxsyn[i+BASE_VERB]=synptr;
       addsyn(add0_dict(buff));
@@ -1163,8 +1163,8 @@ const opdef *get_opdef(integer op)
       || (op>MAX_ACT) ) {
     return &illegal_def;
   }
-  if (op>=2000) 
-    return &end_def[op-2000];
+  if (op>=WIN_ACT) 
+    return &end_def[op-WIN_ACT];
   if (op>=START_ACT)
     return &act_def[op-START_ACT];
   return &cond_def[op];

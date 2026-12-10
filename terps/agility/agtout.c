@@ -297,9 +297,9 @@ static void rooms_out(void)
       if (room_inside!=NULL)
 	printf("   #Nouns=%d\n",room_inside[i]);
       else printf("\n");
-      for(j=0;j<12;j++)
+      for(j=0;j<NUM_DIRS;j++)
 	printf("  %s:%d",exitname[j],room[i].path[j]);
-      printf("\n  SPECIAL:%d\n",room[i].path[12]);
+      printf("\n  SPECIAL:%d\n",room[i].path[DIR_SPECIAL]);
       printf("  SYN %s=",dict[room[i].replace_word]);
       print_slist(room[i].replacing_word);
       printf("\n");

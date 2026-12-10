@@ -66,11 +66,11 @@ static void v_go(int dir)
     return;
   }
   if (newloc<first_room) {
-    if (dir==12) /* Special */
+    if (dir==DIR_SPECIAL)
       sysmsg(182,"Nothing happens.");
-    else if (dir==10) /* ENTER */
+    else if (dir==DIR_ENTER)
       sysmsg(197,"$You$ can't enter anything here.");
-    else if (dir==11) /* EXIT */
+    else if (dir==DIR_EXIT)
       sysmsg(198,"$You're$ not inside anything that $you$ can exit.");
     else 
       sysmsg(13,"$You$ can't go that way.");  
@@ -990,7 +990,7 @@ static void v_quit(void)
 
 // Gargoyle: this was originally called "dirname", but that conflicts
 // with the POSIX function of the same name.
-static const char directions[12][10]={"north","south","east","west",
+static const char directions[NUM_DIRS][10]={"north","south","east","west",
 			      "northeast","northwest","southeast","southwest",
 			      "up","down","in","out"};
 
@@ -1001,13 +1001,13 @@ void v_listexit(void)
   if (!islit()) {
     sysmsg(23,"It is too dark to see anything.");return;}
   j=k=0;
-  for(i=0;i<12;i++)
+  for(i=0;i<NUM_DIRS;i++)
     if (room[loc].path[i]!=0) k++;
   if (k==0) 
     sysmsg(224,"There are no immediately visible exits.");
   else {
     sysmsg(225,"There are exits to");
-    for(i=0;i<12;i++)
+    for(i=0;i<NUM_DIRS;i++)
       if (room[loc].path[i]!=0) {
 	j++;
 	if (j>1) writestr(", ");
@@ -1527,7 +1527,7 @@ void exec_verb(void)
      0 if the object doesn't trigger anything
      1000 if it runs an action token or built in verb.
      Other values may be returned if an ErrMessage token is encountered.
-     500 is the cutoff for ALL expansion.
+     DISAMBIG_PLAUSIBLE is the cutoff for ALL expansion.
   */
 
 
@@ -1602,15 +1602,15 @@ int check_obj(parse_rec *act, int verbid,
   /* Check built-in verbs here */
   if (verbid<BASE_VERB)
     switch(verbid) {
-      case 14: /* THROW dobj prep iobj */
-      case 29: /* PUT dobj prep iobj */ 
+      case VERB_THROW: /* dobj prep iobj */
+      case VERB_PUT: /* dobj prep iobj */
 	if (do_disambig==2 && genvisible(iorec)) return DISAMBIG_SUCC;
 	/* ... fall through to next case ... */ 
-      case 41: /* DROP */
+      case VERB_DROP:
 	if (do_disambig==1 && it_possess(dobj)) return DISAMBIG_SUCC;
 	break;
 	
-      case 49: /* SHOOT ... AT or WITH ... */
+      case VERB_FIRE: /* SHOOT ... AT or WITH ... */
 	if (prp==ext_code[wwith]) {
 	  if (do_disambig==1 && tcreat(dobj) ) return DISAMBIG_SUCC;
 	  else if (do_disambig==2 && it_possess(iobj) && tnoun(iobj) 
@@ -1624,34 +1624,34 @@ int check_obj(parse_rec *act, int verbid,
 	}
 	break;
 	
-      case 26: /* ATTACK ... WITH ... */
+      case VERB_ATTACK: /* ... WITH ... */
 	if (do_disambig==2 && it_possess(iobj)) return DISAMBIG_SUCC;
 	if (do_disambig==1 && tcreat(dobj) && visible(dobj)) 
 	  return DISAMBIG_SUCC;
 	break;
 	
-      case 51:  /* WEAR */
+      case VERB_WEAR:
 	if (do_disambig==1)
 	  if (tnoun(dobj) && visible(dobj) && noun[dobj-first_noun].wearable
 	      && it_loc(dobj)!=LOC_WORN)
 	    return DISAMBIG_SUCC;
 	break;
-      case 33: /* GET */
+      case VERB_GET:
 	if (do_disambig==1 && tnoun(dobj) 
 	    && visible(dobj) 
 	    && noun[dobj-first_noun].location!=LOC_PLAYER
 	    && noun[dobj-first_noun].movable) 
-	  return (player_has(dobj)) ? 499 : DISAMBIG_SUCC;
+	  return (player_has(dobj)) ? DISAMBIG_HELD : DISAMBIG_SUCC;
 	break;
-      case 52:  /* REMOVE */
+      case VERB_REMOVE:
 	if (do_disambig==1 && it_loc(dobj)==LOC_WORN) return DISAMBIG_SUCC;
 	break;
 	
       /* The following could be better, but I don't want to give
 	 away puzzles by accident */
-      case 15: /* OPEN */
-      case 17: /* LOCK */
-      case 18: /* UNLOCK */
+      case VERB_OPEN:
+      case VERB_LOCK:
+      case VERB_UNLOCK:
 	if (do_disambig==2 && it_possess(iobj)) return DISAMBIG_SUCC;
 	/* ... fall through ... */
       default: /* All other verbs just use visibility check */

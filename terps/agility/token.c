@@ -70,7 +70,7 @@ static void changepict(int old_pict,int new_pict)
 }
 
 
-static const int antidir[12]={1,0,3,2,7,6,5,4,9,8,11,10};
+static const int antidir[NUM_DIRS]={1,0,3,2,7,6,5,4,9,8,11,10};
 
 static void change_passage(int start,int dir,int newend)
 /* dir is 1..12 */
@@ -79,13 +79,13 @@ static void change_passage(int start,int dir,int newend)
 {
   int oldend, i;
    
-  dir--;  /* Convert direction to 0..11 scale */
+  dir--;  /* Convert direction to 0..NUM_DIRS-1 scale */
   oldend=room[start].path[dir];
   room[start].path[dir]=newend;
   if (newend==0) {
     if (oldend>=first_room && room[oldend-first_room].path[antidir[dir]]==start+first_room)
       room[oldend-first_room].path[antidir[dir]]=0;
-    else for(i=0;i<12;i++)
+    else for(i=0;i<NUM_DIRS;i++)
       if (oldend>=first_room && room[oldend-first_room].path[i]==start+first_room)
 	{room[oldend-first_room].path[i]=0;break;}
     }

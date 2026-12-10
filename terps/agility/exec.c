@@ -43,7 +43,7 @@ static void set_compass_rose(void)
   
   compass_rose=0;
   if (!islit()) return;  /* No compass in darkness */
-  for(i=0,bit=1;i<12;i++,bit<<=1)
+  for(i=0,bit=1;i<NUM_DIRS;i++,bit<<=1)
     if (troom(room[loc].path[i])) compass_rose|=bit;
 }
 

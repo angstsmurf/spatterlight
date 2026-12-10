@@ -16,7 +16,7 @@ extern const char dutch_verbdef[];
 extern const char *const dutch_extra_verb[DUTCH_EXTRA_VERBS];
 extern const char *const dutch_old_verb_str[];  /* NULL-terminated */
 extern const char *const dutch_voc[];
-extern const char *const dutch_directions[12];
+extern const char *const dutch_directions[NUM_DIRS];
 
 const char *dutch_sysmsg(int msgid);  /* NULL if the runtime has none */
 void dutch_print_score(long score, long turns);

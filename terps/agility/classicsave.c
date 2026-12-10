@@ -156,7 +156,7 @@ char *classic_save_text(long *len)
   for (i = 0; i <= maxroom - first_room; i++) {
     out_bool(w, room[i].seen, "has", "has not");
     out(w, "%d", count_at(i + first_room));
-    for (d = 0; d < 12; d++)
+    for (d = 0; d < NUM_DIRS; d++)
       out(w, "%d", room[i].path[d]);
   }
   nounloop(i) {
@@ -311,7 +311,7 @@ rbool classic_restore_text(const char *text, long len)
   for (i = 0; i <= maxroom - first_room; i++) {
     room[i].seen = in_bool(r, "has");
     in_num(r);                             /* nouns inside */
-    for (d = 0; d < 12; d++)
+    for (d = 0; d < NUM_DIRS; d++)
       room[i].path[d] = (integer)in_num(r);
   }
   nounloop(i) {

@@ -436,11 +436,11 @@ static void room_edit(int i)
     writeprop("9. Class = ",room[i].oclass);
     writeln("");
     writeln("EXITS:");
-    for(j=0;j<12;j++) {
+    for(j=0;j<NUM_DIRS;j++) {
       n=writedir(j+10,j,room[i].path[j]);
       if (j%4==3) writeln(""); else padout(15-n);
     }
-    writeprop("22. SPECIAL:",room[i].path[12]);
+    writeprop("22. SPECIAL:",room[i].path[DIR_SPECIAL]);
     writeflags("23. Room Flags:",room[i].flag_noun_bits);
     writeln("24. Object properties and attributes.");
     writeln("");
@@ -461,7 +461,7 @@ static void room_edit(int i)
 	break;
       case 8:room[i].points=readval("Points = ",AGT_NUM);break;
       case 9:room[i].oclass=readval("Class = ",AGT_ROOM|AGT_NONE);break;
-      case 22:room[i].path[12]=readval("SPECIAL: ",AGT_NUM);break;
+      case 22:room[i].path[DIR_SPECIAL]=readval("SPECIAL: ",AGT_NUM);break;
       case 23:readflags(&room[i].flag_noun_bits);break;
       case 24:edit_objattr(i+first_room);break;
       default:

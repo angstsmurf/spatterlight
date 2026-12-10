@@ -228,6 +228,10 @@ global int disambig_score; /* Used to rank objects during disambiguation */
 
 #define DISAMBIG_SUCC 1000   /* Score given to an object that triggers a
 				built-in verb or an action token */
+#define DISAMBIG_PLAUSIBLE 500  /* At or above this, ALL takes the object in,
+				   and a global verb accepts it out of sight */
+#define DISAMBIG_HELD 499  /* GET of a noun the player already holds: just
+			      short of DISAMBIG_PLAUSIBLE */
 
 
 #define MAXINPUT 200   /* Max number of words input */

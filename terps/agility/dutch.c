@@ -82,7 +82,7 @@ const char *const dutch_voc[]=
 typedef char dutch_voc_size_check[(sizeof dutch_voc/sizeof dutch_voc[0])
 				  ==wabout+1 ? 1 : -1];
 
-const char *const dutch_directions[12]={"noord","zuid","oost","west",
+const char *const dutch_directions[NUM_DIRS]={"noord","zuid","oost","west",
   "noordoost","noordwest","zuidoost","zuidwest","omhoog","omlaag",
   "binnen","buiten"};
 

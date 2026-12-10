@@ -58,9 +58,10 @@ static int ambig_flag=AMBIG_NONE;
 
 
 /* Empty ALL error messages, for those verbs that have their own */
-static const int all_err_msg[]={73,83,113,103,   /* open, close, lock, unlock: 15 - 18 */
-		   239,239,239,239, /* 19 - 22 */
-		   123,125}; /* eat, drink: 23 - 24 */
+/* The message for each verb VERB_OPEN..VERB_DRINK when ALL is empty */
+static const int all_err_msg[]={73,83,113,103,   /* open, close, lock, unlock */
+		   239,239,239,239, /* look, examine, change_locations, read */
+		   123,125}; /* eat, drink */
 
 
 /*-------------------------------------------------------------------*/
@@ -285,7 +286,7 @@ static int id_verb(void)
  /* and go through the built-in list of synonyms */
 identify:
   canon_word=verb_code(w);
-  if (!PURE_DUMMY && canon_word==57) canon_word=0; /* AFTER */
+  if (!PURE_DUMMY && canon_word==VERB_AFTER) canon_word=0;
   return canon_word;
 }
 
@@ -686,7 +687,7 @@ static parse_rec *expand_all(parse_rec *nounrec)
     if ( ( (verbflag[vnum]&VERB_GLOBAL)!=0 || visible(i) )
 	&& (nounrec==NULL || !scan_andrec(i,nounrec))) {
       temp_obj.obj=i;
-      if (score_disambig(&temp_obj,2)>=500) {
+      if (score_disambig(&temp_obj,AMBIG_NOUN)>=DISAMBIG_PLAUSIBLE) {
 	if (tnoun(i)) noun[i-first_noun].scratch=1;
 	else if (tcreat(i)) creature[i-first_creat].scratch=1;
 	else writeln("INTERNAL ERROR: Invalid object type in expand_all().");
@@ -771,7 +772,7 @@ static rbool disambig_check(parse_rec *rec, int dsch, int dlev,
     case 1: return (rec->score==max_disambig_score);
     case 2:
       return (rec->info==D_NUM
-	      || ( (verbflag[vnum]&VERB_GLOBAL)!=0 && rec->score>=500 )
+	      || ( (verbflag[vnum]&VERB_GLOBAL)!=0 && rec->score>=DISAMBIG_PLAUSIBLE )
 	      || ( tnoun(rec->obj) && noun[rec->obj-first_noun].scope )
 	      || ( tcreat(rec->obj) && creature[rec->obj-first_creat].scope ));
     default:return 1;
@@ -1497,7 +1498,7 @@ rbool parse(void)
     if (lnoun[0].info==D_END) { /* ALL expands to nothing */
       int msgnum;
       if (vnum>=VERB_OPEN && vnum<=VERB_DRINK)
-	msgnum=all_err_msg[vnum-15];
+	msgnum=all_err_msg[vnum-VERB_OPEN];
       else 
 	msgnum=239;
       parseerr(msgnum,"I don't know what you are referring to.",np);
