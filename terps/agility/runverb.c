@@ -213,18 +213,18 @@ static void v_view(parse_rec *nounrec)  /* VIEW a picture */
   dob=p_obj(nounrec);
 
   if (tnoun(dob) && noun[dob-first_noun].pict!=0) 
-    pictcmd(1,pictable[noun[dob-first_noun].pict-1]);
+    pictcmd(PICT_SHOW,pictable[noun[dob-first_noun].pict-1]);
   else if (tcreat(dob) && creature[dob-first_creat].pict!=0)
-    pictcmd(1,pictable[creature[dob-first_creat].pict-1]);
+    pictcmd(PICT_SHOW,pictable[creature[dob-first_creat].pict-1]);
   else if (dob==-ext_code[wscene] && room[loc].pict!=0)
     /* View the room picture */
-    pictcmd(1,pictable[room[loc].pict-1]);
+    pictcmd(PICT_SHOW,pictable[room[loc].pict-1]);
   else {  /* room.PIX_bits */
     if (dob<0)
       for(i=0;i<maxpix;i++)  /* Check them all */
 	if (dob==-pix_name[i] && 
 	    (room[loc].PIX_bits & (1L<<i) ) ) 
-	  {pictcmd(2,i);return;}
+	  {pictcmd(PICT_ROOM,i);return;}
     sysmsgd(217,"That can't be VIEWed here.",nounrec);
   }
 }
@@ -1378,8 +1378,8 @@ static rbool run_builtin_verb(rbool objswap, int redir_flag)
 	case VERB_LOG: /* LOG, LOG ON */
 	  logon();break;
 	case VERB_LOGOFF: /* LOG OFF */
-	  if (logflag&2) break; /* We're replaying; ignore. */
-	  if (logflag&1) close_pfile(log_out,AGT_LOG_WRITE);
+	  if (logflag&LOG_REPLAYING) break; /* We're replaying; ignore. */
+	  if (logflag&LOG_WRITING) close_pfile(log_out,AGT_LOG_WRITE);
 	  logflag=0;break;
 	case VERB_REPLAY: /* REPLAY n */
 	  fast_replay=0;
@@ -1406,9 +1406,9 @@ static rbool run_builtin_verb(rbool objswap, int redir_flag)
 	  writeln("INTERNAL ERROR: Invalid execution of AFTER");
 	  break;
 	case VERB_SOUND_ON: /* SOUND ON */
-	  musiccmd(8,0);break;
+	  musiccmd(MUSIC_SOUND_ON,0);break;
 	case VERB_SOUND_OFF: /* SOUND OFF */
-	  musiccmd(9,0);break;
+	  musiccmd(MUSIC_SOUND_OFF,0);break;
       case VERB_INTRODUCTION:  /* INTRO */
 	  agt_clrscr();
 	  print_descr(intro_ptr,1);

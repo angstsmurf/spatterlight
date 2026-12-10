@@ -314,8 +314,8 @@ static int exec_cond(int opc, int arg1, int arg2)
     case COND_AtLocation: cret(loc+first_room==arg1);  /* AtLoc(Room) */
     case COND_AtLocationGT: cret(loc+first_room>arg1); 
     case COND_AtLocationLT: cret(loc+first_room<arg1); 
-    case COND_SongPlaying: return musiccmd(-1,-1);
-    case COND_SoundIsOn: return musiccmd(-2,-1);
+    case COND_SongPlaying: return musiccmd(MUSIC_IS_PLAYING,-1);
+    case COND_SoundIsOn: return musiccmd(MUSIC_SOUND_IS_ON,-1);
     case COND_DirectionOK: cret(vb<=VERB_SPECIAL && vb>0 && 
 		 room[loc].path[vb-1]>=first_room);/*DirOK*/
     case COND_DirectionIs: cret(vb==arg1);
@@ -521,24 +521,24 @@ static void exec_action(int opc,int arg1,int arg2)
       if (it_loc(arg1)==LOC_WORN) drop_obj(arg1);
       break;
     case ACT_LoadFont:break;  /* Fonts are not supported */
-    case ACT_ShowPicture:pictcmd(1,pictable[arg1-1]);break;  /* Show picture */
+    case ACT_ShowPicture:pictcmd(PICT_SHOW,pictable[arg1-1]);break;  /* Show picture */
     case ACT_ChangePicture:changepict(arg1,arg2);break;
-    case ACT_IfYShowPicture: if (agt_picture_available(1,pictable[arg1-1]) && 
+    case ACT_IfYShowPicture: if (agt_picture_available(PICT_SHOW,pictable[arg1-1]) && 
 		     yesno("Would you like to see the picture?"))
-      pictcmd(1,pictable[arg1-1]);
+      pictcmd(PICT_SHOW,pictable[arg1-1]);
       break;
-    case ACT_ShowRoom_Pix:pictcmd(2,arg1-1);break;  /* Show room pix */
-    case ACT_IfYShowRoom_Pix: if (agt_picture_available(2,arg1-1) && 
+    case ACT_ShowRoom_Pix:pictcmd(PICT_ROOM,arg1-1);break;  /* Show room pix */
+    case ACT_IfYShowRoom_Pix: if (agt_picture_available(PICT_ROOM,arg1-1) && 
 		   yesno("Would you like to see the picture?"))
-      pictcmd(2,arg1-1);
+      pictcmd(PICT_ROOM,arg1-1);
       break;
-    case ACT_PlaySong:musiccmd(1,arg1-1);break;
-    case ACT_PlayRandom:musiccmd(1,get_random(arg1,arg2)-1);break;
-    case ACT_RepeatSong:musiccmd(2,arg1-1);break;
-    case ACT_EndRepeatSong:musiccmd(3,-1); break;  /* Stop Repeat */
-    case ACT_StopSong:musiccmd(4,-1); break;  /* Stop song */
-    case ACT_SuspendSong:musiccmd(5,-1); break;  /* Suspend song */
-    case ACT_ResumeSong:musiccmd(6,-1);break;   /* Resume song */
+    case ACT_PlaySong:musiccmd(MUSIC_PLAY,arg1-1);break;
+    case ACT_PlayRandom:musiccmd(MUSIC_PLAY,get_random(arg1,arg2)-1);break;
+    case ACT_RepeatSong:musiccmd(MUSIC_REPEAT,arg1-1);break;
+    case ACT_EndRepeatSong:musiccmd(MUSIC_END_REPEAT,-1); break;  /* Stop Repeat */
+    case ACT_StopSong:musiccmd(MUSIC_STOP,-1); break;  /* Stop song */
+    case ACT_SuspendSong:musiccmd(MUSIC_SUSPEND,-1); break;  /* Suspend song */
+    case ACT_ResumeSong:musiccmd(MUSIC_RESUME,-1);break;   /* Resume song */
     case ACT_ToggleMovable: 
       if (tnoun(dobj)) 
 	noun[dobj-first_noun].movable=!noun[dobj-first_noun].movable;
@@ -551,7 +551,7 @@ static void exec_action(int opc,int arg1,int arg2)
       break;
     case ACT_DestroyOBJECT:it_destroy(iobj);break;
     case ACT_GetString:
-      tmpstr=agt_readline(3);
+      tmpstr=agt_readline(INPUT_USERSTR);
       i=strlen(tmpstr)-1;
       if (i>0 && tmpstr[i]=='\n') tmpstr[i]=0;
       strncpy(userstr[arg1-1],tmpstr,80);

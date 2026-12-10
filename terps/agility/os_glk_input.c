@@ -164,12 +164,7 @@ gagt_input_finish (char *buffer, int add_newline)
  * agt_input()
  *
  * Read a line from the keyboard, allocating space for it using malloc.
- * AGiliTy defines the following for the in_type argument:
- *
- *   in_type: 0=command, 1=number, 2=question, 3=userstr, 4=filename,
- *               5=RESTART,RESTORE,UNDO,QUIT
- *   Negative values are for internal use by the interface (i.e. this module)
- *   and so are free to be defined by the porter.
+ * in_type is an agt_input_kind (interp.h).
  *
  * Since it's unclear what use we can make of this information in Glk,
  * for the moment the argument is ignored.  It seems that no-one else

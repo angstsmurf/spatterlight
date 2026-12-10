@@ -225,7 +225,7 @@ static void edit_str(void)
     if (i==0) return;
     if (i>0 && i<=MAX_USTR) {
       writeln("Enter new string:");
-      tmpstr=agt_readline(3);
+      tmpstr=agt_readline(INPUT_USERSTR);
       j=strlen(tmpstr)-1;
       if (j>0 && tmpstr[j]=='\n') tmpstr[j]=0;
       strncpy(userstr[i-1],tmpstr,80);

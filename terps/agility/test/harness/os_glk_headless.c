@@ -195,7 +195,7 @@ char *agt_input(int in_type)
 {
     for (;;) {
         char *s = gagt_harness_agt_input(in_type);
-        if (in_type != 0 || s == NULL)
+        if (in_type != INPUT_COMMAND || s == NULL)
             return s;
         if (strncasecmp(s, "#classicsave", 12) == 0)
             classic_save(s + 12);

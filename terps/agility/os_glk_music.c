@@ -44,7 +44,7 @@
  * it starts, behind the title picture, until the game stops it: in Hurry!
  * Hurry! Hurry!! the calliope plays until the player leaves the field.
  * (Watched in DOSBox-X: MRUN's note counter runs through HURRY.MUC's 931
- * notes and starts again at 0.)  agil.c asks for it with musiccmd(10).
+ * notes and starts again at 0.)  agil.c asks for it with musiccmd(MUSIC_REPEAT_OWN).
  *
  * ?SongPlaying is true from the start of a song until the channel's
  * notification that it has ended, which arrives in gagt_event_wait_2();
@@ -398,28 +398,28 @@ musiccmd (int cmd, int song)
 
   switch (cmd)
     {
-    case 1:     /* Play */
-    case 2:     /* Repeat */
-    case 10:    /* Repeat the game's own song, <game>.MUC */
+    case MUSIC_PLAY:
+    case MUSIC_REPEAT:
+    case MUSIC_REPEAT_OWN:
       gagt_song_stop ();
       if (!sound_on || !gagt_song_channel ())
         return 0;
       gagt_output_flush ();
-      if (!gagt_song_load (cmd == 10 ? gagt_song_own () : song, &resno))
+      if (!gagt_song_load (cmd == MUSIC_REPEAT_OWN ? gagt_song_own () : song, &resno))
         return 0;
       gagt_song_repeat = cmd != 1;
       gagt_song_start (resno);
       return 0;
 
-    case 3:     /* End repeat: the song ends when it gets to the end */
+    case MUSIC_END_REPEAT:
       gagt_song_repeat = FALSE;
       return 0;
 
-    case 4:     /* Stop */
+    case MUSIC_STOP:
       gagt_song_stop ();
       return 0;
 
-    case 5:     /* Suspend */
+    case MUSIC_SUSPEND:
       if (gagt_song_playing && !gagt_song_paused)
         {
           glk_schannel_pause (gagt_channel);
@@ -427,7 +427,7 @@ musiccmd (int cmd, int song)
         }
       return 0;
 
-    case 6:     /* Resume */
+    case MUSIC_RESUME:
       if (gagt_song_playing && gagt_song_paused)
         {
           glk_schannel_unpause (gagt_channel);
@@ -435,7 +435,7 @@ musiccmd (int cmd, int song)
         }
       return 0;
 
-    case 7:     /* Clean up */
+    case MUSIC_CLEANUP:
       gagt_song_stop ();
       if (gagt_channel)
         glk_schannel_destroy (gagt_channel);
@@ -445,19 +445,19 @@ musiccmd (int cmd, int song)
       gagt_song_count = 0;
       return 0;
 
-    case 8:     /* SOUND ON */
+    case MUSIC_SOUND_ON:
       sound_on = 1;
       return 0;
 
-    case 9:     /* SOUND OFF */
+    case MUSIC_SOUND_OFF:
       sound_on = 0;
       gagt_song_stop ();
       return 0;
 
-    case -1:    /* Is a song playing? */
+    case MUSIC_IS_PLAYING:
       return gagt_song_playing ? -1 : 0;
 
-    case -2:    /* Is the sound on? */
+    case MUSIC_SOUND_IS_ON:
       return sound_on && gagt_song_channel () ? -1 : 0;
 
     default:
@@ -477,9 +477,9 @@ int
 musiccmd (int cmd, int song)
 {
   (void) song;
-  if (cmd == 8)
+  if (cmd == MUSIC_SOUND_ON)
     sound_on = 1;
-  else if (cmd == 9)
+  else if (cmd == MUSIC_SOUND_OFF)
     sound_on = 0;
   return 0;
 }

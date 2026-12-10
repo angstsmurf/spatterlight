@@ -499,7 +499,7 @@ static void game_end(void)
   done_flag=quitflag;  /* If player has QUIT, don't ask again */
   while (!done_flag && !quitflag) {
     ask_after_end();
-    s=agt_readline(5);
+    s=agt_readline(INPUT_GAME_OVER);
     if (strncasecmp(s,"RESTART",7)==0)
       if (restart_state!=NULL)
 	{restart_game();done_flag=1;}
@@ -616,11 +616,11 @@ static void mainloop(void)
   pending=PENDING_NONE;
   while(!quitflag)
     {
-      prompt_out(1);  /* In menu mode the menu follows the prompt */
+      prompt_out(PROMPT_COMMAND);  /* In menu mode the menu follows the prompt */
       if (menu_mode) 
 	s=menu_cmd();  /* NULL unless a command was typed at the menu */
       else
-	s=agt_readline(0);
+	s=agt_readline(INPUT_COMMAND);
       if (s!=NULL) {
 	if (dutch_agt && !pending) dutch_split_verbs(s);
 	if (!pending && print_order_form(s)) {
@@ -948,8 +948,8 @@ static fc_type setup_game(fc_type fc)
     wait_return();
   }
   if (agt_is_me()) {
-    musiccmd(10,0); /* MRUN plays <game>.MUC on repeat from the start */
-    pictcmd(3,0); /* Show title image, if there is one */
+    musiccmd(MUSIC_REPEAT_OWN,0); /* MRUN plays <game>.MUC on repeat from the start */
+    pictcmd(PICT_TITLE,0); /* Show title image, if there is one */
   }
   print_title(fc);
   have_ins=open_ins_file(fc,0);
@@ -990,7 +990,7 @@ static void close_game(void)
     agx_close_descr();
   else
     close_descr();
-  musiccmd(7,-1);  /* Clean up */
+  musiccmd(MUSIC_CLEANUP,-1);  /* Clean up */
   close_interface();
 
  /* Now free everything in sight; this _shouldn't_ be necessary,

@@ -110,7 +110,7 @@ static char *get_log(void)
 		     up so we *will* quit. */
       dead_log=0;
     } else {
-      logflag&=~2;    
+      logflag&=~LOG_REPLAYING;    
       fast_replay=0;
       if (s[0]!=0) writestr(s);
     }
@@ -137,14 +137,14 @@ char *agt_readline(int in_type)
   char *s;
 
   if (PURE_INPUT) agt_textcolor(AGT_EMPHASIS);
-  if (logflag&2) {
+  if (logflag&LOG_REPLAYING) {
     s=get_log();
     agt_newline();
   } else  
     s=agt_input(in_type);
   if (PURE_INPUT) agt_textcolor(AGT_DE_EMPHASIS);
 
-  if (logflag&1)
+  if (logflag&LOG_WRITING)
     put_log(s);
   
   return s;
@@ -155,14 +155,14 @@ char agt_getchar(void)
   char c, *s, buff[2];
 
   if (PURE_INPUT) agt_textcolor(AGT_EMPHASIS);
-  if (logflag&2) {
+  if (logflag&LOG_REPLAYING) {
     s=get_log();
     c=s[0];
     rfree(s);
   } else 
     c=agt_getkey(1);
   if (PURE_INPUT) agt_textcolor(AGT_DE_EMPHASIS);
-  if (logflag&1) {
+  if (logflag&LOG_WRITING) {
     buff[0]=c;buff[1]=0;
     put_log(buff);
   }
@@ -504,7 +504,7 @@ int agt_menu(char *header,int size,int width,menuentry *menu,char **typed)
   }
   do {
     writestr("Choice:");
-    s=agt_readline(1);
+    s=agt_readline(INPUT_NUMBER);
     for(p=s;isspace(*p);p++);
     if (*p==0) n=0;
     else {
@@ -526,16 +526,14 @@ int agt_menu(char *header,int size,int width,menuentry *menu,char **typed)
 
 
 void prompt_out(int n)
-/* n=1 standard prompt
-   n=2 question prompt */
 {
   agt_textcolor(AGT_NORMAL);
-  if (PURE_INPUT && n==1) agt_textcolor(AGT_EMPHASIS);
-  if (n==1) {
+  if (PURE_INPUT && n==PROMPT_COMMAND) agt_textcolor(AGT_EMPHASIS);
+  if (n==PROMPT_COMMAND) {
     agt_newline();
     gen_sysmsg(1,">",MSG_MAIN,NULL);
   }
-  if (n==2) agt_puts("? ");
+  if (n==PROMPT_QUESTION) agt_puts("? ");
   agt_textcolor(AGT_NORMAL);
 }
 
@@ -583,14 +581,14 @@ void set_test_mode(fc_type fc)
     log_out=writeopen(fc,fLOG,NULL,&errstr);
     if (errstr!=NULL)
       fatal("Couldn't create log file.");    
-    logflag=1;
+    logflag=LOG_WRITING;
     return;
   }
 
   logdelay=0;
   if (errstr!=NULL)
     fatal("Couldn't open log file.");
-  logflag=2;
+  logflag=LOG_REPLAYING;
 
   script_on=1;
   scriptfile=writeopen(fc,fSCR,NULL,&errstr);
@@ -617,20 +615,20 @@ void script(uchar onp)
 
 void logon(void)
 {
-  if (logflag&1) {
+  if (logflag&LOG_WRITING) {
     writeln("Already logging");
     return;}
   log_out=get_user_file(AGT_LOG_WRITE);
   if (filevalid(log_out,fLOG))
-    logflag|=1;
+    logflag|=LOG_WRITING;
 }
 
 void replay(int delay)
 {
-  if (logflag&2) return; /* Nested replays are meaningless */
+  if (logflag&LOG_REPLAYING) return; /* Nested replays are meaningless */
   log_in=get_user_file(AGT_LOG_READ);
   if (filevalid(log_in,fLOG)) {
-    logflag|=2;
+    logflag|=LOG_REPLAYING;
     logdelay=delay;
   }
 }

@@ -832,7 +832,7 @@ rbool ask_question(int qnum)
   else if (quest_ptr!=NULL)
     print_descr(quest_ptr[qnum],1);
   else {writeln("INT ERR: Invalid question pointer");return 1;}
-  ans=agt_readline(2);
+  ans=agt_readline(INPUT_QUESTION);
   return match_answer(ans,qnum);
 }
 
@@ -849,7 +849,7 @@ long read_number(void)
   n=1;
   do {
     if (n!=1) gen_sysmsg(218,"Please enter a *number*. ",MSG_MAIN,NULL);
-    s=agt_readline(1);
+    s=agt_readline(INPUT_NUMBER);
     n=strtol(s,&err,10);
     if (err==s) err=NULL;
     rfree(s);

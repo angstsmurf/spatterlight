@@ -110,7 +110,8 @@ global rbool do_autoverb; /* True if we should run the autoexec verb
 /* The following are used for scripting and logging */
 global rbool script_on;
 global genfile scriptfile;
-global signed char logflag; /* 1=logging, 2=replaying, 0=neither, 3=both */
+global signed char logflag; /* LOG_WRITING and LOG_REPLAYING bits */
+enum { LOG_WRITING=1, LOG_REPLAYING=2 };
 global int logdelay; /* -1=wait for keypress, >=0 is numerical delay */
 global genfile log_in, log_out;
 
@@ -431,7 +432,13 @@ global volatile int curr_x;
 void init_interface(int argc,char *argv[]);
 void start_interface(fc_type fc);
 void close_interface(void);
-char *agt_input(int in_type); /* read line, return malloc'd string */ 
+/* What a line of input is for (agt_input's and agt_readline's in_type) */
+enum agt_input_kind {
+  INPUT_COMMAND=0, INPUT_NUMBER=1, INPUT_QUESTION=2, INPUT_USERSTR=3,
+  INPUT_FILENAME=4,
+  INPUT_GAME_OVER=5  /* the RESTART, RESTORE, UNDO or QUIT answer */
+};
+char *agt_input(int in_type); /* read line, return malloc'd string */
 char agt_getkey(rbool echo_char); 
 void agt_clrscr(void);
 /* The values agt_textcolor() takes: a colour (0-9; 7 is normal text), a
@@ -471,10 +478,28 @@ genfile agt_globalfile(int fid); /* When fid=0, return global config file */
 rbool agt_option(int optnum,char *optstr[],rbool setflag);
 
 /* pictcmd is in os_glk_pictures.c and musiccmd in os_glk_music.c */
-void pictcmd(int cmd,int pict); /* pictlist[pict] or pixlist[pict] */
+enum agt_pict_cmd {
+  PICT_SHOW=1,   /* pictlist[pict]: ShowPicture, VIEW <thing> */
+  PICT_ROOM=2,   /* pixlist[pict]: ShowRoom_Pix, VIEW <room pix> */
+  PICT_TITLE=3   /* the game's own title picture, <game> */
+};
+void pictcmd(int cmd,int pict); /* an agt_pict_cmd */
 rbool agt_picture_available(int cmd,int pict); /* pictcmd() would show it */
-int musiccmd(int cmd,int song); /* songlist[song]; cmd 10 repeats the
-				    game's own song, <game>.MUC */
+enum agt_music_cmd {
+  MUSIC_SOUND_IS_ON=-2,  /* returns whether sound is on */
+  MUSIC_IS_PLAYING=-1,   /* returns whether a song is playing */
+  MUSIC_PLAY=1,          /* songlist[song] */
+  MUSIC_REPEAT=2,        /* songlist[song], on repeat */
+  MUSIC_END_REPEAT=3,    /* the song ends when it gets to its end */
+  MUSIC_STOP=4,
+  MUSIC_SUSPEND=5,
+  MUSIC_RESUME=6,
+  MUSIC_CLEANUP=7,
+  MUSIC_SOUND_ON=8,
+  MUSIC_SOUND_OFF=9,
+  MUSIC_REPEAT_OWN=10    /* the game's own song, <game>.MUC, on repeat */
+};
+int musiccmd(int cmd,int song); /* an agt_music_cmd */
 
 
 /* --------------------------------------------------------------------	*/
@@ -497,7 +522,8 @@ void agt_center(rbool b); /* 1=turn on text centering, 0=turn off */
 void agt_par(rbool b); /* 1=turn on "paragraph" mode, 0=turn off */
 char *agt_readline(int in_type); /* Front end for agt_input */
 char agt_getchar(void); /* Front end for some uses of agt_getkey */
-void prompt_out(int);  /* 1=standard prompt, 2=question prompt */
+enum { PROMPT_COMMAND=1, PROMPT_QUESTION=2 };
+void prompt_out(int);  /* PROMPT_COMMAND or PROMPT_QUESTION */
 /* The kinds of file get_user_file() asks for and close_pfile() closes. */
 typedef enum {
   AGT_SCRIPT = 0,

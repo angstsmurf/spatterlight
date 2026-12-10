@@ -491,11 +491,11 @@ gagt_picture_name (int cmd, int pict)
 {
   switch (cmd)
     {
-    case 1:
+    case PICT_SHOW:
       return pictlist && pict >= 0 && pict < maxpict ? pictlist[pict] : NULL;
-    case 2:
+    case PICT_ROOM:
       return pixlist && pict >= 0 && pict < maxpix ? pixlist[pict] : NULL;
-    case 3:
+    case PICT_TITLE:
       return game_base (hold_fc);
     default:
       return NULL;
@@ -675,7 +675,7 @@ pictcmd (int cmd, int pict)
     return;
 
   gagt_output_flush ();
-  if (cmd == 3 && gagt_picture_show_fullscreen (picture))
+  if (cmd == PICT_TITLE && gagt_picture_show_fullscreen (picture))
     return;
 
   /* Sized as on a 640x480 screen, the aspect ratio kept, but never wider
