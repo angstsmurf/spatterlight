@@ -933,8 +933,10 @@ static fc_type setup_game(fc_type fc)
     print_descr(intro_ptr,1);
     wait_return();
   }
-  if (aver>=AGTME10)
+  if (aver>=AGTME10) {
+    musiccmd(10,0); /* MRUN plays <game>.MUC on repeat from the start */
     pictcmd(3,0); /* Show title image, if there is one */
+  }
   print_title(fc);
   have_ins=open_ins_file(fc,0);
   do {

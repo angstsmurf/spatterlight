@@ -42,8 +42,8 @@
  * the only shape in which the tiger does not look stretched.
  *
  * Elsewhere (Gargoyle, and a host that cannot draw) pictcmd() does nothing
- * and the game never asks "Would you like to see the picture?".  Music
- * (.MUC) and fonts (.FNT) are not played or used.
+ * and the game never asks "Would you like to see the picture?".  Songs
+ * (.MUC) are in os_glk_music.c; fonts (.FNT) are not used.
  */
 
 #include "os_glk_internal.h"

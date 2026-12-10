@@ -44,26 +44,7 @@ void fontcmd(int cmd,int font)
 /* pictcmd() and agt_picture_available() are in os_glk_pictures.c */
 
 
-int musiccmd(int cmd,int song)
-/* For cmd=1 or 2, the name of the song is songlist[song]
-  The other commands don't take an additional argument.
-   1=play song 
-   2=repeat song
-   3=end repeat
-   4=end song
-   5=suspend song
-   6=resume song
-   7=clean-up
-   8=turn sound on
-   9=turn sound off
-   -1=Is a song playing? (0=false, -1=true)
-   -2=Is the sound on?  (0=false, -1=true)
-*/
-{
-  if (cmd==8) sound_on=1;
-  else if (cmd==9) sound_on=0;
-  return 0;
-}
+/* musiccmd() is in os_glk_music.c */
 
 
 static char linebuff[100];

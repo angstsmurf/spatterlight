@@ -403,6 +403,10 @@ gagt_event_wait_2 (glui32 wait_type_1, glui32 wait_type_2, event_t * event)
           gagt_status_redraw ();
           gagt_pictures_redraw ();
           break;
+
+        case evtype_SoundNotify:
+          gagt_music_notify (event);
+          break;
         }
     }
   while (!(event->type == wait_type_1 || event->type == wait_type_2));

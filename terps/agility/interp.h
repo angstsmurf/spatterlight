@@ -470,12 +470,13 @@ void agt_endbox(void);
 genfile agt_globalfile(int fid); /* When fid=0, return global config file */
 rbool agt_option(int optnum,char *optstr[],rbool setflag);
 
-/* fontcmd and musiccmd are stubs in interface.c; pictcmd is in
-   os_glk_pictures.c */
+/* fontcmd is a stub in interface.c; pictcmd is in os_glk_pictures.c and
+   musiccmd in os_glk_music.c */
 void fontcmd(int cmd,int font); /* fontlist[font] */
 void pictcmd(int cmd,int pict); /* pictlist[pict] or pixlist[pict] */
 rbool agt_picture_available(int cmd,int pict); /* pictcmd() would show it */
-int musiccmd(int cmd,int song); /* songlist[song] */
+int musiccmd(int cmd,int song); /* songlist[song]; cmd 10 repeats the
+				    game's own song, <game>.MUC */
 
 
 /* --------------------------------------------------------------------	*/

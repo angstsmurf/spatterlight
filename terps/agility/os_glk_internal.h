@@ -36,6 +36,7 @@
  *   os_glk_input.c     agt_input, agt_getkey and the event wait loop
  *   os_glk_files.c     the file prompts (get_user_file)
  *   os_glk_pictures.c  Master's Edition pictures (pictcmd), Spatterlight only
+ *   os_glk_music.c     Master's Edition songs (musiccmd), Spatterlight only
  *
  * Everything not declared here is static to its file.
  */
@@ -331,5 +332,8 @@ int gagt_event_in_glk_select (void);
 
 /* os_glk_pictures.c */
 void gagt_pictures_redraw (void);
+
+/* os_glk_music.c */
+void gagt_music_notify (const event_t *event);
 
 #endif /* OS_GLK_INTERNAL_H */

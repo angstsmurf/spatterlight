@@ -495,6 +495,7 @@
 		AC710000000000000000B119 /* os_glk_input.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A019 /* os_glk_input.c */; };
 		AC710000000000000000B11A /* os_glk_files.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A01A /* os_glk_files.c */; };
 		AC710000000000000000B11B /* os_glk_pictures.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A01C /* os_glk_pictures.c */; };
+		AC710000000000000000B11C /* os_glk_music.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A01D /* os_glk_music.c */; };
 		965038A409F2CD6D0083E64E /* savegame.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E309F29EE10083E64E /* savegame.c */; };
 		965038A509F2CD6D0083E64E /* token.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E409F29EE10083E64E /* token.c */; };
 		965038A609F2CD6D0083E64E /* util.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E509F29EE10083E64E /* util.c */; };
@@ -2665,6 +2666,7 @@
 		AC710000000000000000A019 /* os_glk_input.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_input.c; sourceTree = "<group>"; };
 		AC710000000000000000A01A /* os_glk_files.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_files.c; sourceTree = "<group>"; };
 		AC710000000000000000A01C /* os_glk_pictures.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_pictures.c; sourceTree = "<group>"; };
+		AC710000000000000000A01D /* os_glk_music.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_music.c; sourceTree = "<group>"; };
 		965031E309F29EE10083E64E /* savegame.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = savegame.c; sourceTree = "<group>"; };
 		965031E409F29EE10083E64E /* token.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = token.c; sourceTree = "<group>"; };
 		965031E509F29EE10083E64E /* util.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = util.c; sourceTree = "<group>"; };
@@ -5316,6 +5318,7 @@
 				AC710000000000000000A019 /* os_glk_input.c */,
 				AC710000000000000000A01A /* os_glk_files.c */,
 				AC710000000000000000A01C /* os_glk_pictures.c */,
+				AC710000000000000000A01D /* os_glk_music.c */,
 				965031BE09F29EE10083E64E /* agilstub.c */,
 				965031C009F29EE10083E64E /* agtout.c */,
 				965031D609F29EE10083E64E /* os_curses.c */,
@@ -9335,6 +9338,7 @@
 				AC710000000000000000B119 /* os_glk_input.c in Sources */,
 				AC710000000000000000B11A /* os_glk_files.c in Sources */,
 				AC710000000000000000B11B /* os_glk_pictures.c in Sources */,
+				AC710000000000000000B11C /* os_glk_music.c in Sources */,
 				C3FACE0300000000DEAD0014 /* randomness.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
