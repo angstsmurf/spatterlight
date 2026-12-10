@@ -75,7 +75,8 @@ On-disk case does not match the command strings (`CARPARK.PCX` vs
   PCX (8-bpp VGA and 1-bpp/≤4-plane EGA) and IFF (planar ILBM
   and chunky `PBM `, byterun or uncompressed) are decoded by file magic, not
   extension, and written once per session to a temp 8-bpp BMP —
-  a format ImageIO reads natively. The file is registered with
+  a format ImageIO reads natively — in glkimp's session temp folder, which
+  goes when the interpreter exits. The file is registered with
   `gli_add_resource_from_path(giblorb_ID_Pict, path, 0, len)`
   (`glkimp/fileresource.c`), which picks its resource number and loads it;
   after that the standard `glk_image_*` calls hit the

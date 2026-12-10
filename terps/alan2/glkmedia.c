@@ -43,6 +43,11 @@
                                    gli_enable_graphics, gli_enable_sound */
 #include "gi_blorb.h"           /* giblorb_ID_Pict, giblorb_ID_Snd */
 
+/* glkimp's per-session temp folder (glkimp/fileref.m), removed with
+   everything in it at glk_exit(); "" until gettempdir() has made it. */
+extern char tempdir[];
+extern void gettempdir(void);
+
 #include "types.h"
 #include "main.h"               /* advnam, para(), newline() */
 #include "glkio.h"              /* glkMainWin */
@@ -443,7 +448,11 @@ static Boolean registerPicture(MediaEntry *e)
     if (pixels == NULL)
         return FALSE;
 
-    tmpdir = getenv("TMPDIR");
+    /* glkimp's session folder, which goes when the interpreter exits */
+    gettempdir();
+    tmpdir = tempdir;
+    if (*tmpdir == '\0')
+        tmpdir = getenv("TMPDIR");
     if (tmpdir == NULL || *tmpdir == '\0')
         tmpdir = "/tmp";
     snprintf(bmppath, sizeof(bmppath), "%s%salan2imgXXXXXX.bmp", tmpdir,
