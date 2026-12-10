@@ -207,6 +207,20 @@ static enum run_result do_remove(uchar obj)
     return done;
 }
 
+/* AUTOW and AUTOR: WEAR or REMOVE (`act`) the object the noun names. A
+ * noun below WEARABLE is not one that can be worn, and is answered with
+ * SYS_CANT alone, without the line feed act() ends with. */
+static enum run_result do_auto_worn(uchar noun,
+				    enum run_result (*act)(uchar obj))
+{
+    if (noun < WEARABLE)
+    {
+	sysmess(SYS_CANT);
+	return RUN_DONE;
+    }
+    return act(autobj(noun));
+}
+
 /* RAMSAVE keeps the state in memory, and RAMLOAD puts it back if there is
  * one, saying whether there was. */
 static void ram_save(void)
@@ -448,12 +462,10 @@ enum run_result runact(ushort ccond,uchar noun)
 	    cdone = do_drop(autobj(noun));
 	    break;
 	case ACT_AUTOW:
-	    if (noun < WEARABLE) { sysmess(SYS_CANT); cdone = RUN_DONE; break; }
-	    cdone = do_wear(autobj(noun));
+	    cdone = do_auto_worn(noun, do_wear);
 	    break;
 	case ACT_AUTOR:
-	    if (noun < WEARABLE) { sysmess(SYS_CANT); cdone = RUN_DONE; break; }
-	    cdone = do_remove(autobj(noun));
+	    cdone = do_auto_worn(noun, do_remove);
 	    break;
 	case ACT_PAUSE: /* and extra functions */
 	    n=op[0];
