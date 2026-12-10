@@ -776,7 +776,7 @@ static rbool setarg(char **optptr)
   return 1;
 }
 
-static void parse_options(char *opt,char *next)
+static void parse_options(char *opt)
 {
   if (opt[0]=='-' && opt[1]==0)   /* -- */
     {end_cmd_options=1;return;}
@@ -838,7 +838,7 @@ int main(int argc,char *argv[])
   gamefile=NULL;
   for(i=1;i<argc;i++)
     if (argv[i][0]=='-' && !end_cmd_options)
-      parse_options(argv[i]+1,argv[i+1]);
+      parse_options(argv[i]+1);
     else if (gamefile==NULL)
       gamefile=argv[i];
     else {helpmsg();exit(EXIT_FAILURE);}

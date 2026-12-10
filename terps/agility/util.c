@@ -244,7 +244,7 @@ void build_trans_ascii(void)
 /* File utilities: Utilities to manipulate files.                       */
 /*----------------------------------------------------------------------*/
 
-static void print_error(char *fname, filetype ext, char *err, rbool ferr)
+static void print_error(char *fname, char *err, rbool ferr)
 {
   char *estring; /* Hold error string */
   size_t estrLen = strlen(err)+strlen(fname)+2;
@@ -269,7 +269,7 @@ genfile openfile(fc_type fc,filetype ext,char *err,rbool ferr)
   
   tfile=readopen(fc,ext,&errstr);
   if (errstr!=NULL && err!=NULL)
-    print_error("",ext,err,ferr);
+    print_error("",err,ferr);
   rfree(errstr);
   return tfile;
 }
@@ -290,7 +290,7 @@ genfile openbin(fc_type fc,filetype ext,char *err,rbool ferr)
   f=readopen(fc,ext,&errstr);
   if (errstr!=NULL && err!=NULL) {
     fname=formal_name(fc,ext);
-    print_error(fname,ext,err,ferr);
+    print_error(fname,err,ferr);
     rfree(fname);
   }
   rfree(errstr);

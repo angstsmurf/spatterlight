@@ -1046,7 +1046,7 @@ static void read_line(genfile fd,char *typestr)
 }
 
 
-static void report(char *s,genfile fd)
+static void report(char *s)
 {
   if (DIAG) rprintf("REPORT:%s at %d\n",s,linenum);
 }
@@ -1435,7 +1435,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
        
     (void)readdict(fda1);  /* ?!?! Not sure what this is */  
 
-    report("Reading global and flag nouns",fda1);
+    report("Reading global and flag nouns");
 
     for(i=0;i<MAX_FLAG_NOUN;i++) 
       flag_noun[i]=readdict(fda1);  /* Read in flag nouns; may be NONE */  
@@ -1448,14 +1448,14 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
 
     (void)readdict(fda1);
 
-    report("Reading flag nouns",fda1);
+    report("Reading flag nouns");
     for(i=0;i<MAX_FLAG_NOUN;i++)
       flag_noun[i]=readdict(fda1);
   } else
     for(i=0;i<MAX_FLAG_NOUN;i++)
       flag_noun[i]=0;
 
-  report("Reading questions and junk",fda1);
+  report("Reading questions and junk");
   
   if (aver<AGTME15 && aver!=AGT10) {
     for(i=0;i<MaxQuestion;i++)
@@ -1482,7 +1482,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     else if (aver!=AGTCOS && aver!=AGT15 && aver!=AGT15F) return AGTCOS;
     else return AGT15;
   }
-  report("Reading have_meta",fda1);
+  report("Reading have_meta");
   have_meta=readrbool(fda1);
 
   if (have_meta) {
@@ -1497,7 +1497,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
      if there are really metacommands is to check last_cmd */  
   if (aver>=AGTME10 && last_cmd==0) have_meta=0;
 
-  report("Reading synonyms",fda1);
+  report("Reading synonyms");
 
   for(i=0;i<TOTAL_VERB;i++)
     synlist[i]=synptr;  /* Is this correct? */
@@ -1533,7 +1533,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     readjunk(fda1);
   }
 
-  report("Starting dummy verbs",fda1); 
+  report("Starting dummy verbs"); 
   if (am_agt) {
     /* 48 dummy verbs, listed in pairs (DUMMY_VERBi+1, DUMMY_VERBi+25);
        DUMMY_VERB49 and 50 keep the empty list. */
@@ -1567,7 +1567,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     }
   }
 
-  report("Reading DESC ptrs",fda1); 
+  report("Reading DESC ptrs"); 
   if (aver>=AGT15)
     for(i=0;i<NUM_ERR;i++) 
       readptr(fda1,&err_ptr[i]); /* Read in "standard" error messages. */
@@ -1575,19 +1575,19 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     for(i=0;i<NUM_ERR;i++)
       { err_ptr[i].start=0;err_ptr[i].size=-1;}
 
-  report("Reading messages",fda1);
+  report("Reading messages");
   if (DIAG) rprintf("  MSGS:1..%ld [%ld]\n",last_message,last_message);
   for(i=0;i<last_message;i++)  
     readptr(fda1,&msg_ptr[i]);
 
-  report("Reading room descs",fda1);
+  report("Reading room descs");
   for(i=0;i<=maxroom-first_room;i++) {
     readptr(fda1,&room_ptr[i]);
     readptr(fda1,&help_ptr[i]);
     readptr(fda1,&special_ptr[i]);
   }
 
-  report("Reading noun descs",fda1);
+  report("Reading noun descs");
   for(i=0;i<=maxnoun-first_noun;i++) {
     readptr(fda1,&noun_ptr[i]);
     readptr(fda1,&push_ptr[i]);
@@ -1597,7 +1597,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     readptr(fda1,&play_ptr[i]);
     }
 
-  report("Reading creatures",fda1);
+  report("Reading creatures");
   if (maxcreat>=first_creat) {
     for(i=0;i<=maxcreat-first_creat;i++) {
       readptr(fda1,&creat_ptr[i]);

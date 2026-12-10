@@ -629,7 +629,7 @@ descr_line *agx_read_descr(long start,long size)
    rebuild command[].data. We are guaranteed that cmd_rec[] is in
    increasing order */
 
-static void read_command(long cmdcnt, long cmdofs, rbool diag)
+static void read_command(long cmdofs, rbool diag)
 {  
   long i;
 
@@ -1123,7 +1123,7 @@ int read_agx(fc_type fc, rbool diag)
 
 
   /* Block 12: Command text */
-  read_command(index[12].numrec,index[12].file_offset, diag);       
+  read_command(index[12].file_offset, diag);       
 
   /* Block 11 is description block; it doesn't get read in by
      agxread() but during play */
