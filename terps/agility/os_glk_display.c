@@ -415,7 +415,7 @@ gagt_display_debug (void)
                   line->font_hint == HINT_FIXED_WIDTH ? 'F' : '_');
       glk_put_string (buffer);
 
-      glk_put_buffer ((char *)line->buffer.data, line->buffer.length);
+      glk_put_buffer_uni (line->buffer.data, line->buffer.length);
       glk_put_char ('\n');
     }
 
@@ -427,7 +427,7 @@ gagt_display_debug (void)
                 gagt_help_requested ? "HR" : "__");
       glk_put_string (buffer);
 
-      glk_put_buffer ((char *)gagt_current_buffer.data, gagt_current_buffer.length);
+      glk_put_buffer_uni (gagt_current_buffer.data, gagt_current_buffer.length);
     }
 
   gagt_help_requested = FALSE;
