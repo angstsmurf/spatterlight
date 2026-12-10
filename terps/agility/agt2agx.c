@@ -29,13 +29,6 @@ static void check_arg(integer argtype, integer arg)
     case AGT_QUEST:m(cntquest);
     case AGT_STR:m(cntstr);
     case AGT_SUB:m(cntsub);
-#if 0  /* These are already taken care of AFAIK */
-    case AGT_PIC:m(cntpic);
-    case AGT_PIX:m(cntpix);
-    case AGT_FONT:m(cntfont);
-    case AGT_SONG:m(cntsong);
-    case AGT_ROOMFLAG:m(cntroomflag);
-#endif
     default:break;
     }
 }

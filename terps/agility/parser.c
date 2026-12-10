@@ -1086,11 +1086,7 @@ static parse_rec *parse_a_noun(void)
 	 if (input[oip]==globalnoun[i]) 
 	   nlist=add_rec(nlist,-input[oip],0,D_GLOBAL);
      for(i=0;i<MAX_FLAG_NOUN;i++)
-       if (flag_noun[i]!=0 && input[oip]==flag_noun[i] 
-#if 0
-	   && (room[loc].flag_noun_bits & (1L<<i))!=0
-#endif
-	   )
+       if (flag_noun[i]!=0 && input[oip]==flag_noun[i])
 	 nlist=add_rec(nlist,-input[oip],0,D_FLAG);       
      
      /* Finally the PIX names */
@@ -1115,11 +1111,8 @@ static parse_rec *parse_a_noun(void)
    return nlist;
 }
  
-static parse_rec *parse_noun(int and_ok,int is_actor) 
+static parse_rec *parse_noun(int is_actor)
      /* handles multiple nouns */
-     /* and_ok indicates wheter multiple objects are acceptable */
-     /* Either_ok indicates whether EITHER is okay (only true when
-	resolving disambiguation) */
 {
   parse_rec *next, *nounrec;
   int saveinfo;
@@ -1129,9 +1122,6 @@ static parse_rec *parse_noun(int and_ok,int is_actor)
   next=nounrec=parse_a_noun();   
   saveinfo=next[0].info;
 
-#if 0  /* Let the main parser sort this out */
-  if (!and_ok) return nounrec; /* If no ANDs allowed, stop here. */
-#endif
   /* We need to explicitly handle the actor case here because
      the comma after an actor can be confused with the comma
      used to separate multiple objects */
@@ -1175,7 +1165,7 @@ static parse_rec *parse_disambig_answer(void)
       return add_rec(temp,0,0,D_EITHER);
     }
   }
-  return parse_noun(0,0);
+  return parse_noun(0);
 }
 
 
@@ -1197,7 +1187,7 @@ static int parse_actor_and_verb(void)
   new_actor=0;
   if (lactor==NULL) {
     new_actor=1;
-    lactor=parse_noun(0,1);
+    lactor=parse_noun(1);
     /* Check that actor is a creature. */
     if (lactor[0].info!=D_END) {
       lactor=fix_actor(lactor); /* eliminate non-creatures */
@@ -1236,12 +1226,12 @@ static void parse_verb_args(void)
 {
   prep=0;
   np=++ip;  /* ip now points just _after_ verb */
-  lnoun=parse_noun( (verbflag[vnum]&VERB_MULTI)!=0, 0);  
+  lnoun=parse_noun(0);
 		    /* leaves ip pointing just after it.; 
 		       lnoun[0].info==D_END means no noun. */
   if (prep==0) {  /* prep==0 unless we've met the special TURN ON|OFF case */
     pp=ip;prep=parse_prep();  /* Should be trivial */
-    op=ip;lobj=parse_noun(prep==0,0); /* and_ok if no prep */
+    op=ip;lobj=parse_noun(0);
   }
 }
 
@@ -1314,7 +1304,7 @@ static void rule_premagx_noun_as_prep(void)
     rfree(lnoun);rfree(lobj);
     lnoun=new_list();
     prep=w; pp=np;
-    op=ip;lobj=parse_noun(0,0);
+    op=ip;lobj=parse_noun(0);
   } else ip=save_ip;
 }
 

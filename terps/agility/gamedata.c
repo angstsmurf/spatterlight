@@ -1043,11 +1043,6 @@ static void rsort(void)
   /* Now do the sort... */
   qsort(command,last_cmd,sizeof(cmd_rec),cmp_cmd);
 
-#if 0  /* This is code to test the integrity of the sort */
-  for(i=0;i<last_command;i++)
-    if (command[i].actor<0)
-      assert(i==0 || command[i].data[0]==command[i-1].verbcmd);
-#endif
 
   /* Finally, restore everything to normal */
   for(i=0;i<last_cmd;i++) {  /* Restore actor */

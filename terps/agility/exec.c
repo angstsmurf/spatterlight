@@ -220,9 +220,6 @@ static void num_name_func(parse_rec *obj_rec,char *fill_buff, word prev_adj)
   if (w==0) {
     if (obj_rec->info==D_NUM) snprintf(fill_buff,FILL_SIZE,"%ld",(long)obj_rec->num);
     else strncpy(fill_buff,"",FILL_SIZE);
-#if 0
-    strncpy(fill_buff,"that",FILL_SIZE); /* We can try and hope */
-#endif
     return;
   }
 

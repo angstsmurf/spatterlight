@@ -251,9 +251,6 @@ void it_reposition(int item,int newloc,rbool save_pos)
       noun[item-first_noun].pos_name=0;
       noun[item-first_noun].nearby_noun=0;
       noun[item-first_noun].position=NULL;
-#if 0  /* I think this was wrong, so I'm commenting it out. */
-      noun[item-first_noun].initdesc=0;
-#endif
     }
     
     set_location(item,newloc);
