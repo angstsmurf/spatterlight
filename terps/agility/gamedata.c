@@ -83,7 +83,6 @@ const prop_struct attrlist[NUM_ATTR]={
 #undef rnc
 #undef rn
 #undef rc
-#undef cn
 #undef r
 #undef c
 #undef n

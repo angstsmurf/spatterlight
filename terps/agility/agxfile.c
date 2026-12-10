@@ -334,7 +334,6 @@ static integer old_base_verb;
 #define r(ft,dt,str,f) {ft,dt,NULL,offsetof(str,f)}
 #define dptype {FT_DESCPTR,DT_DESCPTR,NULL,0}
 #define xx DT_DEFAULT
-#define u16 FT_UINT16
 #define u32 FT_UINT32
 #define bb  FT_BOOL
 #define i16 FT_INT16
@@ -536,7 +535,6 @@ static file_info fi_flagrec[]={  /* Ext R2-R2 */
 #undef g
 #undef r
 #undef xx
-#undef u16
 #undef u32
 #undef bb
 #undef i16

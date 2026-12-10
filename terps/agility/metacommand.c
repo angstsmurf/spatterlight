@@ -20,7 +20,6 @@
 #include "interp.h"
 #include "exec.h"
 
-#define DEBUG_SCAN 1
 
 #define MAX_REDIR 50000L  /* Maximum number of redirects, to catch
 			    infinite loops. If this is 0, allow infinitely
@@ -681,8 +680,6 @@ static int extract_obj(word name, word adj)
 /* ------------------------------------------------------------------- */
 
 
-#define wordcode_fix(w) it_name(expand_redirect(w));
-
 /* 'real_obj' below is the dobj_obj/iobj_obj field; it takes
    precedence over anything else if it is nonzero. 
    It represents an *explicitly* declared object in
@@ -1021,7 +1018,7 @@ meta_result scan_metacommand(integer m_actor,int vcode,
   if (m_actor==-ext_code[weverybody]) m_actor=2;
 
 
-  if (DEBUG_AGT_CMD && DEBUG_SCAN &&!supress_debug) scan_dbg(vcode);
+  if (DEBUG_AGT_CMD && !supress_debug) scan_dbg(vcode);
  
   m_verb=syntbl[auxsyn[vcode]];
   if (m_actor==0) {
@@ -1148,6 +1145,4 @@ meta_result scan_metacommand(integer m_actor,int vcode,
 }
 
 /* ====================================================================*/
-
-#undef cm
 

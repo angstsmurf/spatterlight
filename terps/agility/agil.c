@@ -931,7 +931,6 @@ static fc_type setup_game(fc_type fc)
   if (BATCH_MODE || make_test) 
     set_test_mode(fc);
   start_interface(fc);
-  fontcmd(2,0);   /* Set initial font */
   if (intro_first && intro_ptr.size>0) {
     agt_clrscr();
     print_descr(intro_ptr,1);
@@ -980,7 +979,6 @@ static void close_game(void)
     agx_close_descr();
   else
     close_descr();
-  fontcmd(1,-1); /* Restore original font */
   musiccmd(7,-1);  /* Clean up */
   close_interface();
 

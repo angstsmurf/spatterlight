@@ -26,22 +26,10 @@
 #include "klaus.h"
 
 
-/* Warning for fontcmd, pictcmd, musiccmd:
-  These all extract filenames from fontlist, pictlist, pixlist, songlist.
- Any of these are allowed to be NULL and this should be checked
- before accessing them.  */
-
-
-void fontcmd(int cmd,int font)
-/* 0=Load font, name is fontlist[font]  
-   1=Restore original (pre-startup) font  
-   2=Set startup font. (<gamename>.FNT)
-*/
-{
-  return;
-}
-
-/* pictcmd() and agt_picture_available() are in os_glk_pictures.c */
+/* pictcmd() and agt_picture_available() are in os_glk_pictures.c, and
+   musiccmd() in os_glk_music.c.  They take their file names from pictlist,
+   pixlist and songlist, any of which may be NULL.  There is no fontcmd():
+   the port has no fonts to load. */
 
 
 /* musiccmd() is in os_glk_music.c */

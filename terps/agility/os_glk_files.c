@@ -30,8 +30,6 @@
 /*  Replacement interface.c functions                                  */
 /*---------------------------------------------------------------------*/
 
-/* Longest acceptable filename. */
-enum { GAGT_MAX_PATH = 1024 };
 
 
 

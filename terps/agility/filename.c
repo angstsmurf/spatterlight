@@ -178,16 +178,14 @@ static char *extract_piece(const char *name, int extlen, rbool isext)
 /*  Basic routines for dealing with file contexts                       */
 /*----------------------------------------------------------------------*/
 
-#define FC(x) ((file_context_rec*)(x))
-
 /* formal_name is used to get filenames for diagnostic messages, etc. */
 char *formal_name(fc_type fc, filetype ft)
 {
   if (ft==fNONE)
-    return rstrdup(FC(fc)->shortname);
+    return rstrdup(fc->shortname);
   if (ft==fAGT_STD)
     return rstrdup(AGTpSTD);
-  return assemble_filename("",FC(fc)->shortname,extname[ft]);
+  return assemble_filename("",fc->shortname,extname[ft]);
 }
 
 
@@ -234,7 +232,7 @@ fc_type convert_file_context(fc_type fc,filetype ft,const char *name)
 void release_file_context(fc_type *pfc)
 {
   file_context_rec *fc;
-  fc=FC(*pfc);
+  fc=*pfc;
   rfree(fc->gamename);
   rfree(fc->shortname);
   rfree(fc->ext);
@@ -342,7 +340,7 @@ genfile writeopen(fc_type fc, filetype ft,
   *errstr=NULL;
   name=NULL;
 
-  name=assemble_filename(NULL,FC(fc)->shortname,extname[ft]);
+  name=assemble_filename(NULL,fc->shortname,extname[ft]);
   f=fopen(name,filetype_info(ft,1));
   if (f==NULL) {
     const char *s;

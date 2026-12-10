@@ -260,12 +260,9 @@ void print_tos(void)
 /*  Functions for scanning and decoding of metacommands */
 /* ------------------------------------------------------------------- */
 
-/* #define cret(b) return ((b) ? -1 : 0)*/
 #define cret(b) return (b) 
 #define cretn(i,f) cret(tnoun(i) && noun[i-first_noun].f)
 #define cretc(i,f) cret(tcreat(i) && creature[i-first_creat].f)
-#define icretc(f) cret(do_disambig==1 || \
-		       (tcreat(iobj) && creature[iobj-first_creat].f))
  
 /* Where an item is for Together: like AGT 1.7's location(), an item
    inside an open container counts as being where the container is. */
@@ -523,7 +520,7 @@ static void exec_action(int opc,int arg1,int arg2)
     case ACT_RemoveIt:
       if (it_loc(arg1)==LOC_WORN) drop_obj(arg1);
       break;
-    case ACT_LoadFont:fontcmd(0,arg1-1);break;  /* Load font */
+    case ACT_LoadFont:break;  /* Fonts are not supported */
     case ACT_ShowPicture:pictcmd(1,pictable[arg1-1]);break;  /* Show picture */
     case ACT_ChangePicture:changepict(arg1,arg2);break;
     case ACT_IfYShowPicture: if (agt_picture_available(1,pictable[arg1-1]) && 
