@@ -79,12 +79,12 @@ void set_statline(void)
   time_out(timestr,sizeof(timestr));
 
   switch(statusmode) {
-     case 0:snprintf(r_stat,sizeof(r_stat),"Score: %ld  Moves: %d",tscore,turncnt);break;
-     case 1:snprintf(r_stat,sizeof(r_stat),"Score: %ld   %s",tscore,timestr);break;
-     case 2:snprintf(r_stat,sizeof(r_stat),"Moves: %d",turncnt);break;
-     case 3:snprintf(r_stat,sizeof(r_stat),"%s",timestr);break;
-     case 4:r_stat[0]='\0';break;  /* 'Trinity style' status line */
-     case 5:snprintf(r_stat,sizeof(r_stat),"Score: %ld",tscore);break;
+     case STATUS_SCORE_MOVES:snprintf(r_stat,sizeof(r_stat),"Score: %ld  Moves: %d",tscore,turncnt);break;
+     case STATUS_SCORE_TIME:snprintf(r_stat,sizeof(r_stat),"Score: %ld   %s",tscore,timestr);break;
+     case STATUS_MOVES:snprintf(r_stat,sizeof(r_stat),"Moves: %d",turncnt);break;
+     case STATUS_TIME:snprintf(r_stat,sizeof(r_stat),"%s",timestr);break;
+     case STATUS_NONE:r_stat[0]='\0';break;
+     case STATUS_SCORE:snprintf(r_stat,sizeof(r_stat),"Score: %ld",tscore);break;
      }
 }
 

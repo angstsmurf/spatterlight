@@ -123,7 +123,8 @@ static void st_repack(uchar *buff, long nrec)
 
 
 /* This translates v1.8 status mode codes into ME statue mode codes */
-static const uchar agt18_statmode[]={0,4,3,1};
+static const uchar agt18_statmode[]={STATUS_SCORE_MOVES,STATUS_NONE,
+				       STATUS_TIME,STATUS_SCORE_TIME};
 
 
 /*-------------------------------------------------------------------------*/
@@ -1412,7 +1413,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     delta_time=readnum(fda1); /* Delta_time */
   } else
     {
-      score_mode=statusmode=0;
+      statusmode=STATUS_SCORE_MOVES; score_mode=0;
       start_time=delta_time=0;
     }
   max_lives=readnum(fda1);
@@ -1659,7 +1660,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     tval=readnum(fda1);  /* Needs to be translated */
     if (tval>=1 && tval<=4)
       statusmode=agt18_statmode[tval-1];
-    else statusmode=0;
+    else statusmode=STATUS_SCORE_MOVES;
     tval=readnum(fda1);       /* Hours */
     start_time=readnum(fda1); /* Minutes */
     tval+=start_time/60; start_time=(start_time%60)+100*tval;

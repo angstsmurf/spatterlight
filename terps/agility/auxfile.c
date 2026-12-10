@@ -454,7 +454,7 @@ descr_line *read_ttl(fc_type fc)
     else if (i==0 && strstr(buff[i],">> Temporary data file of strings")!=NULL)
       break;
     else if (agt_is_18x() && check_dollar(buff[i]))
-      statusmode=4;
+      statusmode=STATUS_NONE;
     else {
       for(j=0;buff[i][j]!=0;j++) 
 	buff[i][j]=fixchar[(uchar)buff[i][j]];

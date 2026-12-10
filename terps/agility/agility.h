@@ -502,7 +502,13 @@ global rbool BATCH_MODE, make_test;
 
 global rbool have_meta; /* Do we have any metacommands? */
 global rbool debug_mode, freeze_mode, milltime_mode, bold_mode;
-global uchar score_mode, statusmode;
+global uchar score_mode, statusmode;  /* score_mode: see print_score() */
+/* statusmode: what the right of the status line shows.  These are the
+   Master's Edition codes; agtread.c translates the 1.8x ones. */
+enum { STATUS_SCORE_MOVES=0, STATUS_SCORE_TIME=1, STATUS_MOVES=2,
+       STATUS_TIME=3,
+       STATUS_NONE=4,  /* 'Trinity style': room name only */
+       STATUS_SCORE=5 };
 global rbool intro_first;
 global rbool box_title;
 global rbool mars_fix;
