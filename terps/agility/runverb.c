@@ -330,6 +330,7 @@ static int v_get(parse_rec *objrec)
 	make_parserec(i+first_creat,&tmpcreat);
         curr_creat_rec=&tmpcreat;
 	sysmsgd(14,"$The_c$$c_name$ blocks $your$ way.",objrec);
+	curr_creat_rec=NULL;
 	return 0; 
       }  
 
