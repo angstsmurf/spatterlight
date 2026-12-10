@@ -1229,11 +1229,3 @@ long write_recblock(void *base,int ftype,long numrec, long offset)
   fi_temp[0].ftype=ftype;
   return write_recarray(base, dsize, numrec, fi_temp, offset);
 }
-
-
-/* ------------------------------------------------------------------- */
-/* "Profiling" functions             */
-/* Routines for timing code execution */
-/* These will only work on POSIX systems */
-
-

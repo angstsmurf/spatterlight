@@ -95,19 +95,6 @@ static char *assemble_filename(const char *path, const char *root,
   return name;
 }
 
-/* This works for binary files; we don't care about non-binary
-   files since this only used to search for game files. */
-/*
- static rbool file_exist(const char *fname)
-{
-  FILE *f;
-  f=fopen(fname,"rb");
-  if (f==NULL) return 0;
-  fclose(f);
-  return 1;
-}
-*/
-
 
 /*----------------------------------------------------------------------*/
 /*  Taking Apart the Filename                                           */

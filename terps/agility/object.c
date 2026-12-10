@@ -527,11 +527,6 @@ static int lightcheck(int parent,int roomlight,rbool active)
       return 1; /* Check children */
   }
   return 0;
-/*
-    nounloop(i)
-      if (good_light(i,room[loc].light) && in_scope(i+first_noun))
-	return 1;
-  return 0;*/
 }
 
 

@@ -57,8 +57,6 @@ static const unsigned char GAGT_COLOR_MASK = 0x0f,
                            GAGT_FIXED_MASK = 1 << 5,
                            GAGT_EMPHASIS_MASK = 1 << 6;
 
-/* Forward declaration of message function. */
-
 
 /*
  * agt_textcolor()

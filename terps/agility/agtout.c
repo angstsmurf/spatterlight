@@ -20,16 +20,10 @@
 #define global
 #include "agility.h"
 
-#define AGX_DESC 1
-
 /* These are for the sake of the disassembler */
 integer dobj=0, iobj=0, actor=0;
 
 
-
-/* DICTFIX */
-
-#define verbose_dump 1
 
 rbool printmsg, printdict, sortflag;
 global rbool dbg_msgrange; /* Print the range of messages for
@@ -222,7 +216,6 @@ static void print_descr(char *name,descr_ptr d, int doprint)
   if (doprint==1 && d.size==0) return;
   
   printf("%s (%ld,%ld)\n",name,d.start,d.size);
-  if (agx_file && !AGX_DESC) return;
   txt=read_descr(d.start,d.size);
   if (txt!=NULL)
     for(j=0;txt[j]!=NULL;j++)
@@ -317,11 +310,9 @@ static void rooms_out(void)
 	printf("  Autoexec=%s\n",dict[room[i].autoverb]);
       }
       dump_attr(0,i+first_room);
-      if (verbose_dump) {
-	print_descr("DESCR:",room_ptr[i],2);
-	print_descr("HELP:",help_ptr[i],1);
-	print_descr("SPECIAL:",special_ptr[i],1);
-      }
+      print_descr("DESCR:",room_ptr[i],2);
+      print_descr("HELP:",help_ptr[i],1);
+      print_descr("SPECIAL:",special_ptr[i],1);
     }
 }
 
@@ -383,14 +374,12 @@ static void nouns_out(void)
 	printf("  Initial=%d    Picture=%d    Related->%d\n",
 	       noun[i].initdesc,noun[i].pict,noun[i].related_name);
       dump_attr(1,i+first_noun);
-      if (verbose_dump) {
-	print_descr("DESCR:",noun_ptr[i],2);
-	print_descr("TEXT:",text_ptr[i],noun[i].readable);
-	print_descr("PUSH:",push_ptr[i],noun[i].pushable);
-	print_descr("PULL:",pull_ptr[i],noun[i].pullable);
-	print_descr("TURN:",turn_ptr[i],noun[i].turnable);
-	print_descr("PLAY:",play_ptr[i],noun[i].playable);
-      }
+      print_descr("DESCR:",noun_ptr[i],2);
+      print_descr("TEXT:",text_ptr[i],noun[i].readable);
+      print_descr("PUSH:",push_ptr[i],noun[i].pushable);
+      print_descr("PULL:",pull_ptr[i],noun[i].pullable);
+      print_descr("TURN:",turn_ptr[i],noun[i].turnable);
+      print_descr("PLAY:",play_ptr[i],noun[i].playable);
     }
 }
 
@@ -432,11 +421,9 @@ static void creat_out(void)
       if (ver==3) printf("  Initial=%d    Pict=%d\n",
 			 creature[i].initdesc,creature[i].pict);
       dump_attr(2,i+first_creat);
-      if (verbose_dump) {
-	print_descr("DESCR:",creat_ptr[i],2);
-	print_descr("TALK:",talk_ptr[i],1);
-	print_descr("ASK:",ask_ptr[i],1);
-      }
+      print_descr("DESCR:",creat_ptr[i],2);
+      print_descr("TALK:",talk_ptr[i],1);
+      print_descr("ASK:",ask_ptr[i],1);
     }
 }
 
