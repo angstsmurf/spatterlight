@@ -1289,7 +1289,7 @@ static void rule_turn_noun_on(void)
 	        && lobj[0].info==D_END )
 	{
 	  tmp=lobj; lobj=lnoun; lnoun=tmp;
-	  tp=op; np=op; op=tp;
+	  tp=np; np=op; op=tp;
 	}
 }
 
