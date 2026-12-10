@@ -138,10 +138,13 @@ __attribute__((noreturn)) void die(const char *fmt, ...)
     quit_game();
 }
 
+static void script_close(void);
+
 /* Leave the interpreter. Every way out comes here, so that anything to be
- * done first (closing a transcript, say) has one place to go. */
+ * done first (closing a transcript) has one place to go. */
 __attribute__((noreturn)) void quit_game(void)
 {
+    script_close();
     glk_exit();
 }
 
@@ -172,6 +175,17 @@ void glk_printf(const char *fmt, ...)
  * stream survives "play again" and undo-after-death without re-attaching. */
 static strid_t scriptstr = NULL;
 
+/* Stop the transcript if one is running: detach it from mainwin, then
+ * close it, so that what it holds is written out. */
+static void script_close(void)
+{
+    if (!scriptstr)
+	return;
+    glk_window_set_echo_stream(mainwin, NULL);
+    glk_stream_close(scriptstr, NULL);
+    scriptstr = NULL;
+}
+
 void script_toggle(void)
 {
     frefid_t fref;
@@ -180,9 +194,7 @@ void script_toggle(void)
     {
 	/* Printed before detaching so it lands in the transcript itself. */
 	glk_put_string("\n[Transcript stopped.]\n");
-	glk_window_set_echo_stream(mainwin, NULL);
-	glk_stream_close(scriptstr, NULL);
-	scriptstr = NULL;
+	script_close();
 	return;
     }
 
@@ -483,13 +495,7 @@ void glk_main(void)
     run_game();
     screen_flush();	/* and a space held back (op_flush) */
 
-    /* Flush and close any open transcript before we leave. */
-    if (scriptstr)
-    {
-	glk_window_set_echo_stream(mainwin, NULL);
-	glk_stream_close(scriptstr, NULL);
-	scriptstr = NULL;
-    }
+    script_close();	/* and any transcript, before we leave */
 
     glk_put_string("\n");
 }
