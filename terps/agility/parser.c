@@ -251,14 +251,23 @@ static int id_verb(void)
 
   w=comb_verb();  /* Combine 2-word verbs */
   if (w==0) return 0;
- 
+
+  /* Room-specific synonyms see the word as typed first: in a room whose
+     synonyms are "read=talk, call", TALK SIGN reads the sign in AGT 1.35's
+     RUN.EXE, while canonizing first would turn TALK into TELL and miss. */
+  for(j=room[loc].replacing_word;syntbl[j]!=0;j++)
+    if (w==syntbl[j]) {
+      w=room[loc].replace_word;
+      goto identify;
+    }
+
   /* Pre-Canonization of w: see if w has any built-in synonyms */
   canon_word=verb_builtin(w);
   if (canon_word!=0) {
     if (aver<AGX00 && orig_agt_verb(w))
       /* In orig AGT, author-defined verbs don't override builtin syns */
-      tmp=0;  
-    else 
+      tmp=0;
+    else
       tmp=verb_authorsyn(w);  /* Author-defined verbs override built-in ones */
     if (tmp==0 || tmp==canon_word)
       w=syntbl[auxsyn[canon_word]];
@@ -267,11 +276,12 @@ static int id_verb(void)
 /* Now check room-specific synonyms (being the most localized,
       they have the highest priority) */
   for(j=room[loc].replacing_word;syntbl[j]!=0;j++)
-    if (w==syntbl[j]) 
+    if (w==syntbl[j])
       w=room[loc].replace_word;
 
 /* Next check to see if we already have the canonical form of the verb. */
  /* and go through the built-in list of synonyms */
+identify:
   canon_word=verb_code(w);
   if (!PURE_DUMMY && canon_word==57) canon_word=0; /* AFTER */
   return canon_word;
