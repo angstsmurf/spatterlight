@@ -112,14 +112,16 @@ static void v_go(int dir)
 
 
 
+/* What v_noun does */
+enum { NV_PUSH, NV_PULL, NV_TURN, NV_PLAY, NV_CHANGE_LOCATIONS };
+
 static void v_noun(int vc,parse_rec *nounrec)
-/* PUSH, PULL, TURN, PLAY, CHANGE_LOCATIONS */
 {
   int dob;
 
   dob=p_obj(nounrec);
 
-  if (vc==0 && !it_pushable(dob)) {
+  if (vc==NV_PUSH && !it_pushable(dob)) {
     int msgnum;
     if (!tcreat(dob)) msgnum=172;
     else if (creature[dob-first_creat].gender==0)
@@ -131,17 +133,17 @@ static void v_noun(int vc,parse_rec *nounrec)
     sysmsgd(msgnum,"$You$ can't $verb$ $the_n$$noun$.",nounrec); /* Push */
     return;
   }
-  if (vc==1 && !it_pullable(dob)) {  /* Pull */
+  if (vc==NV_PULL && !it_pullable(dob)) {
     sysmsgd(tcreat(dob)?173:175,"$You$ can't $verb$ $the_n$$noun$.",
 	    nounrec);
     return;
   }
-  if (vc==2 && !it_turnable(dob)) { /* Turn */
+  if (vc==NV_TURN && !it_turnable(dob)) {
     sysmsgd(tcreat(dob)?164:166,"$You$ can't $verb$ $the_n$$noun$.",
 	    nounrec);
     return;
   }  
-  if (vc==3 && !it_playable(dob)) {  /* Play */
+  if (vc==NV_PLAY && !it_playable(dob)) {
     sysmsgd(tcreat(dob)?176:178,"$You$ can't $verb$ $the_n$$noun$.",
 	    nounrec);
     return;
@@ -150,31 +152,32 @@ static void v_noun(int vc,parse_rec *nounrec)
     v_go(VERB_SPECIAL);
     return;
   }
-  if (vc==4) {
+  if (vc==NV_CHANGE_LOCATIONS) {
     sysmsgd(tcreat(dob)?180:181,"Nothing happens.",nounrec);
     return;
   }
  /* otherwise, print out relevent description. */ 
-  if (vc==0)  /* Push */
+  if (vc==NV_PUSH)
     runptr(dob-first_noun,push_ptr,
 	   "$You$ $verb$ $the_n$$noun$ for a while, but nothing happens.",
 	   171,nounrec,NULL);
-  if (vc==1)  /* Pull */
+  if (vc==NV_PULL)
     runptr(dob-first_noun,pull_ptr,
 	   "$You$ $verb$ $the_n$$noun$ a bit, but nothing happens.",174,
 	   nounrec,NULL);
-  if (vc==2)  /* Turn */
+  if (vc==NV_TURN)
     runptr(dob-first_noun,turn_ptr,
 	   "$You$ $verb$ $the_n$$noun$, but nothing happens.",165,
 	   nounrec,NULL);
-  if (vc==3)  /* Play */
+  if (vc==NV_PLAY)
     runptr(dob-first_noun,play_ptr,
 	   "$You$ $verb$ $the_n$$noun$ for a bit, but nothing happens.",177,
 	   nounrec,NULL);  
 }
 
+enum { TALK_TELL, TALK_ASK };  /* v_talk's vc */
+
 static void v_talk(int vc,parse_rec *nounrec,parse_rec *objrec)
-     /* vc==1 if ASK, 0 if TALK TO */
 {
   int dob,iob;
 
@@ -186,13 +189,13 @@ static void v_talk(int vc,parse_rec *nounrec,parse_rec *objrec)
   if (!genvisible(nounrec))
     {alt_sysmsg(212,"Who $are$ $you$ addressing?",nounrec,objrec);return;}
   if (!tcreat(dob))
-    {alt_sysmsg(vc?161:156,"That isn't animate.",nounrec,objrec);return;}
-  if (vc==0)
+    {alt_sysmsg(vc==TALK_ASK?161:156,"That isn't animate.",nounrec,objrec);return;}
+  if (vc==TALK_TELL)
     runptr(dob-first_creat,
 	   talk_ptr,"$Your$ conversational gambit is ignored.",
 	   creature[dob-first_creat].gender==0 ? 157 : (iob==0?159:158),
 	   nounrec,objrec);
-  if (vc==1)
+  if (vc==TALK_ASK)
     runptr(dob-first_creat,ask_ptr,"$You$ get no answer.",
 	   iob==0?162:163,nounrec,objrec);
 }
@@ -254,6 +257,8 @@ static void v_read(parse_rec *nounrec)
 }
 
 
+enum { EAT_EAT, EAT_DRINK };  /* v_eat's vc */
+
 static void v_eat(int vc,parse_rec *nounrec)
 {
   int dob;
@@ -261,9 +266,9 @@ static void v_eat(int vc,parse_rec *nounrec)
 
   if (!tnoun(dob))
     {sysmsgd(124,"That can't be consumed.",nounrec);return;}
-  if (vc==0 && !noun[dob-first_noun].edible)
+  if (vc==EAT_EAT && !noun[dob-first_noun].edible)
     {sysmsgd(124,"$You$ can't eat that.",nounrec);return;}
-  if (vc==1 && !noun[dob-first_noun].drinkable)
+  if (vc==EAT_DRINK && !noun[dob-first_noun].drinkable)
     {sysmsgd(127,"$You$ can't drink that.",nounrec);return;}
 
   sysmsgd(128,"$You$ $verb$ $the_n$$adjective$ $noun$.",nounrec);
@@ -475,9 +480,12 @@ static void v_wear(parse_rec *objrec)
   it_move(obj,LOC_WORN);
 }
 
+/* l_or_u is DO_LOCK or DO_UNLOCK; it is also compared with, and stored
+   as, the inverse of the locked flag */
+enum { DO_LOCK=0, DO_UNLOCK=1 };
+
 static int do_lock(uchar l_or_u,
 		   parse_rec *nounrec, parse_rec *objrec)
-     /* l_or_u: 0=lock, 1=unlock */
 {
   int dnoun;
   int dob, iob;
@@ -546,7 +554,7 @@ static int do_lock(uchar l_or_u,
 }
 
 static void v_lock(uchar l_or_u,parse_rec *nounrec,parse_rec *objrec)
-/* First argument indicates lock or unlock-- 0=lock, 1=unlock */
+/* l_or_u: DO_LOCK or DO_UNLOCK */
 {
   if (!do_lock(l_or_u,nounrec,objrec)) return;
  /* Need to fix these messages: */
@@ -584,7 +592,7 @@ static void v_open(parse_rec *nounrec,parse_rec *objrec)
   }
   if (iob!=0)  /* Need to do unlock action */
     {
-      if (!do_lock(1,nounrec,objrec)) return;
+      if (!do_lock(DO_UNLOCK,nounrec,objrec)) return;
       /* If something goes wrong, return */
     }
   if (noun[dnoun].lockable && noun[dnoun].locked) {
@@ -1214,7 +1222,7 @@ static rbool metacommand_cycle(int save_vb, int *p_redir_flag)
      if (actor!=0 && !agt_is_magx()) {
        if (DEBUG_AGT_CMD)
 	 debugout("*** Scanning: ANYBODY metacommands ****\n");
-       if (META_END_TURN==scan_metacommand(2,vb,dobj,prep,iobj,NULL))
+       if (META_END_TURN==scan_metacommand(CMD_ACTOR_ANYBODY,vb,dobj,prep,iobj,NULL))
 	 return 1;
      }
 
@@ -1281,9 +1289,9 @@ static rbool run_builtin_verb(rbool objswap, int redir_flag)
      /* _with_ verbs */
 	case VERB_OPEN: v_open(dobj_rec,iobj_rec);break;
 	case VERB_CLOSE: v_close(dobj_rec);break;
-	case VERB_LOCK: v_lock(0,dobj_rec,iobj_rec);break; /* LOCK */
-	case VERB_UNLOCK: v_lock(1,dobj_rec,iobj_rec);break; /* UNLOCK */
-	case VERB_PUSH: v_noun(0,dobj_rec);break; /* PUSH (WITH);Ignore indir object*/
+	case VERB_LOCK: v_lock(DO_LOCK,dobj_rec,iobj_rec);break;
+	case VERB_UNLOCK: v_lock(DO_UNLOCK,dobj_rec,iobj_rec);break;
+	case VERB_PUSH: v_noun(NV_PUSH,dobj_rec);break; /* Ignore indir object*/
 
 	case VERB_ATTACK: v_attack(0,dobj_rec,iobj_rec);break;
 	case VERB_FIRE: 
@@ -1294,8 +1302,8 @@ static rbool run_builtin_verb(rbool objswap, int redir_flag)
 	  break;
 
      /* _about_ verbs */
-	case VERB_TELL: v_talk(0,dobj_rec,iobj_rec);break; /* TELL */
-	case VERB_ASK: v_talk(1,dobj_rec,iobj_rec);break; /* ASK */	  
+	case VERB_TELL: v_talk(TALK_TELL,dobj_rec,iobj_rec);break;
+	case VERB_ASK: v_talk(TALK_ASK,dobj_rec,iobj_rec);break;	  
 
 	case VERB_YELL: v_yell();break;
 	case VERB_WAIT: 
@@ -1314,17 +1322,17 @@ static rbool run_builtin_verb(rbool objswap, int redir_flag)
 	  if (prep>0) 
 	    v_turn(prep,dobj_rec); /* TURN ON|OFF */
 	  else 
-	    v_noun(2,dobj_rec); /* TURN */
+	    v_noun(NV_TURN,dobj_rec);
 	  break;
 	case VERB_EXAMINE: v_examine(dobj_rec);break;
 	case VERB_READ: v_read(dobj_rec);break;
-	case VERB_EAT: v_eat(0,dobj_rec);break;  /* EAT */
-	case VERB_DRINK: v_eat(1,dobj_rec);break;  /* DRINK */
-	case VERB_PULL: v_noun(1,dobj_rec);break;   /* PULL  */
-	case VERB_PLAY: v_noun(3,dobj_rec);break;  /* PLAY */
+	case VERB_EAT: v_eat(EAT_EAT,dobj_rec);break;
+	case VERB_DRINK: v_eat(EAT_DRINK,dobj_rec);break;
+	case VERB_PULL: v_noun(NV_PULL,dobj_rec);break;
+	case VERB_PLAY: v_noun(NV_PLAY,dobj_rec);break;
 	case VERB_LIGHT: v_light(1,dobj_rec);break;   /* LIGHT */
 	case VERB_EXTINGUISH: v_light(0,dobj_rec);break;   /* EXTINGUISH */
-	case VERB_CHANGE_LOCATIONS: v_noun(4,dobj_rec);break; /* Change Location */
+	case VERB_CHANGE_LOCATIONS: v_noun(NV_CHANGE_LOCATIONS,dobj_rec);break;
 
 	case VERB_WEAR: v_wear(dobj_rec);break;
 	case VERB_GET: v_get(dobj_rec);break;    /* ? */
@@ -1542,7 +1550,7 @@ static int objcheck_cycle(rbool *success, parse_rec *act, int verbid,
   *success=1;
   supress_debug=!debug_disambig;    
   if (actor!=0 && !agt_is_magx()) {
-    result=scan_metacommand(2,verbid,dobj,prp,iobj,NULL);
+    result=scan_metacommand(CMD_ACTOR_ANYBODY,verbid,dobj,prp,iobj,NULL);
     if (result==META_END_TURN || result==META_DISAMBIG_HIT) {
       supress_debug=0;
       free_all_parserec();

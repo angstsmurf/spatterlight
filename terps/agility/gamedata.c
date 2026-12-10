@@ -988,7 +988,7 @@ static void rsort(void)
 
   for(i=0;i<last_cmd;i++) {  /* Copy actor to save_actor */
     save_verb[i]=command[i].verbcmd;
-    if (command[i].actor>1)  /* i.e. there _is_ an actor */
+    if (command[i].actor>CMD_ACTOR_PLAYER)  /* i.e. there _is_ an actor */
       command[i].verbcmd=syntbl[auxsyn[DIR_ADDR_CODE]];
     save_actor[i]=command[i].actor;
     command[i].actor=i;  
@@ -1071,7 +1071,7 @@ void sort_cmd(void)
     if (command[i].nouncmd==all_word)  
       /* Detect multinoun accepting verbs by ALL */
       verbflag[cmdverb_code(command[i].verbcmd)]|=VERB_MULTI;
-    if (command[i].actor>1) 
+    if (command[i].actor>CMD_ACTOR_PLAYER) 
       curr_vb=DIR_ADDR_CODE;
     else 
       curr_vb=cmdverb_code(command[i].verbcmd);

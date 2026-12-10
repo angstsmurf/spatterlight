@@ -379,10 +379,9 @@ typedef struct {
 /*  Metacommand headers and a pointer to the actual sequence of tokens
     to execute if the metacommand is run. */
 typedef struct {  
-  integer actor;  /* Contains the actor object number;
-		       1==self(no explicit actor) 2=anybody 
-		       It is multiplied by negative one for redirected
-		       commands */
+  integer actor;  /* The actor's object number, or one of the
+		       CMD_ACTOR_ codes below.  It is multiplied by
+		       negative one for redirected commands */
   /* 0 in any of the following word variables denotes ANY;
      -1 denotes <*none*> and will only occur in Magx-generated files.
      (verbcmd cannot be equal to -1).  Support for -1 is still experimental */
@@ -395,6 +394,12 @@ typedef struct {
   integer cmdsize; /* Number of commands */
 /*  integer ptr; */ /* In ME games-- see below for replacement */
 } cmd_rec;
+
+/* cmd_rec.actor below the first creature, and scan_metacommand()'s
+   m_actor when it scans for ANYBODY */
+enum { CMD_ACTOR_PLAYER=1,     /* no explicit actor */
+       CMD_ACTOR_ANYBODY=2,
+       CMD_ACTOR_EVERYBODY=3 };
 
 
 /* FRS=file record size; these are the sizes to be allocated to the buffer

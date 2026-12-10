@@ -667,11 +667,12 @@ static int translate_vnum(int vnum)
    AGT version: Classic:106, Master's:123); EVERYONE is the next
    code after ANYBODY.
  What this routine does is rationalize the differences between AGT versions.
-  --Verb values (ie. not referring to creatures) are converted to 1.
+  --Verb values (ie. not referring to creatures) are converted to
+          CMD_ACTOR_PLAYER.
   --Redirections are marked by multiplying by negative one and setting
           cmdsize to 0.
-  --ANYBODY is set to 2
-  --EVERYBODY is set to 3
+  --ANYBODY is set to CMD_ACTOR_ANYBODY
+  --EVERYBODY is set to CMD_ACTOR_EVERYBODY
 */
 {
   rbool redir; /* Is this command redirected? */
@@ -692,9 +693,9 @@ static int translate_vnum(int vnum)
 
   /* Now to correct ANYBODY to something consistent and set verb
      references to 1 since we don't need them and they just confuse things */ 
-  if (vnum<anycode) vnum=1;   /* "player" */
-  else if (vnum==anycode) vnum=2;    /* ANYBODY */
-  else if (vnum==anycode+1) vnum=3;  /* EVERYBODY */
+  if (vnum<anycode) vnum=CMD_ACTOR_PLAYER;
+  else if (vnum==anycode) vnum=CMD_ACTOR_ANYBODY;
+  else if (vnum==anycode+1) vnum=CMD_ACTOR_EVERYBODY;
   
   /* Finally restore redirection info. We now use the sign of vnum
      to indicate this.*/

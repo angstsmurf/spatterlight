@@ -815,10 +815,10 @@ static int cm_actor(int actnum,int who)
      /* cmd: actnum,  player entry: actor */
 {
   if (!agt_is_magx()) return 1; /* Bit of AGT brain-deadness. */
-  if (actnum==1) return who==0;  /* No actor: just the player  */
+  if (actnum==CMD_ACTOR_PLAYER) return who==0;
   if (tcreat(actnum))
     return actor_class(who)==actor_class(actnum);
-  if (actnum==2) return (who!=0);  /* ANYBODY? */
+  if (actnum==CMD_ACTOR_ANYBODY) return (who!=0);
   return (who==0);
 }
 
@@ -997,9 +997,9 @@ meta_result scan_metacommand(integer m_actor,int vcode,
   redirect_count=0;  
 
   if (mars_fix)
-    if (vcode==0 || m_actor==2) return META_NEXT; 
+    if (vcode==0 || m_actor==CMD_ACTOR_ANYBODY) return META_NEXT; 
      /* Don't explicity scan ANY metacommands if MARS fix is active. */
-  if (m_actor==-ext_code[weverybody]) m_actor=2;
+  if (m_actor==-ext_code[weverybody]) m_actor=CMD_ACTOR_ANYBODY;
 
 
   if (DEBUG_AGT_CMD && !supress_debug) scan_dbg(vcode);
