@@ -237,7 +237,7 @@ static void dump_attr(int t, int objnum)
     for(i=0;i<oflag_cnt;i++) 
       if (lookup_objflag(i,t,&ofs)!=-1) {
 	if (line==0) printf("    ");
-	printf("Flag %2d: %s     ",i,op_objflag(2,objnum,i)?"Yes":"No ");
+	printf("Flag %2d: %s     ",i,op_objflag(OBJFLAG_GET,objnum,i)?"Yes":"No ");
 	if (++line==4) {
 	  printf("\n");
 	  line=0;
@@ -251,7 +251,7 @@ static void dump_attr(int t, int objnum)
     for(i=0;i<oprop_cnt;i++)
       if (lookup_objprop(i,t)!=-1) {
 	if (line==0) printf("    ");
-	printf("Prop %2d=%6ld       ",i,op_objprop(2,objnum,i,0));
+	printf("Prop %2d=%6ld       ",i,op_objprop(OBJPROP_GET,objnum,i,0));
 	if (++line==2) {
 	  printf("\n");
 	  line=0;

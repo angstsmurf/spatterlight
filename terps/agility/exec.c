@@ -156,9 +156,9 @@ static void extract_prop_val(const char **pstr,
     i=extract_number(&s,0,0);
     if (!troom(v) && !tnoun(v) && !tcreat(v)) {i=-1;continue;}
     if (isprop || *s=='.')  /* Treat as property */
-      v=builtin ? getprop(v,i) : op_objprop(2,v,i,0);
+      v=builtin ? getprop(v,i) : op_objprop(OBJPROP_GET,v,i,0);
     else  /* Treat as attribute */
-      v=builtin ? getattr(v,i) : op_objflag(2,v,i);
+      v=builtin ? getattr(v,i) : op_objflag(OBJFLAG_GET,v,i);
   }
   if ( *s!=term_char) return;
   *pstr=s+1;

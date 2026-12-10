@@ -921,7 +921,10 @@ void addsyn(word);
 
 /* Commands to manipulate object flags */
 long objextsize(char op);
+enum { OBJPROP_SET=1, OBJPROP_GET=2 };  /* op_objprop's op */
 long op_objprop(int op, int obj, int propid, long val);
+/* op_objflag's op: two bits <ab>, giving <flagbit>=(<flagbit>&<a>)^<b> */
+enum { OBJFLAG_CLEAR=0, OBJFLAG_SET=1, OBJFLAG_GET=2, OBJFLAG_TOGGLE=3 };
 rbool op_objflag(int op, integer obj, int flagid);
 long lookup_objflag(int id, int t, char *ofs);
 long lookup_objprop(int id, int t);

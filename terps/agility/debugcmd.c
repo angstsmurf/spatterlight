@@ -374,7 +374,7 @@ static void edit_objattr(int obj)
       writeln("ObjFlags:");
       for(i=0;i<oflag_cnt;i++)
 	if (have_objattr(0,obj,i)) {
-	  v=op_objflag(2,obj,i);
+	  v=op_objflag(OBJFLAG_GET,obj,i);
 	  rprintf("%2d. ObjFlag%2d:%c %-40s\n", k++, i, (v ? '+' : '-'),
 		  get_objattr_str(AGT_OBJFLAG,i,v));      
 	}
@@ -385,7 +385,7 @@ static void edit_objattr(int obj)
       writeln("ObjProps:");
       for(i=0;i<oprop_cnt;i++)
 	if (have_objattr(1,obj,i)) {
-	  v=op_objprop(2,obj,i,0);
+	  v=op_objprop(OBJPROP_GET,obj,i,0);
 	  rprintf("%2d. ObjProp%2d: [%3ld] %-40s\n", k++, i, v,
 		  get_objattr_str(AGT_OBJPROP,i,v));      
 	}
@@ -401,13 +401,13 @@ static void edit_objattr(int obj)
 	if (have_objattr(0,obj,i)) 
 	  if (n==++k) break;
       if (n==k && have_objattr(0,obj,i))
-	op_objflag(3,obj,i); /* Toggle it */
+	op_objflag(OBJFLAG_TOGGLE,obj,i);
     } else { /* Property */
       for(i=0;i<oprop_cnt;i++)
 	if (have_objattr(1,obj,i)) 
 	  if (n==++k) break;
       if (n==k && have_objattr(1,obj,i))
-	op_objprop(1,obj,i,readval("New value:",AGT_NUM));
+	op_objprop(OBJPROP_SET,obj,i,readval("New value:",AGT_NUM));
     }
   }
 }

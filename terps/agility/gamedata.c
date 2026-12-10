@@ -1337,8 +1337,7 @@ rbool have_objattr(rbool prop,integer obj,int id)
 
 rbool op_objflag(int op, integer obj, int id)
 {
-  /* op: 0=clear, 1=set, 2=nop, 3=toggle    two bits: <ab> */
-  /*  <flagbit>= (<flagbit>&<a>)^<b> ) */
+  /* op: OBJFLAG_CLEAR, _SET, _GET (no change) or _TOGGLE */
   int index;
   int t, firstobj;
   char ofs;
@@ -1356,7 +1355,7 @@ rbool op_objflag(int op, integer obj, int id)
 
 long op_objprop(int op, int obj, int id, long val)
 {
-  /* op: 2=get, 1=set */
+  /* op: OBJPROP_GET or OBJPROP_SET */
   int index, t, firstobj;
 
   if (troom(obj)) {t=0;firstobj=first_room;}
@@ -1367,7 +1366,7 @@ long op_objprop(int op, int obj, int id, long val)
   index=calcindex(obj,firstobj,num_oattrs(t,0),lookup_objprop(id,t));
   if (index==-1) return 0;
 
-  if (op==2) return objprop[index];
+  if (op==OBJPROP_GET) return objprop[index];
   else objprop[index]=val;
   return val;
 }

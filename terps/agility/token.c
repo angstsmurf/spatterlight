@@ -219,23 +219,25 @@ long pop_expr_stack(void)
 }
 
 
-/* opnum: 0=+, 1=-, 2=*, 3=/ 4=% */
+/* The stack opcodes, in their order from ACT_AddStack */
+enum { STACK_ADD, STACK_SUB, STACK_MULT, STACK_DIV, STACK_MOD };
+
 static void op_stack(int opnum) 
 {
   long n1,n2;
   n1=pop_stack(); n2=pop_stack();
   switch(opnum) 
     {
-    case 0: n1=n1+n2; break;
-    case 1: n1=n1-n2; break;
-    case 2: 
+    case STACK_ADD: n1=n1+n2; break;
+    case STACK_SUB: n1=n1-n2; break;
+    case STACK_MULT: 
       if (mult_rangecheck(n1,n2)) n1=n1*n2; 
       break;
-    case 3: 
+    case STACK_DIV: 
       if (n2!=0) n1=n1/n2; 
       else writeln("GAME ERROR: Division by zero.");
       break;
-    case 4: 
+    case STACK_MOD: 
       if (n2!=0) n1=n1%n2; 
       else writeln("GAME ERROR: Division by zero.");
       break;
@@ -277,26 +279,35 @@ static int open_loc(int item)
   return i;
 }
 
+/* The object conditions, in the order of COND_Present .. COND_IsMovable
+   with Together and IsGroupMember left out, and of COND_NOUNPresent ..
+   COND_NOUNIsMovable */
+enum {
+  OC_PRESENT, OC_WEARING, OC_CARRYING, OC_NOWHERE, OC_SOMEWHERE,
+  OC_IN_ROOM, OC_LOCATED, OC_ON, OC_OFF, OC_OPEN, OC_CLOSED, OC_LOCKED,
+  OC_UNLOCKED, OC_EDIBLE, OC_DRINKABLE, OC_POISONOUS, OC_MOVABLE
+};
+
 static int obj_cond(int opc, int obj, int arg)
 {
   switch(opc) {
-    case 0:cret(in_scope_noflag(obj));  /* Present */
-    case 1:cret(is_within(obj,LOC_WORN,1));  /* IsWearing */
-    case 2:cret(is_within(obj,LOC_PLAYER,1)); 
-    case 3:cret(it_loc(obj)==0);  /* Nowhere */
-    case 4:cret(it_loc(obj)!=0);
-    case 5:cret(!player_has(obj) && in_scope(obj));
-    case 6:cret(it_loc(obj)==arg);
-    case 7:cret(it_on(obj));
-    case 8:cret(!it_on(obj));
-    case 9:cret(it_open(obj));
-    case 10:cret(!it_open(obj));
-    case 11:cretn(obj,locked);
-    case 12:cret(!tnoun(obj) || !noun[obj-first_noun].locked);
-    case 13:cretn(obj,edible);
-    case 14:cretn(obj,drinkable);
-    case 15:cretn(obj,poisonous);
-    case 16:cretn(obj,movable);
+    case OC_PRESENT:cret(in_scope_noflag(obj));
+    case OC_WEARING:cret(is_within(obj,LOC_WORN,1));
+    case OC_CARRYING:cret(is_within(obj,LOC_PLAYER,1)); 
+    case OC_NOWHERE:cret(it_loc(obj)==0);
+    case OC_SOMEWHERE:cret(it_loc(obj)!=0);
+    case OC_IN_ROOM:cret(!player_has(obj) && in_scope(obj));
+    case OC_LOCATED:cret(it_loc(obj)==arg);
+    case OC_ON:cret(it_on(obj));
+    case OC_OFF:cret(!it_on(obj));
+    case OC_OPEN:cret(it_open(obj));
+    case OC_CLOSED:cret(!it_open(obj));
+    case OC_LOCKED:cretn(obj,locked);
+    case OC_UNLOCKED:cret(!tnoun(obj) || !noun[obj-first_noun].locked);
+    case OC_EDIBLE:cretn(obj,edible);
+    case OC_DRINKABLE:cretn(obj,drinkable);
+    case OC_POISONOUS:cretn(obj,poisonous);
+    case OC_MOVABLE:cretn(obj,movable);
     default:
       writeln("INTERNAL ERROR: Bad obj_cond value.");
       return 2;
@@ -416,7 +427,7 @@ static int exec_cond(int opc, int arg1, int arg2)
     case COND_OBJECTIsWoman:cretc(iobj,gender==1); /* woman */
     case COND_OBJECTIsThing:cretc(iobj,gender==0); /* thing */      
     case COND_ObjectIsCreature:cret(do_disambig==1 || tcreat(iobj));
-    case COND_ObjectPresent:return (do_disambig==1 || obj_cond(0,iobj,0));
+    case COND_ObjectPresent:return (do_disambig==1 || obj_cond(OC_PRESENT,iobj,0));
       /* OR and NOT are handled higher up. */
       /* The following are all v1.8x metacommands */
     case COND_BeforeCommand:cret(beforecmd);   
@@ -467,8 +478,8 @@ static int exec_cond(int opc, int arg1, int arg2)
       cret(match_answer(rstrdup(userstr[arg1-1]),arg2-1));
       /* Note that match_answer rfrees it's first argument */
     case COND_HasSeen: cret(it_seen(arg1));
-    case COND_ObjFlagON: cret(op_objflag(2,arg1,arg2));
-    case COND_ObjFlagOFF: cret(!op_objflag(2,arg1,arg2));
+    case COND_ObjFlagON: cret(op_objflag(OBJFLAG_GET,arg1,arg2));
+    case COND_ObjFlagOFF: cret(!op_objflag(OBJFLAG_GET,arg1,arg2));
     case COND_CanGo: 
       i=it_room(arg1);
       cret( troom(i) && troom(room[i-first_room].path[arg2-1]) );
@@ -484,16 +495,19 @@ static int exec_cond(int opc, int arg1, int arg2)
 #undef cretc
 
 
+/* In the order of ACT_OpenIt .. ACT_UnlockIt and ACT_OpenNOUN .. */
+enum { OA_OPEN, OA_CLOSE, OA_LOCK, OA_UNLOCK };
+
 static void obj_act(int opc,int obj)
 {
   switch(opc) {
-    case 0: case 1:  /* open and close */
+    case OA_OPEN: case OA_CLOSE:
       if (tnoun(obj))
-	noun[obj-first_noun].open=(opc==0);
+	noun[obj-first_noun].open=(opc==OA_OPEN);
       break;
-    case 2: case 3: /* lock and unlock */
+    case OA_LOCK: case OA_UNLOCK:
       if (tnoun(obj))
-	noun[obj-first_noun].locked=(opc==2);
+	noun[obj-first_noun].locked=(opc==OA_LOCK);
     }
 }
 
@@ -732,7 +746,7 @@ static void exec_action(int opc,int arg1,int arg2)
     case ACT_PopStack: agt_var[arg1]=pop_stack(); break;
     case ACT_AddStack: case ACT_SubStack: case ACT_MultStack:
     case ACT_DivStack: case ACT_ModStack:
-      op_stack(opc-1137); /* +,-,*, /,% * */
+      op_stack(opc-ACT_AddStack);
       break;
     case ACT_DupStack: {
       long n;
@@ -752,11 +766,11 @@ static void exec_action(int opc,int arg1,int arg2)
     case ACT_CopyString: rstrncpy(userstr[arg1-1],userstr[arg2-1],81);break; 
     case ACT_UpcaseString: setcase(userstr[arg1-1],1); break;
     case ACT_DowncaseString: setcase(userstr[arg1-1],0);break;
-    case ACT_TurnObjFlagON: op_objflag(1,arg1,arg2);break;
-    case ACT_TurnObjFlagOFF: op_objflag(0,arg1,arg2);break;
-    case ACT_ToggleObjFlag: op_objflag(3,arg1,arg2);break;
-    case ACT_PushObjProp: push_stack(op_objprop(2,arg1,arg2,0)); break;
-    case ACT_PopObjProp: op_objprop(1,arg1,arg2,pop_stack()); break;
+    case ACT_TurnObjFlagON: op_objflag(OBJFLAG_SET,arg1,arg2);break;
+    case ACT_TurnObjFlagOFF: op_objflag(OBJFLAG_CLEAR,arg1,arg2);break;
+    case ACT_ToggleObjFlag: op_objflag(OBJFLAG_TOGGLE,arg1,arg2);break;
+    case ACT_PushObjProp: push_stack(op_objprop(OBJPROP_GET,arg1,arg2,0)); break;
+    case ACT_PopObjProp: op_objprop(OBJPROP_SET,arg1,arg2,pop_stack()); break;
     case ACT_MoveInDirection: move_in_dir(arg1,arg2); break;
     default: 
       writeln("INTERNAL ERROR: Action token not supported.");
