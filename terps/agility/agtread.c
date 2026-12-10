@@ -1521,8 +1521,8 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
 	  up to INSTRUCTIONS where it belongs */
     for(i=52;i>42;i--)  /* i:=Remove to Brief (above List Exits) */
       synlist[i]=synlist[i-1];
-    synlist[41]=synptr;  /* LIST_EXITS, which doesn't exist in 1.83 and so
-		       can't have synonyms */
+    synlist[VERB_LISTEXIT]=synptr;  /* LIST_EXITS, which doesn't exist
+				      in 1.83 and so can't have synonyms */
     addsyn(-1);
   }
 
