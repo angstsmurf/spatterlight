@@ -539,7 +539,7 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
 
     /* -------- Commands that need to be handled specially -------------- */
     if (currop.op==COND_OR) {
-      if (DEBUG_AGT_CMD && !supress_debug) debug_newline(op,0);
+      if (DEBUG_AGT_CMD && !supress_debug) debug_newline(currop.op,0);
       continue; /* OR: skip further processing */
     }
 
@@ -584,7 +584,7 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
     switch(r=exec_instr(&currop)) 
       {
       case INSTR_OK:  /* Normal action token or successful conditional token */
-	if (DEBUG_AGT_CMD && !supress_debug) debug_newline(op,0);
+	if (DEBUG_AGT_CMD && !supress_debug) debug_newline(currop.op,0);
 	continue;
       case INSTR_FAIL: /* Conditional token: fail */
 	if (DEBUG_AGT_CMD && !supress_debug) {
