@@ -24,6 +24,7 @@
 void garglk_set_program_name(const char *name) { (void)name; }
 void garglk_set_program_info(const char *info) { (void)info; }
 void garglk_set_story_name(const char *name) { (void)name; }
+void garglk_set_zcolors(glui32 fg, glui32 bg) { (void)fg; (void)bg; }
 
 /* Spatterlight's glkstart.h gives this; CheapGlk keeps the name in the
    fileref itself. */

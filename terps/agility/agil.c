@@ -184,9 +184,13 @@ static void print_title(fc_type fc)
     
     if (!bold_mode) agt_textcolor(AGT_EMPHASIS);
     agt_clrscr();
-    textbox(buff+skip_line,height-skip_line,center_mode|
-	    ( bold_mode ? 0: TB_BOLD) | TB_TTL |
-	    ( box_title ? TB_BORDER : 0));
+    /* The runners that box the title (RUNF and MRUN) draw the box growing
+       out from the middle of the screen; the port shows that if it can,
+       from the title as it stands in the file. */
+    if (!box_title || !agt_titlebox(buff,agx_file ? 0 : title_tail))
+      textbox(buff+skip_line,height-skip_line,center_mode|
+	      ( bold_mode ? 0: TB_BOLD) | TB_TTL |
+	      ( box_title ? TB_BORDER : 0));
     if (!bold_mode) agt_textcolor(AGT_DE_EMPHASIS); /* Bold off */
   }  /* End printing of title proper */
 

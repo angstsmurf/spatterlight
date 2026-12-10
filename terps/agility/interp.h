@@ -467,6 +467,10 @@ void agt_tone(int hz,int ms);
 void agt_makebox(int width,int height,unsigned long flags);
 void agt_qnewline(void);
 void agt_endbox(void);
+/* Show the title the way the runners that box it do, from the lines of
+   the title file (the first may be COLORS); tail says how the original
+   ends the box (title_tail).  Returns 0 if the port leaves it to textbox. */
+rbool agt_titlebox(char *title[],int tail);
 genfile agt_globalfile(int fid); /* When fid=0, return global config file */
 rbool agt_option(int optnum,char *optstr[],rbool setflag);
 

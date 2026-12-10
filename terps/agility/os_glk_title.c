@@ -19,8 +19,8 @@
  */
 
 /*
- * os_glk_title.c -- Delays (agt_delay), the title screen drawn in the status grid, and
- * box drawing (agt_makebox and friends).
+ * os_glk_title.c -- Delays (agt_delay), the animated title screens drawn in
+ * the status grid (agt_titlebox), and box drawing (agt_makebox and friends).
  */
 
 #include "os_glk_internal.h"
@@ -157,38 +157,18 @@ gagt_delay_resume (void)
 
 
 /*
- * Per-line pause, in milliseconds, used to reveal the title screen one line
- * at a time, the way the original AGT runner does.  Kept short so the whole
- * title appears briskly; halved again in DELAY_SHORT mode.
- */
-static const glui32 GAGT_TITLE_REVEAL_MS = 120;
-
-/*
- * gagt_title_reveal_wanted()
+ * gagt_title_shown_live()
  *
- * Return TRUE if the title screen should be revealed line by line.  This
- * requires the Spatterlight slow-draw/delays option (gli_sa_delays) to be
- * enabled, and delays that agt_delay() would show.
+ * Return TRUE if a title the original runner animated should be animated
+ * here too.  This requires the Spatterlight slow-draw/delays option
+ * (gli_sa_delays) to be enabled, and delays that agt_delay() would show.
+ * Titles the runner simply printed are left to the normal output, in the
+ * main window, whatever this says.
  */
 static int
-gagt_title_reveal_wanted (void)
+gagt_title_shown_live (void)
 {
   return gli_sa_delays && gagt_delays_enabled ();
-}
-
-static int gagt_title_wait (glui32 milliseconds);
-
-/*
- * gagt_title_delay()
- *
- * Pause for GAGT_TITLE_REVEAL_MS between title lines.  The return value is
- * TRUE if the pause ran to completion, or FALSE if the user pressed a key
- * to skip it.
- */
-static int
-gagt_title_delay (void)
-{
-  return gagt_title_wait (GAGT_TITLE_REVEAL_MS);
 }
 
 /*
@@ -200,37 +180,17 @@ static int *gagt_title_line_length = NULL;
 static int gagt_title_line_count = 0;
 
 /*
- * gagt_title_is_frame_char()
- *
- * Return TRUE for the box-drawing characters that make up a title's frame
- * and borders, so they can be drawn before the text inside.  AGT titles are
- * undifferentiated ASCII art -- frame and text live in the same lines -- so
- * we separate them heuristically: these characters (and spaces) are "frame",
- * everything else is "content".
+ * Where in those lines the box of a boxed title (agt_titlebox()) is, so
+ * that it and its shadow can be painted in their colours: the box's top
+ * left corner and its size, counting the frame but not the shadow.
  */
-static int
-gagt_title_is_frame_char (glui32 c)
-{
-  /*
-   * ASCII art frame characters, as seen when CP 437 is rendered as plain
-   * ASCII (for example in the headless build).
-   */
-  if (c == '#' || c == '|' || c == '+' || c == '-'
-      || c == '=' || c == '/' || c == '\\')
-    return TRUE;
-
-  /*
-   * The Unicode Box Drawing block (U+2500..U+257F) and Block Elements
-   * block (U+2580..U+259F, which includes the light/medium/dark shade
-   * characters used for borders).  agt_puts() maps the CP 437 box-drawing
-   * and shade characters to these, so in the Glk build the title's frame is
-   * built from them rather than ASCII art.
-   */
-  if (c >= 0x2500 && c <= 0x259F)
-    return TRUE;
-
-  return FALSE;
-}
+static int gagt_title_boxed = FALSE;
+static int gagt_title_box_left = 0,
+           gagt_title_box_top = 0,
+           gagt_title_box_width = 0,
+           gagt_title_box_height = 0;
+static glui32 gagt_title_box_fg = 0,
+              gagt_title_box_bg = 0;
 
 /*
  * gagt_title_line_is_blank()
@@ -266,6 +226,7 @@ gagt_title_free (void)
   gagt_title_lines = NULL;
   gagt_title_line_length = NULL;
   gagt_title_line_count = 0;
+  gagt_title_boxed = FALSE;
 }
 
 /*
@@ -318,114 +279,102 @@ gagt_title_capture (void)
 }
 
 /*
- * gagt_title_split_row()
+ * The parts of a boxed title, for gagt_title_colour(): outside the box,
+ * the box itself, and its shadow.
+ */
+enum { GAGT_TITLE_PLAIN, GAGT_TITLE_BOX, GAGT_TITLE_SHADOW };
+
+/*
+ * The shadow is light grey in the original, on a screen that is black
+ * outside the box; here the window's own background shows through.
+ */
+static const glui32 GAGT_TITLE_SHADOW_COLOUR = 0xAAAAAA;
+
+/*
+ * gagt_title_part()
  *
- * Find the row that ends the immediately-drawn header, so that the credits
- * below it can be revealed one at a time.  The original AGT runner draws the
- * box, the title, and the "Created by..." line at once, then prints the
- * credits incrementally; that "..." line is the conventional marker, so we
- * split on the first row whose text ends with "...".  Returns -1 if there is
- * no such row, in which case all interior text is revealed incrementally.
+ * Return which part of a boxed title the cell at row, column is in.
  */
 static int
-gagt_title_split_row (void)
+gagt_title_part (int row, int column)
 {
-  int row, i, dots, last;
+  int right, bottom;
 
-  for (row = 0; row < gagt_title_line_count; row++)
+  if (!gagt_title_boxed)
+    return GAGT_TITLE_PLAIN;
+
+  right = gagt_title_box_left + gagt_title_box_width - 1;
+  bottom = gagt_title_box_top + gagt_title_box_height - 1;
+
+  if (row >= gagt_title_box_top && row <= bottom
+      && column >= gagt_title_box_left && column <= right)
+    return GAGT_TITLE_BOX;
+  if (column == right + 1 && row > gagt_title_box_top && row <= bottom)
+    return GAGT_TITLE_SHADOW;
+  if (row == bottom + 1 && column > gagt_title_box_left && column <= right + 1)
+    return GAGT_TITLE_SHADOW;
+  return GAGT_TITLE_PLAIN;
+}
+
+/*
+ * gagt_title_colour()
+ *
+ * Set the colours of a part of a boxed title for the grid output that
+ * follows.
+ */
+static void
+gagt_title_colour (int part)
+{
+#ifdef GARGLK
+  switch (part)
     {
-      /* Find the last non-frame, non-space character, counting a trailing
-         run of dots as we go. */
-      last = -1;
-      dots = 0;
-      for (i = 0; i < gagt_title_line_length[row]; i++)
-        {
-          glui32 c = gagt_title_lines[row][i];
-
-          if (c == ' ' || gagt_title_is_frame_char (c))
-            continue;
-          last = i;
-          dots = (c == '.') ? dots + 1 : 0;
-        }
-
-      if (last >= 0 && dots >= 3)
-        return row;
+    case GAGT_TITLE_BOX:
+      garglk_set_zcolors (gagt_title_box_fg, gagt_title_box_bg);
+      break;
+    case GAGT_TITLE_SHADOW:
+      garglk_set_zcolors (GAGT_TITLE_SHADOW_COLOUR, zcolor_Default);
+      break;
+    default:
+      garglk_set_zcolors (zcolor_Default, zcolor_Default);
+      break;
     }
-
-  return -1;
+#else
+  (void) part;
+#endif
 }
 
 /*
  * gagt_title_paint()
  *
- * Draw the saved title into the grid window.  The frame, borders, and the
- * header text (down to and including the "Created by..." line) are drawn at
- * once; then the credit lines below are revealed one at a time, matching the
- * original AGT runner.  When animate is false the whole title is painted at
- * once, used to repaint on resize/redraw.  A keypress skips the remaining
- * pauses.
+ * Draw the saved title into the grid window, all at once: at the end of
+ * its animation, and to repaint it on resize/redraw.
  */
 void
-gagt_title_paint (int animate)
+gagt_title_paint (void)
 {
-  int row, i, suspended, split_row;
-
-  /*
-   * Rows up to and including split_row are drawn immediately (frame plus
-   * header text); rows beyond it have their text revealed incrementally.
-   * For a non-animated repaint, draw everything at once.
-   */
-  split_row = animate ? gagt_title_split_row () : gagt_title_line_count;
+  int row, i, part;
 
   glk_set_window (gagt_status_window);
   glk_window_clear (gagt_status_window);
   glk_set_style (style_Normal);
 
-  suspended = FALSE;
-
-  /*
-   * Immediate pass: the box and borders everywhere, plus the header text on
-   * rows up to and including split_row.  Interior cells below the header are
-   * left blank for now.
-   */
   for (row = 0; row < gagt_title_line_count; row++)
     {
+      part = GAGT_TITLE_PLAIN;
       glk_window_move_cursor (gagt_status_window, 0, row);
       for (i = 0; i < gagt_title_line_length[row]; i++)
         {
-          glui32 c = gagt_title_lines[row][i];
+          int here = gagt_title_part (row, i);
 
-          if (gagt_title_is_frame_char (c)
-              || (row <= split_row && c != ' '))
-            glk_put_char_uni (c);
-          else
-            glk_put_char_uni (' ');
-        }
-    }
-
-  /* Let the box and header appear before the credits start filling in. */
-  if (animate && !suspended)
-    suspended = !gagt_title_delay ();
-
-  /* Incremental pass: reveal the credit text below the header, row by row. */
-  for (row = split_row + 1; row < gagt_title_line_count; row++)
-    {
-      int drew_text = FALSE;
-
-      for (i = 0; i < gagt_title_line_length[row]; i++)
-        {
-          glui32 c = gagt_title_lines[row][i];
-
-          if (c != ' ' && !gagt_title_is_frame_char (c))
+          if (here != part)
             {
-              glk_window_move_cursor (gagt_status_window, i, row);
-              glk_put_char_uni (c);
-              drew_text = TRUE;
+              gagt_title_colour (here);
+              part = here;
             }
+          glk_put_char_uni (gagt_title_lines[row][i]);
         }
-
-      if (animate && drew_text && !suspended)
-        suspended = !gagt_title_delay ();
+      if (part != GAGT_TITLE_PLAIN)
+        gagt_title_colour (GAGT_TITLE_PLAIN);
     }
 
   glk_set_window (gagt_main_window);
@@ -454,17 +403,16 @@ typedef struct {
 /*
  * gagt_title_wait()
  *
- * Pause for the given number of milliseconds, halved in DELAY_SHORT mode.
- * Returns TRUE if the pause ran to completion, or FALSE if the user pressed
- * a key to skip it.
+ * Pause for the given number of milliseconds.  Unlike the game's own
+ * delays, a title's are not halved in DELAY_SHORT mode, so that it is shown
+ * at the speed of the original interpreter.  Returns TRUE if the pause ran
+ * to completion, or FALSE if the user pressed a key to skip it.
  */
 static int
 gagt_title_wait (glui32 milliseconds)
 {
   event_t event;
 
-  if (gagt_delay_mode == DELAY_SHORT)
-    milliseconds /= 2;
   if (milliseconds == 0)
     return TRUE;
 
@@ -517,7 +465,7 @@ gagt_title_type (const gagt_title_step_t *steps, int count)
             gagt_title_lines[row][column] = ' ';
         }
     }
-  gagt_title_paint (FALSE);
+  gagt_title_paint ();
 
   skipped = FALSE;
   for (step = 0; step < count; step++)
@@ -551,21 +499,45 @@ gagt_title_type (const gagt_title_step_t *steps, int count)
     }
 
   if (skipped)
-    gagt_title_paint (FALSE);
+    gagt_title_paint ();
 }
 
 /*
- * gagt_title_reveal_grid()
+ * gagt_title_show_grid()
  *
- * Show the just-built title box in the status grid window: grow the grid to
- * the title's height, then draw it frame-first and fill in the text, or type
- * it in if it is a title the original interpreter typed.  The
- * grid is collapsed back to the normal status line later, by agt_clrscr(),
- * when the title is dismissed.
+ * Grow the status grid to the saved title's height and take it over for
+ * the title.  The grid is collapsed back to the normal status line later,
+ * by agt_clrscr(), when the title is dismissed.
  */
 static void
-gagt_title_reveal_grid (void)
+gagt_title_show_grid (void)
 {
+  gagt_title_in_grid = TRUE;
+  glk_window_set_arrangement (glk_window_get_parent (gagt_status_window),
+                              winmethod_Above | winmethod_Fixed,
+                              gagt_title_line_count, NULL);
+}
+
+/*
+ * The interpreters of Shades of Gray, RUN.EXE of 1993 and S_RUN.EXE of
+ * 1997, show the title box with "Created by..." and nothing under it, then
+ * print the authors' names into it one at a time, 1.25 seconds apart.
+ */
+static const glui32 GAGT_TITLE_CREDIT_MS = 1250;
+
+/*
+ * gagt_title_type_grid()
+ *
+ * Show the just-built title box in the status grid window, and fill it in
+ * as the game's own interpreter did: type the title of Cosmoserve 97, or
+ * print the names of the authors of Shades of Gray (title_credit[]).
+ */
+static void
+gagt_title_type_grid (void)
+{
+  gagt_title_step_t credits[MAX_TITLE_CREDITS];
+  int i;
+
   gagt_title_capture ();
 
   if (gagt_title_line_count == 0)
@@ -574,20 +546,23 @@ gagt_title_reveal_grid (void)
       return;
     }
 
-  gagt_title_in_grid = TRUE;
-
-  /* Grow the status grid to hold the whole title. */
-  glk_window_set_arrangement (glk_window_get_parent (gagt_status_window),
-                              winmethod_Above | winmethod_Fixed,
-                              gagt_title_line_count, NULL);
-
+  gagt_title_show_grid ();
   gagt_title_animating = TRUE;
   if (title_anim == TITLE_COSMOS97)
     gagt_title_type (GAGT_COSMOS97_TITLE,
                      sizeof (GAGT_COSMOS97_TITLE)
                      / sizeof (GAGT_COSMOS97_TITLE[0]));
   else
-    gagt_title_paint (TRUE);
+    {
+      for (i = 0; i < title_credits; i++)
+        {
+          credits[i].delay = GAGT_TITLE_CREDIT_MS;
+          credits[i].column = title_credit[i].col;
+          credits[i].row = title_credit[i].row;
+          credits[i].text = title_credit[i].text;
+        }
+      gagt_title_type (credits, title_credits);
+    }
   gagt_title_animating = FALSE;
 }
 
@@ -609,6 +584,311 @@ gagt_title_collapse (void)
                               gagt_extended_status_enabled ? 2 : 1, NULL);
 
   gagt_status_redraw ();
+}
+
+
+/*---------------------------------------------------------------------*/
+/*  Glk port boxed title, as RUNF and MRUN draw it                     */
+/*---------------------------------------------------------------------*/
+
+/*
+ * The runners of AGT 1.5F (RUNF, 1991) and of the Master's Edition (MRUN)
+ * show the title in a box of their own: double rule top and bottom, single
+ * at the sides, with a shadow below and to the right.  They draw the empty
+ * frame growing out from the middle of the screen, two columns a side at a
+ * time, about every 40 milliseconds, and then the text and shadow all at
+ * once.  The classic runners (RUN, 1.35 to 1.7) print the title lines as
+ * they are, with no animation; AGiliTy's own box (textbox()) shows those.
+ *
+ * The box is nine columns wider than the title's longest line, each line
+ * centred in it as it stands (its own leading and trailing spaces count);
+ * above the text is a blank row, and another for the COLORS line if the
+ * title has one, and below it one more, after the lines of the file but the
+ * last (read_ttl() and title_tail).  On the 80 column screen the box starts
+ * (79 - width) / 2 columns in, and a row down if it is at most 12 rows tall.
+ */
+static const glui32 GAGT_TITLE_FRAME_MS = 40;
+
+/*
+ * The text colours of the PC: the COLORS line names them, and the box is in
+ * its fourth (text) and fifth (background, one of the first eight) colours.
+ * Without a COLORS line, the box is yellow on red.
+ */
+static const struct {
+  const char *name;
+  glui32 rgb;
+} GAGT_TITLE_COLOURS[] = {
+  {"BLACK", 0x000000}, {"BLUE", 0x0000AA}, {"GREEN", 0x00AA00},
+  {"CYAN", 0x00AAAA}, {"RED", 0xAA0000}, {"MAGENTA", 0xAA00AA},
+  {"BROWN", 0xAA5500}, {"LIGHTGRAY", 0xAAAAAA}, {"DARKGRAY", 0x555555},
+  {"LIGHTBLUE", 0x5555FF}, {"LIGHTGREEN", 0x55FF55},
+  {"LIGHTCYAN", 0x55FFFF}, {"LIGHTRED", 0xFF5555},
+  {"LIGHTMAGENTA", 0xFF55FF}, {"YELLOW", 0xFFFF55}, {"WHITE", 0xFFFFFF}
+};
+enum { GAGT_TITLE_RED = 4, GAGT_TITLE_YELLOW = 14 };
+
+/*
+ * gagt_title_box_colours()
+ *
+ * Set the box's colours from the title's COLORS line, if it has one.  Like
+ * the runners, stop at the first word that isn't a colour, keeping the
+ * colours set so far.
+ */
+static void
+gagt_title_box_colours (const char *colors)
+{
+  int fg = GAGT_TITLE_YELLOW, bg = GAGT_TITLE_RED, field;
+  const char *word;
+
+  for (field = 0, word = colors; field <= 5 && word; field++)
+    {
+      int length, colour = -1, i;
+
+      while (*word == ' ' || *word == '\t')
+        word++;
+      for (length = 0; word[length] && word[length] != ' '
+           && word[length] != '\t'; length++)
+        ;
+      if (length == 0)
+        break;
+
+      /* The first word is COLORS itself. */
+      if (field > 0)
+        {
+          for (i = 0; i < (int) (sizeof (GAGT_TITLE_COLOURS)
+                                 / sizeof (GAGT_TITLE_COLOURS[0])); i++)
+            if ((int) strlen (GAGT_TITLE_COLOURS[i].name) == length
+                && strncasecmp (word, GAGT_TITLE_COLOURS[i].name,
+                                length) == 0)
+              colour = i;
+          if (colour < 0)
+            break;
+          if (field == 4)
+            fg = colour;
+          else if (field == 5)
+            bg = colour % 8;
+        }
+      word += length;
+    }
+
+  gagt_title_box_fg = GAGT_TITLE_COLOURS[fg].rgb;
+  gagt_title_box_bg = GAGT_TITLE_COLOURS[bg].rgb;
+}
+
+/*
+ * gagt_title_text_length()
+ *
+ * Return the length of a title line as shown, leaving out AGT format codes.
+ */
+static int
+gagt_title_text_length (const char *line)
+{
+  int length = 0;
+
+  for (; *line; line++)
+    if ((unsigned char) *line != FORMAT_CODE)
+      length++;
+  return length;
+}
+
+/*
+ * gagt_title_put_line()
+ *
+ * Put a title line into the saved line at row, starting at column.
+ */
+static void
+gagt_title_put_line (int row, int column, const char *line)
+{
+  unsigned char *text;
+  glui32 *unicode;
+  int i, length;
+
+  text = gagt_malloc (strlen (line) + 1);
+  for (length = 0; *line; line++)
+    if ((unsigned char) *line != FORMAT_CODE)
+      text[length++] = *line;
+  text[length] = '\0';
+
+  unicode = gagt_malloc ((length + 1) * sizeof (glui32));
+  gagt_cp_to_uni (text, unicode);
+  for (i = 0; i < length && column + i < gagt_title_line_length[row]; i++)
+    gagt_title_lines[row][column + i] = unicode[i];
+
+  free (unicode);
+  free (text);
+}
+
+/*
+ * gagt_title_draw_frame()
+ *
+ * Draw an empty frame in the box's colours into the grid, at the given
+ * columns and rows (inclusive).
+ */
+static void
+gagt_title_draw_frame (int left, int top, int right, int bottom)
+{
+  int row, column;
+
+  glk_set_window (gagt_status_window);
+  gagt_title_colour (GAGT_TITLE_BOX);
+  for (row = top; row <= bottom; row++)
+    {
+      glk_window_move_cursor (gagt_status_window, left, row);
+      for (column = left; column <= right; column++)
+        {
+          glui32 c;
+
+          if (row == top)
+            c = column == left ? 0x2552 : column == right ? 0x2555 : 0x2550;
+          else if (row == bottom)
+            c = column == left ? 0x2558 : column == right ? 0x255B : 0x2550;
+          else
+            c = (column == left || column == right) ? 0x2502 : ' ';
+          glk_put_char_uni (c);
+        }
+    }
+  gagt_title_colour (GAGT_TITLE_PLAIN);
+  glk_set_window (gagt_main_window);
+}
+
+/*
+ * gagt_title_explode()
+ *
+ * Grow the box's empty frame out from its middle, then paint the finished
+ * title.  A keypress skips to the finished title.
+ */
+static void
+gagt_title_explode (void)
+{
+  int left = gagt_title_box_left, top = gagt_title_box_top,
+      right = left + gagt_title_box_width - 1,
+      bottom = top + gagt_title_box_height - 1,
+      half = (gagt_title_box_width - 2) / 2,
+      rise = (gagt_title_box_height - 2) / 2,
+      frames, frame;
+
+  /* The first frame is two or three columns wide, the last the full box. */
+  frames = (half + 1) / 2 + 1;
+
+  glk_set_window (gagt_status_window);
+  glk_window_clear (gagt_status_window);
+  glk_set_window (gagt_main_window);
+
+  for (frame = 0; frame < frames; frame++)
+    {
+      /* Rows grow in step, to reach the full height with the last frame. */
+      int grown = frames > 1 ? (2 * frame * rise + frames - 1)
+                               / (2 * (frames - 1)) : rise;
+
+      int frame_left = left + half - 2 * frame,
+          frame_right = right - half + 2 * frame;
+
+      gagt_title_draw_frame (frame_left > left ? frame_left : left,
+                             top + rise - grown,
+                             frame_right < right ? frame_right : right,
+                             bottom - rise + grown);
+      if (frame < frames - 1 && !gagt_title_wait (GAGT_TITLE_FRAME_MS))
+        break;
+    }
+
+  gagt_title_paint ();
+}
+
+/*
+ * agt_titlebox()
+ *
+ * Show the title as RUNF and MRUN do, in the status grid window, from the
+ * lines of the title file (the first may be COLORS).  tail is read_ttl()'s
+ * title_tail: the number of blank lines to show after the lines, or -1 to
+ * leave out the last of them.  Returns FALSE, leaving the title to
+ * textbox(), if animation is off or the box won't fit in the grid.
+ */
+rbool
+agt_titlebox (char *title[], int tail)
+{
+  glui32 grid_width;
+  int colors, first, last, maxlen, width, height, top, left, rows,
+      row, i;
+
+  if (!gagt_status_window || !gagt_title_shown_live ())
+    return FALSE;
+
+  colors = title[0] != NULL && strncasecmp (title[0], "COLORS", 6) == 0;
+  first = colors ? 1 : 0;
+  for (last = first; title[last] != NULL; last++)
+    ;
+  if (tail < 0)
+    {
+      if (last > first)
+        last--;
+      tail = 0;
+    }
+
+  maxlen = 0;
+  for (i = first; i < last; i++)
+    if (gagt_title_text_length (title[i]) > maxlen)
+      maxlen = gagt_title_text_length (title[i]);
+
+  width = maxlen + 9;
+  height = 2 + (colors ? 2 : 1) + (last - first) + tail + 1;
+  glk_window_get_size (gagt_status_window, &grid_width, NULL);
+  if ((glui32) width + 1 > grid_width)
+    return FALSE;
+
+  left = ((int) grid_width - 1 - width) / 2;
+  top = height <= 12 ? 1 : 0;
+  rows = top + height + 1;
+
+  /* Build the finished title: box, text and shadow. */
+  gagt_title_lines = gagt_malloc (rows * sizeof (*gagt_title_lines));
+  gagt_title_line_length = gagt_malloc (rows * sizeof (int));
+  for (row = 0; row < rows; row++)
+    {
+      int length = left + width + 1;
+
+      gagt_title_lines[row] = gagt_malloc (length * sizeof (glui32));
+      for (i = 0; i < length; i++)
+        gagt_title_lines[row][i] = ' ';
+      gagt_title_line_length[row] = length;
+    }
+  gagt_title_line_count = rows;
+
+  for (i = left; i < left + width; i++)
+    {
+      gagt_title_lines[top][i] = 0x2550;
+      gagt_title_lines[top + height - 1][i] = 0x2550;
+      gagt_title_lines[top + height][i + 1] = 0x2580;
+    }
+  for (row = top; row < top + height; row++)
+    {
+      gagt_title_lines[row][left] = 0x2502;
+      gagt_title_lines[row][left + width - 1] = 0x2502;
+      if (row > top)
+        gagt_title_lines[row][left + width] = 0x2588;
+    }
+  gagt_title_lines[top][left] = 0x2552;
+  gagt_title_lines[top][left + width - 1] = 0x2555;
+  gagt_title_lines[top + height - 1][left] = 0x2558;
+  gagt_title_lines[top + height - 1][left + width - 1] = 0x255B;
+
+  for (i = first; i < last; i++)
+    gagt_title_put_line (top + 1 + (colors ? 2 : 1) + i - first,
+                         left + 1 + (width - 2
+                                     - gagt_title_text_length (title[i])) / 2,
+                         title[i]);
+
+  gagt_title_boxed = TRUE;
+  gagt_title_box_left = left;
+  gagt_title_box_top = top;
+  gagt_title_box_width = width;
+  gagt_title_box_height = height;
+  gagt_title_box_colours (colors ? title[0] : "");
+
+  gagt_title_show_grid ();
+  gagt_title_animating = TRUE;
+  gagt_title_explode ();
+  gagt_title_animating = FALSE;
+  return TRUE;
 }
 
 
@@ -768,14 +1048,14 @@ agt_endbox (void)
   gagt_coerce_fixed_font (FALSE);
 
   /*
-   * For the title box, show it in the status grid window, drawing the frame
-   * and borders first and then filling in the text inside, matching the
-   * original AGT runner.  This needs a status window to draw into; without
-   * one we just leave the title for the normal deferred flush.
+   * The titles of Cosmoserve 97 and Shades of Gray are filled in, in the
+   * status grid window, as their interpreters did.  Other titles in a box
+   * were printed all at once (or come here only when agt_titlebox() leaves
+   * them), so they are left for the normal deferred flush.
    */
-  if ((gagt_box_flags & TB_TTL) && gagt_status_window
-      && gagt_title_reveal_wanted ())
-    gagt_title_reveal_grid ();
+  if ((gagt_box_flags & TB_TTL) && title_anim != TITLE_STILL
+      && gagt_status_window && gagt_title_shown_live ())
+    gagt_title_type_grid ();
 
   gagt_box_busy = FALSE;
   gagt_box_flags = gagt_box_width = gagt_box_startx = 0;

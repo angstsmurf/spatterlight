@@ -576,11 +576,25 @@ global integer start_time, delta_time;
 /* How the title screen is shown */
 typedef enum {
   TITLE_STILL,     /* All at once */
-  TITLE_COSMOS97   /* Cosmoserve 97: its interpreter typed the title out
+  TITLE_COSMOS97,  /* Cosmoserve 97: its interpreter typed the title out
 		      letter by letter (GAGT_COSMOS97_TITLE, os_glk_cosmos97.h) */
+  TITLE_CREDITS    /* Shades of Gray: its interpreters printed the names in
+		      title_credit[] into the box one at a time */
 } title_anim_t;
+
+/* Text read_ttl() put into the title for a TITLE_CREDITS title, in the
+   order it is to appear: row counted from the first line after COLORS,
+   column from the start of the line. */
+typedef struct {
+  int row, col;
+  const char *text;
+} title_credit_t;
+#define MAX_TITLE_CREDITS 8
 global int ver,aver;  /* ver: 0=unknown, 1=small, 2=big, 4=masters1.5 */
 extern title_anim_t title_anim;  /* Set by read_ttl(); defined in auxfile.c */
+extern int title_tail;  /* Set by read_ttl(); defined in auxfile.c */
+extern title_credit_t title_credit[MAX_TITLE_CREDITS];  /* The same */
+extern int title_credits;
 global long game_sig; /* 2-byte quantity used to identify game files */
                    /* (It's declared long to avoid overflow problems when
 		      computing it) */

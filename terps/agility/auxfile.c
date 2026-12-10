@@ -12,6 +12,9 @@
 #include "agility.h"
 
 title_anim_t title_anim;  /* How to show the title; set by read_ttl() */
+int title_tail;
+title_credit_t title_credit[MAX_TITLE_CREDITS];
+int title_credits;  /* How the original runner ends the title; see read_ttl() */
 
 
 /* ------------------------------------------------------------------- */
@@ -373,23 +376,36 @@ static void cosmos97_title(descr_line *buff, int height)
   title_anim=TITLE_COSMOS97;
 }
 
+static void sog_credit(descr_line *buff, int row, int col, const char *text)
+/* Put one name into line row of the title, and note it for the Glk port,
+   which prints the names in turn as the interpreters did (TITLE_CREDITS) */
+{
+  if (strlen(text)+col>=strlen(buff[row])) return;
+  memcpy(buff[row]+col,text,strlen(text));
+  if (title_credits<MAX_TITLE_CREDITS) {
+    title_credit[title_credits].row=row-1;  /* Line 0 is COLORS */
+    title_credit[title_credits].col=col;
+    title_credit[title_credits].text=text;
+    title_credits++;
+  }
+  title_anim=TITLE_CREDITS;
+}
+
 static void sog_credits(descr_line *buff, int height)
 /* Put the Shades of Gray authors' names into the title, as its
-   interpreters print them while the game loads */
+   interpreters print them while the game loads: the box first, then a
+   name about every second and a quarter */
 {
   int i;
 
   if (height<17) return;
   if (game_sig==SOG97_SIG) {
     for(i=0;i<SOG97CREDIT;i++) 
-      if (strlen(sog97author[i])+8+3*i<strlen(buff[i+8]))
-	memcpy(buff[i+8]+8+3*i,sog97author[i],strlen(sog97author[i]));
-    if (strlen(sog97last)+6<strlen(buff[15]))
-      memcpy(buff[15]+6,sog97last,strlen(sog97last));
+      sog_credit(buff,i+8,8+3*i,sog97author[i]);
+    sog_credit(buff,15,6,sog97last);
   } else
     for(i=0;i<SOGCREDIT;i++) 
-      if (strlen(sogauthor[i])+9+i<strlen(buff[i+8]))
-	memcpy(buff[i+8]+9+i,sogauthor[i],strlen(sogauthor[i]));
+      sog_credit(buff,i+8,9+i,sogauthor[i]);
 }
 
 static void fix_title(descr_line *buff, int height)
@@ -415,19 +431,23 @@ static rbool check_dollar(char *s)
 descr_line *read_ttl(fc_type fc)
 {
   genfile ttlfile;
-  int i, j, height;
+  int i, j, height, raw, blank;
+  rbool endmark;
   descr_line *buff; 
 
   ttlfile=openfile(fc,fTTL,NULL,0);
 		   /* "Warning: Could not open title file '%s'." */ 
   title_anim=TITLE_STILL;
+  title_tail=0;
+  title_credits=0;
   if (!filevalid(ttlfile,fTTL)) return NULL;
   build_fixchar();
 
   buff=rmalloc(sizeof(descr_line));
   i=0;
+  endmark=0;
   while( NULL!=(buff[i]=readln(ttlfile,NULL,0)) ) {
-    if (strncmp(buff[i],"END OF FILE",11)==0) break;
+    if (strncmp(buff[i],"END OF FILE",11)==0) {endmark=1; break;}
     /* The Atari ST release of The Artisan's Tomb ships a .TTL that is a
        binary scratch file of the compiler's, opening with the banner the
        compiler writes to its data files; it holds no title. */
@@ -445,6 +465,20 @@ descr_line *read_ttl(fc_type fc)
     rfree(buff[i]); 
   }  
   readclose(ttlfile);
+
+  /* The original runners read the title a line ahead and stop at the end
+     of the file without printing the line they have just read, so they
+     never show its last line (which is why so many titles end in a line of
+     asterisks); an "END OF FILE" line is the one left out when there is
+     one.  A ^Z is the end of the file to them.  Before the blank lines at
+     the end are discarded below, record what the box of the runners that
+     draw one (box_title) ends with: title_tail blank lines after the last
+     line kept here, or, at -1, without that line. */
+  for(raw=0;raw<i;raw++)
+    if (buff[raw][0]==0x1A) break;
+  for(blank=0;blank<raw && strlen(buff[raw-1-blank])<=1;blank++);
+  if (endmark) title_tail=blank;
+  else title_tail=(blank>0) ? blank-1 : -1;
 
   rfree(buff[i]);
   while(buff[i]==NULL || strlen(buff[i])<=1) { /* Discard 'empty' lines */

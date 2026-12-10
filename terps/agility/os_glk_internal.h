@@ -66,6 +66,10 @@ extern char *glkunix_fileref_get_filename (frefid_t fref);
 extern void garglk_set_program_name (const char *name);
 extern void garglk_set_program_info (const char *info);
 extern void garglk_set_story_name (const char *name);
+extern void garglk_set_zcolors (glui32 fg, glui32 bg);
+#ifndef zcolor_Default
+#define zcolor_Default ((glui32) 0xffffffff)
+#endif
 
 extern glui32 gli_determinism;  /* testing mode: dice and clock repeat */
 extern int gli_sa_delays;       /* the "delays" option: pauses are on */
@@ -228,10 +232,11 @@ extern winid_t gagt_main_window, gagt_status_window;
 
 /*
  * State for showing the title screen in the (temporarily enlarged) status
- * grid window, so it can be drawn frame-first then filled in, the way the
- * original AGT runner does.  While gagt_title_in_grid is set, the title
- * "owns" the grid and the normal status line is suppressed; gagt_title_paint
- * repaints it (used both for the initial animation and on resize/redraw).
+ * grid window, so it can be animated the way the original runner did: the
+ * box of RUNF and MRUN growing out from the middle, or Cosmoserve 97's
+ * title typed in.  While gagt_title_in_grid is set, the title "owns" the
+ * grid and the normal status line is suppressed; gagt_title_paint repaints
+ * it on resize/redraw.
  * See the gagt_title_* functions in os_glk_title.c.
  */
 extern int gagt_title_in_grid;
@@ -320,7 +325,7 @@ void gagt_header_string (const char *message);
 
 /* os_glk_title.c */
 void gagt_delay_resume (void);
-void gagt_title_paint (int animate);
+void gagt_title_paint (void);
 void gagt_title_collapse (void);
 
 /* os_glk_commands.c */

@@ -326,7 +326,7 @@ gagt_status_redraw (void)
           if (gagt_title_in_grid)
             {
               if (!gagt_title_animating)
-                gagt_title_paint (FALSE);
+                gagt_title_paint ();
             }
           else
             gagt_status_update ();
