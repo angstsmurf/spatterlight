@@ -434,7 +434,7 @@ void padout(int padleng)
   for(i=0;i<padleng;i++) pstr[i]=' ';
   pstr[padleng]=0;
   writestr(pstr);
-  free(pstr);
+  rfree(pstr);
 }
 
 static int textwidth(char *s)

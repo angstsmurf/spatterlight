@@ -365,11 +365,10 @@ char *readln(genfile f, char *buff, int n)
   }
 
   if (buffsize>=0) {  /* Shrink buffer to appropriate size */
+    char *shrunk;
     buffsize=i+1;
-    char *oldbuff = buff;
-    buff=rrealloc(buff,buffsize);
-    if (buff == NULL)
-      free(oldbuff);
+    shrunk=rrealloc(buff,buffsize);
+    if (shrunk!=NULL) buff=shrunk;  /* else the larger block still holds it */
   }
 
   return buff;
