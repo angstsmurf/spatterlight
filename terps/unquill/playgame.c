@@ -37,7 +37,7 @@
 #include "text.h"
 #include "wedge.h"
 
-static enum run_result doproc(ushort table, int all, uchar verb, uchar noun);
+static enum run_result doproc(ushort table, int run_all, uchar verb, uchar noun);
 static uchar matchword(char **wordbeg);
 
 void initgame(void)
@@ -344,35 +344,33 @@ static uchar word_match(uchar typed, uchar entry)
     return (uchar)(entry == 0xFF || entry == typed);
 }
 
-/* Run a table: every entry if `all` (the process table), else those whose
- * words match, until one's actions say to stop. RUN_ON if no entry's
- * conditions held, and RUN_DONE if some did and none stopped. */
-static enum run_result doproc(ushort table, int all, uchar verb, uchar noun)
+/* Run a table: every entry if `run_all` (the process table), else those
+ * whose words match, until one's actions say to stop. Each entry is four
+ * bytes, the verb, the noun and the address of its conditions, and a
+ * verb of 0 ends the table. RUN_ON if no entry's conditions held, and
+ * RUN_DONE if some did and none stopped. */
+static enum run_result doproc(ushort table, int run_all, uchar verb, uchar noun)
 {
-    ushort ccond;
     enum run_result done = RUN_ON;
-    uchar t, tverb, tnoun, td1 = 0;
+    int ran_any = 0;
 
-    while ((zmem(table)) && done == RUN_ON)
+    for (; zmem(table) && done == RUN_ON; table = (ushort)(table + 4))
     {
-	tverb = zmem(table++);
-	tnoun = zmem(table++);
-	ccond = zword(table++);
-	table++;
+	uchar tverb = zmem(table), tnoun = zmem((ushort)(table + 1));
+	ushort ccond = zword((ushort)(table + 2));
 
-	if (all || (word_match(verb, tverb) && word_match(noun, tnoun)))
+	if (!run_all && !(word_match(verb, tverb) && word_match(noun, tnoun)))
+	    continue;
+	if (condtrue(ccond))
 	{
-	    t = condtrue(ccond);
-	    ccond = cond_end(ccond);	/* the actions follow the conditions */
-	    if (t)
-	    {
-		done = runact(ccond,noun);
-		td1 = 1;  /* Something was run */
-	    }
+	    /* the actions follow the conditions */
+	    done = runact(cond_end(ccond), noun);
+	    ran_any = 1;
 	}
     }
-    if (done == RUN_ON && td1) done = RUN_DONE;
-    return(done);
+    if (done == RUN_ON && ran_any)
+	done = RUN_DONE;
+    return done;
 }
 
 uchar autobj(uchar noun)  /* Find object number for AUTOx actions */
