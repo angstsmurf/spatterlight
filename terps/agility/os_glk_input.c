@@ -61,19 +61,19 @@ static gagt_abbreviation_t GAGT_ABBREVIATIONS[] = {
 static void
 gagt_expand_abbreviations (char *buffer, int size)
 {
-  char *command, abbreviation;
+  char *typed, abbreviation;
   const char *expansion;
   gagt_abbreviationref_t entry;
   assert (buffer);
 
   /* Ignore anything that isn't a single letter command. */
-  command = buffer + strspn (buffer, "\t ");
-  if (!(strlen (command) == 1
-        || (strlen (command) > 1 && isspace (command[1]))))
+  typed = buffer + strspn (buffer, "\t ");
+  if (!(strlen (typed) == 1
+        || (strlen (typed) > 1 && isspace (typed[1]))))
     return;
 
   /* Scan the abbreviations table for a match. */
-  abbreviation = glk_char_to_lower ((unsigned char) command[0]);
+  abbreviation = glk_char_to_lower ((unsigned char) typed[0]);
   expansion = NULL;
   for (entry = GAGT_ABBREVIATIONS; entry->expansion; entry++)
     {
@@ -90,11 +90,11 @@ gagt_expand_abbreviations (char *buffer, int size)
    */
   if (expansion)
     {
-      if (strlen (buffer) + strlen (expansion) - 1 >= size)
+      if (strlen (buffer) + strlen (expansion) - 1 >= (size_t) size)
         return;
 
-      memmove (command + strlen (expansion) - 1, command, strlen (command) + 1);
-      memcpy (command, expansion, strlen (expansion));
+      memmove (typed + strlen (expansion) - 1, typed, strlen (typed) + 1);
+      memcpy (typed, expansion, strlen (expansion));
 
       gagt_standout_string ("[");
       gagt_standout_char (abbreviation);
@@ -212,7 +212,7 @@ agt_input (int in_type)
   gagt_event_wait (evtype_LineInput, &event);
 
   /* Terminate the input line with a NUL. */
-  assert (event.val1 < length);
+  assert (event.val1 < (glui32) length);
   buffer[event.val1] = '\0';
 
   /*
@@ -221,18 +221,18 @@ agt_input (int in_type)
    */
   if (gagt_abbreviations_enabled || gagt_commands_enabled)
     {
-      char *command;
+      char *typed;
 
       /*
        * If the first non-space input character is a quote, bypass all
        * abbreviation expansion and local command recognition, and use the
        * unadulterated input, less introductory quote.
        */
-      command = buffer + strspn (buffer, "\t ");
-      if (command[0] == '\'')
+      typed = buffer + strspn (buffer, "\t ");
+      if (typed[0] == '\'')
         {
           /* Delete the quote with memmove(). */
-          memmove (command, command + 1, strlen (command));
+          memmove (typed, typed + 1, strlen (typed));
         }
       else
         {

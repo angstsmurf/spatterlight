@@ -82,7 +82,8 @@ gagt_status_update_extended (void)
   glk_window_get_size (gagt_status_window, &width, &height);
   if (height > 1)
     {
-      int index, exit;
+      glui32 index;
+      int exit;
 
       /* Clear the second status line only. */
       glk_window_move_cursor (gagt_status_window, 0, 1);
@@ -97,7 +98,7 @@ gagt_status_update_extended (void)
        */
       glk_window_move_cursor (gagt_status_window, 0, 1);
       glk_put_string ("  Exits: ");
-      for (exit = 0; exit < sizeof (exitname) / sizeof (exitname[0]); exit++)
+      for (exit = 0; exit < (int) (sizeof (exitname) / sizeof (exitname[0])); exit++)
         {
           if (compass_rose & (1 << exit))
             {
@@ -142,7 +143,7 @@ static void
 gagt_status_update (void)
 {
   glui32 width, height;
-  int index;
+  glui32 index;
   assert (gagt_status_window);
 
   /* While the title screen owns the grid window, leave it untouched. */

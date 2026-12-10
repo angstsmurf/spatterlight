@@ -18,7 +18,7 @@ static long cntvar, cntflag, cntcnt, cntquest, cntstr, cntsub;
 
 #define m(cnt) do {if (arg>cnt) cnt=arg; return;} while(0) 
 
-void check_arg(integer argtype, integer arg)
+static void check_arg(integer argtype, integer arg)
 {
   if (argtype & AGT_VAR) argtype=AGT_VAR;
   switch(argtype) 
@@ -47,7 +47,7 @@ void check_arg(integer argtype, integer arg)
    end markers). */
 /* This also analyzes commands to determine the maximum
    variable,flag,counter,question,and userstr used. */
-void truncate_cmd(void)
+static void truncate_cmd(void)
 {
   int i, j;
   const opdef *opdata;
@@ -90,7 +90,7 @@ void truncate_cmd(void)
 
 /* This transfers <num> descriptions from an AGT D$$ file to our AGX file */
 /* Note that this overwrites the descr_ptr it is sent */
-void copydesc(descr_ptr *descp,int num)
+static void copydesc(descr_ptr *descp,int num)
 {
   int i;
   descr_line *txt;
@@ -105,7 +105,7 @@ void copydesc(descr_ptr *descp,int num)
 
 /* Convert a tline array into an array of description pointers,
    writing the line out to a file */
-descr_ptr *convert_qa(tline *qa)
+static descr_ptr *convert_qa(tline *qa)
 {
   int i;
   descr_ptr *qa_ptr;
@@ -143,7 +143,7 @@ static void copy_misc(fc_type fc)
 
 
 /* Routine to write descriptions to AGX file */
-void descr_out(fc_type fc)
+static void descr_out(fc_type fc)
 {
   open_descr(fc);
   copydesc(&intro_ptr,1);
@@ -177,7 +177,7 @@ void descr_out(fc_type fc)
 
 rbool end_cmd_options;
 
-void helpmsg(void)
+static void helpmsg(void)
 {
   printf("Syntax: agt2agx <options> <game name>\n");
   printf("Options:\n");
@@ -188,7 +188,7 @@ void helpmsg(void)
 
 char *outname; /* Name of output file */
 
-int parse_options(char *opt,char *next)
+static int parse_options(char *opt,char *next)
 {
   if (opt[0]=='-' && opt[1]==0)   /* -- */
     {end_cmd_options=1;return 0;}

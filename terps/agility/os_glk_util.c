@@ -212,11 +212,11 @@ gagt_debug (const char *function, const char *format, ...)
       fprintf (debugfile, "%s (", function);
       if (format && strlen (format) > 0)
         {
-          va_list ap;
+          va_list args;
 
-          va_start (ap, format);
-          vfprintf (debugfile, format, ap);
-          va_end (ap);
+          va_start (args, format);
+          vfprintf (debugfile, format, args);
+          va_end (args);
         }
 
       fprintf (debugfile, ")\n");

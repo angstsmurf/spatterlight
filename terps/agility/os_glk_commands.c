@@ -785,12 +785,12 @@ gagt_help_string (const char *text)
  * Document the available Glk commands.
  */
 static void
-gagt_command_help (const char *command)
+gagt_command_help (const char *topic)
 {
   gagt_commandref_t entry, matched;
-  assert (command);
+  assert (topic);
 
-  if (strlen (command) == 0)
+  if (strlen (topic) == 0)
     {
       gagt_normal_string ("Glk commands are");
       for (entry = GAGT_COMMAND_TABLE; entry->command; entry++)
@@ -814,12 +814,12 @@ gagt_command_help (const char *command)
   matched = NULL;
   for (entry = GAGT_COMMAND_TABLE; entry->command; entry++)
     {
-      if (strncasecmp (command, entry->command, strlen (command)) == 0)
+      if (strncasecmp (topic, entry->command, strlen (topic)) == 0)
         {
           if (matched)
             {
               gagt_normal_string ("The Glk command ");
-              gagt_standout_string (command);
+              gagt_standout_string (topic);
               gagt_normal_string (" is ambiguous.  Try ");
               gagt_standout_string ("glk help");
               gagt_normal_string (" for more information.\n");
@@ -831,7 +831,7 @@ gagt_command_help (const char *command)
   if (!matched)
     {
       gagt_normal_string ("The Glk command ");
-      gagt_standout_string (command);
+      gagt_standout_string (topic);
       gagt_normal_string (" is not valid.  Try ");
       gagt_standout_string ("glk help");
       gagt_normal_string (" for more information.\n");
@@ -858,7 +858,7 @@ int
 gagt_command_escape (const char *string)
 {
   int posn;
-  char *string_copy, *command, *argument;
+  char *string_copy, *name, *argument;
   assert (string);
 
   /*
@@ -879,7 +879,7 @@ gagt_command_escape (const char *string)
    * and ensure it terminates with a NUL.
    */
   posn = strspn (string_copy, "\t ");
-  command = string_copy + posn;
+  name = string_copy + posn;
   posn += strcspn (string_copy + posn, "\t ");
   if (string_copy[posn] != '\0')
     string_copy[posn++] = '\0';
@@ -898,7 +898,7 @@ gagt_command_escape (const char *string)
    * doesn't run unambiguously, print command usage.  Treat an empty command
    * as "help".
    */
-  if (strlen (command) > 0)
+  if (strlen (name) > 0)
     {
       gagt_commandref_t entry, matched;
       int matches;
@@ -911,7 +911,7 @@ gagt_command_escape (const char *string)
       matched = NULL;
       for (entry = GAGT_COMMAND_TABLE; entry->command; entry++)
         {
-          if (strncasecmp (command, entry->command, strlen (command)) == 0)
+          if (strncasecmp (name, entry->command, strlen (name)) == 0)
             {
               matches++;
               matched = entry;
@@ -936,7 +936,7 @@ gagt_command_escape (const char *string)
       else
         {
           gagt_normal_string ("\nThe Glk command ");
-          gagt_standout_string (command);
+          gagt_standout_string (name);
           gagt_normal_string (" is ");
           gagt_normal_string (matches == 0 ? "not valid" : "ambiguous");
           gagt_normal_string (".  Try ");

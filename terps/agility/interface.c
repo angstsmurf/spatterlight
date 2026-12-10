@@ -350,7 +350,7 @@ void writeln(const char *s)
   int i,pad;
   char *padstr;
 
-  if (center_on && strlen(s)+curr_x<screen_width) {
+  if (center_on && (int)strlen(s)+curr_x<screen_width) {
     pad=(screen_width-strlen(s))/2;
     padstr=rmalloc((pad+1)*sizeof(char));
     for(i=0;i<pad;i++) padstr[i]=' ';
@@ -409,12 +409,12 @@ void print_statline(void)
   } else if (i>6) {s[j++]=' ';i-=2;}  /* If statline is wide enough, put a 
 				       space on each side */
 
-  if (strlen(l_stat)<status_width)    /* Copy left side of status line into s*/
+  if ((int)strlen(l_stat)<status_width)    /* Copy left side of status line into s*/
     for(t=l_stat;*t!=0;t++) s[j++]=fixstatchar(*t); 
 
   for(;i>0;i--) s[j++]=' ';  /* Insert space between left and right sides */
 
-  if (j+strlen(r_stat)<=status_width) /*Copy right side into s */
+  if (j+(int)strlen(r_stat)<=status_width) /*Copy right side into s */
     for(t=r_stat;*t!=0;t++) s[j++]=fixstatchar(*t);
 
   while(j<status_width) s[j++]=' '; /* Pad any extra width with spaces */

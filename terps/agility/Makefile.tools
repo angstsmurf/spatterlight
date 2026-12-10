@@ -17,7 +17,7 @@
 # the tests by test/Makefile.
 
 CC= clang
-CFLAGS= -w -O2 -DGLK -I.
+CFLAGS= -Wall -Wextra -Wshadow -Wstrict-prototypes -Wmissing-prototypes -Wno-unused-parameter -O2 -DGLK -I.
 B= build
 
 BASE= $(addprefix $(B)/,agilstub.o agtread.o gamedata.o util.o agxfile.o \

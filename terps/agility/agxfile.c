@@ -883,7 +883,7 @@ int read_agx(fc_type fc, rbool diag)
 	      index[i].file_offset, index[i].blocksize,
 	      index[i].numrec, index[i].recsize, block_name[i]);
   }
-  if (index[0].file_offset!=index_start)
+  if (index[0].file_offset!=(uint32)index_start)
     fatal("File header corrupted.");
 
   for(i=0;i<AGX_NUMBLOCK;i++) { /* Error checking */
@@ -1055,7 +1055,7 @@ int read_agx(fc_type fc, rbool diag)
 		     index[23].blocksize);
   /* agx_write gives blocks 16 and 24 the same count; never let the
      PIX file list raise the clamped count of block 16. */
-  if (index[24].numrec<maxpix) maxpix=index[24].numrec;
+  if ((long)index[24].numrec<maxpix) maxpix=index[24].numrec;
   pixlist=read_recblock(NULL,FT_STR,index[24].numrec,index[24].file_offset,
 		     index[24].blocksize);
   maxfont=index[25].numrec;
@@ -1071,10 +1071,10 @@ int read_agx(fc_type fc, rbool diag)
 		       index[27].blocksize);
 
   /* Check that objflag and objprop fields are of correct size */
-  if (index[30].numrec != objextsize(0))
+  if ((long)index[30].numrec != objextsize(0))
     fatal("Object flag block not of the correct size.");
 
-  if (index[31].numrec != objextsize(1))
+  if ((long)index[31].numrec != objextsize(1))
     fatal("Object property block not of the correct size.");  
 
   objflag=read_recblock(NULL,FT_BYTE,index[30].numrec,index[30].file_offset,
@@ -1111,14 +1111,14 @@ int read_agx(fc_type fc, rbool diag)
     propstr=read_recblock(NULL,FT_STR,index[34].numrec,
 			  index[34].file_offset,index[34].blocksize);
     
-    if (index[35].numrec && index[35].numrec!=VAR_NUM+1) 
+    if (index[35].numrec && index[35].numrec!=(uint32)(VAR_NUM+1)) 
       fatal("AGX file corrupted: variable itemization table size mismatch.");
     vartable=read_recarray(NULL,sizeof(vardef_rec),index[35].numrec,
 			   fi_varrec,"Variable Itemization Table",
 			   index[35].file_offset, 
 			   index[35].blocksize);
 
-    if (index[36].numrec && index[36].numrec!=FLAG_NUM+1) 
+    if (index[36].numrec && index[36].numrec!=(uint32)(FLAG_NUM+1)) 
       fatal("AGX file corrupted: flag itemization table size mismatch.");
     flagtable=read_recarray(NULL,sizeof(flagdef_rec),index[36].numrec,
 			   fi_flagrec,"Flag Itemization Table",
@@ -1134,7 +1134,7 @@ int read_agx(fc_type fc, rbool diag)
 
   /* Block 11 is description block; it doesn't get read in by
      agxread() but during play */
-  if (index[11].blocksize<=descr_maxmem) {
+  if ((long)index[11].blocksize<=descr_maxmem) {
     /* ... if we decided to load descriptions into memory */
     mem_descr=read_recblock(NULL,FT_CHAR,index[11].numrec,
 			    index[11].file_offset, 

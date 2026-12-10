@@ -82,7 +82,8 @@ gagt_string_append (gagt_stringref_t buffer, glui32 *string,
   length = gagt_strlen_uni (string);
   if (length == 0)
     return;
-  for (bytes = buffer->allocation; bytes < (buffer->length + length) * sizeof(glui32); )
+  for (bytes = buffer->allocation;
+       bytes < (buffer->length + length) * (int) sizeof (glui32); )
     bytes = bytes == 0 ? 1 : bytes << 1;
 
   if (bytes > buffer->allocation)

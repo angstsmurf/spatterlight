@@ -402,7 +402,7 @@ rbool binread(genfile f, void *buff, long recsize, long recnum, char **errstr)
 rbool binwrite(genfile f, void *buff, long recsize, long recnum, rbool ferr)
 {
   assert(f!=NULL);
-  if (fwrite(buff,recsize,recnum,f)!=recnum)
+  if (fwrite(buff,recsize,recnum,f)!=(size_t)recnum)
     {
     if (ferr) fatal(strerror(errno));
     return 0;

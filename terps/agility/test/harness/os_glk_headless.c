@@ -19,6 +19,7 @@
 #include <stdlib.h>
 #include "glk.h"
 #include "cheapglk.h"
+#include "os_glk_internal.h"   /* declares the symbols supplied below */
 
 /* Gargoyle/Spatterlight extensions (glkimp's glk.h). Nothing to name here. */
 void garglk_set_program_name(const char *name) { (void)name; }
@@ -54,9 +55,8 @@ glui32 gli_add_resource_from_path(glui32 usage, const char *path,
 char tempdir[1024] = "";
 void gettempdir(void) {}
 
-/* glui32 to match os_glk_internal.h's declaration; CheapGlk defines it int, the
-   same width, so the two link. */
-extern glui32 gli_determinism;
+/* os_glk_internal.h declares gli_determinism glui32; CheapGlk defines it
+   int, the same width, so the two link. */
 /* Key presses out of a command script the way the app's CommandScriptHandler
    types them (cgmisc.c): a "press any key" or yes/no prompt takes one key,
    and a line request that arrives while a script line is half-typed gets the
@@ -75,8 +75,6 @@ __attribute__((constructor)) static void agil_headless_setup(void)
 #include <ctype.h>
 #include <string.h>
 #include <strings.h>
-#include "agility.h"
-#include "interp.h"
 #include "classicsave.h"
 
 /* The port's own agt_input, renamed when os_glk_input.c is built for the

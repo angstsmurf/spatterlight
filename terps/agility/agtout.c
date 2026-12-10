@@ -36,14 +36,13 @@ global rbool dbg_msgrange; /* Print the range of messages for
 			     RandomMessage (only checked if
 			     dbg_nomsg isn't set) */
 global rbool quick_rndmsg; /* Don't give RandomMessage special treatment. */
-global rbool no_badobj; /* Filter out objects with garbage names. */
 
-long msgcnt(int ver,int aver)
+static long msgcnt(int game_ver,int game_aver)
 {
-  switch(ver) {
+  switch(game_ver) {
     case 1:return 250;
-    case 2:if (aver==AGTCOS) return 700; /* Cosmosrv */
-      else if (aver<=AGT12) return 500;
+    case 2:if (game_aver==AGTCOS) return 700; /* Cosmosrv */
+      else if (game_aver<=AGT12) return 500;
       else return 600;  /* 500? */
     case 3:return 700;
     case 4:return 900;
@@ -52,11 +51,11 @@ long msgcnt(int ver,int aver)
   return 0;
 }
 
-long cmdcnt(int ver,int aver)
+static long cmdcnt(int game_ver,int game_aver)
 {
-  switch(ver) {
+  switch(game_ver) {
     case 1:return 400;
-    case 2:  if (aver==AGTCOS) return 1100; 
+    case 2:  if (game_aver==AGTCOS) return 1100; 
       else return 900; /* 700? */
     case 3:return 900;
     case 4:return 1500;
@@ -67,7 +66,7 @@ long cmdcnt(int ver,int aver)
 
 }
 
-long cmdsize(void)
+static long cmdsize(void)
 {
   int i;
   long size;
@@ -82,7 +81,7 @@ long cmdsize(void)
 extern long dictstrptr, dictstrsize;
 
 
-void printopt(char *s, char opt)
+static void printopt(char *s, char opt)
 {
   static int x;
   if (s==NULL) {x=0;return;}
@@ -97,7 +96,7 @@ void printopt(char *s, char opt)
 }
 
 
-void nprintopt(char *s, char opt)
+static void nprintopt(char *s, char opt)
 {
   if (opt==1) opt=0; 
   else if (opt==0) opt=1;
@@ -105,7 +104,7 @@ void nprintopt(char *s, char opt)
 }
 
 
-void info_out(void)
+static void info_out(void)
 {
   integer creatcnt;
   long tmp;
@@ -214,17 +213,17 @@ void info_out(void)
 
 /* Doprint=0 ==>don't print, = 1: do print unless size 0,
    =2: print regardless */
-void print_descr(char *name,descr_ptr dp, int doprint)
+static void print_descr(char *name,descr_ptr d, int doprint)
 {
   int j;
   descr_line *txt;
 
   if (doprint==0) return;
-  if (doprint==1 && dp.size==0) return;
+  if (doprint==1 && d.size==0) return;
   
-  printf("%s (%ld,%ld)\n",name,dp.start,dp.size);
+  printf("%s (%ld,%ld)\n",name,d.start,d.size);
   if (agx_file && !AGX_DESC) return;
-  txt=read_descr(dp.start,dp.size);
+  txt=read_descr(d.start,d.size);
   if (txt!=NULL)
     for(j=0;txt[j]!=NULL;j++)
       printf("%s\n",txt[j]);
@@ -232,7 +231,7 @@ void print_descr(char *name,descr_ptr dp, int doprint)
 }
 
 
-void dump_attr(int t, int objnum)
+static void dump_attr(int t, int objnum)
      /* t=0 for room, 1 for noun, 2 for creature */
      /* objnum is the object index */
 {
@@ -271,7 +270,7 @@ void dump_attr(int t, int objnum)
   
 
 
-void print_slist(slist sp)
+static void print_slist(slist sp)
 {
   while(syntbl[sp]!=0) {
     printf("%s",dict[syntbl[sp++]]);
@@ -279,24 +278,14 @@ void print_slist(slist sp)
   }
 }
 
-rbool badname(uchar *s)
-{
-  if (aver>=AGTME10 || !no_badobj) 
-    return 0; /* ME games shouldn't have gaps. */
-  for(;*s!=0;s++)
-    if (*s<32) return 1;
-  return 0;
-}
-
  
-void rooms_out(void)
+static void rooms_out(void)
 {
   long i,j;
 
   printf("\nRoom List:");
   for(i=0;i<maxroom-first_room+1;i++)
     {
-      /* if (badname((uchar*)room[i].name)) continue;*/
       if (room[i].unused) continue;
       printf("\nROOM %ld:%-15s",i+first_room,room[i].name);
       if (room[i].oclass!=0) 
@@ -336,14 +325,13 @@ void rooms_out(void)
     }
 }
 
-void nouns_out(void)
+static void nouns_out(void)
 {
   long i;
 
   printf("\n\nNoun List:");
   for(i=0;i<maxnoun-first_noun+1;i++)
     {
-      /*      if (badname((uchar*)noun[i].shortdesc)) continue; */
       if (noun[i].unused) continue;
       printf("\n\nNOUN %ld:%s %s",i+first_noun,dict[noun[i].adj],
 	     dict[noun[i].name]);
@@ -406,13 +394,12 @@ void nouns_out(void)
     }
 }
 
-void creat_out(void)
+static void creat_out(void)
 {
   int i;
   printf("\n\nCreature List:");
   for(i=0;i<maxcreat-first_creat+1;i++)
     {
-      /*      if (badname((uchar*)creature[i].shortdesc)) continue;*/
       if (creature[i].unused) continue;
       printf("\nCREATURE: %d:%s %s",i+first_creat,
 	     dict[creature[i].adj],dict[creature[i].name]);
@@ -483,7 +470,7 @@ static void print_message_range(int msg1,int msg2)
   }
 }
 
-void cmd_codes_out(integer *clist,int cnt)
+static void cmd_codes_out(integer *clist,int cnt)
 {
   int ip,j;
   const opdef *opdata;
@@ -534,7 +521,7 @@ void cmd_codes_out(integer *clist,int cnt)
 
 
 
-void raw_cmd_codes_out(integer *clist,int cnt)
+static void raw_cmd_codes_out(integer *clist,int cnt)
 {
   int j,col;
 
@@ -559,7 +546,7 @@ void print_tos(void)
   printf("TOS"); /* Reference to the Top of Stack */
 }
 
-void commands_out(void)
+static void commands_out(void)
 {
   int i, v, a;
   word w;
@@ -628,7 +615,7 @@ void commands_out(void)
 }
 
 
-void strings_out(void)
+static void strings_out(void)
 {
   int i;
   printf("\n\nStrings:\n");
@@ -639,7 +626,7 @@ void strings_out(void)
   printf("\n");
 }
 
-void msg_out(void)
+static void msg_out(void)
 {
   int i;
   char s[50];
@@ -652,7 +639,7 @@ void msg_out(void)
 }
 
 
-void stdmsg_out(void)
+static void stdmsg_out(void)
 {
   int i;
   char s[50];
@@ -668,7 +655,7 @@ void stdmsg_out(void)
   }
 }
 
-void syn_out(void)
+static void syn_out(void)
 {
   int i;
   int num_verb;
@@ -686,7 +673,7 @@ void syn_out(void)
   }
 }
 
-void prep_out(void)
+static void prep_out(void)
 {
   int i;
   if (num_prep==0) return;
@@ -698,7 +685,7 @@ void prep_out(void)
   }
 }
 
-void dict_out(void)
+static void dict_out(void)
 {
   int i;
 
@@ -708,7 +695,7 @@ void dict_out(void)
 }
 
 
-void propstr_out(long ptr, long cnt)
+static void propstr_out(long ptr, long cnt)
 {
   int i;
   printf("%ld[%ld]",ptr,cnt);
@@ -719,7 +706,7 @@ void propstr_out(long ptr, long cnt)
 }
 
 
-void propetc_out(void)
+static void propetc_out(void)
 {
   int i;
   if (proptable) {
@@ -765,7 +752,7 @@ void propetc_out(void)
 
 rbool end_cmd_options;
 
-void helpmsg(void)
+static void helpmsg(void)
 {
   printf("Syntax: agtout <options> <game name>\n");
   printf("Options:\n");
@@ -774,7 +761,6 @@ void helpmsg(void)
   printf("-i Print basic diagnostic information\n");
   printf("-d Print out dictionary\n");
   printf("-m Dump messages\n");
-  printf("-o Try to avoid printing 'undefined' objects.\n");
   printf("-s Show all possible messages printed out by RandomMessage.\n");
   printf("-q Quick RandomMessage printout (only show actual arguments).\n");
   printf("-u Leave commands unsorted.\n");
@@ -790,7 +776,7 @@ static rbool setarg(char **optptr)
   return 1;
 }
 
-void parse_options(char *opt,char *next)
+static void parse_options(char *opt,char *next)
 {
   if (opt[0]=='-' && opt[1]==0)   /* -- */
     {end_cmd_options=1;return;}
@@ -809,7 +795,6 @@ void parse_options(char *opt,char *next)
       case 'q': quick_rndmsg=setarg(&opt);break;
       case 'm': printmsg=setarg(&opt);break;
       case 'i': DIAG=setarg(&opt);break;
-      case 'o': no_badobj=setarg(&opt); break;
       case 'a': interp_arg=setarg(&opt);
 	  if (interp_arg)  RAW_CMD_OUT=0;
 	  break;

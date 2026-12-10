@@ -1603,7 +1603,7 @@ gagt_compare_special_line (const char *compare, const gagt_lineref_t line)
    * Return true if the lengths match, and the real line data (excluding
    * indent and outdent) also matches, ignoring case.
    */
-  return strlen (compare) == line->real_length
+  return strlen (compare) == (size_t) line->real_length
          && gagt_strncasecmpuni (line->buffer.data + line->indent,
                               compare,
                               line->real_length) == 0;
