@@ -153,7 +153,7 @@ static word add_dic1(uchar *buff, int n)
   char nbuff[100];
 
   int i;
-  if (n>100) n=100;
+  if (n>(int)sizeof(nbuff)-1) n=sizeof(nbuff)-1;
   for(i=0;i<buff[0] && i<n;i++)
     nbuff[i]=buff[i+1];
   nbuff[i]=0;
@@ -1124,7 +1124,7 @@ static word readdict(genfile fd)
 static slist readslist(genfile fd)  /* Read in synonym list line */
 {
   slist start_ptr;
-  char nbuff[50];
+  char nbuff[sizeof(linebuffer)]; /* add_dict() keeps 48 characters */
   int j,k;
 
   start_ptr=synptr;
