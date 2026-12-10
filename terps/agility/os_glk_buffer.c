@@ -79,7 +79,7 @@ gagt_string_append (gagt_stringref_t buffer, glui32 *string,
    * Find the size we'll need from the line buffer to add this string,
    * and grow buffer if necessary.
    */
-  length = strlen_uni (string);
+  length = gagt_strlen_uni (string);
   if (length == 0)
     return;
   for (bytes = buffer->allocation; bytes < (buffer->length + length) * sizeof(glui32); )
@@ -134,7 +134,7 @@ gagt_get_string_indent (const gagt_stringref_t buffer)
 
   indent = 0;
   for (index = 0;
-       index < buffer->length && isspace (buffer->data[index]);
+       index < buffer->length && gagt_uni_isspace (buffer->data[index]);
        index++)
     indent++;
 
@@ -188,7 +188,7 @@ gagt_is_string_hyphenated (const gagt_stringref_t buffer)
 
       if (buffer->data[last] == '-')
         {
-          if (isalpha (buffer->data[last - 1]))
+          if (gagt_uni_isalpha (buffer->data[last - 1]))
             is_hyphenated = TRUE;
         }
     }

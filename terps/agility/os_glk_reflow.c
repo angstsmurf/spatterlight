@@ -477,7 +477,9 @@ static const char * const GAGT_COMMON_PUNCTUATION = ".!?";
  *    - a line where all characters have some form of AGT text attribute
  *      set (blinking, fixed width font, or emphasis),
  *    - a line where each alphabetical character is uppercase.
- * Typically, this describes room and other miscellaneous header lines.
+ * Box-drawing characters count as uppercase, so a frame or a rule line
+ * stands out too.  Typically, this describes room and other miscellaneous
+ * header lines.
  */
 static int
 gagt_line_is_standout (const gagt_lineref_t line)
@@ -495,7 +497,7 @@ gagt_line_is_standout (const gagt_lineref_t line)
        index < line->buffer.length - line->outdent; index++)
     {
       gagt_attrset_t attribute_set;
-      unsigned char character;
+      glui32 character;
 
       gagt_unpack_attributes (line->buffer.attributes[index], &attribute_set);
       character = line->buffer.data[index];
@@ -509,9 +511,10 @@ gagt_line_is_standout (const gagt_lineref_t line)
         all_formatted = FALSE;
 
       /* Count upper and lower case characters. */
-      if (islower (character))
+      if (gagt_uni_islower (character))
         lower_count++;
-      else if (isupper (character))
+      else if (gagt_uni_isupper (character)
+               || gagt_uni_is_box_drawing (character))
         upper_count++;
     }
 
@@ -648,11 +651,11 @@ gagt_has_punctuation_run (gagt_lineref_t first_line)
       for (index = line->indent;
            index < line->buffer.length - line->outdent && !is_table; index++)
         {
-          int character;
+          glui32 character;
           character = line->buffer.data[index];
 
           /* Test this character for punctuation. */
-          if (ispunct (character))
+          if (gagt_uni_ispunct (character))
             {
               /*
                * Increment the count for this character, and note that
@@ -715,10 +718,10 @@ gagt_has_space_run (gagt_lineref_t first_line)
            index < line->buffer.length - line->outdent && !is_table;
            index++)
         {
-          int character;
+          glui32 character;
           character = line->buffer.data[index];
 
-          if (isspace (character))
+          if (gagt_uni_isspace (character))
             {
               count++;
               is_table = (count >= GAGT_THRESHOLD);
@@ -1279,11 +1282,6 @@ gagt_hyphen_word_in (const char *const table[], const char *word, int prefix)
   return FALSE;
 }
 
-static int
-gagt_hyphen_is_alpha (glui32 c)
-{
-  return c < 128 && isalpha ((int) c);
-}
 
 /*
  * Copy the length letters at data, lower cased, into half; return FALSE if
@@ -1318,13 +1316,13 @@ gagt_line_keeps_hyphen (const gagt_lineref_t line,
   hyphen = line->indent + line->real_length - 1;
   for (start = hyphen; start > line->indent; start--)
     {
-      if (!gagt_hyphen_is_alpha (data[start - 1]))
+      if (!gagt_uni_isalpha (data[start - 1]))
         break;
     }
 
   /* A compound that already has a hyphen, "hack-and-", keeps this one. */
   if (start > line->indent + 1 && data[start - 1] == '-'
-      && gagt_hyphen_is_alpha (data[start - 2]))
+      && gagt_uni_isalpha (data[start - 2]))
     return TRUE;
 
   /*
@@ -1340,7 +1338,7 @@ gagt_line_keeps_hyphen (const gagt_lineref_t line,
   end = next_line->indent + next_line->real_length;
   for (index = next_start; index < end; index++)
     {
-      if (!gagt_hyphen_is_alpha (next_data[index]))
+      if (!gagt_uni_isalpha (next_data[index]))
         break;
     }
 
@@ -1353,7 +1351,7 @@ gagt_line_keeps_hyphen (const gagt_lineref_t line,
 
   /* More of a compound, "black-" and "and-white", keeps the hyphen too. */
   if (index + 1 < end && next_data[index] == '-'
-      && gagt_hyphen_is_alpha (next_data[index + 1]))
+      && gagt_uni_isalpha (next_data[index + 1]))
     return TRUE;
 
   if (!gagt_hyphen_get_half (data + start, hyphen - start,
@@ -1363,7 +1361,7 @@ gagt_line_keeps_hyphen (const gagt_lineref_t line,
     return FALSE;
 
   /* A capital after a lower case letter starts a word: "Anglo-Saxon". */
-  if (islower ((int) data[hyphen - 1]) && isupper ((int) next_data[next_start]))
+  if (gagt_uni_islower (data[hyphen - 1]) && gagt_uni_isupper (next_data[next_start]))
     return TRUE;
 
   /*

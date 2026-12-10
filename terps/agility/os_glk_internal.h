@@ -269,6 +269,13 @@ extern int gagt_replacement_enabled,
 void gagt_fatal (const char *string);
 void *gagt_malloc (size_t size);
 void *gagt_realloc (void *ptr, size_t size);
+int gagt_uni_isspace (glui32 c);
+int gagt_uni_isalpha (glui32 c);
+int gagt_uni_ispunct (glui32 c);
+int gagt_uni_isupper (glui32 c);
+int gagt_uni_islower (glui32 c);
+int gagt_uni_is_box_drawing (glui32 c);
+glui32 gagt_strlen_uni (const glui32 *s);
 int gagt_strncasecmpuni (const glui32 *s1, const char *s2, size_t n);
 void gagt_debug (const char *function, const char *format, ...);
 
@@ -285,7 +292,6 @@ void gagt_status_notify (void);
 void gagt_status_redraw (void);
 void gagt_status_in_delay (int inside_delay);
 void gagt_status_cleanup (void);
-glui32 strlen_uni (glui32 *s);
 
 /* os_glk_style.c */
 void gagt_coerce_fixed_font (int coerce);

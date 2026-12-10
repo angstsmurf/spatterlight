@@ -109,6 +109,71 @@ gagt_realloc (void *ptr, size_t size)
 
 
 /*
+ * gagt_uni_isspace() ... gagt_uni_islower()
+ *
+ * <ctype.h> tests for a Unicode code point.  They answer for ASCII only
+ * and are false above 0x7F, where the <ctype.h> functions are undefined
+ * or depend on the locale.
+ */
+int
+gagt_uni_isspace (glui32 c)
+{
+  return c < 0x80 && isspace ((int) c);
+}
+
+int
+gagt_uni_isalpha (glui32 c)
+{
+  return c < 0x80 && isalpha ((int) c);
+}
+
+int
+gagt_uni_ispunct (glui32 c)
+{
+  return c < 0x80 && ispunct ((int) c);
+}
+
+int
+gagt_uni_isupper (glui32 c)
+{
+  return c < 0x80 && isupper ((int) c);
+}
+
+int
+gagt_uni_islower (glui32 c)
+{
+  return c < 0x80 && islower ((int) c);
+}
+
+/*
+ * gagt_uni_is_box_drawing()
+ *
+ * TRUE for the box-drawing, block and shade characters (U+2500 to U+259F)
+ * that code page 437 games draw frames and rules with.
+ */
+int
+gagt_uni_is_box_drawing (glui32 c)
+{
+  return c >= 0x2500 && c <= 0x259F;
+}
+
+
+/*
+ * gagt_strlen_uni()
+ *
+ * strlen() for a zero-terminated UTF-32 string.
+ */
+glui32
+gagt_strlen_uni (const glui32 *s)
+{
+  glui32 length = 0;
+  while (*s++)
+    length++;
+  return length;
+}
+
+
+/*
  * gagt_strncasecmpuni()
  *
  * strncasecmp() for a Glk Unicode buffer against a char string, comparing

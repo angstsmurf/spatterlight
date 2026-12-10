@@ -118,13 +118,6 @@ gagt_status_update_extended (void)
     }
 }
 
-glui32 strlen_uni(glui32 *s)
-{
-  glui32 length = 0;
-  while (*s++) length++;
-  return length;
-}
-
 static glsi32 strcmp_uni(const glui32 *s1, const glui32 *s2)
 {
   /* Compares the terminators too, so "ABC" and "ABCD" differ. */
@@ -181,8 +174,8 @@ gagt_status_update (void)
            * current status window width if necessary, then try adding a
            * second line if extended status enabled.
            */
-          print_width = width < strlen_uni (gagt_status_buffer)
-                        ? width : strlen_uni (gagt_status_buffer);
+          print_width = width < gagt_strlen_uni (gagt_status_buffer)
+                        ? width : gagt_strlen_uni (gagt_status_buffer);
           glk_put_buffer_uni (gagt_status_buffer, print_width);
 
           if (gagt_extended_status_enabled)
@@ -242,7 +235,7 @@ gagt_status_print (void)
 
   /* Save the details of the printed status buffer. */
   free (gagt_status_buffer_printed);
-  glui32 length = (strlen_uni (gagt_status_buffer) + 1) * sizeof(glui32);
+  glui32 length = (gagt_strlen_uni (gagt_status_buffer) + 1) * sizeof(glui32);
   gagt_status_buffer_printed = gagt_malloc (length);
   memcpy(gagt_status_buffer_printed, gagt_status_buffer, length);
 }

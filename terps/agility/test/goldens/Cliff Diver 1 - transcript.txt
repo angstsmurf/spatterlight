@@ -749,7 +749,11 @@ There are open doorways to the north and to the west, and hallway to the east.
 
 > w
 [ Sixth floor: Atrium                                  Score: 60  Moves: 110 ]
-The west half of the room is planting area, with several rows of plants seeded in a moist soil. The plants range from four to twenty feet in height, growing small four-fingered, finely toothed leaves, and greenish-yellow flowers. ┌───────────────────────────────────────────────────────────────┐ │ Cannabis sativa (Annual) ∙ Family: Mulberry ∙ Origin: Siberia │ (plant label) └───────────────────────────────────────────────────────────────┘ Holy Mother of Maui!  This is the illegal connection I've been searching for. Zamboni's been cultivating profits from a successful gardening business; providing the world's street-nurseries with home-grown marijuana.
+The west half of the room is planting area, with several rows of plants seeded in a moist soil. The plants range from four to twenty feet in height, growing small four-fingered, finely toothed leaves, and greenish-yellow flowers.
+┌───────────────────────────────────────────────────────────────┐
+│ Cannabis sativa (Annual) ∙ Family: Mulberry ∙ Origin: Siberia │ (plant label)
+└───────────────────────────────────────────────────────────────┘
+Holy Mother of Maui!  This is the illegal connection I've been searching for. Zamboni's been cultivating profits from a successful gardening business; providing the world's street-nurseries with home-grown marijuana.
 
 > s
 [ Sixth floor: Atrium, South                           Score: 60  Moves: 111 ]
@@ -805,9 +809,11 @@ There are open doorways to the north and to the west, and hallway to the east.
 
 > n
 [ Sixth Floor: North Storage                           Score: 60  Moves: 119 ]
-There are several wooden cabinets in here, each with a stamped metal label. ┌─────────────┐┌─────────────┐┌─────────────┐┌─────────────┐┌─────────────┐
+There are several wooden cabinets in here, each with a stamped metal label.
+┌─────────────┐┌─────────────┐┌─────────────┐┌─────────────┐┌─────────────┐
 │∙CNVAS FABRC∙││∙GRDEN TOOLS∙││∙SWING EQUIP∙││∙PTTNG MXTUR∙││∙SPRNK HEADS∙│
-└─────────────┘└─────────────┘└─────────────┘└─────────────┘└─────────────┘ We'll have to trust the labels. Everything in here's locked up tight.
+└─────────────┘└─────────────┘└─────────────┘└─────────────┘└─────────────┘
+We'll have to trust the labels. Everything in here's locked up tight.
 
    There's a vending machine built into the north wall.
       There's a bill slot. (in the machine)
@@ -894,7 +900,11 @@ There are open doorways to the north and to the west, and hallway to the east.
 
 > w
 [ Sixth floor: Atrium                                  Score: 60  Moves: 134 ]
-The west half of the room is planting area, with several rows of plants seeded in a moist soil. The plants range from four to twenty feet in height, growing small four-fingered, finely toothed leaves, and greenish-yellow flowers. ┌───────────────────────────────────────────────────────────────┐ │ Cannabis sativa (Annual) ∙ Family: Mulberry ∙ Origin: Siberia │ (plant label) └───────────────────────────────────────────────────────────────┘ Holy Mother of Maui!  This is the illegal connection I've been searching for. Zamboni's been cultivating profits from a successful gardening business; providing the world's street-nurseries with home-grown marijuana.
+The west half of the room is planting area, with several rows of plants seeded in a moist soil. The plants range from four to twenty feet in height, growing small four-fingered, finely toothed leaves, and greenish-yellow flowers.
+┌───────────────────────────────────────────────────────────────┐
+│ Cannabis sativa (Annual) ∙ Family: Mulberry ∙ Origin: Siberia │ (plant label)
+└───────────────────────────────────────────────────────────────┘
+Holy Mother of Maui!  This is the illegal connection I've been searching for. Zamboni's been cultivating profits from a successful gardening business; providing the world's street-nurseries with home-grown marijuana.
 
 > s
 [ Sixth floor: Atrium, South                           Score: 60  Moves: 135 ]

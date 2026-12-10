@@ -1833,11 +1833,14 @@ Inside, you see the following:
 > read first page
 [ Spell Room                                          Score: 197  Moves: 314 ]
                     To Find and Destroy Ye Olde Witch:
-                  ───────────────────────────────────── 1) This book must be in your possession. 2) You must be holding the Magic Orb called "Witchfinder". 3) You must be carrying a sprig of Devilblood herb. 4) Then utter the magic word "OWATTAGOOSIAM".
+                  ─────────────────────────────────────
+   1) This book must be in your possession. 2) You must be holding the Magic Orb called "Witchfinder". 3) You must be carrying a sprig of Devilblood herb. 4) Then utter the magic word "OWATTAGOOSIAM".
 
 > read second page
 [ Spell Room                                          Score: 197  Moves: 315 ]
-To Rescue a Royal Person from A Kidnapping: ─────────────────────────────────────────────────── 1) The kidnapper must be disposed of suitably.
+                 To Rescue a Royal Person from A Kidnapping:
+           ───────────────────────────────────────────────────
+            1) The kidnapper must be disposed of suitably.
             2) Hold a snowflake, then ki.. ... ....
 
 At this point the writing becomes smudged and illegible, trailing off the bottom of the page.
