@@ -2,7 +2,11 @@
 #
 #   make                build build/agil_glk (the shipping Glk port on CheapGlk)
 #   make walkthroughs   replay every winning walkthrough and diff the transcripts
-#   make check          the same (the suite needs the corpus; see GAMES.md)
+#   make check          the walkthroughs, then toolscheck (both need the corpus;
+#                       see GAMES.md)
+#   make toolscheck     run agtout, agt_ifid and agt2agx (../Makefile.tools) on
+#                       a few games and compare MD5 sums with goldens/tools.md5
+#   make toolsbless     re-record goldens/tools.md5
 #   make bless          re-record every golden transcript
 #   make asan           AddressSanitizer build, then replay every walkthrough
 #   make gamescheck     verify games/ against games.manifest.tsv
@@ -10,7 +14,8 @@
 #   make gamescompile   build the source-only games with the DOS AGT compiler
 #
 # The interpreter is built from the same sources and with the same defines as
-# the Xcode "agility" target (GLK, __unix, GARGLK), plus
+# the Xcode "agility" target (GLK, __unix, GARGLK, SPATTERLIGHT; the last is
+# what selects the port's pictures and music), plus
 # harness/os_glk_headless.c, which supplies what CheapGlk lacks, wraps
 # agt_input, and switches on determinism (erkyrath_random seeded 1234) and
 # script-key handling.
@@ -68,8 +73,17 @@ $(B) $(B)/asan:
 $(CHEAP)/libcheapglk.a:
 	$(MAKE) -C $(CHEAP)
 
-walkthroughs check: $(B)/agil_glk
+walkthroughs: $(B)/agil_glk
 	sh harness/run_walkthroughs.sh
+
+check: walkthroughs
+	sh harness/run_tools.sh
+
+toolscheck:
+	sh harness/run_tools.sh
+
+toolsbless:
+	sh harness/run_tools.sh --bless
 
 bless: $(B)/agil_glk
 	sh harness/run_walkthroughs.sh --bless
@@ -92,4 +106,4 @@ gamescompile:
 clean:
 	rm -rf $(B)
 
-.PHONY: all walkthroughs check bless asan gamescheck gamesfetch gamescompile clean
+.PHONY: all walkthroughs check toolscheck toolsbless bless asan gamescheck gamesfetch gamescompile clean

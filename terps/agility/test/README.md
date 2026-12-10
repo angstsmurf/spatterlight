@@ -10,6 +10,7 @@ make gamescompile      # once: build the 19 source-only games (needs DOSBox-X)
 make gamesfetch        # once: download the rest of the corpus (see GAMES.md)
 make check             # replay every walkthrough, diff every transcript
 make asan              # the same under AddressSanitizer + UBSan
+make toolscheck        # agtout, agt_ifid, agt2agx against goldens/tools.md5
 sh harness/run_walkthroughs.sh --only cosmo          # just some games
 sh harness/run_walkthroughs.sh --bless --only cosmo  # re-record their goldens
 sh harness/run_walkthroughs.sh --win-only            # win markers, no diffs
@@ -27,6 +28,8 @@ sh harness/run_walkthroughs.sh --win-only            # win markers, no diffs
 | `LOG.md` | engine bugs and runtime behaviour found while deriving the walkthroughs, oldest first |
 | `harness/games.sh` | the table: label, game file, title, win marker, status |
 | `harness/run_walkthroughs.sh` | plays the table, checks marker + transcript |
+| `harness/run_tools.sh` | runs the three tools of `../Makefile.tools` on ten games; `make check` runs it after the walkthroughs |
+| `goldens/tools.md5` | MD5 sums of those tool outputs (the outputs hold game text, so only sums are committed) |
 | `harness/os_glk_headless.c` | links the shipping Glk port (`../os_glk*.c`) against CheapGlk |
 | `logs/` | command logs of games played by hand (MDThief, Shades of Gray); not part of the suite |
 | `build/` | `agil_glk` and its objects (gitignored) |
@@ -34,8 +37,8 @@ sh harness/run_walkthroughs.sh --win-only            # win markers, no diffs
 ## The interpreter under test
 
 `build/agil_glk` is the Spatterlight build of AGiliTy with CheapGlk in place
-of the app: the same sources and the same `GLK`, `__unix`, `GARGLK` defines as
-the Xcode `agility` target, and the real Glk port (`os_glk.c` and the
+of the app: the same sources and the same `GLK`, `__unix`, `GARGLK`, `SPATTERLIGHT`
+defines as the Xcode `agility` target, and the real Glk port (`os_glk.c` and the
 `os_glk_*.c` files) -- not a stand-in -- linked with `harness/os_glk_headless.c`.  That wrapper stubs the few
 garglk/Spatterlight calls CheapGlk lacks and, before `main`, sets
 

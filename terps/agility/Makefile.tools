@@ -9,6 +9,9 @@
 #   agt2agx   converts a raw AGT game to the single-file AGX format.
 #
 #   make -f Makefile.tools            all three, into build/ (gitignored)
+#   make -C test toolscheck           run them on ten games and compare
+#                                     the outputs' MD5 sums with
+#                                     test/goldens/tools.md5
 #   build/agt_ifid <game.d$$> [more games...]
 #
 # Built with -DGLK to select the SAME file layer as the Spatterlight app, so

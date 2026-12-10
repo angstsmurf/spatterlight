@@ -10,7 +10,8 @@
  * app runs.  The status window is the one thing that cannot appear: CheapGlk
  * refuses a text grid, and the port already copes with having none.
  *
- * Built with the defines of the Xcode "agility" target: GLK, __unix, GARGLK.
+ * Built with the defines of the Xcode "agility" target: GLK, __unix, GARGLK
+ * and SPATTERLIGHT (which selects the port's pictures and music).
  * os_glk_input.c alone is compiled with agt_input renamed to
  * gagt_harness_agt_input, so that the agt_input below can wrap it.
  */
