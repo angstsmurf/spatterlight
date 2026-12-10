@@ -1649,7 +1649,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
 	readtext(fda1,userstr[i]); /* This is just a guess-- should be 
 				 tested. */
     } else {
-      for(i=0;i<maxpix;i++) pix_name[i]=0;
+      for(i=0;i<MAX_PIX;i++) pix_name[i]=0;
       maxpict=maxpix=maxsong=maxfont=0;
     }
   if ((aver==AGT135 || aver==0) && isnum(fda1)) return AGT183;

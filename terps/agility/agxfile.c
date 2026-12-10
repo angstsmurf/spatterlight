@@ -1053,7 +1053,9 @@ int read_agx(fc_type fc, rbool diag)
   maxpict=index[23].numrec;
   pictlist=read_recblock(NULL,FT_STR,index[23].numrec,index[23].file_offset,
 		     index[23].blocksize);
-  maxpix=index[24].numrec;
+  /* agx_write gives blocks 16 and 24 the same count; never let the
+     PIX file list raise the clamped count of block 16. */
+  if (index[24].numrec<maxpix) maxpix=index[24].numrec;
   pixlist=read_recblock(NULL,FT_STR,index[24].numrec,index[24].file_offset,
 		     index[24].blocksize);
   maxfont=index[25].numrec;
