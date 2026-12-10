@@ -33,7 +33,6 @@
       (everything that is read in from the game file).
     Variables not read in from the game file but used internally
       by the AGiliTy interpreter are declared in interp.h.
-    Magx specific things are in comp.h.
 */
 
 /* Headers used by by all of the modules or by this header file */
@@ -247,7 +246,7 @@ typedef struct {
 /* This is the data type for opcode correction entries */
 /*   These are used to translate the opcodes from the various versions */
 /*   to a uniform internal format. */
-/*   The actual translation tables built with this are in agtdata.c */
+/*   The actual translation tables built with this are in gamedata.c */
 typedef struct {
   integer told,tnew;  /* Old and new values. */
 } cmd_fix_rec;

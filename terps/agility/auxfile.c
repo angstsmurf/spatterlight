@@ -19,7 +19,7 @@ int title_credits;  /* How the original runner ends the title; see read_ttl() */
 
 /* ------------------------------------------------------------------- */
 /* Purity flag initialization                                          */
-/*    Logically, these belong in agtdata.c, but I wanted to keep them  */
+/*    Logically, these belong in gamedata.c, but I wanted to keep them */
 /*    near the CFG reading routines.                                   */
 /* ------------------------------------------------------------------- */
 /*   The following are AGT 'purity' flags; they turn off features of */

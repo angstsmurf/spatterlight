@@ -59,9 +59,22 @@
  disassemble.c
   --Metacommand debugging output
 
- os_<name>.c
-  --low level input/output
-  --other platform dependent code
+ classicsave.c
+  --saves in the text format of the original DOS runtimes
+
+ klaus.c, klausend.c
+  --Klaustrophobia's three parts played as one game, and its epilogue
+
+ dutch.c
+  --the Dutch runtime's verbs, grammar words and messages (Querido)
+
+ agtread.c, agxfile.c, gamedata.c, auxfile.c, filename.c
+  --reading the game files (AGT and AGX), the dictionary and the
+    secondary files; shared with the tools in Makefile.tools
+
+ os_glk*.c
+  --the Glk port: low level input/output, text layout, status line,
+    pictures and music.  os_glk_internal.h lists its files.
 */
 
 
@@ -276,7 +289,7 @@ static void build_verbmenu(void)
 #define opt(s) (strcasecmp(optstr[0],s)==0)
 
 /* These are the interpreter specific options; this is called
-   from cfg_option in agtdata.c. */
+   from cfg_option in auxfile.c. */
 void agil_option(int optnum,char *optstr[], rbool setflag, rbool lastpass)
 {
   if (opt("ibm_char")) fix_ascii_flag=!setflag;
@@ -378,8 +391,6 @@ static void tokenise(char *buff)
        words, so '.' could be a letter or punctuation-- we have to examine
        context to figure out which. */
     if (buff[k]=='.' && PURE_DOT) 
-      /* Note: check_dot is in agtdata.c, since it needs to access
-	 internal implementation details of the dictionary */
       punctuation=check_dot(in_text[ipc],j,buff+k+1);
     else 
       punctuation=(buff[k]==',' || buff[k]==';' || buff[k]=='.');

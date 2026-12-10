@@ -756,4 +756,4 @@ glkunix_startup_code (glkunix_startup_t * data)
 
   return gagt_startup_code (data->argc, data->argv);
 }
-#endif /* _unix */
+#endif /* __unix || GARGLK */

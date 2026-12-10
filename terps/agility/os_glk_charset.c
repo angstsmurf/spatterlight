@@ -19,7 +19,12 @@
  */
 
 /*
- * os_glk_charset.c -- Code page 437 to ISO 8859 Latin-1 and Unicode translations.
+ * os_glk_charset.c -- Code page 437 to Unicode and ISO 8859 Latin-1.
+ *
+ * Text for the screen goes out as Unicode (gagt_cp_to_uni, through
+ * CP437_to_Unicode).  The Latin-1 table below is still used where bytes
+ * are needed: the transcript file (gagt_cp_to_iso) and typed input, which
+ * is mapped back to code page 437 before the game sees it (gagt_iso_to_cp).
  */
 
 #include "os_glk_internal.h"

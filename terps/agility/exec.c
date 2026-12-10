@@ -29,7 +29,7 @@ word realverb=0; /* Name of current verb. (normally ~= input[vp])*/
 /* ------------------------------------------------------------------- */ 
 /* High level output functions, used for printing messages, error      */
 /* messages, and everything else. They call the direct output functions */
-/* in interface.c The reason they're in runverb.c is that they need to */
+/* in interface.c. They're here rather than there because they need to */
 /* access item info in order to fill in the blanks */
 
 

@@ -564,7 +564,7 @@ static void exec_action(int opc,int arg1,int arg2)
     case ACT_SetTime:curr_time=normalize_time(arg1); break;
     case ACT_AddToTime:add_time(arg1);break; 
     case ACT_SetDeltaTime:delta_time=arg1;break;
-      /* 1037 and 1038 are subroutine commands */
+      /* DoSubroutine and Return are handled by run_metacommand */
     case ACT_GetNOUN:get_obj(dobj);break;
     case ACT_WearNOUN:it_move(dobj,LOC_WORN);break;
     case ACT_DropNOUN:drop_obj(dobj);break;
@@ -617,7 +617,7 @@ static void exec_action(int opc,int arg1,int arg2)
       safecontloop(i,j,loc+first_room)
 	if (it_group(i)) it_move(i,arg1);
       break; 
-      /* 1062 is RedirectTo */
+      /* RedirectTo is handled further down, with the ending tokens */
     case ACT_RandomMessage:msgout(get_random(arg1,arg2),1);break;
     case ACT_ShowContents:show_contents(arg1);break;
     case ACT_OpenIt: case ACT_CloseIt: case ACT_LockIt: case ACT_UnlockIt: 
@@ -747,9 +747,8 @@ static void exec_action(int opc,int arg1,int arg2)
     case ACT_TurnAttrOff: setattr(arg1,arg2,0); break; /* Clear */
     case ACT_PushProp: push_stack(getprop(arg1,arg2));break;
     case ACT_PopProp: setprop(arg1,arg2,pop_stack());break;
-      /* 1149, 1150 handled by run_metacommand */
-      /* 1151 is EndDisambig */
-      /* 1152 is XRedirect */
+      /* Goto and OnFailGoto are handled by run_metacommand; EndDisambig
+	 and XRedirect further down, with the ending tokens */
     case ACT_CopyString: rstrncpy(userstr[arg1-1],userstr[arg2-1],81);break; 
     case ACT_UpcaseString: setcase(userstr[arg1-1],1); break;
     case ACT_DowncaseString: setcase(userstr[arg1-1],0);break;

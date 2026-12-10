@@ -3,103 +3,42 @@
 /* This program may be redistributed under the terms of the
    GNU General Public License, version 2; see agility.h for details. */
 /*
-   This file contains most of the configuration information
-      including the platform-dependent #define statements 
-   It's in three major sections:
-     --Platform specific defines for various platforms, each 
-       surrounded by "#ifdef <platform>" and "#endif" 
-     --Various defaults
-     --Filename extensions     
+   Build configuration.  AGiliTy once had an arm here for each platform it
+   ran on; every build in this repository (the interpreter, the app's
+   importer and the tools in Makefile.tools) is the Glk one, so only its
+   settings are left.  upstream/porting.txt describes the old scheme. */
 
-   Ideally, a port to a new platform should only need to modify this
-    file, the makefile, os_<whatever>.c, and possibly filename.c.  (In
-    practice, you may also need to tweak the the high-level I/O code
-    in interface.c or the memory-allocation code in util.c.  If you
-    find yourself needing to do more than that, get in touch with me.)  */
+/* fix_ascii: 1 to translate the IBM character set in the core, 0 not to.
+   The Glk port translates code page 437 itself, in os_glk_charset.c. */
+#define fix_ascii	0
 
-/* ------------------------------------------------------------------- */
-/* PLATFORM SPECIFIC DEFINITIONS, ETC. */
-/*  See porting.txt for more information.  Every build in this      */
-/*  repository (the interpreter, the app's importer and the tools in */
-/*  Makefile.tools) defines GLK; the other platforms' arms are gone. */
-/* Things you can currently define: */
-/*    fix_ascii: 1=translate IBM character set, 0=don't */
-/*    DA1,DA2,...DA6,DSS,pTTL: file name extensions for the various AGT 
-            files */
-/*   BUFF_SIZE is the maximum size of the buffer to use when reading
-       in files. Regardless, it will be made no bigger than the file 
-       being read in and no smaller than the record size; thus setting
-       it to 0 will cause the smallest buffer to always be used and
-       setting this to 1MB will in practice always use a buffer the
-       sizs of the file. It defaults to 32K */
-/*   CBUF_SIZE is the maximum size of the buffer used for reading in 
-       the Master's Edition DA6 files; the size of the buffer in bytes
-       is twice this value (since an individual token is two bytes long). */
-/*   DESCR_BUFFSIZE is the maximum size of the description text block before
-       the interpreter will read it from disk rather than storing it in 
-       memory during play. At the moment this only affects AGX games;
-       original AGT games always use the disk. */
-/*   HASHBITS determines the size of the hash table: (2^HASHBITS)*sizeof(word);
-       the hash table must be at least as large as the dictionary.
-       In practice this means HASHBITS should be at least 12;
-       this is the current default. */
-/*   MAXSTRUC The maximum size (in chars) which a single data structure can
-       be on this platform. This defaults to 1MB (i.e. no limit for 
-       practical purposes). In practice I know of no game files that
-       require any structures bigger than about 30K.  */
-/*   PORTSTR Is the string describing this particular port.
-        e.g. #define PORTSTR "OrfDOS Port by R.J. Wright" */ 
-/* ------------------------------------------------------------------- */
-
-
-/*
- * The Glk port is very similar to plain ASCII, to give it the best
- * chance at success on multiple Glk platforms.  The only basic change
- * is to turn off IBM character translations; Glk works in ISO 8859
- * Latin-1, which can offer slightly closer translation of the IBM
- * code page 437 characters that the simpler mappings in the core
- * AGiliTy code.  The Glk port (os_glk_charset.c) handles the translations.
- * strcasecmp(), strncasecmp() and strdup() are POSIX, so can be assumed
- * to exist.
- */
-#ifdef GLK  
+/* BUFF_SIZE is the largest buffer to use when reading in files.  It is
+   never made bigger than the file being read nor smaller than one record,
+   so 0 always uses the smallest buffer. */
 #define BUFF_SIZE	0
+
+/* CBUF_SIZE is the size, in tokens, of the buffer for reading Master's
+   Edition DA6 files; each token is two bytes. */
 #define CBUF_SIZE	(5000L)
-#define fix_ascii	0		/* os_glk_charset.c does translations. */
-#define MAXSTRUC	(1024L*1024L)	/* 32Kb is too small for several
-					   games (including Soggy). */
-#define PORTSTR		"Glk version"	/* Identify ourselves discreetly. */
-#define fnamecmp	strcasecmp	/* Case insensitive filename compare. */
-#endif
 
+/* MAXSTRUC is the largest single data structure, in bytes.  32K is too
+   small for several games (Soggy among them). */
+#define MAXSTRUC	(1024L*1024L)
 
-/* ------------------------------------------------------------------- */
-/* DEFAULTS FOR "PLATFORM SPECIFIC" DEFINES */
-/* ------------------------------------------------------------------- */
+/* DESCR_BUFFSIZE is the largest description text block kept in memory;
+   bigger ones are read from disk during play.  This affects AGX games
+   only; original AGT games always use the disk. */
+#define DESCR_BUFFSIZE 0
 
-#ifndef fix_ascii
-#define fix_ascii 1  /* Translate IBM character set by default */
-#endif
+/* HASHBITS sets the dictionary hash table to (2^HASHBITS) entries; it must
+   be at least as large as the dictionary. */
+#define HASHBITS 13   /* 8K entries */
 
-#ifndef BUFF_SIZE
-#define BUFF_SIZE (32L*1024L)  /* 32K */
-#endif /* BUFF_SIZE */
+/* PORTSTR names this port. */
+#define PORTSTR		"Glk version"
 
-#ifndef MAXSTRUC
-#define MAXSTRUC (1024L*1024L)
-#endif
-
-#ifndef DESCR_BUFFSIZE
-#define DESCR_BUFFSIZE 0  /* Always load descriptions from disk */
-#endif
-
-#ifndef HASHBITS
-#define HASHBITS 13   /* 8K entries in hash table */
-#endif /* HASHBITS */
- 
-#ifndef fnamecmp   /* Used to compare filenames */
-#define fnamecmp strcmp
-#endif
+/* fnamecmp compares file names; case-insensitive here. */
+#define fnamecmp	strcasecmp
 
 
 /* ---------------------------------------------------------------------- */

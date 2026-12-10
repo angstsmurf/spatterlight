@@ -54,7 +54,6 @@ static char *getname(int inum)
 
 
 static void print_special_obj(int i)
-     /* This is called by the disassembler in agtdbg.c */
      /* i=0 NOUN, 1 OBJECT, 2 NAME */
 {
   int dval;

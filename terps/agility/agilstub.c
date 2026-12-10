@@ -1,4 +1,4 @@
-/*  agilcomp.c-- Stubs for routines defined in agil but   */
+/*  agilstub.c-- Stubs for routines defined in agil but   */
 /*    refered to elsewhere.                               */
 /* Copyright (C) 1996-1999,2001  Robert Masenten          */
 /* This program may be redistributed under the terms of the

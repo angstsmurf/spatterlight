@@ -9,7 +9,7 @@
 /* This file contains variables and data structures used  
     by the interpreter but not read in from the gamefile.
    For the rest of the data structures, see agility.h and
-    agtdata.c */
+    gamedata.c */
 
 #ifndef global
 #define uagt_defined_global

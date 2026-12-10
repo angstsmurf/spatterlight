@@ -30,24 +30,8 @@
 			     program's stack size). */
 
 
-/*
-
-scan_metacommand
- -2=end of cycle, something happened (disambiguation only)
-  0=end of this cycle   (disambig: end of cycle, nothing happened)
-  1=end of all commands (disambig: end of cycle, nothing happened)
-  2=end of turn         (disambig: nothing happened) 
-
-run_metacommand
-    0 to go on to next metacommand, 
-    1 to stop running metacommands,  and 
-    2 to end the turn. 
-    3 indicates that redirection has just occured 
-    4 indicates a subcall has just occured.
-    5 to go on to next metacommand after a return has occured.
-    -2 means we're doing disambiguation and just hit an action token. 
-
-*/
+/* scan_metacommand and run_metacommand return a meta_result; see
+   exec.h for what each value means. */
 
 
 /* ====================================================================*/

@@ -129,7 +129,7 @@ static const uchar agt18_statmode[]={0,4,3,1};
 /*-------------------------------------------------------------------------*/
 /* Utilities to convert strings, do ASCII translation, etc. and to add     */
 /*   words to the dictionary (the actual dictionary routines are in        */
-/*   agtdata.c; these routines here are just wrappers that prepare words   */
+/*   gamedata.c; these routines here are just wrappers that prepare words  */
 /*   to be added).                                                         */
 /*-------------------------------------------------------------------------*/ 
 

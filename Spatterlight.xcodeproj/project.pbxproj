@@ -2644,7 +2644,7 @@
 		965031DA09F29EE10083E64E /* os_none.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = os_none.c; path = upstream/os_none.c; sourceTree = "<group>"; };
 		965031DB09F29EE10083E64E /* os_termcap.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = os_termcap.c; path = upstream/os_termcap.c; sourceTree = "<group>"; };
 		965031DC09F29EE10083E64E /* parser.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = parser.c; sourceTree = "<group>"; };
-		965031DD09F29EE10083E64E /* porting.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = porting.txt; sourceTree = "<group>"; };
+		965031DD09F29EE10083E64E /* porting.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = porting.txt; path = upstream/porting.txt; sourceTree = "<group>"; };
 		965031DE09F29EE10083E64E /* readme.agility */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = readme.agility; sourceTree = "<group>"; };
 		965031DF09F29EE10083E64E /* readme.dos */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = readme.dos; path = upstream/readme.dos; sourceTree = "<group>"; };
 		965031E009F29EE10083E64E /* readme.glk */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = readme.glk; sourceTree = "<group>"; };

@@ -248,8 +248,7 @@ agt_puts (const char *cp_string)
       curr_x += length;
 
       /*
-       * Convert the buffer from IBM cp 437 to Glk's ISO 8859 Latin-1, and
-       * add string and packed text attributes to the current line buffer.
+       * Convert the buffer from IBM cp 437 to Unicode, and add string and packed text attributes to the current line buffer.
        */
       iso_string = gagt_malloc ((length + 1) * sizeof(glui32));
       gagt_cp_to_uni ((const unsigned char *)cp_string, (glui32 *)iso_string);

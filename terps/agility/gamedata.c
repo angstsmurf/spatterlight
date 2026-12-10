@@ -633,7 +633,7 @@ void init_dict(void)
   num_auxcomb=0;
 }
 
-/* This is called by agttest.c */
+/* This is also called by agtout */
 void build_verblist(void)
 {
   int i;
