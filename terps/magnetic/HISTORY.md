@@ -1471,7 +1471,9 @@ tracing build of `emu.c`:
     SndLink's guesses, not read from the original programs; the instrument
     samples (`Piano`, `Violin`, `Tuba`, …) are not used, the app's MIDI
     synthesizer plays the tunes; a tune does not resume after an
-    autorestore; the temporary file is not removed.
+    autorestore. The temporary file is in glkimp's session folder, which
+    goes when the interpreter exits (since 2026-12-10; before, it stayed
+    in `$TMPDIR`, as the icon file did).
   - The title music of the early Amiga releases is another thing: a player
     of its own in the front program (`c1`, `j1`, `f1`, `Pawn16`; not in
     `guild1` or Myth's `m1`), "Title music by John Molloy", with a

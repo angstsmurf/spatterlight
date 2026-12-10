@@ -34,6 +34,10 @@
 
 #if defined (SPATTERLIGHT)
 #include "glkimp.h"
+/* glkimp's per-session temp folder (glkimp/fileref.m), removed with
+   everything in it at glk_exit(); "" until gettempdir() has made it. */
+extern char tempdir[];
+extern void gettempdir (void);
 #endif
 
 /*

@@ -39,9 +39,14 @@ gms_sound_register (char *path, size_t path_size, const char *pattern,
 
   if (!path[0])
     {
-      const char *folder = getenv ("TMPDIR");
+      const char *folder;
       int descriptor;
 
+      /* glkimp's session folder, which goes when the interpreter exits */
+      gettempdir ();
+      folder = tempdir;
+      if (!folder[0])
+        folder = getenv ("TMPDIR");
       if (!folder || !folder[0])
         folder = "/tmp";
       snprintf (path, path_size, "%s%s%s", folder,

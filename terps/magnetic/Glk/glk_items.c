@@ -386,9 +386,14 @@ gms_icon_register (const type8 *png, glui32 length)
 
   if (!gms_icon_path[0])
     {
-      const char *folder = getenv ("TMPDIR");
+      const char *folder;
       int descriptor;
 
+      /* glkimp's session folder, which goes when the interpreter exits */
+      gettempdir ();
+      folder = tempdir;
+      if (!folder[0])
+        folder = getenv ("TMPDIR");
       if (!folder || !folder[0])
         folder = "/tmp";
       snprintf (gms_icon_path, sizeof (gms_icon_path),
