@@ -913,9 +913,9 @@ static rbool redir_narrows_grammar(cmd_rec *cmd1, cmd_rec *cmd2)
   /* If we *are* using the new extension, we can just use that info */
   if (cmd2->objcmd==-1) {
     if (cmd1->objcmd!=-1) return 1;
-    if (cmd1->prep==-1) {
+    if (cmd2->prep==-1) {
       if (cmd1->prep!=-1) return 1;
-      if (cmd2->nouncmd==-1 && cmd1->objcmd!=-1) return 1; 
+      if (cmd2->nouncmd==-1 && cmd1->nouncmd!=-1) return 1;
     }
   }
   if (nomatch_aware) return 0; /* If we are using nomatch, don't need
