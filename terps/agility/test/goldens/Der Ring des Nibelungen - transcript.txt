@@ -263,7 +263,8 @@ Suddenly, you hear a piercing cry, and instinctively look upward to see two huge
 "Ignore him, he's lying!" cries the other. "Am not!" "Am too!" "Am not!" "Liar!" "Liar!"
 
 Gradually, their speech fades in the distance.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Forest Path                                           Score: 70  Moves: 42 ]
 You stand in a tiny clearing of sorts in a dense forest; tall

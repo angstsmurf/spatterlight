@@ -29,12 +29,12 @@ You will find many things to do over the weekend.  You will need to make decisio
 
 You live in the International House (sometimes called "Little Tokyo").  You have two roommates -- one American (Dave) and one from Lithuania (Zardok).
 
-     You are very fortunate to be in Newark, Delaware  --  one of
-the Middle Atlantic's great centers of culture.
-          --- HIT ANY KEY ---
+You are very fortunate to be in Newark, Delaware  --  one of the Middle Atlantic's great centers of culture.
+
+[Press any key...]
 
 [ Joe's Class                                             Score: 0  Moves: 0 ]
-It is Friday morning.  You are in your listening/speaking class in room 213 of the Methodist Church.  Your teacher, Joe, is explaining your homework assignment for next Monday.  You are to give a fiveminute presentation to the class.  Each student will be given a piece of paper with a different topic.
+It is Friday morning.  You are in your listening/speaking class in room 213 of the Methodist Church.  Your teacher, Joe, is explaining your homework assignment for next Monday.  You are to give a five-minute presentation to the class.  Each student will be given a piece of paper with a different topic.
 
 Type number (1) when it says WHAT NOW?  Then press ENTER.
 
@@ -149,7 +149,9 @@ You are back in your apartment now.  That was a great movie.  You tell your room
 
 You don't know what to do tonight.  You tell Dave that you're thinking of going to the party at the Unitarian Fellowship and ask him if he would like to go along.  Dave gives you a funny look. He says he would rather sit by the window and watch the grass grow outside.
 
-(1)  Go to the Unitarian Fellowship party on Orchard Road. (2)  Stay home the rest of the night. (3)  Go to the Lead Balloon night club on Main Street to dance and drink.
+     (1)  Go to the Unitarian Fellowship party on Orchard Road.
+     (2)  Stay home the rest of the night.
+     (3)  Go to the Lead Balloon night club on Main Street to dance and drink.
 
 > 3
 [ Lead Balloon                                           Score: 0  Moves: 15 ]
@@ -169,7 +171,8 @@ It is 11:45 Saturday morning.  It's time to get out of bed. "What a night!"  you
 You are eating breakfast, actually lunch, because you slept until 12 noon.  Your American roommate, Dave, is going to the Christiana Mall and asks you if you want to go along.  He has a car.
 
      (1)  Go to Christiana Mall with Dave.
-     (2)  Go to the laundromat to do your laundry. (3)  Go to the library to write your essay on "Day's Wait" for you writing class.
+     (2)  Go to the laundromat to do your laundry.
+     (3)  Go to the library to write your essay on "Day's Wait" for you writing class.
 
 > 1
 [ Christiana Mall                                        Score: 0  Moves: 18 ]
@@ -291,13 +294,18 @@ You sleep all day because you feel hung over from all the partying.
 [ Sunday Evening                                         Score: 0  Moves: 34 ]
 You get up and now it's Sunday afternoon about 5 o'clock.  Dave and Zardok are watching TV. You still feel tired, and your head is killing you.  You have to get up in the morning to give your speech.  Now you have to make a decision.
 
-(1)  I practiced my speech Friday night with Marmaduke. (2)  I practiced my speech Friday night with Dave. (3)  I practiced my speech Saturday with Dave and Zardok. (4)  I haven't practiced my speech at all, but I will now. (5)  I haven't practiced my speech at all, and I'm too tired to do so now.
+     (1)  I practiced my speech Friday night with Marmaduke.
+     (2)  I practiced my speech Friday night with Dave.
+     (3)  I practiced my speech Saturday with Dave and Zardok.
+     (4)  I haven't practiced my speech at all, but I will now.
+     (5)  I haven't practiced my speech at all, and I'm too tired to do so now.
 
 > 1
 [ Ready for speech                                       Score: 0  Moves: 35 ]
 You have already practiced your speech and feel that you can do a fairly good job tomorrow.
 
-(1)  Go back to bed without practicing the speech any more. (2)  Practice your speech tonight a little bit more with Dave and Zardok.
+     (1)  Go back to bed without practicing the speech any more.
+     (2)  Practice your speech tonight a little bit more with Dave and Zardok.
 
 > 1
 [ Monday morning                                         Score: 0  Moves: 36 ]

@@ -40,12 +40,9 @@ Now, sitting in the helicopter approaching the island, doubts begin to crowd you
 
 Your sudden feelings of hope are dashed as you make the final approach to the island.  The volcano referred to as active in the telegram has obviously erupted.  The island is difficult to see through the clouds of black ash.  Lava flows have already covered approximately one-third of the small island.  Jeffries, your pilot, tells you he's ready to set down in the clearing.  It is apparent you are not going to have time for a long visit.  As the helicopter sets down, you look at your watch and tell Jeffries to return to the clearing in exactly 12 hours.  Much more time than that, and there won't be a safe place for a pick-up.
 
-    As you watch the helicopter rise above the tropical growth, you wonder
-about the professor--since he wasn't here to meet you, maybe he's already
-left the island.  From the sounds of the volcano in the distance, you begin
-to also wonder if 12 hours was too much time...
-          --- HIT ANY KEY ---
+As you watch the helicopter rise above the tropical growth, you wonder about the professor--since he wasn't here to meet you, maybe he's already left the island.  From the sounds of the volcano in the distance, you begin to also wonder if 12 hours was too much time...
 
+[Press any key...]
 e
 
 [ Clearing in the Jungle                                  Score: 0  Moves: 0 ]

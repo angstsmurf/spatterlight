@@ -25,9 +25,9 @@ The surf and cliffs fade from sight............
 
 You awake to find yourself in your living room,lying on the couch.  Your cat, Klaus, is chewing and pulling on your hair.  Static is hissing from the TV, as the screen flickers on a station long off the air.  You look at your watch and realize that it is 3 AM.
 
-You must have fallen asleep on the couch right after you got home from work,
-and settled down to read the newspaper.
-          --- HIT ANY KEY ---
+You must have fallen asleep on the couch right after you got home from work, and settled down to read the newspaper.
+
+[Press any key...]
 
 [ Living Room                                             Score: 0  Moves: 1 ]
 You are in the living room of your apartment.  There is a couch here and
@@ -410,17 +410,9 @@ Dave responds -
 
 The Adventure Game Toolkit is designed to allow you to create and play your own text adventure games.  Once created, your adventure games can be shared with and enjoyed by others -- even if they do not have a copy of the Adventure Game Toolkit themselves.
 
-The Adventure Game Toolkit (AGT) began life as a program by Mark Welch called
-the Generic Adventure Game System (GAGS).  Using GAGS it was possible for the
-non-programmer to develop complete adventure games using a fixed (but
-relatively large) vocabulary of action verbs.  David Malmberg took GAGS and
-made a number of enhancements including the ability to customize the
-vocabulary and to program complex conditional tests and a rich assortment of
-actions and messages using a special metalanguage (designed specifically for
-writing adventure games).  The current Adventure Game Toolkit combines the
-best features of both approaches to enable the user to create two distinct
-levels of adventure games:
-          --- HIT ANY KEY ---
+The Adventure Game Toolkit (AGT) began life as a program by Mark Welch called the Generic Adventure Game System (GAGS).  Using GAGS it was possible for the non-programmer to develop complete adventure games using a fixed (but relatively large) vocabulary of action verbs.  David Malmberg took GAGS and made a number of enhancements including the ability to customize the vocabulary and to program complex conditional tests and a rich assortment of actions and messages using a special metalanguage (designed specifically for writing adventure games).  The current Adventure Game Toolkit combines the best features of both approaches to enable the user to create two distinct levels of adventure games:
+
+[Press any key...]
 
     (1)  Standard Level games that require no programming experience
          (honestly!), only a fertile imagination.  These Standard Level games
@@ -1811,10 +1803,9 @@ She trots off down the aaisle to prepare for landing.
 
 [Press any key...]
 
-The CAAptain comes on the PAA to tell everyone to prepare for landing and then
-arrival.  Before you know it, the plane is parked at the gate and you are
-being carried along in a stream of passengers heading up the jetway....
-          --- HIT ANY KEY ---
+The CAAptain comes on the PAA to tell everyone to prepare for landing and then arrival.  Before you know it, the plane is parked at the gate and you are being carried along in a stream of passengers heading up the jetway....
+
+[Press any key...]
 
 [ AArrival Lounge                                     Score: 151  Moves: 258 ]
 This is an AArrival Lounge at DFW.  There is a rebooking desk to the east
@@ -2422,7 +2413,8 @@ AANDI ??? (or is it CAANDI ?)  NO, it's AANDI ! It was Andrew, but now he (she?)
 Boy, when these guys say makeover, they mean MAKEOVER ....
 
 The little light above your seAAt goes off.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Your Seat in the plAAne                             Score: 186  Moves: 342 ]
 
@@ -2968,9 +2960,9 @@ armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
    There is a leather bag under the seat in front of you.
    There is an empty seat next to you.
 
-The CAAptain comes on the PAA to tell everyone to prepare for landing.
-The plAAne touches down and begins to taxi to the gate.
-          --- HIT ANY KEY ---
+The CAAptain comes on the PAA to tell everyone to prepare for landing. The plAAne touches down and begins to taxi to the gate.
+
+[Press any key...]
 
 The Flight AAtendAAnt begins to announce gate information for those making connections with other flights.
 
@@ -2992,9 +2984,9 @@ She takes a deep breath -
 
                                     - AAnd thAAnk you for flying AAlied
 
-The plane arrives at the gate and you are being carried along in a stream of
-passengers heading up the jetway....
-          --- HIT ANY KEY ---
+The plane arrives at the gate and you are being carried along in a stream of passengers heading up the jetway....
+
+[Press any key...]
 
 [ Arrival Gate                                        Score: 256  Moves: 427 ]
 You have arrived at Chicago's O'Hare Airport, said to be the busiest in the
@@ -3226,9 +3218,9 @@ Your captor, who introduces himself as the Ralph, explains that during SPWA tour
   WHICH BADGE INDICATES THE MEMBERS OBLIGATED TO TELL THE TRUTH ?
 
 red
-Incredible - you got it right.  Of course, any idiot could have figured that
-out.....
-          --- HIT ANY KEY ---
+Incredible - you got it right.  Of course, any idiot could have figured that out.....
+
+[Press any key...]
 
 A disagreement breaks out further up the aisle.  As you and Ralph arrive on the scene, one of the SPWA members is accusing some of the others of having spilled his cocktail.  The accuser is wearing a red badge, but all five of the accused are wearing green badges.  The accused are named Fran, Stan, Ann, Dan and Nan.
 
@@ -3256,9 +3248,9 @@ You question the suspects.  Each makes three statements, two of which are true, 
   WHO SPILLED THE DRINK ?
 
 stan
-Incredible - you got it right.  Of course, any idiot could have figured that
-out.....
-          --- HIT ANY KEY ---
+Incredible - you got it right.  Of course, any idiot could have figured that out.....
+
+[Press any key...]
 
 The flight AAtendAAnt comes by in teAArs.
 
@@ -3280,9 +3272,9 @@ Given the following statements from the four (who are all wearing red badges)
   WHO ORDERED THE BEER ?
 
 fred
-Incredible - you got it right.  Of course, any idiot could have figured that
-out.....
-          --- HIT ANY KEY ---
+Incredible - you got it right.  Of course, any idiot could have figured that out.....
+
+[Press any key...]
 
      - One last challenge - Ralph tells you - If you can straighten out
        Bambi, we'll not only make you an honorary member, we'll give you
@@ -3404,7 +3396,8 @@ The cabbie says
 ... but through the magic of fishophonia you understand that he really said -
 
                  - You don't happen to have a spare babel fish, do you ?
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ In a Taxi                                           Score: 376  Moves: 474 ]
 
@@ -3535,7 +3528,8 @@ In a matter of minutes, a beatific grin spreads over the baby's face.  He looks
 almost cherubic.  He starts to gurgle and coo and watch little things in the
 air that nobody else can see.........  A cheer goes up from the surviving
 passengers and, by popular acclaim, you are promoted to FIRST CLASS !!!
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ In First Class                                      Score: 421  Moves: 486 ]
 This is the first class section of the plane.  The seats are upholstered in
@@ -3564,7 +3558,8 @@ But, just in case you forgot, just this once....
                                               1033 Benito Ave
                                               Pacific Grove, Ca. 93950
 Keep those cards and letters coming .....
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 You settle back into your cushy First Class seat and have a free First Class cocktail.  You get a soft First Class pillow and fall deep into a First Class sleep ....
 
@@ -3619,41 +3614,49 @@ security gate to the west is closed.
 The custom's agent points to the sign on the wall and asks for your bag.
 
 > give bag to agent
-You put all your things on the table.  The agent begins to sort through your
-belongings.  He opens your bag and empties it on the table.  After searching
-the bag, he returns it to you.
-          --- HIT ANY KEY ---
+You put all your things on the table.  The agent begins to sort through your belongings.  He opens your bag and empties it on the table.  After searching the bag, he returns it to you.
+
+[Press any key...]
 
 He opens your wallet, empties it, searches it and returns it to you.
-          --- HIT ANY KEY ---
 
-He looks at your Maxit Card, runs it through a hidden card reader, checks your
-available credit and returns the card to you.
-          --- HIT ANY KEY ---
+[Press any key...]
+
+He looks at your Maxit Card, runs it through a hidden card reader, checks your available credit and returns the card to you.
+
+[Press any key...]
 
 He looks in your checkbook, snickers at the balance and returns it to you.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He reads the game show letter and returns it to you.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He counts your money and returns it to you.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He looks at the ticket and returns it to you.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He examines your AAirpAAss and returns it to you.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He looks at the rental coupon and returns it to you.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He checks your ID badge and returns it to you.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He looks at the battery pack and returns it to you.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 You have arrived at California Customs.  There is a long table here.  The
 security gate to the west is closed.
@@ -3675,9 +3678,9 @@ YorK and Newark, but he doesn't listen to you.
                - Just be glad you ain't the 5th one.  We strip search every
                  fifth passenger, ya know -
 
-He gestures for you to proceed through the gate and you decide to go before he
-changes his mind and asks you to take off your clothes......
-          --- HIT ANY KEY ---
+He gestures for you to proceed through the gate and you decide to go before he changes his mind and asks you to take off your clothes......
+
+[Press any key...]
 
 [ Intermission                                        Score: 500  Moves: 496 ]
 Well, you finally made it to LA
@@ -4172,7 +4175,8 @@ They all line up by the door to the north.  Loni turns back to you -
           - Sorry, at least the Squealers are better than the group that
             shows up for Let's Do a Deal.  Tuesdays are a real madhouse
             around here with all those idiots in chicken suits !!!
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ MG Studios Lobby                                    Score: 575  Moves: 572 ]
          -  Anyway, here's your hotel reservation.  Go south out of the
@@ -4590,7 +4594,8 @@ She runs your Maxit card through a card reader, fills out the slip and you sign 
               - Thank you.
 
 She gives you your card back.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Styling Booth                                       Score: 600  Moves: 637 ]
 A stylist comes out from one of the little booths.  Seeing your outfit, she knows exactly what kind of hair style you need.   She whisks you off to her little booth and begins to pour various cosmetilogical chemicals all over your hair.  After what seems like hours, she finally presents you with a mirror to see the finished product.
@@ -4725,7 +4730,8 @@ The scout looks at you.
            - You in the chicken suit. you're in
 
 He directs you into the studio
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Studio 4                                            Score: 600  Moves: 661 ]
 You walk into Studio 4.  There are lots of people here in the audience.  An usher shows you to an aisle seat near the front of the studio.  The warm up act is just ending......
@@ -4794,7 +4800,8 @@ Mounty's assistant opens the little box ...
      ..... It's a GENUINE GOLD WATCH WITH DIAMOND AND RUBY NUMERALS !!!!
 
 Applause signs flash all over the studio
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Mounty tells you -
 
@@ -4816,7 +4823,8 @@ Mounty's assistant opens the big box on the stage...
        .... It's $10,000 IN BLUE SHIP STOCKS !!!!
 
 Applause signs flash all over the studio
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Mounty tells you -
 
@@ -4838,7 +4846,8 @@ Mounty's assistant opens the bigger box on the stage...
        .... It's A POSITION AS CEO OF A MAJOR MULTINATIONAL CORPORATION !!!
 
 Applause signs flash all over the studio
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Mounty tells you -
 
@@ -4861,7 +4870,8 @@ Mounty's assistant opens the biggest box on the stage...
                             WHERE YOU WOULD HAVE BEEN ACCLAIMED AS KING !!!
 
 Applause signs flash all over the studio
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Mounty says - Let's see what you WON .....
 
@@ -4878,7 +4888,8 @@ Mounty laughs....
 But don't worry nobody goes away empty handed.  Here's a gift certificate to the Vapid Bassoon salon and $100 in cash just for being a good sport.
 
 Applause signs flash all over the studio
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ MG Studios Lobby                                    Score: 610  Moves: 666 ]
 The theme music swells...
@@ -4914,7 +4925,8 @@ Noting that you are a fellow female, she says -
 
 Yes or no?  y
 Do you know what men consider as a seven course meal ?
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Employees Only                                      Score: 611  Moves: 669 ]
 A hot dog and a six-pack !
@@ -5230,10 +5242,9 @@ Johnny begins calling out names -
            - Thelma Turnhammer COME ON DOWN . Fenster Gunbucket COME ON DOWN.
              Mildred Swump COME ON DOWN and Consuela Feinstein COME ON DOWN !!
 
-As the people hear their names, they scream and shout and jump out of their
-seats to run down to Contestant's Row, trampling anyone foolish enough to get
-in the way.
-          --- HIT ANY KEY ---
+As the people hear their names, they scream and shout and jump out of their seats to run down to Contestant's Row, trampling anyone foolish enough to get in the way.
+
+[Press any key...]
 
 Johnny introduces the first prize for the contestants' bids
 
@@ -5258,11 +5269,9 @@ Hal opens the envelope with the Actual Manufacturer's Suggested Retail Price -
 
 Consuela jumps up and down and screams.  The applause signs flash.
 
-Consuela plays a game which looks like The Old Shell Game.  She has to give
-Hal $5.00 every time she wants to look under one of the shells to see if it
-is covering the key to the Catamaran.  She not only loses the Catamaran, she
-also loses $25.00
-          --- HIT ANY KEY ---
+Consuela plays a game which looks like The Old Shell Game.  She has to give Hal $5.00 every time she wants to look under one of the shells to see if it is covering the key to the Catamaran.  She not only loses the Catamaran, she also loses $25.00
+
+[Press any key...]
 
 [ Studio 2                                            Score: 626  Moves: 723 ]
 The producer signals for a commercial break.  When they come back, Hal says -
@@ -5275,9 +5284,9 @@ Johnny calls out -
 Nobody jumps up to run to the stage and all the audience members start looking around for Bubba..
 
 > scream
-You scream, shout and jump out of your seat and run down to Contestant's Row,
-trampling anyone foolish enough to get in the way.
-          --- HIT ANY KEY ---
+You scream, shout and jump out of your seat and run down to Contestant's Row, trampling anyone foolish enough to get in the way.
+
+[Press any key...]
 
 [ Studio 2                                            Score: 626  Moves: 724 ]
 Johnny introduces the next prize for the contestants' bids
@@ -5689,10 +5698,9 @@ There is a reception desk in the middle of the lobby.
 Loni checks the taping schedule and tells you will not be on today, but to come back tomorrow.
 
 > show permit to guard
-You show your permit to the guard and he escorts you back to the green room
-for Squeal of Fortune.  You are really looking forward to this show, because
-the game is so easy and there are a lot of big money prizes !!!
-          --- HIT ANY KEY ---
+You show your permit to the guard and he escorts you back to the green room for Squeal of Fortune.  You are really looking forward to this show, because the game is so easy and there are a lot of big money prizes !!!
+
+[Press any key...]
 
 An MG staffer takes all your thing and locks them up for you.  The other two contestants are here, too.  Neither of them look particularly bright, so you feel really good about your chances to be the BIG WINNER for the day....
 
@@ -5780,9 +5788,9 @@ Wanna smiles her famous smile.
           - No, Matt, the country. Just read the cue -- Oh, I'm not supposed
             to say that part, huh ?
 
-Wanna smiles her famous smile as Matt signals her to take her place by her
-letter board.
-          --- HIT ANY KEY ---
+Wanna smiles her famous smile as Matt signals her to take her place by her letter board.
+
+[Press any key...]
 
 Matt turn to the contestants.
 
@@ -5798,7 +5806,8 @@ Merlina smiles and the audience applauds
                maker with a nationally known dairy company !
 
 Nikos smiles and the audience applauds
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
              - Our third contestant is Bubba Bubbakolis from San Jose ... ?
 
@@ -5807,7 +5816,8 @@ Nikos smiles and the audience applauds
              - San Jose, the suburb of Sparta.  Welcome, Bubba...
 
 You smile and the audience applauds
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Squeal of Fortune Set                               Score: 666  Moves: 789 ]
 Matt turns back to the audience
@@ -5922,7 +5932,8 @@ Matt says -
              - Congratulations, Nikos.  That's the answer.  You win $9500 !
 
        Wanna smiles her famous smile ... The audience applauds wildly !!!
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Squeal of Fortune Set                               Score: 666  Moves: 791 ]
 After a commercial break, Matt turns back to the audience
@@ -6014,7 +6025,8 @@ Matt says -
              - Congratulations, Merlina.  That's the answer.  You win $3000 !
 
        Wanna smiles her famous smile ... The audience applauds wildly !!!
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Squeal of Fortune Set                               Score: 666  Moves: 793 ]
 After a commercial break, Matt turns back to the audience
@@ -6437,7 +6449,8 @@ Drive is seen, but not heard, to the west.
 
 > show certificate to babs
 You show the certificate to the babs.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Styling Booth                                       Score: 696  Moves: 841 ]
 A stylist comes out from one of the little booths.  Seeing your outfit, she knows exactly what kind of hair style you need.   She whisks you off to Vapid Bassoon's personal booth and begins to pour various cosmetilogical chemicals all over your hair.  After what seems like hours, Vapid makes his appearance. He takes out his personal gold scissors and his personal silver comb.  A hush falls over the entire salon.  Every breath is held, every movement stayed.....
@@ -7712,27 +7725,29 @@ PLEASE NOTE: Due to current international tensions, agents will be diligent in t
                  DO NOT ATTEMPT TO BRIBE CUSTOMS AGENTS
 
 > give leather bag to agent
-You put all your things on the table.  The agent begins to sort through your
-belongings.  He opens your bag and empties it on the table.  After searching
-the bag, he returns it to you.
-          --- HIT ANY KEY ---
+You put all your things on the table.  The agent begins to sort through your belongings.  He opens your bag and empties it on the table.  After searching the bag, he returns it to you.
+
+[Press any key...]
 
 He examines your ticket and returns it to you.
-          --- HIT ANY KEY ---
 
-He empties your suitcase and searches it.  He paws through your new Summer
-Fun wardrobe, dumps it back into the suitcase and returns the suitcase to you.
-          --- HIT ANY KEY ---
+[Press any key...]
+
+He empties your suitcase and searches it.  He paws through your new Summer Fun wardrobe, dumps it back into the suitcase and returns the suitcase to you.
+
+[Press any key...]
 
 He opens your wallet, empties it, searches it and returns it to you.
-          --- HIT ANY KEY ---
 
-He looks at your Maxit Card, runs it through a hidden card reader, checks your
-available credit and returns it to you.
-          --- HIT ANY KEY ---
+[Press any key...]
+
+He looks at your Maxit Card, runs it through a hidden card reader, checks your available credit and returns it to you.
+
+[Press any key...]
 
 He looks in your checkbook, sneers at the balance and returns it to you.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Mexican Customs                                     Score: 896  Moves: 970 ]
 He counts your money and tells you -
@@ -7764,7 +7779,8 @@ You decide to offer the agent $10.00  ....... Do you want to offer more ?
 
 Yes or no?  n
 You offer the agent $10.00  ..........
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He slips your money into his pocket and tells you -
 
@@ -7772,7 +7788,8 @@ He slips your money into his pocket and tells you -
                  this item, after all -
 
 He graciously returns your property.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Mexican Customs                                     Score: 916  Moves: 972 ]
 He examines your AAirpAAss and tells you -
@@ -7787,7 +7804,8 @@ You decide to offer the agent $10.00  ....... Do you want to offer more ?
 
 Yes or no?  n
 You offer the agent $10.00  ..........
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He slips your money into his pocket and tells you -
 
@@ -7795,7 +7813,8 @@ He slips your money into his pocket and tells you -
                  this item, after all -
 
 He graciously returns your property.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Mexican Customs                                     Score: 926  Moves: 973 ]
 He examines your travel mug and tells you -
@@ -7813,7 +7832,8 @@ You decide to offer the agent $20.00  ....... Do you want to offer more ?
 
 Yes or no?  n
 You offer the agent $20.00  ..........
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He slips your money into his pocket and tells you -
 
@@ -7821,7 +7841,8 @@ He slips your money into his pocket and tells you -
                  this item, after all -
 
 He graciously returns your property.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Mexican Customs                                     Score: 936  Moves: 974 ]
 He checks your ID badge and tells you -
@@ -7836,7 +7857,8 @@ You decide to offer the agent $10.00  ....... Do you want to offer more ?
 
 Yes or no?  n
 You offer the agent $10.00  ..........
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He slips your money into his pocket and tells you -
 
@@ -7844,7 +7866,8 @@ He slips your money into his pocket and tells you -
                  this item, after all -
 
 He graciously returns your property.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Mexican Customs                                     Score: 946  Moves: 975 ]
 He examines your ceramic dalmatian and tells you -
@@ -7863,7 +7886,8 @@ You decide to offer the agent $20.00  ....... Do you want to offer more ?
 
 Yes or no?  n
 You offer the agent $20.00  ..........
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He slips your money into his pocket and tells you -
 
@@ -7871,7 +7895,8 @@ He slips your money into his pocket and tells you -
                  this item, after all -
 
 He graciously returns your property.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Mexican Customs                                     Score: 956  Moves: 976 ]
 He examines your Z-Stamper and tells you -
@@ -7889,7 +7914,8 @@ You decide to offer the agent $20.00  ....... Do you want to offer more ?
 
 Yes or no?  n
 You offer the agent $20.00  ..........
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 He slips your money into his pocket and tells you -
 
@@ -7897,7 +7923,8 @@ He slips your money into his pocket and tells you -
                  this item, after all -
 
 He graciously returns your property.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 You have arrived at Mexican Customs.  There is a long table here.  There is a
 sign on the wall above the table.  The gate to the east is closed.
@@ -7914,7 +7941,8 @@ He examines everything else on the table and tells you that it is illegal to
 bring any of these items into Mexico.  He gestures for you to proceed through
 the gate and you decide to go before he changes his mind and asks you for more
 money .....
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Intermission                                        Score: 966  Moves: 976 ]
           CONGRATULATIONS !!! You finally made it through Los Angeles !!
@@ -8888,9 +8916,9 @@ into the swamp, you can glimpse a bayou winding away towards the west.
 > give chicken to alligator
 The alligator keeps coming closer, snapping it's powerful jaws open and closed.
 
-The alligator snaps the chicken up in it's powerful jaws and slithers off into
-the swamp to drown it.
-          --- HIT ANY KEY ---
+The alligator snaps the chicken up in it's powerful jaws and slithers off into the swamp to drown it.
+
+[Press any key...]
 
 (Look, you and I know that the chicken is already dead, but most alligators are not terribly bright.  Their behavior is dictated by instinctual urges, not the logical thought process that we, as humans, use to interpret our reality.  The alligator's instincts tell it that it must drag it's prey off into the water to drown, before it can be eaten.  Any logical reptile would have realized that a three day old bucket of fried grease was already dead, but as I said, alligators are notoriously slow on the uptake.  In fact, on a scale of 1 to 10 for reptilian intelligence, your average alligator might rate a 1.5.  A lot of the other reptiles like to laugh at them and tell ethnic alligator jokes behind their backs - like
 
@@ -9706,10 +9734,9 @@ One of the staff members comes by and tells you -
         - You better hurry up and get ready. Today's activity starts in
           about ten minutes -
 
-The staffer herds everyone out to the road in front of the lobby and loads
-the assembled group into one of the Club's hovercraft for the short ride to
-the burro stables.
-          --- HIT ANY KEY ---
+The staffer herds everyone out to the road in front of the lobby and loads the assembled group into one of the Club's hovercraft for the short ride to the burro stables.
+
+[Press any key...]
 
 [ Burro Stables                                     Score: 1080  Moves: 1242 ]
 You are standing in the yard of the Las Nalgas Inflamadas Burro Stables.
@@ -9735,14 +9762,16 @@ Your burro is the last one in the burro line.  Graham is riding the burro in
 front of you.  The guide on the lead burro turns to the east and all the other
 burros follow him.  The trail here is very even.
    Graham is here, mounted on a burro
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 You are riding on a burro through the scenic wilderness of Topolobampo.
 Your burro is the last one in the burro line.  Graham is riding the burro in
 front of you.  The guide on the lead burro turns to the north and all the other
 burros follow him.  The trail here is very narrow.
    Graham is here, mounted on a burro
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Lost in the Wilderness                            Score: 1085  Moves: 1244 ]
 For no apparent reason, Graham shouts -
@@ -10514,8 +10543,12 @@ You move to the back line and it's your turn to serve....
 You serve the ball ...
 
                       The ball goes over the net.
-                                              The opposition returns the ball. The ball comes back over the net. The ball lands at the very edge of the back court, but still in bounds !! The other team gets the Side Out and rotates positions. The score is PINK : 0   RED: 0
-          --- HIT ANY KEY ---
+                                              The opposition returns the ball.
+                      The ball comes back over the net. The ball lands at the very edge of the back court, but still in bounds !!
+         The other team gets the Side Out and rotates positions.
+               The score is PINK : 0   RED: 0
+
+[Press any key...]
 
 The other team serves the ball ...
                       The ball goes over the net.
@@ -10528,11 +10561,14 @@ Jessica tries a tricky shot ...
 
 You are in the back court and it's Todd's turn to serve
                The score is PINK : 0   RED: 0
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Todd serves the ball ...
-                       The ball goes into the net. The other team gets the Side Out and rotates positions. The score is PINK : 0   RED: 0
-          --- HIT ANY KEY ---
+                       The ball goes into the net. The other team gets the Side Out and rotates positions.
+               The score is PINK : 0   RED: 0
+
+[Press any key...]
 
 [ Playing Volleyball                                Score: 1100  Moves: 1372 ]
 The other team serves the ball ...
@@ -10542,8 +10578,11 @@ The ball comes to you ....
 
 > pass
                                               The opposition returns the ball.
-                      The ball comes back over the net. The ball is bobbled and it falls to the ground !! They score a point !!! The score is PINK : 0   RED: 1
-          --- HIT ANY KEY ---
+                      The ball comes back over the net.
+                 The ball is bobbled and it falls to the ground !!
+                     They score a point !!! The score is PINK : 0   RED: 1
+
+[Press any key...]
 
 The other team serves the ball ...
                       The ball goes over the net.
@@ -10555,7 +10594,8 @@ Jeannie lofts the ball high in the air ...
                The ball lands in the midst of the confused players !!
                      They score a point !!!
                The score is PINK : 0   RED: 2
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 The other team serves the ball ...
                       The ball goes over the net.
@@ -10587,14 +10627,16 @@ Todd fires a shot cross-court ...
          The ball flies straight into the players face.  It's a Facial !!
                      They score a point !!!
                The score is PINK : 0   RED: 3
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 The other team serves the ball ...
                       The ball goes out of bounds. Your team gets a Side Out and you rotate positions ...
 
 You go to the front row and Jessica is the server.
                The score is PINK : 0   RED: 3
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Playing Volleyball                                Score: 1100  Moves: 1373 ]
 Jessica serves the ball ...
@@ -10609,7 +10651,8 @@ You spike the ball over the net ...
                  The ball is bobbled and it falls to the ground !!
                       You score a point !!!
                The score is PINK : 1   RED: 3
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Playing Volleyball                                Score: 1100  Moves: 1374 ]
 Jessica serves the ball ...
@@ -10639,11 +10682,14 @@ You spike the ball over the net ...
                  The ball is bobbled and it falls to the ground !!
                       You score a point !!!
                The score is PINK : 2   RED: 3
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Jessica serves the ball ...
-                      The ball goes out of bounds. The other team gets the Side Out and rotates positions. The score is PINK : 2   RED: 3
-          --- HIT ANY KEY ---
+                      The ball goes out of bounds. The other team gets the Side Out and rotates positions.
+               The score is PINK : 2   RED: 3
+
+[Press any key...]
 
 The other team serves the ball ...
                       The ball goes over the net.
@@ -10653,7 +10699,8 @@ Cecily hammers one over the net !!!
 
 You move into the setter's position and Jeannie serves.
                The score is PINK : 2   RED: 3
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Jeannie serves the ball ...
                       The ball goes over the net.
@@ -10662,7 +10709,8 @@ Jeannie serves the ball ...
     The ball lands at the very edge of the back court, but still in bounds !!
          The other team gets the Side Out and rotates positions.
                The score is PINK : 2   RED: 3
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Playing Volleyball                                Score: 1100  Moves: 1375 ]
 The other team serves the ball ...
@@ -10672,8 +10720,10 @@ The ball comes to you ....
 
 > set
                                               The opposition returns the ball.
-                      The ball comes back over the net. The ball lands in the midst of the confused players !! They score a point !!! The score is PINK : 2   RED: 4
-          --- HIT ANY KEY ---
+                      The ball comes back over the net. The ball lands in the midst of the confused players !!
+                     They score a point !!! The score is PINK : 2   RED: 4
+
+[Press any key...]
 
 The other team serves the ball ...
                       The ball goes over the net.
@@ -10695,7 +10745,8 @@ Jeannie lofts the ball high in the air ...
     The ball lands at the very edge of the back court, but still in bounds !!
                      They score a point !!!
                The score is PINK : 2   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 The other team serves the ball ...
                       The ball goes over the net.
@@ -10705,79 +10756,92 @@ Cecily hammers one over the net !!!
 
 You are in the front line and it's Cecily's serve.
                The score is PINK : 2   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
                The ball lands in the midst of the confused players !!
                       You score a point !!!
                The score is PINK : 3   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
          The ball flies straight into the players face.  It's a Facial !!
                       You score a point !!!
                The score is PINK : 4   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
     The ball lands at the very edge of the back court, but still in bounds !!
                       You score a point !!!
                The score is PINK : 5   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
                The ball lands in the midst of the confused players !!
                       You score a point !!!
                The score is PINK : 6   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
          The ball flies straight into the players face.  It's a Facial !!
                       You score a point !!!
                The score is PINK : 7   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
     The ball lands at the very edge of the back court, but still in bounds !!
                       You score a point !!!
                The score is PINK : 8   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
     The ball lands at the very edge of the back court, but still in bounds !!
                       You score a point !!!
                The score is PINK : 9   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
     The ball lands at the very edge of the back court, but still in bounds !!
                       You score a point !!!
                The score is PINK : 10   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
     The ball lands at the very edge of the back court, but still in bounds !!
                       You score a point !!!
                The score is PINK : 11   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
                The ball lands in the midst of the confused players !!
                       You score a point !!!
                The score is PINK : 12   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
     The ball lands at the very edge of the back court, but still in bounds !!
                       You score a point !!!
                The score is PINK : 13   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
                The ball lands in the midst of the confused players !!
                       You score a point !!!
                The score is PINK : 14   RED: 5
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Cecily serves the ball ...
                The ball lands in the midst of the confused players !!
@@ -11504,7 +11568,8 @@ Biff gets up in front of the room and announces -
 
      - Well, we've really got some great costumes this year.  It was really
        a tough decision, but this is the way I have to call it.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Disco Bar                                         Score: 1135  Moves: 1493 ]
 The Yellow Yuppies come in third, the Venture Capitalists second and the AnaGrahams, with their great geek costumes, are our winners !
@@ -11958,9 +12023,9 @@ are to the southeast.  The beach extends to the north.
    The rest of your team is here.
 
 > se
-Something funny is happening ...  The clue is dissolving in your hands !
-It must have been written on transmuted paper !!!
-          --- HIT ANY KEY ---
+Something funny is happening ...  The clue is dissolving in your hands ! It must have been written on transmuted paper !!!
+
+[Press any key...]
 
 [ Ocean front cottage area                          Score: 1175  Moves: 1560 ]
 You are standing in front of one if the ocean front cottages.  The entire area
@@ -12044,9 +12109,9 @@ glass doors lead west into the Lobby.
    The rest of your team is here.
 
 > w
-Something funny is happening ...  The clue is dissolving in your hands !
-It must have been written on transmuted paper !!!
-          --- HIT ANY KEY ---
+Something funny is happening ...  The clue is dissolving in your hands ! It must have been written on transmuted paper !!!
+
+[Press any key...]
 
 [ Club Merde Lobby                                  Score: 1180  Moves: 1566 ]
 You are in the Lobby of the Topolobampo Club Merde.  It is decorated in a
@@ -12112,9 +12177,9 @@ to the north and south.  A little burro trail leads off to the west.
    There is a little white burro here.
 
 > w
-Something funny is happening ...  The clue is dissolving in your hands !
-It must have been written on transmuted paper !!!
-          --- HIT ANY KEY ---
+Something funny is happening ...  The clue is dissolving in your hands ! It must have been written on transmuted paper !!!
+
+[Press any key...]
 
 [ Lost in the Wilderness                            Score: 1185  Moves: 1573 ]
 You are lost in the scenic wilderness of Topolobampo.  Burro trails lead off
@@ -12171,9 +12236,9 @@ south is a placard announcing the hours for the Disco Bar.
    The Club Manager is standing behind the check-in desk.
 
 > se
-Something funny is happening ...  The clue is dissolving in your hands !
-It must have been written on transmuted paper !!!
-          --- HIT ANY KEY ---
+Something funny is happening ...  The clue is dissolving in your hands ! It must have been written on transmuted paper !!!
+
+[Press any key...]
 
 [ Pool                                              Score: 1190  Moves: 1580 ]
 This is the pool area.  The swimming pool is quite large.  It is tiled in
@@ -14159,9 +14224,9 @@ The guard looks at your badge and hands it back to you -
 
 The guard stamps your papers and motions you across the border.  Billie Jo hops in the drivers seat and you climb in on shot gun ...
 
-Billie Jo revs up the old rig and the two of you take off for the El Paso
-Airport.  You never knew you would be so glad to be back !!
-          --- HIT ANY KEY ---
+Billie Jo revs up the old rig and the two of you take off for the El Paso Airport.  You never knew you would be so glad to be back !!
+
+[Press any key...]
 
 [ Air Freight at El Paso Airport                    Score: 1346  Moves: 1840 ]
 You arrive at the Air Freight Depot at the El Paso airport.  Billie Jo backs the truck up to the loading dock and the airline personnel begin to off-load the piñatas.
@@ -14455,9 +14520,9 @@ This is the first class section of the plane.  The seats are upholstered in soft
 
        WAAnt some pizzAA ?
 
-You sit down and join the party.  It isn't until you are almost to San Jose
-that it occurs to you to wonder who is flying the plane ?????
-          --- HIT ANY KEY ---
+You sit down and join the party.  It isn't until you are almost to San Jose that it occurs to you to wonder who is flying the plane ?????
+
+[Press any key...]
 
 [ Gate A8                                           Score: 1351  Moves: 1879 ]
 You arrive in San Jose at 5:45 in the morning.  You're tired.  You're sleepy. You're rumpled, but you're home !!
@@ -14684,9 +14749,9 @@ The lawyer tells you -
       will revert to the Shareware Programmers Financial Aid Fund, to be used
       to establish a Text Adventure Programming Scholarship !
 
-You are truly shocked and saddened to hear of Aunt Edna's death  She was an
-eccentric old thing, but you really loved her ...
-          --- HIT ANY KEY ---
+You are truly shocked and saddened to hear of Aunt Edna's death  She was an eccentric old thing, but you really loved her ...
+
+[Press any key...]
 
 [ Study                                             Score: 1371  Moves: 1914 ]
 Robin starts to read the Will -

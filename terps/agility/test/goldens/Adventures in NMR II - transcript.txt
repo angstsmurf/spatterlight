@@ -22,7 +22,7 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-The year is 2001.  You are a research chemist working at a topsecret government laboratory high in the mountains.
+The year is 2001.  You are a research chemist working at a top-secret government laboratory high in the mountains.
 
 The earth has been invaded by powerful creatures from another galaxy.  They have the power to transform their appearance at will, which makes them very hard to recognize.  This has made security the primary key to the defense of the planet.  Despite many heroic efforts, the war is not going well at all.
 

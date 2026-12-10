@@ -32,7 +32,8 @@ come up with 1 $5.00 winner .    Suddenly the computer clicks to life ..
              The beeper beeps once ....
                 ... and the following is displayed .....
                                *
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ A dark, foreboding alley                                Score: 0  Moves: 0 ]
 You are in a dark, wet, dirty alley. The brick walls of the adjacent buildings are slimy with mold and old garbage and the stink is awful. Garbage litters the pavement and overflows from the cans and boxes.

@@ -41,7 +41,7 @@ The Pyramid of Muna (Muna) is NOT public domain or free software, but is being d
 
 Non-registered users of this software are granted a limited license to make an evaluation copy for trial use on a private non-commercial basis, for the express purpose of determining whether Muna is suitable for their needs. At the end of this trial period, the user should either register his/her copy  of Muna or discontinue using it.
 
-Registered users of Muna may use Muna on any computer, provided that Muna is used on only one computer at a time, and that the copy is not routinely used on that computer by other people.  If other people use the copy of Muna routinely, they should become registered users themselves. Registered Muna users may make archival and working copies of the Muna program disk(s) to back up their software and protect their investment. They may also make evaluation copies of Muna for trial use by nonregistered users, subject to the terms outlined above.
+Registered users of Muna may use Muna on any computer, provided that Muna is used on only one computer at a time, and that the copy is not routinely used on that computer by other people.  If other people use the copy of Muna routinely, they should become registered users themselves. Registered Muna users may make archival and working copies of the Muna program disk(s) to back up their software and protect their investment. They may also make evaluation copies of Muna for trial use by non-registered users, subject to the terms outlined above.
 
               PYRAMID OF MUNA REGISTRATION/ORDER FORM
 
@@ -113,8 +113,8 @@ digging by treasure hunters, but that it doesn't look like anyone has
 succeeded in entering the pyramid.
      Today is the day that you are supposed to meet the Chicelero in Muna.
 He has promised to take you to the ruin, for a price.  Are you ready?
-          --- HIT ANY KEY ---
 
+[Press any key...]
 g
 
 [ Hotel Room                                             Score: 15  Moves: 0 ]
@@ -369,7 +369,8 @@ You pick up the large emerald.
 
 > put emerald on pedestal
 [ Chamber with the Large Gem                           Score: 110  Moves: 33 ]
-The large gem is now back on the pedestal where it belongs. You hear the words, "Thank you!" echo inside your head.  It seems you also experience a collective sigh of relief from what must be spirits or entities who you were unaware were present. You place the emerald on the pedestal.
+  The large gem is now back on the pedestal where it belongs.
+  You hear the words, "Thank you!" echo inside your head.  It seems you also experience a collective sigh of relief from what must be spirits or entities who you were unaware were present. You place the emerald on the pedestal.
 
 > south
 [ Short North-South Passage                             Score: 95  Moves: 34 ]
@@ -518,13 +519,16 @@ Your attention is drawn directly ahead of you to the north.
 
 > talk to man
   "Greetings from the domain of Ra.
-  We have been watching your progress.  It is good that you are here.  I have something to give you, but first an introduction. I am not Ra, but its representitive.  Ra is the name given by some to one of the four primary forces of the creation.  Ra is the element of air.  It is represented in the direction north.  It is likewise associated with the air signs of the zodiac: Gemeni, Libra, and Aquarius.  I am Aquarius. Before I can give you the item you seek, you must first answer a question. On the outside of the pyramid there are four carved images.  On the north side the image contains my likeness.  When it is studied, the observer is given to feel one of the twelve great virtues: the one which I am associated with."
+  We have been watching your progress.  It is good that you are here.  I have something to give you, but first an introduction.
+  I am not Ra, but its representitive.  Ra is the name given by some to one of the four primary forces of the creation.  Ra is the element of air.  It is represented in the direction north.  It is likewise associated with the air signs of the zodiac: Gemeni, Libra, and Aquarius.  I am Aquarius.
+  Before I can give you the item you seek, you must first answer a question. On the outside of the pyramid there are four carved images.  On the north side the image contains my likeness.  When it is studied, the observer is given to feel one of the twelve great virtues: the one which I am associated with."
  WHAT IS THE VIRTUE THAT I AM ASSOCIATED WITH?
 
 charity
 [ Presence of Aquarius                                 Score: 195  Moves: 54 ]
   "Your answer is correct."
-  The man, Aquarius, pauses for a moment and then reaches out his hand toward you.  In it is a white crystal sphere about three inches in diameter. "Take this.  You will need it in order to recieve the final gift that this pyramid has to offer.  Treat it with all the respect that is due the great force Ra."
+  The man, Aquarius, pauses for a moment and then reaches out his hand toward you.  In it is a white crystal sphere about three inches in diameter.
+  "Take this.  You will need it in order to recieve the final gift that this pyramid has to offer.  Treat it with all the respect that is due the great force Ra."
 
 > get white sphere
 [ Presence of Aquarius                                 Score: 195  Moves: 55 ]
@@ -603,7 +607,12 @@ the meadow is bounded by thick willows.
      You are sharing the meadow with a rather imposing bull
 
 > talk to bull
-You greet the Bull with your customary, "Hi". The Bull looks up and appears to size you up for a tense moment or two. He then returns your salutation:  "Greetings.  Welcome to the Domain of Mu. We have been watching your progress with interest." "I am Taurus.  I represent the fixed astrological sign that is associated with the elements of the earth.  The other signs that also represent the earth are Virgo and Capricorn." "The ancient Lemurians assigned the name of Mu to the elements of the earth.  It is the Domain of Mu or the Earth elements that you are now in." "The color associated with the elements of the earth is red.  This is the color of the Crystal Sphere which you seek in this domain.  Before I will tell you where this Crystal Sphere is located you must first answer a question." "There are four passages that approach the Half Sphere Chamber on the ground level of the Pyramid from the four primary directions.  On the walls of these passages are bands of carvings.  One of the symbols in these bands of carvings is a circle with a dot in the center of it.  I am looking for a dual name for that which this symbol represents."
+  You greet the Bull with your customary, "Hi".
+  The Bull looks up and appears to size you up for a tense moment or two. He then returns your salutation:  "Greetings.  Welcome to the Domain of Mu. We have been watching your progress with interest."
+  "I am Taurus.  I represent the fixed astrological sign that is associated with the elements of the earth.  The other signs that also represent the earth are Virgo and Capricorn."
+  "The ancient Lemurians assigned the name of Mu to the elements of the earth.  It is the Domain of Mu or the Earth elements that you are now in."
+  "The color associated with the elements of the earth is red.  This is the color of the Crystal Sphere which you seek in this domain.  Before I will tell you where this Crystal Sphere is located you must first answer a question."
+  "There are four passages that approach the Half Sphere Chamber on the ground level of the Pyramid from the four primary directions.  On the walls of these passages are bands of carvings.  One of the symbols in these bands of carvings is a circle with a dot in the center of it.  I am looking for a dual name for that which this symbol represents."
  WHAT DOES THE CIRCLE WITH THE DOT IN THE CENTER REPRESENT?
 
 father-creator
@@ -862,13 +871,16 @@ could see beautiful sunrises from this bluff.
 > talk to eagle
   "Greetings from the domain of La."
   "You are progressing well."
-  "I am the astrological representative of La, the primary element of water. La is the word that the ancient Lemurians gave to the element of water. Water is one of the four primary elements essential to life as you know it on this planet.  You must learn to respect the waters and to protect them." "You are looking for the Yellow Crystal Sphere.  I will tell you how to find it if you can answer this question."
+  "I am the astrological representative of La, the primary element of water. La is the word that the ancient Lemurians gave to the element of water. Water is one of the four primary elements essential to life as you know it on this planet.  You must learn to respect the waters and to protect them."
+  "You are looking for the Yellow Crystal Sphere.  I will tell you how to find it if you can answer this question."
  WHAT IS THE ASTROLOGICAL SIGN I AM NAMED AFTER?
 
 scorpio
 [ Domain of La                                         Score: 275  Moves: 91 ]
   "Your answer is correct."
-  "You will have to enter the sea to the east to get to the Yellow Sphere. It is located in a shallow grotto in the edge of a coral reef where the water is about twenty feet deep.  You may walk along the sandy bottom out to the reef.  Do not be concerned about breathing: you will be protected while you are in the Domain of La and will not have to breathe while in the sea." "Go now, and get the sphere." The eagle spreads his wings and rises into the sky.  He soars out over the sea and is soon out of sight.
+  "You will have to enter the sea to the east to get to the Yellow Sphere. It is located in a shallow grotto in the edge of a coral reef where the water is about twenty feet deep.  You may walk along the sandy bottom out to the reef.  Do not be concerned about breathing: you will be protected while you are in the Domain of La and will not have to breathe while in the sea."
+  "Go now, and get the sphere."
+  The eagle spreads his wings and rises into the sky.  He soars out over the sea and is soon out of sight.
 
 > enter sea
 [ Under Water: In the Sea                              Score: 295  Moves: 92 ]

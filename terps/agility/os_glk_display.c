@@ -169,7 +169,7 @@ gagt_display_line (const gagt_lineref_t line, glui32 current_style,
   if (skip_outdent)
     {
       length -= line->outdent;
-      if (trim_hyphen && line->is_hyphenated)
+      if (trim_hyphen && line->is_hyphenated && !line->keeps_hyphen)
         length--;
     }
 

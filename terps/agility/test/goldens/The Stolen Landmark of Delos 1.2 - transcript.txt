@@ -30,10 +30,9 @@ Choose <A>GiliTy Information or <other> to start the game
 
 "Sir--" a timid old magician interrupts, giving you two rings still warm from forging "-- more news, and worse. Augaries now say there may be difficulty in identifying the true Ankh. So we have prepared this Ring of Truth. And also--"
 
-    "Enough, enough!" Sir Invers waves him away. "Your horse is ready,
-just follow the main road south to Shadowvillage, go now!" He gives
-you a searching look. "Unless you have -- important questions."
-          --- HIT ANY KEY ---
+"Enough, enough!" Sir Invers waves him away. "Your horse is ready, just follow the main road south to Shadowvillage, go now!" He gives you a searching look. "Unless you have -- important questions."
+
+[Press any key...]
 
 [ < Sir Inver's office >                                  Score: 0  Moves: 0 ]
 
@@ -48,18 +47,25 @@ you a searching look. "Unless you have -- important questions."
 
 > s
 [ < Ankview Inn courtyard >                               Score: 0  Moves: 1 ]
-You're proceeding directly to Shadowvillage, I presume? I hope so, because in this Alpha test version, the surrounding countryside has not yet been populated with red herrings and boondoggles. Ah well, at least you can't get lost. Just figure the horse knows the way. After a two days' ride through ridiculously heavy rain and mist, he brings you to the Ankhview Inn, just a few miles north of Shadowvillage.
+  You're proceeding directly to Shadowvillage, I presume?
+  I hope so, because in this Alpha test version, the surrounding countryside has not yet been populated with red herrings and boondoggles.
+  Ah well, at least you can't get lost. Just figure the horse knows the way.
+  After a two days' ride through ridiculously heavy rain and mist, he brings you to the Ankhview Inn, just a few miles north of Shadowvillage.
 
 < Ankview Inn courtyard >
   Obvious exits: N, S, W, ENTER
-  You are outside Ankhview Inn, among a clutter of shabby outbuildings. Everything is shrouded in heavy mist, visibility is only 25' in any direction. From the inn, to the west, comes good smells, music, and best of all, a draft of warm, dry air!
+  You are outside Ankhview Inn, among a clutter of shabby outbuildings.
+  Everything is shrouded in heavy mist, visibility is only 25' in any direction.
+  From the inn, to the west, comes good smells, music, and best of all, a draft of warm, dry air!
 
 > s
 [ < road south of Ankhview Inn >                          Score: 0  Moves: 2 ]
 
 < road south of Ankhview Inn >
   Obvious exits: S, N, SW
-  This is the road which leads south to Shadowvillage and north to Ankhview Inn. It is a continuation of the main road which led you south from the city. A couple of miles north of Shadowvillage there is a branch road leading southwest -- probably a direct route up the gentle slope of the mesa. The road is just being built through dense virgin Old Growth forest. Large trees lie freshly cut, their foliage just beginning to wilt.
+  This is the road which leads south to Shadowvillage and north to Ankhview Inn. It is a continuation of the main road which led you south from the city.
+  A couple of miles north of Shadowvillage there is a branch road leading southwest -- probably a direct route up the gentle slope of the mesa.
+  The road is just being built through dense virgin Old Growth forest. Large trees lie freshly cut, their foliage just beginning to wilt.
 
 > s
 [ < Shadowvillage >                                       Score: 0  Moves: 3 ]
@@ -96,7 +102,8 @@ Immediately a glowing green line forms on the floor, leading from the scroll to 
 
 "WHAT ARE YOU TWO DOING HERE?" From the back of the storeroom  emerges a heavy, scowling man dressed in merchant's furs. Several priests follow him, looking upset but keeping quiet.
 
-Jonathan looks puzzled. "Sir Mayor? We -- I was just--" The Mayor draws a weapon and points it at both of you. You recognize it as a techno phaser -- prohibited on your world. "Stand back, good Fathers," he commands the priests. "These two have, er, sinned and must be eliminated."
+  Jonathan looks puzzled. "Sir Mayor? We -- I was just--"
+  The Mayor draws a weapon and points it at both of you. You recognize it as a techno phaser -- prohibited on your world. "Stand back, good Fathers," he commands the priests. "These two have, er, sinned and must be eliminated."
 
 < Librarium >
   You are in the Librarium.
@@ -119,7 +126,9 @@ Another shelf tilts wildly, blocking the priests' way. All is confusion!
 [ < Librarium >                                           Score: 0  Moves: 7 ]
 "Novice Jonathan." The quiet voice of the elder priest cuts through the chaos.
 
-"Yes, Archdeacon?" With difficulty, Jonathan matches his calm. "Novice Jonathan, you are excommunicated from this monastery. Your possessions are forfeit to the Abbey. Leave this minute. Never set foot on the topsoil of this province again. Never communicate with any citizen of this province again. Take your friend with you. RUN! NOW!" "Selah, Archdeacon." Expressionless, Novice Jonathan makes the sign of the ankh, turns and -- in his calm manner -- runs through the door marked EXIT. "Follow me," he calls back to you. You are now carrying the techno phaser.
+  "Yes, Archdeacon?" With difficulty, Jonathan matches his calm.
+  "Novice Jonathan, you are excommunicated from this monastery. Your possessions are forfeit to the Abbey. Leave this minute. Never set foot on the topsoil of this province again. Never communicate with any citizen of this province again. Take your friend with you. RUN! NOW!"
+  "Selah, Archdeacon." Expressionless, Novice Jonathan makes the sign of the ankh, turns and -- in his calm manner -- runs through the door marked EXIT. "Follow me," he calls back to you. You are now carrying the techno phaser.
 
 > get book-box
 [ < Librarium >                                           Score: 0  Moves: 8 ]
@@ -129,7 +138,8 @@ You are now carrying the dusty book-box.
 [ < south trail >                                         Score: 0  Moves: 8 ]
 Stumbling into the courtyard, you see Jonathan waving from the heavy woods to the south.
 
-Jonathan leads you along an obscure trail winding south, then west. Finally, sure that you have outdistanced any pursuit, he stops, panting for breath. "It seems ... that something ... unlawful ... is going on here. I'm prohibited from setting foot ON the topsoil of this province, but I know of an old Druid cave UNDER the soil. --Shall I take you there?"
+   Jonathan leads you along an obscure trail winding south, then west.
+   Finally, sure that you have outdistanced any pursuit, he stops, panting for breath. "It seems ... that something ... unlawful ... is going on here. I'm prohibited from setting foot ON the topsoil of this province, but I know of an old Druid cave UNDER the soil. --Shall I take you there?"
 
 Yes or no?  y
 [ < cave entrance >                                       Score: 0  Moves: 8 ]
@@ -171,7 +181,10 @@ You hear no sound from Jonathan. Only, coming from the north at that lower level
 
 < above sinkhole >
   Obvious exits: S, DOWN
-  This is the north end of a natural fault-passage running N-S. Here the floor of the fault-passage ends in a dark muddy gooey sinkhole. Once down, there would be no returning this way! (Unless you can fly, or something....) Beyond, the roof of the tunnel abruptly descends, pinching the tunnel closed.  Cracks and leaks show that this is a recent change. It seems the only choices are to take your chance in the sinkhole, or return south.
+  This is the north end of a natural fault-passage running N-S.
+  Here the floor of the fault-passage ends in a dark muddy gooey sinkhole. Once down, there would be no returning this way! (Unless you can fly, or something....)
+  Beyond, the roof of the tunnel abruptly descends, pinching the tunnel closed.  Cracks and leaks show that this is a recent change.
+  It seems the only choices are to take your chance in the sinkhole, or return south.
 
 > d
 [ < below sinkhole >                                     Score: 0  Moves: 11 ]
@@ -216,7 +229,10 @@ up without help.
 
 > wait
 [ < girl's cell >                                        Score: 0  Moves: 15 ]
-"Stay back," the voice hisses. "This place could blow any minute." Your eyes adjust to the darkness in the 'cell'. Then you see a pale-green glowing circle form. It shapes itself into a bracelet. By its light you can see it is worn by a skinny girl about your own age, hunched against a stone wall at the back of a mud chamber. Her arms and face are smudged with smoke, her hair is singed. On the stone wall are marks of several small explosions. On the floor are several empty explosive shells. At the front of the chamber, reaching to the ceiling and almost blocking the entrance, is a stack of fresh explosive shells -- stacked VERY CAREFULLY. Time passes...
+  "Stay back," the voice hisses. "This place could blow any minute."
+  Your eyes adjust to the darkness in the 'cell'. Then you see a pale-green glowing circle form. It shapes itself into a bracelet. By its light you can see it is worn by a skinny girl about your own age, hunched against a stone wall at the back of a mud chamber.
+  Her arms and face are smudged with smoke, her hair is singed. On the stone wall are marks of several small explosions. On the floor are several empty explosive shells.
+  At the front of the chamber, reaching to the ceiling and almost blocking the entrance, is a stack of fresh explosive shells -- stacked VERY CAREFULLY. Time passes...
 
 > wait
 [ < girl's cell >                                        Score: 0  Moves: 16 ]
@@ -254,7 +270,12 @@ You recall your agreement with Sir Invers. "I'm supposed to protect the Ankh. I 
 
 Her eyes gleam. "Right! Obviously the Ankh would not be safe in the hands of these local Followers -- as long as they're cutting trees. They make the Ankh a target for terrorism."
 
-Something seems odd about that logic, but.... But there is a more important issue. "Still, Jonathan is my friend -- and he IS a Follower!" Jonathan steps forward and says quietly: "Not any more. I was excommunicated. By the Archdeacon himself." "But your loyalty--" "I am forbidden to communicate with any local members." His tone shuts off further questions. "Great!" Duella says impatiently. "Let's explore together now, and worry about what to do with the Ankh when we find it. IF we find it! Cheer up, we may not find it at all, if all these powerful guys have hidden it, we may not have a chance!"
+  Something seems odd about that logic, but....
+  But there is a more important issue. "Still, Jonathan is my friend -- and he IS a Follower!"
+  Jonathan steps forward and says quietly: "Not any more. I was excommunicated. By the Archdeacon himself."
+  "But your loyalty--"
+  "I am forbidden to communicate with any local members." His tone shuts off further questions.
+  "Great!" Duella says impatiently. "Let's explore together now, and worry about what to do with the Ankh when we find it. IF we find it! Cheer up, we may not find it at all, if all these powerful guys have hidden it, we may not have a chance!"
 
 1  Agree to team with D and J     2  Team with J only, not D
 3  Team with D only, not J        4  Work alone
@@ -332,7 +353,8 @@ space here, which a giant mole has been sleeping in.
 A dull-colored beam of common daylight shoots from the phaser to surround the giant mole.
 
    The mole glows green.
-   Clouds of greenish-purple particles begin to steam out of the mole and the daylight beam sucks them into the phaser. "GGGGGGGRRRRRRrrrrreeeeeeeiiiiii....!" The mole looks upset, panicky -- then vanishes!
+   Clouds of greenish-purple particles begin to steam out of the mole and the daylight beam sucks them into the phaser.
+   "GGGGGGGRRRRRRrrrrreeeeeeeiiiiii....!" The mole looks upset, panicky -- then vanishes!
 
 > sw
 [ < long mud tunnel NE-SW >                              Score: 0  Moves: 27 ]
@@ -722,11 +744,18 @@ Hastily Duella removes him from the bowl. He growls, cuffs her fingers -- then b
 
 "Qluteoi mobiaerpf oh good grief what was I doing? --Of course, in the bowl I was a Giant Mole, now that I'm smart again I understand. --I'm sorry, did I hurt you?"
 
-Laughing, Duella assures him that she was not hurt this time. The mole says: "Use the blue bowl, the peninsula." "Why?" "Giants can run, new land, clean pearl, Sir Invers!" he explains patiently. "Oh."
+  Laughing, Duella assures him that she was not hurt this time.
+  The mole says: "Use the blue bowl, the peninsula."
+  "Why?"
+  "Giants can run, new land, clean pearl, Sir Invers!" he explains patiently.
+  "Oh."
 
 > ask mole about bowls
 [ < control room >                                       Score: 0  Moves: 67 ]
-The mole says: "Use the blue bowl, the peninsula." "Why?" "Giants can run, new land, clean pearl, Sir Invers!" he explains patiently. "Oh."
+  The mole says: "Use the blue bowl, the peninsula."
+  "Why?"
+  "Giants can run, new land, clean pearl, Sir Invers!" he explains patiently.
+  "Oh."
 
 > put statue in blue bowl
 As you lift the statue over the table, a strong force field seems to grab it and try to pull it into the nearest bowl. Automatically you resist. As you shift position and move the statue about, you find that all the bowls seem to have an equal pull.
@@ -770,7 +799,14 @@ In the wall which was formerly the ceiling, gray stones slide apart, revealing a
 
 You have a smooth flight to Upton. The Great Ankh flies straight to the peninsula, floats down toward the ball-field....
 
-The ball-players and spectators look up, run away.... (A few of them rub their eyes, roll dice, look again.... THEN run away!) The Great Ankh settles directly on the ball-field, massively CLICCKKKING into place. The ground shivers, then calms as if in relief and welcome. Sir Invers rushes out of his mansion, followed by a very elderly, black-robed Father of the Ankh. Years of stress seem to fall away from the Father as the city people gather round the Great Ankh. The crowd begins kneel to him and he blesses them -- but his main attention is focussed toward you. "Ah, my child! How wonderfully you have served us all!" The Father hugs your shoulders. "The Great Ankh is safe, it can benefit so many people here, and we are free from the karma of causing damage to the forest--." Staring up at the gigantic Great Ankh, Sir Invers stammers: "Holy Father--. My pardon. I -- my uncle's will, my dreams--. But this Ankh is a holy relic, now I can feel its power. My pardon for having thought of, er, commercializing it. But it is sitting on my land, so, er--" The Father beams at him. "Even commercialization can be turned to good -- by the power of the Great Ankh. To build a great lodging house in the shadow of the Great Ankh is a good thing. Many can come and feel its influence, great councils can find safety from undead. My priests can study and practice in the libraries of the capitol. And to great good use we will put the percentage of profit which you will doubtless donate us--" "Ah, er, of course. Well--" Sir Invers turns to you and says heartily. "Young man, you have served me beyond all expectations. Your reward will be increased five-fold, and I will see that you never lack suitable heroic employment." He thumps you on the back and hands you an embroidered purse heavy with gold. "See me tomorrow for the details, but now -- be off and celebrate!"
+  The ball-players and spectators look up, run away....
+  (A few of them rub their eyes, roll dice, look again.... THEN run away!)
+  The Great Ankh settles directly on the ball-field, massively CLICCKKKING into place. The ground shivers, then calms as if in relief and welcome.
+  Sir Invers rushes out of his mansion, followed by a very elderly, black-robed Father of the Ankh.
+  Years of stress seem to fall away from the Father as the city people gather round the Great Ankh. The crowd begins kneel to him and he blesses them -- but his main attention is focussed toward you. "Ah, my child! How wonderfully you have served us all!" The Father hugs your shoulders. "The Great Ankh is safe, it can benefit so many people here, and we are free from the karma of causing damage to the forest--."
+  Staring up at the gigantic Great Ankh, Sir Invers stammers: "Holy Father--. My pardon. I -- my uncle's will, my dreams--. But this Ankh is a holy relic, now I can feel its power. My pardon for having thought of, er, commercializing it. But it is sitting on my land, so, er--"
+  The Father beams at him. "Even commercialization can be turned to good -- by the power of the Great Ankh. To build a great lodging house in the shadow of the Great Ankh is a good thing. Many can come and feel its influence, great councils can find safety from undead. My priests can study and practice in the libraries of the capitol. And to great good use we will put the percentage of profit which you will doubtless donate us--"
+  "Ah, er, of course. Well--" Sir Invers turns to you and says heartily. "Young man, you have served me beyond all expectations. Your reward will be increased five-fold, and I will see that you never lack suitable heroic employment." He thumps you on the back and hands you an embroidered purse heavy with gold. "See me tomorrow for the details, but now -- be off and celebrate!"
 
 "Come on!" Duella takes your hand and draws you away from the crowd, toward a small park where neat flowerbeds surround a blossoming chestnut tree. "All is well, this is wonderful! We have got those fools out of the forest forever, good riddance!"
 

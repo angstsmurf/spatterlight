@@ -31,15 +31,9 @@ While the excavations were going on at OCEANA, political conditions between PIBO
 
 The year is now 2304 and political tensions between the two planets are growing.  Speculators say that war is inevitable and that with the more sophisticated weapons now available,  the results of such a war are beyond imagination.  The government of ERANOS has given indications that it is still willing to negotiate, but the government of PIBOS is refusing all attempts to negotiate.  There are rebel groups on PIBOS that have tried to overthrow the government but haven't had the power to do it.  In secret communications between ERANOS and these rebel groups, it was decided that the only way to convince the government of PIBOS to submit to negotiations was to destroy its war machines.  To do this, it was decided to send someone, you, back to OCEANA to repair, if necessary, and take control of the weapons there and use them to destroy the government's weapons.
 
-     You were given a submarine capable of making the journey to OCEANA and
-told that if you weren't able to complete your mission in fifteen hours, it
-would be too late to stop the war.  Three hours after you left in your sub,
-you located OCEANA.  It looked like a giant hemisphere on the ocean floor.  You
-found the airlock and maneuvered your sub to connect with it.  Your sub's
-automated docking system took over and docked your sub.  You are ready to
-explore OCEANA and complete your mission.  You have fifteen hours...GOOD LUCK!
-          --- HIT ANY KEY ---
+You were given a submarine capable of making the journey to OCEANA and told that if you weren't able to complete your mission in fifteen hours, it would be too late to stop the war.  Three hours after you left in your sub, you located OCEANA.  It looked like a giant hemisphere on the ocean floor.  You found the airlock and maneuvered your sub to connect with it.  Your sub's automated docking system took over and docked your sub.  You are ready to explore OCEANA and complete your mission.  You have fifteen hours...GOOD LUCK!
 
+[Press any key...]
 w
 
 [ Your Sub                                               Score: 0    6:00 am ]

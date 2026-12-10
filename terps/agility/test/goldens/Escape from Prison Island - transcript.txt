@@ -38,7 +38,8 @@ You are left alone with nothing but your clothes.
                          ┌───────────────────┐
                          │YOU ARE IN TROUBLE!│
                          └───────────────────┘
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Top of cliff                                            Score: 0  Moves: 0 ]
 You are where the chopper left you. You are on a high cliff. if you look down you can see the ocean far below you. I would assume that you are at least 3000 metres above the surface. On the other hand, the view from here is fantastic! Apart from the volcano, which you can see to the south, this must be the highest peek on the island. You can see some kind of forest between you and the volcano. You can only go east and southeast from here. Strangely enough you can see some people scattered around on the island!

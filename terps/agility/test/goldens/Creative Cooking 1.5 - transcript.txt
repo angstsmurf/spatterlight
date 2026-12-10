@@ -25,13 +25,10 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 Railei, early 103th Century.
 
-Today is the eve of the midsummer festival in Luroz, a very small town
-on a hill, and I have invited five of my dearest friends for the customary
-midsummer eve dinner.
-After a morning of preparations, the only thing remaining to do is cooking...
+Today is the eve of the midsummer festival in Luroz, a very small town on a hill, and I have invited five of my dearest friends for the customary midsummer eve dinner. After a morning of preparations, the only thing remaining to do is cooking...
 Type ABOUT for info and CREDITS for, well, credits
-          --- HIT ANY KEY ---
 
+[Press any key...]
 A
 
 [ MY lab                                                  Score: 0  Moves: 0 ]

@@ -18,13 +18,9 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamex
 
 You are a young, naive, but adventurous person bent on making your living as a trader and adventurer in the great galaxy beyond your home world.  Hopefully, someday you will find yourself in mortal combat with the notorious Wraith, and emerge the victor.
 
-You have just purchased your first spaceship, a small, fast
-vessel equipped with a laser, missiles, and a Class 1 shield.
-You are eager to get on your way, and may be forgetting some
-important things.  There are certainly a lot of things you don't
-know, and what you don't know can hurt you.
-          --- HIT ANY KEY ---
+You have just purchased your first spaceship, a small, fast vessel equipped with a laser, missiles, and a Class 1 shield. You are eager to get on your way, and may be forgetting some important things.  There are certainly a lot of things you don't know, and what you don't know can hurt you.
 
+[Press any key...]
 u
 
 [ G. Orwell Memorial Spaceport                            Score: 0  Moves: 0 ]

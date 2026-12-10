@@ -24,21 +24,11 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
                     Three Rivers Mi. 49093
 
                         The Detective
-  You are detective John L. Bloom.  You run the John L. Bloom
-Detective Agency.  Your office is located in Detroit Michigan.
-At 101 Short St. #204.
-  You are setting at your desk.  An attractive thirty five year old
-women has just left your office.  You are thinking about the case she
-has hired you to handle.  Her husband Bob Wilkes has been missing for
-four days.  It has been unlike him to do this.  Though lately he has
-been acting unlike himself.  He has an office on the same floor as
-your office.  He owns and operates the Wilkes Gas Co. in office #201.
-  You have a feeling this case will take all your expertise as a
-detective.  You hope it's not to hard, you're not known as the best
-detective around.  Though you occasionally bring a glimmer of
-brilliance to the world of detecting.  You wish yourself luck as you
-as you decide what to do.  Well lets get up and at it.
-          --- HIT ANY KEY ---
+  You are detective John L. Bloom.  You run the John L. Bloom Detective Agency.  Your office is located in Detroit Michigan. At 101 Short St. #204.
+  You are setting at your desk.  An attractive thirty five year old women has just left your office.  You are thinking about the case she has hired you to handle.  Her husband Bob Wilkes has been missing for four days.  It has been unlike him to do this.  Though lately he has been acting unlike himself.  He has an office on the same floor as your office.  He owns and operates the Wilkes Gas Co. in office #201.
+  You have a feeling this case will take all your expertise as a detective.  You hope it's not to hard, you're not known as the best detective around.  Though you occasionally bring a glimmer of brilliance to the world of detecting.  You wish yourself luck as you as you decide what to do.  Well lets get up and at it.
+
+[Press any key...]
 
 [ Your office 204                                         Score: 5  Moves: 0 ]
 You are in your office. It isn't the best office you've ever seen.

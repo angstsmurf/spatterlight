@@ -1551,7 +1551,8 @@ You are feeling hungry.
 ║ Orbit #57Q            ║
 ║ Frequency: 102.48Khz  ║
 ╚═══════════════════════1/4
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 ╔═══════════════════════╗
 ║ System: Rho-Tau-Phi   ║
@@ -1559,7 +1560,8 @@ You are feeling hungry.
 ║ Orbit #92K            ║
 ║ Frequency: 35.72Khz   ║
 ╚═══════════════════════1/4
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
  ENTER PASSWORD:
 

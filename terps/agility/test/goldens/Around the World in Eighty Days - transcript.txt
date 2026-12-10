@@ -59,7 +59,8 @@ You accept the bet and set out from London immediately that very day. You intend
                                │    │                └─┘
                                │    │
                                └────┘
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ London                                                  Score: 0  Moves: 0 ]
 You are about to set out on your voyage around the world in eighty days. You are at Charing Cross Station in London.

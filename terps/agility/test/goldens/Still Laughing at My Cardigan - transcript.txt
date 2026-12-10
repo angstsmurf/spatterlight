@@ -24,15 +24,9 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 You were sitting in the garden on the swinging seat, on your birthday, reflecting on all the presents from your relatives when out of the blue (literally!) a spaceship landed in your back garden and two small green aliens emerged. They pointed towards you, and made odd snorting noises of mirth while slapping each other on the back with undisguised hilarity. Apparently your brand-new cardigan was the source of all this merriment; and one of the aliens finally pulled out a miniature laser gun, aimed it at the offending garment, and FIZZBRTZZZ; a beam of concentrated light caused the entire cardigan to fade away, leaving not a trace behind. Horror of horrors! How will you explain this to your mum?
 
-You don't personally mind the loss of the cardigan, but your mother bought it
-for you, and you foresee much anguish and wringing of hands ahead if you
-don't find a replacement for the vaporized cardigan. You explain this to the
-aliens, with some difficulty, adding that you need another cardigan, or incur
-your mum's everlasting wrath. They smile contritely and confer with each
-other in a whisper. A brilliant beam of light suddenly hurtles from the
-spaceship, dazzling you completely. When you rub your eyes a few seconds
-later and gaze around, you realize that you are somewhere else....
-          --- HIT ANY KEY ---
+You don't personally mind the loss of the cardigan, but your mother bought it for you, and you foresee much anguish and wringing of hands ahead if you don't find a replacement for the vaporized cardigan. You explain this to the aliens, with some difficulty, adding that you need another cardigan, or incur your mum's everlasting wrath. They smile contritely and confer with each other in a whisper. A brilliant beam of light suddenly hurtles from the spaceship, dazzling you completely. When you rub your eyes a few seconds later and gaze around, you realize that you are somewhere else....
+
+[Press any key...]
 
 [ EDGE OF VILLAGE                                         Score: 0  Moves: 0 ]
 A road from the northwest peters out here in a large circular patch of neglected bushes and grass. From this vantage point at the edge of Nether Puddleton you have a magnificent view of the adjacent village, nestling in a green valley between rolling hills and fields.
@@ -757,12 +751,9 @@ A road from the northwest peters out here in a large circular patch of neglected
 
 > use device
 
-Grasping the device tightly, you wave it haphazardly back and forth,
-listening to the hum increase in pitch and frequency. Noiselessly and with no
-warning the alien space-ship appears overhead, whisking you aboard via a
-sophisticated beaming device that scrambles all your molecules and then
-reassembles them aboard the alien craft...
-          --- HIT ANY KEY ---
+Grasping the device tightly, you wave it haphazardly back and forth, listening to the hum increase in pitch and frequency. Noiselessly and with no warning the alien space-ship appears overhead, whisking you aboard via a sophisticated beaming device that scrambles all your molecules and then reassembles them aboard the alien craft...
+
+[Press any key...]
 
 [ CONTROL ROOM                                         Score: 33  Moves: 152 ]
 A group of aliens arrives to greet you, politely informing you that you are free to return home if you can find some transport. They reclaim their signalling device and depart, after stating that you are welcome to roam around the mothership and explore for a while.
@@ -1355,7 +1346,8 @@ You put on the overalls.
 
 > e
 The door glides open noiselessly....
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ MAINTENANCE                                          Score: 51  Moves: 281 ]
 This is the ship's secondary maintenance room, where bits and pieces of electrical and electronic equipment are stored. Amongst the bits and pieces of equipment you spy a box-like structure attached to one of the walls.
@@ -1455,11 +1447,9 @@ A narrow track leads back down the hill.
 > d
 Peering down into the hole you first throw all your belongings into it...
 
-Awkwardly you scramble and slide your way into the hole. As you hang
-suspended by your arms, some of the earth surrounding the hole gives way,
-and you fall the last few feet in a shower of soil and stones, landing on
-your feet in a dank, rocky chamber...
-          --- HIT ANY KEY ---
+Awkwardly you scramble and slide your way into the hole. As you hang suspended by your arms, some of the earth surrounding the hole gives way, and you fall the last few feet in a shower of soil and stones, landing on your feet in a dank, rocky chamber...
+
+[Press any key...]
 
 [ UNERGROUND CHAMBER                                   Score: 54  Moves: 302 ]
 Standing in a large dome-shaped underground chamber, you feel dwarfed by the
@@ -1485,7 +1475,8 @@ You bend down and pick up the finger.
 
 > put finger on pad
 The door silently swishes open, and you walk through it to the room beyond..
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ METALLIC CHAMBER                                     Score: 55  Moves: 306 ]
 This small, cramped area with silvery metallic walls resembles a large foil tube. It heads west towards the outside world and south towards sounds of activity.

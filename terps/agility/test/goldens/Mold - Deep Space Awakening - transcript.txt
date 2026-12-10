@@ -35,8 +35,8 @@ There are lots of media people to get your life story and take your Holo as you 
 You wake in the same deep sleep capsule that you went to sleep in, but nothing else is the same.  There are no media people taking your Holo, no technicians scurrying about tending the machinery.  There isn't even a member of the star colony smiling down at you.
 
     In fact there is nobody at all.
-          --- HIT ANY KEY ---
 
+[Press any key...]
 p
 
 [ Sleep capsule                                           Score: 0  Moves: 0 ]
@@ -329,7 +329,9 @@ Above and below you a corridor stretches into darkness. Behind you a corridor le
 
 You are floating is a narrow space.   In five directions all you can see are tightly packed, bright orange packing crates.
 
-While behind you is the open door out into the access corridor. Above you there is a tunnel formed by removing some crates.  There is just enough room between the crates for you to pull yourself through. Below you a similar tunnel disapears through another gap in the orange packing crates.
+    While behind you is the open door out into the access corridor.
+    Above you there is a tunnel formed by removing some crates.  There is just enough room between the crates for you to pull yourself through.
+    Below you a similar tunnel disapears through another gap in the orange packing crates.
 
 > down
 [ Cargo Hold 3                                           Score: 5  Moves: 35 ]
@@ -379,7 +381,9 @@ You pull yourself along the dark, narrow tunnel and out into a chamber formed by
 [ Cargo Hold 3                                          Score: 15  Moves: 42 ]
 You are floating is a narrow space.   In five directions all you can see are tightly packed, bright orange packing crates.
 
-While behind you is the open door out into the access corridor. Above you there is a tunnel formed by removing some crates.  There is just enough room between the crates for you to pull yourself through. Below you a similar tunnel disapears through another gap in the orange packing crates.
+    While behind you is the open door out into the access corridor.
+    Above you there is a tunnel formed by removing some crates.  There is just enough room between the crates for you to pull yourself through.
+    Below you a similar tunnel disapears through another gap in the orange packing crates.
 
 > back
 [ Cargo Access Corridor 3                               Score: 15  Moves: 43 ]
@@ -401,7 +405,7 @@ Above and below you the corridor curves away, back towards the cargo holds.
 [ Forward Observation Dome                              Score: 25  Moves: 45 ]
     Catching hold of the door you pull yourself through.
 
-You float in the observation dome.  Above you the is that deep ultrablack of interstellar space.   The stars are bright pinpricks of light scattered across the sky.   All around the base of the dome you should be able to see the glare from the ship's main engines, but it is not there.
+You float in the observation dome.  Above you the is that deep ultra-black of interstellar space.   The stars are bright pinpricks of light scattered across the sky.   All around the base of the dome you should be able to see the glare from the ship's main engines, but it is not there.
 
     Below you is the door back into the corridor
 
@@ -576,7 +580,9 @@ In front of you the door the cargo hold is open, but the control panel is comple
 
 You are floating is a narrow space just inside the door.   All around you are bright orange packing crates.
 
-Behind you is the open door out into the access corridor. Above you there is a tunnel formed by removing some crates.   There is just enough room between the crates for you to pull yourself through. Below you a similar tunnel disappears through another gap in the crates.
+    Behind you is the open door out into the access corridor.
+    Above you there is a tunnel formed by removing some crates.   There is just enough room between the crates for you to pull yourself through.
+    Below you a similar tunnel disappears through another gap in the crates.
 
 > down
 [ Cargo Hold 1                                         Score: 120  Moves: 69 ]
@@ -626,7 +632,9 @@ You pull yourself along the dark, narrow tunnel and out into a chamber formed by
 [ Cargo Hold 1                                         Score: 130  Moves: 76 ]
 You are floating is a narrow space just inside the door.   All around you are bright orange packing crates.
 
-Behind you is the open door out into the access corridor. Above you there is a tunnel formed by removing some crates.   There is just enough room between the crates for you to pull yourself through. Below you a similar tunnel disappears through another gap in the crates.
+    Behind you is the open door out into the access corridor.
+    Above you there is a tunnel formed by removing some crates.   There is just enough room between the crates for you to pull yourself through.
+    Below you a similar tunnel disappears through another gap in the crates.
 
 > up
 [ Cargo Hold 1                                         Score: 130  Moves: 77 ]
@@ -1011,7 +1019,10 @@ Above and below you the line of handholds stretches along the hull. While to the
 
 > up
 [ On Hull                                             Score: 190  Moves: 116 ]
-You pull yourself along the series of handholds inset on the hull. Taking a firm grip on a handhold you pause to catch your breath again. To your right you can see the bulk of an auxiliary fuel tank towering above you. Above and below you the line of handholds stretches along the hull.
+    You pull yourself along the series of handholds inset on the hull.
+    Taking a firm grip on a handhold you pause to catch your breath again.
+    To your right you can see the bulk of an auxiliary fuel tank towering above you.
+    Above and below you the line of handholds stretches along the hull.
 
 > up
 [ On Auxiliary Fuel Tank                              Score: 210  Moves: 117 ]
@@ -1039,7 +1050,10 @@ To your left and right a line of handholds lead off the fuel tank. Above you ano
 [ On Hull                                             Score: 235  Moves: 120 ]
     You pull yourself along the line of handholds.
 
-You pull yourself along the series of handholds inset on the hull. Taking a firm grip on a handhold you pause to catch your breath again. To your right you can see the bulk of an auxiliary fuel tank towering above you. Above and below you the line of handholds stretches along the hull.
+    You pull yourself along the series of handholds inset on the hull.
+    Taking a firm grip on a handhold you pause to catch your breath again.
+    To your right you can see the bulk of an auxiliary fuel tank towering above you.
+    Above and below you the line of handholds stretches along the hull.
 
 > down
 [ On Hull                                             Score: 235  Moves: 121 ]

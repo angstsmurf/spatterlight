@@ -136,7 +136,10 @@ A counter filled to capacity lies to the north, at the right-hand side of the co
 
 > n
 [ Counter.                                             Score: 189  Moves: 10 ]
-The woman is blocking the way to a small door behind her. "May I go into that room miss?," you inquire. "Only the manager and high-up personnel are allowed, now push-off unless you want to buy something." She glares at you with intense hate, either that or she has a problem with her eye.
+ The woman is blocking the way to a small door behind her.
+ "May I go into that room miss?," you inquire.
+ "Only the manager and high-up personnel are allowed, now push-off unless you want to buy something."
+ She glares at you with intense hate, either that or she has a problem with her eye.
 
    There are some cream buns here.
    The woman working the till is here.
@@ -290,7 +293,10 @@ A counter filled to capacity lies to the north, at the right-hand side of the co
 
 > n
 [ Counter.                                            Score: 2569  Moves: 37 ]
-The woman is blocking the way to a small door behind her. "May I go into that room miss?," you inquire. "Only the manager and high-up personnel are allowed, now push-off unless you want to buy something." She glares at you with intense hate, either that or she has a problem with her eye.
+ The woman is blocking the way to a small door behind her.
+ "May I go into that room miss?," you inquire.
+ "Only the manager and high-up personnel are allowed, now push-off unless you want to buy something."
+ She glares at you with intense hate, either that or she has a problem with her eye.
 
    The woman working the till is here.
 
@@ -316,7 +322,10 @@ You already have the batteries.
 
 > s
 [ Counter.                                            Score: 3133  Moves: 41 ]
-The woman is blocking the way to a small door behind her. "May I go into that room miss?," you inquire. "Only the manager and high-up personnel are allowed, now push-off unless you want to buy something." She glares at you with intense hate, either that or she has a problem with her eye.
+ The woman is blocking the way to a small door behind her.
+ "May I go into that room miss?," you inquire.
+ "Only the manager and high-up personnel are allowed, now push-off unless you want to buy something."
+ She glares at you with intense hate, either that or she has a problem with her eye.
 
    The woman working the till is here.
 

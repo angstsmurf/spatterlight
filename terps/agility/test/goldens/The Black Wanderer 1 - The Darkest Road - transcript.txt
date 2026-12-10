@@ -34,21 +34,9 @@ This game is distributed as "Shareware" it is copyright material and NOT free Pu
 
 As the great sadness spread over the land and the darkness drew ever closer from the north, the whispers around the campfires were of some strange dark magic dispensed by the evil one known as the BLACK WANDERER. Far to the north, over the Darklen Moor and beyond the Eagleshorn, is where he is said to dwell, in a vast, grotesque fortress known as 'The Pinnacle'. From within its confines the 'Black One' deals out his awesome powers and covers the land in in the creeping darkness that threatens to envelop all who occupy it...even the beast of the field and the fowl of the air are not safe from this dark malignancy. Then one morn as the sky grew ever greyer and the sun ever weaker, a stranger entered the village...ragged and drawn he begged for sustenance and was grateful for the warm bread and cold milk that was offered him. In return he told of the darkness and of the BLACK WANDERER and his thirst for power. However, he also told of the means to prevent this happening and of the one person who could carry out this task. He told of the power of the SILENT SONG and of the bearer of this power. Of the person who could use this power...of YOU....for you possess the gift of SILENT SONG and YOU alone can drive the darkness from the land.
 
-SILENT SONG was a gift inherited from your father, an elf from beyond the
-Forest of Forgiveness and your mother, Sharra, a princess of the Winged Elves
-from the distant Far Shores. It was something that you had always sensed you
-possessed but knew not what it was for nor how to use it. For many hours the
-Stranger instructed you in its arts and how best to impart its power, then
-finally he turned wearily to you and said "I have done all I can, it is now
-in your hands. Go forth and defeat the evil one who is controlling this
-darkness and return the land to safety."
-With that he clasped your hand and smiled slowly...."Goodness will always
-triumph..." Then turning slowly he made his way towards the spreading gloom
-and the coldness of the north.
-You must now take the Darkest Road and seek out the BLACK WANDERER. Once you
-have located him use the magic of the SILENT SONG to send him back to the
-festering pit that spewed him forth.......
-          --- HIT ANY KEY ---
+SILENT SONG was a gift inherited from your father, an elf from beyond the Forest of Forgiveness and your mother, Sharra, a princess of the Winged Elves from the distant Far Shores. It was something that you had always sensed you possessed but knew not what it was for nor how to use it. For many hours the Stranger instructed you in its arts and how best to impart its power, then finally he turned wearily to you and said "I have done all I can, it is now in your hands. Go forth and defeat the evil one who is controlling this darkness and return the land to safety." With that he clasped your hand and smiled slowly...."Goodness will always triumph..." Then turning slowly he made his way towards the spreading gloom and the coldness of the north. You must now take the Darkest Road and seek out the BLACK WANDERER. Once you have located him use the magic of the SILENT SONG to send him back to the festering pit that spewed him forth.......
+
+[Press any key...]
 
 [ Outside Homestead Farmhouse                             Score: 0  Moves: 0 ]
 You stand outside your little farmhouse which you can see has a small sign
@@ -172,7 +160,7 @@ The exit from the barn lies west.
 
 > examine haystack
 [ Inside the Barn                                        Score: 4  Moves: 14 ]
-Ouch! You have found the proverbial needle in a haystack. Aren't you a clevercloggs!
+Ouch! You have found the proverbial needle in a haystack. Aren't you a clever-cloggs!
 
 > examine haystack
 [ Inside the Barn                                        Score: 5  Moves: 15 ]

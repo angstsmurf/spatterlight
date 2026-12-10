@@ -27,7 +27,8 @@ INTRO
                                SHAUN JENSEN
                               43 GRAPHIC BLVD.
                               SPARTA, NJ 07871
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Plateau                                                 Score: 0  Moves: 0 ]
 This is the peak of a high plateau, overlooking the great land of Tarotia!
@@ -1111,7 +1112,8 @@ The vision fades, along with your sight; you awaken in a meadow and see a centau
 The centaur speaks, "Welcome to the valley of the Sword. You have successfully completed your first test in the Village of the Cup, but now you face a new challenge, a test of your bravery and courage. Hold you sword high, for it is your only protection. I will visit you again later.
 
 The game continues in The Books of Tarotia: Book 2- The Forging of the Sword.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Thank you for playing!!!
 

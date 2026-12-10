@@ -144,16 +144,17 @@ At the intersection of Thompson Avenue with 4th North and Central you see the li
 
 "Dave!" you shout. "Stop the <expletives deleted> car!!"
 
-"Huh?" says Dave, who was busy humming the keyboard solo of "Call of the
-Wild" all the time.....
-          --- HIT ANY KEY ---
+"Huh?" says Dave, who was busy humming the keyboard solo of "Call of the Wild" all the time.....
+
+[Press any key...]
 
 You run bang into a little guy who's helping an old lady cross the street.
 The truck shudders, jolts, and you go flying onto the dashboard. You retain
 consciousness only long enough to realise that that wasn't any old lady
 you just hit.....
                                                                 [->]
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Saloon                                                 Score: 0  Moves: 18 ]
                              /==========\
@@ -245,7 +246,8 @@ Obadaiah Wilkins' Saloon makes Judge Roy Bean look like a circus entertainer. Th
 You stride out of the saloon, confident that you have all you need to prove your point to old Weller. However, the minute you open the door of your module, a timewarp bomb explodes, driving you far along the strands of the future......
 
                                                         [->]
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Den                                                    Score: 0  Moves: 32 ]
 You hear a crash.
@@ -468,7 +470,8 @@ Your wife Linda arrives on the front lawn, and stares at the battle-field in hor
 Linda gives you a look that says, "Cubs will be cubs", and you nod wisely.
 
                                                                 [->]
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ An Abandoned Palace                                    Score: 0  Moves: 65 ]
                              /==========\
@@ -520,12 +523,9 @@ Dead End
 You are standing at the bottom of a stairway, which leads up - but you're not sure where to. Other than that, there are no exits, and you really should go back south if you're not sure of yourself.
 
 > u
-You ascend the stairway - but at the top you see a huge, hairy, Intergalactic
-Spider advancing towards you. You are about to deal it a death-blow with
-the shovel when you realize that it is a holographic projection. In fact,
-the whole staircase was some sadist's illusion. You can feel yourself
-falling, falling, falling......
-          --- HIT ANY KEY ---
+You ascend the stairway - but at the top you see a huge, hairy, Intergalactic Spider advancing towards you. You are about to deal it a death-blow with the shovel when you realize that it is a holographic projection. In fact, the whole staircase was some sadist's illusion. You can feel yourself falling, falling, falling......
+
+[Press any key...]
 
 [ Darkness                                               Score: 0  Moves: 72 ]
 
@@ -568,7 +568,8 @@ And then you remember. The crash. Quentin and Dave.
 "Pogie, dear", Linda says gently, "Daphne was....killed..."
 
 "Some guys have all the luck", you grumble, and go back to sleep.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Ghost Beach                                            Score: 0  Moves: 79 ]
                              /==========\
@@ -606,7 +607,8 @@ You pick up the gold nugget.
 You take one last look at the golden beach, and wish you had more leisure
 time to goof off here.
                                                                    [->]
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Backyard                                               Score: 0  Moves: 83 ]
 Bedtime, you think to yourself. Time to go and bring Craig back inside before his dear mother - and your beloved wife - starts giving you both the third degree. Ah, well....
@@ -645,7 +647,8 @@ Enter a number from 1 to 3: 1
 "Wow!" Craig says. "A real King Koala movie! That's great!" With this, Craig rushes inside to tell all his buddies about it. Your mission is accomplished [whew!]
 
                                                         [->]
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ The Vertical Maze                                      Score: 0  Moves: 86 ]
                              /==========\
@@ -663,7 +666,8 @@ Solid walls of crystal box you inside what look like twisty passages. The maze h
 Didn't know you could fly, did you? Well, anyway, you go soaring up, up and away.....
 
                                                             [->]
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Land Of The Living                                     Score: 0  Moves: 87 ]
 Everything fades to black. You can feel the IF interpreter slowly disconnecting itself from the game's code. You scream, shout, swear, but are finally sucked into.....
@@ -716,7 +720,8 @@ Which room? 23
 "You get the idea. It was bloody hard work getting you here", Quentin says. "Well, back to the game......"
 
                                                                [->]
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Concrete Jungle                                        Score: 0  Moves: 88 ]
                              /==========\

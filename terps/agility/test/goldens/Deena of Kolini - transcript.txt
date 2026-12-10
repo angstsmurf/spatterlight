@@ -33,7 +33,8 @@ will come for you. His evil plans do not include your immediate death. You
 must escape ... if you can ....
                                   -oOo-
                                     *
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Dungeon                                                 Score: 5  Moves: 0 ]
 You are in a dungeon. The Cell door in the North wall is closed and locked. You

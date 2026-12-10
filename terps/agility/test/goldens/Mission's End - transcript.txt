@@ -46,12 +46,9 @@ So have fun with this sample game. If you like what you see, just print out the 
 
                             HAVE FUN!!
 
-Note: This short sample is a complete adventure and not just a
-portion of a larger game.  The full size Personalized Adventure
-Games -- available on the order form -- are considerably longer
-than this sample, with many more locations, creatures, and
-objects... as well as a much more detailed story.
-          --- HIT ANY KEY ---
+Note: This short sample is a complete adventure and not just a portion of a larger game.  The full size Personalized Adventure Games -- available on the order form -- are considerably longer than this sample, with many more locations, creatures, and objects... as well as a much more detailed story.
+
+[Press any key...]
 
 [ CAPTAIN'S HEAD                                          Score: 0  Moves: 0 ]
      You are in a small bathroom. There is a door to the south.

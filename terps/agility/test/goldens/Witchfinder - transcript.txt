@@ -28,18 +28,9 @@ Registered version
 
                              The Story so far...
 
-  Your name is Bertrand, but most people call you Bertie. You were on your
-  way home to the small village beyond the mountains when it began to rain,
-  at first lightly, then more heavily. As lightning streaked the sky ahead
-  you heard the first ominous rumbling of thunder, and looking around for
-  shelter of some kind you noticed a mansion looming in the distance, at the
-  end of a rough track branching off from the road you were travelling.
-  You hurried along the track and passed through an imposing gateway. Now,
-  with the rain still pelting down, you run along the gravelled driveway
-  flanked with shrubs and bushes, towards the front porch of a surprisingly
-  imposing residence.
-          --- HIT ANY KEY ---
+Your name is Bertrand, but most people call you Bertie. You were on your way home to the small village beyond the mountains when it began to rain, at first lightly, then more heavily. As lightning streaked the sky ahead you heard the first ominous rumbling of thunder, and looking around for shelter of some kind you noticed a mansion looming in the distance, at the end of a rough track branching off from the road you were travelling. You hurried along the track and passed through an imposing gateway. Now, with the rain still pelting down, you run along the gravelled driveway flanked with shrubs and bushes, towards the front porch of a surprisingly imposing residence.
 
+[Press any key...]
 n
 
 [ Front Porch                                             Score: 0  Moves: 0 ]
@@ -1846,7 +1837,8 @@ Inside, you see the following:
 
 > read second page
 [ Spell Room                                          Score: 197  Moves: 315 ]
-To Rescue a Royal Person from A Kidnapping: ─────────────────────────────────────────────────── 1) The kidnapper must be disposed of suitably. 2) Hold a snowflake, then ki.. ... ....
+To Rescue a Royal Person from A Kidnapping: ─────────────────────────────────────────────────── 1) The kidnapper must be disposed of suitably.
+            2) Hold a snowflake, then ki.. ... ....
 
 At this point the writing becomes smudged and illegible, trailing off the bottom of the page.
 

@@ -21,13 +21,9 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 Welcome to HIGHE, the adventures of Elizabeth ("El") Highe, a game programmer for Appalachia Networked, Ltd, the famous computer game company. In this game, you will portray El Highe as she races against time to write a computer game that is urgently needed to save the financial situation of Appalachia Networked. Not being the organized type, El Highe of course writes from the "inside out", quite literally getting into her work. You'll see what I mean. Of course, it should be understood that this game is pure fiction, as are all characters, companies, computer games, etc, mentioned in it.  Any resemblance to real persons, companies, computer games, etc, is purely a coincidence. This game is Copyright (c) 1988 by Bill Larkins, who may be reached at CompuServe ID 72457,741, or on the Gamers forum on CompuServe (GO GAMERS). For instructions, hit "Y" for Yes when asked if you need instructions in a moment. This game may be distributed freely by modem, on BBSes, or in electronic form, but please, no modifications.
 
-The game was written using Adventure Game Toolkit from Softworks.
-It must be run using RUN.EXE from version 1.18 of Adventure Game
-Toolkit, and is distributed under license from Softworks. If you
-enjoy the game, I highly recommend that you get a copy of AGT
-and try your hand at writing your own text games! It's fun!
-          --- HIT ANY KEY ---
+The game was written using Adventure Game Toolkit from Softworks. It must be run using RUN.EXE from version 1.18 of Adventure Game Toolkit, and is distributed under license from Softworks. If you enjoy the game, I highly recommend that you get a copy of AGT and try your hand at writing your own text games! It's fun!
 
+[Press any key...]
 e
 
 [ Your Office                                             Score: 0  Moves: 0 ]

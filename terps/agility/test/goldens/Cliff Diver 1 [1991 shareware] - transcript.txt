@@ -172,14 +172,14 @@ just off to the south.
 
 > push door
 
-A sensor causes hydraulic valves to open overhead. The door vibrates slightly
-before opening down the middle, sliding into left and right wall pockets.
-          --- HIT ANY KEY ---
+A sensor causes hydraulic valves to open overhead. The door vibrates slightly before opening down the middle, sliding into left and right wall pockets.
+
+[Press any key...]
 
 [ Ninth Floor: Elevator                                  Score: 0  Moves: 21 ]
-As I step through, keeping an eye on the panels, more valves open overhead.
-With a collective sigh all the valves reset as the door closes.
-          --- HIT ANY KEY ---
+As I step through, keeping an eye on the panels, more valves open overhead. With a collective sigh all the valves reset as the door closes.
+
+[Press any key...]
 
 [ Ninth Floor: Elevator                                  Score: 0  Moves: 22 ]
 I personally don't care much for elevators.
@@ -314,14 +314,14 @@ just off to the south.
 
 > push door
 
-A sensor causes hydraulic valves to open overhead. The door vibrates slightly
-before opening down the middle, sliding into left and right wall pockets.
-          --- HIT ANY KEY ---
+A sensor causes hydraulic valves to open overhead. The door vibrates slightly before opening down the middle, sliding into left and right wall pockets.
+
+[Press any key...]
 
 [ Ninth Floor: Elevator                                  Score: 0  Moves: 46 ]
-As I step through, keeping an eye on the panels, more valves open overhead.
-With a collective sigh all the valves reset as the door closes.
-          --- HIT ANY KEY ---
+As I step through, keeping an eye on the panels, more valves open overhead. With a collective sigh all the valves reset as the door closes.
+
+[Press any key...]
 
 [ Ninth Floor: Elevator                                  Score: 0  Moves: 47 ]
 I personally don't care much for elevators.
@@ -338,7 +338,8 @@ You know those glass ones that crawl along the outside of a building?  Keep em' 
 These chairs are rather shaky and unstable, but I can manage. From here I can just reach the handle on the hatch and slide it open.
 
 There, that's got it. It's open. Now I can climb up into the elevator shaft.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Ninth Floor: (above elevator)                          Score: 0  Moves: 48 ]
 For cryin' out loud!  Now I know how poor old Geppetto must have felt after being swallowed by that whale.
@@ -444,7 +445,8 @@ Well, perhaps what I gathered together upstairs will come in handy down here.
 Before I can turn around and inventory what I have, the doors close. Overhead all the valves open, dumping the valuable air supply they had built up. Something tells me this door won't open, no matter how hard I try.
 
 Swell.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Eighth Floor: East Lobby                              Score: 10  Moves: 65 ]
 If I didn't know better, I'd swear I was standing in the old Egyptian theater.
@@ -532,7 +534,7 @@ Standing by the window, I look out at the marina, softly whistling the theme fro
 
 "There goes my hat, little buddy."  [HIGHER VOICE]  "I'll get it, Skipper"
 
-He fell for it. When the pill hit the water, he spun around, opened that yap of his, and it dissappeared like a quarter down a sewer. This fish may be a maneater, but he and his whole family are about as bright as a pack of burnt-out lightbulbs.
+He fell for it. When the pill hit the water, he spun around, opened that yap of his, and it dissappeared like a quarter down a sewer. This fish may be a man-eater, but he and his whole family are about as bright as a pack of burnt-out lightbulbs.
 
 Drowsy?, somnolent?, lethargic?, soporific?, hypnotic?, dreamy?  Yeah, I guess that pretty much describes his condition.
 
@@ -590,7 +592,8 @@ Of course, back then I only had a few feet to drop, not eight stories.
 There's just enough rope that I can make it down one story to what looks like an open window on the next floor.
 
 Boy, it's cold out here tonight.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Seventh Floor: South Hall                             Score: 30  Moves: 84 ]
 MADE IT!  I'm on the seventh floor-- and without one single piece of inventory from upstairs ... again!
@@ -711,9 +714,9 @@ Taking each step one at a time (not knowing how many other steps might be rotten
 
 A blast of air shoots up from down below the stairwell, blowing dust into my face. Blinking my eyes, I wait for the blast to subside before I set the step into place again. The bond takes hold almost at once, putting a seal between the stairwell and that black hole down below. With the stairway repaired I continue on down.
 
-Halfway down, the stairs turn to the left. From the landing, I can see down to
-the next floor.
-          --- HIT ANY KEY ---
+Halfway down, the stairs turn to the left. From the landing, I can see down to the next floor.
+
+[Press any key...]
 
 [ Sixth Floor: Hall                                    Score: 60  Moves: 104 ]
 Stepping onto the next floor, I look around. The coast is clear-- and so is my inventory!  RATS!  I forgot to hang on to what I had upstairs. This is getting to be a habit.
@@ -924,7 +927,8 @@ I tie the string around the stem of the balloon to close it off, loop the stem b
 Stepping off of the ledge, I'm lifted slightly by the balloon. I rise a couple of inches before my weight takes over and I begin to slowly float down toward the next floor. I can see an open window directly below me.
 
 Without trying to increase my decent, I begin to swing my legs back and forth.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Fifth Floor: South Hall                             Score: 100  Moves: 138 ]
 MADE IT!  I timed my swing to send me feet-first through the open window. I had to turn loose of the balloon to break my fall, so I lost that-- along with anything else I had from upstairs ... AGAIN!
@@ -1016,9 +1020,9 @@ I'm hit with gallons of water; not in a fan or a spray, but a direct deluge of S
 
 Four women, dressed in red, blue, green, and white robes, are sleeping on the carpet. The woman in the white robe wears a chain around her neck with a small gold key hanging from it.
 
-Discovering that I'm less than fully dressed for introductions, I leave the
-room the same way I came in, not making a sound. (phew!) That was close!
-          --- HIT ANY KEY ---
+Discovering that I'm less than fully dressed for introductions, I leave the room the same way I came in, not making a sound. (phew!) That was close!
+
+[Press any key...]
 
 [ Fifth Floor: East Hall                              Score: 100  Moves: 152 ]
 End of the trail. This is the east end of the hall.
@@ -1093,9 +1097,9 @@ area behind the wall just in front of me, downstairs.
 
 As I make my way down from the floor above, the sound grows as I approach the corner landing. It follows the stairs down and around the corner. I start to put my hands in my pockets. That's when I discover that this bathrobe has no pockets -- I heard that!  SHUT-UP!  I made a mistake and forgot to bring something with me. Lighten up, for crying out loud.
 
-I can't go back upstairs, I wouldn't know what to say if I ran into Tatiana.
-I better head downstairs ... find out what I'm getting into.
-          --- HIT ANY KEY ---
+I can't go back upstairs, I wouldn't know what to say if I ran into Tatiana. I better head downstairs ... find out what I'm getting into.
+
+[Press any key...]
 
 [ Fourth Floor: Pool Lobby                            Score: 150  Moves: 163 ]
 I see women like her every day. Why should ... she be ... any different?
@@ -1175,7 +1179,7 @@ There's an open doorway to the north and a hallway that runs to the east.
 [ Fourth Floor: Cafe Lobby                            Score: 150  Moves: 172 ]
 This is the lobby of a little coffee and salad bar, designed to look like a Paris street cafe (through that door off to the south).
 
-My guess is Zamboni asks his guests to stop diving into the pool for a moment and dive into a Chef's Salad with a glass of wine. The idea is helped along by turning off the underwater pool music and providing entertainment from a threepiece jazz band. A few of the hotels I've been in could use an idea like this.
+My guess is Zamboni asks his guests to stop diving into the pool for a moment and dive into a Chef's Salad with a glass of wine. The idea is helped along by turning off the underwater pool music and providing entertainment from a three-piece jazz band. A few of the hotels I've been in could use an idea like this.
 
 I can see a wide ledge outside an open window to the east. Boy, it's cold out there tonight.
 
@@ -1198,7 +1202,8 @@ Watching that video tape on diving was worth it. I learned how to turn around an
 Stepping off and making a short upward motion with the handle, I drop several inches before the umbrella opens and begins to slow my descent. Facing toward the building, I'm able to guide myself by slightly twisting the handle.
 
 Guaging my speed (which is increasing), I let go at just the right moment...
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Third Floor: East Hall                              Score: 210  Moves: 175 ]
 ...to REACH OUT and GRAB HOLD of the windowsill on the next floor.
@@ -1254,7 +1259,7 @@ Get the LIQUID?  Ok, I reach over and pick up the LIQUID.
 > drink liquid
 
 [ Third Floor: Main Lab, East                         Score: 210  Moves: 182 ]
-Seconds after drinking the liquid, a warm sensation develops in the pit of my stomach. Warmth radiates down through my legs and up my back, where it spills over my shoulders and down into my chest. Warmth becomes heat in my feet and hands, making me shift my weight and shake my fingers. I feel a sense of wellbeing and an increase in my strength and stamina. And no bitter aftertaste, either. Taking a step, I look down to see that I've left a large print in the floor of the lab. Looking around, I see I've left several prints. Leaning on the table leaves a deep depression in the surface where my elbow was.
+Seconds after drinking the liquid, a warm sensation develops in the pit of my stomach. Warmth radiates down through my legs and up my back, where it spills over my shoulders and down into my chest. Warmth becomes heat in my feet and hands, making me shift my weight and shake my fingers. I feel a sense of well-being and an increase in my strength and stamina. And no bitter aftertaste, either. Taking a step, I look down to see that I've left a large print in the floor of the lab. Looking around, I see I've left several prints. Leaning on the table leaves a deep depression in the surface where my elbow was.
 
 So, that stuff increases your strength. I wonder if Sutter St. Deli can order me a case of it?
 
@@ -1282,7 +1287,7 @@ THE DOOR DOWN THE HALL AND SCREAM AT THE TOP OF MY LUNGS... but I decide to just
 
 > s
 [ Third Floor: Zami's Day Care                        Score: 210  Moves: 186 ]
-(hawouf!) The smell of modeling clay, scented coloring markers and those premoistened mop-up towelettes is enough to put anyone out.
+(hawouf!) The smell of modeling clay, scented coloring markers and those pre-moistened mop-up towelettes is enough to put anyone out.
 
 Everything in here is scaled down for children between the age of two and that age when they're placed on the endangered species list by the sweet little old ladies who manage these places.
 
@@ -1302,12 +1307,9 @@ This section is designed for hearty childhood playtime. There's a swing set, a j
 
 > slide down slide
 
-As I clear the top of the ladder and start my way down, I break the beam of a
-security sensor built into the slide. That triggers a trap door in the floor
-directly under the end of the slide. The metal is bonded with some non-stick
-coating, so I can't stop myself. My speed increases as I head for the opening.
-I sail off the end of the slide, drop a couple of inches through the hole...
-          --- HIT ANY KEY ---
+As I clear the top of the ladder and start my way down, I break the beam of a security sensor built into the slide. That triggers a trap door in the floor directly under the end of the slide. The metal is bonded with some non-stick coating, so I can't stop myself. My speed increases as I head for the opening. I sail off the end of the slide, drop a couple of inches through the hole...
+
+[Press any key...]
 
 [ Second Floor: South Hall                            Score: 280  Moves: 189 ]
 ...and straight down to the next floor.
@@ -1360,10 +1362,9 @@ I turn the glass over and wait for what seems like a lifetime while one drop for
 
 > climb tree
 
-The natives of Ohmigoli Island run up and down these things like they were step
-ladders. It's takes a while, but soon I get the hang of it. I can reach the air
-register in the ceiling. Just one more push and-- there, I got it off.
-          --- HIT ANY KEY ---
+The natives of Ohmigoli Island run up and down these things like they were step ladders. It's takes a while, but soon I get the hang of it. I can reach the air register in the ceiling. Just one more push and-- there, I got it off.
+
+[Press any key...]
 
 [ Second Floor: Air Duct, West                        Score: 280  Moves: 196 ]
 This is the west end of an aluminum air duct. It's built in three sections that continue along to the east.

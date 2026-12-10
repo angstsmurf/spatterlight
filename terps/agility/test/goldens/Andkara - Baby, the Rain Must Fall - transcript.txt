@@ -164,7 +164,8 @@ members of the band. Come, we have much work to do."
 Then, motioning you to precede her out of her home, she passes through the door
 then closes it. She moves from animal to animal, setting each one free.
 "They will be able to care for themselves."
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Cottage Glen                                          Score: 25  Moves: 22 ]
   A small thatched-roof cottage lies to the north here.  There are animals all
@@ -243,9 +244,9 @@ As you return to the entrance to the rocky valley, Karalyn states that the figur
 
 Karalyn motions you aside and says, "This must be the pair of which the prophecy speaks. We must allow them to come with us!"
 
-  Although you have doubts about the wisdom of allowing two children to follow
-you, you agree to let them come along.
-          --- HIT ANY KEY ---
+Although you have doubts about the wisdom of allowing two children to follow you, you agree to let them come along.
+
+[Press any key...]
 
 [ Valley Entrance                                       Score: 45  Moves: 33 ]
 As you make preparations to leave the valley, you notice that the children are making motions with their hands, as if communicating with each other in code.
@@ -779,32 +780,23 @@ You reach into the bag and give the guard 14 gold coins.
 
 The guard looks surprised and quickly closes the opening in the gate.  He reopens it and says, "Wait a few minutes while I check with my superior."
 
-  Karalyn says, "Everyone sit down while I make some necessary explanations.
-Now that the Band is complete, I can reveal some things that will be familiar
-to some, but not others.
-          --- HIT ANY KEY ---
+Karalyn says, "Everyone sit down while I make some necessary explanations. Now that the Band is complete, I can reveal some things that will be familiar to some, but not others.
+
+[Press any key...]
 
 "About one thousand, six hundred years ago, there was a terrible war in this land. Today, we call this the Dim War, since very little is remembered about it. What information that survived is fragmentary. We know that it centered around two great nations, but nothing about them has come down to us. When the war was finished, most of the people had been wiped out. Our civilization as we know it today was created by a brother and sister, Andrew and Kara, who discovered the principals of magic that allow us to exist. Our land is named for them, and I myself bear a variation of my ancestor's name.
 
-  "No one knows what makes the magic of our world function. What magic we can
-use, we use by rote. Discoveries are occasionally made, but only after years
-of trial and error. Andrew and Kara had a source of information that is
-unknown to us today. Near the end of his life, Andrew lost much of the mental
-acuity which had served him for so long, and began to develop an attitude of
-protectiveness about his world. Somehow, just before his death, he was able to
-cast one last, great spell, which has both benefited and cursed us, even to
-this day. Anyone killing another person, even if accidently, is immediately
-sent to a magical cell, never to escape. This is what makes fighting so
-dangerous. Any death which occurs is punished immediately." Melaia makes a face
-          --- HIT ANY KEY ---
+"No one knows what makes the magic of our world function. What magic we can use, we use by rote. Discoveries are occasionally made, but only after years of trial and error. Andrew and Kara had a source of information that is unknown to us today. Near the end of his life, Andrew lost much of the mental acuity which had served him for so long, and began to develop an attitude of protectiveness about his world. Somehow, just before his death, he was able to cast one last, great spell, which has both benefited and cursed us, even to this day. Anyone killing another person, even if accidently, is immediately sent to a magical cell, never to escape. This is what makes fighting so dangerous. Any death which occurs is punished immediately." Melaia makes a face
+
+[Press any key...]
 
 "But someone has managed to finally circumvent this age-old spell and begun sending the acid rain into the land. That someone is a wizard name Galdrax. Galdrax has been working for years to discover any details possible about the source of our magic and why so many of the spells we cast require such precision in the wording.
 
 Galdrax has discovered something so important that it has obviously cost him his mind. Although arrogant, the wizard I knew would not have caused such destruction. We must travel to his fortress to the north and stop him or all of us are doomed."
 
-  The entire band sits and thinks about this until the guard returns and opens
-the gate to the city.
-          --- HIT ANY KEY ---
+The entire band sits and thinks about this until the guard returns and opens the gate to the city.
+
+[Press any key...]
 
 [ Southern City Gate                                   Score: 100  Moves: 84 ]
   You are on the southern edge of a busy, confusing city.  The gate through
@@ -2349,7 +2341,9 @@ holding court. There is an exit to the west.
 
 > look
 [ Banquet Hall                                        Score: 270  Moves: 248 ]
-Before you can move, Galdrax looks at your group and laughs. "You idiots. Why do you not pay attention to your own prophecies?  'The Band of one plus three plus three.' Do you have some idea that hair color would rule the day." The evil wizard finds this amusing. "Anyone studying the old tales should realize that the old ones were fascinated by the deepest, most pervasive dichotomy of the human race and certainly isn't skin or hair or skin coloring. You pose no more danger to me the wind or rain. Guards, gather up this vermin and put them back where they belong." But before Galdrax's guards can move a muscle, Aldar, who has yet to speak a single word, steps forward, and stands directly in front of him. With back erect and eyes boring deep into his, Aldar reaches up to remove the grey cap. A gasp moves through the room, both friend and foe, as Aldar, in a clear, soprano voice, says "Watch who you call vermin, wizard!", as her waist-length blond hair falls down her back. She winds up her sling and catches the wizard directly between the eyes. The battle is on.
+  Before you can move, Galdrax looks at your group and laughs.
+  "You idiots. Why do you not pay attention to your own prophecies?  'The Band of one plus three plus three.' Do you have some idea that hair color would rule the day." The evil wizard finds this amusing. "Anyone studying the old tales should realize that the old ones were fascinated by the deepest, most pervasive dichotomy of the human race and certainly isn't skin or hair or skin coloring. You pose no more danger to me the wind or rain. Guards, gather up this vermin and put them back where they belong."
+  But before Galdrax's guards can move a muscle, Aldar, who has yet to speak a single word, steps forward, and stands directly in front of him. With back erect and eyes boring deep into his, Aldar reaches up to remove the grey cap. A gasp moves through the room, both friend and foe, as Aldar, in a clear, soprano voice, says "Watch who you call vermin, wizard!", as her waist-length blond hair falls down her back. She winds up her sling and catches the wizard directly between the eyes. The battle is on.
 
   The banquet hall is filled with Gladrax's men and they are all trying to
 get their chance to greet you personally!
@@ -2594,9 +2588,9 @@ The members of the band look sad, but they all know that you must go. Karalyn sa
 
 You say goodbye to each of your friends.  Christopher and the twins will live in the forest, Melaia is returning to her mountaintop home and the sorceress will return to her cottage. Yalda looks at you with sad eyes, but, before you can say your farewell, he turns and vanishes into the trees.
 
-  You lie down on the bed and, just as you begin to fall asleep, you realize
-that there are questions that were never answered. But it is too late.
-          --- HIT ANY KEY ---
+You lie down on the bed and, just as you begin to fall asleep, you realize that there are questions that were never answered. But it is too late.
+
+[Press any key...]
 
 [ Home Again                                          Score: 300  Moves: 266 ]
 As you open your eyes, you stretch and feel rested from a good night's sleep. You rise and seem to remember some sort of dream, but it must not have been very impressive, since you can't seem to recall any details about it. You stumble into the bathroom to brush your teeth. There, in the mirror, you stare at your reflection in shock. You look at you arm and see nothing unusual but, in the mirror, you can see the bracelet!

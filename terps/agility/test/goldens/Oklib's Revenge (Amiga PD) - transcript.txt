@@ -42,14 +42,9 @@ It wasn't hard to see the old devil had planned the whole thing. He put on a goo
 
 Meanwhile a small figure in black robes was drawing some strange symbols on the ground and muttering to himself. Before you really understood what was happening, Oklib spun you round, got you slightly off-balance and, with a pat on the back, you were propelled onto the symbols and vanished from the sight of your former companions.
 
-You found yourself falling, falling through blackness, getting short of breath
-until you thought you would pass out. Then suddenly you landed by a rickety old
-signpost in the middle of a strange meadow that you'd never seen before in your
-life. As you dusted yourself off, you vowed that, somehow or other, you'd find
-your way back and show Oklib just what you thought of him for doing this to
-you!
-          --- HIT ANY KEY ---
+You found yourself falling, falling through blackness, getting short of breath until you thought you would pass out. Then suddenly you landed by a rickety old signpost in the middle of a strange meadow that you'd never seen before in your life. As you dusted yourself off, you vowed that, somehow or other, you'd find your way back and show Oklib just what you thought of him for doing this to you!
 
+[Press any key...]
 i
 
 [ Crossroads                                              Score: 0  Moves: 0 ]
@@ -549,8 +544,8 @@ let's be frank about it." He smiles again. "Small, but quite tasty apart from
 one thing, his shield. I've got the darn thing caught between my back teeth.
 You haven't got anything I could use to pick it out with, have you?"
 He holds out a huge clawed foot, and cocks his head on one side, expectantly.
-          --- HIT ANY KEY ---
 
+[Press any key...]
 g
 
 [ Dragon's Lair                                         Score: 19  Moves: 88 ]

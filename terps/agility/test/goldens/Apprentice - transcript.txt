@@ -55,10 +55,9 @@ suppose we will be happy enough to grant you First Apprenticeship.
 
 It'll also look good on your record if you learn some magic, even if it's some dumb hidey-hands trick. If you see anyone doing any keep a close eye on them--try to figure it out without asking... Here, if you want a challenge: see if you can dream something into existence, or do some healing. Those'll get you some points. I know that the Old Guys in the High Chamber would be both grateful and sincerely impressed if you could liberate Habib's Book of passageways from the vault under the tower of the moon. Or bolder even, find and destroy the mirror of souls, liberate Dardhek from the Angry King. You'd have to find a way into the castle, get out alive. Balls needed. You would be made grand wizard of this whole kingdom if you did, but I can't imagine how you'd go about any of that. You'll be on your own if you wade out that far. Just get back alive with these things and that'll be enough for the Low Council's consideration. But don't even think of gaining admittance at the Transit door without the compass." You begin to ask what is so special about the compass, when the Magii completes his penetration into the stone. You spin around, aware suddenly that you are no longer in a corner of the library study... but rather in a chamber of crude gray blocks. A chamber with no apparrent exit or egress.
 
-You feel a momentary surge of panic. A part of you wishes to learn a
-little more about the tests you wil be facing. The stone walls around
-you tell you the test has already begun.
-          --- HIT ANY KEY ---
+You feel a momentary surge of panic. A part of you wishes to learn a little more about the tests you wil be facing. The stone walls around you tell you the test has already begun.
+
+[Press any key...]
 
 [ Dank, windowless, doorless cel                         Score: 33  Moves: 0 ]
 You are in a very small chamber. There are no doors or windows. The stone walls seem to press in on you. The flagstone floor is cold  underfoot. The room is lit by a strange blue luminescence, so subtle that when you first found yourself here, you couldn't sense it. Now your eyes are sensitized to it, and you can see pretty well. You wonder how you got in here, but more important is the question of how you will get out.

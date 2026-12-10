@@ -33,7 +33,8 @@ please do not distribute the game in modified form! Susan is a good friend,
 and the game is entirely raunchy enough as is; while Susan has given
 permission to distribute the game in this form, I doubt if she would
 approve modifications. So, on with the game. Enjoy!
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Sidewalk                                                Score: 0  Moves: 0 ]
 This is the sidewalk in front of your girlfriend Susan's house, which

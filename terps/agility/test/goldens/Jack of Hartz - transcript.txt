@@ -26,11 +26,9 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 Aye. You've done it again. Managed to get yourself roped into setting off on yet another wild goose chase for your King. This time it's Princess Zandria who's gone missing - kidnapped, it's thought. Given how distraught the King sounded when you were summoned to the Royal Palace she must be one of his favourite daughters; which is odd, as you are unable to recall the name Zandria, try as you might. But then the King has so many daughters it's difficult keeping track of them all. As a nobleman (Sir Jack) of the small kingdom of Hartz you are expected to do the King's bidding instantly and without question, which is why you're here, at the start of your quest. As an afterthought the King presented you with his very own hunting horn before you set off, with vague instructions to use it only after you have found the missing Princess. He also mentioned that the Queen of Hartz has lost her favourite brooch while on a picnic, and is offering a reward for its return.
 
-According to local legend there is an underground realm somewhere beyond the
-forests, ruled by a strange dragon-like creature. No-one living can remember
-where the entrance to this underworld is supposed to be; and anyway, it all
-sounds a very unlikely tale - the stuff of dreams and fairy stories....
-          --- HIT ANY KEY ---
+According to local legend there is an underground realm somewhere beyond the forests, ruled by a strange dragon-like creature. No-one living can remember where the entrance to this underworld is supposed to be; and anyway, it all sounds a very unlikely tale - the stuff of dreams and fairy stories....
+
+[Press any key...]
 
 [ ROYAL FOREST                                            Score: 0  Moves: 0 ]
 A sheltered glade in the Royal Forests, surrounded on all sides by tall, graceful trees. One in particular stands out because of its immense size. To the east a path meanders through the forest, while to the south can be seen a pit.  Northwards further progress is barred by high mountains, and dense forest stretches away as far as the eye can see to the west. The pleasant sound of chirping birds fills the air.
@@ -597,13 +595,9 @@ The hole is much larger now.
 The hole is now huge.  Without warning the ground gives way and you slip and slide downwards for a short distance. Luckily for you there appears to be a layer of soft sand at the bottom.
 
 > dig
-Suddenly the bottom of the hole gives way, and you feel yourself sliding yet
-further down, this time through a rocky funnel in the ground. You feel the
-rock crumbling under your fingers as you try to slow your fall, and then with
-a final thud you land feet-first in a room far below, with all your
-possessions scattered around you.
-          --- HIT ANY KEY ---
+Suddenly the bottom of the hole gives way, and you feel yourself sliding yet further down, this time through a rocky funnel in the ground. You feel the rock crumbling under your fingers as you try to slow your fall, and then with a final thud you land feet-first in a room far below, with all your possessions scattered around you.
 
+[Press any key...]
 s
 [ WIDE TUNNEL                                          Score: 17  Moves: 117 ]
 Ooops. Your torch goes out. Looks like it's not literally everlasting.
@@ -821,11 +815,9 @@ The torch sails through the air in a graceful arc, and lands on the strip of san
 
 > jump
 
-Taking a running leap, you dive from the cliff.  Your body sails through the
-air and plummets toward the water at a frightening speed. You hit the surface
-of the lake with an enormous splash.
-          --- HIT ANY KEY ---
+Taking a running leap, you dive from the cliff.  Your body sails through the air and plummets toward the water at a frightening speed. You hit the surface of the lake with an enormous splash.
 
+[Press any key...]
 g
 [ SWIMMING IN LAKE                                     Score: 47  Moves: 158 ]
 After landing in the lake you look around. The water you are floating in is surprisingly warm.  As you swim about you notice a thin strip of beach to the south, while further north a jagged line of rocks breaks through the smooth surface of the lake.

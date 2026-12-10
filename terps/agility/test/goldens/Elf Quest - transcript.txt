@@ -28,36 +28,15 @@ You watch slowly as the daylight above fades away, and then you realize that you
 You wake up.  You find yourself laying on a type of stone bed, in a warm, but dim candlelight.  Bolting upright in bed, you look over and see a tiny man bent over a pot of something.  He leans in farther and takes a sniff of whatever is in the pot.  He mumbles something, reaches for a mug, and leans back over into the kettle.  He turns towards you with a rusted pewter mug, and a joyful look of surprise spreads across his wrinkled face.
 
         "Ah, awake are we?  Wonderful.  You are just the type we need."
-        You look back at him, confused.  "I don't understand..." you say to
-him.  He hands you the mug, which contains, you now see, coffee, but it has a
-much more pleasant aroma than what you drank back on the farm.
-        "Many years ago..."  You look up, startled. "Many years ago, we dwarf-
-folk lived in peace and harmony.  We all worked together, healthy, happy, and
-wealthy.  We must have been blind to see that times would not change.  At what
-seemed the peak of our prosperity, Grindor, the great ogre, and his army of
-ogres took over our underground kingdom.  It became a place of dread and gloom.
-all but the very old were made to be slaves, serving Grindor's every command.
-was not made to be a slave, because of my bad leg.  But I was one of the few wh
-managed to escape...  I may be the only free one now... the others were - are -
-dead."
+        You look back at him, confused.  "I don't understand..." you say to him.  He hands you the mug, which contains, you now see, coffee, but it has a much more pleasant aroma than what you drank back on the farm.
+        "Many years ago..."  You look up, startled. "Many years ago, we dwarf-folk lived in peace and harmony.  We all worked together, healthy, happy, and wealthy.  We must have been blind to see that times would not change.  At what seemed the peak of our prosperity, Grindor, the great ogre, and his army of ogres took over our underground kingdom.  It became a place of dread and gloom. all but the very old were made to be slaves, serving Grindor's every command. was not made to be a slave, because of my bad leg.  But I was one of the few wh managed to escape...  I may be the only free one now... the others were - are - dead."
         "What am I to do?" you ask. "How can I help?"
-        "The prophets say there is but one chosen one.  They have acquired a
-vision of him, and a few have drawn pictures of him and how he will arrive."
-He gestures towards the wall.  You cannot believe your eyes.  There are 3 pic-
-tures, one of an elf looking very much like you, one of one falling in a cave,
-and one other, of one sitting on a stump, in the woods, drinking from a leather
-sack of wine.  You almost fall off of your bed in shock.  "Go through that door
-In the room beyond, you will find a dagger and some other useful objects.  You
-must defeat the great ogre, and then you will become king.  But beware! Members
-of Grindor's army are still at large!  And - DO NOT MENTION A WORD OF WHAT YOU
+        "The prophets say there is but one chosen one.  They have acquired a vision of him, and a few have drawn pictures of him and how he will arrive." He gestures towards the wall.  You cannot believe your eyes.  There are 3 pictures, one of an elf looking very much like you, one of one falling in a cave, and one other, of one sitting on a stump, in the woods, drinking from a leather sack of wine.  You almost fall off of your bed in shock.  "Go through that door In the room beyond, you will find a dagger and some other useful objects.  You must defeat the great ogre, and then you will become king.  But beware! Members of Grindor's army are still at large!  And - DO NOT MENTION A WORD OF WHAT YOU
 HAVE HEARD HERE TODAY!
-        You walk towards the door, and open it.  Your eyes can barely adjust to
-the dim light, but you manage to regain your sight.  You stop and wonder if thi
-was the last time you would wake up.
-        A small creature runs towards you.  "I can help you in times of need.
-will follow your every instruction, even when it is dark.  I will help you as
-you make your way through your quest.  How can I help you, master?
-          --- HIT ANY KEY ---
+        You walk towards the door, and open it.  Your eyes can barely adjust to the dim light, but you manage to regain your sight.  You stop and wonder if thi was the last time you would wake up.
+        A small creature runs towards you.  "I can help you in times of need. will follow your every instruction, even when it is dark.  I will help you as you make your way through your quest.  How can I help you, master?
+
+[Press any key...]
 
 [ Outside Dwarf's Cave                                   Score: 40  Moves: 0 ]
 You are in a small room outside the Dwarf's cave.  You cannot go back, since th

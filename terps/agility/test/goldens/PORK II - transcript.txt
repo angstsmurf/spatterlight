@@ -132,7 +132,7 @@ At last, the spell cast by the evil Gizzard ends, and you feel yourself free to 
 
 > s
 [ Footbridge                                             Score: 0  Moves: 16 ]
-This is a narrow footbridge, extending over a rushing stream in a NorthSouth direction, from a narrow tunnel to your North. To the South, you see a huge cavern opening out.
+This is a narrow footbridge, extending over a rushing stream in a North-South direction, from a narrow tunnel to your North. To the South, you see a huge cavern opening out.
 
 > s
 [ Footbridge                                             Score: 0  Moves: 17 ]

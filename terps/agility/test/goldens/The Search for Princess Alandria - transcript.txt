@@ -26,7 +26,8 @@ Many thoughts run through your head, after receiving the summons from the king. 
 
                 THE SEARCH FOR PRINCESS ALANDRIA
                 (C) COPYRIGHT JASON BILLARD 1999
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ forest                                                  Score: 0  Moves: 0 ]
 You are standing in a forest, tall trees are all around you.  To

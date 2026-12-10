@@ -54,7 +54,8 @@ The Mysterious Stranger tells you that although the Silent Song has been lost, i
 And so, Sebac sets you down upon the Plain of the Uninvited and with a
 last, lingering glance in your direction, soars into the blue sky and vanishes
 over the golden horizon...........
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ THE UNINVITED PLAIN                                     Score: 0  Moves: 0 ]
 Oh woe is this land, ravaged and torn by long millennia of evil and madness. This Plain stretches south towards the Forgotten Hills and due east into the Saddest Lands. The Plain is devoid of life, even the most stubborn of weeds refuse to grow here. Truly a desolate and anguished place that owes much of of its desolation to that which has infested the land in ages past. The Black Wanderer and the madness of the Unborn One. A pathway winds west through the dust.
@@ -279,7 +280,8 @@ You stand on the shores of a great lake, the Waters of Ramadalara. The lake appe
                             TO LEGION IT MUST BE SAID....
 
 You plunge into the icy water.......
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ THE WATERS OF RAMADALARA                              Score: 24  Moves: 42 ]
 You are deep in the Waters of Ramadalara and the depths seem to be calling to you but you can sense some unseen dangers lurking here. Strange eddies and currents seem to be pulling you in many different directions at once. Quickly now, make a decision before it is too late. Quickly..... quickly.....
@@ -321,7 +323,8 @@ The Mysterious Stranger appears before you, his long hair flowing in the
 water. 'How foolish but how brave,' he cries. 'I resurrect thee to do my
 bidding. Go now, the Souls shall not trouble thee!' He carries you safely
 to shore.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ THE WATERS OF RAMADALARA                              Score: 29  Moves: 48 ]
 You stand on the shores of a great lake, the Waters of Ramadalara. The lake appears serene and quiet, as though no danger could possibly lurk beneath its quiescent surface. But beware! Tales tell of suffering and death within these silent depths. The trail leads north from here.
@@ -381,7 +384,8 @@ You pick up the old medallion.
 As you press the crucifix, a section of the wall moves away and you tumble down what appears to be a chute.... down.... down.... down....
 
 ....to land bruised but safe at the foot of the Great Wall.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ THE GREAT WALL                                        Score: 38  Moves: 59 ]
 You stand at the foot of the Great Wall staring up at the completely sheer face of these heights. No hand or footholds can be found. Pitons and ropes are the only way up but you don't seem to be carrying them. It may be advisable to go and look for such items before venturing further here. The path runs north from the cliff face.
@@ -726,9 +730,9 @@ You pick up the die and it shows a one. Strange die, this one!
 You pick up the die and it shows a one. Strange die, this one!
 
 > throw die
-As you roll the die, it comes up a six and a voice booms, 'Lucky, Lucky.'
-The wall fades and you are pulled forward.....
-          --- HIT ANY KEY ---
+As you roll the die, it comes up a six and a voice booms, 'Lucky, Lucky.' The wall fades and you are pulled forward.....
+
+[Press any key...]
 
 [ ELECTRIC AVENUE                                      Score: 70  Moves: 121 ]
 You find yourself within a tiny chamber that is barely large enough for you to fit into. To the north can be seen violent bolts of electricity zig-zagging across the pathway. Certain death lies in that direction! The only other way lies to the east.
@@ -893,7 +897,8 @@ Perhaps your greatest mistake ever, adventurer! You seem to have tumbled headlon
 
 Well done - this seems to be the bottom of the wishing well and your wish
 is granted - the shaft vanishes and you are thrown forward.........
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ .....INTO THE FIRE.....                              Score: 93  Moves: 150 ]
 From the frying pan into the fire. Sptyuhnb shggdfds vbb xa s ddd dfkkd ahhg .. somethings wrong in hereeee .. d s aassss ..is it a bug gggg or ... cvbb .. help .. help ... ssdfgh
@@ -901,7 +906,8 @@ From the frying pan into the fire. Sptyuhnb shggdfds vbb xa s ddd dfkkd ahhg .. 
 > fix bug
 
 You are an expert - you fixed that bug very quickly!
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ A MIST AHEAD                                         Score: 95  Moves: 151 ]
 That was very clever! I feel much better now! Strange what can happen in this nether world! There is a path ahead to the north that seems to disappear into a dark mist.......
@@ -950,7 +956,8 @@ more and so we must pass. Be not afraid. I am with you, always.........
 
 Come......
     ............. it is time ...........
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ IN THE NEST                                         Score: 100  Moves: 156 ]
 ***** You have died! *****

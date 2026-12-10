@@ -23,14 +23,9 @@ The visitor appears to be a small man, about 22 years old, dressed in clothing a
 
 "In shame and fear, I went to her house under the cloak of night, hoping to steal the vase back and destroy it. I was discovered and fled, but one of the guards of the house shot me with an arrow. The wound soon killed me.
 
-    "They buried my ashes in a tomb not far from here. Now I cannot
-pass on to the afterlife, not until the vase is destroyed. You must
-help me destroy the vase. I cannot do it myself; they have barred me
-from my own grave. I have wandered these lands, searching for someone
-to help me, but all who live here fear spirits. I have seen you. You
-are brave and honorable. I beg of you to follow me to my tomb, for my
-ashes lie within that very work of art that caused my death.
-          --- HIT ANY KEY ---
+"They buried my ashes in a tomb not far from here. Now I cannot pass on to the afterlife, not until the vase is destroyed. You must help me destroy the vase. I cannot do it myself; they have barred me from my own grave. I have wandered these lands, searching for someone to help me, but all who live here fear spirits. I have seen you. You are brave and honorable. I beg of you to follow me to my tomb, for my ashes lie within that very work of art that caused my death.
+
+[Press any key...]
 
 [ Outside the Artisan's Tomb                              Score: 0  Moves: 0 ]
 You are standing outside the Artisan's Tomb; a steep, grass covered hill. A grave robber's tunnel leads east into the tomb.
@@ -126,17 +121,16 @@ You are standing outside the Artisan's Tomb; a steep, grass covered hill. A grav
    You see a giant werebear.
 
 > wait
-    The werebear begins to circle you looking for an opening in your
-defense. Suddenly, the werebear begins to twitch his nose in an
-irritated fashion as if some smell does not agree with it. With a roar
-of rage the werebear turns tail and quickly trots off into the nearby
-woods.
-          --- HIT ANY KEY ---
+The werebear begins to circle you looking for an opening in your defense. Suddenly, the werebear begins to twitch his nose in an irritated fashion as if some smell does not agree with it. With a roar of rage the werebear turns tail and quickly trots off into the nearby woods.
+
+[Press any key...]
 
 [ ADVENTURE COMPLETED!                                 Score: 100  Moves: 20 ]
 Time passes...
 
-Jutzuka approaches you from the nearby forest. "I thank you for destroying the vase. You have done me a great service and I will be forever in your debt all my spirited life. Please accept my appologies for the werebear for he makes his home in the tomb. I did not believe him to be about this day." With those words Jutzuka turns and begins to walk into his final resting place.
+    Jutzuka approaches you from the nearby forest.
+    "I thank you for destroying the vase. You have done me a great service and I will be forever in your debt all my spirited life. Please accept my appologies for the werebear for he makes his home in the tomb. I did not believe him to be about this day."
+    With those words Jutzuka turns and begins to walk into his final resting place.
 
 ***** You have won! *****
 

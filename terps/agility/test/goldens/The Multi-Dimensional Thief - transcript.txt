@@ -26,10 +26,10 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 The test goes like this; you begin in a specially prepared set of rooms, and your only objective is to get out of them. Your prowess as a thief is not in question, however there are other talents to be tested. The rooms are pieces "borrowed" from other universes and magically spliced together to test your ability to deal with rapid changes of scenery, a prerequisite for any work in the Multi-Dimensional Thieves' Guild. A number of useful items have been added to the rooms, to make your test just that much more interesting.
 
-  Oh, and one more thing. Here's a few basic clues: examine everything you
-find, read most things, and, above all, think symmetrically. Good luck!
+Oh, and one more thing. Here's a few basic clues: examine everything you find, read most things, and, above all, think symmetrically. Good luck!
 ═══════════════════════════════════════════════════════════════════════════════
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Small Room                                              Score: 0  Moves: 0 ]
 Small Room
@@ -450,7 +450,7 @@ relatively small rectangular gaps in the walls to the south and east.
 > north
 [ Inch Tall: Large Room                                  Score: 0  Moves: 61 ]
 Inch Tall: Large Room
-If this room was large before, it comes close to infinite now. This place is so BIG that you might as well be outdoors. There appears to be no roof at all. Straining your eyes, you can just make out the walls to the east and west, with the huge rectangular gaps the exits have become. There's also a gigantic archshaped opening to the south. You can't actually see the north wall, but I'll make it a little bit easier on you: You can go that way. Don't say I never do anything for you.
+If this room was large before, it comes close to infinite now. This place is so BIG that you might as well be outdoors. There appears to be no roof at all. Straining your eyes, you can just make out the walls to the east and west, with the huge rectangular gaps the exits have become. There's also a gigantic arch-shaped opening to the south. You can't actually see the north wall, but I'll make it a little bit easier on you: You can go that way. Don't say I never do anything for you.
 
 > west
 [ Inch Tall: Kitchen                                     Score: 0  Moves: 62 ]

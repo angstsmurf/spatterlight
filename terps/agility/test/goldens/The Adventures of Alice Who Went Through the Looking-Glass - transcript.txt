@@ -20,23 +20,11 @@ This game is being executed by:
 
 Choose <A>GiliTy Information or <other> to start the game
 
-     You've woken up to a fine, fine morning.  The sun shines, the birds sing,
-and you feel wonderful.  Your cat, Dinah, greets you at your bedroom door.
-You see that her kittens follow her lovingly, and you feel that nothing could
-be finer than to be greeted by Dinah in the morning.
-   There is, however, a spectre on the horizon.  Today is the day for your
-mathematics lesson.  Of course, you could plead illness, but that would ruin
-your opportunity to go out and enjoy the rest of the day.  You get dressed and
-go downstairs, ruminating on how you could possibly skip your mathematics
-lesson and still be able to enjoy the rest of the day.  "There must be some
-solution," you think, "some way to elude my tutor and go out to play."
-If you lived far in the future instead of in A.D. 1865, we would say that you
-suffered from a malady called "female math anxiety."  But as you are only a
-little girl, and as you DO live in 1865, we can only say that you haven't
-studied.
-  Ah, well . . . . perhaps there is some way to avoid your imminent academic
-embarrasment . . .perhaps.  Perhaps it's somewhere in the house.
-          --- HIT ANY KEY ---
+You've woken up to a fine, fine morning.  The sun shines, the birds sing, and you feel wonderful.  Your cat, Dinah, greets you at your bedroom door. You see that her kittens follow her lovingly, and you feel that nothing could be finer than to be greeted by Dinah in the morning.
+   There is, however, a spectre on the horizon.  Today is the day for your mathematics lesson.  Of course, you could plead illness, but that would ruin your opportunity to go out and enjoy the rest of the day.  You get dressed and go downstairs, ruminating on how you could possibly skip your mathematics lesson and still be able to enjoy the rest of the day.  "There must be some solution," you think, "some way to elude my tutor and go out to play." If you lived far in the future instead of in A.D. 1865, we would say that you suffered from a malady called "female math anxiety."  But as you are only a little girl, and as you DO live in 1865, we can only say that you haven't studied.
+  Ah, well . . . . perhaps there is some way to avoid your imminent academic embarrasment . . .perhaps.  Perhaps it's somewhere in the house.
+
+[Press any key...]
 
 [ Drawing Room                                            Score: 0  Moves: 0 ]
   You are standing on the west side of the fireplace in the drawing room of

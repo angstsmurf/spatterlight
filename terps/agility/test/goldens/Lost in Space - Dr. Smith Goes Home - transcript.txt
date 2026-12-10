@@ -72,9 +72,9 @@ PLAYTESTERS:  Dr. Anne Smith   Debi Flummer   Tony Steele
 LOST IN SPACE:
      You wave goodbye as the chariot rolls over the dunes.  The Robinson family will be gone for at least a day.  You must get the ship spaceworthy and be gone before they return.
 
-     Judy and the Robot have remained behind with you, and would undoubtedly
-wish to hinder your plans.  You must do something about them as well.
-          --- HIT ANY KEY ---
+Judy and the Robot have remained behind with you, and would undoubtedly wish to hinder your plans.  You must do something about them as well.
+
+[Press any key...]
 
 [ Campsite                                                Score: 0  Moves: 0 ]
 
@@ -692,28 +692,13 @@ new solar system, or until it is opened from the outside.
    There is a freeze activation button here.
 
 > push button
-As you push the button, the tube closes and the cryogenic apparatus activates.
-You quickly lose consciousness.  Moments later, the tube opens and you step
-out.  You glance at the chronometer on the wall.  The date is July 2, 2011!
-Five and a half years have passed!  Quickly you glance out the viewport and see
-the planet Earth dead ahead!  You've done it!  You've returned home, and more
-importantly, you have won the game!!
-          --- HIT ANY KEY ---
+As you push the button, the tube closes and the cryogenic apparatus activates. You quickly lose consciousness.  Moments later, the tube opens and you step out.  You glance at the chronometer on the wall.  The date is July 2, 2011! Five and a half years have passed!  Quickly you glance out the viewport and see the planet Earth dead ahead!  You've done it!  You've returned home, and more importantly, you have won the game!!
 
-EPILOGUE:  You return to Earth, and to the money paid into your secret Swiss
-bank account by your former employer, Aeolis 14-Umbra, for your work in
-sabotaging the Jupiter 2 back in 1997.  You have plenty of money to satisfy
-even your own elegant appetites, but remain a fugitive.  That guard at Alpha
-Control that you slugged when you sabotaged the ship recognised you, and Earth
-authorities have known ever since the Jupiter took off that you were the one
-responsible for the sabotage.  You maintain a renegade existence.  Finally,
-with extradition treaties being what they are, you have no choice but to
-abandon Earth entirely.  Spending a good deal of your considerable fortune, you
-have the Jupiter-2 fitted with the newly invented warp drive and make your way
-to the now-thriving Earth colony on Alpha Centauri!  Oh the pain, the pain!
-You're back where you started, but at least you're rich.  You go into politics
-and are eventually elected mayor of Alpha Centauri's capital city, Robotville.
-          --- HIT ANY KEY ---
+[Press any key...]
+
+EPILOGUE:  You return to Earth, and to the money paid into your secret Swiss bank account by your former employer, Aeolis 14-Umbra, for your work in sabotaging the Jupiter 2 back in 1997.  You have plenty of money to satisfy even your own elegant appetites, but remain a fugitive.  That guard at Alpha Control that you slugged when you sabotaged the ship recognised you, and Earth authorities have known ever since the Jupiter took off that you were the one responsible for the sabotage.  You maintain a renegade existence.  Finally, with extradition treaties being what they are, you have no choice but to abandon Earth entirely.  Spending a good deal of your considerable fortune, you have the Jupiter-2 fitted with the newly invented warp drive and make your way to the now-thriving Earth colony on Alpha Centauri!  Oh the pain, the pain! You're back where you started, but at least you're rich.  You go into politics and are eventually elected mayor of Alpha Centauri's capital city, Robotville.
+
+[Press any key...]
 
 [ Freezing Tube                                          Score: 1  Moves: 68 ]
 ***** You have won! *****

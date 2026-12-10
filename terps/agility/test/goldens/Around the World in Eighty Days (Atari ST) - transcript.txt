@@ -29,7 +29,8 @@ You accept the bet and set out from London immediately that very day.  You inten
 Instructions to play this game: In order to move from one place to the next all you have to do is type the direction you want to travel in and press <Enter>.  The directions available are: North, South, East, West, Northeast, Northwest, Southeast, and Southwest.  You may abbreviate these to: N, S, E, W, NE, NW, SE, and SW.  You can also read things mentioned by typing: READ [the thing to be read].  If it has two parts, use _ to join.  If you go to the same place twice, the second time round the place description is short.  To see the full description again, type LOOK.  Some directions are not possible from a given place, but there are many ways or routes by which you can make your journey.
 
                   GOOD LUCK ON YOUR TRIP AROUND THE WORLD!
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ London                                                  Score: 0  Moves: 0 ]
 You are about to set out on your voyage around the world in eighty days. You are at Charing Cross Station in London.

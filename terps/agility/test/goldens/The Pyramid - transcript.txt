@@ -562,7 +562,7 @@ This is a Pharao's burial chamber. The walls are made of massive stone blocks fi
 
 > east
 [ Barque Room  >W UP                                   Score: 196  Moves: 82 ]
-The Pharao that was once buried in this pyramid must have had a profound love for the seas. This room contains all the state-ofthe-art nautical equipment of the time.
+The Pharao that was once buried in this pyramid must have had a profound love for the seas. This room contains all the state-of-the-art nautical equipment of the time.
 
 On a high pedestal in the room's center the pharaos barque is accessable by marble stairs.
 
@@ -585,7 +585,7 @@ This barque was to the pharao what a yacht might be to today's statesmen. It is 
 
 > down
 [ Barque Room  >W UP                                   Score: 146  Moves: 85 ]
-The Pharao that was once buried in this pyramid must have had a profound love for the seas. This room contains all the state-ofthe-art nautical equipment of the time.
+The Pharao that was once buried in this pyramid must have had a profound love for the seas. This room contains all the state-of-the-art nautical equipment of the time.
 
 On a high pedestal in the room's center the royal barque is accessable by a marble staircase.
 

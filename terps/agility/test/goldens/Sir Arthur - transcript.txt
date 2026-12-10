@@ -642,12 +642,9 @@ You are sitting on the throne of the Queen of the Underground. All around the ro
 
 > push button
 
-You push the button. You hear loud snaps and crackles, and you are surrounded
-by a bright blue light. The light is so bright that you have to close your
-eyes. You feel a cool breeze, and your body becomes light. Suddenly it's
-quiet, the breeze stops, and you open your eyes.
-          --- HIT ANY KEY ---
+You push the button. You hear loud snaps and crackles, and you are surrounded by a bright blue light. The light is so bright that you have to close your eyes. You feel a cool breeze, and your body becomes light. Suddenly it's quiet, the breeze stops, and you open your eyes.
 
+[Press any key...]
 w
 
 [ Kings Private Chamber                                Score: 25  Moves: 116 ]

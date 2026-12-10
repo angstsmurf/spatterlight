@@ -24,14 +24,9 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-Life has been kind of strange these days....you can't
-really make out what the hell your hospital - sorry,
-Institute - is coming to. Reckless procedures, personal
-complications....even your own daughter is acting sort
-of fishy.
-Could it be that you, in fact, are the one to solve
-the mystery of this generalized unprofessional conduct?
-          --- HIT ANY KEY ---
+Life has been kind of strange these days....you can't really make out what the hell your hospital - sorry, Institute - is coming to. Reckless procedures, personal complications....even your own daughter is acting sort of fishy. Could it be that you, in fact, are the one to solve the mystery of this generalized unprofessional conduct?
+
+[Press any key...]
 
 [ Entrance                                                Score: 0  Moves: 0 ]
 This is the entrance to the Richard Aloysius Thompson Honoris Institute of Oncology, Molecular Gastro-Enterology, Genetic Pathology, and a lot of other things strictly kept on paper. Incidentally, it's also where you work. The main gate leads north, and there is a sidewalk on either side of you.
@@ -519,8 +514,8 @@ George glares at you.
 You begin to inch away from the door, explaining that - in your opinion - the Institute of Marital Psychoneurology, or whatever its goddamn name is, is sheer garbage. (Of course, since George looks like a sensitive man, you use gentler language than that.)
 
 George seems to get angrier......
-          --- HIT ANY KEY ---
 
+[Press any key...]
 g
 [ Bedroom                                              Score: 265  Moves: 63 ]
 Then he stops and laughs.
@@ -1123,15 +1118,15 @@ Summoning up all your courage, your nerve, and your experience of trashy novels,
 
 Obviously, you've done a good job.
 
-"William", she says, condescendingly, "I now see how unworthy you are of me.
-But I cannot trust you. I need proof, William, proof! Something to
-believe in!"
-          --- HIT ANY KEY ---
+"William", she says, condescendingly, "I now see how unworthy you are of me. But I cannot trust you. I need proof, William, proof! Something to believe in!"
+
+[Press any key...]
 
 You take the letter out of your pocket, smooth it out, and hand it unceremoniously to her. "Here", you say, in your best legal manner, "is the proof, Bertha." "Don't call me Bertha!" she says irritably, and reads the letter. As she reads every line, her face turns first blue, then green, then red, then brown, and finally red again, until you are forcibly reminded of Gmelin's test for bile salts. "Ah, Bruce....", she says, and collapses into the sofa.
 
 Almost immediately Bruce rushes into the room.....
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 "I will not describe what happened next, for such moments are horrible
 to see, and even worse to describe...."
@@ -1152,7 +1147,8 @@ Well, you've done it, Bill! Saved the hospital, saved three patients,
 saved Adolf White.........and saved yourself.
 
                         THE  END
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Lounge                                             Score: 1070  Moves: 137 ]
 "I want to thank all of you guys - it's been a lot of fun."

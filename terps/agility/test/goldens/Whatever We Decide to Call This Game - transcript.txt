@@ -33,9 +33,9 @@ The story goes like this: it's your first day at University, and you don't know 
 
 toilet, you'll probably do yourself some awful damage, whereas if you don't get enrolled, the worst that can happen is getting kicked out. (3) Obtain a parking sticker. You actually do own a car (I use the term loosely) and it's parked illegally, so find a sticker quickly.
 
- There are other, smaller things to do, but you'll find out about them without
-me spoiling the entire game for you. Good luck. You're gonna need it.
-          --- HIT ANY KEY ---
+There are other, smaller things to do, but you'll find out about them without me spoiling the entire game for you. Good luck. You're gonna need it.
+
+[Press any key...]
 
 [ Entrance                                                Score: 0  Moves: 0 ]
 You are standing in front of a very important looking entrance-thinger. You
@@ -139,7 +139,7 @@ This room in the Medicine building is devoted to displaying the endeavours of me
 
 > sw
 [ Between Buildings                                      Score: 1  Moves: 15 ]
-This is a pathway between two segments of the Medicine building. Sandstonecoloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
+This is a pathway between two segments of the Medicine building. Sandstone-coloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
 
 > e
 [ Outside The Tower                                      Score: 1  Moves: 16 ]
@@ -253,7 +253,7 @@ You are just outside a circular 10 storey building which is painted pearly white
 [ Between Buildings                                      Score: 4  Moves: 34 ]
 You are a cat. (I'm never going to let you forget this!)
 
-This is a pathway between two segments of the Medicine building. Sandstonecoloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
+This is a pathway between two segments of the Medicine building. Sandstone-coloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
 
 > ne
 [ Medicine Building                                      Score: 4  Moves: 35 ]
@@ -477,7 +477,7 @@ This room in the Medicine building is devoted to displaying the endeavours of me
 
 > sw
 [ Between Buildings                                      Score: 6  Moves: 72 ]
-This is a pathway between two segments of the Medicine building. Sandstonecoloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
+This is a pathway between two segments of the Medicine building. Sandstone-coloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
 
 > e
 [ Outside The Tower                                      Score: 6  Moves: 73 ]
@@ -601,7 +601,7 @@ You are just outside a circular 10 storey building which is painted pearly white
 
 > w
 [ Between Buildings                                     Score: 12  Moves: 99 ]
-This is a pathway between two segments of the Medicine building. Sandstonecoloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
+This is a pathway between two segments of the Medicine building. Sandstone-coloured sandstone walls are about all you can see here. Arches lead into the aforementioned building to the northeast and southwest, while to the northwest there is a flash of green. To the east is a walkway. There is a huge ugly concrete and glass structure to the south.
 
 > ne
 [ Medicine Building                                    Score: 12  Moves: 100 ]

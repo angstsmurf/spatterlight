@@ -390,7 +390,7 @@ Congratulations!  Your cleverness has been rewarded with some more points.
 
 > w
 [ Den (of Lions)                                        Score: 65  Moves: 62 ]
-This is obviously the den.  I say obvious because the family of ferociouslooking lions who are glaring at you for disturbing them are presently occupying the room.  Behind them to the north is an open doorway.
+This is obviously the den.  I say obvious because the family of ferocious-looking lions who are glaring at you for disturbing them are presently occupying the room.  Behind them to the north is an open doorway.
 
 > tame lions
 [ Den (of Lions)                                        Score: 70  Moves: 63 ]

@@ -1600,9 +1600,9 @@ You pour the flaming liquid onto the strange, half-seen lock binding your notebo
 
 Tark looks truly alert for the first time since you met her.  She nods at you with approval, and fades away.  The empty robe falls to the floor.
 
-"Jesus, Phil," says Paul.  "You look like hell.  And what happened to your
-clothes, anyway?"
-          --- HIT ANY KEY ---
+"Jesus, Phil," says Paul.  "You look like hell.  And what happened to your clothes, anyway?"
+
+[Press any key...]
 
 [ Dining Area                                          Score: 70  Moves: 219 ]
 ***** You have won! *****

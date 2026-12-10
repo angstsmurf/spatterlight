@@ -259,8 +259,8 @@ Flashing my open wallet to the bus driver, I quickly head for an empty seat. The
   ing me your Muni pass?"
 
 I flip the plastic sleeve to one side and show the driver my pass.
-          --- HIT ANY KEY ---
 
+[Press any key...]
 s
 [ ANNIE        ║          ANNIE                         Score: 65  Moves: 18 ]
 Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
@@ -320,12 +320,9 @@ I'm facing 3rd. Stevenson is off to the north. Market is to the south.
 
 Now what? board the bus
 
-Flashing my Muni pass to the bus driver, I take a seat across from a group of
-first-graders on their way to the art museum. As the bus pulls out, a young
-boy slips me a note. He looks away as I read, "If you've any compassion, sir,
-we beg you to please hijack this bus and take Mrs. Gunther as your hostage."
-          --- HIT ANY KEY ---
+Flashing my Muni pass to the bus driver, I take a seat across from a group of first-graders on their way to the art museum. As the bus pulls out, a young boy slips me a note. He looks away as I read, "If you've any compassion, sir, we beg you to please hijack this bus and take Mrs. Gunther as your hostage."
 
+[Press any key...]
 s
 [ MISSOURI     ║       MISSOURI                         Score: 70  Moves: 23 ]
 Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
@@ -617,12 +614,9 @@ Dennis Valeux's Eastside Gallery is to the west.
 
 Now what? board the bus
 
-Flashing my Muni pass to the bus driver, I take a seat across from a woman
-holding a charcoal pencil in one hand and one of those hardbound blank sketch-
-books in the other. Everytime a passenger leaves or enters, she flips another
-page and starts sketching again. Obviously an amateur artist.
-          --- HIT ANY KEY ---
+Flashing my Muni pass to the bus driver, I take a seat across from a woman holding a charcoal pencil in one hand and one of those hardbound blank sketchbooks in the other. Everytime a passenger leaves or enters, she flips another page and starts sketching again. Obviously an amateur artist.
 
+[Press any key...]
 n
 [ FRANKLIN       ║     FRANKLIN                         Score: 95  Moves: 52 ]
 Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
@@ -911,12 +905,9 @@ I'm facing Gough. Greenwich is off to the north. Filbert is to the south.
 
 Now what? board the bus
 
-Flashing my Muni pass to the bus driver, I take a seat across from a darling
-little old lady in a dark-blue dress. She points to a sign that says the front
-seats are reserved for the elderly. I point to a sign showing the 49'ers foot-
-ball schedule. While she looks away, I quietly move a couple seats down.
-          --- HIT ANY KEY ---
+Flashing my Muni pass to the bus driver, I take a seat across from a darling little old lady in a dark-blue dress. She points to a sign that says the front seats are reserved for the elderly. I point to a sign showing the 49'ers football schedule. While she looks away, I quietly move a couple seats down.
 
+[Press any key...]
 s
 [ CHURCH         ║       CHURCH                        Score: 120  Moves: 80 ]
 Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
@@ -1207,8 +1198,8 @@ Flashing my open wallet to the bus driver, I quickly head for an empty seat. The
   showing me your Muni pass?"
 
 I flip the plastic sleeve to one side and show the driver my pass.
-          --- HIT ANY KEY ---
 
+[Press any key...]
 e
 [ 44TH         ║           44TH                       Score: 145  Moves: 108 ]
 Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
@@ -1497,8 +1488,8 @@ Flashing my open wallet to the bus driver, I quickly head for an empty seat. The
   showing me your Muni pass?"
 
 I flip the plastic sleeve to one side and show the driver my pass.
-          --- HIT ANY KEY ---
 
+[Press any key...]
 e
 [ CLEMENT       ═       CLEMENT                       Score: 170  Moves: 135 ]
 Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
@@ -1803,12 +1794,9 @@ La-- <sigh...> La Chateau Valeux ... is west.                     <big deal>
 
 Now what? board the bus
 
-Flashing my Muni pass to the bus driver, I take a seat across from a group of
-religious zealots heading for a convention across town. I'm nearly blinded by
-the intense brightness of their charismatic smiles as they greet me simultane-
-ously; each handing me a pamphlet describing a different level of thought.
-          --- HIT ANY KEY ---
+Flashing my Muni pass to the bus driver, I take a seat across from a group of religious zealots heading for a convention across town. I'm nearly blinded by the intense brightness of their charismatic smiles as they greet me simultaneously; each handing me a pamphlet describing a different level of thought.
 
+[Press any key...]
 n
 [ ALABAMA      ║        ALABAMA                       Score: 275  Moves: 166 ]
 Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
@@ -1860,8 +1848,8 @@ Flashing my open wallet to the bus driver, I quickly head for an empty seat. The
   ing me your Muni pass?"
 
 I flip the plastic sleeve to one side and show the driver my pass.
-          --- HIT ANY KEY ---
 
+[Press any key...]
 s
 [ ANNIE        ║          ANNIE                       Score: 280  Moves: 171 ]
 Despite the stops every five to ten blocks and the fact that two-thirds of the stoplights were against us, we made good time getting across town. After four dozen stops I saw that we were entering a new district and reached up to pull the cord overhead. A bell sounded above the door: STOP REQUESTED. The driver pulled the bus to a non-jarring stop somewhere along the middle of the block.
@@ -1923,9 +1911,9 @@ Beverly steps out of the back room, grabs me by the lapels and plants a long wet
  "Thank you, Mr. Diver. Thank you for everything you've done. I believe my
   sister can rest easier now, knowing that Valeux has been taken care of."
 
-<phew...> I'm a little breathless myself ... but not from running around the
-city for most of the day. I leave the photo shop and head upstairs...
-          --- HIT ANY KEY ---
+<phew...> I'm a little breathless myself ... but not from running around the city for most of the day. I leave the photo shop and head upstairs...
+
+[Press any key...]
 
 [ 681 MARKET STREET      Office                       Score: 280  Moves: 175 ]
 681 MARKET STREET      Office

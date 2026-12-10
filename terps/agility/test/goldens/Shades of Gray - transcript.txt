@@ -1364,8 +1364,8 @@ The door to your car opens, and a group of sweaty, red-faced men confronts you. 
 He grabs you by the arm, pulls you out of the train, and throws you to the ground.  One of the men kicks dust in your eyes.  Another picks you up and punches you in the face.  You fall down onto the hard ground.
 
 Everything goes black...
-          --- HIT ANY KEY ---
 
+[Press any key...]
  
 
 [ Train Platform                                      Score: 175  Moves: 194 ]
@@ -1434,7 +1434,7 @@ You have come to the end of the road.  An eerie silence has fallen upon this are
 [ Field                                               Score: 175  Moves: 207 ]
 You hear leaves rustling behind you.  You turn and see some branches move on a distant bush.
 
-This field has obviously not been in use for some time.  The soil is hard and dry, and the only crops growing here are weeds.  There is an ominouslooking house to the east.
+This field has obviously not been in use for some time.  The soil is hard and dry, and the only crops growing here are weeds.  There is an ominous-looking house to the east.
 
 > e
 [ Front Porch                                         Score: 175  Moves: 208 ]
@@ -1550,8 +1550,8 @@ You awaken to find yourself on the battlefield.  A soldier is hovering above you
 You try to remember what happened.  You touch your head and you feel a bandage and a wet spot.  You look at your blurry hand and see a red smear. You look up at the grey, dead sky, wondering what will happen next.
 
 Everything goes black...
-          --- HIT ANY KEY ---
 
+[Press any key...]
  
 
 [ The Back of Your Mind                               Score: 295  Moves: 224 ]

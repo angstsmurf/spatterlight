@@ -22,27 +22,9 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-You have dreamt it for many nights now.  The shadowy figure of a woman
-appearing in your bedroom, waking you from your sleep.  She fades in and
-out in a white haze and tells you of a story of a small town, called
-Tamoret, that has been taken over by an evil being from the fourth
-dimension.  You toss and turn as she explains a scientist, named Dr.
-Braindead, had built a gateway to the fourth dimension and released this
-being who is now planning to spread his evil across your world.  Her
-voice quivers as she tells you that she is powerless in your dimension
-and she needs you to help send this being back to where he belongs.
-Then you wake up to find that the white shadow of a woman to be gone.
-That is until tonight.  As you slowly open your eyes, there she is,
-standing next to your bed, more solid than you had ever seen her
-before.  She leans close to you and says, "Please help us.  We are
-desperate and he must be returned to where he belongs.  Time is short
-now.  Within three of your weeks he will be strong and nothing will
-be able to stop him.  Take my hand and come with me to Tamoret.  You
-our are last hope."  You hesitate, but something deep from within you
-makes you stretch out your hand and slowly touch hers.  All goes black
-for a moment and then.......
-          --- HIT ANY KEY ---
+You have dreamt it for many nights now.  The shadowy figure of a woman appearing in your bedroom, waking you from your sleep.  She fades in and out in a white haze and tells you of a story of a small town, called Tamoret, that has been taken over by an evil being from the fourth dimension.  You toss and turn as she explains a scientist, named Dr. Braindead, had built a gateway to the fourth dimension and released this being who is now planning to spread his evil across your world.  Her voice quivers as she tells you that she is powerless in your dimension and she needs you to help send this being back to where he belongs. Then you wake up to find that the white shadow of a woman to be gone. That is until tonight.  As you slowly open your eyes, there she is, standing next to your bed, more solid than you had ever seen her before.  She leans close to you and says, "Please help us.  We are desperate and he must be returned to where he belongs.  Time is short now.  Within three of your weeks he will be strong and nothing will be able to stop him.  Take my hand and come with me to Tamoret.  You our are last hope."  You hesitate, but something deep from within you makes you stretch out your hand and slowly touch hers.  All goes black for a moment and then.......
 
+[Press any key...]
 x
 
 [ North Main Street                                       Score: 0  Moves: 0 ]

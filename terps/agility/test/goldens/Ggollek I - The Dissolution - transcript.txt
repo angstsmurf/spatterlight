@@ -27,10 +27,11 @@ Time passes in surges, then slows to a crawl.  Confusion reigns as you are rippe
 
 Panic builds as you sense that your final destination is something ancient, and hostile.  Life has no purpose in your new reality; it is something that flickers briefly, then expires, leaving no trace.  You feel your very soul being diluted by a mindless, inexolerable ether that cares little of its victims.
 
-Gradually, your will exerts itself as you realize that only calm coolheadedness gives you the only meagre chance you'll get for survival.
+Gradually, your will exerts itself as you realize that only calm cool-headedness gives you the only meagre chance you'll get for survival.
 
  Blindly, you grope to your feet, and open your eyes to see...
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Clearing, In Thorn Forest                               Score: 0  Moves: 0 ]
 
@@ -109,7 +110,7 @@ The trail runs north-south, and seems to enter a distant clearing to the west.
 [ On a River Beach                                        Score: 0  Moves: 9 ]
 
 On a River Beach
- You stand on the southern bank of a river that flows swiftly and silently to your north.  Various tinklings and gurglings reach your sound-starved ears.  The beach rounds bends to the northeast and southwest, while a wellcut trail starts to the south.
+ You stand on the southern bank of a river that flows swiftly and silently to your north.  Various tinklings and gurglings reach your sound-starved ears.  The beach rounds bends to the northeast and southwest, while a well-cut trail starts to the south.
 
   Illustrations:   thorn bush
 
@@ -129,7 +130,7 @@ Digging through the stones on the beach, you grab a stone that seems to fit your
 [ On a River Beach                                       Score: 0  Moves: 12 ]
 
 On a River Beach
- You stand on the southern bank of a river that flows swiftly and silently to your north.  Various tinklings and gurglings reach your sound-starved ears.  The beach rounds bends to the northeast and southwest, while a wellcut trail starts to the south.
+ You stand on the southern bank of a river that flows swiftly and silently to your north.  Various tinklings and gurglings reach your sound-starved ears.  The beach rounds bends to the northeast and southwest, while a well-cut trail starts to the south.
 
   Illustrations:   smooth rock  thorn bush
 
@@ -589,7 +590,7 @@ Bottom of Shaft
 [ Bottom of Shaft                                       Score: 70  Moves: 73 ]
 You hold the butterfly wings to your eyes, and gaze at the bright orb above you.  Suddenly, you can make something out in the sun!  It's indistinct, so you continue to stare....and stare....and stare....but you can't make it out! Your straining eyes pour tears as you continue your obsessed observations, but with a cry of pain and futility you tear your eyes from the orb, dropping the butterfly wings in the process.  There is a tiny crunch as they break.
 
-After long moments of rubbing your tortured eyes, you once again look around, and jump back in shock.  The world around you, once faded and washedout, now has a crystal clarity.  You wonder how long it will last.
+After long moments of rubbing your tortured eyes, you once again look around, and jump back in shock.  The world around you, once faded and washed-out, now has a crystal clarity.  You wonder how long it will last.
 
 > s
 [ North Shore of Lake                                   Score: 70  Moves: 74 ]
@@ -842,7 +843,8 @@ The figure nods.  "Anyway," it says, as its hood is folded back to reveal the fa
  Your adventures will continue in GGOLLEK II: THE SHOPKEEPER.
 
  Thank you for playing.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [Press any key...]
 q

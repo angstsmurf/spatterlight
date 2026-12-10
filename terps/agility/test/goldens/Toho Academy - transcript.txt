@@ -41,7 +41,8 @@ hearing some sort of sirens a while ago. But there is nothing
 happening right now - and nobody around to ask. As you turn on the
 light switch, nothing happens. The power is off; luckily it's already
 getting light outside.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Suzuko's room                                          Score: 0    7:02 am ]
 
@@ -740,7 +741,7 @@ Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chao
 
 > get pamphlet
 [ Hospital Reception                                   Score: 127   12:37 am ]
-A friendly figure approaches. She appears to be one of the muchdespised Genemeld hybrids, but wears an Academy uniform. '   'Oh, my'... she says 'you got cut off too ? When they arrived this morning, we were meant to get to the airfield.. but then the bridge broke down. Can I come with you ? I can't fight, but I can heal you. You look like you need it.'' You are now carrying the medical pamphlet.
+A friendly figure approaches. She appears to be one of the much-despised Genemeld hybrids, but wears an Academy uniform. '   'Oh, my'... she says 'you got cut off too ? When they arrived this morning, we were meant to get to the airfield.. but then the bridge broke down. Can I come with you ? I can't fight, but I can heal you. You look like you need it.'' You are now carrying the medical pamphlet.
 
 > give durian to broohilda
 [ Hospital Reception                                   Score: 137   12:39 am ]
@@ -1020,7 +1021,7 @@ Illustrations:   credit card  auto pistol  replica panzerfaust  working databook
 
 > n
 [ Beach behind Academy N                               Score: 185    2:27 am ]
-As you look up, you see a huge explosion blossom where an aircraft has opened up on one of the flying monsters. Unfortunately, redhot shrapnel now rains down on you !
+As you look up, you see a huge explosion blossom where an aircraft has opened up on one of the flying monsters. Unfortunately, red-hot shrapnel now rains down on you !
 
 Beach behind Academy N
 The beach to the North is separated from the Academy by an arm of the

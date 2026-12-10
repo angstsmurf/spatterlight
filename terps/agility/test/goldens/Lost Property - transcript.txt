@@ -27,9 +27,9 @@ To restart after loading the game again, type RESTORE.
 
 To repeat a command, type G (or AGAIN).
 
-If you QUIT you have to start the whole game again from scratch, so it
-is a good idea to SAVE the game early and often, and RESTORE when necessary.
-          --- HIT ANY KEY ---
+If you QUIT you have to start the whole game again from scratch, so it is a good idea to SAVE the game early and often, and RESTORE when necessary.
+
+[Press any key...]
 
 [ Start                                                   Score: 0  Moves: 0 ]
 While you are sitting in the computer room, and waiting for the teacher to come out of the back office (where he has gone for a quick nervous breakdown), there is an announcement from the Vice-Principal. "Attention all students! A number of items have been lost around the school and environs. If you find them, please return them to the Vice-Principal's office. You can identify them by the asterisks around them. Look out for *Treasures*, if you can get them." Before we can let you loose around the school, we must know, are you a GIRL or a BOY?

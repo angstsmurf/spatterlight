@@ -25,18 +25,9 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 It is the year 1922. The scene is London. The roaring twenties have just begun and everybody is happy because the world war has ended.
 
-You, Pete Sharpeye, the famous private detective, are sitting in your
-office. The time is 22.00 and you have just poured yourself a good
-strong whiskey and are just about to drink it. Suddenly the telephone
-rings. You reach out for the receiver. "Hello, this is Pete Sharpeye
-speaking." "This is inspector Blind. Could you come to Victoria Street
-221B. I have a murder case and frankly speaking, I do not know what to
-do." You smile for yourself. Inspector Dumb Blind - the lousiest
-inspector in the whole yard is stuck! "OK, I shall be there in 15
-minutes" you say. Quickly, you swallow the whiskey, grab a cab and soon
-you are outside Victoria Street 221B....
-          --- HIT ANY KEY ---
+You, Pete Sharpeye, the famous private detective, are sitting in your office. The time is 22.00 and you have just poured yourself a good strong whiskey and are just about to drink it. Suddenly the telephone rings. You reach out for the receiver. "Hello, this is Pete Sharpeye speaking." "This is inspector Blind. Could you come to Victoria Street 221B. I have a murder case and frankly speaking, I do not know what to do." You smile for yourself. Inspector Dumb Blind - the lousiest inspector in the whole yard is stuck! "OK, I shall be there in 15 minutes" you say. Quickly, you swallow the whiskey, grab a cab and soon you are outside Victoria Street 221B....
 
+[Press any key...]
 o
 
 [ Outside the house.                                      Score: 0  Moves: 0 ]

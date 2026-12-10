@@ -37,13 +37,9 @@ You come awake suddenly, with the frightening certainty that there is someone el
 
 Yes, of course, holophone. Everyday household item. It's June 22 2098, and you're Nicholas MacGear, and you are about to graduate from the Chronos Academy. Eight sharp this very morning! As these simple and immediate facts of your existence assemble themselves in your mind like tired soldiers on a wintery field, you continue to stand, studying, or perhaps just staring at the details of your room. Just to get your blood flowing you walk once around the place, beginning with the little room to the northeast. You don't recognize what you see there. There is a tiny cushioned booth, and a single button on the wall. You check out the little room in the northwest corner of your apartment. There's the old standup closet you found on the street just last week. It is ajar. You reach uneasily for the antique glass doorknob and shut the closet. You glance at the damaged wall, the crookedly hanging painting, then return to the central room of your apartment. This leaves only the little room to your west. You stand in that doorway and look within. What you see there baffles you. A single complex appliance dominates the room. Again, that dislocated voice within informs you: it's your Hygenomat. Of course, you say. That's where you shower. It'll all come back to you. Meanwhile, you know what to do:
 
-Shower, eat, get yourself looking presentable, check your list of
-things to do. Get them done, and get to the graduation ceremony
-before 8:00. You glance at your watch... you have an hour and
-fifteen minutes... if you complete the little chores, you'll be
-able to make the 7:30 or the 7:45 northbound skybus, no problem.
-Why is it, though, that things seem a little strange and unfamiliar?
-          --- HIT ANY KEY ---
+Shower, eat, get yourself looking presentable, check your list of things to do. Get them done, and get to the graduation ceremony before 8:00. You glance at your watch... you have an hour and fifteen minutes... if you complete the little chores, you'll be able to make the 7:30 or the 7:45 northbound skybus, no problem. Why is it, though, that things seem a little strange and unfamiliar?
+
+[Press any key...]
 
 [ Your Apartment                                          Score: 0  Moves: 0 ]
 Your spartan flat: a bed, dresser, holo phone. You have your bathroom and a food dispensory. What else you need? Do you need help?
@@ -542,7 +538,7 @@ You thoughtfully give the shield to the kid.
 
 > ask kid about structure
 [ West end of utility lot.                             Score: 200  Moves: 87 ]
-Bobbi tells you that he thinks the building is some kind of interdimensional anomoly, which seems to you big talk coming from a kid. He says he is afraid to go near it, because of the dead grass around it, but that some of his friends have gone so far as to touch it... and all were frightened by the experience. As he tells you this, he keeps scanning the high grass. It occurs to you that you must warn him about sneaking into utility lots, and you do so. You ask him if he is here alone, and, as he answers you catch an inflection of mounting concern in his voice. "Me and the guys came in here... we're playing hide and seek. I think they're teasing me, that they've found some perfect place to hide... cause I swear I've looked everywhere. Unless they got in there..." He points to the dome.
+Bobbi tells you that he thinks the building is some kind of inter-dimensional anomoly, which seems to you big talk coming from a kid. He says he is afraid to go near it, because of the dead grass around it, but that some of his friends have gone so far as to touch it... and all were frightened by the experience. As he tells you this, he keeps scanning the high grass. It occurs to you that you must warn him about sneaking into utility lots, and you do so. You ask him if he is here alone, and, as he answers you catch an inflection of mounting concern in his voice. "Me and the guys came in here... we're playing hide and seek. I think they're teasing me, that they've found some perfect place to hide... cause I swear I've looked everywhere. Unless they got in there..." He points to the dome.
 
 As you stand there regarding the structure, something occurs that seems to confirm what the kid suggests. A tiny form appears at the apex of the dome. It grows rapidly larger, becoming a large metallic insect of some sort; just when it seems quite large enough it gets a little larger, till it is nearly man-sized. Then it strides from the top of the structure and onto the ground. It looks around... you see Bobbi ducking into high grass.
 

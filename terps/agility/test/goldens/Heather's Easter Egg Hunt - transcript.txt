@@ -42,10 +42,9 @@ Now Heather has a little brother named Alan.  He is nicknamed--Alan the Bink.  A
 
 Watch out for Alan the Bink. Sometimes he grabs your leg and says "I'm a gate".  You can't go anywhere until Alan the Bink let's go. The only way to get Alan the Bink to let go is to give him a toy or an Easter Egg.  You don't want to give up any Easter Eggs so pick up every toy you can.
 
-Alan the Bink found some colored locks.  He put them on doors
-and cabinets and things like that.  To open the doors you
-will have to find the right color key.
-          --- HIT ANY KEY ---
+Alan the Bink found some colored locks.  He put them on doors and cabinets and things like that.  To open the doors you will have to find the right color key.
+
+[Press any key...]
 
 [ Front Deck                                              Score: 0  Moves: 0 ]
 You are on the front deck. It is made of wood.  To the North is

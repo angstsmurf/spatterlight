@@ -1184,8 +1184,8 @@ humans within the deflection barrier,"  Scarman replies.
 rocket, Lord Sutekh."
   The vortex fades away and is replaced by the lid of the sarcophagus once
 again.  Marcus Scarman turns and heads out of the room.
-          --- HIT ANY KEY ---
 
+[Press any key...]
 g
 [ Priest's Hole                                        Score: 35  Moves: 218 ]
 This is a tiny priest's hole, with barely enough room to stretch your arms.

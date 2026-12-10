@@ -44,7 +44,8 @@ You wake with a start.  What time is it?  Did you miss the call for your reading
    Finally it sinks in.  There isn't a living soul in sight.  Dust and cobwebs
 are everywhere.  There is only one thought racing through your little brain...
                              "I WANT OUT!"
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ THE MOMENT OF DECISION                                  Score: 0  Moves: 0 ]
 Oh, by the way, the game has been set up for you to play it as an ACTOR. Would you rather be an ACTRESS?  (Please enter YES or NO.)
@@ -2962,7 +2963,7 @@ the wings.  The main stage is to the West.  The wings extend North and South.
 
 > give drink to girl
 [ An Alcove off the Wings Area                       Score: 9450  Moves: 558 ]
-Obligingly, you hand the can to the girl.  She rears back her head and chug-alugs it in one gulp.  Emitting one frog-like belch, she tosses the empty can over her shoulder then thanks you sweetly.
+Obligingly, you hand the can to the girl.  She rears back her head and chug-a-lugs it in one gulp.  Emitting one frog-like belch, she tosses the empty can over her shoulder then thanks you sweetly.
 
 > w
 [ Center-Stage                                       Score: 9450  Moves: 559 ]

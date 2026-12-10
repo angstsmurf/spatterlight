@@ -142,7 +142,8 @@ precious few.
         The capital of North Dakota is Bismarck.
 
 Thanks for playing!
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [Press any key...]
 

@@ -31,8 +31,8 @@ You are standing at the entrance to an nondescript tract house in suburban Mosqu
  should be easy and a real opportunity to prove your skills as a sleuth.
  Success here should assure a string of new clients as your fame spreads.
              This tape will self destruct in five minutes.
-          --- HIT ANY KEY ---
 
+[Press any key...]
 o
 
 [ Porch                                                   Score: 0  Moves: 0 ]
@@ -451,7 +451,8 @@ stands against the west wall. You can go east or south from here.
 
 > s
 [ Living Room                                          Score: 110  Moves: 70 ]
-The living room is decorated in fine furniture. This is Mrs. O's pride and joy. A wicker chair and an upholstered chair look like they're not meant for sitting. A sketch of a nude woman adorns the southwest corner (a younger Mrs. O?). You can imagine it being cordoned off with velvet ropes like a museum display. There are exits north and east of here. There is a mirror over the sofa.
+The living room is decorated in fine furniture. This is Mrs. O's pride and joy. A wicker chair and an upholstered chair look like they're not meant for sitting. A sketch of a nude woman adorns the southwest corner (a younger Mrs. O?). You can imagine it being cordoned off with velvet ropes like a museum display. There are exits north and east of here.
+  There is a mirror over the sofa.
 
    There is a strange picture on the west wall.
    There is an overstuffed sofa here.
@@ -556,7 +557,8 @@ This is the east end of the hall. Rooms lies to the south and to the east. The h
 
 > e
 [ Master Bedroom                                       Score: 140  Moves: 89 ]
-The king-size bed in this master bedroom takes up most of the room. Closets line the west wall and a chest of drawers stands on the south wall. There is a door to the north and exits to the west and northwest. There is a mirror on the dresser.
+The king-size bed in this master bedroom takes up most of the room. Closets line the west wall and a chest of drawers stands on the south wall. There is a door to the north and exits to the west and northwest.
+  There is a mirror on the dresser.
 
    There is a glass door here.
    There is a scribbled note here. ( on the mirror )
@@ -594,7 +596,8 @@ You flush the toilet and hear gallons of precious water (plus whatever else was 
 
 > se
 [ Master Bedroom                                       Score: 150  Moves: 96 ]
-The king-size bed in this master bedroom takes up most of the room. Closets line the west wall and a chest of drawers stands on the south wall. There is a door to the north and exits to the west and northwest. There is a mirror on the dresser.
+The king-size bed in this master bedroom takes up most of the room. Closets line the west wall and a chest of drawers stands on the south wall. There is a door to the north and exits to the west and northwest.
+  There is a mirror on the dresser.
 
    There is a glass door here.
    There is a wallpapered door connecting the master bath and bedroom.

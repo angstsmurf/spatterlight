@@ -299,6 +299,7 @@ agt_newline (void)
       line->real_length = gagt_get_string_real_length (&line->buffer);
       line->is_blank = gagt_is_string_blank (&line->buffer);
       line->is_hyphenated = gagt_is_string_hyphenated (&line->buffer);
+      line->keeps_hyphen = FALSE;
 
       /* The interpreter flags the lines of its object lists. */
       line->is_list_item = list_line;

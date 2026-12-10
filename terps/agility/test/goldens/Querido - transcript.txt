@@ -3687,14 +3687,9 @@ Het is een zeer massieve en vrijwel lege mahoniehouten tafel.
    Je ziet een verkreukeld dokument liggen.
 
 Wat ga je nu doen? > lees dokument
-De laatste sluiers voor uw geheugen vallen nu weg. Het dokument is een soort
-testament, waaruit blijkt dat de eigenaar van het kasteel dit aan u heeft
-nagelaten. U herinnert zich dit dokument na diens overlijden in handen te
-hebben gekregen en op weg gegaan te zijn naar het kasteel.
-Het dokument moet u zijn ontfutseld door Malwin in de oude schuur. Denkend
-aan de capsule die u daar hebt gevonden moet hij u daar verdoofd hebben door
-ongemerkt iets in uw drankje te hebben gestopt.
-          --- HIT ANY KEY ---
+De laatste sluiers voor uw geheugen vallen nu weg. Het dokument is een soort testament, waaruit blijkt dat de eigenaar van het kasteel dit aan u heeft nagelaten. U herinnert zich dit dokument na diens overlijden in handen te hebben gekregen en op weg gegaan te zijn naar het kasteel. Het dokument moet u zijn ontfutseld door Malwin in de oude schuur. Denkend aan de capsule die u daar hebt gevonden moet hij u daar verdoofd hebben door ongemerkt iets in uw drankje te hebben gestopt.
+
+[Press any key...]
 
 U realiseert zich verheugd dat uw rechtmatig eigendom met behulp van de familiebijbel en dit dokument nauwelijks meer te betwisten valt. U hebt het kasteel nog niet helemaal bezichtigd, maar het lijkt een waardevol bezit. U kunt het ook nog altijd verkopen...
 

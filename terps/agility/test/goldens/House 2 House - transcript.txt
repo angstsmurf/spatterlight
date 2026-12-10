@@ -22,7 +22,8 @@ It is another dreary monday morning,  and you wish you could stay in bed all day
 
          (c) Copywrite Jason Billard, Keith Billard 1997, 1998
                        All Rights Reserved
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Bathroom                                                Score: 0  Moves: 0 ]
 You are in a bathroom.  Around you is a towel rack, Medicine

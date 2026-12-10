@@ -34,7 +34,8 @@ lost in a trackless prairie with nothing but your wits to save
 your life . . . . . . . . .
                                   *
                                   *
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ PRAIRIE                                                 Score: 0  Moves: 0 ]
 You are in a Prairie, There is nothing but grass to be seen for miles around

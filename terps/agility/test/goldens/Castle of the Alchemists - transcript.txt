@@ -19,18 +19,9 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 Alone in the distance, under a misty mountain range, stands the Castle of the Alchemists.  In hundreds of years, only the bravest of souls have ventured through its great iron gateways, though its previous inhabitants have never locked them.  The alchemists, the kings, and the wizards of yore who formerly resided within it have long since faded into forgotten dreams, but its magic, though merely a fraction of the fantastic power that was once unleashed there, still remains.
 
-Early one morning, you walk across the sturdy planks of the drawbridge, and
-through the expansive but deserted courtyard.  You amble past the grand spiral
-staircase and into the Main Entrance.  As you stand and slowly look around,
-you feel the room begin to whirl, and the colors of the outside light
-dissolve.  Then, as the entire scene seems to materialize in the same place
-but in some other time, you suddenly find yourself clothed in a long, flowing
-robe, with amulets and charms of all sorts hanging from your neck.  You could
-be pummeled by an Ogre's club, changed into a frog through the sorcery of
-Circe, or sickled by the Black Death.  You might also fall in love with a
-Nymph, conjure up a Demon to serve you, or engage in a battle of wits with the
-Mad Scientist.  Your adventure in the Castle of the Alchemists has begun.
-          --- HIT ANY KEY ---
+Early one morning, you walk across the sturdy planks of the drawbridge, and through the expansive but deserted courtyard.  You amble past the grand spiral staircase and into the Main Entrance.  As you stand and slowly look around, you feel the room begin to whirl, and the colors of the outside light dissolve.  Then, as the entire scene seems to materialize in the same place but in some other time, you suddenly find yourself clothed in a long, flowing robe, with amulets and charms of all sorts hanging from your neck.  You could be pummeled by an Ogre's club, changed into a frog through the sorcery of Circe, or sickled by the Black Death.  You might also fall in love with a Nymph, conjure up a Demon to serve you, or engage in a battle of wits with the Mad Scientist.  Your adventure in the Castle of the Alchemists has begun.
+
+[Press any key...]
 
 [ Main Entrance                                           Score: 0  Moves: 0 ]
 This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
@@ -3788,7 +3779,7 @@ And what is a picnic without some picnic games?  The Basilisk and Cerberus are i
 
 Uh-oh, they are lining up for the tug-of-war!  The Behemoth, the Ghoul, and the Vampire are on one side with the Centaur, the Suit of Armor, the Gargoyle, and the Giant on the other.  The players are going to use the Amphisbaena as the rope, and its two heads are agreed that they do not want this to happen. But before they can get into an argument, the Giant Tarantula saves the day by spinning a strong rope just for the occasion!  You consider it odd that the Centaur's team has one more man than the Behemoth's, until you see the tail end of the rope on the Behemoth's side rise by itself!  Then you know that their fourth man is the Poltergeist.
 
-And, of course, there are the girls.  You see the Zombie, Hecate, the Banshee, and the Harpy pass in their best beach attire, and you hear a very authenticsounding whistle -- from the Werewolf, of course!
+And, of course, there are the girls.  You see the Zombie, Hecate, the Banshee, and the Harpy pass in their best beach attire, and you hear a very authentic-sounding whistle -- from the Werewolf, of course!
 
 As the picnickers notice your presence, they all wave and cheer!  "Nice going, Your Majesty," you hear a voice say.  You turn around to see Bella, the gorgeous redheaded witch, standing near the entrance to the Gazebo.  "But there is one more spell you have to cast, Your Majesty.  Don't you remember? It's December 24th, you know."
 

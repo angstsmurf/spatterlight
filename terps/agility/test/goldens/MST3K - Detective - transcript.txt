@@ -43,7 +43,8 @@ If you're wondering how he eats and breathes, and other science facts...
 Then repeat to yourself "it's just a show, I should really just relax,
 
      for Mystery Science Theater 3000."
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Chief's Office                                         Score: 10  Moves: 0 ]
 
@@ -670,6 +671,7 @@ MIKE:  I still liked this game WAY better than "Leather Goddesses of
 TOM:   Oh, yeah, definitely.
 CROW:  Shut up, Servo. That's not funny!
 TOM:   Geez, what's _your_ problem?
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 <end of input>

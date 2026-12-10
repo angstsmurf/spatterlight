@@ -23,47 +23,9 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 All systems ready the metallic and artificial, sounding computer voice issues forth from the two speakers mounted above the various instruments in your space craft.  Suddenly a voice breaks through your conscience, and you hear a person speaking.  You are cleared to launch the voice of the station system controller crackles over your sub space radio.  Through the view port you see the huge space doors begin to open on to the vast vesta of interstellar space.  Proceed with thrusters at one meter per second you instruct your ships computer.  You sit back and watch other ships pass, as the automatic guidance system guides your ship through the space dock, and into the vastness of interstellar space.  It seems to be another routine day, as you prepare to put your small space craft into hyper space.  For thirty years it has been the same old routine, transporting cargo from one outpost to another.  If only something different were to change this monotonous existence, you think to yourself as you make the transition into hyperspace.  Oh well you think at least it has been a routine trip for the last thirty years, why should anything change now.  Sitting back in the pilots seat, you relax for the three hours it will take your small craft to reach the next outpost.  Suddenly the voice of the ships computer jolts you to full alertness, "long range sensors have detected a Hostile vessel twenty degrees off the port bough, evasive action taken." "Computer identify enemy vessel?"  "Enemy vessel does not match any known ship types or any known specifications...  Again the voice of the on board computer intrudes on your conscience, "near miss by energy weapon."  You watch as several warning lights illuminate the complex consoles situated around you.  Staring through your view port there is a bright flash of green light, directly followed by the sound of the ship shuttering around you.
 
-Sparks and smoke pore from between many of the components
-contained in the ships systems.  "Direct hit by energy weapon,
-Major damage to critical systems."  "Return fire maximum spread
-and yield."  You watch with a smile on your face as a small thin
-red line lances forth from the powerful weapons array contained
-in the forward section of your ship.  glancing through the view
-port you watch as your weapon fire disrupts the containment field
-of the other ships warp core.  Suddenly Your view is filled with
-a tremendous and brilliant explosion, as the enemy vessel expands
-outward in an ever widening debris field.  Again the voice of the
-ships computer invades your conscience, "successful destruction
-of enemy vessel."  "Computer damage report?"  "The following
-systems have sustain damage propulsion,
-thrusters are available, life support."  "Computer search for a
-suitable landing destination?"  "Nearest destination is
-Tarabithia, point five parsecs from here." "Set course to
-Tarabithia thrusters only."  "Setting course estimated time of
-arrival is one hour."  Having an hour to kill you decide to
-research the ships computer for information about Tarabithia.
-Inputting your personal access code you call up the files on
-planetary history.  Tarabithia is a recently discover planet.  It
-is a class K planet, with an extremely Thin Oxygen/Nitrogen
-atmosphere.  Specific gravity within 0.5 to 1.5 Earth normal.
-Weather patterns are mostly dry and hot with temperatures ranging
-from 40 to 140 degrees Celsius.  Little area of fertile soil.  At
-best, you figure you could only survive there for a few hours.
-"Approaching Tarabithia," the voice of the computer announces.
-Tarabithia, you think to yourself, a desolate planet, and not fit
-for human life.  "computer activate atmosphere maneuvering
-system, and commence with landing sequence."  You feel your ship
-buffeted around by turbulence in the atmosphere as your ship
-approaches the surface of the planet.  Lights flash over the
-console, as the atmosphere maneuvering system searches for a
-suitable place to land.  With a soft thump your ship comes to
-rest in an open plain.  With only your wits to be your guide, You
-know now it is a struggle between life or death if you are to
-survive this alien planet.  Not only do many obstacles face you
-but your ship also needs to be repaired before you can leave this
-hostile world.  With hope in your heart you prepare yourself to
-begin exploring this alien world.
-          --- HIT ANY KEY ---
+Sparks and smoke pore from between many of the components contained in the ships systems.  "Direct hit by energy weapon, Major damage to critical systems."  "Return fire maximum spread and yield."  You watch with a smile on your face as a small thin red line lances forth from the powerful weapons array contained in the forward section of your ship.  glancing through the view port you watch as your weapon fire disrupts the containment field of the other ships warp core.  Suddenly Your view is filled with a tremendous and brilliant explosion, as the enemy vessel expands outward in an ever widening debris field.  Again the voice of the ships computer invades your conscience, "successful destruction of enemy vessel."  "Computer damage report?"  "The following systems have sustain damage propulsion, thrusters are available, life support."  "Computer search for a suitable landing destination?"  "Nearest destination is Tarabithia, point five parsecs from here." "Set course to Tarabithia thrusters only."  "Setting course estimated time of arrival is one hour."  Having an hour to kill you decide to research the ships computer for information about Tarabithia. Inputting your personal access code you call up the files on planetary history.  Tarabithia is a recently discover planet.  It is a class K planet, with an extremely Thin Oxygen/Nitrogen atmosphere.  Specific gravity within 0.5 to 1.5 Earth normal. Weather patterns are mostly dry and hot with temperatures ranging from 40 to 140 degrees Celsius.  Little area of fertile soil.  At best, you figure you could only survive there for a few hours. "Approaching Tarabithia," the voice of the computer announces. Tarabithia, you think to yourself, a desolate planet, and not fit for human life.  "computer activate atmosphere maneuvering system, and commence with landing sequence."  You feel your ship buffeted around by turbulence in the atmosphere as your ship approaches the surface of the planet.  Lights flash over the console, as the atmosphere maneuvering system searches for a suitable place to land.  With a soft thump your ship comes to rest in an open plain.  With only your wits to be your guide, You know now it is a struggle between life or death if you are to survive this alien planet.  Not only do many obstacles face you but your ship also needs to be repaired before you can leave this hostile world.  With hope in your heart you prepare yourself to begin exploring this alien world.
+
+[Press any key...]
 
 [ bridge                                                  Score: 0  Moves: 0 ]
 You are standing on the bridge of your ship.  Around you are various complex instruments and machinery used to navigate your way around the galaxy.  Through the view port, can be seen a vast desert that extends as far as the eye can see.  Various lights can be seen blinking around the control panels.  Several of them are flashing in irregular patterns. The navigation console as well as the communications console are here  A passage way leads out of the bridge area south of you.  Standing in one corner is your personal and thief proof security locker. a gangway leads down from here into the critical systems.

@@ -40,7 +40,8 @@ Charitable contributions may be sent to:
                             Paladin Associates, Inc.
                             P.O. Box 157
                             Fayetteville, NY 13066
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Player's Office                                         Score: 0  Moves: 0 ]
 You are standing in your office on your first day back at work following a fantastic cruise to the eastern Caribbean.  You are rested and full of energy, but not entirely refocussed on your job.  Half of your mind is still wandering the hot, white beaches of the Virgin Islands.
@@ -846,7 +847,7 @@ subscribe to the limited heartbeat theory.
 
 > s
 [ U.S. Environmental Protection                       Score: 300  Moves: 136 ]
-You are standing in the parking lot of the U.S. EPA.  There are many cars here. As you watch, you see one man being robbed by what appears to be a ten-yearold, and a teenager running away with a woman's purse.  The entrance is to the south.
+You are standing in the parking lot of the U.S. EPA.  There are many cars here. As you watch, you see one man being robbed by what appears to be a ten-year-old, and a teenager running away with a woman's purse.  The entrance is to the south.
 
 > s
 [ Entrance - U.S. EPA                                 Score: 300  Moves: 137 ]

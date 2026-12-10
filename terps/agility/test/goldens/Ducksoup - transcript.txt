@@ -31,12 +31,9 @@ She came into your office on a steamy city morning. A small angel desperately tr
  Awesome..Fast paced..A stunner of an ending..
                    __Seattle Post-Intelligencer
 
-This is a work of fiction. Names, characters, places and incidents either are
-the product of the author's imagination or are used fictitiously and any
-resemblance to actual persons, living or dead, events, or locales is entirely
-coincidental.
-          --- HIT ANY KEY ---
+This is a work of fiction. Names, characters, places and incidents either are the product of the author's imagination or are used fictitiously and any resemblance to actual persons, living or dead, events, or locales is entirely coincidental.
 
+[Press any key...]
 g
 
 [ Garage                                                  Score: 0  Moves: 0 ]
@@ -207,7 +204,25 @@ Flood says, "I know you are busy but a client of yours said that you would at le
 Everything fit together on her nicely but you can't always tell what a woman spends on her get-up the way you can with a man--no jewelry, for example, didn't mean she was broke. She sat as calmly as a toad waiting for flies, and the dog's presence didn't seem to unsettle her. It didn't look like a matrimonial to me. But I've made a career out of being wrong. So I just asked, "How can I help you?" in my neutral professional voice.
 
  "I want you to find somebody for me."
-   "Why?" Not that I give a senator's morals for her reasons, but this kind of question usually gives you a good clue to how much money the customer wants to spend. "Is that important?" she asked. "It is to me. How do I know you don't want to find this person and do some damage to them, for example?" "If I did, you wouldn't take the job?" I didn't need sarcasm this early in the morning. Even Pansy grinned appreciatively at her before rolling over and cracking another piece of her marrow bone. "I didn't say that. But I have to know what I'm getting into..." "So you can fix the price?" Okay, sure I have to fix the price. But she obviously didn't understand the complexities of my business. If I put a flat fee on the job and find the guy right away, I make money. But if I don't, then I'm out a lot of time and I don't make out so well. And if I set a daily rate and happen to find the guy right away, I still have to keep him under surveillance for a few more days before I turn him over to my client so that I make a decent buck. So I said, "I get paid for the work I do and the risks I take, just like anyone else. If I have to go looking down a sewer, I have to be paid for the possibility of rat bites even if I don't get bit, you understand?" "Yes, I understand quite well. But I don't have time to bargain with you. I'm not a good bargainer. I will pay you a thousand dollars if you will spend one week trying to find him--period." I pretended to think that one over. It was no contest--a grand a week is more than what some legitimate private eyes make. "Okay, sounds reasonable to me. I'll just need some basic facts and then I'll get right to work." You take out a yellow legal pad, your imitation silver ballpoint, and begin the interview. "Who are you looking for?" "My yellow rubber ducky." "Any a.k.a.'s" "What?" "Also known as . . . an alias, you know." "Well, I also call him Dumplings, if that's what you mean." "When was the last time you saw your rubber ducky?" "It was last night when I took my bubble bath." "Yes, go on Miss Flood." "Well, I had just finished my bath and stepped into the bedroom to put on my makeup." "Then what Miss Flood?" "I went in to rinse out the tub and Dumplings was gone. He just dissapered. Thats all I can tell you Mr. Burke." "Well Miss Flood, this case looks like a cinch for me. I'll have your rubber duck back to you within a week or my name is'nt Burke." She gets up from the couch, hands you a personal note and Pansy raises her massive head a few inches to watch the lady leave.
+   "Why?" Not that I give a senator's morals for her reasons, but this kind of question usually gives you a good clue to how much money the customer wants to spend.
+  "Is that important?" she asked.
+  "It is to me. How do I know you don't want to find this person and do some damage to them, for example?"
+  "If I did, you wouldn't take the job?"
+  I didn't need sarcasm this early in the morning. Even Pansy grinned appreciatively at her before rolling over and cracking another piece of her marrow bone.
+  "I didn't say that. But I have to know what I'm getting into..."
+  "So you can fix the price?"
+  Okay, sure I have to fix the price. But she obviously didn't understand the complexities of my business. If I put a flat fee on the job and find the guy right away, I make money. But if I don't, then I'm out a lot of time and I don't make out so well. And if I set a daily rate and happen to find the guy right away, I still have to keep him under surveillance for a few more days before I turn him over to my client so that I make a decent buck. So I said, "I get paid for the work I do and the risks I take, just like anyone else. If I have to go looking down a sewer, I have to be paid for the possibility of rat bites even if I don't get bit, you understand?"
+  "Yes, I understand quite well. But I don't have time to bargain with you. I'm not a good bargainer. I will pay you a thousand dollars if you will spend one week trying to find him--period."
+  I pretended to think that one over. It was no contest--a grand a week is more than what some legitimate private eyes make.
+  "Okay, sounds reasonable to me. I'll just need some basic facts and then I'll get right to work." You take out a yellow legal pad, your imitation silver ballpoint, and begin the interview. "Who are you looking for?"
+ "My yellow rubber ducky." "Any a.k.a.'s"
+  "What?" "Also known as . . . an alias, you know."
+  "Well, I also call him Dumplings, if that's what you mean." "When was the last time you saw your rubber ducky?"
+  "It was last night when I took my bubble bath." "Yes, go on Miss Flood."
+ "Well, I had just finished my bath and stepped into the bedroom to put on my makeup."
+ "Then what Miss Flood?" "I went in to rinse out the tub and Dumplings was gone. He just dissapered. Thats all I can tell you Mr. Burke."
+ "Well Miss Flood, this case looks like a cinch for me. I'll have your rubber duck back to you within a week or my name is'nt Burke."
+ She gets up from the couch, hands you a personal note and Pansy raises her massive head a few inches to watch the lady leave.
 
 > read note
 [ Office                                                Score: 55  Moves: 22 ]
@@ -1879,7 +1894,8 @@ see you again."
 "Hey Flood, that ducks head looks like Robert Redford."
  "Yes I know, isn't he the cutest."
 
-Flood grabs your belt buckle and pulls you close to her. "Oh sweetcakes, thank you so much for finding Dumplings." She puts the duck between you and her and wraps her arms around your neck. "Oh Burke tell me how you did it." "Don't even ask, Flood. I did it thats all." She plants her hot lips on your lips and your knees buckle under. She lets go of you and you bounce around on your knees.
+Flood grabs your belt buckle and pulls you close to her. "Oh sweetcakes, thank you so much for finding Dumplings." She puts the duck between you and her and wraps her arms around your neck. "Oh Burke tell me how you did it."
+ "Don't even ask, Flood. I did it thats all." She plants her hot lips on your lips and your knees buckle under. She lets go of you and you bounce around on your knees.
 
 "Oh Burke I just about forgot to give you the money I owe you. She digs in her purse and brings out a crisp thousand dollar bill.
 

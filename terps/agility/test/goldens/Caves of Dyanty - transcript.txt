@@ -25,21 +25,9 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 At one time, the planet Dyanty had been the home of an incredibly advanced race, but much time has passed since then, and the Dyantians mysteriously disappeared long ago.  All that remains of their fantastic civilization are the ruins of their immense cities.  When Dyanty and its ruins were accidently discovered by a space-going trader, it created quite a stir on Earth.  A team of archaeologists was immediately sent to Dyanty to set to work recovering all that remained in the colossal cities of the ancient Dyantians.  However, when, after five years, the scientists were forced by a lack of funding to cease their investigations, the planet Dyanty was again abandoned.
 
-    Recently, the exploration of Dyanty has been rekindled by independent
-archaeologists who, with their own funding, have again begun to investigate
-the abandoned cities of Dyanty.  You are one of these archaeologists.  Lately,
-you have been searching the ruins of what seems to have been the center of the
-Dyantian society for relics that might have been overlooked by the members of
-the original investigative team.  Your luck had not been good until yesterday,
-when you discovered a small switch hidden behind a hulking statue made of some
-indetermineable material.  Upon closer examination, you discover that near the
-switch, in the wall, the faint outline of a doorway could be seen.  Impul-
-sively, you pressed the switch and in response, the panel covering the door
-slowly slid sideways, revealing a dimly lit cavern.  You decided to return the
-next day to explore the cavern.  The day has come.  You press the switch and
-quickly jump through the opening before the panel again closes.  You are now
-within the caves of Dyanty!
-          --- HIT ANY KEY ---
+Recently, the exploration of Dyanty has been rekindled by independent archaeologists who, with their own funding, have again begun to investigate the abandoned cities of Dyanty.  You are one of these archaeologists.  Lately, you have been searching the ruins of what seems to have been the center of the Dyantian society for relics that might have been overlooked by the members of the original investigative team.  Your luck had not been good until yesterday, when you discovered a small switch hidden behind a hulking statue made of some indetermineable material.  Upon closer examination, you discover that near the switch, in the wall, the faint outline of a doorway could be seen.  Impulsively, you pressed the switch and in response, the panel covering the door slowly slid sideways, revealing a dimly lit cavern.  You decided to return the next day to explore the cavern.  The day has come.  You press the switch and quickly jump through the opening before the panel again closes.  You are now within the caves of Dyanty!
+
+[Press any key...]
 
 [ Hallway inside panel                                    Score: 0  Moves: 0 ]
 You are standing inside a well-lit hallway.  It extends in only one direction,

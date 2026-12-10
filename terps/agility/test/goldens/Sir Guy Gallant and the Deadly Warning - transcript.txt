@@ -97,7 +97,8 @@ INTRODUCTION
   ║   *   └────────────────────────────────────────────────────────┘    *  ║
   ║                                                                        ║
   ╚════════════════════════════════════════════════════════════════════════╝
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Dirt road                                               Score: 0  Moves: 0 ]
 This is the road in front of Gallant Hall. The Hall itself is just beyond

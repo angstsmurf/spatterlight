@@ -38,7 +38,8 @@ Hi, I'm Trixie Trinian, spelunk me.  What I mean is, I've done caves before, so 
 I'm a Prefect.  So you'll have to behave yourself.  Let's have a look at you. Healthy enough, I suppose.   Do with a bit more exercise.  Still, you'll soon get that.  Alright, you'll do.
 
 Let's get going.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ End of Road                                             Score: 0  Moves: 0 ]
 You are standing at the end of a road, west of a small brick building.
@@ -176,7 +177,8 @@ strong steel grate set firmly in the concrete underfoot.
 
 > d
 Yippee! Now we're getting to the really good bits.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Grate Chamber                                          Score: 0  Moves: 19 ]
 You are in a small chamber beneath a three-by-five steel grate.  A low crawl
@@ -716,14 +718,16 @@ A red button is on the dashboard.
 
 > push button
 The rock face slides silently aside to reveal a long narrow tunnel.
-          --- HIT ANY KEY ---
 
-The powerful headlights suddenly lance down the tunnel, showing it to be
-much longer than you had thought.
-          --- HIT ANY KEY ---
+[Press any key...]
+
+The powerful headlights suddenly lance down the tunnel, showing it to be much longer than you had thought.
+
+[Press any key...]
 
 The engines roar into life.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Gotham City Crossroads                                Score: 31  Moves: 98 ]
 The machine plunges down the tunnel, devouring mile after incredible mile of die-straight underground freeway.
@@ -848,11 +852,9 @@ It is featuring a special international exhibition of modern art.  You are astou
 Time passes...
 
 > wait
-Suddenly a shriek of inhuman laughter rends the air and a terrible figure
-appears.  Green hair, chalk-white face and ruby mouth set forever in a
-demented grin.  Howling with malevolent mirth, THE JESTER strips the
-gallery of its most priceless paintings.
-          --- HIT ANY KEY ---
+Suddenly a shriek of inhuman laughter rends the air and a terrible figure appears.  Green hair, chalk-white face and ruby mouth set forever in a demented grin.  Howling with malevolent mirth, THE JESTER strips the gallery of its most priceless paintings.
+
+[Press any key...]
 
 [ Gotham Art Gallery                                   Score: 61  Moves: 116 ]
 The room darkens as THAT MAN swoops through the skylight.  His silken THAT-ROPE snakes toward THE JESTER.  But the villian activates his REPELLO FORCE-FIELD, causing the rope to loop back, ensnaring its owner.
@@ -869,7 +871,8 @@ As the gas escapes, THAT MAN begins to laugh, but THE JESTER who is always laugh
 "Here, take these," says THAT MAN. "The city is better off without them."
 
 "I'll take you back to the caves."
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Gotham City Crossroads                               Score: 61  Moves: 116 ]
 [Press any key...]
@@ -1007,9 +1010,9 @@ THAT MAN returns looking much relieved.
 
 The return journey begins.
 
-"I'm sorry for the delay," apologises THAT MAN.  "I was called away on a
-foolish false alarm."
-          --- HIT ANY KEY ---
+"I'm sorry for the delay," apologises THAT MAN.  "I was called away on a foolish false alarm."
+
+[Press any key...]
 
 [ Bat Cave                                             Score: 91  Moves: 136 ]
 You have entered a vast spacious cavern.  Dozens of bats wheel overhead. This is the Bat Cave. On one wall is a coin of massive proportions. On another wall, is a stuffed dinosaur.
@@ -1084,16 +1087,9 @@ family-size cornflakes packet is here.
  (in the packet)
 
 > water pellet
-The pellet blossoms into an angular lady who sprouts the following foliage:
-"While it is perhaps tempting to compare Morone's 'Blank Canvas' with
-'Unpainted Canvas' by Cretine, nothing could be more misleading.  While
-Cretine sees a pure white proto-landscape of limitless possibilities,
-Morone is representing the existential void which confronts us all when the
-superficial pretenses of civilized life are stripped away.  It is necessary
-to remember that Cretine's work is a virgin canvas while Morone's is
-actually a Rembrant scrubbed clean with turpentine in order to fully
-confront..." etc.
-          --- HIT ANY KEY ---
+The pellet blossoms into an angular lady who sprouts the following foliage: "While it is perhaps tempting to compare Morone's 'Blank Canvas' with 'Unpainted Canvas' by Cretine, nothing could be more misleading.  While Cretine sees a pure white proto-landscape of limitless possibilities, Morone is representing the existential void which confronts us all when the superficial pretenses of civilized life are stripped away.  It is necessary to remember that Cretine's work is a virgin canvas while Morone's is actually a Rembrant scrubbed clean with turpentine in order to fully confront..." etc.
+
+[Press any key...]
 
 [ The Parser Cave                                     Score: 111  Moves: 149 ]
 
@@ -1145,7 +1141,8 @@ north. Wisps of white mist curl across the room like living things.
 
 > e
 As you enter the room, the door slides ominously shut behind you.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Space Invaders room                                 Score: 111  Moves: 157 ]
 You are in a dark place.  High above you hover several rows of brightly-coloured craft.
@@ -1668,14 +1665,9 @@ An eerie green mist drifts across your path.  A drip falls on your hand. Time pa
 An eerie green mist drifts across your path.  A drip falls on your hand. Time passes...
 
 > wait
-An eerie green mist drifts across your path.  A drip falls on your hand.
-Suddenly you realize that the razor-spiked ceiling of the cave is descending
-slowly but inexorably toward you.  You try to run but what had seemed a simple
-nylon carpet incapable of harming anything except good taste now turns out to
-be a living thing-or rather a writhing mass of living things twining
-themselves about your ankles and crushing... crushing... while above you the
-glistening red death-spikes move closer with every passing second...
-          --- HIT ANY KEY ---
+An eerie green mist drifts across your path.  A drip falls on your hand. Suddenly you realize that the razor-spiked ceiling of the cave is descending slowly but inexorably toward you.  You try to run but what had seemed a simple nylon carpet incapable of harming anything except good taste now turns out to be a living thing-or rather a writhing mass of living things twining themselves about your ankles and crushing... crushing... while above you the glistening red death-spikes move closer with every passing second...
+
+[Press any key...]
 
 Alright!  Break it up!
 
@@ -1684,10 +1676,12 @@ This is a Colossal Caves spoof, not, a B-grade horror movie.  Can't a girl take 
 Cynthia! Turn off the green mist machine - do you know how much that stuff costs?  Susan!  Put that ketchup back in the kitchen! Julia! Get out of that living carpet costume.
 
 I'm surprised at you, taking advantage of a half-witted player like that.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Alright.  Back to your places everyone, let's take it from the top.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ A large cavern                                      Score: 131  Moves: 235 ]
 A large white rabbit appears and hops away west muttering to himself "Oh, my ears and whiskers, I'm late! I'm late!"
@@ -1768,7 +1762,8 @@ You put on the glove.
 
 > dial file
 One of the pods on the belt pops open...
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Long low hall                                       Score: 181  Moves: 250 ]
 A strong, small file is here.
@@ -1917,11 +1912,9 @@ A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is short and fat. Ti
 > wait
 [Press any key...]
 
-A rabbit hops by crying: "I'm late! I'm late! I'm late!"
-It is giggling stupidly in between the words.
-A rabbit hops by crying: "I'm late! I'm late! I'm late!"
-It is giggling stupidly in between the words.
-          --- HIT ANY KEY ---
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is giggling stupidly in between the words. A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is giggling stupidly in between the words.
+
+[Press any key...]
 
 Oh, get away from the keyboard.  You're obviously not in condition to play this game.  Let an expert take over.
 
@@ -1931,11 +1924,9 @@ Trixie deftly seizes a rabbit by the tail and yanks it, squealing and kicking in
 
 EXAMINE RABBIT
 
-Trixie examines the rabbit very thoroughly, but not very gently, beginning
-by pulling off its skin, which not only produces an ear-splitting squeal of
-indignation, but also reveals a small, freckly schoolgirl, very red in the
-face and splattered all over with paint.
-          --- HIT ANY KEY ---
+Trixie examines the rabbit very thoroughly, but not very gently, beginning by pulling off its skin, which not only produces an ear-splitting squeal of indignation, but also reveals a small, freckly schoolgirl, very red in the face and splattered all over with paint.
+
+[Press any key...]
 
 Just as I thought.
 
@@ -1948,7 +1939,8 @@ Now let's get back to the start of part 2.
 And if we're not in the right game this time...
 
 IT'S CLOBBERIN' TIME!
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ A large cavern                                      Score: 183  Moves: 282 ]
 You are in a large cavern.  Stalactites and stalagmites radiates a cold greenish phosporescense casting an eerie twilight over the whole cave. The very air tastes ancient.
@@ -2043,11 +2035,9 @@ Now you're going to get it
 
 SPLOTT!!!
 
-There you go, squire.  Fresh (well, not fresh exactly) from the land of the
-Eyefull Tower, one well-matured faceful of soft, ripe, pungent Camembert.  The
-best, Twelve dollars an ounce in the Chat Noir.  Wipe it off with respect,
-kid.
-          --- HIT ANY KEY ---
+There you go, squire.  Fresh (well, not fresh exactly) from the land of the Eyefull Tower, one well-matured faceful of soft, ripe, pungent Camembert.  The best, Twelve dollars an ounce in the Chat Noir.  Wipe it off with respect, kid.
+
+[Press any key...]
 
 [ Building site                                       Score: 187  Moves: 295 ]
 You are in the building site amid piles of sand and gravel.  As is usual in
@@ -2241,10 +2231,12 @@ some thirty feet above.
 
 > dial weedkiller
 One of the pods on the belt pops open...
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 A cloud of noxious gas squirts from it making you feel quite ill.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Bottom of west pit                                  Score: 187  Moves: 325 ]
 ...however, it makes the plant feel even iller. A thirty-foot dead triffid is here.
@@ -2275,7 +2267,8 @@ You are at one end of a vast north/south passage.
 
 > dial sledgehammer
 One of the pods on the belt pops open...
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ North/south passage                                 Score: 187  Moves: 330 ]
 You are at one end of a vast north/south passage.
@@ -2491,14 +2484,14 @@ Time passes...
 
 > dial bicarbonate
 One of the pods on the belt pops open...
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 A fizzing glass of bicarbonate is here.          --- HIT ANY KEY ---
 
-The giant drinks the bicarbonate and burps more gently.  "Tanks," he says.
-"Yer a proper gent.  'Ere, cop this as a token of me happreciation."  He
-throws you a small glittering object which you neatly fail to catch.
-          --- HIT ANY KEY ---
+The giant drinks the bicarbonate and burps more gently.  "Tanks," he says. "Yer a proper gent.  'Ere, cop this as a token of me happreciation."  He throws you a small glittering object which you neatly fail to catch.
+
+[Press any key...]
 
 [ A vast chamber                                      Score: 209  Moves: 368 ]
 You are in a vast chamber.  At one end sits the biggest giant you ever saw. Fat Charlotte from the Lower IV isn't even in the running with this character.  His enormous belly quivers in a way which explains all the rumbling you can hear.
@@ -2739,7 +2732,8 @@ You are in the Dark Room.  In the bright light cast by your lamp you see a
 photographer bent over his work. Suddenly he turns around screaming: "You
 a-stupeed a-moron," (he is Italian) "you a-ruin everytheeng."
    Trixie, your guide, is here.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Eerie green chamber                                 Score: 239  Moves: 404 ]
 A hard, heavy object bounces off your head.
@@ -2849,7 +2843,8 @@ You are in a vast barren room.
 
 > open chest
 The parrot flew out of the room.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ A barren room                                       Score: 244  Moves: 420 ]
 The wombat hollers "WOMBAT HO!" and leaps at you.  Its teeth are bared, its eyes blaze.  It looks like Swotpot Sally Parker when you look over her shoulder in the end-of-term math test.  Fortunately it is prevented from reaching you by the chain. A blue-nosed ferret leaps out and massacres the wombat with contemptous ease. It then returns to the chest and shuts the lid with a meaningful bang.
@@ -3229,19 +3224,22 @@ The fence examines it closely and says:
                               MAXIMUM SCORE
 
 Congratters!  You can't be as dim as you look.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Suddenly a burly policeman arrives.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 The Fence disappears.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 "'Ello, 'ello, 'ello.  So this is where you've bin stashing the loot, is it? 'Ad our eye on you for some time, we 'ave."
 
-"Many thanks, Miss Trinian.  This is the third dangerous villian you've
-'elped us to happrehend this week."
-          --- HIT ANY KEY ---
+"Many thanks, Miss Trinian.  This is the third dangerous villian you've 'elped us to happrehend this week."
+
+[Press any key...]
 
 You have won the game.
 

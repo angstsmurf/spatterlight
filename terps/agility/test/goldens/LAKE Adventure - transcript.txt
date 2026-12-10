@@ -101,10 +101,9 @@ depression.
 The grate is now unlocked and open. You can go down.
 
 >? d
-You pass through the open grate and begin to descend a small ladder. Your foot
-slips off the bottom rung, and you fall, and then continue falling, further and
-faster, until with a thud you find yourself in a place that's very familiar ...
-          --- HIT ANY KEY ---
+You pass through the open grate and begin to descend a small ladder. Your foot slips off the bottom rung, and you fall, and then continue falling, further and faster, until with a thud you find yourself in a place that's very familiar ...
+
+[Press any key...]
 
 [ Your Bedroom                                            Score: 2  Moves: 9 ]
 
@@ -196,22 +195,21 @@ You're in the mystical Room of Memory!
    The Vase of Memory is displayed on the pedestal, also glowing.
 
 >? put shard in vase
-As you drop the shard into the vase, it seems like it disappears! But suddenly
-you have this strong memory ...
-          --- HIT ANY KEY ---
+As you drop the shard into the vase, it seems like it disappears! But suddenly you have this strong memory ...
 
-It's a beautiful spring day. You and your 4-year-old sister are playing at a
-park near your house. You're pushing her high on the swings, and she's laughing
-and having a great time!
-          --- HIT ANY KEY ---
+[Press any key...]
+
+It's a beautiful spring day. You and your 4-year-old sister are playing at a park near your house. You're pushing her high on the swings, and she's laughing and having a great time!
+
+[Press any key...]
 
 ### Uff. Um, okay. Okay.
 
 ### No. No, I'm fine. It's just ... shit. It's coming back to me. Yeah, the game. You don't know anything about my sister, do you? Yeah. That's me and that's her. Look, this--this might turn into a wild ride. Fair warning. I wrote this game when I was thirteen or whatever, and then I ... I went back to it when I was older. Yeah, kinda. Like revising it. I added stuff. I have no idea what version this--no, no. I mean, we've known each other for a while, right? I ... I'd like to keep going. As long as you would, that is.
 
-### Yeah. The girl in the game is my sister. She might ... she might show up
-again. ###
-          --- HIT ANY KEY ---
+### Yeah. The girl in the game is my sister. She might ... she might show up again. ###
+
+[Press any key...]
 
 You feel yourself transported somewhere else ...
 
@@ -449,27 +447,21 @@ You're in the mystical Room of Memory!
    The Vase of Memory is displayed on the pedestal, also glowing.
 
 >? put shard in vase
-As you drop the shard into the vase, it seems like it disappears! But suddenly
-you have this strong memory ...
-          --- HIT ANY KEY ---
+As you drop the shard into the vase, it seems like it disappears! But suddenly you have this strong memory ...
 
-It's late fall. Your 5-year-old sister refuses to walk home the four blocks
-from her elementary school. She limps and says her bones hurt. You try to make
-her walk anyway, but she collapses, crying. You carry her home and dump her in
-the hall by the front door. Your mom isn't home. You tell your sister she's
-punished and she needs to go to her room. She can't do that, either. So you
-carry here up there, too, and throw her on her bed, slam her door, and put on
-some headphones so you can't hear her.
-          --- HIT ANY KEY ---
+[Press any key...]
+
+It's late fall. Your 5-year-old sister refuses to walk home the four blocks from her elementary school. She limps and says her bones hurt. You try to make her walk anyway, but she collapses, crying. You carry her home and dump her in the hall by the front door. Your mom isn't home. You tell your sister she's punished and she needs to go to her room. She can't do that, either. So you carry here up there, too, and throw her on her bed, slam her door, and put on some headphones so you can't hear her.
+
+[Press any key...]
 
 ### So. That really happened. Uff. Yeah. Look--I'm sorry. There's gonna be a lot that's personal in here. I forgot about some of that, but it's sure as hell coming back to me. So, we can just quit and play something--
 
 ### You sure? I mean, yeah, I'd like to. I think. Okay. But like I said, buckle up.
 
-### I'm pretty sure I remember when she'll show up again. Yeah. But I want to
-talk about the next part, because I think it's my favorite, or at least it was
-at the time. ###
-          --- HIT ANY KEY ---
+### I'm pretty sure I remember when she'll show up again. Yeah. But I want to talk about the next part, because I think it's my favorite, or at least it was at the time. ###
+
+[Press any key...]
 
 You feel yourself transported somewhere else ...
 
@@ -1309,26 +1301,21 @@ You're in the mystical Room of Memory!
    The Vase of Memory is displayed on the pedestal, also glowing.
 
 >? put shard in vase
-As you drop the shard into the vase, it seems like it disappears! But suddenly
-you have this strong memory ...
-          --- HIT ANY KEY ---
+As you drop the shard into the vase, it seems like it disappears! But suddenly you have this strong memory ...
 
-Your five-and-a-half-year-old sister is sitting in a hospital bed. She is pale
-and weak. Her hair is completely gone. She is holding a stuffed zebra she got
-at the zoo, right before she went into the hospital for months. She is asking
-about heaven. She is asking about what happens when you die.
-          --- HIT ANY KEY ---
+[Press any key...]
+
+Your five-and-a-half-year-old sister is sitting in a hospital bed. She is pale and weak. Her hair is completely gone. She is holding a stuffed zebra she got at the zoo, right before she went into the hospital for months. She is asking about heaven. She is asking about what happens when you die.
+
+[Press any key...]
 
 ### God dammit. I don't even know--yeah. Yeah. Leukemia. Acute myeloid. I still remember the term. Why the hell would I ever put all of this into the game? It's like I've been blocking it out. Listen, you don't need to be part of my life's tragedies. This was a bad idea. I'm sorry. We can stop and--
 
 ### No. No, not really. Just a few people, and no one really around here. Yeah, not something I really like sharing. I mean--I don't ... Uff. Well, I guess so. I know I keep saying this, but if you're willing. Okay. I guess I'm curious, in kind of a morbid way.
 
-### Yeah. Like I said, I wrote some of this when I was young and then I changed
-some of it when I was older. Yeah, high school. That whole "get the gas can"
-thing--I was left alone in the house most of the time. And I didn't know what
-to do. My sister was in the hospital and my mom was, too. So I guess I worked
-on this game. ###
-          --- HIT ANY KEY ---
+### Yeah. Like I said, I wrote some of this when I was young and then I changed some of it when I was older. Yeah, high school. That whole "get the gas can" thing--I was left alone in the house most of the time. And I didn't know what to do. My sister was in the hospital and my mom was, too. So I guess I worked on this game. ###
+
+[Press any key...]
 
 You feel yourself transported somewhere else ...
 
@@ -1550,17 +1537,15 @@ You're in the mystical Room of Memory!
    The Vase of Memory is displayed on the pedestal, also glowing.
 
 >? put shard in vase
-As you drop the shard into the vase, it seems like it disappears! But suddenly
-you have this strong memory ...
-          --- HIT ANY KEY ---
+As you drop the shard into the vase, it seems like it disappears! But suddenly you have this strong memory ...
+
+[Press any key...]
 
 A bully at your school says something one last time about your sister, and you break. You lower your shoulder and charge him, smashing him into the wall and knocking the wind out of him. You straddle him after he falls. And, even though he's significantly larger, you proceed to beat the absolute shit out of him. It takes two teachers and a nearby football player to drag you off.
 
-You are suspended from school for a week and are charged with misdemeanor
-battery. Your mother never says anything about it. She puts bandages on your
-injuries. She drives you to court. She hangs up new curtains she's made in your
-room.
-          --- HIT ANY KEY ---
+You are suspended from school for a week and are charged with misdemeanor battery. Your mother never says anything about it. She puts bandages on your injuries. She drives you to court. She hangs up new curtains she's made in your room.
+
+[Press any key...]
 
 ### That was two days after she died. I was so, so angry.
 
@@ -1572,9 +1557,9 @@ room.
 
 ### I mean, yeah, sorta. I took this creative writing class in high school. Had a great teacher. Mrs. Garcia. I guess I did take my writing seriously for a while. But after this game I never wrote another damn thing.
 
-### Anyway, I'm pretty sure I remember what comes next, so I'll just keep quiet
-about it. Into the belly of the beast. Hope you like more halls. ###
-          --- HIT ANY KEY ---
+### Anyway, I'm pretty sure I remember what comes next, so I'll just keep quiet about it. Into the belly of the beast. Hope you like more halls. ###
+
+[Press any key...]
 
 You feel yourself transported somewhere else ...
 

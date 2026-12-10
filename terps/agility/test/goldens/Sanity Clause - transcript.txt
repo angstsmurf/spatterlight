@@ -3643,7 +3643,7 @@ all its contents start to fade from sight.
 
 > enter
 [ 106 New York 1863                                    Score: 12  Moves: 589 ]
-As you clamber back to the sleigh, it completely dissolves from view.  In fact, the entire world fades from sight leaving you in a swirling darkness. Gradually, the swirling becomes tangible and cold.  Squinting your eyes you see that you are sitting in the middle of a city street.  There is only a faint glow from the gas street lights.  A GAS light?  "What city is this?" you wonder, but your thoughts are cut short by the sight of a late night horsedrawn street car bearing down on you.  A quick jump gets you out of harms way and onto the sidewalk.  Looking up, you see that you are next to a newspaper office.  "Maybe I can find out where I am in there."  Going in, you look at one of the papers on the counter and read, "HARPERS WEEKLY - published New York - December 17, 1863." 1863!!  You run quickly back into the street, sure enough, through the blowing snow, you see gas street lights, hitching posts, civil war conscription posters, street car tracks.  A glance at your costume confirms it. You are wearing a broad-brimmed Dutch hat and Flemish trunk hose, the image of St. Nicholas portrayed by Washington Irving at the beginning of the 19th century.  You are stuck in 1863, before you were ever invented.
+As you clamber back to the sleigh, it completely dissolves from view.  In fact, the entire world fades from sight leaving you in a swirling darkness. Gradually, the swirling becomes tangible and cold.  Squinting your eyes you see that you are sitting in the middle of a city street.  There is only a faint glow from the gas street lights.  A GAS light?  "What city is this?" you wonder, but your thoughts are cut short by the sight of a late night horse-drawn street car bearing down on you.  A quick jump gets you out of harms way and onto the sidewalk.  Looking up, you see that you are next to a newspaper office.  "Maybe I can find out where I am in there."  Going in, you look at one of the papers on the counter and read, "HARPERS WEEKLY - published New York - December 17, 1863." 1863!!  You run quickly back into the street, sure enough, through the blowing snow, you see gas street lights, hitching posts, civil war conscription posters, street car tracks.  A glance at your costume confirms it. You are wearing a broad-brimmed Dutch hat and Flemish trunk hose, the image of St. Nicholas portrayed by Washington Irving at the beginning of the 19th century.  You are stuck in 1863, before you were ever invented.
 
 All around are the snow-covered streets of 1863 New York.  In the blizzard you can see no further than your outstretched arm.  The only safe course is to go back into the building.
 
@@ -5785,9 +5785,9 @@ big is happening toward the East.
 > score
                You have not yet visited the following locations:
 
-Wait a minute.  You got them all!  Now all you have to do is find your way back
-safely to the North Pole and you've won!
-          --- HIT ANY KEY ---
+Wait a minute.  You got them all!  Now all you have to do is find your way back safely to the North Pole and you've won!
+
+[Press any key...]
 
 Your score is 18 (out of 18 possible).
 You have visited 122 locations (out of 140 in the game)
@@ -5798,9 +5798,8 @@ Wait a minute!  Sorry.  I was out getting a bologna sandwich and I missed your a
 
 You were expecting maybe a big finish?
 
-By the way,  If you see Dudley around anywhere, would you send him back, I want
-to talk to him about his next raise.  Thanks.
-Mike
-          --- HIT ANY KEY ---
+By the way,  If you see Dudley around anywhere, would you send him back, I want to talk to him about his next raise.  Thanks. Mike
+
+[Press any key...]
 
 <end of input>

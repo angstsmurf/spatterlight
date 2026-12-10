@@ -1006,8 +1006,8 @@ As you pry the map from the dead fingers, the skeleton crumbles to dust!
                                      \ /    │                    │
                                ░──────░─────░────────────────────░
                                              ENTER
-          --- HIT ANY KEY ---
 
+[Press any key...]
 n
 
 [ Alcove                                                Score: 35  Moves: 99 ]

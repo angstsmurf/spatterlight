@@ -21,21 +21,9 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-Ah, the joys of computer journalism.  Jet-setting around the world,
-huge amounts of dosh, instantly attractive to members of the opposite
-sex...
-At least that's what you thought when you decided to become a freelance
-reviewer of PC programs.
-How quickly you were disillusioned!
-Fortunately you managed to get on the books of What Personal Computer?
-However work has been short recently and as you sit at your desk you
-wonder how you'll pay your mortgage and escape being thrown onto the
-harsh London streets...
-(Look, if this stuff was good enough for audiences of Victorian melodramas
-it's good enough for you!)
-If only, if only there was a ray of hope.  If only the phone would ring!
-          --- HIT ANY KEY ---
+Ah, the joys of computer journalism.  Jet-setting around the world, huge amounts of dosh, instantly attractive to members of the opposite sex... At least that's what you thought when you decided to become a freelance reviewer of PC programs. How quickly you were disillusioned! Fortunately you managed to get on the books of What Personal Computer? However work has been short recently and as you sit at your desk you wonder how you'll pay your mortgage and escape being thrown onto the harsh London streets... (Look, if this stuff was good enough for audiences of Victorian melodramas it's good enough for you!) If only, if only there was a ray of hope.  If only the phone would ring!
 
+[Press any key...]
 r
 
 [ Study                                                  Score: 10  Moves: 0 ]
@@ -956,13 +944,9 @@ You pick up the waterproof sou'wester.
 You put on the sou'wester.
 
 > n
-As you step forward a sudden gust of wind blows you off your feet
-and torrential rain blinds you.  See, I warned you you were heading
-towards a ferocious looking gale!  Fortunately the sou'wester keeps
-the water out of your eyes and you make it through the downpour
-(not to mention the second attrocious pun in the space of a few
-seconds) to the office.
-          --- HIT ANY KEY ---
+As you step forward a sudden gust of wind blows you off your feet and torrential rain blinds you.  See, I warned you you were heading towards a ferocious looking gale!  Fortunately the sou'wester keeps the water out of your eyes and you make it through the downpour (not to mention the second attrocious pun in the space of a few seconds) to the office.
+
+[Press any key...]
 
 [ WPC? Office                                         Score: 300  Moves: 144 ]
 As the staff of What Personal Computer? busily slave away they sing a happy song.  "Hi ho, hi ho..." Sorry, that's Snow White And The Seven Dwarves! As the staff of What Personal Computer? slave away they barely have time to greet you.  Eventually Gail glances up and her ferocious look turns into a smile.  "I didn't think you'd manage," she says, as you hand over the pocket computer with the review safe in its RAM (okay, this is a work of fiction so we won't mention things like batteries running down).  She hands over the cheque for 250 pounds and your flat is safe...

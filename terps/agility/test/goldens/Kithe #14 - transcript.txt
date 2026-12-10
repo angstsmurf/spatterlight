@@ -41,7 +41,8 @@ And here you are now, waist deep in some nasty magical fog.
 You're pretty sure your computer shouldn't be reacting in this manner, even if it has been running kind of funny since you tried out those old warez.  This is no tai-pan virus, you fear.
 
 Maybe if you look around you can make some order out of this chaos.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ I'm sure you'll be missed...                            Score: 0  Moves: 0 ]
 The mists surround you, swirling this way and that -- white and gray, dancing about on conflicting winds, obscuring your vision. Ghosts, as lost as you, flicker through your peripheral vision, calling softly in voices too soft to be heard. The ground is difficult and unseen -- hard, jagged rocks sticking out invisibly, threatening to trip you.

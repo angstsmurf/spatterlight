@@ -35,12 +35,9 @@ It's a rainy day in late March, 8:37 P.M. You have just put a frozen dinner in t
 The lawyer talks some more, and you agree to sign some papers in the morning. Hanging up the phone, you call another number and make reservations for a 5:30 A.M. flight to Winter Creek, Massachusetts!
 
 STORMS I
-An Interactive Mystery Written by Ryan Burrus
-Copyright (c) 1990 Nightshade Productions. All Rights Reserved.
-Storms is a trademark of Nightshade Productions, Limited.
-Release II / Version 5.50: Shareware Release.
-          --- HIT ANY KEY ---
+An Interactive Mystery Written by Ryan Burrus Copyright (c) 1990 Nightshade Productions. All Rights Reserved. Storms is a trademark of Nightshade Productions, Limited. Release II / Version 5.50: Shareware Release.
 
+[Press any key...]
 l
 
 [ Your Room                                               Score: 0  Moves: 0 ]
@@ -183,7 +180,7 @@ The road turns south to an intersection here, and continues on to the west. A la
 
 > w
 [ Creek Road                                             Score: 8  Moves: 28 ]
-This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recentlybuilt flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
+This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recently-built flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
 
 > n
 [ Flower Shop                                            Score: 8  Moves: 29 ]
@@ -207,7 +204,7 @@ You pick up the beautiful rose.
 
 > s
 [ Creek Road                                             Score: 8  Moves: 32 ]
-This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recentlybuilt flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
+This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recently-built flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
 
 > e
 [ Creek Road/Fleming                                     Score: 8  Moves: 33 ]
@@ -291,7 +288,7 @@ The road turns south to an intersection here, and continues on to the west. A la
 
 > w
 [ Creek Road                                             Score: 8  Moves: 51 ]
-This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recentlybuilt flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
+This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recently-built flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
 
 > s
 [ Post Office                                           Score: 13  Moves: 52 ]
@@ -325,7 +322,7 @@ Time passes...
 
 > n
 [ Creek Road                                            Score: 18  Moves: 58 ]
-This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recentlybuilt flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
+This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recently-built flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
 
 > e
 [ Creek Road/Fleming                                    Score: 18  Moves: 59 ]
@@ -567,7 +564,7 @@ The road turns south to an intersection here, and continues on to the west. A la
 
 > w
 [ Creek Road                                           Score: 28  Moves: 114 ]
-This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recentlybuilt flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
+This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recently-built flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
 
 > w
 [ Creek Road                                           Score: 28  Moves: 115 ]
@@ -766,7 +763,7 @@ You are at the beginning of Creek Road, which continues to the east. Tall trees 
 
 > e
 [ Creek Road                                           Score: 38  Moves: 154 ]
-This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recentlybuilt flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
+This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recently-built flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
 
 > e
 [ Creek Road/Fleming                                   Score: 38  Moves: 155 ]
@@ -2063,7 +2060,7 @@ The road turns south to an intersection here, and continues on to the west. A la
 
 > w
 [ Creek Road                                           Score: 98  Moves: 434 ]
-This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recentlybuilt flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
+This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recently-built flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
 
 > w
 [ Creek Road                                           Score: 98  Moves: 435 ]

@@ -188,6 +188,7 @@ struct gagt_line_s
   int real_length;                /* Real line length. */
   int is_blank;                   /* Line blank flag. */
   int is_hyphenated;              /* Line hyphenated flag. */
+  int keeps_hyphen;               /* Hyphen stays when line is joined. */
   int is_list_item;               /* Line begins an object list entry. */
 
   gagt_paragraphref_t paragraph;  /* Paragraph containing the line. */

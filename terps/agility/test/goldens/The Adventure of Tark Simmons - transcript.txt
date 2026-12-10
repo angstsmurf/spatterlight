@@ -27,7 +27,8 @@ Bemused, you try out various Freudian interpretations until you are startled by 
 "You have tonight only; if morning arrives with the Soul Song still in captivity, then all is lost, and all song, all art, all the joys of literature will belong to the Demon of Dark Desire."
 
 And with that she fades away.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Tark's Bedroom                                         Score: 20  Moves: 0 ]
 This seems to be your bedroom in your quarters at the Keep; there is a bed

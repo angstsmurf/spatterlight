@@ -34,7 +34,8 @@ judgement.  No escape shall you have, nor shall the evil Sultan
 do more than punish you justly for your crimes. Except to Kill
 you with the death of the 56 rooms.  Go now and receive your reward
                          - o O o -
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Street of Beggers                                       Score: 1  Moves: 0 ]
 Ye standith on the street of the lowly beggers. Ye are not more than a

@@ -45,13 +45,9 @@ It is a creature more deadly than the Black Wanderer and as such is immune to th
 
 You must gain access to the Citadel and somehow stop The Unborn One from destroying the Southlands, whilst all the time avoiding the evil creatures that protect him.
 
-The Mysterious Stranger handed you an ancient book just prior to your
-departure and with his brow creased in worried concentration, had said,
-'Study this well, my friend, for these symbols contained within the pages
-may well assist you in your quest....' So with this knowledge and the book
-tucked safely about your person, you stepped forth upon the Darkest
-Road once more.... to destroy The Unborn One and save the land.
-          --- HIT ANY KEY ---
+The Mysterious Stranger handed you an ancient book just prior to your departure and with his brow creased in worried concentration, had said, 'Study this well, my friend, for these symbols contained within the pages may well assist you in your quest....' So with this knowledge and the book tucked safely about your person, you stepped forth upon the Darkest Road once more.... to destroy The Unborn One and save the land.
+
+[Press any key...]
 
 [ THE SOUTHERN PASTURES                                   Score: 0  Moves: 0 ]
 The Southern Pastures stretch leisurely out before you in all directions. The area is filled with lush vegetation, sweet aromas and the sounds of birdcall. As your gaze turns southwards you can just make out the distant barrier of the Great Rift while to the east the dark Fearls Wood obscures your view. A single eaglet wings overhead, its cry being carried away by the freshening breeze that has risen in the west, far over the ancient hills of Arrnagor where it is rumoured that the ancient kings still live. A pathway wends south and east.
@@ -394,10 +390,9 @@ You hammer a piton into the cliff face. It appears to be quite secure.
 You hammer a piton into the cliff face. It appears to be quite secure.
 
 > up
-You toil up the rock face, using the pitons as steps, until you reach the top
-of the Rift and as you haul yourself over the summit, the pitons slip from
-your grasp and tumble back down the cliff face.
-          --- HIT ANY KEY ---
+You toil up the rock face, using the pitons as steps, until you reach the top of the Rift and as you haul yourself over the summit, the pitons slip from your grasp and tumble back down the cliff face.
+
+[Press any key...]
 
 [ THE REACHES ATOP THE RIFT                             Score: 46  Moves: 77 ]
 You stand atop the mighty Rift with the Reaches stretching out interminably before you and heading south toward the mountain range of Jura; impressive peaks that tower upon the far horizon. Huge chasms crisscross the Reaches making your path somewhat perilous. The only obvious way from here lies south toward the mountains.
@@ -431,9 +426,9 @@ You are now travelling through a high pass in the middle of the mighty Jura moun
 The pathway comes to an abrupt end here at the foot of the towering Jura Range. A barely-used track leads east into a brooding, swirling mist. Nothing can be seen in that dark mist. Another track meanders westward through the foothills of the range.
 
 > up
-Boldly you scale the towering mountains but it would be unwise to attempt
-to climb down again.
-          --- HIT ANY KEY ---
+Boldly you scale the towering mountains but it would be unwise to attempt to climb down again.
+
+[Press any key...]
 
 [ ATOP THE JURA RANGE                                   Score: 47  Moves: 85 ]
 You stand high atop the Jura Range looking out over the vast silent lands to the south. Gazing about, you see little of interest other than a small dark cave entrance off to one side. The air up here is much thinner and there is a crisp feel to it as it caresses your face. A solitary pathway leads east.
@@ -487,9 +482,9 @@ You pick up the spider's web.
 As you throw the box at the spider, he crushes it with his mandibles and commences to enjoy a hearty meal on the delicious flies.
 
 > s
-As the spider continues to enjoy his unexpected meal, you manage to slip
-quietly past him.
-          --- HIT ANY KEY ---
+As the spider continues to enjoy his unexpected meal, you manage to slip quietly past him.
+
+[Press any key...]
 
 [ THE SILENT LANDS                                      Score: 63  Moves: 98 ]
 You stand just south of the cave entrance in the Silent Lands, an empty stretch of moorland that runs west towards the Citadel of Gor which towers ominously ahead of you. Paths turn west and north here but your attention is centred upon the dark Citadel.
@@ -503,9 +498,9 @@ An eerie silence fills this strange moor. There appear to be pathways running of
 As you spin the spinner, it speaks to you. 'Go south quickly and thou art saved!'
 
 > s
-The spinner has shown you the safe way to go. At long last you are free of
-the strange moor.
-          --- HIT ANY KEY ---
+The spinner has shown you the safe way to go. At long last you are free of the strange moor.
+
+[Press any key...]
 
 [ THE CITADEL OF GOR                                   Score: 66  Moves: 101 ]
 You stand at the entrance to the dark Citadel of Gor. Great magic fills
@@ -529,7 +524,8 @@ As you sing the Silent Song, the Hosts vanish into the stillness leaving you alo
 
 > up entrance
 You scramble over the portal and drop safely down to the courtyard below.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ WITHIN THE CITADEL                                   Score: 80  Moves: 105 ]
 You stand just inside the ancient Citadel of Gor, a dark and brooding place
@@ -573,7 +569,8 @@ away upon a fetid breeze........
 ............L.......E.......G.......I..................O..............N........
 
                                         .........................
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ THE UNBORN ONE                                      Score: 100  Moves: 109 ]
 ***** You have won! *****

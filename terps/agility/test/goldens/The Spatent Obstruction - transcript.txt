@@ -25,7 +25,8 @@ INTRO
 You remember, on the fifth of November, you are invited to a party. Not being too much of a party man you decide it would be nice to get out of the house for once. You go, have a few drinks, and pass out. The next thing you remember you are lying in your driveway with a pounding head. You realize one of your good pals must have dropped you off and not even bothered to bring you in your house. You get up, wipe the dirt off your suit, and hang your head in pain.
 
 CHAPTER 1: TO THE AIRPORT
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Front Of House                                          Score: 0  Moves: 0 ]
 Standing in front of your house you see small birds flying above the already
@@ -289,7 +290,16 @@ the walls and various compartments cover what little space there is.
 > give attendant
 [ Seating                                              Score: 130  Moves: 34 ]
 You walk up to here and begin to speak.
- "I'll take a drink," You say. "How nice." Is her only reply. You hand her your wad of money and she takes off $15.00. She hands you a bottle of soda. "$15.00 for this?" You ask. "Yep, inflation does wonders." "Well, this had better be the best damn soda I have ever had." "Don't count on it," She says. You begin to walk away and let her continue when she begins talking again. "Hey, maybe when this trip is over we could go out or something?" "Sure." The 4 step plan never fails.
+ "I'll take a drink," You say.
+ "How nice." Is her only reply. You hand her your wad of money and she takes off $15.00. She hands you a bottle of soda.
+ "$15.00 for this?" You ask.
+ "Yep, inflation does wonders."
+ "Well, this had better be the best damn soda I have ever had."
+ "Don't count on it," She says.
+ You begin to walk away and let her continue when she begins talking again.
+ "Hey, maybe when this trip is over we could go out or something?"
+ "Sure."
+ The 4 step plan never fails.
 
 > ne
 [ Bathroom                                             Score: 143  Moves: 35 ]
@@ -406,7 +416,12 @@ Time passes...
 [ Lab                                                  Score: 156  Moves: 48 ]
 Lexter seems to move his head to the ceiling and he begins to look at the hole in the ceiling. His eyes move to you and then back to the hole.
 
-"We can make it through that hole, sir." Lexter says. "Too bad we have no way of getting up there." "But, sir, you do realize I am a robot and capable of reaching such places." "Great, let's go for it." Lexter looks at the hole and then at you. He grabs you under your legs and for a second his grip almost hurts to the point where you want to tell him to forget the whole idea. But, then you begin to rise and you look down to notice Lexter's arms are growing in length and he is actually lifting you to the hole. Before you realize what is happening you are at the top and pulling yourself through the hole. "Sir, please grip my hands to the ledge," You hear Lexter yelling from below. You grab his hands and attach them to the edge of the hole. Lexter continues by lifting himself up and through the hole.
+ "We can make it through that hole, sir." Lexter says.
+ "Too bad we have no way of getting up there."
+ "But, sir, you do realize I am a robot and capable of reaching such places."
+ "Great, let's go for it."
+ Lexter looks at the hole and then at you. He grabs you under your legs and for a second his grip almost hurts to the point where you want to tell him to forget the whole idea. But, then you begin to rise and you look down to notice Lexter's arms are growing in length and he is actually lifting you to the hole. Before you realize what is happening you are at the top and pulling yourself through the hole.
+ "Sir, please grip my hands to the ledge," You hear Lexter yelling from below. You grab his hands and attach them to the edge of the hole. Lexter continues by lifting himself up and through the hole.
 
 CHAPTER 3: KNOWLEDGE IS A RARE OCCASION
 
@@ -421,7 +436,39 @@ to be, science related objects.
 
 > talk scientist
 [ Planet Top                                           Score: 156  Moves: 49 ]
-The scientist stops what he is doing and looks at you. "My god, this had better not be what I think it is," He says. "Well, sir, if you are referring to me, I am a model 7 synthesis robotic structure," Lexter says. "I was speaking to your friend there," He says, looking at you. "Well, I'm human, if that's what you mean." "No, you aren't the test subject are you?" "Test subject? I really have no idea what you are speaking of." "God damn those people. You were supposed to be told before you fell through the rip," The scientist says, fixing his glasses. "I think you had better explain in as much detail as you possible could." "Fine. I guess we owe you that much. You see, umm..." "Aber, Aber Johnson." "Well, you see Mr. Aber Johnson, you are currently in the year 2050. For years research has been going on and they are all related to time travel. But, time travel is not as you see it. You people consider time travel a machine which brings you forward and backward in time. Well, this can never exist, that was proven years ago. Thus, time travel can only be done through a natural happening. Are you following me so far?" "Yes, kind of. Are you saying you brought me forward in time?" "In some sense, yes. But, you see, it is not us who brought you forward, it was this natural happening that did. We simply predicted around when it would happen and directed it to some form of metal alloy frame that had a large population of people." "The plane?" "Well, we had no idea what the structure would be. But, I guess it was the plane. What was supposed to happen was this: We predicted the when this natural happening would happen, we were then to be at the exact point where you would enter our time and give you a choice of entering or staying where you were." "I had no such choice. By the way, what is this natural happening you speak of?" "First, we call the natural happening a time rip because that is direct and to the point. It's something that is near impossible to predict and, even when predicted, rips only happen where no living matter is found. We have perfected both the time the rip will happen and how to direct it." "How often do these rips happen?" "About once ever 28.4 years," Lexter says, speaking finally. "I'm afraid that's correct," The scientist agrees. "So, are you saying I'm stuck here?" "Well, yes in a way. But I've heard of such a device named the Spatent Obstruction that is supposed to hold a rip in it's active mode for any amount of time. But this is very dangerous." "Plus, what good is it to me? If one rip comes every 28 years then what is the use in holding it when I still have to wait the 28 years for it?" "One is being held as we speak." "Great. Send me back!" "I'm afraid it's not all that easy. Besides being dangerous to travel through, it is also dangerous for someone to hold one open. This device, the Spatent Obstruction, is illegal and I'm afraid it won't be me who sends you back." "Then direct me to the person who has this device." "I don't know where or whom holds it. The absolute best I can do is send you to the planet top so you may search for him." "Then do it." "I shall go also," Lexter says. "Very well. All I can do is wish you good luck." You thank the scientist and follow him through a few passages to the planet's top.
+ The scientist stops what he is doing and looks at you.
+ "My god, this had better not be what I think it is," He says.
+ "Well, sir, if you are referring to me, I am a model 7 synthesis robotic structure," Lexter says.
+ "I was speaking to your friend there," He says, looking at you.
+ "Well, I'm human, if that's what you mean."
+ "No, you aren't the test subject are you?"
+ "Test subject? I really have no idea what you are speaking of."
+ "God damn those people. You were supposed to be told before you fell through the rip," The scientist says, fixing his glasses.
+ "I think you had better explain in as much detail as you possible could."
+ "Fine. I guess we owe you that much. You see, umm..."
+ "Aber, Aber Johnson."
+ "Well, you see Mr. Aber Johnson, you are currently in the year 2050. For years research has been going on and they are all related to time travel. But, time travel is not as you see it. You people consider time travel a machine which brings you forward and backward in time. Well, this can never exist, that was proven years ago. Thus, time travel can only be done through a natural happening. Are you following me so far?"
+ "Yes, kind of. Are you saying you brought me forward in time?"
+ "In some sense, yes. But, you see, it is not us who brought you forward, it was this natural happening that did. We simply predicted around when it would happen and directed it to some form of metal alloy frame that had a large population of people."
+ "The plane?"
+ "Well, we had no idea what the structure would be. But, I guess it was the plane. What was supposed to happen was this: We predicted the when this natural happening would happen, we were then to be at the exact point where you would enter our time and give you a choice of entering or staying where you were."
+ "I had no such choice. By the way, what is this natural happening you speak of?"
+ "First, we call the natural happening a time rip because that is direct and to the point. It's something that is near impossible to predict and, even when predicted, rips only happen where no living matter is found. We have perfected both the time the rip will happen and how to direct it."
+ "How often do these rips happen?"
+ "About once ever 28.4 years," Lexter says, speaking finally.
+ "I'm afraid that's correct," The scientist agrees.
+ "So, are you saying I'm stuck here?"
+ "Well, yes in a way. But I've heard of such a device named the Spatent Obstruction that is supposed to hold a rip in it's active mode for any amount of time. But this is very dangerous."
+ "Plus, what good is it to me? If one rip comes every 28 years then what is the use in holding it when I still have to wait the 28 years for it?"
+ "One is being held as we speak."
+ "Great. Send me back!"
+ "I'm afraid it's not all that easy. Besides being dangerous to travel through, it is also dangerous for someone to hold one open. This device, the Spatent Obstruction, is illegal and I'm afraid it won't be me who sends you back."
+ "Then direct me to the person who has this device."
+ "I don't know where or whom holds it. The absolute best I can do is send you to the planet top so you may search for him."
+ "Then do it."
+ "I shall go also," Lexter says.
+ "Very well. All I can do is wish you good luck."
+ You thank the scientist and follow him through a few passages to the planet's top.
 
 This is the actual top of the planet. As far as you can see there is no animals
 or signs of life. There are various shaped rocks, all of different shades of
@@ -692,7 +739,32 @@ imagination, Aber.
 > talk man
 [ Ship's Main Deck                                     Score: 219  Moves: 76 ]
  The old man lifts his head.
- "Well, seems like somebody finally beat my guard." "You mean the Metan?" You ask. "Yep, that old guy promised to keep everybody out of my room here." "Well, I'm on a very important mission." "What might that be?" The old man says, trying to get off the chair but giving up. "I need to find the Spatent Obstruction." The old man's eyes open real wide for a second. "Sorry, I got rid of that." "What do you mean?" "Well, I am the first creator of the Spatent Obstruction." "First creator?" "That's right. There was a two man team. Myself and a man by the name of Dr. Lexter." "Wait a second, I know a robot named Lexter." The old man lets out a very loud laugh. "You found that old guy? My god, he was a poor example of a robot. Anyway, Dr. Lexter, the creator of your robot friend, was my helper in the making of the Spatent Device. We realized this thing was far too powerful for the human race. You must realize the danger involved in time travel." "Yes, but I was brought here in a time rip. The only was I can get back is with this Spatent Device." "I'm sorry, it was sold to an Amigian Slug. He's probably on the other side of the universe. Plus, he probaby ate the damn thing." "Well, can you make another?" "A Spatent Device? Forget it. That thing was 30 years in the making. Just finding those parts took many of those years." "Well, I don't feel like staying here. I have friends back home." "I wish I could....wait...Dr. Lexter took many of the extra parts we were using and all the notes. If you can find him then it's possible he can make a replica of the Spatent Device." "Do you know where he is?" "Yes, I do. But I'm afraid he is living in a very dangerous part of the universe. If you arecrazy enough to travel there than I will go as far at letting to take a battle ship. You do realize you will travel alone, with no knowledge of anything around you or any knowledge of the ship. I suggest you just stay in this year. It's much easier." "No. I will take your ship and do my best." "O.K. Ill program the coordinates of the planet he is living on and it will be a simple matter of you just letting the ship take you there. But, I must warn you, death is a very possible." "Thank you, sir."
+ "Well, seems like somebody finally beat my guard."
+ "You mean the Metan?" You ask.
+ "Yep, that old guy promised to keep everybody out of my room here."
+ "Well, I'm on a very important mission."
+ "What might that be?" The old man says, trying to get off the chair but giving up.
+ "I need to find the Spatent Obstruction."
+ The old man's eyes open real wide for a second.
+ "Sorry, I got rid of that."
+ "What do you mean?"
+ "Well, I am the first creator of the Spatent Obstruction."
+ "First creator?"
+ "That's right. There was a two man team. Myself and a man by the name of Dr. Lexter."
+ "Wait a second, I know a robot named Lexter."
+ The old man lets out a very loud laugh.
+ "You found that old guy? My god, he was a poor example of a robot. Anyway, Dr. Lexter, the creator of your robot friend, was my helper in the making of the Spatent Device. We realized this thing was far too powerful for the human race. You must realize the danger involved in time travel."
+ "Yes, but I was brought here in a time rip. The only was I can get back is with this Spatent Device."
+ "I'm sorry, it was sold to an Amigian Slug. He's probably on the other side of the universe. Plus, he probaby ate the damn thing."
+ "Well, can you make another?"
+ "A Spatent Device? Forget it. That thing was 30 years in the making. Just finding those parts took many of those years."
+ "Well, I don't feel like staying here. I have friends back home."
+ "I wish I could....wait...Dr. Lexter took many of the extra parts we were using and all the notes. If you can find him then it's possible he can make a replica of the Spatent Device."
+ "Do you know where he is?"
+ "Yes, I do. But I'm afraid he is living in a very dangerous part of the universe. If you arecrazy enough to travel there than I will go as far at letting to take a battle ship. You do realize you will travel alone, with no knowledge of anything around you or any knowledge of the ship. I suggest you just stay in this year. It's much easier."
+ "No. I will take your ship and do my best."
+ "O.K. Ill program the coordinates of the planet he is living on and it will be a simple matter of you just letting the ship take you there. But, I must warn you, death is a very possible."
+ "Thank you, sir."
 
 CHAPTER 4: SEEK THE CREATOR
 
@@ -747,7 +819,8 @@ Suddenly, out of a small grate in the room, a computerized voice is heard:
 "I welcome you to my ship. I am the main computer, otherwise known as MIC. Can I have you name so I know what to call you?"
 
  "My name is Aber Johnson," You say.
- "Well, nice to meet you aber Johnson. I will be watching your every move and tell you if anything should come up. Please, have a good trip." You thank him and continue.
+ "Well, nice to meet you aber Johnson. I will be watching your every move and tell you if anything should come up. Please, have a good trip."
+ You thank him and continue.
 
 This is the sleeping quarters. Small cots, about 10 of them, fill the room. In one corner of the room is a huge stack of clothes, blankets, and pillows. It's nothing special but it's a place to sleep.
 
@@ -873,7 +946,10 @@ Suddenly, out of a small grate in the room, a computerized voice is heard:
 "Sir, I'm sorry to say we have a problem. The enemy computer has warned me that out ship is being scanned. I have compared the ships to my data and found it to be a Promethian Slug ship."
 
   "So, what do we do now?"
-  "Well, I suggest a vist to the enemy computer. There`s a button located on the front. Push it and he'll help you a bit more?" "How about weapons? Can we shoot this ship?" "Sorry, no weapons are located on the ship. I'll keep you informed of any other findings." You thank the computer before he shuts off. Your in some deep trouble now, Aber. Time passes...
+  "Well, I suggest a vist to the enemy computer. There`s a button located on the front. Push it and he'll help you a bit more?"
+  "How about weapons? Can we shoot this ship?"
+  "Sorry, no weapons are located on the ship. I'll keep you informed of any other findings."
+  You thank the computer before he shuts off. Your in some deep trouble now, Aber. Time passes...
 
 > z
 [z -> wait]
@@ -937,7 +1013,9 @@ The computer begins to speak:
  "Sir, I'm informing you that we have reached orbit around planet Eukaria. I am ready to beam you down on your request."
 
  "I am ready."
- "Sir, I'd just like to say it's been a good trip. I had a very good time." "Same here." You see yourself turn a light blue and them start to shine. Suddenly, light erupts from your insides and you feel yourself as light, traveling through space. You are transformed from light matter back to yourself and find you are on the planet. Time passes...
+ "Sir, I'd just like to say it's been a good trip. I had a very good time."
+ "Same here."
+ You see yourself turn a light blue and them start to shine. Suddenly, light erupts from your insides and you feel yourself as light, traveling through space. You are transformed from light matter back to yourself and find you are on the planet. Time passes...
 
 This is planet Eukaria. Somewhere on this planet is said to live Dr. Lexter, the creator of the robot and holder of the Spatent Obstruction. There are no real features to this part of the planet. That's probably a good reason why MIC beamed you down here. Things seem to get less interesting to the east, where no detail cen be seen at all.
 
@@ -1096,7 +1174,8 @@ Add another level to the Spatent Universe by getting:
 SPATENT II: ABER'S FIVE YEARS.
 
 Thank you for playing The Spatent Obstruction.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 Your score is 219 (out of 254 possible). You have visited 57 locations (out of 67 in the game)
 

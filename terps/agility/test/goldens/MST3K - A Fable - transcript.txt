@@ -201,7 +201,8 @@ The fog streched out in all directions. He looked for street lamps, mildly surpr
 
 JOEL:  He's fallen into Narnia!
 TOM:   Can't be.  No lamp posts.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ the foggy street                                        Score: 0  Moves: 0 ]
 

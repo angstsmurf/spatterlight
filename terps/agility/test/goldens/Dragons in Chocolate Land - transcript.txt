@@ -26,10 +26,9 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamex
 
 You're sound asleep in bed, and suddenly, you hear a noise!  You sit bolt upright and wait... The window rattles and then cracks, and something wraps strongly around you.  You struggle, but can not escape.  In your startled, sleepy daze, you grab your soda can (forgetting that it's empty), and one of the books that you've been reading... You are pulled out through the window into the chilly night air.  Now you're completely awake... you turn your head to see who - or what - your captor is, and an amazing sight meets your eyes.  A beautiful, sparkling dragon, at least 50 feet in length.  She hovers in the air beside your second story bedroom, clutching you tightly in a clawed hand.  With a suddenly flap of her wings, you are taken high, high into the clouds... there is a flash of light, and then...blackness.
 
-You wake up to find yourself alone, in a dim cavern of some
-sort.
-          --- HIT ANY KEY ---
+You wake up to find yourself alone, in a dim cavern of some sort.
 
+[Press any key...]
 g
 
 [ The First Lair                                          Score: 0  Moves: 0 ]

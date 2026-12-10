@@ -31,7 +31,10 @@ JScheinman, Lawrence.
      The International Atomic Energy Agency and world nuclear order / Lawrence Scheinman. -- Washington, D.C. : Resources for the Future ; Baltimore : Distributed by the Johns Hopkins University Press, c1987.
 
      xvi, 320 p. : ill. ; 23 cm.
-     Includes bibliographies and index. SUBJECT HEADINGS (Library of Congress; use s= ): International Atomic Energy Agency. Nuclear energy--Government policy--United States. Nuclear nonproliferation.
+     Includes bibliographies and index. SUBJECT HEADINGS (Library of Congress; use s= ):
+     International Atomic Energy Agency.
+     Nuclear energy--Government policy--United States.
+     Nuclear nonproliferation.
 
      LOCATION: Van Pelt
      CALL NUMBER:  QC770.I4962 S34 1987

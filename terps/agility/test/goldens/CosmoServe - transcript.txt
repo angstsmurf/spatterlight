@@ -1915,7 +1915,7 @@ You are at the TOP of the CosmoServe Virtual Reality. This is a large round room
 [ Virtual SHOP                                        Score: 550  Moves: 123 ]
 As you leave the TOP of CosmoServe, you walk downward through a narrow dimly-lit corridor until you arrive at your destination.
 
-You are standing in a brightly-lit room which is empty except for an oversized vending machine. The only exit is behind you to the south.
+You are standing in a brightly-lit room which is empty except for an over-sized vending machine. The only exit is behind you to the south.
 
 > push 101
 [ Virtual SHOP                                        Score: 550  Moves: 124 ]

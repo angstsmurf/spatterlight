@@ -26,28 +26,14 @@ This morning you get out of bed to see the wizard making his daily breakfast vis
 "Hello there!" he says cheerfully. "Today is the anniversary of our first meeting. I've had you for a whole year! So we'll celebrate."
 
     Your heart races. This may mean you get some decent food!
-    The wizard sees your face light up. "That doesn't include you," he scolds.
-"I'm taking my friends out to breakfast. That's the cheapest meal. But it's
-still very expensive, so you'll have to go without food for a day to make up
-for it."
-    This is about the worst he has treated you yet! He has plenty of money to
-spare, you know it. He tells you all about his mansion, his limousine, and his
-heaps of servants. Yet he says he can't afford to feed you if he goes out to
-eat.
-    "Goodbye!" he says, interrupting your thoughts. Not waiting for you to
-respond, he heads for the door.
-    As he leaves the room, carefully locking the door behind him, you see a
-small object fall from his pocket. But before you can investigate, a new
-thought dawns on you.
-    If it is the anniversary of your capture, it is your birthday! You nearly
-cry as you think of your last day at home. It started out as a perfect
-birthday, but by the evening you were locked up in your prison. You think of
-all the presents waiting on the table. You were just about to open them when
-he appeared. It's your birthday, and the old miser isn't feeding you a thing!
-    This has got to stop. You suddenly are determined to get out of here and
-back to your parents.
-          --- HIT ANY KEY ---
+    The wizard sees your face light up. "That doesn't include you," he scolds. "I'm taking my friends out to breakfast. That's the cheapest meal. But it's still very expensive, so you'll have to go without food for a day to make up for it."
+    This is about the worst he has treated you yet! He has plenty of money to spare, you know it. He tells you all about his mansion, his limousine, and his heaps of servants. Yet he says he can't afford to feed you if he goes out to eat.
+    "Goodbye!" he says, interrupting your thoughts. Not waiting for you to respond, he heads for the door.
+    As he leaves the room, carefully locking the door behind him, you see a small object fall from his pocket. But before you can investigate, a new thought dawns on you.
+    If it is the anniversary of your capture, it is your birthday! You nearly cry as you think of your last day at home. It started out as a perfect birthday, but by the evening you were locked up in your prison. You think of all the presents waiting on the table. You were just about to open them when he appeared. It's your birthday, and the old miser isn't feeding you a thing!
+    This has got to stop. You suddenly are determined to get out of here and back to your parents.
 
+[Press any key...]
 l
 
 [ Your Bedroom                                            Score: 0  Moves: 0 ]
@@ -213,7 +199,9 @@ You are in a little, magically lit east-west hallway. There is also a south exit
 
 > throw bone at dog
 [ Hallway                                                Score: 4  Moves: 25 ]
-Out of the corner of your eye, you see someone come into the room. You throw the chicken bone to the dog, hoping to keep him busy. You forgot one thing, though. Dogs choke on chicken bones. The dog gnaws at the bone for only a few seconds. Then the whole thing gets stuck in his mouth. The dog is powerless to get it out.
+    Out of the corner of your eye, you see someone come into the room.
+    You throw the chicken bone to the dog, hoping to keep him busy. You forgot one thing, though. Dogs choke on chicken bones.
+    The dog gnaws at the bone for only a few seconds. Then the whole thing gets stuck in his mouth. The dog is powerless to get it out.
 
 > get bone
 [ Hallway                                                Score: 6  Moves: 26 ]
@@ -427,7 +415,8 @@ You are standing in the middle of a long east-west hallway. Odd spotlights follo
 
 > stay dog
 [ Hallway                                               Score: 13  Moves: 65 ]
-Someone leaves the room, muttering, "I better go clean something." "Bitsy, stay," you tell the dog firmly. He sits down obediently and stays there.
+    Someone leaves the room, muttering, "I better go clean something."
+    "Bitsy, stay," you tell the dog firmly. He sits down obediently and stays there.
 
 > w
 [ Your Bedroom                                          Score: 12  Moves: 66 ]
@@ -771,7 +760,8 @@ You pick up the birth certificate.
 
 > get eraser
 [ Pink Servants' Room                                  Score: 17  Moves: 132 ]
-Out of the corner of your eye, you see someone come into the room. Out of the corner of your eye, you see someone come into the room. You pick up the pink eraser.
+    Out of the corner of your eye, you see someone come into the room.
+    Out of the corner of your eye, you see someone come into the room. You pick up the pink eraser.
 
 > erase bar
 [ Pink Servants' Room                                  Score: 18  Moves: 133 ]
@@ -779,7 +769,9 @@ Carefully, you rub the magic eraser over the black bar. It disappears, revealing
 
 > read certificate
 [ Pink Servants' Room                                  Score: 18  Moves: 134 ]
-Someone leaves the room, muttering, "I better go clean something." Of course, you read the name first. It is Purplepieman! Now you know where you have always known his face from! You had a little Strawberry Shortcake doll by that name, and it looked just like him! In case you have forgotten, his birthday was about sixty years ago, on Halloween, and he has Eman disease.
+    Someone leaves the room, muttering, "I better go clean something."
+    Of course, you read the name first. It is Purplepieman! Now you know where you have always known his face from! You had a little Strawberry Shortcake doll by that name, and it looked just like him!
+    In case you have forgotten, his birthday was about sixty years ago, on Halloween, and he has Eman disease.
 
 > drop certificate
 [ Pink Servants' Room                                  Score: 18  Moves: 135 ]
@@ -799,7 +791,9 @@ You pick up the ruby bracelet.
 
 > get book
 [ Pink Servants' Room                                  Score: 18  Moves: 139 ]
-Out of the corner of your eye, you see someone come into the room. Out of the corner of your eye, you see someone come into the room. Someone leaves the room, muttering, "I better go clean something." You pick up the little book.
+    Out of the corner of your eye, you see someone come into the room.
+    Out of the corner of your eye, you see someone come into the room.
+    Someone leaves the room, muttering, "I better go clean something." You pick up the little book.
 
 > get dollars
 [ Pink Servants' Room                                  Score: 18  Moves: 140 ]
@@ -827,7 +821,9 @@ The wizard stalks into the room. You stop what you were about to do and stare at
 > nameipelprup
 [ Staircase                                            Score: 19  Moves: 145 ]
     You yell "Nameipelprup!"
-    It works! The wizard starts jumping all around the room, crying out in pain. You keep well out of his way, and after a short while he disappears in a beautiful burst of colors. Everything is silent for a long moment. Then you hear the pattering of feet all around the house. All eight of the wizard's servants gather around you, hugging you, clapping you on the back, congratulating you, just basically celebrating. Someone breaks out in song, and all the rest of you join in. "Ding-dong, the wizard's dead..." you sing joyously. The Munchkins themselves couldn't have done a better job. After much more celebrating, everybody goes back where they came from to do whatever they were doing before. Obviously they enjoy doing housework, though they hated the wizard. You find it hard to believe.
+    It works! The wizard starts jumping all around the room, crying out in pain. You keep well out of his way, and after a short while he disappears in a beautiful burst of colors. Everything is silent for a long moment.
+    Then you hear the pattering of feet all around the house. All eight of the wizard's servants gather around you, hugging you, clapping you on the back, congratulating you, just basically celebrating. Someone breaks out in song, and all the rest of you join in. "Ding-dong, the wizard's dead..." you sing joyously. The Munchkins themselves couldn't have done a better job.
+    After much more celebrating, everybody goes back where they came from to do whatever they were doing before. Obviously they enjoy doing housework, though they hated the wizard. You find it hard to believe.
 
 > d
 [ Staircase                                            Score: 19  Moves: 146 ]
@@ -894,7 +890,8 @@ It is early summer, and the vegetables in the wizard's garden are just babies, n
 
 > get collar
 [ Wizard's Garden                                      Score: 22  Moves: 157 ]
-There is a large white rabbit grazing on the carrots. You find a latch in the collar and remove it. You add it to your load. The rabbit is wearing another collar that was underneath the first one, but it is only cloth. The rabbit seems much happier now.
+    There is a large white rabbit grazing on the carrots.
+    You find a latch in the collar and remove it. You add it to your load. The rabbit is wearing another collar that was underneath the first one, but it is only cloth. The rabbit seems much happier now.
 
 > se
 [ Wizard's Back Yard                                   Score: 23  Moves: 158 ]
@@ -1187,11 +1184,32 @@ You are in the middle of a dirt road, going north and south. Your house is in th
 [ At Home                                              Score: 33  Moves: 205 ]
 You find the door open and step inside your house. Everything is as you remembered it. You run to the kitchen. Why, your presents for your eleventh birthday are still on the table! Only there are twice as many as before. Your parents must have gotten presents for your twelfth birthday as well. But why are you thinking about such unimportant things?
 
-You call your parents. "Mom? Dad?" you cry joyfully. They come running up through the other doorway to hug you. "You came home!" your mother says, a mixture of joy and surprise in her voice. She hugs you again, nearly lifting you off your feet. Then she breaks into tears of joy. "And just in time for your birthday!" exclaims your father, hugging you from the other side. "We got you presents, even though we didn't really think you'd come home. We knew it would be useless to search for you." "But why did you think it would be useless?" you ask, after they both have let go of you and settled down a little. "Well," begins your mother, "we didn't at first. But about a week after that man kidnaped you, we met a lady who convinced us it was really useless." Your father continues. "We were putting up signs around the neighborhood with your picture and a description of the man who took you away. Then the lady walked up and looked at the nearest sign. She had purple eyes, just like the man who kidnaped you." "I can still remember every word she said," announces your mother. "She said, 'He has purple eyes, does he. He'd have to be a magical person, then.' Her own purple eyes gave us a mysterious look, and then she was gone." "She disappeared," explains your father. "So of course she was a magical person herself." "I guess so," you say. "And all magical people live in protected places that you can't get to unless you have something magical to help you." "Exactly," your mother says. "But no more delay, I'm sure you're dying to open your presents." "The presents can wait!" you cry. "I'm going to tell you all that happened to me!" "Why not tell it while you open you presents," suggests your father. You settle down to open your double load of presents and tell your parents all about your adventures.
+    You call your parents. "Mom? Dad?" you cry joyfully.
+    They come running up through the other doorway to hug you.
+    "You came home!" your mother says, a mixture of joy and surprise in her voice. She hugs you again, nearly lifting you off your feet. Then she breaks into tears of joy.
+    "And just in time for your birthday!" exclaims your father, hugging you from the other side. "We got you presents, even though we didn't really think you'd come home. We knew it would be useless to search for you."
+    "But why did you think it would be useless?" you ask, after they both have let go of you and settled down a little.
+    "Well," begins your mother, "we didn't at first. But about a week after that man kidnaped you, we met a lady who convinced us it was really useless."
+    Your father continues. "We were putting up signs around the neighborhood with your picture and a description of the man who took you away. Then the lady walked up and looked at the nearest sign. She had purple eyes, just like the man who kidnaped you."
+    "I can still remember every word she said," announces your mother. "She said, 'He has purple eyes, does he. He'd have to be a magical person, then.' Her own purple eyes gave us a mysterious look, and then she was gone."
+    "She disappeared," explains your father. "So of course she was a magical person herself."
+    "I guess so," you say. "And all magical people live in protected places that you can't get to unless you have something magical to help you."
+    "Exactly," your mother says. "But no more delay, I'm sure you're dying to open your presents."
+    "The presents can wait!" you cry. "I'm going to tell you all that happened to me!"
+    "Why not tell it while you open you presents," suggests your father.
+    You settle down to open your double load of presents and tell your parents all about your adventures.
 
 Nearly an hour later, you are finished telling your story and you have opened every one of your presents. Wrapping paper is still scattered about the room, and you and your parents are sitting around the table with contented smiles on your faces. Your mother suddenly speaks up.
 
-"But what about all those servants?" she asks. "They're kind of weird," you say. "They love it there, and they actually like housework." "That's not what I mean," she says. "Won't they starve in there? They can't get out, and they've got nobody to bring them food." "You're right!" you say, distressed. "I was so worried about myself that I didn't think about them!" "Could we go back on the plane and rescue them?" your father asks you. "We could try!" you say. "I still know the route." So you go out right away and set to work bringing the servants back. The three of you take turns driving the plane, and you rescue one servant at a time. You would take more, but only two people fit in the plane. The servants all tell you their phone numbers, and your parents call up their parents and tell them of the situation. They tell them to fly in to the Fargo airport and pick up their kids. The next few days are full of joyous family reunions and sorrowful goodbyes. When at last all of the servants have been claimed, you sit down and think about all the strange things that happened to you lately. You wonder why the wizard kidnaped you, and why he didn't make you work for him like he did the other kids. He must have had some wizardly reason for doing all the things he did, but you never do find out what his reason was.
+    "But what about all those servants?" she asks.
+    "They're kind of weird," you say. "They love it there, and they actually like housework."
+    "That's not what I mean," she says. "Won't they starve in there? They can't get out, and they've got nobody to bring them food."
+    "You're right!" you say, distressed. "I was so worried about myself that I didn't think about them!"
+    "Could we go back on the plane and rescue them?" your father asks you.
+    "We could try!" you say. "I still know the route."
+    So you go out right away and set to work bringing the servants back. The three of you take turns driving the plane, and you rescue one servant at a time. You would take more, but only two people fit in the plane.
+    The servants all tell you their phone numbers, and your parents call up their parents and tell them of the situation. They tell them to fly in to the Fargo airport and pick up their kids.
+    The next few days are full of joyous family reunions and sorrowful goodbyes. When at last all of the servants have been claimed, you sit down and think about all the strange things that happened to you lately. You wonder why the wizard kidnaped you, and why he didn't make you work for him like he did the other kids. He must have had some wizardly reason for doing all the things he did, but you never do find out what his reason was.
 
    There is a large, friendly dog here.
 

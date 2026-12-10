@@ -23,16 +23,9 @@ You are Vita Sackville West, the lively and elegant British heiress who is marri
 
 The year is 1918.  Though both you and Violet have remarkably understanding husbands, it still remains a fact that in order for you to spend anything more than fleeting moments together, you and your lover must create the most elaborate of ruses. Some of these can be rather fun, however, and you look forward to the coming weekend's scenario with particular relish.  You will dress as a man and accompany your lover by train to the sea-side town of Folkestone.  There you will spend the weekend at a quiet inn, and whenever you appear outside your room you will do so in your role as Julian North.  Both you and Violet are aching for the freedom to move about and act like lovers, to pretend for even a short while that yours is a world where you can love as you choose.  You are also both excited by the prospect of pulling off such a gigantic charade, and only hope you can stay out of the bedroom long enough to show off what a handsome, well-bred couple you are.
 
-        You and Violet head off for Folkestone on the train.  You are
-        dressed as a gentleman and very much look the part with your well-
-        cut clothes and strong, clear features.  You sport a small beard to
-        divert attention from your fair skin, a wig to cover your long curls,
-        and gloves to hide your small, feminine hands.  In all other ways you
-        are most natural in the masculine role.  You laugh boisterously,
-        flirt with and tease Violet, and handle her with a relaxed but
-        possessive hand, to which Violet responds most gaily.  You are both
-        deliriously happy.
-          --- HIT ANY KEY ---
+You and Violet head off for Folkestone on the train.  You are dressed as a gentleman and very much look the part with your well-cut clothes and strong, clear features.  You sport a small beard to divert attention from your fair skin, a wig to cover your long curls, and gloves to hide your small, feminine hands.  In all other ways you are most natural in the masculine role.  You laugh boisterously, flirt with and tease Violet, and handle her with a relaxed but possessive hand, to which Violet responds most gaily.  You are both deliriously happy.
+
+[Press any key...]
 
 [ Train Car                                               Score: 5  Moves: 0 ]
 The three hour train ride from London to Folkestone is exciting and wickedly fun.  You and Violet leave your first-class compartment soon after pulling out of Waterloo Station and wander arm in arm to the club car.  There you drink and laugh and occasionally kiss.  All of the gentlemen sitting about the car have slight frowns of disapproval on their faces, but they peek from behind their Evening Standards to look at the beautiful Violet.  One man makes no pretense of hiding his interest.  He stares intently at Violet and wonders how her attention could be so riveted upon her skinny, affected lover.
@@ -159,7 +152,13 @@ You step outside onto the terrace area.  Though it is dark you can hear the Chan
 
 "I tell you, I don't have it," Smythe sputtered.  "And even if I did I wouldn't give it to you.  I must have been mad when I agreed to go along with you.  What do I care of your gaining favorable land access rights?  Your seaside resort development will profit no one but you and your cronies.  I will not agree to use my father's name in your filthy blackmail scheme."
 
-"But your father himself signed that affadavit of his own free will." "Yes, and then put it aside as a bad idea.  And there it stayed until after his death, may God rest his soul, until I was fool enough to show it to you." Ray stepped away and drew his breath.  "Are you fool enough now to not turn over the document?  Because if you are you have precious little time before you join your dear da." Colin turned his back and began to walk away.  "Your threats don't concern me, Ray." It was then that Ray drew the knife from his coat and held it to the other man's chest as he grasped him in a choke hold from behind.  "I'm willing to bet that if I kill you I'll find the letter in one of your overstuffed pockets here.  Do you want to dissuade me by telling me where else I may find it?" "Damn it, I told you I don't have it.  It somehow got lost." Ray plunged the knife into the other man's heart and began fumbling through the pockets of Colin's coat before the dead man was still.  Having witnessed this entire scene in mute horror, you now run forward shouting, "I say!, I say!" though you're not at all sure what you'd say and only know you've moved too late to stop that which is already done.  Ray, having dropped his knife during his fumbling search, looks terrified as he sees you approach. He bolts to the east end of the terrace, vaults the railing, and is gone.
+   "But your father himself signed that affadavit of his own free will."
+   "Yes, and then put it aside as a bad idea.  And there it stayed until after his death, may God rest his soul, until I was fool enough to show it to you."
+   Ray stepped away and drew his breath.  "Are you fool enough now to not turn over the document?  Because if you are you have precious little time before you join your dear da."
+   Colin turned his back and began to walk away.  "Your threats don't concern me, Ray."
+   It was then that Ray drew the knife from his coat and held it to the other man's chest as he grasped him in a choke hold from behind.  "I'm willing to bet that if I kill you I'll find the letter in one of your over-stuffed pockets here.  Do you want to dissuade me by telling me where else I may find it?"
+   "Damn it, I told you I don't have it.  It somehow got lost."
+   Ray plunged the knife into the other man's heart and began fumbling through the pockets of Colin's coat before the dead man was still.  Having witnessed this entire scene in mute horror, you now run forward shouting, "I say!, I say!" though you're not at all sure what you'd say and only know you've moved too late to stop that which is already done.  Ray, having dropped his knife during his fumbling search, looks terrified as he sees you approach. He bolts to the east end of the terrace, vaults the railing, and is gone.
 
 Just as Ray disappears over the railing, the innkeeper's daughter enters the terrace with a tray of food.  She sees you kneeling over the dead body and drops the tray with a tremendous crash.  As soon as she can recover her senses she lets out a mighty scream.
 
@@ -180,13 +179,20 @@ Meanwhile, inside the pub ...
 
 Nigel moves back from the window as he sees the innkeeper's daughter make her way out to the terrace.  He has witnessed the murder, as well as Ray's escape, and smiles at the sight of "Julian North" crouching over the body. The young man seems to turn up everywhere.
 
-Violet has entered the lounge area of the pub, that side of the public house where women, while not exactly welcome, are at least tolerated.  Though Vita hasn't been gone what you would term an exceedingly long time, she nonetheless has been on her errand longer than the impatient Violet expected.  As Violet casts her eyes about the crowded room she hears a great clatter of breaking glass, followed by a blood-curdling scream.  All conversation ceases as every man in the pub turns to the sound of that awful noise, which seems to be coming from the terrace.  Violet turns also, only to find Nigel at her elbow. "I'm afraid there's been some trouble out on the terrace, Miss," Nigel said, steering Violet in line with the crowd surging toward the exit.  "I believe you'll find your friend out there." Violet grabs the man's sleeve in alarm.  "Mitya!  Has anything happened to my Mitya?" "Mitya, is it?  What a curious name.  In fact, I thought I heard him referred to as Julian or Geoffrey, or something along that line." "Oh for heaven sakes, just bring me to he .. him.  I don't know what's happened to Mitya!"
+Violet has entered the lounge area of the pub, that side of the public house where women, while not exactly welcome, are at least tolerated.  Though Vita hasn't been gone what you would term an exceedingly long time, she nonetheless has been on her errand longer than the impatient Violet expected.  As Violet casts her eyes about the crowded room she hears a great clatter of breaking glass, followed by a blood-curdling scream.  All conversation ceases as every man in the pub turns to the sound of that awful noise, which seems to be coming from the terrace.  Violet turns also, only to find Nigel at her elbow.
+   "I'm afraid there's been some trouble out on the terrace, Miss," Nigel said, steering Violet in line with the crowd surging toward the exit.  "I believe you'll find your friend out there."
+   Violet grabs the man's sleeve in alarm.  "Mitya!  Has anything happened to my Mitya?"
+   "Mitya, is it?  What a curious name.  In fact, I thought I heard him referred to as Julian or Geoffrey, or something along that line."
+   "Oh for heaven sakes, just bring me to he .. him.  I don't know what's happened to Mitya!"
 
 > e
 [ West 12 - Pub Lounge                                  Score: 95  Moves: 25 ]
 The crowd bursts onto the terrace and generates the kind of noises crowds generally do when a body is discovered.  The innkeeper's daughter, still rendered mute by her trauma, stands amidst her broken crockery, pointing toward the eastern edge of the patio.  As all heads turn in that direction, Violet recognizes the athletic form of Vita vaulting the railing and disappearing from sight.
 
-"There goes the bloke that's done this!" one voice cried. "Someone run after him," commanded another. "That would be you then, mate.  As for me, chasing down a murderer in the pitch of night is daft." "Well, then, someone must go for the constable."
+   "There goes the bloke that's done this!" one voice cried.
+   "Someone run after him," commanded another.
+   "That would be you then, mate.  As for me, chasing down a murderer in the pitch of night is daft."
+   "Well, then, someone must go for the constable."
 
 Nigel steps forward and addresses himself to the crowd hovering over the body.
 
@@ -384,7 +390,8 @@ The three of you slow your approach as you near the King's Arms.  You see that m
 
 "There they are," you whisper as you see Ray and a well-dressed gentleman emerge from the pub.
 
-"Why, it's Mr. Whittington-Hunter.  He's the MP for these parts." The constable was peering around you as you shielded his recognizable form from view.
+   "Why, it's Mr. Whittington-Hunter.  He's the MP for these parts."
+   The constable was peering around you as you shielded his recognizable form from view.
 
 "Yes, officer, it all fits in place nicely, doesn't it?  My guess is that Ray - that's the other bloke there - has just consummated some deal with the honorable member."
 

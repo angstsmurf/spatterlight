@@ -22,27 +22,9 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-You are a student at Guilford College, in Greensboro, North
-Carolina. The end of the semester is near, and you have a paper due
-at 8:00 in the morning. You have been working furiously on it for
-the past week, and you are almost finished.  Unfortunately, just as
-you are revising the last page, you realize that you need to check
-a quotation on erotic symbolism in early pulp science fiction. The
-quotation was written by the professor who assigned the paper, and
-it is essential that you get it right. If you don't, you will fail
-the class and be sent home in disgrace. Your dog will pretend not
-to know who you are. The only job you will be able to get is mining
-coal in Vermont. At night. Without tools. Therefore, you must
-obtain this reference tonight. You sneak over to the library. You
-know that it will be closed, since it is well past 2:00 A.M. and it
-won't open again until 7:00, but you hope that somehow you can get
-in. The quotation that you need is in a manuscript stored in the
-safe of the Friends' Historical Collection. You have no idea of how
-to open the safe, but desperate people can do strange things. If
-you can discover the combination and open the safe, your future
-will be assured. On the other hand, if you are discovered in the
-library, it's off to the coal fields.
-          --- HIT ANY KEY ---
+You are a student at Guilford College, in Greensboro, North Carolina. The end of the semester is near, and you have a paper due at 8:00 in the morning. You have been working furiously on it for the past week, and you are almost finished.  Unfortunately, just as you are revising the last page, you realize that you need to check a quotation on erotic symbolism in early pulp science fiction. The quotation was written by the professor who assigned the paper, and it is essential that you get it right. If you don't, you will fail the class and be sent home in disgrace. Your dog will pretend not to know who you are. The only job you will be able to get is mining coal in Vermont. At night. Without tools. Therefore, you must obtain this reference tonight. You sneak over to the library. You know that it will be closed, since it is well past 2:00 A.M. and it won't open again until 7:00, but you hope that somehow you can get in. The quotation that you need is in a manuscript stored in the safe of the Friends' Historical Collection. You have no idea of how to open the safe, but desperate people can do strange things. If you can discover the combination and open the safe, your future will be assured. On the other hand, if you are discovered in the library, it's off to the coal fields.
+
+[Press any key...]
 
 [ Outside Library                                         Score: 0  Moves: 0 ]
 You are outside a large and imposing brick building. To the south,
@@ -898,22 +880,9 @@ You pick up the yellow parchment.
 
 > get chifforobe
 
-You attempt to pick up the chifforobe, but before you can move it
-an inch off the floor, you hear the sound of a car approaching. It
-sounds as if its motor were dragging out the back. A doorway
-appears in one of the walls, and a high, rat-colored Essex pulls
-into the room. There is a man in the car. The door by the man is
-tied on with a rope. The man gets out the other door and stands in
-front of you. He is wearing a glare-blue suit and a stiff black
-hat. In the dim light, the suit looks almost purple. There is a
-price tag stapled to the sleeve of it; the suit cost $11.98. His
-eyes are the color of pecan shells and are set in deep sockets. The
-outline of a skull under his skin is plain and insistent. He grabs
-you by the throat. "I told you not to touch that," he says. You can
-smell the sin on his breath. He squeezes harder and you can no
-longer breathe. (11) The room suddenly goes black. When you regain
-consciousness, you see...
-          --- HIT ANY KEY ---
+You attempt to pick up the chifforobe, but before you can move it an inch off the floor, you hear the sound of a car approaching. It sounds as if its motor were dragging out the back. A doorway appears in one of the walls, and a high, rat-colored Essex pulls into the room. There is a man in the car. The door by the man is tied on with a rope. The man gets out the other door and stands in front of you. He is wearing a glare-blue suit and a stiff black hat. In the dim light, the suit looks almost purple. There is a price tag stapled to the sleeve of it; the suit cost $11.98. His eyes are the color of pecan shells and are set in deep sockets. The outline of a skull under his skin is plain and insistent. He grabs you by the throat. "I told you not to touch that," he says. You can smell the sin on his breath. He squeezes harder and you can no longer breathe. (11) The room suddenly goes black. When you regain consciousness, you see...
+
+[Press any key...]
 
 [ Twisty little passages                              Score: 110  Moves: 150 ]
 You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
@@ -922,10 +891,9 @@ You are in a maze of twisty little passages, all alike. There are exits in ALL d
 
 You awake at daylight. You attempt to rise, but are not able to stir: For, as you happen to lie on your Back, you find your Arms and Legs are strongly fastened on each side to the ground; and your Hair, which is long and thick, tied down in the same manner. You likewise feel several slender Ligatures across your Body, from your Armpits to your Thighs. You can only look upwards, the Sun begins to grow hot, and the Light offends your Eyes. You hear a confused Noise about you, but, in the posture you lie, can see nothing except the Sky. In a little time you feel something alive moving on your left Leg, which, advancing gently forward over your Breast, comes almost up to your Chin; when, bending your Eyes downwards as much as you can, you perceive it to be a human Creature not six Inches high, with a Bow and Arrow in his Hands, and a Quiver at his Back. In the mean time, you feel at least forty more of the same kind (as you conjecture) following the first. You are in the utmost Astonishment, and roar so loud that they all run back in a fright; some of them are hurt with the Falls they get by leaping from your sides upon the Ground. However, they soon return, and one of them, who ventures so far as to get a full sight of your Face, lifting up his Hands and Eyes by way of Admiration, cries out in a shrill but distinct Voice, "Hekinah degul." (24)
 
-As soon as you hear these words, you blink; the fog clears and you
-discover...
-          --- HIT ANY KEY ---
+As soon as you hear these words, you blink; the fog clears and you discover...
 
+[Press any key...]
 n
 
 [ Twisty little passages                              Score: 110  Moves: 151 ]

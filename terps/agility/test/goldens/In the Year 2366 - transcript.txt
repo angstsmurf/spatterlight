@@ -33,12 +33,9 @@ As you approach what you think is the bottom of the pit, your legs push aside a 
 
 Luckily, you were only about fifteen feet from the bottom of the pit.  Of course, "only" is a relative term: in this case, it means you'll suffer from extreme pain and bruises, not broken bones.
 
-  It takes you only a minute to realize that the sides of the pit are too
-steep and muddy to climb; the rope is dimly visible twenty feet above.  By
-feeling the side of the pit, you can make out some sort of wooden or plastic
-door to the west.  Despite the pain you still feel from the fall, you manage
-to kick the door open, leading to a dark room.
-          --- HIT ANY KEY ---
+It takes you only a minute to realize that the sides of the pit are too steep and muddy to climb; the rope is dimly visible twenty feet above.  By feeling the side of the pit, you can make out some sort of wooden or plastic door to the west.  Despite the pain you still feel from the fall, you manage to kick the door open, leading to a dark room.
+
+[Press any key...]
 
 [ Dark Pit                                                Score: 0  Moves: 0 ]
 You are in a deep pit.  Climbing back up is simply impossible: the side of the

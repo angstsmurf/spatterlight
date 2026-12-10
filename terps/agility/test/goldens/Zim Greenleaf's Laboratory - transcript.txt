@@ -50,13 +50,9 @@ You follow the cheerful, bustling fellow to his machinery-crammed lab. Veebris f
 "There, my friend!  The Interdimensional Warp Transporter -- if it works! I've been perspiring over this brainchild for years, and I think I'm close, very close to a breakthrough."  Looking at you, he startles as if his manners just hit him.  "You're still shivering, my friend!  May I get you something hot to drink?"
 
  You nod.  Emphatically!
- Left alone in the lab, amidst blinking lights and humming -- you really know
-you shouldn't, but you press an Interdimensional Warp Transporter button.
-Mmmmm--pzzzzzzZZap!  A rectangle snaps into existence like a glowing doorway
-in the north wall!  Cautiously, you touch the rectangle -- and your hand
-passes right through the once-solid sheetrock wall!
-          --- HIT ANY KEY ---
+ Left alone in the lab, amidst blinking lights and humming -- you really know you shouldn't, but you press an Interdimensional Warp Transporter button. Mmmmm--pzzzzzzZZap!  A rectangle snaps into existence like a glowing doorway in the north wall!  Cautiously, you touch the rectangle -- and your hand passes right through the once-solid sheetrock wall!
 
+[Press any key...]
 o
 
 [ Storage Closet                                          Score: 0  Moves: 0 ]
@@ -148,7 +144,7 @@ crack under it is just big enough to crawl through.
 
 > w
 [ St. John's wort tile                                   Score: 26  Moves: 2 ]
-You stand agape on a thirty-six-'foot' tile inlaid with flowers and leaves of "hypericum perforatum" in precious and semiprecious stones.  Blue marble tiles of herbs pictured with Latin names pave the floor to the horizons of this stupendous marble chamber.  The ceiling arches to near-celestial heights above dismayingly huge Fairyland-Victorian furnishings.  The elegant sixlegged oak table at room's center could easily fill a city block or two, and it seems fifty feet tall.  How tall would Veebris seem to you, a mere fraction of your former self?  But you suspect your size is the work of a magician, not a scientist.  This chamber is too out of keeping with Veebris' style and pocketbook.  Yes, the Transporter has sent you to another world. NW, oak leaves and acorns weave up the nearest table leg into graceful openwork skirting the tabletop.  Far NW looms a bureau, round table, alcove, and cabinet.  A bookcase looms N.  Directly E is a huge closet door.  SW towers a luxuriant date palm in a marble pot.
+You stand agape on a thirty-six-'foot' tile inlaid with flowers and leaves of "hypericum perforatum" in precious and semiprecious stones.  Blue marble tiles of herbs pictured with Latin names pave the floor to the horizons of this stupendous marble chamber.  The ceiling arches to near-celestial heights above dismayingly huge Fairyland-Victorian furnishings.  The elegant six-legged oak table at room's center could easily fill a city block or two, and it seems fifty feet tall.  How tall would Veebris seem to you, a mere fraction of your former self?  But you suspect your size is the work of a magician, not a scientist.  This chamber is too out of keeping with Veebris' style and pocketbook.  Yes, the Transporter has sent you to another world. NW, oak leaves and acorns weave up the nearest table leg into graceful openwork skirting the tabletop.  Far NW looms a bureau, round table, alcove, and cabinet.  A bookcase looms N.  Directly E is a huge closet door.  SW towers a luxuriant date palm in a marble pot.
 
 > s
 [ Coltsfoot tile                                         Score: 27  Moves: 3 ]
@@ -208,7 +204,7 @@ It is dark. You can't see anything.
 
 > w
 [ Orris tile                                            Score: 42  Moves: 17 ]
-"Iris florentina" tile.  W hulks the six-legged oak table.  Further W is the round table and bureau.  The alcove and cabinet loom far NW.  A fragrant fivestory cedar bookcase towers E, with "Methods of Micromorphosis," "Shrinking Cures," "The Various Uses of Gaulau," and "Magical Crossbreeding Techniques."
+"Iris florentina" tile.  W hulks the six-legged oak table.  Further W is the round table and bureau.  The alcove and cabinet loom far NW.  A fragrant five-story cedar bookcase towers E, with "Methods of Micromorphosis," "Shrinking Cures," "The Various Uses of Gaulau," and "Magical Crossbreeding Techniques."
 
 > e
 [ Smooth and prickly sowthistle                         Score: 43  Moves: 18 ]
@@ -372,7 +368,7 @@ You wade through a lush persian carpet.  SW towers the round cherry table.  S is
 
 > s
 [ Carpet, center S                                      Score: 81  Moves: 55 ]
-You wade through a Persian carpet.  Far SW towers the round table.  Somewhat S towers the NW leg of the oaken table, and a blackthorn walking stick leans against the NE leg.  The cabinet looms N.  A bookcase towers SE.  A greeneryfilled workbench in an alcove lies W.
+You wade through a Persian carpet.  Far SW towers the round table.  Somewhat S towers the NW leg of the oaken table, and a blackthorn walking stick leans against the NE leg.  The cabinet looms N.  A bookcase towers SE.  A greenery-filled workbench in an alcove lies W.
 
 > s
 [ Betony tile                                           Score: 82  Moves: 56 ]
@@ -899,7 +895,7 @@ You drop the pole.
 
 > n
 [ 1st center cabinet                                  Score: 448  Moves: 167 ]
-The cabinet shelf runs E and W.  A two-foot silver wand leans on a jewelcrusted gold box.  A great brass catch at your feet locks the W glass door.
+The cabinet shelf runs E and W.  A two-foot silver wand leans on a jewel-crusted gold box.  A great brass catch at your feet locks the W glass door.
 
 > e
 [ East cabinet, first level                           Score: 449  Moves: 168 ]
@@ -927,7 +923,7 @@ The third shelf of the cabinet, which runs E.  S, you take in the panoramic swee
 [ Cabinet, fourth shelf, W                            Score: 474  Moves: 173 ]
 You shove the twig into the space between the shelf above and the S glass door.  You climb the ladderlike branch stubs to the next shelf.
 
-This is the fourth shelf of the cabinet.  The shelf runs E.  S is a picturewindow sweep of the vast laboratory.  Here are iron, tin, brass, bronze, copper, silver, gold and platinum measuring cups and spoons.
+This is the fourth shelf of the cabinet.  The shelf runs E.  S is a picture-window sweep of the vast laboratory.  Here are iron, tin, brass, bronze, copper, silver, gold and platinum measuring cups and spoons.
 
 > push twig
 [ Miniature living room, W fifth                      Score: 479  Moves: 174 ]
@@ -1007,7 +1003,7 @@ Inside, you see the following:
 
 > w
 [ Miniature lady's bedroom on si                      Score: 649  Moves: 187 ]
-An exquisite bedroom fit for a miniature queen.  The golden canopy bed against the N wall is studded with diamonds and rubies, and topped with a ruby-studded red velvet spread.  Beside the bed is a nighttable.  W, a mirrored vanity with a mother-of-pearl top and gold-knobbed drawers faces a matching red-padded chair.  Doors lead E and W.  Only the S panoramic picturewindow view of the laboratory reminds you of your miniaturized predicament.
+An exquisite bedroom fit for a miniature queen.  The golden canopy bed against the N wall is studded with diamonds and rubies, and topped with a ruby-studded red velvet spread.  Beside the bed is a nighttable.  W, a mirrored vanity with a mother-of-pearl top and gold-knobbed drawers faces a matching red-padded chair.  Doors lead E and W.  Only the S panoramic picture-window view of the laboratory reminds you of your miniaturized predicament.
 
 > w
 [ Miniature library, sixth shelf                      Score: 649  Moves: 188 ]
@@ -1089,7 +1085,7 @@ A shelf running E.  A green silk tablecloth embroidered with gold symbols lies n
 
 > e
 [ 1st center cabinet                                  Score: 696  Moves: 204 ]
-The cabinet shelf runs E and W.  A two-foot silver wand leans on a jewelcrusted gold box.  A great brass catch at your feet locks the W glass door.
+The cabinet shelf runs E and W.  A two-foot silver wand leans on a jewel-crusted gold box.  A great brass catch at your feet locks the W glass door.
 
 > s
 [ Persian carpet, NW corner                           Score: 726  Moves: 205 ]

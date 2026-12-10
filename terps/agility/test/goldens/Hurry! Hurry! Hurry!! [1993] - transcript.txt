@@ -33,12 +33,9 @@ The Great Florian's Traveling Circus and Flourishing Florilegium of Flamboyant W
 
     Today is the last day .... at the county fair grounds ...."
 
-A visit to the circus is in order -- and there is no time to waste.  You
-decide that you don't need your uniform or your gun, but your handcuffs will
-come in handy.  You throw on some old clothes, pin your badge to your shirt,
-grab a reference book from your bookcase, whistle for your faithful dog Rex
-and drive to the fair grounds south of town.
-          --- HIT ANY KEY ---
+A visit to the circus is in order -- and there is no time to waste.  You decide that you don't need your uniform or your gun, but your handcuffs will come in handy.  You throw on some old clothes, pin your badge to your shirt, grab a reference book from your bookcase, whistle for your faithful dog Rex and drive to the fair grounds south of town.
+
+[Press any key...]
 
 [ Field                                                  Score: 0   10:15 am ]
 
@@ -647,7 +644,8 @@ You push the bell, but other than a loud buzz, nothing happens.
 You manage to slip the plastic credit card under the latch of the door lock and push the lock back out of the door jam.  At the same time, you turn the handle and push the door open.
 
 You step in to the office and quietly close the door behind you.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ In Office                                            Score: 160   12:21 pm ]
 

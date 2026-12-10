@@ -67,7 +67,8 @@ steep and muddy to climb; the rope is dimly visible twenty feet above.  By
 feeling the side of the pit, you can make out some sort of wooden or plastic
 door to the west. Despite the pain you still feel from the fall, you manage
 to kick the door open, leading to a dark room.
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 [ Dark Pit                                                Score: 0  Moves: 0 ]
 You are in a deep pit. Climbing back up is simply impossible: the side of the

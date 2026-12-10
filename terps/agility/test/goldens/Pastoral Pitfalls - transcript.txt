@@ -2905,7 +2905,8 @@ If you appreciated this game, or even if you didn't, I would very much like to h
           Brazil
 
 I'll gladly accept any criticism you have, but "To God alone the glory!"
-          --- HIT ANY KEY ---
+
+[Press any key...]
 
 ***** You have won! *****
 
