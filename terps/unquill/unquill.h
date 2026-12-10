@@ -140,7 +140,8 @@ extern uchar maxcar;		/* how many objects the player can carry */
 
 /* The game's state. */
 #define NFLAGS    37		/* flags 0-36 */
-#define NOBJPOS   255		/* object positions */
+#define NOBJPOS   256		/* object positions: one for each byte an
+				 * operand can be, 255 too */
 #define SAVE_OBJS 0xDB		/* the object positions a save keeps */
 #define STATE_LEN (NFLAGS + SAVE_OBJS)	/* what a save or RAMSAVE keeps */
 /* The flags, with the object positions straight after them, as the runners

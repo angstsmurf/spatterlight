@@ -42,7 +42,7 @@ static uchar matchword(char **wordbeg);
 
 void initgame(void)
 {
-    uchar  n;
+    int    n;
     ushort obase;
 
     alsosee = SYS_ALSO_SEE;	/* Options possibly set by later games */

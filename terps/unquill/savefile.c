@@ -126,7 +126,7 @@ static void c64_save_pack(uchar *buf)
     memset(buf, 0, C64_SAVE_LEN);
     buf[0] = (uchar)addr;
     buf[1] = (uchar)(addr >> 8);
-    memcpy(buf + 2, flags, NFLAGS + NOBJPOS);
+    memcpy(buf + 2, flags, NFLAGS + C64_SAVE_OBJS);
     sum = c64_save_sum(buf);
     buf[C64_SAVE_LEN - 2] = (uchar)sum;
     buf[C64_SAVE_LEN - 1] = (uchar)(sum >> 8);
@@ -140,7 +140,7 @@ static int c64_save_fits(const uchar *buf)
 
 static void c64_save_unpack(const uchar *buf)
 {
-    memcpy(flags, buf + 2, NFLAGS + NOBJPOS);
+    memcpy(flags, buf + 2, NFLAGS + C64_SAVE_OBJS);
 }
 
 /* Set while the process table runs: a SAVE or LOAD there is the game's own,

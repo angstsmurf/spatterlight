@@ -275,16 +275,22 @@ static int pause_function(uchar n, enum run_result *cdone)
     return done;
 }
 
-/* Conditions have been met; execute the actions */
+/* Conditions have been met; execute the actions. Each action's operands
+ * (act_operands_of) are read into op[] before it runs, and ccond is left
+ * on the last of them. */
 enum run_result runact(ushort ccond,uchar noun)
 {
     enum run_result cdone = RUN_ON;
-    uchar cobj, nout,n;
-    int act;
+    uchar nout,n;
+    uchar op[2] = { 0, 0 };
+    int act, nops, k;
 
     while (zmem(ccond) != 0xFF && cdone == RUN_ON)
     {
 	act = act_opcode(zmem(ccond));
+	nops = act_operands_of(act, arch == ARCH_CPC && !runner.cpc.ink_pen);
+	for (k = 0; k < nops; k++)
+	    op[k] = zmem(++ccond);
 	switch(act)
 	{
 	case ACT_INVEN:
@@ -397,9 +403,9 @@ enum run_result runact(ushort ccond,uchar noun)
 	    clrscr();
 	    break;
 	case ACT_DROPALL: /* (note: not a true DROP ALL) */
-	    for (cobj=0;cobj<nobj;cobj++)
-		if (is_carried_or_worn(cobj))
-		    objpos[cobj]=CURLOC;
+	    for (n=0;n<nobj;n++)
+		if (is_carried_or_worn(n))
+		    objpos[n]=CURLOC;
 	    NUMCAR=0;
 	    opch32('\n');
 	    break;
@@ -418,7 +424,7 @@ enum run_result runact(ushort ccond,uchar noun)
 	    cdone = do_remove(autobj(noun));
 	    break;
 	case ACT_PAUSE: /* and extra functions */
-	    n=zmem(++ccond);
+	    n=op[0];
 	    if (runner.pause_functions == 2 && n >= 254)
 	    {
 		/* The later CPC runner's PAUSE 255 is RAMsave, 254 RAMload;
@@ -442,105 +448,83 @@ enum run_result runact(ushort ccond,uchar noun)
 	    break;
 	case ACT_INK:
 	    if (arch == ARCH_CPC && !runner.cpc.ink_pen)
-	    {
-		/* INK pen, colour: SCR SET INK (Sub Sunk's 0x139D) */
-		cpc_set_ink(zmem((ushort)(ccond + 1)), zmem((ushort)(ccond + 2)));
-		ccond += 2;
-		break;
-	    }
-	    if (arch == ARCH_CPC)
-		cpc_set_ink(1, zmem((ushort)(ccond + 1)));	/* pen 1 only */
-	    ++ccond;
+		cpc_set_ink(op[0], op[1]);	/* INK pen, colour: SCR SET
+						 * INK (Sub Sunk's 0x139D) */
+	    else if (arch == ARCH_CPC)
+		cpc_set_ink(1, op[0]);	/* pen 1 only */
 	    break;
 	case ACT_PAPER:
 	    /* On a CPC runner whose INK sets pen 1, PAPER sets pen 0's ink
 	     * (Wolfman's 0x13FB); the others skip it. */
 	    if (arch == ARCH_CPC && runner.cpc.ink_pen)
-		cpc_set_ink(0, zmem((ushort)(ccond + 1)));
-	    ++ccond;
+		cpc_set_ink(0, op[0]);
 	    break;
-	case ACT_BORDER: 	/* Ignore. */
-	    ++ccond;	/* its colour */
+	case ACT_BORDER: 	/* Ignore its colour. */
 	    break;
 	case ACT_GOTO:
-	    CURLOC=zmem(++ccond);
+	    CURLOC=op[0];
 	    break;
 	case ACT_MESSAGE:
 	    if (wedge_note())
-	    {
-		ccond++;
 		break;
-	    }
-	    message(zmem(++ccond));
+	    message(op[0]);
 	    opch32('\n');
 	    break;
 	case ACT_REMOVE:
-	    cdone = do_remove(zmem(++ccond));
+	    cdone = do_remove(op[0]);
 	    break;
 	case ACT_GET:
-	    cdone = do_get(zmem(++ccond));
+	    cdone = do_get(op[0]);
 	    break;
 	case ACT_DROP:
-	    cdone = do_drop(zmem(++ccond));
+	    cdone = do_drop(op[0]);
 	    break;
 	case ACT_WEAR:
-	    cdone = do_wear(zmem(++ccond));
+	    cdone = do_wear(op[0]);
 	    break;
 	case ACT_DESTROY:
-	    cobj=zmem(++ccond);
-	    if (objpos[cobj]==LOC_CARRIED) NUMCAR--;
-	    objpos[cobj]=LOC_DESTROYED;
+	    if (objpos[op[0]]==LOC_CARRIED) NUMCAR--;
+	    objpos[op[0]]=LOC_DESTROYED;
 	    break;
 	/* CREATE, like DESTROY and PLACE, counts a carried object off, in
 	 * the Spectrum and C64 runners alike. */
 	case ACT_CREATE:
-	    cobj=zmem(++ccond);
-	    if (objpos[cobj]==LOC_CARRIED) NUMCAR--;
-	    objpos[cobj]=CURLOC;
+	    if (objpos[op[0]]==LOC_CARRIED) NUMCAR--;
+	    objpos[op[0]]=CURLOC;
 	    break;
 	case ACT_SWAP:
-	    cobj=zmem(++ccond);
-	    nout=zmem(++ccond);
-	    n=objpos[cobj];
-	    objpos[cobj]=objpos[nout];
-	    objpos[nout]=n;
+	    n=objpos[op[0]];
+	    objpos[op[0]]=objpos[op[1]];
+	    objpos[op[1]]=n;
 	    break;
 	case ACT_PLACE:
-	    cobj=zmem(++ccond);
-	    nout=zmem(++ccond);
-	    if (objpos[cobj]==LOC_CARRIED) NUMCAR--;
-	    objpos[cobj]=nout;
+	    if (objpos[op[0]]==LOC_CARRIED) NUMCAR--;
+	    objpos[op[0]]=op[1];
 	    break;
 	case ACT_SET:
-	    flags[zmem(++ccond)]=0xFF;
+	    flags[op[0]]=0xFF;
 	    break;
 	case ACT_CLEAR:
-	    flags[zmem(++ccond)]=0;
+	    flags[op[0]]=0;
 	    break;
 	/* PLUS stops at 255 and MINUS at 0, as in the runner (Alter Earth,
 	 * 0x66CB and 0x66D4). April 7th takes 1 from flags 15 and 9 every
 	 * turn; wrapping, they flooded level 4 at once and blew up the
 	 * generator. Castle Thade Revisited's score wrapped past 255. */
 	case ACT_PLUS:
-	    n=zmem(++ccond);
-	    { int v = flags[n] + zmem(++ccond); flags[n] = v > 255 ? 255 : (uchar)v; }
+	    flags[op[0]] = flags[op[0]] + op[1] > 255 ? 255
+			   : (uchar)(flags[op[0]] + op[1]);
 	    break;
 	case ACT_MINUS:
-	    n=zmem(++ccond);
-	    { int v = flags[n] - zmem(++ccond); flags[n] = v < 0 ? 0 : (uchar)v; }
+	    flags[op[0]] = flags[op[0]] < op[1] ? 0
+			   : (uchar)(flags[op[0]] - op[1]);
 	    break;
 	case ACT_LET:
-	    n=zmem(++ccond);
-	    flags[n]=zmem(++ccond);
+	    flags[op[0]]=op[1];
 	    break;
-	case ACT_BEEP:
-	{
-	    uchar bdur = zmem(++ccond);	/* note duration, in centiseconds */
-	    uchar bpitch = zmem(++ccond);	/* note pitch */
-
-	    beep(bpitch, bdur);
+	case ACT_BEEP:		/* duration in centiseconds, then pitch */
+	    beep(op[1], op[0]);
 	    break;
-	}
 	default:
 	    note("Invalid action %d\n", zmem(ccond));
 	}
@@ -571,75 +555,42 @@ ushort cond_end(ushort ccond)
     return (ushort)(ccond + 1);
 }
 
+/* Whether an entry's conditions all hold. Each condition's operands
+ * (cond_operands) are read into op[] before it is tested. */
 uchar condtrue(ushort ccond)
 {
-    uchar cond,ctrue=1,cobj,n;
+    uchar cond, ctrue = 1;
+    uchar op[2] = { 0, 0 };
+    int nops, k;
 
-    cond=zmem(ccond);  /* Condition byte */
-
-    while ((cond != 0xFF) && ctrue)  /* If ctrue = 0, condition invalid */
+    while ((cond = zmem(ccond)) != 0xFF && ctrue)
     {
-	switch(cond)
+	nops = cond_operands(cond);
+	for (k = 0; k < nops; k++)
+	    op[k] = zmem(++ccond);
+	switch (cond)
 	{
-	case COND_AT:
-	    ctrue=(zmem(++ccond)==CURLOC);
-	    break;
-	case COND_NOTAT:
-	    ctrue=(zmem(++ccond)!=CURLOC);
-	    break;
-	case COND_ATGT:
-	    ctrue=(zmem(++ccond) <CURLOC);
-	    break;
-	case COND_ATLT:
-	    ctrue=(zmem(++ccond)> CURLOC);
-	    break;
-	case COND_PRESENT:
-	    cobj=zmem(++ccond);
-	    ctrue=present(cobj);
-	    break;
-	case COND_ABSENT:
-	    cobj=zmem(++ccond);
-	    ctrue=(!present(cobj));
-	    break;
-	case COND_WORN:
-	    ctrue=(objpos[zmem(++ccond)]==LOC_WORN);
-	    break;
-	case COND_NOTWORN:
-	    ctrue=(objpos[zmem(++ccond)]!=LOC_WORN);
-	    break;
-	case COND_CARRIED:
-	    ctrue=(objpos[zmem(++ccond)]==LOC_CARRIED);
-	    break;
-	case COND_NOTCARR:
-	    ctrue=(objpos[zmem(++ccond)]!=LOC_CARRIED);
-	    break;
-	case COND_CHANCE:
-	    ctrue=((erkyrath_random () % 100) < (zmem(++ccond)));
-	    break;
-	case COND_ZERO:
-	    ctrue=(flags[zmem(++ccond)]==0);
-	    break;
-	case COND_NOTZERO:
-	    ctrue=(flags[zmem(++ccond)]);
-	    break;
-	case COND_EQ:
-	    n=zmem(++ccond);
-	    ctrue=(flags[n] == zmem(++ccond));
-	    break;
-	case COND_GT:
-	    n=zmem(++ccond);
-	    ctrue=(flags[n] > zmem(++ccond));
-	    break;
-	case COND_LT:
-	    n=zmem(++ccond);
-	    ctrue=(flags[n] < zmem(++ccond));
-	    break;
+	case COND_AT:       ctrue = op[0] == CURLOC; break;
+	case COND_NOTAT:    ctrue = op[0] != CURLOC; break;
+	case COND_ATGT:     ctrue = op[0] < CURLOC; break;
+	case COND_ATLT:     ctrue = op[0] > CURLOC; break;
+	case COND_PRESENT:  ctrue = present(op[0]); break;
+	case COND_ABSENT:   ctrue = !present(op[0]); break;
+	case COND_WORN:     ctrue = objpos[op[0]] == LOC_WORN; break;
+	case COND_NOTWORN:  ctrue = objpos[op[0]] != LOC_WORN; break;
+	case COND_CARRIED:  ctrue = objpos[op[0]] == LOC_CARRIED; break;
+	case COND_NOTCARR:  ctrue = objpos[op[0]] != LOC_CARRIED; break;
+	case COND_CHANCE:   ctrue = erkyrath_random() % 100 < op[0]; break;
+	case COND_ZERO:     ctrue = flags[op[0]] == 0; break;
+	case COND_NOTZERO:  ctrue = flags[op[0]] != 0; break;
+	case COND_EQ:       ctrue = flags[op[0]] == op[1]; break;
+	case COND_GT:       ctrue = flags[op[0]] > op[1]; break;
+	case COND_LT:       ctrue = flags[op[0]] < op[1]; break;
 	default:
-	    note("Unknown condition %d in table\n", zmem(ccond));
-	    ctrue=0;
+	    note("Unknown condition %d in table\n", cond);
+	    ctrue = 0;
 	}
-	cond=zmem(++ccond);
+	++ccond;
     }
-    return(ctrue);
+    return ctrue;
 }
-
