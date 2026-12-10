@@ -48,10 +48,13 @@ static int vnum;  /* Verb number from synonym scan */
 /* Pointers to negative-terminated arrays of possible nouns */
 static parse_rec *lactor=NULL, *lobj=NULL, *lnoun=NULL;
 
-static int ambig_flag=0;  
-                  /* Was last input ambiguous? (so player could be entering
-		    disambiguation info?)  1=ambig actor, 2=ambig noun,
-		    3=ambig obj */
+/* Which part of the command is being disambiguated (ambig_type,
+   ambig_set), and in ambig_flag which part the last input left
+   ambiguous, so that the player may be entering disambiguation info */
+enum { AMBIG_FAILED=-1,  /* ambig_flag only: every choice was eliminated */
+       AMBIG_NONE=0, AMBIG_ACTOR=1, AMBIG_NOUN=2, AMBIG_OBJECT=3 };
+
+static int ambig_flag=AMBIG_NONE;
 
 
 /* Empty ALL error messages, for those verbs that have their own */
@@ -316,37 +319,40 @@ static int parse_prep(void)
 }
 
 
+/* What noun_syn() found the word to be */
+enum { SYN_NONE=0, SYN_ADJ=1,
+       SYN_SYNONYM=2,  /* only if PURE_SYN is false */
+       SYN_NOUN=3 };
+
 static int noun_syn(word w,int obj)
 /* Is the word w  a synonym for the object obj? */
 /* obj is encoded as ususal. */
-/* 0=no match, 1=adjective match, 2=synonym match, 3=noun match */
-/* 2 will only occur if PURE_SYN is false */
 {
   int i;
 
-  if (w<=0) return 0;
+  if (w<=0) return SYN_NONE;
 
   if (obj>=first_noun && obj<=maxnoun)
     {
       obj=obj-first_noun;
-      if (w==noun[obj].name) return 3;
+      if (w==noun[obj].name) return SYN_NOUN;
       if (noun[obj].has_syns) 
 	for(i=noun[obj].syns;syntbl[i]!=0;i++)
-	  if (w==syntbl[i]) return (PURE_SYN ? 3 : 2);
-      if (w==noun[obj].adj) return 1;
-      return 0;
+	  if (w==syntbl[i]) return (PURE_SYN ? SYN_NOUN : SYN_SYNONYM);
+      if (w==noun[obj].adj) return SYN_ADJ;
+      return SYN_NONE;
     }
   if (obj>=first_creat && obj<=maxcreat)
     {
       obj=obj-first_creat;
-      if (w==creature[obj].name) return 3;
+      if (w==creature[obj].name) return SYN_NOUN;
       if (creature[obj].has_syns) 
 	for(i=creature[obj].syns;syntbl[i]!=0;i++)
-	  if (w==syntbl[i]) return (PURE_SYN ? 3: 2);
-      if (w==creature[obj].adj) return 1;
-      return 0;
+	  if (w==syntbl[i]) return (PURE_SYN ? SYN_NOUN : SYN_SYNONYM);
+      if (w==creature[obj].adj) return SYN_ADJ;
+      return SYN_NONE;
     }
-  return 0; /* If the object doesn't exist, can't have synonyms */
+  return SYN_NONE; /* If the object doesn't exist, can't have synonyms */
 }
 
 
@@ -491,15 +497,15 @@ static void add_words_to_rec(parse_rec *nrec, word w, int tmp)
 {
   word w2;
 
-  if (tmp==2 || tmp==3) {
+  if (tmp==SYN_SYNONYM || tmp==SYN_NOUN) {
     w2=nrec->noun;
     nrec->noun=w;
     w=w2;
   }
   if (nrec->adj==0)
     nrec->adj=w;
-  if (tmp==2) nrec->info=D_SYN;
-  else if (tmp==3) nrec->info=D_NOUN;
+  if (tmp==SYN_SYNONYM) nrec->info=D_SYN;
+  else if (tmp==SYN_NOUN) nrec->info=D_NOUN;
 }
 
 /* This updates nrec with the information in newobj; this routine
@@ -510,9 +516,9 @@ static void update_rec_words(parse_rec *nrec, parse_rec *newobj)
   int tmp;
 
   if (nrec->adj==0) nrec->adj=newobj->adj;
-  if (newobj->info==D_ADJ) tmp=1;
-  else if (newobj->info==D_SYN) tmp=2;  
-  else if (newobj->info==D_NOUN) tmp=3;  
+  if (newobj->info==D_ADJ) tmp=SYN_ADJ;
+  else if (newobj->info==D_SYN) tmp=SYN_SYNONYM;
+  else if (newobj->info==D_NOUN) tmp=SYN_NOUN;
   else return;
   add_words_to_rec(nrec,newobj->noun,tmp);
 }
@@ -641,15 +647,14 @@ static int max_disambig_score;
 
 static int score_disambig(parse_rec *rec, int ambig_type)
 /* This is just a wrapper for check_obj (defined in runverb.c) */
-/* ambig_type=1 for actor, 2 for noun, 3 for object */ 
 /* We can assume that the earlier bits have already been disambiguated */
 /*  Parse of current command in lactor, vnum, lnoun, prep, and lobj */
 {
-  if (ambig_type==1)  /* ACTOR */
+  if (ambig_type==AMBIG_ACTOR)
     return DISAMBIG_SUCC;
-  else if (ambig_type==2)  /* NOUN */
+  else if (ambig_type==AMBIG_NOUN)
     return check_obj(lactor,vnum,rec,prep,NULL);
-  else if (ambig_type==3) /* IOBJ */
+  else if (ambig_type==AMBIG_OBJECT)
     return check_obj(lactor,vnum,lnoun,prep,rec);
   else fatal("Invalid ambig_type!");
   return 0;
@@ -734,7 +739,6 @@ static parse_rec *expand_all(parse_rec *nounrec)
 
 #define MAX_DSCHEME 3
 #define MAX_DLEV 2
-/* ambig_type=1 for actor, 2 for noun, 3 for object */ 
 /* We can assume that the earlier bits have already been disambiguated */
 /*  Parse of current command in lactor, vnum, lnoun, prep, and lobj */
 /* pick_one is used to select the first noun in the case that all of
@@ -793,7 +797,6 @@ static rbool disambig_check(parse_rec *rec, int dsch, int dlev,
 /*    may not be starting at list[0]) */
 
 static parse_rec *disambig_a_noun(parse_rec *list, int ofs, int ambig_type)
-/* ambig_type=1 for actor, 2 for noun, 3 for object */ 
 /* We can assume that the earlier bits have already been disambiguated */
 /*  Parse of current command in lactor, vnum, lnoun, prep, and lobj */
 {
@@ -870,7 +873,6 @@ static parse_rec *disambig_a_noun(parse_rec *list, int ofs, int ambig_type)
 static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
 			   int ambig_type)
 /* Note that ilist is double dereferenced: this is so we can realloc it */
-/* ambig_type=1 for actor, 2 for noun, 3 for object */
 /* We can assume that the earlier bits have already been disambiguated */
 {
   int ofs, i;
@@ -931,14 +933,13 @@ static int disambig_ofs; /* Offset where disambig failed */
    it should go */
 
 static parse_rec *disambig(int ambig_set, parse_rec *list, parse_rec *truenoun)
-/* ambig_set = 1 for actor, 2 for noun, 3 for object */
 {
-  if (ambig_flag==ambig_set || ambig_flag==0) /* restart where we left off...*/
+  if (ambig_flag==ambig_set || ambig_flag==AMBIG_NONE) /* restart where we left off...*/
     {
       if (truenoun==NULL || truenoun[0].info==D_END) disambig_ofs=-1;
       disambig_ofs=disambig_phrase(&list,truenoun,disambig_ofs,ambig_set);
-      if (disambig_ofs==-1) ambig_flag=0;  /* Success */
-      else if (disambig_ofs==-2) ambig_flag=-1; /* Error: elim all choices */
+      if (disambig_ofs==-1) ambig_flag=AMBIG_NONE;  /* Success */
+      else if (disambig_ofs==-2) ambig_flag=AMBIG_FAILED;
       else ambig_flag=ambig_set;
   }
   return list;
@@ -989,13 +990,13 @@ static parse_rec *parse_a_noun(void)
     then go looking for flag nouns, global nouns, ALL, DOOR, etc. */ 
    num=0;
    objloop(i) 
-     if ((tmp=noun_syn(input[ip],i))!=0) {
+     if ((tmp=noun_syn(input[ip],i))!=SYN_NONE) {
        numval=strtol(in_text[ip],&errptr,10); /* Is it a number, too? */
        if (*errptr!=0) numval=0; /* Only accept perfectly formed numbers */
        nlist=add_w_rec(nlist,i,numval,
-		       (tmp==1) ? D_ADJ : (tmp==2 ? D_SYN : D_NOUN),
-		       (tmp==1) ? input[ip] : 0,   /* Adjective */
-		       (tmp==1) ? 0 : input[ip]);  /* Noun */       
+		       (tmp==SYN_ADJ) ? D_ADJ : (tmp==SYN_SYNONYM ? D_SYN : D_NOUN),
+		       (tmp==SYN_ADJ) ? input[ip] : 0,   /* Adjective */
+		       (tmp==SYN_ADJ) ? 0 : input[ip]);  /* Noun */       
        num++;
      }
 
@@ -1016,7 +1017,7 @@ static parse_rec *parse_a_noun(void)
      for(i=0;nlist[i].info!=D_END;i++) /* Which nouns match the new word? */
        if (nlist[i].info==D_NOUN)        /* Nothing can come after a noun */
 	 nlist[i].info|=D_MARK;
-       else if ( (tmp=noun_syn(input[ip],nlist[i].obj))==0)  
+       else if ( (tmp=noun_syn(input[ip],nlist[i].obj))==SYN_NONE)  
 	   nlist[i].info|=D_MARK; /* Mark this noun to be eliminated */
        else {  /* Noun _does_ match */
 	 num++;  /* Count them up */
@@ -1428,7 +1429,7 @@ rbool parse(void)
     fixword=input[ip+1];
     restore_input();
     input[ep]=fixword;
-    ambig_flag=0;
+    ambig_flag=AMBIG_NONE;
   }
   ep=-1;
   
@@ -1438,14 +1439,14 @@ rbool parse(void)
     i)ambig_flag is set
     ii)ip=0 (no multiple command nonsense)
     iii)there is only one noun on the line. */
-  if (ip!=0) ambig_flag=0;
+  if (ip!=0) ambig_flag=AMBIG_NONE;
   if (ambig_flag) {
     currnoun=parse_disambig_answer();
     if (input[ip]==-1 && currnoun[0].info!=D_END) 
       {restore_input();ip=parse_ip;}   /* Yep, we're disambiguaing. */
       else { /* nope; it's a new command */
 	ip=0;
-	ambig_flag=0;
+	ambig_flag=AMBIG_NONE;
 	rfree(currnoun);
 	freeall();
 	currnoun=NULL;
@@ -1482,11 +1483,11 @@ rbool parse(void)
  player for disambiguation and then die on a parse error after they've 
  provided it) */
   compute_scope(); /* The disambig routines use this information */
-  lactor=disambig(1,lactor,currnoun);
-  lnoun=disambig(2,lnoun,currnoun);
-  lobj=disambig(3,lobj,currnoun);  
-  if (ambig_flag>0) return 0;  /* We need to get disambig info */
-  if (ambig_flag==-1) {ambig_flag=0;return 1;}
+  lactor=disambig(AMBIG_ACTOR,lactor,currnoun);
+  lnoun=disambig(AMBIG_NOUN,lnoun,currnoun);
+  lobj=disambig(AMBIG_OBJECT,lobj,currnoun);  
+  if (ambig_flag>AMBIG_NONE) return 0;  /* We need to get disambig info */
+  if (ambig_flag==AMBIG_FAILED) {ambig_flag=AMBIG_NONE;return 1;}
      /* We got rid of too much */
   rfree(currnoun);
 
