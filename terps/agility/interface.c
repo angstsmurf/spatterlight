@@ -87,9 +87,9 @@ void debugout(const char *s)
 
 
 int close_pfile(genfile f, int ft)
-     /* ft=0 for script, 4 for log_in, 5 for log_out */
+     /* ft is the agt_file_kind f was opened as */
 {
-  if (ft==4)
+  if (ft==AGT_SCRIPT || ft==AGT_LOG_WRITE)
     writeclose(f,NO_FILE_ID);
   else 
     readclose(f);
@@ -115,7 +115,7 @@ static char *get_log(void)
   s=rmalloc(1000);s[0]=' ';s[1]=0;
   readln(log_in,s,1000);
   if (texteof(log_in)) {  /* Reached end of logfile */
-    close_pfile(log_in,1);
+    close_pfile(log_in,AGT_LOG_READ);
     log_in=BAD_TEXTFILE;
     if (BATCH_MODE) {
       writeln("");
@@ -622,10 +622,10 @@ void script(uchar onp)
     if (onp==0) writeln("Scripting wasn't on.");
     else writeln("Scripting is already on.");
   else if (onp==1) {
-    scriptfile=get_user_file(0);
+    scriptfile=get_user_file(AGT_SCRIPT);
     if (filevalid(scriptfile,fSCR)) script_on=1;
   } else if (filevalid(scriptfile,fSCR)) {    
-    if (close_pfile(scriptfile,0))
+    if (close_pfile(scriptfile,AGT_SCRIPT))
       rprintf("Script file: %s",strerror(errno));
     scriptfile=BAD_TEXTFILE;
     script_on=0;
@@ -638,7 +638,7 @@ void logon(void)
   if (logflag&1) {
     writeln("Already logging");
     return;}
-  log_out=get_user_file(4);
+  log_out=get_user_file(AGT_LOG_WRITE);
   if (filevalid(log_out,fLOG))
     logflag|=1;
 }
@@ -646,7 +646,7 @@ void logon(void)
 void replay(int delay)
 {
   if (logflag&2) return; /* Nested replays are meaningless */
-  log_in=get_user_file(3);
+  log_in=get_user_file(AGT_LOG_READ);
   if (filevalid(log_in,fLOG)) {
     logflag|=2;
     logdelay=delay;

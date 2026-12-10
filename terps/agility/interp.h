@@ -504,11 +504,20 @@ void agt_par(rbool b); /* 1=turn on "paragraph" mode, 0=turn off */
 char *agt_readline(int in_type); /* Front end for agt_input */
 char agt_getchar(void); /* Front end for some uses of agt_getkey */
 void prompt_out(int);  /* 1=standard prompt, 2=question prompt */
-genfile get_user_file(int ft); /* 0=script, 1=save, 2=restore */
+/* The kinds of file get_user_file() asks for and close_pfile() closes. */
+typedef enum {
+  AGT_SCRIPT = 0,
+  AGT_SAVE = 1,
+  AGT_RESTORE = 2,
+  AGT_LOG_READ = 3,
+  AGT_LOG_WRITE = 4
+} agt_file_kind;
+
+genfile get_user_file(int ft); /* an agt_file_kind */
 void set_default_filenames(fc_type fc);
 void script(uchar); /* 0=turn off, 1=turn on */
 void logon(void);  /* Turn on logging */
-int close_pfile(genfile f, int ft); /* ft is the same as for get_user_file */
+int close_pfile(genfile f, int ft); /* an agt_file_kind */
 void replay(int delay); /* REPLAY */
 rbool yesno(const char*);
 void textbox(char *(txt[]),int len,unsigned long flags);

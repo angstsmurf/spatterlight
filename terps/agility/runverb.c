@@ -1377,7 +1377,7 @@ static rbool run_builtin_verb(rbool objswap, int redir_flag)
 	  logon();break;
 	case VERB_LOGOFF: /* LOG OFF */
 	  if (logflag&2) break; /* We're replaying; ignore. */
-	  if (logflag&1) close_pfile(log_out,5);
+	  if (logflag&1) close_pfile(log_out,AGT_LOG_WRITE);
 	  logflag=0;break;
 	case VERB_REPLAY: /* REPLAY n */
 	  fast_replay=0;

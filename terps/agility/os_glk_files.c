@@ -30,15 +30,6 @@
 /*  Replacement interface.c functions                                  */
 /*---------------------------------------------------------------------*/
 
-/* Get_user_file() type codes. */
-enum {
-  AGT_SCRIPT = 0,
-  AGT_SAVE = 1,
-  AGT_RESTORE = 2,
-  AGT_LOG_READ = 3,
-  AGT_LOG_WRITE = 4
-};
-
 /* Longest acceptable filename. */
 enum { GAGT_MAX_PATH = 1024 };
 

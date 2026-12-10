@@ -341,7 +341,7 @@ void savegame(void)
     writeln("Insufficiant memory to support SAVE.");
     return;
   }
-  savefile=get_user_file(1);
+  savefile=get_user_file(AGT_SAVE);
   if (!filevalid(savefile,fSAV)) {
     writeln("That is not a valid save file.");
     return;
@@ -365,7 +365,7 @@ rbool loadgame(void)
   char *errstr;
 
   if (klaus_restore()) return 1;  /* Klaustrophobia's previous part */
-  loadfile=get_user_file(2);
+  loadfile=get_user_file(AGT_RESTORE);
   if (!filevalid(loadfile,fSAV)) {
     writeln("Unable to open file.");
     return 0;

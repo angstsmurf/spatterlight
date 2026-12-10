@@ -112,7 +112,7 @@ void
 close_interface (void)
 {
   if (filevalid (scriptfile, fSCR))
-    close_pfile (scriptfile, 0);
+    close_pfile (scriptfile, AGT_SCRIPT);
 
   gagt_debug ("close_interface", "");
 }
