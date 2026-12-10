@@ -375,7 +375,7 @@ static void edit_objattr(int obj)
       for(i=0;i<oflag_cnt;i++)
 	if (have_objattr(0,obj,i)) {
 	  v=op_objflag(2,obj,i);
-	  rprintf("%2d. ObjProp%2d:%c %-40s\n", k++, i, (v ? '+' : '-'),
+	  rprintf("%2d. ObjFlag%2d:%c %-40s\n", k++, i, (v ? '+' : '-'),
 		  get_objattr_str(AGT_OBJFLAG,i,v));      
 	}
       writeln("");
@@ -386,7 +386,7 @@ static void edit_objattr(int obj)
       for(i=0;i<oprop_cnt;i++)
 	if (have_objattr(1,obj,i)) {
 	  v=op_objprop(2,obj,i,0);
-	  rprintf("%2d. ObjFlag%2d: [%3ld] %-40s\n", k++, i, v,
+	  rprintf("%2d. ObjProp%2d: [%3ld] %-40s\n", k++, i, v,
 		  get_objattr_str(AGT_OBJPROP,i,v));      
 	}
       writeln("");
@@ -605,10 +605,9 @@ static void creat_edit(int i)
       {
       case 1:tog(creature[i].hostile);
       case 2:tog(creature[i].groupmemb);
-      case 3:tog(creature[i].isglobal);
-      case 4:tog(creature[i].proper);
-
-      case 5:creature[i].gender=readgender();break;
+      case 3:creature[i].gender=readgender();break;
+      case 4:tog(creature[i].isglobal);
+      case 5:tog(creature[i].proper);
       case 6:creature[i].weapon=readval("Weapon =",AGT_ITEM|AGT_NONE);break;
       case 7:creature[i].points=readval("Points =",AGT_NUM);break;
       case 8:creature[i].threshold=readval("Threshold =",AGT_NUM);break;
@@ -616,7 +615,7 @@ static void creat_edit(int i)
       case 10:creature[i].timethresh=readval("Time limit =",AGT_NUM);break;
       case 11:creature[i].timecounter=readval("Timer =",AGT_NUM);break;
       case 12:creature[i].oclass=readval("Class =",AGT_ITEM|AGT_NONE);break;
-      case 13:noun[i].flagnum=readval("Flag Number=",AGT_ROOMFLAG);break;
+      case 13:creature[i].flagnum=readval("Flag Number=",AGT_ROOMFLAG);break;
       case 14:edit_objattr(i+first_creat);break;
       default:writeln("Invalid field");
       }
