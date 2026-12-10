@@ -1200,8 +1200,10 @@ static rbool metacommand_cycle(int save_vb, int *p_redir_flag)
      supress_debug=!debug_any;
      clear_stack();
      if ((PURE_METAVERB || !was_metaverb) 
-	 && META_END_TURN==scan_metacommand(0,VERB_ANY,0,0,0,NULL)) 
+	 && META_END_TURN==scan_metacommand(0,VERB_ANY,0,0,0,NULL)) {
+       supress_debug=0;
        return 1;
+     }
 
      supress_debug=0;
 
@@ -1446,8 +1448,8 @@ static void finish_turn(int save_vb, rbool turndone, int *p_redir_flag)
     /* AFTER metacommands: */
     supress_debug=!debug_any;
     clear_stack();
-    if ((PURE_METAVERB || !was_metaverb) && 
-	META_END_TURN==scan_metacommand(0,VERB_AFTER,0,0,0,NULL)) 
+    if (PURE_METAVERB || !was_metaverb)
+      scan_metacommand(0,VERB_AFTER,0,0,0,NULL);
     supress_debug=0;
   }
 
@@ -1541,8 +1543,11 @@ static int objcheck_cycle(rbool *success, parse_rec *act, int verbid,
   supress_debug=!debug_disambig;    
   if (actor!=0 && aver<AGX00) {
     result=scan_metacommand(2,verbid,dobj,prp,iobj,NULL);
-    if (result==META_END_TURN) {free_all_parserec();return disambig_score;}
-    if (result==META_DISAMBIG_HIT) {free_all_parserec();return DISAMBIG_SUCC;}
+    if (result==META_END_TURN || result==META_DISAMBIG_HIT) {
+      supress_debug=0;
+      free_all_parserec();
+      return (result==META_END_TURN) ? disambig_score : DISAMBIG_SUCC;
+    }
   }
   clear_stack();
   result=scan_metacommand(actor,verbid,dobj,prp,iobj,NULL);
