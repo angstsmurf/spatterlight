@@ -136,6 +136,21 @@ void info_out(void)
     printf("\tGlobal Nouns: %ld  Picts: %ld   RoomPIXs: %ld  Fonts: %ld   "
 	   "Songs: %ld\n",
 	   numglobal,maxpict,maxpix,maxfont,maxsong);
+  if (aver>=AGTME10) {
+    long i;
+
+    /* The media file names, as the game gives them: usually without an
+       extension, which MRUN chooses (.P13, .P16 and so on for pictures). */
+    for(i=0;i<maxpict;i++)
+      printf("\tPict %ld: %s\n",i+1,pictlist?pictlist[i]:"");
+    for(i=0;i<maxpix;i++)
+      printf("\tRoomPIX %ld: %s (%s)\n",i+1,pixlist?pixlist[i]:"",
+	     pix_name[i]!=0?dict[pix_name[i]]:"");
+    for(i=0;i<maxfont;i++)
+      printf("\tFont %ld: %s\n",i+1,fontlist?fontlist[i]:"");
+    for(i=0;i<maxsong;i++)
+      printf("\tSong %ld: %s\n",i+1,songlist?songlist[i]:"");
+  }
   if (aver>=AGX00) {
     printf("\tObject flags: %d/%d/%d \tObject Props: %d/%d/%d\n",
 	   8*num_rflags,8*num_nflags,8*num_cflags,
