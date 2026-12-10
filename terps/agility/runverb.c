@@ -902,7 +902,7 @@ static void v_throw(parse_rec *nounrec,word prp,parse_rec *objrec)
   }
   if (prp!=ext_code[wat]) 
     v_put(nounrec,prp,objrec,0);
-  else /* prep is AT */
+  else { /* prep is AT */
     if (!noun[dob-first_noun].movable) {
       alt_sysmsg(215,"$You$ can't move $the_n$$adjective$ $noun$.",
 	      nounrec,objrec);
@@ -948,6 +948,7 @@ static void v_throw(parse_rec *nounrec,word prp,parse_rec *objrec)
       it_move(dob,first_room+loc);
       }
     }
+  }
 }
 
 
