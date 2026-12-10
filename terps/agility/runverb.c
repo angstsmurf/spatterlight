@@ -288,6 +288,7 @@ static int can_wear(parse_rec *objrec)
 
   if (!it_canmove(objrec->obj)) {
     sysmsgd(202,"$You$ can't move $the_n$$noun$.",objrec);
+    return 0;
   }
   n=check_fit(objrec->obj,LOC_WORN);
   if (n==FIT_OK /* || n>=FIT_SIZE */ )  return 1;
