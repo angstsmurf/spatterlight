@@ -52,14 +52,14 @@ the Xcode target by hand.
       condition. ccond is left on the last operand, as before, so an
       unknown action still reports its own byte. INK, PAPER, BORDER and
       MESSAGE no longer step past their operands by hand.*
-- [ ] **The "move an object" step is written out three times.** DESTROY,
-      CREATE and PLACE each have `if (objpos[o]==LOC_CARRIED) NUMCAR--;
-      objpos[o]=...` (condact.c:491, 498, 511). `do_drop` (condact.c:156)
-      has it too. One `move_object(o, where)` would cover all four.
-- [ ] **INVEN, TURNS and SCORE are inline in the switch**
-      (condact.c:~300-330), while GET/DROP/WEAR/REMOVE have `do_*` helpers.
-      Move them out as `do_inven`, `do_turns` and `do_score`. PLUS/MINUS
-      use inline blocks with locals; those can go the same way.
+- [x] **The "move an object" step was written out four times** (DESTROY,
+      CREATE, PLACE and `do_drop`).
+      *Done: `move_object(obj, where)`, used by all four.*
+- [x] **INVEN, TURNS and SCORE were inline in the switch.**
+      *Done: `do_inven` (returns RUN_DONE, as the runners leave INVEN
+      through DONE's exit), `do_turns` and `do_score`. runact is 186 lines,
+      down from 271. PLUS and MINUS are two lines each since the operand
+      fetch, so they stay where they are.*
 - [ ] **AUTOW and AUTOR repeat the WEARABLE check.** Fold it into
       `do_wear`/`do_remove` as AUTOG/AUTOD do.
 - [x] **`condtrue` was in the old formatting.** *Done with the operand

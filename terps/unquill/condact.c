@@ -119,6 +119,17 @@ static void sysmess_id(int id)
 #define WEARABLE 200	/* AUTOW and AUTOR: the nouns from here up can be
 			 * worn, as Quill numbers them */
 
+/* Put object obj at `where`, a location or one of the LOC_ positions,
+ * counting it off flag 1 if it was carried. DROP, DESTROY, CREATE and
+ * PLACE all do this, in the Spectrum and C64 runners alike; a worn object
+ * was never counted, so it stays off the count. */
+static void move_object(uchar obj, uchar where)
+{
+    if (objpos[obj] == LOC_CARRIED)
+	NUMCAR--;
+    objpos[obj] = where;
+}
+
 static enum run_result do_get(uchar obj)
 {
     enum run_result done = RUN_DONE;
@@ -153,8 +164,7 @@ static enum run_result do_drop(uchar obj)
 					sysmess_id(SM_HANDS_FULL);
     else
     {
-	if (objpos[obj] == LOC_CARRIED) NUMCAR--;
-	objpos[obj] = CURLOC;
+	move_object(obj, CURLOC);
 	done = RUN_ON;
     }
     opch32('\n');
@@ -275,13 +285,98 @@ static int pause_function(uchar n, enum run_result *cdone)
     return done;
 }
 
+/* INVEN: what is carried, then what is worn, object by object. The
+ * original runners leave INVEN through the exit of DONE (Spectrum 0x6600
+ * later and 0x6571 early, CPC 0x1260, C64 0x93E3), so what follows it in
+ * the entry is not run: it returns RUN_DONE. */
+static enum run_result do_inven(void)
+{
+    int n, listed = 0;
+
+    if (wedge_inventory())	/* Time Thief's, in a list */
+	return RUN_DONE;
+    opch32('\n');
+    sysmess(SYS_CARRYING);
+    opch32('\n');
+    for (n = 0; n < nobj; n++)
+    {
+	if (objpos[n] == LOC_CARRIED)
+	{
+	    oneitem(objtab, (uchar)n);
+	    opch32('\n');
+	    listed++;
+	}
+	if (objpos[n] == LOC_WORN)
+	{
+	    oneitem(objtab, (uchar)n);
+	    sysmess(SYS_WORN);
+	    opch32('\n');
+	    listed++;
+	}
+    }
+    if (listed == 0)
+	sysmess(SYS_NOTHING);
+    opch32('\n');
+    return RUN_DONE;
+}
+
+/* TURNS: the turn count, flags 31 and 32, between its system messages,
+ * with "s" unless it is 1. Bajke's runner shows its clock in
+ * the status line instead, at AT 0,1. */
+static void do_turns(void)
+{
+    if (runner.clock == ZX_CLOCK_BAJKE)
+    {
+	status_bar(clock_status, 1);
+	return;
+    }
+    sysmess(SYS_TURNS);
+    dec32(turns());
+    /* Separate the count from the " turn(s)" message, which keeps its
+     * own leading space (oneitem()) but in some games has none.
+     * Duplicate spaces are collapsed, so this is harmless when the
+     * message has its own. */
+    opch32(' ');
+    sysmess(SYS_TURN);
+    if (turns() != 1)
+    {
+	if (dbver > DB_EARLY)
+	    sysmess(SYS_TURN_S);
+	else
+	    opch32('s');
+    }
+    if (dbver > DB_EARLY)
+	sysmess(SYS_TURN_END);
+    else
+	opch32('.');
+    opch32('\n');
+}
+
+/* SCORE: the score, flag 30, between its two system messages. */
+static void do_score(void)
+{
+    sysmess_id(SM_SCORE);
+    dec32(SCORE);
+    /* A separator before " point(s)", as in do_turns(), unless the
+     * message goes on with the number: Time Thief's score is ten times
+     * flag 30, its message "0/2370." */
+    if (dbver == DB_EARLY
+	|| !isdigit((uchar)~zmem(zword(sysbase + 2 * SYS_SCORE_END))))
+	opch32(' ');
+    if (dbver > DB_EARLY)
+	sysmess(SYS_SCORE_END);
+    else
+	opch32('.');
+    opch32('\n');
+}
+
 /* Conditions have been met; execute the actions. Each action's operands
  * (act_operands_of) are read into op[] before it runs, and ccond is left
  * on the last of them. */
 enum run_result runact(ushort ccond,uchar noun)
 {
     enum run_result cdone = RUN_ON;
-    uchar nout,n;
+    uchar n;
     uchar op[2] = { 0, 0 };
     int act, nops, k;
 
@@ -294,37 +389,7 @@ enum run_result runact(ushort ccond,uchar noun)
 	switch(act)
 	{
 	case ACT_INVEN:
-	    if (wedge_inventory())	/* Time Thief's, in a list */
-	    {
-		cdone = RUN_DONE;
-		break;
-	    }
-	    nout=0;
-	    opch32('\n');
-	    sysmess(SYS_CARRYING);
-	    opch32('\n');
-	    for (n=0;n<nobj;n++)
-	    {
-		if (objpos[n]==LOC_CARRIED)
-		{
-		    oneitem(objtab,n);
-		    opch32('\n');
-		    nout++;
-		}
-		if (objpos[n]==LOC_WORN)
-		{
-		    oneitem(objtab,n);
-		    sysmess(SYS_WORN);
-		    opch32('\n');
-		    nout++;
-		}
-	    }
-	    if (nout==0) sysmess(SYS_NOTHING);
-	    opch32('\n');
-	    /* The original runners leave INVEN through the exit of DONE
-	     * (Spectrum 0x6600 later and 0x6571 early, CPC 0x1260, C64
-	     * 0x93E3), so what follows it in the entry is not run */
-	    cdone = RUN_DONE;
+	    cdone = do_inven();
 	    break;
 	case ACT_DESC:
 	    if (!wedge_note())	/* Time Thief's: a text, and go on */
@@ -361,43 +426,10 @@ enum run_result runact(ushort ccond,uchar noun)
 	    cdone = RUN_DESC;
 	    break;
 	case ACT_TURNS:
-	    if (runner.clock == ZX_CLOCK_BAJKE)
-	    {
-		status_bar(clock_status, 1);	/* at AT 0,1 */
-		break;
-	    }
-	    sysmess(SYS_TURNS);
-	    dec32(turns());
-	    /* Separate the count from the " turn(s)" message, which keeps its
-	     * own leading space (oneitem()) but in some games has none.
-	     * Duplicate spaces are collapsed, so this is harmless when the
-	     * message has its own. */
-	    opch32(' ');
-	    sysmess(SYS_TURN);
-	    if (turns() != 1)
-	    {
-		if(dbver > DB_EARLY)
-		    sysmess(SYS_TURN_S);
-		else	opch32('s');
-	    }
-	    if (dbver > DB_EARLY)
-		sysmess(SYS_TURN_END);
-	    else	opch32('.');
-	    opch32('\n');
+	    do_turns();
 	    break;
 	case ACT_SCORE:
-	    sysmess_id(SM_SCORE);
-	    dec32(SCORE);
-	    /* A separator before " point(s)" - see TURNS above - unless the
-	     * message goes on with the number: Time Thief's score is ten
-	     * times flag 30, its message "0/2370." */
-	    if (dbver == DB_EARLY
-		|| !isdigit((uchar)~zmem(zword(sysbase + 2 * SYS_SCORE_END))))
-		opch32(' ');
-	    if(dbver > DB_EARLY)
-		sysmess(SYS_SCORE_END);
-	    else	opch32('.');
-	    opch32('\n');
+	    do_score();
 	    break;
 	case ACT_CLS:
 	    clrscr();
@@ -483,14 +515,10 @@ enum run_result runact(ushort ccond,uchar noun)
 	    cdone = do_wear(op[0]);
 	    break;
 	case ACT_DESTROY:
-	    if (objpos[op[0]]==LOC_CARRIED) NUMCAR--;
-	    objpos[op[0]]=LOC_DESTROYED;
+	    move_object(op[0], LOC_DESTROYED);
 	    break;
-	/* CREATE, like DESTROY and PLACE, counts a carried object off, in
-	 * the Spectrum and C64 runners alike. */
 	case ACT_CREATE:
-	    if (objpos[op[0]]==LOC_CARRIED) NUMCAR--;
-	    objpos[op[0]]=CURLOC;
+	    move_object(op[0], CURLOC);
 	    break;
 	case ACT_SWAP:
 	    n=objpos[op[0]];
@@ -498,8 +526,7 @@ enum run_result runact(ushort ccond,uchar noun)
 	    objpos[op[1]]=n;
 	    break;
 	case ACT_PLACE:
-	    if (objpos[op[0]]==LOC_CARRIED) NUMCAR--;
-	    objpos[op[0]]=op[1];
+	    move_object(op[0], op[1]);
 	    break;
 	case ACT_SET:
 	    flags[op[0]]=0xFF;
