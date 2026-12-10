@@ -13,6 +13,7 @@
 #include <string.h>
 
 #include "unquill.h"
+#include "input.h"
 #include "load.h"
 #include "output.h"
 #include "partflow.h"
@@ -21,6 +22,82 @@
 #include "randomness.h"
 #include "screen.h"
 #include "settings.h"
+
+/* --- Handing the position on ------------------------------------------- *
+ * savefile.c's SAVE and LOAD ask here whether the game means to hand its
+ * position to another part, and parts.c keeps the bytes between them. */
+
+/* Set while the process table runs: a SAVE or LOAD there is the game's own,
+ * and the only ones that hand the position from one part of a game to the
+ * next (see parts.c). */
+int in_process_table;
+
+/* input_count when the process table last kept the position for the next
+ * part (see handoff_kept). */
+static unsigned long kept_at;
+
+/* Set when the response table has kept the position for the next part:
+ * the part ends when the game next waits for a command (see handoff_kept). */
+static int end_at_prompt;
+
+/* Set once the player has typed LOAD in this part (see handoff_load_wanted). */
+static int player_loaded;
+
+/* A new game: nothing kept, nothing loaded. */
+void handoff_reset(void)
+{
+    kept_at = (unsigned long)-1;
+    end_at_prompt = 0;
+    player_loaded = 0;
+}
+
+/* Whether the response table has kept the position for the next part, so
+ * that this part ends now, at the prompt. Asking clears it. */
+int handoff_over(void)
+{
+    int over = end_at_prompt;
+
+    end_at_prompt = 0;
+    return over;
+}
+
+/* Whether a SAVE is the game's own, to keep for the next part: from the
+ * process table, or from the response table for a way out (The Boggit's
+ * part 3, going west from the forest road, saves for part 1). */
+int handoff_save_wanted(void)
+{
+    return in_process_table || VERB < 20;
+}
+
+/* The position was kept for the next part: what savegame() returns, 1 if
+ * the part is over. Some parts never END: the process table saves again
+ * and again (Operation Berlin part 1), and on tape the player reset the
+ * machine and loaded the next part. After a way out the turn goes on, for
+ * the process table to say what to load next (Slack Bladder's "NOW! LOAD
+ * PART TWO"), and the part ends before the next command: The Boggit goes
+ * on as if nothing had happened. */
+int handoff_kept(void)
+{
+    if (kept_at == input_count)
+	return 1;
+    kept_at = input_count;
+    screen_flush();
+    glk_put_string("[The position is kept for the next part.]\n");
+    if (!in_process_table)
+	end_at_prompt = 1;
+    return 0;
+}
+
+/* Whether a LOAD should take the position another part kept. Before the
+ * first turn (and after a restart), the game's own LOAD does; and so does
+ * the player's first LOAD, whenever it comes, for the parts that say to
+ * type LOAD when coming back from a later one (The Boggit, Slack Bladder);
+ * on the CPC a title key press can reach the parser as a turn first. */
+int handoff_load_wanted(void)
+{
+    return (in_process_table && TURNLO == 0 && TURNHI == 0)
+	   || (!in_process_table && !player_loaded++);
+}
 
 /* The game file's name, when a later part's file replaced the one given on
  * the command line: ours to free. */

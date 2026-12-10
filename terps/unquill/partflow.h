@@ -9,6 +9,14 @@
 /* partflow.c */
 void run_game(void);		/* play until the player quits */
 
+/* Handing the position from one part of a game to the next. */
+extern int in_process_table;	/* set by playgame() while it runs */
+void handoff_reset(void);	/* a new game */
+int handoff_over(void);		/* the response table kept the position */
+int handoff_save_wanted(void);	/* a SAVE is the game's own, for the next part */
+int handoff_kept(void);		/* it was kept: what savegame() returns */
+int handoff_load_wanted(void);	/* a LOAD takes what another part kept */
+
 /* unquill.c */
 void reset_database(void);	/* load the game file in infile anew */
 void reload_database(void);	/* the same, with its loading screen */

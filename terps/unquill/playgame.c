@@ -27,12 +27,12 @@
 #include "colours.h"
 #include "font.h"
 #include "output.h"
+#include "partflow.h"
 #include "picture.h"
 #include "play.h"
 #include "probe.h"
 #include "randomness.h"
 #include "runner.h"
-#include "savefile.h"
 #include "screen.h"
 #include "text.h"
 #include "wedge.h"
@@ -57,7 +57,7 @@ void initgame(void)
 	flags[n] = 0;
 
     clock_start();
-    save_parts_reset();
+    handoff_reset();
 
     /* Only the game's own objects count as carried: the table ends with
      * 0xFF, and what the copy reads past that is not objects (The Sea
@@ -198,7 +198,7 @@ void playgame(void)
 	}
 	if (r == RUN_END)
 	    return;
-	if (save_part_over())	/* the response table kept the position */
+	if (handoff_over())	/* the response table kept the position */
 	    return;
 	wedge_objects();
 

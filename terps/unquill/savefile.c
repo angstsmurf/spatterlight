@@ -17,8 +17,8 @@
 */
 
 /* SAVE and LOAD: the save files of the original runtimes, the Spectrum's
- * and the C64's, and the position one part of a game keeps for the next
- * (parts.c keeps the file). */
+ * and the C64's, and the bytes of the position one part of a game keeps
+ * for the next (parts.c keeps the file; partflow.c says when). */
 
 #include <string.h>
 
@@ -27,6 +27,7 @@
 #include "font.h"
 #include "input.h"
 #include "output.h"
+#include "partflow.h"
 #include "parts.h"
 #include "savefile.h"
 #include "screen.h"
@@ -143,40 +144,6 @@ static void c64_save_unpack(const uchar *buf)
     memcpy(flags, buf + 2, NFLAGS + C64_SAVE_OBJS);
 }
 
-/* Set while the process table runs: a SAVE or LOAD there is the game's own,
- * and the only ones that hand the position from one part of a game to the
- * next (see parts.c). */
-int in_process_table;
-
-/* input_count when the process table last kept the position for the next
- * part (see savegame). */
-static unsigned long kept_at;
-
-/* Set when the response table has kept the position for the next part:
- * the part ends when the game next waits for a command (see savegame). */
-static int end_at_prompt;
-
-/* Set once the player has typed LOAD in this part (see loadgame). */
-static int player_loaded;
-
-/* A new game: nothing kept, nothing loaded. */
-void save_parts_reset(void)
-{
-    kept_at = (unsigned long)-1;
-    end_at_prompt = 0;
-    player_loaded = 0;
-}
-
-/* Whether the response table has kept the position for the next part, so
- * that this part ends now, at the prompt. Asking clears it. */
-int save_part_over(void)
-{
-    int over = end_at_prompt;
-
-    end_at_prompt = 0;
-    return over;
-}
-
 /* A save file's check byte, its last: the XOR of the bytes from the
  * identity byte on. */
 static uchar save_sum(const uchar *buf)
@@ -202,26 +169,9 @@ int savegame(void)
     pack_state(buf + 3);
     buf[SAVE_FILE_LEN - 1] = save_sum(buf);
 
-    /* The game's own SAVE: from the process table, or from the response
-     * table for a way out (The Boggit's part 3, going west from the forest
-     * road, saves for part 1). */
-    if ((in_process_table || VERB < 20) && part_save(buf, SAVE_FILE_LEN))
-    {
-	/* Some parts never END: the process table saves again and again
-	 * (Operation Berlin part 1), and on tape the player reset the
-	 * machine and loaded the next part. After a way out the turn goes
-	 * on, for the process table to say what to load next (Slack
-	 * Bladder's "NOW! LOAD PART TWO"), and the part ends before the
-	 * next command: The Boggit goes on as if nothing had happened. */
-	if (kept_at == input_count)
-	    return 1;
-	kept_at = input_count;
-	screen_flush();
-	glk_put_string("[The position is kept for the next part.]\n");
-	if (!in_process_table)
-	    end_at_prompt = 1;
-	return 0;
-    }
+    /* The game's own SAVE keeps the position for the next part. */
+    if (handoff_save_wanted() && part_save(buf, SAVE_FILE_LEN))
+	return handoff_kept();
     fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
 					filemode_Write, 0);
     if (!fref)
@@ -291,24 +241,16 @@ void loadgame(void)
     static unsigned long cancelled_at = (unsigned long)-1;
 
     opch32('\n');
-	/* A later part of a multi-part game, such as Very Big Cave Adventure
-	 * part 2, starts by asking for the position saved at the end of the
-	 * previous part, and asks again for as long as none is loaded. If the
-	 * player cancelled the dialog and the game asks again before they have
-	 * typed a command or answered a question, cancelling was the only way
-	 * they had to say they want out: end the game rather than open the dialog
-	 * for ever. A key the game asked for in between, as Robin of Sherlock
-	 * part 2 does, does not count (see input_count). */
-	/* Before the first turn (and after a restart), the game's own LOAD
-	 * takes the position another part kept, if there is one; and so does
-	 * the player's first LOAD, whenever it comes, for the parts that say
-	 * to type LOAD when coming back from a later one (The Boggit, Slack
-	 * Bladder); on the CPC a title key press can reach the parser as a
-	 * turn first. */
-    if (((in_process_table && TURNLO == 0 && TURNHI == 0)
-	 || (!in_process_table && !player_loaded++))
-	&& load_part())
+    if (handoff_load_wanted() && load_part())
 	return;
+    /* A later part of a multi-part game, such as Very Big Cave Adventure
+     * part 2, starts by asking for the position saved at the end of the
+     * previous part, and asks again for as long as none is loaded. If the
+     * player cancelled the dialog and the game asks again before they have
+     * typed a command or answered a question, cancelling was the only way
+     * they had to say they want out: end the game rather than open the
+     * dialog for ever. A key the game asked for in between, as Robin of
+     * Sherlock part 2 does, does not count (see input_count). */
     if (cancelled_at == input_count)
     {
 	glk_put_string("No saved position was loaded, and the game cannot "
