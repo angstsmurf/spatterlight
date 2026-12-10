@@ -1203,11 +1203,16 @@ long write_recblock(void *base,int ftype,long numrec, long offset)
   switch(ftype) 
     {
     case FT_CHAR: {
-      int i;
+      /* Encrypt in place, write, then decrypt again: base is the
+         caller's live text (static_str, dictstr). */
+      long i;
       for(i=0;i<numrec;i++) 
 	((uchar*)base)[i]=((uchar*)base)[i]^'r';
+      bw_blockwrite(base,numrec,offset);
+      for(i=0;i<numrec;i++) 
+	((uchar*)base)[i]=((uchar*)base)[i]^'r';
+      return numrec;
     }
-    /* Fall through.... */
     case FT_BYTE:
       bw_blockwrite(base,numrec,offset);
       return numrec;

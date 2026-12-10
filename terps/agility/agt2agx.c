@@ -134,7 +134,7 @@ static void copy_misc(fc_type fc)
   
   txt=read_ttl(fc);
   write_descr(&title_ptr,txt);
-  free_descr(txt);
+  free_ttl(txt);
 
   txt=read_ins(fc);
   write_descr(&ins_ptr,txt);
