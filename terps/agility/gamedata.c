@@ -380,7 +380,7 @@ static const char verbdef[]=
 /* Their dictionary indices are stored in old_agt_verb, which is 
    initialized by reinit_dict. */
 /* PICK, GO */
-char *old_agt_verb_str[]={
+static const char *const old_agt_verb_str[]={
   "n","s","e","w","ne","nw","se","sw","u","d","in","inside","leave",
   "cast","dump","shut","l","ex","inspect","check","kill","fight","hit",
   "shout","scream","place","q","talk","i","take","touch","ext",
@@ -713,7 +713,7 @@ void reinit_dict(void)
   /* Now initialize old_agt_verb array */
   {
   const char *const *old_str=dutch_agt ? dutch_old_verb_str
-    : (const char *const *)old_agt_verb_str;
+    : old_agt_verb_str;
   for(i=0;old_str[i]!=NULL;i++);
   rfree(old_agt_verb);
   old_agt_verb=rmalloc(sizeof(word)*(i+1)); 

@@ -24,7 +24,7 @@ static void fixcmd(integer*,int);
    the command numbers */
 static short *cmd_table;  /* Holds the command translation table used
 			     by fixcmd */
-int topcmd;    /* The highest legal opcode in the current AGT version. */
+static int topcmd;    /* The highest legal opcode in the current AGT version. */
 
 
 
@@ -123,7 +123,7 @@ static void st_repack(uchar *buff, long nrec)
 
 
 /* This translates v1.8 status mode codes into ME statue mode codes */
-const uchar agt18_statmode[]={0,4,3,1};
+static const uchar agt18_statmode[]={0,4,3,1};
 
 
 /*-------------------------------------------------------------------------*/

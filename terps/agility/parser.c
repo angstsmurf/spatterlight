@@ -55,7 +55,7 @@ static int ambig_flag=0;
 
 
 /* Empty ALL error messages, for those verbs that have their own */
-int all_err_msg[]={73,83,113,103,   /* open, close, lock, unlock: 15 - 18 */
+static const int all_err_msg[]={73,83,113,103,   /* open, close, lock, unlock: 15 - 18 */
 		   239,239,239,239, /* 19 - 22 */
 		   123,125}; /* eat, drink: 23 - 24 */
 

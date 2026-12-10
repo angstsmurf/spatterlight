@@ -776,7 +776,7 @@ static file_info fi_header[]={
   endrec
 };
 
-static char *block_name[AGX_NUMBLOCK]={
+static const char *const block_name[AGX_NUMBLOCK]={
   "Index","Game Info","Room(DA2)","Noun(DA3)","Creature(DA4)",
   "Command Header(DA5)","Error Message(STD)","Message",
   "Question","Answer","User String","Description Text(D$$)",

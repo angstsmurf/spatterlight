@@ -280,7 +280,7 @@ static const struct {
   {NULL,W_DOBJ,W_PRO}
 };
 
-word just_seen_adj;  /* This determines if we just saw $adjective$; if so,
+static word just_seen_adj;  /* This determines if we just saw $adjective$; if so,
 		      this is set to it, otherwise it is zero. See 
 		      num_name_func above. */
 
@@ -617,7 +617,7 @@ void msgout(int msgnum,rbool add_nl)
 #define OLD_MAX_STD_MSG 185
 
 /* Fallback messages should always have msgid less than the original */
-int stdmsg_fallback[MAX_NUM_ERR-OLD_MAX_STD_MSG]={
+static const int stdmsg_fallback[MAX_NUM_ERR-OLD_MAX_STD_MSG]={
   0,0,0,12,0,   /* 186 - 190 */
   0,0,0,0,0,    /* 191 - 195 */
   0,13,13,5,10,        /* 196 - 200 */

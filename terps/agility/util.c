@@ -384,7 +384,7 @@ char *readln(genfile f, char *buff, int n)
 /*  called on the old one.                                                 */
 /*-------------------------------------------------------------------------*/
 
-genfile bfile;
+static genfile bfile;
 
 static uchar *buffer=NULL;
 static long buffsize; /* How big the buffer is */
@@ -576,7 +576,7 @@ static long bw_first,bw_last;  /* First and last record in buffer written to.
 				 This is relative to the beginning of the 
 				 buffer bw_last points just beyond the last 
 				 one written to */
-file_id_type bw_fileid;
+static file_id_type bw_fileid;
 
 /* Unlike is reading counterpart, this doesn't actually allocate
    a buffer; that's done by bw_setblock() which should be called before

@@ -982,7 +982,7 @@ static void v_quit(void)
 
 // Gargoyle: this was originally called "dirname", but that conflicts
 // with the POSIX function of the same name.
-const char directions[12][10]={"north","south","east","west",
+static const char directions[12][10]={"north","south","east","west",
 			      "northeast","northwest","southeast","southwest",
 			      "up","down","in","out"};
 
