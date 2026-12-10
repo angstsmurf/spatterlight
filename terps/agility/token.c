@@ -726,7 +726,7 @@ static void exec_action(int opc,int arg1,int arg2)
     case ACT_SetClass:
       if (troom(arg1)) room[arg1-first_room].oclass=arg2;
       else if (tnoun(arg1)) noun[arg1-first_noun].oclass=arg2;
-      else if (tcreat(arg1)) noun[arg1-first_creat].oclass=arg2;
+      else if (tcreat(arg1)) creature[arg1-first_creat].oclass=arg2;
       break;
     case ACT_SetVariableToClass: agt_var[arg1]=it_class(arg2); break;
       
