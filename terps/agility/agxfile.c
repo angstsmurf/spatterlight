@@ -194,7 +194,20 @@ error message.
 #include <ctype.h>
 #include <stddef.h>
 
-#define AGX_NUMBLOCK 37
+/* The AGX blocks, in index order (see block_name[] and the format
+   description below) */
+enum agx_block {
+  AGX_BLK_INDEX=0, AGX_BLK_GAMEINFO, AGX_BLK_ROOM, AGX_BLK_NOUN,
+  AGX_BLK_CREATURE, AGX_BLK_CMDHEAD, AGX_BLK_ERRMSG, AGX_BLK_MESSAGE,
+  AGX_BLK_QUESTION, AGX_BLK_ANSWER, AGX_BLK_USERSTR, AGX_BLK_DESCR,
+  AGX_BLK_CMDTOKENS, AGX_BLK_STATICSTR, AGX_BLK_SUBNAME, AGX_BLK_VERBSYN,
+  AGX_BLK_ROOMPIX, AGX_BLK_GLOBALNOUN, AGX_BLK_FLAGNOUN, AGX_BLK_SYNTBL,
+  AGX_BLK_DICTTEXT, AGX_BLK_DICTINDEX, AGX_BLK_OPT, AGX_BLK_PICTFILE,
+  AGX_BLK_PIXFILE, AGX_BLK_FONTFILE, AGX_BLK_SONGFILE, AGX_BLK_MENU,
+  AGX_BLK_COMBVERB, AGX_BLK_PREP, AGX_BLK_OBJFLAG, AGX_BLK_OBJPROP,
+  AGX_BLK_ATTRTABLE, AGX_BLK_PROPTABLE, AGX_BLK_PROPSTR, AGX_BLK_VARTABLE,
+  AGX_BLK_FLAGTABLE, AGX_NUMBLOCK
+};
 #define AGT_FILE_SIG 0x51C1C758L
 
 /* AGX File format:
@@ -865,9 +878,9 @@ int read_agx(fc_type fc, rbool diag)
 
   /* Zero index entries for any blocks that are beyond the bounds of the 
      file's index */
-  if (AGX_NUMBLOCK>index[0].numrec)
-    memset(index+index[0].numrec,0,
-	   (AGX_NUMBLOCK-index[0].numrec)*sizeof(index_rec));
+  if (AGX_NUMBLOCK>index[AGX_BLK_INDEX].numrec)
+    memset(index+index[AGX_BLK_INDEX].numrec,0,
+	   (AGX_NUMBLOCK-index[AGX_BLK_INDEX].numrec)*sizeof(index_rec));
     
   if (DIAG) {
     rprintf("\n");
@@ -879,7 +892,7 @@ int read_agx(fc_type fc, rbool diag)
 	      index[i].file_offset, index[i].blocksize,
 	      index[i].numrec, index[i].recsize, block_name[i]);
   }
-  if (index[0].file_offset!=(uint32)index_start)
+  if (index[AGX_BLK_INDEX].file_offset!=(uint32)index_start)
     fatal("File header corrupted.");
 
   for(i=0;i<AGX_NUMBLOCK;i++) { /* Error checking */
@@ -890,25 +903,26 @@ int read_agx(fc_type fc, rbool diag)
   }
  
   /* Check for mandatory fields */
-  if (!index[0].numrec    /* File index */
-      || !index[1].numrec /* Game header */
-      || !index[13].numrec /* Static string block */
-      || !index[15].numrec /* Synonym list */
-      || !index[19].numrec /* Syntbl */
-      || !index[20].numrec /* Dictionary text */
-      || !index[21].numrec /* Dictionary index */
+  if (!index[AGX_BLK_INDEX].numrec    /* File index */
+      || !index[AGX_BLK_GAMEINFO].numrec /* Game header */
+      || !index[AGX_BLK_STATICSTR].numrec /* Static string block */
+      || !index[AGX_BLK_VERBSYN].numrec /* Synonym list */
+      || !index[AGX_BLK_SYNTBL].numrec /* Syntbl */
+      || !index[AGX_BLK_DICTTEXT].numrec /* Dictionary text */
+      || !index[AGX_BLK_DICTINDEX].numrec /* Dictionary index */
       ) 
     fatal("AGX file missing mandatory block.");
       
  
-  read_globalrec(fi_gameinfo,"Game Info",index[1].file_offset,
-		 index[1].blocksize);
+  read_globalrec(fi_gameinfo,"Game Info",index[AGX_BLK_GAMEINFO].file_offset,
+		 index[AGX_BLK_GAMEINFO].blocksize);
   if (filehead.version==0 && filehead.extnum==0) {
     exitmsg_base=1000;
     if (aver>=AGT15) 
       box_title=1;
   }
-  if (index[1].blocksize==83 && filehead.version==1 && filehead.extnum>=5) {
+  if (index[AGX_BLK_GAMEINFO].blocksize==83 && filehead.version==1
+      && filehead.extnum>=5) {
     /* Detect 0.8-compatibility hack */
     filehead.extnum=2;
   }
@@ -920,174 +934,203 @@ int read_agx(fc_type fc, rbool diag)
   }
 
   /* Need to read in ss_array before rooms/nouns/creatures */
-  ss_size=ss_end=index[13].numrec;
+  ss_size=ss_end=index[AGX_BLK_STATICSTR].numrec;
   static_str=read_recblock(NULL,FT_CHAR,
-			   index[13].numrec,index[13].file_offset,
-			   index[13].blocksize);
+			   index[AGX_BLK_STATICSTR].numrec,
+			       index[AGX_BLK_STATICSTR].file_offset,
+			       index[AGX_BLK_STATICSTR].blocksize);
 
-  synptr=syntbl_size=index[19].numrec;
-  syntbl=read_recblock(NULL,FT_WORD,index[19].numrec,index[19].file_offset,
-		       index[19].blocksize);  
+  synptr=syntbl_size=index[AGX_BLK_SYNTBL].numrec;
+  syntbl=read_recblock(NULL,FT_WORD,index[AGX_BLK_SYNTBL].numrec,
+		       index[AGX_BLK_SYNTBL].file_offset,
+		       index[AGX_BLK_SYNTBL].blocksize);
 
-  maxroom=first_room+index[2].numrec-1;
+  maxroom=first_room+index[AGX_BLK_ROOM].numrec-1;
   set_roomdesc(fi_room);
-  room=read_recarray(NULL,sizeof(room_rec),index[2].numrec,
-		     fi_room,"Room",index[2].file_offset,index[2].blocksize);
+  room=read_recarray(NULL,sizeof(room_rec),index[AGX_BLK_ROOM].numrec,fi_room,
+		     "Room",index[AGX_BLK_ROOM].file_offset,
+		     index[AGX_BLK_ROOM].blocksize);
   
-  maxnoun=first_noun+index[3].numrec-1;
+  maxnoun=first_noun+index[AGX_BLK_NOUN].numrec-1;
   set_noundesc(fi_noun);
-  noun=read_recarray(NULL,sizeof(noun_rec),index[3].numrec,
-		     fi_noun,"Noun",index[3].file_offset,index[3].blocksize);
+  noun=read_recarray(NULL,sizeof(noun_rec),index[AGX_BLK_NOUN].numrec,fi_noun,
+		     "Noun",index[AGX_BLK_NOUN].file_offset,
+		     index[AGX_BLK_NOUN].blocksize);
 
-  last_obj=maxcreat=first_creat+index[4].numrec-1;  
+  last_obj=maxcreat=first_creat+index[AGX_BLK_CREATURE].numrec-1;  
   set_creatdesc(fi_creat);
-  creature=read_recarray(NULL,sizeof(creat_rec),index[4].numrec,
-			 fi_creat,"Creature",index[4].file_offset,
-			 index[4].blocksize);
+  creature=read_recarray(NULL,sizeof(creat_rec),index[AGX_BLK_CREATURE].numrec,
+			 fi_creat,"Creature",
+			 index[AGX_BLK_CREATURE].file_offset,
+			 index[AGX_BLK_CREATURE].blocksize);
 
-  last_cmd=index[5].numrec;  
+  last_cmd=index[AGX_BLK_CMDHEAD].numrec;  
   set_cmdptr(fi_cmdhead);
-  command=read_recarray(NULL,sizeof(cmd_rec),index[5].numrec,
-		       fi_cmdhead,"Metacommand",index[5].file_offset,
-		       index[5].blocksize);
+  command=read_recarray(NULL,sizeof(cmd_rec),index[AGX_BLK_CMDHEAD].numrec,
+			fi_cmdhead,"Metacommand",
+			index[AGX_BLK_CMDHEAD].file_offset,
+			index[AGX_BLK_CMDHEAD].blocksize);
   if (filehead.ext_own!='R' && filehead.fallback_ext<=1) {
     int c;
     for(c=0;c<last_cmd;c++)
       command[c].noun_obj=command[c].obj_obj=0;
   }
 
-  NUM_ERR=index[6].numrec;  
-  err_ptr=read_recarray(NULL,sizeof(descr_ptr),index[6].numrec,
-		fi_descptr,"Error Message",index[6].file_offset,
-		index[6].blocksize);
+  NUM_ERR=index[AGX_BLK_ERRMSG].numrec;  
+  err_ptr=read_recarray(NULL,sizeof(descr_ptr),index[AGX_BLK_ERRMSG].numrec,
+		fi_descptr,"Error Message",index[AGX_BLK_ERRMSG].file_offset,
+		index[AGX_BLK_ERRMSG].blocksize);
 
-  last_message=index[7].numrec;
-  msg_ptr=read_recarray(NULL,sizeof(descr_ptr),index[7].numrec,
-			fi_descptr,"Message",index[7].file_offset,
-			index[7].blocksize);
+  last_message=index[AGX_BLK_MESSAGE].numrec;
+  msg_ptr=read_recarray(NULL,sizeof(descr_ptr),index[AGX_BLK_MESSAGE].numrec,
+			fi_descptr,"Message",index[AGX_BLK_MESSAGE].file_offset,
+			index[AGX_BLK_MESSAGE].blocksize);
 
-  MaxQuestion=index[8].numrec;
+  MaxQuestion=index[AGX_BLK_QUESTION].numrec;
   question=answer=NULL;
-  quest_ptr=read_recarray(NULL,sizeof(descr_ptr),index[8].numrec,
-			  fi_descptr,"Question",index[8].file_offset,
-			  index[8].blocksize);
-  if (index[9].numrec!=index[8].numrec)
+  quest_ptr=read_recarray(NULL,sizeof(descr_ptr),index[AGX_BLK_QUESTION].numrec,
+			  fi_descptr,"Question",
+			  index[AGX_BLK_QUESTION].file_offset,
+			  index[AGX_BLK_QUESTION].blocksize);
+  if (index[AGX_BLK_ANSWER].numrec!=index[AGX_BLK_QUESTION].numrec)
     fatal("File corrputed: questions and answers don't match.");
-  ans_ptr=read_recarray(NULL,sizeof(descr_ptr),index[9].numrec,
-			fi_descptr,"Answer",index[9].file_offset,
-			index[9].blocksize);
+  ans_ptr=read_recarray(NULL,sizeof(descr_ptr),index[AGX_BLK_ANSWER].numrec,
+			fi_descptr,"Answer",index[AGX_BLK_ANSWER].file_offset,
+			index[AGX_BLK_ANSWER].blocksize);
 
-  MAX_USTR=index[10].numrec;
-  userstr=read_recarray(NULL,sizeof(tline),index[10].numrec,
-			fi_tline,"User String",index[10].file_offset,
-			index[10].blocksize);
+  MAX_USTR=index[AGX_BLK_USERSTR].numrec;
+  userstr=read_recarray(NULL,sizeof(tline),index[AGX_BLK_USERSTR].numrec,
+			fi_tline,"User String",
+			index[AGX_BLK_USERSTR].file_offset,
+			index[AGX_BLK_USERSTR].blocksize);
 
-  MAX_SUB=index[14].numrec;
-  sub_name=read_recblock(NULL,FT_WORD,index[14].numrec,index[14].file_offset,
-		index[14].blocksize);
+  MAX_SUB=index[AGX_BLK_SUBNAME].numrec;
+  sub_name=read_recblock(NULL,FT_WORD,index[AGX_BLK_SUBNAME].numrec,
+			 index[AGX_BLK_SUBNAME].file_offset,
+			 index[AGX_BLK_SUBNAME].blocksize);
 
-  if (index[16].numrec>MAX_PIX) {
-    index[16].numrec=MAX_PIX;
-    index[16].blocksize=index[16].recsize*index[16].numrec;
+  if (index[AGX_BLK_ROOMPIX].numrec>MAX_PIX) {
+    index[AGX_BLK_ROOMPIX].numrec=MAX_PIX;
+    index[AGX_BLK_ROOMPIX].blocksize=
+	index[AGX_BLK_ROOMPIX].recsize*index[AGX_BLK_ROOMPIX].numrec;
   }
-  maxpix=index[16].numrec;
+  maxpix=index[AGX_BLK_ROOMPIX].numrec;
   for(i=0;i<MAX_PIX;i++) pix_name[i]=0; /* In case there are less than 
 					   MAX_PIX names */
-  read_recblock(pix_name,FT_WORD,index[16].numrec,index[16].file_offset,
-		index[16].blocksize);
+  read_recblock(pix_name,FT_WORD,index[AGX_BLK_ROOMPIX].numrec,
+		index[AGX_BLK_ROOMPIX].file_offset,
+		index[AGX_BLK_ROOMPIX].blocksize);
 
-  numglobal=index[17].numrec;
+  numglobal=index[AGX_BLK_GLOBALNOUN].numrec;
   globalnoun=read_recblock(NULL,FT_WORD,
-			   index[17].numrec,index[17].file_offset,
-			   index[17].blocksize);
+			   index[AGX_BLK_GLOBALNOUN].numrec,
+			   index[AGX_BLK_GLOBALNOUN].file_offset,
+			   index[AGX_BLK_GLOBALNOUN].blocksize);
 
-  if (index[18].numrec>MAX_FLAG_NOUN) {
-    index[18].numrec=MAX_FLAG_NOUN;
-    index[18].blocksize=index[18].recsize*index[18].numrec;
+  if (index[AGX_BLK_FLAGNOUN].numrec>MAX_FLAG_NOUN) {
+    index[AGX_BLK_FLAGNOUN].numrec=MAX_FLAG_NOUN;
+    index[AGX_BLK_FLAGNOUN].blocksize=
+	index[AGX_BLK_FLAGNOUN].recsize*index[AGX_BLK_FLAGNOUN].numrec;
   }
   
   for(i=0;i<MAX_FLAG_NOUN;i++) flag_noun[i]=0;
-  read_recblock(flag_noun,FT_WORD,index[18].numrec,index[18].file_offset,
-		index[18].blocksize);
+  read_recblock(flag_noun,FT_WORD,index[AGX_BLK_FLAGNOUN].numrec,
+		index[AGX_BLK_FLAGNOUN].file_offset,
+		index[AGX_BLK_FLAGNOUN].blocksize);
 
 
 
-  DVERB=index[15].numrec-old_base_verb-MAX_SUB;
-  synlist=read_recblock(NULL,FT_SLIST,index[15].numrec,index[15].file_offset,
-		index[15].blocksize);
+  DVERB=index[AGX_BLK_VERBSYN].numrec-old_base_verb-MAX_SUB;
+  synlist=read_recblock(NULL,FT_SLIST,index[AGX_BLK_VERBSYN].numrec,
+			index[AGX_BLK_VERBSYN].file_offset,
+			index[AGX_BLK_VERBSYN].blocksize);
   correct_synlist(); 
 
-  num_comb=index[28].numrec;
-  comblist=read_recblock(NULL,FT_SLIST,index[28].numrec,index[28].file_offset,
-			 index[28].blocksize);
+  num_comb=index[AGX_BLK_COMBVERB].numrec;
+  comblist=read_recblock(NULL,FT_SLIST,index[AGX_BLK_COMBVERB].numrec,
+			 index[AGX_BLK_COMBVERB].file_offset,
+			 index[AGX_BLK_COMBVERB].blocksize);
 
-  num_prep=index[29].numrec;
-  userprep=read_recblock(NULL,FT_SLIST,index[29].numrec,index[29].file_offset,
-			 index[29].blocksize); 
+  num_prep=index[AGX_BLK_PREP].numrec;
+  userprep=read_recblock(NULL,FT_SLIST,index[AGX_BLK_PREP].numrec,
+			 index[AGX_BLK_PREP].file_offset,
+			 index[AGX_BLK_PREP].blocksize);
 
   /* dicstr must be read in before dict */
-  dictstrsize=dictstrptr=index[20].numrec;
-  dictstr=read_recblock(NULL,FT_CHAR,index[20].numrec,index[20].file_offset,
-			index[20].blocksize);
+  dictstrsize=dictstrptr=index[AGX_BLK_DICTTEXT].numrec;
+  dictstr=read_recblock(NULL,FT_CHAR,index[AGX_BLK_DICTTEXT].numrec,
+			index[AGX_BLK_DICTTEXT].file_offset,
+			index[AGX_BLK_DICTTEXT].blocksize);
 
-  dp=index[21].numrec;
+  dp=index[AGX_BLK_DICTINDEX].numrec;
   dict=read_recblock(NULL,FT_DICTPTR,
-		     index[21].numrec,index[21].file_offset,
-		     index[21].blocksize);
+		     index[AGX_BLK_DICTINDEX].numrec,
+			 index[AGX_BLK_DICTINDEX].file_offset,
+			 index[AGX_BLK_DICTINDEX].blocksize);
 
-  have_opt=(index[22].numrec!=0);
+  have_opt=(index[AGX_BLK_OPT].numrec!=0);
   for(i=0;i<14;i++) opt_data[i]=0;
   if (have_opt) {
-    if (index[22].numrec>14) index[22].numrec=14;
-    read_recblock(opt_data,FT_BYTE,index[22].numrec,index[22].file_offset,
-		  index[22].blocksize); 
+    if (index[AGX_BLK_OPT].numrec>14) index[AGX_BLK_OPT].numrec=14;
+    read_recblock(opt_data,FT_BYTE,index[AGX_BLK_OPT].numrec,
+		  index[AGX_BLK_OPT].file_offset,index[AGX_BLK_OPT].blocksize);
   }
 
-  maxpict=index[23].numrec;
-  pictlist=read_recblock(NULL,FT_STR,index[23].numrec,index[23].file_offset,
-		     index[23].blocksize);
+  maxpict=index[AGX_BLK_PICTFILE].numrec;
+  pictlist=read_recblock(NULL,FT_STR,index[AGX_BLK_PICTFILE].numrec,
+			 index[AGX_BLK_PICTFILE].file_offset,
+			 index[AGX_BLK_PICTFILE].blocksize);
   /* agx_write gives blocks 16 and 24 the same count; never let the
      PIX file list raise the clamped count of block 16. */
-  if ((long)index[24].numrec<maxpix) maxpix=index[24].numrec;
-  pixlist=read_recblock(NULL,FT_STR,index[24].numrec,index[24].file_offset,
-		     index[24].blocksize);
-  maxfont=index[25].numrec;
-  fontlist=read_recblock(NULL,FT_STR,index[25].numrec,index[25].file_offset,
-		     index[25].blocksize);
-  maxsong=index[26].numrec;
-  songlist=read_recblock(NULL,FT_STR,index[26].numrec,index[26].file_offset,
-		     index[26].blocksize);
+  if ((long)index[AGX_BLK_PIXFILE].numrec<maxpix) maxpix=
+      index[AGX_BLK_PIXFILE].numrec;
+  pixlist=read_recblock(NULL,FT_STR,index[AGX_BLK_PIXFILE].numrec,
+			index[AGX_BLK_PIXFILE].file_offset,
+			index[AGX_BLK_PIXFILE].blocksize);
+  maxfont=index[AGX_BLK_FONTFILE].numrec;
+  fontlist=read_recblock(NULL,FT_STR,index[AGX_BLK_FONTFILE].numrec,
+			 index[AGX_BLK_FONTFILE].file_offset,
+			 index[AGX_BLK_FONTFILE].blocksize);
+  maxsong=index[AGX_BLK_SONGFILE].numrec;
+  songlist=read_recblock(NULL,FT_STR,index[AGX_BLK_SONGFILE].numrec,
+			 index[AGX_BLK_SONGFILE].file_offset,
+			 index[AGX_BLK_SONGFILE].blocksize);
 
-  vm_size=index[27].numrec;
-  verbinfo=read_recarray(NULL,sizeof(verbentry_rec),index[27].numrec,
-		       fi_verbentry,"Menu Vocabulary",index[27].file_offset,
-		       index[27].blocksize);
+  vm_size=index[AGX_BLK_MENU].numrec;
+  verbinfo=read_recarray(NULL,sizeof(verbentry_rec),index[AGX_BLK_MENU].numrec,
+			 fi_verbentry,"Menu Vocabulary",
+			 index[AGX_BLK_MENU].file_offset,
+			 index[AGX_BLK_MENU].blocksize);
 
   /* Check that objflag and objprop fields are of correct size */
-  if ((long)index[30].numrec != objextsize(0))
+  if ((long)index[AGX_BLK_OBJFLAG].numrec != objextsize(0))
     fatal("Object flag block not of the correct size.");
 
-  if ((long)index[31].numrec != objextsize(1))
+  if ((long)index[AGX_BLK_OBJPROP].numrec != objextsize(1))
     fatal("Object property block not of the correct size.");  
 
-  objflag=read_recblock(NULL,FT_BYTE,index[30].numrec,index[30].file_offset,
-			index[30].blocksize);
-  objprop=read_recblock(NULL,FT_INT32,index[31].numrec,index[31].file_offset,
-			index[31].blocksize);			
+  objflag=read_recblock(NULL,FT_BYTE,index[AGX_BLK_OBJFLAG].numrec,
+			index[AGX_BLK_OBJFLAG].file_offset,
+			index[AGX_BLK_OBJFLAG].blocksize);
+  objprop=read_recblock(NULL,FT_INT32,index[AGX_BLK_OBJPROP].numrec,
+			index[AGX_BLK_OBJPROP].file_offset,
+			index[AGX_BLK_OBJPROP].blocksize);
 
-  oflag_cnt=index[32].numrec;
-  attrtable=read_recarray(NULL,sizeof(attrdef_rec),index[32].numrec,
-			  fi_attrrec,"Object Flag Table",
-			  index[32].file_offset,
-			  index[32].blocksize);
+  oflag_cnt=index[AGX_BLK_ATTRTABLE].numrec;
+  attrtable=read_recarray(NULL,sizeof(attrdef_rec),
+			  index[AGX_BLK_ATTRTABLE].numrec,fi_attrrec,
+			  "Object Flag Table",
+			  index[AGX_BLK_ATTRTABLE].file_offset,
+			  index[AGX_BLK_ATTRTABLE].blocksize);
   /* Objflags are converted to internal form later, after 
      block 36 has been read in. */
 
-  oprop_cnt=index[33].numrec;
-  proptable=read_recarray(NULL,sizeof(propdef_rec),index[33].numrec,
-			  fi_proprec,"Object Property Table",
-			  index[33].file_offset,
-			  index[33].blocksize);
+  oprop_cnt=index[AGX_BLK_PROPTABLE].numrec;
+  proptable=read_recarray(NULL,sizeof(propdef_rec),
+			  index[AGX_BLK_PROPTABLE].numrec,fi_proprec,
+			  "Object Property Table",
+			  index[AGX_BLK_PROPTABLE].file_offset,
+			  index[AGX_BLK_PROPTABLE].blocksize);
 
   if (filehead.ext_own!='R' && filehead.fallback_ext<=1) { 
     /* Non-standard extension */
@@ -1100,42 +1143,47 @@ int read_agx(fc_type fc, rbool diag)
     propstr_size=0; propstr=NULL;
     vartable=NULL; flagtable=NULL;
   } else { /* Normal case */	
-    propstr_size=index[34].numrec;
-    propstr=read_recblock(NULL,FT_STR,index[34].numrec,
-			  index[34].file_offset,index[34].blocksize);
+    propstr_size=index[AGX_BLK_PROPSTR].numrec;
+    propstr=read_recblock(NULL,FT_STR,index[AGX_BLK_PROPSTR].numrec,
+			  index[AGX_BLK_PROPSTR].file_offset,
+			  index[AGX_BLK_PROPSTR].blocksize);
     
-    if (index[35].numrec && index[35].numrec!=(uint32)(VAR_NUM+1)) 
+    if (index[AGX_BLK_VARTABLE].numrec
+	&& index[AGX_BLK_VARTABLE].numrec!=(uint32)(VAR_NUM+1))
       fatal("AGX file corrupted: variable itemization table size mismatch.");
-    vartable=read_recarray(NULL,sizeof(vardef_rec),index[35].numrec,
-			   fi_varrec,"Variable Itemization Table",
-			   index[35].file_offset, 
-			   index[35].blocksize);
+    vartable=read_recarray(NULL,sizeof(vardef_rec),
+			   index[AGX_BLK_VARTABLE].numrec,fi_varrec,
+			   "Variable Itemization Table",
+			   index[AGX_BLK_VARTABLE].file_offset,
+			   index[AGX_BLK_VARTABLE].blocksize);
 
-    if (index[36].numrec && index[36].numrec!=(uint32)(FLAG_NUM+1)) 
+    if (index[AGX_BLK_FLAGTABLE].numrec
+	&& index[AGX_BLK_FLAGTABLE].numrec!=(uint32)(FLAG_NUM+1))
       fatal("AGX file corrupted: flag itemization table size mismatch.");
-    flagtable=read_recarray(NULL,sizeof(flagdef_rec),index[36].numrec,
-			   fi_flagrec,"Flag Itemization Table",
-			   index[36].file_offset, 
-			   index[36].blocksize);
+    flagtable=read_recarray(NULL,sizeof(flagdef_rec),
+			    index[AGX_BLK_FLAGTABLE].numrec,fi_flagrec,
+			    "Flag Itemization Table",
+			    index[AGX_BLK_FLAGTABLE].file_offset,
+			    index[AGX_BLK_FLAGTABLE].blocksize);
   }
 
   fix_objflag_str(1); /* Convert flags and objflags to internal form */
 
 
   /* Block 12: Command text */
-  read_command(index[12].file_offset, diag);       
+  read_command(index[AGX_BLK_CMDTOKENS].file_offset, diag);       
 
   /* Block 11 is description block; it doesn't get read in by
      agxread() but during play */
-  if ((long)index[11].blocksize<=descr_maxmem) {
+  if ((long)index[AGX_BLK_DESCR].blocksize<=descr_maxmem) {
     /* ... if we decided to load descriptions into memory */
-    mem_descr=read_recblock(NULL,FT_CHAR,index[11].numrec,
-			    index[11].file_offset, 
-			    index[11].blocksize);
+    mem_descr=read_recblock(NULL,FT_CHAR,index[AGX_BLK_DESCR].numrec,
+			    index[AGX_BLK_DESCR].file_offset, 
+			    index[AGX_BLK_DESCR].blocksize);
     buffclose(); /* Don't need to keep it open */
     descr_ofs=-1;
   } else {
-    descr_ofs=index[11].file_offset;
+    descr_ofs=index[AGX_BLK_DESCR].file_offset;
     mem_descr=NULL;
   }
 
@@ -1183,11 +1231,13 @@ static void write_header(void)
      have some 0.8.8+ features, just not the ones that might
      break pre-0.8.8 interpreters. */
   simple=1;
-  for(i=30;i<AGX_NUMBLOCK;i++)
+  for(i=AGX_BLK_OBJFLAG;i<AGX_NUMBLOCK;i++)
     if (gindex[i].numrec!=0) simple=0;
   if (simple) {
-    gindex[0].numrec=30; /* 0.8.7 compatibility */
-    gindex[0].blocksize=gindex[0].recsize*gindex[0].numrec;
+    /* 0.8.7 compatibility: no blocks from ObjFlag on */
+    gindex[AGX_BLK_INDEX].numrec=AGX_BLK_OBJFLAG;
+    gindex[AGX_BLK_INDEX].blocksize=
+      gindex[AGX_BLK_INDEX].recsize*gindex[AGX_BLK_INDEX].numrec;
     filehead.version=1;
     filehead.extnum=7;
   }
@@ -1202,14 +1252,20 @@ static void agx_compute_index(void)
 
   for(i=0;i<AGX_NUMBLOCK;i++) 
       gindex[i].blocksize=gindex[i].recsize*gindex[i].numrec;
-  gindex[0].file_offset=16;
-  gindex[11].file_offset=gindex[0].file_offset+gindex[0].blocksize;
-  gindex[12].file_offset=gindex[11].file_offset+gindex[11].blocksize;
-  gindex[1].file_offset=gindex[12].file_offset+gindex[12].blocksize;
-  for(i=2;i<=AGX_NUMBLOCK-1;i++)
-    if (i==13)
-      gindex[13].file_offset=gindex[10].file_offset+gindex[10].blocksize;
-    else if (i!=11 && i!=12)
+  /* The file order is Index, Description Text, Command Tokens, Game
+     Info, then the rest in index order */
+  gindex[AGX_BLK_INDEX].file_offset=16;
+  gindex[AGX_BLK_DESCR].file_offset=
+      gindex[AGX_BLK_INDEX].file_offset+gindex[AGX_BLK_INDEX].blocksize;
+  gindex[AGX_BLK_CMDTOKENS].file_offset=
+      gindex[AGX_BLK_DESCR].file_offset+gindex[AGX_BLK_DESCR].blocksize;
+  gindex[AGX_BLK_GAMEINFO].file_offset=
+      gindex[AGX_BLK_CMDTOKENS].file_offset+gindex[AGX_BLK_CMDTOKENS].blocksize;
+  for(i=AGX_BLK_ROOM;i<=AGX_NUMBLOCK-1;i++)
+    if (i==AGX_BLK_STATICSTR)
+      gindex[AGX_BLK_STATICSTR].file_offset=
+	  gindex[AGX_BLK_USERSTR].file_offset+gindex[AGX_BLK_USERSTR].blocksize;
+    else if (i!=AGX_BLK_DESCR && i!=AGX_BLK_CMDTOKENS)
       gindex[i].file_offset=gindex[i-1].file_offset+gindex[i-1].blocksize;
 }
 
@@ -1223,7 +1279,7 @@ void agx_create(fc_type fc)
   bw_open(fc,fAGX);
   gindex=rmalloc(sizeof(index_rec)*AGX_NUMBLOCK);
 
-  gindex[0].numrec=AGX_NUMBLOCK;
+  gindex[AGX_BLK_INDEX].numrec=AGX_NUMBLOCK;
   for(i=1;i<AGX_NUMBLOCK;i++)  /* Initialize the rest to 0 */
     gindex[i].numrec=0;
 
@@ -1236,36 +1292,40 @@ void agx_create(fc_type fc)
 			      of the interpreter, but may change across
 			      versions of the interpreter */
   /* Set record sizes */
-  gindex[0].recsize=compute_recsize(fi_index);
-  gindex[1].recsize=compute_recsize(fi_gameinfo);
-  gindex[2].recsize=compute_recsize(fi_room);
-  gindex[3].recsize=compute_recsize(fi_noun);
-  gindex[4].recsize=compute_recsize(fi_creat);
-  gindex[5].recsize=compute_recsize(fi_cmdhead);
-  gindex[6].recsize=gindex[7].recsize=gindex[8].recsize=
-    gindex[9].recsize=compute_recsize(fi_descptr);
-  gindex[10].recsize=ft_leng[FT_TLINE];
-  gindex[11].recsize=ft_leng[FT_CHAR]; 
-  gindex[12].recsize=ft_leng[FT_INT16];
-  gindex[13].recsize=gindex[20].recsize=ft_leng[FT_CHAR];  
-  gindex[14].recsize=gindex[16].recsize=gindex[17].recsize=
-    gindex[18].recsize=ft_leng[FT_WORD];
-  gindex[15].recsize=ft_leng[FT_SLIST];
-  gindex[19].recsize=ft_leng[FT_WORD];
-  gindex[21].recsize=ft_leng[FT_DICTPTR];
-  gindex[22].recsize=ft_leng[FT_BYTE];
-  gindex[23].recsize=gindex[24].recsize=gindex[25].recsize=
-    gindex[26].recsize=ft_leng[FT_STR];
-  gindex[27].recsize=compute_recsize(fi_verbentry);
-  gindex[28].recsize=ft_leng[FT_SLIST];
-  gindex[29].recsize=ft_leng[FT_SLIST];
-  gindex[30].recsize=ft_leng[FT_BYTE];
-  gindex[31].recsize=ft_leng[FT_INT32];
-  gindex[32].recsize=compute_recsize(fi_attrrec);
-  gindex[33].recsize=compute_recsize(fi_proprec);
-  gindex[34].recsize=ft_leng[FT_STR];
-  gindex[35].recsize=compute_recsize(fi_varrec);
-  gindex[36].recsize=compute_recsize(fi_flagrec);
+  gindex[AGX_BLK_INDEX].recsize=compute_recsize(fi_index);
+  gindex[AGX_BLK_GAMEINFO].recsize=compute_recsize(fi_gameinfo);
+  gindex[AGX_BLK_ROOM].recsize=compute_recsize(fi_room);
+  gindex[AGX_BLK_NOUN].recsize=compute_recsize(fi_noun);
+  gindex[AGX_BLK_CREATURE].recsize=compute_recsize(fi_creat);
+  gindex[AGX_BLK_CMDHEAD].recsize=compute_recsize(fi_cmdhead);
+  gindex[AGX_BLK_ERRMSG].recsize=gindex[AGX_BLK_MESSAGE].recsize=
+      gindex[AGX_BLK_QUESTION].recsize= gindex[AGX_BLK_ANSWER].recsize=
+      compute_recsize(fi_descptr);
+  gindex[AGX_BLK_USERSTR].recsize=ft_leng[FT_TLINE];
+  gindex[AGX_BLK_DESCR].recsize=ft_leng[FT_CHAR]; 
+  gindex[AGX_BLK_CMDTOKENS].recsize=ft_leng[FT_INT16];
+  gindex[AGX_BLK_STATICSTR].recsize=gindex[AGX_BLK_DICTTEXT].recsize=
+      ft_leng[FT_CHAR];
+  gindex[AGX_BLK_SUBNAME].recsize=gindex[AGX_BLK_ROOMPIX].recsize=
+      gindex[AGX_BLK_GLOBALNOUN].recsize= gindex[AGX_BLK_FLAGNOUN].recsize=
+      ft_leng[FT_WORD];
+  gindex[AGX_BLK_VERBSYN].recsize=ft_leng[FT_SLIST];
+  gindex[AGX_BLK_SYNTBL].recsize=ft_leng[FT_WORD];
+  gindex[AGX_BLK_DICTINDEX].recsize=ft_leng[FT_DICTPTR];
+  gindex[AGX_BLK_OPT].recsize=ft_leng[FT_BYTE];
+  gindex[AGX_BLK_PICTFILE].recsize=gindex[AGX_BLK_PIXFILE].recsize=
+      gindex[AGX_BLK_FONTFILE].recsize= gindex[AGX_BLK_SONGFILE].recsize=
+      ft_leng[FT_STR];
+  gindex[AGX_BLK_MENU].recsize=compute_recsize(fi_verbentry);
+  gindex[AGX_BLK_COMBVERB].recsize=ft_leng[FT_SLIST];
+  gindex[AGX_BLK_PREP].recsize=ft_leng[FT_SLIST];
+  gindex[AGX_BLK_OBJFLAG].recsize=ft_leng[FT_BYTE];
+  gindex[AGX_BLK_OBJPROP].recsize=ft_leng[FT_INT32];
+  gindex[AGX_BLK_ATTRTABLE].recsize=compute_recsize(fi_attrrec);
+  gindex[AGX_BLK_PROPTABLE].recsize=compute_recsize(fi_proprec);
+  gindex[AGX_BLK_PROPSTR].recsize=ft_leng[FT_STR];
+  gindex[AGX_BLK_VARTABLE].recsize=compute_recsize(fi_varrec);
+  gindex[AGX_BLK_FLAGTABLE].recsize=compute_recsize(fi_flagrec);
 
   agx_compute_index(); /* Only the first 10 blocks will be correct */
   /* The important thing is to get the offset of block 11, the desciption
@@ -1280,43 +1340,43 @@ static void agx_finish_index(void)
   /* Still have 11, 27-29 */
   /* Block 12 is taken care of elsewhere (in write_command) */
 
-  gindex[1].numrec=1; 
-  gindex[2].numrec=rangefix(maxroom-first_room+1);
-  gindex[3].numrec=rangefix(maxnoun-first_noun+1);
-  gindex[4].numrec=rangefix(maxcreat-first_creat+1);
-  gindex[5].numrec=last_cmd;
-  gindex[6].numrec=NUM_ERR;
-  gindex[7].numrec=last_message;
-  gindex[8].numrec=gindex[9].numrec=MaxQuestion;
+  gindex[AGX_BLK_GAMEINFO].numrec=1; 
+  gindex[AGX_BLK_ROOM].numrec=rangefix(maxroom-first_room+1);
+  gindex[AGX_BLK_NOUN].numrec=rangefix(maxnoun-first_noun+1);
+  gindex[AGX_BLK_CREATURE].numrec=rangefix(maxcreat-first_creat+1);
+  gindex[AGX_BLK_CMDHEAD].numrec=last_cmd;
+  gindex[AGX_BLK_ERRMSG].numrec=NUM_ERR;
+  gindex[AGX_BLK_MESSAGE].numrec=last_message;
+  gindex[AGX_BLK_QUESTION].numrec=gindex[AGX_BLK_ANSWER].numrec=MaxQuestion;
   if (userstr!=NULL) 
-    gindex[10].numrec=MAX_USTR;
-  else gindex[10].numrec=0;
-  gindex[13].numrec=ss_end;
-  gindex[14].numrec=MAX_SUB;
-  gindex[15].numrec=TOTAL_VERB;  
-  gindex[16].numrec=maxpix;
-  gindex[17].numrec=numglobal;
-  gindex[19].numrec=synptr;
-  gindex[20].numrec=dictstrptr;
-  gindex[21].numrec=dp;
-  gindex[23].numrec=maxpict;
-  gindex[24].numrec=maxpix;
-  gindex[25].numrec=maxfont;
-  gindex[26].numrec=maxsong;
-  gindex[27].numrec=vm_size;
-  gindex[28].numrec=num_comb;
-  gindex[29].numrec=num_prep;
-  gindex[30].numrec=objextsize(0);
-  gindex[31].numrec=objextsize(1);
-  gindex[32].numrec=oflag_cnt;
-  gindex[33].numrec=oprop_cnt;
-  gindex[34].numrec=propstr_size;
-  gindex[35].numrec= ( vartable ?  VAR_NUM+1 : 0 );
-  gindex[36].numrec= ( flagtable ? FLAG_NUM+1 : 0 );
+    gindex[AGX_BLK_USERSTR].numrec=MAX_USTR;
+  else gindex[AGX_BLK_USERSTR].numrec=0;
+  gindex[AGX_BLK_STATICSTR].numrec=ss_end;
+  gindex[AGX_BLK_SUBNAME].numrec=MAX_SUB;
+  gindex[AGX_BLK_VERBSYN].numrec=TOTAL_VERB;  
+  gindex[AGX_BLK_ROOMPIX].numrec=maxpix;
+  gindex[AGX_BLK_GLOBALNOUN].numrec=numglobal;
+  gindex[AGX_BLK_SYNTBL].numrec=synptr;
+  gindex[AGX_BLK_DICTTEXT].numrec=dictstrptr;
+  gindex[AGX_BLK_DICTINDEX].numrec=dp;
+  gindex[AGX_BLK_PICTFILE].numrec=maxpict;
+  gindex[AGX_BLK_PIXFILE].numrec=maxpix;
+  gindex[AGX_BLK_FONTFILE].numrec=maxfont;
+  gindex[AGX_BLK_SONGFILE].numrec=maxsong;
+  gindex[AGX_BLK_MENU].numrec=vm_size;
+  gindex[AGX_BLK_COMBVERB].numrec=num_comb;
+  gindex[AGX_BLK_PREP].numrec=num_prep;
+  gindex[AGX_BLK_OBJFLAG].numrec=objextsize(0);
+  gindex[AGX_BLK_OBJPROP].numrec=objextsize(1);
+  gindex[AGX_BLK_ATTRTABLE].numrec=oflag_cnt;
+  gindex[AGX_BLK_PROPTABLE].numrec=oprop_cnt;
+  gindex[AGX_BLK_PROPSTR].numrec=propstr_size;
+  gindex[AGX_BLK_VARTABLE].numrec= ( vartable ?  VAR_NUM+1 : 0 );
+  gindex[AGX_BLK_FLAGTABLE].numrec= ( flagtable ? FLAG_NUM+1 : 0 );
 
   /* These may also be zero (?) */
-  gindex[22].numrec= have_opt ? 14 : 0;
-  gindex[18].numrec=MAX_FLAG_NOUN;
+  gindex[AGX_BLK_OPT].numrec= have_opt ? 14 : 0;
+  gindex[AGX_BLK_FLAGNOUN].numrec=MAX_FLAG_NOUN;
 
   agx_compute_index(); /* This time it will be complete except for
 			the VOC-TTL-INS blocks at the end */
@@ -1349,11 +1409,10 @@ void write_descr(descr_ptr *dptr,descr_line *txt)
       *buffptr=*src;
     *buffptr++=0;
   }
-  dptr->start=gindex[11].numrec;
+  dptr->start=gindex[AGX_BLK_DESCR].numrec;
   dptr->size=size;
-  gindex[11].numrec+=
-    write_recblock(buff,FT_CHAR,size,
-		   gindex[11].file_offset+gindex[11].numrec);
+  gindex[AGX_BLK_DESCR].numrec+= write_recblock(buff,FT_CHAR,size,
+      gindex[AGX_BLK_DESCR].file_offset+gindex[AGX_BLK_DESCR].numrec);
   rfree(buff);
 }
 
@@ -1380,81 +1439,107 @@ static long write_command(long cmdofs)
    etc. have already been written */
 void agx_write(void) 
 {
-  gindex[11].blocksize=gindex[11].numrec*gindex[11].recsize;
-  gindex[12].file_offset=gindex[11].file_offset+gindex[11].blocksize;
+  gindex[AGX_BLK_DESCR].blocksize=
+      gindex[AGX_BLK_DESCR].numrec*gindex[AGX_BLK_DESCR].recsize;
+  gindex[AGX_BLK_CMDTOKENS].file_offset=
+      gindex[AGX_BLK_DESCR].file_offset+gindex[AGX_BLK_DESCR].blocksize;
 
-  gindex[12].numrec=write_command(gindex[12].file_offset);  
+  gindex[AGX_BLK_CMDTOKENS].numrec=
+      write_command(gindex[AGX_BLK_CMDTOKENS].file_offset);
 
   agx_finish_index();
 
   /* Need to write these blocks in order */
 
-  write_globalrec(fi_gameinfo,gindex[1].file_offset);
+  write_globalrec(fi_gameinfo,gindex[AGX_BLK_GAMEINFO].file_offset);
 
   wset_roomdesc(fi_room);
-  write_recarray(room,sizeof(room_rec),gindex[2].numrec,
-		     fi_room,gindex[2].file_offset);
+  write_recarray(room,sizeof(room_rec),gindex[AGX_BLK_ROOM].numrec,
+		     fi_room,gindex[AGX_BLK_ROOM].file_offset);
 
   wset_noundesc(fi_noun);
-  write_recarray(noun,sizeof(noun_rec),gindex[3].numrec,
-		     fi_noun,gindex[3].file_offset);
+  write_recarray(noun,sizeof(noun_rec),gindex[AGX_BLK_NOUN].numrec,
+		     fi_noun,gindex[AGX_BLK_NOUN].file_offset);
 
   wset_creatdesc(fi_creat);
-  write_recarray(creature,sizeof(creat_rec),gindex[4].numrec,
-			 fi_creat,gindex[4].file_offset);
+  write_recarray(creature,sizeof(creat_rec),gindex[AGX_BLK_CREATURE].numrec,
+			 fi_creat,gindex[AGX_BLK_CREATURE].file_offset);
 
   wset_cmdptr(fi_cmdhead);
-  write_recarray(command,sizeof(cmd_rec),gindex[5].numrec,
-		 fi_cmdhead,gindex[5].file_offset);
+  write_recarray(command,sizeof(cmd_rec),gindex[AGX_BLK_CMDHEAD].numrec,
+		 fi_cmdhead,gindex[AGX_BLK_CMDHEAD].file_offset);
 
-  write_recarray(err_ptr,sizeof(descr_ptr),gindex[6].numrec,
-		fi_descptr,gindex[6].file_offset);
-  write_recarray(msg_ptr,sizeof(descr_ptr),gindex[7].numrec,
-		 fi_descptr,gindex[7].file_offset);
-  write_recarray(quest_ptr,sizeof(descr_ptr),gindex[8].numrec,
-		 fi_descptr,gindex[8].file_offset);
-  write_recarray(ans_ptr,sizeof(descr_ptr),gindex[9].numrec,
-		 fi_descptr,gindex[9].file_offset);
+  write_recarray(err_ptr,sizeof(descr_ptr),gindex[AGX_BLK_ERRMSG].numrec,
+		fi_descptr,gindex[AGX_BLK_ERRMSG].file_offset);
+  write_recarray(msg_ptr,sizeof(descr_ptr),gindex[AGX_BLK_MESSAGE].numrec,
+		 fi_descptr,gindex[AGX_BLK_MESSAGE].file_offset);
+  write_recarray(quest_ptr,sizeof(descr_ptr),gindex[AGX_BLK_QUESTION].numrec,
+		 fi_descptr,gindex[AGX_BLK_QUESTION].file_offset);
+  write_recarray(ans_ptr,sizeof(descr_ptr),gindex[AGX_BLK_ANSWER].numrec,
+		 fi_descptr,gindex[AGX_BLK_ANSWER].file_offset);
 
   if (userstr!=NULL)
-    write_recarray(userstr,sizeof(tline),gindex[10].numrec,
-		   fi_tline,gindex[10].file_offset);
+    write_recarray(userstr,sizeof(tline),gindex[AGX_BLK_USERSTR].numrec,
+		   fi_tline,gindex[AGX_BLK_USERSTR].file_offset);
 
   write_recblock(static_str,FT_CHAR,
-		 gindex[13].numrec,gindex[13].file_offset);
+		 gindex[AGX_BLK_STATICSTR].numrec,
+		     gindex[AGX_BLK_STATICSTR].file_offset);
 
-  write_recblock(sub_name,FT_WORD,gindex[14].numrec,gindex[14].file_offset);
-  write_recblock(synlist,FT_SLIST,gindex[15].numrec,gindex[15].file_offset);
-  write_recblock(pix_name,FT_WORD,gindex[16].numrec,gindex[16].file_offset);
-  write_recblock(globalnoun,FT_WORD,gindex[17].numrec,gindex[17].file_offset);
-  write_recblock(flag_noun,FT_WORD,gindex[18].numrec,gindex[18].file_offset);
-  write_recblock(syntbl,FT_WORD,gindex[19].numrec,gindex[19].file_offset);
-  write_recblock(dictstr,FT_CHAR,gindex[20].numrec,gindex[20].file_offset);
-  write_recblock(dict,FT_DICTPTR,gindex[21].numrec,gindex[21].file_offset);
+  write_recblock(sub_name,FT_WORD,gindex[AGX_BLK_SUBNAME].numrec,
+		 gindex[AGX_BLK_SUBNAME].file_offset);
+  write_recblock(synlist,FT_SLIST,gindex[AGX_BLK_VERBSYN].numrec,
+		 gindex[AGX_BLK_VERBSYN].file_offset);
+  write_recblock(pix_name,FT_WORD,gindex[AGX_BLK_ROOMPIX].numrec,
+		 gindex[AGX_BLK_ROOMPIX].file_offset);
+  write_recblock(globalnoun,FT_WORD,gindex[AGX_BLK_GLOBALNOUN].numrec,
+		 gindex[AGX_BLK_GLOBALNOUN].file_offset);
+  write_recblock(flag_noun,FT_WORD,gindex[AGX_BLK_FLAGNOUN].numrec,
+		 gindex[AGX_BLK_FLAGNOUN].file_offset);
+  write_recblock(syntbl,FT_WORD,gindex[AGX_BLK_SYNTBL].numrec,
+		 gindex[AGX_BLK_SYNTBL].file_offset);
+  write_recblock(dictstr,FT_CHAR,gindex[AGX_BLK_DICTTEXT].numrec,
+		 gindex[AGX_BLK_DICTTEXT].file_offset);
+  write_recblock(dict,FT_DICTPTR,gindex[AGX_BLK_DICTINDEX].numrec,
+		 gindex[AGX_BLK_DICTINDEX].file_offset);
   if (have_opt)
-    write_recblock(opt_data,FT_BYTE,gindex[22].numrec,gindex[22].file_offset);
+    write_recblock(opt_data,FT_BYTE,gindex[AGX_BLK_OPT].numrec,
+		   gindex[AGX_BLK_OPT].file_offset);
 
-  write_recblock(pictlist,FT_STR,gindex[23].numrec,gindex[23].file_offset);
-  write_recblock(pixlist,FT_STR,gindex[24].numrec,gindex[24].file_offset);
-  write_recblock(fontlist,FT_STR,gindex[25].numrec,gindex[25].file_offset);
-  write_recblock(songlist,FT_STR,gindex[26].numrec,gindex[26].file_offset);
+  write_recblock(pictlist,FT_STR,gindex[AGX_BLK_PICTFILE].numrec,
+		 gindex[AGX_BLK_PICTFILE].file_offset);
+  write_recblock(pixlist,FT_STR,gindex[AGX_BLK_PIXFILE].numrec,
+		 gindex[AGX_BLK_PIXFILE].file_offset);
+  write_recblock(fontlist,FT_STR,gindex[AGX_BLK_FONTFILE].numrec,
+		 gindex[AGX_BLK_FONTFILE].file_offset);
+  write_recblock(songlist,FT_STR,gindex[AGX_BLK_SONGFILE].numrec,
+		 gindex[AGX_BLK_SONGFILE].file_offset);
 
-  write_recarray(verbinfo,sizeof(verbentry_rec),gindex[27].numrec,
-		 fi_verbentry,gindex[27].file_offset);
-  write_recblock(comblist,FT_SLIST,gindex[28].numrec,gindex[28].file_offset);
-  write_recblock(userprep,FT_SLIST,gindex[29].numrec,gindex[29].file_offset);
-  write_recblock(objflag,FT_BYTE,gindex[30].numrec,gindex[30].file_offset);
-  write_recblock(objprop,FT_INT32,gindex[31].numrec,gindex[31].file_offset);
+  write_recarray(verbinfo,sizeof(verbentry_rec),gindex[AGX_BLK_MENU].numrec,
+		 fi_verbentry,gindex[AGX_BLK_MENU].file_offset);
+  write_recblock(comblist,FT_SLIST,gindex[AGX_BLK_COMBVERB].numrec,
+		 gindex[AGX_BLK_COMBVERB].file_offset);
+  write_recblock(userprep,FT_SLIST,gindex[AGX_BLK_PREP].numrec,
+		 gindex[AGX_BLK_PREP].file_offset);
+  write_recblock(objflag,FT_BYTE,gindex[AGX_BLK_OBJFLAG].numrec,
+		 gindex[AGX_BLK_OBJFLAG].file_offset);
+  write_recblock(objprop,FT_INT32,gindex[AGX_BLK_OBJPROP].numrec,
+		 gindex[AGX_BLK_OBJPROP].file_offset);
   fix_objflag_str(0); /* Convert to external form */
   write_recarray(attrtable,sizeof(attrdef_rec),
-		 gindex[32].numrec,fi_attrrec,gindex[32].file_offset);
+		 gindex[AGX_BLK_ATTRTABLE].numrec,fi_attrrec,
+		     gindex[AGX_BLK_ATTRTABLE].file_offset);
   write_recarray(proptable,sizeof(propdef_rec),
-		 gindex[33].numrec,fi_proprec,gindex[33].file_offset);
-  write_recblock(propstr,FT_STR,gindex[34].numrec,gindex[34].file_offset);
+		 gindex[AGX_BLK_PROPTABLE].numrec,fi_proprec,
+		     gindex[AGX_BLK_PROPTABLE].file_offset);
+  write_recblock(propstr,FT_STR,gindex[AGX_BLK_PROPSTR].numrec,
+		 gindex[AGX_BLK_PROPSTR].file_offset);
   write_recarray(vartable,sizeof(vardef_rec),
-		 gindex[35].numrec,fi_varrec,gindex[35].file_offset);
+		 gindex[AGX_BLK_VARTABLE].numrec,fi_varrec,
+		     gindex[AGX_BLK_VARTABLE].file_offset);
   write_recarray(flagtable,sizeof(flagdef_rec),
-		 gindex[36].numrec,fi_flagrec,gindex[36].file_offset);
+		 gindex[AGX_BLK_FLAGTABLE].numrec,fi_flagrec,
+		     gindex[AGX_BLK_FLAGTABLE].file_offset);
   fix_objflag_str(1); /* Restore to internal form */
 }
 
