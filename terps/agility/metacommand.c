@@ -86,7 +86,7 @@ rbool argvalid(int argtype,int arg)
     case AGT_ROOMFLAG:return (arg>=1 && arg<=32);
     case AGT_EXIT: return ( argvalid(AGT_ROOM|AGT_NONE,arg)
 			    || argvalid(AGT_MSG,arg-exitmsg_base) 
-			    || (arg<0 && aver>=AGX00) ); /* Treat as verb */
+			    || (arg<0 && agt_is_magx()) ); /* Treat as verb */
     case AGT_OBJFLAG: return (arg>=0 && arg<oflag_cnt); 
     case AGT_OBJPROP: return(arg>=0 && arg<oprop_cnt);
     case AGT_ATTR:  /* ATTR and PROP are type-checked elsewhere */
@@ -814,7 +814,7 @@ static integer actor_class(integer who)
 static int cm_actor(int actnum,int who)
      /* cmd: actnum,  player entry: actor */
 {
-  if (aver<AGX00) return 1; /* Bit of AGT brain-deadness. */
+  if (!agt_is_magx()) return 1; /* Bit of AGT brain-deadness. */
   if (actnum==1) return who==0;  /* No actor: just the player  */
   if (tcreat(actnum))
     return actor_class(who)==actor_class(actnum);
@@ -921,7 +921,7 @@ static rbool cm_command(cmd_rec *cmd,
 		       integer m_dobj, word m_prep, integer m_iobj)
 {
   if (cmd->verbcmd==0) { /* ANY */
-    if (cmd->actor==0 && aver>=AGX00)
+    if (cmd->actor==0 && agt_is_magx())
       return (m_verb==0); /* ANY command: rest of line ignored */
     /* Else ANY matchs; go on to test other things. */
   } else 
@@ -942,7 +942,7 @@ static void scan_for_actor(integer m_actor, int *start, int *end)
 
   assert(m_actor!=0);
 
-  if (aver>=AGX00) {
+  if (agt_is_magx()) {
     if (start!=NULL) *start=verbptr[DIR_ADDR_CODE];
     *end=verbend[DIR_ADDR_CODE];
     return;

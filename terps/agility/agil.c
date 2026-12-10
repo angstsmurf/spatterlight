@@ -169,7 +169,7 @@ static void print_title(fc_type fc)
     }
     writeln("");writeln("");
 
-    if (aver<AGX00)
+    if (!agt_is_magx())
       writeln("This game was created with Malmberg and Welch's Adventure "
 	      "Game Toolkit; it is being executed by");
     else writeln("This game is being executed by ");
@@ -215,7 +215,7 @@ static void print_title(fc_type fc)
   agt_textcolor(AGT_NORMAL);
   agt_center(1);
   if (buff!=NULL) {
-    if (aver<AGX00 && height<=screen_height-6) 
+    if (!agt_is_magx() && height<=screen_height-6) 
       writeln("[Created with Malmberg and Welch's Adventure Game Toolkit]");
     if (height<=screen_height-9) writeln("");
     if (height<=screen_height-5) writeln("This game is being executed by");
@@ -600,7 +600,7 @@ static rbool print_order_form(const char *s)
   writeln("You just received 10 extra points for printing the order form.");
   tscore+=10;
   old_score=tscore;
-  if (aver<=AGTCLASS) {
+  if (agt_is_classic()) {
     writeln("");
     look_room();
   }
@@ -947,7 +947,7 @@ static fc_type setup_game(fc_type fc)
     print_descr(intro_ptr,1);
     wait_return();
   }
-  if (aver>=AGTME10) {
+  if (agt_is_me()) {
     musiccmd(10,0); /* MRUN plays <game>.MUC on repeat from the start */
     pictcmd(3,0); /* Show title image, if there is one */
   }

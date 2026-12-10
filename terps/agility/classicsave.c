@@ -123,7 +123,7 @@ char *classic_save_text(long *len)
   char name[256];
   int i, d, nvars;
 
-  if (aver >= AGTME10) return NULL;
+  if (agt_is_me()) return NULL;
 
   classic_game_name(name, sizeof name);
   out(w, "%s", name);

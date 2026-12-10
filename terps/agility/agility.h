@@ -752,6 +752,10 @@ global rbool text_file;  /* Set if we are currently opening a binary file. */
    aver<=AGTCLASS includes them. */
 #define agt_is_18x() (aver>=AGT18 && aver<=AGT18MAX)
 #define agt_is_classic() (aver<=AGTCLASS)
+/* Master's Edition 1.0 and later, Magx included. */
+#define agt_is_me() (aver>=AGTME10)
+/* Compiled by Magx, the AGX compiler, rather than by AGT. */
+#define agt_is_magx() (aver>=AGX00)
 /* Classic AGT whose behaviour we take from the AGT 1.7 Pascal source and
    the original RUN.EXEs tried in DOSBox-X (1.0 to 1.7, and the Cosmoserve
    and Shades of Gray runtimes).  The 1.8x versions are left out: neither

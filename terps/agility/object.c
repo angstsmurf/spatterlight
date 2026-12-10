@@ -156,7 +156,7 @@ rbool it_isweapon(int objnum)
 
 rbool it_door(int obj,word nword)
 {
-  if (aver>=AGX00) return 0; /* No doors under Magx */
+  if (agt_is_magx()) return 0; /* No doors under Magx */
   if (tdoor(obj)) return 1; /* The basic door */
   if (it_loc(obj)==loc+first_room) return 0;
   return (nword==ext_code[wdoor]);
@@ -296,7 +296,7 @@ static long contsize(integer obj)
   contloop(i,obj) {
     if (tnoun(i)) 
       net+=noun[i-first_noun].size;
-    if (aver<AGX00)  /* Under Magx, size isn't recursive */
+    if (!agt_is_magx())  /* Under Magx, size isn't recursive */
       net+=contsize(i);
   }
   return net;
@@ -360,6 +360,11 @@ int check_fit(int obj1, int obj2)
 {
   int size, weight;
   long net;
+  /* Interpreters before ME 1.56 checked a container's weight limit and
+     the size of what it already held only for the player's own load;
+     Magx deliberately leaves the weight limit unchecked. */
+  rbool checks_container_weight=(aver>AGTME155 && !agt_is_magx());
+  rbool checks_net_size=(aver>AGTME155);
 
   assert(tnoun(obj1)); /* This should have been checked earlier */
   if (obj2==LOC_WORN) obj2=LOC_PLAYER; 
@@ -372,18 +377,16 @@ int check_fit(int obj1, int obj2)
   }
 
   /* Weight */
-  if (obj2==LOC_PLAYER || (aver>AGTME155 && aver<AGX00) ) {
-    /* Pre-1.56 interpreters forgot to check this;
-       Magx deliberatly *doesn't* check this */
+  if (obj2==LOC_PLAYER || checks_container_weight) {
 
     net=noun[obj1-first_noun].weight;
-    if (aver>=AGX00) net+=contweight(obj1);
+    if (agt_is_magx()) net+=contweight(obj1);
     if (net>weight) return FIT_WEIGHT;
 
     if (obj2==LOC_PLAYER){
       if (is_within(obj1,LOC_PLAYER,0) || is_within(obj1,LOC_WORN,0)) net=0;
       net+=contweight(LOC_PLAYER);
-      if (aver>=AGX00) 
+      if (agt_is_magx()) 
 	net+=contweight(LOC_WORN); 
       if (!PURE_SIZE) net=0;
     } else {
@@ -405,11 +408,9 @@ int check_fit(int obj1, int obj2)
 
   if (obj2==LOC_PLAYER && !PURE_SIZE) return FIT_OK;
 
-  if (obj2==LOC_PLAYER || aver>AGTME155) {
-    /* Pre-ME/1.56 interpreters didn't check this except for the player's
-       inventory */
+  if (obj2==LOC_PLAYER || checks_net_size) {
     if (it_loc(obj1)==obj2 
-	|| (aver<AGX00 && is_within(obj1,obj2,0)) )
+	|| (!agt_is_magx() && is_within(obj1,obj2,0)) )
       net=0; /* Avoid double-counting */
     net+=contsize(obj2); /* Net size of contents of obj2 */
     if (net>size) return FIT_NETSIZE;
@@ -550,7 +551,7 @@ rbool visible(int item)
      (AGT 1.7 SPCTOOLS.PA4) only wants the thing in the room, carried or
      worn, so what lies in a dark room can be picked up by name.  Hiding
      it came with the Master's Edition. */
-  if (islit() || aver<=AGTCLASS)
+  if (islit() || agt_is_classic())
     return in_scope(item);
   else 
     return player_has(item);
@@ -835,7 +836,6 @@ static void rundesc(int i, descr_ptr dptr[],const char *shortdesc, int msgid)
    and descriptions indented three spaces are common.  The runtimes of
    Cosmoserve and Shades of Gray (the 1992 and 1991 releases, tried in
    DOSBox-X) list the same way.  Not 1.8x (see agt_is_classic_runtime). */
-#define CLASSIC_LISTS agt_is_classic_runtime()
 
 
 void it_describe(int dob)
@@ -864,7 +864,7 @@ void it_describe(int dob)
     /* A noun with no description of its own was described by its short
        one, which ends no line. */
     if (curr_x>0) writeln("");
-    if (CLASSIC_LISTS)
+    if (agt_is_classic_runtime())
       print_contents(dob,2);
     else {
       sysmsg(228,"Which contains:");
@@ -900,7 +900,7 @@ static char *build_position(word prp,word name)
    Edition does, for what the player carries or wears too */
 static rbool shows_position(int parent)
 {
-  return (parent!=LOC_PLAYER && parent!=LOC_WORN) || aver>=AGTME10;
+  return (parent!=LOC_PLAYER && parent!=LOC_WORN) || agt_is_me();
 }
 
 static void print_obj_where(int obj,int ind_lev,rbool sdesc_flag)
@@ -912,7 +912,7 @@ static void print_obj_where(int obj,int ind_lev,rbool sdesc_flag)
   char *t, *posstr;
 
   parent=it_loc(obj);
-  if (CLASSIC_LISTS && ind_lev>1) {
+  if (agt_is_classic_runtime() && ind_lev>1) {
     writestr(" (in the ");
     writestr(dict[it_name(parent)]);
     writestr(")");
@@ -930,7 +930,7 @@ static void print_obj_where(int obj,int ind_lev,rbool sdesc_flag)
     }
     writestr(")");
   }
-  else if (!CLASSIC_LISTS
+  else if (!agt_is_classic_runtime()
 	   && parent>=first_noun && it_invisible(parent,sdesc_flag) 
 	   && (it_name(parent)!=0 || it_adj(parent)!=0) ) {
     /* (The classic List_Contents has nothing of the kind: Cosmoserve's
@@ -981,7 +981,7 @@ static int print_obj(int obj,int ind_lev,rbool by_sdesc)
     return 0;
   else {
     s0=objname(obj); /* Must remember to rfree s before exiting */
-    if (aver>=AGTME10) {
+    if (agt_is_me()) {
       for(t=s0;isspace(*t);t++); /* Skip over initial whitespace... */
       *t=toupper(*t);  /* ...and upcase the first non-space character */
     }
@@ -1023,7 +1023,7 @@ static int list_contents(int obj,int ind_lev,rbool by_sdesc)
   contloop(i,obj) {
       int shown=print_obj(i,ind_lev,by_sdesc);
       if (shown) cnt++;
-      if (it_open(i) && (shown || !CLASSIC_LISTS))
+      if (it_open(i) && (shown || !agt_is_classic_runtime()))
 	list_contents(i,ind_lev+1,by_sdesc);
     }
   return cnt;
@@ -1043,7 +1043,7 @@ int print_contents(int obj,int ind_lev)
    WALLET. */
 int show_contents(int obj)
 {
-  return list_contents(obj,1,CLASSIC_LISTS);
+  return list_contents(obj,1,agt_is_classic_runtime());
 }
 
 

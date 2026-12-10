@@ -91,7 +91,7 @@ void klaus_setup(void)
   ks.part = 0;
   ks.save_loc = ks.restore_loc = ks.kept_loc = NO_ROOM;
   ks.restore = RESTORE_UNSAID;
-  if (aver >= AGTME10 || first_noun != 300
+  if (agt_is_me() || first_noun != 300
       || strlen(name) != 6 || strncasecmp(name, "KLAUS", 5) != 0)
     return;
   n = name[5] - '0';

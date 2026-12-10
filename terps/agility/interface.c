@@ -356,7 +356,7 @@ void writeln(const char *s)
      the game author presumably knew what they were doing, so honor their
      wishes. */
   if (par_fill_on && needfill==1)
-    if (aver>=AGX00) agt_newline();
+    if (agt_is_magx()) agt_newline();
     else savenl=1;
   else if (needfill!=2)
     agt_newline();

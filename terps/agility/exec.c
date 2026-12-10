@@ -530,7 +530,7 @@ static char  *format_line(const char *s,int context,const char *pword)
       t[i++]=*p;
   } /* End scanning loop */
 
-  if (aver<AGX00 && i>0 && t[i-1]==' ') {
+  if (!agt_is_magx() && i>0 && t[i-1]==' ') {
     /* For pre-Magx, delete trailing spaces */
     do 
       i--;
@@ -1099,7 +1099,7 @@ void newroom(void)
     save_do_look=do_look;
     if (do_look==1) look_room();
     creat_initdesc();
-    if (save_do_look==1 && aver>=AGTME10) 
+    if (save_do_look==1 && agt_is_me()) 
       list_viewable();   /* Print out picts that can be viewed here. */
     do_look=0;
 

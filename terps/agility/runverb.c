@@ -1054,7 +1054,7 @@ static int checkgram(int v,int dob,word prp, int iob, rbool redir_flag)
      object (AGT 1.7 SPECIALS.PA4), so PUSH BEHIND TREE is PUSH TREE:
      Two Ways' own solution opens its hidden path with LOOK BEHIND TREE,
      LOOK being a room synonym of PUSH there. */
-  if (prp>0 && v==VERB_PUSH && aver<=AGTCLASS && PURE_GRAMMAR) prp=0;
+  if (prp>0 && v==VERB_PUSH && agt_is_classic() && PURE_GRAMMAR) prp=0;
   if (prp>0 && !(redir_flag && syntbl[preplist[v]]==0)) 
       {
 	for(i=preplist[v];syntbl[i]!=0 && syntbl[i]!=prp;i++);
@@ -1211,7 +1211,7 @@ static rbool metacommand_cycle(int save_vb, int *p_redir_flag)
      actor_in_scope|=visible(actor); /* Set up for ActorWasPresent */
 
      clear_stack();
-     if (actor!=0 && aver<AGX00) {
+     if (actor!=0 && !agt_is_magx()) {
        if (DEBUG_AGT_CMD)
 	 debugout("*** Scanning: ANYBODY metacommands ****\n");
        if (META_END_TURN==scan_metacommand(2,vb,dobj,prep,iobj,NULL))
@@ -1541,7 +1541,7 @@ static int objcheck_cycle(rbool *success, parse_rec *act, int verbid,
   clear_stack();
   *success=1;
   supress_debug=!debug_disambig;    
-  if (actor!=0 && aver<AGX00) {
+  if (actor!=0 && !agt_is_magx()) {
     result=scan_metacommand(2,verbid,dobj,prp,iobj,NULL);
     if (result==META_END_TURN || result==META_DISAMBIG_HIT) {
       supress_debug=0;

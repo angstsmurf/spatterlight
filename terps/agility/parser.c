@@ -263,7 +263,7 @@ static int id_verb(void)
   /* Pre-Canonization of w: see if w has any built-in synonyms */
   canon_word=verb_builtin(w);
   if (canon_word!=0) {
-    if (aver<AGX00 && orig_agt_verb(w))
+    if (!agt_is_magx() && orig_agt_verb(w))
       /* In orig AGT, author-defined verbs don't override builtin syns */
       tmp=0;
     else
@@ -1041,7 +1041,9 @@ static parse_rec *parse_a_noun(void)
 
    if (ip==oip || ip==oip+1) {
 
-     /* First match the built in things... */
+     /* First match the built in things...  (aver<=AGX00 holds for every
+	version; object.c says there are no doors under Magx, so <AGX00
+	may have been meant.  No Magx game is known to test it.) */
      if ( (input[oip]==ext_code[wdoor] && aver<=AGX00)
 	   || input[oip]==ext_code[wscene]) 
        nlist=add_rec(nlist,-input[oip],0,D_INTERN);
@@ -1257,7 +1259,7 @@ static rbool rule_tell_to(void)
      named SIT, ATTACK, OPEN and ENTER for its TELL ANY TO ...
      metacommands.  And there is nothing for an actor to do with a
      word that is not a verb. */
-  if (newverb==0 || (aver<=AGTCLASS && lobj[0].info!=D_END)) {
+  if (newverb==0 || (agt_is_classic() && lobj[0].info!=D_END)) {
     ip=save_ip;
     return 0;
   }
@@ -1293,7 +1295,7 @@ static void rule_premagx_noun_as_prep(void)
   int save_ip;
   word w;
 
-  if (!(aver<AGX00 && prep==0 && lnoun[0].info!=D_END 
+  if (!(!agt_is_magx() && prep==0 && lnoun[0].info!=D_END 
 	&& lobj[0].info!=D_END))
     return;
   save_ip=ip;
@@ -1311,7 +1313,7 @@ static void rule_premagx_noun_as_prep(void)
       convert <verb> <prep> <noun>  ==>  <verb> <noun> <prep> <noun> */
 static void rule_premagx_copy_object(void)
 {
-  if (aver<AGX00 && lnoun[0].info==D_END && lobj[0].info!=D_END)
+  if (!agt_is_magx() && lnoun[0].info==D_END && lobj[0].info!=D_END)
       {       
 	rfree(lnoun);      
 	lnoun=copy_list(lobj);
