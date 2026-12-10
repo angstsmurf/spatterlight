@@ -37,7 +37,13 @@
 static char linebuff[100];
 static int lp;  /* Line pointer */
 static rbool savenl=0;
-static rbool needfill; /* Used for paragraph filling */
+/* Used for paragraph filling: how writestr() last ended a line */
+enum { FILL_NONE=0,
+       FILL_WRAPPED=1,  /* it wrapped a line */
+       FILL_SPACES=2 }; /* it wrapped only because of excess spaces,
+			   which were discarded, and has issued the
+			   new-line already */
+static rbool needfill;  /* FILL_ */
 static rbool quotemode=0; 
 
 
@@ -194,7 +200,7 @@ void agt_par(rbool b)
 {
   par_fill_on=b;
   if (b==0 && savenl) agt_newline();
-  savenl=0;needfill=0;
+  savenl=0;needfill=FILL_NONE;
 }
 
 /* This handles the various format code. They all show up after
@@ -293,9 +299,9 @@ void writestr(const char *s)
 	  while(isspace(s[i]) && s[i]!='\r') i++;
 	  lp=endmark=0;
 	}
-	needfill=1;
+	needfill=FILL_WRAPPED;
 	if (endmark==lp && s[i]==0) {
-	  needfill=2;
+	  needfill=FILL_SPACES;
 	  return; /* If only spaces left, don't print them */
 	}
       }
@@ -345,22 +351,19 @@ void writeln(const char *s)
     rfree(padstr);
   }
   writestr(s);
-  /* needfill=2 if writestr ended with a line that wrapped only
-     because of excess spaces (which have been discarded); needfill==1
-     if writestr wrapped a line for any reason */
-  /* If needfill==2, we've already issued a new-line, so don't issue a 
+  /* If FILL_SPACES, we've already issued a new-line, so don't issue a 
      second one. */
-  /* If needfill==1, set savenl rather than wrapping (writestr will
+  /* If FILL_WRAPPED, set savenl rather than wrapping (writestr will
      then decide to wrap or not depending on whether the next line starts
      with text or nontext), *unless* we are version magx, in which case
      the game author presumably knew what they were doing, so honor their
      wishes. */
-  if (par_fill_on && needfill==1)
+  if (par_fill_on && needfill==FILL_WRAPPED)
     if (agt_is_magx()) agt_newline();
     else savenl=1;
-  else if (needfill!=2)
+  else if (needfill!=FILL_SPACES)
     agt_newline();
-  needfill=0;
+  needfill=FILL_NONE;
 }
  
 

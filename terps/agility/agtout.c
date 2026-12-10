@@ -225,7 +225,7 @@ static void print_descr(char *name,descr_ptr d, int doprint)
 
 
 static void dump_attr(int t, int objnum)
-     /* t=0 for room, 1 for noun, 2 for creature */
+     /* t is an OBJ_KIND_ */
      /* objnum is the object index */
 {
   int i, line;
@@ -309,7 +309,7 @@ static void rooms_out(void)
 	       room[i].PIX_bits);
 	printf("  Autoexec=%s\n",dict[room[i].autoverb]);
       }
-      dump_attr(0,i+first_room);
+      dump_attr(OBJ_KIND_ROOM,i+first_room);
       print_descr("DESCR:",room_ptr[i],2);
       print_descr("HELP:",help_ptr[i],1);
       print_descr("SPECIAL:",special_ptr[i],1);
@@ -373,7 +373,7 @@ static void nouns_out(void)
       if (ver==3)
 	printf("  Initial=%d    Picture=%d    Related->%d\n",
 	       noun[i].initdesc,noun[i].pict,noun[i].related_name);
-      dump_attr(1,i+first_noun);
+      dump_attr(OBJ_KIND_NOUN,i+first_noun);
       print_descr("DESCR:",noun_ptr[i],2);
       print_descr("TEXT:",text_ptr[i],noun[i].readable);
       print_descr("PUSH:",push_ptr[i],noun[i].pushable);
@@ -420,7 +420,7 @@ static void creat_out(void)
       }
       if (ver==3) printf("  Initial=%d    Pict=%d\n",
 			 creature[i].initdesc,creature[i].pict);
-      dump_attr(2,i+first_creat);
+      dump_attr(OBJ_KIND_CREATURE,i+first_creat);
       print_descr("DESCR:",creat_ptr[i],2);
       print_descr("TALK:",talk_ptr[i],1);
       print_descr("ASK:",ask_ptr[i],1);

@@ -1261,9 +1261,9 @@ long lookup_objflag(int id, int t, char *ofs)
   if (id<0 || id>=oflag_cnt) return -1;
   switch (t) 
     {
-    case 0: *ofs=attrtable[id].rbit; return attrtable[id].r;
-    case 1: *ofs=attrtable[id].nbit; return attrtable[id].n; 
-    case 2: *ofs=attrtable[id].cbit; return attrtable[id].c; 
+    case OBJ_KIND_ROOM: *ofs=attrtable[id].rbit; return attrtable[id].r;
+    case OBJ_KIND_NOUN: *ofs=attrtable[id].nbit; return attrtable[id].n; 
+    case OBJ_KIND_CREATURE: *ofs=attrtable[id].cbit; return attrtable[id].c; 
     default: rprintf("INT ERROR: Invalid object type.\n");
       return -1;
     }
@@ -1274,9 +1274,9 @@ long lookup_objprop(int id, int t)
   if (id<0 || id>=oprop_cnt) return -1;
   switch (t) 
     {
-    case 0: return proptable[id].r;
-    case 1: return proptable[id].n;
-    case 2: return proptable[id].c;
+    case OBJ_KIND_ROOM: return proptable[id].r;
+    case OBJ_KIND_NOUN: return proptable[id].n;
+    case OBJ_KIND_CREATURE: return proptable[id].c;
     default: rprintf("INT ERROR: Invalid object type.\n");
       return -1;
     }
@@ -1286,9 +1286,9 @@ int num_oattrs(int t, rbool isflag)
 {
   switch(t) 
     {
-    case 0: return isflag ? num_rflags : num_rprops;
-    case 1: return isflag ? num_nflags : num_nprops;
-    case 2: return isflag ? num_cflags : num_cprops;
+    case OBJ_KIND_ROOM: return isflag ? num_rflags : num_rprops;
+    case OBJ_KIND_NOUN: return isflag ? num_nflags : num_nprops;
+    case OBJ_KIND_CREATURE: return isflag ? num_cflags : num_cprops;
     default: rprintf("INT ERROR: Invalid object type.\n");
         return 0;
     }
@@ -1324,9 +1324,9 @@ rbool have_objattr(rbool prop,integer obj,int id)
   int t;
   char ofs;
 
-  if (troom(obj)) t=0;
-  else if (tnoun(obj)) t=1;
-  else if (tcreat(obj)) t=2;
+  if (troom(obj)) t=OBJ_KIND_ROOM;
+  else if (tnoun(obj)) t=OBJ_KIND_NOUN;
+  else if (tcreat(obj)) t=OBJ_KIND_CREATURE;
   else return 0;
   if (prop)
     return (lookup_objprop(id,t)>=0);
@@ -1342,9 +1342,9 @@ rbool op_objflag(int op, integer obj, int id)
   int t, firstobj;
   char ofs;
 
-  if (troom(obj)) {t=0;firstobj=first_room;}
-  else if (tnoun(obj)) {t=1;firstobj=first_noun;}
-  else if (tcreat(obj)) {t=2;firstobj=first_creat;}
+  if (troom(obj)) {t=OBJ_KIND_ROOM;firstobj=first_room;}
+  else if (tnoun(obj)) {t=OBJ_KIND_NOUN;firstobj=first_noun;}
+  else if (tcreat(obj)) {t=OBJ_KIND_CREATURE;firstobj=first_creat;}
   else return 0;
 
   index=calcindex(obj,firstobj,num_oattrs(t,1),lookup_objflag(id,t,&ofs));
@@ -1358,9 +1358,9 @@ long op_objprop(int op, int obj, int id, long val)
   /* op: OBJPROP_GET or OBJPROP_SET */
   int index, t, firstobj;
 
-  if (troom(obj)) {t=0;firstobj=first_room;}
-  else if (tnoun(obj)) {t=1;firstobj=first_noun;}
-  else if (tcreat(obj)) {t=2;firstobj=first_creat;}
+  if (troom(obj)) {t=OBJ_KIND_ROOM;firstobj=first_room;}
+  else if (tnoun(obj)) {t=OBJ_KIND_NOUN;firstobj=first_noun;}
+  else if (tcreat(obj)) {t=OBJ_KIND_CREATURE;firstobj=first_creat;}
   else return 0;
 
   index=calcindex(obj,firstobj,num_oattrs(t,0),lookup_objprop(id,t));

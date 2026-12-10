@@ -931,6 +931,8 @@ int verb_authorsyn(word);
 void addsyn(word);
 
 /* Commands to manipulate object flags */
+/* The kind of object, as the ObjFlag and ObjProp tables index it */
+enum { OBJ_KIND_ROOM=0, OBJ_KIND_NOUN=1, OBJ_KIND_CREATURE=2 };
 long objextsize(char op);
 enum { OBJPROP_SET=1, OBJPROP_GET=2 };  /* op_objprop's op */
 long op_objprop(int op, int obj, int propid, long val);
