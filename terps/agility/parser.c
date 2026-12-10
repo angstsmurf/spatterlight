@@ -1057,12 +1057,12 @@ static parse_rec *parse_a_noun(void)
        nlist=add_rec(nlist,last_it,0,D_PRO);
      else if (input[oip]==ext_code[wthey] || input[oip]==ext_code[wthem])
        nlist=add_rec(nlist,last_they,0,D_PRO);
-     else for (i=0;i<10;i++)    /* Match direction names */
-       if (input[oip]==syntbl[auxsyn[i]]) 
-	 nlist=add_rec(nlist,-syntbl[auxsyn[i]],0,D_INTERN);
      else if (input[oip]==ext_code[weveryone] || 
 	      input[oip]==ext_code[weverybody])
        nlist=add_rec(nlist,-ext_code[weverybody],0,D_INTERN);
+     else for (i=0;i<10;i++)    /* Match direction names */
+       if (input[oip]==syntbl[auxsyn[i]]) 
+	 nlist=add_rec(nlist,-syntbl[auxsyn[i]],0,D_INTERN);
 
      /* Next look for number word matches */
      /* A number that is also an object's name or synonym names that
