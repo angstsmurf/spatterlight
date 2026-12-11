@@ -1207,7 +1207,6 @@ void set_internal_buffer(void *p);
 /*   The low-level file routines                                       */
 /* ------------------------------------------------------------------- */
 
-extern const char *extname[]; /* The extension of each filetype */
 
 fc_type init_file_context(const char *game_name, filetype ft);
 /* This sets up the filename system, based around a game with name
@@ -1241,7 +1240,7 @@ void textrewind(genfile f);
 
 
 const char *game_base(fc_type fc);   /* File name, no folder or extension */
-const char *game_folder(fc_type fc); /* Folder with separator; static */
+const char *game_folder(fc_type fc); /* Folder with separator; kept until the next call */
 char *read_whole_file(FILE *f, long max, long *len); /* rmalloc'd or NULL */
 char *game_folder_read(fc_type fc, const char *file, long *len);
 

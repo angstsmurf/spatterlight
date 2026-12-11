@@ -23,31 +23,40 @@
 /*----------------------------------------------------------------------*/
 /*  Filetype Data                                                       */
 /*----------------------------------------------------------------------*/
-const char *extname[]={
-  "", 
-  DA1, DA2, DA3, DA4, DA5, DA6, DSS,
-  pHNT, pOPT, pTTL, 
-  pSAV, pSCR, pLOG,
-  pAGX, pINS, pVOC, pCFG,
-  pAGT, pDAT, pMSG, pCMD, pSTD, AGTpSTD};
+/* For each filetype, in enum order: its extension, and the fopen modes
+   to read and to write it. A NULL write mode is never written. */
+static const struct {
+  const char *ext, *readmode, *writemode;
+} ftinfo[]={
+  {"",     "rb",NULL},  /* fNONE */
+  {DA1,    "rb",NULL}, {DA2,"rb",NULL}, {DA3,"rb",NULL}, {DA4,"rb",NULL},
+  {DA5,    "rb",NULL}, {DA6,"rb",NULL}, {DSS,"rb",NULL},
+  {pHNT,   "rb",NULL}, {pOPT,"rb",NULL}, {pTTL,"rb",NULL},
+  {pSAV,   "rb","wb"},
+  {pSCR,   "r", "a"},   /* Written with "w" in batch and test modes */
+  {pLOG,   "r", "w"},
+  {pAGX,   "rb","wb"},
+  {pINS,   "rb",NULL}, {pVOC,"rb",NULL}, {pCFG,"rb",NULL},
+  {pAGT,   "rb",NULL}, {pDAT,"rb",NULL}, {pMSG,"rb",NULL},
+  {pCMD,   "rb",NULL}, {pSTD,"rb",NULL},
+  {AGTpSTD,"rb",NULL}   /* fAGT_STD */
+};
+_Static_assert(sizeof(ftinfo)/sizeof(ftinfo[0])==fAGT_STD+1,
+	       "ftinfo needs an entry for each filetype");
+
+#define extname(ft) (ftinfo[ft].ext)
 
 /* This returns the options to use when opening the given file type */
 /* rw is true if we are writing, false if we are reading. */
 static const char *filetype_info(filetype ft, rbool rw)
 {
-  if (ft<fTTL) return "rb";
-  if (ft==fAGX) return rw ? "wb" : "rb";
-  if (ft==fSAV) return (rw ? "wb" : "rb");
-  if (ft==fTTL || ft==fINS || ft==fVOC) return  "rb";
-  if (ft>=fCFG) return "rb";
-  if (ft==fSCR) {
-    if (rw) 
-      return (BATCH_MODE || make_test) ? "w" : "a";
-    else return "r";
-  }
-  if (ft==fLOG) return rw ? "w" : "r";
-  fatal("INTERNAL ERROR: Invalid filetype.");
-  return NULL;
+  if (ft<fNONE || ft>fAGT_STD)
+    fatal("INTERNAL ERROR: Invalid filetype.");
+  if (!rw) return ftinfo[ft].readmode;
+  if (ft==fSCR && (BATCH_MODE || make_test)) return "w";
+  if (ftinfo[ft].writemode==NULL)
+    fatal("INTERNAL ERROR: Writing a read-only filetype.");
+  return ftinfo[ft].writemode;
 }
 
 
@@ -118,9 +127,9 @@ static int search_for_ext(const char *name, filetype base_ft,
   if (len==0) return 0;
   for(t=fNONE+1;t<=fSTD;t++) 
     if (compat_ext(t,base_ft)) {
-      xlen=strlen(extname[t]);
+      xlen=strlen(extname(t));
       if (xlen==0 || xlen>len) continue;
-      if (fnamecmp(name+len-xlen,extname[t])==0)
+      if (fnamecmp(name+len-xlen,extname(t))==0)
 	{
 	  *pft=t;
 	  return xlen;
@@ -136,28 +145,18 @@ static int search_for_ext(const char *name, filetype base_ft,
    then extrac the root. */
 static char *extract_piece(const char *name, int extlen, rbool isext)
 {
-  char *root;
-  int len, xlen;
-  rbool first;  /* If true, extract from beginning; if false, extract
-		   from end */
+  char *piece;
+  int rootlen, len;
+  const char *start;
 
-  len=strlen(name)-extlen;
-  xlen=extlen;
-  if (isext) {
-    int tmp;
-    tmp=len; len=xlen; xlen=tmp;
-  }
+  rootlen=strlen(name)-extlen;
+  start=isext ? name+rootlen : name;
+  len=isext ? extlen : rootlen;
   if (len==0) return NULL;
-  root=rmalloc((len+1)*sizeof(char));
-  first=isext ? 0 : 1;
-  if (first) {
-    memcpy(root,name,len);
-    root[len]=0;
-  } else {
-    memcpy(root,name+xlen,len);
-    root[len]=0;
-  }
-  return root;
+  piece=rmalloc(len+1);
+  memcpy(piece,start,len);
+  piece[len]=0;
+  return piece;
 }
 
 
@@ -172,7 +171,7 @@ char *formal_name(fc_type fc, filetype ft)
     return rstrdup(fc->shortname);
   if (ft==fAGT_STD)
     return rstrdup(AGTpSTD);
-  return assemble_filename("",fc->shortname,extname[ft]);
+  return assemble_filename("",fc->shortname,extname(ft));
 }
 
 
@@ -278,7 +277,7 @@ static genfile findread(file_context_rec *fc, filetype ft)
   if (ft==fAGX || ft==fNONE)  /* Try opening w/o added extension */
     f=try_open_file(fc->shortname,fc->ext,filetype_info(ft,0));
   if (f==NULL)
-    f=try_open_file(fc->shortname,extname[ft],filetype_info(ft,0));
+    f=try_open_file(fc->shortname,extname(ft),filetype_info(ft,0));
   return f;
 }
 
@@ -287,6 +286,17 @@ static genfile findread(file_context_rec *fc, filetype ft)
 /*  File IO Routines                                                    */
 /*----------------------------------------------------------------------*/
 
+/* "Cannot open file NAME: REASON.", rmalloc'd, for the errno given */
+static char *cannot_open(const char *name, int err)
+{
+  const char *s=strerror(err);
+  size_t size=30+strlen(name)+strlen(s);
+  char *msg=rmalloc(size);
+
+  snprintf(msg,size,"Cannot open file %s: %s.",name,s);
+  return msg;
+}
+
 genfile readopen(fc_type fc, filetype ft, char **errstr)
 {
   genfile f;
@@ -294,12 +304,10 @@ genfile readopen(fc_type fc, filetype ft, char **errstr)
   *errstr=NULL;
   f=findread(fc,ft);
   if (f==NULL) {
-    const char *s, *t;
-    s=strerror(errno);
-    t=formal_name(fc,ft);
-    size_t strsize = 30+strlen(t)+strlen(s);
-    *errstr=rmalloc(strsize);
-    snprintf(*errstr, strsize, "Cannot open file %s: %s.",t,s);
+    int err=errno;
+    char *t=formal_name(fc,ft);
+    *errstr=cannot_open(t,err);
+    rfree(t);
   }
   return f;
 }
@@ -327,15 +335,10 @@ genfile writeopen(fc_type fc, filetype ft,
   *errstr=NULL;
   name=NULL;
 
-  name=assemble_filename(NULL,fc->shortname,extname[ft]);
+  name=assemble_filename(NULL,fc->shortname,extname(ft));
   f=fopen(name,filetype_info(ft,1));
-  if (f==NULL) {
-    const char *s;
-    s=strerror(errno);
-    size_t stringlength=30+strlen(name)+strlen(s);
-    *errstr=rmalloc(stringlength);
-    snprintf(*errstr,stringlength,"Cannot open file %s: %s.",name,s);
-  }
+  if (f==NULL)
+    *errstr=cannot_open(name,errno);
   if (pfileid==NULL)
     rfree(name);
   else 
@@ -452,21 +455,18 @@ const char *game_base(fc_type fc)
 }
 
 /* The game's folder, with its separator; "" for the current folder.  The
-   result is a static buffer. */
+   result is kept until the next call. */
 const char *game_folder(fc_type fc)
 {
-  static char folder_buf[1024];
+  static char *folder_buf = NULL;
   const char *name = fc->shortname;
-  size_t n;
+  size_t n = 0;
 
-  folder_buf[0] = 0;
-  if (name != NULL) {
-    n = game_base(fc) - name;
-    if (n < sizeof folder_buf) {
-      memcpy(folder_buf, name, n);
-      folder_buf[n] = 0;
-    }
-  }
+  if (name != NULL) n = game_base(fc) - name;
+  rfree(folder_buf);
+  folder_buf = rmalloc(n + 1);
+  if (n > 0) memcpy(folder_buf, name, n);
+  folder_buf[n] = 0;
   return folder_buf;
 }
 
