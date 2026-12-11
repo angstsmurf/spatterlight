@@ -101,6 +101,15 @@ static const char *const jinxter_st_pictures[] = {
 	"18", "19", "1A", "1B", "1C",
 };
 
+/* The original disk has numbers for names (see own_disk_files()), picture
+   n in file n + 2. File 7, picture 5's, is the second part of the
+   program, and 9, 20 and 27 are as missing as on the cracked disk. */
+static const char *const jinxter_st_disk_pictures[] = {
+	"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14",
+	"15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
+	"27", "28", "29", "30",
+};
+
 /* Jinxter 1.2 for the Macintosh. Here the machine's side is not all in
    the program: for files and to end, it calls the application that loaded
    it, through a table it was given. Those calls are replaced whole. */
@@ -707,6 +716,13 @@ const struct m68k_game m68k_games[] = {
 	  jinxter_st_patches, LDR_COUNT(jinxter_st_patches),
 	  jinxter_st_pictures, LDR_COUNT(jinxter_st_pictures),
 	  .packed = PACK_NONE, .title_picture = "1D", .title_palettes = 0x2CB18 },
+	/* The original disk, laid out as Corruption's (.stx) */
+	{ LDR_JINXTER, ATARI_ST, "1", 90258,
+	  0xB074, 0x701C, 0x701C - 0x53E, 0x701C - 0x6484, 0x701C + 0x2C8E, 1, 0,
+	  jinxter_st_patches, LDR_COUNT(jinxter_st_patches),
+	  jinxter_st_disk_pictures, LDR_COUNT(jinxter_st_disk_pictures),
+	  .back = "7", .back_size = 77592, .packed = PACK_HUFFMAN, .title_picture = "31",
+	  .title_palettes = 0x2CB18 },
 	{ LDR_JINXTER, MAC, "jinxter.ovr", 182140,
 	  0xA9CA, 0x701C, 0x701C - 0x86C, 0x701C - 0x672C, 0x701C + 0x2882, 2, 0x701C - 0x6706,
 	  jinxter_mac_patches, LDR_COUNT(jinxter_mac_patches),

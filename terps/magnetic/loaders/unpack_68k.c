@@ -13,8 +13,12 @@
 /* The program of that disk is Huffman coded: the number of the tree's
    root, the length of what comes out, a tree of 256 nodes, the bits. A
    node is two words, where to go for a 1 and for a 0: a node's number,
-   or a byte with 0x100 added. Frees what it is given. */
+   or a byte with 0x100 added. The code of Jinxter's last byte ends a bit
+   past the end of the file, where the ST reads whatever is behind it;
+   up to a byte of zeros is read there, which gives the byte the cracked
+   copy has. Frees what it is given. */
 #define TREE_NODES 256
+#define PAST_END 8
 
 type8 *unpack_68k_program(type8 *packed, type32 *length)
 {
@@ -28,9 +32,9 @@ type8 *unpack_68k_program(type8 *packed, type32 *length)
 		size = (size - 6 - 4 * TREE_NODES) * 8;
 		while (at < out_size)
 		{
-			for (node = be16(packed); node < TREE_NODES && bit < size; bit++)
+			for (node = be16(packed); node < TREE_NODES && bit < size + PAST_END; bit++)
 				node = be16(tree + 4 * node +
-					(bits[bit / 8] & (0x80 >> bit % 8) ? 0 : 2)) & 0x1FF;
+					(bit < size && bits[bit / 8] & (0x80 >> bit % 8) ? 0 : 2)) & 0x1FF;
 			if (node < TREE_NODES)
 				break;
 			out[at++] = (type8)node;

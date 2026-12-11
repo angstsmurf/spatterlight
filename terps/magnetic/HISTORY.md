@@ -456,7 +456,24 @@ marked *(unverified)* are guesses to be checked first.
     pictures (5, 9, 20, 27) are missing from it and its game doesn't ask
     for them. `JinxterAmiga.rec` wins with text equal to the Amiga's but
     for trailing spaces and those pictures. Manifest: `jinxter-st-tuc`.
-    An uncracked ST disk is untested and may not match the patch bytes.
+    - **The original ST disk, done 2026-12-11** (`Jinxter Rainbird Magnetic
+      scrolls.STX`, Pasti): the "own disk" layout of Corruption and Fish!,
+      tracks 79 down to 1 of five 1024-byte sectors. File 1 is the Huffman
+      coded program (stage 1, at the end of track 0's `GAME.TOS`, decodes
+      it the same way), file 7 the back part (`.back`), files 2..30
+      pictures 00..1C and 31 the title. Unpacked and joined, it is
+      `JINXTER.REL` but for 343 bytes: the crack's GEMDOS file loading in
+      place of the FDC code at 0x3552..0x3708, a BNE made BRA at 0xB452,
+      a word at 0x96EE and four values the running game had set at
+      0xAB5..0xBAD. Every patch's bytes match, and `JinxterAmiga.rec`
+      plays the same transcript as on the crack. The last byte's code
+      runs one bit past the end of file 1, so `unpack_68k_program()`
+      reads up to a byte of zeros there (a zero gives the crack's byte).
+      Pictures: the STX has 0x19, which the crack lost (its FAT names the
+      file `1@`), and correct 0E, 12 and 13, which the crack has damaged
+      (3 KB of 0E, one bit each in the others); track 25, under 0E, is
+      the long protection track and its dithered data had looked like a
+      test pattern. Manifest: `jinxter-st`.
     - **ST title pictures, done 2026-11-29**: every ST game shows a title
       the game itself never asks for (Jinxter `1D`, Pawn `EQ.DAT` or `32`,
       Guild `31`, Corruption `28`, Fish! `29`). Its header palette is a

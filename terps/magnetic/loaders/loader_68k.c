@@ -39,9 +39,14 @@
  * and the ST's screen, keyboard and disk code where the Amiga's was. Its
  * loader (JINXTER.TOS) reads the whole file to memory and jumps to its
  * first byte, and the program has data behind the text its header counts,
- * so there the whole file is kept. The one ST disk seen is a cracked copy
- * with four of its thirty pictures (5, 9, 20 and 27) missing and the game
- * changed not to ask for them; an original may not match the patches.
+ * so there the whole file is kept. That is a cracked copy's. The original
+ * disk is laid out as Corruption's (below): the program Huffman coded in
+ * file 1 and its back part, the program's last 0x12F18 bytes, in file 7.
+ * The ST code is the same once unpacked, but for the disk loader and a
+ * few bytes, and the crack's patches fit it. Neither disk has pictures 5,
+ * 9, 20 and 27, which the game never shows; the crack has lost 25 as well
+ * (its directory names the file "1@") and has bad bytes in 14, 18 and 19,
+ * where the original's are right.
  *
  * The pictures are files of their own, j3 to j30 and J73 on the Amiga,
  * each exactly one picture of a MaPi file, which is where that format

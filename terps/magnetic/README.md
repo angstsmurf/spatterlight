@@ -71,7 +71,7 @@ them; each loader's header says more):
   Guild of Thieves for the Amiga (.adf) and the Atari ST (.stx), The
   Pawn for the Amiga (.adf), the Atari ST (.st or .stx) and the
   Macintosh, Myth for the Amiga (.adf), and Jinxter as it was before
-  Magnetic Windows for the Amiga (.adf), the Atari ST (.st or .msa) and
+  Magnetic Windows for the Amiga (.adf), the Atari ST (.st, .msa or .stx) and
   the Macintosh (a disk image, .dsk, .img or .image, or the game's .ovr
   file with its .pic file beside it). These carry no story for an
   interpreter: the game is 68000 code in one program with the machine's
