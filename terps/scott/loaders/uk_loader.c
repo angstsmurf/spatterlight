@@ -32,15 +32,9 @@
 
 #include "uk_loader.h"
 
-/* Number of 16-bit words in a game file header */
-#define HEADER_WORDS 15
-
 /* Number of system message strings stored in the game file */
 #define NUM_OLD_STYLE_SYSMESS 40
 #define NUM_HOWARTH_SYSMESS 45
-
-/* The raw header words of the game file being loaded */
-int header[24];
 
 /* Byte signatures used to locate the dictionary in a game file.
    Each entry pairs a dictionary format with a short sequence of bytes
@@ -111,15 +105,14 @@ DictionaryType GetId(const uint8_t *data, size_t dataLen, size_t *offset)
     return NOT_A_GAME;
 }
 
-/* Read HEADER_WORDS little-endian 16-bit values from ptr into the global
-   header[].
+/* Read HEADER_WORDS little-endian 16-bit values from ptr into out.
    Returns a pointer to the last byte read (ptr + 29). */
-uint8_t *ReadHeader(uint8_t *ptr)
+uint8_t *ReadHeader(uint8_t *ptr, int out[HEADER_WORDS])
 {
     int i, value;
     for (i = 0; i < HEADER_WORDS; i++) {
         value = READ_LE_UINT16(ptr);
-        header[i] = value;
+        out[i] = value;
         ptr += 2;
     }
     return ptr - 1;
@@ -338,10 +331,10 @@ static void LoadVectorData(const GameInfo *info, uint8_t *ptr)
 
 /* Validate a parsed header against the expected GameInfo values and
    populate the global GameHeader. Returns 0 on any mismatch. */
-static int ValidateAndApplyHeader(const GameInfo *info, const Header *hdr,
+static int ValidateAndApplyHeader(const GameInfo *info, int *raw, const Header *hdr,
                                   size_t offset)
 {
-    PrintHeaderInfo(header, hdr);
+    PrintHeaderInfo(raw, hdr);
 
     if (hdr->NumItems != info->number_of_items || hdr->NumActions != info->number_of_actions ||
         hdr->NumWords != info->number_of_words || hdr->NumRooms != info->number_of_rooms ||
@@ -380,13 +373,14 @@ static int LoadGameHeader(const GameInfo *info, int dict_start,
     if (*ptr == NULL)
         return 0;
 
-    ReadHeader(*ptr);
+    int raw[HEADER_WORDS];
+    ReadHeader(*ptr, raw);
 
     Header hdr;
-    if (!ParseHeader(header, info->header_style, &hdr))
+    if (!ParseHeader(raw, info->header_style, &hdr))
         return 0;
 
-    return ValidateAndApplyHeader(info, &hdr, *offset);
+    return ValidateAndApplyHeader(info, raw, &hdr, *offset);
 }
 
 /* Read room exit connections from binary data: one byte per exit,

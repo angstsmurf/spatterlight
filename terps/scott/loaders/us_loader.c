@@ -105,7 +105,8 @@ static uint8_t *LoadHeader(uint8_t *ptr, size_t length, GameInfo info, int dict_
     if (ptr == NULL || ptr + 30 > data + length)
         return NULL;
 
-    ptr = ReadHeader(ptr);
+    int header[HEADER_WORDS];
+    ptr = ReadHeader(ptr, header);
 
     ParseHeader(header, US_HEADER, &hdr);
     PrintHeaderInfo(header, &hdr);

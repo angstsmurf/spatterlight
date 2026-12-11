@@ -24,14 +24,15 @@ int SeekIfNeeded(int expected_start, size_t *offset, uint8_t **ptr);
 GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int dict_start);
 DictionaryType GetId(const uint8_t *data, size_t datasize, size_t *offset);
 int FindCode(const uint8_t *data, size_t datasize, const char *pattern, int patternLen);
-uint8_t *ReadHeader(uint8_t *ptr);
+/* The number of 16-bit words of a raw header */
+#define HEADER_WORDS 15
+
+uint8_t *ReadHeader(uint8_t *ptr, int out[HEADER_WORDS]);
 int ParseHeader(int *h, HeaderType type, Header *out);
 void PrintHeaderInfo(int *h, const Header *hdr);
 uint8_t *SeekToPos(int offset);
 
 int ReadRoomExits(uint8_t **ptr, int num_rooms, const uint8_t *endptr);
 int ReadItemLocations(uint8_t **ptr, int num_items, const uint8_t *endptr);
-
-extern int header[];
 
 #endif /* uk_loader_h */
