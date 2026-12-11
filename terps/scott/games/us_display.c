@@ -85,54 +85,6 @@ static int DrawUSImage(USImage *image)
     }
 }
 
-/* Draw images for all items the player is currently carrying.
-   Iterates the image list in forward order (low index to high). */
-static void DrawInventoryImages(void)
-{
-    USImage *image = USImages;
-    if (image != NULL) {
-        do {
-            if ((image->usage == IMG_INV_OBJ || image->usage == IMG_INV_AND_ROOM_OBJ) &&
-                image->index <= GameHeader.NumItems &&
-                Items[image->index].Location == CARRIED) {
-                DrawUSImage(image);
-            }
-            image = image->next;
-        } while (image != NULL);
-    }
-}
-
-static void DrawRoomObjectImages(void)
-{
-    /* We must draw the object images like this, from highest index
-       to lowest, to match the original and not get too many
-       weird results where objects are partially covered by
-       stuff which ought to be behind them.
-       (While the images on the inventory screen are drawn in the
-       opposite order.) */
-    for (int i = GameHeader.NumItems; i >= 0; i--) {
-        if (Items[i].Location == MyLoc) {
-            DrawUSRoomObject(i);
-        }
-    }
-}
-
-/* Find and draw the room image matching the given room number.
-   Returns 1 on success, 0 if no matching image was found. */
-int DrawUSRoom(int room)
-{
-    USImage *image = USImages;
-    if (image != NULL) {
-        do {
-            if (image->usage == IMG_ROOM && image->index == room) {
-                return DrawUSImage(image);
-            }
-            image = image->next;
-        } while (image != NULL);
-    }
-    return 0;
-}
-
 /* Rooms and items of the US games that get overlays */
 enum {
     HULK_ITEM_LARGE_HOLE = 14, /* Two items, 14 and 15 */
@@ -160,6 +112,66 @@ enum {
     RTPI_ITEM_DOCK = 32, /* DESTROYED at night */
 };
 
+/* Whether an image of this use can be shown where an image of the wanted
+   use is: an image that is both an inventory and a room object image does
+   for either. */
+static int ImageServesAs(USImageType usage, USImageType wanted)
+{
+    if (usage == wanted)
+        return 1;
+    return usage == IMG_INV_AND_ROOM_OBJ && (wanted == IMG_ROOM_OBJ || wanted == IMG_INV_OBJ);
+}
+
+/* The first image in the list for this index and use, or NULL */
+static USImage *FindUSImage(USImageType usage, int index)
+{
+    for (USImage *image = USImages; image != NULL; image = image->next)
+        if (image->index == index && ImageServesAs(image->usage, usage))
+            return image;
+    return NULL;
+}
+
+/* Return to Pirate's Isle: at sea at night, with the floodlights off or
+   their battery flat, it really is dark */
+static int RTPIIsDark(void)
+{
+    return Items[RTPI_ITEM_DOCK].Location == DESTROYED && (!TestBitFlag(29) || CurrentCounter <= 0);
+}
+
+/* Draw images for all items the player is currently carrying.
+   Iterates the image list in forward order (low index to high). */
+static void DrawInventoryImages(void)
+{
+    for (USImage *image = USImages; image != NULL; image = image->next)
+        if (ImageServesAs(image->usage, IMG_INV_OBJ) &&
+            image->index <= GameHeader.NumItems &&
+            Items[image->index].Location == CARRIED)
+            DrawUSImage(image);
+}
+
+static void DrawRoomObjectImages(void)
+{
+    /* We must draw the object images like this, from highest index
+       to lowest, to match the original and not get too many
+       weird results where objects are partially covered by
+       stuff which ought to be behind them.
+       (While the images on the inventory screen are drawn in the
+       opposite order.) */
+    for (int i = GameHeader.NumItems; i >= 0; i--) {
+        if (Items[i].Location == MyLoc) {
+            DrawUSRoomObject(i);
+        }
+    }
+}
+
+/* Find and draw the room image matching the given room number.
+   Returns 1 on success, 0 if no matching image was found. */
+int DrawUSRoom(int room)
+{
+    USImage *image = FindUSImage(IMG_ROOM, room);
+    return image != NULL && DrawUSImage(image);
+}
+
 /* Draw a "fuzzy" (blurred/distorted) version of the room image for
    Return to Pirate's Isle. Used when the player's vision is impaired
    (not wearing corrective lenses). Suppressed when it's truly dark
@@ -168,7 +180,7 @@ int DrawFuzzyRoom(int room)
 {
     /* If at sea at night, and floodlights are off or battery is out, don't
        draw fuzzy image (because it really is dark) */
-    if (Items[RTPI_ITEM_DOCK].Location == DESTROYED && (!TestBitFlag(29) || CurrentCounter <= 0))
+    if (RTPIIsDark())
         return 0;
     /* Bitflag 2 is set while we cannot see clearly: the glasses are off or
        lost, the face mask is off or full of water, or the silt is stirred
@@ -177,34 +189,17 @@ int DrawFuzzyRoom(int room)
     if (!TestBitFlag(2))
         return 0;
 
-    USImage *image = USImages;
-    if (image != NULL) {
-        do {
-            if (image->usage == IMG_ROOM && image->index == room) {
-                return DrawFuzzyRTPIImage(image);
-            }
-            image = image->next;
-        } while (image != NULL);
-    }
-    return 0;
+    USImage *image = FindUSImage(IMG_ROOM, room);
+    return image != NULL && DrawFuzzyRTPIImage(image);
 }
 
 /* Find and draw the object image for a given item index as it appears
    in the current room. Searches for images tagged as room objects. */
 void DrawUSRoomObject(int item)
 {
-    USImage *image = USImages;
-    if (image != NULL) {
-        do {
-            if ((image->usage == IMG_ROOM_OBJ ||
-                image->usage == IMG_INV_AND_ROOM_OBJ) &&
-                image->index == item) {
-                DrawUSImage(image);
-                return;
-            }
-            image = image->next;
-        } while (image != NULL);
-    }
+    USImage *image = FindUSImage(IMG_ROOM_OBJ, item);
+    if (image != NULL)
+        DrawUSImage(image);
 }
 
 /* The room image to show for the current location. The US disk releases
@@ -297,9 +292,8 @@ static void DrawGameSpecificOverlays(void)
 
             /* If it is night and we are out of battery, just make the image
                black by clearing the VDP */
-            if (Items[RTPI_ITEM_DOCK].Location == DESTROYED && (!TestBitFlag(29) || CurrentCounter <= 0)) {
+            if (RTPIIsDark())
                 ClearVDP();
-            }
 
             break;
         default:
