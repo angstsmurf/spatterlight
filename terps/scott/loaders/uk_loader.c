@@ -147,95 +147,21 @@ static int SanityCheckHeader(void)
 
 /* Append c to the dictionary word being built, leaving room for the
    terminating zero */
-static void AddDictionaryChar(char *dictword, int *charindex, char c)
-{
-    if (*charindex < 31)
-        dictword[(*charindex)++] = c;
-}
-
-/* Parse the dictionary from a binary game file into the global Verbs[]
-   and Nouns[] arrays. Handles three encoding schemes:
-   - Compressed/C64: first letter case indicates synonym ('*' prefix)
-   - Localized (non-English): high bit on first byte = new word
-   - Uncompressed: NUL-separated words, '*' = synonym marker
-   A byte > 127 terminates the dictionary. */
+/* Read the dictionary into Verbs[] and Nouns[], verbs first. The
+   compressed and C64 dictionaries mark a new word with a lower-case
+   first letter, the localized ones with the high bit of the first byte,
+   and the rest with '*' before a synonym. */
 static uint8_t *ReadDictionary(const GameInfo *info, uint8_t *ptr)
 {
-    int wl = info->word_length;
-    if (wl < 1 || wl > 30)
+    SynonymMarking marking = SYNONYM_STAR;
+    if (info->dictionary == FOUR_LETTER_COMPRESSED || info->dictionary == GERMAN_C64 || info->dictionary == SPANISH_C64)
+        marking = SYNONYM_LOWER_CASE_IS_NEW;
+    else if (info->subtype == LOCALIZED)
+        marking = SYNONYM_HIGH_BIT_IS_NEW;
+    ptr = ReadWordLists(ptr, entire_file + file_length, info->word_length,
+        info->number_of_verbs, info->number_of_nouns, VERBS_FIRST, marking);
+    if (ptr == NULL)
         Fatal("Bad word length");
-    char dictword[32];
-    char c = 0;
-    int charindex = 0;
-    uint8_t *endptr = entire_file + file_length;
-
-    int nv = info->number_of_verbs;
-    int nn = info->number_of_nouns;
-
-    for (int i = 0; i < info->number_of_words + 2; i++) {
-        Verbs[i] = DatabasePlaceholder;
-        Nouns[i] = DatabasePlaceholder;
-    }
-
-    for (int wordnum = 0; wordnum <= nv + nn; wordnum++) {
-        int restarts = 0;
-        for (int i = 0; i < wl; i++) {
-            if (ptr >= endptr)
-                return ptr;
-            c = *(ptr++);
-
-            if (info->dictionary == FOUR_LETTER_COMPRESSED || info->dictionary == GERMAN_C64 || info->dictionary == SPANISH_C64) {
-                if (charindex == 0) {
-                    if (c >= 'a')
-                        c = toupper(c);
-                    else if (c != '.' && c != 0)
-                        AddDictionaryChar(dictword, &charindex, '*');
-                }
-                AddDictionaryChar(dictword, &charindex, c);
-            } else if (info->subtype == LOCALIZED) {
-                if (charindex == 0) {
-                    if (c & 0x80)
-                        c = c & 0x7f;
-                    else if (c != '.')
-                        AddDictionaryChar(dictword, &charindex, '*');
-                }
-                AddDictionaryChar(dictword, &charindex, c);
-            } else {
-                if (c == 0 && charindex == 0) {
-                    if (ptr >= endptr)
-                        return ptr;
-                    c = *(ptr++);
-                }
-                if (c != ' ' && charindex > 0 && dictword[charindex - 1] == ' ') {
-                    i--;
-                    charindex--;
-                }
-                if (c == '*') {
-                    charindex = 0;
-                    i = -1;
-                    if (++restarts > wl)
-                        break;
-                }
-                AddDictionaryChar(dictword, &charindex, c);
-            }
-        }
-        dictword[charindex] = 0;
-
-        char *word = MemStrndup(dictword, charindex);
-        if (wordnum < nv) {
-            Verbs[wordnum] = word;
-            debug_print("Verb %d: \"%s\"\n", wordnum, word);
-        } else {
-            Nouns[wordnum - nv] = word;
-            debug_print("Noun %d: \"%s\"\n", wordnum - nv, word);
-        }
-
-        if (c > 127)
-            return ptr;
-
-        charindex = 0;
-    }
-
     return ptr;
 }
 

@@ -265,99 +265,6 @@ static int LoadRTPIGraphicsFromDSK(const uint8_t *dsk, size_t size, const ti99_d
     return 1;
 }
 
-/* Sanity bound for word_length to prevent runaway parsing if the
-   header value is bogus. */
-#define RTPI_DICT_MAX_WORD_LENGTH 1000
-
-/* Storage for one parsed dictionary word (one byte reserved for NUL). */
-#define RTPI_DICT_WORD_BUF_SIZE 32
-
-/* Trailing placeholder slots in Verbs[]/Nouns[] beyond number_of_words. */
-#define RTPI_DICT_PADDING 2
-
-/* End-of-dictionary marker: high bit set on the final byte. */
-#define RTPI_DICT_END_THRESHOLD 0x7F
-
-/* Parse the dictionary from the GROM data stream into the global
-   Nouns[] and Verbs[] arrays.
-
-   The dictionary is a flat byte stream of fixed-width words
-   (info.word_length chars each). Nouns come first, then verbs. A '*'
-   character marks a synonym: it restarts the current word entry so
-   the synonym shares the same word number (the '*' prefix is preserved
-   in the stored string, as the game engine uses it to identify synonyms).
-   Trailing spaces within a word are collapsed. A byte with bit 7 set
-   signals the end of the dictionary. */
-static uint8_t *ReadRTPIDictionary(const GameInfo *info, uint8_t *ptr, uint8_t *endptr) {
-    int wl = info->word_length;
-    if (wl < 1 || wl > RTPI_DICT_MAX_WORD_LENGTH)
-        Fatal("Bad word length");
-
-    char dictword[RTPI_DICT_WORD_BUF_SIZE];
-
-    int nw = info->number_of_words;
-    int nv = info->number_of_verbs;
-    int nn = info->number_of_nouns;
-
-    /* Initialize all slots to "." (the Scott Adams placeholder for
-       empty/unused dictionary entries). */
-    for (int i = 0; i < nw + RTPI_DICT_PADDING; i++) {
-        Verbs[i] = DatabasePlaceholder;
-        Nouns[i] = DatabasePlaceholder;
-    }
-
-    for (int wordnum = 0; wordnum <= nv + nn; wordnum++) {
-        int charindex = 0;
-        int restarts = 0;
-        char c = 0;
-        for (int i = 0; i < wl; i++) {
-            if (ptr >= endptr)
-                return ptr;
-            c = *ptr++;
-
-            /* Skip leading NUL bytes (padding between entries). */
-            if (c == 0 && charindex == 0) {
-                if (ptr >= endptr)
-                    return ptr;
-                c = *ptr++;
-            }
-            /* Collapse trailing spaces: if the previous char was a space
-               and the current one isn't, back up to overwrite the space. */
-            if (c != ' ' && charindex > 0 && dictword[charindex - 1] == ' ') {
-                i--;
-                charindex--;
-            }
-            /* '*' marks a synonym — reset the word buffer and restart
-               reading so this entry replaces the previous one at the
-               same word number. The '*' prefix is preserved. */
-            if (c == '*') {
-                charindex = 0;
-                i = -1;
-                if (++restarts > wl)
-                    break;
-            }
-            if (charindex < RTPI_DICT_WORD_BUF_SIZE - 1)
-                dictword[charindex++] = c;
-        }
-        dictword[charindex] = 0;
-        char *word = MemAlloc(charindex + 1);
-        memcpy(word, dictword, charindex + 1);
-        if (wordnum < nn) {
-            Nouns[wordnum] = word;
-            debug_print("Noun %d: \"%s\"\n", wordnum, word);
-        } else if (wordnum - nn < nw + RTPI_DICT_PADDING) {
-            Verbs[wordnum - nn] = word;
-            debug_print("Verb %d: \"%s\"\n", wordnum - nn, word);
-        }
-
-        /* A byte with the high bit set terminates the dictionary. */
-        if (c > RTPI_DICT_END_THRESHOLD)
-            return ptr;
-    }
-
-    return ptr;
-}
-
 /* Load all game data (dictionary, rooms, messages, items, actions,
    room connections) from the GROM data for Return to Pirate's Isle.
 
@@ -376,7 +283,10 @@ static GameIDType LoadRTPI(uint8_t *data, size_t length, GameInfo info)
     if (ptr >= endptr)
         return FreeGameResources();
 
-    ReadRTPIDictionary(&info, ptr, endptr);
+    /* Nouns come first */
+    if (ReadWordLists(ptr, endptr, info.word_length, info.number_of_nouns,
+            info.number_of_verbs, NOUNS_FIRST, SYNONYM_STAR) == NULL)
+        return FreeGameResources();
 
 /* MARK: rooms */
 

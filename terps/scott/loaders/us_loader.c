@@ -23,56 +23,6 @@
 
 #include "us_loader.h"
 
-/* Parse the US-format dictionary from binary game data.
-
-   Words are stored as fixed-length strings (GameHeader.WordLength chars each).
-   The dictionary contains nouns first, then verbs, with (NumWords + 1) entries
-   of each. A '*' character in the stream does not count toward word length
-   (used as a synonym marker). A zero byte at the start of a word is skipped
-   (padding). A character with the high bit set (> 127) signals end of
-   dictionary. */
-static uint8_t *ReadUSDictionary(uint8_t *ptr)
-{
-    char dictword[32];
-    char c = 0;
-    int charindex = 0;
-
-    int nn = GameHeader.NumWords + 1;
-
-    for (int wordnum = 0; wordnum <= GameHeader.NumWords * 2 + 1; wordnum++) {
-        for (int i = 0; i < GameHeader.WordLength; i++) {
-            c = *(ptr++);
-            /* Skip leading zero-padding at the start of a word */
-            if (c == 0 && charindex == 0)
-                c = *(ptr++);
-            dictword[charindex++] = c;
-            /* '*' marks a synonym; don't count it toward the word length */
-            if (c == '*')
-                i--;
-        }
-        dictword[charindex] = 0;
-
-        /* First (NumWords + 1) entries are nouns, the rest are verbs */
-        char *word = MemAlloc(charindex + 1);
-        memcpy(word, dictword, charindex + 1);
-        if (wordnum < nn) {
-            Nouns[wordnum] = word;
-            debug_print("Nouns %d: \"%s\"\n", wordnum, word);
-        } else {
-            Verbs[wordnum - nn] = word;
-            debug_print("Verbs %d: \"%s\"\n", wordnum - nn, word);
-        }
-
-        /* High bit set on last character signals end of dictionary */
-        if (c > 127)
-            return ptr;
-
-        charindex = 0;
-    }
-
-    return ptr;
-}
-
 /* Quick plausibility check on parsed header values to reject files that
    aren't actually Scott Adams games. Verifies that item, action, word,
    room, and message counts fall within reasonable bounds. */
@@ -209,15 +159,19 @@ static uint8_t *LoadHeader(uint8_t *ptr, size_t length, GameInfo info, int dict_
 
 /* Locate and parse the dictionary. The dictionary always starts with
    the word "ANY" (the universal noun), so we scan forward until we
-   find that marker, then hand off to ReadUSDictionary. */
+   find that marker. It holds NumWords + 1 nouns, then NumWords + 1
+   verbs. */
 static uint8_t *ParseDictionary(uint8_t *ptr, uint8_t *endptr) {
-    while (!(*ptr == 'A' && *(ptr + 1) == 'N' && *(ptr + 2) == 'Y') && ptr < endptr)
+    static const uint8_t any[] = { 'A', 'N', 'Y' };
+    while (ptr + sizeof any <= endptr && memcmp(ptr, any, sizeof any) != 0)
         ptr++;
 
-    if (ptr >= endptr)
+    if (ptr + sizeof any > endptr)
         return NULL;
 
-    return ReadUSDictionary(ptr);
+    return ReadWordLists(ptr, endptr, GameHeader.WordLength,
+        GameHeader.NumWords + 1, GameHeader.NumWords, NOUNS_FIRST,
+        SYNONYM_STAR);
 }
 
 /* Read and return a length-prefixed string and update the pointer.

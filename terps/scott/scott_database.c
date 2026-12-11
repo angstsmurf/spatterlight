@@ -14,6 +14,7 @@
  *  allocated and freed, and the look-ups by dictionary word.
  */
 
+#include <ctype.h>
 #include <stdlib.h>
 #include <string.h>
 
@@ -145,6 +146,107 @@ void ReplaceItemText(Item *item, const char *text)
     }
     item->Text = buf;
     FreeDatabaseString(old);
+}
+
+/* The longest dictionary word the readers accept */
+#define MAX_WORD_LENGTH 30
+
+static void AddWordChar(char *word, int *length, char c)
+{
+    if (*length < MAX_WORD_LENGTH + 1)
+        word[(*length)++] = c;
+}
+
+static void StoreWord(char *word, int index, int first_count,
+    WordListOrder order)
+{
+    const char **first = (order == VERBS_FIRST) ? Verbs : Nouns;
+    const char **second = (order == VERBS_FIRST) ? Nouns : Verbs;
+    const char **list = first;
+    if (index >= first_count) {
+        list = second;
+        index -= first_count;
+    }
+    if (index < GameHeader.NumWords + 2) {
+        list[index] = word;
+        debug_print("%s %d: \"%s\"\n",
+            list == Verbs ? "Verb" : "Noun", index, word);
+    } else {
+        free(word);
+    }
+}
+
+/* The dictionary is a stream of fixed-length words. A NUL at the start
+   of a word is padding and is skipped. In a SYNONYM_STAR dictionary a
+   '*' starts the word again, keeping the '*', and a space followed by
+   anything other than a space is dropped. In the other two the first
+   byte says whether this is a synonym, and the reader adds the '*'.
+
+   The old readers stopped at a byte above 127, but compared it as a
+   signed char, so the test never passed. Some dictionaries (the
+   Spanish C64 Gremlins, for one) have such a byte in their first word,
+   so the count alone says where the dictionary ends. */
+uint8_t *ReadWordLists(uint8_t *ptr, const uint8_t *end, int word_length,
+    int first_count, int second_count, WordListOrder order,
+    SynonymMarking marking)
+{
+    if (word_length < 1 || word_length > MAX_WORD_LENGTH)
+        return NULL;
+
+    for (int i = 0; i < GameHeader.NumWords + 2; i++) {
+        Verbs[i] = DatabasePlaceholder;
+        Nouns[i] = DatabasePlaceholder;
+    }
+
+    char word[MAX_WORD_LENGTH + 2];
+
+    for (int wordnum = 0; wordnum <= first_count + second_count; wordnum++) {
+        int length = 0;
+        int restarts = 0;
+        for (int i = 0; i < word_length; i++) {
+            if (ptr >= end)
+                return ptr;
+            uint8_t c = *ptr++;
+
+            if (marking == SYNONYM_LOWER_CASE_IS_NEW) {
+                if (length == 0) {
+                    if (c >= 'a' && c < 0x80)
+                        c = toupper(c);
+                    else if (c != '.' && c != 0)
+                        AddWordChar(word, &length, '*');
+                }
+            } else if (marking == SYNONYM_HIGH_BIT_IS_NEW) {
+                if (length == 0) {
+                    if (c & 0x80)
+                        c &= 0x7f;
+                    else if (c != '.')
+                        AddWordChar(word, &length, '*');
+                }
+            } else {
+                if (c == 0 && length == 0) {
+                    if (ptr >= end)
+                        return ptr;
+                    c = *ptr++;
+                }
+                if (c != ' ' && length > 0 && word[length - 1] == ' ') {
+                    i--;
+                    length--;
+                }
+                if (c == '*') {
+                    length = 0;
+                    i = -1;
+                    if (++restarts > word_length)
+                        break;
+                }
+            }
+            AddWordChar(word, &length, (char)c);
+        }
+        word[length] = 0;
+
+        StoreWord(MemStrndup(word, length), wordnum, first_count, order);
+    }
+
+    return ptr;
 }
 
 /* Map a noun index to its canonical (non-synonym) word.

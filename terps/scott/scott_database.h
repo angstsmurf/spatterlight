@@ -32,6 +32,30 @@ void ReplaceWord(const char **slot, const char *word);
    auto-get word, which may point into the old text, is copied along. */
 void ReplaceItemText(Item *item, const char *text);
 
+/* The order of the two word lists in a dictionary */
+typedef enum {
+    VERBS_FIRST,
+    NOUNS_FIRST
+} WordListOrder;
+
+/* How a dictionary marks a synonym: a '*' in the text, the case of the
+   first letter (lower case starts a new word, as in the compressed and
+   C64 dictionaries) or the high bit of the first byte (a new word, as
+   in the localized ones). */
+typedef enum {
+    SYNONYM_STAR,
+    SYNONYM_LOWER_CASE_IS_NEW,
+    SYNONYM_HIGH_BIT_IS_NEW
+} SynonymMarking;
+
+/* Fill Verbs[] and Nouns[] from a dictionary of fixed-length words at
+   ptr. Reads first_count words into the first list, then the rest of
+   first_count + second_count + 1 into the second. Returns the position
+   after the last word read, or NULL if word_length is unusable. */
+uint8_t *ReadWordLists(uint8_t *ptr, const uint8_t *end, int word_length,
+    int first_count, int second_count, WordListOrder order,
+    SynonymMarking marking);
+
 const char *MapSynonym(int noun);
 int MatchUpItem(int noun, int loc);
 void ParseItemSlashAutoGet(int index);
