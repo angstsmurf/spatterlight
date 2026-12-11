@@ -144,6 +144,10 @@ extern struct gms_windows gms_window;
 extern struct gms_streams gms_stream;
 extern struct gms_options gms_option;
 extern struct gms_loaded_tables gms_tables;
+extern struct gms_timers gms_timer;
+extern const glui32 GMS_MAP_BLINK_TIMEOUT;
+void
+gms_timer_arrange (void);
 void
 gms_fatal (const char *string);
 void *
@@ -226,15 +230,13 @@ gms_show_titles (const struct ms_title_screen *title,
 /* glk_graphics.c */
 extern struct gms_graphics_size gms_graphics;
 extern struct gms_picture_shown gms_picture;
-extern struct gms_timers gms_timer;
 extern rgbsurf_t gms_title_surface;
-extern const glui32 GMS_MAP_BLINK_TIMEOUT;
 int
 gms_graphics_open (void);
 void
 gms_graphics_close (void);
-void
-gms_timer_arrange (void);
+glui32
+gms_graphics_timer_interval (void);
 void
 gms_graphics_stop (void);
 int

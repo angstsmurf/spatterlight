@@ -309,6 +309,37 @@ gms_timer_all (void)
   gms_map_timeout ();
 }
 
+/*
+ * The map blinks the outline of the player's room while a line is read, so
+ * it wants timer events too, but slower ones; see glk_internal.h.
+ */
+const glui32 GMS_MAP_BLINK_TIMEOUT = 500;
+struct gms_timers gms_timer = {
+  .interval = 0, .map_blinking = FALSE, .map_blink_on = TRUE,
+  .map_blink_elapsed = 0
+};
+
+/*
+ * gms_timer_arrange()
+ *
+ * Ask Glk for the timer events that the picture updates and the map need
+ * between them: the fast ones while a picture is being painted or
+ * animated, else the slow ones while the map blinks, else none.
+ */
+void
+gms_timer_arrange (void)
+{
+  glui32 interval = gms_graphics_timer_interval ();
+
+  if (!interval && gms_timer.map_blinking)
+    interval = GMS_MAP_BLINK_TIMEOUT;
+  if (interval != gms_timer.interval)
+    {
+      glk_request_timer_events (interval);
+      gms_timer.interval = interval;
+    }
+}
+
 
 /*
  * gms_read_line()

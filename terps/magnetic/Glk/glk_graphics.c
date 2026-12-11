@@ -200,16 +200,6 @@ static int gms_graphics_new_picture = FALSE,
 static int gms_graphics_interpreter = FALSE;
 
 /*
- * The map blinks the outline of the player's room while a line is read, so
- * it wants timer events too, but slower ones; see glk_internal.h.
- */
-const glui32 GMS_MAP_BLINK_TIMEOUT = 500;
-struct gms_timers gms_timer = {
-  .interval = 0, .map_blinking = FALSE, .map_blink_on = TRUE,
-  .map_blink_elapsed = 0
-};
-
-/*
  * Pointer to the two graphics buffers, one the frame to paint and the
  * other the frame last painted (see gms_graphics_timeout()).  These are
  * temporary graphics malloc'ed memory, and should be free'd on exit.
@@ -280,23 +270,15 @@ gms_graphics_close (void)
 
 
 /*
- * gms_timer_arrange()
+ * gms_graphics_timer_interval()
  *
- * Ask Glk for the timer events that the picture updates and the map need
- * between them: the fast ones while a picture is being painted or
- * animated, else the slow ones while the map blinks, else none.
+ * The timer interval the picture updates want: the fast one while a
+ * picture is being painted or animated, else 0.
  */
-void
-gms_timer_arrange (void)
+glui32
+gms_graphics_timer_interval (void)
 {
-  glui32 interval = gms_graphics_active ? GMS_GRAPHICS_TIMEOUT
-                    : gms_timer.map_blinking ? GMS_MAP_BLINK_TIMEOUT : 0;
-
-  if (interval != gms_timer.interval)
-    {
-      glk_request_timer_events (interval);
-      gms_timer.interval = interval;
-    }
+  return gms_graphics_active ? GMS_GRAPHICS_TIMEOUT : 0;
 }
 
 
