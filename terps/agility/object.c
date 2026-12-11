@@ -436,8 +436,10 @@ integer it_room(int item)
   while(!troom(item)) {
     if (item==0) return 0;    
     if (item==LOC_PLAYER || item==LOC_WORN) {
-      if (item==loc || ++steps>=TREE_WALK_MAX) return 0;
-      item=loc;
+      /* The player's room, by number: troom() and the callers want a
+	 number, and loc is an index */
+      if (item==loc+first_room || ++steps>=TREE_WALK_MAX) return 0;
+      item=loc+first_room;
     } else if (!tree_step_up(&item,&steps)) return 0;
   }
   return item;
