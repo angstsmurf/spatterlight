@@ -40,6 +40,9 @@
   different metacommands; called from metacommand.c.
 
 
+ random.c
+  --the game's random numbers, from the shared erkyrath_random()
+
  debugcmd.c
   --Routines to execute debugging verb
 

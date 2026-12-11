@@ -38,8 +38,6 @@
 #include "classicsave.h"
 #include "klaus.h"
 
-#include "glk.h"
-
 /* The .D$$ size of each part in 81-byte records, which every save of the
    part repeats on line 2.  INTER does not check it; the runtime does. */
 static const long part_dsize[4] = {0, 2998, 3609, 4519};
@@ -143,54 +141,18 @@ static void part_file_name(char *buf, size_t cap)
 static rbool part_write(const char *text, long len)
 {
   char name[40];
-  frefid_t fref;
-  strid_t str;
 
   part_file_name(name, sizeof name);
-  fref = glk_fileref_create_by_name(fileusage_SavedGame | fileusage_BinaryMode,
-				    name, 0);
-  if (fref == NULL) return 0;
-  str = glk_stream_open_file(fref, filemode_Write, 0);
-  glk_fileref_destroy(fref);
-  if (str == NULL) return 0;
-  glk_put_buffer_stream(str, (char *)text, (glui32)len);
-  glk_stream_close(str, NULL);
-  return 1;
+  return agt_write_named_file(name, text, len);
 }
 
 /* The part file's bytes, rmalloc'd, or NULL if there is none. */
 static char *part_read(long *len)
 {
   char name[40];
-  char *buf = NULL;
-  long n = 0, cap = 0;
-  frefid_t fref;
-  strid_t str;
-  char chunk[4096];
-  glui32 got;
 
   part_file_name(name, sizeof name);
-  fref = glk_fileref_create_by_name(fileusage_SavedGame | fileusage_BinaryMode,
-				    name, 0);
-  if (fref == NULL) return NULL;
-  if (!glk_fileref_does_file_exist(fref)) {
-    glk_fileref_destroy(fref);
-    return NULL;
-  }
-  str = glk_stream_open_file(fref, filemode_Read, 0);
-  glk_fileref_destroy(fref);
-  if (str == NULL) return NULL;
-  while ((got = glk_get_buffer_stream(str, chunk, sizeof chunk)) > 0) {
-    if (n + (long)got > cap) {
-      cap = (n + got) * 2;
-      buf = rrealloc(buf, cap);
-    }
-    memcpy(buf + n, chunk, got);
-    n += got;
-  }
-  glk_stream_close(str, NULL);
-  *len = n;
-  return buf;
+  return agt_read_named_file(name, len);
 }
 
 /*-------------------------------------------------------------------*/

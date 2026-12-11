@@ -21,7 +21,7 @@
 /*
  * os_glk_util.c -- Utility functions: fatal errors, non-failing malloc, case-blind
  * string compares, debug output, and the two os_none.c leftovers
- * (agt_tone, agt_rand).
+ * (agt_tone, agt_rand), and agt_deterministic.
  */
 
 #include "os_glk_internal.h"
@@ -251,7 +251,7 @@ agt_tone (int hz, int ms)
  * agt_rand()
  *
  * Return random number from a to b inclusive.  All randomness now flows
- * through get_random() (token.c), which draws from the shared
+ * through get_random() (random.c), which draws from the shared
  * erkyrath_random() generator and handles deterministic seeding; agt_rand()
  * remains only as the os-layer entry point declared by interp.h.
  */
@@ -261,4 +261,17 @@ agt_rand (int a, int b)
   int result = get_random (a, b);
   gagt_debug ("agt_rand", "a=%d, b=%d -> %d", a, b, result);
   return result;
+}
+
+/*
+ * agt_deterministic()
+ *
+ * Whether the host is in its testing mode, when the game's random numbers
+ * are to repeat from run to run (random.c seeds them the same).  Gargoyle
+ * has no testing mode.
+ */
+rbool
+agt_deterministic (void)
+{
+  return gli_determinism != 0;
 }

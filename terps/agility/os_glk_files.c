@@ -146,3 +146,68 @@ set_default_filenames (fc_type fc)
    */
   gagt_debug ("set_default_filenames", "fc=%p", fc);
 }
+
+
+/*
+ * agt_write_named_file()
+ * agt_read_named_file()
+ *
+ * A binary file by name in the Glk work folder, without a dialog: written
+ * whole, or read whole into an rmalloc'd buffer (NULL if there is none).
+ * Klaustrophobia keeps its part file here (klaus.c).
+ */
+rbool
+agt_write_named_file (const char *name, const char *data, long len)
+{
+  frefid_t fref;
+  strid_t str;
+
+  fref = glk_fileref_create_by_name (fileusage_SavedGame
+                                     | fileusage_BinaryMode, (char *) name, 0);
+  if (!fref)
+    return FALSE;
+  str = glk_stream_open_file (fref, filemode_Write, 0);
+  glk_fileref_destroy (fref);
+  if (!str)
+    return FALSE;
+  glk_put_buffer_stream (str, (char *) data, (glui32) len);
+  glk_stream_close (str, NULL);
+  return TRUE;
+}
+
+char *
+agt_read_named_file (const char *name, long *len)
+{
+  frefid_t fref;
+  strid_t str;
+  char *buf = NULL, chunk[4096];
+  long n = 0, cap = 0;
+  glui32 got;
+
+  fref = glk_fileref_create_by_name (fileusage_SavedGame
+                                     | fileusage_BinaryMode, (char *) name, 0);
+  if (!fref)
+    return NULL;
+  if (!glk_fileref_does_file_exist (fref))
+    {
+      glk_fileref_destroy (fref);
+      return NULL;
+    }
+  str = glk_stream_open_file (fref, filemode_Read, 0);
+  glk_fileref_destroy (fref);
+  if (!str)
+    return NULL;
+  while ((got = glk_get_buffer_stream (str, chunk, sizeof chunk)) > 0)
+    {
+      if (n + (long) got > cap)
+        {
+          cap = (n + got) * 2;
+          buf = rrealloc (buf, cap);
+        }
+      memcpy (buf + n, chunk, got);
+      n += got;
+    }
+  glk_stream_close (str, NULL);
+  *len = n;
+  return buf;
+}

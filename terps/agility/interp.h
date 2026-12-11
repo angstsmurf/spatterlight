@@ -347,6 +347,10 @@ long read_number(void);
 /* --------------------------------------------------------------------	*/
 void init_stack(void);  /* Set up expression stack */
 void clear_stack(void);  /* Set stack back to empty state */
+
+/* --------------------------------------------------------------------	*/
+/* In RANDOM.C 							        */
+/* --------------------------------------------------------------------	*/
 void reset_random(void);  /* Reset random number generator state */
 int get_random(int a,int b); /* Return random number from a to b, inclusive */
 
@@ -467,6 +471,7 @@ enum {
 void agt_textcolor(int c);
 void agt_delay(int n); /* n in seconds */
 int agt_rand(int a,int b); /* Return random number from a to b, inclusive */
+rbool agt_deterministic(void); /* The host's testing mode: fixed seeds */
 void agt_newline(void); 
 void agt_puts(const char *s); /* Output string */
 void agt_statline(const char *s); /* Prints s out on status line */
@@ -479,6 +484,11 @@ void agt_endbox(void);
    ends the box (title_tail).  Returns 0 if the port leaves it to textbox. */
 rbool agt_titlebox(char *title[],int tail);
 genfile agt_globalfile(int fid); /* When fid=0, return global config file */
+/* A file of the port's own, by name, in its work folder (Klaustrophobia's
+   part file): write all of data, or read all of it, rmalloc'd, NULL if
+   there is none. */
+rbool agt_write_named_file(const char *name, const char *data, long len);
+char *agt_read_named_file(const char *name, long *len);
 rbool agt_option(int optnum,char *optstr[],rbool setflag);
 
 /* pictcmd is in os_glk_pictures.c and musiccmd in os_glk_music.c */

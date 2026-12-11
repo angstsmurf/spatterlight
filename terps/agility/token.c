@@ -23,17 +23,6 @@
 #include "interp.h"
 #include "exec.h"
 
-/* In the Spatterlight (Glk) build all game randomness draws from the shared
-   erkyrath_random() (terps/common_utils/randomness.c), the same RNG used by
-   the Scott, TaylorMade, Plus and Comprehend ports. */
-#include "glk.h"
-#include "randomness.h"
-#ifdef SPATTERLIGHT
-extern glui32 gli_determinism;
-#else
-#define gli_determinism 0  /* Gargoyle has no testing mode */
-#endif
-
 
 /* The turn number the TurnsEquals/GT/LT conditions test.  AGT 1.7's main
    loop (run.pas) counts a parsed command's turn before it runs the command's
@@ -818,34 +807,3 @@ int exec_instr(op_rec *oprec)
       else return INSTR_OK;
     }
 }
-
-
-/* Fixed seed used whenever reproducible randomness is requested: the AGT
-   `stable_random' option (set in batch/test mode), or the user's Spatterlight
-   testing-mode theme (gli_determinism).  This matches the convention shared
-   with the Scott and Comprehend ports.  A zero seed instead lets
-   erkyrath_random() pick a platform-native seed. */
-#define AGILITY_DETERMINISTIC_SEED 1234
-
-static rbool random_seeded = 0;
-
-static void seed_random(void)
-{
-  rbool deterministic = stable_random || gli_determinism;
-  set_erkyrath_random(deterministic ? AGILITY_DETERMINISTIC_SEED : 0);
-  random_seeded = 1;
-}
-
-void reset_random(void)
-{
-  /* AGT resets the generator to a standard state on RESTART/RESTORE. */
-  seed_random();
-}
-
-int get_random(int a, int b)
-{
-  if (b <= a) return a;
-  if (!random_seeded) seed_random();
-  return a + (int)(erkyrath_random() % (uint32_t)(b - a + 1));
-}
-

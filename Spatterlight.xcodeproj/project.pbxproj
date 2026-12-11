@@ -483,6 +483,7 @@
 		AC710000000000000000B104 /* klaus.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A004 /* klaus.c */; };
 		AC710000000000000000B105 /* klausend.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A005 /* klausend.c */; };
 		AC710000000000000000B106 /* dutch.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A006 /* dutch.c */; };
+		AC710000000000000000B123 /* random.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A024 /* random.c */; };
 		AC710000000000000000B110 /* os_glk_util.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A010 /* os_glk_util.c */; };
 		AC710000000000000000B111 /* os_glk_charset.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A011 /* os_glk_charset.c */; };
 		AC710000000000000000B112 /* os_glk_status.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A012 /* os_glk_status.c */; };
@@ -2660,6 +2661,7 @@
 		AC710000000000000000A004 /* klaus.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = klaus.c; sourceTree = "<group>"; };
 		AC710000000000000000A005 /* klausend.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = klausend.c; sourceTree = "<group>"; };
 		AC710000000000000000A006 /* dutch.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = dutch.c; sourceTree = "<group>"; };
+		AC710000000000000000A024 /* random.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = random.c; sourceTree = "<group>"; };
 		AC710000000000000000A010 /* os_glk_util.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_util.c; sourceTree = "<group>"; };
 		AC710000000000000000A011 /* os_glk_charset.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_charset.c; sourceTree = "<group>"; };
 		AC710000000000000000A012 /* os_glk_status.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_status.c; sourceTree = "<group>"; };
@@ -5314,6 +5316,7 @@
 				AC710000000000000000A004 /* klaus.c */,
 				AC710000000000000000A005 /* klausend.c */,
 				AC710000000000000000A006 /* dutch.c */,
+				AC710000000000000000A024 /* random.c */,
 				965031E409F29EE10083E64E /* token.c */,
 				965031E509F29EE10083E64E /* util.c */,
 				965031CD09F29EE10083E64E /* interface.c */,
@@ -9337,6 +9340,7 @@
 				AC710000000000000000B104 /* klaus.c in Sources */,
 				AC710000000000000000B105 /* klausend.c in Sources */,
 				AC710000000000000000B106 /* dutch.c in Sources */,
+				AC710000000000000000B123 /* random.c in Sources */,
 				9650389909F2CD6D0083E64E /* debugcmd.c in Sources */,
 				9650389309F2CD6D0083E64E /* agil.c in Sources */,
 				965038A509F2CD6D0083E64E /* token.c in Sources */,

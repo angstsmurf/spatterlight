@@ -33,7 +33,7 @@ WARN     = -Wall -Wextra -Wshadow -Wstrict-prototypes -Wmissing-prototypes -Wno-
 
 ENGINE   = agtread gamedata util agxfile auxfile filename parser exec runverb \
            metacommand savegame debugcmd agil token disassemble object interface \
-           classicsave klaus klausend dutch
+           classicsave klaus klausend dutch random
 GLKPORT  = os_glk os_glk_util os_glk_charset os_glk_status os_glk_style \
            os_glk_buffer os_glk_paragraph os_glk_hints os_glk_hyphen \
            os_glk_specials os_glk_display os_glk_delay os_glk_title os_glk_box \
