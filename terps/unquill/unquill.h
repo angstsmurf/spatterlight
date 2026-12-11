@@ -28,11 +28,9 @@
 typedef unsigned char uchar;     /* for brevity */
 typedef unsigned short ushort;   /* -- ditto -- */
 
-/* What the other modules' headers declare: chars.h, dump.h, font.h,
- * glyphs.h, input.h, layout.h, load.h, output.h, parts.h, partflow.h,
- * picture.h, play.h, probe.h, runner.h, savefile.h, screen.h, settings.h,
- * text.h, vises.h, wedge.h and words.h. This one has the types, the
- * memory, the globals, and the few that every module uses (unquill.c). */
+/* Each module declares what it offers in a header of its own. This one
+ * has the types, the memory, the globals, and the few that every module
+ * uses (unquill.c). */
 
 __attribute__((noreturn, format(printf, 1, 2)))
 void die(const char *fmt, ...);	/* a fatal error */
