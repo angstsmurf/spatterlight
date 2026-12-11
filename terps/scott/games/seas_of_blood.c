@@ -61,6 +61,9 @@ static uint8_t enemy_table[ENEMY_TABLE_SIZE];
 uint8_t *blood_image_data;
 
 /* Battle outcome constants */
+/* The player's skill and the crew's strike never change */
+#define PLAYER_STRIKE 9
+
 #define VICTORY 0
 #define LOSS 1
 #define DRAW 2
@@ -84,7 +87,7 @@ void AdventureSheet(void)
     glk_set_style(style_Preformatted);
     Output("\nADVENTURE SHEET\n\n");
     Output("SKILL      :");
-    OutputNumber(9);
+    OutputNumber(PLAYER_STRIKE);
     Output("      STAMINA      :");
     OutputNumber(Counters[3]);
     Output("\nLOG        :");
@@ -95,7 +98,7 @@ void AdventureSheet(void)
         Output("     PROVISIONS   :"); /* one less space for 2-digit numbers */
     OutputNumber(Counters[5]);
     Output("\nCREW STRIKE:");
-    OutputNumber(9);
+    OutputNumber(PLAYER_STRIKE);
     Output("      CREW STRENGTH:");
     OutputNumber(Counters[7]);
     Output("\n\n * * * * * * * * * * * * * * * * * * * * *\n\n");
@@ -530,7 +533,7 @@ static void print_sum(int our_turn, int sum, int strike)
 
     glk_stream_set_current(glk_window_get_stream(BattleRight));
     glk_window_move_cursor(BattleRight, 6, 1);
-    glk_put_string("+ 9 = ");
+    SOBPrint(BattleRight, "+ %d = ", PLAYER_STRIKE);
 }
 
 /* Refreshes the strike/stamina (or crew strike/strength) values in a
@@ -603,7 +606,7 @@ static void RearrangeBattleDisplay(int strike, int stamina, int boatflag)
     SeasOfBloodRoomImage();
     setup_battle_screen(boatflag);
     update_result(0, strike, stamina, boatflag);
-    update_result(1, 9, Counters[3], boatflag);
+    update_result(1, PLAYER_STRIKE, Counters[3], boatflag);
     draw_border(Top);
     draw_border(BattleRight);
     redraw_static_text(Top, boatflag);
@@ -685,10 +688,10 @@ static int roll_dice(int strike, int stamina, int boatflag)
         if (event.type == evtype_CharInput) {
             if (our_turn && (event.val1 == keycode_Return)) {
                 update_dice(our_turn, left_dice, right_dice);
-                our_result = left_dice + right_dice + 9;
-                print_sum(our_turn, our_result, 9);
+                our_result = left_dice + right_dice + PLAYER_STRIKE;
+                print_sum(our_turn, our_result, PLAYER_STRIKE);
                 SOBPrint(Bottom, "\nYour result: %d + %d + %d = %d\n", left_dice,
-                         right_dice, strike, our_result);
+                         right_dice, PLAYER_STRIKE, our_result);
                 if (their_result > our_result) {
                     return LOSS;
                 } else if (our_result > their_result) {
@@ -752,7 +755,7 @@ static void battle_loop(int strike, int stamina, int boatflag)
     return;
 #endif
     update_result(0, strike, stamina, boatflag);
-    update_result(1, 9, Counters[3], boatflag);
+    update_result(1, PLAYER_STRIKE, Counters[3], boatflag);
     do {
         int result = roll_dice(strike, stamina, boatflag);
         glk_cancel_char_event(Top);
@@ -800,7 +803,7 @@ static void battle_loop(int strike, int stamina, int boatflag)
         }
 
         update_result(0, strike, stamina, boatflag);
-        update_result(1, 9, Counters[3], boatflag);
+        update_result(1, PLAYER_STRIKE, Counters[3], boatflag);
 
         BattleHitEnter(strike, stamina, boatflag);
         SOBPrint(Bottom, "\n\n");
