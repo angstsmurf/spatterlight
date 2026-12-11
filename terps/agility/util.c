@@ -138,6 +138,30 @@ void *rrealloc(void *old,long size)
   return p;
 }
 
+/* As rmalloc and rrealloc, but out of memory they return NULL rather
+   than stop */
+void *rmalloc_try(long size)
+{
+  void *p;
+  rbool old_trap=rm_trap;
+
+  rm_trap=0;
+  p=rmalloc(size);
+  rm_trap=old_trap;
+  return p;
+}
+
+void *rrealloc_try(void *old,long size)
+{
+  void *p;
+  rbool old_trap=rm_trap;
+
+  rm_trap=0;
+  p=rrealloc(old,size);
+  rm_trap=old_trap;
+  return p;
+}
+
 char *rstrdup(const char *s)
 {
   char *t;

@@ -1126,6 +1126,8 @@ void *rmalloc(long size);
 void r_free(void *p);
 #define rfree(p) (r_free(p),p=NULL) /* Traps errors & catch memory leaks */
 void *rrealloc(void *p,long size);
+void *rmalloc_try(long size);  /* NULL when out of memory */
+void *rrealloc_try(void *p,long size);
 char *rstrdup(const char *s);
 
 

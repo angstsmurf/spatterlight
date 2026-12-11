@@ -152,10 +152,8 @@ uchar *getstate(uchar *gs)
   long bp;
 
   if (gs==NULL) {
-    rm_trap=0; /* Don't exit on out-of-memory condition */
-    gs=rmalloc(state_size); /* This should be enough. */
-    rm_trap=1;
-    if (gs==NULL) /* This is why we set rm_trap to 0 before calling rmalloc */
+    gs=rmalloc_try(state_size); /* This should be enough. */
+    if (gs==NULL) /* Out of memory: no exit */
       return NULL;
     new_block=1;
   } else new_block=0;

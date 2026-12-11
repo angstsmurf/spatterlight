@@ -265,6 +265,12 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
 }
 
 
+/* Is metacommand execution being traced? */
+static rbool tracing(void)
+{
+  return DEBUG_AGT_CMD && !supress_debug;
+}
+
 /* decode_args checks and decodes the arguments to metacommand tokens */
 /* Returns false on an error */
 static rbool decode_args(int ipc,op_rec *oprec)
@@ -276,14 +282,14 @@ static rbool decode_args(int ipc,op_rec *oprec)
       writeln(oprec->errmsg);
     return 0;
   }
-  if (DEBUG_AGT_CMD && !supress_debug) {
+  if (tracing()) {
     if (oprec->negate) { /* Output NOT */
       debug_cmd_out(ipc,COND_NOT,0,0,0);
       ipc++;
     }
   }
 
-  if (DEBUG_AGT_CMD && !supress_debug)
+  if (tracing())
     debug_cmd_out(ipc,oprec->op,oprec->arg1,oprec->arg2,oprec->optype);
   
   /* This checks and translates the arguments */
@@ -294,7 +300,7 @@ static rbool decode_args(int ipc,op_rec *oprec)
     if (grammer_arg && oprec->op<=MAX_COND)
       return 0;
     if (!PURE_ERROR) {
-      if (DEBUG_AGT_CMD && !supress_debug) debugout("\n");
+      if (tracing()) debugout("\n");
       writeln("GAME ERROR: Invalid argument to metacommand token.");  
     }
     return 0;
@@ -308,27 +314,27 @@ static rbool decode_args(int ipc,op_rec *oprec)
 /* ------------------------------------------------------------------- */
 /*  Subroutine Call Stack routines                                     */
 /* ------------------------------------------------------------------- */
-/* Note: run_metacommand() passes subroutine calls up to it's parent,
-   but it processes Returns on its own (and is the routine responsible
-   for maintaining the subcall stack--  scan_metacommand treats
-   a subroutine call just like RedirecTo) */
-/* The progression for subroutine calls goes like this:
-    run_metacommand hits a DoSubroutine token; 
-      the subroutine id is saved in subcall_arg by exec_token.
-    run_metacommand does push_subcall, saving cnum and ip, 
-      and then returns 4 to scan_metacommand.
-    scan_metacommand saves grammar state to the new stack entry
-      with push_subcall and then starts scanning SUBROUTINEnn
+/* A subroutine call is pushed in two halves and popped in two, because
+   its state belongs to two routines: run_metacommand knows where it was
+   in its command, scan_metacommand which grammar it was matching.
+   scan_metacommand treats a call much like RedirectTo.
+
+    run_metacommand hits a DoSubroutine token; exec_instr has saved the
+      subroutine id in subcall_arg.
+    run_metacommand does push_subcall, saving cnum, ip and fail_addr,
+      and returns META_SUBCALL to scan_metacommand.
+    scan_metacommand saves its grammar in the same entry with
+      push_subcall_grammar and starts scanning SUBROUTINEnn.
 
     Many tokens are executed.
 
-    run_metacommand hits Return. It sets restart_state and 
-      returns 5 to its parent.
-    scan_metacommand then runs pop_subcall_grammar and restores
-      the original scanning grammer. It subtracts one from cnum
-      so the original cnum will be rerun.
-    run_metacommand sees that restart_state is set and pops the 
-      rest of the information (cnum and ip) off of the stack.
+    run_metacommand hits Return.  It sets return_pending and returns
+      META_RETURN.
+    scan_metacommand runs pop_subcall_grammar, which restores the
+      caller's grammar and command number, and backs up one command so
+      that the caller's command runs again.
+    run_metacommand sees return_pending and pops the rest (ip and
+      fail_addr) with pop_subcall.
     Things continue as usual.
     */
 
@@ -350,24 +356,31 @@ typedef struct {
 static subcall_rec *substack=NULL;
 static short subcnt=0;
 static short subsize=0;
+static rbool return_pending=0; /* A Return has popped the grammar; the next
+				  run_metacommand pops the rest */
+
+
+/* Empty the stack, as each scan starts.  A Return that found no call
+   leaves return_pending set; it goes too. */
+static void clear_subcalls(void)
+{
+  rfree(substack); subcnt=0; subsize=0;
+  return_pending=0;
+}
 
 
 static rbool push_subcall(int cnum, int ipc, int failaddr)
 {
-  subcall_rec *savestack; /* In case something goes wrong. */
+  subcall_rec *newstack;
 
   if (MAX_SUBCALL!=0 && ++subcnt>MAX_SUBCALL)
     return 0;
   if (subcnt>subsize) {
-    subsize+=5;
-    savestack=substack;
-    rm_trap=0;
-    substack=rrealloc(substack,subsize*sizeof(subcall_rec));
-    rm_trap=1;
-    if (substack==NULL) { /* out of memory */
-      substack=savestack;
+    newstack=rrealloc_try(substack,(subsize+5)*sizeof(subcall_rec));
+    if (newstack==NULL) /* out of memory */
       return 0;
-    }
+    subsize+=5;
+    substack=newstack;
   }
   substack[subcnt-1].cnum=cnum;
   substack[subcnt-1].ip=ipc;
@@ -386,35 +399,56 @@ static void pop_subcall(int *rcnum, int *rip, int *rfailaddr)
   subcnt--;
 }
 
+/* Where scan_metacommand is: the grammar it matches commands against
+   (the m_<word>s, which have no *neccessary* connection to dobj, iobj,
+   etc.), and the commands it is scanning. */
+typedef struct {
+  integer actor;
+  int vcode;
+  integer dobj;
+  word prep;
+  integer iobj;
+  word verb;          /* syntbl[auxsyn[vcode]] */
+  int i;              /* The command being looked at */
+  int end;            /* One past the last command to look at */
+  rbool any_scan;     /* Scanning ANY commands (see classic_redirect_obj) */
+  long redirect_count;  /* This is a safety measure: this keeps track of
+			   how many redirections have occured on a single
+			   turn, and if there are "too many" it will issue
+			   an error message and stop. This is to prevent the
+			   system from getting into a redirection loop. The
+			   number should be set high enough not to prevent
+			   deliberate loops, however. */
+  int *redir_flag;    /* See scan_metacommand */
+} scan_state;
+
+
 /* This is called after push_subcall */
-static void push_subcall_grammar(int m_actor,int vcode,int m_dobj,word m_prep,
-			  int m_iobj, int cnum)
+static void push_subcall_grammar(const scan_state *sc)
 {
  /* run_metacommand should already have pushed cnum on the stack */
   substack[subcnt-1].vb=vb;
   substack[subcnt-1].prep=prep;
-  substack[subcnt-1].mactor=m_actor;
-  substack[subcnt-1].vcode=vcode;
-  substack[subcnt-1].mdobj=m_dobj;
-  substack[subcnt-1].mprep=m_prep;
-  substack[subcnt-1].miobj=m_iobj;
+  substack[subcnt-1].mactor=sc->actor;
+  substack[subcnt-1].vcode=sc->vcode;
+  substack[subcnt-1].mdobj=sc->dobj;
+  substack[subcnt-1].mprep=sc->prep;
+  substack[subcnt-1].miobj=sc->iobj;
 }
 
 /* Return false if something goes wrong-- such as stack underflow. */
-/* This is called *before* pop_subcall */
-static rbool pop_subcall_grammar(integer *m_actor,int *vcode,
-			 integer *m_dobj,word *m_prep,integer *m_iobj,
-			 int *cnum)
+/* This is called *before* pop_subcall; sc->i is the caller's command */
+static rbool pop_subcall_grammar(scan_state *sc)
 {
   if (subcnt==0) return 0;
   vb=substack[subcnt-1].vb;
   prep=substack[subcnt-1].prep;
-  *cnum=substack[subcnt-1].cnum;
-  *m_actor=substack[subcnt-1].mactor;
-  *vcode=substack[subcnt-1].vcode;
-  *m_dobj=substack[subcnt-1].mdobj;
-  *m_prep=substack[subcnt-1].mprep;
-  *m_iobj=substack[subcnt-1].miobj;
+  sc->i=substack[subcnt-1].cnum;
+  sc->actor=substack[subcnt-1].mactor;
+  sc->vcode=substack[subcnt-1].vcode;
+  sc->dobj=substack[subcnt-1].mdobj;
+  sc->prep=substack[subcnt-1].mprep;
+  sc->iobj=substack[subcnt-1].miobj;
   return 1;
 }
 
@@ -425,6 +459,98 @@ static rbool pop_subcall_grammar(integer *m_actor,int *vcode,
 /*  Run Metacommand                                                    */
 /* ------------------------------------------------------------------- */
 
+/* A fail_addr past the end of any command: failing falls off the end */
+#define FAIL_TO_END 32000
+
+/* Where run_metacommand is in an OR group */
+typedef struct {
+  rbool orflag;    /* Are we in an OR group? */
+  rbool ortrue;    /* Is current OR group true? */
+  rbool blocktrue; /* Is current block w/in OR true? */
+} or_state;
+
+/* Fold the last token's *fail into the OR group, as token tok starts */
+static void or_update(or_state *ors, const op_rec *tok, rbool *fail)
+{
+  if (tok->op==COND_OR) {
+    if (!ors->orflag) { /* First OR; set things up */
+      ors->orflag=1;
+      ors->ortrue=0;      
+      ors->blocktrue=1; 
+    }
+    ors->blocktrue=ors->blocktrue && !*fail; /* Was the previous token true? */
+    *fail=0;
+    ors->ortrue=ors->ortrue||ors->blocktrue;  /* OR in last block */
+    ors->blocktrue=1;  /* New block starts out true. */     
+  }
+  else if (ors->orflag) {  /* we're in the middle of a block */
+    ors->blocktrue=ors->blocktrue&&!*fail;  /* Add in previous token */
+    *fail=0;
+    if (tok->endor) {  /* i.e. not a conditional token */
+      ors->orflag=0;                  /* End of OR block */
+      ors->ortrue=ors->ortrue||ors->blocktrue;  /* OR in last block */
+      *fail=!ors->ortrue;  /* Success of whole group */
+    }
+  }
+}
+
+/* A Fail... token reached after a failure, in disambiguation: FailMessage
+   counts as an action token; ErrMessage and ErrStdMessage set the
+   disambiguation score and end the turn. */
+static meta_result disambig_failmsg(int oip, op_rec *tok)
+{
+  if (tok->op==ACT_ErrMessage || tok->op==ACT_ErrStdMessage) {
+    if (decode_args(oip,tok))
+      disambig_score=tok->arg1;
+    return META_END_TURN;
+  }
+  return META_DISAMBIG_HIT;
+}
+
+/* What special_token tells run_metacommand to do */
+typedef enum {
+  SPECIAL_NONE,  /* Not one of them: run the token as usual */
+  SPECIAL_NEXT,  /* Go on to the next token */
+  SPECIAL_EXIT   /* Return *result */
+} special_result;
+
+/* The tokens run_metacommand handles itself: OR, DoSubroutine, Return,
+   Goto and OnFailGoto.  ipc is where the next token starts. */
+static special_result special_token(const op_rec *tok, int cnum, int *ipc,
+				    int *fail_addr, meta_result *result)
+{
+  switch(tok->op) {
+  case COND_OR:
+    if (tracing()) debug_newline(tok->op,0);
+    return SPECIAL_NEXT; /* OR: skip further processing */
+  case ACT_DoSubroutine:
+    if (!push_subcall(cnum,*ipc,*fail_addr)) {
+      writeln("GAME ERROR: Subroutine stack overflow.");
+      *result=META_END_TURN;
+      return SPECIAL_EXIT;
+    }
+    subcall_arg=tok->arg1;
+    if (tracing()) debugout("--> Call\n");
+    *result=META_SUBCALL;
+    return SPECIAL_EXIT;
+  case ACT_Return:
+    return_pending=1;
+    if (tracing()) debugout("--> Return\n");
+    *result=META_RETURN;
+    return SPECIAL_EXIT;
+  case ACT_Goto:
+    *ipc=tok->arg1;
+    if (tracing()) debugout("\n");
+    return SPECIAL_NEXT;
+  case ACT_OnFailGoto:
+    *fail_addr=tok->arg1;
+    if (tracing()) debugout("\n");
+    return SPECIAL_NEXT;
+  default:
+    return SPECIAL_NONE;
+  }
+}
+
 static meta_result run_metacommand(int cnum, int *redir_offset)
 /* cnum=command number to run. */
 /* *redir_offset=offset of redirect header, if we exit with redirection. */
@@ -434,31 +560,28 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
   int r;        /* Used to hold return value from token execution */
   int fail_addr;  /* What address to jump to on failure */
   rbool fail;    /* Last token was a conditional token that failed */
-  rbool ortrue, blocktrue, orflag; /* OR stuff 
-				     orflag: Are we in an OR group? 
-				     ortrue: Is current OR group true? 
-				     blocktrue: Is current block w/in OR true?
-				     */
-  static rbool restart=0;  /* Restarting after subroutine?  */
+  or_state ors;
+  rbool resuming; /* Restarting after subroutine?  */
   op_rec currop;          /* Information on the current token and its args */
+  meta_result result;
   
-  fail_addr=32000; /* Fall off the end when we fail */
+  fail_addr=FAIL_TO_END; /* Fall off the end when we fail */
   fail=0;
   ipc=0;
-  orflag=blocktrue=ortrue=0;
+  ors.orflag=ors.blocktrue=ors.ortrue=0;
   *redir_offset=1;  /* Default: This is what RedirectTo does.
 		       Only XRedirect can send a different value */
 
-
-  if (restart)  /* finish up Return from subroutine */
+  resuming=return_pending;
+  if (resuming)  /* finish up Return from subroutine */
     pop_subcall(&cnum,&ipc,&fail_addr);
 
-  if (DEBUG_AGT_CMD && !supress_debug) {
+  if (tracing()) {
     debug_head(cnum);
-    if (restart) debugout("   (Resuming after subroutine)\n");
+    if (resuming) debugout("   (Resuming after subroutine)\n");
   }
 
-  restart=0;
+  return_pending=0;
 
   
   /* ==========  Main Loop ================= */
@@ -468,39 +591,12 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
     ipc+=decode_instr(&currop,command[cnum].data+ipc,command[cnum].cmdsize-ipc);
 
     /* -------  OR Logic --------------- */
-    if (currop.op==COND_OR) {
-      if (!orflag) { /* First OR; set things up */
-	orflag=1;
-	ortrue=0;      
-	blocktrue=1; 
-      }
-      blocktrue=blocktrue && !fail; /* Was the previous token true? */
-      fail=0;
-      ortrue=ortrue||blocktrue;  /* OR in last block */
-      blocktrue=1;  /* New block starts out true. */     
-    }
-    else if (orflag) {  /* we're in the middle of a block */
-      blocktrue=blocktrue&&!fail;  /* Add in previous token */
-      fail=0;
-      if (currop.endor) {  /* i.e. not a conditional token */
-	orflag=0;                  /* End of OR block */
-	ortrue=ortrue||blocktrue;  /* OR in last block */
-	fail=!ortrue;  /* Success of whole group */
-      }
-    }
+    or_update(&ors,&currop,&fail);
 
     /* ------------  FAILMESSAGE handling ------------- */
     if (currop.failmsg) {  /* Is the current token a Fail... token? */
       if (!fail) continue;  /* Skip it; look at next instruction */
-      /* ErrMessage and ErrStdMessage: set disambiguation score */
-      if (do_disambig) {
-	if (currop.op==ACT_ErrMessage || currop.op==ACT_ErrStdMessage) {
-	  if (!decode_args(oip,&currop)) return META_END_TURN;
-	  disambig_score=currop.arg1;
-	  return META_END_TURN;
-	}
-	else return META_DISAMBIG_HIT; /* FailMessage counts as an action token */
-      }
+      if (do_disambig) return disambig_failmsg(oip,&currop);
       /* Then run the failmessage, skipping the following step... */
     } 
     /* -------- Failure routines -------------------- */
@@ -508,7 +604,7 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
       /* consequences of failure */
       fail=0;  /* In case fail_addr doesn't point off the edge of the world */
       ipc=fail_addr;
-      fail_addr=32000; /* Reset fail_addr */
+      fail_addr=FAIL_TO_END; /* Reset fail_addr */
       continue; /* Usually fail_addr will fall off the end, causing this to
 		   return META_NEXT */
     }
@@ -521,37 +617,10 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
     }
 
     /* -------- Commands that need to be handled specially -------------- */
-    if (currop.op==COND_OR) {
-      if (DEBUG_AGT_CMD && !supress_debug) debug_newline(currop.op,0);
-      continue; /* OR: skip further processing */
-    }
-
-    if (currop.op==ACT_DoSubroutine) {
-      if (!push_subcall(cnum,ipc,fail_addr)) {
-	writeln("GAME ERROR: Subroutine stack overflow.");
-	return META_END_TURN;
-      }
-      subcall_arg=currop.arg1;
-      if (DEBUG_AGT_CMD && !supress_debug) debugout("--> Call\n");
-      return META_SUBCALL;
-    }
-
-    if (currop.op==ACT_Return) {
-      restart=1;
-      if (DEBUG_AGT_CMD && !supress_debug) debugout("--> Return\n");
-      return META_RETURN;
-    }
-
-    if (currop.op==ACT_Goto) {
-      ipc=currop.arg1;
-      if (DEBUG_AGT_CMD && !supress_debug) debugout("\n");
-      continue;
-    }
-
-    if (currop.op==ACT_OnFailGoto) {
-      fail_addr=currop.arg1;
-      if (DEBUG_AGT_CMD && !supress_debug) debugout("\n");
-      continue;
+    switch(special_token(&currop,cnum,&ipc,&fail_addr,&result)) {
+    case SPECIAL_NEXT: continue;
+    case SPECIAL_EXIT: return result;
+    case SPECIAL_NONE: break;
     }
 
     if (currop.op==ACT_XRedirect)
@@ -559,7 +628,7 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
 
     /* ---------- Disambiguation Success -------------- */
     if (do_disambig && currop.disambig) {
-      if (DEBUG_AGT_CMD && !supress_debug) debugout("==> ACTION\n");
+      if (tracing()) debugout("==> ACTION\n");
       return META_DISAMBIG_HIT;
     }
 
@@ -567,17 +636,17 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
     switch(r=exec_instr(&currop)) 
       {
       case INSTR_OK:  /* Normal action token or successful conditional token */
-	if (DEBUG_AGT_CMD && !supress_debug) debug_newline(currop.op,0);
+	if (tracing()) debug_newline(currop.op,0);
 	continue;
       case INSTR_FAIL: /* Conditional token: fail */
-	if (DEBUG_AGT_CMD && !supress_debug) {
-	  if (orflag) debugout("  (-->FAIL)\n");
+	if (tracing()) {
+	  if (ors.orflag) debugout("  (-->FAIL)\n");
 	  else debugout("--->FAIL\n");
 	}
 	fail=1;
 	continue;
       default: /* Return explicit value */
-	if (DEBUG_AGT_CMD && !supress_debug) {
+	if (tracing()) {
 	  if (r==INSTR_END+META_REDIRECT) debugout("-->Redirect\n");
 	  else debugout("==> END\n");
 	}
@@ -963,8 +1032,157 @@ static void scan_for_actor(integer m_actor, int *start, int *end)
 }
 
 
-/* m_<word> are the matching criterion; they have no *neccessary*
-  connection to dobj, iobj, etc. */
+/* The verb word the scan matches against */
+static void set_scan_verb(scan_state *sc)
+{
+  sc->verb=syntbl[auxsyn[sc->vcode]];
+}
+
+/* Set the scan range from (actor, vcode), and the verb word.  The end
+   always; the start, in sc->i, only with from_top. */
+static void set_scan_range(scan_state *sc, rbool from_top)
+{
+  set_scan_verb(sc);
+  if (sc->actor==0) {
+    if (from_top) sc->i=verbptr[sc->vcode];
+    sc->end=verbend[sc->vcode];
+  } else
+    scan_for_actor(sc->actor,from_top ? &sc->i : NULL,&sc->end);
+}
+
+
+/* -------- REDIRECTION  ------------ */
+/* This handles RedirectTo tokens: the header redir_offset on from the
+   command that ran gives the new grammar.  Returns 0 to stop scanning,
+   with *result what scan_metacommand returns. */
+static rbool scan_redirect(scan_state *sc, int redir_offset,
+			   meta_result *result)
+{
+  int oldi;
+
+  oldi=sc->i;
+  sc->i+=redir_offset;
+  if (sc->i==last_cmd || command[sc->i].actor>0) {
+    if (!PURE_ERROR) writeln("GAME ERROR: Invalid REDIRECT token.");
+    *result=META_END_TURN;
+    return 0;
+  }
+  if (MAX_REDIR!=0 && ++sc->redirect_count>MAX_REDIR) {
+    if (!PURE_ERROR) writeln("GAME ERROR: Infinite REDIRECT loop.");
+    /* The original runtimes hang here (Quest for the Black
+       Pearl, ATTACK SMYTHE with no doctor about: its command 130
+       redirects ATTACK DOCTOR to itself).  The commands have had
+       their say; leave the turn to the built-in verb rather
+       than end it without a word. */
+    *result=META_NEXT;
+    return 0;
+  }
+  if (tracing()) {
+    debugout("   ==>");
+    debug_head(sc->i);
+  }
+
+  /* REDIRECT :If we do a redirect from a broader grammar to a
+     narrower grammer, it will be noted so that certain types
+     of grammer checking can be disabled. */
+  if (sc->redir_flag!=NULL) {
+    if (*sc->redir_flag<2
+	&& redir_narrows_grammar(&command[oldi],&command[sc->i]))
+      *sc->redir_flag=2;
+
+    /* Set *redir_flag to at least 1 if we do *any* redirection. */
+    if (!*sc->redir_flag) *sc->redir_flag=1;
+  }
+
+  /* REDIRECT: Do the actual redirection, building the new command
+     header and shuffling around nouns and verbs as 
+     neccessary */
+  redirect_exec(&command[sc->i],&sc->actor,&sc->vcode,
+		&sc->dobj,&sc->prep,&sc->iobj,sc->any_scan);
+
+  /* REDIRECT: Start scanning again from the beginning.  So when i is
+     incremented, we start back at the correct start: i.e.  we start
+     scanning again from the beginning. It's even possible to use
+     REDIRECT to run verb commands from an AFTER command, although it
+     precludes other AFTER commands from running. */
+  if (mars_fix) /* In MARS, we *don't* go back to the top */
+    set_scan_verb(sc);
+  else {
+    set_scan_range(sc,1);
+    sc->i--; /* Back up one so that the following i++ we'll
+		be at the right location */
+  }
+  return 1;
+}
+
+
+/* -------- SUBROUTINE CALL  ------------ */
+/* Subroutine Call -- same idea as RedirectTo, but less complicated */
+static void scan_subcall(scan_state *sc)
+{
+  push_subcall_grammar(sc);
+  sc->vcode=verb_code(sub_name[subcall_arg-1]);
+  sc->actor=sc->dobj=sc->iobj=0; sc->prep=0;
+
+  /* In MARS, we *don't* go back to the top */
+  set_scan_range(sc,!mars_fix);
+  if (!mars_fix) sc->i--;
+}
+
+
+/* -------- RETURN  ------------ */
+/* Return: pop grammar state, then rerun the caller's command, at which
+   point run_metacommand will pop the rest of the stack.  Returns 0 if
+   there was no call to return from. */
+static rbool scan_return(scan_state *sc)
+{
+  if (!pop_subcall_grammar(sc)) {
+    writeln("GAME ERROR: Return without DoSubroutine.");
+    return 0;
+  }
+  set_scan_range(sc,0);
+  sc->i--; /* Cause the last command to restart */
+  return 1;
+}
+
+
+/* Run the commands in sc's range that match its grammar, following
+   redirections, calls and returns */
+static meta_result scan_commands(scan_state *sc)
+{
+  int redir_offset;   /* Used for multiple redirects in the same
+			 metacommand (which can occur in AGATE-style
+			 commands)-- this is used to hold the offset
+			 of the given redirect. */
+  meta_result result;
+
+  for(;sc->i<sc->end;sc->i++) {
+    if (command[sc->i].actor<0) continue; /* REDIRECT data; skip over it */
+    if (!cm_command(&command[sc->i],sc->actor,sc->verb,sc->dobj,sc->prep,
+		    sc->iobj))
+      continue;
+    switch (result=run_metacommand(sc->i,&redir_offset))
+      {
+      case META_DISAMBIG_HIT: /* We are doing disambiguation and reached
+				 an action token */
+      case META_END_CMDS:     /* Done with metacommands */
+      case META_END_TURN:     /* Done with turn */
+	return result;
+      case META_NEXT:break; /* Go onto next metacommand */
+      case META_REDIRECT: 
+	if (!scan_redirect(sc,redir_offset,&result)) return result;
+	break;
+      case META_SUBCALL:
+	scan_subcall(sc);
+	break;       
+      case META_RETURN:
+	if (!scan_return(sc)) return META_END_TURN;
+	break;
+      }
+  }
+  return META_NEXT; /* Done with this cycle of metacommands */
+}
+
 
 meta_result scan_metacommand(integer m_actor,int vcode,
 		     integer m_dobj, word m_prep, integer m_iobj,
@@ -976,25 +1194,10 @@ meta_result scan_metacommand(integer m_actor,int vcode,
    1+=Redirection occured
    2=Grammar-changing redirection occured. */
 {
-  int i, oldi;
-  word m_verb;
-  int scanend;
-  rbool any_scan=(vcode==0);  /* Scanning ANY commands (see
-				  classic_redirect_obj) */
-  int redir_offset;   /* Used for multiple redirects in the same
-			 metacommand (which can occur in AGATE-style
-			 commands)-- this is used to hold the offset
-			 of the given redirect. */
-  long redirect_count;  /* This is a safety measure: this keeps track of how 
-			many redirections have occured on a single turn, and
-			if there are "too many" it will issue an error message
-			and stop. This is to prevent the system from getting
-			into a redirection loop. The number should be set
-			high enough not to prevent deliberate loops, 
-			however. */
+  scan_state sc;
+  meta_result result;
 
-  rfree(substack); subcnt=0; subsize=0;
-  redirect_count=0;  
+  clear_subcalls();
 
   if (mars_fix)
     if (vcode==0 || m_actor==CMD_ACTOR_ANYBODY) return META_NEXT; 
@@ -1002,130 +1205,21 @@ meta_result scan_metacommand(integer m_actor,int vcode,
   if (m_actor==-ext_code[weverybody]) m_actor=CMD_ACTOR_ANYBODY;
 
 
-  if (DEBUG_AGT_CMD && !supress_debug) scan_dbg(vcode);
- 
-  m_verb=syntbl[auxsyn[vcode]];
-  if (m_actor==0) {
-    i=verbptr[vcode];
-    scanend=verbend[vcode];
-  } else
-    scan_for_actor(m_actor,&i,&scanend);
-  for(;i<scanend;i++)
-    if ( command[i].actor<0) {/* REDIRECT data; skip over it */;}
-    else if (cm_command(&command[i],m_actor,m_verb,m_dobj,m_prep,m_iobj)) 
-      switch (run_metacommand(i,&redir_offset))
-	{
-	case META_DISAMBIG_HIT:rfree(substack); return META_DISAMBIG_HIT; 
-	  /* We are doing disambiguation and reached
-	     an action token */
-	case META_NEXT:break; /* Go onto next metacommand */
-	case META_END_CMDS:
-	  rfree(substack); return META_END_CMDS;  /* Done with metacommands */
-	case META_END_TURN:
-	  rfree(substack); return META_END_TURN;  /* Done with turn */	  
+  if (tracing()) scan_dbg(vcode);
 
+  sc.actor=m_actor;
+  sc.vcode=vcode;
+  sc.dobj=m_dobj;
+  sc.prep=m_prep;
+  sc.iobj=m_iobj;
+  sc.any_scan=(vcode==0);
+  sc.redirect_count=0;
+  sc.redir_flag=redir_flag;
+  set_scan_range(&sc,1);
 
-	  /* -------- REDIRECTION  ------------ */
-	  /* This handles RedirectTo tokens */
-	case META_REDIRECT: 
-	  oldi=i;
-	  i+=redir_offset;
-	  if (i==last_cmd || command[i].actor>0) {
-	    if (!PURE_ERROR) writeln("GAME ERROR: Invalid REDIRECT token.");
-	    rfree(substack);
-	    return META_END_TURN;
-	  }
-	  if (MAX_REDIR!=0 && ++redirect_count>MAX_REDIR) {
-	    if (!PURE_ERROR) writeln("GAME ERROR: Infinite REDIRECT loop.");
-	    rfree(substack);
-	    /* The original runtimes hang here (Quest for the Black
-	       Pearl, ATTACK SMYTHE with no doctor about: its command 130
-	       redirects ATTACK DOCTOR to itself).  The commands have had
-	       their say; leave the turn to the built-in verb rather
-	       than end it without a word. */
-	    return META_NEXT;
-	  }
-	  if (DEBUG_AGT_CMD && !supress_debug) {
-	    debugout("   ==>");
-	    debug_head(i);
-	  }
-
-	  /* REDIRECT :If we do a redirect from a broader grammar to a
-	     narrower grammer, it will be noted so that certain types
-	     of grammer checking can be disabled. */
-	  if (redir_flag!=NULL) {
-	    if (*redir_flag<2
-		&& redir_narrows_grammar(&command[oldi],&command[i]))
-	      *redir_flag=2;
-
-	    /* Set *redir_flag to at least 1 if we do *any* redirection. */
-	    if (!*redir_flag) *redir_flag=1;
-	  }
-
-	  /* REDIRECT: Do the actual redirection, building the new command
-	     header and shuffling around nouns and verbs as 
-	     neccessary */
-	  redirect_exec(&command[i],&m_actor,&vcode,
-			&m_dobj,&m_prep,&m_iobj,any_scan);
-
-	  /* REDIRECT: Start scanning again from the beginning */
-	  if (!mars_fix) {/* In MARS, we *don't* go back to the top */
-	    if (m_actor!=0) 
-	      scan_for_actor(m_actor,&i,&scanend);
-	    else {
-	      i=verbptr[vcode];
-	      scanend=verbend[vcode];	
-	    }
-	    i--; /* Back up one so that the following i++ we'll
-		    be at the right location */
-	  }
-
- 	 /* So when i is incremented, we start back at the correct start: i.e.
-	    we start scanning again from the beginning. It's even possible
-	    to use REDIRECT to run verb commands from an AFTER command,
-	    although it precludes other AFTER commands from running. */
-	  m_verb=syntbl[auxsyn[vcode]];
-	  break;
-
-
-
-	  /* -------- SUBROUTINE CALL  ------------ */
-	case META_SUBCALL:	 /* Subroutine Call -- same idea as RedirectTo,
-		  but less complicated */
-	  push_subcall_grammar(m_actor,vcode,m_dobj,m_prep,m_iobj,i);
-	  vcode=verb_code(sub_name[subcall_arg-1]);
-	  m_actor=m_dobj=m_iobj=0; m_prep=0;
-	  
-	  if (!mars_fix) /* In MARS, we *don't* go back to the top */
-	      i=verbptr[vcode]-1;
-	  scanend=verbend[vcode];	
-	  m_verb=syntbl[auxsyn[vcode]];
-	  break;       
-
-
-	  /* -------- RETURN  ------------ */
-	case META_RETURN: /* Return: pop grammar state, then ... ? */
-	  if (!pop_subcall_grammar(&m_actor,&vcode,
-				   &m_dobj,&m_prep,&m_iobj,&i)) {
-	    writeln("GAME ERROR: Return without DoSubroutine.");
-	    rfree(substack);
-	    return META_END_TURN;
-	  }
-	  
-	  if (m_actor==0) 
-	    scanend=verbend[vcode];
-	  else 
-	    scan_for_actor(m_actor,NULL,&scanend);
-	  m_verb=syntbl[auxsyn[vcode]];
-
-	  i--; /* Cause the last command to restart,
-		  at which point run_command will pop the rest of the
-		  stack. */
-
-	  break;
-	}
+  result=scan_commands(&sc);
   rfree(substack);
-  return META_NEXT; /* Done with this cycle of metacommands */
+  return result;
 }
 
 /* ====================================================================*/
