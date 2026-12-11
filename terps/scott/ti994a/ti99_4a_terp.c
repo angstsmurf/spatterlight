@@ -74,6 +74,40 @@ static int NextByte(const uint8_t **ip)
    but the conditions and the ones that end the line or open a try block,
    which PerformTI99Line() handles itself. *ip is the next bytecode byte,
    and is moved past the parameters the opcode takes. */
+/* The cartridge (PHM3041, GPL at >70F7) swaps the player's room with
+   the byte at VDP >0C42 + index. Six room flags are bytes there, and
+   the first of them is also the room GOTO_STORED swaps with (>70A7).
+   Then come counters 0-7 as big-endian words (>0C48, SWAP_COUNTER at
+   >70B3), so room flags 6 to 21 are the bytes of a counter. Wizard's
+   End keeps rooms in flags 18 and 19, the bytes of counter 6, which it
+   never uses as a counter. Further on are the copy of the CPU state that
+   a save makes and the item locations; no game goes that far. */
+#define TI99_ROOM_FLAG_BYTES 6
+#define TI99_COUNTER_WORDS 8
+
+static void SwapLocAndTI99RoomByte(int index)
+{
+    int loc = MyLoc;
+    if (index == 0) {
+        MyLoc = SavedRoom;
+        SavedRoom = loc;
+    } else if (index < TI99_ROOM_FLAG_BYTES) {
+        MyLoc = RoomSaved[index];
+        RoomSaved[index] = loc;
+    } else if (index < TI99_ROOM_FLAG_BYTES + 2 * TI99_COUNTER_WORDS) {
+        int offset = index - TI99_ROOM_FLAG_BYTES;
+        int *counter = &Counters[offset / 2];
+        int shift = (offset % 2 == 0) ? 8 : 0;
+        MyLoc = (*counter >> shift) & 0xff;
+        *counter = (*counter & ~(0xff << shift)) | ((loc & 0xff) << shift);
+    } else {
+        debug_print("TI-99 room flag %d is past the counters\n", index);
+        return;
+    }
+    RequestRedraw();
+    Look();
+}
+
 static void ExecuteTI99Opcode(int opcode, const uint8_t **ip)
 {
     int second_param;
@@ -266,7 +300,7 @@ static void ExecuteTI99Opcode(int opcode, const uint8_t **ip)
         break;
 
     case TI99OP_SWAP_ROOM:
-        SwapLocAndRoomflag(NextByte(ip));
+        SwapLocAndTI99RoomByte(NextByte(ip));
         break;
 
     case TI99OP_SWAP_COUNTER:

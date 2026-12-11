@@ -215,6 +215,10 @@ void RefillLight(void)
 void SwapLocAndRoomflag(int index)
 {
     ACT_DEBUG("swap location<->roomflag[%d]\n", index);
+    if (index < 0 || index >= NUM_COUNTERS) {
+        debug_print("Room flag %d out of range, max %d\n", index, NUM_COUNTERS - 1);
+        return;
+    }
     int temp = MyLoc;
     MyLoc = RoomSaved[index];
     RoomSaved[index] = temp;
