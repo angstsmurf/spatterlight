@@ -25,11 +25,8 @@
 #include "irmak.h"
 #include "sagagraphics.h"
 #include "vector_common.h"
-#include "rtpi_graphics.h"
 
-#include "adventureland.h"
 #include "game_dispatch.h"
-#include "gremlins.h"
 
 #include "scott_parser.h"
 #include "us_display.h"
@@ -49,11 +46,6 @@
 #ifdef SPATTERLIGHT
 #include "glkimp.h"
 #endif
-
-/* Game-specific constants for display workarounds */
-#define SAVAGE_BEAR_ITEM 20
-#define SAVAGE_BEACH_ROOM 8
-#define SAVAGE_BEAR_IMAGE 9
 
 /* The windows, and the size of the top one in characters */
 winid_t Bottom, Top;
@@ -341,9 +333,10 @@ void DrawRoomItemImages(void)
         if (Items[ct].Image && Items[ct].Location == MyLoc) {
             if ((Items[ct].Flag & IMAGE_INDEX_MASK) == MyLoc) {
                 DrawImage(Items[ct].Image);
-                /* Draw the correct image of the bear on the beach */
-            } else if (BaseGame(CurrentGame) == SAVAGE_ISLAND && ct == SAVAGE_BEAR_ITEM && MyLoc == SAVAGE_BEACH_ROOM) {
-                DrawImage(SAVAGE_BEAR_IMAGE);
+            } else {
+                int image = GameItemImageElsewhere(ct);
+                if (image)
+                    DrawImage(image);
             }
         }
 }
@@ -354,9 +347,7 @@ void DrawRoomItemImages(void)
    Gremlins, Savage Island). Also draws visible item overlays. */
 void DrawRoomImage(void)
 {
-    if (BaseGame(CurrentGame) == ADVENTURELAND) {
-        AdventurelandDarkness();
-    }
+    GameRoomImage(ROOM_IMAGE_START);
 
     int dark = ItIsDark();
 
@@ -366,13 +357,8 @@ void DrawRoomImage(void)
         glk_request_timer_events(0);
         if (Game->type == US_VARIANT) {
             glk_window_clear(Graphics);
-            if (CurrentGame == RETURN_TO_PIRATES_ISLE) {
-                if (!DrawFuzzyRoom(MyLoc)) {
-                    ClearVDP();
-                }
-            } else {
+            if (!GameDarkRoomImage())
                 DrawUSRoom(0);
-            }
             DrawImageOrVector();
         } else {
             DrawBlack();
@@ -385,7 +371,7 @@ void DrawRoomImage(void)
         return;
     }
 
-    if (GameRoomImage())
+    if (GameRoomImage(ROOM_IMAGE_WHOLE))
         return;
 
     if (Rooms[MyLoc].Image == NO_IMAGE) {
@@ -401,15 +387,11 @@ void DrawRoomImage(void)
         return;
     }
 
-    int gremlins = (BaseGame(CurrentGame) == GREMLINS);
-    if (gremlins) {
-        GremlinsLook();
-    } else {
-        DrawImage(Rooms[MyLoc].Image & IMAGE_INDEX_MASK);
-    }
+    if (GameRoomImage(ROOM_IMAGE_LIT))
+        return;
+
+    DrawImage(Rooms[MyLoc].Image & IMAGE_INDEX_MASK);
     DrawRoomItemImages();
-    if (gremlins)
-        GremlinsKeepBlenderFrame();
 }
 
 static void WriteToRoomDescriptionStream(const char *fmt, ...)

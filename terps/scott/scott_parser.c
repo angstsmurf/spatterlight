@@ -17,7 +17,7 @@
 #include "scott_parser.h"
 #include "scott.h"
 #include "scott_display.h"
-#include "scott_game_info.h"
+#include "game_dispatch.h"
 #include "scott_meta.h"
 #include "scott_actions.h"
 
@@ -47,8 +47,6 @@
 #define TI99_O_UMLAUT 12
 
 /* Game-specific verb/noun indices for workarounds */
-#define SHERWOOD_REST_VERB 56
-#define GERMAN_FALLEN_NOUN 123
 
 /* Tokenized player input: parallel arrays of Unicode and ASCII word strings */
 /* Sizes of the word lists below, the same in every language */
@@ -1314,25 +1312,8 @@ int GetInput(int *vb, int *no)
         return 1;
     }
 
-    /* Hack to make ALLE FALLEN LASSEN work in German Gremlins */
-    /* The normal verb <-> noun switching mechanism gets confused
-       by the fact that the game lists FALLEN and LASSEN as both
-       verbs and nouns. */
-
-    if (IsGerman() && CurrentCommand->verb - GameHeader.NumWords == ALL && CurrentCommand->noun == GERMAN_FALLEN_NOUN) {
-        CurrentCommand->verb = DROP;
-        CurrentCommand->noun = ALL + GameHeader.NumWords;
-    }
-
-    /* Hack to make RESTORE and RESTART work in Robin of Sherwood
-       instead of being understood as REST, a synonym of WAIT. */
-    if (BaseGame(CurrentGame) == ROBIN_OF_SHERWOOD && CurrentCommand->verb == SHERWOOD_REST_VERB) {
-        char *verbword = CharWords[CurrentCommand->verbwordindex];
-        if (xstrncasecmp(verbword, "restore", strlen("restore")) == 0)
-            CurrentCommand->verb = GameHeader.NumWords + RESTORE;
-        else if (xstrncasecmp(verbword, "restart", strlen("restart")) == 0)
-            CurrentCommand->verb = GameHeader.NumWords + RESTART;
-    }
+    int vw = CurrentCommand->verbwordindex;
+    GameFixCommand(CurrentCommand, (vw >= 0 && vw < WordsInInput) ? CharWords[vw] : "");
 
     /* We use NumWords + verb for our extra commands
        such as UNDO and TRANSCRIPT */

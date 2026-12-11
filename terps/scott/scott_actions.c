@@ -20,12 +20,9 @@
 
 #include "sagagraphics.h"
 #include "vector_common.h"
-#include "rtpi_graphics.h"
 
 #include "closeups.h"
 #include "game_dispatch.h"
-#include "hulk.h"
-#include "seas_of_blood.h"
 
 #include "scott_parser.h"
 #include "ti99_4a_terp.h"
@@ -339,9 +336,7 @@ int PrintScore(void)
         sys[ON_A_SCALE_THAT_RATES], percent);
     if (n == GameHeader.Treasures) {
         Output(sys[YOUVE_SOLVED_IT]);
-        if (CurrentGame == RETURN_TO_PIRATES_ISLE) {
-            ShowUSCloseup(RTPI_WIN_IMAGE, 0);
-        }
+        GameWon();
         GameOver();
         return 1;
     }
@@ -636,9 +631,7 @@ static int ExecuteOpcode(int op, LineState *line)
             StopTime = SKIP_IMPLICIT_TURNS;
             break;
         case OP_LIST_INVENTORY:
-            if (BaseGame(CurrentGame) == SEAS_OF_BLOOD)
-                AdventureSheet();
-            else
+            if (!GameInventory())
                 ListInventory(0);
             if (Game->type == US_VARIANT && HasGraphics()) {
                 UpdateUSInventory();
@@ -755,9 +748,7 @@ static int ExecuteOpcode(int op, LineState *line)
         case OP_DRAW_IMAGE:
             p = NextParam(line);
             ACT_DEBUG("Draw Hulk image, parameter %d\n", p);
-            if (!ItIsDark() && BaseGame(CurrentGame) == HULK) {
-                DrawHulkImage(p);
-            } else if (Game->type == US_VARIANT) {
+            if (!GameDrawImageOpcode(p) && Game->type == US_VARIANT) {
                 ShowUSCloseup(p, 0);
             }
             break;
@@ -812,9 +803,7 @@ static void HandleGo(int direction, int dark)
         Output(sys[DANGEROUS_TO_MOVE_IN_DARK]);
     int nl = Rooms[MyLoc].Exits[direction - 1];
     if (nl != 0) {
-        /* Seas of Blood needs this to be able to flee back to the last room */
-        if (BaseGame(CurrentGame) == SEAS_OF_BLOOD)
-            SavedRoom = MyLoc;
+        GameBeforeMove();
         if (Options & (SPECTRUM_STYLE | TI994A_STYLE))
             Output(sys[OK]);
         MyLoc = nl;

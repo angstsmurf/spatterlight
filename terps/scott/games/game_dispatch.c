@@ -10,17 +10,23 @@
  *  Part of ScottFree, an interpreter for adventures in Scott Adams format
  *
  *  The places where the interpreter core hands over to the code of one
- *  Adventure International UK game: setup after loading, the game-specific
- *  opcode, the room picture and the timer animations.
+ *  game: setup after loading, opcodes, the room picture, the timer
+ *  animations, winning and the parsed command.
  */
 
+#include <string.h>
+
+
 #include "scott.h"
+
+#include "bsd.h"
 
 #include "sagadraw.h"
 #include "scott_display.h"
 #include "scott_game_info.h"
 
 #include "adventureland.h"
+#include "closeups.h"
 #include "game_dispatch.h"
 #include "gremlins.h"
 #include "hulk.h"
@@ -28,6 +34,19 @@
 #include "seas_of_blood.h"
 #include "secret_mission.h"
 #include "sysmess_maps.h"
+#include "us_display.h"
+
+#include "rtpi_graphics.h"
+
+/* Savage Island: the bear on the beach has a picture of its own */
+#define SAVAGE_BEAR_ITEM 20
+#define SAVAGE_BEACH_ROOM 8
+#define SAVAGE_BEAR_IMAGE 9
+
+/* Robin of Sherwood: REST, a synonym of WAIT */
+#define SHERWOOD_REST_VERB 56
+/* German Gremlins: FALLEN, as a noun */
+#define GERMAN_FALLEN_NOUN 123
 
 /* The message layout of the ZX Spectrum Adventureland, which Secret Mission
    shares */
@@ -213,11 +232,25 @@ void GameOpcode(int p)
     }
 }
 
-/* Draw the room picture if the current game has its own way of doing it.
-   Returns 1 if it did. */
-int GameRoomImage(void)
+/* Draw the room picture at the given step of DrawRoomImage() if the current
+   game has its own way of doing it. Returns 1 if it did. */
+int GameRoomImage(RoomImageStep step)
 {
-    switch (BaseGame(CurrentGame)) {
+    GameIDType game = BaseGame(CurrentGame);
+    if (step == ROOM_IMAGE_START) {
+        if (game == ADVENTURELAND)
+            AdventurelandDarkness();
+        return 0;
+    }
+    if (step == ROOM_IMAGE_LIT) {
+        if (game != GREMLINS)
+            return 0;
+        GremlinsLook();
+        DrawRoomItemImages();
+        GremlinsKeepBlenderFrame();
+        return 1;
+    }
+    switch (game) {
     case SEAS_OF_BLOOD:
         SeasOfBloodRoomImage();
         return 1;
@@ -249,5 +282,84 @@ int GameTimer(void)
         return 1;
     default:
         return 0;
+    }
+}
+
+/* Draw the picture of a dark room of a US game if the current game has its
+   own. Returns 1 if it did. */
+int GameDarkRoomImage(void)
+{
+    if (CurrentGame != RETURN_TO_PIRATES_ISLE)
+        return 0;
+    if (!DrawFuzzyRoom(MyLoc))
+        ClearVDP();
+    return 1;
+}
+
+/* The picture to draw for an item in the current room whose picture belongs
+   to another room, or 0 for none. */
+int GameItemImageElsewhere(int item)
+{
+    if (BaseGame(CurrentGame) == SAVAGE_ISLAND && item == SAVAGE_BEAR_ITEM && MyLoc == SAVAGE_BEACH_ROOM)
+        return SAVAGE_BEAR_IMAGE;
+    return 0;
+}
+
+/* Show the inventory if the current game has its own way of doing it.
+   Returns 1 if it did. */
+int GameInventory(void)
+{
+    if (BaseGame(CurrentGame) != SEAS_OF_BLOOD)
+        return 0;
+    AdventureSheet();
+    return 1;
+}
+
+/* Run the draw-picture opcode with the parameter p if the current game has
+   its own way of doing it. Returns 1 if it did. */
+int GameDrawImageOpcode(int p)
+{
+    if (BaseGame(CurrentGame) != HULK)
+        return 0;
+    if (!ItIsDark())
+        DrawHulkImage(p);
+    return 1;
+}
+
+/* Called before the player moves to another room with GO */
+void GameBeforeMove(void)
+{
+    /* Seas of Blood needs this to be able to flee back to the last room */
+    if (BaseGame(CurrentGame) == SEAS_OF_BLOOD)
+        SavedRoom = MyLoc;
+}
+
+/* Called when the player has stored every treasure, before the game ends */
+void GameWon(void)
+{
+    if (CurrentGame == RETURN_TO_PIRATES_ISLE)
+        ShowUSCloseup(RTPI_WIN_IMAGE, 0);
+}
+
+/* Rewrite a parsed command that the game's own dictionary gets wrong.
+   verbword is the verb as it was typed. */
+void GameFixCommand(Command *command, const char *verbword)
+{
+    /* ALLE FALLEN LASSEN in German Gremlins. The normal verb <-> noun
+       switching gets confused, because the game lists FALLEN and LASSEN
+       both as verbs and as nouns. */
+    if ((CurrentGame == GREMLINS_GERMAN || CurrentGame == GREMLINS_GERMAN_C64)
+        && command->verb - GameHeader.NumWords == ALL && command->noun == GERMAN_FALLEN_NOUN) {
+        command->verb = DROP;
+        command->noun = ALL + GameHeader.NumWords;
+    }
+
+    /* RESTORE and RESTART in Robin of Sherwood, which would otherwise be
+       understood as REST, a synonym of WAIT */
+    if (BaseGame(CurrentGame) == ROBIN_OF_SHERWOOD && command->verb == SHERWOOD_REST_VERB) {
+        if (xstrncasecmp(verbword, "restore", strlen("restore")) == 0)
+            command->verb = GameHeader.NumWords + RESTORE;
+        else if (xstrncasecmp(verbword, "restart", strlen("restart")) == 0)
+            command->verb = GameHeader.NumWords + RESTART;
     }
 }
