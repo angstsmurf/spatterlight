@@ -55,86 +55,82 @@ static void put32(uchar *p, glui32 v)
     put16(p + 2, v >> 16);
 }
 
-/* Append a `width` by `height` RGBA picture, each pixel drawn as a `scale`
- * by `scale` square, to the temporary file as a TIFF, its pixels deflated.
- * Returns where it starts and its length, or 0.
+/* The temporary file the glyphs and coloured cells are written to,
+ * glyph_path, made the first time; 0 if it cannot be.
  *
- * Built at one pixel a Spectrum pixel and scaled only as it is written, a
- * full screen of coloured cells is 192K in memory rather than 3M; and
- * deflated (at the fastest level, which costs no more time than writing
- * them whole did), its flat colours take a few K of the file rather than
- * 3M: the file reached 30M in a game and 1.3G over the walkthroughs
- * uncompressed, and is now at most 0.5M and 18M. */
-static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
-		      unsigned scale, glui32 *offset, glui32 *length)
+ * The file grows with every glyph drawn, to 0.5 MB in a long game, and is
+ * read again whenever a picture in it is shown, so it stays to the end. It
+ * goes in the Glk library's temp folder for the session, which glk_exit()
+ * removes (and the next session sweeps up after a crash). */
+static int glyph_file(void)
 {
-    enum { ENTRIES = 11, IFD = 8, BPS = IFD + 2 + ENTRIES * 12 + 4,
-	   PIXELS = BPS + 8, CHUNK = 16384 };
-    const unsigned W = width * scale, H = height * scale;
-    unsigned tags[ENTRIES][3] = {	/* tag, type, value */
-	{ 256, 3, W },			/* width */
-	{ 257, 3, H },			/* height */
-	{ 258, 3, BPS },		/* bits per sample: 4 SHORTs, at BPS */
-	{ 259, 3, 8 },			/* deflated */
-	{ 262, 3, 2 },			/* RGB */
-	{ 273, 4, PIXELS },		/* the one strip */
-	{ 277, 3, 4 },			/* samples per pixel */
-	{ 278, 3, H },			/* rows per strip */
-	{ 279, 4, 0 },			/* the strip's length, once deflated */
-	{ 284, 3, 1 },			/* interleaved */
-	{ 338, 3, 2 },			/* the fourth sample is alpha */
-    };
-    uchar *tiff, *e, *row;
-    size_t size = PIXELS + CHUNK;
-    z_stream z;
-    FILE *stream;
-    long start;
-    unsigned x, y, k;
-    int i, ok;
+    const char *folder;
+    int fd;
 
-    if (!glyph_path[0])
+    if (glyph_path[0])
+	return 1;
+    gettempdir();
+    folder = tempdir;
+    if (!folder[0])
+	return 0;
+    if (strlen(folder) + 32 > sizeof(glyph_path))
+	return 0;
+    strcpy(glyph_path, folder);
+    if (folder[strlen(folder) - 1] != '/')
+	strcat(glyph_path, "/");
+    strcat(glyph_path, "unquillglyphsXXXXXX.tiff");
+    fd = mkstemps(glyph_path, 5);
+    if (fd < 0)
     {
-	/* The file grows with every glyph drawn, to 0.5 MB in a long game,
-	 * and is read again whenever a picture in it is shown, so it stays
-	 * to the end. It goes in the Glk library's temp folder for the
-	 * session, which glk_exit() removes (and the next session sweeps up
-	 * after a crash). */
-	const char *folder;
-	int fd;
-
-	gettempdir();
-	folder = tempdir;
-	if (!folder[0])
-	    return 0;
-	if (strlen(folder) + 32 > sizeof(glyph_path))
-	    return 0;
-	strcpy(glyph_path, folder);
-	if (folder[strlen(folder) - 1] != '/')
-	    strcat(glyph_path, "/");
-	strcat(glyph_path, "unquillglyphsXXXXXX.tiff");
-	fd = mkstemps(glyph_path, 5);
-	if (fd < 0)
-	{
-	    glyph_path[0] = '\0';
-	    return 0;
-	}
-	close(fd);
-    }
-
-    /* The header, then the rows deflated after it, in one buffer that
-     * grows as they come. */
-    tiff = calloc(1, size);
-    row = malloc((size_t)W * 4);
-    memset(&z, 0, sizeof z);
-    if (!tiff || !row || deflateInit(&z, Z_BEST_SPEED) != Z_OK)
-    {
-	free(tiff);
-	free(row);
+	glyph_path[0] = '\0';
 	return 0;
     }
-    z.next_out = tiff + PIXELS;
+    close(fd);
+    return 1;
+}
+
+/* Append the `n` bytes at `data` to the temporary file; 1 and where they
+ * start (*offset) if they were written, else 0. */
+static int glyph_file_append(const uchar *data, size_t n, glui32 *offset)
+{
+    FILE *stream = fopen(glyph_path, "ab");
+    long start;
+    int ok;
+
+    if (!stream)
+	return 0;
+    fseek(stream, 0, SEEK_END);
+    start = ftell(stream);
+    ok = start >= 0 && fwrite(data, 1, n, stream) == n;
+    if (fclose(stream) != 0 || !ok)
+	return 0;
+    *offset = (glui32)start;
+    return 1;
+}
+
+/* A buffer of `skip` zero bytes, then the rows of a `width` by `height`
+ * RGBA picture deflated, each pixel a `scale` by `scale` square; *zlen is
+ * the deflated length. NULL if out of memory or zlib fails. */
+static uchar *tiff_deflate(const uchar *rgba, unsigned width, unsigned height,
+			   unsigned scale, size_t skip, size_t *zlen)
+{
+    enum { CHUNK = 16384 };
+    const unsigned W = width * scale, H = height * scale;
+    size_t size = skip + CHUNK;
+    uchar *out = calloc(1, size), *row = malloc((size_t)W * 4);
+    z_stream z;
+    unsigned x, y, k;
+    int ok = 1;
+
+    memset(&z, 0, sizeof z);
+    if (!out || !row || deflateInit(&z, Z_BEST_SPEED) != Z_OK)
+    {
+	free(out);
+	free(row);
+	return NULL;
+    }
+    z.next_out = out + skip;
     z.avail_out = CHUNK;
-    ok = 1;
     for (y = 0; y <= H && ok; y++)
     {
 	if (y < H)
@@ -153,15 +149,15 @@ static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
 
 	    if (!z.avail_out)
 	    {
-		uchar *bigger = realloc(tiff, size * 2);
+		uchar *bigger = realloc(out, size * 2);
 
 		if (!bigger)
 		{
 		    ok = 0;
 		    break;
 		}
-		tiff = bigger;
-		z.next_out = tiff + size;
+		out = bigger;
+		z.next_out = out + size;
 		z.avail_out = (uInt)size;
 		size *= 2;
 	    }
@@ -179,10 +175,53 @@ static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
     deflateEnd(&z);
     if (!ok)
     {
-	free(tiff);
-	return 0;
+	free(out);
+	return NULL;
     }
-    tags[8][2] = (unsigned)z.total_out;
+    *zlen = z.total_out;
+    return out;
+}
+
+/* Append a `width` by `height` RGBA picture, each pixel drawn as a `scale`
+ * by `scale` square, to the temporary file as a TIFF, its pixels deflated.
+ * Returns where it starts and its length, or 0.
+ *
+ * Built at one pixel a Spectrum pixel and scaled only as it is written, a
+ * full screen of coloured cells is 192K in memory rather than 3M; and
+ * deflated (at the fastest level, which costs no more time than writing
+ * them whole did), its flat colours take a few K of the file rather than
+ * 3M: the file reached 30M in a game and 1.3G over the walkthroughs
+ * uncompressed, and is now at most 0.5M and 18M. */
+static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
+		      unsigned scale, glui32 *offset, glui32 *length)
+{
+    enum { ENTRIES = 11, IFD = 8, BPS = IFD + 2 + ENTRIES * 12 + 4,
+	   PIXELS = BPS + 8 };
+    const unsigned W = width * scale, H = height * scale;
+    unsigned tags[ENTRIES][3] = {	/* tag, type, value */
+	{ 256, 3, W },			/* width */
+	{ 257, 3, H },			/* height */
+	{ 258, 3, BPS },		/* bits per sample: 4 SHORTs, at BPS */
+	{ 259, 3, 8 },			/* deflated */
+	{ 262, 3, 2 },			/* RGB */
+	{ 273, 4, PIXELS },		/* the one strip */
+	{ 277, 3, 4 },			/* samples per pixel */
+	{ 278, 3, H },			/* rows per strip */
+	{ 279, 4, 0 },			/* the strip's length, once deflated */
+	{ 284, 3, 1 },			/* interleaved */
+	{ 338, 3, 2 },			/* the fourth sample is alpha */
+    };
+    uchar *tiff, *e;
+    size_t zlen;
+    int i, ok;
+
+    if (!glyph_file())
+	return 0;
+    /* The header goes in the PIXELS bytes before the rows. */
+    tiff = tiff_deflate(rgba, width, height, scale, PIXELS, &zlen);
+    if (!tiff)
+	return 0;
+    tags[8][2] = (unsigned)zlen;
 
     tiff[0] = tiff[1] = 'I';		/* little-endian */
     put16(tiff + 2, 42);
@@ -202,21 +241,11 @@ static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
     for (i = 0; i < 4; i++)
 	put16(tiff + BPS + 2 * i, 8);
 
-    stream = fopen(glyph_path, "ab");
-    if (!stream)
-    {
-	free(tiff);
-	return 0;
-    }
-    fseek(stream, 0, SEEK_END);
-    start = ftell(stream);
-    size = PIXELS + z.total_out;
-    ok = start >= 0 && fwrite(tiff, 1, size, stream) == size;
+    ok = glyph_file_append(tiff, PIXELS + zlen, offset);
     free(tiff);
-    if (fclose(stream) != 0 || !ok)
+    if (!ok)
 	return 0;
-    *offset = (glui32)start;
-    *length = (glui32)size;
+    *length = (glui32)(PIXELS + zlen);
     return 1;
 }
 
