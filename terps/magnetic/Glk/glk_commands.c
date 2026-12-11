@@ -514,6 +514,17 @@ gms_command_graphics (const char *argument)
 static void
 gms_command_gamma (const char *argument)
 {
+  /* The modes, each with its name and another word for it. */
+  static const struct {
+    enum gms_gamma gamma;
+    const char *name, *alias;
+  } MODES[] = {
+    {GAMMA_HIGH, "high", NULL},
+    {GAMMA_NORMAL, "normal", "on"},
+    {GAMMA_OFF, "off", "none"}
+  };
+  enum { MODE_COUNT = sizeof (MODES) / sizeof (MODES[0]) };
+  int index;
   assert (argument);
 
   if (!gms_graphics.possible)
@@ -522,70 +533,41 @@ gms_command_gamma (const char *argument)
       return;
     }
 
-  if (gms_strcasecmp (argument, "high") == 0)
+  for (index = 0; index < MODE_COUNT; index++)
     {
-      if (gms_option.gamma == GAMMA_HIGH)
+      if (gms_strcasecmp (argument, MODES[index].name) == 0
+          || (MODES[index].alias
+              && gms_strcasecmp (argument, MODES[index].alias) == 0))
         {
-          gms_normal_string ("Glk automatic gamma correction mode is"
-                             " already 'high'.\n");
+          char message[64];
+
+          if (gms_option.gamma == MODES[index].gamma)
+            {
+              snprintf (message, sizeof (message),
+                        "Glk automatic gamma correction mode is"
+                        " already '%s'.\n", MODES[index].name);
+              gms_normal_string (message);
+              return;
+            }
+
+          gms_option.gamma = MODES[index].gamma;
+          gms_graphics_restart ();
+
+          snprintf (message, sizeof (message),
+                    "Glk automatic gamma correction mode is"
+                    " now '%s'.\n", MODES[index].name);
+          gms_normal_string (message);
           return;
         }
-
-      gms_option.gamma = GAMMA_HIGH;
-      gms_graphics_restart ();
-
-      gms_normal_string ("Glk automatic gamma correction mode is"
-                         " now 'high'.\n");
     }
 
-  else if (gms_strcasecmp (argument, "normal") == 0
-           || gms_strcasecmp (argument, "on") == 0)
-    {
-      if (gms_option.gamma == GAMMA_NORMAL)
-        {
-          gms_normal_string ("Glk automatic gamma correction mode is"
-                             " already 'normal'.\n");
-          return;
-        }
-
-      gms_option.gamma = GAMMA_NORMAL;
-      gms_graphics_restart ();
-
-      gms_normal_string ("Glk automatic gamma correction mode is"
-                         " now 'normal'.\n");
-    }
-
-  else if (gms_strcasecmp (argument, "none") == 0
-           || gms_strcasecmp (argument, "off") == 0)
-    {
-      if (gms_option.gamma == GAMMA_OFF)
-        {
-          gms_normal_string ("Glk automatic gamma correction mode is"
-                             " already 'off'.\n");
-          return;
-        }
-
-      gms_option.gamma = GAMMA_OFF;
-      gms_graphics_restart ();
-
-      gms_normal_string ("Glk automatic gamma correction mode is"
-                         " now 'off'.\n");
-    }
-
-  else if (strlen (argument) == 0)
+  if (strlen (argument) == 0)
     {
       gms_normal_string ("Glk automatic gamma correction mode is '");
-      switch (gms_option.gamma)
+      for (index = 0; index < MODE_COUNT; index++)
         {
-        case GAMMA_OFF:
-          gms_normal_string ("off");
-          break;
-        case GAMMA_NORMAL:
-          gms_normal_string ("normal");
-          break;
-        case GAMMA_HIGH:
-          gms_normal_string ("high");
-          break;
+          if (gms_option.gamma == MODES[index].gamma)
+            gms_normal_string (MODES[index].name);
         }
       gms_normal_string ("'.\n");
     }
@@ -1000,10 +982,38 @@ gms_command_summary (const char *argument)
  *
  * Document the available Glk commands.
  */
+/*
+ * gms_command_lookup()
+ *
+ * Find the command a word is the start of.  Returns it, or NULL if no
+ * command or more than one starts so; matches, if not NULL, is set to how
+ * many do.
+ */
+static gms_commandref_t
+gms_command_lookup (const char *word, int *matches)
+{
+  gms_commandref_t entry, matched = NULL;
+  int count = 0;
+
+  for (entry = GMS_COMMAND_TABLE; entry->command; entry++)
+    {
+      if (gms_strncasecmp (word, entry->command, strlen (word)) == 0)
+        {
+          count++;
+          matched = entry;
+        }
+    }
+  if (matches)
+    *matches = count;
+  return count == 1 ? matched : NULL;
+}
+
+
 static void
 gms_command_help (const char *command)
 {
   gms_commandref_t entry, matched;
+  int matches;
   assert (command);
 
   if (strlen (command) == 0)
@@ -1026,21 +1036,14 @@ gms_command_help (const char *command)
       return;
     }
 
-  matched = NULL;
-  for (entry = GMS_COMMAND_TABLE; entry->command; entry++)
+  matched = gms_command_lookup (command, &matches);
+  if (matches > 1)
     {
-      if (gms_strncasecmp (command, entry->command, strlen (command)) == 0)
-        {
-          if (matched)
-            {
-              gms_normal_string ("The Glk command ");
-              gms_standout_string (command);
-              gms_marked_string (" is ambiguous.  Try {glk help} for more"
-                                 " information.\n");
-              return;
-            }
-          matched = entry;
-        }
+      gms_normal_string ("The Glk command ");
+      gms_standout_string (command);
+      gms_marked_string (" is ambiguous.  Try {glk help} for more"
+                         " information.\n");
+      return;
     }
   if (!matched)
     {
@@ -1059,6 +1062,24 @@ gms_command_help (const char *command)
 
 
 /*
+ * gms_command_word()
+ *
+ * Find the word at the start of text, after any space, and end it with a
+ * NUL.  Returns where the rest of the text begins.
+ */
+static char *
+gms_command_word (char *text, char **word)
+{
+  text += strspn (text, "\t ");
+  *word = text;
+  text += strcspn (text, "\t ");
+  if (*text != '\0')
+    *text++ = '\0';
+  return text;
+}
+
+
+/*
  * gms_command_escape()
  *
  * This function is handed each input line.  If the line contains a specific
@@ -1071,6 +1092,7 @@ int
 gms_command_escape (const char *string, int *undo_command)
 {
   int posn;
+  const char *rest;
   char *string_copy, *command, *argument;
   assert (string && undo_command);
 
@@ -1082,29 +1104,14 @@ gms_command_escape (const char *string, int *undo_command)
   if (gms_strncasecmp (string + posn, "glk", strlen ("glk")) != 0)
     return FALSE;
 
-  /* Take a copy of the string, without any leading space or introducer. */
-  size_t stringlength = strlen (string + posn) + 1 - strlen ("glk");
-  string_copy = gms_malloc (stringlength);
-  strncpy (string_copy, string + posn + strlen ("glk"), stringlength);
-
   /*
-   * Find the subcommand; the first word in the string copy.  Find its end,
-   * and ensure it terminates with a NUL.
+   * Take a copy of the string, without any leading space or introducer,
+   * and find the subcommand and its argument, its first two words.
    */
-  posn = strspn (string_copy, "\t ");
-  command = string_copy + posn;
-  posn += strcspn (string_copy + posn, "\t ");
-  if (string_copy[posn] != '\0')
-    string_copy[posn++] = '\0';
-
-  /*
-   * Now find any argument data for the command, ensuring it too terminates
-   * with a NUL.
-   */
-  posn += strspn (string_copy + posn, "\t ");
-  argument = string_copy + posn;
-  posn += strcspn (string_copy + posn, "\t ");
-  string_copy[posn] = '\0';
+  rest = string + posn + strlen ("glk");
+  string_copy = gms_malloc (strlen (rest) + 1);
+  memcpy (string_copy, rest, strlen (rest) + 1);
+  gms_command_word (gms_command_word (string_copy, &command), &argument);
 
   /*
    * Try to handle the command and argument as a Glk subcommand.  If it
@@ -1113,26 +1120,12 @@ gms_command_escape (const char *string, int *undo_command)
    */
   if (strlen (command) > 0)
     {
-      gms_commandref_t entry, matched;
+      gms_commandref_t matched;
       int matches;
 
-      /*
-       * Search for the first unambiguous table command string matching
-       * the command passed in.
-       */
-      matches = 0;
-      matched = NULL;
-      for (entry = GMS_COMMAND_TABLE; entry->command; entry++)
-        {
-          if (gms_strncasecmp (command, entry->command, strlen (command)) == 0)
-            {
-              matches++;
-              matched = entry;
-            }
-        }
-
       /* If the match was unambiguous, call the command handler. */
-      if (matches == 1)
+      matched = gms_command_lookup (command, &matches);
+      if (matched)
         {
           if (!matched->undo_return)
             gms_normal_char ('\n');
