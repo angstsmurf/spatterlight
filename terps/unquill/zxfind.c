@@ -982,6 +982,8 @@ static int screen_sized(size_t len)
     return len >= ZX_SCREEN_LEN && len <= ZX_SCREEN_LEN + 0x40;
 }
 
+#define SHORTS_MAX 8	/* the short blocks kept, for a font set by code */
+
 /* What zx_tape_image() knows as it reads a tape. Programs (BASIC loaders)
  * are numbered from 1, as zx_tape_walk counts them. */
 struct tape
@@ -1015,6 +1017,11 @@ struct tape
     struct zx_stub flip;	/* the block it inverts, len 0 if none */
     uchar *flipped[ZX_STUBS_MAX]; /* inverted copies of such blocks */
     int nflipped;
+
+    /* The first short blocks of the tape: one may be code that sets the
+     * font, loaded where the image does not reach. */
+    struct { const uchar *at; size_t len; } shorts[SHORTS_MAX];
+    int nshorts;
 };
 
 /* A PROGRAM header: a new loader. Returns 0 if it starts the part after
@@ -1229,6 +1236,41 @@ static int tape_image(struct tape *t)
     return 0;
 }
 
+/* Set CHARS in the image of a tape read as its loaders would: the POKEs of
+ * the programs from the wanted part's first up to `charsby`, the one that
+ * loaded the database, then failing a font there, a short block's code. */
+static void tape_set_chars(struct tape *t, int charsby)
+{
+    int p = t->part > 1 ? t->partprog[t->part - 2] + 1 : 1;
+
+    if (p > charsby)
+	p = charsby;
+    for (; p <= charsby; p++)
+    {
+	unsigned lo = t->img[ZX_CHARS], hi = t->img[ZX_CHARS + 1], to;
+
+	if (t->chars[p][0] >= 0)
+	    lo = (unsigned)t->chars[p][0];
+	if (t->chars[p][1] >= 0)
+	    hi = (unsigned)t->chars[p][1];
+	/* Not where no font is: Avior's instructions have a font the
+	 * game loads over, and Fakultet's is made by code. */
+	to = hi << 8 | lo;
+	if (to == 0x3C00 || zx_font_fits(t->img, to))
+	    zx_set_chars(t->img, to);
+    }
+    for (p = 0; p < t->nshorts; p++)
+    {
+	unsigned to;
+
+	if (zx_font_fits(t->img, le16(t->img + ZX_CHARS)))
+	    break;
+	to = zx_code_chars(t->shorts[p].at, t->shorts[p].len, t->img);
+	if (to)
+	    zx_set_chars(t->img, to);
+    }
+}
+
 /* Put together in the 64K `img` the memory a Spectrum holds once the tape
  * `raw` (`tap`: a .tap, the blocks with no block ids) has loaded part
  * `part`. Standard-loader games carry each CODE block behind a header
@@ -1248,9 +1290,6 @@ int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
     struct zx_tape_walk w;
     int kind, found = -1;
     int charsby = 1;		/* the program that loaded the database */
-    const uchar *stub[8];	/* the short blocks */
-    size_t stublen[8];
-    int nstubs = 0;
     ushort at;
 
     game->parts = 1;
@@ -1285,10 +1324,10 @@ int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
 	    /* A short block may be a stub that sets the font, loaded where
 	     * the image does not reach: The Helm's goes in the printer
 	     * buffer. */
-	    if (w.paylen <= 512 && nstubs < 8)
+	    if (w.paylen <= 512 && t->nshorts < SHORTS_MAX)
 	    {
-		stub[nstubs] = w.payload;
-		stublen[nstubs++] = w.paylen;
+		t->shorts[t->nshorts].at = w.payload;
+		t->shorts[t->nshorts++].len = w.paylen;
 	    }
 	}
     }
@@ -1304,38 +1343,7 @@ int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
 
     found = tape_image(t);
     if (found)
-    {
-	int p = t->part > 1 ? t->partprog[t->part - 2] + 1 : 1;
-
-	if (p > charsby)
-	    p = charsby;
-	for (; p <= charsby; p++)
-	{
-	    unsigned lo = t->img[ZX_CHARS], hi = t->img[ZX_CHARS + 1], to;
-
-	    if (t->chars[p][0] >= 0)
-		lo = (unsigned)t->chars[p][0];
-	    if (t->chars[p][1] >= 0)
-		hi = (unsigned)t->chars[p][1];
-	    /* Not where no font is: Avior's instructions have a font the
-	     * game loads over, and Fakultet's is made by code. */
-	    to = hi << 8 | lo;
-	    if (to == 0x3C00 || zx_font_fits(t->img, to))
-	    {
-		zx_set_chars(t->img, to);
-	    }
-	}
-	for (p = 0; p < nstubs && !zx_font_fits(t->img, le16(t->img + ZX_CHARS));
-	     p++)
-	{
-	    unsigned to = zx_code_chars(stub[p], stublen[p], t->img);
-
-	    if (to)
-	    {
-		zx_set_chars(t->img, to);
-	    }
-	}
-    }
+	tape_set_chars(t, charsby);
 out:
     while (t->nflipped)
 	free(t->flipped[--t->nflipped]);
