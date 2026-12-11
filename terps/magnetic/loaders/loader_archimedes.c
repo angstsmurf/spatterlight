@@ -288,8 +288,10 @@ static int open_disk(const char *path, struct arc_disk *d)
 	return open_image(d);
 }
 
-/* Finds the game of path: an .adf file, or a folder with one. */
-static int find_disk(const char *path, struct arc_disk *d)
+/* Finds the game of path: an .adf file, or the first one of a folder
+   that has a game. If found_path isn't 0, the image's path goes there. */
+static int find_disk(const char *path, struct arc_disk *d, char *found_path,
+	size_t found_size)
 {
 	char *dir, **list = 0;
 	size_t count, i;
@@ -298,12 +300,16 @@ static int find_disk(const char *path, struct arc_disk *d)
 	if (!(dir = ldr_folder_of(path, &is_dir)))
 		return 0;
 	if (!is_dir)
-		ok = open_disk(path, d);
+	{
+		if ((ok = open_disk(path, d)) && found_path)
+			snprintf(found_path, found_size, "%s", path);
+	}
 	else
 	{
 		count = ldr_list_files(dir, "adf", &list);
 		for (i = 0; i < count && !ok; i++)
-			ok = open_disk(list[i], d);
+			if ((ok = open_disk(list[i], d)) && found_path)
+				snprintf(found_path, found_size, "%s", list[i]);
 		ldr_free_list(list, count);
 	}
 	free(dir);
@@ -444,7 +450,7 @@ static int arc_load(const char *path, struct ms_loaded_game *game,
 	struct arc_disk d;
 	int ok;
 
-	if (!find_disk(path, &d))
+	if (!find_disk(path, &d, 0, 0))
 		return -1;
 	if ((ok = build_mag(&d, &mag, err, err_size)))
 		ldr_set_game(game, &mag, &gfx, build_gfx(&d, &gfx), d.game->title, d.game->ifid);
@@ -458,28 +464,9 @@ static int arc_identify(const char *path, char *ifid, size_t ifid_size,
 	char *game_path, size_t game_path_size, const char **title)
 {
 	struct arc_disk d;
-	char *dir, **list = 0;
-	size_t count, i;
-	int is_dir, ok = 0;
+	int ok;
 
-	/* The image itself, or the first one of a folder that has a game. */
-	if (!(dir = ldr_folder_of(path, &is_dir)))
-		return -1;
-	if (!is_dir)
-	{
-		if ((ok = open_disk(path, &d)))
-			snprintf(game_path, game_path_size, "%s", path);
-	}
-	else
-	{
-		count = ldr_list_files(dir, "adf", &list);
-		for (i = 0; i < count && !ok; i++)
-			if ((ok = open_disk(list[i], &d)))
-				snprintf(game_path, game_path_size, "%s", list[i]);
-		ldr_free_list(list, count);
-	}
-	free(dir);
-	if (!ok)
+	if (!find_disk(path, &d, game_path, game_path_size))
 		return -1;
 	/* The path is in game_path already. */
 	ok = ldr_report_identity(ifid, ifid_size, game_path, game_path_size, title,
