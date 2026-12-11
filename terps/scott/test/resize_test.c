@@ -8,7 +8,7 @@
 /* Regression test for the crash on resizing the window while a multi-game
    disk's selection menu is up (pull request #212).
 
-   The menu (SelectGameFromMenu in scott_meta.c) runs from inside DetectGame(),
+   The menu (SelectGameFromMenu in scott_input.c) runs from inside DetectGame(),
    before any database is loaded, and its key loop hands every event that is
    not a key press to Updates(). An evtype_Arrange there made Updates() redraw
    the room -- Look() or DrawRoomImage() -- with Rooms, Items and Game all

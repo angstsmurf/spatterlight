@@ -8,6 +8,6 @@ verbs        86 decc08a3
 nouns        86 d2405393
 messages    100 2f0dcfee
 actions     202 71161c5c
-sysmess      71 630055e7
+sysmess      76 fd45e586
 zxscreen   6912 f15e80d1
 lineimages   41 7cd76993

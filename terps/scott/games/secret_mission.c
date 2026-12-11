@@ -16,7 +16,7 @@
 #include "sagagraphics.h"
 #include "game_specific.h"
 #include "scott.h"
-#include "scott_meta.h"
+#include "scott_input.h"
 #include "scott_actions.h"
 #include "scott_display.h"
 #include "secret_mission.h"

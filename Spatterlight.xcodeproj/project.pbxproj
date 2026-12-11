@@ -828,6 +828,7 @@
 		C30CAD022FAFD58800A90820 /* scott_actions.c in Sources */ = {isa = PBXBuildFile; fileRef = C30CAD012FAFD58800A90820 /* scott_actions.c */; };
 		C30CAD052FAFD61200A90820 /* scott_display.c in Sources */ = {isa = PBXBuildFile; fileRef = C30CAD042FAFD61200A90820 /* scott_display.c */; };
 		C30CAD072FAFD61400A90820 /* scott_meta.c in Sources */ = {isa = PBXBuildFile; fileRef = C30CAD062FAFD61400A90820 /* scott_meta.c */; };
+		C3109FD32798B19F00854ED0 /* scott_input.c in Sources */ = {isa = PBXBuildFile; fileRef = C3109FD42798B19F00854ED0 /* scott_input.c */; };
 		C30DAE6427EB06E6006C90FB /* gameinfo.c in Sources */ = {isa = PBXBuildFile; fileRef = C30DAE6327EB06E6006C90FB /* gameinfo.c */; };
 		C30E9626289929AC00590271 /* stdetect.c in Sources */ = {isa = PBXBuildFile; fileRef = C30E9625289929AC00590271 /* stdetect.c */; };
 		C30E9BB0289B264600B42825 /* apple2detect.c in Sources */ = {isa = PBXBuildFile; fileRef = C30E9BAF289B264600B42825 /* apple2detect.c */; };
@@ -3508,6 +3509,8 @@
 		C30CAD012FAFD58800A90820 /* scott_actions.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = scott_actions.c; sourceTree = "<group>"; };
 		C30CAD042FAFD61200A90820 /* scott_display.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = scott_display.c; sourceTree = "<group>"; };
 		C30CAD062FAFD61400A90820 /* scott_meta.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = scott_meta.c; sourceTree = "<group>"; };
+		C3109FD42798B19F00854ED0 /* scott_input.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = scott_input.c; sourceTree = "<group>"; };
+		C3109FD52798B19F00854ED0 /* scott_input.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = scott_input.h; sourceTree = "<group>"; };
 		C30D583F295F539100BA063C /* Spatterlight 13.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = "Spatterlight 13.xcdatamodel"; sourceTree = "<group>"; };
 		C30DAE6327EB06E6006C90FB /* gameinfo.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = gameinfo.c; sourceTree = "<group>"; usesTabs = 0; };
 		C30E9624289929AC00590271 /* stdetect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = stdetect.h; sourceTree = "<group>"; };
@@ -6747,6 +6750,8 @@
 				C30CAD042FAFD61200A90820 /* scott_display.c */,
 				C32705B92FB12CD4008E9E20 /* scott_meta.h */,
 				C30CAD062FAFD61400A90820 /* scott_meta.c */,
+				C3109FD52798B19F00854ED0 /* scott_input.h */,
+				C3109FD42798B19F00854ED0 /* scott_input.c */,
 				C3BCB7D528E8EBBB00D590ED /* title_image.h */,
 				C3BCB7D628E8EBBB00D590ED /* title_image.c */,
 				C3C0EE5F278B96CF0044A615 /* scott_game_info.h */,
@@ -9915,6 +9920,7 @@
 				C30C7AE328CA2C4F00D293BE /* sagagraphics.c in Sources */,
 				C318F76F2741AA5B006D626A /* scott.c in Sources */,
 				C30CAD072FAFD61400A90820 /* scott_meta.c in Sources */,
+				C3109FD32798B19F00854ED0 /* scott_input.c in Sources */,
 				C3C72B6F278CB0F900E095A6 /* detect_game.c in Sources */,
 				5C077A000000000000000015 /* scottfree_loader.c in Sources */,
 				5C077A000000000000000013 /* scott_database.c in Sources */,

@@ -32,6 +32,7 @@
 
 #include "scott.h"
 #include "scott_database.h"
+#include "scott_input.h"
 #include "scott_meta.h"
 #include "scott_opcodes.h"
 #include "scott_actions.h"

@@ -48,6 +48,7 @@ match a file against.
 | `scott_text.c` | The games' character sets: text to Unicode for display, typed Unicode folded to ASCII for the dictionary |
 | `scott_display.c` | Room description, inventory, windows and picture display |
 | `scott_meta.c` | Save, load, restart, transcript, undo and the other meta-commands |
+| `scott_input.c` | Single key presses: Enter after a picture, yes or no, the menu of a disk with several games |
 | `restore_state.c` | Snapshots of the game state for undo and RAM save |
 | `title_image.c` | Title pictures and title text |
 | `scott_database.c` | The database in memory: rooms, items, actions, messages, dictionary |

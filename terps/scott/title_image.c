@@ -24,7 +24,7 @@
 #include "zx_title.h"
 #include "scott.h"
 #include "detect_game.h"
-#include "scott_meta.h"
+#include "scott_input.h"
 #include "scott_display.h"
 
 #ifdef SPATTERLIGHT

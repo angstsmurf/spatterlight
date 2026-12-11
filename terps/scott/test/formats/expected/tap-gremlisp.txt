@@ -8,7 +8,7 @@ verbs       127 16051a4d
 nouns       127 99ad2ccf
 messages     99 b03d22b0
 actions     237 8cb0ddb8
-sysmess      71 c26108d5
+sysmess      76 2fef4b66
 zxscreen   6912 252f32f9
 irmak        74 2ec981a3 version=3
 tiles       256 5df36442

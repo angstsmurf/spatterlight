@@ -15,9 +15,6 @@
 #ifndef scott_meta_h
 #define scott_meta_h
 
-int YesOrNo(void);
-void HitEnter(void);
-int SelectGameFromMenu(const char *intro, const char **titles, int count);
 void SaveGame(void);
 void LoadGame(void);
 void RestartGame(void);

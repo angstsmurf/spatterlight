@@ -2554,7 +2554,12 @@ const char *sysdict[MAX_SYSMESS] = {
     "BAD DATA! Invalid save file.\n",
     "State saved.\n",
     "State restored.\n",
-    "No saved state exists.\n"
+    "No saved state exists.\n",
+    "Flicker is now on",
+    "Flicker is already on",
+    " (but delays are off, so it won't have any effect.)",
+    "Flicker is now off.",
+    "Flicker is already off."
 };
 
 /* These are supposed to be the original ScottFree system

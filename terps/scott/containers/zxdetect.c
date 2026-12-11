@@ -18,7 +18,7 @@
 
 #include "scott.h"
 #include "detect_game.h"
-#include "scott_meta.h"
+#include "scott_input.h"
 
 #include "decompressz80.h"
 #include "scott_game_info.h"
