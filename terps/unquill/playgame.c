@@ -174,11 +174,10 @@ void playgame(void)
     enum run_result r;
     char line[LINE_LEN], *p;
 
-	/* The undo stack is *not* cleared here. playgame() is re-entered to
-	 * resume the same game after an undo-after-death (see end_game_prompt),
-	 * and that path must keep its history. A genuinely new game clears it via
-	 * undo_reset() in the caller's play loop. */
-
+    /* The undo stack is *not* cleared here. playgame() is re-entered to
+     * resume the same game after an undo-after-death (see end_game_prompt),
+     * and that path must keep its history. A genuinely new game clears it
+     * via undo_reset() in the caller's play loop. */
     for (;;)
     {
 	if (desc)
@@ -204,8 +203,8 @@ void playgame(void)
 
 	tick_flags_each_turn();
 
-		/* Snapshot the state shown to the player so that a later "#undo"
-		 * can roll this move back. */
+	/* Snapshot the state shown to the player so that a later "#undo"
+	 * can roll this move back. */
 	save_undo();
 
 	read_command(line, sizeof line - 1);
@@ -237,7 +236,7 @@ void playgame(void)
 	    NOUN3 = matchword(&p);
 	}
 
-		/* The response table runs after the attempt to move. */
+	/* The response table runs after the attempt to move. */
 	if (try_move(verb))
 	{
 	    desc = 1;
@@ -373,7 +372,9 @@ static enum run_result doproc(ushort table, int run_all, uchar verb, uchar noun)
     return done;
 }
 
-uchar autobj(uchar noun)  /* Find object number for AUTOx actions */
+/* The object a noun names, for the AUTOx actions: 0xFF if none does, or
+ * if the game is an early one, which has no object words. */
+uchar autobj(uchar noun)
 {
     uchar n;
 
