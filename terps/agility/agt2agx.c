@@ -15,24 +15,23 @@
 static long cntvar, cntflag, cntcnt, cntquest, cntstr, cntsub;
 /* We can't count messages because they can be referenced by variable */
 
-#define m(cnt) do {if (arg>cnt) cnt=arg; return;} while(0) 
-
 static void check_arg(integer argtype, integer arg)
 {
+  long *cnt;
+
   if (argtype & AGT_VAR) argtype=AGT_VAR;
   switch(argtype) 
     {
-    case AGT_VAR:m(cntvar);
-    case AGT_FLAG:m(cntflag);
-    case AGT_CNT:m(cntcnt);
-    case AGT_QUEST:m(cntquest);
-    case AGT_STR:m(cntstr);
-    case AGT_SUB:m(cntsub);
-    default:break;
+    case AGT_VAR: cnt=&cntvar; break;
+    case AGT_FLAG: cnt=&cntflag; break;
+    case AGT_CNT: cnt=&cntcnt; break;
+    case AGT_QUEST: cnt=&cntquest; break;
+    case AGT_STR: cnt=&cntstr; break;
+    case AGT_SUB: cnt=&cntsub; break;
+    default: return;
     }
+  if (arg>*cnt) *cnt=arg;
 }
-
-#undef m
 
 /* AGT stores a lot of junk in the command blocks. This shortens the 
    command blocks to their real length (Determined by scanning for
