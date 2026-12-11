@@ -726,6 +726,82 @@ static GameIDType TryLoadingOld(const GameInfo *info, int dict_start)
     return info->gameID;
 }
 
+/* Read the picture lists of TryLoading(): the room pictures, the item
+   flags and the item pictures, each if the game has it. Returns 0 if one
+   is outside the file. */
+static int ReadImageTables(const GameInfo *info, uint8_t **ptr, size_t *offset,
+                           const uint8_t *end)
+{
+    if (info->start_of_room_image_list != 0) {
+        if (!SeekIfNeeded(info->start_of_room_image_list, offset, ptr)
+            || *ptr + GameHeader.NumRooms + 1 > end)
+            return 0;
+        for (int ct = 0; ct <= GameHeader.NumRooms; ct++) {
+            Rooms[ct].Image = *(*ptr)++;
+            debug_print("Room %d image: %d\n", ct, Rooms[ct].Image);
+        }
+    }
+
+    if (info->start_of_item_flags != 0) {
+        if (!SeekIfNeeded(info->start_of_item_flags, offset, ptr)
+            || *ptr + GameHeader.NumItems + 1 > end)
+            return 0;
+        for (int ct = 0; ct <= GameHeader.NumItems; ct++)
+            Items[ct].Flag = *(*ptr)++;
+    }
+
+    if (info->start_of_item_image_list != 0) {
+        if (!SeekIfNeeded(info->start_of_item_image_list, offset, ptr)
+            || *ptr + GameHeader.NumItems + 1 > end)
+            return 0;
+        for (int ct = 0; ct <= GameHeader.NumItems; ct++)
+            Items[ct].Image = *(*ptr)++;
+        debug_print("Offset after reading item images: %lx\n",
+                *ptr - entire_file - file_baseline_offset);
+    }
+    return 1;
+}
+
+/* Read the system messages and the direction names of TryLoading(), from
+   ptr and offset, where the item locations end. A game without them, or
+   with its directions missing, is still fine. Returns 0 if a listed
+   position is outside the file. */
+static int ReadSystemMessagesAndDirections(const GameInfo *info, uint8_t *ptr,
+                                           size_t offset, const uint8_t *end)
+{
+    if (SeekIfNeeded(info->start_of_system_messages, &offset, &ptr) == 0)
+        return 1;
+
+    int is_c64_english = (info->subtype & (C64 | ENGLISH)) == (C64 | ENGLISH);
+
+    if (is_c64_english)
+        offset = FindC64SystemMessages(offset);
+
+    ptr = SeekToPos(offset);
+    if (ptr == NULL)
+        return 0;
+    ReadTerminatedStrings(&ptr, end, system_messages, NUM_HOWARTH_SYSMESS, NULL);
+
+    debug_print("Offset after reading system messages: %lx\n",
+            ptr - entire_file);
+
+    if (is_c64_english)
+        return 1;
+
+    if (SeekIfNeeded(info->start_of_directions, &offset, &ptr) == 0)
+        return 0;
+
+    while (ptr < end && !isalpha(*ptr))
+        ptr++;
+    if (ptr >= end) {
+        debug_print("Read out of bounds!\n");
+        return 1;
+    }
+
+    ReadDirections(&ptr, end);
+    return 1;
+}
+
 /* Load an Adventure International UK / Brian Howarth game database given its
    GameInfo descriptor and dictionary offset.
    Dispatches to the SAGA binary loader for UK Hulk, to TryLoadingOld for
@@ -770,41 +846,8 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
 
     int compressed = (info->dictionary == FOUR_LETTER_COMPRESSED);
 
-/* MARK: room images */
-
-    if (info->start_of_room_image_list != 0) {
-        SEEK_OR_FAIL(info->start_of_room_image_list);
-        if (ptr + GameHeader.NumRooms + 1 > end)
-            return UNKNOWN_GAME;
-
-        for (int ct = 0; ct <= GameHeader.NumRooms; ct++) {
-            Rooms[ct].Image = *ptr++;
-            debug_print("Room %d image: %d\n", ct, Rooms[ct].Image);
-        }
-    }
-/* MARK: Item flags */
-
-    if (info->start_of_item_flags != 0) {
-        SEEK_OR_FAIL(info->start_of_item_flags);
-        if (ptr + GameHeader.NumItems + 1 > end)
-            return UNKNOWN_GAME;
-
-        for (int ct = 0; ct <= GameHeader.NumItems; ct++)
-            Items[ct].Flag = *(ptr++);
-    }
-
-/* MARK: item images */
-
-    if (info->start_of_item_image_list != 0) {
-        SEEK_OR_FAIL(info->start_of_item_image_list);
-        if (ptr + GameHeader.NumItems + 1 > end)
-            return UNKNOWN_GAME;
-
-        for (int ct = 0; ct <= GameHeader.NumItems; ct++)
-            Items[ct].Image = *(ptr++);
-        debug_print("Offset after reading item images: %lx\n",
-                ptr - entire_file - file_baseline_offset);
-    }
+    if (!ReadImageTables(info, &ptr, &offset, end))
+        return UNKNOWN_GAME;
 
 /* MARK: actions */
 
@@ -876,35 +919,7 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
 
 /* MARK: System messages */
 
-    if (SeekIfNeeded(info->start_of_system_messages, &offset, &ptr) == 0)
-        return info->gameID;
-
-    int is_c64_english = (info->subtype & (C64 | ENGLISH)) == (C64 | ENGLISH);
-
-    if (is_c64_english)
-        offset = FindC64SystemMessages(offset);
-
-    ptr = SeekToPos(offset);
-    if (ptr == NULL)
+    if (!ReadSystemMessagesAndDirections(info, ptr, offset, end))
         return UNKNOWN_GAME;
-    ReadTerminatedStrings(&ptr, end, system_messages, NUM_HOWARTH_SYSMESS, NULL);
-
-    debug_print("Offset after reading system messages: %lx\n",
-            ptr - entire_file);
-
-    if (is_c64_english)
-        return info->gameID;
-
-    SEEK_OR_FAIL(info->start_of_directions);
-
-    while (ptr < end && !isalpha(*ptr))
-        ptr++;
-    if (ptr >= end) {
-        debug_print("Read out of bounds!\n");
-        return info->gameID;
-    }
-
-    ReadDirections(&ptr, end);
-
     return info->gameID;
 }
