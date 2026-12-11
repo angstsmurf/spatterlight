@@ -188,7 +188,6 @@ typedef struct {
   int allocation;             /* Elements allocated to each of the above. */
   int length;                 /* Elements actually buffered. */
 } gagt_string_t;
-typedef gagt_string_t * gagt_stringref_t;
 
 /*
  * Definition of a page buffer entry.  This is a structure that holds the

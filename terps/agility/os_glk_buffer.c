@@ -62,6 +62,8 @@ static gagt_lineref_t gagt_page_head = NULL,
  */
 gagt_string_t gagt_current_buffer = { NULL, NULL, 0, 0 };
 
+typedef gagt_string_t *gagt_stringref_t;
+
 /*
  * gagt_string_append()
  * gagt_string_transfer()
