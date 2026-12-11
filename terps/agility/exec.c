@@ -944,7 +944,7 @@ void add_time(int dt)
   else {  /* Normal version */
     min+=time_minutes(dt);
     hr+=time_hours(dt);}
-  while(min<0) {min=min+60;hr++;}
+  while(min<0) {min=min+60;hr--;}
   hr+=min/60; min=min%60;
   while(hr<0) hr+=24;
   hr=hr%24;
