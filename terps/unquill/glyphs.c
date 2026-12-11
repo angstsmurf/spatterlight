@@ -489,24 +489,116 @@ static void colour_letter_rows(unsigned short cell, uchar rows[8])
 }
 
 
+/* Draw the cells into `rgba`, W1 by H1 pixels at 1x, zeroed: each in its
+ * ink and paper, except that cells on the plain paper outside the coloured
+ * columns are left clear, their ink `text`'s colour. With `solid`, the
+ * columns from the first coloured one to the last are all picture. */
+static void colour_cells_pixels(const screen_row *rows, int nrows, int col,
+				int ncols, uchar plain, int solid,
+				glui32 text, uchar *rgba, unsigned W1)
+{
+    int r, c, x, y;
+    glui32 plain_ink, plain_paper;
+    int first = SCREEN_COLS, last = -1;	/* the columns with colour */
+
+    cell_colours((uchar)(plain & 0x7F), &plain_ink, &plain_paper);
+    if (solid && nrows == 1 && ncols == 1)
+    {
+	first = col;	/* a single cell is all picture */
+	last = col;
+    }
+    else if (solid)
+	for (r = 0; r < nrows; r++)
+	    for (c = 0; c < rows[r].n; c++)
+		if (cell_coloured(rows[r].attrs[c], plain))
+		{
+		    if (first > c)
+			first = c;
+		    if (last < c)
+			last = c;
+		}
+    for (r = 0; r < nrows; r++)
+    {
+	for (c = col; c < col + ncols && (c < rows[r].n || c <= last); c++)
+	{
+	    /* past the row's end, the paper it was cleared to */
+	    unsigned short cell = c < rows[r].n ? rows[r].cells[c] : ' ';
+	    uchar attr = c < rows[r].n ? rows[r].attrs[c] : plain, glyph[8];
+	    glui32 ink, paper;
+	    int clear;
+
+	    cell_colours(attr, &ink, &paper);
+	    clear = paper == plain_paper && (c < first || c > last);
+	    if (clear)
+		ink = text;		/* as a graphic in plain text is */
+	    if (cell >= 256)
+		glyph_rows((uchar)(cell - 256), glyph);
+	    else
+		colour_letter_rows(cell, glyph);
+	    for (y = 0; y < 8; y++)
+		for (x = 0; x < 8; x++)
+		{
+		    uchar *px = rgba + 4 * ((size_t)(r * 8 + y) * W1
+					    + (c - col) * 8 + x);
+		    int set = glyph[y] & (0x80 >> x);
+		    glui32 colour = set ? ink : paper;
+
+		    if (!set && clear)
+			continue;
+		    px[0] = (colour >> 16) & 0xFF;
+		    px[1] = (colour >> 8) & 0xFF;
+		    px[2] = colour & 0xFF;
+		    px[3] = 0xFF;
+		}
+	}
+    }
+}
+
+/* The image of the W1 by H1 pixels at `rgba`, each a COLOUR_SCALE square:
+ * one the memo has with the same pixels, else a new one written out.
+ * *pixels is the pixels' hash. 0 if it cannot be written. */
+static glui32 colour_cells_resource(const uchar *rgba, unsigned W1,
+				    unsigned H1, unsigned long long *pixels)
+{
+    const unsigned W = W1 * COLOUR_SCALE, H = H1 * COLOUR_SCALE;
+    glui32 offset, length, image = 0;
+    unsigned long long h = memo_mix(memo_mix(0xCBF29CE484222325ULL, W), H);
+    unsigned x, y;
+    size_t i;
+    int r;
+
+    for (y = 0; y < H1; y++)
+	for (x = 0; x < W1; x++)
+	{
+	    i = 4 * ((size_t)y * W1 + x);
+	    h = memo_mix(h, (unsigned)rgba[i] | rgba[i + 1] << 8
+			    | rgba[i + 2] << 16 | (unsigned)rgba[i + 3] << 24);
+	}
+    *pixels = h;
+    for (r = 0; r < ncolour_memo && !image; r++)
+	if (colour_memo[r].pixels == h)
+	    image = colour_memo[r].image;
+    if (!image && tiff_write(rgba, W1, H1, COLOUR_SCALE, &offset, &length))
+	image = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
+					   offset, length);
+    return image;
+}
+
+/* The image of `ncols` columns from `col` of `nrows` screen rows, in
+ * their colours: from the memo if these cells were drawn before
+ * (colour_cells_pixels, colour_cells_resource). 0 if it cannot be drawn. */
 static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
 				 int ncols, uchar plain, int solid)
 {
-    const unsigned W = (unsigned)ncols * 8 * COLOUR_SCALE;
-    const unsigned H = (unsigned)nrows * 8 * COLOUR_SCALE;
-    const unsigned W1 = W / COLOUR_SCALE, H1 = H / COLOUR_SCALE;	/* built at 1x */
-    int r, c, x, y;
-    glui32 plain_ink, plain_paper;
-    glui32 text, offset, length, image = 0;
+    const unsigned W1 = (unsigned)ncols * 8, H1 = (unsigned)nrows * 8;
+    int r, c;
+    glui32 text, image = 0;
     unsigned long long hash = 0xCBF29CE484222325ULL, pixels;
-    size_t i;
     uchar *rgba;
-    int first = SCREEN_COLS, last = -1;	/* the columns with colour */
 
     if (!mainwin
 	|| !glk_gestalt(gestalt_DrawImage, wintype_TextBuffer))
 	return 0;
-    cell_colours((uchar)(plain & 0x7F), &plain_ink, &plain_paper);
     for (r = 0; r < nrows; r++)
 	for (c = col; c < rows[r].n && c < col + ncols; c++)
 	    if (rows[r].cells[c] >= 256
@@ -530,87 +622,17 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
     for (r = 0; r < ncolour_memo; r++)
 	if (colour_memo[r].hash == hash)
 	    image = colour_memo[r].image;
+    if (image)
+	return image;
 
-    if (!image)
-    {
-	rgba = calloc((size_t)W1 * H1, 4);
-	if (!rgba)
-	    return 0;
-	if (solid && nrows == 1 && ncols == 1)
-	{
-	    first = col;	/* a single cell is all picture */
-	    last = col;
-	}
-	else if (solid)
-	    for (r = 0; r < nrows; r++)
-		for (c = 0; c < rows[r].n; c++)
-		    if (cell_coloured(rows[r].attrs[c], plain))
-		    {
-			if (first > c)
-			    first = c;
-			if (last < c)
-			    last = c;
-		    }
-	for (r = 0; r < nrows; r++)
-	{
-	    for (c = col; c < col + ncols && (c < rows[r].n || c <= last); c++)
-	    {
-		/* past the row's end, the paper it was cleared to */
-		unsigned short cell = c < rows[r].n ? rows[r].cells[c] : ' ';
-		uchar attr = c < rows[r].n ? rows[r].attrs[c] : plain, glyph[8];
-		glui32 ink, paper;
-		int clear;
-
-		cell_colours(attr, &ink, &paper);
-		clear = paper == plain_paper && (c < first || c > last);
-		if (clear)
-		    ink = text;		/* as a graphic in plain text is */
-		if (cell >= 256)
-		    glyph_rows((uchar)(cell - 256), glyph);
-		else
-		    colour_letter_rows(cell, glyph);
-		for (y = 0; y < 8; y++)
-		    for (x = 0; x < 8; x++)
-		    {
-			uchar *px = rgba + 4 * ((size_t)(r * 8 + y) * W1
-						+ (c - col) * 8 + x);
-			int set = glyph[y] & (0x80 >> x);
-			glui32 colour = set ? ink : paper;
-
-			if (!set && clear)
-			    continue;
-			px[0] = (colour >> 16) & 0xFF;
-			px[1] = (colour >> 8) & 0xFF;
-			px[2] = colour & 0xFF;
-			px[3] = 0xFF;
-		    }
-	    }
-	}
-	/* The picture as drawn, each pixel a COLOUR_SCALE square. */
-	pixels = memo_mix(memo_mix(0xCBF29CE484222325ULL, W), H);
-	for (y = 0; y < (int)H1; y++)
-	    for (x = 0; x < (int)W1; x++)
-	    {
-		i = 4 * ((size_t)y * W1 + (size_t)x);
-		pixels = memo_mix(pixels, (unsigned)rgba[i] | rgba[i + 1] << 8
-					  | rgba[i + 2] << 16 | (unsigned)rgba[i + 3] << 24);
-	    }
-	for (r = 0; r < ncolour_memo && !image; r++)
-	    if (colour_memo[r].pixels == pixels)
-		image = colour_memo[r].image;
-	if (!image)
-	{
-	    r = tiff_write(rgba, W1, H1, COLOUR_SCALE, &offset, &length);
-	    if (r)
-		image = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
-						   offset, length);
-	}
-	free(rgba);
-	if (!image)
-	    return 0;
+    rgba = calloc((size_t)W1 * H1, 4);
+    if (!rgba)
+	return 0;
+    colour_cells_pixels(rows, nrows, col, ncols, plain, solid, text, rgba, W1);
+    image = colour_cells_resource(rgba, W1, H1, &pixels);
+    free(rgba);
+    if (image)
 	colour_memo_add(hash, pixels, image);
-    }
-
     return image;
 }
 
