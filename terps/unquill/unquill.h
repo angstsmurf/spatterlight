@@ -63,6 +63,9 @@ static inline unsigned long fnv1a(unsigned long h, const uchar *p, size_t n)
 void dec32(ushort);		/* a number, printed by opch32() */
 
 void unquill_load(void);	/* load the game, from the command line */
+/* The game file in infile anew, with its loading screen (partflow.c) */
+void reload_database(void);
+void load_tape_part(int n);	/* part n of the game's tape or disk */
 void open_main_window(void);	/* mainwin, or quit */
 extern winid_t mainwin;		/* the game's window */
 /* Ask for a file and open it; NULL if cancelled (*cancelled) or not opened */

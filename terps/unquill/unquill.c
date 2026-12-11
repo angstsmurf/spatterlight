@@ -424,15 +424,10 @@ static void reset_part(int quiet)
     load_database(parts_now.part, quiet);
 }
 
-void reset_database(void)
-{
-    reset_part(0);
-}
-
-/* The same, with its loading screen. */
+/* The same, telling the player, with its loading screen. */
 void reload_database(void)
 {
-    reset_database();
+    reset_part(0);
     show_zx_loadscreen();
 }
 
