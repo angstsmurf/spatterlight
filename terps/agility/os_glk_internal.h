@@ -29,7 +29,10 @@
  *   os_glk_status.c    the status line
  *   os_glk_style.c     AGT colours and attributes, Glk style selection
  *   os_glk_buffer.c    the line and page buffers, agt_puts, agt_newline
- *   os_glk_reflow.c    paragraphs, font hints and special paragraphs
+ *   os_glk_paragraph.c the page divided into paragraphs, and their iterators
+ *   os_glk_hints.c     font hints for the lines of each paragraph
+ *   os_glk_hyphen.c    which line-end hyphens are kept when lines join
+ *   os_glk_specials.c  interpreter paragraphs shown in the port's own words
  *   os_glk_display.c   output of the analysed page, agt_clrscr
  *   os_glk_title.c     delays, the title screen and box drawing
  *   os_glk_commands.c  "glk ..." command escapes and abbreviations
@@ -309,14 +312,23 @@ gagt_lineref_t gagt_get_first_page_line (void);
 gagt_lineref_t gagt_get_next_page_line (const gagt_lineref_t line);
 gagt_lineref_t gagt_get_prior_page_line (const gagt_lineref_t line);
 
-/* os_glk_reflow.c */
+/* os_glk_paragraph.c */
 void gagt_paragraphs_delete (void);
 void gagt_paragraph_page (void);
 gagt_paragraphref_t gagt_get_first_paragraph (void);
 gagt_paragraphref_t gagt_get_next_paragraph (const gagt_paragraphref_t paragraph);
 gagt_lineref_t gagt_get_first_paragraph_line (const gagt_paragraphref_t paragraph);
 gagt_lineref_t gagt_get_next_paragraph_line (const gagt_lineref_t line);
+gagt_lineref_t gagt_get_prior_paragraph_line (const gagt_lineref_t line);
+int gagt_get_paragraph_line_count (const gagt_paragraphref_t paragraph);
+
+/* os_glk_hints.c */
 void gagt_assign_font_hints (void);
+
+/* os_glk_hyphen.c */
+void gagt_mark_kept_hyphens (gagt_lineref_t first_line);
+
+/* os_glk_specials.c */
 void gagt_mark_specials (void);
 glui32 gagt_display_special (const gagt_specialref_t special, glui32 current_style);
 int gagt_special_number (const gagt_specialref_t special);
