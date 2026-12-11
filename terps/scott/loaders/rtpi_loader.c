@@ -639,6 +639,8 @@ GameIDType DetectRTPI(uint8_t *data, size_t datalength) {
     if (LoadRTPI(grom_data, GROM_FLAT_SIZE, rtpi_info) == RETURN_TO_PIRATES_ISLE) {
         free(grom_data);
         SetupRTPIColors();
+        CurrentGame = RETURN_TO_PIRATES_ISLE;
+        Played.type = US_VARIANT;
         return RETURN_TO_PIRATES_ISLE;
     }
 

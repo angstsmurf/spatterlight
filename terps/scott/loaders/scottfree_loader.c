@@ -270,8 +270,12 @@ GameIDType LoadDatabase(FILE *f)
     }
 
     /* DetectGame looks for its pictures */
-    if (extra == HULK_DOS_ID)
-        return HULK_US;
-    return SCOTTFREE;
+    if (extra == HULK_DOS_ID) {
+        CurrentGame = HULK_US;
+        Played.type = US_VARIANT;
+    } else {
+        CurrentGame = SCOTTFREE;
+    }
+    return CurrentGame;
 }
 

@@ -202,8 +202,10 @@ GameIDType DetectGame(const char *file_name)
     GameIDType detectedGame = LoadDatabase(f);
     /* The DOS release of Hulk is a plain-text database with its
        pictures in files beside it. Without them it is played as text. */
-    if (detectedGame == HULK_US && !LoadDOSImages())
-        detectedGame = SCOTTFREE;
+    if (detectedGame == HULK_US && !LoadDOSImages()) {
+        detectedGame = CurrentGame = SCOTTFREE;
+        Played.type = NO_TYPE;
+    }
 
     size_t result = 0;
     if (detectedGame == UNKNOWN_GAME) {
@@ -227,14 +229,6 @@ GameIDType DetectGame(const char *file_name)
             return UNKNOWN_GAME;
         }
     }
-
-    if (detectedGame == HULK_US || detectedGame == RETURN_TO_PIRATES_ISLE) {
-        CurrentGame = detectedGame;
-        Played.type = US_VARIANT;
-    }
-
-    if (detectedGame == SCOTTFREE || detectedGame == TI994A)
-        CurrentGame = detectedGame;
 
     int mysterious = MysteriousSubtype();
     if (mysterious) {

@@ -600,5 +600,6 @@ static GameIDType TryLoadingTI994A(const DATAHEADER *dh)
     }
 
     CurrentSys = SYS_TI994A;
+    CurrentGame = TI994A;
     return TI994A;
 }
