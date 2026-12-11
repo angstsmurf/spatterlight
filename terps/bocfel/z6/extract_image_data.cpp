@@ -98,13 +98,15 @@ static const glui32 kMinBlorbResourceSize = 8;
 typedef struct InfocomImageFileHeader {
     uint8_t  disk_part; // Which disk this file belongs to (1-based)
     uint8_t  flags; // Format flags; 0x0e indicates monochrome Mac graphics
+
     // Offset of the shared Huffman tree, in 2-byte units (see
     // kGlobalHuffmanFlag). In the files that set it, it points right after
     // the directory. 0 in the PC and Apple II files, which are not
     // Huffman-coded, and in the colour Shogun file, where every picture has
     // a tree of its own.
     uint16_t global_huffman_offset;
-    uint16_t image_count;// Total number of images described in the directory
+    uint16_t image_count; // Total number of images described in the directory
+
     // Byte offset of the global directory, which says which disk's file each
     // image is in: a count word followed by one word per image. Only set in
     // the first file of the two-disk PC EGA games (Arthur, Journey). The
@@ -116,6 +118,7 @@ typedef struct InfocomImageFileHeader {
     uint8_t  directory_entry_size; // Size in bytes of each directory entry (8, 12, 14, or 16)
     uint8_t  padding; // Always 0
     uint16_t checksum;
+
     // "Kinda meaningless" according to the IBM sources. The bytes 01 00,
     // whatever the byte order of the rest of the file, except on sides 3-5
     // of the Apple II Journey, where this and the release number are 0.
