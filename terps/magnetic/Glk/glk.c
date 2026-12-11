@@ -1300,6 +1300,40 @@ gms_number_option (int argc, char *argv[], int *argv_index,
   return TRUE;
 }
 
+/* The flags that turn an option off; -ng, for gamma, is not a flag. */
+static const struct {
+  const char *flag;
+  int *option;
+} GMS_OFF_FLAGS[] = {
+  {"-nc", &gms_option.commands},
+  {"-na", &gms_option.abbreviations},
+  {"-np", &gms_option.graphics},
+  {"-nx", &gms_option.animation},
+  {"-ne", &gms_option.prompt},
+};
+
+/* Returns whether argument is one of the -nX flags, and acts on it. */
+static int
+gms_off_flag (const char *argument)
+{
+  size_t i;
+
+  if (strcmp (argument, "-ng") == 0)
+    {
+      gms_option.gamma = GAMMA_OFF;
+      return TRUE;
+    }
+  for (i = 0; i < sizeof (GMS_OFF_FLAGS) / sizeof (GMS_OFF_FLAGS[0]); i++)
+    {
+      if (strcmp (argument, GMS_OFF_FLAGS[i].flag) == 0)
+        {
+          *GMS_OFF_FLAGS[i].option = FALSE;
+          return TRUE;
+        }
+    }
+  return FALSE;
+}
+
 static int
 gms_startup_code (int argc, char *argv[])
 {
@@ -1310,36 +1344,8 @@ gms_startup_code (int argc, char *argv[])
   for (argv_index = 1;
        argv_index < argc && argv[argv_index][0] == '-'; argv_index++)
     {
-      if (strcmp (argv[argv_index], "-nc") == 0)
-        {
-          gms_option.commands = FALSE;
-          continue;
-        }
-      if (strcmp (argv[argv_index], "-na") == 0)
-        {
-          gms_option.abbreviations = FALSE;
-          continue;
-        }
-      if (strcmp (argv[argv_index], "-np") == 0)
-        {
-          gms_option.graphics = FALSE;
-          continue;
-        }
-      if (strcmp (argv[argv_index], "-ng") == 0)
-        {
-          gms_option.gamma = GAMMA_OFF;
-          continue;
-        }
-      if (strcmp (argv[argv_index], "-nx") == 0)
-        {
-          gms_option.animation = FALSE;
-          continue;
-        }
-      if (strcmp (argv[argv_index], "-ne") == 0)
-        {
-          gms_option.prompt = FALSE;
-          continue;
-        }
+      if (gms_off_flag (argv[argv_index]))
+        continue;
       if (strcmp (argv[argv_index], "-sc") == 0)
         {
           if (!gms_number_option (argc, argv, &argv_index, 1, 8, &value))
@@ -1379,15 +1385,17 @@ gms_startup_code (int argc, char *argv[])
    */
   if (argv_index == argc - 1)
     {
+      char *slash;
+
       gms_gamefile = argv[argv_index];
       gms_game_message = NULL;
-      char *s;
-      s = strrchr(gms_gamefile, '\\');
-      if (s)
-        garglk_set_story_name(s+1);
-      s = strrchr(gms_gamefile, '/');
-      if (s)
-        garglk_set_story_name(s+1);
+      /* The story's name is the file's: after the last '/', or failing
+         that the last backslash. */
+      slash = strrchr (gms_gamefile, '/');
+      if (!slash)
+        slash = strrchr (gms_gamefile, '\\');
+      if (slash)
+        garglk_set_story_name (slash + 1);
     }
   else
     {
