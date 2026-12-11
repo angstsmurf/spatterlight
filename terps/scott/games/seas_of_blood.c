@@ -195,7 +195,9 @@ void BloodAction(int p)
         break;
     case BLOOD_BATTLE:
         Look();
-        Output("You are attacked \n");
+        /* Without split screen the room description ends with the line of
+           stars, with no newline after it */
+        Output(Top == Bottom ? "\nYou are attacked \n" : "You are attacked \n");
         Output("<HIT ENTER> \n");
         HitEnter();
         BloodBattle();
