@@ -228,12 +228,10 @@ static size_t AppendixPayloadLength(size_t length)
 static GameIDType SavageIslandMenu(uint8_t **sf, size_t *extent, int recindex)
 {
     static const char *titles[] = { "Savage Island part I", "Savage Island part II" };
-    int result = SelectGameFromMenu(
-        "This disk image contains two games. Select one.", titles, 2) + 1;
+    int choice = SelectGameFromMenu(
+        "This disk image contains two games. Select one.", titles, 2);
 
-    recindex += result - 1;
-
-    c64rec rec = c64_registry[recindex];
+    c64rec rec = c64_registry[recindex + choice];
     size_t length;
     uint8_t *file = di_get_file_named(*sf, *extent, &length, rec.appendfile);
 
@@ -352,10 +350,10 @@ static GameIDType AdventurePackMenu(uint8_t **sf, size_t *extent)
         "Fun House", "Pyramid of Doom", "Ghost Town", "Savage Island",
         "Savage Island Part 2", "The Golden Voyage" };
     int choice = SelectGameFromMenu(
-        "This disk image contains 12 games. Select one.", titles, 12) + 1;
+        "This disk image contains 12 games. Select one.", titles, 12);
 
-    char filename[100];
-    snprintf(filename, 100, "ADV%d.OBJ", choice);
+    char filename[16];
+    snprintf(filename, sizeof filename, "ADV%d.OBJ", choice + 1);
 
     size_t length;
     uint8_t *file = di_get_file_named(*sf, *extent, &length, filename);
@@ -365,9 +363,7 @@ static GameIDType AdventurePackMenu(uint8_t **sf, size_t *extent)
         if (result != UNKNOWN_GAME) {
             CurrentSys = SYS_C64;
             free(*sf);
-            *sf = MemAlloc(length);
-            memcpy(*sf, file, length);
-            free(file);
+            *sf = file;
             *extent = length;
             return CurrentGame;
         }
