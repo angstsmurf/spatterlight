@@ -490,15 +490,13 @@ static const type32 c64_palette[16] = {
    nibble for each cell, there is no table and the third byte is the
    first of the data; any other header gives the colour of 0 and the size
    of the table, and the colours for 3 are a byte for each cell. */
-static int decode_picture(const type8 *data, type32 len, int version, struct ldr_picture *pic)
+static int unpack_picture(const type8 *data, type32 len, int version,
+	type8 buf[C64_MAX_DATA], type8 colour[4], int *format)
 {
 	struct ldr_bit_reader r;
 	struct ldr_tree tree;
-	type8 buf[C64_MAX_DATA], table[256], three[3], colour[4] = {0, 0, 0, 0};
-	type8 last = 0;
-	type32 expected = 0, done = 0;
-	type32 table_size = 0, table_count = 0, cell, i, j, colours;
-	int format = 0, header = 1;
+	type8 table[256], three[3], last = 0;
+	type32 expected = 0, done = 0, table_size = 0, table_count = 0, i, j;
 
 	if (!len || 1 + (data[0] + 1u) * 2 >= len)
 		return 0;
@@ -506,34 +504,35 @@ static int decode_picture(const type8 *data, type32 len, int version, struct ldr
 	tree.size = (data[0] + 1u) * 2;
 	tree.flags = LDR_TREE_BRANCH_HIGH;
 	ldr_bits_at(&r, data + 1 + tree.size, data + len);
-	memset(buf, 0, sizeof(buf));
-	while (header || done < expected)
+	memset(buf, 0, C64_MAX_DATA);
+
+	/* The header */
+	if (!ldr_tree_triple(&r, &tree, 0x7F, three))
+		return 0;
+	if (version == 0)
+	{
+		colour[0] = three[0] & 0xF;
+		colour[3] = three[1] & 0xF;
+		table_size = three[2];
+		expected = C64_BITMAP + 64 + C64_CELLS;
+	}
+	else if ((*format = three[0]) == 0)
+	{
+		expected = C64_BITMAP + C64_CELLS / 2 + C64_CELLS;
+		last = buf[done++] = three[2];
+	}
+	else
+	{
+		colour[0] = colour[3] = three[1] & 0xF;
+		table_size = three[2];
+		expected = C64_BITMAP + 2 * C64_CELLS;
+	}
+
+	/* The table, then the runs */
+	while (done < expected)
 	{
 		if (!ldr_tree_triple(&r, &tree, 0x7F, three))
 			return 0;
-		if (header)
-		{
-			header = 0;
-			if (version == 0)
-			{
-				colour[0] = three[0] & 0xF;
-				colour[3] = three[1] & 0xF;
-				table_size = three[2];
-				expected = C64_BITMAP + 64 + C64_CELLS;
-			}
-			else if ((format = three[0]) == 0)
-			{
-				expected = C64_BITMAP + C64_CELLS / 2 + C64_CELLS;
-				last = buf[done++] = three[2];
-			}
-			else
-			{
-				colour[0] = colour[3] = three[1] & 0xF;
-				table_size = three[2];
-				expected = C64_BITMAP + 2 * C64_CELLS;
-			}
-			continue;
-		}
 		for (i = 0; i < 3; i++)
 		{
 			type32 run = 0;
@@ -552,20 +551,31 @@ static int decode_picture(const type8 *data, type32 len, int version, struct ldr
 				buf[done++] = last;
 		}
 	}
+	return 1;
+}
 
-	pic->width = 2 * C64_WIDTH;
-	pic->height = C64_HEIGHT;
-	if (!(pic->pixels = malloc(pic->width * pic->height)))
-		return 0;
+/* The C64's colours in the emulator's three bits a channel, rounded. */
+static void c64_picture_palette(type16 palette[16])
+{
+	type32 i;
+
 	for (i = 0; i < 16; i++)
 	{
 		type32 rgb = c64_palette[i];
 
-		pic->palette[i] = (type16)
+		palette[i] = (type16)
 			(((((rgb >> 20) & 0x3FF) * 7 + 511) / 1023) << 8 |
 			 ((((rgb >> 10) & 0x3FF) * 7 + 511) / 1023) << 4 |
 			 (((rgb & 0x3FF) * 7 + 511) / 1023));
 	}
+}
+
+/* Draws the cells of the unpacked data into pic, whose colours for 0 and,
+   in The Pawn and the format with a table, 3 are in colour. */
+static void paint_cells(const type8 *buf, int version, int format, type8 colour[4],
+	struct ldr_picture *pic)
+{
+	type32 cell, i, j, colours;
 
 	colours = version == 0 ? C64_BITMAP + 64 :
 		format == 0 ? C64_BITMAP + C64_CELLS / 2 : C64_BITMAP + C64_CELLS;
@@ -587,6 +597,21 @@ static int decode_picture(const type8 *data, type32 len, int version, struct ldr
 				p[2 * j] = p[2 * j + 1] = colour[row >> 6];
 		}
 	}
+}
+
+static int decode_picture(const type8 *data, type32 len, int version, struct ldr_picture *pic)
+{
+	type8 buf[C64_MAX_DATA], colour[4] = {0, 0, 0, 0};
+	int format = 0;
+
+	if (!unpack_picture(data, len, version, buf, colour, &format))
+		return 0;
+	pic->width = 2 * C64_WIDTH;
+	pic->height = C64_HEIGHT;
+	if (!(pic->pixels = malloc(pic->width * pic->height)))
+		return 0;
+	c64_picture_palette(pic->palette);
+	paint_cells(buf, version, format, colour, pic);
 	return 1;
 }
 
