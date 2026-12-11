@@ -36,6 +36,8 @@ extern USImage *USImages;
 
 /* The inventory picture is stored as room image 98. */
 #define INVENTORY_IMAGE 98
+/* The title picture is stored as room image 99. */
+#define TITLE_IMAGE 99
 
 extern int pixel_size;
 extern int x_offset, y_offset;

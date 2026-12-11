@@ -91,12 +91,12 @@ static void CloseTitleWindows(void)
     OpenTopWindow();
 }
 
-/* Draw the US title picture (room image 99) fitted to the window */
+/* Draw the US title picture (TITLE_IMAGE) fitted to the window */
 static void DrawUSTitle(void)
 {
     ResizeTitleImage();
     glk_window_clear(Graphics);
-    DrawUSRoom(99);
+    DrawUSRoom(TITLE_IMAGE);
     if (USImages->systype == SYS_APPLE2_LINES || USImages->systype == SYS_ATARI8_LINES) {
         DrawUSRoomObject(255);
     }
@@ -198,7 +198,7 @@ void DrawTitleImageScott(void)
 
     ResizeTitleImage();
 
-    if (DrawUSRoom(99)) {
+    if (DrawUSRoom(TITLE_IMAGE)) {
         DrawUSTitle();
 
         if (CurrentGame == RETURN_TO_PIRATES_ISLE)

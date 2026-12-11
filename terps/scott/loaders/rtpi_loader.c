@@ -129,8 +129,8 @@ static void LoadRTPIGraphics(uint16_t *room_image_offsets, uint16_t item_image_o
         int index = i;
         if (i == 25) {
             /* Image 25 is the Texas Instruments logo / title screen;
-               map it to the standard title image index (99). */
-            index = 99;
+               map it to the standard title image index. */
+            index = TITLE_IMAGE;
         } else if (i == 27) {
             /* Smuggler's hold from below — displayed as an object
                overlay for room 29 (inside of boat). */

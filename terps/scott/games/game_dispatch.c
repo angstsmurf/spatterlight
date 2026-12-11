@@ -42,6 +42,12 @@
 #define SAVAGE_BEAR_ITEM 20
 #define SAVAGE_BEACH_ROOM 8
 #define SAVAGE_BEAR_IMAGE 9
+/* Elsewhere it is this one; the database gives it the wrong one */
+#define SAVAGE_BEAR_ELSEWHERE_IMAGE 13
+/* Both parts begin in room 30 */
+#define SAVAGE_START_ROOM 30
+/* Part 2 on the C64: the picture the database gets wrong for room 30 */
+#define SAVAGE2_C64_START_ROOM_IMAGE 20
 
 /* Robin of Sherwood: REST, a synonym of WAIT */
 #define SHERWOOD_REST_VERB 56
@@ -78,9 +84,23 @@ static void MapStandardSysMessages(void)
 /* Picture assignments that the Secret Mission database gets wrong */
 static void PatchSecretMissionImages(void)
 {
-    Items[3].Image = 23;
-    Items[3].Flag = 128 | 2;
-    Rooms[2].Image = 0;
+    enum {
+        ITEM_TAPE_RECORDER = 3,
+        TAPE_RECORDER_IMAGE = 23,
+        ROOM_BRIEFING_ROOM = 2,
+        BRIEFING_ROOM_IMAGE = 0,
+    };
+    Items[ITEM_TAPE_RECORDER].Image = TAPE_RECORDER_IMAGE;
+    /* The recorder's picture goes with the briefing room's (the low bits of
+       Flag, IMAGE_INDEX_MASK) */
+    Items[ITEM_TAPE_RECORDER].Flag = 128 | ROOM_BRIEFING_ROOM;
+    Rooms[ROOM_BRIEFING_ROOM].Image = BRIEFING_ROOM_IMAGE;
+}
+
+/* The bear's picture, which the Savage Island part 1 databases get wrong */
+static void PatchSavageIslandBearImage(void)
+{
+    Items[SAVAGE_BEAR_ITEM].Image = SAVAGE_BEAR_ELSEWHERE_IMAGE;
 }
 
 /* Set up the system messages, extra data, image patches and graphics of a
@@ -146,21 +166,21 @@ void GameSetup(GameIDType detectedGame)
         Supergran64Sysmess();
         break;
     case SAVAGE_ISLAND:
-        Items[20].Image = 13;
-        MyLoc = 30; /* Both parts of Savage Island begin in room 30 */
+        PatchSavageIslandBearImage();
+        MyLoc = SAVAGE_START_ROOM;
         MapGremlinsSysMessages(2);
         break;
     case SAVAGE_ISLAND2:
-        MyLoc = 30;
+        MyLoc = SAVAGE_START_ROOM;
         MapGremlinsSysMessages(2);
         break;
     case SAVAGE_ISLAND_C64:
-        Items[20].Image = 13;
+        PatchSavageIslandBearImage();
         Supergran64Sysmess();
         sys[IM_DEAD] = "I'm DEAD!! ";
         break;
     case SAVAGE_ISLAND2_C64:
-        Rooms[30].Image = 20;
+        Rooms[SAVAGE_START_ROOM].Image = SAVAGE2_C64_START_ROOM_IMAGE;
         Supergran64Sysmess();
         sys[IM_DEAD] = "I'm DEAD!! ";
         break;

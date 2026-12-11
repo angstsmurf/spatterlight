@@ -46,6 +46,17 @@ enum {
     ITEM_DAZED_STRIPE = 99,
 };
 
+/* Counter 2 is the blender: BLENDER_ON while it runs */
+#define COUNTER_BLENDER 2
+#define BLENDER_ON 2
+
+/* The Y.M.C.A., which the data cuts short to "*Y.M." */
+#define NOUN_YMCA_SYNONYM 28
+
+/* The Spanish C64 message 9 starts with the six direction letters, "NSEWUD",
+   before "You can't go that way" */
+#define DIRECTION_LETTERS_LENGTH 6
+
 /* The original only redraws a picture when something in the room changes, so
    a blender that is switched off keeps the frame it happened to stop on until
    then. We redraw on every turn, and have to put that frame back. */
@@ -68,7 +79,7 @@ void GremlinsKeepBlenderFrame(void)
         blender_frame = 0;
         return;
     }
-    if (Counters[2] == 2) { /* Blender is on */
+    if (Counters[COUNTER_BLENDER] == BLENDER_ON) {
         kitchen_contents = -1;
         return;
     }
@@ -170,7 +181,7 @@ static void AnimateRoadGang(void)
 
 static void AnimateBlender(void)
 {
-    if (Counters[2] != 2) /* Blender is off */
+    if (Counters[COUNTER_BLENDER] != BLENDER_ON)
         return;
     if (first_frame) {
         blender_frame = 56; /* Blended Gremlin */
@@ -296,7 +307,7 @@ void LoadExtraGermanGremlinsC64Data(void)
 {
     ReplaceWord(&Verbs[0], "AUTO");
     ReplaceWord(&Nouns[0], "ANY");
-    ReplaceWord(&Nouns[28], "*Y.M.C");
+    ReplaceWord(&Nouns[NOUN_YMCA_SYNONYM], "*Y.M.C");
 
     /* These are broken in some versions */
     Actions[0].Condition[0] = 1005;
@@ -348,7 +359,7 @@ void LoadExtraGermanGremlinsData(void)
 {
     ReplaceWord(&Verbs[0], "AUTO");
     ReplaceWord(&Nouns[0], "ANY");
-    ReplaceWord(&Nouns[28], "*Y.M.C");
+    ReplaceWord(&Nouns[NOUN_YMCA_SYNONYM], "*Y.M.C");
 
     ReplaceWord(&Messages[90], "Ehe ich etwas anderes mache, muss ich erst alles andere fallenlassen. ");
     FillInGermanSystemMessages();
@@ -443,7 +454,7 @@ void LoadExtraSpanishGremlinsC64Data(void)
     };
 
     MAP_SYS_MESSAGES(messagekey, 6);
-    sys[YOU_CANT_GO_THAT_WAY] = system_messages[9] + 6;
+    sys[YOU_CANT_GO_THAT_WAY] = system_messages[9] + DIRECTION_LETTERS_LENGTH;
     sys[HIT_ENTER] = system_messages[30];
     /* The disk has "Estoy en", without the space that the tape has */
     sys[YOU_ARE] = "Estoy en ";
