@@ -43,7 +43,8 @@
  * AGT file type into Glk usage and filemode, and a mode for fopen().
  */
 static genfile
-gagt_get_user_file (glui32 usage, glui32 fmode, const char *fdtype)
+gagt_get_user_file (glui32 usage, glui32 fmode, const char *fdtype,
+                    filetype ft)
 {
   frefid_t fileref;
   genfile retfile;
@@ -52,7 +53,7 @@ gagt_get_user_file (glui32 usage, glui32 fmode, const char *fdtype)
   /* Try to get a Glk file reference with these attributes. */
   fileref = glk_fileref_create_by_prompt (usage, fmode, 0);
   if (!fileref)
-    return badfile (fSAV);
+    return badfile (ft);
 
   /*
    * Reject the file reference if we're expecting to read from it,
@@ -61,7 +62,7 @@ gagt_get_user_file (glui32 usage, glui32 fmode, const char *fdtype)
   if (fmode == filemode_Read && !glk_fileref_does_file_exist (fileref))
     {
       glk_fileref_destroy (fileref);
-      return badfile (fSAV);
+      return badfile (ft);
     }
 
   retfile = fopen (glkunix_fileref_get_filename (fileref), fdtype);
@@ -80,6 +81,7 @@ genfile
 get_user_file (int type)
 {
   glui32 usage = 0, fmode = 0;
+  filetype ft = fNONE;
   char *fdtype;
   genfile retfile;
 
@@ -89,26 +91,31 @@ get_user_file (int type)
   switch (type)
     {
     case AGT_SCRIPT:
+      ft = fSCR;
       usage = fileusage_Transcript;
       fmode = filemode_Write;
       break;
 
     case AGT_SAVE:
+      ft = fSAV;
       usage = fileusage_SavedGame;
       fmode = filemode_Write;
       break;
 
     case AGT_RESTORE:
+      ft = fSAV;
       usage = fileusage_SavedGame;
       fmode = filemode_Read;
       break;
 
     case AGT_LOG_READ:
+      ft = fLOG;
       usage = fileusage_InputRecord;
       fmode = filemode_Read;
       break;
 
     case AGT_LOG_WRITE:
+      ft = fLOG;
       usage = fileusage_InputRecord;
       fmode = filemode_Write;
       break;
@@ -125,7 +132,7 @@ get_user_file (int type)
     fdtype = usage == fileusage_SavedGame ? "rb" : "r";
 
   /* Get a file stream from these using the appropriate function. */
-  retfile = gagt_get_user_file (usage, fmode, fdtype);
+  retfile = gagt_get_user_file (usage, fmode, fdtype, ft);
 
   gagt_debug ("get_user_file", "type=%d -> %p", type, retfile);
   return retfile;
