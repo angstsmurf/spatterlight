@@ -39,6 +39,7 @@
 #include "scott_opcodes.h"
 #include "scott_actions.h"
 #include "scott_display.h"
+#include "scott_game_info.h"
 
 #ifdef SPATTERLIGHT
 #include "glkimp.h"
@@ -635,7 +636,7 @@ static int ExecuteOpcode(int op, LineState *line)
             StopTime = SKIP_IMPLICIT_TURNS;
             break;
         case OP_LIST_INVENTORY:
-            if (Game->type == SEAS_OF_BLOOD_VARIANT)
+            if (BaseGame(CurrentGame) == SEAS_OF_BLOOD)
                 AdventureSheet();
             else
                 ListInventory(0);
@@ -754,7 +755,7 @@ static int ExecuteOpcode(int op, LineState *line)
         case OP_DRAW_IMAGE:
             p = NextParam(line);
             ACT_DEBUG("Draw Hulk image, parameter %d\n", p);
-            if (!ItIsDark() && (CurrentGame == HULK || CurrentGame == HULK_C64)) {
+            if (!ItIsDark() && BaseGame(CurrentGame) == HULK) {
                 DrawHulkImage(p);
             } else if (Game->type == US_VARIANT) {
                 ShowUSCloseup(p, 0);
@@ -812,7 +813,7 @@ static void HandleGo(int direction, int dark)
     int nl = Rooms[MyLoc].Exits[direction - 1];
     if (nl != 0) {
         /* Seas of Blood needs this to be able to flee back to the last room */
-        if (Game->type == SEAS_OF_BLOOD_VARIANT)
+        if (BaseGame(CurrentGame) == SEAS_OF_BLOOD)
             SavedRoom = MyLoc;
         if (Options & (SPECTRUM_STYLE | TI994A_STYLE))
             Output(sys[OK]);

@@ -24,4 +24,6 @@ extern const char *sysdict_i_am[];
 extern const char *sysdict_zx[];
 extern const char *sysdict_TI994A[];
 
+GameIDType BaseGame(GameIDType id);
+
 #endif /* scott_game_info_h */

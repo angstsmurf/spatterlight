@@ -1235,7 +1235,7 @@ const GameInfo games[] = {
     {
         .Title = "Secret Mission",
         .gameID = SECRET_MISSION,
-        .type = SECRET_MISSION_VARIANT,
+        .type = NO_TYPE,
         .subtype = ENGLISH,
         .dictionary = THREE_LETTER_UNCOMPRESSED,
 
@@ -1280,7 +1280,7 @@ const GameInfo games[] = {
     {
         .Title = "Secret Mission C64",
         .gameID = SECRET_MISSION_C64,
-        .type = SECRET_MISSION_VARIANT,
+        .type = NO_TYPE,
         .subtype = ENGLISH | C64,
         .dictionary = THREE_LETTER_UNCOMPRESSED,
 
@@ -1539,7 +1539,7 @@ const GameInfo games[] = {
     {
         .Title = "Savage Island part I",
         .gameID = SAVAGE_ISLAND,
-        .type = SAVAGE_ISLAND_VARIANT,
+        .type = NO_TYPE,
         .subtype = ENGLISH,
         .dictionary = FOUR_LETTER_UNCOMPRESSED,
 
@@ -1584,7 +1584,7 @@ const GameInfo games[] = {
     {
         .Title = "Savage Island part I (C64)",
         .gameID = SAVAGE_ISLAND_C64,
-        .type = SAVAGE_ISLAND_VARIANT,
+        .type = NO_TYPE,
         .subtype = ENGLISH | C64,
         .dictionary = FOUR_LETTER_UNCOMPRESSED,
 
@@ -1720,7 +1720,7 @@ const GameInfo games[] = {
     {
         .Title = "Gremlins",
         .gameID = GREMLINS,
-        .type = GREMLINS_VARIANT,
+        .type = NO_TYPE,
         .subtype = ENGLISH,
         .dictionary = FOUR_LETTER_UNCOMPRESSED,
 
@@ -1765,7 +1765,7 @@ const GameInfo games[] = {
     {
         .Title = "Gremlins (alternative)",
         .gameID = GREMLINS,
-        .type = GREMLINS_VARIANT,
+        .type = NO_TYPE,
         .subtype = ENGLISH,
         .dictionary = FOUR_LETTER_UNCOMPRESSED,
 
@@ -1810,7 +1810,7 @@ const GameInfo games[] = {
     {
         .Title = "Gremlins (German)",
         .gameID = GREMLINS_GERMAN,
-        .type = GREMLINS_VARIANT,
+        .type = NO_TYPE,
         .subtype = LOCALIZED,
         .dictionary = GERMAN,
 
@@ -1855,7 +1855,7 @@ const GameInfo games[] = {
     {
         .Title = "Gremlins C64",
         .gameID = GREMLINS_C64,
-        .type = GREMLINS_VARIANT,
+        .type = NO_TYPE,
         .subtype = ENGLISH | C64,
         .dictionary = FOUR_LETTER_UNCOMPRESSED,
 
@@ -1900,7 +1900,7 @@ const GameInfo games[] = {
     {
         .Title = "Gremlins (German, C64)",
         .gameID = GREMLINS_GERMAN_C64,
-        .type = GREMLINS_VARIANT,
+        .type = NO_TYPE,
         .subtype = LOCALIZED | C64,
         .dictionary = GERMAN_C64,
 
@@ -1945,7 +1945,7 @@ const GameInfo games[] = {
     {
         .Title = "Gremlins (Spanish)",
         .gameID = GREMLINS_SPANISH,
-        .type = GREMLINS_VARIANT,
+        .type = NO_TYPE,
         .subtype = LOCALIZED,
         .dictionary = SPANISH,
 
@@ -1990,7 +1990,7 @@ const GameInfo games[] = {
     {
         .Title = "Gremlins (Spanish C64)",
         .gameID = GREMLINS_SPANISH_C64,
-        .type = GREMLINS_VARIANT,
+        .type = NO_TYPE,
         .subtype = LOCALIZED,
         .dictionary = SPANISH_C64,
 
@@ -2125,7 +2125,7 @@ const GameInfo games[] = {
     {
         .Title = "Robin of Sherwood",
         .gameID = ROBIN_OF_SHERWOOD,
-        .type = SHERWOOD_VARIANT,
+        .type = NO_TYPE,
         .subtype = ENGLISH,
         .dictionary = FOUR_LETTER_COMPRESSED,
 
@@ -2170,7 +2170,7 @@ const GameInfo games[] = {
     {
         .Title = "Robin of Sherwood C64",
         .gameID = ROBIN_OF_SHERWOOD_C64,
-        .type = SHERWOOD_VARIANT,
+        .type = NO_TYPE,
         .subtype = ENGLISH | C64,
         .dictionary = FOUR_LETTER_COMPRESSED,
 
@@ -2215,7 +2215,7 @@ const GameInfo games[] = {
     {
         .Title = "Seas of Blood",
         .gameID = SEAS_OF_BLOOD,
-        .type = SEAS_OF_BLOOD_VARIANT,
+        .type = NO_TYPE,
         .subtype = ENGLISH,
         .dictionary = FOUR_LETTER_COMPRESSED,
 
@@ -2259,7 +2259,7 @@ const GameInfo games[] = {
     {
         .Title = "Seas of Blood C64",
         .gameID = SEAS_OF_BLOOD_C64,
-        .type = SEAS_OF_BLOOD_VARIANT,
+        .type = NO_TYPE,
         .subtype = ENGLISH | C64,
         .dictionary = FOUR_LETTER_COMPRESSED,
 
@@ -2720,3 +2720,67 @@ const char *sysdict_zx[MAX_SYSMESS] = {
     "What ? ",
     NULL
 };
+
+/* The Adventure International UK game that id is a release of: the ZX
+   Spectrum ID for its C64 and Atari 8-bit ports and its translations, and
+   id itself for everything else. The US releases are other games as far as
+   the interpreter is concerned, so HULK_US is not HULK. Ask this when the
+   question is about the game, and test the exact ID when it is about one
+   release. */
+GameIDType BaseGame(GameIDType id)
+{
+    switch (id) {
+    case ADVENTURELAND_C64:
+        return ADVENTURELAND;
+    case SECRET_MISSION_C64:
+        return SECRET_MISSION;
+    case CLAYMORGUE_C64:
+        return CLAYMORGUE;
+    case HULK_C64:
+        return HULK;
+    case SPIDERMAN_C64:
+    case SPIDERMAN_ATARI8:
+        return SPIDERMAN;
+    case SAVAGE_ISLAND_C64:
+        return SAVAGE_ISLAND;
+    case SAVAGE_ISLAND2_C64:
+        return SAVAGE_ISLAND2;
+    case GREMLINS_C64:
+    case GREMLINS_GERMAN:
+    case GREMLINS_GERMAN_C64:
+    case GREMLINS_SPANISH:
+    case GREMLINS_SPANISH_C64:
+        return GREMLINS;
+    case SUPERGRAN_C64:
+        return SUPERGRAN;
+    case ROBIN_OF_SHERWOOD_C64:
+        return ROBIN_OF_SHERWOOD;
+    case SEAS_OF_BLOOD_C64:
+        return SEAS_OF_BLOOD;
+    case BATON_C64:
+        return BATON;
+    case TIME_MACHINE_C64:
+        return TIME_MACHINE;
+    case ARROW1_C64:
+        return ARROW1;
+    case ARROW2_C64:
+        return ARROW2;
+    case PULSAR7_C64:
+        return PULSAR7;
+    case CIRCUS_C64:
+        return CIRCUS;
+    case FEASIBILITY_C64:
+        return FEASIBILITY;
+    case AKYRZ_C64:
+        return AKYRZ;
+    case PERSEUS_C64:
+    case PERSEUS_ITALIAN:
+        return PERSEUS;
+    case INDIANS_C64:
+        return INDIANS;
+    case WAXWORKS_C64:
+        return WAXWORKS;
+    default:
+        return id;
+    }
+}

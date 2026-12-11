@@ -288,13 +288,43 @@ void glk_main(void)
        every golden. */
     static const char *const sysnames[] = { "unknown", "msdos", "c64", "atari8",
         "apple2", "ti994a", "apple2-lines", "atari8-lines", "c64-tiny" };
-    static const char *const typenames[] = { "none", "gremlins", "sherwood",
-        "savage-island", "secret-mission", "seas-of-blood", "us", "old-style" };
-    int type = Game ? (int)Game->type : 0;
+    /* The five title names are from before GameType lost its title values
+       (they are BaseGame() now); the goldens keep them. */
+    const char *typename = "none";
+    if (Game) {
+        switch (Game->type) {
+        case US_VARIANT:
+            typename = "us";
+            break;
+        case OLD_STYLE:
+            typename = "old-style";
+            break;
+        default:
+            switch (BaseGame(CurrentGame)) {
+            case GREMLINS:
+                typename = "gremlins";
+                break;
+            case ROBIN_OF_SHERWOOD:
+                typename = "sherwood";
+                break;
+            case SAVAGE_ISLAND:
+                typename = "savage-island";
+                break;
+            case SECRET_MISSION:
+                typename = "secret-mission";
+                break;
+            case SEAS_OF_BLOOD:
+                typename = "seas-of-blood";
+                break;
+            default:
+                break;
+            }
+        }
+    }
     printf("game       %s\n", (Game && Game->Title) ? Game->Title : "-");
     printf("variant    sys=%s type=%s subtype=%d\n",
         (unsigned)CurrentSys < 9 ? sysnames[CurrentSys] : "?",
-        (unsigned)type < 8 ? typenames[type] : "?", Game ? (int)Game->subtype : 0);
+        typename, Game ? (int)Game->subtype : 0);
     printf("header     items=%d actions=%d words=%d rooms=%d maxcarry=%d start=%d "
            "treasures=%d wordlen=%d light=%d messages=%d treasureroom=%d\n",
         GameHeader.NumItems, GameHeader.NumActions, GameHeader.NumWords,

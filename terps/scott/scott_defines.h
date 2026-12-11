@@ -42,7 +42,8 @@
 
 /* All supported games and ports. Each title has separate IDs for its
    different releases (US edition, C64, localized translations, etc.)
-   because the interpreter applies per-release quirks. */
+   because the interpreter applies per-release quirks. BaseGame() maps the
+   ports and translations of a UK game to its ZX Spectrum ID. */
 typedef enum {
     UNKNOWN_GAME,
     ADVENTURELAND_US = 1,
@@ -182,15 +183,12 @@ typedef enum {
     ITALIAN
 } DictionaryType;
 
-/* Coarse "game family" used to dispatch per-family interpreter quirks.
-   A given GameIDType maps to exactly one of these. */
+/* Which interpreter a game was written for: the Adventure International UK
+   one (NO_TYPE), its older text layout (OLD_STYLE), or the US SAGA one
+   (US_VARIANT, set by the loader). Which title a game is, is BaseGame()'s
+   question. */
 typedef enum {
     NO_TYPE,
-    GREMLINS_VARIANT,
-    SHERWOOD_VARIANT,
-    SAVAGE_ISLAND_VARIANT,
-    SECRET_MISSION_VARIANT,
-    SEAS_OF_BLOOD_VARIANT,
     US_VARIANT,
     OLD_STYLE
 } GameType;

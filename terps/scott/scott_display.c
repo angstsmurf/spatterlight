@@ -44,6 +44,7 @@
 #include "scott.h"
 #include "scott_actions.h"
 #include "scott_display.h"
+#include "scott_game_info.h"
 
 #ifdef SPATTERLIGHT
 #include "glkimp.h"
@@ -327,7 +328,7 @@ void DrawImage(int image)
     if (Game->picture_format_version == HOWARTH_FORMAT)
         DrawHowarthVectorPicture(image);
     else {
-        DrawPictureNumber(image, (Game->type == SEAS_OF_BLOOD_VARIANT));
+        DrawPictureNumber(image, (BaseGame(CurrentGame) == SEAS_OF_BLOOD));
         last_image_index = image;
     }
 }
@@ -341,7 +342,7 @@ void DrawRoomItemImages(void)
             if ((Items[ct].Flag & IMAGE_INDEX_MASK) == MyLoc) {
                 DrawImage(Items[ct].Image);
                 /* Draw the correct image of the bear on the beach */
-            } else if (Game->type == SAVAGE_ISLAND_VARIANT && ct == SAVAGE_BEAR_ITEM && MyLoc == SAVAGE_BEACH_ROOM) {
+            } else if (BaseGame(CurrentGame) == SAVAGE_ISLAND && ct == SAVAGE_BEAR_ITEM && MyLoc == SAVAGE_BEACH_ROOM) {
                 DrawImage(SAVAGE_BEAR_IMAGE);
             }
         }
@@ -353,7 +354,7 @@ void DrawRoomItemImages(void)
    Gremlins, Savage Island). Also draws visible item overlays. */
 void DrawRoomImage(void)
 {
-    if (CurrentGame == ADVENTURELAND || CurrentGame == ADVENTURELAND_C64) {
+    if (BaseGame(CurrentGame) == ADVENTURELAND) {
         AdventurelandDarkness();
     }
 
@@ -400,13 +401,14 @@ void DrawRoomImage(void)
         return;
     }
 
-    if (Game->type == GREMLINS_VARIANT) {
+    int gremlins = (BaseGame(CurrentGame) == GREMLINS);
+    if (gremlins) {
         GremlinsLook();
     } else {
         DrawImage(Rooms[MyLoc].Image & IMAGE_INDEX_MASK);
     }
     DrawRoomItemImages();
-    if (Game->type == GREMLINS_VARIANT)
+    if (gremlins)
         GremlinsKeepBlenderFrame();
 }
 

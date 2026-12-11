@@ -17,6 +17,7 @@
 #include "scott_parser.h"
 #include "scott.h"
 #include "scott_display.h"
+#include "scott_game_info.h"
 #include "scott_meta.h"
 #include "scott_actions.h"
 
@@ -1325,7 +1326,7 @@ int GetInput(int *vb, int *no)
 
     /* Hack to make RESTORE and RESTART work in Robin of Sherwood
        instead of being understood as REST, a synonym of WAIT. */
-    if (Game->type == SHERWOOD_VARIANT && CurrentCommand->verb == SHERWOOD_REST_VERB) {
+    if (BaseGame(CurrentGame) == ROBIN_OF_SHERWOOD && CurrentCommand->verb == SHERWOOD_REST_VERB) {
         char *verbword = CharWords[CurrentCommand->verbwordindex];
         if (xstrncasecmp(verbword, "restore", strlen("restore")) == 0)
             CurrentCommand->verb = GameHeader.NumWords + RESTORE;

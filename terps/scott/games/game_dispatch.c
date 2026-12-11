@@ -189,33 +189,23 @@ void GameSetup(GameIDType detectedGame)
 /* Run the game-specific opcode of the current game with the parameter p. */
 void GameOpcode(int p)
 {
-    switch (CurrentGame) {
+    switch (BaseGame(CurrentGame)) {
     case SPIDERMAN:
-    case SPIDERMAN_C64:
-    case SPIDERMAN_ATARI8:
         DrawBlack();
         break;
     case SECRET_MISSION:
-    case SECRET_MISSION_C64:
         SecretAction(p);
         break;
     case ADVENTURELAND:
-    case ADVENTURELAND_C64:
         AdventurelandAction(p);
         break;
     case SEAS_OF_BLOOD:
-    case SEAS_OF_BLOOD_C64:
         BloodAction(p);
         break;
     case ROBIN_OF_SHERWOOD:
-    case ROBIN_OF_SHERWOOD_C64:
         SherwoodAction(p);
         break;
     case GREMLINS:
-    case GREMLINS_SPANISH:
-    case GREMLINS_SPANISH_C64:
-    case GREMLINS_GERMAN:
-    case GREMLINS_GERMAN_C64:
         GremlinsAction();
         break;
     default:
@@ -227,17 +217,14 @@ void GameOpcode(int p)
    Returns 1 if it did. */
 int GameRoomImage(void)
 {
-    switch (CurrentGame) {
+    switch (BaseGame(CurrentGame)) {
     case SEAS_OF_BLOOD:
-    case SEAS_OF_BLOOD_C64:
         SeasOfBloodRoomImage();
         return 1;
     case ROBIN_OF_SHERWOOD:
-    case ROBIN_OF_SHERWOOD_C64:
         RobinOfSherwoodLook();
         return 1;
     case HULK:
-    case HULK_C64:
         HulkLook();
         return 1;
     default:
@@ -250,14 +237,14 @@ int GameRoomImage(void)
    if it does. */
 int GameTimer(void)
 {
-    switch (Game->type) {
-    case SHERWOOD_VARIANT:
+    switch (BaseGame(CurrentGame)) {
+    case ROBIN_OF_SHERWOOD:
         UpdateRobinOfSherwoodAnimations();
         return 1;
-    case GREMLINS_VARIANT:
+    case GREMLINS:
         UpdateGremlinsAnimations();
         return 1;
-    case SECRET_MISSION_VARIANT:
+    case SECRET_MISSION:
         UpdateSecretAnimations();
         return 1;
     default:
