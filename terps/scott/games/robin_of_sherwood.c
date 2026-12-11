@@ -17,7 +17,6 @@
 #include "closeups.h"
 #include "decompress_text.h"
 #include "sagagraphics.h"
-#include "game_specific.h"
 #include "sysmess_maps.h"
 #include "irmak.h"
 #include "robin_of_sherwood.h"

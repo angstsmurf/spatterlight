@@ -1072,7 +1072,6 @@
 		C372B2562F7D5CF900331461 /* FileSignature.m in Sources */ = {isa = PBXBuildFile; fileRef = C3CF8A152DF8762600EF2297 /* FileSignature.m */; };
 		C37344632804673F00D8AE01 /* extracttape.c in Sources */ = {isa = PBXBuildFile; fileRef = C37344622804673F00D8AE01 /* extracttape.c */; };
 		C37391BE27A128E4009147EF /* Transcript of adv01.txt in Resources */ = {isa = PBXBuildFile; fileRef = C37391BC27A128E4009147EF /* Transcript of adv01.txt */; };
-		C37391DB27A25D04009147EF /* game_specific.c in Sources */ = {isa = PBXBuildFile; fileRef = C37391DA27A25D04009147EF /* game_specific.c */; };
 		C374D1C326EE4E75006F430E /* SoundHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = C374D1C226EE4E75006F430E /* SoundHandler.m */; };
 		C377BE452997FFA800CEB123 /* libglkimp.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 961CCE7B09F237E700528FF9 /* libglkimp.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		C377BE462997FFC500CEB123 /* libunp64.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = C3F09D7F288892BD0035DAC2 /* libunp64.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
@@ -3789,8 +3788,6 @@
 		C37344612804673F00D8AE01 /* extracttape.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = extracttape.h; sourceTree = "<group>"; };
 		C37344622804673F00D8AE01 /* extracttape.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = extracttape.c; sourceTree = "<group>"; };
 		C37391BC27A128E4009147EF /* Transcript of adv01.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "Transcript of adv01.txt"; sourceTree = "<group>"; };
-		C37391D927A25D03009147EF /* game_specific.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = game_specific.h; sourceTree = "<group>"; usesTabs = 0; };
-		C37391DA27A25D04009147EF /* game_specific.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = game_specific.c; sourceTree = "<group>"; usesTabs = 0; };
 		C374D1C226EE4E75006F430E /* SoundHandler.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SoundHandler.m; sourceTree = "<group>"; };
 		C376239726ADE2A6003FA055 /* Spatterlight 10.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = "Spatterlight 10.xcdatamodel"; sourceTree = "<group>"; };
 		C3780A012F9D0001008A6A0D /* tapetzx.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = tapetzx.c; sourceTree = "<group>"; };
@@ -7451,8 +7448,6 @@
 				C3836ED52789B553004B5061 /* seas_of_blood.c */,
 				C3100F5B27972E850027D6FF /* hulk.h */,
 				C3100F5C27972E850027D6FF /* hulk.c */,
-				C37391D927A25D03009147EF /* game_specific.h */,
-				C37391DA27A25D04009147EF /* game_specific.c */,
 				5C077A000000000000000026 /* closeups.h */,
 				5C077A000000000000000024 /* closeups.c */,
 				5C077A000000000000000029 /* game_dispatch.h */,
@@ -9935,7 +9930,6 @@
 				C3E144E72F0209670068F099 /* apple2_vector_draw.c in Sources */,
 				C3CA11ECC0DE000000000004 /* gm_vector.c in Sources */,
 				C30C7ADA28CA2C0300D293BE /* scott_apple2detect.c in Sources */,
-				C37391DB27A25D04009147EF /* game_specific.c in Sources */,
 				5C077A000000000000000025 /* closeups.c in Sources */,
 				5C077A000000000000000028 /* game_dispatch.c in Sources */,
 				5C077A000000000000000022 /* sysmess_maps.c in Sources */,

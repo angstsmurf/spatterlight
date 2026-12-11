@@ -161,6 +161,24 @@ void RectFill(int32_t x, int32_t y, int32_t width, int32_t height,
                          height * pixel_size);
 }
 
+/* DefinePalette() gives every palette but these three the C64 colours,
+   in which white is 1 and blue is 6. The others are in Spectrum order:
+   bright white is 15 and bright blue is 9. */
+int PaletteHasC64Colours(void)
+{
+    return palchosen != ZX && palchosen != ZXOPT && palchosen != VGA;
+}
+
+int WhiteColour(void)
+{
+    return PaletteHasC64Colours() ? 1 : 15;
+}
+
+int BlueColour(void)
+{
+    return PaletteHasC64Colours() ? 6 : 9;
+}
+
 int IsSagaImage(const char *name)
 {
     if (name == NULL)

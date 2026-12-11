@@ -55,6 +55,13 @@ void RectFill(int32_t x, int32_t y, int32_t width, int32_t height,
               int32_t color);
 uint8_t *FindImageFile(const char *shortname, size_t *datasize);
 
+/* Whether the palette in use has the C64 colours rather than the
+   Spectrum ones, and the white and blue that Secret Mission and Robin of
+   Sherwood paint with in it */
+int PaletteHasC64Colours(void);
+int WhiteColour(void);
+int BlueColour(void);
+
 /* Returns a new, empty image that is not in the USImages list. */
 USImage *NewImage(void);
 /* Adds a picture to the end of the USImages list and returns it. The list

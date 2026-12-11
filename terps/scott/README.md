@@ -100,7 +100,6 @@ specific game: `GameSetup()`, `GameOpcode()`, `GameRoomImage()` and
 | `us_display.c` | Room and inventory pictures of the US games |
 | `closeups.c` | The pictures shown when something is examined |
 | `sysmess_maps.c` | Where each port keeps its system messages |
-| `game_specific.c` | Colours that depend on the machine |
 
 ### `ti994a/`
 

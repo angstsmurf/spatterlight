@@ -31,6 +31,7 @@
 #include "sysmess_maps.h"
 #include "irmak.h"
 #include "sagadraw.h"
+#include "sagagraphics.h"
 #include "seas_of_blood.h"
 #include "scott.h"
 #include "scott_database.h"
@@ -375,10 +376,7 @@ static void setup_battle_screen(int boatflag)
         glk_window_clear(RightDiceWin);
     }
 
-    if (palchosen >= C64A)
-        dice_colour = 0x2724c4;
-    else
-        dice_colour = 0xff0000;
+    dice_colour = PaletteHasC64Colours() ? 0x2724c4 : 0xff0000;
 
     redraw_battle_screen(boatflag);
 }

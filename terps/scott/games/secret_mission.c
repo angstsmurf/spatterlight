@@ -14,7 +14,6 @@
 
 #include "closeups.h"
 #include "sagagraphics.h"
-#include "game_specific.h"
 #include "scott.h"
 #include "scott_input.h"
 #include "scott_actions.h"
