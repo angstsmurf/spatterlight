@@ -151,12 +151,8 @@ gms_music_make (const type8 *midi_data, type32 length, type16 tempo)
       head[HEADER + 6] = beat & 0xff;
       extra = 7;
 
-      track = ((type32) head[18] << 24 | (type32) head[19] << 16
-               | (type32) head[20] << 8 | head[21]) + extra;
-      head[18] = (track >> 24) & 0xff;
-      head[19] = (track >> 16) & 0xff;
-      head[20] = (track >> 8) & 0xff;
-      head[21] = track & 0xff;
+      track = be32 (head + 18) + extra;
+      put_be32 (head + 18, track);
     }
 
   return gms_sound_register (gms_music_path, sizeof (gms_music_path),

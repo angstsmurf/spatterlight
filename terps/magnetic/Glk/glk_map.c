@@ -184,7 +184,7 @@ gms_map_arrange (void)
 static int
 gms_map_word (const type8 *table)
 {
-  return table[0] | table[1] << 8;
+  return le16 (table);
 }
 
 
@@ -392,7 +392,7 @@ gms_map_mark (int kind, int x, int y)
 
   for (row = 0; row < height; row++)
     {
-      int line = bits[2 * row] | bits[2 * row + 1] << 8;
+      int line = le16 (bits + 2 * row);
 
       for (column = 0; column < width; column++)
         {

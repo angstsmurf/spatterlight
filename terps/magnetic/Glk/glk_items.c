@@ -231,21 +231,6 @@ static int gms_icon_count = 0;
 
 
 /*
- * gms_png_put32()
- *
- * Write a number to a PNG, most significant byte first.
- */
-static void
-gms_png_put32 (type8 *out, glui32 value)
-{
-  out[0] = (value >> 24) & 0xff;
-  out[1] = (value >> 16) & 0xff;
-  out[2] = (value >> 8) & 0xff;
-  out[3] = value & 0xff;
-}
-
-
-/*
  * gms_png_chunk()
  *
  * Finish the PNG chunk at out, whose type and data of the given length are
@@ -258,14 +243,14 @@ gms_png_chunk (type8 *out, glui32 length)
   glui32 crc = 0xffffffffu, index;
   int bit;
 
-  gms_png_put32 (out, length);
+  put_be32 (out, length);
   for (index = 4; index < 8 + length; index++)
     {
       crc ^= out[index];
       for (bit = 0; bit < 8; bit++)
         crc = (crc >> 1) ^ (0xedb88320u & (0u - (crc & 1)));
     }
-  gms_png_put32 (out + 8 + length, crc ^ 0xffffffffu);
+  put_be32 (out + 8 + length, crc ^ 0xffffffffu);
   return 12 + length;
 }
 
@@ -300,8 +285,8 @@ gms_icon_png (const type8 *bits, glui32 width, glui32 height,
 
   /* The header: one bit to the pixel, grey, no interlacing. */
   memcpy (png + position + 4, "IHDR", 4);
-  gms_png_put32 (png + position + 8, out_width);
-  gms_png_put32 (png + position + 12, out_height);
+  put_be32 (png + position + 8, out_width);
+  put_be32 (png + position + 12, out_height);
   png[position + 16] = 1;
   png[position + 17] = 0;
   png[position + 18] = 0;
@@ -356,7 +341,7 @@ gms_icon_png (const type8 *bits, glui32 width, glui32 height,
         out += 5 + size;
         done += size;
       }
-    gms_png_put32 (out, adler_high << 16 | adler_low);
+    put_be32 (out, adler_high << 16 | adler_low);
   }
   position += gms_png_chunk (png + position, idat_size);
 
@@ -474,8 +459,8 @@ gms_item_icon (type16 item, glui32 *width, glui32 *height)
   data = ms_map_table (gms_tables.map, gms_tables.map_size, name, &size);
   if (data && size >= 6)
     {
-      *width = data[0] | (glui32) data[1] << 8;
-      *height = data[2] | (glui32) data[3] << 8;
+      *width = le16 (data);
+      *height = le16 (data + 2);
       row_bytes = (*width + 7) / 8;
       bits_size = row_bytes * *height;
       if (*width > 0 && *width <= GMS_ICON_MAX_SIDE
