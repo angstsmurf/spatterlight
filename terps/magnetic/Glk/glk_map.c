@@ -189,6 +189,61 @@ gms_map_word (const type8 *table)
 
 
 /*
+ * The tables of the map's rooms: where on the sheet each room's tile goes,
+ * its level and its tile.  rooms is how many rooms all of them have, and
+ * wide is as for gms_map_token(); tiles may be NULL.
+ */
+typedef struct {
+  const type8 *origins, *levels, *tiles;
+  int rooms, wide;
+} gms_map_tables_t;
+
+
+/*
+ * gms_map_load_tables()
+ *
+ * Find the tables of the map's rooms.  Returns FALSE if there are none.
+ */
+static int
+gms_map_load_tables (gms_map_tables_t *t)
+{
+  type32 origins_length, levels_length, tiles_length = 0;
+
+  t->origins = ms_map_table (gms_tables.map, gms_tables.map_size, "maporg",
+                             &origins_length);
+  t->levels = ms_map_table (gms_tables.map, gms_tables.map_size, "maplev",
+                            &levels_length);
+  t->tiles = ms_map_table (gms_tables.map, gms_tables.map_size, "maptok",
+                           &tiles_length);
+  if (!t->origins || !t->levels)
+    return FALSE;
+
+  t->rooms = origins_length / 4;
+  if ((type32) t->rooms > levels_length)
+    t->rooms = levels_length;
+  t->wide = t->rooms > 0 && tiles_length >= 2 * (origins_length / 4);
+  if (t->tiles && (type32) t->rooms > tiles_length / (t->wide ? 2 : 1))
+    t->rooms = tiles_length / (t->wide ? 2 : 1);
+  if (t->rooms >= GMS_MAP_ROOMS)
+    t->rooms = GMS_MAP_ROOMS - 1;
+  return TRUE;
+}
+
+
+/*
+ * gms_map_origin()
+ *
+ * Read where on the sheet the tile of a room, from 1, goes.
+ */
+static void
+gms_map_origin (const gms_map_tables_t *t, int room, int *x, int *y)
+{
+  *x = gms_map_word (t->origins + 4 * (room - 1));
+  *y = gms_map_word (t->origins + 4 * (room - 1) + 2);
+}
+
+
+/*
  * gms_map_room_seen()
  *
  * Return TRUE if the map is to show a room: one the game has marked as
@@ -627,7 +682,7 @@ gms_map_tile (int tile, int x, int y, int here)
  * pictures of the level, all of them if all is TRUE or else the reached ones.
  */
 static void
-gms_map_areas (const type8 *levels, int rooms, int room, int level,
+gms_map_areas (const gms_map_tables_t *t, int room, int level,
                int *bounds, int all)
 {
   const type8 *names, *lists, *places;
@@ -653,7 +708,7 @@ gms_map_areas (const type8 *levels, int rooms, int room, int level,
 
           if (listed == 0xffff)
             break;
-          if (listed >= 1 && listed <= rooms && levels[listed - 1] == level
+          if (listed >= 1 && listed <= t->rooms && t->levels[listed - 1] == level
               && (all || listed == room || gms_map_room_seen (listed)))
             reached = TRUE;
         }
@@ -713,18 +768,18 @@ gms_map_areas (const type8 *levels, int rooms, int room, int level,
  * Returns FALSE if there are no such rooms.
  */
 static int
-gms_map_extent (const type8 *origins, const type8 *levels, int rooms,
+gms_map_extent (const gms_map_tables_t *t,
                 int level, int *left, int *top, int *right, int *bottom)
 {
   int index, found = FALSE;
 
-  for (index = 1; index <= rooms; index++)
+  for (index = 1; index <= t->rooms; index++)
     {
-      int x = gms_map_word (origins + 4 * (index - 1)),
-          y = gms_map_word (origins + 4 * (index - 1) + 2);
+      int x, y;
 
-      if ((level != -1 && levels[index - 1] != level)
-          || levels[index - 1] >= GMS_MAP_LEVELS
+      gms_map_origin (t, index, &x, &y);
+      if ((level != -1 && t->levels[index - 1] != level)
+          || t->levels[index - 1] >= GMS_MAP_LEVELS
           || x == GMS_MAP_NOWHERE || y == GMS_MAP_NOWHERE)
         continue;
       if (!found || x - GMS_MAP_TILE < *left)
@@ -749,20 +804,19 @@ gms_map_extent (const type8 *origins, const type8 *levels, int rooms,
  * FALSE if the level has no rooms.
  */
 static int
-gms_map_pane_extent (const type8 *origins, const type8 *levels, int rooms,
+gms_map_pane_extent (const gms_map_tables_t *t,
                      int level, int *left, int *top, int *right, int *bottom)
 {
   int bounds[4];
 
-  if (!gms_map_extent (origins, levels, rooms, level,
-                       left, top, right, bottom))
+  if (!gms_map_extent (t, level, left, top, right, bottom))
     return FALSE;
 
   bounds[0] = *left + GMS_MAP_TILE;
   bounds[1] = *top + GMS_MAP_TILE;
   bounds[2] = *right - GMS_MAP_TILE;
   bounds[3] = *bottom - GMS_MAP_TILE;
-  gms_map_areas (levels, rooms, 0, level, bounds, TRUE);
+  gms_map_areas (t, 0, level, bounds, TRUE);
   *left = bounds[0] - GMS_MAP_TILE;
   *top = bounds[1] - GMS_MAP_TILE;
   *right = bounds[2] + GMS_MAP_TILE;
@@ -779,13 +833,13 @@ gms_map_pane_extent (const type8 *origins, const type8 *levels, int rooms,
  * TRUE if the level has one: if the player is on it or has been.
  */
 static int
-gms_map_pane_exists (const type8 *levels, int rooms, int room, int level)
+gms_map_pane_exists (const gms_map_tables_t *t, int room, int level)
 {
   int index;
 
-  for (index = 1; index <= rooms; index++)
+  for (index = 1; index <= t->rooms; index++)
     {
-      if (levels[index - 1] == level
+      if (t->levels[index - 1] == level
           && (index == room || gms_map_room_seen (index)))
         return TRUE;
     }
@@ -829,7 +883,7 @@ gms_map_pane_restack (int level, int front)
  * If borders is TRUE only the actions that set a border are run.
  */
 static void
-gms_map_level_actions (const type8 *levels, int rooms, int room, int level,
+gms_map_level_actions (const gms_map_tables_t *t, int room, int level,
                        int borders)
 {
   const type8 *actions;
@@ -869,7 +923,7 @@ gms_map_level_actions (const type8 *levels, int rooms, int room, int level,
         case GMS_MAP_ACTION_BORDER_THIN:
         case GMS_MAP_ACTION_BORDER_FANCY:
         case GMS_MAP_ACTION_BORDER_NONE:
-          if (gms_map_pane_exists (levels, rooms, room, target))
+          if (gms_map_pane_exists (t, room, target))
             gms_map_pane_border[target] = action;
           break;
         case GMS_MAP_ACTION_TO_FRONT:
@@ -888,7 +942,7 @@ gms_map_level_actions (const type8 *levels, int rooms, int room, int level,
  * put its own pane up, in front.
  */
 static void
-gms_map_enter_level (const type8 *levels, int rooms, int room, int level)
+gms_map_enter_level (const gms_map_tables_t *t, int room, int level)
 {
   int index;
 
@@ -908,13 +962,13 @@ gms_map_enter_level (const type8 *levels, int rooms, int room, int level)
       for (index = 0; index < GMS_MAP_LEVELS; index++)
         {
           if (index != level
-              && gms_map_pane_exists (levels, rooms, room, index))
-            gms_map_level_actions (levels, rooms, room, index, TRUE);
+              && gms_map_pane_exists (t, room, index))
+            gms_map_level_actions (t, room, index, TRUE);
         }
     }
   gms_map_pane_level = level;
 
-  gms_map_level_actions (levels, rooms, room, level, FALSE);
+  gms_map_level_actions (t, room, level, FALSE);
   gms_map_pane_shown[level] = TRUE;
   gms_map_pane_restack (level, TRUE);
 }
@@ -1024,40 +1078,36 @@ gms_map_stairs (int room, int tile, int wide)
  * there, with its border.  wide is as for gms_map_token().
  */
 static void
-gms_map_layer (int level, int room, int rooms, int wide)
+gms_map_layer (const gms_map_tables_t *t, int level, int room)
 {
-  const type8 *origins, *levels, *tiles, *directions, *exits;
-  type32 length, directions_length, exits_length;
+  const type8 *directions, *exits;
+  type32 directions_length, exits_length;
   int index, left = 0, top = 0, right = 0, bottom = 0;
 
-  origins = ms_map_table (gms_tables.map, gms_tables.map_size, "maporg", &length);
-  levels = ms_map_table (gms_tables.map, gms_tables.map_size, "maplev", &length);
-  tiles = ms_map_table (gms_tables.map, gms_tables.map_size, "maptok", &length);
   directions = ms_map_table (gms_tables.map, gms_tables.map_size, "mapdat",
                              &directions_length);
   exits = ms_map_table (gms_tables.map, gms_tables.map_size, "mapexi", &exits_length);
 
-  if (gms_map_pane_extent (origins, levels, rooms, level,
-                              &left, &top, &right, &bottom))
+  if (gms_map_pane_extent (t, level, &left, &top, &right, &bottom))
     {
       gms_map_border (gms_map_pane_border[level], left, top, right, bottom);
       gms_map_fill (left, top, right - left, bottom - top, gms_map_paper);
     }
 
-  for (index = 1; index <= rooms; index++)
+  for (index = 1; index <= t->rooms; index++)
     {
-      int x = gms_map_word (origins + 4 * (index - 1)),
-          y = gms_map_word (origins + 4 * (index - 1) + 2), direction;
+      int x, y, direction;
       int seen = ms_room_exits ((type16) index);
 
-      if (levels[index - 1] != level
+      gms_map_origin (t, index, &x, &y);
+      if (t->levels[index - 1] != level
           || x == GMS_MAP_NOWHERE || y == GMS_MAP_NOWHERE
           || !(index == room || gms_map_room_seen (index)))
         continue;
 
       gms_map_tile (gms_map_stairs (index,
-                                    gms_map_token (tiles, wide, index),
-                                    wide),
+                                    gms_map_token (t->tiles, t->wide, index),
+                                    t->wide),
                     x, y, index == room);
 
       if (!directions || !exits
@@ -1073,7 +1123,7 @@ gms_map_layer (int level, int room, int rooms, int wide)
         }
     }
 
-  gms_map_areas (levels, rooms, room, level, NULL, FALSE);
+  gms_map_areas (t, room, level, NULL, FALSE);
 }
 
 
@@ -1088,8 +1138,7 @@ gms_map_layer (int level, int room, int rooms, int wide)
  * over.  Returns FALSE if nothing is shown.
  */
 static int
-gms_map_shown_extent (const type8 *origins, const type8 *levels, int rooms,
-                      int room, int *left, int *top, int *right, int *bottom)
+gms_map_shown_extent (const gms_map_tables_t *t, int room, int *left, int *top, int *right, int *bottom)
 {
   int index, pane, found = FALSE;
 
@@ -1098,15 +1147,15 @@ gms_map_shown_extent (const type8 *origins, const type8 *levels, int rooms,
       int bounds[4], edges[4], have = FALSE;
 
       if (!gms_map_pane_shown[pane]
-          || !gms_map_pane_exists (levels, rooms, room, pane))
+          || !gms_map_pane_exists (t, room, pane))
         continue;
 
-      for (index = 1; index <= rooms; index++)
+      for (index = 1; index <= t->rooms; index++)
         {
-          int x = gms_map_word (origins + 4 * (index - 1)),
-              y = gms_map_word (origins + 4 * (index - 1) + 2);
+          int x, y;
 
-          if (levels[index - 1] != pane
+          gms_map_origin (t, index, &x, &y);
+          if (t->levels[index - 1] != pane
               || x == GMS_MAP_NOWHERE || y == GMS_MAP_NOWHERE
               || !(index == room || gms_map_room_seen (index)))
             continue;
@@ -1122,7 +1171,7 @@ gms_map_shown_extent (const type8 *origins, const type8 *levels, int rooms,
         }
       if (!have)
         continue;
-      gms_map_areas (levels, rooms, room, pane, bounds, FALSE);
+      gms_map_areas (t, room, pane, bounds, FALSE);
 
       /*
        * A border is in the view only where what is shown comes near it:
@@ -1130,8 +1179,8 @@ gms_map_shown_extent (const type8 *origins, const type8 *levels, int rooms,
        */
       if ((gms_map_pane_border[pane] == GMS_MAP_ACTION_BORDER_FANCY
            || gms_map_pane_border[pane] == GMS_MAP_ACTION_BORDER_THIN)
-          && gms_map_pane_extent (origins, levels, rooms, pane, &edges[0],
-                                  &edges[1], &edges[2], &edges[3]))
+          && gms_map_pane_extent (t, pane, &edges[0], &edges[1], &edges[2],
+                                  &edges[3]))
         {
           int margin = gms_map_pane_border[pane]
                        == GMS_MAP_ACTION_BORDER_FANCY
@@ -1211,40 +1260,26 @@ gms_map_frame_axis (int lo, int hi, int size, int *center, int back, int fwd)
 static void
 gms_map_paint (void)
 {
-  const type8 *origins, *levels, *tiles;
-  type32 origins_length, levels_length, tiles_length;
-  int rooms, room = gms_room.number, level, index, wide;
+  gms_map_tables_t t;
+  int room = gms_room.number, level, index;
   int left = 0, top = 0, right = 0, bottom = 0;
   int room_x, room_y;
 
   gms_map_layer_count = 0;
 
-  origins = ms_map_table (gms_tables.map, gms_tables.map_size, "maporg", &origins_length);
-  levels = ms_map_table (gms_tables.map, gms_tables.map_size, "maplev", &levels_length);
-  tiles = ms_map_table (gms_tables.map, gms_tables.map_size, "maptok", &tiles_length);
-  if (!origins || !levels || !tiles)
+  if (!gms_map_load_tables (&t) || !t.tiles)
+    return;
+  if (room < 1 || room > t.rooms)
     return;
 
-  rooms = origins_length / 4;
-  if ((type32) rooms > levels_length)
-    rooms = levels_length;
-  wide = rooms > 0 && tiles_length >= 2 * (origins_length / 4);
-  if ((type32) rooms > tiles_length / (wide ? 2 : 1))
-    rooms = tiles_length / (wide ? 2 : 1);
-  if (rooms >= GMS_MAP_ROOMS)
-    rooms = GMS_MAP_ROOMS - 1;
-  if (room < 1 || room > rooms)
-    return;
-
-  room_x = gms_map_word (origins + 4 * (room - 1));
-  room_y = gms_map_word (origins + 4 * (room - 1) + 2);
+  gms_map_origin (&t, room, &room_x, &room_y);
   if (room_x == GMS_MAP_NOWHERE || room_y == GMS_MAP_NOWHERE)
     return;
-  level = levels[room - 1];
+  level = t.levels[room - 1];
   if (level >= GMS_MAP_LEVELS)
     return;
   if (level != gms_map_pane_level)
-    gms_map_enter_level (levels, rooms, room, level);
+    gms_map_enter_level (&t, room, level);
 
   /*
    * If what the panes show fits in the window, under the strip of the
@@ -1252,8 +1287,7 @@ gms_map_paint (void)
    * as the edges of what is shown allow, or after a pan the point the pan
    * left in the middle.  Going to another room follows the player again.
    */
-  if (!gms_map_shown_extent (origins, levels, rooms, room,
-                             &left, &top, &right, &bottom))
+  if (!gms_map_shown_extent (&t, room, &left, &top, &right, &bottom))
     return;
 
   if (room != gms_map_followed)
@@ -1284,9 +1318,9 @@ gms_map_paint (void)
       int pane = gms_map_pane_order[index];
 
       if (!gms_map_pane_shown[pane]
-          || !gms_map_pane_exists (levels, rooms, room, pane))
+          || !gms_map_pane_exists (&t, room, pane))
         continue;
-      gms_map_layer (pane, room, rooms, wide);
+      gms_map_layer (&t, pane, room);
       gms_map_layers[gms_map_layer_count++] = pane;
     }
 }
@@ -1584,7 +1618,7 @@ gms_map_press (int button)
  * A direction the game has said has no way out is -1 too.
  */
 static int
-gms_map_direction (const type8 *origins, int rooms, glsi32 x, glsi32 y)
+gms_map_direction (const gms_map_tables_t *t, glsi32 x, glsi32 y)
 {
   /* The directions, by where the click is: -1, 0 or 1 across and down. */
   static const int directions[3][3] = {
@@ -1595,10 +1629,9 @@ gms_map_direction (const type8 *origins, int rooms, glsi32 x, glsi32 y)
   int room = gms_room.number, room_x, room_y, left, top, right, bottom;
   int reach, across, down, direction;
 
-  if (room < 1 || room > rooms)
+  if (room < 1 || room > t->rooms)
     return -1;
-  room_x = gms_map_word (origins + 4 * (room - 1));
-  room_y = gms_map_word (origins + 4 * (room - 1) + 2);
+  gms_map_origin (t, room, &room_x, &room_y);
   if (room_x == GMS_MAP_NOWHERE || room_y == GMS_MAP_NOWHERE)
     return -1;
 
@@ -1644,9 +1677,8 @@ gms_map_direction (const type8 *origins, int rooms, glsi32 x, glsi32 y)
 int
 gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
 {
-  const type8 *origins, *levels;
-  type32 origins_length, levels_length;
-  int rooms, layer, button, direction, cell;
+  gms_map_tables_t t;
+  int layer, button, direction, cell;
   char name[64];
 
   button = gms_map_button_at (x, y);
@@ -1656,27 +1688,20 @@ gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
       return FALSE;
     }
 
-  origins = ms_map_table (gms_tables.map, gms_tables.map_size, "maporg", &origins_length);
-  levels = ms_map_table (gms_tables.map, gms_tables.map_size, "maplev", &levels_length);
-  if (!origins || !levels)
+  if (!gms_map_load_tables (&t))
     return FALSE;
-  rooms = origins_length / 4;
-  if ((type32) rooms > levels_length)
-    rooms = levels_length;
-  if (rooms >= GMS_MAP_ROOMS)
-    rooms = GMS_MAP_ROOMS - 1;
 
   for (layer = gms_map_layer_count - 1; layer >= 0; layer--)
     {
       int level = gms_map_layers[layer], index;
       int left = 0, top = 0, right = 0, bottom = 0;
 
-      for (index = 1; index <= rooms; index++)
+      for (index = 1; index <= t.rooms; index++)
         {
-          int room_x = gms_map_word (origins + 4 * (index - 1)),
-              room_y = gms_map_word (origins + 4 * (index - 1) + 2);
+          int room_x, room_y;
 
-          if (levels[index - 1] != level
+          gms_map_origin (&t, index, &room_x, &room_y);
+          if (t.levels[index - 1] != level
               || room_x == GMS_MAP_NOWHERE || room_y == GMS_MAP_NOWHERE
               || x < gms_map_px (room_x)
               || x >= gms_map_px (room_x + GMS_MAP_TILE)
@@ -1707,14 +1732,13 @@ gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
         }
 
       /* A pane hides what is under it. */
-      if (gms_map_pane_extent (origins, levels, rooms, level,
-                               &left, &top, &right, &bottom)
+      if (gms_map_pane_extent (&t, level, &left, &top, &right, &bottom)
           && x >= gms_map_px (left) && x < gms_map_px (right)
           && y >= gms_map_py (top) && y < gms_map_py (bottom))
         break;
     }
 
-  direction = gms_map_direction (origins, rooms, x, y);
+  direction = gms_map_direction (&t, x, y);
   if (direction < 0)
     return FALSE;
   for (cell = 0; cell < GMS_COMPASS_CELL_COUNT; cell++)
