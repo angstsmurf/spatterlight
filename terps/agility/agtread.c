@@ -180,29 +180,38 @@ static word add_dic1(uchar *buff, int n)
 }
 
 
-static slist add_slist(uchar *buff)
+/* Add each blank-separated word of the len characters at s to the
+   synonym list, and end the list. add_dict() keeps 48 characters of a
+   word. */
+static slist add_words(const char *s, int len)
 {
-  int j,k;
   slist start_ptr;
   char nbuff[100];
+  int j,k;
 
-  k=0;
   start_ptr=synptr;
-  if (buff[0]>80) fatal("Invalid game file format");
-  for(j=1;j<=buff[0];j++)
-    if (rspace(buff[j]) && k>0)
-      {
-	nbuff[k]=0;
-	addsyn(add_dict(nbuff));
-	k=0;
-      }
-    else nbuff[k++]=buff[j];
+  k=0;
+  for(j=0;j<len;j++)
+    if (!rspace(s[j])) {
+      if (k<(int)sizeof(nbuff)-1) nbuff[k++]=s[j];
+    } else if (k>0) {
+      nbuff[k]=0;
+      addsyn(add_dict(nbuff));
+      k=0;
+    }
   if (k>0) {
     nbuff[k]=0;
     addsyn(add_dict(nbuff));
   }
   addsyn(-1);  /* End of list marker */
   return start_ptr;
+}
+
+/* A synonym list from a Pascal string (a record field) */
+static slist add_slist(uchar *buff)
+{
+  if (buff[0]>80) fatal("Invalid game file format");
+  return add_words((char*)buff+1,buff[0]);
 }
 
 
@@ -1222,31 +1231,13 @@ static word readdict(void)
 
 static slist readslist(void)  /* Read in synonym list line */
 {
-  slist start_ptr;
-  char nbuff[sizeof(da1.line)]; /* add_dict() keeps 48 characters */
-  int j,k;
+  int j;
 
-  start_ptr=synptr;
   read_line("SYN ");
 /* Need to see if it is none or * terminated.  */
   for(j=0;da1.line[j]!=0 && da1.line[j]!='*';j++);
   da1.line[j]=0;
-  k=0;
-  for(j=0;da1.line[j]!=0;j++) 
-    if (rspace(da1.line[j]) && k>0) 
-      {
-	nbuff[k]=0;
-	addsyn(add_dict(nbuff));
-	k=0;
-      }
-    else if (!rspace(da1.line[j]))
-      nbuff[k++]=da1.line[j];
-  if (k>0) {
-    nbuff[k]=0;
-    addsyn(add_dict(nbuff));
-  }
-  addsyn(-1);
-  return start_ptr;
+  return add_words(da1.line,j);
 }
 
 
