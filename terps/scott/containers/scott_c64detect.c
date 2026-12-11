@@ -208,11 +208,19 @@ static GameIDType ProcessC64(uint8_t **sf, size_t *extent, c64rec entry);
 
 /* Savage Island stores picture data in separate files on the D64 image.
    These buffers hold the extracted picture files so they can be appended
-   to the main game data after decompression. */
-uint8_t *save_island_appendix_1 = NULL;
-size_t save_island_appendix_1_length = 0;
-uint8_t *save_island_appendix_2 = NULL;
-size_t save_island_appendix_2_length = 0;
+   to the main game data after decompression. The lengths exclude the
+   two-byte load address at the start of each file. */
+static uint8_t *savage_island_appendix_1 = NULL;
+static size_t savage_island_appendix_1_length = 0;
+static uint8_t *savage_island_appendix_2 = NULL;
+static size_t savage_island_appendix_2_length = 0;
+
+/* Strip the load address from an appendix length. A file too short to
+   hold one counts as empty. */
+static size_t AppendixPayloadLength(size_t length)
+{
+    return length > 2 ? length - 2 : 0;
+}
 
 /* Prompt the user to choose between Savage Island part 1 and part 2,
    which share a single D64 disk image. Extracts the selected game file
@@ -232,22 +240,20 @@ static GameIDType SavageIslandMenu(uint8_t **sf, size_t *extent, int recindex)
     if (file != NULL) {
         if (rec.chk == 0xc361) {
             if (rec.switches != NULL) {
-                save_island_appendix_1 = di_get_file_named(
-                                                        *sf, *extent, &save_island_appendix_1_length, "SI1PC1");
-                save_island_appendix_2 = di_get_file_named(
-                                                        *sf, *extent, &save_island_appendix_2_length, "SI1PC2");
+                savage_island_appendix_1 = di_get_file_named(
+                    *sf, *extent, &savage_island_appendix_1_length, "SI1PC1");
+                savage_island_appendix_2 = di_get_file_named(
+                    *sf, *extent, &savage_island_appendix_2_length, "SI1PC2");
             } else {
-                save_island_appendix_1 = di_get_file_named(
-                                                        *sf, *extent, &save_island_appendix_1_length, "SI2PIC");
+                savage_island_appendix_1 = di_get_file_named(
+                    *sf, *extent, &savage_island_appendix_1_length, "SI2PIC");
             }
         }
         free(*sf);
         *sf = file;
         *extent = length;
-        if (save_island_appendix_1_length > 2)
-            save_island_appendix_1_length -= 2;
-        if (save_island_appendix_2_length > 2)
-            save_island_appendix_2_length -= 2;
+        savage_island_appendix_1_length = AppendixPayloadLength(savage_island_appendix_1_length);
+        savage_island_appendix_2_length = AppendixPayloadLength(savage_island_appendix_2_length);
         return ProcessC64(sf, extent, rec);
     } else {
         fprintf(stderr, "SCOTT: DetectC64() Failed loading file %s\n", rec.appendfile);
@@ -257,26 +263,30 @@ static GameIDType SavageIslandMenu(uint8_t **sf, size_t *extent, int recindex)
 
 /* Append the Savage Island picture file(s) to the decompressed game data
    at a fixed offset (0x6202). Frees the appendix buffers after copying. */
-static void appendSIfiles(uint8_t **sf, size_t *extent)
+static void AppendSavageIslandFiles(uint8_t **sf, size_t *extent)
 {
-    uint8_t megabuf[0xffff];
-    memcpy(megabuf, *sf, *extent);
+    const size_t offset = 0x6202;
+    size_t newlength = offset + savage_island_appendix_1_length + savage_island_appendix_2_length;
+    uint8_t *joined = MemCalloc(MAX(newlength, *extent));
+    memcpy(joined, *sf, *extent);
     free(*sf);
-    int offset = 0x6202;
 
-    if (save_island_appendix_1) {
-        memcpy(megabuf + offset, save_island_appendix_1 + 2,
-            save_island_appendix_1_length);
-        free(save_island_appendix_1);
+    if (savage_island_appendix_1) {
+        memcpy(joined + offset, savage_island_appendix_1 + 2,
+            savage_island_appendix_1_length);
+        free(savage_island_appendix_1);
+        savage_island_appendix_1 = NULL;
     }
-    if (save_island_appendix_2) {
-        memcpy(megabuf + offset + save_island_appendix_1_length,
-            save_island_appendix_2 + 2, save_island_appendix_2_length);
-        free(save_island_appendix_2);
+    if (savage_island_appendix_2) {
+        memcpy(joined + offset + savage_island_appendix_1_length,
+            savage_island_appendix_2 + 2, savage_island_appendix_2_length);
+        free(savage_island_appendix_2);
+        savage_island_appendix_2 = NULL;
     }
-    *extent = offset + save_island_appendix_1_length + save_island_appendix_2_length;
-    *sf = MemAlloc(*extent);
-    memcpy(*sf, megabuf, *extent);
+    savage_island_appendix_1_length = 0;
+    savage_island_appendix_2_length = 0;
+    *extent = newlength;
+    *sf = joined;
 }
 
 /* Ask which of the games on a compilation disk to play, extract that
@@ -814,8 +824,8 @@ static GameIDType ProcessC64(uint8_t **sf, size_t *extent, c64rec record)
         Fatal("Game could not be read!");
     }
 
-    if (save_island_appendix_1 != NULL) {
-        appendSIfiles(sf, extent);
+    if (savage_island_appendix_1 != NULL) {
+        AppendSavageIslandFiles(sf, extent);
     }
 
     /* The copy offsets of the Claymorgue records are those of a program
