@@ -94,12 +94,8 @@ void ms_freemem(void)
 {
 	if (emu_game.code)
 		free(emu_game.code);
-	if (emu_game.string)
-		free(emu_game.string);
-	if (emu_game.string2)
-		free(emu_game.string2);
-	if (emu_game.string3)
-		free(emu_game.string3);
+	if (emu_game.strings)
+		free(emu_game.strings);
 	if (emu_game.dict)
 		free(emu_game.dict);
 	undo_clear();
@@ -108,7 +104,7 @@ void ms_freemem(void)
 	undo_free();
 	if (emu_game.restart)
 		free(emu_game.restart);
-	emu_game.code = emu_game.string = emu_game.string2 = emu_game.string3 = emu_game.dict = emu_game.restart = 0;
+	emu_game.code = emu_game.strings = emu_game.dict = emu_game.restart = 0;
 	media_free();
 	char_out_reset();
 	hints_free();
@@ -201,7 +197,7 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 {
 	type8 header[MS_MAG_HEADER_SIZE];
 	struct ms_mag_header h;
-	type32 dict_size, string2_size, code_size, dec;
+	type32 dict_size, strings_size, code_size;
 	type8 ok = MS_INIT_FAILED;
 
 	ms_stop();
@@ -219,12 +215,12 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	emu_game.version = h.version;
 	code_size = h.code;
 	emu_game.string_size = h.string1;
-	string2_size = h.string2;
+	strings_size = h.string1 + h.string2;
 	dict_size = h.dict;
 	emu_game.undo_size = h.undo_size;
 	emu_game.undo_pc = h.undo_pc;
 
-	if (emu_game.version > 5)
+	if (emu_game.version > 5 || strings_size < h.string1)
 		goto fail;
 	if ((emu_game.version < 4) && (code_size < 65536))
 		emu_game.mem_size = 65536;
@@ -245,21 +241,10 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	if (emu_game.undo_size == 0)
 		emu_game.undo_size = 8;
 
-	if (!(emu_game.code = malloc(emu_game.mem_size)) || !(emu_game.string2 = malloc(string2_size)) ||
+	if (!(emu_game.code = malloc(emu_game.mem_size)) || !(emu_game.strings = malloc(strings_size)) ||
 			!(emu_game.restart = malloc(emu_game.undo_size)) || (dict_size &&
 			!(emu_game.dict = malloc(dict_size))))
 		goto fail_free;
-	if (emu_game.string_size > MAX_STRING_SIZE)
-	{
-		if (!(emu_game.string = malloc(MAX_STRING_SIZE)) ||
-			!(emu_game.string3 = malloc(emu_game.string_size - MAX_STRING_SIZE)))
-			goto fail_free;
-	}
-	else
-	{
-		if (!(emu_game.string = malloc(emu_game.string_size)))
-			goto fail_free;
-	}
 	if (!undo_alloc())
 		goto fail_free;
 	if (emu_game.version == 5)
@@ -273,33 +258,12 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 		goto fail_free;
 	ms_graphics_on_at_start(ms_stream_is_open(gfx));
 	memcpy(emu_game.restart, emu_game.code, emu_game.undo_size);	/* fast restarts */
-	if (emu_game.string_size > MAX_STRING_SIZE)
-	{
-		if (ms_stream_read(fp, emu_game.string, MAX_STRING_SIZE) != MAX_STRING_SIZE)
-			goto fail_free;
-		if (ms_stream_read(fp, emu_game.string3, emu_game.string_size - MAX_STRING_SIZE) != emu_game.string_size - MAX_STRING_SIZE)
-			goto fail_free;
-	}
-	else
-	{
-		if (ms_stream_read(fp, emu_game.string, emu_game.string_size) != emu_game.string_size)
-			goto fail_free;
-	}
-	if (ms_stream_read(fp, emu_game.string2, string2_size) != string2_size)
+	if (ms_stream_read(fp, emu_game.strings, strings_size) != strings_size)
 		goto fail_free;
 	if (dict_size && ms_stream_read(fp, emu_game.dict, dict_size) != dict_size)
 		goto fail_free;
 	emu_game.dict_length = dict_size;
-	dec = h.decode;
-	if (dec >= emu_game.string_size)
-		emu_game.decode_table = emu_game.string2 + dec - emu_game.string_size;
-	else
-	{
-		if (dec >= MAX_STRING_SIZE)
-			emu_game.decode_table = emu_game.string3 + dec - MAX_STRING_SIZE;
-		else
-			emu_game.decode_table = emu_game.string + dec;
-	}
+	emu_game.decode_table = emu_game.strings + h.decode;
 	ms_stream_close(fp);
 
 	reset_cpu();

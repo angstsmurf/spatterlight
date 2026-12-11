@@ -122,9 +122,31 @@ void char_out(type8 c, int channel, int no_plural)
 }
 
 
+/* Decodes the character at offset and bit mask in the strings, moving on
+   past it. The decoding table is a tree of 7-bit nodes: a set bit takes
+   the second half; a node of 0x80 or more is a character. */
+static type8 decode_char(type32 *offset, type8 *mask)
+{
+	type8 c = 0;
+
+	while (c < 0x80)
+	{
+		type8 b = emu_game.strings[*offset];
+
+		c = emu_game.decode_table[(b & *mask) ? 0x80 + c : c];
+		*mask <<= 1;
+		if (!*mask)
+		{
+			*mask = 1;
+			(*offset)++;
+		}
+	}
+	return c & 0x7f;
+}
+
 void write_string(int channel, int no_plural)
 {
-	type8 c, b, mask;
+	type8 c, mask;
 	type16 ptr;
 	type32 offset;
 
@@ -152,30 +174,7 @@ void write_string(int channel, int no_plural)
 	}
 	do
 	{
-		c = 0;
-		while (c < 0x80)
-		{
-			if (offset >= emu_game.string_size)
-				b = emu_game.string2[offset - emu_game.string_size];
-			else
-			{
-				if (offset >= MAX_STRING_SIZE)
-					b = emu_game.string3[offset - MAX_STRING_SIZE];
-				else
-					b = emu_game.string[offset];
-			}
-			if (b & mask)
-				c = emu_game.decode_table[0x80 + c];
-			else
-				c = emu_game.decode_table[c];
-			mask <<= 1;
-			if (!mask)
-			{
-				mask = 1;
-				offset++;
-			}
-		}
-		c &= 0x7f;
+		c = decode_char(&offset, &mask);
 		if (c && ((c != 0x40) || (text_state.lastchar != 0x20)))
 			char_out(c, channel, no_plural);
 	}
@@ -183,28 +182,10 @@ void write_string(int channel, int no_plural)
 	emu_cpu.cflag = c ? 0xff : 0;
 	if (c)
 	{
+		/* The Amiga and Atari ST interpreters read one more character
+		   before they stop. */
 		if (emu_game.version == 5)
-		{
-			/* The Amiga and Atari ST interpreters read one more
-			   character before they stop. */
-			c = 0;
-			while (c < 0x80)
-			{
-				if (offset >= emu_game.string_size)
-					b = emu_game.string2[offset - emu_game.string_size];
-				else if (offset >= MAX_STRING_SIZE)
-					b = emu_game.string3[offset - MAX_STRING_SIZE];
-				else
-					b = emu_game.string[offset];
-				c = emu_game.decode_table[(b & mask) ? 0x80 + c : c];
-				mask <<= 1;
-				if (!mask)
-				{
-					mask = 1;
-					offset++;
-				}
-			}
-		}
+			decode_char(&offset, &mask);
 		text_state.offset = offset;
 		text_state.mask = mask;
 	}

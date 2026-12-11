@@ -19,9 +19,6 @@
 #include "m68k.h"
 #include "ms_bytes.h"
 
-/* The longest block of strings read in one piece */
-#define MAX_STRING_SIZE	 0xFF00
-
 /* Where the code of a game in 68000 machine code (version 5) is put in
    memory, and how much is left free after it. */
 #define NATIVE_BASE	 0x10000
@@ -55,9 +52,9 @@ struct emu_game
 	type32 mem_size, undo_size;
 	/* Where the game ends a turn, to save the undo state */
 	type32 undo_pc;
-	/* The text: string (and string3 past MAX_STRING_SIZE) of
-	   string_size bytes, string2, and the decoding table in it */
-	type8 *string, *string2, *string3, *decode_table;
+	/* The text: the strings of the .mag's two string sections, the
+	   first string_size bytes long, and the decoding table in them */
+	type8 *strings, *decode_table;
 	type32 string_size;
 	/* The dictionary, if the game has a separate one; otherwise 0 and
 	   the dictionary is in the code */
