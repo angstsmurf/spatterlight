@@ -148,6 +148,19 @@ void ReplaceItemText(Item *item, const char *text)
     FreeDatabaseString(old);
 }
 
+/* The UK and US binary loaders use this to reject a header found in the
+   wrong place. The games they load have 48-125 items, 150-347 actions,
+   62-145 words, 20-93 rooms and 65-99 messages; these limits leave room
+   around that. */
+int HeaderIsPlausible(const Header *h)
+{
+    return h->NumItems >= 10 && h->NumItems <= 500
+        && h->NumActions >= 100 && h->NumActions <= 500
+        && h->NumWords >= 48 && h->NumWords <= 200
+        && h->NumRooms >= 10 && h->NumRooms <= 100
+        && h->NumMessages >= 10 && h->NumMessages <= 255;
+}
+
 /* The longest dictionary word the readers accept */
 #define MAX_WORD_LENGTH 30
 

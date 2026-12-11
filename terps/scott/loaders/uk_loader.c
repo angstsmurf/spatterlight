@@ -125,28 +125,6 @@ uint8_t *ReadHeader(uint8_t *ptr)
     return ptr - 1;
 }
 
-/* Validate that parsed header values are within reasonable ranges.
-   Rejects databases with too few/many items, actions, words, or rooms. */
-static int SanityCheckHeader(void)
-{
-    int16_t v = GameHeader.NumItems;
-    if (v < 10 || v > 500)
-        return 0;
-    v = GameHeader.NumActions;
-    if (v < 100 || v > 500)
-        return 0;
-    v = GameHeader.NumWords; /* word pairs */
-    if (v < 50 || v > 190)
-        return 0;
-    v = GameHeader.NumRooms; /* Number of rooms */
-    if (v < 10 || v > 100)
-        return 0;
-
-    return 1;
-}
-
-/* Append c to the dictionary word being built, leaving room for the
-   terminating zero */
 /* Read the dictionary into Verbs[] and Nouns[], verbs first. The
    compressed and C64 dictionaries mark a new word with a lower-case
    first letter, the localized ones with the high bit of the first byte,
@@ -372,10 +350,10 @@ static int ValidateAndApplyHeader(const GameInfo *info, const Header *hdr,
         return 0;
     }
 
-    SetGameHeader(hdr);
-
-    if (SanityCheckHeader() == 0)
+    if (!HeaderIsPlausible(hdr))
         return 0;
+
+    SetGameHeader(hdr);
 
     debug_print("Found a valid header at position 0x%zx\n", offset);
     if (offset != (size_t)(info->start_of_header + file_baseline_offset)) {

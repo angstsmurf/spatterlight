@@ -23,30 +23,6 @@
 
 #include "us_loader.h"
 
-/* Quick plausibility check on parsed header values to reject files that
-   aren't actually Scott Adams games. Verifies that item, action, word,
-   room, and message counts fall within reasonable bounds. */
-static int SanityCheckScottFreeHeader(void)
-{
-    int16_t v = header[1]; /* items */
-    if (v < 10 || v > 500)
-        return 0;
-    v = header[2]; /* actions */
-    if (v < 100 || v > 500)
-        return 0;
-    v = header[3]; /* word pairs */
-    if (v < 48 || v > 200)
-        return 0;
-    v = header[4]; /* rooms */
-    if (v < 10 || v > 100)
-        return 0;
-    v = header[5]; /* messages */
-    if (v < 10 || v > 255)
-        return 0;
-
-    return 1;
-}
-
 /* Skip over 'count' bytes of data that we don't need to parse
    (e.g. lookup tables). In debug builds, dumps the skipped values. */
 uint8_t *Skip(uint8_t *ptr, int count, uint8_t *eof)
@@ -134,7 +110,7 @@ static uint8_t *LoadHeader(uint8_t *ptr, size_t length, GameInfo info, int dict_
     ParseHeader(header, US_HEADER, &hdr);
     PrintHeaderInfo(header, &hdr);
 
-    if (!SanityCheckScottFreeHeader())
+    if (!HeaderIsPlausible(&hdr))
         return NULL;
 
     SetGameHeader(&hdr);

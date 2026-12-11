@@ -32,6 +32,9 @@ void ReplaceWord(const char **slot, const char *word);
    auto-get word, which may point into the old text, is copied along. */
 void ReplaceItemText(Item *item, const char *text);
 
+/* Whether a parsed header could belong to a Scott Adams game */
+int HeaderIsPlausible(const Header *h);
+
 /* The order of the two word lists in a dictionary */
 typedef enum {
     VERBS_FIRST,
