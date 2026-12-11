@@ -21,6 +21,5 @@
 #include "scott_defines.h"
 
 GameIDType DetectRTPI(uint8_t *data, size_t datalength);
-void UpdateRTPISystemMessages(void);
 
 #endif /* rtpi_loader_h */

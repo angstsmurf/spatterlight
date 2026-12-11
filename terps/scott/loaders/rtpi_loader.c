@@ -624,15 +624,3 @@ GameIDType DetectRTPI(uint8_t *data, size_t datalength) {
     return UNKNOWN_GAME;
 }
 
-/* Override the default Scott Adams system messages with the text used
-   by the TI-99/4A version of Return to Pirate's Isle. These differ
-   from the standard messages in wording and punctuation. */
-void UpdateRTPISystemMessages(void) {
-    sys[TOO_DARK_TO_SEE] = "I can't SEE!\n";
-    sys[YOU_SEE] = ". Some visible items: ";
-    sys[EXITS] = "Obvious exits: ";
-    sys[YOU_FELL_AND_BROKE_YOUR_NECK] = "Fell & Thanks a lot; I'm Dead! ";
-    sys[DANGEROUS_TO_MOVE_IN_DARK] = "Dangerous move! ";
-    sys[WHAT_NOW] = "-> Command me: ";
-    sys[YOUVE_SOLVED_IT] = "Congrats! You did it!\n";
-}

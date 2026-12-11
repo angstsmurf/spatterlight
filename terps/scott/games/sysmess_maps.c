@@ -321,6 +321,48 @@ void PatchMysterious64Dictionary(void)
     }
 }
 
+/* Override the default Scott Adams system messages with the text used
+   by the TI-99/4A version of Return to Pirate's Isle. These differ
+   from the standard messages in wording and punctuation. */
+static void RTPISysmess(void)
+{
+    sys[TOO_DARK_TO_SEE] = "I can't SEE!\n";
+    sys[YOU_SEE] = ". Some visible items: ";
+    sys[EXITS] = "Obvious exits: ";
+    sys[YOU_FELL_AND_BROKE_YOUR_NECK] = "Fell & Thanks a lot; I'm Dead! ";
+    sys[DANGEROUS_TO_MOVE_IN_DARK] = "Dangerous move! ";
+    sys[WHAT_NOW] = "-> Command me: ";
+    sys[YOUVE_SOLVED_IT] = "Congrats! You did it!\n";
+}
+
+/* The system messages of the US games with pictures, which are in the first
+   person, as in the Apple II and DOS releases. Return to Pirate's Isle has
+   its own wording on top of these. */
+void ApplyUSSysmess(void)
+{
+    sys[MESSAGE_DELIMITER] = " ";
+    sys[ITEM_DELIMITER] = ". ";
+    sys[EXITS_DELIMITER] = " ";
+    sys[YOU_ARE] = "I am in a ";
+    sys[YOU_SEE] = ". Visible: ";
+    sys[INVENTORY] = "I've got: ";
+    sys[NOTHING] = "Nothing at all. ";
+    sys[EXITS] = "Some exits: ";
+    if (CurrentSys == SYS_MSDOS)
+        sys[WHAT_NOW] = "Command me? ";
+    else
+        sys[WHAT_NOW] = "What shall I do? ";
+    sys[NORTH] = "NORTH";
+    sys[EAST] = "EAST";
+    sys[SOUTH] = "SOUTH";
+    sys[WEST] = "WEST";
+    sys[UP] = "UP";
+    sys[DOWN] = "DOWN";
+
+    if (CurrentGame == RETURN_TO_PIRATES_ISLE)
+        RTPISysmess();
+}
+
 void PerseusItalianSysmess(void)
 {
     sys[YOU_ARE] = "Sono in ";

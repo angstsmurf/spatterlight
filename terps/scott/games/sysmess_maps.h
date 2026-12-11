@@ -34,6 +34,7 @@ void Adventureland64Sysmess(void);
 void Claymorgue64Sysmess(void);
 void Mysterious64Sysmess(void);
 void PatchMysterious64Dictionary(void);
+void ApplyUSSysmess(void);
 void PerseusItalianSysmess(void);
 void Supergran64Sysmess(void);
 void SecretMission64Sysmess(void);

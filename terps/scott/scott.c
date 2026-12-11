@@ -47,7 +47,6 @@
 #include "sagagraphics.h"
 #include "sagadraw_host.h"
 #include "vector_common.h"
-#include "rtpi_loader.h"
 
 #include "scott_parser.h"
 
@@ -293,27 +292,6 @@ static void TickLampTimer(void)
 }
 
 /* The system messages of the US releases with graphics. */
-static void ApplyUSSysmess(void)
-{
-    sys[MESSAGE_DELIMITER] = " ";
-    sys[ITEM_DELIMITER] = ". ";
-    sys[EXITS_DELIMITER] = " ";
-    sys[YOU_ARE] = "I am in a ";
-    sys[YOU_SEE] = ". Visible: ";
-    sys[INVENTORY] = "I've got: ";
-    sys[NOTHING] = "Nothing at all. ";
-    sys[EXITS] = "Some exits: ";
-    if (CurrentSys == SYS_MSDOS)
-        sys[WHAT_NOW] = "Command me? ";
-    else
-        sys[WHAT_NOW] = "What shall I do? ";
-    sys[NORTH] = "NORTH";
-    sys[EAST] = "EAST";
-    sys[SOUTH] = "SOUTH";
-    sys[WEST] = "WEST";
-    sys[UP] = "UP";
-    sys[DOWN] = "DOWN";
-}
 
 /* The -t option: replace the display style the game file asked for.
    The system messages stay the game's own. */
@@ -399,9 +377,6 @@ one letter.\n\nDo you want to restore previously saved game?\n",
             DrawTitleImageScott();
             OpenGraphicsWindow();
             ApplyUSSysmess();
-
-            if (CurrentGame == RETURN_TO_PIRATES_ISLE)
-                UpdateRTPISystemMessages();
 
             if (forced_style < 0)
                 Options |= PC_STYLE;
