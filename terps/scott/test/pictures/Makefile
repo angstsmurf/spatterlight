@@ -1,5 +1,5 @@
 # Fast byte-exact harness for the Saga/Scott Apple II + Atari 8-bit vector
-# renderers (apple2_flood_fill / flood_fill): loads the drawing tables from
+# renderers (Apple2FloodFill / FloodFill): loads the drawing tables from
 # MI.dsk, renders mi_boom / so_console / so_painting on each platform and
 # byte-compares the full screen buffer(s) against the saved .result fixtures.
 # -[Tests testScottDraw] in SpatterlightTests.m runs the same cases.

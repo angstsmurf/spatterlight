@@ -12,7 +12,7 @@ Reverse-engineered the original Digital Fantasia ROM from the ZX Spectrum
 interpreter's picture engine lives at `ram:0x6be2`). The two routines that
 governed accuracy were re-implemented to match the ROM pixel-for-pixel:
 
-1. **Line rasterizer** `scott_linegraphics_draw_line()` (ROM `0x6c06..0x6ca3`).
+1. **Line rasterizer** `DrawLine()` (ROM `0x6c06..0x6ca3`).
    The old code was a generic Level9-derived Bresenham; the ROM uses a *centred*
    Bresenham that differs in three ways that each move pixels by ~1px:
    - error initialised to `major/2` (round-to-nearest), not `2*minor-major`;
@@ -25,7 +25,7 @@ governed accuracy were re-implemented to match the ROM pixel-for-pixel:
    **1740/1740 (100%)** of the drawn line pixels land on the real Spectrum
    bitmap for Golden Baton's opening room (was ~99% / 17 stray px before).
 
-2. **Fill clamp** `diamond_fill()` (ROM `0x6cee/0x6cf9/0x6d04/0x6d0f`). The ROM
+2. **Fill clamp** `DiamondFill()` (ROM `0x6cee/0x6cf9/0x6d04/0x6d0f`). The ROM
    flood (a 4-connected, double-buffered BFS "plot-if-clear", `0x6d20`) never
    grows into the top screen row or the extreme edge columns — the picture
    border is an implicit wall. The ROM-exact lines correctly plot nothing in

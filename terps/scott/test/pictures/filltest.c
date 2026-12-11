@@ -6,7 +6,7 @@
  */
 
 /* Standalone byte-exact harness for the Saga/Scott Apple II and Atari 8-bit
-   vector renderers (which include apple2_flood_fill / flood_fill): load the
+   vector renderers (which include Apple2FloodFill / FloodFill): load the
    per-game drawing tables from MI.dsk, then render each regression image
    straight from its pre-extracted .dat opcode stream and compare the full
    screen buffer(s) against the saved .result dumps. so_painting / so_console

@@ -58,12 +58,12 @@ typedef struct {
     uint8_t color_a_index; /* color A index used for pattern lookup */
     uint8_t color_b_index; /* color B index used for pattern lookup */
 
-    /* The fill pattern as built by create_patterns(): a 2x2 tile of pixel
+    /* The fill pattern as built by CreatePatterns(): a 2x2 tile of pixel
        values, indexed [row parity][x parity]. Patterns 5..31 do not rebuild
        it, they reuse the previous one. */
     uint8_t tile[2][2];
     /* The two scanline patterns the drawing routines write with, indexed
-       [0] = this scanline, [1] = the next one, then [x parity]. flood_fill()
+       [0] = this scanline, [1] = the next one, then [x parity]. FloodFill()
        swaps the rows as it descends, so [0] is not necessarily an even
        scanline. A line is drawn with the solid colour in [0]. */
     uint8_t rows[2][2];
@@ -125,7 +125,7 @@ static const uint8_t a8_index_to_pixel[16] = {
 
 /* Indices come straight from the image data, so malformed data can point past
    the 16 colors; wrap them instead of reading past the end of the table. */
-static inline uint8_t pixel_for_color_index(uint8_t index) {
+static inline uint8_t PixelForColorIndex(uint8_t index) {
     return a8_index_to_pixel[index & 0x0f];
 }
 
@@ -136,7 +136,7 @@ typedef struct {
     uint16_t pixels;
     bool fill_bg;
     /* Slow-draw timer ticks to pause for an A8_OP_DELAY op (see
-       atari8_delay_ticks()). Worst case is a few thousand ticks, so a uint16_t
+       Atari8DelayTicks()). Worst case is a few thousand ticks, so a uint16_t
        holds it with room to spare and keeps the struct compact. */
     uint16_t delay;
 } a8_byte_to_write;
@@ -147,11 +147,11 @@ static VectorOpList write_ops = VECTOR_OPLIST(a8_byte_to_write);
  * change in step with it. */
 #define ATARI8_VECTOR_BYTES_PER_TICK 50
 
-static inline bool is_valid_pixel_offset(int offset) {
+static inline bool IsValidPixelOffset(int offset) {
     return offset >= 0 && offset < A8_PIXEL_COUNT;
 }
 
-static void push_op(uint16_t offset, uint16_t pixels, bool fill, uint16_t delay) {
+static void PushOp(uint16_t offset, uint16_t pixels, bool fill, uint16_t delay) {
     a8_byte_to_write *op = VectorOpListPush(&write_ops);
     op->offset = offset;
     op->pixels = pixels;
@@ -161,49 +161,49 @@ static void push_op(uint16_t offset, uint16_t pixels, bool fill, uint16_t delay)
 
 /* Records that the screen byte containing the pixels at screen byte offset
    `offset` has been written, with the value it now holds. */
-static void push_byte_op(uint16_t offset) {
+static void PushByteOp(uint16_t offset) {
     const uint8_t *p = &a8_pixels[offset * 4];
-    push_op(offset, p[0] << 12 | p[1] << 8 | p[2] << 4 | p[3], false, 0);
+    PushOp(offset, p[0] << 12 | p[1] << 8 | p[2] << 4 | p[3], false, 0);
 }
 
-static void fill_screen(uint8_t pixel) {
+static void FillScreen(uint8_t pixel) {
     memset(a8_pixels, pixel, A8_PIXEL_COUNT);
-    push_op(0, pixel * 0x1111, true, 0);
+    PushOp(0, pixel * 0x1111, true, 0);
 }
 
-static void push_delay_op(uint16_t ticks) {
-    push_op(0, 0, false, ticks);
+static void PushDelayOp(uint16_t ticks) {
+    PushOp(0, 0, false, ticks);
 }
 
-static void move_left(a8_draw_ctx *ctx) {
+static void MoveLeft(a8_draw_ctx *ctx) {
     ctx->xpos--;
     ctx->pixel_offset--;
 }
 
-static void move_right(a8_draw_ctx *ctx) {
+static void MoveRight(a8_draw_ctx *ctx) {
     ctx->xpos++;
     ctx->pixel_offset++;
 }
 
 /* Determine x and y coordinates from the pixel offset. */
-static void coordinates_from_pixel_offset(a8_draw_ctx *ctx) {
+static void CoordinatesFromPixelOffset(a8_draw_ctx *ctx) {
     ctx->ypos = ctx->pixel_offset / A8_SCREEN_WIDTH;
     ctx->xpos = ctx->pixel_offset % A8_SCREEN_WIDTH;
 }
 
 /* Determine the pixel offset from x and y coordinates */
-static void offset_from_coordinates(a8_draw_ctx *ctx) {
+static void OffsetFromCoordinates(a8_draw_ctx *ctx) {
     ctx->pixel_offset = ctx->ypos * A8_SCREEN_WIDTH + ctx->xpos;
 }
 
-static inline void plot_pixel(a8_draw_ctx *ctx) {
-    if (!is_valid_pixel_offset(ctx->pixel_offset)) return;
+static inline void PlotPixel(a8_draw_ctx *ctx) {
+    if (!IsValidPixelOffset(ctx->pixel_offset)) return;
 
     a8_pixels[ctx->pixel_offset] = ctx->rows[0][ctx->pixel_offset & 1];
-    push_byte_op(ctx->pixel_offset >> 2);
+    PushByteOp(ctx->pixel_offset >> 2);
 }
 
-static void draw_line(a8_draw_ctx *ctx) {
+static void DrawA8Line(a8_draw_ctx *ctx) {
     int x0 = ctx->start_x, y0 = ctx->start_y;
     int x1 = ctx->target_x, y1 = ctx->target_y;
     int dx = abs(x1 - x0);
@@ -223,7 +223,7 @@ static void draw_line(a8_draw_ctx *ctx) {
     }
     ctx->xpos = x0;
     ctx->ypos = y0;
-    offset_from_coordinates(ctx);
+    OffsetFromCoordinates(ctx);
 
     /* The loop only moves pixel_offset; nothing reads xpos/ypos after a
        line. */
@@ -238,7 +238,7 @@ static void draw_line(a8_draw_ctx *ctx) {
        wrap it; plain int arithmetic plots the same pixels. */
     int error = 2 * minor - major;
     for (int i = 0; i < major; i++) {
-        plot_pixel(ctx);
+        PlotPixel(ctx);
         if (error < 0) {
             error += 2 * minor;
         } else {
@@ -247,7 +247,7 @@ static void draw_line(a8_draw_ctx *ctx) {
         }
         ctx->pixel_offset += major_step;
     }
-    plot_pixel(ctx);
+    PlotPixel(ctx);
 }
 
 /*
@@ -261,7 +261,7 @@ static void draw_line(a8_draw_ctx *ctx) {
  combination with the perception limitations of the player.)
  We simulate this by storing each pixel as one 4-bit value, combining its two
  2-bit values (SCREEN2 bits as high pair, SCREEN1 bits as low pair), and
- looking up the RGB color of the 16 possible values (a8_pixel_rgb()).
+ looking up the RGB color of the 16 possible values (A8PixelRGB()).
 
  On top of all this, additional colors are simulated by dithering.
 
@@ -297,7 +297,7 @@ static const uint8_t pattern_defs[5][2][2] = {
       pattern type (0-4). Other types keep the previous tile.
    3. Copy the tile into the two scanline patterns that the drawing routines
       use. */
-static void create_patterns(uint8_t pattern, uint8_t op_arg_a, uint8_t op_arg_b, a8_draw_ctx *ctx) {
+static void CreatePatterns(uint8_t pattern, uint8_t op_arg_a, uint8_t op_arg_b, a8_draw_ctx *ctx) {
 
     /* Convert the opcode's x/y arguments into a pixel offset for the flood
        fill seed point. The formula op_arg_b * 160 + op_arg_a computes the
@@ -305,8 +305,8 @@ static void create_patterns(uint8_t pattern, uint8_t op_arg_a, uint8_t op_arg_b,
     ctx->pattern_start_pixel = (op_arg_b << 7) + op_arg_b * 32 + op_arg_a;
 
     if (pattern < 5) {
-        uint8_t color[2] = { pixel_for_color_index(ctx->color_a_index),
-                             pixel_for_color_index(ctx->color_b_index) };
+        uint8_t color[2] = { PixelForColorIndex(ctx->color_a_index),
+                             PixelForColorIndex(ctx->color_b_index) };
         for (int row = 0; row < 2; row++)
             for (int x = 0; x < 2; x++)
                 ctx->tile[row][x] = color[pattern_defs[pattern][row][x]];
@@ -316,17 +316,17 @@ static void create_patterns(uint8_t pattern, uint8_t op_arg_a, uint8_t op_arg_b,
 }
 
 /* Pixels outside screen memory read as color 0 (and count as an edge in
-   at_edge()) */
-static uint8_t get_pixel_color(a8_draw_ctx *ctx) {
-    if (!is_valid_pixel_offset(ctx->pixel_offset))
+   AtEdge()) */
+static uint8_t GetPixelColor(a8_draw_ctx *ctx) {
+    if (!IsValidPixelOffset(ctx->pixel_offset))
         return 0;
     return a8_pixels[ctx->pixel_offset];
 }
 
-static bool at_edge(a8_draw_ctx *ctx) {
-    if (!is_valid_pixel_offset(ctx->pixel_offset))
+static bool AtEdge(a8_draw_ctx *ctx) {
+    if (!IsValidPixelOffset(ctx->pixel_offset))
         return true;
-    uint8_t color = get_pixel_color(ctx);
+    uint8_t color = GetPixelColor(ctx);
     if (ctx->boundary_fill)
         return color == ctx->fill_edge_color;
     return color != ctx->fill_background_color;
@@ -336,11 +336,11 @@ static bool at_edge(a8_draw_ctx *ctx) {
    the region is reached, or the top of the screen is passed (pixel_offset is
    signed so it goes negative there). Leaves pixel_offset on the topmost
    fillable row. */
-static void scan_up(a8_draw_ctx *ctx) {
+static void ScanUp(a8_draw_ctx *ctx) {
     for (;;) {
         ctx->pixel_offset -= A8_SCREEN_WIDTH;
         if (ctx->pixel_offset < 0) return;
-        if (at_edge(ctx))
+        if (AtEdge(ctx))
             return;
     }
 }
@@ -351,17 +351,17 @@ static void scan_up(a8_draw_ctx *ctx) {
    returns true if the row stays blocked all the way to the screen edge or to
    the column where the segment above stopped (fill_right_x), meaning there is
    nothing more to fill below and the sweep should stop. */
-static bool scan_right(a8_draw_ctx *ctx) {
+static bool ScanRight(a8_draw_ctx *ctx) {
     for (;;) {
-        move_right(ctx);
+        MoveRight(ctx);
         if (ctx->xpos == A8_SCREEN_WIDTH || ctx->xpos == ctx->fill_right_x)
             return true;
-        if (!at_edge(ctx))
+        if (!AtEdge(ctx))
             return false;
     }
 }
 
-static void swap_scanline_patterns(a8_draw_ctx *ctx) {
+static void SwapScanlinePatterns(a8_draw_ctx *ctx) {
     uint8_t temp[2] = { ctx->rows[1][0], ctx->rows[1][1] };
     memcpy(ctx->rows[1], ctx->rows[0], sizeof ctx->rows[0]);
     memcpy(ctx->rows[0], temp, sizeof temp);
@@ -369,7 +369,7 @@ static void swap_scanline_patterns(a8_draw_ctx *ctx) {
 
 /* The byte the original wrote to the given screen plane for a scanline
    pattern: its two pixels repeated, four to a byte. */
-static uint8_t plane_byte_of_row(const uint8_t row[2], a8_screen screen) {
+static uint8_t PlaneByteOfRow(const uint8_t row[2], a8_screen screen) {
     uint8_t a = (row[0] >> (screen * 2)) & 3;
     uint8_t b = (row[1] >> (screen * 2)) & 3;
     return a << 6 | b << 4 | a << 2 | b;
@@ -378,7 +378,7 @@ static uint8_t plane_byte_of_row(const uint8_t row[2], a8_screen screen) {
 /* A Spatterlight shortcut with no counterpart in GEDIT4, which plots pixel by
    pixel: a plain fill can write a whole aligned byte (four pixels) at once
    when all four are still the background colour. */
-static bool whole_byte_is_background(const a8_draw_ctx *ctx) {
+static bool WholeByteIsBackground(const a8_draw_ctx *ctx) {
     if ((ctx->pixel_offset & 3) != 0 || ctx->boundary_fill)
         return false;
     const uint8_t *byte = &a8_pixels[ctx->pixel_offset];
@@ -394,20 +394,20 @@ static bool whole_byte_is_background(const a8_draw_ctx *ctx) {
    connected segment beneath the seed and dropping from its start column to the
    next line.
 
-   A pixel is "fillable" until at_edge() says otherwise: normally that means
+   A pixel is "fillable" until AtEdge() says otherwise: normally that means
    anything still the background colour, or in a boundary fill anything that is
    not the contour (edge) colour. Positions are tracked as a pixel offset and
    as x/y, kept in sync by the move_* helpers. */
-static void flood_fill(a8_draw_ctx *ctx) {
+static void FloodFill(a8_draw_ctx *ctx) {
     ctx->pixel_offset = ctx->pattern_start_pixel;
-    ctx->fill_background_color = get_pixel_color(ctx);
+    ctx->fill_background_color = GetPixelColor(ctx);
 
     /* Find top of unfilled region */
-    scan_up(ctx);
+    ScanUp(ctx);
 
     /* Move down one line to last non-filled pixel */
     ctx->pixel_offset += A8_SCREEN_WIDTH;
-    coordinates_from_pixel_offset(ctx);
+    CoordinatesFromPixelOffset(ctx);
 
     /* Determine whether the two scanline patterns need swapping based on
        the parity of the starting line. On even lines the "first" pattern
@@ -419,15 +419,15 @@ static void flood_fill(a8_draw_ctx *ctx) {
        parity of the starting line. */
     const uint8_t *first = ctx->rows[ctx->ypos & 1];
     const uint8_t *second = ctx->rows[(ctx->ypos & 1) ^ 1];
-    uint8_t first_screen1 = plane_byte_of_row(first, A8_SCREEN1);
-    uint8_t second_screen1 = plane_byte_of_row(second, A8_SCREEN1);
-    uint8_t first_screen2 = plane_byte_of_row(first, A8_SCREEN2);
-    uint8_t second_screen2 = plane_byte_of_row(second, A8_SCREEN2);
+    uint8_t first_screen1 = PlaneByteOfRow(first, A8_SCREEN1);
+    uint8_t second_screen1 = PlaneByteOfRow(second, A8_SCREEN1);
+    uint8_t first_screen2 = PlaneByteOfRow(first, A8_SCREEN2);
+    uint8_t second_screen2 = PlaneByteOfRow(second, A8_SCREEN2);
     bool need_swap = (first_screen1 == second_screen1)
         ? (int8_t)(second_screen2 - first_screen2) < 0
         : (int8_t)(second_screen1 - first_screen1) < 0;
     if (need_swap) {
-        swap_scanline_patterns(ctx);
+        SwapScanlinePatterns(ctx);
     }
 
     /* Descend one scanline at a time, filling the connected segment beneath
@@ -436,9 +436,9 @@ static void flood_fill(a8_draw_ctx *ctx) {
         /* Walk left to the segment's left border and stop on its first
            fillable pixel (GEDIT4 steps 4-8). */
         while (ctx->xpos > 0) {
-            move_left(ctx);
-            if (at_edge(ctx)) {
-                move_right(ctx);
+            MoveLeft(ctx);
+            if (AtEdge(ctx)) {
+                MoveRight(ctx);
                 break;
             }
         }
@@ -447,35 +447,35 @@ static void flood_fill(a8_draw_ctx *ctx) {
         /* Fill the segment left -> right until the edge or the end of the row
            (steps 9-10). */
         do {
-            if (!is_valid_pixel_offset(ctx->pixel_offset)) {
-                fprintf(stderr, "flood_fill: Address out of bounds!\n");
+            if (!IsValidPixelOffset(ctx->pixel_offset)) {
+                fprintf(stderr, "FloodFill: Address out of bounds!\n");
                 return;
             }
-            if (whole_byte_is_background(ctx)) {
+            if (WholeByteIsBackground(ctx)) {
                 uint8_t *byte = &a8_pixels[ctx->pixel_offset];
                 byte[0] = byte[2] = ctx->rows[0][0];
                 byte[1] = byte[3] = ctx->rows[0][1];
-                push_byte_op(ctx->pixel_offset >> 2);
+                PushByteOp(ctx->pixel_offset >> 2);
                 ctx->xpos += 4;
                 ctx->pixel_offset += 4;
             } else {
-                if (at_edge(ctx))
+                if (AtEdge(ctx))
                     break;
-                plot_pixel(ctx);
-                move_right(ctx);
+                PlotPixel(ctx);
+                MoveRight(ctx);
             }
         } while (ctx->xpos != A8_SCREEN_WIDTH);
 
         /* Drop to the next line at the segment's start column, alternating the
            dither patterns. Stop at the bottom of the screen, or when the line
            below is blocked from the start column rightward (steps 11-19). */
-        swap_scanline_patterns(ctx);
+        SwapScanlinePatterns(ctx);
         ctx->fill_right_x = ctx->xpos;
         ctx->pixel_offset = ctx->fill_left_pixoff + A8_SCREEN_WIDTH;
         if (ctx->ypos == A8_SCREEN_HEIGHT)
             return;
-        coordinates_from_pixel_offset(ctx);
-        if (at_edge(ctx) && scan_right(ctx) == true)
+        CoordinatesFromPixelOffset(ctx);
+        if (AtEdge(ctx) && ScanRight(ctx) == true)
             return;
     }
 }
@@ -512,14 +512,14 @@ static const uint32_t a8_rgb_of_pixel[16] = {
     /* 15: SCREEN1 3 SCREEN2 3  S.A.G.E.  0  yellow (test picture) */ 0xe7e739,
 };
 
-static inline uint32_t a8_pixel_rgb(uint8_t pixel) {
+static inline uint32_t A8PixelRGB(uint8_t pixel) {
     return a8_rgb_of_pixel[pixel];
 }
 
 /* Draws the four pixels of one screen memory byte */
 static void DrawSingleByteAt(uint16_t pixels, glsi32 x, glsi32 y) {
     for (int shift = 12; shift >= 0; shift -= 4) {
-        SetColor(1, a8_pixel_rgb((pixels >> shift) & 0xf));
+        SetColor(1, A8PixelRGB((pixels >> shift) & 0xf));
         PutDoublePixel(x, y, 1);
         x += 2;
     }
@@ -574,7 +574,7 @@ typedef enum  {
 #define A8_DELAY_CYCLES_PER_INNER 9
 #define A8_DELAY_CYCLES_PER_MS    1740 /* effective 6502 rate during the wait */
 
-static uint16_t atari8_delay_ticks(uint8_t arg0, uint8_t arg_a, uint8_t arg_b) {
+static uint16_t Atari8DelayTicks(uint8_t arg0, uint8_t arg_a, uint8_t arg_b) {
     uint32_t cA = arg_a ? arg_a : 256;
     uint32_t cB = arg_b ? arg_b : 256;
     uint32_t cO = arg0  ? arg0  : 256;
@@ -585,9 +585,9 @@ static uint16_t atari8_delay_ticks(uint8_t arg0, uint8_t arg_a, uint8_t arg_b) {
     return ticks > UINT16_MAX ? UINT16_MAX : (uint16_t)ticks;
 }
 
-static void handle_draw_line(a8_draw_ctx *ctx) {
+static void HandleDrawLine(a8_draw_ctx *ctx) {
     /* Draw the line in a solid color */
-    uint8_t line_pixel = pixel_for_color_index(ctx->color_idx);
+    uint8_t line_pixel = PixelForColorIndex(ctx->color_idx);
     ctx->rows[0][0] = ctx->rows[0][1] = line_pixel;
 
     if (ctx->lines_only_mode == true) {
@@ -596,16 +596,16 @@ static void handle_draw_line(a8_draw_ctx *ctx) {
            and then draw it in saved color B */
         if (line_pixel == ctx->saved_pixel[0]) {
             ctx->rows[0][0] = ctx->rows[0][1] = ctx->saved_pixel[1];
-            draw_line(ctx);
+            DrawA8Line(ctx);
         }
     } else {
-        draw_line(ctx);
+        DrawA8Line(ctx);
     }
     ctx->start_x = ctx->target_x;
     ctx->start_y = ctx->target_y;
 }
 
-static bool handle_fill_or_set_background(a8_draw_ctx *ctx,
+static bool HandleFillOrSetBackground(a8_draw_ctx *ctx,
                                           Opcode opcode,
                                           uint8_t arg_0,
                                           uint8_t arg_a, uint8_t arg_b) {
@@ -615,26 +615,26 @@ static bool handle_fill_or_set_background(a8_draw_ctx *ctx,
         case A8_OP_BOUNDARY_FILL:
             if (ctx->lines_only_mode) return false;
             ctx->boundary_fill = true;
-            ctx->fill_edge_color = pixel_for_color_index(ctx->color_idx);
+            ctx->fill_edge_color = PixelForColorIndex(ctx->color_idx);
             /* fallthrough */
         case A8_OP_FILL:
             if (ctx->lines_only_mode) return false;
-            create_patterns(arg_0, arg_a, arg_b, ctx);
-            flood_fill(ctx);
+            CreatePatterns(arg_0, arg_a, arg_b, ctx);
+            FloodFill(ctx);
             break;
         case A8_OP_SET_BACKGROUND_OR_MODE:
             /* If opcode_arg == 0 do an immediate background fill with pattern
                0 (unless in lines-only mode) */
             if (arg_0 == 0) {
                 if (ctx->lines_only_mode) return false;
-                create_patterns(0, arg_a, arg_b, ctx);
-                fill_screen(ctx->tile[0][0]);
+                CreatePatterns(0, arg_a, arg_b, ctx);
+                FillScreen(ctx->tile[0][0]);
                 /* The "teleport animation" in Pirate Adventure, which mostly
                    just does a number of full-screen color changes in the Atari
                    8-bit version, needs an extra delay in order to be
                    noticeable */
                 if (Game != NULL && CurrentGame == PIRATE_US && vector_image_shown == 90)
-                    push_delay_op(10);
+                    PushDelayOp(10);
             } else {
                 /* If arg_0 == 1 we store the current pattern and then redraw
                  the entire image in lines-only mode on top of the current
@@ -648,7 +648,7 @@ static bool handle_fill_or_set_background(a8_draw_ctx *ctx,
                    we switch it off instead. */
                 ctx->lines_only_mode = !ctx->lines_only_mode;
                 if (ctx->lines_only_mode) {
-                    create_patterns(2, arg_a, arg_b, ctx);
+                    CreatePatterns(2, arg_a, arg_b, ctx);
                     ctx->saved_pixel[0] = ctx->tile[0][0];
                     ctx->saved_pixel[1] = ctx->tile[1][0];
                 }
@@ -663,7 +663,7 @@ static bool handle_fill_or_set_background(a8_draw_ctx *ctx,
     return false;
 }
 
-static bool process_opcode(a8_draw_ctx *ctx, Opcode opcode, uint8_t arg0, uint8_t arg_a, uint8_t arg_b) {
+static bool ProcessOpcode(a8_draw_ctx *ctx, Opcode opcode, uint8_t arg0, uint8_t arg_a, uint8_t arg_b) {
     bool start_over = false;
     switch (opcode) {
         case A8_OP_MOVE_TO:
@@ -677,19 +677,19 @@ static bool process_opcode(a8_draw_ctx *ctx, Opcode opcode, uint8_t arg0, uint8_
             break;
         case A8_OP_DELAY:
             if (ctx->lines_only_mode == false) {
-                uint16_t ticks = atari8_delay_ticks(arg0, arg_a, arg_b);
+                uint16_t ticks = Atari8DelayTicks(arg0, arg_a, arg_b);
                 debug_print("Delay arg0=%d arg_a=%d arg_b=%d -> %d ticks\n",
                             arg0, arg_a, arg_b, ticks);
-                push_delay_op(ticks);
+                PushDelayOp(ticks);
             }
             break;
         case A8_OP_DRAW_LINE:
             ctx->target_x = arg_a;
             ctx->target_y = arg_b;
-            handle_draw_line(ctx);
+            HandleDrawLine(ctx);
             break;
         default:
-            start_over = handle_fill_or_set_background(ctx, opcode, arg0, arg_a, arg_b);
+            start_over = HandleFillOrSetBackground(ctx, opcode, arg0, arg_a, arg_b);
             break;
     }
     return start_over;
@@ -697,7 +697,7 @@ static bool process_opcode(a8_draw_ctx *ctx, Opcode opcode, uint8_t arg0, uint8_
 
 static void DrawSingleAtari8ImageByte(const a8_byte_to_write *towrite) {
     if (towrite->fill_bg == true) {
-        SetColor(1, a8_pixel_rgb(towrite->pixels & 0xf));
+        SetColor(1, A8PixelRGB(towrite->pixels & 0xf));
         RectFill(0, 0, ImageWidth, ImageHeight, 1);
     } else {
         glsi32 y = towrite->offset / A8_SCREEN_COLUMNS;
@@ -708,7 +708,7 @@ static void DrawSingleAtari8ImageByte(const a8_byte_to_write *towrite) {
 
 static int delay_active = 0;
 
-static VectorStepResult draw_or_delay(const void *op, size_t index) {
+static VectorStepResult DrawOrDelay(const void *op, size_t index) {
     (void)index;
     const a8_byte_to_write *towrite = op;
     if (towrite->delay > 0) {
@@ -729,7 +729,7 @@ void DrawSomeAtari8VectorBytes(int from_start)
         return;
     }
     VectorOpListPlayChunk(&write_ops, from_start, ATARI8_VECTOR_BYTES_PER_TICK,
-        draw_or_delay, DrawAtari8bitImageFromScreenmem);
+        DrawOrDelay, DrawAtari8bitImageFromScreenmem);
 }
 
 int DrawingAtari8Vector(void) {
@@ -754,7 +754,7 @@ uint8_t *DrawAtari8BitVectorImage(USImage *img) {
     if (!VectorBeginImage(&write_ops, img, DrawAtari8bitImageFromScreenmem))
         return NULL;
     if (img->usage == IMG_ROOM)
-        fill_screen(0);
+        FillScreen(0);
 
     uint16_t offset = 0;
 
@@ -766,7 +766,7 @@ uint8_t *DrawAtari8BitVectorImage(USImage *img) {
         uint8_t arg_a = ctx.imagedata[offset + 1];
         uint8_t arg_b = ctx.imagedata[offset + 2];
 
-        bool start_over = process_opcode(&ctx, opcode, arg_0, arg_a, arg_b);
+        bool start_over = ProcessOpcode(&ctx, opcode, arg_0, arg_a, arg_b);
 
         if (start_over) {
             offset = 0;
@@ -784,7 +784,7 @@ uint8_t *DrawAtari8BitVectorImage(USImage *img) {
 static uint8_t screen1_plane[A8_IMAGE_SIZE];
 static uint8_t screen2_plane[A8_IMAGE_SIZE];
 
-static void pack_planes(void) {
+static void PackPlanes(void) {
     memset(screen1_plane, 0, sizeof screen1_plane);
     memset(screen2_plane, 0, sizeof screen2_plane);
     if (a8_pixels == NULL)
@@ -796,5 +796,5 @@ static void pack_planes(void) {
     }
 }
 
-const uint8_t *GetAtari8Screen1Plane(void) { pack_planes(); return screen1_plane; }
-const uint8_t *GetAtari8Screen2Plane(void) { pack_planes(); return screen2_plane; }
+const uint8_t *GetAtari8Screen1Plane(void) { PackPlanes(); return screen1_plane; }
+const uint8_t *GetAtari8Screen2Plane(void) { PackPlanes(); return screen2_plane; }

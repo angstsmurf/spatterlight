@@ -59,7 +59,7 @@ static int bg_colour = 0;
 /* Sets a pixel in picture_bitmap and queues it for drawing, unless it is
  * outside the picture. */
 static void
-scott_linegraphics_plot_clip(int x, int y, int colour)
+PlotClipped(int x, int y, int colour)
 {
     if (x >= 0 && x <= MYSTERIOUS_WIDTH && y >= 0 && y < MYSTERIOUS_CLIPHEIGHT) {
         picture_bitmap[y * MYSTERIOUS_WIDTH + x] = colour;
@@ -106,7 +106,7 @@ void DrawSomeHowarthVectorPixels(int from_start)
 }
 
 static void
-scott_linegraphics_draw_line(int x1, int y1, int x2, int y2,
+DrawLine(int x1, int y1, int x2, int y2,
     int colour)
 {
     /*
@@ -156,12 +156,12 @@ scott_linegraphics_draw_line(int x1, int y1, int x2, int y2,
         acc += dy;
         a += sx;
         if (acc >= dx) { acc -= dx; b += sy; }
-        if (steep) scott_linegraphics_plot_clip(b, a, colour);
-        else       scott_linegraphics_plot_clip(a, b, colour);
+        if (steep) PlotClipped(b, a, colour);
+        else       PlotClipped(a, b, colour);
     }
 }
 
-static int linegraphics_get_pixel(int x, int y)
+static int GetPixel(int x, int y)
 {
     return picture_bitmap[y * MYSTERIOUS_WIDTH + x];
 }
@@ -181,7 +181,7 @@ typedef struct {
 static void FillQueuePut(FillQueue *q, uint8_t x, uint8_t y)
 {
     if (q->count == FILL_QUEUE_SIZE) {
-        debug_print("diamond_fill: the queue is full, dropped %d,%d\n", x, y);
+        debug_print("DiamondFill: the queue is full, dropped %d,%d\n", x, y);
         return;
     }
     size_t i = (q->first + q->count) % FILL_QUEUE_SIZE;
@@ -198,7 +198,7 @@ static void FillQueueTake(FillQueue *q, uint8_t *x, uint8_t *y)
     q->count--;
 }
 
-static void diamond_fill(uint8_t x, uint8_t y, int colour)
+static void DiamondFill(uint8_t x, uint8_t y, int colour)
 {
     static FillQueue queue;
     queue.first = queue.count = 0;
@@ -213,8 +213,8 @@ static void diamond_fill(uint8_t x, uint8_t y, int colour)
          * edge and floods the whole image (the earlier, uncentred Bresenham only
          * stayed contained because its ~1px-wide misplacement happened to seal
          * row 0). */
-        if (x >= 1 && x < MYSTERIOUS_WIDTH - 1 && y >= 1 && y < MYSTERIOUS_CLIPHEIGHT && linegraphics_get_pixel(x, y) == bg_colour) {
-            scott_linegraphics_plot_clip(x, y, colour);
+        if (x >= 1 && x < MYSTERIOUS_WIDTH - 1 && y >= 1 && y < MYSTERIOUS_CLIPHEIGHT && GetPixel(x, y) == bg_colour) {
+            PlotClipped(x, y, colour);
             FillQueuePut(&queue, x, y + 1);
             FillQueuePut(&queue, x, y - 1);
             FillQueuePut(&queue, x + 1, y);
@@ -247,7 +247,7 @@ void DrawHowarthVectorPicture(int image)
     vector_image_shown = image;
 
     /* Free any previous pixels and start a new list.
-       scott_linegraphics_plot_clip() will grow this as needed. */
+       PlotClipped() will grow this as needed. */
     VectorOpListStartSession(&pixels_to_draw);
     vector_background_painted = 0;
 
@@ -290,14 +290,14 @@ void DrawHowarthVectorPicture(int image)
                 arg1 = *(p++);
                 arg2 = *(p++);
                 arg3 = *(p++);
-                diamond_fill(arg3, ConvertY(arg2), arg1);
+                DiamondFill(arg3, ConvertY(arg2), arg1);
                 break;
             case HOWARTH_OP_END:
                 break;
             default: /* draw line */
                 arg1 = *(p++);
                 y2 = ConvertY(opcode);
-                scott_linegraphics_draw_line(x, y, arg1, y2, line_colour);
+                DrawLine(x, y, arg1, y2, line_colour);
                 x = arg1;
                 y = y2;
                 break;

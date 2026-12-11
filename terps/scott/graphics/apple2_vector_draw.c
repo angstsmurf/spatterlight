@@ -47,7 +47,7 @@
 
 /* The ROM dispatcher (DRAW_OPCODE @ $8E30) selects on `byte & 0xe0`: a 3-bit
    opcode in the top bits, with the low nibble as the parameter and bit 4
-   ignored. So only the even values below ever occur; doImageOp folds bit 4 out
+   ignored. So only the even values below ever occur; DoImageOp folds bit 4 out
    before switching. (The odd values are not real opcodes.) */
 enum Opcode {
     A2_OP_END = 0,
@@ -121,7 +121,7 @@ static uint8_t brush_bitmaps[256];
 /* Returns the pattern sub-index for the even (half 0) or odd (half 1) rows of
    color pattern `color`. The color comes straight from the image data and the
    table from the game disk, so keep both inside their tables. */
-static uint8_t pattern_subindex(uint8_t color, int half) {
+static uint8_t PatternSubindex(uint8_t color, int half) {
     size_t index = (uint8_t)(color * 2 + half);
     if (index >= sizeof(color_pattern_subindices))
         return 0;
@@ -157,14 +157,14 @@ static VectorOpList write_ops = VECTOR_OPLIST(byte_to_write);
 
 /* gm_set_color / gm_set_draw_position live in common_sagadraw/gm_vector.c. */
 
-static inline bool is_valid_screen_offset(uint16_t offset) {
+static inline bool IsValidScreenOffset(uint16_t offset) {
     return offset <= GM_MAX_SCREEN_ADDR;
 }
 
 /* MARK: SLOW DRAW */
 
-static void write_to_screenmem(uint16_t offset, uint8_t value, bool fill) {
-    if (!is_valid_screen_offset(offset))
+static void WriteToScreenmem(uint16_t offset, uint8_t value, bool fill) {
+    if (!IsValidScreenOffset(offset))
         return;
     if (fill) {
         /* This assumes that we only fill the background as the first
@@ -182,9 +182,9 @@ static void write_to_screenmem(uint16_t offset, uint8_t value, bool fill) {
 }
 
 /* Write hook handed to the shared gm_vector line primitives. */
-static void scott_gm_write(uint16_t offset, uint8_t value, void *user) {
+static void ScottGmWrite(uint16_t offset, uint8_t value, void *user) {
     (void)user;
-    write_to_screenmem(offset, value, false);
+    WriteToScreenmem(offset, value, false);
 }
 
 /* MARK: FLOOD FILL */
@@ -192,9 +192,9 @@ static void scott_gm_write(uint16_t offset, uint8_t value, void *user) {
 /* Read the screen byte at the given column on the current scanline row.
    Sets ctx->screen_offset and ctx->existing_byte.
    Returns false if the offset is out of bounds. */
-static bool read_screen_byte(a2_fill_ctx *ctx, uint8_t col) {
+static bool ReadScreenByte(a2_fill_ctx *ctx, uint8_t col) {
     ctx->screen_offset = ctx->screen_row_base + col;
-    if (!is_valid_screen_offset(ctx->screen_offset))
+    if (!IsValidScreenOffset(ctx->screen_offset))
         return false;
     ctx->existing_byte = screenmem[ctx->screen_offset];
     return true;
@@ -202,7 +202,7 @@ static bool read_screen_byte(a2_fill_ctx *ctx, uint8_t col) {
 
 /* Select the pattern table base offset for the current scanline,
    choosing even or odd pattern based on scanline parity. */
-static void select_pattern_for_scanline(a2_fill_ctx *ctx) {
+static void SelectPatternForScanline(a2_fill_ctx *ctx) {
     uint8_t pattern_index = (ctx->scanline & 1) ? ctx->pattern_odd : ctx->pattern_even;
     ctx->pattern_base = pattern_index * 4;
 }
@@ -228,32 +228,32 @@ static void select_pattern_for_scanline(a2_fill_ctx *ctx) {
 
  */
 
-static bool is_seed_pixel_white(a2_fill_ctx *ctx) {
+static bool IsSeedPixelWhite(a2_fill_ctx *ctx) {
     ctx->screen_row_base = gm_row_address(ctx->scanline);
-    if (!read_screen_byte(ctx, ctx->seed_column))
+    if (!ReadScreenByte(ctx, ctx->seed_column))
         return false;
     uint8_t two_bits[7] = {0x3, 0x3, 0x6, 0xC, 0x18, 0x30, 0x60};
     uint8_t mask = two_bits[ctx->pixel_offset];
     return (mask & ctx->existing_byte) == mask;
 }
 
-static void paint_column_pattern(a2_fill_ctx *ctx) {
+static void PaintColumnPattern(a2_fill_ctx *ctx) {
     uint16_t offset = ((ctx->column & 3) | ctx->pattern_base);
     uint8_t color_mask = pattern_data[offset];
     ctx->existing_byte = (ctx->existing_byte ^ ctx->fill_mask) & 0x7f;
-    if (!is_valid_screen_offset(ctx->screen_offset))
+    if (!IsValidScreenOffset(ctx->screen_offset))
         return;
-    write_to_screenmem(ctx->screen_offset, ((ctx->fill_mask | 0x80) & color_mask) |
+    WriteToScreenmem(ctx->screen_offset, ((ctx->fill_mask | 0x80) & color_mask) |
                        ctx->existing_byte, false);
 }
 
 /* Convert an X pixel coordinate into a column number and pixel offset. */
-static void x_to_column_and_pixel(a2_fill_ctx *ctx, uint16_t x) {
+static void XToColumnAndPixel(a2_fill_ctx *ctx, uint16_t x) {
     ctx->seed_column = x / COL_BITS;
     ctx->pixel_offset = x % COL_BITS;
 }
 
-static bool scan_up_to_border(a2_fill_ctx *ctx)
+static bool ScanUpToBorder(a2_fill_ctx *ctx)
 {
     /* Move up until we find a pixel that's not white (0xff)
      * or we hit the top.
@@ -262,7 +262,7 @@ static bool scan_up_to_border(a2_fill_ctx *ctx)
         if (ctx->scanline == 0)
             return false; /* Found no non-white pixels */
         ctx->scanline--;
-    } while (is_seed_pixel_white(ctx));
+    } while (IsSeedPixelWhite(ctx));
     return true;
 }
 
@@ -274,7 +274,7 @@ static bool scan_up_to_border(a2_fill_ctx *ctx)
    The original 6502 code does this with a sequence of rotates through carry;
    this gives the same results whenever the seed pixel is white, which is all
    the caller ever passes in. */
-static void compute_seed_span(a2_fill_ctx *ctx, uint8_t *left_edge, uint8_t *right_edge)
+static void ComputeSeedSpan(a2_fill_ctx *ctx, uint8_t *left_edge, uint8_t *right_edge)
 {
     uint8_t lo = ctx->pixel_offset;
     uint8_t hi = ctx->pixel_offset;
@@ -294,10 +294,10 @@ static void compute_seed_span(a2_fill_ctx *ctx, uint8_t *left_edge, uint8_t *rig
     In each column to the right, fill the run of set pixels starting at the
     column's leftmost pixel (bit 0). The pixels after the run give the right
     edge, and expansion continues only if the run covers the whole column. */
-static uint8_t fill_span_right(a2_fill_ctx *ctx, uint8_t right_edge, bool has_more) {
+static uint8_t FillSpanRight(a2_fill_ctx *ctx, uint8_t right_edge, bool has_more) {
     while (has_more && ctx->column + 1 < APPLE2_SCREEN_COLS) {
         ctx->column++;
-        if (!read_screen_byte(ctx, ctx->column)) break;
+        if (!ReadScreenByte(ctx, ctx->column)) break;
 
         uint8_t run = 0;
         while (run < COL_BITS && (ctx->existing_byte & (1 << run)))
@@ -307,7 +307,7 @@ static uint8_t fill_span_right(a2_fill_ctx *ctx, uint8_t right_edge, bool has_mo
         right_edge = COL_BITS - run;
         has_more = (run == COL_BITS);
 
-        paint_column_pattern(ctx);
+        PaintColumnPattern(ctx);
     }
     return right_edge;
 }
@@ -318,21 +318,21 @@ static uint8_t fill_span_right(a2_fill_ctx *ctx, uint8_t right_edge, bool has_mo
    column's rightmost pixel (bit 6). If the run stops short of bit 0, the
    pixels before it give the left edge and expansion stops.
 
-   Note the asymmetry with fill_span_right: that one returns 7 - run, the
+   Note the asymmetry with FillSpanRight: that one returns 7 - run, the
    number of unfilled pixels, while this returns 6 - run, the bit index of
    the first clear pixel, one less than the unfilled count. This is the
    ROM's doing, not ours. In FLOOD_FILL ($9188 in the SAGA build) both loops store the X register
    when they hit a clear bit, but the rightward loop ($928f) counts X down
    from 8 and the leftward loop ($92e9) from 7, after one extra ROL that
-   discards the palette bit. compute_seed_span, by contrast, stores an
+   discards the palette bit. ComputeSeedSpan, by contrast, stores an
    unfilled count on both sides, as the ROM does for the seed column
-   ($920b and $9231). advance_seed_to_midpoint consumes the two edges with
+   ($920b and $9231). AdvanceSeedToMidpoint consumes the two edges with
    the ROM's own 8-bit arithmetic, so the off-by-one is part of what makes
    the midpoints land where the original's did. Keep all three in step. */
-static uint8_t fill_span_left(a2_fill_ctx *ctx, uint8_t left_edge, bool has_more) {
+static uint8_t FillSpanLeft(a2_fill_ctx *ctx, uint8_t left_edge, bool has_more) {
     while (has_more && ctx->column > 0) {
         ctx->column--;
-        if (!read_screen_byte(ctx, ctx->column)) break;
+        if (!ReadScreenByte(ctx, ctx->column)) break;
 
         uint8_t run = 0;
         while (run < COL_BITS && (ctx->existing_byte & (0x40 >> run)))
@@ -344,7 +344,7 @@ static uint8_t fill_span_left(a2_fill_ctx *ctx, uint8_t left_edge, bool has_more
             has_more = false;
         }
 
-        paint_column_pattern(ctx);
+        PaintColumnPattern(ctx);
     }
     return left_edge;
 }
@@ -358,7 +358,7 @@ static uint8_t fill_span_left(a2_fill_ctx *ctx, uint8_t left_edge, bool has_more
    The arithmetic is deliberately 8-bit to match the original 6502 routine,
    including the explicit borrow when right_edge_pixels exceeds the running
    value. */
-static void advance_seed_to_midpoint(a2_fill_ctx *ctx,
+static void AdvanceSeedToMidpoint(a2_fill_ctx *ctx,
                                      uint8_t rightmost_column,
                                      uint8_t right_edge_pixels,
                                      uint8_t left_edge_pixels)
@@ -396,17 +396,17 @@ static void advance_seed_to_midpoint(a2_fill_ctx *ctx,
   The midpoint adjustment provides better handling of concave shapes.
  */
 
-static void apple2_flood_fill(uint16_t x, uint8_t y, uint8_t color)
+static void Apple2FloodFill(uint16_t x, uint8_t y, uint8_t color)
 {
     a2_fill_ctx ctx = {};
 
     ctx.fill_color = color;
     ctx.scanline = y;
 
-    ctx.pattern_even = pattern_subindex(ctx.fill_color, 0);
-    ctx.pattern_odd  = pattern_subindex(ctx.fill_color, 1);
+    ctx.pattern_even = PatternSubindex(ctx.fill_color, 0);
+    ctx.pattern_odd  = PatternSubindex(ctx.fill_color, 1);
 
-    x_to_column_and_pixel(&ctx, x);
+    XToColumnAndPixel(&ctx, x);
 
     if (y == 0) {
         /* 6502 quirk: when the seed is already on row 0, FLOOD_FILL skips the
@@ -417,7 +417,7 @@ static void apple2_flood_fill(uint16_t x, uint8_t y, uint8_t color)
          * row 0 that scans all the way up to a white row 0, which does fill
          * from row 0.) */
         ctx.scanline = ctx.pixel_offset;
-    } else if (scan_up_to_border(&ctx)) {
+    } else if (ScanUpToBorder(&ctx)) {
         /* Move back down to the last white pixel we saw.
          * (Unless we are at row 0 and it is white) */
         ctx.scanline++;
@@ -427,31 +427,31 @@ static void apple2_flood_fill(uint16_t x, uint8_t y, uint8_t color)
     uint8_t left_edge_pixels = 0;
 
     /* Main scan loop: paint horizontal spans, then move down */
-    while (ctx.scanline < APPLE2_SCREEN_HEIGHT && is_seed_pixel_white(&ctx)) {
+    while (ctx.scanline < APPLE2_SCREEN_HEIGHT && IsSeedPixelWhite(&ctx)) {
 
-        select_pattern_for_scanline(&ctx);
+        SelectPatternForScanline(&ctx);
 
         /* Work out fill mask and edge pixels for this scanline */
-        compute_seed_span(&ctx, &left_edge_pixels, &right_edge_pixels);
+        ComputeSeedSpan(&ctx, &left_edge_pixels, &right_edge_pixels);
 
         bool has_more_left = (ctx.fill_mask & 1) != 0;
         bool has_more_right = (ctx.fill_mask & RIGHT_EXPAND_MASK) != 0;
 
         /* Paint starting column */
         ctx.column = ctx.seed_column;
-        paint_column_pattern(&ctx);
+        PaintColumnPattern(&ctx);
 
         /* Expand right */
-        right_edge_pixels = fill_span_right(&ctx, right_edge_pixels, has_more_right);
+        right_edge_pixels = FillSpanRight(&ctx, right_edge_pixels, has_more_right);
         uint8_t rightmost_column = ctx.column;
 
         ctx.column = ctx.seed_column;
 
         /* Expand left */
-        left_edge_pixels = fill_span_left(&ctx, left_edge_pixels, has_more_left);
+        left_edge_pixels = FillSpanLeft(&ctx, left_edge_pixels, has_more_left);
 
         /* Move seed position to the midpoint of the filled span */
-        advance_seed_to_midpoint(&ctx, rightmost_column, right_edge_pixels, left_edge_pixels);
+        AdvanceSeedToMidpoint(&ctx, rightmost_column, right_edge_pixels, left_edge_pixels);
         ctx.scanline++;
     }
 }
@@ -467,7 +467,7 @@ static const uint8_t opcode_arguments[16] = {
     [A2_OP_PAINT] = 2,
 };
 
-static bool doImageOp(const uint8_t **outptr, const uint8_t *end, a2_vector_ctx *ctx) {
+static bool DoImageOp(const uint8_t **outptr, const uint8_t *end, a2_vector_ctx *ctx) {
     const uint8_t *ptr = *outptr;
     uint8_t opcode;
     uint16_t a, b;
@@ -526,15 +526,15 @@ static bool doImageOp(const uint8_t **outptr, const uint8_t *end, a2_vector_ctx 
             a = *ptr++ + (param & 1 ? 256 : 0);
             b = *ptr++;
             gm_draw_brush(a, b, ctx->BRUSH,
-                          pattern_subindex(ctx->FILL_COLOR, 0),
-                          pattern_subindex(ctx->FILL_COLOR, 1),
+                          PatternSubindex(ctx->FILL_COLOR, 0),
+                          PatternSubindex(ctx->FILL_COLOR, 1),
                           &ctx->gv);
             break;
 
         case A2_OP_PAINT: /* 14 */
             a = *ptr++ + (param & 1 ? 256 : 0);
             b = *ptr++;
-            apple2_flood_fill(a, b, ctx->FILL_COLOR);
+            Apple2FloodFill(a, b, ctx->FILL_COLOR);
             break;
     }
 
@@ -542,7 +542,7 @@ static bool doImageOp(const uint8_t **outptr, const uint8_t *end, a2_vector_ctx 
     return false;
 }
 
-static void white_background(void) {
+static void WhiteBackground(void) {
     /* Draw a white background with a black line to the left, to match
        the artifact renderer: an all-0xff line is black at dot 0 only. */
     SetColor(0, 0);
@@ -551,10 +551,10 @@ static void white_background(void) {
     RectFill(1, 0, ImageWidth - 1, ImageHeight, 1);
 }
 
-static VectorStepResult write_pixel(const void *op, size_t current_op_index) {
+static VectorStepResult WritePixel(const void *op, size_t current_op_index) {
     const byte_to_write *towrite = op;
     if (towrite->fill_bg) {
-        white_background();
+        WhiteBackground();
         return VECTOR_STEP_NEXT;
     }
     slow_vector_screenmem[towrite->offset] = towrite->value;
@@ -577,7 +577,7 @@ static VectorStepResult write_pixel(const void *op, size_t current_op_index) {
 void DrawSomeApple2VectorBytes(int from_start)
 {
     VectorOpListPlayChunk(&write_ops, from_start, APPLE2_VECTOR_BYTES_PER_TICK,
-        write_pixel, DrawApple2ImageFromVideoMem);
+        WritePixel, DrawApple2ImageFromVideoMem);
 }
 
 int DrawingApple2Vector(void) {
@@ -602,10 +602,10 @@ int DrawApple2VectorImage(USImage *img) {
     if (!VectorBeginImage(&write_ops, img, DrawApple2ImageFromVideoMem))
         return 0;
     if (img->usage == IMG_ROOM)
-        write_to_screenmem(0, 0, true);
+        WriteToScreenmem(0, 0, true);
 
     ctx.gv.screenmem = screenmem;
-    ctx.gv.write = scott_gm_write;
+    ctx.gv.write = ScottGmWrite;
     ctx.gv.user = NULL;
     ctx.gv.pattern_data = pattern_data;
     ctx.gv.brush_bitmaps = brush_bitmaps;
@@ -616,7 +616,7 @@ int DrawApple2VectorImage(USImage *img) {
     ctx.BRUSH = BRUSH_CIRCLE_LARGE;
 
     while (done == 0 && vecdata < img->imagedata + img->datasize) {
-        done = doImageOp(&vecdata, img->imagedata + img->datasize, &ctx);
+        done = DoImageOp(&vecdata, img->imagedata + img->datasize, &ctx);
     }
     return 1;
 }
