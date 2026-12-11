@@ -59,7 +59,6 @@ typedef struct {
 /* clang-format on */
 
 static int max_messages;
-static int max_item_descr;
 
 /* Copies of the implicit and explicit action bytecode, extracted from
    the game file so they survive after entire_file is freed. */
@@ -74,10 +73,15 @@ uint8_t **VerbActionOffsets;
 /* Convert a TI-99/4A logical address to a file offset.  The constant
    0x380 is the base address of the GROM data in the TI-99/4A memory
    map; file_baseline_offset compensates for any header prefix in the
-   disk image. */
-static uint16_t FixAddress(uint16_t grom_address)
+   disk image.  An address below the start of the file gives
+   file_length, which every caller treats as out of range. */
+#define TI99_GROM_BASE 0x380
+
+static size_t FixAddress(uint16_t grom_address)
 {
-    return (grom_address - 0x380 + file_baseline_offset);
+    if (grom_address + file_baseline_offset < TI99_GROM_BASE)
+        return file_length;
+    return grom_address + file_baseline_offset - TI99_GROM_BASE;
 }
 
 /* Read a big-endian 16-bit word from the file buffer with bounds
@@ -95,8 +99,10 @@ static uint16_t GetWord(uint8_t *mem)
    gives the count. */
 static int CountTI99TableEntries(const void *header_field)
 {
-    uint16_t table = FixAddress(READ_BE_UINT16(header_field));
-    uint16_t first_entry = FixAddress(GetWord((uint8_t *)entire_file + table));
+    size_t table = FixAddress(READ_BE_UINT16(header_field));
+    size_t first_entry = FixAddress(GetWord((uint8_t *)entire_file + table));
+    if (first_entry < table)
+        return 0;
     return (first_entry - table) / 2;
 }
 
@@ -166,7 +172,6 @@ GameIDType DetectTI994A(void)
     memcpy(&dh, entire_file + header_offset, sizeof(DATAHEADER));
 
     max_messages = CountTI99TableEntries(&dh.p_message);
-    max_item_descr = CountTI99TableEntries(&dh.p_obj_descr);
 
     /* Validate that every pointer in the header falls within the file. */
     const uint16_t pointers[] = {
@@ -175,7 +180,7 @@ GameIDType DetectTI994A(void)
         dh.p_verb_table, dh.p_explicit, dh.p_implicit
     };
     for (size_t i = 0; i < sizeof pointers / sizeof pointers[0]; i++) {
-        if (file_length < FixAddress(READ_BE_UINT16(&pointers[i])))
+        if (FixAddress(READ_BE_UINT16(&pointers[i])) >= file_length)
             return UNKNOWN_GAME;
     }
 
@@ -183,15 +188,13 @@ GameIDType DetectTI994A(void)
 }
 
 /* Point data_ptr at a section of raw bytes, given the header field (a
-   big-endian GROM address) that locates it.  SeekIfNeeded returns
-   data_ptr with file_baseline_offset baked in; subtract it so that the
-   pointer indexes directly into entire_file.  Returns 0 on failure. */
-static int SeekToRawData(uint16_t header_field, size_t *seek_offset,
-    uint8_t **data_ptr)
+   big-endian GROM address) that locates it.  Returns 0 on failure. */
+static int SeekToRawData(uint16_t header_field, uint8_t **data_ptr)
 {
-    if (SeekIfNeeded(FixAddress(READ_BE_UINT16(&header_field)), seek_offset, data_ptr) == 0)
+    uint8_t *ptr = SeekToPos((int)FixAddress(READ_BE_UINT16(&header_field)));
+    if (ptr == NULL)
         return 0;
-    *data_ptr -= file_baseline_offset;
+    *data_ptr = ptr;
     return 1;
 }
 
@@ -212,8 +215,8 @@ static char *GetTI994AString(uint16_t table, int table_offset)
     if (table_entry + 3 >= endptr)
         return NULL;
 
-    uint16_t start_offset = FixAddress(GetWord(table_entry));
-    uint16_t end_offset = FixAddress(GetWord(table_entry + 2));
+    size_t start_offset = FixAddress(GetWord(table_entry));
+    size_t end_offset = FixAddress(GetWord(table_entry + 2));
 
     uint8_t *words_end = entire_file + end_offset;
     uint8_t *word_ptr = entire_file + start_offset;
@@ -262,8 +265,8 @@ static void LoadTI994ADict(uint16_t table, int num_words,
         if ((uint8_t *)&word_table[i + 1] + 1 >= endptr)
             continue;
 
-        uint16_t word_start = FixAddress(GetWord((uint8_t *)&word_table[i]));
-        uint16_t word_end = FixAddress(GetWord((uint8_t *)&word_table[i + 1]));
+        size_t word_start = FixAddress(GetWord((uint8_t *)&word_table[i]));
+        size_t word_end = FixAddress(GetWord((uint8_t *)&word_table[i + 1]));
 
         if (word_start >= word_end || word_end > file_length)
             continue;
@@ -542,11 +545,7 @@ static GameIDType TryLoadingTI994A(const DATAHEADER *dh)
     SetGameHeader(&hdr);
     AllocateGameData();
 
-    uint8_t *data_ptr = entire_file;
-    size_t seek_offset;
-
-    if (SeekIfNeeded(FixAddress(READ_BE_UINT16(&dh->p_room_descr)), &seek_offset, &data_ptr) == 0)
-        return UNKNOWN_GAME;
+    uint8_t *data_ptr;
 
     LoadTI99Texts(dh);
 
@@ -555,7 +554,7 @@ static GameIDType TryLoadingTI994A(const DATAHEADER *dh)
 
        Room exits: six bytes per room (N, S, E, W, Up, Down), each giving
        the destination room number (0 = no exit). */
-    if (!SeekToRawData(dh->p_room_exit, &seek_offset, &data_ptr))
+    if (!SeekToRawData(dh->p_room_exit, &data_ptr))
         return UNKNOWN_GAME;
 
     if (!ReadRoomExits(&data_ptr, GameHeader.NumRooms, endptr))
@@ -564,7 +563,7 @@ static GameIDType TryLoadingTI994A(const DATAHEADER *dh)
     /* Initial item locations: one byte per item, the room number where
        the item starts.  Also saved as InitialLoc so the engine can detect
        whether an item has been moved (opcode 200/201). */
-    if (!SeekToRawData(dh->p_orig_items, &seek_offset, &data_ptr))
+    if (!SeekToRawData(dh->p_orig_items, &data_ptr))
         return UNKNOWN_GAME;
 
     if (!ReadItemLocations(&data_ptr, GameHeader.NumItems, endptr))
@@ -572,7 +571,7 @@ static GameIDType TryLoadingTI994A(const DATAHEADER *dh)
 
     LoadTI99Dictionary(dh);
 
-    if (!SeekToRawData(dh->p_obj_link, &seek_offset, &data_ptr))
+    if (!SeekToRawData(dh->p_obj_link, &data_ptr))
         return UNKNOWN_GAME;
 
     if (!ReadNounLinks(&data_ptr, endptr))
