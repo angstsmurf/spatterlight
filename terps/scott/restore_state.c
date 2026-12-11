@@ -63,7 +63,7 @@ void RestoreState(SavedState *state)
     if (StopTime == 0)
         StopTime = 1;
     
-    should_draw_image = 1;
+    RequestImageRedraw();
 }
 
 void SaveUndo(void)

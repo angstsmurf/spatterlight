@@ -58,10 +58,28 @@ int split_screen = 1;
 int ImageWidth = 256; /* 32 character columns */
 int ImageHeight = 96;
 
-/* Display state flags — track what's currently shown to avoid redundant
-   redraws */
-int showing_inventory = 0;
-int showing_closeup = 0;
+/* What the next Look has to redraw, and what is on screen now. The rest
+   of the interpreter sets them through RequestRedraw() and the functions
+   after it. */
+static struct {
+    /* The room picture is out of date */
+    int draw_image;
+    /* The Look at the end of the turn goes into the transcript */
+    int look_in_transcript;
+    /* The Look being printed now goes into the transcript */
+    int print_look_to_transcript;
+    /* The US games' inventory picture is on screen */
+    int showing_inventory;
+    /* A close-up is on screen */
+    int showing_closeup;
+    /* The last picture drawn, for a redraw after an arrange event */
+    int last_image_index;
+} redraw = {
+    /* Set from the start, so that the first room has its picture even when
+       no arrange event comes first to ask for one. */
+    .draw_image = 1,
+    .last_image_index = -1,
+};
 
 /* clang-format off */
 static const LayoutStyle layouts[NUM_LAYOUTS] = {
@@ -83,16 +101,9 @@ void SetLayoutStyle(LayoutStyleID id)
     if (id >= 0 && id < NUM_LAYOUTS)
         Layout = &layouts[id];
 }
-int last_image_index = -1;
 int lastwasnewline = 0;
-/* Set from the start, so that the first room has its picture even when no
-   arrange event comes first to ask for one. */
-int should_draw_image = 1;
-
-int should_look_in_transcript = 0;
 
 static strid_t room_description_stream = NULL;
-int print_look_to_transcript = 0;
 static int pause_next_room_description = 0;
 
 /* Draw a decorative separator line at the bottom of the status window.
@@ -137,7 +148,7 @@ static void FlushRoomDescription(char *buf)
 {
     glk_stream_close(room_description_stream, 0);
 
-    if (Transcript && print_look_to_transcript)
+    if (Transcript && redraw.print_look_to_transcript)
         PutUnicodeString(Transcript, buf);
 
     int print_delimiter = (Layout->window_delimiter != 0);
@@ -342,7 +353,7 @@ void DrawImage(int image)
         DrawHowarthVectorPicture(image);
     else {
         DrawPictureNumber(image, (BaseGame(CurrentGame) == SEAS_OF_BLOOD));
-        last_image_index = image;
+        redraw.last_image_index = image;
     }
 }
 
@@ -513,7 +524,7 @@ static int ItemEndsWithPeriod(int item)
    is assembled in a memory stream, then flushed to the appropriate window. */
 void Look(void)
 {
-    showing_inventory = 0;
+    redraw.showing_inventory = 0;
     DrawRoomImage();
 
     if (split_screen && Top == NULL)
@@ -526,7 +537,7 @@ void Look(void)
 
     if (!split_screen) {
         WriteToRoomDescriptionStream("\n");
-    } else if (Transcript && print_look_to_transcript) {
+    } else if (Transcript && redraw.print_look_to_transcript) {
         glk_put_char_stream_uni(Transcript, '\n');
     }
 
@@ -636,7 +647,128 @@ void ListInventory(int upper)
    next prompt. */
 void RequestRedraw(void)
 {
-    should_look_in_transcript = should_draw_image = 1;
+    redraw.look_in_transcript = redraw.draw_image = 1;
+}
+
+/* Ask for the room picture alone to be redrawn */
+void RequestImageRedraw(void)
+{
+    redraw.draw_image = 1;
+}
+
+/* Ask for the Look at the end of the turn to go into the transcript */
+void RequestTranscriptLook(void)
+{
+    redraw.look_in_transcript = 1;
+}
+
+int ImageRedrawRequested(void)
+{
+    return redraw.draw_image;
+}
+
+int TranscriptLookRequested(void)
+{
+    return redraw.look_in_transcript;
+}
+
+/* The room picture has been drawn */
+void ImageRedrawDone(void)
+{
+    redraw.draw_image = 0;
+}
+
+/* The Look at the end of a turn, into the transcript if that was asked
+   for during the turn */
+void LookAfterTurn(void)
+{
+    redraw.print_look_to_transcript = redraw.look_in_transcript;
+    Look();
+    redraw.print_look_to_transcript = redraw.look_in_transcript = 0;
+}
+
+/* Look, into the transcript too: used when a transcript starts */
+void LookIntoTranscript(void)
+{
+    redraw.print_look_to_transcript = 1;
+    Look();
+}
+
+/* The look opcode: the room is described now, picture and all, when the
+   description has a window of its own, and in any case not again at the
+   end of the turn. */
+void LookFromAction(void)
+{
+    redraw.print_look_to_transcript = redraw.draw_image = 1;
+    if (split_screen)
+        Look();
+    redraw.print_look_to_transcript = redraw.look_in_transcript = 0;
+}
+
+int InventoryShown(void)
+{
+    return redraw.showing_inventory;
+}
+
+void SetInventoryShown(void)
+{
+    redraw.showing_inventory = 1;
+}
+
+/* A close-up is on screen until the key press after it */
+void BeginCloseup(void)
+{
+    redraw.showing_closeup = 1;
+}
+
+/* The close-up has gone, and the room picture is to come back */
+void EndCloseup(void)
+{
+    redraw.showing_closeup = 0;
+    redraw.draw_image = 1;
+}
+
+/* A picture drawn outside DrawImage, to be drawn again after an arrange
+   event */
+void SetLastImage(int image)
+{
+    redraw.last_image_index = image;
+}
+
+/* Redraw the picture after the windows were rearranged: the inventory
+   picture, the room or the close-up that was on screen. Without split
+   screen the room description and inventory are in the main window's
+   scrollback, so only the picture is redrawn. */
+void RedrawAfterArrange(void)
+{
+    if (!GraphicsEnabled())
+        return;
+    int saved_slowdraw = gli_slowdraw;
+    gli_slowdraw = 0;
+    if (redraw.showing_inventory == 1) {
+        if (split_screen)
+            UpdateUSInventory();
+        else
+            InventoryUS();
+    } else {
+        int lastimg = redraw.last_image_index;
+        if (!redraw.showing_closeup)
+            redraw.draw_image = 1;
+        if (split_screen)
+            Look();
+        else
+            DrawRoomImage();
+        redraw.last_image_index = lastimg;
+        if (redraw.showing_closeup) {
+            redraw.draw_image = 1;
+            if (Game->type == US_VARIANT) {
+                DrawUSRoom(redraw.last_image_index);
+                DrawImageOrVector();
+            } else
+                DrawImage(redraw.last_image_index);
+        }
+    }
+    gli_slowdraw = saved_slowdraw;
 }
 
 /* Perform a Look with a brief pause, used during multi-command

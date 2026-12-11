@@ -23,7 +23,7 @@
    image is redrawn after that. */
 void WaitAfterCloseup(int how)
 {
-    showing_closeup = 1;
+    BeginCloseup();
     if (how & CLOSEUP_NEWLINE_BEFORE)
         Output("\n");
     Output(sys[HIT_ENTER]);
@@ -53,7 +53,7 @@ void ShowUSCloseup(int image, int offset) {
         if (Graphics)
             glk_window_clear(Graphics);
         if (DrawUSRoom(offset + image)) {
-            showing_closeup = 1;
+            BeginCloseup();
             DrawImageOrVector();
             Output(sys[HIT_ENTER]);
             HitEnter();

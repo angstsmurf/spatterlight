@@ -185,7 +185,7 @@ void UpdateSettings(void)
         if (VectorState != NO_VECTOR_IMAGE)
             DrawSomeVectorPixels(1);
     }
-    should_draw_image = 1;
+    RequestImageRedraw();
 }
 
 /* Handle Glk events: window arrangement changes trigger a full redraw,
@@ -208,36 +208,7 @@ void Updates(event_t ev)
         if (!GraphicsEnabled())
             glk_request_timer_events(0);
 
-        /* Without split screen the room description and inventory are in
-           the main window's scrollback: redraw only the picture. */
-        if (GraphicsEnabled()) {
-            int saved_slowdraw = gli_slowdraw;
-            gli_slowdraw = 0;
-            if (showing_inventory == 1) {
-                if (split_screen)
-                    UpdateUSInventory();
-                else
-                    InventoryUS();
-            } else {
-                int lastimg = last_image_index;
-                if (!showing_closeup)
-                    should_draw_image = 1;
-                if (split_screen)
-                    Look();
-                else
-                    DrawRoomImage();
-                last_image_index = lastimg;
-                if (showing_closeup) {
-                    should_draw_image = 1;
-                    if (Game->type == US_VARIANT) {
-                        DrawUSRoom(last_image_index);
-                        DrawImageOrVector();
-                    } else
-                        DrawImage(last_image_index);
-                }
-            }
-            gli_slowdraw = saved_slowdraw;
-        }
+        RedrawAfterArrange();
     } else if (ev.type == evtype_Timer) {
         if (!GameTimer() && DrawingVector())
             DrawSomeVectorPixels((VectorState == NO_VECTOR_IMAGE));
@@ -387,9 +358,7 @@ void PlayTurn(void)
         PerformActions(0, 0);
     /* Refresh the room description (skip during TAKE ALL / DROP ALL) */
     if (!(CurrentCommand && CurrentCommand->allflag && !(CurrentCommand->allflag & LASTALL))) {
-        print_look_to_transcript = should_look_in_transcript;
-        Look();
-        print_look_to_transcript = should_look_in_transcript = 0;
+        LookAfterTurn();
         if (!StopTime && !should_restart)
             SaveUndo();
     }

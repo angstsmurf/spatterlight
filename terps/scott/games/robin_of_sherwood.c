@@ -222,7 +222,7 @@ static void animate_lightning(int stage)
         swap_palette_entries(9, 6);
     }
     DrawPictureNumber(77, 0);
-    last_image_index = 77;
+    SetLastImage(77);
     if (stage == 11) {
         glk_request_timer_events(0);
     } else if (stage == 3) {

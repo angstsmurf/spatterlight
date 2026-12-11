@@ -61,7 +61,7 @@ static int DrawDOSImage(USImage *image) {
    TI-99/4A). */
 static int DrawUSImage(USImage *image)
 {
-    last_image_index = image->index;
+    SetLastImage(image->index);
     switch (image->systype) {
         case SYS_MSDOS:
             return DrawDOSImage(image);
@@ -320,13 +320,13 @@ static void DrawGameSpecificOverlays(void)
    layers). */
 void LookUS(void)
 {
-    if (!Graphics || !(should_look_in_transcript || should_draw_image))
+    if (!Graphics || !(TranscriptLookRequested() || ImageRedrawRequested()))
         return;
 
     if (Top != Bottom)
         glk_window_clear(Top);
 
-    if (should_draw_image) {
+    if (ImageRedrawRequested()) {
         glk_window_clear(Graphics);
         if (!DrawUSRoom(USRoomImage())) {
             return;
@@ -336,7 +336,7 @@ void LookUS(void)
         DrawGameSpecificOverlays();
         DrawImageOrVector();
     }
-    should_draw_image = 0;
+    ImageRedrawDone();
 }
 
 /* Display the inventory screen. Room image 98 is used as the inventory
@@ -348,14 +348,14 @@ void InventoryUS(void)
         return;
     glk_window_clear(Graphics);
     if (!DrawUSRoom(INVENTORY_IMAGE)) {
-        should_draw_image = 1;
+        RequestImageRedraw();
         LookUS();
         return;
     }
     DrawInventoryImages();
     DrawImageOrVector();
-    if (!showing_inventory) {
-        showing_inventory = 1;
+    if (!InventoryShown()) {
+        SetInventoryShown();
         Output(sys[HIT_ENTER]);
         HitEnter();
     }

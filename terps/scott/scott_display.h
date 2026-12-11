@@ -36,6 +36,20 @@ void Look(void);
 void ListInventory(int upper);
 void LookWithPause(void);
 void RequestRedraw(void);
+void RequestImageRedraw(void);
+void RequestTranscriptLook(void);
+int ImageRedrawRequested(void);
+int TranscriptLookRequested(void);
+void ImageRedrawDone(void);
+void LookAfterTurn(void);
+void LookIntoTranscript(void);
+void LookFromAction(void);
+int InventoryShown(void);
+void SetInventoryShown(void);
+void BeginCloseup(void);
+void EndCloseup(void);
+void SetLastImage(int image);
+void RedrawAfterArrange(void);
 
 /* The windows, and the size of the top one in characters */
 extern winid_t Bottom, Top, Graphics;
@@ -46,15 +60,7 @@ extern int split_screen;
 extern int ImageWidth;
 extern int ImageHeight;
 
-/* What is on screen now, to avoid redundant redraws */
-extern int showing_inventory;
-extern int showing_closeup;
-extern int last_image_index;
 extern int lastwasnewline;
-extern int should_draw_image;
-
-extern int should_look_in_transcript;
-extern int print_look_to_transcript;
 
 /* How the room description and the lists are laid out: the conventions of
    one original interpreter. SetUpGame picks one for the game, and the -t

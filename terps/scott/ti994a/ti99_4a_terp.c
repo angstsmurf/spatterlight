@@ -154,7 +154,7 @@ static void ExecuteTI99Opcode(int opcode, const uint8_t **ip)
         ACT_DEBUG("item %d (\"%s\") is now in location.\n", **ip,
             Items[**ip].Text);
         SetItemLocation(NextByte(ip), MyLoc);
-        should_look_in_transcript = 1;
+        RequestTranscriptLook();
         break;
 
     case TI99OP_GOTO_ROOM:
@@ -230,7 +230,7 @@ static void ExecuteTI99Opcode(int opcode, const uint8_t **ip)
         ACT_DEBUG("Player now carries item %d (%s).\n", **ip,
             Items[**ip].Text);
         SetItemLocation(NextByte(ip), CARRIED);
-        should_look_in_transcript = 1;
+        RequestTranscriptLook();
         break;
 
     case TI99OP_MOVE_TO_LOC_OF:
@@ -261,7 +261,7 @@ static void ExecuteTI99Opcode(int opcode, const uint8_t **ip)
            version of the game. It is probably equivalent to the look
            opcode above. */
         Look();
-        should_look_in_transcript = 1;
+        RequestTranscriptLook();
         break;
 
     case TI99OP_INC_COUNTER:

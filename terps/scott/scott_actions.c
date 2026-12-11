@@ -138,7 +138,7 @@ void MoveItemAToLocOfItemB(int itemA, int itemB)
         return;
     Items[itemA].Location = Items[itemB].Location;
     if (Items[itemB].Location == MyLoc) {
-        should_look_in_transcript = 1;
+        RequestTranscriptLook();
         DrawUSRoomObject(itemB);
         DrawImageOrVector();
     }
@@ -182,16 +182,16 @@ int TestBitFlag(int bit) {
 
 static void ChangeDarkness(int dark) {
     int was_dark = ItIsDark();
-    if (dark) {
+    if (dark)
         SetBitFlag(DARKBIT);
-        should_look_in_transcript = (should_look_in_transcript == 1 || was_dark == 0);
-    } else {
+    else
         ClearBitFlag(DARKBIT);
-        should_look_in_transcript = (should_look_in_transcript == 1 || was_dark == 1);
-    }
-    if (should_draw_image == 0) {
-        should_draw_image = should_look_in_transcript;
-    }
+    /* The room is described again when the light changes, and its picture
+       is drawn again whenever it is */
+    if (was_dark == !dark)
+        RequestTranscriptLook();
+    if (TranscriptLookRequested())
+        RequestImageRedraw();
 }
 
 void SetDark(void) {
@@ -579,7 +579,7 @@ static int ExecuteOpcode(int op, LineState *line)
             }
             p = NextParam(line);
             if (ItemExists(p) && Items[p].Location == MyLoc)
-                should_draw_image = 1;
+                RequestImageRedraw();
             SetItemLocation(p, CARRIED);
             break;
         case OP_DROP_ITEM:
@@ -590,7 +590,7 @@ static int ExecuteOpcode(int op, LineState *line)
             DrawUSRoomObject(p);
             DrawImageOrVector();
             Items[p].Location = MyLoc;
-            should_look_in_transcript = 1;
+            RequestTranscriptLook();
             break;
         case OP_GOTO_ROOM:
             GoTo(NextParam(line));
@@ -681,11 +681,7 @@ static int ExecuteOpcode(int op, LineState *line)
             break;
         case OP_LOOK_2:
             ACT_DEBUG("LOOK\n");
-            print_look_to_transcript = should_draw_image = 1;
-            if (split_screen)
-                Look();
-            print_look_to_transcript =
-            should_look_in_transcript = 0;
+            LookFromAction();
             break;
         case OP_DEC_COUNTER:
             /* No test and no floor, as in the original interpreters:
@@ -902,7 +898,7 @@ static void TakeItem(int no, int item)
         return;
     }
     Items[item].Location = CARRIED;
-    should_draw_image = 1;
+    RequestImageRedraw();
     PrintTakenOrDropped(TAKEN);
 }
 

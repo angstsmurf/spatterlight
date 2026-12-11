@@ -93,14 +93,14 @@ void LoadGame(void)
     /* The turn is not over, whether the restore worked or not */
     if (StopTime == 0)
         StopTime = 1;
-    should_draw_image = 1;
+    RequestImageRedraw();
     if (!success)
         return;
 
     SaveUndo();
     JustStarted = 0;
     StopTime = 1;
-    should_look_in_transcript = 1;
+    RequestTranscriptLook();
 }
 
 void RestartGame(void)
@@ -130,8 +130,7 @@ static void TranscriptOn(void)
 
     PutUnicodeString(Transcript, sys[TRANSCRIPT_START]);
 
-    print_look_to_transcript = 1;
-    Look();
+    LookIntoTranscript();
 
     glk_put_string_stream(glk_window_get_stream(Bottom),
         (char *)sys[TRANSCRIPT_ON]);
@@ -367,7 +366,5 @@ void HitEnter(void)
 {
     while (GetKeyPress(0) != keycode_Return)
         ;
-    showing_closeup = 0;
-    should_draw_image = 1;
-    return;
+    EndCloseup();
 }
