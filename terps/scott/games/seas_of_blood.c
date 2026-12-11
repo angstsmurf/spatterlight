@@ -35,7 +35,6 @@
 #include "scott.h"
 #include "scott_database.h"
 #include "detect_game.h"
-#include "uk_loader.h"
 #include "scott_meta.h"
 #include "scott_actions.h"
 #include "scott_display.h"

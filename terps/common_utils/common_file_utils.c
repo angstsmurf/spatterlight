@@ -6,11 +6,12 @@
  *  Software Foundation; either version 2 of the License, or (at your option)
  *  any later version.
  *
- *  Reading whole files.
+ *  Reading whole files, and searching them.
  */
 
 #include <stdint.h>
 #include <stdlib.h>
+#include <string.h>
 
 #include "memory_allocation.h"
 
@@ -52,4 +53,16 @@ uint8_t *ReadFileIfExists(const char *name, size_t *size)
 
     *size = bytesread;
     return result;
+}
+
+long FindBytes(const uint8_t *data, size_t length, const void *pattern, size_t pattern_length)
+{
+    if (data == NULL || pattern_length == 0 || length < pattern_length)
+        return -1;
+    const uint8_t *first = pattern;
+    for (size_t i = 0; i <= length - pattern_length; i++) {
+        if (data[i] == *first && memcmp(data + i, pattern, pattern_length) == 0)
+            return (long)i;
+    }
+    return -1;
 }

@@ -28,6 +28,10 @@ uint8_t *ReadFileIfExists(const char *name, size_t *size);
    and a failure both return 0. */
 size_t GetFileLength(FILE *in);
 
+/* The offset of the first pattern_length bytes in data that match pattern,
+   or -1 if there are none. */
+long FindBytes(const uint8_t *data, size_t length, const void *pattern, size_t pattern_length);
+
 #ifdef __cplusplus
 }
 #endif

@@ -30,6 +30,7 @@
 #include "closeups.h"
 #include "hulk.h"
 
+#include "common_file_utils.h"
 #include "uk_loader.h"
 
 /* Number of system message strings stored in the game file */
@@ -59,24 +60,6 @@ struct dictionaryKey dictKeys[] = {
     { NOT_A_GAME, NULL, 0 }
 };
 
-/* Search `data` (of length `datasize`) for the byte sequence `pattern`
-   (of length `patternLen`). Returns the offset of the first match, or
-   -1 if not found. */
-int FindCode(const uint8_t *data, size_t dataLen, const char *pattern, int patternLen)
-{
-    if (data == NULL || dataLen < (size_t)patternLen)
-        return -1;
-    const uint8_t *cursor = data;
-    const uint8_t *lastPossibleStart = data + dataLen - patternLen;
-    while (cursor <= lastPossibleStart) {
-        if (memcmp(cursor, pattern, patternLen) == 0) {
-            return (int)(cursor - data);
-        }
-        cursor++;
-    }
-    return -1;
-}
-
 /* Identify the game's dictionary format by scanning `data` for known
    signatures. Returns the dictionary type and sets *offset to the start
    of the dictionary. Some formats require a backward offset adjustment
@@ -84,7 +67,7 @@ int FindCode(const uint8_t *data, size_t dataLen, const char *pattern, int patte
 DictionaryType GetId(const uint8_t *data, size_t dataLen, size_t *offset)
 {
     for (int i = 0; dictKeys[i].dict != NOT_A_GAME; i++) {
-        int found = FindCode(data, dataLen, dictKeys[i].signature, dictKeys[i].len);
+        int found = (int)FindBytes(data, dataLen, dictKeys[i].signature, dictKeys[i].len);
         if (found != -1) {
             *offset = found;
             switch (dictKeys[i].dict) {
@@ -134,28 +117,6 @@ static uint8_t *ReadDictionary(const GameInfo *info, uint8_t *ptr)
     if (ptr == NULL)
         Fatal("Bad word length");
     return ptr;
-}
-
-/* Convert a file offset to a pointer into the loaded file buffer.
-   Returns NULL if the offset is out of range. */
-uint8_t *SeekToPos(int offset)
-{
-    if (offset < 0 || (size_t)offset > file_length || entire_file == NULL)
-        return NULL;
-    return entire_file + offset;
-}
-
-/* Seek to a game data section if its position is specified (not FOLLOWS).
-   Applies the file_baseline_offset adjustment. Returns 0 on seek failure. */
-int SeekIfNeeded(int expected_start, size_t *offset, uint8_t **ptr)
-{
-    if (expected_start != FOLLOWS) {
-        *offset = expected_start + file_baseline_offset;
-        *ptr = SeekToPos(*offset);
-        if (*ptr == 0)
-            return 0;
-    }
-    return 1;
 }
 
 /* Where ParseHeader() finds one Header field: a whole raw header word, its
@@ -251,36 +212,6 @@ int ParseHeader(int *h, HeaderType type, Header *out)
     if (type != NO_HEADER)
         debug_print("Unhandled header type!\n");
     return 0;
-}
-
-/* Print parsed header values for debugging (only active when DEBUG_PRINT is
-   set).
-   h is the raw header[] array to dump first, or NULL. */
-void PrintHeaderInfo(int *h, const Header *hdr)
-{
-#if (DEBUG_PRINT)
-    uint16_t value;
-    for (int i = 0; h != NULL && i < 13; i++) {
-        value = h[i];
-        debug_print("b $%X %d: ", 0x494d + 0x3FE5 + i * 2, i);
-        debug_print("\t%d (%04x)\n", value, value);
-    }
-
-    debug_print("Number of items =\t%d\n", hdr->NumItems);
-    debug_print("Number of actions =\t%d\n", hdr->NumActions);
-    debug_print("Number of words =\t%d\n", hdr->NumWords);
-    debug_print("Number of rooms =\t%d\n", hdr->NumRooms);
-    debug_print("Max carried items =\t%d\n", hdr->MaxCarry);
-    debug_print("Word length =\t%d\n", hdr->WordLength);
-    debug_print("Number of messages =\t%d\n", hdr->NumMessages);
-    debug_print("Player start location: %d\n", hdr->PlayerRoom);
-    debug_print("Treasure room: %d\n", hdr->TreasureRoom);
-    debug_print("Lightsource time left: %d\n", hdr->LightTime);
-    debug_print("Number of treasures: %d\n", hdr->Treasures);
-#else
-    (void)h;
-    (void)hdr;
-#endif
 }
 
 /* Load Mysterious Adventures-format line-drawing vector image data, if the

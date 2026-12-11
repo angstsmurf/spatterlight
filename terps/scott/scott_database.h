@@ -35,6 +35,10 @@ void ReplaceItemText(Item *item, const char *text);
 /* Whether a parsed header could belong to a Scott Adams game */
 int HeaderIsPlausible(const Header *h);
 
+/* Print the raw header words h (or NULL) and the parsed header, when
+   DEBUG_PRINT is on */
+void PrintHeaderInfo(int *h, const Header *hdr);
+
 /* The order of the two word lists in a dictionary */
 typedef enum {
     VERBS_FIRST,

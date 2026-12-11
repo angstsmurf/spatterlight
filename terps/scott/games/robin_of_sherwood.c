@@ -23,7 +23,6 @@
 #include "robin_of_sherwood.h"
 #include "scott.h"
 #include "detect_game.h"
-#include "uk_loader.h"
 #include "scott_display.h"
 
 /* Sub-image table for the 63 procedurally assembled forest locations

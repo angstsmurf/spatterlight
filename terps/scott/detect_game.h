@@ -35,6 +35,11 @@ extern int file_baseline_offset;
 void ReplaceLoadedFile(uint8_t *data, size_t length);
 /* Free the loaded file once everything has been copied out of it */
 void FreeLoadedFile(void);
+/* A pointer to offset in the loaded file, or NULL if it is outside it */
+uint8_t *SeekToPos(int offset);
+/* Move *ptr to expected_start plus file_baseline_offset, unless it is
+   FOLLOWS. Returns 0 if that is outside the file. */
+int SeekIfNeeded(int expected_start, size_t *offset, uint8_t **ptr);
 
 /* The message strings as read from the game file, before they are mapped
    to sys[] */

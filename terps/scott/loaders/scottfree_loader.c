@@ -19,7 +19,6 @@
 #include "scott.h"
 #include "scott_display.h"
 #include "scott_database.h"
-#include "uk_loader.h"
 
 #include "scottfree_loader.h"
 

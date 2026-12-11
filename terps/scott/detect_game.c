@@ -62,6 +62,28 @@ void FreeLoadedFile(void)
     ReplaceLoadedFile(NULL, 0);
 }
 
+/* Convert a file offset to a pointer into the loaded file buffer.
+   Returns NULL if the offset is out of range. */
+uint8_t *SeekToPos(int offset)
+{
+    if (offset < 0 || (size_t)offset > file_length || entire_file == NULL)
+        return NULL;
+    return entire_file + offset;
+}
+
+/* Seek to a game data section if its position is specified (not FOLLOWS).
+   Applies the file_baseline_offset adjustment. Returns 0 on seek failure. */
+int SeekIfNeeded(int expected_start, size_t *offset, uint8_t **ptr)
+{
+    if (expected_start != FOLLOWS) {
+        *offset = expected_start + file_baseline_offset;
+        *ptr = SeekToPos(*offset);
+        if (*ptr == 0)
+            return 0;
+    }
+    return 1;
+}
+
 /* The format detectors, in the order DetectGame tries them. Each works
    on the loaded file and may replace it. */
 static GameIDType DetectC64File(const char *file_name)

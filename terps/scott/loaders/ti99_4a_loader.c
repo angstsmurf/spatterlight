@@ -21,6 +21,7 @@
 #include "detect_game.h"
 #include "scott_database.h"
 
+#include "common_file_utils.h"
 #include "uk_loader.h"
 #include "scott_game_info.h"
 
@@ -154,7 +155,7 @@ GameIDType DetectTI994A(void)
     };
     int signature_offset = -1;
     for (size_t i = 0; i < sizeof signatures / sizeof signatures[0]; i++) {
-        signature_offset = FindCode(entire_file, file_length, signatures[i].bytes, signatures[i].length);
+        signature_offset = (int)FindBytes(entire_file, file_length, signatures[i].bytes, signatures[i].length);
         if (signature_offset != -1) {
             file_baseline_offset = signature_offset - signatures[i].logical_offset;
             break;

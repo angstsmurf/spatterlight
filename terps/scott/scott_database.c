@@ -163,6 +163,36 @@ int HeaderIsPlausible(const Header *h)
         && h->NumMessages >= 10 && h->NumMessages <= 255;
 }
 
+/* Print parsed header values for debugging (only active when DEBUG_PRINT is
+   set).
+   h is the raw header[] array to dump first, or NULL. */
+void PrintHeaderInfo(int *h, const Header *hdr)
+{
+#if (DEBUG_PRINT)
+    uint16_t value;
+    for (int i = 0; h != NULL && i < 13; i++) {
+        value = h[i];
+        debug_print("b $%X %d: ", 0x494d + 0x3FE5 + i * 2, i);
+        debug_print("\t%d (%04x)\n", value, value);
+    }
+
+    debug_print("Number of items =\t%d\n", hdr->NumItems);
+    debug_print("Number of actions =\t%d\n", hdr->NumActions);
+    debug_print("Number of words =\t%d\n", hdr->NumWords);
+    debug_print("Number of rooms =\t%d\n", hdr->NumRooms);
+    debug_print("Max carried items =\t%d\n", hdr->MaxCarry);
+    debug_print("Word length =\t%d\n", hdr->WordLength);
+    debug_print("Number of messages =\t%d\n", hdr->NumMessages);
+    debug_print("Player start location: %d\n", hdr->PlayerRoom);
+    debug_print("Treasure room: %d\n", hdr->TreasureRoom);
+    debug_print("Lightsource time left: %d\n", hdr->LightTime);
+    debug_print("Number of treasures: %d\n", hdr->Treasures);
+#else
+    (void)h;
+    (void)hdr;
+#endif
+}
+
 /* The longest dictionary word the readers accept */
 #define MAX_WORD_LENGTH 30
 
