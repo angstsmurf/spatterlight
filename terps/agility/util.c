@@ -763,6 +763,15 @@ long compute_recsize(file_info *recinfo)
 static const int agx_version[]={0,0000,1800,2000,3200,3500,8200,8300,
 		   5000,5050,5070,10000,10050,15000,15500,16000,20000};
 
+/* The version code an AGX file stores (FT_VERSION), and the one the IFID
+   carries: the internal version, plus one for a "large" or "soggy" game. */
+int agx_version_code(int agtver, int size)
+{
+  int code=agx_version[agtver];
+  if (size==2 || size==4) code+=1;
+  return code;
+}
+
 static int agx_decode_version(int vercode)
 {
   if (vercode&1) /* Large/Soggy */
@@ -959,10 +968,7 @@ static void write_filerec(const file_info *rec_desc, uchar *filedata)
       case FT_CHAR: filedata[0]=v(uchar)^AGX_TEXT_KEY;break;
       case FT_VERSION:
 	{ 
-	  int tver;
-	  tver=agx_version[v(int)];
-	  if (ver==2 || ver==4) tver+=1;
-	  put_le16(filedata,tver);
+	  put_le16(filedata,agx_version_code(v(int),ver));
 	  break;
 	}
       case FT_BOOL: 

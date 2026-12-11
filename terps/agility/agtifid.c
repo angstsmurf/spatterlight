@@ -12,8 +12,9 @@
 /*             |        |                                                     */
 /*             |        +-- game_sig: a 16-bit running checksum accumulated   */
 /*             |            while the data files are read (util.c)            */
-/*             +----------- version code = agx_version[aver], +1 when the     */
-/*                          game is "large" (ver==2) or "soggy" (ver==4)      */
+/*             +----------- version code = agx_version_code(aver, ver):       */
+/*                          the code for aver, +1 when the game is "large"    */
+/*                          (ver==2) or "soggy" (ver==4)                      */
 /*                                                                            */
 /* `aver`, `ver` and `game_sig` are all byproducts of a full readagt() parse  */
 /* -- there is no shortcut header read as there is for AGX -- so this does a  */
@@ -28,14 +29,6 @@
 #include "agility.h"
 
 #include "agtifid.h"
-
-/* Mirror of the (static) table in util.c that maps the internal AGT version
-   enum (AGT10..AGX00 == 1..16) to its numeric version code.  Keep in sync
-   with util.c:agx_version[]. */
-static const int agx_version[] = {
-    0, 0000, 1800, 2000, 3200, 3500, 8200, 8300,
-    5000, 5050, 5070, 10000, 10050, 15000, 15500, 16000, 20000
-};
 
 char *agt_copy_ifid_for_file(const char *path)
 {
@@ -67,10 +60,8 @@ char *agt_copy_ifid_for_file(const char *path)
     read_game_config((fc_type)fc, 0);
 
     if (readagt((fc_type)fc, 0) && aver >= 1 && aver <= AGX00) {
-        int vercode = agx_version[aver];
+        int vercode = agx_version_code(aver, ver);
         char buf[32];
-        if (ver == 2 || ver == 4)   /* large / soggy */
-            vercode += 1;
         snprintf(buf, sizeof buf, "AGT-%05d-%08X",
                  vercode, (unsigned int)(game_sig & 0xFFFFFFFFUL));
         result = strdup(buf);

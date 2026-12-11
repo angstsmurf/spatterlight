@@ -1104,6 +1104,10 @@ extern uchar trans_ascii[256];  /* Table to translate ascii values read
 
 void build_trans_ascii(void); /* Set up the above table. */
 
+int agx_version_code(int agtver, int size); /* aver and ver as the AGX
+                                               header and the IFID encode
+                                               them */
+
 void rprintf(const char *fmt, ...); /* General output routine, mainly used
 				       for diagnostics. There can be a newline
 				       at the end, but there shouldn't be
