@@ -16,7 +16,6 @@
 #include <string.h>
 
 #include "line_drawing.h"
-#include "ringbuffer.h"
 #include "sagadraw.h"
 #include "sagagraphics.h"
 #include "scott.h"
@@ -167,13 +166,45 @@ static int linegraphics_get_pixel(int x, int y)
     return picture_bitmap[y * MYSTERIOUS_WIDTH + x];
 }
 
+/* The points the fill has yet to look at, first in, first out. A point that
+   does not fit is dropped, which leaves a gap in the fill. */
+#define FILL_QUEUE_SIZE 1024
+
+typedef struct {
+    struct {
+        uint8_t x, y;
+    } points[FILL_QUEUE_SIZE];
+    size_t first; /* Index of the next point to take */
+    size_t count;
+} FillQueue;
+
+static void FillQueuePut(FillQueue *q, uint8_t x, uint8_t y)
+{
+    if (q->count == FILL_QUEUE_SIZE) {
+        debug_print("diamond_fill: the queue is full, dropped %d,%d\n", x, y);
+        return;
+    }
+    size_t i = (q->first + q->count) % FILL_QUEUE_SIZE;
+    q->points[i].x = x;
+    q->points[i].y = y;
+    q->count++;
+}
+
+static void FillQueueTake(FillQueue *q, uint8_t *x, uint8_t *y)
+{
+    *x = q->points[q->first].x;
+    *y = q->points[q->first].y;
+    q->first = (q->first + 1) % FILL_QUEUE_SIZE;
+    q->count--;
+}
+
 static void diamond_fill(uint8_t x, uint8_t y, int colour)
 {
-    uint8_t buffer[2048];
-    cbuf_handle_t ringbuf = circular_buf_init(buffer, 2048);
-    circular_buf_putXY(ringbuf, x, y);
-    while (!circular_buf_empty(ringbuf)) {
-        circular_buf_getXY(ringbuf, &x, &y);
+    static FillQueue queue;
+    queue.first = queue.count = 0;
+    FillQueuePut(&queue, x, y);
+    while (queue.count > 0) {
+        FillQueueTake(&queue, &x, &y);
         /* Match the original ROM fill's interior clamp (Golden Baton
          * ram:0x6cee/0x6cf9/0x6d04/0x6d0f): it never grows into the top screen
          * row or the extreme edge columns, so the picture border acts as an
@@ -184,13 +215,12 @@ static void diamond_fill(uint8_t x, uint8_t y, int colour)
          * row 0). */
         if (x >= 1 && x < MYSTERIOUS_WIDTH - 1 && y >= 1 && y < MYSTERIOUS_CLIPHEIGHT && linegraphics_get_pixel(x, y) == bg_colour) {
             scott_linegraphics_plot_clip(x, y, colour);
-            circular_buf_putXY(ringbuf, x, y + 1);
-            circular_buf_putXY(ringbuf, x, y - 1);
-            circular_buf_putXY(ringbuf, x + 1, y);
-            circular_buf_putXY(ringbuf, x - 1, y);
+            FillQueuePut(&queue, x, y + 1);
+            FillQueuePut(&queue, x, y - 1);
+            FillQueuePut(&queue, x + 1, y);
+            FillQueuePut(&queue, x - 1, y);
         }
     }
-    circular_buf_free(ringbuf);
 }
 
 static inline int ConvertY(int y) { return DRAW_HEIGHT_OFFSET - y; }

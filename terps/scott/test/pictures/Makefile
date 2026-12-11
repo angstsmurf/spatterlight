@@ -285,7 +285,7 @@ build/zxtest: $(call objs,test,$(ZX_SRCS))
 # golden-dir scheme; goldens use the .zxvec extension to keep them on their own
 # harness. zxextract dumps the HowarthPictures[] vector stream.
 ZXVEC_SRCS := zxvectortest.c headless_glk_stubs.c $(TERPS)/aiukgraphics/aiukpalette.c \
-              $(SCOTT)/graphics/ringbuffer.c $(TERPS)/common_utils/memory_allocation.c
+              $(TERPS)/common_utils/memory_allocation.c
 ZXVEC_GOLDENS := $(wildcard groundtruth_zx/*/*.zxvec)
 
 build/zxvectortest: $(call objs,test,$(ZXVEC_SRCS))

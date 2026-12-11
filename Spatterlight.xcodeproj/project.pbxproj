@@ -1097,7 +1097,6 @@
 		C38784F626582AE200B4D886 /* ImageCompareViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = C38784F426582AE200B4D886 /* ImageCompareViewController.xib */; };
 		C38784F826582BE300B4D886 /* ImageCompareViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C38784F326582AE200B4D886 /* ImageCompareViewController.m */; };
 		C38938ED2F84FC02007A6D48 /* TerpEtude command script.txt in Resources */ = {isa = PBXBuildFile; fileRef = C321419E26CECD9000B49504 /* TerpEtude command script.txt */; };
-		C38A881327D2092500AE917E /* ringbuffer.c in Sources */ = {isa = PBXBuildFile; fileRef = C38A881227D2092500AE917E /* ringbuffer.c */; };
 		C38BE433263AEAA60091B17A /* ParagraphPopOver.xib in Resources */ = {isa = PBXBuildFile; fileRef = C38BE432263AEAA60091B17A /* ParagraphPopOver.xib */; };
 		C38D6ECE27CFCC5400328B12 /* line_drawing.c in Sources */ = {isa = PBXBuildFile; fileRef = C38D6ECD27CFCC5400328B12 /* line_drawing.c */; };
 		C38E7BAF171D86446D535171 /* GlkTextGridWindow+Styles.m in Sources */ = {isa = PBXBuildFile; fileRef = C30FF7157B3B7105366EB15E /* GlkTextGridWindow+Styles.m */; };
@@ -3835,8 +3834,6 @@
 		C38974F4275336DB00876AF1 /* getacro.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = getacro.gif; sourceTree = "<group>"; };
 		C38974F5275336DB00876AF1 /* cmap.htm */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = cmap.htm; sourceTree = "<group>"; };
 		C38974F6275336DB00876AF1 /* index.htm */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.htm; sourceTree = "<group>"; };
-		C38A881127D2092500AE917E /* ringbuffer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ringbuffer.h; sourceTree = "<group>"; };
-		C38A881227D2092500AE917E /* ringbuffer.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ringbuffer.c; sourceTree = "<group>"; };
 		C38BE432263AEAA60091B17A /* ParagraphPopOver.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ParagraphPopOver.xib; sourceTree = "<group>"; };
 		C38C226025CC7EB3004C4D68 /* QuickLook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuickLook.framework; path = System/Library/Frameworks/QuickLook.framework; sourceTree = SDKROOT; };
 		C38D6ECD27CFCC5400328B12 /* line_drawing.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = line_drawing.c; sourceTree = "<group>"; };
@@ -7096,8 +7093,6 @@
 				C31DB982276E961F00547C9C /* sagadraw.c */,
 				C370B15227D0DD9400EB3F02 /* line_drawing.h */,
 				C38D6ECD27CFCC5400328B12 /* line_drawing.c */,
-				C38A881127D2092500AE917E /* ringbuffer.h */,
-				C38A881227D2092500AE917E /* ringbuffer.c */,
 				C30C7AE228CA2C4F00D293BE /* sagagraphics.h */,
 				C30C7AE128CA2C4F00D293BE /* sagagraphics.c */,
 				C36797E02EF0B43A008A6A0D /* c64a8scott.h */,
@@ -9905,7 +9900,6 @@
 				C3D83A9D2F2FA3CB00A5D6AE /* vector_common.c in Sources */,
 				C35032F02F37EF0900BD32A6 /* randomness.c in Sources */,
 				C30C7AD928CA2C0300D293BE /* scott_atari8detect.c in Sources */,
-				C38A881327D2092500AE917E /* ringbuffer.c in Sources */,
 				C318F7702741AA5B006D626A /* bsd.c in Sources */,
 				C391F77A2F3D795E00F3102B /* rtpi_graphics.c in Sources */,
 				5C077A000000000000000019 /* rtpi_loader.c in Sources */,

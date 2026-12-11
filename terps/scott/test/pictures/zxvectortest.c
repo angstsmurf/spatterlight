@@ -19,7 +19,7 @@
    line_drawing.c is unity-included to reach DrawHowarthVectorPicture + its
    file-statics; we supply the PutPixel/RectFill sinks + the loader globals it
    touches (entire_file/file_length/Game/VectorState/gli_slowdraw) and link
-   aiukpalette.c + ringbuffer.c.
+   aiukpalette.c.
 
    A golden dir holds: pic<NNN>.dat (vector stream) and render.txt
    ("palette N", "picfile ...", "bg N").

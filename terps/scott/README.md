@@ -79,7 +79,7 @@ interpreters and are outside this folder: `terps/c64diskimage`, `terps/unp64`,
 | `apple2_vector_draw.c`, `atari_8bit_vector_draw.c` | The vector pictures of the early US releases |
 | `vector_common.c`, `vector_oplist.h` | What the two vector renderers share, and the hooks the tests use |
 | `sagadraw.c` | Setup of the UK tile pictures, drawn by `terps/aiukgraphics` |
-| `line_drawing.c`, `ringbuffer.c` | The UK vector pictures (`HowarthPictures`) and their flood fill |
+| `line_drawing.c` | The UK vector pictures (`HowarthPictures`) and their flood fill |
 | `rtpi_graphics.c` | The pictures of Return to Pirate's Isle |
 
 `NOTES_howarth_vector.md` and `NOTES_rtpi.md` document two of the formats.
