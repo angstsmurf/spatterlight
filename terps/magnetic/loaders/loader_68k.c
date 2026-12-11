@@ -324,8 +324,6 @@ static int invert_parts(type8 *p, type32 length, const struct amiga_game *g)
 	return at + 8 <= length;
 }
 
-/* Reads the game's program from the disk, unscrambled. Returns 0 if the
-   disk hasn't got one that every patch fits. */
 /* Puts the start of the front file before the program and the back file
    after it, as the front file, which is the program that is started, does
    in memory. The header is the front file's, changed to count all of it.
@@ -375,6 +373,8 @@ static type8 *join_parts(const struct ldr_buf *disk, const struct amiga_game *g,
 	return all;
 }
 
+/* Reads the game's program from the disk, unscrambled. Returns 0 if the
+   disk hasn't got one that every patch fits. */
 static type8 *read_program(const struct ldr_buf *disk, const struct amiga_game *g)
 {
 	type32 length, i;
@@ -399,13 +399,19 @@ static type8 *read_program(const struct ldr_buf *disk, const struct amiga_game *
 			: g->packed == PACK_MAC ? unpack_68k_mac(p, &length)
 			: unpack_68k_program(p, &length)))
 		return 0;
+	if (length < PROGRAM_HEADER)
+	{
+		free(p);
+		return 0;
+	}
 	if (be16(p) != 0x601A || (g->front && !g->own_header))
 		for (pass = 0; pass < 5; pass++)
 			for (i = 0; i + 1 < length; i++)
 				p[i] ^= p[i + 1];
 	if (g->back && !(p = join_parts(disk, g, p, &length)))
 		return 0;
-	if (be16(p) != 0x601A || be32(p + 2) + be32(p + 6) > length - PROGRAM_HEADER ||
+	if (length < PROGRAM_HEADER || be16(p) != 0x601A ||
+		be32(p + 2) + be32(p + 6) > length - PROGRAM_HEADER ||
 		be32(p + 10) > 0x100000)
 	{
 		free(p);

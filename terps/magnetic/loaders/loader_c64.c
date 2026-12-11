@@ -248,11 +248,14 @@ struct c64_files
 static int add_file(const struct c64_files *files, type32 number, long scramble_from,
 	struct ldr_buf *out)
 {
-	const struct c64_file *file = &files->file[number];
-	type32 track = file->track, sector = file->sector, i;
+	const struct c64_file *file;
+	type32 track, sector, i;
 
 	if (number >= files->count)
 		return 0;
+	file = &files->file[number];
+	track = file->track;
+	sector = file->sector;
 	for (i = 0; i < file->length; i++)
 	{
 		const type8 *data = sector_at(files->side[file->side], track, sector);

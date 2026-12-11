@@ -64,12 +64,17 @@
 
 /* Games, from XtractPC */
 
+/* A patch is applied only if the bytes it replaces are old[], unless
+   unchecked is set: that is for the copies that weren't at hand. */
 struct dos_patch
 {
 	type32 offset; /* in the .mag file; 0 = none */
-	type8 bytes[2];
 	type8 count;
+	type8 old[2], bytes[2];
+	type8 unchecked;
 };
+
+#define NO_PATCH { 0, 0, { 0, 0 }, { 0, 0 }, 0 }
 
 struct dos_game
 {
@@ -84,32 +89,36 @@ struct dos_game
 static const struct dos_game dos_games[] = {
 	{ "Corruption", "MAGNETIC-4", "CORR",
 	  '0', { 0x7A, 0x02, 0x01, 0x05, 0x03, 0x04, 0x06, 0x08 },
-	  3, 0x2100, 0x43A0, { 0, { 0, 0 }, 0 }, { 0, { 0, 0 }, 0 } },
+	  3, 0x2100, 0x43A0, NO_PATCH, NO_PATCH },
 	{ "Fish!", "MAGNETIC-5", "FILE",
 	  '1', { 0x7E, 0x02, 0x01, 0x80, 0x03, 0x04, 0x05, 0x06 },
-	  3, 0x2300, 0x3FA0, { 0x3A8E, { 0x4E, 0x71 }, 2 }, { 0, { 0, 0 }, 0 } },
+	  3, 0x2300, 0x3FA0, { 0x3A8E, 2, { 0xA4, 0x06 }, { 0x4E, 0x71 }, 0 }, NO_PATCH },
 	{ "The Guild of Thieves", "MAGNETIC-2", "GUILD",
 	  '1', { 0x7E, 0x02, 0x01, 0x05, 0x03, 0x04, 0x80, 0x06 },
-	  1, 0x5000, 0x6D5C, { 0x6D02, { 0x4E, 0x71 }, 2 }, { 0, { 0, 0 }, 0 } },
+	  1, 0x5000, 0x6D5C, { 0x6D02, 2, { 0xA4, 0x06 }, { 0x4E, 0x71 }, 0 }, NO_PATCH },
 	/* Jinxter 1.05 and 1.10. The fix is for a crash when something is
-	   thrown at a certain window. */
+	   thrown at a certain window. No copy of 1.10 was at hand to check
+	   its patches. */
 	{ "Jinxter", "MAGNETIC-3", "JINX",
 	  '0', { 0x7A, 0x02, 0x01, 0x05, 0x03, 0x04, 0x06, 0x07 },
-	  2, 0x2C00, 0x4A08, { 0x4484, { 0x4E, 0x71 }, 2 }, { 0xD29E, { 0x58, 0 }, 1 } },
+	  2, 0x2C00, 0x4A08, { 0x4484, 2, { 0xA4, 0x06 }, { 0x4E, 0x71 }, 0 },
+	  { 0xD29E, 1, { 0x50, 0 }, { 0x58, 0 }, 0 } },
 	{ "Jinxter", "MAGNETIC-3", "JINX",
 	  '0', { 0x7A, 0x02, 0x01, 0x05, 0x03, 0x04, 0x06, 0x09 },
-	  2, 0x2C00, 0x4A56, { 0x44CC, { 0x4E, 0x71 }, 2 }, { 0xD28A, { 0x58, 0 }, 1 } },
+	  2, 0x2C00, 0x4A56, { 0x44CC, 2, { 0, 0 }, { 0x4E, 0x71 }, 1 },
+	  { 0xD28A, 1, { 0, 0 }, { 0x58, 0 }, 1 } },
+	/* No copy of Myth was at hand either. */
 	{ "Myth", "MAGNETIC-6", "FILE",
 	  '0', { 0x78, 0x02, 0x01, 0x05, 0x03, 0x04, 0x06, 0x07 },
-	  3, 0x1500, 0x3A0A, { 0x314A, { 0x60, 0 }, 1 }, { 0, { 0, 0 }, 0 } },
+	  3, 0x1500, 0x3A0A, { 0x314A, 1, { 0, 0 }, { 0x60, 0 }, 1 }, NO_PATCH },
 	/* Fish! with repacked code, as in a cracked copy; its dictionary file
 	   starts like Jinxter's. */
 	{ "Fish!", "MAGNETIC-5", "FILE",
 	  '0', { 0x7A, 0x02, 0x01, 0x05, 0x03, 0x04, 0x06, 0x07 },
-	  3, 0x2300, 0x3FA0, { 0x3A8E, { 0x4E, 0x71 }, 2 }, { 0, { 0, 0 }, 0 } },
+	  3, 0x2300, 0x3FA0, { 0x3A8E, 2, { 0xA4, 0x06 }, { 0x4E, 0x71 }, 0 }, NO_PATCH },
 	{ "The Pawn", "MAGNETIC-1", "PAWN",
 	  '1', { 0x7E, 0x02, 0x01, 0x04, 0x03, 0x80, 0x05, 0x07 },
-	  0, 0x3600, 0x4420, { 0x40F6, { 0x4E, 0x71 }, 2 }, { 0, { 0, 0 }, 0 } },
+	  0, 0x3600, 0x4420, { 0x40F6, 2, { 0xA4, 0x06 }, { 0x4E, 0x71 }, 0 }, NO_PATCH },
 };
 #define DOS_GAME_COUNT (sizeof(dos_games) / sizeof(dos_games[0]))
 
@@ -276,7 +285,8 @@ static const struct dos_game *resolve_game(const char *path, char **dir)
 
 static void apply_patch(struct ldr_buf *mag, const struct dos_patch *patch)
 {
-	if (patch->offset && patch->offset + patch->count <= mag->len)
+	if (patch->offset && patch->offset + patch->count <= mag->len &&
+		(patch->unchecked || !memcmp(mag->p + patch->offset, patch->old, patch->count)))
 		memcpy(mag->p + patch->offset, patch->bytes, patch->count);
 }
 

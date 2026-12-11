@@ -132,7 +132,12 @@ ms_load_file (type8s * name, type8 * ptr, type16 size)
         }
 
       /* Restore saved game data. */
-      glk_get_buffer_stream (stream, (char *)ptr, size);
+      if (glk_get_buffer_stream (stream, (char *)ptr, size) != size)
+        {
+          glk_stream_close (stream, NULL);
+          glk_fileref_destroy (fileref);
+          return GMS_FILE_ERROR;
+        }
 
       glk_stream_close (stream, NULL);
       glk_fileref_destroy (fileref);

@@ -1248,10 +1248,32 @@ static char *gms_gamefile = NULL,      /* Name of game file. */
  * handle options.  The second is called from glk_main(), and does the real
  * work of running the game.
  */
+/*
+ * Reads the value of the option at *argv_index, which must be followed by
+ * the value and then the game file, and steps over it.  Sets *value to the
+ * number, or to 0 if it isn't a whole number from min to max (the option
+ * is then ignored).  Returns FALSE if there is no value before the game
+ * file.
+ */
+static int
+gms_number_option (int argc, char *argv[], int *argv_index,
+                   long min, long max, long *value)
+{
+  char *endptr;
+  long number;
+
+  if (*argv_index + 1 >= argc - 1)
+    return FALSE;
+  number = strtol (argv[++*argv_index], &endptr, 10);
+  *value = number >= min && number <= max && *endptr == '\0' ? number : 0;
+  return TRUE;
+}
+
 static int
 gms_startup_code (int argc, char *argv[])
 {
   int argv_index;
+  long value;
 
   /* Handle command line arguments. */
   for (argv_index = 1;
@@ -1289,33 +1311,29 @@ gms_startup_code (int argc, char *argv[])
         }
       if (strcmp (argv[argv_index], "-sc") == 0)
         {
-          char *endptr;
-          long scale = strtol(argv[++argv_index], &endptr, 10);
-          if (scale >= 1 && scale <= 8 && *endptr == 0)
+          if (!gms_number_option (argc, argv, &argv_index, 1, 8, &value))
+            return FALSE;
+          if (value)
             {
-              gms_graphics.pixel = scale;
+              gms_graphics.pixel = value;
               gms_graphics.pixel_user_set = TRUE;
             }
           continue;
         }
       if (strcmp (argv[argv_index], "-gp") == 0)
         {
-          char *endptr;
-          long proportion = strtol(argv[++argv_index], &endptr, 10);
-          if (proportion >= 1 && proportion <= 100 && *endptr == 0)
-            {
-              gms_graphics.proportion = proportion;
-            }
+          if (!gms_number_option (argc, argv, &argv_index, 1, 100, &value))
+            return FALSE;
+          if (value)
+            gms_graphics.proportion = value;
           continue;
         }
       if (strcmp (argv[argv_index], "-gx") == 0)
         {
-          char *endptr;
-          long pixels = strtol(argv[++argv_index], &endptr, 10);
-          if (pixels > 0 && *endptr == 0)
-            {
-              gms_graphics.height_pixels = pixels;
-            }
+          if (!gms_number_option (argc, argv, &argv_index, 1, 65535, &value))
+            return FALSE;
+          if (value)
+            gms_graphics.height_pixels = value;
           continue;
         }
       return FALSE;
@@ -1747,6 +1765,10 @@ glkunix_argumentlist_t glkunix_arguments[] = {
    (char *) "-ne        Turn off additional interpreter prompt"},
   {(char *) "-sc", glkunix_arg_ValueFollows,
    (char *) "-sc        Scale pictures by integer value (1-8)"},
+  {(char *) "-gp", glkunix_arg_ValueFollows,
+   (char *) "-gp        Percentage of the window for pictures (1-100)"},
+  {(char *) "-gx", glkunix_arg_ValueFollows,
+   (char *) "-gx        Height of the picture window in pixels"},
   {(char *) "", glkunix_arg_ValueCanFollow,
    (char *) "filename   game to run"},
   {NULL, glkunix_arg_End, NULL}
