@@ -384,10 +384,73 @@ static char *collection_game_disk(const char *path)
 }
 
 static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
+	char *err, size_t err_size);
+
+/* path, which is no game's disk, may be the Collection's program disk,
+   which opens the first of the games in its folder. Returns as
+   mw_amiga_load(). */
+static int load_from_program_disk(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
-	struct ldr_buf disk, others[4], set = LDR_BUF_INIT, more = LDR_BUF_INIT;
-	struct ldr_buf mag = LDR_BUF_INIT;
+	struct ldr_buf disk;
+	char *other;
+	int collection, result;
+
+	if (!read_disk(path, &disk))
+		return -1;
+	collection = disk_has_file(&disk, "fish.3");
+	ldr_buf_free(&disk);
+	if (!collection)
+		return -1;
+	if (!(other = collection_game_disk(path)))
+	{
+		ldr_set_error(err, err_size, "This is the program disk of the "
+			"Magnetic Scrolls Collection. The image of the disk of a "
+			"game, Two, Three or Four, must be in the same folder");
+		return 0;
+	}
+	result = mw_amiga_load(other, game, err, err_size);
+	free(other);
+	return result;
+}
+
+/* Joins the files of the game's set from its disks. */
+static int join_set(const struct mw_amiga_game *ag, int wonderland,
+	const struct ldr_buf *disk, const struct ldr_buf *others,
+	const struct ldr_buf *two, struct ldr_buf *set)
+{
+	const struct ldr_buf *one = &others[0];
+
+	if (wonderland)
+		return add_disk_file(set, one, "all", 1) && add_disk_file(set, two, "all", 2) &&
+			add_disk_file(set, &others[1], "all", 3) &&
+			add_disk_file(set, &others[2], "all", 4) &&
+			add_disk_file(set, one, "all", 5);
+	return add_disk_file(set, one, ag->set, 1) && add_disk_file(set, disk, ag->set, 2) &&
+		add_disk_file(set, one, ag->set, 3);
+}
+
+/* The program's own resources: for Wonderland the set more1, which has
+   the game's text. Returns 0 if there are none. */
+static int read_shell(int wonderland, const struct ldr_buf *one,
+	const struct ldr_buf *two, struct rset *shell)
+{
+	struct ldr_buf more = LDR_BUF_INIT;
+
+	if (!wonderland)
+		return rset_from_disk(one, "all.rsc", shell);
+	if (add_disk_file(&more, one, "more1", 1) &&
+		add_disk_file(&more, two, "more1", 2) &&
+		add_disk_file(&more, one, "more1", 3) && mw_rset_parse(&more, shell))
+		return 1;
+	ldr_buf_free(&more);
+	return 0;
+}
+
+static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
+	char *err, size_t err_size)
+{
+	struct ldr_buf disk, others[4], set = LDR_BUF_INIT, mag = LDR_BUF_INIT;
 	const struct mw_amiga_game *ag;
 	const struct ldr_buf *one = &others[0], *two = &disk;
 	struct rset r, shell;
@@ -396,33 +459,7 @@ static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
 	int have_shell, wonderland, count, i, ok;
 
 	if (!(ag = mw_amiga_game_of(path, &disk)))
-	{
-		/* The Collection's program disk on its own is no game. */
-		if (read_disk(path, &disk))
-		{
-			int collection = disk_has_file(&disk, "fish.3");
-
-			ldr_buf_free(&disk);
-			if (collection)
-			{
-				/* It opens the first of the games in its folder. */
-				char *other = collection_game_disk(path);
-
-				if (other)
-				{
-					int result = mw_amiga_load(other, game, err, err_size);
-
-					free(other);
-					return result;
-				}
-				ldr_set_error(err, err_size, "This is the program disk of the "
-					"Magnetic Scrolls Collection. The image of the disk of a "
-					"game, Two, Three or Four, must be in the same folder");
-				return 0;
-			}
-		}
-		return -1;
-	}
+		return load_from_program_disk(path, game, err, err_size);
 	wonderland = ag->game == &mw_games[0];
 
 	/* Disk One is the one with the set's directory. Wonderland's
@@ -453,15 +490,7 @@ static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
 		return 0;
 	}
 
-	if (wonderland)
-		ok = add_disk_file(&set, one, "all", 1) && add_disk_file(&set, two, "all", 2) &&
-			add_disk_file(&set, &others[1], "all", 3) &&
-			add_disk_file(&set, &others[2], "all", 4) &&
-			add_disk_file(&set, one, "all", 5);
-	else
-		ok = add_disk_file(&set, one, ag->set, 1) && add_disk_file(&set, &disk, ag->set, 2) &&
-			add_disk_file(&set, one, ag->set, 3);
-	if (!ok || !mw_rset_parse(&set, &r))
+	if (!join_set(ag, wonderland, &disk, others, two, &set) || !mw_rset_parse(&set, &r))
 	{
 		ldr_buf_free(&set);
 		ldr_set_error(err, err_size, "Can't read the files of the set %s from the disks",
@@ -470,16 +499,7 @@ static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
 		goto free_disks;
 	}
 
-	/* The program's own resources: for Wonderland the set more1, which
-	   has the game's text. */
-	if (wonderland)
-		have_shell = add_disk_file(&more, one, "more1", 1) &&
-			add_disk_file(&more, two, "more1", 2) &&
-			add_disk_file(&more, one, "more1", 3) && mw_rset_parse(&more, &shell);
-	else
-		have_shell = rset_from_disk(one, "all.rsc", &shell);
-	if (wonderland && !have_shell)
-		ldr_buf_free(&more);
+	have_shell = read_shell(wonderland, one, two, &shell);
 
 	ok = build_native_mag(&r, have_shell ? &shell : 0, ag->game, &mag, err, err_size);
 	if (ok)
