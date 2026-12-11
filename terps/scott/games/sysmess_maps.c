@@ -41,8 +41,15 @@ int MapSysRange(SysMessageType first, SysMessageType last, int src)
     return src + (int)last - (int)first + 1;
 }
 
+void SetSysTexts(const SysText *texts, size_t n)
+{
+    for (size_t i = 0; i < n; i++)
+        sys[texts[i].key] = texts[i].text;
+}
+
 /* The system message order shared by the C64 ports of Adventureland,
-   Secret Mission and the Mysterious Adventures. */
+   Secret Mission and the Mysterious Adventures. Claymorgue and Spider-Man
+   insert a few messages into it. */
 static const SysMessageType c64_sysmess_keys[] = {
     NORTH,
     SOUTH,
@@ -85,54 +92,40 @@ static const SysMessageType c64_sysmess_keys[] = {
     YOUVE_SOLVED_IT
 };
 
+/* A key of the C64 order above and the keys that a port has after it */
+typedef struct {
+    SysMessageType after;
+    int count;
+    SysMessageType inserted[2];
+} SysKeyInsertion;
+
+#define C64_KEY_COUNT (sizeof(c64_sysmess_keys) / sizeof(c64_sysmess_keys[0]))
+
+/* Map the system messages of a C64 port in the shared order with its n
+   insertions made */
+static void MapC64SysMessagesWith(const SysKeyInsertion *insertions, size_t n)
+{
+    SysMessageType keys[C64_KEY_COUNT + 8]; /* No port inserts more than 3 */
+    size_t count = 0;
+    for (size_t i = 0; i < C64_KEY_COUNT; i++) {
+        keys[count++] = c64_sysmess_keys[i];
+        for (size_t j = 0; j < n; j++) {
+            if (insertions[j].after != c64_sysmess_keys[i])
+                continue;
+            for (int k = 0; k < insertions[j].count && count < sizeof(keys) / sizeof(keys[0]); k++)
+                keys[count++] = insertions[j].inserted[k];
+        }
+    }
+    MapSysMessages(keys, count, 0);
+}
+
 void Spiderman64Sysmess(void)
 {
-    SysMessageType messagekey[] = {
-        NORTH,
-        SOUTH,
-        EAST,
-        WEST,
-        UP,
-        DOWN,
-        EXITS,
-        YOU_SEE,
-        YOU_ARE,
-        TOO_DARK_TO_SEE,
-        LIGHT_HAS_RUN_OUT,
-        LIGHT_RUNS_OUT_IN,
-        TURNS,
-        I_DONT_KNOW_HOW_TO,
-        SOMETHING,
-        I_DONT_KNOW_WHAT_A,
-        IS,
-        YOU_CANT_GO_THAT_WAY,
-        OK,
-        WHAT_NOW,
-        HUH,
-        YOU_HAVE_IT,
-        YOU_HAVENT_GOT_IT,
-        INVENTORY,
-        YOU_DONT_SEE_IT,
-        THATS_BEYOND_MY_POWER,
-        DANGEROUS_TO_MOVE_IN_DARK,
-        DIRECTION,
-        YOU_FELL_AND_BROKE_YOUR_NECK,
-        YOURE_CARRYING_TOO_MUCH,
-        IM_DEAD,
-        DROPPED,
-        TAKEN,
-        PLAY_AGAIN,
-        RESUME_A_SAVED_GAME,
-        IVE_STORED,
-        TREASURES,
-        ON_A_SCALE_THAT_RATES,
-        YOU_CANT_DO_THAT_YET,
-        I_DONT_UNDERSTAND,
-        NOTHING,
-        YOUVE_SOLVED_IT
+    static const SysKeyInsertion insertions[] = {
+        { HUH, 1, { YOU_HAVE_IT } },
+        { IM_DEAD, 2, { DROPPED, TAKEN } },
     };
-
-    MAP_SYS_MESSAGES(messagekey, 0);
+    MapC64SysMessagesWith(insertions, sizeof(insertions) / sizeof(insertions[0]));
 
     sys[I_DONT_KNOW_HOW_TO] = "I don't know how to \"";
     sys[SOMETHING] = "\" something. ";
@@ -209,50 +202,10 @@ void Adventureland64Sysmess(void)
 
 void Claymorgue64Sysmess(void)
 {
-    SysMessageType messagekey[] = {
-        NORTH,
-        SOUTH,
-        EAST,
-        WEST,
-        UP,
-        DOWN,
-        EXITS,
-        YOU_SEE,
-        YOU_ARE,
-        TOO_DARK_TO_SEE,
-        LIGHT_HAS_RUN_OUT,
-        LIGHT_RUNS_OUT_IN,
-        TURNS,
-        I_DONT_KNOW_HOW_TO,
-        SOMETHING,
-        I_DONT_KNOW_WHAT_A,
-        IS,
-        YOU_CANT_GO_THAT_WAY,
-        OK,
-        WHAT_NOW,
-        HUH,
-        YOU_HAVE_IT,
-        YOU_HAVENT_GOT_IT,
-        INVENTORY,
-        YOU_DONT_SEE_IT,
-        THATS_BEYOND_MY_POWER,
-        DANGEROUS_TO_MOVE_IN_DARK,
-        DIRECTION,
-        YOU_FELL_AND_BROKE_YOUR_NECK,
-        YOURE_CARRYING_TOO_MUCH,
-        IM_DEAD,
-        PLAY_AGAIN,
-        RESUME_A_SAVED_GAME,
-        IVE_STORED,
-        TREASURES,
-        ON_A_SCALE_THAT_RATES,
-        YOU_CANT_DO_THAT_YET,
-        I_DONT_UNDERSTAND,
-        NOTHING,
-        YOUVE_SOLVED_IT
+    static const SysKeyInsertion insertions[] = {
+        { HUH, 1, { YOU_HAVE_IT } },
     };
-
-    MAP_SYS_MESSAGES(messagekey, 0);
+    MapC64SysMessagesWith(insertions, sizeof(insertions) / sizeof(insertions[0]));
 
     sys[I_DONT_KNOW_HOW_TO] = "I don't know how to \"";
     sys[SOMETHING] = "\" something. ";
@@ -363,44 +316,47 @@ void ApplyUSSysmess(void)
         RTPISysmess();
 }
 
-void PerseusItalianSysmess(void)
-{
-    sys[YOU_ARE] = "Sono in ";
-    sys[YOU_SEE] = "\nQui posso vedere:\n";
-    sys[INVENTORY] = "Ho raccolto: ";
+static const SysText perseus_italian_texts[] = {
+    { YOU_ARE, "Sono in " },
+    { YOU_SEE, "\nQui posso vedere:\n" },
+    { INVENTORY, "Ho raccolto: " },
 
     /* The messages that the game does not have, with ' for an accent as in
        those that it has. It asks for Y or N itself, and the tape has
        "FILE ERRATO!!  Premi un tasto" and "<CARICAMENTO> ..Premi <ENTER>"
        for its own saved games. */
-    sys[HIT_ENTER] = "<Premi ENTER> ";
-    sys[YOU_HAVE_IT] = "Ce l'ho gia' ! ";
-    sys[NONE] = "Nessuna";
-    sys[NOTHING_HERE_TO_TAKE] = "Qui non c'e' niente da prendere. ";
-    sys[YOU_HAVE_NOTHING] = "Non ho niente da lasciare. ";
-    sys[LIGHT_GROWING_DIM] = "La mia luce si sta affievolendo. ";
-    sys[WHAT] = "Cosa ? ";
-    sys[YES] = "y";
-    sys[NO] = "n";
-    sys[ANSWER_YES_OR_NO] = "Rispondi Y o N.\n";
-    sys[ARE_YOU_SURE] = "Sei sicuro?(Y/N) ";
-    sys[MOVE_UNDONE] = "Mossa annullata. ";
-    sys[CANT_UNDO_ON_FIRST_TURN] = "Non si puo' annullare la prima mossa. ";
-    sys[NO_UNDO_STATES] = "Non ci sono altre mosse da annullare. ";
-    sys[SAVED] = "Gioco salvato. ";
-    sys[CANT_USE_ALL] = "Non puoi usare TUTTO con questo verbo. ";
-    sys[TRANSCRIPT_ON] = "La trascrizione e' ora attiva.\n";
-    sys[TRANSCRIPT_OFF] = "La trascrizione e' ora disattivata.\n";
-    sys[NO_TRANSCRIPT] = "Nessuna trascrizione in corso.\n";
-    sys[TRANSCRIPT_ALREADY] = "Una trascrizione e' gia' in corso.\n";
-    sys[FAILED_TRANSCRIPT] = "Impossibile creare il file di trascrizione. ";
-    sys[TRANSCRIPT_START] = "Inizio della trascrizione\n\n";
-    sys[TRANSCRIPT_END] = "\n\nFine della trascrizione\n";
-    sys[BAD_DATA] = "FILE ERRATO!! File di salvataggio non valido.\n";
-    sys[STATE_SAVED] = "Stato salvato.\n";
-    sys[STATE_RESTORED] = "Stato ripristinato.\n";
-    sys[NO_SAVED_STATE] = "Nessuno stato salvato.\n";
+    { HIT_ENTER, "<Premi ENTER> " },
+    { YOU_HAVE_IT, "Ce l'ho gia' ! " },
+    { NONE, "Nessuna" },
+    { NOTHING_HERE_TO_TAKE, "Qui non c'e' niente da prendere. " },
+    { YOU_HAVE_NOTHING, "Non ho niente da lasciare. " },
+    { LIGHT_GROWING_DIM, "La mia luce si sta affievolendo. " },
+    { WHAT, "Cosa ? " },
+    { YES, "y" },
+    { NO, "n" },
+    { ANSWER_YES_OR_NO, "Rispondi Y o N.\n" },
+    { ARE_YOU_SURE, "Sei sicuro?(Y/N) " },
+    { MOVE_UNDONE, "Mossa annullata. " },
+    { CANT_UNDO_ON_FIRST_TURN, "Non si puo' annullare la prima mossa. " },
+    { NO_UNDO_STATES, "Non ci sono altre mosse da annullare. " },
+    { SAVED, "Gioco salvato. " },
+    { CANT_USE_ALL, "Non puoi usare TUTTO con questo verbo. " },
+    { TRANSCRIPT_ON, "La trascrizione e' ora attiva.\n" },
+    { TRANSCRIPT_OFF, "La trascrizione e' ora disattivata.\n" },
+    { NO_TRANSCRIPT, "Nessuna trascrizione in corso.\n" },
+    { TRANSCRIPT_ALREADY, "Una trascrizione e' gia' in corso.\n" },
+    { FAILED_TRANSCRIPT, "Impossibile creare il file di trascrizione. " },
+    { TRANSCRIPT_START, "Inizio della trascrizione\n\n" },
+    { TRANSCRIPT_END, "\n\nFine della trascrizione\n" },
+    { BAD_DATA, "FILE ERRATO!! File di salvataggio non valido.\n" },
+    { STATE_SAVED, "Stato salvato.\n" },
+    { STATE_RESTORED, "Stato ripristinato.\n" },
+    { NO_SAVED_STATE, "Nessuno stato salvato.\n" },
+};
 
+void PerseusItalianSysmess(void)
+{
+    SET_SYS_TEXTS(perseus_italian_texts);
     SetParserLanguage(PARSER_ITALIAN);
 }
 

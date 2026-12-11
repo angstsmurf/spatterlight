@@ -28,6 +28,17 @@ int MapSysRange(SysMessageType first, SysMessageType last, int src);
 #define MAP_SYS_MESSAGES(keys, offset) \
     MapSysMessages((keys), sizeof(keys) / sizeof((keys)[0]), (offset))
 
+/* A text for a sys[] slot, for the translations the game files lack */
+typedef struct {
+    SysMessageType key;
+    const char *text;
+} SysText;
+
+void SetSysTexts(const SysText *texts, size_t n);
+
+#define SET_SYS_TEXTS(texts) \
+    SetSysTexts((texts), sizeof(texts) / sizeof((texts)[0]))
+
 void Spiderman64Sysmess(void);
 void SpidermanAtari8Sysmess(void);
 void Adventureland64Sysmess(void);

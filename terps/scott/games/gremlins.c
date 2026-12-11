@@ -246,39 +246,44 @@ void GremlinsLook(void)
     }
 }
 
+/* German for the messages that the game lacks or gets wrong */
+static const SysText german_texts[] = {
+    { I_DONT_KNOW_HOW_TO, "Ich weiss nicht, wie man etwas \"" },
+    { SOMETHING, "\" macht. " },
+    { I_DONT_KNOW_WHAT_A, "\"" },
+    { IS, "\" kenne ich nicht. " },
+    { YES, "Ja" },
+    { NO, "Nein" },
+    { ANSWER_YES_OR_NO, "Antworte Ja oder Nein.\n" },
+    { I_DONT_UNDERSTAND, "Ich verstehe nicht. " },
+    { ARE_YOU_SURE, "Sind Sie sicher? " },
+    { NOTHING_HERE_TO_TAKE, "Hier gibt es nichts zu nehmen. " },
+    { YOU_HAVE_NOTHING, "Ich trage nichts. " },
+    { MOVE_UNDONE, "Verschieben rueckgaengig gemacht. " },
+    { CANT_UNDO_ON_FIRST_TURN, "Sie koennen die erste Runde nicht rueckgaengig machen. " },
+    { NO_UNDO_STATES, "Keine rueckgaengig-Zustaende mehr gespeichert. " },
+    { SAVED, "Spiel gespeichert. " },
+    { CANT_USE_ALL, "Sie koennen ALLES nicht mit diesem Verb verwenden. " },
+    { TRANSCRIPT_ON, "Das Transkript ist jetzt eingeschaltet. " },
+    { TRANSCRIPT_OFF, "Das Transkript ist jetzt deaktiviert. " },
+    { NO_TRANSCRIPT, "Es wird kein Transkript ausgefuehrt. " },
+    { TRANSCRIPT_ALREADY, "Ein Transkript laeuft bereits. " },
+    { FAILED_TRANSCRIPT, "Transkriptdatei konnte nicht erstellt werden. " },
+    { TRANSCRIPT_START, "Beginn eines Transkripts.\n\n" },
+    { TRANSCRIPT_END, "\n\nEnde eines Transkripts.\n" },
+    { BAD_DATA, "SCHLECHTE DATEN! Ungueltige Speicherdatei.\n" },
+    { STATE_SAVED, "Zustand speichern.\n" },
+    { NO_SAVED_STATE, "Es ist kein gespeicherter Zustand vorhanden.\n" },
+    { STATE_RESTORED, "Zustand wiederhergestellt.\n" },
+
+    { YOU_ARE, "Ich bin " },
+    /* The tape has "Ausgaenge:", without the space that the disk has */
+    { EXITS, "Ausgaenge: " },
+};
+
 static void FillInGermanSystemMessages(void)
 {
-    sys[I_DONT_KNOW_HOW_TO] = "Ich weiss nicht, wie man etwas \"";
-    sys[SOMETHING] = "\" macht. ";
-    sys[I_DONT_KNOW_WHAT_A] = "\"";
-    sys[IS] = "\" kenne ich nicht. ";
-    sys[YES] = "Ja";
-    sys[NO] = "Nein";
-    sys[ANSWER_YES_OR_NO] = "Antworte Ja oder Nein.\n";
-    sys[I_DONT_UNDERSTAND] = "Ich verstehe nicht. ";
-    sys[ARE_YOU_SURE] = "Sind Sie sicher? ";
-    sys[NOTHING_HERE_TO_TAKE] = "Hier gibt es nichts zu nehmen. ";
-    sys[YOU_HAVE_NOTHING] = "Ich trage nichts. ";
-    sys[MOVE_UNDONE] = "Verschieben rueckgaengig gemacht. ";
-    sys[CANT_UNDO_ON_FIRST_TURN] = "Sie koennen die erste Runde nicht rueckgaengig machen. ";
-    sys[NO_UNDO_STATES] = "Keine rueckgaengig-Zustaende mehr gespeichert. ";
-    sys[SAVED] = "Spiel gespeichert. ";
-    sys[CANT_USE_ALL] = "Sie koennen ALLES nicht mit diesem Verb verwenden. ";
-    sys[TRANSCRIPT_ON] = "Das Transkript ist jetzt eingeschaltet. ";
-    sys[TRANSCRIPT_OFF] = "Das Transkript ist jetzt deaktiviert. ";
-    sys[NO_TRANSCRIPT] = "Es wird kein Transkript ausgefuehrt. ";
-    sys[TRANSCRIPT_ALREADY] = "Ein Transkript laeuft bereits. ";
-    sys[FAILED_TRANSCRIPT] = "Transkriptdatei konnte nicht erstellt werden. ";
-    sys[TRANSCRIPT_START] = "Beginn eines Transkripts.\n\n";
-    sys[TRANSCRIPT_END] = "\n\nEnde eines Transkripts.\n";
-    sys[BAD_DATA] = "SCHLECHTE DATEN! Ungueltige Speicherdatei.\n";
-    sys[STATE_SAVED] = "Zustand speichern.\n";
-    sys[NO_SAVED_STATE] = "Es ist kein gespeicherter Zustand vorhanden.\n";
-    sys[STATE_RESTORED] = "Zustand wiederhergestellt.\n";
-
-    sys[YOU_ARE] = "Ich bin ";
-    /* The tape has "Ausgaenge:", without the space that the disk has */
-    sys[EXITS] = "Ausgaenge: ";
+    SET_SYS_TEXTS(german_texts);
 
     /* The empty pool was left in Spanish, "Piscina vacia" */
     ReplaceItemText(&Items[ITEM_EMPTY_POOL], "Leeres Schwimmbad");
@@ -349,35 +354,40 @@ void LoadExtraGermanGremlinsData(void)
     FillInGermanSystemMessages();
 }
 
+/* Spanish for the messages that the game lacks or gets wrong */
+static const SysText spanish_texts[] = {
+    { YES, "s}" },
+    { NO, "no" },
+    { ANSWER_YES_OR_NO, "Contesta s} o no.\n" },
+    { I_DONT_KNOW_WHAT_A, "No s\x84 qu\x84 es un \"" },
+    { IS, "\". " },
+    { I_DONT_KNOW_HOW_TO, "No s\x84 c|mo \"" },
+    { SOMETHING, "\" algo. " },
+    { ARE_YOU_SURE, "\x83\x45stas segura? " },
+    { NOTHING_HERE_TO_TAKE, "No hay nada aqu} para tomar. " },
+    { YOU_HAVE_NOTHING, "No llevo nada. " },
+    { MOVE_UNDONE, "Deshacer. " },
+    { CANT_UNDO_ON_FIRST_TURN, "No se puede deshacer en el primer turno. " },
+    { NO_UNDO_STATES, "No hay m{s estados de deshacer disponibles. " },
+    { SAVED, "Juego guardado. " },
+    { CANT_USE_ALL, "No puedes usar TODO con este verbo. " },
+    { TRANSCRIPT_ON, "Transcripci|n en. " },
+    { TRANSCRIPT_OFF, "Transcripci|n desactivada. " },
+    { NO_TRANSCRIPT, "No se est{ ejecutando ninguna transcripci|n. " },
+    { TRANSCRIPT_ALREADY, "Ya se est{ ejecutando una transcripci|n. " },
+    { FAILED_TRANSCRIPT, "No se pudo crear el archivo de transcripci|n. " },
+    { TRANSCRIPT_START, "Comienzo de una transcripci|n.\n\n" },
+    { TRANSCRIPT_END, "\n\nFin de una transcripci|n.\n" },
+    { BAD_DATA, "\x80MALOS DATOS! Guardar archivo no v{lido.\n" },
+    { STATE_SAVED, "Estado guardado.\n" },
+    { NO_SAVED_STATE, "No existe ning\x85n estado guardado.\n" },
+    { STATE_RESTORED, "Estado restaurado.\n" },
+};
+
 static void LoadCommonSpanishGremlinsData(void)
 {
     sys[WHAT] = sys[HUH];
-    sys[YES] = "s}";
-    sys[NO] = "no";
-    sys[ANSWER_YES_OR_NO] = "Contesta s} o no.\n";
-    sys[I_DONT_KNOW_WHAT_A] = "No s\x84 qu\x84 es un \"";
-    sys[IS] = "\". ";
-    sys[I_DONT_KNOW_HOW_TO] = "No s\x84 c|mo \"";
-    sys[SOMETHING] = "\" algo. ";
-    sys[ARE_YOU_SURE] = "\x83\x45stas segura? ";
-    sys[NOTHING_HERE_TO_TAKE] = "No hay nada aqu} para tomar. ";
-    sys[YOU_HAVE_NOTHING] = "No llevo nada. ";
-    sys[MOVE_UNDONE] = "Deshacer. ";
-    sys[CANT_UNDO_ON_FIRST_TURN] = "No se puede deshacer en el primer turno. ";
-    sys[NO_UNDO_STATES] = "No hay m{s estados de deshacer disponibles. ";
-    sys[SAVED] = "Juego guardado. ";
-    sys[CANT_USE_ALL] = "No puedes usar TODO con este verbo. ";
-    sys[TRANSCRIPT_ON] = "Transcripci|n en. ";
-    sys[TRANSCRIPT_OFF] = "Transcripci|n desactivada. ";
-    sys[NO_TRANSCRIPT] = "No se est{ ejecutando ninguna transcripci|n. ";
-    sys[TRANSCRIPT_ALREADY] = "Ya se est{ ejecutando una transcripci|n. ";
-    sys[FAILED_TRANSCRIPT] = "No se pudo crear el archivo de transcripci|n. ";
-    sys[TRANSCRIPT_START] = "Comienzo de una transcripci|n.\n\n";
-    sys[TRANSCRIPT_END] = "\n\nFin de una transcripci|n.\n";
-    sys[BAD_DATA] = "\x80MALOS DATOS! Guardar archivo no v{lido.\n";
-    sys[STATE_SAVED] = "Estado guardado.\n";
-    sys[NO_SAVED_STATE] = "No existe ning\x85n estado guardado.\n";
-    sys[STATE_RESTORED] = "Estado restaurado.\n";
+    SET_SYS_TEXTS(spanish_texts);
 
     SetParserLanguage(PARSER_SPANISH);
 }
