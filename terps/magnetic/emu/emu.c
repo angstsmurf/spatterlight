@@ -613,14 +613,7 @@ static void do_cmp(void)
 	type8 *tmp;
 
 	tmp = arg1;
-	tmparg[0] = arg1[0];
-	if (opsize != 0)
-		tmparg[1] = arg1[1];
-	if (opsize == 2)
-	{
-		tmparg[2] = arg1[2];
-		tmparg[3] = arg1[3];
-	}
+	memcpy(tmparg, arg1, opsize == 2 ? 4 : opsize ? 2 : 1);
 	arg1 = tmparg;
 	quick_flag = 0;
 	do_sub(0);
@@ -713,68 +706,61 @@ static void check_lea(void)
 
 /* [33cc] */
 
+/* MOVEM: the mask has bit 0 for A7 to bit 15 for D0, and the registers
+   go to memory as their bits come. */
 static void check_movem(void)
 {
-	type8 l1c;
+	type16 mask, i;
 
 	LOG(("movem"));
 	set_info((type8)(byte2 - 0x40));
 	read_word();
-	for (l1c = 0; l1c < 8; l1c++)
+	mask = (type16)(byte1 << 8 | byte2);
+	for (i = 0; i < 16; i++)
 	{
-		if (byte2 & 1 << l1c)
+		if (mask & 1 << i)
 		{
 			set_arg1();
-			if (opsize == 2)
-				write_l(arg1, read_reg(REG_A7 - l1c, SIZE_LONG));
-			if (opsize == 1)
-				write_w(arg1, (type16)read_reg(REG_A7 - l1c, SIZE_WORD));
-		}
-	}
-	for (l1c = 0; l1c < 8; l1c++)
-	{
-		if (byte1 & 1 << l1c)
-		{
-			set_arg1();
-			if (opsize == 2)
-				write_l(arg1, read_reg(REG_D7 - l1c, SIZE_LONG));
-			if (opsize == 1)
-				write_w(arg1, (type16)read_reg(REG_D7 - l1c, SIZE_WORD));
+			arg_write(arg1, opsize, read_reg(REG_A7 - i, opsize));
 		}
 	}
 }
 
 /* [3357] */
 
+/* MOVEM from memory: the mask has bit 0 for D0 to bit 15 for A7. */
 static void check_movem2(void)
 {
-	type8 l1c;
+	type16 mask, i;
 
 	LOG(("movem (2)"));
 	set_info((type8)(byte2 - 0x40));
 	read_word();
-	for (l1c = 0; l1c < 8; l1c++)
+	mask = (type16)(byte1 << 8 | byte2);
+	for (i = 0; i < 16; i++)
 	{
-		if (byte2 & 1 << l1c)
+		if (mask & 1 << i)
 		{
 			set_arg1();
-			if (opsize == 2)
-				write_reg(l1c, SIZE_LONG, read_l(arg1));
-			if (opsize == 1)
-				write_reg(l1c, SIZE_WORD, read_w(arg1));
+			write_reg(REG_D0 + i, opsize, arg_read(arg1, opsize));
 		}
 	}
-	for (l1c = 0; l1c < 8; l1c++)
-	{
-		if (byte1 & 1 << l1c)
-		{
-			set_arg1();
-			if (opsize == 2)
-				write_reg(REG_A0 + l1c, SIZE_LONG, read_l(arg1));
-			if (opsize == 1)
-				write_reg(REG_A0 + l1c, SIZE_WORD, read_w(arg1));
-		}
-	}
+}
+
+/* The condition codes as the low bits of the CCR: C 1, V 2, Z 4, N 8. Each
+   flag is 0 or 0xff. */
+static type8 ccr_get(void)
+{
+	return (type8)((emu_cpu.cflag & 0x01) | (emu_cpu.vflag & 0x02) |
+		(emu_cpu.zflag & 0x04) | (emu_cpu.nflag & 0x08));
+}
+
+static void ccr_set(type8 bits)
+{
+	emu_cpu.cflag = bits & 0x01 ? 0xff : 0;
+	emu_cpu.vflag = bits & 0x02 ? 0xff : 0;
+	emu_cpu.zflag = bits & 0x04 ? 0xff : 0;
+	emu_cpu.nflag = bits & 0x08 ? 0xff : 0;
 }
 
 /* The instructions, in groups by the high four bits of the first byte of
@@ -795,14 +781,7 @@ static void ops_00_0f(void)
 				/* OR immediate to CCR (30D9) */
 				read_word();
 				LOG(("or_ccr #%.2x", byte2));
-				if (byte2 & 0x01)
-					emu_cpu.cflag = 0xff;
-				if (byte2 & 0x02)
-					emu_cpu.vflag = 0xff;
-				if (byte2 & 0x04)
-					emu_cpu.zflag = 0xff;
-				if (byte2 & 0x08)
-					emu_cpu.nflag = 0xff;
+				ccr_set(ccr_get() | byte2);
 			}
 			else
 			{
@@ -824,14 +803,7 @@ static void ops_00_0f(void)
 				/* AND immediate to CCR */
 				read_word();
 				LOG(("and_ccr #%.2x", byte2));
-				if (!(byte2 & 0x01))
-					emu_cpu.cflag = 0;
-				if (!(byte2 & 0x02))
-					emu_cpu.vflag = 0;
-				if (!(byte2 & 0x04))
-					emu_cpu.zflag = 0;
-				if (!(byte2 & 0x08))
-					emu_cpu.nflag = 0;
+				ccr_set(ccr_get() & byte2);
 			}
 			else
 			{
@@ -891,14 +863,7 @@ static void ops_00_0f(void)
 				/* EOR immediate to CCR */
 				read_word();
 				LOG(("eor_ccr #%.2X", byte2));
-				if (byte2 & 0x01)
-					emu_cpu.cflag ^= 0xff;
-				if (byte2 & 0x02)
-					emu_cpu.vflag ^= 0xff;
-				if (byte2 & 0x04)
-					emu_cpu.zflag ^= 0xff;
-				if (byte2 & 0x08)
-					emu_cpu.nflag ^= 0xff;
+				ccr_set(ccr_get() ^ byte2);
 			}
 			else
 			{
@@ -934,82 +899,21 @@ static void ops_00_0f(void)
 	}
 }
 
-/* 10-1F [3327] MOVE.B */
-static void ops_10_1f(void)
+/* 10-3F [32d1] [3327] MOVE.B, MOVE.L and MOVE.W: the size is in the high
+   four bits of byte1 (1, 2, 3), set_info()'s in its bits 6-7. */
+static void op_move(void)
 {
-	type8 l1c;
+	static const type8 size_bits[4] = { 0, 0x00, 0x80, 0x40 };
+	type8 size = size_bits[byte1 >> 4], l1c;
 
-	switch (byte1 >> 1)
-	{
-	case 0x08: case 0x09: case 0x0a: case 0x0b:
-	case 0x0c: case 0x0d: case 0x0e: case 0x0f:
-
-		LOG(("move.b"));
-		set_info((type8)(byte2 & 0x3f));
-		set_arg1();
-		swap_args();
-		l1c = (byte1 >> 1 & 0x07) | (byte2 >> 3 & 0x18) | (byte1 << 5 & 0x20);
-		set_info(l1c);
-		set_arg1();
-		do_move();
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
-		break;
-	}
-}
-
-/* 20-2F [32d1] MOVE.L */
-static void ops_20_2f(void)
-{
-	type8 l1c;
-
-	switch (byte1 >> 1)
-	{
-	case 0x10: case 0x11: case 0x12: case 0x13:
-	case 0x14: case 0x15: case 0x16: case 0x17:
-
-		LOG(("move.l"));
-		set_info((type8)((byte2 & 0x3f) | 0x80));
-		set_arg1();
-		swap_args();
-		l1c = (byte1 >> 1 & 0x07) | (byte2 >> 3 & 0x18) | (byte1 << 5 & 0x20);
-		set_info((type8)(l1c | 0x80));
-		set_arg1();
-		do_move();
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
-		break;
-	}
-}
-
-/* 30-3F [3327] MOVE.W */
-static void ops_30_3f(void)
-{
-	type8 l1c;
-
-	switch (byte1 >> 1)
-	{
-	case 0x18: case 0x19: case 0x1a: case 0x1b:
-	case 0x1c: case 0x1d: case 0x1e: case 0x1f:
-
-		LOG(("move.w"));
-		set_info((type8)((byte2 & 0x3f) | 0x40));
-		set_arg1();
-		swap_args();
-		l1c = (byte1 >> 1 & 0x07) | (byte2 >> 3 & 0x18) | (byte1 << 5 & 0x20);
-		set_info((type8)(l1c | 0x40));
-		set_arg1();
-		do_move();
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
-		break;
-	}
+	LOG(("%s", size == 0x00 ? "move.b" : size == 0x80 ? "move.l" : "move.w"));
+	set_info((type8)((byte2 & 0x3f) | size));
+	set_arg1();
+	swap_args();
+	l1c = (byte1 >> 1 & 0x07) | (byte2 >> 3 & 0x18) | (byte1 << 5 & 0x20);
+	set_info((type8)(l1c | size));
+	set_arg1();
+	do_move();
 }
 
 /* 40-4F various commands */
@@ -1028,18 +932,10 @@ static void op_clr(void)
 static void op_move_ccr(void)
 {
 	LOG(("move_ccr"));
-	emu_cpu.zflag = emu_cpu.nflag = emu_cpu.cflag = emu_cpu.vflag = 0;
 	set_info((type8)(byte2 & 0x7f));
 	set_arg1();
 	byte2 = arg1[1];
-	if (byte2 & 0x01)
-		emu_cpu.cflag = 0xff;
-	if (byte2 & 0x02)
-		emu_cpu.vflag = 0xff;
-	if (byte2 & 0x04)
-		emu_cpu.zflag = 0xff;
-	if (byte2 & 0x08)
-		emu_cpu.nflag = 0xff;
+	ccr_set(byte2);
 }
 
 static void op_neg(void)
@@ -1244,7 +1140,8 @@ static void ops_50_5f(void)
 				LOG(("dbcc"));
 				if (condition(byte1) == 0)
 				{
-					arg1 = (arg1 - (type8 *) emu_cpu.areg) + (type8 *) emu_cpu.dreg - 1;
+					/* The counter is the low word of Dn, n as for An */
+					arg1 = reg_align((type8 *) &emu_cpu.dreg[regnr], SIZE_WORD);
 					write_w(arg1, (type16)(read_w(arg1) - 1));
 					if (read_w(arg1) != 0xffff)
 						branch(0);
@@ -1478,10 +1375,6 @@ static void ops_a0_af(void)
 
 	case 0x55:
 		check_movem2();
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
 		break;
 	}
 }
@@ -1742,53 +1635,42 @@ static void ops_f0_ff(void)
 {
 	type16 ptr;
 
-	switch (byte1 >> 1)
+	if (emu_game.version == 0)
 	{
-	case 0x78: case 0x79: case 0x7a: case 0x7b:
-	case 0x7c: case 0x7d: case 0x7e: case 0x7f:
-
-		if (emu_game.version == 0)
+		/* hardcoded jump */
+		char_out((type8)read_reg(REG_D1, SIZE_BYTE));
+	}
+	else if (emu_game.version == 1)
+	{
+		/* single programmable shortcut */
+		push(emu_cpu.pc);
+		emu_cpu.pc = emu_game.fl_sub;
+	}
+	else
+	{
+		/* programmable shortcuts from table */
+		LOG(("LINK: %.2X,%.2X", byte1, byte2));
+		ptr = (byte1 & 7) << 8 | byte2;
+		if (ptr >= emu_game.fl_size)
 		{
-			/* hardcoded jump */
-			char_out((type8)read_reg(REG_D1, SIZE_BYTE));
-		}
-		else if (emu_game.version == 1)
-		{
-			/* single programmable shortcut */
-			push(emu_cpu.pc);
-			emu_cpu.pc = emu_game.fl_sub;
+			if ((byte1 & 8) == 0)
+				push(emu_cpu.pc);
+			ptr = byte1 << 8 | byte2 | 0x0800;
+			ptr = emu_game.fl_tab + 2 * (ptr ^ 0xffff);
+			emu_cpu.pc = (type32) ptr + (type16s) read_w(effective(ptr));
 		}
 		else
 		{
-			/* programmable shortcuts from table */
-			LOG(("LINK: %.2X,%.2X", byte1, byte2));
-			ptr = (byte1 & 7) << 8 | byte2;
-			if (ptr >= emu_game.fl_size)
-			{
-				if ((byte1 & 8) == 0)
-					push(emu_cpu.pc);
-				ptr = byte1 << 8 | byte2 | 0x0800;
-				ptr = emu_game.fl_tab + 2 * (ptr ^ 0xffff);
-				emu_cpu.pc = (type32) ptr + (type16s) read_w(effective(ptr));
-			}
-			else
-			{
-				push(emu_cpu.pc);
-				emu_cpu.pc = emu_game.fl_sub;
-			}
+			push(emu_cpu.pc);
+			emu_cpu.pc = emu_game.fl_sub;
 		}
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
-		break;
 	}
 }
 
 /* The groups by the high four bits of the first byte. */
 static void (*const ops[16])(void) =
 {
-	ops_00_0f, ops_10_1f, ops_20_2f, ops_30_3f,
+	ops_00_0f, op_move, op_move, op_move,
 	ops_40_4f, ops_50_5f, ops_60_6f, ops_70_7f,
 	ops_80_8f, ops_90_9f, ops_a0_af, ops_b0_bf,
 	ops_c0_cf, ops_d0_df, ops_e0_ef, ops_f0_ff
