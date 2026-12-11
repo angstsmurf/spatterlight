@@ -104,7 +104,7 @@ README with its capture recipe.
       - `seas_zx/cave.scene`: the same direct-overlay case in v4 (the
         underwater cave). The original is poked there (`!hwpoke`); the
         interpreter walks, which takes three battles — the scene build defines
-        `AUTOWIN`. That walk found `draw_border()` looping four billion times
+        `AUTOWIN`. That walk found `DrawBorder()` looping four billion times
         on a battle window without rows (fixed).
 - **Every picture of Seas of Blood**, `seas_pictures_zx/` (124 scenes) and
       `seas_pictures_c64/` (123), written by `seas_scenes.py`: every room as
