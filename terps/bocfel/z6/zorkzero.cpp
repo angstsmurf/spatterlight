@@ -141,10 +141,6 @@ static bool should_show_map_note = false;
 static float map_entry_imagescalex = 0;
 static float map_entry_imagescaley = 0;
 
-// Tracks how many times z0_update_colors has been called (used to detect
-// first call for initial colour setup)
-static int number_of_update_color_calls = 0;
-
 // Addresses and numbers from the story file (see the finders in
 // entrypoints_zorkzero.cpp).
 ZorkGlobals zg;
@@ -185,26 +181,6 @@ static bool is_zorkzero_fullscreen_picture(int pic) {
         || pic == zorkzero_encyclopedia_border
         || pic == zorkzero_map_border
         || (is_zorkzero_rebus_image(pic) && screenmode == MODE_NORMAL);
-}
-
-// Checks if the given picture is a Peggleboz UI button (restart, show moves,
-// exit). Only returns true when the current game mode is Peggleboz.
-static bool is_zorkzero_peggleboz_box_image(int pic) {
-    uint16_t CURRENT_SPLIT = get_global(zg.CURRENT_SPLIT);
-
-    if (CURRENT_SPLIT != PBOZ_SPLIT)
-        return false;
-
-    switch(pic) {
-        case SHOW_MOVES_BOX:
-        case RESTART_BOX:
-        case DIM_RESTART_BOX:
-        case DIM_SHOW_MOVES_BOX:
-        case EXIT_BOX:
-            return true;
-        default:
-            return false;
-    }
 }
 
 #pragma mark - Status Line Utilities
@@ -435,9 +411,7 @@ void DISPLAY_BORDER(BorderType border) {
     // map, etc.), hide it and cancel any pending input on it before
     // switching to the background graphics window where borders live.
     if (current_graphics_buf_win == graphics_fg_glk) {
-        win_sizewin(graphics_fg_glk->peer, 0, 0, 0, 0);
-        glk_cancel_char_event(graphics_fg_glk);
-        current_graphics_buf_win = graphics_bg_glk;
+        v6_hide_front_graphics_window();
 
         // Drawing a normal room border means we've left the fullscreen
         // map/slideshow. screenmode is C++-only state that those paths set
@@ -575,11 +549,8 @@ void z0_leave_stale_map_for_line_input(void) {
     }
 
     if (screenmode == MODE_MAP) {
-        if (current_graphics_buf_win == graphics_fg_glk && graphics_fg_glk != nullptr) {
-            win_sizewin(graphics_fg_glk->peer, 0, 0, 0, 0);
-            glk_cancel_mouse_event(graphics_fg_glk);
-            current_graphics_buf_win = graphics_bg_glk;
-        }
+        if (current_graphics_buf_win == graphics_fg_glk && graphics_fg_glk != nullptr)
+            v6_hide_front_graphics_window();
         screenmode = MODE_NORMAL;
     }
 }
@@ -963,11 +934,27 @@ static void set_text_colour_hints(void) {
     glk_stylehint_set(wintype_TextBuffer, style_Normal, stylehint_BackColor, user_selected_background);
 }
 
+// Whether the player has asked for a black-and-white graphics format to be
+// colorized.
+static bool colorized_bw(void) {
+    return gli_z6_colorize &&
+        (gli_z6_graphics == kGraphicsTypeCGA || gli_z6_graphics == kGraphicsTypeMacBW);
+}
+
 // Whether the text colour hints are ours to set: not when the player has
 // turned game styles off, nor when a black-and-white format is colorized.
 static bool text_colour_hints_follow_player(void) {
-    return gli_enable_styles && !(gli_z6_colorize &&
-        (gli_z6_graphics == kGraphicsTypeCGA || gli_z6_graphics == kGraphicsTypeMacBW));
+    return gli_enable_styles && !colorized_bw();
+}
+
+// Keeps DEFAULT-FG and DEFAULT-BG at 1, "the default colour" (see
+// z0_update_colors). Early revisions such as r343 have neither global; the
+// finder then leaves the indices at 0, and global 0 must not be written.
+static void pin_default_colour_globals(void) {
+    if (zg.DEFAULT_FG != 0)
+        set_global(zg.DEFAULT_FG, DEFAULT_COLOUR);
+    if (zg.DEFAULT_BG != 0)
+        set_global(zg.DEFAULT_BG, DEFAULT_COLOUR);
 }
 
 // Configures foreground and background colours based on the current interpreter
@@ -981,8 +968,10 @@ static bool text_colour_hints_follow_player(void) {
 // Also handles colour availability constraints when switching platforms,
 // and updates Glk style hints for all text window types.
 void z0_update_colors(void) {
-    // Count calls so the first-call default-colour reset below fires once.
-    number_of_update_color_calls++;
+    // The default-colour reset below happens on the first call only.
+    static bool first_call = true;
+    bool is_first_call = first_call;
+    first_call = false;
 
     uint16_t default_fg = get_global(zg.DEFAULT_FG);
     uint16_t default_bg = get_global(zg.DEFAULT_BG);
@@ -1043,10 +1032,7 @@ void z0_update_colors(void) {
     // DEFAULT-FG/DEFAULT-BG (and their DEFAULT-COLORS routine) do not exist in
     // early revisions such as r343; their finder leaves the indices at 0.
     // Guard the writes so we don't clobber global 0 every time colours update.
-    if (zg.DEFAULT_FG != 0)
-        set_global(zg.DEFAULT_FG, DEFAULT_COLOUR);
-    if (zg.DEFAULT_BG != 0)
-        set_global(zg.DEFAULT_BG, DEFAULT_COLOUR);
+    pin_default_colour_globals();
 
     if (graphics_type == kGraphicsTypeApple2) { // Only default colours are allowed with Apple II graphics
         current_fg = WHITE_COLOUR;
@@ -1060,7 +1046,7 @@ void z0_update_colors(void) {
         }
     }
 
-    if (number_of_update_color_calls == 1 && !(options.int_number != INTERP_MACINTOSH && graphics_type == kGraphicsTypeMacBW)) {
+    if (is_first_call && !(options.int_number != INTERP_MACINTOSH && graphics_type == kGraphicsTypeMacBW)) {
         current_fg = 1;
         current_bg = 1;
     }
@@ -1068,13 +1054,10 @@ void z0_update_colors(void) {
     set_global(fg_global_idx, current_fg);
     set_global(bg_global_idx, current_bg);
 
-    bool colorized_bw = (gli_z6_colorize &&
-                         (gli_z6_graphics == kGraphicsTypeCGA || gli_z6_graphics == kGraphicsTypeMacBW));
-
     // When gli_enable_styles is true, all Spatterlight colour settings (gfgcol,
     // gbgcol) are ignored
 
-    if (gli_enable_styles && !colorized_bw) {
+    if (text_colour_hints_follow_player()) {
         update_user_defined_colours();
         set_text_colour_hints();
     } else {
@@ -1082,7 +1065,7 @@ void z0_update_colors(void) {
         user_selected_background = gbgcol;
     }
 
-    if (colorized_bw) {
+    if (colorized_bw()) {
         update_monochrome_colours();
     }
 }
@@ -1211,8 +1194,8 @@ void update_blink_coordinates(uint16_t x, uint16_t y) {
     // updates below target the BLINK frame's Y/X locals and are correct either
     // way.
     if (zg.BLINK_TBL != 0) {
-        store_word(get_global(zg.BLINK_TBL) + 3 * 2, y);
-        store_word(get_global(zg.BLINK_TBL) + 4 * 2, x);
+        store_word(get_global(zg.BLINK_TBL) + BLINK_TBL_Y, y);
+        store_word(get_global(zg.BLINK_TBL) + BLINK_TBL_X, x);
     }
 
     store_variable(3, y);
@@ -1395,6 +1378,19 @@ static void redraw_map_on_resize(void) {
     }
 }
 
+// The Apple II title picture sits on this blue; the others on black.
+static const glui32 kAppleIITitleBackground = 0x101B9C;
+
+// Draws the title picture, centred, as large as fits, on its own background
+// colour, then sets the window's background back to the user's for the
+// screens that follow.
+static void draw_title_screen(void) {
+    winid_t win = current_graphics_buf_win;
+    v6_clear_window_to(win, graphics_type == kGraphicsTypeApple2 ? kAppleIITitleBackground : 0);
+    draw_centered_title_image(zorkzero_title_image);
+    glk_window_set_background_color(win, user_selected_background);
+}
+
 // Redraws a full-screen picture at the new size. Returns true if nothing
 // more needs to be done.
 static bool redraw_slideshow_on_resize(void) {
@@ -1405,9 +1401,7 @@ static bool redraw_slideshow_on_resize(void) {
         draw_encyclopedia();
         return true;
     } else if (current_picture == zorkzero_title_image) {
-        glk_window_set_background_color(graphics_fg_glk, graphics_type == kGraphicsTypeApple2 ? 0x101B9C : 0);
-        glk_window_clear(graphics_fg_glk);
-        draw_centered_title_image(current_picture);
+        draw_title_screen();
     } else if (is_zorkzero_rebus_image(current_picture)) {
         draw_centered_title_image(current_picture);
         return true;
@@ -1595,10 +1589,7 @@ void z0_update_after_autorestore(void) {
     // restore had pushed the platform defaults into these globals carries the
     // stale values, and the game paints the bordered status line with
     // <COLOR ,DEFAULT-FG ,DEFAULT-BG> on the next border change.
-    if (zg.DEFAULT_FG != 0)
-        set_global(zg.DEFAULT_FG, DEFAULT_COLOUR);
-    if (zg.DEFAULT_BG != 0)
-        set_global(zg.DEFAULT_BG, DEFAULT_COLOUR);
+    pin_default_colour_globals();
 
     v6_set_window_colors_from_globals();
 
@@ -1711,10 +1702,7 @@ static void display_fullscreen_picture(int x, int y) {
     }
 
     if (current_picture == zorkzero_title_image) {
-        glk_window_set_background_color(graphics_fg_glk, graphics_type == kGraphicsTypeApple2 ? 0x101B9C : 0);
-        glk_window_clear(current_graphics_buf_win);
-        draw_centered_title_image(current_picture);
-        glk_window_set_background_color(graphics_fg_glk, user_selected_background);
+        draw_title_screen();
         v6_describe_fullscreen_image(z0_fullscreen_image_description(zorkzero_title_image));
         return;
     }
@@ -1764,10 +1752,8 @@ bool z0_display_picture(int x, int y, Window *win) {
 
     // Peggleboz UI buttons (Restart, Show Moves, Exit) have their own
     // helper.
-    if (is_zorkzero_peggleboz_box_image(current_picture)) {
-        z0_draw_peggleboz_box_image(current_picture);
+    if (z0_draw_peggleboz_box_image(current_picture))
         return true;
-    }
 
     // Fullscreen images: title screen, encyclopedia border, map border,
     // and the first rebus draw of a session each take over the foreground
@@ -1820,8 +1806,7 @@ bool z0_display_picture(int x, int y, Window *win) {
 
 // Z-machine entry point: resets colour globals to 1 (meaning "use default").
 void DEFAULT_COLORS(void) {
-    set_global(zg.DEFAULT_FG, 1);
-    set_global(zg.DEFAULT_BG, 1);
+    pin_default_colour_globals();
 }
 
 // Saves Zork Zero's window tags into the library state structure for

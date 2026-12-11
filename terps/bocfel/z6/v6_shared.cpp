@@ -41,6 +41,7 @@
 #include "zorkzero.hpp"
 
 #include "v6_shared.hpp"
+#include "v6_windows.hpp"
 
 #pragma mark - Margin Image Tracking
 
@@ -106,6 +107,19 @@ void print_right_justified_number(int number) {
     glk_put_string(str);
 }
 
+#pragma mark - Mouse Click
+
+// The position of the last mouse click, as the interpreter stores it in the
+// header extension table: words 1 and 2, 1-based. Either pointer may be
+// null. Each caller makes its own adjustment (most subtract 1; the Fanucci
+// hit boxes in within() must not).
+void v6_mouse_click(int16_t *x, int16_t *y) {
+    if (x != nullptr)
+        *x = word(header.extension_table + 2);
+    if (y != nullptr)
+        *y = word(header.extension_table + 4);
+}
+
 #pragma mark - Z-String to C-String Conversion
 
 // Buffer state for print_to_string_buffer callback
@@ -140,11 +154,6 @@ int print_long_zstr_to_cstr(uint16_t addr, char *str, int maxlen) {
         string_buf_pos = maxlen - 1;
     str[string_buf_pos] = 0;
     return string_buf_pos;
-}
-
-// Convenience wrapper: decodes a Z-string with the default buffer size.
-int print_zstr_to_cstr(uint16_t addr, char *str) {
-    return print_long_zstr_to_cstr(addr, str, STRING_BUFFER_SIZE);
 }
 
 void MenuString::append_char(char c) {
@@ -203,17 +212,23 @@ void v6_set_grid_colors(glui32 style) {
 // after_V_COLOR() does on a manual restore: the status window keeps a default
 // background, so that the main window background shows through.
 // update_user_defined_colours() must have been called first.
+// Gives the Z-machine window the colours in the fg and bg globals. The status
+// window keeps the default background.
+static void set_window_colors(Window &window, uint8_t fg, uint8_t bg) {
+    window.fg_color = Color(Color::Mode::ANSI, fg);
+    if (&window == &V6_STATUS_WINDOW) {
+        window.bg_color = Color();
+    } else {
+        window.bg_color = Color(Color::Mode::ANSI, bg);
+    }
+}
+
 void v6_set_window_colors_from_globals(void) {
     uint8_t fg = get_global(fg_global_idx);
     uint8_t bg = get_global(bg_global_idx);
 
     for (auto &window : windows) {
-        window.fg_color = Color(Color::Mode::ANSI, fg);
-        if (&window == &V6_STATUS_WINDOW) {
-            window.bg_color = Color();
-        } else {
-            window.bg_color = Color(Color::Mode::ANSI, bg);
-        }
+        set_window_colors(window, fg, bg);
 
         // The Glk window backgrounds are not part of the autosave either, so
         // a text buffer window keeps the theme's default (black under a dark
@@ -246,17 +261,24 @@ void v6_refresh_text_buffer_images(void) {
     win_refresh(V6_TEXT_BUFFER_WINDOW.id->peer, xscalefactor, yscalefactor);
 }
 
+// Puts the foreground graphics window away (sized to nothing, with any
+// pending char or mouse request cancelled) and draws into the background
+// graphics window again.
+void v6_hide_front_graphics_window(void) {
+    if (graphics_fg_glk != nullptr) {
+        win_sizewin(graphics_fg_glk->peer, 0, 0, 0, 0);
+        glk_cancel_char_event(graphics_fg_glk);
+        glk_cancel_mouse_event(graphics_fg_glk);
+    }
+    current_graphics_buf_win = graphics_bg_glk;
+}
+
 // Destroys and recreates the foreground graphics window. Used when the
 // graphics type changes and the window needs fresh configuration.
 // In slideshow mode, the new window is sized to fill the screen;
 // otherwise it's hidden (zero size) and the background window is used.
 void v6_close_and_reopen_front_graphics_window(void) {
-    if (graphics_fg_glk) {
-        if (current_graphics_buf_win == graphics_fg_glk) {
-            current_graphics_buf_win = nullptr;
-        }
-        gli_delete_window(graphics_fg_glk);
-    }
+    v6_delete_glk_win(graphics_fg_glk);
     graphics_fg_glk = gli_new_window(wintype_Graphics, 0);
     if (screenmode == MODE_SLIDESHOW) {
         win_sizewin(graphics_fg_glk->peer, 0, 0, gscreenw, gscreenh);
@@ -332,17 +354,11 @@ void after_V_COLOR(void) {
     for (auto &window : windows) {
         // These will already be correctly set unless we are called from the
         // after restore routine
-        window.fg_color = Color(Color::Mode::ANSI, fg);
-        if (&window == &V6_STATUS_WINDOW) {
-            window.bg_color = Color();
-        } else {
-            window.bg_color = Color(Color::Mode::ANSI, bg);
-        }
+        set_window_colors(window, fg, bg);
         winid_t glkwin = window.id;
         if (glkwin != nullptr) {
             if (glkwin->type == wintype_Graphics) {
-                glk_window_set_background_color(glkwin, user_selected_background);
-                glk_window_clear(glkwin);
+                v6_clear_window_to(glkwin, user_selected_background);
             } else {
                 if (glkwin->type == wintype_TextBuffer) {
                     win_setbgnd(glkwin->peer, user_selected_background);
@@ -443,6 +459,12 @@ void v6_skip_next_keypress(void) {
 
 #pragma mark - Skip Puzzles Prompt
 
+// Set when an autorestore lands in the read_char of a prompt the player has
+// already seen (only Shogun's maze simplification question sets it), so
+// skip_puzzle_prompt() waits for the answer without printing the question a
+// second time.
+bool dont_repeat_question_on_autorestore = false;
+
 // Prompts the user to skip a visual puzzle for accessibility. Only shows the
 // prompt when VoiceOver is active, graphics are off, or when autorestoring to
 // a point where the prompt was previously shown. Returns true if the user
@@ -501,7 +523,7 @@ static void no_op_state(library_state_data *) {}
 static bool no_picture(glui32, glsi32, glsi32) { return false; }
 
 static bool journey_display_picture(glui32 pic, glsi32, glsi32) {
-    current_picture = journey_draw_picture(pic, journey_window);
+    current_picture = journey_draw_picture(pic);
     return true;
 }
 

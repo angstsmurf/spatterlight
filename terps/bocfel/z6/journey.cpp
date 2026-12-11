@@ -154,20 +154,20 @@ struct JourneyVOMenu {
 
 // Computes the scale factor and position needed to fit an image within a
 // window while maintaining aspect ratio. The image is centered on whichever
-// axis has leftover space. pixwidth accounts for non-square pixels on some
+// axis has leftover space. pixelwidth accounts for non-square pixels on some
 // platforms (e.g. Amiga). Results are stored both in the output parameters
 // and in the module-level journey_image_* variables for stamp positioning.
-static void journey_adjust_image(uint16_t *x, uint16_t *y, int width, int height, int winwidth, int winheight, float *scale, float pixwidth) {
+static void journey_adjust_image(uint16_t *x, uint16_t *y, int width, int height, int winwidth, int winheight, float *scale) {
 
     journey_image_width = width;
     journey_image_height = height;
-    journey_image_scale = (float)winwidth / ((float)width * pixwidth) ;
+    journey_image_scale = (float)winwidth / ((float)width * pixelwidth) ;
 
     if (height * journey_image_scale > winheight) {
         // Image is taller than the window at this scale; fit to height instead
         // and center horizontally.
         journey_image_scale = (float)winheight / height;
-        journey_image_x = (winwidth - width * journey_image_scale * pixwidth) / 2;
+        journey_image_x = (winwidth - width * journey_image_scale * pixelwidth) / 2;
         journey_image_y = 0;
     } else {
         // Image fits vertically; center it vertically within the window.
@@ -187,7 +187,7 @@ static void journey_adjust_image(uint16_t *x, uint16_t *y, int width, int height
 //     determine the offset (used for positioning relative to another image).
 //   - If where <= 0, the StampBits flags position the stamp at corners of
 //     the main image (e.g. kStampRightBit | kStampBottomBit = bottom-right).
-static void journey_draw_stamp_image(winid_t win, int16_t picnum, int16_t where, float pixwidth) {
+static void journey_draw_stamp_image(winid_t win, int16_t picnum, int16_t where) {
     int stamp_offset_x = 0, stamp_offset_y = 0, width, height;
 
     if (where > 0) {
@@ -209,7 +209,7 @@ static void journey_draw_stamp_image(winid_t win, int16_t picnum, int16_t where,
 
     // Convert from image-space coordinates to screen-space by applying
     // the current scale and adding the main image's origin offset.
-    int stamp_x = journey_image_x + stamp_offset_x * journey_image_scale * pixwidth;
+    int stamp_x = journey_image_x + stamp_offset_x * journey_image_scale * pixelwidth;
     int stamp_y = journey_image_y + stamp_offset_y * journey_image_scale;
 
     draw_inline_image(win, picnum, stamp_x, stamp_y, journey_image_scale, false);
@@ -258,7 +258,7 @@ static void journey_draw_title_image(void) {
     win_setbgnd(-1, monochrome_black);
 
     get_image_size(TITLE_PICTURE, &width, &height);
-    journey_adjust_image(&x, &y, width, height, gscreenw, gscreenh, &scale, pixelwidth);
+    journey_adjust_image(&x, &y, width, height, gscreenw, gscreenh, &scale);
     draw_inline_image(win, TITLE_PICTURE, x, y, scale, false);
 }
 
@@ -275,7 +275,7 @@ static void journey_draw_title_image(void) {
 // No stand-in is needed: our graphics window always has a black
 // background, so the cleared window GRAPHIC leaves behind when
 // @picture_data fails already looks the same.
-int journey_draw_picture(int pic, winid_t journey_window) {
+int journey_draw_picture(int pic) {
     const int tavern_picture_alias = 44, tavern_picture = 116;
     if (pic == tavern_picture_alias) {
         pic = tavern_picture;
@@ -293,9 +293,7 @@ int journey_draw_picture(int pic, winid_t journey_window) {
         }
         if (JOURNEY_GRAPHICS_WIN.id != journey_window) {
             fprintf(stderr, "JOURNEY_GRAPHICS_WIN.id != journey_window!\n");
-            if (JOURNEY_GRAPHICS_WIN.id != nullptr) {
-                gli_delete_window(JOURNEY_GRAPHICS_WIN.id);
-            }
+            v6_delete_glk_win(JOURNEY_GRAPHICS_WIN.id);
             JOURNEY_GRAPHICS_WIN.id = journey_window;
         }
         win = &JOURNEY_GRAPHICS_WIN;
@@ -307,11 +305,27 @@ int journey_draw_picture(int pic, winid_t journey_window) {
         if (avail) {
             float scale;
             uint16_t x, y;
-            journey_adjust_image(&x, &y, width, height, win->x_size, win->y_size, &scale, pixelwidth);
+            journey_adjust_image(&x, &y, width, height, win->x_size, win->y_size, &scale);
             draw_inline_image(win->id, pic, x, y, scale, false);
         }
     }
     return pic;
+}
+
+// Prints one Font 3 (line-drawing) character at the cursor. BlockQuote is the
+// style that carries Font 3.
+static void journey_put_font3_char(glui32 c) {
+    glk_set_style(style_BlockQuote);
+    glk_put_char(c);
+    glk_set_style(style_Normal);
+}
+
+// Prints the column separator used when there is no Font 3: a space in
+// reverse video.
+static void journey_put_separator(void) {
+    garglk_set_reversevideo(1);
+    glk_put_char(UNICODE_SPACE);
+    garglk_set_reversevideo(0);
 }
 
 // Draws a full-width horizontal line at the given row using Font 3 characters.
@@ -329,6 +343,53 @@ static void journey_font3_line(int line, int character, int left, int right) {
 
 static int journey_refresh_character_command_area(int16_t line);
 
+// The interpreter number is one of the three Apple II ones.
+static bool journey_interpreter_is_apple_2(void) {
+    return options.int_number == INTERP_APPLE_IIC ||
+        options.int_number == INTERP_APPLE_IIE ||
+        options.int_number == INTERP_APPLE_IIGS;
+}
+
+// The globals the game reads to know the interpreter: its number and the
+// character cell size, which here is always 1x1 (positions are in cells).
+// journey_pre_save_hacks() sets other values for the save file.
+static void set_interpreter_globals(void) {
+    if (jg.INTERPRETER != 0)
+        set_global(jg.INTERPRETER, options.int_number);
+    set_global(jg.CHRH, 1);
+    set_global(jg.CHRV, 1);
+}
+
+// Whether `routine` is among the property values of `room`. The game redraws
+// a room's extra pictures through the room's REFRESH property: the transfer
+// room (XFER-MASTER) has COMPLETE-DIAL-GRAPHICS there, to draw the dial
+// settings over the room picture. Both the room's object number (214 in the
+// r142 development build, 216 in the others) and the property number (24 to
+// 26) change between releases, so look for the routine itself.
+static bool room_is_refreshed_by(uint16_t room, uint32_t routine) {
+    if (room == 0 || routine == 0)
+        return false;
+    uint16_t packed = pack_routine(routine);
+    uint16_t addr = property_address(room);
+    addr += 2 * user_byte(addr) + 1; // Skip the short name
+    while (uint8_t size = user_byte(addr)) {
+        int length;
+        if (size & 0x80) {
+            length = user_byte(addr + 1) & 0x3f;
+            if (length == 0)
+                length = 64;
+            addr += 2;
+        } else {
+            length = (size & 0x40) ? 2 : 1;
+            addr += 1;
+        }
+        if (length == 2 && user_word(addr) == packed)
+            return true;
+        addr += length;
+    }
+    return false;
+}
+
 // Calculates where the text buffer window's left edge should be (in character
 // columns) based on the width of the location artwork. Image 2 is used as a
 // reference because it is always present. The offset varies by interpreter
@@ -345,10 +406,7 @@ static void journey_setup_windows(void) {
     } else {
         int picture_width = round((float)width * imagescalex);
 
-        if (options.int_number == INTERP_APPLE_IIC ||
-            options.int_number == INTERP_APPLE_IIE ||
-            options.int_number == INTERP_APPLE_IIGS ||
-            options.int_number == INTERP_MSDOS) {
+        if (journey_interpreter_is_apple_2() || options.int_number == INTERP_MSDOS) {
             offset = 3;
         } else if (options.int_number != INTERP_AMIGA) {
             offset = 5;
@@ -369,8 +427,6 @@ static bool qset(uint16_t obj, int16_t bit) {
     return result;
 }
 
-static void journey_adjust_windows(bool restoring);
-
 // Queries the actual grid window dimensions and propagates them to the
 // Z-machine globals SCREEN_WIDTH and SCREEN_HEIGHT, and to the V6 upper
 // window tracking. Falls back to a pixel-based calculation if Glk reports 0.
@@ -378,8 +434,8 @@ static void update_screen_size(void) {
     glk_window_get_size(JOURNEY_BG_GRID.id, &screen_width_in_chars, &screen_height_in_chars);
     if (screen_width_in_chars == 0 || screen_height_in_chars == 0) {
         fprintf(stderr, "Journey update_screen_size: screen size 0!\n");
-        screen_width_in_chars = (gscreenw - ggridmarginx * 2) / gcellw;
-        screen_height_in_chars = (gscreenh - ggridmarginy * 2) / gcellh;
+        screen_width_in_chars = v6_grid_columns(gscreenw);
+        screen_height_in_chars = v6_grid_rows(gscreenh);
     }
 
     set_global(jg.SCREEN_WIDTH, screen_width_in_chars);
@@ -476,14 +532,16 @@ static void update_internal_globals(void) {
 
     int name_width_pix = name_width - 1;
 
+    // This compares the global numbers, not their values. The finder takes
+    // COMMAND_WIDTH_PIX from the global that ERASE-COMMAND erases by; the
+    // early source (r46) has no COMMAND-WIDTH-PIX and erases by COMMAND-WIDTH,
+    // and then the two are the same global, which must keep the cell count.
     if (jg.COMMAND_WIDTH_PIX != 0 && jg.COMMAND_WIDTH != jg.COMMAND_WIDTH_PIX) {
         set_global(jg.COMMAND_WIDTH_PIX, command_width_pix);
         set_global(jg.NAME_WIDTH_PIX, name_width_pix);
     }
 
-    bool interpreter_is_apple_2 = (options.int_number == INTERP_APPLE_IIC || options.int_number == INTERP_APPLE_IIE || options.int_number == INTERP_APPLE_IIGS);
-
-    int party_command_column = interpreter_is_apple_2 ? 1: 2;
+    int party_command_column = journey_interpreter_is_apple_2() ? 1: 2;
 
     set_global(jg.PARTY_COMMAND_COLUMN, party_command_column);
 
@@ -636,7 +694,7 @@ static void create_journey_party_vo_menu(void) {
             && get_global(jg.TAG_NAME_LENGTH) != 0) {
             stringlength = print_tag_route_to_str(str, sizeof(str));
         } else {
-            stringlength = print_zstr_to_cstr(user_word(object), str);
+            stringlength = print_long_zstr_to_cstr(user_word(object), str, sizeof(str));
         }
         if (stringlength > 1)
             win_menuitem(kJMenuTypeParty, column, line, i == table_count, str, stringlength);
@@ -665,7 +723,7 @@ static void create_submenu(JourneyVOMenu *m, int object, int objectindex) {
             }
             m->submenu.emplace_back();
             JourneyVOMenu *submenu = &m->submenu.back();
-            submenu->length = print_zstr_to_cstr(str, submenu->name);
+            submenu->length = print_long_zstr_to_cstr(str, submenu->name, sizeof(submenu->name));
             submenu->line = m->line;
             submenu->column = m->column + i;
         }
@@ -716,7 +774,7 @@ static void journey_create_vo_menu(JourneyMenuType type, bool is_second_noun) {
                 m->length = name.length();
             } else {
                 uint16_t str = internal_get_prop(object, ja.SDESC);
-                m->length = print_zstr_to_cstr(str, m->name);
+                m->length = print_long_zstr_to_cstr(str, m->name, sizeof(m->name));
             }
 
             m->submenu.clear();
@@ -747,7 +805,7 @@ static void journey_create_vo_menu(JourneyMenuType type, bool is_second_noun) {
         for (int i = 0; i < number_of_printed_journey_words; i++) {
             JourneyWords *jword = &(printed_journey_words[i]);
             char string[STRING_BUFFER_SIZE];
-            int len = print_zstr_to_cstr(jword->str, string);
+            int len = print_long_zstr_to_cstr(jword->str, string, sizeof(string));
             if (len > 1) {
                 win_menuitem(kJMenuTypeGlue, jword->pcf, jword->pcm - 1, 0, string, len);
             }
@@ -1039,6 +1097,9 @@ static void journey_print_character_commands(bool clear) {
         if (character != 0 && !(get_global(jg.SUBGROUP_MODE) && !internal_test_attr(character, ja.SUBGROUP))) {
             int namelength = PRINT_DESC(character, false);
 
+            // The game tests 8-WIDTH (WIDTH_8, 50) here. This has said 55
+            // since the first version, with no note of why; widths 50 to 54
+            // get the short arrows where the game would print long ones.
             if (screen_width_in_chars < 55) { // (<L? ,SCREEN-WIDTH ,8-WIDTH
 
                 if (namewidth - namelength - 2 < SHORT_ARROW_WIDTH) {
@@ -1227,13 +1288,9 @@ static void journey_init_screen(void) {
         if (!global_border_flag) {
             journey_move_cursor(text_window_left_edge - 1, line);
             if (global_font_3_flag) {
-                glk_set_style(style_BlockQuote);
-                glk_put_char(THIN_V_LINE);
-                glk_set_style(style_Normal);
+                journey_put_font3_char(THIN_V_LINE);
             } else {
-                garglk_set_reversevideo(1);
-                glk_put_char(UNICODE_SPACE);
-                garglk_set_reversevideo(0);
+                journey_put_separator();
             }
         } else {
             glk_set_style(style_BlockQuote);
@@ -1440,25 +1497,16 @@ static int journey_refresh_character_command_area(int16_t line) {
         while (position <= screen_width_in_chars) {
             if (global_font_3_flag) {
                 if (position != 1 && position < screen_width_in_chars - 5) {
-                    glk_set_style(style_BlockQuote);
                     journey_move_cursor(position, line);
-                    if (position == command_width || position == command_width + 1 || position == command_width + name_width + 1 || position == command_width + name_width) {
-                        glk_put_char(THICK_V_LINE);
-                    } else {
-                        glk_put_char(THIN_V_LINE);
-                    }
-                    glk_set_style(style_Normal);
+                    bool thick = position == command_width || position == command_width + 1 || position == command_width + name_width + 1 || position == command_width + name_width;
+                    journey_put_font3_char(thick ? THICK_V_LINE : THIN_V_LINE);
                 } else if (position == 1 && global_border_flag) {
-                    glk_set_style(style_BlockQuote);
                     journey_move_cursor(position, line);
-                    glk_put_char(THIN_V_LINE);
-                    glk_set_style(style_Normal);
+                    journey_put_font3_char(THIN_V_LINE);
                 }
             } else if (position != 1 && position < screen_width_in_chars - 5) {
                 journey_move_cursor(position - 1, line);
-                garglk_set_reversevideo(1);
-                glk_put_char(UNICODE_SPACE);
-                garglk_set_reversevideo(0);
+                journey_put_separator();
             }
 
             if (position == command_width || position == command_width + 1) {
@@ -1472,10 +1520,8 @@ static int journey_refresh_character_command_area(int16_t line) {
         }
 
         if (global_border_flag) {
-            glk_set_style(style_BlockQuote);
             journey_move_cursor(screen_width_in_chars, line);
-            glk_put_char(RIGHT_BORDER_LINE);
-            glk_set_style(style_Normal);
+            journey_put_font3_char(RIGHT_BORDER_LINE);
         }
     }
 
@@ -1494,7 +1540,7 @@ void REFRESH_CHARACTER_COMMAND_AREA(void) {
 // After a screen resize during active text input (name or Elvish), redraws
 // the partially-entered text at its new position. Reads characters back from
 // the Z-machine input buffer and fills the remaining field with cursor chars.
-static void journey_reprint_partial_input(int x, int y, int length_so_far, int max_length, int16_t table_address) {
+static void journey_reprint_partial_input(int x, int y, int length_so_far, int field_length, int16_t table_address) {
     journey_move_cursor(x, y);
     glk_set_style(style_Normal);
     if (!global_font_3_flag) {
@@ -1502,10 +1548,10 @@ static void journey_reprint_partial_input(int x, int y, int length_so_far, int m
     }
 
     int max_screen = screen_width_in_chars - 1 - (options.int_number == INTERP_AMIGA ? 1 : 0);
-    if (max_length + x > max_screen)
-        max_length = max_screen - x + 1;
+    if (field_length + x > max_screen)
+        field_length = max_screen - x + 1;
     int i;
-    for (i = 0; i < max_length && i < length_so_far; i++) {
+    for (i = 0; i < field_length && i < length_so_far; i++) {
         char c = zscii_to_unicode[byte(table_address + i)];
         if (c == 0) {
             break;
@@ -1513,7 +1559,7 @@ static void journey_reprint_partial_input(int x, int y, int length_so_far, int m
         glk_put_char(c);
     }
 
-    for (int j = i; j <= max_length; j++) {
+    for (int j = i; j <= field_length; j++) {
         underscore_or_square();
     }
 
@@ -1663,8 +1709,7 @@ static void journey_adjust_windows(bool restoring) {
     if (JOURNEY_GRAPHICS_WIN.id != nullptr && !journey_no_graphics()) {
         call_routine(jr.GRAPHIC);
 
-        uint16_t HERE = get_global(jg.HERE);
-        if (HERE == 216) // Control Room
+        if (room_is_refreshed_by(get_global(jg.HERE), jr.COMPLETE_DIAL_GRAPHICS))
             call_routine(jr.COMPLETE_DIAL_GRAPHICS);
     }
 
@@ -1711,18 +1756,22 @@ void BOLD_CURSOR(void) {
     redraw_vertical_lines_if_needed();
 }
 
-// Z-machine entry point: records the highlighted party command position.
-void BOLD_PARTY_CURSOR(void) {
+// The highlighted line and column are the routine's first two arguments.
+static void record_bold_cursor(void) {
     selected_journey_line = variable(1);
     selected_journey_column = variable(2);
     redraw_vertical_lines_if_needed();
 }
 
-// Z-machine entry point: records the highlighted object selection position.
+// Z-machine entry points: record the highlighted party command position and
+// the highlighted object selection position. Two functions, as a hook
+// function is its row's identity.
+void BOLD_PARTY_CURSOR(void) {
+    record_bold_cursor();
+}
+
 void BOLD_OBJECT_CURSOR(void) {
-    selected_journey_line = variable(1);
-    selected_journey_column = variable(2);
-    redraw_vertical_lines_if_needed();
+    record_bold_cursor();
 }
 
 // Called after the game's intro sequence completes to transition from
@@ -1740,7 +1789,7 @@ void GRAPHIC_STAMP(void) {
         picnum = variable(1);
         if (znargs > 1)
             where = variable(2);
-        journey_draw_stamp_image(JOURNEY_GRAPHICS_WIN.id, picnum, where, pixelwidth);
+        journey_draw_stamp_image(JOURNEY_GRAPHICS_WIN.id, picnum, where);
     }
 }
 
@@ -1782,8 +1831,7 @@ void INIT_SCREEN(void) {
         win_setbgnd(journey_text_buffer()->id->peer, zcolor_Default);
         glk_window_clear(journey_text_buffer()->id);
 
-        glk_window_set_background_color(JOURNEY_GRAPHICS_WIN.id, monochrome_black);
-        glk_window_clear(JOURNEY_GRAPHICS_WIN.id);
+        v6_clear_window_to(JOURNEY_GRAPHICS_WIN.id, monochrome_black);
         journey_adjust_windows(false);
     } else if (screenmode != MODE_CREDITS) {
         journey_init_screen();
@@ -1813,9 +1861,9 @@ void DIVIDER(void) {
 // Used during the credits/intro sequence.
 void WCENTER(void) {
     int16_t stringnum = variable(1);
-    char str[1024];
-    print_zstr_to_cstr(stringnum, str);
-    str[7] = 0;
+    // Only the first seven characters are compared
+    char str[8];
+    print_long_zstr_to_cstr(stringnum, str, sizeof(str));
     if (strcmp(str, "JOURNEY") == 0)
         glk_set_style(style_User1);
     else
@@ -1831,11 +1879,7 @@ void WCENTER(void) {
 void journey_update_on_resize(void) {
     // See journey_adjust_windows() for the windows.
 
-    if (jg.INTERPRETER != 0)
-        set_global(jg.INTERPRETER, options.int_number); // GLOBAL INTERPRETER
-
-    set_global(jg.CHRH, 1); // GLOBAL CHRH
-    set_global(jg.CHRV, 1); // GLOBAL CHRV
+    set_interpreter_globals();
 
     if (screenmode == MODE_INITIAL_QUESTION) {
         journey_text_buffer()->x_size = gscreenw;
@@ -1945,9 +1989,6 @@ void journey_pre_save_hacks(void) {
 // Restores Z-machine globals to their actual values after saving, undoing
 // the Frotz-compatibility adjustments made by journey_pre_save_hacks().
 void journey_post_save_hacks(void) {
-    if (jg.INTERPRETER != 0)
-        set_global(jg.INTERPRETER, options.int_number);
-    set_global(jg.CHRH, 1);
-    set_global(jg.CHRV, 1);
+    set_interpreter_globals();
     update_internal_globals();
 }

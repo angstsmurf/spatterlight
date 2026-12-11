@@ -78,17 +78,18 @@ static void write_channel_array(FILE *fptr, uint16_t value) {
 //     (4 bytes per pixel), totaling `pixarraysize` bytes.
 //   - `width` is in pixels; height is derived as pixarraysize / (width * 4).
 // Writes nothing if the dimensions cannot be represented, and stops early
-// if the pixel write fails.
-static void writetiff(FILE *fptr, const uint8_t *pixarray, uint32_t pixarraysize, int width) {
+// if the pixel write fails. Returns false in both cases, and if any other
+// write failed.
+static bool writetiff(FILE *fptr, const uint8_t *pixarray, uint32_t pixarraysize, int width) {
 
     // The width and height are written as 16-bit SHORTs, so neither may
     // exceed 65535; bail rather than emit a truncated, malformed file. A
     // zero or negative width would also divide by zero below.
     if (width <= 0 || width > 0xffff)
-        return;
+        return false;
     uint32_t full_height = pixarraysize / ((uint32_t)width * 4);
     if (full_height > 0xffff)
-        return;
+        return false;
     uint16_t height = full_height;
 
     // Header: big-endian byte order mark, the TIFF identifier (42), and the
@@ -98,7 +99,7 @@ static void writetiff(FILE *fptr, const uint8_t *pixarray, uint32_t pixarraysize
     write32BE(fptr, kHeaderBytes + pixarraysize);
 
     if (fwrite(pixarray, 1, pixarraysize, fptr) != pixarraysize)
-        return;
+        return false;
 
     // The per-channel arrays follow the IFD, in this order.
     const uint32_t bits_per_sample_offset = kHeaderBytes + pixarraysize + kIfdBytes;
@@ -129,21 +130,27 @@ static void writetiff(FILE *fptr, const uint8_t *pixarray, uint32_t pixarraysize
     write_channel_array(fptr, 0);       // MinSampleValue
     write_channel_array(fptr, 0xff);    // MaxSampleValue
     write_channel_array(fptr, 1);       // SampleFormat: unsigned integer
+
+    return ferror(fptr) == 0;
 }
 
-void write_to_tiff(const std::string &path, const uint8_t *data, size_t size, uint32_t width) {
+bool write_to_tiff(const std::string &path, const uint8_t *data, size_t size, uint32_t width) {
     if (size > UINT32_MAX) {
         fprintf(stderr, "write_to_tiff: buffer too large (%zu bytes)\n", size);
-        return;
+        return false;
     }
 
     FILE *fptr = fopen(path.c_str(), "wb");
     if (fptr == nullptr) {
         fprintf(stderr, "write_to_tiff: fopen(\"%s\") failed: %s\n", path.c_str(), strerror(errno));
-        return;
+        return false;
     }
 
-    writetiff(fptr, data, (uint32_t)size, width);
+    bool ok = writetiff(fptr, data, (uint32_t)size, width);
 
-    fclose(fptr);
+    if (fclose(fptr) != 0)
+        ok = false;
+    if (!ok)
+        fprintf(stderr, "write_to_tiff: could not write \"%s\"\n", path.c_str());
+    return ok;
 }

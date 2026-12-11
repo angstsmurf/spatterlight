@@ -30,9 +30,12 @@
 #include "entrypoints.hpp"
 #include "entrypoints_internal.hpp"
 
+// Values of EntryPoint::variant for the V-MAP-LOOP rows.
+constexpr int kVMapLoopAlt = 1;    // r242: the loop is inlined into V-MAP, CALL_VN2 anchor
+constexpr int kVMapLoopInline = 2; // r296/r66/r366: inlined too, CALL_VS2 anchor
+
 // Hook functions that only name a row (see entrypoints_internal.hpp)
 static void BLINK(void) {}
-static void WINPROP(void) {}
 static void SET_BORDER(void) {}
 static void DRAW_NEW_HERE(void) {}
 static void DRAW_NEW_COMP(void) {}
@@ -155,6 +158,20 @@ std::vector<EntryPoint> zorkzero_entrypoints = {
 
     {
         Game::ZorkZero,
+        "V-COLOR older",
+        // The same spot in r296 and r66: the end of the inline " text on a "
+        // string (encoded one byte differently), then the GET of BG-COLOR's
+        // colour name. With the 06 or 26 left open the pattern would also
+        // match unrelated code in r242 and the releases.
+        { 0x26, 0x80, 0xa5, 0xcf, 0x2f},
+        3,
+        0,
+        false,
+        V_COLOR
+    },
+
+    {
+        Game::ZorkZero,
         "after V-COLOR",
         {},
         0,
@@ -168,9 +185,7 @@ std::vector<EntryPoint> zorkzero_entrypoints = {
         "DEFAULT-COLORS",
         // Match the routine's two leading stores -- FG-COLOR <- DEFAULT-FG and
         // BG-COLOR <- DEFAULT-BG -- which is what find_zork0_globals() reads
-        // to recover fg_global_idx/DEFAULT_FG/bg_global_idx/DEFAULT_BG. The
-        // trailing SET_COLOUR/SET_WINDOW pair is no anchor: it only exists in
-        // r392/r393, as r383 and r387 guard that set with a JZ. If
+        // to recover fg_global_idx/DEFAULT_FG/bg_global_idx/DEFAULT_BG. If
         // DEFAULT-COLORS isn't located, zg.DEFAULT_BG stays 0 (its only finder
         // lives in this branch), so z0_update_colors() writes the default
         // background into global 0 and never initialises the real DEFAULT-BG
@@ -178,14 +193,29 @@ std::vector<EntryPoint> zorkzero_entrypoints = {
         // -- the text buffer is the default grey while the pillar/border
         // graphics stay black -- until a resize/autorestore repaints it.
         //
-        // Match just the two stores (0x2d), wildcarding the four global-number
-        // operands: in r383..r393 they are fixed (FG-COLOR=Gc2/0x2c,
-        // DEFAULT-FG=0x5f) but they differ in the older r296/r343/r366 (a
-        // hard-coded prefix matches nothing there, and the Amiga demo opens
-        // with black border graphics under the grey text). The first such
-        // store pair after V-COLOR is the routine start in every revision.
-        { 0x2d, WILDCARD, WILDCARD, 0x2d, WILDCARD, WILDCARD },
+        // The four global numbers are wildcards: they differ between
+        // revisions. The two stores alone ("2d W W 2d W W") are any two
+        // adjacent STOREs, and matched an unrelated routine in r242, r296,
+        // r343 and r66, which have no DEFAULT-COLORS (the routine is new in
+        // r366). So the pattern takes the routine's locals byte before them
+        // and its next instruction after: r392/r393 have no locals and go on
+        // with the SET_COLOUR (7b); r366..r387 take one argument and test it
+        // first (a0 01, JZ L01; "DEFAULT-COLORS alt" below). Each matches
+        // once in every release and nowhere in the earlier revisions. Offset
+        // 1 skips the locals byte.
+        { 0x00, 0x2d, WILDCARD, WILDCARD, 0x2d, WILDCARD, WILDCARD, 0x7b },
+        1,
         0,
+        false,
+        DEFAULT_COLORS
+    },
+
+    {
+        Game::ZorkZero,
+        "DEFAULT-COLORS alt",
+        // r366..r387, see above
+        { 0x01, 0x2d, WILDCARD, WILDCARD, 0x2d, WILDCARD, WILDCARD, 0xa0, 0x01 },
+        1,
         0,
         false,
         DEFAULT_COLORS
@@ -230,9 +260,14 @@ std::vector<EntryPoint> zorkzero_entrypoints = {
 
     {
         Game::ZorkZero,
-        "CENTER-1 alt",
-        { 0x00, 0x00, 0xbb, 0xb0, 0x00, 0x00},
-        -7,
+        "CENTER-1 old",
+        // r296's CENTER-1 still centres the line itself (r393 keeps that
+        // body commented out), so it starts like CENTER-2/3: CURGET SLINE,
+        // then GET SLINE 0 into local 3. The locals byte (5, CENTER-2 has
+        // 6) keeps it apart from them. Matches once in r296 and nowhere
+        // else; the hook only reads the arguments, so the body is no matter.
+        { 0x05, 0xf0, 0x3f, WILDCARD, WILDCARD, 0xcf, 0x1f, WILDCARD, WILDCARD, 0x00, 0x03 },
+        1,
         0,
         false,
         CENTER_1
@@ -296,16 +331,6 @@ std::vector<EntryPoint> zorkzero_entrypoints = {
         // the start so the first (real, or harmlessly routine-adjacent) match
         // wins instead.
         true,
-    },
-
-    {
-        Game::ZorkZero,
-        "V_REFRESH alt",
-        { 0xa0, 0x01, 0xd1, 0xa0, WILDCARD, 0xc5, 0x8f, 0x34, 0x3a, 0xf9, 0x27, 0x34, 0x81, WILDCARD, 0x01 },
-        0 ,
-        0,
-        false,
-        V_REFRESH
     },
 
     {
@@ -512,16 +537,6 @@ std::vector<EntryPoint> zorkzero_entrypoints = {
         false,
         DRAW_COMPASS_ROSE,
         true,
-    },
-
-    {
-        Game::ZorkZero,
-        "WINPROP",
-        { 0xbe, 0x13, 0x8b, 0x01, 0x70, 0x8b, 0x02 },
-        0,
-        0,
-        false,
-        WINPROP
     },
 
     {
@@ -982,21 +997,25 @@ std::vector<EntryPoint> zorkzero_entrypoints = {
 // mid-routine in the revisions that have the preamble, so matching it first
 // there would latch onto a false (interior) header. Returns 0 if no head is
 // found.
-static uint32_t find_zork0_v_map_head(uint32_t blink_call, uint32_t max_distance) {
-    uint32_t lo = blink_call > max_distance ? blink_call - max_distance : 0;
-    for (uint32_t a = blink_call; a > lo; a--) {
-        if (memory[a] <= 15 && memory[a + 1] == 0xA0 &&
-            memory[a + 4] == 0x82 && memory[a + 8] == 0xC2) {
+// The nearest match of `shape` at or before `from`, and after `lo`, whose
+// first byte could be a routine's locals count (0..15). Returns 0 if none.
+static uint32_t find_routine_head_backwards(const std::vector<uint8_t> &shape, uint32_t from, uint32_t lo) {
+    for (int32_t a = from; a > (int32_t)lo; a--) {
+        a = find_pattern_backwards(shape, a, a - lo);
+        if (a == -1)
+            return 0;
+        if (memory[a] <= 15)
             return a;
-        }
-    }
-    for (uint32_t a = blink_call; a > lo; a--) {
-        if (memory[a] <= 15 && memory[a + 1] == 0xA0 &&
-            memory[a + 4] == 0x8F && memory[a + 7] == 0x9B && memory[a + 8] == 0x02) {
-            return a;
-        }
     }
     return 0;
+}
+
+static uint32_t find_zork0_v_map_head(uint32_t blink_call, uint32_t max_distance) {
+    uint32_t lo = blink_call > max_distance ? blink_call - max_distance : 0;
+    uint32_t head = find_routine_head_backwards({ WILDCARD, 0xa0, WILDCARD, WILDCARD, 0x82, WILDCARD, WILDCARD, WILDCARD, 0xc2 }, blink_call, lo);
+    if (head == 0)
+        head = find_routine_head_backwards({ WILDCARD, 0xa0, WILDCARD, WILDCARD, 0x8f, WILDCARD, WILDCARD, 0x9b, 0x02 }, blink_call, lo);
+    return head;
 }
 
 // The Double Fanucci replacement (SETUP_FANUCCI / FANUCCI) plays the game
@@ -1004,7 +1023,7 @@ static uint32_t find_zork0_v_map_head(uint32_t blink_call, uint32_t max_distance
 // reads its card and play-name tables. If any of those could not be located
 // (as in r242), restore the stubbed-out originals and leave the
 // game to the Z-code.
-void unhook_incomplete_fanucci(void) {
+static void unhook_incomplete_fanucci(void) {
     if (zr.PLAY_SELECTED != 0 && zr.J_PLAY != 0 && zr.SCORE_CHECK != 0 &&
         zt.F_CARD_TABLE != 0 && zt.F_PLAY_TABLE != 0 && zt.F_PLAY_TABLE_APPLE != 0)
         return;
@@ -1023,7 +1042,8 @@ void unhook_incomplete_fanucci(void) {
 
 // DRAW-NEW-COMP: the routine itself, when there is one, and the status line
 // location table.
-static void z0_find_draw_new_comp(EntryPoint &entrypoint, int &start) {
+static void z0_find_draw_new_comp(EntryPoint &entrypoint) {
+    int start;
     // found_at_address is the first compass-element CALL_VN; recover the
     // routine address (for pack_routine) by scanning back to its opening
     // STORE COMPASS-CHANGED,#00 (0d <g> 00). The byte before that STORE
@@ -1032,13 +1052,9 @@ static void z0_find_draw_new_comp(EntryPoint &entrypoint, int &start) {
     // contains a 0d ?? 00, so the first match going back is the head.
     uint32_t comp_call = entrypoint.found_at_address;
     uint32_t head = 0;
-    for (uint32_t back = 3; back <= 16 && back < comp_call; back++) {
-        uint32_t a = comp_call - back;
-        if (memory[a] == 0x0d && memory[a + 2] == 0x00) {
-            head = a - 1;
-            break;
-        }
-    }
+    int32_t store = find_pattern_backwards({ 0x0d, WILDCARD, 0x00 }, comp_call - 3, 14);
+    if (store != -1)
+        head = store - 1;
     // Validate that the candidate is a real routine header: a V6
     // routine begins with a locals-count byte (0..15). In r242 the
     // compass loop lives *inside* UPDATE-STATUS-LINE
@@ -1074,7 +1090,8 @@ static void z0_find_draw_new_comp(EntryPoint &entrypoint, int &start) {
 }
 
 // TOWER-WIN-CHECK: the objects and tables of the Tower of Bozbar.
-static void z0_find_tower_globals(EntryPoint &entrypoint, int &start) {
+static void z0_find_tower_globals(EntryPoint &entrypoint) {
+    int start;
     zr.TOWER_WIN_CHECK = entrypoint.found_at_address;
     std::vector<uint16_t *> weights = {&zo.ONE_WEIGHT, &zo.TWO_WEIGHT, &zo.THREE_WEIGHT, &zo.FOUR_WEIGHT, &zo.FIVE_WEIGHT, &zo.SIX_WEIGHT};
 
@@ -1104,7 +1121,7 @@ static void z0_find_tower_globals(EntryPoint &entrypoint, int &start) {
                                           { &zo.RIGHT_PEG }, start, 50);
 
     if (start == -1) {
-        fprintf(stderr, "Error!\n");
+        fprintf(stderr, "Error! Could not find zo.RIGHT_PEG!\n");
         start = oldstart;
     } else {
         zo.PYRAMID_L = memory[start - 5];
@@ -1115,14 +1132,15 @@ static void z0_find_tower_globals(EntryPoint &entrypoint, int &start) {
         fprintf(stderr, "zo.LEFT_PEG = 0x%x zo.CENTER_PEG = 0x%x zo.RIGHT_PEG = 0x%x\n", zo.LEFT_PEG, zo.CENTER_PEG, zo.RIGHT_PEG);
     }
 
-    uint8_t dummy = 0;
+    // The PYRAMID object comes next. Nothing reads it (ask_which_peg takes
+    // "neither left nor right" to mean the centre peg), but finding it moves
+    // `start` on to the peg tables.
+    uint8_t pyramid = 0;
     oldstart = start;
-    start = find_values_in_pattern({0x40, 0x9b, WILDCARD }, {&dummy}, start, 50);
+    start = find_values_in_pattern({0x40, 0x9b, WILDCARD }, {&pyramid}, start, 50);
     if (start == -1) {
         fprintf(stderr, "zo.PYRAMID not found!\n");
         start = oldstart;
-    } else {
-        zo.PYRAMID = dummy;
     }
 
     start = find_16_bit_values_in_pattern({0xc1, 0x8f, 0x01, 0x01, WILDCARD, WILDCARD, 0x8b, WILDCARD, WILDCARD, 0xc1, 0x8f, 0x01, WILDCARD, WILDCARD, WILDCARD, 0x8b, WILDCARD, WILDCARD, 0x8b, WILDCARD, WILDCARD, 0 }, {&zt.LEFT_PEG_TABLE, &zt.LEFT_PEG_TABLE, &zt.CENTER_PEG_TABLE, &zt.CENTER_PEG_TABLE, &zt.RIGHT_PEG_TABLE, &zt.CENTER_PEG_TABLE}, start, 100 );
@@ -1136,7 +1154,8 @@ static void z0_find_tower_globals(EntryPoint &entrypoint, int &start) {
 }
 
 // UPDATE-STATUS-LINE: the globals the status line is drawn from.
-static void z0_find_status_line_globals(EntryPoint &entrypoint, int &start) {
+static void z0_find_status_line_globals(EntryPoint &entrypoint) {
+    int start;
     start = find_globals_in_pattern({ 0xdb, 0x8f, WILDCARD, 0xff, 0xff, 0x61, WILDCARD }, { &zg.DEFAULT_FG, &zg.HERE }, entrypoint.found_at_address, 300);
     if (start == -1) {
         start = find_globals_in_pattern({ 0xdb, 0x4f, 0x01, 0xff, 0xff, 0x61, WILDCARD }, { &zg.HERE }, entrypoint.found_at_address, 300);
@@ -1228,7 +1247,8 @@ static void z0_find_status_line_globals(EntryPoint &entrypoint, int &start) {
 }
 
 // SETUP-PBOZ: the globals, objects and tables of Peggleboz.
-static void z0_find_peggleboz_globals(EntryPoint &entrypoint, int &start) {
+static void z0_find_peggleboz_globals(EntryPoint &entrypoint) {
+    int start;
     // After STORE I,#02 the routine sets its attributes, which is
     // where the revisions differ (see the three SETUP-PBOZ rows).
     const uint32_t a = entrypoint.found_at_address + 3;
@@ -1272,7 +1292,8 @@ static void z0_find_peggleboz_globals(EntryPoint &entrypoint, int &start) {
 
 // V-MAP-LOOP: where the map loop waits for input, and what it needs to be
 // redrawn.
-static void z0_find_map_globals(EntryPoint &entrypoint, int &start) {
+static void z0_find_map_globals(EntryPoint &entrypoint) {
+    int start;
     // Record which local slots hold the you-are-here CX/CY in the frame
     // our V_MAP_LOOP hook runs in. On the releases V-MAP-LOOP is its own
     // routine with CX in var 4 and CY in var 5. On r242 the
@@ -1325,16 +1346,10 @@ static void z0_find_map_globals(EntryPoint &entrypoint, int &start) {
         // zr.V_MAP/V_MAP_BLINK_CALL here too. Back up from the anchor to
         // the CALL_VS2 blink call (ec 26 9f .. .. 00 cc 05 04 07 06) that
         // precedes it within ~0x20 bytes, then scan back for V-MAP's head.
-        uint32_t a = entrypoint.found_at_address;
-        uint32_t lo = a > 0x20 ? a - 0x20 : 0;
-        for (; a > lo; a--) {
-            if (memory[a] == 0xec && memory[a + 1] == 0x26 && memory[a + 2] == 0x9f &&
-                memory[a + 5] == 0x00 && memory[a + 6] == 0xcc && memory[a + 7] == 0x05 &&
-                memory[a + 8] == 0x04 && memory[a + 9] == 0x07 && memory[a + 10] == 0x06) {
-                zr.V_MAP_BLINK_CALL = a;
-                zr.V_MAP = find_zork0_v_map_head(a, 0x120);
-                break;
-            }
+        int32_t blink_call = find_pattern_backwards({ 0xec, 0x26, 0x9f, WILDCARD, WILDCARD, 0x00, 0xcc, 0x05, 0x04, 0x07, 0x06 }, entrypoint.found_at_address, 0x20);
+        if (blink_call != -1) {
+            zr.V_MAP_BLINK_CALL = blink_call;
+            zr.V_MAP = find_zork0_v_map_head(blink_call, 0x120);
         }
         fprintf(stderr, "zr.V_MAP: 0x%x (BLINK call 0x%x)\n", zr.V_MAP, zr.V_MAP_BLINK_CALL);
     }
@@ -1380,7 +1395,8 @@ static void z0_find_peg_move_number_fallback(void) {
 }
 
 // FG-COLOR/BG-COLOR fallback for revisions with no detectable V-COLOR
-// routine (r66/r296/r343). Without it fg_global_idx/bg_global_idx stay 0,
+// routine (r242 now; r296, r66 and r343 have their V-COLOR found, and it
+// gives the same two globals). Without it fg_global_idx/bg_global_idx stay 0,
 // so z0_update_colors() reads/writes global 0 and z0_update_after_autorestore
 // restores garbage colours (on r343, cyan on yellow on reopen).
 // The COLOR command's "<fg> text on a <bg> background" confirmation loads
@@ -1426,7 +1442,7 @@ void find_zork0_globals(void) {
             fprintf(stderr, "zr.SET_BORDER at address 0x%x\n", entrypoint.found_at_address);
             entrypoint.found_at_address = 0;
         } else if (entrypoint.fn == DRAW_NEW_COMP && entrypoint.found_at_address != 0) {
-            z0_find_draw_new_comp(entrypoint, start);
+            z0_find_draw_new_comp(entrypoint);
         } else if (entrypoint.fn == SETUP_SCREEN && entrypoint.found_at_address != 0) {
             zr.SETUP_SCREEN = entrypoint.found_at_address;
             fprintf(stderr, "zr.SETUP_SCREEN at address 0x%x\n", entrypoint.found_at_address);
@@ -1504,7 +1520,7 @@ void find_zork0_globals(void) {
             }
             entrypoint.found_at_address = 0;
         } else if (entrypoint.fn == TOWER_WIN_CHECK && entrypoint.found_at_address != 0) {
-            z0_find_tower_globals(entrypoint, start);
+            z0_find_tower_globals(entrypoint);
         } else if (entrypoint.fn == after_V_COLOR && end_of_color_addr != 0) {
             entrypoint.found_at_address = end_of_color_addr;
             fprintf(stderr, "after_V_COLOR at address 0x%x\n", entrypoint.found_at_address);
@@ -1549,15 +1565,17 @@ void find_zork0_globals(void) {
                 }
             }
         } else if (entrypoint.fn == z0_UPDATE_STATUS_LINE && entrypoint.found_at_address != 0) {
-            z0_find_status_line_globals(entrypoint, start);
+            z0_find_status_line_globals(entrypoint);
         } else if (entrypoint.fn == DEFAULT_COLORS && entrypoint.found_at_address != 0) {
             // The DEFAULT-COLORS routine opens with two stores into globals --
             // FG-COLOR <- DEFAULT-FG and BG-COLOR <- DEFAULT-BG -- but the
             // signature { 2d ?? ?? 2d ?? ?? } is just "two adjacent STOREs"
             // and is not unique. The routine only exists from r366 on; in
-            // r296/r343 (which lack it) it false-matches an unrelated
-            // variable-swap idiom whose store targets are *locals/stack* (e.g.
-            // r343 0x14423: STORE L00,Gaa / STORE Gaa,G43). Accepting that
+            // r296/r343 (which lack it) that signature alone false-matched an
+            // unrelated variable-swap idiom whose store targets are
+            // *locals/stack* (e.g. r343 0x14423: STORE L00,Gaa / STORE
+            // Gaa,G43). The table rows now take the bytes around the stores
+            // too and match nothing there, so this check is a second guard. Accepting that
             // would write garbage into
             // fg_global_idx/bg_global_idx/DEFAULT_FG/DEFAULT_BG and -- since
             // DEFAULT_COLORS() is a live hook, not a stub -- corrupt two
@@ -1621,15 +1639,8 @@ void find_zork0_globals(void) {
             if (start == -1) {
                 fprintf(stderr, "Did not find zg.F_PLAYS!\n");
             }
-        } else if (entrypoint.fn == WINPROP && entrypoint.found_at_address != 0) {
-            std::vector<uint8_t> patch = {0xaf, 0x01, 0x02, 0x00, 0xb8};
-            start = entrypoint.found_at_address + 2;
-            for (int i = 0; i < patch.size(); i++) {
-                fprintf(stderr, "Patching 0x%x at address 0x%x (previous value 0x%x)\n", patch[i], start + i, memory[start + i]);
-                store_byte(start + i, patch[i]);
-            }
         } else if (entrypoint.fn == SETUP_PBOZ && entrypoint.found_at_address != 0) {
-            z0_find_peggleboz_globals(entrypoint, start);
+            z0_find_peggleboz_globals(entrypoint);
         } else if (entrypoint.fn == DRAW_PILE && entrypoint.found_at_address != 0) {
             start = find_16_bit_values_in_pattern({0xcf, 0x2f, WILDCARD, WILDCARD, 0x01, 0x02 }, {&zt.PILE_TABLE}, entrypoint.found_at_address, 10);
             if (start != -1) {
@@ -1714,7 +1725,7 @@ void find_zork0_globals(void) {
             }
             entrypoint.found_at_address = 0;
         } else if (entrypoint.fn == V_MAP_LOOP && entrypoint.found_at_address != 0) {
-            z0_find_map_globals(entrypoint, start);
+            z0_find_map_globals(entrypoint);
         } else if (entrypoint.fn == DRAW_COMPASS_ROSE && entrypoint.found_at_address != 0) {
             // zr.DRAW_COMPASS_ROSE + zt.PICINF_TBL drive the *fallback*
             // compass path in z0_UPDATE_STATUS_LINE, used only by the
@@ -1751,4 +1762,6 @@ void find_zork0_globals(void) {
 
     z0_find_peg_move_number_fallback();
     z0_find_color_globals_fallback();
+
+    unhook_incomplete_fanucci();
 }

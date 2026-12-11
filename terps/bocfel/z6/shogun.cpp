@@ -132,23 +132,23 @@ static void setup_text_and_status(int P) {
 
     int SHIGH = status_height;
 
-    int X, HIGH = gscreenh, WIDE = gscreenw, SLEFT = 0, border_height;
+    int HIGH = gscreenh, WIDE = gscreenw, border_height;
 
     if (graphics_type != kGraphicsTypeApple2) {
         v6_define_window(&V6_STATUS_WINDOW, shogun_banner_width_left, 1, gscreenw - shogun_banner_width_left * 2, status_height);
     } else { // Apple II
         shogun_banner_width_left = 0;
         if (P == P_HINT_LOC) {
-            get_image_size(P_HINT_BORDER, &X, &border_height);
+            get_image_size(P_HINT_BORDER, nullptr, &border_height);
             SHIGH = border_height * imagescaley + v6_grid_height(3);
-            v6_define_window(&V6_STATUS_WINDOW, SLEFT * imagescalex, 1, WIDE * imagescalex,  SHIGH);
+            v6_define_window(&V6_STATUS_WINDOW, 0, 1, WIDE * imagescalex,  SHIGH);
         } else {
-            get_image_size(P_BORDER, &X, &border_height);
+            get_image_size(P_BORDER, nullptr, &border_height);
             if (get_global(sg.SCENE) == 0 || v6_graphics_off())
                 border_height = 0;
             // Graphics banner window
             v6_define_window(&SHOGUN_A2_BORDER_WIN, 1, status_height + 1, WIDE * imagescalex, border_height * imagescaley);
-            v6_define_window(&V6_STATUS_WINDOW, SLEFT * imagescalex, 1, WIDE * imagescalex,  status_height);
+            v6_define_window(&V6_STATUS_WINDOW, 0, 1, WIDE * imagescalex,  status_height);
 
             SHIGH += border_height * imagescaley;
         }
@@ -290,14 +290,22 @@ void INTERLUDE_STATUS_LINE(void) {
 // to:").
 static uint16_t current_menu_message;
 
+// A menu is a table: its first word is the number of entries, and entry n
+// (from 1) is the address of a string of bytes with a length byte in front.
+// Returns the address of entry n's first character, and its length.
+static uint16_t menu_entry(uint16_t menu, int n, uint8_t *length) {
+    uint16_t string_address = user_word(menu + n * 2);
+    *length = user_byte(string_address);
+    return string_address + 1;
+}
+
 // Writes the selected menu choice to the transcript stream. Called after
 // the player confirms a selection so the transcript records their choice.
 static void print_menu_line_to_transcript(uint16_t menu, uint16_t result) {
     output_stream(-1, 0);
     put_char(ZSCII_SPACE);
-    uint16_t string_address = user_word(menu + result * 2);
-    uint8_t length = user_byte(string_address);
-    uint16_t chr = string_address + 1;
+    uint8_t length;
+    uint16_t chr = menu_entry(menu, result, &length);
     for (int i = 0; i < length; i++) {
         uint16_t c = user_byte(chr++);
         put_char(c);
@@ -333,9 +341,8 @@ static void display_menu_line(uint16_t menu, uint16_t line, bool reverse, bool s
     strid_t stream = glk_window_get_stream(SHOGUN_MENU_WINDOW.id);
     if (reverse)
         garglk_set_reversevideo_stream(stream, 1);
-    uint16_t string_address = user_word(menu + line * 2);
-    uint8_t length = user_byte(string_address);
-    uint16_t chr = string_address + 1;
+    uint8_t length;
+    uint16_t chr = menu_entry(menu, line, &length);
     // The line is drawn from a game-supplied length byte (0..255) into a fixed
     // buffer, so the VoiceOver copy goes through MenuString and truncates.
     char str[40];
@@ -366,11 +373,10 @@ static void unselect_line(uint16_t menu, uint16_t line) {
 // size the menu grid window so all entries fit without truncation.
 static uint16_t menu_width(uint16_t MENU) {
     uint16_t num_items = user_word(MENU);
-    uint16_t string_start;
     uint16_t longest = 0;
     for (int i = 1; i <= num_items; i++) {
-        string_start = user_word(MENU + i * 2);
-        uint16_t string_length = user_byte(string_start);
+        uint8_t string_length;
+        menu_entry(MENU, i, &string_length);
         if (string_length > longest)
             longest = string_length;
     }
@@ -379,14 +385,26 @@ static uint16_t menu_width(uint16_t MENU) {
 
 constexpr int MAX_QUICKSEARCH = 25; // Maximum characters for type-ahead search
 
+// Clears the menu background window and prints the menu's message in it,
+// returning the message in `message` and its length. The text colour is set
+// each time: the stream keeps the colour of the moment, which is the theme's
+// unless the player chose one, and the theme's changes on a switch between
+// light and dark.
+static int print_menu_message(char *message, size_t size) {
+    glk_window_clear(SHOGUN_MENU_BG_WIN.id);
+    strid_t stream = glk_window_get_stream(SHOGUN_MENU_BG_WIN.id);
+    int length = print_long_zstr_to_cstr(current_menu_message, message, size);
+    garglk_set_zcolors_stream(stream, user_selected_foreground, zcolor_Current);
+    glk_put_string_stream(stream, message);
+    return length;
+}
+
 // Updates the menu background window to show the prompt message and the
 // characters typed so far for quick search.
 static void print_quicksearch(char *typed) {
-    glk_window_clear(SHOGUN_MENU_BG_WIN.id);
     strid_t stream = glk_window_get_stream(SHOGUN_MENU_BG_WIN.id);
     char menu_message[MENU_MESSAGE_MAX];
-    print_long_zstr_to_cstr(current_menu_message, menu_message, sizeof(menu_message));
-    glk_put_string_stream(stream, menu_message);
+    print_menu_message(menu_message, sizeof(menu_message));
     glk_put_char_stream(stream, '\n');
     glk_put_string_stream(stream, typed);
 }
@@ -402,12 +420,12 @@ static int quicksearch(uint16_t chr_to_find, char *typed_letters, int type_pos) 
     typed_letters[type_pos + 1] = 0;
     uint16_t cnt = user_word(current_menu); // first word of table is number of elements
     for (int i = 1; i <= cnt; i++) {
-        uint16_t string_address = user_word(current_menu + i * 2);
-        uint8_t length = user_byte(string_address);
+        uint8_t length;
+        uint16_t chars = menu_entry(current_menu, i, &length);
         if (type_pos < length && type_pos >= 0) {
             bool found = true;
             for (int j = type_pos; j >= 0; j--) {
-                uint8_t chr_in_string = tolower(user_byte(string_address + j + 1));
+                uint8_t chr_in_string = tolower(user_byte(chars + j));
                 if (chr_in_string != typed_letters[j]) {
                     found = false;
                     break;
@@ -446,17 +464,10 @@ static void update_menu(void) {
     }
     v6_define_window(&SHOGUN_MENU_BG_WIN, shogun_banner_width_left, menutop, (gscreenw - width) / 2  - shogun_banner_width_left, height);
 
-    strid_t menubg = glk_window_get_stream(SHOGUN_MENU_BG_WIN.id);
     win_refresh(SHOGUN_MENU_BG_WIN.id->peer, 0, 0);
     win_setbgnd(SHOGUN_MENU_BG_WIN.id->peer, user_selected_background);
-    glk_window_clear(SHOGUN_MENU_BG_WIN.id);
     char str[MENU_MESSAGE_MAX];
-    print_long_zstr_to_cstr(current_menu_message, str, sizeof(str));
-    // get_from_menu() gave this stream the text colour of the moment, which
-    // is the theme's unless the player chose one, and the theme's changes on
-    // a switch between light and dark.
-    garglk_set_zcolors_stream(menubg, user_selected_foreground, zcolor_Current);
-    glk_put_string_stream(menubg, str);
+    print_menu_message(str, sizeof(str));
 
     if (SHOGUN_MENU_WINDOW.id == nullptr) {
         SHOGUN_MENU_WINDOW.id = gli_new_window(wintype_TextGrid, 0);
@@ -486,7 +497,6 @@ static int menu_select(uint16_t menu, uint16_t selection) {
     update_menu();
     SHOGUN_MENU_WINDOW.style.reset(STYLE_REVERSE);
 
-    uint16_t mouse_click_addr = header.extension_table + 2;
     int16_t y, new_selection;
     int type_pos = 0;
     char typed_letters[MAX_QUICKSEARCH + 1];
@@ -505,12 +515,12 @@ static int menu_select(uint16_t menu, uint16_t selection) {
         glk_request_mouse_event(SHOGUN_MENU_WINDOW.id);
         uint16_t chr = internal_read_char();
         int width = menu_width(current_menu);
-        int x;
+        int16_t x;
         switch (chr) {
             case ZSCII_CLICK_SINGLE:
             case ZSCII_CLICK_DOUBLE:
-                x = word(mouse_click_addr) - 1;
-                y = word(mouse_click_addr + 2);
+                v6_mouse_click(&x, &y);
+                x--;
                 if (x > 0 && y > 0 && x < width && y <= cnt) {
                     move_selection(y);
                     if (chr == ZSCII_CLICK_DOUBLE) {
@@ -588,11 +598,8 @@ static int get_from_menu(uint16_t MSG, uint16_t MENU, int default_selection) {
 
     uint16_t result = 0;
     while (result == 0) {
-        glk_window_clear(SHOGUN_MENU_BG_WIN.id);
         char message[MENU_MESSAGE_MAX];
-        int length = print_long_zstr_to_cstr(MSG, message, sizeof(message));
-        garglk_set_zcolors_stream(glk_window_get_stream(SHOGUN_MENU_BG_WIN.id), user_selected_foreground, zcolor_Current);
-        glk_put_string_stream(glk_window_get_stream(SHOGUN_MENU_BG_WIN.id), message);
+        int length = print_menu_message(message, sizeof(message));
         print_zstring_to_transcript(MSG);
         win_menuitem(kV6MenuTitle, 0, kV6MenuTypeShogun, 0, const_cast<char *>(message), length);
 
@@ -756,13 +763,10 @@ static ShogunBorderType resolve_shogun_border(ShogunBorderType requested) {
 static void shogun_clear_covering_graphics_window(void) {
     if (current_graphics_buf_win == graphics_bg_glk || current_graphics_buf_win == nullptr)
         return;
-    if (current_graphics_buf_win == graphics_fg_glk)
-        graphics_fg_glk = nullptr;
     // Suppress the redraw that would otherwise flash the new border in the
     // wrong colour while the old image is still on screen.
     image_needs_redraw = false;
-    glk_window_set_background_color(current_graphics_buf_win, user_selected_background);
-    glk_window_clear(current_graphics_buf_win);
+    v6_clear_window_to(current_graphics_buf_win, user_selected_background);
     v6_delete_glk_win(current_graphics_buf_win);
 }
 
@@ -952,12 +956,7 @@ void CENTER_PIC(void) {
         }
         return;
     }
-    if (SHOGUN_CREST_WINDOW.id != nullptr && SHOGUN_CREST_WINDOW.id->type != wintype_Graphics) {
-        v6_delete_win(&SHOGUN_CREST_WINDOW);
-    }
-    if (SHOGUN_CREST_WINDOW.id == nullptr) {
-        SHOGUN_CREST_WINDOW.id = gli_new_window(wintype_Graphics, 0);
-    }
+    v6_remap_win_to_type(&SHOGUN_CREST_WINDOW, wintype_Graphics);
     int width, height;
     get_image_size(P_CREST, &width, &height);
     v6_define_window(&SHOGUN_CREST_WINDOW, V6_STATUS_WINDOW.x_origin, V6_STATUS_WINDOW.y_size + imagescaley * 2, V6_STATUS_WINDOW.x_size, height * imagescaley + 2 * gcellh);
@@ -966,8 +965,7 @@ void CENTER_PIC(void) {
     if (screenmode == MODE_SHOGUN_MENU) {
         V6_TEXT_BUFFER_WINDOW.y_size -= SHOGUN_MENU_WINDOW.y_size;
     }
-    glk_window_set_background_color(SHOGUN_CREST_WINDOW.id, user_selected_background);
-    glk_window_clear(SHOGUN_CREST_WINDOW.id);
+    v6_clear_window_to(SHOGUN_CREST_WINDOW.id, user_selected_background);
     width *= imagescalex;
     height *= imagescaley;
 
@@ -1131,9 +1129,10 @@ static int maze_mouse_f(void) {
     const int player_center_x = maze_offset_x + get_global(sg.MAZE_X) * BX + BX / 2;
     const int player_center_y = maze_offset_y + get_global(sg.MAZE_Y) * BY + BY / 2;
 
-    const uint16_t mouse_click_addr = header.extension_table + 2;
-    const int16_t mouse_x = word(mouse_click_addr) - 1;
-    const int16_t mouse_y = word(mouse_click_addr + 2) - 1;
+    int16_t mouse_x, mouse_y;
+    v6_mouse_click(&mouse_x, &mouse_y);
+    mouse_x--;
+    mouse_y--;
 
     const int16_t dx = mouse_x - player_center_x;
     const int16_t dy = mouse_y - player_center_y;
@@ -1229,10 +1228,6 @@ static void simplify_maze(void) {
     }
 }
 
-// Flag to suppress re-asking the maze simplification question on autorestore,
-// since the player already answered it in the original session.
-bool dont_repeat_question_on_autorestore = false;
-
 // Called after the Z-machine builds the maze. Prompts the player to optionally
 // simplify the maze (fill in dead ends) for a better text-only experience.
 void after_BUILDMAZE(void) {
@@ -1297,7 +1292,6 @@ void shogun_draw_title_image(void) {
             if (current_graphics_buf_win == graphics_fg_glk)
                 current_graphics_buf_win = graphics_bg_glk;
             v6_delete_glk_win(graphics_fg_glk);
-            graphics_fg_glk = nullptr;
         }
         screenmode = MODE_SLIDESHOW;
         return;
@@ -1308,13 +1302,12 @@ void shogun_draw_title_image(void) {
     current_graphics_buf_win = graphics_fg_glk;
     glk_request_mouse_event(graphics_fg_glk);
     int width, height;
-    get_image_size(1, &width, &height);
+    get_image_size(kShogunTitleImage, &width, &height);
     float scale = gscreenw / ((float)width * pixelwidth);
     int ypos = gscreenh - height * scale + 1;
     if (graphics_type == kGraphicsTypeMacBW)
         ypos += 2;
-    glk_window_set_background_color(graphics_fg_glk, monochrome_white);
-    glk_window_clear(graphics_fg_glk);
+    v6_clear_window_to(graphics_fg_glk, monochrome_white);
     draw_inline_image(graphics_fg_glk, kShogunTitleImage, 0, ypos, scale, false);
     screenmode = MODE_SLIDESHOW;
     win_setbgnd(V6_TEXT_BUFFER_WINDOW.id->peer, monochrome_white);
@@ -1466,8 +1459,7 @@ void shogun_update_after_autorestore(void) {
         shogun_set_status_window_colors();
 
     if (current_graphics_buf_win) {
-        glk_window_set_background_color(current_graphics_buf_win, user_selected_background);
-        glk_window_clear(current_graphics_buf_win);
+        v6_clear_window_to(current_graphics_buf_win, user_selected_background);
     }
 
     if (V6_TEXT_BUFFER_WINDOW.id != nullptr)

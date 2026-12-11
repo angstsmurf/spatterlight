@@ -6,8 +6,6 @@
 // in zorkzero.cpp.
 
 #include <algorithm>
-#include <cmath>
-#include <initializer_list>
 
 #include "memory.h"
 #include "objects.h"
@@ -36,8 +34,15 @@ constexpr int SN_BOTTOM = 425;
 constexpr int zorkzero_tower_of_bozbar_bottom = 426;
 constexpr int zorkzero_tower_of_bozbar_split = 428;
 
+constexpr int PBOZ_SPLIT = 402;
+
+constexpr int EXIT_BOX = 463;
+constexpr int SHOW_MOVES_BOX = 464;
 constexpr int UNDO_BOX = 465;
+constexpr int RESTART_BOX = 466;
+constexpr int DIM_SHOW_MOVES_BOX = 467;
 constexpr int DIM_UNDO_BOX = 468;
+constexpr int DIM_RESTART_BOX = 469;
 
 constexpr int PBOZ_RESTART_BOX_LOC = 472;
 constexpr int PBOZ_SHOW_MOVES_BOX_LOC = 473;
@@ -130,14 +135,7 @@ static void fanucci_window(int index, int x, int y, int num_chars) {
     win->y_size = v6_grid_height(1);
     win->x = 1;
     win->y = 1;
-    if (win->id != nullptr && win->id->type != wintype_TextGrid) {
-        gli_delete_window(win->id);
-        win->id = nullptr;
-    }
-
-    if (win->id == nullptr) {
-        win->id = gli_new_window(wintype_TextGrid, 0);
-    }
+    v6_remap_win_to_grid(win);
     win_maketransparent(win->id->peer);
     v6_sizewin(win);
     glk_window_clear(win->id);
@@ -223,14 +221,29 @@ constexpr glui32 FANUCCI_COMMAND_GRID_ROCK = 0x56364647; // 'V6FG'
 // Whether to use narrow (Apple IIe) command labels with 8-char spacing
 static bool fanucci_window_is_narrow = false;
 
+// The 15 plays are laid out in a grid of 5 columns and 3 lines, numbered
+// down each column first.
+constexpr int kFanucciColumns = 5;
+constexpr int kFanucciLines = 3;
+constexpr int kFanucciPlays = kFanucciColumns * kFanucciLines;
+// The grid's width in characters, wide or narrow, and the width of each
+// column in it.
+constexpr int kFanucciWideGridWidth = 64;
+constexpr int kFanucciNarrowGridWidth = 40;
+constexpr int kFanucciWideColumnWidth = 14;
+constexpr int kFanucciNarrowColumnWidth = 8;
+
+static int fanucci_menu_space(void) {
+    return fanucci_window_is_narrow ? kFanucciNarrowColumnWidth : kFanucciWideColumnWidth;
+}
+
 // Displays or un-highlights a command in the Fanucci play selection grid.
 // The 15 commands are arranged in a 5-column x 3-row grid. When bold is
 // true, prefixes the command with '>' in Subheader style.
 static void fanucci_select_command(int ptr, bool bold) {
     glk_set_window(fanucci_command_grid);
-    glui32 menu_space = fanucci_window_is_narrow ? 8 : 14;
-    glui32 line = ptr % 3;
-    glui32 col = ptr / 3 * menu_space;
+    glui32 line = ptr % kFanucciLines;
+    glui32 col = ptr / kFanucciLines * fanucci_menu_space();
     glk_window_move_cursor(fanucci_command_grid, col, line);
     if (bold) {
         glk_set_style(style_Subheader);
@@ -264,20 +277,20 @@ static void unbold_move(int ptr) {
 // Converts a mouse click position in the command grid window to a command
 // index (0-14). Returns -1 if the click is outside the grid.
 static int mouse_ptr_in_grid(void) {
-    uint16_t width = fanucci_window_is_narrow ?
-        8 : 14;
-    uint16_t mouse_click_addr = header.extension_table + 2;
-    int16_t x = word(mouse_click_addr) - 1;
-    int16_t y = word(mouse_click_addr + 2) - 1;
+    uint16_t width = fanucci_menu_space();
+    int16_t x, y;
+    v6_mouse_click(&x, &y);
+    x--;
+    y--;
 
-    if (y > 2)
+    if (y >= kFanucciLines)
         return -1;
 
     int column = x / width;
-    if (column > 4)
+    if (column >= kFanucciColumns)
         return -1;
 
-    return column * 3 + y;
+    return column * kFanucciLines + y;
 }
 
 // Main input loop for selecting a Fanucci play. Handles keyboard navigation
@@ -321,8 +334,8 @@ static bool pick_play() {
             }
         }
 
-        int column = ptr / 3;
-        int line = ptr % 3;
+        int column = ptr / kFanucciLines;
+        int line = ptr % kFanucciLines;
         switch(tolower(key)) {
             case ZSCII_CLICK_SINGLE:
                 break;
@@ -345,7 +358,7 @@ static bool pick_play() {
                     ptr--;
                 }
                 else {
-                    ptr += 2;
+                    ptr += kFanucciLines - 1;
                 }
                 bold_move(ptr);
                 break;
@@ -354,11 +367,11 @@ static bool pick_play() {
             case ZSCII_KEY2:
             case 'd':
                 unbold_move(ptr);
-                if (line < 2) {
+                if (line < kFanucciLines - 1) {
                     ptr++;
                 }
                 else {
-                    ptr -= 2;
+                    ptr -= kFanucciLines - 1;
                 }
                 bold_move(ptr);
                 break;
@@ -368,9 +381,9 @@ static bool pick_play() {
             case 'l':
                 unbold_move(ptr);
                 if (column > 0) {
-                    ptr -= 3;
+                    ptr -= kFanucciLines;
                 } else {
-                    ptr += 12;
+                    ptr += kFanucciPlays - kFanucciLines;
                 }
                 bold_move(ptr);
                 break;
@@ -380,10 +393,10 @@ static bool pick_play() {
             case 'r':
             case ZSCII_SPACE:
                 unbold_move(ptr);
-                if (column < 4) {
-                    ptr += 3;
+                if (column < kFanucciColumns - 1) {
+                    ptr += kFanucciLines;
                 } else {
-                    ptr -= 12;
+                    ptr -= kFanucciPlays - kFanucciLines;
                 }
                 bold_move(ptr);
                 break;
@@ -415,10 +428,8 @@ static bool score_check(void) {
 // Deletes the Fanucci command grid and the card-label grids (windows[2..6])
 // and returns to normal mode.
 static void teardown_fanucci_windows(void) {
-    if (fanucci_command_grid != nullptr) {
-        gli_delete_window(fanucci_command_grid);
-        fanucci_command_grid = nullptr;
-    }
+    v6_delete_glk_win(fanucci_command_grid);
+    fanucci_command_grid = nullptr;
     for (int i = 2; i < 7; i++)
         v6_delete_win(&windows[i]);
     screenmode = MODE_NORMAL;
@@ -510,11 +521,8 @@ void z0_erase_window(int16_t index) {
         // Hide the fullscreen foreground graphics window the sample took over
         // and switch drawing back to the background window (cf.
         // DISPLAY_BORDER).
-        if (current_graphics_buf_win == graphics_fg_glk) {
-            win_sizewin(graphics_fg_glk->peer, 0, 0, 0, 0);
-            glk_cancel_char_event(graphics_fg_glk);
-            current_graphics_buf_win = graphics_bg_glk;
-        }
+        if (current_graphics_buf_win == graphics_fg_glk)
+            v6_hide_front_graphics_window();
         screenmode = MODE_NORMAL;
         break;
 
@@ -538,11 +546,20 @@ void z0_erase_window(int16_t index) {
 // flush_bitmap() stretches the pixmap from the window's top left corner by
 // imagescalex and imagescaley, so dividing by those gives the pixmap position.
 static bool within(int left, int top, int width, int height) {
-    uint16_t mouse_click_addr = header.extension_table + 2;
-    int x = (int16_t)word(mouse_click_addr) / imagescalex;
-    int y = (int16_t)word(mouse_click_addr + 2) / imagescaley;
+    int16_t click_x, click_y;
+    v6_mouse_click(&click_x, &click_y);
+    int x = click_x / imagescalex;
+    int y = click_y / imagescaley;
 
     return (x >= left && x < left + width && y >= top && y < top + height);
+}
+
+// Starts a mini-game board: an empty pixmap in the current graphics window,
+// with `border` drawn into it at full size.
+static void begin_board(int border) {
+    clear_image_buffer();
+    ensure_pixmap(current_graphics_buf_win);
+    draw_to_pixmap_unscaled(border, 0, 0);
 }
 
 // Redraws the entire Double Fanucci display: border graphics, all cards,
@@ -608,9 +625,7 @@ static void redraw_fanucci(void) {
     card_space *= imagescalex;
 
     update_scores();
-    clear_image_buffer();
-    ensure_pixmap(current_graphics_buf_win);
-    draw_to_pixmap_unscaled(zorkzero_double_fanucci_border, 0, 0);
+    begin_board(zorkzero_double_fanucci_border);
     draw_cards();
 
     // Make a separate grid window for each card label
@@ -638,7 +653,7 @@ static void redraw_fanucci(void) {
 
     win_maketransparent(fanucci_command_grid->peer);
 
-    int fanucci_command_window_width = v6_grid_width(64);
+    int fanucci_command_window_width = v6_grid_width(kFanucciWideGridWidth);
     int xpos = (gscreenw - fanucci_command_window_width) / 2;
 
     // Use abbreviated Apple II commands and
@@ -647,7 +662,7 @@ static void redraw_fanucci(void) {
     int min_left = x - ggridmarginx - 2 * gcellw;
     if (xpos < min_left) {
         fanucci_window_is_narrow = true;
-        fanucci_command_window_width = v6_grid_width(40);
+        fanucci_command_window_width = v6_grid_width(kFanucciNarrowGridWidth);
         xpos = (gscreenw - fanucci_command_window_width) / 2 - gcellw;
     } else {
         fanucci_window_is_narrow = false;
@@ -666,7 +681,7 @@ static void redraw_fanucci(void) {
 
     int stored_last_bold_move = last_bold_move;
     // Print the commands inside the grid
-    for (int i = 0; i < 15; i++) {
+    for (int i = 0; i < kFanucciPlays; i++) {
         unbold_move(i);
     }
     if (stored_last_bold_move != -1)
@@ -829,9 +844,7 @@ static int last_pile = 0;
 // Redraws the entire Snarfem display: border, all 4 piles, flower hints,
 // numbered selection boxes, and positions the text buffer window below.
 static void draw_snarfem(void) {
-    clear_image_buffer();
-    ensure_pixmap(current_graphics_buf_win);
-    draw_to_pixmap_unscaled(zorkzero_snarfem_border, 0, 0);
+    begin_board(zorkzero_snarfem_border);
     for(int i = 1; i <= 4; i++)
         snarfem_draw_pile(i);
     DRAW_FLOWERS();
@@ -857,12 +870,17 @@ static void draw_snarfem(void) {
 }
 
 
+// The mini-game boards fill the screen: shrink both status windows to
+// nothing.
+static void hide_status_windows(void) {
+    z0_hide_right_status();
+    v6_define_window(&V6_STATUS_WINDOW, 0, 0, 0, 0);
+}
+
 // Z-machine entry point: initializes the Snarfem game display.
 // Hides the status bar, draws the board, and sets up the text window.
 void SETUP_SN(void) {
-    z0_hide_right_status();
-
-    v6_define_window(&V6_STATUS_WINDOW, 0, 0, 0, 0);
+    hide_status_windows();
 
     draw_snarfem();
     set_current_window(&V6_TEXT_BUFFER_WINDOW);
@@ -942,27 +960,37 @@ static bool box_clicked(int pic, int location_pic) {
     return within(left, top, width, height);
 }
 
-// Draws a Peggleboz UI button (Restart, Show Moves, or Exit) at its
-// designated location.
-void z0_draw_peggleboz_box_image(uint16_t pic) {
+// If the game is in Peggleboz and the picture is one of its UI buttons
+// (Restart, Show Moves or Exit), draws it at its designated location and
+// returns true. Otherwise draws nothing and returns false.
+bool z0_draw_peggleboz_box_image(uint16_t pic) {
+    if (get_global(zg.CURRENT_SPLIT) != PBOZ_SPLIT)
+        return false;
+
     switch (pic) {
         case RESTART_BOX:
         case DIM_RESTART_BOX:
             draw_box(pic, PBOZ_RESTART_BOX_LOC);
-            return;
+            return true;
         case SHOW_MOVES_BOX:
         case DIM_SHOW_MOVES_BOX:
             draw_box(pic, PBOZ_SHOW_MOVES_BOX_LOC);
-            return;
+            return true;
         case EXIT_BOX:
             draw_box(pic, PBOZ_EXIT_BOX_LOC);
-            return;
+            return true;
         default:
-            fprintf(stderr, "Error! Unhandled peggleboz image!\n");
+            return false;
     }
 }
 
 static const int kPegBoardTableSize = 43;
+
+// The address of word i of BOARD-TABLE. Each hole has a pair of words there,
+// its y and then its x; i is even for the first word of a pair.
+static uint16_t board_entry(int i) {
+    return zt.BOARD_TABLE + i * 2;
+}
 
 // Redraws the entire Peggleboz board: border, all peg positions (delegated
 // to the game's DRAW-PEGS routine), UI buttons (dimmed if no move has been
@@ -973,16 +1001,14 @@ static void draw_peggles(void) {
     if (zt.PBOZ_PIC_TABLE == 0 || zt.BOARD_TABLE == 0 || zr.DRAW_PEGS == 0)
         return;
 
-    clear_image_buffer();
-    ensure_pixmap(current_graphics_buf_win);
-    draw_to_pixmap_unscaled(zorkzero_peggleboz_border, 0, 0);
+    begin_board(zorkzero_peggleboz_border);
 
     int width, height;
     for (int i = 2; i < kPegBoardTableSize; i += 2) {
         uint16_t pic = user_word(zt.PBOZ_PIC_TABLE + i - 2);
         get_image_size(pic, &width, &height);
-        store_word(zt.BOARD_TABLE + i * 2, height);
-        store_word(zt.BOARD_TABLE + (i + 1) * 2, width);
+        store_word(board_entry(i), height);
+        store_word(board_entry(i + 1), width);
     }
 
     call_routine(zr.DRAW_PEGS); // <DRAW-PEGS>
@@ -1013,11 +1039,7 @@ static bool skip_pboz = false;
 // bar, sets attributes on game objects, draws the board, and offers
 // auto-solve for accessibility.
 void SETUP_PBOZ(void) {
-    z0_hide_right_status();
-
-    if (V6_STATUS_WINDOW.id != nullptr) {
-        v6_define_window(&V6_STATUS_WINDOW, 0, 0, 0, 0);
-    }
+    hide_status_windows();
 
     // Each of attributes 1-21 of NOT-HERE-OBJECT is a hole on the board, and
     // a set attribute means that its peg is out of play. The game starts
@@ -1059,10 +1081,10 @@ static uint16_t pboz_click(void) {
     get_image_size(UNHL_PEG, &peg_width, &peg_height);
 
     for (int i = 2; i < kPegBoardTableSize; i += 2) {
-        top = user_word(zt.BOARD_TABLE + i * 2);
-        left = user_word(zt.BOARD_TABLE + (i + 1) * 2);
+        top = user_word(board_entry(i));
+        left = user_word(board_entry(i + 1));
         if (within(left - expand_width, top, peg_width + 2 * expand_width, peg_height + expand_height)) {
-            return i / 2 + 64; // "divide in half and convert to ASCII"
+            return 'A' - 1 + i / 2; // "divide in half and convert to ASCII"
         }
     }
     win_beep(1);
@@ -1127,6 +1149,19 @@ void DISPLAY_MOVES(void) {
 // weight cannot be placed on a lighter one).
 
 static const int kTowerWeights = 6;
+static const int kTowerPegs = 3;
+
+// The table of weights on a peg: 0 left, 1 centre, 2 right.
+static uint16_t peg_table(int peg) {
+    switch (peg) {
+        case 0:
+            return zt.LEFT_PEG_TABLE;
+        case 1:
+            return zt.CENTER_PEG_TABLE;
+        default:
+            return zt.RIGHT_PEG_TABLE;
+    }
+}
 
 // Clears a peg table, removing all weights from that peg.
 static void clear_peg_table(uint16_t table) {
@@ -1145,28 +1180,28 @@ static bool tower_solved = false;
 // tree and the peg tables, then redraws the display.
 static void solve_tower(uint8_t c) {
     uint16_t peg = 0;
-    uint16_t table = 0;
+    int peg_index;
     switch (c) {
         case 'l':
             peg = zo.LEFT_PEG;
-            table = zt.LEFT_PEG_TABLE;
+            peg_index = 0;
             break;
         case 'c':
             peg = zo.CENTER_PEG;
-            table = zt.CENTER_PEG_TABLE;
+            peg_index = 1;
             break;
         case 'r':
             peg = zo.RIGHT_PEG;
-            table = zt.RIGHT_PEG_TABLE;
+            peg_index = 2;
             break;
         default:
             fprintf(stderr, "solve_tower: unknown peg '%c'\n", c);
             return;
     }
+    uint16_t table = peg_table(peg_index);
 
-    clear_peg_table(zt.LEFT_PEG_TABLE);
-    clear_peg_table(zt.CENTER_PEG_TABLE);
-    clear_peg_table(zt.RIGHT_PEG_TABLE);
+    for (int i = 0; i < kTowerPegs; i++)
+        clear_peg_table(peg_table(i));
 
     // Heaviest first, so that the lightest ends up on top.
     const uint16_t weights[kTowerWeights] = {
@@ -1273,11 +1308,7 @@ static bool undoing = true;
 // The Undo button is dimmed if the last action was already an undo or
 // if the puzzle is in its winning state.
 static void draw_tower_of_bozbar(void) {
-    z0_hide_right_status();
-
-    if (V6_STATUS_WINDOW.id != nullptr) {
-        v6_define_window(&V6_STATUS_WINDOW, 0, 0, 0, 0);
-    }
+    hide_status_windows();
 
     // Six location pictures give the six heights a weight can sit at, from
     // the bottom of a peg up. The first three also give the x of the left,
@@ -1294,12 +1325,9 @@ static void draw_tower_of_bozbar(void) {
             store_word(zt.B_X_TBL + i * 2, width);
     }
 
-    clear_image_buffer();
-    ensure_pixmap(current_graphics_buf_win);
-    draw_to_pixmap_unscaled(zorkzero_tower_of_bozbar_border, 0, 0);
-    draw_peg(zt.LEFT_PEG_TABLE, 0);
-    draw_peg(zt.CENTER_PEG_TABLE, 1);
-    draw_peg(zt.RIGHT_PEG_TABLE, 2);
+    begin_board(zorkzero_tower_of_bozbar_border);
+    for (int i = 0; i < kTowerPegs; i++)
+        draw_peg(peg_table(i), i);
 
     // The boxes are there to be clicked on. r242 has no mouse support in the
     // tower (no B-MOUSE-PEG-PICK) and never draws them.
@@ -1353,6 +1381,9 @@ void B_MOUSE_PEG_PICK(void) {
 // pegs. Returns the weight number as ASCII ('1'-'6'), a button key, or
 // ZSCII_CLICK_SINGLE if nothing valid was clicked.
 static uint8_t pick_weight(void) {
+    // P?SIZE, which holds a weight's number (1-6) in B-MOUSE-WEIGHT-PICK.
+    // It is property 41 on the six weights in every release, r242 included.
+    constexpr int kSizeProperty = 0x29;
     int left, top, weight_width, weight_height, num;
     if (box_clicked(UNDO_BOX, TOWER_UNDO_BOX_LOC))
         return 'U';
@@ -1360,26 +1391,21 @@ static uint8_t pick_weight(void) {
         return 'X';
     get_image_size(B_1_WEIGHT, &weight_width, &weight_height);
     weight_height++;
-    uint16_t tbl = zt.LEFT_PEG_TABLE;
-    for (int cnt_x = 0; cnt_x < 3; cnt_x++) {
+    for (int cnt_x = 0; cnt_x < kTowerPegs; cnt_x++) {
+        uint16_t tbl = peg_table(cnt_x);
         for (int cnt_y = 0; cnt_y < kTowerWeights; cnt_y++) {
             left = user_word(zt.B_X_TBL + cnt_x * 2);
             top = user_word(zt.B_Y_TBL + cnt_y * 2);
             if (within(left, top, weight_width, weight_height)) {
                 num = user_word(tbl + cnt_y * 2);
                 if (num != 0) {
-                    num = internal_get_prop(num, 0x29);
+                    num = internal_get_prop(num, kSizeProperty);
                     if (num >= 1 && num <= 6)
-                        return num + 48;
+                        return '0' + num;
                 }
                 win_beep(1);
                 return ZSCII_CLICK_SINGLE;
             }
-        }
-        if (cnt_x == 0) {
-            tbl = zt.CENTER_PEG_TABLE;
-        } else {
-            tbl = zt.RIGHT_PEG_TABLE;
         }
     }
     win_beep(1);
@@ -1401,14 +1427,13 @@ void B_MOUSE_WEIGHT_PICK(void) {
 bool redraw_minigame_on_resize(uint16_t current_split) {
     if (current_split == zorkzero_tower_of_bozbar_split) {
         draw_tower_of_bozbar();
-        flush_image_buffer();
         return true;
     }
     if (current_split == PBOZ_SPLIT) {
         draw_peggles();
         if (selected_peg_pos != 0) {
-            uint16_t CY = user_word(zt.BOARD_TABLE + selected_peg_pos * 2);
-            uint16_t CX = user_word(zt.BOARD_TABLE + (selected_peg_pos + 1) * 2);
+            uint16_t CY = user_word(board_entry(selected_peg_pos));
+            uint16_t CX = user_word(board_entry(selected_peg_pos + 1));
             update_blink_coordinates(CX, CY);
             // Without a BLINK-TBL (before r366) the highlight is blinked by a
             // timed INPUT in BLINK. Re-arm the timer that
@@ -1443,10 +1468,10 @@ void restore_fanucci_command_grid(void) {
     if (fanucci_command_grid == nullptr)
         return;
 
-    // As decided in redraw_fanucci(): the wide grid is 64 characters across
+    // As decided in redraw_fanucci()
     glui32 width;
     glk_window_get_size(fanucci_command_grid, &width, nullptr);
-    fanucci_window_is_narrow = (width < 64 || options.int_number == INTERP_APPLE_IIE);
+    fanucci_window_is_narrow = (width < kFanucciWideGridWidth || options.int_number == INTERP_APPLE_IIE);
     glk_request_mouse_event(fanucci_command_grid);
 }
 
@@ -1460,8 +1485,8 @@ void restore_selected_peg(void) {
 
     uint16_t x, y;
     if (zg.BLINK_TBL != 0) {
-        y = user_word(get_global(zg.BLINK_TBL) + 3 * 2);
-        x = user_word(get_global(zg.BLINK_TBL) + 4 * 2);
+        y = user_word(get_global(zg.BLINK_TBL) + BLINK_TBL_Y);
+        x = user_word(get_global(zg.BLINK_TBL) + BLINK_TBL_X);
     } else if (current_frame_nlocals() >= 4 && variable(1) == UNHL_PEG && variable(2) == HL_PEG) {
         // The revisions without a BLINK-TBL (and global 0 is not a table) keep
         // the coordinates in the locals of BLINK only: PIC1, PIC2, Y and X.
@@ -1475,8 +1500,8 @@ void restore_selected_peg(void) {
         return;
 
     for (int i = 2; i < kPegBoardTableSize; i += 2) {
-        if (user_word(zt.BOARD_TABLE + i * 2) == y
-            && user_word(zt.BOARD_TABLE + (i + 1) * 2) == x) {
+        if (user_word(board_entry(i)) == y
+            && user_word(board_entry(i + 1)) == x) {
             selected_peg_pos = i;
             update_blink_coordinates(x, y);
             return;

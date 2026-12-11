@@ -137,16 +137,6 @@ std::vector<EntryPoint> shogun_entrypoints = {
         shogun_DISPLAY_BORDER
     },
 
-    {
-        Game::Shogun,
-        "DISPLAY-BORDER alt",
-        { 0xb8, 0x04, 0xff, 0x7f, 0x01, 0xc5, 0x2d, 0x01 },
-        2,
-        0,
-        true,
-        shogun_DISPLAY_BORDER
-    },
-
     // DISPLAY-BORDER, CENTER-PIC-X, CENTER-PIC and MARGINAL-PIC all open with
     // the same PICINF L01,TABLE ?~RFALSE (be 06 8f 01 .. .. 40), so the
     // CENTER-PIC-X rows include the locals count that precedes a routine
@@ -426,7 +416,8 @@ std::vector<EntryPoint> shogun_entrypoints = {
 };
 
 // UPDATE-STATUS-LINE: the globals the status line is drawn from.
-static void shogun_find_status_line_globals(EntryPoint &entrypoint, int &start) {
+static void shogun_find_status_line_globals(EntryPoint &entrypoint) {
+    int start;
 
     uint8_t dummy;
     start = find_globals_in_pattern({ 0x47, 0x00, 0x04, 0xc6, 0x61, WILDCARD, WILDCARD, 0xc5, 0x0d, 0x01, 0x01, 0xa0, 0x01, 0x4a, 0x61, WILDCARD, WILDCARD, 0x46, 0x61, WILDCARD, WILDCARD, 0xc0 }, { &sg.HERE, &dummy, &sg.SCORE, &dummy, &sg.MOVES, &dummy }, entrypoint.found_at_address, 100);
@@ -435,7 +426,7 @@ static void shogun_find_status_line_globals(EntryPoint &entrypoint, int &start) 
 
     if (start != -1) {
         sg.SCENE = global_index(memory[start + 8]);
-        st.SCENE_NAMES = (memory[start + 6] << 8) | memory[start + 7];
+        st.SCENE_NAMES = word(start + 6);
 
         start = find_globals_in_pattern({ 0xc1, 0x97, WILDCARD, 0x01, 0x03, 0xe1 }, { &sg.MACHINE }, start, 300);
 
@@ -473,35 +464,40 @@ static void shogun_find_status_line_globals(EntryPoint &entrypoint, int &start) 
 }
 
 // MAZE-MOUSE-F: the globals and tables of the maze.
-static void shogun_find_maze_globals(EntryPoint &entrypoint, int &start) {
+static void shogun_find_maze_globals(EntryPoint &entrypoint) {
+    int start;
+
+    // Each search goes on after the previous match. On a miss the -1 is
+    // passed on as it is, and the searches after it miss too, rather than
+    // `start + 1` wrapping round to the start of memory.
+    auto after = [](int pos) { return pos == -1 ? -1 : pos + 1; };
 
     // RET L00
     patch_ret_local(entrypoint.found_at_address, 1);
 
     start = find_globals_in_pattern({ 0x76, WILDCARD, 0x06, 0x00 }, { &sg.MAZE_Y }, entrypoint.found_at_address, 300);
     if (start != -1) {
-        start = find_globals_in_pattern({ 0x76, WILDCARD, 0x05, 0x00 }, { &sg.MAZE_X }, start + 1, 300);
+        start = find_globals_in_pattern({ 0x76, WILDCARD, 0x05, 0x00 }, { &sg.MAZE_X }, after(start), 300);
 
-        start = find_16_bit_values_in_pattern({ 0x4a, 0xcd, 0x4f, 0x02, WILDCARD, WILDCARD, 0x8c, 0x00, 0x9f }, { &so.EAST }, start + 1, 300);
-        start = find_16_bit_values_in_pattern({ 0x4a, 0xcd, 0x4f, 0x02, WILDCARD, WILDCARD, 0x8c, 0x00, 0x8f }, { &so.NORTH }, start + 1, 300);
+        start = find_16_bit_values_in_pattern({ 0x4a, 0xcd, 0x4f, 0x02, WILDCARD, WILDCARD, 0x8c, 0x00, 0x9f }, { &so.EAST }, after(start), 300);
+        start = find_16_bit_values_in_pattern({ 0x4a, 0xcd, 0x4f, 0x02, WILDCARD, WILDCARD, 0x8c, 0x00, 0x8f }, { &so.NORTH }, after(start), 300);
 
-        start = find_16_bit_values_in_pattern({ 0x4a, 0xcd, 0x4f, 0x02, WILDCARD, WILDCARD, 0x8c, 0x00, 0x67 }, { &so.SOUTH }, start + 1, 300);
-        start = find_16_bit_values_in_pattern({ 0x4a, 0xcd, 0x4f, 0x02, WILDCARD, WILDCARD, 0x8c, 0x00, 0x43 }, { &so.WEST }, start + 1, 300);
+        start = find_16_bit_values_in_pattern({ 0x4a, 0xcd, 0x4f, 0x02, WILDCARD, WILDCARD, 0x8c, 0x00, 0x67 }, { &so.SOUTH }, after(start), 300);
+        start = find_16_bit_values_in_pattern({ 0x4a, 0xcd, 0x4f, 0x02, WILDCARD, WILDCARD, 0x8c, 0x00, 0x43 }, { &so.WEST }, after(start), 300);
 
         uint16_t fnc = 0;
-        start = find_16_bit_values_in_pattern({ 0xf9, 0x27, WILDCARD, WILDCARD, 0x02, 0x0d }, { &fnc }, start + 1, 300);
+        start = find_16_bit_values_in_pattern({ 0xf9, 0x27, WILDCARD, WILDCARD, 0x02, 0x0d }, { &fnc }, after(start), 300);
         if (start != -1) {
             sr.ADD_TO_INPUT = unpack_routine(fnc);
 
             start = find_globals_in_pattern({ 0x70, WILDCARD, 0x00, 0x00 }, { &sg.MAZE_MAP }, start, 300);
-
-            if (start != -1) {
-            } else {
+            if (start == -1)
                 fprintf(stderr, "Could not find sg.MAZE_MAP!\n");
-            }
+        } else {
+            fprintf(stderr, "Could not find sr.ADD_TO_INPUT!\n");
         }
     } else {
-        fprintf(stderr, "Could not find sg.MAZE_MAP!\n");
+        fprintf(stderr, "Could not find sg.MAZE_Y!\n");
     }
 }
 
@@ -513,9 +509,6 @@ void find_shogun_globals(void) {
     int mac_ii_return_address = 0;
     int credits_return_address = 0;
     int menu_return_address = 0;
-
-    bool found_scene_select_values = false;
-    bool found_border_values = false;
 
     // Early versions (up to r288) will set text colours
     // to black on white in their main routine.
@@ -535,13 +528,9 @@ void find_shogun_globals(void) {
         } else if (entrypoint.fn == after_V_COLOR && end_of_color_addr != 0) {
             entrypoint.found_at_address = end_of_color_addr;
         } else if (entrypoint.fn == MAC_II && entrypoint.found_at_address != 0) {
-            start = entrypoint.found_at_address;
-            for (int i = start; i < memory_size - kScanTailMargin; i++) {
-                if (memory[i] == kOpRfalse) {
-                    mac_ii_return_address = i - 6;
-                    break;
-                }
-            }
+            start = find_pattern_in_mem({ kOpRfalse }, entrypoint.found_at_address, memory_size - kScanTailMargin - entrypoint.found_at_address);
+            if (start != -1)
+                mac_ii_return_address = start - 6;
         } else if (entrypoint.fn == after_MAC_II && mac_ii_return_address != 0) {
             entrypoint.found_at_address = mac_ii_return_address;
         } else if (entrypoint.fn == GET_FROM_MENU && entrypoint.found_at_address != 0) {
@@ -582,20 +571,18 @@ void find_shogun_globals(void) {
             // V-CREDITS has no inline styling -- it calls CENTER-1/2/3,
             // which are reimplemented directly (see CENTER_1/2/3, which
             // print centered and then do_return out of the original) --
-            // so this pattern isn't present there and the patch is skipped.
-            if (!is_spatterlight_zork0) {
-                start = find_pattern_in_mem({ 0xf1, 0x7f, 0x02 }, entrypoint.found_at_address, 100);
+            // so this patch is Shogun's alone.
+            start = find_pattern_in_mem({ 0xf1, 0x7f, 0x02 }, entrypoint.found_at_address, 100);
+            if (start != -1) {
+                store_byte(start + 2, 0x0a);
+                start = find_pattern_in_mem({ 0xf1, 0x7f, 0x00 }, start, 100);
                 if (start != -1) {
-                    store_byte(start + 2, 0x0a);
-                    start = find_pattern_in_mem({ 0xf1, 0x7f, 0x00 }, start, 100);
-                    if (start != -1) {
-                        store_byte(start + 2, 0x0e);
-                    } else {
-                        fprintf(stderr, "V-CREDITS: could not find the closing @set_text_style to patch!\n");
-                    }
+                    store_byte(start + 2, 0x0e);
                 } else {
-                    fprintf(stderr, "V-CREDITS: could not find the opening @set_text_style to patch!\n");
+                    fprintf(stderr, "V-CREDITS: could not find the closing @set_text_style to patch!\n");
                 }
+            } else {
+                fprintf(stderr, "V-CREDITS: could not find the opening @set_text_style to patch!\n");
             }
 
         } else if (entrypoint.fn == after_V_CREDITS && credits_return_address != 0) {
@@ -608,8 +595,8 @@ void find_shogun_globals(void) {
         } else if (entrypoint.fn == V_DEFINE && entrypoint.found_at_address != 0) {
             start = find_function_key_tables(entrypoint.found_at_address);
         } else if (entrypoint.fn == shogun_UPDATE_STATUS_LINE && entrypoint.found_at_address != 0) {
-            shogun_find_status_line_globals(entrypoint, start);
-        } else if (entrypoint.fn == SCENE_SELECT && entrypoint.found_at_address != 0  && !found_scene_select_values) {
+            shogun_find_status_line_globals(entrypoint);
+        } else if (entrypoint.fn == SCENE_SELECT && entrypoint.found_at_address != 0) {
 
             if (memory[entrypoint.found_at_address - 10] == 0xcf &&
                 memory[entrypoint.found_at_address - 9] == 0x1f) {
@@ -631,15 +618,14 @@ void find_shogun_globals(void) {
                     start--;
                 }
                 sm.SCENE_SELECT_F = word(start + 3);
-                found_scene_select_values = true;
 
                 start = find_globals_in_pattern({ 0x55, 0x01, 0x01, 0x00, 0x76, 0x00, WILDCARD, 0x00, 0x54, 0x00, 0x01, 0x00, 0xb8 }, { &sg.FONT_X }, start, 2000);
                 if (start != -1) {
                     start = find_globals_in_pattern({ 0x55, 0x01, 0x01, 0x00, 0x76, 0x00, WILDCARD, 0x00, 0x54, 0x00, 0x01, 0x00, 0xb8 }, { &sg.FONT_Y }, start, 100);
-                    if (start != -1) {
-                    } else {
-                        fprintf(stderr, "Error! Could not find FONT_X or !\n");
-                    }
+                    if (start == -1)
+                        fprintf(stderr, "Error! Could not find sg.FONT_Y!\n");
+                } else {
+                    fprintf(stderr, "Error! Could not find sg.FONT_X!\n");
                 }
 
                 // As with GET-FROM-MENU above, with SCENE_SELECT() as the
@@ -688,7 +674,7 @@ void find_shogun_globals(void) {
             sr.DESCRIBE_OBJECTS = entrypoint.found_at_address - 1;
             entrypoint.found_at_address = 0;
         } else if (entrypoint.fn == MAZE_MOUSE_F && entrypoint.found_at_address != 0) {
-            shogun_find_maze_globals(entrypoint, start);
+            shogun_find_maze_globals(entrypoint);
         } else if (entrypoint.fn == DISPLAY_MAZE && entrypoint.found_at_address != 0) {
             start = find_globals_in_pattern({ 0xbe, 0x05, 0x57, 0x2c, 0x01, 0x01, 0x62, 0x03, WILDCARD, 0x41, 0x0d, 0x04, 0x00, 0x62, 0x04, WILDCARD, 0x58 }, { &sg.MAZE_HEIGHT, &sg.MAZE_WIDTH }, entrypoint.found_at_address, 300);
 
@@ -699,7 +685,7 @@ void find_shogun_globals(void) {
             if (start == -1)
                 fprintf(stderr, "Did not find MAZE_XSTART or MAZE_YSTART!\n");
             entrypoint.found_at_address = 0; // MAZE_F
-        } else if (entrypoint.fn == shogun_DISPLAY_BORDER && entrypoint.found_at_address != 0 && !found_border_values) {
+        } else if (entrypoint.fn == shogun_DISPLAY_BORDER && entrypoint.found_at_address != 0) {
             start = find_globals_in_pattern({ 0x2d, 0x01, WILDCARD }, { &sg.CURRENT_BORDER }, entrypoint.found_at_address - 27, 100);
             if (start == -1) {
                 fprintf(stderr, "Could not find sg.CURRENT_BORDER. Setting it to 0.\n");
@@ -708,7 +694,6 @@ void find_shogun_globals(void) {
             start = entrypoint.found_at_address + 10;
             if (byte(start) == 0xbe)
                 store_byte(start, kOpRtrue);
-            found_border_values = true;
         } else if (entrypoint.fn == V_BOW && entrypoint.found_at_address != 0) {
             // Versions 283 through 295 (a total of 9 versions) assign values
             // to the variable that is referenced by variable 1, rather than to
@@ -719,11 +704,11 @@ void find_shogun_globals(void) {
             // side-effects.
 
             start = find_pattern_in_mem({ 0x6d, 0x01, WILDCARD, 0x8c, 0x00 }, entrypoint.found_at_address, 100);
-            if (start != -1 && memory[start] == 0x6d) {
+            if (start != -1) {
                 store_byte(start, 0x2d);
                 fprintf(stderr, "Patched V-BOW offset 0x%x\n", start);
                 if (memory[start + 13] == 0x6d) {
-                    fprintf(stderr, "Patched V-BOW offset 0x%x\n", start + 9);
+                    fprintf(stderr, "Patched V-BOW offset 0x%x\n", start + 13);
                     store_byte(start + 13, 0x2d);
                 }
             }

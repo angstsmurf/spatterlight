@@ -71,4 +71,10 @@ extern bool is_spatterlight_shogun;
 extern bool is_spatterlight_zork0;
 extern bool is_spatterlight_v6;
 
+// Arthur, Shogun or Zork Zero: the V6 games that Spatterlight draws in
+// graphics windows. Journey, the fourth, is laid out on a text grid.
+static inline bool is_spatterlight_v6_except_journey(void) {
+    return is_spatterlight_arthur || is_spatterlight_shogun || is_spatterlight_zork0;
+}
+
 #endif /* v6_specific_h */

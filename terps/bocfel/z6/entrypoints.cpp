@@ -96,6 +96,35 @@ int32_t find_pattern_in_mem(const std::vector<uint8_t> &pattern, uint32_t startp
     return -1;
 }
 
+// Scans story memory backwards from `startpos` for the given pattern: the
+// positions startpos, startpos - 1, ... down to, but not including,
+// startpos - length_to_search (and never address 0). WILDCARD bytes in the
+// pattern match anything. Returns the address of the nearest match at or
+// before startpos, or -1 if not found.
+int32_t find_pattern_backwards(const std::vector<uint8_t> &pattern, uint32_t startpos, uint32_t length_to_search) {
+    if (pattern.empty() || pattern.size() > memory_size) {
+        return -1;
+    }
+    uint32_t last = memory_size - pattern.size();
+    if (startpos > last) {
+        startpos = last;
+    }
+    uint32_t lo = startpos > length_to_search ? startpos - length_to_search : 0;
+    for (uint32_t i = startpos; i > lo; i--) {
+        bool found = true;
+        for (size_t j = 0; j < pattern.size(); j++) {
+            if (pattern[j] != WILDCARD && pattern[j] != memory[i + j]) {
+                found = false;
+                break;
+            }
+        }
+        if (found) {
+            return i;
+        }
+    }
+    return -1;
+}
+
 // Each WILDCARD is an operand naming a global, whose index is written into
 // the next slot of `vars`.
 int32_t find_globals_in_pattern(const std::vector<uint8_t> &pattern, const std::vector<uint8_t *> &vars, uint32_t startpos, uint32_t length_to_search) {
@@ -223,21 +252,35 @@ int32_t find_function_key_tables(uint32_t v_define_addr) {
 
 #pragma mark - Entrypoint Lookup
 
-// The table of the game being played. Each game has its own, in
-// entrypoints_<game>.cpp. find_entrypoints() walks it in order, advancing the
-// search start address after each match, which means rows must stay in
-// roughly-ascending order of where they appear in the story file.
+// Each game's table and globals finder, in entrypoints_<game>.cpp.
+// find_entrypoints() walks the table in order, advancing the search start
+// address after each match, which means rows must stay in roughly-ascending
+// order of where they appear in the story file. The finder then runs once,
+// after the scan.
+struct GameScanner {
+    const bool &is_current;
+    std::vector<EntryPoint> &entrypoints;
+    void (*find_globals)(void);
+};
+
+static const GameScanner *current_scanner(void) {
+    static const GameScanner scanners[] = {
+        { is_spatterlight_arthur, arthur_entrypoints, find_arthur_globals },
+        { is_spatterlight_journey, journey_entrypoints, find_journey_globals },
+        { is_spatterlight_shogun, shogun_entrypoints, find_shogun_globals },
+        { is_spatterlight_zork0, zorkzero_entrypoints, find_zork0_globals },
+    };
+    for (const auto &scanner : scanners)
+        if (scanner.is_current)
+            return &scanner;
+    return nullptr;
+}
+
+// The table of the game being played, or an empty one.
 static std::vector<EntryPoint> &current_entrypoints(void) {
     static std::vector<EntryPoint> none;
-    if (is_spatterlight_arthur)
-        return arthur_entrypoints;
-    if (is_spatterlight_journey)
-        return journey_entrypoints;
-    if (is_spatterlight_shogun)
-        return shogun_entrypoints;
-    if (is_spatterlight_zork0)
-        return zorkzero_entrypoints;
-    return none;
+    const GameScanner *scanner = current_scanner();
+    return scanner != nullptr ? scanner->entrypoints : none;
 }
 
 // PC -> EntryPoint lookup, built by find_entrypoints() and consulted by
@@ -348,65 +391,58 @@ void find_entrypoints(void) {
     // the releases' standalone routine.
     std::vector<void (*)()> claimed;
 
-    std::vector<EntryPoint> &entrypoints = current_entrypoints();
+    const GameScanner *scanner = current_scanner();
+    if (scanner == nullptr)
+        return;
+    std::vector<EntryPoint> &entrypoints = scanner->entrypoints;
     for (auto &entrypoint : entrypoints) {
-        if (is_game(entrypoint.game)) {
-            if (std::find(claimed.begin(), claimed.end(), entrypoint.fn) != claimed.end()) {
-                continue;
+        if (std::find(claimed.begin(), claimed.end(), entrypoint.fn) != claimed.end()) {
+            continue;
+        }
+        if (entrypoint.pattern.size()) {
+            // Most entries search forward from the previous match (the
+            // table is kept in roughly-ascending file order). A
+            // global_search entry instead scans the whole story, for
+            // routines whose order relative to their neighbours isn't
+            // stable across revisions; its match never moves the cursor, so
+            // the surrounding forward search is unaffected. (Moving it
+            // forward made Zork Zero r343 and r66 skip V-COLOR and
+            // CENTER-1/2/3: their V-REFRESH lies past those routines.)
+            int search_start = entrypoint.global_search ? header.static_start : start;
+            int32_t offset = find_pattern_in_mem(entrypoint.pattern, search_start, end - search_start);
+            // The 3-locals UPDATE-STATUS-LINE pattern (03 eb 7f 01 .. 04
+            // 7f 04 00 = [3 locals] SET_WINDOW #1; SET_FONT #4) can
+            // false-match the same SCREEN/FONT sequence buried inside
+            // INIT-STATUS-LINE in r242 and r296, where the
+            // real UPDATE-STATUS-LINE is a *2-locals* routine matched by
+            // the "alt" pattern instead (r296: false hit at 0x1cd06, mid
+            // INIT-STATUS-LINE 0x1cca0; the real routine is 0x1cdc4). A
+            // genuine routine head continues with LOADB/JZ (10/a0); the
+            // interior copy continues with a CALL_2N to PICINF-PLUS-ONE
+            // (da .. .. 01 7e). Skip such matches so the routine stays
+            // unclaimed and the 2-locals alt can claim the real one. (In
+            // the releases, r343 and r66 the real 3-locals routine matches
+            // first, so this never rejects a wanted match.)
+            while (offset != -1 && entrypoint.fn == z0_UPDATE_STATUS_LINE &&
+                   entrypoint.pattern.size() >= 9 && entrypoint.pattern[0] == 0x03 &&
+                   (uint32_t)(offset + 9) < memory_size && memory[offset + 9] == 0xda) {
+                offset = find_pattern_in_mem(entrypoint.pattern, offset + 1, end - (offset + 1));
             }
-            if (entrypoint.pattern.size()) {
-                // Most entries search forward from the previous match (the
-                // table is kept in roughly-ascending file order). A
-                // global_search entry instead scans the whole story, for
-                // routines whose order relative to their neighbours isn't
-                // stable across revisions; its match must not rewind the
-                // cursor, so the surrounding forward search is unaffected.
-                int search_start = entrypoint.global_search ? header.static_start : start;
-                int32_t offset = find_pattern_in_mem(entrypoint.pattern, search_start, end - search_start);
-                // The 3-locals UPDATE-STATUS-LINE pattern (03 eb 7f 01 .. 04
-                // 7f 04 00 = [3 locals] SET_WINDOW #1; SET_FONT #4) can
-                // false-match the same SCREEN/FONT sequence buried inside
-                // INIT-STATUS-LINE in r242 and r296, where the
-                // real UPDATE-STATUS-LINE is a *2-locals* routine matched by
-                // the "alt" pattern instead (r296: false hit at 0x1cd06, mid
-                // INIT-STATUS-LINE 0x1cca0; the real routine is 0x1cdc4). A
-                // genuine routine head continues with LOADB/JZ (10/a0); the
-                // interior copy continues with a CALL_2N to PICINF-PLUS-ONE
-                // (da .. .. 01 7e). Skip such matches so the routine stays
-                // unclaimed and the 2-locals alt can claim the real one. (In
-                // the releases, r343 and r66 the real 3-locals routine matches
-                // first, so this never rejects a wanted match.)
-                while (offset != -1 && entrypoint.fn == z0_UPDATE_STATUS_LINE &&
-                       entrypoint.pattern.size() >= 9 && entrypoint.pattern[0] == 0x03 &&
-                       (uint32_t)(offset + 9) < memory_size && memory[offset + 9] == 0xda) {
-                    offset = find_pattern_in_mem(entrypoint.pattern, offset + 1, end - (offset + 1));
-                }
-                if (offset != -1) {
-                    entrypoint.found_at_address = offset + entrypoint.offset;
-                    if (!entrypoint.global_search || entrypoint.found_at_address > (uint32_t)start) {
-                        start = entrypoint.found_at_address;
-                    }
-                    fprintf(stderr, "Found routine %s at offset 0x%04x\n", entrypoint.title.c_str(), entrypoint.found_at_address);
-                    claimed.push_back(entrypoint.fn);
-                    if (entrypoint.stub_original) {
-                        // Overwrite original byte with rtrue;
-                        store_byte(entrypoint.found_at_address, kOpRtrue);
-                    }
+            if (offset != -1) {
+                entrypoint.found_at_address = offset + entrypoint.offset;
+                if (!entrypoint.global_search)
+                    start = entrypoint.found_at_address;
+                fprintf(stderr, "Found routine %s at offset 0x%04x\n", entrypoint.title.c_str(), entrypoint.found_at_address);
+                claimed.push_back(entrypoint.fn);
+                if (entrypoint.stub_original) {
+                    // Overwrite original byte with rtrue;
+                    store_byte(entrypoint.found_at_address, kOpRtrue);
                 }
             }
         }
     }
 
-    if (is_spatterlight_arthur) {
-        find_arthur_globals();
-    } else if (is_spatterlight_journey) {
-        find_journey_globals();
-    } else if (is_spatterlight_shogun) {
-        find_shogun_globals();
-    } else if (is_spatterlight_zork0) {
-        find_zork0_globals();
-        unhook_incomplete_fanucci();
-    }
+    scanner->find_globals();
 
     entrypoint_index.rebuild(entrypoints);
 

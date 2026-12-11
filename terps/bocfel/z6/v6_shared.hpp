@@ -87,12 +87,14 @@ const V6GameHooks &v6_game(void);
 
 // In v6_shared.cpp
 void print_number(int number);
+void v6_mouse_click(int16_t *x, int16_t *y);
 void print_right_justified_number(int number);
 extern int number_of_margin_images;
 extern int margin_images[BOCFEL_MAX_MARGIN_IMAGES];
 void add_margin_image_to_list(int image);
 void clear_margin_image_list(void);
 void v6_close_and_reopen_front_graphics_window(void);
+void v6_hide_front_graphics_window(void);
 void v6_stash_graphics_windows(library_state_data *dat);
 void v6_recover_graphics_windows(library_state_data *dat);
 void v6_set_window_colors_from_globals(void);
@@ -104,6 +106,7 @@ float v6_inline_image_scale(void);
 void v6_refresh_text_buffer_images(void);
 void transcribe_and_print_string(const char *str);
 bool skip_puzzle_prompt(const char *str);
+extern bool dont_repeat_question_on_autorestore;
 
 // True when the user has switched graphics off in the settings. The picture
 // data stays loaded -- the games size their windows from it -- but nothing is
@@ -138,7 +141,6 @@ extern bool v6_skip_keypress;
 void after_V_COLOR(void);
 void V_CREDITS(void);
 void after_V_CREDITS(void);
-int print_zstr_to_cstr(uint16_t addr, char *str);
 int print_long_zstr_to_cstr(uint16_t addr, char *str, int maxlen);
 double perceived_brightness(glui32 col);
 glui32 brightest(glui32 col1, glui32 col2);
@@ -168,8 +170,6 @@ extern uint8_t fg_global_idx, bg_global_idx;
 #define V6_TEXT_BUFFER_WINDOW windows[0]
 #define V6_STATUS_WINDOW windows[1]
 #define V6_GRAPHICS_BG windows[7]
-
-constexpr int STRING_BUFFER_SIZE = 15;
 
 // Flat colours standing in for the EGA hint border's dithered patterns
 constexpr int ROSE_TAUPE = 0x836767;

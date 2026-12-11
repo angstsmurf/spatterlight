@@ -29,7 +29,6 @@ constexpr int TEXT_WINDOW_PIC_LOC = 387;
 
 struct ZorkGlobals {
     uint8_t HERE;
-    uint8_t NEW_COMPASS;
     uint8_t MOVES;
     uint8_t SCORE;
     uint8_t CURRENT_BORDER;
@@ -91,7 +90,6 @@ struct ZorkRoutines {
 };
 
 struct ZorkTables {
-    uint16_t K_HINT_ITEMS;
     uint16_t F_PLAY_TABLE;
     uint16_t F_PLAY_TABLE_APPLE;
     uint16_t LEFT_PEG_TABLE;
@@ -132,7 +130,6 @@ struct ZorkObjects {
     uint16_t SIX_WEIGHT;
     uint16_t PBOZ_OBJECT;
     uint16_t PYRAMID_L;
-    uint16_t PYRAMID;
     uint16_t PYRAMID_R;
     uint16_t BROOM;
     uint16_t ROOMS; // 0 if the game keeps no compass flags on it

@@ -167,6 +167,16 @@ bool is_arthur_map_image(int picnum) {
     return (picnum >= 105 && picnum <= 153);
 }
 
+// The width of one banner pillar, from the K-PIC-BANNER-MARGIN dummy image,
+// in image pixels; 0 if there is no such image. (Not arthur_x_margin, which
+// is K-MAP-SCROLL's width in screen pixels.)
+static int arthur_banner_width(void) {
+    int width = 0;
+    if (!get_image_size(K_PIC_BANNER_MARGIN, &width, nullptr))
+        return 0;
+    return width;
+}
+
 // Calculates the vertical layout metrics from the banner/map images.
 // The map scroll background height determines where the status bar starts,
 // and the banner margin dummy image provides the border height offset for
@@ -257,9 +267,7 @@ void arthur_draw_room_image(int picnum) {
 // The x coordinate is offset by the banner margin width. Minor y adjustments
 // are applied per platform and image number to align markers with the map.
 static void arthur_draw_map_image(int picnum, int x, int y) {
-    int x_margin;
-    get_image_size(K_PIC_BANNER_MARGIN, &x_margin, nullptr);
-    x += x_margin;
+    x += arthur_banner_width();
     if (options.int_number == INTERP_MACINTOSH)
         y--;
     if (graphics_type != kGraphicsTypeApple2 && graphics_type != kGraphicsTypeMacBW) {
@@ -335,8 +343,7 @@ static void arthur_apply_graphics_setting(void) {
 // map after picture mode got the width a text mode left, in screen pixels,
 // and the rose was pushed onto the scroll's right pole.
 static void arthur_set_map_window(void) {
-    int x_margin = 0;
-    get_image_size(K_PIC_BANNER_MARGIN, &x_margin, nullptr);
+    int x_margin = arthur_banner_width();
     ARTHUR_ROOM_GRAPHIC_WIN.y_origin = 0;
     ARTHUR_ROOM_GRAPHIC_WIN.x_origin = x_margin;
     ARTHUR_ROOM_GRAPHIC_WIN.x_size = hw_screenwidth - 2 * x_margin;
@@ -346,8 +353,7 @@ static void arthur_set_map_window(void) {
 // banner pillars, with the text ending at screenheight. In map mode it also
 // records where the map goes. Every mode with a border comes here.
 static void arthur_layout_text_windows(int screenheight) {
-    int x_margin = 0;
-    get_image_size(K_PIC_BANNER_MARGIN, &x_margin, nullptr);
+    int x_margin = arthur_banner_width();
 
     if (screenmode == MODE_MAP)
         arthur_set_map_window();
@@ -397,15 +403,8 @@ static void arthur_make_upper_window(void) {
     ARTHUR_ROOM_GRAPHIC_WIN.x_size = V6_STATUS_WINDOW.x_size;
     ARTHUR_ROOM_GRAPHIC_WIN.y_size = arthur_text_top_margin - 1;
     glui32 wintype = (screenmode == MODE_ROOM_DESC) ? wintype_TextBuffer : wintype_TextGrid;
-    if (ARTHUR_ROOM_GRAPHIC_WIN.id == nullptr || ARTHUR_ROOM_GRAPHIC_WIN.id->type != wintype) {
-        if (ARTHUR_ROOM_GRAPHIC_WIN.id != nullptr) {
-            gli_delete_window(ARTHUR_ROOM_GRAPHIC_WIN.id);
-            ARTHUR_ROOM_GRAPHIC_WIN.id = nullptr;
-        }
-        v6_remap_win(&ARTHUR_ROOM_GRAPHIC_WIN, wintype, nullptr);
-    } else {
+    if (!v6_remap_win_to_type(&ARTHUR_ROOM_GRAPHIC_WIN, wintype))
         v6_sizewin(&ARTHUR_ROOM_GRAPHIC_WIN);
-    }
     win_setbgnd(ARTHUR_ROOM_GRAPHIC_WIN.id->peer, user_selected_background);
 }
 
@@ -436,6 +435,13 @@ static void arthur_redraw_upper_area(void) {
     }
 }
 
+// The title picture of Merlin is drawn over the sword in the stone, at the
+// scale of the sword.
+static void draw_sword_and_merlin(void) {
+    float scale = draw_centered_title_image(K_PIC_SWORD);
+    draw_centered_image(K_PIC_SWORD_MERLIN, scale, 0, 0);
+}
+
 // Redraws the full-screen picture that is showing at the new window size.
 static void arthur_resize_slideshow(void) {
     v6_define_window(mainwin, 1, 1, gscreenw, gscreenh);
@@ -443,8 +449,7 @@ static void arthur_resize_slideshow(void) {
     win_sizewin(current_graphics_buf_win->peer, 0, 0, gscreenw, gscreenh);
     glk_window_clear(current_graphics_buf_win);
     if (last_slideshow_pic == K_PIC_SWORD_MERLIN) {
-        float scale = draw_centered_title_image(K_PIC_SWORD);
-        draw_centered_image(K_PIC_SWORD_MERLIN, scale, 0, 0);
+        draw_sword_and_merlin();
     } else {
         draw_centered_title_image(last_slideshow_pic);
     }
@@ -493,8 +498,7 @@ void arthur_update_on_resize(void) {
     }
 
     if (current_graphics_buf_win && screenmode != MODE_NORMAL) {
-        glk_window_set_background_color(current_graphics_buf_win, user_selected_background);
-        glk_window_clear(current_graphics_buf_win);
+        v6_clear_window_to(current_graphics_buf_win, user_selected_background);
     }
 
     if (screenmode == MODE_NO_GRAPHICS) {
@@ -542,8 +546,7 @@ void arthur_move_cursor(int16_t y, int16_t x, winid_t win) {
 void RT_UPDATE_PICT_WINDOW(void) {
     if (screenmode == MODE_SLIDESHOW || screenmode == MODE_INITIAL_QUESTION) {
         screenmode = MODE_NORMAL;
-        win_sizewin(graphics_fg_glk->peer, 0, 0, 0, 0);
-        current_graphics_buf_win = graphics_bg_glk;
+        v6_hide_front_graphics_window();
         V6_GRAPHICS_BG.id = graphics_bg_glk;
         arthur_update_on_resize();
         v6_get_and_sync_upperwin_size();
@@ -610,8 +613,8 @@ static void arthur_invalidate_status_line(uint16_t form) {
 void arthur_INIT_STATUS_LINE(void) {
     arthur_update_on_resize();
 
-    int M;
-    if (!get_image_size(K_PIC_BANNER_MARGIN, &M, nullptr)) { // <PICINF ,K-PIC-BANNER-MARGIN ,K-WIN-TBL>
+    int M = arthur_banner_width(); // <PICINF ,K-PIC-BANNER-MARGIN ,K-WIN-TBL>
+    if (M == 0) {
         M = gcellw * 3;
     }
     int W = gscreenw - 2 * M;
@@ -632,14 +635,21 @@ void arthur_INIT_STATUS_LINE(void) {
     arthur_invalidate_status_line(0);
 }
 
-// Counts the number of lines in a length-prefixed string table. Each entry
-// starts with a 16-bit character count followed by that many bytes of text.
-// The table ends when a zero count is encountered. Used by RT_AUTHOR_OFF
-// to size the error window.
-static int arthur_count_lines(uint32_t table) {
+// Walks a length-prefixed string table, printing each line if `print` is
+// set, and returns the number of lines. Each entry starts with a 16-bit
+// character count followed by that many bytes of text. The table ends when
+// a zero count is encountered. Used by RT_AUTHOR_OFF, first to size the
+// error window and then to print into it.
+static int arthur_author_lines(uint32_t table, bool print) {
     int lines = 0;
     for (uint16_t count = user_word(table); count != 0; count = user_word(table)) {
         lines++;
+        if (print) {
+            for (uint16_t i = 0; i < count; i++) {
+                put_char(user_byte(table + 2 + i));
+            }
+            put_char(ZSCII_NEWLINE);
+        }
         table += 2 + count;
     }
     return lines;
@@ -677,9 +687,9 @@ void RT_AUTHOR_OFF(void) {
     int lines;
 
     if (header.release > 41) {
-        lines = arthur_count_lines(addr);
+        lines = arthur_author_lines(addr, false);
     } else {
-        int width_in_chars = (V6_TEXT_BUFFER_WINDOW.x_size - 2 * ggridmarginx) / gcellw;
+        int width_in_chars = v6_grid_columns(V6_TEXT_BUFFER_WINDOW.x_size);
         if (width_in_chars < 1)
             width_in_chars = 1;
         lines = user_word(addr) / width_in_chars + 1;
@@ -703,14 +713,7 @@ void RT_AUTHOR_OFF(void) {
     }
 
     if (header.release > 41) {
-        for (uint16_t count = user_word(addr); count != 0; count = user_word(addr)) {
-            for (uint16_t i = 0; i < count; i++) {
-                put_char(user_byte(addr + 2 + i));
-            }
-            put_char(ZSCII_NEWLINE);
-
-            addr += 2 + count;
-        }
+        arthur_author_lines(addr, true);
     } else {
         int number_of_letters = user_word(addr);
         for (uint16_t count = 0; count < number_of_letters; count++) {
@@ -773,8 +776,7 @@ bool arthur_display_picture(glui32 picnum, glsi32 x, glsi32 y) {
             glk_window_clear(current_graphics_buf_win);
             draw_centered_title_image(picnum);
         } else {
-            float scale = draw_centered_title_image(K_PIC_SWORD);
-            draw_centered_image(K_PIC_SWORD_MERLIN, scale, 0, 0);
+            draw_sword_and_merlin();
         }
         v6_describe_fullscreen_image(arthur_fullscreen_image_description(picnum));
         return true;
@@ -819,13 +821,11 @@ void arthur_erase_window(int16_t index) {
         case -1:
             if (screenmode == MODE_SLIDESHOW) {
                 clear_image_buffer();
-                glk_window_set_background_color(graphics_bg_glk, user_selected_background);
-                glk_window_clear(graphics_bg_glk);
+                v6_clear_window_to(graphics_bg_glk, user_selected_background);
                 // With an Apple II interpreter number the game shows no
                 // title pictures, so there may be no foreground window yet.
                 if (graphics_fg_glk != nullptr) {
-                    glk_window_set_background_color(graphics_fg_glk, user_selected_background);
-                    glk_window_clear(graphics_fg_glk);
+                    v6_clear_window_to(graphics_fg_glk, user_selected_background);
                 }
                 if (last_slideshow_pic == K_PIC_ANGRY_DEMON) {
                     screenmode = MODE_NORMAL;
@@ -891,14 +891,14 @@ void arthur_update_after_restore(void) {
     after_V_COLOR();
 }
 
-// Performs a lighter UI rebuild after autorestore (app relaunch).
-// Re-applies foreground/background colours to all windows, reopens the
-// foreground graphics window, and triggers a window change event.
 // On restart, a blank status window may remain visible, so we hide it here.
 void arthur_update_after_restart(void) {
     v6_define_window(&V6_STATUS_WINDOW, 0, 0, 0, 0);
 }
 
+// Performs a lighter UI rebuild after autorestore (app relaunch).
+// Re-applies foreground/background colours to all windows, reopens the
+// foreground graphics window, and triggers a window change event.
 void arthur_update_after_autorestore(void) {
     update_user_defined_colours();
     v6_set_window_colors_from_globals();

@@ -45,6 +45,10 @@ struct ImageStruct {
     uint8_t *huffman_tree;
 };
 
+// A palette is 16 RGB colours.
+constexpr int kPaletteEntries = 16;
+constexpr int kBytesPerColor = 3;
+
 // Bytes per pixel in every RGBA buffer the decoders and compositors pass
 // around.
 constexpr int kBytesPerPixel = 4;
@@ -99,11 +103,11 @@ uint8_t *image_alloc(int width, int height, int bytes_per_pixel, size_t *size_ou
 // looking each one up in the 16-entry `palette`. An index of 16 or more, and
 // the image's transparent colour if it has one, give a transparent pixel.
 // Returns nullptr if `indices` is null or on allocation failure.
-uint8_t *expand_indexed(const uint8_t *indices, const ImageStruct *image, const uint8_t palette[16][3]);
+uint8_t *expand_indexed(const uint8_t *indices, const ImageStruct *image, const uint8_t palette[kPaletteEntries][kBytesPerColor]);
 
 extern ImageStruct *raw_images;
 extern int image_count;
-extern uint8_t global_palette[16 * 3];
+extern uint8_t global_palette[kPaletteEntries * kBytesPerColor];
 
 extern float imagescalex;
 extern float imagescaley;

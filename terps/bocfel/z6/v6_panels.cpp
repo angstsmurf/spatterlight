@@ -358,6 +358,10 @@ void v6_layout_before_input(bool line_input)
 // closed at the first input after an autorestore. Windows which are
 // redirected to the main window share its Glk window, so the tags
 // can't tell which of them is the current or the main one either.
+// Four window indices, then six values for each window.
+static_assert(BOCFEL_V6_LAYOUT_VALUES == 4 + std::tuple_size<decltype(v6_geometry)>::value * 6,
+              "v6_stash_layout() and v6_recover_layout() write a different number of values");
+
 void v6_stash_layout(library_state_data *dat)
 {
     dat->v6_layout_valid = v6_is_generic();

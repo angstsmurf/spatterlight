@@ -192,25 +192,27 @@ void ensure_pixmap(winid_t winid) {
 // both have the legacy layout (see ImageStruct::palette): a 1-byte count at
 // offset 0 followed by interleaved RGB triplets, hence the `&...[1]` skip
 // when copying from either source.
-static constexpr int kPaletteSize = 16;
 static constexpr int kReservedPaletteSlots = 2;
-static constexpr unsigned kMaxPaletteColors = kPaletteSize - kReservedPaletteSlots;
-static constexpr int kBytesPerColor = 3;
+static constexpr unsigned kMaxPaletteColors = kPaletteEntries - kReservedPaletteSlots;
+
+// The active 16-entry RGB palette, used by the decoders here and by
+// set_pixel() in draw_png.cpp. extract_palette() below fills it.
+uint8_t global_palette[kPaletteEntries * kBytesPerColor];
 
 // Copy `image`'s 16-entry RGB palette into the module-shared global_palette
-// (defined in draw_png.cpp) so subsequent decoders can resolve colour
+// so subsequent decoders can resolve colour
 // indices. No-op if the image has no palette.
 //
-// Copying a fixed kPaletteSize*kBytesPerColor (48) bytes is safe because every
-// producer of image->palette allocates at least that many: Blorb PNGs go
-// through extract_palette_from_png_data(), which always calloc()s the full
-// kMaxPaletteEntries*kBytesPerColor (48, zero-padded) no matter how few PLTE
-// entries the file has, and the legacy per-image path allocates
-// kColorPaletteSize (512). Keep that invariant if a new palette source is
+// Copying a fixed kPaletteEntries*kBytesPerColor (48) bytes is safe because
+// every producer of image->palette allocates at least that many: Blorb PNGs
+// go through extract_palette_from_png_data(), which always calloc()s the full
+// 48 bytes, zero-padded, no matter how few PLTE entries the file has, and the
+// legacy per-image path allocates kLegacyPaletteSize (49: a count byte and 16
+// colours, zero-padded). Keep that invariant if a new palette source is
 // added.
 static void extract_palette(ImageStruct *image) {
     if (image && image->palette) {
-        memcpy(global_palette, image->palette, kPaletteSize * kBytesPerColor);
+        memcpy(global_palette, image->palette, kPaletteEntries * kBytesPerColor);
     }
 }
 
@@ -283,13 +285,18 @@ bool operator==(const SentImage &a, const SentImage &b) {
 }
 
 // Write `size` bytes of RGBA pixels to a TIFF and hand it to the host under
-// `picnum`. Returns false if no temp file could be created.
+// `picnum`. Returns false if no temp file could be created or written; then
+// nothing is sent, and the host keeps what it held under `picnum`, so the
+// callers must not record the new pixels as sent.
 bool purge_image(glui32 picnum, const uint8_t *data, size_t size, int width) {
     std::string filename = create_temp_tiff_file_name();
     if (filename.empty())
         return false;
 
-    write_to_tiff(filename, data, size, width);
+    if (!write_to_tiff(filename, data, size, width)) {
+        remove(filename.c_str());
+        return false;
+    }
     win_purgeimage(picnum, filename.c_str());
     return true;
 }
@@ -412,7 +419,7 @@ float fit_fullscreen_pixmap(int rows, int *x) {
     *x = 0;
     rows = std::max(rows, kInitialPixmapRows);
     if (!is_spatterlight_zork0 || (screenmode != MODE_MAP && screenmode != MODE_SLIDESHOW) ||
-        rows <= 0 || hw_screenwidth <= 0 || gscreenh <= 0)
+        hw_screenwidth <= 0 || gscreenh <= 0)
         return 1.0;
     float height = (float)gscreenw / pixelwidth * rows / hw_screenwidth;
     if (height <= gscreenh)
@@ -431,7 +438,10 @@ void flush_bitmap(winid_t winid) {
     if (winid == nullptr)
         return;
     if (winid->type != wintype_Graphics) {
+        // win_drawimage would put the pixmap into a text window as an
+        // inline picture.
         fprintf(stderr, "ERROR: window is not graphics\n");
+        return;
     }
     if (!pixmap.exists()) {
         glk_window_clear(winid);
@@ -666,8 +676,8 @@ static uint8_t *draw_opaque_cga(ImageStruct *image) {
 // honoring use_previous_palette as a request to reuse the currently active
 // global_palette instead of the image's own palette.
 static void populate_color_table(ImageStruct *image, bool use_previous_palette,
-                                 uint8_t color_table[kPaletteSize][kBytesPerColor]) {
-    memset(color_table, 0, kPaletteSize * kBytesPerColor);
+                                 uint8_t color_table[kPaletteEntries][kBytesPerColor]) {
+    memset(color_table, 0, kPaletteEntries * kBytesPerColor);
 
     if (image->palette != nullptr && !use_previous_palette) {
         unsigned palette_color_count = image->palette[0];
@@ -688,7 +698,7 @@ static void populate_color_table(ImageStruct *image, bool use_previous_palette,
             rgb_to_bytes(monochrome_black, color_table[3]);
             break;
         case kGraphicsTypeEGA:
-            memcpy(color_table, ega_colormap, kPaletteSize * kBytesPerColor);
+            memcpy(color_table, ega_colormap, kPaletteEntries * kBytesPerColor);
             break;
         default:
             memcpy(&color_table[kReservedPaletteSlots][RED], &global_palette[1],
@@ -697,7 +707,7 @@ static void populate_color_table(ImageStruct *image, bool use_previous_palette,
     }
 }
 
-uint8_t *expand_indexed(const uint8_t *indices, const ImageStruct *image, const uint8_t palette[16][3]) {
+uint8_t *expand_indexed(const uint8_t *indices, const ImageStruct *image, const uint8_t palette[kPaletteEntries][kBytesPerColor]) {
     if (indices == nullptr)
         return nullptr;
 
@@ -710,7 +720,7 @@ uint8_t *expand_indexed(const uint8_t *indices, const ImageStruct *image, const 
 
     for (size_t pixel_index = 0; pixel_index < pixel_count; pixel_index++) {
         uint8_t color_index = indices[pixel_index];
-        if (color_index >= kPaletteSize ||
+        if (color_index >= kPaletteEntries ||
             (image->transparency && image->transparent_color == color_index)) {
             // Leave the pixel transparent black, as image_alloc() made it.
             continue;
@@ -730,7 +740,7 @@ static uint8_t *draw_amiga_mac_cga_ega_vga(ImageStruct *image, bool use_previous
     if (image == nullptr || image->data == nullptr)
         return nullptr;
 
-    uint8_t color_table[kPaletteSize][kBytesPerColor];
+    uint8_t color_table[kPaletteEntries][kBytesPerColor];
     populate_color_table(image, use_previous_palette, color_table);
 
     ImageBuf decompressed;
@@ -849,6 +859,8 @@ ImageStruct *recreate_image(glui32 picnum, int flipped) {
 // that go directly into a text buffer or graphics window without first
 // being composited into the global pixmap.
 void draw_inline_image(winid_t winid, glui32 picnum, glsi32 x, glsi32 y, float scalefactor, bool flipped) {
+    if (winid == nullptr)
+        return;
     ImageStruct *image = recreate_image(picnum, flipped);
     if (image == nullptr)
         return;
@@ -917,7 +929,10 @@ void draw_centered_image(int picnum, float scale, int width, int height) {
 // for related overlays.
 float draw_centered_title_image(int picnum) {
     int width, height;
-    get_image_size(picnum, &width, &height);
+    // A missing picture (or last_slideshow_pic still -1) would divide by zero
+    // below, and draw_centered_image() would draw nothing anyway.
+    if (!get_image_size(picnum, &width, &height) || width == 0 || height == 0)
+        return 1.0;
 
     float scale = (float)gscreenw / (width * pixelwidth);
 

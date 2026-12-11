@@ -17,7 +17,7 @@
 
 // 16-color Apple II palette, hand-crafted to approximate the output
 // colours of the AppleWin emulator. Indexed 0x0-0xF.
-static const uint8_t apple2_palette[16][3] =
+static const uint8_t apple2_palette[kPaletteEntries][kBytesPerColor] =
 {
     {0x0,  0x0,  0x0 }, /* 0x0: Black */
     {0xd4, 0x3a, 0x48}, /* 0x1: Dark Red */

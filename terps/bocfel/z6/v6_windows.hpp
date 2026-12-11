@@ -24,14 +24,18 @@ int v6_grid_height(int cells);
 
 // The cells across that fit whole in a grid this many pixels wide.
 int v6_grid_columns(int pixels);
+int v6_grid_rows(int pixels);
+
+// Set the Glk window's background colour and clear it to that colour.
+void v6_clear_window_to(winid_t win, glui32 color);
 
 void v6_delete_win(Window *win);
 void v6_delete_glk_win(winid_t win);
 
-// Give win a new Glk window of the given type. A window it already has goes
-// to *stored_win, shrunk to nothing, to be put back later.
-void v6_remap_win(Window *win, int type, winid_t *stored_win);
-// As above, but a window of another type is deleted, and a grid is kept.
+// Make win's Glk window one of the given type. A window of another type is
+// deleted and a new one made and sized; one of this type is kept as it is.
+// Returns true if a new window was made.
+bool v6_remap_win_to_type(Window *win, int type);
 void v6_remap_win_to_grid(Window *win);
 
 // Set the interpreter number from the user's setting, in V6 games keeping to

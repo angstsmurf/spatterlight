@@ -124,6 +124,74 @@ thing the traces show is on record:
   only because every includer had already pulled in `<optional>`. Every
   z6 header now compiles on its own.
 
+Found in the December 2026 pass (the fourth z6 survey), mostly by reading:
+
+- Hints (A2): every visit to a hint page deleted the grid and opened a new
+  text buffer window, and `stored_bufferwin` was then pointed at the new
+  one, so the game's own buffer was left behind as a 0x0 window, one per
+  visit. `hints_show_buffer()` now brings back the stored window. The
+  `zork0-ui-*` and `shogun-ui-*` traces open one window fewer, and the
+  windows after it are numbered one lower; nothing else changed.
+- Pictures (A3): a TIFF that failed to write was still recorded as held by
+  the app, so later draws reused an empty or truncated picture.
+  `write_to_tiff()` returns false now, and `purge_image()` removes the file
+  and fails.
+- Windows (A4): `v6_delete_glk_win()` did not clear `graphics_fg_glk`, and
+  five places deleted windows with `gli_delete_window()` and cleared (or did
+  not clear) the pointers themselves. All of them go through the helper now.
+- Zork Zero (A6): redrawing the title screen after a resize or a graphics
+  switch left the window background at the title colour (black, or the
+  Apple II blue). Both paths share `draw_title_screen()` now; the switch
+  traces gain the `SETBGND` that restores it.
+- Title pictures (A7): `draw_centered_title_image()` divided by zero for a
+  picture it could not find (Arthur passes `last_slideshow_pic`, which starts
+  at -1).
+- Graphics loading (A8): the fallback loader leaked the previous
+  `raw_images` and tried the slot that had just failed again.
+- Entrypoint table (A1, `v6_epdump.py`): a `global_search` row's match moved
+  the forward cursor when it lay past it. In Zork Zero r343 and r66 V-REFRESH
+  lies past V-COLOR and CENTER-1/2/3, so the cursor jumped over them; a
+  DEFAULT-COLORS pattern of just two STOREs then false-matched further on (to
+  be rejected by its finder), and those routines were never hooked. A global
+  match no longer moves the cursor, and DEFAULT-COLORS is matched with the
+  routine's locals byte and next instruction (two rows, as r366..r387 take an
+  argument), which match once in every release and nowhere before r366. r343
+  now hooks V-COLOR and CENTER-1/2/3, r66 CENTER-1/2/3; r242 and r296 lose
+  their rejected false match; the other stories dump the same. r343's fg/bg
+  globals from V-COLOR equal what the fallback found. "CENTER-1 alt", which
+  matched in 15 stories and never claimed a routine, before or after, is gone
+  (D3). r296's CENTER-1 is the older routine that centres the line itself
+  (CURGET first, like CENTER-2/3), which no row matched: "CENTER-1 old" now
+  hooks it, so its credit headlines are centred like its name rows instead
+  of left-aligned. CREDITS in r296, r343 and r393 now prints the same
+  styled lines (r66 differs only in its credit text). r296 and r66 also had a
+  V-COLOR no row matched: the " text on a " string it is anchored on is
+  encoded one byte differently there, and "V-COLOR older" now finds it.
+  Before, COLOR in r296 and r66 (and r343 until the cursor fix) coloured the
+  text but left every window background white, as the after-V-COLOR hook
+  never ran; COLOR now sends the same colours, backgrounds and style hints
+  in r296, r66, r343 and r393. Only r242, which has no such message, still
+  uses the colour-globals fallback.
+- Entrypoint finders (A5, `v6_epdump.py` unchanged): Journey and Shogun
+  stored a missed search (-1) in an unsigned offset, so the next chained
+  search started from address 0. Never hit on the corpus.
+- Entrypoint finders, messages: V-BOW logged `start + 9` where it patches
+  `start + 13`, and the MAZE_Y and FONT_X paths printed the wrong names.
+- Arthur: one of the four places that read the banner margin width left it
+  uninitialised when the picture was missing, and used it anyway. All four
+  call `arthur_banner_width()` now, which gives 0 then.
+- Picture palettes (C26): the old palettes were copied as 512 bytes, though
+  one is at most 49, and a palette near the end of a file would have been
+  dropped by the size guard. Only the bytes the count names are copied now.
+  The Zork Zero Oracle's drop cap "D" (picture 440) uses more entries than
+  the palette it borrows, and those 70 pixels are now black where they used
+  to be whatever bytes followed the palette in the file (seven walk traces).
+- Journey (C19): the dial pictures of the transfer room (COMPLETE-DIAL-GRAPHICS,
+  called through the room's REFRESH property) were redrawn only when HERE was
+  object 216. In the r142 development build the room is object 214, so the
+  dials were never redrawn there. The room is now recognised by the routine in
+  its properties.
+
 ## Code layout
 
 - `entrypoints.cpp` is the engine (pattern search, the claim rule, the
@@ -163,6 +231,19 @@ thing the traces show is on record:
   be found again: by tag through the autosave (`stored_bufferwin`,
   `z0_right_status_window`) or by rock (`v6_grid_window_with_rock()`, for
   the opaque status window and the Fanucci command grid).
+- A window slot changes type through `v6_remap_win_to_type()`, which deletes
+  the old Glk window and makes a new one (Glk windows can't change type).
+  The hints screen alone keeps the game's text buffer instead, shrunk to
+  nothing in `stored_bufferwin`, while its grid is up.
+- Windows are deleted through `v6_delete_glk_win()`, which clears every
+  pointer to them (`graphics_fg_glk` included), never `gli_delete_window()`
+  directly. `v6_hide_front_graphics_window()` hides the front graphics window
+  and cancels its requests; `v6_grid_columns()`/`v6_grid_rows()` turn pixels
+  into grid cells; `is_spatterlight_v6_except_journey()` is the one test for
+  "Arthur, Shogun or Zork Zero".
+- `free_images()` lives with the extractor in `extract_image_data.cpp`, and
+  every loader calls it before filling `raw_images`. `purge_image()` fails,
+  and the picture is not recorded as sent, when its TIFF could not be written.
 
 Header rules from the November 2026 hygiene pass:
 
@@ -221,6 +302,42 @@ similar out of the already internal `entrypoints_internal.hpp`; renaming the
 two-letter address globals (`-Wshadow` finds no clash); own header first in
 every include list; `()` versus `(void)`; rewriting the Xcode "Created by"
 banners.
+
+Declined in the December 2026 pass:
+- Journey's COMMAND-START-LINE: the window code recomputes it by hand rather
+  than reading the game global. `journey_adjust_windows()` runs on resize and
+  restore before `update_internal_globals()`, and
+  `journey_resize_graphics_and_buffer_windows()` may call `update_screen_size()`
+  on its own, so the global can be stale where the recompute is not.
+- Snarfem's text window: its x is inset by `imagescalex` where the other boards'
+  are not. Nothing shows which is right, so the layout was not moved.
+- The four window-to-pixmap scale computations (C31): only two compute the
+  same number, in a different float order, and `ceil()` in draw_border.cpp
+  would turn a change in the last bit into a row.
+- `V6GameHooks` for the `init_screen` start-up chain, the Mac B/W width table
+  and `journey_window` (B8): medium risk for little gain.
+- Game tests in the drawing code (`fit_fullscreen_pixmap`, `extend_pillars`),
+  `draw_opaque_cga` changing its input, and the two indexed-to-RGBA expansions:
+  optional, and best done when those decoders are touched for another reason.
+  The unreachable `rows <= 0` test in `fit_fullscreen_pixmap` is gone.
+- Reading pattern operands before the match through leading WILDCARD captures:
+  a longer pattern can stop matching near a region edge.
+- `find_routines_in_pattern` stays with the other pattern helpers in
+  `entrypoints.cpp`, though only Journey calls it. `is_zorkzero_tower_image()`
+  and `is_zorkzero_peggleboz_image()` stay as tests: unlike the Peggleboz
+  buttons, those pictures have no drawer of their own to fold them into. `update_monochrome_colours()` does not share
+  `colorized_bw()`: it tests `graphics_type`, not `gli_z6_graphics`. Moving
+  `z0_erase_window` to zorkzero.cpp was left; it would need
+  `teardown_fanucci_windows` exported.
+- Journey's narrow-screen arrows test `screen_width_in_chars < 55` where the
+  game tests 8-WIDTH, 50. The 55 has been there since the first version with no
+  note of why; it is commented and left as an open question.
+
+Trace changes from the December pass that are not bugs: the Shogun quicksearch
+now sets the window colour first (`SETZCOLOR`); the Fanucci window gets one
+more `SIZWIN` from `v6_remap_win_to_type()`; hiding the front graphics window
+now also cancels its pending key and mouse requests (`CANCELCHAR`,
+`CANCELMOUSE`, in about 240 Arthur and Zork Zero traces).
 
 November 2026 comment pass, for later ones:
 

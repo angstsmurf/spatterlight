@@ -46,32 +46,6 @@ static strid_t load_file(const std::string &file)
     return glkunix_stream_open_pathname(const_cast<char *>(file.c_str()), 0, 0);
 }
 
-// Frees all per-image data (pixel data, palette, and Huffman trees) and the
-// raw_images array itself, leaving image_count at 0.
-// An image either owns its Huffman tree (extract_images() allocates one per
-// image that has its own) or points at the global default_huffman_tree,
-// which is a static buffer and must not be freed.
-void free_images(void) {
-    for (int i = 0; i < image_count; i++) {
-        ImageStruct *img = &raw_images[i];
-        if (img->data) {
-            free(img->data);
-            img->data = nullptr;
-        }
-        if (img->palette) {
-            free(img->palette);
-            img->palette = nullptr;
-        }
-        if (img->huffman_tree && img->huffman_tree != default_huffman_tree)
-            free(img->huffman_tree);
-        img->huffman_tree = nullptr;
-    }
-    free(raw_images);
-    raw_images = nullptr;
-    image_count = 0;
-    forget_sent_images();
-}
-
 // If nothing is recorded for `slot` yet and a file exists at `path`, record
 // the path. Returns true if it did.
 static bool try_slot(GraphicsFile slot, const std::string &path)
@@ -126,6 +100,17 @@ static size_t directory_length(const std::string &file_name)
     return std::string::npos;
 }
 
+// The position of the dot that starts `file_name`'s extension, or npos if it
+// has none. A dot in a directory name does not count.
+static size_t extension_pos(const std::string &file_name)
+{
+    auto dotpos = file_name.rfind('.');
+    auto dirlen = directory_length(file_name);
+    if (dotpos == std::string::npos || (dirlen != std::string::npos && dotpos < dirlen))
+        return std::string::npos;
+    return dotpos;
+}
+
 // Searches for graphics files associated with the given game file name.
 // Probes the game's directory for platform-specific graphics formats:
 //   - CPIC.DATA / PIC.DATA (Amiga/Mac image data)
@@ -135,7 +120,7 @@ static size_t directory_length(const std::string &file_name)
 // Found paths are stored in the global found_graphics_files array.
 static void find_graphics_files(const std::string &file_name)
 {
-    auto dotpos = file_name.rfind('.');
+    auto dotpos = extension_pos(file_name);
     auto dirlen = directory_length(file_name);
 
     if (dirlen != std::string::npos) {
@@ -197,7 +182,7 @@ static uint8_t *read_from_file(strid_t file, glui32 *actual_length) {
 // The EGA pictures are split over two files. Append the images of the .EG2
 // companion of the .EG1 file at `eg1_path`, if there is one, to raw_images.
 static void append_eg2_images(const std::string &eg1_path) {
-    auto dotpos = eg1_path.rfind('.');
+    auto dotpos = extension_pos(eg1_path);
     if (dotpos == std::string::npos)
         return;
     strid_t eg2_file = load_file(eg1_path.substr(0, dotpos) + ".EG2");
@@ -235,7 +220,8 @@ static void append_eg2_images(const std::string &eg1_path) {
 //     map)
 //   - Raw formats (VGA/EGA/CGA/Amiga/Mac): reads file into memory and parses
 // For EGA, also loads supplementary images from a companion .EG2 file.
-// Sets the screen geometry for the detected graphics type.
+// Sets the screen geometry for the detected graphics type. Whatever was
+// loaded before is freed, and so is a failed load.
 static void extract_from_file(const std::string &path, GraphicsType type) {
     strid_t file = nullptr;
     if (type == kGraphicsTypeBlorb) {
@@ -248,7 +234,7 @@ static void extract_from_file(const std::string &path, GraphicsType type) {
         return;
 
     graphics_type = type;
-    forget_sent_images();
+    free_images();
 
     if (type == kGraphicsTypeApple2) {
         glk_stream_close(file, nullptr);
@@ -265,8 +251,10 @@ static void extract_from_file(const std::string &path, GraphicsType type) {
         free(file_data);
     }
 
-    if (image_count == 0)
+    if (image_count == 0) {
+        free_images();
         return;
+    }
 
     set_hw_screen_geometry(graphics_type);
 
@@ -280,10 +268,12 @@ bool load_apple2_graphics(void) {
     const std::string &path = found_graphics_files.at(kGraphicsFileWoz);
     if (path.empty())
         return false;
+    free_images();
     image_count = extract_apple2_disk_images(path.c_str(), &raw_images, &pixversion);
-    forget_sent_images();
-    if (image_count == 0)
+    if (image_count == 0) {
+        free_images();
         return false;
+    }
     graphics_type = kGraphicsTypeApple2;
     set_hw_screen_geometry(graphics_type);
     return true;
@@ -330,6 +320,9 @@ static void load_best_graphics(void) {
 
     if (!found) {
         for (const auto &entry : sources) {
+            // The preferred type has had its try above
+            if (entry.type == gli_z6_graphics)
+                continue;
             if (try_load(entry.slot, entry.type)) {
                 found = true;
                 break;
@@ -352,7 +345,7 @@ void find_and_load_z6_graphics(void) {
     find_graphics_files(game_file);
     std::string file_name = game_file;
     size_t delimiterpos = file_name.rfind('/');
-    size_t dotpos = file_name.rfind('.');
+    size_t dotpos = extension_pos(file_name);
 
     // Look for a "base" file name which doesn't exactly correspond to the game
     // file name. arthur-r74-s890714.z6 -> arthur.MG1, arthur.EG1, arthur side
@@ -362,10 +355,9 @@ void find_and_load_z6_graphics(void) {
                             is_spatterlight_shogun  ? "/shogun" :
                             is_spatterlight_zork0   ? "/zork0" : nullptr;
     if (delimiterpos != std::string::npos && base_name != nullptr) {
-        // Replace the name up to its extension, or all of it if it has none
-        // (a dot before the last slash belongs to a directory).
+        // Replace the name up to its extension, or all of it if it has none.
         size_t name_length = std::string::npos;
-        if (dotpos != std::string::npos && dotpos > delimiterpos)
+        if (dotpos != std::string::npos)
             name_length = dotpos - delimiterpos;
         file_name.replace(delimiterpos, name_length, base_name);
         if (file_name != game_file) {

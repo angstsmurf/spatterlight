@@ -3,7 +3,6 @@
 // Glk window primitives for V6 games: pixel placement and swapping the Glk
 // window behind a Z-machine window.
 
-#include <cassert>
 
 #include "options.h"
 #include "screen.h"
@@ -56,6 +55,10 @@ int v6_grid_columns(int pixels) {
     return gli_cells_in(pixels - 2 * ggridmarginx, gcellw);
 }
 
+int v6_grid_rows(int pixels) {
+    return gli_cells_in(pixels - 2 * ggridmarginy, gcellh);
+}
+
 void v6_define_window(Window *win, uint16_t x, uint16_t y, uint16_t width, uint16_t height) {
     win->x_origin = x;
     win->y_origin = y;
@@ -64,12 +67,25 @@ void v6_define_window(Window *win, uint16_t x, uint16_t y, uint16_t width, uint1
     v6_sizewin(win);
 }
 
+// Sets the Glk window's background colour and clears it to that colour.
+void v6_clear_window_to(winid_t glkwin, glui32 color) {
+    glk_window_set_background_color(glkwin, color);
+    glk_window_clear(glkwin);
+}
+
+// Deletes a Glk window, first clearing every pointer that may still name
+// it: the two graphics windows, the current drawing window and the
+// windows[] slots. Use this rather than gli_delete_window().
 void v6_delete_glk_win(winid_t glkwin) {
     if (glkwin == nullptr)
         return;
 
     if (graphics_bg_glk == glkwin) {
         graphics_bg_glk = nullptr;
+    }
+
+    if (graphics_fg_glk == glkwin) {
+        graphics_fg_glk = nullptr;
     }
 
     if (current_graphics_buf_win == glkwin) {
@@ -92,14 +108,8 @@ void v6_delete_win(Window *win) {
     win->id = nullptr;
 }
 
-void v6_remap_win(Window *win, int type, winid_t *stored_win) {
-    if (win->id) {
-        // Without somewhere to keep it, the old window would leak.
-        assert(stored_win != nullptr);
-        *stored_win = win->id;
-        win_sizewin(win->id->peer, 0, 0, 0, 0);
-    }
-
+// Gives win, which has no Glk window, a new one of the given type.
+static void v6_new_glk_win(Window *win, int type) {
     win->id = gli_new_window(type, 0);
 
     if (win == curwin) {
@@ -117,15 +127,15 @@ void v6_remap_win(Window *win, int type, winid_t *stored_win) {
     v6_sizewin(win);
 }
 
-static void v6_remap_win_to_type(Window *win, int type) {
+bool v6_remap_win_to_type(Window *win, int type) {
     if (win->id) {
         if (win->id->type == type) {
-            return;
+            return false;
         }
-        gli_delete_window(win->id);
-        win->id = nullptr;
+        v6_delete_win(win);
     }
-    v6_remap_win(win, type, nullptr);
+    v6_new_glk_win(win, type);
+    return true;
 }
 
 void v6_remap_win_to_grid(Window *win) {

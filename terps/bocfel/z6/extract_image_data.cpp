@@ -24,6 +24,7 @@ extern "C" {
 #include "memory_allocation.hpp"
 #include "v6_image.h"
 #include "draw_png.h"
+#include "draw_image.hpp"
 
 #include "extract_image_data.hpp"
 
@@ -49,8 +50,9 @@ static const uint8_t kGlobalHuffmanFlag = 0x04;
 // Huffman decoding tree: 256 entries, one per possible byte value
 static const size_t kHuffmanTreeSize = 256;
 
-// Colour palette: 256 entries × 2 bytes each
-static const size_t kColorPaletteSize = 512;
+// A legacy colour palette: a count byte, then up to 16 RGB triplets. (In the
+// 22 known graphics files the count is never above 16.)
+static const size_t kLegacyPaletteSize = 1 + kPaletteEntries * kBytesPerColor;
 
 // Per-image Huffman tree offsets in the directory are stored as half their
 // actual byte offset (i.e. in 2-byte units), so multiply by 2 to get bytes
@@ -155,20 +157,27 @@ static uint16_t conditional_byte_swap(bool should_swap, uint16_t value)
         return value;
 }
 
+// Read a 24-bit value stored in big-endian order at `p`
+static uint32_t read_be24(const uint8_t *p)
+{
+    return ((uint32_t)p[0] << 16) | ((uint32_t)p[1] << 8) | p[2];
+}
+
 // Read a 24-bit value stored in big-endian order and return it as a uint32_t.
 // Used for reading 3-byte file offsets in the image directory.
 static uint32_t read_24_big_endian_bits(uint8_t **ptr)
 {
-    uint8_t upper_byte = read_byte_and_advance(ptr);
-    uint8_t middle_byte = read_byte_and_advance(ptr);
-    uint8_t lower_byte = read_byte_and_advance(ptr);
-
-    return (uint32_t)(upper_byte << 16 | middle_byte << 8 | lower_byte);
+    uint32_t value = read_be24(*ptr);
+    *ptr += 3;
+    return value;
 }
 
 // Shared Huffman decoding tree used by images that don't specify their own
 // tree. Populated from the offset given in the file header.
-uint8_t default_huffman_tree[kHuffmanTreeSize];
+// Each extract_images() call rewrites it (or zeroes it), under any images
+// from an earlier call that still point at it. That is harmless only because
+// the second files loaded are never Huffman-coded.
+static uint8_t default_huffman_tree[kHuffmanTreeSize];
 
 // Read the header at `ptr`, which the caller has checked holds at least
 // kFileHeaderSize bytes.
@@ -271,7 +280,7 @@ static uint32_t stored_data_length(GraphicsType type, const uint8_t *picture, ui
         return gap;
     if (gap < header_size)
         return gap;
-    uint32_t length = ((uint32_t)picture[0] << 16) | ((uint32_t)picture[1] << 8) | picture[2];
+    uint32_t length = read_be24(picture);
     if (length > gap - header_size)
         return gap;
     return header_size + length;
@@ -329,12 +338,18 @@ static void load_image(ImageStruct *image, const ImageDirectoryEntry &entry, int
         image->huffman_tree = default_huffman_tree;
     }
 
-    // Copy the per-image colour palette if present (512 bytes = 256 colour
-    // entries x 2 bytes each)
-    if (entry.color_map_offset != 0 &&
-        (size_t)entry.color_map_offset + kColorPaletteSize <= datasize) {
-        image->palette = (uint8_t *)MemAlloc(kColorPaletteSize);
-        memcpy(image->palette, data + entry.color_map_offset, kColorPaletteSize);
+    // Copy the per-image colour palette if present, zero-padded to
+    // kLegacyPaletteSize
+    if (entry.color_map_offset != 0 && entry.color_map_offset < datasize) {
+        size_t count = data[entry.color_map_offset];
+        if (count > kPaletteEntries)
+            count = kPaletteEntries;
+        size_t length = 1 + count * kBytesPerColor;
+        if ((size_t)entry.color_map_offset + length <= datasize) {
+            image->palette = (uint8_t *)MemCalloc(kLegacyPaletteSize);
+            memcpy(image->palette, data + entry.color_map_offset, length);
+            image->palette[0] = count;
+        }
     }
 }
 
@@ -437,7 +452,6 @@ int extract_images(uint8_t *data, size_t datasize, int disk, off_t offset, Image
 // values, width then height). Returns false for anything else.
 static bool blorb_picture_size(const giblorb_result_t *resource, glui32 *width, glui32 *height)
 {
-    static const uint8_t kPNGHeader[16] = {0x89, 'P', 'N', 'G', 0x0d, 0x0a, 0x1a, 0x0a, 0, 0, 0, 13, 'I', 'H', 'D', 'R'};
     const uint8_t *data = (const uint8_t *)resource->data.ptr;
     if (data == nullptr)
         return false;
@@ -450,10 +464,7 @@ static bool blorb_picture_size(const giblorb_result_t *resource, glui32 *width, 
     if (resource->chunktype == giblorb_make_id('R', 'e', 'c', 't') && resource->length >= 8) {
         w = be32(data);
         h = be32(data + 4);
-    } else if (resource->length >= sizeof kPNGHeader + 8 && memcmp(data, kPNGHeader, sizeof kPNGHeader) == 0) {
-        w = be32(data + 16);
-        h = be32(data + 20);
-    } else {
+    } else if (!png_dimensions(data, resource->length, &w, &h)) {
         return false;
     }
 
@@ -547,4 +558,30 @@ int extract_images_from_blorb(ImageStruct **image_list)
         }
     }
     return output_index;
+}
+
+// Frees all per-image data (pixel data, palette, and Huffman trees) and the
+// raw_images array itself, leaving image_count at 0.
+// An image either owns its Huffman tree (extract_images() allocates one per
+// image that has its own) or points at default_huffman_tree,
+// which is a static buffer and must not be freed.
+void free_images(void) {
+    for (int i = 0; i < image_count; i++) {
+        ImageStruct *img = &raw_images[i];
+        if (img->data) {
+            free(img->data);
+            img->data = nullptr;
+        }
+        if (img->palette) {
+            free(img->palette);
+            img->palette = nullptr;
+        }
+        if (img->huffman_tree && img->huffman_tree != default_huffman_tree)
+            free(img->huffman_tree);
+        img->huffman_tree = nullptr;
+    }
+    free(raw_images);
+    raw_images = nullptr;
+    image_count = 0;
+    forget_sent_images();
 }

@@ -18,7 +18,8 @@
 #include "zterp.h"
 
 // One row in the entrypoints table.
-//   game:              which game this row applies to
+//   game:              which game this row applies to (each game has a
+//                      table of its own, so the scan doesn't read it)
 //   title:             human-readable name (used for diagnostics)
 //   pattern:           byte sequence to search for in story-file memory;
 //                      0xf8 (WILDCARD) matches any byte
@@ -51,10 +52,6 @@ struct EntryPoint {
     // Zork Zero V-MAP-LOOP rows set it, see z0_find_map_globals().
     int variant = 0;
 };
-
-// Variants of the Zork Zero V-MAP-LOOP rows.
-constexpr int kVMapLoopAlt = 1;    // r242: the loop is inlined into V-MAP, CALL_VN2 anchor
-constexpr int kVMapLoopInline = 2; // r296/r66/r366: inlined too, CALL_VS2 anchor
 
 // Sentinel value in a pattern that matches any byte. Chosen so it's
 // unlikely to collide with a literal opcode at the same position.
@@ -100,13 +97,13 @@ void find_arthur_globals(void);
 void find_journey_globals(void);
 void find_shogun_globals(void);
 void find_zork0_globals(void);
-void unhook_incomplete_fanucci(void);
 
 // Address of the final instruction (rtrue/rfalse) inside V-COLOR, found by
 // the finders, which then point the after_V_COLOR row at it.
 extern uint32_t end_of_color_addr;
 
 int32_t find_pattern_in_mem(const std::vector<uint8_t> &pattern, uint32_t startpos, uint32_t length_to_search);
+int32_t find_pattern_backwards(const std::vector<uint8_t> &pattern, uint32_t startpos, uint32_t length_to_search);
 int32_t find_globals_in_pattern(const std::vector<uint8_t> &pattern, const std::vector<uint8_t *> &vars, uint32_t startpos, uint32_t length_to_search);
 int32_t find_routines_in_pattern(const std::vector<uint8_t> &pattern, const std::vector<uint32_t *> &routines, uint32_t startpos, uint32_t length_to_search);
 int32_t find_values_in_pattern(const std::vector<uint8_t> &pattern, const std::vector<uint8_t *> &vals, uint32_t startpos, uint32_t length_to_search);

@@ -330,7 +330,7 @@ void find_journey_globals(void) {
             // will always use fixed-width font 4. We patch this by replacing
             // the RFALSE label with a jump to the <FONT 1> instruction at the
             // end of the routine.
-            uint32_t offset = find_pattern_in_mem({ 0x41, 0x01, 0x04, 0x40, 0xa0 }, header.static_start, 3000);
+            int32_t offset = find_pattern_in_mem({ 0x41, 0x01, 0x04, 0x40, 0xa0 }, header.static_start, 3000);
 
             if (offset != -1) {
                 store_byte(offset + 3, 0x4b);
@@ -358,24 +358,27 @@ void find_journey_globals(void) {
         } else if (entrypoint.fn == BOLD_CURSOR && entrypoint.found_at_address != 0) {
             jr.BOLD_CURSOR = entrypoint.found_at_address - 1;
             // As for BOLD-PARTY-CURSOR above.
-            uint32_t offset = find_pattern_in_mem({ kOpRet, 0x06 }, entrypoint.found_at_address, 200);
+            int32_t offset = find_pattern_in_mem({ kOpRet, 0x06 }, entrypoint.found_at_address, 200);
             if (offset != -1)
                 entrypoint.found_at_address = offset;
         } else if (entrypoint.fn == BOLD_OBJECT_CURSOR && entrypoint.found_at_address != 0) {
             jr.BOLD_OBJECT_CURSOR = entrypoint.found_at_address - 1;
 
             // As for BOLD-PARTY-CURSOR above.
-            uint32_t offset = find_pattern_in_mem({ kOpRetPopped }, entrypoint.found_at_address, 200);
+            int32_t offset = find_pattern_in_mem({ kOpRetPopped }, entrypoint.found_at_address, 200);
             if (offset != -1)
                 entrypoint.found_at_address = offset;
         } else if (entrypoint.fn == INIT_SCREEN && entrypoint.found_at_address != 0) {
-            uint32_t offset = find_globals_in_pattern({ 0xb0, WILDCARD, 0x06, 0x51, 0x0d, WILDCARD, 00, 0x0d, WILDCARD, 00, 0x0d, WILDCARD, 00,0x0d, WILDCARD, 00 }, { &jg.INTERPRETER, &jg.BORDER_FLAG, &jg.FONT3_FLAG, &jg.FWC_FLAG, &jg.BLACK_PICTURE_BORDER }, entrypoint.found_at_address, 100);
+            int32_t offset = find_globals_in_pattern({ 0xb0, WILDCARD, 0x06, 0x51, 0x0d, WILDCARD, 00, 0x0d, WILDCARD, 00, 0x0d, WILDCARD, 00,0x0d, WILDCARD, 00 }, { &jg.INTERPRETER, &jg.BORDER_FLAG, &jg.FONT3_FLAG, &jg.FWC_FLAG, &jg.BLACK_PICTURE_BORDER }, entrypoint.found_at_address, 100);
 
             if (offset == -1)
                 offset = entrypoint.found_at_address;
             offset = find_globals_in_pattern({ 0x00, 0x11, 0x00, 0x77, 0x00, WILDCARD, WILDCARD, 0x0f, 0x00, 0x12, 0x00, 0x77, 0x00, WILDCARD, WILDCARD }, { &jg.CHRH, &jg.SCREEN_WIDTH, &jg.CHRV, &jg.SCREEN_HEIGHT }, offset, 200);
 
-            offset = find_globals_in_pattern({ 0x0d, WILDCARD, 0x01, 0x55, WILDCARD, 0x04, WILDCARD }, { &jg.TOP_SCREEN_LINE, &jg.SCREEN_HEIGHT, &jg.COMMAND_START_LINE }, offset + 1, 100);
+            if (offset != -1)
+                offset = find_globals_in_pattern({ 0x0d, WILDCARD, 0x01, 0x55, WILDCARD, 0x04, WILDCARD }, { &jg.TOP_SCREEN_LINE, &jg.SCREEN_HEIGHT, &jg.COMMAND_START_LINE }, offset + 1, 100);
+            else
+                fprintf(stderr, "Could not find jg.CHRH and jg.CHRV!\n");
 
             if (offset == -1) {
 
@@ -385,7 +388,10 @@ void find_journey_globals(void) {
 
             }
 
-            offset = find_globals_in_pattern({ 0x74, WILDCARD, WILDCARD, WILDCARD, 0x74, WILDCARD, WILDCARD, WILDCARD, 0x74, WILDCARD, WILDCARD, WILDCARD }, { &jg.PARTY_COMMAND_COLUMN, &jg.COMMAND_WIDTH, &jg.NAME_COLUMN, &jg.NAME_COLUMN, &jg.NAME_WIDTH, &jg.CHR_COMMAND_COLUMN, &jg.CHR_COMMAND_COLUMN, &jg.COMMAND_WIDTH, &jg.COMMAND_OBJECT_COLUMN }, offset + 1, 100);
+            if (offset != -1)
+                offset = find_globals_in_pattern({ 0x74, WILDCARD, WILDCARD, WILDCARD, 0x74, WILDCARD, WILDCARD, WILDCARD, 0x74, WILDCARD, WILDCARD, WILDCARD }, { &jg.PARTY_COMMAND_COLUMN, &jg.COMMAND_WIDTH, &jg.NAME_COLUMN, &jg.NAME_COLUMN, &jg.NAME_WIDTH, &jg.CHR_COMMAND_COLUMN, &jg.CHR_COMMAND_COLUMN, &jg.COMMAND_WIDTH, &jg.COMMAND_OBJECT_COLUMN }, offset + 1, 100);
+            else
+                fprintf(stderr, "Could not find jg.COMMAND_START_LINE or jg.NAME_WIDTH!\n");
 
             offset = find_values_in_pattern({ 0xbe, 0x17, 0x3f, 0xff, 0xff, 0xe0, WILDCARD, WILDCARD, WILDCARD, WILDCARD, WILDCARD, 0x00 }, { &ja.SEEN, &ja.SEEN, &ja.SEEN, &ja.SEEN, &ja.SEEN }, offset, 200);
 
@@ -402,7 +408,7 @@ void find_journey_globals(void) {
 
             jg.PARTY = global_index(byte(entrypoint.found_at_address + 17));
 
-            uint32_t offset = find_globals_in_pattern({ 0xa0, WILDCARD, 0xc1, 0x0d }, { &jg.SMART_DEFAULT_FLAG }, entrypoint.found_at_address, 100);
+            int32_t offset = find_globals_in_pattern({ 0xa0, WILDCARD, 0xc1, 0x0d }, { &jg.SMART_DEFAULT_FLAG }, entrypoint.found_at_address, 100);
 
             offset = find_routines_in_pattern({ 0x00, 0x8f, WILDCARD, WILDCARD, 0xb0 }, { &jr.SMART_DEFAULT }, offset, 100);
             find_globals_in_pattern({ WILDCARD, 0x41, 0x09, 0x78, 0x50 }, { &jg.NAME_WIDTH_PIX }, offset, 100);
@@ -413,7 +419,7 @@ void find_journey_globals(void) {
             find_globals_in_pattern({ 0x6f, WILDCARD, 0x01, 0x03 }, { &jg.CHARACTER_INPUT_TBL }, offset, 200);
         } else if (entrypoint.fn == after_INTRO && entrypoint.found_at_address != 0) {
             uint8_t graphic = 0;
-            uint32_t offset = find_values_in_pattern({ 0x00, 0x3a, WILDCARD, 0x00 }, { &graphic }, entrypoint.found_at_address - 0x20, 100);
+            int32_t offset = find_values_in_pattern({ 0x00, 0x3a, WILDCARD, 0x00 }, { &graphic }, entrypoint.found_at_address - 0x20, 100);
             if (offset != -1) {
                 jr.GRAPHIC = unpack_routine(graphic);
             }
@@ -423,43 +429,39 @@ void find_journey_globals(void) {
                 fprintf(stderr, "Error! Did not find values in pattern!\n");
                 offset = entrypoint.found_at_address;
             }
-            for (int i = offset; i < memory_size - kScanTailMargin; i++) {
-                if (memory[i] == kOpRtrue) {
-                    entrypoint.found_at_address = i;
-                    break;
-                }
-            }
+            offset = find_pattern_in_mem({ kOpRtrue }, offset, memory_size - kScanTailMargin - offset);
+            if (offset != -1)
+                entrypoint.found_at_address = offset;
         } else if (entrypoint.fn == ERASE_COMMAND && entrypoint.found_at_address != 0) {
             find_globals_in_pattern({ 0x01, 0xc5, 0x2d, 0x01,  WILDCARD }, { &jg.COMMAND_WIDTH_PIX }, entrypoint.found_at_address - 7, 50);
         } else if (entrypoint.fn == READ_ELVISH && entrypoint.found_at_address != 0) {
-            uint32_t offset = find_pattern_in_mem({ 0x0d,  0x01,  WILDCARD, 0x2d, 0x05, WILDCARD }, entrypoint.found_at_address - 3, 100);
+            int32_t offset = find_pattern_in_mem({ 0x0d,  0x01,  WILDCARD, 0x2d, 0x05, WILDCARD }, entrypoint.found_at_address - 3, 100);
 
             // Change start of READ-ELVISH
             // to return local variable 1 (named OFF)
             // (0xab 0x01 means RET L00)
-            // Guard the miss case: -1 as a uint32_t offset would clobber the
-            // header.
             if (offset != -1) {
                 patch_ret_local(offset + 3, 1);
+                find_routines_in_pattern({ 0xda, 0x2f, WILDCARD, WILDCARD, 0x02, 0x2d }, { &jr.MASSAGE_ELVISH }, offset + 1, 300);
+            } else {
+                fprintf(stderr, "Could not find the start of READ-ELVISH!\n");
             }
-
-            find_routines_in_pattern({ 0xda, 0x2f, WILDCARD, WILDCARD, 0x02, 0x2d }, { &jr.MASSAGE_ELVISH }, offset + 1, 300);
 
             offset = find_globals_in_pattern({ 0xe2, 0x97, WILDCARD, 0x00, 0x14, 0xe2, 0x97, WILDCARD, 0x00, 0x32 }, { &jg.E_LEXV, &jg.E_INBUF }, entrypoint.found_at_address, 100);
             offset = find_globals_in_pattern({ 0x04, 0x05, 0x2d, 0x06, WILDCARD }, { &jg.E_TEMP }, offset, 200);
 
             offset = find_globals_in_pattern({ 0x2d, WILDCARD, 0x02 }, { &jg.E_TEMP_LEN }, offset, 200);
 
-            uint8_t praxix = 0, bergon1, bergon2;
-            offset = find_values_in_pattern({ 0xc1, 0x93, 0x01, WILDCARD, WILDCARD, WILDCARD, 0xc1 }, { &praxix, &bergon1, &bergon2 }, offset, 200);
+            uint8_t praxix = 0, bergon_high, bergon_low;
+            offset = find_values_in_pattern({ 0xc1, 0x93, 0x01, WILDCARD, WILDCARD, WILDCARD, 0xc1 }, { &praxix, &bergon_high, &bergon_low }, offset, 200);
 
             jo.PRAXIX = praxix;
             if (offset != -1)
-                jo.BERGON = word(offset - 1);
+                jo.BERGON = (bergon_high << 8) | bergon_low;
             find_routines_in_pattern({ 0xc1, 0x8f, WILDCARD, WILDCARD, 0xb0, 0xc1 }, { &jr.PARSE_ELVISH }, offset, 200);
         } else if (entrypoint.fn == CHANGE_NAME && entrypoint.found_at_address != 0) {
             uint8_t tag = 0, dummy;
-            uint32_t offset = find_values_in_pattern({ WILDCARD, 0x00, 0x74, WILDCARD, 0x00, 0x00 }, { &tag, &dummy }, entrypoint.found_at_address, 200);
+            int32_t offset = find_values_in_pattern({ WILDCARD, 0x00, 0x74, WILDCARD, 0x00, 0x00 }, { &tag, &dummy }, entrypoint.found_at_address, 200);
             jo.TAG = tag;
 
             offset = find_routines_in_pattern({ 0xd9, 0x2f, WILDCARD, WILDCARD, 0x01, 0x00 }, { &jr.ILLEGAL_NAME }, offset, 200);
@@ -474,8 +476,8 @@ void find_journey_globals(void) {
             offset = find_globals_in_pattern({ 0x08, 0x2d, WILDCARD, 0x01, }, { &jg.TAG_NAME_LENGTH }, offset, 200);
 
             // Change hyphens to underscores in CHANGE-NAME. Guard each
-            // patch: on a miss find_pattern_in_mem returns -1, which as a
-            // uint32_t offset would make store_byte write into the header.
+            // patch: on a miss find_pattern_in_mem returns -1, and
+            // store_byte(offset + 2) would write into the header.
             offset = find_pattern_in_mem({ 0xe5, 0x7f, 0x2d }, offset, 300);
             if (offset != -1) {
                 store_byte(offset + 2, 0x5f);
@@ -487,7 +489,7 @@ void find_journey_globals(void) {
             find_globals_in_pattern({ 0xff, 0x7f, 0x01, 0xc5, 0x2d, 0x01, WILDCARD }, { &jg.HERE }, jr.REMOVE_TRAVEL_COMMAND, 200);
 
         } else if (entrypoint.fn == PRINT_COLUMNS && entrypoint.found_at_address != 0) {
-            uint32_t offset = find_globals_in_pattern({ 0x2d, 0x06, WILDCARD, 0x8c, 0x00, 0x16 }, { &jg.PARTY_COMMANDS }, entrypoint.found_at_address, 200);
+            int32_t offset = find_globals_in_pattern({ 0x2d, 0x06, WILDCARD, 0x8c, 0x00, 0x16 }, { &jg.PARTY_COMMANDS }, entrypoint.found_at_address, 200);
 
             offset = find_globals_in_pattern({ 0x54, WILDCARD, 0x0a, 0x06 }, { &jg.O_TABLE }, offset, 200);
 
@@ -518,10 +520,7 @@ void find_journey_globals(void) {
             // Patch out repeated words when listing essences and reagents in
             // later version when screen is narrow
         }  else if (entrypoint.fn == TELL_AMOUNTS && entrypoint.found_at_address != 0 && header.release >= 51) {
-            uint32_t offset = entrypoint.found_at_address;
-            store_byte(offset + 4, kOpNop);
-            store_byte(offset + 5, kOpNop);
-            store_byte(offset + 6, kOpNop);
+            patch_bytes(entrypoint.found_at_address + 4, { kOpNop, kOpNop, kOpNop });
         }
     }
 }

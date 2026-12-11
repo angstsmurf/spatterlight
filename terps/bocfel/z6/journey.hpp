@@ -101,6 +101,10 @@ struct JourneyAttributes {
     uint8_t buffer_window_index;
 };
 
+// The size of the buffer for a name in the VoiceOver menus (party members,
+// objects and commands), terminator included. The front end is told it too.
+constexpr int STRING_BUFFER_SIZE = 15;
+
 // The rows of the entrypoint table: entered when the game reaches the routine
 void after_INTRO(void);
 void REFRESH_SCREEN(void);
@@ -118,8 +122,9 @@ void READ_ELVISH(void);
 void CHANGE_NAME(void);
 void ERASE_COMMAND(void);
 
-// The V6GameHooks of this game (v6_shared.cpp)
-int journey_draw_picture(int pic, winid_t journey_window);
+// The V6GameHooks of this game (v6_shared.cpp). The display_picture hook
+// there is journey_display_picture(), which calls journey_draw_picture().
+int journey_draw_picture(int pic);
 void journey_update_on_resize(void);
 void journey_stash_state(library_state_data *dat);
 void journey_recover_state(library_state_data *dat);

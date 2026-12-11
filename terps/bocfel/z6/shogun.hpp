@@ -58,7 +58,6 @@ struct ShogunRoutines {
 };
 
 struct ShogunTables {
-    uint16_t K_HINT_ITEMS;
     uint16_t SCENE_NAMES;
     uint16_t MAZE_BOX_TABLE;
 };
@@ -120,6 +119,5 @@ extern ShogunRoutines sr;
 extern ShogunTables st;
 extern ShogunMenus sm;
 extern ShogunObjects so;
-extern bool dont_repeat_question_on_autorestore;
 
 #endif /* shogun_hpp */

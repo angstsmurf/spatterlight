@@ -48,6 +48,7 @@ extern "C" {
 #include "spatterlight-autosave.h"
 #include "draw_image.hpp"
 #include "draw_border.hpp"
+#include "extract_image_data.hpp"
 #include "find_graphics_files.hpp"
 #include "arthur.hpp"
 #include "journey.hpp"
@@ -2091,8 +2092,8 @@ std::pair<unsigned int, unsigned int> get_screen_size()
     // the real size in grid cells.
 #ifdef SPATTERLIGHT
     if (is_spatterlight_journey) {
-        width = (gscreenw - 2 * ggridmarginx) / gcellw;
-        height =(gscreenh - 2 * ggridmarginy) / gcellh;
+        width = v6_grid_columns(gscreenw);
+        height = v6_grid_rows(gscreenh);
     }
 #else
     if (is_game(Game::Journey) && height > 6) {
@@ -3406,7 +3407,7 @@ void window_change()
 
 #ifdef ZTERP_GLK_GRAPHICS
 #ifdef SPATTERLIGHT
-    if (!(is_spatterlight_v6 && !is_spatterlight_journey))
+    if (!is_spatterlight_v6_except_journey())
 #endif
         graphics_window.destroy();
     mysterious_separator.destroy();
@@ -3864,7 +3865,7 @@ static uint8_t zscii_from_glk(glui32 key)
 
 #ifdef SPATTERLIGHT
 void flush_image_buffer(void) {
-    if (is_spatterlight_arthur || is_spatterlight_shogun || is_spatterlight_zork0) {
+    if (is_spatterlight_v6_except_journey()) {
         if (current_graphics_buf_win == nullptr && screenmode != MODE_SLIDESHOW) {
             current_graphics_buf_win = graphics_bg_glk;
         }
@@ -5820,7 +5821,7 @@ void zget_wind_prop()
             // We have to subtract one, or the rightmost character of the
             // status bar gets cut off during live resize. No idea why.
             val = w - 1;
-        } else if (is_spatterlight_arthur || is_spatterlight_shogun || is_spatterlight_zork0) {
+        } else if (is_spatterlight_v6_except_journey()) {
             val = win->x_size;
         } else if (v6_tracks_geometry() && geometry.sized) {
             val = geometry.width;
@@ -6894,7 +6895,7 @@ void init_screen(bool first_run)
 
     bool colours_are_default = (first_run || user_colours_follow_theme);
 
-    if (is_spatterlight_arthur || is_spatterlight_shogun || is_spatterlight_zork0) {
+    if (is_spatterlight_v6_except_journey()) {
         if (first_run) {
             user_selected_foreground = gfgcol;
             user_selected_background = gbgcol;
@@ -7084,10 +7085,8 @@ void init_screen(bool first_run)
             } else if (is_spatterlight_arthur) {
                 v6_open_graphics_backed_windows(false);
 
-                glk_stylehint_set(wintype_TextGrid, style_Normal, stylehint_TextColor, user_selected_foreground);
-                glk_stylehint_set(wintype_TextGrid, style_Normal, stylehint_BackColor, user_selected_background);
-                glk_stylehint_set(wintype_TextGrid, style_Subheader, stylehint_TextColor, user_selected_foreground);
-                glk_stylehint_set(wintype_TextGrid, style_Subheader, stylehint_BackColor, user_selected_background);
+                v6_set_grid_colors(style_Normal);
+                v6_set_grid_colors(style_Subheader);
             } else if (is_spatterlight_shogun || is_spatterlight_zork0) {
                 v6_open_graphics_backed_windows(true);
 
@@ -7122,7 +7121,7 @@ void init_screen(bool first_run)
             windows[3].y_size = 0;
             v6_sizewin(&windows[3]);
 
-            win_menuitem(kJMenuTypeDeleteAll, 0, 0, false, nullptr, 15);
+            win_menuitem(kJMenuTypeDeleteAll, 0, 0, false, nullptr, STRING_BUFFER_SIZE);
 
             screenmode = MODE_INITIAL_QUESTION;
         } else if (is_spatterlight_arthur) {

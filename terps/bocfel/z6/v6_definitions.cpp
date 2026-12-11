@@ -52,6 +52,17 @@ static uint16_t fkey_entry(int line) {
     return fkeys_table_addr + 2 + 4 * line;
 }
 
+// The definition pointer of line `line`; 0 on the blank separator row.
+static uint16_t fkey_definition(int line) {
+    return user_word(fkey_entry(line) + 2);
+}
+
+// The number of lines of the definitions screen. The table's first word
+// is its length in words, two to an entry.
+static int fkey_line_count(void) {
+    return user_word(fkeys_table_addr) / 2;
+}
+
 // The definitions screen as VoiceOver sees it. The front end takes the third
 // win_menuitem() argument of a kV6MenuTypeDefine item as the total number of
 // items in the menu ("item 3 of 18"). Both games have 19 rows: 14 definitions,
@@ -70,8 +81,8 @@ static int define_menu_item_index(int line) {
 // Used to center the command text in the definitions window.
 static int soft_commands_width(void) {
     int widest = 0;
-    int num_commands = user_word(fkeys_table_addr) / 2;
-    int fkey = fkeys_table_addr + 2;
+    int num_commands = fkey_line_count();
+    int fkey = fkey_entry(0);
     int16_t fdef;
     for (int i = 0; i < num_commands; i++) {
         int16_t temp = user_word(fkey);
@@ -221,7 +232,7 @@ int global_define_line = 0;
 // Renders the entire definitions menu: title, all function key definitions,
 // and built-in commands. Sends VoiceOver menu items for each line.
 static void display_softs(void) {
-    uint16_t number_of_lines = user_word(fkeys_table_addr) / 2;
+    uint16_t number_of_lines = fkey_line_count();
     winid_t win = DEFINITIONS_WINDOW.id;
     glk_set_window(win);
     glui32 width;
@@ -233,7 +244,7 @@ static void display_softs(void) {
     char *function_keys_string = const_cast<char*>("Function Keys");
     glk_put_string(function_keys_string);
     win_menuitem(kV6MenuTitle, 0, kV6MenuTypeDefine, 0, function_keys_string, 13);
-    uint16_t function_key = fkeys_table_addr + 2;
+    uint16_t function_key = fkey_entry(0);
     for (int i = 0; i < number_of_lines; i++) {
         display_soft(function_key, i, (i != global_define_line), true);
         function_key = function_key + 4;
@@ -257,7 +268,7 @@ void adjust_definitions_window(void) {
         x_size = gscreenw;
 
     int left = (gscreenw - x_size) / 2;
-    int16_t linmax = user_word(fkeys_table_addr) / 2;
+    int16_t linmax = fkey_line_count();
     int y_size = v6_grid_height(linmax + 1);
     if (y_size > gscreenh)
         y_size = gscreenh;
@@ -269,8 +280,7 @@ void adjust_definitions_window(void) {
     // the theme's, which changes on a switch between light and dark.
     if (graphics_bg_glk) {
         win_sizewin(graphics_bg_glk->peer, 0, 0, gscreenw, gscreenh);
-        glk_window_set_background_color(graphics_bg_glk, user_selected_background);
-        glk_window_clear(graphics_bg_glk);
+        v6_clear_window_to(graphics_bg_glk, user_selected_background);
     }
 
     v6_set_grid_colors(style_Normal);
@@ -329,11 +339,20 @@ void V_DEFINE(void) {
     fkey = fkey_entry(global_define_line);
     fdef = user_word(fkey + 2);
 
-    linmax = user_word(fkeys_table_addr) / 2;
+    linmax = fkey_line_count();
 
     adjust_definitions_window();
 
     winid_t gwin = DEFINITIONS_WINDOW.id;
+
+    // Deselects the old line and selects `line`
+    auto move_selection = [&](int16_t line) {
+        display_soft(fkey, global_define_line, true, false);
+        fkey = fkey_entry(line);
+        display_soft(fkey, line, false, false);
+        global_define_line = line;
+        fdef = user_word(fkey + 2);
+    };
 
     bool finished = false;
 
@@ -344,7 +363,9 @@ void V_DEFINE(void) {
             case ZSCII_CLICK_SINGLE:
             case ZSCII_CLICK_DOUBLE:
                 glk_request_mouse_event(gwin);
-                clicked_line = word(header.extension_table + 4);
+                int16_t click_y;
+                v6_mouse_click(nullptr, &click_y);
+                clicked_line = click_y;
                 if (clicked_line <= 1) {
                     break;
                 }
@@ -352,7 +373,7 @@ void V_DEFINE(void) {
                 // Ignore clicks below the last line and on the blank line
                 // between definitions and commands: neither is an entry
                 // that can be selected, edited or run.
-                if (new_line >= linmax || user_word(fkey_entry(new_line) + 2) == 0) {
+                if (new_line >= linmax || fkey_definition(new_line) == 0) {
                     new_line = global_define_line;
                     break;
                 }
@@ -362,11 +383,7 @@ void V_DEFINE(void) {
                 // but must be repeated here in order to make the double click
                 // apply to the right line
                 if (global_define_line != new_line) {
-                    display_soft(fkey, global_define_line, true, false);
-                    fkey = fkey_entry(new_line);
-                    display_soft(fkey, new_line, false, false);
-                    global_define_line = new_line;
-                    fdef = user_word(fkey + 2);
+                    move_selection(new_line);
                 }
 
                 // if we double clicked a command (as opposed to a definition)
@@ -403,7 +420,7 @@ void V_DEFINE(void) {
                 if (new_line < linmax) {
                     // Skip the blank line between definitions
                     // and commands
-                    if (user_word(fkeys_table_addr + 4 + 4 * new_line) == 0)
+                    if (fkey_definition(new_line) == 0)
                         new_line++;
                 } else {
                     new_line = 0;
@@ -415,7 +432,7 @@ void V_DEFINE(void) {
                 new_line--;
                 if (new_line >= 0) {
                     // Skip the blank line, as above
-                    if (user_word(fkeys_table_addr + 4 + 4 * new_line) == 0)
+                    if (fkey_definition(new_line) == 0)
                         new_line--;
                 } else {
                     new_line = linmax - 1;
@@ -500,12 +517,8 @@ void V_DEFINE(void) {
         // (No menu item is sent for the redrawn lines: the front end already
         // has all of them, and would add this one to its list a second time.)
         if (global_define_line != new_line) {
-            display_soft(fkey, global_define_line, true, false);
-            display_soft(fkey_entry(new_line), new_line, false, false);
-            global_define_line = new_line;
+            move_selection(new_line);
             win_menuitem(kV6MenuSelectionChanged, define_menu_item_index(global_define_line), kDefineMenuItemCount, 0, nullptr, 0);
-            fkey = fkey_entry(global_define_line);
-            fdef = user_word(fkey + 2);
         }
     };
 

@@ -65,12 +65,6 @@ struct png_header {
     uint8_t interlace_method;
 };
 
-// Number of entries in `global_palette`. Colour indices >= this are treated
-// as out of range by set_pixel().
-static constexpr int kMaxPaletteEntries = 16;
-
-static const int kBytesPerColor = 3;
-
 // The most chunks read_png() looks at in one PNG.
 static constexpr int kMaxChunks = 64;
 
@@ -79,10 +73,6 @@ static const uint32_t kIHDR = IFF::TypeID("IHDR").val();
 static const uint32_t kPLTE = IFF::TypeID("PLTE").val();
 static const uint32_t kIDAT = IFF::TypeID("IDAT").val();
 static const uint32_t kIEND = IFF::TypeID("IEND").val();
-
-// Active 16-entry RGB palette used by set_pixel. Populated by
-// extract_palette() (in draw_image.cpp) or extract_palette_from_png_data().
-uint8_t global_palette[kMaxPaletteEntries * kBytesPerColor];
 
 // zlib-inflate the image data into a freshly allocated buffer of exactly
 // max_output_size bytes. The zlib stream may be split across several
@@ -134,7 +124,28 @@ static std::unique_ptr<uint8_t[]> decompress_idat(struct png_chunk *chunks, int 
 }
 
 // Read a big-endian 32-bit integer from ptr starting at byte offset index.
-static uint32_t read32be(uint8_t *ptr, int index) { return (static_cast<uint32_t>(ptr[index]) << 24) | (static_cast<uint32_t>(ptr[index + 1]) << 16) | (static_cast<uint32_t>(ptr[index + 2]) <<  8) | (static_cast<uint32_t>(ptr[index + 3]) <<  0);
+static uint32_t read32be(const uint8_t *ptr, int index) { return (static_cast<uint32_t>(ptr[index]) << 24) | (static_cast<uint32_t>(ptr[index + 1]) << 16) | (static_cast<uint32_t>(ptr[index + 2]) <<  8) | (static_cast<uint32_t>(ptr[index + 3]) <<  0);
+}
+
+static const uint8_t kPNGSignature[8] = {0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a};
+static const size_t kSignatureSize = 8;
+static const size_t kChunkHeaderSize = 8;
+static const size_t kIHDRDataSize = 13;
+
+// Reads the width and height from the IHDR chunk of a PNG, which must come
+// first, right after the signature. Only the header is looked at; whether
+// the rest of the PNG is sound is for read_png() to find out.
+bool png_dimensions(const uint8_t *data, size_t size, uint32_t *width, uint32_t *height) {
+    if (data == nullptr || size < kSignatureSize + kChunkHeaderSize + 8)
+        return false;
+    if (memcmp(data, kPNGSignature, kSignatureSize) != 0)
+        return false;
+    const uint8_t *chunk = data + kSignatureSize;
+    if (read32be(chunk, 0) != kIHDRDataSize || read32be(chunk, 4) != kIHDR)
+        return false;
+    *width = read32be(chunk, kChunkHeaderSize);
+    *height = read32be(chunk, kChunkHeaderSize + 4);
+    return true;
 }
 
 // Parse the PNG signature and walk the chunk table, recording each chunk
@@ -146,11 +157,7 @@ static uint32_t read32be(uint8_t *ptr, int index) { return (static_cast<uint32_t
 // Returns false if the data is too short, not a PNG, has a missing IHDR
 // or IEND, or has a truncated chunk.
 static bool read_png(uint8_t *png_data, size_t png_size, struct png_chunk *chunks, int *idat_index, int *plte_index, struct png_header *header) {
-    static const uint8_t kPNGSignature[8] = {0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a};
-    static const size_t kSignatureSize = 8;
-    static const size_t kChunkHeaderSize = 8;
     static const size_t kChunkCRCSize = 4;
-    static const size_t kIHDRDataSize = 13;
 
     if (png_data == nullptr || idat_index == nullptr)
         return false;
@@ -276,12 +283,12 @@ uint8_t *extract_palette_from_png_data(uint8_t *png_data, size_t png_size) {
         return nullptr;
 
     int color_count = chunks[plte_index].length / kBytesPerColor;
-    if (color_count > kMaxPaletteEntries)
-        color_count = kMaxPaletteEntries;
+    if (color_count > kPaletteEntries)
+        color_count = kPaletteEntries;
 
     debug_png_print("Constructing palette with %d entries\n", color_count);
 
-    uint8_t *palette = (uint8_t *)calloc(kMaxPaletteEntries, kBytesPerColor);
+    uint8_t *palette = (uint8_t *)calloc(kPaletteEntries, kBytesPerColor);
     if (palette == nullptr)
         return nullptr;
 
@@ -300,7 +307,7 @@ uint8_t *extract_palette_from_png_data(uint8_t *png_data, size_t png_size) {
 // color_index. Index 0 is treated as transparent (left untouched), as are
 // indices that fall outside the active palette.
 static void set_pixel(int color_index, uint8_t *write_ptr) {
-    if (color_index <= 0 || color_index >= kMaxPaletteEntries)
+    if (color_index <= 0 || color_index >= kPaletteEntries)
         return;
     int palette_offset = color_index * kBytesPerColor;
     write_ptr[0] = global_palette[palette_offset + 0];

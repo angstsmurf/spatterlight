@@ -66,6 +66,32 @@ static uint16_t h_quest_num = 1;
 // Default is for Zork Zero r393; changed in entrypoints.cpp for other games.
 uint16_t seen_hints_table_addr = 0xe9d2;
 
+// The hints screen shows its menus in a text grid and the hints themselves in
+// a text buffer, both in the slot of V6_TEXT_BUFFER_WINDOW. The game's own
+// buffer is put away in stored_bufferwin (sized to 0x0) while a grid is
+// showing, and brought back for the hint pages and on leaving.
+
+// Makes the slot hold a text grid, putting the buffer away if it holds one.
+static void hints_show_grid(void) {
+    if (V6_TEXT_BUFFER_WINDOW.id != nullptr && V6_TEXT_BUFFER_WINDOW.id->type == wintype_TextBuffer) {
+        stored_bufferwin = V6_TEXT_BUFFER_WINDOW.id;
+        win_sizewin(stored_bufferwin->peer, 0, 0, 0, 0);
+        V6_TEXT_BUFFER_WINDOW.id = nullptr;
+    }
+    v6_remap_win_to_grid(&V6_TEXT_BUFFER_WINDOW);
+}
+
+// Makes the slot hold the stored text buffer again, deleting the grid. The
+// caller sizes the window.
+static void hints_show_buffer(void) {
+    if (V6_TEXT_BUFFER_WINDOW.id == nullptr || V6_TEXT_BUFFER_WINDOW.id->type == wintype_TextBuffer)
+        return;
+    v6_delete_win(&V6_TEXT_BUFFER_WINDOW);
+    if (stored_bufferwin == nullptr)
+        stored_bufferwin = gli_new_window(wintype_TextBuffer, 0);
+    V6_TEXT_BUFFER_WINDOW.id = stored_bufferwin;
+}
+
 // Waits for user input (keyboard or mouse) in the hints screen.
 // If a mouse click occurs, maps it to a command key (N/P/M/Q/Enter)
 // based on position in the status bar, or returns a line number if
@@ -82,9 +108,10 @@ static int16_t select_hint_by_mouse(int16_t *chr) {
     if (*chr != ZSCII_CLICK_SINGLE && *chr != ZSCII_CLICK_DOUBLE)
         return 0;
 
-    uint16_t mouse_click_addr = header.extension_table + 2;
-    int16_t x = word(mouse_click_addr) - 1;
-    int16_t y = word(mouse_click_addr + 2) - 1;
+    int16_t x, y;
+    v6_mouse_click(&x, &y);
+    x--;
+    y--;
 
     glui32 upperwidth, lowerwidth, lowerheight;
     glk_window_get_size(V6_STATUS_WINDOW.id, &upperwidth, nullptr);
@@ -160,7 +187,7 @@ static uint16_t line_to_index(uint16_t line) {
 
 // The hint screen's header is drawn in colours that suit the border picture
 // of the graphics format in use, where there is one.
-static void set_hint_window_colours(bool is_macintosh) {
+static void set_hint_window_colours(void) {
     update_user_defined_colours();
 
     upperwin_foreground = user_selected_foreground;
@@ -264,15 +291,14 @@ static void draw_hints_windows(void) {
 
     bool is_macintosh = (graphics_type == kGraphicsTypeMacBW || (options.int_number == INTERP_MACINTOSH && graphics_type == kGraphicsTypeAmiga));
 
-    set_hint_window_colours(is_macintosh);
+    set_hint_window_colours();
 
     v6_set_grid_colors(style_Normal);
 
     if (hints_depth != kV6MenuTypeHint && V6_TEXT_BUFFER_WINDOW.id->type == wintype_TextBuffer) {
-        v6_remap_win(&V6_TEXT_BUFFER_WINDOW, wintype_TextGrid, &stored_bufferwin);
+        hints_show_grid();
     } else if (V6_TEXT_BUFFER_WINDOW.id->type == wintype_TextGrid) {
-        v6_delete_win(&V6_TEXT_BUFFER_WINDOW);
-        V6_TEXT_BUFFER_WINDOW.id = stored_bufferwin;
+        hints_show_buffer();
         v6_sizewin(&V6_TEXT_BUFFER_WINDOW);
     }
 
@@ -421,20 +447,29 @@ static bool rt_see_qst(uint16_t obj) {
     return (call_routine(ar.RT_SEE_QST, {obj}) == 1);
 }
 
+// A question's entry is a count of the words that follow, then (in Arthur
+// only) the object RT-SEE-QST is asked about before the question is listed,
+// then the question's name, then its hints. With the extra word counted,
+// Arthur's hints start at hint number 1 where the others' start at 0.
+static int question_extra_words(void) {
+    return is_spatterlight_arthur ? 1 : 0;
+}
+
+// The address of the question name's Z-string in the question at `entry`.
+static uint16_t question_name(uint16_t entry) {
+    return user_word(entry + 2 + 2 * question_extra_words());
+}
+
 // Returns the Z-string address of a question's display name within the
-// current chapter. For Arthur, also checks context visibility.
-// Returns 0 if the question should be hidden.
+// current chapter, or 0 if Arthur says the question should be hidden.
 static uint16_t hint_question_name(uint16_t question) {
     uint16_t result = user_word(hints_table_addr + h_chapt_num * 2);
-    uint16_t base_address = user_word(result + (question + 1) * 2);
+    uint16_t entry = user_word(result + (question + 1) * 2);
 
-    if (is_game(Game::Arthur)) {
-        base_address += 2;
-        if (!rt_see_qst(user_word(base_address)))
-            return 0;
-    }
+    if (is_spatterlight_arthur && !rt_see_qst(user_word(entry + 2)))
+        return 0;
 
-    return user_word(base_address + 2);
+    return question_name(entry);
 }
 
 // Arthur-specific: checks if any question in a topic is currently relevant,
@@ -442,6 +477,7 @@ static uint16_t hint_question_name(uint16_t question) {
 static bool arthur_is_topic_in_context(uint16_t topic) {
     int16_t max = user_word(topic);
     for (uint16_t i = 2; i <= max; i++) {
+        // The object after the count (see question_extra_words())
         if (rt_see_qst(user_word(user_word(topic + i * 2) + 2)))
             return true;
     }
@@ -525,7 +561,7 @@ static int hint_put_up_frobs(uint16_t max, uint16_t start) {
 
     if (V6_TEXT_BUFFER_WINDOW.id->type == wintype_TextBuffer) {
         glk_cancel_char_event(V6_TEXT_BUFFER_WINDOW.id);
-        v6_remap_win(&V6_TEXT_BUFFER_WINDOW, wintype_TextGrid, &stored_bufferwin);
+        hints_show_grid();
         win_setbgnd(V6_TEXT_BUFFER_WINDOW.id->peer, user_selected_background);
         glk_request_char_event(V6_TEXT_BUFFER_WINDOW.id);
     }
@@ -610,9 +646,7 @@ static int16_t init_hints(int16_t *hints_base_address) {
     int16_t h = user_word(user_word(hints_table_addr + h_chapt_num * 2) + (h_quest_num + 1) * 2);
     char str[kHintTitleMax];
 
-    int offset = is_spatterlight_arthur ? 4 : 2;
-
-    int length = print_long_zstr_to_cstr(user_word(h + offset), str, sizeof(str));
+    int length = print_long_zstr_to_cstr(question_name(h), str, sizeof(str));
     hint_title(str, length);
 
     int16_t seen = get_seen_hints();
@@ -643,8 +677,7 @@ static bool display_hints(bool only_refresh) {
     int16_t hints_base_address;
 
     if (V6_TEXT_BUFFER_WINDOW.id && V6_TEXT_BUFFER_WINDOW.id->type == wintype_TextGrid) {
-        v6_delete_win(&V6_TEXT_BUFFER_WINDOW);
-        V6_TEXT_BUFFER_WINDOW.id = gli_new_window(wintype_TextBuffer, 0);
+        hints_show_buffer();
         v6_sizewin(&V6_TEXT_BUFFER_WINDOW);
     }
     int16_t max = init_hints(&hints_base_address);
@@ -662,7 +695,7 @@ static bool display_hints(bool only_refresh) {
 
     int16_t cnt;
 
-    for (cnt = is_game(Game::Arthur) ? 1 : 0; cnt <= max; cnt++) {
+    for (cnt = question_extra_words(); cnt <= max; cnt++) {
         store_hints_seen(cnt);
         if (cnt == max) {
             char *str = const_cast<char *>("[No more hints.]\n");
@@ -720,12 +753,7 @@ static bool display_hints(bool only_refresh) {
         }
     }
 
-    if (V6_TEXT_BUFFER_WINDOW.id->type == wintype_TextBuffer) {
-        stored_bufferwin = V6_TEXT_BUFFER_WINDOW.id;
-        win_sizewin(stored_bufferwin->peer, 0, 0, 0, 0);
-        V6_TEXT_BUFFER_WINDOW.id = nullptr;
-    }
-    v6_remap_win_to_grid(&V6_TEXT_BUFFER_WINDOW);
+    hints_show_grid();
     glk_request_char_event(V6_TEXT_BUFFER_WINDOW.id);
 
     hints_depth = kV6MenuTypeQuestion;
@@ -983,11 +1011,7 @@ void DO_HINTS(void) {
 
     v6_sizewin(&V6_STATUS_WINDOW);
 
-    if (V6_TEXT_BUFFER_WINDOW.id->type != wintype_TextBuffer) {
-        v6_delete_win(&V6_TEXT_BUFFER_WINDOW);
-        V6_TEXT_BUFFER_WINDOW.id = stored_bufferwin;
-    }
-
+    hints_show_buffer();
     v6_sizewin(&V6_TEXT_BUFFER_WINDOW);
     glk_window_clear(V6_TEXT_BUFFER_WINDOW.id);
 

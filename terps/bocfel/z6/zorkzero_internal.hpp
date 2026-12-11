@@ -13,14 +13,12 @@
 constexpr int F_SPLIT = 422;
 constexpr int F_BOTTOM = 423;
 
-constexpr int PBOZ_SPLIT = 402;
 constexpr int PBOZ_BOTTOM = 424;
 
-constexpr int EXIT_BOX = 463;
-constexpr int SHOW_MOVES_BOX = 464;
-constexpr int RESTART_BOX = 466;
-constexpr int DIM_SHOW_MOVES_BOX = 467;
-constexpr int DIM_RESTART_BOX = 469;
+// The byte offsets in BLINK-TBL of the y and x of the blinking picture
+// (words 3 and 4)
+constexpr int BLINK_TBL_Y = 3 * 2;
+constexpr int BLINK_TBL_X = 4 * 2;
 
 // In zorkzero.cpp
 void z0_close_encyclopedia_window(void);
@@ -29,7 +27,7 @@ void ADJUST_TEXT_WINDOW(int id);
 void update_blink_coordinates(uint16_t x, uint16_t y);
 
 // In zorkzero_minigames.cpp
-void z0_draw_peggleboz_box_image(uint16_t pic);
+bool z0_draw_peggleboz_box_image(uint16_t pic);
 bool redraw_minigame_on_resize(uint16_t current_split);
 void restore_fanucci_command_grid(void);
 void restore_selected_peg(void);

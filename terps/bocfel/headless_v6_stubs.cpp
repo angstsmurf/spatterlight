@@ -46,7 +46,7 @@
 
 // --- Per-game global aggregates (normally arthur/journey/shogun/zorkzero.cpp).
 // find_arthur_globals()/find_journey_globals()/find_shogun_globals()/
-// find_zork0_globals() in entrypoints.cpp write anchor addresses into these.
+// find_zork0_globals() in entrypoints_<game>.cpp write anchor addresses into these.
 ArthurGlobals ag;
 ArthurRoutines ar;
 ArthurTables at;

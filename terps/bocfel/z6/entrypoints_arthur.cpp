@@ -185,12 +185,12 @@ std::vector<EntryPoint> arthur_entrypoints = {
     },
 };
 
-// Walks Arthur's dynamic memory looking for the original interpreter's
-// 50/300/600-tick busy-wait pauses (which used real wallclock delays)
-// and replaces each with a sequence of `nop` opcodes so modern players
-// don't have to sit through them.
+// Walks Arthur's code looking for the timed READ_CHARs it pauses with (5, 30
+// or 60 seconds) and makes each one untimed, with NOPs over the operands left
+// over.
 static void patch_arthur_pauses(void) {
-    // The pauses are all in the upper part of the story file.
+    // The pauses are all in high memory, well past static memory: in every
+    // known release the first one is past 0x10c00 and none is below 0x10000.
     const uint32_t kSearchStart = 0x10000;
     // Leave room for the longest thing matched or written
     const uint32_t kTailMargin = 0x14;
