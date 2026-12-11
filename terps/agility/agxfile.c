@@ -803,42 +803,43 @@ static const char *const block_name[AGX_NUMBLOCK]={
 };
 
 
-/* Return 0 on failure, 1 on success */
-int read_agx(fc_type fc, rbool diag)
+/* One block of the file, as listed in the index; a block clamped in the
+   index is read at its clamped size. */
+static void *read_block(void *base, const index_rec *ix, int ftype)
 {
-  file_head_rec filehead;
-  long fsize;
-  index_rec *index;
-  long i;
-  int index_recsize;
-  int index_start;
-  
-  agx_file=1;
-  buffopen(fc,fAGX,16,NULL,1,&fsize);
-  if (fsize==0) {
-    agx_file=0;
-    return 0;
-  }
+  return read_recblock(base,ftype,ix->numrec,ix->file_offset,ix->blocksize);
+}
 
-  /* Read header */
-  read_recarray(&filehead,sizeof(file_head_rec),1,fi_header,
+/* A block of records, each read field by field (fi). */
+static void *read_block_array(const index_rec *ix, long eltsize,
+			      file_info *fi, char *rectype)
+{
+  return read_recarray(NULL,eltsize,ix->numrec,fi,rectype,
+		       ix->file_offset,ix->blocksize);
+}
+
+/* Read and check the file header.  Returns 0 if the file is not an AGX
+   file; otherwise sets where the index starts and the size of its
+   records, which differ in version 0. */
+static rbool agx_read_header(file_head_rec *filehead, int *index_start,
+			     int *index_recsize)
+{
+  read_recarray(filehead,sizeof(file_head_rec),1,fi_header,
 		"File Header",0,compute_recsize(fi_header));
-  if (filehead.fileid!=AGT_FILE_SIG) {
-    buffclose();
+  if (filehead->fileid!=AGT_FILE_SIG)
     return 0;
-  }
   if (DIAG) {
     rprintf("AGX file format");
-    if (isprint(filehead.ver_own) && isprint(filehead.ext_own) )
+    if (isprint(filehead->ver_own) && isprint(filehead->ext_own) )
       rprintf("   Version:%c%d\tExtension:%c%d\n",
-	      filehead.ver_own,filehead.version,
-	      filehead.ext_own,filehead.extnum);
+	      filehead->ver_own,filehead->version,
+	      filehead->ext_own,filehead->extnum);
     else 
       rprintf("   Version:%d:%d\tExtension:%d:%d\n",
-	      filehead.ver_own,filehead.version,
-	      filehead.ext_own,filehead.extnum);	
+	      filehead->ver_own,filehead->version,
+	      filehead->ext_own,filehead->extnum);	
   }
-  if (filehead.ver_own!='R' || filehead.version>2) {
+  if (filehead->ver_own!='R' || filehead->version>2) {
     rprintf("Unsupported AGX file version.\n");
     rprintf("  Either the file is corrupted or or you need a more recent "
 	    "version of AGiliTy.\n");
@@ -846,29 +847,37 @@ int read_agx(fc_type fc, rbool diag)
     fatal("Can't read AGX file.");
   }
 
-  index_recsize=compute_recsize(fi_index);
-  if (filehead.version==0) {
+  *index_recsize=compute_recsize(fi_index);
+  if (filehead->version==0) {
     if (debug_da1)
       rprintf("[AGX version 0: obsolete.]\n");
-    index_recsize+=8; /* Extra junk block in version 0. */
-    index_start=8;
+    *index_recsize+=8; /* Extra junk block in version 0. */
+    *index_start=8;
   } else {
-    index_start=16;
-    if (filehead.eol_chk1!='\n' || filehead.eol_chk2!='\r') 
+    *index_start=16;
+    if (filehead->eol_chk1!='\n' || filehead->eol_chk2!='\r') 
       fatal("File apparently downloaded as non-binary file.");
   }
-  if (filehead.ext_own!='R' 
-      || (filehead.version==0 && filehead.extnum>1)
-      || (filehead.version==1 && filehead.extnum>7) 
-      || (filehead.version==2 && filehead.extnum>2) )
+  if (filehead->ext_own!='R' 
+      || (filehead->version==0 && filehead->extnum>1)
+      || (filehead->version==1 && filehead->extnum>7) 
+      || (filehead->version==2 && filehead->extnum>2) )
     agtwarn("Unrecognized extension to AGX file format.",0);
-  if (filehead.ext_own!='R') {  /* Assume lowest common denomenator */
-    if (filehead.version<2)
+  if (filehead->ext_own!='R') {  /* Assume lowest common denomenator */
+    if (filehead->version<2)
       fatal("Extensions of AGX beta versions not supported.");
-    if (filehead.fallback_ext<1) filehead.fallback_ext=1;
+    if (filehead->fallback_ext<1) filehead->fallback_ext=1;
   }
+  return 1;
+}
 
-  /* Now read master index */
+/* Read the master index, and check it against the file's size. */
+static index_rec *agx_read_index(int index_start, int index_recsize,
+				 long fsize)
+{
+  index_rec *index;
+  long i;
+
   /* This assumes that the file is long enough to absorb any
      'extra' blocks we read in in early versions with fewer blocks. */
   /* (Right now, this must be true: the next block alone is big enough) */
@@ -912,102 +921,96 @@ int read_agx(fc_type fc, rbool diag)
       || !index[AGX_BLK_DICTINDEX].numrec /* Dictionary index */
       ) 
     fatal("AGX file missing mandatory block.");
-      
- 
+  return index;
+}
+
+/* Read the game info block, then set what the older AGX versions left
+   out of it. */
+static void agx_read_gameinfo(const index_rec *index, file_head_rec *filehead)
+{
   read_globalrec(fi_gameinfo,"Game Info",index[AGX_BLK_GAMEINFO].file_offset,
 		 index[AGX_BLK_GAMEINFO].blocksize);
-  if (filehead.version==0 && filehead.extnum==0) {
+  if (filehead->version==0 && filehead->extnum==0) {
     exitmsg_base=1000;
     if (aver>=AGT15) 
       box_title=1;
   }
-  if (index[AGX_BLK_GAMEINFO].blocksize==83 && filehead.version==1
-      && filehead.extnum>=5) {
+  if (index[AGX_BLK_GAMEINFO].blocksize==83 && filehead->version==1
+      && filehead->extnum>=5) {
     /* Detect 0.8-compatibility hack */
-    filehead.extnum=2;
+    filehead->extnum=2;
   }
-  if (filehead.version==0 || (filehead.version==1 && filehead.extnum<5)) {
+  if (filehead->version==0 || (filehead->version==1 && filehead->extnum<5)) {
     if (agt_is_18x()) 
-      {if (filehead.extnum<4) TWO_CYCLE=1;}
+      {if (filehead->extnum<4) TWO_CYCLE=1;}
     else 
       PURE_AFTER=1;
   }
+}
+
+/* Read every block of the game but the descriptions and the command
+   tokens.  nonstandard: the file has an extension of the format that is
+   not AGiliTy's own, with no fallback, so the fields of the extension
+   are not read. */
+static void agx_read_blocks(index_rec *index, rbool nonstandard)
+{
+  long i;
 
   /* Need to read in ss_array before rooms/nouns/creatures */
   ss_size=ss_end=index[AGX_BLK_STATICSTR].numrec;
-  static_str=read_recblock(NULL,FT_CHAR,
-			   index[AGX_BLK_STATICSTR].numrec,
-			       index[AGX_BLK_STATICSTR].file_offset,
-			       index[AGX_BLK_STATICSTR].blocksize);
+  static_str=read_block(NULL,&index[AGX_BLK_STATICSTR],FT_CHAR);
 
   synptr=syntbl_size=index[AGX_BLK_SYNTBL].numrec;
-  syntbl=read_recblock(NULL,FT_WORD,index[AGX_BLK_SYNTBL].numrec,
-		       index[AGX_BLK_SYNTBL].file_offset,
-		       index[AGX_BLK_SYNTBL].blocksize);
+  syntbl=read_block(NULL,&index[AGX_BLK_SYNTBL],FT_WORD);
 
   maxroom=first_room+index[AGX_BLK_ROOM].numrec-1;
   set_roomdesc(fi_room);
-  room=read_recarray(NULL,sizeof(room_rec),index[AGX_BLK_ROOM].numrec,fi_room,
-		     "Room",index[AGX_BLK_ROOM].file_offset,
-		     index[AGX_BLK_ROOM].blocksize);
+  room=read_block_array(&index[AGX_BLK_ROOM],sizeof(room_rec),fi_room,
+			"Room");
   
   maxnoun=first_noun+index[AGX_BLK_NOUN].numrec-1;
   set_noundesc(fi_noun);
-  noun=read_recarray(NULL,sizeof(noun_rec),index[AGX_BLK_NOUN].numrec,fi_noun,
-		     "Noun",index[AGX_BLK_NOUN].file_offset,
-		     index[AGX_BLK_NOUN].blocksize);
+  noun=read_block_array(&index[AGX_BLK_NOUN],sizeof(noun_rec),fi_noun,
+			"Noun");
 
   last_obj=maxcreat=first_creat+index[AGX_BLK_CREATURE].numrec-1;  
   set_creatdesc(fi_creat);
-  creature=read_recarray(NULL,sizeof(creat_rec),index[AGX_BLK_CREATURE].numrec,
-			 fi_creat,"Creature",
-			 index[AGX_BLK_CREATURE].file_offset,
-			 index[AGX_BLK_CREATURE].blocksize);
+  creature=read_block_array(&index[AGX_BLK_CREATURE],sizeof(creat_rec),
+			    fi_creat,"Creature");
 
   last_cmd=index[AGX_BLK_CMDHEAD].numrec;  
   set_cmdptr(fi_cmdhead);
-  command=read_recarray(NULL,sizeof(cmd_rec),index[AGX_BLK_CMDHEAD].numrec,
-			fi_cmdhead,"Metacommand",
-			index[AGX_BLK_CMDHEAD].file_offset,
-			index[AGX_BLK_CMDHEAD].blocksize);
-  if (filehead.ext_own!='R' && filehead.fallback_ext<=1) {
+  command=read_block_array(&index[AGX_BLK_CMDHEAD],sizeof(cmd_rec),
+			   fi_cmdhead,"Metacommand");
+  if (nonstandard) {
     int c;
     for(c=0;c<last_cmd;c++)
       command[c].noun_obj=command[c].obj_obj=0;
   }
 
   NUM_ERR=index[AGX_BLK_ERRMSG].numrec;  
-  err_ptr=read_recarray(NULL,sizeof(descr_ptr),index[AGX_BLK_ERRMSG].numrec,
-		fi_descptr,"Error Message",index[AGX_BLK_ERRMSG].file_offset,
-		index[AGX_BLK_ERRMSG].blocksize);
+  err_ptr=read_block_array(&index[AGX_BLK_ERRMSG],sizeof(descr_ptr),
+			   fi_descptr,"Error Message");
 
   last_message=index[AGX_BLK_MESSAGE].numrec;
-  msg_ptr=read_recarray(NULL,sizeof(descr_ptr),index[AGX_BLK_MESSAGE].numrec,
-			fi_descptr,"Message",index[AGX_BLK_MESSAGE].file_offset,
-			index[AGX_BLK_MESSAGE].blocksize);
+  msg_ptr=read_block_array(&index[AGX_BLK_MESSAGE],sizeof(descr_ptr),
+			   fi_descptr,"Message");
 
   MaxQuestion=index[AGX_BLK_QUESTION].numrec;
   question=answer=NULL;
-  quest_ptr=read_recarray(NULL,sizeof(descr_ptr),index[AGX_BLK_QUESTION].numrec,
-			  fi_descptr,"Question",
-			  index[AGX_BLK_QUESTION].file_offset,
-			  index[AGX_BLK_QUESTION].blocksize);
+  quest_ptr=read_block_array(&index[AGX_BLK_QUESTION],sizeof(descr_ptr),
+			     fi_descptr,"Question");
   if (index[AGX_BLK_ANSWER].numrec!=index[AGX_BLK_QUESTION].numrec)
     fatal("File corrputed: questions and answers don't match.");
-  ans_ptr=read_recarray(NULL,sizeof(descr_ptr),index[AGX_BLK_ANSWER].numrec,
-			fi_descptr,"Answer",index[AGX_BLK_ANSWER].file_offset,
-			index[AGX_BLK_ANSWER].blocksize);
+  ans_ptr=read_block_array(&index[AGX_BLK_ANSWER],sizeof(descr_ptr),
+			   fi_descptr,"Answer");
 
   MAX_USTR=index[AGX_BLK_USERSTR].numrec;
-  userstr=read_recarray(NULL,sizeof(tline),index[AGX_BLK_USERSTR].numrec,
-			fi_tline,"User String",
-			index[AGX_BLK_USERSTR].file_offset,
-			index[AGX_BLK_USERSTR].blocksize);
+  userstr=read_block_array(&index[AGX_BLK_USERSTR],sizeof(tline),fi_tline,
+			   "User String");
 
   MAX_SUB=index[AGX_BLK_SUBNAME].numrec;
-  sub_name=read_recblock(NULL,FT_WORD,index[AGX_BLK_SUBNAME].numrec,
-			 index[AGX_BLK_SUBNAME].file_offset,
-			 index[AGX_BLK_SUBNAME].blocksize);
+  sub_name=read_block(NULL,&index[AGX_BLK_SUBNAME],FT_WORD);
 
   if (index[AGX_BLK_ROOMPIX].numrec>MAX_PIX) {
     index[AGX_BLK_ROOMPIX].numrec=MAX_PIX;
@@ -1017,15 +1020,10 @@ int read_agx(fc_type fc, rbool diag)
   maxpix=index[AGX_BLK_ROOMPIX].numrec;
   for(i=0;i<MAX_PIX;i++) pix_name[i]=0; /* In case there are less than 
 					   MAX_PIX names */
-  read_recblock(pix_name,FT_WORD,index[AGX_BLK_ROOMPIX].numrec,
-		index[AGX_BLK_ROOMPIX].file_offset,
-		index[AGX_BLK_ROOMPIX].blocksize);
+  read_block(pix_name,&index[AGX_BLK_ROOMPIX],FT_WORD);
 
   numglobal=index[AGX_BLK_GLOBALNOUN].numrec;
-  globalnoun=read_recblock(NULL,FT_WORD,
-			   index[AGX_BLK_GLOBALNOUN].numrec,
-			   index[AGX_BLK_GLOBALNOUN].file_offset,
-			   index[AGX_BLK_GLOBALNOUN].blocksize);
+  globalnoun=read_block(NULL,&index[AGX_BLK_GLOBALNOUN],FT_WORD);
 
   if (index[AGX_BLK_FLAGNOUN].numrec>MAX_FLAG_NOUN) {
     index[AGX_BLK_FLAGNOUN].numrec=MAX_FLAG_NOUN;
@@ -1034,73 +1032,47 @@ int read_agx(fc_type fc, rbool diag)
   }
   
   for(i=0;i<MAX_FLAG_NOUN;i++) flag_noun[i]=0;
-  read_recblock(flag_noun,FT_WORD,index[AGX_BLK_FLAGNOUN].numrec,
-		index[AGX_BLK_FLAGNOUN].file_offset,
-		index[AGX_BLK_FLAGNOUN].blocksize);
-
-
+  read_block(flag_noun,&index[AGX_BLK_FLAGNOUN],FT_WORD);
 
   DVERB=index[AGX_BLK_VERBSYN].numrec-old_base_verb-MAX_SUB;
-  synlist=read_recblock(NULL,FT_SLIST,index[AGX_BLK_VERBSYN].numrec,
-			index[AGX_BLK_VERBSYN].file_offset,
-			index[AGX_BLK_VERBSYN].blocksize);
+  synlist=read_block(NULL,&index[AGX_BLK_VERBSYN],FT_SLIST);
   correct_synlist(); 
 
   num_comb=index[AGX_BLK_COMBVERB].numrec;
-  comblist=read_recblock(NULL,FT_SLIST,index[AGX_BLK_COMBVERB].numrec,
-			 index[AGX_BLK_COMBVERB].file_offset,
-			 index[AGX_BLK_COMBVERB].blocksize);
+  comblist=read_block(NULL,&index[AGX_BLK_COMBVERB],FT_SLIST);
 
   num_prep=index[AGX_BLK_PREP].numrec;
-  userprep=read_recblock(NULL,FT_SLIST,index[AGX_BLK_PREP].numrec,
-			 index[AGX_BLK_PREP].file_offset,
-			 index[AGX_BLK_PREP].blocksize);
+  userprep=read_block(NULL,&index[AGX_BLK_PREP],FT_SLIST);
 
   /* dicstr must be read in before dict */
   dictstrsize=dictstrptr=index[AGX_BLK_DICTTEXT].numrec;
-  dictstr=read_recblock(NULL,FT_CHAR,index[AGX_BLK_DICTTEXT].numrec,
-			index[AGX_BLK_DICTTEXT].file_offset,
-			index[AGX_BLK_DICTTEXT].blocksize);
+  dictstr=read_block(NULL,&index[AGX_BLK_DICTTEXT],FT_CHAR);
 
   dp=index[AGX_BLK_DICTINDEX].numrec;
-  dict=read_recblock(NULL,FT_DICTPTR,
-		     index[AGX_BLK_DICTINDEX].numrec,
-			 index[AGX_BLK_DICTINDEX].file_offset,
-			 index[AGX_BLK_DICTINDEX].blocksize);
+  dict=read_block(NULL,&index[AGX_BLK_DICTINDEX],FT_DICTPTR);
 
   have_opt=(index[AGX_BLK_OPT].numrec!=0);
   for(i=0;i<14;i++) opt_data[i]=0;
   if (have_opt) {
     if (index[AGX_BLK_OPT].numrec>14) index[AGX_BLK_OPT].numrec=14;
-    read_recblock(opt_data,FT_BYTE,index[AGX_BLK_OPT].numrec,
-		  index[AGX_BLK_OPT].file_offset,index[AGX_BLK_OPT].blocksize);
+    read_block(opt_data,&index[AGX_BLK_OPT],FT_BYTE);
   }
 
   maxpict=index[AGX_BLK_PICTFILE].numrec;
-  pictlist=read_recblock(NULL,FT_STR,index[AGX_BLK_PICTFILE].numrec,
-			 index[AGX_BLK_PICTFILE].file_offset,
-			 index[AGX_BLK_PICTFILE].blocksize);
+  pictlist=read_block(NULL,&index[AGX_BLK_PICTFILE],FT_STR);
   /* agx_write gives blocks 16 and 24 the same count; never let the
      PIX file list raise the clamped count of block 16. */
   if ((long)index[AGX_BLK_PIXFILE].numrec<maxpix) maxpix=
       index[AGX_BLK_PIXFILE].numrec;
-  pixlist=read_recblock(NULL,FT_STR,index[AGX_BLK_PIXFILE].numrec,
-			index[AGX_BLK_PIXFILE].file_offset,
-			index[AGX_BLK_PIXFILE].blocksize);
+  pixlist=read_block(NULL,&index[AGX_BLK_PIXFILE],FT_STR);
   maxfont=index[AGX_BLK_FONTFILE].numrec;
-  fontlist=read_recblock(NULL,FT_STR,index[AGX_BLK_FONTFILE].numrec,
-			 index[AGX_BLK_FONTFILE].file_offset,
-			 index[AGX_BLK_FONTFILE].blocksize);
+  fontlist=read_block(NULL,&index[AGX_BLK_FONTFILE],FT_STR);
   maxsong=index[AGX_BLK_SONGFILE].numrec;
-  songlist=read_recblock(NULL,FT_STR,index[AGX_BLK_SONGFILE].numrec,
-			 index[AGX_BLK_SONGFILE].file_offset,
-			 index[AGX_BLK_SONGFILE].blocksize);
+  songlist=read_block(NULL,&index[AGX_BLK_SONGFILE],FT_STR);
 
   vm_size=index[AGX_BLK_MENU].numrec;
-  verbinfo=read_recarray(NULL,sizeof(verbentry_rec),index[AGX_BLK_MENU].numrec,
-			 fi_verbentry,"Menu Vocabulary",
-			 index[AGX_BLK_MENU].file_offset,
-			 index[AGX_BLK_MENU].blocksize);
+  verbinfo=read_block_array(&index[AGX_BLK_MENU],sizeof(verbentry_rec),
+			    fi_verbentry,"Menu Vocabulary");
 
   /* Check that objflag and objprop fields are of correct size */
   if ((long)index[AGX_BLK_OBJFLAG].numrec != objextsize(0))
@@ -1109,31 +1081,20 @@ int read_agx(fc_type fc, rbool diag)
   if ((long)index[AGX_BLK_OBJPROP].numrec != objextsize(1))
     fatal("Object property block not of the correct size.");  
 
-  objflag=read_recblock(NULL,FT_BYTE,index[AGX_BLK_OBJFLAG].numrec,
-			index[AGX_BLK_OBJFLAG].file_offset,
-			index[AGX_BLK_OBJFLAG].blocksize);
-  objprop=read_recblock(NULL,FT_INT32,index[AGX_BLK_OBJPROP].numrec,
-			index[AGX_BLK_OBJPROP].file_offset,
-			index[AGX_BLK_OBJPROP].blocksize);
+  objflag=read_block(NULL,&index[AGX_BLK_OBJFLAG],FT_BYTE);
+  objprop=read_block(NULL,&index[AGX_BLK_OBJPROP],FT_INT32);
 
   oflag_cnt=index[AGX_BLK_ATTRTABLE].numrec;
-  attrtable=read_recarray(NULL,sizeof(attrdef_rec),
-			  index[AGX_BLK_ATTRTABLE].numrec,fi_attrrec,
-			  "Object Flag Table",
-			  index[AGX_BLK_ATTRTABLE].file_offset,
-			  index[AGX_BLK_ATTRTABLE].blocksize);
+  attrtable=read_block_array(&index[AGX_BLK_ATTRTABLE],sizeof(attrdef_rec),
+			     fi_attrrec,"Object Flag Table");
   /* Objflags are converted to internal form later, after 
      block 36 has been read in. */
 
   oprop_cnt=index[AGX_BLK_PROPTABLE].numrec;
-  proptable=read_recarray(NULL,sizeof(propdef_rec),
-			  index[AGX_BLK_PROPTABLE].numrec,fi_proprec,
-			  "Object Property Table",
-			  index[AGX_BLK_PROPTABLE].file_offset,
-			  index[AGX_BLK_PROPTABLE].blocksize);
+  proptable=read_block_array(&index[AGX_BLK_PROPTABLE],sizeof(propdef_rec),
+			     fi_proprec,"Object Property Table");
 
-  if (filehead.ext_own!='R' && filehead.fallback_ext<=1) { 
-    /* Non-standard extension */
+  if (nonstandard) { 
     int k;
     for(k=0;k<oflag_cnt;k++) {  /* These are converted later */
       attrtable[k].ystr=NULL; attrtable[k].nstr=NULL;
@@ -1144,48 +1105,69 @@ int read_agx(fc_type fc, rbool diag)
     vartable=NULL; flagtable=NULL;
   } else { /* Normal case */	
     propstr_size=index[AGX_BLK_PROPSTR].numrec;
-    propstr=read_recblock(NULL,FT_STR,index[AGX_BLK_PROPSTR].numrec,
-			  index[AGX_BLK_PROPSTR].file_offset,
-			  index[AGX_BLK_PROPSTR].blocksize);
+    propstr=read_block(NULL,&index[AGX_BLK_PROPSTR],FT_STR);
     
     if (index[AGX_BLK_VARTABLE].numrec
 	&& index[AGX_BLK_VARTABLE].numrec!=(uint32)(VAR_NUM+1))
       fatal("AGX file corrupted: variable itemization table size mismatch.");
-    vartable=read_recarray(NULL,sizeof(vardef_rec),
-			   index[AGX_BLK_VARTABLE].numrec,fi_varrec,
-			   "Variable Itemization Table",
-			   index[AGX_BLK_VARTABLE].file_offset,
-			   index[AGX_BLK_VARTABLE].blocksize);
+    vartable=read_block_array(&index[AGX_BLK_VARTABLE],sizeof(vardef_rec),
+			      fi_varrec,"Variable Itemization Table");
 
     if (index[AGX_BLK_FLAGTABLE].numrec
 	&& index[AGX_BLK_FLAGTABLE].numrec!=(uint32)(FLAG_NUM+1))
       fatal("AGX file corrupted: flag itemization table size mismatch.");
-    flagtable=read_recarray(NULL,sizeof(flagdef_rec),
-			    index[AGX_BLK_FLAGTABLE].numrec,fi_flagrec,
-			    "Flag Itemization Table",
-			    index[AGX_BLK_FLAGTABLE].file_offset,
-			    index[AGX_BLK_FLAGTABLE].blocksize);
+    flagtable=read_block_array(&index[AGX_BLK_FLAGTABLE],sizeof(flagdef_rec),
+			       fi_flagrec,"Flag Itemization Table");
   }
 
   fix_objflag_str(1); /* Convert flags and objflags to internal form */
+}
 
-
-  /* Block 12: Command text */
-  read_command(index[AGX_BLK_CMDTOKENS].file_offset, diag);       
-
-  /* Block 11 is description block; it doesn't get read in by
-     agxread() but during play */
+/* Block 11 is description block; it doesn't get read in by agxread() but
+   during play, unless it is small enough to keep in memory, when the file
+   can be closed now. */
+static void agx_open_descr(const index_rec *index)
+{
   if ((long)index[AGX_BLK_DESCR].blocksize<=descr_maxmem) {
     /* ... if we decided to load descriptions into memory */
-    mem_descr=read_recblock(NULL,FT_CHAR,index[AGX_BLK_DESCR].numrec,
-			    index[AGX_BLK_DESCR].file_offset, 
-			    index[AGX_BLK_DESCR].blocksize);
+    mem_descr=read_block(NULL,&index[AGX_BLK_DESCR],FT_CHAR);
     buffclose(); /* Don't need to keep it open */
     descr_ofs=-1;
   } else {
     descr_ofs=index[AGX_BLK_DESCR].file_offset;
     mem_descr=NULL;
   }
+}
+
+/* Return 0 on failure, 1 on success */
+int read_agx(fc_type fc, rbool diag)
+{
+  file_head_rec filehead;
+  long fsize;
+  index_rec *index;
+  int index_recsize;
+  int index_start;
+  
+  agx_file=1;
+  buffopen(fc,fAGX,16,NULL,1,&fsize);
+  if (fsize==0) {
+    agx_file=0;
+    return 0;
+  }
+
+  if (!agx_read_header(&filehead,&index_start,&index_recsize)) {
+    buffclose();
+    return 0;
+  }
+  index=agx_read_index(index_start,index_recsize,fsize);
+  agx_read_gameinfo(index,&filehead);
+  agx_read_blocks(index,
+		  filehead.ext_own!='R' && filehead.fallback_ext<=1);
+
+  /* Block 12: Command text */
+  read_command(index[AGX_BLK_CMDTOKENS].file_offset, diag);       
+
+  agx_open_descr(index);
 
   reinit_dict();
   cmds_syns_canon();
