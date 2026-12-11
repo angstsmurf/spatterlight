@@ -969,7 +969,15 @@ void agtnwarn(const char*,int,int elev);
 void init_flags(void);
 void init_converter_flags(void);
 
+/* printf-style checking of a function's format and arguments */
+#ifdef __GNUC__
+#define AGT_PRINTF(fmt, args) __attribute__((format(printf, fmt, args)))
+#else
+#define AGT_PRINTF(fmt, args)
+#endif
+
 void fatal(const char*);
+void fatalf(const char *fmt, ...) AGT_PRINTF(1, 2);
 
 #include <setjmp.h>
 /* When non-NULL, fatal() longjmps here instead of calling exit(); see
@@ -1074,7 +1082,7 @@ extern rbool *dbgflagptr;
 extern long *dbgvarptr;
 extern short  *dbgcntptr;
 
-void dbgprintf(const char *fmt,...);
+void dbgprintf(const char *fmt,...) AGT_PRINTF(1, 2);
 void debugout(const char *s);
 int argout(int dtype, int dval, int optype);
 const opdef *disasm_op_start(int ipc, integer opc);
@@ -1114,7 +1122,7 @@ int agx_version_code(int agtver, int size); /* aver and ver as the AGX
                                                header and the IFID encode
                                                them */
 
-void rprintf(const char *fmt, ...); /* General output routine, mainly used
+void rprintf(const char *fmt, ...) AGT_PRINTF(1, 2); /* General output routine, mainly used
 				       for diagnostics. There can be a newline
 				       at the end, but there shouldn't be
 				       one in the middle of the string */
@@ -1151,7 +1159,7 @@ short fixsign16(uchar n1,uchar n2);
 long rangefix(long n);
 
 /* File routines */
-genfile openfile(fc_type fc,filetype ext,char *err,rbool ferr);
+genfile openfile(fc_type fc,filetype ext,const char *err,rbool ferr);
 
 char *readln(genfile f, char *buff, int n); 
   /* Read a line from a 'text' file */

@@ -18,6 +18,7 @@
 #include <assert.h>
 #include <stddef.h>
 #include <setjmp.h>
+#include <stdarg.h>
 
 
 /* ------------------------------------------------------------------- */
@@ -1445,6 +1446,21 @@ void fatal(const char *s)
   rprintf("Fatal error: %s\n",s);
   close_interface();
   exit(EXIT_FAILURE);
+}
+
+/* fatal() with a formatted message. The buffer is static: under
+   agt_fatal_jmp nothing allocated here could be freed. */
+void fatalf(const char *fmt, ...)
+{
+  static char msg[1024];
+  va_list args;
+
+  if (agt_fatal_jmp)
+    longjmp(*agt_fatal_jmp, 1);
+  va_start(args,fmt);
+  vsnprintf(msg,sizeof(msg),fmt,args);
+  va_end(args);
+  fatal(msg);
 }
 
 void init_flags(void)

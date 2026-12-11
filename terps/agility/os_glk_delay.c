@@ -137,7 +137,7 @@ agt_delay (int seconds)
   /* Clear the waiting indicator. */
   gagt_status_in_delay (FALSE);
 
-  gagt_debug ("agt_delay", "seconds=%d [%lu mS] -> %s", seconds, milliseconds,
+  gagt_debug ("agt_delay", "seconds=%d [%u mS] -> %s", seconds, milliseconds,
               delay_completed ? "completed" : "canceled");
 }
 

@@ -37,6 +37,11 @@
  * Fatal error handler.  The function returns, expecting the caller to
  * abort() or otherwise handle the error.
  */
+static const char *const GAGT_FATAL_PLEA =
+  "Please record the details of this error, try to"
+  " note down everything you did to cause it, and email"
+  " this information to simon_baldwin@yahoo.com.\n\n";
+
 void
 gagt_fatal (const char *string)
 {
@@ -46,11 +51,8 @@ gagt_fatal (const char *string)
    */
   if (!gagt_main_window)
     {
-      fprintf (stderr, "\n\nINTERNAL ERROR: %s\n", string);
-
-      fprintf (stderr, "\nPlease record the details of this error, try to"
-                       " note down everything you did to cause it, and email"
-                       " this information to simon_baldwin@yahoo.com.\n\n");
+      fprintf (stderr, "\n\nINTERNAL ERROR: %s\n\n%s", string,
+               GAGT_FATAL_PLEA);
       return;
     }
 
@@ -63,10 +65,8 @@ gagt_fatal (const char *string)
   glk_set_style (style_Normal);
   glk_put_string ("\n\nINTERNAL ERROR: ");
   glk_put_string ((char *) string);
-
-  glk_put_string ("\n\nPlease record the details of this error, try to"
-                  " note down everything you did to cause it, and email"
-                  " this information to simon_baldwin@yahoo.com.\n\n");
+  glk_put_string ("\n\n");
+  glk_put_string ((char *) GAGT_FATAL_PLEA);
 }
 
 

@@ -20,7 +20,7 @@
 # the tests by test/Makefile.
 
 CC= clang
-CFLAGS= -Wall -Wextra -Wshadow -Wstrict-prototypes -Wmissing-prototypes -Wno-unused-parameter -O2 -DGLK -I.
+CFLAGS= -Wall -Wextra -Wshadow -Wstrict-prototypes -Wmissing-prototypes -Wformat-nonliteral -Wno-unused-parameter -O2 -DGLK -I.
 B= build
 
 BASE= $(addprefix $(B)/,agilstub.o globals.o agtread.o gamedata.o util.o agxfile.o \

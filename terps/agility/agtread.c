@@ -154,16 +154,16 @@ static const uchar agt18_statmode[]={STATUS_SCORE_MOVES,STATUS_NONE,
 
 
 
-static void fatals(char *msg,char *fname)
+/* A damaged code file. The name is copied and freed first, so that it
+   does not leak when fatal() longjmps back to agt_fatal_jmp. */
+static void bad_code_file(rbool overrun, char *fullname)
 {
-  char *err;
-  size_t strlength = strlen(msg)+strlen(fname)+1;
+  char name[256];
 
-  err=rmalloc(strlength);
-  snprintf(err,strlength,msg,fname);
-  rfree(fname);
-  fatal(err);
-  rfree(err); /* This should never be executed */
+  snprintf(name,sizeof(name),"%s",fullname);
+  rfree(fullname);
+  if (overrun) fatalf("Code file overrun(%s)",name);
+  else fatalf("Code file %s is the wrong size.",name);
 }
 
 
@@ -882,7 +882,7 @@ static void read_da6(fc_type fc)
   else cfile_size=5000;
 
   if (fsize!=2*cfile_size)
-    fatals("Code file %s is the wrong size.",fullname);
+    bad_code_file(0,fullname);
 
   cbuf_size= (cfile_size<CBUF_SIZE) ? cfile_size: CBUF_SIZE;
   cbuf=rmalloc(2*cbuf_size);
@@ -893,7 +893,7 @@ static void read_da6(fc_type fc)
       for(j=i+1;j<last_cmd && cmd_ptr[j]<=cmd_ptr[i];j++);
       if (j<last_cmd) cmdend=cmd_ptr[j];
       else cmdend=cfile_size;
-      if (cmdend>cfile_size) fatals("Code file overrun(%s)",fullname);
+      if (cmdend>cfile_size) bad_code_file(1,fullname);
       --cmdend;
       cmdstart=cmd_ptr[i]-1;
       command[i].cmdsize=cmdend-cmdstart;

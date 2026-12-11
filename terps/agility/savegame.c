@@ -253,8 +253,7 @@ void putstate(uchar *gs) /* Restores games state. */
 /* Now do some simple consistancy checking on major variables */
   if (loc>maxroom || loc<0 || turncnt<0 || 
       curr_lives<0 || curr_lives>max_lives) {
-    writeln("Error: Save file inconsistent.");
-    exit(EXIT_FAILURE);
+    fatal("Save file inconsistent.");
   }
 }
 

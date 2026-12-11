@@ -29,7 +29,7 @@ B        = build
 DEFS     = -DGLK -D__unix -DGARGLK -DSPATTERLIGHT
 INCS     = -I$(AGT) -I$(CHEAP) -I$(COMMON)
 CFLAGS  ?= -O2
-WARN     = -Wall -Wextra -Wshadow -Wstrict-prototypes -Wmissing-prototypes -Wno-unused-parameter
+WARN     = -Wall -Wextra -Wshadow -Wstrict-prototypes -Wmissing-prototypes -Wformat-nonliteral -Wno-unused-parameter
 
 ENGINE   = agtread gamedata util agxfile auxfile filename parser exec runverb \
            metacommand savegame debugcmd agil token disassemble object interface \

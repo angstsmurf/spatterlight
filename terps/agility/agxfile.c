@@ -897,7 +897,7 @@ static index_rec *agx_read_index(int index_start, int index_recsize,
     rprintf("    Offset   Size   NumRec  RecSz\n");
     rprintf("    ------  ------  ------  ------\n");
     for(i=0;i<AGX_NUMBLOCK;i++)
-      rprintf("%2d: %6d  %6d  %6d  %6d   %s\n", i,
+      rprintf("%2ld: %6lu  %6lu  %6lu  %6lu   %s\n", i,
 	      index[i].file_offset, index[i].blocksize,
 	      index[i].numrec, index[i].recsize, block_name[i]);
   }

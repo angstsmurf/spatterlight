@@ -66,6 +66,8 @@ typedef struct {
   long len, cap;
 } writer;
 
+static void out(writer *w, const char *fmt, ...) AGT_PRINTF(2, 3);
+
 static void out(writer *w, const char *fmt, ...)
 {
   char line[300];

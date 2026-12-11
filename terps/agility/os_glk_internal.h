@@ -271,7 +271,8 @@ int gagt_uni_islower (glui32 c);
 int gagt_uni_is_box_drawing (glui32 c);
 glui32 gagt_strlen_uni (const glui32 *s);
 int gagt_strncasecmpuni (const glui32 *s1, const char *s2, size_t n);
-void gagt_debug (const char *function, const char *format, ...);
+void gagt_debug (const char *function, const char *format, ...)
+  AGT_PRINTF (2, 3);
 
 /* os_glk.c */
 void gagt_exit (void);

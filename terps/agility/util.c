@@ -268,19 +268,27 @@ void build_trans_ascii(void)
 /* File utilities: Utilities to manipulate files.                       */
 /*----------------------------------------------------------------------*/
 
-static void print_error(char *fname, char *err, rbool ferr)
+/* err with fname put in place of its first %s (it need not have one) */
+static void print_error(const char *fname, const char *err, rbool ferr)
 {
-  char *estring; /* Hold error string */
-  size_t estrLen = strlen(err)+strlen(fname)+2;
+  const char *hole=strstr(err,"%s");
+  int lead=hole ? (int)(hole-err) : (int)strlen(err);
+  const char *tail=hole ? hole+2 : "";
+  char *estring;
+  size_t estrLen;
+
+  if (!hole) fname="";
+  if (ferr) fatalf("%.*s%s%s",lead,err,fname,tail);
+  estrLen=strlen(err)+strlen(fname)+1;
   estring=rmalloc(estrLen);
-  snprintf(estring,estrLen,err,fname);
-  if (ferr) fatal(estring); else writeln(estring);
+  snprintf(estring,estrLen,"%.*s%s%s",lead,err,fname,tail);
+  writeln(estring);
   rfree(estring);
 }
 
 /* Routine to open files with extensions and handle basic error conditions */
 
-genfile openfile(fc_type fc,filetype ext,char *err,rbool ferr)
+genfile openfile(fc_type fc,filetype ext,const char *err,rbool ferr)
 /* Opens the file fname+ext, printing out err if something goes wrong.
   (unless err==NULL, in which case nothing will be printed) */
 /* err can have one %s paramater in it, which will have the file name
@@ -522,7 +530,7 @@ long buffopen(fc_type fc,filetype ext,long minbuff,char *rectype,long recnum,
     s=formal_name(fc,ext);
     rprintf("Reading %s file %s (size:%ld)\n",rectype,s,filesize);
     rfree(s);
-    rprintf("  Record size=  Formal:%d    File:%ld",minbuff,recsize);
+    rprintf("  Record size=  Formal:%ld    File:%ld",minbuff,recsize);
   }
   return recsize;
 }
