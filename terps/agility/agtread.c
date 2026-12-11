@@ -39,12 +39,29 @@ static integer MAX_CMD_SIZE;
 
 static rbool encrypt_desc=1; /* Are descriptions encrypted? */
 
+/* AGT files come in three layouts, set by readagt from the description
+   file (see detect_layout).  agx files are always LAYOUT_DOS. */
+enum agt_layout { LAYOUT_DOS, LAYOUT_ST, LAYOUT_AMIGA };
+
+static const struct {
+  int desc_rec;   /* Bytes per description line */
+  int bool_size;  /* Bytes per boolean field */
+  rbool bigend;   /* Integers are big-endian */
+  rbool align;    /* Strings and integers start at an even offset */
+} agt_layouts[]={
+  {81,1,0,0},  /* LAYOUT_DOS */
+  {82,2,1,0},  /* LAYOUT_ST */
+  {80,1,1,1}   /* LAYOUT_AMIGA */
+};
+
+static enum agt_layout layout=LAYOUT_DOS;
+
 /* Atari ST AGT (The Artisan's Tomb, AGT 1.3) writes the same records as
    DOS AGT, but its 68000 Pascal pads every string field to an even
    length, stores every integer big-endian, and stores booleans as
    16-bit words.  Description lines are 82 bytes instead of 81.  The
    readers below go through these helpers so both layouts read alike. */
-static rbool st_agt=0;
+#define st_agt (layout==LAYOUT_ST)
 
 /* Amiga AGT 1.3 (Harry L. Callesis's 1991 conversion) writes C structs
    from a 68000 C compiler: every string field is a NUL-terminated C
@@ -56,13 +73,16 @@ static rbool st_agt=0;
    that opens the file, the "END OF FILE" that closes it, and in
    Oklib's Revenge two more), so am_repack decides line by line.  DA1
    is the DOS text with LF line ends. */
-static rbool am_agt=0;
-#define BIGEND (st_agt || am_agt)
-#define DESC_REC (st_agt ? 82 : am_agt ? 80 : 81)
+#define am_agt (layout==LAYOUT_AMIGA)
+
+#define BIGEND (agt_layouts[layout].bigend)
+#define DESC_REC (agt_layouts[layout].desc_rec)
+#define BSZ (agt_layouts[layout].bool_size)
+/* The bytes a string field of leng takes: padded to even on the ST, one
+   less (no length byte) on the Amiga */
 #define FLD(leng) (st_agt ? (((leng)+1)&~1) : am_agt ? (leng)-1 : (leng))
-#define BSZ (st_agt ? 2 : 1)
 /* Step bp to the even offset where an Amiga string or integer starts */
-#define AL() (bp+=(am_agt && (bp&1)))
+#define AL() (bp+=(agt_layouts[layout].align && (bp&1)))
 
 static long get16(const uchar *p)  /* unsigned */
 {
@@ -402,6 +422,8 @@ descr_line *agt_read_descr(long start,long len)
 
 
 #define seti(a) (AL(),room[i].a=get16(buff+bp),bp+=2)
+/* Always little-endian: set32 fields are read only from AGT 1.5 on
+   (aver>=AGT15), and the ST and Amiga ports are AGT 1.2 and 1.3. */
 #define set32(a) (room[i].a=buff[bp] | (buff[bp+1]<<8) | (buff[bp+2]<<16)|\
 		    (buff[bp+3]<<24), bp+=4)
 #define setb(a) (room[i].a=getb(buff+bp),bp+=BSZ)
@@ -1975,52 +1997,42 @@ void free_all_agtread(void)
      dictionary data structures */
 }
 
-/* An Atari ST description file is a whole number of 82-byte lines, the
+/* Which layout the description file (D$$) is in.
+
+   An Atari ST description file is a whole number of 82-byte lines, the
    first being the same 46-character banner as on DOS.  DOS files are
    81-byte lines; for one that is a multiple of both, the ST layout would
-   put the second line's length byte at 82, and DOS at 81. */
-static rbool detect_st(fc_type fc)
+   put the second line's length byte at 82, and DOS at 81.
+
+   An Amiga description file is a whole number of 80-byte lines, the
+   first being the banner " >> Temporary data file ..." in plain text
+   with no length byte before it (DOS starts with the length, 46).
+
+   ST is tested first. */
+static enum agt_layout detect_layout(fc_type fc)
 {
   genfile fd;
   char *errstr;
   long size;
   uchar b[83];
-  rbool st=0;
+  rbool have_start=0;
+  enum agt_layout found=LAYOUT_DOS;
 
   fd=readopen(fc,fDSS,&errstr);
-  if (errstr!=NULL) { rfree(errstr); return 0; }
+  if (errstr!=NULL) { rfree(errstr); return LAYOUT_DOS; }
   size=binsize(fd);
-  if (size>=164 && size%82==0) {
-    if (size%81!=0) st=1;
-    else if (binread(fd,b,83,1,&errstr))
-      st=(b[81]>80 && b[82]<=80);
-    else rfree(errstr);
+  if (size>=160) {
+    have_start=binread(fd,b,83,1,&errstr);
+    if (!have_start) rfree(errstr);
   }
+  if (size>=164 && size%82==0
+      && (size%81!=0 || (have_start && b[81]>80 && b[82]<=80)))
+    found=LAYOUT_ST;
+  else if (size>=160 && size%80==0 && have_start
+	   && memcmp(b," >> ",4)==0 && b[79]==0)
+    found=LAYOUT_AMIGA;
   readclose(fd);
-  return st;
-}
-
-/* An Amiga description file is a whole number of 80-byte lines, the
-   first being the banner " >> Temporary data file ..." in plain text
-   with no length byte before it (DOS starts with the length, 46). */
-static rbool detect_am(fc_type fc)
-{
-  genfile fd;
-  char *errstr;
-  long size;
-  uchar b[80];
-  rbool am=0;
-
-  fd=readopen(fc,fDSS,&errstr);
-  if (errstr!=NULL) { rfree(errstr); return 0; }
-  size=binsize(fd);
-  if (size>=160 && size%80==0) {
-    if (binread(fd,b,80,1,&errstr))
-      am=(memcmp(b," >> ",4)==0 && b[79]==0);
-    else rfree(errstr);
-  }
-  readclose(fd);
-  return am;
+  return found;
 }
 
 rbool readagt(fc_type fc, rbool diag)
@@ -2030,8 +2042,7 @@ rbool readagt(fc_type fc, rbool diag)
   mem_descr=NULL;
   build_fixchar();
   init_dict(); 
-  st_agt=detect_st(fc);
-  am_agt=!st_agt && detect_am(fc);
+  layout=detect_layout(fc);
   if (!read_da1(fc,diag)) return 0; /* Couldn't open DA1 file */
   read_da2(fc);
   read_da3(fc); 
