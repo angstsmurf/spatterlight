@@ -773,7 +773,7 @@ rbool
 agt_titlebox (char *title[], int tail)
 {
   glui32 grid_width;
-  int colors, first, last, maxlen, width, height, top, left, rows,
+  int colors, first, last, above, maxlen, width, height, top, left, rows,
       row, i;
 
   if (!gagt_status_window || !gagt_title_shown_live ())
@@ -781,6 +781,7 @@ agt_titlebox (char *title[], int tail)
 
   colors = title[0] != NULL && strncasecmp (title[0], "COLORS", 6) == 0;
   first = colors ? 1 : 0;
+  above = colors ? 2 : 1;       /* blank rows above the text */
   for (last = first; title[last] != NULL; last++)
     ;
   if (tail < 0)
@@ -796,7 +797,7 @@ agt_titlebox (char *title[], int tail)
       maxlen = gagt_title_text_length (title[i]);
 
   width = maxlen + 9;
-  height = 2 + (colors ? 2 : 1) + (last - first) + tail + 1;
+  height = 2 + above + (last - first) + tail + 1;
   glk_window_get_size (gagt_status_window, &grid_width, NULL);
   if ((glui32) width + 1 > grid_width)
     return FALSE;
@@ -831,7 +832,7 @@ agt_titlebox (char *title[], int tail)
     gagt_title.lines[top + height][i] = GAGT_SHADOW_BOTTOM;
 
   for (i = first; i < last; i++)
-    gagt_title_put_line (top + 1 + (colors ? 2 : 1) + i - first,
+    gagt_title_put_line (top + 1 + above + i - first,
                          left + 1 + (width - 2
                                      - gagt_title_text_length (title[i])) / 2,
                          title[i]);
