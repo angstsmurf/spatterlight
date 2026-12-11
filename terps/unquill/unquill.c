@@ -227,12 +227,12 @@ void script_toggle(void)
     glk_put_string("\n[Transcript started.]\n");
 }
 
-/* The arguments: the game file, and -l to read a Spectrum database as a
- * later game's. */
+/* The options and the game file. usage() lists them from here, and
+ * glkunix_startup_code's getopt string must match. */
 glkunix_argumentlist_t glkunix_arguments[] = {
     { "-c", glkunix_arg_NoValue, "-c: A C64 game saves in its own runtime's format." },
     { "-i", glkunix_arg_NoValue, "-i: Print what the loader found in each part, and stop." },
-    { "-l", glkunix_arg_NoValue, "-l: Attempt to interpret as a 'later' type Quill file." },
+    { "-l", glkunix_arg_NoValue, "-l: Read a Spectrum database as a later game's." },
     { "-p", glkunix_arg_NumberValue, "-p: Start at this part of a tape or disk that holds several." },
     { "-t", glkunix_arg_NoValue, "-t: Print the game's tables and texts, and stop." },
     { "", glkunix_arg_ValueFollows, "filename: The game file to load." },
@@ -245,17 +245,23 @@ static char dbver_option = 0;
 
 static int report_wanted = 0;	/* -i was given */
 
-/* Say how to run UnQuill. The Glk library then ends without a window. */
+/* Say how to run UnQuill, from glkunix_arguments. The Glk library then
+ * ends without a window. */
 static int usage(const char *title)
 {
+    const glkunix_argumentlist_t *a;
+
     fprintf(stderr, "UnQuill plays Quill adventure games from these files:\n");
     list_formats(stderr);
-    fprintf(stderr, "Usage: %s [-c] [-i] [-l] [-t] [-p part] game\n", title);
-    fprintf(stderr, "    -c  a C64 game saves in its own runtime's format\n");
-    fprintf(stderr, "    -i  print what the loader found in each part, and stop\n");
-    fprintf(stderr, "    -l  read a Spectrum database as a later game's\n");
-    fprintf(stderr, "    -t  print the game's tables and texts, and stop\n");
-    fprintf(stderr, "    -p  start at this part of a tape or disk that holds several\n");
+    fprintf(stderr, "Usage: %s", title);
+    for (a = glkunix_arguments; a->argtype != glkunix_arg_End; a++)
+	if (*a->name)
+	    fprintf(stderr, a->argtype == glkunix_arg_NumberValue
+			    ? " [%s n]" : " [%s]", a->name);
+    fprintf(stderr, " game\n");
+    for (a = glkunix_arguments; a->argtype != glkunix_arg_End; a++)
+	if (*a->name)
+	    fprintf(stderr, "    %s\n", a->desc);
     return FALSE;
 }
 
