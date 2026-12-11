@@ -16,8 +16,8 @@
 # The interpreter is built from the same sources and with the same defines as
 # the Xcode "agility" target (GLK, __unix, GARGLK, SPATTERLIGHT; the last is
 # what selects the port's pictures and music), plus
-# harness/os_glk_headless.c, which supplies what CheapGlk lacks, wraps
-# agt_input, and switches on determinism (erkyrath_random seeded 1234) and
+# harness/os_glk_headless.c, which supplies what CheapGlk lacks, filters
+# agt_input for #classicsave/#classicrestore, and switches on determinism (erkyrath_random seeded 1234) and
 # script-key handling.
 
 CC      ?= clang
