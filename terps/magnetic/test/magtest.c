@@ -43,7 +43,7 @@ static type8 *save_slot = NULL;
 static type16 save_size = 0;
 static int print_pics = 1;
 
-type8 ms_load_file(type8s *name, type8 *ptr, type16 size)
+type8 ms_load_file(const char *name, type8 *ptr, type16 size)
 {
 	(void)name;
 	if (!save_slot || save_size != size)
@@ -52,7 +52,7 @@ type8 ms_load_file(type8s *name, type8 *ptr, type16 size)
 	return 0;
 }
 
-type8 ms_save_file(type8s *name, type8 *ptr, type16 size)
+type8 ms_save_file(const char *name, type8 *ptr, type16 size)
 {
 	(void)name;
 	free(save_slot);
@@ -140,7 +140,7 @@ void ms_showpic(type32 c, type8 mode)
 		printf("[pic %u]\n", (unsigned)c);
 }
 
-void ms_fatal(type8s *txt)
+void ms_fatal(const char *txt)
 {
 	fprintf(stderr, "Fatal error: %s\n", txt);
 	exit(1);
@@ -291,7 +291,7 @@ static int gfx_check(void)
 	}
 	for (pos = 0; pos < media_picture_count(); pos++)
 	{
-		type8s name[9];
+		char name[9];
 		type16 w, h, pal[16];
 		type8 is_anim = 0, *pix;
 		type32 ph, fh = 2166136261u;
@@ -352,7 +352,7 @@ static int gfx_check(void)
    root block through the folder links. */
 static void print_hint_block(int i, int depth, unsigned char *seen)
 {
-	const type8 *s;
+	const char *s;
 	int j;
 
 	if (i < 0 || i >= 260 || seen[i])
@@ -361,7 +361,7 @@ static void print_hint_block(int i, int depth, unsigned char *seen)
 	s = hints[i].content;
 	for (j = 0; j < hints[i].elcount; j++)
 	{
-		printf("%*s%s\n", depth * 2, "", (const char *)s);
+		printf("%*s%s\n", depth * 2, "", s);
 		if (hints[i].nodetype == 1 && j < MAX_HITEMS)
 			print_hint_block(hints[i].links[j], depth + 1, seen);
 		s += strlen((const char *)s) + 1;
@@ -700,8 +700,8 @@ int main(int argc, char **argv)
 	else if (o.mem)
 		status = init_from_memory(&o);
 	else
-		status = ms_init((type8s *)o.files[0], (type8s *)o.files[1],
-		                 (type8s *)o.files[2], NULL);
+		status = ms_init(o.files[0], o.files[1],
+		                 o.files[2], NULL);
 
 	if (!status)
 	{

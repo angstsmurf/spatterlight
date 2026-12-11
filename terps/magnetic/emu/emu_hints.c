@@ -27,8 +27,8 @@
 
 /* Read by magtest too. */
 struct ms_hint* hints = 0;
-static type8* hint_contents = 0;
-static const type8s no_hints[] = "[Hints are not available.]\n";
+static char *hint_contents = 0;
+static const char no_hints[] = "[Hints are not available.]\n";
 
 /* Reads a MaHt hint file into hints[] and hint_contents. */
 void init_hints(struct ms_stream *hnt)

@@ -764,7 +764,7 @@ gms_banner_string (const char *message)
  * Handle fatal interpreter error message.
  */
 void
-ms_fatal (type8s * string)
+ms_fatal (const char *string)
 {
   gms_status_notify ();
   gms_output_flush ();

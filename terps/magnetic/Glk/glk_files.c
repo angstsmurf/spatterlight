@@ -23,7 +23,7 @@ static const type8 GMS_FILE_SUCCESS = 0,
  * Save the current game state to a file, and load a game state.
  */
 type8
-ms_save_file (type8s * name, type8 * ptr, type16 size)
+ms_save_file (const char *name, type8 * ptr, type16 size)
 {
   assert (ptr);
 
@@ -96,7 +96,7 @@ ms_save_file (type8s * name, type8 * ptr, type16 size)
 }
 
 type8
-ms_load_file (type8s * name, type8 * ptr, type16 size)
+ms_load_file (const char *name, type8 * ptr, type16 size)
 {
   assert (ptr);
 

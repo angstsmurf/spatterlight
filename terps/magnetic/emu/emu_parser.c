@@ -7,7 +7,7 @@
 
 #include "emu_internal.h"
 
-static const type8s not_supported[] = "[This function is not supported.]\n";
+static const char not_supported[] = "[This function is not supported.]\n";
 
 /* [30e4] in Jinxter, ~540 lines of 6510 spaghetti-code */
 /* The mother of all bugs, but hey - no gotos used :-) */
@@ -271,12 +271,12 @@ static void do_findprop(void)
 static void line_a_read_line(void)
 {
 	type8 l1c;
-	type8s *str;
+	type8 *str;
 	type16 tmp16;
 	type32 tmp32;
 
 	tmp32 = read_reg(REG_A1, SIZE_LONG);
-	str = (type8s*)effective(tmp32);
+	str = effective(tmp32);
 	{
 		/* First the questions about the item lists and the picture */
 		type8 data[16], kind;
@@ -469,7 +469,7 @@ static void line_a_skip_word_pairs(void)
 void do_line_a(type8 call)
 {
 	type8 l1c;
-	type8s *str;
+	const char *str;
 	type16 ptr, ptr2, tmp16;
 	type32 tmp32;
 
@@ -638,13 +638,13 @@ void do_line_a(type8 call)
 			break;
 
 		case 23: /* D7=Save_(filename A0) D1 bytes starting from A1  A0F4 */
-			str = (emu_game.version < 4) ? (type8s*)effective(read_reg(REG_A0, SIZE_WORD)) : 0;
+			str = (emu_game.version < 4) ? (const char *)effective(read_reg(REG_A0, SIZE_WORD)) : 0;
 			write_reg(REG_D7, SIZE_BYTE, ms_save_file(str, effective(read_reg(REG_A1, SIZE_WORD)),
 				(type16)read_reg(REG_D1, SIZE_WORD)));
 			break;
 
 		case 24: /* D7=Load_(filename A0) D1 bytes starting from A1  A0F5 */
-			str = (emu_game.version < 4) ? (type8s*)effective(read_reg(REG_A0, SIZE_WORD)) : 0;
+			str = (emu_game.version < 4) ? (const char *)effective(read_reg(REG_A0, SIZE_WORD)) : 0;
 			l1c = ms_load_file(str, effective(read_reg(REG_A1, SIZE_WORD)),
 				(type16)read_reg(REG_D1, SIZE_WORD));
 			if (!l1c)
@@ -793,7 +793,7 @@ void command_packet(type32 a1reg)
 			break;
 		default: /* play music */
 			LOG_SND(("MUSIC IS %s\n", emu_game.code + a1reg + 3));
-			ms_playtune((type8s *)(emu_game.code + a1reg + 3));
+			ms_playtune((const char *)(emu_game.code + a1reg + 3));
 			break;
 		}
 		break;

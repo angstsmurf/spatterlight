@@ -9,7 +9,6 @@
 #                   or ~/Downloads)
 #   make warnings   compile every source, the Glk ones too, with -Wall
 #                   -Wextra -Wshadow -Werror, no linking (but not
-#                   -Wpointer-sign, which the emulator trips all over, nor
 #                   -Wsign-compare); the Glk ones with glkimp's headers,
 #                   three times: with the defines of the Xcode target, as
 #                   for Gargoyle, and as for a Gargoyle with
@@ -72,7 +71,7 @@ $(OBJDIR):
 check: warnings check-headers check-sources mt
 	./run_tests.sh
 
-WFLAGS := -Wall -Wextra -Wshadow -Wno-pointer-sign -Wno-sign-compare -Werror
+WFLAGS := -Wall -Wextra -Wshadow -Wno-sign-compare -Werror
 GARGLKFLAGS := -I../Glk -I../../../glkimp -DGARGLK -DMAGNETIC_GLKUNIX
 GLKFLAGS := $(GARGLKFLAGS) -DSPATTERLIGHT
 GARGLKMEMFLAGS := $(GARGLKFLAGS) -DGLK_MODULE_GARGLK_MEMORY_RESOURCES \

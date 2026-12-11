@@ -29,17 +29,8 @@
 #define MAGNETIC_DEFS_H
 
 /*****************************************************************************\
-* Type definitions for Magnetic 
-*
-* Note: When running into trouble please ensure that these types have the 
-*       correct number of bits on your system !!!
+* Type definitions for Magnetic
 \*****************************************************************************/
-
-/*****************************************************************************\
-* Use stdint.h type definitions with modern C compilers
-\*****************************************************************************/
-
-#if defined(__STDC_VERSION__) && __STDC_VERSION__ >= 199901L
 
 #include <stdint.h>
 
@@ -49,21 +40,6 @@ typedef uint16_t type16;
 typedef int16_t type16s;
 typedef uint32_t type32;
 typedef int32_t type32s;
-
-/*****************************************************************************\
-* Fall back to legacy integer types for pre-C99 compilers
-\*****************************************************************************/
-
-#else
-
-typedef unsigned char  type8;
-typedef signed   char  type8s;
-typedef unsigned short type16;
-typedef signed   short type16s;
-typedef unsigned long  type32;
-typedef signed   long  type32s;
-
-#endif
 
 /****************************************************************************\
 * Abstract functions
@@ -76,7 +52,7 @@ typedef signed   long  type32s;
 *
 * Purpose: Load a save game file and restore game
 *
-* Parameters:   type8s* name            zero terminated string of filename
+* Parameters:   const char *name        zero terminated string of filename
 *                                       typed by player, or 0 to ask the
 *                                       player for one
 *               type8*  ptr             receives the saved data
@@ -87,14 +63,14 @@ typedef signed   long  type32s;
 * Note: You probably want to put in a file requester!
 \****************************************************************************/
 
-type8 ms_load_file(type8s * name, type8 * ptr, type16 size);
+type8 ms_load_file(const char *name, type8 * ptr, type16 size);
 
 /****************************************************************************\
 * Function: ms_save_file
 *
 * Purpose: Save the current game to file
 *
-* Parameters:   type8s* name            zero terminated string of filename
+* Parameters:   const char *name        zero terminated string of filename
 *                                       typed by player, or 0 to ask the
 *                                       player for one
 *               type8*  ptr             pointer to data to save
@@ -105,7 +81,7 @@ type8 ms_load_file(type8s * name, type8 * ptr, type16 size);
 * Note: You probably want to put in a file requester!
 \****************************************************************************/
 
-type8 ms_save_file(type8s * name, type8 * ptr, type16 size);
+type8 ms_save_file(const char *name, type8 * ptr, type16 size);
 
 /****************************************************************************\
 * Function: ms_statuschar
@@ -185,10 +161,10 @@ void ms_showpic(type32 c, type8 mode);
 *
 * Purpose: Handle fatal interpreter error
 *
-* Parameter:    type8s* txt     message
+* Parameter:    const char *txt message
 \****************************************************************************/
 
-void ms_fatal(type8s * txt);
+void ms_fatal(const char *txt);
 
 #ifdef SPATTERLIGHT
 /****************************************************************************\
@@ -365,7 +341,7 @@ struct ms_hint
 {
   type16  elcount;
   type16  nodetype;
-  type8 * content;
+  char *  content;
   type16  links[MAX_HITEMS];
   type16  parent;
 };
@@ -417,7 +393,7 @@ void ms_playmusic(type8 * midi_data, type32 length, type16 tempo);
 * Purpose: Plays a tune of the game's music by its name, through
 *          ms_playmusic, as the game does when it asks for one.
 *
-* Parameter:    type8s * name           the tune's name, as "t-madt"
+* Parameter:    const char *name        the tune's name, as "t-madt"
 *
 * Return value: 1 if the game has the tune, 0 if not
 *
@@ -425,7 +401,7 @@ void ms_playmusic(type8 * midi_data, type32 length, type16 tempo);
 *       MS-DOS Wonderland's title music.
 \****************************************************************************/
 
-type8 ms_playtune(type8s * name);
+type8 ms_playtune(const char *name);
 
 /****************************************************************************\
 * The Magnetic Windows games (Wonderland and the Collection) drove a
@@ -647,10 +623,10 @@ type8 ms_request(type8 code, const type8 * data, type16 length);
 *
 * Purpose: Loads the interpreter with a game
 *
-* Parameters:   type8s* name            filename of story file
-*               type8s* gfxname         filename of graphics file (optional)
-*               type8s* hntname         filename of hints file (optional)
-*               type8s* sndname         filename of music file (optional)
+* Parameters:   const char *name        filename of story file
+*               const char *gfxname     filename of graphics file (optional)
+*               const char *hntname     filename of hints file (optional)
+*               const char *sndname     filename of music file (optional)
 *
 * Return:       0 = failure
 *               1 = success (without graphics or graphics failed)
@@ -659,7 +635,8 @@ type8 ms_request(type8 code, const type8 * data, type16 length);
 * Note: You must call this function before starting the ms_rungame loop
 \****************************************************************************/
 
-type8 ms_init(type8s * name, type8s * gfxname, type8s * hntname, type8s * sndname);
+type8 ms_init(const char *name, const char *gfxname, const char *hntname,
+	const char *sndname);
 
 /****************************************************************************\
 * Function: ms_init_mem

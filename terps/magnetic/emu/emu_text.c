@@ -7,8 +7,8 @@
 #include "emu_internal.h"
 
 static type8 lastchar = 0;
-static const type8s undo_ok[] = "\n[Previous turn undone.]";
-static const type8s undo_fail[] = "\n[You can't \"undo\" what hasn't been done!]";
+static const char undo_ok[] = "\n[Previous turn undone.]";
+static const char undo_fail[] = "\n[You can't \"undo\" what hasn't been done!]";
 
 /* Forget the last character written, as for a new game. */
 void char_out_reset(void)
@@ -220,11 +220,11 @@ void output_number(type16 number)
 	ms_putchar('0'+number);
 }
 
-type16 output_text(const type8* text)
+type16 output_text(const char *text)
 {
 	type16 i;
 
 	for (i = 0; text[i] != 0; i++)
-		ms_putchar(text[i]);
+		ms_putchar((type8)text[i]);
 	return i;
 }

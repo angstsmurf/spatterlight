@@ -62,7 +62,7 @@ static struct media_gfx2
 	type8 *hdr;
 	type16 hsize;
 	type8 *buf;
-	type8s *name;
+	const char *name;
 } gfx2;
 
 struct picture
@@ -290,7 +290,7 @@ type16 media_picture_count(void)
 	return pic;
 }
 
-void media_picture_name(type16 pic, type8s name[9])
+void media_picture_name(type16 pic, char name[9])
 {
 	memcpy(name, gfx2.hdr + 16 * pic, 8);
 	name[8] = 0;
@@ -465,10 +465,10 @@ static type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 	return gfx.buf + i * w[0];
 }
 
-static type16s find_name_in_header(type8s * name)
+static type16s find_name_in_header(const char *name)
 {
 	type16s header_pos = 0;
-	type8s pic_name[8];
+	char pic_name[8];
 	type8 i;
 
 	for (i = 0; i < 8; i++)
@@ -477,7 +477,7 @@ static type16s find_name_in_header(type8s * name)
 
 	while (header_pos < gfx2.hsize)
 	{
-		type8s* hname = (type8s*)(gfx2.hdr + header_pos);
+		const char *hname = (const char *)(gfx2.hdr + header_pos);
 		if (strncmp(hname,pic_name,6) == 0)
 			return header_pos;
 		header_pos += 16;
@@ -646,7 +646,7 @@ static type8 read_animation(type8 *data)
 	return 1;
 }
 
-type8 *ms_extract2(type8s * name, type16 * w, type16 * h, type16 * pal, type8 * is_anim)
+type8 *ms_extract2(const char *name, type16 * w, type16 * h, type16 * pal, type8 * is_anim)
 {
 	struct picture main_pic;
 	type32 offset = 0, length = 0, i;
@@ -759,7 +759,7 @@ type8 *ms_extract(type32 pic, type16 * w, type16 * h, type16 * pal, type8 * is_a
 		case 1:
 			return ms_extract1((type8)pic,w,h,pal);
 		case 2:
-			return ms_extract2((type8s*)(emu_game.code + pic),w,h,pal,is_anim);
+			return ms_extract2((const char *)(emu_game.code + pic),w,h,pal,is_anim);
 		}
 	}
 	return 0;
@@ -971,13 +971,13 @@ type8 ms_anim_is_repeating(void)
 	return anim.repeat;
 }
 
-static type16s find_name_in_sndheader(type8s * name)
+static type16s find_name_in_sndheader(const char *name)
 {
 	type16s header_pos = 0;
 
 	while (header_pos < snd.hsize)
 	{
-		type8s* hname = (type8s*)(snd.hdr + header_pos);
+		const char *hname = (const char *)(snd.hdr + header_pos);
 		if (strcmp(hname,name) == 0)
 			return header_pos;
 		header_pos += 18;
@@ -985,7 +985,7 @@ static type16s find_name_in_sndheader(type8s * name)
 	return -1;
 }
 
-type8 *sound_extract(type8s * name, type32 * length, type16 * tempo)
+type8 *sound_extract(const char *name, type32 * length, type16 * tempo)
 {
 	type32 offset = 0;
 	type16s header_pos = -1;
@@ -1013,7 +1013,7 @@ type8 *sound_extract(type8s * name, type32 * length, type16 * tempo)
 	return 0;
 }
 
-type8 ms_playtune(type8s * name)
+type8 ms_playtune(const char *name)
 {
 	type32 length = 0;
 	type16 tempo = 0;

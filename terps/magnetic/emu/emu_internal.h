@@ -136,7 +136,7 @@ void write_reg(int i, int s, type32 val);
 /* emu_text.c */
 void char_out(type8 c);
 void write_string(void);
-type16 output_text(const type8 *text);
+type16 output_text(const char *text);
 void output_number(type16 number);
 void char_out_reset(void);
 void undo_report(type8 done);
@@ -208,9 +208,9 @@ type8 media_open_gfx(struct ms_stream *gfx);
 type8 media_have_pictures(void);
 type8 media_picture_version(void);
 type16 media_picture_count(void);
-void media_picture_name(type16 pic, type8s name[9]);
-type8 *ms_extract2(type8s *name, type16 *w, type16 *h, type16 *pal, type8 *is_anim);
-type8 *sound_extract(type8s *name, type32 *length, type16 *tempo);
+void media_picture_name(type16 pic, char name[9]);
+type8 *ms_extract2(const char *name, type16 *w, type16 *h, type16 *pal, type8 *is_anim);
+type8 *sound_extract(const char *name, type32 *length, type16 *tempo);
 void media_free(void);
 
 /* emu_hints.c: the hints read, or 0 */

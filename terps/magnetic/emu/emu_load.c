@@ -28,7 +28,7 @@ type8 ms_stream_is_open(const struct ms_stream *s)
 	return (type8)(s->fp != 0 || s->mem != 0);
 }
 
-static type8 ms_stream_open_file(struct ms_stream *s, const type8s *name)
+static type8 ms_stream_open_file(struct ms_stream *s, const char *name)
 {
 	memset(s, 0, sizeof(*s));
 	if (name)
@@ -333,7 +333,8 @@ fail:
 
 /* zero all registers and flags and load the game */
 
-type8 ms_init(type8s * name, type8s * gfxname, type8s * hntname, type8s * sndname)
+type8 ms_init(const char *name, const char *gfxname, const char *hntname,
+	const char *sndname)
 {
 	struct ms_stream fp, gfx, hnt, snd;
 

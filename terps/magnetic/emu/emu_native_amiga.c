@@ -159,7 +159,7 @@ static void amiga_load_save(struct m68k *cpu, int load)
 	if (name < emu_game.mem_size && memchr(emu_game.code + name, 0, emu_game.mem_size - name) &&
 		address < emu_game.mem_size && length <= emu_game.mem_size - address)
 	{
-		type8s *file = name && emu_game.code[name] ? (type8s *)(emu_game.code + name) : 0;
+		const char *file = name && emu_game.code[name] ? (const char *)(emu_game.code + name) : 0;
 
 		if (load)
 		{

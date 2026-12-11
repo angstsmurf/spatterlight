@@ -277,7 +277,7 @@ gms_title_music_start (const struct ms_title_tune *tune)
     return;
   if (tune->name)
     {
-      gms_title_music_playing = ms_playtune ((type8s *) tune->name)
+      gms_title_music_playing = ms_playtune (tune->name)
                                 && gms_music_channel;
       return;
     }
