@@ -353,8 +353,42 @@ scenetest: build/scenetest
 	  echo "$$(basename $$(dirname $$g))/$$(basename $$g)"; \
 	  ./build/scenetest "$$g"; },all checks passed)
 
+# ---- Battle tests: Seas of Blood's dice battles, as the player sees them --------
+# battletest.c plays a .battle script through the real interpreter, built
+# without AUTOWIN, against a window layer of its own that lays the windows out
+# and keeps the text grids and the pixels of every graphics window. It prints
+# a transcript of every event and every change on the screen, which is
+# compared with the golden .txt beside the script. `make battle-bless` writes
+# the goldens anew.
+BATTLES := $(wildcard groundtruth_scene/*/*.battle)
+BATTLE_CSRCS := $(SCENE_CSRCS) $(TERPS)/common_utils/layouttext.c
+BATTLE_CFLAGS := $(C64_CFLAGS) -DSAGA_SCENE_HARNESS -DSAGA_BATTLE_HARNESS \
+  -include battle_glk.h -I$(TERPS)/taylor
+
+build/battleobj/battletest.o: battletest.c
+	@mkdir -p $(@D)
+	$(CC) $(EXTRACT_CFLAGS) $(DEPFLAGS) -c $< -o $@
+build/battleobj/%.o: %.c
+	@mkdir -p $(@D)
+	$(CC) $(BATTLE_CFLAGS) $(DEPFLAGS) -c $< -o $@
+
+build/battletest: build/battleobj/battletest.o \
+                  $(call objs,battleobj,$(BATTLE_CSRCS)) $(UNP64_OBJS)
+	$(CC) -g -O0 $^ $(CGOBJ) -lz -o $@
+
+battletest: build/battletest
+	@$(call no_goldens,Battles,$(BATTLES)) \
+	$(call run_goldens,Battles,$(BATTLES),{ \
+	  echo "$$(basename $$(dirname $$g))/$$(basename $$g)"; \
+	  ./build/battletest "$$g" 2>&1 | diff -u "$${g%.battle}.txt" - | head -40; \
+	  ./build/battletest "$$g" 2>&1 | cmp -s "$${g%.battle}.txt" -; },all transcripts match)
+
+battle-bless: build/battletest
+	@for g in $(BATTLES); do ./build/battletest "$$g" > "$${g%.battle}.txt" 2>&1; \
+	  echo "$${g%.battle}.txt"; done
+
 # Run every per-format byte-exact renderer test in one shot.
-all-tests: test dostest apple2test titest c64test c64a8test zxtest scenetest
+all-tests: test dostest apple2test titest c64test c64a8test zxtest scenetest battletest
 	@echo "All image-format tests passed"
 
 clean:
@@ -362,4 +396,4 @@ clean:
 
 -include $(wildcard build/*/*.d)
 
-.PHONY: test groundtruth dostest apple2test titest c64test c64a8test zxtest scenetest all-tests clean
+.PHONY: test groundtruth dostest apple2test titest c64test c64a8test zxtest scenetest battletest battle-bless all-tests clean

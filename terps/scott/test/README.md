@@ -87,7 +87,9 @@ by Glk timer events and char events, and CheapGlk delivers no timer events
 (`glk_request_timer_events` is a no-op). `Makefile.headless` therefore builds
 with `AUTOWIN`: a battle is won without a roll, so a replay can play past it
 (`test/scripts` wins the game that way), but the dice code is not exercised.
-Combat must be tested in the real Glk app.
+The battles and their display are tested by `make battletest` in
+`test/pictures`, which delivers the timer events itself (see
+`test/pictures/README.md`).
 
 When diffing two builds, verify the two binaries really differ before trusting
 the result — a stale build once made a "no change" result out of an unchanged

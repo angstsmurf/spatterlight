@@ -47,10 +47,14 @@ GLK_ATTRIBUTE_NORETURN void Fatal(const char *x) {
     fprintf(stderr, "Fatal: %s\n", x ? x : "(null)");
     exit(1);
 }
+/* The battle harness (battletest.c) lays out the windows, and links the real
+   one from common_utils/layouttext.c. */
+#ifndef SAGA_BATTLE_HARNESS
 int ShowTextInTopWindow(winid_t top, winid_t bottom, const char *text,
     void (*print)(winid_t win, const char *text)) {
     (void)top; (void)bottom; (void)text; (void)print; return 0;
 }
+#endif
 
 /* The scene harness (scenetest.c) plays the game for real, so it builds this
    file with -DSAGA_SCENE_HARNESS and links its own window lookup, the real

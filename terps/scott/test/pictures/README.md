@@ -162,6 +162,7 @@ pending (timed pauses, lightning flashes).
 
 Seas of Blood is built with AUTOWIN (see the Makefile): its battles are won
 without a dice roll, and take no input but the <HIT ENTER> before and after.
+The battles themselves are tested by `make battletest` (see below).
 
 The same script drives the original game when the goldens are captured
 (zx_capture.lua, a MAME autoboot script, for the Spectrum; c64_capture.py,
@@ -188,6 +189,33 @@ Goldens, by extension:
 All are decoded to colour indices and looked up in the interpreter's own
 palette (pal[]; for a .vic, c64colors[] of c64a8draw.c), so a wrong
 palette or remap fails the test just like a wrong pixel.
+
+## Battle tests (Seas of Blood's dice combat)
+
+- **`make battletest`** — `battletest.c` plays Seas of Blood's battles
+      through the real `glk_main()`, built without `AUTOWIN` and with
+      `-include battle_glk.h`, which hands the window calls to a window layer
+      of its own: windows laid out as a Glk library lays them out (pair
+      windows, fixed and proportional splits), the characters of every text
+      grid, the pixels of every graphics window, and timer events on demand.
+      It writes a transcript of everything on the screen (the main window's
+      text, every event, the layout when it changes, every grid row that
+      changes, the CRC of every graphics window that changes) and compares it
+      with a golden transcript. `make battle-bless` writes the goldens.
+      These are this interpreter's own output, not the original's: they catch
+      a change, they do not prove the first version right.
+- The scripts (`groundtruth_scene/*/*.battle`, ignored by git with their
+      goldens) are .scene scripts without the picture checks, plus
+      `!args <options>` (interpreter options, such as `-w` for no split
+      screen), `!resize <w> <h>` (a new screen size and an arrange event) and
+      `!screen` (every window whole, the dice as run-length coded pixels).
+      `!tick <n>` hands the game n timer events: the dice roll one step a
+      tick, so the tick count before Return decides the throw.
+- Covered, on the Spectrum: a land battle that is lost, drawn and won round
+      by round (`land`), fleeing with X (`flee`), death (`death`), a boat
+      battle won (`boat`) and the Banshee sunk (`sunk`), a resize during the
+      enemy's roll and between rounds (`resize`), and no split screen
+      (`nosplit`). On the C64 a land battle with the blue dice (`land`).
 
 ## Settled differences from the originals
 
@@ -322,7 +350,7 @@ is a `!check ... min=N` in its scene, with a comment there.
         real-hardware screenshot; the object-free corridor stays our C64/A8
         golden.
 - `make all-tests` runs test + dostest + apple2test + titest + c64test + c64a8test + zxtest +
-      scenetest.
+      scenetest + battletest.
 
 ## Atari 8-bit overlay colours
 
