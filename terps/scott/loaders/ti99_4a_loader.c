@@ -133,8 +133,7 @@ GameIDType DetectTI994A(void)
         GameIDType result = DetectRTPI(entire_file, file_length);
         if (result == RETURN_TO_PIRATES_ISLE) {
             /* Everything is copied out of the file by now */
-            free(entire_file);
-            entire_file = NULL;
+            FreeLoadedFile();
             return result;
         }
     }
@@ -592,8 +591,7 @@ static GameIDType TryLoadingTI994A(const DATAHEADER *dh)
 
     /* The file buffer is no longer needed — all data has been extracted
        into game-state structures and action bytecode copies. */
-    free(entire_file);
-    entire_file = NULL;
+    FreeLoadedFile();
 
     /* Install TI-99/4A system messages (e.g. "OK", "What?", etc.). */
     for (int i = 0; i < MAX_SYSMESS && sysdict_TI994A[i] != NULL; i++) {

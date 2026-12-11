@@ -48,6 +48,58 @@ const char *system_messages[NUM_SYSTEM_MESSAGES];
 char *title_screen = NULL;
 uint8_t *ZXLoadingScreen = NULL; /* ZX Spectrum SCREEN$ shown as a title image, or NULL */
 
+void ReplaceLoadedFile(uint8_t *data, size_t length)
+{
+    if (data != entire_file)
+        free(entire_file);
+    entire_file = data;
+    file_length = length;
+}
+
+void FreeLoadedFile(void)
+{
+    ReplaceLoadedFile(NULL, 0);
+}
+
+/* The format detectors, in the order DetectGame tries them. Each works
+   on the loaded file and may replace it. */
+static GameIDType DetectC64File(const char *file_name)
+{
+    return DetectC64(&entire_file, &file_length, file_name);
+}
+
+static GameIDType DetectAtari8File(const char *file_name)
+{
+    (void)file_name;
+    return DetectAtari8(&entire_file, &file_length);
+}
+
+static GameIDType DetectApple2File(const char *file_name)
+{
+    (void)file_name;
+    return DetectApple2(&entire_file, &file_length);
+}
+
+static GameIDType DetectTI994AFile(const char *file_name)
+{
+    (void)file_name;
+    return DetectTI994A();
+}
+
+static GameIDType DetectZXSpectrumFile(const char *file_name)
+{
+    (void)file_name;
+    return DetectZXSpectrum();
+}
+
+static GameIDType (*const detectors[])(const char *file_name) = {
+    DetectTI994AFile,
+    DetectC64File,
+    DetectAtari8File,
+    DetectApple2File,
+    DetectZXSpectrumFile,
+};
+
 /* Check if the loaded game is a Mysterious Adventures title. Returns its
    subtype flags, or 0 if it is not one.
    Checks the current Game pointer first, then falls back to matching header
@@ -125,26 +177,12 @@ GameIDType DetectGame(const char *file_name)
         if (result == 0)
             Fatal("File empty or read error!");
 
-        detectedGame = DetectTI994A();
+        for (size_t i = 0; i < sizeof detectors / sizeof detectors[0]
+             && detectedGame == UNKNOWN_GAME; i++)
+            detectedGame = detectors[i](file_name);
 
         if (detectedGame == UNKNOWN_GAME) {
-            detectedGame = DetectC64(&entire_file, &file_length, file_name);
-        }
-
-        if (detectedGame == UNKNOWN_GAME) {
-            detectedGame = DetectAtari8(&entire_file, &file_length);
-        }
-
-        if (detectedGame == UNKNOWN_GAME) {
-            detectedGame = DetectApple2(&entire_file, &file_length);
-        }
-
-        if (detectedGame == UNKNOWN_GAME) {
-            detectedGame = DetectZXSpectrum();
-        }
-
-        if (detectedGame == UNKNOWN_GAME) {
-            free(entire_file);
+            FreeLoadedFile();
             free(Game);
             Game = NULL;
             return UNKNOWN_GAME;

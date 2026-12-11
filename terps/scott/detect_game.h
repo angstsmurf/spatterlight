@@ -31,6 +31,11 @@ extern uint8_t *entire_file;
 extern size_t file_length;
 extern int file_baseline_offset;
 
+/* Make data the loaded file, freeing the old buffer unless it is data */
+void ReplaceLoadedFile(uint8_t *data, size_t length);
+/* Free the loaded file once everything has been copied out of it */
+void FreeLoadedFile(void);
+
 /* The message strings as read from the game file, before they are mapped
    to sys[] */
 extern const char *system_messages[];

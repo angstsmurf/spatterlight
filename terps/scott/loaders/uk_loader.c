@@ -789,11 +789,7 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
        different from the current entire_file (e.g. a PRG extracted from
        a D64 disk image), the old buffer is freed — we're committed to
        this game, so the rest of the disk image is no longer needed. */
-    if (data != entire_file) {
-        free(entire_file);
-        entire_file = data;
-    }
-    file_length = datasize;
+    ReplaceLoadedFile(data, datasize);
 
     /* The UK versions of Hulk use the Mak Jukic binary database format */
     if (info->gameID == HULK || info->gameID == HULK_C64) {

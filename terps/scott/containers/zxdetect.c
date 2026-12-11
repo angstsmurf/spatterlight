@@ -192,9 +192,7 @@ static int DeAlkatrazTape(void)
     memcpy(image, mem + ZX_RAM_BASE, ZX_MEMORY_SIZE - ZX_RAM_BASE);
     free(mem);
 
-    free(entire_file);
-    entire_file = image;
-    file_length = 0xc000;
+    ReplaceLoadedFile(image, 0xc000);
     return 1;
 }
 
@@ -247,8 +245,7 @@ GameIDType DetectZXSpectrum(void)
     uint8_t *uncompressed = not_z80 ? NULL : DecompressZ80(entire_file, &file_length);
     if (uncompressed != NULL) {
         was_z80_snapshot = 1;
-        free(entire_file);
-        entire_file = uncompressed;
+        ReplaceLoadedFile(uncompressed, file_length);
         /* In a decompressed 48K snapshot, offset 0 maps to Spectrum
            address 0x4000 (the display file), so the first 6912 bytes are
            whatever screen was visible when the snapshot was saved. */
