@@ -151,86 +151,112 @@ static type16 atari_colour(type8 c)
    count and that many codes, where code n repeats the last byte n times;
    then the pixels, four to a byte. With such codes every pixel is also
    XORed with the one two rows above it. */
-static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic)
+struct byte_stream
 {
 	struct ldr_bit_reader r;
 	struct ldr_tree tree;
-	type8 three[3], codes[256], *bytes, last = 0;
-	type32 colours = 0, black = 0, done = 0, i;
-	type32 code_count = 0, codes_read = 0;
-	int state = 0, with_codes = 0;
+	type8 three[3];
+	int left; /* of three */
+};
 
-	memset(pic, 0, sizeof(*pic));
-	if (len < 4 || 2 * (data[0] + 1u) + 1 > len || !(bytes = malloc(ATARI_BYTES)))
-		return 0;
-	tree.nodes = data + 1;
-	tree.size = 2 * (data[0] + 1u);
-	tree.flags = LDR_TREE_BRANCH_HIGH;
-	ldr_bits_at(&r, data + 1 + tree.size, data + len);
-	while (done < ATARI_BYTES && ldr_tree_triple(&r, &tree, 0x7F, three))
+/* The next byte into *c. Returns 0 at the end of the data. */
+static int next_byte(struct byte_stream *st, type8 *c)
+{
+	if (!st->left)
 	{
-		for (i = 0; i < 3 && done < ATARI_BYTES; i++)
+		if (!ldr_tree_triple(&st->r, &st->tree, 0x7F, st->three))
+			return 0;
+		st->left = 3;
+	}
+	*c = st->three[3 - st->left--];
+	return 1;
+}
+
+/* Unpacks the pixels into bytes. Returns 0 if there are too few. */
+static int read_pixel_bytes(struct byte_stream *st, const type8 *codes,
+	type32 code_count, type8 *bytes)
+{
+	type32 done = 0, repeat, j;
+	type8 c, last = 0;
+
+	while (done < ATARI_BYTES && next_byte(st, &c))
+	{
+		repeat = 0;
+		for (j = 0; j < code_count; j++)
+			if (c == codes[j])
+				repeat = j + 1;
+		if (!repeat)
 		{
-			type8 c = three[i];
-			type32 repeat = 0, j;
-
-			if (state == 0)
-			{
-				black += c == 0;
-				pic->palette[colours++] = atari_colour(c);
-				if (colours == 16)
-					state = data[0] == 0x3E ? 1 : 2;
-			}
-			else if (state == 1 && !code_count)
-			{
-				if (c == 128 || c == 1)
-					state = 2;
-				else if (!(code_count = c))
-					state = 2;
-				with_codes = code_count != 0;
-			}
-			else if (state == 1)
-			{
-				codes[codes_read++] = c;
-				if (codes_read == code_count)
-					state = 2;
-			}
-			else
-			{
-				for (j = 0; j < codes_read; j++)
-					if (c == codes[j])
-						repeat = j + 1;
-				if (!repeat)
-				{
-					last = c;
-					repeat = 1;
-				}
-				while (repeat-- && done < ATARI_BYTES)
-					bytes[done++] = last;
-			}
+			last = c;
+			repeat = 1;
 		}
-		if (colours == 16 && black < 12)
-			break;
+		while (repeat-- && done < ATARI_BYTES)
+			bytes[done++] = last;
 	}
-	if (done < ATARI_BYTES || !(pic->pixels = malloc(8 * ATARI_BYTES)))
-	{
-		free(bytes);
-		return 0;
-	}
-	for (i = 0; i < ATARI_BYTES; i++)
-	{
-		int shift;
+	return done == ATARI_BYTES;
+}
 
+/* Draws the pixels, four to a byte, each twice as wide. */
+static void paint_pixels(const type8 *bytes, int with_codes, type8 *pixels)
+{
+	type32 i;
+	int shift;
+
+	for (i = 0; i < ATARI_BYTES; i++)
 		for (shift = 6; shift >= 0; shift -= 2)
 		{
 			type8 pixel = bytes[i] >> shift & 3;
 			type32 at = 8 * i + (type32)(6 - shift);
 
 			if (with_codes && i >= ATARI_WIDTH / 2)
-				pixel ^= pic->pixels[at - 4 * ATARI_WIDTH];
-			pic->pixels[at] = pic->pixels[at + 1] = pixel;
+				pixel ^= pixels[at - 4 * ATARI_WIDTH];
+			pixels[at] = pixels[at + 1] = pixel;
 		}
+}
+
+static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic)
+{
+	struct byte_stream st;
+	type8 c, codes[256], *bytes;
+	type32 black = 0, code_count = 0, i;
+
+	memset(pic, 0, sizeof(*pic));
+	if (len < 4 || 2 * (data[0] + 1u) + 1 > len)
+		return 0;
+	st.tree.nodes = data + 1;
+	st.tree.size = 2 * (data[0] + 1u);
+	st.tree.flags = LDR_TREE_BRANCH_HIGH;
+	st.left = 0;
+	ldr_bits_at(&st.r, data + 1 + st.tree.size, data + len);
+
+	for (i = 0; i < 16; i++)
+	{
+		if (!next_byte(&st, &c))
+			return 0;
+		black += c == 0;
+		pic->palette[i] = atari_colour(c);
 	}
+	if (black < 12)
+		return 0;
+	if (data[0] == 0x3E)
+	{
+		if (!next_byte(&st, &c))
+			return 0;
+		if (c != 128 && c != 1)
+			code_count = c;
+		for (i = 0; i < code_count; i++)
+			if (!next_byte(&st, &codes[i]))
+				return 0;
+	}
+	if (!(bytes = malloc(ATARI_BYTES)))
+		return 0;
+	if (!read_pixel_bytes(&st, codes, code_count, bytes) ||
+		!(pic->pixels = malloc(8 * ATARI_BYTES)))
+	{
+		free(bytes);
+		return 0;
+	}
+	paint_pixels(bytes, code_count != 0, pic->pixels);
 	free(bytes);
 	pic->width = 2 * ATARI_WIDTH;
 	pic->height = ATARI_HEIGHT;
