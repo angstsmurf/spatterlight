@@ -288,7 +288,7 @@ void read_opt(fc_type fc)
   genfile optfile;
 
   have_opt=0;
-  optfile=openbin(fc,fOPT,NULL,0); 
+  optfile=openfile(fc,fOPT,NULL,0); 
   if (filevalid(optfile,fOPT)) {
     if (!binread(optfile,opt_data,14,1,&errstr)) 
       fatal("Invalid OPT file.");

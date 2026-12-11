@@ -807,14 +807,14 @@ static const char *const block_name[AGX_NUMBLOCK]={
 int read_agx(fc_type fc, rbool diag)
 {
   file_head_rec filehead;
-  unsigned long fsize;
+  long fsize;
   index_rec *index;
   long i;
   int index_recsize;
   int index_start;
   
   agx_file=1;
-  fsize=buffopen(fc,fAGX,16,NULL,1);
+  buffopen(fc,fAGX,16,NULL,1,&fsize);
   if (fsize==0) {
     agx_file=0;
     return 0;
@@ -898,7 +898,7 @@ int read_agx(fc_type fc, rbool diag)
   for(i=0;i<AGX_NUMBLOCK;i++) { /* Error checking */
     if (index[i].recsize*index[i].numrec!=index[i].blocksize)
       fatal("File header corrupted.");
-    if (index[i].file_offset+index[i].blocksize>fsize)
+    if (index[i].file_offset+index[i].blocksize>(uint32)fsize)
       fatal("File index points past end of file.");
   }
  

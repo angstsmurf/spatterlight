@@ -1133,16 +1133,16 @@ long rangefix(long n);
 
 /* File routines */
 genfile openfile(fc_type fc,filetype ext,char *err,rbool ferr);
-genfile openbin(fc_type fc,filetype ext,char *err,rbool ferr);
 
 char *readln(genfile f, char *buff, int n); 
   /* Read a line from a 'text' file */
 
 /* (None of the following routines are at all reentrant) */
 long buffopen(fc_type fc, filetype ext,
-	      long minbuffsize,char *rectype,long recnum);
+	      long minbuffsize,char *rectype,long recnum,long *filesize);
        /* Open file for our buffered routines and make it our current file;
-	  returns the record size. Prints out error message on failure 
+	  returns the record size, and the file size in *filesize unless
+	  filesize is NULL. Prints out error message on failure 
 	  rectype="noun","room",etc.; recnum=expected # of objects in file */
 uchar *buffread(long index);
     /* seek to index*recsize, read buff_rsize bytes, return pointer to a 

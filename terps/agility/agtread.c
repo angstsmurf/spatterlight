@@ -425,7 +425,7 @@ static void read_da2(fc_type fc)
   if (numroom<0) return;
   room_name=rmalloc(numroom*sizeof(long));
 
-  buffopen(fc,fDA2,FRS_ROOM,"room",numroom);
+  buffopen(fc,fDA2,FRS_ROOM,"room",numroom,NULL);
 
   bp=0;
   for(i=0;i<numroom;i++)
@@ -513,7 +513,7 @@ static void read_da3(fc_type fc)
   noun_sdesc=rmalloc(numnoun*sizeof(long));
   noun_pos=rmalloc(numnoun*sizeof(long));
   
-  recsize=buffopen(fc,fDA3,FRS_NOUN,"noun",numnoun);
+  recsize=buffopen(fc,fDA3,FRS_NOUN,"noun",numnoun,NULL);
   if (aver==AGT15 && recsize>263) aver=AGT15F;
 
   bp=0;
@@ -596,7 +596,7 @@ static void read_da4(fc_type fc)
   if (numcreat<=0) return;
   creat_sdesc=rmalloc(numcreat*sizeof(long));
 
-  buffopen(fc,fDA4,FRS_CREAT,"creature",numcreat);
+  buffopen(fc,fDA4,FRS_CREAT,"creature",numcreat,NULL);
 
   bp=0;
   for(i=0;i<numcreat;i++)
@@ -724,11 +724,12 @@ static void read_da5(fc_type fc)
     /* Amiga commands come in two sizes: 30 tokens (128-byte records,
        as Crusade's Compile writes) or 100 (268 bytes, as Oklib's
        Revenge and Humongous Cave have).  The record size tells. */
-    long recsize=buffopen(fc,fDA5,2+3*FLD(SL_WORD)+2*100,"command",last_cmd);
+    long recsize=buffopen(fc,fDA5,2+3*FLD(SL_WORD)+2*100,"command",last_cmd,
+			  NULL);
     MAX_CMD_SIZE=(recsize-2-3*FLD(SL_WORD))/2;
     if (MAX_CMD_SIZE>100) MAX_CMD_SIZE=100;
   } else
-  buffopen(fc,fDA5,CREC_SIZE,"command",last_cmd);
+  buffopen(fc,fDA5,CREC_SIZE,"command",last_cmd,NULL);
 
   if (aver>=AGT15F) cmd_ptr=rmalloc(sizeof(long)*last_cmd);
     else cmd_ptr=NULL;
@@ -801,7 +802,7 @@ static void read_da6(fc_type fc)
 	       cmdend) */ 
   long adj_cbuf_size;  /* Stores number of bytes actually read in to cbuf */
  
-  fda6=openbin(fc,fDA6,"Could not open code file '%s'.",1);
+  fda6=openfile(fc,fDA6,"Could not open code file '%s'.",1);
   fsize=binsize(fda6);
   fullname=formal_name(fc,fDA6);
   if (DIAG) rprintf("Reading code file %s (size:%ld)\n",fullname,fsize);
@@ -1170,7 +1171,7 @@ static int soggy_test(fc_type fc)
     rprintf("Testing %s for abnormal noun organization....",s);
     rfree(s);
   }
-  fda3=openbin(fc,fDA3,"Could not find room file '%s'.",1);
+  fda3=openfile(fc,fDA3,"Could not find room file '%s'.",1);
   fsize=binsize(fda3);
   readclose(fda3);
 
