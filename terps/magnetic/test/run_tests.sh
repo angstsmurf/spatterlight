@@ -33,7 +33,7 @@
 # built with the Makefile beside this script.
 #
 # Folders are searched five levels deep. Without any, $MAGNETIC_FIXTURES
-# (colon-separated) is used, or ~/Downloads. --update rewrites the hashes
+# (colon-separated) is used, or ~/Downloads (see fixtures.sh). --update rewrites the hashes
 # in the manifest from what the loaders give now.
 #
 # manifest.tsv columns, tab-separated:
@@ -42,9 +42,9 @@
 #   from undo/ and the sha256 of its transcript
 
 cd "$(dirname "$0")" || exit 2
+. ./fixtures.sh
 manifest=manifest.tsv
 tab=$(printf '\t')
-sha() { shasum -a 256 "$@" | cut -d' ' -f1; }
 
 # One release: run_tests.sh --row update work line-file folder ...
 # Writes the report line to line-file.out, the manifest line to
@@ -62,17 +62,7 @@ if [ "$1" = "--row" ]; then
 		rm -rf "$out"
 		exit 0
 	}
-	found=
-	# The name is a pattern to find: keep its brackets from being one.
-	pattern=$(printf '%s' "$file" | sed 's/[][*?\\]/\\&/g')
-	find "$@" -maxdepth 5 -iname "$pattern" -type f 2>/dev/null > "$row.candidates"
-	while IFS= read -r path; do
-		if [ "$(sha "$path")" = "$filesum" ]; then
-			found=$path
-			break
-		fi
-	done < "$row.candidates"
-	if [ -z "$found" ]; then
+	if ! found=$(find_fixture "$file" "$filesum" "$@"); then
 		report SKIP "SKIP $name ($file not found)"
 		finish
 	fi
@@ -113,7 +103,7 @@ if [ "$1" = "--row" ]; then
 	elif [ "$newundo" != "$undosum" ]; then
 		report FAIL "FAIL $name: transcript of undo/$undo differs"
 	elif [ "$summary" = "${summary#gfxcheck: no graphics}" ] &&
-		! ./mt --orig "$found" < /dev/null 2> /dev/null | grep -q '^.*\[pic '; then
+		! ./mt --orig "$found" < /dev/null 2> /dev/null | grep -q '\[pic '; then
 		# Every release with pictures shows one with its first room. The
 		# Magnetic Windows ones only do so because emu.c sets their
 		# graphics flag.
@@ -132,7 +122,7 @@ fi
 if [ $# -eq 0 ]; then
 	oldifs=$IFS
 	IFS=:
-	set -- ${MAGNETIC_FIXTURES:-$HOME/Downloads}
+	set -- $fixture_path
 	IFS=$oldifs
 fi
 

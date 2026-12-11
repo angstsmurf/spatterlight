@@ -29,22 +29,21 @@
 # A commit before 79f53282d checked against one after it gives REORDERED,
 # because mouse input is now requested from the map before the picture.
 #
-# The games are found as run_tests.sh finds them, through manifest.tsv:
-# folders given in $MAGNETIC_FIXTURES (colon-separated), or ~/Downloads,
-# searched five levels deep.
+# The games are found as run_tests.sh finds them (fixtures.sh), through
+# manifest.tsv: folders given in $MAGNETIC_FIXTURES (colon-separated), or
+# ~/Downloads, searched five levels deep.
 #
 # The terps link libglkimp.dylib from the Spatterlight Debug build
 # (xcodebuild ... -configuration Debug build first), or from $GLKIMP_DIR.
 # The work goes to $MAGNETIC_APPCHECK_DIR, default $TMPDIR/magnetic-appcheck.
-#
-# glkdrive shares the app's autosave folder: don't run this while the app
-# has Wonderland or Guild open.
+# Each run has a home folder of its own there, for its autosaves: the
+# app's are left alone.
 
 cd "$(dirname "$0")" || exit 2
 test_dir=$(pwd)
 repo=$(git rev-parse --show-toplevel) || exit 2
 work=${MAGNETIC_APPCHECK_DIR:-${TMPDIR:-/tmp}/magnetic-appcheck}
-sha() { shasum -a 256 "$@" | cut -d' ' -f1; }
+. ./fixtures.sh
 
 # --- the libraries ----------------------------------------------------------
 
@@ -64,23 +63,14 @@ fi
 
 # --- the games --------------------------------------------------------------
 
-if [ -n "$MAGNETIC_FIXTURES" ]; then
-	IFS=: read -r -a folders <<< "$MAGNETIC_FIXTURES"
-else
-	folders=("$HOME/Downloads")
-fi
+IFS=: read -r -a folders <<< "$fixture_path"
 
 # find_game ROW: the path of the manifest row's pinned file
 find_game() {
-	local file filesum path
+	local file filesum
 	file=$(awk -F'\t' -v row="$1" '$1 == row { print $2 }' manifest.tsv)
 	filesum=$(awk -F'\t' -v row="$1" '$1 == row { print $3 }' manifest.tsv)
-	while IFS= read -r path; do
-		if [ "$(sha "$path")" = "$filesum" ]; then
-			echo "$path"
-			return 0
-		fi
-	done < <(find "${folders[@]}" -maxdepth 5 -iname "$file" -type f 2>/dev/null)
+	find_fixture "$file" "$filesum" "${folders[@]}" && return 0
 	echo "$1 ($file) not found" >&2
 	return 1
 }
@@ -137,7 +127,10 @@ guild=(key:32 look tick:30 mouse:2:100:100 mouse:2:300:200 n w
 
 # --- building and running ---------------------------------------------------
 
-# build COMMIT DIR: the Glk terp at COMMIT, as DIR/MacOS/magnetic
+# build COMMIT DIR: the Glk terp at COMMIT, as DIR/MacOS/magnetic. The
+# folders, files and flags are spelled out here rather than taken from the
+# commit, for one rule has to build every commit: the Makefile builds only
+# magtest, and the folders were different before 79f53282d.
 build() {
 	local commit=$1 dir=$2 src d f sources=() includes=()
 	rm -rf "$dir"
@@ -166,13 +159,16 @@ build() {
 	rm -rf "$dir/src"
 }
 
-# drive TERP GAME OUT SCRIPT...: OUT.log (the protocol), OUT.txt (glkdrive)
+# drive TERP GAME OUT SCRIPT...: OUT.log (the protocol), OUT.txt
+# (glkdrive). OUT.home is the home folder: CFFIXED_USER_HOME puts
+# Foundation's Application Support, and with it the autosaves, there.
 drive() {
 	local terp=$1 game=$2 out=$3
 	shift 3
 	rm -rf "$out.home"
-	python3 -I "$test_dir/protodrive.py" "$out.log" --timers "$terp" "$game" \
-		"$out.home" "$@" > "$out.txt" 2>&1
+	mkdir -p "$out.home"
+	CFFIXED_USER_HOME=$out.home python3 -I "$test_dir/protodrive.py" \
+		"$out.log" --timers "$terp" "$game" "$out.home" "$@" > "$out.txt" 2>&1
 }
 
 # normal LOG: LOG with the session's temp files (music, icons) named in
@@ -211,7 +207,6 @@ for commit in "$@"; do
 	done
 	for game in wonderland guild; do
 		eval "path=\$game_$game; script=(\"\${$game[@]}\")"
-		# One at a time: both would use the same autosave folder.
 		for side in old new; do
 			drive "$work/$name-$side/MacOS/magnetic" "$path" \
 				"$work/$name-$game-$side" "${script[@]}"
