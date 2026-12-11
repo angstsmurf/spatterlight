@@ -1489,8 +1489,8 @@ gms_find_game (struct ms_loaded_game *original, struct gms_game_files *files)
  * gms_load_game()
  *
  * Find the game, open the status window, and load the game into the
- * interpreter.  Returns what ms_init() does: 2 if the game and its pictures
- * were loaded, 1 if the pictures were not.  Takes the title the game
+ * interpreter.  Returns what ms_init() does: MS_INIT_GRAPHICS if the game
+ * and its pictures were loaded, MS_INIT_TEXT if the pictures were not.  Takes the title the game
  * doesn't show itself into title and tune.  Exits if the game can't be
  * loaded.
  */
@@ -1551,7 +1551,7 @@ gms_load_game (struct gms_game_files *files, struct ms_title_screen *title,
       error = errno;
 
       /* ms_init_mem() copied what it keeps; the header is all we need. */
-      if (status != 0 && original.mag_size >= 42)
+      if (status != MS_INIT_FAILED && original.mag_size >= MS_MAG_HEADER_SIZE)
         gms_gameid_identify_header (original.mag);
       gms_tables.map = original.map;
       gms_tables.map_size = original.map_size;
@@ -1580,7 +1580,7 @@ gms_load_game (struct gms_game_files *files, struct ms_title_screen *title,
     }
 
   /* Look for a complete failure to load the game. */
-  if (status == 0)
+  if (status == MS_INIT_FAILED)
     {
       if (gms_window.status)
         glk_window_close (gms_window.status, NULL);
@@ -1608,7 +1608,7 @@ gms_print_banner (int load_status)
                      "Glk interface by Simon Baldwin\n\n");
 
   /* Look for failure to load just game graphics. */
-  if (gms_graphics.possible && load_status == 1)
+  if (gms_graphics.possible && load_status == MS_INIT_TEXT)
     {
       /*
        * Output a warning if graphics failed, but the main game text

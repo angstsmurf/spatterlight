@@ -628,12 +628,14 @@ type8 ms_request(type8 code, const type8 * data, type16 length);
 *               const char *hntname     filename of hints file (optional)
 *               const char *sndname     filename of music file (optional)
 *
-* Return:       0 = failure
-*               1 = success (without graphics or graphics failed)
-*               2 = success (with graphics)
+* Return:       MS_INIT_FAILED (0)
+*               MS_INIT_TEXT (1): without graphics, or the graphics failed
+*               MS_INIT_GRAPHICS (2): with graphics
 *
 * Note: You must call this function before starting the ms_rungame loop
 \****************************************************************************/
+
+enum { MS_INIT_FAILED = 0, MS_INIT_TEXT = 1, MS_INIT_GRAPHICS = 2 };
 
 type8 ms_init(const char *name, const char *gfxname, const char *hntname,
 	const char *sndname);

@@ -122,7 +122,8 @@ static struct media_snd
 } snd;
 
 /* A MaPi file: reads the rest of it, the pictures, into memory and closes
-   it. Returns 2, or 1 if it can't, when the file is closed too. */
+   it. Returns MS_INIT_GRAPHICS, or MS_INIT_TEXT if it can't, when the file
+   is closed too. */
 static type8 init_gfx1(const type8 *header)
 {
 	type32 size = read_l(header + 4) - 8;
@@ -135,18 +136,18 @@ static type8 init_gfx1(const type8 *header)
 		free(gfx.buf);
 		gfx1.data = gfx.buf = 0;
 		ms_stream_close(&gfx.stream);
-		return 1;
+		return MS_INIT_TEXT;
 	}
 	ms_stream_close(&gfx.stream);
 	gfx1.size = size + 8;
 	gfx.ver = 1;
-	return 2;
+	return MS_INIT_GRAPHICS;
 }
 
 /* A MaP2 or MaSd file, which stays open: reads its index, whose size is
    the word at 4 and which starts at 6, into *hdr, and makes room in *buf
-   for what is extracted. Returns 2, or 1 if it can't, when the file is
-   closed. */
+   for what is extracted. Returns MS_INIT_GRAPHICS, or MS_INIT_TEXT if it
+   can't, when the file is closed. */
 static type8 init_indexed(struct ms_stream *stream, const type8 *header,
 	type8 **buf, type32 buf_size, type8 **hdr, type16 *hsize)
 {
@@ -160,9 +161,9 @@ static type8 init_indexed(struct ms_stream *stream, const type8 *header,
 		free(*hdr);
 		*buf = *hdr = 0;
 		ms_stream_close(stream);
-		return 1;
+		return MS_INIT_TEXT;
 	}
-	return 2;
+	return MS_INIT_GRAPHICS;
 }
 
 /* Takes over the sound file (see ms_init_streams()), and reads its header
@@ -185,33 +186,33 @@ void media_open_snd(struct ms_stream *file)
 }
 
 /* Takes over the graphics file (see ms_init_streams()), and reads its
-   header if it is one of the kind the game uses. Returns 2 if the game has
-   pictures, otherwise 1. */
+   header if it is one of the kind the game uses. Returns MS_INIT_GRAPHICS if the
+   game has pictures, otherwise MS_INIT_TEXT. */
 type8 media_open_gfx(struct ms_stream *file)
 {
 	type8 header2[8];
 
 	if (!ms_stream_is_open(file))
-		return 1;
+		return MS_INIT_TEXT;
 	gfx.stream = *file;
 	memset(file, 0, sizeof(*file));
 	if (ms_stream_read(&gfx.stream, header2, 8) != 8)
 	{
 		ms_stream_close(&gfx.stream);
-		return 1;
+		return MS_INIT_TEXT;
 	}
 
 	if (!ms_is_magwin() && read_l(header2) == MS_FOURCC('M', 'a', 'P', 'i'))
 		return init_gfx1(header2);
 	else if (ms_is_magwin() && read_l(header2) == MS_FOURCC('M', 'a', 'P', '2'))
 	{
-		if (init_indexed(&gfx.stream, header2, &gfx.buf, MAX_PICTURE_SIZE, &gfx2.hdr, &gfx2.hsize) != 2)
-			return 1;
+		if (init_indexed(&gfx.stream, header2, &gfx.buf, MAX_PICTURE_SIZE, &gfx2.hdr, &gfx2.hsize) != MS_INIT_GRAPHICS)
+			return MS_INIT_TEXT;
 		gfx.ver = 2;
-		return 2;
+		return MS_INIT_GRAPHICS;
 	}
 	ms_stream_close(&gfx.stream);
-	return 1;
+	return MS_INIT_TEXT;
 }
 
 /* For test/magtest.c's --gfxcheck: the kind of pictures there are (0

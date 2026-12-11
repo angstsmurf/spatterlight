@@ -120,7 +120,7 @@ static type8 ms_restart(void)
 {
 	ms_stop();
 	if (!emu_game.restart)
-		return 0;
+		return MS_INIT_FAILED;
 	memcpy(emu_game.code, emu_game.restart, emu_game.undo_size);
 	undo_clear();
 	item_reset();
@@ -128,7 +128,7 @@ static type8 ms_restart(void)
 	ms_showpic(0, 0);
 
 	reset_cpu();
-	return (type8) (media_have_pictures() ? 2 : 1);	/* Restarted */
+	return (type8) (media_have_pictures() ? MS_INIT_GRAPHICS : MS_INIT_TEXT);	/* Restarted */
 }
 
 /* The Magnetic Windows games keep a "graphics on" flag in game memory,
@@ -176,7 +176,7 @@ static void ms_graphics_on_at_start(type8 have_gfx)
 				read_w(verb + 8) != 0x4A10 || verb[10] != 0x67 ||
 				read_w(verb - 10) != 0x487A || read_w(verb - 6) != 0x4EAC)
 				continue;
-			flag = 0x7000 + (type16s)read_w(verb + 2);
+			flag = A4_OFFSET + (type16s)read_w(verb + 2);
 			if (flag < size)
 				start[flag] = 0xff;
 			return;
@@ -203,7 +203,7 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	type8 header[MS_MAG_HEADER_SIZE];
 	struct ms_mag_header h;
 	type32 dict_size, string2_size, code_size, dec;
-	type8 ok = 0;
+	type8 ok = MS_INIT_FAILED;
 
 	ms_stop();
 	undo_clear();
@@ -346,7 +346,7 @@ type8 ms_init(const char *name, const char *gfxname, const char *hntname,
 
 	ms_stop();
 	if (!ms_stream_open_file(&fp, name))
-		return 0;
+		return MS_INIT_FAILED;
 	ms_stream_open_file(&gfx, gfxname);
 	ms_stream_open_file(&hnt, hntname);
 	ms_stream_open_file(&snd, sndname);
@@ -368,7 +368,7 @@ type8 ms_init_mem(const type8 * mag, type32 mag_size, const type8 * gfxdata, typ
 
 	ms_stop();
 	if (!ms_stream_open_mem(&fp, mag, mag_size, 0))
-		return 0;
+		return MS_INIT_FAILED;
 	ms_stream_open_mem(&gfx, gfxdata, gfx_size, 1);
 	ms_stream_open_mem(&hnt, hntdata, hnt_size, 0);
 	ms_stream_open_mem(&snd, snddata, snd_size, 1);

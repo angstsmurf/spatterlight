@@ -130,6 +130,21 @@ enum
 };
 enum { SIZE_BYTE, SIZE_WORD, SIZE_LONG };
 
+/* The game's records of its objects and rooms are 14 bytes each. */
+#define OBJECT_RECORD_SIZE 14
+
+/* The 68000 games (version 5) keep their variables at a4, which points
+   this far into the code. */
+#define A4_OFFSET 0x7000
+
+/* In the dictionary a word ends with a byte that has bit 7 set; these two
+   bytes are markers: a missing word (dict_lookup() stops at the first),
+   and the end of a section. */
+enum { DICT_NO_WORD = 0x81, DICT_SECTION_END = 0x82 };
+
+/* 68000 opcodes the patches write. */
+enum { OP_RTS = 0x4E75, OP_NOP = 0x4E71 };
+
 type8 *effective(type32 ptr);
 type32 pop(void);
 type32 read_reg(int i, int s);
@@ -149,6 +164,8 @@ void command_packet(type32 a1reg);
 void do_line_a(type8 call);
 
 /* emu_items.c */
+/* item_stale: the item windows to ask the game for again. */
+enum { STALE_CARRIED = 1, STALE_ROOM = 2, STALE_BOTH = STALE_CARRIED | STALE_ROOM };
 extern type8 item_stale;
 extern type8 request_code, request_data[16];
 extern type16 request_length;

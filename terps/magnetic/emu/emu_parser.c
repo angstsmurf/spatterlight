@@ -57,11 +57,11 @@ static void dict_lookup(void)
 	longest = 0;		/* 30e2 */
 	set_apostrophe(0);	/* apostroph */
 
-	while ((c = emu_game.separate_dict ? emu_game.dict[doff] : effective(doff)[0]) != 0x81)
+	while ((c = emu_game.separate_dict ? emu_game.dict[doff] : effective(doff)[0]) != DICT_NO_WORD)
 	{
 		if (c >= 0x80)
 		{
-			if (c == 0x82)
+			if (c == DICT_SECTION_END)
 			{
 				flag = matchlen = 0;
 				word = 0;
@@ -263,7 +263,7 @@ static void do_findprop(void)
 		tmp = (type16)read_reg(REG_D0, SIZE_WORD);
 	}
 	tmp &= 0x3fff;
-	write_reg(REG_A0, SIZE_LONG, tmp * 14 + emu_game.properties);
+	write_reg(REG_A0, SIZE_LONG, tmp * OBJECT_RECORD_SIZE + emu_game.properties);
 }
 
 /* A0E1: read a line from the keyboard to (A1), with the status in D1 (0
@@ -415,7 +415,7 @@ static void line_a_search_table(void)
 		else
 		{
 			write_reg(REG_D3, SIZE_WORD, read_reg(REG_D3, SIZE_WORD) + 1);
-			ptr += 0x0e;
+			ptr += OBJECT_RECORD_SIZE;
 			if (l1c)
 			{
 				emu_cpu.cflag = 0xff;
@@ -624,7 +624,7 @@ void do_line_a(type8 call)
 					emu_cpu.cflag = 0xff;
 					break;
 				}
-				ptr -= 0x0e;
+				ptr -= OBJECT_RECORD_SIZE;
 				write_reg(REG_D2, SIZE_WORD, read_reg(REG_D2, SIZE_WORD) - 1);
 			}
 			break;

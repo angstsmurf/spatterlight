@@ -208,7 +208,7 @@ type8 ms_undo(void)
 	if (!undo_have_top || !undo_count)
 		return 0;
 
-	item_stale = 3;
+	item_stale = STALE_BOTH;
 	level = &undo_levels[(undo_first + undo_count - 1) % UNDO_LEVELS];
 	undo_patch(undo_top, level->diff, level->size);
 	memcpy(emu_game.code, undo_top, emu_game.undo_size);

@@ -703,7 +703,7 @@ int main(int argc, char **argv)
 		status = ms_init(o.files[0], o.files[1],
 		                 o.files[2], NULL);
 
-	if (!status)
+	if (status == MS_INIT_FAILED)
 	{
 		fprintf(stderr, "ms_init failed\n");
 		return 1;

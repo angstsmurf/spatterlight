@@ -21,6 +21,12 @@
  * The same is done here, before the front end is asked for a line, and the
  * answers are kept for ms_items() and ms_item_name().
  */
+enum
+{
+	REQUEST_ROOM = 3, REQUEST_CARRIED = 4,
+	REQUEST_FORMAT = 0x22, REQUEST_LIST = 0x26
+};
+
 #define ITEM_LIST_MAX 64
 
 static struct
@@ -30,13 +36,13 @@ static struct
 	char icon[9];
 } item_list[2][ITEM_LIST_MAX];
 static type16 item_count[2] = {0, 0}, item_asked = 0, item_name_length = 0;
-type8 item_stale = 3;
+type8 item_stale = STALE_BOTH;
 static type8 item_step = 0, item_which = 0, item_naming = 0;
 
 void item_reset(void)
 {
 	item_count[0] = item_count[1] = 0;
-	item_stale = 3;
+	item_stale = STALE_BOTH;
 	item_step = 0;
 	item_naming = 0;
 }
@@ -44,9 +50,9 @@ void item_reset(void)
 static type32 object_record(type16 obj)
 {
 	type32 table = emu_game.version == 5 ? native_properties : emu_game.properties;
-	type32 offset = table + 14 * (type32)obj;
+	type32 offset = table + OBJECT_RECORD_SIZE * (type32)obj;
 
-	if (!table || !obj || obj > emu_game.fp_size || offset + 14 > emu_game.mem_size)
+	if (!table || !obj || obj > emu_game.fp_size || offset + OBJECT_RECORD_SIZE > emu_game.mem_size)
 		return 0;
 	return offset;
 }
@@ -101,17 +107,17 @@ static type8 item_request(type8 *data, type16 *length)
 		{
 			if (!item_stale)
 				return 0;
-			item_which = (type8)((item_stale & 1) ? 0 : 1);
+			item_which = (type8)((item_stale & STALE_CARRIED) ? 0 : 1);
 			item_stale &= (type8)~(1 << item_which);
 			item_step = 1;
-			return (type8)(item_which ? 3 : 4);
+			return (type8)(item_which ? REQUEST_ROOM : REQUEST_CARRIED);
 		}
 		if (item_step == 1)
 		{
 			item_count[item_which] = 0;
 			item_asked = 0;
 			item_step = 2;
-			return 0x26;
+			return REQUEST_LIST;
 		}
 		if (item_asked < item_count[item_which])
 		{
@@ -125,7 +131,7 @@ static type8 item_request(type8 *data, type16 *length)
 			*length = 5;
 			item_name_length = 0;
 			item_naming = 1;
-			return 0x22;
+			return REQUEST_FORMAT;
 		}
 		item_step = 0;
 	}
@@ -241,16 +247,16 @@ type8 ms_item_name(type16 item, char *name, type16 size)
 	word = 1;
 	while (i < words_length && section < 6)
 	{
-		if (words[i++] == 0x82)
+		if (words[i++] == DICT_SECTION_END)
 			section++;
 	}
-	for (; i < words_length && words[i] != 0x82; i++)
+	for (; i < words_length && words[i] != DICT_SECTION_END; i++)
 	{
 		type8 c = words[i];
 
 		if (word == item)
 		{
-			if (c == 0x81)
+			if (c == DICT_NO_WORD)
 				return 0;
 			if (length + 1 < size)
 				name[length++] = (char)((c & 0x7f) == '_' ? ' ' : (c & 0x7f));
@@ -310,7 +316,7 @@ void after_load(type8 failed)
 {
 	if (!failed)
 		room_exits_clear();
-	item_stale = 3;
+	item_stale = STALE_BOTH;
 }
 
 /* The game says a side window is out of date: which is 2 for the carried
@@ -319,7 +325,7 @@ void items_changed(type32 which)
 {
 	if (which == 2 || which == 3)
 	{
-		item_stale |= (type8)(which == 2 ? 1 : 2);
+		item_stale |= (type8)(which == 2 ? STALE_CARRIED : STALE_ROOM);
 		ms_itemschanged((type8)(which == 2 ? MS_WINDOW_INVENTORY : MS_WINDOW_ROOM));
 	}
 }

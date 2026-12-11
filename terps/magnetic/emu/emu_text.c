@@ -30,8 +30,8 @@ void char_out(type8 c)
 	c &= 0x7f;
 	if (read_reg(REG_D3, SIZE_BYTE))
 	{
-		if (c == 0x5f || c == 0x40)
-			c = 0x20;
+		if (c == '_' || c == '@')
+			c = ' ';
 		if (emu_game.version >= 4)
 			item_name_char(c);
 		if ((c >= 'a') && (c <= 'z'))
@@ -40,21 +40,21 @@ void char_out(type8 c)
 			ms_statuschar(c);
 		return;
 	}
-	if (c == 0x5e)
-		c = 0x0a;
-	if (c == 0x40)
+	if (c == '^')
+		c = '\n';
+	if (c == '@')
 	{
 		if (read_reg(REG_D2, SIZE_BYTE))
 			return;
 		else
-			c = 0x73;
+			c = 's';
 	}
-	if (emu_game.version < 3 && c == 0x7e)
+	if (emu_game.version < 3 && c == '~')
 	{
-		lastchar = 0x7e;
-		c = 0x0a;
+		lastchar = '~';
+		c = '\n';
 	}
-	if (((c > 0x40) && (c < 0x5b)) || ((c > 0x60) && (c < 0x7b)))
+	if (((c >= 'A') && (c <= 'Z')) || ((c >= 'a') && (c <= 'z')))
 	{
 		if (big)
 		{
@@ -62,26 +62,26 @@ void char_out(type8 c)
 			big = 0;
 		}
 		if (period)
-			char_out(0x20);
+			char_out(' ');
 	}
 	period = 0;
 	if (emu_game.version < 4)
 	{
-		if ((c == 0x2e) || (c == 0x3f) || (c == 0x21) || (c == 0x0a))
+		if ((c == '.') || (c == '?') || (c == '!') || (c == '\n'))
 			big = 1;
-		else if (c == 0x22)
+		else if (c == '"')
 			big = 0;
 	}
 	else
 	{
-		if ((c == 0x20) && (lastchar == 0x0a))
+		if ((c == ' ') && (lastchar == '\n'))
 			return;
-		if ((c == 0x2e) || (c == 0x3f) || (c == 0x21) || (c == 0x0a))
+		if ((c == '.') || (c == '?') || (c == '!') || (c == '\n'))
 			big = 1;
-		else if (c == 0x22)
+		else if (c == '"')
 			big = 0;
 	}
-	if (((c == 0x20) || (c == 0x0a)) && (c == lastchar))
+	if (((c == ' ') || (c == '\n')) && (c == lastchar))
 		return;
 	if (emu_game.version < 3)
 	{
@@ -90,7 +90,7 @@ void char_out(type8 c)
 			pipe = 0;
 			return;
 		}
-		if (c == 0x7c)
+		if (c == '|')
 		{
 			pipe = 1;
 			return;
@@ -98,17 +98,17 @@ void char_out(type8 c)
 	}
 	else
 	{
-		if (c == 0x7e)
+		if (c == '~')
 		{
-			c = 0x0a;
-			if (lastchar != 0x0a)
-				char_out(0x0a);
+			c = '\n';
+			if (lastchar != '\n')
+				char_out('\n');
 		}
 	}
 	lastchar = c;
-	if (c == 0x5f)
-		c = 0x20;
-	if ((c == 0x2e) || (c == 0x2c) || (c == 0x3b) || (c == 0x3a) || (c == 0x21) || (c == 0x3f))
+	if (c == '_')
+		c = ' ';
+	if ((c == '.') || (c == ',') || (c == ';') || (c == ':') || (c == '!') || (c == '?'))
 		period = 1;
 	ms_putchar(c);
 }
