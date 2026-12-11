@@ -26,17 +26,33 @@
 
 /* Sub-image table for the 63 procedurally assembled forest locations
    (rooms 11–73). Each forest room is described by a variable-length
-   sequence of image indices; see draw_sherwood(). */
-static uint8_t *forest_images = NULL;
+   sequence of image indices; see DrawSherwood(). */
+static uint8_t *ForestImages = NULL;
 
 /* The frame of whichever animation is running: 1-11 for the lightning,
    0-63 (the scroll offset) for the waterfalls */
-static int animation_frame = 0;
+static int AnimationFrame = 0;
 
 #define WATERFALL_ANIMATION_RATE 15
+#define WATERFALL_HEIGHT 64 /* Pixels: 8 character lines */
 /* Rooms 11-73 are the procedurally assembled forest; they have no stored
    images. */
 #define NUM_FOREST_ROOMS 63
+/* Rooms 11-71 also share one description; 72 and 73 have their own. */
+#define NUM_SHARED_FOREST_DESCRIPTIONS 61
+/* Room descriptions stored in the file: rooms 0-10 and 72-93 */
+#define NUM_STORED_ROOM_DESCRIPTIONS 33
+/* The forest sub-image table is this long */
+#define FOREST_IMAGES_LENGTH 555
+
+/* The lightning runs frames 1 to LIGHTNING_LAST_FRAME. After
+   LIGHTNING_PAUSE_FRAME it holds for LIGHTNING_PAUSE_MS, after the others
+   for LIGHTNING_FRAME_MS. */
+#define LIGHTNING_FIRST_FRAME_MS 15
+#define LIGHTNING_FRAME_MS 40
+#define LIGHTNING_PAUSE_MS 700
+#define LIGHTNING_PAUSE_FRAME 3
+#define LIGHTNING_LAST_FRAME 11
 
 enum {
     ROOM_BEDROOM = 7, /* The one with the treasure chest */
@@ -58,7 +74,23 @@ enum {
     ITEM_HORSE_AND_CART = 77,
 };
 
-static void animate_lightning(int stage);
+enum {
+    IMAGE_GREGORY_CART = 3, /* On top of IMAGE_CART_BASE */
+    IMAGE_SERF_CART = 12, /* The serf's and the horse's cart, on top of IMAGE_CART_BASE */
+    IMAGE_CART_BASE = 15,
+    IMAGE_CAMPFIRE = 36,
+    IMAGE_OPEN_CHEST = 70,
+    IMAGE_STONE_CIRCLE = 77,
+};
+
+/* SherwoodAction codes */
+enum {
+    SHERWOOD_LIGHTNING = 0,
+    SHERWOOD_HERNE = 1,
+    SHERWOOD_CLIMB_TREE = 2,
+};
+
+static void AnimateLightning(int stage);
 
 /* Handle game-specific scripted actions triggered by the action table.
    0 = lightning flash at the stone circle (palette-swap animation loop),
@@ -69,27 +101,27 @@ void SherwoodAction(int p)
     event_t ev;
 
     switch (p) {
-    case 0:
-        /* Lightning flash: run 11 frames of palette-swap animation,
+    case SHERWOOD_LIGHTNING:
+        /* Lightning flash: run the frames of palette-swap animation,
            blocking until the sequence completes */
-        animation_frame = 1;
-        glk_request_timer_events(15);
+        AnimationFrame = 1;
+        glk_request_timer_events(LIGHTNING_FIRST_FRAME_MS);
 
-        while (animation_frame < 11) {
+        while (AnimationFrame < LIGHTNING_LAST_FRAME) {
             glk_select(&ev);
             if (ev.type == evtype_Timer) {
-                animation_frame++;
-                animate_lightning(animation_frame);
+                AnimationFrame++;
+                AnimateLightning(AnimationFrame);
             }
         }
         break;
-    case 1:
+    case SHERWOOD_HERNE:
         /* Herne the Hunter close-up, then place him at the waterfall cave */
         ShowCloseupWith(0, CLOSEUP_NEWLINE_BEFORE | CLOSEUP_NEWLINE_AFTER);
         Items[ITEM_HERNE].Location = ROOM_HERNES_CAVE;
         Look();
         break;
-    case 2:
+    case SHERWOOD_CLIMB_TREE:
         /* Climb a tree: remember current forest location so we can
            return when the player climbs back down */
         SavedRoom = MyLoc;
@@ -109,12 +141,12 @@ static int IsForestLocation(void) { return (MyLoc >= FIRST_FOREST_ROOM && MyLoc 
 #define BUSHES 1 /* 5 sub-images placed side by side */
 
 /* Assemble and draw a procedural forest image for the given location.
-   The forest_images table stores a variable-length record per forest room.
+   The ForestImages table stores a variable-length record per forest room.
    Bit 7 of the first byte distinguishes BUSHES (set) from TREES (clear).
    TREES records have 10 or 11 sub-image indices (trees only vs. trees with
    a path); BUSHES records always have 5. Sub-images are positioned on a
    fixed grid for TREES, or packed left-to-right for BUSHES. */
-static void draw_sherwood(int loc)
+static void DrawSherwood(int loc)
 {
     if (Graphics)
         glk_window_clear(Graphics);
@@ -123,7 +155,7 @@ static void draw_sherwood(int loc)
     /* Skip past preceding rooms' records to reach the one for loc */
     for (int i = 0; i < loc - FIRST_FOREST_ROOM; i++) {
         int skip = 5; /* BUSHES: 5 sub-images */
-        if (forest_images[subimage_index] < 128)
+        if (ForestImages[subimage_index] < 128)
             skip = 11; /* TREES: 10 or 11 (skip the maximum) */
         subimage_index += skip;
     }
@@ -131,10 +163,10 @@ static void draw_sherwood(int loc)
     int forest_type = TREES;
     int subimages;
 
-    if (forest_images[subimage_index] >= 128) {
+    if (ForestImages[subimage_index] >= 128) {
         forest_type = BUSHES;
         subimages = 5;
-    } else if (forest_images[subimage_index + 10] == 0xff) {
+    } else if (ForestImages[subimage_index + 10] == 0xff) {
         subimages = 10; /* Trees only, no path */
     } else {
         subimages = 11; /* Trees with a forward path */
@@ -162,7 +194,7 @@ static void draw_sherwood(int loc)
             }
         }
 
-        image_number = forest_images[subimage_index++] & 127;
+        image_number = ForestImages[subimage_index++] & 127;
 
         DrawPictureAtPos(image_number, xpos, ypos, 0);
 
@@ -180,19 +212,19 @@ static void draw_sherwood(int loc)
    imagebuffer) so the source pattern stays constant across frames.
    In room 86 it is blue water on white; seen from inside the cave
    (room 79) a single column at the right edge, white on blue. */
-static void animate_waterfall(int first_col, int cols, int first_line,
+static void AnimateWaterfall(int first_col, int cols, int first_line,
     int stage, int water_colour, int background_colour)
 {
     int top = first_line * 8;
-    RectFill(first_col * 8, top, cols * 8, 64, background_colour);
-    for (int line = first_line; line < first_line + 8; line++) {
+    RectFill(first_col * 8, top, cols * 8, WATERFALL_HEIGHT, background_colour);
+    for (int line = first_line; line < first_line + WATERFALL_HEIGHT / 8; line++) {
         for (int col = first_col; col < first_col + cols; col++) {
             for (int i = 0; i < 8; i++) {
                 for (int j = 0; j < 8; j++) {
                     if (PixelSet(layout[col + line * IRMAK_IMGWIDTH][i], j)) {
                         int ypos = line * 8 + i + stage;
-                        if (ypos > top + 63)
-                            ypos = ypos - 64;
+                        if (ypos >= top + WATERFALL_HEIGHT)
+                            ypos -= WATERFALL_HEIGHT;
                         PutPixel(col * 8 + j, ypos, water_colour);
                     }
                 }
@@ -201,7 +233,7 @@ static void animate_waterfall(int first_col, int cols, int first_line,
     }
 }
 
-static void swap_palette_entries(int a, int b)
+static void SwapPaletteEntries(int a, int b)
 {
     glui32 temp = pal[a];
     pal[a] = pal[b];
@@ -210,30 +242,30 @@ static void swap_palette_entries(int a, int b)
 
 /* Draw one frame of the flash animation at the stone circle. Each
    call swaps blue/yellow palette entries (platform-dependent colours)
-   and redraws image 77, creating a strobe effect. Stage 3 holds a long
+   and redraws the stone circle, creating a strobe effect. Stage 3 holds a long
    pause (700 ms) for dramatic effect; stage 11 ends the sequence. */
-static void animate_lightning(int stage)
+static void AnimateLightning(int stage)
 {
     if (palchosen == C64B) {
-        swap_palette_entries(6, 7);
+        SwapPaletteEntries(6, 7);
     } else {
-        swap_palette_entries(1, 14);
-        swap_palette_entries(9, 6);
+        SwapPaletteEntries(1, 14);
+        SwapPaletteEntries(9, 6);
     }
-    DrawPictureNumber(77, 0);
-    SetLastImage(77);
-    if (stage == 11) {
+    DrawPictureNumber(IMAGE_STONE_CIRCLE, 0);
+    SetLastImage(IMAGE_STONE_CIRCLE);
+    if (stage == LIGHTNING_LAST_FRAME) {
         glk_request_timer_events(0);
-    } else if (stage == 3) {
-        glk_request_timer_events(700);
+    } else if (stage == LIGHTNING_PAUSE_FRAME) {
+        glk_request_timer_events(LIGHTNING_PAUSE_MS);
     } else {
-        glk_request_timer_events(40);
+        glk_request_timer_events(LIGHTNING_FRAME_MS);
     }
 }
 
 /* Draw the graphics for the current room. Non-forest rooms use their
    stored image index plus item overlays. Forest rooms (11–73) are
-   assembled procedurally via draw_sherwood, with additional overlays
+   assembled procedurally via DrawSherwood, with additional overlays
    for NPCs and the campfire. Also handles the tree-climbing rooms
    (82/93) and starts waterfall animation timers for rooms 86 and 79. */
 void RobinOfSherwoodLook(void)
@@ -260,21 +292,21 @@ void RobinOfSherwoodLook(void)
                 Items[i].Location = SavedRoom;
     /* Open treasure chest overlay in the left bedroom */
     if (MyLoc == ROOM_BEDROOM && Items[ITEM_OPEN_CHEST].Location == ROOM_BEDROOM)
-        DrawImage(70);
+        DrawImage(IMAGE_OPEN_CHEST);
     if (IsForestLocation()) {
         OpenGraphicsWindow();
-        draw_sherwood(MyLoc);
+        DrawSherwood(MyLoc);
 
         if (Items[ITEM_GREGORY_AND_CART].Location == MyLoc) {
-            DrawImage(15);
-            DrawImage(3);
+            DrawImage(IMAGE_CART_BASE);
+            DrawImage(IMAGE_GREGORY_CART);
         }
         if (Items[ITEM_SERF_AND_CART].Location == MyLoc || Items[ITEM_HORSE_AND_CART].Location == MyLoc) {
-            DrawImage(15);
-            DrawImage(12);
+            DrawImage(IMAGE_CART_BASE);
+            DrawImage(IMAGE_SERF_CART);
         }
         if (MyLoc == ROOM_OUTLAWS_CAMP) {
-            DrawImage(36); /* Campfire */
+            DrawImage(IMAGE_CAMPFIRE);
         }
     }
 
@@ -284,32 +316,54 @@ void RobinOfSherwoodLook(void)
     }
 }
 
-/* Timer callback for Robin of Sherwood animations. animation_frame cycles
+/* Where the waterfall is, in characters: at the waterfall, and seen from
+   inside Herne's cave */
+#define WATERFALL_COL 11
+#define WATERFALL_COLS 6
+#define WATERFALL_LINE 2
+#define CAVE_WATERFALL_COL 31
+#define CAVE_WATERFALL_COLS 1
+#define CAVE_WATERFALL_LINE 3
+
+/* Timer callback for Robin of Sherwood animations. AnimationFrame cycles
    0–63 as the vertical scroll offset for waterfalls. Room 84 (stone
    circle) keeps the timer alive without drawing — the lightning animation
    uses the same timer and would be cancelled if we stopped it here. */
 void UpdateRobinOfSherwoodAnimations(void)
 {
-    animation_frame++;
-    if (animation_frame > 63)
-        animation_frame = 0;
+    AnimationFrame++;
+    if (AnimationFrame >= WATERFALL_HEIGHT)
+        AnimationFrame = 0;
     if (MyLoc == ROOM_WATERFALL || MyLoc == ROOM_HERNES_CAVE || MyLoc == ROOM_STONE_CIRCLE) {
         if (MyLoc == ROOM_WATERFALL) {
-            animate_waterfall(11, 6, 2, animation_frame, BlueColour(), WhiteColour());
+            AnimateWaterfall(WATERFALL_COL, WATERFALL_COLS, WATERFALL_LINE,
+                AnimationFrame, BlueColour(), WhiteColour());
         } else if (MyLoc == ROOM_HERNES_CAVE) {
-            animate_waterfall(31, 1, 3, animation_frame, WhiteColour(), BlueColour());
+            AnimateWaterfall(CAVE_WATERFALL_COL, CAVE_WATERFALL_COLS, CAVE_WATERFALL_LINE,
+                AnimationFrame, WhiteColour(), BlueColour());
         }
     } else {
         glk_request_timer_events(0);
     }
 }
 
+/* Where the data that is not in the Scott Adams format starts, from the
+   file's baseline */
+typedef struct {
+    int room_images;
+    int room_descriptions;
+    int forest_images;
+} SherwoodDataOffsets;
+
+static const SherwoodDataOffsets zx_offsets = { 0x3d99, 0x5b7e, 0x3b6e };
+static const SherwoodDataOffsets c64_offsets = { 0x1ffd, 0x402e, 0x2300 };
+
 /* Room image indices: one byte per room. Forest rooms (11–73) are
-   skipped because they use the procedural draw_sherwood() instead of
+   skipped because they use the procedural DrawSherwood() instead of
    a single image. */
-static int LoadSherwoodRoomImages(int c64)
+static int LoadSherwoodRoomImages(const SherwoodDataOffsets *offsets)
 {
-    int offset = file_baseline_offset + ((c64 == 1) ? 0x1ffd : 0x3d99);
+    int offset = file_baseline_offset + offsets->room_images;
 
     uint8_t *ptr= SeekToPos(offset);
 
@@ -337,12 +391,12 @@ static int LoadSherwoodRoomImages(int c64)
    the same hardcoded description. The first letter of each
    decompressed description is lowercased because the engine prepends
    "You are ". */
-static int LoadSherwoodRoomDescs(int c64)
+static int LoadSherwoodRoomDescs(const SherwoodDataOffsets *offsets)
 {
     int ct = 0;
     Room *rp = Rooms;
 
-    int offset = file_baseline_offset + ((c64 == 1) ? 0x402e : 0x5b7e);
+    int offset = file_baseline_offset + offsets->room_descriptions;
 
     uint8_t *ptr = SeekToPos(offset);
     if (ptr == NULL)
@@ -354,18 +408,18 @@ static int LoadSherwoodRoomDescs(int c64)
             return 0;
         *(rp->Text) = tolower(*(rp->Text));
         ct++;
-        if (ct == 11) {
+        if (ct == FIRST_FOREST_ROOM) {
             /* Rooms 11-71 share one description; the stored texts go
                on with room 72. Each gets its own copy, as FreeDatabase
                frees every room text. */
             static const char forest[] = "in Sherwood Forest";
-            for (int i = 0; i < 61; i++) {
+            for (int i = 0; i < NUM_SHARED_FOREST_DESCRIPTIONS; i++) {
                 rp++;
                 rp->Text = MemStrndup(forest, sizeof forest - 1);
             }
         }
         rp++;
-    } while (ct < 33);
+    } while (ct < NUM_STORED_ROOM_DESCRIPTIONS);
     return 1;
 }
 
@@ -451,20 +505,19 @@ static void MapSherwoodSysMessages(int c64)
 
 /* Forest sub-image table: 555 bytes of packed sub-image indices
    describing the composition of each forest room (rooms 11–73).
-   See draw_sherwood(). */
-static void LoadForestImages(int c64)
+   See DrawSherwood(). */
+static void LoadForestImages(const SherwoodDataOffsets *offsets)
 {
-    int offset = file_baseline_offset + ((c64 == 1) ? 0x2300 : 0x3b6e);
+    int offset = file_baseline_offset + offsets->forest_images;
 
     uint8_t *ptr = SeekToPos(offset);
     if (ptr == NULL)
         return;
 
-    int cells = 555;
-    forest_images = MemAlloc(cells);
+    ForestImages = MemAlloc(FOREST_IMAGES_LENGTH);
 
-    for (int i = 0; i < cells; i++)
-        forest_images[i] = *(ptr++);
+    for (int i = 0; i < FOREST_IMAGES_LENGTH; i++)
+        ForestImages[i] = *(ptr++);
 }
 
 /* Load extra data that Robin of Sherwood stores outside the standard
@@ -473,8 +526,10 @@ static void LoadForestImages(int c64)
    table. All offsets are platform-dependent (C64 vs Spectrum). */
 void LoadExtraSherwoodData(int c64)
 {
-    if (!LoadSherwoodRoomImages(c64) || !LoadSherwoodRoomDescs(c64))
+    const SherwoodDataOffsets *offsets = (c64 == 1) ? &c64_offsets : &zx_offsets;
+
+    if (!LoadSherwoodRoomImages(offsets) || !LoadSherwoodRoomDescs(offsets))
         return;
     MapSherwoodSysMessages(c64);
-    LoadForestImages(c64);
+    LoadForestImages(offsets);
 }
