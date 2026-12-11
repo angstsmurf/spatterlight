@@ -30,6 +30,10 @@
 #include "scott.h"
 #include "scott_display.h"
 #include "irmak.h"
+#include "detect_game.h"
+#include "randomness.h"
+#include "scott_actions.h"
+#include "us_display.h"
 
 #include "rtpi_graphics.h"
 
@@ -570,4 +574,147 @@ void DrawRTPIFromMem(void) {
             y += 8;
         }
     }
+}
+
+/* Rooms and items that the overlays and darkness depend on */
+enum {
+    RTPI_ROOM_SEA = 11,
+    RTPI_ROOM_UNDERSEA = 12,
+    RTPI_ROOM_UNDER_DOCK = 22, /* On beam under dock */
+    RTPI_ITEM_DOCK_EAST = 26,
+    RTPI_ITEM_DOCK_UNDERSIDE = 27,
+    RTPI_ITEM_BOAT_WEST = 28,
+    RTPI_ITEM_DOCK = 32, /* DESTROYED at night */
+};
+
+/* At sea at night, with the floodlights off or their battery flat, it
+   really is dark */
+int RTPIIsDark(void)
+{
+    return Items[RTPI_ITEM_DOCK].Location == DESTROYED && (!TestBitFlag(29) || CurrentCounter <= 0);
+}
+
+/* The layers drawn on top of the room picture */
+void DrawRTPIOverlays(void)
+{
+    /* Dock scene uses layered compositing: underside of dock,
+       then beam overlays, and nighttime sea/boat variants. */
+    if (MyLoc == RTPI_ROOM_UNDER_DOCK) {
+        DrawUSRoomObject(27); /* Draw underside of dock when under the dock */
+        DrawUSRoom(31);       /* Draw low beam (on top of underside of dock) */
+    } else if (MyLoc == RTPI_ROOM_SEA) {
+        if (erkyrath_random() % 2 == 1) {
+            /* If a random chance of 1 in 2 succeeds, randomly draw one
+               of two fish images (but not if it would end up on top of
+               the boat or dock) */
+            int fish = 33 + erkyrath_random() % 2;
+            if (!(fish == 34 && Items[RTPI_ITEM_BOAT_WEST].Location == MyLoc) &&
+                !(fish == 33 && Items[RTPI_ITEM_DOCK_EAST].Location == MyLoc)) {
+                DrawUSRoom(fish);
+            }
+        }
+        if (Items[RTPI_ITEM_DOCK].Location == DESTROYED) {
+            DrawUSRoom(29);       /* Draw sea at night */
+            if (Items[RTPI_ITEM_BOAT_WEST].Location == MyLoc) {
+                DrawUSRoom(32);   /* Boat to the west at night */
+            }
+        } else if (Items[RTPI_ITEM_DOCK_UNDERSIDE].Location == MyLoc) {
+            /* Draw high beam */
+            DrawUSRoom(30);
+        }
+    } else if (MyLoc == RTPI_ROOM_UNDERSEA) {
+        /* If a random chance of 1 in 2 succeeds, randomly draw one of
+           three fish images */
+        if (erkyrath_random() % 2 == 1) {
+            DrawUSRoom(35 + erkyrath_random() % 3);
+        }
+    }
+
+    /* If it is night and we are out of battery, just make the image
+       black by clearing the VDP */
+    if (RTPIIsDark())
+        ClearVDP();
+}
+
+#define RTPI_TITLE_LINES 24
+#define BLANK_LINE_MARK 99
+
+/* Split the title text into RTPI_TITLE_LINES newline-terminated lines,
+   leading spaces stripped. Returns 0 (and leaves nothing allocated) if
+   the text has fewer lines than that. */
+static int GetRTPILines(const char *text, char *lines[RTPI_TITLE_LINES])
+{
+    int lineidx = 0;
+    int pos = 0;
+    while (lineidx < RTPI_TITLE_LINES && text[pos] != '\0') {
+        /* Skip leading spaces */
+        while (text[pos] == ' ') {
+            pos++;
+        }
+        int start = pos;
+        while (text[pos] != '\n' && text[pos] != '\r' && text[pos] != '\0') {
+            pos++;
+        }
+        int linelen = pos - start;
+        if (text[pos] != '\0')
+            pos++;
+        lines[lineidx] = MemAlloc(linelen + 2);
+        memcpy(lines[lineidx], text + start, linelen);
+        lines[lineidx][linelen] = '\n';
+        lines[lineidx][linelen + 1] = '\0';
+        lineidx++;
+    }
+
+    if (lineidx < RTPI_TITLE_LINES) {
+        for (int j = 0; j < lineidx; j++) {
+            free(lines[j]);
+        }
+        return 0;
+    }
+    return 1;
+}
+
+/* Open the text window that the title text goes in, below the picture */
+void InitRTPITitle(void)
+{
+    if (!title_screen)
+        return;
+    Graphics = FindGlkWindowWithRock(GLK_GRAPHICS_ROCK);
+    if (!Graphics)
+        return;
+    Bottom = FindGlkWindowWithRock(GLK_BUFFER_ROCK);
+    if (Bottom)
+        glk_window_close(Bottom, NULL);
+    glk_stylehint_set(wintype_TextBuffer, style_User2, stylehint_Justification, stylehint_just_Centered);
+    Bottom = glk_window_open(Graphics, winmethod_Below | winmethod_Proportional, 50, wintype_TextBuffer, GLK_BUFFER_ROCK);
+}
+
+/* Show the title text page by page, calling wait_for_key between them */
+void ShowRTPITitle(void (*wait_for_key)(void))
+{
+    /* The order the title lines are shown in; BLANK_LINE_MARK is a
+       "wait for a key, then clear the window" page break. */
+    static const uint8_t order[RTPI_TITLE_LINES] =
+    { 1, 2, 4, 3, 5, 8, 9, 11, 12, 14, 0, BLANK_LINE_MARK, 13, 15, 17, 19, 0,
+      BLANK_LINE_MARK, 18, 20, 21, 23, 22, 0 };
+
+    glk_stream_set_current(glk_window_get_stream(Bottom));
+    char *lines[RTPI_TITLE_LINES];
+    int ok = GetRTPILines(title_screen, lines);
+    free(title_screen);
+    title_screen = NULL;
+    if (!ok)
+        return;
+    glk_set_style(style_User2);
+    for (int i = 0; i < RTPI_TITLE_LINES; i++) {
+        if (order[i] == BLANK_LINE_MARK) {
+            wait_for_key();
+            glk_window_clear(Bottom);
+        } else {
+            Output(lines[order[i]]);
+        }
+    }
+    glk_set_style(style_Normal);
+    for (int i = 0; i < RTPI_TITLE_LINES; i++)
+        free(lines[i]);
 }

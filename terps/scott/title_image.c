@@ -18,6 +18,7 @@
 #include "apple2draw.h"
 #include "decompressz80.h"
 #include "glk.h"
+#include "rtpi_graphics.h"
 #include "us_display.h"
 #include "sagagraphics.h"
 #include "vector_common.h"
@@ -176,84 +177,8 @@ void DrawZXTitleImage(void)
     ZXLoadingScreen = NULL;
 }
 
-#define RTPI_TITLE_LINES 24
-#define RTPI_TITLE_COLS 40
-#define BLANK_LINE_MARK 99
-
-/* Split the title text into RTPI_TITLE_LINES newline-terminated lines,
-   leading spaces stripped. Returns 0 (and leaves nothing allocated) if
-   the text has fewer lines than that. */
-static int GetRTPILines(const char *text, char *lines[RTPI_TITLE_LINES]) {
-    int lineidx = 0;
-    int pos = 0;
-    while (lineidx < RTPI_TITLE_LINES && text[pos] != '\0') {
-        /* Skip leading spaces */
-        while (text[pos] == ' ') {
-            pos++;
-        }
-        int start = pos;
-        while (text[pos] != '\n' && text[pos] != '\r' && text[pos] != '\0') {
-            pos++;
-        }
-        int linelen = pos - start;
-        if (text[pos] != '\0')
-            pos++;
-        lines[lineidx] = MemAlloc(linelen + 2);
-        memcpy(lines[lineidx], text + start, linelen);
-        lines[lineidx][linelen] = '\n';
-        lines[lineidx][linelen + 1] = '\0';
-        lineidx++;
-    }
-
-    if (lineidx < RTPI_TITLE_LINES) {
-        for (int j = 0; j < lineidx; j++) {
-            free(lines[j]);
-        }
-        return 0;
-    }
-    return 1;
-}
-
-static void InitRTPITitle(void) {
-    if (!title_screen)
-        return;
-    Graphics = FindGlkWindowWithRock(GLK_GRAPHICS_ROCK);
-    if (!Graphics)
-        return;
-    Bottom = FindGlkWindowWithRock(GLK_BUFFER_ROCK);
-    if (Bottom)
-        glk_window_close(Bottom, NULL);
-    glk_stylehint_set(wintype_TextBuffer, style_User2, stylehint_Justification, stylehint_just_Centered);
-    Bottom = glk_window_open(Graphics, winmethod_Below | winmethod_Proportional, 50, wintype_TextBuffer, GLK_BUFFER_ROCK);
-}
-
-static void RTPITitle(void) {
-    /* The order the title lines are shown in; BLANK_LINE_MARK is a
-       "wait for a key, then clear the window" page break. */
-    static const uint8_t order[RTPI_TITLE_LINES] =
-    { 1, 2, 4, 3, 5, 8, 9, 11, 12, 14, 0, BLANK_LINE_MARK, 13, 15, 17, 19, 0,
-      BLANK_LINE_MARK, 18, 20, 21, 23, 22, 0 };
-
-    glk_stream_set_current(glk_window_get_stream(Bottom));
-    char *lines[RTPI_TITLE_LINES];
-    int ok = GetRTPILines(title_screen, lines);
-    free(title_screen);
-    title_screen = NULL;
-    if (!ok)
-        return;
-    glk_set_style(style_User2);
-    for (int i = 0; i < RTPI_TITLE_LINES; i++) {
-        if (order[i] == BLANK_LINE_MARK) {
-            WaitForKeyOnTitleScreen();
-            glk_window_clear(Bottom);
-        } else {
-            Output(lines[order[i]]);
-        }
-    }
-    glk_set_style(style_Normal);
-    for (int i = 0; i < RTPI_TITLE_LINES; i++)
-        free(lines[i]);
-}
+/* The width of the TI-99/4A title screen */
+#define TITLE_GRID_COLS 40
 
 void DrawTitleImageScott(void)
 {
@@ -265,7 +190,8 @@ void DrawTitleImageScott(void)
     glui32 background_color = no_color;
     OpenTitleWindows(&background_color);
 
-    InitRTPITitle();
+    if (CurrentGame == RETURN_TO_PIRATES_ISLE)
+        InitRTPITitle();
 
     if (background_color != no_color) {
         glk_window_set_background_color(Graphics, background_color);
@@ -277,9 +203,8 @@ void DrawTitleImageScott(void)
     if (DrawUSRoom(99)) {
         DrawUSTitle();
 
-        if (CurrentGame == RETURN_TO_PIRATES_ISLE) {
-            RTPITitle();
-        }
+        if (CurrentGame == RETURN_TO_PIRATES_ISLE)
+            ShowRTPITitle(WaitForKeyOnTitleScreen);
 
         WaitForKeyOnTitleScreen();
     }
@@ -325,12 +250,12 @@ void PrintTitleScreenGrid(void)
 
     /* If the screen size is too small to fit the entire text,
        just flush the text to the buffer window and be done with it. */
-    if (width < RTPI_TITLE_COLS || height < rows + 2) {
+    if (width < TITLE_GRID_COLS || height < rows + 2) {
         glk_window_close(titlewin, NULL);
         PrintTitleScreenBuffer();
         return;
     }
-    int offset = (width - RTPI_TITLE_COLS) / 2;
+    int offset = (width - TITLE_GRID_COLS) / 2;
     int pos = 0;
     for (glui32 i = 1; i <= rows; i++) {
         glk_window_move_cursor(titlewin, offset, i);

@@ -102,14 +102,6 @@ enum {
 
     VOODOO_ROOM_CHIMNEY = 14,
     VOODOO_ITEM_BOARDS = 45,
-
-    RTPI_ROOM_SEA = 11,
-    RTPI_ROOM_UNDERSEA = 12,
-    RTPI_ROOM_UNDER_DOCK = 22, /* On beam under dock */
-    RTPI_ITEM_DOCK_EAST = 26,
-    RTPI_ITEM_DOCK_UNDERSIDE = 27,
-    RTPI_ITEM_BOAT_WEST = 28,
-    RTPI_ITEM_DOCK = 32, /* DESTROYED at night */
 };
 
 /* Whether an image of this use can be shown where an image of the wanted
@@ -129,13 +121,6 @@ static USImage *FindUSImage(USImageType usage, int index)
         if (image->index == index && ImageServesAs(image->usage, usage))
             return image;
     return NULL;
-}
-
-/* Return to Pirate's Isle: at sea at night, with the floodlights off or
-   their battery flat, it really is dark */
-static int RTPIIsDark(void)
-{
-    return Items[RTPI_ITEM_DOCK].Location == DESTROYED && (!TestBitFlag(29) || CurrentCounter <= 0);
 }
 
 /* Draw images for all items the player is currently carrying.
@@ -257,44 +242,7 @@ static void DrawGameSpecificOverlays(void)
                 DrawUSRoomObject(80);
             break;
         case RETURN_TO_PIRATES_ISLE:
-            /* Dock scene uses layered compositing: underside of dock,
-               then beam overlays, and nighttime sea/boat variants. */
-            if (MyLoc == RTPI_ROOM_UNDER_DOCK) {
-                DrawUSRoomObject(27); /* Draw underside of dock when under the dock */
-                DrawUSRoom(31);       /* Draw low beam (on top of underside of dock) */
-            } else if (MyLoc == RTPI_ROOM_SEA) {
-                if (erkyrath_random() % 2 == 1) {
-                    /* If a random chance of 1 in 2 succeeds, randomly draw one
-                       of two fish images (but not if it would end up on top of
-                       the boat or dock) */
-                    int fish = 33 + erkyrath_random() % 2;
-                    if (!(fish == 34 && Items[RTPI_ITEM_BOAT_WEST].Location == MyLoc) &&
-                        !(fish == 33 && Items[RTPI_ITEM_DOCK_EAST].Location == MyLoc)) {
-                        DrawUSRoom(fish);
-                    }
-                }
-                if (Items[RTPI_ITEM_DOCK].Location == DESTROYED) {
-                    DrawUSRoom(29);       /* Draw sea at night */
-                    if (Items[RTPI_ITEM_BOAT_WEST].Location == MyLoc) {
-                        DrawUSRoom(32);   /* Boat to the west at night */
-                    }
-                } else if (Items[RTPI_ITEM_DOCK_UNDERSIDE].Location == MyLoc) {
-                    /* Draw high beam */
-                    DrawUSRoom(30);
-                }
-            } else if (MyLoc == RTPI_ROOM_UNDERSEA) {
-                /* If a random chance of 1 in 2 succeeds, randomly draw one of
-                   three fish images */
-                if (erkyrath_random() % 2 == 1) {
-                    DrawUSRoom(35 + erkyrath_random() % 3);
-                }
-            }
-
-            /* If it is night and we are out of battery, just make the image
-               black by clearing the VDP */
-            if (RTPIIsDark())
-                ClearVDP();
-
+            DrawRTPIOverlays();
             break;
         default:
             break;

@@ -26,6 +26,10 @@ int DrawFuzzyRTPIImage(USImage *image);
 void DrawRTPIFromMem(void);
 void ClearVDP(void);
 void SetupRTPIColors(void);
+int RTPIIsDark(void);
+void DrawRTPIOverlays(void);
+void InitRTPITitle(void);
+void ShowRTPITitle(void (*wait_for_key)(void));
 
 /* The 52-entry tile font, which the loader reads from the CPU ROM (c.bin) */
 #define NUM_RTPI_TILES 52

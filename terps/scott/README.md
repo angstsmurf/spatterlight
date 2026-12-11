@@ -82,7 +82,7 @@ interpreters and are outside this folder: `terps/c64diskimage`, `terps/unp64`,
 | `vector_common.c`, `vector_oplist.h` | What the two vector renderers share, and the hooks the tests use |
 | `sagadraw.c` | Setup of the UK tile pictures, drawn by `terps/aiukgraphics` |
 | `line_drawing.c` | The UK vector pictures (`HowarthPictures`) and their flood fill |
-| `rtpi_graphics.c` | The pictures of Return to Pirate's Isle |
+| `rtpi_graphics.c` | The pictures of Return to Pirate's Isle, their overlays, and its title text |
 
 `NOTES_howarth_vector.md` and `NOTES_rtpi.md` document two of the formats.
 The decoders shared with the Plus and TaylorMade interpreters are in
