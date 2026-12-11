@@ -23,6 +23,7 @@
 
 
 #include <stdio.h>
+#include <stdlib.h>
 
 #include "glk.h"
 #include "sagagraphics.h"
@@ -152,8 +153,19 @@ typedef struct {
 static const HulkImageTables hulk_tables_c64 = { 0x22cd, 0x2731, 0x2761, 0x2781, -0x7ff };
 static const HulkImageTables hulk_tables_zx = { 0x26db, 0x2798, 0x27bc, 0x276e, 0x441b };
 
+/* Version 0 (Hulk) numbers its pictures in four ranges, one for each
+   of its tables. The item pictures also have a table of x coordinates
+   and one of y coordinates, one byte for each picture. (Item 45 uses
+   picture 10. Picture 10 is also the room table's eleventh entry, and
+   in the releases in the test corpus that entry equals the item
+   table's first.) */
+#define HULK_FIRST_ITEM_IMAGE 10
+#define HULK_FIRST_CLOSEUP_IMAGE 28
+#define HULK_FIRST_SPECIAL_IMAGE 34
+#define HULK_NUM_ITEM_IMAGES (HULK_FIRST_CLOSEUP_IMAGE - HULK_FIRST_ITEM_IMAGE)
+
 /* Build the image offset table. Version 0 (Hulk) scatters its
-   offsets across four tables: rooms (0–10), items (11–27),
+   offsets across four tables: rooms (0–9), items (10–27),
    close-ups (28–33), and specials (34+). Later versions store
    all offsets in a single contiguous LE16 table at pos. */
 static void ReadImageOffsets(uint16_t *image_offsets, int numgraphics,
@@ -163,14 +175,14 @@ static void ReadImageOffsets(uint16_t *image_offsets, int numgraphics,
         if (hulk != NULL) {
             uint16_t address;
 
-            if (i < 11) {
+            if (i < HULK_FIRST_ITEM_IMAGE) {
                 address = Game->start_of_image_data + (i * 2);
-            } else if (i < 28) {
-                address = hulk->item_image_offsets + (i - 10) * 2;
-            } else if (i < 34) {
-                address = hulk->closeup_image_offsets + (i - 28) * 2;
+            } else if (i < HULK_FIRST_CLOSEUP_IMAGE) {
+                address = hulk->item_image_offsets + (i - HULK_FIRST_ITEM_IMAGE) * 2;
+            } else if (i < HULK_FIRST_SPECIAL_IMAGE) {
+                address = hulk->closeup_image_offsets + (i - HULK_FIRST_CLOSEUP_IMAGE) * 2;
             } else {
-                address = hulk->special_image_offsets + (i - 34) * 2;
+                address = hulk->special_image_offsets + (i - HULK_FIRST_SPECIAL_IMAGE) * 2;
             }
 
             address += file_baseline_offset;
@@ -208,11 +220,13 @@ static void ReadImageHeader(Image *img, uint8_t **posptr, int picture_number,
         if (img->yoff > IRMAK_IMGHEIGHT)
             img->yoff = 0;
     } else {
-        /* Hulk item images (11–27) have per-image coordinates;
+        /* Hulk item images have per-image coordinates;
            all others are drawn at the origin. */
-        if (picture_number > 9 && picture_number < 28) {
-            img->xoff = entire_file[hulk->coordinates + picture_number - 10 + file_baseline_offset];
-            img->yoff = entire_file[hulk->coordinates + 18 + picture_number - 10 + file_baseline_offset];
+        if (picture_number >= HULK_FIRST_ITEM_IMAGE && picture_number < HULK_FIRST_CLOSEUP_IMAGE) {
+            size_t coordinates = hulk->coordinates + file_baseline_offset
+                + picture_number - HULK_FIRST_ITEM_IMAGE;
+            img->xoff = entire_file[coordinates];
+            img->yoff = entire_file[coordinates + HULK_NUM_ITEM_IMAGES];
         } else {
             img->xoff = img->yoff = 0;
         }
@@ -340,9 +354,6 @@ void SagaGraphicsSetup(size_t imgoffset)
         return;
     }
 
-    images = (Image *)MemAlloc(sizeof(Image) * numgraphics);
-    Image *img = images;
-
     const HulkImageTables *hulk = NULL;
 
     if (version == 0) {
@@ -356,14 +367,21 @@ void SagaGraphicsSetup(size_t imgoffset)
         }
     }
 
+    images = (Image *)MemAlloc(sizeof(Image) * numgraphics);
+    Image *img = images;
+
     ReadImageOffsets(image_offsets, numgraphics, pos, hulk);
 
     int broken_claymorgue_pictures = 0;
 
     for (int picture_number = 0; picture_number < numgraphics; picture_number++) {
         pos = SeekToPos(image_offsets[picture_number] + data_offset);
-        if (pos == NULL)
+        if (pos == NULL) {
+            free(images);
+            images = NULL;
+            EnterTextOnlyMode("image data is outside the file");
             return;
+        }
 
         ReadImageHeader(img, &pos, picture_number, hulk);
         SalvageClaymorgueImage(img, &pos, picture_number, &broken_claymorgue_pictures);
