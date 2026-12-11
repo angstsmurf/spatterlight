@@ -84,6 +84,12 @@ void look_room(void);
 void runptr(int i, descr_ptr dp[], char *msg, int msgid, 
 	    parse_rec *nounrec,parse_rec *objrec);
 
+/* Game times, and the time arguments of the metacommands, are hhmm:
+   hours*100+minutes */
+#define time_hours(t) ((t)/100)
+#define time_minutes(t) ((t)%100)
+#define time_make(hr,min) ((hr)*100+(min))
+
 int normalize_time(int tnum); /* Convert hhmm so mm<60 */
 void add_time(int dt);
 

@@ -51,8 +51,8 @@ static void time_out(char *s, size_t size)
 {
   int hr,min;
   
-  hr=curr_time/100;
-  min=curr_time%100;
+  hr=time_hours(curr_time);
+  min=time_minutes(curr_time);
 
   if (milltime_mode)
     snprintf(s,size,"%02d:%02d",hr,min);
@@ -927,12 +927,12 @@ int normalize_time(int tnum) /* Convert hhmm so mm<60 */
 {
  int min,hr;
 
-  min=tnum % 100; /* The minutes */
-  hr=tnum / 100; /* The hours */
+  min=time_minutes(tnum);
+  hr=time_hours(tnum);
   hr+=min/60; min=min%60;
   while(hr<0) hr+=24;
   hr=hr%24;
-  return hr*100+min;    
+  return time_make(hr,min);
 }
 
 
@@ -940,17 +940,17 @@ void add_time(int dt)
 {
   int min,hr;
 
-  min=curr_time % 100; /* The minutes */
-  hr=curr_time / 100; /* The hours */
+  min=time_minutes(curr_time);
+  hr=time_hours(curr_time);
   if (aver==AGT183) min+=dt; /* AGT 1.83 version */
   else {  /* Normal version */
-    min+=dt%100;
-    hr+=dt/100;}
+    min+=time_minutes(dt);
+    hr+=time_hours(dt);}
   while(min<0) {min=min+60;hr++;}
   hr+=min/60; min=min%60;
   while(hr<0) hr+=24;
   hr=hr%24;
-  curr_time=hr*100+min;    
+  curr_time=time_make(hr,min);
 }
 
 
