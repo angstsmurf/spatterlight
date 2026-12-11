@@ -367,15 +367,29 @@ static int noun_syn(word w,int obj)
 /*   Noun-list manipulation functions.                               */
 /*-------------------------------------------------------------------*/
 
+/* Make rec the record that ends a list */
+static void end_rec(parse_rec *rec)
+{
+  tmpobj(rec);
+  rec->info=D_END;
+  rec->score=0;
+}
+
+/* The number of records in list, not counting the D_END one */
+static int list_len(const parse_rec *list)
+{
+  int n;
+
+  for(n=0;list[n].info!=D_END;n++);
+  return n;
+}
+
 static parse_rec *new_list(void)
 {
   parse_rec *list;
 
   list=rmalloc(sizeof(parse_rec));
-  list[0].obj=0;
-  list[0].num=0;
-  list[0].adj=list[0].noun=0;
-  list[0].info=D_END;
+  end_rec(&list[0]);
   return list;
 }
 
@@ -385,15 +399,15 @@ static parse_rec *add_w_rec(parse_rec *pold,int obj0,long num0,int info0,
   parse_rec *pnew;
   int n;
 
-  for(n=0;pold[n].info!=D_END;n++);
+  n=list_len(pold);
   pnew=rrealloc(pold,(n+2)*sizeof(parse_rec));
   pnew[n].obj=obj0;
   pnew[n].num=num0;
   pnew[n].info=info0;
   pnew[n].adj=adj0;
   pnew[n].noun=noun0;
-  pnew[n+1].obj=0;
-  pnew[n+1].info=D_END;
+  pnew[n].score=0;
+  end_rec(&pnew[n+1]);
   return pnew;
 }
 
@@ -411,27 +425,19 @@ static parse_rec *add_rec(parse_rec *old,int obj0,long num0,int info0)
 static parse_rec *kill_rec(parse_rec *old,int index)
 /* Remove record old[index] */
 {
-  parse_rec *pnew;
-  int i;
+  int n;
 
-  for(i=index;old[i].info!=D_END;i++) {
-    old[i].obj=old[i+1].obj;
-    old[i].num=old[i+1].num;
-    old[i].noun=old[i+1].noun;
-    old[i].adj=old[i+1].adj;
-    old[i].info=old[i+1].info;
-    old[i].score=old[i+1].score;
-  }
-  pnew=rrealloc(old,i*sizeof(parse_rec)); /* Shrink it by one */
-  return pnew;
+  n=list_len(old);  /* old[n] is the D_END record, which moves down too */
+  memmove(old+index,old+index+1,(n-index)*sizeof(parse_rec));
+  return rrealloc(old,n*sizeof(parse_rec)); /* Shrink it by one */
 }
 
 static parse_rec *concat_list(parse_rec *dest,parse_rec *src)
 { 
   int i,j;
 
-  for(i=0;dest[i].info!=D_END;i++); /* Put i at end of first list */
-  for(j=0;src[j].info!=D_END;j++);  /* j marks end of the second list */
+  i=list_len(dest);  /* Put i at end of first list */
+  j=list_len(src);   /* j marks end of the second list */
   dest=rrealloc(dest,sizeof(parse_rec)*(i+j+1));
   memcpy(dest+i,src,(j+1)*sizeof(parse_rec));
   return dest;
@@ -461,7 +467,7 @@ static parse_rec *copy_list(parse_rec *list)
   parse_rec *cpy;
   int i;
 
-  for(i=0;list[i].info!=D_END;i++);
+  i=list_len(list);
   cpy=rmalloc(sizeof(parse_rec)*(i+1));
   memcpy(cpy,list,(i+1)*sizeof(parse_rec));
   return cpy;
@@ -644,9 +650,7 @@ static parse_rec *add_disambig_info(parse_rec *ilist, int ofs,
     }
   }
   ilist=purge_list(ilist);
-  truenoun[0].obj=0;
-  truenoun[0].num=0;
-  truenoun[0].info=D_END; /* Truenoun no longer useful */
+  end_rec(&truenoun[0]); /* Truenoun no longer useful */
   return ilist;
 }
 
@@ -1280,8 +1284,7 @@ static int parse_actor_and_verb(void)
       if (vnum==0) /* if it's still bad, probably we really have an actor */
 	ip=vp;
       else {  /* no actor; really a verb */
-	lactor[0].obj=0;
-	lactor[0].info=D_END;
+	end_rec(&lactor[0]);
 	vp=ap; 
       }
     }
@@ -1656,14 +1659,6 @@ static void menu_noun_rec(int item, parse_rec *rec)
   rec->score=0;
 }
 
-/* An empty slot (no actor, no object), as the parser leaves one */
-static void menu_end_rec(parse_rec *rec)
-{
-  tmpobj(rec);
-  rec->info=D_END;
-  rec->score=0;
-}
-
 /* Give up on a menu command: free what menu_cmd() built and return
    typed, the command typed in place of a choice if any */
 static char *menu_abandon(menuentry *nounmenu, int *nounval, char *typed)
@@ -1717,9 +1712,9 @@ char *menu_cmd(void)
     snprintf(echo,sizeof(echo),"%s %s",dict[verbword],dict[prp]);
 
   lnoun=rmalloc(sizeof(parse_rec)*2);
-  menu_end_rec(&lnoun[0]);
-  menu_end_rec(&lnoun[1]);
-  menu_end_rec(&mobj);
+  end_rec(&lnoun[0]);
+  end_rec(&lnoun[1]);
+  end_rec(&mobj);
   
   nm_size=nm_width=0;
 
@@ -1791,7 +1786,7 @@ char *menu_cmd(void)
   snapshot_undo();
 
   /* Now to actually execute the command that has been selected. */
-  menu_end_rec(&actrec);
+  end_rec(&actrec);
   exec(&actrec,vn,lnoun,prp,&mobj);
   lnoun=NULL;  /* exec() is responsible for freeing lnoun */
   return NULL;
