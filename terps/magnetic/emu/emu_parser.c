@@ -13,7 +13,11 @@ static const char not_supported[] = "[This function is not supported.]\n";
    from the code, or else in the code. */
 static type8 *dict_at(type32 addr)
 {
-	return emu_game.dict ? &emu_game.dict[addr] : effective(addr);
+	if (!emu_game.dict)
+		return effective(addr);
+	if (addr >= emu_game.dict_length)
+		ms_fatal("Outside the dictionary");
+	return &emu_game.dict[addr];
 }
 
 /* [30e4] in Jinxter, ~540 lines of 6510 spaghetti-code */
@@ -560,7 +564,7 @@ static void line_a_copy_dict_word(void)
 	ptr2 = (type16)read_reg(REG_A1, SIZE_WORD);
 	do
 	{
-		l1c = emu_game.dict[ptr2++];
+		l1c = dict_at(ptr2++)[0];
 		effective(ptr++)[0] = l1c;
 	}
 	while ((l1c & 0x80) == 0);
@@ -577,7 +581,7 @@ static void line_a_print_dict_word(void)
 	ptr = (type16)read_reg(REG_A1, SIZE_WORD);
 	do
 	{
-		l1c = emu_game.dict[ptr++];
+		l1c = dict_at(ptr++)[0];
 		char_out(l1c, read_reg(REG_D1, SIZE_BYTE) != 0,
 			read_reg(REG_D2, SIZE_BYTE) != 0);
 	}
@@ -724,11 +728,11 @@ void do_line_a(type8 call)
 		break;
 
 	case LINE_A_DICT_WRITE:
-		emu_game.dict[read_reg(REG_A1, SIZE_WORD)] = (type8)read_reg(REG_D1, SIZE_BYTE);
+		dict_at(read_reg(REG_A1, SIZE_WORD))[0] = (type8)read_reg(REG_D1, SIZE_BYTE);
 		break;
 
 	case LINE_A_DICT_READ:
-		write_reg(REG_D1, SIZE_BYTE, emu_game.dict[read_reg(REG_A1, SIZE_WORD)]);
+		write_reg(REG_D1, SIZE_BYTE, dict_at(read_reg(REG_A1, SIZE_WORD))[0]);
 		break;
 
 	case LINE_A_STOP:
