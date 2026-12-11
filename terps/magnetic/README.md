@@ -54,7 +54,8 @@ them; each loader's header says more):
 - The Amstrad CPC releases, as .dsk disk images of the two disk sides:
   The Pawn, The Guild of Thieves and Jinxter; Corruption and Fish! are
   untested. The Spectrum +3 releases, one .dsk each and text only: The
-  Pawn, Jinxter, Corruption and Fish!. (loader_cpc.c)
+  Pawn, The Guild of Thieves, Jinxter, Corruption, Fish! and Myth.
+  (loader_cpc.c)
 - The Atari 8-bit releases, as .atr disk images of the two disk sides:
   The Pawn, The Guild of Thieves and Jinxter. (loader_atari8.c)
 - The Apple II releases, as .woz or .nib disk images: The Pawn and The

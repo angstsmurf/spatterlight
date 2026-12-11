@@ -4,7 +4,7 @@
  *
  * The games came on two disk sides in the CPC's own CP/M-like format.
  * Their files are named as on MS-DOS, a prefix and a number: PAWN0 to
- * PAWN4, GUILD0 to GUILD7, JINX, CORR, FILE (Fish!).
+ * PAWN4, GUILD0 to GUILD7, JINX, CORR, FILE (Fish! and Myth).
  *
  *   The Pawn                      later games
  *   1  game code, packed          1  first part of the code, scrambled
@@ -23,8 +23,10 @@
  * game, with the same file names and no pictures: 1 is the code, 2 the
  * second string section and 4 the dictionary, all packed like The Pawn's
  * code above, and 3 the first string section. The Pawn's file 4 and file
- * 5 of the others are not used. The Pawn, Jinxter, Corruption and Fish!
- * have been tried.
+ * 5 of the others are not used. The Guild of Thieves there is version
+ * 1.3, built as Jinxter is (version 2, with a dictionary of its own). All
+ * six games have been tried. Myth's files are named as Fish!'s; it is
+ * told apart by its code.
  *
  * What the files are, the scrambling and the picture format are from
  * dMagnetic 0.36 (loader_dsk.c, gfx1loader.c), Copyright 2023,
@@ -76,21 +78,32 @@ struct cpc_game
 	const char *protection;
 	type8 protection_at; /* offset of the two bytes to patch out */
 	const char *undo_at;
+	/* Myth's question about the membership number of the club it was
+	   given to is skipped instead: the pattern starts with the branch
+	   around it, which becomes a BRA. A disk is only taken for the game
+	   if its code has the pattern. */
+	const char *skip_question;
 };
 
 static const struct cpc_game cpc_games[] = {
 	{ LDR_PAWN, "PAWN", 0,
-	  LDR_UNDO_PAWN, LDR_PROTECTION_PAWN, 0 },
+	  LDR_UNDO_PAWN, LDR_PROTECTION_PAWN, 0, 0 },
 	{ LDR_GUILD, "GUILD", 1,
-	  LDR_UNDO_GUILD, LDR_PROTECTION, 0 },
+	  LDR_UNDO_GUILD, LDR_PROTECTION,
+	  "a400????f7bef1fba62c" /* Spectrum +3 */, 0 },
 	{ LDR_JINXTER, "JINX", 2,
 	  0, LDR_PROTECTION,
-	  "a400????f7bff1fba62c" },
+	  "a400????f7bff1fba62c", 0 },
 	{ LDR_CORRUPTION, "CORR", 3,
-	  LDR_UNDO_CORRUPTION, 0, 0, 0 },
+	  LDR_UNDO_CORRUPTION, 0, 0, 0, 0 },
+	/* Spectrum +3 only */
+	{ LDR_MYTH, "FILE", 3,
+	  0, 0, 0,
+	  "294f????a400????f7bff19fa62c",
+	  "??14a8e7fffea410aadf7fff" },
 	{ LDR_FISH, "FILE", 3,
 	  0, LDR_PROTECTION,
-	  "294f????a400????f7bef1fba62c" },
+	  "294f????a400????f7bef1fba62c", 0 },
 };
 
 /* Disk images */
@@ -203,7 +216,24 @@ static int file_number(const type8 *e, const struct cpc_game *g)
 	return digit >= 0 && digit < FILE_NUMBERS ? digit : -1;
 }
 
-/* A disk belongs to a game if it has two or more of its numbered files. */
+static int read_file_from(const struct cpc_disk *d, const struct cpc_game *g, int number,
+	struct ldr_buf *out);
+
+/* Whether the code on a Spectrum +3 disk has the game's question to skip. */
+static int has_question(const struct cpc_disk *d, const struct cpc_game *g)
+{
+	struct ldr_buf packed = LDR_BUF_INIT, code = LDR_BUF_INIT;
+	int found = d->spectrum && read_file_from(d, g, 1, &packed) &&
+		ldr_unpack(packed.p, packed.len, &code) &&
+		ldr_find_pattern(code.p, code.len, g->skip_question);
+
+	ldr_buf_free(&packed);
+	ldr_buf_free(&code);
+	return found;
+}
+
+/* A disk belongs to a game if it has two or more of its numbered files
+   (and the question, for a game that has one to skip). */
 static const struct cpc_game *game_of_disk(const struct cpc_disk *d)
 {
 	size_t g;
@@ -221,7 +251,8 @@ static const struct cpc_game *game_of_disk(const struct cpc_disk *d)
 			if (number >= 0)
 				found |= 1u << number;
 		}
-		if (found & (found - 1))
+		if ((found & (found - 1)) &&
+			(!cpc_games[g].skip_question || has_question(d, &cpc_games[g])))
 			return &cpc_games[g];
 	}
 	return 0;
@@ -391,9 +422,14 @@ static void descramble(type8 *p, type32 len, type32 start)
    takes out the question about the documentation. */
 static void finish_mag(const struct cpc_game *g, struct ldr_buf *mag, struct ms_mag_header *h)
 {
+	type8 *code = mag->p + MS_MAG_HEADER_SIZE;
+	type32 at;
+
 	if (g->undo_at)
-		h->undo_pc = ldr_find_pattern(mag->p + MS_MAG_HEADER_SIZE, h->code, g->undo_at);
+		h->undo_pc = ldr_find_pattern(code, h->code, g->undo_at);
 	ldr_finish_mag(mag, h, h->undo_pc ? 0 : g->undo_pc, g->protection, g->protection_at);
+	if (g->skip_question && (at = ldr_find_pattern(code, h->code, g->skip_question)))
+		code[at] = 0x60;
 }
 
 /* Appends a file of the game, unpacked if it is packed. */
@@ -416,6 +452,9 @@ static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char
 	const struct cpc_game *g = s->game;
 	type32 code_size, string1_size, string2_size, dict_size, start;
 	struct ms_mag_header h = {0};
+	/* The Guild of Thieves is a later version here, built as Jinxter
+	   is. */
+	type8 version = g->version == 1 ? 2 : g->version;
 	int ok;
 
 	ok = add_file(s, 1, 1, mag);
@@ -429,7 +468,7 @@ static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char
 	start = mag->len;
 	/* The Pawn keeps its dictionary in its code; its fourth file is
 	   something else. */
-	if (g->version > 1)
+	if (version > 1)
 		ok = ok && add_file(s, 4, 1, mag);
 	dict_size = mag->len - start;
 	if (!ok || mag->failed || code_size < 4 || !ldr_mag_code_starts_ok(mag))
@@ -437,7 +476,7 @@ static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char
 		ldr_error_damaged(err, err_size, mag, g->title);
 		return 0;
 	}
-	h.version = g->version;
+	h.version = version;
 	h.total = mag->len;
 	h.code = code_size;
 	/* As on the CPC, strings past 64K count as part of the second

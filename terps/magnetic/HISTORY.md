@@ -862,8 +862,18 @@ marked *(unverified)* are guesses to be checked first.
     of the interpreter's own data (not a picture, not the dictionary: The
     Pawn stops after one command if it is used as one, as dMagnetic's
     loader would have it). File 0 is the interpreter.
-  - Not tested: Guild and Myth (no disk images). A Myth disk would be
-    taken for Fish!, since both name their files FILE0 and up.
+  - Guild and Myth, added 2026-12-11 from World of Spectrum and Spectrum
+    Computing images: both walkthroughs play to the end, and undo, save,
+    restore and restart work (manifest `guild-spectrum`, `myth-spectrum`).
+    - The +3 Guild is version 1.3, built as Jinxter is: version 2, with
+      its dictionary in file 4 and Jinxter's kind of undo point. As
+      version 1 it reads no dictionary and understands no word.
+    - Myth names its files as Fish! does, so it is told apart by its
+      code: the branch around its question about the membership number
+      of the Official Secrets club, which becomes a BRA, as on the C64
+      and MS-DOS.
+    - Spectrum Computing's second image (`Myth_2.dsk.zip`) is a bad dump:
+      a sector of FILE1 at 0x5800 is zeros. It is reported as damaged.
   - Found on the way: the C64-derived undo patterns for Jinxter and Fish!
     were wrong (no match in Jinxter, the wrong address in Fish!), so undo
     did nothing in CPC Jinxter. Both now have
