@@ -350,6 +350,7 @@ static GameIDType LoadRTPI(uint8_t *data, size_t length, GameInfo info)
 /* MARK: room connections */
 
     ParseRoomConnections(ptr, endptr, GameHeader.NumRooms, 1);
+    ClearRoomImages();
 
     return info.gameID;
 }

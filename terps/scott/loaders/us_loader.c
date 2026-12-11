@@ -38,84 +38,89 @@ uint8_t *Skip(uint8_t *ptr, int count, uint8_t *eof)
     return ptr + count;
 }
 
-/* Parse the game file header and allocate all game data arrays.
+/* The size of the preamble of a US binary database, before its header */
+#define US_PREAMBLE_SIZE 0x38
+
+/* Tell which game a US binary database is from its preamble: the first two
+   values under 500 in it are the version and the adventure number. Sets
+   *game, except for a version 126 file of another adventure, which leaves
+   it as it is. Returns 0 if there is no adventure number. */
+static int IdentifyUSGame(const uint8_t *preamble, GameIDType *game)
+{
+    int version = 0;
+    int adventure_number = 0;
+    for (int i = 0; i < US_PREAMBLE_SIZE; i += 2) {
+        int value = READ_LE_UINT16(preamble + i);
+        if (value < 500) {
+            if (version == 0)
+                version = value;
+            else {
+                adventure_number = value;
+                break;
+            }
+        }
+    }
+    debug_print("Version: %d\n", version);
+    debug_print("Adventure number: %d\n", adventure_number);
+    if (adventure_number == 0)
+        return 0;
+    if (version == 127 && adventure_number == 1)
+        *game = HULK_US;
+    else if (version == 126) {
+        if (adventure_number == 2)
+            *game = HULK_US_PREL;
+        else if (adventure_number == 13)
+            *game = CLAYMORGUE_US_126;
+    } else
+        *game = adventure_number;
+    return 1;
+}
+
+/* Find the header of the game file, check it, and allocate all game data
+   arrays.
 
    When dict_start > 0, we're probing for the UK release of Hulk: the
    dictionary position is known, so we calculate a baseline offset to
    compensate for any extra data prepended to the file.
 
-   When dict_start == 0, this is a standard US-format binary database.
-   The first 0x38 bytes contain version and adventure number fields, which are
-   used to identify the specific game title. */
-static uint8_t *LoadHeader(uint8_t *ptr, size_t length, GameInfo info, int dict_start) {
-    Header hdr;
-
-    size_t offset;
-
-    uint8_t *data = ptr;
+   When dict_start == 0, this is a standard US-format binary database, and
+   the preamble before the header tells which game it is. */
+static uint8_t *LoadHeader(uint8_t *data, size_t length, GameInfo info, int dict_start) {
+    uint8_t *ptr;
 
     if (dict_start) {
-        /* UK Hulk detection: compute file offset adjustment from known
-           dictionary position */
-        file_baseline_offset = dict_start - info.start_of_dictionary - 645;
+        /* The dictionary signature that dict_start points at ("AUTO", "GO")
+           is the start of the verbs, which follow the nouns: NumWords + 1
+           of them, each word_length letters and a NUL. */
+        int nouns_size = (info.number_of_words + 1) * (info.word_length + 1);
+        file_baseline_offset = dict_start - info.start_of_dictionary - nouns_size;
         debug_print("LoadBinaryDatabase: file baseline offset:%d\n",
                     file_baseline_offset);
-        offset = info.start_of_header + file_baseline_offset;
-        if (offset < length)
-            ptr = data + offset;
-        else
+        size_t offset = info.start_of_header + file_baseline_offset;
+        if (offset >= length)
             return NULL;
+        ptr = data + offset;
     } else {
-        /* Standard US binary: scan the preamble for version and adventure
-           number. These are the first two values under 500 in the 0x38-byte
-           preamble. */
-        if (length < 0x38)
+        if (length < US_PREAMBLE_SIZE)
             return NULL;
-        int version = 0;
-        int adventure_number = 0;
-        for (int i = 0; i < 0x38; i += 2) {
-            int value = READ_LE_UINT16(ptr + i);
-            if (value < 500) {
-                if (version == 0)
-                    version = value;
-                else {
-                    adventure_number = value;
-                    break;
-                }
-            }
-        }
-        debug_print("Version: %d\n", version);
-        debug_print("Adventure number: %d\n", adventure_number);
-        if (adventure_number == 0)
+        if (!IdentifyUSGame(data, &CurrentGame))
             return NULL;
-        /* Map known version/adventure pairs to specific game IDs */
-        if (version == 127 && adventure_number == 1)
-            CurrentGame = HULK_US;
-        else if (version == 126) {
-            if (adventure_number == 2)
-                CurrentGame = HULK_US_PREL;
-            else if (adventure_number == 13)
-                CurrentGame = CLAYMORGUE_US_126;
-        } else
-            CurrentGame = adventure_number;
         Game->type = US_VARIANT;
-        ptr = Skip(ptr, 0x38, data + length);
+        ptr = Skip(data, US_PREAMBLE_SIZE, data + length);
     }
 
-    if (ptr == NULL || ptr + 30 > data + length)
+    if (ptr + 30 > data + length)
         return NULL;
 
     int header[HEADER_WORDS];
     ptr = ReadHeader(ptr, header);
 
+    Header hdr;
     ParseHeader(header, US_HEADER, &hdr);
     PrintHeaderInfo(header, &hdr);
 
     if (!HeaderIsPlausible(&hdr))
         return NULL;
-
-    SetGameHeader(&hdr);
-    AllocateGameData();
 
     /* When probing for UK Hulk, verify the parsed header matches the
        expected values from the game database. A mismatch means this
@@ -131,6 +136,9 @@ static uint8_t *LoadHeader(uint8_t *ptr, size_t length, GameInfo info, int dict_
             return NULL;
         }
     }
+
+    SetGameHeader(&hdr);
+    AllocateGameData();
     return ptr;
 }
 
@@ -156,6 +164,8 @@ static uint8_t *ParseDictionary(uint8_t *ptr, uint8_t *endptr) {
 static char *ReadPascalString(uint8_t **inptr, uint8_t *endptr) {
     char *string = DatabasePlaceholder;
     uint8_t *ptr = *inptr;
+    if (ptr >= endptr)
+        return string;
     uint8_t string_length = *ptr++;
     if (string_length != 0 && ptr + string_length < endptr) {
         string = MemAlloc(string_length + 1);
@@ -280,13 +290,19 @@ uint8_t *ParseActions(uint8_t *ptr, uint8_t *data, size_t datalength, int number
    Like the action table, exits are stored in columnar layout: all North
    exits for every room, then all South exits, etc. (6 directions total).
    Each exit is a [stride]-byte value giving the destination room number. */
+/* Give no room a picture, for the US formats that do not list them */
+void ClearRoomImages(void)
+{
+    for (int i = 0; i <= GameHeader.NumRooms; i++)
+        Rooms[i].Image = 255;
+}
+
 uint8_t *ParseRoomConnections(uint8_t *ptr, uint8_t *endptr, int number_of_rooms, int stride) {
     for (int j = 0; j < 6; j++) {
         int counter = 0;
         Room *rp = Rooms;
 
         while (counter <= number_of_rooms && ptr < endptr) {
-            rp->Image = 255;
             rp->Exits[j] = *ptr;
             debug_print("Room %d (%s) exit %d (%s): %d\n", counter, Rooms[counter].Text, j, Nouns[j + 1], rp->Exits[j]);
             ptr += stride;
@@ -300,11 +316,10 @@ uint8_t *ParseRoomConnections(uint8_t *ptr, uint8_t *endptr, int number_of_rooms
 /* Additional parsing for the UK release of Questprobe featuring The Hulk.
    The UK version stores room-to-image and item-to-image mapping tables
    at known offsets that the standard US parser doesn't handle. */
-static GameIDType HulkUKSpecificParsing(uint8_t *ptr, uint8_t *endptr, GameInfo info) {
+static GameIDType HulkUKSpecificParsing(uint8_t *data, uint8_t *endptr, GameInfo info) {
 /* MARK: room images */
-    size_t offset;
-
-    if (SeekIfNeeded(info.start_of_room_image_list, &offset, &ptr) == 0) {
+    uint8_t *ptr = data + info.start_of_room_image_list + file_baseline_offset;
+    if (ptr < data || ptr >= endptr) {
         FreeDatabase();
         return UNKNOWN_GAME;
     }
@@ -318,7 +333,8 @@ static GameIDType HulkUKSpecificParsing(uint8_t *ptr, uint8_t *endptr, GameInfo 
 
 /* MARK: item images */
 
-    if (SeekIfNeeded(info.start_of_item_image_list, &offset, &ptr) == 0) {
+    ptr = data + info.start_of_item_image_list + file_baseline_offset;
+    if (ptr < data || ptr >= endptr) {
         FreeDatabase();
         return UNKNOWN_GAME;
     }
@@ -334,13 +350,11 @@ static GameIDType HulkUKSpecificParsing(uint8_t *ptr, uint8_t *endptr, GameInfo 
        by 0xFF. Image numbers start at 10 and increment sequentially. */
     int index, image = 10;
 
-    do {
-        index = *ptr++;
-        if (index != 0xff && index <= GameHeader.NumItems)
+    while (ptr < endptr && (index = *ptr++) != 0xff) {
+        if (index <= GameHeader.NumItems)
             Items[index].Image = image;
-        if (index != 0xff)
-            image++;
-    } while (index != 0xff && ptr < endptr);
+        image++;
+    }
 
     /* The C64 release has 15 bytes of stray text (a disk command, "N0:B"
        + eight characters + "SU") lying over the third condition word of
@@ -420,12 +434,13 @@ GameIDType LoadBinaryDatabase(uint8_t *data, size_t length, GameInfo info, int d
         FreeDatabase();
         return UNKNOWN_GAME;
     }
+    ClearRoomImages();
 
     /* The dict_start parameter is only set if we are
        trying to detect the Adventure International UK
        release of Questprobe featuring The Incredible Hulk. */
     if (dict_start) {
-        return HulkUKSpecificParsing(ptr, endptr, info);
+        return HulkUKSpecificParsing(data, endptr, info);
     }
 
     /* Two C64 images of Voodoo Castle (the "Cracked by Toko" disk and the

@@ -26,6 +26,7 @@ GameIDType LoadBinaryDatabase(uint8_t *data, size_t length, GameInfo info, int d
 uint8_t *ParseRooms(uint8_t *ptr, uint8_t *endptr, int number_of_rooms);
 
 uint8_t *ParseRoomConnections(uint8_t *ptr, uint8_t *endptr, int number_of_rooms, int stride);
+void ClearRoomImages(void);
 
 uint8_t *ParseItems(uint8_t *ptr, uint8_t *endptr, int number_of_items, int stride);
 
