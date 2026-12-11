@@ -15,7 +15,6 @@
 
 #include <string.h>
 
-#include "apple2draw.h"
 #include "scott_parser.h"
 #include "scott.h"
 #include "scott_database.h"
@@ -272,45 +271,53 @@ void Mysterious64Sysmess(void)
 
     sys[I_DONT_KNOW_HOW_TO] = "\"";
     sys[PLAY_AGAIN] = "The game is over, thanks for playing\nWant to play again ? ";
+}
 
-    char *dictword = NULL;
+/* The words of the C64 Mysterious Adventures that their databases get
+   wrong: a word to blank out, so that the parser does not match it. Baton
+   also has one word too many. */
+static const struct {
+    GameIDType game;
+    int is_noun;
+    int index;
+    const char *word;
+    int num_words;
+} mysterious64_word_patches[] = {
+    { BATON_C64, 1, 79, "CAST", 79 },
+    { BATON_C64, 0, 79, NULL, 0 },
+    { TIME_MACHINE_C64, 0, 86, NULL, 0 },
+    { ARROW1_C64, 1, 82, NULL, 0 },
+    { PERSEUS_C64, 1, 82, NULL, 0 },
+    { ARROW2_C64, 0, 80, NULL, 0 },
+    { PULSAR7_C64, 1, 102, NULL, 0 },
+    { CIRCUS_C64, 1, 96, NULL, 0 },
+    { FEASIBILITY_C64, 1, 80, NULL, 0 },
+};
+
+/* The C64 Mysterious Adventures have the directions as nouns 1-6 and ANY as
+   noun 0, which their dictionaries leave out. A NULL word in the patch
+   table is DatabasePlaceholder. */
+void PatchMysterious64Dictionary(void)
+{
     size_t len = GameHeader.WordLength;
     for (int i = 1; i <= 6; i++) {
-        dictword = MemAlloc(len + 1);
-        strncpy(dictword, sys[i - 1], GameHeader.WordLength);
+        char *dictword = MemAlloc(len + 1);
+        strncpy(dictword, sys[i - 1], len);
         dictword[len] = 0;
         ReplaceWord(&Nouns[i], dictword);
     }
 
     ReplaceWord(&Nouns[0], "ANY");
 
-    switch (CurrentGame) {
-    case BATON_C64:
-        ReplaceWord(&Nouns[79], "CAST");
-        ReplaceWord(&Verbs[79], DatabasePlaceholder);
-        GameHeader.NumWords = 79;
-        break;
-    case TIME_MACHINE_C64:
-        ReplaceWord(&Verbs[86], DatabasePlaceholder);
-        break;
-    case ARROW1_C64:
-    case PERSEUS_C64:
-        ReplaceWord(&Nouns[82], DatabasePlaceholder);
-        break;
-    case ARROW2_C64:
-        ReplaceWord(&Verbs[80], DatabasePlaceholder);
-        break;
-    case PULSAR7_C64:
-        ReplaceWord(&Nouns[102], DatabasePlaceholder);
-        break;
-    case CIRCUS_C64:
-        ReplaceWord(&Nouns[96], DatabasePlaceholder);
-        break;
-    case FEASIBILITY_C64:
-        ReplaceWord(&Nouns[80], DatabasePlaceholder);
-        break;
-    default:
-        break;
+    size_t n = sizeof(mysterious64_word_patches) / sizeof(mysterious64_word_patches[0]);
+    for (size_t i = 0; i < n; i++) {
+        if (mysterious64_word_patches[i].game != CurrentGame)
+            continue;
+        const char *word = mysterious64_word_patches[i].word;
+        const char **list = mysterious64_word_patches[i].is_noun ? Nouns : Verbs;
+        ReplaceWord(&list[mysterious64_word_patches[i].index], word ? word : DatabasePlaceholder);
+        if (mysterious64_word_patches[i].num_words)
+            GameHeader.NumWords = mysterious64_word_patches[i].num_words;
     }
 }
 

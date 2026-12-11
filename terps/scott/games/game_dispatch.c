@@ -195,8 +195,10 @@ void GameSetup(GameIDType detectedGame)
         break;
     }
 
-    if ((Game->subtype & (MYSTERIOUS | C64)) == (MYSTERIOUS | C64))
+    if ((Game->subtype & (MYSTERIOUS | C64)) == (MYSTERIOUS | C64)) {
         Mysterious64Sysmess();
+        PatchMysterious64Dictionary();
+    }
 
     /* If it is a C64 or a Mysterious Adventures game, we have set up the
        graphics already */
