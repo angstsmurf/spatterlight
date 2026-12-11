@@ -121,96 +121,47 @@ static struct media_snd
 	type16 hsize;
 } snd;
 
-static type8 init_gfx1(type8* header)
+/* A MaPi file: reads the rest of it, the pictures, into memory and closes
+   it. Returns 2, or 1 if it can't, when the file is closed too. */
+static type8 init_gfx1(const type8 *header)
 {
-	if (!(gfx.buf = malloc(MAX_PICTURE_SIZE)))
-	{
-		ms_stream_close(&gfx.stream);
-		return 1;
-	}
-	if (!(gfx1.data = malloc(read_l(header + 4) - 8)))
-	{
-		free(gfx.buf);
-		ms_stream_close(&gfx.stream);
-		gfx.buf = 0;
-		return 1;
-	}
-	if (ms_stream_read(&gfx.stream, gfx1.data, read_l(header + 4) - 8) != read_l(header + 4) - 8)
+	type32 size = read_l(header + 4) - 8;
+
+	gfx1.data = 0;
+	if (!(gfx.buf = malloc(MAX_PICTURE_SIZE)) || !(gfx1.data = malloc(size)) ||
+		ms_stream_read(&gfx.stream, gfx1.data, size) != size)
 	{
 		free(gfx1.data);
 		free(gfx.buf);
-		ms_stream_close(&gfx.stream);
 		gfx1.data = gfx.buf = 0;
+		ms_stream_close(&gfx.stream);
 		return 1;
 	}
-
 	ms_stream_close(&gfx.stream);
-
-	gfx1.size = read_l(header + 4);
+	gfx1.size = size + 8;
 	gfx.ver = 1;
 	return 2;
 }
 
-static type8 init_gfx2(type8* header)
+/* A MaP2 or MaSd file, which stays open: reads its index, whose size is
+   the word at 4 and which starts at 6, into *hdr, and makes room in *buf
+   for what is extracted. Returns 2, or 1 if it can't, when the file is
+   closed. */
+static type8 init_indexed(struct ms_stream *stream, const type8 *header,
+	type8 **buf, type32 buf_size, type8 **hdr, type16 *hsize)
 {
-	if (!(gfx.buf = malloc(MAX_PICTURE_SIZE)))
+	*hsize = read_w(header + 4);
+	*hdr = 0;
+	if (!(*buf = malloc(buf_size)) || !(*hdr = malloc(*hsize)) ||
+		ms_stream_seek(stream, 6) != 0 ||
+		ms_stream_read(stream, *hdr, *hsize) != *hsize)
 	{
-		ms_stream_close(&gfx.stream);
+		free(*buf);
+		free(*hdr);
+		*buf = *hdr = 0;
+		ms_stream_close(stream);
 		return 1;
 	}
-
-	gfx2.hsize = read_w(header + 4);
-	if (!(gfx2.hdr = malloc(gfx2.hsize)))
-	{
-		free(gfx.buf);
-		ms_stream_close(&gfx.stream);
-		gfx.buf = 0;
-		return 1;
-	}
-
-	if (ms_stream_seek(&gfx.stream, 6) != 0 ||
-		ms_stream_read(&gfx.stream, gfx2.hdr, gfx2.hsize) != gfx2.hsize)
-	{
-		free(gfx.buf);
-		free(gfx2.hdr);
-		ms_stream_close(&gfx.stream);
-		gfx.buf = 0;
-		gfx2.hdr = 0;
-		return 1;
-	}
-
-	gfx.ver = 2;
-	return 2;
-}
-
-static type8 init_snd(type8* header)
-{
-	if (!(snd.buf = malloc(MAX_MUSIC_SIZE)))
-	{
-		ms_stream_close(&snd.stream);
-		return 1;
-	}
-
-	snd.hsize = read_w(header + 4);
-	if (!(snd.hdr = malloc(snd.hsize)))
-	{
-		free(snd.buf);
-		ms_stream_close(&snd.stream);
-		snd.buf = 0;
-		return 1;
-	}
-
-	if (ms_stream_seek(&snd.stream, 6) != 0 ||
-		ms_stream_read(&snd.stream, snd.hdr, snd.hsize) != snd.hsize)
-	{
-		free(snd.buf);
-		free(snd.hdr);
-		ms_stream_close(&snd.stream);
-		snd.buf = 0;
-		snd.hdr = 0;
-		return 1;
-	}
-
 	return 2;
 }
 
@@ -226,9 +177,9 @@ void media_open_snd(struct ms_stream *file)
 	memset(file, 0, sizeof(*file));
 	if (ms_stream_read(&snd.stream, header2, 8) != 8)
 		ms_stream_close(&snd.stream);
-	else if (read_l(header2) == 0x4D615364) /* MaSd */
+	else if (read_l(header2) == MS_FOURCC('M', 'a', 'S', 'd'))
 	{
-		init_snd(header2);
+		init_indexed(&snd.stream, header2, &snd.buf, MAX_MUSIC_SIZE, &snd.hdr, &snd.hsize);
 		LOG_SND(("Sound file loaded.\n"));
 	}
 }
@@ -250,10 +201,15 @@ type8 media_open_gfx(struct ms_stream *file)
 		return 1;
 	}
 
-	if (!ms_is_magwin() && read_l(header2) == 0x4D615069) /* MaPi */
+	if (!ms_is_magwin() && read_l(header2) == MS_FOURCC('M', 'a', 'P', 'i'))
 		return init_gfx1(header2);
-	else if (ms_is_magwin() && read_l(header2) == 0x4D615032) /* MaP2 */
-		return init_gfx2(header2);
+	else if (ms_is_magwin() && read_l(header2) == MS_FOURCC('M', 'a', 'P', '2'))
+	{
+		if (init_indexed(&gfx.stream, header2, &gfx.buf, MAX_PICTURE_SIZE, &gfx2.hdr, &gfx2.hsize) != 2)
+			return 1;
+		gfx.ver = 2;
+		return 2;
+	}
 	ms_stream_close(&gfx.stream);
 	return 1;
 }

@@ -37,7 +37,7 @@
  *         where it reads a command: the call is made, and the line that
  *         A101 reads next is one that an undo can come back to
  */
-#define NATIVE_AMIGA_MAGIC 0x4D53414F /* MSAO */
+#define NATIVE_AMIGA_MAGIC MS_FOURCC('M', 'S', 'A', 'O')
 
 type8 native_amiga;
 

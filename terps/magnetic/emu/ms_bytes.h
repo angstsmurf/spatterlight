@@ -47,6 +47,11 @@ static inline void put_be32(type8 *p, type32 v)
 	p[3] = (type8)v;
 }
 
+/* A four-letter magic, such as "MaSc", as be32() reads it. */
+#define MS_FOURCC(a, b, c, d) \
+	((type32)(a) << 24 | (type32)(b) << 16 | (type32)(c) << 8 | (type32)(d))
+#define MS_MAGIC_MAG MS_FOURCC('M', 'a', 'S', 'c')
+
 /* The 42-byte header of a .mag story file: "MaSc", the size of the file,
    the size of the header (42), the version at byte 13, then the sizes in
    bytes of the code, the two string sections and the dictionary. decode
@@ -75,7 +80,7 @@ static inline int ms_read_mag_header(const type8 *p, struct ms_mag_header *h)
 	h->decode = be32(p + 30);
 	h->undo_size = be32(p + 34);
 	h->undo_pc = be32(p + 38);
-	return be32(p) == 0x4D615363 && be32(p + 8) == MS_MAG_HEADER_SIZE;
+	return be32(p) == MS_MAGIC_MAG && be32(p + 8) == MS_MAG_HEADER_SIZE;
 }
 
 static inline void ms_put_mag_header(type8 *p, const struct ms_mag_header *h)
@@ -84,7 +89,7 @@ static inline void ms_put_mag_header(type8 *p, const struct ms_mag_header *h)
 
 	for (i = 0; i < MS_MAG_HEADER_SIZE; i++)
 		p[i] = 0;
-	put_be32(p + 0, 0x4D615363); /* MaSc */
+	put_be32(p + 0, MS_MAGIC_MAG);
 	put_be32(p + 4, h->total);
 	put_be32(p + 8, MS_MAG_HEADER_SIZE);
 	p[13] = h->version;

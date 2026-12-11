@@ -36,7 +36,7 @@ void init_hints(struct ms_stream *hnt)
 	type8 header3[4], buf[8];
 	type16 i, j, blkcnt, elcnt, ntype, elsize, conidx;
 
-	if (ms_stream_read(hnt, header3, 4) != 4 || read_l(header3) != 0x4D614874)
+	if (ms_stream_read(hnt, header3, 4) != 4 || read_l(header3) != MS_FOURCC('M', 'a', 'H', 't'))
 		return;
 
 	/* Allocate memory for hints */
