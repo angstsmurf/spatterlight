@@ -391,105 +391,68 @@ int ConditionHolds(int condition, int arg)
     switch (condition) {
         case COND_CARRIED:
             ACT_DEBUG("Does the player carry %s?\n", Items[arg].Text);
-            if (Items[arg].Location != CARRIED)
-                return 0;
-            break;
+            return Items[arg].Location == CARRIED;
         case COND_IN_ROOM:
             ACT_DEBUG("Is %s in location?\n", Items[arg].Text);
-            if (Items[arg].Location != MyLoc)
-                return 0;
-            break;
+            return Items[arg].Location == MyLoc;
         case COND_PRESENT:
             ACT_DEBUG("Is %s held or in location?\n", Items[arg].Text);
-            if (!IsPresent(arg))
-                return 0;
-            break;
+            return IsPresent(arg);
         case COND_AT_LOC:
             ACT_DEBUG("Is location %s?\n", Rooms[arg].Text);
-            if (MyLoc != arg)
-                return 0;
-            break;
+            return MyLoc == arg;
         case COND_NOT_IN_ROOM:
             ACT_DEBUG("Is %s NOT in location?\n", Items[arg].Text);
-            if (Items[arg].Location == MyLoc)
-                return 0;
-            break;
+            return Items[arg].Location != MyLoc;
         case COND_NOT_CARRIED:
             ACT_DEBUG("Does the player NOT carry %s?\n", Items[arg].Text);
-            if (Items[arg].Location == CARRIED)
-                return 0;
-            break;
+            return Items[arg].Location != CARRIED;
         case COND_NOT_AT_LOC:
             ACT_DEBUG("Is location NOT %s?\n", Rooms[arg].Text);
-            if (MyLoc == arg)
-                return 0;
-            break;
+            return MyLoc != arg;
         case COND_FLAG_SET:
             ACT_DEBUG("Is bitflag %d set?\n", arg);
-            if (!TestBitFlag(arg))
-                return 0;
-            break;
+            return TestBitFlag(arg);
         case COND_FLAG_CLEAR:
             ACT_DEBUG("Is bitflag %d NOT set?\n", arg);
-            if (TestBitFlag(arg))
-                return 0;
-            break;
+            return !TestBitFlag(arg);
         case COND_CARRYING_ANY:
             ACT_DEBUG("Does the player carry anything?\n");
-            if (CountCarried() == 0)
-                return 0;
-            break;
+            return CountCarried() != 0;
         case COND_CARRYING_NONE:
             ACT_DEBUG("Does the player carry nothing?\n");
-            if (CountCarried())
-                return 0;
-            break;
+            return CountCarried() == 0;
         case COND_NOT_PRESENT:
             ACT_DEBUG("Is %s neither carried nor in room?\n", Items[arg].Text);
-            if (IsPresent(arg))
-                return 0;
-            break;
+            return !IsPresent(arg);
         case COND_IN_PLAY:
             ACT_DEBUG("Is %s (%d) in play?\n", Items[arg].Text, arg);
-            if (Items[arg].Location == 0)
-                return 0;
-            break;
+            return Items[arg].Location != 0;
         case COND_NOT_IN_PLAY:
             ACT_DEBUG("Is %s NOT in play?\n", Items[arg].Text);
-            if (Items[arg].Location)
-                return 0;
-            break;
+            return Items[arg].Location == 0;
         case COND_COUNTER_LE:
             ACT_DEBUG("Is CurrentCounter <= %d?\n", arg);
-            if (CurrentCounter > arg)
-                return 0;
-            break;
+            return CurrentCounter <= arg;
         case COND_COUNTER_GT:
             ACT_DEBUG("Is CurrentCounter > %d?\n", arg);
-            if (CurrentCounter <= arg)
-                return 0;
-            break;
+            return CurrentCounter > arg;
         case COND_NOT_MOVED:
             ACT_DEBUG("Is %s still in initial room?\n", Items[arg].Text);
-            if (Items[arg].Location != Items[arg].InitialLoc)
-                return 0;
-            break;
+            return Items[arg].Location == Items[arg].InitialLoc;
         case COND_MOVED:
             ACT_DEBUG("Has %s been moved?\n", Items[arg].Text);
-            if (Items[arg].Location == Items[arg].InitialLoc)
-                return 0;
-            break;
+            return Items[arg].Location != Items[arg].InitialLoc;
         case COND_COUNTER_EQ:
 #ifdef DEBUG_ACTIONS
             debug_print("Is current counter == %d?\n", arg);
             if (CurrentCounter != arg)
                 debug_print("Nope, current counter is %d\n", CurrentCounter);
 #endif
-            if (CurrentCounter != arg)
-                return 0;
-            break;
+            return CurrentCounter == arg;
+        default:
+            return 1;
     }
-    return 1;
 }
 
 /* What one action line carries from its conditions to its opcodes, and

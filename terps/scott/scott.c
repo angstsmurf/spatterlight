@@ -92,9 +92,6 @@ int forced_style = -1; /* Display style number of the -t option, or -1 */
 
 strid_t Transcript = NULL;
 
-#define TRS80_LINE \
-    "\n<------------------------------------------------------------>\n"
-
 /* Convert a string to Unicode and write it to a Glk stream */
 void PutUnicodeString(strid_t stream, const char *string)
 {

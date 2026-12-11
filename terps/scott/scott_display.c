@@ -31,13 +31,6 @@
 #include "scott_parser.h"
 #include "us_display.h"
 
-/* DrawBlack() blanks the top half of a ZX Spectrum screen (256x192). */
-#define ZX_PICTURE_WIDTH 256
-#define ZX_PICTURE_HEIGHT 96
-
-/* Initial share (percent) of the main window given to the graphics window
-   before it is fitted to the picture. */
-#define GRAPHICS_WIN_PERCENT 60
 #include "scott.h"
 #include "scott_actions.h"
 #include "scott_display.h"
@@ -46,6 +39,14 @@
 #ifdef SPATTERLIGHT
 #include "glkimp.h"
 #endif
+
+/* DrawBlack() blanks the top half of a ZX Spectrum screen (256x192). */
+#define ZX_PICTURE_WIDTH 256
+#define ZX_PICTURE_HEIGHT 96
+
+/* Initial share (percent) of the main window given to the graphics window
+   before it is fitted to the picture. */
+#define GRAPHICS_WIN_PERCENT 60
 
 /* The windows, and the size of the top one in characters */
 winid_t Bottom, Top;

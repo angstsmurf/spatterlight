@@ -21,8 +21,9 @@
 #include "minmax.h"
 #include "common_defines.h"
 
-/* Sentinel used in the parsed-command stream to mean "the next action
-   line continues this one" (i.e. multi-line action with a CONTINUE op). */
+/* Position of a section of a game file in GameInfo (such as
+   start_of_room_descriptions): the section follows the one before it
+   instead of having a fixed position. */
 #define FOLLOWS 0xffff
 
 /* Built-in verb codes that the interpreter needs to recognize directly
@@ -31,7 +32,8 @@
 #define TAKE 10
 #define DROP 18
 
-/* Sentinel noun value meaning "the player typed ALL" (TAKE/DROP ALL). */
+/* Bit in Command.allflag: this is the last of the commands that TAKE ALL
+   or DROP ALL expanded into. */
 #define LASTALL 128
 
 /* US-variant game-specific image */

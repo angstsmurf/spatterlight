@@ -61,7 +61,6 @@ glkunix_argumentlist_t glkunix_arguments[] = {
         "-x        Draw pictures in the ZX Spectrum palette, whatever the game file" },
     { "-a", glkunix_arg_NoValue,
         "-a        Always list what you carry in the upper window" },
-#else
 #endif
     { "", glkunix_arg_ValueFollows, "filename    file to load" },
 
