@@ -128,7 +128,7 @@ static void PatchOutBrokenClaymorgueImages(int first, int last, int unbroken)
     Output(message);
     for (int i = first; i <= last; i++) {
         if (i != unbroken)
-            for (int j = 0; j < GameHeader.NumRooms; j++) {
+            for (int j = 0; j <= GameHeader.NumRooms; j++) {
                 if (Rooms[j].Image == i) {
                     Rooms[j].Image = 255;
                 }
