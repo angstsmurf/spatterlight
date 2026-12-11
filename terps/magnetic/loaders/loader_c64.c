@@ -494,46 +494,25 @@ static const type32 c64_palette[16] = {
    of the table, and the colours for 3 are a byte for each cell. */
 static int decode_picture(const type8 *data, type32 len, int version, struct ldr_picture *pic)
 {
-	type8 buf[C64_MAX_DATA], table[256], three[3] = {0, 0, 0}, colour[4] = {0, 0, 0, 0};
-	type8 last = 0, byte = 0;
-	type32 expected = 0, done = 0, node = 0, pos, bits = 0, symbols = 0;
+	struct ldr_bit_reader r;
+	struct ldr_tree tree;
+	type8 buf[C64_MAX_DATA], table[256], three[3], colour[4] = {0, 0, 0, 0};
+	type8 last = 0;
+	type32 expected = 0, done = 0;
 	type32 table_size = 0, table_count = 0, cell, i, j, colours;
 	int format = 0, header = 1;
 
-	if (!len || (pos = 1 + (data[0] + 1) * 2) >= len)
+	if (!len || 1 + (data[0] + 1u) * 2 >= len)
 		return 0;
+	tree.nodes = data + 1;
+	tree.size = (data[0] + 1u) * 2;
+	tree.flags = LDR_TREE_BRANCH_HIGH;
+	ldr_bits_at(&r, data + 1 + tree.size, data + len);
 	memset(buf, 0, sizeof(buf));
 	while (header || done < expected)
 	{
-		type8 branch;
-
-		if (!bits)
-		{
-			if (pos >= len)
-				return 0;
-			byte = data[pos++];
-			bits = 8;
-		}
-		if (2 * node + 2 >= len)
+		if (!ldr_tree_triple(&r, &tree, 0x7F, three))
 			return 0;
-		branch = data[2 * node + (byte & 0x80 ? 1 : 2)];
-		byte <<= 1;
-		bits--;
-		if (branch & 0x80)
-		{
-			node = branch & 0x7F;
-			continue;
-		}
-		node = 0;
-		if (symbols < 3)
-		{
-			three[symbols++] = branch;
-			continue;
-		}
-		symbols = 0;
-		for (i = 0; i < 3; i++)
-			three[i] |= (branch << (2 + 2 * i)) & 0xC0;
-
 		if (header)
 		{
 			header = 0;

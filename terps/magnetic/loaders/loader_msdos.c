@@ -378,35 +378,29 @@ static const type8 ega_levels[4] = { 0, 2, 5, 7 };
 static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic)
 {
 	struct ldr_bit_reader r;
-	type32 tree_size, node = 0, stipples = 0, state = 0, count = 0;
+	struct ldr_tree tree;
+	type32 stipples = 0, state = 0, count = 0;
 	type32 width = 0, height = 0, done = 0, total = 0, ring_pos = 0;
 	type8 left[128], right[128], *ring = 0, last = 0;
 
 	memset(pic, 0, sizeof(*pic));
-	if (len < 4 || (tree_size = data[0]) + 3 > len)
+	if (len < 4 || data[0] + 3u > len)
 		return 0;
-	r.p = data + tree_size + 3;
-	r.end = data + len;
-	r.mask = 0;
-	r.byte = 0;
+	tree.nodes = data + 1;
+	tree.size = data[0];
+	tree.flags = 0;
+	ldr_bits_at(&r, data + tree.size + 3, data + len);
 	memset(left, 0, sizeof(left));
 	memset(right, 0, sizeof(right));
 
 	while (state < 7 || done < total)
 	{
-		int bit = ldr_next_bit(&r);
+		int symbol = ldr_tree_symbol(&r, &tree);
 		type32 sym, repeat = 0;
 
-		if (bit < 0)
+		if (symbol < 0)
 			break;
-		node = 2 * node + (bit == 0);
-		if (node >= tree_size)
-			break;
-		node = data[1 + node];
-		if (node < 0x80)
-			continue;
-		sym = node & 0x7F;
-		node = 0;
+		sym = (type32)symbol;
 
 		switch (state)
 		{

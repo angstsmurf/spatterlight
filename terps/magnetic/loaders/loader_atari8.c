@@ -154,42 +154,26 @@ static type16 atari_colour(type8 c)
 static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic)
 {
 	struct ldr_bit_reader r;
+	struct ldr_tree tree;
 	type8 three[3], codes[256], *bytes, last = 0;
-	type32 tree_size, node = 0, have = 0, colours = 0, black = 0, done = 0, i;
+	type32 colours = 0, black = 0, done = 0, i;
 	type32 code_count = 0, codes_read = 0;
-	int bit, state = 0, with_codes = 0;
+	int state = 0, with_codes = 0;
 
 	memset(pic, 0, sizeof(*pic));
-	if (len < 4 || (tree_size = 2 * (data[0] + 1u)) + 1 > len || !(bytes = malloc(ATARI_BYTES)))
+	if (len < 4 || 2 * (data[0] + 1u) + 1 > len || !(bytes = malloc(ATARI_BYTES)))
 		return 0;
-	r.p = data + 1 + tree_size;
-	r.end = data + len;
-	r.mask = 0;
-	r.byte = 0;
-	while (done < ATARI_BYTES && (bit = ldr_next_bit(&r)) >= 0)
+	tree.nodes = data + 1;
+	tree.size = 2 * (data[0] + 1u);
+	tree.flags = LDR_TREE_BRANCH_HIGH;
+	ldr_bits_at(&r, data + 1 + tree.size, data + len);
+	while (done < ATARI_BYTES && ldr_tree_triple(&r, &tree, 0x7F, three))
 	{
-		type32 branch = data[1 + 2 * node + (bit == 0)];
-
-		if (branch & 0x80)
-		{
-			node = branch & 0x7F;
-			if (2 * node + 1 >= tree_size)
-				break;
-			continue;
-		}
-		node = 0;
-		if (have < 3)
-		{
-			three[have++] = (type8)branch;
-			continue;
-		}
-		have = 0;
 		for (i = 0; i < 3 && done < ATARI_BYTES; i++)
 		{
-			type8 c = (type8)(three[i] | (branch << 2 & 0xC0));
+			type8 c = three[i];
 			type32 repeat = 0, j;
 
-			branch <<= 2;
 			if (state == 0)
 			{
 				black += c == 0;

@@ -545,32 +545,23 @@ static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic
 {
 	static const type8 levels[3] = { 0, 4, 7 };
 	struct ldr_bit_reader r;
-	type32 tree_size, node = 0, colours = 2, done = 0, i;
+	struct ldr_tree tree;
+	type32 colours = 2, done = 0, i;
 	type8 *pixels, last = 0;
-	int bit;
+	int symbol;
 
 	memset(pic, 0, sizeof(*pic));
-	if (len < 4 || (tree_size = 2 * (data[0] + 1u)) + 1 > len ||
-		!(pixels = malloc(2 * CPC_PIXELS)))
+	if (len < 4 || 2 * (data[0] + 1u) + 1 > len || !(pixels = malloc(2 * CPC_PIXELS)))
 		return 0;
+	tree.nodes = data + 1;
+	tree.size = 2 * (data[0] + 1u);
+	tree.flags = 0;
 	pic->palette[1] = 0x777;
-	r.p = data + 1 + tree_size;
-	r.end = data + len;
-	r.mask = 0;
-	r.byte = 0;
-	while (done < CPC_PIXELS && (bit = ldr_next_bit(&r)) >= 0)
+	ldr_bits_at(&r, data + 1 + tree.size, data + len);
+	while (done < CPC_PIXELS && (symbol = ldr_tree_symbol(&r, &tree)) >= 0)
 	{
-		type32 sym, repeat = 1;
+		type32 sym = (type32)symbol, repeat = 1;
 
-		node = data[1 + 2 * node + (bit == 0)];
-		if (node < 0x80)
-		{
-			if (2 * node + 1 >= tree_size)
-				break;
-			continue;
-		}
-		sym = node & 0x7F;
-		node = 0;
 		if (colours < 16)
 		{
 			if (sym >= 27)

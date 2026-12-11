@@ -129,6 +129,37 @@ static inline int ldr_next_bit(struct ldr_bit_reader *r)
 	return (r->byte & r->mask) != 0;
 }
 
+static inline void ldr_bits_at(struct ldr_bit_reader *r, const type8 *p, const type8 *end)
+{
+	r->p = p;
+	r->end = end;
+	r->mask = 0;
+	r->byte = 0;
+}
+
+/* A Huffman tree of node pairs: from node n, a 1 bit takes entry 2n and a
+   0 bit entry 2n + 1. An entry is a leaf if bit 7 is set (or clear, with
+   LDR_TREE_BRANCH_HIGH); its low seven bits are the symbol or the next
+   node. */
+#define LDR_TREE_BRANCH_HIGH 1
+#define LDR_TREE_PAD_ONES 2 /* bits past the end read as 1 */
+
+struct ldr_tree
+{
+	const type8 *nodes;
+	type32 size;
+	int flags;
+};
+
+/* Returns the next symbol, or -1 at the end or on an entry past the
+   tree. */
+int ldr_tree_symbol(struct ldr_bit_reader *r, const struct ldr_tree *t);
+
+/* Reads four symbols into three bytes: the first three, masked, with the
+   fourth's bits giving their top two bits, two by two from the low end.
+   Returns 0 if a symbol is missing. */
+int ldr_tree_triple(struct ldr_bit_reader *r, const struct ldr_tree *t, type8 mask, type8 out[3]);
+
 /* Unpacks a packed game file: a table size, the table, a big-endian
    count of byte triplets, then a bit stream of six-bit symbols. A symbol
    is found by following the tree in the table from node 0, taking the

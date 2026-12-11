@@ -368,49 +368,76 @@ const char *ldr_first_name(const char *a, const char *b)
 	return strcasecmp(ldr_base_name(b), ldr_base_name(a)) < 0 ? b : a;
 }
 
+/* Huffman trees */
+
+int ldr_tree_symbol(struct ldr_bit_reader *r, const struct ldr_tree *t)
+{
+	type32 node = 0;
+
+	for (;;)
+	{
+		int bit = ldr_next_bit(r), leaf;
+		type32 at;
+		type8 entry;
+
+		if (bit < 0)
+		{
+			if (!(t->flags & LDR_TREE_PAD_ONES))
+				return -1;
+			bit = 1;
+		}
+		if ((at = 2 * node + (bit == 0)) >= t->size)
+			return -1;
+		entry = t->nodes[at];
+		leaf = (entry & 0x80) != 0;
+		if (t->flags & LDR_TREE_BRANCH_HIGH)
+			leaf = !leaf;
+		if (leaf)
+			return entry & 0x7F;
+		node = entry & 0x7F;
+	}
+}
+
+int ldr_tree_triple(struct ldr_bit_reader *r, const struct ldr_tree *t, type8 mask, type8 out[3])
+{
+	int sym[4], j;
+
+	for (j = 0; j < 4; j++)
+		if ((sym[j] = ldr_tree_symbol(r, t)) < 0)
+			return 0;
+	for (j = 0; j < 3; j++)
+		out[j] = (type8)((sym[j] & mask) | ((sym[3] << (2 * j + 2)) & 0xC0));
+	return 1;
+}
+
 /* Packed game files */
 
 int ldr_unpack(const type8 *in, type32 in_len, struct ldr_buf *out)
 {
 	struct ldr_bit_reader r;
-	const type8 *table = in + 1;
-	type32 table_size, count, i, j;
+	struct ldr_tree tree;
+	type32 count, i;
 
 	if (in_len >= 2 && ldr_starts_with_lea(in))
 	{
 		ldr_buf_add(out, in, in_len);
 		return !out->failed;
 	}
-	if (in_len < 3 || in_len < (table_size = in[0]) + 3)
+	if (in_len < 3 || in_len < in[0] + 3u)
 		return 0;
-	count = be16(in + 1 + table_size);
-	r.p = in + 3 + table_size;
-	r.end = in + in_len;
-	r.mask = 0;
-	r.byte = 0;
+	/* The last bits may lie past the end of the file. */
+	tree.nodes = in + 1;
+	tree.size = in[0];
+	tree.flags = LDR_TREE_PAD_ONES;
+	count = be16(in + 1 + tree.size);
+	ldr_bits_at(&r, in + 3 + tree.size, in + in_len);
 	for (i = 0; i < count; i++)
 	{
-		type8 sym[4];
+		type8 three[3];
 
-		for (j = 0; j < 4; j++)
-		{
-			type32 node = 0;
-
-			while (node < 0x80)
-			{
-				int bit = ldr_next_bit(&r);
-
-				/* The last bits may lie past the end of the file. */
-				node = 2 * node + (bit == 0);
-				if (node >= table_size)
-					return 0;
-				node = table[node];
-			}
-			sym[j] = (type8)(node & 0x3F);
-		}
-		for (j = 0; j < 3; j++)
-			sym[j] |= (type8)((sym[3] << (2 * j + 2)) & 0xC0);
-		ldr_buf_add(out, sym, 3);
+		if (!ldr_tree_triple(&r, &tree, 0x3F, three))
+			return 0;
+		ldr_buf_add(out, three, 3);
 	}
 	return !out->failed;
 }

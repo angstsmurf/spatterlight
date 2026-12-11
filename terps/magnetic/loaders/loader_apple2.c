@@ -628,43 +628,29 @@ static int read_directory(const struct apple_set *s, type8 *tracks, type8 *secto
    there is no picture. */
 static int decode_picture(const struct apple_set *s, type8 track, type8 sector, struct ldr_picture *pic)
 {
-	const type8 *disk = s->disk[track & 0x80 ? 2 : track & 0x40 ? 1 : 0], *tree;
-	type32 at = ((type32)(track & 0x1F) * SECTORS + sector) * SECTOR, out = 0, node = 0, nodes;
+	const type8 *disk = s->disk[track & 0x80 ? 2 : track & 0x40 ? 1 : 0];
+	type32 at = ((type32)(track & 0x1F) * SECTORS + sector) * SECTOR, out = 0;
 	type32 row, x, k;
-	type8 *screen, mask = 0, byte = 0;
-	int zero = 0;
+	struct ldr_bit_reader r;
+	struct ldr_tree tree;
+	type8 *screen;
+	int zero = 0, symbol;
 
 	if (!disk || at + 3 >= DISK_SIZE)
 		return 0;
-	tree = disk + at + 1;
-	nodes = disk[at] / 2u + 1;
-	at += 1 + 2 * nodes;
+	tree.nodes = disk + at + 1;
+	tree.size = 2 * (disk[at] / 2u + 1);
+	tree.flags = 0;
+	at += 1 + tree.size;
 	if (at >= DISK_SIZE)
 		return 0;
 	if (!(screen = calloc(2, SCREEN_SIZE)))
 		return 0;
-	while (out < 2 * SCREEN_SIZE)
+	ldr_bits_at(&r, disk + at, disk + DISK_SIZE);
+	while (out < 2 * SCREEN_SIZE && (symbol = ldr_tree_symbol(&r, &tree)) >= 0)
 	{
-		type8 branch;
+		type8 branch = (type8)symbol;
 
-		if (!mask)
-		{
-			if (at >= DISK_SIZE)
-				break;
-			mask = 0x80;
-			byte = disk[at++];
-		}
-		branch = tree[2 * node + (byte & mask ? 0 : 1)];
-		mask >>= 1;
-		if (!(branch & 0x80))
-		{
-			if (branch >= nodes)
-				break;
-			node = branch;
-			continue;
-		}
-		node = 0;
-		branch &= 0x7F;
 		if (zero)
 		{
 			if (branch)
