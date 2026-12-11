@@ -617,6 +617,10 @@ static uint8_t *load_rtpi_disk_payload(uint8_t *data, size_t datalength) {
     size_t dst_off = DSK_GROM_DST_START;
     size_t src_off = DSK_GROM_SRC_START;
     while (dst_off < DSK_GROM_DST_END) {
+        if (src_off + DSK_RECORD_SIZE > datalength) {
+            free(grom_data);
+            return NULL;
+        }
         memcpy(grom_data + dst_off, data + src_off, DSK_RECORD_SIZE);
         src_off += DSK_SECTOR_SIZE;
         dst_off += DSK_RECORD_SIZE;

@@ -34,6 +34,13 @@
    by Parsec (Denmark) use this RLE scheme: Pirate Adventure, Voodoo Castle,
    Strange Odyssey, and Buckaroo Banzai. Operates backwards through memory,
    expanding either literal runs or repeated byte-pairs. */
+/* Where the Parsec loader's register values lie in the decompressed
+   snapshot: the source pointer of the first pass (HL), and the start
+   (BC) and end (DE) of the second */
+#define PARSEC_FIRST_PASS_SOURCE 0x1b42
+#define PARSEC_SECOND_PASS_START 0x1b48
+#define PARSEC_SECOND_PASS_END   0x1b4b
+
 static uint8_t *DecompressParsec(uint8_t *start, uint8_t *end, uint8_t *dataptr)
 {
     if (dataptr - 3 < entire_file) {
@@ -272,20 +279,21 @@ GameIDType DetectZXSpectrum(void)
        addresses) are stored in saved Z80 registers at fixed offsets.
        Addresses are adjusted by -ZX_RAM_BASE (0x4000) to convert from
        the Spectrum's memory map to the file buffer. */
-    if (!detectedGame && was_z80_snapshot) {
+    if (!detectedGame && was_z80_snapshot && file_length > PARSEC_SECOND_PASS_END + 1) {
         uint8_t *file_data = entire_file;
         /* HL: source pointer for the first Parsec pass (the compressed
            data inside the snapshot). */
-        uint16_t HL = READ_LE_UINT16(file_data + 0x1b42) - ZX_RAM_BASE;
+        uint16_t HL = READ_LE_UINT16(file_data + PARSEC_FIRST_PASS_SOURCE) - ZX_RAM_BASE;
         uint8_t *first_pass_result = 0;
         if (HL < file_length)
             first_pass_result = DecompressParsec(&file_data[0x0fff], &file_data[0x07ff], &file_data[HL]);
         if (first_pass_result) {
             /* BC/DE: output start/end for the second Parsec pass, which
                unpacks the first-pass result into its final position. */
-            uint16_t BC = READ_LE_UINT16(file_data + 0x1b48) - ZX_RAM_BASE;
-            uint16_t DE = READ_LE_UINT16(file_data + 0x1b4b) - ZX_RAM_BASE;
-            DecompressParsec(&file_data[BC], &file_data[DE], first_pass_result);
+            uint16_t BC = READ_LE_UINT16(file_data + PARSEC_SECOND_PASS_START) - ZX_RAM_BASE;
+            uint16_t DE = READ_LE_UINT16(file_data + PARSEC_SECOND_PASS_END) - ZX_RAM_BASE;
+            if (BC < file_length && DE < file_length)
+                DecompressParsec(&file_data[BC], &file_data[DE], first_pass_result);
             dict_type = GetId(entire_file, file_length, &dict_offset);
             if (dict_type == NOT_A_GAME)
                 Fatal("Unsupported game!");

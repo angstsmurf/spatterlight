@@ -179,9 +179,12 @@ static void ReloadDatabaseFromCompanion(uint8_t *companionfile, size_t companion
     free(closeups);
 }
 
+#define CLAYMORGUE_INVENTORY_IMAGE_OFFSET 0x7e84
+#define CLAYMORGUE_INVENTORY_IMAGE_SIZE   0x4f8
+
 /* The database is loaded: set up the system and find the pictures.
    Takes ownership of companionfile. */
-static void SetUpApple2Images(uint8_t *datafile, uint8_t *companionfile,
+static void SetUpApple2Images(uint8_t *datafile, size_t datasize, uint8_t *companionfile,
     size_t companionsize, int isnib, uint8_t *sf, size_t extent)
 {
     CurrentSys = SYS_APPLE2;
@@ -189,10 +192,13 @@ static void SetUpApple2Images(uint8_t *datafile, uint8_t *companionfile,
     ImageWidth = A2_IMAGE_WIDTH;
     ImageHeight = A2_IMAGE_HEIGHT;
 
-    if (CurrentGame == CLAYMORGUE_US_126) {
-        size_t invsize = 0x4f8;
+    /* This Claymorgue release keeps its inventory picture in the
+       database file */
+    if (CurrentGame == CLAYMORGUE_US_126
+        && datasize >= CLAYMORGUE_INVENTORY_IMAGE_OFFSET + CLAYMORGUE_INVENTORY_IMAGE_SIZE) {
+        size_t invsize = CLAYMORGUE_INVENTORY_IMAGE_SIZE;
         uint8_t *inv = MemAlloc(invsize);
-        memcpy(inv, datafile + 0x7e84, invsize);
+        memcpy(inv, datafile + CLAYMORGUE_INVENTORY_IMAGE_OFFSET, invsize);
         SetA2InventoryImage(inv, invsize);
     }
     if (companionfile != NULL) {
@@ -329,7 +335,7 @@ GameIDType DetectApple2(uint8_t **sf, size_t *extent)
     if (result != UNKNOWN_GAME) {
         if (closeups == NULL && companionfile != NULL)
             closeups = ReadA2CloseupsFromCompanion(companionfile, companionsize, isnib);
-        SetUpApple2Images(datafile, companionfile, companionsize, isnib, *sf, disksize);
+        SetUpApple2Images(datafile, *extent, companionfile, companionsize, isnib, *sf, disksize);
         if (closeups) {
             SetA2Closeups(closeups);
             AddExtraCloseups(result);
