@@ -713,16 +713,98 @@ static size_t quietest_seam(struct music *m, size_t repeat_from)
 	return best;
 }
 
+/* Puts the front program in memory, with the libraries and the return to
+   the host, and gets the processor ready to start it. */
+static void load_front(struct music *m, type8 *memory, const type8 *front,
+	type32 text)
+{
+	type32 i;
+
+	next_frame(m);
+	/* Exec turns the interrupts' master switch on at boot. The Pawn's
+	   player reads INTENAR, turns the audio interrupts off while it
+	   starts its notes and writes back what it read: without the master
+	   bit in it the channels' interrupts, which move each instrument on
+	   from its attack to its loop, would never come. */
+	m->intena = INT_MASTER;
+	memcpy(memory + PROGRAM, front + 28, text);
+	for (i = 0; i < MAX_LIBRARIES * LIBRARY_SIZE; i += 2)
+	{
+		memory[LIBRARIES + i] = 0xa0;
+		if (i % LIBRARY_SIZE >= LIBRARY_BASE)
+			memory[LIBRARIES + i] = 0;
+	}
+	memory[RETURN_TO_HOST] = 0xa0;
+	m68k_init(&m->cpu, memory, MEMORY);
+	m->cpu.user = m;
+	m->cpu.hook = system_call;
+	m->cpu.io = custom;
+	m->cpu.after = after;
+	m68k_poke32(&m->cpu, 4, LIBRARIES + LIBRARY_BASE);
+	m68k_set_sr(&m->cpu, 0);
+	m->cpu.a[7] = STACK;
+	m->cpu.pc = PROGRAM;
+}
+
+/* Plays the tune frame by frame until it starts again, ends in silence or
+   is too long. Returns 1 if it goes round, with *repeat_from the frame of
+   the sound it goes back to. */
+static int record_tune(struct music *m, const type8 *program, type32 text,
+	size_t *repeat_from)
+{
+	long frames;
+	type32 i;
+
+	m->frames = 0;
+	m->quiet = 0;
+	m->sounded = 0;
+	for (frames = 0; frames < MAX_FRAMES && !m->failed; frames++)
+	{
+		unsigned long end = m->played + FRAME;
+		type32 left;
+
+		/* The tunes go round for ever. The player keeps all it knows
+		   in the program, so when that is as it was once before, it
+		   is about to play again what it played from then on. */
+		if (!state_of(m, program, text, &m->state[frames]))
+		{
+			m->failed = 1;
+			break;
+		}
+		m->sound_at[frames] = m->frames;
+		for (i = (type32)m->state[frames] & (SEEN - 1); m->frame_of[i];
+			i = (i + 1) & (SEEN - 1))
+			if (m->state[m->frame_of[i] - 1] == m->state[frames])
+				break;
+		if (m->frame_of[i])
+		{
+			*repeat_from = m->sound_at[m->frame_of[i] - 1];
+			return 1;
+		}
+		m->frame_of[i] = (int)frames + 1;
+		call(m, m->blank_code, m->blank_data, 2000000);
+		left = end > m->played ? (type32)(end - m->played) : 0;
+		/* The rest of the frame, with the processor idle. */
+		while (left && !m->failed)
+		{
+			left -= play(m, left);
+			interrupt(m);
+		}
+		if (m->sounded && m->quiet > (long)SILENCE * (RATE / 50))
+			break;
+	}
+	return 0;
+}
+
 type8 *amiga_title_music(const type8 *disk, size_t disk_size,
 	const char *folder, const type8 *front, type32 front_length,
 	type32 *length, type32 *repeat)
 {
 	struct music *m;
 	size_t repeat_from = 0;
-	int repeats = 0;
-	type32 text, bss, i;
+	int repeats;
+	type32 text, bss;
 	type8 *memory, *out = 0;
-	long frames;
 	int n;
 
 	*repeat = 0;
@@ -749,74 +831,13 @@ type8 *amiga_title_music(const type8 *disk, size_t disk_size,
 	m->libraries = 1; /* exec is open */
 	m->dos = MAX_LIBRARIES;
 	m->heap = HEAP;
-	next_frame(m);
-	/* Exec turns the interrupts' master switch on at boot. The Pawn's
-	   player reads INTENAR, turns the audio interrupts off while it
-	   starts its notes and writes back what it read: without the master
-	   bit in it the channels' interrupts, which move each instrument on
-	   from its attack to its loop, would never come. */
-	m->intena = INT_MASTER;
-	memcpy(memory + PROGRAM, front + 28, text);
-	for (i = 0; i < MAX_LIBRARIES * LIBRARY_SIZE; i += 2)
-	{
-		memory[LIBRARIES + i] = 0xa0;
-		if (i % LIBRARY_SIZE >= LIBRARY_BASE)
-			memory[LIBRARIES + i] = 0;
-	}
-	memory[RETURN_TO_HOST] = 0xa0;
-	m68k_init(&m->cpu, memory, MEMORY);
-	m->cpu.user = m;
-	m->cpu.hook = system_call;
-	m->cpu.io = custom;
-	m->cpu.after = after;
-	m68k_poke32(&m->cpu, 4, LIBRARIES + LIBRARY_BASE);
-	m68k_set_sr(&m->cpu, 0);
-	m->cpu.a[7] = STACK;
-	m->cpu.pc = PROGRAM;
+	load_front(m, memory, front, text);
 
 	/* Up to where it waits for a key. */
 	m68k_run(&m->cpu, STARTUP_LIMIT);
 	if (m->waiting && !m->failed && m->blank_code)
 	{
-		m->frames = 0;
-		m->quiet = 0;
-		m->sounded = 0;
-		for (frames = 0; frames < MAX_FRAMES && !m->failed; frames++)
-		{
-			unsigned long end = m->played + FRAME;
-			type32 left;
-
-			/* The tunes go round for ever. The player keeps all it knows
-			   in the program, so when that is as it was once before, it
-			   is about to play again what it played from then on. */
-			if (!state_of(m, memory + PROGRAM, text, &m->state[frames]))
-			{
-				m->failed = 1;
-				break;
-			}
-			m->sound_at[frames] = m->frames;
-			for (i = (type32)m->state[frames] & (SEEN - 1); m->frame_of[i];
-				i = (i + 1) & (SEEN - 1))
-				if (m->state[m->frame_of[i] - 1] == m->state[frames])
-					break;
-			if (m->frame_of[i])
-			{
-				repeat_from = m->sound_at[m->frame_of[i] - 1];
-				repeats = 1;
-				break;
-			}
-			m->frame_of[i] = (int)frames + 1;
-			call(m, m->blank_code, m->blank_data, 2000000);
-			left = end > m->played ? (type32)(end - m->played) : 0;
-			/* The rest of the frame, with the processor idle. */
-			while (left && !m->failed)
-			{
-				left -= play(m, left);
-				interrupt(m);
-			}
-			if (m->sounded && m->quiet > (long)SILENCE * (RATE / 50))
-				break;
-		}
+		repeats = record_tune(m, memory + PROGRAM, text, &repeat_from);
 		if (!m->failed && m->sounded)
 		{
 			/* Keep a second of the silence at the end. */
