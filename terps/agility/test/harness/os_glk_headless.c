@@ -12,8 +12,8 @@
  *
  * Built with the defines of the Xcode "agility" target: GLK, __unix, GARGLK
  * and SPATTERLIGHT (which selects the port's pictures and music).
- * os_glk_input.c alone is compiled with agt_input renamed to
- * gagt_harness_agt_input, so that the agt_input below can wrap it.
+ * The constructor below installs the port's gagt_input_filter hook for the
+ * harness-only #classicsave and #classicrestore commands.
  */
 
 #include <stdio.h>
@@ -64,6 +64,8 @@ void gettempdir(void) {}
    whole line again.  The commands are echoed, so they show in the transcript. */
 extern int gli_script_keys;
 
+static int classic_filter(const char *line);
+
 __attribute__((constructor)) static void agil_headless_setup(void)
 {
     /* The RNG (token.c get_random -> erkyrath_random) is seeded 1234 under
@@ -71,16 +73,13 @@ __attribute__((constructor)) static void agil_headless_setup(void)
        Without it every run is clock-seeded and nothing can be diffed. */
     gli_determinism = 1;
     gli_script_keys = 1;
+    gagt_input_filter = classic_filter;
 }
 
 #include <ctype.h>
 #include <string.h>
 #include <strings.h>
 #include "classicsave.h"
-
-/* The port's own agt_input, renamed when os_glk_input.c is built for the
-   suite; the agt_input below wraps it for the harness-only #classic commands. */
-char *gagt_harness_agt_input(int in_type);
 
 /* The name a #classic command gives, upper-cased, with .$AV unless it
    has an extension; a path may name a folder. */
@@ -192,18 +191,15 @@ static void classic_restore(const char *arg)
     classic_restore_finish();
 }
 
-char *agt_input(int in_type)
+/* gagt_input_filter: run a #classic command line, which the engine then
+   never sees; agt_input() calls this for command lines only. */
+static int classic_filter(const char *line)
 {
-    for (;;) {
-        char *s = gagt_harness_agt_input(in_type);
-        if (in_type != INPUT_COMMAND || s == NULL)
-            return s;
-        if (strncasecmp(s, "#classicsave", 12) == 0)
-            classic_save(s + 12);
-        else if (strncasecmp(s, "#classicrestore", 15) == 0)
-            classic_restore(s + 15);
-        else
-            return s;
-        free(s);
-    }
+    if (strncasecmp(line, "#classicsave", 12) == 0)
+        classic_save(line + 12);
+    else if (strncasecmp(line, "#classicrestore", 15) == 0)
+        classic_restore(line + 15);
+    else
+        return 0;
+    return 1;
 }

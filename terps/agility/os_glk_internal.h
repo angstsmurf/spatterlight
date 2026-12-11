@@ -343,6 +343,7 @@ int gagt_command_escape (const char *string);
 /* os_glk_input.c */
 void gagt_event_wait_2 (glui32 wait_type_1, glui32 wait_type_2, event_t *event);
 int gagt_event_in_glk_select (void);
+extern int (*gagt_input_filter) (const char *line);
 
 /* os_glk_pictures.c */
 void gagt_pictures_redraw (void);

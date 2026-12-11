@@ -161,22 +161,73 @@ gagt_input_finish (char *buffer, int add_newline)
 
 
 /*
- * agt_input()
+ * gagt_input_preprocess()
+ *
+ * The port's own handling of a line just typed, when abbreviations or
+ * local commands are enabled.  A line whose first non-space character is a
+ * quote loses the quote and is used as it is.  Otherwise abbreviations are
+ * expanded (not for the Dutch runtime, which has its own), a standalone
+ * "help" is noted for the help hints, and a Glk port command is run.
+ * Returns TRUE if the line was a port command; the caller then hands the
+ * engine an empty line.
+ */
+static int
+gagt_input_preprocess (char *buffer, int length)
+{
+  char *typed;
+
+  if (!gagt_abbreviations_enabled && !gagt_commands_enabled)
+    return FALSE;
+
+  typed = buffer + strspn (buffer, "\t ");
+  if (typed[0] == '\'')
+    {
+      /* Delete the quote with memmove(). */
+      memmove (typed, typed + 1, strlen (typed));
+      return FALSE;
+    }
+
+  if (gagt_abbreviations_enabled && !dutch_agt)
+    gagt_expand_abbreviations (buffer, length);
+
+  if (gagt_commands_enabled)
+    {
+      const char *rest;
+
+      typed = buffer + strspn (buffer, "\t ");
+      if (strncasecmp (typed, "help", strlen ("help")) == 0)
+        {
+          rest = typed + strlen ("help");
+          if (strspn (rest, "\t ") == strlen (rest))
+            gagt_display_register_help_request ();
+        }
+
+      if (gagt_command_escape (buffer))
+        {
+          gagt_display_silence_help_hints ();
+          buffer[0] = '\0';
+          return TRUE;
+        }
+    }
+
+  return FALSE;
+}
+
+
+/*
+ * gagt_read_line()
  *
  * Read a line from the keyboard, allocating space for it using malloc.
- * in_type is an agt_input_kind (interp.h).
- *
- * Since it's unclear what use we can make of this information in Glk,
- * for the moment the argument is ignored.  It seems that no-one else
- * uses it, either.
+ * in_type is an agt_input_kind (interp.h), and only used for the debug
+ * trace.
  *
  * A line from a read log is used as it is: it was written by an input log
  * after abbreviation expansion and without glk commands, so it is not
  * expanded or checked for glk commands again, and it is not copied to an
  * input log open at the same time.  It keeps its '\n', as it always has.
  */
-char *
-agt_input (int in_type)
+static char *
+gagt_read_line (int in_type)
 {
   event_t event;
   int length;
@@ -210,59 +261,9 @@ agt_input (int in_type)
   assert (event.val1 < (glui32) length);
   buffer[event.val1] = '\0';
 
-  /*
-   * If neither abbreviations nor local commands are enabled, use the data
-   * read above without further massaging.
-   */
-  if (gagt_abbreviations_enabled || gagt_commands_enabled)
-    {
-      char *typed;
-
-      /*
-       * If the first non-space input character is a quote, bypass all
-       * abbreviation expansion and local command recognition, and use the
-       * unadulterated input, less introductory quote.
-       */
-      typed = buffer + strspn (buffer, "\t ");
-      if (typed[0] == '\'')
-        {
-          /* Delete the quote with memmove(). */
-          memmove (typed, typed + 1, strlen (typed));
-        }
-      else
-        {
-          /* Check for, and expand, any abbreviated commands. */
-          /* The Dutch runtime has its own abbreviations. */
-          if (gagt_abbreviations_enabled && !dutch_agt)
-            gagt_expand_abbreviations (buffer, length);
-
-          /*
-           * Check for standalone "help", then for Glk port special commands;
-           * suppress the interpreter's use of this input for Glk commands.
-           */
-          if (gagt_commands_enabled)
-            {
-              int posn;
-
-              posn = strspn (buffer, "\t ");
-              if (strncasecmp (buffer + posn, "help", strlen ("help"))== 0)
-                {
-                  if (strspn (buffer + posn + strlen ("help"), "\t ")
-                      == strlen (buffer + posn + strlen ("help")))
-                    {
-                      gagt_display_register_help_request ();
-                    }
-                }
-
-              if (gagt_command_escape (buffer))
-                {
-                  gagt_display_silence_help_hints ();
-                  buffer[0] = '\0';
-                  return buffer;
-                }
-            }
-        }
-    }
+  /* A Glk port command is neither logged nor seen by the engine. */
+  if (gagt_input_preprocess (buffer, length))
+    return buffer;
 
   /*
    * If there is an input log active, log this input string to it.  Note that
@@ -279,6 +280,49 @@ agt_input (int in_type)
 
   gagt_debug ("agt_input", "in_type=%d -> '%s'", in_type, buffer);
   return buffer;
+}
+
+
+/*
+ * A hook for a host that wants commands of its own: given each command line
+ * the player enters, it returns TRUE if it consumed the line, and agt_input()
+ * then reads another.  NULL in the app; the walkthrough harness sets it.
+ */
+int (*gagt_input_filter) (const char *line) = NULL;
+
+/*
+ * agt_input()
+ *
+ * The engine's line input: gagt_read_line(), passing command lines (not
+ * answers, numbers or names) through any gagt_input_filter first.
+ */
+char *
+agt_input (int in_type)
+{
+  for (;;)
+    {
+      char *line;
+
+      line = gagt_read_line (in_type);
+      if (!gagt_input_filter || in_type != INPUT_COMMAND || line == NULL
+          || !gagt_input_filter (line))
+        return line;
+      rfree (line);
+    }
+}
+
+
+/*
+ * gagt_key_string()
+ *
+ * The key and a newline, or just the newline if the key was Return.
+ */
+static void
+gagt_key_string (char key, char buffer[3])
+{
+  buffer[0] = key;
+  buffer[1] = key == '\n' ? '\0' : '\n';
+  buffer[2] = '\0';
 }
 
 
@@ -301,6 +345,7 @@ agt_getkey (rbool echo_char)
   event_t event;
   char buffer[3];
   char logbuffer[GAGT_INPUTBUFFER_LENGTH + 1];
+  char key;
   assert (glk_stream_get_current ());
 
   gagt_input_prologue ();
@@ -312,9 +357,7 @@ agt_getkey (rbool echo_char)
    */
   if (gagt_readlog_next_line (logbuffer, sizeof (logbuffer)) > 0)
     {
-      buffer[0] = logbuffer[0];
-      buffer[1] = buffer[0] == '\n' ? '\0' : '\n';
-      buffer[2] = '\0';
+      gagt_key_string (logbuffer[0], buffer);
 
       /* Echo the character just read in input style. */
       gagt_styled_string (style_Input, buffer);
@@ -339,9 +382,8 @@ agt_getkey (rbool echo_char)
    * Save the character into a short string buffer, converting Return
    * to newline, and adding a newline if not Return.
    */
-  buffer[0] = event.val1 == keycode_Return ? '\n' : event.val1;
-  buffer[1] = buffer[0] == '\n' ? '\0' : '\n';
-  buffer[2] = '\0';
+  key = event.val1 == keycode_Return ? '\n' : (char) event.val1;
+  gagt_key_string (key, buffer);
 
   /* If there is an input log active, log this input string to it. */
   if (gagt_inputlog_stream)

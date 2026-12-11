@@ -64,8 +64,6 @@ $(B)/asan/%.o: %.c $(HEADERS) | $(B)/asan
 OPT = $(CFLAGS)
 $(B)/asan/%.o: OPT = $(ASANFLAGS)
 $(B)/randomness.o $(B)/asan/randomness.o: DEFS =
-# The harness wraps agt_input (harness/os_glk_headless.c).
-$(B)/os_glk_input.o $(B)/asan/os_glk_input.o: DEFS += -Dagt_input=gagt_harness_agt_input
 
 $(B) $(B)/asan:
 	mkdir -p $@
