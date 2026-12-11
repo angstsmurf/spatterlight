@@ -48,7 +48,6 @@ struct image_patch {
 };
 
 static const struct image_patch image_patches[] = {
-    { UNKNOWN_GAME, 0, 0, 0, "" },
     /* Claymorgue C64: Many images are hopelessly broken,
        but some can be salvaged.
        12. "Dungeon" room with door */
@@ -76,41 +75,33 @@ static const struct image_patch image_patches[] = {
     /* 11. Secret Mission. White visitor's room with window. Broken in
            D64 version */
     { SECRET_MISSION_C64, 11, 88, 2, "\x90\x18" },
-    /* 33. Key on window sill, fix middle segment rotation */
+    /* 33. Key on window sill, fix middle segment rotation. The same in
+       both versions. */
     { SECRET_MISSION, 33, 2, 1, "\xa0" },
-    /* 33. Key on window sill, fix middle segment rotation */
     { SECRET_MISSION_C64, 33, 2, 1, "\xa0" },
-    /* (The broken glass still needs a proper fix to match the background
-       pattern)
-       38. Broken glass on window sill, fix bg colour */
+    /* 38. Broken glass on window sill, fix bg colour. The same in both
+       versions. (The broken glass still needs a proper fix to match the
+       background pattern.) */
     { SECRET_MISSION, 38, 53, 1, "\x53" },
-    /* 38. Broken glass on window sill, fix bg colour */
     { SECRET_MISSION_C64, 38, 53, 1, "\x53" },
     /* 34. Left half of room with bricks and pillars, minor misplaced line */
     { SEAS_OF_BLOOD_C64, 34, 471, 1, "\xa0" },
-    { NUMGAMES, 0, 0, 0, "" },
 };
 
-/* Search the patch table for an entry matching (game, image_number),
-   starting after index 'start'. Returns the index, or 0 (the sentinel)
-   if no more patches exist. Called in a loop to apply multiple patches
-   to the same image. */
-static int FindImagePatch(GameIDType game, int image_number, int start)
-{
-    for (int i = start + 1; image_patches[i].id != NUMGAMES; i++) {
-        if (image_patches[i].id == game && image_patches[i].picture_number == image_number) {
-            return i;
-        }
-    }
-    return 0;
-}
+#define NUM_IMAGE_PATCHES (sizeof(image_patches) / sizeof(image_patches[0]))
 
-static void Patch(uint8_t *offset, int patch_number)
+/* Apply the patches of this game to an image. A patch that would reach
+   past the end of the data is left out. */
+static void PatchImage(Image *img, int picture_number)
 {
-    const struct image_patch *patch = &image_patches[patch_number];
-    for (int i = 0; i < patch->number_of_bytes; i++) {
-        const char newval = patch->patch[i];
-        offset[i + patch->offset] = (uint8_t)newval;
+    for (size_t i = 0; i < NUM_IMAGE_PATCHES; i++) {
+        const struct image_patch *patch = &image_patches[i];
+        if (patch->id != CurrentGame || patch->picture_number != picture_number)
+            continue;
+        if ((size_t)(patch->offset + patch->number_of_bytes) > img->datasize)
+            continue;
+        for (int j = 0; j < patch->number_of_bytes; j++)
+            img->imagedata[patch->offset + j] = (uint8_t)patch->patch[j];
     }
 }
 
@@ -167,7 +158,7 @@ static const HulkImageTables hulk_tables_zx = { 0x26db, 0x2798, 0x27bc, 0x276e, 
    offsets across four tables: rooms (0–9), items (10–27),
    close-ups (28–33), and specials (34+). Later versions store
    all offsets in a single contiguous LE16 table at pos. */
-static void ReadImageOffsets(uint16_t *image_offsets, int numgraphics,
+static int ReadImageOffsets(uint16_t *image_offsets, int numgraphics,
     uint8_t *pos, const HulkImageTables *hulk)
 {
     for (int i = 0; i < numgraphics; i++) {
@@ -184,24 +175,30 @@ static void ReadImageOffsets(uint16_t *image_offsets, int numgraphics,
                 address = hulk->special_image_offsets + (i - HULK_FIRST_SPECIAL_IMAGE) * 2;
             }
 
-            address += file_baseline_offset;
-            address = READ_LE_UINT16(entire_file + address);
+            size_t table_entry = (size_t)address + file_baseline_offset;
+            if (table_entry + 2 > file_length)
+                return 0;
+            address = READ_LE_UINT16(entire_file + table_entry);
 
             image_offsets[i] = address + hulk->image_offset;
         } else {
             image_offsets[i] = READ_LE_UINT16_AND_ADVANCE(&pos);
         }
     }
+    return 1;
 }
 
 /* Read an image header. The data stream starts with width and
    height (in tiles), followed by x/y screen offsets in version 1+.
    Version 0 (Hulk) stores item image coordinates in a separate
-   table and has no offsets for room or special images. */
-static void ReadImageHeader(Image *img, uint8_t **posptr, int picture_number,
+   table and has no offsets for room or special images. Returns 0 if
+   the header is not in the file. */
+static int ReadImageHeader(Image *img, uint8_t **posptr, int picture_number,
     const HulkImageTables *hulk)
 {
     uint8_t *pos = *posptr;
+    if (EndOfGraphicsData - pos < (hulk == NULL ? 4 : 2))
+        return 0;
 
     img->width = *pos++;
     if (img->width > IRMAK_IMGWIDTH)
@@ -224,6 +221,8 @@ static void ReadImageHeader(Image *img, uint8_t **posptr, int picture_number,
         if (picture_number >= HULK_FIRST_ITEM_IMAGE && picture_number < HULK_FIRST_CLOSEUP_IMAGE) {
             size_t coordinates = hulk->coordinates + file_baseline_offset
                 + picture_number - HULK_FIRST_ITEM_IMAGE;
+            if (coordinates + HULK_NUM_ITEM_IMAGES >= file_length)
+                return 0;
             img->xoff = entire_file[coordinates];
             img->yoff = entire_file[coordinates + HULK_NUM_ITEM_IMAGES];
         } else {
@@ -232,6 +231,7 @@ static void ReadImageHeader(Image *img, uint8_t **posptr, int picture_number,
     }
 
     *posptr = pos;
+    return 1;
 }
 
 static void SetFullScreenHeader(Image *img)
@@ -307,8 +307,6 @@ void SagaGraphicsSetup(size_t imgoffset)
 
     EndOfGraphicsData = entire_file + file_length;
 
-    uint16_t image_offsets[Game->number_of_pictures];
-
     if (palchosen == NO_PALETTE) {
         palchosen = Game->palette;
     }
@@ -366,24 +364,31 @@ void SagaGraphicsSetup(size_t imgoffset)
         }
     }
 
+    uint16_t *image_offsets = MemAlloc(sizeof(uint16_t) * numgraphics);
+    if (!ReadImageOffsets(image_offsets, numgraphics, pos, hulk)) {
+        free(image_offsets);
+        EnterTextOnlyMode("image offset table is outside the file");
+        return;
+    }
+
     images = (Image *)MemAlloc(sizeof(Image) * numgraphics);
     Image *img = images;
-
-    ReadImageOffsets(image_offsets, numgraphics, pos, hulk);
 
     int broken_claymorgue_pictures = 0;
 
     for (int picture_number = 0; picture_number < numgraphics; picture_number++) {
         pos = SeekToPos(image_offsets[picture_number] + data_offset);
-        if (pos == NULL) {
+        if (pos != NULL && !ReadImageHeader(img, &pos, picture_number, hulk))
+            pos = NULL;
+        if (pos != NULL)
+            SalvageClaymorgueImage(img, &pos, picture_number, &broken_claymorgue_pictures);
+        if (pos == NULL || pos > EndOfGraphicsData) {
+            free(image_offsets);
             free(images);
             images = NULL;
             EnterTextOnlyMode("image data is outside the file");
             return;
         }
-
-        ReadImageHeader(img, &pos, picture_number, hulk);
-        SalvageClaymorgueImage(img, &pos, picture_number, &broken_claymorgue_pictures);
 
         /* Point imagedata at the start of this image's tile/attribute
            stream. datasize is a conservative upper bound (to end of
@@ -392,14 +397,12 @@ void SagaGraphicsSetup(size_t imgoffset)
         img->imagedata = pos;
         img->datasize = EndOfGraphicsData - pos;
 
-        int patch = FindImagePatch(CurrentGame, picture_number, 0);
-        while (patch) {
-            Patch(img->imagedata, patch);
-            patch = FindImagePatch(CurrentGame, picture_number, patch);
-        }
+        PatchImage(img, picture_number);
 
         img++;
     }
+
+    free(image_offsets);
 
     InitIrmak(Game->number_of_pictures, Game->picture_format_version);
 }
