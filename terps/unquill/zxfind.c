@@ -5,12 +5,18 @@
  * that Babel's quill.c can use them as well as UnQuill's loaders (load.c,
  * load_tape.c, load_disk.c), which hand on the game found (struct loaded).
  *
- * Here: the signature and the test that a database fits where it is put;
- * the blocks of a tape, its BASIC loaders and the parts it holds; placing
- * headerless code, and the packers and protections some tapes undo as they
- * load; a whole tape put together; Multiface 3 saves, Zenobi's 128K build
- * and the other files of a +3 disk, MGT directories, and a TR-DOS disk's
- * catalogue and boot. Last, zx_file_has_quill(), which is all Babel asks.
+ * Its sections, in order:
+ *   The database         the signature; whether a database fits its place
+ *   Tapes                placing headerless code; TZX/TAP blocks; the
+ *                        BASIC loaders' LOADs
+ *   CHARS                the POKEs and code that point CHARS at a font
+ *   Parts, loader stubs  the parts of a tape; the packers and protections
+ *     and protections    some tapes undo as they load
+ *   A tape put together  zx_tape_image() and its helpers
+ *   Disks                Multiface 3 saves, Zenobi's 128K build, MGT
+ *                        directories, +3 files, a TR-DOS disk's boot
+ *   Whether a file       zx_file_has_quill(), which is all Babel asks
+ *     holds a game
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -526,6 +532,8 @@ int zx_basic_code_loads(const uchar *prog, size_t len, size_t vars,
     return n;
 }
 
+/* --- CHARS: where a tape's font is --------------------------------------- */
+
 /* A number a BASIC line gives at *k, written out (its digits, then the
  * hidden five-byte form) or as VAL "digits", which saves the five bytes:
  * Colossal Cave's loader has POKE VAL "23606", VAL "120". Returns 0 if
@@ -705,6 +713,8 @@ void zx_image_chars(uchar *img)
 	zx_set_chars(img, to);
     }
 }
+
+/* --- Parts, loader stubs and protections --------------------------------- */
 
 /* Whether a signature is anywhere in the `len` bytes at p. */
 int zx_holds_signature(const uchar *p, size_t len)
