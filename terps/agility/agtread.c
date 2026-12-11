@@ -81,8 +81,6 @@ static enum agt_layout layout=LAYOUT_DOS;
 /* The bytes a string field of leng takes: padded to even on the ST, one
    less (no length byte) on the Amiga */
 #define FLD(leng) (st_agt ? (((leng)+1)&~1) : am_agt ? (leng)-1 : (leng))
-/* Step bp to the even offset where an Amiga string or integer starts */
-#define AL() (bp+=(agt_layouts[layout].align && (bp&1)))
 
 static long get16(const uchar *p)  /* unsigned */
 {
@@ -421,27 +419,106 @@ descr_line *agt_read_descr(long start,long len)
 /*-------------------------------------------------------------------------*/
 
 
-#define seti(a) (AL(),room[i].a=get16(buff+bp),bp+=2)
-/* Always little-endian: set32 fields are read only from AGT 1.5 on
-   (aver>=AGT15), and the ST and Amiga ports are AGT 1.2 and 1.3. */
-#define set32(a) (room[i].a=buff[bp] | (buff[bp+1]<<8) | (buff[bp+2]<<16)|\
-		    (buff[bp+3]<<24), bp+=4)
-#define setb(a) (room[i].a=getb(buff+bp),bp+=BSZ)
+/* A read position in one fixed-size record of DA2, DA3 or DA4.  Each
+   cur_ function reads the next field and steps past it, aligning first
+   where the layout puts that field on an even offset. */
+typedef struct {
+  uchar *buff;
+  long bp;
+} rec_cursor;
 
-#define setstr(leng) (AL(),bp+=FLD(leng),\
-		      new_str((char*)pfld(buff+bp-FLD(leng),(leng)),(leng),1))
-#define setd(leng) (AL(),bp+=FLD(leng),\
-		    add_dic1(pfld(buff+bp-FLD(leng),(leng)),(leng)))
-#define setsl() (AL(),bp+=FLD(sizeof(tline)),\
-		 add_slist(pfld(buff+bp-FLD(sizeof(tline)),sizeof(tline))))
-#define nonecheck(leng) (memcmp(pfld(buff+bp,(leng)),nonestr,5)==0)
+static void cur_align(rec_cursor *c)
+{
+  c->bp+=(agt_layouts[layout].align && (c->bp&1));
+}
+
+static long cur_i16(rec_cursor *c)  /* unsigned */
+{
+  long v;
+  cur_align(c);
+  v=get16(c->buff+c->bp);
+  c->bp+=2;
+  return v;
+}
+
+static integer cur_si16(rec_cursor *c)  /* signed */
+{
+  integer v;
+  cur_align(c);
+  v=sget16(c->buff+c->bp);
+  c->bp+=2;
+  return v;
+}
+
+/* Always little-endian and never aligned: 32-bit fields are read only
+   from AGT 1.5 on (aver>=AGT15), and the ST and Amiga ports are AGT 1.2
+   and 1.3. */
+static agt_ulong cur_u32(rec_cursor *c)
+{
+  const uchar *p=c->buff+c->bp;
+  c->bp+=4;
+  return p[0] | (p[1]<<8) | (p[2]<<16) | (p[3]<<24);
+}
+
+static uchar cur_bool(rec_cursor *c)
+{
+  uchar v=getb(c->buff+c->bp);
+  c->bp+=BSZ;
+  return v;
+}
+
+/* Step past a string field of leng, returning it as a Pascal string */
+static uchar *cur_field(rec_cursor *c, int leng)
+{
+  cur_align(c);
+  c->bp+=FLD(leng);
+  return pfld(c->buff+c->bp-FLD(leng),leng);
+}
+
+static long cur_str(rec_cursor *c, int leng)
+{
+  return new_str((char*)cur_field(c,leng),leng,1);
+}
+
+static word cur_dict(rec_cursor *c, int leng)
+{
+  return add_dic1(cur_field(c,leng),leng);
+}
+
+static slist cur_slist(rec_cursor *c)
+{
+  return add_slist(cur_field(c,sizeof(tline)));
+}
+
+/* Whether the string field at the cursor reads "none": an unused entry */
+static rbool cur_none(rec_cursor *c, int leng)
+{
+  return memcmp(pfld(c->buff+c->bp,leng),nonestr,5)==0;
+}
+
+/* A noun's or creature's name, or 0 with *unused set if it is "none";
+   the field is skipped unaligned in that case */
+static word cur_name(rec_cursor *c, rbool *unused)
+{
+  if (cur_none(c,SL_NAME)) {
+    c->bp+=FLD(SL_NAME);
+    *unused=1;
+    return 0;
+  }
+  *unused=0;
+  return cur_dict(c,SL_NAME);
+}
+
+/* Zero the noun or creature fields that only AGX games have */
+#define clear_agx_only(r) \
+  ((r).oclass=0, (r).isglobal=0, (r).flagnum=0, (r).seen=0, (r).proper=0)
 
 
 static void read_da2(fc_type fc)
 {
   int i, j, numroom;
-  uchar *buff; /* [FRS_ROOM];*/
-  long bp;
+  rec_cursor c;
+  room_rec *r;
 
   numroom=maxroom-first_room+1;
   if (numroom<0) return;
@@ -449,32 +526,30 @@ static void read_da2(fc_type fc)
 
   buffopen(fc,fDA2,FRS_ROOM,"room",numroom,NULL);
 
-  bp=0;
+  c.bp=0;
   for(i=0;i<numroom;i++)
     {
-      buff=buffread(i);
-      bp=0;
-      if (nonecheck(SL_ROOM))
-	room[i].unused=1;
-      else room[i].unused=0;
-      room_name[i]=setstr(SL_ROOM);
-      room[i].replace_word=setd(SL_WORD);
-      room[i].replacing_word=setsl();
-      for(j=0;j<NUM_DIRS;j++) seti(path[j]);
-   
-      if (aver>=AGT15) set32(flag_noun_bits); /* Menu flags */
-      else room[i].flag_noun_bits=0;
+      r=&room[i];
+      c.buff=buffread(i);
+      c.bp=0;
+      r->unused=cur_none(&c,SL_ROOM);
+      room_name[i]=cur_str(&c,SL_ROOM);
+      r->replace_word=cur_dict(&c,SL_WORD);
+      r->replacing_word=cur_slist(&c);
+      for(j=0;j<NUM_DIRS;j++) r->path[j]=cur_i16(&c);
 
-      if (aver>=AGTME10) set32(PIX_bits); /* PIX bits */
-      else room[i].PIX_bits=0;
+      /* Menu flags */
+      r->flag_noun_bits=(aver>=AGT15) ? cur_u32(&c) : 0;
+      r->PIX_bits=(aver>=AGTME10) ? cur_u32(&c) : 0;
 
-      seti(path[DIR_SPECIAL]);
+      r->path[DIR_SPECIAL]=cur_i16(&c);
 
       /* There's a small possibility that the 1.5/Hotel flag_noun_bits
 	 goes here, rather than above; 1.5/F is known to go above */
-  
-      setb(seen);
-      seti(key);setb(locked_door);
+
+      r->seen=cur_bool(&c);
+      r->key=cur_i16(&c);
+      r->locked_door=cur_bool(&c);
       /* The Dutch 1.2 runtime's rooms, 4 bytes shorter, have neither the
 	 noun count nor points: light follows locked_door.  Querido's
 	 170-byte records keep its oil lamp (noun 341) there, and its own
@@ -483,32 +558,34 @@ static void read_da2(fc_type fc)
 	 killplayer from past the record. */
       if (dutch_agt && aver<AGT15) {
 	if (room_inside!=NULL) room_inside[i]=0;
-	room[i].points=0;
-	seti(light);
+	r->points=0;
+	r->light=cur_i16(&c);
       } else {
-	AL();
-	if (room_inside!=NULL) 
-	  room_inside[i]=sget16(buff+bp);
-	bp+=2;   /* Skip # of nouns in this room */
-	seti(points);seti(light);
+	integer inside=cur_si16(&c);  /* # of nouns in this room */
+	if (room_inside!=NULL) room_inside[i]=inside;
+	r->points=cur_i16(&c);
+	r->light=cur_i16(&c);
       }
-      setb(end);setb(win);
+      r->end=cur_bool(&c);
+      r->win=cur_bool(&c);
       /* AGT 1.0 has no KILL_PLAYER: its rooms are GAME_END or GAME_WIN,
 	 and the 1988 RUN.EXE ends An Underground Adventure in a GAME_END
 	 room with the score alone, no word of death. */
-      if (aver!=AGT10) setb(killplayer);
-      else room[i].killplayer=0;
+      r->killplayer=(aver!=AGT10) ? cur_bool(&c) : 0;
 
-      if (aver>=AGTME10) 
-	{ seti(initdesc);seti(pict);}
-      else {room[i].initdesc=0;room[i].pict=0;}
-      if (aver>=AGTME15) room[i].autoverb=setd(SL_WORD);
-      else room[i].autoverb=0;
-      room[i].oclass=0;
-      room[i].seen=0;
+      if (aver>=AGTME10) {
+	r->initdesc=cur_i16(&c);
+	r->pict=cur_i16(&c);
+      } else {
+	r->initdesc=0;
+	r->pict=0;
+      }
+      r->autoverb=(aver>=AGTME15) ? cur_dict(&c,SL_WORD) : 0;
+      r->oclass=0;
+      r->seen=0;
     }
   if (DIAG)
-    rprintf("   Internal:%ld\n",bp);
+    rprintf("   Internal:%ld\n",c.bp);
   buffclose();
 }
 
@@ -518,17 +595,12 @@ static void read_da2(fc_type fc)
 /* Read DA3: The Noun File.                                                */
 /*-------------------------------------------------------------------------*/
 
-#undef seti
-#undef setb
-#define seti(a) (AL(),noun[i].a=get16(buff+bp),bp+=2)
-#define setb(a) (noun[i].a=getb(buff+bp),bp+=BSZ)
-
 static void read_da3(fc_type fc)
 {
   int i, numnoun;
   long recsize;
-  uchar *buff; /* [FRS_NOUN];*/
-  long bp;
+  rec_cursor c;
+  noun_rec *n;
 
   numnoun=maxnoun-first_noun+1;
   if (numnoun<0) return;
@@ -538,69 +610,63 @@ static void read_da3(fc_type fc)
   recsize=buffopen(fc,fDA3,FRS_NOUN,"noun",numnoun,NULL);
   if (aver==AGT15 && recsize>263) aver=AGT15F;
 
-  bp=0;
+  c.bp=0;
   for(i=0;i<numnoun;i++)
     {
-      buff=buffread(i);
-      bp=0;
-      if (nonecheck(SL_NAME)) {
-	bp+=FLD(SL_NAME);
-	noun[i].name=0;
-	noun[i].unused=1;
-      } else {
-	noun[i].name=setd(SL_NAME);
-	noun[i].unused=0;
-      }
-      noun_sdesc[i]=setstr(SL_TEXT);
-      noun[i].adj=setd(SL_NAME);
+      integer inside;
+      n=&noun[i];
+      c.buff=buffread(i);
+      c.bp=0;
+      n->name=cur_name(&c,&n->unused);
+      noun_sdesc[i]=cur_str(&c,SL_TEXT);
+      n->adj=cur_dict(&c,SL_NAME);
 
-      if (aver>=AGT15F) seti(initdesc);
-      else noun[i].initdesc=0;
+      n->initdesc=(aver>=AGT15F) ? cur_i16(&c) : 0;
 
-      setb(plural);
+      n->plural=cur_bool(&c);
       /* The following is a guess for ME games */
-      noun_pos[i]=setstr((ver==3)?SL_ROOM:SL_NAME);
-      setb(something_pos_near_noun); /* These may not be valid */
-      seti(nearby_noun);          /* in masters ed. */
+      noun_pos[i]=cur_str(&c,(ver==3)?SL_ROOM:SL_NAME);
+      n->something_pos_near_noun=cur_bool(&c); /* These may not be valid */
+      n->nearby_noun=cur_i16(&c);              /* in masters ed. */
 
-      setb(has_syns);
-      noun[i].syns=setsl(); /*,SL_TEXT);*/
-      if (aver>=AGT15) 
-	noun[i].related_name=setd(SL_NAME);
-      else 
-	noun[i].related_name=0;
-      seti(location);seti(weight);seti(size);
-      seti(key);
+      n->has_syns=cur_bool(&c);
+      n->syns=cur_slist(&c);
+      n->related_name=(aver>=AGT15) ? cur_dict(&c,SL_NAME) : 0;
+      n->location=cur_i16(&c);
+      n->weight=cur_i16(&c);
+      n->size=cur_i16(&c);
+      n->key=cur_i16(&c);
 /* All of following flags known to be valid except
    pullable, on, and win */
-      setb(pushable);setb(pullable);setb(turnable);setb(playable);
-      setb(readable);setb(on);setb(closable);setb(open);setb(lockable);
-      setb(locked);setb(edible);setb(wearable);setb(drinkable);
-      setb(poisonous);setb(movable);setb(light);setb(shootable);
-      seti(num_shots);seti(points);
-      AL();
-      if (noun_inside!=NULL) 
-	noun_inside[i]=sget16(buff+bp);
-      bp+=2;   /* Skip # of nouns contained in this one */
-      setb(win);
-      if (ver==3) seti(pict);
-      else noun[i].pict=0;
-      noun[i].oclass=0;  /* AGT games don't support classes */
-      noun[i].isglobal=0;
-      noun[i].flagnum=0;
-      noun[i].seen=0;
-      noun[i].proper=0;
+      n->pushable=cur_bool(&c);
+      n->pullable=cur_bool(&c);
+      n->turnable=cur_bool(&c);
+      n->playable=cur_bool(&c);
+      n->readable=cur_bool(&c);
+      n->on=cur_bool(&c);
+      n->closable=cur_bool(&c);
+      n->open=cur_bool(&c);
+      n->lockable=cur_bool(&c);
+      n->locked=cur_bool(&c);
+      n->edible=cur_bool(&c);
+      n->wearable=cur_bool(&c);
+      n->drinkable=cur_bool(&c);
+      n->poisonous=cur_bool(&c);
+      n->movable=cur_bool(&c);
+      n->light=cur_bool(&c);
+      n->shootable=cur_bool(&c);
+      n->num_shots=cur_i16(&c);
+      n->points=cur_i16(&c);
+      inside=cur_si16(&c);  /* # of nouns contained in this one */
+      if (noun_inside!=NULL) noun_inside[i]=inside;
+      n->win=cur_bool(&c);
+      n->pict=(ver==3) ? cur_i16(&c) : 0;
+      clear_agx_only(*n);  /* AGT games don't support classes */
     }
   if (DIAG)
-    rprintf("   Internal:%ld\n",bp);
+    rprintf("   Internal:%ld\n",c.bp);
   buffclose();
 }
-
-
-#undef seti
-#undef setb
-#define seti(a) (AL(),creature[i].a=get16(buff+bp),bp+=2)
-#define setb(a) (creature[i].a=getb(buff+bp),bp+=BSZ)
 
 
 
@@ -611,8 +677,8 @@ static void read_da3(fc_type fc)
 static void read_da4(fc_type fc)
 {
   int i, numcreat;
-  uchar *buff; /* [FRS_CREAT];*/
-  long bp;
+  rec_cursor c;
+  creat_rec *cr;
 
   numcreat=maxcreat-first_creat+1;
   if (numcreat<=0) return;
@@ -620,50 +686,38 @@ static void read_da4(fc_type fc)
 
   buffopen(fc,fDA4,FRS_CREAT,"creature",numcreat,NULL);
 
-  bp=0;
+  c.bp=0;
   for(i=0;i<numcreat;i++)
     {
-      buff=buffread(i);
-      bp=0;
-      if (nonecheck(SL_NAME)) {
-	bp+=FLD(SL_NAME);
-	creature[i].name=0;
-	creature[i].unused=1;
-      } else {
-	creature[i].name=setd(SL_NAME);
-	creature[i].unused=0;
-      }
-      creat_sdesc[i]=setstr(SL_TEXT);
-      creature[i].adj=setd(SL_NAME);
-      if (ver==3) seti(initdesc);
-      else creature[i].initdesc=0;
-      setb(has_syns);
-      creature[i].syns=setsl();
-      setb(groupmemb);
-      seti(location);seti(weapon);
-      setb(hostile);
-      seti(points);
-      AL();
-      if (creat_inside!=NULL) 
-	creat_inside[i]=sget16(buff+bp);
-      bp+=2;  /* Skip # of nouns the creature is carrying */
-      seti(counter);seti(threshold);seti(timethresh);seti(timecounter);
-      setb(gender);
-      if (ver==3) seti(pict);
-      else creature[i].pict=0;
-      creature[i].oclass=0;  /* AGT games don't support classes */
-      creature[i].isglobal=0;
-      creature[i].flagnum=0;
-      creature[i].seen=0;
-      creature[i].proper=0;
+      integer inside;
+      cr=&creature[i];
+      c.buff=buffread(i);
+      c.bp=0;
+      cr->name=cur_name(&c,&cr->unused);
+      creat_sdesc[i]=cur_str(&c,SL_TEXT);
+      cr->adj=cur_dict(&c,SL_NAME);
+      cr->initdesc=(ver==3) ? cur_i16(&c) : 0;
+      cr->has_syns=cur_bool(&c);
+      cr->syns=cur_slist(&c);
+      cr->groupmemb=cur_bool(&c);
+      cr->location=cur_i16(&c);
+      cr->weapon=cur_i16(&c);
+      cr->hostile=cur_bool(&c);
+      cr->points=cur_i16(&c);
+      inside=cur_si16(&c);  /* # of nouns the creature is carrying */
+      if (creat_inside!=NULL) creat_inside[i]=inside;
+      cr->counter=cur_i16(&c);
+      cr->threshold=cur_i16(&c);
+      cr->timethresh=cur_i16(&c);
+      cr->timecounter=cur_i16(&c);
+      cr->gender=cur_bool(&c);
+      cr->pict=(ver==3) ? cur_i16(&c) : 0;
+      clear_agx_only(*cr);  /* AGT games don't support classes */
     }
   if (DIAG)
-    rprintf("   Internal:%ld\n",bp);
+    rprintf("   Internal:%ld\n",c.bp);
   buffclose();
 }
-
-#undef seti
-#undef setb
 
 
 
@@ -735,8 +789,7 @@ static long badtokcnt;
 static void read_da5(fc_type fc)
 {
   long i, j;
-  uchar *buff; /* [CREC_SIZE];*/
-  long bp;
+  rec_cursor c;
 
   if (!have_meta) return;
   if (last_cmd<=0)
@@ -756,35 +809,29 @@ static void read_da5(fc_type fc)
   if (aver>=AGT15F) cmd_ptr=rmalloc(sizeof(long)*last_cmd);
     else cmd_ptr=NULL;
 
-  bp=0;
+  c.bp=0;
   for(i=0;i<last_cmd;i++)
     {
-      buff=buffread(i);
-      command[i].actor=translate_vnum(get16(buff));
-      bp=2;
-      command[i].verbcmd=setd(SL_WORD);
-      command[i].nouncmd=setd(SL_WORD);
-      if (aver>=AGTME10)
-         command[i].prep=setd(SL_WORD);
-      else command[i].prep=0;
-      command[i].objcmd=setd(SL_WORD);
+      c.buff=buffread(i);
+      c.bp=0;
+      command[i].actor=translate_vnum(cur_i16(&c));
+      command[i].verbcmd=cur_dict(&c,SL_WORD);
+      command[i].nouncmd=cur_dict(&c,SL_WORD);
+      command[i].prep=(aver>=AGTME10) ? cur_dict(&c,SL_WORD) : 0;
+      command[i].objcmd=cur_dict(&c,SL_WORD);
       command[i].noun_adj=command[i].obj_adj=0; 
       command[i].noun_obj=command[i].obj_obj=0;
-      AL();
       if (aver<AGT15F) {
 	command[i].data=rmalloc(MAX_CMD_SIZE*sizeof(integer));
 	for(j=0;j<MAX_CMD_SIZE;j++)
-	  command[i].data[j]=sget16(buff+bp+2*j);
-	bp+=2*MAX_CMD_SIZE;
+	  command[i].data[j]=cur_si16(&c);
 	command[i].cmdsize=MAX_CMD_SIZE;
       }
-      else {
-	cmd_ptr[i]=get16(buff+bp);
-	bp+=2;
-      }
+      else
+	cmd_ptr[i]=cur_i16(&c);
     }
   if (DIAG)
-    rprintf("     Internal:%ld\n",bp);
+    rprintf("     Internal:%ld\n",c.bp);
   buffclose();
 
  /* Now to read in DA6 for versions that have it */
