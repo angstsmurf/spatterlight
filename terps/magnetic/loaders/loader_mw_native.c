@@ -225,11 +225,11 @@ static int build_native_mag(const struct rset *r, const struct rset *shell,
 	type32 text_size = 0, index_size = 0;
 	const type8 *text = game_part(r, shell, g->text, 0, &text_size);
 	const type8 *index = game_part(r, shell, g->index, 0, &index_size);
-	type8 header[42];
+	type8 header[MS_MAG_HEADER_SIZE];
 	struct ms_mag_header h = {0};
 	type32 image, bss;
 
-	if (!program || !text || !index || code_length < 0x1C ||
+	if (!program || !text || !index || code_length < LDR_PROGRAM_HEADER ||
 		text_size + index_size <= g->string_split)
 	{
 		ldr_set_error(err, err_size, "This is not the %s the loader knows", g->title);
@@ -238,26 +238,26 @@ static int build_native_mag(const struct rset *r, const struct rset *shell,
 	image = be32(program + 2) + be32(program + 6);
 	bss = be32(program + 10);
 	/* It must be a program that needs no relocation. */
-	if (be16(program) != 0x601A || image < be32(program + 2) ||
-		image > code_length - 0x1C || bss > 0x100000 ||
-		(be32(program + 14) <= code_length - 0x1C - image &&
-		 code_length - 0x1C - image - be32(program + 14) >= 4 &&
-		 be32(program + 0x1C + image + be32(program + 14)) != 0))
+	if (be16(program) != LDR_PROGRAM_MAGIC || image < be32(program + 2) ||
+		image > code_length - LDR_PROGRAM_HEADER || bss > LDR_PROGRAM_MAX_BSS ||
+		(be32(program + 14) <= code_length - LDR_PROGRAM_HEADER - image &&
+		 code_length - LDR_PROGRAM_HEADER - image - be32(program + 14) >= 4 &&
+		 be32(program + LDR_PROGRAM_HEADER + image + be32(program + 14)) != 0))
 	{
 		ldr_set_error(err, err_size, "The code of %s is not a program this can run", g->title);
 		return 0;
 	}
 
 	h.version = 5;
-	h.total = 42 + image + bss + text_size + index_size;
+	h.total = MS_MAG_HEADER_SIZE + image + bss + text_size + index_size;
 	h.code = image + bss;
 	h.string1 = g->string_split;
 	h.string2 = text_size + index_size - g->string_split;
 	h.decode = text_size;
 	ms_put_mag_header(header, &h);
 
-	ldr_buf_add(out, header, 42);
-	ldr_buf_add(out, program + 0x1C, image);
+	ldr_buf_add(out, header, MS_MAG_HEADER_SIZE);
+	ldr_buf_add(out, program + LDR_PROGRAM_HEADER, image);
 	ldr_buf_add_zeros(out, bss);
 	ldr_buf_add(out, text, text_size);
 	ldr_buf_add(out, index, index_size);

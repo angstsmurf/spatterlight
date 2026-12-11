@@ -247,7 +247,7 @@ static const struct dos_game *find_game(const char *dir, const char *only_prefix
 		if ((f = fopen(path, "rb")))
 		{
 			found = fread(header, 1, 8, f) == 8 && (!memcmp(header, g->header, 8) ||
-				(g->header_file == '1' && header[0] == 0x49 && header[1] == 0xFA));
+				(g->header_file == '1' && ldr_starts_with_lea(header)));
 			fclose(f);
 		}
 		free(path);

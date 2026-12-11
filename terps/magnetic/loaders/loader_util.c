@@ -376,7 +376,7 @@ int ldr_unpack(const type8 *in, type32 in_len, struct ldr_buf *out)
 	const type8 *table = in + 1;
 	type32 table_size, count, i, j;
 
-	if (in_len >= 2 && in[0] == 0x49 && in[1] == 0xFA)
+	if (in_len >= 2 && ldr_starts_with_lea(in))
 	{
 		ldr_buf_add(out, in, in_len);
 		return !out->failed;
@@ -450,8 +450,8 @@ type32 ldr_find_pattern(const type8 *code, type32 len, const char *pattern)
 
 int ldr_mag_code_starts_ok(const struct ldr_buf *mag)
 {
-	return mag->len >= MS_MAG_HEADER_SIZE + 2 && mag->p[MS_MAG_HEADER_SIZE] == 0x49 &&
-		mag->p[MS_MAG_HEADER_SIZE + 1] == 0xFA;
+	return mag->len >= MS_MAG_HEADER_SIZE + 2 &&
+		ldr_starts_with_lea(mag->p + MS_MAG_HEADER_SIZE);
 }
 
 /* If pattern (which may be 0) is found once, turns the two bytes at

@@ -133,7 +133,6 @@
 #include "loader_internal.h"
 #include "loader_68k.h"
 
-#define PROGRAM_HEADER 0x1C
 #define MAX_DISK_SIZE 0x200000
 #define MAC_PREFIX 0x8C  /* what is before the program in the Mac's file */
 
@@ -354,15 +353,15 @@ static type8 *join_parts(const struct ldr_buf *disk, const struct amiga_game *g,
 		}
 	}
 	else if (front && back && front_length == g->front_size &&
-		back_length == g->back_size && be16(front) == 0x601A &&
-		g->front_kept >= PROGRAM_HEADER && g->front_kept <= front_length &&
-		be32(front + 10) <= 0x100000 && (all = malloc(total)))
+		back_length == g->back_size && be16(front) == LDR_PROGRAM_MAGIC &&
+		g->front_kept >= LDR_PROGRAM_HEADER && g->front_kept <= front_length &&
+		be32(front + 10) <= LDR_PROGRAM_MAX_BSS && (all = malloc(total)))
 	{
-		memory = PROGRAM_HEADER + be32(front + 2) + be32(front + 6) + be32(front + 10);
+		memory = LDR_PROGRAM_HEADER + be32(front + 2) + be32(front + 6) + be32(front + 10);
 		memcpy(all, front, g->front_kept);
 		memcpy(all + g->front_kept, program, *length);
 		memcpy(all + g->front_kept + *length, back, back_length);
-		put_be32(all + 2, total - PROGRAM_HEADER);
+		put_be32(all + 2, total - LDR_PROGRAM_HEADER);
 		put_be32(all + 6, 0);
 		put_be32(all + 10, memory > total ? memory - total : 0);
 		*length = total;
@@ -399,20 +398,20 @@ static type8 *read_program(const struct ldr_buf *disk, const struct amiga_game *
 			: g->packed == PACK_MAC ? unpack_68k_mac(p, &length)
 			: unpack_68k_program(p, &length)))
 		return 0;
-	if (length < PROGRAM_HEADER)
+	if (length < LDR_PROGRAM_HEADER)
 	{
 		free(p);
 		return 0;
 	}
-	if (be16(p) != 0x601A || (g->front && !g->own_header))
+	if (be16(p) != LDR_PROGRAM_MAGIC || (g->front && !g->own_header))
 		for (pass = 0; pass < 5; pass++)
 			for (i = 0; i + 1 < length; i++)
 				p[i] ^= p[i + 1];
 	if (g->back && !(p = join_parts(disk, g, p, &length)))
 		return 0;
-	if (length < PROGRAM_HEADER || be16(p) != 0x601A ||
-		be32(p + 2) + be32(p + 6) > length - PROGRAM_HEADER ||
-		be32(p + 10) > 0x100000)
+	if (length < LDR_PROGRAM_HEADER || be16(p) != LDR_PROGRAM_MAGIC ||
+		be32(p + 2) + be32(p + 6) > length - LDR_PROGRAM_HEADER ||
+		be32(p + 10) > LDR_PROGRAM_MAX_BSS)
 	{
 		free(p);
 		return 0;
@@ -565,19 +564,19 @@ static const struct amiga_game *find_disk(const char *path, struct ldr_buf *disk
    bytes that nothing reads, as the game's text is in the program. */
 static int build_mag(const struct amiga_game *g, type8 *program, struct ldr_buf *out)
 {
-	type32 image = PROGRAM_HEADER + be32(program + 2) + be32(program + 6);
+	type32 image = LDR_PROGRAM_HEADER + be32(program + 2) + be32(program + 6);
 	type32 bss = be32(program + 10);
 	/* The ST's own loader and the Mac application read the whole file,
 	   and the program has data behind what its header counts. */
 	type32 size = g->program_size - (g->machine == MAC ? MAC_PREFIX : 0);
 	type32 extra = g->machine != AMIGA && size > image ? size - image : 0;
-	type8 header[42];
+	type8 header[MS_MAG_HEADER_SIZE];
 	struct ms_mag_header h = {0};
 	size_t k;
 
 	for (k = 0; k < g->patch_count; k++)
 		memcpy(program + g->patches[k].at, g->patches[k].new, g->patches[k].count);
-	memset(program, 0, PROGRAM_HEADER);
+	memset(program, 0, LDR_PROGRAM_HEADER);
 	memcpy(program, "MSAO", 4);
 	put_be32(program + 4, g->entry);
 	put_be32(program + 8, g->base);
@@ -587,13 +586,13 @@ static int build_mag(const struct amiga_game *g, type8 *program, struct ldr_buf 
 	put_be32(program + 24, g->column_bytes);
 
 	h.version = 5;
-	h.total = 42 + image + bss + 4;
+	h.total = MS_MAG_HEADER_SIZE + image + bss + 4;
 	h.code = image + bss;
 	h.string1 = 2;
 	h.string2 = 2;
 	ms_put_mag_header(header, &h);
 
-	ldr_buf_add(out, header, 42);
+	ldr_buf_add(out, header, MS_MAG_HEADER_SIZE);
 	ldr_buf_add(out, program, image + extra);
 	ldr_buf_add_zeros(out, bss + 4 - (extra < bss ? extra : bss));
 	return !out->failed;
@@ -617,7 +616,7 @@ static int build_gfx(const struct amiga_game *g, const struct ldr_buf *disk,
 {
 	type32 slot, length, pictures = 0;
 	type32 all_length = 0, count = 0;
-	type32 image = PROGRAM_HEADER + be32(program + 2) + be32(program + 6);
+	type32 image = LDR_PROGRAM_HEADER + be32(program + 2) + be32(program + 6);
 	type8 *file, *all = 0;
 
 	if (g->machine == MAC)

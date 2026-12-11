@@ -288,12 +288,12 @@ static const struct mw_game *identify(const struct rset *r, const struct rsc_ent
 static int build_mag(const struct rset *r, const struct mw_game *g,
 	const struct rsc_entry **parts, struct ldr_buf *out)
 {
-	type8 header[42];
+	type8 header[MS_MAG_HEADER_SIZE];
 	struct ms_mag_header h = {0};
 	type32 code_start, prot;
 
 	h.version = 4;
-	h.total = 42 + g->code_size + g->text_size + g->index_size + g->dict_size;
+	h.total = MS_MAG_HEADER_SIZE + g->code_size + g->text_size + g->index_size + g->dict_size;
 	h.code = g->code_size;
 	h.string1 = g->string_split;
 	h.string2 = g->text_size + g->index_size - g->string_split;
@@ -303,7 +303,7 @@ static int build_mag(const struct rset *r, const struct mw_game *g,
 	h.undo_pc = g->undo_pc;
 	ms_put_mag_header(header, &h);
 
-	ldr_buf_add(out, header, 42);
+	ldr_buf_add(out, header, MS_MAG_HEADER_SIZE);
 	code_start = out->len;
 	ldr_buf_add(out, r->data + parts[0]->offset, g->code_size);
 	ldr_buf_add(out, r->data + parts[1]->offset, g->text_size);

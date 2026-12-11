@@ -306,11 +306,10 @@ static int read_files(const struct c64_disks *d, struct c64_files *files)
 
 			if (!data)
 				continue;
-			if (data[0] != 0x49 || data[1] != 0xFA)
+			if (!ldr_starts_with_lea(data))
 			{
 				ldr_descramble(data, plain, SECTOR, 0);
-				if ((plain[0] != 0x49 || plain[1] != 0xFA) &&
-					(plain[2] != 0x49 || plain[3] != 0xFA))
+				if (!ldr_starts_with_lea(plain) && !ldr_starts_with_lea(plain + 2))
 					continue;
 				scrambled = 1;
 			}
@@ -353,7 +352,7 @@ static int build_mag(const struct c64_disks *d, const struct c64_files *files,
 	ldr_buf_add_zeros(mag, MS_MAG_HEADER_SIZE);
 
 	ok = add_file(files, files->code, files->scrambled ? 0 : -1, &packed);
-	if (ok && (packed.p[0] != 0x49 || packed.p[1] != 0xFA))
+	if (ok && !ldr_starts_with_lea(packed.p))
 	{
 		type32 end = be16(packed.p);
 

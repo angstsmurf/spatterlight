@@ -175,6 +175,21 @@ void ldr_add_mapi_line_palettes(struct ldr_buf *out, const type8 *palettes,
    data that changes during play. */
 #define PAWN_UNDO_SIZE 0x3C00
 
+/* A GEMDOS program, as the Atari ST runs and Magnetic Windows' native
+   code is: a header of LDR_PROGRAM_HEADER bytes, starting with
+   LDR_PROGRAM_MAGIC and then the sizes of its text, data and bss, and
+   after the header the text and data. No game needs more bss than
+   LDR_PROGRAM_MAX_BSS, which a damaged header might ask for. */
+enum { LDR_PROGRAM_HEADER = 0x1C, LDR_PROGRAM_MAGIC = 0x601A };
+#define LDR_PROGRAM_MAX_BSS 0x100000
+
+/* Whether the two bytes at p are LEA (PC), the first instruction of every
+   game's code. */
+static inline int ldr_starts_with_lea(const type8 *p)
+{
+	return p[0] == 0x49 && p[1] == 0xFA;
+}
+
 /* Whether the code of the .mag being built in mag, after its header,
    starts as every game's does: with LEA (PC). */
 int ldr_mag_code_starts_ok(const struct ldr_buf *mag);
