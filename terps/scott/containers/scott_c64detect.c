@@ -388,13 +388,15 @@ static size_t CopyData(size_t dest, size_t source, uint8_t **data, size_t datasi
         return 0;
 
     size_t newsize = MAX(dest + bytestomove, datasize);
+    /* Whatever lies past the end of the source data is copied as zeros */
+    size_t available = MIN(bytestomove, datasize - source);
     /* Zero-filled, as dest may lie beyond the end of the original data,
        and the gap in between must not be left as random heap contents.
        (SagaGraphicsSetup() looks for zeroed image headers there in order to
        detect the Claymorgue release with missing pictures.) */
     uint8_t *megabuf = MemCalloc(newsize);
     memcpy(megabuf, *data, datasize);
-    memcpy(megabuf + dest, *data + source, bytestomove);
+    memcpy(megabuf + dest, *data + source, available);
     free(*data);
     *data = megabuf;
     return newsize;
@@ -613,26 +615,37 @@ static int ExtractD64Game(uint8_t **sf, size_t *extent, const c64rec *rec)
     return 1;
 }
 
+/* A T64 image starts with a 64-byte header, followed by 32-byte
+   directory records */
+#define T64_HEADER_SIZE 64
+#define T64_RECORD_SIZE 32
+
 /* T64 tape image: parse the directory header to find and extract
-   the first file record (2-byte load address + program data) */
-static void ExtractT64File(uint8_t **sf, size_t *extent)
+   the first file record (2-byte load address + program data). Returns 0
+   if the header or the record does not fit in the image. */
+static int ExtractT64File(uint8_t **sf, size_t *extent)
 {
-    uint8_t *file_records = *sf + 64;
+    if (*extent < T64_HEADER_SIZE + T64_RECORD_SIZE)
+        return 0;
+    uint8_t *file_records = *sf + T64_HEADER_SIZE;
     int number_of_records = READ_LE_UINT16(*sf + 36);
-    int offset = READ_LE_UINT16(file_records + 8);
+    size_t offset = READ_LE_UINT16(file_records + 8);
     int start_addr = READ_LE_UINT16(file_records + 2);
     int end_addr = READ_LE_UINT16(file_records + 4);
-    int size;
-    if (number_of_records == 1)
+    if (offset > *extent)
+        return 0;
+    size_t size;
+    if (number_of_records == 1 || end_addr < start_addr)
         size = *extent - offset;
     else
-        size = end_addr - start_addr;
+        size = MIN((size_t)(end_addr - start_addr), *extent - offset);
     uint8_t *first_file = MemAlloc(size + 2);
     memcpy(first_file + 2, *sf + offset, size);
     memcpy(first_file, file_records + 2, 2);
     free(*sf);
     *sf = first_file;
     *extent = size + 2;
+    return 1;
 }
 
 /* Identify and load a C64 game from raw file data.
@@ -667,7 +680,8 @@ GameIDType DetectC64(uint8_t **sf, size_t *extent, const char *filename)
                 if (!ExtractD64Game(sf, extent, &c64_registry[i]))
                     return UNKNOWN_GAME;
             } else if (c64_registry[i].type == TYPE_T64 || c64_registry[i].type == TYPE_T64_US) {
-                ExtractT64File(sf, extent);
+                if (!ExtractT64File(sf, extent))
+                    return UNKNOWN_GAME;
 
                 if (c64_registry[i].type == TYPE_T64_US) {
                     ProcessC64(sf, extent, c64_registry[i]);
@@ -837,11 +851,15 @@ static GameIDType ProcessC64(uint8_t **sf, size_t *extent, c64rec record)
        across the CopyData reallocation, and rewrites it at a shifted
        offset. */
     if (CurrentGame == GREMLINS_C64 && record.copysource == 0xc801) {
-        uint8_t overlap[0x1000];
-        memcpy(overlap, *sf + 0xd801, 0x1000);
-        size_t newSize = CopyData(record.copydest, record.copysource, sf, *extent, record.copysize);
-        *extent = newSize;
-        memcpy(*sf + 0xc774, overlap, 0x1000);
+        if (*extent >= 0xd801 + 0x1000) {
+            uint8_t overlap[0x1000];
+            memcpy(overlap, *sf + 0xd801, 0x1000);
+            size_t newSize = CopyData(record.copydest, record.copysource, sf, *extent, record.copysize);
+            if (newSize >= 0xc774 + 0x1000) {
+                *extent = newSize;
+                memcpy(*sf + 0xc774, overlap, 0x1000);
+            }
+        }
     } else if (record.copysource != 0) {
         size_t newSize = CopyData(record.copydest + shift, record.copysource + shift,
             sf, *extent, record.copysize);
