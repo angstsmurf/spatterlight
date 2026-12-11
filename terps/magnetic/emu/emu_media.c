@@ -292,6 +292,68 @@ static type8 is_blank(type16 line, type16 width)
 	return 1;
 }
 
+/* Decodes the Huffman/RLE bitstream into palette-indexed pixels in
+   gfx.buf. Walk the Huffman tree bit by bit: a 1-bit follows the left
+   child (tree[2*node]), a 0-bit follows the right child (tree[2*node+1]).
+   Leaf nodes have bit 7 set (>= 0x80). Leaf values >= 0x10 encode a run
+   length (repeat current color), values < 0x10 set a new color index with
+   an implicit count of 1. */
+static void huffman_pixels(const type8 *tree, type8 tree_root,
+	const type8 *bitstream, type32 pixel_count)
+{
+	type8 bit_position = 7, color_index = 0, tree_node, leaf_value;
+	type16 remaining_runs = 0;
+	type32 pixel_index, byte_offset = 0;
+
+	for (pixel_index = 0; pixel_index < pixel_count; pixel_index++, remaining_runs--)
+	{
+		if (!remaining_runs)
+		{
+			tree_node = tree_root;
+			while (tree_node < 0x80)
+			{
+				if (bitstream[byte_offset] & (1 << bit_position))
+					tree_node = tree[2 * tree_node];
+				else
+					tree_node = tree[2 * tree_node + 1];
+				if (!bit_position)
+					byte_offset++;
+				bit_position = (type8)(bit_position ? bit_position - 1 : 7);
+			}
+			leaf_value = tree_node & 0x7f;
+			if (leaf_value >= 0x10)
+				remaining_runs = leaf_value - 0x10;
+			else
+			{
+				color_index = (type8)leaf_value;
+				remaining_runs = 1;
+			}
+		}
+		gfx.buf[pixel_index] = color_index;
+	}
+}
+
+/* Keeps the palettes for the lines, if the picture of datasize bytes at
+   pic_buffer ends with them. */
+static void read_line_palettes(const type8 *pic_buffer, type32 datasize,
+	type16 height)
+{
+	const type8 *from;
+	type16 *to;
+	type32 i;
+
+	if (datasize < 0x42 + 32 * (type32)height + 4 ||
+		memcmp(pic_buffer + datasize - 4, "LPal", 4))
+		return;
+	from = pic_buffer + datasize - 4 - 32 * height;
+	if (!(to = realloc(gfx1.line_palettes, 32 * height)))
+		return;
+	gfx1.line_palettes = to;
+	for (i = 0; i < 16 * (type32)height; i++)
+		gfx1.line_palettes[i] = read_w(from + 2 * i);
+	gfx1.line_palettes_valid = 1;
+}
+
 /* Extracts and decompresses a version 1-3 (MaPi format) picture.
    The image data uses Huffman-coded run-length encoding with vertical
    XOR delta obfuscation — the same scheme used by Infocom's V6 graphics
@@ -319,10 +381,9 @@ static type8 is_blank(type16 line, type16 width)
    in place of the one at 0x1C; see ms_line_palettes(). */
 static type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 {
-	type8 *tree, *bitstream, *pic_buffer;
-	type8 bit_position, color_index, tree_node, leaf_value;
-	type16 tree_root, remaining_runs;
-	type32 pixel_index, byte_offset, datasize, pixel_count, pic_offset;
+	type8 *tree, *pic_buffer;
+	type16 tree_root;
+	type32 pixel_index, datasize, pixel_count, pic_offset;
 	type32 pic_end, i;
 
 	/* Look up this picture's offset in the graphics data index table, and
@@ -346,7 +407,6 @@ static type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 	   follows it. Each interior node has two children (2 bytes each). */
 	tree_root = read_w(pic_buffer + 0x3c);
 	tree = pic_buffer + 0x42;
-	bitstream = tree + tree_root * 2 + 2;
 	pixel_count = h[0] * w[0];
 
 	if (pixel_count > MAX_PICTURE_SIZE)
@@ -354,64 +414,14 @@ static type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 		return 0;
 	}
 
-	/* Decode the Huffman/RLE bitstream into palette-indexed pixels.
-	   Walk the Huffman tree bit by bit: a 1-bit follows the left child
-	   (tree[2*node]), a 0-bit follows the right child
-	   (tree[2*node+1]). Leaf nodes have bit 7 set (>= 0x80).
-	   Leaf values >= 0x10 encode a run length (repeat current color),
-	   values < 0x10 set a new color index with an implicit count of 1. */
-	remaining_runs = 0;
-	color_index = 0;
-	bit_position = 7;
-	byte_offset = 0;
-
-	for (pixel_index = 0; pixel_index < pixel_count; pixel_index++, remaining_runs--)
-	{
-		if (!remaining_runs)
-		{
-			tree_node = (type8)tree_root;
-			while (tree_node < 0x80)
-			{
-				if (bitstream[byte_offset] & (1 << bit_position))
-					tree_node = tree[2 * tree_node];
-				else
-					tree_node = tree[2 * tree_node + 1];
-				if (!bit_position)
-					byte_offset++;
-				bit_position = (type8)(bit_position ? bit_position - 1 : 7);
-			}
-			leaf_value = tree_node & 0x7f;
-			if (leaf_value >= 0x10)
-				remaining_runs = leaf_value - 0x10;
-			else
-			{
-				color_index = (type8)leaf_value;
-				remaining_runs = 1;
-			}
-		}
-		gfx.buf[pixel_index] = color_index;
-	}
+	huffman_pixels(tree, (type8)tree_root, tree + tree_root * 2 + 2, pixel_count);
 
 	/* Delta decode: XOR each pixel with the one directly above it.
 	   The first scanline is stored literally. */
 	for (pixel_index = w[0]; pixel_index < pixel_count; pixel_index++)
 		gfx.buf[pixel_index] ^= gfx.buf[pixel_index - w[0]];
 
-	/* Palettes for the lines, at the end */
-	if (datasize >= 0x42 + 32 * (type32)h[0] + 4 &&
-		!memcmp(pic_buffer + datasize - 4, "LPal", 4))
-	{
-		type8 *from = pic_buffer + datasize - 4 - 32 * h[0];
-		type16 *to = realloc(gfx1.line_palettes, 32 * h[0]);
-
-		if (to)
-		{
-			gfx1.line_palettes = to;
-			for (i = 0; i < 16 * (type32)h[0]; i++)
-				gfx1.line_palettes[i] = read_w(from + 2 * i);
-			gfx1.line_palettes_valid = 1;
-		}
-	}
+	read_line_palettes(pic_buffer, datasize, h[0]);
 
 	/* Trim blank (all-zero) scanlines from the bottom and top of the
 	   image, adjusting the height and returning a pointer past any
