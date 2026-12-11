@@ -362,6 +362,8 @@ int *get_nouns(void);  /* Returns list of in scope nouns */
 void add_object(int loc, int item); /* Adds item to loc's contents list */
 void tmpobj(parse_rec *objrec); 
 parse_rec *make_parserec(int obj,parse_rec *rec);
+rbool is_number_word(const char *s, long *val);
+  /* All of s is a base-10 number (parser.c) */
 void compute_scope(void); /* Sets scope flags for all of the objects */
 void compute_seen(void);  /* Determine HAS_SEEN flag for nouns and creatures */
 

@@ -964,75 +964,198 @@ static parse_rec *disambig(int ambig_set, parse_rec *list, parse_rec *truenoun)
 /*   May also want to use more intellegence along the adj--noun distinction */
 /*   all_ok indicates whether ALL is acceptable */
 
+/* Whether s is, all of it, a base-10 number; if so *val is set */
+rbool is_number_word(const char *s, long *val)
+{
+  char *end;
+  long n;
+
+  n=strtol(s,&end,10);
+  if (end==s || *end!=0) return 0;
+  *val=n;
+  return 1;
+}
+
+/* The tokeniser didn't know the word at ip: a number, or nothing */
+static parse_rec *parse_unknown_word(parse_rec *nlist)
+{
+  long n;
+  int numval;
+
+  if (!is_number_word(in_text[ip],&n)) return nlist; /* May want to be less
+							picky */
+  numval=n;
+  nlist=add_rec(nlist,0,numval,D_NUM);
+  ip++;
+  return nlist;
+}
+
+/* Every object the word at ip could name; *num is how many */
+static parse_rec *match_first_word(parse_rec *nlist, int *num)
+{
+  int i, tmp, numval;
+  long n;
+
+  *num=0;
+  objloop(i) 
+    if ((tmp=noun_syn(input[ip],i))!=SYN_NONE) {
+      /* Is it a number, too?  Only accept perfectly formed numbers */
+      numval=is_number_word(in_text[ip],&n) ? n : 0;
+      nlist=add_w_rec(nlist,i,numval,
+		      (tmp==SYN_ADJ) ? D_ADJ : (tmp==SYN_SYNONYM ? D_SYN : D_NOUN),
+		      (tmp==SYN_ADJ) ? input[ip] : 0,   /* Adjective */
+		      (tmp==SYN_ADJ) ? 0 : input[ip]);  /* Noun */       
+      (*num)++;
+    }
+  return nlist;
+}
+
+/* Now we need to try to match more words and reduce our list. */
+/*   Basically, we keep advancing ip until we get no matches at all. */
+/*   Note that nouns may only come at the end, so if we find one we know */
+/*   we are done.  Synonyms and adjectives can come anywhere */
+/* (If PURE_SYN is set, then we won't see any synonyms-- they */
+/*   get converted into nouns by noun_syn() */
+/* *num* is used to keep track of how many matches we have so we know */
+/*    when to stop. */
+static parse_rec *match_more_words(parse_rec *nlist, int num)
+{
+  int i, tmp;
+
+  /* compare against the next word in the queue */
+  while(num>0 && input[ip]!=-1 && ip<MAXINPUT) {
+    ip++;
+    if (input[ip]==-1) break;
+    num=0;
+    for(i=0;nlist[i].info!=D_END;i++) /* Which nouns match the new word? */
+      if (nlist[i].info==D_NOUN)        /* Nothing can come after a noun */
+	nlist[i].info|=D_MARK;
+      else if ( (tmp=noun_syn(input[ip],nlist[i].obj))==SYN_NONE)  
+	nlist[i].info|=D_MARK; /* Mark this noun to be eliminated */
+      else {  /* Noun _does_ match */
+	num++;  /* Count them up */
+	add_words_to_rec(&nlist[i], input[ip], tmp); 
+      }
+    /* If we had any matches, kill the nouns that didn't match */    
+    if (num!=0) {
+      nlist=purge_list(nlist);
+      for(i=0;nlist[i].info!=D_END;i++)
+	nlist[i].num=0;   /* Multi-word nouns can't be numbers */
+    }
+    else /* num==0; we need to clear all of the marks */
+      clean_list(nlist);
+  }
+  return nlist;
+}
+
+/* The built-in words: DOOR, SCENE, ALL, pronouns, EVERYONE, directions */
+static parse_rec *add_builtin_noun(parse_rec *nlist, word w)
+{
+  int i;
+
+  /* (aver<=AGX00 holds for every version; object.c says there are no
+     doors under Magx, so <AGX00 may have been meant.  No Magx game is
+     known to test it.) */
+  if ( (w==ext_code[wdoor] && aver<=AGX00)
+       || w==ext_code[wscene]) 
+    nlist=add_rec(nlist,-w,0,D_INTERN);
+  else if (w==ext_code[wall] || 
+	   w==ext_code[weverything]) 
+    nlist=add_rec(nlist,ALL_MARK,0,D_ALL);
+  else if (w==ext_code[whe] || w==ext_code[whim])
+    nlist=add_rec(nlist,last_he,0,D_PRO);   
+  else if (w==ext_code[wshe] || w==ext_code[wher])
+    nlist=add_rec(nlist,last_she,0,D_PRO);
+  else if (w==ext_code[wit])
+    nlist=add_rec(nlist,last_it,0,D_PRO);
+  else if (w==ext_code[wthey] || w==ext_code[wthem])
+    nlist=add_rec(nlist,last_they,0,D_PRO);
+  else if (w==ext_code[weveryone] || 
+	   w==ext_code[weverybody])
+    nlist=add_rec(nlist,-ext_code[weverybody],0,D_INTERN);
+  else for (i=0;i<10;i++)    /* Match direction names */
+    if (w==syntbl[auxsyn[i]]) 
+      nlist=add_rec(nlist,-syntbl[auxsyn[i]],0,D_INTERN);
+  return nlist;
+}
+
+/* A number that is also an object's name or synonym names that
+   object, even out of sight: MDThief's mystery object has the
+   synonym 2471, and AGT 1.5's RUNF answers "get 2471" with "There
+   isn't any object here." (the object record carries the number
+   too, for commands that want it).  An adjective doesn't count:
+   The Jeweled Arena's "enter 212" is a number although 212 is the
+   warrant's adjective. */
+static parse_rec *add_number_word(parse_rec *nlist, int wp)
+{
+  int i, numval;
+  long n;
+
+  if (!is_number_word(in_text[wp],&n)) return nlist;
+  numval=n;
+  for(i=0;nlist[i].info!=D_END;i++)
+    if (nlist[i].info==D_NOUN || nlist[i].info==D_SYN) break;
+  if (nlist[i].info==D_END)
+    nlist=add_rec(nlist,-input[wp],numval,D_NUM);
+  return nlist;
+}
+
+/* Global nouns, flag nouns and the PIX names of this room */
+static parse_rec *add_special_nouns(parse_rec *nlist, word w)
+{
+  int i;
+
+  if (globalnoun!=NULL) 
+    for(i=0;i<numglobal;i++)
+      if (w==globalnoun[i]) 
+	nlist=add_rec(nlist,-w,0,D_GLOBAL);
+  for(i=0;i<MAX_FLAG_NOUN;i++)
+    if (flag_noun[i]!=0 && w==flag_noun[i])
+      nlist=add_rec(nlist,-w,0,D_FLAG);       
+
+  for(i=0;i<MAX_PIX;i++)
+    if (pix_name[i]!=0 && w==pix_name[i] &&
+	(room[loc].PIX_bits & (1L<<i))!=0)
+      nlist=add_rec(nlist,-w,0,D_PIX);         
+  return nlist;
+}
+
+/* A word that names no object but appears as a noun in some
+   COMMAND header (e.g. Grassy Knoll's ASK NAME) is still accepted
+   as a noun by the original runtimes, so the metacommand can
+   match it.  Only when nothing else matched. */
+static parse_rec *add_header_noun(parse_rec *nlist, word w)
+{
+  int i;
+
+  if (nlist[0].info==D_END && w>0 && !w_isterm(w))
+    for(i=0;i<last_cmd;i++)
+      if (command[i].nouncmd==w || command[i].objcmd==w) {
+	nlist=add_rec(nlist,-w,0,D_INTERN);
+	break;
+      }
+  return nlist;
+}
+
 static parse_rec *parse_a_noun(void)
 /* Returns a list of parse_rec's containing the various possible
    nouns.  */
 {
    parse_rec *nlist; 
-   char *errptr;
-   int i, tmp, numval, num, oip;
+   int num, oip;
 
    nlist=new_list();
    oip=ip; /* Save starting input pointer value */
 
    if (input[ip]==-1)  /* End of input */ 
      return nlist;
-   if (input[ip]==0) { /* i.e. tokeniser threw up its hands */
-     numval=strtol(in_text[ip],&errptr,10); /* Is it a number? */
-     if (errptr==in_text[ip])  /* Nope. */
-       return nlist;
-     if (*errptr!=0) return nlist; /* May want to be less picky */
-     nlist=add_rec(nlist,0,numval,D_NUM);
-     ip++;
-     return nlist;
-   }
+   if (input[ip]==0)  /* i.e. tokeniser threw up its hands */
+     return parse_unknown_word(nlist);
 
  /* Basic strategy: try to match nouns. If all matches are of length<=1,
     then go looking for flag nouns, global nouns, ALL, DOOR, etc. */ 
-   num=0;
-   objloop(i) 
-     if ((tmp=noun_syn(input[ip],i))!=SYN_NONE) {
-       numval=strtol(in_text[ip],&errptr,10); /* Is it a number, too? */
-       if (*errptr!=0) numval=0; /* Only accept perfectly formed numbers */
-       nlist=add_w_rec(nlist,i,numval,
-		       (tmp==SYN_ADJ) ? D_ADJ : (tmp==SYN_SYNONYM ? D_SYN : D_NOUN),
-		       (tmp==SYN_ADJ) ? input[ip] : 0,   /* Adjective */
-		       (tmp==SYN_ADJ) ? 0 : input[ip]);  /* Noun */       
-       num++;
-     }
-
-   /* Now we need to try to match more words and reduce our list. */
-   /*   Basically, we keep advancing ip until we get no matches at all. */
-   /*   Note that nouns may only come at the end, so if we find one we know */
-   /*   we are done.  Synonyms and adjectives can come anywhere */
-   /* (If PURE_SYN is set, then we won't see any synonyms-- they */
-   /*   get converted into nouns by noun_syn() */
-   /* *num* is used to keep track of how many matches we have so we know */
-   /*    when to stop. */
-   
-  /* compare against the next word in the queue */
-   while(num>0 && input[ip]!=-1 && ip<MAXINPUT) {
-     ip++;
-     if (input[ip]==-1) break;
-     num=0;
-     for(i=0;nlist[i].info!=D_END;i++) /* Which nouns match the new word? */
-       if (nlist[i].info==D_NOUN)        /* Nothing can come after a noun */
-	 nlist[i].info|=D_MARK;
-       else if ( (tmp=noun_syn(input[ip],nlist[i].obj))==SYN_NONE)  
-	   nlist[i].info|=D_MARK; /* Mark this noun to be eliminated */
-       else {  /* Noun _does_ match */
-	 num++;  /* Count them up */
-	 add_words_to_rec(&nlist[i], input[ip], tmp); 
-       }
-     /* If we had any matches, kill the nouns that didn't match */    
-     if (num!=0) {
-       nlist=purge_list(nlist);
-       for(i=0;nlist[i].info!=D_END;i++)
-	 nlist[i].num=0;   /* Multi-word nouns can't be numbers */
-     }
-     else /* num==0; we need to clear all of the marks */
-       clean_list(nlist);
-   }
+   nlist=match_first_word(nlist,&num);
+   nlist=match_more_words(nlist,num);
      
    /* So at this point num is zero-- that is we have reached the limit
       of our matches. */
@@ -1042,73 +1165,10 @@ static parse_rec *parse_a_noun(void)
       and add them to the list if neccessary */
 
    if (ip==oip || ip==oip+1) {
-
-     /* First match the built in things...  (aver<=AGX00 holds for every
-	version; object.c says there are no doors under Magx, so <AGX00
-	may have been meant.  No Magx game is known to test it.) */
-     if ( (input[oip]==ext_code[wdoor] && aver<=AGX00)
-	   || input[oip]==ext_code[wscene]) 
-       nlist=add_rec(nlist,-input[oip],0,D_INTERN);
-     else if (input[oip]==ext_code[wall] || 
-	      input[oip]==ext_code[weverything]) 
-       nlist=add_rec(nlist,ALL_MARK,0,D_ALL);
-     else if (input[oip]==ext_code[whe] || input[oip]==ext_code[whim])
-       nlist=add_rec(nlist,last_he,0,D_PRO);   
-     else if (input[oip]==ext_code[wshe] || input[oip]==ext_code[wher])
-       nlist=add_rec(nlist,last_she,0,D_PRO);
-     else if (input[oip]==ext_code[wit])
-       nlist=add_rec(nlist,last_it,0,D_PRO);
-     else if (input[oip]==ext_code[wthey] || input[oip]==ext_code[wthem])
-       nlist=add_rec(nlist,last_they,0,D_PRO);
-     else if (input[oip]==ext_code[weveryone] || 
-	      input[oip]==ext_code[weverybody])
-       nlist=add_rec(nlist,-ext_code[weverybody],0,D_INTERN);
-     else for (i=0;i<10;i++)    /* Match direction names */
-       if (input[oip]==syntbl[auxsyn[i]]) 
-	 nlist=add_rec(nlist,-syntbl[auxsyn[i]],0,D_INTERN);
-
-     /* Next look for number word matches */
-     /* A number that is also an object's name or synonym names that
-        object, even out of sight: MDThief's mystery object has the
-        synonym 2471, and AGT 1.5's RUNF answers "get 2471" with "There
-        isn't any object here." (the object record carries the number
-        too, for commands that want it).  An adjective doesn't count:
-        The Jeweled Arena's "enter 212" is a number although 212 is the
-        warrant's adjective. */
-     numval=strtol(in_text[oip],&errptr,10); /* Is it a number? */
-     if (*errptr==0) {  /* Yes */
-       for(i=0;nlist[i].info!=D_END;i++)
-         if (nlist[i].info==D_NOUN || nlist[i].info==D_SYN) break;
-       if (nlist[i].info==D_END)
-         nlist=add_rec(nlist,-input[oip],numval,D_NUM);
-     }
-
-     /* Next handle the flag nouns and global nouns */
-     if (globalnoun!=NULL) 
-       for(i=0;i<numglobal;i++)
-	 if (input[oip]==globalnoun[i]) 
-	   nlist=add_rec(nlist,-input[oip],0,D_GLOBAL);
-     for(i=0;i<MAX_FLAG_NOUN;i++)
-       if (flag_noun[i]!=0 && input[oip]==flag_noun[i])
-	 nlist=add_rec(nlist,-input[oip],0,D_FLAG);       
-     
-     /* Finally the PIX names */
-     for(i=0;i<MAX_PIX;i++)
-       if (pix_name[i]!=0 && input[oip]==pix_name[i] &&
-	   (room[loc].PIX_bits & (1L<<i))!=0)
-	 nlist=add_rec(nlist,-input[oip],0,D_PIX);         
-
-     /* A word that names no object but appears as a noun in some
-        COMMAND header (e.g. Grassy Knoll's ASK NAME) is still accepted
-        as a noun by the original runtimes, so the metacommand can
-        match it. */
-     if (nlist[0].info==D_END && input[oip]>0 && !w_isterm(input[oip]))
-       for(i=0;i<last_cmd;i++)
-	 if (command[i].nouncmd==input[oip] || command[i].objcmd==input[oip]) {
-	   nlist=add_rec(nlist,-input[oip],0,D_INTERN);
-	   break;
-	 }
-
+     nlist=add_builtin_noun(nlist,input[oip]);
+     nlist=add_number_word(nlist,oip);
+     nlist=add_special_nouns(nlist,input[oip]);
+     nlist=add_header_noun(nlist,input[oip]);
      if (nlist[0].info!=D_END) ip=oip+1;
    }
    return nlist;
