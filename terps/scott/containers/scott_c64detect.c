@@ -530,27 +530,31 @@ static GameIDType LookForSoCCompanion(const char *filename, uint8_t **sf, size_t
 {
     if (filename == NULL)
         return UNKNOWN_GAME;
+    /* The disks are named "..._s1[keypunch_19xx].d64" and "..._s2[...]",
+       which FindCompanionFile() does not know. Only the file name counts,
+       not the folders. */
+    const char *name = strrchr(filename, '/');
+    name = (name == NULL) ? filename : name + 1;
+    const char *s1 = NULL;
+    for (const char *p = strstr(name, "s1"); p != NULL; p = strstr(p + 1, "s1"))
+        s1 = p;
+    if (s1 == NULL)
+        return UNKNOWN_GAME;
+
     size_t namelen = strlen(filename);
-    uint8_t *newdata = NULL;
+    char *companion_name = MemAlloc(namelen + 1);
+    memcpy(companion_name, filename, namelen + 1);
+    companion_name[s1 - filename + 1] = '2';
     size_t newlen = 0;
-    for (int i = namelen - 2; i >= 0; i--) {
-        if (filename[i] == 's' && filename[i+1] == '1') {
-            char *newfile = MemAlloc(namelen + 1);
-            memcpy(newfile, filename, namelen + 1);
-            newfile[i+1] = '2';
-            newdata = ReadFileIfExists(newfile, &newlen);
-            free(newfile);
-            if (newdata != NULL) {
-                free(*sf);
-                *sf = newdata;
-                *extent = newlen;
-                return DetectC64(sf, extent, NULL);
-            } else {
-                break;
-            }
-        }
-    }
-    return UNKNOWN_GAME;
+    uint8_t *newdata = ReadFileIfExists(companion_name, &newlen);
+    free(companion_name);
+    if (newdata == NULL)
+        return UNKNOWN_GAME;
+
+    free(*sf);
+    *sf = newdata;
+    *extent = newlen;
+    return DetectC64(sf, extent, NULL);
 }
 
 /* D64 disk image: extract the largest file (the game program),
