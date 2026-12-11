@@ -45,6 +45,7 @@ match a file against.
 | `scott.c` | Game setup, one turn of play, printing, settings, exit |
 | `scott_actions.c` | The action table: conditions and opcodes |
 | `scott_parser.c` | Reading and parsing commands; the word lists of each language |
+| `scott_text.c` | The games' character sets: text to Unicode for display, typed Unicode folded to ASCII for the dictionary |
 | `scott_display.c` | Room description, inventory, windows and picture display |
 | `scott_meta.c` | Save, load, restart, transcript, undo and the other meta-commands |
 | `restore_state.c` | Snapshots of the game state for undo and RAM save |

@@ -58,6 +58,7 @@
 #include "scott_actions.h"
 #include "scott_display.h"
 #include "scott_game_info.h"
+#include "scott_text.h"
 
 #ifdef SPATTERLIGHT
 #include "glkimp.h"

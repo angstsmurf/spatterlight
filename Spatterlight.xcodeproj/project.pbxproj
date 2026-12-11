@@ -834,6 +834,7 @@
 		C30FAD5E27B7D41000BD20B9 /* ti99_4a_loader.c in Sources */ = {isa = PBXBuildFile; fileRef = C30FAD5D27B7D41000BD20B9 /* ti99_4a_loader.c */; };
 		C3100F5D27972E850027D6FF /* hulk.c in Sources */ = {isa = PBXBuildFile; fileRef = C3100F5C27972E850027D6FF /* hulk.c */; };
 		C3109FCD2798B19F00854ED0 /* scott_parser.c in Sources */ = {isa = PBXBuildFile; fileRef = C3109FCC2798B19F00854ED0 /* scott_parser.c */; };
+		C3109FD02798B19F00854ED0 /* scott_text.c in Sources */ = {isa = PBXBuildFile; fileRef = C3109FD12798B19F00854ED0 /* scott_text.c */; };
 		C311866825BD3B1800739D7B /* sound.c in Sources */ = {isa = PBXBuildFile; fileRef = C311866725BD3B1800739D7B /* sound.c */; };
 		C31186DB25BD500800739D7B /* GlkSoundChannel.m in Sources */ = {isa = PBXBuildFile; fileRef = C31186D925BD500700739D7B /* GlkSoundChannel.m */; };
 		C311DE2A25C4383100484639 /* twine.c in Sources */ = {isa = PBXBuildFile; fileRef = C311DE2925C4383100484639 /* twine.c */; };
@@ -3522,6 +3523,8 @@
 		C310487A2DB255570023B713 /* zorkzero.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = zorkzero.cpp; sourceTree = "<group>"; };
 		C3109FCB2798B19F00854ED0 /* scott_parser.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = scott_parser.h; sourceTree = "<group>"; usesTabs = 0; };
 		C3109FCC2798B19F00854ED0 /* scott_parser.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = scott_parser.c; sourceTree = "<group>"; usesTabs = 0; };
+		C3109FD12798B19F00854ED0 /* scott_text.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = scott_text.c; sourceTree = "<group>"; usesTabs = 0; };
+		C3109FD22798B19F00854ED0 /* scott_text.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = scott_text.h; sourceTree = "<group>"; usesTabs = 0; };
 		C311866725BD3B1800739D7B /* sound.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sound.c; sourceTree = "<group>"; };
 		C31186D925BD500700739D7B /* GlkSoundChannel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GlkSoundChannel.m; sourceTree = "<group>"; };
 		C31186DA25BD500700739D7B /* GlkSoundChannel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GlkSoundChannel.h; sourceTree = "<group>"; };
@@ -6759,6 +6762,8 @@
 				C318F76E2741AA5B006D626A /* bsd.c */,
 				C3109FCB2798B19F00854ED0 /* scott_parser.h */,
 				C3109FCC2798B19F00854ED0 /* scott_parser.c */,
+				C3109FD22798B19F00854ED0 /* scott_text.h */,
+				C3109FD12798B19F00854ED0 /* scott_text.c */,
 				5C077A000000000000000030 /* filltest.c */,
 				5C077A000000000000000031 /* vector_selftest.c */,
 				5C077A000000000000000032 /* headless_glk_stubs.c */,
@@ -9893,6 +9898,7 @@
 				C3C0A5E100000000000000A3 /* companion_search.c in Sources */,
 				C31919B82EF6F2510062991C /* layouttext.c in Sources */,
 				C3109FCD2798B19F00854ED0 /* scott_parser.c in Sources */,
+				C3109FD02798B19F00854ED0 /* scott_text.c in Sources */,
 				C36797E22EF0B43A008A6A0D /* c64a8scott.c in Sources */,
 				C314DFDD2F24181200A0879C /* c64_small.c in Sources */,
 				C3BCB7D728E8EBBB00D590ED /* title_image.c in Sources */,

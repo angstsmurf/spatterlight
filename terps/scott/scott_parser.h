@@ -56,7 +56,6 @@ extra_command ExtraWordCode(int word);
 
 int GetInput(int *vb, int *no);
 void FreeCommands(void);
-glui32 *ToUnicode(const char *string);
 int RecheckForExtraCommand(void);
 int FindExtraNoun(int wordindex);
 int WhichWord(const char *word, const char **list, int word_length,
