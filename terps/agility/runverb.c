@@ -38,11 +38,29 @@ void v_look(void)
 }
 
 
+/* If a hostile creature is in the player's room, say that it blocks
+   the way and return 1.  objrec, if not NULL, is the thing being taken. */
+static rbool blocked_by_hostile(parse_rec *objrec)
+{
+  parse_rec tmpcreat;
+  int c;
+
+  c=first_hostile_here();
+  if (c==0) return 0;
+  make_parserec(c,&tmpcreat);
+  curr_creat_rec=&tmpcreat;
+  if (objrec==NULL)
+    sysmsg(14,"$The_c$$c_name$ blocks $your$ way.");
+  else
+    sysmsgd(14,"$The_c$$c_name$ blocks $your$ way.",objrec);
+  curr_creat_rec=NULL;
+  return 1;
+}
+
 static void v_go(int dir)
 /* 1=N, etc. */
 {
   int newloc, tmploc;
-  int i;
 /*  rbool has_seen;*/
 
   dir--;
@@ -85,17 +103,9 @@ static void v_go(int dir)
   /* (If we are going back to the room we came from and not PURE_HOSTILE
      is set, then we don't need to check this) */
 
-  if (dir!=12 && (PURE_HOSTILE || newloc!=oldloc+first_room))
-    creatloop(i)
-      if (creature[i].location==loc+first_room &&
-	  creature[i].hostile) {
-	parse_rec tmpcreat;
-	curr_creat_rec=&tmpcreat;
-	make_parserec(i+first_creat,&tmpcreat);
-	sysmsg(14,"$The_c$$c_name$ blocks $your$ way.");
-	curr_creat_rec=NULL;
-	return; 
-      }
+  if (dir!=12 && (PURE_HOSTILE || newloc!=oldloc+first_room)
+      && blocked_by_hostile(NULL))
+    return;
 
 /*  has_seen=room[newloc-first_room].has_seen;*/
   goto_room(newloc-first_room);
@@ -327,17 +337,8 @@ static int v_get(parse_rec *objrec)
 
   /* If there is a hostile creature in the room and PURE_GETHOSTILE isn't
      set, then don't let the player pick up anything */
-  if (!PURE_GETHOSTILE) 
-    creatloop(i)
-      if (creature[i].location==loc+first_room &&
-	  creature[i].hostile) {
-	parse_rec tmpcreat;
-	make_parserec(i+first_creat,&tmpcreat);
-        curr_creat_rec=&tmpcreat;
-	sysmsgd(14,"$The_c$$c_name$ blocks $your$ way.",objrec);
-	curr_creat_rec=NULL;
-	return 0; 
-      }  
+  if (!PURE_GETHOSTILE && blocked_by_hostile(objrec))
+    return 0;
 
   if (objrec->info==D_ALL) {
     cnt=0;

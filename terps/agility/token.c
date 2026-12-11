@@ -264,11 +264,12 @@ void print_tos(void)
 static int open_loc(int item)
 {
   int i;
-  long cnt;
+  long steps;
 
   i=it_loc(item);
-  for(cnt=0; i>maxroom && i!=LOC_WORN && it_open(i) && cnt<40000L; cnt++)
-    i=it_loc(i);
+  steps=0;
+  while(i>maxroom && i!=LOC_WORN && it_open(i) && tree_step_up(&i,&steps))
+    ;
   return i;
 }
 
@@ -369,10 +370,7 @@ static int cond_object(int opc, int arg1, int arg2, rbool *handled)
       /* The following are all v1.8x metacommands */
     case COND_IsHostile:return tcreat(arg1) && creature[arg1-first_creat].hostile;
     case COND_HostilePresent:
-      creatloop(i)
-	if (creature[i].location==loc+first_room &&
-	    creature[i].hostile) return 1;
-      return 0;
+      return first_hostile_here()!=0;
     case COND_IsClass:
       return arg2==0 || matchclass(arg1,arg2);
     case COND_AttrOn: return getattr(arg1,arg2); /* IsSet */

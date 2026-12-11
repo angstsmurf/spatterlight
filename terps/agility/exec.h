@@ -108,6 +108,10 @@ rbool it_proper(int item);
 rbool it_isweapon(int item);
 rbool it_door(int obj,word noun); /* Is obj a door? */
 rbool is_within(integer obj1, integer obj2, rbool stop_if_closed);
+#define TREE_WALK_MAX 40000L /* Steps up the object tree that mean a loop */
+rbool tree_step_up(int *item, long *steps);
+rbool hostile_here(int i);   /* i is a creature index */
+int first_hostile_here(void); /* A creature number, or 0 */
 
 integer it_room(int item); /* Returns the room that the item is in */
 

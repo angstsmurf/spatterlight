@@ -1161,8 +1161,7 @@ void animate_turn(void)
   for(i=0;i<=CNT_NUM;i++)
     if (agt_counter[i]>=0) ++agt_counter[i];
   creatloop(i)
-    if (creature[i].location==loc+first_room && creature[i].hostile &&
-	creature[i].timethresh>0) 
+    if (hostile_here(i) && creature[i].timethresh>0) 
       {       
 	parse_rec tmpcreat; /* Used for creature messages */
 	make_parserec(i+first_creat,&tmpcreat);

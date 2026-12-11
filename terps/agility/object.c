@@ -327,29 +327,33 @@ long load_weight(void)
   return totwt;
 }
 
+/* One step up the object tree: what *item is in.  Returns 0, leaving
+   *item, if *item is its own location (Klaustrophobia has one) or the
+   walk has gone on for TREE_WALK_MAX steps: a loop in the tree. */
+rbool tree_step_up(int *item, long *steps)
+{
+  int next;
+
+  next=it_loc(*item);
+  if (next==*item || ++*steps>=TREE_WALK_MAX) {
+    /* writeln("GAME ERROR: Loop in object tree.");*/
+    return 0;
+  }
+  *item=next;
+  return 1;
+}
+
 rbool is_within(integer obj1, integer obj2, rbool stop_if_closed)
      /* True if obj1 is contained in obj2 */     
 {
   int i;
-  long cnt;
+  long steps;
 
-  for(i=obj1, cnt=0;
-      i!=obj2 && i>=maxroom && i!=LOC_WORN && cnt<40000L;
-      cnt++) {
-    integer next=it_loc(i);
-    /* An object that is its own location (Klaustrophobia has one) is in
-       nothing else; without this the loop spins to its limit and then
-       gives the same answer. */
-    if (next==i) return 0;
-    i=next;
+  for(i=obj1, steps=0; i!=obj2 && i>=maxroom && i!=LOC_WORN; ) {
+    if (!tree_step_up(&i,&steps)) return 0;
     if (stop_if_closed && !it_open(i)) break;
   }
-  if (cnt>=40000L) {
-    /* writeln("GAME ERROR: Loop in object tree.");*/
-    return 0;
-  }
-  if (i==obj2) return 1;
-  return 0;
+  return i==obj2;
 }
 
 
@@ -426,19 +430,15 @@ int check_fit(int obj1, int obj2)
 
 integer it_room(int item)
 {
-  int tmploc;
-  long cnt;
+  long steps;
 
-  cnt=0;
+  steps=0;
   while(!troom(item)) {
-    tmploc=item;
     if (item==0) return 0;    
-    if (item==LOC_PLAYER || item==LOC_WORN) item=loc;
-    else item=it_loc(item);
-    if (item==tmploc || ++cnt>=40000L) {
-      /* writeln("GAME ERROR: Loop in object tree."); */
-      return 0;
-    }
+    if (item==LOC_PLAYER || item==LOC_WORN) {
+      if (item==loc || ++steps>=TREE_WALK_MAX) return 0;
+      item=loc;
+    } else if (!tree_step_up(&item,&steps)) return 0;
   }
   return item;
 }
@@ -449,30 +449,26 @@ rbool player_has(int item)
 }
 
 
+/* Is room flag flagnum (1-based; 0 is none) set in the current room? */
+static rbool room_flag_on(int flagnum)
+{
+  return flagnum && (room[loc].flag_noun_bits & (1L<<(flagnum-1)));
+}
+
 static rbool scope_check(int item, rbool use_flags)
 {
   int curloc;
-  int tmp;
-  long cnt;
+  long steps;
 
  if (it_isglobal(item)) return 1;  /* Global objects always in scope. */
 
  /* Flag objects in scope if their associated flag is set. */
- tmp=it_flagnum(item);
- if (use_flags && tmp && 
-     (room[loc].flag_noun_bits & (1L<<(tmp-1)))) return 1;
+ if (use_flags && room_flag_on(it_flagnum(item))) return 1;
 
  curloc=it_loc(item); /* Should work for nouns or creatures */
- cnt=0;
- while (curloc>maxroom && curloc!=LOC_WORN && it_open(curloc)) {
-   int tmploc;
-   tmploc=it_loc(curloc);
-   if (tmploc==curloc || ++cnt>=40000L) {
-     /* writeln("GAME ERROR: Loop in the object tree."); */
-     return 0;
-   }
-   else curloc=tmploc;
- }
+ steps=0;
+ while (curloc>maxroom && curloc!=LOC_WORN && it_open(curloc))
+   if (!tree_step_up(&curloc,&steps)) return 0;
  if (curloc==LOC_PLAYER || curloc==LOC_WORN || curloc==loc+first_room) return 1;
  else return 0;
 }
@@ -614,7 +610,34 @@ static integer find_related(word w)
 }
 
 
-static void add_to_scope(integer item)
+/* Can what item holds be seen: is it the player, what they wear, a
+   room or something open? */
+static rbool it_shows_contents(int item)
+{
+  return item==LOC_PLAYER || item==LOC_WORN || troom(item) || it_open(item);
+}
+
+/* Call visit on each root of the scope: what the player carries and
+   wears, the current room, and the global things and those whose room
+   flag is set.  The visitor walks into contents itself. */
+static void for_each_scope_root(void (*visit)(integer item, void *ctx),
+				void *ctx)
+{
+  int i;
+
+  visit(LOC_PLAYER,ctx);
+  visit(LOC_WORN,ctx);
+  visit(loc+first_room,ctx);
+  nounloop(i)
+    if (noun[i].isglobal || room_flag_on(noun[i].flagnum))
+      visit(i+first_noun,ctx);
+  creatloop(i)
+    if (creature[i].isglobal || room_flag_on(creature[i].flagnum))
+      visit(i+first_creat,ctx);
+}
+
+
+static void add_to_scope(integer item, void *ctx)
 {
   integer i;
 
@@ -627,31 +650,19 @@ static void add_to_scope(integer item)
     }
   }
   else if (tcreat(item)) creature[item-first_creat].scope=1;
-  if (item==LOC_PLAYER || item==LOC_WORN || troom(item) || it_open(item))
+  if (it_shows_contents(item))
     contloop(i,item) 
-      add_to_scope(i);
+      add_to_scope(i,ctx);
 }
 
 
 void compute_scope(void)
 {
   int i;
-  uint32 rflag;
 
   nounloop(i) noun[i].scope=0;
   creatloop(i) creature[i].scope=0;
-  add_to_scope(LOC_PLAYER);
-  add_to_scope(LOC_WORN);
-  add_to_scope(loc+first_room);
-  rflag=room[loc].flag_noun_bits;
-  nounloop(i)
-    if (noun[i].isglobal ||
-	(noun[i].flagnum && (rflag & (1L<<(noun[i].flagnum-1)))))      
-      add_to_scope(i+first_noun);
-  creatloop(i)
-    if (creature[i].isglobal ||
-	(creature[i].flagnum && (rflag & (1L<<(creature[i].flagnum-1)))))
-      add_to_scope(i+first_creat);
+  for_each_scope_root(add_to_scope,NULL);
 }
 
 void compute_seen(void)
@@ -663,6 +674,23 @@ void compute_seen(void)
     noun[i].seen=noun[i].seen || noun[i].scope;
   creatloop(i)
     creature[i].seen=creature[i].seen || creature[i].scope;
+}
+
+
+/* Is creature index i (not number) hostile and in the player's room? */
+rbool hostile_here(int i)
+{
+  return creature[i].location==loc+first_room && creature[i].hostile;
+}
+
+/* The first hostile creature in the player's room, by number; 0 if none */
+int first_hostile_here(void)
+{
+  int i;
+
+  creatloop(i)
+    if (hostile_here(i)) return i+first_creat;
+  return 0;
 }
 
 
@@ -694,29 +722,34 @@ void recompute_score(void)
 /*    the menuing system. They're here because they belong next to the */
 /*    scope routines, above   */ 
 
-static int *nlist, nleng; /* These are really local variables */
+/* The list get_nouns builds: 0-terminated, leng entries before the 0 */
+typedef struct {
+  int *list;
+  int leng;
+} noun_list;
 
-static void add_mnoun(int n) 
+static void add_mnoun(noun_list *nl, int n) 
 {
-  nlist=rrealloc(nlist,(nleng+2)*sizeof(int));
-  nlist[nleng]=n;
-  nlist[++nleng]=0;
+  nl->list=rrealloc(nl->list,(nl->leng+2)*sizeof(int));
+  nl->list[nl->leng]=n;
+  nl->list[++nl->leng]=0;
 }
 
 
 /* This adds mitem and everything it contains */
-static void add_mitem(int item)
+static void add_mitem(integer item, void *ctx)
 {
+  noun_list *nl=ctx;
   integer i;
 
-  if (tnoun(item) || tcreat(item)) add_mnoun(item);
-  if (item==LOC_PLAYER || item==LOC_WORN || troom(item) || it_open(item))
+  if (tnoun(item) || tcreat(item)) add_mnoun(nl,item);
+  if (it_shows_contents(item))
     contloop(i,item) 
-      add_mitem(i);
+      add_mitem(i,nl);
   /* Need to check related nouns */
   if (tnoun(item)) {
     i=find_related(noun[item-first_noun].related_name);
-    if (i!=0) add_mnoun(i);
+    if (i!=0) add_mnoun(nl,i);
   }
 }
 
@@ -754,31 +787,20 @@ int *get_nouns(void)
 /* The list should be 0 terminated and needs to be sorted */
 {
   int i;
-  uint32 rflag;
+  noun_list nl;
 
-  nlist=rmalloc(sizeof(int));
-  nlist[0]=0;
-  nleng=0;
+  nl.list=rmalloc(sizeof(int));
+  nl.list[0]=0;
+  nl.leng=0;
   
   for(i=0;i<numglobal;i++) 
-    add_mnoun(-globalnoun[i]);
+    add_mnoun(&nl,-globalnoun[i]);
   for(i=0;i<MAX_FLAG_NOUN;i++)
-    if (room[loc].flag_noun_bits & (1L<<i)) 
-      add_mnoun(-flag_noun[i]);
-  add_mitem(LOC_PLAYER);
-  add_mitem(LOC_WORN);
-  add_mitem(loc+first_room);
-  rflag=room[loc].flag_noun_bits;
-  nounloop(i)
-    if (noun[i].isglobal ||
-	(noun[i].flagnum && (rflag & (1L<<(noun[i].flagnum-1)))))      
-      add_mitem(i+first_noun);
-  creatloop(i)
-    if (creature[i].isglobal ||
-	(creature[i].flagnum && (rflag & (1L<<(creature[i].flagnum-1)))))
-      add_mitem(i+first_creat);
-  qsort(nlist,nleng,sizeof(int),cmp_nouns);
-  return nlist;
+    if (room_flag_on(i+1))
+      add_mnoun(&nl,-flag_noun[i]);
+  for_each_scope_root(add_mitem,&nl);
+  qsort(nl.list,nl.leng,sizeof(int),cmp_nouns);
+  return nl.list;
 }
 
 
