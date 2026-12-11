@@ -62,7 +62,6 @@
 
 #include <stdint.h>
 #include <strings.h>
-#include <dirent.h>
 #include <unistd.h>
 
 #define GAGT_SND_USAGE 0x536e6420   /* giblorb_ID_Snd, 'Snd ' */
@@ -103,57 +102,11 @@ static glui32 gagt_song_generation = 0;
 /*  Rendering                                                          */
 /*---------------------------------------------------------------------*/
 
-/* <name>.MUC in the game's folder, in any case; a malloc'd path or NULL. */
-static char *
-gagt_song_find (const char *name)
+/* gagt_find_game_file() rank: <name>.MUC, in any case. */
+static int
+gagt_song_rank (const char *rest)
 {
-  char folder[1024];
-  DIR *dir;
-  struct dirent *entry;
-  size_t n, namelen = strlen (name);
-  char *path = NULL;
-
-  snprintf (folder, sizeof folder, "%s", game_folder (hold_fc));
-  n = strlen (folder);
-  if (n == 0)
-    snprintf (folder, sizeof folder, ".");
-  else if (n > 1 && folder[n - 1] == '/')
-    folder[n - 1] = '\0';
-
-  dir = opendir (folder);
-  if (!dir)
-    return NULL;
-  while ((entry = readdir (dir)) != NULL)
-    {
-      const char *leaf = entry->d_name;
-
-      if (strncasecmp (leaf, name, namelen) == 0
-          && strcasecmp (leaf + namelen, ".MUC") == 0)
-        {
-          n = strlen (folder) + strlen (leaf) + 2;
-          path = gagt_malloc (n);
-          snprintf (path, n, "%s/%s", folder, leaf);
-          break;
-        }
-    }
-  closedir (dir);
-  return path;
-}
-
-static void
-gagt_put_le32 (unsigned char *p, uint32_t value)
-{
-  p[0] = value & 0xff;
-  p[1] = (value >> 8) & 0xff;
-  p[2] = (value >> 16) & 0xff;
-  p[3] = (value >> 24) & 0xff;
-}
-
-static void
-gagt_put_le16 (unsigned char *p, unsigned value)
-{
-  p[0] = value & 0xff;
-  p[1] = (value >> 8) & 0xff;
+  return strcasecmp (rest, ".MUC") == 0 ? 0 : -1;
 }
 
 /*
@@ -256,10 +209,8 @@ gagt_song_load (int song, glui32 *resno)
 {
   gagt_song_t *entry;
   char *path;
-  FILE *file;
   unsigned char *data, *wav;
   long length = 0, wavlength = 0;
-  const char *folder;
   char wavpath[1024];
   int fd, written;
 
@@ -285,16 +236,13 @@ gagt_song_load (int song, glui32 *resno)
     return FALSE;
   entry->broken = TRUE;
 
-  path = gagt_song_find (song < maxsong ? songlist[song]
-                                        : game_base (hold_fc));
+  path = gagt_find_game_file (song < maxsong ? songlist[song]
+                                             : game_base (hold_fc),
+                              gagt_song_rank, NULL);
   if (!path)
     return FALSE;
-  file = fopen (path, "rb");
+  data = gagt_read_game_file (path, 0x100000, &length);
   free (path);
-  if (!file)
-    return FALSE;
-  data = (unsigned char *) read_whole_file (file, 0x100000, &length);
-  fclose (file);
   if (!data)
     return FALSE;
   wav = gagt_song_render (data, length, &wavlength);
@@ -302,16 +250,7 @@ gagt_song_load (int song, glui32 *resno)
   if (!wav)
     return FALSE;
 
-  /* glkimp's session folder, which goes when the interpreter exits */
-  gettempdir ();
-  folder = tempdir;
-  if (!*folder)
-    folder = getenv ("TMPDIR");
-  if (!folder || !*folder)
-    folder = "/tmp";
-  snprintf (wavpath, sizeof wavpath, "%s%sagtsongXXXXXX.wav", folder,
-            folder[strlen (folder) - 1] == '/' ? "" : "/");
-  fd = mkstemps (wavpath, 4);
+  fd = gagt_temp_resource_open ("agtsong", ".wav", wavpath, sizeof wavpath);
   if (fd == -1)
     {
       free (wav);

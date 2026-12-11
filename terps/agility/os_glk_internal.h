@@ -42,6 +42,7 @@
  *   os_glk_files.c     the file prompts (get_user_file)
  *   os_glk_pictures.c  Master's Edition pictures (pictcmd), Spatterlight only
  *   os_glk_music.c     Master's Edition songs (musiccmd), Spatterlight only
+ *   os_glk_resources.c files beside the game, and temp resources made from them
  *
  * Everything not declared here is static to its file.
  */
@@ -361,6 +362,17 @@ int gagt_command_escape (const char *string);
 void gagt_event_wait_2 (glui32 wait_type_1, glui32 wait_type_2, event_t *event);
 int gagt_event_in_glk_select (void);
 extern int (*gagt_input_filter) (const char *line);
+
+#ifdef SPATTERLIGHT
+/* os_glk_resources.c */
+char *gagt_find_game_file (const char *name, int (*rank) (const char *rest),
+                           int *best);
+unsigned char *gagt_read_game_file (const char *path, long max, long *length);
+int gagt_temp_resource_open (const char *prefix, const char *suffix,
+                             char *path, size_t size);
+void gagt_put_le32 (unsigned char *p, glui32 value);
+void gagt_put_le16 (unsigned char *p, glui32 value);
+#endif
 
 /* os_glk_pictures.c */
 void gagt_pictures_redraw (void);

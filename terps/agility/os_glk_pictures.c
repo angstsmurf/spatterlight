@@ -52,7 +52,6 @@
 
 #include <stdint.h>
 #include <strings.h>
-#include <dirent.h>
 #include <unistd.h>
 
 #define GAGT_PICT_USAGE 0x50696374  /* giblorb_ID_Pict, 'Pict' */
@@ -95,20 +94,39 @@ static int gagt_picture_count = 0;
 /*  Finding the file                                                   */
 /*---------------------------------------------------------------------*/
 
-/* The game's folder, as opendir() wants it. */
-static const char *
-gagt_picture_folder (void)
+/* gagt_find_game_file() ranks: the extensions' order in the table, or for
+   a name given with its extension, only that name. */
+static int
+gagt_picture_rank (const char *rest)
 {
-  static char folder[1024];
-  size_t n;
+  int i;
 
-  snprintf (folder, sizeof folder, "%s", game_folder (hold_fc));
-  n = strlen (folder);
-  if (n == 0)
-    return ".";
-  if (n > 1 && folder[n - 1] == '/')
-    folder[n - 1] = '\0';
-  return folder;
+  for (i = 0; GAGT_PICTURE_TYPES[i].ext; i++)
+    if (strcasecmp (rest, GAGT_PICTURE_TYPES[i].ext) == 0)
+      return i;
+  return -1;
+}
+
+static int
+gagt_picture_exact (const char *rest)
+{
+  return *rest == '\0' ? 0 : -1;
+}
+
+/* The screen a picture with extension ext was drawn for; 0 x 0 if not
+   known. */
+static void
+gagt_picture_screen (const char *ext, int *screen_w, int *screen_h)
+{
+  int i;
+
+  *screen_w = *screen_h = 0;
+  for (i = 0; ext && GAGT_PICTURE_TYPES[i].ext; i++)
+    if (strcasecmp (ext, GAGT_PICTURE_TYPES[i].ext) == 0)
+      {
+        *screen_w = GAGT_PICTURE_TYPES[i].width;
+        *screen_h = GAGT_PICTURE_TYPES[i].height;
+      }
 }
 
 /*
@@ -119,82 +137,25 @@ gagt_picture_folder (void)
 static char *
 gagt_picture_find (const char *name, int *screen_w, int *screen_h)
 {
-  const char *folder;
-  DIR *dir;
-  struct dirent *entry;
-  size_t namelen;
-  int has_ext, best = INT_MAX, i;
-  char *path = NULL;
+  char *path;
+  int rank;
 
-  folder = gagt_picture_folder ();
-  namelen = strlen (name);
-  has_ext = strchr (name, '.') != NULL;
-
-  dir = opendir (folder);
-  if (!dir)
-    return NULL;
-
-  while ((entry = readdir (dir)) != NULL)
+  if (strchr (name, '.'))
     {
-      const char *leaf = entry->d_name;
-      int rank = -1;
-
-      if (has_ext)
+      path = gagt_find_game_file (name, gagt_picture_exact, NULL);
+      if (path)
+        gagt_picture_screen (strrchr (name, '.'), screen_w, screen_h);
+    }
+  else
+    {
+      path = gagt_find_game_file (name, gagt_picture_rank, &rank);
+      if (path)
         {
-          if (strcasecmp (leaf, name) == 0)
-            {
-              const char *ext = strrchr (leaf, '.');
-              rank = 0;
-              *screen_w = *screen_h = 0;
-              for (i = 0; ext && GAGT_PICTURE_TYPES[i].ext; i++)
-                if (strcasecmp (ext, GAGT_PICTURE_TYPES[i].ext) == 0)
-                  {
-                    *screen_w = GAGT_PICTURE_TYPES[i].width;
-                    *screen_h = GAGT_PICTURE_TYPES[i].height;
-                  }
-            }
-        }
-      else if (strncasecmp (leaf, name, namelen) == 0)
-        {
-          for (i = 0; GAGT_PICTURE_TYPES[i].ext; i++)
-            if (strcasecmp (leaf + namelen, GAGT_PICTURE_TYPES[i].ext) == 0)
-              {
-                rank = i;
-                break;
-              }
-        }
-
-      if (rank >= 0 && rank < best)
-        {
-          size_t n = strlen (folder) + strlen (leaf) + 2;
-          free (path);
-          path = gagt_malloc (n);
-          snprintf (path, n, "%s/%s", folder, leaf);
-          best = rank;
-          if (!has_ext)
-            {
-              *screen_w = GAGT_PICTURE_TYPES[rank].width;
-              *screen_h = GAGT_PICTURE_TYPES[rank].height;
-            }
+          *screen_w = GAGT_PICTURE_TYPES[rank].width;
+          *screen_h = GAGT_PICTURE_TYPES[rank].height;
         }
     }
-
-  closedir (dir);
   return path;
-}
-
-static unsigned char *
-gagt_picture_read (const char *path, long *length)
-{
-  FILE *file;
-  unsigned char *data;
-
-  file = fopen (path, "rb");
-  if (!file)
-    return NULL;
-  data = (unsigned char *) read_whole_file (file, 0x400000, length);
-  fclose (file);
-  return data;
 }
 
 
@@ -339,16 +300,12 @@ gagt_bmp_write (int fd, int w, int h,
   memset (header, 0, sizeof header);
   header[0] = 'B';
   header[1] = 'M';
-  for (i = 0; i < 4; i++)
-    {
-      header[2 + i] = (unsigned char) (filesize >> (8 * i));
-      header[18 + i] = (unsigned char) (w >> (8 * i));
-      header[22 + i] = (unsigned char) (h >> (8 * i));
-      header[34 + i] = (unsigned char) (imagesize >> (8 * i));
-    }
-  header[10] = (54 + 1024) & 0xFF;
-  header[11] = (54 + 1024) >> 8;
-  header[14] = 40;
+  gagt_put_le32 (header + 2, (glui32) filesize);
+  gagt_put_le32 (header + 10, 54 + 1024);   /* offset of the pixels */
+  gagt_put_le32 (header + 14, 40);          /* size of the info header */
+  gagt_put_le32 (header + 18, (glui32) w);
+  gagt_put_le32 (header + 22, (glui32) h);
+  gagt_put_le32 (header + 34, (glui32) imagesize);
   header[26] = 1;     /* planes */
   header[28] = 8;     /* bits per pixel */
   header[47] = 1;     /* 256 colours */
@@ -384,7 +341,6 @@ static int
 gagt_picture_load (gagt_picture_t *picture)
 {
   char *path, bmppath[1024];
-  const char *tmpdir;
   unsigned char *data, *pixels, *stretched, palette[768];
   long length, bmplength;
   int screen_w = 0, screen_h = 0, w, h, scale_x, out_h, fd;
@@ -393,7 +349,7 @@ gagt_picture_load (gagt_picture_t *picture)
   path = gagt_picture_find (picture->name, &screen_w, &screen_h);
   if (!path)
     return FALSE;
-  data = gagt_picture_read (path, &length);
+  data = gagt_read_game_file (path, 0x400000, &length);
   free (path);
   if (!data)
     return FALSE;   /* rmalloc'd: rfree() it */
@@ -449,17 +405,9 @@ gagt_picture_load (gagt_picture_t *picture)
   if (!stretched)
     return FALSE;
 
-  /* Into glkimp's session folder, which goes when the interpreter exits;
-     the app reads the file whenever it needs the picture again. */
-  gettempdir ();
-  tmpdir = tempdir;
-  if (!*tmpdir)
-    tmpdir = getenv ("TMPDIR");
-  if (!tmpdir || !*tmpdir)
-    tmpdir = "/tmp";
-  snprintf (bmppath, sizeof bmppath, "%s%sagtpictXXXXXX.bmp", tmpdir,
-            tmpdir[strlen (tmpdir) - 1] == '/' ? "" : "/");
-  fd = mkstemps (bmppath, 4);
+  /* Into glkimp's session folder; the app reads the file whenever it needs
+     the picture again. */
+  fd = gagt_temp_resource_open ("agtpict", ".bmp", bmppath, sizeof bmppath);
   if (fd == -1)
     {
       free (stretched);
