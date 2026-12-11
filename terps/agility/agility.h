@@ -61,8 +61,10 @@ typedef signed char schar;
 typedef short integer;  /* Should be a 16+-bit signed numeric type */
                         /* For technical reasons, it must be big enough to
 			   hold a value of type word (see below) */
-typedef unsigned long int32;  /* Should be a 32+-bit unsigned numeric type */
-typedef unsigned long uint32;
+/* At least 32 bits and unsigned: the AGX index records and the Master's
+   Edition room flag and picture bit sets.  Unsigned long, so 64 bits on
+   LP64 hosts, where agxfile.c's offset+size>fsize check cannot wrap. */
+typedef unsigned long agt_ulong;
 typedef uchar rbool;
 
 #define WORD_LENG 25
@@ -261,7 +263,7 @@ typedef const cmd_fix_rec *fix_array;
 /* ROOMS */
 typedef struct {
   const char *name;  /* [31] */
-  int32 flag_noun_bits,PIX_bits;  /* Master's Ed. only */
+  agt_ulong flag_noun_bits,PIX_bits;  /* Master's Ed. only */
   slist replacing_word;  /* List of words to be replaced */
   word replace_word;   /* Word that does replacing */
   word autoverb;     /* Verb automatically executed on entry to room */

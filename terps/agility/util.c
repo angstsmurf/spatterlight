@@ -952,7 +952,7 @@ static void write_filerec(const file_info *rec_desc, uchar *filedata)
       case FT_CMDPTR: /* cmd ptr */        
       case FT_INT32:
       case FT_UINT32:
-	put_le32(filedata,v(int32));
+	put_le32(filedata,v(agt_ulong));
 	break;
       case FT_BYTE: filedata[0]=v(uchar);break;
       case FT_CFG: filedata[0]=v(uchar);break;

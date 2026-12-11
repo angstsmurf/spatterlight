@@ -294,7 +294,7 @@ static void writenum(char *propname,int n)
   writeln(sbuff);
 }
    
-static void writeflags(char *flagname, int32 flags)
+static void writeflags(char *flagname, agt_ulong flags)
 {
   int i;
   char sbuff[5];
@@ -316,7 +316,7 @@ static void writeflags(char *flagname, int32 flags)
 }
 
 
-static void readflags(int32 *flags)
+static void readflags(agt_ulong *flags)
 {
   long n;
 

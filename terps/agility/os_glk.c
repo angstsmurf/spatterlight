@@ -457,7 +457,7 @@ gagt_main (void)
   assert (gagt_saved_argc != 0 && gagt_saved_argv);
 
   /* Ensure AGiliTy internal types have the right sizes. */
-  if (sizeof (integer) < 2 || sizeof (int32) < 4 || sizeof (uint32) < 4)
+  if (sizeof (integer) < 2 || sizeof (agt_ulong) < 4)
     {
       gagt_fatal ("GLK: Types sized incorrectly, recompilation is needed");
       gagt_exit ();

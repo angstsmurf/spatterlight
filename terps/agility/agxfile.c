@@ -738,10 +738,10 @@ static void wset_cmdptr(file_info *fi)
 
 
 typedef struct {  /* Entries in the index header of the AGX file */
-  uint32 file_offset;
-  uint32 blocksize;
-  uint32 numrec; 
-  uint32 recsize;
+  agt_ulong file_offset;
+  agt_ulong blocksize;
+  agt_ulong numrec; 
+  agt_ulong recsize;
 } index_rec;
 
 static file_info fi_index[]={
@@ -901,13 +901,13 @@ static index_rec *agx_read_index(int index_start, int index_recsize,
 	      index[i].file_offset, index[i].blocksize,
 	      index[i].numrec, index[i].recsize, block_name[i]);
   }
-  if (index[AGX_BLK_INDEX].file_offset!=(uint32)index_start)
+  if (index[AGX_BLK_INDEX].file_offset!=(agt_ulong)index_start)
     fatal("File header corrupted.");
 
   for(i=0;i<AGX_NUMBLOCK;i++) { /* Error checking */
     if (index[i].recsize*index[i].numrec!=index[i].blocksize)
       fatal("File header corrupted.");
-    if (index[i].file_offset+index[i].blocksize>(uint32)fsize)
+    if (index[i].file_offset+index[i].blocksize>(agt_ulong)fsize)
       fatal("File index points past end of file.");
   }
  
@@ -1108,13 +1108,13 @@ static void agx_read_blocks(index_rec *index, rbool nonstandard)
     propstr=read_block(NULL,&index[AGX_BLK_PROPSTR],FT_STR);
     
     if (index[AGX_BLK_VARTABLE].numrec
-	&& index[AGX_BLK_VARTABLE].numrec!=(uint32)(VAR_NUM+1))
+	&& index[AGX_BLK_VARTABLE].numrec!=(agt_ulong)(VAR_NUM+1))
       fatal("AGX file corrupted: variable itemization table size mismatch.");
     vartable=read_block_array(&index[AGX_BLK_VARTABLE],sizeof(vardef_rec),
 			      fi_varrec,"Variable Itemization Table");
 
     if (index[AGX_BLK_FLAGTABLE].numrec
-	&& index[AGX_BLK_FLAGTABLE].numrec!=(uint32)(FLAG_NUM+1))
+	&& index[AGX_BLK_FLAGTABLE].numrec!=(agt_ulong)(FLAG_NUM+1))
       fatal("AGX file corrupted: flag itemization table size mismatch.");
     flagtable=read_block_array(&index[AGX_BLK_FLAGTABLE],sizeof(flagdef_rec),
 			       fi_flagrec,"Flag Itemization Table");
