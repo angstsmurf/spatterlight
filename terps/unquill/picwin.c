@@ -324,7 +324,7 @@ static int pic_open(void)
     {
 	/* Put the picture at the very top: split the status window's parent
 	 * so the picture sits over the whole [grid + text buffer] stack
-	 * rather than between them. The grid has no height now (status_end),
+	 * rather than between them. The grid has no height now (describe_end),
 	 * but it is opened after the first picture. */
 	winid_t split = (statuswin && glk_window_get_parent(statuswin))
 			    ? glk_window_get_parent(statuswin) : mainwin;

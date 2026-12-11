@@ -71,8 +71,8 @@ void put_line_break(void);
 void put_str(const char *);
 
 /* A description: what is printed between these is captured and laid out. */
-void status_begin(void);
-void status_end(void);
+void describe_begin(void);
+void describe_end(void);
 void status_bar(void (*print)(void), int col);	/* a line drawn at the top */
 extern winid_t statuswin;	/* the status window */
 

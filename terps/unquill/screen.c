@@ -23,7 +23,7 @@
 /* --- The location's description ------------------------------------------ *
  * The location description and the list of objects present are captured and
  * then printed in the main buffer, laid out as the Spectrum's screen when
- * they have graphics characters in them (status_end). */
+ * they have graphics characters in them (describe_end). */
 
 /* A text grid kept at no height, to measure the grid font by. Shared with
  * picwin.c, which splits this window's parent to place the picture
@@ -153,7 +153,7 @@ void opattr(uchar code, uchar value)
     set_attr(a);
 }
 
-void status_begin(void)
+void describe_begin(void)
 {
     op_flush();
     screen_flush();
@@ -403,7 +403,7 @@ static void layout_log(uchar plain)
  * (screen_span). A span that can't be drawn is printed as the next kind it
  * can be. Blank rows between them stay, one at most in a row; none lead or
  * trail. */
-static void status_print_screen(void)
+static void print_captured_screen(void)
 {
     screen_row *rows = NULL;
     uchar plain = plain_attr();
@@ -469,7 +469,7 @@ void screen_flush(void)
     if (mainwin)
     {
 	glk_set_window(mainwin);	/* status_bar() flushes before it */
-	status_print_screen();
+	print_captured_screen();
     }
 }
 
@@ -507,14 +507,14 @@ static void capture_pop(const Capture *saved)
     cap = *saved;
 }
 
-/* The location's description, captured between status_begin() and
- * status_end(), is printed in the buffer when the game describes the
+/* The location's description, captured between describe_begin() and
+ * describe_end(), is printed in the buffer when the game describes the
  * location, as the screen shows it: one with graphics characters, or one
  * laid out with spaces (screen_laid_out), on the screen's 32 or 40 columns.
  * A text grid can't show the pictures, so the grid is kept at no height,
  * only to measure the grid font that the graphics cells are sized by
  * (glyph_cell_size). */
-void status_end(void)
+void describe_end(void)
 {
     capture_stop();
     xpos = 0;		/* buffer output that follows starts at column 0 */
@@ -531,7 +531,7 @@ void status_end(void)
 	if (arch == ARCH_CPC)
 	    screen_pending = 1;	/* printed with the inks it is shown in */
 	else
-	    status_print_screen();
+	    print_captured_screen();
     }
     else if (cap.text.buf && cap.text.len)
     {
@@ -624,7 +624,7 @@ static void laid_out(void (*print)(uchar), uchar n)
     if (screen && saved_xpos)
 	out_char('\n');	/* laid out from a line of its own */
     if (screen)
-	status_print_screen();
+	print_captured_screen();
     else if (cap.text.buf)
     {
 	sb_putc(&cap.text, '\0');

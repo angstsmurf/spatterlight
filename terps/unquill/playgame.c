@@ -83,7 +83,7 @@ static int is_dark(void)
 }
 
 /* Draw the location's picture and print its description and the objects
- * there, as the Spectrum prints them. status_begin()/status_end() capture
+ * there, as the Spectrum prints them. describe_begin()/describe_end() capture
  * the text in between and lay it out. Only done for a genuine re-describe
  * (movement, a DESC action, an undo or restore): draw_location_graphic
  * redraws the whole picture and replays its reveal. */
@@ -94,7 +94,7 @@ static void describe_location(void)
     if (!is_dark())
 	draw_location_graphic(CURLOC);
 
-    status_begin();
+    describe_begin();
     if (is_dark())
     {
 	sysmess(SYS_DARK);
@@ -111,7 +111,7 @@ static void describe_location(void)
 	    listat(CURLOC);
 	put_ch('\n');
     }
-    status_end();
+    describe_end();
 }
 
 /* The countdown flags. 2-4 count the descriptions (3 those made in the
