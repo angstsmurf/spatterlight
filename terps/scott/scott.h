@@ -192,7 +192,6 @@ extern int StopTime;
    turn (e.g. after SCORE or INVENTORY). */
 #define SKIP_IMPLICIT_TURNS 2
 
-extern int AnimationFlag;
 extern int gli_slowdraw;
 
 extern int Options;

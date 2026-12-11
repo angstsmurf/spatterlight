@@ -34,41 +34,58 @@ enum {
     ITEM_SABOTEUR_ID = 41, /* ... stamped -window maintenance- */
 };
 
+/* The film screen in the visitors room. screen_phase runs through these
+   ranges: the screen rolls down, waits, flickers between white and black
+   while the projector runs, and later rolls up again. 0 is no animation. */
+enum {
+    SCREEN_ROLL_DOWN = 1, /* 1-47: the height of the screen drawn so far */
+    SCREEN_WAIT = 48, /* 48-69: ticks before the film starts */
+    SCREEN_FLICKER_WHITE = 70, /* The film shows white next */
+    SCREEN_FLICKER_BLACK = 71, /* The film shows black next */
+    SCREEN_ROLL_UP = 100, /* 100-199: 100 + the height rolled up so far */
+    SCREEN_ROLLED_UP = 200
+};
+
+static int screen_phase = 0;
+
 void UpdateSecretAnimations(void)
 {
-    if (MyLoc != ROOM_VISITORS_ROOM || AnimationFlag == 0) {
+    if (MyLoc != ROOM_VISITORS_ROOM || screen_phase == 0) {
         glk_request_timer_events(0);
-        AnimationFlag = 0;
+        screen_phase = 0;
         return;
     }
     /* Roll down */
-    if (AnimationFlag > 0 && AnimationFlag < 48) {
-        RectFill(113, 0, 102, AnimationFlag, WhiteColour());
-        AnimationFlag++;
+    if (screen_phase >= SCREEN_ROLL_DOWN && screen_phase < SCREEN_WAIT) {
+        RectFill(113, 0, 102, screen_phase, WhiteColour());
+        screen_phase++;
     }
-    /* Flicker */
-    if (AnimationFlag >= 48 && AnimationFlag < 100) {
+    /* Wait, then flicker. This follows on in the same tick when the screen
+       is all the way down. */
+    if (screen_phase >= SCREEN_WAIT && screen_phase < SCREEN_ROLL_UP) {
         if (Items[ITEM_PROJECTOR].Location == 0) {
             /* Image 30 is a white square */
             DrawImage(30);
             glk_request_timer_events(0);
-            AnimationFlag = 0;
-        } else if (AnimationFlag > 69) {
-            if (AnimationFlag == 70)
+            screen_phase = 0;
+        } else if (screen_phase >= SCREEN_FLICKER_WHITE) {
+            if (screen_phase == SCREEN_FLICKER_WHITE) {
                 DrawImage(30);
-            else
+                screen_phase = SCREEN_FLICKER_BLACK;
+            } else {
                 DrawBlack();
-            AnimationFlag = 70 + (AnimationFlag == 70);
+                screen_phase = SCREEN_FLICKER_WHITE;
+            }
         } else {
-            AnimationFlag++;
+            screen_phase++;
         }
     }
     /* Roll up */
-    if (AnimationFlag >= 100 && AnimationFlag < 200) {
-        int height = AnimationFlag - 100;
+    if (screen_phase >= SCREEN_ROLL_UP && screen_phase < SCREEN_ROLLED_UP) {
+        int height = screen_phase - SCREEN_ROLL_UP;
         if (height)
             RectFill(112, 48 - height, 104, height, 0);
-        AnimationFlag++;
+        screen_phase++;
     }
 }
 
@@ -104,21 +121,21 @@ void SecretAction(int p)
         /* Image 30 is a white square */
         Rooms[ROOM_VISITORS_ROOM].Image = 30;
         DrawBlack();
-        AnimationFlag = 1;
+        screen_phase = SCREEN_ROLL_DOWN;
         glk_request_timer_events(10);
         Output(sys[HIT_ENTER]);
         Output("\n");
         HitEnter();
         DrawImage(30);
-        AnimationFlag = 100;
+        screen_phase = SCREEN_ROLL_UP;
         glk_request_timer_events(5);
         event_t ev;
         do {
             glk_select(&ev);
             Updates(ev);
-        } while (AnimationFlag < 200);
+        } while (screen_phase < SCREEN_ROLLED_UP);
         Rooms[ROOM_VISITORS_ROOM].Image = oldimage;
-        AnimationFlag = 0;
+        screen_phase = 0;
         break;
     default:
         fprintf(stderr, "Secret Mission: Unsupported action parameter %d!\n", p);

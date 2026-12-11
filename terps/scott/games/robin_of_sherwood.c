@@ -31,6 +31,10 @@
    sequence of image indices; see draw_sherwood(). */
 static uint8_t *forest_images = NULL;
 
+/* The frame of whichever animation is running: 1-11 for the lightning,
+   0-63 (the scroll offset) for the waterfalls */
+static int animation_frame = 0;
+
 #define WATERFALL_ANIMATION_RATE 15
 /* Rooms 11-73 are the procedurally assembled forest; they have no stored
    images. */
@@ -70,14 +74,14 @@ void SherwoodAction(int p)
     case 0:
         /* Lightning flash: run 11 frames of palette-swap animation,
            blocking until the sequence completes */
-        AnimationFlag = 1;
+        animation_frame = 1;
         glk_request_timer_events(15);
 
-        while (AnimationFlag < 11) {
+        while (animation_frame < 11) {
             glk_select(&ev);
             if (ev.type == evtype_Timer) {
-                AnimationFlag++;
-                animate_lightning(AnimationFlag);
+                animation_frame++;
+                animate_lightning(animation_frame);
             }
         }
         break;
@@ -285,20 +289,20 @@ void RobinOfSherwoodLook(void)
     }
 }
 
-/* Timer callback for Robin of Sherwood animations. AnimationFlag cycles
+/* Timer callback for Robin of Sherwood animations. animation_frame cycles
    0–63 as the vertical scroll offset for waterfalls. Room 84 (stone
    circle) keeps the timer alive without drawing — the lightning animation
    uses the same timer and would be cancelled if we stopped it here. */
 void UpdateRobinOfSherwoodAnimations(void)
 {
-    AnimationFlag++;
-    if (AnimationFlag > 63)
-        AnimationFlag = 0;
+    animation_frame++;
+    if (animation_frame > 63)
+        animation_frame = 0;
     if (MyLoc == ROOM_WATERFALL || MyLoc == ROOM_HERNES_CAVE || MyLoc == ROOM_STONE_CIRCLE) {
         if (MyLoc == ROOM_WATERFALL) {
-            animate_waterfall(11, 6, 2, AnimationFlag, BlueColour(), WhiteColour());
+            animate_waterfall(11, 6, 2, animation_frame, BlueColour(), WhiteColour());
         } else if (MyLoc == ROOM_HERNES_CAVE) {
-            animate_waterfall(31, 1, 3, AnimationFlag, WhiteColour(), BlueColour());
+            animate_waterfall(31, 1, 3, animation_frame, WhiteColour(), BlueColour());
         }
     } else {
         glk_request_timer_events(0);

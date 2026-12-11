@@ -83,6 +83,105 @@ void GremlinsKeepBlenderFrame(void)
         blender_frame = 0;
 }
 
+/* Which of the two frames of the animations to draw next: 1 for the first */
+static int first_frame = 0;
+
+/* The animations, one for each room that has one. Each draws the frame
+   that first_frame says. */
+
+static void AnimateDartGremlin(void)
+{
+    if (Items[ITEM_DART_GREMLIN].Location != ROOM_BEDROOM)
+        return;
+    if (first_frame) {
+        DrawImage(60); /* Gremlin throwing dart frame 1 */
+    } else {
+        DrawImage(59); /* Gremlin throwing dart frame 2 */
+    }
+}
+
+static void AnimateBarGang(void)
+{
+    if (Items[ITEM_GREMLIN_GANG].Location != ROOM_BAR)
+        return;
+    if (first_frame) {
+        DrawImage(49); /* Gremlin hanging from curtains frame 1 */
+        DrawImage(51); /* Gremlin ear frame 1 */
+        DrawImage(54); /* Gremlin's mouth frame 1 */
+    } else {
+        DrawImage(50); /* Gremlin hanging from curtains frame 2 */
+        DrawImage(52); /* Gremlin ear frame 2 */
+        DrawImage(53); /* Gremlin's mouth frame 2 */
+    }
+}
+
+static void AnimateBehindBarGang(void)
+{
+    if (Items[ITEM_GREMLIN_GANG].Location != ROOM_BEHIND_BAR)
+        return;
+    if (first_frame) {
+        DrawImage(57); /* Flasher gremlin frame 1 */
+        DrawImage(24); /* Gremlin tongue frame 1 */
+        if (CurrentGame == GREMLINS_GERMAN)
+            DrawImage(46); /* Gremlin ear frame 1 */
+        else
+            DrawImage(73); /* Gremlin ear frame 1 */
+    } else {
+        DrawImage(58); /* Flasher gremlin frame 2 */
+
+        if (CurrentGame == GREMLINS_GERMAN) {
+            DrawImage(33); /* Gremlin tongue frame 2 */
+            DrawImage(23); /* Gremlin ear frame 2 */
+        } else {
+            DrawImage(72); /* Gremlin tongue frame 2 */
+            if (CurrentGame == GREMLINS_SPANISH)
+                DrawImage(23); /* Gremlin ear frame 2 */
+            else
+                DrawImage(74); /* Gremlin ear frame 2 */
+        }
+    }
+}
+
+static void AnimateSquareGang(void)
+{
+    if (Items[ITEM_GREMLIN_GANG].Location != ROOM_SQUARE)
+        return;
+    if (first_frame) {
+        DrawImage(55); /* Silhouette of Gremlins frame 1 */
+    } else {
+        DrawImage(71); /* Silhouette of Gremlins frame 1 */
+    }
+}
+
+static void AnimateRoadGang(void)
+{
+    if (Items[ITEM_GREMLIN_GANG].Location != ROOM_ON_A_ROAD)
+        return;
+    if (first_frame) {
+        if ((Game->subtype & (LOCALIZED | C64)) == LOCALIZED) {
+            DrawImage(25); /* Silhouette 2 of Gremlins  */
+        } else {
+            DrawImage(75); /* Silhouette 2 of Gremlins  */
+        }
+    } else {
+        DrawImage(48); /* Silhouette 2 of Gremlins flipped */
+    }
+}
+
+static void AnimateBlender(void)
+{
+    if (Counters[2] != 2) /* Blender is off */
+        return;
+    if (first_frame) {
+        blender_frame = 56; /* Blended Gremlin */
+    } else {
+        blender_frame = 12; /* Blended Gremlin flipped */
+    }
+    DrawImage(blender_frame);
+}
+
+/* Draw the next frame of the animation in the current room, if it has one,
+   and set the timer for the one after */
 void UpdateGremlinsAnimations(void)
 {
     if (MyLoc != ROOM_KITCHEN)
@@ -100,95 +199,28 @@ void UpdateGremlinsAnimations(void)
     int timer_delay = GREMLINS_ANIMATION_RATE;
     switch (MyLoc) {
     case ROOM_BEDROOM:
-        if (Items[ITEM_DART_GREMLIN].Location == ROOM_BEDROOM)
-        {
-            if (AnimationFlag) {
-                DrawImage(60); /* Gremlin throwing dart frame 1 */
-            } else {
-                DrawImage(59); /* Gremlin throwing dart frame 2 */
-            }
-        }
+        AnimateDartGremlin();
         break;
     case ROOM_BAR:
-        if (Items[ITEM_GREMLIN_GANG].Location == ROOM_BAR)
-        {
-            if (AnimationFlag) {
-                DrawImage(49); /* Gremlin hanging from curtains frame 1 */
-                DrawImage(51); /* Gremlin ear frame 1 */
-                DrawImage(54); /* Gremlin's mouth frame 1 */
-            } else {
-                DrawImage(50); /* Gremlin hanging from curtains frame 2 */
-                DrawImage(52); /* Gremlin ear frame 2 */
-                DrawImage(53); /* Gremlin's mouth frame 2 */
-            }
-        }
+        AnimateBarGang();
         break;
     case ROOM_BEHIND_BAR:
-        if (Items[ITEM_GREMLIN_GANG].Location == ROOM_BEHIND_BAR)
-        {
-            if (AnimationFlag) {
-                DrawImage(57); /* Flasher gremlin frame 1 */
-                DrawImage(24); /* Gremlin tongue frame 1 */
-                if (CurrentGame == GREMLINS_GERMAN)
-                    DrawImage(46); /* Gremlin ear frame 1 */
-                else
-                    DrawImage(73); /* Gremlin ear frame 1 */
-            } else {
-                DrawImage(58); /* Flasher gremlin frame 2 */
-
-                if (CurrentGame == GREMLINS_GERMAN) {
-                    DrawImage(33); /* Gremlin tongue frame 2 */
-                    DrawImage(23); /* Gremlin ear frame 2 */
-                } else {
-                    DrawImage(72); /* Gremlin tongue frame 2 */
-                    if (CurrentGame == GREMLINS_SPANISH)
-                        DrawImage(23); /* Gremlin ear frame 2 */
-                    else
-                        DrawImage(74); /* Gremlin ear frame 2 */
-                }
-            }
-        }
+        AnimateBehindBarGang();
         break;
     case ROOM_SQUARE:
-        if (Items[ITEM_GREMLIN_GANG].Location == ROOM_SQUARE)
-        {
-            if (AnimationFlag) {
-                DrawImage(55); /* Silhouette of Gremlins frame 1 */
-            } else {
-                DrawImage(71); /* Silhouette of Gremlins frame 1 */
-            }
-        }
+        AnimateSquareGang();
         break;
     case ROOM_ON_A_ROAD:
-        if (Items[ITEM_GREMLIN_GANG].Location == ROOM_ON_A_ROAD)
-        {
-            if (AnimationFlag) {
-                if ((Game->subtype & (LOCALIZED | C64)) == LOCALIZED) {
-                    DrawImage(25); /* Silhouette 2 of Gremlins  */
-                } else {
-                    DrawImage(75); /* Silhouette 2 of Gremlins  */
-                }
-            } else {
-                DrawImage(48); /* Silhouette 2 of Gremlins flipped */
-            }
-        }
+        AnimateRoadGang();
         break;
     case ROOM_KITCHEN:
-        if (Counters[2] == 2) /* Blender is on */
-        {
-            if (AnimationFlag) {
-                blender_frame = 56; /* Blended Gremlin */
-            } else {
-                blender_frame = 12; /* Blended Gremlin flipped */
-            }
-            DrawImage(blender_frame);
-        }
+        AnimateBlender();
         break;
     default:
         timer_delay = 0;
         break;
     }
-    AnimationFlag = (AnimationFlag == 0);
+    first_frame = (first_frame == 0);
     glk_request_timer_events(timer_delay);
 }
 
@@ -199,7 +231,7 @@ void GremlinsLook(void)
             DrawImage(45); /* Bar full of Gremlins */
         else
             DrawImage(Rooms[MyLoc].Image);
-        AnimationFlag = 0;
+        first_frame = 0;
         UpdateGremlinsAnimations();
     }
     /* Ladder image at the top of the department store */

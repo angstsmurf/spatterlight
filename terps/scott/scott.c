@@ -88,8 +88,6 @@ MachineType CurrentSys = SYS_UNKNOWN; /* Detected platform (DOS, C64, Spectrum, 
 
 const char *sys[MAX_SYSMESS]; /* Active system messages (localized prompts, exits, etc.) */
 
-int AnimationFlag = 0;
-
 /* JustStarted is only used for the error message "Can't undo on first move" */
 int JustStarted = 1;
 int should_restart = 0;
