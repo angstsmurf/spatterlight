@@ -423,7 +423,7 @@ static type8 *read_program(const struct ldr_buf *disk, const struct amiga_game *
 	}
 	for (k = 0; k < g->patch_count; k++)
 	{
-		const struct patch *patch = &g->patches[k];
+		const struct ldr_patch *patch = &g->patches[k];
 
 		if (patch->at + patch->count > length ||
 			(memcmp(p + patch->at, patch->old, patch->count) != 0 &&

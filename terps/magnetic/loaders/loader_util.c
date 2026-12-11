@@ -480,6 +480,15 @@ void ldr_finish_mag(struct ldr_buf *mag, struct ms_mag_header *h, const char *un
 	ldr_nop_pattern(code, h->code, protection, protection_at);
 }
 
+int ldr_apply_patch(type8 *p, type32 len, const struct ldr_patch *patch)
+{
+	if (!patch->count || patch->at + patch->count > len ||
+		(!patch->unchecked && memcmp(p + patch->at, patch->old, patch->count)))
+		return 0;
+	memcpy(p + patch->at, patch->new, patch->count);
+	return 1;
+}
+
 void ldr_error_damaged(char *err, size_t err_size, const struct ldr_buf *mag,
 	const char *title)
 {

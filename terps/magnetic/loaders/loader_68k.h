@@ -12,15 +12,7 @@
 
 enum { PACK_ICE = 2, PACK_MAC };
 
-/* A place in the program that is changed: where, what must be there,
-   what goes there instead. A cracked disk may have made the same change
-   already, so what goes there may be there too. */
-struct patch
-{
-	type32 at;
-	type8 count;
-	type8 old[4], new[4];
-};
+struct ldr_patch;
 
 struct amiga_title
 {
@@ -38,7 +30,9 @@ struct amiga_game
 	type32 entry, base, status_flag, column, line_buffer;
 	type32 column_bytes;     /* size of the column counter */
 	type32 inverted;         /* a list of parts stored inverted, or 0 */
-	const struct patch *patches;
+	/* A cracked disk may have made a change already, so for these what
+	   goes there may be there too: see loader_68k.c. */
+	const struct ldr_patch *patches;
 	size_t patch_count;
 	const char *const *pictures; /* file names in the game's order */
 	size_t picture_count;

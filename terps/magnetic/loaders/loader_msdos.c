@@ -64,16 +64,8 @@
 
 /* Games, from XtractPC */
 
-/* A patch is applied only if the bytes it replaces are old[], unless
-   unchecked is set: that is for the copies that weren't at hand. */
-struct dos_patch
-{
-	type32 offset; /* in the .mag file; 0 = none */
-	type8 count;
-	type8 old[2], bytes[2];
-	type8 unchecked;
-};
-
+/* The patches are of the .mag file. unchecked is for the copies that
+   weren't at hand. */
 #define NO_PATCH { 0, 0, { 0, 0 }, { 0, 0 }, 0 }
 
 struct dos_game
@@ -83,7 +75,7 @@ struct dos_game
 	type8 header[8];
 	type8 version;
 	type32 undo_size, undo_pc;
-	struct dos_patch protection, fix;
+	struct ldr_patch protection, fix;
 };
 
 static const struct dos_game dos_games[] = {
@@ -282,13 +274,6 @@ static const struct dos_game *resolve_game(const char *path, char **dir)
 
 /* Story */
 
-static void apply_patch(struct ldr_buf *mag, const struct dos_patch *patch)
-{
-	if (patch->offset && patch->offset + patch->count <= mag->len &&
-		(patch->unchecked || !memcmp(mag->p + patch->offset, patch->old, patch->count)))
-		memcpy(mag->p + patch->offset, patch->bytes, patch->count);
-}
-
 static int read_member(const char *dir, const char *prefix, char digit,
 	struct ldr_buf *b, char *err, size_t err_size)
 {
@@ -364,8 +349,8 @@ static int build_mag(const char *dir, const char *prefix, const struct dos_game 
 	h.undo_pc = g->undo_pc;
 	ms_put_mag_header(mag->p, &h);
 
-	apply_patch(mag, &g->protection);
-	apply_patch(mag, &g->fix);
+	ldr_apply_patch(mag->p, mag->len, &g->protection);
+	ldr_apply_patch(mag->p, mag->len, &g->fix);
 	return 1;
 }
 

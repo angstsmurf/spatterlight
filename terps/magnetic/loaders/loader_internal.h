@@ -204,6 +204,21 @@ int ldr_mag_code_starts_ok(const struct ldr_buf *mag);
 void ldr_finish_mag(struct ldr_buf *mag, struct ms_mag_header *h, const char *undo_pc,
 	const char *protection, type32 protection_at);
 
+/* A place in a program that is changed: count bytes at offset at, which
+   must be old[] unless unchecked is set, become new[]. A count of 0 is no
+   patch. */
+struct ldr_patch
+{
+	type32 at;
+	type8 count;
+	type8 old[4], new[4];
+	type8 unchecked;
+};
+
+/* Applies patch to the len bytes at p if it fits in them and the bytes it
+   replaces are what it expects. Returns whether it did. */
+int ldr_apply_patch(type8 *p, type32 len, const struct ldr_patch *patch);
+
 /* The errors of a game on disk images: "Out of memory" if mag has
    failed, else that the image of the game titled title is damaged; and
    that the other disk of a game on two is missing. */

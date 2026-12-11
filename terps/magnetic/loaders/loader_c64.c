@@ -52,30 +52,35 @@ struct c64_game
 	char word[5];          /* at 0x1EB of every side */
 	type8 version, sides;
 	type32 undo_pc;
-	type32 protection;     /* where in the .mag file to patch; 0 = none */
-	type8 patch[2], patch_size;
+	struct ldr_patch protection; /* of the .mag file */
 	/* For each picture number, which of the disk's pictures it is,
 	   counted in the order of the file list; -1 = none. */
 	signed char order[LDR_MAPI_SLOTS];
 };
 
 static const struct c64_game c64_games[] = {
-	{ "The Pawn", "MAGNETIC-1", "PAWN", 0, 2, 0x3FB0, 0x3DE6, { 0x4E, 0x71 }, 2,
+	{ "The Pawn", "MAGNETIC-1", "PAWN", 0, 2, 0x3FB0,
+	  { 0x3DE6, 2, { 0 }, { 0x4E, 0x71 }, 1 },
 	  { 4, 26, 13, 23, 0, 8, 29, 5, 18, 19, 3, 9, 12, 11, 16, 22,
 	    17, 21, 28, 6, 27, 25, 24, 2, 1, 20, 14, 7, 15, 10, -1, -1 } },
-	{ "The Guild of Thieves", "MAGNETIC-2", "SWAG", 1, 2, 0x6CAC, 0x6C52, { 0x4E, 0x71 }, 2,
+	{ "The Guild of Thieves", "MAGNETIC-2", "SWAG", 1, 2, 0x6CAC,
+	  { 0x6C52, 2, { 0 }, { 0x4E, 0x71 }, 1 },
 	  { 9, 17, 20, 0, 26, 19, 11, 12, 4, 5, 2, 13, 14, 8, 6, 1,
 	    15, 16, 3, 24, 21, 28, 22, 25, 18, 23, 7, 10, 27, -1, -1, -1 } },
-	{ "Jinxter", "MAGNETIC-3", "ARSE", 2, 2, 0x488C, 0x4310, { 0x4E, 0x71 }, 2,
+	{ "Jinxter", "MAGNETIC-3", "ARSE", 2, 2, 0x488C,
+	  { 0x4310, 2, { 0 }, { 0x4E, 0x71 }, 1 },
 	  { 4, 0, 5, 6, 7, -1, 8, 1, 9, 10, 11, 12, 13, 14, 15, 16,
 	    17, 2, 3, 27, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 26, 26 } },
-	{ "Corruption", "MAGNETIC-4", "COKE", 3, 2, 0x4336, 0, { 0, 0 }, 0,
+	{ "Corruption", "MAGNETIC-4", "COKE", 3, 2, 0x4336,
+	  { 0, 0, { 0 }, { 0, 0 }, 1 },
 	  { 24, 8, 9, 25, 10, 13, 15, 16, 17, 1, 18, 23, 21, 6, 5, 4,
 	    12, 14, 2, 3, 11, 20, 7, 22, 19, 0, -1, -1, -1, -1, -1, -1 } },
-	{ "Fish!", "MAGNETIC-5", "GLUG", 3, 2, 0x3F72, 0x3A6C, { 0x4E, 0x71 }, 2,
+	{ "Fish!", "MAGNETIC-5", "GLUG", 3, 2, 0x3F72,
+	  { 0x3A6C, 2, { 0 }, { 0x4E, 0x71 }, 1 },
 	  { 3, 21, 8, 11, 18, 16, 17, 4, 2, 5, 1, 6, 9, 10, 14, 20,
 	    22, 24, 25, 0, 15, 23, 7, 19, 13, 12, 26, -1, -1, -1, -1, -1 } },
-	{ "Myth", "MAGNETIC-6", "GODS", 3, 1, 0x3940, 0x3080, { 0x60, 0 }, 1,
+	{ "Myth", "MAGNETIC-6", "GODS", 3, 1, 0x3940,
+	  { 0x3080, 1, { 0 }, { 0x60, 0 }, 1 },
 	  { 0, 1, 2, 3, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
 	    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1 } },
 };
@@ -425,8 +430,8 @@ static void patch(struct ldr_buf *mag, type32 offset, type8 expect, const type8 
 static void fix_mag(const struct c64_game *g, struct ldr_buf *mag)
 {
 	static const type8 zero = 0, pawn_note[5] = { 0x68, 0x4B, 0x8B, 0xE0, 0x1E },
-		pawn_e0 = 0x86, guild_a[2] = { 0x4B, 0xFE }, guild_b[4] = { 0x3F, 0x06, 0x4E, 0x71 },
-		jinxter = 0x58;
+		pawn_e0 = 0x86, guild_a[2] = { 0x4B, 0xFE }, guild_b[4] = { 0x3F, 0x06, 0x4E, 0x71 };
+	static const struct ldr_patch jinxter = { 0xD212, 1, { 0x50 }, { 0x58 }, 0 };
 
 	if (g->version == 0)
 	{
@@ -450,10 +455,9 @@ static void fix_mag(const struct c64_game *g, struct ldr_buf *mag)
 	}
 	/* Jinxter crashes when something is thrown at a certain window. */
 	if (g->version == 2)
-		patch(mag, 0xD212, 0x50, &jinxter, 1);
+		ldr_apply_patch(mag->p, mag->len, &jinxter);
 	/* The question about a word of the documentation. */
-	if (g->protection && g->protection + g->patch_size <= mag->len)
-		memcpy(mag->p + g->protection, g->patch, g->patch_size);
+	ldr_apply_patch(mag->p, mag->len, &g->protection);
 }
 
 /* Pictures */

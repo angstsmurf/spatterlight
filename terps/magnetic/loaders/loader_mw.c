@@ -288,7 +288,7 @@ static int build_mag(const struct rset *r, const struct mw_game *g,
 {
 	type8 header[MS_MAG_HEADER_SIZE];
 	struct ms_mag_header h = {0};
-	type32 code_start, prot;
+	type32 code_start;
 
 	h.version = 4;
 	h.total = MS_MAG_HEADER_SIZE + g->code_size + g->text_size + g->index_size + g->dict_size;
@@ -312,12 +312,12 @@ static int build_mag(const struct rset *r, const struct mw_game *g,
 
 	/* Skip the password check by returning from it straight away (rts),
 	   if the code there is what XtractMW expects. */
-	prot = g->protection;
-	if (prot && prot + 1 < g->code_size &&
-		out->p[code_start + prot] == 0xA6 && out->p[code_start + prot + 1] == 0x2C)
+	if (g->protection)
 	{
-		out->p[code_start + prot] = 0x4E;
-		out->p[code_start + prot + 1] = 0x75;
+		struct ldr_patch rts = { 0, 2, { 0xA6, 0x2C }, { 0x4E, 0x75 }, 0 };
+
+		rts.at = g->protection;
+		ldr_apply_patch(out->p + code_start, g->code_size, &rts);
 	}
 	return 1;
 }
