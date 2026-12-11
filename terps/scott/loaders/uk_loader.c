@@ -414,14 +414,15 @@ int ReadItemLocations(uint8_t **ptr, int num_items, const uint8_t *endptr)
    whether the images are in vector format and whether the game has
    pictures. (Irmak tile style room images are already assigned in
    TryLoading().)
-   Returns 0 on invalid data. */
-static int ReadBinaryRoomDescs(uint8_t **ptr, int num_rooms, int has_pictures, int vector)
+   Returns 0 on invalid data, or if a string runs into end. */
+static int ReadBinaryRoomDescs(uint8_t **ptr, const uint8_t *end, int num_rooms,
+                               int has_pictures, int vector)
 {
     for (int ct = 0; ct <= num_rooms; ct++) {
         uint8_t *p = *ptr;
-        while (*p > 0 && *p <= 127)
+        while (p < end && *p > 0 && *p <= 127)
             p++;
-        if (*p > 127)
+        if (p >= end || *p > 127)
             return 0;
         Rooms[ct].Text = MemStrndup((char *)*ptr, p - *ptr);
         debug_print("Room %d: %s\n", ct, Rooms[ct].Text);
@@ -437,8 +438,8 @@ static int ReadBinaryRoomDescs(uint8_t **ptr, int num_rooms, int has_pictures, i
    byte > 127 is encountered (if allowed_high is non-NULL, only bytes
    not in the string cause a stop; if NULL, all bytes are accepted).
    Returns the number of strings read. */
-static int ReadTerminatedStrings(uint8_t **ptr, const char **dest, int max_count,
-                                 const char *allowed_high)
+static int ReadTerminatedStrings(uint8_t **ptr, const uint8_t *end, const char **dest,
+                                 int max_count, const char *allowed_high)
 {
     int count = 0;
 
@@ -448,8 +449,7 @@ static int ReadTerminatedStrings(uint8_t **ptr, const char **dest, int max_count
             return count;
         uint8_t *scan = string_start;
 
-        while (scan >= entire_file && (size_t)(scan - entire_file) < file_length
-               && *scan != 0 && *scan != '\r') {
+        while (scan < end && *scan != 0 && *scan != '\r') {
             if (*scan > 127 && allowed_high != NULL && strchr(allowed_high, *scan) == NULL) {
                 *ptr = scan;
                 return count;
@@ -457,7 +457,7 @@ static int ReadTerminatedStrings(uint8_t **ptr, const char **dest, int max_count
             scan++;
         }
 
-        if (scan < entire_file || (size_t)(scan - entire_file) >= file_length) {
+        if (scan >= end) {
             debug_print("Read out of bounds!\n");
             *ptr = scan;
             return count;
@@ -491,41 +491,55 @@ static int ReadTerminatedStrings(uint8_t **ptr, const char **dest, int max_count
    messages may replace them there, so this is where they are freed. */
 static const char *directions[NUM_EXITS];
 
-static void ReadDirections(uint8_t **ptr)
+static void ReadDirections(uint8_t **ptr, const uint8_t *end)
 {
     for (int i = 0; i < NUM_EXITS; i++) {
         free((char *)directions[i]);
         directions[i] = NULL;
     }
-    int count = ReadTerminatedStrings(ptr, directions, NUM_EXITS, "");
+    int count = ReadTerminatedStrings(ptr, end, directions, NUM_EXITS, "");
     for (int i = 0; i < count; i++)
         sys[i] = directions[i];
 }
 
-static char *ReadBinaryString(uint8_t **ptr)
+/* Read a NUL-terminated string, or return NULL if there is no NUL before
+   end. */
+static char *ReadBinaryString(uint8_t **ptr, const uint8_t *end)
 {
-    size_t len = strlen((char *)*ptr);
+    if (*ptr >= end)
+        return NULL;
+    const uint8_t *nul = memchr(*ptr, 0, end - *ptr);
+    if (nul == NULL)
+        return NULL;
+    size_t len = nul - *ptr;
     char *result = MemStrndup((char *)*ptr, len);
     *ptr += len + 1;
     return result;
 }
 
-/* Read NUL-terminated messages from binary data. */
-static void ReadBinaryMessages(uint8_t **ptr)
+/* Read NUL-terminated messages from binary data. Returns 0 if they run
+   into end. */
+static int ReadBinaryMessages(uint8_t **ptr, const uint8_t *end)
 {
     for (int ct = 0; ct <= GameHeader.NumMessages; ct++) {
-        Messages[ct] = ReadBinaryString(ptr);
+        Messages[ct] = ReadBinaryString(ptr, end);
+        if (Messages[ct] == NULL)
+            return 0;
         debug_print("Message %d: \"%s\"\n", ct, Messages[ct]);
     }
+    return 1;
 }
 
 /* Read action tables from binary data. In compressed format, each action
    has a packed byte encoding the number of conditions (low 5 bits) and
    commands (high 3 bits). In uncompressed format, all 5 condition and
-   2 command slots are always present. */
-static void ReadActions(uint8_t **ptr, int num_actions, int compressed)
+   2 command slots are always present. Returns 0 if the table runs into
+   end. */
+static int ReadActions(uint8_t **ptr, const uint8_t *end, int num_actions, int compressed)
 {
     for (int ct = 0; ct <= num_actions; ct++) {
+        if (*ptr + 2 + compressed > end)
+            return 0;
         Actions[ct].Vocab = READ_LE_UINT16_AND_ADVANCE(ptr);
 
         uint16_t cond, comm;
@@ -545,33 +559,41 @@ static void ReadActions(uint8_t **ptr, int num_actions, int compressed)
             cond = 5;
             comm = 2;
         }
+        if (*ptr + 2 * (cond + comm) > end)
+            return 0;
         for (int j = 0; j < 5; j++)
             Actions[ct].Condition[j] = (j < cond) ? READ_LE_UINT16_AND_ADVANCE(ptr) : 0;
         for (int j = 0; j < 2; j++)
             Actions[ct].Opcode[j] = (j < comm) ? READ_LE_UINT16_AND_ADVANCE(ptr) : 0;
     }
+    return 1;
 }
 
 /* Read item descriptions terminated by NUL or high byte (>126).
-   Each item's text is parsed for the /AutoGet/ word. */
-static void ReadBinaryItemDescs(uint8_t **ptr, int num_items)
+   Each item's text is parsed for the /AutoGet/ word. Returns 0 if they run
+   into end. */
+static int ReadBinaryItemDescs(uint8_t **ptr, const uint8_t *end, int num_items)
 {
     for (int ct = 0; ct <= num_items; ct++) {
         uint8_t *p = *ptr;
-        while (*p > 0 && *p <= 126)
+        while (p < end && *p > 0 && *p <= 126)
             p++;
+        if (p >= end)
+            return 0;
         Items[ct].Text = MemStrndup((char *)*ptr, p - *ptr);
         *ptr = p + 1;
         ParseItemSlashAutoGet(ct);
     }
+    return 1;
 }
 
 /* Read the room descriptions of TryLoading(): compressed text, or
    NUL-terminated strings. Returns 0 on invalid data. */
-static int ReadRoomDescs(uint8_t **ptr, const GameInfo *info, int compressed)
+static int ReadRoomDescs(uint8_t **ptr, const uint8_t *end, const GameInfo *info,
+                         int compressed)
 {
     if (!compressed)
-        return ReadBinaryRoomDescs(ptr, GameHeader.NumRooms, info->number_of_pictures > 0, 0);
+        return ReadBinaryRoomDescs(ptr, end, GameHeader.NumRooms, info->number_of_pictures > 0, 0);
 
     /* Rooms hold NumRooms+1 entries (0..NumRooms); the last room is the
        death/limbo room the engine jumps to in PlayerIsDead() and the
@@ -580,7 +602,7 @@ static int ReadRoomDescs(uint8_t **ptr, const GameInfo *info, int compressed)
        player dies. */
     uint8_t *text = *ptr;
     for (int ct = 0; ct <= GameHeader.NumRooms; ct++) {
-        Rooms[ct].Text = DecompressText(&text, entire_file + file_length);
+        Rooms[ct].Text = DecompressText(&text, end);
         if (Rooms[ct].Text == NULL)
             return 0;
         Rooms[ct].Text[0] = tolower(Rooms[ct].Text[0]);
@@ -590,16 +612,14 @@ static int ReadRoomDescs(uint8_t **ptr, const GameInfo *info, int compressed)
 
 /* Read the messages of TryLoading(): compressed text, or NUL-terminated
    strings. Returns 0 on invalid data. */
-static int ReadMessages(uint8_t **ptr, int compressed)
+static int ReadMessages(uint8_t **ptr, const uint8_t *end, int compressed)
 {
-    if (!compressed) {
-        ReadBinaryMessages(ptr);
-        return 1;
-    }
+    if (!compressed)
+        return ReadBinaryMessages(ptr, end);
 
     uint8_t *text = *ptr;
     for (int ct = 0; ct <= GameHeader.NumMessages; ct++) {
-        Messages[ct] = DecompressText(&text, entire_file + file_length);
+        Messages[ct] = DecompressText(&text, end);
         debug_print("Message %d: \"%s\"\n", ct, Messages[ct]);
         if (Messages[ct] == NULL)
             return 0;
@@ -632,24 +652,28 @@ static void ParseItemDotAutoGet(int index)
 }
 
 /* Read the item descriptions of TryLoading(): compressed text, or
-   NUL-terminated strings, and extract their auto-get words. */
-static void ReadItemDescs(uint8_t **ptr, int compressed)
+   NUL-terminated strings, and extract their auto-get words. Returns 0 if
+   plain strings run into end. */
+static int ReadItemDescs(uint8_t **ptr, const uint8_t *end, int compressed)
 {
     uint8_t *text = *ptr;
     for (int ct = 0; ct <= GameHeader.NumItems; ct++) {
         if (compressed) {
-            Items[ct].Text = DecompressText(&text, entire_file + file_length);
+            Items[ct].Text = DecompressText(&text, end);
             Items[ct].AutoGet = NULL;
             if (Items[ct].Text != NULL && Items[ct].Text[0] != '.') {
                 debug_print("Item %d: %s\n", ct, Items[ct].Text);
                 ParseItemDotAutoGet(ct);
             }
         } else {
-            Items[ct].Text = ReadBinaryString(ptr);
+            Items[ct].Text = ReadBinaryString(ptr, end);
+            if (Items[ct].Text == NULL)
+                return 0;
             debug_print("Item %d: %s\n", ct, Items[ct].Text);
             ParseItemSlashAutoGet(ct);
         }
     }
+    return 1;
 }
 
 /* The system messages of the English C64 games may start a little before
@@ -685,6 +709,7 @@ static GameIDType TryLoadingOld(const GameInfo *info, int dict_start)
 {
     uint8_t *ptr;
     size_t offset;
+    const uint8_t *end = entire_file + file_length;
 
     if (!LoadGameHeader(info, dict_start, &ptr, &offset))
         return UNKNOWN_GAME;
@@ -693,20 +718,21 @@ static GameIDType TryLoadingOld(const GameInfo *info, int dict_start)
 
     SEEK_OR_FAIL(info->start_of_actions);
 
-    ReadActions(&ptr, GameHeader.NumActions, 0);
+    if (!ReadActions(&ptr, end, GameHeader.NumActions, 0))
+        return UNKNOWN_GAME;
 
 /* MARK: room connections */
 
     SEEK_OR_FAIL(info->start_of_room_connections);
 
-    if (!ReadRoomExits(&ptr, GameHeader.NumRooms, entire_file + file_length))
+    if (!ReadRoomExits(&ptr, GameHeader.NumRooms, end))
         return UNKNOWN_GAME;
 
 /* MARK: item locations */
 
     SEEK_OR_FAIL(info->start_of_item_locations);
 
-    if (!ReadItemLocations(&ptr, GameHeader.NumItems, entire_file + file_length))
+    if (!ReadItemLocations(&ptr, GameHeader.NumItems, end))
         return UNKNOWN_GAME;
 
 /* MARK: dictionary */
@@ -723,7 +749,8 @@ static GameIDType TryLoadingOld(const GameInfo *info, int dict_start)
         if (info->start_of_room_descriptions == FOLLOWS)
             ptr++;
 
-        if (!ReadBinaryRoomDescs(&ptr, GameHeader.NumRooms, info->number_of_pictures > 0, info->picture_format_version == HOWARTH_FORMAT))
+        if (!ReadBinaryRoomDescs(&ptr, end, GameHeader.NumRooms, info->number_of_pictures > 0,
+                                 info->picture_format_version == HOWARTH_FORMAT))
             return UNKNOWN_GAME;
     }
 
@@ -731,13 +758,15 @@ static GameIDType TryLoadingOld(const GameInfo *info, int dict_start)
 
     SEEK_OR_FAIL(info->start_of_messages);
 
-    ReadBinaryMessages(&ptr);
+    if (!ReadBinaryMessages(&ptr, end))
+        return UNKNOWN_GAME;
 
 /* MARK: items */
 
     SEEK_OR_FAIL(info->start_of_item_descriptions);
 
-    ReadBinaryItemDescs(&ptr, GameHeader.NumItems);
+    if (!ReadBinaryItemDescs(&ptr, end, GameHeader.NumItems))
+        return UNKNOWN_GAME;
 
 /* MARK: line images */
 
@@ -752,16 +781,16 @@ static GameIDType TryLoadingOld(const GameInfo *info, int dict_start)
        taken during play, so step over them rather than letting them be
        mistaken for the end of the table. */
     const int quote_index = 20;
-    int count = ReadTerminatedStrings(&ptr, system_messages, quote_index + 1, "\x83\xc9");
+    int count = ReadTerminatedStrings(&ptr, end, system_messages, quote_index + 1, "\x83\xc9");
     if (count == quote_index + 1) {
         if (strcmp(system_messages[quote_index], "\"") == 0)
             ptr += 2;
-        ReadTerminatedStrings(&ptr, system_messages + count, NUM_OLD_STYLE_SYSMESS - count, "\x83\xc9");
+        ReadTerminatedStrings(&ptr, end, system_messages + count, NUM_OLD_STYLE_SYSMESS - count, "\x83\xc9");
     }
 
     SEEK_OR_FAIL(info->start_of_directions);
 
-    ReadDirections(&ptr);
+    ReadDirections(&ptr, end);
 
     return info->gameID;
 }
@@ -803,6 +832,7 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
 
     uint8_t *ptr;
     size_t offset;
+    const uint8_t *end = entire_file + file_length;
 
     if (!LoadGameHeader(info, dict_start, &ptr, &offset))
         return UNKNOWN_GAME;
@@ -813,6 +843,8 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
 
     if (info->start_of_room_image_list != 0) {
         SEEK_OR_FAIL(info->start_of_room_image_list);
+        if (ptr + GameHeader.NumRooms + 1 > end)
+            return UNKNOWN_GAME;
 
         for (int ct = 0; ct <= GameHeader.NumRooms; ct++) {
             Rooms[ct].Image = *ptr++;
@@ -823,6 +855,8 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
 
     if (info->start_of_item_flags != 0) {
         SEEK_OR_FAIL(info->start_of_item_flags);
+        if (ptr + GameHeader.NumItems + 1 > end)
+            return UNKNOWN_GAME;
 
         for (int ct = 0; ct <= GameHeader.NumItems; ct++)
             Items[ct].Flag = *(ptr++);
@@ -832,6 +866,8 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
 
     if (info->start_of_item_image_list != 0) {
         SEEK_OR_FAIL(info->start_of_item_image_list);
+        if (ptr + GameHeader.NumItems + 1 > end)
+            return UNKNOWN_GAME;
 
         for (int ct = 0; ct <= GameHeader.NumItems; ct++)
             Items[ct].Image = *(ptr++);
@@ -855,7 +891,8 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
             GameHeader.NumActions = lines - 1;
     }
 
-    ReadActions(&ptr, GameHeader.NumActions, info->actions_style == COMPRESSED);
+    if (!ReadActions(&ptr, end, GameHeader.NumActions, info->actions_style == COMPRESSED))
+        return UNKNOWN_GAME;
     debug_print("Offset after reading actions: %lx\n",
             ptr - entire_file - file_baseline_offset);
 
@@ -870,7 +907,7 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
     if (info->start_of_room_descriptions != 0) {
         SEEK_OR_FAIL(info->start_of_room_descriptions);
 
-        if (!ReadRoomDescs(&ptr, info, compressed))
+        if (!ReadRoomDescs(&ptr, end, info, compressed))
             return UNKNOWN_GAME;
     }
 
@@ -878,27 +915,28 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
 
     SEEK_OR_FAIL(info->start_of_room_connections);
 
-    if (!ReadRoomExits(&ptr, GameHeader.NumRooms, entire_file + file_length))
+    if (!ReadRoomExits(&ptr, GameHeader.NumRooms, end))
         return UNKNOWN_GAME;
 
 /* MARK: messages */
 
     SEEK_OR_FAIL(info->start_of_messages);
 
-    if (!ReadMessages(&ptr, compressed))
+    if (!ReadMessages(&ptr, end, compressed))
         return UNKNOWN_GAME;
 
 /* MARK: items */
 
     SEEK_OR_FAIL(info->start_of_item_descriptions);
 
-    ReadItemDescs(&ptr, compressed);
+    if (!ReadItemDescs(&ptr, end, compressed))
+        return UNKNOWN_GAME;
 
 /* MARK: item locations */
 
     SEEK_OR_FAIL(info->start_of_item_locations);
 
-    if (!ReadItemLocations(&ptr, GameHeader.NumItems, entire_file + file_length))
+    if (!ReadItemLocations(&ptr, GameHeader.NumItems, end))
         return UNKNOWN_GAME;
 
 /* MARK: vector images */
@@ -918,7 +956,7 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
     ptr = SeekToPos(offset);
     if (ptr == NULL)
         return UNKNOWN_GAME;
-    ReadTerminatedStrings(&ptr, system_messages, NUM_HOWARTH_SYSMESS, NULL);
+    ReadTerminatedStrings(&ptr, end, system_messages, NUM_HOWARTH_SYSMESS, NULL);
 
     debug_print("Offset after reading system messages: %lx\n",
             ptr - entire_file);
@@ -928,14 +966,14 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
 
     SEEK_OR_FAIL(info->start_of_directions);
 
-    while (ptr < entire_file + file_length && !isalpha(*ptr))
+    while (ptr < end && !isalpha(*ptr))
         ptr++;
-    if (ptr >= entire_file + file_length) {
+    if (ptr >= end) {
         debug_print("Read out of bounds!\n");
         return info->gameID;
     }
 
-    ReadDirections(&ptr);
+    ReadDirections(&ptr, end);
 
     return info->gameID;
 }
