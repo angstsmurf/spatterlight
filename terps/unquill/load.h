@@ -63,7 +63,7 @@ ushort find_database(void);
  * (loadscreen.c). */
 void show_zx_loadscreen(void);
 
-/* That screen, or NULL. */
+/* That screen (ZX_SCREEN_SIZE bytes), or NULL. */
 const uchar *loaded_screen(void);
 
 /* Fix what is wrong in the games that need it, by their database at

@@ -101,6 +101,11 @@ enum {
 #define ARCH_CPC      1
 #define ARCH_C64      2
 
+/* An architecture's name ("Spectrum"), or its tag in -i's report ("zx");
+ * "?" for none of them (unquill.c). */
+const char *arch_name(int a);
+const char *arch_tag(int a);
+
 /* --- Globals (defined in globals.c) -------------------------------------- */
 
 /* The machine's 64K, each byte at its own address. Only what the loader

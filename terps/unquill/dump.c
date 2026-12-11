@@ -108,7 +108,6 @@ static void dump_table(const char *title, ushort table, int words)
 
 void dump_tables(void)
 {
-    static const char *const machines[] = { "Spectrum", "CPC", "C64" };
     char vb[8];
     ushort entry, conn;
     uchar n, where;
@@ -116,7 +115,7 @@ void dump_tables(void)
 
     glk_printf("%s, %s database: %d objects, %d locations, %d messages, "
 	       "%d system messages; carries %d\n",
-	       machines[(int)arch], dbver > DB_EARLY ? "later" : "early", nobj, nloc,
+	       arch_name(arch), dbver > DB_EARLY ? "later" : "early", nobj, nloc,
 	       nmsg, dbver > DB_EARLY ? nsys : 0, maxcar);
     glk_printf("vocabulary %04x, response %04x, process %04x, objects %04x, "
 	       "locations %04x, messages %04x, system %04x, connections %04x, "

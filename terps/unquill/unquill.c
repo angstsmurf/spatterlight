@@ -110,6 +110,7 @@ at a fixed address.
 
 #include "unquill.h"
 #include "charset.h"
+#include "decompressz80.h"
 #include "dump.h"
 #include "font.h"
 #include "glkstart.h"
@@ -164,6 +165,24 @@ void glk_printf(const char *fmt, ...)
     vsnprintf(buf, sizeof buf, fmt, ap);
     va_end(ap);
     glk_put_string(buf);
+}
+
+static const struct { const char *name, *tag; } arches[] = {
+    [ARCH_SPECTRUM] = { "Spectrum", "zx" },
+    [ARCH_CPC] = { "CPC", "cpc" },
+    [ARCH_C64] = { "C64", "c64" },
+};
+
+const char *arch_name(int a)
+{
+    return a >= 0 && a < (int)(sizeof arches / sizeof arches[0])
+	   ? arches[a].name : "?";
+}
+
+const char *arch_tag(int a)
+{
+    return a >= 0 && a < (int)(sizeof arches / sizeof arches[0])
+	   ? arches[a].tag : "?";
 }
 
 /* Ask the player for a file and open it, for usage (a fileusage_*) and
@@ -450,7 +469,6 @@ void unquill_load(void)
  * memory is hashed from mem_base up. */
 static void report_parts(void)
 {
-    static const char *archs[] = { "zx", "cpc", "c64" };
     int n, parts = tape_parts;
     size_t len;
     const uchar *scr;
@@ -471,7 +489,7 @@ static void report_parts(void)
 	scr = loaded_screen();
 	glk_printf("part %d/%d %s arch %s base %04x size %04x dbver %d\n",
 		   tape_part, tape_parts, parts_medium,
-		   arch >= 0 && arch < 3 ? archs[(int)arch] : "?",
+		   arch_tag(arch),
 		   mem_base, mem_size, dbver);
 	glk_printf(" header udg %04x sys %04x vocab %04x dict %04x"
 		   " loc %04x obj %04x msg %04x conn %04x pos %04x map %04x"
@@ -491,7 +509,7 @@ static void report_parts(void)
 		   wedge_loaded());
 	glk_printf(" memory %08lx screen %08lx\n",
 		   fnv1a(FNV1A_BASIS, zxmemory + mem_base, len),
-		   scr ? fnv1a(FNV1A_BASIS, scr, 6912) : 0UL);
+		   scr ? fnv1a(FNV1A_BASIS, scr, ZX_SCREEN_SIZE) : 0UL);
     }
 }
 
