@@ -1677,7 +1677,7 @@ int
 gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
 {
   gms_map_tables_t t;
-  int layer, button, direction, cell;
+  int layer, button, direction;
   char name[64];
 
   button = gms_map_button_at (x, y);
@@ -1738,17 +1738,7 @@ gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
     }
 
   direction = gms_map_direction (&t, x, y);
-  if (direction < 0)
-    return FALSE;
-  for (cell = 0; cell < GMS_COMPASS_CELL_COUNT; cell++)
-    {
-      if (GMS_COMPASS_CELLS[cell].direction == direction)
-        {
-          snprintf (command, size, "%s", GMS_COMPASS_CELLS[cell].command);
-          return TRUE;
-        }
-    }
-  return FALSE;
+  return direction >= 0 && gms_compass_command (direction, command, size);
 }
 
 

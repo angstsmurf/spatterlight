@@ -28,7 +28,19 @@
  * click on one examines it, where the library reports mouse clicks in
  * graphics windows.
  */
-const gms_compass_cell_t GMS_COMPASS_CELLS[] = {
+/* The compass shares the status window. */
+enum { GMS_COMPASS_ROWS = 3, GMS_COMPASS_WIDTH = 14 };
+
+/* A direction of the compass. */
+typedef struct {
+  int direction;            /* MS_DIR_* */
+  int row, column;          /* Position in the compass */
+  const char *label;
+  int dot_column;           /* Where the dot goes if no exit, -1 for none */
+  const char *command;      /* What a click types */
+} gms_compass_cell_t;
+
+static const gms_compass_cell_t GMS_COMPASS_CELLS[] = {
   {MS_DIR_NW,   0,  0, "NW",   1, "northwest"},
   {MS_DIR_N,    0,  3, "N",    3, "north"},
   {MS_DIR_NE,   0,  5, "NE",   5, "northeast"},
@@ -42,6 +54,8 @@ const gms_compass_cell_t GMS_COMPASS_CELLS[] = {
   {MS_DIR_DOWN, 2,  9, "D",   -1, "down"},
   {MS_DIR_OUT,  2, 11, "Out", -1, "out"}
 };
+enum { GMS_COMPASS_CELL_COUNT
+         = sizeof (GMS_COMPASS_CELLS) / sizeof (GMS_COMPASS_CELLS[0]) };
 
 /* The exits the game last reported, and its room; see glk_internal.h. */
 static int gms_compass_exits[MS_DIR_COUNT];
@@ -231,11 +245,24 @@ gms_click_picture (glsi32 x, glsi32 y, char *command, size_t size)
 int
 gms_click_compass (glui32 link, char *command, size_t size)
 {
+  return link >= 1 && gms_compass_command ((int) link - 1, command, size);
+}
+
+
+/*
+ * gms_compass_command()
+ *
+ * Fill the command buffer, of the given size, with the command that goes
+ * in a direction (MS_DIR_*).  Return TRUE if there is one.
+ */
+int
+gms_compass_command (int direction, char *command, size_t size)
+{
   int index;
 
   for (index = 0; index < GMS_COMPASS_CELL_COUNT; index++)
     {
-      if ((glui32) GMS_COMPASS_CELLS[index].direction + 1 == link)
+      if (GMS_COMPASS_CELLS[index].direction == direction)
         {
           snprintf (command, size, "%s", GMS_COMPASS_CELLS[index].command);
           return TRUE;

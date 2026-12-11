@@ -66,18 +66,6 @@ enum gms_gamma {
   GAMMA_OFF, GAMMA_NORMAL, GAMMA_HIGH
 };
 
-/* The compass shares the status window; see glk_compass.c. */
-enum { GMS_COMPASS_ROWS = 3, GMS_COMPASS_WIDTH = 14 };
-
-/* A direction of the compass; see glk_compass.c. */
-typedef struct {
-  int direction;            /* MS_DIR_* */
-  int row, column;          /* Position in the compass */
-  const char *label;
-  int dot_column;           /* Where the dot goes if no exit, -1 for none */
-  const char *command;      /* What a click types */
-} gms_compass_cell_t;
-
 
 /*
  * The Glk windows.  The main window is always there.  The status and the
@@ -282,15 +270,14 @@ gms_graphics_cleanup (void);
 
 /* glk_compass.c */
 extern struct gms_reported_room gms_room;
-extern const gms_compass_cell_t GMS_COMPASS_CELLS[12];
-enum { GMS_COMPASS_CELL_COUNT
-         = sizeof (GMS_COMPASS_CELLS) / sizeof (GMS_COMPASS_CELLS[0]) };
 int
 gms_compass_is_shown (void);
 glui32
 gms_compass_status_rows (void);
 int
 gms_compass_links_possible (void);
+int
+gms_compass_command (int direction, char *command, size_t size);
 void
 gms_compass_arrange (void);
 void
