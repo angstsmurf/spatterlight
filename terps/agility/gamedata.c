@@ -737,6 +737,8 @@ void free_dict(void)
 {
   rfree(dict);rfree(dictstr);rfree(verblist);rfree(syntbl);
   rfree(auxsyn);rfree(preplist);rfree(verbflag);
+  rfree(auxcomb);num_auxcomb=0;  /* reinit_dict allocates these too */
+  rfree(old_agt_verb);
 }
 
 word add_dict(const char *str)

@@ -37,29 +37,23 @@ long rangefix(long n)
 /* out of their component bytes.                                     */
 /*-------------------------------------------------------------------*/
 
+/* Two's complement, little-endian. The sign bit is the top bit of the
+   last byte, so 0x80 there is negative too: the old test was n>0x80,
+   which only the wrap into a short made right for 16 bits. */
 short fixsign16(uchar n1,uchar n2)
 {
-  rbool sflag;
-  short n;
-  
-  if (n2>0x80) {n2&=0x7F;sflag=1;}
-  else sflag=0;
+  long n=n1+(n2<<8);
 
-  n=n1+(n2<<8);
-  if (sflag) n=n-0x7fff-1;
-  return n;
+  if (n2&0x80) n-=0x10000L;
+  return (short)n;
 }
 
 static long fixsign32(uchar n1,uchar n2,uchar n3,uchar n4)
 {
-  rbool sflag;
   long n;
 
-  if (n4>0x80) {n4&=0x7F;sflag=1;}
-  else sflag=0;
-
-  n=n1+(((long)n2)<<8)+(((long)n3)<<16)+(((long)n4)<<24);
-  if (sflag) n=n-0x7fffffffL-1L;
+  n=n1+(((long)n2)<<8)+(((long)n3)<<16)+(((long)(n4&0x7F))<<24);
+  if (n4&0x80) n=n-0x7fffffffL-1L;
   return n;
 }
 
@@ -74,19 +68,27 @@ static long fixsign32(uchar n1,uchar n2,uchar n3,uchar n4)
 
 void rprintf(const char *fmt, ...)
 {
-  int i;
-  char s[100];
+  int i, n;
+  char buf[200], *s;
   va_list args;
 
   va_start(args,fmt);
-  vsnprintf(s,sizeof(s),fmt,args);
+  n=vsnprintf(buf,sizeof(buf),fmt,args);
   va_end(args);
+  s=buf;
+  if (n>=(int)sizeof(buf)) {  /* Too long for buf: no silent truncation */
+    s=rmalloc(n+1);
+    va_start(args,fmt);
+    vsnprintf(s,n+1,fmt,args);
+    va_end(args);
+  }
   i=strlen(s)-1;
   if (i>=0 && s[i]=='\n') {
     s[i]=0;
     writeln(s);
   } 
   else writestr(s);
+  if (s!=buf) rfree(s);
 }
 
 
