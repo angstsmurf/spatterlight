@@ -623,11 +623,10 @@ static int read_directory(const struct apple_set *s, type8 *tracks, type8 *secto
    and the bits, which fill both halves exactly. A node with its top bit set is a byte of seven bits;
    after a byte of 0 comes the number of zeros there are. Returns 0 if
    there is no picture. */
-static int decode_picture(const struct apple_set *s, type8 track, type8 sector, struct ldr_picture *pic)
+static type8 *unpack_screen(const struct apple_set *s, type8 track, type8 sector)
 {
 	const type8 *disk = s->disk[track & 0x80 ? 2 : track & 0x40 ? 1 : 0];
 	type32 at = ((type32)(track & 0x1F) * SECTORS + sector) * SECTOR, out = 0;
-	type32 row, x, k;
 	struct ldr_bit_reader r;
 	struct ldr_tree tree;
 	type8 *screen;
@@ -660,20 +659,18 @@ static int decode_picture(const struct apple_set *s, type8 track, type8 sector, 
 			zero = !branch;
 		}
 	}
-	pic->width = 2 * PIC_WIDTH;
-	pic->height = PIC_HEIGHT;
-	memcpy(pic->palette, apple_palette, sizeof(apple_palette));
-	if (!(pic->pixels = malloc(2 * PIC_WIDTH * PIC_HEIGHT)))
-	{
-		free(screen);
-		return 0;
-	}
-	/* Seven pixels are in four bytes of seven bits, the lowest bit first:
-	   auxiliary, main, auxiliary and main. */
+	return screen;
+}
+
+/* Seven pixels are in four bytes of seven bits, the lowest bit first:
+   auxiliary, main, auxiliary and main. */
+static void paint_screen(const type8 *screen, type8 *pixels)
+{
+	type32 row, x, k;
+
 	for (row = 0; row < PIC_HEIGHT; row++)
 	{
 		const type8 *line = screen + (row & 7) * 0x400 + (row >> 3 & 7) * 0x80 + (row >> 6) * 40;
-		type8 *pixels = pic->pixels + row * 2 * PIC_WIDTH;
 
 		for (x = 0; x < 40; x += 2)
 		{
@@ -687,6 +684,23 @@ static int decode_picture(const struct apple_set *s, type8 track, type8 sector, 
 			}
 		}
 	}
+}
+
+static int decode_picture(const struct apple_set *s, type8 track, type8 sector, struct ldr_picture *pic)
+{
+	type8 *screen = unpack_screen(s, track, sector);
+
+	if (!screen)
+		return 0;
+	pic->width = 2 * PIC_WIDTH;
+	pic->height = PIC_HEIGHT;
+	memcpy(pic->palette, apple_palette, sizeof(apple_palette));
+	if (!(pic->pixels = malloc(2 * PIC_WIDTH * PIC_HEIGHT)))
+	{
+		free(screen);
+		return 0;
+	}
+	paint_screen(screen, pic->pixels);
 	free(screen);
 	return 1;
 }
