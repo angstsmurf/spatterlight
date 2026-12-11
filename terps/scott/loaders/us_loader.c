@@ -405,8 +405,10 @@ static GameIDType HulkUKSpecificParsing(uint8_t *ptr, uint8_t *endptr, GameInfo 
 
     do {
         index = *ptr++;
+        if (index != 0xff && index <= GameHeader.NumItems)
+            Items[index].Image = image;
         if (index != 0xff)
-            Items[index].Image = image++;
+            image++;
     } while (index != 0xff && ptr < endptr);
 
     /* The C64 release has 15 bytes of stray text (a disk command, "N0:B"
