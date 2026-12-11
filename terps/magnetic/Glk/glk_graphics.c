@@ -150,6 +150,17 @@ static const int GMS_GRAPHICS_BORDER = 1,
                  GMS_GRAPHICS_SHADE_STEPS = 8,
                  GMS_VERTICAL_PADDING = 20;
 
+/* The height or width a picture's frame adds: border, shading, padding */
+#define GMS_GRAPHICS_FRAME \
+  (GMS_GRAPHICS_BORDER * 2 + GMS_GRAPHICS_SHADING + GMS_VERTICAL_PADDING)
+
+/*
+ * Fitting the window to a picture leaves the text at least this many rows,
+ * shrinking the picture's share at most this many times to get them.
+ */
+static const glui32 GMS_GRAPHICS_MIN_TEXT_ROWS = 4;
+static const int GMS_GRAPHICS_FIT_ATTEMPTS = 10;
+
 /*
  * The most colours a picture merged from line palettes gets (see
  * gms_graphics_merge_line_palettes()).
@@ -989,78 +1000,150 @@ gms_graphics_scale_to_width (glui32 window_width, type16 width,
 
 
 /*
+ * Make the graphics window target_height high, then check that the text
+ * window kept its rows.  Glk can't say how high a row is, so if the text
+ * came out too short the target shrinks and the resize is tried again, a
+ * bounded number of times so that a degenerate window can't loop forever.
+ */
+static void
+gms_graphics_resize_keeping_text (glui32 target_height)
+{
+  int attempt;
+
+  for (attempt = 0; attempt < GMS_GRAPHICS_FIT_ATTEMPTS; attempt++)
+    {
+      glui32 main_cols, main_rows, shrink;
+
+      gms_window_resize (gms_window.graphics,
+                         winmethod_Above | winmethod_Fixed,
+                         target_height, gms_window.graphics);
+      if (!gms_window.main)
+        break;
+      glk_window_get_size (gms_window.main, &main_cols, &main_rows);
+      if (main_rows >= GMS_GRAPHICS_MIN_TEXT_ROWS || target_height == 0)
+        break;
+      /* Shrink proportionally to how many rows short we are. */
+      shrink = target_height / (GMS_GRAPHICS_MIN_TEXT_ROWS - main_rows + 1);
+      if (shrink == 0)
+        shrink = 1;
+      target_height = target_height > shrink ? target_height - shrink : 0;
+    }
+}
+
+/*
  * gms_graphics_fit_window()
  *
  * Make the graphics window as high as a picture of the given height at
- * *pixel_size, leaving the text at least 4 rows, and give the picture
- * smaller pixels if it still does not fit.  Returns the window's new size.
+ * *pixel_size, leaving the text its rows, and give the picture smaller
+ * pixels if it still does not fit.  Returns the window's new size.  A
+ * window height the player pinned with -gx is left alone.
  */
 static void
 gms_graphics_fit_window (type16 height, int *pixel_size,
                          glui32 *window_width, glui32 *window_height)
 {
-  /* Honour a user-pinned window height (-gx) by skipping the resize. */
-  if (gms_graphics.height_pixels == 0)
+  glui32 target_height = height * *pixel_size + GMS_GRAPHICS_FRAME;
+  int fit;
+
+  if (gms_graphics.height_pixels != 0 || *window_height == target_height)
+    return;
+  gms_graphics_resize_keeping_text (target_height);
+  glk_window_get_size (gms_window.graphics, window_width, window_height);
+
+  /* A picture too tall for the room left, as the title of Jinxter for the
+   * Atari ST in a short window, gets smaller pixels rather than lose its
+   * top and bottom. */
+  if (gms_graphics.pixel_user_set || height == 0)
+    return;
+  fit = ((int) *window_height - GMS_GRAPHICS_FRAME) / height;
+  if (fit < 1)
+    fit = 1;
+  if (fit < *pixel_size)
     {
-      glui32 target_height = height * *pixel_size + GMS_GRAPHICS_BORDER * 2 + GMS_GRAPHICS_SHADING + GMS_VERTICAL_PADDING;
-      if (*window_height != target_height)
-        {
-          /* Resize, then verify the text buffer kept at least 4 rows. Glk has
-           * no "pixels per line" query, so if the text buffer came out too
-           * short we shrink the graphics target and retry. Bounded so a
-           * degenerate window can't loop forever. */
-          for (int attempt = 0; attempt < 10; attempt++)
-            {
-              gms_window_resize (gms_window.graphics,
-                                 winmethod_Above | winmethod_Fixed,
-                                 target_height, gms_window.graphics);
-              if (!gms_window.main)
-                break;
-              glui32 main_cols, main_rows;
-              glk_window_get_size (gms_window.main, &main_cols, &main_rows);
-              if (main_rows >= 4 || target_height == 0)
-                break;
-              /* Shrink proportionally to how many rows short we are. */
-              glui32 shrink = target_height / (4 - main_rows + 1);
-              if (shrink == 0)
-                shrink = 1;
-              target_height = (target_height > shrink) ? target_height - shrink : 0;
-            }
-          glk_window_get_size (gms_window.graphics, window_width, window_height);
-
-          /* A picture too tall for the room left, as the title of Jinxter
-           * for the Atari ST in a short window, gets smaller pixels rather
-           * than lose its top and bottom. */
-          if (!gms_graphics.pixel_user_set && height > 0)
-            {
-              int extra = GMS_GRAPHICS_BORDER * 2 + GMS_GRAPHICS_SHADING
-                          + GMS_VERTICAL_PADDING;
-              int fit = ((int) *window_height - extra) / height;
-
-              if (fit < 1)
-                fit = 1;
-              if (fit < *pixel_size)
-                {
-                  gms_graphics.pixel = *pixel_size = fit;
-                  gms_window_resize (gms_window.graphics,
-                                     winmethod_Above | winmethod_Fixed,
-                                     height * *pixel_size + extra,
-                                     gms_window.graphics);
-                  glk_window_get_size (gms_window.graphics,
-                                       window_width, window_height);
-                }
-            }
-        }
+      gms_graphics.pixel = *pixel_size = fit;
+      gms_window_resize (gms_window.graphics,
+                         winmethod_Above | winmethod_Fixed,
+                         height * *pixel_size + GMS_GRAPHICS_FRAME,
+                         gms_window.graphics);
+      glk_window_get_size (gms_window.graphics, window_width, window_height);
     }
 }
 
 
-#if !defined (SPATTERLIGHT)
+/*
+ * Spatterlight fits the graphics window to every picture.  Gargoyle keeps
+ * the share of the display the player gave it, except for a title, as the
+ * Amiga's, which is shown alone and has the window fitted as in Spatterlight.
+ */
+#if defined (SPATTERLIGHT)
+static int
+gms_graphics_fits_window (void)
+{
+  return TRUE;
+}
+
+static void
+gms_graphics_fit_kept_window (int fit_window, glui32 window_width,
+                              glui32 window_height, type16 width,
+                              type16 height, int *pixel_size)
+{
+  (void) fit_window;
+  (void) window_width;
+  (void) window_height;
+  (void) width;
+  (void) height;
+  (void) pixel_size;
+}
+
+void
+gms_graphics_unfit_window (void)
+{
+}
+#else
 /*
  * The size of the pixels when nothing makes them smaller: 2, or what the
  * player set with -sc.  Not known before the first picture is placed.
  */
 static int gms_graphics_usual_pixel = 0;
+
+/*
+ * Whether the window is fitted to the picture about to be placed; notes
+ * the usual size of the pixels the first time.
+ */
+static int
+gms_graphics_fits_window (void)
+{
+  if (gms_graphics_usual_pixel == 0)
+    gms_graphics_usual_pixel = gms_graphics.pixel;
+  return gms_title_surface.px != NULL;
+}
+
+/*
+ * In a window that keeps its height, a picture too tall for it gets
+ * smaller pixels rather than lose its top and bottom, and the next picture
+ * that fits has the usual size again.  A title in a window the player
+ * pinned with -gx takes the largest pixels that fit.
+ */
+static void
+gms_graphics_fit_kept_window (int fit_window, glui32 window_width,
+                              glui32 window_height, type16 width,
+                              type16 height, int *pixel_size)
+{
+  int fit, fit_across;
+
+  if (gms_graphics.pixel_user_set || height == 0 || width == 0
+      || (fit_window && gms_graphics.height_pixels == 0))
+    return;
+  fit = ((int) window_height - GMS_GRAPHICS_FRAME) / height;
+  fit_across = ((int) window_width - GMS_GRAPHICS_FRAME) / width;
+  if (fit_across < fit)
+    fit = fit_across;
+  if (!fit_window && fit > gms_graphics_usual_pixel)
+    fit = gms_graphics_usual_pixel;
+  if (fit < 1)
+    fit = 1;
+  gms_graphics.pixel = *pixel_size = fit;
+}
 
 /*
  * gms_graphics_unfit_window()
@@ -1086,11 +1169,8 @@ gms_graphics_unfit_window (void)
  * gms_graphics_position_picture()
  *
  * Given a picture width and height, return the x and y offsets to center
- * this picture in the current graphics window.
- *
- * Spatterlight fits the graphics window to every picture.  Gargoyle keeps
- * the share of the display the player gave it, except for a title, as the
- * Amiga's, which is shown alone and has the window fitted as in Spatterlight.
+ * this picture in the current graphics window, fitting the window to it
+ * first where that is done.
  */
 void
 gms_graphics_position_picture (winid_t glk_window,
@@ -1098,49 +1178,21 @@ gms_graphics_position_picture (winid_t glk_window,
                                int *x_offset, int *y_offset)
 {
   glui32 window_width, window_height;
-#if defined (SPATTERLIGHT)
-  const int fit_window = TRUE;
-#else
-  const int fit_window = gms_title_surface.px != NULL;
-#endif
+  int fit_window;
   assert (glk_window && x_offset && y_offset);
 
   /* Measure the current graphics window dimensions. */
   glk_window_get_size (glk_window, &window_width, &window_height);
 
-#if !defined (SPATTERLIGHT)
-  if (gms_graphics_usual_pixel == 0)
-    gms_graphics_usual_pixel = gms_graphics.pixel;
-#endif
+  fit_window = gms_graphics_fits_window ();
   if (fit_window)
     {
       gms_graphics_scale_to_width (window_width, width, &pixel_size);
       gms_graphics_fit_window (height, &pixel_size,
                                &window_width, &window_height);
     }
-
-#if !defined (SPATTERLIGHT)
-  /* In a window that keeps its height, a picture too tall for it gets
-   * smaller pixels rather than lose its top and bottom, and the next
-   * picture that fits has the usual size again.  A title in a window the
-   * player pinned with -gx takes the largest pixels that fit. */
-  if (!gms_graphics.pixel_user_set && height > 0 && width > 0
-      && (!fit_window || gms_graphics.height_pixels != 0))
-    {
-      int extra = GMS_GRAPHICS_BORDER * 2 + GMS_GRAPHICS_SHADING
-                  + GMS_VERTICAL_PADDING;
-      int fit = ((int) window_height - extra) / height;
-      int fit_across = ((int) window_width - extra) / width;
-
-      if (fit_across < fit)
-        fit = fit_across;
-      if (!fit_window && fit > gms_graphics_usual_pixel)
-        fit = gms_graphics_usual_pixel;
-      if (fit < 1)
-        fit = 1;
-      gms_graphics.pixel = pixel_size = fit;
-    }
-#endif
+  gms_graphics_fit_kept_window (fit_window, window_width, window_height,
+                                width, height, &pixel_size);
 
   /*
    * Calculate and return an x and y offset to use on point plotting, so that

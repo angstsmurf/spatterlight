@@ -151,10 +151,8 @@ gms_show_title_image (const struct ms_title_screen *title,
   gms_title_music_stop ();
 #endif
   gms_title_surface.px = NULL;
-#if !defined (SPATTERLIGHT)
   /* Gargoyle fitted the window to the title; give it back its share. */
   gms_graphics_unfit_window ();
-#endif
   glk_window_clear (gms_window.main);
 
   /* The game opens the window again for its first picture. */
