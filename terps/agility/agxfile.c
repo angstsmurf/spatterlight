@@ -678,32 +678,31 @@ static void correct_synlist(void)
 
 
 
-static void set_roomdesc(file_info fi[])
-{
-  fi[0].ptr=help_ptr=rmalloc(sizeof(descr_ptr)*room_count());
-  fi[1].ptr=room_ptr=rmalloc(sizeof(descr_ptr)*room_count());
-  fi[2].ptr=special_ptr=rmalloc(sizeof(descr_ptr)*room_count());
-}
+/* Point the descriptor fields of a record table at the arrays they fill
+   (reading) or come from (writing). alloc: allocate the arrays first. */
 
-static void wset_roomdesc(file_info fi[])
+static void set_roomdesc(file_info *fi, rbool alloc)
 {
+  if (alloc) {
+    help_ptr=rmalloc(sizeof(descr_ptr)*room_count());
+    room_ptr=rmalloc(sizeof(descr_ptr)*room_count());
+    special_ptr=rmalloc(sizeof(descr_ptr)*room_count());
+  }
   fi[0].ptr=help_ptr;
   fi[1].ptr=room_ptr;
   fi[2].ptr=special_ptr;
 }
 
-static void set_noundesc(file_info *fi)
+static void set_noundesc(file_info *fi, rbool alloc)
 {
-  fi[0].ptr=noun_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
-  fi[1].ptr=text_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
-  fi[2].ptr=turn_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
-  fi[3].ptr=push_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
-  fi[4].ptr=pull_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
-  fi[5].ptr=play_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
-}
-
-static void wset_noundesc(file_info *fi)
-{
+  if (alloc) {
+    noun_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
+    text_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
+    turn_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
+    push_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
+    pull_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
+    play_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
+  }
   fi[0].ptr=noun_ptr;
   fi[1].ptr=text_ptr;
   fi[2].ptr=turn_ptr;
@@ -712,27 +711,21 @@ static void wset_noundesc(file_info *fi)
   fi[5].ptr=play_ptr;
 }
 
-static void set_creatdesc(file_info *fi)
+static void set_creatdesc(file_info *fi, rbool alloc)
 {
-  fi[0].ptr=creat_ptr=rmalloc(sizeof(descr_ptr)*creat_count());  
-  fi[1].ptr=talk_ptr=rmalloc(sizeof(descr_ptr)*creat_count());  
-  fi[2].ptr=ask_ptr=rmalloc(sizeof(descr_ptr)*creat_count());   
-}
-
-static void wset_creatdesc(file_info *fi)
-{
+  if (alloc) {
+    creat_ptr=rmalloc(sizeof(descr_ptr)*creat_count());
+    talk_ptr=rmalloc(sizeof(descr_ptr)*creat_count());
+    ask_ptr=rmalloc(sizeof(descr_ptr)*creat_count());
+  }
   fi[0].ptr=creat_ptr;
   fi[1].ptr=talk_ptr;
   fi[2].ptr=ask_ptr;
 }
 
-static void set_cmdptr(file_info *fi)
+static void set_cmdptr(file_info *fi, rbool alloc)
 {
-  fi[0].ptr=cmd_ptr=rmalloc(sizeof(long)*last_cmd);
-}
-
-static void wset_cmdptr(file_info *fi)
-{
+  if (alloc) cmd_ptr=rmalloc(sizeof(long)*last_cmd);
   fi[0].ptr=cmd_ptr;
 }
 
@@ -964,22 +957,22 @@ static void agx_read_blocks(index_rec *index, rbool nonstandard)
   syntbl=read_block(NULL,&index[AGX_BLK_SYNTBL],FT_WORD);
 
   maxroom=first_room+index[AGX_BLK_ROOM].numrec-1;
-  set_roomdesc(fi_room);
+  set_roomdesc(fi_room,1);
   room=read_block_array(&index[AGX_BLK_ROOM],sizeof(room_rec),fi_room,
 			"Room");
   
   maxnoun=first_noun+index[AGX_BLK_NOUN].numrec-1;
-  set_noundesc(fi_noun);
+  set_noundesc(fi_noun,1);
   noun=read_block_array(&index[AGX_BLK_NOUN],sizeof(noun_rec),fi_noun,
 			"Noun");
 
   last_obj=maxcreat=first_creat+index[AGX_BLK_CREATURE].numrec-1;  
-  set_creatdesc(fi_creat);
+  set_creatdesc(fi_creat,1);
   creature=read_block_array(&index[AGX_BLK_CREATURE],sizeof(creat_rec),
 			    fi_creat,"Creature");
 
   last_cmd=index[AGX_BLK_CMDHEAD].numrec;  
-  set_cmdptr(fi_cmdhead);
+  set_cmdptr(fi_cmdhead,1);
   command=read_block_array(&index[AGX_BLK_CMDHEAD],sizeof(cmd_rec),
 			   fi_cmdhead,"Metacommand");
   if (nonstandard) {
@@ -1435,19 +1428,19 @@ void agx_write(void)
 
   write_globalrec(fi_gameinfo,gindex[AGX_BLK_GAMEINFO].file_offset);
 
-  wset_roomdesc(fi_room);
+  set_roomdesc(fi_room,0);
   write_recarray(room,sizeof(room_rec),gindex[AGX_BLK_ROOM].numrec,
 		     fi_room,gindex[AGX_BLK_ROOM].file_offset);
 
-  wset_noundesc(fi_noun);
+  set_noundesc(fi_noun,0);
   write_recarray(noun,sizeof(noun_rec),gindex[AGX_BLK_NOUN].numrec,
 		     fi_noun,gindex[AGX_BLK_NOUN].file_offset);
 
-  wset_creatdesc(fi_creat);
+  set_creatdesc(fi_creat,0);
   write_recarray(creature,sizeof(creat_rec),gindex[AGX_BLK_CREATURE].numrec,
 			 fi_creat,gindex[AGX_BLK_CREATURE].file_offset);
 
-  wset_cmdptr(fi_cmdhead);
+  set_cmdptr(fi_cmdhead,0);
   write_recarray(command,sizeof(cmd_rec),gindex[AGX_BLK_CMDHEAD].numrec,
 		 fi_cmdhead,gindex[AGX_BLK_CMDHEAD].file_offset);
 
