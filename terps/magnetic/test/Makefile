@@ -4,14 +4,17 @@
 #   make            build mt
 #   make m68ktest   build the 68000 core's test against the SingleStepTests
 #                   vectors (see m68ktest.c)
-#   make check      make warnings and check-headers, build mt, then
-#                   run_tests.sh (fixtures from $MAGNETIC_FIXTURES or
-#                   ~/Downloads)
+#   make check      make warnings, check-headers and check-sources, build
+#                   mt, then run_tests.sh (fixtures from $MAGNETIC_FIXTURES
+#                   or ~/Downloads)
 #   make warnings   compile every source, the Glk ones too, with -Wall
 #                   -Wextra -Wshadow -Werror, no linking (but not
 #                   -Wpointer-sign, which the emulator trips all over, nor
-#                   -Wsign-compare); the Glk ones with the defines of the
-#                   Xcode target and glkimp's headers
+#                   -Wsign-compare); the Glk ones with glkimp's headers,
+#                   three times: with the defines of the Xcode target, as
+#                   for Gargoyle, and as for a Gargoyle with
+#                   garglk_add_resource_from_memory() (declared by
+#                   garglk_memory.h here)
 #   make check-headers  compile every header on its own, included twice,
 #                   with the flags of make warnings
 #   make check-sources  check that SRC here and the magnetic target of the
@@ -66,16 +69,21 @@ m68ktest: m68ktest.c $(OBJDIR)/m68k.o
 $(OBJDIR):
 	mkdir -p $@
 
-check: warnings check-headers mt
+check: warnings check-headers check-sources mt
 	./run_tests.sh
 
 WFLAGS := -Wall -Wextra -Wshadow -Wno-pointer-sign -Wno-sign-compare -Werror
-GLKFLAGS := -I../Glk -I../../../glkimp -DGARGLK -DSPATTERLIGHT -DMAGNETIC_GLKUNIX
+GARGLKFLAGS := -I../Glk -I../../../glkimp -DGARGLK -DMAGNETIC_GLKUNIX
+GLKFLAGS := $(GARGLKFLAGS) -DSPATTERLIGHT
+GARGLKMEMFLAGS := $(GARGLKFLAGS) -DGLK_MODULE_GARGLK_MEMORY_RESOURCES \
+	-include glk.h -include garglk_memory.h
 warnings:
 	@for f in $(SRC) magtest.c; do \
 		$(CC) -I$(EMU) -I$(LDR) $(WFLAGS) -fsyntax-only $$f || exit 1; done
-	@for f in ../Glk/*.c; do \
-		$(CC) -I$(EMU) -I$(LDR) $(GLKFLAGS) $(WFLAGS) -fsyntax-only $$f || exit 1; done
+	@for flags in "$(GLKFLAGS)" "$(GARGLKFLAGS)" "$(GARGLKMEMFLAGS)"; do \
+		for f in ../Glk/*.c; do \
+			$(CC) -I$(EMU) -I$(LDR) $$flags $(WFLAGS) -fsyntax-only $$f || \
+			{ echo "warnings: $$f with $$flags"; exit 1; }; done; done
 
 check-headers:
 	@for h in $(EMU)/*.h $(LDR)/*.h ../Glk/*.h; do \

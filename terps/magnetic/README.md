@@ -106,7 +106,9 @@ check-headers` checks the first rule):
   `ms_status()`, `ms_is_running()`).
 
 `test/` has the headless test suite: `make -C test check`, or
-`test/run_tests.sh`; `make -C test check-sources` checks that the Xcode
-project and `test/Makefile` list every source; `make -C test appcheck`
+`test/run_tests.sh`. Before the games, `check` compiles every source with
+`-Werror`, the Glk front end as for Spatterlight and as for Gargoyle, and
+checks that the Xcode project and `test/Makefile` list every source
+(`make -C test check-sources` on its own); `make -C test appcheck`
 compares what the Glk front end sends to the app before and after a
 commit. `HISTORY.md` is the history of the work on the loaders.

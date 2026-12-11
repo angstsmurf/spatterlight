@@ -378,5 +378,9 @@ void ms_playmusic(type8 * midi_data, type32 length, type16 tempo)
     gms_music_channel = glk_schannel_create (0);
   if (gms_music_channel)
     glk_schannel_play (gms_music_channel, sound);
+#else
+  (void) midi_data;
+  (void) length;
+  (void) tempo;
 #endif
 }

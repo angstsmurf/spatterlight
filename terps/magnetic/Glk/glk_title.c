@@ -140,6 +140,8 @@ gms_show_title_image (const struct ms_title_screen *title,
         gms_redraw_all ();
     }
   gms_title_music_start (tune);
+#else
+  (void) tune;
 #endif
   gms_normal_string ("[Press any key to begin.]\n");
   gms_output_flush ();
