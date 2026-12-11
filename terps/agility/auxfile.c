@@ -254,6 +254,12 @@ void read_config(genfile cfgfile, rbool lastpass)
   readclose(cfgfile);
 }
 
+/* Read the game's own <game>.CFG, if it has one */
+void read_game_config(fc_type fc, rbool lastpass)
+{
+  read_config(openfile(fc,fCFG,NULL,0),lastpass);
+}
+
 
 
 /*-------------------------------------------------------------------------*/

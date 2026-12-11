@@ -61,25 +61,13 @@ char *agt_copy_ifid_for_file(const char *path)
         return result;  /* still NULL */
     }
 
-    /* --- Minimal reader init, matching agt2agx.c:main() so version/signature
+    /* --- Minimal reader init, the same as agt2agx's, so version/signature
        detection is identical to the converter. --- */
-    init_flags();
-    no_auxsyn = 1;
-    fix_ascii_flag = 0;   /* don't translate the character set */
-
-    PURE_ANSWER = PURE_TIME = PURE_ROOMTITLE = 2;
-    PURE_AND = PURE_METAVERB = PURE_SYN = PURE_NOUN = PURE_ADJ = 2;
-    PURE_DUMMY = PURE_SUBNAME = PURE_PROSUB = PURE_HOSTILE = 2;
-    PURE_GETHOSTILE = PURE_DISAMBIG = PURE_ALL = 2;
-    irun_mode = verboseflag = 2;
-
-    build_trans_ascii();
+    init_converter_flags();
 
     fc = init_file_context(path, fDA1);
 
-    text_file = 1;
-    read_config(openfile((fc_type)fc, fCFG, NULL, 0), 0);
-    text_file = 0;
+    read_game_config((fc_type)fc, 0);
 
     if (readagt((fc_type)fc, 0) && aver >= 1 && aver <= AGX00) {
         int vercode = agx_version[aver];

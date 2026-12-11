@@ -911,9 +911,7 @@ static fc_type setup_game(fc_type fc)
   init_stack();
   read_config(agt_globalfile(0),1);   /* Global configuration file */
 
-  read_config(openfile(fc,fCFG,NULL,0),0); 
-  text_file=0;
-    /* First pass through game specific config file */
+  read_game_config(fc,0); /* First pass through game specific config file */
   build_trans_ascii();
   writeln("Loading game...");
   if (!read_agx(fc,0) && !readagt(fc,0)) 
@@ -921,9 +919,7 @@ static fc_type setup_game(fc_type fc)
   if (have_opt) 
     menu_mode=opt_data[5];   /* See agtread.c for discussion of OPT file
 				format */
-  text_file=1;
-  read_config(openfile(fc,fCFG,NULL,0),1);/*Game specific config file*/
-  text_file=0;
+  read_game_config(fc,1); /* Second pass, now the game is loaded */
   if (min_ver>AGIL_VERID) {
     if (FORCE_VERSION) 
       agtwarn("This game requires a later version of AGiliTy.",0);

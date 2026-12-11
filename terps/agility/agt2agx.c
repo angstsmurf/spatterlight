@@ -221,20 +221,7 @@ int main(int argc,char *argv[])
 
   end_cmd_options=0;
 
-  init_flags();
-
-  no_auxsyn=1;
-  fix_ascii_flag=0;  /* We don't want to translate the character
-			set when we're converting files */
-
-  /* Mark all of the purity settings as "undecided" */
-  PURE_ANSWER=PURE_TIME=PURE_ROOMTITLE=2;
-  PURE_AND=PURE_METAVERB=PURE_SYN=PURE_NOUN=PURE_ADJ=2;
-  PURE_DUMMY=PURE_SUBNAME=PURE_PROSUB=PURE_HOSTILE=2;
-  PURE_GETHOSTILE=PURE_DISAMBIG=PURE_ALL=2;
-  irun_mode=verboseflag=2;
-
-  build_trans_ascii();
+  init_converter_flags();
 
   printf("agt2agx: Convert AGT game files into AGX files\n");
   printf("%s\n",version_str);
@@ -255,15 +242,11 @@ int main(int argc,char *argv[])
 
   fc=init_file_context(gamefile,fDA1);
   fc_out=init_file_context(outname,fAGX);
-  text_file=1;
-  read_config(openfile(fc,fCFG,NULL,0),0);
-  text_file=0;
+  read_game_config(fc,0);
   printf("Reading AGT file...\n");
   if (!readagt(fc,0))
     fatal("Unable to open info (DA1) or AGX file.");
-  text_file=1;
-  read_config(openfile(fc,fCFG,NULL,0),1);
-  text_file=0;
+  read_game_config(fc,1);
 
   sort_cmd();
   truncate_cmd();

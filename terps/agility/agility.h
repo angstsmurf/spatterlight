@@ -740,7 +740,6 @@ global integer *room_inside, *noun_inside, *creat_inside;
 /* This is used to translate ASCII codes */
 global uchar fixchar[256];
 
-global rbool text_file;  /* Set if we are currently opening a binary file. */
 
 
 /* ------------------------------------------------------------------ */
@@ -969,6 +968,7 @@ void agtwarn(const char*,int elev);
 void agtnwarn(const char*,int,int elev);
 
 void init_flags(void);
+void init_converter_flags(void);
 
 void fatal(const char*);
 
@@ -1035,6 +1035,7 @@ void agx_wclose(void);
 /* ------------------------------------------------------------------- */
 void read_opt(fc_type fc);
 void read_config(genfile cfgfile, rbool lastpass);
+void read_game_config(fc_type fc, rbool lastpass);
 
 descr_line *read_ttl(fc_type fc); /* This returns the title. The return string
 				      must be freed with free_ttl() and not
