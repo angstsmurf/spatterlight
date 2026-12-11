@@ -150,6 +150,46 @@ rbool FORCE_VERSION=0;  /* Load even if the version is wrong. */
 
 #define opt(s) (strcasecmp(optstr[0],s)==0)
 
+/* The configuration options that just set or clear one flag; see
+   cfg_flag_def in agility.h.  agtout lists the CFG_STORED ones. */
+const cfg_flag_def cfg_flags[]={
+  {"slash_bold",&bold_mode,CFG_FIRSTPASS|CFG_STORED},
+  {"irun",&irun_mode,CFG_STORED},
+  {"block_hostile",&PURE_HOSTILE,CFG_STORED},
+  {"get_hostile",&PURE_GETHOSTILE,CFG_STORED},
+  {"pure_answer",&PURE_ANSWER,CFG_STORED},
+  {"const_time",&PURE_TIME,CFG_INVERT|CFG_STORED},
+  {"fix_multinoun",&PURE_AND,CFG_INVERT|CFG_STORED},
+  {"fix_metaverb",&PURE_METAVERB,CFG_INVERT|CFG_STORED},
+  {"roomtitle",&PURE_ROOMTITLE,CFG_INVERT|CFG_STORED},
+  {"pure_synonym",&PURE_SYN,CFG_STORED},
+  {"adj_noun",&PURE_ADJ,CFG_INVERT|CFG_STORED},
+  {"pure_dummy",&PURE_DUMMY,CFG_STORED},
+  {"pure_subroutine",&PURE_SUBNAME,CFG_STORED},
+  {"pronoun_subs",&PURE_PROSUB,CFG_INVERT|CFG_STORED},
+  {"verbose",&verboseflag,CFG_STORED},
+  {"alt_any",&mars_fix,CFG_STORED},
+  {"smart_disambig",&PURE_DISAMBIG,CFG_INVERT|CFG_STORED},
+  {"expand_all",&PURE_ALL,CFG_INVERT|CFG_STORED},
+  {"object_notes",&PURE_OBJ_DESC,CFG_STORED},
+  {"error",&PURE_ERROR,CFG_INVERT},
+  {"ignore_size",&PURE_SIZE,CFG_INVERT},
+  {"check_grammar",&PURE_GRAMMAR,CFG_INVERT|CFG_STORED},
+  {"default_errors",&PURE_SYSMSG,CFG_INVERT},
+  {"pure_after",&PURE_AFTER,CFG_INVERT|CFG_STORED},
+  {"proper_creature",&PURE_PROPER,CFG_INVERT},
+  {NULL,NULL,0}
+};
+
+static const cfg_flag_def *find_cfg_flag(const char *name)
+{
+  const cfg_flag_def *f;
+
+  for(f=cfg_flags;f->name!=NULL;f++)
+    if (strcasecmp(name,f->name)==0) return f;
+  return NULL;
+}
+
 static void cfg_option(int optnum,char *optstr[], rbool lastpass)
 /* This is passed each of the options; it is responsible for parsing
    them or passing them on to the platform-specific option handler
@@ -159,6 +199,7 @@ static void cfg_option(int optnum,char *optstr[], rbool lastpass)
    configuration file during the run of the main interpreter */
 {
   rbool setflag;
+  const cfg_flag_def *f;
 
   if (optnum==0 || optstr[0]==NULL) return;
 
@@ -167,41 +208,19 @@ static void cfg_option(int optnum,char *optstr[], rbool lastpass)
     setflag=0;
   } else setflag=1;
 
-  if (opt("slash_bold")) bold_mode=setflag;
+  f=find_cfg_flag(optstr[0]);
+  if (f!=NULL && (lastpass || (f->flags&CFG_FIRSTPASS)))
+    *f->flag=(f->flags&CFG_INVERT) ? !setflag : setflag;
   else if (!lastpass) { 
     /* On the first pass, we ignore all but a few options */
     agil_option(optnum,optstr,setflag,lastpass); 
     return;
   }
-  else if (opt("irun")) irun_mode=setflag;
-  else if (opt("block_hostile")) PURE_HOSTILE=setflag;
-  else if (opt("get_hostile")) PURE_GETHOSTILE=setflag;
   else if (opt("debug")) {
     if (!agx_file && aver<=AGTME10) debug_mode=setflag;
     if (setflag==0) debug_mode=0; /* Can always turn debugging support off */
   }
-  else if (opt("pure_answer")) PURE_ANSWER=setflag;
-  else if (opt("const_time")) PURE_TIME=!setflag;
-  else if (opt("fix_multinoun")) PURE_AND=!setflag;
-  else if (opt("fix_metaverb")) PURE_METAVERB=!setflag;
-  else if (opt("roomtitle")) PURE_ROOMTITLE=!setflag;
-  else if (opt("pure_synonym")) PURE_SYN=setflag;
-  else if (opt("adj_noun")) PURE_ADJ=!setflag;
-  else if (opt("pure_dummy")) PURE_DUMMY=setflag;
-  else if (opt("pure_subroutine")) PURE_SUBNAME=setflag;
-  else if (opt("pronoun_subs")) PURE_PROSUB=!setflag;
-  else if (opt("verbose")) verboseflag=setflag;
   else if (opt("fixed_font")) font_status=1+!setflag;
-  else if (opt("alt_any")) mars_fix=setflag;
-  else if (opt("smart_disambig")) PURE_DISAMBIG=!setflag;
-  else if (opt("expand_all")) PURE_ALL=!setflag;
-  else if (opt("object_notes")) PURE_OBJ_DESC=setflag;
-  else if (opt("error")) PURE_ERROR=!setflag;
-  else if (opt("ignore_size")) PURE_SIZE=!setflag;
-  else if (opt("check_grammar")) PURE_GRAMMAR=!setflag;
-  else if (opt("default_errors")) PURE_SYSMSG=!setflag;
-  else if (opt("pure_after")) PURE_AFTER=!setflag;
-  else if (opt("proper_creature")) PURE_PROPER=!setflag;
   else agil_option(optnum,optstr,setflag,lastpass);
 }
 

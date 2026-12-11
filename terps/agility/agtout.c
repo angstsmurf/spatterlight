@@ -75,17 +75,21 @@ static long cmdsize(void)
 extern long dictstrptr, dictstrsize;
 
 
+static int optcol; /* Characters printopt() has put on the current line */
+
+/* Print option s as set (opt=1), as NO_s (opt=0) or not at all (opt=2,
+   undecided), wrapping the line once it is past 60 characters;
+   printopt(NULL,0) starts a new list */
 static void printopt(char *s, char opt)
 {
-  static int x;
-  if (s==NULL) {x=0;return;}
+  if (s==NULL) {optcol=0;return;}
   if (opt==2) return;
   if (opt==1) printf("%s  ",s);
-  if (opt==0) {printf("NO_%s  ",s);x+=3;}
-  x+=strlen(s);
-  if (x>60) {
+  if (opt==0) {printf("NO_%s  ",s);optcol+=3;}
+  optcol+=strlen(s);
+  if (optcol>60) {
     printf("\n");
-    x=0;
+    optcol=0;
   }
 }
 
@@ -179,28 +183,21 @@ static void info_out(void)
   printf("Settings:\n"); 
   printopt(NULL,0);
   printopt("INTRO_FIRST",intro_first);
-  printopt("SLASH_BOLD",bold_mode);
-  printopt("PURE_ANSWER",PURE_ANSWER);
-  nprintopt("CONST_TIME",  PURE_TIME);
-  nprintopt("ROOMTITLE",  PURE_ROOMTITLE);
-  nprintopt("FIX_MULTINOUN",PURE_AND);
-  nprintopt("FIX_METAVERB",PURE_METAVERB);
-  nprintopt("CHECK_GRAMMAR",PURE_GRAMMAR);
-  /*
-    printopt( PURE_SYN);
-    printopt( PURE_NOUN);
-    printopt( PURE_ADJ);
-    */
-  printopt("PURE_DUMMY",PURE_DUMMY);
-  printopt("PURE_SUBNAME",PURE_SUBNAME);
-  nprintopt("PRONOUN_SUBS",PURE_PROSUB);
-  printopt("BLOCK_HOSTILE",PURE_HOSTILE);
-  printopt("GET_HOSTILE",PURE_GETHOSTILE);
-  nprintopt("SMART_DISAMBIG",PURE_DISAMBIG);
-  nprintopt("EXPAND_ALL",PURE_ALL);
-  printopt("IRUN",irun_mode);
-  printopt("VERBOSE",verboseflag);
-  printf("\n");
+  {
+    const cfg_flag_def *f;
+    char name[40];
+    int i;
+
+    for(f=cfg_flags;f->name!=NULL;f++)
+      if (f->flags&CFG_STORED) {
+	for(i=0;f->name[i]!=0 && i<(int)sizeof(name)-1;i++)
+	  name[i]=toupper(f->name[i]);
+	name[i]=0;
+	if (f->flags&CFG_INVERT) nprintopt(name,*f->flag);
+	else printopt(name,*f->flag);
+      }
+  }
+  if (optcol>0) printf("\n");  /* (printopt may have just ended the line) */
 }
 
 

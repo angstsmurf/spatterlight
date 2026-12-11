@@ -1037,6 +1037,17 @@ void read_opt(fc_type fc);
 void read_config(genfile cfgfile, rbool lastpass);
 void read_game_config(fc_type fc, rbool lastpass);
 
+/* A configuration option that sets a flag (the NO_ form clears it) */
+typedef struct {
+  const char *name;  /* As written in a CFG file, lower case */
+  rbool *flag;
+  int flags;         /* CFG_* below */
+} cfg_flag_def;
+#define CFG_INVERT 1     /* The option sets the flag to false */
+#define CFG_FIRSTPASS 2  /* Takes effect on the first pass as well */
+#define CFG_STORED 4     /* Stored in the game file (agtout lists it) */
+extern const cfg_flag_def cfg_flags[];  /* Ends with a NULL name */
+
 descr_line *read_ttl(fc_type fc); /* This returns the title. The return string
 				      must be freed with free_ttl() and not
 				      with free_descr */
